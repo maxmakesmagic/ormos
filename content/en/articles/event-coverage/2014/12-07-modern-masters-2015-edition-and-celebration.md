@@ -51,7 +51,7 @@ render_recovery:
 ---
 On Sunday of the 2014 Worlds Week coverage, *Modern Masters* (2015 Edition) was revealed!
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/EN_c4fk16.jpg)
+![](https://i.ormos.uk/9a/8b/9a8b996516c41725c180ac7bcd9d93fa96b85424cdbf2ab9594eac0489af2c31.jpg)
 
 In case you missed the big announcement, you can catch a glimpse at what viewers of the stream saw yesterday—alongside a couple of peeks into the set—on our Youtube channel:
 

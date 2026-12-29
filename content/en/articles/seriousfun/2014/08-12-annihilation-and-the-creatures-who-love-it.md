@@ -79,7 +79,7 @@ Welcome to Annihilation Week! This is the perfect time for me to bring you a Top
 
 Awkward.
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/cardart_wrathofgod_v14.jpg)
+![](https://i.ormos.uk/4e/7f/4e7f1e8b02dc609c541d7e2f298ccb4ed5c73aab240a3fa50689b06bbd772f31.jpg)
 
 [Wrath of God](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) | Art by [Willian Murai](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Willian+Murai%22%5D)
 

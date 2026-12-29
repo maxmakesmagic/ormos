@@ -95,7 +95,7 @@ Sealed is a fun way to play *Magic*, but opening six boosters to play only three
 
 Let's talked about the Phantom Sealed queue. "Phantom" is a type of *Magic Online* Limited event where players don't keep the cards they open or draft, but the event costs less than it would if you got to keep all of the cards. The Phantom Sealed queue serves an important role in *Magic Online*, and I recommend checking it out if you haven't done so.
 
-![](http://media.wizards.com/2016/images/daily/MD20160120_Phantom.png)
+![](https://i.ormos.uk/8b/0b/8b0b2d39437c25fd6621a4a0c7c6cb6941cd8197b3572384bd2ddc5241a9637a.png)
 
 *No, not that kind of Phantom.*
 

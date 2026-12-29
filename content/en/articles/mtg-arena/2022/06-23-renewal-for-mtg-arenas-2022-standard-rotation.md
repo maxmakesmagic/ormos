@@ -76,7 +76,7 @@ To help break it all down, we've assembled everything you need to know about rot
 
 # What Is Rotation?
 
-![2022 Standard rotation illustration](https://media.wizards.com/2022/images/daily/7rzqh99k2b3.jpg)
+![2022 Standard rotation illustration](https://i.ormos.uk/30/4e/304e1fb42658347a2f2dd4e4f8bc0cb36ac8ef9620e2c64c53d271feb9a756e6.jpg)
 
 This September, the sets from the 2021 *Magic* year will be rotating out of Alchemy and Standard. They will remain legal in *MTG Arena*'s non-rotating game modes, Historic and Explorer, and any formats that utilize the same card pools as those formats, like Historic Brawl.
 

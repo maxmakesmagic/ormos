@@ -107,7 +107,7 @@ The three dryads sat in a circle as they had done for the past three months, hop
 
 They awoke from their trance and allowed the world to come back into focus—the wind rustling through the leaves; the short song of a bird; and the constant, far-away drone of Ravnica and its inhabitants moving like some endless ocean.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur218_gatecreeper_vine.jpg)
+![](https://i.ormos.uk/fb/b2/fbb26f00b215e3f8d380b3683c98a0373d150d05a00f906e4deab2f12ae57f1b.jpg)
 
 [Gatecreeper Vine](https://web.archive.org/web/20121024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gatecreeper+Vine) | Art by [Trevor Claxton](https://web.archive.org/web/20121024000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Trevor+Claxton%22%5D)
 
@@ -147,7 +147,7 @@ After the initial grim reports of more lost members, withering belief, and facti
 
 "And now it comes out!" Troslon rose and planted his boulder-like fists on the table. "You can't wait to impose your little grid of rules over us all." He turned to address the others. "Where there is life, there is Selesnya, and that is all anyone in this guild needs to know. You want rules and academies, go to the Azorius."
 
-![](http://media.wizards.com/images/magic/daily/ur/ur218_temple_garden.jpg)
+![](https://i.ormos.uk/61/06/61061b3f274f3803a988f713419d64b2edb6ea7619f724c74fb6a954bc411582.jpg)
 
 [Temple Garden](https://web.archive.org/web/20121024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+Garden) | Art by [Volkan Baga](https://web.archive.org/web/20121024000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Volkan+Baga%22%5D)
 
@@ -171,7 +171,7 @@ Suniel's house was a sculptural masterpiece. Amid the angular bricks and hard ed
 
 Cim sat on a comfortable chair big enough to hold her, Oba, and Ses. The three dryads looked pale but resolute as they sipped tea made from wildwire and pallis root. "I was close to her, Suniel. I could feel her in there, like she's trapped within web, but I can't seem to get close enough to touch it. I feel like I'm diving for shells and I run out of air."
 
-![](http://media.wizards.com/images/magic/daily/ur/ur218_druids_deliverance.jpg)
+![](https://i.ormos.uk/48/cb/48cbc990af6ed4133a0369eae6d7a9d4f4e2ec485241b34547bbee0ff5ad9aff.jpg)
 
 [Druid’s Deliverance](https://web.archive.org/web/20121024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Druid%E2%80%99s+Deliverance) | Art by [Dan Scott](https://web.archive.org/web/20121024000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Dan+Scott%22%5D)
 
@@ -201,7 +201,7 @@ Suniel went deep into thought and Cim watched him as her sisters nodded off. She
 
 Early in the morning, before the sun could even be seen above the towering buildings, Suniel led the sisters through a series of winding streets and alleys that finally led to a cobblestone path before a wood of oaks. They walked into the woods and after a while felt as if there were no buildings around them. Cim imagined they were surrounded by miles upon miles of forests. Soon, they arrived at a circle of particularly old and gnarled oak trees. They stopped and sat beneath the canopy as Suniel prepared himself. After a moment, he nodded at Cim.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur218_forest.jpg)
+![](https://i.ormos.uk/ac/31/ac3187c07821f51f3cffd6643d16a2b42b74d90f3337968ee8e4b938d7401ef6.jpg)
 
 [Forest](https://web.archive.org/web/20121024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) | Art by [Yeong-Hao Han](https://web.archive.org/web/20121024000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Yeong-Hao+Han%22%5D)
 
@@ -235,7 +235,7 @@ And then, in a voice as clear as a crystal bell, Mat'Selesnya spoke.
 
 "I will root you to the Lattice. As a tree grows from a seed so will you pull armies from the source of all life. You will populate Selesnya with a sacred host willing to perish so that the greater good may thrive."
 
-![](http://media.wizards.com/images/magic/daily/ur/ur218_growing_ranks.jpg)
+![](https://i.ormos.uk/c8/27/c8270e255584ea7f9dfec34eb7a4b4d85d7dd6813c9b7864befe2ac57c18aa02.jpg)
 
 [Growing Ranks](https://web.archive.org/web/20121024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Growing+Ranks) | Art by [Seb McKinnon](https://web.archive.org/web/20121024000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Seb+McKinnon%22%5D)
 
@@ -261,7 +261,7 @@ In the great hall within Vitu-Ghazi, the high priests and dignitaries of Selesny
 
 When Suniel arrived, he recognized Cim, the central figure of the three, but as soon as she spoke, he realized the Cim he knew was no more.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur218_trostani_2.jpg)
+![](https://i.ormos.uk/c7/53/c7531ef4ecfbde9d1e77a1f765550b57d0df659d01e229c46f29f1f7d55553fc.jpg)
 
 [Trostani, Selesnya's Voice](https://web.archive.org/web/20121024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trostani%2C+Selesnya%27s+Voice) | Art by [Chippy](https://web.archive.org/web/20121024000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Chippy%22%5D)
 

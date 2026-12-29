@@ -104,7 +104,7 @@ Sunday, May 31
 
 **Day One**
 
-![](http://media.wizards.com/2015/images/daily/GP_City_Chiba.png)
+![](https://i.ormos.uk/29/3d/293d18c802fd4727c5e88caa46cbc5e020c2ca5ccd1e486c597ef6b0d09f47a2.png)
 
 The live video coverage of *Modern Masters* Weekend begins with Day One, Round 1 of [Grand Prix Chiba](https://web.archive.org/web/20150522000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-chiba-2015)'s main event on the [Twitch *Magic* channel](http://www.twitch.tv/magic) at the following times, based on your time zone:
 
@@ -114,7 +114,7 @@ The live video coverage of *Modern Masters* Weekend begins with Day One, Round 1
 >  Saturday at 4 a.m. CET  
 >  Saturday at 11 a.m. Local Time (JST)**
 
-![](http://media.wizards.com/2015/images/daily/GP_City_Utrecht.png)
+![](https://i.ormos.uk/92/5c/925c7fb10045c1dac8ad66342112d429a951c942e312bc795fb2b586954b0ba0.png)
 
 While Grand Prix Chiba is going on, [Grand Prix Utrecht](https://web.archive.org/web/20150522000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-utrecht-2015)coverage will be kicking off over on the [Twitch *Magic*2 channel](http://www.twitch.tv/magic2) at the following times, based on your time zone:
 
@@ -126,7 +126,7 @@ While Grand Prix Chiba is going on, [Grand Prix Utrecht](https://web.archive.org
 
 Grand Prix Chiba will still be streaming when GP Utrecht coverage begins, giving you double the *Magic* to watch for a few hours.
 
-![](http://media.wizards.com/2015/images/daily/GP_City_LasVegas.png)
+![](https://i.ormos.uk/05/93/0593cb3ce68f59fad49a25be52e52f6a6d00c035d3387bab167b525a1ce35146.png)
 
 Double the *Magic* is taken to a new level with Vegas. Grand Prix Las Vegas is of such an epic size that it will consist of *two* main events rather than one! You can catch all of the action from the first main event starting with Round 1 on the [Twitch *Magic* channel](http://www.twitch.tv/magic) at the following times:
 
@@ -144,7 +144,7 @@ Meanwhile, you can catch all of the action of the second GP Vegas main event fro
 
 Day Two of the *Modern Masters* Weekend main events will see a bit of a shift of where each event will air, so pay attention!
 
-![](http://media.wizards.com/2015/images/daily/GP_City_Chiba.png)
+![](https://i.ormos.uk/29/3d/293d18c802fd4727c5e88caa46cbc5e020c2ca5ccd1e486c597ef6b0d09f47a2.png)
 
 Day Two of Grand Prix Chiba will stream on the [Twitch *Magic*2 channel](http://www.twitch.tv/magic2) (NOTE: that is different from Day One) at the following times:
 
@@ -154,7 +154,7 @@ Day Two of Grand Prix Chiba will stream on the [Twitch *Magic*2 channel](http://
 >  Sunday at 2 a.m. CET  
 >  Sunday at 9 a.m. Local Time (JST)**
 
-![](http://media.wizards.com/2015/images/daily/GP_City_Utrecht.png)
+![](https://i.ormos.uk/92/5c/925c7fb10045c1dac8ad66342112d429a951c942e312bc795fb2b586954b0ba0.png)
 
 Day Two of Grand Prix Utrecht will stream on the Twitch *Magic* channel after the end of Day One of Grand Prix Vegas. This is estimated to be around the following times:
 
@@ -164,7 +164,7 @@ Day Two of Grand Prix Utrecht will stream on the Twitch *Magic* channel after th
 >  Sunday at 10 a.m. Local Time (CET)  
 >  Sunday at 5 p.m. JST**
 
-![](http://media.wizards.com/2015/images/daily/GP_City_LasVegas.png)
+![](https://i.ormos.uk/05/93/0593cb3ce68f59fad49a25be52e52f6a6d00c035d3387bab167b525a1ce35146.png)
 
 Meanwhile, Day Two of Grand Prix Las Vegas will stream on the Twitch *Magic*2 channel after the end of Grand Prix Chiba. This is expected to be around the following times:
 
@@ -178,12 +178,12 @@ As we wind down with the other *Modern Masters* Weekend Grand Prix, you can catc
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/Week5_BracketRed.jpg)
+![](https://i.ormos.uk/38/51/3851a47e4eb9fb47cb8bffdb602eb308ae4f1f37b799123f1f1acf5cdc102d19.jpg)
 
 The [Standard Super League](http://standardsuperleague.com/) continues on the [*Magic* Twitch Channel](http://www.twitch.tv/magic) every Tuesday at 6 p.m. PT/9 p.m. ET/1 a.m. UTC, but this week's a little special as the players head into the *Modern Masters* Weekend home stretch by busting out their Modern Constructed decks for one week only! Don't miss it!
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/openSeriesBanner.png)
+![](https://i.ormos.uk/25/d4/25d4a51630162631b3d35e763644679001aaf0e5d0e56c81d907952488c3900e.png)
 
 And don't miss the latest [StarCityGames.com](http://www.starcitygames.com/) Open Series stop in [Worcester](http://www.starcitygames.com/events/230515_worcester_fact_sheet.html) this weekend, hosted by Patrick Sullivan and Cedric Phillips. Coverage starts Saturday at 7:30 a.m. PT/10:30 a.m. ET/2:30 p.m. UTC, and Day Two begins Sunday at 6 a.m. PT/9 a.m. ET/1 p.m. UTC on the [SCGLive Twitch Channel](http://www.twitch.tv/scglive)!

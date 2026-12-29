@@ -85,7 +85,7 @@ Regardless of the format, you need to find productive ways to live long enough t
 
 Unlike black, or red, or sometimes even white, blue rarely has the ability to flat out destroy creatures. Sometimes blue is fortunate enough to get a card like [Narcolepsy](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcolepsy) that can permanently deal with a top threat for the bargain basement price of ![1 generic mana](/assets/mana/colorless1.svg)![Blue mana](/assets/mana/blue.svg), but cards like [Narcolepsy](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcolepsy) simply don't come along every day for blue. 
 
-![](http://media.wizards.com/images/magic/daily/li/li97_narc.jpg)  
+![](https://i.ormos.uk/00/11/001103021422205a6c176ca020f1c4f83411fec2be67c7fc3e402eaac980a0e6.jpg)
 
 In general, one of the best ways that blue can pick up valuable time is by bouncing creatures.
 
@@ -97,7 +97,7 @@ Sometimes, it's very worth it to spend two, or even three mana to be able to bou
 
 Other times, players are unhappy to spend three, two, or even a single blue mana to be able to bounce a creature with an [Unsummon](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unsummon). Players are sometimes uncomfortable playing [Unsummon](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unsummon) type cards because the time that you gain from bouncing a key permanent is offset by the fact that you lose a physical card to do so. Yes, you gain a lot of time by [Unsummon](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unsummon)ing a creature for the low, low cost of a single blue mana, but if the game is going to go extremely long, being down a spell can be very costly.
 
-![](http://media.wizards.com/images/magic/daily/li/li97_3Cards1.jpg)  
+![](https://i.ormos.uk/da/ad/daadc11f40db647a0c934c08a9a5bb6ba0b9db02630198101cea6002978e46e7.jpg)
 
 In some formats, you have to pay a lot of mana to bounce even a single permanent. While players are happy to spend ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg) on a [Regress](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Regress) in *Rise of the Eldrazi* Limited that can bounce [Ulamog's Crusher](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%27s+Crusher) and permanently deal with [Mammoth Umbra](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mammoth+Umbra), not all formats present such juicy targets to bounce.
 
@@ -117,11 +117,11 @@ If you have the blue to support Æther Adept, then it is going to be a must play
 
 No, Æther Adept is not a "bomb" in the traditional sense of the word, but there are few better ways to pick up time than with this three mana [Unsummon](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unsummon)ing 2/2. Early-mid way through the game, your relative board position will change dramatically the moment your Æther Adept hits the board.
 
-![](http://media.wizards.com/images/magic/daily/li/li97_iuyd534wverxdtfsbd.jpg)  
+![](https://i.ormos.uk/3c/10/3c10d21d3cd4bcd37bff07f92126c7d6d061d74b19cdd651e6ede8473212e3a0.jpg)
 
 While I wouldn't take an Æther Adept over something ridiculously powerful like a Conundrum Sphinx, a [Baneslayer Angel](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel), or a [Fireball](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball), I would have no problem first picking it, and will likely value it in about the same way that I value top removal spells like [Doom Blade](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) or [Lightning Bolt](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt). 
 
-![](http://media.wizards.com/images/magic/daily/li/li97_moreCards1.jpg)  
+![](https://i.ormos.uk/62/89/6289fa4b280af3dafd03cba40cc43bac3bf95fa2a61b21f14d4ca8f4f3374349.jpg)
 
 Getting Ahead
 
@@ -131,7 +131,7 @@ If your opponent is expecting that you will only be able to do one thing on your
 
 If you are behind, Æther Adept will buy you a bunch of time to get back into the game with. If you are ahead, Æther Adept will press your advantage, giving you extra time to make big attacks and forcing your opponent to spend yet another turn casting his or her creature. 
 
-![](http://media.wizards.com/images/magic/daily/li/li97_3Cards2.jpg)  
+![](https://i.ormos.uk/6f/50/6f50eab2e4c37e476deabe914cb8e0f1a0b188d57b73c9023520b350da24fbee.jpg)
 
 During the early-middle stages of the game, a 2/2 body can make a large impact on the board. If you've started out ahead, casting a [Silvercoat Lion](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silvercoat+Lion) and a [Wild Griffin](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Griffin) before your opponent has had the chance to cast anything, and you are able to bounce his or her first creature with an Æther Adept, you are going to be a pretty huge favorite to win. If you are able to throw an [Elite Vanguard](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elite+Vanguard) into that kind of start, things are going to be stacked even further in your favor.
 
@@ -139,7 +139,7 @@ Even if you don't get off to a blazing start that gets topped off with an Æther
 
 Later on, you will likely be able to bounce a higher impact creature (get out of there Ancient Hellkite!) and Æther Adept's 2/2 body can still act as a key roadblock in a close race that you will eventually win with an evasion creature.
 
-![](http://media.wizards.com/images/magic/daily/li/li97_moreCards2.jpg)  
+![](https://i.ormos.uk/06/30/063007e1483151c2cdfdda948200b5bfe876aaf8ba9a68c70af304d54c4c4b93.jpg)
 
 Or, if your race is taking place mainly on the ground, Æther Adept might still become a key attacker late in the game, allowing you to effectively swarm your opponent who was hoping to take over the game with giant green fatties.
 
@@ -147,13 +147,13 @@ Even More Than You Bargained For
 
 While ***Magic** 2011* certainly won't have the same density of powerful Auras as *Rise of the Eldrazi* does, there will still be [Armored Ascension](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armored+Ascension), [Unholy Strength](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unholy+Strength), Volcanic Strength, and even the occasional Primal Cocoon that will allow you to get even more value out of your Æther Adept than you expected to when you first picked it.
 
-![](http://media.wizards.com/images/magic/daily/li/li97_2Cards1.jpg)  
+![](https://i.ormos.uk/2f/10/2f10a1be424d98fbc2e46d2003752bdf94bb04f81c94994979b87fbbb099b3a6.jpg)
 
 Just because it is possible to get a two for one, permanently deal with an Aura, get a 2/2 body *and* pick up extra time by bouncing your opponent's creature, doesn't mean that you should be too greedy with your Æther Adept—at least not in Game 1.
 
 There probably aren't going to be enough Auras in the set to be able to realistically wait for your opponent to cast [Armored Ascension](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armored+Ascension) or whatnot. And even if you did know that your opponent had a good Aura, if you wait too long to cast your Æther Adept you run the risk of losing a lot of equity should the board get too cluttered for the 2/2 body to mean much.
 
-![](http://media.wizards.com/images/magic/daily/li/li97_2Cards2.jpg)  
+![](https://i.ormos.uk/b4/51/b45181d9622a96dca06db42ca9e646f255b7530e90f49c597deddd0b4b56d79c.jpg)
 
 Sure, you should wait to cast your Æther Adept if you have other, better plays to make. Also wait to cast if bouncing your opponent's best creature won't make much of a difference to the board and you are already in a comfortable position. Or if you are already ahead and you know that you would rather have your Æther Adept on hand in case your opponent did something powerful that you need a temporary answer for.
 
@@ -163,7 +163,7 @@ Where It's Best
 
 Æther Adept is at its best in aggressive decks. It doesn't take much imagination to see how great it is to have a curve that goes [Elite Vanguard](https://web.archive.org/web/20100629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elite+Vanguard), Ajani's Pridemage, Æther Adept. 
 
-![](http://media.wizards.com/images/magic/daily/li/li97_ew4asfgnhrjksj5rnh.jpg)  
+![](https://i.ormos.uk/f0/f2/f0f237dcb41293b89385113549fb37ade8cc885f87c922b44a20666366ec2e37.jpg)
 
 Don't get me wrong, Æther Adept still plays a hugely vital role in slower decks, buying you a ton of time and even opening up the possibility that you will be able to put the pressure on early. But if you have an Æther Adept, or two, your deck will suddenly have the ability to put together some of the most (relatively) explosive starts imaginable.
 
@@ -173,7 +173,7 @@ What Type of Mana Do You Need
 
 While you definitely want to have eight or more blue sources for Æther Adept so you will have the ability to somewhat reliably cast it early, there's no shame in playing Æther Adept in a deck that has as few as seven, or even six blue sources.
 
-![](http://media.wizards.com/images/magic/daily/li/li97_1UU.jpg)  
+![](https://i.ormos.uk/46/e6/46e61e644a8b2b91383734931b67dc381ed38c0c1fa0c2e25fc825f3eb7b22e8.jpg)
 
 If, however, your deck is going to be light on blue sources, the value of Æther Adept drops somewhat dramatically. If you are only playing six or seven blue sources, you can look at Æther Adept the same way that you would look at it if it cost five or six mana—it will be very difficult for you to cast it until you get deep into the game.
 

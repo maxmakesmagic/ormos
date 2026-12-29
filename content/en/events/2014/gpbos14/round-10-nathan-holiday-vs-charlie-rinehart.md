@@ -96,7 +96,7 @@ Rinehart put a lethal number of 1/1s on the board thanks to [Ranger of Eos](http
 
 **Nathan Holiday 1 - 1 Charlie Rinehart**
 
-![](http://media.wizards.com/2014/events/gpbos14/r10_rinehart.jpg)
+![](https://i.ormos.uk/40/bb/40bb346e13c6b8c4b4db16b266278db919050c2428562a0eaca2f33538ad5c35.jpg)
 
 *Charlie Rinehart*
 

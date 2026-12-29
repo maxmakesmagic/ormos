@@ -83,7 +83,7 @@ It was convenience that brought the team together, but don't be surprised to see
 
 It didn't slow down the newly formed trio, and a pair of tight games later they had emerged as the only undefeated team. While their hot run didn't continue into Sunday, it was an impressive performance for a group that had never teamed together before.
 
-![](http://media.wizards.com/2017/events/gpcle17/GP_CLE17_Twitter1.jpg)
+![](https://i.ormos.uk/6b/fb/6bfbf17952795fc0415701319cbf2e165f54574d35a82ec05c578cf6cb4072c4.jpg)
 
 * * *
 
@@ -111,12 +111,12 @@ Team tournaments are unique in that they cut to the Top 4 instead of the Top 8, 
 
 After draws on the top two tables, the door was open for several teams to sneak in, and with a pair of key matches happening at the top tables, a pair of fan favorites – Jack and Lucas Kiefer along with teammate Zachary Kiihne, and Luis Scott-Vargas, Pat Cox, and Josh Utter-Leyton – both pulled through in tense final matches to give themselves a shot at the Top 4 and set up a dramatic announcement.
 
-![](http://media.wizards.com/2017/events/gpcle17/GP_CLE17_Cheons.jpg)  
+![](https://i.ormos.uk/e2/4d/e24db5bc051e54c5d5ca3eb50470ecf4e4f74d8896f4d39be23e32dca487e331.jpg)\
 *Not to mention a nod to a certain Paul Cheon* 
 
 In the end, both teams narrowly missed out, finishing in fifth and sixth place. Still, for two teams that started the tournament in the hole, it was an impressive run and a strong finish.
 
-![](http://media.wizards.com/2017/events/gpcle17/GP_CLE17_Kiefers.jpg)
+![](https://i.ormos.uk/41/66/4166220b44da1f12cc06167a1da1b2d9c31585255f45deb29681a4d546558547.jpg)
 
 * * *
 
@@ -132,4 +132,4 @@ Their Top 4 run began with a victory over Nathan Smith, Brandon Ayers, and John 
 
 But would you really expect anyone other than the superstar trio to come out on top? As Jensen used [Drake Haven](https://web.archive.org/web/20170625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drake+Haven) to fly over the top for the final win of the tournament, it was once again the Peach Garden Oath that walked away with the title.
 
-![](http://media.wizards.com/2017/events/gpcle17/GP_CLE17_WinnersTwitter.jpg)
+![](https://i.ormos.uk/82/99/8299b081f89be72c8bbeeab4341b8ccdf27da267374ef7363fb86937437dd1d7.jpg)

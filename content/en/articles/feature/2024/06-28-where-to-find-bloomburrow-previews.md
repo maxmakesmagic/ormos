@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Brew yourself a cup of tea, rally your closest friends, and get ready to venture into *Bloomburrow*. Join Mabel and her fellow courageous critters as they discover what it truly means to be a hero. On July 2, 2024, the story begins [right here on DailyMTG](https://web.archive.org/web/20240628000000/https://magic.wizards.com/en/story)! It'll be one of *Magic*'s sweetest stories yet! Just make sure to steer clear of the fearsome Calamity Beasts.
 
-![Mabel, Heir to Cragflame, art by Aurore Folny](https://media.wizards.com/2024/images/daily/47f9183522.jpg) 
+![Mabel, Heir to Cragflame, art by Aurore Folny](https://i.ormos.uk/7f/e3/7fe35c27694f50826539f4eaeafb060856ad79e3ea11efcc1fb0ff0e781df9a6.jpg)
 
 Mabel, Heir to Cragflame | Art by: [Aurore Folny](https://web.archive.org/web/20240628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Aurore%20Folny%22]) 
 
@@ -71,7 +71,7 @@ Once we close the pages of *Bloomburrow*'s story, we'll kick off previews with t
 
 For the latest information on *Bloomburrow* previews, bookmark this page and check back each day during preview season. The set releases on August 2, 2024, and you can preorder *Bloomburrow* Play Boosters, Collector Boosters, Commander Decks, and more now at [your local game store](https://web.archive.org/web/20240628000000/https://locator.wizards.com/), through online retailers like [Amazon](https://gtly.to/4grc4IiEu), and elsewhere *Magic* products are sold.
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20240628000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/4grc4IiEu) 
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20240628000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/4grc4IiEu)
 
 If you want to see all the previewed cards from the set in one place, check out the [*Bloomburrow* Card Image Gallery](https://web.archive.org/web/20240628000000/https://magic.wizards.com/en/products/bloomburrow/card-image-gallery). We'll update the gallery every morning once previews begin, Monday through Friday, so it'll contain all the cards previewed the previous day (and earlier) but not the day of. We'll also be revealing some commons in the card image gallery throughout preview season, so keep an eye out!
 

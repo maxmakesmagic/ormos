@@ -274,7 +274,7 @@ render_recovery:
 ---
 Valor. Glory. Heroism. 
 
-![](http://media.wizards.com/images/magic/daily/ct/ct263_vqoulglckz.jpg) 
+![](https://i.ormos.uk/17/70/177057e7af944d401d8647528126d2de8be0ae66248e6f1b4d84a629dbe4bee7.jpg)
 
 Battlewise Hoplite | Art by William Murai 
 
@@ -302,7 +302,7 @@ It certainly isn't one of the combos that wipes out everyone else at once (somet
 
 I hear Boros Charm is a pretty neat spell for an army, and Shelter (and the new Gods Willing) can protect Anax and Cymede in a direct attack. Beyond spells that work with Sunforger, Seize the Day finally has a hero to call its own, and cards like Recoup and Reiterate will help load up multiple spells at once when needed. 
 
-![](http://media.wizards.com/images/magic/daily/ct/ct263_jtnubvknwv.jpg) 
+![](https://i.ormos.uk/8f/9f/8f9f0741997e746ef59f1ecc6637b6d82f599f56caddaa95fde79efcedac6f4d.jpg)
 
   
 

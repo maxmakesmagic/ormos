@@ -84,7 +84,7 @@ However, all of this makes creating *Magic* a very interesting challenge. How ca
 
 Fortunately, *Magic* does have a trick up its sleeve: products.
 
-![](https://media.wizards.com/2018/images/daily/QL8DSlt0Hx.png)
+![](https://i.ormos.uk/23/b2/23b223512fbf9280e24ed2c7f8826d5bc44e621a656b3feb5105d1b903f76ed1.png)
 
 Over many years, we have slowly built and adjusted a portfolio of products to try and hit different groups of *Magic* players. And it's never a finished process; we're still experimenting and trying to get things just right.
 
@@ -98,7 +98,7 @@ I'm going to start with a very simple product. Don't worry, we'll dive into some
 
 If you're not familiar with welcome decks, they look like this:
 
-![](https://media.wizards.com/2018/images/daily/7j8Ms7ZlY1.jpg)
+![](https://i.ormos.uk/c7/89/c789a5ecba06700e877bd4110dcefb220e077cf84e2830af8f8b07dce4eaed5a.jpg)
 
 Inside each box is a little insert explaining some basics about *Magic* and, most importantly, two 30-card decks. We distribute these for free, so that your game stores can give them away to new or potential *Magic* players. That way more people can try *Magic*.
 
@@ -128,7 +128,7 @@ Who is the audience for this product? Well, I'll give you a hint: it's in the na
 
 Yes, of course—Commander players! And by golly, there are a lot of you who each year fervently await the release of these:
 
-![](https://media.wizards.com/2017/images/daily/cb1RWpFqD5.png)
+![](https://i.ormos.uk/05/3f/053f06a50174de23df632dbed1fbbe0a58d0605f4afb6c541341a8d3666a4b19.png)
 
 Now, it would naturally follow that our goal is to make these exciting for Commander players, both current and potential.
 
@@ -140,7 +140,7 @@ While the audience is Commander players, only one ring out from Commander are ot
 
 This all makes sense. Commander is generally targeted at non-tournament play.
 
-![Teferi's Protection](https://media.wizards.com/2017/images/daily/c4rd4r7_HZKwaCZ0af.jpg)
+![Teferi's Protection](https://i.ormos.uk/b0/51/b051f3929a784b2eaded9f1b0d07af841337777b0aac6f515a8e235b777ffb56.jpg)
 
 [Teferi's Protection](https://web.archive.org/web/20180118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%27s+Protection) | Art by [Chase Stone](https://web.archive.org/web/20180118000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Chase+Stone%22%5d)
 
@@ -168,7 +168,7 @@ We aren't making the cards to be for Legacy or Vintage, even though they are leg
 
 For a bit over a month, the *Magic* world has been lit ablaze by fevered dreams of crazy Contraptions and combined creatures. Stores and players can't get enough of this wonderfully unusual product:
 
-![](https://media.wizards.com/2018/images/daily/olpVdkVyag.png)
+![](https://i.ormos.uk/fa/b8/fab8ee4348d5c1812438db5adba17534d226e38924b498e0f536d730f01eae66.png)
 
 Though maybe it's surprising to say now, we really had no idea how well *Unstable* would do.
 
@@ -202,7 +202,7 @@ Aspects like having cards for Cube and Commander are just good for a set like th
 
 Despite the wide array of products, one constant in *Magic* is the main line of Standard-legal sets. And right now, that of course is *Rivals of Ixalan*.
 
-![](https://media.wizards.com/2018/images/daily/vjMbAMmZZ1.png)
+![](https://i.ormos.uk/a6/ea/a6ea56d944a5dbdf5e5807ed02dda209053b07bc14d6f4f2daa582ce4427defa.png)
 
 These sets have to try and do the most—and there's a reason we put so much time and care into how we design them! We spend more time on these sets than practically anything else.
 

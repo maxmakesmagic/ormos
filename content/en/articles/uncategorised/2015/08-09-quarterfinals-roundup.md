@@ -66,7 +66,7 @@ Chye Yian Hsiang from Malaysia is playing in his very first Top 8 despite having
 
 His opponent Cheung Lap Chung is also a first-timer and will be playing a mirror match.
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_T8_Chye_Cheung.jpg)  
+![](https://i.ormos.uk/c6/eb/c6eb3528a0f2cd7356b24e1b62908ec4ab6b47f5202ddcdc11cb26e2ba9555b2.jpg)\
 *Chye Yian Hsiang (left) and Cheung Lap Chung (right)*
 
 ### Game One

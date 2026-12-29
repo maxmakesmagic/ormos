@@ -67,7 +67,7 @@ render_recovery:
 ---
 *Khans of Tarkir* is almost upon us, with Prerelease events all this weekend for you to whet your appetite on clan warfare. It's been an exciting few weeks of previews, and the opportunity to share one of the set's biggest cards wasn't lost on me.
 
-![](http://media.wizards.com/2014/images/daily/cardart_cleverimpersonator.jpg)
+![](https://i.ormos.uk/ce/9e/ce9ec5faae197abc83bcb0da153da4727d825f0f4f09c90f8f34ef32dd02630a.jpg)
 
 [Clever Impersonator](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clever+Impersonator) | Art by [Slawomir Maniak](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Slawomir%20Maniak%22])
 
@@ -399,7 +399,7 @@ One of the other questions I asked a few weeks ago was what you were looking for
 
 Below are some of the interesting thoughts that were sent my way. Since I plan to use some of these in some way down the road I don't have much to say about them, but I wanted to affirm even if I don't use your particular thought or decklist, or it wasn't even in direct response to the question of the week, it doesn't mean it fell into the void.
 
-![](http://media.wizards.com/2014/images/daily/cardart_intothevoid.jpg)
+![](https://i.ormos.uk/82/1e/821e3066590fcb84fca6253f312eee3d0f780a7a914f9a68a46b19da8760ba86.jpg)
 
 [Into the Void](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Void) | Art by [Daarken](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Daarken%22])
 

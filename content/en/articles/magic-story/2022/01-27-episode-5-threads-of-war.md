@@ -134,7 +134,7 @@ An icy shudder ran through the Wanderer. There was no time to say anything—no 
 
 The Wanderer screamed, hands shooting to her temples as the device pulsed with energy. The metal wires dug themselves deeper into her flesh, throbbing with power. There was a flash of white, and she felt her mind jump from the compound to the Imperial Palace, where Kyodai wailed in her chamber. It was as if their minds had been united—and the connection meant that Kyodai was in agony, too.
 
-![](https://media.wizards.com/2022/images/daily/sn237sndwy.jpg)
+![](https://i.ormos.uk/17/11/1711b18df61dceeb3429e790538199331cf772bf2166075522985042ca45e232.jpg)
 
 Art by: [Wylie Beckert](https://web.archive.org/web/20220127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Wylie%20Beckert%22%5D)
 
@@ -170,7 +170,7 @@ The Wanderer didn't dare look him in the eyes. She was too afraid he'd see the c
 
 Tamiyo gave a nod of understanding and pressed a finger to the Reality Chip, waiting as the strange wires writhed and shook free of the Wanderer's skin.
 
-![](https://media.wizards.com/2022/images/daily/Ynwe723bsd.jpg)
+![](https://i.ormos.uk/a6/fe/a6fea26d8a673b42f9e1f7b44954ebf68d91538015ae595a2a8245798db96518.jpg)
 
 Art by: [Aurore Folny](https://web.archive.org/web/20220127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Aurore%20Folny%22%5D)
 
@@ -296,7 +296,7 @@ Kaito removed his mask. Himoto folded and refolded like metal paper before shift
 
 He blinked, watching the drone vanish in the crowd. "Making sure we have a backup plan." There was no time to explain—not when the emperor was in danger.
 
-![](https://media.wizards.com/2022/images/daily/On23unDSYU.jpg)
+![](https://i.ormos.uk/72/a6/72a6eb488e891a010f5b71e1cf5680bafaf02459741f8772fde161de92b58b92.jpg)
 
 Art by: [Cristi Balanescu](https://web.archive.org/web/20220127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Cristi%20Balanescu%22%5D)
 
@@ -368,7 +368,7 @@ The fallen bodies of Risona's Uprisers were slumped on the floor. They'd entered
 
 But the Wanderer was not just any Imperial. And unlike Risona, she had trained on more than one plane. Adapting was second nature to the Wanderer now.
 
-![](https://media.wizards.com/2022/images/daily/Kjnw23sdyb.jpg)
+![](https://i.ormos.uk/11/cb/11cbfe1ce8466ef700cc3f6f930422f2fba73dc1bf627865261c6b492d71f45d.jpg)
 
 Art by: [Johan Grenier](https://web.archive.org/web/20220127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Johan%20Grenier%22%5D)
 
@@ -462,7 +462,7 @@ Light-Paws's eyes fluttered. "You can't mean that I. . .?" She couldn't find the
 
 "Kyodai gives her blessing, as do I." The emperor nodded. "You will be my proxy, and rule Kamigawa for as long as I am unable."
 
-![](https://media.wizards.com/2022/images/daily/nSnwWEy82n.jpg)
+![](https://i.ormos.uk/c4/83/c48317461d5b0c360fab2dd87028916c74de9ed1fd011ecbf54b494690cdbe15.jpg)
 
 Art by: [A. M. Sartor](https://web.archive.org/web/20220127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22A.%20M.%20Sartor%22%5D)
 
@@ -556,7 +556,7 @@ Tamiyo's eyes fluttered at the sound of Jin-Gitaxias's voice. She sat up, proces
 
 Frowning, Tamiyo reached for her satchel and pulled out one of her story scrolls. She stared at the parchment, watching as the words flashed with a metallic sheen and morphed into another language entirely. She read the Phyrexian text as if she'd been doing it all her life and felt a strange contentment wash over her.
 
-![Tamiyo's Compleation](https://media.wizards.com/2022/images/daily/DUwebtW623.jpg)
+![Tamiyo's Compleation](https://i.ormos.uk/60/87/6087a6b640803dd6015397baab14f95f9067bde46fef27a64767e70f62308347.jpg)
 
 Tamiyo's Compleation | Art by: [Dominik Mayer](https://web.archive.org/web/20220127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Dominik%20Mayer%22%5D)
 

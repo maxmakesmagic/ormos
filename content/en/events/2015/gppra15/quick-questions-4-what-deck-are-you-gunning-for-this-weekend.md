@@ -56,35 +56,35 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2015/events/gppra15/gppra15_qq_floch.jpg)  
+![](https://i.ormos.uk/d0/82/d08266b81661e5c8a70822f0d99ef71b3f1f42be80cd1c75dc13f51f63a2d6c1.jpg)\
 *Ivan Floch*
 
 **Ivan Floch:** All of them. I don't think I'm especially prepared for any certain deck. I'm trying to have a good chance against everything and a sideboard plan to go with that.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gppra15/gppra15_qq_anteri.jpg)  
+![](https://i.ormos.uk/9d/6b/9d6b5fde586a6daafea07b1d3981a00547ab3c6801ef9cde326a13541ca6ba60.jpg)\
 *Fabrizio Anteri*
 
 **Fabrizio Anteri:** I'm trying to beat the mirror match. My list is a little bigger and more midrange, not as aggressive. So I try to beat the mirror match and have a better match against control game one.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gppra15/gppra15_qq_severin.jpg)  
+![](https://i.ormos.uk/e6/9d/e69d973f3db77e15b90f95b95f4f81a39bbc15117d910d2eea9e6751fbb55436.jpg)\
 *Thoralf Severin*
 
 **Thoralf Severin:** Abzan. Which i do bascially by countering everything they play.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gppra15/gppra15_qq_mengucci.jpg)  
+![](https://i.ormos.uk/a8/2b/a82b002d8d8962e3e4d01c4dd98874ba86f32753128eb4b64c031f86c9146a6a.jpg)\
 *Andrea Mengucci*
 
 **Andrea Mengucci:** The mirror match. I think Abzan Hangerback is the most popular deck and I've tested the mirror a lot. I don't have any secret tech, but I've tested a lot and think that's the deck you need to be able to beat.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gppra15/gppra15_qq_bonde.jpg)  
+![](https://i.ormos.uk/54/3b/543b7812c59c89b20ed51adfc136111aae2c14075314dfee898db9739b081895.jpg)\
 *Michael Bonde*
 
 **Michael Bonde:** I'm trying to beat Hangerback Abzan, by playing Craig Wescoe's Mono-white devotion. It wins by creating a boardstall so your opponent can't attack and then win in the long game.

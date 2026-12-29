@@ -71,7 +71,7 @@ Welcome to the May 2019 State of the Beta! With the 0.15.00.00 game update, we'v
 
 *War of the Spark* was one of the most ambitious sets in *Magic: The Gathering* history, featuring dozens of Planeswalkers and the finale of a story years—or in the case of a certain Elder Dragon, millennia—in the making. We wanted to give players the chance to experience this story while playing *MTG Arena*, and learn more about the Plane of Ravnica and its Planeswalker defenders. With these goals in mind, the May update is bringing a brand-new story-driven event series: *War of the Spark* Chronicles. Every week, we'll be highlighting one of the pivotal moments in the *War of the Spark* story through the events you can play in and the new stained-glass planeswalker card styles you can earn.
 
-![Battlefield Planeswalkers](https://media.wizards.com/2019/images/daily/aI896ENBbg.jpg)
+![Battlefield Planeswalkers](https://i.ormos.uk/24/53/24537027c7432cc3c66d5feafad612eedabbb3b4c2195cbb3fb4e06d030fc796.jpg)
 
 Something else that is new with these events is the reward track. While most of the events in *MTG Arena* allow you to play until a certain number of wins or losses, with these events you can just . . . keep playing! You'll earn rewards based on your total number of wins, and it doesn't matter how many games you play in order to get there. For formats that require a Constructed deck, you'll be able to make changes to your deck without having to start the event over. And while all games will contribute toward daily quest rewards or weekly win bonuses, the event rewards can only be earned once.
 
@@ -79,13 +79,13 @@ And did we mention no entry fee? I'm pretty sure we did, but since it bears repe
 
 Part One will begin with the update on May 23, when war comes to Ravnica.
 
-![Chronicles](https://media.wizards.com/2019/images/daily/cXmtbtCMtb.jpg)
+![Chronicles](https://i.ormos.uk/b3/48/b3485d8028af5c515ae9e1e9af9e8492a226c786646bd4bf20eeadb03e4f7ccb.jpg)
 
 # Mythic Championship Qualifier Weekend
 
 For those of you who finished in the Top 1,000 of Mythic-ranked players in either Limited or Constructed during *Ravnica Allegiance* Season 1 or Season 2, the Qualifier Weekend is just around the corner! If you've logged in recently, you should have seen an in-game notification congratulating you on the achievement, as well as a new badge on your profile page confirming your qualification. This is the important part, so we're going to bold the text for those of you skimming: **If you believe you qualified and did not receive the in-game notification or do not have the profile badge, you need to [contact Customer Support](https://web.archive.org/web/20190516000000/https://mtgarena-support.wizards.com/hc/en-us/requests/new?ticket_form_id=360000022246) *immediately*.** On Saturday, May 25, there will be a special in-game event for Day 1 of play, and you will need that badge in order to participate!
 
-![Mythic Badge](https://media.wizards.com/2019/images/daily/gsswEpB8Bw.jpg)
+![Mythic Badge](https://i.ormos.uk/71/1c/711cbc313014ec2190425ec060fa52642426b5d790af04455cfa048c1163c88f.jpg)
 
 Other important information:
 
@@ -110,11 +110,11 @@ Beyond that... we'll see! We want to monitor how a match clock will impact our b
 
 And to wrap things up, we're happy to announce that with the May update we'll be adding a long-awaited feature: the ability to choose your basic land illustration during deck building. When viewing your Collection or using the deck builder, you'll now be able to select the "Basic Land" filter option to view all the available basic land illustrations in game—and yes, this includes deck building during Draft and Sealed events! This new option also works alongside the other advanced filters, so you'll be able to filter by set and color identity to make your search for the perfect illustration easier. Playing in a *War of the Spark* Sealed event and you want your lands to match? Sure thing!
 
-![Basic Land Sealed](https://media.wizards.com/2019/images/daily/pPoL6DEn7J.jpg)
+![Basic Land Sealed](https://i.ormos.uk/c9/3a/c93a9455ae4fc7050d73c7dbe48a4d909eca61bcef58c644f26211bd1f9765de.jpg)
 
 Please keep in mind that for now, basic lands will only be viewable if you have the Basic Land filter selected on the Advanced Filters page. If you try searching for "Swamp" or "Island" without selecting the basic lands filter first, you won't get any results. And according to our Lawmages, basic lands are treated as their own rarity, which separates them from other land-type cards in the game (this is also why the filter is up by the other card rarities). Selecting the other "Land" filter option will continue to work as it previously has, limiting the results to nonbasic lands and the five default basic land options.
 
-![Basic Land Filter](https://media.wizards.com/2019/images/daily/ROyKXRYk6r.jpg)
+![Basic Land Filter](https://i.ormos.uk/49/8d/498d0970d1fcb7cb396a89c9e4f95bbd7fc22ad3b4f5cc73b3a0c81b926eadf9.jpg)
 
 # Clean-Up Phase
 

@@ -77,7 +77,7 @@ As far as the matchup went, Steve Rubin looked to have the advantage. But he had
 
 But the [Collected Company](https://web.archive.org/web/20160424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) out of Mengucci's deck could create a cascading series of benefits that could just get out of hand. Most of that series included things like [Reflector Mage](https://web.archive.org/web/20160424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage).
 
-![](http://media.wizards.com/2016/events/ptsoi/f_mengucci_rubin.jpg)  
+![](https://i.ormos.uk/ea/3f/ea3f425915110f99bcdece0ae5b4148270411e4373af74b0d39c2459e840c113.jpg)\
 *The final match of the tournament came down to Italy's Andrea Mengucci and Steve Rubin of the United States. Who would take home the title of Pro Tour champion?*
 
 Before the tournament, many thought that Bant Company was the best deck in the format. After having a [proportionally unsuccessful](/en/events/2016/ptsoi/day-2-constructed-metagame-breakdown) showing, and putting only one deck in the Top 8, it was now facing a disadvantaged finals match. Would this be where Andrea Mengucci reasserted the dominance of the deck? Or when a new crop of decks would join Bant Company at the top?
@@ -94,7 +94,7 @@ Then Rubin burst through the ceiling, casting [Secure the Wastes](https://web.ar
 
 Mengucci was fighting back the tides. His mid-combat [Collected Company](https://web.archive.org/web/20160424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) hit another [Bounding Krasis](https://web.archive.org/web/20160424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bounding+Krasis) and a [Reflector Mage](https://web.archive.org/web/20160424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage) to dam the flood as best he could. Another Mage from his hand stopped Gideon attacking at least one more time.
 
-![](http://media.wizards.com/2016/events/ptsoi/f_mengucci.jpg)  
+![](https://i.ormos.uk/0c/d3/0cd34dd7d28ee957d6becf64722396ac4fe2d863b210ce73458b77a2c4314e28.jpg)\
 *Mengucci looked for a way to gain parity against Rubin's board advantages.*
 
 He tried, but he was drowning. [Secure the Wastes](https://web.archive.org/web/20160424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Secure+the+Wastes) had overwhelmed Mengucci. The final attack was six 3/3 Warriors and a 2/3 [Plant](https://web.archive.org/web/20160424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plant) seemingly suiciding themselves into a bunch of trades.
@@ -135,7 +135,7 @@ Rubin attacked in with his Avacyn *before* making a Gideon emblem. He failed to 
 
 Mengucci took advantage and dinged Rubin to 9 life. Rubin was trying to get back his composure. He was clearly rattled by the last play; he inhaled and exhaled strongly a couple times, and composed himself.
 
-![](http://media.wizards.com/2016/events/ptsoi/f_rubin.jpg)  
+![](https://i.ormos.uk/2b/2b/2b2bec1d89f07f375a72398c70248fbe75098d1e86a38eb96b2bea2fe9a3e04f.jpg)\
 *Rubin fought through the fatigue of a three-day blockbuster in a final match that challenged all of his concentration.*
 
 Rubin used [Dromoka's Command](https://web.archive.org/web/20160424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) to make an able-bodied [Hangarback Walker](https://web.archive.org/web/20160424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) fight Avacyn in the middle of her combat. This gave Mengucci pause. He wondered whether it was worth it to save her with a second Avacyn. He decided to do it, then regretted it immediately. The fatigue is real. Mengucci shook his head.
@@ -168,7 +168,7 @@ After he drew the card, Mengucci extended his hand and said strongly, "Steve Rub
 
 On the same weekend as his first Pro Tour feature match, Steve Rubin has won his first Pro Tour.
 
-![](http://media.wizards.com/2016/events/ptsoi/rubinwins.jpg)  
+![](https://i.ormos.uk/20/da/20dac82a9b3b8795b8ab0362cd57b382acd138c30efda85982653555d4fb7621.jpg)\
 *Congratulations to Steve Rubin, Pro Tour* Shadows over Innistrad *Champion!*
 
 <section class="archive-deck" data-deck id="andrea_mengucci_bant_company">

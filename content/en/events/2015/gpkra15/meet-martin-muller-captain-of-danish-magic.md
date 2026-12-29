@@ -56,7 +56,7 @@ Danish Magic has been on a rampage lately. Their team won the World Magic Cup in
   
  I sat down with him fresh from yet another feature match victory and asked him about the sudden success of Danish Magic on the international Magic scene.
 
-![](http://media.wizards.com/2015/events/gpkra15/feature_martin-muller.jpg)  
+![](https://i.ormos.uk/3e/ce/3ece9cad38beb35fd332a8086b0fc48e6a86acf4c795a9464caa97287f2caab5.jpg)\
 *Martin Müller​*
 
 **What is the deal with Danish Magic? How did you become so successful all of a sudden?**
@@ -69,7 +69,7 @@ Historically Danish Magic has had some success at the Pro Tour. In the summer of
  Müller's first Pro Tour was in Valencia in 2014, and since then he has made the money at every Pro Tour he has played. But he has yet to clinch a spot in the top 8 of either a Pro Tour or a Grand Prix. Making the Top 8 here in Kraków would mean a lot the the Dane, who is still in high school back home in Jyllinge, close to Roskilde in Denmark.  
  “Making the Top 8 would mean a lot, because I really think I'm good enough to make it. I have had more success on the Pro Tour than at Grand Prix which feels strange. At Grand Prix I only have a top 16 and a top 64.”
 
-![](http://media.wizards.com/2015/events/ptfrf/r8_muller.jpg)
+![](https://i.ormos.uk/82/ac/82ac2b044871efa4251e0438ecbcf639714f93a5b399088cdf94107a896348a5.jpg)
 
 **How much Magic do you play outside of the Pro Tour and GPs?**
 
@@ -87,7 +87,7 @@ Historically Danish Magic has had some success at the Pro Tour. In the summer of
   
  Lucky perhaps, but in no way not deserving his slot.
 
-![](http://media.wizards.com/2014/events/2014WMC/2014wc_winner.jpg)
+![](https://i.ormos.uk/62/ac/62ac68f73f0ea0e1860248dc8e63073cc51bf1deb09e16f58a720f4b8435a200.jpg)
 
 ### Facts:
 

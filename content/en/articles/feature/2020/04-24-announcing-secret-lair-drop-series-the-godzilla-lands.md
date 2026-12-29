@@ -88,15 +88,15 @@ Now, here's what you'll get with each copy of *Secret Lair Drop Series*: The God
 
 \*\*\[***MTG Arena* redemption**\] is not available in the following regions: China, Hong Kong, Macao, Taiwan, and Vietnam.
 
-![Packaging](https://media.wizards.com/2020/images/daily/u1onBfXbzg.jpg)
+![Packaging](https://i.ormos.uk/e2/9f/e29fa45cd770a3a343924d9bd1e1da0df565643f442994e1f48f29ae5426b0fa.jpg)
 
-![MTG Arena Sleeves](https://media.wizards.com/2020/images/daily/6EZeDFd6pI.jpg)
+![MTG Arena Sleeves](https://i.ormos.uk/e4/36/e436917d93b2226cd03df3dd82071f049fa165788839d0747268d271ff734903.jpg)
 
 * * *
 
 Striking and unique art is at the forefront of the *Secret Lair Drop Series*, and this drop is no exception. So, let's take a closer look at each stunning piece and the art direction that helped these talented artists do justice to the King of Monsters.
 
-![SL2 Godzilla Plains](https://media.wizards.com/2020/images/daily/tIwijsvHSr.jpg)
+![SL2 Godzilla Plains](https://i.ormos.uk/15/46/1546e055abe505644b1541380b995d02fabc43cf9767d615e6446e1b6788f733.jpg)
 
 **Color**: Land associated with white mana  
 **Location**: Grassy plains  
@@ -104,7 +104,7 @@ Striking and unique art is at the forefront of the *Secret Lair Drop Series*, an
 **Focus**: The plains landscape  
 **Mood**: Rolling, lush, beautiful
 
-![SL2 Godzilla Island](https://media.wizards.com/2020/images/daily/v7VvKd4N9o.jpg)
+![SL2 Godzilla Island](https://i.ormos.uk/6d/fb/6dfb9fc2e9d4d2563f0bf13be2066c271e2898fd460ef00c991a51506bc0594d.jpg)
 
 **Color**: Land associated with blue mana  
 **Location**: Island or coastline area  
@@ -112,7 +112,7 @@ Striking and unique art is at the forefront of the *Secret Lair Drop Series*, an
 **Focus**: The island or coastline  
 **Mood**: A beautiful place being drowned in waves
 
-![SL2 Godzilla Swamp](https://media.wizards.com/2020/images/daily/ZnX4YhuKmV.jpg)
+![SL2 Godzilla Swamp](https://i.ormos.uk/2e/ad/2eadfb8ce7d1a39f3237afdfdd8893a01871e6352ea0e08c27d27cfd37e805dc.jpg)
 
 **Color**: Land associated with black mana  
 **Location**: Swamp  
@@ -120,7 +120,7 @@ Striking and unique art is at the forefront of the *Secret Lair Drop Series*, an
 **Focus**: The swamp landscape  
 **Mood**: A mysterious, murky swamp that hides many secrets
 
-![SL2 Godzilla Mountain](https://media.wizards.com/2020/images/daily/POGc9oCmSd.jpg)
+![SL2 Godzilla Mountain](https://i.ormos.uk/83/5e/835e33654aa81e7f2004aa15c2af178107817d55a8ac5331f26d8f11c29e85be.jpg)
 
 **Color**: Land associated with red mana  
 **Location**: Mountains  
@@ -128,7 +128,7 @@ Striking and unique art is at the forefront of the *Secret Lair Drop Series*, an
 **Focus**: The mountain peak  
 **Mood**: Steep, treacherous, dangerous
 
-![SL2 Godzilla Forest](https://media.wizards.com/2020/images/daily/vOdkoiRC5q.jpg)
+![SL2 Godzilla Forest](https://i.ormos.uk/3d/15/3d153a669c33c44902488a6a54f7259eb12756e1bd9f7c9a095e6ea87070153c.jpg)
 
 **Color**: Land associated with green mana  
 **Location**: Forest  

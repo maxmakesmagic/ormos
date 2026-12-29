@@ -65,7 +65,7 @@ render_recovery:
 
 "That's good for me," Ihlenfeldt quipped. Even though his Mardu Vehicles deck seemed hopelessly wrong for this tournament, his matchup against Manfield's Sultai Energy wasn't quite as bad as some others. Team Genesis's Sultai Energy deck was meant to prey on the Temur decks going bigger and bigger. Matching up against another aggro/midrange strategy takes out some of the deck's inherent advantages.
 
-![](https://media.wizards.com/2017/events/ptxln/PTIxalan-20171105-3014.jpg)  
+![](https://i.ormos.uk/98/d9/98d9428def1bc886193d0ae996a8dcc181e22914f0f5df1e761c27c5e057bd62.jpg)\
 *Seth Manfield (left) and Samuel Ihlenfeldt (right) had fantastic weekends in Albuquerque.*
 
 And surely Ihlenfeldt would take any leg up he could get. If I were up against a former World Champion and four-time Pro Tour Top 8 player in the highest stress environment I'd ever been thrust into, I'd at least take a favorable matchup.
@@ -80,7 +80,7 @@ Manfield was on the play. In his first few turns he made two [Longtusk Cub](http
 
 He turned all his creatures sideways. But like Manfield had been saying all weekend, people get surprised by [Blossoming Defense](https://web.archive.org/web/20171105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blossoming+Defense). Before blockers, Manfield protected his potential [Longtusk Cub](https://web.archive.org/web/20171105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longtusk+Cub) blocker, then safely used energy to pump it up, avoiding the possibility of a [Walking Ballista](https://web.archive.org/web/20171105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Ballista) blowout. The Cub ate a Dwarf in one gulp.
 
-![](https://media.wizards.com/2017/events/ptxln/PTIxalan-20171105-3041.jpg)  
+![](https://i.ormos.uk/d7/2f/d72f99d8d7993998c7f3075e3c080165b1b7de9c151d6daa8b67cacb6e4504b1.jpg)\
 *Samuel Ihlenfeldt never let the pressure of the moment dampen his enthusiasm.*
 
 "I got this," Ihlenfeldt said to himself—trying to recover from the attack step. He was of course referring to his socks. This weekend Ihlenfeldt wore socks with dinosaurs on them. The socks read "You got this." They were his motivational tool.
@@ -107,7 +107,7 @@ But remember that whole "3/3 [Walking Ballista](https://web.archive.org/web/2017
 
 There was a tough decision impending for Manfield between Games 2 and 3. It was the first opportunity to sideboard, and right up until he walked in the feature match area, he had been fighting with Genesis teammate (and No. 5–ranked) Brad Nelson on a drastic sideboarding disagreement.
 
-![](https://media.wizards.com/2017/events/ptxln/PTIxalan-20171105-3042.jpg)  
+![](https://i.ormos.uk/26/d1/26d148aa219c0292ca58c83a8f30412adeb308ccbbc1d1a2d122c08fb16a9a33.jpg)\
 *Seth Manfield was all business in the semifinals of Pro Tour* Ixalan*.*
 
 Nelson was advocating for taking out all the [Rogue Refiner](https://web.archive.org/web/20171105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rogue+Refiner)s, while Manfield thought was a terrible idea. Nelson said that post-sideboarding was all about staying low to the ground, and not getting caught up in trying to grind—because Vehicles could out-grind you. Manfield thought that was crazy, simply crazy.
@@ -128,7 +128,7 @@ Manfield spent his early turns with [Attune with Aether](https://web.archive.org
 
 Manfield made more energy with [Attune with Aether](https://web.archive.org/web/20171105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Attune+with+Aether), then used it all up to make his Cub a 10/10. He pushed the giant Cat into the red zone. Ihlenfeldt looked at his hand and his board and knew it was over.
 
-![](https://media.wizards.com/2017/events/ptxln/PTIxalan-20171105-3065.jpg)  
+![](https://i.ormos.uk/33/f0/33f0f4a8dcf794082b801ab2a5afbdf7242df8398adeb1053138aadde259520f.jpg)\
 *Samuel Ihlenfeldt (right) was all smiles despite losing to Seth Manfield (left), happy to have found such success in his first Pro Tour.*
 
 "Yeah. Way to go, man!" Ihlenfeldt said enthusiastically. "Your deck is sweet. Seriously, your deck is awesome," he said as he shook Manfield's hand.

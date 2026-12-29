@@ -62,7 +62,7 @@ render_recovery: []
 ---
 *Murders at Karlov Manor* launched of February 6 on *MTG Arena*, and now is your opportunity to flex your Limited format skill for up to $2,000 in winnings and an invitation to the April Qualifier Weekend!
 
-![](https://media.wizards.com/2024/images/daily/arenaopen_mkm_1920x1080.jpg)
+![](https://i.ormos.uk/be/72/be72bc5423642e66107bd6bf4bfe9bda931ec289a74cf082af4c86200688e8ec.jpg)
 
 Lamplight Phoenix | Art by: [Ryan Pancoast](https://web.archive.org/web/20240219000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Ryan+Pancoast%22%5d) 
 
@@ -98,7 +98,7 @@ You may enter Day 1 events as many times as you like, but you can only claim one
 *   **Rewards**:
     *   Entry reward: Warleader's Call sleeve
 
-![Warleader's Call sleeve, art by Aldo Dominguez](https://media.wizards.com/2024/images/daily/sleeve_mkm_warleaders_call_aldo_dominguez.png) 
+![Warleader's Call sleeve, art by Aldo Dominguez](https://i.ormos.uk/ab/f1/abf1205324798039fcd14f9ab1aff644a53de62d4135841c7592b0b456fa0005.png)
 
 Day 1  
 *Murders at Karlov Manor* Sealed  

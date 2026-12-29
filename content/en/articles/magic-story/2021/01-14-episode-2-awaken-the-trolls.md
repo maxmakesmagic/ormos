@@ -89,7 +89,7 @@ render_recovery: []
 ---
 In the bottom of the longship of Cosima, Kaya lay back and watched the night sky above drift by. It was all she could really do; there were no oars on the ship, no rudder. As soon as she had stepped on board, it had lurched suddenly away from the docks, and she understood that when Alrund had told her the ship "would carry her where she needed to go," he hadn't meant she'd have any choice in the matter. Nothing to be done about it, then, except to lay back and think.
 
-![Mistgate Pathway](https://media.wizards.com/2020/images/daily/cardart_KHM_Mistgate-Pathway.jpg)
+![Mistgate Pathway](https://i.ormos.uk/bf/74/bf74cd9e048e75736d5e126db7c5dd49794b1d693e16a32166649a156deefb77.jpg)
 
 Mistgate Pathway | Art by: [Yeong-Hao Han](https://web.archive.org/web/20210114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Yeong-Hao%20Han%22%5D)
 
@@ -125,7 +125,7 @@ Around the stone, four trolls stepped out from the shadows, bigger than any in t
 
 "Friends," he said, in a low, sonorous voice. "You know my many names. I am called Trickster by some, Ruse-Forger by others. Some have called me the Prince of Mischief, some the God of Lies. All know me as Valki, and my first gift to you, the gift of languages, is free. Hear my words; understand them. What I have to tell you is of grave importance."
 
-![Valki, God of Lies](https://media.wizards.com/2020/images/daily/cardart_KHM-valki-god-of-lies.jpg)
+![Valki, God of Lies](https://i.ormos.uk/1c/2a/1c2a6a6152995fe5f70e3938e1b1f0af061dc6e9a41bea015688b8da96aa9ee8.jpg)
 
 Valki, God of Lies | Art by: [Yongjae Choi](https://web.archive.org/web/20210114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Yongjae%20Choi%22%5D)
 
@@ -145,7 +145,7 @@ She blew gently toward Valki, little motes of white light exiting her pursed lip
 
 *Bad idea*, thought Kaya. But, then again, how good had any of her ideas turned out to be so far? She stepped out from behind her tree. "Probably thought you could get away with a sloppy illusion, right?" said Kaya. "Dumb trolls won't know the difference. Bad luck for you, Tibalt."
 
-![Tibalt, Cosmic Impostor](https://media.wizards.com/2020/images/daily/cardart_KHM-tibalt-cosmic-imposter.jpg)
+![Tibalt, Cosmic Impostor](https://i.ormos.uk/48/25/482500f875133eb2960a055f544d5d3caff579c042e0ba6fc27750b153fb4007.jpg)
 
 Tibalt, Cosmic Impostor | Art by: [Yongjae Choi](https://web.archive.org/web/20210114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Yongjae%20Choi%22%5D)
 
@@ -193,7 +193,7 @@ He held two fingers to his mouth, then, and gave the loudest, most shrill whistl
 
 A rumbling underfoot cut her off, and the hill closest to Tibalt got about a foot taller. His grin climbed a few inches, too.
 
-![Card name not yet previewed](https://media.wizards.com/2020/images/daily/c4rd4r7_Yue82yDsaP.jpg)
+![Card name not yet previewed](https://i.ormos.uk/de/7d/de7df40c95db16ae7883e0c4011f6600a9452863455db3574ddf733626ff685c.jpg)
 
 Art by: [Simon Dominic](https://web.archive.org/web/20210114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Simon%20Dominic%22%5D)
 

@@ -50,7 +50,7 @@ The Standard hits kept on rolling through the Top 8. The quarterfinals finished 
 
 Ryan Scullin came out fast and furious like Paul Walker, with an unanswered [Seeker of the Way](https://web.archive.org/web/20141201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way) and an unanswered [Goblin Rabblemaster](https://web.archive.org/web/20141201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster). Not to mention, he drew the perfect Mountain on his fourth turn to make his [Chained to the Rocks](https://web.archive.org/web/20141201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chained+to+the+Rocks) live. It went on Jeremy Frye's [Courser of Kruphix](https://web.archive.org/web/20141201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix), and before attacks he cast a second Rabblemaster.
 
-![](http://media.wizards.com/2014/events/gpsna14/SF%20-%20Scullin.jpg)
+![](https://i.ormos.uk/61/a0/61a0120bbaa6a97d148dce6bdcf3f4738771054a4a93f4da1dba77faecc84626.jpg)
 
 *Ryan Scullin*
 
@@ -64,7 +64,7 @@ The second game was a lot slower than the first. Scullin's first play was a turn
 
 Frye tried to stop the assault with a [Stormbreath Dragon](https://web.archive.org/web/20141201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) and killed the Butcher. But a next-turn [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20141201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan%2C+the+Dragonspeaker) from Scullin took out the Dragon and a second, foily Butcher along with the Gobbos continued to follow Scullin's attack orders.
 
-![](http://media.wizards.com/2014/events/gpsna14/SF%20-%20Frye.jpg)
+![](https://i.ormos.uk/36/66/3666d871f2e9868d3de83bd09b25cc6a66cc2d882de3aafe6bbbde3fcc312d8e.jpg)
 
 *Jeremy Frye*
 
@@ -82,7 +82,7 @@ On Frye's end step, Scullin burned out the Phoenix. Though it returned as a morp
 
 Orry Swift came out screaming, just like he had done in the quarterfinals. [Battlewise Hoplite](https://web.archive.org/web/20141201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlewise+Hoplite), which gained an [Ordeal of Thassa](https://web.archive.org/web/20141201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Thassa), was being aided by [Hero of Iroas](https://web.archive.org/web/20141201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Iroas) and started tussling. Albert Ake set up his defense grid and acceleration matrix—the [Sylvan Caryatid](https://web.archive.org/web/20141201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) and a [Courser of Kruphix](https://web.archive.org/web/20141201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix)—but a second [Ordeal of Thassa](https://web.archive.org/web/20141201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Thassa) meant he was going to be dreadfully behind in cards and in life by the time he could get online.
 
-![](http://media.wizards.com/2014/events/gpsna14/SF%20-Ake.jpg)
+![](https://i.ormos.uk/dc/5a/dc5ac6932e70f79393fb2ef1bc1e6aa34ee98219f2d87ca5ecbf508356953607.jpg)
 
 *Albert Ake*
 
@@ -100,7 +100,7 @@ Ake felt safe attacking into the Hopper after casting a [Whip of Erebos](https:/
 
 But, if you've got cards, make em' count. A [Murderous Cut](https://web.archive.org/web/20141201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut) killed Swift's first threat, and a [Reclamation Sage](https://web.archive.org/web/20141201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reclamation+Sage) neutered the second. The Zombies (and now the Sage) kept coming and the scores became 8-5 in Ake's favor. He had mounted quite the offense. A post-combat [Ashiok, Nightmare Weaver](https://web.archive.org/web/20141201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashiok%2C+Nightmare+Weaver) didn't find a blocker, but milled all the same. Thanks to an [Ordeal of Thassa](https://web.archive.org/web/20141201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Thassa) draw, Swift defensed up—casting two [Favored Hoplite](https://web.archive.org/web/20141201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Favored+Hoplite)s and a [Hero of Iroas](https://web.archive.org/web/20141201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Iroas), all but emptying his hand.
 
-![](http://media.wizards.com/2014/events/gpsna14/SF%20-%20Swift.jpg)
+![](https://i.ormos.uk/8a/0c/8a0ce68c6cef2d9452aafd7230ca17c65ce188354bfade17d96834e531d1fc2c.jpg)
 
 *Orry Swift*
 

@@ -195,7 +195,7 @@ render_recovery:
 ---
 The inaugural [World **Magic** Cup](/en/events/2012/wmc12/chinese-taipei-claims-first-world-magic-cup) is in the books and Chinese Taipei are our first champions. Huzzah for them!
 
-![](http://media.wizards.com/images/magic/daily/td/td209_taipei.jpg) 
+![](https://i.ormos.uk/78/ae/78ae72793963524338ed164667b707bb6002af2d2bf9a8f6aa34279571227787.jpg)
 
 *Paul Renie, Yu Min Yang, Tzu-Ching Kuo, Tung-Yi Cheng* 
 
@@ -274,7 +274,7 @@ Let's start with the deck I thought was most exciting:
 
 Hayne's teammate Lucas Siow did an expansive [deck tech](/en/events/2012/wmc12/video-deck-tech-blue-green-delver-with-lucas-siow) with [Brian David-Marshall](https://web.archive.org/web/20130427074211/http://www.wizards.com/magic/magazine/archive.aspx?author=brian%20david-marshall) on this deck and you could almost see BDM jumping out of his socks with every question. I know from firsthand experience that the Pro Tour Historian's all-time favorite deck was an aggressive tempo deck we made almost ten years ago, and the green-blue features that deck's signature—and one of Brian's favorite—cards, Quirion Dryad! Since the days of Miracle Grow, Quirion Dryad has lived and thrived on playing with a lot of cheap blue deck manipulation... and neither Miracle Grow nor BDM's old fave ever had access to Gitaxian Probe.
 
-![](http://media.wizards.com/images/magic/daily/td/td209_quirion_dryad.jpg) 
+![](https://i.ormos.uk/b3/45/b345646250742aed8203fffdd01fb0339b3856fc7473f331d0d3ee352bc455c6.jpg)
 
   
 
@@ -369,7 +369,7 @@ Deck.
 
 Sleep.
 
-![](http://media.wizards.com/images/magic/daily/td/td209_sleep.jpg) 
+![](https://i.ormos.uk/b5/00/b500afde1aa62ba719fa73e6a04dfd1a0fd1b10dc8c6ffb8f80be31f3e12bad0.jpg)
 
   
 
@@ -459,7 +459,7 @@ The mix of cards like Apostle's Blessing and various pump spells give Infect a k
 
 Of the many buff spells, two stand out as most important: Rancor and Wild Defiance.
 
-![](http://media.wizards.com/images/magic/daily/td/td209_rancor.jpg) 
+![](https://i.ormos.uk/5b/c7/5bc7ef1878bb4b9f3adf241b4368fb552244646d3437c81576f82fac4ca9007e.jpg)
 
   
 
@@ -552,7 +552,7 @@ Jaoa played four Razorverge Thickets and four Gavony Townships... but didn't nec
 
 This deck needs a critical mass of basic Forests to make Arbor Elf work, with Arbor Elf, Avacyn's Pilgrim, Birds of Paradise, and Llanowar Elves all holding hands to ramp into turn-two Elvish Archdruid.
 
-![](http://media.wizards.com/images/magic/daily/td/td209_lanowar_elves.jpg) 
+![](https://i.ormos.uk/3a/37/3a373a97879960950808e75cd3f18a2cfbab4aca8214020b5e1008a2f03581f9.jpg)
 
   
 
@@ -658,7 +658,7 @@ Jung Ga Ram played a Mono-Black build. Is Mono-Black the only Trading Post you c
 
 Three biggies that black has that others don't are (1) Curse of Death's Hold, (2) Mutilate, and (3) Griselbrand.
 
-![](http://media.wizards.com/images/magic/daily/td/td209_black_bombs.jpg) 
+![](https://i.ormos.uk/82/cd/82cd1c2365d3e2ac3ee68199a8e4110b93b528c003887334191452127e2549b2.jpg)
 
   
 

@@ -58,7 +58,7 @@ These two actually have a lot in common, but are on opposite ends of their caree
 
 JC has just begun to consider what a life of *Magic* would entail, but Rietzl decided long ago that he would always be half-in, half-out. Rietzl said he’s always been a long-term planner, and that traveling lifestyle wouldn’t line up with what he wanted out of life. Additionally, he said something that echoed what [Neal Oliver said yesterday](/en/events/2016/gpalb16/neal-oliver-transforming-himself-and-the-community). He said that playing *Magic* competitively is inherently self-centered. “You have to be; you have to be concerned with *your* results in *your* game.” And that troubled him a bit on a macrocosmic level.
 
-![](http://media.wizards.com/2016/events/gpalb16/rd14_fm_hero_Rietzl.jpg)
+![](https://i.ormos.uk/a7/99/a7991270c9508b3c336456ea527254245179893f4ff3c350bdf7c77822fbe372.jpg)
 
 “I worry that I’m self-centered sometimes. Like, yesterday, Matt \[Sperling\] asked how I finished up. I told him how I did, and a story and all, and then I didn’t ask him about himself. It just didn’t come to my mind.” To anyone who’s interacted with Rietzl would know that his personal fear is misplaced, but he thinks it’s justified. Maybe on the grand scale it is. Rietzl worried that shaping his life around the tournament might have increased those effects. Neal Oliver made apparent how he avoids that pratfall while engaging positively in the game. But Rietzl has his own way.
 
@@ -70,7 +70,7 @@ And in the first game, boy did Rietzl stumble. Tao was on a tear. He used [Reckl
 
 Rietzl had nothing. His three land were lonely, and were looking for friends.
 
-![](http://media.wizards.com/2016/events/gpalb16/rd14_fm_Tao.jpg)
+![](https://i.ormos.uk/1a/6f/1a6ff20758e253e2764c8ad0fe23646b187ac260ccfc674d4b5c1b80e85b20e7.jpg)
 
 Rietzl couldn’t get any offense mounted. After missing his fourth land drop, he cast what he hoped to be a board stabilizer, Olivia Mobilized for War. Tao casually cast [Deny Existence](https://web.archive.org/web/20160418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deny+Existence) then followed up with Startled Awake—threatening to end the game in short order. Rietzl thought about continuing to play, then decided he wanted to start the game anew. He scooped up the cards.
 
@@ -88,7 +88,7 @@ And again, Tao made him pay for it.
 
 As he walked away from the table, he joked to Ben Seck, “Went to a GP, lost a win-and-in three times in a row. At least I’m famous.”
 
-![](http://media.wizards.com/2016/events/gpalb16/rd14_fm_Tao-and-Rietzl.jpg)
+![](https://i.ormos.uk/d3/cb/d3cbaae52cb15b87d14b7c243833649dba58e4826e502bbd699d5a1fba540165.jpg)
 
 Jiachen Tao was happy with the result, if not the process. He was well on his way to securing his first Grand Prix Top 8. Tao has his whole *Magic* career ahead of him. And there’s tons of change he can choose to make going forward. Whether he sticks to his workaday guns or chooses a lifestyle more centered around the community, words of wisdom like both Neal Oliver’s and Paul Rietzl’s serve as amazing guides.
 

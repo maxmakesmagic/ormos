@@ -57,7 +57,7 @@ Murakami thought he was doing fine when he managed to resolve both [Counterbalan
 
 Using [Lion's Eye Diamond](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lion%27s+Eye+Diamond) to check the top card of Murakami's deck, Thiele decided to go for the combo when [Monastery Mentor](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Mentor) was revealed. This meant that every spell in his deck could resolve without contest.
 
-![](http://media.wizards.com/2015/events/gpkyo15/SF_kaiVSmurakami_EN.jpg)
+![](https://i.ormos.uk/0c/02/0c0211a23fe66f2ee39389f0c27e8c1cf7ebb910915492f3ed61371c47f7c8d6.jpg)
 
 The first [Lion's Eye Diamond](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lion%27s+Eye+Diamond) resolved, followed by the second one. [Cabal Therapy](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) forced Murakami to lose [Force of Will](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will), paving the way for [Dig Through Time](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time).
 
@@ -65,7 +65,7 @@ The [Infernal Tutor](https://web.archive.org/web/20150419000000/http://gatherer.
 
 Thiele started to fan out his entire graveyard and Murakami decided it was better to scoop things up and save time. There was no way Thiele could fizzle out.
 
-![](http://media.wizards.com/2015/events/gpkyo15/SF_kai_EN.jpg)  
+![](https://i.ormos.uk/ae/4e/ae4e433290f9a3eef62bcfb1864a2009540a3fef296a1f147769bd57777b718c.jpg)\
 *Kai Thiele punches past [Counterbalance](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance) to take Game One.* 
 
 **Kai Thiele 1 – Kazuya Murakami 0** 
@@ -80,7 +80,7 @@ Thiele tested the waters with [Lotus Petal](https://web.archive.org/web/20150419
 
 [Meddling Mage](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage), meddling with [Infernal Tutor](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infernal+Tutor), seemed to be the final nail in the coffin. Even though he had K[rosan Grip](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=rosan+Grip) to remove [Counterbalance](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance), he had no way to deal with "Chris Pikula".
 
-![](http://media.wizards.com/2015/events/gpkyo15/SF_murakami_EN.jpg)  
+![](https://i.ormos.uk/9d/7d/9d7d859bbea6888706fb0d8f44d8c7deaf61c7c2382a1371f036afd2f5fdd313.jpg)\
 *Kazuya Murakami disrupts his opponent with [Grafdigger's Cage](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grafdigger%27s+Cage), [Counterbalance](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance), and [Meddling Mage](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage).* 
 
 **Kai Thiele 1 – Kazuya Murakami 1** 

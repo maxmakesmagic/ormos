@@ -77,7 +77,7 @@ And what little action he had, the [Pack Rat](https://web.archive.org/web/201404
 
 Ochoa led off the second game with a a first-turn Thoughtseize, eliciting a "Shoot!" from Arcuni who revealed a hand with [Gladecover Scout](https://web.archive.org/web/20140421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gladecover+Scout), [Voice of Resurgence](https://web.archive.org/web/20140421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence), [Madcap Skills](https://web.archive.org/web/20140421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Madcap+Skills), and lands. He discarded the [Voice of Resurgence](https://web.archive.org/web/20140421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence), passing to Arcuni who led with [Temple of Plenty](https://web.archive.org/web/20140421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Plenty), keeping his card from the scry on top. Ochoa followed suit with [Temple of Malice](https://web.archive.org/web/20140421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Malice), seeing and leaving [Pack Rat](https://web.archive.org/web/20140421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat). Arcuni's [Gladecover Scout](https://web.archive.org/web/20140421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gladecover+Scout) entered play on the next turn. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/r13_arcuni.jpg)
+![](https://i.ormos.uk/09/b7/09b7be1295bdd733b8679dff4c9b971e8beca0133d785ab5e84c29cbe0300bd1.jpg)
 
 *Philip Arcuni* 
 

@@ -58,7 +58,7 @@ At Table 80, No. 1 Owen Turtenwald faced down Michael Rothkopf for a spot in Day
 
 A [Siege Rhino](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) from Turtenwald then swung the life totals to 24-14 in his favor, and [Rakshasa's Secret](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakshasa%27s+Secret) took care of the [Jeskai Charm](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Charm) and [Force Away](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Away) in Rothkopf's hand, leaving him hellbent. Turtenwald's [Smite the Monstrous](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smite+the+Monstrous) smote a [Glacial Stalker](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Stalker), and a few attacks later his 3/5 [Salt Road Patrol](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Salt+Road+Patrol) had won him Game 1.
 
-![](http://media.wizards.com/2014/events/gpbal15/round-9-turtenwald.jpg)
+![](https://i.ormos.uk/0f/92/0f925020d8c0e8c785fb064cfcce6211bb9ffb26c04206d879981259978c49ae.jpg)
 
  *Owen Turtenwald's Abzan outlast creatures endured an onslaught of raiding Jeskai Warriors to win Game 1.* 
 
@@ -88,7 +88,7 @@ A [Murderous Cut](https://web.archive.org/web/20141214000000/https://gatherer.wi
 
 While all this was going on, Grand Prix Salt Lake City 2014 Top 8 quarterfinalist Jamie Parke was slogging through two long, drawn-out games against Josh Davis. After Parke took Game 1, he was forced into the tank after Davis cast [Rush of Battle](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rush+of+Battle), threatening tons of damage and tons of lifegain with his [Ponyback Brigade](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponyback+Brigade), three Goblin tokens, [Timely Hordemate](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timely+Hordemate), [Chief of the Scale](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chief+of+the+Scale), and [Kin-Tree Warden](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kin-Tree+Warden).
 
-![](http://media.wizards.com/2014/events/gpbal15/round-9-parke.jpg)
+![](https://i.ormos.uk/d0/e4/d0e4388449f8602f7a942ef09458202e0c0f1affd4fcde70423f6a4b08ee1915.jpg)
 
  *Jamie Parke, survives a frightening [Rush of Battle](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rush+of+Battle) before his [High Sentinels of Arashin](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Sentinels+of+Arashin) carry him to victoroy.* 
 

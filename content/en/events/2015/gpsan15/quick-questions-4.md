@@ -54,22 +54,22 @@ render_recovery: []
 ---
 **If you could be any planeswalker, who would you be?**
 
-![](http://media.wizards.com/2015/events/gpsan15/gpsan15_qq_edel.jpg)  
+![](https://i.ormos.uk/5e/f2/5ef2c9340fd177be33826407c75753d04f79ac89169a47ea97154d6df4d51d22.jpg)\
 *Willy Edel*
 
 **Willy Edel:** Nicol Bolas.
 
-![](http://media.wizards.com/2015/events/gpsan15/gpsan15_qq_navas.jpg)  
+![](https://i.ormos.uk/7d/87/7d87a26d17b9cf7c02be1e0fade484df4c4f87a1a8cc878e6e9aa250e0d26e51.jpg)\
 *Luis Navas*
 
 **Luis Navas:** Chandra! Burn Baby Burn.
 
-![](http://media.wizards.com/2015/events/gpsan15/gpsan15_qq_cortez.jpg)  
+![](https://i.ormos.uk/f4/a9/f4a96ed420bab6f5ad50271d141baa84c91121b0cada25859bd10ee85c227dca.jpg)\
 *Paulo Cortez*
 
 **Paulo Cortez:** Jace, because I like blue.
 
-![](http://media.wizards.com/2015/events/gpsan15/gpsan15_qq_wescoe.jpg)  
+![](https://i.ormos.uk/57/0d/570df5a2f29a5f5479e6c6911e555809074b1cc68cfc58dc9e79e2357917b66e.jpg)\
 *Craig Wescoe*
 
 **Craig Wescoe:** Ajani. I have a thing for cats.

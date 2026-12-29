@@ -80,7 +80,7 @@ Starting this weekend at your *Aether Revolt* [Prerelease](https://web.archive.o
 
 You can check out the [exclusive cards found in these decks here](/en/articles/feature/2017/01-05-exclusive-cards-in-the-aether-revolt-planeswalker-decks). Enjoy!
 
-![Ajani, Valiant Protector](http://media.wizards.com/2016/images/daily/cardart_AER_PW_Ajani-Valiant-Protector.jpg)
+![Ajani, Valiant Protector](https://i.ormos.uk/a2/51/a251d79eb9fa41b45ab62d85f0997c0314af7152c27dcc63c82ff6b7e3d9b8dc.jpg)
 
 [Ajani, Valiant Protector](https://web.archive.org/web/20170111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%2C+Valiant+Protector) | Art by [Anna Steinbauer](https://web.archive.org/web/20170111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Anna+Steinbauer%22%5d)
 
@@ -155,7 +155,7 @@ You can check out the [exclusive cards found in these decks here](/en/articles/f
 </div>
 </section>
 
-![Tezzeret, Master of Metal](http://media.wizards.com/2016/images/daily/cardart_AER_PW_Tezzeret-Master-of-Metal.jpg)
+![Tezzeret, Master of Metal](https://i.ormos.uk/47/85/4785d9b1242999ef0bda9a1ae70c35198e3aa971739b53fa83b4df31c1c2b3a1.jpg)
 
 [Tezzeret, Master of Metal](https://web.archive.org/web/20170111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tezzeret%2C+Master+of+Metal) | Art by [Tyler Jacobson](https://web.archive.org/web/20170111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Tyler+Jacobson%22%5d)
 

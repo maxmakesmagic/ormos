@@ -92,7 +92,7 @@ One day, I made the following card: "Creatures you control with power 4 or great
 
 I've had many cards killed over the years because of rules issues. (Some of which I later put into silver-border sets where we're a little laxer with our rules—I'm a bit more of a laid-back *un*-rules manager.) You often don't see the problem coming because it concerns some little subsection of the rules that you're not aware of. This problem is particularly true when you mess with virgin design space that the rules haven't had to handle before. The rules manager works hard to add new rules, but the current infrastructure sometimes makes doing so very difficult if not impossible.
 
-![](http://media.wizards.com/2015/images/daily/cardart_CNS_Councils-Judgment.jpg)
+![](https://i.ormos.uk/d8/9d/d89deb03f20e26ad2bb36b0bcc27be83cb541a43ca94b05e48af087be56325d5.jpg)
 
 [Council's Judgment](https://web.archive.org/web/20151019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Council%27s+Judgment) | Art by [Kev Walker](https://web.archive.org/web/20151019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kev+Walker%22%5d)
 
@@ -120,7 +120,7 @@ A very common reason that cards and mechanics get killed in design is because th
 
 In *Future Sight*, I toyed around with a cycle of cards based off of the Double cards from *Unglued*. The cards each had an effect when played and then again at the start of the next game. The *Magic Online* people came to me when they heard about those cards and said that there was no way for effects in one game to interact with another game, as the system had no way to connect the two. Making this change would entail a major overhaul in the system, and even then, there was no promise they could get it to work. I removed the cycle. (I should note that it was a contentious cycle anyway, so it might have been killed later for different reasons.)
 
-![](http://media.wizards.com/2015/images/daily/Five-Doubles.png)
+![](https://i.ormos.uk/e7/aa/e7aacdd283e72ee653f6b12183f05291b6e7fc75d6a95a6376c84b7fac399d8d.png)
 
 *   **The card creates excessive problems in digital.**
 
@@ -166,11 +166,11 @@ That was the challenge presented to Liz Leo, a member of the art team that focus
 
 I'll use [Nettle Drone](https://web.archive.org/web/20151019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettle+Drone) as my example. In your hand, [Nettle Drone](https://web.archive.org/web/20151019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettle+Drone) seems like a red card.
 
-![](http://media.wizards.com/2015/images/daily/Nettle-Drone-buried.png)
+![](https://i.ormos.uk/1e/3b/1e3b6f009d7a0532c5929aa2e8008385de815b2e7d99096ff3075e0128d7ae00.png)
 
 But on the battlefield, it appears more colorless.
 
-![](http://media.wizards.com/2015/images/daily/Nettle-Drone-Duels-Style.png)
+![](https://i.ormos.uk/e9/d0/e9d02272c4f301de8ffed3bf34b0640437e536e4333d064684bd6ba89e970630.png)
 
 Okay, we had the frame worked out. We were good to go, right? Not exactly.
 

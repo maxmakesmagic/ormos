@@ -56,15 +56,15 @@ This is text I entered today.
 
 TEST TEST TEST TEST TEST
 
-![](http://media.wizards.com/2015/images/daily/cardart_Q6TbRMCfDc.jpg)
+![](https://i.ormos.uk/33/52/3352cea27992061725473ccd9d8df53b876e49ff77acf9274702f301ec5f962a.jpg)
 
-![](http://media.wizards.com/2015/images/daily/cardart_TZzNDDIYaX.jpg)
+![](https://i.ormos.uk/04/a8/04a8810c41544a5f7ce8cf88a2fc77488fce551a00a9db9a1b73bb50ebc64245.jpg)
 
 Next Paragraph
 
-![](http://media.wizards.com/2015/images/daily/cardart_TZzNDDIYaX.jpg "")
+![](https://i.ormos.uk/04/a8/04a8810c41544a5f7ce8cf88a2fc77488fce551a00a9db9a1b73bb50ebc64245.jpg "")
 
-![](http://media.wizards.com/2015/images/daily/cardart_Q6TbRMCfDc.jpg "")
+![](https://i.ormos.uk/33/52/3352cea27992061725473ccd9d8df53b876e49ff77acf9274702f301ec5f962a.jpg "")
 
 Next Paragraph
 

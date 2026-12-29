@@ -58,7 +58,7 @@ Quentin Martin is one of the more successful English players having racked up fo
 
 Sim is running a blue-black deck splashing red while Martin has a straight white-blue deck. Both decks look extremely spicy, which is what you'd expect for two undefeated players.
 
-![](http://media.wizards.com/2015/events/gpliv15/FM7-Martin.jpg)  
+![](https://i.ormos.uk/69/22/69222d90dde954201c1b414dfaca1e19b2a43f513ebcacc5e9044355622b6e02.jpg)\
 *Quentin Martin*
 
 The first game was a fascinating battle packed with twists and turns.
@@ -81,7 +81,7 @@ Or maybe not. Martin hung on with some tap'n'ice effects and showed he too had b
 
 It looked as though Dragons of Tarkir had come out early as a fourth dragon, a [Mindscour Dragon](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindscour+Dragon), put in an appearance for Sim. By this point Martin's own [Monastery Siege](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Siege) had whittled Martin's library down to three cards. The game had gone long, but Sim's deck simply had too much raw quality for Martin to be able to get on top.
 
-![](http://media.wizards.com/2015/events/gpliv15/FM7-Sim.jpg)  
+![](https://i.ormos.uk/10/7f/107f7c33526312a2411f7c382596c2e0f8f8a8c56be3e2edc17e98e12abf2214.jpg)\
 *Chapman Sim*
 
 A [Bathe in Dragonfire](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bathe+in+Dragonfire) on Ojutai brought an entertaining, back-and-forth game to an end.

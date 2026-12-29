@@ -319,11 +319,11 @@ I hope you enjoyed this look at some fun combo decks that are legal for Modern. 
 
 Join me again next week, when I'll be taking some time off from my creations and looking at some of yours. I asked all of you to send me fun combo decks featuring your favorite card from *Dragon's Maze*, and I received quite a number of responses. The winners have been selected, so be sure to tune in next Monday to see if your deck is one of the lucky few to be featured here on From the Lab. See ya! 
 
-![](http://media.wizards.com/images/magic/daily/footers/MMA/MMA_Footer_Top_01.jpg)[![](http://media.wizards.com/images/magic/daily/footers/MMA/MMA_Footer_Left_Button_02_Static.jpg)](https://web.archive.org/web/20130527000000/http://magic.wizards.com/Magic/tcg/productarticle.aspx?x=mtg/tcg/modernmasters/productinfo)[![](http://media.wizards.com/images/magic/daily/footers/MMA/MMA_Footer_Right_Button_03_Static.jpg)](https://web.archive.org/web/20130527000000/http://magic.wizards.com/Magic/tcg/article.aspx?x=mtg/tcg/modernmasters/cig)  
+![](https://i.ormos.uk/07/13/07132f8d9ea691fde05e8fa3086df1a0249f6d72ccc05bbed41a6ea557e9117b.jpg)[![](https://i.ormos.uk/0a/4e/0a4e62213e24c5563cfb36f845cf4d5b0738c7460b18312ca92cc8de66b2fdd7.jpg)](https://web.archive.org/web/20130527000000/http://magic.wizards.com/Magic/tcg/productarticle.aspx?x=mtg/tcg/modernmasters/productinfo)[![](https://i.ormos.uk/ec/cd/eccdde9a97eacb1c17f844e2505b51517d54e05ce8525c96accc375059021fb1.jpg)](https://web.archive.org/web/20130527000000/http://magic.wizards.com/Magic/tcg/article.aspx?x=mtg/tcg/modernmasters/cig)
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
 
 ![Mike Cannon](https://i.ormos.uk/ce/8a/ce8a700add8da987aef1b9803600770bb042b7f1e074e7444159aea1108732c1.jpg)**Mike Cannon**  
 [@MTGCannon](https://twitter.com/MTGCannon)  

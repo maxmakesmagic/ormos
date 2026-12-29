@@ -80,7 +80,7 @@ Numot, the Devastator
 
 **Mood:** Vibrant, charismatic, powerful
 
-![](http://media.wizards.com/2014/images/cardart/cardart_numotthedevastator.jpg)
+![](https://i.ormos.uk/c1/3b/c13baeddedb0e03e730f465df832baa9b27687fcce259a3a8e78241c7d3b419e.jpg)
 
 Art by [Dan Dos Santos](https://web.archive.org/web/20140828000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Dan+Dos+Santos%22%5D)
 
@@ -96,7 +96,7 @@ Teneb, the Harvester
 
 **Mood:** Brooding, bitter, a little sleepy
 
-![](http://media.wizards.com/2014/images/cardart/cardart_tenebtheharvester.jpg)
+![](https://i.ormos.uk/cf/83/cf83c156e7997cb0f58ab8f2303d6f3995e9250e7ab45c3db199ad4d3593df96.jpg)
 
 Art by [Zoltan Boros & Gabor Szikszai](https://web.archive.org/web/20140828000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Zoltan+Boros+&+Gabor+Szikszai%22%5D)
 
@@ -112,7 +112,7 @@ Vorosh, the Hunter
 
 **Mood:** Roiling and ferocious, all muscle
 
-![](http://media.wizards.com/2014/images/cardart/cardart_voroshthehunter.jpg)
+![](https://i.ormos.uk/29/59/29595e45160becd9b54d4f13f71a6c0ce4b87d0e54d84e98f86b611bad8aab66.jpg)
 
 Art by [Mark Zug](https://web.archive.org/web/20140828000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Mark+Zug%22%5D)
 
@@ -128,7 +128,7 @@ Oros, the Avenger
 
 **Mood:** Beautiful and cruel
 
-![](http://media.wizards.com/2014/images/cardart/cardart_orostheavenger.jpg)
+![](https://i.ormos.uk/b1/06/b106237aacc5523ece34281e0870f978d295add73815b5cf8352be902ae8c745.jpg)
 
 Art by [Daren Bader](https://web.archive.org/web/20140828000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Daren+Bader%22%5D)
 
@@ -144,6 +144,6 @@ Intet, the Dreamer
 
 **Mood:** Fluid and meditative
 
-![](http://media.wizards.com/2014/images/cardart/cardart_intetthedreamer.jpg)
+![](https://i.ormos.uk/69/77/6977efa721afc7578a1f21ba1f674b182bc5090583b4c1ba9996e4ce954e491c.jpg)
 
 Art by [Dan Scott](https://web.archive.org/web/20140828000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Dan+Scott%22%5D)

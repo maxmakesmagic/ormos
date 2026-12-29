@@ -63,7 +63,7 @@ render_recovery: []
 ---
 With the field established for Day Two all eyes turn towards the potential to Top 8, and each round another group of players fall off the path to glory. This the what the metagame for players aiming for Top 8 – that is, at least twenty-seven points (with one match paired down to a player with twenty-six) – with just two losses:
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/Rd12%20Meta%20Pie.png)
+![](https://i.ormos.uk/5b/61/5b61040b5adf3d72a653ffd952d9a7f333da2456f7fc0b16f0eb30fc3ccee620.png)
 
   
 
@@ -81,7 +81,7 @@ The four main archetypes now comprise 70% of metagame, effectively locking in so
 
 "Esper used to be a really bad matchup, but it's getting to the point where that have so many tap lands and are so focused on fighting things other than the Blue Devotion deck it's gotten better. That match up improved a lot,"Pardee explained, regarding what's typically considered a bad match up for the deck. "Black Devotion cutting [Nightveil Specter](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter) for [Lifebane Zombie](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie) helped out as well since it doesn't effectively block anything while Nightveil can block all of our creatures. Against Monsters you're pretty favored: You have Tidebinder for their big dudes, and three different fliers they don't have any way to interact with." 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/pardee.jpg)
+![](https://i.ormos.uk/12/fb/12fb97ab726d801e7207d4eaa1c3d2e0f475657579d7c3bd9d63006b7c35d434.jpg)
 
 *Sam Pardee had already seen the finals of one Grand Prix with Mono-Blue Devotion. He was on track for another until Round 12.* 
 

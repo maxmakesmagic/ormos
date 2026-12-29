@@ -81,13 +81,13 @@ We're living it up in the golden age grit and glamor of the *Streets of New Cape
 
 If you want to get in on the action, swing by our joint and whisper the password *Secret Lair* to the doorman to [preorder your April 2022 Superdrop between 9 a.m. PT April 11 and 9 a.m. May 9](https://web.archive.org/web/20220406000000/https://secretlair.wizards.com/?utm_source=daily_mtg&utm_medium=article_announcement&utm_campaign=april-superdrop-2022) before it sleeps with the fishes!
 
-![April 2022 Superdrop](https://media.wizards.com/2022/images/daily/z6t3aqb6kxa.jpg)
+![April 2022 Superdrop](https://i.ormos.uk/b3/a4/b3a45051a1f84425690c50b6bd6de928e60cae1d5e086e14390a46fa2c697aee.jpg)
 
 * * *
 
 # *SHOWCASE: STREETS OF NEW CAPENNA*
 
-![SHOWCASE: STREETS OF NEW CAPENNA product image](https://media.wizards.com/2022/images/daily/a6q6s22krnx.jpg)
+![SHOWCASE: STREETS OF NEW CAPENNA product image](https://i.ormos.uk/98/40/9840a51639be97c8e435b1c050dc527499441d8af3364dda0b9373f14fe1812f.jpg)
 
 ![Atraxa, Praetors' Voice](https://media.wizards.com/2022/images/daily/6ydfu85p8tr.png)![Breya, Etherium Shaper](https://media.wizards.com/2022/images/daily/xcee4uy7s6y.png)![Yidris, Maelstrom Wielder](https://media.wizards.com/2022/images/daily/w96bsunpjhs.png)
 
@@ -116,7 +116,7 @@ Please note this drop is available only in gilded foil.
 
 # *SPECIAL GUEST: MATT JUKES*
 
-![SPECIAL GUEST: MATT JUKES product image](https://media.wizards.com/2022/images/daily/vau7bbt5unn.jpg)
+![SPECIAL GUEST: MATT JUKES product image](https://i.ormos.uk/1a/68/1a68b65f5c18537ea8a37c5da4197ae487f47d2d216be973e46368b53e33efef.jpg)
 
 ![Glacial Fortress](https://media.wizards.com/2022/images/daily/r5pb25d475c.png)![Drowned Catacomb](https://media.wizards.com/2022/images/daily/zxqzc3qg9d3.png)![Dragonskull Summit](https://media.wizards.com/2022/images/daily/6bpxnbrrx47.png)
 
@@ -142,7 +142,7 @@ We've been to these allied check lands before, but we don't recall them ever loo
 
 # *ARTIST SERIES: MAGALI VILLENEUVE*
 
-![ARTIST SERIES: MAGALI VILLENEUVE product image](https://media.wizards.com/2022/images/daily/s3e3dkgmqjw.jpg)
+![ARTIST SERIES: MAGALI VILLENEUVE product image](https://i.ormos.uk/69/42/6942487df661a8306c9211a333419bc78e0ffcdf311a588fcb5a9535e52aae33.jpg)
 
 ![Mother of Runes](https://media.wizards.com/2022/images/daily/x5uq5mp75gt.png)![Death's Shadow](https://media.wizards.com/2022/images/daily/zkjbq247uge.png)
 
@@ -173,7 +173,7 @@ If you've looked at a fantasy property in the past decade (and more), you've lik
 
 # *ARTIST SERIES: SIDHARTH CHATURVEDI*
 
-![ARTIST SERIES: SIDHARTH CHATURVEDI product image](https://media.wizards.com/2022/images/daily/6nz32t4swfm.jpg)
+![ARTIST SERIES: SIDHARTH CHATURVEDI product image](https://i.ormos.uk/4e/eb/4eebabdee669b22e44f7bfedae9a8b8c4f702a43853f6e9a7abf8059fc43f610.jpg)
 
 ![Nomad Outpost](https://media.wizards.com/2022/images/daily/bqwu6dmn4y9.png)![Island basic land](https://media.wizards.com/2022/images/daily/q4parcpzyfv.png)
 
@@ -204,7 +204,7 @@ Sidharth Chaturvedi has a story to tell. Every one of his cards could spark a no
 
 # *ARTIST SERIES: WAYNE REYNOLDS*
 
-![ARTIST SERIES: WAYNE REYNOLDS product image](https://media.wizards.com/2022/images/daily/5mzzz8jjp3y.jpg)
+![ARTIST SERIES: WAYNE REYNOLDS product image](https://i.ormos.uk/95/1c/951cc26df196ef86f408ba45e63b2bba3e64d5f50b8ec40f5b74f95ab243f6f4.jpg)
 
 ![Sram, Senior Edificer](https://media.wizards.com/2022/images/daily/92mx8wgmjgy.png)![Balthor the Defiled](https://media.wizards.com/2022/images/daily/g4aghw6s6md.png)
 
@@ -235,7 +235,7 @@ Wayne Reynolds started painting for *Magic* in the original *Kamigawa* block, an
 
 # *FINALLY! LEFT-HANDED MAGIC CARDS*
 
-![FINALLY! LEFT-HANDED MAGIC CARDS product image](https://media.wizards.com/2022/images/daily/d9cdm25a64x.jpg)
+![FINALLY! LEFT-HANDED MAGIC CARDS product image](https://i.ormos.uk/35/73/3573104ffe92f7e58e407b7681894697fee51daaa41051c54f5840ecd162e9cb.jpg)
 
 ![Left-Handed Sisay, Weatherlight Captain](https://media.wizards.com/2022/images/daily/qcxhdu5pm3w.png)![Left-Handed Empress Galina](https://media.wizards.com/2022/images/daily/wk98uwh32qf.png)![Left-Handed Geralf's Messenger](https://media.wizards.com/2022/images/daily/4evmttx33yg.png)
 
@@ -269,7 +269,7 @@ April Fools! That story is made up, but these cards are totally real. Grab this 
 
 # *JUST SOME TOTALLY NORMAL GUYS*
 
-![JUST SOME TOTALLY NORMAL GUYS product image](https://media.wizards.com/2022/images/daily/ygu3twfx3fb.jpg)
+![JUST SOME TOTALLY NORMAL GUYS product image](https://i.ormos.uk/b1/5e/b15ef04dbcfb1ccdf5ef68023bed16a5a7fde63186c485d61856edb6a7bd6f0a.jpg)
 
 ![Borderless Void Winnower](https://media.wizards.com/2022/images/daily/qds9cfe7hvt.png)![Borderless Goblin Settler](https://media.wizards.com/2022/images/daily/d937jzcmed4.png)
 
@@ -300,7 +300,7 @@ It's them! Just some regular folks we ran into. Roman Klonek made 'em. Some ever
 
 # *NON-STOP, NON-FOIL BUNDLE*
 
-![NON-STOP, NON-FOIL BUNDLE](https://media.wizards.com/2022/images/daily/j6td8xx2vn8.jpg)
+![NON-STOP, NON-FOIL BUNDLE](https://i.ormos.uk/51/3f/513fe970895c1bf4bc60d322388521385905dfdceb485eb76576e311f2bec624.jpg)
 
 **Contents**:
 
@@ -332,7 +332,7 @@ Do you want some really cool *Secret Lair* cards, but find the concept of shiny 
 
 # *FULL-OF-FOILS BUNDLE*
 
-![FULL-OF-FOILS BUNDLE product image](https://media.wizards.com/2022/images/daily/9zz67chtpda.jpg)
+![FULL-OF-FOILS BUNDLE product image](https://i.ormos.uk/b8/40/b84034e1c3c8c2ace2a0a82bb86023518de268ec5c3d5801b6f04c6527f4923b.jpg)
 
 **Contents**:
 
@@ -365,7 +365,7 @@ The *Full-of-Foils Bundle* contains one of each foil drop available in the April
 
 # *THE BUNDLE BUNDLE*
 
-![THE BUNDLE BUNDLE product image](https://media.wizards.com/2022/images/daily/46aah7zzxjs.jpg)
+![THE BUNDLE BUNDLE product image](https://i.ormos.uk/6e/6f/6e6ff183fb5c56aa32017a0fd953cb9794400e1254179a28312970b879152b34.jpg)
 
 **Contents**:
 

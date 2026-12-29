@@ -87,7 +87,7 @@ I've [discussed all sorts of *Magic*-related gifts before](/en/articles/seriousf
 
 My group has decided to try a variation on a theme this year, adding a Chaos draft into the mix. Chaos drafting is the same as a regular draft, but in this draft, everyone brings three random boosters, with the hope that every pack getting drafted will be from a different set. Everyone in our group will bring three different boosters and we'll Yankee Swap the packs! No one will open the actual packs until the draft starts, but the option to steal another person's choice is there.
 
-![](http://media.wizards.com/2014/images/daily/cardart_stealerofsecrets.jpg)
+![](https://i.ormos.uk/80/9a/809a8c6067b5ee20301fde4ca2edecdd851244d94ae17498d847c0cc8208fc6b.jpg)
 
 [Stealer of Secrets](https://web.archive.org/web/20141209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stealer+of+Secrets) | Art by [Michael C. Hayes](https://web.archive.org/web/20141209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Michael%20C.%20Hayes%22%5D)
 
@@ -99,7 +99,7 @@ We've also set up a rule where everyone has to get at least one hard-to-find boo
 
 My group gets a pretty consistent diet of pizza, chips, and assorted beverages; I understand that is common among many groups. Why not change that up a little? Cider, chili, and gingerbread are a few festive alternatives. For me, brownies were something my mother made at this time of year, so brownies are something festive to me. I'm sure each of you remember a sugar cookie or something else that made the holiday season special. Bring it along to the next session.[\[1\]](#_ftn1 "")
 
-![](http://media.wizards.com/2014/images/daily/cardart_gluttonouscyclops.jpg)
+![](https://i.ormos.uk/3d/7f/3d7f32ec0f69d265d8c089bfad3b37c3c27cb184ef6a4fe6b1913495813dd64e.jpg)
 
 [Gluttonous Cyclops](https://web.archive.org/web/20141209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gluttonous+Cyclops) | Art by [Steve Prescott](https://web.archive.org/web/20141209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Steve%20Prescott%22%5D)
 

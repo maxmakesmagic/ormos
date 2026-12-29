@@ -67,7 +67,7 @@ The players introduced themselves and talked about the tournament as it had unfo
 
 Vieren's losses were more spread out, with a 5-1 Limited record and 5-2 Constructed record up to this point in the event.
 
-![](http://media.wizards.com/2015/events/ptbfz/r14_burkhart_vieren.jpg)  
+![](https://i.ormos.uk/a4/d9/a4d984a7d545bbcce40307b678bcd67877936d46475ed1bd78df18eb4e740aef.jpg)\
 *Corey Burkhart and Peter Vieren both represented opposite ends of the Standard spectrum, with each player hungry for their first Pro Tour Top 8.*
 
 # The Games
@@ -78,7 +78,7 @@ A fetch land on the following turn threatened a lot of damage, and Vieren used [
 
 [Complete Disregard](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Complete+Disregard) dealt with the morph, but Burkhart had a pair of [Titan's Strength](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titan%27s+Strength) on the following turn and that was good enough to get Vieren down to 2. Vieren had [Foul-Tongue Invocation](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foul-Tongue+Invocation), however, and was able to bounce back up to 6 and stabilize the board against a lone [Monastery Swiftspear](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear).
 
-![](http://media.wizards.com/2015/events/ptbfz/r14_burkhart.jpg)  
+![](https://i.ormos.uk/d1/51/d1513792a21c75d12badf32fc2f11a26503a0b97502958acc912c074cabfa5df.jpg)\
 *Burkhart isn't one to be deterred in the face of a rough situation.*
 
 Vieren's [Dig Through Time](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) and [Jace, Vryn's Prodigy](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy) on the following turn meant that Burkhart would need to find a way to finish off his opponent quickly. The action wasn't there. Burkhart could only find lands on the top of his library and Vieren was firmly in the driver's seat as he resolved [Dragonlord Ojutai](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) and [Dragonlord Silumgar](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Silumgar) in succession.
@@ -91,7 +91,7 @@ Again, Vieren had a turn one [Duress](https://web.archive.org/web/20151017000000
 
 Burkhart played [Den Protector](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) and followed up with [Scythe Leopard](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scythe+Leopard), but no turn one play meant that he wasn't applying a ton of pressure against his opponent, whose cards were bigger and more well-suited for the late game.
 
-![](http://media.wizards.com/2015/events/ptbfz/r14_vieren.jpg)  
+![](https://i.ormos.uk/54/fa/54fa7ecba057562ef12dfe9b13adb8e4dceaf38edd106e18ff5978e4f36839e6.jpg)\
 *After a difficult to win first game, Vieren's chances greatly improved in the match.*
 
 [Arashin Cleric](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arashin+Cleric) came down for Vieren and, with his life total not under much pressure, it looked like he might be able to win a pair of games in a row.

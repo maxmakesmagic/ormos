@@ -64,7 +64,7 @@ render_recovery: []
 
 The glory of combat—and the adoration of the crowd—only goes to those who commit themselves to the cause. And the best part: they never go it alone.
 
-![](https://media.wizards.com/2018/images/daily/cardart_BBD_Combo-Attack.jpg)
+![](https://i.ormos.uk/29/fe/29fe04b07abf6ff4c637e25a99c8974de03d852b11808f2f691a9935bf81f38a.jpg)
 
 [Combo Attack](https://web.archive.org/web/20180605000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Combo+Attack) | Art by: [Sara Winters](https://web.archive.org/web/20180605000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5Bsara%5D+%5Bwinters%5D)
 
@@ -78,7 +78,7 @@ But if taking the leap into the world of Two-Headed Giant with a draft *and* all
 
 **Relax, and talk to your teammate.**
 
-![](https://media.wizards.com/2018/images/daily/cardart_BBD_Huddle-Up.jpg)
+![](https://i.ormos.uk/11/2d/112d1dfbf3daec4efeb1ec6686f35a130b7f04767873e2c5ad181533e578cd2c.jpg)
 
 [Huddle Up](https://web.archive.org/web/20180605000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huddle+Up) | Art by: [Magali Villeneuve](https://web.archive.org/web/20180605000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BMagali%5D+%5BVilleneuve%5D)
 
@@ -167,7 +167,7 @@ Even if your cards aren't perfect together, having *something* earlier matters. 
 
 *Battlebond* is a unique format and experience. While some of you may find immediate success, don't worry if it takes a draft or three to get your sea legs for the set. If you keep these tips in mind and keep your mind open to what's possible, you'll find your team standing with all the glory soon.
 
-![](https://media.wizards.com/2018/images/daily/cardart_BBD_Arena-Rector.jpg)
+![](https://i.ormos.uk/8f/8c/8f8cc2eb1a567bba7fffae24e48b8e15e35ac4458d4b6e256d2717e0bf53f3f7.jpg)
 
 [Arena Rector](https://web.archive.org/web/20180605000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arena+Rector) | Art by: [Ryan Pancoast](https://web.archive.org/web/20180605000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BRyan%5D+%5BPancoast%5D)
 

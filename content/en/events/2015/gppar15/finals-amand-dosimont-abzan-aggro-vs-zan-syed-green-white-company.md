@@ -76,7 +76,7 @@ Eventually, two [Siege Rhino](https://web.archive.org/web/20150510000000/http://
 
 On top of that, even though Abzan Aggro is called an aggro deck, it has so much staying power. Dosimont kept up the pressure with [Sorin, Solemn Visitor](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%2C+Solemn+Visitor), [Rakshasa Deathdealer](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakshasa+Deathdealer), and [Fleecemane Lion](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion). He had plenty of mana to activate his 2-drops and he was making 2/2 flying Vampires turn after turn. Syed couldn't keep up, even with [Mastery of the Unseen](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen) on the battlefield, and eventually the air force that Dosimont assembled sealed the deal.
 
-![](http://media.wizards.com/2015/events/gppar15/gppar15_f_dosimont.jpg)  
+![](https://i.ormos.uk/28/93/2893e9865b4d2edec33a77df2dff8c21132f725b801cb2c24c39e4496f9db3cd.jpg)\
 *Armand Dosimont*
 
 Amand Dosimont 1 – Zan Syed 0
@@ -89,7 +89,7 @@ But would it work against the card advantage that the megamorphs and [Collected 
 
 Indeed, Dosimont had trouble pressuring his opponent with his situational, reactive cards, and it wasn't long before [Deathmist Raptor](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor) and [Den Protector](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) came down on Syed's side of the table. A well-timed [Dromoka's Command](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) plus [Hornet Nest](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Nest) from Syed eventually overwhelmed Dosimont.
 
-![](http://media.wizards.com/2015/events/gppar15/gppar15_f_syed.jpg)  
+![](https://i.ormos.uk/b3/a9/b3a940e897e5804189678ff0caadf6836c356393e893e30cfbe5d4e8c6c11de1.jpg)\
 *Zan Syed*
 
 Amand Dosimont 1 – Zan Syed 1
@@ -114,7 +114,7 @@ Abzan Aggro still has it: Supreme draws, early aggression, late-game staying pow
 
 But it wasn't just a victory for Abzan Aggro. It wasn't just a victory for Amand Dosimont. It was a victory for Belgium—their second Grand Prix win all-time. Today, Belgium celebrates!
 
-![](http://media.wizards.com/2015/events/gppar15/gppar15_f_end.jpg)  
+![](https://i.ormos.uk/83/21/83214cef9c015786284a24d6caa602196e0f0940818c530d94022d8192687c96.jpg)\
 *Congratulations to Amand Dosimont, winner of Grand Prix Paris 2015!*
 
 *   [Complete coverage of Grand Prix Paris](https://web.archive.org/web/20150510000000/http://magic.wizards.com/node/382956)

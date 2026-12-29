@@ -249,7 +249,7 @@ But this summer, one ruler is looking to make his mark on a city. A new legend w
 
 It's time for a change of pace. It's time for... Krenko?!?
 
-![](http://media.wizards.com/images/magic/daily/rc/rc206_krenko.jpg) 
+![](https://i.ormos.uk/9b/5d/9b5d8cfcdeb4bb1097f012ac0af5bf8abf5c75ebf1121877799cd6302e706b94.jpg)
 
 Krenko, Mob Boss | Art by [Karl Kopinski](https://web.archive.org/web/20120731000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22rob+alexander%22])
 
@@ -331,7 +331,7 @@ Let's say you kick off the game with an innocuous Spikeshot Elder on turn one. T
 
 Surprise! You're dead!
 
-![](http://media.wizards.com/images/magic/daily/rc/rc206_krenkowins.jpg) 
+![](https://i.ormos.uk/ea/c5/eac5c0d78797e982adc88d1879b78b226f1544e7d1ccbe30066915f2bc031055.jpg)
 
   
 
@@ -522,7 +522,7 @@ This is one of the few places I will play a reactive card in my beatdown deck. I
 
 This is one of the few places I recommend playing a card that does little on its own in a beatdown deck, although I still wouldn't play too many in case you draw multiples. Against decks like Reanimator, a single Cage should buy you enough time to win.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc206_burnatthestake_hellioncrucible2.jpg) 
+![](https://i.ormos.uk/34/d7/34d76f9527c19145a882eef3c24f1b95f10839fddcac6b1b4d4b434de3c25e8b.jpg)
 
   
 
@@ -995,7 +995,7 @@ Goblins wasn't the only cool deck I received this week! Deceiver Exarch Combo, S
  
 
   
- ![](http://media.wizards.com/images/magic/daily/rc/rc206_worldmagiccup.jpg)
+ ![](https://i.ormos.uk/eb/1d/eb1d3df2bcc64759195b0d65239a403f65234b63965c472fa535f80ab77f71b7.jpg)
 
 ### The World Magic Cup Approaches!
 

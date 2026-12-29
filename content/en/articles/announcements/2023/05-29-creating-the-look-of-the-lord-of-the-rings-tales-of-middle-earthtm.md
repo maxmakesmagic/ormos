@@ -66,7 +66,7 @@ This set, and the past few years working on it, have been incredible. We've work
 
 We are unabashedly excited to do just that, to reveal this updated vision of *The Lord of the Rings* through the lens of *Magic*'s gameplay and values. The look and feel for the world, the characters, the weapons, the locations, and the story moments will be intimately familiar yet fresh and relevant to a wide audience.
 
-![](https://media.wizards.com/2022/images/daily/llHM3PBL8K.jpg)
+![](https://i.ormos.uk/bd/a8/bda81a65e19ab32e483c3bc5701618b411339eeafcfcc59e3c8b13499f7a98ba.jpg)
 
 Art by: [Dmitry Burmak](https://web.archive.org/web/20230529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Dmitry%20Burmak%22])
 
@@ -77,7 +77,7 @@ Some characters may look different from previous depictions—and that's intenti
 
 Our hope is that more people will see themselves reflected in the characters and that players and fans can find immense joy in telling these familiar stories through gameplay.
 
-![](https://media.wizards.com/2023/images/daily/yjr3N6xEdy3a.png)
+![](https://i.ormos.uk/5e/6e/5e6e10762b3fb6818dbd52f4189e48ce2548b1a6b5d6875df4d31849e83f596a.png)
 
 Art by: [Yongjae Choi](https://web.archive.org/web/20230529000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Yongjae%20Choi%22])
 
@@ -87,4 +87,4 @@ We're also appreciative of the artists and designers who helped bring this joint
 
 *The Lord of the Rings: Tales of Middle-earth* is a set we're incredibly proud of and proud to have lived in over the past few years. So, tune in tomorrow, May 30, at 9 a.m. PT/noon ET for the debut of *The Lord of the Rings: The Tales of Middle-earth* on [twitch.tv/magic](https://twitch.tv/magic) and [YouTube](https://www.youtube.com/channel/UC8ZGymAvfP97qJabgqUkz4A). We can't wait to take this long-awaited journey with each and every one of you.
 
-![The Lord of the Rings: Tales of Middle-earth Key Art](https://media.wizards.com/2023/images/daily/zUmzIA6JI3A3.jpg)
+![The Lord of the Rings: Tales of Middle-earth Key Art](https://i.ormos.uk/6a/e9/6ae93694008509516d8903cada844d070913d552268aeb72551d91ffacd90fd0.jpg)

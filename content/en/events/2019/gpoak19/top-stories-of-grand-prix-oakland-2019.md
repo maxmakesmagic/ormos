@@ -66,7 +66,7 @@ Piloting his list of Izzet Phoenix past the competition, Kassis took down the to
 
 Kassis picked up the Phoenix deck after he saw Ross Miriam play it, while he was still on KCI. After running 20 leagues on MTGO and going 5-0 11 times with an 85% win rate, he was sold.
 
-![](http://media.wizards.com/2018/events/gpoak19/2019-GP-Oakland-Eli-Kassis-1.jpg)
+![](https://i.ormos.uk/52/8c/528cc322c731cd84c61506eddf93ea91f50c3a2ba6c809ecfb3dab0f809beb48.jpg)
 
 The only part of the deck he wasn't satisfied with was the sideboard. He kept tinkering with it, first trying a White splash, then Green for [Ancient Grudge](https://web.archive.org/web/20190107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Grudge). "Discarding [Ancient Grudge](https://web.archive.org/web/20190107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Grudge) to [Faithless Looting](https://web.archive.org/web/20190107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting) and flashing it back for value feels great," Kassis said. Finally he settled on a transformational sideboard including [Young Pyromancer](https://web.archive.org/web/20190107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer), which led him through a tournament filled with people seemingly ready for the graveyard strategy of Phoenix. Asked after the tournament he said, "I think that I'd still change it going forward. I need something better against combo, maybe a few [Scab-Clan Berserker](https://web.archive.org/web/20190107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scab-Clan+Berserker)s in the sideboard and move the [Young Pyromancer](https://web.archive.org/web/20190107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer) main over the [Pyromancer Ascension](https://web.archive.org/web/20190107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension)s." Kassis provided an updated list to Matt Sperling to enter the Sunday Mythic Championship Qualifier tournament, in which he is currently playing in the Top 4.
 
@@ -92,7 +92,7 @@ The story of the weekend however, was the success of [Krark-Clan Ironworks](http
 
 # Player Spotlight: Matt Nass
 
-![](http://media.wizards.com/2018/events/gpoak19/2019-GP-Oakland-Matt-Nass-1.jpg)
+![](https://i.ormos.uk/62/8d/628d042d54930f1a89b3b8fca820a9c5d02da96b84d0527584f35ef74dcde9dd.jpg)
 
 Matt Nass, member of the inaugural class of the *Magic* Pro League, has been playing the game since middle school. If you're a combo player (Jonny or Jenny to the kids) Matt is your paragon: a player who *will* find a way to approach the game from a different (and usually repeatable) angle.
 
@@ -106,17 +106,17 @@ I first met Matt Nass at GP Denver in 2015 when I was paired against him Round 3
 
 KCI, as it is known nowadays, was originally considered by Nass and his team for PT Rivals of Ixalan. "We wanted to try it," Nass explained, "but it was too slow to test online. Shaheen still played it anyway." After Soorani's experience with the deck the team decided to test it for the upcoming Grand Prix in Phoenix.
 
-![](http://media.wizards.com/2018/events/gpoak19/2019-GP-Oakland-Nass-Pardee-Costa-Stern.jpg)
+![](https://i.ormos.uk/bd/11/bd11150eb3a804b949af2383cc4b94c81159e29b1090a6a0f82b5ebf65594c2a.jpg)
 
 "I really associate KCI with four players," Matt Costa explained, "Matt Nass, Sam Pardee, Andrew Beckstrom, and Ben Weitz. They were the ones that played it at GP Phoenix." Nass piloted the deck to a third place finish, with Weitz and Pardee finishing in the Top 64.
 
 The team tested the deck extensively on MTGO before deciding to run it for the tournament. Sam Pardee laughed as he remembered playing it in a Modern League and beating an opponent in Round 4 out of 5. His opponent couldn't believe that they lost to what was, at the time, a little known deck and to an opponent who didn't have a single trophy to their name. "What they didn't know, was that we had 4-0-dropped from the last five leagues! We dropped from that one too, right after."
 
-[![](http://media.wizards.com/2018/events/gpoak19/gplv18-modern-trophy.jpg)](/en/articles/event-coverage/undated/grand-prix-las-vegas-2018-modern)
+[![](https://i.ormos.uk/52/44/52443ce2486da7e6bb5f8130747129722482d66df4b6852f6162ba6aad71de66.jpg)](/en/articles/event-coverage/undated/grand-prix-las-vegas-2018-modern)
 
 To date, Matt Nass has won two Grand Prix titles with KCI: GP Hartford in April of 2018 and GP Las Vegas in June. He now adds a Top 4 finish. When asked, he admitted that he really wouldn't've minded making it a clean Hat Trick. "Make sure to mention that he just bought a house with his KCI winnings!" Costa added.
 
-![](http://media.wizards.com/2018/events/gpoak19/2019-GP-Oakland-Friends-1.jpg)
+![](https://i.ormos.uk/ca/00/ca00f017a1fbd6e81d23bda20941ab30af852124803f05431f3af57e732ddc01.jpg)
 
 Sam Black, his fellow Top 8 competitor and friend, is also on KCI. "I started playing after Matt Nass won his latest Grand Prix... was it Las Vegas? One of the ones he won recently. He wins too much. I would like to win too much." On a more serious note, Sam talked about how interesting KCI is to play: "There are many small decisions; do you expose a combo piece without having mana up to sacrifice it? All the decisions are close enough to be interesting. Plus, I like decks that can change modes, and KCI can become a Sai control deck."
 

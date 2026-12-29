@@ -63,4 +63,4 @@ render_recovery: []
 ---
 So the [Eye of Ugin](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin) has opened. What happens *next*? Part one of [Enter the Eldrazi](https://web.archive.org/web/20100408000000/http://archive.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/85a) has the answer!
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/features/feature85a_thumb.jpg)](https://web.archive.org/web/20100408000000/http://archive.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/85a)
+[![](https://i.ormos.uk/25/9c/259c98c72a2f08b7b3f0a2f7440c8c0ca4d222e1033e170974897159a0bf84fb.jpg)](https://web.archive.org/web/20100408000000/http://archive.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/85a)

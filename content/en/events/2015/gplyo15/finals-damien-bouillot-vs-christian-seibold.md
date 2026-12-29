@@ -62,7 +62,7 @@ Bouillot drafted a blue-black ingest deck which several ways to exile his oppone
 
 Seibold, as the player with the higher ranking in the Swiss, got to be on the play, but he didn't have a fast start. As revealed by Bouillot's [Transgress the Mind](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transgress+the+Mind), Seibold had a land-heavy draw with, after [Windrider Patrol](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windrider+Patrol) was exiled by the discard spell, only [Incubator Drone](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incubator+Drone) and [Ghostly Sentinel](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostly+Sentinel) as castable spells.
 
-![](http://media.wizards.com/2015/events/gplyo15/f_seibold.jpg)  
+![](https://i.ormos.uk/aa/da/aadaa512965724ab94bf89d3db008c024c788a1f3038c73b20908523393f99e2.jpg)\
 *Christian Seibold*
 
 Bouillot didn't have a particularly fast draw either, and the game bogged down to a grindy affair with lots of trades in combat, one-for-one removal spells, and a lack of ways to break through.
@@ -75,7 +75,7 @@ The planeswalker ticked up and up, and Seibold had no good way to attack Damien'
 
 The second game was nothing like the first, as Seibold played a [Kor Castigator](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Castigator) on turn two and another on turn three. Due to that pair of 3/1s, Bouillot quickly fell down to 14 life before he stabilized with decently-sized blockers, but Seibold was unable to press his early advantage. He lacked an Island or any fourth land for that matter, and he could only look on as Bouillot cast [Ob Nixilis Reignited](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis+Reignited) on turn five.
 
-![](http://media.wizards.com/2015/events/gplyo15/f_bouillot.jpg)  
+![](https://i.ormos.uk/77/c0/77c0c433e63d29361ed9bd944183f23cc713daeaceec5e15f0f667182ac9fbb0.jpg)\
 *Damien Bouillot*
 
 The Planeswalker first destroyed one of the remaining [Kor Castigator](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Castigator)s. Then it started ticking up to provide Bouillot with a steady stream of cards. And Seibold still hadn't found an Island. The extra cards quickly overwhelmed the color-screwed Seibold, and although he eventually attempted to claw back with [Planar Outburst](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Outburst), it was already too late.

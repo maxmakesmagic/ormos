@@ -80,7 +80,7 @@ Teysa slanted her a sidelong glance, eyes raking along the length of the barely 
 
 "You should have a drink," said Teysa. "You make me look like a miserly host when you walk with empty hands."
 
-![](https://media.wizards.com/2023/images/daily/2nsu82nsdy2K.png)
+![](https://i.ormos.uk/3f/19/3f198221df3d4dccfe1da9148b46ea2b2eabb3d659ed47199352ac59cd0612b6.png)
 
 Art by: [Chris Rallis](https://web.archive.org/web/20231205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Chris%20Rallis%22])
 
@@ -158,7 +158,7 @@ As Teysa approached, Tolsimir was saying sharply to Aurelia, "It's naive to thin
 
 A vast topiary panther lumbered by, its leafy tail swishing over their heads as it continued on its vegetable way. Judith laughed.
 
-![](https://media.wizards.com/2023/images/daily/KtnNh2uB95HD.png)
+![](https://i.ormos.uk/b7/43/b743fd12f7e3f0a951c64053f2d449f0c533d243306b4c467216cde1a555cfaf.png)
 
 Art by: [Xabi Gaztelua](https://web.archive.org/web/20231205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Xabi%20Gaztelua%22])
 
@@ -250,7 +250,7 @@ The crowd applauded again as a slim, dark-haired man in a blue tunic and coat st
 
 "Thank you." She turned on her heel and slipped into the natural gaps the crowd formed as it eddied. Halfway down the stairs, she passed Kellan, now smiling uncertainly at Zegana and Vannifar as they fixed him with too-sharp eyes, taking his measure. They looked ruffled and unhappy, as if he had interrupted something by coming too close to them.
 
-![](https://media.wizards.com/2023/images/daily/G927YDwnYErD.png)
+![](https://i.ormos.uk/cc/67/cc67d5b88f438a6d88e184d6a86fffd9d9ddbf5f471b77c1f074093cb705dfa4.png)
 
 Art by: [Uriah Voth](https://web.archive.org/web/20231205000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Uriah%20Voth%22])
 

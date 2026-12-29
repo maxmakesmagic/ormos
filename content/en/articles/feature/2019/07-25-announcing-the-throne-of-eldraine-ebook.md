@@ -63,7 +63,7 @@ render_recovery: []
 ---
 The *Throne of Eldraine* story will be available as an ebook very soon. In fact, you'll be able to read the entire story before previews have even begun!
 
-![](https://media.wizards.com/2019/images/daily/Fnsj3jush9.jpg)
+![](https://i.ormos.uk/ca/8d/ca8d4cacf41bcff9b3b27244a107ac3dc113d7c1d034590da75ce6b934518850.jpg)
 
 *Throne of Eldraine: The Wildered Quest* is written by Kate Elliott, author of the popular Nicol Bolas origin story that debuted with *Core Set 2019*. Kate has been writing science fiction and fantasy for over 25 years; she's best known for her Crown of Stars epic fantasy series. We intend to keep working with premier authors, and we're very excited for Kate to write her second *Magic* story.
 

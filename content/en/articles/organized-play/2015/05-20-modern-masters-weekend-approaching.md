@@ -62,7 +62,7 @@ render_recovery: []
 ---
 We're less than two weeks away from what is to be one of *Magic*'s most memorable weekends.
 
-![](http://media.wizards.com/2015/images/daily/LI20150506_MM2.png)
+![](https://i.ormos.uk/d2/8c/d28c88cf4bbe2ad315c59cdc99239533d159660155397a3de70e782e968bea98.png)
 
 [*Modern Masters* Weekend](https://web.archive.org/web/20150520000000/http://magic.wizards.com/modernmastersweekend) is set to be one of the biggest face-to-face trading card game events to take place worldwide. Comprised of three epic Grand Prix taking place across three different continents, each with a main event featuring thousands of players partaking in the *Modern Masters 2015 Edition* Limited format, *Modern Masters* Weekend will also feature one of our biggest live video broadcasting weekends. Ever.
 
@@ -80,7 +80,7 @@ Let's go down the schedule on when you can expect coverage of an event to begin,
 
 **Day 1**
 
-![](http://media.wizards.com/2015/images/daily/GP_City_Chiba.png)
+![](https://i.ormos.uk/29/3d/293d18c802fd4727c5e88caa46cbc5e020c2ca5ccd1e486c597ef6b0d09f47a2.png)
 
 The live video coverage of Modern Masters Weekend begins with Day One, Round 1 of [Grand Prix Chiba](https://web.archive.org/web/20150520000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-chiba-2015)'s main event on the [Twitch *Magic* channel](http://www.twitch.tv/magic) at the following times, based on your time zone:
 
@@ -94,7 +94,7 @@ The live video coverage of Modern Masters Weekend begins with Day One, Round 1 o
 > 
 > **Saturday at 11 a.m. Local Time (JST)**
 
-![](http://media.wizards.com/2015/images/daily/GP_City_Utrecht.png)
+![](https://i.ormos.uk/92/5c/925c7fb10045c1dac8ad66342112d429a951c942e312bc795fb2b586954b0ba0.png)
 
 While Grand Prix Chiba is going on, [Grand Prix Utrecht](https://web.archive.org/web/20150520000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-utrecht-2015) coverage will be kicking off over on the [Twitch *Magic*2 channel](http://www.twitch.tv/magic2) at the following times, based on your time zone:
 
@@ -110,7 +110,7 @@ While Grand Prix Chiba is going on, [Grand Prix Utrecht](https://web.archive.org
 
 Grand Prix Chiba will still be streaming when GP Utrecht coverage begins, giving you double the *Magic* to watch for a few hours.
 
-![](http://media.wizards.com/2015/images/daily/GP_City_LasVegas.png)
+![](https://i.ormos.uk/05/93/0593cb3ce68f59fad49a25be52e52f6a6d00c035d3387bab167b525a1ce35146.png)
 
 Double the *Magic* is taken to a new level with Vegas. [Grand Prix Las Vegas](https://web.archive.org/web/20150520000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-las-vegas-2015) is of such an epic size that it will consist of *two* main events rather than one! You can catch all of the action from the first main event starting with Round 1 on the [Twitch *Magic* channel](http://www.twitch.tv/magic#_blank) at the following times:
 
@@ -132,7 +132,7 @@ Meanwhile, you can catch all of the action of the second GP Vegas main event fro
 
 Day Two of the *Modern Masters* Weekend main events will see a bit of a shift of where each event will air, so pay attention!
 
-![](http://media.wizards.com/2015/images/daily/GP_City_Chiba.png)
+![](https://i.ormos.uk/29/3d/293d18c802fd4727c5e88caa46cbc5e020c2ca5ccd1e486c597ef6b0d09f47a2.png)
 
 Day Two of Grand Prix Chiba will stream on the [Twitch *Magic*2 channel](http://www.twitch.tv/magic2) (NOTE: that is different from Day One) at the following times:
 
@@ -146,7 +146,7 @@ Day Two of Grand Prix Chiba will stream on the [Twitch *Magic*2 channel](http://
 > 
 > **Sunday at 9 a.m. Local Time (JST)**
 
-![](http://media.wizards.com/2015/images/daily/GP_City_Utrecht.png)
+![](https://i.ormos.uk/92/5c/925c7fb10045c1dac8ad66342112d429a951c942e312bc795fb2b586954b0ba0.png)
 
 Day Two of Grand Prix Utrecht will stream on the [Twitch *Magic* channel](http://www.twitch.tv/magic) after the end of Day One of Grand Prix Vegas. This is estimated to be around the following times:
 
@@ -160,7 +160,7 @@ Day Two of Grand Prix Utrecht will stream on the [Twitch *Magic* channel](http:/
 > 
 > **Sunday at 5 p.m. JST**
 
-![](http://media.wizards.com/2015/images/daily/GP_City_LasVegas.png)
+![](https://i.ormos.uk/05/93/0593cb3ce68f59fad49a25be52e52f6a6d00c035d3387bab167b525a1ce35146.png)
 
 Meanwhile, Day Two of Grand Prix Las Vegas will stream on the [Twitch *Magic*2 channel](http://www.twitch.tv/magic2#_blank) after the end of Grand Prix Chiba. This is expected to be around the following times:
 
@@ -233,7 +233,7 @@ In the end of the three-day competition, Magus Lantto came out on top, primarily
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Shanghai-Black%202.png)
+![](https://i.ormos.uk/38/35/383557f3d98f68e3bfaa4a271181c0969e8795284445130a78d5292b3dc399f4.png)
 
 Also part of last weekend's triple-threat of events was Grand Prix Shanghai, a Standard spectacle that brought some of Asia's best *Magic* players to China for the weekend. Aside from introducing some seriously awesome brews into the Standard metagame, thanks to some of Japan's greats, the story of the weekend was all about Japan in general, with new superstar Yuuki Ichikawa taking home the trophy with Abzan Control. This mark's the two-time Pro Tour Top 8 competitor's first Grand Prix win.
 
@@ -263,7 +263,7 @@ Also part of last weekend's triple-threat of events was Grand Prix Shanghai, a S
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Florence-Black%202.png)
+![](https://i.ormos.uk/41/3d/413d699f396ab31b7e94edff3cbe62a25d264a6585e9ac4298845d61216fa04d.png)
 
 Last weekend also showcased this season's Team Limited Grand Prix in Florence. Team Limited always brings out the biggest teams and some of the most skill-intensive games of *Magic*, and last weekend was no exception. The Top 4 of this event featured two countries: Germany and England. When the semifinals ended, the two British teams were gone and left in the finals were six players all hailing from Berlin. In the end, the trio of Rasario Maij, Adrian Rosada, and Frank Schäfer took home the trophies for the weekend.
 

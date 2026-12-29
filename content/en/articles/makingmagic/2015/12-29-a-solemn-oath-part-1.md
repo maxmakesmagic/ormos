@@ -82,7 +82,7 @@ Welcome to the first week of *Oath of the Gatewatch* previews. This week we'll b
 
 Before I talk about the design, I like to start by talking about the designers:
 
-![](http://media.wizards.com/2015/images/daily/DESDEVPHOTO_Fleischer.png)
+![](https://i.ormos.uk/b3/2a/b32ad296c3ca7bc740505aa258c023707ca8fae77445fcee023ab43a9183afb4.png)
 
 **Ethan Fleischer (lead)**
 
@@ -90,31 +90,31 @@ Ethan got his initial internship for *Magic* design by winning the second Great 
 
 One of my favorite things about watching Ethan lead a design is something I first witnessed in the Great Designer Search 2 (and one could argue was one of the major reasons he won): he has a good intuitive knack for figuring out where interesting things lie in a design. *Oath of the Gatewatch* was an especially tricky design, but you wouldn't know that by watching Ethan at work. The set required two distinctively different components to intertwine, and Ethan wove them together beautifully.
 
-![](http://media.wizards.com/2015/images/daily/DESDEVPHOTO_OGW-Hopkins.png)
+![](https://i.ormos.uk/43/7f/437fe6357a31a41c06a105ef9622933be32e73ed943cf5a321548e3be5a1e729.png)
 
 **Graeme Hopkins**
 
 Graeme is one of my secret weapons when putting together a design team. He first came to Wizards after participating in the first Great Designer Search, but has always worked with another group. I borrow him whenever I'm able because he adds so much to any design team I put him on. Graeme approaches a design from a very unique vantage point and always ends up designing cards that no one else does. This was especially handy for a set as quirky as *Oath of the Gatewatch*.
 
-![](http://media.wizards.com/2015/images/daily/DESDEVPHOTO_OGW-Levitch.png)
+![](https://i.ormos.uk/e3/57/e357baee7bce727b1514c16ddb14f113ccd40134513a3fbe5633398d7639a4cd.png)
 
 **Ari Levitch**
 
 Ari was the creative representative, which meant he got to do things like explain what exactly Kozilek does (more on this in a moment). I've talked recently about how in this new era of *Magic* we've doubled down on story, and that means it's extra important in design to have a strong handle on what exactly the story is, who the characters are, and what about the environment is key to making sure the audience knows what they need to know. *Oath of the Gatewatch*, in particular, had an extra task, as we were showcasing the creation of a new team that would be the core of storytelling moving forward—the Gatewatch. Ari (and the whole design team) stepped up and did a great job making the set an extension of the creation of the Gatewatch.
 
-![](http://media.wizards.com/2015/images/daily/DESDEVPHOTO_OGW-Nagle.png)
+![](https://i.ormos.uk/5a/9c/5a9c1c34e593bcda3e08a4391933364e3b40d354172347d257c8e5ee799d2694.png)
 
 **Ken Nagle**
 
 Ken is the third Great Designer Search alumnus (he finished in second place in the first one) working on the *Oath of the Gatewatch* design team. While I still think of Ken as a brash newcomer, he's actually the veteran of the team, now in his eighth year as a *Magic* designer. Ken is a fountain of ideas, so he's always valuable on any design team.
 
-![](http://media.wizards.com/2015/images/daily/DESDEVPHOTO_OGW-Prosak.png)
+![](https://i.ormos.uk/19/e1/19e138ccc827caa693b378e0d332a25c496dedd66f3248cf10c47f6b0d5509d9.png)
 
 **Adam Prosak**
 
 Adam was the development representative on the design team. His job was to make sure we didn't design things that couldn't be developed. This set being as weird as it is kept Adam on his toes, but he always managed to keep us from crossing over the line into the undevelopable (although we came very close).
 
-![](http://media.wizards.com/2015/images/daily/DESDEVPHOTO_OGW-Rosewater.png)
+![](https://i.ormos.uk/8f/66/8f664335552f73fecdc00dc7f74639b83c0a19a0f835fb9159082ab114fed13f.png)
 
 **Mark Rosewater**
 
@@ -176,7 +176,7 @@ For all of design and most of development, it tapped to produce GG. But late in 
 
 Here's the problem. Look at the *Commander (2015 Edition)* version. [Sol Ring](https://web.archive.org/web/20151229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring) has a generic mana cost of 1. It requires one mana of any color to cast. It has an effect that produces two colorless mana. That 1 in the first mana circle and that 2 in the second mana circle mean different things.
 
-![](http://media.wizards.com/2015/images/daily/mana-meanings.png)
+![](https://i.ormos.uk/c9/15/c9151f532b6376c7ceec88f77bea93a177ad5620c5590d70c31578ee0b26465f.png)
 
 We got along for years with this not being too big of a problem, because if the mana circle appeared in the mana cost or in the cost of a text box (usually before a colon), it was generic. If it was something produced as part of an effect, it was colorless. But *Oath of the Gatewatch* was planning to mess this all up because in order to make colorless mana matter, we had to stick it in costs—the place where normally only generic mana goes.
 
@@ -200,7 +200,7 @@ After much soul-searching, not just on the design team but R&D in general, we ca
 
 Here is the symbol we chose:
 
-![](http://media.wizards.com/2015/images/daily/Colorless-symbol.png)
+![](https://i.ormos.uk/01/e9/01e9a877145e63405f7e4e92a23609b6ed585c3c4b7b1071836ef7dcc58d8e62.png)
 
 For those who love technical behind-the-scenes talk, this new mana symbol has caused us to have to rejigger some of our symbolism. Previously, we would have written the effect of a [Sol Ring](https://web.archive.org/web/20151229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring) as "T: Add 2 to your mana pool." Now we'll write it as "T: Add CC to your mana pool," meaning that C now stands for a single colorless mana (using the new symbol). We previously have used C to represent "one of any possible color" for the effect of a [City of Brass](https://web.archive.org/web/20151229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Brass) ("T: Add C") or when writing out a cycle to indicate that you plugged in the appropriate color ("The cycle are all 3C for a 3/3"). In these contexts, C will now be replaced by M (for mana).
 

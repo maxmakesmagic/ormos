@@ -82,7 +82,7 @@ Only Grand Prix Boston-Worcester and Pro Tour *Magic 2015* stand in his way afte
 
 Ochoa pulled out different combinations of powerful cards, like this cluster of powerful white options:
 
-![](http://media.wizards.com/2014/events/gpdc14/sde_white.jpg)
+![](https://i.ormos.uk/3b/1c/3b1c9d4e71c4d7b80c9013bb9c872e83c3c6bbd6d9b31e6c10d47ef09bcac1f5.jpg)
 
   
 
@@ -116,13 +116,13 @@ It wasn't long until Ochoa begane to line up white cards. "It's down to what to 
 
 So what color would Ochoa pair with white? He tried blue first but it didn't make him happy. "This deck can't deal damage very easily," Ochoa explained. "You don't have a lot of offensive power and will stall out. It'll run the risk of giving an opponent a lot of time to play their good spells because you can't kill them fast enough."
 
-![](http://media.wizards.com/2014/events/gpdc14/sde_whiteblue.jpg)
+![](https://i.ormos.uk/8e/69/8e696d2635078425613dd3c70dfdf2282417282553e031f83ad8c295e60dea75.jpg)
 
   
 
 He set aside the blue cards and picked up the stack of black instead. "This looks a lot better. This deck's going to be white-black."
 
-![](http://media.wizards.com/2014/events/gpdc14/sde_whiteblack.jpg)
+![](https://i.ormos.uk/df/d0/dfd09a8ea7d867c03716b49f9aa798391df28db3bdde391a1041da973dfc4542.jpg)
 
   
 
@@ -191,7 +191,7 @@ Do you think it's missing some cards? What about removal like [Oppressive Rays](
 
 Is there another deck hidden in here? "Maybe some people with want to play the green," Ochoa said "but it's going to be really hard to get away from the white."
 
-![](http://media.wizards.com/2014/events/gpdc14/sde_whitegreen.jpg)
+![](https://i.ormos.uk/d0/b5/d0b525e26a6e4fa923eee715cf94d0cb4a894471dda072f694fe5bbbd6c5a9d7.jpg)
 
   
 

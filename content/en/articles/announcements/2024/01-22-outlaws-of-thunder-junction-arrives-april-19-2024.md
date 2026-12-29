@@ -62,7 +62,7 @@ render_recovery: []
 ---
 *Outlaws of Thunder Junction*, *Magic*'s first Western-themed set, rolls into participating Wizards Play Network stores on April 12 for Prerelease events. Then the showdown continues with the official release to follow on April 19.
 
-![](https://media.wizards.com/2024/images/daily/1920x1080_OTJ_Key-Art.jpg)
+![](https://i.ormos.uk/1e/14/1e14653518958d69681cd4d1947d31f786ee2d8b081d48a5dc142e4e73a5b239.jpg)
 
 Art by: [Lie Setiawan](https://web.archive.org/web/20240122000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Lie%20Setiawan%22])
 

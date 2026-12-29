@@ -56,22 +56,22 @@ Huang Hao-shan is no stranger to Grand Prix events in the Asia-Pacific region, w
 
 He and a couple of friends flew into Christchurch 18 days ago, a city once known for its gardens and now sadly known for its heartbreaking earthquakes. Also I am from there, so it has that going for it, too. From there they drove across to the West Coast to take in Franz Josef Glacier, before driving south to Lake Wanaka, and then to New Zealand’s adventure capital; Queenstown.
 
-![](http://media.wizards.com/2015/events/gpauc15/Huang_LakeBack.jpg)  
+![](https://i.ormos.uk/a0/b0/a0b0e9c4f72dbd7d11ca67298f401afdb0cd93136aae074a62c38319d2780698.jpg)\
 *(Photo provided by Huang Hao-shan)* 
 
 Queenstown was a personal favourite for Hao-Shan. “I went sky-diving and white-water rafting,” he replied with a grin, with no apparent regard for his own personal safety. He did at least avoid bungee jumping, understanding that bridges are better utilised for crossing divides, not jumping into them.
 
-![](http://media.wizards.com/2015/events/gpauc15/Huang_Lake.jpg)  
+![](https://i.ormos.uk/d2/4b/d24b1e15fb432b459b289f5ab7f169e9e9d5b31e216ab9a325714e29d0c7305b.jpg)\
 *(Photo provided by Huang Hao-shan)* 
 
 From there they drove to beautiful Lake Tekapo (where I proposed to my beautiful wife) and then back down south to Dunedin, a city known for its castle, and once being the largest city in New Zealand. Then it was the long drive up the East Coast to Picton where they caught the Inter-Island ferry to Wellington, the Actual Capital, and home to Te Papa Tongarewa: The Museum of New Zealand, Peter Jackson, and [Flight](https://web.archive.org/web/20150313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flight) of the Conchords. From Wellington they drove to Rotorua, known for its geothermal geysers and mud pools, before finally driving into Auckland for the Grand Prix.
 
-![](http://media.wizards.com/2015/events/gpauc15/Huang_Glacier.jpg)  
+![](https://i.ormos.uk/a0/23/a02318842997dee14966db6ffb15b34984fc3059847470de81fb95ca864d0f22.jpg)\
 *(Photo provided by Huang Hao-shan)* 
 
 “I fly home on Tuesday,” Hao-Shan admitted sadly, but then brightened up, “but then in two weeks it’s off to the Pro Tour in Brussels!”
 
-![](http://media.wizards.com/2015/events/gpauc15/Huang_QT.jpg)  
+![](https://i.ormos.uk/02/31/02311f3912cc1e7d89b9bd3a137b177205573bb1363a5f666690c0e0fbff41c8.jpg)\
 *(Photo provided by Huang Hao-shan)* 
 
 I live in Australia now, and whenever anyone asks me “I’m going to New Zealand, where should I go and what should I see?” I usually tell them to do pretty much exactly what Hao-Shan did over the last few weeks. He chose exceptionally well.

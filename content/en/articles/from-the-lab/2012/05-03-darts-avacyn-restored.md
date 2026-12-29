@@ -153,7 +153,7 @@ It's always tricky to survey a full list of new cards and juggle the possible th
 
 Let's begin with one of *Avacyn Restored*'s aforementioned Johnny delights, the twisted cravings of Exquisite Blood. On the surface, this card appears to capture all that is vampiric—the juicy longing of life drainage. Whenever your opponent would lose any life, Exquisite Blood will see to it that you gain that much life.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl193_exq.jpg) 
+![](https://i.ormos.uk/cd/18/cd188f802c72275f9005c72dd42c0b6fd75de1289a518ef3b02ab1fbf31ad016.jpg)
 
 Exquisite Blood | Art by [Cynthia Sheppard](https://web.archive.org/web/20120503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Cynthia+Sheppard%22])
 
@@ -224,7 +224,7 @@ The final additions were mana acceleration (Orzhov Signet works) and some other 
 
 Ahh... the ten-mana sorcery. The various representatives of this small sect of **Magic** cards have put in their time over the years as incredibly game-changing spells, from Storm Herd's massive life-bent Pegasus swarm to Time Stretch's whopping turn-taking to Decree of Annihilation's atomic strike. Newcomer Primal Surge is the latest to join the party, and by gum, it packs quite a potential punch. The phrase "repeat this process" is always ripe for fantastic shenanigans.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl193_pri.jpg) 
+![](https://i.ormos.uk/f0/10/f010057dec549c38b525b5a7d94d31b020c09cea172a791f8013fdb315d00159.jpg)
 
 Primal Surge | Art by [David Rapoza](https://web.archive.org/web/20120503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22David+Rapoza%22])
 
@@ -299,7 +299,7 @@ Wow! I love the use of Rune-Scarred Demon here as a Tutor in permanent form. And
 
 The exile zone has become increasingly relevant in recent years. In accordance with the modern trends of **Magic**, it received a sleek makeover some years ago. No longer the mouthy "removed from the game" zone, it's now basically an ethereal graveyard. Some of my favorite cards interact with this zone of mystery, like Pull from Eternity and Mirror of Fate. I'm willing to add Misthollow Griffin to that list. Dripping with elegance, the card is in my view the ideal mythic rare, both bizarre and balanced.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl193_mis.jpg) 
+![](https://i.ormos.uk/d8/31/d83126210624002b45e10ed68e989e11fdca9bf5e8fbdfc48ca504fed99fab02.jpg)
 
 Misthollow Griffin | Art by [Jaime Jones](https://web.archive.org/web/20120503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Jaime+Jones%22])
 

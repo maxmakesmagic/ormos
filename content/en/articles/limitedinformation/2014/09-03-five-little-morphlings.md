@@ -82,7 +82,7 @@ It just happens.
 
 I know. Just trust me, it simply happens. Or you can trust Rules Manager Matt Tabak, who goes into greater detail [here](/en/articles/feature/2014/08-31-mechanics-of-khans-of-tarkir#anchor6).
 
-![](http://media.wizards.com/images/magic/daily/li/2014/cardart_jlkasjda.jpg)
+![](https://i.ormos.uk/a0/59/a059c7f25e751c0b42c3946009d6352101c70b5d81c99d02728305e6c7a20740.jpg)
 
 Art by [Clint Cearley](https://web.archive.org/web/20140903000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Clint+Cearley%22%5D)
 

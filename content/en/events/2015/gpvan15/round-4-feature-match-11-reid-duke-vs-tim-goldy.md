@@ -74,7 +74,7 @@ Duke’s next play completely flipped the script: [Garruk Wildspeaker](https://w
 
 **Duke 1 – Goldy 0**
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan_r4duke.jpg)
+![](https://i.ormos.uk/27/e3/27e38e3fd7e5f4d8a0091d7f8f5b1322c1f6b0194e040ac346cd57012b26c9a2.jpg)
 
 “Somehow I don’t have much of a sideboard for [Death Cloud](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Cloud).”
 
@@ -88,7 +88,7 @@ Duke bricked on his draw step and sent it back to Goldy. Goldy was likewise hand
 
 **Duke 1 – Goldy 1**
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan_r4goldy.jpg)
+![](https://i.ormos.uk/93/8f/938f766350c8f03c13ecd632497e23818787832c1ef2e48a3617d65ea3d0cb14.jpg)
 
 Goldy picked apart Duke’s hand early with [Thoughtseize](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) and [Inquisition of Kozilek](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek), leaving him with only lands. Duke’s deck was kind, however, offering up [Sakura-Tribe Elder](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) and then [Garruk Wildspeaker](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Wildspeaker) after Goldy brought out [Soulfire Grand Master](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulfire+Grand+Master). Duke upped Garruk’s loyalty and passed, his Elder diving in front of the incoming Master and searching out a land. Duke made a beast and passed it back.
 

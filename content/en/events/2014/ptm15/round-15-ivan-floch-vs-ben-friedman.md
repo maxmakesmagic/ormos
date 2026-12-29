@@ -58,7 +58,7 @@ Ben Friedman is a rising star in the *Magic* community. Don't be fooled by his r
 
 This is it. The final step on the path for greatness. The winner of this match will secure a spot in the Top 8 of Pro Tour *Magic 2015*. Both of these players have probably already locked up Gold for next season, but a win here could catapult either of them to Platinum status with a strong Sunday showing. Waiting for the match to start, both players sat in what would've been complete silence if it weren't for the enormous volume of Friedman's outfit. 
 
-![](http://media.wizards.com/2014/events/ptm15/r15_floch_friedman.jpg)
+![](https://i.ormos.uk/58/ab/58abaf53a8db8e2e2ba3b00560bc1ebb552441179c4e827b75461d4f94f15cc9.jpg)
 
  *Both Ivan Floch and Ben Friedman were fighting for a Top 8 finish. Who would lock themselves in?* 
 
@@ -70,7 +70,7 @@ Friedman and Floch both started the first game on six cards. Friedman's turn thr
 
 Both players kept their opening seven at the start of the second game. Friedman made the first play of the game with [Lifebane Zombie](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie), but Floch had [Syncopate](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate) to keep the pressure off. [Jace, Architect of Thought](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought) came down into an empty board and ticked down immediately. Friedman killed the Jace with his [Mutavault](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault), but the mana sued to do so meant that he would be unable to play anything else that turn. Another Jace came down for Floch and he ticked it up. Friedman, with his opponent tapped out, used the opportunity to resolve [Underworld Connections](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections). Floch brought his Jace down to three and found [Dissolve](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve). [Mutavault](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) tried to come at the Jace, but [Quicken](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicken) and [Supreme Verdict](https://web.archive.org/web/20140802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) from Floch meant the Planeswalker would go untouched. 
 
-![](http://media.wizards.com/2014/events/ptm15/r15_friedman.jpg)
+![](https://i.ormos.uk/02/65/0265dd480b0b121c4b4f1c6c6b2a8c20eec547e05c41c2725cfd4d91d45fe754.jpg)
 
  *Friedman's discard can do a thorough job of keeping his opponent off of their big spells.* 
 

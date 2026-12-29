@@ -69,7 +69,7 @@ This has been an excellent couple of weeks for Adrian Sullivan. After falling ju
 
 Both Sullivan and Wise are running the WU Control deck that has supplanted Esper Control as the dominant control deck in Standard. It is a pure control deck, relying on blue counterspells to keep things from hitting the board and white to clear away the permanents that have. Between [Supreme Verdict](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict), [Detention Sphere](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere), and a slew of other potential removal spells, WU Control is able to buy enough time for cards like [Sphinx's Revelation](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) to find the Planeswalker threats: [Jace, Architect of Thought](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought), and [Elspeth, Sun's Champion](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion). For those long mirror matches, such as this one, [Elixir of Immortality](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elixir+of+Immortality) works especially hard, giving the deck that is able to activate it inevitability in this grinding matchup.
 
-![](http://media.wizards.com/2014/events/gpchi14/qf_game2.jpg)
+![](https://i.ormos.uk/2c/c0/2cc064991768b8f1708fd51d2cf50e01027eb5455eae1ab8808a172f87d6ee7f.jpg)
 
  
 
@@ -97,7 +97,7 @@ Wise was perilously close to finishing the game out, winning the game 41-6 thank
 
 With the board clear, Sullivan managed to start gaining the lead with a [Jace, Architect of Thought](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought). Jace's card advantage allowed Sullivan to drain Wise's hand before refilling his deck with his own [Elixir of Immortality](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elixir+of+Immortality). Wise was effectively finished. He tried to find something to finish things off, but his [Sphinx's Revelation](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) only hastened his demise. With only four cards in his deck, none of which were actually capable of winning the game, Wise conceded.
 
-![](http://media.wizards.com/2014/events/gpchi14/qf_sullivan.jpg)
+![](https://i.ormos.uk/de/3e/de3ec51fe14c69af1861fa32d6d1a79f131a7040aa4be3d1c00d312c42b5f1bd.jpg)
 
 *Adrian Sullivan*
 

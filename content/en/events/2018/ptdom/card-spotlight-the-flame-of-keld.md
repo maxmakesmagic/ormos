@@ -194,7 +194,7 @@ The first name on my list was Reed Alexander. I looked for him during the Booste
 
 In the end, no one else on his testing team decided to run the deck, though many were tempted. "You're basically doing an imitation of Modern Burn, and the deck does have some insane matchups. Game 1 against White-Blue Control, I was winning like 80 percent of the time, and it wasn't even close."
 
-![](http://media.wizards.com/2018/events/ptdom/keld_alexander.jpg)  
+![](https://i.ormos.uk/86/0a/860a7d7d3b92cf18b9f5278dc77fd96b856796a61d9770051f85adb5a4d9e7a6.jpg)\
 *Reed Alexander was one of the few players who sleeved up [The Flame of Keld](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Flame+of+Keld) for his Standard deck, as its explosive draws showed remarkable promise.*
 
 Regarding [The Flame of Keld](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Flame+of+Keld) in draft, Alexander explained that he and his team had a lot of success drafting aggressive red decks, either with black or more often with blue. "Dan Ward was probably the biggest proponent of the archetype, and after testing it in Standard, we realized that maybe we should try the card in Limited too! It didn't disappoint. It's good! It should go into a lot of red decks. Not all of them, but it should see more play than it does at the moment."

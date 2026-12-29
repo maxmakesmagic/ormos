@@ -80,7 +80,7 @@ Love Your Local Game Store is back, and stores are excited to welcome players ba
 
 # In-Store Foil Retro Frame Sol Ring Promo
 
-![Spend $50 on Magic sealed products at your local game store for a promo Sol Ring card](https://media.wizards.com/2022/images/daily/en_j6McaZDEhC.jpg)
+![Spend $50 on Magic sealed products at your local game store for a promo Sol Ring card](https://i.ormos.uk/b8/a6/b8a63c966d7705fda2a86e754ce002282adf9b2c6a644dc6409486ae67e85466.jpg)
 
 Beginning July 1, you can claim a foil retro frame promo Sol Ring when you spend $50 US on *Magic: The Gathering* sealed products at [your local WPN game store](https://web.archive.org/web/20220630000000/https://locator.wizards.com/)!
 
@@ -90,7 +90,7 @@ You can take advantage of this promotion more than once, but only one promo card
 
 # *Double Masters 2022* Release Events
 
-![Double Masters 2022 logo](https://media.wizards.com/2022/images/daily/en_1ZVOMvSnWA.png)
+![Double Masters 2022 logo](https://i.ormos.uk/99/e4/99e403371d94daf6cdfe23a52732bf60092bf970afe6f2ef2841befe7a70d04c.png)
 
 The launch of the Love Your Local Game Store promotion coincides with two events supporting [*Double Masters 2022*](https://web.archive.org/web/20220630000000/https://magic.wizards.com/en/products/double-masters-2022), a set packed with powerful and stylish reprints.
 

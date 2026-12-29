@@ -90,7 +90,7 @@ Welcome to my first *Streets of New Capenna* preview article. Today, I'll start 
 
 The story of *Streets of New Capenna*'s design starts with this image:
 
-![Original Art Plate For Demon Mobster World](https://media.wizards.com/2022/images/daily/eXdFmrw8gp.jpg)
+![Original Art Plate For Demon Mobster World](https://i.ormos.uk/86/39/8639e70587f777d8030b8a0c1fe82b0e4cdb93ec4ba7f1a705499612ed90ae18.jpg)
 
 Art by: [Anna Steinbauer](https://web.archive.org/web/20220407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Anna%20Steinbauer%22%5D)
 

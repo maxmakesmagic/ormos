@@ -77,7 +77,7 @@ And they were going to come back with an appetite.
 
 That's where Fizz came in.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_bubblingcauldron.jpg)
+![](https://i.ormos.uk/f1/36/f1367429c406aee6b2fef58bf630630c3e0d618078c2c7682b4aa232668b79c1.jpg)
 
 [Bubbling Cauldron](https://web.archive.org/web/20140730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bubbling+Cauldron) | Art by [Eric Deschamps](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Eric+Deschamps%22%5D)
 
@@ -161,7 +161,7 @@ Fizz took a deep breath.
 
 "HOT SOUP! COMIN' THROUGH!"
 
-![](http://media.wizards.com/2014/images/cardart/cardart_hotsoup.jpg)
+![](https://i.ormos.uk/64/11/6411f92e621ba5cf42b8093cf201801aea198ac2bd49c4da0c2842c95fff922d.jpg)
 
 [Hot Soup](https://web.archive.org/web/20140730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hot+Soup) | Art by [David Palumbo](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22David+Palumbo%22%5D)
 
@@ -171,7 +171,7 @@ The goblins scrambled to get out of her way, and she ran onward...
 
 She stood up, dusted herself off, and looked around. Behind her, the source of her near-disaster, was a goblin minelayer.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_goblinkabloomist.jpg)
+![](https://i.ormos.uk/93/05/9305c3201ccdcaf97b2a60c8cd3edcbba023b3b8d9f7c286b8fc119b81d48fb3.jpg)
 
 [Goblin Kaboomist](https://web.archive.org/web/20140730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Kaboomist) | Art by [Kev Walker](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Kev+Walker%22%5D)
 
@@ -209,7 +209,7 @@ Fizz rounded a corner and skidded to a halt behind a line of goblins carrying la
 
 "Ember haulers ready!" yelled an unseen sergeant.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_emberhauler.jpg)
+![](https://i.ormos.uk/a5/26/a52648089965e99bf16094983e26117724b3505f811adb4f06c26756af4cab78.jpg)
 
 [Ember Hauler](https://web.archive.org/web/20140730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Hauler) | Art by [Steve Prescott](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Steve+Prescott%22%5D)
 
@@ -251,7 +251,7 @@ The irregulars surrounded Fizz and her soup pot.
 
 There, at the edge of the crater, stood a dashing figure, sword upraised.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_goblinrabblemaster.jpg)
+![](https://i.ormos.uk/04/44/0444523f5a8e2cc975566d4a6b098271a096230fc3fa1153f322f2e856d639bb.jpg)
 
 [Goblin Rabblemaster](https://web.archive.org/web/20140730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster) | Art by [Svetlin Velinov](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Svetlin+Velinov%22%5D)
 
@@ -337,7 +337,7 @@ The goblins shrugged.
 
 After much grousing, some frantic inflating, and only a little bit of frog drool in the soup, the balloon began to rise into the air.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_goblinballoonbrigade.jpg)
+![](https://i.ormos.uk/6f/85/6f8558817b4d1e1c9074539dd8e1b43a8b9f0630b810823a8e6a917edaabdf64.jpg)
 
 [Goblin Balloon Brigade](https://web.archive.org/web/20140730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Balloon+Brigade) | Art by [Lars Grant-West](https://web.archive.org/web/20140730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Lars+Grant-West%22%5D)
 

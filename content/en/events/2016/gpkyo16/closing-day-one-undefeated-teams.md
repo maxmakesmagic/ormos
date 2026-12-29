@@ -56,19 +56,19 @@ While 779 teams started today with high hopes, only two teams could close out th
 
 At table 1 sat the powerhouse team of Ken Yukuhiro, Hiroaki Kitahara, and Kentaro Yamamoto. The three friends and long time teammates started off quickly at 8-0. Only one more team stood in their way from a perfect 9-0 record: Yuuichi Matsubara, Naoto Fukuoka, and Taiga Ikushima.
 
-![](http://media.wizards.com/2016/events/gpkyo16/gpKyoto16_r9YukuhiroYamamoto.jpg)  
+![](https://i.ormos.uk/a1/fd/a1fda1c43a56e5fc8ec2390ae2f2a3f95f57a454335695c56d3f1d6280d40ef2.jpg)\
 *(left to right) Ken Yukuhiro, Hiroaki Kitahara, and Kentaro Yamamoto*
 
 In the feature match area sat the other pair of undefeated teams. Shunsuke Yao, Masahiro Kuroda, and Kojiro Omonishi felt pretty good about their chances going into this round having just dispatched Lee Shi Tian, Katsuhiro Mori and Tomoharu Saito in round 8. Their opponents, Shogo Watanabe, Jotaro Kobayashi, and Atsushi Kabeya, had something to say about that, though, entering the final round of the day with a 7-0-1 record
 
-![](http://media.wizards.com/2016/events/gpkyo16/gpKyoto16_r9TeamKuroda.jpg)  
+![](https://i.ormos.uk/1c/2a/1c2aedaefe28a43e04f717a1c177b86930ad90f221133b53ac5a0e8213727412.jpg)\
 *(left to right) Kojiro Omonishi, Masahiro Kuroda, and Shunsuke Yao*
 
 On table 1 the first match finished in a flash: Kitahara took a quick match over Fukuoka putting his team up 1-0.
 
 Shortly thereafter, Yamamoto defeated Ikushima. With both players playing blue-red decks, Yamamoto was able to get out a pair of [Rattlechains](https://web.archive.org/web/20160910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rattlechains) in the second game and win the round for his team before Yukuhiro finished his second game.
 
-![](http://media.wizards.com/2016/events/gpkyo16/gpKyoto16_r9YukuhiroWin.jpg)  
+![](https://i.ormos.uk/ad/2a/ad2a88a6c615c339acdba1f163aa42f5716ff9e485f0c5698dba0bb69082ef53.jpg)\
 *(left to right) Kentaro Yamamoto, Ken Yukuhiro, and Hiroaki Kitahara*
 
 Meanwhile, in the feature match area, Yao was the first to win over Watanabe. Knowing the rest was out of his hands, Yao looked on towards his teammates and offered the occasional piece of advice. Before long, the Kabeya beat out Omonishi in a White on White mirror match to tie things up at one match a piece.
@@ -77,4 +77,4 @@ With everything on the veterans shoulder, Masahiro Kuroda started his third game
 
 Congratulations to your two undefeated teams Ken Yukuhiro, Hiroaki Kitahara, and Kentaro Yamamoto; and Shunsuke Yao, Masahiro Kuroda, and Kojiro Omonishi!
 
-![](http://media.wizards.com/2016/events/gpkyo16/d1_undefeated.jpg)
+![](https://i.ormos.uk/34/10/3410f62bd2daf569dbde9f975df4b92158f988403ea028740e124bb8a7dd2cf8.jpg)

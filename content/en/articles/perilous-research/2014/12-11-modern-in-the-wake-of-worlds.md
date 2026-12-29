@@ -69,7 +69,7 @@ render_recovery:
 ---
 Last week, we got a chance to watch the best players in the world battle in the 2014 World Championship. The World Championship may not have a huge number of rounds in each given format, but the decks that do well tend to have a huge effect on the metagame. Today, we'll be taking a look at the undefeated decks from the most recent *Magic Online* Modern Daily event and discussing their place in the post-Worlds Modern metagame.
 
-![](http://media.wizards.com/2014/images/daily/cardart_titansstrength.jpg)
+![](https://i.ormos.uk/b3/ca/b3ca9f70486099db0f895bd62f3ea62a94f939d6672cba2ab91a7e1373911f69.jpg)
 
 [Titan's Strength](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titan%27s+Strength) | Art by: [Karl Kopinski](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Karl%20Kopinski%22%5D)
 

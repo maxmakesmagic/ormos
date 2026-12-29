@@ -37,7 +37,7 @@ archive_source:
   sha256: 4aa2f8250ce22d273b64653d7c3bc9d6296b67105e687182a5230b3bfa510b21
 render_recovery: []
 ---
-![](http://media.wizards.com/images/magic/promotional/MagicCelebration/MagicCelebration_InsidePage_Header.jpg) 
+![](https://i.ormos.uk/73/46/7346b650307e17a71350f614221af4beab310c62fa45470b3ed5dc18aeba1f70.jpg)
 
   
 
@@ -45,13 +45,13 @@ render_recovery: []
 
 > *   **Either Steam® or Xbox LIVE® Arcade:** You’ll get a special code for an exclusive Duels of the Planeswalkers 2012 digital item – a Dragon picture pack!
 
-![](http://media.wizards.com/images/magic/promotional/MagicCelebration/MagicCelebration_InsidePage_DragonPack.jpg) 
+![](https://i.ormos.uk/05/cf/05cf53419730f416701c481ec011e0c4681b5e2ba6874f666ea2caa7e32a0b20.jpg)
 
   
 
 > *   **PlayStation® Network:** You’ll receive Garruk’s axe as a Sony Home avatar item!
 
-![](http://media.wizards.com/images/magic/promotional/MagicCelebration/MagicCelebration_InsidePage_GarrukAxe.jpg) 
+![](https://i.ormos.uk/32/4b/324bad57d8a888eb8eaa5cc022bc4e206df6df9202fb830b7ff6ccb15bafaca8.jpg)
 
   
 
@@ -65,7 +65,7 @@ And no matter what platform you're on you'll receive:
 
 Play now at a Friday Night Magic event near you! 
 
-![](http://media.wizards.com/images/magic/promotional/MagicCelebration/MagicCelebration_InsidePage_FNMLogo.jpg) 
+![](https://i.ormos.uk/12/8a/128afa8c1db1050a5d3bed94f67e617fcfd319903677a9181374afade39775ef.jpg)
 
   
 

@@ -64,7 +64,7 @@ The first game started slow and Johnson was able to stick an early [Nissa, Voice
 
 Things got awkward for Severa when he failed to find any creatures with [Collected Company](https://web.archive.org/web/20160530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) on the following turn.
 
-![](http://media.wizards.com/2016/events/gpmin16/GPMINN_16t4severa.jpg)  
+![](https://i.ormos.uk/24/01/2401ca99ecb86e5998a3fa2bd88c4d8d8080779bf885c997399da384719f341c.jpg)\
 *Matt Severa*
 
 Johnson had all the time in the world to apply more and more pressure. Soon, [Archangel Avacyn](https://web.archive.org/web/20160530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn) had joined the fray and Severa would be forced to engineer a racing game plan in order to achieve victory.
@@ -85,7 +85,7 @@ The second game was similarly slow, which is rarely a good sign for Severa, who 
 
 This time it was [Gideon, Ally of Zendikar](https://web.archive.org/web/20160530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar), and tokens were being spewed onto the table turn after turn as Severa tried to keep up with card advantage from [Tireless Tracker](https://web.archive.org/web/20160530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker).
 
-![](http://media.wizards.com/2016/events/gpmin16/GPMINN_16t4Johnson.jpg)  
+![](https://i.ormos.uk/8f/5d/8f5d7784d096ac59092acef9a7b25e6c7a084fae476d985849fec0cb0d1b1660.jpg)\
 *Alex Johnson*
 
 Severa kept drawing lands and the card advantage he was accruing from multiple sources wasn't enough to get him back into the game.

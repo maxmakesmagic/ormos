@@ -60,7 +60,7 @@ As with every Team Limited event, team dynamics are as important as gameplay mec
 
 ### Watanabe-Nakamura-Yasooka
 
-![](http://media.wizards.com/2017/events/gpshi17-2/gpShizuokaAutumn2017_Day1_Team_Watanabe_Nakamura_Yasooka.jpg)  
+![](https://i.ormos.uk/94/54/9454d636d427b4fa551f1f584428c20b7684970c77b1f410ad014928d6e2265b.jpg)\
 *(9) Yuuya Watanabe, Hajime Nakamura, and (7) Shota Yasooka*
 
 After the pair's dominating performance at the [2017 Japan National Championship](/en/articles/event-coverage/undated/2017-japan-national-championship-2), Yuuya Watanabe and Shota Yasooka will be headed to the World *Magic* Cup together but they were not teamed up with the 2017 Japan National Champion for now. Instead, they opted for Hajime Nakamura (a lesser-known Nakamura compared to the Shuhei who was in the commentator booth this weekend).
@@ -69,7 +69,7 @@ The two Pro Tour Hall-of-Famers need little introduction so let's focus on Nakam
 
 ### Aridome-Osawa-Shimura
 
-![](http://media.wizards.com/2017/events/gpshi17-2/gpShizuokaAutumn2017_Day1_Team_Matsumoto_Ichikawa_Takimura_Team_Shimura_Osawa_Aridome.jpg)  
+![](https://i.ormos.uk/f9/30/f9302cef2ea85a90e32dcf271bfe8f26e20156e0f1450340c8d5ec16f4e909c6.jpg)\
 *Ichirou Shimura, Takuya Osawa, and Yuta Hirosawa*
 
 Since we're in Ixalan and speaking of Dinosaurs, here are three veterans with a combined of fifty years of *Magic* experience between them.
@@ -82,19 +82,19 @@ These old friends will leverage their wealth of experience and close rapport to 
 
 ### Matsumoto-Ichikawa-Takimura
 
-![](http://media.wizards.com/2017/events/gpshi17-2/gpShizuokaAutumn2017_Day1_Team_Matsumoto_Ichikawa_Takimura.jpg)  
+![](https://i.ormos.uk/79/73/7973df5f38c380bcd25e69a4af4576b332fa833f00693e281dc8a60d718bcac2.jpg)\
 *Yuki Matsumoto, Yuuki Ichikawa, and Kazuyuki Takimura*
 
 Yuki Matsumoto, Yuuki Ishikawa, and Kazuyuki Takimura might just be the happiest-looking team in the room. For sure, they were excited about Ixalan Limited and were ready for whatever came their way. This was not the first time that they have teamed together and their greatest achievement collectively was winning [Grand Prix Kyoto 2016](/en/articles/event-coverage/undated/grand-prix-kyoto-2016) together.
 
-![](http://media.wizards.com/2017/events/gpshi17-2/gpShizuokaAutumn2017_Day1_Kyoto2016Champions_Team_Matsumoto_Ichikawa_Takimura.jpg)  
+![](https://i.ormos.uk/67/b2/67b219b5d410ddaab7485a9474cf6591e7e964ccfa99b8b75e4dbd17af05faea.jpg)\
 *Grand Prix Kyoto 2016 Champions!*
 
 Enough said, these guys are great at Team Limited and all eyes are on them to repeat this weekend!
 
 ### Tsumura-Mori-Hirosawa
 
-![](http://media.wizards.com/2017/events/gpshi17-2/gpShizuokaAutumn2017_Day1_Team_Hirosawa_Mori_Tsumura.jpg)  
+![](https://i.ormos.uk/fc/64/fc647ffe856e5853f8d0cf62edc980613a41167c49f3b83a819f147c63f8938b.jpg)\
 *Yuta Hirosawa, Katsuhiro Mori, and Kenji Tsumura*
 
 Last but not least, we'd light to highlight the trio of Tsumura-Mori-Hirosawa. You guys already know who is the Pro Tour Hall-of-Famer and who is a former World Champion, so let's zone in on Yuta Hirosawa and find out why two Japanese juggernauts have decided to pick him as the third! According to Katsuhiro Mori and Kenji Tsumura, Hirosawa was not only a close friend, but also a strong player.
@@ -105,7 +105,7 @@ Yuta Hirosawa has played *Magic* for over fifteen years and made his first (and 
 
 (12) Kelvin Chew and (16) Lee Shi Tian were two players headed for the 2017 World Championship in Boston. However, before their far-flung flight coming Monday, they've still got business here in Asia. Teaming with with Pro Tour Theros Champion Jérémy Dezani, they were one of the strongest teams in the room. Since Ixalan Limited was a relatively-new format and nobody had a whole lot of practice thus far, the trio would rely on whatever they learned at the Prereleases and bank on their years of experience to tackle the brand new format.
 
-![](http://media.wizards.com/2017/events/gpshi17-2/gpShizuokaAutumn2017_Day1_Team_Dezani_Lee_Chew1.jpg)  
+![](https://i.ormos.uk/9b/e5/9be5f0f87dd867be792e9ef274cce0121d7c28560d6f93d14e977a553c26b265.jpg)\
 *The work began!*
 
 After customarily sorting out their card pool by color and arranging them by mana cost, the first thing they zoned in upon were the two-drops. Two mana creatures were of utmost importance in Team Sealed Deck and the trio felt that this was a key indicator in determining how colors were to be paired. The next bottleneck were the five-drops. Since this was a faster format than regular Ixalan Sealed Deck, it was also imperative not to have too many five-costed cards. For example, despite [Shining Aerosaur](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shining+Aerosaur) being a decent finisher with great stats and a relevant creature type, the team left the third copy in the sideboard, making sure to have no more than three or four five-costed cards as a general guideline.
@@ -127,7 +127,7 @@ Since they were exploring the perilous plane of Ixalan, the three players decide
 
 "In that case, if you guys really think Blue-Green Merfolk is unplayable, can you pass me all the blue (cards)? I want to try it with other colors," Dezani suggested. Without a second word, Lee and Chew pull the plug on the Merfolk party and surrendered their blue cards to Dezani, who moved on to attempt pairing them with white or black (to no avail).
 
-![](http://media.wizards.com/2017/events/gpshi17-2/gpShizuokaAutumn2017_Day1_Team_Dezani_Lee_Chew2.jpg)  
+![](https://i.ormos.uk/9f/4e/9f4ecabd031b1a73c42b5de4d439b64108b064145aa81983a8eb62693bf5d727.jpg)\
 *Dezani and Chew swap seats (and projects).*
 
 Five minutes later, Dezani was convinced of his judgment and stood firm. "Pairing green with red for Dinosaurs is bad. The deck is just a bunch of big creatures with no spells, no ramp, no support, no nothing. Pairing green with blue is our best bet. And regardless of what you guys think about the deck, it can win a lot of games with the rares. If things go bad, we can still rely on [Entrancing Melody](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entrancing+Melody) and River's [Rebuke](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rebuke) to steal games. I am pretty sure that you *have* to pair green with blue, while the other two decks share the white, red, and black cards. There is no other way."
@@ -140,7 +140,7 @@ Finally convinced, Lee and Dezani had a brief conversation about which color to 
 
 *   A White-Black midrange Vampires deck with an assortment of great removal spells and lifelink creatures as a foil to the aggro decks they were expecting to face. [Contract Killing](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contract+Killing), [Bright Reprisal](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bright+Reprisal) and [Walk the Plank](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walk+the+Plank)s can deal with nasty monsters, while [Skulduggery](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skulduggery)s were extremely efficient against fast decks.
 
-![](http://media.wizards.com/2017/events/gpshi17-2/gpShizuokaAutumn2017_Day1_Team_Dezani_Lee_Chew4.jpg)  
+![](https://i.ormos.uk/ac/ac/acacb9a490c1083d4dea033e668228ee9cd66411b70690d1f15a9e2e6b6d5500.jpg)\
 *Jérémy Dezani, Lee Shi Tian, and Kelvin Chew*
 
 Interestingly, Register Alpha was left on the sidelines. Dezani said, "I dislike Gold cards in Team Limited in general, half the time we end up not playing those." With that, they registered their deck and headed for Round 1. How will Chew, Lee, and Dezani fare today? How did their expectations pan out?
@@ -172,10 +172,10 @@ There are a total of [20 Merfolk in *Ixalan*](https://web.archive.org/web/201709
 
 River Heralds' Boon, [Jade Guardian](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jade+Guardian), [Vineshaper Mystic](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vineshaper+Mystic), and [Shaper Apprentice](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaper+Apprentice) are the most compelling reasons to include more Meffolk in your deck - or if you know your opponent has six [Walk the Plank](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walk+the+Plank)s. However, there is little reason to deliberately increase your Merfolk count. [Deeproot Warrior](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deeproot+Warrior), [Merfolk Branchwalker](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Branchwalker), [Shapers of Nature](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shapers+of+Nature), and [Watertrap Weaver](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watertrap+Weaver) are solid cards in their own right, regardless of their creature type. Sure enough, Ryoichi Tamada curved out beautifully (on successive turns) with [Deeproot Warrior](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deeproot+Warrior), [Watertrap Weaver](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watertrap+Weaver), [Chart a Course](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chart+a+Course) and [Shaper Apprentice](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaper+Apprentice), [Snapping Sailback](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapping+Sailback), [Wind Strider](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Strider), and finally [Shapers of Nature](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shapers+of+Nature). which was good enough to beat an opposing turn-six [Carnage Tyrant](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnage+Tyrant) in a crucial match during Round 7!
 
-![](http://media.wizards.com/2017/events/gpshi17-2/gpShizuokaAutumn2017_Day1_Team_Kawasaki_Kakumae_Tamada1.jpg)  
+![](https://i.ormos.uk/db/67/db673ebe7ca667e7823899d785846b239a837913c0fe4c55988804e888e07c7a.jpg)\
 *Teammates Keita Kawasaki and Teruya Kakumae watch on as the outcome on the match hinged upon this nail-biting Game 3.*
 
-![](http://media.wizards.com/2017/events/gpshi17-2/gpShizuokaAutumn2017_Day1_Team_Kawasaki_Kakumae_Tamada2.jpg)  
+![](https://i.ormos.uk/19/3a/193a99509bc066a8d3d87190a2011aeb3adbc6ba8aab0a0998f89080f61f4764.jpg)\
 *You could change the creature types of all the creatures on the board an irrelevant type and still have quite the same commanding board against a [Carnage Tyrant](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnage+Tyrant).*
 
 ### Vampires
@@ -196,7 +196,7 @@ There are a total of [20 Vampires in *Ixalan*](https://web.archive.org/web/20170
 *   1 mythic rare, 4 rare, 7 uncommon, 8 common.
 *   There are also [Call to the Feast](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+to+the+Feast), Legion's Landing, Queen's Commission, and Vampire's Zeal as Vampire-themed cards.
 
-![](http://media.wizards.com/2017/events/gpshi17-2/gpShizuokaAutumn2017_Day1_Team_Dezani_Lee_Chew3.jpg)  
+![](https://i.ormos.uk/b7/e4/b7e4b061f9b99670c76566c187687f04282d64aa95b3824bc0916089dfe6b265.jpg)\
 *Kelvin Chew, Lee Shi Tian, and Jérémy Dezani jointly work on their White-Black Vampires deck with care.*
 
 In the words of Jérémy Dezani who masterminded the Vampires deck for his team, he called [Anointed Deacon](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anointed+Deacon) "a really good card that makes playing Vampires worth it". However, Lee and Chew refused to play with Queen's Bay Soldier, a vanilla creature which they felt provided no value in a tribe that thrives on utility. It was not worth it to include a subpar card just because it had an appropriate creature type sometimes. Many Vampires have "gain life" and "lose life" abilities to help you out in a race, while cards like [Sanctum Seeker](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanctum+Seeker), Legion's Landing, [Deathless Ancient](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathless+Ancient) and [Bishop of the Bloodstained](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bishop+of+the+Bloodstained) encourage you to create a wide board. [Call to the Feast](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+to+the+Feast), [Paladin of the Bloodstained](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paladin+of+the+Bloodstained) and Queen's Commission aid in that quest. However, many of the payoff cards are uncommons and rares, making it difficult to achieve in Sealed Deck or Booster Draft.
@@ -237,7 +237,7 @@ Card Fan of [Ancient Brontodon](https://web.archive.org/web/20170930000000/https
 
 Size is a huge deal in a format where everything else is significantly smaller. It represents card advantage, since it requires three 2/2s or two 3/3s to take down a single 6/6. High-toughness creatures also evade damage-based removal (such as [Pounce](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pounce) and Lighting Strike), meaning that only white and black (Pious Intervention and [Contract Killing](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contract+Killing), for example) can truly snuff them out for good.
 
-![](http://media.wizards.com/2017/events/gpshi17-2/gpShizuokaAutumn2017_Day1_Team_Huang_Nam_Yam.jpg)  
+![](https://i.ormos.uk/68/3d/683ddb1f11c203d2ae7a2ce892b7de14f1ef8dbcc18a7a78e82d070684529cb5.jpg)\
 *Huang Hao Shan, Nam Sung Wook, and Yam Wing Chun battle in the Featured Match area.*
 
 According to the trio of Huang-Nam-Yam (Grand Prix Taipei Champion Huang Hao Shan, Pro Tour *Journey into Nyx* finalist Nam Sung Wook, and Pro Tour [Hour of Devastation](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hour+of+Devastation) semifinalist Yam Wing Chun), they all agreed that synergy was the strongest among the Dinosaurs, leaps and bounds ahead of the other three tribes. In particular, Huang who was piloting the Dinosaurs deck of his team shared that "cards like [Pterodon Knight](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pterodon+Knight) and Thrash of Raptor may not look impressive because they are [Hill Giant](https://web.archive.org/web/20170930000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hill+Giant)s, but they are actually very good, because there are a lot of Dinosaurs everywhere. Also, if you don't get ‘out-tempo-ed' against other decks and end up in an attrition war, Dinosaurs will win due to their size."
@@ -248,7 +248,7 @@ Do you agree with the opinions of these teams? The tribes have spoken! For addit
 
 After nine rounds of showdowns, only a single team went 9-0. Team Yao-Kuroda-Omonishi consisted of Shunsuke Yao, Pro Tour Kobe 2004 Champion Masashiro Kuroda, and Kojiro Omonishi. For reference, they also went undefeated at the previous Team Limited Grand Prix which they played together and that was [Grand Prix Kyoto 2016](/en/articles/event-coverage/undated/grand-prix-kyoto-2016).
 
-![](http://media.wizards.com/2017/events/gpshi17-2/gpShizuokaAutumn2017_Day1_Team_Undefeated.jpg)  
+![](https://i.ormos.uk/8f/70/8f709a65fa1d54fa08d2d9a61d95a2a55fb40f6fb130c6744e12f8d368844888.jpg)\
 *Kojiro Omonishi, Masashiro Kuroda, and Shunsuke Yao*
 
 Lucky coincidence? I think not. More like sheer skill and great teamwork! What decks did they come up with enroute to the victorious day?

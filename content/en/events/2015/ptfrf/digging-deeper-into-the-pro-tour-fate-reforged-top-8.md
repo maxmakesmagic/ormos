@@ -56,7 +56,7 @@ Every player who earns the right to play on the Pro Tour wants to do well. Makin
 
 The entire Top 8 was filled with stories and characters, each looking to fulfill that opportunity. One of them was Jacob Wilson.
 
-![](http://media.wizards.com/2015/events/ptfrf/t8f_wilson.jpg)  
+![](https://i.ormos.uk/2e/e4/2ee42f90d56d7eaab172d46cfc31e5977adf105b6761cf69dd9942657ce3545d.jpg)\
  *Pro Tour *Fate Reforged* Top 8 competitor Jacob Wilson* 
 
 "I think he's a competitive person; Super, duper competitive. He has a reasonable desire to win," said Matt Nass, one of the many who worked with Wilson leading up to the weekend as well as teammate in their victory at Grand Prix Nashville 2014. "He keeps his cool really well, and lost a rough match against Eric \[Froehlich\] in his first win-and-in yesterday. It's not that he had no emotions, but he managed to keep his cool and make it through in the next round."
@@ -65,7 +65,7 @@ Wilson had already earned a Pro Tour Sunday appearance a year ago at Pro Tour *B
 
 Nass also shared something about Wilson that isn't immediately obvious from those at home. "One thing that's interesting is that Jacob's not a huge innovator. He's not going to build a wild and crazy deck, but he's surprisingly good at deck building: A lot of those small card choices in our decks are Jacob's decision. We've made several Grand Prix Top 8s using lists that we've just tuned for a week."
 
-![](http://media.wizards.com/2015/events/ptfrf/t8f_wiegersma.jpg)  
+![](https://i.ormos.uk/ee/bb/eebbb9d7a653dc800152749fcebabd25eda30785ef7f1de892499b3584f03e8c.jpg)\
  *Pro Tour *Fate Reforged* Top 8 competitor Jelger Wiegersma* 
 
 Wilson wasn't alone in just adding to his Pro Tour Top 8 count. One of the ongoing stories that's come up more often in recent years of Pro Tours is the rise of Hall of Fame members continuing to perform at the top of the game. Beginning with Jon Finkel's victory at Pro Tour Kuala Lumpur, and followed up by Patrick Chapin's win at Pro Tour *Journey into Nyx*, it's getting hard to find a Top 8 *without* a Hall of Fame member battling. At Pro Tour *Magic 2015*, William Jensen rose to the Top 8 occasion, and was one of the many skillful players who tested with Wiegersma on his road to the same this weekend. 
@@ -76,7 +76,7 @@ Unlike his testing teammate, Jelger brought a deck of his own choice. Jensen exp
 
 With traits that set every player apart, Jensen felt there was one thing for Wiegersma. "Jelger is excessively humble. He doesn't give himself enough credit," Jensen said. "He's in the Hall of Fame so I'm not saying he hasn't gotten his credit, but he's just quiet and doesn't get quite the amount of recognition he's earned over the years."
 
-![](http://media.wizards.com/2015/events/ptfrf/t8f_froehlich.jpg)  
+![](https://i.ormos.uk/76/83/76839a3dac1806099f84bc2cddf3b1e2f3f2b29d0c3803560354e27f9ea8dd09.jpg)\
  *Pro Tour *Fate Reforged* Top 8 competitor Eric Froehlich* 
 
 Another multiple Pro Tour Top 8 contender was Eric Froehlich, part of the Paul Cheon and Luis Scott-Vargas team that won Grand Prix San Jose the weekend prior. Scott-Vargas, a Hall of Fame member and longtime friend, described what kept Froehlich fighting.
@@ -93,7 +93,7 @@ The other teammate from that win, Paul Cheon, needed the collaborative victory t
 
 Scott-Vargas, as one of Froehlich's long-time friends, pointed to something the side viewers might take for granted. "As you can see in some of the interviews, like after his win-and-in at Pro Tour *Gatecrash*, Eric's a really introspective and nice person," he said. "You don't always see it if you just watch him play matches but if you talk to him it becomes clear." 
 
-![](http://media.wizards.com/2015/events/ptfrf/t8f_lee.jpg)  
+![](https://i.ormos.uk/ac/b5/acb5fb81a527143fc2574e7429cdd5a771498de3fb4ca4c1a8b2069df9757a4a.jpg)\
  *Pro Tour *Fate Reforged* Top 8 competitor Lee Shi Tian* 
 
 Another multiple Pro Tour Top 8 player looking for his first win was Lee Shi Tian. The standout from the Asian super team of MTG Mint Card had earned his fourth Pro Tour Top 8, three of which—including this weekend's—came from the Modern format.
@@ -104,7 +104,7 @@ In recent months, Lee had made use of [Jeskai Ascendancy](https://web.archive.or
 
 So was Lee planning to make his fourth Pro Tour Top 8 here? "I don't think he saw it coming but it wasn't unexpected. He was a favorite coming into the weekend, and back-to-back-to-back \[Modern Pro Tour Top 8s\] is just amazing," said Sim. "From my point of view it looks like he's Hall of Fame, but it's going to be a few years until he's eligible."
 
-![](http://media.wizards.com/2015/events/ptfrf/t8f_hampton.jpg)  
+![](https://i.ormos.uk/98/2a/982ab963996ea0e0e3d17f0523935ecfa3187f3f8ffa4c1e3d34af2cbbb80966.jpg)\
  *Pro Tour *Fate Reforged* Top 8 competitor Jesse Hampton* 
 
 Jesse Hampton, like Jacob Wilson, was in his second Pro Tour Top 8. Together, with Matt Nass, the trio won Grand Prix Nashville last year. While Hampton was a lone wolf for this run, Wilson and he had worked together for previous tournaments.
@@ -113,7 +113,7 @@ Jesse Hampton, like Jacob Wilson, was in his second Pro Tour Top 8. Together, wi
 
 If touring far and wide playing *Magic* doesn't appeal to Hampton as much, what brings him here? "He definitely has a lot of friends on the Pro Tour that he doesn't see as much anymore," Wilson said. "He's also very competitive. He's definitely confident in his own style, and he's not afraid to be different." Wilson shared a story from earlier in the tournament when playing in the Limited rounds. "When we played I chose to play first, and when I won he then chose to draw. We have different opinions, and he ended up winning that match." 
 
-![](http://media.wizards.com/2015/events/ptfrf/t8f_cohen.jpg)  
+![](https://i.ormos.uk/35/49/3549494c9cef9d6c59f7134e7b18bb108779ece60d3db03328ed2143df398654.jpg)\
  *Pro Tour *Fate Reforged* Top 8 competitor Justin Cohen* 
 
 Not every competitor came into the Top 8 with another under his belt. Justin Cohen was in his *first* Pro Tour and earned a title shot most players spend their entire careers chasing. How did a relative newcomer to the competitive scene rise so quickly? 
@@ -126,7 +126,7 @@ With Cohen advancing all the way to the finals, his qualifications would carry h
 
 As a new face to the premier stage of the game, what does Cohen bring that other players aren't? "He takes doing actual research, compiling and presenting information, seriously," said Black. "Other people come up with deck ideas and refine our plays from testing, but he's brought a huge structural advantage to our play-testing. It's just how he is. He likes spreadsheets and data. If it wasn't this he'd be ranking TV shows or something else."
 
-![](http://media.wizards.com/2015/events/ptfrf/t8f_leon.jpg)  
+![](https://i.ormos.uk/e3/c7/e3c78b32b2530269e70f1e95d65ede4ecc35d29cc317a95a3f4d18a4e45d80d9.jpg)\
  *Pro Tour *Fate Reforged* Top 8 competitor Antonio Del Moral León* 
 
 While it wasn't his first Pro Tour, for Antonio Del Moral León to make the Top 8 of just his fourth was a promising start to an ideally long career. As a member of Spain's 2014 World *Magic* Cup team, Dani Luengos had the opportunity to learn and play alongside his countryman coming into the event. 
@@ -137,7 +137,7 @@ Luengos had high remarks for Del Moral León. "I think he's gone past the best p
 
 Like Jensen felt about Wiegersma, Del Moral León's semifinal opponent, Luengos felt his fellow Spaniard was a consummate player. "He has a lot of humility. He's thinks to himself all the time 'I really need to win! I really need to win!' He needed a break to become a really good player and he got it." 
 
-![](http://media.wizards.com/2015/events/ptfrf/t8f_manfield.jpg)  
+![](https://i.ormos.uk/fd/1f/fd1f9a54d58c432e8a56b844885cb728fc4fb7583a21180174a904ee83ecd64a.jpg)\
  *Pro Tour *Fate Reforged* Top 8 competitor Seth Manfield* 
 
 Del Moral León wasn't the only player who hit a Pro Tour breakthrough. Seth Manfield, three-time Grand Prix winner, had been on the cusp before. With his Sunday appearance in DC he finally changed the tune of an on-running argument he had with testing teammate and friend Chris Fennell.

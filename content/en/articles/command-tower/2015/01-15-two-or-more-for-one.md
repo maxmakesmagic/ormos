@@ -78,7 +78,7 @@ Are you ready for your *Fate Reforged* Prerelease? I plan to have a blast catchi
 
 What can I say? Good *Magic* gets even better with good friends.
 
-![](http://media.wizards.com/2015/images/daily/cardart_symbiosis.jpg)
+![](https://i.ormos.uk/8e/10/8e104640947c36ab11d56a3784132962e7a3e5399bd7765063d6c744477cf0ec.jpg)
 
 [Symbiosis](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Symbiosis) | Art by [Jeff Miracola](https://web.archive.org/web/20150115000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jeff+Miracola%22%5D)
 

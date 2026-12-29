@@ -86,7 +86,7 @@ From here on out, I'll turn over the column to White, Blue, Black, Red and Green
 
 * * *
 
-![Q: (All colors) What would be the pet of your choice?](https://media.wizards.com/2019/images/daily/zme0MH4YzX.png)
+![Q: (All colors) What would be the pet of your choice?](https://i.ormos.uk/7b/78/7b78930732f49237ebdd1a16e9fa99e4597d6691578ef36cf5ef45017da13c01.png)
 
 Something small and domesticated. Probably a cat or dog.
 
@@ -100,7 +100,7 @@ I don't believe in the concept of pets.
 
 * * *
 
-![Q: What's your favourite food, Blue?](https://media.wizards.com/2019/images/daily/8OSOjizk9l.jpg)
+![Q: What's your favourite food, Blue?](https://i.ormos.uk/13/d7/13d70c3f9f265fbb15e8ff8730faca2d12e7968dd9b7926f2071b2df5227c698.jpg)
 
 Food is just a means to an end. For ultimate perfection, you have to understand the impact that various foods will have on your physical and mental wellbeing and then schedule them accordingly to maximize their impact. I have various spreadsheets I use to monitor my caloric and nutritional intake. Certain foods present themselves as better choices for selection, but I'd hardly refer to those as my "favorite" as that implies an emotional connection which would only serve as a distraction from optimizing my food intake.
 
@@ -108,13 +108,13 @@ So, to technically answer your question, I do not have a "favorite."
 
 * * *
 
-![Q: Hey Red, does your magic ever involve dancing or music?](https://media.wizards.com/2019/images/daily/Sc6UbnK3Mn.jpg)
+![Q: Hey Red, does your magic ever involve dancing or music?](https://i.ormos.uk/b0/45/b045abe80694ea41b6684d06b69711562dda60ae5d87b271c9310518012c02c3.jpg)
 
 It does. I'm a huge fan of dancing and music. I'm a fan of art in general. I love activities where you can embrace your passions, and dancing and music let you do that. Here's the problem. I'll make a fun card like Fanciful Mambo and R&D will ask if I have anything else. So, I'll offer up Aggressive Tango and they'll reply, "What else you got?" Ready to Rumba? No. Expressive Salsa? No. Hot to Foxtrot? No. Mad Merengue? "We like the *mad* part, but what if you were throwing punches instead?" Maybe, one day.
 
 * * *
 
-![Q: Ehi Green! I feel like you're the most misunderstood color. I would love if you can explain how wonderful being Green is!](https://media.wizards.com/2019/images/daily/4brQBde85W.jpg)
+![Q: Ehi Green! I feel like you're the most misunderstood color. I would love if you can explain how wonderful being Green is!](https://i.ormos.uk/8f/2c/8f2cf26cb56e3bc0afa4483bb3e0baf08da06ed259b120ef7c040a965105d2af.jpg)
 
 Let me use a metaphor. Imagine you were a puzzle piece. All you had on you was a splash of a few colors and it wasn't even clear what exactly you depicted. And you're lying under a couch all alone without any sense of why you even exist. It's a lonely, sad life. Then one day, a hand grabs you. The person who finds you is so excited because they've spent the last few months working on a 25,000-piece jigsaw puzzle and you are the last piece, one that's been missing. When they put you in the puzzle, suddenly you understand what the colors on you mean. You're part of a beautiful picture and because of you, the picture is finally complete. You're not a single, solitary object. You're a piece of a large, beautiful puzzle.
 
@@ -122,7 +122,7 @@ That's what I'm trying to get people to understand. Stop seeing yourself as the 
 
 * * *
 
-![Q: This one is for all colors: \"What is love?\"](https://media.wizards.com/2019/images/daily/d0SQAtS8Um.jpg)
+![Q: This one is for all colors: \"What is love?\"](https://i.ormos.uk/d6/1c/d61c0a5d8b1cbaca7dbc34e7bd658f21e258d64c891ec07fcc49d107fd8cb1e8.jpg)
 
 It's a bond that helps you understand why the whole is greater than the sum of its parts.
 
@@ -136,7 +136,7 @@ It's connecting with all other life, a realization that you're intrinsically lin
 
 * * *
 
-![Q: I'm dieting but my coworker brought in cookies. I shouldn't eat them because I'm dieting but they look delicious. Should I eat the cookies, and if so, how many?](https://media.wizards.com/2019/images/daily/q0ns5G1I6J.jpg)
+![Q: I'm dieting but my coworker brought in cookies. I shouldn't eat them because I'm dieting but they look delicious. Should I eat the cookies, and if so, how many?](https://i.ormos.uk/72/59/7259c3f918d8e9afba60514ced59dfd06cc3498a54d1d2ddbb41db46501cb685.jpg)
 
 I would have just one to demonstrate to your coworker that you appreciate their generosity.
 
@@ -150,31 +150,31 @@ Dieting? I don't condone that. If you're hungry, eat them. If you're not, don't.
 
 * * *
 
-![Q: Hey, Red: How do you feel about you being the only color that can't answer Enchantments reliably?](https://media.wizards.com/2019/images/daily/0jYi7A9mD4.jpg)
+![Q: Hey, Red: How do you feel about you being the only color that can't answer Enchantments reliably?](https://i.ormos.uk/14/4c/144c3181716c653a24a28725f7caecf2ce459b01a1e76c3513618eab9be857f5.jpg)
 
 You do understand when a player's life drops to 0, all their enchantments go away, right?
 
 * * *
 
-![Q: Why does black get so much lifelink now?](https://media.wizards.com/2019/images/daily/FArAVeXFgY.jpg)
+![Q: Why does black get so much lifelink now?](https://i.ormos.uk/66/94/6694e40cd8b956c1a9dfbe56c662428beef9ec7e3f80b7bf503a92546e1d8b85.jpg)
 
 Think about lifelink for a second. Your creature deals damage and then you gain life equal to that damage. It's almost as if you're draining the life out of the other creature. If only I was the color all about draining life from other things. Oh wait, I am. The question isn't why do I have a lot of lifelink; it's why White even has it at all? What's that about? In fact, I think it might be a good idea for as many as you as possible to contact R&D and insist that lifelink be removed from White.
 
 * * *
 
-![Q: Green: Does your appreciation of natural harmony extend to Blue and Black's places in the color pie?](https://media.wizards.com/2019/images/daily/MiXQn2F9qO.jpg)
+![Q: Green: Does your appreciation of natural harmony extend to Blue and Black's places in the color pie?](https://i.ormos.uk/25/24/2524cef45116cf2c3c4a602b2e7644d8b522361201ed1e108daf7debfcf31bff.jpg)
 
 Here's where I differ from the rest of the colors. If I could snap my fingers and make my enemy colors disappear, I wouldn't. That's not true of anyone else. I get that Blue and Black have a role to play. It's my role to keep them in check, make sure they're not doing things that are going to fundamentally harm the world. In some ways, they're what keeps me sharp, what motivates me, what ensures that what I do matters.
 
 * * *
 
-![Q: Hey Red, why do you pump power so much more than toughness? You talk about self-care, but not pumping toughness when you pump power seems to go against that?](https://media.wizards.com/2019/images/daily/Z9OvfYt1fS.jpg)
+![Q: Hey Red, why do you pump power so much more than toughness? You talk about self-care, but not pumping toughness when you pump power seems to go against that?](https://i.ormos.uk/0b/6d/0b6de01857c9cecb5839b46b6d3be21516857efa09d3933db7b60689bf27eaf5.jpg)
 
 Self-care? I think you're confusing me with another color. I'm all about living life and seizing the day, about achieving emotional fulfillment. I'm not the "be sure you're wearing all the proper armor" color. That's White. Part of living life is embracing the now and not letting the later slow you down. Yeah, you might get hurt, but that's what living life is about—putting yourself out there, taking risks, scraping your knee from time to time. I'd argue if there's never a chance you'd hurt yourself, you're not really living life to its fullest.
 
 * * *
 
-![Q: Any/all of the colors: What's your favorite high school memory?](https://media.wizards.com/2019/images/daily/yCbz8o1g6q.jpg)
+![Q: Any/all of the colors: What's your favorite high school memory?](https://i.ormos.uk/1d/e8/1de896f5b7e9e2ef6b0c6113c8d2537df0302834f99fed2876ffc5cd95d128aa.jpg)
 
 Getting elected student government president.
 
@@ -188,19 +188,19 @@ I was homeschooled.
 
 * * *
 
-![Q: Black, why aren't you more concerned about your image? Everyone thinks you're nasty and malevolent, but I know that it's less about malice and more just you looking out for number one.](https://media.wizards.com/2019/images/daily/UFHw6aTXG8.jpg)
+![Q: Black, why aren't you more concerned about your image? Everyone thinks you're nasty and malevolent, but I know that it's less about malice and more just you looking out for number one.](https://i.ormos.uk/84/4c/844cee31d36236cfe5c0888eb889e1adc5e9eadc227ac5d966f6f62a3a0e6a5d.jpg)
 
 You have to make a choice at some point. Are you going to prioritize what others think of you or are you going to prioritize doing what it takes to get what you want? My advantage is that I'm willing to pursue opportunities when they arise. A big part of that is not allowing others to control me through peer pressure or societal conventions. The downside of this is that it allows others to paint me in a negative light. The upside is I have the power to do what I want. I consider that a worthwhile trade. Am I what my enemies paint me to be? Of course not, but it's not in their best interests to show me in a fair light. I get that. Let them paint me as some kind of monster. It will be just another tool I can use to get what I want.
 
 * * *
 
-![Q: Hey Red, who gives the best smooches?](https://media.wizards.com/2019/images/daily/HF9JdM1Elm.jpg)
+![Q: Hey Red, who gives the best smooches?](https://i.ormos.uk/36/fe/36fe5c474aa3948cd7c1c16eedba07641e00fbb16dc1bbc7fc8d30f639519f76.jpg)
 
 The short answer is every color is a good kisser in their own way. White is very caring, blue is very technical, black is very bold, and green is very wild. It depends on what you're in the mood for.
 
 * * *
 
-![Q: Hey White, where do you put all that stuff you keep exiling?](https://media.wizards.com/2019/images/daily/zfG5aUTUX5.jpg)
+![Q: Hey White, where do you put all that stuff you keep exiling?](https://i.ormos.uk/ab/1c/ab1c37fce4b01afee9a95056db89f8a86c8f4065ffa0e39295f9a2fe2e670d78.jpg)
 
 I got a good deal on storage from my local U-Exile. I structured a long-term arrangement which allows me to acquire more space if necessary.
 
@@ -222,7 +222,7 @@ I value self-preservation enough not to attend your parties, but yes.
 
 * * *
 
-![Q: All colors should answer: What do you call a 2/2 for 2?](https://media.wizards.com/2019/images/daily/P4Bvgsq5Hx.jpg)
+![Q: All colors should answer: What do you call a 2/2 for 2?](https://i.ormos.uk/97/ad/97ad78bb4f35a9b02fdb117ef19eae89390d097c5de0f3c14fd749fe42a66a8d.jpg)
 
 A Bear.
 
@@ -236,13 +236,13 @@ A Goblin.
 
 * * *
 
-![Q: For Black, what do you think makes you heroic?](https://media.wizards.com/2019/images/daily/kSGZtbAc3G.jpg)
+![Q: For Black, what do you think makes you heroic?](https://i.ormos.uk/6a/8c/6a8cab62d8a2e8b4a9b701f86728a0b799acaed4124e15eca5e22faae56c812b.jpg)
 
 I'm not falling for that. "Heroic" is another of White's concepts to justify people making poor decisions that work against their own self-interest. I look out for the people who matter to me. If they're in need and helping them advances my long-term goals, I'm there to help them, even if it appears to be working against my own interests in the short term. If I'm going to compliment someone, I prefer calling them "practical" rather than "heroic."
 
 * * *
 
-![Q: Blue: what is tricky about water Magic?](https://media.wizards.com/2019/images/daily/cLUkCb9B6K.jpg)
+![Q: Blue: what is tricky about water Magic?](https://i.ormos.uk/33/42/3342e9fc3afc7715d3f8b542c422e12b7083186b72f323bed3b4bf15b79a2116.jpg)
 
 There seems to be this desire to condense colors down to two-dimensional stereotypes. I'm about a lot more than just trickiness. How is knowledge tricky? How is perfection tricky? How is technology tricky? Hopefully, the point of answering questions is showing people that we colors have many different facets.
 
@@ -278,13 +278,13 @@ I know. Isn't it great!
 
 * * *
 
-![Q: Black: Regarding Liliana's actions in the War of the Spark trailer: On the one hand, turning against Bolas goes against self-preservation. On the other, it showed she wasn't going to let him push her around anymore. What do you think? Was that a black-aligned decision?](https://media.wizards.com/2019/images/daily/jwvDyuxddd.jpg)
+![Q: Black: Regarding Liliana's actions in the War of the Spark trailer: On the one hand, turning against Bolas goes against self-preservation. On the other, it showed she wasn't going to let him push her around anymore. What do you think? Was that a black-aligned decision?](https://i.ormos.uk/3c/1d/3c1dcbbc2b2fd58819851beffcd4a2ecd30524f95ad5fce56e195df8a652b6eb.jpg)
 
 It was a very black-aligned decision. Liliana chose to do what she had to do to stop Bolas's control. That's the crux of what black is all about—living your life on your own terms. Making choices that force you to face your own fears (Liliana is quite afraid of dying) is as black as it gets. Yes, self-preservation is important, but it's not the only important thing.
 
 * * *
 
-![Q: Dear White, why so serious?](https://media.wizards.com/2019/images/daily/stiDhLpaHH.jpg)
+![Q: Dear White, why so serious?](https://i.ormos.uk/cb/c6/cbc6ea2c75fddf8cb2ed67d47206012998aa1a68821746dbe032fa0dedfe8b91.jpg)
 
 I'm not so serious all the time. I have a lighter side.
 
@@ -316,13 +316,13 @@ The fact you have to define it might be a sign.
 
 * * *
 
-![Q: To Black: you used to break the color pie more often than other colors by paying a price, what changed? (I still love you)](https://media.wizards.com/2019/images/daily/UyB9uBSxoO.jpg)
+![Q: To Black: you used to break the color pie more often than other colors by paying a price, what changed? (I still love you)](https://i.ormos.uk/44/da/44da12eb86e685dfd54f9a55db2c51b8c7d859649da9890f9ccc51ca23e89768.jpg)
 
 It's a combination of things. First, early R&D was just more willing to take bribes. Second, the members of the [Council of Colors](/en/articles/makingmagic/2016/08-22-the-council-of-colors) just don't have much good blackmail material. Kids these days. And with Maro, how can you keep up? I have something juicy, he makes a podcast about it. I have a new lead, he makes a blog post. I have something embarrassing, he writes an article in greater detail than even I had access to. What aspect of his life hasn't he talked about? I'm not giving up, though. I'll find a way.
 
 * * *
 
-![Q: What would each color do if they came across a cat in the street?](https://media.wizards.com/2019/images/daily/6N5HF17oam.jpg)
+![Q: What would each color do if they came across a cat in the street?](https://i.ormos.uk/a0/06/a0067c1bd6577c86db66bdf1ecff3647c8747799a2e006bdb90a9e3bd210a6df.jpg)
 
 I would find the cat's owner and return the cat.
 
@@ -364,7 +364,7 @@ No, I just like seeing that vein pop in your forehead.
 
 * * *
 
-![Q: White: do you think you are stronger than Black?](https://media.wizards.com/2019/images/daily/eSZTAK1fUl.jpg)
+![Q: White: do you think you are stronger than Black?](https://i.ormos.uk/34/15/341566a0f3f7f540c2d75b454761103addd4d967fe750eb8c74cf747de8e2415.jpg)
 
 I know I'm stronger than Black. Black has no moral conviction.
 
@@ -416,13 +416,13 @@ I don't care.
 
 * * *
 
-![Q: Hi Red, how do you feel about the state of land removal these days?](https://media.wizards.com/2019/images/daily/8wZfbBVwQj.jpg)
+![Q: Hi Red, how do you feel about the state of land removal these days?](https://i.ormos.uk/0c/98/0c98f43101ea469bc95a6c7c8dc7351b23139cd7979296aa83edd9cb1670f82b.jpg)
 
 I'll be honest. I miss the glory days of land destruction. Nothing blows up quite like a parcel of land. Whether imploding or exploding, dirt flying everywhere—it's just sublime chaos. I smile whenever I think about it. So yes, I miss it. R&D still lets me blow a lot of things up, so it's not like I'm going completely cold turkey. Sometimes, though, I dream of the old days. Boom!
 
 * * *
 
-![Q: For White: How does it feel to always be considered the underdog?](https://media.wizards.com/2019/images/daily/tLNzmkkUpg.jpg)
+![Q: For White: How does it feel to always be considered the underdog?](https://i.ormos.uk/2e/b4/2eb4c4cf6d71b51a0cfb5f3821ceea809b36b789101e2db2e260cc8666ea53a7.jpg)
 
 I don't consider myself the underdog.
 

@@ -38,9 +38,9 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2019/events/MCQ/MCV_2019_500.png)
+![](https://i.ormos.uk/6d/5a/6d5af7e2a0131b53cb84ee8dbee10f675e3970649685d1e81647825240c4e5a8.png)
 
-[![](http://media.wizards.com/2019/events/MCQ/Sponsor_Logo_AW_Black.png)](http://www.alienware.com/?utm_source=magicgg&utm_medium=banner&utm_campaign=MCV&utm_term=powered%20by%20alienware)
+[![](https://i.ormos.uk/e1/20/e12075eaf709701d2a434e556c2f551fcbf66a14a8e9582124e2835da893d5f8.png)](http://www.alienware.com/?utm_source=magicgg&utm_medium=banner&utm_campaign=MCV&utm_term=powered%20by%20alienware)
 
 ## Overview
 

@@ -103,8 +103,8 @@ The files below are in ePUB format and require an eReader. Most eReaders should 
 
 Cheers!
 
-[![](http://media.wizards.com/2015/images/daily/FEAT20150923_ORI-Button-Inactive-Wide.png)](https://media.ormos.uk/60/06/6006fa8af33c4dbc31eb8a188cdf2770da1aec91521b098f471046925caeb2b7.epub)
+[![](https://i.ormos.uk/59/4a/594a814d101c2d098f85da5c1e85c6f931dd36e76c59fcb46973a0a44f2229b6.png)](https://media.ormos.uk/60/06/6006fa8af33c4dbc31eb8a188cdf2770da1aec91521b098f471046925caeb2b7.epub)
 
-[![](http://media.wizards.com/2015/images/daily/FEAT20150923_BFZ-Button-Inactive-Wide.png)](https://media.ormos.uk/e1/ef/e1efd5b3f86c426bbeb16607b2feb3dd310776e11c42f44b094bbb548d89e7c4.epub)
+[![](https://i.ormos.uk/13/f1/13f19854f4fc43df5e91774cecd4e020d3824009467132f4eb74eb8399908451.png)](https://media.ormos.uk/e1/ef/e1efd5b3f86c426bbeb16607b2feb3dd310776e11c42f44b094bbb548d89e7c4.epub)
 
  

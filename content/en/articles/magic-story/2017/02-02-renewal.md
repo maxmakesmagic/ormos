@@ -92,7 +92,7 @@ Today, though, the hallways were empty. Construction paused while two days of fe
 
 This new Consulate would be, as Consul Padeem had promised the crowds outside with rare enthusiasm, an..."impressive" step forward for Ghirapur.
 
-![Call for Unity](http://media.wizards.com/2017/images/daily/cardart_AER_Call-for-Unity.jpg)
+![Call for Unity](https://i.ormos.uk/40/66/406637fb6c5901f56285c1001bb96a5d8486bbb750db2466d05bd52af33b396a.jpg)
 
 [Call for Unity](https://web.archive.org/web/20170202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+for+Unity) | Art by [John Severin Brassell](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22John+Severin+Brassell%22%5d)
 
@@ -156,7 +156,7 @@ Perhaps it was his lack of armor, mask, or weapons, but he looked so much smalle
 
 His heavy form was wrapped in a simple canvas tunic. His hands were bound by filigree-and-gold mage's shackles.
 
-![Vedalken Shackles](http://media.wizards.com/2017/images/daily/cardart_MAS_Vedalken-Shackles.jpg)
+![Vedalken Shackles](https://i.ormos.uk/88/7d/887d144534ac141a9c75dd587e2a067b1a093e816738266b034097093d8ce509.jpg)
 
 [Vedalken Shackles](https://web.archive.org/web/20170202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Shackles) | Art by [Svetlin Velinov](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Svetlin+Velinov%22%5d)
 
@@ -232,7 +232,7 @@ Pia grasped one of her daughter's hands and held it tightly as the two turned th
 
 * * *
 
-![Tranquil Expanse](http://media.wizards.com/2017/images/daily/cardart_AER_Tranquil-Expanse.jpg)
+![Tranquil Expanse](https://i.ormos.uk/35/83/3583f2d2cc495ca6f10209ec3b0d557fa2a74cf2371205601f08e7d4069f0a3a.jpg)
 
 [Tranquil Expanse](https://web.archive.org/web/20170202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tranquil+Expanse) | Art by [Sam Burley](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Sam+Burley%22%5d)
 
@@ -328,7 +328,7 @@ His left hand gripped the hem of his white cloak tightly. It had Bant-style stit
 
 "Never again," said Ajani. "Until all have found their place, I will keep watch."
 
-![Oath of Ajani](http://media.wizards.com/2017/images/daily/cardart_AER_Oath-of-Ajani.jpg)
+![Oath of Ajani](https://i.ormos.uk/cd/70/cd70a70479a85564ccd654822c478e0a78dbd378ba97c2f9841c10e67190b918.jpg)
 
 [Oath of Ajani](https://web.archive.org/web/20170202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Ajani) | Art by [Wesley Burt](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Wesley+Burt%22%5d)
 
@@ -484,7 +484,7 @@ I suppose I was always a little worried about that, too.
 
 She smiles. She doesn't need to know more. Gaining a few extra days at a time isn't worth feeling like I'm dying too. And even if I only killed things that weren't people, I know I could never get the young memory of my best friend's screams out of my head. *I* get to decide who I am, on my terms. And I am not a killer.
 
-![Die Young](http://media.wizards.com/2017/images/daily/cardart_AER_Die-YoungLG.jpg)
+![Die Young](https://i.ormos.uk/20/75/20755434420fc2b8223ae25198b659822f2fd3021cc8598ca49b9c6068cc106c.jpg)
 
 [Die Young](https://web.archive.org/web/20170202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Die+Young) | Art by [Ryan Yee](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Ryan+Yee%22%5d)
 
@@ -662,7 +662,7 @@ For a moment, I am silent, absorbing the immensity of what Nissa has told me. I 
 
 "I *knew it*."
 
-![Omniscience](http://media.wizards.com/2017/images/daily/cardart_M13_Omniscence.jpg)
+![Omniscience](https://i.ormos.uk/2d/a7/2da7ba1411fb654456253a1d08b600a156b565385087d9e2d62d78da2b66c91c.jpg)
 
 [Omniscience](https://web.archive.org/web/20170202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omniscience) | Art by [Jason Chan](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jason+Chan%22%5d)
 
@@ -772,7 +772,7 @@ They turned another corner, and found the place. Dad's place. The broken mosaic 
 
 The portrait had holes and chips in it from years of neglect. Chandra set down the basket and got to work, selecting ceramic tiles of the right hues.
 
-![Lost Legacy](http://media.wizards.com/2017/images/daily/cardart_KLD_Lost-Legacy.jpg)
+![Lost Legacy](https://i.ormos.uk/2d/b9/2db94d073297da5226d5036035521eba51b5dc5dc297bc12b0fd2b6b28653c1e.jpg)
 
 [Lost Legacy](https://web.archive.org/web/20170202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lost+Legacy) | Art by [Greg Opalinski](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Greg+Opalinski%22%5d)
 
@@ -834,7 +834,7 @@ Tears rolled out of Chandra's eyes. "Why?"
 
 Chandra couldn't say anything. She just fell into her mother's arms and squeezed.
 
-![Cathartic Reunion](http://media.wizards.com/2017/images/daily/cardart_KLD_Cathartic-Reunion.jpg)
+![Cathartic Reunion](https://i.ormos.uk/3e/46/3e46c59016473822e76e50ab08a7bc6f3e4778c0a3d7d317cd27c0aa018ee9c0.jpg)
 
 [Cathartic Reunion](https://web.archive.org/web/20170202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathartic+Reunion) | Art by [Howard Lyon](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Howard+Lyon%22%5d)
 
@@ -872,7 +872,7 @@ She drifted bodiless among the singers, listening. Back and forth they called, e
 
 An eye the size of a house blinked. Radiant curiosity washed over her, like the return of sunlight from beyond the edge of all things. *There is something new in our sky*, it sang in language of sensation and vibrance; quickened heartbeats and quivering muscle; caught breath and a hundred shades of blue. *How wonderful there should be a thing we don't yet know.*
 
-![Aethersquall Ancient](http://media.wizards.com/2017/images/daily/cardart_Aethersquall-Ancient.jpg)
+![Aethersquall Ancient](https://i.ormos.uk/c0/af/c0af138473e88496045fde94bb40c846f9301fd5cfd043c4eb2d5e0c3ce6dfec.jpg)
 
 [Aethersquall Ancient](https://web.archive.org/web/20170202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethersquall+Ancient) | Art by [Sam Burley](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Sam+Burley%22%5d)
 
@@ -1050,7 +1050,7 @@ Other aetherborn surrounded them, lifted them to unsteady new feet, embraced. Th
 
 The group led them away, conversing in quicksilver flashes of thought. At the end of the alley, the child turned and looked back to her flowers.
 
-![Live Fast](http://media.wizards.com/2017/images/daily/cardart_KLD_Live-Fast.jpg)
+![Live Fast](https://i.ormos.uk/23/88/238836142081e3964c68d432d0827ca44cc310ecf89f7b9a6cba3865582ee9c8.jpg)
 
 [Live Fast](https://web.archive.org/web/20170202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Live+Fast) | Art by [Ryan Yee](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Ryan+Yee%22%5d)
 
@@ -1074,7 +1074,7 @@ In the quiet of the sky, Nissa guarded Chandra's sleep.
 
 It felt right.
 
-![Nimbus Maze](http://media.wizards.com/2017/images/daily/cardart_FUT_Nimbus-Maze.jpg)
+![Nimbus Maze](https://i.ormos.uk/8d/83/8d83ff5d24dbb6193bcb83e589d07bd0b5ded453980949107c3150df3c589c86.jpg)
 
 [Nimbus Maze](https://web.archive.org/web/20170202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimbus+Maze) | Art by [Jason Chan](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jason+Chan%22%5D)
 

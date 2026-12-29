@@ -69,7 +69,7 @@ render_recovery:
 
 Be sure to check out all the new cards from the set in the [*Outlaws of Thunder Junction* Card Image Gallery](https://web.archive.org/web/20240415000000/https://magic.wizards.com/products/outlaws-of-thunder-junction/card-image-gallery).
 
-[![Quick Draw card art featuring cool and smiling woman firing a thunder pistol](https://media.wizards.com/2024/images/daily/hero_quick_draw.webp)](https://web.archive.org/web/20240415000000/https://magic.wizards.com/news/mtg-arena/jump-in-packets-update-for-outlaws-of-thunder-junction) 
+[![Quick Draw card art featuring cool and smiling woman firing a thunder pistol](https://i.ormos.uk/03/ac/03ac70287de962f178c9817f14571bac734a9185e7f22e10ab1fa133fd634a52.webp)](https://web.archive.org/web/20240415000000/https://magic.wizards.com/news/mtg-arena/jump-in-packets-update-for-outlaws-of-thunder-junction)
 
 ## *Jump In!* Event Details
 

@@ -97,7 +97,7 @@ Probably around two hundred. I drafted *Theros* two hundred times, and I do the 
 
 You recognize patterns a lot quicker. You'll notice when a key card is missing from a pack, you'll notice when key cards are coming around way later than they should. You'll notice if a specific color is open and when you should move in or not move in on it. By virtue of doing it so many times, you start to recognize when something needs to be done and when you need to make that move.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Natural-Connection.jpg)
+![](https://i.ormos.uk/e4/4b/e44b728555fef07d77bcc8663e61197be6862f8a1eb94742a9121b23abd49b79.jpg)
 
 [Natural Connection](https://web.archive.org/web/20151028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Natural+Connection) | Art by [Wesley Burt](https://web.archive.org/web/20151028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Wesley+Burt%22%5D)
 
@@ -135,7 +135,7 @@ Probably within the first few weeks. By that time, I've easily done four or five
 
 I feel like when a set first comes out, I have a firm grasp on the power level of the cards and synergies. When it first comes out, I tend to do extremely well. People are trying out new things, but I have an idea of what is great, and can just crush it. Then, as time goes on—usually a few weeks later—things tend to plateau out. Other people recognize which cards and archetypes are good, and my win percentage starts to fall off.
 
-![](http://media.wizards.com/2015/images/daily/tQ4SrkPza6.jpg)
+![](https://i.ormos.uk/7e/2f/7e2fc2459d0df80bed9340627aae3219c5d7575c70b64a7c3586af3abbc5cb30.jpg)
 
 [Sheer Drop](https://web.archive.org/web/20151028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sheer+Drop) | Art by [Clint Cearley](https://web.archive.org/web/20151028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Clint+Cearley%22%5D)
 
@@ -155,7 +155,7 @@ Ease of access. I can just sit at my house and draft any time. I can log in at 3
 
 I'm still pretty sold on blue-red, but I also like blue-black. Either devoid or ingest; I like [Mist Intruder](https://web.archive.org/web/20151028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mist+Intruder) and [Benthic Infiltrator](https://web.archive.org/web/20151028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Benthic+Infiltrator) in either deck. Anything that's ingesting is A-OK by me. Though, I do think that the white-blue flyers and awaken decks are very powerful as well. There are a lot of options in this format, but those are my go-to decks. I like drafting the blue cards.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Mist-Intruder.jpg)
+![](https://i.ormos.uk/02/dd/02dd870f211f654dc1b61255b98eb355eae140d38e2536a2e0603e2f09865adf.jpg)
 
 [Mist Intruder](https://web.archive.org/web/20151028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mist+Intruder) | Art by [Jason Rainville](https://web.archive.org/web/20151028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jason+Rainville%22%5D)
 

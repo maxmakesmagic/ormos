@@ -70,7 +70,7 @@ render_recovery: []
 
 * * *
 
-[![Twitch Rivals logo in purple text](https://media.wizards.com/2023/images/daily/logo_twitch_rivals.png)](https://www.twitch.tv/twitchrivals) 
+[![Twitch Rivals logo in purple text](https://i.ormos.uk/59/12/59129c5c2bee5321a5e7ecd5e9ac5bf9e230227eaa44f75c558409588b77992e.png)](https://www.twitch.tv/twitchrivals)
 
 ## Twitch Rivals: *MTG Arena* Showdown!
 
@@ -80,7 +80,7 @@ Join us at [twitch.tv/TwitchRivals](https://www.twitch.tv/twitchrivals) on Monda
 
 ## December Qualifier Play-Ins Begin This Weekend
 
-[![Qualifier Play-In Best-of-One December 2 with the tagline, Believe to Win](https://media.wizards.com/2023/images/daily/2023_dec_play-in_bo1.jpg)](https://www.magic.gg/events/qualifier-play-in) 
+[![Qualifier Play-In Best-of-One December 2 with the tagline, Believe to Win](https://i.ormos.uk/de/33/de3310a19cbbdc4b68e89790406951dc7c4c4d60a6b90bb30036c1dc6dbbcff5.jpg)](https://www.magic.gg/events/qualifier-play-in)
 
 December is upon us, and this month kicks off right away with opportunities to get into competitive *Magic*. This coming weekend is the [Best-of-One Qualifier Play-In event](https://magic.gg/events/qualifier-play-in), beginning at 6 a.m. PT on Saturday, December 2. Compete in *The Lost Caverns of Ixalan* Sealed matches, get six wins, and earn your invitation to December's Qualifier Weekend.
 
@@ -90,14 +90,14 @@ Then, the following weekend, beginning at 6 a.m. PT Friday, December 8, is the B
 
 ## Festival: Immortal Sun Historic Event, November 29–December 5
 
-![The Immortal Sun card art by Kieran Yanner](https://media.wizards.com/2023/images/daily/cardart_theimmortalsun.jpg) 
+![The Immortal Sun card art by Kieran Yanner](https://i.ormos.uk/f1/26/f126dece8124bc9713a1a5a57d4c6fe4a1d439abc92f40411242949e7de6bc3f.jpg)
 
 Get ready for an opportunity to add five card styles to your collection in The Immortal Sun Historic festival event, running November 29 until December 5!
 
 The Immortal Sun provides vast magical power to its wielder but is currently lost in the Multiverse. If you had it, how would you wield its ancient power? Bring a 60-card Historic deck and draw on the powers of The Immortal Sun emblem:
 
 *   At the beginning of your draw step, draw an additional card.
-*   Spells you cast cost ![1 colorless mana symbol](https://media.wizards.com/2023/images/daily/1.png) less to cast.
+*   Spells you cast cost ![1 colorless mana symbol](https://i.ormos.uk/54/11/5411187dff531e23be6814791d4c168a77a039f199d837ca83c0ad5158cfa09f.png) less to cast.
 *   Creatures you control get +1/+1.
 
 ### Festival: The Immortal Sun Historic Event Details
@@ -110,23 +110,23 @@ The Immortal Sun provides vast magical power to its wielder but is currently los
 
 <table>&#10;    <tbody><tr>&#10;      <td><strong>Wins</strong></td>&#10;      <td><strong>Rewards</strong></td>&#10;    </tr>&#10;    <tr>&#10;        <td>5</td>&#10;        <td>Cavern of Souls card style</td>&#10;      </tr>&#10;    <tr>&#10;      <td>4</td>&#10;      <td>Tishana's Tidebinder card style</td>&#10;    </tr>&#10;          <tr>&#10;      <td>3</td>&#10;      <td>Molten Collapse card style</td>&#10;    </tr>&#10;          <tr>&#10;      <td>2</td>&#10;      <td>Get Lost card style</td>&#10;    </tr>&#10;          <tr>&#10;      <td>1</td>&#10;      <td>Belligerent Yearling card style</td>&#10;    </tr>&#10;  </tbody></table>
 
-![Belligerent Yearling card style](https://media.wizards.com/2023/images/daily/cardstyle_lci_belligerentyearling.png)
+![Belligerent Yearling card style](https://i.ormos.uk/af/08/af08db05a72e55c37feecc81b18a691d4e24fd59acbd28b34a38fb6d6f392b10.png)
 
 **Belligerent Yearling (Borderless)** 
 
-![Get Lost card style](https://media.wizards.com/2023/images/daily/cardstyle_lci_getlost.png)
+![Get Lost card style](https://i.ormos.uk/7d/f7/7df7fc7de84fd416671562614a985662abedd025778410fa70364fdb10bb474b.png)
 
 **Get Lost (Borderless)** 
 
-![Molten Collapse card style](https://media.wizards.com/2023/images/daily/cardstyle_lci_moltencollapse.png)
+![Molten Collapse card style](https://i.ormos.uk/34/9e/349ecaa16f1a46442fa9597d187cde1e4c33cd47d24a39a4f994c2e561f45199.png)
 
 **Molten Collapse (Borderless)** 
 
-![Tishana's Tidebinder card style](https://media.wizards.com/2023/images/daily/cardstyle_lci_tishanastidebinder.png)
+![Tishana's Tidebinder card style](https://i.ormos.uk/0d/64/0d644744b51c3266bd9cba789849e7c0781fd79d09dfa381f110b465a3bc28cb.png)
 
 **Tishana's Tidebinder (Borderless)** 
 
-![Cavern of Souls card style](https://media.wizards.com/2023/images/daily/cardstyle_lci_cavernofsouls.png)
+![Cavern of Souls card style](https://i.ormos.uk/0d/5e/0d5e6a6a16eaa5b3ff78c70f5e34796f515785fcfde9c64ed52ce558c86b82e5.png)
 
 **Cavern of Souls (Borderless)** 
 
@@ -134,7 +134,7 @@ The Immortal Sun provides vast magical power to its wielder but is currently los
 
 ## *Alchemy: Ixalan* Is Coming December 5!
 
-![Logo for Alchemy: Ixalan](https://media.wizards.com/2023/images/daily/logo_alchemy_ixalan.png) 
+![Logo for Alchemy: Ixalan](https://i.ormos.uk/d5/de/d5de16ad0c013bb133717f9dce944e635c9017dbfdc07c919f389d892f88c238.png)
 
 *The Lost Caverns of Ixalan* may be out, but there’s still more to discover! On December 5, you'll get another blast of 30 new cards for *MTG Arena* and the Alchemy and Historic formats with the release of *Alchemy: Ixalan*! Here's a preview of what's to come:
 
@@ -219,9 +219,9 @@ The November 2023 Ranked Season begins October 31 at 12:05 p.m. PT and ends Nove
 *   Diamond Reward: 4 *The Lost Caverns of Ixalan* packs + 1,000 gold + Deep-Cavern Bat card style + Sanguine Evangelist card style
 *   Mythic Reward: 5 *The Lost Caverns of Ixalan* packs + 1,000 gold + Deep-Cavern Bat card style + Sanguine Evangelist card style
 
-![Deep-Cavern Bat card style](https://media.wizards.com/2023/images/daily/cardstyle_lci_deep-cavern_bat.png) 
+![Deep-Cavern Bat card style](https://i.ormos.uk/92/0c/920c6cf0bbd89f4fa7299435bae2c62c6ba213e42033232f5e1b4792166f7ec4.png)
 
-![Sanguine Evangelist card style](https://media.wizards.com/2023/images/daily/cardstyle_lci_sanguine_evangelist.png) 
+![Sanguine Evangelist card style](https://i.ormos.uk/67/49/6749bbd09940a9aef2b9c499a392e885f404e1c62e96b22003ad4134a3c760fd.png)
 
 ## December 2023 Ranked Season
 
@@ -234,9 +234,9 @@ The December 2023 Ranked Season begins November 30 at 12:05 p.m. PT and ends Dec
 *   Diamond Reward: 4 *The Lost Caverns of Ixalan* packs + 1,000 gold + Volatile Fault card style + Sentinel of the Nameless City card style
 *   Mythic Reward: 5 *The Lost Caverns of Ixalan* packs + 1,000 gold + Volatile Fault card style + Sentinel of the Nameless City card style
 
-![Volatile Fault card style](https://media.wizards.com/2023/images/daily/cardstyle_lci_volatile_fault.png) 
+![Volatile Fault card style](https://i.ormos.uk/96/a9/96a9a006763df85210fc7ea581ac992439a4403abd354283a095cda65e5f206e.png)
 
-![Sentinel of the Nameless City card style](https://media.wizards.com/2023/images/daily/cardstyle_lci_sentinel_nameless_city.png) 
+![Sentinel of the Nameless City card style](https://i.ormos.uk/92/48/92481cda4e69ebcde105bd0de2af0269491fac8384beb4436dad2838be4fbb79.png)
 
 * * *
 

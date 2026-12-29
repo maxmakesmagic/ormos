@@ -44,18 +44,18 @@ archive_source:
   sha256: f6522b12d22aaab49d9fa1a8902439c754660b4095fe7aa47f99a792eae6f01b
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/qq_zatlkaj.jpg)
+![](https://i.ormos.uk/fc/24/fc24120c87a49e9d1be9c734591435c1b03c68a6858411de326a6f803280d6ca.jpg)
 
 ***Matej Zatlkaj**: No significant changes due to GP Antwerp. I knew Mono-Green Devotion was a deck and I expected more Merfolk here after its good showing in Antwerp.* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/qq_shenhar.jpg)
+![](https://i.ormos.uk/56/c9/56c923e2836a669032ef656b95da69c4c7e30b8bd56cdf52548895aa6b171fe8.jpg)
 
 ***Shahar Shenhar**: Metagame predictions are weird anyway. I played against Merfolk, Mono-Red, and Red-White [Splinter Twin](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter%C2%A0Twin). I could use almost nothing of the detailed sideboarding guide Frank Karsten gave me!* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/qq_dickmann.jpg)
+![](https://i.ormos.uk/6d/c3/6dc3dc81fb983824a23c47e86a002bace6468fc27dd9bb9b63843d964b384339.jpg)
 
 ***Patrick Dickmann**: I expected more of (my) [Splinter Twin](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter%C2%A0Twin) deck and more people to be prepared for the match-up. Unfortunately, true.* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/qq_juza.jpg)
+![](https://i.ormos.uk/ba/4a/ba4a2f3bf45a9b89ea464404732c2afb81c693d64f372269b51aec185fd0050d.jpg)
 
 ***Martin Jůza**: Not a big impact. I guess the blue-red decks, either the all-out combo versions of [Splinter Twin](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter%C2%A0Twin) or the ones like Antwerp's winning deck, are more popular now.*

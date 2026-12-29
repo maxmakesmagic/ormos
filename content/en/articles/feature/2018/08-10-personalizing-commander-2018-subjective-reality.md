@@ -65,7 +65,7 @@ Head to a [store near you](https://web.archive.org/web/20180810000000/http://loc
 
 After discussing [how to update "Nature's Vengeance"](/en/articles/how-to-build/2018/08-09-personalizing-commander-2018-natures-vengeance) with a focus on how to support the planeswalker [Lord Windgrace](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+Windgrace), I will take the same approach in discussing *Commander (2018 Edition)*'s young and creepy, yet powerful, planeswalker: [Aminatou, the Fateshifter](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aminatou%2C+the+Fateshifter). How can we update "Subjective Reality" in ways that support this planeswalker? Let's first see what she offers us, then we'll look at the best ways to support her.
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_Nm0eieROxy.jpg)
+![](https://i.ormos.uk/ae/0e/ae0ebd95220d80a75ed428badab7bab1afb8f3c5e05d59274ec464a18aa7b827.jpg)
 
 [Aminatou, the Fateshifter](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aminatou%2C+the+Fateshifter) | Art by: [Seb McKinnon](https://web.archive.org/web/20180810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Seb%20McKinnon%22%5D)
 
@@ -332,7 +332,7 @@ There are a lot of easy ways to assemble such combos.
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aminatou%2C+the+Fateshifter)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aminatou%2C+the+Fateshifter)
 
-![alt text](https://media.wizards.com/2018/images/daily/HB20180810_Plus.png)
+![alt text](https://i.ormos.uk/8f/3f/8f3f422de6741474f685512bbcdffc09d82ae4fdafd5c2b21224312810c5f168.png)
 
 (Pick one)
 
@@ -341,7 +341,7 @@ There are a lot of easy ways to assemble such combos.
 *   [![Panharmonicon](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Panharmonicon)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Panharmonicon)
 *   [![Felidar Guardian](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Felidar+Guardian)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Felidar+Guardian)
 
-![alt text](https://media.wizards.com/2018/images/daily/HB20180810_Plus.png)
+![alt text](https://i.ormos.uk/8f/3f/8f3f422de6741474f685512bbcdffc09d82ae4fdafd5c2b21224312810c5f168.png)
 
 (Pick one)
 
@@ -353,7 +353,7 @@ There are a lot of easy ways to assemble such combos.
 *   [![Gray Merchant of Asphodel](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gray+Merchant+of+Asphodel)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel)
 *   [![Vela the Night-Clad](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vela+the+Night-Clad)](https://web.archive.org/web/20180810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vela+the+Night-Clad)
 
-![](https://media.wizards.com/2018/images/daily/HB20180810_Infinite.png)
+![](https://i.ormos.uk/2d/dc/2ddc45917283fa0bf642a40ad8f8dc0ee31fda596bae1834a5f5d83f1ecabfd1.png)
 
  
 

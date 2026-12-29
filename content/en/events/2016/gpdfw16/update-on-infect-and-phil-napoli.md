@@ -61,7 +61,7 @@ render_recovery:
 ---
 You'd be forgiven if you perused the standings and missed the name "Phil Napoli." But it's a name that holds a lot of meaning to old-school East Coast *Magic*ians. The best friendship between Napoli and Grand Prix Indianapolis Top 8er (and Pro Tour Venice Champion) Osyp Lebedowicz has produced millions of behind the scenes tournament stories over the years. 
 
-![](http://media.wizards.com/2016/events/gpdfw16/GP-DFW16_napoli3.jpg)
+![](https://i.ormos.uk/8d/d7/8dd7de4654d2a105e4955f56f2f2bcc6a36e354567af53e0df4f1f90a4c04847.jpg)
 
 The Staten Island native was an integral part of the TOGIT and Neutral Ground scene in the late 90s and early 00s. And though he's yet to achieve the high degree of success Osyp has, Phil has been a stalwart in the community from the early years on.
 
@@ -79,7 +79,7 @@ Still, *Magic* was always a huge part of him. "This," he pointed to the Grand Pr
 
 Especially because Napoli says he doesn't playtest, or really practice that much in a traditional way. "Yeah, sadly it's true," he said. But he does have a great way of optimizing his strategy to suit his lifestyle. As he started telling me about it, he pulled a notebook out of his bag.
 
-![](http://media.wizards.com/2016/events/gpdfw16/GP-DFW16_napoli_notebook.jpg)
+![](https://i.ormos.uk/17/1e/171ea6ac65ef7f7a589836cec2bb27102d1b54d6d0add3525582968d91004374.jpg)
 
 "I write down everything that happens in every game. Everything. Every card, every situation. It's all here." He leafed through a few pages. "Because I don't playtest, this is how I learn."
 
@@ -107,7 +107,7 @@ Regardless of whether Napoli requalifies for the Pro Tour this weekend, he'll be
 
 Good luck, Phil.
 
-![](http://media.wizards.com/2016/events/gpdfw16/GP-DFW16_napoli1.jpg)
+![](https://i.ormos.uk/45/56/4556274ab898c62520d87c382836bfbb14d7e6977555b128b151e5fa39c7ed84.jpg)
 
 <section class="archive-deck" data-deck id="phil_napolis_infect">
 <h2>Phil Napoli's Infect</h2>

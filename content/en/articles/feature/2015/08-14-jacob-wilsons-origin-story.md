@@ -69,7 +69,7 @@ Originally from the bay area but now living in Vancouver, Wilson currently treat
 
  
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_wilson.jpg)  
+![](https://i.ormos.uk/e3/89/e3895966459c2b7225f710332b6010367c8ab93ab866a494b9d1cb664ed28790.jpg)\
 *2015 World Championship Competitor Jacob Wilson*
 
  

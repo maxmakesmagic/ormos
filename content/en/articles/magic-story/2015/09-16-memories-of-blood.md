@@ -94,7 +94,7 @@ Drana ascended through the air, a survey she knew would offer no hope, but she f
 
 Drana rose higher to view the large Eldrazi host behind them. She wanted to say there were thousands of them, but she did not like lying to herself. There were many more than thousands of them, a number so much greater that it was not useful to label it. There in the midst of the host was the enormous Eldrazi sire, towering over the neighboring hills, the clear lord of its domain. The sire was not as large or formidable as Ulamog itself, but it was still massive and powerful enough to lay waste to the continent of Guul Draz. Its multiple limbs waved a constant orbit in the high sky. The vampires had lost many to its rending arms in aerial assaults before the futility of such attacks became clear.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_UVElC2YyiL.jpg)
+![](https://i.ormos.uk/1e/f5/1ef5435f4136fc06da3064155458e63a6870962a6896d1966053a6c53304d245.jpg)
 
 Art by [Tyler Jacobson](https://web.archive.org/web/20150916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler+Jacobson%22%5d)
 
@@ -114,7 +114,7 @@ She spied a dot on the horizon, and the dot split into five dots, ten dots, then
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_qTT2U0MwcR.jpg)
+![](https://i.ormos.uk/bb/7a/bb7adb4b159db0fec8dad62147b3aac93e2d77f603904a5991eed5b45f17a6e4.jpg)
 
 Art by [Dan Scott](https://web.archive.org/web/20150916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dan+Scott%22%5d)
 
@@ -126,7 +126,7 @@ Still, if this Gideon could afford to send a hundred capable troops looking for 
 
 The giant sleds had stopped. Vampire overseers walked among the nulls chained to the pull-rods, slopping out handfuls of decaying meat from large buckets. The nulls were the easiest to feed; the rest of their entourage less so. Mortals shakily left the sleds and were handed food in slightly better shape than what the nulls were eating. By this point there was no more fighting and rioting from the mortals over food. They were too exhausted to fight. But not too exhausted to stay on the sleds. Everyone who could moved away from the sleds. They had learned.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_VvMc7OItOI.jpg)
+![](https://i.ormos.uk/5e/c0/5ec06c21b4ca155a55b12cae3d34d0362914fa020cd72df9524faf023776947b.jpg)
 
 Art by [Anthony Palumbo](https://web.archive.org/web/20150916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Anthony+Palumbo%22%5d)
 
@@ -166,7 +166,7 @@ Enkindi looked at the child, and back at Drana, tears and anger in his eyes. "Th
 
 "Do you actually use them to fight? How evil are you? They are. . ."
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_tdaOOHpRvp.jpg)
+![](https://i.ormos.uk/61/49/6149094cab275542477f6692a3e5d8d4379f391c34303abcec6ef67c6e2a7cb3.jpg)
 
 Art by [Karl Kopinski](https://web.archive.org/web/20150916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karl+Kopinski%22%5d)
 
@@ -198,7 +198,7 @@ Drana's best overseers managed the few hundred fliers they had left. Her fliers,
 
 The Eldrazi were close. There were thousands, tens of thousands, more; different shapes and sizes running, crawling, slithering, *slurping* their way across the rocky ground, here on the outskirts of Guul Draz. Some even flew, their misshapen grotesque bodies an affront to Drana's domain. Occasional ripples surged through the masses and Eldrazi bodies would explode or be swallowed up into the earth. It was Zendikar itself rippling to rid itself of the foreign invaders, using the roil to fight its war.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_8bSqdLYN46.jpg)
+![](https://i.ormos.uk/d2/8b/d28bd04d81827e8efa1f1108a549cb8406bea032a4a89d1a59f1235f2d6d691b.jpg)
 
 Art by [Raymond Swanland](https://web.archive.org/web/20150916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raymond+Swanland%22%5d)
 
@@ -212,7 +212,7 @@ An Eldrazi drone lashed a barbed tentacle at her head. She bit through it and ca
 
 The Eldrazi broke through the front lines, penetrating deeper into the heart of her forces. More Eldrazi came behind them, and more waves were behind them, always advancing. There were too many. Killing would not be enough. Drana needed to pursue her other path to victory.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4rt_6GMrHg46UD.jpg)
+![](https://i.ormos.uk/62/c4/62c41b978e7e4215f6bd21fa17b72f6a53a5cd50dd9ef6615e358f83117cadf7.jpg)
 
 Art by [Todd Lockwood](https://web.archive.org/web/20150916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Todd+Lockwood%22%5d)
 
@@ -234,7 +234,7 @@ Drana followed behind, not too close, preparing herself. She had only started to
 
 Enkindi led the charge directly into the head of the Eldrazi sire. Drana understood the plan. The head and neck of the creature, or at least those appendages most closely resembling those equivalents seemed the most vulnerable to blade and rupture. Though Enkindi and his group were moving fast, the Eldrazi moved faster. A large tentacle from the Eldrazi's head wrapped itself around Enkindi while a smaller attached tentacle wrapped itself around Enkindi's head and squeezed. Enkindi's headless corpse, still attached to its broken kitesail, plummeted uselessly to the ground. The kor were being slaughtered as the Eldrazi sire's numerous appendages lashed and pummeled them out of the skies.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_Xlgi4ypKRk.jpg)
+![](https://i.ormos.uk/d5/87/d587c6c3e3cd0e57167807975bdfa7286c6e61b35d6af3fbb51494030429af23.jpg)
 
 Art by [Karl Kopinski](https://web.archive.org/web/20150916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karl+Kopinski%22%5d)
 
@@ -268,7 +268,7 @@ For a brief second she remembered those dawn moments, the confusing blur of an a
 
 She was no longer remembering. She was *becoming*. The magenta alien energy she drank from the Eldrazi sire pulsed in her veins, no longer subject to her will. She was not devouring it. It was devouring her.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4rt_6IQFzGRoz3.jpg)
+![](https://i.ormos.uk/57/15/57158e9eed17fb61ca4e1aa178ac1552fe435d80d9364dd9f9e3a0a9783f0a43.jpg)
 
 Art by [Clint Cearley](https://web.archive.org/web/20150916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Clint+Cearley%22%5d)
 
@@ -314,7 +314,7 @@ She saw Melindra run up to an Eldrazi spawn and stab it in the head while she sc
 
 Drana screamed as she let loose the energy stored in her body, becoming a glowing magenta sun in the middle of the day. Rays of purple light struck her people, vampire and mortal alike, healing their wounds, making them stronger, faster, invulnerable.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_OxtvU7d6tk.jpg)
+![](https://i.ormos.uk/ea/84/ea84fdac6a16fa0231fc7b28c46c402141ca169bc66ab313801b564a4b891c60.jpg)
 
 Art by [Mike Bierek](https://web.archive.org/web/20150916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mike+Bierek%22%5d)
 
@@ -324,7 +324,7 @@ The energy continued to pour from Drana. She had already lost more than half of 
 
 The energy was fading, surges becoming dribbles, each pulse emanating from her slower and weaker than the last. With every pulse she came closer to the ground, unwillingly but obeying laws of exhaustion greater than her ability to fly. There were no more Eldrazi in sight, all had been destroyed by her empowered army. The desiccated chalk patterns on the ground grew closer. *They are beautiful. They are horrible.* Then she hit the ground and found oblivion.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_pjr1CzFs9A.jpg)
+![](https://i.ormos.uk/e9/51/e951a0b0d303e9fbe462b123e47880c53924a8ed85482a2cfcb660cd8fae0306.jpg)
 
 Art by [Jonas De Ro](https://web.archive.org/web/20150916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jonas+De+Ro%22%5d)
 
@@ -350,7 +350,7 @@ She contemplated what she would find at Sea Gate. She looked forward to seeing t
 
 Drana stroked the head of the child, and smiled.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_n9RtlMZorV.jpg)
+![](https://i.ormos.uk/a0/ff/a0ff55903935d32fea05dacccc659f622fc1d62e2afa02c662cab22e67476487.jpg)
 
 Art by [James Paick](https://web.archive.org/web/20150916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22James+Paick%22%5d)
 

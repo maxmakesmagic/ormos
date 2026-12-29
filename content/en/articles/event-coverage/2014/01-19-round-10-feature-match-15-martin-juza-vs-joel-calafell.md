@@ -48,7 +48,7 @@ Nothing like the smell of feature matches in the morning. As the players show up
 
 For round 10, (15) Martin Juza, with more merits to his name than anyone in the room was up against Spaniard Joel Calafell, with three lifetime Grand Prix top 8's, including a win in Barcelona in 2009. Both players had finished day one with a record of 8-1 and as both are heading to Valencia for the Modern Pro Tour in a few weeks. So a good finish this weekend would set winds in their sails heading to Spain.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/players.jpg)  
+![](https://i.ormos.uk/8c/f3/8cf3d10e49c54b10e07cdffdcabba3cda99f712488e0ea3f2715210dd37c623b.jpg)\
 *(15) Martin Juza vs. Joel Calafell* 
 
 Whereas how the decks matched up it was a battle of Juza's traditional Jund deck, and Calafell's [Scapeshift](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) deck. A deck that some people have dismissed, but a few of the top players still cling on to.  
@@ -58,7 +58,7 @@ Whereas how the decks matched up it was a battle of Juza's traditional Jund deck
 
 “Whatever, you win,” he exclaimed as he threw in the towel for game one, and reached for his sideboard, where 2 [Urban Evolution](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urban+Evolution), 2 [Inferno](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno) Titan and 4 [Obstinate Baloth](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obstinate+Baloth)s hopefully would aid him for game two and three.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/discard.jpg)
+![](https://i.ormos.uk/62/8b/628bf0b108524e24223bf2f1d9242bd23bb730960fde5c41786cd3d2d3ce96f4.jpg)
 
   
 *Martin Juza disrupting Joel Calafell's hand.* 
@@ -71,7 +71,7 @@ The end looked to come as quick as the players paste, when a lack of mana accele
 
 Things got confusing when Calafell drew, and cast an [Obstinate Baloth](https://web.archive.org/web/20140119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obstinate+Baloth), without playing a second green source, which was realized during Juza's turn, judges were called in and confusion followed.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/confusion.jpg)
+![](https://i.ormos.uk/b6/a3/b6a388e086f2e5e931cf81ac9ec84c2811b83322b06202a028adc6d460621648.jpg)
 
   
 *GP Prague judge sorting out the confusion.* 

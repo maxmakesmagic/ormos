@@ -103,7 +103,7 @@ Hi all,
 
 We are moving closer to July and I wanted to let everyone know that we'll be turning off access to the current *Magic Online* client (aka V3) on July 16.
 
-![](http://media.wizards.com/2014/images/symbols/pullquote.jpg)
+![](https://i.ormos.uk/77/74/77743b9c1376deb556bbbc9ad6f5c7f23e2ce283da500fcda4cc2c41ff158b5b.png)
 
 As mentioned in [a previous announcement](/en/articles/makingmagic/2014/05-07-wide-beta-update-winds-of-change), we are moving closer to July and I wanted to let everyone know that we'll be turning off access to the current *Magic Online* client (aka V3) on **July 16**. Things have gone well with development on the new client in the past few months, and we've made some great progress (more on this below).
 
@@ -115,7 +115,7 @@ We understand that every aspect of the beta client is not perfect, and we unders
 
 In places that we are not yet meeting your expectations, we are driven and committed to improving your *Magic Online* experience...
 
-![](http://media.wizards.com/2014/images/symbols/pullquote.jpg)
+![](https://i.ormos.uk/77/74/77743b9c1376deb556bbbc9ad6f5c7f23e2ce283da500fcda4cc2c41ff158b5b.png)
 
 We also acknowledge that change is hard, that we still have work to do, and that some players simply do not want to get used to a new *Magic Online* look and feel. We sincerely hope that these players will see that mid and long term benefits will be much greater than the short term adjustment phase.
 
@@ -123,7 +123,7 @@ To show our appreciation for your immense patience, true desire to help, and con
 
 A Countdown to Launch
 
-![](http://media.wizards.com/images/magic/daily/features/2014/urydbbbc8x_featw20140624_splash.jpg)
+![](https://i.ormos.uk/e1/5c/e15cd942d216e39cafebf58c99703231510a9b777f73cd564581c58bdf59f048.jpg)
 
 [![](http://accounts.onlinegaming.wizards.com/Assets/Art/Landing/MTGO_Download_Button_Static.png) ](https://web.archive.org/web/20140627000000/http://magic.wizards.com/en/content/download)
 

@@ -84,6 +84,6 @@ As a member of the Boros guild, I heartily support this action and this plan.
 
 From the art description I'd like to highlight the following line, "How'd you liked to be punched in the face with a red-hot fireball?"
 
-![](http://media.wizards.com/images/magic/daily/arcana/1079_impact.jpg) 
+![](https://i.ormos.uk/d6/08/d608ab82b64511c0fdfa2e253280e3d3aeef012ff87508d8d1d63dfa72f76c8a.jpg)
 
 Explosive Impact | Art by [Steve Argyle](https://web.archive.org/web/20121011000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22steve+argyle%22])

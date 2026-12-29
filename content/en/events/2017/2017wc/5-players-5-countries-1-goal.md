@@ -56,7 +56,7 @@ Pro testing teams are at the heart of competitive *Magic*, because without other
 
 For this World Championship, Lee Shi Tian, Javier Dominguez, Kelvin Chew, Márcio Carvalho, and Christian Calcano joined forces to give themselves the best edge they could over the rest of the field. This international testing team of five represents five different countries: Spain, Portugal, the United States, Singapore, and Hong Kong.
 
-![](http://media.wizards.com/2017/events/2017WC/5countries_group.jpg)  
+![](https://i.ormos.uk/86/84/8684a1ccee394065114df832dd74a98abdfb25305df08c9391fbbbce43ace6a3.jpg)\
 *Left to Right: Christian Calcano, Javier Dominguez, Marcio Carvalho, Kelvin Chew, Lee Shi Tian*
 
 This round-the-world testing team isn't new to most of these players as, despite the distance, Lee, Calcano, Chew, and Dominguez have been preparing and playing together since *Shadows Over Innistrad*.

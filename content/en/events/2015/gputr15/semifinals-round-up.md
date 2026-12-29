@@ -57,14 +57,14 @@ render_recovery: []
   
 **Semifinal #1 – Daniel Seibold vs Davide Vergoni**  
   
-![](http://media.wizards.com/2015/events/gputr15/SF_Vergoni-vs-Seibold-%282%29.jpg)  
+![](https://i.ormos.uk/af/cf/afcfa24986ea0edaffaf177dd63b9c0152e4feafacee98a72031a0c200ee8e93.jpg)\
 *Danny Seibold and Davide Vergoni*
 
 In the first match to start, and to finish roughly 15 minutes later Pro Tour top 8 competitor Daniel Seibold took on Italian Davide Vergoni in match of honor, diplomacy and green-black creatures and spells of all colors against Italian evasive creatures with protection from green and black.
 
 Sounds simplified? Well, that's more or less exactly how the match played out. As Daniel Seibold's deck simply didn't have a lot of answers in it to Mirran Crusader, that Davide Vergoni timely cast on turn four in both games against the more seasoned German. In the second game it didn't help that Seibold was stuck on three swamps before finally finding a [Sphere of the Suns](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphere+of+the+Suns) to cast spells of other colors.
 
-![](http://media.wizards.com/2015/events/gputr15/SF_Daniel-Seibold.jpg)  
+![](https://i.ormos.uk/1a/10/1a10a0a64ab286c1f6d08e04ce250840d7c748a69bfc423eda97592b5b986a3b.jpg)\
 *Davide Vergoni*
 
 **In the quickest match of the entire top 8. Davide Vergoni defeated Daniel Seibold 2-0.**
@@ -72,7 +72,7 @@ Sounds simplified? Well, that's more or less exactly how the match played out. A
   
 **Semifinal #2 – Lars Rosengren vs Iwan Smit**  
   
-![](http://media.wizards.com/2015/events/gputr15/SF_Rosengren-vs-Smit.jpg)  
+![](https://i.ormos.uk/d9/27/d927eef1617b1d10d7722d346121e34673b678ebd5fd00ca726ad8ef8206e547.jpg)\
 *Lars Rosengren and Iwan Smit*
 
 The other match was a much more interesting affair. It also featured four- or five-colored decks, filled with powerful spells and a wide array of removal spells. Just look at these notes of the key spells for both players in the first game:
@@ -88,7 +88,7 @@ The rest of the match turned out to follow in the same manner. In the second gam
   
  On his fifth turn Smit cast [Precursor Golem](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Precursor+Golem), Rosengren went for [Tribal Flames](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribal+Flames) to kill it, and the two Golem tokens but Smit answered with [Mutagenic Growth](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutagenic+Growth) to save all of them before Rosengren trumped him with [Grim Affliction](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Affliction) for both a proliferate party and sending the Golems to the graveyard.
 
-![](http://media.wizards.com/2015/events/gputr15/SF_Lars-Rosengren.jpg)   
+![](https://i.ormos.uk/4e/bb/4ebbb43f4092c7f45e4fa5533b89f0b7f4644120bb0c4ed39f84eef81e76e92d.jpg) \
  Lars Rosengren
 
 The decider was a nail-biter with both players and decks displaying fine qualities of both late and early game. Smit started things off by fueling out an early [Mulldrifter](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) with [Smokebraider](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokebraider). [Tribal Flames](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribal+Flames) killed it, and Rosengren got to two-for-one with [Spitebellows](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spitebellows) once, then returned it with [Vengeful Rebirth](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengeful+Rebirth) to do it again. And not even an [Worldheart Phoenix](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldheart+Phoenix) from Iwan Smit's sideboard could live through all of Rosengren's red removal. In the end Rosengren took the game, and the match in five-color-fashion by sending two copies of [Tribal Flames](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribal+Flames) directly aimed at Smit after attacking a few times with [Matca Rioters](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Matca+Rioters).  

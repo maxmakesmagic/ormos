@@ -81,7 +81,7 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-![](https://media.wizards.com/2022/images/daily/7hmvhw95krb.jpg)
+![](https://i.ormos.uk/46/d9/46d9d39bcf5a2fd9a1cba3d3ad71c255c371e6b2fb106ee1022226fc03035e96.jpg)
 
 Art by: [Bryan Sola](https://web.archive.org/web/20220812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Bryan%20Sola%22])
 
@@ -189,7 +189,7 @@ Karn located Jodah and Jaya on the fourth floor in a small office located off th
 
 Jaya parted her hands, dividing her flame, to pursue each half. The creature split again, this time into four small chittering beasts with dozens of legs growing from central gobs of flesh twined around with cables. The creatures scattered, each going in a differing direction.
 
-![](https://media.wizards.com/2022/images/daily/gff9bws94mv.jpg)
+![](https://i.ormos.uk/a6/66/a6662cd90cc5d49ce67ea83192a862d2c37565a6d5d8a4a68313857a23084786.jpg)
 
 Art by: [Justyna Dura](https://web.archive.org/web/20220812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%7c%5b%22Justyna+Dura%22%5d%7c%5b%22Justyna+Gil%22%5d)
 
@@ -247,7 +247,7 @@ A haze filled the amulet's crystalline surface. Karn frowned. Ajani—where was 
 
 He sought the sea caves by Tolaria West. No Phyrexians searched the coast; the area seemed serene. If Teferi was a spy, he had not yet reported to Sheoldred. Karn frowned.
 
-![](https://media.wizards.com/2022/images/daily/aew8zujxzat.jpg)
+![](https://i.ormos.uk/5c/66/5c66590f88a127b869394eab785a63e152103bdff84eb32c7873dc90a61dfb22.jpg)
 
 Art by: [Donato Giancola](https://web.archive.org/web/20220812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Donato%20Giancola%22])
 

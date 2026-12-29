@@ -56,18 +56,18 @@ Day 1 of GP Santiago gave a glimpse of the impressive performance that the South
 
 Paulo Vitor Damo da Rosa (12), Captain of the Brazil team, piloted his Black-Green Delirium deck to a 3rd place finish on 24 points. Likewise, Marcelino Freeman, Captain of the Mexico team, made his Grixis Zombies perform to a 24 point finish and 4th place. Luis Salvatto, Captain of the Argentina team, also achieved 24 points with Black-Green Delirium, 11th place on breakers.
 
-**![](http://media.wizards.com/2016/events/gpsan16/R9_Paulo_VDDR.jpg)**  
+**![](https://i.ormos.uk/03/6c/036c55853631186f1ac9647aad76cf4870a52b95813585ca3660e332cec4d41f.jpg)**\
 *Paulo Vitor Damo Da Rosa*
 
-![](http://media.wizards.com/2016/events/gpsan16/R9_Luis_Salvatto.jpg)  
+![](https://i.ormos.uk/7d/29/7d2985154402db1e9c8f1d3f3f847fefd420d97e1e9960fdff99e75403995615.jpg)\
 *Luis Salvatto*
 
 There were also solid performances from PT Khans of Tarkir Top 8 player Thiago Saporito, who made 22 points and 21st place with Grixis Zombies; recent PT Kaladesh 2nd place winner Carlos Romao, who took 20 points and 69th place with Black-Green Delirium; and Eduardo dos Santos, who won GP Santiago in 2014, and today hit 22 points and 27th Place.
 
-![](http://media.wizards.com/2016/events/gpsan16/R5_Carlos_Romao.jpg)  
+![](https://i.ormos.uk/33/f4/33f4d4b64a965a68056bc5e233cac69b91ca9402095e2b52bb15e659908d7bf9.jpg)\
  *Carlos Romao*
 
-![](http://media.wizards.com/2016/events/gpsan16/R5_Thiago_Saporito.jpg)  
+![](https://i.ormos.uk/af/d7/afd7b237c1ed9439672c0c869a0428d7ef88515d5f45122184c7948655e6e94b.jpg)\
 *Thiago Saporito*
 
 Rodrigo Lopez, last years' GP Santiago winner and Captain of the Chile team, barely scraped into Day 2 on 18 points in 156th place. Paul Dean, the Canadian who made Top 8 at PT Battle for Zendikar, ended up dropping after Round 8, with a 4-3-1 performance.
@@ -76,7 +76,7 @@ Rodrigo Lopez, last years' GP Santiago winner and Captain of the Chile team, bar
 
 There were two players who achieved the coveted 27 point spot at the end of Day 1 - Cristian Cespedes in 1st place, and Jonathan Melamed in 2nd place.
 
-**![](http://media.wizards.com/2016/events/gpsan16/GPSantiago16_Unfeated_Melamed-Left_Cespedes-Right.jpg)**  
+**![](https://i.ormos.uk/2d/8d/2d8d7ba4a296d15c276328b2e0287cce446bf872b6daf0c7cbedcfa34b334455.jpg)**\
 *Jonathan Melamed & Cristian Cespedes*
 
 Christian Cespedes has seen Pro-Play before, having been the National Champion of Chile in 2010 and recently playing at Pro Tour Kaladesh. Cespedes took a relatively stock Black-Green Delirium deck to the GP, having tested it thoroughly on Magic Online. “I like testing on Magic Online because I don't have time to go to the local store,” said Cespedes, “With Magic Online I can play fifty games, when in the store I can only play four.”

@@ -107,19 +107,19 @@ render_recovery:
 
 ## One Week Left to Preorder The Lord of the Rings: Tales of Middle-earth™
 
-![The Lord of the Rings: Tales of Middle-earth logo with Saruman of Many Colors pointing commandingly](https://media.wizards.com/2023/images/daily/hur7pephadri.jpg) 
+![The Lord of the Rings: Tales of Middle-earth logo with Saruman of Many Colors pointing commandingly](https://i.ormos.uk/c8/df/c8df744558a1793908a6a0ac4c182bb4b3ffec74edea860d500b4c451bdde16d.jpg)
 
 ## Aragorn Pack Bundle
 
 $49.99/€53.99
 
-![Aragorn Pack Bundle](https://media.wizards.com/2023/images/daily/pr7s4rijlcri.png) 
+![Aragorn Pack Bundle](https://i.ormos.uk/aa/60/aa608f9b033864366813ab1a6cfa53f0866c2ac89518cd110ba49a91405e3bb8.png)
 
 ***Available at purchase**:* 
 
 *   Aragorn, the Uniter sleeve
 
-![Aragorn, the Uniter sleeve in MTG Arena](https://media.wizards.com/2023/images/daily/sleeve_aragorn_6ug2kuwubana.png)
+![Aragorn, the Uniter sleeve in MTG Arena](https://i.ormos.uk/91/51/91513e3a7aa36898c4036a3ac4c4492affabe928c11535ba1ef60f9797bb3a7b.png)
 
 ***Available at release (June 20)**:* 
 
@@ -134,13 +134,13 @@ $49.99/€53.99
 
 $14.99/€16.49
 
-![Gandalf Pass Bundle](https://media.wizards.com/2023/images/daily/bredri6hape5.png) 
+![Gandalf Pass Bundle](https://i.ormos.uk/43/a5/43a506e02aa674b09b3eb77a0168f26d2241ee8f473ee9744b25b8bd20c24466.png)
 
 ***Available at purchase**:* 
 
 *   Gandalf the White sleeve
 
-![Gandalf the White sleeve in MTG Arena](https://media.wizards.com/2023/images/daily/sleeve_gandalf_5hos3r0jaceb.png) 
+![Gandalf the White sleeve in MTG Arena](https://i.ormos.uk/4b/40/4b40cb4dcf373953c8f6434e0fe3ec0dc63b88cd3c4ed5dfdc69fc03b16252f0.png)
 
 ***Available at release (June 20)**:* 
 
@@ -154,26 +154,26 @@ $14.99/€16.49
 
 3,000 Gems/15,000 Gold
 
-![The One Ring Bundle](https://media.wizards.com/2023/images/daily/pibr4foteyis.png) 
+![The One Ring Bundle](https://i.ormos.uk/33/f8/33f823060aad6334a6087abc9fb1f3c85434ad383e46d5295c1d0d5858e4bd43.png)
 
 ***Available at purchase**:* 
 
 *   The One Ring pet
 *   Sauron, the Lidless Eye sleeve
 
-![Sauron, the Lidless Eye sleeve in MTG Arena](https://media.wizards.com/2023/images/daily/sleeve_sauron_phosplphupr4.png) 
+![Sauron, the Lidless Eye sleeve in MTG Arena](https://i.ormos.uk/07/59/07597521830cbc26d4d1ace38989ff07a80eab852d3784368659ae5425a9cbbc.png)
 
 ## Play Bundle
 
 $24.99/€26.99
 
-![Play Bundle](https://media.wizards.com/2023/images/daily/trecapre0etu.png) 
+![Play Bundle](https://i.ormos.uk/60/7f/607f22f80368978d2f78cfc608ddf377d01847b73294d67501f07b89f46bc471.png)
 
 ***Available at purchase**:* 
 
 *   Burst Lightning sleeve
 
-![Burst Lightning sleeve in MTG Arena](https://media.wizards.com/2023/images/daily/sleeve_burst_lightning_ganiwrivo4re.png)
+![Burst Lightning sleeve in MTG Arena](https://i.ormos.uk/31/bc/31bc37725ce0a7a770fd6e413deb1f27160521f4c4c33b42e81e4267f484d8ce.png)
 
 ***Available at release (June 20)**:* 
 
@@ -211,7 +211,7 @@ Get ready, because *The Lord of the Rings: Tales of Middle-earth* launches on *M
 
 ## Card Image Galleries Complete!
 
-![Aragorn and Arwen, Wed](https://media.wizards.com/2023/images/daily/giz8capati8r.jpg) 
+![Aragorn and Arwen, Wed](https://i.ormos.uk/18/28/18281cb883193c7d0b53eaa6e32a0431cf956bbd4b76979ec021515da6f42af0.jpg)
 
 You can now see all *The Lord of the Rings: Tales of Middle-earth* cards in [the Card Image Gallery](/en/articles/card-image-gallery/2023/05-30-the-lord-of-the-rings-tales-of-middle-earthtm-card-image-gallery)! You can also check out the [Variant Card Image Gallery](/en/articles/card-image-gallery/2023/05-30-the-lord-of-the-rings-tales-of-middle-earthtm-variant-card-image-gallery) to see special treatments in the set, and the [cards in the Commander decks](/en/articles/card-image-gallery/2023/05-30-the-lord-of-the-rings-tales-of-middle-earthtm-commander-card-image-gallery)!
 
@@ -287,11 +287,11 @@ The June 2023 Ranked Season begins May 31 at 12:05 p.m. PT and ends on June 30 a
 *   Diamond Reward: 4 *March of the Machine* packs + 1,000 gold + Council's Deliberation + Orcish Bowmasters card style
 *   Mythic Reward: 5 *March of the Machine* packs + 1,000 gold + Council's Deliberation + Orcish Bowmasters card style
 
-![Council's Deliberation card style](https://media.wizards.com/2023/images/daily/cardstyle_councils_deliberation.png) 
+![Council's Deliberation card style](https://i.ormos.uk/e0/15/e015b5f6645b8a043e1f2fe9a9a7e3a21e1946e7c03903a5ce67aadcec01f074.png)
 
  
 
-![Orcish Bowmasters card style](https://media.wizards.com/2023/images/daily/cardstyle_orcish_bowmasters.png) 
+![Orcish Bowmasters card style](https://i.ormos.uk/1a/f0/1af0042daaa7eb1a5cbec071a74f339ffaa03bc60c87f1b6ba1e7481570cc0c2.png)
 
 * * *
 

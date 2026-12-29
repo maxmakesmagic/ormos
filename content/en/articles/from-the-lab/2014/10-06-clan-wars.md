@@ -71,7 +71,7 @@ What's up, labbies? You know, week after week here at From the Lab it's just me 
 
 Jeskai received significantly more deck submissions than any other clan, which did not surprise me in the least. Blue and red have long been partners in crime, enabling some of the most crazy combo shenanigans in history. Although Temur contains this color combination as well, that clan is centered on green, which pulls the focus toward big creatures.
 
-![](http://media.wizards.com/2014/images/daily/cardart_narsetenlightenedmaster.jpg)
+![](https://i.ormos.uk/68/cf/68cf19f4f75761a93295bb4c1065331402027151ab660b33364e4536de3dcd39.jpg)
 
 [Narset, Enlightened Master](https://web.archive.org/web/20141006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narset%2C+Enlightened+Master) | Art by [Magali Villeneuve](https://web.archive.org/web/20141006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Magali%20Villeneuve%22])
 

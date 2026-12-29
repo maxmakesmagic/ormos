@@ -85,7 +85,7 @@ Dickmann's also not worried about losing the surprise factor that caught many of
 
 Seibold's powerful, key cards include [Etched Champion](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion) and [Cranial Plating](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating), the primary way Dickmann said he could lose. Seibold figured he was slightly advantaged on the play in Game 1, slightly behind post board on the draw and about even on the play.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/qf_dickmann_seibold.jpg)
+![](https://i.ormos.uk/2e/e4/2ee4c330cc84d5caaa82d1728a355b36a3465dacbc7dcaf465ad972b17175510.jpg)
 
 *Patrick Dickmann built both of the decks being played in this Quarterfinal match, and while Affinity was only his backup choice, it certainly performed well in the hands of his friend and opponent, Christian Seibold.*
 
@@ -101,7 +101,7 @@ Seibold got off to a quick start, as Affinity is wont to do, with turns two and 
 
 Dickmann had a [Scavenging Ooze](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze) to parry and a [Snapcaster Mage](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) to [Lightning Bolt](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) a [Steel Overseer](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Overseer), attempting to keep pace with a battlefield that very quickly included [Ornithopter](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter), [Memnite](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnite), [Steel Overseer](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Overseer), and [Signal Pest](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest), all with varying numbers of counters on them. But the Twin player was falling behind quickly and decisively, all without his combo in hand.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/qf_dickmann1.jpg)
+![](https://i.ormos.uk/e6/55/e6551c1fd76731e381533cd9d7b0d90b73c3520790f2902c9ea30a0ae4491bbe.jpg)
 
 *Dickmann's defenses were strong, and it would offer him a lot of extra time to cobble together his combo.*
 
@@ -145,7 +145,7 @@ Seibold, meanwhile, gained access to a bit more disruption to prevent the Twin c
 
 And his opening hand for a decisive second game saw several of those staring back at him, but it had neither the right color mana ([Thoughtseize](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)) or the accompanying pressure ([Spellskite](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite)) to make the hand worth of a keep.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/qf_seibold2.jpg)
+![](https://i.ormos.uk/e4/81/e48159d49f440b6b99e35768fef186bd71f4684573e22a02645c2d9619854c66.jpg)
 
 *Seibold has forms of disruption, but it sometimes can be difficult to have the mana in which to cast it.*
 
@@ -163,7 +163,7 @@ Seibold, it turned out, had the same idea. He animated two [Inkmoth Nexus](https
 
 Two large attacks had decided the first two games, but it was a 0/4 that made all the difference in the decider.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/qf_dickmann2.jpg)
+![](https://i.ormos.uk/35/aa/35aa66cf3529350a15bec9ffe84be54aefe2bafc9514d47327386b542ca107ec.jpg)
 
 *Dickmann and his opponent know the power of an 0/4 artifact creature when it has the effects that [Spellskite](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) possesses.* 
 
@@ -195,7 +195,7 @@ Animate [Inkmoth Nexus](https://web.archive.org/web/20140223000000/https://gathe
 
 Concede?
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/qf_dickmannwin.jpg)
+![](https://i.ormos.uk/88/10/88104b3d1a6be9dc86e94391d5658147d923922dbc2a5a232e27be980883ac18.jpg)
 
 *Spellsk...oh wait. That, finally, Dickmann and the [Spellskite](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) allowed.* 
 

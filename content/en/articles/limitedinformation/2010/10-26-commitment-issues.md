@@ -92,7 +92,7 @@ render_recovery:
 ---
 The two most powerful, easy to put together, draft archetypes in *Scars of Mirrodin* Limited don't actually have much overlap. So if you want to go infect, you are going to have to go for it starting pretty early in the draft. 
 
-![](http://media.wizards.com/images/magic/daily/li/li114_infect.jpg)  
+![](https://i.ormos.uk/32/3b/323b70b16d855e453982bc2fad4fb8a8833ee85c222e6dda8643f4c9172d796e.jpg)
 
 Similarly, if you want to go metalcraft, you are going to need to pick up a good number of artifacts starting in the very first pack.
 
@@ -100,7 +100,7 @@ Similarly, if you want to go metalcraft, you are going to need to pick up a good
 
 For example: let's say that you started your draft off with a couple of good, but not amazing, artifacts—a [Contagion Clasp](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagion+Clasp) and a [Leaden Myr](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaden+Myr)—then your third pick you have to choose between a [Cystbearer](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cystbearer) and a [Chrome Steed](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Steed). What do you do?
 
-![](http://media.wizards.com/images/magic/daily/li/li114_2Cards1.jpg)  
+![](https://i.ormos.uk/b4/83/b483ca34b496cfa89e564fec96677f77cf5d89eeab0acd3980dd0a7e67174b78.jpg)
 
 If you know that you strongly prefer either metalcraft or infect, then you will have a pretty easy answer on your hands. But if you don't have a strong preference either way, and you haven't received or sent any signals that would tip the balance in one direction or the other—this is a really difficult pick to make.
 
@@ -120,7 +120,7 @@ But maybe you end up with a card, like a [Tumble Magnet](https://web.archive.org
 
 Then with your fifth pick you get the choice between a very strong card for the deck that you aren't leaning towards (say a [Corpse Cur](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpse+Cur) vs. a [Spellbomb](https://web.archive.org/web/20101026000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;name=+%5BSpellbomb%5D%7C%7Ctext%3d+%5BSpellbomb%5Damp;set=%5B%22Scars+of+Mirrodin%22%5D) if you took a [Chrome Steed](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Steed) or a [Rusted Relic](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rusted+Relic) vs. a [Vector Asp](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vector+Asp) if you took the [Cystbearer](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cystbearer)).
 
-![](http://media.wizards.com/images/magic/daily/li/li114_2Cards2.jpg)  
+![](https://i.ormos.uk/8c/2a/8c2a10fdaa83eae7112fadd1798d72d4166fc8c655456bdcae85400e448beda9.jpg)
 
 Well, at this point it would be very easy to draft either metalcraft or infect. If I had the choice, I would probably take the significantly stronger card with this pick to put off making a decision for a bit longer (with the hopes that I will either get a very clear signal soon or open something that will send me in one direction or the other).
 
@@ -150,7 +150,7 @@ If you wait too long to commit to a strategy, you are likely to miss out on a go
 
 While that extra time spent waiting to commit will help your chances of getting some extremely powerful cards for your deck—that might not be enough to offset the many important, but less flasy, pieces you missed out on while waiting to decide what you were going to go for.
 
-![](http://media.wizards.com/images/magic/daily/li/li114_metalcraft.jpg)  
+![](https://i.ormos.uk/a7/01/a70179fbf4bbae893f52caa76ea6f62b9147d70465353d31838d3fa3161894fb.jpg)
 
 If you decide to go metalcraft, and you pick up a lot of cards that let you leave your (color) options open, then you might not have to commit to a second color until the second, or even the third pack. But note that the ability to comfortably put off making a decision on what color(s) you want to play can be made without significant repercussions because you have already made a commitment to draft metalcraft.
 
@@ -265,7 +265,7 @@ Could Conley have avoided the problems that his deck wound up facing? Maybe, may
 
 While there are almost certainly some things that Conley could have done differently in this draft—judgment calls that could have gone different ways, or slight mis-picks that could have been avoided with a few more weeks of experience (yes, even the top pros in the world can benefit from more practice)—there isn't necessarily a particularly good reason why Conley would do anything differently if he were inexplicably put in the same position again.
 
-![](http://media.wizards.com/images/magic/daily/li/li114_slag.jpg)  
+![](https://i.ormos.uk/82/81/8281bdb99624d7e7c7a8e52629e663020da95508b381d8893eb1f2de25236d96.jpg)
 
 If Conley hadn't opened a [Koth of the Hammer](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Koth+of+the+Hammer) in his first pack (something that no doubt seemed like a good thing at the time for Conley) he likely would have wound up with a stronger, more focused deck. He wouldn't have taken a second-pick [Turn to Slag](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Turn+to+Slag) and he wouldn't have felt the need to waffle between a bunch of colors in order to find the best way to support his bomb. 
 
@@ -275,7 +275,7 @@ Waffling around between two potential deck types—or between several different 
 
 But sometimes it pays to hold off for a little while before committing to any one thing.
 
-![](http://media.wizards.com/images/magic/daily/li/li114_reins.jpg)  
+![](https://i.ormos.uk/ca/4c/ca4c34a437f0eda79cb739c6696ba75b1d38b61eabe85cca1e38b0fefcd6605c.jpg)
 
 You want to wait to see what is going on around you, and if you don't have any particularly enticing reason to go for any one strategy, then it can pay off in spades for you to wait. Who knows? You might end up getting passed three [Volition Reins](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volition+Reins).
 
@@ -285,7 +285,7 @@ I know a lot of players who are willing to force infect or metalcraft beginning 
 
 For example, while I mentioned earlier in the article that I would go for the significantly stronger card when faced with a pick like [Vector Asp](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vector+Asp) vs. [Rusted Relic](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rusted+Relic) in a deck that is already (a little ways) on the way to infect, a truly committed player who believes strongly in forcing infect would pretty much never make that pick.
 
-![](http://media.wizards.com/images/magic/daily/li/li114_2Cards3.jpg)  
+![](https://i.ormos.uk/6d/a7/6da7cab1f1140fa8c0d2afacdd5c2c1b612369ef1eb9e111c70ae96dd1e86781.jpg)
 
 Does that mean that there is one right way to draft the format and one wrong way to draft the format? Well, maybe depending on the people that you're drafting with—but certainly not when you sit down for a draft on **Magic Online**, or in the Top 8 of a Pro Tour Qualifier, or at a new store with seven players you've never seen before.
 
@@ -295,7 +295,7 @@ Changing Things Up (a Little Bit)
 
 You might start your draft off on the road to metalcraft, but then end up with a red-white beatdown deck that features a small artifact subtheme (perhaps to power up your [Glint Hawk](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint+Hawk)s).
 
-![](http://media.wizards.com/images/magic/daily/li/li114_glint.jpg)  
+![](https://i.ormos.uk/37/62/3762eb09d48367310d65e8249e3fd07178037be7e27cd58ab02995c9942378d4.jpg)
 
 Or you might start off drafting infect, but then end up with a more straightforward black-green midrange deck. 
 

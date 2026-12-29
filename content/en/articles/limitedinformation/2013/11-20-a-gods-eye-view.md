@@ -123,7 +123,7 @@ Spearpoint Oread and Cavern Lampad have been the most disappointing bestow creat
 
 It's not that the card is unplayable or anything, it just isn't as efficient as its friends.
 
-![](http://media.wizards.com/images/magic/daily/li/li274_hopefuleidolon.jpg) 
+![](https://i.ormos.uk/8d/69/8d693df36497f7f438ae2e110d73390583fa5b170d3318494ba2a78616bb8d62.jpg)
 
 Hopeful Eidolon | Art by [Min Yum](https://web.archive.org/web/20131120000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22min+yum%22])
 
@@ -145,7 +145,7 @@ How does each deck work in *Theros*? I think if we understand this, we will have
 
 Aggressive decks in *Theros* rely heavily on combat tricks, the heroic mechanic, and tempo boosts from bestow creatures. Without proper access to cheap removal, these decks have to power through the early blockers with combat tricks. Thankfully for them, there are combat tricks everywhere in *Theros*. Heck, even black and blue get some tricks in this set. Free from the constraints of cheap, instant-speed removal, these decks can power through blockers and get their heroic creatures bigger in the process. 
 
-![](http://media.wizards.com/images/magic/daily/li/li274_titansstrength.jpg) 
+![](https://i.ormos.uk/65/30/65305b2386c1a36dda1b7475835b521a16fdf383c555dfe66d5f2ade9b551eb0.jpg)
 
 Titan's Strength | Art by [Karl Kopinski](https://web.archive.org/web/20131120000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22karl+kopinski%22])
 
@@ -175,7 +175,7 @@ Many think that building a control deck in Limited is akin to picking all the re
 
 This is why many of the best control decks in *Theros* have green as a main color. With green, you get cards like these: 
 
-![](http://media.wizards.com/images/magic/daily/li/li274_3cards.jpg) 
+![](https://i.ormos.uk/0c/00/0c00142fdf00c2833846dc0881a1c7edb762530bc85bb3863e2d4500a1302099.jpg)
 
   
 
@@ -213,7 +213,7 @@ The last build-around-me uncommon that I see is Rescue from the Underworld.
 
 On its own, it's more of a value spell. An additional Disciple of Phenax or Gray Merchant of Asphodel trigger is cool. Nicer still is building a deck around Rescue from the Underworld. I had a sweet deck once with some Returned Centaurs, Mnemonic Walls, Thassa's Bountys, and an Ashen Rider for my big finish. 
 
-![](http://media.wizards.com/images/magic/daily/li/li274_ashenrider.jpg) 
+![](https://i.ormos.uk/b2/4b/b24b10a6f9f7e113137996a9c7336adcd2dd7fe42b3e95064ca5ceb8f0cf14ca.jpg)
 
 Ashen Rider | Art by [Chris Rahn](https://web.archive.org/web/20131120000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22chris+rahn%22])
 
@@ -241,7 +241,7 @@ Until next week!
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Details_Static.png)](https://web.archive.org/web/20131205024215/https://www.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm) [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20131209081332/http://www.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros) [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20131120000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=[%20Theros%20]) 
+[![](https://i.ormos.uk/02/ee/02ee7e0068e350463f2c7f92594837ea7cf5486b9f7000f6bad050a63be30af1.png)](https://web.archive.org/web/20131205024215/https://www.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm) [![](https://i.ormos.uk/c3/a7/c3a7e15fe1cbf59d1b9ab535960ab62210eb63a5633b739de0530c33739a9917.png)](https://web.archive.org/web/20131209081332/http://www.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros) [![](https://i.ormos.uk/35/00/350061253df6d4997cf732c2f0e8c558efc73e1e6d82ffbe696877dbc55d4198.png)](https://web.archive.org/web/20131120000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=[%20Theros%20])
 
   
   
@@ -249,7 +249,7 @@ Until next week!
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

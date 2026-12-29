@@ -67,6 +67,6 @@ It means all of those things for those of us here at DailyMTG, which is why we'l
 
 So from everyone on the DailyMTG team here at Wizards of the Coast, happy Thanksgiving!
 
-![](http://media.wizards.com/2015/images/daily/ARC20151125_team.jpg)
+![](https://i.ormos.uk/3a/8b/3a8bb1fda83a4517391ca93b7f5f46d3e6379a18d6f7720dfce0175c871c5c68.jpg)
 
 *Left to right: S. Clark, Adam Willson, Katie Allison, Mitzi the Dragon, John Stone, Blake Rasmussen, and Chris Gleeson. Mitzi doesn't work on DailyMTG, but she's cool.*

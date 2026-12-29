@@ -56,30 +56,30 @@ render_recovery: []
 
 Though many cards looked like Standard-powered cards when they were released, what standout card did you not expect to see at the top tables in this last season?
 
-![](http://media.wizards.com/2015/events/gpbue15/gpbue15_qq-maynard-b.jpg)
+![](https://i.ormos.uk/a1/08/a108e89b08331b1c56a0a454149780a913df338ae7650bae2a0748b2d826409b.jpg)
 
 **Pascal Maynard** - [Den Protector](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) seemed very slow when we tested for the Pro Tour. Since then, the format has slowed down a lot and the card has proven itself to be very powerful.
 
-![](http://media.wizards.com/2015/events/gpbue15/gpbue15_qq-saporito.jpg)
+![](https://i.ormos.uk/2b/74/2b74111084d2bfb0f11713028c330c530af48f53643c78e01aa24929d65b004e.jpg)
 
 **Thiago Saporito** - There weren’t many surprises for me, but I would say [Den Protector](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) if I had to pick. I knew [Den Protector](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) was good from the beginning, but I didn’t know it would be *this* good.
 
-![](http://media.wizards.com/2015/events/gpbue15/gpbue15_qq-stark.jpg)
+![](https://i.ormos.uk/f8/f4/f8f4951600892357b7ab7bfdcbabef385e83f9f0cf574fff3b3a7ef1a5b6a243.jpg)
 
 **Ben Stark** - [Mastery of the Unseen](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen). I wasn’t surprised it was *good*, but I was very surprised when it started showing up in Constructed Decks. It basically came out of nowhere.
 
-![](http://media.wizards.com/2015/events/gpbue15/gpbue15_qq-edel.jpg)
+![](https://i.ormos.uk/5a/91/5a91c5466a64321a2414ad5f0737008c4f8d7c852b7097cbeee7b9a52a831ae7.jpg)
 
 **Willy Edel** - All the Dragonlords. Everybody knew about [Dragonlord Ojutai](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) and [Dragonlord Atarka](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka), but even [Dragonlord Silumgar](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Silumgar) and [Dragonlord Dromoka](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Dromoka) are quite good. I mean, sometimes we need a [Baneslayer Angel](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel), and Dromoka is really fine for that.
 
-![](http://media.wizards.com/2015/events/gpbue15/gpbue15_qq-darosa.jpg)
+![](https://i.ormos.uk/9b/27/9b27b7e3ac2497013affb8c3b9e7ae535da7c0823736af00ce52a6f6cd308361.jpg)
 
 **Paulo Vitor Damo da Rosa** - If Willy answered [Dragonlord Silumgar](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Silumgar) already, I will say [Haven of the Spirit Dragon](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haven+of+the+Spirit+Dragon). I thought that manabases wouldn’t be able to support it—only like, Mono-Red decks would play it or something. But it turns out it’s *fixing* your mana instead.
 
-![](http://media.wizards.com/2015/events/gpbue15/gpbue15_qq-wescoe.jpg)
+![](https://i.ormos.uk/cc/f1/ccf17febbcae815059fb95a9a545e991735d27fbf2e32d56ed0c881a153f9517.jpg)
 
 **Craig Wescoe** - Usually I’m the only person playing aggressive White creatures, but [Soulfire Grand Master](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulfire+Grand+Master) has become a staple in the new Mardu decks that have been doing well. It’s especially surprising because it’s more of a Jeskai card that happened to be adopted into Mardu by the masses.
 
-![](http://media.wizards.com/2015/events/gpbue15/gpbue15_qq-salvatto.jpg)
+![](https://i.ormos.uk/f3/9f/f39fb2eec8b455d6b0aa3074ab7904c26f4525b45d6d83a29bd3bc5a713fb0c1.jpg)
 
 **Luis Salvatto** - [Xenagos, the Reveler](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+the+Reveler) was terrible a few months ago. No good player would touch the card. Now, [Xenagos, the Reveler](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+the+Reveler) has become very good in Standard. I did not expect that to happen with all the dragons that have flying.

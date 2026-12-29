@@ -70,31 +70,31 @@ render_recovery: []
 ---
 Before we get started, allow me to introduce the development team.
 
-![](http://media.wizards.com/2016/images/daily/MM20160815_Hayes.png)
+![](https://i.ormos.uk/dc/a2/dca23d78921d8cc01fcbac7758c7c43af44a8d9556c418666a23911d81618576.png)
 
 **Ben Hayes (lead)**
 
 I was the lead of this team, as well as the lead developer of *Commander (2015 Edition)* and *Magic Duels* before this, and *Commander (2016 Edition)* and *Aether Revolt* afterward*.* I'm a senior game designer in *Magic* R&D and I've been in the department for about three and a half years.
 
-![](http://media.wizards.com/2016/images/daily/MM20160815_Hawley.png)
+![](https://i.ormos.uk/65/83/6583b4e4ff3ae98a14f4200d60eccb3d51360f235c7c42f58bb42a37a70f5c68.png)
 
 **Bryan Hawley**  
   
  Bryan is a game designer in *Magic* R&D. He was also on the initial design team for this set, so one of his jobs on this team was to make sure we maintained the vision of that team as we iterated on the set. Bryan also works a lot on *Magic Duels* and the Future Future League.
 
-![](http://media.wizards.com/2016/images/daily/MM20160815_Skolnik.png)
+![](https://i.ormos.uk/42/6f/426f2184da715d82b39900edfdeb5a2f0cd57198969b7fb9a2d4ea541c9683af.png)
 
 **Yoni Skolnik**
 
 Yoni is a game designer in *Magic* R&D. He and I have actually been friends since we were small children, so I was thrilled when he decided to try his hand at our game design test a couple of years ago, and I was even more excited when we decided to hire him. Besides this team, Yoni was also on the development team of *Battle for Zendikar*.
 
-![](http://media.wizards.com/2016/images/daily/MM20160815_Sooy.png)
+![](https://i.ormos.uk/2e/83/2e835217dbcae59a2ebf47f9941da0d48132f7e39aa77132b311765f3595438b.png)
 
 **James Sooy**
 
 James is a UX designer and an avid *Magic* player. While James mostly works on digital projects for us, he was also on the *Commander 2015* team with me. He was responsible for the development of the white-black *Commander* deck.
 
-![](http://media.wizards.com/2016/images/daily/MM20160815_Verhey.png)
+![](https://i.ormos.uk/98/b3/98b3739e71b58d0da47134ac20f06cc89934cc22cc12df79e23c3598e7330b5d.png)
 
 **Gavin Verhey**
 

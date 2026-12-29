@@ -81,7 +81,7 @@ Allison Steele
 
 * * *
 
-![Pauper Cube](https://media.wizards.com/2020/images/daily/The-Pauper-Cube_header.jpg)
+![Pauper Cube](https://i.ormos.uk/fb/dc/fbdc1658074e0439fa1598f121a3327e4ec9b31b74e0074c89dc1992145c3360.jpg)
 
 Hello, I'm Adam "Stybs" Styborski ([@the\_stybs](https://twitter.com/the_stybs)). You might remember me from such articles as "a few years of the Serious Fun" column or "the entire run of Command Tower" or, more recently, "articles about *Magic* esports over on [Magic.gg](https://magic.gg/)" since I've joined the #WOTCStaff team. As a member of the [Commander Advisory Group](https://mtgcommander.net/index.php/about-us/) (CAG) and *Magic* esports content and coverage teams, I spend *a lot* of time watching and playing amazing games of *Magic*.
 

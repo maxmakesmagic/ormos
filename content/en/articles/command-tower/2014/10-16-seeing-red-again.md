@@ -176,7 +176,7 @@ It isn't [Giant Growth](https://web.archive.org/web/20141016000000/http://gather
 
 **Grip of Chaos, Warp World, Mana Flare, and Confusion in the Ranks** 
 
-![](http://media.wizards.com/2014/images/daily/redcards_mphof.jpg)
+![](https://i.ormos.uk/ff/50/ff50cee52a491cb041626c40e4ad1836673fff5b13e0e6045f9d632136423b12.jpg)
 
 There's one class of card that's almost exclusively available to red. It provides some of the biggest explosions possible in the game, and it's best summarized by [Grip of Chaos](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grip+of+Chaos) and [Warp World](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warp+World). These effects are chaotic, creating nonsensical and randomized situations, and they're where red can thrive. The best-laid plans, with powerful pieces carefully placed over several turns, go totally wild when either of those two cards hit the battlefield.
 

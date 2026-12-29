@@ -76,7 +76,7 @@ Improvise seems like a great way to power out expensive threats, but sometimes a
 
 White looks aggressive in *Aether Revolt*! Most of the cards are highly aggressive, encouraging you to attack and keep on attacking with efficient threats like these:
 
-![](http://media.wizards.com/2016/images/daily/LykdrSdt5V.png)
+![](https://i.ormos.uk/7e/c1/7ec13b52dc0dd35197f1ac8709a69bf8a19910003c65f87c4119788f56f90cc7.png)
 
 As you can see, white is slanted toward getting the opponent dead quickly.
 
@@ -210,7 +210,7 @@ Red is strong. It has a cohesive, aggressive game plan and much-improved removal
 
 Green was the best color in *Kaladesh*, and it seems strong here as well. Green does what it does best: make big creatures. The creatures seem very high quality, with a subtheme of +1/+1 counters.
 
-![](http://media.wizards.com/2016/images/daily/NOVsYzMACJ.png)
+![](https://i.ormos.uk/9f/a3/9fa3bbf4e37a51679a662335e51ebe628631c15a72cba2b1a2161e972df44a11.png)
 
 Some of these cards are just bonkers. Ridgescale Tusker is absurd at uncommon and will be a true handful for any deck. Sure, it doesn't have trample, but don't underestimate how powerful huge creatures can be.
 

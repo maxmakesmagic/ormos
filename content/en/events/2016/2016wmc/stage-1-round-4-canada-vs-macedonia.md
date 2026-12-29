@@ -75,7 +75,7 @@ As teams were gradually being eliminated, it was nice to hear—at least for the
 
 Between the three of them (and Stamenkov as the coach), the Macedonians had Infect, Abzan, and Dredge in Seats A, B, and C respectively.
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC-20161119-1790.jpg)
+![](https://i.ormos.uk/03/09/0309cae035f32071dd60041fb707ca4df1898c349fe5548d4f66b4b8582f33df.jpg)
 
 # SEAT A: (21) ALEXANDER HAYNE (INFECT) VS. MIRO POPOV (INFECT)
 
@@ -89,7 +89,7 @@ This prompted the Modern coach, Nebojsa Stamenkov, to comment. "Well, a turn-thr
 
 "Actually, I've played a lot of mirrors this weekend and I've got killed twice on turn two. I did kill a lot of people on turn three, though," grinned Hayne.
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC-20161119-1785.jpg)  
+![](https://i.ormos.uk/69/39/69396f82cc0a58eea2e37ec600f96acdc50ce5dadddac1e667057ec831fcd2da.jpg)\
 *Alexander Hayne shares his "enthusiasm."*
 
 With one game down, it was not a good sign when Popov was forced to mulligan down to five cards in Game 2. Nonetheless, he was the first to stick [Blighted Agent](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Agent)—but with so few cards in his hand, he did not have the cards required to steal the game.
@@ -105,7 +105,7 @@ Sliding one seat over, we had a matchup between Brian Su's TitanShift and Martin
 
 In Game 1, [Thoughtseize](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)s went for [Khalni Heart Expedition](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Khalni+Heart+Expedition) and [Scapeshift](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) as Nanik quickly amassed a board comprising [Smuggler's Copter](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smuggler%27s+Copter), [Anafenza, the Foremost](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost), and two 5/6 [Tarmogoyf](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)s. With Su stuck on three lands and only a pair of Courser of Kruphixes, he was soon sent into chump-blocking mode. When he did survive to see six or seven lands, a topdecked [Scapeshift](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) would still have been able to turn things around, but alas, it was not to be.
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC-20161119-1778.jpg)  
+![](https://i.ormos.uk/9b/58/9b580c168ff1f2d78e794cd526dd64c63b262777d3934ff9540f9a270daef385.jpg)\
 *Brian Su (right) hopes for a timely topdeck while Felix Tse looks on.*
 
 "I think I was really unlucky that game," Su bemoaned. "This deck doesn't usually get stuck on three lands, and I think I still had a chance to win if managed to find [Scapeshift](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) with the help of [Courser of Kruphix](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) and all my fetch lands. Better luck next time."
@@ -126,7 +126,7 @@ With the fate of their teams and their countries hinging on this very important 
 
 Wilson began disrupting with double [Inquisition of Kozilek](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek), hitting [Insolent Neonate](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insolent+Neonate) and [Cathartic Reunion](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathartic+Reunion). However, Neskovik was able to bounce back with a little bit of dredging, along with two flashbacked [Faithless Looting](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting)s. Things do escalate quickly once Dredge gathers a head of steam, and Neskovik quickly dumped more than half of his library into his graveyard in a matter of turns. For his efforts, he received triple [Narcomoeba](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)s and quadruple [Prized Amalgam](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prized+Amalgam)s against Wilson's empty board. Wilson's only line of defense, a single [Path to Exile](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile), was less than sufficient to ensure his survival.
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC-20161119-1793.jpg)  
+![](https://i.ormos.uk/a4/7a/a47a2a24bc09b60a7a4bbd110457d5e2052f2f0619944ee57da986c526283812.jpg)\
 *Jacob Wilson's Dredge deck had the ability to amass a formidable board in very little time.*
 
 In Game 2, Wilson took the same route of stripping away key enablers to halt the Dredge deck in its tracks. [Thoughtseize](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) and [Inquisition of Kozilek](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek) took away [Faithless Looting](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting) and [Cathartic Reunion](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathartic+Reunion), and Neskovik was forced to pass his third turn without a third land or any action.
@@ -143,7 +143,7 @@ It was plain to see that dredging 3 was very different from dredging 5 or 6.
 
 Fortunately, he wasn't punished for his lack of speed because Wilson was stuck on two lands and could only manage [Tarmogoyf](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) and [Grim Flayer](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Flayer). Eventually Neskovik found [Faithless Looting](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting), which sped up the game exponentially!
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC-20161119-1803.jpg)  
+![](https://i.ormos.uk/ff/3b/ff3bac71450408b57d362db8df7e1f5b17aa972fd690617fbc19a8330b0a94f0.jpg)\
 *Ivo Neskovik demonstrates how close they are to victory while the rest of Team Macedonia looks on.*
 
 Once [Faithless Looting](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting) was cast and flashed back, it resulted in a chain reaction where the board went from nothing to one [Bloodghast](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodghast), two [Narcomoeba](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)s, and four [Prized Amalgam](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prized+Amalgam)s. Since Neskovik had been casting [Life from the Loam](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) so many times, he had a full grip of lands in his hand to fuel the [Conflagrate](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conflagrate) out of the graveyard. Once Neskovik sent 8 damage directly to Wilson's dome and attacked with his entire team, Wilson extended his hand.

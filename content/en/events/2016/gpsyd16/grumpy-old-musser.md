@@ -61,7 +61,7 @@ render_recovery:
 ---
 Dan Musser achieved his first Top 8 at GP Atlanta last year. The young Ohioan went on an amazing run, going 12-0 in the tricky Limited environment of *Battle for Zendikar*. Now he was in Sydney, having achieved another impressive run on Day of 8-0, finally losing in Round 9 to Seth Manfield.
 
-![](http://media.wizards.com/2016/events/gpsyd16/Musser_Headshot.jpg)  
+![](https://i.ormos.uk/52/75/52757f045ab33eed6c4e67bbb020c55d479eb5c83760914cdf9058e9b6d40fa4.jpg)\
 *Dan Musser*
 
 Musser had been preparing for GP Sydney and the upcoming Pro Tour Sydney with a team of likeminded *Magic* pros.
@@ -74,7 +74,7 @@ Musser had been preparing for GP Sydney and the upcoming Pro Tour Sydney with a 
 
 "This is the last Pro Tour of the Season, so it's all about the Constructed portion of the Pro Tour." said Grump Old Man Shaheen Soorani, who made Top 8 at GP San Paulo with in a team with Brian Braun-Duin and Pascal Maynard, and is widely seen as a breakout star waiting to happen. "Joe and I, and a few others, have been Star City Grinders for a while now. So now that we're back on this scene, we've got to make an impact on the Pro Tour, right?"
 
-![](http://media.wizards.com/2016/events/gpsyd16/JL_SS_DM_GROUPSHOT.jpg)  
+![](https://i.ormos.uk/2d/fc/2dfc35b5db0ef44a6dcdc756c772a31b5ab058a96bf0718ebe11f9b208495afe.jpg)\
 *Joe Lossett, Shaheen Soorani, and Dan Musser*
 
 "My goal this season was to just get Silver (Pro Player Status)." said Musser. "I'm Silver now, so I'm riding on the coat-tails, anything I get past Silver I'm pretty happy with with. Gold is pretty far, which is the next goal. I mean I already get to go to Hawaii, but it would be nice to not have to pay for it. So achieve that here, or next week."
@@ -93,7 +93,7 @@ The removal kept flowing Pack 3. A [Kindly Stranger](https://web.archive.org/web
 
 "I didn't want to go Red/Black. I drafted it twice or three times and I found it is okay, but I don't really like it. Green/White is my favourite so far. Personally. But I think I was probably in the right colours. I was a little sad in Pack Two when I got shipped the [Heron's Grace Champion](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heron%27s+Grace+Champion) third. I don't like first-picking Gold cards, but I would of taken it. But I think I was in the right place. "
 
-![](http://media.wizards.com/2016/events/gpsyd16/DM_Deckbuilding.jpg)
+![](https://i.ormos.uk/81/8d/818d1b8308f03518b06bb8a2a1ef1e887663c34727d6d7f389010459338fc23e.jpg)
 
 <section class="archive-deck" data-deck id="dan_mussers_blackred_control_deck">
 <h2>Dan Musser's Black/Red Control Deck</h2>
@@ -167,7 +167,7 @@ The removal kept flowing Pack 3. A [Kindly Stranger](https://web.archive.org/web
 
 In Round 10 Musser faced Cho Jeong Woo, who was a member of the Korean team that made Top 8 at the World *Magic* Cup in 2014, his second time at representing Korea. Cho had drafted an aggressive Green/White aggro deck, with a number of spirit token makers and some sacrifice synergies with [Bloodbriar](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbriar).
 
-![](http://media.wizards.com/2016/events/gpsyd16/DM_V_CHO.jpg)  
+![](https://i.ormos.uk/6f/f8/6ff80234ce17eda7a6f49975b26e02b2edf45325f9db99f64cfe4608f7b37f30.jpg)\
 *Dan Musser vs. Cho Jeong Woo*
 
 In Game 1 Musser used [Smoldering Werewolf](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smoldering+Werewolf) and [Noosegraf Mob](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noosegraf+Mob) to good effect, able to stall out the board. Then his [Geier Reach Sanitarium](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geier+Reach+Sanitarium) went to work, generating both card advantage and mana advantage with his various Madness removal spells. Cho recovered Game 2, building an army of spirits and [Bloodbriar](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbriar)s, then finishing the game in the air with [Borrowed Grace](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borrowed+Grace). Game 3 Musser played an early [Wailing Ghoul](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wailing+Ghoul), sending his [Noosegraf Mob](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noosegraf+Mob) and [Kindly Stranger](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kindly+Stranger) to the graveyard. He then recruited the Mob back from the Cemetery and used it to slowly but surely eat the brains of Cho.

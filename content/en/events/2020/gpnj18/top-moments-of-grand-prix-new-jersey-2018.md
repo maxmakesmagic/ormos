@@ -65,13 +65,13 @@ In this dual-Grand Prix debut of *Guilds of Ravnica* Standard (both here and in 
 
 They were fighting side by side earlier in the day.
 
-![](http://media.wizards.com/2018/events/gpnj18/hueyreid.jpg)
+![](https://i.ormos.uk/d8/c4/d8c4eb8a7bf2af4f4c1c14de6206d4690d0a8f99ba148d2ab867ecba9b01aa5e.jpg)
 
 But during Round 13, a titanic match-up happened in the 10-2 bracket — (3) Reid Duke against Ultimate Guard Pro Team teammate, friend, and Pro Tour Hall of Fame member William “Huey” Jensen. They had brought the same Boros Angels deck (-3 sideboard cards), and were all set for a huge match with Top 8 hopes on the line.
 
 But, sadly, it was an anti-climatic match at best — rousingly disappointing at worst. In Game 1 Reid missed his third land-drop; Huey missed his fourth in the second; and then back-to-back [History of Benalia](https://web.archive.org/web/20181029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=History+of+Benalia) from Huey spelled Duke’s death once both Benalia stories were told—which closed the book on any potential Top 8 berth for Reid. Jensen 2 – 1 Duke.
 
-![](http://media.wizards.com/2018/events/gpnj18/tripleknights.jpg)  
+![](https://i.ormos.uk/3f/1f/3f1fe46e48c618733b4d2f839d00b512e04c79fc9cde85990b51d98caa39fa07.jpg)\
 *Triple Knights, Pumped Twice*
 
 After the match, Reid and Huey talked about the match itself (“It was dumb," Huey said), but also about the Boros Angels list, and its prospects going forward.
@@ -82,7 +82,7 @@ The origin of the list was easy.
 
 Well, thanks Huey. But he went on to say how his schedule didn’t allow for the amount of testing he would usually do for a tournament like this, and clearly trusted Nelson’s prowess. Later when discussing whether or not he agreed with Nelson on certain aspects of the deck he said, “I think Brad thinks about Standard on a level I’m not capable of," with a bit of a sly smile. He felt in good Standard hands.
 
-![](http://media.wizards.com/2018/events/gpnj18/hueyhappy.jpg)
+![](https://i.ormos.uk/6d/bc/6dbc12d727f0c064c67f776c6c9dfb03241ac12146dd8d82a8ff21952ecb7e32.jpg)
 
 Reid seemed like he has a more consistent time to test, and it seemed Nelson’s initial reports were correct—at least for Grand Prix New Jersey specifically. (Notoriously secretive about Pro Tour testing, Huey said only, “I wouldn’t rule anything out.")
 
@@ -92,7 +92,7 @@ A bit reason that Nelson had felt strongly about the deck, was its strength agai
 
 Duke summarized the main points about it by saying, “the big things are [Dire Fleet Daredevil](https://web.archive.org/web/20181029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dire+Fleet+Daredevil) ... and a removal suite that emphasizes exiling." It a world full of recursive threats, [Seal Away](https://web.archive.org/web/20181029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+Away) can be a ruler.
 
-![](http://media.wizards.com/2018/events/gpnj18/titans.jpg)
+![](https://i.ormos.uk/d7/77/d77788300ce90cda145229c78403b95a9f209c7a5d8d954c1fd2c7b8664980b9.jpg)
 
 But it’s certainly more than just a metagame call, even if it isn’t the best strategy in the room. “It can never really be a *bad* deck," Reid said. Huey added, “The deck has synergy, but it doesn’t need that synergy to win." Sometimes you can just cast a five-mana Angel and beat down.
 
@@ -100,7 +100,7 @@ But it’s certainly more than just a metagame call, even if it isn’t the best
 
 Both Huey and Reid felt the deck was a success, even if only one of them might make the Top 8. Though the match was a bit of a heartbreaker for Reid, at least the two got to be side by side again, rather than facing off.
 
-![](http://media.wizards.com/2018/events/gpnj18/hueyreid_side.jpg)
+![](https://i.ormos.uk/a7/ba/a7badc79b34aaff31aba26bf16cb021118c1efda5244f92d3204ea7e8fb38c03.jpg)
 
 The deck had a happy ending too. Though Huey fell out of contention shortly after the interview, and fifth-ranked Owen Turtenwald (also on the build) lost his win-and-in, the person they copied from, Brad Nelson, was able to reap the rewards and finished in the finals. Maybe, like Huey said, he *is* able to think about Standard on a level others aren’t capable of ...
 
@@ -110,7 +110,7 @@ The deck had a happy ending too. Though Huey fell out of contention shortly afte
 
 As was announced [here](/en/articles/competitive-gaming/2018/10-12-player-of-the-year-playoff-and-pro-streaming), it will be a best-of-seven games using a modified Standard Constructed format. Check out the article for detailed breakdown, but the long-and-short is each players builds four 60-card, no-sideboard Standard decks, and must win a game with each deck to become the 2017–18 Player of the Year.
 
-![](http://media.wizards.com/2018/events/gpnj18/salvattovmanfield.jpg)
+![](https://i.ormos.uk/3a/0b/3a0b3c872899e5d5f9018ac8a22a66960db94216bf668c1b4a263df36c802578.jpg)
 
 Both players were here this weekend, and hanging around the top tables as usual. What was slightly unusual was this was the first Grand Prix together since their announcement that regardless of the playoff’s outcome, they will be on the same team at the Team Limited Grand Prix Liverpool.
 
@@ -124,7 +124,7 @@ They were happy to talk about the their thoughts in the upcoming monumental play
 
 He quickly got a bit more serious. Slightly. “It’s going to be fun," Manfield said. “I’m going to have people there for the Hall of Fame ... the ceremony is a few hours before, so that will be great." He said his mother, daughter, sister, and a bunch of close friends will get to watch him play, which is a rare event for Manfield and will be cherished.
 
-![](http://media.wizards.com/2018/events/gpnj18/seth_playing.jpg)
+![](https://i.ormos.uk/5d/60/5d603e500497df13bb061f7b98010e1be39a6ee0c9cb5a8ffcf023bf758c36b9.jpg)
 
 Salvatto was also salivating for it. “It’s *really* important to me ... you know, besides Hall of Fame, it’s winning a Pro Tour, winning the World Championship, and Player of the Year. If I win, it’s two of the three—so that’s pretty good." He smiled. I hope he’s aware that for his opponent that would make three out of three (and finished second in the race not too long ago) ...
 
@@ -134,13 +134,13 @@ Another reason for the title’s importance to Salvatto is the validation. “Yo
 
 “When you lose a win-and-in at the Pro Tour, it’s really easy to forget that just a few years ago, when you were playing something to try just to quality for the PT and saying 'Qualifying is my dream,' but it’s hard at that time. You can forget to enjoy the moment."
 
-![](http://media.wizards.com/2018/events/gpnj18/luisclose.jpg)
+![](https://i.ormos.uk/b1/e6/b1e678bf268fd63c1a8bedc42f65f1a1228c4e03bf270b1e940981bcb1144756.jpg)
 
 For Manfield, who’s been playing at the highest levels of *Magic* for longer than Salvatto, and almost even nabbed the crown once before, he was a little more reserved with his thoughts.
 
 “I just hope I’m not affected by the result ... wait," he paused to reconsider. "... If I win, I’m hoping it *will* affect me, just not if I lose." He laughed.
 
-![](http://media.wizards.com/2018/events/gpnj18/seth.jpg)
+![](https://i.ormos.uk/3c/dc/3cdc4b31833a2598a66eb1cc50ddf2ad7e327af88f0ce41e1ec0281d519f16e5.jpg)
 
 On the never-before-played format, Salvatto said, “I think it’s fair. To be honest, I like that the decks are a bit known commonly. Because, you know, otherwise Seth’s team is much better at the pre-tournament prep than our team, and I would fear I’d be at a disadvantage."
 
@@ -148,7 +148,7 @@ But what he didn’t know, was that Manfield wasn’t counting on his teammates 
 
 “Basically we have to prep for two tournaments," and mostly on their own. That’s just how badly you’ve got to want that Player of the Year title.
 
-![](http://media.wizards.com/2018/events/gpnj18/luis_playing.jpg)
+![](https://i.ormos.uk/0b/74/0b7455b74dcb994346831454476a4f58c12e875d8706f6d988349016902feb14.jpg)
 
 Manfield said he didn’t expect too much shenanigans—as the Standard format will have been closely studied already. But he caveated, “Maybe one of the decks could be something kinda 'out there’." “There are a couple decks that I haven’t seen here \[at the Grand Prix\] that might do well..." he was rightly coy about revealing just what decks he was referring to. Suffice to say, I’d like to see him bring *at least* one.
 
@@ -158,19 +158,19 @@ But with all that said, it’s clear their ready to leave whatever happens on th
 
 Opponents at the highest stakes in the game, and teammates soon after. Amazing.
 
-![](http://media.wizards.com/2018/events/gpnj18/luisseth.jpg)
+![](https://i.ormos.uk/c6/36/c6363af8a4d1d9b8858ce9bd9cb6bf99141983f75a5606ff38f9ea259056bdba.jpg)
 
 # Brad Nelson’s Secrecy Pays Off
 
 At the beginning of the weekend, fourteenth-ranked Brad Nelson [walked us through the evolution of new Standard formats](/en/events/2020/gpnj18/day-1-highlights-of-grand-prix-new-jersey-2018) and how we got to this exact weekend. He went off the record with a lot of his actual reasons for playing his newest creation this weekend (he repped an article coming out this week about it in his [Top 8 Profile](/en/events/2020/gpnj18/top-8-profiles-of-grand-prix-new-jersey-2018)), but in broad strokes, he thought Jeskai Control would underperform due to [Carnage Tyrant](https://web.archive.org/web/20181029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnage+Tyrant), [Adanto Vanguard](https://web.archive.org/web/20181029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adanto+Vanguard) and others, so he made a deck strong against everything but Control — a techy sideboarded Boros Angels.
 
-![](http://media.wizards.com/2018/events/gpnj18/bradno.jpg)
+![](https://i.ormos.uk/87/ae/87aefad240b191f59916cbf49843b16b3609d9d8771b15eb3e0f215b75b50050.jpg)
 
 *Brad clutches his deck like an oyster with its pearl*
 
 He convinced the entire [Peach Garden Oath](https://web.archive.org/web/20181029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peach+Garden+Oath) to play the deck (see above), and it looks like his assessment of Standard was spot-on enough to get rewarded with a Finals appearance—in the same place his brother Corey Baumeister won a Grand Prix just a year ago. The resurgence of his Boros MAC deck from years ago was well worth it.
 
-![](http://media.wizards.com/2018/events/gpnj18/brad.jpg)
+![](https://i.ormos.uk/3d/98/3d98ccc22e0147f3102609775edd6d2350cf019bbbb4e675ef794d399c9909ff.jpg)
 
 However, there was one key detail Nelson didn’t account for — facing Jeskai Control in the Finals. Eli Kassis, the eventual champion, was responsible for 50% of Brad’s losses over the weekend, which hit that halfway mark in the Finals.
 
@@ -178,7 +178,7 @@ The match-up is so bad for him, he actually shouted out loud, “I got one, guys
 
 As he clearly predicted before the Finals and during, he lost in spectacularly-drawn-out fashion in the last game (Teferi decks and do that sometimes), and had to settle for the plaque.
 
-![](http://media.wizards.com/2018/events/gpnj18/sadbrad.jpg)
+![](https://i.ormos.uk/1f/1c/1f1ce9eb45ed6944aaaba9e92e6a3f020083da27a1dee21cecd67d8f476321ae.jpg)
 
 But don’t be sad, Brad! It worked fantastically against the field overall as we saw from the [9-32 Decklists](https://web.archive.org/web/20210503132347/https://magic.wizards.com/en/events/coverage/gpnj18/9-32-decklists-2018-10-28), the [Three-Bye Metagame](/en/events/2020/gpnj18/day-1-highlights-of-grand-prix-new-jersey-2018) from the Day 1 Highlights, and the Day 2 Top Tables Breakdown on Twitter:
 
@@ -260,7 +260,7 @@ Five-time Grand Prix Top 8er, Eli Kassis has always had a slight swagger and con
 
 On his way to his sixth Top 8 and first win, he systematically tore down everyone around him like [Carnage Tyrant](https://web.archive.org/web/20181029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnage+Tyrant) wasn’t even in the format.
 
-![](http://media.wizards.com/2018/events/gpnj18/eliplay.jpg)
+![](https://i.ormos.uk/0c/c9/0cc9d27d5c0313a0d9ba343331306bc286dd395b0223677ae367dd7a33155b02.jpg)
 
 Much ballyhoo has been made about the fact that Control has very specific weaknesses that it hasn’t quite figured out how to overcome, but maybe it just takes iteration. Kassis got in about thirty leagues with the deck on *Magic Online* and this weekend always seemed totally in control.
 
@@ -272,4 +272,4 @@ Kassis said that winning a Grand Prix was on his *Magic* bucket list, and now he
 
 Well, he’ll have an opportunity next week, and I think he can confidently say he’s got a pretty good deck lined up already. Congratulations, Eli the Grand Prix New Jersey 2018 Champion!
 
-![](http://media.wizards.com/2018/events/gpnj18/winner_social.jpg)
+![](https://i.ormos.uk/9a/4f/9a4ff7960fe1c4d529521b629e647a8c9da60be0517edecfe854222a47af5ffc.jpg)

@@ -80,7 +80,7 @@ render_recovery:
 
 # Mercadia
 
-![Cliffside Market](https://media.wizards.com/2018/images/daily/cardart_PCA_Cliffside-Market.jpg)
+![Cliffside Market](https://i.ormos.uk/47/2c/472c85655621a9ff966cf1a359c67bf712b2e6446f8fd4b22f7358dcd9bf78c1.jpg)
 
 [Cliffside Market](https://web.archive.org/web/20181127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=423599) | Art by: [Matt Stewart](https://web.archive.org/web/20181127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Matt%20Stewart%22%5D)
 
@@ -98,7 +98,7 @@ The connection between the world and its mechanics was pretty loose. The world h
 
 Here's the art from one of the Plains from *Mercadian Masques*.
 
-![Plains](https://media.wizards.com/2018/images/daily/cardart_MMQ_Plains1.jpg)
+![Plains](https://i.ormos.uk/e2/ac/e2ac1f8d533164f097a1c3dc25f8f5ee3961fc82aa5785ce50a2154e190f3e6c.jpg)
 
 [Plains](https://web.archive.org/web/20181127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=20883) | Art by: [Edward P. Beard, Jr.](https://web.archive.org/web/20181127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Edward%20P.%20Beard,%20Jr.%22%5D)
 
@@ -118,7 +118,7 @@ After Rabiah, this is the plane I'm most skeptical we'd ever return to.
 
 # New Phyrexia (formerly Mirrodin)
 
-![Norn's Dominion](https://media.wizards.com/2018/images/daily/cardart_PCA_Norns-Dominion.jpg)
+![Norn's Dominion](https://i.ormos.uk/7e/e5/7ee5334e0aaed774a86c0ac76f0f1ea154f1e010fd685181d4f58e3ec0b0cb7d.jpg)
 
 [Norn's Dominion](https://web.archive.org/web/20181127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=423638) | Art by: [Igor Kieryluk](https://web.archive.org/web/20181127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Igor%20Kieryluk%22%5D)
 
@@ -150,7 +150,7 @@ New Phyrexia is an interesting contradiction. A return would require tackling ma
 
 # Phyrexia
 
-![The Fourth Sphere](https://media.wizards.com/2018/images/daily/cardart_PCA_The-Fourth-Sphere.jpg)
+![The Fourth Sphere](https://i.ormos.uk/86/c1/86c122f34b5e26f2510e78b77b9af0488cba436b3b812f34c3913e00a7dddf49.jpg)
 
 [The Fourth Sphere](https://web.archive.org/web/20181127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=423606) | Art by: [Dave Kendall](https://web.archive.org/web/20181127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Dave%20Kendall%22%5D)
 
@@ -182,7 +182,7 @@ Visiting Phyrexia would require going back in time. (We've done that for numerou
 
 # Rabiah
 
-![Sea of Sand](https://media.wizards.com/2018/images/daily/cardart_PCA_Sea-of-Sand.jpg)
+![Sea of Sand](https://i.ormos.uk/4d/90/4d9093d3fee1541892b139894cf61da287f0e3077439bdaf23c020f69b60aa6a.jpg)
 
 [Sea of Sand](https://web.archive.org/web/20181127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=423649) | Art by: [Jim Nelson](https://web.archive.org/web/20181127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jim%20Nelson%22%5D)
 
@@ -214,7 +214,7 @@ The reason this world is a 10, and why the scale is named after it, is because I
 
 # Rath
 
-![Stronghold Furnace](https://media.wizards.com/2018/images/daily/cardart_PCA_Stronghold-Furnace.jpg)
+![Stronghold Furnace](https://i.ormos.uk/6e/27/6e279abf90b38e3b0d0f26bbea977d6cfb2c8ca23af68065437fb205b42f73a5.jpg)
 
 [Stronghold Furnace](https://web.archive.org/web/20181127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=423656) | Art by: [Jim Pavelec](https://web.archive.org/web/20181127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jim%20Pavelec%22%5D)
 
@@ -246,7 +246,7 @@ The Rath story was so long ago and so instrumental to the *Weatherlight* Saga t
 
 # Ravnica
 
-![Selesnya Loft Gardens](https://media.wizards.com/2018/images/daily/cardart_PCA_Selesnya-Loft-Gardens.jpg)
+![Selesnya Loft Gardens](https://i.ormos.uk/f8/88/f888d37d53da95341598acd5dd3b0f4546724c5125dc3a75c2d2a2aab44170cb.jpg)
 
 [Selesnya Loft Gardens](https://web.archive.org/web/20181127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=423650) | Art by: [Martina Pilcerova](https://web.archive.org/web/20181127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Martina%20Pilcerova%22%5D)
 
@@ -278,7 +278,7 @@ Ravnica scores well on every criterion. If Rabiah is one end of the scale, Ravni
 
 # Regatha
 
-![Mount Keralia](https://media.wizards.com/2018/images/daily/cardart_PCA_Mount-Keralia.jpg)
+![Mount Keralia](https://i.ormos.uk/e9/62/e962b61698aa08b99eba8a2d1813756bd887584b5ddf7bf93c22bff471fb5824.jpg)
 
 [Mount Keralia](https://web.archive.org/web/20181127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=423633) | Art by: [Franz Vohwinkel](https://web.archive.org/web/20181127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Franz%20Vohwinkel%22%5D)
 
@@ -310,7 +310,7 @@ The world is tied into the current storyline, and it's been featured enough that
 
 # Shandalar
 
-![Onakke Catacomb](https://media.wizards.com/2018/images/daily/cardart_PCA_Onakke-Catacomb.jpg)
+![Onakke Catacomb](https://i.ormos.uk/be/b7/beb7329cfa37c4c6e710c911769f1ffb961979c009e9f5b1260797ef94200cf9.jpg)
 
 [Onakke Catacomb](https://web.archive.org/web/20181127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=423639) | Art by: [Nic Klein](https://web.archive.org/web/20181127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Nic%20Klein%22%5D)
 
@@ -342,7 +342,7 @@ Shandalar is basically Regatha with less story and character investment. It's go
 
 # Tarkir
 
-![Evolving Wilds](https://media.wizards.com/2018/images/daily/cartart_DTK_Evolving-Wilds.jpg)
+![Evolving Wilds](https://i.ormos.uk/8d/69/8d6953320b5d99795c6ed6bf6b01aece187512e0363a9542076c62e761ad0d86.jpg)
 
 [Evolving Wilds](https://web.archive.org/web/20181127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=394568) | Art by: [Andreas Rocha](https://web.archive.org/web/20181127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Andreas%20Rocha%22%5D)
 
@@ -374,7 +374,7 @@ The world has strong mechanical and creative ties, is popular, and ties into the
 
 # Theros
 
-![Temple of Enlightenment](https://media.wizards.com/2018/images/daily/cardart_BNG_Temple-of-Enlightenment.jpg)
+![Temple of Enlightenment](https://i.ormos.uk/b3/c9/b3c92b15873b7d82214861b28b9df9c65627e592daa2d9ea4a8bf4aae818bc87.jpg)
 
 [Temple of Enlightenment](https://web.archive.org/web/20181127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Enlightenment) | Art by: [Svetlin Velinov](https://web.archive.org/web/20181127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Svetlin%20Velinov%22%5D)
 
@@ -406,7 +406,7 @@ Theros isn't in the very top tier of favorite worlds, but it's close, and it has
 
 # Ulgrotha
 
-![The Dark Balcony](https://media.wizards.com/2018/images/daily/cardart_PCA_The-Dark-Balcony.jpg)
+![The Dark Balcony](https://i.ormos.uk/db/66/db6640a045cd1d34ea1e0e33e53aeec362ac167fbe76023d0c8b7a3e5eea6a25.jpg)
 
 [The Dark Barony](https://web.archive.org/web/20181127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=423600) | Art by: [Pete Venters](https://web.archive.org/web/20181127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Pete%20Venters%22%5D)
 
@@ -438,7 +438,7 @@ Ulgrotha is tied to a very unpopular set. In addition, the theme it's closest to
 
 # Vryn
 
-![Trail of the Mage Rings](https://media.wizards.com/2018/images/daily/cardart_PCA_Trail-of-the-Mage-Rings.jpg)
+![Trail of the Mage Rings](https://i.ormos.uk/88/f9/88f9b8f9a188edf2e87290d7f91f1d1dc6b790cb34aab262713a50bdeee675b7.jpg)
 
 [Trail of the Mage-Rings](https://web.archive.org/web/20181127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=423661) | Art by: [Vincent Proce](https://web.archive.org/web/20181127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Vincent%20Proce%22%5D)
 
@@ -470,7 +470,7 @@ Vryn would be a lot of work to visit, but it being Jace's home world with some b
 
 # Zendikar
 
-![Hedron Fields of Agadeem](https://media.wizards.com/2018/images/daily/cardart_PCA_Hedron-Fields-of-Agadeem.jpg)
+![Hedron Fields of Agadeem](https://i.ormos.uk/d6/77/d6779a84102866af1eeac686fe326aaf6b42be0bec7eee18995f9a883eac4a8c.jpg)
 
 [Hedron Fields of Agadeem](https://web.archive.org/web/20181127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=423616) | Art by: [Vincent Proce](https://web.archive.org/web/20181127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Vincent%20Proce%22%5D)
 

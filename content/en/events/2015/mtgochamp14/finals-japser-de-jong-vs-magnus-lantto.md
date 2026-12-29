@@ -62,7 +62,7 @@ Magnus Lantto was in the driver's seat for the entirety of Game 1, leading with 
 
 After a few turns, Lantto found a [Young Pyromancer](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer) after a Gush, and the elemental tokens that followed made quick work of De Jong.
 
-![](http://media.wizards.com/2015/events/mtgochamp14/mtgochamp14finals_dejong.jpg)  
+![](https://i.ormos.uk/d9/6b/d96b13cdd3c90f2a550218c8df38834025bbed54ca4dbd5d70a517eb61b645cf.jpg)\
 *Jasper De Jong looks at some sideboarding options after a brutal first game.*
 
 The second game wasn't any better, as De Jong went to six cards, had his [Preordain](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain) hit with [Mental Misstep](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mental+Misstep), and was left with four lands and a [Force of Will](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will). Lantto, meanwhile, had a hand full of gas. While De Jong was able to effectively "[Ancestral Recall](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall)" with a [Brainstorm](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm), shuffling back some of his lands for the three spells he found off of the powerful cantrip, Lantto undid the damage with [Young Pyromancer](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer) and another [Cabal Therapy](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy), stripping De Jong of anything relevant and locking up the match.
@@ -71,12 +71,12 @@ The second game wasn't any better, as De Jong went to six cards, had his [Preord
 
 While De Jong demonstrated he could beat Elf Company, Lantto's deck, with his Melira & Company deck on Friday, this was not what happened in Game 1. Playing a land tapped rather than untapped left De Jong without the ability to leave white mana up when [Collected Company](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) in response to [Chord of Calling](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling) for three. This proved devastating, as [Eternal Witness](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness) got back a [Path to Exile](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) that he could no longer cast, while Lantto found [Ezuri, Renegade Leader](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ezuri%2C+Renegade+Leader), which cemented the win.
 
-![](http://media.wizards.com/2015/events/mtgochamp14/mtgochamp14finals_lantto.jpg)  
+![](https://i.ormos.uk/cf/45/cf45cf25e4331a81ed8192808ab5f0d855e962423d29a7c743b8976ddf2000f2.jpg)\
 *Magnus Lantto steamrolled through the Vintage portion of the finals. Will he do the same for the Modern portion?*
 
 The second game went about as fast, with De Jong missing a land drop on a critical third turn, while Lantto flooded the field with elves. Multiple [Collected Company](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) and [Ezuri, Renegade Leader](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ezuri%2C+Renegade+Leader) locked up the game, the match, and the championship title for Lantto.
 
-![](http://media.wizards.com/2015/events/mtgochamp14/mtgochamp14_lantto.jpg)  
+![](https://i.ormos.uk/30/b2/30b2394c43be0d0213819c2e6491bd732af2506241de8f3781c412a9e0ec0ac3.jpg)\
 *Congratulations to Magnus Lantto, 2014 Magic Online Champion!*
 
 *   [Complete coverage of the 2014 Magic Online Championship](https://web.archive.org/web/20150517000000/http://magic.wizards.com/node/384371)

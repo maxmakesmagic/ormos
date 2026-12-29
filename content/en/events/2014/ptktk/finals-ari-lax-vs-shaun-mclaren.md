@@ -64,7 +64,7 @@ But could it actually win? McLaren would have to beat Ari Lax's Abzan Midrange d
 
 "Okay, you have to draw." McLaren decided.
 
-![](http://media.wizards.com/2014/events/ptktk/f_trophy.jpg)
+![](https://i.ormos.uk/0b/db/0bdb933c1ba25bf1e3354f84d326979d702f737e6a38363faa30e8c681361927.jpg)
 
  *Only one more match remained before an owner of the Pro Tour* Khans of Tarkir *trophy was determined.* 
 
@@ -120,7 +120,7 @@ Both players kept their six, and McLaren was again the first on the scoreboard w
 
 McLaren added a [Goblin Rabblemaster](https://web.archive.org/web/20141012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster) to the table, which created a token stupid enough to follow the [Mantis Rider](https://web.archive.org/web/20141012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) into battle. Sure enough, the Courser stepped on it, but the [Mantis Rider](https://web.archive.org/web/20141012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) knocked Lax down to 14. 
 
-![](http://media.wizards.com/2014/events/ptktk/f_mclaren.jpg)
+![](https://i.ormos.uk/3a/33/3a336b1cdae914ff21e5f1953f2c3021870bfe34a90ffa1c9a26c5e958936227.jpg)
 
  *Pro Tour *Born of the Gods* champion Shaun McLaren is looking to earn a second title this year.* 
 
@@ -166,7 +166,7 @@ The Revoker attacked, but Lax had a [Bile Blight](https://web.archive.org/web/20
 
 Each player played a land, and Lax held back his Mystic in case any overexcited goblin tokens reared their heads again.
 
-![](http://media.wizards.com/2014/events/ptktk/f_lax.jpg)
+![](https://i.ormos.uk/61/b4/61b4db4f81cc698df02a52f839641408451f0276a46b65301acec44face418dc.jpg)
 
 *Ari Lax very cautiously trying to win the title himself.* 
 
@@ -212,13 +212,13 @@ Unfortunately, he had two. The first Abzan charm exiled the [Mantis Rider](https
 
 McLaren smiled and offered the handshake in congratulations. Lax looked stunned, as if he couldn't quite comprehend that this was the last match he had needed to win to the tournament.
 
-![](http://media.wizards.com/2014/events/ptktk/f_handshake.jpg)
+![](https://i.ormos.uk/f1/1c/f11c06fb111cc651733da15180bb5ee7f667696abe85d57b887f6a22ec799bae.jpg)
 
 *But it was.* 
 
   
 
-![](http://media.wizards.com/2014/events/ptktk/ari_winner.jpg)
+![](https://i.ormos.uk/f4/79/f479cd6d7430500f7b3b65c9470f7c23d9ad3f808ea38261fc2d72ebbb666988.jpg)
 
  *Congratulations to Ari Lax, Pro Tour *Khans of Tarkir* Champion!"* 
 

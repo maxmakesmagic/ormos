@@ -71,7 +71,7 @@ What can we expect to see during the Standard rounds at [Pro Tour *Kaladesh*](/e
 
 Let's start with public enemy number one, the consensus best card in Standard, and driving force behind basically every aggro deck (and plenty of others as well).
 
-![](http://media.wizards.com/2016/images/daily/TD20161013_Copter.png)
+![](https://i.ormos.uk/17/0d/170da9ec89ab556b11e928cbaadadbda84e229e0846ada15939b9d1a6660f5d3.png)
 
 [Smuggler's Copter](https://web.archive.org/web/20161014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smuggler%27s+Copter) decks come in various shapes and sizes, with the main things they have in common being Copters (of course) and cheap creatures. They play differently enough that it's worth separating them, and today we are going to take a look at three different builds.
 

@@ -67,7 +67,7 @@ Pro Tour 25th Anniversary in Minneapolis, Minnesota, August 3–5 is more than a
 
 Back in May, we revealed the format for the [2018 World Championship](/en/articles/organized-play/2018/05-17-2018-worlds-details-plus-june-coverage). Today, we're revealing the format for the Team Series Championship: Team Sealed . . . with a twist.
 
-![](https://media.wizards.com/2018/images/daily/slhF4tdTEY.png)
+![](https://i.ormos.uk/48/92/4892afd65cb4a695d49940deb0d37bc80f80832ad80d292d6cbc21bfed005993.png)
 
 # *Guilds of Ravnica* Team Sealed at the Team Series Championship
 

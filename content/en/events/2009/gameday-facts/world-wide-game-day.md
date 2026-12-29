@@ -45,7 +45,7 @@ archive_source:
   sha256: 138bbaa76852adf9a47a9c47f45211a2761eebd7f21146f30bbefea93c148792
 render_recovery: []
 ---
-Activity ID: 1046511 Activity Name: TCG Game Day Facts Activity Group Name: Magic 2012 ![](http://media.wizards.com/images/magic/tcg/products/m14/headers/EN_M14_InsideHeader_GAMEDAY.jpg)
+Activity ID: 1046511 Activity Name: TCG Game Day Facts Activity Group Name: Magic 2012 ![](https://i.ormos.uk/1c/b5/1cb5bf5021106169b52423073e100d7a21d2a1f0b626fc5d4f9adb9d8ae48333.jpg)
 
 <table><tbody><tr><td><div><div><img src="https://i.ormos.uk/69/d5/69d56ad790268c3ab95b60eacb7c21330a7da766f6810935c4d361cbe7073bd6.png"><p>Find a Game Day Near You!</p></div><img src="https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png"></div></td></tr></tbody></table>
 
@@ -81,7 +81,7 @@ All participants receive an exclusive Hive Stirrings full-art promo card (while 
 
 In addition, the first-place winner of ***Magic** 2014* Core Set Game Day will receive an exclusive playmat. 
 
-![](http://media.wizards.com/images/magic/tcg/products/m14/azsxdcfv/playmat_promo.jpg)
+![](https://i.ormos.uk/57/d5/57d5e44118196e770658261f5d9c39994acdb6ff6e0da95df2051cf15d9f342b.jpg)
 
   
 

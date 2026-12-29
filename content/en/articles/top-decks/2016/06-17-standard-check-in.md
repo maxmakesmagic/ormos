@@ -71,7 +71,7 @@ The fact that Standard is very diverse is no longer remarkable, which makes me h
 
 # Green-White Tokens
 
-![](http://media.wizards.com/2016/images/daily/TD20160627_Tokens.png)
+![](https://i.ormos.uk/e6/9a/e69a7d677275ce85c87f3023311396fc0cb714718aff4210255df7d7917ecd14.png)
 
 Green-White Tokens dominated the Pro Tour, and hasn't slowed down since. It's the uncontested best deck in the format, and never a bad choice. It's also a deck with a ton of play, so I'd recommend picking it up and sticking to it, if you end up liking it.
 
@@ -160,7 +160,7 @@ Green-White Tokens truly is the deck that does it all. It has a solid short game
 
 # White-Black Control
 
-![](http://media.wizards.com/2016/images/daily/TD20160627_WB.png)
+![](https://i.ormos.uk/78/3c/783cdcb8d42019389625452d1d6ea470d36ad6d1ebf1593d263bd29b8f734576.png)
 
 White-Black-Control is the best [Languish](https://web.archive.org/web/20160617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish) deck in the format, and given that [Languish](https://web.archive.org/web/20160617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish) is as close as we get to [Wrath of God](https://web.archive.org/web/20160617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) these days, that's not a bad place to be either.
 
@@ -239,7 +239,7 @@ White-black is firmly positioned as the control deck in every matchup, and it do
 
 # Bant Humans
 
-![](http://media.wizards.com/2016/images/daily/TD20160627_CoCo.png)
+![](https://i.ormos.uk/45/d9/45d97561602f8b02e8e0346f337f42266bfa25da3c4b89be1b781c3c70ebef8d.png)
 
 [Collected Company](https://web.archive.org/web/20160617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) has collected a wide range of creatures over the course of its run in Standard, and the latest group of beneficiaries happens to be the Humans tribe. Company into [Thalia's Lieutenant](https://web.archive.org/web/20160617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%27s+Lieutenant) is a very effective plan, and using Company as the high end in an aggressive Humans deck is a common sight these days.
 
@@ -309,7 +309,7 @@ This is the next evolution of the Bant Company decks, and in fact shares a lot o
 
 # Grixis Control
 
-![](http://media.wizards.com/2016/images/daily/TD20160627_Grixis.png)
+![](https://i.ormos.uk/8d/6c/8d6c3e161debf4ffab8be78c8502ee30ff979747d0dfc5c2a823ea265ab727d3.png)
 
 Grixis Control is similar to White-Black Control in that it plays a ton of removal spells, but it leans more on creatures than sweepers and planeswalkers. Combining the best cards of three colors gives the deck a lot of options, and it's certainly not short on power.
 
@@ -396,7 +396,7 @@ Grixis is a deck full of synergies. From the interactions between Jace and Dark-
 
 # Mono-White Humans
 
-![](http://media.wizards.com/2016/images/daily/TD20160627_Weenies.png)
+![](https://i.ormos.uk/f5/ec/f5ecd7311454f999faec24e523cdaef5d0ef27ffe445853b3bcb779c8c51ab81.png)
 
 If you are in the market to attack for 2 on turn two, this is the deck for you. Mono-White Humans is the premier aggro deck of the format, and does good work in keeping people honest. You can't leave home without early interaction, or this deck will eat you alive.
 

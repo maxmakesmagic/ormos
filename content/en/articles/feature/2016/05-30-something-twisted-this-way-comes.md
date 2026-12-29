@@ -97,7 +97,7 @@ I don't blame you if you noticed some of the scenic distortions in *Shadows over
 
 Let's start by looking at the stone floor in [Pore Over the Pages](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pore+Over+the+Pages) and the stone wall in [Dissension in the Ranks](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissension+in+the+Ranks). Neither distortion is obviously supernatural, but they help create an expressionistic sense of unease. Clearly, something bad is happening here.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Avacyn-the-Purifier.jpg)
+![](https://i.ormos.uk/83/40/834069dad64bc0e616e7a3e3e43a5c8703505e98bb447ba0bdc45e8ba450aa09.jpg)
 
 [Avacyn the Purifier](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn+the+Purifier) | Art by [James Ryman](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Ryman%22%5d)
 
@@ -125,7 +125,7 @@ Once you see it, though, you can't help but notice it over and over again: on In
 
 Let's start small. Take a look at the twisted mass of "tentacles" created by the wrought-iron door and pitchfork lurking behind the paranoid Soldier's cowering body. You still might not think it's anything...until you notice the small, purple tentacle creeping out of the [Paranoid Parish-Blade](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paranoid+Parish-Blade)'s sleeve. Still think there's nothing to be afraid of here?
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Ulvenwald-Mysteries.jpg)
+![](https://i.ormos.uk/f8/7f/f87fba05569bf963bf67ff5e292388176be14f235807f4d634b803b6737dec20.jpg)
 
 [Ulvenwald Mysteries](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulvenwald+Mysteries) | Art by [Greg Opalinski](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Greg+Opalinski%22%5d)
 
@@ -151,7 +151,7 @@ In addition to defying the laws of nature, the trees on [Byway Courier](https://
 
 The hood and cloak of [Uninvited Geist](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uninvited+Geist) are tattered and frayed, while [Lambholt Pacifist](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lambholt+Pacifist)'s stunning shoulder pads appear to have been crafted from delicate twigs. The two costumes couldn't be more dissimilar, but they both still evoke this tentacle motif.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Island-286.jpg)
+![](https://i.ormos.uk/4a/e1/4ae1a49832d5ad94185a2f01cf70f725682b8a91681474558eb7f1738e67d435.jpg)
 
 [Island](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=410055) | Art by [Jonas De Ro](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jonas+De+Ro%22%5d)
 
@@ -165,7 +165,7 @@ The third family of visual cues might be the most striking. It involves a biolog
 
 On some cards, the latticework appears as a cankerous sludge. On [Daring Sleuth](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daring+Sleuth), this stuff is showcased as the flavorful reason behind the creature's flip trigger—when [Daring Sleuth](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daring+Sleuth) touches the latticework sludge, it transforms into [Bearer of Overwhelming Truths](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bearer+of+Overwhelming+Truths). Hmm—I wonder what those truths might be?
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Kindly-Stranger.jpg)
+![](https://i.ormos.uk/a2/30/a2309a0d248979e94392cd9f7b87bbd18b7c40711f8b7d31cc5486768868266e.jpg)
 
 [Kindly Stranger](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kindly+Stranger) | Art by [Ryan Pancoast](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Ryan+Pancoast%22%5d)
 
@@ -203,17 +203,17 @@ The same is true for these two versions of Plains. They depict the same physical
 
 The mysterious lattice isn't the only thing cropping up on Innistrad's creatures. The fourth family of visual cues encompass the various physical mutations afflicting the denizens of Innistrad. Let's start by taking a look at one of the most horrifying pieces of art in the set:
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Broken-Concentration.jpg)
+![](https://i.ormos.uk/37/d5/37d5ebad40f957dd93dc14de1f37921ea12f15bf1717471489a246fdc5ea48ae.jpg)
 
 [Broken Concentration](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broken+Concentration) | Art by [Clint Cearley](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Clint+Cearley%22%5d)
 
 The "shattered mirror" effect on this card distorts what it actually going on, but it's clear that something horrible is happening to this guy's face and hands. Beyond the general grotesqueness, you can actually see that both the mysterious lattice structure (above his rightmost mouth) and the tentacle motif (look at the fingers on his right hand and the back of his left hand) are present.
 
-![](http://media.wizards.com/2016/images/daily/FEAT20160530_Prophet.png)
+![](https://i.ormos.uk/45/72/4572d50b581e72ff8e950f9610ff036bc62ae488d2b1c7daa935decc4762c861.png)
 
 Innistrad's new mutations disproportionately affect faces. Check out the warped grimace on [Wayward Disciple](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wayward+Disciple), [Scourge Wolf](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scourge+Wolf)'s unhinged jaw and extra set of eyes, the man's gigantic eyeball on [Behind the Scenes](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Behind+the+Scenes), and the mouth growing out of the [Mad Prophet](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mad+Prophet)'s ear.
 
-![](http://media.wizards.com/2016/images/daily/FEAT20160530_Glass.png)
+![](https://i.ormos.uk/5e/cf/5ecf9c6da312fc0ecc28d80415bd3a7ff8b5bcfa0846338fb9c41895a1d14a97.png)
 
 Limbs, both human and animal, are also widely affected. The hand on [Grotesque Mutation](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grotesque+Mutation) is the most obvious alteration—not only is there a horrifying mouth where no mouth should ever be, but the lattice structure and tentacle motif are present here as well. [Tooth Collector](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+Collector) appears normal at first...until you notice the tentacle snaking out from the sleeve on his left hand. Ditto [Stallion of Ashmouth](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stallion+of+Ashmouth), a delirium-addled horse with five(!) legs. And [Magnifying Glass](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magnifying+Glass) reveals a lidless eyeball growing out of a woman's arm surrounded by yet more latticework.
 
@@ -221,7 +221,7 @@ Limbs, both human and animal, are also widely affected. The hand on [Grotesque M
 
 The final family of visual cues involves color. If you've been paying close attention so far, you might have picked up on this motif already. Many of the physical mutations, tentacles, and latticework share a color scheme that doesn't seem to match the rest of the composition. Let's take a look:
 
-![](http://media.wizards.com/2016/images/daily/FEAT20160530_Mole.png)
+![](https://i.ormos.uk/1b/94/1b9496c6495d3c2fd7ef05dd909621c99a3717a947cda5235b34f029ca66af66.png)
 
 Each of these cards heavily incorporate pink into their design. Observe the pink lattice ooze in [Thraben Inspector](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thraben+Inspector), the glowing pink maw and limbs on [Hound of the Farbogs](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hound+of+the+Farbogs), the pink tentacled mutation on [Confront the Unknown](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confront+the+Unknown), and the pink nose on [Graf Mole](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Graf+Mole).
 

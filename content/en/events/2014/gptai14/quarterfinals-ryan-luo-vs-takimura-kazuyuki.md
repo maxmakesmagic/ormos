@@ -70,7 +70,7 @@ Both player's first flyers clashed in the air, but it was Kazuyuki's [Sungrace P
 
 It would seem that Kazuyuki was in danger, but [Wall of Essence](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Essence) and [Triplicate Spirits](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triplicate+Spirits) mounted an impressive defense. At least it looked that way...
 
-![](http://media.wizards.com/2014/events/gptai14/QF_Kazuyuki.jpg)
+![](https://i.ormos.uk/1e/06/1e06d15f904c748d2ea5f9870a6c344d19cdbce611b87efc23fe8fbcf9f349f7.jpg)
 
 *Kazuyuki mounts a defense...* 
 

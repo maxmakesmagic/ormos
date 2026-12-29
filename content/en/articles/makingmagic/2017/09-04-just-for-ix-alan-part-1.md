@@ -123,7 +123,7 @@ As a game designer, I'd always been fascinated by the edge and noticed over the 
 
 Perhaps the edge was the solution to my problem. It was something I had always wanted to bring to *Magic*, but I'd never found the correct environment. Maybe the "Age of Exploration" world was the right choice.
 
-![Art by Cliff Childs](http://media.wizards.com/2017/images/daily/c4rd4r7_iYpuT1HI5S.jpg)
+![Art by Cliff Childs](https://i.ormos.uk/d0/f4/d0f45a632570608131ceb31369eef56ca089d8597db1538297873278c95c89cb.jpg)
 
 Art by [Cliff Childs](https://web.archive.org/web/20170904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Cliff+Childs%22%5d)
 
@@ -177,7 +177,7 @@ As all this was going on, the creative team had sensed some nervousness about th
 
 The more we played, the more I realized that we were making a [tribal](/en/articles/makingmagic/2017/08-07-cats#tribal) set. The defining quality of each group rested in their creature type, so we started making cards that mechanically cared about the different creature types. Once we started down this path, there was a strong draw to start making Dinosaur tribal cards.
 
-![Art by Aaron Miller](http://media.wizards.com/2017/images/daily/c4rd4r7_xIcHFkBDJE.jpg)
+![Art by Aaron Miller](https://i.ormos.uk/04/7c/047c44adefe2f9a1263bdff79bfb6dcffcb87739260f9fa488828f89bdca3f16.jpg)
 
 Art by [Aaron Miller](https://web.archive.org/web/20170904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Aaron+Miller%22%5d)
 
@@ -217,7 +217,7 @@ Before I introduce you to the team, a quick word that there's a lot of people ab
 
 **Ken Nagle (co-lead)**
 
-![](http://media.wizards.com/2017/images/daily/MM20170904DES_Nagle.png)
+![](https://i.ormos.uk/97/a8/97a87468df701c5f9aa05e763a204581127e211cde1812ac7e77b59121beaa83.png)
 
 Ken just celebrated his tenth anniversary at Wizards. In that time, he has led the design for eight projects—*Worldwake*, *New Phyrexia*, *Commander (2011 Edition)*, *Return to Ravnica*, *Born of the Gods*, *Fate Reforged*, *Eldritch Moon*, and *Ixalan*—and served on many more design and development teams. This was my first time co-leading a design with Ken.
 
@@ -225,7 +225,7 @@ Ken just celebrated his tenth anniversary at Wizards. In that time, he has led t
 
 **Ben Hayes**
 
-![](http://media.wizards.com/2017/images/daily/MM20170904DES_Hayes.png)
+![](https://i.ormos.uk/e6/69/e66902a0587b604d765af5511dab700f4b4f42fd9238875db2fde493e7162937.png)
 
 Ben started the set as the development representative. (That role would be handed off a few times.) Ben has led the development of *Commander (2015 Edition)*, *Conspiracy: Take the Crown*, *Commander (2016 Edition)*, *Aether Revolt*, and *Unstable* and served on many design and development teams. He led the design and development for the upcoming *Rivals of Ixalan*. (This is part of our big change-up in R&D, which I'll be writing about this fall.)
 
@@ -233,7 +233,7 @@ Ben started the set as the development representative. (That role would be hande
 
 **Gavin Verhey**
 
-![](http://media.wizards.com/2017/images/daily/MM20170904DES_Vehey.png)
+![](https://i.ormos.uk/ea/c4/eac4e1ce25c9eaff9bfb23e5012941a2ee4a74200eab880edff1dba37e1627f7.png)
 
 Gavin is currently a member of the project architecture team. (Once again, I have an article coming this fall to explain all these new things.) He led the design of *Archenemy: Nicol Bolas* and *Commander (2017 Edition)* and has served on numerous design and development teams.
 
@@ -241,7 +241,7 @@ Gavin is currently a member of the project architecture team. (Once again, I hav
 
 **Jackie Lee**
 
-![](http://media.wizards.com/2017/images/daily/MM20170904DES_Lee.png)
+![](https://i.ormos.uk/d8/e7/d8e7641d6ec41bb2e01845fc8e442d4d16a44c070725af59df33ecd0b4fb0d55.png)
 
 Jackie has served on numerous design and development teams. She first came to notoriety playing on the Pro Tour. She has a good blend of design and development sensibilities.
 
@@ -249,7 +249,7 @@ Jackie has served on numerous design and development teams. She first came to no
 
 **James Hata**
 
-![](http://media.wizards.com/2017/images/daily/MM20170904DES_Hata.png)
+![](https://i.ormos.uk/87/1f/871fe9b9182999a498de72d1d56f41613a27506d547d04ec5478f1aa3ebd3b10.png)
 
 James Hata's full-time job for many years was working on *Duel Masters*, a trading card game we make exclusively for the Japanese market. From time to time, we borrow him to work on *Magic* design teams. He's always a pleasure to work with.
 
@@ -257,7 +257,7 @@ James Hata's full-time job for many years was working on *Duel Masters*, a tradi
 
 **James Sooy**
 
-![](http://media.wizards.com/2017/images/daily/MM20170904DES_Sooy.png)
+![](https://i.ormos.uk/48/d6/48d631d594030f78f3644f54fec8dd3b768845a627b6744c1ae527cfc97358b9.png)
 
 *Ixalan* was James Sooy's first *Magic* design team, but you wouldn't have known that from seeing his designs. He was a firehouse of ideas and contributed a lot to the set.
 
@@ -265,7 +265,7 @@ James Hata's full-time job for many years was working on *Duel Masters*, a tradi
 
 **Mark Gottlieb**
 
-![](http://media.wizards.com/2017/images/daily/MM20170904DES_Gottlieb.png)
+![](https://i.ormos.uk/68/40/6840c355b535eeea1b1f97faa954e56871477dfa9d745819edfc7d492c1a2f43.png)
 
 Mark started working at Wizards as a *Magic* editor. He has since worked as the rules manager, a developer, and a designer. Today he is a manager. He led the design for *Mirrodin Besieged*, *Gatecrash*, *Commander (2013 Edition)*, *Dragons of Tarkir*, *Shadows over Innistrad*, and *Aether Revolt*. He also led the development of *Planechase (2012 Edition)*. Mark doesn't get to be on as many teams as he once did, but it's always a pleasure to have him.
 
@@ -273,7 +273,7 @@ Mark started working at Wizards as a *Magic* editor. He has since worked as the 
 
 **Sam Stoddard**
 
-![](http://media.wizards.com/2017/images/daily/MM20170904DES_Stoddard.png)
+![](https://i.ormos.uk/78/d0/78d0a8d4ae77f0d2fe48860affca4b12fa70070ef2a02c4478a67e212e58e9de.png)
 
 Sam was both one of our development representatives and the lead developer for *Ixalan*. He led the design for *Modern Masters 2017 Edition* and the development for *Magic Origins*, *Eldritch Moon*, and *Ixalan*. Sam is great at cutting to the heart of what's not working with a card or mechanic.
 
@@ -281,7 +281,7 @@ Sam was both one of our development representatives and the lead developer for *
 
 **Shawn Main**
 
-![](http://media.wizards.com/2017/images/daily/MM20170904DES_Main.png)
+![](https://i.ormos.uk/6d/90/6d90793f2fe4fe624854d21a020e1027170507b7096aef238669aff34975e1e6.png)
 
 Shawn came in second in the second *Great Designer Search*. He led the design for *Conspiracy* (which he also created), *Magic Origins*, *Conspiracy: Take the Crown*, *Kaladesh*, and *Hour of Devastation*. Shawn has a great eye for finding new ways to approach design challenges.
 
@@ -289,7 +289,7 @@ Shawn came in second in the second *Great Designer Search*. He led the design fo
 
 **Yoni Skolnik**
 
-![](http://media.wizards.com/2017/images/daily/MM20170904DES_Skolnik.png)
+![](https://i.ormos.uk/6d/8e/6d8ebbdd0492a545879151668647903614d244e7c1e5cf5e0ef89097fd96e641.png)
 
 Yoni was another development representative. He has been on numerous design and development teams, including *Battle for Zendikar*, *Aether Revolt*, and *Amonkhet*. Yoni is great at getting to the heart of what makes something tick.
 
@@ -297,7 +297,7 @@ Yoni was another development representative. He has been on numerous design and 
 
 **James Wyatt**
 
-![](http://media.wizards.com/2017/images/daily/MM20170904DES_Wyatt.png)
+![](https://i.ormos.uk/bd/08/bd081f027033cdbf5704ffbbfc27010372750a0229c378aab4bc755dc150fa9a.png)
 
 James was the creative representative for *Ixalan*. This was his first design team in that role, and he did a wonderful job.
 
@@ -305,7 +305,7 @@ James was the creative representative for *Ixalan*. This was his first design te
 
 **Mark Rosewater (co-lead)**
 
-![](http://media.wizards.com/2017/images/daily/MM20170904DES_Rosewater.png)
+![](https://i.ormos.uk/ee/e5/eee51a2578d48f2a9d97bc7e668405530bd32eb88f64701738b4717b958f3ab0.png)
 
 Since I show up in so many bios, why don't I tell you something about myself I haven't mentioned before. I was once on a game show—*Trivial Pursuit* with Wink Martindale, to be precise. *Ixalan* was a lot of fun to work on.
 

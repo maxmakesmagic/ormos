@@ -48,7 +48,7 @@ Adam Benn, newcomer from Ottawa, was competing in his second Grand Prix ever thi
 
 His opponent, No. 2 Ranked Player Josh Utter-Leyton, offered up a unique challenge. The relative local player would have a chance to take down one of the best players currently competing on the Pro Tour, and at the very least, it would be a great learning experience and something to talk about back home.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/r5_benn_leyton.jpg)
+![](https://i.ormos.uk/30/59/3059daaca602a6fb49c4285b4481f0fc5cd05769318be2afba40d73f04585743.jpg)
 
 *Ottawa native Adam Benn sat down for a mid-day match against Josh Utter-Leyton, 2012-2013 Player of the Year and No. 2 Ranked Player.*
 
@@ -58,7 +58,7 @@ Benn was first to act with [Leafcrown Dryad](https://web.archive.org/web/2013120
 
 Utter-Leyton actually had his Esper based landed in the second game, along with an [Opaline Unicorn](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opaline+Unicorn) and a [Wavecrash Triton](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wavecrash+Triton) to hold down the fort. Benn pressed on, however, with [Favored Hoplite](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Favored+Hoplite) attacking in with represented tricks while a [Wavecrash Triton](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wavecrash+Triton) of his own sat back to block.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/r5_benn.jpg)
+![](https://i.ormos.uk/8d/65/8d6553f391659f76f0b501a6084dc2a7b633ca2388f31eceaa453729f40412a2.jpg)
 
 *Adam Benn*
 
@@ -70,7 +70,7 @@ At this point, while Benn was drawing creatures to add to his board, Utter-Leyto
 
 Benn, however, had some tricks. At the end of Utter-Leyton's turn, he had Lost in the Labyrinth targeting his [Wavecrash Triton](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wavecrash+Triton), which tapped Utter-Leyton's Triton that was bestowed with Nimbus Naid. When Benn went to his combat step, [Griptide](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griptide) sent Calvary Pegasus to the top before Benn sent his flying creatures (and what would have been his humans as well) into battle. This warranted [Hero's Downfall](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) on Benn's Precient Chimera from Utter-Leyton, leaving Utter-Leyton at 12 after the dust settled, and in much better shape than what he could have been in.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/r5_utterleyton.jpg)
+![](https://i.ormos.uk/fc/31/fc31bb372bf54b972966760c0688bf38d8f2677ea118f178d69dd8fe58b5011c.jpg)
 
 *(2) Josh Utter-Leyton*
 

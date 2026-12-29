@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Alexey Isupov's day started a little more than an hour ago thanks to his 2 Byes. The Russian was able to boost his confidence with a quick win, but he would now have to put in some extra work to maintain it; he got paired against Germany's Patrick Dickmann - one of the most accomplished players as of late. Dickmann has already amassed 39 Pro Points this season thanks to strong finishes at both the Grand Prix and the Pro Tour stage including an excellent third place at Pro Tour *Born of the Gods*! 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/fm4-Alexey-Isupov.jpg)
+![](https://i.ormos.uk/f4/e0/f4e0ce57be5a6d708f5da34ae81886722278719b2725be17c65911cd5e361687.jpg)
 
  *Alexey Isupov now had to go up against Patrick Dickmann!* 
 
@@ -58,7 +58,7 @@ What made B/G Devotion better than Mono-Blue Devotion, according to Alkio, was t
 
 So much for the introduction, let's get to it, shall we?
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/fm4-patrick-dickmann.jpg)
+![](https://i.ormos.uk/62/26/62262a6801aa85dd19d4509bc2bd6d2efe385c526d0e9e475d92c8690764a659.jpg)
 
  *Patrick Dickmann has been on a roll as of late!* 
 
@@ -76,7 +76,7 @@ Since the German's deck wouldn't provide him with a removal, Dickmann decided it
 
 Once again, Dickmann opened with a [Thoughtseize](https://web.archive.org/web/20140614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) on his second turn, which cost Isupov his own copy of the Spell. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/fm4-hand-isupov.jpg)
+![](https://i.ormos.uk/c3/ae/c3ae3cf3bb98651817595c02fcb55b3e555e3b987466829d3169af5b87f7262b.jpg)
 
  *[Thoughtseize](https://web.archive.org/web/20140614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) got rid of [Thoughtseize](https://web.archive.org/web/20140614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)* 
 
@@ -90,7 +90,7 @@ The Russian then tried to switch gears and put himself into the driver's seat, a
 
 Over the following turns, Dickmann started to pull ahead slightly with [Courser of Kruphix](https://web.archive.org/web/20140614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) that started to provide him with much-welcome extra Lands, most notably a [Mutavault](https://web.archive.org/web/20140614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault). He couldn't really apply a lot of pressure, though, but an [Underworld Connections](https://web.archive.org/web/20140614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections) would provide him with a stream of cards in the turns to come. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/fm4-2-courser-kruphix.jpg)
+![](https://i.ormos.uk/8e/59/8e5950997efa0b92e23da96ec4bda53e6b8bc6894eec28968f1a989326e834df.jpg)
 
  *Dickmann was pulling ahead, but he was lacking a big threat!* 
 
@@ -104,7 +104,7 @@ Dickmann then finally found a threat in [Desecration Demon](https://web.archive.
 
 A second [Underworld Connections](https://web.archive.org/web/20140614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections) and a second [Scavenging Ooze](https://web.archive.org/web/20140614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze) put Isupov ahead, who also found another [Hero's Downfall](https://web.archive.org/web/20140614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) to get rid of Dickmann's [Desecration Demon](https://web.archive.org/web/20140614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon). While the German found a second copy, he was now forced to double block one of the [Scavenging Ooze](https://web.archive.org/web/20140614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze)s. Isupov continued to impress with the cards that his deck provided him with; a timely [Golgari Charm](https://web.archive.org/web/20140614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Charm) allowed him to make sure his [Scavenging Ooze](https://web.archive.org/web/20140614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze) would survive the battle. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/fm4-double-ooze.jpg)
+![](https://i.ormos.uk/8f/81/8f8149ea16a7fcb16181ecfa34fe8abcdf46f41dd9059e26b95bde4cac1decd9.jpg)
 
  *Two copies of [Scavenging Ooze](https://web.archive.org/web/20140614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze) put Isupov in the driver's seat!* 
 

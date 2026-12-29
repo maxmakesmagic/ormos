@@ -113,9 +113,9 @@ And have you seen the new video?
 
 We also revealed more about *Strixhaven: School of Mages* coming to *MTG Arena*, and you can [jump in right now with the Kasmina and Professor Onyx preorder packs](/en/articles/mtg-arena/2021/03-24-mtg-arena-announcements-march-24-2021). Each pack features its own content, including some new sleeves and the newest pet, Codie! Check it out:
 
-![Enigma Sage Sleeve](https://media.wizards.com/2021/images/daily/enigma_sleeve_jf237fhhwe.png)![Professor Onyx Sleeve](https://media.wizards.com/2021/images/daily/onyx_sleeve_few737dshf.png)
+![Enigma Sage Sleeve](https://i.ormos.uk/fb/92/fb925f9a4fc79a99f4770cbe4ed55fa22aa43132f191fa6c48e79fa3f356113f.png)![Professor Onyx Sleeve](https://i.ormos.uk/0e/df/0edfce20e3fffd6f07d716d7a39278b47984ff9018d1e7a591a2d53b21d0e0a5.png)
 
-![Codie the Codex Pet](https://media.wizards.com/2021/images/daily/3Hsyesdywe.png)
+![Codie the Codex Pet](https://i.ormos.uk/d3/dc/d3dc6d7962c6a38d679ade2c251bab9349bac060f6407fb7c95c68e928a4b44f.png)
 
 Oh, and don't forget that [Historic Anthology IV](/en/articles/uncategorised/2021/03-05-get-ready-for-historic-anthology-iv) is available for a little while longer.
 
@@ -185,7 +185,7 @@ Check out [the updated *Arena Cube* details](/en/articles/feature/2021/12-08-mtg
 
 April 2–6: Battle Historic, win prizes, and get a Thopter Pie card sleeve just for playing!
 
-![Thopter Pie card sleeve](https://media.wizards.com/2021/images/daily/thopter_pie_sleeve.png)
+![Thopter Pie card sleeve](https://i.ormos.uk/1d/8d/1d8ddbb3b48ec47ca0457db2e6dbbd7686a01b079e75e350cb75a0fb3e59e19b.png)
 
 ## Upcoming FNM @ Home
 

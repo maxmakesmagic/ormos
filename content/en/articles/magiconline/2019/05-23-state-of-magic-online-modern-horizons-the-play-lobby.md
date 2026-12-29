@@ -74,11 +74,11 @@ render_recovery:
 
 *Modern Horizons* events start in two weeks on June 6, at 10 a.m. PT. You'll be able to play in Draft Leagues, Sealed Leagues, and Phantom Draft Leagues (details below) with the normal array of entry options. We're also introducing a new entry option specifically for this set: *Modern Horizons* Tokens.
 
-![MH1 Bundle](https://media.wizards.com/2019/images/daily/vrjC9GWXmT.png)
+![MH1 Bundle](https://i.ormos.uk/0c/45/0c450a67bcbd6b902301947effdbb859fb1832891cbf97009103d8e834fb8275.png)
 
 These untradable *Modern Horizons* Tokens are available in three places: the *Modern Horizons* Bundle, individually in the store, and through events. The Bundle includes 25 tokens at a 20% discount over purchasing them individually, a Serra the Majestic avatar, and a Flusterstorm promo card, all for $49.99. This bundle will only be available in the *Magic Online* Store until the release of *Core Set 2020*.
 
-![MH1 Bundle](https://media.wizards.com/2019/images/daily/ED881nBJh4.png)
+![MH1 Bundle](https://i.ormos.uk/16/5a/165a85ef04cbd17ec628c5de52d0867e982e0a5ab365432169524d2962843fdf.png)
 
 Single tokens will be available for $2.49 each, if you need to round out your collection for that next event. Booster packs will be available in the MTGO store for $6.99 simultaneously with the June 14 tabletop release.
 
@@ -157,23 +157,23 @@ The remaining event details can be found below. Treasure Chests will be updated 
 
 Launching alongside *Modern Horizons* is our new Play Lobby. This update puts a focus on formats over event types. This means that when you want to play Modern, rather than going to the Play Lobby and selecting a bunch of filters and then cycling through a big list of event types to see what you can play, you'll instead click the new Constructed lobby, choose Modern, and then we'll show you everything available for Modern, from Premier Events all the way down to Open Play matches. Our Constructed format options are Standard, Modern, Legacy, Vintage, Pauper, Commander (which includes Commander, 1v1 Commander, and Brawl), and Specialty (which includes Momir, freeform, and everything else).
 
-![Constructed General](https://media.wizards.com/2019/images/daily/xDG3AtMYQK.jpg)
+![Constructed General](https://i.ormos.uk/81/05/81056b5d52c489166fc78c56cd3d9453b860b99fab8298776e2e84f9625e583f.jpg)
 
 Limited play follows a similar path but focuses on play style over format. Select the new Limited lobby, then choose what kind of play you'd like, such as Draft or Sealed Deck, and then we'll show you all events that match that play style. Limited offers a separate Premier Events tab to make it easier to find the Mythic Championship Qualifier Preliminaries or *Magic Online* Championship Series events; if you're looking for a larger tournament, you'll need to head there first.
 
-![Limited General](https://media.wizards.com/2019/images/daily/8VS1Li3Bt3.jpg)
+![Limited General](https://i.ormos.uk/9d/36/9d3640b34a67d74178a9d224ffd80fb9ce9e2e054194de104bbff18b62fae108.jpg)
 
 Beyond putting emphasis on the type of game you want to play, we wanted to make sure that we're presenting information better. Some of this is accomplished with the new flow, but the rest comes from visual updates. We're surfacing more information into the main window, increasing the size of action buttons, and trying to limit the number of times you need to open and close separate windows.
 
 We've also added a new deck viewer that lets you view contents of the currently selected deck so you know what you're using before you join an event or match. Can't remember if you have three [Teferi, Hero of Dominaria](https://web.archive.org/web/20190523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Hero+of+Dominaria) and two [Teferi, Time Raveler](https://web.archive.org/web/20190523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Time+Raveler) or vice versa in that Esper control deck you're testing? Now you can check quickly without heading back to the Collection scene. This display is also available if you're changing your deck before you join an event, so if you can't remember the difference between the deck you named "Mono-Red" and the one you named "Red Deck Wins," you can review them without leaving the deck selector. This is useful in Limited leagues as well, where you can build several different decks and choose them before you search for a match.
 
-![Deck Viewer](https://media.wizards.com/2019/images/daily/6h4aSIMp7q.jpg)
+![Deck Viewer](https://i.ormos.uk/11/ea/11eaa1b92caaaee2053fcb825a04a7e5935e7f161eaa9cd99fe5ee2a9e1b2bab.jpg)
 
 Speaking of leagues, we wanted to put more emphasis on our top trophy winners, so we've revamped the leaderboard view to highlight the top five trophy winners of each league. Now, when you're on top, everyone will see your screen name and avatar on the leaderboard. As we continue to make updates to the client, we want to find more ways to show off your avatar and make that customization decision more meaningful. (And it doesn't hurt that it's now easier than ever to show off your Prestige Avatars!)
 
 We've simplified our open play styles for each format, including finding a match. Each Constructed format in *Magic Online* has access to Open Play, which are single-game matches with 60 minutes per player. In addition, most formats will have a Tournament Practice option which are always best of 3 matches with 25 minutes per player. Regardless of style, you'll still be able to add comments to a game you're creating, limit games to players on your buddy list, and stop other players from watching your matches if you're practicing for an upcoming event.
 
-![Create Match](https://media.wizards.com/2019/images/daily/83RRoFWxYB.jpg)
+![Create Match](https://i.ormos.uk/66/bd/66bd28a5ae9d2114b5aa4d14fdf7d9424f6cfe4d3e8fa9dbf800e33540220cf0.jpg)
 
 # GENERAL EVENT UPDATES
 

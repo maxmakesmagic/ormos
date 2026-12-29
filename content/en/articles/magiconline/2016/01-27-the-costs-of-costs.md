@@ -91,11 +91,11 @@ We can't rearrange the ink on all the physical cards that Magic has ever produce
 
 Paying a cost involving hybrid mana used to be a fairly arduous process. Figure of Destiny, for example, has an ability that costs {R/W}{R/W}{R/W}. Under the old mana system, you couldn't just tap two Plains and a Mountain to activate it. From the menu, you needed to choose the {R}{W}{W} option while being careful not to select the {W}{W}{W} option, or the {R}{R}{W} option, or the {R}{R}{R} option. Activating the third ability had even more options. Now it's easier:
 
-![](http://media.wizards.com/2016/images/daily/medwin_1.jpg)
+![](https://i.ormos.uk/2a/5e/2a5ef6e36b0d5918cafad75f40ec5fd8467ac4b253c6514963fbd47c9c2ecf05.jpg)
 
 When you're actually paying the cost, the game will now ask for the hybrid cost like this:
 
-![](http://media.wizards.com/2016/images/daily/medwin_2.jpg)
+![](https://i.ormos.uk/63/2d/632dfc667e8b1f09527975d8d708278cb9d7f7d23118ef1a9495e5682d27710f.jpg)
 
 From here, you can tap those Plains and the Mountain. Or you can tap them first, if you like. Or you can change your mind in the middle and tap three Mountains instead. Hybrid costs finally work in a clear, intuitive fashion, and that's a big win for the new mana system.
 
@@ -145,7 +145,7 @@ One place that we've added clarity is in the Event Details screen. It used to be
 
 So we made a small change. It's designed to be unobtrusive but useful: now you can confirm the deck that you're using directly above the entry option buttons on the Event or Game Details screens for Constructed play. Here's a screenshot of what that looks like in the internal environment we're using:
 
-![](http://media.wizards.com/2016/images/daily/medwin_3.jpg)
+![](https://i.ormos.uk/35/16/3516cb85c5fe7cc00ed3a0084028c46fcf46df3be1a92734db8c80f86d92f09a.jpg)
 
 # Single Card Stories: Deceiver of Form
 

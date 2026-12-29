@@ -125,7 +125,7 @@ We also want to make sure that your first look at *Kaladesh* on *Magic Online* i
 
 Finally, with the latest Leagues update, we've also improved the notifications around Leagues ending, so leagues that start during *Kaladesh* will have shorter closed periods, reducing the period wherein players couldn't join a League down from two days to a few hours. You can see how much time is left right above the join button, so you know exactly how much time you have to complete the League.
 
-![](http://media.wizards.com/2016/images/daily/MD20160929_Join.jpg)
+![](https://i.ormos.uk/fa/b0/fab0582b039b9730dbbe1e9c3696b8c4902ff76e1c66550dd5a234c8bd858ec5.jpg)
 
 # *Kaladesh* Sealed Events
 

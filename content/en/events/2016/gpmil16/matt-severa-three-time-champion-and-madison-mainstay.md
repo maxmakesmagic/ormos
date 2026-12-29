@@ -68,7 +68,7 @@ render_recovery: []
 
 "He's the best player in Madison."
 
-![](http://media.wizards.com/2016/events/gpmil16/Severa-Portrait2.jpg)
+![](https://i.ormos.uk/bf/77/bf779c14a58c916cde4ae7ae7276a728b02cfda3eb89d6ae99937f18f1b78a41.jpg)
 
 These are just some of the things fellow Wisconsinites volunteered about three-time Grand Prix champion, Matt Severa.
 
@@ -78,7 +78,7 @@ Severa's been around the scene since before the word "Madison" meant anything in
 
 I caught up with others at the event involved in the early days of 1999—Dustin Stern and Brian Kowal, and they said the same things about Severa these others were saying—even seventeen years ago. Kowal or "BK" (the original "BK," not that Brian Kibler whippersnapper) said that local player Eddie Song even camped out in front of Severa's house for a week, hoping to catch a glimmer of Severa's power. I'm 100% sure that's true. No need to fact-check that one.
 
-![](http://media.wizards.com/2016/events/gpmil16/stern-brostoff-severa-kowal.jpg)
+![](https://i.ormos.uk/ee/c0/eec06bc00858d70c0703be02e847fce5f7dcfd7cae458a87b3d0987e6f768e9e.jpg)
 
 "Yes, I've been playing *Magic* forever. Forever," Severa emphasized. "Since '94." He continued, "I've always focused on tournament *Magic*, and I've always focused on staying on the Pro Tour." There are many people who find their way into the competitive scene, but Severa was born in it. 
 
@@ -88,7 +88,7 @@ Though he took a hiatus to "get a real job," since then he's found his way back,
 
 He grinned. Severa has a strong smile for his narrow face.
 
-![](http://media.wizards.com/2016/events/gpmil16/Severa-Top-8-in-2002.jpg)
+![](https://i.ormos.uk/65/87/65872e494643a38eff8535b90bd110b813a516faa9c68c586725abfddf709928.jpg)
 
 "I'm extremely thankful for my wife. She's very gracious, and very understanding with all the traveling I've been doing ... We've been together for roughly a decade, and she saw when I was struggling with the game. Since I've been back and doing well, she knows how much that means to me."
 
@@ -96,7 +96,7 @@ Though Severa's road back took some work, once he got it, he just got it. Unsurp
 
 "I came back and spiked a PTQ. That qualified me for Hawaii, which was *Khans of Tarkir*." Even though he didn't do well at the Pro Tour, his knowledge and preparation aided him in the format—so he spiked another Pro Tour Qualifier. It was elementary after that. "From there, Silver, then Gold." 
 
-![](http://media.wizards.com/2016/events/gpmil16/Grand-Prix-Louisville-Black,-Severa,-Cohen.jpg)
+![](https://i.ormos.uk/c6/ac/c6ac83cdf32036f9472e9f85fd3ec0a63c3c6ba36e31c789ca7b567cf4c0277c.jpg)
 
 He shrugged, but you could tell he was quite happy about the situation.
 
@@ -108,7 +108,7 @@ Why did it ramp up all of a sudden? Severa was always known as one of the best i
 
 "I definitely think my play has improved. I was going to a lot of Grand Prix and not Day-2ing; I was barely hanging on. But I've gotten a better intuitive understanding lately, just from rote playing—of what the cards do; why I won; why I lost. Just the analysis portion has been much better."
 
-![](http://media.wizards.com/2016/events/gpmil16/GP-Nashville-Severa,-Black,-and-Vidugiris.jpg)
+![](https://i.ormos.uk/cd/01/cd0194b1e234502a776e92db6c8f467fa784d33b598959844442128ec9d0d041.jpg)
 
 His face became more thoughtful, a bit more serious, then he qualified his previous statement saying, "I'm sure I'm running above expectation, but I'm also more confident, and I don't get nervous anymore ... I'm Gold," he said confidently. "I'm no longer limping onto the Pro Tour."
 
@@ -120,7 +120,7 @@ Severa had talked about this change a bit, saying that his biggest jump this yea
 
 His analysis of his own strengths echoed what others said about him and his "technical play." Severa said, "I'm pretty good at heuristics that work for me—finding and ingraining mental processes for the game to make things simpler. I have a lot of ingrained material now; I've been playing for a long time."
 
-![](http://media.wizards.com/2016/events/gpmil16/GP-DC-2016-Hron,-Severa,-Cohen.jpg)
+![](https://i.ormos.uk/e6/38/e638167f1cbe7f7616aa446a5a180c992e598f20bcd4697e37df516d927edc6f.jpg)
 
 Kowal said of him, even back long ago, "Matt's big advantage is—look, we all are sometimes in the zone, and can do not wrong, and sometimes ... we're not—Matt's 'not-in-the-zone' is *so much better* than anyone else's, it just constantly gives him an edge." 
 
@@ -138,7 +138,7 @@ And no discussion about the future of Madison *Magic* happens without someone me
 
 "You know how people are doing 'draft weekends' now?" Cechetti posited. "Ben invented them." For years Rasmussen has hosted draft weekends before big events, usually at his house.
 
-![](http://media.wizards.com/2016/events/gpmil16/Severa---GP-Denver-Trophy.jpg)
+![](https://i.ormos.uk/29/a0/29a0dd34c5e0c465e7b891551b21c30d7aa52af94a63e912695b09fbd75298c2.jpg)
 
 Kowal said, "The best comes out, every time."
 
@@ -162,4 +162,4 @@ I'm not saying you should be rooting for Severa this weekend, but that would be 
 
 Matt Severa is a gracious, humble person, and a very, very good *Magic* player. We all like it when success comes to people who deserve it. I can't think of a more deserving person than Matt Severa. 
 
-![](http://media.wizards.com/2016/events/gpmil16/Severa-playing2.jpg)
+![](https://i.ormos.uk/17/e9/17e966bb20332f90f9d312c337d9b09254192265781afddd64be459e0bdfd022.jpg)

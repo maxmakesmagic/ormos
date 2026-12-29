@@ -91,6 +91,6 @@ The rest of the draft gave Dezani two copies of [Agent of Horizons](https://web.
 
 Dezani could be pleased with how the draft had went. And the resulting didn't look bad either:
 
-![](http://media.wizards.com/2014/events/gpmil14/draftdezani2.jpg)
+![](https://i.ormos.uk/c0/8a/c08af749676d1941596ae7d7c3134bad5cb3bac67c204fef7d454cfbce13b33a.jpg)
 
  

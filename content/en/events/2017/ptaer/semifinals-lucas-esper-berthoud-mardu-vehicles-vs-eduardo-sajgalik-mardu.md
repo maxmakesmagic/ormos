@@ -72,7 +72,7 @@ No two Mardu Vehicle builds are quite the same, and Berthoud's build is primed t
 
 While both decks have a playset of [Heart of Kiran](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran), Berthoud's other vehicles are two [Aethersphere Harvester](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethersphere+Harvester), while Sajgalik plays three [Cultivator's Caravan](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cultivator%27s+Caravan). This helps Sajgalik's deck with it's blue splash for sideboard cards like [Metallic Rebuke](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metallic+Rebuke), which Berthoud's build forgoes in favor of a Mardu-colored sideboard.
 
-![](http://media.wizards.com/2017/events/ptaer/sf_berthoud_sajgalik.jpg)  
+![](https://i.ormos.uk/d7/d5/d7d5a083f9b2c5e362fa3ddc9d53b80b9ef612b10d6c0f0aa70b6d228b2895c4.jpg)\
 *Both players had competed in their first Pro Tour-level event over a decade ago, as the two battle to see who will still have a shot at claiming a trophy for themselves.* 
 
 "Good luck, have fun" Berthoud said when the players were finished shuffling. The two shook hands, and the match began.
@@ -93,7 +93,7 @@ With Sajgalik on the play, both competitors kept their opening hands. Remarkably
 
 Both players followed up with Vehicles, though not the ever-present [Heart of Kiran](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran). Sajgalik cast a [Cultivator's Caravan](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cultivator%27s+Caravan), Berthoud an [Aethersphere Harvester](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethersphere+Harvester). Despite the lifelinking flier, Berthoud was on the back foot when Sajgalik got rid of the [Veteran Motorist](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Motorist) with a [Fatal Push](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatal+Push). When Sajgalik cast a [Veteran Motorist](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Motorist) and attacked for 9—more than half of Berthoud's life total—the Canadian player cemented his lead.
 
-![](http://media.wizards.com/2017/events/ptaer/sf_berthoud.jpg)  
+![](https://i.ormos.uk/f5/d8/f5d86aeea2601b5aafd6cb197afe76ba85c9d81ee4a4a666d28bb91a836f695c.jpg)\
 *Berthoud has demonstrated some solid skills throughout the event, pressing through a difficult three days of competition to make it this far.* 
 
 Berthoud played a [Thraben Inspector](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thraben+Inspector) and passed with both mana up and cards in hand, and Sajgalik knew something was up. Rather than crewing his Vehicles, he filled out his board with another [Veteran Motorist](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Motorist), a [Heart of Kiran](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran), and a [Thraben Inspector](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thraben+Inspector), forcing Berthoud to start casting spells or die. Accordingly, Berthoud cast an [Unlicensed Disintegration](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unlicensed+Disintegration) on one of the [Veteran Motorist](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Motorist)s. The premium removal spell from *Kaladesh* wasn't quite enough, however, as a full attack from Sajgalik, backed up with an [Unlicensed Disintegration](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unlicensed+Disintegration) of his own, was more than enough to finish Berthoud off. 
@@ -104,7 +104,7 @@ When the game began, Sajgalik lead with a turn one [Toolcraft Exemplar](https://
 
 The [Toolcraft Exemplar](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toolcraft+Exemplar) stood alone on Sajgalik's side of the board, unable to stop the onslaught. Sajgalik drew his next card, but with too many lands and not enough ways to stop the beat down from Berthoud, he scooped.
 
-![](http://media.wizards.com/2017/events/ptaer/sf_sajgalik.jpg)  
+![](https://i.ormos.uk/7a/88/7a8836b58c41c85e0dbfe27dac4e3463706f28d1ee5f650b6924e09f3d6476cf.jpg)\
 *Sajgalik is making 2016-17 his breakout season.* 
 
 Looking grim, Sajgalik had to mulligan his opening hand, but kept the next one.

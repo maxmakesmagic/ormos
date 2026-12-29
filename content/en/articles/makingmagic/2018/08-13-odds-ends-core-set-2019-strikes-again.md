@@ -80,19 +80,19 @@ During these last two weeks, I've been answering your questions about *Core Set 
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/NEKw7nyYk5.jpg)
+![](https://i.ormos.uk/77/21/7721d5c4cee435f273c1005cdcb85d77be90a9d07411de99de0aceb1c22758d6.jpg)
 
 As long-time readers know, I consider the *Magic* color wheel to be the most important facet of the game. It's at the center of both mechanics and flavor. As such, it's important to introduce the color wheel to beginners. Part of doing that is communicating the relationship between the colors. [Hate cards](/en/articles/play-design/2017/07-14-the-m-files-hour-of-devastation-part-1#hate-card) are a good way of stressing that certain colors are enemies with other colors. R&D has gone back and forth over the years about how powerful hate cards are supposed to be (and at what volume they're supposed to exist), but all of us agree they should exist in some amount at the right power level. Enough that someone can learn to sideboard it in against their friend who always beats them, but not so strong as to drive colors out of the metagame.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/N3ytJn31pt.jpg)
+![](https://i.ormos.uk/f1/bf/f1bff15f513c906dab714c043df54bd717d62fe39ee9ec9ac8eb33c28b31eceb.jpg)
 
 The Play Design team is responsible for keeping their eye not just on Draft and Standard, but on all popular formats. When looking for new cards to go into older formats, they did research on what decks are popular and methodically figured out what pieces were missing that would help out decks that were close but not quite competitive or were answers for decks that the format wanted more answers for. For reprints, they looked a lot at what cards people were expressing a desire for and then figured out which of those cards could exist in Standard without causing too much of a fuss. The team started out being very aggressive in their reprint selection and then, through some playtesting, pulled back to the cards that weren't warping Standard.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/8YfN6RvsRf.jpg)
+![](https://i.ormos.uk/f1/a5/f1a54d58d5de254b97d03e010d6824e5af605b3e9d5b91eb116c08298dbd447f.jpg)
 
 So, let's start with the assumption that you want a monocolored card that has this ability and a converted mana cost of 1 (this card was specifically designed to be relevant in older formats). What can this card destroy? Any permanent that has a converted mana cost of 1—artifacts, creatures, and enchantments. Lands don't have a converted mana cost and no planeswalkers currently exists that cost 1 (yes, there are one-drops that can transform into planeswalkers). White, red, and green can destroy artifacts. White, black, and red can destroy creatures. White and green can destroy enchantments. The only color capable of destroying all three is white, which is why white was chosen.
 
@@ -102,19 +102,19 @@ Yes, it's a bit odd, but white is the best fit for the card.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/nH1NK9zcB2.jpg)
+![](https://i.ormos.uk/16/17/1617544aad7d2234d1b31afd8383e1a9de9c57de3aa6f06d3e1f79c2700b350b.jpg)
 
 While I love interacting with the fans on social media, I'll admit that, at times, I get sick of all the "make a new [Pavel Maliki](https://web.archive.org/web/20180813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pavel+Maliki)" messages I get. Is he a truly generous person or just someone atoning due to some unspecified obligation? The public wants to know. And we want to tell them. The problem though was all the characters from the past in *Core Set 2019* had a connection to Nicol Bolas. While [Pavel Maliki](https://web.archive.org/web/20180813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pavel+Maliki) and Bolas were both in *Legends*, our research couldn't find any connection between the two. Had they maybe been roommates at some point or maybe Bolas once loaned Pavel money? Maybe that was the obligation Pavel was possibly atoning for. The deeper we looked though, the less we came up with. I suggested we make a new multicolored 5/3 that firebreathed for two colors of mana with a name like Mavel Paliki, but it was clear I was just grasping at straws. One day, I vow we'll find a way to bring [Pavel Maliki](https://web.archive.org/web/20180813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pavel+Maliki) back—sadly, *Core Set 2019* wasn't going to be that day.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/UWUapGYDLC.jpg)
+![](https://i.ormos.uk/3d/c2/3dc24d36e4c41d411cd376932b7eceb282f7f23cfe80f6b6847706d71b2d2b9d.jpg)
 
 We've been getting much more proactive about doing niche tribal cards in normal expansions, so we didn't feel a strong need to do a lot of it in *Core Set 2019*. As for Squirrels, I feel it's time for my next internal push for their return in black-border *Magic*. They were a big hit in *Unstable*, so I'll see what I can do. I should note that my attempts over the last fifteen years to bring them back haven't been all that successful.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/jtz2sEtgNN.jpg)
+![](https://i.ormos.uk/5b/1b/5b1bc41b2619976485725e9b30dc18c4c127a284b92b921d42f9cb1a78791d7e.jpg)
 
 One of the responsibilities of making a game in both a tabletop and a digital version is being aware of the needs of each. The limitation on bouncing (aka returning creatures to their owner's hand) is in response to the needs of digital *Magic*. It's very frustrating to intend to bounce one of your opponent's creatures only to click on your own accidentally, so we are always asking when we do effects how often we feel they'll serve a different purpose. If that answer is high enough, we'll include the more open-ended targeting, but if, as with *Core Set 2019*, we feel the cards will primarily be used a certain way, we'll template them with the friendlier for digital version. What this means is that whether a card bounces any creature or just an opponent's will vary depending on the set it's in.
 
@@ -122,7 +122,7 @@ The "may" templating is another digital issue. Anytime we say "may," we're addin
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/3YRJinxK1T.jpg)
+![](https://i.ormos.uk/85/45/8545a85af4142dd99d0de50c89a0630fab37669b457ca783670870c3ce4da534.jpg)
 
 The simple answer is that all ten are reprinted cards and the original versions didn't have basic land types, but I'm assuming the real question is why didn't those cards have basic land types in the first place. The answer is that part of making a trading card game requires learning to be a little stingy. We make hundreds of new cards every year, so it's important that we recognize valuable resources and dole them out carefully. I'll use basic land subtypes as an example.
 
@@ -132,13 +132,13 @@ In addition, we've lost a resource we can use to get players excited. We have to
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/L0ukCGPpIr.jpg)
+![](https://i.ormos.uk/89/5d/895d18e4c614120f1e356aa987fd6d3b496a96aba1a5ad8d480893fadcc5ddc9.jpg)
 
 This is a recurring theme in my *Core Set 2019* mailbag articles. We're experimenting with the core set. We brought it back because we felt there were numerous ways we could use them that the previous model wasn't allowing us to do. Silver bullet/sideboard cards is one facet of that issue. They seem to work particularly well in core sets because they tend not to warp Standard while being relevant in other formats due to their niche nature. We're going to look at all the data on *Core Set 2019* and then apply that to core sets in the future. The preliminary data so far, however, looks good.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/lATOBamSX0.jpg)
+![](https://i.ormos.uk/86/bf/86bfa5472f377f1be45d3faf9339b10e28dbbf92d03b43d3cdc3b625e1ed1247.jpg)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kargan+Dragonrider)](https://web.archive.org/web/20180813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kargan+Dragonrider)
 
@@ -150,31 +150,31 @@ We made a decision to keyword flying in the Planeswalker Decks but not in the ma
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/OnKpsD6GKz.jpg)
+![](https://i.ormos.uk/2b/06/2b06e842b2c69f45cfe716e5114e00c8523b6dcbb48432daeb58bfd862a49219.jpg)
 
 Just because a card is originally designed as part of a cycle doesn't mean it has to be reprinted as a cycle. As to why green has more green/Forest-caring cards than other colors, that's not something we always worry about balancing. It's okay for different colors to be stronger in certain areas than others. [Blanchwood Armor](https://web.archive.org/web/20180813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blanchwood+Armor) got reprinted in particular because we know from experience that it's a very popular card with beginners, and a big part of the core set is to have a lot of cards that can create early "wow" moments in playing.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/lQ9ahQoqV5.jpg)
+![](https://i.ormos.uk/f6/bc/f6bc921a2127a52e03816849e83e2977700787d6e065f9fb74b0ee0c0579b6a4.jpg)
 
 No, mostly because "Salad" was, as a set, never designed. "Soup" (aka *Dominaria*) mapped out some design space for it, made a mechanic for it, and pushed off some cards for it, but the decision to return to the core set was made before set design for "Salad" ever began. (Vision design was done for the whole block at the time and not a single set.) There were a few things we saved for "Salad" that later got added to *Dominaria* in set design, the largest being the "one legendary creature per pack" idea.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/QKtmT0NVzG.jpg)
+![](https://i.ormos.uk/6f/a0/6fa0988970069ca0f5f8950b3a9256e2ba7630ea60064093675f781f7a3a06ce.jpg)
 
 We've made the conscious choice in the new core sets to not bring back an old mechanic each time. Slivers, while not technically a keyword, acts a lot like a mechanic. In fact, *Magic 2014* chose to bring back Slivers as its returning mechanic. I expect us to revisit Slivers again, but I don't expect it to be in a core set.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/Dp11J2RlR3.jpg)
+![](https://i.ormos.uk/6f/e2/6fe29458f71a28c4cddd8c93f3763bd0d130dc2734c4fe6bf7b361e066f82a0b.jpg)
 
 The card's design felt very Kaladeshian, and on Kaladesh, in white, the card would be a Dwarf, so it was concepted as a Dwarf. I wouldn't read into it any more than that. I'm honestly not sure of the future of Dwarves in white. The response to them was kind of middle of the road, so I'm not sure what the future holds.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/lc8qCsCfam.jpg)
+![](https://i.ormos.uk/e0/f1/e0f1d9ceb363147269c836ad19a0700aa449dc91219aa8fc3fcf4689511e5224.jpg)
 
 Two things:
 

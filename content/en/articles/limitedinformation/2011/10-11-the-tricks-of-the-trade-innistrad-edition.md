@@ -103,7 +103,7 @@ So instead of just blindly exclaiming "I hope he doesn't have anything!" before 
 
 And in order to do that properly, you need to study up, and learn all of the tricks in *Innistrad*.
 
-![](http://media.wizards.com/images/magic/daily/li/li164_curiosity.jpg)  
+![](https://i.ormos.uk/be/f1/bef128c8c13fdc70010534de7c15c8344071a8e8cf5d714788721c4834407ad6.jpg)
 
 To make this process easier for, I've put together a guide with a complete color-by-color breakdown, as well as a cheat sheet for what to think about depending on how much mana your opponent has open.
 
@@ -184,7 +184,7 @@ Blue is known for being one of the trickier colors, but in *Innistrad* Limited, 
 
 While you shouldn't jump through any hoops to play around [Frightful Delusion](https://web.archive.org/web/20111011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frightful+Delusion) if you haven't already seen your opponent cast one, if it seems like your opponent has gone out of his or her way to leave up ![2 generic mana](/assets/mana/colorless2.svg)![Blue mana](/assets/mana/blue.svg), and you have a reasonable spell to cast that will leave you with an extra mana left over, then you might as well respect the possibility that your opponent has [Frightful Delusion](https://web.archive.org/web/20111011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frightful+Delusion)s rather than watch one of your best spells get countered and another card hit the bin besides.
 
-![](http://media.wizards.com/images/magic/daily/li/li164_hysterical.jpg)  
+![](https://i.ormos.uk/6b/2b/6b2b324127caef23e8847c3a14807f4642bd1179e0fe34daf80a6d1a047d40bf.jpg)
 
 If you're not worried about getting your spell countered, and it doesn't seem like [Hysterical Blindness](https://web.archive.org/web/20111011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hysterical+Blindness) will do much, then you have nothing to worry about on your turn from an opponent who has only [Island](https://web.archive.org/web/20111011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s untapped.
 
@@ -249,7 +249,7 @@ I'm beginning to suspect that [Moonmist](https://web.archive.org/web/20111011000
 
 Note that once your opponent has several Werewolves on the board and a [Moonmist](https://web.archive.org/web/20111011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonmist) in hand, it will be tough for you to completely mitigate its effectiveness, so you should look for opportunities where you can get it out of your opponent's hand while enduring the least amount of pain possible.
 
-![](http://media.wizards.com/images/magic/daily/li/li164_moonmist.jpg)  
+![](https://i.ormos.uk/d0/f3/d0f3396c88e0da669895b704531255b9c18b38c73662f9464453b489990cc94e.jpg)
 
 Green doesn't have that many combat relevant tricks, but the ones that it does have are pretty good. [Ranger's Guile](https://web.archive.org/web/20111011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ranger%27s+Guile) can counter your removal spells, and [Spidery Grasp](https://web.archive.org/web/20111011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spidery+Grasp) allows green to mug creatures out of nowhere in much the same way that white can with [Rebuke](https://web.archive.org/web/20111011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rebuke) and [Village Bell-Ringer](https://web.archive.org/web/20111011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Village+Bell-Ringer)s.
 

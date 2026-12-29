@@ -54,7 +54,7 @@ render_recovery: []
 ---
 César Segovia made his international *Magic* debut at the 2016 World *Magic* Cup, where he and the rest of Team Panama made it into the Top 8. It's an auspicious start for a Pro Tour career, as the Top 8 finish earned Segovia and invite to his first Pro Tour.
 
-![](http://media.wizards.com/2016/events/2016wmc/t8_panama2.jpg)  
+![](https://i.ormos.uk/3b/13/3b13f7d0c807b9666cc3d2f61afd6befe228df38e963c09c0c8a748416c19d05.jpg)\
 *The Top 8 at last year's World* Magic *Cup was a historic one for Panama.* 
 
 Months later, Segovia is still thrilled by just how well Panama did at the World *Magic* Cup. It was the first time Panama had made Day Two of the prestigious tournament, and they leapfrogged that milestone to land squarely in the Top 8.

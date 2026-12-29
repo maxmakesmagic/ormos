@@ -64,7 +64,7 @@ He found Elizabeth Burton, the woman who rescued him as a baby, giving—and sti
 
 When Brandon and Elizabeth sat down for a Round 6 feature match at Pro Tour *Battle for Zendikar* in front of dozens of competitors and fans and tens of thousands more watching online, the *Magic* world found them.
 
-**![](http://media.wizards.com/2015/events/ptbfz/bestteam_theburtons_fm.jpg)**  
+**![](https://i.ormos.uk/b0/cc/b0ccd527febe84c4ada31a9699eeed23268b5b6d5244269af268cfc064a5f687.jpg)**\
 *Brandon and Elizabeth are a truly unique team at Magic tournaments. Brandon, who travels in a wheelchair, has trouble reaching the table when he plays, so Elizabeth acts as an extension of her son, placing the cards as Brandon announces his moves.*
 
 Brandon learned games from a young age; Elizabeth made sure of that. She taught him to play cribbage, and he began to learn other games on his own. Through the medical struggles that at times consumed their lives, through it all the Burtons played games together. It was an escape for them, a reprieve from waiting rooms and doctor's offices, an opportunity to lose themselves in the game. Brandon grew up on gaming, and it's a love he's never lost.
@@ -93,7 +93,7 @@ Brandon uses a wheelchair; physically reaching across the table to play cards is
 
 As she has been for his entire life, Elizabeth is there for Brandon. She doesn't understand any more than the barest basics of the game, but she's never far from Brandon's side, and in a field studded with superstar squads, no team stands higher than Brandon and Elizabeth. She draws the cards; he reads them.
 
-**![](http://media.wizards.com/2015/events/ptbfz/bestteam_brandon_fm.jpg)**  
+**![](https://i.ormos.uk/63/11/63113bf13f2101614b496ae50ece896750c917245088b3524d9380947ce5afe8.jpg)**\
 *He announces the play; she makes it happen.*
 
 "There was never a doubt," Elizabeth said simply. "If I can do something to help him, I will."
@@ -123,4 +123,4 @@ When she was told her son doesn't think of himself as anything special, Elizabet
 
 The world is listening now.
 
-**![](http://media.wizards.com/2015/events/ptbfz/bestteam_theburtons.jpg)**
+**![](https://i.ormos.uk/be/5a/be5abfbd92bd1684e9fce2e26063f2af631ebc5a6bc4e99686ee378bbb7fbdc6.jpg)**

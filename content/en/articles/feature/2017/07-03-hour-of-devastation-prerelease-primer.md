@@ -88,7 +88,7 @@ The time has come. The Second Sun has aligned. Nicol Bolas is here.
 
 And the plane of Amonkhet will never be the same.
 
-![Art by Raymond Swanland](http://media.wizards.com/2017/images/daily/tzCNMd5oQT.jpg)
+![Art by Raymond Swanland](https://i.ormos.uk/b7/13/b71320e8ec29884a27f867c84faeff5185d23c97ca9689f4c79e6f8b9577144d.jpg)
 
 Art by [Tyler Jacobson](https://web.archive.org/web/20170703000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler+Jacobson%22%5d)
 
@@ -136,23 +136,23 @@ You're all set! Now it's time to actually go and open up some of those cards!
 
 When you head into the Prerelease and sit down to play, you'll be handed this wonderful item! Check out the sweet deck box for this time around:
 
-![](http://media.wizards.com/2017/images/daily/RVC7uRgSPG.png)
+![](https://i.ormos.uk/76/63/7663d4f481ca4ac1bc637768671d3a99fa011fdfde9217d555bc8018e8c40870.png)
 
 Gorgeous! It's certainly befitting of your majesty.
 
 You'll find a couple things inside. For example, this lovely spindown D20:
 
-![](http://media.wizards.com/2017/images/daily/4WOuMWEA5S.png)
+![](https://i.ormos.uk/ed/f0/edf0d440ecb979e1a627ef6c27d823ce226989e711a7b0112bbc7f0f023ee6e9.png)
 
 And, very importantly, you'll also get one of these. It's time to unleash the five Hours!
 
-![](http://media.wizards.com/2017/images/daily/vkghgPYP3C.png)
+![](https://i.ormos.uk/69/d6/69d68852700b366ed7fcd92a61a0876e540a6230a9ebdd9e6388f4d107836987.png)
 
 Remember the Five Trials from *Amonkhet*? Well, now they're here in their twisted, Bolas forms: the cruel Five Hours! You can accomplish these over the course of the next few weeks. And just by playing in the event, you'll have already completed the Hour of Revelation!
 
 Complete these Hours, and you'll receive wonderful prizes befitting of a God-Pharaoh. Check these out:
 
-![](http://media.wizards.com/2017/images/daily/AaESOnMwQM.png)
+![](https://i.ormos.uk/a2/07/a20735d784b3434af6969524cafcfb734dc2027ae9ddd605fea3847348723182.png)
 
 And speaking of prizes, on top of all that gorgeous bounty, there are still matches to be played—and perhaps some booster packs to be won! So now it's time to turn our sights to the cards themselves.
 
@@ -196,7 +196,7 @@ A good "mana curve" of creatures is crucial to a successful Sealed Deck. You don
 *   5 mana: 1–3
 *   6+ mana: 0–2
 
-![](http://media.wizards.com/2017/images/daily/BB20170525_New-curve.png)
+![](https://i.ormos.uk/42/6d/426d9986c000ac3415657002bbf89e06a3ab4963545d9f7417e1dc219c756cea.png)
 
 That's far from a hard-and-fast rule, but it's a good place to start. Cull your creatures down to these numbers by choosing your favorites.
 

@@ -77,11 +77,11 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
-![](http://media.wizards.com/images/magic/daily/td/marduabzan.jpg)
+![](https://i.ormos.uk/15/69/15694df79ffb5b057e2af35ccf60c9c5148bbf09a3a2876377ec15394f0f636b.jpg)
 
 As part of doing my set reviews for *Khans of Tarkir* (you can find the most recent ones [here](http://www.channelfireball.com/articles/khans-of-tarkir-constructed-review-mardu-and-red/)), I've gotten to take a look at every card in the set with an eye to Constructed. Most importantly, I've considered what impact they will have on Standard, and started to think about what decks might make up the metagame. Given that Khans is a clan-based set (even the name gives it away), I figure a good way to start is by looking at what each clan is doing and what I'm interested in building from each one. Note that I'm not claiming this is the *best* deck from each clan, but it's the deck that I find most interesting and that I think represents the clan well.
 
-![](http://media.wizards.com/images/magic/daily/td/clanheader_short_abzan_sp.jpg)
+![](https://i.ormos.uk/c7/95/c7953764a244ddcf14af60982162807171c34bb1b93b018a194136134b3025fa.jpg)
 
 Abzan is the clan I've enjoyed playing with the most, and I picked it for both the Prerelease flights I played in. I played with a lot of [Loxodon Hierarch](https://web.archive.org/web/20140926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Hierarch)s at a lot of Pro Tours, so it's no surprise that I naturally gravitate toward [Siege Rhino](https://web.archive.org/web/20140926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) (which actually was my promo rare for one of the flights).
 
@@ -158,7 +158,7 @@ As with most Abzan decks, this at least starts very close to where the deck Patr
 
 The disruption of [Thoughtseize](https://web.archive.org/web/20140926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) + removal + good blockers should let you survive just about anything, and that combination does wonders in clearing the path for your Rhinos, Lions, and Planeswalkers to eventually finish your opponent. [Abzan Charm](https://web.archive.org/web/20140926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) is fantastic here, as it kills problematic creatures, draws cards, and even lets your Coursers attack into your opponent's with no fear. This is the kind of deck that wants that card more than most, and it's no coincidence that [Abzan Charm](https://web.archive.org/web/20140926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) is perfect for the quintessential Abzan deck.
 
-![](http://media.wizards.com/images/magic/daily/td/clanheader_short_jeskai_en.jpg)
+![](https://i.ormos.uk/b0/a8/b0a836628e176d7f961c979ad540fbbebd2021b1cc44ad9ff688cfe2a3747eb2.jpg)
 
 Even though Jeskai is the blue clan, the prowess keyword makes it attack a little too much for my tastes. I want my blue cards to draw me more blue cards, not give my creatures +1/+1, but we have to play the hand we're dealt.
 
@@ -223,7 +223,7 @@ Between [Jeskai Charm](https://web.archive.org/web/20140926000000/https://gather
 
 On the other side of the spectrum from [Monastery Swiftspear](https://web.archive.org/web/20140926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) we have [Pearl Lake Ancient](https://web.archive.org/web/20140926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pearl+Lake+Ancient), which I haven't been able to find a great home for yet. I suspect there will be one, and only mention it because of (a) how cool the card is and (b) how ridiculous it is that it has prowess. It's just an absurdly funny thing to have on the card, as it really doesn't impact its power level much at all. It does tie it to the Jeskai clan, and that is what I assume the main purpose is, but in terms of actual gameplay it really doesn't do much.
 
-![](http://media.wizards.com/images/magic/daily/td/clanheader_short_sultai_en.jpg)
+![](https://i.ormos.uk/86/f9/86f9eb998c5502814c5e38ec9a362a297ba4c961b7243d706cea826f75ba343c.jpg)
 
 If I had to pick one Sultai card, just one, there's no doubt in my mind which it would be. It isn't the khan (although Sidisi is very powerful), it isn't the Charm, and it isn't even [Villainous Wealth](https://web.archive.org/web/20140926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Villainous+Wealth), as sweet as that looks.
 
@@ -294,7 +294,7 @@ Speaking of delve cards, it isn't clear that [Murderous Cut](https://web.archive
 
 All this deck wants to do is not die, after which it will hopefully just cruise to victory. Trading cards until you draw some extras is a time-honored tradition, and while [Treasure Cruise](https://web.archive.org/web/20140926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) is most certainly not [Sphinx's Revelation](https://web.archive.org/web/20140926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation), it is at least efficient enough that you can cast Cruise and cast another relevant spell in the same turn pretty easily. Casting a turn-five or -six Cruise is a real possibility. And if you have an early Sidisi, the Cruise may even cost one mana, at which point you are almost assuredly ahead of your opponent. There are a variety of ways this deck could try and end the game, so I wouldn't be surprised if that part of the deck changes frequently. I started with [Prognostic Sphinx](https://web.archive.org/web/20140926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prognostic+Sphinx), [Hornet Queen](https://web.archive.org/web/20140926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen), and [Sagu Mauler](https://web.archive.org/web/20140926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sagu+Mauler) because of their resilience, but the raw power of Polukranos might be what the deck is actually looking for.
 
-![](http://media.wizards.com/images/magic/daily/td/clanheader_short_mardu_pt.jpg)
+![](https://i.ormos.uk/4d/89/4d89e793766a0dd89d301aede80e05381ade481d839bc6727211c5e2f626dc1e.jpg)
 
 Despite Sultai being the black-based clan, Mardu has a very strong black deck in the works, as [Bloodsoaked Champion](https://web.archive.org/web/20140926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386494) is the stuff engines are made of. All Mardu wants to do is attack, which is somewhat at odds with the whole "being three colors" thing. The cards you get from the third color are powerful enough to justify the mana costs. Or at least they seem to be, initially.
 
@@ -360,7 +360,7 @@ This deck has a surprising amount of card advantage, and between [Mardu Skullhun
 
 [Anger of the Gods](https://web.archive.org/web/20140926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger+of+the+Gods) is probably the most annoying card for this deck to face, but [Mardu Ascendancy](https://web.archive.org/web/20140926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Ascendancy) can solve that problem, and this deck could easily play more of them if that's what the metagame called for.
 
-![](http://media.wizards.com/images/magic/daily/td/clanheader_short_temur_it.jpg)
+![](https://i.ormos.uk/f6/f3/f6f3279c08e5035d59e43f814ebb2cc2527c94d44fc37e88cb8c485b8e4116d7.jpg)
 
 Temur is another clan that has many faces, all of them roaring. For this particular representation, I'm going to pick up where I left off a couple weeks ago, and continue tinkering with green devotion. I'm just a sucker for casting [Chord of Calling](https://web.archive.org/web/20140926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling) and I can't really resist the opportunity to try it in a new format.
 

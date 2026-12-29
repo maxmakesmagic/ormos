@@ -60,7 +60,7 @@ Now that *Theros* is fully released, including [**Magic Online**](https://web.ar
 
 I do enjoy going to [Friday Night **Magic**](https://web.archive.org/web/20131009000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=events/magic/fnm) still, as much for the social interaction as for the **Magic** itself. I won't be going this week, as I am underway to Dublin to cover [Pro Tour *Theros*](https://web.archive.org/web/20131009000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/theros13)! I hope you will join the coverage team and me as we bring you all of the draft action your Limited-minded heart can handle.
 
-![](http://media.wizards.com/images/magic/daily/li/li268_pttheros.jpg)
+![](https://i.ormos.uk/61/e6/61e6160c3e74b2d8a22796ee57e0404c7a211d840dca6e802f97aafaced5c96d.jpg)
 
 Speaking of *Theros* at the Pro Tour, what will the pros expect to see there? What are their game plans going to be going in to the Draft portions of the tournament?
 
@@ -70,7 +70,7 @@ While I don't know the specific answers to those questions, I wanted to take thi
 
 I'll start off on a semi-depressing note: The Gods are kind of not great.
 
-![](http://media.wizards.com/images/magic/daily/ct/ct265_eegads.jpg)
+![](https://i.ormos.uk/b0/12/b012f770e1c4c7689f477f79e3e3ca1aab9e1054140d740a02bc999d15916034.jpg)
 
 I mentioned this in [last week's column about enchantments](/en/articles/limitedinformation/2013/10-02-enchantment-evolution) , and after seeing even more of them, I haven't seen anything to change my view.
 
@@ -92,7 +92,7 @@ The [Emissary cycle of uncommons](https://web.archive.org/web/20131009000000/htt
 
 These have been my two favorite Emissarys. They also pair together quite nicely if you are lucky enough to find yourself with both of them on the battlefield simultaneously. If you are in a traditional two-color deck, it's pack three, and you open [Heliod, God of the Sun](https://web.archive.org/web/20131009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heliod%2C+God+of+the+Sun) and [Heliod's Emissary](https://web.archive.org/web/20131009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heliod%27s+Emissary), which do you take?
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heliod%2C+God+of+the+Sun"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Heliod%2C+God+of+the+Sun"></a></div></div></td>&#10;			<td><img src="http://media.wizards.com/images/magic/daily/li/li268_questionsmark.jpg"></td>&#10;			<td><div><div><a href="https://web.archive.org/web/20131009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heliod%27s+Emissary"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Heliod%27s+Emissary"></a></div></div></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heliod%2C+God+of+the+Sun"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Heliod%2C+God+of+the+Sun"></a></div></div></td>&#10;			<td><img src="https://i.ormos.uk/54/c9/54c9b18f9578b5dbd4d73adac096eb07b7fb151c101256c322ad6e3261e0f1cb.jpg"></td>&#10;			<td><div><div><a href="https://web.archive.org/web/20131009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heliod%27s+Emissary"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Heliod%27s+Emissary"></a></div></div></td>&#10;		</tr></tbody></table>
 
  
 
@@ -138,7 +138,7 @@ This is a one-two punch to be feared.
 
 **Removal**
 
-![](http://media.wizards.com/images/magic/daily/li/li268_removal.jpg)
+![](https://i.ormos.uk/7b/9b/7b9bf91f9e124f5d302933eb3fec42b070c1bad903b6f55c1e539a3258213aaa.jpg)
 
 Black is rarely short on removal in Limited, and *Theros* is no exception. [Lash of the Whip](https://web.archive.org/web/20131009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lash+of+the+Whip) is a bit expensive, but it's an instant and kills many of the worrisome threats. [Pharika's Cure](https://web.archive.org/web/20131009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pharika%27s+Cure) is cheap and easy to cast in mono-black. It not only stocks the life total a bit, but kills most early attackers. [Sip of Hemlock](https://web.archive.org/web/20131009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sip+of+Hemlock) is clunky but can kill almost anything and helps chip away at the opponent's life total.
 
@@ -146,7 +146,7 @@ Black is rarely short on removal in Limited, and *Theros* is no exception. [Lash
 
 **Role Players**
 
-![](http://media.wizards.com/images/magic/daily/li/li268_roleplayers.jpg)
+![](https://i.ormos.uk/69/a9/69a9e27932b3f61acd65323e7d96d334e464d2ea612fa655438fffe1e6f1b809.jpg)
 
 The name of the game is staying alive while adding devotion to the board. Small deathtouch creatures like [Baleful Eidolon](https://web.archive.org/web/20131009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baleful+Eidolon), and big ones like [Keepsake Gorgon](https://web.archive.org/web/20131009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keepsake+Gorgon), go a long way to creating a stalled board state. Once the board is stalled, you simply keep deploying permanents until you find your [Gray Merchant of Asphodel](https://web.archive.org/web/20131009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel)s, and then start deploying those. The game will end soon after.
 
@@ -168,7 +168,7 @@ Yes, in fact, there is. Positioning yourself early in a draft to be a monocolore
 
 Speaking of playables, if you are going to try out mono-black, you have to be willing to run some stinkers in order to facilitate getting to the requisite number of playable cards.
 
-![](http://media.wizards.com/images/magic/daily/li/li268_stinkers.jpg)
+![](https://i.ormos.uk/f5/c1/f5c189618fe5e006f062cad687aca545b524d2617ee085ddc1bbb860257c196f.jpg)
 
 While none of these are outright garbage, they certainly aren't the cards you set out to play when you fire up a *Theros* draft. If you are going to be dedicated to the monocolored strategy, you will have to bend a bit and play some marginal—or even kind of bad—cards.
 
@@ -186,14 +186,14 @@ I'm anxious to find out what the pros do in Dublin, and I hope you will join me 
 
 [@Marshall\_LR](https://twitter.com/Marshall_LR)
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_PTPre_Details_Static.png)](https://web.archive.org/web/20131009000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/theros13)
+[![](https://i.ormos.uk/a2/62/a262cbd00ba6b4b1110837c9ce311f8c8ee2076427edd36e13a124c251c3b534.png)](https://web.archive.org/web/20131009000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/theros13)
 
  
 
  
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Marshall Sutcliffe](https://i.ormos.uk/5d/fa/5dfa5364ee6ac174ecd91416d0779c2fe37ab231ff2173a809334c164e876cad.jpg)**Marshall Sutcliffe**  
 [@Marshall\_LR](https://twitter.com/marshall_lr)  

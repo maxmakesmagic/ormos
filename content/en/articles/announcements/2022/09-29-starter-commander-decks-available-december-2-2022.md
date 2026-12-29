@@ -85,7 +85,7 @@ Isperia, Supreme Judge
 
  
 
-![Starter Commander Deck First Flight (White-Blue)](https://media.wizards.com/2022/images/daily/en_B6RseLucv8.png)
+![Starter Commander Deck First Flight (White-Blue)](https://i.ormos.uk/4a/56/4a561d89c3b88730283ceee31b17d31082edcb1abd7427d8515880edda1dd8dc.png)
 
 Starter Commander Deck First Flight (White-Blue)
 
@@ -95,7 +95,7 @@ Gisa and Geralf
 
  
 
-![Starter Commander Deck Grave Danger (Blue-Black)](https://media.wizards.com/2022/images/daily/en_7LLXDx7QhX.png)
+![Starter Commander Deck Grave Danger (Blue-Black)](https://i.ormos.uk/e2/af/e2afdcb583a9c2572bec82a4b00a9dfecadb40e5f1580f0e0ca50b3720212397.png)
 
 Starter Commander Deck Grave Danger (Blue-Black)
 
@@ -105,7 +105,7 @@ Kardur, Doomscourge
 
  
 
-![Starter Commander Deck Chaos Incarnate (Black-Red)](https://media.wizards.com/2022/images/daily/en_FL4rzCU7xI.png)
+![Starter Commander Deck Chaos Incarnate (Black-Red)](https://i.ormos.uk/26/1b/261bf98fe59ed3df02febe09ff9aa3ad8769e35ac67373ffc63d3a3bc6f5b69c.png)
 
 Starter Commander Deck Chaos Incarnate (Black-Red)
 
@@ -115,7 +115,7 @@ Atarka, World Render
 
  
 
-![Starter Commander Deck Draconic Destruction (Red-Green)](https://media.wizards.com/2022/images/daily/en_xZhgmdmlpw.png)
+![Starter Commander Deck Draconic Destruction (Red-Green)](https://i.ormos.uk/d0/ac/d0acf3b05ca559e6ad6578f9922c9566dd4d5c76b11576fb94cede344275aa35.png)
 
 Starter Commander Deck Draconic Destruction (Red-Green)
 
@@ -125,7 +125,7 @@ Emmara, Soul of the Accord
 
  
 
-![Starter Commander Deck Token Triumph (Green-White)](https://media.wizards.com/2022/images/daily/en_29zF8UnI33.png)
+![Starter Commander Deck Token Triumph (Green-White)](https://i.ormos.uk/1e/c3/1ec35985ef92f27d0f3cd6f805973e087ba34d0de492edfa701fe0b475175825.png)
 
 Starter Commander Deck Token Triumph (Green-White)
 

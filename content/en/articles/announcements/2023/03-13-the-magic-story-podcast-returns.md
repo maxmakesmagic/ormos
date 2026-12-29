@@ -69,7 +69,7 @@ You may be familiar with *Magic: The Gathering*'s beautiful artwork and fun game
 
 But, with 30 years of *Magic*, where to begin? Cue the return of *The Magic Story Podcast*!
 
-[![Listen on Amazon Music](https://media.wizards.com/2023/images/daily/eruvb89dFIUYF69yu.png)](https://music.amazon.com/podcasts/a7d8e98a-e285-498e-a63d-00b670aa835b/the-magic-story-podcast?ref=dmm_art_us_tmsp) 
+[![Listen on Amazon Music](https://i.ormos.uk/d6/85/d685a135dc3bc66d9bf240cded911a12205bc6ec365d0fce9e27e67928ba5c09.png)](https://music.amazon.com/podcasts/a7d8e98a-e285-498e-a63d-00b670aa835b/the-magic-story-podcast?ref=dmm_art_us_tmsp)
 
 **What is *The Magic Story Podcast*?**
 

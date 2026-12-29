@@ -148,17 +148,17 @@ You're all set! Now it's time to actually go and open up some of those cards!
 
 When you head into the Prerelease and sit down to play, you'll be handed this wonderful item! Check out the sweet deck box we have in store for *Dominaria*:
 
-![deckbox](https://media.wizards.com/2018/images/daily/ndll2wZK1V.png)
+![deckbox](https://i.ormos.uk/14/0b/140b27d27d5701e10b0d130fd41fff49bf61a99222ccadb8c450dd4589e0c4a0.png)
 
 That makes a nice little memento for your travels to Dominaria. Oh, and you'll also find a couple other things inside!
 
 For example, this lovely Spindown D20:
 
-![D20](https://media.wizards.com/2018/images/daily/HSg9moQLhc.png)
+![D20](https://i.ormos.uk/b3/71/b371cbe4f6ac29aeee5ef9355d89d01184c8f0cafd48b6bde155419678b1eb87.png)
 
 You can expect an insert telling you a little about what's going on in *Dominaria*—and a little about building a Sealed deck, too:
 
-![insert](https://media.wizards.com/2018/images/daily/tfcKYLrUpU.jpg)
+![insert](https://i.ormos.uk/42/62/4262dd146e7060fe1e3a96f34bdfa3637c2a919e49f1da76fc659cbee7b69d6d.jpg)
 
 But most important of everything inside your Prerelease pack are the six booster packs that will give you the cards you need to build your Sealed deck, plus your shiny bonus Prerelease card. (Which could be any rare or mythic rare in the set!)
 
@@ -200,7 +200,7 @@ A good "mana curve" of creatures is crucial to a successful Sealed deck. You don
 *   5 mana 1–3
 *   6+ mana: 0–2
 
-![manacurve](https://media.wizards.com/2017/images/daily/BB20170525_New-curve.png)
+![manacurve](https://i.ormos.uk/42/6d/426d9986c000ac3415657002bbf89e06a3ab4963545d9f7417e1dc219c756cea.png)
 
 That's far from hard and fast, but it's a good place to start. Cull your creatures down to these numbers by choosing your favorites.
 

@@ -92,7 +92,7 @@ render_recovery:
 ---
 Last week was Feedback Week where, in case you missed it, Mark Rosewater [detailed](/en/articles/feature/2010/08-02-feedback-to-basics) just about every way to get in touch with those who make the game awesome and explore amazing parts of the community of **Magic** at large. I seriously recommend checking it out.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf103_stormtideLetter.jpg)  
+![](https://i.ormos.uk/23/1b/231b6953ef2560b766d9ba648a1f99c59094111df90b2ddfd334bfa8d1a4f925.jpg)
 
 However, this week is the week after Feedback Week—and feedback from you I have! [Setting it up two weeks ago](/en/articles/seriousfun/2010/07-27-construct-deconstruct), I asked you to help steer the direction of a [Standard](https://web.archive.org/web/20100810000000/http://archive.wizards.com/magic/magazine/article.aspx?x=judge/resources/sfrstandard) deck and a general [multiplayer](/en/articles/seriousfun/2010/07-20-two-opponents-one-deck) deck for my upcoming trip to [U.S. Nationals](https://web.archive.org/web/20100810000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/unitedstates). And before I forget, thank you to everyone who responded and voted.
 
@@ -175,7 +175,7 @@ Here are the things I don't like:
 
 I'll admit: I've been spoiled by the **Magic** of yesteryear. When I think of a one-blue-mana card draw and filtering spell I think of [Brainstorm](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm). When I think of one that costs four mana, [Fact or Fiction](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) comes to mind.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf103_better.jpg)  
+![](https://i.ormos.uk/cf/20/cf20bd9dcc79fe80e6f1e18d52aa80707f05a668d6b25a1f5c465a7192e8c5d7.jpg)
 
 We're getting ahead of ourselves though because first and foremost we have an important decision to make: will this deck be a [Quest for Ula's Temple](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quest+for+Ula%27s+Temple) deck or not?
 
@@ -186,7 +186,7 @@ I like [Quest for Ula's Temple](https://web.archive.org/web/20100810000000/https
 > *   You get to see what's on top of your library during your upkeep, whether you decide to reveal it or not (if it's a creature)
 > *   Once active you get to put a creature into play for free at the end of *every* turn, not just yours
 
-![](http://media.wizards.com/images/magic/daily/sf/sf103_temple.jpg)  
+![](https://i.ormos.uk/14/3c/143c976d1ae86332ea6bb33f9b74c1ccec78cc1ae92b28ceef38d0643172d793.jpg)
 
 If you've read some of what [The Ferrett](https://web.archive.org/web/20100810000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=The%20Ferrett) and [Anthony Alongi](https://web.archive.org/web/20100810000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Anthony%20Alongi) provided back through the years you'll agree that both of those features are pretty attractive for multiplayer games. Knowing what's coming up is great if you have ways to change that up, with cards like [Crystal Ball](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Ball) or [Scalding Tarn](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scalding+Tarn)—or take advantage of it, like with the namesake quest itself. Moreover, free creatures are amazing in more ways than one since:
 
@@ -233,7 +233,7 @@ To turn the quest on we'll have to play more creatures than our titanic heavy-hi
 > *   [Shriekmaw](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw) (both creature kill and a critter)
 > *   [Mulldrifter](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) (both creature and card draw)
 
-![](http://media.wizards.com/images/magic/daily/sf/sf103_2Cards1.jpg)  
+![](https://i.ormos.uk/43/5f/435f5ec69adfd6d617268c0134f61ccf8051144cd7dbd95a7ef1eecb12ab9554.jpg)
 
 Sorry, there are a lot of cool creatures out there. I want to make sure I'm hitting the trigger for quest counters so loading up on solid critters, and the card filtering to go with them, makes sense.
 
@@ -340,7 +340,7 @@ Kelly's [Fauna Shaman](https://web.archive.org/web/20100810000000/https://gather
  You's [Primeval Titan](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) + [Comet Storm](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Comet+Storm) 16.7%  
  Siira's Esper Control 15.7%
 
-![](http://media.wizards.com/images/magic/daily/sf/sf103_fauna.jpg)  
+![](https://i.ormos.uk/ba/e6/bae60f7e384455ee8588d1c1d46052b3bcead59c60db7503de2ec89966514e6e.jpg)
 
 This was a very close spread and, as promised, is the bad news counterpart: I don't get to use my [Frost Titan](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Titan)s (yet!). For a reminder, here's what the [Fauna Shaman](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fauna+Shaman) Toolbox is all about:
 
@@ -521,7 +521,7 @@ For the toolbox, [Fauna Shaman](https://web.archive.org/web/20100810000000/https
 
 [Sylvan Ranger](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Ranger) and the [Borderland Ranger](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borderland+Ranger) cousin ensure you're always getting a land for our [Bloodghast](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodghast)s while [Mortician Beetle](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortician+Beetle) rides along for the fun sacrifice effects. The real kicker to all this is [Fling](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling) which, thanks to the overload of creatures, will allow a [Bloodthrone Vampire](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodthrone+Vampire) to get big in a hurry—enough to hopefully finish the job.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf103_fling.jpg)  
+![](https://i.ormos.uk/93/a9/93a99cd5d9d3e309712f1017be2c5d99a4c0e2fd981a0f9949c0bd1efe3e40c8.jpg)
 
 The sideboard is a collection of useful changes:
 

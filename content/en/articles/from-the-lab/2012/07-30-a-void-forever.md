@@ -93,7 +93,7 @@ Infinite Rhinos
 
 In returning to [Infinite Reflection](https://web.archive.org/web/20120730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infinite+Reflection), it's worth it to take a quick scan over the card and remember what shenanigans to actualize with it. While turning all of your creatures into a copy of another is quite exciting, it's also beneficial to recognize that [Infinite Reflection](https://web.archive.org/web/20120730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infinite+Reflection) is a blue permanent. Why? Because of the exciting Reflective potential of everyone's favorite Rhino Soldier, [Mirror-Sigil Sergeant](https://web.archive.org/web/20120730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror-Sigil+Sergeant).
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl206_infiniterhinos.jpg)  
+![](https://i.ormos.uk/6d/a1/6da17649f782be2c3f0fffcd34aafd72c7f597a2335fa97129e5f559554fecf2.jpg)
 
 Timothy Mellors emailed me about the idea, and included his take on it in sixty-card form. His deck was a green-white-blue concoction that used creature mana ramp to land its six-drops quickly, with [Doubling Season](https://web.archive.org/web/20120730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season) perhaps injecting some crazy.
 
@@ -235,7 +235,7 @@ Will's email ended with some scattered musings on [Infinite Reflection](https://
 
 > Other ideas: put it on a [Shivan Hellkite](https://web.archive.org/web/20120730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Hellkite) and use [Phyrexian Altar](https://web.archive.org/web/20120730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Altar) plus two copies of [Bladewing's Thrall](https://web.archive.org/web/20120730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bladewing%27s+Thrall+) to generate infinite mana, which you can then feed into the Hellkite for infinite damage; turn an entire army into copies of [Flayer of the Hatebound](https://web.archive.org/web/20120730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flayer+of+the+Hatebound), and use a sacrifice outlet to blow up the world; fill your graveyard with small creatures and turn them all into [Sun Titan](https://web.archive.org/web/20120730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Titan)s; use a Reflected [Stormfront Riders](https://web.archive.org/web/20120730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormfront+Riders) plus a zero-cost creature to generate infinite Soldier tokens; put it on [Mystic Snake](https://web.archive.org/web/20120730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake) or [Draining Whelk](https://web.archive.org/web/20120730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draining+Whelk) and play with a bunch of flash creatures...
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl206_essenceharvest.jpg)
+![](https://i.ormos.uk/d8/0f/d80f668227cf31670d79c587038d4fd35beec1fc0b60edef1087e91a8072cbf4.jpg)
 
 [Essence Harvest](https://web.archive.org/web/20120730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Harvest) | Art by [Daarken](https://web.archive.org/web/20120730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Daarken%22%5D)
 

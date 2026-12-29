@@ -74,7 +74,7 @@ Welcome to the *Legendary Cube*! My name is Adam Prosak, a developer in *Magic* 
 
 Today, I'll be telling you about our new *Legendary Cube*, which will be available on *Magic Online* between November 18 and December 9.
 
-[![](http://media.wizards.com/2015/images/daily/Download_MTGO-Button_WOL.png)](https://web.archive.org/web/20151109000000/http://magic.wizards.com/node/823031)
+[![](https://i.ormos.uk/c0/07/c00718764ccc496204d22807328295b1d1600fb2b07494fba507269b2a99d425.png)](https://web.archive.org/web/20151109000000/http://magic.wizards.com/node/823031)
 
 # What is a cube?
 

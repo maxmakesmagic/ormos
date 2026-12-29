@@ -73,7 +73,7 @@ render_recovery:
 ---
 Welcome back to Perilous Research, DailyMTG.com's exclusive **Magic Online** column. This week, we're going to be taking a look at the decks that are performing well in *Return to Ravnica* Block Constructed Daily and Premier Events on [**Magic Online**](https://web.archive.org/web/20130529000000/http://archive.wizards.com/Magic/Digital/MagicOnline.aspx?x=mtg/digital/magiconline/download). Last time [we visited the Block Constructed format](/en/articles/perilous-research/2013/05-16-running-the-maze) was prior to [Pro Tour *Dragon's Maze*](/en/events/2013/ptdgm13/voice-raises-wescoe-above-all-at-pro-tour). Since then, the format has shaken off the weakest links and we've been given a clear picture of the where things are headed. 
 
-![](http://media.wizards.com/images/magic/daily/pr/pr249_scionofvitughazi.jpg)
+![](https://i.ormos.uk/68/71/68718c6f1dbe192c93a298d2c1c3e88004373dd76570c29f0b3df1cef460979f.jpg)
 
 [Scion of Vitu-Ghazi](https://web.archive.org/web/20130529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scion+of+Vitu-Ghazi) | Art by [Willian Murai](https://web.archive.org/web/20130529000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Willian%20Murai%22%5D)
 
@@ -599,11 +599,11 @@ Next week, I'll be back with more adventures in the world of **Magic Online**. B
 
 Knowledge is Power!
 
-![](http://media.wizards.com/images/magic/daily/footers/MMA/MMA_Footer_Top_01.jpg)[![](http://media.wizards.com/images/magic/daily/footers/MMA/MMA_Footer_Left_Button_02_Static.jpg)](https://web.archive.org/web/20130529000000/http://magic.wizards.com/Magic/tcg/productarticle.aspx?x=mtg/tcg/modernmasters/productinfo)[![](http://media.wizards.com/images/magic/daily/footers/MMA/MMA_Footer_Right_Button_03_Static.jpg)](https://web.archive.org/web/20130529000000/http://magic.wizards.com/Magic/tcg/article.aspx?x=mtg/tcg/modernmasters/cig)  
+![](https://i.ormos.uk/07/13/07132f8d9ea691fde05e8fa3086df1a0249f6d72ccc05bbed41a6ea557e9117b.jpg)[![](https://i.ormos.uk/0a/4e/0a4e62213e24c5563cfb36f845cf4d5b0738c7460b18312ca92cc8de66b2fdd7.jpg)](https://web.archive.org/web/20130529000000/http://magic.wizards.com/Magic/tcg/productarticle.aspx?x=mtg/tcg/modernmasters/productinfo)[![](https://i.ormos.uk/ec/cd/eccdde9a97eacb1c17f844e2505b51517d54e05ce8525c96accc375059021fb1.jpg)](https://web.archive.org/web/20130529000000/http://magic.wizards.com/Magic/tcg/article.aspx?x=mtg/tcg/modernmasters/cig)
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/dimir_02.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/62/c9/62c9af2ba581b4594537f09aff8562993e9cbef1017b282e20d1f630e7ee2399.jpg)
 
 ![Jacob Van Lunen](https://i.ormos.uk/54/9e/549e26b03375f4b842a8bf732cc31692913f4823ba7e6cc3a920b94771479532.jpg)**Jacob Van Lunen**  
 [@JVLTMS](https://twitter.com/JVLTMS)  

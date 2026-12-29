@@ -54,7 +54,7 @@ Starting off with the United States, 295 players showed up to try and earn one o
 
 The Top 8, however, did feature a few recognizable names, including Grand Prix Louisville 2013 semifinalist Andrew Baeckstrom.
 
-![](http://media.wizards.com/images/magic/daily/op/2014/op20140903_baekstrom.jpg)  
+![](https://i.ormos.uk/01/c5/01c53c7d05808c4b5c4e744388f06bc9b0436819704a40648c60316ae5ff6339.jpg)\
 *Andrew Baeckstrom*
 
 In fact, it was Baeckstrom who was able to emerge triumphant with Mono-Blue Devotion at the end of the weekend, overcoming Matt Hoey's White-Black Midrange in two games. The match was clinched with the overwhelmingly powerful [Domestication](https://web.archive.org/web/20140903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domestication), robbing Hoey of his [Nightveil Specter](https://web.archive.org/web/20140903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter) and sealing the deal.
@@ -67,7 +67,7 @@ One of the players competing in this event was 18th-ranked player Alexander Hayn
 
 Naturally, he made the Top 8. Like a master. Hayne played in the Top 8 alongside other recognizable faces, including Grand Prix Montreal 2014 Semifinalist Daniel Fournier.
 
-![](http://media.wizards.com/images/magic/daily/op/2014/op20140903_fournier.jpg)  
+![](https://i.ormos.uk/98/d7/98d7a2e05ce227fbdcd9d5b7e2a33d1728845fc1720c5b1df11385df9f7c6358.jpg)\
 *Daniel Fournier*
 
 Ultimately, it was Fournier who locked up his spot in the World *Magic* Cup last weekend with the increasingly popular Black-Green Midrange deck. The archetype combines [Pack Rat](https://web.archive.org/web/20140903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat) and the slew of good cards from Black Devotion and White-Black Midrange with the powerhouse [Nissa, Worldwaker](https://web.archive.org/web/20140903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Worldwaker) and some black-green gold cards like [Abrupt Decay](https://web.archive.org/web/20140903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay) and [Golgari Charm](https://web.archive.org/web/20140903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Charm).
@@ -76,7 +76,7 @@ Interested in the decklist? We will be bringing you Fournier's list along with t
 
 Meanwhile, outside of North America…
 
-![](http://media.wizards.com/images/magic/daily/op/2014/op20140903_janse.jpg)  
+![](https://i.ormos.uk/0d/b0/0db0de8feefb4e655be5664155452c518aee7a25bdba7601b6ea098b0b008bdc.jpg)\
 *Love Janse*
 
 Team Sweden just keeps getting better. Love Janse, 2010 World Championship semifinalist, will be joining Hall of Famer Olle Rade and [Pro Tour *Gatecrash*](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour) finalist Joel Larsson on a World *Magic* Cup team that is simply oozing with talent. After a heartbreaking 33rd-place finish outside of the Day One cut last year, it looks like Team Sweden is gearing up for some redemption in this year's big showdown.

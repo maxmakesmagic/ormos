@@ -58,7 +58,7 @@ To start his "retirement" off, in his first local-only Grand Prix, in Ottawa, he
 
 Maynard has only played in three premier events and he's already locked up Silver Pro status. Something he'd yet to achieve even at his previous height. Yeah, he's running pretty well.
 
-![](http://media.wizards.com/2015/events/ptfrf/maynard_feature_ptfrf.jpg)  
+![](https://i.ormos.uk/9f/f6/9ff6672a802aa91544eb8f7d8a292a6190e114e93dfcd07e7d4c6d772ee89b53.jpg)\
 *Longtime player Pascal Maynard has earned multiple Pro Tour invitations both through his newly granted Silver-status in the Pro Players Club as well as his incredibly sick three Grand Prix Top 8s in a row, with his last Top 8 resulting in a win.*
 
 Playing for ten years (since *Fifth Dawn*), this 21-year-old has aimed to make his mark in the game ever since watching Antoine Ruel win Pro Tour Los Angeles in 2005. He was going to *every* PTQ in Montreal for about five years. He started young. He's barely 21 and *Fifth Dawn* came out in 2004—*that* young.

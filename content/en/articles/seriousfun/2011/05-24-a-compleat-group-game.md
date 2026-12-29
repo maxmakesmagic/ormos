@@ -278,7 +278,7 @@ The only question that remained was "How would it do?"
 
 Staring down the familiar faces of Brendan, Mo, and Min—all grizzled veterans like me—I knew I would be in for a wild ride.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/sf/sf144_01.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Left to Right: Brendan, Mo, and Min</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/d0/c0/d0c048472d8720d423d4106fa4c141d7a9807c3e606b27515171825bef74655b.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Left to Right: Brendan, Mo, and Min</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -292,7 +292,7 @@ This time, however, was different.
 
 While I was playing first, Min had one of [those newfangled Chancellors](https://web.archive.org/web/20110524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&set=+[%22new%22]&name=+[chancellor]), specifically Chancellor of the Spires, and we all had to put the top seven cards from our library into our graveyard.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/sf/sf144_03.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The double Entomber Exarch and Noxious Revival that were in my opening hand didn't mind this.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/b1/43/b1437d5dde3dd327d648b4195c97a87a69034cfcf1aaa2ff8d095498b867625b.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The double Entomber Exarch and Noxious Revival that were in my opening hand didn't mind this.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -320,7 +320,7 @@ Brendan eventually found a frightening Phyrexian Swarmlord, and Mo immediately a
 
 After deploying the devastating artifact, I was able to cast my Apostle's Blessing (which knocked Min out from his last 2 life) and immediately rumbled into a Slash Panther, with the Extractor's trigger pointed at Brendan's Swarmlord. I was going for the throat and jockeying to begin closing the game out.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/sf/sf144_05.jpg">&#10;        </div>&#10;        <div>&#10;          <i>But mostly it just raged (against other player's creatures).</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/06/17/06175876a840b0c489f4e7c8108a8148618a2f322d0d40cfcf3b8364576befe2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>But mostly it just raged (against other player's creatures).</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -334,7 +334,7 @@ I attacked Mo with several dudes equally sized to his, only to watch Mo put Leec
 
 With all the ways to save the Swarmlord played out, Brendan ripped the top card he needed and finally delivered the coup de grace: a Parasitic Implant on Mo's Melira, Sylvok Outcast.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/sf/sf144_06.jpg">&#10;        </div>&#10;        <div>&#10;          <i>A gift from me to you, buddy.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/30/47/3047d643db333d2fb38ee7ca076c0f53075fbce8f7f37af6f01e588bb02a18a9.jpg">&#10;        </div>&#10;        <div>&#10;          <i>A gift from me to you, buddy.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -342,13 +342,13 @@ With Melira out of the way Brendan finagled some infect damage to me. Despite th
 
 And then attacked me with them.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/sf/sf144_07.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Go forth, my minions, and strike into the very heart of the enemy!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/d3/06/d306abf51f4fbbb7c07be5ecd2e666d473d377fa92630a194d1864633f85be52.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Go forth, my minions, and strike into the very heart of the enemy!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
 After I blocked as best I could, I thought I was going to go to eight poison counters and get one more turn to do *something*. But, alas, it was not to be.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/sf/sf144_08.jpg">&#10;        </div>&#10;        <div>&#10;          <i>I've got your 'Boosh!' right here!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/1f/4a/1f4a8446a9405fff27fb69ecb3399e360e61417ca7e1a369f8c68187e4ce992e.jpg">&#10;        </div>&#10;        <div>&#10;          <i>I've got your 'Boosh!' right here!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 

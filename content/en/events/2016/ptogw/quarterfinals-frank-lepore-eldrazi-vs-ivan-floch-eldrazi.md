@@ -75,7 +75,7 @@ Lepore—also playing an Eldrazi deck, but one centered more on Processors and S
 
 Floch also happens to be a veteran of the highest caliber, having already won a Pro Tour, a team World Championship, and a Grand Prix.
 
-![](http://media.wizards.com/2016/events/ptogw/qf_floch_lepore.jpg)  
+![](https://i.ormos.uk/e8/71/e871cf966f272fa8f783ed80127646d10eefc2331b94de1c476e9719ba58a2c6.jpg)\
 *Frank Lepore broke through to Sunday on his very first Pro Tour, facing down decorated Slovakian Ivan Floch in the quarterfinals.*
 
 On paper, Floch looks favored.
@@ -102,7 +102,7 @@ To add insult to injury, Floch had drawn his two [Wastes](https://web.archive.or
 
 The second game started much like the first for Floch, spotting a hand with no Eldrazi lands and no good early plays, while Lepore got to keep a semi-speculative hand that nonetheless held an [Eye of Ugin](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin), but no sources of colorless mana. Floch halted his mulligan slide at six, holding multiple copies of his key lands and enough action to get him started.
 
-![](http://media.wizards.com/2016/events/ptogw/qf_lepore.jpg)  
+![](https://i.ormos.uk/5b/29/5b29c28ab3dad36c3088e64edb61799240c8013e7020f22e5c499c5fcb7d4f71.jpg)\
 *Lepore was familiar with the Eldrazi mirrors at this point, poised and ready to execute his game plan.*
 
 Lepore struck first again, with a turn one [Eldrazi Mimic](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Mimic), but it was Floch who struck back harder, using [Thought-Knot Seer](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer) to strip Lepore's copy of the same card. He then followed up by using [Ghost Quarter](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter) to strip away Lepore's key [Eye of Ugin](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin). It was a sequence that set Lepore back significantly, virtually locking him out of the arms race.
@@ -123,7 +123,7 @@ But Floch didn't know the half of it.
 
 When Floch played a [Thought-Knot Seer](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer), he saw why Lepore had kept the hand. A trio of [Reality Smasher](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Smasher)s waited for Lepore to hit five mana and come pouring down on Floch. And hit five mana he did, despite his early mana problems. Smasher was one of the best cards in this matchup, and Floch was now facing the prospect of three of them.
 
-![](http://media.wizards.com/2016/events/ptogw/qf_floch.jpg)  
+![](https://i.ormos.uk/2b/7a/2b7a6136c0a5b7d68dd7b1ead66cb0c34eb40aef0ea070f7f1c7357f1cb21bba.jpg)\
 *Floch's recent years on the Pro Tour have been outstanding, with Pro Tour Oath of the Gatewatch being his third Top 8.*
 
 But instead, Lepore ripped a [Blight Herder](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blight+Herder), and brought along with it three Eldrazi Scions, making attacking a far, far more difficult prospect for Floch. Floch, in turn, answered with [Oblivion Sower](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Sower), looking to gum the board and overflow his mana. [Eye of Ugin](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin) and [Ghost Quarter](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter) helped, and suddenly the board looked pretty cluttered. A second [Oblivion Sower](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Sower) merely stacked the sides up even further.

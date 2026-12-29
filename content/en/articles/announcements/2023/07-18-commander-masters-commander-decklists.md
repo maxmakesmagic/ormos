@@ -87,19 +87,19 @@ render_recovery:
 ---
 [*Commander Masters*](https://web.archive.org/web/20230718000000/https://magic.wizards.com/en/products/commander-masters) hits stores worldwide on August 4, 2023. With it, we'll be releasing four new Commander decks, each one packed with brand-new cards, exciting reprints, and ten double-faced tokens to help you prepare for your next Commander game.
 
-![Eldrazi Unbound (Colorless) Commander Deck](https://media.wizards.com/2023/images/daily/en_4buU6m4ePLDx1.png)
+![Eldrazi Unbound (Colorless) Commander Deck](https://i.ormos.uk/0c/e0/0ce0d2cfd969f81299f0fb8de2b1469ca362b4bcc7c4bd584935d6b959ea23c4.png)
 
 Eldrazi Unbound (Colorless)
 
-![Enduring Enchantments (White-Black-Green) Commander Deck](https://media.wizards.com/2023/images/daily/en_ufKlOnpjR2Z91.png)
+![Enduring Enchantments (White-Black-Green) Commander Deck](https://i.ormos.uk/7d/5a/7d5a55c3aa1bdd3face97fe036cfaae333a96ba28abf56a0eb4de95263736dd6.png)
 
 Enduring Enchantments (White-Black-Green)
 
-![Planeswalker Party (Red-Blue-White) Commander Deck](https://media.wizards.com/2023/images/daily/en_rKJctoCmk2J61.png)
+![Planeswalker Party (Red-Blue-White) Commander Deck](https://i.ormos.uk/ab/15/ab15acdbca63b69a92e2fbc8640bf698fc21ff2909779a0eac1ceb6cb3aac613.png)
 
 Planeswalker Party (White-Blue-Red)
 
-![Sliver Swarm (Five-Color) Commander Deck](https://media.wizards.com/2023/images/daily/en_fm7THfx5eeoZ1.png)
+![Sliver Swarm (Five-Color) Commander Deck](https://i.ormos.uk/ea/27/ea27ebe23f3900058295e94ea5981b800e939414e520edfd2015f741cabd354b.png)
 
 Sliver Swarm (White-Blue-Black-Red-Green)
 

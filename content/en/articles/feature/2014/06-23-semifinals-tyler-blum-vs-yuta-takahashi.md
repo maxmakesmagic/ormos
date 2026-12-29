@@ -73,7 +73,7 @@ Both players are playing Black Devotion, no frills, bells, or whistles. Black De
 
 It may be hard to believe, but the first game of this Black Devotion mirror match was determined by none other than [Pack Rat](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat). On the play, Blum was able to get his Rat into play on the second turn, but Takahashi held the clutch [Devour Flesh](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devour+Flesh) to make sure that it never got to make a token. After untapping, Takahashi made a [Pack Rat](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat) of his own. Unfortunately for Blum, Takahashi's [Pack Rat](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat) was able to begin spawning, making a total of four tokens over the next few turns. Blum was able to get a second copy of his own into play very shortly after Takahashi's got online, but the damage was done. There are few cards in the game that are capable of snowballing out of control quite like [Pack Rat](https://web.archive.org/web/20140623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat), and Takahashi never relinquished the lead once he got it. 
 
-![](http://media.wizards.com/2014/events/gpchi14/sf_blum.jpg)
+![](https://i.ormos.uk/c2/c7/c2c7e11595c7a4c9a97e8e764f0fd301fb3cb02bec6d9d1c131e77c93678f924.jpg)
 
 *Tyler Blum* 
 

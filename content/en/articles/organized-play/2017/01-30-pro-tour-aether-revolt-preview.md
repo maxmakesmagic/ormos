@@ -74,7 +74,7 @@ Teams.
 
 Yep, Dublin plays host to the start of a new, marvelous adventure in the world of Pro *Magic*. Of course, there have always been teams in the game. Look back in the history books, and you'll find Pro Tour Champions like Phoenix Foundation or Team Von Dutch. Teams like USA, Japan, USA, the Netherlands, USA, Germany, USA, USA, USA, USA, and USA are among the national Team World Champions, while Chinese Taipei, France, Denmark, Italy, Greece—and not USA—have held the modern equivalent, the World *Magic* Cup. Each year we have several Team Grand Prix, where powerhouse trios of Hall of Famers routinely battle each other to a standstill in the late rounds, before Matt Nass, Sam Pardee, and Jacob Wilson take their next trophy shot. And, even away from the public-facing glare of the tournament tables, teams have been a fundamental part of the Pro Tour experience. Testing teams gather in secretive rooms around the host city, feverishly working out their Limited pick orders, the last three "flex" slots in their groundbreaking Standard deck, and how many sideboard cards Brian Kibler is going to have for the mirror match.
 
-![Negate](http://media.wizards.com/2017/images/daily/cardart_AER_Negate.jpg)
+![Negate](https://i.ormos.uk/1f/f6/1ff651eb0fee83d7dbaf6ac665c732b2be3616495e602f34fc790990ea37826f.jpg)
 
 [Negate](https://web.archive.org/web/20170130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) | Art by [Zack Stella](https://web.archive.org/web/20170130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zack+Stella%22%5d)
 
@@ -86,7 +86,7 @@ So just who are the supergroups, the underdogs, the overachievers, the do-it-for
 
 # ChannelFireball Fire
 
-![](http://media.wizards.com/2017/images/daily/OP20170130_CFF.png)
+![](https://i.ormos.uk/5a/ca/5acaaac3d66a72b1fd3251f77bb553e0452ed4ad3b43b9a9c1944cbce75d7a0e.png)
 
 **Pat Cox, Matt Nass, Martin Jůza, Josh Utter-Leyton, Corey Burkhart, and Paul Cheon**
 
@@ -94,7 +94,7 @@ This is one of the most interesting squads, and one I wish I had a crystal ball 
 
 # ChannelFireball Ice
 
-![](http://media.wizards.com/2017/images/daily/OP20170130_CFI.png)
+![](https://i.ormos.uk/f0/bc/f0bc4930dd625c3927b0d277d3518f33a6d9cd1a26918173d43f6671ff7c6c94.png)
 
 **Paulo Vitor Damo da Rosa, Mike Sigrist, Joel Larsson, Ben Stark, Ondřej Stráský, and Eric Froehlich**
 
@@ -102,7 +102,7 @@ This half of ChannelFireball doesn't need the crystal ball to look forward; it n
 
 # D3 Go!
 
-![](http://media.wizards.com/2017/images/daily/OP20170130_DG.png)
+![](https://i.ormos.uk/c9/e5/c9e5d0b21c6add71ef667b3e450354ff0f71824ccc1347ca41cb566c7bae275b.png)
 
 **Ben Rubin, Tom Martell, Matt Costa, Jelger Wiegersma, Shahar Shenhar, and Brock Parker**
 
@@ -110,7 +110,7 @@ If Matt Costa and Brock Parker are the weak links here, millions of us can go to
 
 # Dex Army
 
-![](http://media.wizards.com/2017/images/daily/OP20170130_DA.png)
+![](https://i.ormos.uk/2e/d0/2ed01f422c3e61245be2cbd52ed1c99c433fb097dc1cddcc6772036a3c255f82.png)
 
 **Willy Edel, Márcio Carvalho, Carlos Romão, Thiago Saporito, Luis Salvatto, and Antonio Del Moral León**
 
@@ -118,7 +118,7 @@ Away from North America, there are some awesome teams to get behind, and this is
 
 # Face to Face Games
 
-![](http://media.wizards.com/2017/images/daily/OP20170130_FF.png)
+![](https://i.ormos.uk/17/3d/173dddfa0f926f26245a694b5cadf3c5e355092127712363508cba5760799839.png)
 
 **Alexander Hayne, Sam Pardee, Steve Rubin, Jacob Wilson, Ivan Floch, and Oliver Tiu**
 
@@ -126,7 +126,7 @@ Given that all six of these players are well-known at both the Pro Tour and Gran
 
 # Genesis
 
-![](http://media.wizards.com/2017/images/daily/OP20170130_G.png)
+![](https://i.ormos.uk/d0/0f/d00f3f5324b0602f3db9e053a38479153650b3c92753b318defca177e85bf31e.png)
 
 **Brad Nelson, Lukas Blohon, Seth Manfield, Michael Majors, Martin Dang, and Martin Müller**
 
@@ -134,7 +134,7 @@ Outside the always-entertaining Brad Nelson, this is one of the least "showbiz" 
 
 # Hareruya
 
-![](http://media.wizards.com/2017/images/daily/OP20170130_H.png)
+![](https://i.ormos.uk/dd/1c/dd1c5656a16a083be123d899a499bd05652111ec9af2308a96e80ab3daabdcee.png)
 
 **Tomoharu Saito, Shuhei Nakamura, Yuta Takahashi, Jérémy Dezani, Oliver Polak-Rottmann, and Petr Sochůrek**
 
@@ -142,7 +142,7 @@ The best case: two of the best Japanese players of all time (former Players of t
 
 # Last Samurai
 
-![](http://media.wizards.com/2017/images/daily/OP20170130_LS.png)
+![](https://i.ormos.uk/d1/cd/d1cd7d803ee1152586ce81606de3922d4da24b130f5ff768e1bdd95f29198ce5.png)
 
 **Kenji Tsumura, Tsuyoshi Fujita, Masashi Oiso, Makihito Mihara, Kazayuki Takimura, and Ryoichi Tamada**
 
@@ -150,7 +150,7 @@ I got all this way without saying "all stars," but, seriously, how can you not r
 
 # Massdrop East
 
-![](http://media.wizards.com/2017/images/daily/OP20170130_ME.png)
+![](https://i.ormos.uk/73/a8/73a8f4632937f9d6f229e0572c1b012087f45933ee1944a8bd06cd43c085af7e.png)
 
 **Pascal Maynard, Jarvis Yu, Ricky Chin, Timothy Wu, Eric Severson, and Jon Stern**
 
@@ -160,7 +160,7 @@ There are two questions that need answering, however. First, how will the chemis
 
 # Massdrop West
 
-![](http://media.wizards.com/2017/images/daily/OP20170130_MW.png)
+![](https://i.ormos.uk/21/87/2187a6ef4ca86255873d81a38be29cd30cce80f800581b2409b36ceb3bb4d418.png)
 
 **Mark Jacobsen, Paul Dean, JC Tao, Ari Lax, Scott Lipp, and Ben Weitz**
 
@@ -168,7 +168,7 @@ Two Pro Tour Champions headline this branch of the artists formerly known as Eas
 
 # Mox Box Bowl
 
-![](http://media.wizards.com/2017/images/daily/OP20170130_MBB.png)
+![](https://i.ormos.uk/67/b7/67b756928421bd5a59366ee6995ed706847a0229344a597b499da154a6e2014c.png)
 
 **Ben Friedman, Alex Majlaton, Eugene Hwang, Rob Pisano, Brandon Fischer, and Paul Yeem**
 
@@ -176,7 +176,7 @@ This group will have a fantastic time. How could you not when Ben Friedman is in
 
 # MTG Mint Card
 
-![](http://media.wizards.com/2017/images/daily/OP20170130_MMC.png)
+![](https://i.ormos.uk/8c/87/8c8795bf968acc2626f8463bcf7938494442e7584463e9807e20b9604a25f81d.png)
 
 **Lee Shi Tian, Jason Chung, Hao-Shan Huang, Kelvin chew, Eduardo Sajgalik, and Sung Wook Nam**
 
@@ -184,7 +184,7 @@ This isn't the most star-studded of the APAC-based teams, but it's certainly hea
 
 # MUSASHI
 
-![](http://media.wizards.com/2017/images/daily/OP20170130_MU.png)
+![](https://i.ormos.uk/fe/83/fe830a744e8ff4e37258878718b5cd2542d108b350711f6f534d945c033c411f.png)
 
 **Kentaro Yamamoto, Yuuya Watanabe, Shota Yasooka, Ken Yukuhiro, Yuuki Ichikawa, and Teruya Kakumae**
 
@@ -192,7 +192,7 @@ This is where the rest of the Japanese big guns ended up, and it's an outstandin
 
 # Mutiny
 
-![](http://media.wizards.com/2017/images/daily/OP20170130_MY.png)
+![](https://i.ormos.uk/23/d8/23d8b5bc6da06f8d6b2aca4788d3d4b8e719e50638eec2f7544d5683cf50dc3d.png)
 
 **Sam Black, Justin Cohen, Gerry Thompson, David Ochoa, Matt Severa, and Josh Cho**
 
@@ -200,7 +200,7 @@ Heading for $500,000 in prize money, the deck building prowess of this group has
 
 # Puzzle Quest
 
-![](http://media.wizards.com/2017/images/daily/OP20170130_PQ.png)
+![](https://i.ormos.uk/2c/51/2c51d9a32a49a17dfa64a8eeaae75407ae602420e5f57308c1be83a9ac55f688.png)
 
 **Reid Duke, Owen Turtenwald, William Jensen, Jon Finkel, Andrew Cuneo, and Paul Rietzl**
 
@@ -208,7 +208,7 @@ The joy of alphabetical order means I've got almost to the bottom of my highligh
 
 # Top Level
 
-![](http://media.wizards.com/2017/images/daily/OP20170130_TL.png)
+![](https://i.ormos.uk/f1/1e/f11e2255be002d1fdcf88720244cd6cf1a0eb0e2092b1cfbbfb80194527e2bb6.png)
 
 **Craig Wescoe, Raphaël Lévy, Patrick Chapin, Brian Braun-Duin, Mike Hron, and Dan Lanthier**
 

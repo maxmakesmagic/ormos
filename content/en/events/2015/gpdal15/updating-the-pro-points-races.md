@@ -62,9 +62,9 @@ It was Hayne who blinked first, dropping his first round of the day and opening 
 
 But the wheels fell off the comeback train shortly after, with Maynard dropping two rounds to fall to four losses overall. That ended his chance of picking up the three points he needed to catch up, and it means Hayne — who missed last year’s World Championship on tiebreakers — will be the one who will compete at Worlds.
 
-**![](http://media.wizards.com/2015/events/gpdal15/gpdfw15_card-outside.jpg)**
+**![](https://i.ormos.uk/62/b2/62b2dc014fd5e87d0d16deb6a1c465a11e37c4505f02c98ce1247bebe4f01718.jpg)**
 
-**![](http://media.wizards.com/2015/events/gpdal15/gpdfw15_card-inside.jpg)**
+**![](https://i.ormos.uk/f9/cc/f9cc464787b90b4b1984ab592aa76f6dd69abd0fdd613abc526b583067c1379f.jpg)**
 
 **Speaking of the World Championship**
 

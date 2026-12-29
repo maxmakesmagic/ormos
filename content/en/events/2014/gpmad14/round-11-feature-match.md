@@ -80,7 +80,7 @@ Costa knew that his only way of winning this game was applying pressure again, s
 
 The second game, Costa decided to try his luck with the cards introduced from his sideboard. [Kor Firewalker](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Firewalker) applied pressure while Anteri again tried to buy himself some time with [Sakura-Tribe Elder](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder).
 
-![](http://media.wizards.com/2014/events/gpmad14/nuno-costa.jpg)
+![](https://i.ormos.uk/4c/ae/4cae788eb4ad8088fbdece8f98635ceefd39929781038f624e76a9a790f3af31.jpg)
 
 *Nuno Costa tried to up the ante in the second game!*
 
@@ -88,7 +88,7 @@ The following turns, Costa started a fruitless effort, looking for more aggresso
 
 The second [Sakura-Tribe Elder](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) provided Anteri with the sixth land and Costa was now on 15 life. A [Search for Tomorrow](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Tomorrow) was met with [Snapcaster Mage](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) that brought back [Remand](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand), so Costa now had a little more pressure on the field, but Anteri was still sitting on a double digit amount of life.
 
-![](http://media.wizards.com/2014/events/gpmad14/counter-war-2.jpg)
+![](https://i.ormos.uk/8e/7f/8e7fd30f7b56f8e07084cc674276f9afbb94ca63efb67c948935ea8f445251c6.jpg)
 
 *Both players emptied their hands after [Scapeshift](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) got cast!*
 

@@ -76,7 +76,7 @@ render_recovery:
 ---
 There's a ton of tools and tricks backed into *Battle for Zendikar*. [Last week's rundown of great things in the set](/en/articles/command-tower/2015/09-24-the-new-zendikar-toolkit) covered tools at a high level. Seeing all the potential waiting to be unlocked makes opening packs at the Prerelease events and first Friday Night *Magic* so exciting.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ-Hedron-Archive.jpg)
+![](https://i.ormos.uk/91/7d/917d458fef3739a6a4a213dcc23a78f6f1ddfe2e293bf199f53af671875cd73c.jpg)
 
 [Hedron Archive](https://web.archive.org/web/20151001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Archive) | Art by [Craig J Spearing](https://web.archive.org/web/20151001000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Craig+J+Spearing%22%5D)
 

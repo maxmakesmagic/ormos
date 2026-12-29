@@ -103,7 +103,7 @@ Tyvar Kell | Art by: [Chris Rallis](https://web.archive.org/web/20201214000000/h
 
 **CS**: Though Tyvar aligns himself with all elf-kind, his own lineage is that of a (green-aligned) Wood elf. Wood elves tend to have a more powerful and muscular build, and, obsessed like he is with heroism and renown, Tyvar has spent *a lot* of time training. That has made him pretty stacked, even for a Wood elf.
 
-![TBD](https://media.wizards.com/2020/images/daily/c4rd4r7_JgSM5IDTQw.jpg)
+![TBD](https://i.ormos.uk/92/43/9243fa0a22bce124368551d641396e4f1401216f203e70dbf63ce6f921bc20c4.jpg)
 
 [Wood Elves](https://web.archive.org/web/20201214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wood+Elves) | Art by: [Christopher Moeller](https://web.archive.org/web/20201214000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Christopher%20Moeller%22%5D)
 

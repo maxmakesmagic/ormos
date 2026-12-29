@@ -74,7 +74,7 @@ Hey, all! I'm Reggie, a designer for *Magic: The Gathering*. [*Innistrad: Midnig
 
 One of my favorite cards from *Shadows over Innistrad* was [Westvale Abbey](https://web.archive.org/web/20210907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Westvale+Abbey). I loved how well the card told a story, and it was awesome to create a giant Demon out of small creatures and tokens. I wanted to think up a card that could fill the same role in a deck but while telling a new story. The first thing my mind went to was the trope space of the haunted house that itself is the evil entity; creatures could go "missing" until the card transforms and the true threat is revealed: the living house! I excitedly scribbled down a first sketch of the idea:
 
-![Chicken Scratch Design](https://media.wizards.com/2021/images/daily/u27dhhwyef.jpg)
+![Chicken Scratch Design](https://i.ormos.uk/4a/14/4a14300a489698c76daa6f19ab7a828075fc08deaac2d9b0d851042126590648.jpg)
 
 And for those who can't read my chicken scratch:
 

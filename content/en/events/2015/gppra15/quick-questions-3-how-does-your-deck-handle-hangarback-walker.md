@@ -56,35 +56,35 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2015/events/gppra15/gppra15_qq_floch.jpg)  
+![](https://i.ormos.uk/d0/82/d08266b81661e5c8a70822f0d99ef71b3f1f42be80cd1c75dc13f51f63a2d6c1.jpg)\
 *Ivan Floch* 
 
 **Ivan Floch:** I'll just have to destroy it and then kill the tokens. That's why the card is so annoying. There's no other way around it for my deck. 
 
 * * *
 
-![](http://media.wizards.com/2015/events/gppra15/gppra15_qq_anteri.jpg)  
+![](https://i.ormos.uk/9d/6b/9d6b5fde586a6daafea07b1d3981a00547ab3c6801ef9cde326a13541ca6ba60.jpg)\
 *Fabrizio Anteri* 
 
 **Fabrizio Anteri:** With [Anafenza, the Foremost](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost), or just fight back with my own [Hangarback Walker](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker). 
 
 * * *
 
-![](http://media.wizards.com/2015/events/gppra15/gppra15_qq_severin.jpg)  
+![](https://i.ormos.uk/e6/9d/e69d973f3db77e15b90f95b95f4f81a39bbc15117d910d2eea9e6751fbb55436.jpg)\
 *Thoralf Severin* 
 
 **Thoralf Severin:** Well, I can counter it. And if it's small enough it doesn't harm you, and if it's big you can either destroy it and then sweep the board with a Wrath-effect. Or just chump it and ignore it. 
 
 * * *
 
-![](http://media.wizards.com/2015/events/gppra15/gppra15_qq_mengucci.jpg)  
+![](https://i.ormos.uk/a8/2b/a82b002d8d8962e3e4d01c4dd98874ba86f32753128eb4b64c031f86c9146a6a.jpg)\
 *Andrea Mengucci* 
 
 **Andrea Mengucci:** I have [Abzan Charm](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) and [Anafenza, the Foremost](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost). The key is to resolve Anafenza and kill [Hangerback Walker](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangerback+Walker) on the same turn. You don't tap out for it on turn three but wait until you have extra mana for something like [Dromoka's Command](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command). 
 
 * * *
 
-![](http://media.wizards.com/2015/events/gppra15/gppra15_qq_bonde.jpg)  
+![](https://i.ormos.uk/54/3b/543b7812c59c89b20ed51adfc136111aae2c14075314dfee898db9739b081895.jpg)\
 *Michael Bonde* 
 
 **Michael Bonde:** It can be a problem if I attack into it. But once I can create a boardstall it can grow as big as it wants, because I am just going to attack in the air. If my opponent then can't kill it himself it's not going to do anything.

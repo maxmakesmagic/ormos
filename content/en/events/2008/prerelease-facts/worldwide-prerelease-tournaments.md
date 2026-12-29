@@ -53,7 +53,7 @@ archive_source:
   sha256: 4e3d0c71c1e3b42dde7e21ab79a532e48e3a1acb37134628aa1cb74ee2a81b40
 render_recovery: []
 ---
-Activity ID: 1046508 Activity Name: TCG Prerelease facts Activity Group Name: Magic 2012 ![](http://media.wizards.com/images/magic/tcg/products/m14/headers/EN_M14_InsideHeader_PRE.jpg)
+Activity ID: 1046508 Activity Name: TCG Prerelease facts Activity Group Name: Magic 2012 ![](https://i.ormos.uk/8b/5f/8b5f2355129f6f6e8ae5c3962ab599895fae44b72462f786e799a832c4426ea8.jpg)
 
 <table><tbody><tr><td><table><tbody><tr><td></td></tr></tbody></table><h3>July 13–14, 2013</h3><div><div><img src="https://i.ormos.uk/69/d5/69d56ad790268c3ab95b60eacb7c21330a7da766f6810935c4d361cbe7073bd6.png"><p>Find a Prerelease Near You!</p></div><img src="https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png"></div></td></tr></tbody></table>
 

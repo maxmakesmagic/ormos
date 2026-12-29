@@ -60,7 +60,7 @@ His opponent, Meciek Berger from Poland, might not have the same experience on t
 
 I asked Berger why he'd chosen to run Infect.
 
-![](http://media.wizards.com/2016/events/gplil16/Thomas-Hendriks.jpg)
+![](https://i.ormos.uk/91/c7/91c73882304db9a6f27ed246a42ebc6c174869e25700ee6bfc05af3a2966a399.jpg)
 
 “Because I wanted a deck with Elves inside,” he told me, probably not entirely seriously.
 
@@ -110,7 +110,7 @@ Berger found another green source, or rather a [Windswept Heath](https://web.arc
 
 Turn three, further than we'd gotten in the first game, saw Hendriks play a [Godless Shrine](https://web.archive.org/web/20160828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godless+Shrine) untapped (10), but suspiciously do nothing with it before attacking with both Monks and the Nacatl. Berger decided not to take any chances and threw the Elf to the Cat. It was the correct call, as Hendriks had both [Lightning Bolt](https://web.archive.org/web/20160828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) and [Temur Battle Rage](https://web.archive.org/web/20160828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Battle+Rage) in hand. Hendriks was 1 damage short of killing Berger, so he aimed the Bolt at the Hierarch and still used the Battle Rage to leave Berger at 4 life with no creatures.
 
-![](http://media.wizards.com/2016/events/gplil16/Meciek-Berger.jpg)
+![](https://i.ormos.uk/73/3c/733cb1c324f5a6e3c5baf73b76876819c9e40086dd4584cfb06214d744f976ba.jpg)
 
 Berger drew, saw it wasn't going to help, and conceded.
 
@@ -146,6 +146,6 @@ Berger slammed the [Apostle's Blessing](https://web.archive.org/web/201608280000
 
 As Martin Dang had told me earlier in the tournament: Games involving [Death's Shadow](https://web.archive.org/web/20160828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow) Aggro might not last many turns, but a lot took place in those turns.
 
-![](http://media.wizards.com/2016/events/gplil16/Handshake.jpg)
+![](https://i.ormos.uk/49/96/499639735debe8a456fa2ac445bec6bc6e91857651ed4dff2b12cc546b09bb26.jpg)
 
 **Congratulations to Meciek Berger. He defeated Dutch Gold pro Thomas Hendriks 2-1 to become the champion of Grand Prix Lille 2016!**

@@ -157,7 +157,7 @@ A Sliver deck from today would be far more streamlined, but even this deck can g
 
 Speaking of [Sliver Queen](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen), I was reluctant to even include her in the deck. The mana fixing is only fine. I've used the nonbasic lands provided, but they are more representative of how good we have it now as opposed to useful cards. Taking a point of damage every time you tap a card for mana can become a real issue, and leaving the land tapped on the next turn is simply too significant a drawback. I focused mostly on [Rampant Growth](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth) and [Harrow](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harrow) as ways to get all five colors to cast [Sliver Queen](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen).
 
-![](http://media.wizards.com/2015/images/daily/cardart_SliverQueen.png)
+![](https://i.ormos.uk/9f/b1/9fb1e2673dd3d094ff2994e5650c868e3729ebc84b8b63e164315ec72fd251da.png)
 
 [Sliver Queen](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen) | Art by [Ron Spencer](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Ron+Spencer%22%5D)
 
@@ -232,7 +232,7 @@ With this deck, the idea is to get the Guerrillas out and attach an Aura to them
 
 Assuming you aren't ready to fire off a [Cataclysm](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cataclysm), the other creatures in the deck are there to hold the fort until you are. [Orim, Samite Healer](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orim%2C+Samite+Healer) makes all your creatures much tougher to kill. [Shaman en-Kor](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaman+en-Kor) and the [Mogg Maniac](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Maniac) work well together, dumping more damage onto the [Mogg Maniac](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Maniac) so the kickback is even worse than your opponents were expecting.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Cataclysm.jpg)
+![](https://i.ormos.uk/26/5e/265e5459f8de4f1c9ef0baec474adf6e0f92002b01d3efb8c75e15487e76a939.jpg)
 
 [Cataclysm](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cataclysm)  | Art by [Jim Nelson](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Jim+Nelson%22%5D)
 

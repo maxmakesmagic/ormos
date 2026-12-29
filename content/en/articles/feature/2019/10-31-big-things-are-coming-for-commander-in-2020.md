@@ -170,7 +170,7 @@ But those aren't the only preconstructed *Commander* decks you'll find on shelve
 
 # Zendikar Rising Commander Decks
 
-![Zendikar Rising Commander Expansion symbol](https://media.wizards.com/2019/images/daily/2h3fy9vnVZ.png)
+![Zendikar Rising Commander Expansion symbol](https://i.ormos.uk/22/10/2210ced62cd00ef5806b1c36f83b85ec6c3fc859b5cfe249223cf937d55e7d9c.png)
 
 So far, we've always done what I'll call "traditional" *Commander* decks. Big box, oversized card, and the "biodome" where all four or five decks are meant to play against one another.
 
@@ -192,7 +192,7 @@ Let's take a look at a brand-new product!
 
 # Commander Collection: Green
 
-![Commander Legends Expansion symbol](https://media.wizards.com/2019/images/daily/lhCC6zUonH.png)
+![Commander Legends Expansion symbol](https://i.ormos.uk/c8/63/c8632d42dd0fb4b274be8e2bb3c871cd0f2bff793811732ba49edd87cfad9464.png)
 
 Coming later in 2020 is something for Commander players that you'll only find in WPN stores: the Commander Collection!
 
@@ -200,13 +200,13 @@ These are eight reprint cards in a box, themed to a color. For this first one, w
 
 There's all new art on these cards, and one of my favorite parts is that many of the cards reference popular legends. For example, check out this piece of art:
 
-![Card Art 1](https://media.wizards.com/2019/images/daily/SBONU3uos6.jpg)
+![Card Art 1](https://i.ormos.uk/92/ba/92ba7d7d5cad29a20e658ae8e6aafb6eb55b5de91e13034005c500e1d274dfc2.jpg)
 
 On this spell (you'll have to take your own guesses as to which spell it is), you have [Yisan, the Wanderer Bard](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yisan%2C+the+Wanderer+Bard) casting it. You get another look at these popular characters. . .and they will be pretty fun to play alongside their legendary counterparts.
 
 Or take a look at this one:
 
-![Card Art 2](https://media.wizards.com/2019/images/daily/NH7lKBZYfJ.jpg)
+![Card Art 2](https://i.ormos.uk/fd/72/fd7215b93e4c996a434466d06aba86421d9a4fd31060532b54089cfb5cafd09a.jpg)
 
 This is a Kamigawa creature (here's a hint: the creature was not originally from Kamigawa), and if you look closely at its shape, you'll notice a subtle nod to [Azusa, Lost but Seeking](https://web.archive.org/web/20191031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azusa%2C+Lost+but+Seeking)'s headpiece.
 
@@ -226,7 +226,7 @@ So I'm thrilled to finally be able to tell you about. . .the *Commander Legends*
 
 # Commander Legends
 
-![CC1 Expansion symbol](https://media.wizards.com/2019/images/daily/mE6pdLhfni.png)
+![CC1 Expansion symbol](https://i.ormos.uk/13/9f/139f1a79950c08642eb1084daf5de4f1da0e72dbe54cc46872a6afd4286cd1e5.png)
 
 It's a full set for Commander players. It's Draft meets Commander. It's over 70 brand-new legends for you to build decks with.
 
@@ -240,13 +240,13 @@ These cards can be from anywhere in space and time in the Multiverse and are leg
 
 Normally we'd never show off anything from a set that's a year away. But with over 70 new legends. . .yeah, I think I can give you a taste. Check this one out:
 
-![Card Art 3](https://media.wizards.com/2019/images/daily/i65doa9lvH.jpg)
+![Card Art 3](https://i.ormos.uk/2a/da/2adad7b3c5c752ab6acd0f14b8f4cdb29fac8673ab4912c82556aac734a7ff26.jpg)
 
 Longtime players can probably make some guesses on this one. Or, okay, just listen to when I spilled the beans over on the Command Zone podcast. [Go watch it to see who it is!](https://www.youtube.com/embed/T1ncWcr7Pks)
 
 This next one might be a bit trickier, but it is a character you've seen before:
 
-![Card Art 4](https://media.wizards.com/2019/images/daily/ZxJB28vrrE.jpg)
+![Card Art 4](https://i.ormos.uk/16/ce/16ceb9de9e416e6f2d1cd9be1434bb476726800c1619fcf8fa4e76267af9d309.jpg)
 
 I'll leave this one to the Vorthoses to crack into. I know that I, for one, look forward to reading the Reddit thread. (The expansion code, by the way, is CMR.)
 

@@ -58,7 +58,7 @@ This is also Ivan Floch's first Pro Tour Top 8. With over 150 lifetime Pro Point
 
 These two met once already in the swiss, where Sperling won a very tight match. Would the results repeat?
 
-![](http://media.wizards.com/2014/events/ptm15/qf_floch_sperling.jpg)
+![](https://i.ormos.uk/9b/79/9b794706249dc54b3d0523b9f2cb3d52b918edd6841b0d6f0f5efba555797e8a.jpg)
 
 *Both Ivan Floch and Matthew Sperling broke through the swiss rounds into their first Pro Tour Top 8. Now, both are hungry for a win.*
 
@@ -82,7 +82,7 @@ After sideboarding, the match-up improves for Floch. [Dispel](https://web.archiv
 
 Both players kept their opening hands. [Young Pyromancer](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer) came down on turn two for Matt Sperling and he started applying early pressure on Floch with [Lightning Strike](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) in response to [Azorius Charm](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Charm), making an elemental token. Playing around [Syncopate](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate), Sperling recast [Young Pyromancer](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer) on the following turn and pecked away at Floch's life total with his elemental token. [Mutavault](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) dealt with Sperling's Elemental after being protected from [Lightning Strike](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) by [Syncopate](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate).
 
-![](http://media.wizards.com/2014/events/ptm15/IvanQuart.jpg)
+![](https://i.ormos.uk/8c/4e/8c4e247cbd3219db103be284300ca298e06ed26697375fe20fdb8184b15f6981.jpg)
 
 *Floch's sideboard is well equipped for dealing with burn spells.*
 

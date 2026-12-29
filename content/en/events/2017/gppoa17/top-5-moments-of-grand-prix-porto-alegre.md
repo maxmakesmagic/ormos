@@ -58,17 +58,17 @@ Grand Prix Porto Alegre might not have be the biggest Grand Prix ever but it was
 
 While the participants at Grand Prix Shizuoka were treated to a series of [Magic-themed educational classes](/en/events/2017/gpshi17/gp-shizuoka-2017-day-one-summary), the tournament goers here in Porto Alegre were invited to go on "[An Unexpected Journey](/en/events/2017/gppoa17/grand-prix-porto-alegre-2017-day-1-highlights)".
 
-![](http://media.wizards.com/2017/events/gppoa17/gpPortoAlegre2017_QuestYoutubers.jpg)  
+![](https://i.ormos.uk/dc/01/dc018868a8301cd6011ec50049205cd71abe78f157ced805b2479885bdfe96d4.jpg)\
 *The YouTubing Community of Brazil*
 
 The concept is that you're a planeswalker and you're roaming the world while unlocking achievements, gathering companions, seeking treasures and solving quests. It is the first time that anything like this has ever been organized at Premier Events, and the fact that it was spearheaded by a group of community-loving YouTubers makes it even more worthwhile of commendation.
 
-![](http://media.wizards.com/2017/events/gppoa17/gpPortoAlegre2017_EmiliaCupcake.jpg)  
+![](https://i.ormos.uk/16/cb/16cbfda2b292fe72b79e1d1b259d987640c03e6136f13bb9ded46fe393094d78.jpg)\
 *Emilia Aratanha and her Aether Cupcake*
 
 You don't necessarily need to be a prominent personality to move mountains. The power of one is not to be disregarded. Emilia Aratanha's inspiring story about how a lady forged lifelong relationships through Magic and cupcakes, is also featured over at the [Day 1 Highlights](/en/events/2017/gppoa17/grand-prix-porto-alegre-2017-day-1-highlights). It is also a story of how she found strength – through Magic – to deal with the adversities in her life, and how a close-knitted community can be so impactful to our lives.
 
-![](http://media.wizards.com/2017/events/gppoa17/gpPortoAlegre2017_TopMoment5C.jpg)  
+![](https://i.ormos.uk/47/08/4708467f97f9e80ec98b1d7645645608b2225648c18d28d2f29a6a69492f41a8.jpg)\
 *Giberto and William Bielenki, father and son against the world.*
 
 Gilberto and William Bielenki (father and son) were also in attendance and it is yet another example of how Magic can enhance relationships.
@@ -81,7 +81,7 @@ These human interest stories are the heart of soul of our robust Organized Play 
 
 Grand Prix Porto Alegre is also very special for another reason. This event marks the first time that live video coverage was being broadcast in the continent of South America, in addition to the usual text coverage.
 
-![](http://media.wizards.com/2017/events/gppoa17/gpPortoAlegre2017_TopMoment4.jpg)  
+![](https://i.ormos.uk/f2/e7/f2e77abcc03190cec3e1c23aa2c1be9ee1d23f35632a97a22af3bea78a296c2d.jpg)\
 *Hall of Famers Paulo Vitor Damo da Rosa and Willy Edel*
 
 Being stalwarts of the Brazilian community, Pro Tour Hall of Famers Paulo Vitor Damo da Rosa and Willy Edel have decided lend their expertise in this inaugural implementation. Even though what they do best is competing, sitting out once in a while to jointly produce over twenty four hours of media content – to the entire world, no less – seemed like a rather meaningful endeavor.
@@ -102,7 +102,7 @@ Thereafter, the community generally comes to a consensus on what the best decks 
 
 Collating results from from *Pro Tour Aether Revolt* all the way to this weekend, here are the archetypes which made the Top 8 at all Premier Events utilizing Standard (up to *Aether Revolt*):
 
-![](http://media.wizards.com/2017/events/gppoa17/gpPortoAlegre2017_TopMoment3.jpg)
+![](https://i.ormos.uk/3a/18/3a18a0f73b2c7832f7e259c67a4d74349ef5496880655921fdce4d58b2ab46cc.jpg)
 
 The trend is your friend and patterns don't lie.
 
@@ -130,7 +130,7 @@ And of course, he also came in 2nd place at Grand Prix Porto Alegre 2015, and 2n
 
 As soon as he finished his match, he rushed off to the airport to catch his flight back home, but not before grabbing a group photo with all his friends, his supporters, and [Progenitus](https://web.archive.org/web/20170320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Progenitus).
 
-![](http://media.wizards.com/2017/events/gppoa17/gpPortoAlegre2017_TopMoment2.jpg)
+![](https://i.ormos.uk/fe/c6/fec6d44b17060db9183df4b859bb4886e0f689e2f279ba6e004a14c6ebc0d7e5.jpg)
 
 **1\. Dynavolt Tower (and Longtusk Cub) Reigns Supreme**
 
@@ -146,7 +146,7 @@ Well, Fernando Silva decided he wanted to proved them wrong and...
 
 ...indeed he did!
 
-![](http://media.wizards.com/2017/events/gppoa17/gpPortoAlegre2017_TopMoment1A.jpg)
+![](https://i.ormos.uk/cb/2d/cb2db0f23bad3841bfe31118271e168558eb411a38e09445256b6b79ad053aae.jpg)
 
 Despite dropping the first game in the finals against Casatti, he managed to fight back in Game 2 by cleverly allowing two of Casatti's Vehicles to resolve, preferring to save his counterspells and removal to eliminate any potential pilots. With no creatures to crew either vehicle, that allowed Fernando Silva to retaliate with a 7/6 [Tireless Tracker](https://web.archive.org/web/20170320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker) against Casatti's empty board.
 
@@ -154,7 +154,7 @@ When it all boiled down to the last game, it was where the Temur Tower's transfo
 
 Expecting his Fatal Pushes to be sideboard out, an unchecked [Longtusk Cub](https://web.archive.org/web/20170320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longtusk+Cub) proved pivotal in helping Fernando Silva maintain control. A last-ditch effort [Archangel Avacyn](https://web.archive.org/web/20170320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn) from Casatti met with [Void Shatter](https://web.archive.org/web/20170320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Void+Shatter) and [Longtusk Cub](https://web.archive.org/web/20170320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longtusk+Cub) was able to go on the offensive. When Casatti extended his hand in defeat, Fernando Silva had a 10/10 [Longtusk Cub](https://web.archive.org/web/20170320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longtusk+Cub) on the battlefield.
 
-![](http://media.wizards.com/2017/events/gppoa17/gpPortoAlegre2017_TopMoment1B.jpg)
+![](https://i.ormos.uk/2f/f0/2ff0b6e1b8402595c28dd8ff04fac452939360e32af981ef8637c564766a70c0.jpg)
 
 Despite a lifetime of "I told you so's" coming their way, Fernando Silva's friends were overjoyed to watch him lift the trophy when all was said and done. This is also a story about how betting on yourself is the best wager you can make.
 

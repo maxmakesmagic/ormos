@@ -60,7 +60,7 @@ archive_source:
   sha256: 1910634fcabfedf9dcc1d353e8fe00fcfb2ba5e628024a4f11c654eeec83e584
 render_recovery: []
 ---
-![](https://media.wizards.com/2017/images/daily/A6mxTBArY7.png)
+![](https://i.ormos.uk/78/0a/780a8cea5be7b4fb473a625677d32499ae6a957d7784e1ad5b268f733747a6b2.png)
 
 **Pro Tour *Ixalan*!**
 

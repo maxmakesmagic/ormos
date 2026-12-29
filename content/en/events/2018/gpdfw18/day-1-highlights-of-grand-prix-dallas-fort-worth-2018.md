@@ -80,27 +80,27 @@ Today, players battled through nine rounds of Sealed. After the eighth round, on
 
 With new players, pros, and everyone in between making up the field here in Forth Worth, it's sure to be a tense and exciting weekend of *Magic*. Join us tomorrow at [twitch.tv/magic](http://twitch.tv/magic) to catch the end of the action!
 
-![](http://media.wizards.com/2018/events/gpdfw18/gpdfw18_d1h_undefeated.jpg)
+![](https://i.ormos.uk/0e/86/0e868571dfac059bed8ea32fcedab33b834218b516253cac6340a1bac7caf489.jpg)
 
 After Day 1 and nine rounds with their Sealed decks, five players led the pack with perfect records.
 
-![](http://media.wizards.com/2018/events/gpdfw18/gpdfw18_d1_tobey.jpg)
+![](https://i.ormos.uk/36/fc/36fcb46dd9f4e9bb79a1fcdf8eecc0e410977804b2d9220ce96c9bdcec70a192.jpg)
 
 Aaron Tobey, from Dallas, has been playing for fifteen years. In his green-white deck (splashing red), [Multani, Yavimaya's Avatar](https://web.archive.org/web/20180506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Multani%2C+Yavimaya%27s+Avatar), was an all-star. Though, putting [On Serra's Wings](https://web.archive.org/web/20180506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=On+Serra%27s+Wings) on a [Traxos, Scourge of Kroog](https://web.archive.org/web/20180506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traxos%2C+Scourge+of+Kroog) was also pretty great.
 
-![](http://media.wizards.com/2018/events/gpdfw18/gpdfw18_d1_kudva.jpg)
+![](https://i.ormos.uk/37/54/37546611d5128f899808b06d842bb610f91037bc5c329e407b9aa3df38d70719.jpg)
 
 For Vikram Kudva, from Seattle, the colorless Karn was an all-star in his all-but-red deck (and he could even board into red if he needed to). In Round 8, Kudva and his opponent had a stalled board flooded with creatures. Using Karn, Kudva was able to dig to the [Pierce the Sky](https://web.archive.org/web/20180506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pierce+the+Sky) he needed to kill his opponent's only flyer and then finish them off.
 
-![](http://media.wizards.com/2018/events/gpdfw18/gpdfw18_d1_stankey.jpg)
+![](https://i.ormos.uk/49/ac/49ac657c8279554f55a7c7dc61f2366eaa996b7a2072f672fd3d51f02d77e8b0.jpg)
 
 Matt Stankey, from Madison, has been playing since Revised, which was so long ago that neither of us could remember exactly how many years that is. Stankey had both a best card and a favorite card in his white-blue deck, the best being [In Bolas's Clutches](https://web.archive.org/web/20180506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=In+Bolas%27s+Clutches), and his favorite being [D'Avenant Trapper](https://web.archive.org/web/20180506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=D%27Avenant+Trapper).
 
-![](http://media.wizards.com/2018/events/gpdfw18/gpdfw18_d1_dobbin.jpg)
+![](https://i.ormos.uk/57/cd/57cd3dfbef0a7ea89a956cb2099fdefe0e09bbd7964de066de67a1f9bce76d7c.jpg)
 
 Jack Dobbin, from Chicago, spent his day destroying other players' copies of [In Bolas's Clutches](https://web.archive.org/web/20180506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=In+Bolas%27s+Clutches) with [Invoke the Divine](https://web.archive.org/web/20180506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invoke+the+Divine), his pick for best card in his white-black deck. Dobbin, who's been playing since 2002, spent the day evading Bolas, winning even through an opponent with two copies of the legendary enchantment.
 
-![](http://media.wizards.com/2018/events/gpdfw18/gpdfw18_d1_rubin.jpg)
+![](https://i.ormos.uk/4d/92/4d92399fc317c162586271765c960eac9ccece8262ce43bf32023fcb2f23f233.jpg)
 
 For Aaron Rubin, from Austin, [Demonlord Belzenlok](https://web.archive.org/web/20180506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonlord+Belzenlok) was far and away the best card in his white-black deck. Rubin's been playing for eleven years, but only starting getting competitive at GPs in the last year and a half. Today, in a single game, Belzenlok drew him a [Lyra Dawnbringer](https://web.archive.org/web/20180506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lyra+Dawnbringer), a [Shalai, Voice of Plenty](https://web.archive.org/web/20180506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shalai%2C+Voice+of+Plenty), and a [Caligo Skin Witch](https://web.archive.org/web/20180506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Caligo+Skin+Witch).
 
@@ -110,15 +110,15 @@ For some players, there's the thrill of competition and the drive to get on the 
 
 That's the case for the Harp family, who traveled to GP Dallas-Fort Worth from their home in Arkansas. Jeremy Harp played a little *Magic* in college, and then two years ago saw a Deck Builder's Toolkit at the store and got a pair for his kids for Christmas.
 
-![](http://media.wizards.com/2018/events/gpdfw18/gpdfw18_jeremyharp.jpg)
+![](https://i.ormos.uk/c7/88/c78881d9283892755be19a870db5f73448047be451e7a765745e1ea7bcb4592a.jpg)
 
 While he didn't realize it at the time, it was a fateful decision, because they've been playing non-stop since. While their interests otherwise diverge (Harrison, 12, is a book enthusiast, while Winston, 10, prefers sports), *Magic* is something that they can share and that brings them together.
 
-![](http://media.wizards.com/2018/events/gpdfw18/gpdfw18_winstonharp.jpg)
+![](https://i.ormos.uk/ef/f3/eff306921fe75e5aa2e5682f515c06ae5cd706f313e5d2e6511814799dc207bf.jpg)
 
 These days, the Harp family drives forty minutes every week to their closest local game store in Fayetteville, travels to the same events, and listens to the same *Magic* podcasts together.
 
-![](http://media.wizards.com/2018/events/gpdfw18/gpdfw18_harrisonharp.jpg)
+![](https://i.ormos.uk/76/19/76194d884801295084b251a648c0081d84217623a0f25ec52dde951e6c6f9892.jpg)
 
 But just because they're enjoying the game together doesn't mean Harrison and Winston don't have competitive ambitions. Harrison made Day 2 of his first GP a few months ago, and Winston had a decisive victory in the feature match area at GP DFW. We're excited to see where *Magic* will take the Harps next!
 
@@ -128,7 +128,7 @@ But just because they're enjoying the game together doesn't mean Harrison and Wi
 
 A lot of the Sealed basics still apply in *Dominaria.* Sealed decks very often aren't as focused as draft decks, and there are fewer synergistic decks because they often rely on specific combinations of cards to make them work. Removal is of utmost importance, and, in this format, cards with kicker are also at a premium.
 
-![](http://media.wizards.com/2018/events/gpdfw18/gpdfw18_d1_seth.jpg)
+![](https://i.ormos.uk/92/1e/921e33969b733cb929faa311bae899c1e984f6baf5c0c1e8c458b17bb19d3f39.jpg)
 
 “I'm a two-color deck, but I still have 18 lands because there's a lot of mana sinks, there's kicker cards, so games aren't being decided early on," Manfield said. “That's part of what I really like about this Sealed format. I've had some really cool games."
 

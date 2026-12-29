@@ -98,7 +98,7 @@ Before I explain how the mechanic came about, I want to start by walking you thr
 
 First, and foremost, let me explain what Contraptions are. I often talk about how *Un*\- sets explore the future and stretch into areas that current black-border *Magic* does not. Contraptions fall firmly in this category. Contraptions are cards from their own deck, what is called a Contraption deck. It has a different back.
 
-![](https://media.wizards.com/2017/images/daily/h60frTZsqn.png)
+![](https://i.ormos.uk/7e/98/7e983862a38fc591a4df8b18841eaf3c9aab3a53ba46663f54a06a00f26f89ba.png)
 
 This back both explains what happens when you assemble a Contraption and is used as a guide to help with Contraption placement. When Contraptions are assembled, they go onto the battlefield as artifacts, but in a specific configuration. They are put into one of three vertical columns called sprockets. The three sprockets are called Sprocket 1, Sprocket 2, and Sprocket 3. The card back helps with this.
 
@@ -152,7 +152,7 @@ When last we left our story, I was intrigued by the idea that silver-bordered de
 
 Probably the biggest limitation though was the word Contraption itself. According to my dictionary, a contraption is "a piece of equipment or machinery that is unusual or strange." The fact that it was assembled implied to me that it was made of multiple pieces that were somehow being forced together to create a larger machine. My mind kept going to Rube Goldberg machines.
 
-![Artist's Rendering of a Rube Goldberg Machine](https://media.wizards.com/2017/images/daily/MdH4Nx2AZ0.jpg)
+![Artist's Rendering of a Rube Goldberg Machine](https://i.ormos.uk/6d/5b/6d5b02257fde725a117f92ba9c500845815cbb8f4c4e43c188cd63bac316f130.jpg)
 
 Artist's Rendering of a Rube Goldberg Machine | Art by [Mark Rosewater](https://web.archive.org/web/20171114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Mark+Rosewater%22%5d)
 
@@ -180,7 +180,7 @@ I was in the middle of making Qubit when I got hired by Wizards, so it was never
 
 Qubit is where my brain went when silver-border *Magic* was made available for Contraptions. I wanted you to assemble a Contraption by putting together different pieces. That was exactly what Qubit did.
 
-![Art by Hector Ortiz](https://media.wizards.com/2017/images/daily/c4rd4r7_y4tkPbXeVS.jpg)
+![Art by Hector Ortiz](https://i.ormos.uk/44/ee/44eee40329731331a869be8bcf83134e2e8bacf919c7964de61b083c1b288643.jpg)
 
 Art by Hector Ortiz
 
@@ -253,15 +253,15 @@ We originally had 50 Contraptions, ten per faction, but Dawn Murin, *Unstable*'s
 
 Here are the five pieces of artwork for the five factions' Contraptions. These five illustrations will be available as prizes from in-store events December 9–10. (So check with your [local store](https://web.archive.org/web/20171114000000/http://locator.wizards.com/) to see how you can win one!)
 
-![](https://media.wizards.com/2017/images/daily/EMsnAN02db.jpg)
+![](https://i.ormos.uk/cb/1e/cb1e20652ffc9a236772bf6100ef26b1aaf39b7209ffc2a18a30de671fafc36d.jpg)
 
-![](https://media.wizards.com/2017/images/daily/3DcSQEVk7B.jpg)
+![](https://i.ormos.uk/53/38/5338e3fa339d95761b6f6749e4a6706c4e425141a85e9370082ba0bde67a95ff.jpg)
 
-![](https://media.wizards.com/2017/images/daily/qI27mFoOS8.jpg)
+![](https://i.ormos.uk/d1/0e/d10e907c21d115e3c71880e3ccbeec3c9d0b6188155e4e68a00aef753489f659.jpg)
 
-![](https://media.wizards.com/2017/images/daily/UxZpeJBtKR.jpg)
+![](https://i.ormos.uk/2a/7c/2a7cb1d8631e578de2d57d03ba699bc62fc7c1358e2cd77bfa8a35c4cb6a20c3.jpg)
 
-![](https://media.wizards.com/2017/images/daily/jRipnIQXsr.jpg)
+![](https://i.ormos.uk/e0/09/e009422350c9b5fb6f4024203f9a656be4ad24d001558bf20c952e58a730e2f7.jpg)
 
 We spent a bunch of time trying to figure out how exactly players got the Contraptions, and ended up dedicating two slots per booster to them. One of the cool things about drafting *Unstable* is that the Contraptions are a resource that you must draft, so keep track of how many cards you draft that assemble Contraptions and make sure you're picking up enough Contraptions to go along with them.
 

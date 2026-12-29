@@ -72,7 +72,7 @@ With the final attack from Ivan Floch's mighty [Nyx-Fleece Ram](https://web.arch
 
 Hitting Silver (20 Pro Points) in the last Pro Tour of the year means players will be qualified for Pro Tour Khans of Tarkir in Hawaii if they choose to use their invitation there. If you can pull off the double-double of getting to Silver while making the Top 25 of the last Pro Tour, it is even better, because it allows you to forestall your Silver invitation thanks to the auto invitation to the next Pro Tour for everyone in the Top 25.
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/player_cunningham.jpg)
+![](https://i.ormos.uk/ce/ef/ceef70ca7f5372a35f4a8cb5f15f9d763d416ebe59ef2d5c0ea3325b837baaa9.jpg)
 
  *Jackson Cunningham* 
 
@@ -82,7 +82,7 @@ Jackson Cunningham came a hair away from Platinum—the winner of each PT is awa
 
 Coming into the Pro Tour, Jackson prepared for the tournament with his brother Jeff Cunningham and told his older sibling he was just hoping to make Day Two. Jeff, a veteran of the Pro Tour with a Top 8 at PT San Diego in 2002, did not want to hear about that and pushed his brother to aim higher. It was as impressive a debut as I can recall in quite a long time, and I look forward to seeing what the younger Cunningham can do with two PT invitations safely secured for next season. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/player_detora.jpg)
+![](https://i.ormos.uk/ee/6a/ee6acbdeaba341d146aa53d23d76da743ffe5b2ce44c5c4d33d2ff988f92b39b.jpg)
 
 *Melissa DeTora* 
 
@@ -98,7 +98,7 @@ Regardless of her goals, DeTora maintained the same approach as throughout the y
 
 "I ended up losing the match and I was heartbroken," said DeTora, thinking at the time that she had fallen below 25th in the standings. "I was actually about to leave the venue after I lost and when I was heading out the door Raph (Levy) stopped me because coverage wanted to take a team photo, so I stayed for that. Martin then came up to me and said that I probably made Top 25 anyway, but I didn't get my hopes up. Everyone asked me how I finished and I said that I lost the last round and finished Top 50. When standings went up I didn't even go to the board to look, but then everyone came up to me congratulating me and giving high fives! I couldn't believe it, I finished 23rd, which meant two Pro Tour invitations! It was definitely an emotional roller coaster for me but it ended in the best way possible."
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/player_cox.jpg)
+![](https://i.ormos.uk/59/ab/59abfc42001aee2194a48477e13a65f523c2f8c12439c47d7f494492a3dc6ac4.jpg)
 
 *Pat Cox* 
 
@@ -118,7 +118,7 @@ Cox would love to achieve Platinum but is more than happy with being able to pla
 
 "I think the next event for me is GP Orlando at the end of next month," he said. "Part of me is looking forward to a little break, but I know I'll be wishing I was there while watching coverage of GPs Portland and Salt Lake City!"
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/player_ochoa.jpg)
+![](https://i.ormos.uk/ba/20/ba2082426beaea015c35ca8fb6ad33d73b7863802f86c5f2cae9a1db2b035571.jpg)
 
 *David Ochoa* 
 
@@ -130,7 +130,7 @@ Cox's longtime teammate David Ochoa, who came into the event with 31 points, als
 
 Not everyone needed to post a finish in order to secure Gold for next season. Former Player of the Year Brad Nelson and two-time Grand Prix Champion Fabrizio Anteri each needed to just make it to the tournament in order to get the 3 points necessary to cross 35—not that Brad Nelson was not nervous about messing that up somehow.
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/player_nelson.jpg)
+![](https://i.ormos.uk/6e/54/6e54a699f715353c89a00bf3117536cefa6fab546a7c8e4c39cc0f183154b6c5.jpg)
 
 *Brad Nelson* 
 
@@ -146,7 +146,7 @@ With Gold assuring him a year of Pro Tours, you can expect to be seeing a lot mo
 
 "I missed Gold the past two seasons by 2 points each time, and now 5 points were between me and the promised land of Platinum," said the former Player of the Year. "I am going to step it up next season and start traveling to more Grand Prix in hopes of starting the season strong. Competing in the World Championship has been a goal of mine ever since its existence and I'm starting to realize I need to play in more events to make that a reality."
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/player_anteri2.jpg)
+![](https://i.ormos.uk/71/f9/71f9b343823e9df2fb7caca7d0da2630f8c4b79faf06dba212a40882d570e92d.jpg)
 
 *Fabrizio Anteri* 
 
@@ -160,7 +160,7 @@ Anteri found his usual circle of playtest partners eroding as the year progresse
 
 "I will be playing all the Pro Tours and the WMC so I will have a bunch of points secured, but I will still need to do well to achieve those goals," said Anteri of maintaining Gold and ideally transmuting it into Platinum next season. "I will be playing a lot more *Magic* than I did this year so I am expecting to keep the good results and hopefully improve them. Also, I would like to join one of the big teams for the Pro Tour; I was introduced to the competitive scene very quickly and many good players still don't know me, but I think after this Pro Tour my chances to join a bigger team are better." 
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/player_froehlich.jpg)
+![](https://i.ormos.uk/79/8f/798fea88dafb7321650d342a3d92038f07901e56d2c5e3ae4ed51b15f9c66689.jpg)
 
 *Eric Froehlich* 
 
@@ -178,7 +178,7 @@ Froehlich managed to right his ship and ended up with 6 Pro Points for his 44th-
 
 "Is it silly to say that my goal for next season is to win Player of the Year? On a more realistic note, there is a strong chance that I put my all into the coming season and really try to get Platinum for yet another year, return to Worlds, and add at least one more PT Top 8 to my stat sheet," said the Hall of Fame–eligible player, who heard his name bandied about on many voters shortlists this year. "My passion for *Magic* and competing at the highest level has never been stronger. I really love this game and I want to see how far some serious hard work and dedication can do for me." 
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/player_juza.jpg)
+![](https://i.ormos.uk/13/03/130323a2a999c12503ee88aa0225debed24d5f8abe540fc09d8dce5eba76ee3c.jpg)
 
 *Martin Juza* 
 

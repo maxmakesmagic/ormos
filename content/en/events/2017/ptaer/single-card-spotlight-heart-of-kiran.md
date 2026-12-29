@@ -80,7 +80,7 @@ Though it doesn't loot, [Heart of Kiran](https://web.archive.org/web/20170203000
 
 "[Heart of Kiran](https://web.archive.org/web/20170203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran) threatens Planeswalkers as well as anything can," Cohen said. "If your opponent plays a [Heart of Kiran](https://web.archive.org/web/20170203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran) and you have a Nissa or a Gideon in your hand, it's just really embarrassing. There's just nothing you can do, your Planeswalkers are all horrible."
 
-![](http://media.wizards.com/2017/events/ptaer/cohen.jpg)  
+![](https://i.ormos.uk/02/b0/02b06612fa8bf48e62b477b6f513c70935c8ce870d4cb423db9093c9c687eda9.jpg)\
 *Justin Cohen is more than happy to crew the copter replacement, [Heart of Kiran](https://web.archive.org/web/20170203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran), given its ability to punish Planeswalker-heavy strategies.*
 
 So long as it can reliably be crewed, [Heart of Kiran](https://web.archive.org/web/20170203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran) is fitting nicely into the spot formerly occupied by [Smuggler's Copter](https://web.archive.org/web/20170203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smuggler%27s+Copter). It some instances it even provides an upgrade.

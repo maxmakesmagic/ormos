@@ -173,7 +173,7 @@ Sometimes you just have *the urge*. It's like a dark voice or passenger in your 
 
 Like a siren's call I'm drawn to foil-wrapped mystery packages. But I've learned to resist, thankfully without any rope required. Pure discipline isn't enough, but the idea of using them later *is*.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_smite.jpg) 
+![](https://i.ormos.uk/07/26/0726b8dda7d6d3c419e220e1fa95c6fdf55ff71e780deeef0bd975094fcbc3cb.jpg)
 
 Smite the Monstrous | Art by [Jason Felix](https://web.archive.org/web/20120717000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22jason+felix%22])
 
@@ -191,7 +191,7 @@ That last option is an open road you might want to travel.
 
 It goes by a few names, but "Wacky Draft" is pretty self-descriptive: take whatever draft style you want, but choose booster packs from a wide range of possibilities. Whether they are some your store put on sale, you pick from a selection you have hanging around, or you draw randomly from a bag, Wacky Draft is an excellent way to put random packs you pick up to good use. (Wink, wink.)
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_packs.jpg) 
+![](https://i.ormos.uk/be/c3/bec34c1fb1b8671e5ecc17783b4fb61e19031c898ed5ef619d9c2e78eff0c290.jpg)
 
   
 
@@ -201,13 +201,13 @@ As per usual, Craig and I met up for some **Magic** over lunch. I didn't warn hi
 
 If you want to see how the piles were picked, you have it here. If skipping down to the decks and duels is preferred, [you can do that too](#decklists).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_pick1.jpg) 
+![](https://i.ormos.uk/6d/de/6ddea74f29e8294d4c4c11e13e0ce7a51e06b71bc94acd2649b382fbaabdc0eb.jpg)
 
   
 
 Whispersilk Cloak seemed like an easy pick here.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_pick2.jpg) 
+![](https://i.ormos.uk/bd/cf/bdcf7145a56b9f1c672a849a89b0b5119b5be14ca98f06602545a55f78799a0d.jpg)
 
   
 
@@ -215,55 +215,55 @@ Craig smartly grabbed the pile with the creature that could kill the Cloak: Viri
 
 Nice.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_pick3.jpg) 
+![](https://i.ormos.uk/83/d1/83d175f2d9fb680d6a1e6e3d7b73ae2576ed81db150c5f21e4c285cd0042e1e6.jpg)
 
   
 
 Three black cards, one that is the ancestor to Undead Executioner and another that returns two creatures to my hand, was also an easy pick.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_pick4.jpg) 
+![](https://i.ormos.uk/a4/bf/a4bf745d116b661abe3983021ee230bd31f88ce86f37d96a6615c5125dee32dc.jpg)
 
   
 
 Craig's choice of more poison in Tine Shrike and Core Prowler wasn't surprising, but I doubted that poison was going to be his entire deck.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_pick5.jpg) 
+![](https://i.ormos.uk/4e/2d/4e2dbccba9ee8f00d179dbbe990cf1424116981b9652135753f47c18885f1100.jpg)
 
   
 
 Plague Dogs and Plated Spider are reasonably sized and add to my removal arsenal, with Greater Forgeling being better than bad.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_pick6.jpg) 
+![](https://i.ormos.uk/02/c4/02c477b3d0338e853348ee498b47640e2f68f4b7120e170b4af418e3d61dbd7d.jpg)
 
   
 
 Craig went for "the value pile," as we call them: the biggest pile that's often filled with a gem and plenty of rough to fish it out of. Both Fuel for the Cause and Moldgraf Monstrosity seemed like powerful cards to be packing, and Feebleness can do a fair impression of a removal spell.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_pick7.jpg) 
+![](https://i.ormos.uk/8b/30/8b3042937b2b8f27b8052f16d2715e452c57bbab074bc80719d68bb57f4518df.jpg)
 
   
 
 Tangle Hulk, Goliath Beetle, and Viridian Acolyte are all fine green creatures, counting the Hulk's regeneration cost. I decided to fight for green and black, leaving the incredible Opposition out for Craig.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_pick8.jpg) 
+![](https://i.ormos.uk/27/a4/27a4dcbdcfa47e46ae692dfa362e1e510a5be3f23cb97b7e930f29ff46b4ef87.jpg)
 
   
 
 Opposition is "a little good" as they say. Craig firmly declared he was in blue, and took a commanding card to use.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_pick9.jpg) 
+![](https://i.ormos.uk/e8/70/e870f7a824549d2c052b9d1287d15772a07f75ba5610c41029f22167a96a7645.jpg)
 
   
 
 Brimstone Volley and Spidery Grasp are excellent removal spells, and Phyrexian Monitor has an aggressive regeneration cost. At this point I felt very comfortable with where my deck was going.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_pick10.jpg) 
+![](https://i.ormos.uk/36/69/36690aedb7c4823e1d8ba4781f6b1e0cd39a5c1de5178939fda6ee1e7b2ada8b.jpg)
 
   
 
 I was sad but unsurprised when Craig picked up another value pile, with a pack-fresh Watery Grave on top.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_pick11.jpg) 
+![](https://i.ormos.uk/b6/51/b6510e1410016064c2b6e4aecf3367c6bf1bf5aa26385c79257d7a80393da2e8.jpg)
 
   
 
@@ -271,67 +271,67 @@ This was a very happy pick for me, as I both grabbed a powerful bomb (Phyrexian 
 
 I caught a smirk return to his face when I looked away.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_pick12.jpg) 
+![](https://i.ormos.uk/81/ca/81ca2daff8a3aa2ba306d5b56ff407bf8d1468d945cee5dbe83b7e6b9f56494d.jpg)
 
   
 
 Craig returned the favor and gladly picked up a little color fixing in Gemhide Sliver. Bump in the Night would have been an excellent card for me.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_pick13.jpg) 
+![](https://i.ormos.uk/75/77/7577208eadd67c9c12ec7b5b9092368d61bfe70fb7eb19a114c57114a088e9bd.jpg)
 
   
 
 Transluminant was likely to make my deck, but Castle Raptors and Curse of the Nightly Hunt are both powerful in their own right.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_pick14.jpg) 
+![](https://i.ormos.uk/c9/22/c9225759ce51396789cc63c18425f31abf7f93b827c80c2f8678180d7cba2f74.jpg)
 
   
 
 Tattered Drake and Boros Garrison signaled to us that *Ravnica* was definitely in these packs, but both cards were promising to serve Craig well.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_pick15.jpg) 
+![](https://i.ormos.uk/2d/99/2d99cb3075a2561106d8e393e7875e4034711290b80d198413da82ce0953c6cc.jpg)
 
   
 
 Keldon Vandals and Doomed Traveler were two cards I was happy to take from Craig since there wasn't much else available for me.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_pick16.jpg) 
+![](https://i.ormos.uk/cf/58/cf5898016fe6151ff1568f3c3c288a8020bf1ff37456f1fdd7cbb0da06d680ed.jpg)
 
   
 
 Battleground Geist. Just what Craig needed!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_pick17.jpg) 
+![](https://i.ormos.uk/b8/2b/b82b50e2c034c34d8a4739c025f1a374216642e7ec223839906a3baa2438b638.jpg)
 
   
 
 Bubbling Beebles and Runic Repetition weren't likely going to make it into my forty, but Grizzled Outcasts definitely would.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_pick18.jpg) 
+![](https://i.ormos.uk/4b/a2/4ba29fc82b52ca688e14838272059e9e2ef345840d9c2181f1762420f3aa9656.jpg)
 
   
 
 Suq'Ata Lancer and Smite the Monstrous were the nice pieces of a puzzle Craig was just getting to putting together. Test of Faith isn't too shabby either.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_pick19.jpg) 
+![](https://i.ormos.uk/a7/df/a7df2b7e7eded28c1f1c76879b5b4f8e535f93a14cc80ea332b618de3aed1198.jpg)
 
   
 
 Two creatures at two mana, Viridian Emissary and Pit Keeper, as well as two rares, Magus of the Scroll and Decimator Web, looked promising.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_pick20.jpg) 
+![](https://i.ormos.uk/a3/6d/a36d1f81e7f3fbaf15941f4e28e2da31445e035ae102820b673c1455dca7f7d4.jpg)
 
   
 
 Grayscaled Gharial and Scryb Ranger were happy to see Craig, but Shambling Shell would be missed...
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_pick21.jpg) 
+![](https://i.ormos.uk/9e/7a/9e7aa7e01b104f07cf87222a56c7fd6b191f5ae499dab82137578c8bd6fb9a9b.jpg)
 
   
 
 ...but not *too* much. Ribbons of Night, Golgari Germination, and Reap and Sow were all great cards to scoop up this late in the draft.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/sf/sf204_pick22_2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>No more cards.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/bf/89/bf890082a4d6dc54406825256f33882953078946e2c8cc49f6386ee09a59b469.jpg">&#10;        </div>&#10;        <div>&#10;          <i>No more cards.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -482,19 +482,19 @@ Opposition is one card I had the pleasure to avoid playing against: It's neatly 
 
 **Spoiler Alert:** If you wanted evidence to the awkwardness that is battling Opposition with a draft deck, these games are a tale for you.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_game1.jpg) 
+![](https://i.ormos.uk/04/23/0423b7018b1b586d62af2a94e8ff8fb3efe9f9e58e6bdd249399b4a8d2c38f4e.jpg)
 
   
 
 I got to go first and was rewarded by the universe with a mulligan. I led off with an early Viridian Emissary, but Craig matched it with Gemhide Sliver. My third-turn Golgari Germination was a nice touch to give with the Emissary, but Craig just took the 2 damage from my attack and untapped into a third-turn Opposition.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_image1.jpg) 
+![](https://i.ormos.uk/e1/fa/e1faa163d52e39c6bd2c69e34077222a7012ffb09618915a9db569c61490066f.jpg)
 
   
 
 While I matched it immediately with Whispersilk Cloak and 2 more damage to Craig, his ability to draw cards was far better than mine.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_image2.jpg) 
+![](https://i.ormos.uk/0a/f2/0af27b334bcb23bea63fb503296038a25c15285b62118309c33f91d5c650a558.jpg)
 
   
 
@@ -502,13 +502,13 @@ With my easy way to fight Opposition gone I knew I'd have to overwhelm his posit
 
 While he let me trade my Viridian Emissary for his Viridian Corrupter, netting me a Saproling token and a Swamp along the way, he ripped yet another creature in Tattered Drake.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_image3.jpg) 
+![](https://i.ormos.uk/43/6d/436dd6a671de92388c6fe101f8a1428bf1a400b678352c558d5fc42b352e580c.jpg)
 
   
 
 By this point I was well poisoned and needed to find any of my removal spells. I found something that wasn't. Game 1 to Craig.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_game2.jpg) 
+![](https://i.ormos.uk/b9/42/b9427cf0b38b951c6a37e6f4f90cdda741fbc0e8226cc287ece7542935cac284.jpg)
 
   
 
@@ -520,13 +520,13 @@ I needed two more activations to empty out his library but I had to stop and pla
 
 Craig's luck had other plans as he, again, played Opposition.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_image4.jpg) 
+![](https://i.ormos.uk/2a/19/2a19a4f77ba14e460be94103e1c4e0cf4b5d6cf775757f300c5773fa7126562d.jpg)
 
   
 
 With a simple tap of his Angel he cleared the way to knock me to 4 life. While I immediately drew Brainspoil it was too late; 4 life was just too little already.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_game3.jpg) 
+![](https://i.ormos.uk/8b/70/8b70f30e68b7c10ed49fa8cc901e19d26681b938917c7005be0770f0e9df60a5.jpg)
 
   
 
@@ -534,19 +534,19 @@ Being sporting, and understanding what it was like to get rolled in two quick ga
 
 His Core Prowler looked menacing, but thanks to his Gemhide Sliver I was able to play Ribbons of Night using blue mana.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_image5.jpg) 
+![](https://i.ormos.uk/41/bd/41bd5f678ec2047e6da7d048e729fe657e3fcb11d2b473dfe8bccc7be7a840ad.jpg)
 
   
 
 Getting to draw a card was nice because Craig put an end to those shenanigans with Feebleness on my Sliver, followed by Phyrexian Digester. My next attack started to hurt Craig as it dropped him to 12 life, and Viridian Emissary and Manor Skeleton from my side only complicated things. I attacked again and he went to beef up his Digester by blocking my Transluminant and casting Test of Faith.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_image6.jpg) 
+![](https://i.ormos.uk/fa/92/fa926e180df2ddc8dbca18a916288dc1503a2ed3febc64e5326b792748a9b109.jpg)
 
   
 
 This time I had the edge with a surprise Brimstone Volley.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_image7.jpg) 
+![](https://i.ormos.uk/02/f5/02f5a8d23d51e77c2f314e973f62701e133bcb8c7e8d1e20547e2cb3794ea20a.jpg)
 
   
 
@@ -564,7 +564,7 @@ Game over, right?
 
 Craig's last card was Fuel for the Cause.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf204_image8.jpg) 
+![](https://i.ormos.uk/0f/4f/0f4f694e34f5d3847b104d7bf4bfbb8b72f39fce13ceaa94820492b14308cde0.jpg)
 
   
 

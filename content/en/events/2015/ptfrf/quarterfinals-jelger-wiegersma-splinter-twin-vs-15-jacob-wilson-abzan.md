@@ -58,7 +58,7 @@ Platinum Pro and fifteenth-ranked Jacob Wilson is a rising star in the professio
 
 His opponent, Jelger Wiegersma, is a Hall of Fame member competing in his fifth Pro Tour Top 8 this weekend. Wiegersma has long been considered one of the best *Magic* players to ever play the game, but there's one title that's always eluded him. Wiegersma has never won an individual Pro Tour and he now has the opportunity to fulfill his lifelong dream. Wiegersma is considered one of the greatest Limited minds in the history of the game and it's not surprising that he went undefeated through the Draft portion of this weekend. Wiegersma is playing the surprisingly unpopular [Splinter Twin](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) deck, a strategy that aims to create billions of hasty creatures by combining [Splinter Twin](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) with either [Deceiver Exarch](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch) or [Pestermite](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite) to achieve victory.
 
-![](http://media.wizards.com/2015/events/ptfrf/qf4_wiegersma_wilson.jpg)  
+![](https://i.ormos.uk/db/0d/db0dcddc93aec6a7b72501c1c6daa37aafa1b082c3609b2db663a5c328abd183.jpg)\
 *Hall of Famer Jelger Wiegersma and fifteenth-ranked Jacob Wilson had personal reasons for wanting the Pro Tour trophy. However, only one of them was going to keep their dream going after the quarterfinals.*
 
 Wilson lamented how bad the first game of the match-up was as they shuffled.
@@ -73,7 +73,7 @@ The match was underway and Wiegersma quickly dealt with Wilson's turn one [Birds
 
 [Siege Rhino](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) came down soon after and Wilson now found himself just two turns away from victory.
 
-![](http://media.wizards.com/2015/events/ptfrf/qf4_wilson.jpg)  
+![](https://i.ormos.uk/42/9e/429ee811c753554d5d1f9e97bf87f207c833d6b34f4c0d688ec641f04fa07bce.jpg)\
 *Not unfamiliar with Abzan mana, Wilson gave up his old Modern tricks for the more traditional and straight-forward approach.*
 
 Then it all ended in the blink of an eye as Wiegersma cast [Pestermite](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite) on Wilson's end step and used [Splinter Twin](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) on the following turn to make billions of faeries and attack for the win.
@@ -94,7 +94,7 @@ Wilson led off with [Noble Hierarch](https://web.archive.org/web/20150208000000/
 
 [Qasali Pridemage](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Qasali+Pridemage) came down and Wiegersma would be forced to get it off the table before he'd be able to deploy his combo. [Anger of the Gods](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger+of+the+Gods) cleaned up the board and bought Wiegersma some valuable time. However, Wilson had [Loxodon Smiter](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Smiter) to keep the pressure going.
 
-![](http://media.wizards.com/2015/events/ptfrf/qf4_wiegersma.jpg)  
+![](https://i.ormos.uk/17/35/1735127fc0bca082849e14c4b269baaf31d97e8819fd6cfcd55f986a09b7ddca.jpg)\
 *A Pro Tour victory still eluded the Hall of Famer, but Wiegersma was far from ready to throw in the towel.*
 
 Wiegersma was ready with [Cryptic Command](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) to bounce it and draw on the following turn, but a [Thoughtseize](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) from Wilson revealed that Wiegersma hadn't yet assembled his combo as a second copy of [Cryptic Command](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) was stripped from his hand.

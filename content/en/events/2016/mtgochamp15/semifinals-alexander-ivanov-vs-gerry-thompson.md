@@ -66,7 +66,7 @@ Thompson, being in 2nd coming into Sunday, was given the opportunity to select t
 
 While Thompson got decimated by a powerful draw in the first game, Ivanov found a glut of lands in the second and third game, giving Thompson more than enough time for his deck full of [Ancestral Vision](https://web.archive.org/web/20160515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision)s to build up its avalanche of cards. Thompson clinched the match via [Nahiri, the Harbinger](https://web.archive.org/web/20160515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nahiri%2C+the+Harbinger)'s ultimate ability, fetching up [Emrakul, the Aeons Torn](https://web.archive.org/web/20160515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn) in their third and final game.
 
-![](http://media.wizards.com/2016/events/mtgochamp15/sf_thompson.jpg)  
+![](https://i.ormos.uk/1f/8f/1f8f95924ce4628770cdf8a116bd1fdb00576bf6a356353d1221b6c41a11e0c3.jpg)\
 *Gerry Thompson*
 
 With a match down, Ivanov selected Standard, favoring his Red-Green Goggles Ramp against Thompson's Green-White Tokens.
@@ -83,7 +83,7 @@ The third game was again decided by Thompson's mana troubles, but this time it w
 
 While Ivanov had to mulligan to six, a scry for his mulligan revealed a [Dark Confidant](https://web.archive.org/web/20160515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) to him, which he left on top. When Thompson's opening [Thoughtseize](https://web.archive.org/web/20160515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) revealed four lands, [Mox Diamond](https://web.archive.org/web/20160515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Diamond), and Chalice of the Voice, Thompson discarded the Chalice and slumped back into his chair as Ivanov accelerated into his first-turn [Dark Confidant](https://web.archive.org/web/20160515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant).
 
-![](http://media.wizards.com/2016/events/mtgochamp15/sf_ivanov.jpg)  
+![](https://i.ormos.uk/28/dc/28dca73fcf6a1aa9ad254c283dcd725206d644ad702affc9b022ef48fcbb2d05.jpg)\
 *Alexander Ivanov*
 
 That 2-mana creature then revealed and drew him an [Abrupt Decay](https://web.archive.org/web/20160515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay), and was followed by a replacement [Chalice of the Void](https://web.archive.org/web/20160515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void). The Chalice locked Thompson out of an in-hand [Brainstorm](https://web.archive.org/web/20160515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm), Wasteland dispatched one of his two lands, and the Decay took out [Tarmogoyf](https://web.archive.org/web/20160515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf). When a replacement second land was nowhere to be found, Thompson picked up his cards for a second game.

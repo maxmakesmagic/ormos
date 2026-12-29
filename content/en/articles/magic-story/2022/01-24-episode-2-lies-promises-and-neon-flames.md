@@ -84,7 +84,7 @@ Towashi was filled with even more color than usual. A parade of modified umbrell
 
 Normally, Kaito loved the vibrancy of Towashi at night, but he didn't have time for nostalgia. He was looking for someone.
 
-![Kaito Shizuki](https://media.wizards.com/2022/images/daily/D73hs6wbby.jpg)
+![Kaito Shizuki](https://i.ormos.uk/1c/77/1c776164b7bb06e66247c181a908452f43f02fbb6a617c24de6f278c1fa4bbc4.jpg)
 
 Kaito Shizuki | Art by: [Yongjae Choi](https://web.archive.org/web/20220124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Yongjae%20Choi%22%5D)
 
@@ -254,7 +254,7 @@ He took a step forward, urgent. "If this is about the emperor—"
 
 Kaito's thoughts stalled. He wasn't sure he'd heard her right. "What does Tameshi have to do with any of this?"
 
-![](https://media.wizards.com/2022/images/daily/Nhnsn7sbye.jpg)
+![](https://i.ormos.uk/f7/0b/f70bd7e38e83dcbfd827a2d9c13ab5d883c0c499ebbf2d98801687ddbb88dd10.jpg)
 
 Art by: [Scott M. Fischer](https://web.archive.org/web/20220124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Scott%20M.%20Fischer%22%5D)
 
@@ -320,7 +320,7 @@ But every piece of intel Kaito uncovered only confirmed what his sister had told
 
 Tameshi was hiding something. Not just from Kaito, but from the other Futurists, too.
 
-![](https://media.wizards.com/2022/images/daily/su277sg66w.jpg)
+![](https://i.ormos.uk/e4/de/e4de70716b4f50c53e16083dc032ebb54a98e3174c67492f3c9ccdd084bb9303.jpg)
 
 Art by: [Alayna Danner](https://web.archive.org/web/20220124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Alayna%20Danner%22%5D)
 
@@ -368,7 +368,7 @@ As Kaito began to stand, he spotted a data chip tucked behind some of the paperw
 
 It was a blueprint of a strange device, thin and square, with wire-like arms reaching out of it like a jellyfish. Kaito had never seen anything like it before.
 
-![](https://media.wizards.com/2022/images/daily/snn27bsdtw.jpg)
+![](https://i.ormos.uk/ad/1c/ad1c98a9506b3306d6d3d309baec0f5ad877921b5fec4571d6da0a4eec8060eb.jpg)
 
 Art by: [Campbell White](https://web.archive.org/web/20220124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Campbell%20White%22%5D)
 
@@ -406,7 +406,7 @@ Even with the drone's camera, all Kaito could see below was a too-large shadow. 
 
 "The fleshling's previous utility is irrelevant. Doubt and weakness must be excised from the whole."
 
-![](https://media.wizards.com/2022/images/daily/nsny7hbyww.jpg)
+![](https://i.ormos.uk/34/ef/34efbff371be80dced01ee56e8e3e8c46a18c16367dcea2332d40a1666d339c2.jpg)
 
 Art by: [Joshua Raphael](https://web.archive.org/web/20220124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Joshua%20Raphael%22%5D)
 

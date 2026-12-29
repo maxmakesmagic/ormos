@@ -88,13 +88,13 @@ render_recovery:
 
 That said, let's start with a question for Aaron:
 
-![@valac0](https://media.wizards.com/2021/images/daily/pNS59FubkK.jpg)
+![@valac0](https://i.ormos.uk/89/e5/89e51993086d99d6c83894bc86370fad4cddcc4a3c736a5d5799b58f9fa3424b.jpg)
 
 **Aaron**: We usually try to avoid making strictly better versions of tournament-playable cards. We either like to make "sidegrades" that have situational use cases to make for interesting choices, or we make a better version of a card or effect that isn't seeing play to make it good enough.
 
 The card [Damn](https://web.archive.org/web/20210628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damn) is a bit of an outlier there. It lives and dies on the costs of the effects—if it overloads for something other than 2WW, the [Wrath of God](https://web.archive.org/web/20210628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) reference is lost. We had quite a few debates about the card internally, but it always was in first place when we focus-tested the rares both internally and externally—it's such a satisfying holistic package—that we really wanted to print it. Luckily, cards like [Spell Snare](https://web.archive.org/web/20210628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Snare), [Inquisition of Kozilek](https://web.archive.org/web/20210628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek), and [Eidolon of the Great Revel](https://web.archive.org/web/20210628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+the+Great+Revel) mean you shouldn't be playing [Damn](https://web.archive.org/web/20210628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damn) over [Wrath of God](https://web.archive.org/web/20210628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) in Modern in decks that can't make black mana and that there are situations where it will be worse even when you can.
 
-![@TugSebastian](https://media.wizards.com/2021/images/daily/4dOja3lLwx.jpg)
+![@TugSebastian](https://i.ormos.uk/60/77/6077a12106a01734d9eab096a3ad6be8dbd75d5b394b5461678da9efc471adf1.jpg)
 
 The short answer is that it's the art director's call. For the longer answer, let me explain how the system works.
 
@@ -104,9 +104,9 @@ When reprinting cards, the art director will look at every piece of art availabl
 
 Other times, though, the art director might decide it's time to try something new or maybe tie this card into something else connected with the set. It's more of a subjective call than anything else, but it comes from trying to make the art the best that it can be.
 
-![@nikmurphy13](https://media.wizards.com/2021/images/daily/Mz6M9ThIR3.jpg)
+![@nikmurphy13](https://i.ormos.uk/c8/1d/c81dcd91500f3a23657bff2c554d304376caee4b6b70d44a88dd9a17be9f9907.jpg)
 
-![@IraCreasman](https://media.wizards.com/2021/images/daily/GQj852ri1s.jpg)
+![@IraCreasman](https://i.ormos.uk/80/85/8085c5e1d82858bf3a407714a9f008b9d5d2664c37d55a94f72be23d640830c6.jpg)
 
 I'll let Aaron answer both questions.
 
@@ -114,13 +114,13 @@ I'll let Aaron answer both questions.
 
 *Modern Horizons 2* lacks any kind of mechanical density, so the card choices for special treatments was ad hoc. I chose cards that felt "old school" for the retro frame treatment (and made sure the four new-to-Modern reprints that never had old frames got them), and I worked with Art Director Cynthia Sheppard to find cards with distinct sketches that would look good in the showcase sketch frame.
 
-![@ricklongomtg](https://media.wizards.com/2021/images/daily/nuaSfYO6Xc.jpg)
+![@ricklongomtg](https://i.ormos.uk/b6/f9/b6f9b055691801b21be1a104e660f0dd5a5aac61ef5165999df733a298e04d6c.jpg)
 
 We spent a lot of time on the Council of Colors, figuring out how to give white card drawing a feel unique to white. Our goal wasn't to just take existing card-drawing spells and make them white but rather carve out some new space for card drawing that got to be part of white's identity. The work isn't about making only one thing but a series of things that will come together cohesively to create the feel we want. We're not even sure which pieces will work out best, so we're trying a bunch of different things. As they come up, I'll walk you through them.
 
 [Esper Sentinel](https://web.archive.org/web/20210628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Esper+Sentinel) is us trying card draw as a means of a tax. Clearly, white can set rules, so what if white sets rules but lets players buy their way out of the effect by letting the white player who created the rule draw cards? This isn't something any other color is doing and feels very white. I'm optimistic of this design space and hope people enjoy [Esper Sentinel](https://web.archive.org/web/20210628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Esper+Sentinel).
 
-![@Guftders](https://media.wizards.com/2021/images/daily/oHstVFUO60.jpg)
+![@Guftders](https://i.ormos.uk/2c/bf/2cbfbf8726f9c59eaf8ab42857b63b40f925cd02b5dfa00b95e2756c85e6b295.jpg)
 
 I'm going to let Aaron answer first, then I'm going to answer.
 
@@ -142,27 +142,27 @@ So, why don't we just make strong cards in certain colors and fewer in others (o
 
 I do want to stress, as I did above in the last question, that we do track areas we need to think about color pie-wise, such as white in Commander, and actively work to make cards that can function as new tools for various environments. We might not be able to balance white with green in Commander, but we can give white access to new things that might encourage Commander players to try it out in decks.
 
-![@Michael96779157](https://media.wizards.com/2021/images/daily/8F5OgWZ9fD.jpg)
+![@Michael96779157](https://i.ormos.uk/26/20/2620ef391c8553dbe3a61cf4facbb9729cd42cd4047ec0c188e55c9be5ba5f2a.jpg)
 
 Another question for Aaron.
 
 **Aaron**: The cool part of the design is that you don't need to physically own the Reserved List cards ([Braingeyser](https://web.archive.org/web/20210628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Braingeyser) and [Black Lotus](https://web.archive.org/web/20210628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus)) to get to enjoy them—Garth creates copies, and you get to play the copies! Our testing showed this not to be unbalanced for tournament play and instead just a fun way to experience some of the old bits of *Magic*'s past.
 
-![@_PFFP](https://media.wizards.com/2021/images/daily/aeoVlOOeDP.jpg)
+![@_PFFP](https://i.ormos.uk/66/26/66261bf24d7ba61c8a3f837ec02fba6711a083d1f974d1a9b0a9b107e4e3654c.jpg)
 
 Myr are currently just a New Phyrexia (formerly Mirrodin) thing. Supplemental sets like *Modern Horizons 2* can often pull from multiple worlds, so it lets us do things like including Myr. If we ever find another world where Myr might make sense, it's something we would consider, but sadly (I'm a Myr fan and would love to see more), they are currently a one-plane creature type.
 
-![@PhyrexianHippo](https://media.wizards.com/2021/images/daily/h3LkAOpS9B.jpg)
+![@PhyrexianHippo](https://i.ormos.uk/5d/f1/5df1ddf3d1287d2dfa89f89ecf2d6cae2b0b7414ff2910d17f13de98218f91a9.jpg)
 
 This is another question for Aaron.
 
 **Aaron**: I worked with the Play Design team to rate hundreds of cards that weren't Modern legal to determine which would be good fits for the format now, which might be good for some time in the future, which we should never introduce, and which were unlikely to matter at all. I looked mostly at the first bucket (and a little at the second and fourth) and found a bunch cards that fit our Limited themes and/or that players had been asking for, and/or that I personally have fond memories of playing with. We tested them all and had to cut some (like [Doomsday](https://web.archive.org/web/20210628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomsday)), but overall, I think we ended up with a spicy batch of reprints being added to the format.
 
-![@BenjaminDanard](https://media.wizards.com/2021/images/daily/XxEZ9zdp7D.jpg)
+![@BenjaminDanard](https://i.ormos.uk/0a/1c/0a1cd91feb6dd78cb522157e5e8af783867f8dd9cfccfac1e2baa75888890d40.jpg)
 
 Part of the freedom of a set not centered on a particular world is that we can play around more on individual card concepts. The whole point of [Jade Avenger](https://web.archive.org/web/20210628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jade+Avenger) was to have a Frog Samurai (let [Chub Toad](https://web.archive.org/web/20210628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chub+Toad) finally get bushido). We had the freedom to just make the card we wanted and didn't have to worry about where it came from. To be honest, I don't know if we know what world [Jade Avenger](https://web.archive.org/web/20210628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jade+Avenger) is from. I don't think it's Kamigawa, but I doubt it was created as being definitively from a known plane.
 
-![@09mshatraw](https://media.wizards.com/2021/images/daily/q7YQZ252kT.jpg)
+![@09mshatraw](https://i.ormos.uk/10/bb/10bb79ebac58413bd0e37e278a3638f893933266d386bccbdde62e5845972c5c.jpg)
 
 The key to designing for Booster Draft (and Limited formats in general) is to focus primarily on common and uncommon cards, because the format is built around as-fans of mechanics and themes (i.e., what percentages certain things will show up in booster packs). Rares and mythic rares can add some spice to Draft, and the occasional fun build-around card, but it's the commons and uncommons that do the lion's share of making Draft work. Mechanics and themes must show up in enough volume that players can draft them and build cohesive decks.
 
@@ -182,7 +182,7 @@ There are definite overlaps between these categories, so it's possible to make a
 
 The final question of the day is for Aaron:
 
-![@MightyChartist](https://media.wizards.com/2021/images/daily/IZBzruSt49.jpg)
+![@MightyChartist](https://i.ormos.uk/21/07/210797506ffdb4b9cec01a752a95db47bff1c7a4d95a2d60bac6ad6a7903f586.jpg)
 
 **Aaron**: There are a lot of ways to answer this.
 

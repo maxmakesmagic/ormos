@@ -132,13 +132,13 @@ For the first time ever, a non-Standard set is getting the full Prerelease Pack 
 
 The packs look like this:
 
-![MH2 Prerelease Pack](https://media.wizards.com/2021/images/daily/en_Juweb6EyuF.png)
+![MH2 Prerelease Pack](https://i.ormos.uk/ae/37/ae371ebd4901d391914976a39ebc90841c1b5995744f63b703ba33ea3ce149ae.png)
 
 They also have the trappings you'd expect from a Prerelease. For example, you'll get a foil Prerelease card, which can be any rare or mythic rare in the set! You can even play with this card in your deck. You'll also get a spindown die to track your life.
 
 Let's just take a look at everything you get inside:
 
-![Everything Inside](https://media.wizards.com/2021/images/daily/en_Swehd93Uey.png)
+![Everything Inside](https://i.ormos.uk/2e/f0/2ef0df8e990785ed457a04bfb4dd7d6c33f2bb0d5efab2a40c4ae72b66931600.png)
 
 And, of course, front and center are those booster packs. Let's get to it!
 
@@ -176,7 +176,7 @@ A good "mana curve" of creatures is crucial to a successful sealed deck. You don
 *   5 mana 1–3
 *   6+ mana: 0–2
 
-![Mana Curve](https://media.wizards.com/2017/images/daily/BB20170525_New-curve.png)
+![Mana Curve](https://i.ormos.uk/42/6d/426d9986c000ac3415657002bbf89e06a3ab4963545d9f7417e1dc219c756cea.png)
 
 That's far from hard and fast, but it's a good place to start. Cull your creatures down to these numbers by choosing your favorites.
 

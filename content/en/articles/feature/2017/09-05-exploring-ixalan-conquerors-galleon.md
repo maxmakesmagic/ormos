@@ -89,7 +89,7 @@ This piece marks Emrah Elmasli's premier as an artist for *Magic*. Here is the p
 
 This is the final piece that Emrah delivered:
 
-![Art by Emrah Elmasli](http://media.wizards.com/2017/images/daily/c4rd4r7_vC18HIkXTK.jpg)
+![Art by Emrah Elmasli](https://i.ormos.uk/12/66/1266a78c65635f758cc95777e619107dc4251baed80fa3a9acc3e42f393fb206.jpg)
 
 Art by Emrah Elmasli
 
@@ -113,7 +113,7 @@ It was important to the art team that the ship be the focus of the art piece des
 
 This prompt led to the following art on the card's back:
 
-![Art by Emrah Elmasli](http://media.wizards.com/2017/images/daily/c4rd4r7_sh2z5C49ez.jpg)
+![Art by Emrah Elmasli](https://i.ormos.uk/97/b3/97b31178b03b34683b3478dc00b1f7ad41b8dbf08c32d04f4fbbf12bdf3d03f6.jpg)
 
 Art by Emrah Elmasli
 

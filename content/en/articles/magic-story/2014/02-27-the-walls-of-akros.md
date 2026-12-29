@@ -116,7 +116,7 @@ render_recovery: []
 > 
 > *I'm taking a break.*
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk08_288_cardart_peregrination.jpg)
+![](https://i.ormos.uk/7f/0e/7f0e112f45ac7fe8c899d8b7e8856e2eb5574ecfd22900c1c1a0fdadf6cc43b1.jpg)
 
 [Peregrination](https://web.archive.org/web/20140227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peregrination) | Art by [Jonas De Ro](https://web.archive.org/web/20140227000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jonas+De+Ro%22%5D)
 
@@ -151,7 +151,7 @@ Captain Kyrillos stepped out of line. He was sweating just like the rest of them
 
 Bardas and Borias grinned and bolted toward the Horns, shucking their armor. The two men were not brothers, nor, as far as Leandros had ever determined, lovers. But they were undeniably a pair, and they liked nothing as much as competing with one another. Grunting, sweating, and exchanging colorful insults, they hauled themselves up the great standing stones.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk08_288_cardart_mountain_belledin.jpg)
+![](https://i.ormos.uk/83/30/833078b258537d1188200ac1945e758a28b0690b4be837796263ace3a9e3fc70.jpg)
 
 [Mountain](https://web.archive.org/web/20140227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) | Art by [Steven Belledin](https://web.archive.org/web/20140227000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Steven+Belledin%22%5D)
 
@@ -179,7 +179,7 @@ Bardas and Borias scrambled down the sides of the Horns as the others rearmed th
 
 The perimeter team made it back around the same time, and the ten soldiers fell into formation as the hulking form of a cyclops lumbered into view from the northeast.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk08_288_cardart_illtemperedcyclops.jpg)
+![](https://i.ormos.uk/1d/22/1d2224b87986d9cf8b7e12c95742d0bb29de178c001b63d1fb112f94399c58d5.jpg)
 
 [Ill-Tempered Cyclops](https://web.archive.org/web/20140227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ill-Tempered+Cyclops) | Art by [Peter Mohrbacher](https://web.archive.org/web/20140227000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Peter+Mohrbacher%22%5D)
 
@@ -197,7 +197,7 @@ The scholar backed off from the group, loaded his sling, and whirled a stone aro
 
 There was a crack as Mnesos's stone met the cyclops's skull, and the creature roared. It whirled around to spot its attacker—and found the point of Nikasios's spear instead. It screamed, clutching at the spear, blood streaming down its face, and the squad surged forward.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk08_288_cardart_coordinatedassault.jpg)
+![](https://i.ormos.uk/34/c7/34c796452f5cda76c7902ff34fccc00a07ee7a2f6ddf8e2bcf72d6e15bdaaa03.jpg)
 
 [Coordinated Assault](https://web.archive.org/web/20140227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coordinated+Assault) | Art by [John Severin Brassell](https://web.archive.org/web/20140227000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22John+Severin+Brassell%22%5D)
 
@@ -255,7 +255,7 @@ The squad camped restlessly for the night on a rocky outcropping. Above it, wher
 
 Mnesos sat apart from the group, staring up at the sky. Leandros came and sat beside him, staying silent for a time.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk08_288_cardart_starsnoconstellations.jpg)
+![](https://i.ormos.uk/47/40/474096ea207c7e84e1d09e5f3440a1b64b0c9a97794e918f45792d45198387d1.jpg)
 
 "Why have the gods abandoned us?" asked Leandros.
 
@@ -275,7 +275,7 @@ Leandros nodded.
 
 They followed the cyclops's trail up into the hills, a winding path that took them into narrow gullies and winding canyons. The blood trail dried up, and with no footprints to follow on the windswept stone, they marched on toward One-Eyed Pass.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk08_288_cardart_mountain_paquette.jpg)
+![](https://i.ormos.uk/7c/09/7c09b8a672eeeec06487a67c1a36d02e215259a1f311f7552b89cacc774eeb55.jpg)
 
 [Mountain](https://web.archive.org/web/20140227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) | Art by [Adam Paquette](https://web.archive.org/web/20140227000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Adam+Paquette%22%5D)
 
@@ -311,7 +311,7 @@ In the pass itself, the scattered bodies of cyclopes and minotaurs made grim dec
 
 Behind them, rocks crashed. Leandros spun to see boulders tumbling into the canyon behind them, blocking their exit.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk08_288_cardart_boulderfall.jpg)
+![](https://i.ormos.uk/fa/4e/fa4e37319f13beb612d2bb47eb547e878b2b9f205dfbc4c97bc2ded17f9c6020.jpg)
 
 [Boulderfall](https://web.archive.org/web/20140227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boulderfall) | Art by [Ralph Horsley](https://web.archive.org/web/20140227000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Ralph+Horsley%22%5D)
 
@@ -329,7 +329,7 @@ The squad was already forming up around him, shields up and spears out. The clos
 
 "Did you read that in a book?" snapped Pallas.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk08_288_cardart_akroanphalanx.jpg)
+![](https://i.ormos.uk/33/4f/334f3931c0be8ab3ee8ac34484f422f5f2e8d8ded150cc42a4f8656dde4b20a6.jpg)
 
 [Akroan Phalanx](https://web.archive.org/web/20140227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Phalanx) | Art by [Steve Prescott](https://web.archive.org/web/20140227000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Steve+Prescott%22%5D)
 
@@ -357,7 +357,7 @@ Haemon was back on his feet, weeping openly, taking chances. Nikasios's omnipres
 
 Leandros's arms ached. He tried not to think about Mnesos.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk08_288_cardart_kragmabutcher.jpg)
+![](https://i.ormos.uk/bf/3d/bf3de1a1646660c855de3905403519e76cf6766b911f3ae00aa602ff7c3b1490.jpg)
 
 The brute who had led the horde into the canyon finally stepped into the fight. It was easily ten feet tall, snarling defiance. It raised its blade and attacked.
 
@@ -369,7 +369,7 @@ Kyrillos had the opening, and he went for it. He stepped forward and rammed his 
 
 The minotaur howled and slammed Kyrillos to the ground with one huge fist, then brought one hoof down on his chest. It leered down at him, drooling.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk08_288_cardart_heroesdownfall.jpg)
+![](https://i.ormos.uk/0b/80/0b80352304907b84ccd1f7601d4443794506ebc92ea50991f4f9f8aee1d5fd47.jpg)
 
 [Hero's Downfall](https://web.archive.org/web/20140227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) | Art by [Ryan Pancoast](https://web.archive.org/web/20140227000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Ryan+Pancoast%22%5D)
 
@@ -435,7 +435,7 @@ He turned to face the far end of the canyon, then turned back.
 
 Then more minotaurs poured into the canyon, and Leandros turned to climb the tumbled boulders.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk08_288_cardart_cha148940.jpg)
+![](https://i.ormos.uk/67/1a/671aaecf1ac0c0d2051dbd26c8b8544e642ed09fae5bf202e5ce555b7770966a.jpg)
 
 Art by [Michael Komarck](https://web.archive.org/web/20140227000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Michael+Komarck%22%5D)
 
@@ -453,7 +453,7 @@ A wall. Someone—*minotaurs*—had built a wall around Akros, to keep the Alamo
 
 In the skies directly above Akros, stars flared to sudden, brilliant life, regaining color and motion for the first time in many weeks. Slowly, two figures took shape: brave Iroas and savage Mogis, the twin gods of warfare, respective patrons of the Akroans and the minotaurs. They grappled in the sky, fighting the latest battle in their long and brutal conflict.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk08_288_siblingrivarlymashup.jpg)
+![](https://i.ormos.uk/02/5a/025af0c809b108620bde016efeaaeeda2aea2542d4f49211bd148652fa91c98c.jpg)
 
 But the gods had not returned to *Theros*. The twins were interested in each other, not mortals. There would be no help from that quarter.
 
@@ -465,7 +465,7 @@ The siege of Akros had begun.
 
 * * *
 
-[![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk08_288_ss02262014.jpg)](/en/articles/wallpapers/2014/02-26-wallpaper-of-the-week-anax-duels-the-rageblood-3)
+[![](https://i.ormos.uk/4d/10/4d101b37adadc40b33b7287251e34558b7860dd9ab7d5e7e4fb3f6fa60b66aa0.jpg)](/en/articles/wallpapers/2014/02-26-wallpaper-of-the-week-anax-duels-the-rageblood-3)
 
 Art by [Peter Mohrbacher](https://web.archive.org/web/20140227000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22peter%20mohrbacher%22%5D)
 

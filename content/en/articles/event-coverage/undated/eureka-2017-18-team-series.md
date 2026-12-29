@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/EUreka_Team.jpg)
+![](https://i.ormos.uk/dc/71/dc715aeaec5881224565f99dff435572b635daa337b0dd9535ab13712d456a26.jpg)
 
 Team EUreka returns with only a few roster changes. These players consistently put up solid finishes at the Pro Tour level, so keep your eyes on them in 2017–18 to see how they do at the top tables.
 

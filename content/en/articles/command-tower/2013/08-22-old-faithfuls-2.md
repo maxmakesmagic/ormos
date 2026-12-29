@@ -66,7 +66,7 @@ What makes a deck your favorite?
 
   
   
-![](http://media.wizards.com/images/magic/daily/ct/ct261_planeswakersfavor.jpg)
+![](https://i.ormos.uk/86/49/86497850a5b3e134eaa88ab7f0b63956c1c4aa2c6aba87f4b9be883b92c5147a.jpg)
 
 [Planeswalker's Favor](https://web.archive.org/web/20130822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planeswalker%27s+Favor) | Art by [Rebecca Guay](https://web.archive.org/web/20130822000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Rebecca%20Guay%22%5D)
 
@@ -84,7 +84,7 @@ Hugs and Politics
 
 There's one type of deck that, if personified, would be the closest thing to Commander's mascot: The Group Hug deck.
 
-![](http://media.wizards.com/images/magic/daily/ct/ct261_phelddagrif.jpg)
+![](https://i.ormos.uk/23/8b/238bc62ddedb6960f139c83f772717c8fa55face66844ebccae5279f29c2035b.jpg)
 
 [Phelddagrif](https://web.archive.org/web/20130822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phelddagrif) | Art by [Amy Weber](https://web.archive.org/web/20130822000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Amy%20Weber%22%5D)
 

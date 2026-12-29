@@ -81,7 +81,7 @@ View Vintage Super League decklists [here](/en/articles/magiconline/2015/04-15-v
 
 * * *
 
-![](http://media.wizards.com/2015/mtgo/PlayoffBracket_Semifinals.jpg)
+![](https://i.ormos.uk/13/15/1315e2d0e44feb4fe0d1ca5090595f2ecb24ddea5cbcd696ba9cf0c9004578e5.jpg)
 
 Each playoff match features a best three out of five matches format and each player is allowed to bring up to three new decks to the table. There’s no obligation to bring three different decks, so Eric is allowed to bring three copies of Dredge and go for the 0-13 mark if he really wants to.
 
@@ -89,11 +89,11 @@ Players will label their three decks ahead of time and the first match will be b
 
 The semifinal will be a rematch between the two players who played in last year’s semifinal: Eric and Luis. Luis was victorious that time, as well as in the tiebreaker match this year after these two wound up tied for second place at the end of the regular season. Can the newly crowned number one ranked player in the world avenge those losses? Or will Luis get another shot at the title that eluded him in last year’s final?
 
-![](http://media.wizards.com/2015/mtgo/MatchupPreview_ScottVargasVsFroehlich.jpg)
+![](https://i.ormos.uk/2d/82/2d82bf736300d1964db64c8549c117a8cccb8dd8faf43174af0ad337c6313100.jpg)
 
 The winner will then advance to take on Chris Pikula in the special Sunday edition of Vintage Super League. Chris holds the mark for the best regular season record in the (admittedly short) history of VSL at 7-2, but can he close the deal on Sunday? It’s actually quite a big weekend for Chris as I know he’s also playing a regional Pro Tour Qualifier on Saturday.
 
-![](http://media.wizards.com/2015/mtgo/Pikula_Chris.jpg)
+![](https://i.ormos.uk/c8/05/c8055f8b977b8b83e25265e8dbe64520bae0ae5d0a2453b399bd0503efee8a04.jpg)
 
 Meanwhile, don’t forget that next week will see the debut of the Standard Super League.
 

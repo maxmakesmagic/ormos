@@ -57,28 +57,28 @@ Modern is a format defined by its variety of decks. With options available from 
 
 ### Brian Braun-Duin
 
-![](http://media.wizards.com/2015/events/gpokc15/gpokc15_qq_bbd.jpg)  
+![](https://i.ormos.uk/82/a7/82a769eaf8192051ad06b3127dc3dd9a0c1c7e1a53552afce69b9529d73892fc.jpg)\
 *Brian Braun-Duin*
 
 “I'm playing Blue-Red [Splinter Twin](https://web.archive.org/web/20150912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) because it's the most powerful deck. I had a hard time choosing a deck for this event and one that fits my playstyle, so I wanted to just do the most powerful thing.”
 
 ### Paul Cheon
 
-![](http://media.wizards.com/2015/events/gpokc15/gpokc15_qq_cheon.jpg)  
+![](https://i.ormos.uk/06/82/068287e3a00da3e86493ca3f6cb45bfe569f6fd472817b80bf0372224192dec6.jpg)\
 *Paul Cheon*
 
 “I'm playing Grixis Twin. It's such as open field and Grixis is great for tackling a wide range of decks. The black allows you to grind out the matchups where it's hard to combo, and you still have the combo to be as fast as the aggressive decks.”
 
 ### Sam Pardee
 
-![](http://media.wizards.com/2015/events/gpokc15/gpokc15_qq_pardee.jpg)  
+![](https://i.ormos.uk/e8/45/e845d1aed213c1301366a0f2586d4c8b627fcf9eedba39d79cf4e8001b8cff3c.jpg)\
 *Sam Pardee*
 
 “I'm play Blue-Red [Splinter Twin](https://web.archive.org/web/20150912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin). I don't think it's betterthan the other Twin builds, but it's the one I've played the most. I think it's the best deck in the format because it can play unfair and beat the other unfair decks, but you can also play blue-red control and beat the fair decks.”
 
 ### Nathan Holiday
 
-![](http://media.wizards.com/2015/events/gpokc15/gpokc15_qq_holiday.jpg)  
+![](https://i.ormos.uk/19/26/19265abf1878d37589c731632205a52b0b5dac2d6b5d53ad8a462fa8e8d70613.jpg)\
 *Nathan Holiday*
 
 “I'm playing White-Blue Control, similar to Yuuya's list from Worlds. I think [Kitchen Finks](https://web.archive.org/web/20150912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) is really well-positioned and [Dragonlord Ojutai](https://web.archive.org/web/20150912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) is pretty good, especially with [Minamo, School at Water's Edge](https://web.archive.org/web/20150912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minamo%2C+School+at+Water%27s+Edge). I like decks where I don't have to worry about protecting my threats, and this deck just goes over the top.”

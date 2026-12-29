@@ -71,7 +71,7 @@ render_recovery: []
 ---
 This is my hat.
 
-![](http://media.wizards.com/2016/images/daily/BB20161215_Hat01.jpg)
+![](https://i.ormos.uk/9a/84/9a840398aa4ca41fc30b7aa1e5cbe55a29a803e3464635c8dee9cb1a76596083.jpg)
 
 Readers, hat. Hat, readers.
 
@@ -91,7 +91,7 @@ Many aspects of this hat are a bit enigmatic. To this day, he has no recollectio
 
 The next day, I left for Europe. And well...The hat just stuck. I don't think it ever left my head.
 
-![](http://media.wizards.com/2016/images/daily/BB20161215_Hat02.jpg)
+![](https://i.ormos.uk/65/7c/657c3126eba3806db979fc110c1b35c4d0ffe8e715626f8f871aa76ef58185cd.jpg)
 
 And that's where it all began.
 
@@ -123,31 +123,31 @@ So, what kind of situations should I wear it in? The answer quickly became, "All
 
 Need to give a speech? Wear the hat!
 
-![](http://media.wizards.com/2016/images/daily/BB20161215_Hat03.jpg)
+![](https://i.ormos.uk/26/e6/26e60f2f82115b8eb6424f3a4d7c12f507c96521a4038e54ce07b13ff1053d0f.jpg)
 
 Going to a modeling shoot? Wear the hat!
 
-![](http://media.wizards.com/2016/images/daily/BB20161215_Hat04.jpg)
+![](https://i.ormos.uk/0a/53/0a53fc0beafdb605846fa2e8b3cc786b0f12a1ce3b422965d990ecc5fc90f5ee.jpg)
 
 Visiting Disneyland? Wear the hat!
 
-![](http://media.wizards.com/2016/images/daily/BB20161215_Hat05.jpg)
+![](https://i.ormos.uk/d0/51/d051c5d31cacfe57960394a5911e98fbada7917b5fe0d8278576052320a18370.jpg)
 
 Going to work? Wear the hat!
 
-![](http://media.wizards.com/2016/images/daily/BB20161215_Hat06.jpg)
+![](https://i.ormos.uk/c1/e0/c1e072b29f2c7fd7f3d75409d165a41dcc423b8dbb4c6afdb7e441f86be24911.jpg)
 
 Going for a hike? Wear the hat!
 
-![](http://media.wizards.com/2016/images/daily/BB20161215_Hat07.jpg)
+![](https://i.ormos.uk/7c/d7/7cd729eac30edcf245fb6a36cadf145b3a22955a340e53ec71d4f976d87aae72.jpg)
 
 Dressing up for a show? Wear the hat!
 
-![](http://media.wizards.com/2016/images/daily/BB20161215_Hat08.jpg)
+![](https://i.ormos.uk/a4/3c/a43c6b17c7eac098437a1fd307e292a2a5cf11aa41b9a907ce24a746ff90c7f4.jpg)
 
 Playing *Magic*? Wear the hat, of course!
 
-![](http://media.wizards.com/2016/images/daily/BB20161215_Hat09.jpg)
+![](https://i.ormos.uk/93/2e/932e5b70ba9fcd4d5d15af8535b9d736fe4143d64cca71f6bd8632eb4708c07e.jpg)
 
 I probably wore the same hat for most of the day—no exaggeration—hundreds of days in a row. People began to identify me by it. At GP Las Vegas 2013, multiple players tracked me down to say hello—and told me they spotted me because of my hat.
 
@@ -187,9 +187,9 @@ It was over two years since that fateful holiday of haberdashery where I was giv
 
 It had been all around the world with me. It had seen crowded New York streets and sprawling Irish fields; the Roman colosseum and the Eiffel Tower; rushing waterfalls; and even tropical volcanoes.
 
-![](http://media.wizards.com/2016/images/daily/BB20161215_Hat10.jpg)
+![](https://i.ormos.uk/39/4a/394afd3732e225f176ecbc2c7e8f736f8fead17764ed1415a56084504038b416.jpg)
 
-![](http://media.wizards.com/2016/images/daily/BB20161215_Hat11.jpg)
+![](https://i.ormos.uk/a6/02/a60210d803b7fe6c24ab2bb3d7b11d2ed73c18e531fc5070105d3ed1f2d7df59.jpg)
 
 It had been with me through major life changes. Through hard breakups where I wondered if I'd smile again. Through new friendships where I wondered if I'd ever frown again. Moving to a new place; picking up a new hobby: It was there for everything.
 
@@ -197,7 +197,7 @@ It had been on people's heads. A *lot* of heads. If the number was lower than 10
 
 For GavinCon (my yearly convention-themed birthday party) one year, a local artist even drew an original rendition of it for Artist's Alley. (Which now sits on the desk of *Magic* R&D's Yoni Skolnik.) The popularity of that piece quickly meant it showed up in the collection of GavinCon buttons you could wear to show your alignment to the hat.
 
-![](http://media.wizards.com/2016/images/daily/BB20161215_Hat12.jpg)
+![](https://i.ormos.uk/d7/62/d7625608b00978d1cead4917c0ce77024b4fb303ae73fd96364ea9cfc62e59ed.jpg)
 
 And as the stories built up, as the memories grew, my hat became like a close friend. When I was too close to wind, rather than steady my own balance I would hold my hat down on my head. When I was at Ireland's iconic Cliffs of Moher, I put my hat in my bag and held what I was carrying in there instead, just to avoid the risk of it blowing into the oceans below. The most frightened I've ever been on the Tower of Terror was when my hat blew off my head mid-ride and I thought it was lost in the Twilight Zone forever.
 
@@ -205,7 +205,7 @@ All of this led up to a fateful day in the Caribbean.
 
 I was on Steve Port's yearly *Magic* Cruise, and me and some friends had taken a detour on Saint Martin to visit MaHo beach—a beach where the airplanes land right over your head.
 
-![](http://media.wizards.com/2016/images/daily/BB20161215_Airplane.jpg)
+![](https://i.ormos.uk/e5/8c/e58ce729c24bb751d51df52ff20a1d6bd8b92bc0547e097f8087e5782cca57de.jpg)
 
 Things were going well. I was sitting on the beach, watching planes land surreally just hundreds of feet away. And that's when we spotted a crowd gathering to watch a plane take off.
 
@@ -227,7 +227,7 @@ And that's when I spotted it: all the way out in the ocean. A tiny, grey buoy. A
 
 I had my hat back...but it was completely ruined. Sand poured out every side of the soggy corpse of my one true love.
 
-![](http://media.wizards.com/2016/images/daily/BB20161215_Hat13.jpg)
+![](https://i.ormos.uk/86/d7/86d7f98f485eac7434b2e5eb874758141409968508f95248953bf4e374cd79bc.jpg)
 
 This was it. This was the end.
 
@@ -271,7 +271,7 @@ It was like losing baby teeth: you were suddenly missing a part of yourself you 
 
 Would everything be okay?
 
-![](http://media.wizards.com/2016/images/daily/BB20161215_NoHat.jpg)
+![](https://i.ormos.uk/b3/9a/b39a601c1e116f05ba4934485cf36fc9fe8893947a1569681846568e12e5c48b.jpg)
 
 Well, of *course* people didn't treat hatless me much differently. (Well, aside from many asking the question, "What happened to your hat?") All of the changes I had garnered as a person still stuck with me. I was still just the same-old Gavin—just suddenly with proof I actually did have hair and this wasn't some elaborate ruse to cover up baldness.
 
@@ -289,7 +289,7 @@ To this day, I still occasionally find sand falling out of the hat. It's truly a
 
 Now, I just need to keep it safe from penguins...
 
-![](http://media.wizards.com/2016/images/daily/BB20161215_Hat14.jpg)
+![](https://i.ormos.uk/7d/66/7d66e3c981228a755c994412d6162d5d512af292970a1434fb259cde2df579f3.jpg)
 
 Sometimes it's right to netdeck, and sometimes it's wrong to netdeck. But it's really just about knowing what to learn from the process.
 

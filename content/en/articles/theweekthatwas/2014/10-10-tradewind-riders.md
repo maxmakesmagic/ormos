@@ -77,11 +77,11 @@ As we showed each player a montage of his career and presented him with his new 
 
 Both Guillaume Wafo-Tapa and Makihito Mihara posted the first significant finishes of their careers in Hawaii, with each of them landing in the Top 16. I still remember writing an article about the players who finished 9th—16th in that event, and both players have gone on to become Pro Tour champions; five-time Pro Tour Top 8 competitors; and now, eight years later, two-thirds of the newest Hall of Fame class.
 
-![](http://media.wizards.com/2014/images/daily/halloffame2014_wafotapa.jpg)
+![](https://i.ormos.uk/e2/d6/e2d633a20ffa1c10a3739ab01c27e86fbbee6f9fddf892ef9ce8d2600068af67.jpg)
 
 *Guillaume Wafo-Tapa*
 
-![](http://media.wizards.com/2014/images/daily/halloffame2014_mihara.jpg)
+![](https://i.ormos.uk/f1/c4/f1c41f84601a76bdb1e2ebd1a064cae025968988faa0ee87993ddb99754b152e.jpg)
 
 *Makihito Mihara*
 
@@ -247,7 +247,7 @@ There are no shortage of highlights from that tournament. The most-often cited i
 
 The third member of this year's class of the Pro Tour Hall of Fame is Paul Rietzl, who had been playing Magic for years already and had experienced some success on the Pro Tour. Despite some Top 16 finishes, Rietzl had not yet played on the Sunday stage. He had barely played on any stage for a few years before the Pro Tour returned to Honolulu. After a couple of solid years on the tour during the 2004 and 2005 seasons, he has fallen off and played in just three events between Pro Tour Los Angeles 2005 and the second Hawaii.
 
-![](http://media.wizards.com/2014/images/daily/halloffame2014_rietzel.jpg)
+![](https://i.ormos.uk/6c/08/6c08612e4358120b9e383f63eb541e0f0082e4911b6b5981e1a9d8d249103e59.jpg)
 
 *Paul Rietzl*
 

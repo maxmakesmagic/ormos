@@ -61,7 +61,7 @@ render_recovery:
 ---
 When the smoke and dust had settled on Saturday and the sounds of battle had died down for the night, four players were left who escaped the first day's nine rounds with perfect records of 9-0 still intact: Alessandro Aristei, Alain Bardini, Bart van Etten, and Andrea Sonzogni (pictured below, left to right).
 
-![](http://media.wizards.com/2017/events/gptur17/TUR_9-0.jpg)
+![](https://i.ormos.uk/91/2c/912c2b44d0c57c9ec00b68f8a0e8215c4d21a3dd1c2f4d17cab1bc0a15a55b79.jpg)
 
 Several noted experts had predicted that Ramunap Red was due to rise to the top again, even if it wasn't expected to happen this early in the tournament. In any case, and whatever the mechanism at play here, the card [Ramunap Ruins](https://web.archive.org/web/20170903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ramunap+Ruins) did end up having ten copies go 9-0 ...
 

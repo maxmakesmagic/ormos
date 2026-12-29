@@ -62,7 +62,7 @@ render_recovery: []
 ---
 When Lukka stepped from the Blind Eternities, humidity and heat punched him in the gut. The green light lingering in the murky canopy, the rank taste of rotten flesh on the air, the metallic screeches of unseen beasts, the squelch underfoot of the sodden sphagnum—all these details told him he hadn't arrived in the correct location.
 
-![](https://media.wizards.com/2022/images/daily/Hgw4WUsvvxxU.jpg)
+![](https://i.ormos.uk/50/04/50043495d17db3d7d1e478f39a55b395cd94355b66e478582903c1a24424fb79.jpg)
 
 Art by: [Alayna Danner](https://web.archive.org/web/20230114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Alayna%20Danner%22])
 
@@ -96,7 +96,7 @@ Clenching his thighs around the tree, he removed the harpoon from the bough, unt
 
 On a broad bough, a willowy elf, swinging what looked like a wooden sword, fought alongside a woman dressed in white and gold whose long sword flowed like water. Lukka had seen them before: Nissa, and the woman was called . . . the Wanderer.
 
-![](https://media.wizards.com/2022/images/daily/IlznwXb9otNR.jpg)
+![](https://i.ormos.uk/2e/3e/2e3edcef2d80c28d1154b12ab9c7f5ba0d08325c3153ceb052244065c740eeda.jpg)
 
 Art by: [Alix Branwyn](https://web.archive.org/web/20230114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Alix%20Branwyn%22])
 
@@ -202,7 +202,7 @@ Leathery wings snapped open near his head. A Phyrexian monstrosity swooped downw
 
 The monstrosity swung around, attacking the arm that Nissa gripped him with, ripping at her hand so that she couldn't draw her blade.
 
-![](https://media.wizards.com/2022/images/daily/INiGi1AepDnn.jpg)
+![](https://i.ormos.uk/fd/e4/fde4e8af76babeeaa396e82f604ff9231844d643bd0087c6e8d26f3979465ba7.jpg)
 
 Art by: [Lorenzo Mastroianni](https://web.archive.org/web/20230114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Lorenzo%20Mastroianni%22])
 
@@ -356,7 +356,7 @@ Lukka couldn't tell if they battled or if they played.
 
 Glissa flanked Vorinclex, bringing her bladed arm down across his furred shoulders, and Vorinclex met her, parrying her blow again. Lukka had never seen such a joyous expression of combat. The two of them danced—almost seemed to float—across the bobbing, pallid cilia on the floor.
 
-![](https://media.wizards.com/2022/images/daily/WnID3XaigA61.jpg)
+![](https://i.ormos.uk/cb/51/cb516ed0ecd001ec1626228604206e8d56cef90d644942d236f28228190f959f.jpg)
 
 Art by: [Krharts](https://web.archive.org/web/20230114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Krharts%22])
 
@@ -388,7 +388,7 @@ It was ready to serve him until the end. To lose its life to save him. Such loya
 
 His spine became its spine, and he stood now upon its legs, towering over Glissa. He had his arms, still, sharper and defter, but the Phyrexian's arms now formed a second set of arms with a greater reach. He'd always felt like his weapon was part of him—now it was. He stabbed at Glissa, and she danced back atop the cilia with a bright, encouraging laugh.
 
-![](https://media.wizards.com/2022/images/daily/wje95norJIcO.jpg)
+![](https://i.ormos.uk/40/85/4085ffee04bd9c7a3ba418926dbcaab6c79684197b0984d0f337dcc0c8e3b7f1.jpg)
 
 Art by: [Chase Stone](https://web.archive.org/web/20230114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Chase%20Stone%22])
 

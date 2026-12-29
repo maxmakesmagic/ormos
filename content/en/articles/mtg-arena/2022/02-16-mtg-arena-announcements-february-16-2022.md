@@ -98,7 +98,7 @@ render_recovery: []
 
 # *Kamigawa: Neon Dynasty* Available Now!
 
-![Kamigawa: Neon Dynasty splash image featuring The Wandering Emperor, avatars, pet, and ukiyo-e lands](https://media.wizards.com/2022/images/daily/s5ugwpcfwj8b.png)
+![Kamigawa: Neon Dynasty splash image featuring The Wandering Emperor, avatars, pet, and ukiyo-e lands](https://i.ormos.uk/66/cc/66ccc11b45290b2238d673fadbf00fe30ea75d658fa4614c626f9be29a70e8c6.png)
 
 *MTG Arena* lights up with the newest set, *Kamigawa: Neon Dynasty*, available now. Purchase packs, play in new Sealed and Draft events, and start building new decks using awesome new cards!
 

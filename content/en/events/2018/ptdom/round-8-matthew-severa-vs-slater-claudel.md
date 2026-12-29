@@ -69,7 +69,7 @@ That's where we found Severa going into the end of Day One—in the middle of pa
 
 And they each brought decks that could rattle wins off in a hurry.
 
-![](http://media.wizards.com/2018/events/ptdom/r8_claudel_severa.jpg)  
+![](https://i.ormos.uk/62/f5/62f5bb39b1dac85b002d384bd798d30a55c1a803758e0eb1205f13d53dd94d55.jpg)\
 *Matthew Severa of MetaGame Gurus Sun continued his chase towards 2017-18 Constructed Master in his Round 8 feature match against Cloudpost Crew's Slater Claudel.*
 
 # The Decks
@@ -93,12 +93,12 @@ Claudel looked to take on the metagame with a throwback to pre-*Dominaria* Stand
 
 Each game was fast, and Severa led a blistering start to its logical conclusion in the first game. [Bomat Courier](https://web.archive.org/web/20180601000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomat+Courier) fueled Severa's hand, overcoming removal and [The Scarab God](https://web.archive.org/web/20180601000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God) that Claudel put in the way. [Rekindling Phoenix](https://web.archive.org/web/20180601000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rekindling+Phoenix) was just enough pressure in the air to outrace Claudel's counterattack.
 
-![](http://media.wizards.com/2018/events/ptdom/r8_claudel.jpg)  
+![](https://i.ormos.uk/3e/7a/3e7a3bb22ff9bd876b7d75bf6cb40c9608bdba4bec95e7a9bc1a0fe9400d124c.jpg)\
 *Claudel is looking to make the 2017-18 season his breakout.*
 
 The second game tipped the scales back Claudel's way. Severa drew too many lands, and each of his threats was answered. Claudel cast back-to-back [Doomfall](https://web.archive.org/web/20180601000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomfall)s to cripple Severa's hand, then [The Scarab God](https://web.archive.org/web/20180601000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God), then [Fatal Push](https://web.archive.org/web/20180601000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatal+Push) to take out [Heart of Kiran](https://web.archive.org/web/20180601000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran). It was enough for Claudel to even the score.
 
-![](http://media.wizards.com/2018/events/ptdom/r8_severa.jpg)  
+![](https://i.ormos.uk/8d/c2/8dc2679a5310e1ff4e10e0b70de339a1efc2dc3b066538fcb90a27052f40dddc.jpg)\
 *Matthew Severa has amassed a ton of success at the Grand Prix level, and with his eyes set on Platinum, this Pro Tour may bolster him to the next level.*
 
 The deciding game started before 15 minutes had passed in the round—and the end would come just a few minutes later. Claudel took two mulligans, leaving him with only five cards in hand, but the game was still back-and-forth for several turns.

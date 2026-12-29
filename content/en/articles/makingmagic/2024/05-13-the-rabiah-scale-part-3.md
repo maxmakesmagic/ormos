@@ -189,7 +189,7 @@ With all that covered, let's start talking planes. I'll be going in alphabetical
 
 ## Arcavios
 
-![Archway Commons](https://media.wizards.com/2024/images/daily/I0yNSB8iHl23.jpg) 
+![Archway Commons](https://i.ormos.uk/d9/13/d91399d50656280fdcee546f7bf3e597f4135d676a776e3389e93a2ac392b2eb.jpg)
 
 Archway Commons | Art by: [Piotr Dura](https://web.archive.org/web/20240513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Piotr]+[Dura]) 
 
@@ -221,7 +221,7 @@ The plane is popular. It has a strong mechanical and creative identity, although
 
 ## Eldraine
 
-![Fabled Passage](https://media.wizards.com/2024/images/daily/zukvui357bl0.jpg) 
+![Fabled Passage](https://i.ormos.uk/0c/5c/0c5ce47381a87c8f6f8a591d7f2c514904a072ec1cb3a7d723b37ae0351bb245.jpg)
 
 Fabled Passage | Art by: [Howard Lyon](https://web.archive.org/web/20240513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Howard]+[Lyon]) 
 
@@ -253,7 +253,7 @@ The plane is well liked, and there's plenty of material to work with. It's in gr
 
 ## Ikoria
 
-![Raugrin Triome](https://media.wizards.com/2024/images/daily/N0T4QzchynxR.jpg) 
+![Raugrin Triome](https://i.ormos.uk/30/d9/30d93f67c4f6473bd10aa94f303c4afe5ddb18de86f4ee25b64c01a552918790.jpg)
 
 Raugrin Triome | Art by: [Jonas De Ro](https://web.archive.org/web/20240513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Jonas]+[De]+[Ro]) 
 
@@ -285,7 +285,7 @@ Ikoria is a tricky plane to grade. It originates from a popular set with a flavo
 
 ## Kaldheim
 
-![Axgard Armory](https://media.wizards.com/2024/images/daily/RW6PwhZgMChb.jpg) 
+![Axgard Armory](https://i.ormos.uk/25/d3/25d34594497ebc1da7c167fa8010ad09b050c5ac2291b92630eb938389b2fa11.jpg)
 
 Axgard Armory | Art by: [Cliff Childs](https://web.archive.org/web/20240513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Cliff]+[Childs]) 
 
@@ -317,7 +317,7 @@ The plane has a strong flavor that players want to see more. It has a solid mech
 
 ## Kylem
 
-![Bountiful Promenade](https://media.wizards.com/2024/images/daily/0OgINcVGIf92.jpg) 
+![Bountiful Promenade](https://i.ormos.uk/49/9d/499dbf86a8a862748945b319538a8527a0da424c89e5ae446ad1847cfecfa48a.jpg)
 
 Bountiful Promenade | Art by: [Jung Park](https://web.archive.org/web/20240513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Jung]+[Park]) 
 
@@ -349,7 +349,7 @@ There's just not a lot for a premier set to work with. Yeah, it's mostly a blank
 
 ## New Capenna
 
-![Cabaretti Courtyard](https://media.wizards.com/2024/images/daily/itNeWMFJ55U7.jpg) 
+![Cabaretti Courtyard](https://i.ormos.uk/02/a7/02a77f531f8b84096be12c0cd4702ddd195eb3ca3c05f7825d43f80498bd7a8c.jpg)
 
 Cabaretti Courtyard | Art by: [Kasia 'Kafis' Zielińska](https://web.archive.org/web/20240513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Kasia]+[Kafis]+[Zieli%C5%84ska]) 
 
@@ -381,7 +381,7 @@ New Capenna has several positives going for it. It has a strong mechanical and c
 
 ## Thunder Junction
 
-![Arid Archway](https://media.wizards.com/2024/images/daily/ggqkrJTnzHrF.jpg) 
+![Arid Archway](https://i.ormos.uk/79/a4/79a40caa78b9edc6c894a95bd6b31368f7bb9a4f6f9d6136c3ad980026c97a8c.jpg)
 
 Arid Archway | Art by: [Raymond Bonilla](https://web.archive.org/web/20240513000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Raymond]+[Bonilla]) 
 

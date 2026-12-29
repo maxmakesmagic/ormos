@@ -81,7 +81,7 @@ Shuhei Nakamura is a name that you first saw near the top of the standings way b
 
 His opponent, Jeremy Neeman, has been a rising Australian star, hitting his stride recently. He has been finishing strongly in Grand Prixs, Pro Tours, and Australia Nationals for about five years now. In fact, his progression at Aussie Nationals has gone from 8th to 4th to 2nd. The only reason he didn't win the event this year is because he didn't attend to be present at his brother's wedding. His name quickly became one you recognized, but you didn't necessarily remember why. And then he won Grand Prix Sydney last year and made Top 8 of Pro Tour Philadelphia this year. Follow that up with winning Grand Prix Brisbane a few weeks ago (giving him back-to-back Australian Grand Prix wins) and you have an incredibly good reason to remember his name. If he continues to put up performances like that, there will be no way to forget him.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/fm2%20nakamura_vs_neeman.jpg)
+![](https://i.ormos.uk/99/f3/99f347de5733548b5cc3508bf6907b5ec8ef64bb547ceacff63892c1d847a330.jpg)
 
 *2011 Hall of Fame inductee Shuhei Nakamura squares off against Jeremy Neeman, Australian mage and Grand Prix Brisbane winner.*
 

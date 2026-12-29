@@ -108,7 +108,7 @@ Reconciling these conflicts was the most difficult part of the process. We start
 
 Ultimately, we decided that providing maximum flexibility would be the best way to support both specialists and omnivores, all while simplifying the system. This means that 2020 players will only be earning a single Premier Play entry object, Qualifier Points (QPs). No more tracking half-a-dozen different Premier Play currencies and rotation schedules. With a universal QP, you'll only need to know how many QPs you have, when the next event you want to join is scheduled, and when the season ends.
 
-![](https://media.wizards.com/2019/images/daily/mVnqoC2N3C.png)
+![](https://i.ormos.uk/6d/35/6d3550c0d7328bc14f650ff56a7792cfe12314b134e0c451592e3aa869590d5f.png)
 
 # Qualifying, Like a Boss
 
@@ -164,7 +164,7 @@ While we are supporting Vintage formats as a place to earn QPs, the current part
 
 So, to recap PTQs:
 
-![](https://media.wizards.com/2019/images/daily/17CUKvupdu.png)
+![](https://i.ormos.uk/c9/d5/c9d5823d7b91e70869d5f2a5c215d60c62a88c2911e74b6b810080d4e428e6b0.png)
 
 **The Champions Showcase**
 
@@ -246,7 +246,7 @@ The first Champions Showcase will be held in person in the Seattle, Washington a
 
 To recap the Champions Showcase process:
 
-![](https://media.wizards.com/2019/images/daily/G2uaMKfGmS.png)
+![](https://i.ormos.uk/22/36/22365b53157e6ac325730d866cee5deebec29fd236af556ea74f829eca7750e7.png)
 
 # Cleanup Step
 
@@ -278,7 +278,7 @@ Whew! That's a lot of information, so here is the tl;dr:
 
 And for you visual folks, here is a chart for how a season works:
 
-![](https://media.wizards.com/2019/images/daily/DRQmhn8vza.png)
+![](https://i.ormos.uk/b4/53/b453c420e4c0a8beb99bb637c92fa3983ed9fab357ea233e25b0963ad829a407.png)
 
 The new Premier Play Program isn't the only big change we have in store for 2020, but I'm going to save that information for an update early next year, as this article is already too long.
 

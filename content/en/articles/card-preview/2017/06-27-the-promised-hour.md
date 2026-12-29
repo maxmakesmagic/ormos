@@ -62,7 +62,7 @@ render_recovery: []
 ---
 Green: the color of environmental connection. Some of the most iconic green spells allow you to increase the number of lands you have in play, and their flavor is almost always verdant. [Rampant Growth](https://web.archive.org/web/20170627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth), [Explosive Vegetation](https://web.archive.org/web/20170627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explosive+Vegetation), [Cultivate](https://web.archive.org/web/20170627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cultivate)—these are the kinds of effects that would make Nissa proud. After all, they showcase a powerful bond between a spellcaster and the land they inhabit.
 
-![Cultivate](http://media.wizards.com/2017/images/daily/cardart_E01_Cultivate.jpg)
+![Cultivate](https://i.ormos.uk/ba/68/ba6826673e36180e370584f50c4ed5242649d9860b2aef578717f8d09bae24d2.jpg)
 
 [Cultivate](https://web.archive.org/web/20170627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cultivate) | Art by [Anthony Palumbo](https://web.archive.org/web/20170627000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bAnthony%5d+%5bPalumbo%5d)
 
@@ -88,7 +88,7 @@ As with everything in *Amonkhet* block, I love how Hour of Promise's flavor ties
 
 Speaking of the locust god, let's take a closer look at how it is depicted in Jonas De Ro's gorgeous digital painting.
 
-![Hour of Promise](http://media.wizards.com/2017/images/daily/c4rd4r7_kmUmcOJS02.jpg)
+![Hour of Promise](https://i.ormos.uk/98/64/98640427454a5d268655f669a572247757f32ed1c1f44dbed84fd7752c50c7e5.jpg)
 
 Hour of Promise | Art by [Jonas De Ro](https://web.archive.org/web/20170627000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bJonas%5d+%5bDe%5d+%5bRo%5d)
 

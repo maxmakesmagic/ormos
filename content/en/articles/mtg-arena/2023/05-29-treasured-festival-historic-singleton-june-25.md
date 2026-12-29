@@ -62,16 +62,16 @@ render_recovery: []
 ---
 Ixalan is a plane full of wonderous treasure—so much treasure that you may have trouble knowing what to do with it all! In the Treasured Festival: Historic Singleton event, you can collect Treasure card styles—four wins gets them all!
 
-![Gold-Forged Thopteryx Treasure card style](https://media.wizards.com/2023/images/daily/cardstyle_treasure_gold-forged_thopteryx.png)  
+![Gold-Forged Thopteryx Treasure card style](https://i.ormos.uk/86/a8/86a84dde9fd5ec8c124dbf5901ea6d54bd6027b22eab3f7a8eb608dcbbbfb491.png)\
 Gold-Forged Thopteryx Treasure card style 
 
-![Tranquil Frillback Treasure card style](https://media.wizards.com/2023/images/daily/cardstyle_treasure_tranquil_frillback.png)  
+![Tranquil Frillback Treasure card style](https://i.ormos.uk/81/9a/819adbf52ad18d0bbb47b3733a4ddba8497df9bdbde8e8eb91de4a57f46b77c8.png)\
 Tranquil Frillback Treasure card style 
 
-![Filter Out Treasure card style](https://media.wizards.com/2023/images/daily/cardstyle_treasure_filter_out.png)  
+![Filter Out Treasure card style](https://i.ormos.uk/fe/d4/fed40830244c971da4a513c9c62860f67576fc4a960c970e451f9e27e8653bc0.png)\
 Filter Out Treasure card style 
 
-![Harnessed Snubhorn Treasure card style](https://media.wizards.com/2023/images/daily/cardstyle_treasure_harnessed_snubhorn.png)  
+![Harnessed Snubhorn Treasure card style](https://i.ormos.uk/aa/35/aa35f7c4adefa44aed29d2d105322dcfe798f4dd0d719f62d51c098e255d3b97.png)\
 Harnessed Snubhorn Treasure card style 
 
 Bring a [60-card Historic deck](https://web.archive.org/web/20230529000000/https://magic.wizards.com/en/formats/historic) with no duplicates besides basic lands and excluding [cards in the banned list (see below)](#historicbanned). At the start of each of your upkeep phases, you create an artifact Treasure token to sacrifice for a mana of any color, reaping the bounty of Ixalan!

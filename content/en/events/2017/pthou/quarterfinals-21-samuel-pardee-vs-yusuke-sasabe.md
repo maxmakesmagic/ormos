@@ -75,7 +75,7 @@ Pardee might just agree. While he picked a different MVP, his two main-deck Kali
 
 But only one of Kalitas' warriors gets to face down the rest of the red horde staring them down. Godspeed, you heroes. Godspeed.
 
-![](http://media.wizards.com/2017/events/pthou/qf_pardee_sasabe.jpg)  
+![](https://i.ormos.uk/59/a0/59a0e7fe42c9a5245b464a6b3dae314874ba5948f1ba30c8734056f641484f23.jpg)\
 *Samuel Pardee and Yusuke Sasabe clash in a battle between the two non-red decks of the Top 8.*
 
 # The Games
@@ -92,7 +92,7 @@ The Pardee was just getting started.
 
 This time, Sasabe slowed things down a bit, skipping any creatures until his third turn, using those first few turns to merely [Fatal Push](https://web.archive.org/web/20170730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatal+Push) a [Grim Flayer](https://web.archive.org/web/20170730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Flayer). Presumably down some very spooky stairs. They did not survive.
 
-![](http://media.wizards.com/2017/events/pthou/qf_pardee.jpg)  
+![](https://i.ormos.uk/09/d8/09d8961867086a53733861ce4a10327a2be52482e7c306bcb58e6c56f52ccd9c.jpg)\
 *Pardee locked Platinum and a Worlds invite with his Top 8, but he's not done yet.*
 
 But Nissa did, and she and [Tireless Tracker](https://web.archive.org/web/20170730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker) begun to insulate Pardee's board against the Zombie horde Sasabe was assembling. However, a pair of [Dark Salvation](https://web.archive.org/web/20170730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Salvation) blew up Pardee's position while adding to Sasabe's.
@@ -109,7 +109,7 @@ Also moving the game forward was Sasabe's [Dread Wanderer](https://web.archive.o
 
 That was the issue with Pardee's “kill all of the things” plan—Zombies often didn't stay dead for long. His better plan was always to play larger creatures that Sasabe's removal couldn't touch and his creatures couldn't slog through. Larger creatures that weren't 4/4s or smaller, or at least didn't stay that size for long. Maybe they cost more than 4 mana so they were also [Fatal Push](https://web.archive.org/web/20170730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatal+Push) proof. Maybe they were giant robots, because giant robots are awesome.
 
-![](http://media.wizards.com/2017/events/pthou/qf_sasabe.jpg)  
+![](https://i.ormos.uk/77/c8/77c85ef4d13dce512318226ec12ce909e29cdd429aec5ed790bd839f39fbb25d.jpg)\
 *Sasabe's Zombies have some resiliency, but Pardee has a lot of removal.*
 
 Enter: Two [Verdurous Gearhulk](https://web.archive.org/web/20170730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdurous+Gearhulk)s.

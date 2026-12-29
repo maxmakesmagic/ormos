@@ -80,7 +80,7 @@ The forests of Innistrad were not a welcoming place: thick, shadowed, the twiste
 
 Yet Algli remembered a time when the roots had not seemed to wrench themselves free of the forest floor to trip her as she passed, when the feeling of being watched by hungry eyes had come only as she traveled deeper. Now, so much as a glance at the treeline from the paltry safety of town brought that prickle of fear down her spine.
 
-![Graveyard Trespasser](https://media.wizards.com/2021/images/daily/RQzlEYVFWr.jpg)
+![Graveyard Trespasser](https://i.ormos.uk/c6/77/c677b06e5be585e1c574c723984847a6965be02399315ad9f51a2236b3580464.jpg)
 
 Graveyard Trespasser | Art by: [Chris Rallis](https://web.archive.org/web/20211001000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rallis%22%5D)
 
@@ -112,7 +112,7 @@ The three gathered in the clearing and prepared the ground, and when the swollen
 
 As the last of the beseeching prayer left Algli's lips, the wind itself fell hush, and a dark thrill ran through her.
 
-![Ecstatic Awakener](https://media.wizards.com/2021/images/daily/NmvqqRqhyS.jpg)
+![Ecstatic Awakener](https://i.ormos.uk/a9/ff/a9ff40428b62abbcd466bb53121f16129b8ea4264c6af7426f9517b74e247ff3.jpg)
 
 Ecstatic Awakener | Art by: [Tuan Dong Chu](https://web.archive.org/web/20211001000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Tuan%20Dong%20Chu%22%5D)
 
@@ -136,7 +136,7 @@ No matter how she willed it through her tears, death did not come. The embers of
 
 A dark-haired woman sat perched on a rotting log, just out of reach of the pale moonlight. She was clad in a warrior's padded gambeson, her hand to her side, covering a dark stain. Her other hand rested on a pronged spear in an old style. Older even than the spears Algli had seen displayed in church before she'd stopped attending and turned her faith to the darker corners of the Plane. The spear meant nothing on its own. Many of Avacyn's churches had been ransacked. A would-be robber, then, perhaps wounded by Olutio or Sruta? Algli shifted her weight, wary. She was old, but to be old on a Plane as cruel as this meant one was either clever or deadly. Algli may not look it, but there was still fight in her.
 
-![Liesa, Forgotten Archangel](https://media.wizards.com/2021/images/daily/HDQYsO2arZ.jpg)
+![Liesa, Forgotten Archangel](https://i.ormos.uk/b5/f3/b5f3d2fc46e5b31739bb8a1d540fac0c64a7ea4301d18f14336a3e7e069e07ca.jpg)
 
 Liesa, Forgotten Archangel | Art by: [Dmitry Burmak](https://web.archive.org/web/20211001000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Dmitry%20Burmak%22%5D)
 
@@ -202,7 +202,7 @@ The Buried Lord had drawn her here, and through their bond, she felt his awakene
 
 They found the gutted remains of Olutio first, the man Algli had described as their sect's leader, the man with connections to scraps of grimoires and the researcher. His corpse was chewed and pulled halfway into the ground, his robes still wet with his own blood.
 
-![Infernal Grasp](https://media.wizards.com/2021/images/daily/RLZzmQbKVX.jpg)
+![Infernal Grasp](https://i.ormos.uk/33/a3/33a3d513200db4be73894b672f31cf586b78e965dfe39294c6430911172b2b9d.jpg)
 
 Infernal Grasp | Art by: [Naomi Baker](https://web.archive.org/web/20211001000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Naomi%20Baker%22%5D)
 
@@ -242,7 +242,7 @@ Liesa called on her light, let power crackle down the pronged blade of her spear
 
 "I am forgiving," the Buried Lord called. "But I am hungry. Give me the third, and she will be my last. We will form that alliance you crave. We'll nurture the poor little humans. Dark and light: a prosperous kingdom of dusk!"
 
-![Lord of the Forsaken](https://media.wizards.com/2021/images/daily/N0eh263eCSto.jpg)
+![Lord of the Forsaken](https://i.ormos.uk/be/32/be32efb7e6505a3d6de7cc89d7c35cc93b6f0ecdcf2dd0c09636ecd1d5f52272.jpg)
 
 Lord of the Forsaken | Art by: [Kekai Kotaki](https://web.archive.org/web/20211001000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Kekai%20Kotaki%22%5D)
 

@@ -82,7 +82,7 @@ If you play in an FNM in April, you could pick up a [Blighted Fen](https://web.a
 ![](http://media.wizards.com/2016/images/daily/aI5ATVHfWK.png)
 
   
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_-ZNjlhbGTei.jpg)
+![](https://i.ormos.uk/c6/b7/c6b7ec8923d3a31bccfe5bc550be99d6ae8d8c9143f6f7b52a7a9c372d15fb29.jpg)
 
 Blighted Fen Promo | Art by [Jason Felix](https://web.archive.org/web/20160331000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Felix%22%5d)
 
@@ -93,7 +93,7 @@ Fun fact: Mark Zug had only ever painted one Goblin before in his illustrious *M
 ![](http://media.wizards.com/2016/images/daily/mXgXDp2e0D.png)
 
   
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_mXgXDp2e0D.jpg)
+![](https://i.ormos.uk/dd/d1/ddd1d1ef224e84c7b951b6c39f2e6e150e4ad275b6b199b82e656194bcc68607.jpg)
 
 Goblin Warchief Promo | Art by [Mark Zug](https://web.archive.org/web/20160331000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Mark+Zug%22%5d)
 
@@ -104,6 +104,6 @@ Looking for something? Well, if that something is a land, [Sylvan Scrying](https
 ![](http://media.wizards.com/2016/images/daily/gI3A0sa68F.png)
 
   
-![](http://media.wizards.com/2016/images/daily/c4rdar7_gI3A0sa68F.jpg)
+![](https://i.ormos.uk/eb/05/eb0528e2aec2b4faf4e35b182b17a087571f586da3ad486a968656f400221548.jpg)
 
 Sylvan Scrying Promo | Art by [Christine Choi](https://web.archive.org/web/20160331000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Christine%20Choi%22%5d)

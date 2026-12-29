@@ -102,7 +102,7 @@ With 54 Grand Prix taking place from December 2014 to the end of November 2015, 
 
 First up is Shizuoka. Japan's next Grand Prix will be the last chance for pro players to dive into the *Khans of Tarkir* Limited format before *Fate Reforged* is included into the mix. The first 1,000 players to register for this main event with the option of receiving a playmat get the event-exclusive souvenir.
 
-![](http://media.wizards.com/2015/images/daily/OP20150107_ShizuokaPlaymat.png)
+![](https://i.ormos.uk/44/49/44497b61e3f76687edc56317b6c6bac59ab6b0eda6bd3c2a0c9bff98d38f0f98.png)
 
 Additional Shizuoka playmats can be obtained by winning public events during the weekend.
 
@@ -110,13 +110,13 @@ Meanwhile, Grand Prix Omaha will play host to North America's first Modern Grand
 
 Every player who registers for the main event in Omaha will also receive an event-exclusive playmat featuring original artwork from Dan Scott.
 
-![](http://media.wizards.com/2015/images/daily/OP20150107_OmahaPlaymat.png)
+![](https://i.ormos.uk/20/e5/20e5d30b6474fde065fb389761618c815c342db6b21009996f8e3724c635ba6d.png)
 
 # The Flashback
 
 A few weekends ago, the new year of Grand Prix kicked off in [Milan](/en/articles/event-coverage/undated/grand-prix-milan-2015) and [Baltimore](/en/articles/event-coverage/undated/grand-prix-baltimore-2015-welcome), debuting new swag as well as twelve more months of big fun, new trophies, and many more attempts to earn Pro Points or an invitation onto the Pro Tour. Since then, two more Grand Prix have taken place in [Manila](/en/articles/event-coverage/undated/grand-prix-manila-2015) and [Denver](/en/articles/event-coverage/undated/grand-prix-denver-2015-welcome), kicking off the new year strong.
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Milan-Black%202.png)
+![](https://i.ormos.uk/22/f1/22f1a3fc1e8d1a5bf263932068cbcaf6499ae62bd1cd96fe357f6a9edefb951b.png)
 
 In Milan, 1,760 players braved travel troubles and public transportation strikes in order to compete in the weekend's main-event Modern madness. When the dust settled, it was Sweden's Magnus Lantto who was left holding the trophy, after dispatching Italy's Niccolo Bellini in a [Birthing Pod](https://web.archive.org/web/20150107000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) mirror final match. The Pod on Pod ending to the event came as a surprise, given the prevalence of decks taking advantage of [Treasure Cruise](https://web.archive.org/web/20150107000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) alongside Delver's popularity.
 
@@ -126,7 +126,7 @@ The full coverage can be found [here](/en/articles/event-coverage/undated/grand-
 
 [Deck Tech: Slivers, with Gabriele Schito](https://web.archive.org/web/20160510144123/http://magic.wizards.com/en/events/coverage/gpmil15/deck-tech-slivers-gabriele-schito-2014-12-14)—Coverage reporter and Hall of Famer Olle Rade sat down with Italy's Gabriele Schito to discuss his choice for Grand Prix Milan: Slivers!
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Baltimore-Black%202.png)
+![](https://i.ormos.uk/11/22/11229259f80d7ba8bc56b41c9c1b18f12f9adcb3ab97d9e204383b8c89fb3835.png)
 
 Meanwhile, Baltimore challenged competitors on their knowledge of *Khans of Tarkir* Limited. A total of 1,235 players made the trek to Maryland to show off not only their fluid understanding of the format in Sealed and Booster Draft, but also their ability to go a step beyond their competition in tackling underrated strategies.
 
@@ -138,7 +138,7 @@ Full coverage can be found [here](/en/articles/event-coverage/undated/grand-prix
 
 [Drafting with Ben Stark](/en/events/2014/gpbal15/drafting-with-ben-stark)—Coverage reporter Peter Rawlings made his full-weekend debut in Baltimore, and he wasted no time in getting into the thick of the top tables when he sat down with Hall of Famer Ben Stark to observe his first draft of the day. How did Stark handle a draft gone awry? Read about it for yourself!
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Manila-Black%202.png)
+![](https://i.ormos.uk/83/da/83dabbff5d02edf5c63fcdea0e110bdf7b5b694b6236695b9d3df8e2d6801b5b.png)
 
 Last weekend, Manila was one of two Grand Prix going on that highlighted the current Standard format before *Fate Reforged* makes its way onto the scene later this month. The Top 8 for this 1,401-player event featured globetrotters Martin Juza and Christian Calcano alongside Asian superstars Lee Shi Tian, Tzu Ching Kuo, and Hall of Famer Makihito Mihara in a playoff that featured eight different countries.
 
@@ -150,7 +150,7 @@ Full coverage can be found [here](/en/articles/event-coverage/undated/grand-prix
 
 [Sick Beats](/en/events/2015/gpman15/sick-beats)—Coverage reporter Neale Talbot caught up with Lee Shi Tian last weekend to see how his [Jeskai Ascendancy](https://web.archive.org/web/20150107000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy) deck was performing during the weekend.
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Denver-Black.png)
+![](https://i.ormos.uk/1e/ef/1eef71685a178fc1adef7dca96ebac57e7776ed0d6d5d3818d2b88e802fceba6.png)
 
 Denver, Colorado, also played host to a Standard Grand Prix last weekend, with 1,397 players making the trek out to compete in what Hall of Famer Paul Rietzl said is "possibly the best Standard ever" during the weekend.
 

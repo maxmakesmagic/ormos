@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Saito stumbled on mana for the first game, eventually landing a [Fabled Hero](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fabled+Hero) but being unable to attack effectively with it. Kamaruddin had no such issues, powering out and then suiting up a [Wingsteed Rider](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingsteed+Rider) with an adequate defence to take the first game without any real concerns.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/r6_karamuddin.jpg)
+![](https://i.ormos.uk/ae/d7/aed7acc2235b83713f075c4105cf2fde14c7a9991ae9622c2802c1c5e9a27088.jpg)
 
 *Karamuddin keeps a tight grip on proceedings*
 
@@ -54,7 +54,7 @@ Saito stumbled on mana for the first game, eventually landing a [Fabled Hero](ht
 
 Kamaruddin started the game with a [Favored Hoplite](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Favored+Hoplite) and an [Ordeal of Heliod](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Heliod), getting off to an aggressive start. Saito had a [Leafcrown Dryad](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leafcrown+Dryad), looking mildly concerned at the imposing attacker on the other side of the board. Kamaruddin attacked unblocked with his Hoplite, while Saito cast an [Ordeal of Heliod](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Heliod) on his [Leafcrown Dryad](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leafcrown+Dryad) and attacked. Kamaruddin seemed happy to race, summoning a [Wingsteed Rider](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingsteed+Rider) and passing.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/r6_saito.jpg)
+![](https://i.ormos.uk/4c/80/4c80691a0fbac74f4c9973af4a5fd5222b71ac6d703b515efd9a0f254ca79d1d.jpg)
 
 *Saito feels the pinch*
 

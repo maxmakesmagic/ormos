@@ -113,7 +113,7 @@ Luckily, the players embraced it. It did a good job of being a proto-version of 
 
 Design walks a tightrope between trying to innovate and do cool new things while also keeping the game's complexity from spiraling out of control. We have to be very careful about where and how we use complex mechanics. Manifest, though, is an example of where I believe complexity was used successfully.
 
-![](http://media.wizards.com/2015/images/daily/cardart_FRF_Rageform.jpg)
+![](https://i.ormos.uk/81/d8/81d8c20eac4fac1e5d2ba5c3a572d16d5bb51fbe1f543234bbfce7956e0a1d22.jpg)
 
 [Rageform](https://web.archive.org/web/20150824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rageform) | Art by [Richard Wright](https://web.archive.org/web/20150824000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Richard+Wright%22%5d)
 
@@ -139,7 +139,7 @@ We made a whole bunch of mistakes here, so I'm going to run through all the majo
 
 *Dragons of Tarkir* had the most Dragons ever in the history of the game, beating the record of . . . *Fate Reforged*. If you want to make something exciting, you probably need to refrain from putting that element into the thing that comes right before—especially in large numbers. *Fate Reforged* flavorfully wanted a lot of Dragons, as Sarkhan went back in time to when Dragons were still alive, and we felt it was important to see the Dragons. In retrospect, we should have found ways to show that the Dragons were there with fewer Dragon cards in the set. I would have kept the rare cycle of legendary Dragons (as that did need to be there) and pull the rest of the Dragons from the set, especially the common. That card should have been in *Dragons of Tarkir*, because the set really, really wanted a common Dragon (see below). This way, *Fate Reforged* would introduce the five important Dragons, but their footprint in the set would have been tiny and it wouldn't have satiated the desire for Dragons.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DTK_Silumgars-Command.jpg)
+![](https://i.ormos.uk/41/15/41158b636f7129dff5b97588e0ab261daf7316c951be937c90ea88f7dd817304.jpg)
 
 [Silumgar's Command](https://web.archive.org/web/20150824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%27s+Command) | Art by [Nils Hamm](https://web.archive.org/web/20150824000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Nils+Hamm%22%5d)
 
@@ -157,7 +157,7 @@ Yes, Dragons are beloved, but not by all players. In particular, Dragons histori
 
 Erik Lauer and his developers did work hard to make tournament-viable Dragons, but it took a while for players to realize that was true. I'm not sure if this mistake stemmed from choosing Dragons as the theme or not having a larger context to make the set sound more appealing to a bigger group of players.
 
-![](http://media.wizards.com/2015/images/daily/cardart_FRF_Outpost-Siege.jpg)
+![](https://i.ormos.uk/3c/9f/3c9f1080ec13822d5e0de0aa6304b9d8f0c5b8ababf7d0aab9f4229e3637f41c.jpg)
 
 [Outpost Siege](https://web.archive.org/web/20150824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outpost+Siege) | Art by [Daarken](https://web.archive.org/web/20150824000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daarken%22%5d)
 
@@ -183,7 +183,7 @@ The name "megamorph" came from design. We wanted "morph" in the name so that pla
 
 For most of the other mistakes, I think I know what I'd do if I had to do the block over again. The solution to this one, though, is far less obvious. *Magic* has a long history of creating cool, exciting worlds and then trashing them. I believe it is one of the biggest issues with a three-set block, that the need to make the last set so different mechanically pushes us to do radical things to the world to match the environmental shift.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DTK_Obscuring-Aether.jpg)
+![](https://i.ormos.uk/f1/26/f12646746fe0de89f3143f98b468a322e8eb64be19538b002e45a60113825c92.jpg)
 
 [Obscuring Æther](https://web.archive.org/web/20150824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=394637) | Art by [Min Yum](https://web.archive.org/web/20150824000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Min+Yum%22%5d)
 
@@ -209,7 +209,7 @@ I believe experienced players had a lot of fun with *Khans of Tarkir* block and 
 
 With all that said, I'm giving us half a thumb up. Design did a lot to make everything play smoothly together, and we worked hard to make sure that the majority of the mechanics were simple and easy to learn. We lose half a thumb because, while we did noble work, we didn't reach the level I would have liked. Quite possibly, it may have been impossible with all the mechanics we had, but that just means maybe we had too many.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DTK_Dragonlords-Servant.jpg)
+![](https://i.ormos.uk/75/e3/75e37a6a1635f473aa6b5801a39ef9ea20c3002b3393d5f0805a598857b02ee7.jpg)
 
 [Dragonlord's Servant](https://web.archive.org/web/20150824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord%27s+Servant) | Art by [Steve Prescott](https://web.archive.org/web/20150824000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Steve+Prescott%22%5d)
 
@@ -225,7 +225,7 @@ The other thing that I really enjoyed from a design aspect was how the set did o
 
 Like last year, we ended at two-and-a-half thumbs. (Maybe the thumb metaphor is odd with three goals.) That matches what I said up front, in that I thought this was a positive year but not a complete success.
 
-![](http://media.wizards.com/2015/images/daily/cardart_FRF_Heros-Blade.jpg)
+![](https://i.ormos.uk/da/be/dabeb51133dc4ce42d3bec38ea0f4ac102dc95c5c1a1c179ad55fb9a47618ee0.jpg)
 
 [Hero's Blade](https://web.archive.org/web/20150824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Blade) | Art by [Aaron Miller](https://web.archive.org/web/20150824000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Aaron+Miller%22%5d)
 

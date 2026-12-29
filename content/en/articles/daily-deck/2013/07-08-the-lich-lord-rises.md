@@ -211,7 +211,7 @@ I've had a lot of fun playing this deck, and if your play group frowns on counte
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/dimir_02.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/62/c9/62c9af2ba581b4594537f09aff8562993e9cbef1017b282e20d1f630e7ee2399.jpg)
 
 ![Luis Scott-Vargas](https://i.ormos.uk/d1/ee/d1eef54981c8c7080b1847ba9b8326a41540131916b71901c1ab48d455f40043.jpg)**Luis Scott-Vargas**  
 [@lsv](https://twitter.com/lsv)  

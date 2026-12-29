@@ -130,7 +130,7 @@ Three days slipped steadily by. Kaya returned to her rented room, refusing Teysa
 
 Rumors swirled in the streets, bitter, writhing things with teeth that snap and bite. There had been a theft at the Orzhov party, they said; some guild member had lost a precious heirloom and was going to be furious until it could be reclaimed. There had been a betrayal. An affair had been uncovered. All manner of crimes had apparently happened on the grounds of Karlov Manor, and because both the Agency and the Azorius had been present, both groups were being spoken of with uncommon disdain.
 
-![](https://media.wizards.com/2024/images/daily/kLR8GfjDYR9U.png)
+![](https://i.ormos.uk/e0/c0/e0c0815daeac216ffa61d5840706171fe80a629db9e4d45857d29c5c8257ea98.png)
 
 Art by: [Tony Foti](https://web.archive.org/web/20240109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Tony%20Foti%22])
 
@@ -270,7 +270,7 @@ Etrata stared at him, apparently bewildered by his sudden change of directions. 
 
 "My point would be, the people who know about you speak *very* highly of your skills. You're supposedly one of the best that House Dimir has to offer, the cream of their crop, as it were. Please, for the sake of my unsettled thoughts, will you tell me why you chose to kill such a prominent target in such a public way? Not to mention the theatrics surrounding the body. You had plenty of time to commit the murder and make your escape, but you remained on the grounds even before the wards were raised to prevent your exit. That isn't the work of a professional. Why commit such a grievous crime in such a manner and not make your escape while you could?"
 
-![](https://media.wizards.com/2024/images/daily/ycSGbmZo9QxQ.png)
+![](https://i.ormos.uk/57/dd/57ddb7d57b00fb8c3920a2edbd53e603057cc0b7e42c56f080d087a35f6a6888.png)
 
 Art by: [Anastasia Ovchinnikova](https://web.archive.org/web/20240109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Anastasia%20Ovchinnikova%22])
 
@@ -346,7 +346,7 @@ Teysa was there, sprawled on the floor next to the desk where she received visit
 
 Teysa was gone. Knees threatening to buckle and drop her to the floor, Kaya staggered into the room, heading for the body of her friend. Death wasn't the end, not for the Orzhov, but Teysa, for all her entanglements with the dead, had always been one of the most vitally *alive* people Kaya knew. And all that was over now. Another friend gone. Another body to bury.
 
-![](https://media.wizards.com/2024/images/daily/3AdxdKDwuEwi.png)
+![](https://i.ormos.uk/d0/cc/d0cc016d0780d240941f81339d19871ffd0fb40791afd31a0c3aa9076629e8f0.png)
 
 Art by: [Jodie Muir](https://web.archive.org/web/20240109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Jodie%20Muir%22])
 

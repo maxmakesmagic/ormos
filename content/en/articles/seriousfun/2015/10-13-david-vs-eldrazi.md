@@ -168,7 +168,7 @@ Another option is to make the Powerhouse into the Teacher. With a player as skil
 
 Another option to leveling the disparity is shifting decks. The players each choose a deck, then pass that deck to the left, or across, or whatever method you choose, so the Powerhouse is now using a less powerful deck. Since Renee is still the strongest player, she will continue to carry the target, but with a weaker deck, she may not need constant attention. This will also give every player an opportunity to play with a deck put together by the Powerhouse. Players may not have the card pool to build the deck, but if they see the card interactions and how the deck works, they can apply that to their card pools and build better decks.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DTK_Avatar-of-the-Resolute.jpg)
+![](https://i.ormos.uk/de/b0/deb08fbe0d8a3b1538506c972c3bf2e67ac36c0802830311d25227221d2be137.jpg)
 
 [Avatar of the Resolute](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avatar+of+the+Resolute) | Art by [Jeff Simpson](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Jeff+Simpson%22%5D)
 
@@ -190,7 +190,7 @@ This describes groups who are all relatively on the same level, except one playe
 
 Before going further, if you think this is you, ask yourself if you are just on a prolonged dry spell. I've gone very long stretches without winning and begun to doubt myself. Generally building a few new decks or just rehashing the decks I have, along with refocusing my attention during games, is enough to get a few wins back. You can help your situation all on your own, probably fairly quickly. You are not the ones I'm describing here.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Sure-Strike.jpg)
+![](https://i.ormos.uk/c8/21/c821a7d27aab82356c120c79d705abecb939c13e576555886182306c59308b6c.jpg)
 
 [Sure Strike](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sure+Strike) | Art by [Jakub Kasper](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Jakub+Kasper%22%5D)
 

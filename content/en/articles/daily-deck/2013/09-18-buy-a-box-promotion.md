@@ -60,7 +60,7 @@ archive_source:
   sha256: f744326f69e454b36279bcc4e9ac35b763bd449174877597112b31607fac9c6e
 render_recovery: []
 ---
-![](http://media.wizards.com/images/magic/tcg/products/ths/EN_THS_BuyABox_Booster_Display.jpg)
+![](https://i.ormos.uk/fc/72/fc72ba2ffe18699281b5e97af19e6dda853ac1577ea0a97bad25eaa70f09d66e.jpg)
 
 Here's an offer that is sure to appeal to every player: The first 20 (for Core locations) or 30 (for Advanced locations) people that preorder or purchase a **Magic: The Gathering***Theros* booster box in your retail store, will get an Alternative Art Premium Sylvan Caryatid promo card! But hurry, this offer is limited to only the first 20 or 30 people per store who either preorder or purchase a full booster box before September 27! 
 

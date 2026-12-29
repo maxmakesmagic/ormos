@@ -91,7 +91,7 @@ I've been tailoring it to my opponent, which means I'll usually be on the play i
 
 # The Eldrazi
 
-One super interesting subset of cards exists in this set and kind of throws a wrench in the works when it comes to Sealed Deck: the Eldrazi. Specifically I'm referring to the big common and uncommon Eldrazi:![](http://media.wizards.com/2015/images/daily/LI20151125_Eldrazi.png)
+One super interesting subset of cards exists in this set and kind of throws a wrench in the works when it comes to Sealed Deck: the Eldrazi. Specifically I'm referring to the big common and uncommon Eldrazi:![](https://i.ormos.uk/15/9b/159bdd7487aa02a9dbc7227f8f0bdf25f7bd98e6d254e752848cd0635d4d23f3.png)
 
 You see, in a normal set, when there is a colorless bomb like [Soul of New Phyrexia](https://web.archive.org/web/20151125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+New+Phyrexia) or [Karn Liberated](https://web.archive.org/web/20151125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn+Liberated), almost every single copy that gets opened is going to see play.
 
@@ -115,7 +115,7 @@ There are other creatures that get better in Sealed than they are in Draft. Sinc
 
 Like these, for example:
 
-![](http://media.wizards.com/2015/images/daily/LI20151125_B-Squad.png)
+![](https://i.ormos.uk/0d/c6/0dc61f4db27f895216206e7db89227b1002c3dcdccfc6f3f06120519a42a4b67.png)
 
 None of these are particularly resonant in Booster Draft, but they all hold their own in Sealed Deck. It's not that these are particularly great cards, although [Murasa Ranger](https://web.archive.org/web/20151125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murasa+Ranger) is a nice mana sink in the late game. They are cards that you'll often ignore for Draft, but shouldn't for Sealed.
 

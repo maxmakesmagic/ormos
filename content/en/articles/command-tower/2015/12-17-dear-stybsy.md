@@ -75,7 +75,7 @@ render_recovery:
 
 *Magic* is a complicated game. There's no way around the fact. While it's simple to understand that we cast spells to defeat our opponents, the myriad of cards and rules working together to make that happen is astounding.
 
-![](http://media.wizards.com/2015/images/daily/cardart_7TH_Teferis-Puzzle-Box.jpg)
+![](https://i.ormos.uk/10/36/1036abd1287d31a0a540b884107f78fdc6e13a08b14f364c1dc8539963529fac.jpg)
 
 [Teferi's Puzzle Box](https://web.archive.org/web/20151217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%27s+Puzzle+Box) | Art by [Donato Giancola](https://web.archive.org/web/20151217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Donato+Giancola%22%5D)
 

@@ -94,7 +94,7 @@ Then, the crafting paid off. Duke started rattling off the card types in his gra
 
 He got up to six. He ran out of fingers.
 
-![](http://media.wizards.com/2016/events/ptemn/PTEMN-20160806-888.jpg)  
+![](https://i.ormos.uk/ad/59/ad59d82714f5fa14dd2f25d9dc27015844b701806c20c04797ac0e54b302ac2d.jpg)\
 *Reid Duke's hand (left), with no extra fingers.*
 
 He then tapped seven mana for [Emrakul, the Promised End](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End). Wilson had worried about its arrival, and when it came he had expected it, waiting almost for the inevitable landing.
@@ -123,7 +123,7 @@ In the last game, Wilson went to Vancouver for a mulligan, keeping his six and s
 
 His first-turn [Caustic Caterpillar](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Caustic+Caterpillar) literally caused Duke to laugh out loud.
 
-![](http://media.wizards.com/2016/events/ptemn/PTEMN-20160806-911.jpg)  
+![](https://i.ormos.uk/13/f9/13f9a740b9f9b5ba2ea2b1be4be4891d4632ac112a61daca54cc46beac3c405a.jpg)\
 *Jacob Wilson sets his plan in motion—death by a thousand tiny Caterpillar bites.*
 
 Though there was an initial reaction, he certainly understood Wilson's sideboarding method. If Duke would spend his early turns casting [Vessel of Nascency](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vessel+of+Nascency) (which he did this game), Wilson would use them attacking with a 1/1 Caterpillar. And it could still nab cards like [Hedron Archive](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Archive).
@@ -140,7 +140,7 @@ Duke cast a [Grapple with the Past](https://web.archive.org/web/20160806000000/h
 
 Duke began announcing: "Instant, sorcery, creature, land, artifact, enchantment—so it's going to cost me seven?" He cast a [Traverse the Ulvenwald](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traverse+the+Ulvenwald) and grabbed the beast.
 
-![](http://media.wizards.com/2016/events/ptemn/PTEMN-20160806-883.jpg)  
+![](https://i.ormos.uk/bf/f2/bff2b329eab298cf259a4a5a74b642b8ff2bcef8edfabd55e2534a14ccdddb2b.jpg)\
 *Duke takes over Wilson's board with a Promised End.*
 
 And that, as they say, was that. The last turns after Emrakul played out much as the first game had.

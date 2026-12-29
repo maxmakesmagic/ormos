@@ -88,7 +88,7 @@ Welcome to the first *Eldritch Moon* Preview Week. Today, I'm going to introduce
 
 # The Men in the *Moon*
 
-![](http://media.wizards.com/2016/images/daily/MM20160627_Nagle.png)
+![](https://i.ormos.uk/9b/a6/9ba6eba5b74c60dad66bc5faa55288066d6b63e9ed8582e411fdde65662933bd.png)
 
 **Ken Nagle (lead designer)**
 
@@ -96,7 +96,7 @@ Before there's a design team, I sit down with Mark Gottlieb, the manager of the 
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/MM20160627_Digges.png)
+![](https://i.ormos.uk/0a/10/0a10b95384d1f801bdc8277fdf3d507545d563bf74038b1a637f670efc4aad4d.png)
 
 **Kelly Digges**
 
@@ -104,7 +104,7 @@ I first met Kelly when he asked me out to lunch. Kelly had been doing coverage f
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/MM20160627_Hawley.png)
+![](https://i.ormos.uk/89/34/8934a3c8bb9c73392bd37076e18e4ef56a63d58d354a2d04916842c2c739c200.png)
 
 **Bryan Hawley**
 
@@ -112,7 +112,7 @@ Bryan started in R&D working not on *Magic* but on our Japanese TCG *Duel Master
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/MM20160627_Hayes.png)
+![](https://i.ormos.uk/f3/9d/f39deb486e9ea85cb72afd69e519c128c31702e889e3921c3e3bc55f73d09c7b.png)
 
 **Ben Hayes**
 
@@ -120,7 +120,7 @@ I believe Ben was the official development representative on the design team. I'
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/MM20160627_Main.png)
+![](https://i.ormos.uk/cc/57/cc579a43e2d3b87caba9ace77264a8ca56dc854c13ceaaed6f5e687ed893194b.png)
 
 **Shawn Main**
 
@@ -128,7 +128,7 @@ Shawn was on the design team as another core designer. (And hey, the second Grea
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/MM20160627_Rosewater.png)
+![](https://i.ormos.uk/7d/00/7d0052bcdc465f1e4a1da7d4eb5e2ced0069deb135d3b02de70dee3102a95d04.png)
 
 **Mark Rosewater**
 
@@ -182,7 +182,7 @@ What [S.N.O.T.](https://web.archive.org/web/20160627000000/https://gatherer.wiza
 
 As I mentioned above, Wizards R&D also worked on a second trading card game called *Duel Masters*. *Duel Masters* didn't have the tournament issues *Magic* has, and as such was much more willing to try novel and weird things in their main sets. Inspired by B.F.M. themselves, the *Duel Masters* design team made cards that you had to put together to make larger cards. They didn't just stop at two cards, though.
 
-![](http://media.wizards.com/2016/images/daily/MM20160627_Duel-Masters.png)
+![](https://i.ormos.uk/39/f7/39f705d39447a43ca9a381c29d278a2823557a8b377f1a2ed5c72dbfc70bfb7c.png)
 
 # *Shadowmoor* or Less
 

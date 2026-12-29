@@ -77,7 +77,7 @@ render_recovery:
 ---
 Pushing extremes is often a good way to learn, but finding balance is often the best way to play. [Aggro decks](/en/articles/level-one/2014/09-29-aggro-decks) want to attack; [control decks](/en/articles/level-one/2014/10-06-control-decks) want to defend. There's a third category of decks that features similarities with both, yet doesn't quite fit the mold of either one. We call these *midrange* decks, which are built with both offense and defense in mind, and have the ability to adapt to whatever situation they face.
 
-![](http://media.wizards.com/2014/images/daily/cardart_m0jbsgjaaq.jpg)
+![](https://i.ormos.uk/bc/69/bc69296406407157967a47f7cccdf1ec12a4695713435858f7151e55b412a11a.jpg)
 
 Art by [Richard Wright](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Richard%20Wright%22%5D)
 

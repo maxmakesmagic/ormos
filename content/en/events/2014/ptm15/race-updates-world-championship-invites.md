@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Let's start with the big news: Following Reid Duke's defeat at the hands of Kyle Boggemes to miss Day 2, Jeremy Dezani has further strengthened his stranglehold on the Player of the Year Title. He's on pace for a big finish with a 7-1 record and if he makes Top 16 then the title is his. Failing that, only the following people have a hope of catching him, and will likely need to Top 8 or better to do it: Stanislav Cifka, Owen Turtenwald, Shaun McLaren, Josh Utter-Leyton, Tom Martell, Patrick Chapin, Yuuya Watanabe, Paul Rietzl, Lee Shi Tian, Jared Boettcher, Ben Stark, Alex Hayne, Jacob Wilson and Chris Fennell.
 
-![](http://media.wizards.com/2014/events/ptm15/dezani_wc.jpg)
+![](https://i.ormos.uk/3a/fc/3afc05500254007391b2a98ac4d302540e210c66088ff15631d82a804716837f.jpg)
 
 *With Reid Duke's early exit this weekend, Jeremy Dezani is in a commanding position to claim the title.*
 

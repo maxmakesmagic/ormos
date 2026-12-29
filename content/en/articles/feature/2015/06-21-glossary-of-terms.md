@@ -82,7 +82,7 @@ Below is a list of the vocabulary words from Level One*.* This is meant as a ref
 *   [**Chump Block**](/en/articles/feature/2015/05-04-damage-racing): To block with a creature in order to preserve your life total, even though yours will be the only creature dying in the exchange.
 *   [**Combat Trick**](/en/articles/feature/2015/07-27-attacking-and-blocking): An instant-speed spell that can improve or save your creature (or otherwise affect the board state in your favor) during combat.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Titans-Strength.jpg)
+![](https://i.ormos.uk/fe/10/fe100cab8543b357fdd55540df7776e9f8adb3ec4e3ce5a3fcc823a26cb50869.jpg)
 
 Titan's Strength | Art by [Karl Kopinski](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Karl+Kopinski%22])
 
@@ -108,7 +108,7 @@ Titan's Strength | Art by [Karl Kopinski](https://web.archive.org/web/2015062100
 *   [**Going Through the Motions**](/en/articles/feature/2015/05-11-going-through-the-motions): Being careful and precise with every decision, even the small ones.
 *   [**Hate Cards**](/en/articles/level-one/2014/10-20-the-sideboard): Single cards that are extremely effective at beating a particular deck, color, or strategy.
 
-![](http://media.wizards.com/2015/images/daily/cardart_MM2_Combust.jpg)
+![](https://i.ormos.uk/fb/87/fb8738c39fd46f19ee03180fb04d42ecb878f712f2e2fa82fbbf903c40af6ef5.jpg)
 
 Combust | Art by [Jaime Jones](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Jaime+Jones%22])
 
@@ -134,7 +134,7 @@ Combust | Art by [Jaime Jones](https://web.archive.org/web/20150621000000/http:/
 *   [**Mill**](/en/articles/feature/2015/03-03-investment): To put cards directly into the graveyard from the library.
 *   [**Modal Spell**](/en/articles/feature/2015/09-14-flexibility): A spell that requires you to choose modes as you cast it. Example: Abzan Charm.
 
-![](http://media.wizards.com/2015/images/daily/cardart_KTK_Abzan-Charm.jpg)
+![](https://i.ormos.uk/ea/ad/eaad118e44c75d16e3f9b0cc8568548e4c9f39fd408400a56465fa55db88e1cd.jpg)
 
 Abzan Charm | Art by [Mathias Kollros](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Mathias%20Kollros%22])
 
@@ -160,7 +160,7 @@ Abzan Charm | Art by [Mathias Kollros](https://web.archive.org/web/2015062100000
 *   [**Stack**](/en/articles/feature/2015/08-17-permission-spells): The zone where spells and abilities wait to resolve. Typically, both players have a chance to respond to a spell on the stack.
 *   [**Staying Open**](/en/articles/feature/2015/08-03-the-basics-of-booster-draft): In a booster draft, waiting to decide your colors until you've had time to read **signals**.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Sylvan-Scrying.jpg)
+![](https://i.ormos.uk/08/24/0824c6f3df5e566e949742db097bf9e3ee3a574020e4ccbeff9fe691bbf2655f.jpg)
 
 Sylvan Scrying | Art by [Daniel Ljunggren](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Daniel%20Ljunggren%22])
 
@@ -197,7 +197,7 @@ Below is a list of the vocabulary words from Level One*.* This is meant as a ref
 *   [**Chump Block**](/en/articles/feature/2015/05-04-damage-racing): To block with a creature in order to preserve your life total, even though yours will be the only creature dying in the exchange.
 *   [**Combat Trick**](/en/articles/feature/2015/07-27-attacking-and-blocking): An instant-speed spell that can improve or save your creature (or otherwise affect the board state in your favor) during combat.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Titans-Strength.jpg)
+![](https://i.ormos.uk/fe/10/fe100cab8543b357fdd55540df7776e9f8adb3ec4e3ce5a3fcc823a26cb50869.jpg)
 
 Titan's Strength | Art by [Karl Kopinski](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Karl+Kopinski%22])
 
@@ -223,7 +223,7 @@ Titan's Strength | Art by [Karl Kopinski](https://web.archive.org/web/2015062100
 *   [**Going Through the Motions**](/en/articles/feature/2015/05-11-going-through-the-motions): Being careful and precise with every decision, even the small ones.
 *   [**Hate Cards**](/en/articles/level-one/2014/10-20-the-sideboard): Single cards that are extremely effective at beating a particular deck, color, or strategy.
 
-![](http://media.wizards.com/2015/images/daily/cardart_MM2_Combust.jpg)
+![](https://i.ormos.uk/fb/87/fb8738c39fd46f19ee03180fb04d42ecb878f712f2e2fa82fbbf903c40af6ef5.jpg)
 
 Combust | Art by [Jaime Jones](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Jaime+Jones%22])
 
@@ -249,7 +249,7 @@ Combust | Art by [Jaime Jones](https://web.archive.org/web/20150621000000/http:/
 *   [**Mill**](/en/articles/feature/2015/03-03-investment): To put cards directly into the graveyard from the library.
 *   [**Modal Spell**](/en/articles/feature/2015/09-14-flexibility): A spell that requires you to choose modes as you cast it. Example: Abzan Charm.
 
-![](http://media.wizards.com/2015/images/daily/cardart_KTK_Abzan-Charm.jpg)
+![](https://i.ormos.uk/ea/ad/eaad118e44c75d16e3f9b0cc8568548e4c9f39fd408400a56465fa55db88e1cd.jpg)
 
 Abzan Charm | Art by [Mathias Kollros](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Mathias%20Kollros%22])
 
@@ -275,7 +275,7 @@ Abzan Charm | Art by [Mathias Kollros](https://web.archive.org/web/2015062100000
 *   [**Stack**](/en/articles/feature/2015/08-17-permission-spells): The zone where spells and abilities wait to resolve. Typically, both players have a chance to respond to a spell on the stack.
 *   [**Staying Open**](/en/articles/feature/2015/08-03-the-basics-of-booster-draft): In a booster draft, waiting to decide your colors until you've had time to read **signals**.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Sylvan-Scrying.jpg)
+![](https://i.ormos.uk/08/24/0824c6f3df5e566e949742db097bf9e3ee3a574020e4ccbeff9fe691bbf2655f.jpg)
 
 Sylvan Scrying | Art by [Daniel Ljunggren](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Daniel%20Ljunggren%22])
 

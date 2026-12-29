@@ -64,7 +64,7 @@ Team Malaysia was on stream.
 
 Maybe they should have. After all, that's what happens when your country finishes Day One of the World *Magic* Cup at the top of the standings. 
 
-![](http://media.wizards.com/2014/events/2014WMC/malaysia_day1.jpg)
+![](https://i.ormos.uk/b2/41/b241bcb37062da3b74956dcbf7fcf9bf3535584fc9bd797552c52e763f77f6a5.jpg)
 
  *Team Malaysia defeated the juggernaut Team Slovakia to be the sole undefeated team of Day One.* 
 
@@ -78,7 +78,7 @@ Nor has any member of the team competed at the World *Magic* Cup before. Joe Soh
 
 "None of us knew exactly what to expect, but we wanted to at least match last year's finish," [Johan](https://web.archive.org/web/20141206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Johan) Jamal Yacob explained. "We have a lot of support back home, and we wanted to do our best for them." 
 
-![](http://media.wizards.com/2014/events/2014WMC/malaysia_sealed.jpg)
+![](https://i.ormos.uk/b1/d8/b1d8288e1c7d04bfd0af72c19049a6af1886ff1d65d45e95feb5dd36a8399e1c.jpg)
 
  *Team Malaysia assembles their deck for Day Two's Team Sealed rounds.* 
 
@@ -94,7 +94,7 @@ That "bonus" worked out to be a 6-0-1 finish and the top overall seed heading in
 
 "We've already done better than expected, and now we want to be back here on Sunday," Yacob said. "A Top 8 would mean so much for our country."
 
-![](http://media.wizards.com/2014/events/2014WMC/team_malaysia.png)
+![](https://i.ormos.uk/b9/13/b9138aee5ed9a3466805623748d00ca9e5545d23309e10d902b60e94f924813f.png)
 
  *Team Malaysia, captained by Raymond Tan* 
 

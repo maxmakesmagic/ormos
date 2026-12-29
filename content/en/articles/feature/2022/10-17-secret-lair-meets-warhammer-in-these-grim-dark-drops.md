@@ -79,13 +79,13 @@ render_recovery: []
 ---
 *Secret Lair* leaps into the grim darkness of the far future—and beyond—to bring you three *Warhammer* drops! Your glory is inevitable, so embrace the carnage! [Preorder these *Secret Lair* drops](https://web.archive.org/web/20221017000000/https://secretlair.wizards.com/#warhammer2022?utm_source=daily_mtg&utm_medium=article_announcement&utm_campaign=october-superdrop-2022) between 9 a.m. PT October 17 and 9 a.m. PT November 14 before they're gone!
 
-![Secret Lair X Warhammer 40,000 splash image](https://media.wizards.com/2022/images/daily/utx47zh4esi.jpg)
+![Secret Lair X Warhammer 40,000 splash image](https://i.ormos.uk/56/fc/56fcf421f2b4b67f5cf5b7c078104576c0c149f583a9eb09774dd8b5975d728c.jpg)
 
 * * *
 
 # *SECRET LAIR X WARHAMMER 40,000: ORKS*
 
-![Secret Lair X Warhammer 40,000: Orks product image](https://media.wizards.com/2022/images/daily/pv5n4qx2z11.jpg)
+![Secret Lair X Warhammer 40,000: Orks product image](https://i.ormos.uk/38/1d/381dcd7cea80bb169c7c60270f16b12a713df740fc3b068c73535d7842307bde.jpg)
 
 ![Ork Kommando](https://media.wizards.com/2022/images/daily/whv7d2w5d67.png)![Aggravated Assault](https://media.wizards.com/2022/images/daily/yan9v27nbg8.png)![Makari the Lucky Grot](https://media.wizards.com/2022/images/daily/5ke75f28hmh.png)
 
@@ -114,7 +114,7 @@ Also, and it might just be us, but are the red cards faster?!
 
 # *SECRET LAIR X BLOOD BOWL*
 
-![Secret Lair X Blood Bowl product image](https://media.wizards.com/2022/images/daily/964qp96gpgl.jpg)
+![Secret Lair X Blood Bowl product image](https://i.ormos.uk/f2/85/f285d8c062eecb5e412bf746c5dd0a19d50f5adaf4250204f9bc8c4a4230a443.jpg)
 
 ![Touchdown!](https://media.wizards.com/2022/images/daily/7md3v4ssuhp.png)![Re-Roll](https://media.wizards.com/2022/images/daily/prtxyr7dcxz.png)![Both Down](https://media.wizards.com/2022/images/daily/7huaxsxpwpj.png)
 
@@ -142,7 +142,7 @@ Put these cards in, coach! Each *Secret Lair x Blood Bowl* drop contains six fan
 
 # *SECRET LAIR X WARHAMMER AGE OF SIGMAR*
 
-![Secret Lair X Warhammer Age of Sigmar product image](https://media.wizards.com/2022/images/daily/b4d5nyngn0g.jpg)
+![Secret Lair X Warhammer Age of Sigmar product image](https://i.ormos.uk/1a/aa/1aaa40ae704a273d6b3f81f671782b8369f69f73403a78103222d300e0725818.jpg)
 
 ![Blind Obedience](https://media.wizards.com/2022/images/daily/bezj5wpkqc5.png)![Neave Blacktalon](https://media.wizards.com/2022/images/daily/qwqg35uz8pe.png)![Archaeon the Everchosen](https://media.wizards.com/2022/images/daily/scs4udrhu9e.png)
 

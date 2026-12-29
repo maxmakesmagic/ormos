@@ -85,7 +85,7 @@ The second ability is also one that will come up more later in the game, but it 
 
 The third ability is really the icing (or ice, from the picture) on the ferocious cake, as a 4/4 haste for four is a threatening card to face at any stage of the game. Planeswalkers and life totals just aren't safe with this guy around. And I can definitely see Xenagos making a token and not attacking, which gives Knuckleblade decks a little implied value even if they don't draw the Knuckleblade itself. When playing against Temur decks, you always have to be aware that they can smash you for 6 out of nowhere, given enough mana, and that's relevant at basically all points.
 
-![](http://media.wizards.com/images/magic/daily/td/2014/cardart_n3zvo3hofi.jpg)
+![](https://i.ormos.uk/44/74/4474b887010976746733aeaa2dec8006dc16be80e7999fe1089455650c492bfb.jpg)
 
 Savage Knuckleblade | Art by [Chris Rahn](https://web.archive.org/web/20140905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Chris+Rahn%22])
 

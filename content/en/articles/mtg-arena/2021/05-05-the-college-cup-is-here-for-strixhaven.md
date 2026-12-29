@@ -127,13 +127,13 @@ Here are the points you can earn for your college for your first win each day:
 
 As you can see, each event will be worth more points than the last, and at the culmination of the final event, the highest-scoring college will earn a special card sleeve featuring their emblem for everyone on *MTG Arena*!
 
-![College Sleeves](https://media.wizards.com/2021/images/daily/YTRjSmKxuB.png)
+![College Sleeves](https://i.ormos.uk/e1/dc/e1dce0b969abe229299b49d65e47178652228d430b3a7be3077a083a2725057e.png)
 
 That's right, we're giving you the chance to change *MTG Arena*. Will the stylish and driven among you elevate Silverquill eloquence? Or will all the adventurer-historians of Lorehold rise up to reign supreme? It's up to you to lead your favorite college to victory!
 
 In addition to the sleeves, the winning college will take over all of *MTG Arena* after the College Cup. For instance, if the passionate and artistically minded among you prove that the Prismari have the most school spirit and spellcasting prowess, *MTG Arena* will join in on the Celebration!
 
-![](https://media.wizards.com/2021/images/daily/cjxquMOlxE.jpg)
+![](https://i.ormos.uk/ba/71/ba717fad7c6a380b5b7f56af9fd19d58958e85b2805500fe52ea7acab873a0bf.jpg)
 
 # The Three Tests
 

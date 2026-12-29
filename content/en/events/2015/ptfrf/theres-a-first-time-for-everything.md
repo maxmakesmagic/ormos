@@ -76,7 +76,7 @@ Grand Prix Orlando winner Eugene Hwang and his good friend and testing partner J
 
 Hwang 3-0'ed his draft today, and has his hopes pinned on Burn for Modern.  Earlier in the weekend he told me that it was the best proactive strategy he could ready in the short time since the metagame shift.  About the deck he said, "I just want to say to my opponent each round, 'I don't care who you are; you don't care who I am.  Let's just play some cards.'"
 
-![](http://media.wizards.com/2015/events/ptfrf/hwang_tao_ptfrf.jpg)  
+![](https://i.ormos.uk/dd/cb/ddcb24a88ede29e670217ecb7004a2609517bcd815a3e3e55dc2b349193cb3ee.jpg)\
 *Eugene Hwang and testing partner Jiachen Tao are making the best of their first Pro Tour appearance.*
 
 Though Hwang is now 8-4, he's still got high hopes.  "If I go 3-1, I'm qualified for the next Pro Tour, and if I go 2-2 I get some Pro Points and I'm almost locked for Silver."  But even his worst-case scenario wasn't bad, all things considered.  "I can't possibly have a losing record; even if I lose the rest of my matches.  That's just math."
@@ -93,7 +93,7 @@ The other first-time combatant in contention for Top 8 is Justin Cohen.  His na
 
 Cohen said, "Half the year he's hanging with me, and half the year he's traveling playing *Magic*."  He said, "This friendship is the best thing I've got going on, so I thought, ‘I'd better get good at *Magic*.'"  Apparently he did, and in a hurry.  "Once *Khans of Tarkir* was spoiled, I got out my spreadsheets and really did it."  He got himself qualified off a PTQ win, and now here he is, right near the Top 8. 
 
-![](http://media.wizards.com/2015/events/ptfrf/cohen_ptfrf.jpg)  
+![](https://i.ormos.uk/dc/72/dc72eee938c04bb8b7917257009ebe2522cb950e257e9f061628622cd65537cd.jpg)\
 *Among all the Pro Tour first-timers, it's easy to pinpoint who is having the biggest weekend: that person is Justin Cohen.*
 
 Going this deep into Day Two of a Pro Tour is amazing, and honestly, for a newb, validating.  But for Cohen, he rejects that reading.  "Living with him gives me a bit of an edge."  He put on a silly grin.  He downplays his own skill, but no matter who you live with, going from very little to Pro Tour Top 8 contention in six months is no joke.

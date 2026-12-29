@@ -69,7 +69,7 @@ Whichever format(s) you enjoy playing, *Magic* is a wonderful game. This isn't j
 
 Whether it is through a game of Commander at Friday Night *Magic* or the tense moments before a Pro Tour Top 8 announcement, *Magic* brings people together. This is why we run events—to give our community opportunities to share the fun as one.
 
-![](http://media.wizards.com/2015/images/daily/PlayingHerHand.jpg)
+![](https://i.ormos.uk/41/18/4118a02c23da179088c85989ab6cc45cc86ef2b9543e053daf38e8da62f3f939.jpg)
 
 # What Are the Goals of Events?
 
@@ -92,7 +92,7 @@ To illustrate how we're putting players and stores first when it comes to events
 
 **In-store events:** You wanted to see what's coming up at Prerelease events, so we've started making videos (again, in several languages) showing these details. You wanted more opportunities to find your path to the Pro Tour, so we're bringing them to you with Preliminary Pro Tour Qualifiers in your local store. And stores also receive regular coaching from our 50-strong global WPN support team—who help every game store in the world continually improve the quality of experience they give their players.
 
-![](http://media.wizards.com/2015/images/daily/BringingEverythingTogether.jpg)
+![](https://i.ormos.uk/14/fa/14fa7269c2705220eb402cd5abc6fac250dd31890852dd9a59aafadb21434e36.jpg)
 
 # Bringing Everything Together
 

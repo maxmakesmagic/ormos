@@ -67,7 +67,7 @@ Grand Prix Minneapolis showcased just how diverse the Standard format has become
 
 One of the most fascinating creations to grace the top tables was an [Approach of the Second Sun](https://web.archive.org/web/20170807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Approach+of+the+Second+Sun) deck piloted by Daniel Ward. Approach is best-known as the finisher in the seldom-seen [New Perspectives](https://web.archive.org/web/20170807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=New+Perspectives) deck, but Ward tried it out in his White-Blue Control deck at the advice of Thiago Saporito. “I lost a lot of matches with the deck last week," he admitted, “but I couldn't see myself playing anything else."
 
-![](http://media.wizards.com/2017/events/gpmin17/gpMinn17_DanWard.jpg)  
+![](https://i.ormos.uk/36/ba/36ba6ec7d91ed1753b9e47cf0051b5aafc380f687f889062a74372ad12c477dc.jpg)\
 *Daniel Ward*
 
 Ward's plan turned out to be a solid one. [Aether Meltdown](https://web.archive.org/web/20170807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Meltdown) and [Cast Out](https://web.archive.org/web/20170807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cast+Out) proved to be flexible answers to the variety of threats he faced in Minneapolis, and his ten-card sideboard plan against Ramunap Red (including [Authority of the Consuls](https://web.archive.org/web/20170807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Authority+of+the+Consuls) and [Regal Caracal](https://web.archive.org/web/20170807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Regal+Caracal)) panned out. He finished in 10th place today, and he plans to put in some additional reps with the deck in the coming weeks.
@@ -134,7 +134,7 @@ Ward's plan turned out to be a solid one. [Aether Meltdown](https://web.archive.
 
 # #MakeMagicHistory
 
-![](http://media.wizards.com/2017/events/gpmin17/gpMinn17_MelissaandMaria.jpg)  
+![](https://i.ormos.uk/54/ac/54ace2eba7e607bdad89bb44696c20c966355ef45c8d3d34a9cf05b9fedef445.jpg)\
 *Melissa DeTora and Maria Bartholdi*
 
 While the action unfolded in the feature match area, *Magic* R&D member Melissa DeTora joined our video coverage team to share her knowledge of the Standard format (and a few laughs). On Sunday, she and Maria Bartholdi became the first pair of women to commentate a Grand Prix together – and, to use their hashtag of choice, #MakeMagicHistory.
@@ -143,7 +143,7 @@ While the action unfolded in the feature match area, *Magic* R&D member Melissa 
 
 Speaking of popular pairs, brothers Brad Nelson and Corey Baumeister both made it to the elimination rounds this weekend. While they're far from the first to accomplish this feat – Travis and Elliott Woo both made the quarterfinals of GP Oakland in 2013, and Antoine and Olivier Ruel have appeared in three Top 8's together – Nelson and Baumeister were electric this weekend, feeding off each other's energy as they powered through the tournament.
 
-![](http://media.wizards.com/2017/events/gpmin17/gpMinn17_BradandCorey.jpg)  
+![](https://i.ormos.uk/60/82/60827f0bdad895db4ffbc3b03d547c0670057637e8b7ef436dcf4fbf4dcfffb5.jpg)\
 *Corey Baumeister and Brad Nelson*
 
 The brothers came to Minneapolis with almost identical Black-Green Constrictor lists, utilizing old favorites [Sylvan Advocate](https://web.archive.org/web/20170807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate) and [Catacomb Sifter](https://web.archive.org/web/20170807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catacomb+Sifter). Baumeister and Nelson finished Day 1 at 8-1 and 7-1-1, respectively, and after taking a second draw in Round 10, Nelson rattled off five wins in a row, determined to join his brother in the Top 8. He grew more exuberant with each victory, slamming his creatures on the battlefield as he sent his opponents packing, and he embraced Baumeister after dispatching Zachary Van Pelt in Round 15. We've seen many friends and teammates rejoice about sharing a Top 8 experience, but it's always a bit sweeter when you're family.
@@ -158,5 +158,5 @@ Locke did his best to give Baumeister a run for his money in Game 2 on a mulliga
 
 Locke is no stranger to the Pro Tour (he's been to a handful and boasts a Top 32 finish at Kuala Lumpur in 2008), and after a few years of focusing on school and work, he looks forward to making his return to the PT stage. In the meantime, he's thrilled to have won his first Grand Prix, and we'll have to wait and see what's next for him, and for Mono-Black Zombies.
 
-![](http://media.wizards.com/2017/events/gpmin17/GP_Minn17_Winner3.jpg)  
+![](https://i.ormos.uk/3e/d2/3ed2ea33e113e42ec2c7b71a84602e28aff227cb1e4ab111f6d88a947cd83af2.jpg)\
 *Steve Locke*

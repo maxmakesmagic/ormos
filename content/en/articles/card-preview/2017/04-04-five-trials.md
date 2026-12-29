@@ -100,7 +100,7 @@ This seemed pretty great until, near the end of exploratory design, I broke down
 
 We couldn't just have a *Magic* set with only four colors. I imagined what a five-color society set up by Nicol Bolas for his own purposes would have in each color. A Nicol Bolas color pie, or Bolas pie, as I wrote it on the whiteboard.
 
-![](http://media.wizards.com/2017/images/daily/CP20170404_Bolas.jpg)
+![](https://i.ormos.uk/09/65/0965b2c627b87119972a6942eba326fea847f3af4d80ed3960e192bcf5d4a8e4.jpg)
 
 A society founded by Nicol Bolas would have a warped and cruel view of nature. A concept that fits into that idea is a tendency to assume that the status quo somehow represents natural law. Couple that with a theocratic society, and you find that philosophical attitude naturally tends to move from "natural law" to "God's law" (or in this case, "God-Pharaoh's law.")
 

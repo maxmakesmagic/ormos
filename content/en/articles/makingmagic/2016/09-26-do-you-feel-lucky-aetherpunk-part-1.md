@@ -74,7 +74,7 @@ The preview weeks are over, which means it's time for my card-by-card design sto
 
 During original *Mirrodin* block in the last set, *Fifth Dawn*, I made this cycle of cards:
 
-![](http://media.wizards.com/2016/images/daily/MM20160926_Stations.png)
+![](https://i.ormos.uk/af/d0/afd0922096e0094ff2299eb94a62155418a38de636812fa014e4788efb6a63db.png)
 
 The cycle was called the Stations. Each of them is what is known as an engine card in that it allows you to trade one resource for another. For example, [Blasting Station](https://web.archive.org/web/20160926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blasting+Station) allowed you to turn a creature into direct damage. *Fifth Dawn* was an artifact set and as part of its identity, I wanted to make it a bit more build-around. You see, earlier, *Mirrodin* had kind of broken things so I was trying to find something fun to do that wouldn't cause further problems in Standard. I figured a wacky build-around theme would do the trick.
 
@@ -116,13 +116,13 @@ The trick here is focusing both on the micro, making the cards in a vacuum relev
 
 # Concealed Courtyard/ Spirebluff Canal/Botanical Sanctum/ Inspiring Vantage/Blooming Marsh
 
-![](http://media.wizards.com/2016/images/daily/MM20160926_KLD-Fast.png)
+![](https://i.ormos.uk/36/b1/36b1989eca1e52442002039dd14709b93bf455a1fbe8781742bd997a7c654491.png)
 
 Players ask me all the time why design put a particular dual land cycle into the set. The answer is most often the same: we didn't. Access to colored mana is so key in Constructed *Magic* that development figures out what mix of dual lands will work best, and then informs design of their decision. On occasion, we design a dual land that fits perfectly in theme and present it to development, but that is the exception to the rule and was not the case this time around. The players have been asking for the enemy version of the dual lands from *Scars of Mirrodin* for years now, so it was nice to finally get them into a set.
 
 # Cataclysmic Gearhulk/Torrential Gearhulk/Noxious Gearhulk/Combustible Gearhulk/Verduous Gearhulk
 
-![](http://media.wizards.com/2016/images/daily/MM20160926_Gearhulks.png)
+![](https://i.ormos.uk/d9/f3/d9f3aa5b676849a4f0b53dd608100b3f04df1e703e11d3b51ad4a79df48ce046.png)
 
 The Gearhulk cycle was added in development. They wanted a cycle of mythic rare artifact creatures and nothing design turned in quite fit the bill, so they designed their own cards. They all cost five or six mana with two colored mana required, they all have an evergreen creature keyword of their color and they all have a powerful "enters the battlefield" effect.
 
@@ -150,7 +150,7 @@ One of the big questions we had going into *Kaladesh* design was what reprints m
 
 # Cogworker's Puzzleknot/Glassblower's Puzzleknot/Metalspinner's Puzzleknot/Fireforger's Puzzleknot/Woodweaver's Puzzleknot
 
-![](http://media.wizards.com/2016/images/daily/MM20160926_Puzzleknots.png)
+![](https://i.ormos.uk/e6/16/e616d91e381b7e23288df96a3d3a6b0bc917e716c4e1bbba35057d4e6b392164.png)
 
 This cycle exists to solve two issues with an artifact block. First, an artifact block requires a certain threshold of artifacts. This means you have to make room in the file for additional artifacts, which requires finding ways to free up space elsewhere in the file. One trick to do this in an artifact block is to make artifacts that fill the role filled by instants and sorceries. Usually these are artifacts that either have an "enters the battlefield" trigger and/or have a sacrifice effect. The Puzzleknot artifacts do both.
 

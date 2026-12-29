@@ -61,7 +61,7 @@ render_recovery:
 ---
 A whopping 1,743 players had traveled to Birmingham this weekend to test their mettle in Modern. And it was a new Modern too, the most modern Modern yet! For the recent release of *Hour of Devastation* had brought at least a couple of interesting options for existing archetypes, not to mention the possibility of combining [Solemnity](https://web.archive.org/web/20170812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemnity) with [Phyrexian Unlife](https://web.archive.org/web/20170812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Unlife) for a brand new one. [Claim // Fame](https://web.archive.org/web/20170812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Claim+%2F%2F+Fame) was thought to give another boost to all kinds of [Death's Shadow](https://web.archive.org/web/20170812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow) builds, particularly those involving [Snapcaster Mage](https://web.archive.org/web/20170812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage); [Hour of Promise](https://web.archive.org/web/20170812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hour+of+Promise) had been busy already, searching up [Valakut, the Molten Pinnacle](https://web.archive.org/web/20170812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle) here and there and looking quite promising indeed; and [Driven // Despair](https://web.archive.org/web/20170812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Driven+%2F%2F+Despair) might just drive a few [Dredge](https://web.archive.org/web/20170812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dredge) opponents to desperation. 
 
-![](http://media.wizards.com/2017/events/gpbir17/BIR_d1highlights1.jpg)
+![](https://i.ormos.uk/7e/fd/7efde253789ccdf7a4778e219708a33aafce4c1ef762c57242e09a8d88c8929e.jpg)
 
 It remained to be seen whether these influences would do anything to challenge or to cement the status of [Death's Shadow](https://web.archive.org/web/20170812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow) as the number one archetype, which had cast a long shadow on the format for so long. In any case, this tournament, together with the weekend's other event in São Paulo, marked the first time players could use *Hour of Devastation* at a Modern Grand Prix. Sure enough, we trained an eye on the battlefield specifically to watch out for any of the new cards. 
 
@@ -81,7 +81,7 @@ Another card many people had high hopes for was [Claim // Fame](https://web.arch
 
 He elaborated, "First of all, it's in your hand and does nothing. I mean, you only have eight targets. And if you don't randomly hit one of them with [Thought Scour](https://web.archive.org/web/20170812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Scour), [Claim // Fame](https://web.archive.org/web/20170812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Claim+%2F%2F+Fame) is going to sit there for a while. So you'll first have to play a [Death's Shadow](https://web.archive.org/web/20170812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow) or [Snapcaster Mage](https://web.archive.org/web/20170812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage), which you do ... when? Turn three at the earliest? Turn four or five in some games?
 
-![](http://media.wizards.com/2017/events/gpbir17/BIR_d1highlights2.jpg)  
+![](https://i.ormos.uk/61/0e/610ec013a16230431631bd13543280fc9fca6f0e17addd2fb6f4e2df8b14925f.jpg)\
 *Marc Tobiasch claimed [Claim // Fame](https://web.archive.org/web/20170812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Claim+%2F%2F+Fame) was effectively unplayable* 
 
 "Then the creature still has to die. Plus, haste isn't even that great often and getting back a reactive card like [Snapcaster Mage](https://web.archive.org/web/20170812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) on your own turn is rather unimpressive too. Finally, you'll almost always have to board it out because of all the graveyard hate floating about. You might even encounter [Relic of Progenitus](https://web.archive.org/web/20170812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relic+of+Progenitus) or [Scavenging Ooze](https://web.archive.org/web/20170812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze) in the first game. So sometimes you'll have a situation where [Claim // Fame](https://web.archive.org/web/20170812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Claim+%2F%2F+Fame) could shine for once and then everything will be spoiled by the opponent after all."
@@ -90,7 +90,7 @@ Tobiasch's conclusion: "It's nice to imagine what happens when you hit your [Cla
 
 However, some brand new aftermath did happen. It just wasn't [Claim // Fame](https://web.archive.org/web/20170812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Claim+%2F%2F+Fame) but rather [Driven // Despair](https://web.archive.org/web/20170812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Driven+%2F%2F+Despair). This card was picked up by a number of [Dredge](https://web.archive.org/web/20170812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dredge) players, most notable among them Hall of Famer Raphaël Lévy.
 
-![](http://media.wizards.com/2017/events/gpbir17/BIR_d1highlights3.jpg)  
+![](https://i.ormos.uk/d1/7c/d17c5620b3faa03f4630b32a35f6ce52e4aadca340a8d521baa5cdaf425a27c2.jpg)\
 *Raphaël Lévy, aftermath genius* 
 
 Lévy put the Despair side to great use in his Round 6 feature match against fellow Gold pro Simon Nielsen where it made Nielsen discard something like seven cards across two games. But the most important card in the matchup against Nielsen's [Scapeshift](https://web.archive.org/web/20170812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) deck, Lévy pointed out, had been another somewhat new aftermath card, namely [Failure // Comply](https://web.archive.org/web/20170812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Failure+%2F%2F+Comply). He explained, "You're basically always one turn behind, but every Comply buys you a turn. If you can actually play the card from your hand and counter, it buys two turns!"
@@ -187,7 +187,7 @@ So where did all of these Eldrazi come from all of a sudden? And why?
 
 "We basically ended up with the deck because Sam Pardee told me to play it. He's got a pretty high opinion of the deck," said Stráský. "And it does some very powerful stuff, which is exactly what you want to do in Modern."
 
-![](http://media.wizards.com/2017/events/gpbir17/BIR_d1highlights4.jpg)  
+![](https://i.ormos.uk/ee/7d/ee7d6fe2c3732b215fa425c6c7d3161871669667e91f161200c93218b5723acd.jpg)\
 *Ondřej Stráský – pro level: Gold; deck: colorless* 
 
 He continued, "Apart from the obvious broken things, you have [Chalice of the Void](https://web.archive.org/web/20170812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) which is good, especially against [Death's Shadow](https://web.archive.org/web/20170812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow), and you have like the best mana base. Seriously, you never take pain, you never miss a color."
@@ -279,7 +279,7 @@ The list Stráský and friends were running only featured a few select updates. 
 
 Only six of the original 1,743 competitors sported a spotless record after the first day's nine rounds. They would lead the field, cut down to 522, into the second day. Learn more about them, their decks, and their day below!
 
- **![](http://media.wizards.com/2017/events/gpbir17/bir_d1highlights_bastogne2.jpg)Name:** Jérôme Bastogne 
+ **![](https://i.ormos.uk/7f/be/7fbe4fede36aba2940f12aa2e19a8cb4eb0ef8123336dab94a8f61429512cfb0.jpg)Name:** Jérôme Bastogne
 
 **Age:** 25 
 
@@ -303,7 +303,7 @@ Navigate through turn one [Relic of Progenitus](https://web.archive.org/web/2017
 
 * * *
 
- **![](http://media.wizards.com/2017/events/gpbir17/bir_d1highlights_arlow.jpg)Name:** Chris Arlow 
+ **![](https://i.ormos.uk/5e/66/5e66d80ac6a18fd4ec6e0125f23860bf2a048a2d648848dc28b4d5d3cada23f0.jpg)Name:** Chris Arlow
 
 **Age:** 26 
 
@@ -327,7 +327,7 @@ Ninth round, I played against another of our locals. Great to see our thriving M
 
 * * *
 
- **![](http://media.wizards.com/2017/events/gpbir17/bir_d1highlights_christensen.jpg)Name:** Oscar Christensen 
+ **![](https://i.ormos.uk/42/b2/42b25a51ceabd96729803951a8db101054b057c322d6c4b4291c4c197657cc62.jpg)Name:** Oscar Christensen
 
 **Age:** 21 
 
@@ -351,7 +351,7 @@ Round 8, game three, my opponent discards my [Collected Company](https://web.arc
 
 * * *
 
- **![](http://media.wizards.com/2017/events/gpbir17/bir_d1highlights_worm.jpg)Name:** Hylco Worm 
+ **![](https://i.ormos.uk/6b/29/6b293a5c8f6565144e418c322d19417c07f7ee1d7178e7cc203a91e313cac231.jpg)Name:** Hylco Worm
 
 **Age:** 23 
 
@@ -373,7 +373,7 @@ In the very last game of the final round. I mulliganed to five. But my opponent 
 
 * * *
 
- **![](http://media.wizards.com/2017/events/gpbir17/bir_d1highlights_channing.jpg)Name:** George Channing 
+ **![](https://i.ormos.uk/f4/6b/f46b0fc93f5e70b71e62c8715b8c9805d2795679917229cff92192a9569434ad.jpg)Name:** George Channing
 
 **Age:** 30 
 
@@ -397,7 +397,7 @@ I played against a three-color Humans deck with four [Mirran Crusader](https://w
 
 * * *
 
- **![](http://media.wizards.com/2017/events/gpbir17/bir_d1highlights_sanchez.jpg)Name:** Ivan De Castro Sanchez 
+ **![](https://i.ormos.uk/bf/f7/bff7f946d85db79cd907c523e1200819f6fa35ed9b8d8a86018c88503e5b90b8.jpg)Name:** Ivan De Castro Sanchez
 
 **Age:** 32 
 

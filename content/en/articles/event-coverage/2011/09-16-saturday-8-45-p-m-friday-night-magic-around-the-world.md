@@ -80,7 +80,7 @@ OK then. [Vines of Vastwood](https://web.archive.org/web/20110916000000/https://
 
 He attacked with his Titan, fetched two [Mountain](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s, dealt all twelve to my face. I valiantly stuck [Overgrown Battlement](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Battlement) in the way of the Titan, in case he was looking to [Lightning Bolt](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) me out. He wasn't. Two trample damage from the Titan took me to six, and his land for the turn [Mountain](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) was the last six direct to the dome. An awesome game.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/prizes.jpg)
+![](https://i.ormos.uk/77/74/7774da1492b0b811348ae130d33bdaed9cb0869ef3dc3a53c14cd6c7322c09dc.jpg)
 
 *Prizes!*
 

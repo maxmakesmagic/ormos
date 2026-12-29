@@ -64,7 +64,7 @@ render_recovery: []
 
 Everyone appeared to agree that *Theros* is a strong format. There is no archetype worth forcing, the game length is variable, and there are a laundry list of playable cards. As Patrick Chapin put it, "there was one time that I only had 24 playables, but I had switched out of both my colors in the second pack." No. 24 Ranked Player Ari Lax emphasized the importance of reading the signals and being aware of what you are passing and when. Rietzl echoed this: "A fourth-pick [Lightning Strike](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) does not mean that red is open, but a sixth pick [Baleful Eidolon](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baleful+Eidolon) probably means black is." A similar situation played itself out in the first draft on the draft viewer. Andrejs Prost took an Abhorrent [Overload](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overload) early while shipping a [Gray Merchant of Asphodel](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel). Though Chinese player Zhouran Liu took the passed merchant as a sign of black's openness, Prost ending up cutting the color from Liu the whole draft.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/rietzldraft.jpg)
+![](https://i.ormos.uk/1f/41/1f41d93dbe1790434ced3a8633c20c962b20b248f39ae16cdd206854dc14a440.jpg)
 
   
 *Paul Rietzl advocated the importance of evaluating cards and the openness of archetypes based on the relevance of the cards within those archetypes. A [Lightning Strike](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) doesn't necessarily mean red is open, but a late [Baleful Eidolon](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baleful+Eidolon) signals that black is for the taking.* 
@@ -81,7 +81,7 @@ One sure aspect of the format is the playability of just about all ten color com
 
 Though there is a general feeling reverberating that the Mono-Black [Gray Merchant of Asphodel](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel) deck is the best if you can get it (No. 2 Ranked Player Ben Stark has been noted for espousing that point), just stay away from the all-in archetypes, and pick a combination that allows you to unconditionally deal with, and dish out, monsters and you should be fine. However, one player, Grand Prix winner, grinder, and all-around mensch Christian Calcano begged to differ.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/calcanodraft.jpg)
+![](https://i.ormos.uk/b5/b7/b5b744d7725ac9c88e50a38c7c08bc5abb4f99dd184bb20b278fd7c7633d69ff.jpg)
 
   
 *Pro Tour World Traveler Christian Calcano has very solidified thoughts on which cards are good and which should be avoided in *Theros* Limited.* 

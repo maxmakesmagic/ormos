@@ -56,7 +56,7 @@ Reid Duke has been working overtime lately. In his quest to secure Platinum Pro 
 
 When he’s not traversing the globe chasing glory as a member of the mighty Pantheon, Duke moonlights as the author of the [“Level One” article series](https://web.archive.org/web/20160520073530/http://magic.wizards.com/en/articles/columns/level-one-archive). In it, Duke examines different facets of the game as an introductory tool for the competitive-minded player. After a quick 2-0 start to his first draft, I managed to steal him for ten minutes to get his view on the important lessons players can take away from Dragons of Tarkir.
 
-![](http://media.wizards.com/2015/events/gpmon15/gpmon15_lookback-duke.jpg)  
+![](https://i.ormos.uk/15/04/1504a4f34a3cd6160e3fdf8e82960d56d747a74d7f9bb1d86dd86c2e60b07fab.jpg)\
 *Reid Duke*
 
 “In contrast to previous draft formats, *Dragons of Tarkir* / Fate Reforged draft was a return to Magic’s fundamentals. It was almost like a Core Set in that way, with a focus on the nuts-and-bolts of limited. One thing I found interesting about it was that the colors were not only quite deep – you could rely on getting enough playables – but that there was a relative flatness of power-level for all but the premium commons. This made speculative drafting a lot less risky. You could afford to spend picks branching out into new colors without sacrificing the overall power of your deck, and reap big rewards for getting into an open color.”

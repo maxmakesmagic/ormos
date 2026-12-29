@@ -48,7 +48,7 @@ After fifteen rounds of Legacy, with a total of 1,192 others eliminated, only ei
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/gpbir18_t8_vanderham.jpg)
+![](https://i.ormos.uk/be/00/be00e3d8e2a6f34e89c82787321116c4572ce0f672787823feb00d89d801fe6b.jpg)
 
 **Name:** Peter van der Ham
 
@@ -158,7 +158,7 @@ Grixis Kess Control. I love Kess and I feel favored against Four-Color and Mirac
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/gpbir18_t8_takahashi.jpg)
+![](https://i.ormos.uk/a4/04/a4045eecd39b35dcd27c9953c8c143f5fd3850b321beb5350bbfa5b9601afd40.jpg)
 
 **Name:** Yuta Takahashi
 
@@ -186,7 +186,7 @@ Beta duals. I complete!
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/gpbir18_t8_kowalski.jpg)
+![](https://i.ormos.uk/3f/d7/3fd72e3698d8569d3c711c7574dee3f3e351b571a5b473325a60113a77e139c5.jpg)
 
 **Name:** Grzegorz Kowalski
 
@@ -214,7 +214,7 @@ The [Forked Bolt](https://web.archive.org/web/20180512000000/https://gatherer.wi
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/gpbir18_t8_mertins.jpg)
+![](https://i.ormos.uk/c5/1a/c51a5ed7c925384fe9f1c5d987e02c5cd09f7027a0ce6e4b990476abff516893.jpg)
 
 **Name:** Alexander Mertins
 
@@ -242,7 +242,7 @@ Dredge, because it was the only affordable Legacy deck for me. I borrowed the [L
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/gpbir18_t8_campbell.jpg)
+![](https://i.ormos.uk/fd/b6/fdb624307229594c22fd69a4c9fda27df67f0657c7f85b72be2dbeae0751012b.jpg)
 
 **Name:** Gary Campbell
 

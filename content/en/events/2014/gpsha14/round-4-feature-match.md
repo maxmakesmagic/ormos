@@ -66,7 +66,7 @@ Ichikawa's next play was [Dazzling Ramparts](https://web.archive.org/web/2014100
 
 Park produced [Debilitating Injury](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Debilitating+Injury), the perfect solution to a potentially problematic [Rakshasa Deathdealer](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakshasa+Deathdealer). Ichikawa had a same copy of the removal spell, killing Park's second [Jeskai Windscout](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Windscout) that he couldn't tap down. Once again exiling his entire graveyard, he cheaply cast [Murderous Cut](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut) to destroy Park's [Alabaster Kirin](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alabaster+Kirin). When Ichikawa added [Abomination of Gudul](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abomination+of+Gudul) and [Pine Walker](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pine+Walker) to the board, Park replied with double [Burn Away](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burn+Away). 
 
-![](http://media.wizards.com/2014/events/gpsha14/FM4-Park-Jun-Young.jpg)
+![](https://i.ormos.uk/73/3e/733ef0fe7399059ee4938bac5e156534b56deb9167572134049b1c5491240518.jpg)
 
  *Park's five-color control deck does* Magic*.* 
 

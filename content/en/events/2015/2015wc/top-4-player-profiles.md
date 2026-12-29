@@ -150,7 +150,7 @@ But go right they did, and now Rietzl has the opportunity to round out his impre
 
 * * *
 
-### **![](http://media.wizards.com/2015/events/2015wc/t8_black.jpg)**
+### **![](https://i.ormos.uk/4f/1a/4f1a6bb6e0c1243137ce66f3054066c1d643b53b4ecfdd474fc6a7e9f89b414d.jpg)**
 
 ### **Samuel Black**
 

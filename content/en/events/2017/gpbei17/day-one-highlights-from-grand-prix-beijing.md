@@ -54,7 +54,7 @@ render_recovery: []
 ---
 There was a lot of *Amonkhet* action going on this weekend and here are some of the biggest highlights from Beijing!
 
-**![](http://media.wizards.com/2017/events/gpbei17/gpBeijijng2017_Day1Highlights.jpg)**
+**![](https://i.ormos.uk/68/60/6860f6b49b445c0987218631b41311a6368e72c577c76179884293c9b92cde14.jpg)**
 
  
 
@@ -62,7 +62,7 @@ There was a lot of *Amonkhet* action going on this weekend and here are some of 
 
 Jason Chung and Zen Takahashi have been regular playtest buddies and best of friends for the longest time and naturally it wasn't surprising to see them make the trip to Beijing together. After deck-building ended, both friends found a quiet corner to embark upon the next step of their quest to become the Champion of Grand Prix Beijing. Quickly settling down and making use of whatever time they had before their next round, they swapped card pools and began building the deck that *wasn't* theirs.
 
-**![](http://media.wizards.com/2017/events/gpbei17/gpBeijijng2017_Day1JasonChungZenTakahashi.jpg)**
+**![](https://i.ormos.uk/2c/30/2c30f062219e85d2e67902b85cb1df5f53d3aa8852036644ebc7646050887a95.jpg)**
 
 Takahashi: For Jason and myself, our skill sets are quite different which is why we've always worked well together with one another. I like to build well-defined, streamlined decks which are always very solid, but Jason is great with out-of-the-box concepts and identifying unorthodox strategies. It is not always clear which approach is better, which is why it's always worth looking a second opinion.
 
@@ -72,7 +72,7 @@ For example, Takahashi submitted a textbook White-Green Aggro deck with cheap, e
 
 Oh, there it is!
 
-**![](http://media.wizards.com/2017/events/gpbei17/gpBeijijng2017_Day1GrixisControl.jpg)**
+**![](https://i.ormos.uk/dc/3d/dc3d6a8fb9d5a5bd989cc3ab7d81087eaf2c1f84129761de18c5e8c394dd91f7.jpg)**
 
 This three-color deck had issues but nothing that cannot be solved. Takahashi did not like to stumble on mana but Chung felt like the deck had the great payoff cards such as [Drake Haven](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drake+Haven), [Ruthless Sniper](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruthless+Sniper), [Shadowstorm Vizier](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowstorm+Vizier) and [Faith of the Devoted](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith+of+the+Devoted). It is also worth noting that discard outlets such as [Tormenting Voice](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormenting+Voice) and [Merciless Javelineer](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merciless+Javelineer) triggered those payoff cards as well. In addition, you could always get out of a fix with some cheap cycling cards, not only to find all your three colors, but also to find your bombs and solutions.
 
@@ -115,24 +115,24 @@ Ever since the introduction of the *Masterpiece Series*, one of the greatest joy
 
 It's also worth nothing that these *Amonkhet* *Invocations* are legal in *Amonkhet* Limited, which makes it rather cool if you were playing a card that nobody else was! We spoke with four players who received some of these delightful *Invocations* in their Sealed Deck card pool! Despite being very rare, it's nice to learn about how these cards impact Limited play! For example, did you know that [Attrition](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Attrition) is one of the most powerful in Limited games while cards like [Entomb](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomb) and [Stifle](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stifle) are poor and situational despite being Legacy staples?
 
-**![](http://media.wizards.com/2017/events/gpbei17/gpBeijijng2017_Day1ZanKewen.jpg)**  
+**![](https://i.ormos.uk/61/47/6147ce55dddabb4ea28f72a5f6aa9f942a76b4cdaf6cfe27776f34938224f350.jpg)**\
 *Zan Kewen with Kefnet the Mindful.*
 
 Zan Kewen is from Nanjing, China and he confessed that he had been extremely lucky. He started playing Magic last July and had since then also opened *Kaladesh* Masterpieces [Mana Crypt](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Crypt) and [Chalice of the Void](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void)! [Kefnet the Mindful](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kefnet+the+Mindful) is one of the cards from *Amonkhet* but beating down with a fancy copy certainly felt like it is worth a lot of style points.
 
-![](http://media.wizards.com/2017/events/gpbei17/gpBeijijng2017_Day1LuZiyi2.jpg)  
+![](https://i.ormos.uk/90/de/90de24261b3e98d74a7d6d81d5b1698e8d9a9c38a554b4246bb764f196a05f4a.jpg)\
 *Lu Zuyi with Mind Twist.*
 
 Huang Hao-Shan once told me that he would like to open [Mind Twist](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Twist) at a Grand Prix. However, it was Beijing local Lu Ziyi who beat him to it! As an active player, he also had the joy of finding *Kaladesh* Masterpieces [Painter's Servant](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Painter%27s+Servant), [Duplicant](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duplicant), [Sword of Feast and Famine](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine), as well as [Mana Crypt](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Crypt)!
 
 Lu made the decision to splash [Mind Twist](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Twist) in his White-Green deck because of how powerful the effect was. “I have [Evolving Wilds](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds), [Cascading Cataracts](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cascading+Cataracts) among other mana fixers so I'm not really sacrificing much. However, since [Mind Twist](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Twist) is a discard spell, you really want to be able to fire it off at the correct moment, which makes it not as good in my deck since I don't always have black mana. However, it is still a great card and I've caught a couple of opponents with it!"
 
-**![](http://media.wizards.com/2017/events/gpbei17/gpBeijijng2017_Day1Invocation3Wangfan.jpg)**  
+**![](https://i.ormos.uk/c7/37/c737e0ce7d12a44121bfd00e977cbab5e5630fd9cce81174ff44732760c7f88a.jpg)**\
 *Wang Fan with [Austere Command](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Austere+Command)*
 
 Fellow Beijing comrade had [Austere Command](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Austere+Command) but he had yet to cast it once. Not because that he was so unlucky not to draw it all 9 rounds, but because Wang Fan decided that white wasn't good enough to play and ended up with a Blue-Red-Green deck featuring [Pull from Tomorrow](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pull+from+Tomorrow), [Bounty of the Luxa](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bounty+of+the+Luxa), [Trial of Zeal](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trial+of+Zeal), [Electrify](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrify) and other goodies! In particular, he felt that the interaction between double [Essence Scatter](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter) and triple [Pouncing Cheetah](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pouncing+Cheetah) had great synergy, since he was able to keep his mana open more often. Too bad we don't get to see a properly set up [Austere Command](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Austere+Command) wreck an opponent's board!
 
-**![](http://media.wizards.com/2017/events/gpbei17/gpBeijijng2017_Day1Invocation4ChenBaiyang.jpg)**
+**![](https://i.ormos.uk/6a/05/6a0528b5dd74504d46a29ae34be6e7e54eb0dc215f6299ac6653c91665e1ee57.jpg)**
 
 However, the luckiest of the quad had to be Chen Baiyang, the first player in the world to open an Invocation [Force of Will](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) at a Premier Event. As the owner of the most coveted prize, he certainly wasn't that upset that he couldn't play with it.
 
@@ -148,7 +148,7 @@ On the surface, *Amonkhet* Sealed Deck looked like a strictly two-color format. 
 
 Two colors, in their humble opinions, were not good enough.
 
-**![](http://media.wizards.com/2017/events/gpbei17/gpBeijijng2017_Day1LiuYuchen.jpg)**  
+**![](https://i.ormos.uk/49/f6/49f6cd20e58d621b8435c12fef7c17ea5d45353c6e8b58f551dcbb14a2c12202.jpg)**\
 *Liu Yuchen, China's winningest player of late.*
 
 Taking Pro Tour *Aether Revolt* Top 8 competitor, Liu Yuchen, for example, he had assembled a four-color deck which aimed to extract the highest power from the card pool. The biggest challenge was mana, but thankfully, Liu was able to work things out due to the wide range of mana-fixers in the format.
@@ -173,19 +173,19 @@ Unfortunately, he played against two opponents with [Glorybringer](https://web.a
 
 Liu: [Glorybringer](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorybringer) is such a difficult card to beat! You just have to accept that even with a lot of removal the Dragon can still get you!
 
-**![](http://media.wizards.com/2017/events/gpbei17/gpBeijijng2017_Day1LeeShiTian.jpg)**  
+**![](https://i.ormos.uk/3a/87/3a873d545e26c0caed1d0ef4c3c0cfa8fb8e1dee5f33af80196c17e9cda8829f.jpg)**\
 *No. 8 Lee Shi Tian prefers a multi-colored deck over his 'traditional' one.*
 
 Echoing this sentiment was No. 8 Lee Shi Tian who pointed out that playing four or five colors was what he really wanted to do in this format. Unfortunately, he did not have a single [Evolving Wilds](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds) in his card pool which meant that he had to shelve his plans to taste the rainbow.
 
 Lee: Sealed Deck is never as fast as Booster Draft and you have a little more space to be creative without being punished that badly. Sealed Deck is all about maximizing your resources and playing all the powerful cards in your pool. This is why it pays to be in more than two colors. The format can support it and I am taking advantage of that.
 
-**![](http://media.wizards.com/2017/events/gpbei17/gpBeijijng2017_Day1EvlvingWildsShelteredThicket.jpg)**  
+**![](https://i.ormos.uk/05/4c/054cf6372ad5364d91eac8a7f8b4e16ec88f7356836e4ceb946c4e563a5e55e8.jpg)**\
 *Mana-fixers are precious commodities.*
 
 As for Ken Yukuhiro, he wasted no time assembling a Black-Green deck but realized that Red was also very strong. In order to take full advantage of the Trials and Cartouches – a centric theme of *Amonkhet* Limited – Yukuhiro decided on a Red-Green deck, splashing black.
 
-**![](http://media.wizards.com/2017/events/gpbei17/gpBeijijng2017_Day1KenYukuhiroDeckbuilding.jpg)**  
+**![](https://i.ormos.uk/c0/72/c072c11e1162485a316f06aca487c52461aed6405e806f5e58ae95da1e5f7077.jpg)**\
 *Ken Yukuhiro refining his Jund deck.*
 
 Yukuhiro: Since I have [Cartouche of Strength](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cartouche+of+Strength), [Trial of Strength](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trial+of+Strength) and [Trial of Zeal](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trial+of+Zeal), I felt like I should also splash black for [Cartouche of Ambition](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cartouche+of+Ambition). Not only do I get an additional removal spell, it is also another Cartouche to support both my Trials. [Lifelink](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifelink) is also great in Red-Green because sometimes you need to race and you also have a lot of big creatures.
@@ -202,7 +202,7 @@ Each Grand Prix experience is unique to each individual every single time. You m
 
 This story is about a group of streamers from Chinese Taipei who, despite having played Magic for a very long time, traveled to Beijing to participate in their very first Grand Prix, which is one of the most refreshing spectacles for any Magic fan. As avid gamers, they collectively have tens of thousands of followers on their respective social media avenues.
 
-**![](http://media.wizards.com/2017/events/gpbei17/gpBeijijng2017_Day15Streamers.jpg)**  
+**![](https://i.ormos.uk/63/ef/63ef07ed5770c92741b48d81012436927a9eb91178f99be12c9a0e2d98c41706.jpg)**\
 *Clockwise from top left: Theo Cheng (Tofu), Huang Sen (Assen), Chuang Po-Yu (Troll Daddy), Lin Tzu-Yu (Tsuki) and Angel Huang. Five avid gamers with an online presence.*
 
 So, how was their very first Grand Prix experience?
@@ -213,7 +213,7 @@ Since it is the latest expansion, it is sometimes understandable to forget about
 
 Tsuki: I'm all about having fun and enjoying the game as it should be. If I make a mistake, I wish to learn from it rather than being bailed out by a kind opponent. I can be very competitive but the most important thing is still to have a good time!
 
-**![](http://media.wizards.com/2017/events/gpbei17/gpBeijijng2017_Day1AmonkhetBanner.jpg)**
+**![](https://i.ormos.uk/70/fe/70fe226985178c8c42e2c6c4639ec5eaf3e46506e1ba4f49e650cfc494dfeedd.jpg)**
 
 How was *Amonkhet* treating them so far? Were they enjoying the cards, the mechanics, and more importantly, the new mysterious world?
 
@@ -223,7 +223,7 @@ Huang: Yea, we actually met up two or three times a week for the past two weeks 
 
 As for Tofu, he felt that the Grand Prix was a great experience. “Aside from Magic, getting to know players from around the world is a blessing and it is a great chance to meet the locals and understand the community. I look forward to my next Grand Prix and many more, because it is a very holistic experience. Not only do I get to play cards, there are also guest artists, vendors, public events and even cosplay! As a matter of fact, Huang was even dressed to impress, sporting her handcrafted Nissa costume all day!
 
-**![](http://media.wizards.com/2017/events/gpbei17/gpBeijijng2017_Day1NissaCosplay.jpg)**  
+**![](https://i.ormos.uk/b7/ee/b7eeeaf5316ff4a7db7848a5e80c206a1b27d839bbaa395ccfeef7f2a9772236.jpg)**\
 *Nissa comes to live at Grand Prix Beijing!*
 
  
@@ -238,7 +238,7 @@ If you're hungering for more action, swing over to Grand Prix Bologna and Grand 
 
 After nine rounds of *Amonkhet* Sealed Deck, only 326 players will return tomorrow for six rounds of *Amonkhet* Booster Draft. At the top of the standings are three Chinese players Guan Jian, Wu Xuan, Yang Yi, as well as Grand Prix Tokyo Champion Riku Kumagai. By winning all nine of their matches, they end up in Pod 1 tomorrow and have an easier path to the Top 8 which they so desired.
 
-**![](http://media.wizards.com/2017/events/gpbei17/gpBeijijng2017_Day1Undefeated4.jpg)**  
+**![](https://i.ormos.uk/1f/90/1f90752b1009f4fc5b9f5d2d4e2ffe71e9b9ecaf1de04833c70914acc63e657f.jpg)**\
 *Clockwise from left: Guan Jian, Wu Xuan, Riku Kumagai and Yang Yi​*
 
  

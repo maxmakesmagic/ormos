@@ -66,7 +66,7 @@ On top of that, he had the hopes of the non-Eldrazi world on his shoulders after
 
 Talk about no pressure.
 
-![](http://media.wizards.com/2016/events/gpdet16/GP_DET16_Betesh.jpg)  
+![](https://i.ormos.uk/04/7d/047d82268148f110e7aaa62f58f96d0843480bb507f4d2e45282173c7e714ece.jpg)\
 *Ralph Betesh*
 
 **The Games**
@@ -85,7 +85,7 @@ That gave Betesh a narrow window, but one he took full advantage of. [Collected 
 
 But [Anafenza, Kin-Tree Spirit](https://web.archive.org/web/20160307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+Kin-Tree+Spirit) was. Wish Melira in play, another repetition of the combo also served to create infinite Bolster triggers, which grew his team to big enough proportions to end the game in one fell swing.  
   
-![](http://media.wizards.com/2016/events/gpdet16/GP_DET16_Buchholz.jpg)  
+![](https://i.ormos.uk/32/33/3233605b5d2c6dc95f4fae16de082f62da96dd91e4060db1279f3db4cb18f97d.jpg)\
 *Evan Buchholz*
 
 The first game was a long, complicated and downright exciting affair, and it left Betesh a single win away from the title.

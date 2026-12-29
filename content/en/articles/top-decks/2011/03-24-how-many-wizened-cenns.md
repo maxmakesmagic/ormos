@@ -93,7 +93,7 @@ Last week's PTQ Top 8 results were pretty unbelievable if you ask me. More or le
 
 ... But I don't know if I ever anticipated a set of performances like last week's!
 
-![](http://media.wizards.com/images/magic/daily/td/td135_chart.jpg)  
+![](https://i.ormos.uk/21/13/2113e199e1031f1efd69ad1a487d9a8798d02a05f9d1a2cc5d20e91c8a07a0a0.jpg)
 
 Last week we saw five different decks winning the five PTQs [reported](https://web.archive.org/web/20110324000000/http://archive.wizards.com/magic/magazine/events.aspx?x=mtg/daily/eventcoverage/nagoya11ptq/welcome) here at **DailyMTG.com**. And what's more, not a one of those decks was Faeries or even Naya! Instead we saw everything from [Steppe Lynx](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steppe+Lynx) to [Arbor Elf](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Elf) at the one, [Primeval Titan](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) cleaning up with its clomping feet and heavy hands, and, believe it or not, [Flickerwisp](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flickerwisp) and [Lone Missionary](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lone+Missionary) paving the way—or should I say *clearing the path*—with [Mortarpod](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortarpod) and [Day of Judgment](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment).
 
@@ -183,7 +183,7 @@ There were five different Bant aggro decks in last week's Top 8s; buuchan's was 
 
 One of the things that I like about Extended Bant decks is that they can be so good at so many different things. Traditionally we have seen decks with [Rhox War Monk](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhox+War+Monk) and [Mana Leak](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak); great offensive (even offensive / defensive) options, plus the ability to say "no" if necessary.
 
-![](http://media.wizards.com/images/magic/daily/td/td135_bantCharm.jpg)  
+![](https://i.ormos.uk/86/7c/867c1ee5c9d3f8b6ba8352e28947af8406c662ffabb1aa9d818b3392ed7aca4a.jpg)
 
 The version that buuchan played ran a pretty decent amount of land given its inclusion of eight one-drop accelerators... but [Birds of Paradise](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) and [Noble Hierarch](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch) can also be useful for powering up [Celestial Colonnade](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Colonnade) and [Stirring Wildwood](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stirring+Wildwood).
 
@@ -359,7 +359,7 @@ With multiple [Nettle Sentinel](https://web.archive.org/web/20110324000000/https
 
 The potentially not-obvious one-turn kill works via LaVassaur's one copy of [Ezuri, Renegade Leader](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ezuri%2C+Renegade+Leader).
 
-![](http://media.wizards.com/images/magic/daily/td/td135_ezuri.jpg)  
+![](https://i.ormos.uk/25/c6/25c6d314e0259313ed2a981486061ac327cd13ac46ce9136975807a2aeea605b.jpg)
 
 Basically you want to have at least one Elf o that can actually attack this turn, make a ton of mana using [Heritage Druid](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heritage+Druid)s (which don't actually require that your Elves have been hanging out for the full "I'm no longer summoning sick" turn), which you use to go and get Ezuri, either by natural means or some tonnage or manipulation. With enough mana, you can easily get your potentially attacking Elves big enough to trample the opponent to death using Ezuri's "[Overrun](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun)" ability again and again.
 
@@ -427,7 +427,7 @@ Which is not to say you can't nickel-and-dime your opponents, just develop on th
 
 Though LaVassaur has the pedigree via his PTQ win, you might want to be aware of the slightly different approach by McDonough in the Seattle Top 8. Where LaVassaur had the mighty [Primal Command](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Command) and the new [Green Sun's Zenith](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Green+Sun%27s+Zenith) for spells, Brandden played only three copies of [Lead the Stampede](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lead+the+Stampede). In a deck of essentially all creatures, [Lead the Stampede](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lead+the+Stampede) seems like an avenue well worth considering... especially for a deck that gets so much out of repeatedly playing cheap creatures.
 
-![](http://media.wizards.com/images/magic/daily/td/td135_3Lead.jpg)  
+![](https://i.ormos.uk/3b/22/3b2217cbae4fe37a231f75e3e8607d6cce6c106fee1beb3d3a81ef48ffb36384.jpg)
 
 Green-Red Valakut
 
@@ -667,7 +667,7 @@ A mono-white deck might theoretically have issues with card advantage relative t
 
 [Sun Titan](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Titan) remains [Sun Titan](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Titan), one of the most indomitable finishers in the format. Though here if you get rid of the first one you will very often have to deal with it again, eventually, due to [Emeria](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emeria) shenanigans. And while there are no [Mountain](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s or [Swamp](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)s in sight, [Arid Mesa](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arid+Mesa) + [Sun Titan](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Titan) can play a very [Primeval Titan](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan)-like combination of cards that, again, works more land onto the board for those inevitable [Emeria](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emeria)s.
 
-![](http://media.wizards.com/images/magic/daily/td/td135_sun.jpg)  
+![](https://i.ormos.uk/8c/20/8c20fb6efee6ac282ac839d8beed0dedc5603628eb0b0c35bf7d2732745b4d2d.jpg)
 
 Even [Lone Missionary](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lone+Missionary) can become an annoying source of repeatable life gain, between [Emeria, the Sky Ruin](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emeria%2C+the+Sky+Ruin) and repeated work with the [Mortarpod](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortarpod).
 
@@ -845,7 +845,7 @@ Splinter Twin
 
 Here we have essentially two different combo decks, laced together in a "good stuff" framework.
 
-![](http://media.wizards.com/images/magic/daily/td/td135_splinter.jpg)  
+![](https://i.ormos.uk/fe/14/fe142ee0fa33b99486dde9de0fc53817ecaa4b67a387d3dab490bba19632653b.jpg)
 
 First off, you can kind of just play as a passable blue-red control deck. [Sea Gate Oracle](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sea+Gate+Oracle) is a fine card, and we have seen it perform in Standard blue-black decks. In this deck it just kind of keeps things moving so that you can draw into your [Lightning Bolt](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) or your [Mana Leak](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) or whatever you need to make a one-for-one or possibly profitable trade. In addition, you have the weak combo of [Sea Gate Oracle](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sea+Gate+Oracle) + [Splinter Twin](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin), which is not what you want at all, but especially when your opponent can't kill a [Sea Gate Oracle](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sea+Gate+Oracle) (say the opposing deck is Green-White Trap), this combo is going to be dominant, and embarrassingly so.
 
@@ -859,7 +859,7 @@ Obviously you want [Pestermite](https://web.archive.org/web/20110324000000/https
 
 Ho hum, turn four kill.
 
-![](http://media.wizards.com/images/magic/daily/td/td135_pestermiteKill.jpg)  
+![](https://i.ormos.uk/61/f7/61f76449e7f1a39f7b8ae1b6bf9d5103e4487695efad90ca6dd87eb71380bd23.jpg)
 
 We have seen [Pestermite](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite) kills before, but this deck *also* has a [Scapeshift](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) one, though it might be hard to see, initially.
 
@@ -957,7 +957,7 @@ As with so many decks since the printing of [Sword of Feast and Famine](https://
 
 Much of the rest of the deck is straightforward good stuff—four copies of [Cryptic Command](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command), four copies of [Lightning Bolt](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)—but the big finisher is the solo [Sun Titan](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Titan). [Sun Titan](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Titan) has been an over-performer all season, first as the full four-of in White-Blue early on (re-buying [Jace Beleren](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) and [Wall of Omens](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Omens), if you recall), and now in decks like the PTQ-winning Mono-White Control from Seattle. In the Red-White-Blue Mystic deck, [Sun Titan](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Titan) protects your Equipment, keeps [Kitchen Finks](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) annoying for beatdown decks, and of course advances your mana via [Arid Mesa](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arid+Mesa) and [Scalding Tarn](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scalding+Tarn).
 
-![](http://media.wizards.com/images/magic/daily/td/td135_3Cards1.jpg)  
+![](https://i.ormos.uk/71/04/7104fe45b1e530f1a9ff4f27eeb18ef312cfb38485c97b45690886673129010d.jpg)
 
 If you're a fan of new and different ideas doing well and promoting the art of deck construction (as I am), you were probably a fan of last week. This Extended just keeps getting better and better.
 

@@ -72,7 +72,7 @@ Calcano put the shields up early with Archer’s Parapet after Fabiano used [Des
 
 “I know it’s going to be blowout city. I know you have it,” Calcano said, looking at the lone Swamp and stocked graveyard across the way for Fabiano. Indeed, when Calcano tried for [Pine Walker](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pine+Walker) into Savage Punch, Fabiano used the [Murderous Cut](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut) Calcano predicted but couldn’t really have known to completely upend any chance remaining.
 
-![](http://media.wizards.com/2015/events/gpcle15/gpcleveland-2015-qf-calcano.jpg)  
+![](https://i.ormos.uk/56/a3/56a32c7909c228f170f9809399f3ffe82be949d178c669f7e53bd6a8b19600b1.jpg)\
 *Christian Calcano had the read on the worst possible outcome but had no choice but to try anyway.*
 
 “Of course I have it,” Fabiano said. “I always have it.” Reid Duke, Matt Sperling, and other onlookers clapped at the set up, call, execution, and exchange throughout the sequence of plays.
@@ -85,7 +85,7 @@ The second game was a race for Calcano, using Archer’s Parapet and [Feral Krus
 
 Hooting Mandrill’s joined the 5/5 Spirit Warrior, but Fabiano bought more time with Rite of Undoing to undo the token. Finally clearing the [Hooting Mandrills](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hooting+Mandrills) with some blocks, Fabiano used [Disowned Ancestor](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disowned+Ancestor) and [Sultai Scavenger](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Scavenger) to begin fighting back, and was rewarded when his post-combat [Mardu Skullhunter](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Skullhunter) forced Calcano to discard [Sibsig Muckdraggers](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sibsig+Muckdraggers) – the last card in his hand.
 
-![](http://media.wizards.com/2015/events/gpcle15/gpcleveland-2015-qf-fabiano.jpg)  
+![](https://i.ormos.uk/54/74/5474dcf995884700f58cfe5a7416e0cc3e4258e76e2d721feda9aa23a626fba7.jpg)\
 *Gerard Fabiano’s deck had every trick and turn it needed to undo everything Calcano did.*
 
 But Archer’s Parapet was eating away at Fabiano’s life every turn, at least until Fabiano’s [Aven Surveyor](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Surveyor) reset the Parapet to hand, and a second Skullhunter knocked it away.

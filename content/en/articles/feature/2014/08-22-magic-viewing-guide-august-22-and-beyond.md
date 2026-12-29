@@ -81,7 +81,7 @@ Looking to watch some *Magic* this weekend and beyond? We've got the scoop on wh
 
 While our text coverage teams bring you updates from Grand Prix Sydney and Grand Prix Kobe this weekend, NicoNico will also be broadcasting live video of Kobe's Modern action. Day One coverage begins at 9:00 a.m. local time/5 p.m. PT/12 a.m. Saturday GMT. Day Two coverage will begin at the same times.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/scg_small.png)
+![](https://i.ormos.uk/09/e9/09e9759e808adc42fadee7cb4bd146976a060185d653869371a226f18350e0ba.png)
 
 The [StarCityGames.com Open Series](http://www.starcitygames.com/pages/scgop/open_series) continues its circuit across the United States with a stop in Washington DC this weekend. Join commentators Cedric Phillips and Gerry Thompson as they take you through two days of Constructed *Magic*. Saturday, August 22, will feature the Standard Open, while the Legacy Open takes center stage on Sunday!
 
@@ -97,7 +97,7 @@ Catch Kenji Egashira (aka NumottheNummy) on Twitch this Saturday morning at 8 a.
 
 Paul Cheon, former Team World Champion for the United States and recent semifinalist from [Grand Prix Portland](/en/articles/event-coverage/undated/grand-prix-portland-2014-coverage-events), is also a regular streamer on Twitch.TV. You can catch Paul Cheon on Mondays at 8 p.m. PT/3 a.m. GMT on his Twitch channel, where he'll be battling in various formats and generally just enjoying *Magic*. Since he qualified for Pro Tour *Khans of Tarkir*, Cheon will be streaming a little more regularly. So if you're looking for active *Magic* Twitch streamers to follow, keep your eyes on his channel for more activity!
 
-![](http://media.wizards.com/images/magic/daily/features/2014/Logo_Vintage_black.png)
+![](https://i.ormos.uk/9d/13/9d13d53bae762e47848d265e72e06d28206eea2a49d2eb369128020d206ae88f.png)
 
 And finally for this week, we wanted to spotlight a new initiative from Hall of Famer and long-time Vintage-format lover, [Randy Buehler](https://web.archive.org/web/20140822000000/http://magic.wizards.com/en/top-players/hall-of-fame/randy-buehler).
 

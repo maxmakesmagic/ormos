@@ -58,13 +58,13 @@ In the first match, four-time Grand Prix Top 8 competitor Pascal Maynard was up 
 
 Though the Canadian lost the first game in that aggro frenzy, he was able to find his single copy of [](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hurkyl%27s+Recall)Hurkyl's Recall in both games two and three and stole the match out from under an unsuspecting Edingfield.  He finished the day 9-0, and one of Pascal Maynard’s first Grand Prix of 2015 started off as perfectly as it could.
 
-![](http://media.wizards.com/2015/events/gpoma15/R9-maynard-edingfield.jpg)
+![](https://i.ormos.uk/81/ff/81fff6385f3b30adb6b67868f9750735b780c02ce13baef496151965089154d7.jpg)
 
 Just a few tables down, Houston native Randall Gay—coming off a recent Top 8 in San Antonio—was piloting a very midrange-y Abzan deck.  In Round 9 he was up against the Blue-Red Delver of Minnesotan Mark Hinsz.  Hinsz has been a local Minnesota staple for years, but this was his first time making the second day of a Grand Prix.  He was pretty nonchalant about it, but I could tell he was happy.
 
 Just as nonchalantly as Hinsz’s demeanor, Gay nonchalantly took the games handily.  His removal-heavy Abzan deck matched up well against the threat-light Delver deck.  This is now the second time in about a month that Randall Gay has finished 9-0 after the first day.  Last time he converted it to a Top 8 finish.  Only tomorrow will tell if he can run back a similar result.
 
-![](http://media.wizards.com/2015/events/gpoma15/R9-hinsz-gay.jpg)
+![](https://i.ormos.uk/fa/66/fa66dc25eecca09e1fe06ed99eab49eb5a92ba40755d201011e88615a24363c9.jpg)
 
 Over in the feature match area, Scott Lipp was against Jeremy Vogt.  Scott Lipp was playing a pretty saucy deck indeed.  Coming from Kansas City, where he owns a card shop (named after his nickname, Spanky), he’s playing a Red-Green [Scapeshift](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift)–[](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Through+The+Breach)Through The Breach build.  Sometimes it’s referred to online as Red-Green Makeshift, but I think it’s better as Red-Green BreachScape.
 
@@ -72,7 +72,7 @@ Lipp said he saw it floating around when looking for a great build that featured
 
 Jeremy Vogt was on the burn plan.  Like Maynard, Vogt has been living for turn-one [Goblin Guide](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide)s and the last round was no different.  Vogt is the only local player, having moved here a couple years ago.  About a month ago he won a Grand Prix Trial, and decided to practice up for his first Grand Prix and immediately found himself 8-0.  Unfortunately for him, his deck’s plan didn’t match-up very well against super-early [Emrakul, the Aeons Torn](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn), and in two quick games, Scott Lipp earned himself a strong 9-0 finish.  Lipp would start his Day 2 perfectly.
 
-![](http://media.wizards.com/2015/events/gpoma15/R9-lipp-vogt.jpg)
+![](https://i.ormos.uk/a5/b5/a5b58b085e89baad18cc55cff2ff81bff49d0d76936060539dfa735155218fee.jpg)
 
 The last undefeated match, and the second in the feature match area, Ian Farnung Two-time Grand Prix Top 8 competitor was facing off against Grand Prix Detroit winner and Iowa man Josh McClain in a Pod mirror match.  Unlike most people here, McClain was still playing his [Chord of Calling](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling).  “I just really like the versatility,” he said.  The man’s already won a Grand Prix with the deck; he’s certainly one of the go-to people on the deck; and he’s undefeated—perhaps he’s on to something.  In fact, when talking to Farnung about his build, he referenced McClain and his impressive winning streak with it.
 
@@ -80,7 +80,7 @@ Farnung has been a strong believer in the deck since its first appearance, and l
 
 It was a back-and-forth, but in the third game, McClain was able to grab the mirror-match-breaking [Spellskite](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) early on, and then assembled the gain-7,000,000-life combo (that was the number he chose) to take the last game.  And one of Pod’s most recognizable names was 9-0 with his tried-and-true deck.
 
-![](http://media.wizards.com/2015/events/gpoma15/R9-farnung-mcclain.jpg)
+![](https://i.ormos.uk/8c/82/8c821b3cabdee1a5b0e84c96fa272ea45404871002e5141508f6b80e7b9f462a.jpg)
 
 At the end of Day 1 Pascal Maynard, Randall Gay, Scott Lipp, and Josh McClain are all 9-0. Congratulations to them!  And best wishes to converting that great Day 1 into a Top 8 finish tomorrow.
 

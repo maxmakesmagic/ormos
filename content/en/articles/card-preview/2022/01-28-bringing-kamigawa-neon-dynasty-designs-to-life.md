@@ -78,7 +78,7 @@ render_recovery: []
 ---
 I like a good challenge. I'm eager to lead more challenging sets to design. I'm often then a culprit in further increasing the level of difficulty in execution on a set. Once it had been identified that we were returning to *Kamigawa*, I knew it was going to be a lot to pull off correctly.
 
-![Tatsunari, Toad Rider](https://media.wizards.com/2022/images/daily/fN27ndywdw.jpg)
+![Tatsunari, Toad Rider](https://i.ormos.uk/6c/c6/6cc66d1035b7aaf1f6ed97bdf6f0437aa3d7376d8affadc8df20be6f5bfc8d50.jpg)
 
 Tatsunari, Toad Rider | Art by: [Justine Cruz](https://web.archive.org/web/20220128000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Justine+Cruz%22%5d)
 

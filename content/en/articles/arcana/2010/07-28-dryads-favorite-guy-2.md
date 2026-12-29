@@ -79,7 +79,7 @@ render_recovery:
 ---
 The ***Magic** 2011* card Dryad's Favor depicts one of **Magic**'s mysterious, tree-dwelling dryads granting a worthy human the ability to pass through the woods with supernatural ease—to "walk the forest," if you will.
 
-![](http://media.wizards.com/images/magic/daily/arcana/503_favor.jpg) 
+![](https://i.ormos.uk/e4/fe/e4fe87f482318c9145a67789704191f306332cc6d899d83b6a6a5efbbb5ed771.jpg)
 
 Dryad's Favor | Art by [Jesper Ejsing](https://web.archive.org/web/20100728000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22jesper%20ejsing%22])
 
@@ -87,7 +87,7 @@ But what sort of person might earn the favor of the dryads, and allowed such fre
 
 Come to think of it .... That guy looks familiar, doesn't he? Could that be ...?
 
-![](http://media.wizards.com/images/magic/daily/arcana/503_ranger.jpg) 
+![](https://i.ormos.uk/33/aa/33aa1b67fae19c48652e359aba77465deb3a64ac944da57c461c9d11d3df67ff.jpg)
 
 Borderland Ranger | Art by [Jesper Ejsing](https://web.archive.org/web/20100728000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22jesper%20ejsing%22])
 

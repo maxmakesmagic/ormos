@@ -62,7 +62,7 @@ render_recovery: []
 ---
 You won. It's over. Victory was claimed. After drafting your way through packs, building decks together, and defeating all opponents, you and your partner are triumphant.
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_pfk8Xuthgj.jpg)
+![](https://i.ormos.uk/7b/3f/7b3f2121930ff9831976fad76ea859e9eb3c1cc88caf0eebed61bcd710a0b608.jpg)
 
 The battle was glorious—and rewarding.
 
@@ -134,7 +134,7 @@ An extra way to get your most powerful card is never an unwelcome addition when 
 
 Opportunities to try new strategies and see cards you've never seen before abound in *Battlebond*. As long as you have a trusty partner at your side, there's nothing to be afraid of—before and after drafting.
 
-![](https://media.wizards.com/2018/images/daily/cardart_BBD_Toothy-Imaginary-Friend.jpg)
+![](https://i.ormos.uk/f1/be/f1bef55d581b6dd974ab1e037541ac29b4f38537caff238e6873f9a5856d7b3d.jpg)
 
 Toothy, Imaginary Friend | Art by: [Zoltan Boros](https://web.archive.org/web/20180522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BZoltan%5D+%5BBoros%5D)
 

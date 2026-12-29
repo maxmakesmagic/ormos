@@ -87,13 +87,13 @@ Given my long-standing fascination with a certain blue cantrip from *Judgement* 
 
 Thought Scour was previewed elsewhere and I just dreamt that I got to talk about that card? That explains why the preview note from my editor was hand delivered to my door by a [Werebear](https://web.archive.org/web/20120120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear). I guess I will have to wait until next week to show off my Spidey Senseless deck for Standard with its four copies of Thought Scour. In the meantime, I have made a [Mental Note](https://web.archive.org/web/20120120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mental+Note) to make sure that new editor Trick Jarrett got my welcome basket when he got to Renton earlier this winter and to stop obsessively checking the card image gallery for some sign of a [Centaur Chieftain](https://web.archive.org/web/20120120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Chieftain) reprint before bed.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw178_werebear.jpg)
+![](https://i.ormos.uk/37/9a/379a7abb3cce1a8fc946b5fd1d281ea901145ae264d54dad050d38ba33899d16.jpg)
 
 View Thought Scour in the [*Dark Ascension* Card Image Gallery](https://web.archive.org/web/20120120000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/darkascension).
 
 My *Dark Ascension* preview card is one I am hoping to open next weekend at my local Prerelease. I recall a long-ago *Shadowmoor* draft with Dave Williams, in which I was certain I was going to win the match, then in Game 3. As we entered the closing turns, I had carefully considered—although not carefully enough or I wouldn't be telling this story—what could possibly happen and decided it was right to keep attacking, as he was dead in two turns to my flying attackers. I had not taken much damage in the game and Dave could crack back and not quite get me to 10. Even with burn he was not going to be able to finish me off, and he was close enough that he would have to take out all my creatures to survive another turn.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw178_wound.jpg)  
+![](https://i.ormos.uk/86/ae/86ae9e078edb1ed7c778119c7aa06331e5b65e0967e352e7a0954730f4950a8d.jpg)
 
 I was pretty sure he would concede, but Dave played his land for the turn and attacked with everyone. I fell to 8 from 16 and waited for him to extend the hand. Instead, he played [Wound Reflection](https://web.archive.org/web/20120120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wound+Reflection)—a card I had never seen anyone play in the format to that point—and waited for the grim reality of how things had actually played out sink in. He had effectively doubled his damage and won the game and the match. [Wound Reflection](https://web.archive.org/web/20120120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wound+Reflection) quickly became a card I would keep my eye out for throughout that Limited format. It has also gone on to become one of those cards in Commander that you never want to see in play unless you are the player on the right side of it. Even then, you aren't always going to be happy since it encompasses all opponents and tends to make everyone look at you and ask questions about how much life you have left.
 
@@ -105,7 +105,7 @@ For Limited—and it is a rare so it will not come up frequently—this card has
 
 Obviously, any red deck worth its salt is going to be able to utilize this card quite easily, but some of red's creatures are going to be better than others. [Skirsdag Cultist](https://web.archive.org/web/20120120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirsdag+Cultist), [Pitchburn Devils](https://web.archive.org/web/20120120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pitchburn+Devils), and [Rage Thrower](https://web.archive.org/web/20120120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rage+Thrower) immediately leap to mind. Sacrificing Pitchburn Devils to your Skirsdag Cultist to target cursed opponents takes care of half their starting life totals right there—4 from the Cultist and another 6 from the Devils. Rage Thrower already makes combat nigh impossible for your opponents, but with Curse of Bloodletting they have to kill the Rage Thrower on the spot or the game is all but over. If they don't block they take double damage from all your critters, and if they do block they take 4 damage for each creature that hits the bin.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw178_3Cards1.jpg)  
+![](https://i.ormos.uk/3c/1a/3c1a410a0a4b7c3d1f4d86865d87910fbfdb38fa7aba9290333ddec5e5b2acdc.jpg)
 
 On the rare occasions that I have not been green-blue in the current draft format I have gotten a lot of mileage out [Feral Ridgewolf](https://web.archive.org/web/20120120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Ridgewolf). The pumpable, trampling creature is never Plan A, but it has won more than a handful of drafts where I had to scramble for a backup plan when the green-blue building blocks are getting cut off. Combat math gets hard when you have to account for double damage that is trampling over. It is very easy to imagine a board state that forces players to throw more creatures than they would otherwise care to in front of the lowly Ridgewolf.
 
@@ -123,7 +123,7 @@ That interaction alone is what makes me think the card could make the leap to si
 
 Standard seems a tad aggressive for a five-mana curse at the moment, but my mind keeps wandering back to attacking for 8 with a Koth-fueled [Mountain](https://web.archive.org/web/20120120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) and finishing people off with a [Shrine of Burning Rage](https://web.archive.org/web/20120120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrine+of+Burning+Rage) with 6 counters on it...
 
-![](http://media.wizards.com/images/magic/daily/twtw/ibhdcregrsxdcvsaydvhshntsghfvbnhvyujkd.jpg)
+![](https://i.ormos.uk/48/bf/48bff6ad3cee7b50aa09d71d3cf6f6368080f4ab8f8d13e3b965e844a4154be0.jpg)
 
 Curse of Bloodletting | Art by [Michael C. Hayes](https://web.archive.org/web/20120120000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Michael+C.+Hayes%22%5D)
 

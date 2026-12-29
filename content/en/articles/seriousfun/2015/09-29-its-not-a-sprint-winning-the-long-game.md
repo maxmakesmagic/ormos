@@ -85,7 +85,7 @@ I discovered that running out front made me the focus. Everyone else ran faster 
 
 I started running every race with that strategy. I was still the fastest over the last hundred meters, so I just had to stay close until then. The guys I raced got smart and would burst away from me during the race, but I would steadily bring them back each time. I just needed to be there at the finish.
 
-![](http://media.wizards.com/2015/images/daily/cardart_THS_Messengers-Speed.jpg)
+![](https://i.ormos.uk/91/b3/91b3aaa7c6e0d022bf7227a0ee07953fa6e82cb4abba8c7dc4ec07dd2f1ff46b.jpg)
 
 [Messenger's Speed](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Messenger%27s+Speed) | Art by [Clint Cearley](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Clint+Cearley%22%5D)
 
@@ -113,7 +113,7 @@ If being The Threat in the early game is a recipe for disaster at the end, how c
 
 **2\. Avoid Being The Threat.** Once I discovered that I was the target if I was leading a race, I just made sure not to lead a race until I knew I could handle being the target. The same holds true for *Magic*. In a race, discovering the target is easy. In *Magic*, it takes a little more work. If you think the person with the biggest life total is The Threat, getting your life total below other players' may eliminate you as The Threat, but only in your own mind. We want to know who the players in the game consider The Threat. Erica may look at the battlefield to determine who is The Threat. Jim is always concerned about the cards in hand. Frank watches Erica, the strongest player in the group, no matter how many cards in hand she has or what she is doing on the battlefield.
 
-![](http://media.wizards.com/2015/images/daily/cardart_C13_Bane-of-Progress.jpg)
+![](https://i.ormos.uk/b3/3e/b33e9f416f4e8a593557a6cad131d9e52060107b198b3470f79f5cf9acefd41f.jpg)
 
 [Bane of Progress](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bane+of+Progress) | Art by [Lars Grant-West](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Lars+Grant-West%22%5D)
 

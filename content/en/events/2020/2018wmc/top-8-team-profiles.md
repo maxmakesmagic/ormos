@@ -58,7 +58,7 @@ Below are the profiles from each of the eight countries represented in the 2018 
 
 # HONG KONG
 
-![](http://media.wizards.com/2018/events/2018wmc/T8-Team-Hong-Kong-2018.jpg)  
+![](https://i.ormos.uk/eb/d7/ebd7efb8683c581f724fd3b251e7a0d5b350b084248560ef2ade4546f8bf647c.jpg)\
 *Team Hong Kong 2018: (left to right) Alexander Dadyko, Wu Kon Fai, Lee Shi Tian*
 
 Hong Kong's Unified Standard decks are Boros Angels, Izzet Drakes, and Golgari Midrange.
@@ -107,7 +107,7 @@ Hong Kong's Unified Standard decks are Boros Angels, Izzet Drakes, and Golgari M
 
 # ITALY
 
-![](http://media.wizards.com/2018/events/2018wmc/T8-Team-Italy-2018.jpg)  
+![](https://i.ormos.uk/e0/99/e099dd73151dbc4a41c2168288899277a891414c5c12f5043a7176775c2c4795.jpg)\
 *Team Italy 2018: (left to right) Tian fa Mun, Mattia Basilico, Andrea Mengucci*
 
 Italy's Unified Standard decks are Selesnya Tokens, Golgari Midrange, and Izzet Drakes.
@@ -156,7 +156,7 @@ Italy's Unified Standard decks are Selesnya Tokens, Golgari Midrange, and Izzet 
 
 # JAPAN
 
-![](http://media.wizards.com/2018/events/2018wmc/T8-Team-Japan-2018.jpg)  
+![](https://i.ormos.uk/c5/89/c589eea10a6305d7ed7baaa931ca20a5ecbea177399807353dc8fcb3dd5d8d93.jpg)\
 *Team Japan 2018: (left to right) Naoya Nanba, Ken Yukuhiro, Moriyama Masahide*
 
 Japan's Unified Standard decks are Selesnya Aggro, Golgari Midrange, and Izzet Drakes.
@@ -205,7 +205,7 @@ Japan's Unified Standard decks are Selesnya Aggro, Golgari Midrange, and Izzet D
 
 # ISRAEL
 
-![](http://media.wizards.com/2018/events/2018wmc/T8-Team-Israel-2018.jpg)  
+![](https://i.ormos.uk/b9/68/b968012f844eedd07f4ad3b3baf5c9f47cf83d1835f07747d98fb70593d0a2f1.jpg)\
 *Team Israel 2018: (left to right) Yuval Zuckerman, Amit Etgar, Shahar Shenhar*
 
 Israel's Unified Standard decks are Boros Aggro, Izzet Drakes, and Golgari Midrange.
@@ -254,7 +254,7 @@ Israel's Unified Standard decks are Boros Aggro, Izzet Drakes, and Golgari Midra
 
 # CHINA
 
-![](http://media.wizards.com/2018/events/2018wmc/T8-Team-China-2018.jpg)  
+![](https://i.ormos.uk/a7/6d/a76ded089c567271187254cd086dc5b4e88e508c77c3be71f8da42176e15c044.jpg)\
 *Team China 2018: (left to right) Song Long, Xu Ming, Liu Yuchen*
 
 China's Unified Standard decks are Golgari Midrange, Jeskai Control, and Big Red.
@@ -303,7 +303,7 @@ China's Unified Standard decks are Golgari Midrange, Jeskai Control, and Big Red
 
 # FRANCE
 
-![](http://media.wizards.com/2018/events/2018wmc/T8-Team-France-2018.jpg)  
+![](https://i.ormos.uk/5c/3a/5c3ab644910f37288f67196c6109c586fe5862712bbd594abe6ec81a82ec2987.jpg)\
 *Team France 2018: (left to right) Timothée Jammot, Arnaud Hocquemiller, Jean-Emmanuel Depraz*
 
 France's Unified Standard decks are Golgari Midrange, Jeskai Control, and Selesnya Tokens.
@@ -352,7 +352,7 @@ France's Unified Standard decks are Golgari Midrange, Jeskai Control, and Selesn
 
 # AUSTRALIA
 
-![](http://media.wizards.com/2018/events/2018wmc/T8-Team-Australia-2018.jpg)  
+![](https://i.ormos.uk/a2/b6/a2b63167b4fc4762e2341ba7ced8ffda15c6712599817903144eb85f7de912f0.jpg)\
 *Team Australia 2018: (left to right) Matthew Garnham, Benaya Lie, David Mines*
 
 Australia's Unified Standard decks are Boros Aggro, Golgari Midrange, and Turbo Fog.
@@ -401,7 +401,7 @@ Australia's Unified Standard decks are Boros Aggro, Golgari Midrange, and Turbo 
 
 # SLOVAKIA
 
-![](http://media.wizards.com/2018/events/2018wmc/T8-Team-Slovakia-2018.jpg)  
+![](https://i.ormos.uk/dd/bc/ddbcadd1aa33c60c1ecb8335a656e79c6a8e80ec7355cf6a67850acf8f7131f4.jpg)\
 *Team Slovakia 2018: (left to right) Richard Hornansky, Milan Niznansky, Ivan Floch*
 
 Slovakia's Unified Standard decks are Selesnya Tokens, Jeskai Control, and Golgari Midrange.

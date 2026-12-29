@@ -76,7 +76,7 @@ render_recovery:
 ---
 Vintage Super League returns tonight with week 2 action. Vintage Super League is a collection of ten *Magic* celebrities who love the Vintage format and get together every Tuesday night to battle. There’s a foil set of *Vintage Masters* on the line for the winner (along with a heaping helping of pride), while last place won’t be invited back to play season 3. Tune in to twitch.tv/magic at 6:00 p.m. Pacific Time (UTC-8) for five live matches, all played on *Magic Online* and streamed for your viewing pleasure.
 
-![](http://media.wizards.com/2015/mtgo/MTGO_2-10-2015_img5.jpg)
+![](https://i.ormos.uk/e5/9b/e59b09179c9b2fbe0a538a3ef1029677b244c7547690f753fb92d73b6fb33f4b.jpg)
 
 You can watch archives of previous Vintage Super League shows [here](https://www.youtube.com/user/randybuehler/playlists).
 
@@ -86,7 +86,7 @@ You can view Vintage Super League decklists [here](/en/articles/magiconline/2015
 
 Kai Budde’s internet problems may have prevented him from making his debut in week 1, but this week we’ll finally get to see Kai in action and he’s paired against fellow Hall of Famer Bob Maher. This time for sure. I think.
 
-![](http://media.wizards.com/2015/mtgo/MTGO_2-10-2015_img1.jpg)
+![](https://i.ormos.uk/f6/88/f688b4021fa7ad322102b496219d6fa1106d810e000a24ddb6880f5d0814dc86.jpg)
 
 Meanwhile, the big storyline coming out of week 1 was the Blue Belcher deck being played by Chris Pikula and I that managed to win three of the five matches which have been played so far. (When Kai couldn’t make it to his match against Luis Scott-Vargas, we swapped LSV’s week 3 match against me into the week 1 schedule. Kai will now play twice in week 3, and I’ll have that week off.)
 
@@ -96,8 +96,8 @@ We’ve played over 50 matches of *Magic*, but that was the first turn-one-kill.
 
 Tonight I am paired against Eric Froehlich and have the chance to finish running the table with this deck. We can change decks every three weeks, so the round robin regular season is divided up into three different “trimesters” with most players choosing to change decks at each opportunity. In this week’s feature match I will try to get to 3-0 while EFro will seek revenge for his semifinal loss in the Holiday Festival Championship. It’s even the same matchup as that semifinal: Belcher versus Delver. Delver may not have access to four copies of [Treasure Cruise](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) due to the recent restriction, but it’s still quite a good deck and this should be quite a good match.
 
-![](http://media.wizards.com/2015/mtgo/MTGO_2-10-2015_img3.jpg)
+![](https://i.ormos.uk/e5/92/e592ff45e4598e189bbcd8bd86515a60d4cd6692ad2fd9787cc22e4ff7cdd76a.jpg)
 
-![](http://media.wizards.com/2015/mtgo/MTGO_2-10-2015_img4.jpg)
+![](https://i.ormos.uk/aa/0d/aa0ddb9a0965e44ec2241168f0ddff0788ce384bef836ccc793a336477e3722d.jpg)
 
-![](http://media.wizards.com/2015/mtgo/MTGO_2-10-2015_img2.jpg)
+![](https://i.ormos.uk/7b/67/7b67f2091a79b670f47c8d094f9464fff856a07ddde619496fdd5214b63f5680.jpg)

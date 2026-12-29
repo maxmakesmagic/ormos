@@ -61,7 +61,7 @@ render_recovery:
 ---
 Eldrazi is the consensus best and most-played deck in Modern right now, but everyone else also has this knowledge. As a result, there is an opportunity to exploit the field with a strategy tweaked against the Eldrazi menace. Of course, you could go for the tuned-for-the-mirror blue-white Eldrazi (whose [Eldrazi Displacer](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Displacer) and [Drowner of Hope](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drowner+of+Hope) give an advantage against opposing [Endless One](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+One) and [Reality Smasher](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Smasher)) but that's not particularly innovative. Instead, I sought out several Gold pros and other accomplished players who registered different archetypes. 
 
-![](http://media.wizards.com/2016/events/gpbol16/gpbol16_eldrazi_cammilluzzi.jpg)  
+![](https://i.ormos.uk/77/17/77173958d77cb391f171385c6770b73eeeeedd37b6d7dfec2f43d8c61d17a7c4.jpg)\
 *Marco Cammilluzzi, captain of the Italian team that won the 2015 World* Magic Cup
 
 <section class="archive-deck" data-deck id="marco_cammilluzzi__bant_company__grand_prix_bologna_">
@@ -136,7 +136,7 @@ Marco Cammilluzzi showed up with an innovative Bant Company deck capable of awes
 
 "Two weeks before the tournament, I started thinking about a deck that could defeat Eldrazi," Cammilluzzi told me. "Affinity seemed like a good idea, but I never played it and I think you need a lot of practice to play it well. So I looked further and found [Knight of the Reliquary](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary) as a huge creature that is definitely good against them, [Phantasmal Image](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmal+Image) as an incredible answer to [Thought-Knot Seer](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer) and [Reality Smasher](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Smasher), and [Intrepid Hero](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intrepid+Hero) to shoot down all big Eldrazi. [Collected Company](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) ties it all together. I played lot of games, and think I have a good matchup against Abzan Company and Eldrazi."
 
-![](http://media.wizards.com/2016/events/gpbol16/gpbol16_eldrazi_juza.jpg)  
+![](https://i.ormos.uk/33/50/33505cb3526b23ac1e7eb1f6785552a48d936de3c8704107370122e463b12534.jpg)\
 *22-time Grand Prix Top 8 competitor Martin Jůza*
 
 <section class="archive-deck" data-deck id="martin_jza__bogles__grand_prix_bologna_">
@@ -202,7 +202,7 @@ Martin Jůza registered Bogles, an archetype that he praised in his article on C
 
 "It just crushes the Eldrazi decks," Jůza said. "They have a bunch of targeted removal and you have hexproof creatures. And once you get a huge lifelinker with vigilance, they can't realistically attack or block anymore." Jůza also explained that hate cards like [Spellskite](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) or [Liliana of the Veil](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil) are on the decline, which was another reason for him to choose the deck. "Of course, as it turned out, I lost to [Spellskite](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) in Round 4 and Liliana in Round 5, but overall there is not much hate against me."
 
-![](http://media.wizards.com/2016/events/gpbol16/gpbol16_eldrazi_portaro.jpg)  
+![](https://i.ormos.uk/b6/20/b6200c54df0d0490945a7dd3ce745ae6b707606f6a3262e593febdaa30fc2212.jpg)\
 *Alessandro Portaro, a Top 8 competitor of the very first Modern Pro Tour in 2011*
 
 <section class="archive-deck" data-deck id="alessandro_portaro__blue-white_control__grand_prix_bologna_">
@@ -281,7 +281,7 @@ Alessandro Portaro, a control player at heart, went with blue-white control. "Ri
 
 This deck exploits the fact that the Eldrazi fall to removal spells just like any other creatures, so Portaro has four [Supreme Verdict](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) in addition to several [Dismember](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember), [Path to Exile](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile), and [Jace, Vryn's Prodigy](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy). "[Supreme Verdict](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) is the most important card against Eldrazi," he said. "It also helps make the deck good against Affinity and Abzan Company."
 
-![](http://media.wizards.com/2016/events/gpbol16/gpbol16_eldrazi_muller.jpg)  
+![](https://i.ormos.uk/1b/fd/1bfddbf01e8d73946e639d2e385ef30d6fc3fed6f907de35b68f9cbff616a36e.jpg)\
 *(8) Martin Müller, one of the best players in the world right now*
 
 <section class="archive-deck" data-deck id="martin_mller__living_end__grand_prix_bologna_">
@@ -352,7 +352,7 @@ Martin Müller opted for [Living End](https://web.archive.org/web/20160305000000
 
 "It's not hugely advantageous against Eldrazi, but I'm probably favored," he continued. "I'm not playing any [Shriekmaw](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw), [Ingot Chewer](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ingot+Chewer), or [Pale Recluse](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pale+Recluse)--the way to beat Eldrazi is to reliably and quickly sweep the board with [Living End](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End), so I'm playing more [Jungle Weaver](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jungle+Weaver) and [Simian Spirit Guide](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simian+Spirit+Guide) instead. [Rest in Peace](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rest+in+Peace) from their sideboard can be annoying, but it still costs them a full turn to play it, and that gives me the time to find [Beast Within](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beast+Within)."
 
-![](http://media.wizards.com/2016/events/gpbol16/gpbol16_eldrazi_blohon.jpg)  
+![](https://i.ormos.uk/98/33/98337a0c5410b523fea4eb141ef72c94fe78bb67902cabb7cbfaeab9093b263b.jpg)\
 *Gold level pro Lukas Blohon, before he gained approximately a googolplex life*
 
 <section class="archive-deck" data-deck id="lukas_blohon__abzan_company__grand_prix_bologna_">
@@ -431,7 +431,7 @@ Lukas Blohon pledged his allegiance to Abzan Company. "I chose it because I have
 
 "I designed the deck to assemble the combo (of [Viscera Seer](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viscera+Seer), [Melira, Sylvok Outcast](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Melira%2C+Sylvok+Outcast), and [Kitchen Finks](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)) as soon as possible. The Eldrazi deck can't beat that. I'm also playing 4 [Fiend Hunter](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiend+Hunter) in my 75; that card is great against Eldrazi too."
 
-![](http://media.wizards.com/2016/events/gpbol16/gpbol16_eldrazi_nielsen.jpg)  
+![](https://i.ormos.uk/e1/e6/e1e6263dab215472a923f9c5a56d4432e98dcfa5774ed8fec6733ef8f9e48d6c.jpg)\
 *Denmark's own Simon Nielsen, who has completely locked out his opponent under a Bridge*
 
 <section class="archive-deck" data-deck id="simon_nielsen__lantern_control__grand_prix_bologna_">

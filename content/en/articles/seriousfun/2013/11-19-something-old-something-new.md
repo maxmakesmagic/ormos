@@ -99,7 +99,7 @@ Playing with only the friends you learned to play with, particularly in the earl
 
 When I joined my group of friends, they all had bigger collections and knew the rules better than I did. However, their collections were not all that big. There weren't all that many different cards available when I started playing, in *Ice Age*, so there wasn't a large gap to jump to get on a level with my friends. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf274_snowdevil.jpg) 
+![](https://i.ormos.uk/91/35/91354ae520eaf9cf616a68484a9b6d942980840098a913a8816da7eefa64d7e0.jpg)
 
 Snow Devil | Art by [Ken Meyer, Jr.](https://web.archive.org/web/20131119000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22ken%20meyer,%20jr.%22])
 
@@ -133,7 +133,7 @@ If the problem lies in the variety of cards and sizes of collections, one way to
 
 This has proven to be an elegant solution for Mike's group. The newer players have fewer cards, but their decks have comparable power. The older players still get to use the cards in their entire collection, letting them build a variety of decks, while avoiding decks loaded with multiple copies of cards that will destroy their newer opponents.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf274_borealgriffin.jpg) 
+![](https://i.ormos.uk/23/3f/233ff3800ba8f1246ca3783d5e4c226291f2d927758989942b026f3c8abef4bb.jpg)
 
 Boreal Griffin | Art by [Cyril Van Der Haegen](https://web.archive.org/web/20131119000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22cyril%20van%20der%20haegen%22])
 
@@ -153,7 +153,7 @@ Rather than spend every session running one game after another, part of the even
 
 This is something that happens in my group all the time. When two players are waiting for the game to finish, someone will ask why Card X is not in the deck. Many times, the player didn't know about the card or had forgotten about it. Within a week, we are all wishing someone had kept his or her mouth shut as a newer, stronger deck moves in for the kill.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf274_glacialplating.jpg) 
+![](https://i.ormos.uk/90/92/90928fcf5529e3d44aac0dcd5f16ce29d192ff759f11f9e8c0a24b3580e456e9.jpg)
 
 Glacial Plating | Art by [Brian Despain](https://web.archive.org/web/20131119000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22brian%20despain%22])
 
@@ -187,11 +187,11 @@ Finally, remember that the people you are playing with are your friends (or futu
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Details_Static.png)](https://web.archive.org/web/20140427185532/http://www.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm) [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20140409221955/http://www.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros) [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20131119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=[%20Theros%20]) 
+[![](https://i.ormos.uk/02/ee/02ee7e0068e350463f2c7f92594837ea7cf5486b9f7000f6bad050a63be30af1.png)](https://web.archive.org/web/20140427185532/http://www.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm) [![](https://i.ormos.uk/c3/a7/c3a7e15fe1cbf59d1b9ab535960ab62210eb63a5633b739de0530c33739a9917.png)](https://web.archive.org/web/20140409221955/http://www.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros) [![](https://i.ormos.uk/35/00/350061253df6d4997cf732c2f0e8c558efc73e1e6d82ffbe696877dbc55d4198.png)](https://web.archive.org/web/20131119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=[%20Theros%20])
 
   
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

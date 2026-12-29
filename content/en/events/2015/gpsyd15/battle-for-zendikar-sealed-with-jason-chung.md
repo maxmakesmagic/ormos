@@ -70,7 +70,7 @@ Alan Peng is part of the Judge staff here weekend, but I asked about the others:
 
 "Matt Rodgers and Zen Takahashi, who are both really good *Magic* players, I expect them to do well this weekend. William Poor, of course, William Li and KaWing Lau, all of whom are here this weekend. The last two, Reuben Wilson and Yida Guo didn't make the trip."
 
-![](http://media.wizards.com/2015/events/gpsyd15/GPSydney_D1_Sealed_Chung.jpg)  
+![](https://i.ormos.uk/b4/30/b4304ad3a0c9d7f7e33834384440a52753f2f566d809b8de537c6a21ee6fd338.jpg)\
 *New Zealand's Jason Chung is feeling lucky.*
 
 I asked about their preparations:

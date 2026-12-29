@@ -82,7 +82,7 @@ The battle of brains and brawn is one of nature's classic recurring struggles, a
 
 # Mind
 
-![Jhoira of the Ghitu](http://media.wizards.com/2017/images/daily/cardart_DDS_Jhoira-of-the-Ghitu.jpg)
+![Jhoira of the Ghitu](https://i.ormos.uk/bd/fe/bdfe948b5d6143e7b17830f2354826c5e0f35ef80321ea0c9a9d0ea686c71399.jpg)
 
 [Jhoira of the Ghitu](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jhoira+of+the+Ghitu) | Art by [Magali Villeneuve](https://web.archive.org/web/20170320000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Magali+Villeneuve%22%5d)
 
@@ -102,7 +102,7 @@ Once you've set up your hand and warded off any attacks with your army of free t
 
 # Might
 
-![Lovisa Coldeyes](http://media.wizards.com/2017/images/daily/cardart_DDS_Lovisa-Coldeyes.jpg)
+![Lovisa Coldeyes](https://i.ormos.uk/10/fe/10fed23552b194f457f71a038681ed92dfabf52551bc0fbda7c5051284f0d7d9.jpg)
 
 [Lovisa Coldeyes](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lovisa+Coldeyes) | Art by [Anna Steinbauer](https://web.archive.org/web/20170320000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Anna+Steinbauer%22%5d)
 
@@ -120,9 +120,9 @@ Once you've got the opponent on the ropes, it'll be time to hit them with your f
 
 ![](http://media.wizards.com/2017/images/daily/en_GywNQEaRyh.png)
 
-![](http://media.wizards.com/2017/images/daily/uLSKFca56z.jpg)
+![](https://i.ormos.uk/37/97/3797d4405034faa17fb4806f002365332adcf91ee08fbdd7d0683e38761a8b75.jpg)
 
-![](http://media.wizards.com/2017/images/daily/VCiys5W5J7.jpg)
+![](https://i.ormos.uk/ae/2b/ae2b5ccd4a884ea88e7d5373fe5e948543a09e42a47c395833b10f94e74811f7.jpg)
 
 # Mind vs. Might
 

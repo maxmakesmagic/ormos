@@ -62,7 +62,7 @@ Sam Black. Justin Cohen. Matt Severa.
 
 Only one team would end the day at the top of the standings.
 
-**![](http://media.wizards.com/2016/events/gplou16/GP_LOU16_R9.jpg)**
+**![](https://i.ormos.uk/d2/17/d217b523611919052fdb5aa6b3bc11534c8180cad6ba2b2696e6119d93dfc3ac.jpg)**
 
 Parke and 2014-15 Rookie of the Year Justin Cohen finished first. Parke stretched the game out as long as possible, but with a land-light start even the [Arlinn Kord](https://web.archive.org/web/20160910000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arlinn+Kord) in his hand wasn't enough to save him. In a round that went right to the brink of time, Cohen's early dispatching of Parke set all eyes on the remaining two games.
 

@@ -64,7 +64,7 @@ The top of the field is loaded with big names. Black's team may be at the top, b
 
 That only scratches the surface of the top teams still playing Louisville, and things stand to get only more heated as we march toward the final four.
 
-**![](http://media.wizards.com/2016/events/gplou16/GP_LOU16_PikulaTeam.jpg)**  
+**![](https://i.ormos.uk/15/30/1530c7203f468019d2b7af1fb2e80685956248e4b38cdd79db5f596d373dc1cb.jpg)**\
 *Chris Pikula, Jon Finkel and Jamie Parke are just one of several superteams near the top of the standings.*
 
 **Shadows Over Innistrad sendoff**
@@ -83,4 +83,4 @@ It's a reality not lost on the pro teams in attendance in Louisville, especially
 
 For those of us following along, that's what it makes it fun.
 
-**![](http://media.wizards.com/2016/events/gplou16/GP_LOU16_WeDemBoyz.jpg)**
+**![](https://i.ormos.uk/40/44/4044b9fb4b43ad36914142d7d479d8a9d729a7ed6728fd87400ac48ea7747441.jpg)**

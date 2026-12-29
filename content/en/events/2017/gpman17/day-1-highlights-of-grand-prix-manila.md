@@ -151,7 +151,7 @@ Rounding off, there were a lot of Temur Energy decks which did not rely on [Aeth
 
 The talk of the (Asian) town was weekend was how Joe Soh placed 2nd at [Grand Prix Kobe 2015](/en/articles/event-coverage/undated/grand-prix-kobe-2015) and then improving upon that finish to come in 1st at [Grand Prix Kobe 2017](/en/articles/event-coverage/undated/grand-prix-kobe-2017). Tzu Ching Kuo was in attendance at Grand Prix Kobe last weekend and he was 12-2 going into Round 15 of the 2800-man event. He lost that final round. If he had won, he would have had a shot at the Top 8, or at the very least earned an invitation to Pro Tour *Hour of Devastation* in Kyoto.
 
-**![](http://media.wizards.com/2017/events/gpman17/gpManila2017_DAY1_TzuChingKuo2.jpg)**  
+**![](https://i.ormos.uk/29/cb/29cba380293f1391292f6acb17cc67558ae94c9359288b257f6a7f7c47176081.jpg)**\
 *Tzu Ching Kuo, the man with a dream!*
 
 Heartbroken and disheartened by that loss, Kuo asked me if he should attend Grand Prix Manila. Owing to his busy schedule, it wasn't immediately apparent that he could afford the time to attend either. However, in the light of Soh's victory at Kobe, I gently reminded the former World *Magic* Cup Champion and six-time Chinese Taipei National Champion of one very important factoid.
@@ -164,11 +164,11 @@ Me: Don't you think you could pull off a "Joe Soh" or at least give it a shot?
 
 All men dream, but not equally. Rather than be discouraged by the daunting prospect of winning a Grand Prix, Kuo was asking "why not" rather than "why". As the player with the most Grand Prix Top 8s – he's got a whooping 11, including three final appearances – he's never had the honor of claiming a Grand Prix title for himself. With his faith renewed, Kuo jumped onto the internet and confirmed his air tickets within the next day, and embarked on yet another quest to [Pursue Glory](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pursue+Glory). The only worse thing than starting something and failing, is not starting something at all.
 
-**![](http://media.wizards.com/2017/events/gpman17/gpManila2017_DAY1_TzuChingKuo3.jpg)**
+**![](https://i.ormos.uk/14/89/148980b702b8378078b887bd247dc1899745be5f1bbadcfdc59e694acb3401e5.jpg)**
 
 Just this morning, he posted this on his Facebook page. Loosely translated, Kuo said that he "doesn't have any special expectations this weekend and I just hope that I can do better than the previous Grand Prix Manila!"
 
-**![](http://media.wizards.com/2017/events/gpman17/gpManila2017_DAY1_TzuChingKuo1.jpg)**
+**![](https://i.ormos.uk/c7/15/c71552d5ebc2af0c2044839d5123cd5d16fe4ae5ed6c4908b10924a5816f8cc8.jpg)**
 
 Regardless of what happens this weekend or how Kuo finishes, this is an inspiring story of courage, bravery, strength and heroism. No matter where you're from, or what you do, or what kind of *Magic* player you are, your dreams are valid. The future clearly belongs to those who believe in the beauty of their dreams.
 
@@ -184,7 +184,7 @@ This variant eschewed black cards such as [Fatal Push](https://web.archive.org/w
 
 Ikawa: "The deck is similar to Mardu Vehicles except that our black splash is only for [Scrapheap Scrounger](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger). [Unlicensed Disintegration](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unlicensed+Disintegration) is a poor choice against [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger) so if we swap it with [Stasis Snare](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis+Snare), we can play more blue cards instead of black cards."
 
-**![](http://media.wizards.com/2017/events/gpman17/gpManila2017_DAY1_YoshihikoIkawaShotaTakao.jpg)**  
+**![](https://i.ormos.uk/c0/6b/c06be543e8b7471c5a3a5973a23210edd656475cd3c41f921598048ccea9c5fc.jpg)**\
 *Yoshihiko Ikawa and Shota Takao are "card for card" this weekend.*
 
 Indeed, the core of the deck isn't all that different, since it begins with [Toolcraft Exemplar](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toolcraft+Exemplar), [Thraben Inspector](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thraben+Inspector) and [Heart of Kiran](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran), before [Gideon, Ally of Zendikar](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) and [Archangel Avacyn](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn) can wreck havoc. In the meantime, [Negate](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate), [Metallic Rebuke](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metallic+Rebuke) and [Spell Queller](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller) improve the matchup significantly against [Aetherworks Marvel](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel), which both players have correctly identified as the most popular deck at Manila.
@@ -282,7 +282,7 @@ Ikawa started off 5-0 but closed the day at 6-3, while Takao also squeaked into 
   
  "The most important thing now is to be faster than [Aetherworks Marvel](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) before they can combo off. Because of that, I decided to redesign my deck to win faster."
 
-**![](http://media.wizards.com/2017/events/gpman17/gpManila2017_DAY1_KenYukuhiro.jpg)**  
+**![](https://i.ormos.uk/13/68/1368865a3583dfef997c597851325a0d8501fd5f48ae0d5c3652b060ee0d84d6.jpg)**\
 *Ken Yukuhiro, back with Black-Green again!*
 
 Deciding that [Bone Picker](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+Picker) and [Heart of Kiran](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran) were too slow, he replaced them with [Dread Wanderer](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dread+Wanderer) and [Nissa, Voice of Zendikar](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Voice+of+Zendikar). At first glance, it looked like a mishmash and hodgepodge of swirling chaos, but numbers don't lie. Of the forty nonland cards in his deck, only seven cards costed three and none costed four or above. The average mana cost of the entire deck? 1.2 mana. Staying low to the ground was vital in beating [Aetherworks Marvel](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel), explained Yukuhiro.
@@ -373,14 +373,14 @@ While Black-Green Energy was nothing groundbreaking, Yukuhiro's modifications ce
 
 Alvanson So was a local player who has been playing Magic for over 15 years. As an avid deck brewer, he was extremely excited to attend Grand Prix Manila with a very interesting concoction. While most players who were playing Gearhulks sported the blue or green versions, So showed up with both [Noxious Gearhulk](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noxious+Gearhulk) and the full playset of [Combustible Gearhulk](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Combustible+Gearhulk)!
 
-**![](http://media.wizards.com/2017/events/gpman17/gpManila2017_DAY1_AlvansonSo2.jpg)**  
+**![](https://i.ormos.uk/08/c4/08c466b87b02d96e6d1aaf3964a8361f10f3e529a38fdc02c37e463ae5d702b3.jpg)**\
  Mardu Gearhulks in full force.
 
 Using [Cathartic Reunion](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathartic+Reunion) and [Tormenting Voice](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormenting+Voice) to get [Prized Amalgam](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prized+Amalgam) and [Haunted Dead](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunted+Dead) into the graveyard, So was very quickly able to set up his most unfair plays. Should he also manage to get one of his six Gearhulks into thee graveyard and then reanimate it with [Refurbish](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Refurbish) or [Liliana, Death's Majesty](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%2C+Death%27s+Majesty), things could get out of hand really fast. Since he had no blue mana to cast [Prized Amalgam](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prized+Amalgam) with (and he had no intent to do that), he further supplemented his discard outlets with [Lightning Axe](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Axe), as well as [Fiery Temper](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Temper) to gain some value.
 
 "I feel that Temur Marvelworks and Blue-Red Control were going to be the most popular decks, and that is why I decided to come with this deck. From the sideboard, I have [Scrapheap Scrounger](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger) and [Distended Mindbender](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distended+Mindbender), which are really effective against Blue-Red Control post-board. [Kari Zev's Expertise](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kari+Zev%27s+Expertise) is also pretty good against [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger). Most of the time they have little to no creatures and I can usually attack them and finish the game off with [Combustible Gearhulk](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Combustible+Gearhulk)."
 
-**![](http://media.wizards.com/2017/events/gpman17/gpManila2017_DAY1_AlvansonSo1.jpg)**  
+**![](https://i.ormos.uk/11/a9/11a9e6d5bd28bd0394d74ab080dca0e0a5b7bee83f4c05c38834a6afb1738324.jpg)**\
  Alvanson So is always happy to pilot his own brews!
 
 He also shared that he went 4-0 in the Grand Prix Trials yesterday, but failed to win in the finals. He entered the fray with no byes, but made up for it by taking down his first two matches. As a matter of fact, he managed to deal 15 damage with [Combustible Gearhulk](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Combustible+Gearhulk) early in the day, and also stole his opponent's [Rhonas the Indomitable](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhonas+the+Indomitable) in another game! After those two wins, he drew twice against Temur Marvelworks, and he had a difficult time making it through to Day 2. Regardless, he wasn't disheartened and he was very glad to be able to share this deck with the community! If you're looking for an interesting deck for your upcoming Standard tournament, look no further than So's Mardu Gearhulks!
@@ -461,7 +461,7 @@ After nine rounds of intense competition, only three players managed to emerge u
 
 Mark Anthony Biala was one of the 9-0's and he achieved the perfect score with Mono Black Zombies. Citing [Fleetwheel Cruiser](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleetwheel+Cruiser) as his MVP, he explained that it was great tech against [Aetherworks Marvel](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) decks, because he was able to close games more quickly than usual. Biala is 30 years old and is a facilities engineer who had played Magic for nearly 15 years.
 
-**![](http://media.wizards.com/2017/events/gpman17/gpManila2017_DAY1_Undefeated1.jpg)**  
+**![](https://i.ormos.uk/ec/a6/eca6df8dc3b5ee576c97994976a1ed4707a6190df2a25cf5b93876ab2147aea7.jpg)**\
 *Mark Anthony Biala crushed Day 1 with a horde of Zombies!*
 
 "I remember that I started around [Onslaught](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Onslaught) block, which was also tribal themed. Mono Black Zombies is my favorite aggro deck in the format and that was why I picked it. To adapt to the metagame, I decided to play [Transgress the Mind](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transgress+the+Mind) in the maindeck. I hope it will serve me well tomorrow!"
@@ -472,7 +472,7 @@ As for the third and final 9-0 player, he crossed the finish line with a Black-G
 
 "I went down to four (cards) and I managed to cast [Gonti, Lord of Luxury](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gonti%2C+Lord+of+Luxury). My MVP was actually my opponent's [Hazoret the Fervent](https://web.archive.org/web/20170603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazoret+the+Fervent), because I was able to steal it and cast it the next turn to attack immediately! That was extremely fortunate!"
 
-**![](http://media.wizards.com/2017/events/gpman17/gpManila2017_DAY1_Undefeated2.jpg)**  
+**![](https://i.ormos.uk/10/dc/10dc91fccb12c2bdcf8d4b00ed4e839df5e027a633e504e53c05e811ff7866b3.jpg)**\
 *Matias Monico Palu-Ay was having the best "first Grand Prix" of his life!*
 
 Palu-Ay first learned how to play Magic during *Fourth Edition* but then left the game to focus on Law School and to develop his career. Today, he is not only a successful attorney, but also the owner of a Gym and Fitness Center! With a little spare time on his hands, his old friends encouraged him to participate in Grand Prix Manila since it was merely a stone's throw away from home.
@@ -481,5 +481,5 @@ Palu-Ay first learned how to play Magic during *Fourth Edition* but then left th
 
 Could Palu-Ay crack his first Top 8 in his very first Grand Prix appearance? Good luck!
 
-**![](http://media.wizards.com/2017/events/gpman17/gpManila2017_DAY1_Undefeated3.jpg)**  
+**![](https://i.ormos.uk/db/18/db183df489f0a00636b9f437823d5bfc81c5d25cd10e8013b1568234e94652ae.jpg)**\
 *Team Bear Wolves will be rooting for Palu-Ay all the way tomorrow!*

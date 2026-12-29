@@ -87,9 +87,9 @@ For anyone at Grand Prix Vegas, the Magic Art Show should not be missed.
 
 Cosplay takes creativity, time, artistry, research, and a lot of skill in patterning, sewing, draping, and construction - and that’s before these incredible artists even make it to the event floor. Once there, it also requires, one would imagine, a lot of stamina.
 
-![](http://media.wizards.com/2017/events/gplv17/m_Nissa2.jpg) ![](http://media.wizards.com/2017/events/gplv17/m_Garruk2.jpg)  
-![](http://media.wizards.com/2017/events/gplv17/m_Chandra2.jpg) ![](http://media.wizards.com/2017/events/gplv17/m_Jace2.jpg)  
-![](http://media.wizards.com/2017/events/gplv17/m_Liliana2.jpg) ![](http://media.wizards.com/2017/events/gplv17/m_Nicol2.jpg)
+![](https://i.ormos.uk/03/54/03548205dec42eb130e939e9812c5768f5aad409da3513adb4430eee6f1a7241.jpg) ![](https://i.ormos.uk/bb/10/bb10f338d6bda24315a33ba240b891213c8adcf8dc78753a1776871c0a317134.jpg)\
+![](https://i.ormos.uk/84/25/842507bcf88d26b56052e5f785fbddb12bcf5f10bb1c1879b866cc5d36abcf01.jpg) ![](https://i.ormos.uk/4b/2e/4b2efe8d191857d70f24f92220bb04c38b73f47f2877fd88d88ef93b7b231632.jpg)\
+![](https://i.ormos.uk/44/d8/44d89278c5f5b85cd895e62d895972fdd05aacff51cb3d577154a1ecc6e6fa39.jpg) ![](https://i.ormos.uk/4e/97/4e971eaecdc008d8c99404b2dd29bb579c42580f72e06af3521d52eda73cf203.jpg)
 
 Walking through the hall at Grand Prix Vegas today was like rapidly plane-hopping from one Planeswalker’s home world to another. It also sometimes caused what felt like double- or triple-vision, as different iterations of the same ‘walkers bumped into each other.
 
@@ -99,7 +99,7 @@ Walking through the hall at Grand Prix Vegas today was like rapidly plane-hoppin
 
 Transporting these elaborate creations is its own feat, as some parts of the cosplay, like Nissa’s staff, need to be broken into their component parts for travel, then reassembled to look as though they’re one complete piece. In the case of Nadine Grendelmeir’s Nissa cosplay, this involves molding the edges where pieces are detachable to make it look as though they’re not.
 
-![](http://media.wizards.com/2017/events/gplv17/m_NissaCosplay.jpg)
+![](https://i.ormos.uk/48/47/4847e384b1fa62d7c74b8f2feebcbdeea81bf650e5ec8db280e448b8ce13c4af.jpg)
 
 “I’ve been doing this for a little more than a year now, and it’s just been the best time ever," Grendelmeir said. “I’ve met so many wonderful people. It feels like a family to me, any time I go to a GP, and I miss people when there’s like, a month break. It’s been amazing."  
   
@@ -137,7 +137,7 @@ Will this deck have the power needed to make it in Legacy? Early results indicat
 
 Zachary Koch was the last remaining undefeated player in the Legacy event at Grand Prix Vegas, making it through twelve rounds before picking up a loss. Koch’s wins can be traced to his appreciation for and love of Legacy, a format he enjoys so much that he ended up being instrumental in developing a community of Legacy players in and around Huntsville, Alabama.
 
-![](http://media.wizards.com/2017/events/gplv17/m_gpvegas_r13koch.jpg)
+![](https://i.ormos.uk/2f/20/2f207d94ed5c4309dff915723681186bb24942d2b8407839e99c2b5356971400.jpg)
 
 “When I started getting into Legacy, playing on the StarCityGames Open Series, I had played through a couple of different decks and decided I really liked the format," Koch said. “I made some friends locally who were a little bit into Legacy, but there wasn’t a very big community. I felt like there was potential to make an actual scene, and I started up a series, originally calling it the Huntsville Legacy Tour. It was non-sanctioned, and mostly just to get people interested."
 
@@ -152,7 +152,7 @@ Eventually, enthusiasm for Legacy grew the tournament attendance to the point wh
 
 ## **And the first trophy goes to . . .**
 
-![](http://media.wizards.com/2017/events/gplv17/m_gpvegas_legacywinnersocial.jpg)
+![](https://i.ormos.uk/e5/20/e520598566a7eb0ced89696bdc472c817f2bd9cf8a8928d33daecc106e917b03.jpg)
 
 Miami *Magic* player Andrew Calderon was one of seven fresh faces in the Grand Prix Las Vegas Legacy playoffs, with Death and Taxes—the powerful white-based creature deck that taxes many common Legacy plays by making their spells cost more mana—guiding him to his very first GP Top 8. His Top 8 path involved battling through a gauntlet of Delver decks, as he quickly blasted through his quarterfinals and semifinals before facing off against Jonathan Semeyn—a Lansing, Michigan player also in his first Top 8—and his Grixis Delver deck in the finals.
 

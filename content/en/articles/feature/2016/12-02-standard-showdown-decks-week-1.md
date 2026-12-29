@@ -76,7 +76,7 @@ deck_sources:
 ---
 The second round of Standard Showdown events is this weekend, but if you need inspiration for what to play, we'll be publishing decks from the previous weekend every Friday. If you want to just see decklists, scroll down.
 
-![Attune with Aether](http://media.wizards.com/2016/images/daily/cardart_KLD_Attune-with-Aether.jpg)
+![Attune with Aether](https://i.ormos.uk/d3/4f/d34f5cfefda74efd4591345642620f6783f139890252bf96e10c291e768fc28f.jpg)
 
 [Attune with Aether](https://web.archive.org/web/20161202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Attune+with+Aether) | Art by [Wesley Burt](https://web.archive.org/web/20161202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wesley+Burt%22%5d)
 

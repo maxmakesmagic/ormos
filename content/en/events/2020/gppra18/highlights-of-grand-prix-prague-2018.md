@@ -67,7 +67,7 @@ render_recovery:
 
 [Hardened Scales](https://web.archive.org/web/20180826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hardened+Scales) popped up as a deck that finally broke into the metagame on the first day of competition. Quite the numbers also made Day Two and in the end Finnish Lauri Pispa took his deck all the way to victory. [Arcbound Worker](https://web.archive.org/web/20180826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Worker) and [Arcbound Ravager](https://web.archive.org/web/20180826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) have stuck together like peas in a pod ever since Mirrodin and now they are certainly back in the spotlight.
 
-![](http://media.wizards.com/2018/events/gppra18/gppra18-trophy.jpg)  
+![](https://i.ormos.uk/52/f9/52f9d53606d2f76bf3019635cab94ec4dc98b25dd9785590d6a8347540967d43.jpg)\
 *Onneksi olkoon Lauri Pispa - winner of Grand Prix Prague 2018*
 
 Lauri Pispa's victory makes him the second only Finnish Grand Prix winner, and funny enough, the first Matti Kuisma was among the spectators and the first to congratulate his countryman after winning. We chime into the choir and congratulate the happy winner in his native tongue: Onneksi olkoon!
@@ -124,14 +124,14 @@ Ok, I might have mentioned this deck both on Twitter and in my article with high
 
 It turns out I wasn't the only one who had no idea what the deck was all about. So in between rounds on Day Two I sat down with the 24-year-old Austrian to see what the fuss was about.
 
-![](http://media.wizards.com/2018/events/gppra18/gppra18-lukesch.jpg)  
+![](https://i.ormos.uk/e8/59/e8595861e46012d59233986874be48a0236cbb3ca6cc75c26dd9410175754b80.jpg)\
 *Camillo Lukesch was living the dream - bringing a home brew to your first Grand Prix and crushing the competition*
 
 It turns out that not only was this the biggest finish we've seen by an entirely new deck since god knows when. It was also Lukesch's first Grand Prix. And even though he considered other decks leading up to it. In the end he stuck to a home brew that he originally created years ago.
 
 “I built the deck a long time ago when the combo just consisted of [Astral Cornucopia](https://web.archive.org/web/20180826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Astral+Cornucopia), [Filigree Sages](https://web.archive.org/web/20180826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Filigree+Sages) and ways to put counters on Cornuponia lika Corescrapper and [Surge Node](https://web.archive.org/web/20180826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surge+Node). It wasn't until Inventor's Fair and [Whir of Invention](https://web.archive.org/web/20180826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whir+of+Invention) was printed that the deck actually came together though”, said the happy Austrian after winning his 13th round and finding himself at a 11-2 record suddenly playing for a Top 8. The match he had just finished displayed exactly what crazy sort of things his deck can do. In game three against a Burn opponent he went off in quite a different way on turns one and two. Turn one started with [Buried Ruin](https://web.archive.org/web/20180826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Ruin), [Mox Opal](https://web.archive.org/web/20180826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Opal), [Surge Node](https://web.archive.org/web/20180826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surge+Node) and a [Welding Jar](https://web.archive.org/web/20180826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Welding+Jar) turning on the [Mox Opal](https://web.archive.org/web/20180826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Opal). He followed with a [Chalice of the Void](https://web.archive.org/web/20180826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) on zero, and tapped his [Surge Node](https://web.archive.org/web/20180826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surge+Node) to add a counter to it, stopping his opponent's potential turn one plays. On turn two Lukesch followed with a second Chalice, this time set on one, and a second copy of [Mox Opal](https://web.archive.org/web/20180826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Opal) granted him the mana he needed to add another counter to it with [Surge Node](https://web.archive.org/web/20180826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surge+Node), totally locking down his Burn opponent, who could only smile in disbelief and extend his hand in defeat.
 
-![](http://media.wizards.com/2018/events/gppra18/gppra18-versusburn.jpg)  
+![](https://i.ormos.uk/c8/0f/c80f1a4fa0305c3fd7555b822a95b8a6e6282314220df7a1318695387c41a2e3.jpg)\
 *Not a bad board against burn with only one and two mana spells in it*
 
 “Well, that's one way to win the game. But burn is actually a tough matchup and I'm super happy to win this one," Lukesch said after the game. When asked to elaborate a little bit about how someone who usually only plays limited on *Magic* Online takes a deck that noone has seen before to a potential Top 8 at his First Grand Prix, he had a million stories to tell.
@@ -235,27 +235,27 @@ It feels like every time I cover Modern tournament the variety of decks that peo
 
 A deck that stood out by doing well for me was Spirits. Both the Bant version and straight Blue-White did quite well this weekend. Two of the four players making Day Two with Blue-White started the day at perfect 8-0 records. And two players took the Bant version to the Top 8, proving that the archetype is here to stay. It might have been around for a while, but it feels like the constant tuning of the deck and the printing of [Supreme Phantom](https://web.archive.org/web/20180826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Phantom) might have been what has finally allowed it to be considered a top deck. Add the fact that Blue-White control was the most played deck in Prague and [Geist of Saint Traft](https://web.archive.org/web/20180826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft) is suddenly looking better than ever.
 
-![](http://media.wizards.com/2018/events/gppra18/meta-chart.jpg)  
+![](https://i.ormos.uk/c6/a4/c6a40203c671f80c38e9def97cff14a7d606fd98e82e659dc9a031beba800a3f.jpg)\
 *(most represented among others were Death and Taxes (5 players), Bogles(4) and Elves(4))*
 
 # Happy pros reaching new levels
 
 As the professional season draws to an end several pros had a lot on the line in terms of Pro points. Some of them were delighted to achieve their goals and some were disappointed to miss. I'll let these pictures speak for themselves.
 
-![](http://media.wizards.com/2018/events/gppra18/gppra18-gerschenson.jpg)  
+![](https://i.ormos.uk/18/85/1885d9351c02c2440401bab50efcae3c8bdfce890590bcc485891d528bbfad99.jpg)\
 *Immanuel Gerschenson locked gold, wheras Christian Hauk was still lacking one point for Platinum*
 
-![](http://media.wizards.com/2018/events/gppra18/gppra18-telarov.jpg)  
+![](https://i.ormos.uk/49/d6/49d62a8fc014b3c6993423e2fb0bad1bb2ee7004d1bfb323cd6b0c720d62463c.jpg)\
 *Aleksa Telarov was happy to become Gold as was his supportive girlfriend Hristina Soskan*
 
-![](http://media.wizards.com/2018/events/gppra18/gppra18-glogowski.jpg)  
+![](https://i.ormos.uk/ed/ca/edca734b4890ee21a9bb6802753612c333f0a20e5bac771ad7fb706c0ce3220d.jpg)\
 *Piotr “Kanister” Głogowski secured Platinum and was happy enough to put on a funny hat for his photo.* 
 
 # And the Player of the Year Race Continues
 
 Luis Salvatto came to Prague with one goal - to finish 12-3 or better to pass Seth Manfield in the race for player of the year. He made Day Two with 6-2 after losing two rounds quite early. In Day Two however it looked like he might just get there, finding himself at 10-3 with two rounds left. His dreams were crushed in the 14th round however, as he took his fourth loss in the hands of German Arne Huschenbeth. A fifth loss in round 15 meant a 10-5 record, not even picking up a single point in the race for Player of the year.
 
-**![](http://media.wizards.com/2018/events/gppra18/gppra18-salvatto2.jpg)**  
+**![](https://i.ormos.uk/c0/63/c06320a8509fc390f813185ab29e033ea9d7e9f5fd49a50a311b552e6de27d71.jpg)**\
 *An exhausted Luis Salvatto kept his spirits up even after losing the last round to finish 10-5s*
 
 “I've had some tough games this weekend and it ended with keeping one land hand in game one and two lands and a [Search for Azcanta](https://web.archive.org/web/20180826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Azcanta) in game two and I didn't see another land in either games”, he explained after falling to Elias Klocker's human deck.
@@ -266,7 +266,7 @@ So there you have it - even the best players of the game sometimes find themselv
 
 You might have seen Bogles to well at a Grand Prix or two. But a little- known fact is that one of the first players to build the deck is Swedish store owner and all around good guy William Ljungberg. You have probably never heard of him unless you're Swedish, but he was here in Prague piloting the deck and put up a respectable 12-3 record. So I figured he's worth a shout-out. Good job William!
 
-**![](http://media.wizards.com/2018/events/gppra18/gppra18-ljungberg.jpg)**  
+**![](https://i.ormos.uk/11/98/11985239fccd48336dd9c1558f386de5129a78ea491bacaebcb954527aa57db8.jpg)**\
 *With zero byes the grandfather of Bogles put up a respectable 12-3 record*
 
 <section class="archive-deck" data-deck id="william_ljungberg_th_place_at_grand_prix_prague">

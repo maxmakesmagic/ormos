@@ -70,9 +70,9 @@ The regular season ended in spectacular fashion! Not only did it work out that t
 
 Ultimately, it was Josh Utter-Leyton who emerged victorious over Brad Nelson to claim 3rd place in the final regular season standings, thanks to the one copy of [Ugin, the Spirit Dragon](https://web.archive.org/web/20150623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon) in his Esper Dragons list. That sets up a date with Tom Ross in this week’s semifinals.
 
-![](http://media.wizards.com/2015/mtgo/6-23-2015_img1.jpg)
+![](https://i.ormos.uk/a8/76/a8765aea0db24639038b2be392c74991062962ab1c1e9df8e7a3a666765325ea.jpg)
 
-![](http://media.wizards.com/2015/mtgo/6-23-2015_img2.jpg)
+![](https://i.ormos.uk/21/71/21715953b8aaa684f486552683f457e8fe71f2f8c134892e6dc045ba5c3bc919.jpg)
 
 * * *
 
@@ -88,4 +88,4 @@ The format for the playoffs is Unified Standard. That means both players need to
 
 Meanwhile, Owen Turtenwald waits in the wings to take on the winner in next week’s championship finale. Tune in Tuesday at 6:00 p.m. Pacific Time (UTC-7) on [twitch.tv/magic](http://www.twitch.tv/magic) for the Standard Super League finals! Check [MTGO.com](https://web.archive.org/web/20150623000000/http://magic.wizards.com/en/game-info/products/magic-online) at the same time to see the [decklists](/en/articles/magiconline/2015/07-01-standard-super-league-decklists) that players will be using in the upcoming episode.
 
-![](http://media.wizards.com/2015/mtgo/6-23-2015_img3.jpg)
+![](https://i.ormos.uk/a7/67/a767a50970675f557e54af24e9e0efd92e7c6d1d7ea1eb7a2c6f9204f292237e.jpg)

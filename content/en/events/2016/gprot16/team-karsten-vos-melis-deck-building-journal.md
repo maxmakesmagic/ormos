@@ -71,7 +71,7 @@ Just like that, both Brent Vos and Bas Melis found a Hall of Famer as their thir
 
 Let's take a look at the inner workings of Team Karsten/Vos/Melis and how they are about to tackle their second sealed deck of Grand Prix Rotterdam!
 
-![](http://media.wizards.com/2016/events/gprot16/gpRDAM16_D2_KarstenMelisVos1.jpg)
+![](https://i.ormos.uk/25/bb/25bba68668c94531804df4ef636091a72883644f34d20ece2215cfc53e7fc784.jpg)
 
 # Entry 01, 09.10am: 60 Minutes
 
@@ -79,7 +79,7 @@ Upon receiving their stamped and preregistered card pools, the trio get to work 
 
 Karsten kicks off the one-hour deck-building process by analyzing the card pool in front of him, pointing out key cards of each individual color. Then then go around the table where Vos highlights the best green and artifact cards, before rotating to Vos who provides a rundown of all the white and blue cards. Last but not least, there is also a short amount of time verifying the mana fixing options and they then discuss the possibility of splashing gold cards.
 
-![](http://media.wizards.com/2016/events/gprot16/gpRDAM16_D2_KarstenMelisVos2.jpg)
+![](https://i.ormos.uk/1e/db/1edb237e90e7d747d6fce5d6f74c7525063e4d73aa715309d846417e7968f9e1.jpg)
 
 There is no discussion during this time. When one person speaks, the others listen attentively, reserving their feedback for a later stage. This process takes a lengthy fifteen minutes but it is well worth the time because everyone is able to grasp the strengths and weakness of each color, such that all future input is useful and relevant.
 
@@ -89,13 +89,13 @@ All this time, Karsten dutifully notes down some thoughts and begins draft out s
 
 The presence of [Dovin Baan](https://web.archive.org/web/20161113000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dovin+Baan), Cloudchaser and [Fumigate](https://web.archive.org/web/20161113000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fumigate) have nudged them into the first archetype and Melis quickly puts together a rough product. Despite [Insidious Will](https://web.archive.org/web/20161113000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insidious+Will) being potentially game-changing, it is quickly moved to the sideboard while certain cards that other teams rarely play make the maindeck, for example, a pair of [Skyswirl Harrier](https://web.archive.org/web/20161113000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyswirl+Harrier).
 
-![](http://media.wizards.com/2016/events/gprot16/gpRDAM16_D2_KarstenMelisVos3.jpg)
+![](https://i.ormos.uk/d3/18/d318877afd8da017368734bbaeafaeb49fc0b031435bc38c573c7cd228e89527.jpg)
 
 Melis states that “Skyswirl Harrier is a card that other teams dislike because it is a little expensive, but we like to build 'attacking' decks in general. It's also frequently the biggest flier on the board and there are just so many cards with three power. It's a great card and not for a single moment did we consider cutting either.”
 
 # Entry 03, 09.28am: Mono-Black is Deck #2.
 
-![](http://media.wizards.com/2016/events/gprot16/gpRDAM16_D2_KarstenMelisVos4.jpg)
+![](https://i.ormos.uk/00/b5/00b5bca4e3f9455bdc0ddd145f41d656bf0a13cd617c09453fd2b2b4d8bcc4eb.jpg)
 
 [Dhund Operative](https://web.archive.org/web/20161113000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dhund+Operative) is one of the best two-drops in the format and the pool of black cards is very deep. In combination with [Foundry Screecher](https://web.archive.org/web/20161113000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foundry+Screecher) and two [Tidy Conclusion](https://web.archive.org/web/20161113000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidy+Conclusion), it is only natural for them to want to play with a healthy number of artifacts.
 
@@ -135,13 +135,13 @@ All players continue to sandpaper the products and make the final cuts for each 
 
 # Entry 08, 9.47am: Experimenting with White-Blue
 
-![](http://media.wizards.com/2016/events/gprot16/gpRDAM16_D2_KarstenMelisVos5.jpg)
+![](https://i.ormos.uk/74/a0/74a0ed3c061e564e4160ff6a066dab4c0bf942b244bbbdb5c97c368ca0d1bed9.jpg)
 
 Bas determines that the Red-Green Energy deck is good to go and he makes his way across the table to sit next to Karsten and both players work on the most challenging deck ever. They discuss another approach where they shave Black to make way for more artifacts as well as [Glint-Nest Crane](https://web.archive.org/web/20161113000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint-Nest+Crane) and [Gearseeker Serpent](https://web.archive.org/web/20161113000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gearseeker+Serpent).
 
 Karsten calls upon a judge and requests for him to punch in “some algorithm” in a calculator. Typical Karsten. [Glint-Nest Crane](https://web.archive.org/web/20161113000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint-Nest+Crane) is going to miss around half the time and they decided to scrap that plan.
 
-![](http://media.wizards.com/2016/events/gprot16/gpRDAM16_D2_KarstenMelisVos6.jpg)
+![](https://i.ormos.uk/6f/91/6f91bc3332e31b5d1fee14d7d1f3d6dc1623420c6f78769bcc96e0519a8939b0.jpg)
 
 [Prophetic Prism](https://web.archive.org/web/20161113000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Prism) is moved to the nearly mono-black deck to assist splashing white. Last minute additions such as [Fragmentize](https://web.archive.org/web/20161113000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fragmentize) were deemed to make the deck more consistent.
 
@@ -156,7 +156,7 @@ With around 10 minutes on the clock, the three players decide to divide the s si
 
 With under five minutes on the clock, all players verifies that they've added the correct number of basic lands into their respective decks. When all was said and done, Karsten mindfully takes a picture of all three decklists just in case any player does some intensive sideboarding and forgets his maindeck!
 
-![](http://media.wizards.com/2016/events/gprot16/gpRDAM16_D2_KarstenMelisVos7.jpg)
+![](https://i.ormos.uk/81/c4/81c43ff718468c3a90a3f85706fcf06d7d93b3a9278e63a89e02c2280d7da473.jpg)
 
 As we speak, the trio of Karsten/Vos/Melis are playing a win-and-in match in the featured match area. If they succeed, it will make Karsten's first Grand Prix Top 8 in over a decade as well as Vos' and Melis' first trip to the elimination rounds!
 

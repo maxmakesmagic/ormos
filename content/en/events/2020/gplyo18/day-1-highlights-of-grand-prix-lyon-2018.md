@@ -79,7 +79,7 @@ render_recovery:
 ---
 2,058 players started things off for the Grand Prix Lyon main event, and after eight rounds of Modern action, only 387 players reached the minimum of 18 match points (6-2 or better) required to advance to Day 2.
 
-![](http://media.wizards.com/2018/events/gplyo18/gplyo18_highlightsd1_opening.png)
+![](https://i.ormos.uk/e9/26/e9262cffa5dc14f7b639583a51a820f481e41017ec40386a71b92b6c0387d86d.png)
 
 Let's dive into Day 1 in a nutshell.
 
@@ -89,7 +89,7 @@ Coming on the heels of Pro Tour *Rivals of Ixalan* and Grand Prix Toronto, Moder
 
 To get a feel for the deck choices this weekend, I checked in with the players who had three byes. Of the 2,058 players in attendance here in Lyon, sixteen were Gold/Platinum members of the Pro Players Club or in the Pro Tour Hall of Fame. Here is what they played:
 
-![](http://media.wizards.com/2018/events/gplyo18/gplyo18_d1highlight_metagame.png)
+![](https://i.ormos.uk/df/0e/df0e97ddb584aa3d5fc72cb153ce44792feceffc642304b440464e9923fd2436.png)
 
 White-Blue Control was the deck that a quarter of the three-bye pros put their confidence in. The interactive aspects, the feeling of control over the game, and the land disruption angle provided by [Field of Ruin](https://web.archive.org/web/20180217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Field+of+Ruin) were praised in particular.
 
@@ -129,7 +129,7 @@ Her dad Adam, wearing his Pro Tour Nice 2002 competitor shirt, sat beside her al
 
 She played against a few more foreign cards here in France than she might in the U.S., but that didn't bother her. "If I know what the card is, I can recognize it by picture, because that's how I learned how to play Magic. I learned to play before I could read."
 
-![](http://media.wizards.com/2018/events/gplyo18/gplyo18_dana.png)
+![](https://i.ormos.uk/bd/31/bd319a5e3704aa66a7a8cfe5813113c16c9698f025aae7d35750763874395ccc.png)
 
 Playing her trusty Elves deck and carrying custom-made tokens, Dana got off to an impressive 4-0 start—her best start to a Grand Prix to date.
 
@@ -189,7 +189,7 @@ Thirteen players reached the end of Day 1 with undefeated 8-0 records, represent
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplyo18/gplyo18_undefeated_stroh.png)
+![](https://i.ormos.uk/fb/02/fb026844f9baf04942afc970eed8868432306aa115165474a26d114c4a52cd4c.png)
 
 **KIM STRÖH**
 
@@ -211,7 +211,7 @@ Thirteen players reached the end of Day 1 with undefeated 8-0 records, represent
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplyo18/gplyo18_undefeated_sanchez.png)
+![](https://i.ormos.uk/ca/50/ca506b67b1525456ed688f12ebb4880ac3f7cbe920e0bdfa587e3000e252b0c7.png)
 
 **RICARDO SÁNCHEZ**
 
@@ -231,7 +231,7 @@ Thirteen players reached the end of Day 1 with undefeated 8-0 records, represent
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplyo18/gplyo18_undefeated_dalmasso.png)
+![](https://i.ormos.uk/00/44/004423ef64be3966e9bf0c40f4547c57d075bea2cc747e308c66791932596d5f.png)
 
 **LEONARDO DALMASSO**
 
@@ -253,7 +253,7 @@ Thirteen players reached the end of Day 1 with undefeated 8-0 records, represent
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplyo18/gplyo18_undefeated_koch.png)
+![](https://i.ormos.uk/f2/47/f247e6fc12a5b9ba7616696ff3f3a388088e83b54c6cac028b975e3f1ad4b556.png)
 
 **FLORIAN KOCH**
 
@@ -275,7 +275,7 @@ Thirteen players reached the end of Day 1 with undefeated 8-0 records, represent
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplyo18/gplyo18_undefeated_vallejo.png)
+![](https://i.ormos.uk/ac/6f/ac6f5c4aacc3472b1cd32b2cc7088ebc68c5fed2dfb1b5a8e6424c431cb988ac.png)
 
 **RAÚL VALLEJO**
 
@@ -297,7 +297,7 @@ Thirteen players reached the end of Day 1 with undefeated 8-0 records, represent
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplyo18/gplyo18_undefeated_brocksko.png)
+![](https://i.ormos.uk/ca/07/ca0767f6d7e3f4cc617b0b645daf4d997c7557dd593b6e0efd1cd885371b401f.png)
 
 **ARTHUR BROCSKO**
 
@@ -319,7 +319,7 @@ Thirteen players reached the end of Day 1 with undefeated 8-0 records, represent
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplyo18/gplyo18_undefeated_henry.png)
+![](https://i.ormos.uk/97/e9/97e994a0f71ea679cb214cf74f1af0ed0fd38f9f3edba292540d38aa155f2d49.png)
 
 **JULIEN HENRY**
 
@@ -341,7 +341,7 @@ Thirteen players reached the end of Day 1 with undefeated 8-0 records, represent
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplyo18/gplyo18_undefeated_cappiello.png)
+![](https://i.ormos.uk/2e/ec/2eeca577610debb55cdeefc7ef805a07e77c42457ce185ef02630fa6cc1588c6.png)
 
 **DAVIDE CAPPIELLO**
 
@@ -363,7 +363,7 @@ Thirteen players reached the end of Day 1 with undefeated 8-0 records, represent
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplyo18/gplyo18_undefeated_smits.png)
+![](https://i.ormos.uk/a5/22/a52222a9eded3db355bfbca6eef76fb71650678e04e091fe62fa001d86c6447d.png)
 
 **MALTE SMITS**
 
@@ -385,7 +385,7 @@ Thirteen players reached the end of Day 1 with undefeated 8-0 records, represent
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplyo18/gplyo18_undefeated_carvalho.png)
+![](https://i.ormos.uk/ac/64/ac64755bcb60a6b46464cea280b30cc5d86cf217c54c344385ece231b5e8d925.png)
 
 **MÁRCIO CARVALHO**
 
@@ -407,7 +407,7 @@ Thirteen players reached the end of Day 1 with undefeated 8-0 records, represent
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplyo18/gplyo18_undefeated_horvat.png)
+![](https://i.ormos.uk/25/42/25422683aaed7336377d0e01164792fd3f66245bb9616345845ae7ad606a98c4.png)
 
 **VJERAN HORVAT**
 
@@ -429,7 +429,7 @@ Thirteen players reached the end of Day 1 with undefeated 8-0 records, represent
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplyo18/gplyo18_undefeated_chelil.png)
+![](https://i.ormos.uk/40/b3/40b3811f68eb20c931e302f25e2900c4740414846875ad6c7a1d494e5c2e0313.png)
 
 **MEHDI CHELIL**
 
@@ -451,7 +451,7 @@ Thirteen players reached the end of Day 1 with undefeated 8-0 records, represent
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplyo18/gplyo18_undefeated_penko.png)
+![](https://i.ormos.uk/20/fe/20fedffab23285c9768caee108b3239c101efc4dbf1283453f18d037318e33e1.png)
 
 **MATIC PENKO**
 

@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Considering that there are only around 50 gold cards in *Khans of Tarkir*, of which only 5 are in the common slot, mana-fixing may not feel as important as it seems. But a good mana base is the cornerstone of a great deck, an aspect not to be ignored. How do you ensure you have the correct balance of mana consistency and power level? 
 
-![](http://media.wizards.com/2014/events/gpsha14/Park-Jun-Young.jpg)
+![](https://i.ormos.uk/9b/42/9b42fb86926e695c53c7593905e161fc466a9fb55373fe591731419d61ddc271.jpg)
 
  *Park Jun Young* 
 
@@ -64,7 +64,7 @@ Grand Prix Minneapolis Champion Park Jun Young has an good idea. Unfortunately f
 
 "In general, players try to go for three colors and there is great competition for the nonbasics. I try to pick at least 3 nonbasic lands, but I know for sure it's not enough to support a three-color deck. That's why I usually add a banner. Banners are easy to come by. That's how to settle my mana problems. If you pick your nonbasics too high, you sacrifice quality cards and that is not a good idea."
 
-![](http://media.wizards.com/2014/events/gpsha14/Joe-Soh2.jpg)
+![](https://i.ormos.uk/62/98/6298514054f05562ad4c352fb6ed8b8f883960cbbff10fe0af0a445cdc1ab6b3.jpg)
 
  *Joe Soh* 
 
@@ -76,7 +76,7 @@ Joe Soh has a very different opinion on the issue and has just 3-0-ed his first 
 
 His Jeskai deck consisted of double [Seeker of the Way](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way), [Dragon-Style Twins](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon-Style+Twins), [Narset, Enlightened Master](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narset%2C+Enlightened+Master), [Crater's Claws](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crater%27s+Claws) and [Clever Impersonator](https://web.archive.org/web/20141004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clever+Impersonator). But he gives more credit to his mana base than the assortment of rares. "I won two of my matches because my opponents simply stumbled on mana. The mana base is everything." 
 
-![](http://media.wizards.com/2014/events/gpsha14/Ryan-Luo.jpg)
+![](https://i.ormos.uk/ef/ad/efadc9e47097ace13f9a2825eb501075cad055799c336f83f9ffc0229bb2b471.jpg)
 
  *Ryan Luo* 
 

@@ -68,7 +68,7 @@ In Round 13, a match between Pro Tour champions took place under the feature mat
 
 However, while Råde had the upper hand in the third game as Del Moral León was running out of life against a [Hornet Queen](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen), Del Moral León finally untapped with an eighth land to drop [Ugin, the Spirit Dragon](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon), which wiped the board of tokens and left Rade with a single [Hornet Queen](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen) against an active [Elspeth, Sun's Champion](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion) and Ugin.
 
-![](http://media.wizards.com/2015/events/mtgochamp14/mtgochampday2_delmoralleon.jpg)  
+![](https://i.ormos.uk/ec/27/ec27bb0c41846f8d8380350ef8d6cf2480a880524bf52c1998422ffc9302b427.jpg)\
 *Antonio Del Moral León assembled the Abzan Superfriends multiple times in Saturday's Standard rounds.*
 
 When the top of his deck did not provide a miracle, the door for Rade closed, and Del Moral León's Planeswalkers quickly wrapped things up. This win put Del Moral León in a good spot.
@@ -77,7 +77,7 @@ When the top of his deck did not provide a miracle, the door for Rade closed, an
 
 Also in Round 13, Magnus Lantto faced off against Aleksa Telarov in a match between Atarka Devotion and Jund Megamorph. However, while Lantto had a couple copies of the ravenous dragon in his deck, the creature that was the most famished was [Polukranos, World Eater](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater). Rather than chowing down on some worlds, Polukranos settled for multiple creatures as Lantto's devotion strategy fed the legendary hydra more than enough mana to clear a path for a lethal attack in their match.
 
-![](http://media.wizards.com/2015/events/mtgochamp14/mtgochampday2_telarov.jpg)  
+![](https://i.ormos.uk/ca/71/ca713b0872219a2397f1324c181a0d69a62d1c0471bf5df2aa41c59dfdfd7821.jpg)\
 *After losing Round 13, Aleksa Telarov had his back against the wall and needed a win in Round 14 to lock a Top 4 finish.*
 
 "I hope you win your next one," Lantto said to Telarov as the two shook hands. While Lantto's win was close to locking him for Top 4 (9-5 was a near lock), Telarov would need to win one more to have a shot.
@@ -94,7 +94,7 @@ Also in Round 14, Antonio Del Moral León joined up with the Abzan superfriends 
 
 Meanwhile, the Round 14 feature match pitched Aleksa Telarov against Maxime Martin in an elimination match that would have one player coming back tomorrow, and one player done for the weekend. Martin's [Mastery of the Unseen](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen) engine buried Telarov in the first game, but Telarov quickly evened things up thanks to a back-breaking [Crux of Fate](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crux+of+Fate) combined with Xenagos and his part of revelers.
 
-![](http://media.wizards.com/2015/events/mtgochamp14/mtgochampday2_martin.jpg)  
+![](https://i.ormos.uk/b9/d7/b9d7b10f1153a95a214a23850aaa80c18375647a3df4043981eefe45911f261f.jpg)\
 *Maxine Martin was just one game away from locking the Top 4.*
 
 The third game came down to Telarov's active Xenagos sending in multiple Satyrs reach turn, clocking Martin and putting him to the test. A [Thoughtseize](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) from Telarov revealed what Martin was sitting on: [Hornet Queen](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen) and [Ugin, the Spirit Dragon](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon) with five lands in play and two active [Satyr Wayfinder](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder)s.

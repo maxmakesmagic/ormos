@@ -58,7 +58,7 @@ Every year, Wizards gives out the Spirit Awards to honor the teams that most cre
 
 # TEAM SOUTH AFRICA
 
-![](http://media.wizards.com/2018/events/2018wmc/safrica18.jpg)  
+![](https://i.ormos.uk/81/9a/819a4a1a769704a3e4a4214494ac7a2f7d3b328510606ec1f711842562d3088a.jpg)\
 *Team South Africa 2018 (from left: Theuns Prinsloo, David Reinecke, and Kaloyan Petkov)*
 
 The South African team stood out with a rainbow set of scarves, caps, and flags, all in their national colors.
@@ -71,7 +71,7 @@ Their outfit even had a practical use to boot. As team captain Kaloyan Petkov po
 
 # TEAM MEXICO
 
-![](http://media.wizards.com/2018/events/2018wmc/mexico18.jpg)  
+![](https://i.ormos.uk/53/79/537922bcdf5c018535ef28f64ee81083cbb8a59b81b23b7cc5983dd7e26d3315.jpg)\
 *Team Mexico 2018 (from left: Dagoberto Silva, Daniel Becerra, and Marcelino Freeman)*
 
 Team Mexico has now received a Spirit Award for three years in a row, and they always stand out from the World *Magic* Cup crowd. In 2016, they came equipped with sombreros and luchador's masks. In 2017, they wore outfits in the historical style of the Aztecs.
@@ -82,7 +82,7 @@ The trio won [Grand Prix Liverpool](/en/articles/event-coverage/undated/grand-pr
 
 # TEAM SCOTLAND
 
-![](http://media.wizards.com/2018/events/2018wmc/scotland18.jpg)  
+![](https://i.ormos.uk/62/3f/623faea6290089dfb2148fb6b98b92b4e6a6811f927c4969820e1b6bdffb966a.jpg)\
 *Team Scotland 2018 (from left: Holt Hauser, Stephen Murray, and Dani Anderson)*
 
 Scotland always does well at the World *Magic* Cup, having never missed Day Two at this event. In fact, they are the only country to have retained a pristine 100% Day Two conversion rate at the World *Magic* Cup since its inception in 2012. Part of their secret is how the Scottish community works—everyone comes out for Nationals, and then there are the Scottish store championships that help the National team prepare.
@@ -91,7 +91,7 @@ Once the Scottish team arrives at the World *Magic* Cup, they play with pride, t
 
 # TEAM GUATEMALA
 
-![](http://media.wizards.com/2018/events/2018wmc/guatemala18.jpg)  
+![](https://i.ormos.uk/fd/5f/fd5f251e24f42e4749c7b882c1286e31fc65324f69ac5b7f40f356d531cc19eb.jpg)\
 *Team Guatemala 2018 (from left: Jeff Melgar, Rubén Escobar, and Kevin Perez)*
 
 The final Spirit Award went to team Guatemala, whose beautiful jackets showcased a resplendent quetzal, Guatemala's national bird, which can also be seen on the country's flag.

@@ -68,7 +68,7 @@ All 24 Standard lists can be found [here](https://web.archive.org/web/2022081607
 
 Nine out of 24 players chose Ramunap Red. Although the deck lost [Falkenrath Gorger](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Falkenrath+Gorger) and [Incendiary Flow](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incendiary+Flow) in the rotation, the overall game plan stayed intact: Get on board with small creatures, make the opponent unable to block, attack with [Hazoret the Fervent](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazoret+the+Fervent), and finish off with [Ramunap Ruins](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ramunap+Ruins).
 
-![](http://media.wizards.com/2017/events/2017WC/red_group.jpg)  
+![](https://i.ormos.uk/1f/9a/1f9a247171d105bce1fec15ffe71689a19a87625496df62aaa1183df82c917a4.jpg)\
 *Left to Right: Javier Dominguez, Lee Shi Tian, Marcio Carvalho, Christian Calcano*
 
 The first four players who had registered Ramunap Red were Javier Dominguez, Christian Calcano, Márcio Carvalho, and Lee Shi Tian. The multinational group had a great time preparing together, and they chose Ramunap Red in the hope of going under greedier midrange or control strategies, which they hoped would be built to address the mirror match.
@@ -77,7 +77,7 @@ Another reason for their deck choice, stated by Javier Dominguez and Lee Shi Tia
 
 Their version was fairly standard, with eight one-drops and twelve burn spells. One new addition from *Ixalan* was [Rampaging Ferocidon](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampaging+Ferocidon), of which they put four copies in their sideboard. As Lee Shi Tian explained, that card is good against Abzan token decks with [Anointed Procession](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anointed+Procession) and [Anointer Priest](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anointer+Priest). "It's good against Temur Energy because they try to make a lot of blockers through [Whirler Virtuoso](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Virtuoso), and the menace is huge, especially since it stacks up well with [Kari Zev, Skyship Raider](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kari+Zev%2C+Skyship+Raider)."
 
-![](http://media.wizards.com/2017/events/2017WC/red_groupb.jpg)  
+![](https://i.ormos.uk/05/e5/05e5c4b432b0c216beab79133872e2498b1e7630494c81f917d95632e74484cc.jpg)\
 *Left to Right: Paulo Vitor Damo da Rosa, Eric Froehlich, Samuel Pardee*
 
 The group of Paulo Vitor Damo da Rosa, Eric Froehlich, and Sam Pardee also settled on Ramunap Red. They played online, shared information, and got together in Boston the week before the tournament. Since Damo Da Rosa had won Pro Tour *Hour of Devastation* with Ramunap Red only two months ago, their deck choice was not a surprise to me. Even Damo Da Rosa's mom agreed!
@@ -91,7 +91,7 @@ Another one of the group's reasons for choosing Ramunap Red was that Hazoret is 
 
 A surprise inclusion was two [Harsh Mentor](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harsh+Mentor) in their main deck. "It's not a great card," Pardee admitted, "but it's good against the energy decks and really good against [God-Pharaoh's Gift](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=God-Pharaoh%27s+Gift) decks. It's also good against [Aethersphere Harvester](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethersphere+Harvester)—they take 4 if they want to crew and lifelink, and it's a serviceable creature, which we wanted more of. We were worried that you'd sometimes draw too many spells now that you have [Shock](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock), [Abrade](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrade), *and* [Lightning Strike](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike), so we wanted more creatures."
 
-![](http://media.wizards.com/2017/events/2017WC/red_groupc.jpg)  
+![](https://i.ormos.uk/93/09/930962f937d7e14e017cbd59cc7c89ff7bcb3540b1b04f5a9da63a2bfcdd98b2.jpg)\
 *Left to Right: Martin Jůza and Lucas Esper Berthoud*
 
 Lucas Esper Berthoud and Martin Jůza were not working together, but both of them ultimately felt most comfortable with Ramunap Red than with the deck choice of their respective teammates. What Berthoud and Jůza had in common was that both of them added [Rigging Runner](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rigging+Runner) to their deck: Berthoud had two; Jůza had four.
@@ -110,7 +110,7 @@ Both Berthoud and Jůza tested [Inventor's Apprentice](https://web.archive.org/w
 
 The second-most popular deck archetype was Temur Energy, chosen by six players in total. This strategy combines all the best energy cards from the Temur colors alongside efficient interactive cards.
 
-![](http://media.wizards.com/2017/events/2017WC/temur_pgo.jpg)  
+![](https://i.ormos.uk/cd/d7/cdd7ae41f543913c0b00b5b74d54a958d6fb7d32172e00ac7035429d2e92c69b.jpg)\
 *Left to Right: Reid Duke, William Jensen, and Owen Turtenwald*
 
 Reid Duke, Owen Turtenwald, and William "Huey" Jensen are known collectively as the Peach Garden Oath, and they had dedicated more time than anyone else for this event. "Huey in particular worked harder for this tournament than I've ever seen any player work for any tournament," Duke told me. At the time of writing, Huey was 10-0 in the tournament, with his closest competitor at 7-3, so it was great to see that level of dedication pay off.
@@ -125,7 +125,7 @@ Peach Garden Oath's version had some unusual choices compared to stock versions 
 
 The instants also work with the [Torrential Gearhulk](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk) plan in the sideboard, which was an example of good deck building. "The most basic use of [Torrential Gearhulk](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk) is in a midrange mirror match: flashing back [Harnessed Lightning](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harnessed+Lightning), you play it as a six-mana [Nekrataal](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nekrataal). It's a powerful card to go over the top," Duke said. "It also lets you operate at instant speed against control, and it gives you additional copies of your silver-bullet type cards. We played two copies of [Appetite for the Unnatural](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Appetite+for+the+Unnatural) in the sideboard, which didn't wind up as a great card for the field at Worlds, but we thought that if people were trying to beat Temur with cards like [Anointed Procession](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anointed+Procession) or [God-Pharaoh's Gift](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=God-Pharaoh%27s+Gift), then having two [Disenchant](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disenchant) effects and two Gearhulks was a way to cheat extra copies of that effect into your deck."
 
-![](http://media.wizards.com/2017/events/2017WC/temur_groupb.jpg)  
+![](https://i.ormos.uk/fd/36/fd36db9b9b76bd52ff564e9af3928a06a9ada5e50f236fd7480ee7c4e713889d.jpg)\
 *Left to Right: Yuuya Watanabe and Ken Yukuhiro*
 
 Musashi teammates Ken Yukuhiro and Yuuya Watanabe prepared together, and ultimately settled on Temur Energy as well. I was surprised when I saw that, as Ken Yukuhiro in particular is well-known for showing up with funky brews.
@@ -134,7 +134,7 @@ As he explained to me, he did indeed build a lot of different decks for this eve
 
 So then it came down to a choice between Temur Energy and Ramunap Red, and they felt that Temur was the superior choice. They added [Aethersphere Harvester](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethersphere+Harvester) to their main deck in order to improve against Ramunap Red.
 
-![](http://media.wizards.com/2017/events/2017WC/temur_pozzo.jpg)  
+![](https://i.ormos.uk/07/9c/079c2ea6ee00b1672e3252d0f5340a130ffaeaa81e6846157624dee258a2c1c4.jpg)\
 *Sebastian Pozzo*
 
 The last player on Temur Energy was Argentinian mainstay Sebastian Pozzo, coming off a breakout season. His Standard record at Pro Tours this year was better than anyone else, which he attributed in part to his strength in knowing how to sideboard with aggressive strategies. But he humbly added that his resulting qualification for the World Championship was all new for him, as he didn't expect to clinch the Standard Master invite; he felt like it's a gift.
@@ -147,7 +147,7 @@ Pozzo adjusted his deck considerably based on the addition of [Hostage Taker](ht
 
 Four-Color Energy is essentially Temur Energy with two copies of [The Scarab God](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God). Splashing is not difficult when you have [Aether Hub](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Hub), [Servant of the Conduit](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Servant+of+the+Conduit), and [Attune with Aether](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Attune+with+Aether), and [The Scarab God](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God) is a powerful late-game threat that can single-handedly win the game.
 
-![](http://media.wizards.com/2017/events/2017WC/4cenergy_group.jpg)  
+![](https://i.ormos.uk/af/fa/affa3a7e313b82aaa2d2f5be24088ddc8d72e385e92529c39b1abc5803b2768d.jpg)\
 *Left to Right: Martin Müller, Brad Nelson, and Seth Manfield*
 
 Genesis teammates Brad Nelson, Martin Müller, and Seth Manfield all ended up with Four-Color Energy. They had a ton of resources with the number of people working on decks, as they received help from their other three Genesis teammates as well as from 2016 World Champion Brian Braun-Duin. Brad Nelson thanked Brian Braun-Duin in particular in a heartfelt [Facebook post](https://www.facebook.com/brad.nelson.52/posts/10212132694090241).
@@ -172,12 +172,12 @@ That's high praise from someone who has been consistently lauded as one of the b
 
 Four players opted to go the two-color control route. This archetype contains a large collection of efficient answers that aims to stop whatever the opponent is doing, a card selection/mana ramp/card advantage engine in [Search for Azcanta](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Azcanta), and some of the most powerful five-mana and six-mana creatures in Standard.
 
-![](http://media.wizards.com/2017/events/2017WC/ubcontrol_group.jpg)  
+![](https://i.ormos.uk/e6/df/e6dfe6a85439b14544f52ed9adea7a5f2a4bd34254f40c426db92e3d77d22b9b.jpg)\
 *Left to Right: Samuel Black, Josh Utter-Leyton, and Gerry Thompson*
 
 The trio of Josh Utter-Leyton, Sam Black, and Gerry Thompson prepared together, and they all settled on this powerful new archetype. You can read more about their testing process and the rationale behind their deck and card choices in this [deck tech](/en/events/2017/2017wc/deck-tech-u-b-control-with-utter-leyton-thompson-and-black).
 
-![](http://media.wizards.com/2017/events/2017WC/ubcontrol_chew.jpg)  
+![](https://i.ormos.uk/9f/32/9f322294048822ad311093155bdc391ff8fc5a40c12c73c1e059a3c56f2bee2b.jpg)\
 *Kelvin Chew*
 
 Kelvin Chew was the fourth player on blue-black control, thereby deviating from the choice of the rest of his playtest group. Although Carvalho, Dominguez, Calcano, and Lee all stuck with Ramunap Red, Chew feared that the other World Championship competitors would be prepared for Ramunap Red.
@@ -194,7 +194,7 @@ He was testing Blue-Black Reanimator at first, but he found that the removal fro
 
 Grixis Control is essentially Blue-Black Control with a small splash for red burn spells.
 
-![](http://media.wizards.com/2017/events/2017WC/grixis_yasooka.jpg)  
+![](https://i.ormos.uk/84/22/842291f3aef0db8c1423a70e80851fae513b479547a78fbd2e944918ad93dff4.jpg)\
 *Shota Yasooka*
 
 Shota Yasooka was the only player who registered the Grixis colors. He deduced that Ramunap Red was not a good matchup for Blue-Black Control, and he tried to solve that by adding [Abrade](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrade) and [Harnessed Lightning](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harnessed+Lightning) to deal with their early rush. His sideboard also contained [Magma Spray](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Spray) to improve further against Ramunap Red.
@@ -209,7 +209,7 @@ Shota Yasooka was the only player who registered the Grixis colors. He deduced t
 
 Treasure Red is arguably one of the most innovative decks in the field. It may look like Ramunap Red at first glance, but it features [Wily Goblin](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wily+Goblin) and [Captain Lannery Storm](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captain+Lannery+Storm) alongside a much higher curve.
 
-![](http://media.wizards.com/2017/events/2017WC/red_smith.jpg)  
+![](https://i.ormos.uk/1e/1e/1e1e9cc8d09c9c6c8826a3a18671ae95da00df28458dfc6f4e0026cc13cc0c45.jpg)\
 *Donald Smith*
 
 Donald Smith had worked on the deck together with Oliver Tiu, and he was really excited to cast Chandra, Hazoret, or [Glorybringer](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorybringer) ahead of schedule. You can find a more detailed deck tech [here](/en/events/2017/2017wc/treasure-red-with-donald-smith).

@@ -118,7 +118,7 @@ Like [Impeccable Timing](https://web.archive.org/web/20170110000000/http://gathe
 
 **Most Common and Uncommon Vehicles**
 
-![](http://media.wizards.com/2016/images/daily/EBT8uHAiQj.png)
+![](https://i.ormos.uk/c0/2f/c02f215a7b4f38f36b032053b43fb1b9f991fe555891e085b06403beefa89e94.png)
 
 Above you can see a selection encompassing most of what I think are the playable common and uncommon Vehicles from *Kaladesh*, and I'm betting they go down in value once *Aether Revolt* is added. It's not that they are any worse on their own—they're not—it's just that there are so many good vehicles in *Aether Revolt* that it's going to take very little effort to overload on them. As close as Vehicles are to creatures, they require a bit of planning around, and it's very easy to accidentally end up with too many Vehicles and not enough creatures to crew them. Just make sure you don't end up with a deck playing 10 Vehicles (unless you're trying the [Start Your Engines](https://web.archive.org/web/20170110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Start+Your+Engines) gambit!).
 

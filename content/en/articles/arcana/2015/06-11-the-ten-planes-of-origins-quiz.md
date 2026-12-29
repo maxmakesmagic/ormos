@@ -74,7 +74,7 @@ How well do you know your way around the Multiverse? *Magic Origins* features te
 9.   Home to incredible mana rings, this plane is in constant war and turmoil.
 10.  This plane is an orderly, sunlit kingdom where conflicts are settled by champions in one-on-one combat.
 
-![](http://media.wizards.com/2015/images/daily/Arcana_6_11_2015_ORIArt.jpg)
+![](https://i.ormos.uk/11/f6/11f63ed0289e14c7721b19a80a8a60910f83fc0ac1d906b4bfd9906ff7b46a4e.jpg)
 
 Art by [Chase Stone](https://web.archive.org/web/20150611000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Chase+Stone%22%5D)
 

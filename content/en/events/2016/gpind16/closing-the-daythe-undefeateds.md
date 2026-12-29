@@ -65,7 +65,7 @@ All of these combatants are yet to play under the Top 8 lights, but the common t
 
 **Ryan Whitsitt (Mardu Burn)**
 
-**![](http://media.wizards.com/2016/events/gpind16/a_Ryan-Whitsitt.jpg)**
+**![](https://i.ormos.uk/9a/40/9a40f9b46e79ed841267f6f0a80d7851f8e94216715e1ce0ec21751461c82f1c.jpg)**
 
 Ryan Whitsitt has been playing Burn ever since he got into the format. Along the way, he had racked up decent finishes, most notably a 10th-place finish at Grand Prix Vancouver 2015. Today, he took his Mardu Burn deck to a 9-0 finish, defeating Arthur Peck's Affinity in the last round.
 
@@ -73,7 +73,7 @@ Although [Bump in the Night](https://web.archive.org/web/20160828000000/http://g
 
 **Koelten Grissom (Living End)**
 
-**![](http://media.wizards.com/2016/events/gpind16/a_Koetlen-Grissom-2.jpg)**
+**![](https://i.ormos.uk/22/20/222012b1e36384602c3960d5cb1a414d1f3c4bac2a64ce59d6145e90f5a88baa.jpg)**
 
 Koelten Grissom, a 22 year old player from Iowa, went 9-0 with [Living End](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End), defeating Tom Klenotic's Affinity in the last round. "I have been playing the deck for 3 or 4 years now," he told us.
 
@@ -81,7 +81,7 @@ As a result, Grissom was familiar with most of the matchups in Modern, which did
 
 **Neal Crabtree (Ad Nauseam)**
 
-**![](http://media.wizards.com/2016/events/gpind16/a_Neal-Crabtree.jpg)**
+**![](https://i.ormos.uk/11/e9/11e91eb8f57209071170d7acfe64ea4bd5320c373e248d894aed2c2f76320037.jpg)**
 
 Neal Crabtree, hailing from Ohio, was the Ad Nauseam player in our group of undefeated players, dismantling Yann Alexandre Chouinard's Jeskai deck in the last round. "Normally I play Jund, but thought Ad Nauseam would be good in the format right now as there is really no interaction versus combo."
 
@@ -89,7 +89,7 @@ It worked out perfectly: Not only did he finish 9-0, beating his worst matchup I
 
 **Ryan Solave (Death's Shadow Zoo)**
 
-**![](http://media.wizards.com/2016/events/gpind16/a_Robert-Solave.jpg)**
+**![](https://i.ormos.uk/3a/4e/3a4e720a309a6069ff6274119ab441c3055c754bb9c74bda9bff816f8777e930.jpg)**
 
 Ontario's Ryan Solave ran [Death's Shadow](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow) Zoo to a pristine 9-0 record today, triumphing over Ryen Castillo's Ad Nauseam deck in the last round. Solave was about to play Infect, but rolled a die to decide for sure, and ultimately switched to [Death's Shadow](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow) Zoo—a list that is very close to the one that Brad Nelson's piloted to a Top 8 at the StarCityGames Invitational last weekend.
 
@@ -97,7 +97,7 @@ Ontario's Ryan Solave ran [Death's Shadow](https://web.archive.org/web/201608280
 
 **Todd Davis (Red-Green Tron)**
 
-**![](http://media.wizards.com/2016/events/gpind16/a_Todd-Davis.jpg)**
+**![](https://i.ormos.uk/42/c1/42c17522c72dba7d286f463b5bd2390949d71f8eac7db75fa5996862876bd952.jpg)**
 
 Todd Davis, hailing from Michigan, has been playing for 16 years, posting decent results along the way, but finally found himself in his first 9-0 spot at the end of a Grand Prix Day 1 after defeating Noel McDaniel's Elves deck in the last round. "I dodged Infect and Burn mostly but got paired against 3-color decks like Jund several times."
 
@@ -105,7 +105,7 @@ Davis registered Red-Green Tron today—a deck that he had been playing for 8 mo
 
 **Mason Linne (Affinity)**
 
-**![](http://media.wizards.com/2016/events/gpind16/a_Mason-Linne.jpg)**
+**![](https://i.ormos.uk/2d/2f/2d2f74d20dae49f85ce64c4f68d76c58b6953af30d5d83ccd484c07938a89d45.jpg)**
 
 Mason Linne is a mechanical engineer from Madison, Wisconsin. It's clear that the northern Midwest is still representing Magic quite well.
 
@@ -123,7 +123,7 @@ Perhaps Linne will take down this Grand Prix dedicating his victory to Frank Kar
 
 **Ryan Normandin (Bant Eldrazi)**
 
-**![](http://media.wizards.com/2016/events/gpind16/a_Ryan-Normandin.jpg)**
+**![](https://i.ormos.uk/14/06/1406e524dac2fb338bfa59c4b4618afbd0a0e5fc956115dcea671e5d153e5c94.jpg)**
 
 Ryan Normandin hails from Boston, Massachusetts and battled all the way through with Bant Eldrazi.
 
@@ -139,7 +139,7 @@ When he's not playing Magic Normandin is a High School Physics teacher.
 
 Normandin was joined by Team H.O.W. (Horse of Will) teammate Tom Leveille and they celebrated the victory together—as two men with horses on their shirts should do.
 
-![](http://media.wizards.com/2016/events/gpind16/a_Team-Horse-of-Will-members-Tom-Leveille-and-Ryan-Normandin.jpg)
+![](https://i.ormos.uk/a8/e9/a8e902787ca397a284b603075073d879f84bf982f43b4727f3a67c677b646c49.jpg)
 
 <section class="archive-deck" data-deck id="ryan_whitsitts_mardu_burn__grand_prix_indianapolis_">
 <h2>Ryan Whitsitt's Mardu Burn – Grand Prix Indianapolis 2016</h2>

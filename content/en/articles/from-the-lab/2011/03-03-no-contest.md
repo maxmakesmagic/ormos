@@ -169,7 +169,7 @@ Lots of decks try to win by depleting the opponent's life. My favorite decks are
 
 This deck has a ton of game plans. Since I've buttered up the big one long enough, its coming quite soon.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl132_ds.jpg)  
+![](https://i.ormos.uk/50/47/5047e366ef04beeb2aa68d87370ec990ce2445d98a7f8d969d819be644f9b03f.jpg)
 
 Here we see one of the combos at work. One of the most important duos in the deck is [Nature's Revolt](https://web.archive.org/web/20110303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nature%27s+Revolt) + [Linvala, Keeper of Silence](https://web.archive.org/web/20110303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Linvala%2C+Keeper+of+Silence). *Ouch.*[Silence](https://web.archive.org/web/20110303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silence), all mana-makers! In this board I've locked down my opponent's lands and we're seemingly at a stalemate. I do have a [Looter *il*-Kor](https://web.archive.org/web/20110303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Looter+il-Kor), however....
 
@@ -205,7 +205,7 @@ Apparently that was eleven triggers too many for my opponent. If you can't laugh
 
 But then I ripped [Mirrorweave](https://web.archive.org/web/20110303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrorweave), and ...
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl132_cool.jpg)  
+![](https://i.ormos.uk/3d/e4/3de4d5cb5d4e43437244383bf729e38fe8c1776405a7b54d2bd68be1c1fbabe5.jpg)
 
 The shadowy Looter scurried past the undead Mass and then got Mirrorwoven into a Mass itself! And what fatty to possibly grab in this situation but [Sphinx of Magosi](https://web.archive.org/web/20110303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx+of+Magosi)? Of course, this was too much for my opponent. I probably laughed for a good 117 seconds.
 
@@ -215,7 +215,7 @@ Another fun play is [Phyrexian Rebirth](https://web.archive.org/web/201103030000
 
 This was an interesting game, in which I'd only managed a [Nature's Revolt](https://web.archive.org/web/20110303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nature%27s+Revolt) in the face of my opponent's constant thievery (including a nasty [Vesuvan Shapeshifter](https://web.archive.org/web/20110303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuvan+Shapeshifter) that threatened my legendaries.) But everything changes once a drop of oil hits the field ....
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl132_after.jpg)  
+![](https://i.ormos.uk/25/47/2547509bf1c8ac1a4c36b2d1d1fe4c5e1c335b0fc9ce9113e96d30eb9d0765bc.jpg)
 
 That's a 17/17 Horror token. It and a talking [Tolaria West](https://web.archive.org/web/20110303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolaria+West) finished that game.
 
@@ -225,7 +225,7 @@ Finally, I was really hoping to get some good pictures of [Venser, the Sojourner
 
 The rest of the deck that I didn't discuss is the all-important mana fixing. Most of my early game was casting [Rampant Growth](https://web.archive.org/web/20110303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth)s and [Farhaven Elves](https://web.archive.org/web/20110303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farhaven+Elves). With double colored requirements on all three colors, color screwage can occur. I find color screwage a tad more amusing than straight-up mana screwage, so that's another fun thing this deck does for me.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl132_3Cards2.jpg)  
+![](https://i.ormos.uk/d5/72/d57299cad8525519a2da8b2b40a10d978c7d9d29d05e125c468b83a8e6fa75b4.jpg)
 
 Well, that's the end of this column. I'd love some feedback on this style of structuring the column, and especially the screenshots (and the deck itself!). I banked it all on one deck today, and I hope it delivered. I find it quite satisfying and synergistic to play, and wanted to share the feeling with you all.
 

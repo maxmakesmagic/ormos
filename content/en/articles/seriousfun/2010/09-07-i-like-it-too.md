@@ -165,7 +165,7 @@ If you missed yesterday's (and this whole past weekend's) awesome treats then le
 
 There's nothing quite like a paradigm changing card or three to get your brain working out.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf107_mindTwist.jpg) 
+![](https://i.ormos.uk/e1/27/e127dec530e7748bf5ed08b795e1a1568f37be6ddd27044a3ed73e710bf06667.jpg)
 
   
 
@@ -177,7 +177,7 @@ Cheap or potentially free creatures and effects? I signed up on the spot, grabbi
 
 So let's take a look at today's preview card:
 
-![](http://media.wizards.com/images/magic/daily/sf/uytdv67b8798yhsbfs.jpg) 
+![](https://i.ormos.uk/bc/dc/bcdc5511aa6bbf2f10aae7ec46b599dcfcbc483586fc94c6c7870f8c26ba0c6c.jpg)
 
   
  
@@ -188,7 +188,7 @@ Gotcha, didn't I?
 
 There was a lot of discussion around affinity back in the day (it did inspire an extremely strong tournament archetype, after all) and I have nothing to add to it today. Teasing your ideas about affinity was a natural idea since, after all, if we're returning to the plane of Mirrodin it stands to reason that certain things should come back.
 
-![](http://media.wizards.com/images/magic/daily/sf/tsax2r3ctsvydufghjasf.jpg) 
+![](https://i.ormos.uk/41/84/418414c7821842249cefd49a1203b9efadba2f96fbc130b1dc0a34317e6d4733.jpg)
 
   
 
@@ -202,7 +202,7 @@ Quicksilver Gargantuan is the same type of experience to play with: an unexpecte
 
 There's nothing too earth shattering about how our new Behemoth of a Clone works—except for the fact that it makes a BIG copy. Actually, that's kinda really important.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf107_copyTops.jpg) 
+![](https://i.ormos.uk/b5/bf/b5bf00d8d66799e2a4b5aec75d1a437947f2b0d6f479e1ccd3decf921027b3ec.jpg)
 
   
 
@@ -330,7 +330,7 @@ Scuzzback Marauders is also a neat copy target courtesy of *Shadowmoor*, this on
 
 Llanowar Elite seems like a fine friend to have. If you need a body early you have a 1/1 with trample—prepared best with equipment—and late you can option into a 6/6 trample thanks to kicker. Our new Quicksilver overlord will gladly copy any Elite you have about and make the trample count without the muss and fuss of kicker. Æther Figment is a similarly situated creature, except trample is now unblockable. Who needs kicker for the good stuff?
 
-![](http://media.wizards.com/images/magic/daily/sf/sf107_3Cards1.jpg) 
+![](https://i.ormos.uk/90/08/9008a3ca67328215a7c7b09904724589b8888c75b095fa5fb4d6168b1593bc8f.jpg)
 
   
 
@@ -406,7 +406,7 @@ Ultimately, Quicksilver Gargantuan is a Clone who decided to spend some time at 
 
 Alright, so our new Clone overlord is sharing the limelight with ***Magic** 2011* big boy Sun Titan, but there is a solid reason: he gets back all the juicy targets for our Gargantuan. Fertilid and Pilgrim's Eye will grab lands out of the library for you but also come with the benefit of either giving the Gargantuan a small size boost or some evasive flying. Llanowar Elite can provide trample and is cheap enough to be played the same turn if there isn't a target for the Shapeshifter already. Mulldrifter draws cards but can also be copied to net even more and grant flying to boot. Hungry Spriggan is arguably the best choice as the Gargantuan will be a 7/7 with trample that becomes a 10/10 on the offense.
 
-![](http://media.wizards.com/images/magic/daily/sf/ytrsc5brtyfugihgsfgs.jpg) 
+![](https://i.ormos.uk/9b/b5/9bb53dd46774a47495f660fd673853c8a844b3a660d6437278bffb05cdbb62c2.jpg)
 
   
 

@@ -97,7 +97,7 @@ The Pro Tour also means that (most of) your regularly scheduled weekday content 
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/Logo_ProTour_DTK.png)
+![](https://i.ormos.uk/7f/d7/7fd756ebb45daeb5ef040ef02deff45f3a7b68aa54f9f2513ced442beecad965.png)
 
 Get ready for big matches, familiar faces, and lots of Dragons. [Pro Tour *Dragons of Tarkir*](https://web.archive.org/web/20150403000000/http://magic.wizards.com/en/content/pro-tour-dragons-tarkir-event-information) starts next Friday, April 10, and we'll be streaming live from Brussels, Belgium, all three days. You'll be able to see big draws, titanic teams, and many of the world's best playing for the $40,000 first-place prize, Platinum status in the Pro Players Club, and an invitation to the 2015 World Championship set to take place in Seattle this summer.
 
@@ -105,7 +105,7 @@ Join Rich Hagon, Brian David-Marshall, Randy Buehler, Marshall Sutcliffe, Tim Wi
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/openSeriesBanner.png)
+![](https://i.ormos.uk/25/d4/25d4a51630162631b3d35e763644679001aaf0e5d0e56c81d907952488c3900e.png)
 
 However, if you can't wait for next week to watch some Standard matches, tune in this weekend for the [StarCityGames.com](http://www.starcitygames.com/) Open Series stop in Syracuse, New York this weekend, where we'll see what sorts of decks people sleeve up in hopes of earning the biggest share of the $20,000 prize purse.
 
@@ -113,7 +113,7 @@ How will the Standard format evolve from last weekend's Invitational event? Join
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/downtime_graphic.png)
+![](https://i.ormos.uk/8d/1b/8d1b1a5a8f9d100a7461c817448f140acc8969a3afb12a1b40671edea11d20d1.png)
 
 Speaking of Pro Tours…surely Downtime, hosted by Rich Hagon, will be cancelled next week. After all, Rich has a Pro Tour to prepare his schedule for, right?
 

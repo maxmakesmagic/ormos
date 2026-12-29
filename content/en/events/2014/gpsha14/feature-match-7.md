@@ -64,7 +64,7 @@ Pai pressured with [Mardu Hateblade](https://web.archive.org/web/20141004000000/
 
 Going for the long game, Pai assembled the combo of [Ivorytusk Fortress](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivorytusk+Fortress) along with [Disowned Ancestor](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disowned+Ancestor) and [Mer-Ek Nightblade](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mer-Ek+Nightblade), while Han managed to put together a 6/6 [Dragon-Style Twins](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon-Style+Twins) ([Feat of Resistance](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feat+of+Resistance) and [Ghostfire Blade](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire+Blade)). 
 
-![](http://media.wizards.com/2014/events/gpsha14/FM7-Han-Bing2.jpg)
+![](https://i.ormos.uk/d2/8a/d28a630d2e18e6f683321cb973da7adee3a5d635bf05aabdd959a8b76d54922d.jpg)
 
  *Han Bing has the aid of the Mardu Horde.* 
 
@@ -86,7 +86,7 @@ Pai mulliganed to 6 and found himself with only Plains and Swamps on his side. [
 
 Han capitalized on the mana problems and curved out perfectly with [Ghostfire Blade](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire+Blade), [Seeker of the Way](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way), [Mardu Skullhunter](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Skullhunter) and [Mardu Warshrieker](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Warshrieker). I guess that's what any typical Mardu deck does best. 
 
-![](http://media.wizards.com/2014/events/gpsha14/FM7-Bruce-Pai2.jpg)
+![](https://i.ormos.uk/9b/0a/9b0ab323fb90c3ab87a54c985cf77914c5240dc32742e0350edc69fed91117c2.jpg)
 
  *Bruce Pai encounters mana problems and is quickly relieved of his misery.* 
 

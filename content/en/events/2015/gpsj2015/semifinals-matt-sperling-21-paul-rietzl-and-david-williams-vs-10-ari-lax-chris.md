@@ -63,7 +63,7 @@ This set up a collective, joking grown from Ari Lax, Chris Fennell, and Craig We
 
 So, this is a learning experience for everyone: the rules of the hotel lobby are not in effect at the Top 4 of a Grand Prix. This casual-team-draft demeanor though, would remain throughout the match. These pros have played against each other in lobbies, airports, and social gatherings for years, and the banter back and forth often harkened to those less-money-on-the-line settings.
 
-![](http://media.wizards.com/2015/events/gpsj15/t4_rietzl-sperling-williams.jpg)
+![](https://i.ormos.uk/99/37/99379fbd2ba67d783b2011f86183b111c0fa120ab34fc701cce695bd4538b0c4.jpg)
 
 **(10) Ari Lax vs. (21) Paul Rietzl**
 
@@ -87,7 +87,7 @@ Rietzl swept the board, while netting three spirit tokens for his trouble. From 
 
 The Spirit tokens took the game home for Paul Rietzl and his team went up a quick 1-0.
 
-![](http://media.wizards.com/2015/events/gpsj15/t4_fennell-wescoe-lax.jpg)
+![](https://i.ormos.uk/7e/77/7e776a9cbd1773af5cb27ed933b0c39054a1f692cc9e2737d5a4ab7548d0bcaf.jpg)
 
 **(24) Craig Wescoe vs. Matt Sperling**
 
@@ -113,7 +113,7 @@ The last game started with Wescoe saying to Sperling, “Take a guess.” Sperli
 
 Sperling had some early defense, and a [Feat of Resistance](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feat+of+Resistance), [Suspension Field](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suspension+Field), and [Waterwhirl](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waterwhirl) in his hand. All he had to do was buy some time and the game was his.
 
-![](http://media.wizards.com/2015/events/gpsj15/t4_yourmove.jpg)
+![](https://i.ormos.uk/b3/08/b3080d42467e373b45e848dd331c28763933b37001f667005d35de5b09c279ad.jpg)
 
 But time was not on his side. Wescoe followed his first three turns with more creatures, including the high-powered [Gore Swine](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gore+Swine) (“high-powered” in the literal sense, of course). But Sperling had [Sandsteppe Outcast](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandsteppe+Outcast) and a manifested creature off [Soul Summons](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Summons) to block, and Wescoe was down to one card. It looked like Sperling could get there.
 
@@ -123,7 +123,7 @@ Though the gargantuan red sorcery didn’t get the full 3-for-1, as Rietzl saved
 
 Craig Wescoe has once again proven the naysayers wrong—attacking with little dudes is still the bees knees. Craig Wescoe defeats Matt Sperling 2-1, and the series is tied one a piece. It’s down to the last match.
 
-![](http://media.wizards.com/2015/events/gpsj15/t4_dark-confidant.jpg)
+![](https://i.ormos.uk/49/5e/495e11a77f35ae8b63f73a350f0a23b04614c3e9fe59c7b78598c04ce00743d0.jpg)
 
 **Chris Fennell vs. David Williams**
 

@@ -253,7 +253,7 @@ My favs of *New Phyrexia*:
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birthing+Pod)](https://web.archive.org/web/20111208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod)
 
   
-![](http://media.wizards.com/images/magic/daily/ftl/ftl172_08a.jpg)![](http://media.wizards.com/images/magic/daily/ftl/ftl172_08b.jpg)
+![](https://i.ormos.uk/ca/1a/ca1a6b912baee563d93325ef0c9cd945aef5476c21cae9a76227d696883e9e1d.jpg)![](https://i.ormos.uk/91/ae/91aea0be117173cdd0cdcda4c6b0d8e9e3f249e5694ade553324c2ff37ee423f.jpg)
 
 Sadly, I botched my first attempt at a [Rage Extractor](https://web.archive.org/web/20111208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rage+Extractor) deck earlier this year. I was too enamored with using [Tainted Sigil](https://web.archive.org/web/20111208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tainted+Sigil) for some reason. Here's a better try.
 
@@ -315,7 +315,7 @@ Sadly, I botched my first attempt at a [Rage Extractor](https://web.archive.org/
 </section>
 
   
-![](http://media.wizards.com/images/magic/daily/ftl/ftl172_07b.jpg)  
+![](https://i.ormos.uk/9f/63/9f638524a1a5339cb57a222ab318181fe6dd5fd96006ee79441c684f2a19b7e4.jpg)
 
 Boom. I wasn't prepared for this release, and as its creative density exploded all around me, I reveled in the abstraction of **Magic** as I once knew it. Designing for core sets is one thing, but for over-the-top multiplayer products!? This set explored different ways to ponder and play **Magic**, and with next year's *Planechase* update looking to follow in its footsteps, I'd say this is one of the most important releases ever.
 
@@ -388,7 +388,7 @@ Boom. I wasn't prepared for this release, and as its creative density exploded a
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Animar%2C+Soul+of+Elements)](https://web.archive.org/web/20111208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animar%2C+Soul+of+Elements)
 
   
-![](http://media.wizards.com/images/magic/daily/ftl/ftl172_06.jpg)  
+![](https://i.ormos.uk/36/0b/360b177230353341a98236415368b04b95f91b7f705a8777f2e7878bdaf19196.jpg)
 
 I can't ignore Riku's presence any longer, and I knew I wanted a Commander deck for this slot after basically ignoring the format all year. Relentless maniac Darth Parallax sent me this list, and it's wacky-tastic.
 
@@ -689,7 +689,7 @@ The trumpeted recent shift in design ideology led directly to *Innistrad*, the s
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Laboratory+Maniac)](https://web.archive.org/web/20111208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Laboratory+Maniac)
 
   
-![](http://media.wizards.com/images/magic/daily/ftl/ftl172_03a.jpg)![](http://media.wizards.com/images/magic/daily/ftl/ftl172_03b.jpg)
+![](https://i.ormos.uk/87/2a/872aa847745e3c9b787164ac07c7949cf5cf0b9e2aa2360d47bea37ab759246b.jpg)![](https://i.ormos.uk/fb/e5/fbe5c6f964f683b01773e15d26a93cc7a123a2de952704d21a49d0718e695f0a.jpg)
 
 There are many ways to enable a win with [Laboratory Maniac](https://web.archive.org/web/20111208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Laboratory+Maniac), and readers have been kindly sharing them with me. The Mirror-Mad Maniac deck is well known, but what about Lab Spoils? I'll let Ryan M. take over from here.
 
@@ -754,11 +754,11 @@ There are many ways to enable a win with [Laboratory Maniac](https://web.archive
 </section>
 
   
-![](http://media.wizards.com/images/magic/daily/ftl/ftl172_02.jpg)  
+![](https://i.ormos.uk/3a/4d/3a4d66dc5e8f59ac4fcd7b83894da858da975c80a2a04d884e5c1091b3221609.jpg)
 
 While *New Phyrexia* makes a strong case, I've got give it to ***Magic: The Gathering** Commander* for being an unprecedented leap into abstract realms.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl172_01.jpg)  
+![](https://i.ormos.uk/33/a4/33a41f0e1f4bc3b677d693c86eb9ea3549d39b2fc9d2b603d8884e637725a5fe.jpg)
 
 The contenders are: [proliferate](https://web.archive.org/web/20111208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;text=+%5Bproliferate%5D), [infect](https://web.archive.org/web/20111208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;text=+%5Binfect%5Damp;format=%7C%5B%22Standard%22%5D), [battle cry](https://web.archive.org/web/20111208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;text=+%5Bbattle%5D+%5Bcry%5Damp;block=%7C%5B%22Scars+of+Mirrodin%22%5D), [living weapon](https://web.archive.org/web/20111208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;text=+%5Bliving%5D+%5Bweapon%5D), [Phyrexian mana](https://web.archive.org/web/20111208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;text=+%5B%22can%20be%20paid%20with%22%5Damp;set=%5B%22New%20Phyrexia%22%5D), [join forces](https://web.archive.org/web/20111208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;text=+%5Bjoin%5D+%5Bforces%5D), [morbid](https://web.archive.org/web/20111208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;text=+%5Bmorbid%5D), and [transform](https://web.archive.org/web/20111208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?sort=cn+amp;output=spoileramp;method=visualamp;action=advancedamp;text=%20%5Btransform%5Damp;name=%20!%5Bmoonmist%5D). All of these are cool enough, but in my mind, there's one clear winner: **proliferate.**
 

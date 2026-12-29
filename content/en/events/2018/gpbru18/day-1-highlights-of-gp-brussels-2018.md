@@ -112,7 +112,7 @@ A decade ago, there were multiple Belgian players at every Pro Tour. Among them 
 
 But after Belgium finished second in the 2016 World *Magic* Cup, it all changed. The finish acted as a major motivational boost, and by now three members of that 2016 National Team had reached Gold: Peter Vieren, Pascal Vieren, and Branco Neirynck. While Peter Vieren did not have a great season, Pascal Vieren made the semifinals of Pro Tour *Rivals of Ixalan* earlier this year, and Branco Neirynck was coming off a Top 4 finish at Pro Tour 25th Anniversary.
 
-![](http://media.wizards.com/2018/events/gpbru18/Belgian-Team.jpg)
+![](https://i.ormos.uk/38/19/38193372b15fe53ee7c4674908a4c6aed7db987dd2225acbaa0038aff1c38f14.jpg)
 
 The triumphant team of Thomas van der Paelt, Christophe Gregoir, and Branco Neirynck (pictured above, left to right) had an amazing run at last weekend's Pro Tour, despite starting with an inauspicious 0-2 record. As they told me, they won 2-1 pretty much every round, so they were lucky to spread their losses perfectly. A particularly memorable moment for them was winning a Humans mirror from 1 life in a horrible spot with their singleton [Riders of Gavony](https://web.archive.org/web/20180811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riders+of+Gavony) from the sideboard. It exemplified how close all of their matches were, and all things considered it was an "insane weekend" and an "amazing experience."
 
@@ -134,7 +134,7 @@ One stands out in particular. In a control mirror shown on the twitch.tv/magic c
 
 # Eight 8-0 Players in the Lead
 
-![](http://media.wizards.com/2018/events/gpbru18/8-0-players.jpg)
+![](https://i.ormos.uk/ac/e4/ace47ec80b15879a0408d4704e7d0d05885407706a5a33f43ce6b3a8d3170ade.jpg)
 
 Eight players reached the end of Day 1 with undefeated 8-0 records. Congratulations to Craig Barnes, Pascal Vieren, Socrates Rozakeas, Oliver Suters, Thijs van Maaren, Thomas Mechin, Marios Angelopoulos, and Alexander Gordon-Brown (pictured above, left to right)!
 

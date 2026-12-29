@@ -115,7 +115,7 @@ Battlefields full of creatures were the norm between these decks. After a pause,
 
 [Conclave Tribunal](https://web.archive.org/web/20181111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conclave+Tribunal) removed the Marshal before Elenbogen attacked. It put Scott-Vargas down to 1 life and one [Healer's Hawk](https://web.archive.org/web/20181111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Healer%27s+Hawk). After drawing one last card, he too made the call to concede to the superior forces in a game.
 
-![](http://media.wizards.com/2018/events/ptgrn/PT2GRN-20181111-693.jpg)
+![](https://i.ormos.uk/20/f0/20f08da43e2351b5814a9b1edcf6bacfb225971fd42d4167f866b5cee27c274a.jpg)
 
 Game 3 found Scott-Vargas with an early [Healer's Hawk](https://web.archive.org/web/20181111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Healer%27s+Hawk) and [Ajani's Pridemate](https://web.archive.org/web/20181111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%27s+Pridemate), which was a quick-to-grow problem for Elenbogen. Another Pridemate followed by [Leonin Vanguard](https://web.archive.org/web/20181111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Vanguard) added to Elenbogen's issues. It was exactly the kind of start Scott-Vargas tested for.
 

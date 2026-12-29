@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/Kusemono_Team.jpg)
+![](https://i.ormos.uk/a8/ba/a8ba6a6bdf45547c3612de1b88b1bb5823b08681034c970c1abbf95235550b51.jpg)
 
 Headlined by Pro Tour Hall of Famer Shuhei Nakamura, Kusemono features multiple Japanese heavy hitters to showcase one of many powerful teams based out of the country.
 

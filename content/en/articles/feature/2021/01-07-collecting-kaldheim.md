@@ -163,7 +163,7 @@ Sagas already have a custom vertical frame and art and therefore won't be availa
 
 # Collector Booster Contents
 
-![Collector Booster Contents](https://media.wizards.com/2020/images/daily/KHM_Collector-Booster-Breakdown_16x9_EN.jpg)
+![Collector Booster Contents](https://i.ormos.uk/cc/eb/cceb5acc4f3dc51d48a5d7692328b195802681036459c3805c721ca057b08ad5.jpg)
 
 The *Kaldheim* Collector Booster features 11 traditional foil cards (and a double-sided foil token in addition), 5 special alternate-frame cards, and a combination of 5 rares/mythic rares. Let's take a closer look at the breakout of each Collector Booster in addition to the 5 foil commons/common snow dual lands and 2 foil uncommons found inside.
 
@@ -217,7 +217,7 @@ Plus, this special card treatment will be available via entry into an upcoming A
 
 Best of all, you will be granted *Kaldheim* snow and regular basic lands after *Kaldheim* releases on *MTG Arena* on January 28.
 
-![Realmwalker](https://media.wizards.com/2020/images/daily/cardart_KHM_Realmwalker.jpg)
+![Realmwalker](https://i.ormos.uk/d9/02/d902d6a30721c8701ca6978cba6000512fdf2c5e7e31f5cb70bc1cd2dcb9d639.jpg)
 
 Realmwalker | Art by: [Zack Stella](https://web.archive.org/web/20210107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Zack%20Stella%22%5D)
 

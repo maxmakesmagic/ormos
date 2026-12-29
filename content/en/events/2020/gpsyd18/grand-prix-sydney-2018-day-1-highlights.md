@@ -62,7 +62,7 @@ There was plenty to do here today, between the side events and artist signings w
 
 Patty first came to our attention when he finished 2nd at Grand Prix Melbourne in 2014, and has frequently been seen around the top tables since then. Once Patty got to jotting down his thoughts on the format, he decided to whip them together into an article published a few days ago on the popular Australia *Magic* humour website he's a frequent contributor for – GasMTG. I've picked through it for the tl;dr here. 
 
-![](http://media.wizards.com/2018/events/gpsyd18/D1_Robertson.jpg)  
+![](https://i.ormos.uk/24/38/2438c320648e2836abd4ec41fb4feeff9bf8dda8f746ca3a9f23936587d3b46b.jpg)\
 *Chester Swords, Patty Robertson, and Joseph Sclauzero have teamed together this weekend.* 
 
 Unlike other older non-rotating formats, Modern doesn't have [Force of Will](https://web.archive.org/web/20180414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) to keep some of the more explosive strategies in line, so it's a format that rewards being proactive rather than reactive. Linear strategies like Uldrazi-Tron, Storm, and Dredge that largely ignore their opponent tend to define the format. Aggressive decks try to be faster than the linear strategies, either by disrupting their progress, the way Humans and Death's Shadow can, or by being too difficult to interact with, like Affinity, Hollow One, and Boggles.
@@ -101,7 +101,7 @@ The obvious advantage in a team format is that three heads on a difficult decisi
 
 You have the most context in the match you're playing. Asking "what should I do here?" demands your teammate take in everything they see on the board and in your hand and evaluate the situation from scratch, which could be a drain on the memory they're devoting to their own game. The team discussed which questions were productive and which weren't.
 
-![](http://media.wizards.com/2018/events/gpsyd18/D1_Wilks.jpg)  
+![](https://i.ormos.uk/34/8e/348e84862ed2682aa8751c1d06826af3803c70f9016f6bdf7ef5d9bfc8d8fd3c.jpg)\
 *GP Sydney 2017 Winners: Ivan Schroder, Jim Wilks, and Simon Lunabury.* 
 
 For example, in Team Unified Modern, you might be facing a deck that one of your teammates is also playing. Asking that teammate what they think your opponent is most likely to sideboard is drawing on the kind of information your teammate is already carrying around with them for the day and much less of a distraction. In a team draft, you could ask your teammate if they happened to see any cards in the draft that your opponent might be able to play with their available mana this turn, or just as a sanity check on whether you might be walking into an obvious trap in the format you hadn't thought of.
@@ -128,7 +128,7 @@ By the time we reached Round 7 of 8 today, there were 56 teams left in contentio
 
 Teams continued to fall as we entered Round 8. The last two undefeated teams took their seats at table 1: Chester Swords, Patty Robertson, and Joseph Sclauzero vs Jonathan Venturi, Benny Yau, and Mathieu Beaujard.
 
-![](http://media.wizards.com/2018/events/gpsyd18/D1_TopTables.jpg)  
+![](https://i.ormos.uk/94/a8/94a801c8045bdc40c64786113c554594f63a5a0ddf8f76057e7b0a01b8648e42.jpg)\
 *Round 8, Table 1: Beaujard, Yau, and Venturi with their backs to the camera, Sclauzero, Robertson, and Swords across from them.* 
 
 It wasn't terribly long before Venturi, Yau, and Beaujard were all up a game, but it was Robertson who was the first to equalise at 1-1, taking his Hollow One deck to Game 3 against Yau's Dredge deck. Beaujard was the first to put a W on the board for his team, defeating Sclauzro in the Humans mirror, but Robertson again evened up the overall score beating Yau, and it was down to Venturi's Titanshift vs Swords with Mono-Green Tron.
@@ -147,7 +147,7 @@ Oh I'm terribly sorry, my mistake, it's going to be intense! I was going to say,
 
 # Day 1 Undefeated Profiles
 
-![](http://media.wizards.com/2018/events/gpsyd18/D1_Sydney_Undefeated.jpg)
+![](https://i.ormos.uk/a8/c2/a8c2cff0aa631b03d842e308363135029da930304128b2b126207f46a2ef04da.jpg)
 
 *Benny Yau,* *Mathieu Beaujard, and* *Jonathan Venturi are the last remaining undefeated team at the end of Day 1.* 
 

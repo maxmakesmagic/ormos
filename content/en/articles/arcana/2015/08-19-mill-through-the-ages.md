@@ -70,7 +70,7 @@ render_recovery:
 ---
 *"More than one mage was driven insane by the sound of the [Millstone](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Millstone) relentlessly grinding away."*
 
-![](http://media.wizards.com/2015/images/daily/cardart_ANT_Millstone.jpg)
+![](https://i.ormos.uk/20/30/2030b79309f79a142ea0ba9122fc40891cbed7d5acc5c3ba00dab871fbb0afba.jpg)
 
 [Millstone](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=1012) | Art by [Kaja Foglio](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Kaja+Foglio%22%5D)
 

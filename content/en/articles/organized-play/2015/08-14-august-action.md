@@ -82,11 +82,11 @@ Saturday, August 22, features two of the main events, with the World *Magic* Cup
 
 The second Saturday event is the Legacy Championship, which also starts at 9 a.m. Eastern. All players who compete in the Legacy Championship will receive one of these bad boys:
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150814eternal_mat.png)
+![](https://i.ormos.uk/b8/ed/b8ed86d61624e3ff9da3cbf8069ae89025293bdb6d529f3fc4b7bc30ffc785a3.png)
 
 On Sunday, while the WMCQ Top 8 battles it out for a World *Magic* Cup Qualifier slot, the Vintage Championship will be taking place, featuring some of *Magic*'s most powerful decks in action. Everyone who participates in the Vintage Championship gets an event-exclusive playmat featuring one of *Magic*'s most infamous lands:
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150814academy_mat.png)
+![](https://i.ormos.uk/3d/88/3d8889870cb495b5c431163660c7eef0166fd0e4245f99a990181547921b8247.png)
 
 Participants in either event also receive an Ultra PRO nine-pocket trade binder with the art for [Deathrite Shaman](https://web.archive.org/web/20150814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) on the front, and the art for [Tolarian Academy](https://web.archive.org/web/20150814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Academy) on the back.
 
@@ -106,11 +106,11 @@ Taking place alongside the World Championship are two Grand Prix as well: one in
 
 Grand Prix Prague's main event is Standard Constructed, and all participants will receive the following event-exclusive playmat:
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150814prague_mat.png)
+![](https://i.ormos.uk/d8/c8/d8c87f430a24d170b06ddc8ea02a15cfaa282118b7216fcee37f97a004910706.png)
 
 Meanwhile, Grand Prix Santiago will be *Magic Origins* Limited, and everyone who pre-registered before July 31 will receive this event-exclusive playmat:
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150814santiago_mat.png)
+![](https://i.ormos.uk/34/29/342932a0470106dbf2cc05e478d77a2f86fc9845484e524c9d4979f3bb00aeef.png)
 
 While the World Championship is going on, you can still check out text coverage from both Grand Prix throughout the weekend.
 
@@ -146,7 +146,7 @@ While the World Championship is going on, you can still check out text coverage 
 
 This weekend has some big variety at the Grand Prix level, with some Standard as well as Team Limited action taking place on different continents and channels.
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-London-Black%202.png)
+![](https://i.ormos.uk/90/23/902317f56b0b95b3d642afa5bd5eb13ead763fe19ab6c5546e70bad354bc2df7.png)
 
 First up is Grand Prix London, which continues the dive into the post-*Magic Origins* Standard format following the shaping of Standard at the Pro Tour and the adjustments that followed last weekend at Grand Prix San Diego.
 
@@ -154,7 +154,7 @@ Will [Sphinx's Tutelage](https://web.archive.org/web/20150814000000/http://gathe
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Detroit-Black%202.png)
+![](https://i.ormos.uk/20/02/2002c2e94d508f69565b50057b7e951d393335f976b781f81ac4b55c83bd3266.png)
 
 While Europe dives into Standard, North America will be showcasing Team Limited at Grand Prix Detroit as teams of three test themselves in *Magic Origins* Team Sealed and—if the weekend goes well—Team Booster Draft in the Top 4. Which superstar team will rise above the rest?
 
@@ -162,7 +162,7 @@ Join Marshall Sutcliffe, Kenji Egashira, Jacob Van Lunen, Rashad Miller, Rich Ca
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150814_ssl_week2.png)
+![](https://i.ormos.uk/2d/7a/2d7add3648734a991789028148054f62968c5a502bef40205c3fa4f0441fdf40.png)
 
 The dust has settled, Week 1 of the Standard Super League is in the books, and the three pods are heating up. In the Brewers group, Josh Utter-Leyton and Gerard Fabiano started off with wins. In the Group of Death, Paul Rietzl overcame Owen Turtenwald, while Brad Nelson defeated Samuel Black. And finally, in the Streamers group, Paul Cheon was crowned supreme Cheon over Kenji Egashira, while Gaby Spartz put a checkmark next to Team Viper with a win over Marshall Sutcliffe.
 

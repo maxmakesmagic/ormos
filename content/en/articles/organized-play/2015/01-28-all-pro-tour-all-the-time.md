@@ -92,7 +92,7 @@ render_recovery:
 
 Pro Tour *Fate Reforged* fast approaches. The first Pro Tour of 2015 will not only test competitors in their knowledge of a new Draft format, featuring one pack of *Fate Reforged* followed by two packs of *Khans of Tarkir*, but it will also test their deck-tuning and playing skills in a brand-new Modern Constructed format.
 
-![](http://media.wizards.com/2015/images/daily/LOGO_ProTour_FRF.png)
+![](https://i.ormos.uk/1b/47/1b47670fe7666cb606e16fe51287042dc7cc493bc6e61f3e5ce20eddd42b7048.png)
 
 Whether you're playing in the Pro Tour or watching it from home, there's some key stuff you'll want to know going into next week's three days of epic games and legendary faces.
 
@@ -118,11 +118,11 @@ If you're not playing, no worries, because you're also invited to attend! We'll 
 
 In addition to that, Pro Tour *Fate Reforged* is your chance to get a couple of sweet exclusives for purchase, such as this playmat featuring the alternative art of [Ugin, the Spirit Dragon](https://web.archive.org/web/20150128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon)!
 
-![](http://media.wizards.com/2015/images/daily/OP20150128_ptfrf_playmat.jpg)
+![](https://i.ormos.uk/b8/1f/b81f6d90170a431338a74e35a2a056a9cb1b0b7646b392e05e3625c882b65a61.jpg)
 
 If you're more fond of things that show off your utter contempt for Ugin, then you may be more interested in the exclusive Funko POP! figure of Nicol Bolas instead.
 
-![](http://media.wizards.com/2015/images/daily/OP20150128_nicolbolasPOP.jpg)
+![](https://i.ormos.uk/4a/81/4a817b72ebc5a24718eaf9724b4ba1c7a603b523577e713f65e64f9263e94f9d.jpg)
 
 That T-shirt Nicol Bolas is standing on is also up for grabs as well.
 
@@ -136,7 +136,7 @@ The Pro Tour coverage video crew features Rich Hagon, Brian-David Marshall, Rand
 
 Pro Tour *Fate Reforged* will also be the premiere show for the newest member of our video commentary team: Ian Duke.
 
-![](http://media.wizards.com/2015/images/daily/OP20150128_IanDuke.JPG)
+![](https://i.ormos.uk/b7/98/b798f4c3e661e49699c186342c49a1055a9845dc84f86132ec5547b38d5d9467.jpg)
 
 > "Before I joined Wizards \[of the Coast\], competitive *Magic* was a huge part of my life. I'm excited to be a part of the coverage team and help bring the tournament experience to a wider *Magic* audience."
 
@@ -160,7 +160,7 @@ Last weekend featured something special: the 2015 Super Sunday Series Championsh
 
 In this special invitation-only event, the players competed across three different formats, with a Standard Constructed Top 8 to determine the winner. The finals pitted Denmark's Oscar Christensen against Argentina's Luis Salvatto, and through three games, it was Salvatto's [Outpost Siege](https://web.archive.org/web/20150128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outpost+Siege) representing Dragons and then Khans in his two wins that ultimately led to the Argentinian's victory.
 
-![](http://media.wizards.com/2015/images/daily/OP20150128_LuisSalvatto.jpg)
+![](https://i.ormos.uk/4d/36/4d36ce65eaeb787896b79b3407092453aea4439cfb735ba7461f02830498edd4.jpg)
 
 *2015 Super Sunday Series Champion Luis Salvatto*
 

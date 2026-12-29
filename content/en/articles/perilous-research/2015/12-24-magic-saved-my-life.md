@@ -76,7 +76,7 @@ render_recovery: []
 
 > *I started playing* Magic *when I was nine-years-old. At this point, I've recounted how I learned the game ad nauseam. Like many others, I've taken breaks from the game.* Magic *has been a guiding force for good in my life. I've been lost whenever I've strayed from the game, but* Magic *seems to find me in the darkest of places and lift me up and out of them. Today, I'd like to tell my real origin story.*
 
-![](http://media.wizards.com/2015/images/daily/cardart_RestorationAngel.jpg)
+![](https://i.ormos.uk/07/b6/07b643293fb5ca4416e5d68170a38cf41eba235f789f3d77b788d6dc817bba69.jpg)
 
 Art by [Johannes Voss](https://web.archive.org/web/20151224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Johannes%20Voss%22%5D)
 

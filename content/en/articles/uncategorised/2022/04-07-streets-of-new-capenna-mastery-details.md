@@ -75,7 +75,7 @@ render_recovery: []
 
 # *Streets of New Capenna* Mastery Pass
 
-![MTG Arena Set Mastery for Streets of New Capenna showing card sleeves, gold, gems, and Ob Nixilis](https://media.wizards.com/2022/images/daily/wr7he4k3kaa.png)
+![MTG Arena Set Mastery for Streets of New Capenna showing card sleeves, gold, gems, and Ob Nixilis](https://i.ormos.uk/4e/bf/4ebf5a58fbc5a3056d66a7faf909dfb7e39cf045c789402dad92c7d744c30c55.png)
 
 ## Avatars
 

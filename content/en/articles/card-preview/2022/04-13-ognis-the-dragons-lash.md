@@ -82,7 +82,7 @@ The [*Streets of New Capenna*](https://web.archive.org/web/20220413000000/https:
 
 Ognis embodies what hard work for the family earns *from* the family.
 
-![Ognis, the Dragon's Lash](https://media.wizards.com/2022/images/daily/bs63CW0GVt.jpg)
+![Ognis, the Dragon's Lash](https://i.ormos.uk/d7/70/d770df1f383b91eaf590417befe7be5f012844edbbc798b3fcf488cb6a740513.jpg)
 
 Ognis, the Dragon's Lash | Art by: [Andreas Zafiratos](https://web.archive.org/web/20220413000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Andreas%20Zafiratos%22%5D)
 

@@ -78,7 +78,7 @@ render_recovery:
 ---
 It's *Magic* Origins Story Week where all of us on the website are sharing our *Magic* origin stories with all of you. One small problem for me personally was I've already written my *Magic* origins story during our last Origins Story Week. That week was about *Magic*'s origin but as I wrote the feature story about the game's origin, I wrote my column about my *Magic* origin. It was called "[Once Upon a Time](/en/articles/makingmagic/2009/05-28-once-upon-a-time)." For today, I decided to tell my *Magic* origin story again but this time talk about it in a slightly different way than I did last time. I'll hit a few points from "Once Upon a Time" but I'm deviating from it, so for the fuller picture I'd also read it as well.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ScrollofOrigins.jpg)
+![](https://i.ormos.uk/d4/62/d4629a644abff8d4e09ebcc66a370a79fcc3bb33e80e51cd3102f73c1bda0b48.jpg)
 
 [Scroll of Origins](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scroll+of+Origins) | Art by [Dany Orizio](https://web.archive.org/web/20150601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dany%20Orizio%22%5d)
 
@@ -94,7 +94,7 @@ From my dad I got a love of games. My dad has been a lifelong gamer and he intro
 
 I was intellectually two years ahead but physically and emotionally two years behind. I was the smallest boy in my class and an easy target for bullying. My elementary and middle school years were rough, but I had a very supportive family and focused my attention on my passions: writing and games. In high school, I managed to get a better sense of who I was and avoided a lot of my younger angst. I spent most my extracurricular time doing theater and working on the school newspaper. I also became more and more interested in pop culture. (For a glimpse of my trials and tribulations with girls during high school and after, read my column "[Topical Blend #1: To Err Is Human](https://web.archive.org/web/20150601000000/http://magic.wizards.com/en/articles/archive/making-magic/topical-blend-1-%E2%80%93-err-human-2005-03-07)".)
 
-![](http://media.wizards.com/2015/images/daily/cardart_WorldlyTutor.jpg)
+![](https://i.ormos.uk/03/36/03366928aa7d0bda20092fbf1c0b7c4c26a20758138efec9a4e75092a4468dae.jpg)
 
 [Worldly Tutor](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldly+Tutor) | Art by [David O'Connor](https://web.archive.org/web/20150601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22David%20O%27Connor%22%5d)
 
@@ -112,7 +112,7 @@ I walked away from college with a few things. From my school, I got a BS in comm
 
 The last thing I got from college was a direction for my life. I had always been a huge fan of television. It was a medium that allowed you to tell many stories stretched over a long period of time and that, as a writer, intrigued me. I decided I wanted to create television shows which meant that I needed to move to Los Angeles. (To see some of the life lessons I learned at college among other places, see [part 1](https://web.archive.org/web/20150601000000/http://magic.wizards.com/en/articles/archive/making-magic/life-lessons-part-i-2006-02-20) & [part 2](https://web.archive.org/web/20150601000000/http://magic.wizards.com/en/articles/archive/making-magic/life-lessons-part-ii-2006-03-06).)
 
-![](http://media.wizards.com/2015/images/daily/cardart_ThespiansStage.jpg)
+![](https://i.ormos.uk/5b/f5/5bf52427b95862e827a743ffa9f95f1ebef52739c27a53bbb162c8ae70dbea3b.jpg)
 
 [Thespian's Stage](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thespian%27s+Stage) | Art by [John Avon](https://web.archive.org/web/20150601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22John%20Avon%22%5d)
 
@@ -132,7 +132,7 @@ I had a number of interviews and sit-down chats. I also had a number of pitches 
 
 The job ended up being a bit more chaotic than I had hoped and my option wasn't picked up (aka I was let go). Talia then decided she didn't want to be an agent anymore, so I was passed to the agent she worked for named Marcie (who, interestingly, many years later would go to jail for embezzlement), who passed me on to a man named Doug. He was later fired, and I was passed along to a woman whose name I can't even remember. All I do remember is she wanted nothing to do with me and wouldn't return my calls. Interestingly, this career downslide would push me to a whole different career. (For more on my time on "Roseanne", read [my three-part article](/en/articles/makingmagic/2011/12-26-a-roseanne-by-any-other-name).)
 
-![](http://media.wizards.com/2015/images/daily/cardart_IndomitableArchangel.jpg)
+![](https://i.ormos.uk/95/90/959079956715307ddd41f30570e85f87e10d0706ecfd6e1e0f6950ac9481174a.jpg)
 
 [Indomitable Archangel](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Indomitable+Archangel) | Art by [Allen Williams](https://web.archive.org/web/20150601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Allen%20Williams%22%5d)
 
@@ -152,7 +152,7 @@ In addition to *Magic*, I started dabbling in game design. I had always loved ga
 
 My big first *Magic* break came when I purchased the first *Duelist* magazine (a magazine about *Magic* published by Wizards) and found it lacking in content for more advanced players. To solve this problem, I came up with the idea for a puzzle column where players were put mid-game and had to solve a game state much like a chess puzzle. I met a Wizards employee named Steve Bishop at a local game convention and he offered to deliver my letter with samples of my puzzle column to Kathyrn Haines, the editor-in-chief of *The Duelist*. Kathryn loved the puzzle column and, before I knew it, "*Magic*: The Puzzling" was one of the most popular features in the magazine.
 
-![](http://media.wizards.com/2015/images/daily/cardart_MeditationPuzzle.jpg)
+![](https://i.ormos.uk/d4/db/d4db473c68e52b60485acae1cd08612d0be2defc2bd78039658a95d8c1b38ce7.jpg)
 
 [Meditation Puzzle](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meditation+Puzzle) | Art by [Mark Winters](https://web.archive.org/web/20150601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mark%20Winters%22%5d)
 
@@ -176,7 +176,7 @@ The freelancing involved numerous trips. I was flown to Philadelphia for the 199
 
 It was during one of my trips to Renton that a big idea hit me. I had chosen to make writing my career choice, but what if I chose games instead? My Hollywood career thus far had shown me the fickleness of the industry. I had really enjoyed all my work with *Magic*. What if instead of a hobby, I made it my career? Later that day I was talking to Mike Davis, the then-VP of R&D, when I said the fateful words "I'd be willing to move to Seattle." Mike's response, "When could you start?" (For more on my road to employment at Wizards, read my column "[How to Get Your Dream Job](/en/articles/makingmagic/2012/06-04-how-to-get-your-dream-job)".)
 
-![](http://media.wizards.com/2015/images/daily/cardart_AngelicDestiny.jpg)
+![](https://i.ormos.uk/72/dc/72dc053df342fc66f98c35a5e58c3fc3ab4d6762cf68625473e5f83f713e6381.jpg)
 
 [Angelic Destiny](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Destiny) | Art by [Jana Schirmer & Johannes Voss](https://web.archive.org/web/20150601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jana+Schirmer+%26+Johannes+Voss%22%5d)
 

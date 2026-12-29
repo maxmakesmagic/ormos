@@ -66,7 +66,7 @@ Paul "Paul" Cheon is one of *Magic*'s most beloved streamers. The hardworking fa
 
 Matej "Big Z" Zatlkaj is a man who has made a hard decision: To step away from the Pro Tour. [Fear](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fear) not, Z Fans, he will remain a fixture on the European Grand Prix Coverage team. For this, his swan song, he has followed the lead of his Team EUreka teammates and is playing their Red-Green Ramp deck that relies on the power of [Pyromancer's Goggles](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer%27s+Goggles).
 
-![](http://media.wizards.com/2016/events/ptsoi/r4_cheon_zatlkjaj.jpg)  
+![](https://i.ormos.uk/49/93/49936ccbc4380d4aed51ea0d6ba18127b72e243b9486d6b72a8b78f120598297.jpg)\
 *Having escaped the draft rounds at 2-1, both Paul Cheon and Matej Zatlkaj are looking for a good start to the Standard portion of the day.*
 
 # The Games
@@ -81,7 +81,7 @@ Zaltkaj tapped his Goggles, and played [Magmatic Insight](https://web.archive.or
 
 The follow-up was even more brutal: [World Breaker](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=World+Breaker), triggering [Kozilek's Return](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Return) to sweep the board and destroy Cheon's [Westvale Abbey](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Westvale+Abbey). Cheon's anemic end step [Collected Company](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) (getting only [Blisterpod](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blisterpod)) added insult to injury.
 
-![](http://media.wizards.com/2016/events/ptsoi/r4_zatlkaj.jpg)  
+![](https://i.ormos.uk/f8/b6/f8b65994889da3621d329220076e66f94da95b066aaf1562aa9096af546ae871.jpg)\
 *Zatlkaj's deck knows how to ramp up the card advantage thanks to his [Pyromancer's Goggles](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer%27s+Goggles).*
 
 Cheon brought out [Nantuko Husk](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk) and [Catacomb Sifter](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catacomb+Sifter). Zatlkaj dropped the hammer with a second [World Breaker](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=World+Breaker), triggering his second [Kozilek's Return](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Return), and destroying another of Cheon's lands. In response, Cheon sacrificed his Sifter and its token to make his Husk a 6/6. He went to resolve the [Kozilek's Return](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Return) trigger and put his [Blisterpod](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blisterpod) in his graveyard, but Zatlkaj backed him up, saying that he was choosing not to exile the Return. Cheon picked up the Return and read it.
@@ -98,7 +98,7 @@ In the second game, Cheon's early [Zulaport Cutthroat](https://web.archive.org/w
 
 Cheon untapped and played [Transgress the Mind](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transgress+the+Mind). Zatlkaj turned over a hand of [Kozilek's Return](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Return), [Tormenting Voice](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormenting+Voice), [World Breaker](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=World+Breaker) and [Chandra, Flamecaller](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Flamecaller). Cheon snatched away the removal spell, then summoned a replacement [Nantuko Husk](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk) and brought back his Cutthroat with Liliana. It was a commanding position.
 
-![](http://media.wizards.com/2016/events/ptsoi/r4_cheon.jpg)  
+![](https://i.ormos.uk/e7/d9/e7d999ccbd665c92e8d01e9865c2d90ed758681f2004456dd3938d019bcba895.jpg)\
 *Cheon has leaned on his teammates for this Pro Tour, as he balances his life as a Magic player alongside his life as a father of two sons.*
 
 Zatlkaj went looking with [Tormenting Voice](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormenting+Voice), pitching [World Breaker](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=World+Breaker), but had no follow-up play. Cheon hit for 5, and passed without activating Liliana.

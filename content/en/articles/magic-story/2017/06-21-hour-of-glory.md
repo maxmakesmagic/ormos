@@ -92,7 +92,7 @@ render_recovery: []
 
 * * *
 
-![Art by Richard Wright](http://media.wizards.com/2017/images/daily/c4rd4r7_HK9QaCM4fa.jpg)
+![Art by Richard Wright](https://i.ormos.uk/f9/08/f908b2007c9e77fc1d0e0940cd59f679c6eb51e16f35facde4ff5e23afdd8f8a.jpg)
 
 Art by [Richard Wright](https://web.archive.org/web/20170621000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Richard+Wright%22%5d)
 
@@ -106,7 +106,7 @@ What he found, however, was not what he expected.
 
 As he joined his sister Hazoret at the banks of the Luxa, Rhonas felt an uncharacteristic chill permeate his scales. Demonic magic clung heavy in the air, humid and thick, while the copper smell of blood saturated all. Rhonas gazed at the water turned red, then toward the other gods as they arrived. Oketra, fleet of foot, came to stand next to Hazoret. Kefnet, ever proud, floated down and landed beside Rhonas, while Bontu strode up, quiet and aloof. The five stood before the crimson shores of the Luxa, basked in the mirrored crimson light of the second sun.
 
-![Art by Christine Choi](http://media.wizards.com/2017/images/daily/c4rd4r7_oAnNH9aeQp.jpg)
+![Art by Christine Choi](https://i.ormos.uk/f2/39/f2396e76fb7c21da65d268449e37df6545ab640455454f9efad3b95916d09644.jpg)
 
 Art by [Christine Choi](https://web.archive.org/web/20170621000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Christine+Choi%22%5d)
 
@@ -122,19 +122,19 @@ Within moments, all that remained of the mighty Luxa was a few rivulets of red, 
 
 A blast of fetid air burst from the monolithic structure, and a sudden crack rang out. Rhonas watched as three of the massive statues—no, *sarcophagi*—along the side of the building cracked open, their stone facades crumbling in a cloud of dust. A blue light flashed, and three enormous figures stepped forward from their slumber, awakened by the demon's spell.
 
-![Art by Grzegorz Rutowski](http://media.wizards.com/2017/images/daily/c4rd4r7_h9WvYZskSE.jpg)
+![Art by Grzegorz Rutowski](https://i.ormos.uk/3a/0f/3a0ff048c0af904837176313b39bd27bddc4683affc3274b3cd4221ab5b53b41.jpg)
 
 Art by [Grzegorz Rutowski](https://web.archive.org/web/20170621000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Grzegorz+Rutkowski%22%5d)
 
 A wave of cries and shouts rippled from the mortals assembled at the gods' feet, while the gods recoiled at the sight and the *presence* of the towering figures. The three stood taller even than the gods themselves, their humanoid bodies ending with monstrous heads bearing the shapes of insects—one a scorpion; one a creature with a spindly, locust-like form; and one with the azure carapace of a scarab where its face should have been.
 
-![Art by Grzegorz Rutkowski](http://media.wizards.com/2017/images/daily/c4rd4r7_AauMpY84d4.jpg)
+![Art by Grzegorz Rutkowski](https://i.ormos.uk/84/0c/840c13deac87df1441489ef52e67b6b37e21bcdf5e898be8aac44a1b218324f3.jpg)
 
 Art by [Grzegorz Rutkowski](https://web.archive.org/web/20170621000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Grzegorz+Rutkowski%22%5d)
 
 There was no question in Rhonas's mind: these three were immortals. Whereas the presence of his siblings glowed like a warm flame, these gods emanated shadow, a heavy weight of darkness and despair that washed over all present, mortal and god alike.
 
-![Art by Grzegorz Rutkowski](http://media.wizards.com/2017/images/daily/c4rd4r7_6E9Of7XiAz.jpg)
+![Art by Grzegorz Rutkowski](https://i.ormos.uk/54/81/54816156791a7fa93ace9fe934ece1474bfca6ee255fa90da9e5c56c744eab8b.jpg)
 
 Art by [Grzegorz Rutkowski](https://web.archive.org/web/20170621000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Grzegorz+Rutkowski%22%5d)
 
@@ -146,7 +146,7 @@ The mortals at his feet murmured, and a few let out panicked screams as the scor
 
 The scorpion god did not respond, but turned its insectoid head toward Rhonas. Upon closer examination, the god appeared even more grotesque than Rhonas had initially thought. Its body was a coil of sinew and muscle coated by dark exoskeleton, with hands that ended in sharp claws. Its head looked like a massive scorpion *perched* on the humanoid body, its hardened carapace gilded and adorned with blue orbs that Rhonas could only assume were its eyes.
 
-![Art by Lius Lasahido](http://media.wizards.com/2017/images/daily/c4rd4r7_1ashDUlepj.jpg)
+![Art by Lius Lasahido](https://i.ormos.uk/71/aa/71aae11e5a55bc8a7199d45c60863ab76342f042468a3e727d30f35516cdc13f.jpg)
 
 Art by [Lius Lasahido](https://web.archive.org/web/20170621000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lius+Lasahido%22%5d)
 
@@ -184,7 +184,7 @@ As the two brawled, the scorpion god's movements seemed to slow. The strikes fro
 
 Rhonas pulled his staff back, and the scorpion god fell to its knees, still chittering weakly. The roar of the people reverberated in his ears and he felt a rush of relief and warmth from his fellow gods. Rhonas regarded the monstrosity brought low, then turned back toward his brothers and sisters and the gathered mortals. He opened his mouth to speak.
 
-![Rhonas the Indomitable](http://media.wizards.com/2017/images/daily/cardart_AKH_Rhonas-the-Indomitable.jpg)
+![Rhonas the Indomitable](https://i.ormos.uk/5c/20/5c20c1869e256407fd81065f12b48c397a0e522019ed9ccb6bb06dcc2ac35abe.jpg)
 
 [Rhonas the Indomitable](https://web.archive.org/web/20170621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhonas+the+Indomitable) | Art by [Chase Stone](https://web.archive.org/web/20170621000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase+Stone%22%5d)
 
@@ -240,7 +240,7 @@ That's when the four gods felt a *lurch* in the world, a pull on the very fabric
 
 With a guttural cry and final exertion, Rhonas launched his staff through the air, pushing the last of his power into the weapon.
 
-![Art by Winona Nelson](http://media.wizards.com/2017/images/daily/c4rd4r7_Gr3H4kmzlS.jpg)
+![Art by Winona Nelson](https://i.ormos.uk/99/4a/994af13fed78866cb83dae86e7d862e4522f08ef5b800bbbf2bd69ca5933f27f.jpg)
 
 Art by [Winona Nelson](https://web.archive.org/web/20170621000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Winona+Nelson%22%5d)
 
@@ -264,7 +264,7 @@ A growing buzz pulled her attention back beyond the gate.
 
 The second of the insect gods had spread its arms, and a swarm of locusts poured forth from its hands. Oketra watched in horror as the dark cloud flooded into the sky and across the Hekma—and began eating through the magical barrier.
 
-![Art by Daniel Ljunggren](http://media.wizards.com/2017/images/daily/c4rd4r7_GZW1sxefrt.jpg)
+![Art by Daniel Ljunggren](https://i.ormos.uk/ac/eb/aceba45ce2dd58be487a129c1640a6bc094eca3f4fa2482077b5583982ab6427.jpg)
 
 Art by [Daniel Ljunggren](https://web.archive.org/web/20170621000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bDaniel%5d+%5bLjunggren%5d)
 

@@ -90,7 +90,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](http://media.wizards.com/images/magic/daily/sf/sf99_ScottLarabee2.jpg)
+![](https://i.ormos.uk/43/70/43708ffcc3e57f349a8a4f6cd4018342c51170b9f4f4c269879772937ba86393.jpg)
 
 I was set up to gunsling some ***Magic** 2011* Sealed alongside the illustrious Scott Larabee, Program Manager for Organized Play—the guy in charge of making sure every part of the different levels of sanctioned **Magic** events, from the smallest of starts through to Grand Prix and Pro Tour events, are working together to make **Magic** an awesome experience. He also loves to play **Magic**.  
  Funny that.
@@ -102,7 +102,7 @@ Saturday, July 10
 I was at a temporarily empty convention hall. It would soon be filled with players but, for the moment, they were hording outside the door.
 
   
-![](http://media.wizards.com/images/magic/daily/sf/sf99_EmptyHall2.jpg)  
+![](https://i.ormos.uk/da/eb/daebe1e9333052a320d75af82d2c261d57a56b06cd775e7adcb646aa8a578dda.jpg)
 
 We cracked our six booster packs and prepared ourselves for the oncoming onslaught of hungry players. Scott and I both share a passion for [EDH](/en/articles/seriousfun/2008/11-18-general-mayhem) and had our own bevy of decks on-hand to work with in addition to our [Sealed decks](/en/articles/seriousfun/2009/12-08-sealed-for-full-flavor)—the tool by which we would be charged with defending booster packs of the new Core Set. We would face many games in both formats throughout the day.
 
@@ -295,7 +295,7 @@ Things quickly turned into an air and ground stalemate. I used [Liliana's Specte
 
 I found the 10-year-old extraordinaire Sebastian sitting down with the same white-blue deck that Jeff had.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf99_Sebastian2.jpg)  
+![](https://i.ormos.uk/8a/4a/8a4a5d466554f3a416e62cb1a8f147a97fa216b91792e9d39c6811968ebd8986.jpg)
 
 He had a turn-two [Augury Owl](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Augury+Owl) and kept the card manipulation going from there. Despite trading a few creatures while Sebastian dug ever deeper into his library, my three cost creatures start to hit home hard. He finally found a solid creature in his five-[Island](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)-backed [Harbor Serpent](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harbor+Serpent). However, my [Mind Control](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Control) ripped his big blocker away over to my side for the win.
 
@@ -303,11 +303,11 @@ He had a turn-two [Augury Owl](https://web.archive.org/web/20100713000000/https:
 
 A short lull in the action gave me a chance to check up on the EDH shenanigans going on between Scott and his opponent, Anna. Anna's [Forbid](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forbid) was making good use of her [Land Tax](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Land+Tax), keeping Scott from doing *really* awesome things. Despite the bleak outlook Scott was confident that he wasn't in serious trouble—at least not yet, anyway.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf99_AnnaEDH2.jpg)  
+![](https://i.ormos.uk/74/39/7439bbd3c77fc39fe8f396d8aed8bff6e2c44a58298086f9a527fb09bd021c74.jpg)
 
 I made a note to check back later as I picked up my first Sealed challenge of the day from David, packing a nice white-blue deck. It started off exciting with my [Clone](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone) copying his [Conundrum Sphinx](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conundrum+Sphinx), and a little [Negate](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) and [Mana Leak](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) counter battle when I tried to [Doom Blade](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) his big flyer.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf99_3cardstack.jpg)  
+![](https://i.ormos.uk/c2/ea/c2ea24a77c8495bd89b392b267e63a6597d8a8a82e640cfb88e73b1f950d1430.jpg)
 
 Despite having dropped to 12 life from his Sphinx, I nailed the guessing game twice to net a [Swamp](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) and [Island](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) to my hand while he shipped a needed land and [Ajani Goldmane](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Goldmane) (Yikes!) to the bottom of his library. Lucky me! I also immediately nailed the next guess as well: picking your basic lands seems like the strategy when they make up 40% (or more) of your deck. I rolled into victory on the backs of my [Barony Vampire](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barony+Vampire)s after trading up our big flyers. No pack for David.
 
@@ -341,7 +341,7 @@ Next up, Dorian challenged me to Sealed and brought the thunder. White-red felt 
 
 A fellow Adam of the world also sat down for the Sealed challenge. He started off strong with a [Garruk's Packleader](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%27s+Packleader), but I got a [Mind Control](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Control) on it and [Stone Golem](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Golem) made good on drawing a card for me.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf99_merfolk2.jpg)  
+![](https://i.ormos.uk/e3/a3/e3a3feeaf2f4d0c44b835c2d8e4e6a53e466a1b2fa19847fddb9445d8b1df4cf.jpg)
 
 He also had a [Merfolk Sovereign](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Sovereign) and [Scroll Thief](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scroll+Thief), which started to go to town hitting me and drawing him cards. He then dumped his hand to have a board that also included [Prodigal Pyromancer](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prodigal+Pyromancer), [Cloud Elemental](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloud+Elemental), [Garruk's Companion](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%27s+Companion), and [Greater Basilisk](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Basilisk). I tried to stabilize, and even managed to kill some of them, but the [Triskelion](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelion) he had to follow up was the final blow for me thanks to the repeated Merfolk pokes.
 
@@ -353,7 +353,7 @@ A [Sleep](https://web.archive.org/web/20100713000000/https://gatherer.wizards.co
 
 He wanted a second try so, being a good sport, I gave him one. This game was completely different as he carefully outmaneuvered me right through to the very end. With a board full of critters I knew it wouldn't be long before he tried [Sleep](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleep) to kill me. When he finally did I sprung *my* trap: [Redirect](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Redirect). You know what else besides [Mana Leak](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) and [Negate](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) counters spells?
 
-![](http://media.wizards.com/images/magic/daily/sf/sf99_LotsofDudes2.jpg)  
+![](https://i.ormos.uk/df/65/df652482194e8e79d080c09d2fdeeb56be5bec9f77a3601889192cd4da347d40.jpg)
 
 That's right, [Cancel](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel). Ouch.
 
@@ -393,7 +393,7 @@ I couldn't really attack, though, and he finally found the [Overwhelming Stamped
 
 A different Ryan came in next looking for the Limited love. [Merfolk Spy](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Spy) was his first turn play followed up by a [Sylvan Ranger](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Ranger). Nice curve. I didn't have a creature that cheap as he came in for more. I played a [Mana Leak](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) for his [Sacred Wolf](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Wolf) (Whew!) but he followed up with an [Awakener Druid](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awakener+Druid). [Wall of Frost](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Frost) was my answer as I sat at 12 life. He had a [Juggernaut](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut)—a frosty wall solution—but my [Stone Golem](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Golem) kept that in check. I tried to trade a [Barony Vampire](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barony+Vampire) for his [Juggernaut](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut), but [Giant Growth](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth) kept it around. [Quag Sickness](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quag+Sickness) killed the [Awakener Druid](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awakener+Druid) though. [Juggernaut](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut) traded with my Golem after that.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf99_risegrave2.jpg)  
+![](https://i.ormos.uk/a9/f9/a9f900e4bcd582ae942fe30fe6e9c92724140deef04a02bf4109faf2e0b19be4.jpg)
 
 [Rise from the Grave](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+from+the+Grave) brought back my Golem. [Merfolk Sovereign](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Sovereign) pumped his already unblockable Spy, increasing the speed in which it was surely killing me. My [Clone](https://web.archive.org/web/20100713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone) copied my Golem as I finally started to get a little damage in: better late than never. 
 

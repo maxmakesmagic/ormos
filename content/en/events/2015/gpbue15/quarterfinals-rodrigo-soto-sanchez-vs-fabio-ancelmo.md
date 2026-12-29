@@ -56,7 +56,7 @@ Fabio Ancelmo is celebrating his 33rd Birthday in style with his first Grand Pri
 
 His opponent, Rodrigo Soto Sanchez, is a school teacher from Santiago. Soto Sanchez won a World Magic Cup Qualifier a few years back and made it all the way to the finals of Grand Prix Santiago last year. This Top 8 proves that Soto Sanchez’s past finishes were more omen than fluke. Soto Sanchez is armed with Abzan Aggro, a deck that backs up strong removal and disruption with some of the best threats in the format.
 
-![](http://media.wizards.com/2015/events/gpbue15/qf_ancelmo.jpg)  
+![](https://i.ormos.uk/84/44/8444948a2a508fb3090000e051ef0b258d3cb1cb1ee81363fd5f669a6239c674.jpg)\
 *Fabio Ancelmo*
 
 Ancelmo got things started with [Soulfire Grand Master](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulfire+Grand+Master). Soto Sanchez tried to pull ahead with [Anafenza, the Foremost](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost), but Ancelmo had a [Thunderbreak Regent](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderbreak+Regent) to stay ahead.
@@ -69,7 +69,7 @@ The second game started a bit slower, with Ancelmo using removal spells on Soto 
 
 Once Ancelmo hit turn five he started playing [Stormbreath Dragon](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) after [Stormbreath Dragon](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon).
 
-![](http://media.wizards.com/2015/events/gpbue15/qf_sanchez.jpg)  
+![](https://i.ormos.uk/48/e5/48e5dfec47481e076ac1d4ce2f3223ca506bb2f3a77e13c6fe30badbef41381a.jpg)\
 *Rodrigo Soto Sanchez*
 
 Soto Sanchez tried to stay in the game and eventually found a removal spell for each of the dragons, but each was a turn late and his life total had already dwindled to six.

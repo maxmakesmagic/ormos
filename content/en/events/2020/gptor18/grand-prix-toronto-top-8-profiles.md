@@ -56,7 +56,7 @@ Making the elimination rounds of a tournament as large as Grand Prix Toronto –
 
 * * *
 
-![](http://media.wizards.com/2018/events/gptor18/GP_TOR18_dan.jpg)
+![](https://i.ormos.uk/a9/5c/a95c5294557192c958afc4b6ed6446ba42456971011039ff59bcb978fa3048e2.jpg)
 
 **Name:** Daniel Ward
 
@@ -140,7 +140,7 @@ Making the elimination rounds of a tournament as large as Grand Prix Toronto –
 
 * * *
 
-![](http://media.wizards.com/2018/events/gptor18/GP_TOR18_Bertrand.jpg)
+![](https://i.ormos.uk/3d/d3/3dd31ef6997fbc88bd5bda630840eaf9c0bf1c4f3d085c2ab3e052d2ad082b58.jpg)
 
 **Name:** Bertrand Joseph-Pare
 
@@ -161,7 +161,7 @@ Making the elimination rounds of a tournament as large as Grand Prix Toronto –
 
 * * *
 
-![](http://media.wizards.com/2018/events/gptor18/GP_TOR18_Pogorzhelsky.jpg)
+![](https://i.ormos.uk/59/2b/592b5130540c4c63ed22db06812b86b04e355bdc018ae7dbc7c7e6c7b02ae682.jpg)
 
 **Name:** Alessandro Pogorzhelsky
 
@@ -182,7 +182,7 @@ Making the elimination rounds of a tournament as large as Grand Prix Toronto –
 
 * * *
 
-![](http://media.wizards.com/2018/events/gptor18/GP_TOR18_Ragan.jpg)
+![](https://i.ormos.uk/da/dc/dadcd40c3f7e15a5feea6f1f1cd3654909d5a9c0985462eb8a3a68e30573d9e1.jpg)
 
 **Name:** Benjamin Ragan
 
@@ -204,7 +204,7 @@ Making the elimination rounds of a tournament as large as Grand Prix Toronto –
 
 * * *
 
-![](http://media.wizards.com/2018/events/gptor18/GP_TOR18_Dockrill.jpg)
+![](https://i.ormos.uk/ae/ad/aead6ebe9d77922879e8350001003e9abcb186722b0e9f4aacc38f6f3b930603.jpg)
 
 **Name:** Chris Dockrill
 

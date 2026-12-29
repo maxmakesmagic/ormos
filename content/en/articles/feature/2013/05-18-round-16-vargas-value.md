@@ -80,7 +80,7 @@ Luis Scott-Vargas soundly defeated fellow 2013-2014 season Platinum contender Ar
 
 Scott-Vargas used all four of his copies of [Jace, Architect of Thought](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought) in just eight turns to outdraw Lax in the first game before casting four creatures by turn five to simply overrun Lax in the second. After starting the Pro Tour 1-3, it took a dominating 11-1 set of matches after to maintain his status among the game's elite for another season.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r16_lax_lsv.jpg)  
+![](https://i.ormos.uk/ab/14/ab146c8aa51b4dff4fc022eb9aa13477965a70adc5c7ba1b8e0eee91d4a0b845.jpg)\
 *Both Ari Lax and Luis Scott-Vargas had a lot riding on this one match. But in the end, it was Scott-Vargas's massive Jace advantage that let him prevail.* 
 
  
@@ -89,7 +89,7 @@ Scott-Vargas used all four of his copies of [Jace, Architect of Thought](https:/
 
 Scott-Vargas and Lax paired off [Sin Collector](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sin+Collector)s, with Scott-Vargas winning a war between [Psychic Strike](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Strike) and [Syncopate](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate). With Lax tapped low thereafter, Scott-Vargas slipped his first [Jace, Architect of Thought](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought) into play and activated its second ability, revealing two more copies of Jace and a land. Lax chuckled a bit as he split the Jaces into one pile away from the lands. Scott-Vargas snapped the pair up.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r16_lsv.jpg)  
+![](https://i.ormos.uk/34/a3/34a3e2303830df97970b2f067a204cb7b6c4089b0e5f5e0ce71df2663c47e991.jpg)\
 *You could say that Scott-Vargas put a lot of thought into his decision to have more Jaces.* 
 
  
@@ -98,7 +98,7 @@ Over the next couple turns, Scott-Vargas churned through his Jaces, activating t
 
 "It was [Revelation](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revelation) for enough. I screwed up that game. I think if I had played the right land on turn four I could have used [Syncopate](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate)," Lax admitted, referring to his decision to play [Godless Shrine](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godless+Shrine) tapped which left him short one mana to win the initial battle over [Sin Collector](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sin+Collector). But he was upbeat. "This is the kind of mirror match I like."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r16_lax.jpg)  
+![](https://i.ormos.uk/76/06/760601ed17b600536c1335d4df605662108552424c74fd128e79e253d611abfb.jpg)\
 *Lax's last shot at Platinum was buried under the avalanche of Scott-Vargas's card advantage.* 
 
  

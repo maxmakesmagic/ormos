@@ -52,7 +52,7 @@ archive_source:
   sha256: cc6602da6f5759585736f4e3f47131a19bdd233f2a942f3a10e5cf83f707c7c6
 render_recovery: []
 ---
-![](http://media.wizards.com/2017/events/2017nateng/2017_EngNats_Day1Highlights_Hall.jpg)
+![](https://i.ormos.uk/65/43/654342bdb8975d5f40bbd45ecb0ea60868c23f1bcaff9ca0c04036fabed27ba6.jpg)
 
 390 players made their way to The Roundhouse in Derby to battle it out for a place on Team England at the World *Magic* Cup. The Roundhouse is aptly named – The main hall is round. The tables were laid out like the spokes of a wheel rather than in rows. A subtle foreshadowing of *Ixalan*, perhaps?
 
@@ -120,7 +120,7 @@ Before the tournament I asked what rivalries (friendly, of course) might be pres
 
 In Pod 8 of the first draft I saw that exact clash.
 
-![](http://media.wizards.com/2017/events/2017nateng/2017_EngNats_Day1Highlights_AxionDraft.jpg)
+![](https://i.ormos.uk/a1/ed/a1ed95ea60a26ffae20cd33de2ad99157fa0f84f497500972a118728f8c0071d.jpg)
 
 In the *Old* corner we had Quentin Martin. Martin was one of the best British players about a decade ago, with the highlight of his playing career being a PT Top 8 in Prague in 2006.
 
@@ -130,7 +130,7 @@ On paper, Pod 8 looked pretty juicy.
 
 Martin wasn't to be intimidated as he took down first Giorgio in a Round 4 feature match. He followed up with the scalp of Patel in Round 5. That left just Raoul Zimmermann to stop the marauding former pro from clean-sweeping the team.
 
-![](http://media.wizards.com/2017/events/2017nateng/2017_EngNats_Day1Highlights_QvsAxion.jpg)
+![](https://i.ormos.uk/10/64/1064951b36f8ebecd42af8aa9d4d3bba744acf3bc1772bfd61b2c7b22d330301.jpg)
 
 In a hard-fought clash, Martin finally prevailed as his [Mighty Leap](https://web.archive.org/web/20170916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mighty+Leap) trumped Zimmermann's [Sandblast](https://web.archive.org/web/20170916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandblast) on his externalized [Sinuous Striker](https://web.archive.org/web/20170916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sinuous+Striker). That left Martin with a 3-0 sweep of the pod and an undefeated 5-0-1 record at the halfway point.
 
@@ -144,7 +144,7 @@ Unfortunately for Martin, his domination of Team Axion Now was ended the followi
 
 One player who didn't need to sweat a place on the English World *Magic* Cup Team this weekend was Niels Molle. The Gold Pro had already locked up his place as team captain. That didn't mean he had nothing to play for. There was still the carrot of National Champion and the extra 3 Pro Points it gives to entice him into a good performance this weekend.
 
-![](http://media.wizards.com/2017/events/2017nateng/2017_EngNats_Day1Highlights_NielsMolleCaptain.jpg)  
+![](https://i.ormos.uk/25/1d/251dc28e39f7b8c684d60add8d43fb1541ea26c56d6d549c7890a74ac2e5fa0d.jpg)\
 *Niels Molle*
 
 Molle is formerly from the Netherlands. He spent four years in Ireland and has spent the past two years working as an IT consultant in London. He told me he used to play the old Extended format a lot back in the Netherlands, but it was only when he moved to Ireland he started to get more competitive.
@@ -159,7 +159,7 @@ If you thought that meant he'd ease up, well...
 
 From those initial 390 players, just four were left with perfect 7-0 records at the end of the first day. Let's meet them. And yes, you guessed it, one of them was:
 
-![](http://media.wizards.com/2017/events/2017nateng/2017_EngNats_Day1Highlights_7-0Molle.jpg)
+![](https://i.ormos.uk/4c/a7/4ca7722978638ffc768feb7f1a375856d3e29a213b0c9ddd98a38df9a268469e.jpg)
 
 **Name:** Niels Molle
 
@@ -187,7 +187,7 @@ U/R Spells, Green Ramp, White Aggro.
 
 * * *
 
-![](http://media.wizards.com/2017/events/2017nateng/2017_EngNats_Day1Highlights_7-0Broxup.jpg)
+![](https://i.ormos.uk/ca/3c/ca3c16f3b89195d911d66ea5afbeeebe44bb22ddc1d49de69b15d863f03f61c1.jpg)
 
 **Name:** Ross Broxup
 
@@ -215,7 +215,7 @@ Yes. 2. Day 1.
 
 * * *
 
-![](http://media.wizards.com/2017/events/2017nateng/2017_EngNats_Day1Highlights_7-0Burchett.jpg)
+![](https://i.ormos.uk/6f/5e/6f5e92120f40618b94d04f08c2ea967797b9a52e8c730dd11f2a1e47434ecdc9.jpg)
 
 **Name:** Autumn Burchett
 
@@ -243,7 +243,7 @@ U/R, then UGxx [River Hoopoe](https://web.archive.org/web/20170916000000/https:/
 
 * * *
 
-![](http://media.wizards.com/2017/events/2017nateng/2017_EngNats_Day1Highlights_7-0Ray.jpg)
+![](https://i.ormos.uk/7a/84/7a845661c8f73193f879113afead63e5815e883423f7fb485f74728105cbd5b3.jpg)
 
 **Name:** Jimmy Ray
 

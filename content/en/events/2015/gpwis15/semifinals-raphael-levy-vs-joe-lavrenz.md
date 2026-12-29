@@ -90,7 +90,7 @@ Falling to 5 life, Lavrenz needed something big to get out of the beatdown Lévy
 
 Grvoetender Druid and a 5/5 [Woodland Wanderer](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodland+Wanderer) were next from Lévy. “That guy's huge!” Lavrenz said.
 
-![](http://media.wizards.com/2015/events/gpwis15/gpmadison15_Semis-Lavrenz.jpg)  
+![](https://i.ormos.uk/37/12/37121cc2c83c5e5af04753b12230a79e7a3db0db5e142b8225c1dcbfbf7e98aa.jpg)\
 *Joe Lavrenz rarely lost the grin on his face, even when fighting to stay stabilized at 1 life.*
 
 But they faced off in stalemate thanks to [Oran-Rief Invoker](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oran-Rief+Invoker) for Lavrenz: Neither had a great attack. [Skyrider Elf](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyrider+Elf) and [Incubator Drone](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incubator+Drone) joined Lavrenz's side next, but [Dragonmaster Outcast](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonmaster+Outcast) looked to be the end.
@@ -111,7 +111,7 @@ Lavrenz's surety was short-lived. Two plains were exiled, leaving three mana and
 
 [Grovetender Druids](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grovetender+Druids), thanks to a Forest off the top, put Lévy back into the swing of things. Another Forest and [Territorial Baloth](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Territorial+Baloth) followed thereafter: Lévy had finished his recovery.
 
-![](http://media.wizards.com/2015/events/gpwis15/gpmadison15_Semis-Levy.jpg)  
+![](https://i.ormos.uk/c4/2c/c42cfe205fdd2e83aadf6b5555b7895a662233f7ccfa9b9f45d913f623ecec61.jpg)\
 *After a very tight start Lévy moved into the command position after dealing with [Bane of Bala Ged](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bane+of+Bala+Ged).*
 
 Another [Lifespring Druid](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifespring+Druid) was all Lavrenz offered and he fell to 5 life on the next attack. [Fathom Feeder](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fathom+Feeder) and [Halimar Tidecaller](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Halimar+Tidecaller) were the speedbumps he played after but weren't enough: [Infuse with the Elements](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infuse+with+the+Elements) pushed through for the final points of damage for Lévy.

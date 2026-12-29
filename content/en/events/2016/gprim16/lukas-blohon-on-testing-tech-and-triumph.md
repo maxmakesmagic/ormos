@@ -79,7 +79,7 @@ In the end, in the Top 8 playoffs, Blohon had been able to defeat three of those
 
 "So, basically, after two rounds of Standard I'm already thinking to myself, 'Eight more rounds of this?' I went 3-2 in Standard that day," said Blohon. "Then, I just didn't lose again. I really was very lucky in my matchups in the last five rounds of the Swiss. In fact, everything on that weekend went very well for me."
 
-![](http://media.wizards.com/2016/events/gprim16/gprim_trumph_blohon2.jpg)
+![](https://i.ormos.uk/8d/bf/8dbf784e11cafff79ee06f2d208e97dbed8b175e63073439240f634c6ff50457.jpg)
 
 # ON TECH (FOR THIS GRAND PRIX)
 

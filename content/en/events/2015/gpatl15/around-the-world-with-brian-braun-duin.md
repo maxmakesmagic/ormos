@@ -66,7 +66,7 @@ It's a new metric, and one that hasn't been fully explored by many. Except, that
 
 That commitment is what led to the increased travel load for Braun-Duin, who typically plays in 8-10 Grand Prix a year but is looking at a schedule that will feature around 20 Grand Prix, and more if he decides to travel overseas to chase the title (“It depends on how I'm doing in three or four months,” he explained). It's a workload that will mean a lot of time in airplanes and hotels, and even more in the Grand Prix trenches, all for the cause that has become his driving desire.
 
-**![](http://media.wizards.com/2015/events/gpatl15/gpatl15_atw-bbd.jpg)**  
+**![](https://i.ormos.uk/85/58/8558f81ca22317d076f5d70cf77a79979e8936aff1553a3314fa4912674e4818.jpg)**\
 *Brian Braun-Duin has his eyes set on the Grand Prix Master title, and hopes to kickstart his campaign with a strong performance this weekend.*
 
 It won't be an easy road, travel inconveniences aside. The [current leaderboard](https://web.archive.org/web/20151114000000/http://magic.wizards.com/en/protour/standings/topgp1516) for the Grand Prix Master race reads like a veritable who's-who of professional *Magic,* with such luminaries as 14th-ranked Reid Duke, fifth-ranked Paul Rietzl, No. 3 Eric Froehlich and current World Champion Seth Manfield all sitting in the top 10, with No. 2 Owen Turtenwald and No. 8 Jacob Wilson lurking right outside it.

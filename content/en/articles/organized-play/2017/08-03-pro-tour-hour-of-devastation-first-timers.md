@@ -82,7 +82,7 @@ As she and Dang (now her boyfriend) began to date, her social circle changed, 
 
 Dahl was one of three women playing in the Pro Tour, and all of them were making their PT debut. For the United States' Alexis Ostrander, who made the Top 4 of an RPTQ in Cambridge, Massachusetts, a big part of the challenge of coming to her first Pro Tour was finding other players to prepare with.
 
-![Alexis Ostrander plays a match on the main floor of Pro Tour Hour of Devastation](http://media.wizards.com/2017/images/daily/OP20170803_Ostrander.jpg)
+![Alexis Ostrander plays a match on the main floor of Pro Tour Hour of Devastation](https://i.ormos.uk/b8/8e/b88e5a4a232799854d5a49f60e1bbe6a159796a26b7627f054fd234c3259c95c.jpg)
 
 *Alexis Ostrander (right) plays a match on the main floor of Pro Tour* Hour of Devastation
 
@@ -102,7 +102,7 @@ Although Ostrander did not make Day Two, one of her teammates from that original
 
 One player who already has his next invite for the Pro Tour locked up is Sergio Ferrer Rozalen of Spain. He managed to finish with the eleven wins needed to earn an invite for Pro Tour *Ixalan* in New Mexico later this year. The Spanish player from Valencia won a Limited RPTQ for the first invite of his Pro Tour career.
 
-![Sergio Ferrer Rozalen between matches on the main floor of Pro Tour Hour of Devastation](http://media.wizards.com/2017/images/daily/OP20170803_Ferrer-Rozalen.jpg)
+![Sergio Ferrer Rozalen between matches on the main floor of Pro Tour Hour of Devastation](https://i.ormos.uk/56/d4/56d4860d2cb1e9e9f19cc63c5cc57f22d167f283bd11340429aee056d2968239.jpg)
 
 *Sergio Ferrer Rozalen between matches on the main floor of Pro Tour* Hour of Devastation
 
@@ -118,7 +118,7 @@ His goal coming into the event was to hit that 11-5 mark, but when we talked ear
 
 Another player who made it through to Day Two in his first Pro Tour experience was Lucas Kiefer. Kiefer and his brothers have been a fixture on the Grand Prix and StarCityGames.com circuit, and he was sporting a Team Cardhoarder jersey for this event. The group had a large contingent qualified for this tournament, and Kiefer availed himself of them whenever possible.
 
-![Lucas Kiefer at Grand Prix Kyoto](http://media.wizards.com/2017/images/daily/OP20170803_Kiefer.jpg)
+![Lucas Kiefer at Grand Prix Kyoto](https://i.ormos.uk/c0/dd/c0dd23e99f97d40769fb87a00761fa55c8ea558149b05d7193ed0737d9d58bf8.jpg)
 
 *Lucas Kiefer at Grand Prix Kyoto*
 
@@ -142,7 +142,7 @@ Kiefer was heading back to the Grand Prix circuit and could not wait for his nex
 
 Earlier in this article I mentioned that it is rare for players to have success in their Pro Tour debut, but at this event we had *two* first-time competitors make it as far as Sunday—a remarkable showing for Japan's Shintaro Kurata and Yusuke Sasabe. I had the chance to catch up with the sharply dressed Kurata just after he was eliminated by Yam Wing Chun.
 
-![Shintaro Kurata in a feature match at Pro Tour Hour of Devastation](http://media.wizards.com/2017/images/daily/OP20170803_Kurata.jpg)
+![Shintaro Kurata in a feature match at Pro Tour Hour of Devastation](https://i.ormos.uk/14/b0/14b0db9c930fd090924742f53bdb50550f61e72c161d58abb5e50fbd7753c327.jpg)
 
 *Shintaro Kurata in a feature match at Pro Tour* Hour of Devastation
 

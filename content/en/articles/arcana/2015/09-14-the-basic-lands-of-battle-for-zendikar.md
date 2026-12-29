@@ -65,13 +65,13 @@ It's the second Monday of previews, and that means it's time for us to look deep
 
 However, this being Zendikar, and Zendikar meaning full-art lands, I know you're all anticipating this installment a little bit more eagerly than most. And rightfully so, as the lands are—well, I'll let some of the art speak for itself.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_-KaHM1v3BK1.jpg)
+![](https://i.ormos.uk/7a/ee/7aee1482a6af6e64da1402238546c508b1dc3c06a26d1006267bd03338a69d79.jpg)
 
 Island | Art by Tianhua X
 
 It takes a lot to displace the bowl Island as my favorite piece of land art, but this masterful vista might do just that. And speaking of the bowl Island. . .
 
-![](http://media.wizards.com/2015/images/daily/cardart_ZEN_Island-258-Lg.jpg)
+![](https://i.ormos.uk/04/db/04db4952cd19bde7e21ecce07b80f2464f0815d9a1fb87e80747af49269202a1.jpg)
 
 Island | Art by [Vincent Proce](https://web.archive.org/web/20150914000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Vincent+Proce%22%5d)
 

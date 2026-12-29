@@ -106,7 +106,7 @@ Just like when [building a typical one-on-one deck](/en/articles/reconstructed/2
 
 Now, this could range on a spectrum of "I like Dragons. Dragons are cool. Therefore, Dragons", all the way to "My plan is to use the [extort mechanic](https://web.archive.org/web/20160126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=366387) to slowly drain away all of my opponents' life without even needing to attack," or even, if you are particularly dastardly, "I want to annoy my friends as much as possible!"
 
-![](http://media.wizards.com/2016/images/daily/HB20160126_Borborygmos.jpg)
+![](https://i.ormos.uk/2f/26/2f26c2152191507fe877dee15f7628671665ecd8faee267a0d00988fc53c3236.jpg)
 
 All of those are entirely fine. But you should think about your strategy—and then strategize as to what is going to make this good in multiplayer.
 
@@ -186,7 +186,7 @@ Okay, so you've got the format down, you've thought about your strategy, and you
 
 The last step you'll want to take before playing is to plug any holes that might exist in your deck.
 
-![](http://media.wizards.com/2016/images/daily/cardart_DKA_Bar-the-Door.jpg)
+![](https://i.ormos.uk/c2/0b/c20b779bf6c365be6517d5e6daadbb37898b660c17c963cdacb9ae2e8687cc7b.jpg)
 
 [Bar the Door](https://web.archive.org/web/20160126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bar+the+Door) | Art by [Ryan Pancoast](https://web.archive.org/web/20160126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Ryan+Pancoast%22%5d)
 

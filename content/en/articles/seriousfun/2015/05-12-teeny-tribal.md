@@ -81,7 +81,7 @@ Given this, I wasn't surprised when several weeks ago, one of the guys in my pla
 
 Early on, we all agreed that we wouldn't use cards that were designed to destroy a particular creature type. We were in the process of determining how many creatures needed to be in the deck when Jesse showed the group that [we would not need to reinvent the wheel](https://web.archive.org/web/20150512000000/http://magic.wizards.com/en/gameinfo/gameplay/formats/tribalwarslegacy). The site describes just the tribal variant we were looking for, albeit from a few years ago. There is a list of cards that are banned in the format and they include most of the cards you'd expect: [Engineered Plague](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Plague), [Extinction](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extinction), [Tsabo's Decree](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tsabo%27s+Decree), and the like. We opted to stick to that list and added any card that negatively affects a particular tribe, named or unnamed. Thus, [Bile Blight](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight) was out.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BileBlight.jpg)
+![](https://i.ormos.uk/60/07/600790f51d3f0d8c18b963962d965c93c1c7ae539a96acd5ada5f3ea7d2a3174.jpg)
 
 [Bile Blight](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight) | Art by [Vincent Proce](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Vincent%20Proce%22])
 
@@ -91,7 +91,7 @@ The other limiting factor was the one-third rule. One-third of your cards need t
 
 Oh, and in an effort to make the format particularly awesome, you needed to choose a minor tribe! There would be no Goblins or Merfolk in this crowd. We discouraged everyone from choosing tribes that had been featured in a particular set. No Kithkin or Elementals. Johannes set the tone for the group when he announced his tribe: Thrulls. That's right, we were going Teeny Tribal!
 
-![](http://media.wizards.com/2015/images/daily/cardart_KingpinsPet.jpg)  
+![](https://i.ormos.uk/9c/95/9c95a1412db22b846048abc102b4a21d203a9a420520dafef6eda87a5719da6a.jpg)\
 [Kingpin's Pet](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kingpin%27s+Pet) | Art by [Mark Zug](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Mark%20Zug%22])
 
 # The Tribes

@@ -155,7 +155,7 @@ The most popular aggressive deck in Legacy is Eldrazi Aggro, no doubt inspired b
 
 **Why It Works**: The mana base is the reason this deck can get away with playing a much higher curve than other Legacy decks.
 
-![](http://media.wizards.com/2016/images/daily/MD20160518_Sol.png)
+![](https://i.ormos.uk/7d/d4/7dd499383a1e682d8880ca2090b32c594950851c45385eba8ea70a6bb4a85823.png)
 
 The fourteen copies of these lands each tap for two mana (or in the case of Eye, reduce costs by two). That gives the deck plenty of ways to play a turn-one [Chalice of the Void](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) and follow it up with a stream of [Thought-Knot Seer](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer)s and [Reality Smasher](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Smasher)s. Even the curve of [Eldrazi Mimic](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Mimic) into Seer into Endless is a ton of pressure plus disruption, which is all this deck is looking to assemble.
 
@@ -236,7 +236,7 @@ Though it's always a hotly contested definition, I like calling Blue-Red Delver 
 
 **Why It Works**: Delver, Swiftspear, and [Stormchaser Mage](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormchaser+Mage) are threats that hit incredibly hard for just one or two mana, and both [Daze](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daze) and [Force of Will](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) can cost zero mana to cast.
 
-![](http://media.wizards.com/2016/images/daily/MD20160518_Delver.png)
+![](https://i.ormos.uk/76/15/7615d4fea68a58e3fb0ac3116fc8135ca94f39d382fb8a4020a168f04b141e51.png)
 
 By operating for less mana than any other deck in the format, the Delver deck gets to deploy all of its cards to good effect and overwhelm the opponent. It can even spend a little mana on card selection, like [Brainstorm](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) and [Ponder](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder), in order to make sure it has the right mix of counterspells and burn.
 
@@ -330,7 +330,7 @@ Moving toward actual control, we have Miracles. It's by far the most controlling
 
 **Why It Works**: The [Counterbalance](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance) lock is incredibly effective. By using Top to rearrange the top of your library every time your opponent plays a spell, you can usually [Counterbalance](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance) and stop anything with a converted mana cost of 1, 2, or 3. That's most cards in Legacy, and it means that you only have to mop up the few things that escape your lock.
 
-![](http://media.wizards.com/2016/images/daily/MD20160518_Top.png)
+![](https://i.ormos.uk/d0/a5/d0a562a4ecb5bcfc0986ae7c75eabefa0cdc34387f87b8d76bb99dae99d339ba.png)
 
 Also, as the name suggests, miracle costs are a big part of the deck. [Brainstorm](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm), [Ponder](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder), and [Sensei's Divining Top](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) do a perfect job of setting up [Terminus](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminus) or [Entreat the Angels](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entreat+the+Angels). By having control over the miracles, you get to play a bunch of insanely powerful spells for a very low mana cost, and you can even do things like tap Top to draw a card on the opponent's turn to play them at instant speed.
 
@@ -429,7 +429,7 @@ So far, we've gone from aggro, to aggro-control, to control. The next step is a 
 
 **Why It Works**: The combination of great card filtering ([Brainstorm](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) and [Ponder](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)), fast mana ([City of Traitors](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Traitors) and [Lotus Petal](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Petal)), and cheap counterspells ([Force of Will](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will), [Flusterstorm](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flusterstorm), and [Spell Pierce](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Pierce)) lets this deck win quickly and stop the opponent on the way.
 
-![](http://media.wizards.com/2016/images/daily/MD20160518_Blue.png)
+![](https://i.ormos.uk/99/ff/99ff7d588f3f2aabcf2384455b8df49e74139d3c68b131d91bc19836dfa3f2eb.png)
 
 In a recurring theme, all of these cards are powerful and don't require much mana. Sneak and Show is one of the best combo decks because of how fast it is and how reliably it works. It's got lots of blue card manipulation and eight-plus counterspells, meaning that it has good matchups even against the few decks in the format that are faster.
 
@@ -791,7 +791,7 @@ Speaking of natural enemies, Storm has no worse matchup than [Mishra's Workshop]
 
 **Why It Works**: [Mishra's Workshop](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Workshop) taps for three mana. Three! That means this deck can easily break the symmetry in cards like [Thorn of Amethyst](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thorn+of+Amethyst), [Sphere of Resistance](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphere+of+Resistance), and [Lodestone Golem](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lodestone+Golem).
 
-![](http://media.wizards.com/2016/images/daily/MD20160518_Shops.png)
+![](https://i.ormos.uk/04/ef/04efb494da3a11230d761d7391b618c12b1fb6a03fe85bbf1038b27f049be468.png)
 
 If this deck plays an early Sphere or three, it's not uncommon for the opponent to never play anything relevant (or anything at all). Look at the previous two Vintage lists—they rely on Moxen and cantrips like [Preordain](https://web.archive.org/web/20160518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain) to play their spells, and Workshops taxes those cards severely. Even with Lodestone being restricted, this is a very real deck, and in some ways the most controlling deck in the format.
 

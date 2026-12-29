@@ -65,13 +65,13 @@ One of the biggest challenges for the artists of *Magic* is creating composition
 
 Can you recognize the cards below by just their close-ups? There's a lot happening in these cards, and the art reflects that—often with little hidden gems in the background. How well do you know your *BFZ* art?
 
-![](http://media.wizards.com/2015/images/daily/cardart_pzi1REzxGE.jpg)
+![](https://i.ormos.uk/4f/5c/4f5c603c57088f10670117613dcd83e94f28cb60baf4c36c2b92eff2894da06c.jpg)
 
 ## Click to reveal
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hero+of+Goma+Fada)](https://web.archive.org/web/20151027000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Goma+Fada)
 
-![](http://media.wizards.com/2015/images/daily/cardart_gnq6l9fWmL.jpg)
+![](https://i.ormos.uk/75/e4/75e4f56f4af744246008342929815d797dc8bda5caa4d3fa61c891176cdac523.jpg)
 
 ## Click to reveal
 
@@ -79,7 +79,7 @@ Can you recognize the cards below by just their close-ups? There's a lot happeni
 
  
 
-![](http://media.wizards.com/2015/images/daily/cardart_BzJHXPhyLf.jpg)
+![](https://i.ormos.uk/eb/d0/ebd0bdc8e5741195b27e84422df774ca4f0cb9bd3ff94ec415c7bb756b28f708.jpg)
 
 ## Click to reveal
 
@@ -87,7 +87,7 @@ Can you recognize the cards below by just their close-ups? There's a lot happeni
 
  
 
-![](http://media.wizards.com/2015/images/daily/cardart_8oIUNIKYAH.jpg)
+![](https://i.ormos.uk/48/fa/48fa7586faf2bdb7ccd975b4cceef82eff0957cc87be724d4608bfc6c81e7cbb.jpg)
 
 ## Click to reveal
 
@@ -95,7 +95,7 @@ Can you recognize the cards below by just their close-ups? There's a lot happeni
 
  
 
-![](http://media.wizards.com/2015/images/daily/cardart_9VqGoDLfJ4.jpg)
+![](https://i.ormos.uk/15/f9/15f9b8b19e0304ec3d1c4dc9f08d3852a81ce5df9eb3579b02337ffeb22b4112.jpg)
 
 ## Click to reveal
 

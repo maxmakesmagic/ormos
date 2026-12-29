@@ -60,7 +60,7 @@ archive_source:
   sha256: ae9d6e3d3f957b92011732c3a81b0ecf5f89e6b1743764a36c7c0630b2db3f1d
 render_recovery: []
 ---
-![The Arena Cube Draft, August 21–September 5, 2023](https://media.wizards.com/2022/images/daily/h2d9de8kk7g.jpg) 
+![The Arena Cube Draft, August 21–September 5, 2023](https://i.ormos.uk/29/e7/29e78ada64ecbdc9f9cfa60f66e61f5869402de0cf81b9cf0e8e296cc233554a.jpg)
 
 Welcome to *Arena Cube*!
 
@@ -68,6 +68,6 @@ Cube is like a regular draft, except the cards are selected from across *Magic*,
 
 Though the power level of this cube is the highest we currently have to offer, there are a few well-known cards not included, because they are just too powerful—even for *Arena Cube*! 
 
-![Oko, Thief of Crowns card, too powerful even for Arena Cube!](https://media.wizards.com/2023/images/daily/art_oko-thief-of-crowns_2.jpg)  
+![Oko, Thief of Crowns card, too powerful even for Arena Cube!](https://i.ormos.uk/26/9e/269e1d8b476563bfb85c8f7249e1ce21a25de2a33bb88eaf2207c9ac983dcfd2.jpg)
 
 Sorry bud, keep walkin'!

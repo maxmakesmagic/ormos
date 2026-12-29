@@ -53,7 +53,7 @@ archive_source:
   sha256: 228c29b28dc2755138f364de6923f97ac3e76b95356cd5c4a8fe21fbee1848f3
 render_recovery: []
 ---
-![](http://media.wizards.com/2015/events/wc08/r16_bucher_mantey.jpg)
+![](https://i.ormos.uk/50/b9/50b9fb75933833954a9554742f7909f953d1cd9a2f91e738501667d50e2c1625.jpg)
 
 Bucher was a little late wandering over to the feature match area. He didn’t realize that he had been called.
 
@@ -73,7 +73,7 @@ Inside Bucher’s draw step, Mantey used a [Vendilion Clique](https://web.archiv
 
 Mantey just drew his card, played a [Watery Grave](https://web.archive.org/web/20081213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watery+Grave), and passed the turn. Bucher chose to play his [Worm Harvest](https://web.archive.org/web/20081213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worm+Harvest) for three tokens. Mantey was at 12 from his lands and [Bitterblossom](https://web.archive.org/web/20081213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom), and these tokens gave Bucher a way around the stream of Faerie tokens. Mantey had a plan for the Worms, but first chose to get some more beats on the table. A [Spellstutter Sprite](https://web.archive.org/web/20081213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellstutter+Sprite) came down at the end of Bucher’s turn, allowing him to get in for the beats.
 
-![](http://media.wizards.com/2015/events/wc08/r16_bucher.jpg)
+![](https://i.ormos.uk/d3/bb/d3bb724b67429093561fa35cd6db22073c6eb4e268a7175df4333e57099c086a.jpg)
 
 After drawing for his turn, he dropped the bombs—Engineered Explosives that is—into play for zero. With a solution to the Worms at his fingertips, he just attacked and passed the turn. When the Tarmogoyfcame over, he blocked with a Faerie token before committing tokencide with his Explosives.
 
@@ -93,7 +93,7 @@ With a few lands in his graveyard now, Bucher untapped and used the [Worm Harves
 
 Mantey wanted it to go down swinging and sent the Jitte in on a Faerie that I’m pretty sure had hands too small to effectively wield it. Bucher untapped and decided to get rid of the Jitte and [Bitterblossom](https://web.archive.org/web/20081213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) with his Explosives. Mantey removed the counters, gaining four life and clearing Bucher’s board. Bucher gained some life of his own on his turn, and the [Kitchen Finks](https://web.archive.org/web/20081213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) he played gave him an attacker as well. Mantey continued to trade life for resources, this time in the form of a [Dark Confidant](https://web.archive.org/web/20081213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant). Before he could dispense any secrets, though, he was recruited to Bucher’s side by the [Threads of Disloyalty](https://web.archive.org/web/20081213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Threads+of+Disloyalty).
 
-![](http://media.wizards.com/2015/events/wc08/r16_mantey.jpg)
+![](https://i.ormos.uk/9d/a9/9da9f2c64e0b0310938d6327aa2fe5cb31b9904610d703a024d8b3a605cb7442.jpg)
 
 Mantey kept swinging in the face of that insult, and his tokens dropped Bucher to 11. He played a [Bitterblossom](https://web.archive.org/web/20081213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) and passed the turn. Before starting his own, Bucher used his [Academy Ruins](https://web.archive.org/web/20081213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Academy+Ruins) to return an [Engineered Explosives](https://web.archive.org/web/20081213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Explosives) from his graveyard to his library. He drew it with his [Dark Confidant](https://web.archive.org/web/20081213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) and played it next turn for zero. He then attacked with his team, content to trade theDark Confidant for a [Mutavault](https://web.archive.org/web/20081213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault). The [Kitchen Finks](https://web.archive.org/web/20081213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) got in to even the life totals up. Bucher then blew his Explosives to clear the tokens away before making five of his own with a retraced Worm Harvest.
 

@@ -80,7 +80,7 @@ It's time for the very [first Arena Championship](https://magic.gg/news/arena-ch
 
 For the rest of us, it's not too late to start climbing toward the next Arena Championship, and it can all start with this week's Bonus Play-In. Get six match wins in this Play-In event to earn your seat at the [October 15–16 Qualifier Weekend](https://magic.gg/events/qualifier-weekend) if you're not already qualified.
 
-![](https://media.wizards.com/2022/images/daily/600x600_bonusplayin.jpg)
+![](https://i.ormos.uk/ad/56/ad560784b4bb9cb12a013f1331d8612b3d383ec9fc160cbd2dd3de77c7bfe47b.jpg)
 
 The Bonus Play-In: Championship Showcase is a Preconstructed Best-of-One event, and players choose from one of the ten Alchemy decks submitted by the following Arena Championship 1 competitors:
 

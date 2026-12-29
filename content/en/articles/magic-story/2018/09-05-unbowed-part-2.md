@@ -136,7 +136,7 @@ The Baron of Vernot returned twice and then twice again after that, each time wi
 
 Vivien held her silence. The baron was uncommonly clever. Torture as Vivien understood it was a mathematics of knives and precise cuts, but such primitive behavior was only the beginning for the baron. He had additional, more sophisticated means of tormenting her, ways to hurt that inflicted no physical scars.
 
-![](https://media.wizards.com/2018/images/daily/cardart_RIX_Bishop-of-Binding.jpg)
+![](https://i.ormos.uk/76/2d/762dc68039f4e07327c53344f62bb6dfae4fb5164555145ca8b7e6f0af9e6bfe.jpg)
 
 [Bishop of Binding](https://web.archive.org/web/20180905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bishop+of+Binding) | Art by: [Bastien L. Deharme](https://web.archive.org/web/20180905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BBastien%5D+%5BL.%5D+%5BDeharme%5D)
 
@@ -164,7 +164,7 @@ But she said nothing, silent as the nuns laced her wrists with filigree chains, 
 
 Vivien ran a look over her surroundings. There were rats everywhere, and maggots in thumb-thick clumps, moles and earthworms, but nothing that she could use; the rats would just as soon devour her as they would the rest of Luneau. The maggots would take no interest nor would the earthworms, and the moles might accidentally collapse the roof. Discouraged, Vivien did nothing, permitting the nuns to lead her onward.
 
-![](https://media.wizards.com/2018/images/daily/cardart_RIX_Profane-Procession.jpg)
+![](https://i.ormos.uk/38/81/388189e76fc7b81f2456871853442232fa6b19b096d5ba8590875055505e7482.jpg)
 
 [Profane Procession](https://web.archive.org/web/20180905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Profane+Procession) | Art by: [Bastien L. Deharme](https://web.archive.org/web/20180905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BBastien%5D+%5BL.%5D+%5BDeharme%5D)
 
@@ -210,7 +210,7 @@ The Baron of Vernot stood in surgical equipment in front of the monstrosaur from
 
 But only barely. Mirrors across the room, cannily positioned so that the baron's audience could see from every angle, offered every view of the procedure. Bellows and pulleys, complex machinery of varying sizes, twitched and throbbed. Each time they moved, the monstrosaur bellowed in pain. The nuns who had attended to Vivien, their robes now grubby with dark fluids, ringed the baron's subject. Whenever something ruptured, they rushed to repair the damage, their magic a lamina of shimmering gold. The baron's audience watched the procedure dispassionately, occasionally breaking into polite applause. The vivisection was entirely peripheral to their evening, a conversation piece, a distraction, and one that was less important than the woman who'd strode into their midst.
 
-![](https://media.wizards.com/2018/images/daily/cardart_XLN_Axis-of-Mortality.jpg)
+![](https://i.ormos.uk/30/76/307617b04cd752cae10199227a6d259547bc8e81edf286cbe60ccbff70a7580f.jpg)
 
 [Axis of Mortality](https://web.archive.org/web/20180905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Axis+of+Mortality) | Art by: [Bastien L. Deharme](https://web.archive.org/web/20180905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BBastien%5D+%5BL.%5D+%5BDeharme%5D)
 
@@ -246,7 +246,7 @@ Silence rewarded her statement.
 
 "The Arkbow has a. . .unique mechanism." Vivien was raised for the hunt, and she knew, the way she knew the migrations of the birds and the habits of the arctic fox, when she has drawn the attention of her quarry. The baron, for all his poise, his measured expressions, his overtures toward indifference, was piqued by Vivien's declaration. "At the moment of a creature's death, it draws an image of the dying into itself, preserving the being in its fibers forever."
 
-![](https://media.wizards.com/2018/images/daily/cardart_M19_Skalla-Wolf.jpg)
+![](https://i.ormos.uk/2e/a6/2ea6b8c20374f3d01869550c8bfd4a408f29351756511092a16339d174e16eea.jpg)
 
 [Skalla Wolf](https://web.archive.org/web/20180905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skalla+Wolf) | Art by: [Luis Lasahido](https://web.archive.org/web/20180905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BLuis%5D+%5BLasahido%5D)
 
@@ -264,7 +264,7 @@ The baron paused.
 
 Vivien shrugged, a loose clatter of her shoulders. "The Arkbow is mine. It was made for use by the shamans of Skalla. More specifically, it was made for me, and intended for my hand. You can try all you want, but you will do nothing but suffer for your impudence."
 
-![](https://media.wizards.com/2018/images/daily/Vivien_Reid_Lashley.jpg)
+![](https://i.ormos.uk/f2/c7/f2c707f59ac1da938157ab456a386c4cd0e59ab6b3cb492fae67902b3af18f47.jpg)
 
 Art by: Ken Lashley
 
@@ -294,7 +294,7 @@ Vivien hoped she was right. Luneau seemed to delight in its dramaturgy, regardle
 
 "I really don't think so."
 
-![](https://media.wizards.com/2018/images/daily/cardart_XLN_Hierophants-Chalice.jpg)
+![](https://i.ormos.uk/20/b3/20b38e382e16eed92731ac0e02c10cdea8ce2cec6f73eaab76723aafb3b3607b.jpg)
 
 [Hierophant's Chalice](https://web.archive.org/web/20180905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hierophant%27s+Chalice) | Art by: [John Stanko](https://web.archive.org/web/20180905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BJohn%5D+%5BStanko%5D)
 

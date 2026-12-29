@@ -82,7 +82,7 @@ If you want a nuts-and-bolts walkthrough of what Transition Day will look like n
 
 # New Journeys: A Word from Chris Kiritz
 
-![Executive Producer Chris Kiritz](https://media.wizards.com/2022/images/daily/oyqF8gjRn2.jpg)
+![Executive Producer Chris Kiritz](https://i.ormos.uk/ca/08/ca08c7684b77d4efde2e64149d3430318e85ff3f79d996a39a2178e044ba6bc2.jpg)
 
 *Executive Producer Chris Kiritz,* Magic *Digital, Wizards of the Coast*
 
@@ -113,7 +113,7 @@ Daybreak Game Company is a global publisher and developer of large-scale multipl
 
 # Introducing the Team
 
-![Sarah Parsons](https://media.wizards.com/2022/images/daily/RSAGvuDiob.jpg)
+![Sarah Parsons](https://i.ormos.uk/21/16/2116ba35610c9d8e1f862672dabf881f79a02b2b12e4fd1b9e5a72b0bfdaf470.jpg)
 
 *Executive Producer Sarah Parsons*
 
@@ -123,7 +123,7 @@ As a fan of the *Magic* universe, I am looking forward to collaborating on a wis
 
 To that end, here is another key voice of our game development team—our Creative Director Ryan Spain.
 
-![Ryan Spain](https://media.wizards.com/2022/images/daily/eKbv47DATm.jpg)
+![Ryan Spain](https://i.ormos.uk/bd/d8/bdd81c57b444ae3c84133ec5f6bad19287f7bd642ba30aaaa88d08a647a98cc7.jpg)
 
 *Creative Director Ryan Spain*
 
@@ -148,7 +148,7 @@ Now here's our Product Manager Tony Mayer to take you through what's happening o
 
 # The Rest of 2022
 
-![Tony Mayer](https://media.wizards.com/2022/images/daily/5FbWDX916Z.jpg)
+![Tony Mayer](https://i.ormos.uk/49/d0/49d0abe5192de70bf08dd351b40556a04021af4fd9c46925a08449bc98fe54f4.jpg)
 
 *Product Manager Tony Mayer*
 
@@ -156,9 +156,9 @@ For the remainder of this year, we are focused on making the transition as smoot
 
 A unique-to-MTGO offering tied to that set's release will be our TRANSFORMERS Bundle—all 15 of the double-faced cards found in *The Brothers' War* Collector Boosters featuring your favorites, but in a single digital package for just $24.99. This Bundle will be available in the MTGO Store for a limited time only starting November 15, and the cards inside it won't be in Treasure Chests.
 
-![TRANSFORMERS Bundle](https://media.wizards.com/2022/images/daily/fCR63di1at.png)
+![TRANSFORMERS Bundle](https://i.ormos.uk/59/b4/59b4a0198b978b8b4ba96c52c92ec5d725f0de49f95154ad94fcb84791b4e91d.png)
 
-![Magic 30 Token](https://media.wizards.com/2022/images/daily/GO4xUOholR.png)
+![Magic 30 Token](https://i.ormos.uk/08/9b/089b128cdff76be8ba9e0b5080a1c0de791330aeee7d9d60a23c30c9e95585bb.png)
 
 Another highlight this fall is the upcoming *Magic 30 Cube* offered in conjunction with the biggest ever celebration of this great game—the *Magic* 30 Festival in Las Vegas! As part of the Festival's Virtual Ticket, purchasers get a course of Cube Draft League (active account required). Like all *Magic Online* cubes, players can use Event Tickets or Play Points to join in the fun alongside Virtual Ticket holders. *Magic 30 Cube* debuts on October 26.
 

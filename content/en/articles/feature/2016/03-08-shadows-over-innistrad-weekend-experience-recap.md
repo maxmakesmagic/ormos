@@ -96,7 +96,7 @@ A man dressed as a dentist, or perhaps a doctor, welcomed us inside. We followed
 
 In the room stood an operating table, on which lay a single sheet of paper. As my eyes scanned the room, I took in a desk and book case, some cabinets, and a basket filled with disembodied legs.
 
-![](http://media.wizards.com/2016/events/gpmel16/GPMelb_D1_SOI_01.jpg)
+![](https://i.ormos.uk/19/2d/192d3ee5035b595574d0429bce6d62a0bdd18f41948e4448cbbb47bfb82de7fc.jpg)
 
 *Now wait a minute, I don't think any restaurant is going to pass a health inspection looking like this!* 
 
@@ -108,7 +108,7 @@ What followed was a bloody blur as we muddled through the assorted body parts an
 
 Eventually, we had assembled a...monster, of sorts, on the operating table. Nobody could bring themselves to look anyone else in the eye. "Very good!" came the man's voice through an air vent, "very good. For your reward, a glimpse at my latest creation, a *Magic* card!"
 
-![](http://media.wizards.com/2016/events/gpmel16/GPMelb_D1_SOI_02.jpg)
+![](https://i.ormos.uk/52/54/52548f75d9d8ba316096f2e122b377b3adebd685269b056cb63c203cac0fcb3d.jpg)
 
 *Our special* Shadows over Innistrad *preview card lay encased in that small wooden box, only viewable with a magnifying glass.* 
 
@@ -140,7 +140,7 @@ We gathered around the scales on the desk, tentatively shifting weights from one
 
 "Not at all."
 
-![](http://media.wizards.com/2016/events/gpmel16/GPMelb_D1_SOI_03.jpg)
+![](https://i.ormos.uk/db/67/db6731259942fb2b24ea31ec88b44ec6252b60b086ac786a7d5a09a21cacb640.jpg)
 
 *The key to our escape, but which key?!* 
 
@@ -168,7 +168,7 @@ There is always more to a Grand Prix than the main event. This weekend, particip
 
 Willing groups of five to nine people could sign up to be locked inside Markov Manor for a fifteen-minute "escape room" experience, in which the participants had to use elements of the room to solve a series of puzzles, obtain the key, and escape in time. Your text coverage reporters, along with a group of other *Magic* fans, bravely entered as well.
 
-![](http://media.wizards.com/2016/events/gpbol16/gpbol16_soi_experience-1.jpg)
+![](https://i.ormos.uk/84/1b/841b16b0195e855f8ef522e60a49285ec253b492d0e407282f016a29041a852e.jpg)
 
 Outside, we were asked to leave all of our possessions in a well-guarded chest. Mobile phones were not allowed in Sorin's ancestral home. We were then directed into a narrow corridor, dimly lit by candles, one of which was carried by a man in Gothic attire. He greeted us and introduced himself as the butler of this place. Speaking of his master, he asked us, "Do you know who Markov is?"
 
@@ -176,7 +176,7 @@ Outside, we were asked to leave all of our possessions in a well-guarded chest. 
 
 "Of course. We're all vampires here," the butler said with an unsettling glimmer in his eyes, his smiling face illuminated by candlelight from below.
 
-![](http://media.wizards.com/2016/events/gpbol16/gpbol16_soi_experience-2.jpg)
+![](https://i.ormos.uk/50/c0/50c00ac6d89c3576dbfb20dfa86ed1b3326767e60158cb634382e39fca49c601.jpg)
 
 Inside the even darker main hall, we marveled at the paintings, all set in elaborately ornamented frames, at the ancient furnishings of the place, at the sheer stone walls. And at the horrors: body parts protruding from the walls, arms and legs embedded within the masonry, a head forever frozen in the moment of a bloodcurdling scream.
 
@@ -190,13 +190,13 @@ While we took in our surroundings, the clock was ticking, and we had some puzzle
 
 "Can we move these stones?"
 
-![](http://media.wizards.com/2016/events/gpbol16/gpbol16_soi_experience-3.jpg)
+![](https://i.ormos.uk/50/8c/508c34f366001a8442f9aec2a9e336edaf33f7be1e57e3fd7fe930b8847872cb.jpg)
 
 Among other things, we found a key, hidden messages in the paintings, and a secret latch that opened to reveal a brand-new *Magic* card. It was in Italian, but we fortunately had a four-time Grand Prix Champion, No. 12–ranked Fabrizio Anteri, with us to translate.
 
 Every five minutes, a harrowing gong went off to indicate the passage of time. Five minutes. Ten minutes. The fifteen-minute mark was fast approaching as we kept on making small mistakes, and we weren't going to beat the time of the best team so far. But then, just in the nick of time, we escaped before the clock sealed our fate. One can only wonder what would have happened to us if we hadn't.
 
-![](http://media.wizards.com/2016/events/gpbol16/gpbol16_soi_experience-4.jpg)
+![](https://i.ormos.uk/45/8a/458a07c9bc0ee9be1d469093e940b3e93152e2872b5fe56d7dfbf74fd2b6b018.jpg)
 
 Players responded enthusiastically to the experience. "This was awesome! Really fun to do," said Anteri. Others praised the set design and the production values. "I had never done one of these escape rooms before, but I heard there are a few of them in London. I might explore those as well," Anteri said. "But their setting probably won't be as cool as Innistrad," he laughed.
 
@@ -226,29 +226,29 @@ By Corbin Hosler
 
 The first thing we heard was the ding of the bell, long and deep from the heights of Thraben Cathedral. The chilling sound let us know exactly what we were getting into—Innistrad stands in disarray, its leadership and people decimated, and we had wandered into the middle of it.
 
-![](http://media.wizards.com/2016/events/gpdet16/GP_DET16_Cathedral1.jpg)
+![](https://i.ormos.uk/5d/8f/5d8f81953a161d4d428f947ca2be5697875b4cb95e11fd74b0b97245485947f3.jpg)
 
 As the doors opened on Thraben Cathedral, we were given a simple instruction: find a way out of the sanctuary at all costs. A series of puzzles stood between us and that goal, and there were no easy answers here. While we began to investigate the clues around the room, a local villager prayed to Avacyn for her guidance. Little did we know how bad an idea that was.
 
-![](http://media.wizards.com/2016/events/gpdet16/GP_DET16_Cathedral2.jpg)
+![](https://i.ormos.uk/e6/a7/e6a7b692c381fbaa19464832bcf966ea7bfd9a2f8ba6553bfb1d9a7d987434d5.jpg)
 
 The puzzles were challenging, truly—as the villager pointed out to us—a feat of the mind, not of the body. With the iconic stained-glass portrait of Avacyn herself above us, our team began working out the details needed to rejoin the crowd steadily gathering outside of the cathedral.
 
-![](http://media.wizards.com/2016/events/gpdet16/GP_DET16_Cathedral3.jpg)
+![](https://i.ormos.uk/d7/0e/d70e0fe9b08c3aabc47d13a7365a97b9e6da93b91e6ca12d4cc161809f0bd1e0.jpg)
 
 Our first break came slowly, but once it had—one member of our group exclaiming proudly when he worked out the puzzle to find the candle needed to unlock the next obstacle—progress came quickly. As we progressed, we began to fill up the partially shattered portrait of Avacyn, moving one step closer to escape with each piece.
 
-![](http://media.wizards.com/2016/events/gpdet16/GP_DET16_Cathedral5.jpg)
+![](https://i.ormos.uk/33/6a/336adc2f5f03b814f90b6f5b2790a3078157bbb81759a88c0730f8a2bc162547.jpg)
 
 With the clock running, we finally moved to the last puzzle: splotched ink scrawled on an old piece of parchment. As the team puzzled out how to find the key needed to unlock the exit, it turned out our escape plans were not the only thing in motion. Little did we know what awaited us when we finally found the key that led us once again to us the presumed safety of the outside world.
 
-![](http://media.wizards.com/2016/events/gpdet16/GP_DET16_Cathedral6.jpg)
+![](https://i.ormos.uk/aa/21/aa21f671a3a8bb1f8c4664867303b0e3e3a62a85667b9c8fa49a52ba656b61e5.jpg)
 
 Avacyn herself was our reward, much to the joy of the villager alongside us. But it didn't take long for that joy to turn to terror, as we heard the shattering of glass and the opening of another set of heavy wooden doors.
 
 We weren't the only ones watching events unfold outside Thraben Cathedral. In front of a huge and quickly growing crowd, Avacyn marveled at the heights of her power, while we took in the wonder of the fallen angel herself.
 
-![](http://media.wizards.com/2016/events/gpdet16/GP_Det16_AvacynCrowd.jpg)
+![](https://i.ormos.uk/15/82/15827e456b56d491e44bc1d33646b224ad9fc27e4df4e50e0615af11f97f3321.jpg)
 
 As the crowd on hand stood in awe, the world outside began to catch up on what exactly was going on in Thraben Cathedral and the rest of Innistrad.
 

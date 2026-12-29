@@ -69,7 +69,7 @@ At least, that's the takeaway from the first draft here at Mythic Championship I
 
 "All the guilds are playable, and in this format I don't try to force anything," explained Brian Braun-Duin, who put that theory into perfect practice with a 3-0 finish with an Azorius build. "I generally look for the powerful cards that I get passed and be flexible."
 
-![](http://media.wizards.com/2019/events/2019MC1/MC_Cleveland19_BBDPlaying.jpg)  
+![](https://i.ormos.uk/e9/da/e9dac741aec4a0392618293176b684bfe8bdce673559f1857628fa56f872d0a6.jpg)\
 *Brian Braun-Duin*
 
 In fact, BBD's draft is a masterclass in how to find success with strategies that don't often succeed in Limited. For instance, his deck contained just six creatures, while the rest of the deck was filled with removal or cards to dig deeper into his deck. His primary win condition should his creatures fall? Running opponents out of cards in their library while he recycles his with a pair of [Clear the Mind](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clear+the+Mind)s.

@@ -77,7 +77,7 @@ A: There is no double-faced slot in a *Magic Origins* booster like there was in 
 
 A: *Magic* requires environments, so they will always take place in a location. But our characters do drive the story.
 
-![](http://media.wizards.com/2015/images/daily/cardart_KytheonsIrregulars.jpg)
+![](https://i.ormos.uk/55/be/55be72f4b9473920468ca1984f332c6d152652f70e5d953eeefaf14cfa819038.jpg)
 
 Kytheon's Irregulars | Art by [Mark Winters](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Mark+Winters%22%5D)
 

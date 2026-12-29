@@ -141,7 +141,7 @@ render_recovery:
 ---
 Hello all, and welcome back to the Lab. Judging by the amazing response to last week's call for deck ideas, you all are as pumped about *New Phyrexia* as I am. The Johnny River has been flowing lately in recent design, and *New Phyrexia* seems to be a whirlpool of creativity. All sorts of new strategies have sprung up now that the Great Work is *compleated*. I can't wait to take the new cards for my first test sling this weekend. I imagine my first painful payment of Phyrexian mana will result in some nervous laughter, both to commemorate the moment and to freak out my opponent.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf141_logo.jpg) 
+![](https://i.ormos.uk/5f/5b/5f5b64422c8407dc2ff84e5492801b2675ac769fb9e4ef019e3344d914203451.jpg)
 
   
 
@@ -155,7 +155,7 @@ Speaking of fun emails, like I mentioned before, I was made aware of some really
 
 Perhaps my favorite conceptual aspect of any **Magic** set is the cycle. A collection of five cards spread across all the colors, the cycle appeals to both my restrictive and flavorful tendencies. I'm also a sucker for flexibility and enters-the-battlefield abilities, so basically the stars were aligned for me to love the uncommon Exarch cycle. These Clerics hit the board with either a bonus for you or a setback for your opponent, which sounds fun to me.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl141_exarch.jpg) 
+![](https://i.ormos.uk/ed/be/edbe27ed4a07dbce7a211baf24b4f3079ff2fd39469715df39dfd0d40aa0f769.jpg)
 
   
 
@@ -222,7 +222,7 @@ As always, the deck's quite malleable. Diminish is there solely because I think 
 
 Today's next combo was also a pretty popular interaction in my inbox, and one I picked up on immediately after downloading both cards into my brain.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl141_unlife.jpg) 
+![](https://i.ormos.uk/ca/12/ca12450eef99963a7e354f8feb1183eeb401f24a65abeccd927e06d8b1f64eab.jpg)
 
   
 
@@ -294,7 +294,7 @@ The rest of the deck stalls and waits for the combo. Wall of Omens is a classic 
 
 This last deck was sent in by reader Liam Howe, and I find it pretty amusing. He started off the email with the following question: "Have you noticed that there is a two card, game winning combo in standard?"
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl141_mindcrank.jpg) 
+![](https://i.ormos.uk/70/94/709451cdb0d39cef75605b9f04ae6ebe61e5fa37350db8c4b3571d47d099d23f.jpg)
 
   
 

@@ -77,7 +77,7 @@ Huang was to the left of Nam which meant that Huang was "downstream" from Nam. T
 
 And as fate would dictate, Huang selected [Territorial Hammerskull](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Territorial+Hammerskull) out of Nam's booster, but little did Nam know that Huang's first pick was *also* [Vona, Butcher of Magan](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vona%2C+Butcher+of+Magan)! 
 
-![](http://media.wizards.com/2017/events/gphk17/gpHongKong2017_Day2_TwoVona.jpg)
+![](https://i.ormos.uk/cb/ae/cbae7fbb883f7fc62d527b0fcbf6a9bc685a24105553d9a8c3c92a4cfed7f458.jpg)
 
 Now, what were the odds of that actually happening? For both players to end up with similar records and similar tiebreakers and to be seated next to each other, *and* for both players to open the exact same mythic rare? The probability was just extraordinarily low. Also, where was Frank Karsten when you needed him to do the math? 
 
@@ -91,7 +91,7 @@ Within the first three picks of the first booster, both Huang and Nam were locke
 
 Despite the disastrous clash which could have caused both players decks to deteriorate severely, Huang eventually went 3-0 while Nam went 2-1, which was more or less a fairytale ending for the two close friends and teammates.
 
-![](http://media.wizards.com/2017/events/gphk17/gpHongKong2017_Day2_HuangHaoShanNamSungWook.jpg)  
+![](https://i.ormos.uk/a8/80/a88072e072b5243d0f2f36258cfbcdd9e3f8664169e6690339fdbae19ad4c39f.jpg)\
 *Huang Hao-Shan and Nam Sung Wook couldn't have asked for a better ending.* 
 
 # The Most Memorable Train Wreck Ever
@@ -106,7 +106,7 @@ In layman's terms, a "train wreck" simply referred to "an utterly horrible deck"
 
 The story began in the first booster, where Luo kicked off with some great cards such as [Tilonalli's Knight](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tilonalli%27s+Knight), [Lightning Strike](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike), [Vanquish the Weak](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vanquish+the+Weak), [Mark of the Vampire](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mark+of+the+Vampire), [Swashbuckling](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swashbuckling), and [Anointed Deacon](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anointed+Deacon). He also received [Star of Extinction](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Star+of+Extinction) pretty late which was a nice option just in case you needed to unleash a meteor shower upon your opponent. These black and red cards paved the way for an excellent aggro deck.
 
-![](http://media.wizards.com/2017/events/gphk17/gpHongKong2017_Day2_RyanLuo1.jpg)
+![](https://i.ormos.uk/84/c0/84c0965a1db3cf44ad4fb1d1973142c5b0749f92a2a2d4e8e3ed1480bde915eb.jpg)
 
 Then, in Pack 2, he first picked River's [Rebuke](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rebuke) out of a relatively-weak booster. "River's [Rebuke](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rebuke) is very powerful. There is a chance I could play Black-Blue or Blue-Red if Black-Red didn't work out. Plus, I also had [New Horizons](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=New+Horizons), so... you never know."
 
@@ -189,7 +189,7 @@ By the end of the draft, he felt like he was going 0-3 the draft. This was what 
 </div>
 </section>
 
-![](http://media.wizards.com/2017/events/gphk17/gpHongKong2017_Day2_RyanLuo2.jpg)  
+![](https://i.ormos.uk/89/ce/89ce45914e39dbe95afc52e76165450a36467065a28e66946a62383623d48013.jpg)\
 *The infamous "Naya Train Wreck"* 
 
 Long story short, Luo started out Black-Red and ended up in Red-Green-White (Naya).
@@ -206,7 +206,7 @@ Well, every story has a plot twist.
 
 At the end of the first booster draft, Luo crushed his draft pod and *WON ALL THREE* of his matches! 
 
-![](http://media.wizards.com/2017/events/gphk17/gpHongKong2017_Day2_RyanLuo3.jpg)  
+![](https://i.ormos.uk/84/d8/84d8986514a0ba8ab6c199a8be87db19fe05963ba0fcf80042e109544117a24e.jpg)\
 *Ryan Luo and the "3-0 Naya Train Wreck"* 
 
 "I couldn't believe it when I won my first two rounds and nobody could believe it when I won the third."
@@ -235,7 +235,7 @@ Kuo offered us some words of wisdom. "Sometimes, it is very powerful if you draf
 
 Kuo's strategy for the weekend was to stick to a color instead of focusing on a tribe... and he did!
 
-![](http://media.wizards.com/2017/events/gphk17/gpHongKong2017_Day2_TzuChingKuo1.jpg)  
+![](https://i.ormos.uk/e6/eb/e6ebbad920ec4110285e3b9421125ef262163cb5d700ec5d0dbe288afc198c86.jpg)\
 *Tzu Ching Kuo showcased his innovative strategy.* 
 
 By focusing off a single color, he would end up being able to play most of his cards no matter how horribly the draft went. Also, if you cut off a single color, you could also get rewarded handsomely in the second pack.
@@ -325,7 +325,7 @@ Utilising this strategy, it was possible to ignore creature types and still end 
 </div>
 </section>
 
-![](http://media.wizards.com/2017/events/gphk17/gpHongKong2017_Day2_TzuChingKuo2.jpg)  
+![](https://i.ormos.uk/d0/14/d014bb73625175a18880ece813154e3fd382067eac7aec0a8862d9d13e859e7d.jpg)\
 *The only white cards in Tzu Ching Kuo's draft deck, which are also red!* 
 
 In this particular case, he also picked up a trio of [Sky Terror](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky+Terror)s, which he was happy to splash. In the end, Kuo started out 2-0, before stumbling on lands and flooding out in the third round. Regardless, we believe his words of wisdom were worth considering and it was refreshing to learn about one of the numerous strategies in the world of *Ixalan* Limited! 
@@ -334,7 +334,7 @@ In this particular case, he also picked up a trio of [Sky Terror](https://web.ar
 
 On the other hand, Thirawat Chaovarindr had a different opinion. The Thai player recently placed second at the National Championship, meaning that he would be representing his country at the World *Magic* Cup later this year. Going into the format, he had a strategy in mind before the day even started.
 
-![](http://media.wizards.com/2017/events/gphk17/gpHongKong2017_Day2_ThirawatChaovarindr.jpg)  
+![](https://i.ormos.uk/92/1a/921a0989ac84ab2f3f04d9c735a845e26257a2613ff4a275c7a545caf232a949.jpg)\
 *Thirawat Chaovarindr was hooked on Black-Red Pirates.* 
 
 After observing recent trends through his practice, Chaovarindr felt that the way to go was by choosing the archetype which he felt was the most underdrafted.
@@ -435,7 +435,7 @@ Let's check out his deck which he played to a 2-1 finish! Aye, aye, Captain! Per
 
 Over the past decade, (14) Lee Shi Tian proved to the world that he was one of the greatest forces to be reckoned with. Since his very first Grand Prix Top 8 in Birmingham 2008 - which he won - he had come a long way. From a relative unknown to a regular Grand Prix fixture, he had since transformed into a Pro Tour machine, making five Pro Tour Top 8s since 2012.
 
-![](http://media.wizards.com/2017/events/gphk17/gpHongKong2017_Day2_LeeShiTian10.jpg)  
+![](https://i.ormos.uk/58/10/5810a8c3367d6fcece7fdd60f9080866be525acab5d883c1a7cddef0350de0a7.jpg)\
 *Tenth time's a charm!* 
 
 Today, when he reached the Top 8, he bumped up his number of lifetime Grand Prix Top 8s from nine to ten. Double digits. Must be a great feeling. To make this occasion even more momentous, he became *exactly* the 50th player to reach 10 or more Grand Prix Top 8s, creating a piece of history which will forever be remembered in the annals of time. 
@@ -456,5 +456,5 @@ In the third and final game of the entire tournament, he curved out beautifully 
 
 Sato's previous best result was a Top 4 finish at Grand Prix Shanghai in 2015, and today, he bettered his own record by winning it all!
 
-![](http://media.wizards.com/2017/events/gphk17/gpHongKong2017_Day2_ReiSato1.jpg)  
+![](https://i.ormos.uk/df/2c/df2ccc92c52bde13d85cad4866d1f1327f83dafd1ede989f50c32962de63da23.jpg)\
 *Congratulations to Sato Rei, your Grand Prix Hong Kong 2017 Champion!*

@@ -79,7 +79,7 @@ render_recovery:
 
 Looking to begin your journey into *Magic*'s Multiverse of possibilities? Then check out the brand-new Starter Kit 2023, releasing September 8, 2023. With cards from the last year of *Magic* sets, these two 60-card decks give you a sample of the fun to be had with this game.
 
-![Starter Kit 2023](https://media.wizards.com/2023/images/daily/Uj2ndhgS_Starter_EN.png)
+![Starter Kit 2023](https://i.ormos.uk/08/7c/087cccf099961b90b097236d01056ea029b3dfaf9a52f176607ac861f87392c2.png)
 
 Starter Kit 2023
 

@@ -94,7 +94,7 @@ It is not the first time he has seen the window before him, but in this hanging-
 
 Where the other families take opportunities like this to highlight their scions, Olivia seizes the lion's share of attention for herself. Oh, there are others sprinkled here and there—feather, scale, and tooth—but she reigns supreme throughout. From her presence at the top to her portrait in the center. . .to her standing now at the base of the window, arm in arm with Edgar Markov.
 
-![Edgar, Charmed Groom](https://media.wizards.com/2021/images/daily/d4IiyT0L3B.jpg)
+![Edgar, Charmed Groom](https://i.ormos.uk/af/94/af94e101166aa740c3bd1bf8faf3b73ca92dc7afd3fb75aa90e4befbb5f38b6a.jpg)
 
 Edgar, Charmed Groom | Art by: [Volkan Baga](https://web.archive.org/web/20211110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Volkan%20Baga%22%5D)
 
@@ -146,7 +146,7 @@ And when she looks to him from within her feathered prison it is with the same p
 
 Another thought follows: Olivia can't have brought Sigarda here solely to serve as a gift.
 
-![Sigarda's Imprisonment](https://media.wizards.com/2021/images/daily/E0QLEswAzv.jpg)
+![Sigarda's Imprisonment](https://i.ormos.uk/de/15/de154dfa08ed72e94b7711f4ab8ec379549dbb5a11bc9ec8032cfc18c876521b.jpg)
 
 Sigarda's Imprisonment | Art by: [Bryan Sola](https://web.archive.org/web/20211110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Bryan%20Sola%22%5D)
 
@@ -218,7 +218,7 @@ Blood stains his shirt, his skin, his hands—but he stands unyielding before th
 
 "Sorin," says Olivia, baring her fangs, "you're ruining my *special day*."
 
-![Arterial Alchemy](https://media.wizards.com/2021/images/daily/ue1gR6mvNN.jpg)
+![Arterial Alchemy](https://i.ormos.uk/0d/7f/0d7f2c0d36d4b6866597724b7bca8efafd80964d7aec93629b9d341e4ecdd138.jpg)
 
 Arterial Alchemy | Art by: [Caio Monteiro](https://web.archive.org/web/20211110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Caio%20Monteiro%22%5D)
 
@@ -304,7 +304,7 @@ There, at the altar: a geist of some sort bursting from the key. No—not a geis
 
 The spirit turns toward her. Brows knit over spectral eyes. "You did."
 
-![Katilda, Dawnhart Martyr](https://media.wizards.com/2021/images/daily/68Hf1lMuME.jpg)
+![Katilda, Dawnhart Martyr](https://i.ormos.uk/09/87/098747f515d08bf7579fae97275c7e7e4a4dcba68bbfe7ee2106ebbc76179368.jpg)
 
 Katilda, Dawnhart Martyr | Art by: [Miguel Castañón](https://web.archive.org/web/20211110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Miguel%20Casta%c3%b1%c3%b3n%22%5D)
 
@@ -374,7 +374,7 @@ Sorin stands among them.
 
 In that moment, he notices two things: first, that Olivia and his grandfather are, unfortunately, mostly unharmed; second, the glass is not the only thing that's shattered.
 
-![Sanctify](https://media.wizards.com/2021/images/daily/itVYFuMt25.jpg)
+![Sanctify](https://i.ormos.uk/32/d8/32d82742138d42160f40b5260ac955ffb7377424c83824bb5e48041d20dbb3fb.jpg)
 
 Sanctify | Art by: [Kasia 'Kafis' Zielinska](https://web.archive.org/web/20211110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Kasia+%u2018Kafis%27+Zieli%u0144ska%22%5d)
 

@@ -58,7 +58,7 @@ Though Jadine Klomparens is a Pro Tour rookie, she has made a large splash on th
 
 Klomparens' draft deck was a blue-black controlling beast. Let's just say the combined toughness of her deck was much higher than its power. It could bounce creatures seemingly indefinitely as it chiseled way with unblockable and flying creatures. All the while, she would draw and discard to fuel large spells like [Treasure Cruise](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) and [Necropolis Fiend](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropolis+Fiend).
 
-![](http://media.wizards.com/2014/events/ptktk/r3_chapin_klomparens.jpg)
+![](https://i.ormos.uk/ee/47/ee47b184955977c9d59f587e1c8919f0128b0cfb35a9ab67387b11c66b66e418.jpg)
 
 *The seventeenth-ranked player Patrick Chapin and rising star Jadine Klomparens faced off for the opportunity to enter Day One's Constructed rounds unscathed.*
 
@@ -74,7 +74,7 @@ Chapin played the aggressor—especially after the Boon made his grizzly into a 
 
 And it did. Chapin used his opponent's setback to knock Klomparens down a few pegs, develop his board, drop her to 11, and took out some of her blockers. He passed back to Klomparens up on life, and creatures (which, after trades included a face-up [Woolly Loxodon](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woolly+Loxodon) and a [Bloodfire Expert](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodfire+Expert)).
 
-![](http://media.wizards.com/2014/events/ptktk/r3_chapin.jpg)
+![](https://i.ormos.uk/37/5d/375d4f7460bc41d6bdb401318d6a0e029bb116f61280a0f50de28013f7475920.jpg)
 
 *Chapin applies some pressure on his mana-starved opponent with some big threats.*
 
@@ -96,7 +96,7 @@ Chapin sunk to 10 on Klomparens' attack, and used a [Dragonscale Boon](https://w
 
 Chapin's back was against the wall. He fired off the [Crater's Claws](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crater%27s+Claws) for just enough to kill Klomparens out of nowhere. But then Klomparens revealed her [Waterwhirl](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waterwhirl). She cast it and returned Chapin's only Ferocious creature to his hand. Instead of getting hit for 12 and dying, she got hit for less than that and lived.
 
-![](http://media.wizards.com/2014/events/ptktk/r3_klomparens.jpg)
+![](https://i.ormos.uk/2e/1f/2e1fac36b3b5fa385424265661eb5ba3b9ea2cdb916a0fd9d468754ce60370b1.jpg)
 
 *Klomparens crafts a board and play that could defeat even a lethal [Crater's Claws](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crater%27s+Claws).* 
 

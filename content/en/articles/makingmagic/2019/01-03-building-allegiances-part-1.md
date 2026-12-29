@@ -124,7 +124,7 @@ With that out of the way, let's start talking guild mechanics. Normally, I go in
 
 The first thing I did when we started the joint *Guilds of Ravnica*-*Ravnica Allegiance* vision design was to make a list of every existing keyword mechanic and ability word that felt appropriate for any of the ten guilds.
 
-![](https://media.wizards.com/2018/images/daily/MM20190102_whiteboard.jpg)
+![](https://i.ormos.uk/cd/db/cddb837563e4d6639544e13f4362848f6f6b8263e94f07a7a97288d9e4f046ed.jpg)
 
 One of the slam-dunk obvious ones was proliferate for Simic.
 

@@ -76,7 +76,7 @@ render_recovery:
 ---
 Predicting opponents in *Magic* is hard, but rewarding. If you can intuit the spells and actions of other players before they're made, using some sort of telepathy, you have a significant advantage over them.
 
-![](http://media.wizards.com/2015/images/daily/cardart_M14_Jace-Memory-Adept.jpg)
+![](https://i.ormos.uk/41/f2/41f2578fdfcc101763db1bbff8d5ef5d84dd6cd00d8bd6d2452f0a0950ebe7b0.jpg)
 
 [Jace, Memory Adept](https://web.archive.org/web/20150723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Memory+Adept) | Art by [D. Alexander Gregory](https://web.archive.org/web/20150723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22D.+Alexander+Gregory%22%5D)
 

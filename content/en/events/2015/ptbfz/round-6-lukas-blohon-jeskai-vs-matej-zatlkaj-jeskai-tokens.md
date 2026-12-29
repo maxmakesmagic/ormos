@@ -67,7 +67,7 @@ It was a battle of friends in the feature match area, as Matej Zatlkaj sat down 
 
 Representing is something both players were already doing quite well. They entered Round 6 at 4-1, and one of them would walk away from this match in a great position to finish Day One on a roll.
 
-![](http://media.wizards.com/2015/events/ptbfz/r6_blohon_zalkaj.jpg)  
+![](https://i.ormos.uk/fe/be/febe53e36d27731874a1155fa613f57ab776f7c7c0064626975d07e6a2dfdb6f.jpg)\
 *EUreka teammates Lukas Blohon and Matej Zatlkaj settled in to a duel between different Jeskai strategies.*
 
 # The Decks
@@ -84,7 +84,7 @@ A pair of [Mystic Monastery](https://web.archive.org/web/20151016000000/https://
 
 It was a race that Zatlkaj was well-prepared to kick into high gear. He led his fourth turn with [Jeskai Ascendancy](https://web.archive.org/web/20151016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy), then following up using [Wild Slash](https://web.archive.org/web/20151016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Slash) to remove Blohon's Jace before activating and then transforming his own to unleash [Jace, Telepath Unbound](https://web.archive.org/web/20151016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Telepath+Unbound). Along with the Ascendancy trigger, he was able to even life totals at 14 apiece.
 
-![](http://media.wizards.com/2015/events/ptbfz/r6_zatlkaj.jpg)  
+![](https://i.ormos.uk/44/b4/44b4632122a85b6f990be26c90dda1160212df0499318d479f8c6194e4ce00e6.jpg)\
 *Zatlkaj was content on showing off the "fair" side of [Jeskai Ascendancy](https://web.archive.org/web/20151016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy) at this Pro Tour.*
 
 On the back foot thanks to Zatlkaj's huge turn, Blohon tried to fight back, casting [Hangarback Walker](https://web.archive.org/web/20151016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) and hoping for an opportunity to block. And while he got it on the next turn, it was far from what he had envisioned. Zatlkaj led the turn with a second [Jeskai Ascendancy](https://web.archive.org/web/20151016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy), then following up with a Jace-powered [Fiery Impulse](https://web.archive.org/web/20151016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Impulse) to burn out the Rider before closing with a [Treasure Cruise](https://web.archive.org/web/20151016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) for a total of five [Jeskai Ascendancy](https://web.archive.org/web/20151016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy) triggers. That was enough to earn the concession a turn later.
@@ -95,7 +95,7 @@ Both players traded resources early before again matching [Mantis Rider](https:/
 
 The next turn showed exactly why Blohon valued his [Mantis Rider](https://web.archive.org/web/20151016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) so highly, as a second one joined and the pair began to truly pressure Zatlkaj's life total. That forced him to use [Silkwrap](https://web.archive.org/web/20151016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silkwrap) to remove one of the Riders, but Blohon had [Dragonlord Ojutai](https://web.archive.org/web/20151016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) to provide an un-targetable blocker and another potent attacker.
 
-![](http://media.wizards.com/2015/events/ptbfz/r6_blohon.jpg)  
+![](https://i.ormos.uk/77/3b/773b0aa5f1e2b7c7a7b889898b827b3681c3da214e4f547a08202bbc0271084b.jpg)\
 *Blohon went with the more traditional Jeskai deck, omitting any fancy splashes or enchantments.*
 
 That prompted Zatlkaj to tap the brakes. He threw one Goblin into the Dragonlord's claws to enable the raid trigger on a follow-up [Wingmate Roc](https://web.archive.org/web/20151016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc) to match Blohon's air force. Blohon mustered a 3/3 [Hangarback Walker](https://web.archive.org/web/20151016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker), and with a small shrug Zatlkaj, sent his entire team into the red zone. A flurry of blocks later and Zatlkaj revealed why he felt so confident: [Jeskai Charm](https://web.archive.org/web/20151016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Charm), granting his team +1/+1 and lifelink. That knocked Blohon down to a scant 2 life, and a [Crackling Doom](https://web.archive.org/web/20151016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Doom) finished him off the next turn, sending Zatlkaj into the next round with a 5-1 record.

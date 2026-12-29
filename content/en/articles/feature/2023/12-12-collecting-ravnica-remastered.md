@@ -65,13 +65,13 @@ render_recovery: []
 
 Ten guilds. Ten color pairs. Characters and stories spanning thirteen *Magic* sets across 16 years. [*Ravnica Remastered*](https://web.archive.org/web/20231212000000/https://magic.wizards.com/en/products/ravnica-remastered) will be available in stores January 12, 2024, bringing amazing reprints and collectible favorites to a unique drafting experience all its own!
 
-![Ravnica Remastered Ral Zarek Key Art](https://media.wizards.com/2023/images/daily/en_p7we3lbr8puc.jpg)
+![Ravnica Remastered Ral Zarek Key Art](https://i.ormos.uk/67/7a/677ae0e5fd418bbcdc4c862a9d29f1e542794835a01afa6a5b4e3bcb2fdb36dd.jpg)
 
 ## *Ravnica Remastered* Details
 
-![Ravnica Remastered Set Logo](https://media.wizards.com/2023/images/daily/en_stlthe2edrex.png)
+![Ravnica Remastered Set Logo](https://i.ormos.uk/fb/aa/fbaa1db16e8f1c444f336f763e018f4c73c87a5f89564b8bf98eea10bcd82dac.png)
 
-![Ravnica Remastered Set Symbol](https://media.wizards.com/2023/images/daily/druz5ne1tath.png)
+![Ravnica Remastered Set Symbol](https://i.ormos.uk/56/2f/562f543c5d5deddff4cf705505f5edc6bbd5df6790041231cc5c0c61421c2857.png)
 
 *Ravnica Remastered*
 
@@ -81,7 +81,7 @@ Ten guilds. Ten color pairs. Characters and stories spanning thirteen *Magic* se
 
 **Website**: [*Ravnica Remastered*](https://web.archive.org/web/20231212000000/https://magic.wizards.com/en/products/ravnica-remastered)
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20231212000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/omY1ePWS8) 
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20231212000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/omY1ePWS8)
 
 *Ravnica Remastered* is available to preorder online at [Amazon](https://gtly.to/omY1ePWS8), at [your local game store](https://web.archive.org/web/20231212000000/https://locator.wizards.com/), and elsewhere *Magic* products are sold.
 
@@ -172,11 +172,11 @@ Serialized cards can only be found in Collector Boosters. Serialized cards are a
 
 ## DRAFT BOOSTERS
 
-![Ravnica Remastered Draft Booster Display](https://media.wizards.com/2023/images/daily/en_8roblcr9blsi.png)
+![Ravnica Remastered Draft Booster Display](https://i.ormos.uk/6c/ce/6cce5db0ec89cc3cfa0469b71ec929cc1588dfec1f0d4f56aba73eaf03e6186d.png)
 
 *Ravnica Remastered* Draft Booster Display
 
-![Ravnica Remastered Draft Booster Breakdown](https://media.wizards.com/2023/images/daily/en_n8uSDNu9use2.jpg)
+![Ravnica Remastered Draft Booster Breakdown](https://i.ormos.uk/72/38/72382b476c1dbb3b0e81d1e1a21a75027be0c718f6627c96b12eecae975f1ca4.jpg)
 
 Here are the full contents of *Ravnica Remastered* Draft Boosters:
 
@@ -206,11 +206,11 @@ This mana slot is curated to promote a unique drafting experience that is exclus
 
 ## COLLECTOR BOOSTERS
 
-![Ravnica Remastered Collector Booster Display](https://media.wizards.com/2023/images/daily/en_chacradr3pra.png)
+![Ravnica Remastered Collector Booster Display](https://i.ormos.uk/74/c0/74c0100f30960193ede6791f76e86abbfd817e0730c939078fe1c93939a8c8f0.png)
 
 *Ravnica Remastered* Collector Booster Display
 
-![Ravnica Remastered Collector Booster Breakdown](https://media.wizards.com/2023/images/daily/en_j28Nu487DNwy.jpg)
+![Ravnica Remastered Collector Booster Breakdown](https://i.ormos.uk/c6/2a/c62ab4db3ead2094bffa6ce700b962e7ad59fe3545d26ecbbd3ced66fcd52365.jpg)
 
 The *Ravnica Remastered* Collector Booster display contains 12 *Ravnica Remastered* Collector Boosters. Collector Boosters are the only boosters that contain the borderless shock lands and serialized retro frame cards.
 

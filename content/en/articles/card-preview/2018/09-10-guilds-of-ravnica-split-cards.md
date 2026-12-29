@@ -80,7 +80,7 @@ And what an option that is with Resurgence. Bogged down in a board stall and nee
 
 Of course, your opponents might not. Did I mention that Resurgence *also* gives you an additional combat phase? Facing down a control opponent where Response doesn't do much? Well, I guarantee an additional combat phase sure will. First strike, vigilance, two attacks—all at the cost of just five mana. That's a powerful card no matter how you slice it (and the Boros Legion will be doing plenty of slicing and dicing in *Guilds of Ravnica), plus* it comes on top of an already strong play in Response.
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_uc5qEa5Upv.jpg)
+![](https://i.ormos.uk/cf/be/cfbe3872f5245dd3ad2da5c0e0f0a786be443f16d017f7f5e4bfc4b1418df1cf.jpg)
 
 Resurgence | Art by: [Daarken](https://web.archive.org/web/20180910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BDaarken%5D)
 

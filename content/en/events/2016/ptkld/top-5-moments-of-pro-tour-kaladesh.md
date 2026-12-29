@@ -64,7 +64,7 @@ There was a time when combo decks were permanently part of the Standard metagame
 
 * * *
 
-![](http://media.wizards.com/2016/events/ptkld/m_ben_hull4.png) ![](http://media.wizards.com/2016/events/ptkld/m_mikas_matsoukas4.png)
+![](https://i.ormos.uk/c3/6f/c36fda9adf6c3b8c267b9fdcfe3983e550cd09413e38db40f0f5c021c6cfe2f3.png) ![](https://i.ormos.uk/4e/d2/4ed2a4fb792d1892001c7390af3cde60cccfcc84ae41ccd767c8927a00ce49f4.png)
 
 # 4\. First Pro Tour, First Top 8s for Ben Hull and Makis Matsoukas
 
@@ -78,7 +78,7 @@ What an impressive finish for the Pro Tour newcomers, and a great way to start a
 
 * * *
 
-![](http://media.wizards.com/2016/events/ptkld/m_matthew_nass.jpg)
+![](https://i.ormos.uk/f0/99/f09944379a5d52e060fb4c63c6a10281d6f9aa88bfea07083fd6d852600f5d52.jpg)
 
 # 3\. Matthew Nass Gets his Long Overdue Top 8
 
@@ -92,7 +92,7 @@ Congrats to Matthew on his overdue, well-deserved Top 8 this weekend.
 
 * * *
 
-![](http://media.wizards.com/2016/events/ptkld/m_carlos_romao.jpg)
+![](https://i.ormos.uk/f7/19/f719e9671784d5af07aca343deb998176baf0988cec19ba6e7d367817df6507a.jpg)
 
 # 2\. Carlos Romao Goes Back-to-Back-to-Back
 
@@ -104,7 +104,7 @@ While Romao didn't win Pro Tour *Kaladesh* this weekend, he did make it to the T
 
 * * *
 
-![](http://media.wizards.com/2016/events/ptkld/a_PTKLD-20161016-888.jpg)
+![](https://i.ormos.uk/9b/04/9b04cdfc99bb748fb6c5f4b14c94910975b668e520d22ca4609d1918a7cebc7f.jpg)
 
 # 1\. Shota Proves he's a Control Genius
 

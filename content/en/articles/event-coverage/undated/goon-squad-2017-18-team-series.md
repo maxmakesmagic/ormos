@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/GoonSquad_Team.jpg)
+![](https://i.ormos.uk/b6/51/b6516ce782dfeda6ea6c49fcd4c6c068619fe71c75b89489da5f2521b7aa86ee.jpg)
 
 Comprised of RPTQ players and GP top finishes, Goon Squad is looking to turn their qualifications into a lot more.
 

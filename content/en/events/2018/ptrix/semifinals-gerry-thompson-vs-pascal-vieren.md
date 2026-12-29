@@ -64,7 +64,7 @@ The games between these midrange/controlling decks were poised to take a while. 
 
 The matchup also featured two potentially important interactions. First, if Vieren would manage to transform [Thing in the Ice](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thing+in+the+Ice) into [Awoken Horror](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awoken+Horror), all of Thompson's [Bedlam Reveler](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bedlam+Reveler)s would stay on the battlefield. They are Horrors, after all. Second, Thompson only had one white source in his entire deck. If Vieren would be able to destroy [Sacred Foundry](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Foundry) with [Field of Ruin](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Field+of+Ruin), then that would be a big play.
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-sf-thompson-vieren.jpg)  
+![](https://i.ormos.uk/65/a1/65a106c7983f7e606db4141eedf958ad208d02dd00cbaaae0902535b32eb6721.jpg)\
 *Would it be Gerry Thompson who would move on to be a potential two-time Pro Tour winner, or would Pascal Vieren keep his streak without any losses going for the weekend?*
 
 # The Games
@@ -75,7 +75,7 @@ Both players followed up their turn one card draw spell with a creature on turn 
 
 Thompson bought turns by chump-blocking with Spirit tokens and eventually drew into a [Terminate](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate) with [Bedlam Reveler](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bedlam+Reveler), but by that time it was already too late. Vieren had cast [Young Pyromancer](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer) and had resolved [Ancestral Vision](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision), and the resulting board presence overpowered Thompson.
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-sf-vieren.jpg)  
+![](https://i.ormos.uk/c3/d8/c3d86acd74b14c9a0164f67f9faa2c59c4c3d2841a8aa54002f1e5fae4b0f2ef.jpg)\
 *Vieren's deck choice served him well all three days, earning him a record that few ever achieve on the Pro Tour and a boost towards the same Pro Club status that his brother Peter possesses.*
 
 In Game 2, Thompson started by slightly improving his hand with [Faithless Looting](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting), while Vieren had the dream start of Island, [Ancestral Vision](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision). One of those card draw spells is better than the other in a control mirror, and things didn't look better for Thompson after his [Inquisition of Kozilek](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek) revealed that Vieren was holding not one, not two, but three [Cryptic Command](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command)s!
@@ -88,7 +88,7 @@ Eventually, Vieren cast [Thing in the Ice](https://web.archive.org/web/201802040
 
 Although Thompson managed to prolong the game, the [Awoken Horror](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awoken+Horror) kept chipping away at his life total. Several turns later, Vieren led the match 2-0. Thompson would now have to win three games straight if he were win the match.
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-sf-thompson.jpg)  
+![](https://i.ormos.uk/36/20/36203c9a3f1221f928d175f4bcc51461732f3e864bd242ec7f47282dc3011eb7.jpg)\
 *Thompson battled back from a difficult position and low life totals all weekend, and he found himself in a similar position during his semifinal match.*
 
 Game 3 was a relatively quick one. Thompson, on the play, stuck a turn-two [Young Pyromancer](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer) while Vieren lacked an answer. [Faithless Looting](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting), [Manamorphose](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manamorphose), and [Collective Brutality](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Brutality) quickly produced three tokens while Vieren was not getting anywhere.

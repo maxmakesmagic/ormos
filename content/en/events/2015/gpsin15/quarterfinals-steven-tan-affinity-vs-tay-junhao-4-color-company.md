@@ -60,7 +60,7 @@ This will be Tan's third Top 8, although first in a Constructed format, while Ta
 
 Placing higher in the Swiss rounds, Tan naturally chose to go first, opening with Memnite and [Vault Skirge](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge) before adding a pair of [Signal Pest](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest)s to the board.
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_T8_Jun-Hao.jpg)  
+![](https://i.ormos.uk/5c/b2/5cb203f3124c40194b88e0127388d379930dae82258387f3f6f3c83d8af71e46.jpg)\
 *Tay Junhao*
 
 In an attempt to stem the bleeding, Tay cracked his [Windswept Heath](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windswept+Heath) for a Plains and showed [Path to Exile](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile).
@@ -87,7 +87,7 @@ Tay: "Ask the judge if I can change my deck!"
 
 The second game went marginally slower, with [Darksteel Citadel](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Citadel) into [Springleaf Drum](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum) paving the way for [Mox Opal](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Opal) to bring out [Etched Champion](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion) on Turn 2. Tay simply laid three lands. [Cranial Plating](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating) came out and quadrupled Tay's clock, who could only muster up a [Scavenging Ooze](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze) for defense.
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_T8_Tan.jpg)  
+![](https://i.ormos.uk/d0/f4/d0f4fc75776dc0378de38e894a6ac822ba1fd2c2c3c5c563fa4f506336c78770.jpg)\
 *Steven Tan*
 
 With no way to destroy artifacts en-masse, Tay was quickly rendered helpless to the mechanical onslaught. A second [Etched Champion](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion) and [Torpor Orb](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torpor+Orb) was just icing on the cake.

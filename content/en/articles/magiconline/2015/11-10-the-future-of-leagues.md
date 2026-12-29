@@ -72,7 +72,7 @@ Greetings, *Magic Online* players, and happy *Magic Online* Takeover Week!
 
 I'm Chris Kiritz, Digital Product Manager for *Magic Online*, and my job is to ensure that new features and projects are as awesome as can be before we ship them. Most recently, I was on the team that delivered Constructed Leagues (as well as the internal tool that helps manage them).
 
-[![](http://media.wizards.com/2015/images/daily/Download_MTGO-Button_WOL.png)](https://web.archive.org/web/20151110000000/http://magic.wizards.com/node/823031)
+[![](https://i.ormos.uk/c0/07/c00718764ccc496204d22807328295b1d1600fb2b07494fba507269b2a99d425.png)](https://web.archive.org/web/20151110000000/http://magic.wizards.com/node/823031)
 
 Today I want to check in on those Constructed Leagues, and then talk little about what the future holds for *Magic Online*, including the status of Sealed Deck Leagues. (Spoiler alert: They're coming in 2016.) Let's get to it.
 
@@ -90,7 +90,7 @@ As for the technical side, Leagues have been very solid with no major issues. On
 
 Even with the initial success of Constructed Leagues, we still have room to grow. To this end, we're exploring additional ways to expand our offerings, including looking at additional Constructed formats and League structures, evaluating matchmaking, and, of course, delivering Sealed Deck Leagues.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Kor-Castigator.jpg)
+![](https://i.ormos.uk/b4/9a/b49a7b868ef37f2d18e361d07175b0deeadcaec80fbcdb82eba4f6c56f9c4bb3.jpg)
 
 [Kor Castigator](https://web.archive.org/web/20151110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Castigator) | Art by [Greg Opalinksi](https://web.archive.org/web/20151110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Greg+Opalinski%22%5D)
 

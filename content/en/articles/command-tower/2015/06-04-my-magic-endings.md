@@ -78,7 +78,7 @@ render_recovery:
 
 While Semisonic's "Closing Time" was one of the perennial choices of graduation songs through the early 2000s, it's that line that's stuck with me through the years.
 
-![](http://media.wizards.com/2015/images/daily/cardart_FatedRetribution.jpg)
+![](https://i.ormos.uk/8e/89/8e89beda5aa63c5f25315f2b1f128fddf5865e74808883b15ac5a3239f7dc9b8.jpg)
 
 [Fated Retribution](https://web.archive.org/web/20150604000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fated+Retribution) | Art by [Jonas De Ro](https://web.archive.org/web/20150604000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jonas%20De%20Ro%22%5d)
 

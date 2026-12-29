@@ -209,7 +209,7 @@ Welcome, scattering Mirrans and glorified Phyrexians, to the first preview week 
 
 Which is exactly what we got.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf140_phyrexian.jpg) 
+![](https://i.ormos.uk/86/2f/862f2e7a9671405cb8b74403cf48bbdb51de13af387077a05626ef7ad946a53f.jpg)
 
   
 
@@ -221,14 +221,14 @@ Power is an appealing concept. Having it means strength, stability, and the abil
 
 One facet of power that has remained unchanged, however, has been the access to abundant mana. While there are several cards that provide explosive access to mana, there are two that really stand out among the many: Mirari's Wake and Gauntlet of Power.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf140_card01a.jpg) ![](http://media.wizards.com/images/magic/daily/sf/sf140_card01b.jpg)
+![](https://i.ormos.uk/dd/20/dd203ae80b68056ae25e57a69f25eddf4b4d53c14d14057d867bd2966d5108c6.jpg) ![](https://i.ormos.uk/4b/e1/4be12cf272e2b126f2fbc62ed74e46a0d3462962a52317b9b9cfba998fee6d95.jpg)
 
 Mirari's Wake is an impressive enchantment. Not only does it pump up all your creatures, it doubles the amount of mana just about every land produces, and it does this without sharing any of the power with your opponents. The only real downside is that this costs both white and green, making it tricky to include in decks that aren't running those colors already.
 
 It's this card's strength that makes it a highly sought-after holy grail around my local game store. For example, it took me over a year and a half to find one for trade and actually make the deal happen!
 
   
- ![](http://media.wizards.com/images/magic/daily/sf/sf140_card02a.jpg) ![](http://media.wizards.com/images/magic/daily/sf/sf140_card02b.jpg)
+ ![](https://i.ormos.uk/2a/10/2a108276ee9c341c1835847a42ce7d6b800bc175d809da94859557b80825be97.jpg) ![](https://i.ormos.uk/57/ed/57ed98a4bf4a144d58118f5f4b0bb03a3429ef296a7f2fef3f44a4d69af8c9f6.jpg)
 
 Similar to Mirari's Wake, Gauntlet of Power provides a boost to creatures and mana. However, the function of being an artifact (and more universal to use) here means that the features are shared among all players: *everyone* gets to use what they can from the Gauntlet. As an added twist on top of this, the mana feature only works for basic lands; that's easy to build around but limits you flexing your full deck-building desires.
 
@@ -252,7 +252,7 @@ Don't let the Mirran watermark fool you. Caged Sun is exactly what every Phyrexi
 > *   Positives that only benefit you, and not the entire table of players
 > *   A mana effect that benefits any of your lands that produce the chosen color, not just basics
 
-![](http://media.wizards.com/images/magic/daily/sf/sf140_sun.jpg) 
+![](https://i.ormos.uk/c2/55/c255b903c74b4d1c76c5076fcfdbfaf4df40c01d86a9d390a9ad2476f381c2f7.jpg)
 
   
 
@@ -507,7 +507,7 @@ Mana ramping is open to any deck with Caged Sun, and a deck I've been thinking a
 
 Hapless Researcher, Enclave Cryptologist, and Faerie Mechanist are all blue bodies to tap that can also help filter down to the cards you're looking for, with Fabricate serving as the ultimate ender of games. Whether it's beating down with the likes of Wurmcoil Engine and Steel Hellkite, or creating an exorbitant amount of mana with Pili-Pala to power through a Masticore (of either variety) or Blue Sun's Zenith, you can choose your own destiny on the wheel of awesome artifact creatures.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf140_3Cards1.jpg) 
+![](https://i.ormos.uk/95/6b/956bd16c3d1c7c281c5b6ac5849b15fce0e0719e0281aae577402194cc046b56.jpg)
 
   
 

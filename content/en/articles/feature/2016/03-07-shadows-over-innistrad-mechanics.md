@@ -126,7 +126,7 @@ The front faces of DFCs (and some back faces) each have an ability that *transfo
 
 It's pretty important that all the cards in your deck are indistinguishable from one another from the back. Nowadays, most people use opaque card sleeves to accomplish this. If you're playing with DFCs and opaque card sleeves, you're good. But some people don't use sleeves, especially in Limited events. What then?
 
-![](http://media.wizards.com/2016/images/daily/eksIEJe2hF_list.png)
+![](https://i.ormos.uk/78/24/78242106dbd0d7d22c1aa0df9ecaa14dd322741fb28ba158ce0764fd5dccf1a5.png)
 
 Note that most of the names aren't actually blacked out on the card, we just can't tell you what they are yet. Or don't want to. It's all the same to you.
 

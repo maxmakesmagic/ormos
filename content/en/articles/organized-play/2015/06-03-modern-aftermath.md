@@ -72,13 +72,13 @@ But for now, let's take a look at a few things coming up in June.
 
 While the Grand Prix circuit takes a much needed weekend off after Chiba, Utrecht, and Las Vegas, we're back into full swing next week.
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Charlotte-Black%202.png)
+![](https://i.ormos.uk/7c/8d/7c8d7ceb47e4db7fd2c0343bb52ecfe3cb3b37ebd6a56838d2c64ec53a844356.png)
 
 First up is Grand Prix Charlotte, which is fittingly Modern following the three *Modern Masters 2015 Edition* Grand Prix. Charlotte also has a history of *Magic* Grand Prix, as the last Grand Prix Charlotte sported a few thousand dedicated *Magic* players. Grand Prix Charlotte runs from June 12–14.
 
 The theming for this Grand Prix is based around [Noble Hierarch](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch), one of the cards in *Modern Masters 2015 Edition*. In fact, all players who register for the main event receive this playmat featuring artwork of the Hierarch!
 
-![](http://media.wizards.com/2015/images/daily/EN_GP_FAQ_Charlotte_Gallery_Mat.png)
+![](https://i.ormos.uk/71/81/7181834ed1a63dd51a177c472798eac46b4e9998f34426b4dfe768df860a05b4.png)
 
 In addition to that, there are other opportunities to earn sweet [Noble Hierarch](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch) swag. Packs of [Noble Hierarch](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch) sleeves are available to select main event registrants based on the registration package they sign up for, and sleeves are also offered in select side events with entry or as prizes.
 
@@ -88,11 +88,11 @@ After Charlotte is the first of two double-Grand Prix weekends. On June 19–21,
 
 All participants at Grand Prix Copenhagen also get a playmat that commemorates iconic Modern combo superstar [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker).
 
-![](http://media.wizards.com/2015/images/daily/EN_GP_FAQ_Copenhagen_Gallery_Mat.png)
+![](https://i.ormos.uk/b3/94/b394a370ca48108e373939054f55665172a5d3a6198750d3cee8ccd84e56e490.png)
 
 Everyone who registers for the Grand Prix Providence main event receives a playmat featuring Esper Dragons all-star removal [Foul-Tongue Invocation](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foul-Tongue+Invocation).
 
-![](http://media.wizards.com/2015/images/daily/EN_GP_FAQ_Providence_Gallery_Mat.png)
+![](https://i.ormos.uk/62/ec/62ec04da5a4ff9a39bfcb9fc4d434367eb284de5c6a3fc2e524e8d51b4301e0a.png)
 
 * * *
 
@@ -100,11 +100,11 @@ The month of June wraps up with two Grand Prix in two different continents June 
 
 All participants who compete in the Grand Prix Singapore main event receive a playmat featuring the art of [Mox Opal](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Opal).
 
-![](http://media.wizards.com/2015/images/daily/EN_GPsingapore_playmat.png)
+![](https://i.ormos.uk/c2/a8/c2a8dafb6af50e7742416f028c0c909f599599ee9ecdef1d78a4e2d1cd2817d9.png)
 
 Buenos Aires main event participants who opt for the appropriate registration package will receive a playmat featuring the art of [Duress](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) from *Dragons of Tarkir*.
 
-![](http://media.wizards.com/2015/images/daily/EN_GP_FAQ_BuenosAires_Gallery_Mat.png)
+![](https://i.ormos.uk/c7/f9/c7f91e250f2e7630d466e752c486d493218c735cca26ee437b5b1bc26b7f3aae.png)
 
 The month of June is packed, so check back regularly, starting next weekend, for live coverage if you're not going!
 

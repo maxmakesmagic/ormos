@@ -56,7 +56,7 @@ This weekend marked the first Modern Grand Prix since the release of *Guilds of 
 
 # A Stacked Field
 
-![](http://media.wizards.com/2018/events/gpatl18/manvatto.jpg)
+![](https://i.ormos.uk/49/9d/499d57a8bdbcde5f738e0310691aee0abc54d7a85509a06ba84ba648075e919c.jpg)
 
 Given that the [Pro Tour](/en/articles/event-coverage/undated/pro-tour-guilds-of-ravnica-event-information) will be held in the same venue next weekend, an abundance of pros took the opportunity to fly into Atlanta early, including [Player of the Year hopefuls](/en/articles/competitive-gaming/2018/10-12-player-of-the-year-playoff-and-pro-streaming) Luis Salvatto and Seth Manfield. Another notable visitor was Ondřej Stráský, who not only won the last [Modern Grand Prix](/en/articles/event-coverage/undated/grand-prix-stockholm-2018) but also had a memorable interaction at the border.
 
@@ -88,7 +88,7 @@ Speaking of Dredge...
 
 One of the Modern decks that had gained the most from *Guilds of Ravnica* was [Dredge](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dredge). Although [Creeping Chill](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Chill) has not fundamentally altered the deck, it has revitalized it. Draining up to 12 life over the course of the game provides reach, helps [Bloodghast](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodghast) get active, and is hard to interact with. The deck performed very well in the first couple of weeks after *Guilds of Ravnica*'s release, both online and offline, and plenty of people brought it to Atlanta this weekend.
 
-![](http://media.wizards.com/2018/events/gpatl18/levy.jpg)
+![](https://i.ormos.uk/4b/ab/4babaf62f7fa6806fb05f5294afbeaeffbe1bb1d788b1f63b6f89529f69a7baa.jpg)
 
 To learn more about what [Creeping Chill](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Chill) does for the deck, I talked to Hall of Famer Raphaël Lévy, who wrote an article including a [gameplay video](http://magic.tcgplayer.com/db/article.asp?ID=14935) on the deck last week. "[Creeping Chill](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Chill) makes the deck a bit less consistent, because you cut some dredge cards, but your draws can be so much better. You get the extra turn you need to win, and that makes all the difference," he told me. "For example against Burn, sometimes you were just one turn behind. [Helixing](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) for three is so much better...you only get a turn, but you make sure you never die."
 
@@ -103,7 +103,7 @@ To learn more about what [Creeping Chill](https://web.archive.org/web/2018110300
 
 Another deck that got a considerable boost from *Guilds of Ravnica* was Jund—the most popular home for [Assassin's Trophy](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assassin%27s+Trophy). [Assassin's Trophy](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assassin%27s+Trophy) is an extremely efficient and versatile answer that can hit any permanent, giving the deck a huge upgrade to the removal suite. [Abrupt Decay](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay), for instance, was unable to target [Jace, the Mind Sculptor](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) or [Urza's Tower](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower). And [Dreadbore](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreadbore) couldn't hit [Hardened Scales](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hardened+Scales) or [Amulet of Vigor](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amulet+of+Vigor). With [Assassin's Trophy](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assassin%27s+Trophy), you no longer have to make compromises.
 
-![](http://media.wizards.com/2018/events/gpatl18/hendriks.jpg)
+![](https://i.ormos.uk/43/0c/430c3daba6aeb3246ecc21e344ba166403613707cd7cc856877ded103cf53e73.jpg)
 
 "Not having to play something narrow like [Dreadbore](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreadbore) is nice," Pro Tour Dominaria Top 8 competitor Thomas Hendriks told me when explaining why Jund got better. "The reason why I think Jund might be good now is that you have [Assassin's Trophy](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assassin%27s+Trophy) for previously problematic matchups like Blue-White for [Teferi, Hero of Dominaria](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Hero+of+Dominaria) and [Azcanta](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azcanta), and the deck is naturally good against graveyard decks because you have maindeck [Scavenging Ooze](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze)s and graveyard hate in the sideboard."
 
@@ -118,7 +118,7 @@ Another factor, as Michael Bonde pointed out to me, is that Assassin's Trophy ma
 
 The final *Guilds of Ravnica*-enabled deck that I would like to highlight was made possible by [Arclight Phoenix](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arclight+Phoenix). Ideally, it is discarded to [Faithless Looting](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting) on turn 1, followed by [Manamorphose](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manamorphose) and two [Lightning Bolt](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) on turn 2 to get a hasty 3/2 for free. When it works, it's incredible, and several different builds had been making the rounds on *Magic Online*.
 
-![](http://media.wizards.com/2018/events/gpatl18/gpatl18_stern.jpg)
+![](https://i.ormos.uk/aa/42/aa4289028f7638b2027f7290785e03b3d9ed053d5378ed1fb0b4cf57ac10e331.jpg)
 
 As most of the three-bye pros were focused on Standard for the upcoming Pro Tour and just picked the deck they already had experience with before the release of *Guilds of Ravnica*, only one of them registered an Arclight Phoenix deck: nine-time Grand Prix Top 8 competitor Jon Stern. He played two leagues with this mono-red version he found, went 10-0, added blue for [Thing in the Ice](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thing+in+the+Ice), and locked it in. "I think it's great. It's a burn deck but it attacks in different ways."
 
@@ -130,7 +130,7 @@ Although Stern narrowly missed Day 2, I saw several [Arclight Phoenix](https://w
 
 # Twelve 8-0 Players in the Lead
 
-![](http://media.wizards.com/2018/events/gpatl18/collage.jpg)
+![](https://i.ormos.uk/6f/9d/6f9d97b2549b1a914febfc31ea406e668466c227b943b9afafef3f494bf11ee5.jpg)
 
 Twelve players reached the end of Day 1 with undefeated 8-0 records. Congratulations to Michael Bonde, Sol Malka, Thiago Rodrigues, Thomas Lee, Jacob Ballington (top row, left-to-right), Yam Wing Chun, Caleb Scherer, Florian Trotte, Gonçalo Pinto, Marcelino Freeman (bottom row, left-to-right), Martin Jůza, and James Baggett (not pictured)!
 

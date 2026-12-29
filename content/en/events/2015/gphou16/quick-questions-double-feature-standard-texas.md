@@ -54,7 +54,7 @@ render_recovery: []
 ---
 It's a Quick Questions double feature! Grand Prix Houston is well under way, and I accosted a few players between rounds and get their opinions on both the Standard format and the Lone Star State.
 
-![](http://media.wizards.com/2016/events/gphou16/gphou16_qq-1_huey.jpg)  
+![](https://i.ormos.uk/34/00/3400814dd8841b9a932837436f544d0340cf1afc8cc5ef478cb92e0c49f8dc71.jpg)\
 *Athena Huey*
 
 **Athena Huey**, streamer Elantris
@@ -69,7 +69,7 @@ Texan? I don't know. Are there any big hat cards? Or I think there's a card that
 
 * * *
 
-![](http://media.wizards.com/2016/events/gphou16/gphou16_qq-1_holiday.jpg)  
+![](https://i.ormos.uk/eb/fa/ebfa42c6773ab5b16fa77c7a2981a37368466e9ce27e21e9a48600b496b7c279.jpg)\
 *Nathan Holiday*
 
 **Nathan Holiday**, Team Face-to-Face
@@ -84,7 +84,7 @@ Texan? Maybe [Whirling Dervish](https://web.archive.org/web/20160227000000/http:
 
 * * *
 
-![](http://media.wizards.com/2016/events/gphou16/gphou16_qq-1_lipp.jpg)  
+![](https://i.ormos.uk/8d/2a/8d2a341f93a3dfb9bd9272f0067c3f669ece854e18e264f4eb029e88e69cb023.jpg)\
 *Scott Lipp*
 
 **Scott Lipp**, Team East-West Bowl
@@ -99,7 +99,7 @@ Texan card? Judging from outside, I'm going to say [Chaos Orb](https://web.archi
 
 * * *
 
-![](http://media.wizards.com/2016/events/gphou16/gphou16_qq-1_ochoa.jpg)  
+![](https://i.ormos.uk/64/b1/64b1ef54956ac003011db0f58b5e277d4a5c9889f8792d325520b65a9ac2c6b1.jpg)\
 *David Ochoa*
 
 **David Ochoa**, Team Channel Fireball
@@ -114,7 +114,7 @@ Texan Magic card? I guess it depends on what your idea of Texan is, and to me it
 
 * * *
 
-![](http://media.wizards.com/2016/events/gphou16/gphou16_qq-1_costa.jpg)  
+![](https://i.ormos.uk/6d/47/6d47e802339313b78b7cc841e5b5067e5996d98653daad33d80025b88a3a4d4b.jpg)\
 *Matt Costa*
 
 **Matt Costa**, Team Pantheon
@@ -129,7 +129,7 @@ In general? Oh man . . . [Scout the Borders](https://web.archive.org/web/2016022
 
 * * *
 
-**![](http://media.wizards.com/2016/events/gphou16/gphou16_qq-1_egashira.jpg)**  
+**![](https://i.ormos.uk/6f/81/6f8193ef1d0b2ade02ba9984b4ade248e525bb12620372db83746b5745b63665.jpg)**\
 *Kenji Egashira*
 
 **Kenji Egashira**, streamer NumotTheNummy
@@ -144,7 +144,7 @@ As I'm eating a Snickers bar here . . . it's got to be [Jace, Vryn's Prodigy](ht
 
 * * *
 
-![](http://media.wizards.com/2016/events/gphou16/gphou16_qq-1_duke.jpg)  
+![](https://i.ormos.uk/70/28/70281357ba673ad6cb9945f92929d8ef0fd9ab7b979f365205fc63108350adec.jpg)\
 *Reid Duke*
 
 **Reid Duke**, Team Pantheon

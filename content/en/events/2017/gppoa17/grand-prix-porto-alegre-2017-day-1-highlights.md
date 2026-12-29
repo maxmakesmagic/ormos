@@ -77,12 +77,12 @@ While this is a Standard event, you'll realize that a Grand Prix so much more th
 
 One of the earliest stories to spread like wildfire was this one player who registered 60 Mountains for the main event. Judges were perplexed but somewhat happy that the deck check only required approximately five seconds.
 
-![](http://media.wizards.com/2017/events/gppoa17/gpPortoAlegre2017_60Mountains.jpg)  
+![](https://i.ormos.uk/c1/a3/c1a3ca283298ae7a384a3e1d2d02a1d6fc173ee49dcbc362b8974251745aaaba.jpg)\
 *It's so puzzling that even Tezzeret's wondering.*
 
 The reason was plain and simple. It was the only legal deck that he could cough up. Jean Hubner considers himself exclusively a Legacy and Modern player at heart and doesn't actually own any Standard cards.
 
-![](http://media.wizards.com/2017/events/gppoa17/gpPortoAlegre2017_JeanHubner.jpg)  
+![](https://i.ormos.uk/5c/7d/5c7dfbfc63d6095abbc3df9e4ff9f128246baa3c182af0fb48d6ac4044b2cb10.jpg)\
 *Jean Hubner, he who doesn't want to miss out on a Premier Event.*
 
 As a fan of Eternal formats, he did participate in the previous Grand Prix Porto Alegre when the format was Modern Constructed. Despite not being able to play with his favorite Red-Green Tron deck this weekend, he wasn't about to miss out on a Premier Event, especially one that is so near from home.
@@ -93,7 +93,7 @@ Hubner really wanted to be here no matter what, just to revel in the *Magic* atm
 
 "I registered as VIP in the main event but my real plan was to play in side events all weekend. My friends think I'm being funny but all I wanted to be a participant of this Grand Prix, even if it is for just one round," which is also why he actually played in Round 1 of Grand Prix Porto Alegre 2017.
 
-![](http://media.wizards.com/2017/events/gppoa17/gpPortoAlegre2017_60MountainsRuse.jpg)  
+![](https://i.ormos.uk/a0/17/a017a6387e5ae002a53dbeddf434dd77cd27695c7b3d0d553a9ef9a6987a3575.jpg)\
 *This picture is totally "not" staged.*
 
 Naturally, the [Empty City Ruse](https://web.archive.org/web/20170319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empty+City+Ruse) didn't last long and he got smashed really quickly, dropped, and then dashed off for the "Power Legacy" with his entirely foiled out Omnitell deck!
@@ -120,7 +120,7 @@ And then, there are some who're just interested to stay alive long enough to att
 
 Entering the battlefield, [Aethertide Whale](https://web.archive.org/web/20170319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethertide+Whale) creates sufficient energy for one [Aetherworks Marvel](https://web.archive.org/web/20170319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) activation while dodging removal almost as elegantly as [Bristling Hydra](https://web.archive.org/web/20170319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bristling+Hydra). Most importantly, if you're trying to find [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20170319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger) but unfortunately fail, netting [Aethertide Whale](https://web.archive.org/web/20170319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethertide+Whale) isn't so bad either because you're instantly gaining back six energy, allowing you to try again next turn!
 
-![](http://media.wizards.com/2017/events/gppoa17/gpPortoAlegre2017_AethertideWhaleUlamog.jpg)  
+![](https://i.ormos.uk/68/c5/68c583a8873d5b7d563a1e584e27f754e762aeb0c9f658af63462d72bf550ec0.jpg)\
 *[Aethertide Whale](https://web.archive.org/web/20170319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethertide+Whale) spotted on the loose!*
 
 One tip though.
@@ -149,7 +149,7 @@ Carvalho also shared that it feels like a Mardu Vehicles deck, except that it ha
 
 "Both decks play a lot of overlapping cards, for example [Heart of Kiran](https://web.archive.org/web/20170319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran), [Walking Ballista](https://web.archive.org/web/20170319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Ballista) and [Scrapheap Scrounger](https://web.archive.org/web/20170319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger), but the other threats make the deck very different. The removal in the format are not very well-positioned to deal with Eldrazis, if you get what I mean."
 
-![](http://media.wizards.com/2017/events/gppoa17/gpPortoAlegre2017_PedroCarvalho.jpg)  
+![](https://i.ormos.uk/91/d4/91d4a2d2941605a0f368723b28c3cb9c96cab6c002ed1388d209c2a15105dab4.jpg)\
  Magic Online *veteran and Gold Pro Pedro Carvalho battles it out in the Feature Match area.*
 
 For example, while [Shock](https://web.archive.org/web/20170319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) is a common inclusion to take down [Toolcraft Exemplar](https://web.archive.org/web/20170319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toolcraft+Exemplar), [Veteran Motorist](https://web.archive.org/web/20170319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Motorist) and [Saheeli Rai](https://web.archive.org/web/20170319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saheeli+Rai), it does nothing against hardier Eldrazis and the same is somewhat true for [Fatal Push](https://web.archive.org/web/20170319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatal+Push). That's saying a lot considering these cards are the premium one-mana removal spells of the format.
@@ -240,7 +240,7 @@ Emilia Aratanha is a dazzling personality that brings joy to any *Magic* tournam
 
 “I've been playing *Magic* since Ice Age and I also have an older brother who plays. Together, we grew up around strong gaming culture and *Magic* is one of the best experiences I have. When I was a little girl, he brought me to our first Grand Prix at Rio de Janeiro, although I forgot whether it was the one in 1998 or 2001 (the third Grand Prix Rio de Janerio was in 2013). All I remembered that I got a Wrath of God autographed and I believe I met Mark Rosewater, although I was probably still too young to know any better!”
 
-![](http://media.wizards.com/2017/events/gppoa17/gpPortoAlegre2017_EmiliaCupcake.jpg)  
+![](https://i.ormos.uk/16/cb/16cbfda2b292fe72b79e1d1b259d987640c03e6136f13bb9ded46fe393094d78.jpg)\
 *Meet Emilia Aratanha and her Aether Cupcake!*
 
 These were the earliest *Magic*-related memories of Aratanha and since that it has blossomed into a lifetime of love. Originally from Rio de Janeiro, Aratanha moved to Sao Paulo and was faced with a disposition that is not unlike what someone from out of town would face. Despite her seemingly outgoing facade, Aratanha is still human and occasionally faces social anxiety.
@@ -253,7 +253,7 @@ Most importantly, she felt like she had found family.
 
 This was when she decided she would start baking cupcakes for everyone.
 
-![](http://media.wizards.com/2017/events/gppoa17/gpPortoAlegre2017_KaladeshCupcakes.jpg)
+![](https://i.ormos.uk/b0/f2/b0f2f08569c3dd8e9e2ef98fadccd8b13b57f6ff94ff754efaccf0e1736fc526.jpg)
 
 “I'm a history teacher by profession, not a baker. However, I wanted to thank my friends for welcoming into their community so I learned how to. Since Prerelease events occur every quarter, I would bake cupcakes every three months and distribute them out as we played in the tournament. I'm really glad they liked it. Some of my friends loved it so much they asked me whether I accepted orders for them. The store owner also offered me store credit and even free entry to the next Prerelease tournament in exchange for more cupcakes but I always politely declined. This soon became 'a thing' for my friends and nowadays I would bake them for Grand Prix as well. This weekend, my friends are calling them the 'Aether Cupcakes'.”
 
@@ -265,7 +265,7 @@ However, life isn't always a bed of roses. A few years back, Aratanha had a brus
 
 Her friends from the store she most regularly frequents did something really sweet, perhaps sweeter than any of the cupcakes she had ever baked for them. That's saying a lot because she admitted to putting quite a fair bit of sugar in them.
 
-![](http://media.wizards.com/2017/events/gppoa17/Magic_Battle_for_Zendikar_boosters.png)
+![](https://i.ormos.uk/07/ea/07ea2173c26808866e15afbd452c35f813884216146291eddb5288695e25934f.png)
 
 Her friends attended the *Battle for Zendikar* prerelease, saved up all their *Battle for Zendikar* boosters which they won as prizes and showed up at the hospital later in the evening. There, they had their very own little prerelease right by Aratanha's bedside. This was truly a slice of paradise.
 
@@ -279,7 +279,7 @@ Before leaving the ward, Bartolini said to Aratanha, “I'm going to give this S
 
 These powerful words of affirmation were a vital force in empowering Aratanha's will to rehabilitate. Eventually, she succeeded in walking out of the cold, white building and succeed in winning her match against her friend.
 
-![](http://media.wizards.com/2017/events/gppoa17/gpPortoAlegre2017_Emilia2HG.jpg)
+![](https://i.ormos.uk/98/1a/981af268b3d41573d5f70e5ac86f627041702c7511d3d9eeb2459352a47cc238.jpg)
 
 A little cupcake goes a long way and who would have known that her habits of baking them four times a year would forge a bunch of close-knitted lifelong friends who so very much treated each and every Prerelease event as a family reunion. 
 
@@ -293,13 +293,13 @@ While the attendance of Grand Prix Porto Alegre might be a little less than befo
 
 In particular, there is one activity that is literally causing quite a bit of commotion, in a healthy, orderly way though. A free-to-join event jointly organized by the close-knitted YouTubing community and game stores, there is a rather interesting "quest-styled" event that challenges its participants to embark on a journey.
 
-![](http://media.wizards.com/2017/events/gppoa17/gpPortoAlegre2017_QuestYoutubers.jpg)
+![](https://i.ormos.uk/dc/01/dc018868a8301cd6011ec50049205cd71abe78f157ced805b2479885bdfe96d4.jpg)
 
 The premise is that you're a planeswalker and you're roaming the world while unlocking achievements, gathering companions, seeking treasures and unraveling the mysteries of the universe.
 
 There are a list of "quests" and some of them are listed on the above "quest board". Some of these tasks are rather simple while some other tasks are rather impossible, unless you get a little creative.
 
-![](http://media.wizards.com/2017/events/gppoa17/gpPortoAlegre2017_QuestBoard.jpg)
+![](https://i.ormos.uk/66/94/66942ee25eb6fff082651bd305c2f7ba8f5d285dd8f46b4104f234d494a86e47.jpg)
 
 Let's start with the easy ones. For example, there is a gunslinging area where you need to challenge the "guardians" to a match of *Magic*. Defenders of booster packs, if you will, because winners walk away with an assortment of freebies. The format is chosen by the respective guardian and it ranges from Standard to Modern to Legacy, all the way to Commander or even Pauper.
 
@@ -313,7 +313,7 @@ You'll also need to grab hold of Hall of Famer Willy Edel, who is working behind
 
 Or... he could simply be hiding from you.
 
-![](http://media.wizards.com/2017/events/gppoa17/gpPortoAlegre2017_WillyEdelHiding.jpg)  
+![](https://i.ormos.uk/3c/de/3cde0cc666638554dd9bdcff61cc6a357b86006f9cd03ea4ec0f91db0b7cf001.jpg)\
 *You can't see me.*
 
 You'll also need to take a photo with a cosplayer, which is something that is not possible unless you bended the rules a little. Since we're not in Japan, unlike Frank Karsten, there aren't so many people cosplaying around here. Creative gamers proceeded to *game* the system by loading a picture on their tablets, putting it next to their face and then taking a selfie with their own camera phone.
@@ -324,13 +324,13 @@ Also, there's also a hunt for certain items. For example, adventurers are asked 
 
 Perhaps the most interesting facet of the event is how you're actually forced encouraged to interact with other people to actually complete some of these quests. Working together, these newfound friends were able to complete the challenge faster than anyone else!
 
-![](http://media.wizards.com/2017/events/gppoa17/gpPortoAlegre2017_QuestWinners.jpg)
+![](https://i.ormos.uk/85/d8/85d81d46f1b042a5292d1336850055e6b6536cda7db774e6b272fb32120e202b.jpg)
 
 All in all, the event was extremely well-received and participants received prizes regardless of how many boxes they managed to check off. In addition to complete Commander decks, deck boxes, card sleeves and a bunch of promos, everyone who joined in had a ton of fun, which makes everyone a winner already.
 
 **Day 1's 9-0 Players**
 
-**![](http://media.wizards.com/2017/events/gppoa17/gpPortoAlegre2017_Day1-9-0-players.jpg)**  
+**![](https://i.ormos.uk/35/a2/35a24850d52476e9c1ccd264439156dbc7d98b935e43f6fe6e984d4a6a5bb39b.jpg)**\
 *Alexandre Cunha De Oliveira (left) and Sebastian Pozzo (right) zoom to the top!​*
 
 At the top of the standings are Sebastian Pozzo and Alexandre Cunha De Oliveira, who remain the only two 9-0's left in the tournament. Both Brazilian players have chosen to show up with Mardu Vehicles, which is widely accepted as one of, if not the best, decks in the format.
@@ -343,7 +343,7 @@ Pozza's and Cunha De Oliveira's decklists differ by just a few cards and they ha
 
 However, several big names are on their tails, including Grand Prix Porto Alegre 2015 finalist Vagner William Casatti and Pro Tour *Shadows over Innistrad* Top 8 competitor Luis Salvatto who are at 8-1 records. Standing at 7-2, there are also Pro Tour *Aether Revolt* Champion Lucas Esper Berthoud, Grand Prix Porto Alegre 2015 Champion Marcos Paulo De Jesus Freitas, and Grand Prix Sao Paulo Champion Guilherme Merjam!
 
-![](http://media.wizards.com/2017/events/gppoa17/gpPortoAlegre2017_PVJace.jpg)
+![](https://i.ormos.uk/9b/27/9b279648e505ee0c6159437dab6388b96fd325a01f1fdf7a32e5a84b7791edf2.jpg)
 
 Check back with us tomorrow as Rich Hagon and Pro Tour Hall of Famer Paulo Vitor Damo da Rosa will be in the booth all weekend delivering the most exciting moments of Porto Alegre!
 

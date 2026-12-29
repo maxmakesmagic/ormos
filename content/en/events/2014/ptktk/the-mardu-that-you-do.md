@@ -67,7 +67,7 @@ In Limited, Mardu plays spoiler to every greedy drafter at the table. There has 
 
 Mardu is also the only clan that wants to play [Valley Dasher](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valley+Dasher). And often, it actively wants it. Though the card is a bit divisive in the community, both Christian Calcano and Miguel Gatica are members of the elite "Five-Dasher" Club. [Valley Dasher](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valley+Dasher)s start pressuring the second turn, and when your opponent opens slowly with a morph, you just play a second one and attack with both 2/2s. They lose the morph and take two more damage. And really, what do you care? You were just going to attack again and cast [Timely Hordemate](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timely+Hordemate) next turn anyway. 
 
-![](http://media.wizards.com/2014/events/ptktk/calcano_mardu.jpg)
+![](https://i.ormos.uk/f4/07/f407943cac53b46b469f509da39c4020dfe5f8cffc87395f1f7c89acf64d2847.jpg)
 
 *Christian Calcano is a proud supporter of the elite Five Dasher Club.* 
 
@@ -81,7 +81,7 @@ Team Revolution, the French/Israeli/All-Over team that shocked the world at Pro 
 
 When playing a big, board-controlling deck without blue, you often have the same problems—if your opponent doesn't play creatures to win, or plays with counterspells, you have to plan well. Revolution liked the deck because, like many of the teams, their testing revealed that control wasn't very good (although the Blue-Black deck is still going strong, just talk to Andrew Cuneo), and unlike other decks of this sort, they have a good game against combo. So both of the usual deficiencies were covered.
 
-![](http://media.wizards.com/2014/events/ptktk/frenchmen_mardu.jpg)
+![](https://i.ormos.uk/f5/d0/f5d0e036e76c6c740b029ad0651f894e7450b40ed298b65fe4b93273450282e6.jpg)
 
 *The three frenchmen, friends and teammates, saw the value in their much slower and less raid-happy take on Mardu.* 
 

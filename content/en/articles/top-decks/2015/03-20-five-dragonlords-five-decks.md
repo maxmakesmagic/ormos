@@ -69,7 +69,7 @@ render_recovery:
 ---
 The Dragonlords have arrived and they are issuing commands—commands we have no choice but to follow, or at least try and build around. I hear and obey.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DragonlordAtarka.jpg)
+![](https://i.ormos.uk/bb/40/bb4059f5e6579b8a8df024e13887342c1e3fee3b88e4d71832e23c63a6f245b7.jpg)
 
 [Dragonlord Atarka](https://web.archive.org/web/20150320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka) | Art by [Karl Kopinski](https://web.archive.org/web/20150320000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Karl+Kopinski%22%5d)
 
@@ -168,7 +168,7 @@ The rest of the deck is removal and Sidisi tutor targets, with an eye toward ans
 
 **You Should Play Atarka If:** You like fireballing things, casting huge threats, and using your graveyard as a resource.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DragonlordDromoka.jpg)
+![](https://i.ormos.uk/66/cd/66cdaa4aeab6b520716623aaf323ad744ed2abaca5dc59a400830921f0f6def8.jpg)
 
 [Dragonlord Dromoka](https://web.archive.org/web/20150320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Dromoka) | Art by [Eric Deschamps](https://web.archive.org/web/20150320000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Eric+Deschamps%22%5d)
 
@@ -231,7 +231,7 @@ This is the same GW Devotion deck that has been very successful recently, and th
 
 **You Should Play Dromoka If:** You like stalled boards, adding 26 mana to your mana pool, and mastering things both seen and unseen.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DragonlordKolaghan.jpg)
+![](https://i.ormos.uk/0a/74/0a749b222ff26b383d2c04c0b8ae25f98fc81e37efed6e652007424db914c1ba.jpg)
 
 [Dragonlord Kolaghan](https://web.archive.org/web/20150320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Kolaghan) | Art by [Jaime Jones](https://web.archive.org/web/20150320000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jaime+Jones%22%5d)
 
@@ -320,7 +320,7 @@ Kolaghan attacks early and attacks often, while still retaining the ability to t
 
 **You Should Play Kolaghan If:** You like attacking.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DragonlordOjutai.jpg)
+![](https://i.ormos.uk/67/39/67393add27cd2f216157b10ef540c41a9efa91404db6285ab48428daabc2e875.jpg)
 
 [Dragonlord Ojutai](https://web.archive.org/web/20150320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) | Art by [Chase Stone](https://web.archive.org/web/20150320000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Chase+Stone%22%5d)
 
@@ -402,7 +402,7 @@ The rest of the deck is value spells, from the draw-smoothing [Anticipate](https
 
 **You Should Play Ojutai If:** You like being tricky, getting value, and switching from control to aggro in a heartbeat.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DragonlordSilumgar.jpg)
+![](https://i.ormos.uk/5b/bd/5bbd831ae1a39fcd23ff1389cfd41d77a19be69cbc6aaad4727b19385deaf716.jpg)
 
 [Dragonlord Silumgar](https://web.archive.org/web/20150320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Silumgar) | Art by [Steven Belledin](https://web.archive.org/web/20150320000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Steven+Belledin%22%5d)
 

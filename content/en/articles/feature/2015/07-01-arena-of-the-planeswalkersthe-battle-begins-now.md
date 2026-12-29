@@ -65,10 +65,10 @@ For months we've been teasing out bits of information about [*Arena of the Plane
 
 And now, the game has arrived.
 
-![](http://media.wizards.com/2015/images/daily/Arena_PW_logo.png)
+![](https://i.ormos.uk/b6/ec/b6ecc640502b969f967ecbf10c58706da7e4d7cb7e8014bdaa8a1fcc2d1528ef.png)
 
 That's right, *Arena of the Planeswalkers* is now available from select retailers, with expanded product availability increasing throughout the month.
 
 Pick up your copy today and ensure you're the last Planeswalker standing!
 
-![](http://media.wizards.com/2015/images/daily/MTG_BoardGame.png)
+![](https://i.ormos.uk/f8/35/f8351fb72fabbf3ae720cfbe66f6b13c207734741aea654006ed77015a8a99b1.png)

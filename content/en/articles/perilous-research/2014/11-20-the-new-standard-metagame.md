@@ -68,7 +68,7 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
-[![](http://media.wizards.com/2014/images/daily/topper_pr20141120.jpg)](https://web.archive.org/web/20141120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386507)
+[![](https://i.ormos.uk/02/76/02761513f3f5e622aff9745b8611e7c572583af23a32e71989f9a98165c5b994.jpg)](https://web.archive.org/web/20141120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386507)
 
 Welcome back to Perilous Research, DailyMTG.com's exclusive *Magic Online* column. Over the last few weeks, the Standard metagame has changed drastically. Today, we'll examine what happened to Standard and take a look at the decks that emerged on top of the metagame as a result.
 

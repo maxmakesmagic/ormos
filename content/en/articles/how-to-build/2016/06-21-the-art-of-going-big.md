@@ -73,7 +73,7 @@ But sometimes you want to do more. You want to play a spell that makes your oppo
 
 *Sometimes you want to go big.*
 
-![](http://media.wizards.com/2016/images/daily/HB20160621_Ula.png)
+![](https://i.ormos.uk/b6/4c/b64c38288d0a6e8d880730cb355ec0dd5af1d6a6d347cc9754cd60ad69f89203.png)
 
 Winning always feels good, but nothing feels quite as good in *Magic* as a big creature or spell dropped in front of an opponent while she is still building a board. When going big works, it can feel like you're playing a different game; conversely, when the strategy falls flat, it feels like falling off the rails. But if you are preparing to win big, you need to prepare to lose big too. That's the thrill of pursuing this strategy, which always has some place in any set of *Magic*.
 
@@ -188,7 +188,7 @@ Reanimation in Standard, by contrast, isn't really that exciting as a "cheat." M
 
 I've covered lots of cheating and rushing to play big spells, but not everyone is in a rush to go big.
 
-![](http://media.wizards.com/2016/images/daily/HB20160621_Spells.png)
+![](https://i.ormos.uk/82/97/8297c80e8820adacb124d71b44a95eac789e801bf3073cb944ff44919af761dd.png)
 
 The Mono-Blue Prison deck that Martin Müller first popularized is like playing *Magic* from another era sometimes. The deck invests in time- and cost-reduction with a payoff of casting multiple big spells. [Jace's Sanctum](https://web.archive.org/web/20160621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Sanctum) makes card draw cheap, but also game-changing spells like [Part the Waterveil](https://web.archive.org/web/20160621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Part+the+Waterveil). The deck seeks to get to a place where it generates multiple consecutive turns of card drawing until it can kill the opponent with a huge [Rise from the Tides](https://web.archive.org/web/20160621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+from+the+Tides). The deck isn't fast at all and is fragile against certain cards, but it's great at delaying until it goes big.
 

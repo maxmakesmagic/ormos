@@ -71,7 +71,7 @@ render_recovery:
 The power of the gods of Theros are closer than ever to the mortal realm.  
   
 
-![](http://media.wizards.com/images/magic/daily/ct/2014/ct_wk06_286_cardart_nykthosshrinetonyx.jpg)
+![](https://i.ormos.uk/26/24/2624043d99749d5671273148484687db9b90e8d8c380260f16da6d76ff516a38.jpg)
 
 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20140213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx) | Art by [Jung Park](https://web.archive.org/web/20140213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jung%20Park%22%5D)
 

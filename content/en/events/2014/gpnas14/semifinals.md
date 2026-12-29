@@ -96,7 +96,7 @@ When asked how he was fairing, Hampton said, "If he has [Cruel Ultimatum](https:
 
 Jess Hampton finished very quickly and earned a point for his team, defeating Pat Cox.
 
-![](http://media.wizards.com/2014/events/gpnas14/gpnash_semis_hampton-wilson.jpg)
+![](https://i.ormos.uk/ab/69/ab690ad964bb3483f0d129a54137880bd21bacfc0e39a23a92d2421edffaf5c5.jpg)
 
   
 
@@ -142,7 +142,7 @@ Matt Nass earned the second point for his team, by defeating David Sharfman.
 
 Though the match had concluded, because of the other games, apparently Wilson and Beasley did not get enough *Magic* yet (do we ever?), and finished the game honorably. 
 
-![](http://media.wizards.com/2014/events/gpnas14/gpnash_semis_wilson_team.jpg)
+![](https://i.ormos.uk/55/3a/553a5d38658a84dd5fc3930e453b3b5061b0557cab871d8e39b5128500a52057.jpg)
 
   
 

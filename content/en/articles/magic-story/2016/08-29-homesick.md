@@ -116,7 +116,7 @@ She laughed lightly. "Why on earth should I? Do what you want." She waved over h
 
 "Never do, sweetie. Best to live unfettered." She tapped a finger against her lips. "Air races are dangerous for most. But after Emrakul, the perils of goblins with rockets strapped to their backs seems distinctly...non-perilous for you."
 
-![Goblin Test Pilot](http://media.wizards.com/2016/images/daily/cardart_DGM_Goblin-Test-Pilot.jpg)
+![Goblin Test Pilot](https://i.ormos.uk/9f/2d/9f2d7650d667153bb0bb848c3f40efc8e3e408777418b09f5a03db6f4afd3a8a.jpg)
 
 [Goblin Test Pilot](https://web.archive.org/web/20160829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Test+Pilot) | Art by [Svetlin Velinov](https://web.archive.org/web/20160829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Svetlin+Velinov%22%5d)
 
@@ -264,7 +264,7 @@ There were a dozen ways into Jace's library, not counting the hidden passages he
 
 The marble table at the center was normally covered with Jace's neatly squared stacks of notes. He'd moved that into a private office; the library had become a common room because the table was the only one in the house large enough to accommodate them all. He'd visibly twitched when they started taking meals there.
 
-![Jace's Sanctum](http://media.wizards.com/2016/images/daily/cardart_ORI_Jaces-Sanctum.jpg)
+![Jace's Sanctum](https://i.ormos.uk/13/6e/136e7549b487ae36a62928de12cbc5a9457e5b13efe3c8b32f43dc19667678cb.jpg)
 
 [Jace's Sanctum](https://web.archive.org/web/20160829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Sanctum) | Art by [Adam Paquette](https://web.archive.org/web/20160829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Adam+Paquette%22%5d)
 
@@ -330,7 +330,7 @@ Across the table from her, Gideon eyed their mutual preparations thoughtfully.
 
 Chandra slumped further down in her chair, pulled her goggles down over her eyes, and folded her arms tight across her chest.
 
-![Art by Tyler Jacobson](http://media.wizards.com/2016/images/daily/c4rd4r7_K8YUhAb69S.jpg)
+![Art by Tyler Jacobson](https://i.ormos.uk/b2/6c/b26c7cf5ddb5c17cb66a5bcba11d1f21c2d3482a0e2b65957109cb36e85e66c8.jpg)
 
 Art by [Tyler Jacobson](https://web.archive.org/web/20160829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler+Jacobson%22%5d)
 
@@ -726,7 +726,7 @@ She shuddered, aching, unsteady legs pushing up, arms shaking as they unfolded f
 
 *"Nissa?"*
 
-![Art by Zack Stella](http://media.wizards.com/2016/images/daily/c4rd4r7_g3Yufwr95l.jpg)
+![Art by Zack Stella](https://i.ormos.uk/96/de/96de53870886e139b893f839ec8b67e0cd166e58212f480238c52a72ae984091.jpg)
 
 Art by [Zack Stella](https://web.archive.org/web/20160829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zack+Stella%22%5d)
 

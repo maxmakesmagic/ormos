@@ -72,11 +72,11 @@ We had some pieces of art prepared for this event by our artist friends with lum
 
 Panagiotis Gritzos crafted the Eldritch Moon itself with Emrakul's Tentacles emerging from its depths. It kind of resembled the card [Imprisoned in the Moon](https://web.archive.org/web/20160920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imprisoned+in+the+Moon) and the tentacles were painted with luminous colors.
 
-![](http://media.wizards.com/2016/images/daily/ML20160920_Moon.jpg)
+![](https://i.ormos.uk/80/55/8055c09335de281057410adab6436372a69323792839800bf2248e271a5c9663.jpg)
 
 Aigli Vogdanou used transparent sheets to lay her art on then folded some of them into tubes. All the paint was illuminated when hit by black light and it resembled tentacles.
 
-![](http://media.wizards.com/2016/images/daily/ML20160920_Aigli.jpg)
+![](https://i.ormos.uk/e6/6a/e66a3104335897ffb0539f975d4b1fc2d2241bfc1c52abf1448fd96c4563f7d7.jpg)
 
 We then added decorations to our playroom, keeping in mind to make it as dark as possible. We used black tablecloths to cover up all the tables, placed a lot of candles all over them, and used some rich red details to spice it up. Then we installed some black lights in the playroom to interact with all the fine art and make it stand out! We hung a black curtain at the entrance of the playroom and placed Avacyn (the big stand) to guard it so no one entered before the event.
 
@@ -84,7 +84,7 @@ At the Command Center, they focused on touch and taste. For touch, they "zombif
 
 Karina (my wife and co-owner of the store) made a big Emrakul shaped cake (Emra-cake) and many Eldrazi-shaped cupcake monstrosities. Each player who won a round could "eliminate" (eat) an Eldrazi and those players dressed as "Zombies" could eat whenever they wanted. Once the cupcake-shaped Eldrazi were all defeated, the Top 8 of the event could eliminate (eat) Emra-cake and save the store from the Titan Eldrazi's invasion.
 
-![](http://media.wizards.com/2016/images/daily/ML20160920_Emracake.jpg)
+![](https://i.ormos.uk/8f/b5/8fb5dd0bacf91bb9076c2730a7c8683740ad62a10d72f183154edfd9cf590666.jpg)
 
 All activity was accompanied by our classic stand free refreshments for players (tea, coffee, biscuits and sweets); something we've been doing for years.
 
@@ -108,7 +108,7 @@ We started with the *Mirrodin Besieged* Prerelease, offering a snack and refresh
 
 After that, we could not stop offering the service. And every time we improved, adding snacks typical of the plane or sometimes soft foods typical of the season. This year we realized that we should move forward and further improve this service, adding the activities already mentioned, contests between rounds or goals to players. No one is forced to participate if they do not want to.
 
-![](http://media.wizards.com/2016/images/daily/ML20160920_Zombie.jpg)
+![](https://i.ormos.uk/db/b5/dbb53595958cb4e2b9ae3d339adf6400746a1c0eae291e08413361f88fa19f56.jpg)
 
 Our preparations have been continuous and increasing over time. We set new goals to beat with each event!
 
@@ -122,7 +122,7 @@ The rewarding part of all the preparations involves seeing the players' reaction
 
 **KG:** We carefully leaked some photos on social media day by day, building up anticipation but not revealing the main features. After everyone got their packs in front of them and during the new set's lore briefing, we started lighting the candles. When the time was right, we suddenly turned off the main lights and switched to black light. Some jaws dropped and there were cheers of awe, and some players even took photos and video shots of the scene! There followed a heart-warming applause mixed with screams and smiles, just the reaction we hoped for!
 
-![](http://media.wizards.com/2016/images/daily/ML20160920_Candles.jpg)
+![](https://i.ormos.uk/6c/50/6c50dc1194e81d2cab9978d8d0225a159077f8bdd30f13ae08ee24f2069e8482.jpg)
 
 **CC:** The players really loved the Emra-cake and the option of being surprised Zombies!
 

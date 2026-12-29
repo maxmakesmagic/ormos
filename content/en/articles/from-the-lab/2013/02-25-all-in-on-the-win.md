@@ -225,7 +225,7 @@ To make the creature indestructible, we'll use newcomer Boros Charm as well as t
 
 Sphinx of the Chimes is a combo engine waiting to happen, but many players have disregarded it entirely. Although there was some talk of combining it with Veilborn Ghoul early on, that combo wasn't rewarding enough to justify the effort. Fortunately, there exists a much more powerful combo if you look a bit further into the past. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl236_sphinxofthechimes.jpg) 
+![](https://i.ormos.uk/39/35/393586ddf4c73ece11af8cc802e2ab17de94c1500bb2d289c1a634993cacac68.jpg)
 
 Sphinx of the Chimes | Art by [Greg Staples](https://web.archive.org/web/20130225000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22greg%20staples%22])
 

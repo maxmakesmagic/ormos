@@ -69,9 +69,9 @@ archive_source:
   sha256: 7623b20935e059a64e3970bdb3e4cbae5ac0fd987106d048e3feb8b62fa8cba7
 render_recovery: []
 ---
-![](http://media.wizards.com/2015/images/daily/qo6zt8dtty_EN.png)
+![](https://i.ormos.uk/cd/ca/cdca08818da072b66cfadb41ce928fb488c177da63ce3f6b2f2b8bcb0d329df2.png)
 
-![](http://media.wizards.com/2015/images/daily/D5np80NlZx.png)
+![](https://i.ormos.uk/d3/48/d348633f9a812c74b06e0bac5a5124995a72da2bf0d3167466d48633d0680f58.png)
 
 **Set Name**
 
@@ -171,6 +171,6 @@ English, Chinese Simplified, Chinese Traditional, French, German, Italian, Japan
 Booster Packs, Intro Packs\*, Fat Pack\*  
  (\*-Not available in all languages.)
 
-![](http://media.wizards.com/2015/images/daily/lclksRFWxg.jpg)
+![](https://i.ormos.uk/c7/2d/c72df01b813e798a629982e78d587236d27b694a0c37acbd725f000edc1dbf91.jpg)
 
 Art by [Michael Komarck](https://web.archive.org/web/20150901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Michael+Komarck%22%5d)

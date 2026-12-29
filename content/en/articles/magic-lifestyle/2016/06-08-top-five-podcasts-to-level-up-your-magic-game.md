@@ -98,7 +98,7 @@ Accompanying the discussion of specific cards, the hosts will go into deep analy
 
 To learn more about TLP and listen to the episodes, [click here](http://www.toplevelpodcast.com/).
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Vessel-of-Ephemera.jpg)
+![](https://i.ormos.uk/03/0e/030e15af293b0924b67d5f73cc59b82efe56697f5a298a63ce1df9a316b027f9.jpg)
 
 [Vessel of Ephemera](https://web.archive.org/web/20160608000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vessel+of+Ephemera) | Art by [Kieran Yanner](https://web.archive.org/web/20160608000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kieran+Yanner%22%5d)
 

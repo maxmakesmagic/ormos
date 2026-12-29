@@ -63,7 +63,7 @@ Antonio Del Moral León was relatively unknown when he won Pro Tour *Fate Reforg
 
 His opponent, Yuta Takahashi, has been a force to be reckoned with on the Pro Tour for the better part of the last decade. Takahashi came out swinging in the 2007 Pro Tour season with a finals appearance at Pro Tour San Diego where he lost to one of the most strikingly handsome, talented, and well-spoken individuals in the known universe. Takahashi is armed with an aggressively bent Abzan deck with a small Red splash.
 
-![](http://media.wizards.com/2015/events/ptbfz/ptbfz_r4_delmoralleon_takahashi.jpg)  
+![](https://i.ormos.uk/f0/f4/f0f47b126b2cb12f2d0bc6ded45fa3cee1257fd1a5fcbb6eeae6763d055d0576.jpg)\
 *Pro Tour* Fate Reforged *​champion Antonio Del Moral León has proven his skill, but longtime pro Yuta Takahashi boasts quite a resume as well.*
 
 # The Games
@@ -76,7 +76,7 @@ Del Moral León stuck [Jace, Vryn's Prodigy](https://web.archive.org/web/2015101
 
 From here, Del Moral León struggled to keep his head above water. He was countering threats and drawing extra cards, but he couldn't deal with Takahashi's board.
 
-![](http://media.wizards.com/2015/events/ptbfz/ptbfz_r4_delmoralleon.jpg)  
+![](https://i.ormos.uk/ee/77/ee77d993258a16308e365ac2ba172436442956a845547057e3b07d0a8a026318.jpg)\
 *Del Moral León looks for a solution against his opponent's constant threats.*
 
 [Dragonlord Ojutai](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) made an appearance, but an attack from Takahashi and a pair of [Siege Rhino](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino)s to power through Del Moral León's lone piece of countermagic secured the first game of the match.
@@ -89,7 +89,7 @@ Del Moral León was quickly falling behind in the card advantage war and could d
 
 Takahashi tried for [Gideon, Ally of Zendikar](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar), but Del Moral León had [Silumgar's Scorn](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%27s+Scorn). The follow-up [Tasigur, the Golden Fang](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang) met a [Murderous Cut](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut) from Del Moral León.
 
-![](http://media.wizards.com/2015/events/ptbfz/ptbfz_r4_takahashi.jpg)  
+![](https://i.ormos.uk/a8/b5/a8b5e170e55c3c13532731374ad207c69d058d945eb51f7bfd43883b948feada.jpg)\
 *Takahashi builds pressure with one massive threat after another.*
 
 Takahashi continued grinding his way to victory with [Den Protector](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) and another copy of [Tasigur, the Golden Fang](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang). Sure, Del Moral León had removal and countermagic, but Takahashi had just previously drawn three cards with [Painful Truths](https://web.archive.org/web/20151016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Painful+Truths), a very powerful new card from *Battle for Zendikar*.

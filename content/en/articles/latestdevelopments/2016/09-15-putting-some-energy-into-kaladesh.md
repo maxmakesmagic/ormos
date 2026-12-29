@@ -79,7 +79,7 @@ Part of the issue was that energy wasn't granular enough. Most energy producers 
 
 Whenever we do something new, our first goal is to make sure it can work in Limited. Ultimately, Limited is the environment that we at Wizards have the most control over, and therefore it is the one that is most likely to show off mechanics. If we can't get something to work in Limited, assuming that it is something that shows up at common, it has very little chance of actually working in the real world once it is competing against mechanics that already work. Therefore, most of the early design and development process is about getting mechanics to work and be fun in Limited.
 
-![Voltaic Brawler](http://media.wizards.com/2016/images/daily/cardart_KLD_Voltaic-Brawler.jpg)
+![Voltaic Brawler](https://i.ormos.uk/1f/9f/1f9f537618ab0352bbd73c96e7169ee2c712be24da6afd6956652fb92e668b0f.jpg)
 
 Voltaic Brawler | Art by [Raymond Swanland](https://web.archive.org/web/20160915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raymond+Swanland%22%5d)
 

@@ -114,7 +114,7 @@ It only took one week before we had our second turn 1 kill, although this time L
 
 While the possibility of turn 1 kills is definitely part of the allure and mystique of Vintage, these remain the only two in the now 200+ game history of the Vintage Super League. It turns out that all the free countermagic that’s omnipresent in the format (especially [Force of Will](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) and [Mental Misstep](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mental+Misstep)) keeps the combo decks more or less in check and the games are rarely decided on turn 1.
 
-![](http://media.wizards.com/2015/mtgo/MTGO_4-29-2015_img1.jpg)
+![](https://i.ormos.uk/c0/f6/c0f6113331160d5ef4b4d90d24d0894a55f5293e4809f3b437a6c62fdf382b4d.jpg)
 
 * * *
 
@@ -142,7 +142,7 @@ The other big match in week 5 was between the last two undefeated players, and t
 *   [Game 2](https://youtu.be/MPQRgbb-3G4?list=PL3rP64NRtmbjhLNGKkHBT9wMzZwFfAXf-&t=1343)
 *   [Game 3](https://youtu.be/MPQRgbb-3G4?list=PL3rP64NRtmbjhLNGKkHBT9wMzZwFfAXf-&t=2334)
 
-![](http://media.wizards.com/2015/mtgo/MTGO_4-29-2015_img2.jpg)
+![](https://i.ormos.uk/cd/e5/cde5288c50ffb09ae020d2e3fd45c9a7ded30dc337fc96c77ce31f58a75c559c.jpg)
 
 * * *
 
@@ -156,11 +156,11 @@ David went on to win that match but, unfortunately for him, he lost in week 9 an
 
 The other crazy storyline down the stretch was the Curse of the Dredge deck. Despite being a fixture in Vintage tournaments, no one could seem to win even a single match with Dredge in VSL. The deck went 0-6 in the first trimester and then went 0-3 in the last trimester despite being piloted into some extremely favorable situations by Eric Froehlich. Here’s one example of the savage top-decks that were required to keep Dredge winless:
 
-![](http://media.wizards.com/2015/mtgo/MTGO_4-29-2015_img3.jpg)
+![](https://i.ormos.uk/1a/69/1a69c258faa1607f023940cb83631a3b7693cd2fff4f973ba9830787f9911e31.jpg)
 
-![](http://media.wizards.com/2015/mtgo/MTGO_4-29-2015_img4.jpg)
+![](https://i.ormos.uk/e0/fa/e0fae641698d0ffcf91046803c2a3f91d81262a08f3f62a1069ac2f2ae9c6d56.jpg)
 
-![](http://media.wizards.com/2015/mtgo/MTGO_4-29-2015_img5.jpg)
+![](https://i.ormos.uk/95/56/9556e1e6f3d1227dfc835f7904bf5e5e80c8abf6e13fde658544800bd2f73968.jpg)
 
 Eric demonstrated that he doesn’t actually believe in curses as he ran back Dredge for the tiebreaker match versus Luis (required to determine which of them would get the second seed). However, all three of LSV’s trademarks of Luck, Skill, and Victory were on display in game 3:
 

@@ -68,7 +68,7 @@ The deck generally functions by playing creatures and spells that give you energ
 
 "The deck isn't really built around Pummeler," Jansen continued. "It's more like a Zoo deck. You want to play your creatures on curve and apply constant pressure." If your opponent is constantly dealing with your creatures, it gives you a window to win with [Electrostatic Pummeler](https://web.archive.org/web/20161015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Pummeler) and pump spells. "There's a lot of Black-Green Delirium in the field. Pummeler is poor against [Liliana, the Last Hope](https://web.archive.org/web/20161015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%2C+the+Last+Hope), but they have to respect it or they risk just dying to it. It's not the important card in the deck. It's a role player."
 
-![](http://media.wizards.com/2016/events/ptkld/jansen_pummeler.jpg)  
+![](https://i.ormos.uk/31/8a/318a855a2f3d4bda282d8c0230545da570077361de308201df227647e0d6e45c.jpg)\
 *Adam Jansen has made use of [Electrostatic Pummeler](https://web.archive.org/web/20161015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Pummeler) in a red-green deck that can kill a turn faster than the time it takes for the popular Temur Aetherworks deck to get online.*
 
 Here's a typical opener with Red-Green Energy:

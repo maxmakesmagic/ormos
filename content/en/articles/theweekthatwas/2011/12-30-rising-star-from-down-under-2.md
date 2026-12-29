@@ -97,7 +97,7 @@ Neeman has been playing **Magic** for a full two-thirds of his life, starting wi
 
 "The very first booster pack I bought was *Mirage*, and the rare I opened was [Crimson Hellkite](https://web.archive.org/web/20111230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crimson+Hellkite), which is just about the most awesome thing you can own when you're 7—so I was hooked from an early age," Neeman reflected. "I used to just play against my older brothers with casual decks, until we heard about Prereleases. The first one of those I went to was *Apocalypse*. I must've been about 11. I went 3-2, then dropped because it was getting dark and I had to go home—I had no idea a **Magic** tournament was expected to go for seven-plus hours!"
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw165_mostAwesome.jpg)  
+![](https://i.ormos.uk/f7/96/f7961c16a8cd70a4a3f486175dd0dc4fb89a1192bab8ae79d85a6c9d7fe4e1df.jpg)
 
 Jeremy continued to play at higher and higher levels of competition, regularly making the finals of local PTQs and even Top 16ing two Grand Prix but never availing himself of the chance to play at the pinnacle of the game's competitive events—the Pro Tour. Once Wizards of the Coast began to offer airfare with a PTQ win it became much more alluring to win those finals. With a blue envelope in hand and his airfare paid, he flew more than a dozen hours to Hollywood for his big break. Jeremy finished 44th at that event playing [Reveillark](https://web.archive.org/web/20111230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark) and earned an invite for Berlin.
 
@@ -223,7 +223,7 @@ While cards like [Think Twice](https://web.archive.org/web/20111230000000/https:
 
 "[Consecrated Sphinx](https://web.archive.org/web/20111230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consecrated+Sphinx) is the win condition of choice, because almost your entire deck is counterspells and removal. Sphinx has the same line of text that [Jace, the Mind Sculptor](https://web.archive.org/web/20111230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) used to have, which is that if you ever untap with it in play, you win the game—even if they untap and play a [Primeval Titan](https://web.archive.org/web/20111230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan), which is what happens against Wolf Run more often than not. With the card advantage Sphinx gives you, they're never resolving anything again, and whatever creatures they have in play will soon be [Doom Blade](https://web.archive.org/web/20111230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade)d, even if they could swing through a 4/6 flier. It's slower than [Grave Titan](https://web.archive.org/web/20111230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan) but a whole lot surer—and it even kills planeswalkers!"
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw165_sphinx.jpg)  
+![](https://i.ormos.uk/1b/7f/1b7f0a0401a37c4ed61c3fdb6a40d04636c423d5298564468bc9c63b388ad34c.jpg)
 
 There were a number of intriguing decisions and card choices in the blue-black deck that Neeman piloted to his win, and we did a quick Qamp;A session to address them.
 
@@ -294,7 +294,7 @@ There were a number of intriguing decisions and card choices in the blue-black d
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw165_boxHeader.jpg)  
+![](https://i.ormos.uk/35/9d/359d33ff85bfe734b00978d29acf7b07e6bba1a59fdffdd0c3f2803d1d3a5c15.gif)
 
 No [Dismember](https://web.archive.org/web/20111230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember)? That card has been so ubiquitous in nonblack decks it seems surprising to not have it in a deck that could occasionally pay its mana cost.
 

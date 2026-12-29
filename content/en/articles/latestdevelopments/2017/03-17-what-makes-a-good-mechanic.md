@@ -81,7 +81,7 @@ Flying is the best example of a mechanic that works this way. It is flavorful, a
 
 The holy grail for a really great mechanic is something that is both simple and impactful in games. Flying, as I mentioned above, also fits in very well here. Menace, prowess, affinity, raid, and convoke are other examples of mechanics that do this well. The goal here is that a mechanic can lead to interesting deck building and gameplay decisions, but still leave a lot of room on the card for text. The fewer words a mechanic takes up, the greater our ability to both make simple commons and create interesting effects on the cards. Obviously, some amount of this is tied into how the mechanic works. Affinity is very nice in this regard because you can put it on about anything, but the mechanic doesn't change the cards, while raid as a whole necessitates a lot more words on the card, but most of those words are the enters-the-battlefield ability, and raid only provides a hoop to jump through.
 
-![War-Name Aspirant](http://media.wizards.com/2017/images/daily/cardart_KTK_War-Name-Aspirant.jpg)
+![War-Name Aspirant](https://i.ormos.uk/98/97/98972a7e312f1ba583f595d6ccf57ec12bd92712d91aacc552fb368f26675462.jpg)
 
 [War-Name Aspirant](https://web.archive.org/web/20170317000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=War-Name+Aspirant) | Art by [David Gaillet](https://web.archive.org/web/20170317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22David+Gaillet%22%5d)
 

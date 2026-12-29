@@ -60,7 +60,7 @@ Here’s a look back at the most memorable moments from Vancouver, Nagoya, and M
 
 # Grand Prix Nagoya
 
-**![](http://media.wizards.com/2016/events/gpvan16/gpNagoya_D2ParkJunYoungDeckbuilding.jpg)**
+**![](https://i.ormos.uk/78/1a/781a7a06d862de90ba783954056e7c385d7ea5fa4131110104bbeac899825045.jpg)**
 
 The big story was the impressive run of Park Jun Young. Park, on Team MTG Mint Card, is a Silver-level Pro who had sadly fallen off the train. But this weekend he was the sole undefeated player at 12-0 out of a field of 2656! He all-but glided into the Top 8.
 
@@ -68,7 +68,7 @@ Park wanted to get back onto the Pro Tour, and had come up short in the past. Th
 
 # Grand Prix Mexico City
 
-**![](http://media.wizards.com/2016/events/gpvan16/gpmex16_pikula_eureka.jpg)**
+**![](https://i.ormos.uk/63/97/6397843f787f4f6806fb793ebe509fd325f02750966886d42aea40bc11e3367f.jpg)**
 
 There were plenty of memorable moments to take from the premiere of *Oath of the Gatewatch* in Mexico City, but nothing tops the dominance shown by Team EUreka. Not only did team member 17th-ranked Fabrizio Anteri win the entire tournament—taking down Tomoharu Saito in the finals—but Team EUreka placed a second member into the Top 8 as well, with Martin Dang also making the elimination rounds.
 
@@ -76,7 +76,7 @@ The team had spent a week in Mexico City testing for this event and Pro Tour *Oa
 
 # Grand Prix Vancouver
 
-**![](http://media.wizards.com/2016/events/gpvan16/East-West-Bowl-GPVan.jpg)**
+**![](https://i.ormos.uk/d3/35/d33526b709d718751ffef05ef859a6f4f83dd822c3e140e2a9442f8ecea023b0.jpg)**
 
 Vancouver had its ups and downs. Shuhei Nakamura losing in the last round was certainly sad. With a win that round, he would have tied Olivier Ruel’s record for Grand Prix Top 8 finishes.
 

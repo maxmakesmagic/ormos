@@ -71,7 +71,7 @@ One of the things that surprised me about the main deck [Blood Moon](https://web
 
 “Not if you're expecting and playing around it,” as Lévy put it.
 
-![](http://media.wizards.com/2016/events/gplil16/gplille_bloodmoon_levy.jpg)
+![](https://i.ormos.uk/58/72/58722fba6358353dd54d49b0440a6b8b9581b82a8e905723f290ad05ce6a1c5d.jpg)
 
 I thought they'd added [Blood Moon](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) to evolve the Jund deck, but as it turned out it was the other way around.
 
@@ -109,7 +109,7 @@ This left Lévy with a dilemma.
 
 Which he resolved by scooping to the other player. A hard decision to make, but one he reckoned was the right one.
 
-![](http://media.wizards.com/2016/events/gplil16/gplille_bloodmoon_dezani.jpg)
+![](https://i.ormos.uk/84/f9/84f96eb5b714387322296c7fb9457e78be84b2f837eb95cb44fafeba05a4870d.jpg)
 
 Unfortunately, that was followed by a loss to Infect to leave the French Hall of Famer out of contention for prizes. However, Dezani is still going strong. His 10-2 record at the time of writing this still gives him a shot of making Top 8 and ambushing more unsuspecting non-basic lands.
 

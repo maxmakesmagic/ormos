@@ -84,7 +84,7 @@ You can catch all three days of Pro Tour *Shadows over Innistrad* LIVE on [twitc
 
 Joining us at the news desk for the Pro Tour are Rich Hagon and Brian David-Marshall, two tenured faces of *Magic* coverage, and they'll be bringing you all the latest updates from the floor. Along with them are feature match commentators Marshall Sutcliffe, Ian Duke, Randy Buehler, Tim Willoughby, and Gaby Spartz. And—unless he wants to go and Top 8 another Pro Tour like he did last time—Luis Scott-Vargas will join us in the booth on Sunday. (And if he *does* Top 8, we'll find a way to add a little pizzazz to Sunday!)
 
-![Awoken Horror](http://media.wizards.com/2016/images/daily/cardart_SOI_Awoken-Horror.jpg)
+![Awoken Horror](https://i.ormos.uk/a6/95/a695518cd7d15db3b0d0deff28ce6546d0c8f0e7f445589e0d73c6d664217309.jpg)
 
 [Awoken Horror](https://web.archive.org/web/20160421000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awoken+Horror) | Art by [Svetlin Velinov](https://web.archive.org/web/20160421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Svetlin+Velinov%22%5D)
 

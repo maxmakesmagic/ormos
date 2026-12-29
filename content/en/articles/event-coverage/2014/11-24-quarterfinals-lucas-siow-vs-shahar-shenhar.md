@@ -52,7 +52,7 @@ Siow and Shenhar debated Siow's picks in an earlier draft while they waited for 
 
 Shenhar got off to a quick start with [Disowned Ancestor](https://web.archive.org/web/20141124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disowned+Ancestor) into [Mardu Skullhunter](https://web.archive.org/web/20141124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Skullhunter), but Siow had [Highland Game](https://web.archive.org/web/20141124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Highland+Game) to stave off the early pressure.
 
-![](http://media.wizards.com/2014/events/gpott14/qfsiow.JPG)
+![](https://i.ormos.uk/c0/8d/c08dab7ddba037e1ed02002c646daec775b7814c44ad81f1a8d172b287ab4d34.jpg)
 
 *Lucas Siow*
 

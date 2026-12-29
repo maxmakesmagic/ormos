@@ -83,7 +83,7 @@ Starting with *Kaladesh* and for sets going forward, redemption for a given set 
 
 Looking at *Kaladesh*, this means that redemptions will start 30 days after the set is available for sale in the *Magic Online* store as normal. The same will happen for the *Aether Revolt* release. When *Amonkhet* redemption begins, *Kaladesh* and *Aether Revolt* redemption will end.
 
-![](http://media.wizards.com/2016/images/daily/MD20160929_Redemption.jpg)
+![](https://i.ormos.uk/8d/6b/8d6b53cc393d037185db6d0815c73df6d413fe80e49f24f537687509d2fc6eaf.jpg)
 
 As I said above, this change only applies to *Kaladesh* forward. Earlier sets will continue to have the originally announced guarantee and cutoff dates for redemption. Full redemption information can be found on the [Redemption Policy page](/en/articles/magiconline/2014/02-04-magic-online-redemption-policies).
 

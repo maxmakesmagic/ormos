@@ -58,7 +58,7 @@ After fourteen rounds of Sealed, only four teams could move on to the Team Draft
 
 # Team Tenjum/Sochurek/Ingram
 
-![](http://media.wizards.com/2018/events/gpdc18/gpdc18_tenjum-sochurek-ingram-gpdc-t4.jpg)
+![](https://i.ormos.uk/aa/d0/aad0a4d6e31fbf774681e95db49d3179e16ca3b5938f15891a3ab1737d20df2a.jpg)
 
 **Name:** Andrew Tenjum
 
@@ -150,7 +150,7 @@ Hopefully a good start to a good run!
 
 # Team Tiu/Shenhar/Strasky
 
-![](http://media.wizards.com/2018/events/gpdc18/gpdc18_tiu-shenhar-strasky-t4.jpg)
+![](https://i.ormos.uk/78/73/7873a9ff1d305016d19f342ac898f790e1a312e59f40351e90dee361b1eebc6d.jpg)
 
 **Name:** Oliver Tiu
 
@@ -246,7 +246,7 @@ Making Oliver happy
 
 # Team Damo Da Rosa/Froehlich/Stark
 
-![](http://media.wizards.com/2018/events/gpdc18/gpdc18_darosa-froehlich-stark-t4.jpg)
+![](https://i.ormos.uk/0c/0d/0c0dbd0d36f8132310fb9e9ee60af6a602d70d22b9151d2e69e826ae4688b677.jpg)
 
 **Name:** Paulo Vitor Damo da Rosa
 
@@ -346,7 +346,7 @@ me and Efro were teaming with Paulo on CFB Ice last year and somehow convinced h
 
 # Team Nelson/Braun-Duin/Muller
 
-![](http://media.wizards.com/2018/events/gpdc18/gpdc18_nelson-braun-duin-muller-t4.jpg)
+![](https://i.ormos.uk/95/3a/953aec718f79609ca1a27d47e7766a24ef204f689744c9bcecd97129cd76bfb5.jpg)
 
 **Name:** Brad Nelson
 

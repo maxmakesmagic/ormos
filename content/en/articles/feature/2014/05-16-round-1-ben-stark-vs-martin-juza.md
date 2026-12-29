@@ -103,7 +103,7 @@ Juza came out fast – at least as fast as a pair of 1/1s were capable of allowi
 
 Stark, meanwhile, didn't do anything special beyond laying a few creatures turn after turn and attacking. But that, it turned out, was more than enough.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r1_stark.jpg)
+![](https://i.ormos.uk/3a/f5/3af5960f93fcf96ee0ab11ef627b6c46b29414a570f2fbf6196f9809a047b215.jpg)
 
 *Hall of Famer Stark capitalizes on a slow start from his opponent and teammate.* 
 
@@ -117,7 +117,7 @@ But, just in case, Juza pointed a [Fall of the Hammer](https://web.archive.org/w
 
 Once again both players came out fast and hard in the second game, each attacking for 4 damage as early as turn three, curving out with aplomb. Juza sent in the beats with a [Sigiled Skink](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigiled+Skink) displaying a [Fearsome Temper](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fearsome+Temper) while Stark continued assembling his rag-tag group with one, two, and three drops headlined by [Akroan Hoplite](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Hoplite) leading the way. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r1_juza.jpg)
+![](https://i.ormos.uk/9b/ea/9bea431e1a2c60180ebda334721a18924c04436f81d89940b6ac1f738bee9524.jpg)
 
 *Juza needed his draws to improve if he wished to begin this Pro Tour with a good start.* 
 

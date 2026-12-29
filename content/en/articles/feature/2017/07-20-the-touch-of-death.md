@@ -160,7 +160,7 @@ Take [Pathway Arrows](https://web.archive.org/web/20170720000000/https://gathere
 
 Put them together, and you've built your own [Visara the Dreadful](https://web.archive.org/web/20170720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=413656).
 
-![](http://media.wizards.com/2017/images/daily/BB20170720_Dreadful.png)
+![](https://i.ormos.uk/e6/9d/e69df34332dac2df23461a68183cffa0fe22cffbbcc90eb7ddb5e15a386b14b3.png)
 
 This can work multiple ways, either giving a creature that "pings" creatures deathtouch, or giving a deathtouch creature a way to deal damage. It can be as simple as ensuring [Cartouche of Strength](https://web.archive.org/web/20170720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cartouche+of+Strength) takes down your opponent's creature, or as clever as giving your [Walking Ballista](https://web.archive.org/web/20170720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Ballista) deathtouch and watching your opponents writhe in agony.
 

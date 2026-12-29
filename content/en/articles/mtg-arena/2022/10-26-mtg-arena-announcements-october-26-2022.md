@@ -70,7 +70,7 @@ render_recovery: []
 ---
 ## *Magic* World Championship XXVIII This Weekend
 
-[![](https://media.wizards.com/2022/images/daily/850x478_worldchampionship.jpg)](https://magic.gg/events/magic-world-championship-xxviii) 
+[![](https://i.ormos.uk/ab/d1/abd122a387efc6b52506e7c551bb09f3e62592883c619e32494ea42fd6391124.jpg)](https://magic.gg/events/magic-world-championship-xxviii)
 
 The 2021–22 competitive *Magic* season reaches its zenith this weekend with the [*Magic* World Championship XXVIII](https://magic.gg/events/magic-world-championship-xxviii)! Happening October 28–30 at the huge *Magic* 30 celebration event in Las Vegas, you can watch all the action live at [twitch.tv/magic](https://www.twitch.tv/magic)!
 
@@ -82,11 +82,11 @@ Extra Life is an annual fundraising event where people from all sorts of gaming 
 
 **Extra Life 2022 Sleeve Bundle** featuring sleeves with the *Secret Lair* artwork of Birds of Paradise; Lathliss, Dragon Queen; and Sliver Legion will be available for 1,200 gems.
 
-![Birds of Paradise](https://media.wizards.com/2022/images/daily/TrM8Zh1qa2vI.png) ![Lathliss, Dragon Quee](https://media.wizards.com/2022/images/daily/J1tA8CU9BU2y.png) ![Sliver Legion](https://media.wizards.com/2022/images/daily/qj3X1ehW9zHI.png) 
+![Birds of Paradise](https://i.ormos.uk/47/82/478246701ce5139dfe5809fb238ab4043ab36659587cd4de4ff59d9882712a21.png) ![Lathliss, Dragon Quee](https://i.ormos.uk/40/bf/40bfeae7089ad421b524b5312f895e661a3b8904e75a6ed729159f8531cd7186.png) ![Sliver Legion](https://i.ormos.uk/dd/9d/dd9d32a690e7cec656172f3f25ecaff86af68f84875a3be5cb2f71697f47c45e.png)
 
 **Extra Life 2022 Ajani sleeve** with the Extra Life 2022 logo will be available for 600 gems.
 
-![Extral Life 2022 Ajani sleeve](https://media.wizards.com/2022/images/daily/wxjk7cn34ev.png) 
+![Extral Life 2022 Ajani sleeve](https://i.ormos.uk/bc/49/bc49ae563e386c3a326004921107ef6c7728dd58764e093aaaa4bfc5444e1e1b.png)
 
 Net proceeds are donated to Extra Life benefiting Seattle Children's Hospital (purchase price less transaction fees)!
 
@@ -94,7 +94,7 @@ Net proceeds are donated to Extra Life benefiting Seattle Children's Hospital (p
 
 Prepare to witness the most consequential event in the *Magic* Multiverse with the launch of *The Brothers' War*! But first, lock down these *MTG Arena* bundles starting tomorrow before they're gone:
 
-![Mishra Pack Bundle with 50 packs and more](https://media.wizards.com/2022/images/daily/bro_mishra_bundle_420.jpg) ![Urza Play Bundle preorder that include Mastery Pass, Urzan Sentinel pet, and more](https://media.wizards.com/2022/images/daily/bro_urza_bundle_420.jpg) 
+![Mishra Pack Bundle with 50 packs and more](https://i.ormos.uk/6d/22/6d22cf2e12878dd3d48c51f829a021849e3a68cb7e61afe43e79cc15d3a03b56.jpg) ![Urza Play Bundle preorder that include Mastery Pass, Urzan Sentinel pet, and more](https://i.ormos.uk/69/2a/692a74f010ae0dc1eb120a9db4bbb4e8f66ba256935eb2abbeef310ffa3a3592.jpg)
 
 You can purchase one or both beginning October 27 from the *MTG Arena* Store. Each includes goodies that'll give you a running start when the set launches in *MTG Arena* on November 15, as well as perks to enjoy at the time of purchase.
 
@@ -135,7 +135,7 @@ You can purchase one or both beginning October 27 from the *MTG Arena* Store. Ea
 
 Don't wait! These bundles disappear forever when the set is released!
 
-![MTG Arena Golden Pack](https://media.wizards.com/2022/images/daily/GoldenPack_475x265.png)
+![MTG Arena Golden Pack](https://i.ormos.uk/5b/79/5b79cf92959580dd6bc578025818509fd420e5f91d35db5b88350cdb94269026.png)
 
 ## Golden Packs in the Mishra Pack Bundle
 

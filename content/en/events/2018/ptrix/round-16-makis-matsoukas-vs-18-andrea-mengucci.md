@@ -65,7 +65,7 @@ Andrea Mengucci, a member of team Connected Company and currently ranked 18th in
 
 The matchup was one between two aggro decks—one old and one new. Matsoukas' Affinity deck had been around since the inception of the Modern format, whereas Mengucci's Humans deck was the breakout deck of this Pro Tour, enabled principally by [Unclaimed Territory](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unclaimed+Territory) and [Kitesail Freebooter](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitesail+Freebooter) from *Ixalan*. But would it hold its ground against [Arcbound Ravager](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) and friends? 
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-feature-r16.jpg)  
+![](https://i.ormos.uk/54/06/54068ce6080dd5270343e546d59b378fb83f202a68ed8d2247dac94d59f97bbd.jpg)\
 *No. 18 ranked Andrea Mengucci and Greece's Makis Matsoukas had one win to go for an outside shot at the Top 8, providing their tiebreakers held up.* 
 
 # The Games
@@ -76,14 +76,14 @@ Matsoukas followed up with a payoff card in [Cranial Plating](https://web.archiv
 
 Over the course of the next few turns, Mengucci swung in with a ragtag team of Humans while passing the turn with [Mantis Rider](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider)s and/or [Kitesail Freebooter](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitesail+Freebooter) as blockers.
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-feature-makis.jpg)  
+![](https://i.ormos.uk/e1/6b/e16b9b2132a4abdafec4884cc531f1c97e859455193409cafdd7bdf87fa5ec60.jpg)\
 *Matsoukas was capable of some fast starts, but his opponent's deck had the potential to stifle races in the air.* 
 
 The race was close. Matsoukas got Mengucci down to 1 life and eight poison, leaving him wondering after the game if he could have won the game by targeting different creatures with his [Cranial Plating](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating). But ultimately, Mengucci's flying blockers helped him stay alive, and the Italian pro won the first game.
 
 Matsoukas, now on the play, repeated his five-permanent start from the first game, but he didn't have a payoff card to follow up. On turn two, he attacked for 3 damage and two poison while disrupting Mengucci's development with [Galvanic Blast](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast). Yet without [Arcbound Ravager](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager), [Cranial Plating](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating), [Steel Overseer](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Overseer), or [Master of Etherium](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Etherium), there was no guarantee this would be good enough.
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-feature-mengucci.jpg)  
+![](https://i.ormos.uk/dd/ea/ddea03eae4030547e067337165a3bb9e938c8f4647fa651e309bec82447d0ce2.jpg)\
 *Mengucci's 5-Color Humans deck was fairly straightforward in terms of card types it could play, but the creatures it could cast proved to have some powerful effects.* 
 
 Mengucci, in the meantime, developed his board with [Champion of the Parish](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+the+Parish) and [Kytheon, Hero of Akros](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kytheon%2C+Hero+of+Akros) and then passed the turn with an [Æther Vial](https://web.archive.org/web/20180203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial) up.

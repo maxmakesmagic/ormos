@@ -96,7 +96,7 @@ While he surveyed his army, his army watched him as well. They looked at him wit
 
 "We are Mardu!" he shouted.
 
-![](http://media.wizards.com/2014/images/daily/cardart_marduascendancy.jpg)
+![](https://i.ormos.uk/54/26/542607b1439699add3c1d20cc6b44fa5fb8f7c2eb0b4e22350058fa3b5110e17.jpg)
 
 [Mardu Ascendancy](https://web.archive.org/web/20141127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Ascendancy) | Art by [Jason Chan](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jason+Chan%22%5d)
 
@@ -114,7 +114,7 @@ Zurgo sniffed. "Bring him here."
 
 Varuk gave him a quick but nervous look. "Your will, my khan." He looked at a nearby human guard and snapped his fingers, and she took off running toward the disturbance. By the time she returned to Zurgo with the goblin, the plain was silent once again, and the army watched as Zurgo peered down at the little ball of fuzz.
 
-![](http://media.wizards.com/2014/images/daily/cardart_goblin_tok.jpg)
+![](https://i.ormos.uk/c6/20/c620ec4a01f71a7d5aba9f85ab162dd92870916a6ae1a24345227ee0c51765b6.jpg)
 
 Goblin token | Art by [Kev Walker](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Kev%20Walker%22%5D)
 
@@ -136,7 +136,7 @@ Zurgo returned his attention to his multitudes. "I have no need for this rock, o
 
 Zurgo turned away from the crowd, and the dull roar of conversation began below him. As the army's attention dispersed, Varuk approached Zurgo with a slightly lowered head and indicated the crushed goblin's corpse. "I am not certain it was wise to kill the goblin."
 
-![](http://media.wizards.com/2014/images/daily/cardart_marduwarshrieker.jpg)
+![](https://i.ormos.uk/55/29/55290d6a0e163ce03b6fb04827ea7691ddcc893b9424d4e310be486c960f260f.jpg)
 
 [Mardu Warshrieker](https://web.archive.org/web/20141127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Warshrieker) | Art by [Yefim Kligerman](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Yefim+Kligerman%22%5d)
 
@@ -146,7 +146,7 @@ Something flashed in Varuk's eyes. "Is this more important than your position? H
 
 A warrior wearing a messenger's banner cut her way through the crowd around Zurgo, and stopped breathlessly in front of him. "I know why," she panted, "they attacked us. A Temur scout saw one of us in the forests, beyond our borders."
 
-![](http://media.wizards.com/2014/images/daily/cardart_warnameaspirant.jpg)
+![](https://i.ormos.uk/8e/8c/8e8cb04a03d816bab52c50be3424eb975dc0461764fa6dac70fb5676312d5654.jpg)
 
 [War-Name Aspirant](https://web.archive.org/web/20141127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=War-Name+Aspirant) | Art by [David Gaillet](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22David+Gaillet%22%5d)
 
@@ -206,7 +206,7 @@ The next morning, Zurgo's army packed its tents, mounted its horses and riding-b
 
 "I also heard reports of a Mardu deserter," he said to the scouts. "If you find him, do not chase him but tell me." They nodded and dispersed into the woods.
 
-![](http://media.wizards.com/2014/images/daily/cardart_woodedfoothills.jpg)
+![](https://i.ormos.uk/90/bc/90bc57f7a2659a92a680bd05d0efe8eba88c4cb32931fce51396909c8721c506.jpg)
 
 [Wooded Foothills](https://web.archive.org/web/20141127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wooded+Foothills) | Art by [Jonas De Ro](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jonas+De+Ro%22%5d)
 
@@ -306,7 +306,7 @@ Zurgo took his measure. The man was angry and stupid in his rage. Were he thinki
 
 "Come show us," Zurgo said, "how great a warrior you are."
 
-![](http://media.wizards.com/2014/images/daily/cardart_bloodsoakedchampion.jpg)
+![](https://i.ormos.uk/5e/f5/5ef5541066aa22fd9a76c64028dd1ab9ea00360f2a3afcb768790fbeadee6df8.jpg)
 
 [Bloodsoaked Champion](https://web.archive.org/web/20141127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodsoaked+Champion) | Art by [Aaron Miller](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Aaron+Miller%22%5d)
 
@@ -346,7 +346,7 @@ The horde cheered its assent. Zurgo stared at them with wide eyes and a gaping j
 
 Varuk turned to look at Zurgo once again. There was a moment of what might have been remorse, but then there was nothing. Varuk climbed back onto his mount and rode back down the valley through the center of the army. Zurgo stood and watched as his army turned away from him and slowly followed behind Varuk. And then they were only banners in the distance.
 
-![](http://media.wizards.com/2014/images/daily/cardart_nomadoutpost.jpg)
+![](https://i.ormos.uk/90/87/9087c98f6b9d79c8f97dcbe4e26bb077ab7b345cf24ca3c951536f280b463e11.jpg)
 
 [Nomad Outpost](https://web.archive.org/web/20141127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nomad+Outpost) | Art by [Noah Bradley](https://web.archive.org/web/20141127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Noah+Bradley%22%5d)
 

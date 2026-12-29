@@ -63,7 +63,7 @@ For Europe, this was the final big event of the year and also the last of a trio
 
 1,875 players, or 625 teams, had traveled to Madrid this weekend. They had come from near and far, all the way from the United States and Canada and even Japan. Team tournaments had always been popular, of course, drawing huge crowds and bringing out the big names ...
 
-![](https://media.wizards.com/2017/events/gpmad17/MAD_d1summary1.jpg)
+![](https://i.ormos.uk/7c/e3/7ce31c176a2ae636cdca6e0d5d259e7012f13f75d9f29ebd9406098df5466dd9.jpg)
 
 For instance, Pro Tour champions Lukas Blohon and Joel Larsson were joined by (2) Reid Duke ... (17) Andrea Mengucci and (19) Christian Calcano were playing with Pro Tour *Aether Revolt* semifinalist Eduardo Sajgalik ... World Championship finalists (10) Márcio Carvalho and (13) Javier Dominguez brought along Thiago Rodrigues ... Christoffer Larsen, who won a Grand Prix and entered the Top 8 of another all within the past three weeks, had picked up the Martins Dang and (20) Müller ... The Czech důo of (4) Martin Jůza and Petr Sochůrek joined forces with Poland's Gold pro Grzegorz Kowalski ...
 
@@ -75,21 +75,21 @@ At Team Grand Prix events no byes are awarded. It still only took a few rounds f
 
 In any case, the pairings for the fourth round were the first to set the internet atwitter, when Petr Sochůrek, (4) Martin Jůza, and Grzegorz Kowalski faced off against (19) Christian Calcano, Eduardo Sajgalik, and (17) Andrea Mengucci ... Said Twitter, "\[W\]ho do I even root for here?!?"
 
-![](https://media.wizards.com/2017/events/gpmad17/MAD_d1summary2.jpg)  
+![](https://i.ormos.uk/1f/bd/1fbd2f039c54c5b506d5c6dd736a3d12aa1a56eba917e13734614bdfae3e4e23.jpg)\
 *Sochůrek got advice from Jůza while Calcano thought hard for himself*
 
 Combined, these six people could boast a whopping 50 previous Grand Prix Top 8 finishes, including nine wins, as well as seven Sunday appearances at the Pro Tour. Naturally, this weekend was going to be a perfect opportunity to add even more to these stats, and the US-Canadian-Italian team prevailed and stayed the course for further glory.
 
 The hits continued. Just one round later the feature match had a World *Magic* Cup finalist with three Grand Prix Top 8s under his belt, a GP champ, and a GP quarterfinalist do battle against a PT champ with two further PT Top 8s to his name and two teammates with their own Top 8 finishes at the Pro Tour ...
 
-![](https://media.wizards.com/2017/events/gpmad17/MAD_d1summary3.jpg)  
+![](https://i.ormos.uk/fb/b5/fbb5c4960757727719aecc123b150221f079e8685c1a34d1176b4fd2a5b520ee.jpg)\
 *Neirynck and friends on the left, Stráský, Floch and Hendriks on the right*
 
 Here, Pro Tour *M15* champion Ivan Floch lost his match against Bart van Etten, but Thomas Hendriks won the Jeskai mirror against Mitchell Manders while Ondřej Stráský won the Humans mirror against Branco Neirynck. Going first, Stráský cast [Noble Hierarch](https://web.archive.org/web/20171209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch), [Thalia's Lieutenant](https://web.archive.org/web/20171209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%27s+Lieutenant), [Thalia, Heretic Cathar](https://web.archive.org/web/20171209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Heretic+Cathar), another [Thalia's Lieutenant](https://web.archive.org/web/20171209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%27s+Lieutenant) and another [Noble Hierarch](https://web.archive.org/web/20171209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch) all within the first four turns. On the draw but already down a card after a mulligan, there was nothing Neirynck could do about this.
 
 By far the largest crowd, however, gathered to watch the Round 7 match of Pro Tour champion Joel Larsson, No. 2 Reid Duke, and Pro Tour champion Lukas Blohon—pictured below, with their backs against the wall, left to right:
 
-![](https://media.wizards.com/2017/events/gpmad17/MAD_d1summary4.jpg)  
+![](https://i.ormos.uk/ab/69/ab691d8e7d21b4ea333db0e17612dd01ec66620d04ff410c75ba42168984315e.jpg)\
 *The feature match area was under siege*
 
 Their opponents, Arnaud Hocquemiller, Julien Henry, and Arnaud Soumet, had several Grand Prix Top 8s between them, but any comparison between the two teams was hardly fair; of course the French were the underdogs here!
@@ -102,7 +102,7 @@ This was the first Grand Prix to feature Team Unified Modern this side of the At
 
 When I spoke to some of Berlin's most famous players following their Round 2 feature match, I was assured that data collection probably wasn't worth the effort. "Basically, you can play whatever you like," said Arne Huschenbeth, winner of Grand Prix Rimini 2016. "The Team Unified Construction rules don't impose that harsh restrictions, compared to the endless possibilities of Modern."
 
-![](https://media.wizards.com/2017/events/gpmad17/MAD_d1summary5.jpg)  
+![](https://i.ormos.uk/3d/f8/3df8c9e4c3167de0c473770b0736221acfb3a4989b1fd0257b0acb1ca966e4c3.jpg)\
 *Left to right: Jamin Kauf, Arne Huschenbeth, Jan Stadler, Thoralf Severin, Jasper Grimmer, Oliver Rausch, after the latter three defeated the former three in Round 2*
 
 "There are some decks which are really hard to work into your line-up," noted Thoralf Severin, who had reached the semifinals at Grand Prix Liverpool six weeks earlier. "Lantern Control would be the prime example. If you want to run Lantern, your other decks can't use [Inquisition of Kozilek](https://web.archive.org/web/20171209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek) and [Thoughtseize](https://web.archive.org/web/20171209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize). Affinity would be out because Lantern needs [Mox Opal](https://web.archive.org/web/20171209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Opal), and it also takes the [Ancient Stirrings](https://web.archive.org/web/20171209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Stirrings) away from a possible Tron deck."
@@ -181,7 +181,7 @@ Thankfully, the epic story finished on a happy note, with an appropriate ending 
 
 In addition to the aforementioned 6-0-3 team, there also were three players who managed a proper 9-0 run:
 
-![](https://media.wizards.com/2017/events/gpmad17/MAD_d1summary6.jpg)  
+![](https://i.ormos.uk/9b/ab/9bab2c547e76e5c25b35b7b856bac9556359f9930a2f990a73f71ea5f8c04082.jpg)\
 *Left to right: Xiaoliang Yang, Christian Hauck, and Marius Heuser*
 
 All three called Mannheim, Germany, and the surrounding area their homebase, but this was the first time the three of them were playing together as a team at a major tournament. In fact, the 31-year-old student Heuser was probably best known for his one previous Top 8 at Grand Prix Turin earlier this year where he could have faced Hauck not as a friend but as an opponent.

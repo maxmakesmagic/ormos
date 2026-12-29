@@ -67,7 +67,7 @@ render_recovery:
 ---
 We have eleven new packets you can uncover in *Jump In!* when *Murders at Karlov Manor* arrives in *MTG Arena* on February 6—including one that's just a little more elusive than the others! The contents of each packet can be found below, and be sure to check out the [*Murders at Karlov Manor* Card Image Gallery](https://web.archive.org/web/20240205000000/https://magic.wizards.com/en/products/murders-at-karlov-manor/card-image-gallery) and [the set's mechanics](/en/articles/feature/2024/01-16-murders-at-karlov-manor-mechanics) to start crafting your strategies.
 
-![Murders at Karlov Manor, arriving February 6](https://media.wizards.com/2024/images/daily/9ukoMb8DTPSC.jpg) 
+![Murders at Karlov Manor, arriving February 6](https://i.ormos.uk/2b/04/2b0412839920c0a5d0f655e653f6d5d79c0c98b09165b989b10863c9de94d503.jpg)
 
 ## *JUMP IN!* EVENT DETAILS
 

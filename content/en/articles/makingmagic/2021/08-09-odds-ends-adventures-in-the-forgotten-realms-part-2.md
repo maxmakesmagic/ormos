@@ -86,7 +86,7 @@ render_recovery:
 ---
 [Last week](/en/articles/makingmagic/2021/08-02-odds-ends-adventures-in-the-forgotten-realms-part-1), I started answering your questions about *Dungeons & Dragons: Adventures in the Forgotten Realms*. I had a lot of good questions, so I'm going to continue answering them today.
 
-![@IraCreasman](https://media.wizards.com/2021/images/daily/2chmog0nyz1.jpg)
+![@IraCreasman](https://i.ormos.uk/e6/27/e627f2c0e3f8a365b9a84ae55770248d9e56f09380959da2018e0bcd8b0989bc.jpg)
 
 When we decided to first make a *Magic* set with another property, there was a lot of discussion about what a planeswalker card should mean. Planeswalkers have a clear definition within the world of *Magic*, but it's not something that most other properties have (although *Dungeons & Dragons* does have different worlds and characters that can travel between them—albeit not quite planeswalking in *Magic* terms).
 
@@ -104,7 +104,7 @@ In the end, we decided to use the word "planeswalker" as a game term but not hav
 
 I hope that helps explain the factors that went into choosing our planeswalkers for *Adventures in the Forgotten Realms*.
 
-![@TheCuddlyKrogan](https://media.wizards.com/2021/images/daily/f7zQErwWgi1.jpg)
+![@TheCuddlyKrogan](https://i.ormos.uk/82/fa/82fa411d4e69948c780e2970d4394a2a8c2efe2ec29849cc4b0389c08861682a.jpg)
 
 I'm going to answer all the "Why didn't you include \[thing from D&D I personally love\]" questions at once. D&D first came out in 1974. It's a roleplaying game, so there's a big desire for content. There are endless source books, novels, and articles with details about the various worlds and characters and magic spells and creatures and objects and so on. There's no way one set could possibly capture the entirety of 47 years of content. We tried hard to hit as many fan-favorite things as we could, but no matter what we did, the set was only going to have so many cards. A lot of things just weren't going to fit.
 
@@ -114,7 +114,7 @@ Now, let me talk about the chromatic dragons specifically. D&D has a cycle of fi
 
 As I said above, there's a lot of things players want to see in a D&D set, so we tried to mix up what we're putting on cards. Once the chromatic dragons filled up space, it made it harder to make legendary metallic dragons, as the set had a bunch of Dragons in it already. It was nothing against the metallic dragons, they just weren't quite as good a fit as the chromatic ones. If we make another D&D *Magic* product in the future, I'm sure the metallic dragons will get a second look.
 
-![@vlazuvius](https://media.wizards.com/2021/images/daily/sfI9gaN5Ju1.jpg)
+![@vlazuvius](https://i.ormos.uk/3e/fa/3efa758632daa55f9eac6bfeb04849fe34f43e1ca23a9d86ef80166d0c067606.jpg)
 
 Not that worried. Testing over the years has shown modal cards aren't all that intimidating to newer players. Let me walk through why.
 
@@ -124,11 +124,11 @@ Board complexity is about how hard it is to track a card when it's on the battle
 
 Strategic complexity is about understanding the impact the card is going to have on the game as a whole. This is where modular cards can start getting complex. Is it better to do thing A or thing B strategically? Interestingly, beginners don't yet have enough knowledge to be affected strongly by strategic complexity. They're not thinking turns ahead, so if they can use a card, they'll use it, and don't often sweat about what else it might do in the future. This means that modular cards usually don't cause strategic complexity for beginners. (For a more in-depth look into this topic, read my article [here](/en/articles/makingmagic/2014/03-31-lenticular-design).)
 
-![@abastecki](https://media.wizards.com/2021/images/daily/KesIihUo0p1.jpg)
+![@abastecki](https://i.ormos.uk/d2/dc/d2dc3b1f7091e4dda6b7758045167622847481503d5af9c3ddf3cf9cd8c88599.jpg)
 
 Something being a flavor word doesn't prevent us from later using it as a card name or mechanic name. There will probably be a little bit of a buffer (my guess is at least a few years) where we wouldn't use it, but after that, I believe the flavor text phrases will be fair game as card or mechanic names.
 
-![@Thiigan](https://media.wizards.com/2021/images/daily/xe7b1LMkjZ1.jpg)
+![@Thiigan](https://i.ormos.uk/12/db/12db28bd538fed8fb750d0fd468334cfd82c9915cda3d47b62c0c46aec089384.jpg)
 
 I'll give you the short answer and the longer answer. The short answer is we thought it would make for a more enjoyable set.
 
@@ -136,13 +136,13 @@ The longer answer is that we wanted to capture the essence of *Dungeons & Dragon
 
 A lot of the essence that people associate with D&D is the act of playing it. For example, when you tell stories about your D&D session, yes, the flavor comes up, but also how you interacted with the game. Rolling dice, making in-story decisions, leveling up your character—those are all an iconic part of what makes *Dungeons & Dragons* D&D. If we're going to tap into the resonance of the D&D experience, those were just as important as the flavor, so we decided to capture both.
 
-![@PatJamma](https://media.wizards.com/2021/images/daily/LKKIZsbPjv1.jpg)
+![@PatJamma](https://i.ormos.uk/d7/4d/d74daa113e5e80994a4f5ee9d6615ba27888a4707ff4a0ef8ea247caf7557741.jpg)
 
 The design team considered all three mechanics. Both adventure and party were already in previous sets in Standard. Adventure competed with the venture into the dungeon mechanic, as they represented similar flavor space, and party requires a pretty substantial commitment to certain creature types that would have lessened the ability to do a lot of cool one-ofs, so the design team ended up passing on both.
 
 Their exploration into bringing back level up evolved into the Class enchantments. I know it's very easy to look at past mechanics that fit well flavorfully and assume that they'd be slam-dunk inclusions in the set, but each mechanic comes with mechanical baggage that often doesn't mesh with what else is going on.
 
-![@GeraintUltimus](https://media.wizards.com/2021/images/daily/Na1CpN1Kol1.jpg)
+![@GeraintUltimus](https://i.ormos.uk/88/3c/883c61f7878c070d29d1f6176fbabf073cc0f3701c0e4e904fb4aee609162fd5.jpg)
 
 Let's imagine that there was zero overlap between *Magic* players and *Dungeons & Dragons* players. If we told *Magic* players we were going to a new plane called The Forgotten Realms and just used the creative from D&D, but didn't call it *Dungeons & Dragons*, I don't think anyone would even blink. It would just feel like this cool new world with some creatures and characters the players hadn't seen before, you know, like every plane we visit. Players would just accept it as a new *Magic* world.
 
@@ -152,23 +152,23 @@ The one area where things might feel different is that we pushed into some mecha
 
 All in all, we weren't very worried, because we knew *Adventures in the Forgotten Realms* would play like a fun *Magic* set. Knowing D&D further enhances that experience, but it's not required.
 
-![@Faux_Hammer](https://media.wizards.com/2021/images/daily/NWpXFlZTt81.jpg)
+![@Faux_Hammer](https://i.ormos.uk/6f/14/6f1410cc2d83b676b4ccdca8d0e14e854f127deed2ec2c11df8cbc9635953dde.jpg)
 
 I love it when questions turn to philosophy. Is a coin a two-sided die? Gamers have argued this question for years. I'm in the "no" camp. At least, the "a coin isn't a die" camp. For example, there are three states a coin can land on (side one, side two, and on its edge, and yes the three are not of equal possibility), so it's not technically two-sided, and I feel a key component of being a die is that it can be rolled. It is possible to create a two-sided die (i.e., a die that's rollable and only has two outcomes), but that isn't something the average player would have easy access to.
 
 Also, we make cards that interact with dice rolling, such as [Krark's Other Thumb](https://web.archive.org/web/20210809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark%27s+Other+Thumb), and reducing the variance of the roll (1 out of 2 rather than 1 out of 6 or 1 out of 20) would probably break those cards. So, no, I don't believe there's a good chance of that happening.
 
-![@InventorOfSOLW](https://media.wizards.com/2021/images/daily/ruLKY8Ijku1.jpg)
+![@InventorOfSOLW](https://i.ormos.uk/6e/4e/6e4e077373a562c3e511f4cebbd72055f4333d7ac8fe484423247a239b0065c5.jpg)
 
 We've dipped our toe into this in the past with things like [Bag of Holding](https://web.archive.org/web/20210809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bag+of+Holding), but now that *Magic* D&D products are a thing, my best guess is that we'll save them for those. It is possible, if it looks like we won't make any more, that we'd reconsider this, but since I'm optimistic about more *Magic* D&D products, I'll say I'm skeptical we'll throw one-off D&D cards into a non-D&D *Magic* set. Of course, as I say a lot on my blog, never say never.
 
-![@BobBoberson3rd](https://media.wizards.com/2021/images/daily/sRDRHzruUA1.jpg)
+![@BobBoberson3rd](https://i.ormos.uk/55/62/5562c222c78f0cd74d345b3805728a25d6642cdcc3e8d89563055f793b51027c.jpg)
 
 There are certain things that every set considers using—Sagas, double-faced cards, a bonus sheet, new external components, etc. Most of these things can work in any set, but we don't want to use them in every set. This is for numerous reasons. One, we want them to be exciting when we use them, so we want to be careful not to wear out their welcome. Two, there are logistical issues that accompany them, and while a set can handle one or two, they can't handle all of them. Three, each adds some complexity, and using too many would make the set harder to play.
 
 So, yes, Sagas were considered, and we absolutely could have made very flavorful Sagas, but there were other things the design team chose to do instead because it was decided (by R&D at large, not just this design team) that other sets, such as *Kaldheim*, had more of a need for them.
 
-![@ImproPhilo](https://media.wizards.com/2021/images/daily/CinuncF1wg1.jpg)
+![@ImproPhilo](https://i.ormos.uk/9c/70/9c70eec91dd40260d9b406e0eb69e880f69c880704d12acdad36449a6199025d.jpg)
 
 Here's my story (well, a short version of it) of what *Un-* sets have taught me about die rolling.
 

@@ -54,11 +54,11 @@ render_recovery: []
 ---
 Is it possible to draft just two colors in *Khans of Tarkir*?
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Shouta-Yasooka.jpg)
+![](https://i.ormos.uk/d1/ec/d1ec79bc5af5364ac40e73e1d1606ca6a7154dc2c66b45c4c3d419ceb6ca4bd1.jpg)
 
 ***Shouta Yasooka:** Yes, but maybe only White Black or White Green.* 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Yuuki-Ichikawa.jpg)
+![](https://i.ormos.uk/2b/c0/2bc00cd697ad23d314359a90f3eb1b63e4dfd3bed52a7ff07b76e565490144d4.jpg)
 
 ***Yuuki Ichikawa:** Yes, either White Green, White Red or White Black.* 
 
@@ -68,7 +68,7 @@ Is it possible to draft just two colors in *Khans of Tarkir*?
 
 ***Zhang Mengqiu:** It's possible, but I don't recommend it.* 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Han-Bing2.jpg)
+![](https://i.ormos.uk/46/04/4604fb4dfacf86e02ab6208af843f162306dc556038c82d77a94349f2f4da032.jpg)
 
 ***Han Bing:** Yes, but only with White or Red.* 
 

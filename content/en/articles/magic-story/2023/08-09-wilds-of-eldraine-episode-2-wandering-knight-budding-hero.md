@@ -130,7 +130,7 @@ For when it is over, she will do as her father asked of her.
 
 She will go to Castle Ardenvale.
 
-![](https://media.wizards.com/2023/images/daily/dEAhmZOiLw.jpg)
+![](https://i.ormos.uk/44/73/447314e87fed9d4a8e24058fdbc8dcf67ccf27912bb490c0871aca0d07e075ea.jpg)
 
 Art by: [Aurore Folny](https://web.archive.org/web/20230809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Aurore%20Folny%22])
 
@@ -308,7 +308,7 @@ They didn't bite him. Not even a nibble. He laughs in earnest. He did it! He rea
 
 Ruby offers Kellan a hand up and he takes it, looking back the way they came. The Wolf Knight's stepped into the clearing.
 
-![](https://media.wizards.com/2023/images/daily/YbgQgBWavX.jpg)
+![](https://i.ormos.uk/8c/f6/8cf669b6f4ed52196842c5f0170b1186136ead4211fa43986f712d4a25ccd402.jpg)
 
 Art by: [Pascal Quidault](https://web.archive.org/web/20230809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Pascal]+[Quidault])
 
@@ -400,7 +400,7 @@ Whatever's in that bag she dumps in makes Kellan want to vomit, but he keeps it 
 
 "You're the one that's cooked!" Kellan answers. 
 
-![](https://media.wizards.com/2023/images/daily/WoYgdkHOSz.jpg)
+![](https://i.ormos.uk/93/1b/931b5571c95dbf3ed1a27bec8266b3f49d118d3491e68744a9e778182ce03587.jpg)
 
 Art by: [Marta Nael](https://web.archive.org/web/20230809000000/https://gatherer.wizards.com/Pages/Advanced.aspx)
 

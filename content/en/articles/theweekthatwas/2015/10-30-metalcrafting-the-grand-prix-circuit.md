@@ -84,7 +84,7 @@ Rich Hoaen was coming off a ninth-place finish at Pro Tour *Magic Origins* last 
 
 "One match, I watched Mike sideboard approximately eight cards to win an otherwise very difficult matchup. And I watched Rich pull out multiple games from what looked like dire board states by knowing exactly when to switch from offense to defense and back to offense. Those are the sorts of adjustments that only the very best and most experienced Limited players are able to pull off."
 
-![](http://media.wizards.com/2015/images/daily/TWTW20151030_WescoeHoaenHron.jpg)
+![](https://i.ormos.uk/d3/b0/d3b0eadc46ac68ebd30d6e8658a1537e1c893413f6d2b9a22c54ac7b774d489f.jpg)
 
 *From left, Craig Wesoe, Rich Hoaen, and Mike Hron*
 

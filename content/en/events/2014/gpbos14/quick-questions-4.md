@@ -54,11 +54,11 @@ render_recovery: []
 ---
 **What's been the best-performing card in your sideboard?**
 
-![](http://media.wizards.com/2014/events/gpbos14/Cedric_PhillipsQQ.jpg)
+![](https://i.ormos.uk/d4/ac/d4ac4faca07cb86167a2585f8ba4bab38c4bdea5429a6f3508f0c414b4e494b1.jpg)
 
 ***Cedric Philips:** [Keranos, God of Storms](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keranos%2C+God+of+Storms). Backbreaking against Blue-White-Red. Plus you can Chord or Pod for it.* 
 
-![](http://media.wizards.com/2014/events/gpbos14/Jeremy_DezaniQQ.jpg)
+![](https://i.ormos.uk/73/91/73910d4602786fc45519d4f38b047faaf3706157f247c517c925b8ff993de006.jpg)
 
 ***Jeremy Dezani:** [Aven Mindcensor](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Mindcensor). Made my opponent miss on a Pod activation, then he missed twice more by forgetting about it and cracking fetchlands.* 
 
@@ -68,11 +68,11 @@ render_recovery: []
 
  
 
-![](http://media.wizards.com/2014/events/gpbos14/Samuelle_EstrattiQQ.jpg)
+![](https://i.ormos.uk/e6/d9/e6d9efd8617ef418757435e3dad3dc1ef08224f600254ff6b2af52f545cfd5c8.jpg)
 
 ***Samuele Estratti:** [Squelch](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squelch). I'm playing Tron, and it's been great to protect against hate, as well as being good against [Scapeshift](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift).* 
 
-![](http://media.wizards.com/2014/events/gpbos14/Denniz_RachidQQ.jpg)
+![](https://i.ormos.uk/23/32/233277d14d07505865bf6351bde071e59fc6b4888c341a3e89dd230fd505efc0.jpg)
 
 ***Denniz Rachid**: I don't think my face-up Emrakul fooled too many people, so probably [Nature's Claim](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nature%27s+Claim).* 
 
@@ -86,7 +86,7 @@ render_recovery: []
 
  
 
-![](http://media.wizards.com/2014/events/gpbos14/Nathan_HolidayQQ.jpg)
+![](https://i.ormos.uk/41/49/414912b2effe01f731b1ed0d1691f9e1d74d96050b63c641d127cad94741fa19.jpg)
 
 ***Nathan Holiday:** [Thrun, the Last Troll](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrun%2C+the+Last+Troll). My opponent was holding up mana with [Mana Leak](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak), [Remand](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) and [Restoration Angel](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel)s, and Thrun just beat him.* 
 

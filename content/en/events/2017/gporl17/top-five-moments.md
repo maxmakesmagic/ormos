@@ -58,7 +58,7 @@ But plenty else happened along the way. Here are the five moments that stood out
 
 # The Nalaars Visit Orlando
 
-![](http://media.wizards.com/2017/events/gporl17/GP_ORL16_Nalaars2.jpg)
+![](https://i.ormos.uk/04/be/04bef3682b95a945cfd742be7bc36a96068dc4c97aec4de7a58c5fca32e444f6.jpg)
 
 What's a Grand Prix these days without some cosplaying? No one does it better than beloved community member Christine Sprankle, and she was joined this weekend by Vanessa Martin and Justin Rix to reunite the Nalaars once more as the Grand Prix kicked off Saturday morning.
 
@@ -76,11 +76,11 @@ Popular *Magic* artist Noah Bradley has recently been dipping his toes into the 
 
 It was a hit not just with observers, but with those who played against the prolific artist, including Hall of Famer Willy Edel, who enjoyed the unique match.
 
-![](http://media.wizards.com/2017/events/gporl17/GP_ORL16_Bradley1.jpg)
+![](https://i.ormos.uk/3a/bd/3abddd2235718702649a1468fb173c94f5572b68947a90c3c5e02f81e940908b.jpg)
 
 Bradley didn't just *play* in Grand Prix Orlando – he played *well*. So well, in fact, that he advanced to his first-ever Day Two. It's been dubbed (by this reporter, at least) the Bradley Feature Match. Will it return? We can only hope.
 
-![](http://media.wizards.com/2017/events/gporl17/GP_ORL16_Bradley2.jpg)
+![](https://i.ormos.uk/0b/66/0b66f4b2e6e8e2c92b77fd42f30abe116ef052a9992549bd4a8a80402582a7fb.jpg)
 
 # Mantilla Catches a Top 8
 
@@ -98,7 +98,7 @@ Mantilla background before finding *Magic* is one-of-a-kind, and so is how he fo
 
 It certainly worked out well enough for Mantilla, and we enjoyed watching his run this weekend.
 
-![](http://media.wizards.com/2017/events/gporl17/GP_ORL16_Jorge_Mantilla.jpg)  
+![](https://i.ormos.uk/14/b0/14b05b271ec76724d0496d9996790ea9ed84f87ca4208be788208b3877fba41b.jpg)\
 *Jorge Mantilla*
 
 # Pikula Makes a Long-Awaited Return
@@ -113,7 +113,7 @@ No such problems existed in Orlando. Pikula was the last player to fall, not dro
 
 Welcome back to the Pro Tour, Chris Pikula.
 
-![](http://media.wizards.com/2017/events/gporl17/GP_ORL16_Chris_Pikula.jpg)  
+![](https://i.ormos.uk/f9/6b/f96beeb561b16297b61b770cc3a810b8fb91a5227481b7cd565729e106e1379b.jpg)\
 *Chris Pikula*
 
 # Larsson Shakes Off the Rust
@@ -128,4 +128,4 @@ Things turned around for the Swedish pro in Orlando. He entered Sunday at 8-1 an
 
 Consider the losing streak ended. Congrats to Joel Larsson, your 2017 Grand Prix Orlando champion!
 
-![](http://media.wizards.com/2017/events/gporl17/GP_ORL16_Winner3.jpg)
+![](https://i.ormos.uk/ab/e7/abe768e3a6be708c32afa045f8d261cf39d3ab83348b40ed59edb0de21d15889.jpg)

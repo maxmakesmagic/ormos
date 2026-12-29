@@ -849,7 +849,7 @@ render_recovery:
 ---
 I am back from a week-long **Magic** adventure that had me in Seattle for a sneak peek at the new set, some live Vintage Highlander Rotisserie draft, and then I went to Calgary to be a guest at the Prerelease run by the always awesome Jason Ness. I wrote about my first draft experience in last week's column; look below for a teaser picture of the Rotisserie draft experience that I believe someone else will be writing about in the coming weeks; and I am going to provide you with my gunslinger card pool that I used this weekend. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw110_teaser.jpg) 
+![](https://i.ormos.uk/47/eb/47eb2eb25fcfea3e506dfb30075ba1732d60f5144050a8b29ea14238fbcd282d.jpg)
 
   
 
@@ -982,19 +982,19 @@ Chew on that card pool for a while and think about how you would build it. I hav
 
 Hall of Famer Rob Dougherty has organized the [TCGPlayer.com Championship Series](http://magic.tcgplayer.com/TCGplayer_Championship_Series/Big_Apple_Comic_Con.asp) which will feature pairs of $5,000 tournaments on weekends associated with large comic conventions. This weekend in New York the Wizard World Big Apple Comic Con will host the first major Standard tournament to include *Scars of Mirrodin*—and to exclude Bloodbraid Elf and all things Jund—on Saturday and a *Scars* Sealed Deck event on Sunday. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw110_newYorkScars.jpg) 
+![](https://i.ormos.uk/55/f6/55f6083a08be1d38bf1c322fc89ad2cf71f39af667aba181eedb01ee495ec1b6.jpg)
 
   
 
 Rob had been organizing $5K tournaments up and down the East Coast prior to this event but the $10K weekend will be kicking off a series of events that culminate in an invitation-only championship with a $75,000 purse and a $20,000 first prize.
 
-[![](http://media.wizards.com/images/magic/daily/twtw/twtw110_tcg.jpg)](http://magic.tcgplayer.com/TCGplayer_Championship_Series/)
+[![](https://i.ormos.uk/d3/08/d30836de8136fb13ab54a7dc14cb9c0b6661518b4a58c3178528cfe3b5125b0c.jpg)](http://magic.tcgplayer.com/TCGplayer_Championship_Series/)
 
 "This is so much bigger in every way," said the Hall of Famer when asked to compare these new events to his previous forays into $5K territory. "Each stop on this series is like a giant **Magic** convention. For competitive players: the 5K Trials and two 5Ks. For casual players we have tons of side events including EDH and two-Headed Giant. And all this is happening in an open-to-the-public game room at Wizard World Comic Con, so there are plenty of cool things to do in addition to side events."
 
 It is going to be a crazy weekend with *Scars* just being released for sale on Friday. How will players scramble to fill out their decks with the void left by the *Shards of Alara* block rotating out of Standard? It will be even more challenging for players looking to pick up byes in Trials being held on Friday at the Convention. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw110_rob1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Rob Dougherty</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/70/22/7022da5a2cb517a7037ff8f074e7a06eb41d245453e829ad8e463efa85a90e94.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Rob Dougherty</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 I am not going to be able to make it there on Saturday but I will be playing on Sunday in the Sealed Deck event. I will be doing it without byes though since I can't get there the day before. All day long on Saturday there will be sixteen-person booster draft tournaments for precious wins to start the event on Sunday. 
 
@@ -1008,7 +1008,7 @@ Without an established post-rotation metagame for Standard, Rob expected that Su
 
 I asked Rob about his motivation for creating this series and he likened it to the task facing players on Saturday if they want to have a new Standard deck for the event. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw110_rob2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Rob Dougherty</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/fb/d2/fbd215c722523da5d5f4058dffec15be0abf14be8cc1ccda70f02f09f98787fa.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Rob Dougherty</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -1018,7 +1018,7 @@ I asked Rob about his motivation for creating this series and he likened it to t
 
 Since Rob mentioned deck design I would be remiss if I didn't ask one of the game's all-time greatest deck designers which card from *Scars of Mirrodin* would have the biggest weekend. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw110_koth.jpg) 
+![](https://i.ormos.uk/21/fc/21fc58945cb3efea66e10c5527fcea7985e456836ab456bf4f2f5ce4838d2090.jpg)
 
   
 
@@ -1026,7 +1026,7 @@ Since Rob mentioned deck design I would be remiss if I didn't ask one of the gam
 
 ### Weekend(s) of Events
 
-[![](http://media.wizards.com/images/magic/daily/twtw/twtw110_starcity.jpg)](http://forums.starcitygames.com//showthread.php?37356-10-16-amp-10-17-10-StarCityGames.com-Open-Nashville)
+[![](https://i.ormos.uk/54/24/5424296ce5e448dd934e72c6282de1ffda7e76b5da8bdfa160c0da9428acaf4b.jpg)](http://forums.starcitygames.com//showthread.php?37356-10-16-amp-10-17-10-StarCityGames.com-Open-Nashville)
 
 It has been an exciting year for independent tournament organizers providing a regular schedule of events for players looking for a taste of high-level competition, without having to get through the minefield that is the Pro Tour Qualifier circuit. Star City Games' Open Series has been a huge success all around the United States and it will continue to provide Standard and Legacy events in two weeks in [Nashville](http://forums.starcitygames.com/showthread.php?37356). 
 

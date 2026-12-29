@@ -76,7 +76,7 @@ Not only did the Guildpact keep the guilds in harmony for ten millennia, it cont
 
 I have to believe that Azor is responsible for the binding spell that continues to trap Jace, Vraska, and Angrath on Ixalan. The original Guildpact included a magical barrier that kept foreign Planeswalkers from traveling to Ravnica, which sure does seem like an inversion of [Ixalan's Binding](https://web.archive.org/web/20180103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ixalan%27s+Binding). Also, the spell depicted on that card bears some similarities to the Azorius guild seal. Both contain a series of comparable circles and triangles:
 
-![](https://media.wizards.com/2017/images/daily/9rbvEilINH.jpg)
+![](https://i.ormos.uk/3f/d0/3fd055ec8943eb964338fa36fe997526d1f643c1c321e155e934378aa9a53aa4.jpg)
 
 Here's another interesting wrinkle: if you look behind Azor, you'll notice that some of the symbols from [Ixalan's Binding](https://web.archive.org/web/20180103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ixalan%27s+Binding), apparently crafted onto some sort of metallic object. This sure looks like the Immortal Sun to me. So did Azor create the Immortal Sun? Was it the other way around, and the Immortal Sun provided the power behind the original Guildpact? Or perhaps the orb has imbued Azor with a set of new powers that we haven't been fully introduced to yet . . .
 

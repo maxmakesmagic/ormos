@@ -82,7 +82,7 @@ When Watanabe tried [See the Unwritten](https://web.archive.org/web/201410040000
 
 [Pearl Lake Ancient](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pearl+Lake+Ancient) was an impressive body, but nothing [Dazzling Ramparts](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dazzling+Ramparts) couldn't handle. However, the same could not be said for [Ashcloud Phoenix](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashcloud+Phoenix), and Watanabe eventually perished in its fiery wake. 
 
-![](http://media.wizards.com/2014/events/gpsha14/FM9-Zhang-Zhiyang.jpg)
+![](https://i.ormos.uk/1e/99/1e99ad03ccb7a940c4fb33186338a6d32dd4c7f9c22ed589704007042ab2232a.jpg)
 
  *Zhang Zhiyang equalizes the score with the help of [Ashcloud Phoenix](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashcloud+Phoenix).* 
 

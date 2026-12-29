@@ -123,7 +123,7 @@ render_recovery:
 ---
 Last week I [asked readers](/en/articles/buildingonabudget/2010/11-03-all-in-fect) to submit their ideas for a deck built around Bloodchief Ascension. The response was excellent. I heard a lot of interesting thoughts. A few stalwart deck builders have been battling with Bloodchief Ascension decks for the past few months and were kind enough to share their experiences. Some deck builders have built very original versions of the deck that use cards like Necrogen Censer in combination with proliferate effects.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab116_bloodchief.jpg) 
+![](https://i.ormos.uk/58/36/5836cc62a90b734655112a50c5edf48204bcfe1a9c375b1f2d575c542de13ad8.jpg)
 
   
 
@@ -135,7 +135,7 @@ The most common type of Bloodchief Ascension is the obvious black-red version. T
 
 I thought a lot about the right list for this type of deck. Searing Blaze seemed like an obvious inclusion, but I was often frustrated by its inclusion and decided it didn't belong. Tunnel Ignus was probably my best find. It works beautifully alongside Bloodchief Ascension and punishes players for playing with fetch lands and ramp spells. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab116_3Cards1.jpg) 
+![](https://i.ormos.uk/e4/8b/e48bbe9e28c04de6dcf862f2c30d91bc18e894a177d01e24ecbe8943add63bbc.jpg)
 
   
 
@@ -211,10 +211,10 @@ This is a very focused version of Black-Red Bloodchief Ascension:
 
 I would really like to play more copies of Lavaclaw Reaches. Unfortunately, it's really difficult to play with more than one land that comes into play tapped when you're trying to cast one-mana creatures of two different colors. I played a few games with the deck to get a feel for it. Blackcleave Cliffs should be relatively easy to trade for at this point. Normally I would recommend more basics or an uncommon like Akoum Refuge, but this deck really needs the turn-one red and black mana so finding these is very important. In fact, I think it's interesting that this deck becomes playable almost entirely thanks to the printing of Blackcleave Cliffs. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab116_match1Header.jpg) 
+![](https://i.ormos.uk/3c/5b/3c5bf3f14399d527604933aa092289d871f29787e7ed65d5a8ab909a79743fb2.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab116_cultivate.jpg)
+ ![](https://i.ormos.uk/f7/66/f766b733b80db8708106ebff0136f137bc8cdc8756b43745cae8dded6ac1c645.jpg)
 
 I lost the roll and kept Blackcleave Cliffs, Pulse Tracker, Bloodchief Ascension, Burst Lightning, Staggershock, Tunnel Ignus, Mountain. I played my Blackcleave Cliffs, cast Pulse Tracker, and passed the turn. My opponent played a Terramorphic Expanse and passed the turn. I drew a Swamp, cast Bloodchief Ascension, and played my Mountain. I attacked with Pulse Tracker, put a counter on the Bloodchief Ascension, and passed the turn. My opponent popped the Terramorphic Expanse for a Forest at my end step. My opponent cast Explore and played a third land before passing the turn back to me. I cast Burst Lightning to the face at the end of my opponent's post-combat main phase to put another counter on the Bloodchief Ascension. I drew a Lightning Bolt, attacked with Pulse Tracker, and cast Tunnel Ignus. At the end step I put a third counter on my enchantment then passed the turn. 
 
@@ -226,10 +226,10 @@ My opponent joked that he or she was going to cast Harrow. Here's what would hap
 
 Tunnel Ignus is huge against *a lot* of the field. You get to steal a lot of games with a card like this. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab116_match2Header.jpg) 
+![](https://i.ormos.uk/9b/45/9b45f9557cc6955dc80494863ebd8de2f699a9d656baeb6a7eb80464df8a2b26.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab116_gideon.jpg)
+ ![](https://i.ormos.uk/ac/25/ac2583c874b3370e1b22aa77185ea5175b860a5a7924b087148efbd587041edf.jpg)
 
 I won the roll and kept Goblin Guide, Bloodchief Ascension, Swamp, Mountain, Mountain, Lightning Bolt, Pulse Tracker. I cast Goblin Guide, attacked—my opponent revealed a Day of Judgment—then I passed the turn. My opponent played a Celestial Colonnade and passed the turn. I cast Bloodchief Ascension, attacked for 2, cast Pulse Tracker, and passed the turn. My opponent cast a Rachet Bomb and ticked it up to one counter. I was immediately worried that this deck might have a glaring hole I was unaware of. I drew Staggershock, played my land, attacked for 4, and passed the turn. 
 
@@ -303,10 +303,10 @@ The deck is rounded out with incredible removal spells and disruption. This type
 
 The other cards in this list are pretty obvious. Bloodchief Ascension may not be as much of a focal point here, but I feel like it may still be able to pull its weight. I played a game with the deck on **Magic Online** ...
 
-![](http://media.wizards.com/images/magic/daily/boab/boab116_match3Header.jpg) 
+![](https://i.ormos.uk/63/ce/63ce4713ac3f5331edc6e8098b04a0461bc3f6edf7cb032628b6cf4a06431635.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab116_shade.jpg)
+ ![](https://i.ormos.uk/6c/67/6c67b281f9e142f5f79e36b4b3f6592955e264d6cb74c3170a5626f975db59ac.jpg)
 
 I won the roll and kept Viscera Seer, Pulse Tracker, Bloodghast, Bloodghast, Bloodchief Ascension, and two Swamps. I played my land and cast Pulse Tracker. My opponent played a Swamp and passed the turn. I attacked with Pulse Tracker, cast Viscera Seer and Bloodchief Ascension, then passed the turn—putting a counter on the Bloodchief Ascension at my end step. My opponent cast a Nantuko Shade and passed the turn. I drew a Swamp, attacked with both creatures. My opponent blocked the Viscera Seer and I let them trade. I cast a Bloodghast, and passed the turn, putting a second counter on the Ascension. My opponent played a third land, cast Gatekeeper of Malakir with kicker (I sacrificed my Bloodghast) then passed the turn. 
 

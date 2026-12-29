@@ -63,7 +63,7 @@ Jonathan Melamed had an amazing run on Day 1 of GP Santiago, starting the day wi
 
 Melamed, [@insidemtg](https://twitter.com/InsideMTG) on twitter, is a game store owner and Level 1 judge. He's had some success at the professional level, achieving a Top 16 at Pro Tour Austin in 2009, and hitting Top 8 of GP Santiago in 2013 and GP San Paolo this year.
 
-![](http://media.wizards.com/2016/events/gpsan16/GPSantiago16_Jonathan_Melamed.jpg)
+![](https://i.ormos.uk/4a/ca/4aca9ec40fcb84118d858852145a71a8e3b1b58ffd6b6c6ca8c22bd542ce9c61.jpg)
 
 I spoke with Melamed about his deck and how it came about.
 
@@ -83,7 +83,7 @@ Melamed also had a great deal of appreciation for [Collective Defiance](https://
 
 “I also really like [Unsubstantiate](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unsubstantiate) and its flexibility, especially when the most predicted decks for the field are Green-Black Delirium and Blue-White Midrange. If you can [Unsubstantiate](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unsubstantiate) [Mindwrack Demon](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindwrack+Demon) or [Ishkanah, Grafwidow](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ishkanah%2C+Grafwidow) before the little spiders trigger, you effectively get a Timewalk, and you're most likely winning the game. Also, I wanted an answer to prevent the Avacyn trigger, and also be able to answer [Spell Queller](https://web.archive.org/web/20161030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller).
 
-![](http://media.wizards.com/2016/events/gpsan16/R10_Jonathan_Melamed_Small.jpg)  
+![](https://i.ormos.uk/b9/5f/b95f52f0a0bb77a785154b9dc5f6a1dce5256a7ff7c9eee914fd0aa12b78f188.jpg)\
 *Caption: Jonathan Melamed plays Cristian Cespedes in R10 after both go 9-0 in Day 1.*
 
 Melamed then discussed his approach to sideboarding, given the very localised metagame.

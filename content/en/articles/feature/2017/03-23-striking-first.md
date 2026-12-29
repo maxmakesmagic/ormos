@@ -118,7 +118,7 @@ Early on, it can essentially be evasion. Your opponent would need to make a one-
 
 If you attack with [Thalia, Heretic Cathar](https://web.archive.org/web/20170323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Heretic+Cathar) and your opponent has just a [Winding Constrictor](https://web.archive.org/web/20170323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winding+Constrictor) back to block, your Thalia almost certainly isn't getting blocked. Your opponent would be throwing away their creature for nothing.
 
-![](http://media.wizards.com/2017/images/daily/BB20170323_Nope.png)
+![](https://i.ormos.uk/2a/09/2a091630ca9b3a49de33a2d222d5c7b3e4998f45548506e45e9d12812cc78441.png)
 
 However, that scenario quickly changes if you add any two-power creature into the situation—let's say another [Winding Constrictor](https://web.archive.org/web/20170323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winding+Constrictor). If your opponent has two [Winding Constrictor](https://web.archive.org/web/20170323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winding+Constrictor)s, they can double block your Thalia. First strike happens, killing one off, and then normal damage takes your Thalia down.
 
@@ -140,7 +140,7 @@ However, on defense, they can't. You're assigning your first striker as a single
 
 Take a look at this situation from *Kaladesh* Limited: you have a [Gearshift Ace](https://web.archive.org/web/20170323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gearshift+Ace), and your opponent has three [Herald of the Fair](https://web.archive.org/web/20170323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herald+of+the+Fair)s.
 
-![](http://media.wizards.com/2017/images/daily/BB20170323_aceVherald.png)
+![](https://i.ormos.uk/59/ca/59ca3135fafa8805857e3c7b8a6fdd2c45f84a3b856843d72ece7ad0f7b5a0cd.png)
 
 You have one creature. Your opponent has three. But you have first strike!
 

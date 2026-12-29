@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Fate Reforged contains a ton of Standard-worthy cards that can enhance existing decks, spawn novel archetypes, or provide sweet new options. During the byes, four-time Pro Tour Top 8 competitor Marijn Lybaert, one of this weekend’s commentators on the twitch.tv/magic live stream, went over the entire set and selected his Top 20 from Fate Reforged from Standard.
 
-![](http://media.wizards.com/2015/events/gpsev15/Marijn-Lybaert-and-Riley-Knight.jpg)  
+![](https://i.ormos.uk/af/f2/aff2742cd488927ef9b2683487a774269b1a92a3498459ebaa222204b8a27ea8.jpg)\
 *Marijn Lybaert (left) and Riley Knight (right) recording the Top 20 cards video feature*
 
 Here they are, along with explanations on what makes these cards stand out.

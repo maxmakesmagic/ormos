@@ -70,7 +70,7 @@ Jo: “Grand Prix Madrid '98. I was working in a transport company. I transporte
 
 As a bit of trivia Jo told me the green tablecloths that are a regular sight at European Grand Prix are the same ones that were used back then. Those checkered green cloths have probably seen a lot of different Magic cards over the years!
 
-![](http://media.wizards.com/2016/events/gpsto16/Jo.jpg)
+![](https://i.ormos.uk/26/5d/265d39de931e6bf9562f693bbff5fcd7e3530f85f9d2a5bbeaa7c15d51f6577a.jpg)
 
 Jo has seen the Grand Prix swell from 250 players to 1,500 to 2,000, and sometimes even more. When he first started out they would set up on the Friday for the tournament to start on the Saturday. Nowadays, with last minute GP Trials and events, Grand Prix venues are open to the players right from the start of Friday morning. This means Jo tends to arrive on the Wednesday evening and then spend the Thursday setting up the hall in preparation for players showing up on the Friday.
 

@@ -89,7 +89,7 @@ Forget March Madness! it is going to be MOCS Madness this weekend at PAX East, a
 
 Reid Duke is going to be playing in his third-straight MOCS Championship, going back to 2010 in Chiba, Japan, and through 2011 in San Francisco. He finished better than average in 2010 at 5th place but was far from satisfied. Always a formidable opponent online and in the Open-style event, everything changed for Duke when he requalified the next year and took the trophy home.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw239_duke_reid.jpg)  
+![](https://i.ormos.uk/32/77/32776f063bed2494a417700c4c4376122a2aba7c5fe36b81a34b6849d27de05d.jpg)\
 *Reid Duke, *Magic Online* 2011 champion* 
 
 "The ideas of forward progress and self-improvement are very important to me as a *Magic* player," said Duke, as he took a break from his preparations for this weekend's event. "Winning the 2011 MOCS was a turning point in my career, especially in terms of confidence. I finally felt that I could keep my composure and close things out in high-pressure situations. The difference between 3rd and 2nd in the MOCS is (was) $8000, and the difference between 1st and 2nd is $8000 in addition to qualifying for both next year's MOCS and the *Magic* Players Championship—truly immeasurable value. Compared to that kind of pressure, the Top 8 of a Grand Prix or a StarCityGames.com tournament is like nothing! And the next time I had a strong start in a tournament, at GP Nashville, I went on to win the whole thing!"
@@ -110,7 +110,7 @@ For Duke, the high point came in Hawaii at [Pro Tour *Dark Ascension*](/en/event
 
 Buried in that quote is the fact that Duke also started to work with Team SCG after his MOCS win put him in the spotlight. It is an assemblage of talent that includes Hall of Famers Jon Finkel, Kai Budde, Gabriel Nassif, Zvi Mowshowitz, Patrick Chapin, and Jelger Wiegersma. It also includes former Player of the Year Owen Turtenwald, mad scientist Sam Black, and [Pro Tour *Gatecrash*](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour) winner Tom Martell—just to name a few.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw239_teamscg.jpg)  
+![](https://i.ormos.uk/1b/65/1b659411188b974a7662c2dc19d7deaf1eaf1bd4591ecf342970607447ea3d0b.jpg)\
 *Jon Finkel, Kai Budde, Gabriel Nassif, Zvi Mowshowitz, Patrick Chapin, Jelger Wiefersma, Owen Turtenwalk, Sam Black, Tom Martell* 
 
 "The experience has really emphasized that there's something to learn from everybody, and that that will always be the case, even if I'm someday one of the best in the game. The preparation is so crucial for both Limited and Constructed, but being part of the team also just imparts a feeling of confidence: that I'll know what to do in any situation, that I'll have people to help me and out watch my back, and I won't have to take on every challenge on my own."
@@ -127,7 +127,7 @@ Four Pro Tours and countless Grand Prix later, the time has come for Duke to def
 
 While Duke gets to waltz into the event courtesy of his reign as Champion, the path to the Sweet Sixteen was not as smoothly paved for those who had to fight their way in—especially the two players who won the Last Chance Qualifiers after the seasonal qualifiers had come to a conclusion, Daniel Botoff and Oscar Jones.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw239_danpic.jpg)
+![](https://i.ormos.uk/66/bb/66bb897730737e954895233b4c3a6da7d8ea748c64f9032725617c3768072f8e.jpg)
 
 Botoff is a twenty-six-year old student from Sicklerville, NJ, who is understandably excited about adding "MOCS competitor" to his *Magic* resume.
 
@@ -145,7 +145,7 @@ Botoff had some close calls throughout the 2012 MOCS seasons—none closer than 
 
 "Preparation for the MOCS has been grueling as I really don't know what to expect," admitted Botoff. "I have been playing tirelessly online, testing my Standard brew for the upcoming event, and tweaking it against the metagame I feel I will come up against. The difficult part is figuring out what my opponents will be bringing with them, and I only have myself to rely on for that."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw239_oscar_left.jpg)
+![](https://i.ormos.uk/31/cd/31cdf8efda3e3ba7959b4290af1933db5ebb7893e3f845ee98614ddea8cebfe1.jpg)
 
 The remaining LCQ winner is easily the youngest player in the tournament at just fifteen years old. Oscar Jones is a Salt Lake City native who began playing the game only two years ago and lists beating me at [Grand Prix San Jose](/en/events/2012/gpsj12/sperling-williams-and-rietzl-win-san-jose) among his accomplishments, although a couple of wins this weekend and I am sure I will get pushed down the list of career highlights quickly. Jones resisted playing *Magic* for some time after seeing some kids playing "this alien card game in the library quite frequently." Once he decided to play he downloaded *Magic Online* and has not looked back.
 

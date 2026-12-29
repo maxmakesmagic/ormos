@@ -56,7 +56,7 @@ The rush of making it into your first Grand Prix Top 8 (and the accompanying Pro
 
 ### The Players
 
-![](http://media.wizards.com/2016/events/gpmon16/f_GP_Mont16_Cochranfinals.jpg)
+![](https://i.ormos.uk/40/86/4086209d213393b376200ae0cf1130a51c66b595213884aa0dc0bdf868f48655.jpg)
 
 Quebec's own Hugo Demers started out 7-2, but picked up the pace in Day 2's drafts, putting up a perfect 6-0 to secure his place in Top 8. There, he drafted an aggressive Red-Black Vampires deck with a good curve and some powerful rares, but a little short on madness outlets. He's matches were quick and brutal affairs, and he had plenty of time to rest before his finals showdown.
 
@@ -74,7 +74,7 @@ If there was any mercy in the exchange, it was that Cochran ended it shortly the
 
 **Cochran 1 – Demers 0**
 
-**![](http://media.wizards.com/2016/events/gpmon16/f_GP_Mont16_Demersfinals.jpg)**
+**![](https://i.ormos.uk/e9/d9/e9d9f0ffa8e5326143eeeb4a5df8eeffb018520114cfd7f459d8c90faef5d7a7.jpg)**
 
 Again Demers had to mulligan, and his six warranted a long think. He eventually chose to keep and scryed a spell to the bottom. He summoned [Rancid Rats](https://web.archive.org/web/20160801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancid+Rats) and then [Field Creeper](https://web.archive.org/web/20160801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Field+Creeper) but could not find a third land. Cochran brought out [Bloodbriar](https://web.archive.org/web/20160801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbriar). Demers hit a mountain, a good start, but hardly the second swamp that would activate the [Murder](https://web.archive.org/web/20160801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murder) and [Succumb to Temptation](https://web.archive.org/web/20160801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Succumb+to+Temptation) in his hand.
 

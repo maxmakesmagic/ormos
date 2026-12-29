@@ -67,7 +67,7 @@ The most fun one can have with a *Commander (2018 Edition)* deck, outside of pla
 
 Instead of looking at multiple commanders you can use with the decklist, I want to examine the multiple ways we can support the "star" of the preconstructed deck, [Lord Windgrace](https://web.archive.org/web/20180809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+Windgrace).
 
-![Lord Windgrace](https://media.wizards.com/2018/images/daily/cardart_C18_Lord-Windgrace.jpg)
+![Lord Windgrace](https://i.ormos.uk/53/d9/53d98f9d58568f0f80a0f64cdf9213c31e2fbfd9b05be2a81287fada4b9b51a8.jpg)
 
 [Lord Windgrace](https://web.archive.org/web/20180809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+Windgrace) | Art by: [Bram Sels](https://web.archive.org/web/20180809000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BBram%5D+%5BSels%5D)
 

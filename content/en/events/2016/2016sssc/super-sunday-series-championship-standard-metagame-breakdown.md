@@ -64,7 +64,7 @@ The new anti-Rally legendary creature Kalitas has made its way into various deck
 
 One of the interesting developments in this Standard are the Dark Jeskai decks, which are nearing the point of needing a name change. Many have given up on [Mantis Rider](https://web.archive.org/web/20160123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider)s, instead moving towards a heavier Grixis package with the white splash for [Soulfire Grand Master](https://web.archive.org/web/20160123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulfire+Grand+Master) and [Crackling Doom](https://web.archive.org/web/20160123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Doom). Nearly all of these have quickly adopted [Goblin Dark-Dwellers](https://web.archive.org/web/20160123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Dark-Dwellers) into their strategy, which is of little surprise given its power with spells like [Kolaghan's Command](https://web.archive.org/web/20160123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kolaghan%27s+Command) and [Crackling Doom](https://web.archive.org/web/20160123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Doom).
 
-![](http://media.wizards.com/2016/events/2016sssc/2016sssc_groupshot.jpg)  
+![](https://i.ormos.uk/2f/86/2f868927d1e4ee32f566312ce4e70deac9925d543ad0e566c576434611854a67.jpg)\
 *58 players came to game, representing 17 different Standard archetypes.*
 
 We'll have 3-1 decklists posted later this evening, so check back for those!

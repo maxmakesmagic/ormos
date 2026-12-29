@@ -110,11 +110,11 @@ $49.99 / €49.99
 
 *   Wrenn and Seven card sleeve (available when purchased)
 
-    ![MTG Arena card sleeve of Wrenn and Seven](https://media.wizards.com/2021/images/daily/kcjQouxuVMzf.png)
+    ![MTG Arena card sleeve of Wrenn and Seven](https://i.ormos.uk/74/a5/74a50ff2b5e7d749a019c78f5a5ef7be535e7c8015b409bfe127ac03e9545fc3.png)
 
 *   The Jailer pet (available when purchased)
 
-    ![The Jailer MTG Arena pet](https://media.wizards.com/2021/images/daily/L6drPqUxCgqM2.jpg)
+    ![The Jailer MTG Arena pet](https://i.ormos.uk/09/f1/09f1b13de6220d52a95cf4a8a2e1a19b6a861ceba6164b1f8cb23d7787e4ff2e.jpg)
 
 *   *Innistrad: Midnight Hunt* Set Mastery (available upon set release)
 *   3x Player Draft tokens (available upon set release)
@@ -126,7 +126,7 @@ $49.99 / €49.99
 
 This Friday is September 3, which means it's time to celebrate everyone's favorite 9/3 Frog Spirit, Yargle, with a one-day event!
 
-![Yargle, Glutton of Urborg](https://media.wizards.com/2018/images/daily/cardart_DAR_Yargle-Glutton-of-Urborg.jpg)
+![Yargle, Glutton of Urborg](https://i.ormos.uk/cb/e1/cbe14b540b679164e8ac6d0c6f7adc654e87a58ad17589096a674e4568de3fdb.jpg)
 
 [Yargle, Glutton of Urborg](https://web.archive.org/web/20210901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yargle%2C+Glutton+of+Urborg) | Art by [Jehan Choo](https://web.archive.org/web/20210901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jehan%20Choo%22%5D)
 

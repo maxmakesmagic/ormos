@@ -60,16 +60,16 @@ What is more amazing is that he finished in the Top 16 at his Pro Tour debut at 
 
 The precarious landscape of Zendikar treats him well, but what about Innistrad? Was he up for the challenge?
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D1_GPSP2014Champion.jpg)  
+![](https://i.ormos.uk/ec/5d/ec5d9c1343e4ea55a49fddd2c0b53c0b26fb48d10c89d4db2a2d153cf06a4d36.jpg)\
 *Grand Prix São Paulo 2014 Champions* 
 
 "I'm teaming with Tulio Jaudy, of course. We won the previous Team Grand Prix in Brazil together. As for "Batutinha" (Carlos dos Santos Esteves), he slowed down on paper so we needed to find a third."
 
 Now, to educate the muggles a little, "\_Batutinha\_" is a fearsome name in the world of *Magic Online*. For over 14 years, dos Santos Esteves has worked hard in the virtual world, building up the reputation that he has today. He's not just a grinder. He is the grinder of grinders. Rarely playing in real life, he however does wonders when he does. Often being called the legend of *Magic Online*, Merjam surprised me when he told me he found an improved team member that was better, faster and stronger. 
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D1_NoBatutinhaBio.png)
+![](https://i.ormos.uk/93/2e/932ec76f2399d7e22647c5269a294c661d1036484f3e8b8b9ab49a7818768b70.png)
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D1_NoBatutinha.jpg)
+![](https://i.ormos.uk/55/64/5564c7f49888c06f991a1187ffd247575d923beee020a32860e9c266550e9a32.jpg)
 
 "Yeah, Batutinha is my buddy but I upgraded him with an advanced model. Haha! I gave Marcio Carvalho a call because he's a good buddy, and also in my eyes the best Limited player in the world. *Magic Online* grinder or Platinum Pro? Maybe its better to pick the guy who is actively playing and winning!" 
 
@@ -77,7 +77,7 @@ Interestingly, Carvalho also cites Merjam one of his best friends outside of Por
 
 "I'm at 39 Pro Points now and I don't really need the Pro Points as badly as Merjam does. It would be nice to get 1 point to make it 40. Even then, I'll still need to perform at Pro Tour *Eldritch Moon*, but at least I can afford to go X-5 rather than X-4. More importantly, it would be really cool if I can help Merjam hit Gold. He has worked so hard all year and it would suck if he finished the season at, like, 30 points? We'll need to make the Top 4 to make that happen. But since I'm here, I'm aiming to WINNNN!" 
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D1_DualShot.jpg)  
+![](https://i.ormos.uk/37/77/37770c71302c5d290d135c8e308e32e5170c861ddc678eb07d24babe78946fe7.jpg)\
 *Not only is Carvalho aiming to win, he's here to aim [Dual Shot](https://web.archive.org/web/20160703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dual+Shot) at his pair of [Silverfur Partisan](https://web.archive.org/web/20160703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silverfur+Partisan)s.* 
 
 I asked Jaudy how he selected his teammates.

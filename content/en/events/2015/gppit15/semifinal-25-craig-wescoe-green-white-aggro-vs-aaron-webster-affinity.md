@@ -74,7 +74,7 @@ Wescoe's second turn was [Path to Exile](https://web.archive.org/web/20151122000
 
 [Voice of Resurgence](https://web.archive.org/web/20151122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence) was Wescoe's only play.
 
-![](http://media.wizards.com/2015/events/gppit15/gppitt15_Semi-Webster.jpg)  
+![](https://i.ormos.uk/4b/3d/4b3d1225b020e6c9c03a5239f78be1deb8b9af76befd86ffd64da56d88aebc37.jpg)\
 *Aaron Webster's explosive opening in the first game as a fast finish to take the an early advantagte.*
 
 [Cranial Plating](https://web.archive.org/web/20151122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating) came down for Webster, and forced a trade with the Voice that still put Wescoe down to 3 life in one hit. Qasali Pridemade was a promising on-board trick for Wescoe but [Galvanic Blast](https://web.archive.org/web/20151122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast) was more than enough for Webster to take the first game.
@@ -95,7 +95,7 @@ When Webster crashed in next turn Wescoe was ready: [Aven Mindcensor](https://we
 
 The third game was a flurry of opening activity for Webster: [Darksteel Citadel](https://web.archive.org/web/20151122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Citadel) and [Signal Pest](https://web.archive.org/web/20151122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest) into a second turn second Citadel and [Arcbound Ravager](https://web.archive.org/web/20151122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager). When Wescoe cast [Stony Silence](https://web.archive.org/web/20151122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stony+Silence) on his second turn, Webster sent one Citadel into he Ravager in response. His next attack, now joined by an active [Blinkmoth Nexus](https://web.archive.org/web/20151122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus), put Wescoe down to 15 life.
 
-![](http://media.wizards.com/2015/events/gppit15/gppitt15_Semi-Wescoe.jpg)  
+![](https://i.ormos.uk/4b/98/4b984edecf32ab198a768e747c2f600be80f6fe942f6b56654985eb3b4d6d4ef.jpg)\
 *Craig Wescoe used a second turn [Stony Silence](https://web.archive.org/web/20151122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stony+Silence) to help win the second game. It was promising start to his third as well.*
 
 [Voice of Resurgence](https://web.archive.org/web/20151122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence) and [Burrenton Forge-Tender](https://web.archive.org/web/20151122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burrenton+Forge-Tender) came in for Wescoe, putting some roadblocks into the way for Webster. [Vault Skirge](https://web.archive.org/web/20151122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge) and [Ornithopter](https://web.archive.org/web/20151122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter) joined Wesbter's team but no attack came, Wescoe's army did its work slowing things down on the ground.

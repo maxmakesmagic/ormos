@@ -115,13 +115,13 @@ How exactly does this work out? Let me walk you through it.
 
 When you sit down on Prerelease day, you're going to get handed a *Modern Horizons 3* Prerelease Pack.
 
-![Modern Horizons 3 Prerelease Pack](https://media.wizards.com/2024/images/daily/en_zGsLzq6sEE5k.png)
+![Modern Horizons 3 Prerelease Pack](https://i.ormos.uk/fe/f7/fef711c5570c86b0f80bf3afdc6d0eecdb9ff30c735a3d19cc7fc89b1bb2e0e1.png)
 
 *Modern Horizons 3* Prerelease Pack
 
 While there are many things in here, like a spindown life counter for tracking your life total and a fun little insert with some information and tips, the most important are these six Play Boosters:
 
-![Modern Horizons 3 Play Boosters](https://media.wizards.com/2024/images/daily/en_L28nsdn2eudB.png)
+![Modern Horizons 3 Play Boosters](https://i.ormos.uk/94/6f/946f85acf256510cce637174494d517c284d016ec6ad96e1f4d42a091e762bab.png)
 
 Open them all and check out your new stack of cards. There will also be a foil-stamped rare or mythic rare card inside that you can play—make sure to pull that one out.
 
@@ -145,13 +145,13 @@ You'll want to whittle your choices down to two colors. You can sometimes "splas
 
 Additionally, another huge element to look out for are good synergies and multicolor cards. Every two-color pairing in *Modern Horizons 3* has a theme, and knowing what those are can clue you in to which colors to play. These are detailed in an insert on the top of every Play Booster display, but here it is for easy reference as well:
 
-![Modern Horizons 3 Two-Color Themes](https://media.wizards.com/2024/images/daily/en_n2kB28DBer87.jpg)
+![Modern Horizons 3 Two-Color Themes](https://i.ormos.uk/73/36/73366d127b2a747e9af857e424641ea44997402082014de90aae22121ba95a9a.jpg)
 
 One other unusual element to be thinking about in this set are colorless mana costs. No, not generic costs—colorless specifically, like Wastescape Battlemage here:
 
 0017\_MTGMH3\_Main: Wastescape Battlemage 
 
-You can't pay ![Colorless mana symbol](https://media.wizards.com/2023/images/daily/c.png) with mana of any color; you must pay with colorless mana. So, if you put these in your deck, you're going to want to make sure you have enough sources that generate colorless mana. It's sort of like splashing a color. I'd want to make sure I had three or four consistent sources before putting one into my deck, and much more if I were to play multiples. There aren't a *ton* of these cards in the set, but keep an eye out for them and make sure you have enough ways to cast them if you choose to include them.
+You can't pay ![Colorless mana symbol](https://i.ormos.uk/fc/45/fc4507da4f96118212fc60b894ed6a5b047187a639dd06251c70fcc30216a4df.png) with mana of any color; you must pay with colorless mana. So, if you put these in your deck, you're going to want to make sure you have enough sources that generate colorless mana. It's sort of like splashing a color. I'd want to make sure I had three or four consistent sources before putting one into my deck, and much more if I were to play multiples. There aren't a *ton* of these cards in the set, but keep an eye out for them and make sure you have enough ways to cast them if you choose to include them.
 
 Once you've chosen your colors, it's important to think about your mana curve. This helps to ensure that you have creatures to cast at every turn of the game. If everything costs six mana, you're going to be way behind on playing creatures, and if everything costs two mana, you're going to get outclassed in the late game.
 
@@ -166,7 +166,7 @@ For Limited in general—and this is just a guideline—I'd look to play somethi
 *   5 mana 1–3
 *   6+ mana: 0–2
 
-![Mana Curve](https://media.wizards.com/2017/images/daily/BB20170525_New-curve.png)
+![Mana Curve](https://i.ormos.uk/42/6d/426d9986c000ac3415657002bbf89e06a3ab4963545d9f7417e1dc219c756cea.png)
 
 Once you have those figured out, go ahead and add in your noncreature spells. You will probably want to play all your removal spells to deal with your opponents' creatures. Beyond that, it's nice to have ways to pump up your creatures at instant speed and ways to draw cards. But you can season to taste depending on what you think might work well in your deck.
 

@@ -100,7 +100,7 @@ PhyREDxia
 
 When I learned that Phyrexia was taking over every color on Mirrodin, I privately worried about how red, the color of passionate individuality, would blend with the infecting oil. Thus, I was very impressed with the [red section](/en/articles/feature/2011/05-04-a-planeswalkers-guide-to-new-phyrexia-the-quiet-furnace) of the [Planeswalker's Guide to New Phyrexia](/en/articles/feature/2011/05-09-a-planeswalkers-guide-to-new-phyrexia) (found over at [Savor the Flavor](https://web.archive.org/web/20110512000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?tag=savortheflavoramp;description=Savor%20the%20Flavor)), as my worries were quenched. Phyrexian red is strangely compassionate but isolated from the rest of the world most of the time. The red part of my blue-red mental makeup definitely corresponds to this. So next time I lapse into insanity in public, I'll start calling myself Urabrask and run around headbutting people. (Usually I just invent a seemingly stream-of-consciousness story that's actually a **Magic** combo in story form, then trail off into a mixture of strained silence and painful facial expressions, and end by viciously scratching my head and screaming "I'M JUST THE WEATHERMAN!")
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl142_urabrask.jpg)  
+![](https://i.ormos.uk/81/45/8145738735aaf84f4b57ee1341551f5895bbe545f0c6ef53fd407c984e9c1cc9.jpg)
 
 By giving everything you control haste, [Urabrask the Hidden](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urabrask+the+Hidden) falls into a straightforward deck concept: quick beats. I wanted to take some advantage of the Hidden's other ability though, which states that your opponent's creatures enter the battlefield tapped. Straight up bounce will frustrate your opponent to no end, then, and if my bounce spells are creatures, Urabrask can get them pumped up enough to swing immediately. Creatures like [Man-o'-War](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War) and even the red [Stingscourger](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stingscourger) work fine.
 
@@ -168,7 +168,7 @@ Cenobite Me
 
 Let's move on to perhaps the flagship card of the set, [Elesh Norn, Grand Cenobite](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elesh+Norn%2C+Grand+Cenobite). White Phyrexia was already making waves last set, with the spellbinding [Priests of Norn](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Priests+of+Norn). Now we see Norn herself, with two amazing abilities and one giant faceplate. That thing is a weapon in itself. I imagine Norn has some struggles when trying to get through a door.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl142_elsh.jpg)  
+![](https://i.ormos.uk/b3/54/b3545446c5ef79f6cf888357265d5000c88abd9ac5cc2e677946521717847375.jpg)
 
 If all goes well with this next deck, though, Elesh Norn should be content to stay back and watch your armada swing in nearly uncontested. Hmmmmmm? How, you might ask? Elesh gives your creatures +2/+2 and your opponent's creatures -2/-2. Pretty swingy. Now anything your opponent controls with toughness 2 or fewer will just die.
 
@@ -248,7 +248,7 @@ Jinergy
 
 Next up is [Jin-Gitaxias, Core Augur](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jin-Gitaxias%2C+Core+Augur). Clocking in at ten mana, the blue Phyrexian Praetor flashes out and surges your information while stripping it from your opponent. Flash him out during your opponent's end step and watch their hand disappear. The Core Augur singlehandedly shoves your opponent into topdeck mode. Ouch. Meanwhile you're drawing a new hand every turn.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl142_jin.jpg)  
+![](https://i.ormos.uk/62/79/6279108e709db996defb36f5bc91844ff70fca108dbb404c31b0fbede3e0a03a.jpg)
 
 I decided to build around both sides of Jin-Gitaxias, and find ways to feed the two sides at once. First, to alter my own maximum hand size, I turned to [Reliquary Tower](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reliquary+Tower). The new [Spellbook](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellbook) will keep your hand huge pre- and post-Jin-Gitaxias. With a huge hand, [Psychosis Crawler](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychosis+Crawler) became the ideal win condition. Even if your opponent manages to chump block it every turn (hard for a deck with piddling resources), the Crawler will still eat 8 life a turn (one for your regular draw, and seven more from Jin-G's research.)
 
@@ -324,7 +324,7 @@ The Other Black Praetor
 
 I was going to go ahead and build around [Sheoldred, Whispering One](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sheoldred%2C+Whispering+One), when two thoughts struck me. One, she seems more like a fun singleton then a build-around piece (no disrespect, O Whispering One.) And two, I love building around old cards, and theme weeks are a great way to stretch into the past. I'm telling you, it's all about card names (and newly updated creature types!). Thus, I think I'll take [Sanguine Praetor](https://web.archive.org/web/20110512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanguine+Praetor) for a spin this week.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl142_sanguine.jpg)  
+![](https://i.ormos.uk/36/8a/368ab6c6c71ab10b257b176176e9423db9df815bfe8aecdd704a0cdc8ad661c4.jpg)
 
 This forgotten rare from *Guildpact* is expensive, but it packs a board clearing punch... if you have the right creatures to sacrifice to it. Since you have no idea what the converted mana costs of your opponent's creature will be beforehand, it makes sense to either a): hit a wide arc of converted mana costs through my own creatures or b): build around Shapeshifters, since they can enter the battlefield as copies of your opponent's creatures. And according to a little nugget in the Comprehensive Rules, copies mimic everything... including converted mana cost.
 

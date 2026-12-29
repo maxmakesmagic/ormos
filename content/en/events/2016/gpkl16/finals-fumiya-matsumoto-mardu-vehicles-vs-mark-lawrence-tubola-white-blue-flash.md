@@ -61,7 +61,7 @@ Usually just a local grinder within his small community of Ishikawa, he has only
 
 Mark Lawrence Tubola's story is similarly inspiring. He, too, comes from a little town going by the name of Iloilo, with just over four hundred thousand inhabitants and a relatively-small Magic community. The city of Iloilo is on an offshore island nearly 500 miles away from Manila, the capital of Philippines and also the heart of Magic activity. This isolation has made his Magic community a very close-knitted one and for him to make it all the way to the finals in his very first Grand Prix Top 8 is yet another source of pride, not only for himself but also his entire team cheering him on!
 
-![](http://media.wizards.com/2016/events/gpkl16/gpKL16_T8_Finals1.jpg)  
+![](https://i.ormos.uk/b4/eb/b4ebebff147cc8743e57bcf2c1da0bb789b661c11a7799cc69ad1987e27b716a.jpg)\
 *Mark Lawrence Tubola (left) and Fumiya Matsumoto (right)* 
 
 With the knowledge that the metagame was filled with White-Blue Flash and Vehicles, it would seem like such a matchup was unavoidable. For it to happen in the finals is further proof that these two decks will remain benchmarks of the new Standard format. Who will reign supreme?
@@ -70,7 +70,7 @@ With the knowledge that the metagame was filled with White-Blue Flash and Vehicl
 
 Owing to his higher Swiss standings, Tubola earned the right to be on the play but was forced to mulligan down to six. Nonetheless, he opened with [Smuggler's Copter](https://web.archive.org/web/20161023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smuggler%27s+Copter), but had no creature pilot it. This allowed Matsumoto to draw first blood because he had led with [Toolcraft Exemplar](https://web.archive.org/web/20161023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toolcraft+Exemplar) and [Scrapheap Scrounger](https://web.archive.org/web/20161023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger) on turns one and two.
 
-![](http://media.wizards.com/2016/events/gpkl16/gpKL16_T8_Finals2.jpg)  
+![](https://i.ormos.uk/39/ed/39ed0af8101d40b0afca567b5581600454c72389aa60332b8b38bafcc9cd4b29.jpg)\
 *Matsumoto might look like he's taking forty winks, but he's really doing a ton of math in his head.* 
 
 Having no effective blockers, Tubola was forced to flash in [Spell Queller](https://web.archive.org/web/20161023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller) to trade with [Toolcraft Exemplar](https://web.archive.org/web/20161023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toolcraft+Exemplar). After combat, now that the coast was clear, Matsumoto dropped [Cultivator's Caravan](https://web.archive.org/web/20161023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cultivator%27s+Caravan) and then [Inventor's Apprentice](https://web.archive.org/web/20161023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inventor%27s+Apprentice), keeping up the pressure and maximizing his mana perfectly.
@@ -83,7 +83,7 @@ The next turn, Tubola had no other play other than to summon another [Selfless S
 
 Tubola had to run back both games if he wanted to keep his dreams of winning a Grand Prix alive, but he was forced to mulligan not once, but twice. However, he started out fine, opening with [Thraben Inspector](https://web.archive.org/web/20161023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thraben+Inspector) and [Smuggler's Copter](https://web.archive.org/web/20161023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smuggler%27s+Copter). In the face of [Toolcraft Exemplar](https://web.archive.org/web/20161023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toolcraft+Exemplar), he decided to pass his third turn with three mana open. Matsumoto decided to kill [Thraben Inspector](https://web.archive.org/web/20161023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thraben+Inspector) with an end of turn [Galvanic Bombardment](https://web.archive.org/web/20161023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Bombardment) and pondered if he should walk into the [Spell Queller](https://web.archive.org/web/20161023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller) which Tubola was representing.
 
-![](http://media.wizards.com/2016/events/gpkl16/gpKL16_T8_Finals3.jpg)  
+![](https://i.ormos.uk/f4/8d/f48dd8d871f264a78219d06bed1d4605216cb1baed0ae4fa916d084386004f2a.jpg)\
 *Tubola tries his very best to recover from the mulligans.* 
 
 Matsumoto decided to take the gamble, dropping [Depala, Pilot Exemplar](https://web.archive.org/web/20161023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Depala%2C+Pilot+Exemplar). Tubola had no response, aside from sacrificing a clue. Finding a fourth land and a second copy of [Thraben Inspector](https://web.archive.org/web/20161023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thraben+Inspector), he once against passed the turn.
@@ -102,7 +102,7 @@ When [Archangel Avacyn](https://web.archive.org/web/20161023000000/http://gather
 
 Unable to recover from his unfortunate mulligans, Tubola could only extend his hand and congratulate his opponent on the well-deserved win! Just like that, Matsumoto had "upgraded" his Top 4 finish at Grand Prix Kyoto with a Champion title here at Grand Prix Kuala Lumpur!
 
-![](http://media.wizards.com/2016/events/gpkl16/gpKL16_T8_Finals4.jpg)
+![](https://i.ormos.uk/77/1e/771e7fb7851734f7426b010965ab5f046694a03fc5f96660008876f01a12e561.jpg)
 
 **Fumiya Matsumoto 2 – Mark Lawrence Tubola 0** 
 

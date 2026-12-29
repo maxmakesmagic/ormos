@@ -60,7 +60,7 @@ Decks like Affinity, Amulet Bloom, Black-Green, and some crazy-pants Red-Green T
 
 “The biggest thing that changed was Delver and [Jeskai Ascendancy](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy),” Amulet Bloom pilot Matthias Hunt said.  But that answer is only partially correct.  Adrian Sullivan, with his Black-Green Obliterator, went back further.  “I had a Black-Green deck done, finished—and then [Treasure Cruise](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) changed the whole world.”  He wasn’t being hyperbolic.
 
-![](http://media.wizards.com/2015/events/gpoma15/CH_adrian-sullivan.jpg)
+![](https://i.ormos.uk/11/49/114906dc05eb157dddd3c6cda0dd4a6e1b6798ae6f9eb00332a8ff8f7240e96c.jpg)
 
 [Treasure Cruise](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) basically became a pillar of the format before it was even released.  Everything changed with that card.  Drawing three cards for one mana is really good, I’ve heard.  Though many people feared that the early [Glittering Wish](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glittering+Wish) builds of [Jeskai Ascendancy](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy) was the biggest winner of the card’s printing, a few months out now, it’s clear that the [Delver of Secrets](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) decks really shined.  Playing utility, cantripping one-mana cards and fetchlands filled up the graveyard so quickly, that you can cast a one-mana [Treasure Cruise](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) as early as turn two (thanks, [Thought Scour](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Scour))!
 
@@ -74,7 +74,7 @@ The biggest winner is Affinity.  It barely dents the deck’s strategy anyway.�
 
 Andrew Brown, Grand Prix Denver 2015 Champion, is playing multiple copies of the card in his main deck, and another in his sideboard.  He liked Affinity in particular because “people are too preoccupied with Blue-Red Delver and Ascendancy; so Affinity’s all the way in the back of their minds.”  If there’s one thing we know about Affinity, it’s at its best when people are underestimating it.  “You’ve gotta board for Blue-Red; you gotta board for Ascendancy,” Brown said.  And if his opponents are jamming their fifteen full of hate for those decks, they aren’t dedicating the necessary sideboard slots for Affinity.
 
-![](http://media.wizards.com/2015/events/gpoma15/CH_andrew-brown.jpg)
+![](https://i.ormos.uk/b1/87/b187af24783d25ab3a224b367118cfa804f7d35841893321c61559faa67e5d96.jpg)
 
 He said that Chalice is a big boost to that choice, because of it’s strength against those two feared decks.  “Oh, and it’s super-sweet on the play in the mirror,” he added.  “Chalice for zero shuts down all the [Mox Opal](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Opal)s and all the [Ornithopter](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter)s”—all those crucial turn-one engine cards that lets Affinity functionally dump its hand onto the battlefield.
 
@@ -88,7 +88,7 @@ Amulet Bloom and Affinity have something else in common other than just playing 
 
 “Funnily enough, Chalice is really good against my deck zero,” Matthias Hunt added after talking up the virtues of the card in various match-ups.  This is apparently another thing the two “A” decks have in common.  [Chalice of the Void](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) is also good *against* them both; so the card provides an added bonus in any mirror matches too.
 
-![](http://media.wizards.com/2015/events/gpoma15/CH_natural-habitat.jpg)
+![](https://i.ormos.uk/cb/1d/cb1d4d4e5a8239b751b728e0a131eeab5f8e59e8e7ee1507d986a9536b92d2ff.jpg)
 
 There are certain downsides:  it restricts what cards you can play and when you can play them; it’s dead in some matchups (“It does *nothing* against [Scapeshift](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift),” Sullivan said.); and it can be a horrible top-deck.  But it’s clear that in the right metagame, [Chalice of the Void](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) is a very powerful ally.  I’d be surprised if it didn’t vault at least one player into the Top 8 this weekend.
 

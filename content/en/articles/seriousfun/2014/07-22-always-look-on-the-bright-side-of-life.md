@@ -81,7 +81,7 @@ I recently came back from a vacation to see my relatives and I was reminded of m
 
 I had backup plans, since you needed to know what you were going to do "when that blows up in your face." Getting Bs on report cards involved explaining why you didn't get As. Getting As was met with, "That's more like it. I expect more of the same next term." Putting out job applications meant putting out more job applications since you "Probably won't get that job, so apply to others."
 
-![](http://media.wizards.com/2014/images/cardart/cardart_obeliskofurd.jpg)
+![](https://i.ormos.uk/7a/3f/7a3f57acc9b508b1b4577da6a730a3c147b9311f89a126e10d50df4be17f7092.jpg)
 
 [Obelisk of Urd](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obelisk+of+Urd) | Art by [John Severin Brassell](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22John%20Severin%20Brassell%22])
 
@@ -93,7 +93,7 @@ So how does this relate to *Magic*? This is Convoke Week and my negative side ha
 
 Mr. Poopypants
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf20140721_down.jpg)
+![](https://i.ormos.uk/49/e2/49e2923d934ba9361b49c47a1cc8f10b633d4878f0e83ea6ab7649f6921bf83f.jpg)
 
 Cards with convoke tend to be more expensive cards that you can't realistically expect to cast without using convoke to bring the cost down. This means that you'll need to have several creatures on the battlefield when casting a card with convoke. If a card is going to force me to tap a bunch of my creatures, which means they can't attack or block, as well as tap my lands, it will need to be an amazing card. Too many cards with convoke just aren't all that amazing. A 9/14 with trample for fifteen mana? Sorry [Autochthon Wurm](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Autochthon+Wurm). Eight mana for a fog that gains life? I think if I have a bunch of creatures out, I'd just as soon run [Fog](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog) over [Chant of Vitu-Ghazi](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chant+of+Vitu-Ghazi). [Obelisk of Urd](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obelisk+of+Urd) is six mana to give all creatures you control of a chosen type +2/+2. This is a whole lot better, but if I have several creatures to help convoke it out, I could just as easily go with an old-school [Coat of Arms](https://web.archive.org/web/20140722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coat+of+Arms).
 
@@ -111,7 +111,7 @@ So it is pretty clear: convoke is a hopeless mess. Don't even try. Just walk awa
 
 Mr. Sunshine
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf20140721_up.jpg)
+![](https://i.ormos.uk/3d/06/3d061c23b25a02fbd8b5750e310a1a8fb0e59371498535310744f99de4581757.jpg)
 
 Once again, Mr. Poopypants isn't looking for the silver lining. There are plenty of card abilities that don't appear all that interesting or powerful on the surface, but if you just look carefully, the benefits are there.
 

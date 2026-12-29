@@ -97,7 +97,7 @@ render_recovery:
 
 New, powerful cards. Designed-for-digital mechanics. *Magic* depth that reaches beyond the tabletop experience. It's all here—*Jumpstart: Historic Horizons* expands the Historic format further, providing a glimpse of what's possible for *Magic: The Gathering Arena*.
 
-![Jumpstart: Historic Horizons logo](https://media.wizards.com/2021/images/daily/Jdueh727fh.jpg)
+![Jumpstart: Historic Horizons logo](https://i.ormos.uk/d2/90/d290e5a6edf2e35024c6b26b6a1cb9191c2616507bae34f8780444e0fa791eb0.jpg)
 
 Arriving August 26 on *MTG Arena*, *Jumpstart: Historic Horizons* adds hundreds of cards from *Modern Horizons*, *Modern Horizons 2*, and beyond alongside 31 new-to-*Magic* cards in this digital release.
 

@@ -70,7 +70,7 @@ The first game started exactly as you think it would: Valentin Mackl asking ques
 
 Soon, the endless dead threats included another [Wingmate Roc](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc), an [Anafenza, the Foremost](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost), and a [Fleecemane Lion](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion). It was clear that Mackl was getting frustrated and a bit dejected. He rested his cheek on his fist, with his elbow on the table. This game was not looking good for him. Brown just seemed to have everything.
 
-![](http://media.wizards.com/2014/events/gpden15/SF%20-%20Mackl.jpg)  
+![](https://i.ormos.uk/7b/0a/7b0a20b9d18bb5fe9dd22c954e79114a411e49edbe33bb2728424cc06371a601.jpg)\
 *Valentin Mackl*
 
 Mackl used Monstrosity on a [Fleecemane Lion](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) one turn, then watched it fall away with a [Perilous Vault](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Vault). Remember kids, [Perilous Vault](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Vault) exiles everything. When Mackl realized he said, "Oh my God, I'm so bad." He sunk further in his chair. "Judge can I go to the toilet for a minute, so I can cry?"
@@ -85,7 +85,7 @@ Jace's Ingenuity, Hero's Downfall, [Dig Through Time](https://web.archive.org/we
 
 But after his [Rakshasa Deathdealer](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakshasa+Deathdealer) was hit by a [Bile Blight](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight) on turn two, he didn't have many low-costed permanents to get his party started. Additionally, he was lacking his fourth land. And he kept lacking his fourth land. He drew [Siege Rhino](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) after [Siege Rhino](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) that just went rotten in his hands. Soon Brown had a [Perilous Vault](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Vault) resolved against an empty board. When Mackl finally found the land, he had a handful of four- and five-drops and was basically just choosing what to sacrifice first.
 
-![](http://media.wizards.com/2014/events/gpden15/SF%20-%20Brown.jpg)  
+![](https://i.ormos.uk/1c/73/1c73b69e70fac0c58c81c6dbd9d374b46f0123b8eee8ca1f3915091a2b994f10.jpg)\
 *Andrew Brown*
 
 And things were even worse than that. Mackl would try to resolve things he knew were going to die anyway to the Vault, but Brown had answers in his hand, and just kept the vault locked. Mackl found three [Siege Rhino](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino)s in the yard, and Brown was still at 18—that's not how that's supposed to work.

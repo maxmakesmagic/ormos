@@ -71,7 +71,7 @@ First, let's talk about an update from last set that didn't get much time in the
 
 For example, let's say you have a Persistent Petitioners and you're trying to mill your opponent out. You can left-click the Petitioners to start the activation, then click your opponent's avatar to choose them as the target player. That much isn't changing. However, you can now right-click the Petitioners to get an expanded action menu, where you'll see a line under each activated ability labeled ". . . and save targets." Choosing that action is exactly like choosing the line right above it, but whatever you choose for the target will be automatically chosen the next time you activate this ability. You'll know that your permanent has a saved target if it has a small yellow triangle with a target icon inside.
 
-![](https://media.wizards.com/2018/images/daily/xgUncjtSKK.png)
+![](https://i.ormos.uk/05/ec/05ece7630cd49c4dc701aa9b9b6dc02241a55af82fb46638e25f80a7b7415a88.png)
 
 This will work for all future activations of that ability by that permanent, as long as the target is legal when it's time to choose. However, this won't work if your permanent (or the target) leaves the battlefield and re-enters, because when anything re-enters the battlefield, it's a new game object with no memory of its previous existence.
 
@@ -312,7 +312,7 @@ Remember, prestige avatars are *only* available this way. They can't be traded, 
 
 * * *
 
-![Domri, Chaos Bringer Prestige Avatar](https://media.wizards.com/2018/images/daily/2MY8araLlI.png)
+![Domri, Chaos Bringer Prestige Avatar](https://i.ormos.uk/56/1e/561e8e154eb24af820e756f986a49e57b50ebc26c140f57667873685aec45022.png)
 
 **Domri, Chaos Bringer**  
  Uncommon Prestige Avatar
@@ -333,7 +333,7 @@ or
 
 * * *
 
-![Rakdos, the Showstopper Prestige Avatar](https://media.wizards.com/2018/images/daily/Ku16cKP2wQ.png)
+![Rakdos, the Showstopper Prestige Avatar](https://i.ormos.uk/f4/e3/f4e32e13454b7698775ba7187832f889f41d337dc57ef348f8a86cd03cb55f37.png)
 
 **Rakdos, the Showstopper**  
  Rare Prestige Avatar
@@ -350,7 +350,7 @@ or
 
 * * *
 
-![Kaya, Orzhov Usurper Prestige Avatar](https://media.wizards.com/2018/images/daily/mCExJSpNYL.png)
+![Kaya, Orzhov Usurper Prestige Avatar](https://i.ormos.uk/0d/2b/0d2b7c743b741ef2842b3a62ffaa69eae046a7b96c8a4e34ad1476f4694da08c.png)
 
 **Kaya, Orzhov Usurper**  
  Mythic Rare Prestige Avatar
@@ -385,11 +385,11 @@ Starting with *Ravnica Allegiance*, we're going to make a few changes to Treasur
 
 Speaking of Treasure Chest avatars, here are the two for this season:
 
-![Sharktocrab Avatar](https://media.wizards.com/2018/images/daily/S8B7SNlP0E.png)
+![Sharktocrab Avatar](https://i.ormos.uk/14/bf/14bf1e0c2976c6c12469041470ed79aeed910da17dee8ee44ab10744ee3026fe.png)
 
 Sharktocrab
 
-![Bitey Avatar](https://media.wizards.com/2018/images/daily/HXgNeI7Qlj.png)
+![Bitey Avatar](https://i.ormos.uk/3a/8b/3a8b2285b1a5d0c4baa64e256fa92a9f6d970f2637e095ba400545b4f34c1106.png)
 
 Bitey the Carrion Imp
 

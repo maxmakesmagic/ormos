@@ -64,7 +64,7 @@ Andrew Lozano felt torn about his own deck Blue-Black Control deck. It had four 
 
 In the first game Pascal Maynard was flooded with land. This gave Lozano the necessary time to get this infinite counterspells online. Maynard fought as hard as he could, but it was only a matter of time before Andrew Lozano's [Profane Command](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Profane+Command) for a million, followed up with a [Burst Lightning](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burst+Lightning), took the game.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/qfmmmaynard.jpg)  
+![](https://i.ormos.uk/e6/11/e6116d1389b2f6b0ea81a32d2f0cb43143899d92d2dd4c1d780af5f874ea4261.jpg)\
 *Pascal Maynard*
 
 The second game went a little more according to plan for Maynard. I mean, he had both lands and spells, so that was good. He had fairly unassuming board, but this time it was Lozano who was having land troubles, not enough of them. With a [Cranial Plating](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating) and just a few artifacts, it only took a few attacks for Lozano had to admit defeat.
@@ -83,7 +83,7 @@ In the first game, Lucas Duchow used some of his good red and black removal and 
 
 But Marcel Dizon struck back quickly. In the second game he ramped out an [Etched Monstrosity](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Monstrosity) and a [Creakwood Liege](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creakwood+Liege), and Duchow just couldn't keep up. It was over in a flash.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/qfmmduchow.jpg)  
+![](https://i.ormos.uk/57/f0/57f05ee6301b2cb0d62daa56f00ff26170e5281796a03f08a38ecbef8867344a.jpg)\
 *Lucas Duchow*
 
 The rubber game came and Duchow's deck really flexed its muscles. His red and black creatures looked slightly paltry alone, but they were all Elementals with fun activations, and a [Smokebraider](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokebraider) to help with that. A timely [Gut Shot](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gut+Shot) messed up Marcel Dizon's plan, then the Elemental pump-fest happened. [Smokebraider](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokebraider) fueled [Soulbright Flamekin](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulbright+Flamekin) to make trample, then eight mana, then more trample, run over every Eldrazi Spawn token in the house to take the final points away.
@@ -98,7 +98,7 @@ Aaron Lewis had an odd deck all his own. He was a White-Blue deck that had barel
 
 In their first game, Ben Stark kept presenting threats and adding little tokens to the board. Though Aaron Lewis had a steady stream of answers—two [Arrest](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest) took out [Selesnya Guildmage](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Guildmage) and [Primeval Titan](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan)—it was the second Guildmage that got there. Tokens got super pumped to be there, and ran around all over Lewis's face.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/qfmmlewis.jpg)  
+![](https://i.ormos.uk/85/7b/857b8647600a8ac791c3c6f71afab65af71e30bf6c2d77df36a7d0193062d209.jpg)\
 *Aaron Lewis*
 
 Ben Stark might have thought the second game looked like the first, when he cast a [Kozilek, Butcher of Truth](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%2C+Butcher+of+Truth). But of all the unlikely things to stop it, was a [Remand](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) from Aaron Lewis. Though it net the Hall of Famer four cards, Stark, never had time to recast the card. Lewis had been applying consistent pressure in the air, and he took down the second game in stride.
@@ -115,7 +115,7 @@ Maginnis took the first game off Jetha with an all-out assault. Multiple [Vampir
 
 In the second game, Jetha set up his defense grid quicker, so [Vampire Lacerator](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Lacerator) was more of a liability than a help. This was the second game that [Precursor Golem](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Precursor+Golem) was hit by a [Grim Affliction](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Affliction). And this time, that crazy amount of proliferation was able to finish off the game in Jetha's favor.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/qfmmjetha.jpg)  
+![](https://i.ormos.uk/55/21/55213677667f5cfa6344e1ac4033438c0d6c2a5cc3a5fa74a58c4908b2a7b442.jpg)\
 *David Jetha*
 
 The last game Maginnis came on really strong, with Gorehorn and friends abound, but Jetha was able to stabilize with a [Karplusan Strider](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karplusan+Strider), and cleaned up with a [Bestial Menace](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bestial+Menace).

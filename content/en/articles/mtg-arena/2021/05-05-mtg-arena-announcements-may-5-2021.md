@@ -112,11 +112,11 @@ Have these essential supplies during the tests to maximize your point-scoring po
 *   **College sleeves**: Get your college sleeves by taking [the Strixhaven Quiz](https://web.archive.org/web/20210505000000/https://magic.wizards.com/en/products/strixhaven) and entering the code you receive in the emailed acceptance letter at [myaccounts.wizards.com](https://web.archive.org/web/20210505000000/https://myaccounts.wizards.com/) or in the Store tab in *MTG Arena* on PC or Mac.
 *   **College avatar**: Each college's avatar is available in the second position in the *Strixhaven* Mastery web.
 
-![](https://media.wizards.com/2021/images/daily/mastery_23sdfdbye.png)
+![](https://i.ormos.uk/4b/14/4b149bb0afbf1becbe24912883a3c76ab9fbbea5d5558e8d5f4a73cf3a6ec6d4.png)
 
 *   **College tome pet:** Each college has a tome pet available within the first ten levels of the *Strixhaven* Mastery Pass rewards levels.
 
-![](https://media.wizards.com/2021/images/daily/masterytrack_weyfd27sd.jpg)
+![](https://i.ormos.uk/fd/d8/fdd8f865e799815dd158cad8ddbf7460e461d1aae0117ad5e2ede7c98293880f.jpg)
 
 Each event is Best-of-One, and for your first event win each day while sporting your Strixhaven college sleeve, avatar, and pet, you'll earn bonus points for your represented college—or multiple colleges, because at Strixhaven, you can double or triple major by splitting points!
 

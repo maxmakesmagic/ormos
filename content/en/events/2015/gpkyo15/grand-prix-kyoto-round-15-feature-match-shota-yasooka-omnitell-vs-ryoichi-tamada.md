@@ -57,7 +57,7 @@ After 14 swiss rounds, it all came down to this. Both Players, Shota Yasooka and
 
 His opponent, Ryoichi Tamada, was hungry for his third Grand Prix top 8. The software engineer from Wakayama brought Temur Delver to Kyoto. The most popular type of Delver deck in Day 2, Tamada had been seen attacking with undercosted creatures Blue and Green thus far. With Temur Delver, there exists starts that seem impossible to overcome: turn 1 [Delver of Secrets](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) into a fist full of countermagic. Can Tamada ride one of his Insectile Aberrations to top 8?
 
-![](http://media.wizards.com/2015/events/gpkyo15/r15_tamadaVSyasooka.jpg)
+![](https://i.ormos.uk/e0/fd/e0fd3659c3db828b62454f2b67c96c96f582faf332d8796bc9b3dcb132b1f36d.jpg)
 
 **The Games:**
 
@@ -67,7 +67,7 @@ After taking a couple of attacks from Insectile Aberration, Yasooka baited out a
 
 Tamada untapped and drew another Delver of Secrets. Knowing that his opponent was cardless, Yasooka resolved [Show and Tell](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell) and put [Omniscience](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omniscience) into play. with [Omniscience](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omniscience) in play Yasooka cast Emrakul, the Aeons Torn. With the 15/15 Yasooka took the first game of the match
 
-![](http://media.wizards.com/2015/events/gpkyo15/r15_yasooka.jpg)
+![](https://i.ormos.uk/f9/6a/f96a79e4c5a21b7e639c1588e64061c492a5c795e7badeb21c42e4e4e2b7fec1.jpg)
 
 **Shota Yasooka 1 - 0 Ryoichi Tamada**
 
@@ -77,7 +77,7 @@ It took nearly 4 turns for [Delver of Secrets](https://web.archive.org/web/20150
 
 On Tamada's next turn, Yasooka decided to pick a fight over Tamada's Ponder. A tactic he had been using all weekend, when the dust settled Yasooka got Tamada to waste a [Force of Will](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) in order to resolve the sorcery.
 
-![](http://media.wizards.com/2015/events/gpkyo15/r15_tamada.jpg)
+![](https://i.ormos.uk/e5/91/e5917836592c13b3f12b3cc0bbbbb374667b7d52fd22a978f96f2faac947e7a5.jpg)
 
 Sitting at 6 life and facing down 6 damage on the following turn, Yasooka had one turn to go for his combo. Thinking that the coast was clear due to the exchange on the previous turn, Yasooka slammed down a Show and Tell. When his [Show and Tell](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell) resolved he put [Omniscience](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omniscience) into play. From there he cast Emrakul and won the match
 

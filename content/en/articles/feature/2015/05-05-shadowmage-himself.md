@@ -71,7 +71,7 @@ I have made a great many mistakes in my magic career. I played White-Blue Contro
 
 But [Shadowmage Infiltrator](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator) is my favorite mistake. I think back on what could have been. [Dark Confidant](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant), [Meddling Mage](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage), [Snapcaster Mage](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage), [Psychatog](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog)! I also never played a [Psychatog](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) deck when it was good. Maybe I just didn't like playing control enough.
 
-![](http://media.wizards.com/2015/images/daily/en_rHHxvJtl4T.jpg)
+![](https://i.ormos.uk/c4/5e/c45eb117cfdc8bf71dabd498feb6317ed51baf587647f256f995250d81852050.jpg)
 
 Art by [Tomasz Jedruszek](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BTomasz%5D+%5BJedruszek%5D)
 

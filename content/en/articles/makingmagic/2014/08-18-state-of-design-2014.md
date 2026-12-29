@@ -92,7 +92,7 @@ Here are my previous nine articles:
 
 I always start by asking the same question: How was the last year for *Magic* design? My answer for the last year is good but not great. *Theros* is currently the best-selling *Magic* set of all time. I've received a lot of positive comments about the *Theros* block. In addition, players are very upbeat about the other *Magic* products we've created during the last twelve months. But none of that means this last year was perfect. We did a lot of things right but we also made a few mistakes. My goal with *Magic* design is to constantly improve, making each year better than the year before it. In some ways, I feel we did this; but, in some others, we didn't. I'm going to talk about all that today.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/mm20140818_ovaloffice.jpg)
+![](https://i.ormos.uk/19/77/197777c3e6616289b2eb570867c790c6dc262aff394eff385668f1f8f2bc75c6.jpg)
 
 Traditionally in this article I begin by discussing what we got right:
 
@@ -104,7 +104,7 @@ When we started designing *Theros*, I felt as if I had *Innistrad* on my shoulde
 
 Also, watching zombies or vampires through mass media meant you had a sense of how they function and what they do. We didn't have that with Greek mythology. How do a group of zombies act? Everyone knows that. How do centaurs behave? Nowhere near as clear.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_returnedcentaur.jpg)
+![](https://i.ormos.uk/6d/ad/6dad7a76cee7a96e909e6bc232ae0c5a6dc8930dd9030384cd43165cdd76fe54.jpg)
 
 [Returned Centaur](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Returned+Centaur) | Art by [Lucas Graciano](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Lucas%20Graciano%22%5D)
 
@@ -122,7 +122,7 @@ It's important for us to keep trying new things, but not every product we make i
 
 Well, *Conspiracy* is now kicking major butt. I've had so many positive responses to it, even from players who never thought they would play a product like it in a million years. I love how *Magic* is constantly reinventing itself and *Conspiracy* is a perfect example of how there are many untapped great ideas still waiting to be found.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_cnskey.jpg)
+![](https://i.ormos.uk/cb/26/cb261911a310ed073084f4ec0c9d1cec7e5fad39603dc7419183b16888aae81e.jpg)
 
 Art by [Michael Komarck](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Michael%20Komarck%22%5D)
 
@@ -144,7 +144,7 @@ Let me quickly jump in and say that this problem was not because of Ken Nagle, t
 
 Players have been wanting an enchantment block for a long time. We finally gave them one, but in doing so I took away something they were expecting. You see, I knew the expectation of an enchantment block would be things that would allow players to craft enchantment-heavy decks. It's what we did with artifacts, it's what we did with the graveyard, it's what we did with tribal. We finally focused a block on enchantments and then didn't let players build the decks they had been dreaming to build when we finally did an enchantment block.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_oakheartdryads.jpg)
+![](https://i.ormos.uk/86/e5/86e5a65cb71a3f9b223de0240b96d8443b51c05d08bd22d378d65b0747540ef3.jpg)
 
 [Oakheart Dryads](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oakheart+Dryads) | Art by [Johann Bodin](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Johann%20Bodin%22%5D)
 
@@ -172,7 +172,7 @@ But let's try a different criteria. What does all our player feedback tell us? T
 
 The biggest complaints were about areas that we didn't manage to make cards. Where was Hercules? The Golden Fleece? The minotaur in the maze? But mostly, people seemed pretty happy that we hit most of the expected Greek-mythological tropes. I'm going to chalk this goal as a success. A full thumbs up.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_chainedtotherocks.jpg)
+![](https://i.ormos.uk/20/99/20992ac360ea562da1bff5b242db9fa3698bf394fccf5b365cf0d646f0cded8a.jpg)
 
 [Chained to the Rocks](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chained+to+the+Rocks) | Art by [Aaron Miller](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Aaron%20Miller%22%5D)
 
@@ -188,7 +188,7 @@ My takeaway is that, had this been the second enchantment block we had done, whe
 
 If anything, we succeeded with devotion a little too well. Development really thought it was fun, so the team pushed it, and the mechanic turned out to be the most influential *Theros* mechanic in Standard. The feedback on devotion was very positive (until it started warping Standard), but this is a design review and not a development one, so I'm looking more at the initial response.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_graymerchantofasphodel.jpg)
+![](https://i.ormos.uk/de/99/de99af51a86506310de21825c14750ebe3abb09aea4a42092a5eb8d75f4a61cb.jpg)
 
 [Gray Merchant of Asphodel](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel) | Art by [Robbie Trevino](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Robbie%20Trevino%22%5D)
 
@@ -208,7 +208,7 @@ That means we went two-and-a-half for three. Pretty good. Let's take a look at n
 
 This goal is to accomplish everything we're trying without confusing the players. Will the themes come through? Will the mechanics interact like we want? Will all of it resonate?
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/cardart_157076.jpg)
+![](https://i.ormos.uk/3b/85/3b85aae6add22d4533012957d6883317e699ae904163e8cf3c39d9ebe615e3f8.jpg)
 
 Art by [Jason Chan](https://web.archive.org/web/20140818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jason%20Chan%22%5D)
 

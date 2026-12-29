@@ -62,7 +62,7 @@ Morinaga had an ideal opening: turn 1 [Delver of Secrets](https://web.archive.or
 
 Thiele didn't care about the silly 3/2. He cast [Cabal Therapy](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) on his second turn. Even though Morinaga revealed [Daze](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daze) to [Delver of Secrets](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets), Thiele named [Force of Will](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will). [Cabal Therapy](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) whiffed, but it revealed that the only piece of defense that Morinaga held was that [Daze](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daze).
 
-![](http://media.wizards.com/2015/events/gpkyo15/QF-Kai-Thiele.jpg)  
+![](https://i.ormos.uk/97/c7/97c72c7c5cede0ada340b7fbb5d9e73cbdc755763fb5424b4a5cde6f051bcc86.jpg)\
 *Kai Thiele* 
 
 Thiele then continued to do what he had been doing all weekend: combo off.
@@ -73,7 +73,7 @@ He cast a flurry of rituals and [Lotus Petal](https://web.archive.org/web/201504
 
 Morinaga brought more disruption for the second game; he started off game 1 with [Grafdigger's Cage](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grafdigger%27s+Cage) and followed it up with [Monastery Swiftspear](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear)  
   
-![](http://media.wizards.com/2015/events/gpkyo15/QF-Yousuke-Morinaga.jpg)  
+![](https://i.ormos.uk/5a/89/5a89f1dfe194335d14a2482c501ad6de57ebb29696e9ad2a4926100f46c8385e.jpg)\
 *Yosuke Morinaga* 
 
 Thiele spent his first two turns casting a number of single Blue mana cards: two [Ponder](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)s and a [Preordain](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain).

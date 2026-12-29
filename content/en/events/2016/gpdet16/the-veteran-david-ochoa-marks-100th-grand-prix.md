@@ -71,9 +71,9 @@ While the number of players may be nearly an entire order of magnitude larger, t
 
 “It’s harder now that events are larger, but tournaments are still fun because they’re a combination of hanging out with friends plus high level competition,” he said. “Traveling with friends has always been one of the biggest appeals of Grand Prix.”
 
-![](http://media.wizards.com/2016/events/gpdet16/gpdet16_veteran_ochoa-1.jpg)  
+![](https://i.ormos.uk/a0/01/a001c8e7bf52b8c71bb76b0a2c7b44ad07a88af7d9317f496981fcdb387b6cd4.jpg)\
 *Now a veteran of 100 Grand Prix, Ochoa is feeling pretty relaxed at these tournaments.*
 
 Ochoa has been playing *Magic* since the release of *Mercadian Masques,* and the game hasn’t lost its appeal, nor has competing at the highest levels of competition. It will take a monster performance, but will Detroit be where Ochoa breaks his Top 8 losing streak? The first step is making it to the final rounds, and that begins with a strong Day 1. Through four rounds Ochoa is doing his part, winning every match to stay undefeated and near the top of the leaderboard.
 
-![](http://media.wizards.com/2016/events/gpdet16/gpdet16_veteran_ochoa-2.jpg)
+![](https://i.ormos.uk/69/80/69803332caf5583c2fd88e97c21b3d1cf489a5e66acb7726b900b2e0d7f6a84b.jpg)

@@ -79,7 +79,7 @@ Kroog died on a crimson morning.
 
 To Sanwell, it sounded like a festival day, only the crowds cheered in a minor key, and the booms and reports were not fireworks exploding, and the smoke rising over the city stank of burning industry and steaming bricks.
 
-![](https://media.wizards.com/2022/images/daily/pbtfCcpblX.jpg)
+![](https://i.ormos.uk/a3/8f/a38fefe03482cd7b8728b1e36010b92257db32002905fbe62d9b7243347b1849.jpg)
 
 Art by: [Steve Prescott](https://web.archive.org/web/20221021000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Steve%20Prescott%22])
 
@@ -229,7 +229,7 @@ A shout from Llora. Sanwell was falling behind.
 
 "With me, One," Sanwell said to his avenger. Together, the two of them hurried to catch up with the rest of the pilots as they moved down into the city.
 
-![](https://media.wizards.com/2022/images/daily/8g5oHEux27.jpg)
+![](https://i.ormos.uk/89/91/8991988f87de68a8babf9a0f9eaa69765b6eaf3de85a83c1794ed17d81da3581.jpg)
 
 Art by: [Josu Hernaiz](https://web.archive.org/web/20221021000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Josu%20Hernaiz%22])
 
@@ -255,7 +255,7 @@ Sanwell overheard the lieutenant say that this had been a second-line medical po
 
 "Pilot Sanwell," Llora called, waving him over. "Sanwell, this is Lieutenant Markos—" Llora's introduction was drowned out by a roar loud enough to send everyone in the plaza diving for cover. A long, buzzing series of explosions followed moments later, reports echoing out over the city.
 
-![](https://media.wizards.com/2022/images/daily/JKOd7jSRGf.jpg)
+![](https://i.ormos.uk/3f/1d/3f1da11662dd8e9435d42b89cec1d86ddc634176050a31a97e4542ec9682d3d3.jpg)
 
 Art by: [Fariba Khamseh](https://web.archive.org/web/20221021000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Fariba%20Khamseh%22])
 
@@ -287,7 +287,7 @@ A roar like the sky splitting open, a rippling crescendo of explosions. The boil
 
 Sanwell, Rica, and Carlo turned, looking on in horror as the crimson blast swept across their narrow view of the plaza. Llora and the other pilots, Lieutenant Markos and their soldiers—gone in a breath.
 
-![](https://media.wizards.com/2022/images/daily/dPHCt7RqCP.jpg)
+![](https://i.ormos.uk/2f/32/2f322e39ee47cc540a57ca51a41b7badf368672ab6045f1001e225ad386e3b04.jpg)
 
 Art by: [David Auden Nash](https://web.archive.org/web/20221021000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22David%20Auden%20Nash%22])
 
@@ -341,7 +341,7 @@ A sudden clatter and a shout sounded from northern entrance to the crossroads—
 
 Sanwell and Rica looked over to see a rank of Fallaji brasscaps approaching the crossroads. Behind them, Sanwell could see what looked like a forest of pikes under which shone the polished brass helms of a whole marching column of soldiers.
 
-![](https://media.wizards.com/2022/images/daily/JMdBOwSx0O.jpg)
+![](https://i.ormos.uk/85/1a/851aa19224d8f8d8262338b42629d96efc2ec496fcd707e67ac1a987db29d94e.jpg)
 
 Art by: [Joshua Cairos](https://web.archive.org/web/20221021000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Joshua%20Cairos%22])
 
@@ -389,7 +389,7 @@ Distant, screams.
 
 Distant, the roar of dragon engines.
 
-![](https://media.wizards.com/2022/images/daily/wUWX796qRg.jpg)
+![](https://i.ormos.uk/0e/b7/0eb7e8bd06a2bbd7fd1172084ea3408cd22db2638a01868cccfd4fbc680ae59f.jpg)
 
 Art by: [Svetlin Velinov](https://web.archive.org/web/20221021000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Svetlin%20Velinov%22])
 
@@ -433,7 +433,7 @@ Together, the two boys ran.
 
 Kroog died on a crimson morning; the war began at sunrise.
 
-![](https://media.wizards.com/2022/images/daily/BT25ec8SgG.jpg)
+![](https://i.ormos.uk/5b/d5/5bd5fb0780f59995cbe20a255b1dae7a4c7371eb76edb3715f16aa1eab6ce8dd.jpg)
 
 Art by: [Kamila Szutenberg](https://web.archive.org/web/20221021000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Kamila%20Szutenberg%22])
 

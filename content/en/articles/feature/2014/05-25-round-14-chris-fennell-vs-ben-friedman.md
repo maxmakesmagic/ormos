@@ -71,7 +71,7 @@ Friedman led off with [Oreskos Sun Guide](https://web.archive.org/web/2014052500
 
 Fennell inspired his [Daring Thief](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daring+Thief), swapping his [Nyxborn Triton](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyxborn+Triton) for the [Eagle of the Watch](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eagle+of+the+Watch). [Vulpine Goliath](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulpine+Goliath) hit play, with Friedman's best follow-up being the re-played [Kragma Butcher](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kragma+Butcher). The Goliath's twin came down after an attack on the next turn. An attack from the two oversized vulpines forced a triple-block on one of them from Friedman, with Fennell taking out the two three-toughness blockers. Friedman dropped to 6. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/r14_fennell.jpg)
+![](https://i.ormos.uk/63/3a/633aa0f56d7084086def2d9a638f07ad2403c66b8e96a40d0067bc6ac3c289c2.jpg)
 
 *No. 18 Ranked Player Chris Fennell* 
 

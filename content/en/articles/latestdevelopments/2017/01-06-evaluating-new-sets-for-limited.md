@@ -81,7 +81,7 @@ Improvise is the most obvious. Fill your deck with cheap artifacts and use them 
 
 Revolt asks something a bit different—for your permanents to leave the battlefield. It means that cards like the Puzzleknots may be better to save for a rainy day rather than breaking them at the soonest opportunity. When looking at creatures, the biggest way to take advantage of it is by using either rescue effects like [Aviary Mechanic](https://web.archive.org/web/20170106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aviary+Mechanic) or blink effects like [Acrobatic Maneuver](https://web.archive.org/web/20170106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acrobatic+Maneuver) to repeatedly trigger revolt. The mechanic isn't just about combos, though; it also changes how you need to think about aggressive and defensive decks. When attacking your 2/2 into your opponent's 2/2, there is now a more complicated question for your opponent about trading the creatures off. Preventing the damage is (of course) important, but if they take it, it's possible that it means either playing a 2/2 Night Market Aeronaut, or passing the turn without a good play. It also changes the timing when you want to use removal. It's usually good to use it at the last possible second, but you may now want to use instant removal at sorcery speed sometimes to prevent giving your opponent revolt.
 
-![Fatal Push](http://media.wizards.com/2016/images/daily/cardart_AER_Fatal-Push.jpg)
+![Fatal Push](https://i.ormos.uk/4a/f2/4af2cf011665ae09d1012355b303fc8ba1e79911f1361e0470de12cede55de24.jpg)
 
 Fatal Push | Art by [Eric Deschamps](https://web.archive.org/web/20170106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 
@@ -103,7 +103,7 @@ I see a lot of people when they are looking at a set put a lot of focus on all t
 
 The most important thing to analyze for a new Limited environment is the commons and uncommons—which is what we spend most of our time balancing for with regard to Limited. We try to make sure that each color has about the same number of bomb rares to keep people from trending toward the color with the most, but your first pick is only going to be a rare a little under half of the time, and often that card isn't much stronger than any of the uncommons. But after that, the odds of having a really hard choice involving a rare go down a lot. They have big impacts on games, but you rarely need to make difficult decisions in terms of picking them, because of how much less frequently they come up. Similarly, for Sealed, you can pull out all of your rares and decide easily if you want to play as many of your bombs as possible. Rares are frequently the most exciting part of your deck, but they are not what defines the format.
 
-![Inspiring Statuary](http://media.wizards.com/2016/images/daily/cardart_AER_Inspiring-Statuary.jpg)
+![Inspiring Statuary](https://i.ormos.uk/41/70/41706e11a6e10b8c714f3ae28005a997137ad722e46fbfe46085bf19d19b3da8.jpg)
 
 Inspiring Statuary | Art by [Kirsten Zirngibl](https://web.archive.org/web/20170106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kirsten+Zirngibl%22%5d)
 

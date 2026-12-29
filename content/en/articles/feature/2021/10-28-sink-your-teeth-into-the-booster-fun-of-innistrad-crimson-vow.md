@@ -103,13 +103,13 @@ The showcase eternal night card treatment with its classic black-and-white pulp-
 
 ![Forest](https://media.wizards.com/2021/vow/en_hDseQcYCKS.png)![Forest](https://media.wizards.com/2021/vow/en_SAwCxOa5nr.png)
 
-![Traditional foil eternal night Swamp](https://media.wizards.com/2021/images/daily/hKC8CWgi75_photo.jpg)
+![Traditional foil eternal night Swamp](https://i.ormos.uk/d1/4c/d14c96d744d27483ba55574fb7b38e0b10bc787fbcbb139ee4f0e92b42006f24.jpg)
 
 "We thought it was a nice touch to have a common thread tying the two sets together," said Tom. "And they look so cool, we wanted more! Crystal Chang art directed all the art for these cards, just as she did for *Innistrad: Midnight Hunt*. So many of the same artists returned to lend a hand and few new ones brought their A-game."
 
 ![Thalia, Guardian of Thraben eternal night treatment](https://media.wizards.com/2021/vow/en_9QwfFfXF5F.png)
 
-![Traditional foil Thalia, Guardian of Thraben eternal night treatment](https://media.wizards.com/2021/images/daily/9QwfFfXF5F_photo.jpg)
+![Traditional foil Thalia, Guardian of Thraben eternal night treatment](https://i.ormos.uk/b5/20/b520c46c539d329cde52005f9113b5c304e604799b8ecf93943cc7a4f8987cb8.jpg)
 
 # Borderless and Extended-Art Treatments
 
@@ -121,7 +121,7 @@ Select rare and mythic rare cards also get to spread beyond their usual frames w
 
 ![Voldaren Estate extended-art card](https://media.wizards.com/2021/vow/en_zAcktfI8fu.png)
 
-![Traditional foil extended-art Voldaren Estate](https://media.wizards.com/2021/images/daily/zAcktfI8fu_photo.jpg)
+![Traditional foil extended-art Voldaren Estate](https://i.ormos.uk/4f/a6/4fa6f9c2d4954113ba4f2e264f5fb62f1fa113aa3759a2bcfd497e809698fce9.jpg)
 
 # Showcase Fang Frames: All the Pretty Vampires
 
@@ -143,7 +143,7 @@ The vampires of Innistrad have another dark gift besides the bloody one; they re
 
 ![Olivia, Crimson Bride with showcase fang frame](https://media.wizards.com/2021/vow/en_4tSw9E3H2O.png)
 
-![Traditional foil fang frame Olivia](https://media.wizards.com/2021/images/daily/4tSw9E3H2O_photo.jpg)
+![Traditional foil fang frame Olivia](https://i.ormos.uk/60/7f/607f9abc6ebe53f61138c201716834def1769262d0b14bfdc5998ac6937a243c.jpg)
 
 "The most fashionable thing besides the vampire attire is the gothic structures they live in," said Tom. "We knew early on we wanted this to be a major inspiration for the card treatment here. I just had no idea Alix and James would kill it so hard."
 

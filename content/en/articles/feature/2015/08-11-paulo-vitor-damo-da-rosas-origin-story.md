@@ -69,7 +69,7 @@ As a regular sight on the Pro Tour with nine Pro Tour Top 8s to his name, and as
 
  
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_damodarosa.jpg)  
+![](https://i.ormos.uk/3d/0f/3d0ff112224495e9cf94adc18f00b437cd5145e5d108269dde14b3d50d483089.jpg)\
 *2015 World Championship Competitor Paulo Vitor Damo da Rosa*
 
  

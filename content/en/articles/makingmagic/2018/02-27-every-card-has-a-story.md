@@ -145,7 +145,7 @@ It played great, but I was still nervous about XX. I tried looking for other sol
 
 And that is the story of [Chalice of the Void](https://web.archive.org/web/20180227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=425804).
 
-![Chalice of the Void](https://media.wizards.com/2018/images/daily/c4rd4r7_uY5IbsurTr.jpg)
+![Chalice of the Void](https://i.ormos.uk/22/8a/228adbe2d226b0f693c6c6bd4c3bfdcdec03fb91f02035c5b8174f2cb0677ed7.jpg)
 
 [Chalice of the Void](https://web.archive.org/web/20180227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=425804) | Art by [Mark Zug](https://web.archive.org/web/20180227000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Mark+Zug%22%5d)
 

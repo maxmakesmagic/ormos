@@ -65,7 +65,7 @@ Dear readers, I have a special treat for you today! After the God-Pharaoh's triu
 
 Nicol Bolas caressed my forehead, and my mind shattered . . . with deck building possibilities! Now that I've been blessed with the God-Pharaoh's touch, I feel a burning desire to share everything I've learned about his glory and strength. Want to build decks like the great and powerful Bolas? Allow me to show you the way.
 
-![Slave of Bolas](http://media.wizards.com/2017/images/daily/cardart_E01_Slave-of-Bolas.jpg)
+![Slave of Bolas](https://i.ormos.uk/03/d3/03d369917fb8d205a23eefdfca722916d052ae6e0487c554f80ecc86c076a13c.jpg)
 
 [Slave of Bolas](https://web.archive.org/web/20170718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slave+of+Bolas) | Art by [Steve Argyle](https://web.archive.org/web/20170718000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&artist=%5b%22Steve+Argyle%22%5d)
 

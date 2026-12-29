@@ -78,7 +78,7 @@ render_recovery:
 
 But one mechanic was an unexpected pull to the dark side of previews.
 
-![](http://media.wizards.com/2015/images/daily/cardart_z7jfwfil6d.jpg)
+![](https://i.ormos.uk/2f/b2/2fb21c2923aa9508cdd48d94691ae7bcc08a9911689d2df6360874103b2b5624.jpg)
 
 Ghastly Conscription | Art by [YW Tang](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22YW+Tang%22%5d)
 
@@ -276,7 +276,7 @@ Also, I'm just greedy and want one more way to buy up all the creatures I can.
 
 *Fate Reforged* is filled with more than just big spells that feature mysterious effects. It's also a wonderland of new commander options.
 
-![](http://media.wizards.com/2015/images/daily/CT20150108_5ybmnf8k0k.png)
+![](https://i.ormos.uk/35/61/35616d202cac3237dbc4df4d7cfada870b3e5ea2600ffdc42b16653e16f2b6b5.png)
 
 As the [*Fate Reforged* Card Image Gallery](/en/articles/card-image-gallery/2015/01-13-fate-reforged) fills out I have my mind whirling with new deck possibilities and updates to some of my favorite classics. That leads me to today's question: **Which new legendary creature are you making a Commander deck for first?**
 

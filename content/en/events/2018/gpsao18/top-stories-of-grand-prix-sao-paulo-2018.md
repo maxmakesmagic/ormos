@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
-![](http://media.wizards.com/2018/events/gpsao18/gpS%C3%A3oPaulo2018_Day2_Header.jpg)
+![](https://i.ormos.uk/ff/a4/ffa4ad6317befa91948c6ba3198cd32c208490f71a6a368ff36d2ac430e2e69a.jpg)
 
 # Day 1 & Day 2 Metagame Breakdown!
 
@@ -353,7 +353,7 @@ In Brazil, Ramalho shared that they had a lovely Legacy community, where everyon
 
 São Paulo boasted the largest Legacy community in Brazil, while the number of Legacy players in the US also saw huge jumps over the last decade. Keith, who writes for StarCityGames, was glad to find someone as interested in Legacy as he was.
 
-![](http://media.wizards.com/2018/events/gpsao18/gpSaoPaulo2018_Day2_JodyKeithBrunoVieriraRamalho1.JPG)  
+![](https://i.ormos.uk/dd/ec/ddec163640aa989545512e986cdadeedd6b413e1543525ebb58218cc96e4bff8.jpg)\
 *Jody Keith and Bruno Vierira Ramalho, huge advocates of the Legacy Lands deck.*
 
 “Bruno and I hit it off almost instantly. We began brainstorming new brews, finding new technology, and even think of ways to develop the community. From there, we started to get to know each other even more. Nowadays, we pretty talk about everything, our friends, our families, and our lives."
@@ -370,9 +370,9 @@ Ramalho was overjoyed. He resided in Campinas, a 60-mile drive away from São Pa
 
 “Bruno brought me to the city where he grew up in and brought me to taste the local food. I have fond memories of Cachorro Quente, which is the Brazilian version of a hot dog except it's filled with mashed potatoes. We have hot dogs and mashed potatoes in the States, of course, but this was simply delicious. We went sightseeing around Avenida Paulista, visited the São Paulo Museum of Art, and on Friday, we came to the tournament site to watch the live FIFA soccer match."
 
-![](http://media.wizards.com/2018/events/gpsao18/gpSaoPaulo2018_Day2_JodyKeithBrunoVieriraRamalho2.jpg)
+![](https://i.ormos.uk/8f/31/8f3161da2b7c90b058d4150485b585ee7e5dcb463d34fbc20008633b5c963fd1.jpg)
 
-![](http://media.wizards.com/2018/events/gpsao18/gpSaoPaulo2018_Day2_JodyKeithBrunoVieriraRamalho3.jpg)
+![](https://i.ormos.uk/b1/e0/b1e0013b0dca053baca1a7d07e12a6a1aea05981a3aca81087ddb5ffadb43ac4.jpg)
 
 Ramalho added, “I'm just overjoyed to be here with my friends, especially Jody. I did not make Day 2, but I will say that I don't mind it that much because my goal was to meet Jody and show him our community and my country. Regardless of whether I win or lose, I'm just happy to be playing *Magic* and being with my friends. Jody didn't make Day 2 either but he's currently playing the PTQ. This evening, I hope we will be able to show him the Liberdade Street Market, an art and handicraft fair which operates only on weekends. Also, tomorrow is a national holiday, and I've organized a huge BBQ cookout party. We're expecting around 30 people to come to enjoy traditional Brazilian churrascaria and play *Magic* together!"
 
@@ -380,13 +380,13 @@ Ramalho added, “I'm just overjoyed to be here with my friends, especially Jody
 
 Was this what Richard Garfield was going for when he designed this card game? Probably not. Much like all he envisioned, everything turned out better. Maybe this is the true meaning of the word 'gathering', which appears on the back of every single *Magic* card.
 
-![](http://media.wizards.com/2018/events/gpsao18/gpSaoPaulo2018_Day2_JodyKeithBrunoVieriraRamalho4.jpg)
+![](https://i.ormos.uk/95/75/9575f8f24c68243790bcba5394db85ca7ee2be36f1d9d97409390be9c742c6a3.jpg)
 
 # Brazilian Beginnings – An Origin Story
 
 Eduardo Terranova, 40, and Fabio Pinto, 50, have been friends for 25 years. In fact, they were among the first few players in Brazil to receive their DCI number! To call them a pioneer would be a gross understatement. At one point, they were possibly the only twenty *Magic* players in all of South America.
 
-![](http://media.wizards.com/2018/events/gpsao18/gpSaoPaulo2018_Day2_EduardoTerranovaFabioPinto.JPG)  
+![](https://i.ormos.uk/da/d1/dad17fc05ad20e8dcd05de30a7c7b27650fc900db361b90a577a23791c7530e6.jpg)\
 *Eduardo Terranova and Fabio Pinto, two of the first *Magic* players in Brazil.*
 
 **Pinto:**
@@ -433,7 +433,7 @@ So, there was one time, I got a phone call from a friend. I was sitting at home,
 
 Wow. I can't even imagine. I only started playing in The Dark and Ice Age, as I shared with Terranova and Pinto, and that was just a few months after.
 
-![](http://media.wizards.com/2018/events/gpsao18/gpSaoPaulo2018_Day2_EduardoTerranovaFabioPinto2.jpg)  
+![](https://i.ormos.uk/17/b9/17b911746d882198773bdc3dea4a56f50486c406a0b94856b60f1c3bdd72b1d2.jpg)\
 *June 30, 1996, Entry 1 of Pinto's Planeswalker Points log*
 
 **Pinto:**
@@ -478,7 +478,7 @@ With that, we bade goodbye to Carolina as she headed over to watch the Unlimited
 
 # The Unlimited Edition Draft
 
-![](http://media.wizards.com/2018/events/gpsao18/gpSaoPaulo2018_Day2_UnlimitedDraft1.JPG)
+![](https://i.ormos.uk/1b/da/1bda362ae6fabfa65fcd402f7c74724c8229f749ecca6b909e86d9ec5dde4a43.jpg)
 
 As Anet Carolina and I parted ways, the crowd was roaring. In Gabriel Fehr's first booster pack, he cracked [Time Vault](https://web.archive.org/web/20180709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Vault), the first of two of the evening. The enthusiastic crowd gathered around the giant screen, hoping to see a [Black Lotus](https://web.archive.org/web/20180709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) emerge from twenty-four Unlimited Edition boosters. However, we were mildly disappointed to not see any Power 9, but there were still tons of goodies up for grabs.
 
@@ -486,12 +486,12 @@ Going into the tournament, the crowd favorites were 4th-ranked Luis Salvatto and
 
 In a cruel twist of fate, it was the flying fattie which eliminated Salvatto, when they played each other in the semifinals.
 
-![](http://media.wizards.com/2018/events/gpsao18/gpSaoPaulo2018_Day2_UnlimitedDraft2.JPG)  
+![](https://i.ormos.uk/be/31/be318d809649311fbb45687f31b2657e6342691411f4f731094c58afabb40fdc.jpg)\
 *Márcio Carvalho's Esper Control deck was truly amazing!*
 
 In the finals was Gabriel Fehr, who made Top 8 at the the 2014 World *Magic* Cup as a member of Team Brazil, as well as the Top 8 at Grand Prix Porto Alegre 2015. Despite playing a deck with twenty-six lands – and two more additional mana sources in the form of [Dark Ritual](https://web.archive.org/web/20180709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual) and [Basalt Monolith](https://web.archive.org/web/20180709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basalt+Monolith) – he was able to secure a victory against Carvalho.
 
-![](http://media.wizards.com/2018/events/gpsao18/gpSaoPaulo2018_Day2_UnlimitedDraft3.JPG)  
+![](https://i.ormos.uk/10/9d/109d54085675a96bf499be6b1a04edc5e8c4f8a0fe15af27c375af9b0457598e.jpg)\
 *Congratulations to Gabriel Fehr for winning Grand Prix São Paulo's Unlimited Edition draft!*
 
 “Kormus Bell was the most important card of my deck and I had two. Since I was also playing so many lands, it made my two [Frozen Shade](https://web.archive.org/web/20180709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frozen+Shade)s and [Disintegrate](https://web.archive.org/web/20180709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disintegrate)s more dangerous. I had a lot of fun and I enjoyed every moment of the Unlimited Edition draft."
@@ -569,7 +569,7 @@ In the finals was Gabriel Fehr, who made Top 8 at the the 2014 World *Magic* Cup
 </div>
 </section>
 
-![](http://media.wizards.com/2018/events/gpsao18/gpSaoPaulo2018_Day2_UnlimitedDraft4.JPG)
+![](https://i.ormos.uk/58/f7/58f7a2ef888652d00c9e1fe7dfcd5a23bb298b48811290c37f9e272141606655.jpg)
 
 # São Paulo in High Spirits!
 
@@ -579,4 +579,4 @@ A veritable purgatory of Spirits flooded the feature match area, as Jose Echever
 
 Mardu Pyromancer had been the number one deck in the metagame overall, taking up almost nine percent of the Day 1 field. In the hands of Jose Echeverria, it claimed the number one spot in the tournament too. Brazil's community was in high spirits, and we'll join in saying: Congratulations to Jose Echeverria, champion of Grand Prix São Paulo 2018!
 
-![](http://media.wizards.com/2018/events/gpsao18/gpSa%CC%83oPaulo2018_Day2_Champion.jpg)
+![](https://i.ormos.uk/5e/4f/5e4f9370636779b2c4522b971297ec84eba2be6ef7e8ba88e3d0509bcbe89245.jpg)

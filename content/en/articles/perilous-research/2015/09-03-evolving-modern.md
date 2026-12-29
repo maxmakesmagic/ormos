@@ -180,7 +180,7 @@ See Curio Combo #1, but use extra mana in sequence to cast [Elvish Visionary](ht
 
 We cast [Dwynen's Elite](https://web.archive.org/web/20150903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dwynen%27s+Elite) with [Cloudstone Curio](https://web.archive.org/web/20150903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudstone+Curio) and [Heritage Druid](https://web.archive.org/web/20150903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heritage+Druid) already on the battlefield. We put our [Cloudstone Curio](https://web.archive.org/web/20150903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudstone+Curio) trigger on the stack first and allow our [Dwynen's Elite](https://web.archive.org/web/20150903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dwynen%27s+Elite) trigger to resolve. Then we tap the three for mana. Then we let the [Cloudstone Curio](https://web.archive.org/web/20150903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudstone+Curio) trigger resolve and return the [Heritage Druid](https://web.archive.org/web/20150903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heritage+Druid) to our hand. Then we replay the [Heritage Druid](https://web.archive.org/web/20150903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heritage+Druid) and return the [Dwynen's Elite](https://web.archive.org/web/20150903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dwynen%27s+Elite) back to our hand. Repeat as needed.
 
-![](http://media.wizards.com/2015/images/daily/cardart_RAV_Cloudstone-Curio.jpg)
+![](https://i.ormos.uk/d0/28/d028e2c88e88f0d55289329355d7caab1541cd942c9db3932e474292fa31ec9a.jpg)
 
 [Cloudstone Curio](https://web.archive.org/web/20150903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudstone+Curio) | Art by [Heather Hudson](https://web.archive.org/web/20150903000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Heather+Hudson%22%5D)
 
@@ -200,7 +200,7 @@ The deck may be a combo deck that's capable of victories on turns two and three 
 
 If we have [Evolutionary Leap](https://web.archive.org/web/20150903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolutionary+Leap) on the board, we become close to invulnerable in a slugfest against decks that are trying to attack us on the ground. We can simply chump block indefinitely while sacrificing Elves to [Evolutionary Leap](https://web.archive.org/web/20150903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolutionary+Leap). Not only do we find ourselves having a basically unlimited supply of blockers, but we also happen to put our combo together in the process.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Evolutionary-Leap.jpg)
+![](https://i.ormos.uk/41/87/4187f34211dff97b2e7863a71e90c7e699c65bb03dd667a7ef56f90b9793ea89.jpg)
 
 [Evolutionary Leap](https://web.archive.org/web/20150903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolutionary+Leap) | Art by [Chris Rahn](https://web.archive.org/web/20150903000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Chris+Rahn%22%5D)
 

@@ -286,7 +286,7 @@ render_recovery:
 ---
 Welcome back to Perilous Research, DailyMTG's exclusive [**Magic Online**](https://web.archive.org/web/20140217125411/http://www.wizards.com/Magic/Digital/MagicOnline.aspx?x=mtg/digital/magiconline/download) column. ***Magic** 2014* hits the shelves tomorrow night. There's a lot of speculation about the Standard metagame and how it will look once ***Magic** 2014* becomes legal. Let's take a moment to discuss the implications 
 
-![](http://media.wizards.com/images/magic/daily/pr/pr256_liliana.jpg) 
+![](https://i.ormos.uk/80/f9/80f9e8686f863d434540c42db7a2689d42adcd62e7b04229e8ca1bcdfefaa14f.jpg)
 
   
 
@@ -1833,7 +1833,7 @@ Knowledge is Power!
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

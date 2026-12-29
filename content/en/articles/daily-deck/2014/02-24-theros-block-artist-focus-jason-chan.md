@@ -88,7 +88,7 @@ Xenagos, The Reveler
 > 
 > Mood: A gregarious trickster with a dark ambition.
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1436_xenagoscrop.jpg)
+![](https://i.ormos.uk/d7/de/d7debd190ff29bba8c13e947fd41e4b36ab45a72e1779c5193b024f335c8e7e3.jpg)
 
 *Click to switch between views*
 
@@ -116,7 +116,7 @@ Xenagos, God of Revels
 > 
 > Notes: He has successfully catapulted himself into godhood, and that's how darkly pleased with himself he should seem.
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1436_xenagodcrop.jpg)
+![](https://i.ormos.uk/c6/c2/c6c2332155f4462edbe9bdc27583c803b85bb704d942bd74bed93b4b4e5bcbf9.jpg)
 
 *Click to switch between views*
 
@@ -128,7 +128,7 @@ In addition, we have three other pieces from Chan. We saw [one of them last week
 
 Arena Athlete 
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1436_arenacrop.jpg)
+![](https://i.ormos.uk/17/36/17366bac3e828e73df042fd7703c4b824b57d18f97a42bdae1084c3f718efcc4.jpg)
 
 *Click to switch between views*
 
@@ -138,7 +138,7 @@ Arena Athlete
 
 Thassa, God of the Sea 
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1436_thassacrop.jpg)
+![](https://i.ormos.uk/bd/5f/bd5ff273aec2445f66af80ff9ffbc0ef27dc14896d3f415bd40898476edaefd8.jpg)
 
 *Click to switch between views*
 
@@ -148,7 +148,7 @@ Thassa, God of the Sea
 
 Spirit of the Labyrinth 
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1436_spiritcrop.jpg)
+![](https://i.ormos.uk/c0/51/c0516cbd9d1a2b651569b265225c76548d86880518110d1681622c14b489ff78.jpg)
 
 *Click to switch between views*
 
@@ -156,12 +156,12 @@ Spirit of the Labyrinth
 
   
 
-[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_PTPre_Details_Static.png)](https://web.archive.org/web/20140224000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/bornofthegods14)
+[![](https://i.ormos.uk/dd/88/dd885683fd5e36e384b95c878f02d430f1b55f5534aaef34102c5f4d004da126.png)](https://web.archive.org/web/20140224000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/bornofthegods14)
 
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Bonnie Bruenderman](https://i.ormos.uk/1e/76/1e763527909cd16afd03411230cb466687a48a1d2d2971526cb75772682fbb86.jpg)**Bonnie Bruenderman**[@ViankiStudios](https://twitter.com/ViankiStudios)  
 [Email Bonnie](https://web.archive.org/web/20140224000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Bonnie%20Bruendermanamp;amp;headline=%5BTheros%20Block%20Artist%20Focus:%20Jason%20Chan%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20140224000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Bonnie%20Bruenderman)  

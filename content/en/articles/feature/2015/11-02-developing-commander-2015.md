@@ -69,31 +69,31 @@ And now, please welcome the teams.
 
 # Design Team
 
-![](http://media.wizards.com/2015/images/daily/DESDEVPHOTO_Emmons.png)
+![](https://i.ormos.uk/dd/11/dd114201d01b6fc2f7567a38035cf24515728b81ed0dfc3d47bfa2bac7d118eb.png)
 
 **Dan Emmons** (Lead)
 
 Dan left Wizards last year, but while he was leading the design of *Commander (2015* *Edition)* he was one of the core *Magic* designers. This was also Dan's first lead, and he was wonderful to work with throughout the process. Dan was in charge of the red-white deck.
 
-![](http://media.wizards.com/2015/images/daily/DESDEVPHOTO_Fleischer.png)
+![](https://i.ormos.uk/b3/2a/b32ad296c3ca7bc740505aa258c023707ca8fae77445fcee023ab43a9183afb4.png)
 
 **Ethan Fleischer**
 
 Ethan was the winner of [The Great Designer Search 2](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2), lead designer of *Journey into Nyx*, *Commander 2014*, and the upcoming *Oath of the Gatewatch*, and he also has an all-white-bordered [Dakkon Blackblade](https://web.archive.org/web/20151102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dakkon+Blackblade) deck. Ethan was in charge of the green-blue deck.
 
-![](http://media.wizards.com/2015/images/daily/DESDEVPHOTO_Tulach.png)
+![](https://i.ormos.uk/01/12/011218deaadaf6e264f83377ed4288f2cbed3731e8c39c92e8cdf3fea8962696.png)
 
 **Chris Tulach**
 
 Chris is an Organized Play program manager for Wizards of the Coast, responsible for creating in-store and convention play programs, such as *D&D* Encounters and the current *D&D* Adventurers League system for the fifth edition of *Dungeons & Dragons*. He was also a developer on *Scoundrels of Skullport* and has contributed to design and development on several *D&D* tabletop roleplaying products. Chris was in charge of the white-black deck.
 
-![](http://media.wizards.com/2015/images/daily/DESDEVPHOTO_Hata.png)
+![](https://i.ormos.uk/91/36/9136cb03404b75f8b84833faef32fd5c393fbbe7ecc5b9b0af7bbd0b6427bd1b.png)
 
 **James Hata**
 
 James is a designer for *Duel Masters*, another Wizards trading card game, and was also part of the *Commander 2014* design team. Many members of *Duel Masters* R&D play Commander, and it's always valuable to have new perspective from teams outside *Magic* R&D. James was in charge of the black-green deck.
 
-![](http://media.wizards.com/2015/images/daily/DESDEVPHOTO_Digges.png)
+![](https://i.ormos.uk/24/db/24db056fd4e6a3c1e3d584fd008a52e5af9985c378578814e1a9754c13fa5b9c.png)
 
 **Kelly Digges** 
 
@@ -101,19 +101,19 @@ Kelly has been with Wizards for over a decade and has worn many hats, from editi
 
 # Development Team
 
-![](http://media.wizards.com/2015/images/daily/DESDEVPHOTO_Globus.png)
+![](https://i.ormos.uk/9c/cd/9ccdf3c92cc9af59a33d84112f3db59bf70e6dfee572f4df233649c0c2fe6055.png)
 
 **Mark Globus**
 
 Mark is a principal game designer in *Magic* R&D. One of his many roles is to think about the entire suite of *Magic* products we make—from Intro Packs to the *Magic Online* Cube—and make sure they're serving the *Magic* audience as well as possible. He led the development of the original *Magic: The Gathering Commander* release, and his experience and expertise were invaluable to the team and to me as a first-time lead. Mark was in charge of the black-green deck during development.
 
-![](http://media.wizards.com/2015/images/daily/DESDEVPHOTO_Main.png)
+![](https://i.ormos.uk/b4/2d/b42d086bf854e207781eefba3d9f87679f0273f7dcfd209b229a869febf96631.png)
 
 **Shawn Main**
 
 Shawn is a Senior Game Designer in *Magic* R&D. He has served on many design and development teams, and was the lead designer for *Conspiracy* and *Magic Origins*. Shawn was in charge of the red-white deck during development.
 
-![](http://media.wizards.com/2015/images/daily/DESDEVPHOTO_Sooy.png)
+![](https://i.ormos.uk/69/8c/698cf190b11ba4dd1eaf77d4d459e7c8add869a7fc82d0dfe54e49c1248a17f5.png)
 
 **James Sooy**
 

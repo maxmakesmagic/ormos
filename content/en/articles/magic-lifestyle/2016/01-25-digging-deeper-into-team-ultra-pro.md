@@ -91,7 +91,7 @@ It's a mix of young and old, fresh and veteran. Years of experience and rising t
 
 "I believe I originally talked to Ben Stark, Matt Sperling, and Paul Rietzl. We all agreed that it would be a good idea to explore and went from there. We very quickly reached out to players we knew had constraints on face-to-face testing, and also to players we just enjoyed teaming with. We just wanted to build a team that would be as competitive as it could be while understanding that players may have constraints on the time they could contribute."
 
-![](http://media.wizards.com/2016/images/daily/ML20160125_Bob.jpg)  
+![](https://i.ormos.uk/61/e5/61e533d2cc4a4e2669d95993c3a32a5eb87acb9c7ad7abea9e044be1284ab4b8.jpg)\
 *Bob Maher, founder of Team Ultra PRO.*
 
 Paul Rietzl echoed that drive for differentiation.
@@ -100,7 +100,7 @@ Paul Rietzl echoed that drive for differentiation.
 
 "It's also filled with people like Matt \[Sperling\], Bob \[Maher\], Patrick Chapin, David Williams, and others who I would find myself going out to dinner with at events anyway. It was just natural. Bob and Matt shared my desire to have elite-level preparation without the significant negative impact on our personal, family, and professional lives."
 
-![](http://media.wizards.com/2016/images/daily/ML20160125_PaulnAri.png)  
+![](https://i.ormos.uk/f8/cf/f8cf9ffcbf4607c0e6d62143c4954d06072ea0c54775f3465d1ee21e683231a5.png)\
 *Paul Reitzl, left, and new Team Ultra PRO member Ari Lax.*
 
 Testing, of course, still needs to happen. Ari Lax hungers for the flow of knowledge to make better decisions during tournaments and games, and his journey to joining the team for Pro Tour *Oath of the Gatewatch* speaks to the caliber of preparation happening asynchronously.

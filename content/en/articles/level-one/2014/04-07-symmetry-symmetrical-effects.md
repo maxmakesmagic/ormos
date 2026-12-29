@@ -159,7 +159,7 @@ Of course, it had not occurred to me that I might not want to play creatures at 
 
 Now, if you don't have any creatures in play, at least at the time; or perhaps you are playing a deck like [The Deck](/en/articles/level-one/2014/02-17-the-deck), which is strategically and selectively creature-poor, your downside might not include getting anything blown up at all. 
 
-![](http://media.wizards.com/images/magic/daily/lo/2014/wopru31f6z_lo294_htarw.jpg) 
+![](https://i.ormos.uk/93/36/93363450d9312370617617c4c0713b06e89eedbceb1376a05337a0dd9031e63b.jpg)
 
   
 
@@ -185,7 +185,7 @@ Or maybe you only have one creature, but it's a really, really good creature... 
 
 Or you might see situations where a single creature is so good that the opposing player is willing to spend four mana—and a card designed to wipe out whole armies—just to deal with the one creature. The finals of [Pro Tour Yokohama](/en/events/2007/ptyok07/wafo-tapa-tops-them-all) saw eventual champion Guillaume Wafo-Tapa respecting Kazuya Mitamura's Shadowmage Infiltrator so much he was willing to spend four mana into Mitamura's three to go one-for-one on that exchange with Damnation. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Shadowmage Infiltrator" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Shadowmage%20Infiltrator&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/lo/2014/lo_equal.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Damnation" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Damnation&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Shadowmage Infiltrator" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Shadowmage%20Infiltrator&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/bc/22/bc22d4f963393ca5bb3dc7c120213dfed3278571f34d8cd4b18f7884e0b1b7ec.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Damnation" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Damnation&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
@@ -382,14 +382,14 @@ Love,
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/JOU/EN_JOU_ArticleFooter_Prerelease_Details_Static.png)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) [![](http://media.wizards.com/images/magic/daily/footers/JOU/EN_JOU_ArticleFooter_Prerelease_Minisite_Static.png)](https://web.archive.org/web/20140411231705/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/journeyintonyx) 
+[![](https://i.ormos.uk/6a/f1/6af19438b6c5df794d0b76c75d7e0fb8c7a72b1fb5e2f21fa46accdedd2309df.png)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) [![](https://i.ormos.uk/7e/2f/7e2f721e833e1906529e9b9d08416c9486ed6137113a27497b7036ba8362f12b.png)](https://web.archive.org/web/20140411231705/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/journeyintonyx)
 
   
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

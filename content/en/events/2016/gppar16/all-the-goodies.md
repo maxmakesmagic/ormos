@@ -142,7 +142,7 @@ While Abou Omar was the only one to enter this brew into our Top 100 breakdown, 
 
 In fact Abou Omar joked, "You have three of the current Top 5 of the German Pro Point Rankings here!" To which Koch added, "But even with all of our points combined that wouldn't be enough for one Platinum level."
 
-![](http://media.wizards.com/2016/events/gppar16/All-the-Goodies.jpg)  
+![](https://i.ormos.uk/ef/9b/ef9b85de34337ac6cd9f7668313875e6ab1712945d392b36f097e61758941157.jpg)\
 *Florian Koch, Ashraf Abou Omar, Marc Tobiasch*
 
 Of the deck's origin, Tobiasch said, "I already tried to build the deck for \[Pro Tour *Battle for Zendikar* in\] Milwaukee, but I failed to get the mana right. But I did work it out soon after and have basically been playing the deck ever since. With decent results, although mostly on Magic Online."

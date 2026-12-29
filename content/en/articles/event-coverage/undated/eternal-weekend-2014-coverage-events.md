@@ -470,7 +470,7 @@ TONY CHIARLANZA
 
 (3) John Grudzina 
 
-[![](http://media.wizards.com/2014/events/eternalweekend14/eternal_twitter.png)](https://twitter.com/search?q=%23eternalweekend) 
+[![](https://i.ormos.uk/2e/71/2e7156731a4d479e7f2e03d81a0f5abd118789e1fd0948f2ec1f9327d4e3b52e.png)](https://twitter.com/search?q=%23eternalweekend)
 
 ## FULL COVERAGE ARCHIVE
 

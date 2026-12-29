@@ -65,7 +65,7 @@ render_recovery:
 ---
 If the thick haze of a smoldering, pock-mark littered battlefield didn't tip you off already, it's Burn Week and you should be warned: it gets hotter than the kitchen in here.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf117_waiters.jpg)  
+![](https://i.ormos.uk/0e/53/0e53b678fec60e2d3e38525f8f899f1f354f0e6fbce6edf1ac6776e103ecd452.jpg)
 
 [Lightning Bolt](https://web.archive.org/web/20101115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt). [Earthquake](https://web.archive.org/web/20101115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthquake). [Galvanic Blast](https://web.archive.org/web/20101115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast). [Burst Lightning](https://web.archive.org/web/20101115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burst+Lightning). Slinging "burn" spells is something that's expected. Ordinary. Everyday average. Tragically common, yet fashionably hip. A decade ago it was [Incinerate](https://web.archive.org/web/20101115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate). [Shock](https://web.archive.org/web/20101115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock). [Fireblast](https://web.archive.org/web/20101115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireblast). It doesn't matter the era of **Magic**: there were always a bevy of spells to unleash that blew the face off of opponents and their creatures.
 
@@ -238,15 +238,15 @@ Let's start with something that has me super excited for a variety of reasons:
 
 [*Premium Deck Series: Fire amp; Lightning*](https://web.archive.org/web/20101115000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/pdsfirelightning/productinfo) comes out this Friday and it is something I've already got queued up to receive. I could give you a list of reasons why I, personally, am really excited about this, but I'll stick to the one most relevant here: there's a lot of variety in there.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf117_check1.jpg)  
+![](https://i.ormos.uk/d8/02/d802d28d564d3f1f1e0c18a2698d54e1abf0e4f15fce56806aa085bc9c7e195b.jpg)
 
 While the obligatory "4 [Lightning Bolt](https://web.archive.org/web/20101115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)" still appears, it's the miscellaneous gems from **Magic**'s past and present that make me smile. [Hammer of Bogardan](https://web.archive.org/web/20101115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hammer+of+Bogardan) and [Fireblast](https://web.archive.org/web/20101115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireblast)? Check. [Ball Lightning](https://web.archive.org/web/20101115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ball+Lightning) and [Chain Lighting](https://web.archive.org/web/20101115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chain+Lighting)? Check. [Hellspark Elemental](https://web.archive.org/web/20101115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hellspark+Elemental) and [Fire Servant](https://web.archive.org/web/20101115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire+Servant)? Check.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf117_check2.jpg)  
+![](https://i.ormos.uk/cd/03/cd03a5dfa05fb4867a047c740fe08a9e78ad298f2c04ed5a0e145f4ea36cb7ec.jpg)
 
 However those "normal" spells aren't what interest me as much as the *other* things. [Sudden Impact](https://web.archive.org/web/20101115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Impact)? [Reverberate](https://web.archive.org/web/20101115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reverberate)? [Browbeat](https://web.archive.org/web/20101115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Browbeat)? [Jaya Ballard, Task Mage](https://web.archive.org/web/20101115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jaya+Ballard%2C+Task+Mage)? Check. Check. Check. Check!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf117_check3.jpg)  
+![](https://i.ormos.uk/fb/3f/fb3f3c595918b7912b73dc7975c7ecc2da5b4350c45d991897d7fe1af31e1f6a.jpg)
 
 While I haven't been able to get my hands on it (yet!) something tells me that this is going to feel quite a bit more random than your everyday burn deck. Yes, the array of little red creatures will still strike hard and the fistfuls of spells that directly damage things are still present *en masse*.
 
@@ -504,7 +504,7 @@ There is also a different route that many burn decks suggest: attacking with cre
 </section>
 
   
-![](http://media.wizards.com/images/magic/daily/sf/sf117_radha.jpg)  
+![](https://i.ormos.uk/74/27/742743aac5871a73279d734212992deef12e9298b034783d8e3bec25c1e4a9ea.jpg)
 
 There's even more going on here than in the last singleton deck! I won't drag on too long but here are a few of the highlights of a deck like this:
 
@@ -555,4 +555,4 @@ What are you waiting for? Get cracking!
 
   
 
-[![](http://media.wizards.com/images/magic/daily/features/FireAndLightning-Article-Banner_left.jpg)](https://web.archive.org/web/20101115000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/pdsfirelightning/productinfo)[![](http://media.wizards.com/images/magic/daily/features/FireAndLightning-Article-Banner_right.jpg)](/en/articles/arcana/2010/11-08-fire-lightning-and-a-deck-list)
+[![](https://i.ormos.uk/4d/42/4d42c62e98b687daf7d2b09d094dc9e7becc6741d88f6b018642e20c06ea724d.jpg)](https://web.archive.org/web/20101115000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/pdsfirelightning/productinfo)[![](https://i.ormos.uk/af/fa/affae849dbcaae34f9c347dc2986b25f4b52a5f29b2ca76aa831a100be51823c.jpg)](/en/articles/arcana/2010/11-08-fire-lightning-and-a-deck-list)

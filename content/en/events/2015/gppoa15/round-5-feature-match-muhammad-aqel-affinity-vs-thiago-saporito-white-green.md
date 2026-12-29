@@ -84,6 +84,6 @@ That gave Saporito plenty of time to stick [Ethereal Armor](https://web.archive.
 
 Saporito sums it up, “this matchup is about us drawing the sideboard cards. He drew his [Spellskite](https://web.archive.org/web/20151031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite), but I had my [Stony Silence](https://web.archive.org/web/20151031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stony+Silence). Sorry buddy!”
 
-![](http://media.wizards.com/2015/events/gppoa15/gppoa15_d01_005Saporito.jpg)
+![](https://i.ormos.uk/c2/a8/c2a8bc81e4226adc5d508afe60237d6df02859bb92dca4668dc52d3eb4bf5fe8.jpg)
 
 **Muhammad Aqel 0 - Thiago Saporito 2**

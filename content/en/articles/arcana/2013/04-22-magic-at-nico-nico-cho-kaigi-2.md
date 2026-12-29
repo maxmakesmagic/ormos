@@ -76,7 +76,7 @@ What will be happening live in the **Magic: The Gathering** booth (key events):
 
 \* - While supplies last
 
-![](http://media.wizards.com/images/magic/daily/arcana/1216_chokaigi.jpg) 
+![](https://i.ormos.uk/7a/6d/7a6dc3aae907c79c79b6e14b4da188d2f4106928f8281684a782afa47a8ab60e.jpg)
 
   
   
@@ -84,7 +84,7 @@ What will be happening live in the **Magic: The Gathering** booth (key events):
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
 
  
 

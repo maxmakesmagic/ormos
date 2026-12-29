@@ -91,7 +91,7 @@ It can deal with all different types of cards. From giant creatures to instants 
 
 After all, it's not asking too much to keep mana open and cast Commit based on what your opponent does on their turn. That means flexibility! And the possibility for blowouts! Yay blowouts!
 
-![\"Whoa, two-for-one!\"](http://media.wizards.com/2017/images/daily/szmjs97tvG_Blowout.jpg)
+![\"Whoa, two-for-one!\"](https://i.ormos.uk/65/7b/657be0efc22264670b6601bf7514c3ebd2d2afebc79b62e74cadea7b8191651c.jpg)
 
 *"Whoa, two-for-one!"*
 

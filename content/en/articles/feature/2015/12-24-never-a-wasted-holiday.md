@@ -63,7 +63,7 @@ render_recovery: []
 ---
 We here at Wizards of the Coast are never ones to waste a holiday. Throughout the magical land of Renton, we celebrate everything—even the most devious ways to deny our own festivities. Though they lay waste to the merry expeditions, we might...
 
-![](http://media.wizards.com/2015/ogw_239nCi30ks3/wua0t59wFk.jpg)
+![](https://i.ormos.uk/71/ad/71adbc22502b6e22544bfa27890512a109984cfb8426d4ecf3d523a656fe60b8.jpg)
 
 Art by [William Wu](https://web.archive.org/web/20151224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22William+Wu%22%5D)
 

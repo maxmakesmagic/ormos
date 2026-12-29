@@ -83,7 +83,7 @@ render_recovery:
 ---
 As you may already know, it's Feedback Week! While I'm sure there's room for fun things with cards like [Parallectric Feedback](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Parallectric+Feedback) and the original [Feedback](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feedback) itself, Feedback Week is all about you: the readers and players who bring your mental muscle to our weekly articles.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf102_feedback.jpg)  
+![](https://i.ormos.uk/f5/44/f544b309f0a10a208bf8cf9792fabd2dcedacf86b852fdf83bab48417142aa09.jpg)
 
 [Last week](/en/articles/seriousfun/2010/07-27-construct-deconstruct) I set things in motion asking for your valued input regarding a few things:
 
@@ -95,13 +95,13 @@ There are certainly always more opportunities to get out there and visit events,
 
 Which is exactly what I did over the TweetMTG weekend.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf102_twitter2.jpg)
+![](https://i.ormos.uk/b5/d6/b5d6c896fd980a425f8824d1383a441286efc50176814282e9eedc26af821c73.jpg)
 
 The Few, The Proud, The Multiplayers
 
 While you can season any flavor of **Magic** with TweetMTG, I happened to have enough packs of ***Magic** 2011* handy for a local favorite: [Group Game Draft](/en/articles/seriousfun/2010/01-05-group-game-draft). Armed with my computer and camera (which is, fortunately, [hard to forget](/en/articles/seriousfun/2010/06-01-a-boy-and-his-cube-not-the-tom-lapille-version) when you're at home) I let the players draft away while I refreshed the Twitter feed du jour.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf102_draftingFriends.jpg)  
+![](https://i.ormos.uk/04/08/04088fa59a4e0468720b6e49b936a8ed5e2eb0fe353459b0a2704abaa200bee9.jpg)
 
 Here's who allied with which planeswalker for the TweetMTG chaos:
 
@@ -121,7 +121,7 @@ The game started off slow with lots of lands and Chris J leading an early [Cryst
 
 Suddenly the game took a turn for the faster. Chris J didn't mind though.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf102_rocEquipped.jpg)  
+![](https://i.ormos.uk/42/e2/42e2628eca8806a2d1b876af3f665f1d60480366e589b04676a99919315783e6.jpg)
 
 Chris J dropped a [Protean Hydra](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Protean+Hydra) for four—and everyone took note. Greg's [Warlord's Axe](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warlord%27s+Axe) looked nice with his [Roc Egg](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roc+Egg). Chris J just scryed and frowned. Shawn dropped a [Chandra's Outrage](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Outrage) on the Hydra. A few more critters hit the table then:
 
@@ -149,7 +149,7 @@ Shawn, in response, cast [Fling](https://web.archive.org/web/20100803000000/http
 
 There were a lot of groans with another random board-clearing effect hitting.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf102_emptyBoards.jpg)  
+![](https://i.ormos.uk/2a/f6/2af600e29ac4abd3622e602109d6236437abaccc15d4e6495e1b72042a6b1608.jpg)
 
 Shawn's turn brought a [Lightning Bolt](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) then a [Call to Mind](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+to+Mind) for [Lightning Bolt](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)—Brendan took both Bolts to the face, bringing him to 8. Greg had a [Rise from the Grave](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+from+the+Grave) for his [Gravedigger](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger), grabbing [Blinding Mage](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Mage) again. Chris J played a fearsome [Hoarding Dragon](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hoarding+Dragon) and fetched up [Platinum Angel](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel). Then suddenly:
 
@@ -203,7 +203,7 @@ When Brendan brought the Shade to bear, Chris played a [Plummet](https://web.arc
 
 Brutal tweets! Brendan dropped a [Gravedigger](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger) for his [Nightwing Shade](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightwing+Shade) and Chris tried a feint with Hellhound but Brendan blocked with [Gravedigger](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger) before sacrificing it to the Seer. Chris was in a tough spot—and didn't find the answer. Brendan won with lots of life thanks to the little [Elixir of Immortality](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elixir+of+Immortality) that could.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf102_brendanWinner.jpg)
+![](https://i.ormos.uk/3a/e3/3ae3884f5a78f33aa3bc477aad2edfceac13090128c06290cbf7c76fd8c861d3.jpg)
 
 Everyone agreed that the game was really quick thanks to the big life loss at the start. While not every tweet was as sweeping, the game was certainly shaped by the powerful clearing effects. Everyone jumped right back in for a follow up game.
 
@@ -225,7 +225,7 @@ This wiped away all the Soldier tokens that were just made (the die roll was a o
 
 Brendan and Shawn high-fived the joint Chandra-based teamwork.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf102_highFive.jpg)  
+![](https://i.ormos.uk/09/b1/09b16c7e2df2f39b8f9d2ca1d034ee46f201b36d75ca49c928f19a50066edd2e.jpg)
 
 Chris J repaid it by sending flyers into Shawn.
 
@@ -241,11 +241,11 @@ It let Brendan deal 8 damage to Shawn with the red 4/4 Titan token. Brendan was 
 
 Greg was thrilled at this, and, he too, cracked an [Elixir of Immortality](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elixir+of+Immortality) then immediately drew it again. He went up to 35 life, gaining 17 in one shot thanks to his lifelink critters. It also let Greg rumble out a [Stormtide Leviathan](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormtide+Leviathan).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf102_leviathan.jpg)  
+![](https://i.ormos.uk/d4/2e/d42eeed39c49f06e46141003d54021ce658ea926202e1164ee07d62ddaacedbc.jpg)
 
 Of course, Chris P dropped an [Assassinate](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assassinate) on it as soon as he could, but it was too late by then. The eventual final was Brendan facing down Greg.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf102_gregVsBrendan.jpg)  
+![](https://i.ormos.uk/06/d8/06d8c6784b1db2b1b0f3f91e3492e965e352757566cd6b76ad8f30662f3675b3.jpg)
 
 > "Until next tweet, all creatures gain trample and creatures Garruk's team controls get +2/+2."
 
@@ -263,12 +263,12 @@ It's a Global Party
 
 While I was furiously focused on hitting F5 for most of the weekend, I know I wasn't alone. Unfortunately, it sort of felt that way since I only received one TweetMTG tale from @[wortwelt](http://twitter.com/wortwelt):
 
-> ![](http://media.wizards.com/images/magic/daily/sf/sf102_twitterIcon02.jpg)
+> ![](https://i.ormos.uk/42/8f/428fda5c16b878ad32cfe46a985202d2a79905352657d38d27567b707a9e5b31.jpg)
 > 
 > "We cube'd and as we dueled, we let the tweets affect \*every\* duel. So, if Tweet did 2 lifeloss and Liliana's Team would get ..."
 > 
 >   
-> ![](http://media.wizards.com/images/magic/daily/sf/sf102_twitterIcon02.jpg)
+> ![](https://i.ormos.uk/42/8f/428fda5c16b878ad32cfe46a985202d2a79905352657d38d27567b707a9e5b31.jpg)
 > 
 > "all life lost that way, the \*one\* player got life from \*everyone\* not on their team, though not in the same game!"
 
@@ -276,7 +276,7 @@ While I was furiously focused on hitting F5 for most of the weekend, I know I wa
 
 [I love cube](/en/articles/seriousfun/2010/03-02-chaos-to-the-third) and all its great uses and stacking up the TweetMTG effects [Ass Whuppin'](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ass+Whuppin%27) style based on your choice of planeswalker ally sounds amazing. I wish I had tried TweetMTG that way.
 
-[![](http://media.wizards.com/images/magic/daily/sf/sf102_twitterIcon03.jpg)](http://twitter.com/the_stybs)
+[![](https://i.ormos.uk/ba/c4/bac4a1028e2745cf165c04466d0db5a55c19e56fa9757287c88a103758856753.jpg)](http://twitter.com/the_stybs)
 
 So here's the deal: it's *still* Feedback Week! Send me your amazing TweetMTG stories, either using the handy 'Respond via email' link below or mention @[the\_stybs](http://twitter.com/the_stybs) on Twitter. The catch is that, just like your decks and votes for [last week](/en/articles/seriousfun/2010/07-27-construct-deconstruct)'s article, I need your responses by tomorrow night—Wednesday, August 4.
 

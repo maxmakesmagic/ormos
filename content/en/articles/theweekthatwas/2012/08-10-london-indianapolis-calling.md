@@ -83,7 +83,7 @@ With synchronized swimming on in the background (and a deadline looming) while w
 
 Just like the Olympics have certain countries that you think of as powerhouses—United States, China, Russia—there is a short list of countries you think of when it comes to international *Magic* team competition. The United States has won a dynastic eight times, although it has been several years since they last hoisted a trophy. Japan and Germany are the only other countries to have won more than once with a pair apiece, and only five other countries have won a single time—Netherlands, Switzerland, Canada, Slovakia, and China.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw207_dynasty.jpg)
+![](https://i.ormos.uk/21/e6/21e6926a15bf42380eb63b05e6f83991f76b05ec70c88dc6ac25e60d19a8c330.jpg)
 
  
 
@@ -95,7 +95,7 @@ Christophe Gregoire has been on the train for several years after breaking into 
 
 "I nicknamed him 'the machine' because once he's on fire, nothing can stop him," said Lemoine, who added that Gregoire played on a previous National team with Mark Dictus and Bernado Da Costa Cabral in Worlds at Paris.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw207_lemoine.jpg)
+![](https://i.ormos.uk/4c/8d/4c8d2b17d16691d21d62d8a4f60e7002a24457c8ebec045d1869d7601a771c5f.jpg)
 
 *Vincent Lemoine*
 
@@ -113,7 +113,7 @@ There are multiple forces driving Lemoine to succeed at this event. For one, a T
 
 [Pro Tour San Juan](/en/events/2010/ptsj10/paulo-celebrates-six-on-the-beach-in-san-juan) competitor Jeremy Neeman will lead an Australian team looking to take their team event just a little further. Over the past four seasons they have finished second twice, and Jeremy knows that a win is within their grasp, especially since the WMCQs have left him with as good a team as he could have hoped for.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw207_nee.jpg)
+![](https://i.ormos.uk/a8/7b/a87bed4c3bb427322f0ef754b1de1da42a31f0c051a546373dcf9161afce594c.jpg)
 
 *Jeremy Neeman*
 
@@ -143,7 +143,7 @@ I always give my boothmate Richard Hagon a hard time during international compet
 
 Obviously, there is work to be done in the Constructed formats, but that is something players can work on individually and discuss online. Instead, Bland has his team looking forward to the truest team aspect of the event that takes place at the start of Day Two.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw207_bland.jpg)
+![](https://i.ormos.uk/7d/8f/7d8fb9a4950ed9fd447769a639ee3e72e334cf765ff74e80871f7312957a3b28.jpg)
 
 *Richard Bland*
 
@@ -161,7 +161,7 @@ Hayne explained their preparation methods so far:
 
 "We have been discussing various decks and ideas on a Facebook group, but we have not all come together to test yet. Marc and Lucas, both living in Toronto, have gotten together a bit for testing. I know they managed to get a draft with David Caplan, Rich Hoaen, and Steven Wolfman, and some Toronto ringers. Other than Standard and Draft, we have split off preparation of different formats, since it makes no sense to have a bunch of generalists rather than specialists, and have two players on both Modern and Block in case one of them doesn't make the cut. I have been practicing Team Sealed, and it's very interesting to notice the intricacies and differences from normal Sealed."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw207_hayne.jpg)
+![](https://i.ormos.uk/38/c8/38c8c42851b5a014bfec064dbcdfb02d7863b26323399299965a5265ffe669dd.jpg)
 
 *Alexander Hayne*
 

@@ -82,7 +82,7 @@ My dearest brother—
 
 Things have been getting dreadfully dull here in Thraben. I begin to wish you were here, not to make war against me as we did when we were children—those days are properly behind us, and better left buried, which is not a thing I would say of very much—but to build new wonders for my darlings to set themselves against. I have very nearly exhausted the living resources of this once-virile land, and for the life of me, I can't tell you where all the humans have gone! Certainly, a great many of them have died, but as those are still with me, in a slightly more pleasant form, it seems their fellows should have stayed as well, if only for their ridiculous histrionics and waving about of torches.
 
-![Gisa, Glorious Resurrector](https://media.wizards.com/2021/images/daily/sdfwe723hd.jpg)
+![Gisa, Glorious Resurrector](https://i.ormos.uk/fc/31/fc319136ac16345b2c42cc9904f6489d8403e694f81c3549caf3b6985f2704f5.jpg)
 
 [Gisa, Glorious Resurrector](https://web.archive.org/web/20210924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=534874) | Art by: [Yongjae Choi](https://web.archive.org/web/20210924000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Yongjae%20Choi%22%5D)
 
@@ -132,7 +132,7 @@ At the head of their column rode a man with sunken cheeks and a still-glorious m
 
 It carried its rider onward, single-minded in death as nothing living could ever be, and that rider scanned the horizon, axe in hand, watching for signs of movement near the walls of Thraben.
 
-![Wilhelt, the Rotcleaver](https://media.wizards.com/2021/images/daily/djs7yw66dd.jpg)
+![Wilhelt, the Rotcleaver](https://i.ormos.uk/be/10/be10847bbd63a5414dc0c41ae5a7d141148999809a9cbdeb43d0fb252266bc3a.jpg)
 
 [Wilhelt, the Rotcleaver](https://web.archive.org/web/20210924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wilhelt%2C+the+Rotcleaver) | Art by: [Chris Rahn](https://web.archive.org/web/20210924000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rahn%22%5D)
 
@@ -182,7 +182,7 @@ Gisa glared at the cloudy night sky, as if daring it to do something that would 
 
 Someone was riding along the road to Thraben.
 
-![Visions of Dread](https://media.wizards.com/2021/images/daily/EdhDHyw2de.jpg)
+![Visions of Dread](https://i.ormos.uk/cd/0c/cd0c966ff9fa095c5d5e8e2a405bebaef382b4379e097acd47350d13867bf1f3.jpg)
 
 [Visions of Dread](https://web.archive.org/web/20210924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Visions+of+Dread) | Art by: [Andrew Mar](https://web.archive.org/web/20210924000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Andrew%20Mar%22%5D)
 
@@ -254,7 +254,7 @@ Only the most powerful ghoulcallers can whistle the beasts from their burrows, c
 
 And he rode on.
 
-![Siege Zombie](https://media.wizards.com/2021/images/daily/23sdfdbyse.jpg)
+![Siege Zombie](https://i.ormos.uk/6b/6d/6b6de8223a2f8a1c2cb7d5c850a45f39f1b88b09889def25aebc947475d9af6d.jpg)
 
 [Siege Zombie](https://web.archive.org/web/20210924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Zombie) | Art by: [Johann Bodin](https://web.archive.org/web/20210924000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Johann%20Bodin%22%5D)
 
@@ -316,7 +316,7 @@ He glanced to the balled-up sheet of paper on the ground and his face fell. "No 
 
 Then Gisa screamed, and all the bats in Thraben descended.
 
-![Ghouls' Night Out](https://media.wizards.com/2021/images/daily/ds73sd6df6.jpg)
+![Ghouls' Night Out](https://i.ormos.uk/48/31/48312fd7e6c473371d8a11efd036ad367a20da91f52f1d189644926eb454d061.jpg)
 
 [Ghouls' Night Out](https://web.archive.org/web/20210924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghouls%27+Night+Out) | Art by: [Fajareka Setiawan](https://web.archive.org/web/20210924000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Fajareka%20Setiawan%22%5D)
 

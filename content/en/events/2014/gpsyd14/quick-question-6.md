@@ -82,11 +82,11 @@ render_recovery: []
 
 ![](https://i.ormos.uk/09/ca/09ca46d92ff368c402518eb9b560bfa2f040647ce9c502307842ae52d27ab40e.jpg)
 
-![](http://media.wizards.com/2014/events/gpsyd14/02_QQ_SohWengHeng.jpg)
+![](https://i.ormos.uk/d5/f5/d5f5b0974a4fbfd46d7c85345ce9c496945754fa07b3270a41e737c5ff02c0e4.jpg)
 
  ***Soh Weng Heng:** "[Nimbus of the Isles](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimbus+of+the+Isles). Blue is underdrafted so picking up [Void Snare](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Void+Snare), [Peel from Reality](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peel+from+Reality), and Into The [Void](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Void) is easy."* 
 
-![](http://media.wizards.com/2014/events/gpsyd14/02_QQ_OliverOks.jpg)
+![](https://i.ormos.uk/34/84/34846073911a0d1ea13aa1d706b1c792c5d6a163ee2e2b20a0513af205adeb7d.jpg)
 
  ***Oliver Oks:** "[Gravedigger](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger)."* 
 
@@ -97,18 +97,18 @@ render_recovery: []
 
  ***Jacob Wilson:** "[Satyr Wayfinder](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder)."* 
 
-![](http://media.wizards.com/2014/events/gpsyd14/02_QQ_AnthonyHallett.jpg)
+![](https://i.ormos.uk/8b/21/8b21953971b3fe447dc34afbbbf30a96c73d36844871ba9495ea667485b7df82.jpg)
 
  ***Anthony "Ranggor" Hallett:** "[Goblin Roughrider](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Roughrider)."* 
 
   
   
 
-![](http://media.wizards.com/2014/events/gpsyd14/02_QQ_PattyRobertson.jpg)
+![](https://i.ormos.uk/41/15/411506373ece19d021656dbdd52ed19fdbff3c59ad246df8decb107066e7f33f.jpg)
 
  ***Patty Robertson:** "[Gravedigger](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger)."* 
 
-![](http://media.wizards.com/2014/events/gpsyd14/02_QQ_MattGriffin.jpg)
+![](https://i.ormos.uk/84/c0/84c0f22091b6afab36971d6628add8eb92febec4cad7b18d2836c384425c4958.jpg)
 
  ***Matt Griffin:** "[Gravedigger](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger)."* 
 

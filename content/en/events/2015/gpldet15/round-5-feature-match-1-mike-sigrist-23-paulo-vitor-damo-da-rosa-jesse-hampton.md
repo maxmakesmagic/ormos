@@ -61,7 +61,7 @@ That was the case in Round 5 of Grand Prix Detroit, with the power team of Tomoh
 
 Things started off on a poor note for Benafel, who faced two borderline hands and ultimately chose to mulligan each after a long deliberation with his team. Still, he put up a noble fight against Hampton, staying even on the board and threatening to claw his way out the hole.
 
-**![](http://media.wizards.com/2015/events/gpdet15/rd5_GPDetroit_Sigristteam.jpg)**
+**![](https://i.ormos.uk/2d/5b/2d5b74299a50516d68c35dace65baa16e3c50f67dadb4b64473de3acb82bb4b8.jpg)**
 
 That is, until [Soulblade Djinn](https://web.archive.org/web/20150815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulblade+Djinn) landed and survived long enough for Hampton to untap. Another spell to pump the team and he crashed in to take the first game of the round.
 
@@ -73,7 +73,7 @@ The calculated play put Damo da Rosa firmly in the driver’s seat, and a [Sombe
 
 While Hampton and Damo da Rosa endured long games to win, Sigrist wasted no time. He dispatched a land-heavy Williams in two quick games and put his team a game away from victory as his teammates shuffled for their next game.
 
-**![](http://media.wizards.com/2015/events/gpdet15/rd5_GPDetroit_BenafelWilliams-.jpg)**
+**![](https://i.ormos.uk/0e/01/0e013f5e77c9fecbf40ea9b75fff50512a1096186aea4574c9e85b49eea5f15d.jpg)**
 
 It was Hampton’s decision that came first. [Soulblade Djinn](https://web.archive.org/web/20150815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulblade+Djinn) arrived on time but was met with a [Skysnare Spider](https://web.archive.org/web/20150815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skysnare+Spider) from Benafel, blocking the way for Hampton’s army to engage. But a [Claustrophobia](https://web.archive.org/web/20150815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Claustrophobia) did more than pin the overgrown to the ground; it also triggered the Djinn and made the ensuing attack drop Benafel perilously low.
 

@@ -86,16 +86,16 @@ render_recovery:
 
 *Magic* and made-for-Modern designs meet with *Modern Horizons 3*: packed with powerful cards, references to and remixes from across *Magic*, beautiful (and collectible) treatments, and reprinted favorites to expand what's possible in Modern.
 
-![Modern Horizons 3 Set Logo](https://media.wizards.com/2024/images/daily/en_8Gi3cJr5I77Z.png)
+![Modern Horizons 3 Set Logo](https://i.ormos.uk/e8/70/e870a35578e192da35f12b3c0c9852db48b784dc7f2d77f1292ee48057f4ca69.png)
 
-![Modern Horizons 3 Expansion Symbol](https://media.wizards.com/2024/images/daily/BhEg8dNEz2es.png)
+![Modern Horizons 3 Expansion Symbol](https://i.ormos.uk/72/11/7211022db56530d234803af55040930dbdb28bc91229d7f01239ab86cbefa3f0.png)
 
 MH3 Expansion Symbol
 
-![Modern Horizons 3 Commander Expansion Symbol](https://media.wizards.com/2024/images/daily/hz33umslodWp.png)  
+![Modern Horizons 3 Commander Expansion Symbol](https://i.ormos.uk/58/84/5884c1352fb1721d98899f684053bc06d970a5fb3037bd17fb3454e0392b3848.png)\
  M3C Expansion Symbol
 
-![Special Guests Expansion Symbol](https://media.wizards.com/2023/images/daily/mfXfUbpcYYQ.png)  
+![Special Guests Expansion Symbol](https://i.ormos.uk/f6/50/f65068babc2abaf06607a95f0b4e082b0bd0eebd0fb2488e3973543297348899.png)\
  SPG Expansion Symbol
 
 ***Modern Horizons 3*** **Set Code**: MH3
@@ -110,7 +110,7 @@ MH3 Expansion Symbol
 
 ## Preorder Now
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20240521000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/gRzlDraNz) 
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20240521000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/gRzlDraNz)
 
 *Modern Horizons 3* is available to preorder at [your local game store](https://web.archive.org/web/20240521000000/https://locator.wizards.com/), online at [Amazon](https://gtly.to/gRzlDraNz), and elsewhere *Magic* products are sold.
 
@@ -216,7 +216,7 @@ Extended art returns on cards in Collector Boosters and 13 new-to-*Magic* cards 
 
 *Modern Horizons 3* Play Boosters are exactly what they're named for: if you're planning to play with friends, attending an in-store Prerelease or Draft event, or just curious to see what's inside the set, the Play Booster has you covered for both gaming and building your *Magic* collection.
 
-![Modern Horizons 3 Play Booster Display](https://media.wizards.com/2024/images/daily/en_jhpBKHHkxxXH.png)
+![Modern Horizons 3 Play Booster Display](https://i.ormos.uk/0f/39/0f3947b7adc7ae2b5b3b057be6133dc2be3e22cc50b6271d28da02a9b1526e5a.png)
 
 *Modern Horizons 3* Play Booster Display
 
@@ -243,7 +243,7 @@ Extended art returns on cards in Collector Boosters and 13 new-to-*Magic* cards 
 
 *Modern Horizons 3* Collector Boosters are the most exciting boosters you can open for the set! Packed with shiny foils, beautiful Booster Fun treatments (from borderless to retro frame and beyond), and home to the highly collectible serialized cards that can appear, Collector Boosters are a treat to open and great for adding new cards to your collection.
 
-![Modern Horizons 3 Collector Booster Display](https://media.wizards.com/2024/images/daily/en_dQGCweJwMSFX.png)
+![Modern Horizons 3 Collector Booster Display](https://i.ormos.uk/84/43/8443cd62f13cf421ec00b7deabfcc4307eaeebdfe8d08f3c1e253e424ef42228.png)
 
 *Modern Horizons 3* Collector Booster Display
 
@@ -275,23 +275,23 @@ Extended art returns on cards in Collector Boosters and 13 new-to-*Magic* cards 
 
 *Modern Horizons 3* Commander decks celebrate the powerful mechanics and themes found across the set and come ready to play out of the box with friends at your local game store. With new-to-*Magic* cards, double-sided tokens, and a Collector Booster Sample Pack to tantalize with possibilities, each Commander deck is perfect for jumping into one of the most popular ways to play *Magic*.
 
-![Tricky Terrain](https://media.wizards.com/2024/images/daily/en_KabtgBX0g3XU.png)
+![Tricky Terrain](https://i.ormos.uk/27/ab/27ab315f315426652d8932be707f02461c1801e8026ae6064b0ab67de2a10e80.png)
 
 Tricky Terrain
 
  
 
-![Graveyard Overdrive](https://media.wizards.com/2024/images/daily/en_GG2uOfhp36St.png)
+![Graveyard Overdrive](https://i.ormos.uk/c8/9d/c89da24fb32f09d59d7bcf121afb4ad34ef1d1f3be5b7f7ccf0ec5a7a076b2e6.png)
 
 Graveyard Overdrive
 
-![Creative Energy](https://media.wizards.com/2024/images/daily/en_SgH0VEx6p2tx.png)
+![Creative Energy](https://i.ormos.uk/cd/2c/cd2c15723d2cea03a42d6a227549002b768ad304072b099fc7689ea45aeb81c3.png)
 
 Creative Energy
 
  
 
-![Eldrazi Incursion](https://media.wizards.com/2024/images/daily/en_qDch4ZpOkWlz.png)
+![Eldrazi Incursion](https://i.ormos.uk/17/42/17423276e4fa82608efcc0a0979cb18b58862df52d957f0c82c494d57a74f699.png)
 
 Eldrazi Incursion
 
@@ -312,23 +312,23 @@ Each *Modern Horizons 3* Commander deck includes the following:
 
 *Modern Horizons 3* Collector's Edition Commander decks are everything the regular Commander decks offer but printed with an exclusive ripple foil treatment. With Booster Fun treatments on many cards and tokens similarly featuring ripple foil on one side, Collector's Edition Commander decks provide an eye-catching way to celebrate your favorite theme and level up your existing Commander deck.
 
-![Tricky Terrain Collector's Edition](https://media.wizards.com/2024/images/daily/P1e1PepHzfv8.png)
+![Tricky Terrain Collector's Edition](https://i.ormos.uk/9d/2b/9d2b2e370dbc1bf5f3b6e827bbf61bc39c5a7462e2a786acd8ae30fc14f4164c.png)
 
 Tricky Terrain Collector's Edition
 
  
 
-![Graveyard Overdrive Collector's Edition](https://media.wizards.com/2024/images/daily/tf4slCyo2NuH.png)
+![Graveyard Overdrive Collector's Edition](https://i.ormos.uk/40/f4/40f4954455d314268c8f05b34fae59bb830657938ad317208e8619f55fc1d968.png)
 
 Graveyard Overdrive Collector's Edition
 
-![Creative Energy Collector's Edition](https://media.wizards.com/2024/images/daily/WmS1MBIDxhWt.png)
+![Creative Energy Collector's Edition](https://i.ormos.uk/83/f2/83f25dab9a4b7fe3b2e8e27f6b1cab981f8290d90f195c5b684c07dc67d4a9d0.png)
 
 Creative Energy Collector's Edition
 
  
 
-![Eldrazi Incursion Collector's Edition](https://media.wizards.com/2024/images/daily/8cpKxCYlGD6Y.png)
+![Eldrazi Incursion Collector's Edition](https://i.ormos.uk/9f/8f/9f8f16dae68629f4eab1d7580d1690cc6face1e2bb68cd33bdc78636b80c1f75.png)
 
 Eldrazi Incursion Collector's Edition
 
@@ -351,7 +351,7 @@ The *Modern Horizons 3* Prerelease Pack includes a bundle of Play Boosters and a
 
 You can pre-register to be among the first to open *Modern Horizons 3* products at a [Prerelease event near you](https://web.archive.org/web/20240521000000/https://locator.wizards.com/).
 
-![Modern Horizons 3 Prerelease Pack](https://media.wizards.com/2024/images/daily/en_zGsLzq6sEE5k.png)
+![Modern Horizons 3 Prerelease Pack](https://i.ormos.uk/fe/f7/fef711c5570c86b0f80bf3afdc6d0eecdb9ff30c735a3d19cc7fc89b1bb2e0e1.png)
 
 *Modern Horizons 3* Prerelease Pack
 
@@ -367,7 +367,7 @@ Each *Modern Horizons 3* Prerelease Pack includes the following:
 
 *Modern Horizons 3* Bundles can complement—or start—any *Magic* collection. With Play Boosters, basic lands (including traditional foil versions), a promo card, a box to store it all, and more, the Bundle is a convenient way to explore *Modern Horizons 3* that any fan will appreciate.
 
-![Modern Horizons 3 Bundle](https://media.wizards.com/2024/images/daily/en_Dk3GANLd3jh7.png)
+![Modern Horizons 3 Bundle](https://i.ormos.uk/11/fb/11fb1b6255acd6aa138f5add3747e317bf99403a32e4bf19ae0f2a5829f03a2b.png)
 
 *Modern Horizons 3* Bundle
 
@@ -385,7 +385,7 @@ Each *Modern Horizons 3* Bundle includes the following:
 
 *Modern Horizons 3* Bundle: Gift Edition supercharges the Bundle with a variation of the oversized spindown life counter and new artwork for the card-storage box, plus it adds a Collector Booster packed with shiny foils and collectible cards. It's the perfect gift for the fan of *Magic* who has it all, and why we call it "Gift Edition."
 
-![Modern Horizons 3 Bundle: Gift Edition](https://media.wizards.com/2024/images/daily/HU001GoKsaSm.png)
+![Modern Horizons 3 Bundle: Gift Edition](https://i.ormos.uk/3f/7f/3f7fab846048ff3fdb782866909b2c6bab767ed550d6475635e16483aa45134d.png)
 
 *Modern Horizons 3* Bundle: Gift Edition
 
@@ -406,6 +406,6 @@ Take a look at the traditional foil Powerbalance promo from the *Modern Horizons
 
 * * *
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20240521000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/gRzlDraNz) 
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20240521000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/gRzlDraNz)
 
 Uncover more about *Modern Horizons 3* through the Eldrazi story arcs on [DailyMTG.com](https://dailymtg.com/), which feature cards, characters, and stories from the set. You can also preorder *Modern Horizons 3* products now from your [local game store](https://web.archive.org/web/20240521000000/https://locator.wizards.com/), online retailers like [Amazon](https://gtly.to/gRzlDraNz), and elsewhere *Magic* is sold.

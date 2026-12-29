@@ -150,7 +150,7 @@ Learn more about Grand Prix Mexico City's Top 8 competitors by taking a look thr
 
 ### Marcio Carvalho
 
-![](http://media.wizards.com/2016/events/gpmex16/t8_carvalho.jpg)
+![](https://i.ormos.uk/6e/96/6e96be5942548f67fdafd29b14df53f177c7972d2b1e101ef0aa06a82bf5f232.jpg)
 
 **Hometown:** Lisbon, Portugal  
 **Age:** 30  

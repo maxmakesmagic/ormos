@@ -96,7 +96,7 @@ Nostalgia rippled through her, taking the air right out of her lungs.
 
 Annie picked up the weapon, running her fingers over the familiar metal frame, and slung the strap over her shoulder. With two fingers, she whistled across the flat fields. The wind would carry the sound far—but it was magic that would make sure it reached her friend.
 
-![](https://media.wizards.com/2024/images/daily/qk0tx3i96sjj.png) 
+![](https://i.ormos.uk/22/7f/227f206e0b5af9a177427297b243da71d4e47ad3ae9f0ad56e5d4c3d8b992689.png)
 
 Art by: [Caroline Gariba](https://web.archive.org/web/20240313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Caroline]+[Gariba]) 
 
@@ -325,7 +325,7 @@ Annie took one last look at the prison and followed Eriette and Kaervek back thr
 
 She hated to think what they'd do to each other as enemies—and with any luck, she'd never have to find out.
 
-![](https://media.wizards.com/2024/images/daily/fy0v11zyzan8.png) 
+![](https://i.ormos.uk/49/d4/49d471f018c0b00404cd73b374ae522d8cd29d73c59c5a50fb5c168ed7879cea.png)
 
 Art by: [Cristi Balanescu](https://web.archive.org/web/20240313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Cristi]+[Balanescu]) 
 
@@ -451,7 +451,7 @@ Oko looked over his shoulder and found his crew standing in wait. Vraska stepped
 
 Rakdos slammed into the earth beside Ral, wings spread wide and the desert sun blaring behind him. Recognition spread across Ral's face, but before he could say anything at all, Rakdos swung a boulder-size fist into the lightning mage and sent him skidding off into the dust.
 
-![](https://media.wizards.com/2024/images/daily/pqnfpq3eic8q.png) 
+![](https://i.ormos.uk/0d/41/0d4147dc772e29bb5cb64b67bc7322e43d21b936f6ec8034aaaabf1a8c4b3d14.png)
 
 Art by: [Victor Maury](https://web.archive.org/web/20240313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Victor]+[Maury]) 
 

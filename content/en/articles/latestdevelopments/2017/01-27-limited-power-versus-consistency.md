@@ -95,7 +95,7 @@ The more colors you run, the less consistent your deck will be by the nature of 
 
 While the average number of games you will win, in the abstract, tends to go down when you play more than two colors, that doesn't mean it is going to impact every draft the same. You may have such a high quality of cards in a third color that it is worth it, you may have incredibly strong mana fixing, or you could be in a situation where the draft went truly south and your best chance of pulling out any victories is to play the strongest cards available to you and hope your mana works out.
 
-![Daring Demolition](http://media.wizards.com/2017/images/daily/cardart_AER_Daring-Demolition.jpg)
+![Daring Demolition](https://i.ormos.uk/ad/57/ad574a730414baf731e2f6b5e3f15e3ae49d7db2db982ff37b78200d3681ba61.jpg)
 
 [Daring Demolition](https://web.archive.org/web/20170127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daring+Demolition) | Art by [Svetlin Velinov](https://web.archive.org/web/20170127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Svetlin+Velinov%22%5d)
 

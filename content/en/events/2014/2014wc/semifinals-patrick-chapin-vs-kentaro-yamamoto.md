@@ -60,7 +60,7 @@ Kentaro Yamamoto called the World Championship a "rare opportunity" that he was 
 
 Neither player could, or would, underestimate the other.
 
-![](http://media.wizards.com/2014/events/2014WC/sf_chapin_yamamoto.jpg)
+![](https://i.ormos.uk/b2/64/b2643fc900516025a95d4e460dae274a7b8e8e1fadd954d550eb56f75cda725c.jpg)
 
 *Hall of Famer Patrick Chapin knew that Kentaro Yamamoto was going to be a tough opponent to topple if he wanted another chance at the world championship title.* 
 
@@ -74,7 +74,7 @@ Yamamoto, however, brought the Standard deck he was most comfortable with. Sidis
 
 An early [Thoughtseize](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) ended with [Murderous Cut](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut) being cut from Yamamoto's hand in the first game, and Chapin used the knowledge of what laid ahead to plot his attack. [Courser of Kruphix](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) ran into [Sultai Charm](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Charm), and [Siege Rhino](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) refilled his life total at Yamamoto's expense.
 
-![](http://media.wizards.com/2014/events/2014WC/sf_yamamoto.jpg)
+![](https://i.ormos.uk/0a/d6/0ad61550450de0628e6f7e35278bdb971eeb1ca9ecf52eddc2449774f552e861.jpg)
 
 *Yamamoto's Sidisi Whip deck is a deadly engine when all of its gears are in place.* 
 
@@ -88,7 +88,7 @@ The third game put Chapin firmly in the driver's seat. Up two games, the onus wa
 
 This time, Yamamoto has the early [Thoughtseize](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) and chose Chapin's own [Thoughtseize](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) from double [Siege Rhino](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) and [Utter End](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Utter+End). Chapin drew a second [Thoughtseize](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) anyway and plucked [Disdainful Stroke](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disdainful+Stroke) from a hand full of non-land cards. Yamamoto was stuck on just two lands and [Sylvan Caryatid](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) in play, giving Chapin free reign to begin his [Siege Rhino](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) assault. The first one fell to [Hero's Downfall](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall), the second pulled Chapin ahead on life 23 to Yamamoto's 12.
 
-![](http://media.wizards.com/2014/events/2014WC/sf_chapin.jpg)
+![](https://i.ormos.uk/55/7c/557cf96143bd3e2fe4a4d4ae2dd960fb90c64c7912d8de833ecc38e5a1e0193b.jpg)
 
 *Confident in his deck choice, Chapin had his eyes locked on the World Championship trophy coming in to this week.* 
 

@@ -56,7 +56,7 @@ Heading into the final round of Day 1 each half of the tournament had seven unde
 
 # Akihiro Kashima vs. Zhang M Qiu
 
-![](http://media.wizards.com/2015/events/gpshi15/R9ZhangKashima.jpg)  
+![](https://i.ormos.uk/04/50/0450132139e04ef2748bbe74d040227bce88ec374e281a471e551f63016c5efe.jpg)\
 *Zhang M Qiu (left) and Akihiro Kashima (right)*
 
 In the deciding game Kashima looked way ahead thanks to [Wingmate Roc](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc), but Zhang made a bold play to race with an army from [Empty the Pits](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empty+the+Pits). Unfortunately for him, he missed his six-outer.
@@ -65,7 +65,7 @@ In the deciding game Kashima looked way ahead thanks to [Wingmate Roc](https://w
 
 # Masaki Hitomi vs. Sho Ishikawa
 
-![](http://media.wizards.com/2015/events/gpshi15/R9IshidaAkinaoIshikawaHitomi.jpg)  
+![](https://i.ormos.uk/0f/45/0f459144b12344c0b1be7893954cc331a8295caa00555e168b1f7642699e5253.jpg)\
 *In the foreground: Sho Ishikawa (left) and Masaki Hitomi (right)*
 
 It went to a third game, with Ishikawa pouring on the aggression. He had tricks to keep Hitomi on the back foot and took the match.
@@ -74,7 +74,7 @@ It went to a third game, with Ishikawa pouring on the aggression. He had tricks 
 
 # Hiroshi Ishida vs. Takao Akinao
 
-![](http://media.wizards.com/2015/events/gpshi15/R9IshidaAkinaoIshikawaHitomi.jpg)  
+![](https://i.ormos.uk/0f/45/0f459144b12344c0b1be7893954cc331a8295caa00555e168b1f7642699e5253.jpg)\
 *In the background: Hiroshi Ishida (left) and Takao Akinao (right)*
 
 This was all about Ishida’s mighty Master of the Hidden Way. It headlined a quick two-game sweep.
@@ -83,7 +83,7 @@ This was all about Ishida’s mighty Master of the Hidden Way. It headlined a qu
 
 # Hiroya Wada vs. Yuya Sugiyama
 
-![](http://media.wizards.com/2015/events/gpshi15/R9SugiyamaWada.jpg)  
+![](https://i.ormos.uk/46/a3/46a3e6607f9c98483e8d10d932b83fe66930d1bb9b6b85aab6ce2304bba49abb.jpg)\
 *Yuya Sugiyama (left) and Hiroya Wada (right)*
 
 Sugiyama was at 7-0-1 and looking to play the role of spoiler. Unfortunately for him, Sorin had Wada’s back and made an appearance early in both games. Wada made a bold play to close out the second game, sacrificing a ready attacker to give [Butcher of the Horde](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+the+Horde) haste. Sugiyama had no way to punish, and Wada took the match.
@@ -92,7 +92,7 @@ Sugiyama was at 7-0-1 and looking to play the role of spoiler. Unfortunately for
 
 # Youichi Nagami vs. Noboyuki Saegusa
 
-![](http://media.wizards.com/2015/events/gpshi15/R9SaegusaNagami.jpg)  
+![](https://i.ormos.uk/2a/aa/2aaa4d9c45a3dd0efbb4763094be8dba6890327f5619819ace7de08e633b9bf7.jpg)\
 *Noboyuki Saegusa (left) and Youichi Nagami (right)*
 
 This was the other spoiler match, Saegusa having earned himself a draw earlier in the tournament. Both were playing fairly grindy decks. Saegusa took the role of aggressor and snatched victory just as Nagami was wresting control of the game. He flipped up [Ruthless Ripper](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruthless+Ripper) for the last points, winning in style.
@@ -101,7 +101,7 @@ This was the other spoiler match, Saegusa having earned himself a draw earlier i
 
 # Hirofumi Tanahashi vs. Fumiya Matsumoto
 
-![](http://media.wizards.com/2015/events/gpshi15/R9MatsumotoTanahashi.jpg)  
+![](https://i.ormos.uk/3f/d5/3fd5c0f855cac17bad8b09ab11a9f086bc2f655a000ee78091a84d88755cb907.jpg)\
 *Fumiya Matsumoto (left) and Hirofumi Tanahashi (right)*
 
 Matsumoto impressed Hall of Famer Tsuyoshi Fujita with his disciplined play in this match. Catching his opponent off-guard with [Swift Kick](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swift+Kick) and never overcommitting to the board, he cruised to victory.
@@ -110,7 +110,7 @@ Matsumoto impressed Hall of Famer Tsuyoshi Fujita with his disciplined play in t
 
 # Akio Chiba vs. Ryota Takeuchi
 
-![](http://media.wizards.com/2015/events/gpshi15/R9TakeuchiChiba.jpg)  
+![](https://i.ormos.uk/85/1d/851d9ce532ec61e6486c0b5cc1c2d5b12103760d08e745cffa1444e74198ab6c.jpg)\
 *Ryota Takeuchi (left) and Akio Chiba (right)*
 
 Another grindy match that went to three games. In the decider, Takeuchi was taking heavy fire from [Alabaster Kirin](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alabaster+Kirin) with [Dragonscale Boon](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonscale+Boon) counters, but that was Chiba’s only creature. Takeuchi had a small army and played [Bitter Revelation](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitter+Revelation) to find an answer. He thought he’d found it in [Awaken the Bear](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awaken+the+Bear), but Chiba had been waiting on [Smite the Monstrous](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smite+the+Monstrous).
@@ -119,7 +119,7 @@ Another grindy match that went to three games. In the decider, Takeuchi was taki
 
 # Daisuke Ueda vs. Takashi Koyanagi
 
-![](http://media.wizards.com/2015/events/gpshi15/R9UedaKoyanagi.jpg)  
+![](https://i.ormos.uk/53/5a/535a20831c6b358af51c85bd868fcfc75726195e7d607ca2f2c3ee7fb5d53c1a.jpg)\
 *Daisuke Ueda (left) and Takashi Koyanagi (right)*
 
 Koyanagi won the first game thanks to a beatdown draw backed by [Ghostfire Blade](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire+Blade). He was a little slower off the blocks in the second, allowing Ueda to even the score. In the decider it was Ueda’s evasive creatures that let him win the race.

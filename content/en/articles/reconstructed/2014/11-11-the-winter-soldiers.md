@@ -73,7 +73,7 @@ This week, it's time to see how many soldier-based pop-culture references and pu
 
 Which deck? Oh yes. You absolutely read that right. *Soldiers.*
 
-![](http://media.wizards.com/2014/images/daily/cardart_assemblethelegion.jpg)
+![](https://i.ormos.uk/45/fc/45fcef8d852ab0560a527036c4e72c833c11814413d72e668f8aac5e1e1fe9f0.jpg)
 
 [Assemble the Legion](https://web.archive.org/web/20141111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assemble+the+Legion) | Art by [Eric Deschamps](https://web.archive.org/web/20141111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Eric%20Deschamps%22%5D)
 
@@ -224,7 +224,7 @@ I'm happy to stick with four here.
 
 **Ajani's Presence, Defiant Strike, Feat of Resistance, and Ranger's Guile** 
 
-![](http://media.wizards.com/2014/images/daily/rc20141111_4cards.jpg)
+![](https://i.ormos.uk/02/62/0262cc7b966ed87d939874c479f2e990386f814dd594e741aa795018011e9bac.jpg)
 
 With [Phalanx Leader](https://web.archive.org/web/20141111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phalanx+Leader) gone, suddenly the deck doesn't really need any of these cheap, middling tricks. It can focus on playing one stronger card instead a bunch of these cards.
 

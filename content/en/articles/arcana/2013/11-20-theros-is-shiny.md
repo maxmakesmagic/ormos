@@ -88,44 +88,44 @@ I posted on Twitter asking for a few ideas as to what to show you and got a slew
 
 First up: Heliod, God of the Sun. The #1 request was to see how the Nyx-ified border looked, so here is our first (but not only) example.
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1368_heliod.jpg) ![](http://media.wizards.com/images/magic/daily/arcana/arc1368_heliod_wup.jpg)  
+![](http://media.wizards.com/images/magic/daily/arcana/arc1368_heliod.jpg) ![](https://i.ormos.uk/e8/48/e848186dde2d6de357ec2d30e30a90681b4a56b3d51d6368baeda11de2a125be.jpg)\
  *(Click to change the view)* 
 
 i
 
 Next up is one of my favorite cards in *Theros* because, who doesn't love bacon? Curse of the Swine.
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1368_curse.jpg)![](http://media.wizards.com/images/magic/daily/arcana/arc1368_curse_wup.jpg)  
+![](http://media.wizards.com/images/magic/daily/arcana/arc1368_curse.jpg)![](https://i.ormos.uk/97/00/97000778d1b2fb38256dc09ce9c9e7d364be2e1947067770af61a0813cf8e532.jpg)\
 *(Click to change the view)*
 
 Now, this one is a Commander and I just love the flavor of a returned king commanding in the afterlife. Check out Tymaret, the Murder King:
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1368_tymaret.jpg)![](http://media.wizards.com/images/magic/daily/arcana/arc1368_tymaret_wup.jpg)  
+![](http://media.wizards.com/images/magic/daily/arcana/arc1368_tymaret.jpg)![](https://i.ormos.uk/73/3e/733e4fb7db12f8436d2f896eec7d9ea6f14ccc9016e9272b52ced021f24a5425.jpg)\
 *(Click to change the view)*
 
 And then we come to the next god we're looking at, Erebos, God of the Dead.
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1368_erebos.jpg)![](http://media.wizards.com/images/magic/daily/arcana/arc1368_erebos_wup.jpg)  
+![](http://media.wizards.com/images/magic/daily/arcana/arc1368_erebos.jpg)![](https://i.ormos.uk/62/95/6295083092e44009071e19b2be8854e1eacfb25eef3d0178836d2989f077a753.jpg)\
 *(Click to change the view)*
 
 I also wanted to show what an Nyx-ified Artifact looked like, so here is the Hammer of Purphoros.
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1368_hammer.jpg)![](http://media.wizards.com/images/magic/daily/arcana/arc1368_hammer_wup.jpg)  
+![](http://media.wizards.com/images/magic/daily/arcana/arc1368_hammer.jpg)![](https://i.ormos.uk/3b/83/3b83eb1c74d66783d22e020f9419c9ef2739a619b0dce848f4ee236e227fca47.jpg)\
 *(Click to change the view)*
 
 And then here is Artisan's Sorrow which jumped out to me because this entire goblet shines beautifully. Here's why!
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1368_artisan.jpg)![](http://media.wizards.com/images/magic/daily/arcana/arc1368_artisan_wup.jpg)  
+![](http://media.wizards.com/images/magic/daily/arcana/arc1368_artisan.jpg)![](https://i.ormos.uk/eb/63/eb635fccfbdf9d9e5e642d4d09de7163d4e5980c234b69109e27465b39660bc9.jpg)\
 *(Click to change the view)*
 
 And I don't think we can get away with doing this arcana without looking at Nykthos, Shrine to Nyx. I think this underlayer just simply shows how subtle a beautiful foil can be.
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1368_nykthos.jpg)![](http://media.wizards.com/images/magic/daily/arcana/arc1368_nykthos_wup.jpg)  
+![](http://media.wizards.com/images/magic/daily/arcana/arc1368_nykthos.jpg)![](https://i.ormos.uk/b9/ef/b9ef5c1cca462132720c4ff2ef83f266485d4ef643b4c424d6cbeead999b4c90.jpg)\
 *(Click to change the view)*
 
   
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

@@ -166,7 +166,7 @@ Cresting over the hill was row upon row of mercenaries. Their silver armor refle
 
 Kellan's forehead creased as his eyes darted around the space trying to understand what was happening. Akul didn't wait for an explanation; he unleashed a charge toward the first row of mercenaries, splintering a nearby building. The Sterling Company opened fire, and Hellspurs poured from the hills with their rifles and steel. Thunder and fire ripped the world apart around them.
 
-![](https://media.wizards.com/2024/images/daily/oi51t43mifol.png) 
+![](https://i.ormos.uk/49/fe/49fefd6aa039db31e2407b8b7e74915d19e9d096db30b5ddfa027a863c613d5e.png)
 
 Art by: [Xabi Gaztelua](https://web.archive.org/web/20240322000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Xabi]+[Gaztelua]) 
 
@@ -328,6 +328,6 @@ But Kellan didn't owe them anything. Not anymore.
 
 Kellan clasped his hand over Ral's. "I'm with you," he said, unflinching.
 
-![](https://media.wizards.com/2024/images/daily/505dm0a8y5bg.png) 
+![](https://i.ormos.uk/05/bf/05bf6f95211f5f2256daa23b501d028a4b04104743fee1d8b6279334d4e0812d.png)
 
 Art by: [Wylie Beckert](https://web.archive.org/web/20240322000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Wylie]+[Beckert])

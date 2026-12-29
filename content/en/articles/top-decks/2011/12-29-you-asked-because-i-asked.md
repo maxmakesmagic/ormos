@@ -104,7 +104,7 @@ Following are my responses to most of the questions I got. Enjoy!
 
   
 
-> ![](http://media.wizards.com/images/magic/daily/td/td156_01.jpg)
+> ![](https://i.ormos.uk/40/05/40053d8d527d630de55f26513c0fadeb26b19fc1a6cf8a2bb5b3403064e93219.jpg)
 > 
 > [wrongwaygoback](http://www.twitter.com/wrongwaygoback) Could / Should WotC have done more to kill CawBlade (i.e. ban the birds)?
 
@@ -112,13 +112,13 @@ I don't think so.
 
 Many players were pleasantly surprised to see Caw-Blade's rebooted viability despite losing what were supposed to be its two signature cards. Caw-Blade today doesn't seem to be blatantly overpowered (there is no free [Batterskull](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull) sequence), but it remains a very good deck. Even if it is (still) the most popular deck, Caw-Blade is just one of many playable decks, and I think recent National Championship results have borne out that it doesn't necessarily win every time at bat.
 
-> ![](http://media.wizards.com/images/magic/daily/td/td156_02.jpg)
+> ![](https://i.ormos.uk/95/fd/95fd7c9e1e2daf5c4f8ededbd9d9276c5ae58f7d2a13951ffe39bbd0f61b6be4.jpg)
 > 
 > [thenetbrew](http://www.twitter.com/thenetbrew) What makes the German RDW decks good v. the respective field we have currently? Specific cards or mechanics?
 
 For the benefit of players who haven't seen all of the [Germany Nationals](/en/events/2011/gernat11/helge-holds-a-full-nelson-on-germany) Top 8 decks, this is how that tournament's Day Three looked:
 
-![](http://media.wizards.com/images/magic/daily/td/td156_chart.jpg)  
+![](https://i.ormos.uk/40/85/40856025e3df1f43992d23f695409c3956a04e1a9e0d9a0849d02edc2843cac4.jpg)
 
 And this is the Nationals-winning deck list:
 
@@ -201,7 +201,7 @@ In terms of cards, I think [Hero of Oxid Ridge](https://web.archive.org/web/2011
 
 Finally you have the team of [Shrine of Burning Rage](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrine+of+Burning+Rage) (RDW's probable best card) and [Dismember](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember) (a super powerful and super flexible card that can be played by almost every deck). [Shrine of Burning Rage](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrine+of+Burning+Rage) is just going to kill an opponent who doesn't have a [Spellskite](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) on the battlefield... but sometimes you just use it to kill a [Kor Firewalker](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Firewalker). Between these two cards, the onetime "I win" two-drop becomes just "very good" instead of a second-turn game conclusion.
 
-> ![](http://media.wizards.com/images/magic/daily/td/td156_03.jpg)
+> ![](https://i.ormos.uk/2c/4f/2c4f12ab8ad4a8a56a35f710e66a625d3eb8ee49583a6af0fa31ddd7bf6e46f4.jpg)
 > 
 > [SaderMatt](http://www.twitter.com/SaderMatt) Can Mono-Red work with [Timely Reinforcements](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timely+Reinforcements) in Standard? Alternately, which M12 planeswalker is the best?
 
@@ -217,7 +217,7 @@ Core set planeswalkers tend to float in and out of best-ness; for example, at th
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+the+Firebrand"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Chandra%2C+the+Firebrand"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%2C+Primal+Hunter"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Garruk%2C+Primal+Hunter"></a></div></div></td></tr></tbody></table>
 
-> ![](http://media.wizards.com/images/magic/daily/td/td156_04.jpg)
+> ![](https://i.ormos.uk/fc/d4/fcd4086206e5d1a1a7f24df33b3a0bf880087bf6ddfc4190661a412b78726345.jpg)
 > 
 > [MemoryLapseGuy](http://www.twitter.com/MemoryLapseGuy) Why hasn't [Splinter Twin](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) taken over? It seems to be the most powerful think you can do, except for maybe Pyromancers.
 
@@ -312,13 +312,13 @@ Is "taking over" just rising into the position of "first among equals"? Because 
 
 3) [Dismember](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember) exists. [Dismember](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember) is played in almost every deck, and it is a superb tool against [Deceiver Exarch](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch).
 
-> ![](http://media.wizards.com/images/magic/daily/td/td156_05.jpg)
+> ![](https://i.ormos.uk/2d/df/2ddf8eb655af97c57cdd3fecc4a9210602328fffbefb38e2d8f2dab0cd4d5245.jpg)
 > 
 > [Smi77y](http://www.twitter.com/Smi77y) Since the bannings, Standard has infinite decks you can play. Were the banning successful?
 
 My opinion is that there were always lots of different decks you could play in Standard, even pre-bannings. The difference is that more people are actually embracing more different decks now than they previously were (which is different from whether or not you *could* reasonably play some of those decks... you could). For example [Valakut, the Molten Pinnacle](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle) has picked up hugely in terms of popularity since the bannings.
 
-![](http://media.wizards.com/images/magic/daily/td/td156_val.jpg)  
+![](https://i.ormos.uk/9f/f6/9ff6a865f65eee6dc7c6051f331d24d19997cdba60aa5e2adcfdcbbb67d847d6.jpg)
 
 That said, I think that in terms of metagaming possibilities, there is such a thing as "too much of a good thing" ... It is one thing to have maybe five known, mainstream, and heavily played decks (pretty healthy) and having twenty-plus viable, known decks. In the latter case it becomes really hard for a player to prepare for so many different things, which makes for a restrictive decision-making process (i.e. you will probably want to play an active, rather than reactive deck).
 
@@ -326,7 +326,7 @@ If the goal was to "kill Caw-Blade" (as @wrongwaygoback seems to think), they we
 
 If the goal was to increase player attendance—and I do think the overall popularity and health of the game has to be top of mind for decision makers—then they have definitely been successful!
 
-> ![](http://media.wizards.com/images/magic/daily/td/td156_06.jpg)
+> ![](https://i.ormos.uk/58/b7/58b748dd70d67f1a5eb7e4e55bc49a6147fe33d6633043a6764c869b257cf0bd.jpg)
 > 
 > [Rhythmik](http://www.twitter.com/Rhythmik) Do you think WotC went a bit overboard on the bannings for Modern, and why do you think Darksteel Citadel wasn't included?
 
@@ -342,7 +342,7 @@ Now [Æther Vial](https://web.archive.org/web/20111229000000/https://gatherer.wi
 
 The next question comes from Pro Tour Player of the Year frontrunner Owen Turtenwald:
 
-> ![](http://media.wizards.com/images/magic/daily/td/td156_07.jpg)
+> ![](https://i.ormos.uk/01/2a/012a68da15ac7f27d246f70a4e5b043bfcfeb3d81b0d6c2bb5f4bb1dec0dca40.jpg)
 > 
 > [OwenTweetenwald](http://www.twitter.com/OwenTweetenwald) What is the most powerful deck you have ever played in a tournament that featured [Livewire Lash](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Livewire+Lash)?
 
@@ -425,7 +425,7 @@ Though it is a combo deck, Green-Blue Infect allows you to leverage seldom-used 
 
 I finished 9-3, in a twenty-plus player tie for Top 32, though I finished outside of the money; so it was a respectable outing for the deck, even if the deck itself isn't something the average player will default-respect.
 
-> ![](http://media.wizards.com/images/magic/daily/td/td156_08.jpg)
+> ![](https://i.ormos.uk/2a/d4/2ad4941e0d97d7967127f43ee8f212a1fee890c61da32c1bd599eb7d62f687e0.jpg)
 > 
 > [OreoCorp](http://www.twitter.com/OreoCorp) For Philly (Modern), which is the best approach for builders \[...\] port known decks or start from zero?
 
@@ -468,7 +468,7 @@ These lists would include cards like:
 
 I would tend towards fast and efficient cards for this Pro Tour, but that first sense is by no means conclusive. I predict some good brewing is going to produce the best deck for Philadelphia. Who could have easily predicted [Treefolk Harbinger](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treefolk+Harbinger) would be a standout card of the Extended [Pro Tour Amsterdam](/en/events/2010/ptams10/rietzl-sweeps-to-victory-in-amsterdam)?
 
-> ![](http://media.wizards.com/images/magic/daily/td/td156_09.jpg)
+> ![](https://i.ormos.uk/f5/60/f560e5918ae202c4c782e8e4cbc51945535c4d2f0c6da2e2f8b10279cb977004.jpg)
 > 
 > [pedrojfajardo](http://www.twitter.com/pedrojfajardo) Why don't you make a best deck list or best decks you've seen in Magic history, or best cards in color or card type?
 
@@ -482,7 +482,7 @@ There are my snap-selections, by deck by format:
 > *   Legacy: Flash Hulk
 > *   Vintage: no clue... Probably [Slash Panther](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slash+Panther).dec
 
-> ![](http://media.wizards.com/images/magic/daily/td/td156_10.jpg)
+> ![](https://i.ormos.uk/84/b9/84b9e14818aef39d9196f2d13326dac53ad62a1a615f1b56f107902a73629990.jpg)
 > 
 > [rtassicker](http://www.twitter.com/rtassicker) Who was in your Top Ten for Patrick Chapin's deckbuilder articles?
 
@@ -524,7 +524,7 @@ Likewise I don't know how you have Brian Kibler on the list without his opposite
 
 Biggest miss on my ballot was probably Rob Dougherty (but at least Rob made it).
 
-> ![](http://media.wizards.com/images/magic/daily/td/td156_11.jpg)
+> ![](https://i.ormos.uk/2b/ee/2beeb9d173bd614c62db3ee703d274f6d2b4873caefd16591be5dc81aa5d73af.jpg)
 > 
 > [exknowswhy](http://www.twitter.com/exknowswhy) Does power level trump synergy? What cards have new life now that modern is a format?
 
@@ -538,7 +538,7 @@ I don't know if this is going to answer the second part of the question exactly 
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=%C3%86ther+Vial"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Stomping+Ground"></a></div></div></td></tr></tbody></table>
 
-> ![](http://media.wizards.com/images/magic/daily/td/td156_12.jpg)
+> ![](https://i.ormos.uk/98/e8/98e85b97e0ed6cfb298bf5caec1f121d1529a27dbf66a9074c02f2353aa41402.jpg)
 > 
 > [andrewoid](http://www.twitter.com/andrewoid) What Magic programs/websites do you consider when deck building? PC, iPad, mobile? What tech would help you the most?
 
@@ -550,7 +550,7 @@ I am pretty access-point-agnostic. I browse about 50% from my iPad, and I have w
 
 At this point in my life, I do basically all my testing and brewing on **Magic Online**.
 
-> ![](http://media.wizards.com/images/magic/daily/td/td156_13.jpg)
+> ![](https://i.ormos.uk/ea/01/ea01036b1237c59c6c04397ba1fa6f27c73155eac184f3cf9f832653397651b4.jpg)
 > 
 > [TheBG\_D](http://www.twitter.com/TheBG_D) Why do people keep trying to play [Phyrexian Obliterator](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Obliterator)? What would its \[mana cost\] have to be to see play in Standard right now?
 
@@ -570,7 +570,7 @@ What would make [Phyrexian Obliterator](https://web.archive.org/web/201112290000
 
 The problem isn't that it costs too much (it is actually probably undercosted at four mana), but that the archetype is can be played in does not compare favorably with what is out there. [Abyssal Persecutor](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abyssal+Persecutor) can be played in Blue-Black Control at the same converted mana cost; [Phyrexian Obliterator](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Obliterator) can pretty much only be played in a mono-black creature deck. Moreover, creatures in Standard are primarily controlled via [Into the Roil](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Roil), [Dismember](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember), and so forth. [Phyrexian Obliterator](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Obliterator)'s ability is much less relevant than it could theoretically be, and that has nothing to do with the text on the card itself.
 
-> ![](http://media.wizards.com/images/magic/daily/td/td156_14.jpg)
+> ![](https://i.ormos.uk/72/3f/723fc3054c842357bc242b89e694027e9bb8a73dcaf3fad196e20f48b44b0d1b.jpg)
 > 
 > [Alfrebaut](http://www.twitter.com/Alfrebaut) What do you think of the new Modern format? What decks are good? Is [Grove of the Burnwillows](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grove+of+the+Burnwillows) + [Punishing Fire](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Punishing+Fire) good again?
 
@@ -582,7 +582,7 @@ The problem isn't that it costs too much (it is actually probably undercosted at
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grove+of+the+Burnwillows"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Grove+of+the+Burnwillows"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Punishing+Fire"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Punishing+Fire"></a></div></div></td></tr></tbody></table>
 
-> ![](http://media.wizards.com/images/magic/daily/td/td156_16.jpg)
+> ![](https://i.ormos.uk/6f/7d/6f7de40ffd356901f9777abd13ff5ba8a649a313e8432f596520de8644709d01.jpg)
 > 
 > [JDDuPont](http://www.twitter.com/JDDuPont) What two blocks produced the best Standard format ever, in your opinion? (I was partial to Ravnica Block + Time Spiral Block).
 
@@ -592,13 +592,13 @@ I also liked *Ravnica* block + *Time Spiral* block, though I think I may have li
 
 I generally like formats with a lot of play, where even if there are really good, really *obviously* good, cards, you can play them in lots of different ways. [Keiga, the Tide Star](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keiga%2C+the+Tide+Star); [Giant Solifuge](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Solifuge); [Tarmogoyf](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf); [Lotus Cobra](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra); and [Spellskite](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) are all superb cards, and can all be played in lots and lots of different decks. I like those better than formats where the best cards (e.g. [Mistbind Clique](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique) or [Arcbound Ravager](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)) can only be played in one linear deck.
 
-> ![](http://media.wizards.com/images/magic/daily/td/td156_17.jpg)
+> ![](https://i.ormos.uk/b0/69/b06949e5bf5bb8b5bbf84c485bb2860dd6a58c87e1176e6a7a60697a24034a4b.jpg)
 > 
 > [modozahori](http://www.twitter.com/modozahori) Where does [Squadron Hawk](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk) rank in the best creatures of all time?
 
 I don't think [Squadron Hawk](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk) is Top 10. It has seen relatively little play in wider formats, whereas old buddy [Stoneforge Mystic](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) has had no such restrictions on its playability and pedigree. Perhaps Top 20?
 
-![](http://media.wizards.com/images/magic/daily/td/td156_hawk.jpg)  
+![](https://i.ormos.uk/02/bd/02bded7fd5b62a0f45003ac61bb9066a09b0a61e3fe4676bd4d69c79880b861d.jpg)
 
 > ![](https://i.ormos.uk/59/bd/59bd84f4c0e97937c96b77fd58110ca34cb28da1765fdb71c97d1c6cadcbcca1.jpg)
 > 

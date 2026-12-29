@@ -58,7 +58,7 @@ The latest is fourteenth-ranked Shahar Shenhar, the young (but not youngest!) Wo
 
 Kentaro Yamamoto hasn't been a World Champion, or represented his country on a national team. However, the Top 8 contender from Pro Tour *Theros* has delivered a standout season leading up to this year's show. As one of the several players invited as a top Pro Points earners at large, Yamamoto had the additional benefit of testing with former World Champion, the ninth-ranked Yuuya Watanabe, and the top Pro Points from Japan qualified twenty-fifth-ranked Yuuki Ichikawa. Japan, if you weren't aware, has produced the greatest number of World Champions in the game.
 
-![](http://media.wizards.com/2014/events/2014WC/r9_shenhar_yamamoto.jpg)
+![](https://i.ormos.uk/f2/e4/f2e4023f457c04e04553ae763eb9fccc49e764de27df32859dfa5b3bcaac5827.jpg)
 
 *Fourteenth-ranked Shahar Shenhar was poised at supercharging his race to a second World Championship title. Yamamoto, however, has quietly proven his mastery of the game, and won't let the young champion stand in his pursuit of a win.* 
 
@@ -80,7 +80,7 @@ Experience was something Yamamoto brought for Limited. "I was confident for draf
 
 [Mardu Hateblade](https://web.archive.org/web/20141203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Hateblade) let the way for Shenhar, which was effective early on at holding back Yamamoto's [Jeskai Elder](https://web.archive.org/web/20141203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Elder). Two morphs joined the Japanese player's side as Shenhar had no other play through his fourth turn. [Singing Bell Strike](https://web.archive.org/web/20141203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Singing+Bell+Strike) cleared the way for Yamamoto to pile in, though Shenhar had a face-up [Canyon Lurkers](https://web.archive.org/web/20141203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canyon+Lurkers) for five mana.
 
-![](http://media.wizards.com/2014/events/2014WC/r9_yamamoto.jpg)
+![](https://i.ormos.uk/45/31/4531c336aba77c9bd951a3ac1eae0b3d14990e26c79615fca484318498de7f81.jpg)
 
 *Yamamoto's blue-green deck splashing a [Temur Charm](https://web.archive.org/web/20141203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Charm) has the capability of coming out very fast, thanks in no small part to his consistent mana.* 
 
@@ -90,7 +90,7 @@ Yamamoto calculated his next attack, using a second copy of [Incremental Growth]
 
 In the second game Shenhar played first, but missed his second and third land drops. However, Yamamoto couldn't capitalize early as he didn't have another play until turn five: [Singing Bell Strike](https://web.archive.org/web/20141203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Singing+Bell+Strike) for Shenhar's [Seeker of the Way](https://web.archive.org/web/20141203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way). A morph added to Yamamoto's side as the second mana let Shenhar cast another creature, [Chief of the Edge](https://web.archive.org/web/20141203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chief+of+the+Edge).
 
-![](http://media.wizards.com/2014/events/2014WC/r9_shenhar.jpg)
+![](https://i.ormos.uk/8e/79/8e79b8bb73ee931d61858412a571c9e069ffaa007d2e6735cbcc3229aaa0c118.jpg)
 
 *Shenhar's Mardu deck packs a punch, but like most decks, still needs these things called lands to operate.* 
 

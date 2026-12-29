@@ -106,7 +106,7 @@ Much of the value I get out of taking a [Loyal Cathar](https://web.archive.org/w
 
 Aggressive white decks are great in *Dark Ascension/Innistrad* Booster Draft as long as you aren't fighting tooth and nail with your neighbors for them.
 
-![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li185_loyal1.jpg)![](http://media.wizards.com/images/magic/daily/li/li185_loyal2.jpg)
+![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li185_loyal1.jpg)![](https://i.ormos.uk/f3/b4/f3b4f63ff68d3d128403b00b9a0372dd8da11eb7af083e2a2ed5971d358e69b9.jpg)
 
 [Loyal Cathar](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loyal+Cathar) and [Unhallowed Cathar](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unhallowed+Cathar) | Art by [Ryan Panacoast](https://web.archive.org/web/20120306000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Ryan+Panacoast%22%5D)
 
@@ -141,7 +141,7 @@ So while it's a good sign to get passed a [Loyal Cathar](https://web.archive.org
 
 If you see the player to your right first-picked a [Loyal Cathar](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loyal+Cathar), you should do everything in your power to stay out of white. Similarly, if you see either of your immediate neighbors first-picking a [Huntmaster of the Fells](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells), then you shouldn't take that [Immerwolf](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Immerwolf) that's in your pack (even if you do love drafting Werewolves).
 
-![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li185_hunt1.jpg)![](http://media.wizards.com/images/magic/daily/li/li185_hunt2.jpg)
+![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li185_hunt1.jpg)![](https://i.ormos.uk/49/83/4983a4a388ec04f1f4eeb3cfd25885d13ada616e3bbe7fad4a377f2c81601426.jpg)
 
 [Huntmaster of the Fells](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells) and [Ravager of the Fells](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravager+of+the+Fells) | Art by [Chris Rahn](https://web.archive.org/web/20120306000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Chris+Rahn%22%5D)
 
@@ -161,7 +161,7 @@ And if you notice the player to your right taking a [Soul Seizer](https://web.ar
 
 When you first-pick a [Loyal Cathar](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loyal+Cathar), a [Huntmaster of the Fells](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells), or a [Soul Seizer](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Seizer), you send a strong, immediately apparent signal to everyone at the table. This strong signal will (usually) create a friendly environment from which you can draft your deck, as your neighbors will want to do what they can to avoid fighting with you over colors.
 
-![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li185_soul1.jpg)![](http://media.wizards.com/images/magic/daily/li/li185_soul2.jpg)
+![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li185_soul1.jpg)![](https://i.ormos.uk/6f/86/6f863ec1f02251c91092adfb2d9bdb92f1b157f5dfa0fda504c641e97e592a3d.jpg)
 
 [Soul Seizer](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Seizer) and [Ghastly Haunting](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghastly+Haunting) | Art by [Lucas Graciano](https://web.archive.org/web/20120306000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Lucas+Graciano%22%5D)
 

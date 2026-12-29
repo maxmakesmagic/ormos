@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/Phoenix404_Team.jpg)
+![](https://i.ormos.uk/8b/26/8b266fcbe81e5a187ac4a833bba9a413efe3caccd742813e9daf48a071851562.jpg)
 
 Phoenix: 404 represents an all-German *Magic* squad featuring multiple first-timers alongside longtime competitor Florian Koch as they seek to make their mark on the Pro Tour.
 

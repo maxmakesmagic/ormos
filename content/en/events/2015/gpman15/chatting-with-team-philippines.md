@@ -54,12 +54,12 @@ render_recovery: []
 ---
 Team Philippines surprised the world by placing in the Top 8 of the first ever World *Magic* Cup. This meant that Asia Pacific had two shots to become the World *Magic* Cup Champions. Even though it was Team Chinese Taipei who got there in the end, this proved to the world that the Filipinos were not be underestimated.
 
-![](http://media.wizards.com/2014/events/gpman15/WMC2012.jpg)  
+![](https://i.ormos.uk/19/2c/192c8becbfd9d5084e11cedac8941ebfd55779e19237a1aff00f698dae600641.jpg)\
  *Team Philippines - World* Magic *Cup 2012 Top 8: (from left to right) Zax Ozaki, Jeremy Bryan Domocmat, Andrew Cantillana, and Gerald Camangon (Captain).* 
 
 The captain this year was Jason Ascalon, leading his teammates to Nice. They did not achieve as good a result as they hoped but all of them had a great time in Nice. "We visited the French Riveria, and also the Christmas Carnival next to the Ferris Wheel. The weather was great compared to what we experienced in Paris and it was a great trip regardless of our placing."
 
-![](http://media.wizards.com/2014/events/gpman15/Team-2014.jpg)  
+![](https://i.ormos.uk/75/54/7554ce73b9d8cf00c77fde48d1bad92d36628f7c9a4452c2810d8ee40f9824cf.jpg)\
  *Team Philippines - World *Magic* Cup 2014: (from left to right) Mikhail Red, Philip Rama III, and Nikki Jimenez. Jason Ascalon (Captain) absent.* 
 
 The community in the Philippines is huge and to even win a World *Magic* Cup Qualifier was a feat in itself. I was told that even the Pro Tour Qualifiers that are a 4-hour drive from Manila would hit 150 – 200 attendees and Grand Prix Trials in Manila could balloon to 300 to 400 players. It was no surprise that when you throw in a Promo [Geist of Saint Traft](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft), the World *Magic* Cup Qualifiers become the biggest in the world.

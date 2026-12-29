@@ -193,7 +193,7 @@ render_recovery:
 ---
 Last week [here on Top Decks](/en/articles/top-decks/2012/05-03-the-geists-of-christmas-past-and-present), we looked at some of the existing archetypes of the *Innistrad*-*Dark Ascension* two-thirds iteration of *Innistrad* Block... the so-called "Geists of Christmas Past and Present."
 
-![](http://media.wizards.com/images/magic/daily/td/td194_shi.jpg) 
+![](https://i.ormos.uk/e1/a0/e1a05b52b1d7f9155ea431e7d44b702f02d30a6e48b2759fda2916e1c1ee6def.jpg)
 
 Shimmering Grotto | Art by [Cliff Childs](https://web.archive.org/web/20120510000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Cliff+Childs%22])
 
@@ -318,7 +318,7 @@ I think Abundant Growth might quietly prove itself one of the best cards in *Ava
 
 Here is a card that is *also* both cheap and unspectacular. And even more certainly than Abundant Growth, Pillar of Flame will prove a very important tool this weekend.
 
-![](http://media.wizards.com/images/magic/daily/td/td194_pil.jpg) 
+![](https://i.ormos.uk/b0/ae/b0ae38e817b77f13c13c146533f6e5e53c7ce37cdc64330ec3389956c1aca33a.jpg)
 
 Pillar of Flame | Art by [Karl Kopinski](https://web.archive.org/web/20120510000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Karl+Kopinski%22])
 
@@ -523,7 +523,7 @@ That said...
 
 ...seems like quite the fixer. It isn't obviously powerful the way a [Signet](https://web.archive.org/web/20120510000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&name=+[Signet]) or Everflowing Chalice is, but even at its higher mana cost, Vessel of Endless Rest does good work. For one, it fixes the mana for a deck with—again—![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif), ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif), and ![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif) all in a base-green deck.
 
-![](http://media.wizards.com/images/magic/daily/td/td194_ves.jpg) 
+![](https://i.ormos.uk/7b/33/7b331f91ae414e8a78cc71e7ba1eab57db1afec0106e15663ac59b264361344a.jpg)
 
 Vessel of Endless Rest | Art by [John Avon](https://web.archive.org/web/20120510000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22John+Avon%22])
 
@@ -704,7 +704,7 @@ This creature looked a bit cumbersome to me, in the sense of a creature at least
 
 One advantage you might not have considered is that there isn't an overabundance of instant-speed removal that can take out a 4/4 in *Innistrad* Block. Sure there *are* cards... a morbid Tragic Slip or Brimstone Volley can do it, but those need some setup; Victim of Night and some other black spells can clip its wings, but the reality is that much of the quality removal—Liliana of the Veil, Terminus, and even Tamiyo if you want to think of her that way—can't really aim at an Archwing Dragon.
 
-![](http://media.wizards.com/images/magic/daily/td/td194_arc.jpg) 
+![](https://i.ormos.uk/c5/b4/c5b42137a67f845279389e6337b470d2352e424dbe758b02bd7c2cbc42bc69f9.jpg)
 
 Archwing Dragon | Art by [Daarken](https://web.archive.org/web/20120510000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Daarken%22])
 

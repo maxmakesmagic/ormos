@@ -69,7 +69,7 @@ render_recovery:
 ---
 Welcome back to Perilous Research, DailyMTG.com's exclusive *Magic Online* column. For the last few weeks, we've been focusing on Modern in preparation for Pro Tour *Fate Reforged*. Today, I'd like to take a look at Standard now that *Fate Reforged* is a part of the metagame. The current Standard metagame is super diverse and there's still a ton of room for improvement in all the decks. Today, I'd like to discuss the rise of red strategies in the current Standard format.
 
-![](http://media.wizards.com/2015/images/daily/cardart_FlamerushRider.jpg)
+![](https://i.ormos.uk/a3/e5/a3e5e7dfee26e0a55c576bcceec8cac426bac1d8918cfa5982e735e07f45fc3d.jpg)
 
 [Flamerush Rider](https://web.archive.org/web/20150212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamerush+Rider) | Art by [Min Yum](https://web.archive.org/web/20150212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Min%20Yum%22%5D)
 

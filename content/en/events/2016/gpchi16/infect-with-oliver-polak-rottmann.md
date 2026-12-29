@@ -61,17 +61,17 @@ render_recovery:
 ---
 Six months ago, Oliver Polak-Rottmann played Infect at Grand Prix Prague 2016 and maintains that he fell in love with the deck ever since. A few hours later, sixteen-year-old Clay Spicklemire took down [Grand Prix Columbus 2016](/en/articles/event-coverage/undated/grand-prix-columbus-2016) with the very same archetype. The story of him dealing 22 trample damage with [Noble Hierarch](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch) to steal the title against Joe Lossett is one that will be forever remembered within the Legacy community.
 
-![](http://media.wizards.com/2016/events/gpchi16/gpRDAM16_D1_InfectGPColumbus.jpg)  
+![](https://i.ormos.uk/7c/ee/7cee0b24b3a8e78c19d55798893926c85fd9b7e6374eb99b23b862c181eb073d.jpg)\
 *Clay Spicklemire, Grand Prix Columbus 2016 Champion*
 
 Last week, at the [2016 World Magic Cup](https://web.archive.org/web/20171031053339/https://magic.wizards.com/en/events/coverage/2016WMC), Polak-Rottmann also brought Infect to the Team Unified Modern rounds as the captain of Team Austria and piloted it to a cash finish. In addition, the 2016 World Magic Cup was won by Team Greece and one of the top moments of the event features a turn-two kill in the finals, with Infect no less!
 
-![](http://media.wizards.com/2016/events/2016wmc/m_2016wmc_greecewinners.jpg)  
+![](https://i.ormos.uk/60/e6/60e6c7e386aaaf3300148818d126bcbf4d35b9c551c96e649061f30b6aafc4fd.jpg)\
 *Team Greece, 2016 World Magic Cup Champions*
 
 Well, that's definitely what Polak-Rottmann came here to do. In addition to four Grand Prix Top 8s, the [Grand Prix Utrecht](/en/articles/event-coverage/undated/grand-prix-utrecht-2014-coverage-events) champion certainly doesn't mind another victory. Showing up with a modified 75 in anticipation of the metagame, he shared with me that he expected Miracles, Eldrazi, Storm, Shardless Sultai and Blue-Red Delver to be the five most popular decks of the weekend.
 
-![](http://media.wizards.com/2016/events/gpchi16/gpRDAM16_D1_InfectOliverPolakRottman.jpg)  
+![](https://i.ormos.uk/b2/bb/b2bb9cc5a9f6228271ad63f41588105008e8ef0625450887ff66bc9eb7235f90.jpg)\
 *Oliver Polak-Rottmann, Grand Prix Chiba Champion???*
 
 “There is sure to be a lot of Miracles in the format and Infect is slightly favored in that matchup. Infect is also generally very good against Shardless Sultai because the only way they can kill [Inkmoth Nexus](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) is [Wasteland](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland) because their removal spell of choice is [Abrupt Decay](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay). As for the other matchups, it is about even and it boils down a lot to the die roll, the sideboarded games as well as play skill.”

@@ -74,7 +74,7 @@ I am hooked.
 
 Back in 1996, I never would have guessed that *Magic* would still be a light in my life more than 20 years later. But here we are, and the wonderful characters and worlds that evolved from those early stories are a bit part of why *Magic* means so much to me.
 
-![](http://media.wizards.com/2017/images/daily/cardart_C15_Urzas-Rage.jpg)
+![](https://i.ormos.uk/4f/ab/4fab96a740d9a11dbde475a64da5363158b1cdfc343c86a6b3d539ccc77b4738.jpg)
 
 [Urza's Rage](https://web.archive.org/web/20170213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage) | Art by [Jim Murray](https://web.archive.org/web/20170213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jim+Murray%22%5d)
 

@@ -105,7 +105,7 @@ Starting with *Innistrad: Midnight Hunt*, we've been including several Commander
 *   2 Wildcards of any rarity
 *   1 Token, ad, or punch-out counter card, or a card from *The List*
 
-![Set Booster graphic](https://media.wizards.com/2022/images/daily/en_MwuS1gv5D0.jpg)
+![Set Booster graphic](https://i.ormos.uk/57/08/57088722f416b65f8421c132be107aa4772f2b2e668f1c4b11f22d11b7fe4dd1.jpg)
 
 Set Boosters are available individually and in displays of 30 boosters (plus displays of ten boosters only in Japanese language). Each 30-booster display contains a traditional foil Box Topper card: Gala Greeters. The art and language of Box Topper Gala Greeters always matches the language of the display. The art for each Box Topper card is unique artwork celebrating the regional culture for its language—and our international marketing teams were very helpful in working on the concepts for each card.
 
@@ -127,7 +127,7 @@ Draft Boosters are perfect for the classic Draft or Sealed *Magic* experience. T
 *   1 Basic land, featuring a metropolis basic land in 33% of Draft Boosters
 *   1 Token, ad, or counter punch-out card
 
-![Draft Booster graphic](https://media.wizards.com/2022/images/daily/en_LLF9aEi0e8.jpg)
+![Draft Booster graphic](https://i.ormos.uk/74/14/74144da308d5250161c67b32e8a5da464aa9cb6424ee2d2758833c25ae7a6387.jpg)
 
 You can purchase Draft Boosters individually and in displays of 36 boosters. As with Set Boosters, each 36-booster display contains a Gala Greeters Box Topper, with art and language of the Gala Greeters matching the language of the display.
 
@@ -153,7 +153,7 @@ Each *Streets of New Capenna* Collector Booster contains:
 *   4 Traditional foil commons
 *   1 Traditional foil double-sided token
 
-![Collector Booster graphic](https://media.wizards.com/2022/images/daily/en_j72bTwe37w.jpg)
+![Collector Booster graphic](https://i.ormos.uk/6e/d1/6ed14bba96658d0ab145f7eb45aef4be1e028fc361bef6e04ad3a87f59b330e5.jpg)
 
 Collector Boosters are available individually and in displays containing twelve boosters. As with Set and Draft Boosters, each Collector Booster display contains a Gala Greeters Box Topper, with art and language of the Gala Greeters matching the language of the display.
 
@@ -174,13 +174,13 @@ Most *Streets of New Capenna* Commander decks contain a Collector Booster Sample
 
 # Theme Boosters
 
-![SNC Theme Boosters](https://media.wizards.com/2022/images/daily/en_Nj29Uy6Cx1_Theme_Boosters.png)
+![SNC Theme Boosters](https://i.ormos.uk/7f/d9/7fd9df584ce4cb2d8b0b861d07ad1a27ef58e064a1a67af2dcf3cee22396a073.png)
 
 Each family also has their own Theme Booster. Theme Boosters are a great way to add a few new cards to your deck—pick your favorite family and get a booster full of cards in their colors. Each Theme Booster contains one to two rares and/or mythic rares, and 33–34 commons and uncommons.
 
 # Prerelease Pack
 
-![SNC Prerelease Pack](https://media.wizards.com/2022/images/daily/en_Nj29Uy6Cx1_Prerelease.png)
+![SNC Prerelease Pack](https://i.ormos.uk/4a/bf/4abf7e85b0bc6ae48b019bb80a783e3cce3b3ad425b78db7ded590acb8c0a6f9.png)
 
 Your first chance to play *Streets of New Capenna* is during [Prerelease events taking place April 22–28 at your local game store](https://web.archive.org/web/20220407000000/https://locator.wizards.com/). At each Prerelease, you'll join a family, get their themed Prerelease Pack, then build a deck from the cards inside.
 
@@ -194,7 +194,7 @@ Each Prerelease Pack contains:
 
 # Bundle
 
-![SNC Bundle](https://media.wizards.com/2022/images/daily/en_Nj29Uy6Cx1_Bundle.png)
+![SNC Bundle](https://i.ormos.uk/96/44/96443a85aacfea16373fb0656c885e759f2d2b6fd94bcb0725aaa6506169cc25.png)
 
 Each Bundle contains eight Set Boosters and a great box to store them in, plus more goodies:
 

@@ -153,7 +153,7 @@ render_recovery:
 ---
 Welcome back to the Lab, from wherever you came from today, be it a former cyber setting or the crisp outside world. If the latter, I have some slight inquiries: What's it like there, and how often do you hallucinate? It's all in my head of course, but lately, when I walk around places I can see a faint blue mist, slithering around obscure corners or just hanging midair, blurring in and out. Could just be the climate lately, I suppose. Cloudy with a chance of lunacy.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl182_lost.jpg) 
+![](https://i.ormos.uk/67/e8/67e83aa33c727518e580105271ee28904bb5173ccbe7284fa24ae5dec68e868d.jpg)
 
   
 
@@ -167,7 +167,7 @@ Oh, what's with today's title? I couldn't think of one, so I went with "Sardonic
 
 Lots of cards in *Dark Ascension* strike me as interesting to build around. Some of these cards smile knowingly at me from the screen. Others burst through the e-particles and shake me by the shoulders. Still others inspire me to take a sudden action, like pump a fist or giggle.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl182_curse.jpg) 
+![](https://i.ormos.uk/97/75/977575353c7955db2a4b8cb09d1b847bf1528f1c9763e1e5f29c8b6a5bbc422c.jpg)
 
 Curse of Misfortunes | Art by [Terese Nielson](https://web.archive.org/web/20120216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Terese+Nielson%22])
 
@@ -245,7 +245,7 @@ Brainspoil finds helpful things, and Paradox Haze is for funzies. Just clearing 
 
 Alright, the next card I want to examine is Feed the Pack, a fun Wolf-making enchantment. I've had a couple of emails concerning this card, and I definitely want to address the ridiculous potential quantity of Wolf tokens that can be made with it.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl182_pack.jpg) 
+![](https://i.ormos.uk/ed/d2/edd2835b4c583afc0a19a1ec1d8f8c897f565bded8d79a51549380bf74c2eb0d.jpg)
 
 Feed the Pack | Art by [Steve Prescott](https://web.archive.org/web/20120216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Steve+Prescott%22])
 
@@ -372,13 +372,13 @@ Mark used various blue methods of giving away the Tree, and of course Beast With
 
 Proceeding directly away from Tree of Redemption, the wandering planeswalker stumbles onto the Helvault, that mysterious lynchpin of Innistrad's storyline. Seriously, [the art confirms their close proximity](/en/articles/arcana/2012/01-31-glimpsing-the-helvault). So I suppose I should cap off today's article with a look at this legendary exiling machine.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl182_helvault.jpg) 
+![](https://i.ormos.uk/13/a7/13a75f7c66a03b23fea8ea7e6cb97e174a9a2114f954b402e10a9a6ad5dd8273.jpg)
 
 Helvault | Art by [Jaime Jones](https://web.archive.org/web/20120216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Jaime+Jones%22])
 
 With enough mana, a single Helvault can take over a game, storing creatures from all loyalties in its silver depths. Silver Myr and Everflowing Chalice give the deck a mana boost to reach the magic number seven, which turns the Helvault onto full power. Even at middling power, the Helvault can still wreak havoc. If I take control of my opponent's creatures, I have the option of storing them in the Helvault for only one mana. To repeatedly steal, I turned to Vedalken Shackles and Beguiler of Wills (who makes her Lab debut in style).
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl182_3card.jpg) 
+![](https://i.ormos.uk/15/05/1505a861656001e3b0ec1de864eb9d63404f37a48bddc38db0adf7f14a4eae60.jpg)
 
   
 

@@ -84,7 +84,7 @@ No one is more aware of this than four-time Grand Prix Top 8 competitor Josh McC
 
 That's right, [Nissa's Renewal](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Renewal) has been spotted in Standard, and McClain was high on the card's importance in the deck.
 
-**![](http://media.wizards.com/2015/events/gpind15/GP_Indy_15_McClain.jpg)**  
+**![](https://i.ormos.uk/78/65/7865a80d0119c32e74a396280e37e60f8a5ed714992f9bdfb6e5e5d0d15fda71.jpg)**\
 *Josh McClain wasn't afraid to innovate, and he was still playing late in Day 1 hoping to translate it into a deep run.*
 
 “It sets you up to cast [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger) on the next turn, and the 7 life is actually really relevant against the aggressive decks and Jeskai,” McClain said. “The red decks are the worst matchup, but they haven't been quite as popular so I think this deck is actually really well-positioned right now.”

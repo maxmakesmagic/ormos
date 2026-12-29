@@ -63,7 +63,7 @@ With a Top 8 at Pro Tour *Dragons of Tarkir* last weekend and another at Pro Tou
 
 His most recent success in Brussels came with a green devotion deck featuring a splash of red for [Dragonlord Atarka](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka), however for this Grand Prix Stráský had switched decks and was now piloting Sidisi-Whip. Why the change? Why change a winning team?
 
-![](http://media.wizards.com/2015/events/gpkra15/gpkra15_dt-strasky.jpg)  
+![](https://i.ormos.uk/72/28/7228099512a309df8f64e1903c7bd341f68101453af3a48232ca1ea67b509b5e.jpg)\
 *Ondrej Strasky being interviewed by Riley Knight*
 
 "Actually, I wanted to play my Pro Tour deck," Stráský answered, "but I was asked by a friend of mine whether he could borrow it—mostly because Sidisi-Whip, the deck I'm running now, is really hard to play properly." Sidisi-Whip had been played by several other Czech players and teammates of Stráský's at the Pro Tour. Although their records then did vary, Stráský liked the deck and was happy to help his friend. "After last weekend, I don't care as much for my result at this event as I otherwise might have," the newly-minted Platinum-level pro admitted with a smile on his face. "I'm already qualified for everything."

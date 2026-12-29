@@ -74,7 +74,7 @@ To celebrate *From the Vault: Angels,* we have another handy-dandy Angel quiz! C
 9.   What is the only Angel that doesn't have flying and doesn't have a built-in way to gain flying?
 10.  An archangel is another specific type of angel. There are three cards that have "Archangel" in their name and are not creatures. Which cards are they?
 
-![](http://media.wizards.com/2015/images/daily/KObGBU7y9X.jpg)
+![](https://i.ormos.uk/4d/f4/4df43d3a116a34ac05d14d7b8425ed06c71d245f10fe8650e7b1498b9c1d7072.jpg)
 
 [Iridescent Angel](https://web.archive.org/web/20150820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iridescent+Angel) | Art by [Ryan Alexander Lee](https://web.archive.org/web/20150820000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Ryan+Alexander+Lee%22%5D)
 

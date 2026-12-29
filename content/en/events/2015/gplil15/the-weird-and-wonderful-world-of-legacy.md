@@ -62,19 +62,19 @@ That's the thing with a format as diverse as Legacy. It might look like wall-to-
 
 As I walked around, I grabbed a few snapshots of some of the more unusual decks.
 
-![](http://media.wizards.com/2015/events/gplil15/lil15_wonders-1.jpg)
+![](https://i.ormos.uk/6b/c0/6bc0d3fa71eab3fdf9186c6ee29b494f36a956667023aad87525c5f6380df086.jpg)
 
 Remember [Time Spiral](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Spiral)? Not the set—the card.
 
 At various times in *Magic*'s history [High Tide](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Tide), a deck based around an innocuous Fallen Empires instant, was a much-feared deck. It still lives on in Legacy. [High Tide](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Tide) to boost the mana production of Islands plus ways to untap and retap those islands (for example [Candelabra of Tawnos](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Candelabra+of+Tawnos), [Time Spiral](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Spiral)) is an old way to generate tons of mana.
 
-![](http://media.wizards.com/2015/events/gplil15/lil15_wonders-2.jpg)
+![](https://i.ormos.uk/57/b8/57b8da1efe7ca6c0fb19bd34c719db9b3c77cbd5c65d43e6e755996b491cb58b.jpg)
 
 I'm not sure what the Legacy Enchantress deck looks like, but a board of [Argothian Enchantress](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Argothian+Enchantress) followed by [Enchantress's Presence](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enchantress%27s+Presence) is usually an omen of bad things to come.
 
 In an early round I saw a deck that looked like Lands, except it was merrily attacking away with [Goblin Rabblemaster](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster). Not many Islands to [Choke](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Choke) there either.
 
-![](http://media.wizards.com/2015/events/gplil15/lil15_wonders-3.jpg)
+![](https://i.ormos.uk/4f/3a/4f3a8b13dd33199320289fe31fb8c11f12152d2acf34bbc9c2cc98d2c255be49.jpg)
 
 Later on I saw a more conventional interpretation of Goblins. I'm assuming the player had a fun game. [Warren Instigator](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warren+Instigator) putting [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker) onto the battlefield with [Goblin Ringleader](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Ringleader) and [Goblin Matron](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Matron) is all fun and games until the opponent gets buried in Goblins. (It's still fun and games for the Goblin player ...)
 

@@ -56,7 +56,7 @@ render_recovery: []
 
 This weekend, well-known Twitch streamer Kenji "NumotTheNummy" Egashira decided that giving his opponents ten poison counters was easier than dealing twenty damage. Egashira was a longtime [Splinter Twin](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) aficionado and fell out of the Modern loop after the deck's titular card was banned in January, but found his way back in when an Infect deck fell into his lap.
 
-![](http://media.wizards.com/2016/events/gpla16/gpLA16_Kenji-Egashira.jpg)  
+![](https://i.ormos.uk/1d/95/1d95f4d8e9cca4d1076a054997d584caaadb9ae1e940d11d46cfa40d349bab7d.jpg)\
 *Kenji "NumotTheNummy" Egashira*
 
 "My friend Robin Alberg collects four of every Modern staple, so I asked her if I could borrow a deck, and Infect didn't overlap with what she wanted to play," he says. "It was really a matter of convenience."
@@ -75,7 +75,7 @@ Huey felt that Zoo was a better choice for the weekend than some of the other ag
 
 Huey worked with her fiancé, Hall of Famer Eric Froehlich, to practice for the event and devise a sideboard plan, and she took a broader approach to sideboarding than Egashira.
 
-![](http://media.wizards.com/2016/events/gpla16/gpLA16_Athena-Huey.jpg)  
+![](https://i.ormos.uk/01/20/012045e93cfb64f05b46d06b1eebdaf8a1b1456f01c2b86b0d617a643cf130e8.jpg)\
 *Athena "Elantris" Huey*
 
 "It can be hard to make a sideboard guide for Modern, just because there are so many different decks in the format," she says. "You have to be flexible and focus on beating certain *types* of decks."
@@ -84,7 +84,7 @@ When it comes to beating opposing aggro decks, Huey concedes that there is a bit
 
 Seven-time Grand Prix Top 8'er Matt Nass came prepared with a brew that he thought was well-positioned in a field of aggro decks. While many Modern players sleeved up copies of [Nahiri, the Harbinger](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nahiri%2C+the+Harbinger) this weekend, Nass had two other Standard-legal Planeswalkers by his side. His G/W Tokens deck features [Gideon, Ally of Zendikar](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) and [Nissa, Voice of Zendikar](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Voice+of+Zendikar), but the similarities to the deck's Standard counterpart end there. Nass's deck contains ten one-drop mana accelerators ([Birds of Paradise](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise), [Noble Hierarch](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch), and Avacyn's Pilgrim), which he uses to power out tokens and Planeswalkers. He has token-creators like [Spectral Procession](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Procession), [Lingering Souls](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls), and [Raise the Alarm](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raise+the+Alarm) at his disposal, plus [Gavony Township](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gavony+Township), a powerful utility land which can beef up his army of tiny creatures.
 
-![](http://media.wizards.com/2016/events/gpla16/gpLA16_Matt-Nass.jpg)  
+![](https://i.ormos.uk/a5/f5/a5f54f5e0a6f2061b35ef0a6f375014c860e552d9282d145f7fbc2872ceabf2e.jpg)\
 *Matt Nass*
 
 Nass is enamored with Nissa and claims the card is underplayed in both Standard and Modern. "A Turn 2 Nissa is very powerful in Modern," he claims. "You just activate her first ability and your opponent can't kill her with a [Lightning Bolt](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)." He's less enthused about Gideon, and has considered experimenting with other four-mana Planeswalkers, like [Elspeth, Knight-Errant](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Knight-Errant) and [Ajani Vengeant](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Vengeant).

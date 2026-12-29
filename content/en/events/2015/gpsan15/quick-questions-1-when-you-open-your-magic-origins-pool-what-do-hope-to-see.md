@@ -57,28 +57,28 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsan15/gpsan15_qq_sanchez.jpg)  
+![](https://i.ormos.uk/68/cf/68cffabc6f51003edadfa4c95521f7759da7c8be94df441a7111957ddf5ca6f4.jpg)\
 *Maximiliano Sanchez*
 
 **Maximiliano Sanchez:** [Thopter Spy Network](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thopter+Spy+Network)!
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsan15/gpsan15_qq_denicola.jpg)  
+![](https://i.ormos.uk/69/38/693864310cedde89aa6c22ac93daa5aacdf8ec284194114e4e5b78cd09c29c47.jpg)\
 *Nicolás de Nicola*
 
 **Nicolás de Nicola:** I want to see a [Hangarback Walker](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker).
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsan15/gpsan15_qq_arenas.jpg)  
+![](https://i.ormos.uk/bd/4b/bd4ba832269f4f7b3cdefbc7f35e2e58b3493d8be2dfc3cb9e2e617c7d053805.jpg)\
 *Christian Arenas*
 
 **Christian Arenas:** I look for the red cards; I want to be aggressive and Boros is the best deck.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsan15/gpsan15_qq_cortez.jpg)  
+![](https://i.ormos.uk/f4/a9/f4a96ed420bab6f5ad50271d141baa84c91121b0cada25859bd10ee85c227dca.jpg)\
 *Paulo Cortez*
 
 **Paulo Cortez:** A large number of two-drops.

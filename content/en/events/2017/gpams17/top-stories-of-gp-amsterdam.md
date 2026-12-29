@@ -80,7 +80,7 @@ There were plenty of great moments, decks, players, cards, and stories over the 
 
 Hailed by many as the deck to beat, Temur [Aetherworks Marvel](https://web.archive.org/web/20170604000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) was indeed the most popular choice at the top tables at the start of the Sunday competition.
 
-![](http://media.wizards.com/2017/events/gpams17/m_GPAmsterdam_Day-2-meta.jpg)
+![](https://i.ormos.uk/98/75/9875df6f3623e370dea4415b0e6809ddc3c62e47670dfb21dbef349fa529d869.jpg)
 
 The presence of 15 Marvel players among the [9th-32nd](https://web.archive.org/web/20170808034032/http://magic.wizards.com/en/events/coverage/gpams17/9th-32nd-decklists-2017-06-04) place finishers confirmed that a turn-four [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20170604000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger) is still one the most powerful things you can do in Standard. A lot of players chose the deck, many good finishes were had by them.
 
@@ -227,7 +227,7 @@ In Game 3, after the initial back-and-forth exchanges, we had a planeswalker gam
 
 Having been on the receiving end of one planeswalker ultimate and with the threat of another on the next turn, Luft saw no way out. He extended his hand in defeat, and that was that.
 
-![](http://media.wizards.com/2017/events/gpams17/GPAmsterdam_Trophy-shot-cropped.jpg)
+![](https://i.ormos.uk/2f/07/2f079ae04209fdddb9d8b9faa73712d8c56eff96f6d94a7b9393ff6a8fb9aacc.jpg)
 
 > Very happy to win [#GPAmsterdam](https://twitter.com/hashtag/GPAmsterdam?src=hash). I think I will write article about the deck. Thanks [@ShaunMcLaren](https://twitter.com/ShaunMcLaren) [#HareruyaPros](https://twitter.com/hashtag/HareruyaPros?src=hash)
 > 

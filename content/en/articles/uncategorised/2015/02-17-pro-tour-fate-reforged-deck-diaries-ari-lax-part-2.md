@@ -69,7 +69,7 @@ render_recovery:
 ---
 *Yesterday, [we took a look at the first half of eighth-ranked Ari Lax's Deck Diaries](/en/articles/uncategorised/2015/02-16-pro-tour-fate-reforged-deck-diaries-ari-lax-part-1) for Pro Tour* Fate Reforged*. Today, we wrap up the evolution and decision of Lax's deck for the Pro Tour.*
 
-![](http://media.wizards.com/2015/images/daily/ptfrf_ari_lax.jpg)  
+![](https://i.ormos.uk/fe/99/fe99545d033095d50060ac6518152b12f04669452c1ff0f14791e2d3bb808ca0.jpg)\
 *Eighth-ranked Ari Lax*
 
 ## **January 29**

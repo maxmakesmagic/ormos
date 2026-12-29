@@ -54,7 +54,7 @@ render_recovery: []
 ---
 After fourteen rounds, with a total of 500 other teams eliminated, only four trios remained in the running for the fame and the fortune, the titles and the trophies. Find out more about these people here!
 
-![](http://media.wizards.com/2018/events/gpliv18/LIV_t4profiles1.jpg)  
+![](https://i.ormos.uk/dc/c2/dcc25c73c7659c144a1da7f13cdfeb7e48cf1a9f14823ef8faa4e6a055d15bc7.jpg)\
 *Carlos Moral, Sergio Garcia, and Ricardo Sanchez*
 
 * * *
@@ -123,7 +123,7 @@ Humans. Didn't have time to play Storm. Sergio and I played decks without blue, 
 
 Going to the Pro Tour with my friends!
 
-![](http://media.wizards.com/2018/events/gpliv18/LIV_t4profiles2.jpg)  
+![](https://i.ormos.uk/0a/3d/0a3d85c6a24fb4020e72ca85b3581bc93a4d6f727222bc070d35982ec5c293b8.jpg)\
 *Daniel Ballestin, Alvaro Sanchez Lopez, and Toni Ramis Pascual*
 
 * * *
@@ -192,7 +192,7 @@ Mono-Green Tron. Team Unified affected me a lot. I thought I'd never play a sing
 
 Confidence boost to win World Magic Cup next week. Winning with friends is the best!
 
-![](http://media.wizards.com/2018/events/gpliv18/LIV_t4profiles3.jpg)  
+![](https://i.ormos.uk/cc/66/cc667d67db939345d08d4af61e2bfe03c7a6ed61499ab0897663b0c27c2f1950.jpg)\
 *Daniel Martinez Querol, Jose Luis Velazquez, and Daniel Toledo*
 
 * * *
@@ -261,7 +261,7 @@ KCI. It's gas.
 
 That's awesome. I'm very happy to play Pro Tour with my friends.
 
-![](http://media.wizards.com/2018/events/gpliv18/LIV_t4profiles4.jpg)  
+![](https://i.ormos.uk/07/b6/07b654f4007a1ba9d918c5e94fca7e3335daadb9d5324e66cb046b32c5e08d3f.jpg)\
 *Daniel Becerra, Marcelino Freeman, and Dagoberto Silva*
 
 * * *

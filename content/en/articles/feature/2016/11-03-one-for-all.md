@@ -80,7 +80,7 @@ A fundamental aspect of deck building is deciding how many copies of a card to p
 
 Over the past few months, we've taken a look at why you would play four, three, or two copies of a card in your deck (in "[Four of a Kind](/en/articles/feature/2016/12-30-four-of-a-kind)," "[Three's Company](/en/articles/feature/2016/08-25-threes-company)," and "[Take Two](/en/articles/feature/2016/10-13-take-two)," respectively). Today, it's time to complete the cycle with the final missing entry: let's focus on one-ofs!
 
-![Cataclysmic Gearhulk](http://media.wizards.com/2016/images/daily/cardart_KLD_Catacysmic-Gearhulk.jpg)
+![Cataclysmic Gearhulk](https://i.ormos.uk/80/04/80049108793dd49cf7ef00828ab582ddcfebc5dd17585782ba7672535cce47e7.jpg)
 
 [Cataclysmic Gearhulk](https://web.archive.org/web/20161103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cataclysmic+Gearhulk) | Art by [Victor Adame Minguez](https://web.archive.org/web/20161103000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bVictor%5d+%5bAdame%5d+%5bMinguez%5d)
 

@@ -152,13 +152,13 @@ Well, we're on the plane of Ravnica—but this set isn't about guilds. It's abou
 
 Everyone will get a box that looks like this:
 
-![Box Image](https://media.wizards.com/2019/images/daily/j57HMjJTn7.png)
+![Box Image](https://i.ormos.uk/b8/1b/b81b31cc1d08ae08c2bf2f5cb861d4a909901a663d752a811a69f04043b0cd35.png)
 
 Inside, you'll get six *War of the Spark* boosters. Plus, a random stamped rare or mythic rare card as your Prerelease foil that could be any rare or mythic rare in the set! *And* you'll also get a stamped foil planeswalker card, which could be any of the planeswalkers in the set (uncommon, rare, or mythic rare)!
 
 Then, of course, you'll get a couple other goodies—like a spindown life counter to keep track of your life total. Let's just crack one open and take a look!
 
-![What's Inside?](https://media.wizards.com/2019/images/daily/YHIOLEMmFZ.png)
+![What's Inside?](https://i.ormos.uk/a8/10/a81007b3adf95a3dc1efefb3b82b295d1ab82f6b6de5ec6bd2c6759645967b72.png)
 
 Excellent! Plenty of the supplies you need.
 
@@ -200,7 +200,7 @@ A good "mana curve" of creatures is crucial to a successful Sealed deck. You don
 *   5 mana 1–3
 *   6+ mana: 0–2
 
-![New Curve](https://media.wizards.com/2017/images/daily/BB20170525_New-curve.png)
+![New Curve](https://i.ormos.uk/42/6d/426d9986c000ac3415657002bbf89e06a3ab4963545d9f7417e1dc219c756cea.png)
 
 That's far from hard and fast, but it's a good place to start. Cull your creatures down to these numbers by choosing your favorites.
 

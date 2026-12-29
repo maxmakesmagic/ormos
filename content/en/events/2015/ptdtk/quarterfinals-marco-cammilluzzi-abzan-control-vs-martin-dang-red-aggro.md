@@ -75,7 +75,7 @@ I asked him if he was excited or nervous at all. He certainly didn't seem it. He
 
 Cammilluzzi had to send back his opening seven, an ill omen in a game so far out of his favor. He stayed on six but was hardly overjoyed at the prospect.
 
-![](http://media.wizards.com/2015/events/ptdtk/qf_cammilluzzi.png)  
+![](https://i.ormos.uk/26/58/2658d566d3d3165faec09930d2f40870f29476866f8beb6d3b50151d0ae9f7e6.png)\
 *Marco Cammilluzzi needed a solid opener to be prepared for what was expected to be a rocky first game.*
 
 Dang kicked things off with [Foundry Street Denizen](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foundry+Street+Denizen), and after a scry-land from Cammilluzzi, spilled out a pair of [Monastery Swiftspear](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear)s to hit for 5. Cammiluzzi scryed again, and then [Thoughtseize](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)d away Dang's [Dragon Fodder](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Fodder), falling to 13. The bad news was that Dang got to keep [Wild Slash](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Slash) and [Stoke the Flames](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames).
@@ -90,7 +90,7 @@ He had no choice but to [Thoughtseize](https://web.archive.org/web/2015041200000
 
 They sideboarded quickly according to their pre-game plans. Again, Cammilluzzi had to send back his opening hand. As he shuffled, he decided it was time to take things over the top and reversed his baseball cap. He kept his six.
 
-![](http://media.wizards.com/2015/events/ptdtk/qf_dang.png)  
+![](https://i.ormos.uk/03/27/0327f3f6be495386167f4a5e124c61caf3846b740489f3b2ce67de115111498f.png)\
 *Dang and his teammates felt fairly confident about the matchup, and with Game 1 on his scoreboard, he was ready for the rest.*
 
 Dang led with [Zurgo Bellstriker](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zurgo+Bellstriker). Cammilluzzi [Duress](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress)ed, and saw a hand of two lands, [Lightning Strike](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike), [Stoke the Flames](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames), [Monastery Swiftspear](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear), and [Dragon Fodder](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Fodder). He sent the Stoke to the graveyard, played a [Windswept Heath](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windswept+Heath), and passed. Dang hit for two and played his Fodder. Cammilluzzi fetched a Forest at end of turn, then untapped. He passed back immediately, having no third land.

@@ -52,7 +52,7 @@ Neither player was able to gain much of an early advantage in the first game of 
 
 Aguilar finally broke the parity with a [Polis Crusher](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polis+Crusher), giving him a chance at the largest creature on the table, as well as a way to bring Fennell's flier back down to size. When Aguilar made his move to attack, Fennel had a [Sudden Storm](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Storm) to not only stop the brunt of the attack, but potentially buy himself the turn needed to close the game out. The one thorn in his side was the [Kiora's Follower](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiora%27s+Follower) that Aguilar had made himself on the second turn of the game. The Follower's ability applies to any permanent, forcing Fennell to use one part of the Storm on him rather than the Sphinx's Follower. Fennell dropped to three, but he still had hope. With two creatures in hand, his [Erebos's Emissary](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erebos%27s+Emissary)-enchanted [Sphinx's Disciple](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Disciple) threatened a lethal 9 points of damage. Unfortunately, it was not to be, as a bestowed [Leafcrown Dryad](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leafcrown+Dryad) allowed Aguilar to use his [Wavecrash Triton](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wavecrash+Triton) to tap it down the one turn he needed for his team to recover, giving him the game.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/r8_fennell.jpg)
+![](https://i.ormos.uk/04/bb/04bb44b98b6be652c65beec8510d7cda45e924bd8ec04791d74b3fa85d4249cf.jpg)
 
 *Chris Fennell*
 
@@ -66,7 +66,7 @@ Based on my experience, I was expecting a blistering start from Fennell in Game 
 
 Apparently the answer was no, as Aguilar calmly slid the [Kiora's Follower](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiora%27s+Follower) into play for the third consecutive game. To his credit, Fennell had his own spice for the board, adding the [Herald of Torment](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herald+of+Torment) to his side on the third turn. It didn't stay there for long, as Aguilar used his [Kiora's Follower](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiora%27s+Follower) for a cool interaction with [Retraction Helix](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retraction+Helix), returning two of Fennell's creatures and leaving him with just an [Asphodel Wanderer](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Asphodel+Wanderer) in play.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/r8_aguilar.jpg)
+![](https://i.ormos.uk/86/9e/869ef07c4b145b9f12a90fda6afd1bc7474d18785bfe5d0f8571c63fda8491a9.jpg)
 
 *Fernando Aguilar*
 

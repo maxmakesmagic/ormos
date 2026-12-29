@@ -82,7 +82,7 @@ render_recovery: []
 
 ## Get Ready for 2023 Rotation and Renewal
 
-![Graphical representation of sets that will be rotating in Standard and Alchemy](https://media.wizards.com/2023/images/daily/67ljephudutr.jpg) 
+![Graphical representation of sets that will be rotating in Standard and Alchemy](https://i.ormos.uk/71/bf/71bf06100128ca7c60c2344ee86bff0094223ce85719146bfd13ff29ac16c99e.jpg)
 
 September is a big month in the world of *Magic*, and this September is especially big for a couple reasons. [*Wilds of Eldraine* arrives September 8](https://web.archive.org/web/20230724000000/https://magic.wizards.com/products/wilds-of-eldraine), and with it comes the yearly set rotation where older sets move out of the Standard format to make room new sets.
 
@@ -92,7 +92,7 @@ Renewal is an exciting time in *MTG Arena*, not only because of set rotations, b
 
 ## Available Now: Historic Anthology 7 and Explorer Anthology 3
 
-![Deathrite Shaman artwork showing a dark-robed elf in a cowl with a skull hovering above his outstretched hand](https://media.wizards.com/2023/images/daily/haswesw5xifa.jpg) 
+![Deathrite Shaman artwork showing a dark-robed elf in a cowl with a skull hovering above his outstretched hand](https://i.ormos.uk/08/f9/08f9b7bb1b2a766ff2b115e75d6d2e118bdecd814d9d87daa7591d4a0793a11f.jpg)
 
 Two new card anthologies are now available in *MTG* Arena! Historic Anthology 7 and Explorer Anthology 3 together introduce 50 previously unavailable cards to the game that bring new dimensions to the Historic and Explorer formats:
 
@@ -103,7 +103,7 @@ Plus, for those who missed it the first time around, you can also pick up [Explo
 
 ## Watch Pro Tour Barcelona This Weekend
 
-![Tableau of the casters hosting the stream of Pro Tour The Lord of the Rings in Barcelona](https://media.wizards.com/2023/images/daily/protour_LTR_castergraphic.jpg) 
+![Tableau of the casters hosting the stream of Pro Tour The Lord of the Rings in Barcelona](https://i.ormos.uk/cc/3c/cc3c4031d0cc2862eda9544e349fde928846008453f2649c02d19231b83d50e5.jpg)
 
 The last Pro Tour of the 2023 season is this weekend in beautiful Barcelona, July 28–30. [MagicCon: Barcelona](https://mcbarcelona.mtgfestivals.com/) will host 280 of *Magic*'s best players in Pro Tour *The Lord of the Rings* as they vie for a share of the $500,000 in prizes and the prestige of being the best of the best!
 
@@ -111,7 +111,7 @@ For those of us who can't make it to Barcelona, we can still keep up with the ac
 
 ## Buy the *Magic* Anniversary Sleeve Next Week!
 
-![Happy Birthday Magic Bundle featuring the Magic Anniversary weathered card back sleeve](https://media.wizards.com/2023/images/daily/bundle_weathered_sleeve.jpg) 
+![Happy Birthday Magic Bundle featuring the Magic Anniversary weathered card back sleeve](https://i.ormos.uk/ad/ba/adba0ec90723b34e59bd990f854d1e640c404e4b1f677395c14ce6dc6547f824.jpg)
 
 The *MTG Arena* Summer Sale happens next week, and among the cool stuff you'll find will be the *Magic* Anniversary weathered card back sleeve from April Fool's! Players loved the sleeve, and this will be the first time you can purchase it! Look for the Happy Birthday *Magic* Bundle next week.
 
@@ -202,11 +202,11 @@ The June 2023 Ranked Season begins June 30 at 12:05 p.m. PT and ends on July 31 
 *   Diamond Reward: 4 *The Lord of the Rings: Tales of Middle-earth* packs + 1,000 gold + Shadow Summoning card style + Press the Enemy card style
 *   Mythic Reward: 5 *The Lord of the Rings: Tales of Middle-earth* packs + 1,000 gold + Shadow Summoning card style + Press the Enemy card style
 
-![Shadow Summoning card style card style](https://media.wizards.com/2023/images/daily/cardstyle_84918_ShadowSummoning.png) 
+![Shadow Summoning card style card style](https://i.ormos.uk/97/4a/974a4378a628be8112117857a82e9552adee80d1b7bc54ae81e4b598d04d1fec.png)
 
  
 
-![Press the Enemy card style](https://media.wizards.com/2023/images/daily/cardstyle_84757_PressTheEnemy.png) 
+![Press the Enemy card style](https://i.ormos.uk/78/e5/78e5671a6fc8ec1ebb7b7bbbddae524a707ee9bf7964829ccab98d85efd0feea.png)
 
 * * *
 

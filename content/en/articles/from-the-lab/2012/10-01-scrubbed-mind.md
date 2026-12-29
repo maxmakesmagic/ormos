@@ -169,7 +169,7 @@ Climbing down from the tree. One last caress of its oaken flesh. The hands come 
 
 *Bnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn*.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl215_growing_ranks.jpg) 
+![](https://i.ormos.uk/6f/7f/6f7fdcc49c96eab7e52516d8245e6cd8b549a7a8b07e0e9f9fe314dec7fb07db.jpg)
 
 Growing Ranks | Art by [Seb McKinnon](https://web.archive.org/web/20121001000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22seb%20mckinnon%22])
 
@@ -191,7 +191,7 @@ These effects of population should always be pointed at the 7/7s, but if Voice o
 
 Other Elves swarmed into the deck, providing typically Elvish services. Llanowar Elves is the quintessential "mana Elf." Llanowar Mentor, meanwhile, is a nifty one-drop that produces token copies of Llanowar Elves (that can be populated!!). Does that make Llanowar Mentor the "mana Elf Elf?"
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl215_endless_elves.jpg) 
+![](https://i.ormos.uk/07/aa/07aab300ee7cff38b93dca6397f3041b204f24d5763099b44a1f556b834d7e12.jpg)
 
   
 
@@ -245,7 +245,7 @@ Thornweald Archer and Elvish Harbinger were the last recruits. The latter Elf ca
 
   
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl215_trostani_selesnyas_voice.jpg) 
+![](https://i.ormos.uk/23/99/23990613c296e943c1cfa207117ec9064f622dceb425eba76bc5aceb368b93ff.jpg)
 
 Trostani, Selesnya's Voice | Art by [Chippy](https://web.archive.org/web/20121001000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22chippy%22])
 
@@ -327,7 +327,7 @@ Four singletons give the deck some variance. Collective Blessing is a thudding b
 
   
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl215_phantom_general.jpg) 
+![](https://i.ormos.uk/84/ff/84ff534efc3c2c287193520e999547b016b8e488dd94b864e37252340bc527d9.jpg)
 
 Phantom General | Art by [Christopher Moeller](https://web.archive.org/web/20121001000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22christopher%20moeller%22])
 
@@ -400,4 +400,4 @@ Well, until next time.
 
 * * *
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_LeagueBegin_Top_2.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_LeagueBegin_leftOfButton.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_LeagueBegin_Button_Static.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_LeagueBegin_RightOfButton.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_LeagueBegin_Bottom.jpg)
+![](https://i.ormos.uk/8e/ce/8ece3149d9ccfe8bba7af4f8cd62c098b6cd922b2f45a1a65ed239dc707166fc.jpg) ![](https://i.ormos.uk/6f/53/6f53e43ba9e54ba4dc56735a15cf36772847783f2fcc56443e3c4f38e44b1623.jpg) [![](https://i.ormos.uk/83/55/83558896f937dd5697039250b65439718a41c2954cf95a7c401671b343a85f5e.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](https://i.ormos.uk/d3/c2/d3c2f2ad9f87eacc5fe8ee64fc49d287f97dbdb175c9c64593c583d58e2d54c8.jpg) ![](https://i.ormos.uk/42/14/4214ac2c49b31e4b503eaf7a29c84431218e2258b1729a7a4cb07ea0ca36d456.jpg)

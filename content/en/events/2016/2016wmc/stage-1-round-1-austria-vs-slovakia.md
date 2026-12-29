@@ -79,7 +79,7 @@ In Game 1, Zatlkaj started off in surprising fashion with a smaller-than-usual h
 
 "Yes, I did mulligan to three," he said. "What a great way to start the day. It must make an exciting narrative for coverage, huh?"
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC-20161118-1434.jpg)  
+![](https://i.ormos.uk/c3/1c/c31cc17c1bdbb78b54c70a676d2e6016b79af5a255e656c86627e91edbfd6738.jpg)\
 *Matej Zatlkaj mulled to three cards to start the match, choosing to live dangerously.*
 
 However, since Zatlkaj was playing Dredge, it was still entirely possible for him to go land, land, [Cathartic Reunion](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathartic+Reunion) and turn things around. However, it was not to be, and Mittendorfer was able to very quickly arrive at five mana to cast [Through the Breach](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Through+the+Breach).
@@ -96,7 +96,7 @@ The slow clock only benefited Mittendorfer, who was able to fire off a turn-four
 
 With that, Mittendorfer had secured the first match for Team Austria.
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC-20161118-1474.jpg)  
+![](https://i.ormos.uk/21/74/2174a916bcbd68c68ece1bc70f92ee803bbf00a9fb3eec9651f6ec67759d3178.jpg)\
 *Lukas Mittendorfer (left) and Matej Zatlkaj shake hands after a hard-fought match.*
 
 "To be honest, it is an okay matchup for us. Our build of TitanBreach is slightly different and we modified it to suit the metagame today," explained Mittendorfer. "We're not an all-in TitanBreach deck and we're actually playing [Chalice of the Void](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) and [Anger of the Gods](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger+of+the+Gods) because we had anticipated a lot of Affinity, Dredge, and Infect. I think it was an excellent metagaming move. We even have [Simian Spirit Guide](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simian+Spirit+Guide) to power things out!"
@@ -107,7 +107,7 @@ In Game 1, [Thoughtseize](https://web.archive.org/web/20161119000000/http://gath
 
 Despite the dominating lead, Floch had to tread carefully—and he encountered a major crossroad when he resolved [Liliana of the Veil](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil). With Polak-Rottmann down to two cards in hand and only a single creature in play, Floch agonized whether he should force Polak-Rottmann to discard a card or sacrifice a creature.
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC-20161118-1441.jpg)  
+![](https://i.ormos.uk/5f/f0/5ff0c8a76a2d370577d69547abe55f3d4c61624aa153aa31cd8defc0d53859aa.jpg)\
 *Ivan Floch (right) had to decide what his [Liliana of the Veil](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil) would do against Oliver Polak-Rottmann (left).*
 
 He took the second route and was left vulnerable to a topdecked [Blighted Agent](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Agent). Floch was out of removal spells and with Liliana sitting at 1 loyalty, he couldn't kill or block [Blighted Agent](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Agent).
@@ -162,7 +162,7 @@ Well, [Blighted Agent](https://web.archive.org/web/20161119000000/http://gathere
 
 Here was Surab's chance to topdeck yet another pump spell for the win, but [Mutagenic Growth](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutagenic+Growth) from the top of the deck was sheer mockery. Oh well, [Blighted Agent](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Agent) goes in for another hit, bringing Mackl to seven poison counters.
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC-20161118-1479.jpg)  
+![](https://i.ormos.uk/e1/ed/e1ed403b17a39944c35d725992c84a0817ac0aa30864128d14c0f56090670805.jpg)\
 *Team Slovakia surrounds Patrik Surab (second from the right) to offer their support.*
 
 Despite Mackl having [Cathartic Reunion](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathartic+Reunion), he wasn't able to find a card that could interact with [Blighted Agent](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Agent). On the next turn, [Blighted Agent](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Agent) hit for the final time and was boosted by [Mutagenic Growth](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutagenic+Growth) for the win.
@@ -183,7 +183,7 @@ Once Surab extended his hand in defeat, the Austrians celebrated their advanceme
 
 **Austria defeated Slovakia 2-0 to advance to Round 2 of Stage 1!**
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC-20161118-1547.jpg)  
+![](https://i.ormos.uk/d4/ae/d4aeeee5907126ed7410d66de1f60cd79806270d6cb16630b82ccfb025b19296.jpg)\
 *Team Austria celebrates their advancement to Stage 1, Round 2.*
 
  

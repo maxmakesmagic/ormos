@@ -88,7 +88,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/cardart_anafenzatheforemost.jpg)
+![](https://i.ormos.uk/e5/f8/e5f8df22c7bfa17db179b3dbbd46327a74ac202977d3d4ce60d8b7cd18a9efe9.jpg)
 
 [Anafenza, the Foremost](https://web.archive.org/web/20141204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost) | Art by [James Ryman](https://web.archive.org/web/20141204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22James+Ryman%22%5d)
 
@@ -96,7 +96,7 @@ Anafenza always climbed barefoot. Her toes gripped the bark at the base of a stu
 
 Her gaze drifted beyond the walls that protected the capital. Arid wilderness stretched out in every direction. Into the expanse of dunes and dust, a causeway descended from the rock upon which the capital was built. This was where the Salt Road disappeared into the restless sands of the Shifting Wastes, where only the rolling fortified caravans of the merchant houses trekked. It was a world Anafenza knew well, for it was her home for most of her life.
 
-![](http://media.wizards.com/2014/images/daily/cardart_burley.jpg)
+![](https://i.ormos.uk/9c/54/9c5486bceab2491bf28dc3c3cac0d4f2d161efbc8df2b1644370f43c23cd863f.jpg)
 
 [Plains](https://web.archive.org/web/20141204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386623) | Art by [Sam Burley](https://web.archive.org/web/20141204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Sam%20Burley%22%5D)
 
@@ -112,7 +112,7 @@ But she was not the same, and he would see what had become of her.
 
 "I'm at the top, Kwaro," Anafenza said. Kwaro was Anafenza's captain of the guard, and he had taken to his new position most eagerly. Before Anafenza became khan, the aven veteran had led her honor guard in battle when she was a general of the Abzan army. Despite Anafenza's protests, he insisted in maintaining formalities with the new khan, and every time he addressed her, it was either prefaced or punctuated by "my khan." It was endearing, to a certain degree. "What news?"
 
-![](http://media.wizards.com/2014/images/daily/cardart_highsentinelsofarashin.jpg)
+![](https://i.ormos.uk/de/8d/de8d65d8c96eabfabd264a33d5b3387262260feba9360d0699eecf68eb09cdd1.jpg)
 
 [High Sentinels of Arashin](https://web.archive.org/web/20141204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Sentinels+of+Arashin) | Art by [James Ryman](https://web.archive.org/web/20141204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22James+Ryman%22%5d)
 
@@ -168,7 +168,7 @@ Anafenza ascended the dais to her throne, and slowly drew her sword, the Khan-Bl
 
 Dust got into everything out on the Salt Road. Anafenza woke up once again to the lurch of the colossal wheeled fortress as it creaked into motion behind the power of the behemoth that pulled it, and watched the motes of dust play in the sunlight that filled her room. At thirteen, she had spent most of her life rumbling from city to city throughout the Abzan lands as a member of one of the most prosperous merchant houses in the clan. It was a life built around routine and family. She trained at swords and bows, learned to read the charts and maps that meant survival in the Shifting Wastes, and when in a city, she practiced the art of negotiation and trade, although she lacked the diplomatic finesse for which the rest of her house was known. It was a life infused with dust.
 
-![](http://media.wizards.com/2014/images/daily/cardart_siegecraft.jpg)
+![](https://i.ormos.uk/c5/77/c577d65f80390aa25ae409d83beb30edf4b4134c8552e3a54480862853de9789.jpg)
 
 [Siegecraft](https://web.archive.org/web/20141204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siegecraft) | Art by [Viktor Titov](https://web.archive.org/web/20141204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Viktor+Titov%22%5d)
 
@@ -268,7 +268,7 @@ Tusks.
 
 An enormous head followed, its skull only half-covered by strips of rotted flesh. And then a trunk. Anafenza was not the only one to notice, and shouts of warning could be heard throughout the height of the fortress. Below, the infantry escort fell into a defensive position.
 
-![](http://media.wizards.com/2014/images/daily/cardart_rottingmastodon.jpg)
+![](https://i.ormos.uk/d3/a2/d3a2932f7ed3de4689e65f9e8daa8f282b0dc2663290087ab049592c33abe085.jpg)
 
 [Rotting Mastodon](https://web.archive.org/web/20141204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rotting+Mastodon) | Art by [Nils Hamm](https://web.archive.org/web/20141204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Nils+Hamm%22%5d)
 
@@ -278,7 +278,7 @@ Then chaos erupted.
 
 The sand between the mastodons seemed to burst into flame in dozens of places at once. Spheres of light with trails of orange energy skimmed the surface of the sand down toward the fortress. The spheres gave way to reveal countless warriors who descended upon the frightened behemoth.
 
-![](http://media.wizards.com/2014/images/daily/cardart_ruthlessripper.jpg)
+![](https://i.ormos.uk/36/f8/36f8e74e21b5b96eba5b9e1d0a5ea3b09f28e4b27a98198103912422ab170eef.jpg)
 
 [Ruthless Ripper](https://web.archive.org/web/20141204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruthless+Ripper) | Art by [Clint Cearley](https://web.archive.org/web/20141204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Clint+Cearley%22%5d)
 
@@ -286,7 +286,7 @@ The sand between the mastodons seemed to burst into flame in dozens of places at
 
 The mastodons lumbered toward the fortress, and the soldiers below were forced to scatter. In the kin-tree, Anafenza felt a sudden whoosh of wind. Dust whirled about before settling into the shape of three humans, clad in the heavy armor of the Abzan. *Ancestors*. They acknowledged Anafenza with a nod, and streaked toward one of the massive shambling undead horrors, tearing into it with their spirit weapons.
 
-![](http://media.wizards.com/2014/images/daily/cardart_kintreeinvocation.jpg)
+![](https://i.ormos.uk/4a/26/4a267d15ac6b12ba46d6984debe3740e1bbf22e780d4ef52755751e357397e56.jpg)
 
 [Kin-Tree Invocation](https://web.archive.org/web/20141204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kin-Tree+Invocation) | Art by [Ryan Alexander Lee](https://web.archive.org/web/20141204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Ryan+Alexander+Lee%22%5d)
 
@@ -348,7 +348,7 @@ At the top, Anafenza peered into the quickly dimming haze. Through squinted eyes
 
 "Your ancestors must love you." Gvar was already striding down the dune toward the wall, and Anafenza was right behind.
 
-![](http://media.wizards.com/2014/images/daily/cardart_bravethesands.jpg)
+![](https://i.ormos.uk/c1/b2/c1b29a0a87a0f2ab75d2411bcf33be22bd1194a6c2599431f89ebb4fa5fac958.jpg)
 
 [Brave the Sands](https://web.archive.org/web/20141204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brave+the+Sands) | Art by [Dave Kendall](https://web.archive.org/web/20141204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Dave+Kendall%22%5d)
 
@@ -392,7 +392,7 @@ Anafenza pressed. "If you don't give us a name, we're going to believe it was yo
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/cardart_sandsteppecitadel.jpg)
+![](https://i.ormos.uk/7a/27/7a27975a4903684f9dab6e88b1bd82c99066ea001718fe15d84c1e0496acf27e.jpg)
 
 [Sandsteppe Citadel](https://web.archive.org/web/20141204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandsteppe+Citadel) | Art by [Sam Burley](https://web.archive.org/web/20141204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Sam+Burley%22%5d)
 

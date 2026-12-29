@@ -65,17 +65,17 @@ render_recovery: []
 
 # Here there be precisely 26 Dragons
 
-![](http://media.wizards.com/2015/images/daily/ACR20150317_Dragons_PieChart.png)
+![](https://i.ormos.uk/e3/28/e328622f7e131e594ea8c9d389bd49b9b739be0a7c13c26ee0bd7f659e5614a1.png)
 
 **Biggest Dragon:** Dragonlord Atarka
 
 **Smallest Dragon:** Herdchaser Dragon (and all of the other megamorphing uncommon Dragons)
 
-![](http://media.wizards.com/2015/images/daily/2_Dragons.png)
+![](https://i.ormos.uk/d9/3e/d93e7ddee7b645ca1fce62bc8cbd0342a32a1ab47bcb3eafeec5fda0082f9839.png)
 
 **Non-Dragon Cards that mention dragons in rules text: 22**
 
-![](http://media.wizards.com/2015/images/daily/DTK_22.png)
+![](https://i.ormos.uk/c6/97/c6977d1f99bb74534e8eb521aba2d8f8b3361e91823862cba3890d370eb4dba6.png)
 
 ![](http://media.wizards.com/2015/dftyuvbd564776rvf/en_SfX3SBVe6W.png)
 
@@ -83,7 +83,7 @@ render_recovery: []
 
 Warriors in *Dragons of Tarkir* by color, not counting Secure the Wastes:
 
-![](http://media.wizards.com/2015/images/daily/Warriors_bargraph.png)
+![](https://i.ormos.uk/d1/56/d1567730480123d4273f3f630e871e9cea0a267ac71d3336c9abb5199043d342.png)
 
 ![](http://media.wizards.com/2015/dftyuvbd564776rvf/en_ts0r1hXtxA.png)
 
@@ -91,12 +91,12 @@ Warriors in *Dragons of Tarkir* by color, not counting Secure the Wastes:
 
 Nine total Auras in *Dragons of Tarkir*.
 
-![](http://media.wizards.com/2015/images/daily/Horizontal_bar_graph2.png)
+![](https://i.ormos.uk/b3/0d/b30dab099f8cab819828b81f384e55ea84326399fd3f6cffb2a122c66114ff24.png)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sage%27s+Reverie)](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage%27s+Reverie)
 
 # Pieces of art depicting fruit
 
-![](http://media.wizards.com/2015/images/daily/ARC20150317_fruitart.png)
+![](https://i.ormos.uk/39/80/3980aedabd8c95ddc3e0487a6c66f0a73472c8cc0f1f49700911b34aa6813f0c.png)
 
 ![](http://media.wizards.com/2015/dftyuvbd564776rvf/en_gtglFAfQHF.png)

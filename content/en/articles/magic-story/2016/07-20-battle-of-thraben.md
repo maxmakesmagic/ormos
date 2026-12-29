@@ -88,7 +88,7 @@ A second set of sounds brought Jace's focus to a more clear and present issue. G
 
 Jace made a call. There wasn't enough left of these minds to be saved. There was no subtlety in his mental assault; he grabbed ahold of their senses and overloaded each one—blinding light, deafening sound, smells so intense they choked on them. It wasn't pretty, but he needed to establish a foothold here for when the others arrived.
 
-![Contingency Plan](http://media.wizards.com/2016/images/daily/cardart_EMN_Contingency-Plan.jpg)
+![Contingency Plan](https://i.ormos.uk/17/b5/17b55dee89befd1d455fde1c75e91ff286b81227d8e0f42526ac2aedf071fd4b.jpg)
 
 [Contingency Plan](https://web.archive.org/web/20160720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contingency+Plan) | Art by [Ryan Yee](https://web.archive.org/web/20160720000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Ryan+Yee%22%5d)
 
@@ -142,7 +142,7 @@ Gared tilted his head, an interesting effect atop his already asymmetrical body.
 
 Chandra was screaming. The others couldn't tell whether they were screams of pain or joy or rage, they just heard the screams and felt the overwhelming heat. She was incandescent, an inferno that walked, and she projected fire in every direction, scorching her friends but charring wave after wave of the mutated remains of what had been the people of Thraben, just days ago.
 
-![Spreading Flames](http://media.wizards.com/2016/images/daily/cardart_EMN_Spreading-Flames.jpg)
+![Spreading Flames](https://i.ormos.uk/92/89/928918e61a90424b4a03fe2cb3c3475727c266cf47aa7c9da999f87bbc508e6f.jpg)
 
 [Spreading Flames](https://web.archive.org/web/20160720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Flames) | Art by [Chase Stone](https://web.archive.org/web/20160720000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase+Stone%22%5d)
 
@@ -154,7 +154,7 @@ And behind them loomed the storm.
 
 The body of the titan was still mostly hidden from view, but its presence was everywhere. Emrakul. The storm raged, and impossible forking lightning thrashed and slashed the city below. Tentacles would emerge from the black clouds, scraping low along the ground, rumbling as city blocks were reduced to ash and stone.
 
-![Emrakul, the Promised End](http://media.wizards.com/2016/images/daily/cardart_EMN_Emrakul-the-Promised-End.jpg)
+![Emrakul, the Promised End](https://i.ormos.uk/28/1f/281f5547d03b4a29b7176b4c0be9c82522e22c826ae7cd9ad2acffb1f7f9858a.jpg)
 
 [Emrakul, the Promised End](https://web.archive.org/web/20160720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End) | Art by [Jaime Jones](https://web.archive.org/web/20160720000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jaime+Jones%22%5d)
 
@@ -188,7 +188,7 @@ The market square came alive—new growth sprang from the packed dirt and cobble
 
 There was a shrieking sound from the hordes around them. As one, they turned and charged toward Nissa—and Gideon charged to intercept them. He hit the line with powerful vertical slashes, and drove his body into their ranks, golden sparks lifting into the night air as blows deflected off his body. He roared a challenge as he slashed in a wide circle, trying to inflict as much damage as possible and draw as much attention to himself as he could.
 
-![Give No Ground](http://media.wizards.com/2016/images/daily/cardart_EMN_Give-No-Ground.jpg)
+![Give No Ground](https://i.ormos.uk/81/ba/81baae6ce1290b28aced4a93c276ebe6e4ec8726e6622caf6b12825909b2e542.jpg)
 
 [Give No Ground](https://web.archive.org/web/20160720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Give+No+Ground) | Art by [Tyler Jacobson](https://web.archive.org/web/20160720000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler+Jacobson%22%5d)
 
@@ -218,7 +218,7 @@ Chandra opened her mouth to respond, then cocked her head to the side. "Wait...w
 
 The Planeswalkers heard them before they saw them—growling, moaning, crunching, and tearing, as ranks of the undead spilled into the square. They moved in tight formations, throwing themselves, biting and clawing into the mutated creatures that surrounded the Planeswalkers, ripping them apart with terrible strength.
 
-![Liliana's Elite](http://media.wizards.com/2016/images/daily/cardart_EMN_Lilianas-Elite.jpg)
+![Liliana's Elite](https://i.ormos.uk/2c/2c/2c2c22058308f6e66ea9ae0642f13cae092f8db00cf4b6cb32b3e947ed201d4d.jpg)
 
 [Liliana's Elite](https://web.archive.org/web/20160720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%27s+Elite) | Art by [Deruchenko Alexander](https://web.archive.org/web/20160720000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Deruchenko+Alexander%22%5d)
 
@@ -226,7 +226,7 @@ Necrotic flesh met mutated limbs in an explosive clash, both sides heedless of p
 
 Then, their general appeared.
 
-![Dark Salvation](http://media.wizards.com/2016/images/daily/cardart_EMN_Dark-Salvation.jpg)
+![Dark Salvation](https://i.ormos.uk/93/dd/93dd0b6bbbb14d4e2970c34d17e53bee49dd66a9a7268a5164791569fe907b49.jpg)
 
 [Dark Salvation](https://web.archive.org/web/20160720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Salvation) | Art by [Cynthia Sheppard](https://web.archive.org/web/20160720000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Cynthia+Sheppard%22%5d)
 
@@ -236,7 +236,7 @@ Liliana's expression softened from exultant fury to a demure smile in an instant
 
 "What are you doing here?" Gideon was still in a combat stance, his sural flowing with imbued power.
 
-![Collective Effort](http://media.wizards.com/2016/images/daily/cardart_EMN_Collective-Effort.jpg)
+![Collective Effort](https://i.ormos.uk/76/af/76af29a400c3282f5c37e330dab8a3bcff7da375fd0cfcfd0aa66c27e20da1f3.jpg)
 
 [Collective Effort](https://web.archive.org/web/20160720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Effort) | Art by [Eric Deschamps](https://web.archive.org/web/20160720000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 

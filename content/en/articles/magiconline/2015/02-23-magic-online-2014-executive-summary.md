@@ -68,7 +68,7 @@ On a positive note, from all levels of our organization (from the top of Hasbro 
 
 We took some good steps forward in 2014—we increased transparency with the introduction of the [bug blog](/en/articles/magiconline/2015/01-15-magic-online-bug-blog-january-15-2015) and [known issues](https://web.archive.org/web/20150223000000/http://magic.wizards.com/en/content/magic-online-known-issues) list; had a dedicated resource push to social media with Alison running [@Magiconline](https://twitter.com/MagicOnline)  and being active on Reddit; and opened up a new way to interact with Game Support through [@wizards\_help](https://twitter.com/Wizards_Help). *Vintage Masters* delivered fantastic play experiences for loads of players who had been patiently waiting to get a chance to play with and own some of the most powerful cards in *Magic*'s history. The information we received from the closed public beta for Leagues that shipped late last year was invaluable and will allow us to deliver more polished, higher-quality experiences once Leagues launches for all players later this year. Many players spent 2014 having fun on *Magic Online*, playing in hundreds of thousands of events and spending hundreds of millions of minutes in games.
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150223_P9.png)
+![](https://i.ormos.uk/18/d3/18d3dacc768767a3e9069f2f491728f87f67f8867441200163c8a35ab637ff65.png)
 
 All that said, we still have not delivered the *Magic Online* experience you all deserve. The new client transition has not been smooth, and between persistent client and infrastructure issues and the miss of the Leagues launch date late in the year, we are all happy to put 2014 behind us.
 

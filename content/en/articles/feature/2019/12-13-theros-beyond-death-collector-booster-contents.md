@@ -72,9 +72,9 @@ render_recovery: []
 ---
 Collector Boosters return with *Theros Beyond Death*, but we're tweaking the formula a little bit. We'll have the nitty-gritty below for those who like details, but for a quick look at how *Theros Beyond Death* Collector Boosters are bringing Theros to life, well, here you go:
 
-![](https://media.wizards.com/2019/images/daily/8bNML68xnE.jpg)
+![](https://i.ormos.uk/ad/32/ad32bb17b6003e6af67d4a04541711f2e4c8b82099b0421f6b2f2df00072f82c.jpg)
 
-![](https://media.wizards.com/2019/images/daily/5UVSdYyiEz.jpg)
+![](https://i.ormos.uk/f7/9a/f79abf8a6675e20938a8222a61b6fe313ad4a874b60a9c5cc0bf516dd71a49b5.jpg)
 
 And, for the detail oriented, here's a less-pretty bullet-point list for what contents can fall in which slots. Yay, lists!
 

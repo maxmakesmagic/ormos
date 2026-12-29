@@ -65,7 +65,7 @@ On the final day of Pro Tour *Fate Reforged*, eight players returned to the feat
 
 Fast forward through the quarters and semis, and you have a finals that featured a showdown between two relatively new faces. On one side of the table was Justin Cohen, a Madison resident with a renowned roommate in Samuel Black, a proven gift for solving *Magic* puzzle, and a phenomenal first Pro Tour showing. On the other side of the table was Antonio Del Moral León, a Spaniard who was competing in only his fourth Pro Tour, one he qualified for via winning a *Magic Online* Championship Series event.
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_delmoralleon.jpg)  
+![](https://i.ormos.uk/fe/90/fe9088d1563beecf75611a5440c7821200e1b9ede07874aa2d45a8dfdb23b11c.jpg)\
 *2015 World Championship Competitor Antonio Del Moral León*
 
 Fast forward again four games, and Del Moral León was holding the trophy and the giant $40,000 novelty check alongside a posse of his newfound compatriots as Spain's very first Pro Tour champion. The win immediately rocketed him into the spotlight, and in the months that have followed, Del Moral León has only continued to impress with extremely solid play as one of *Magic*'s biggest new stars, a continuation on Europe's Pro Tour dominance in the 2014-15 Premier Play season. Del Moral León's origins with the game began when he was fourteen years old.

@@ -52,7 +52,7 @@ Phillip Braverman took a different road to the same deck. He had found success w
 
 Jeskai Miracles, with a dash of [Dig Through Time](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time), was Braverman’s weapon of choice as well. Only one players could carry the controlling deck onto the semifinals.
 
-![](http://media.wizards.com/2015/events/gpnj14/qf_Schoonegger.jpg)
+![](https://i.ormos.uk/13/66/1366c5e2702d1e3f8420f4a2cc5336e7688ba4cd9c5ec5eec24764600c159ffe.jpg)
 
 **The Games**
 
@@ -68,7 +68,7 @@ The second game had Braverman lead [Stoneforge Mystic](https://web.archive.org/w
 
 “It’s still in the deck!” Schönegger said, admitting his sideboard plan was a little different from what Braverman had speculated between games.
 
-![](http://media.wizards.com/2015/events/gpnj14/qf_-braverman.jpg)
+![](https://i.ormos.uk/e8/02/e8022e4a0a1b67a96c2077f2b863d9cfd386eb4eca5c142975253f71eaf7bfdd.jpg)
 
 Braverman had a second [Stoneforge Mystic](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) though, adding a second copy of [Batterskull](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull) to his hand. Slipping the first into play with his Mystic, Braverman was ambushed by Schönegger’s [Wear // Tear](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wear+%2F%2F+Tear) though he fought the counterspell war to keep his equipment in play.
 

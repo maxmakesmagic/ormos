@@ -108,7 +108,7 @@ But it wasn't always that way.
 
 "It was actually my friend Greg who convinced me to go to my first GP," says Sam. "It was Team Sealed at [Grand Prix Detroit](/en/articles/event-coverage/undated/grand-prix-detroit-2015) in 2015, and he'd said, 'I really need you on my team.'" Sam smiles. "I decided it was worth it to play with my friends—not against them, but by their side."
 
-![Sam Ihlenfeldt](http://media.wizards.com/2016/images/daily/WtP20160809_Sam.jpg)
+![Sam Ihlenfeldt](https://i.ormos.uk/e6/e5/e6e518a3e2f1044fbb4266c63ddffa36b2542afcd0f6e21c8f1a55ceb062aa08.jpg)
 
 *Sam with his Grand Prix Detroit team.*
 
@@ -130,7 +130,7 @@ Sam's team didn't do so well at the GP, but he says it didn't really matter. The
 
 "It was great because I got to see these streamers who I watch at home. I totally geeked out because I'd never been in a place before where I'd hung out with *Magic* celebrities."
 
-![It's okay to geek out.](http://media.wizards.com/2016/images/daily/WtP20160809_geek.jpg)
+![It's okay to geek out.](https://i.ormos.uk/39/5d/395d7c8d1d5df4338d43e36bc86335a288c85579701a480cb81006e439285540.jpg)
 
 *It's okay to geek out.*
 
@@ -170,7 +170,7 @@ Gabriel had been playing *Magic* for four years before his spark to play at a hi
 
 His first big tournament was [Grand Prix Porto Alegre](/en/articles/event-coverage/undated/grand-prix-porto-alegre-2015) in 2015, where he was able to meet some of his other favorite Brazilian players, like Paulo Vitor Damo da Rosa and Hall of Famer Willy Edel.
 
-![Meeting some heroes.](http://media.wizards.com/2016/images/daily/WtP20160809_Heroes.png)
+![Meeting some heroes.](https://i.ormos.uk/55/f7/55f7215f8aa4c08562a64fa2ca52c2015cd046f1ce16871cbf1bb261ec0257de.png)
 
 *No big deal, just meeting some heroes.*
 
@@ -190,7 +190,7 @@ At my first GP (Sacramento back in 2014), I started out the day at 0-2. I manage
 
 Before attending that GP, I was in a holding pattern. My game wasn't improving and I didn't know how to push myself further. By racking up all those losses and learning as much as I could from playing against people who were better than me, I experienced a phenomenon common to those playing in their first major event: I leveled up.
 
-![Ruby takes on Grand Prix Sydney.](http://media.wizards.com/2016/images/daily/WtP20160809_Ruby.jpg)
+![Ruby takes on Grand Prix Sydney.](https://i.ormos.uk/c6/9c/c69ce0f81e9f60a5e6d2ae5a1b7297f547a8bd7cd9abe4fd5cb4ef9f4b0986d5.jpg)
 
 *Ruby takes on Grand Prix Sydney.*
 

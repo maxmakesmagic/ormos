@@ -98,7 +98,7 @@ I had a lot of decks to choose from. I was a Johnny deck builder and I had a lot
 
 My best deck was a blue-green weenie deck that had the ability to win on turn one and often won on turns two or three. But that deck was inconsistent, and I didn't felt it showed off anything about my knowledge of *Magic*.
 
-![Berserk](http://media.wizards.com/2016/images/daily/cardart_LEA_Berserk.jpg)
+![Berserk](https://i.ormos.uk/46/0b/460b69a0c90c80fd2c55eb359a340917bd970b522085be3819f9fabb42bb9d2b.jpg)
 
 [Berserk](https://web.archive.org/web/20160223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=141) | Art by [Dan Frasier](https://web.archive.org/web/20160223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Dan+Frazier%22%5D)
 
@@ -120,7 +120,7 @@ Bill was the lead developer for both *Mirage* and *Visions* (he was also the co-
 
 I ended up being the yang to William's yin. Where William was very conservative in his costing, I was very aggressive. My attitude, at the time, was that the game was more exciting when cards were pushed, so I was always the force on the development team asking, "Can't we make this a little better?'
 
-![Final Fortune](http://media.wizards.com/2016/images/daily/cardart_MIR_Final-Fortune.jpg)
+![Final Fortune](https://i.ormos.uk/35/0e/350e293ed5751d7bcab7bc21af01eb04a8886256660dc19c4ebfcac345764c8a.jpg)
 
 [Final Fortune](https://web.archive.org/web/20160223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=3444) | Art by [D. Alexander Gregory](https://web.archive.org/web/20160223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22D.%20Alexander%20Gregory%22%5D)
 
@@ -174,7 +174,7 @@ I was very happy with how the treatment came together. Unfortunately, R&D's idea
 
 I'm going to show you four blue cards. Rank them in terms of power level:
 
-![](http://media.wizards.com/2016/images/daily/MM20160222_4BLUE.png)
+![](https://i.ormos.uk/41/a5/41a5cbc153e6780768b6745e9948b83fc943ce2f8844c6a8ec81dfbd9f4df691.png)
 
 According to my development sources, it's a close tie between [Counterspell](https://web.archive.org/web/20160223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) and [Opposition](https://web.archive.org/web/20160223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opposition) for the top spot. Both have been instrumental to powerful Constructed decks. Next is [Force Spike](https://web.archive.org/web/20160223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike). It's not quite as good as either [Opposition](https://web.archive.org/web/20160223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opposition) or [Counterspell](https://web.archive.org/web/20160223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell), but it too has made its way into many Constructed decks. [Psychic Venom](https://web.archive.org/web/20160223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Venom) is a distant fourth and has never been a Constructed card. This is the story of why [Opposition](https://web.archive.org/web/20160223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opposition), [Counterspell](https://web.archive.org/web/20160223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell), and [Force Spike](https://web.archive.org/web/20160223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike) all made it into *Seventh Edition*, but [Psychic Venom](https://web.archive.org/web/20160223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Venom) was cut for "power concerns."
 

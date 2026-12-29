@@ -79,7 +79,7 @@ The problem is this: If your opponent has the removal spell, you'll lose anyway.
 
 Our brains are generally bad at assessing risk. This can lead us to make poor decisions in a game of *Magic*. We tend to fear things that are unlikely to happen, and to overreact in our attempts to avoid them. You see this all the time when people play around haste creatures that aren't in the set or sweepers that are rare and unlikely to be in the opponent's deck. Playing well means sometimes making plays that feel scary or even have a low percentage of actually working. Your brain may tell you not to do it, but let logic prevail and you'll win more.
 
-![](http://media.wizards.com/2015/images/daily/Brain-vs-attacking.png)  
+![](https://i.ormos.uk/8e/4b/8e4bc8324c68055c4aee2761cfd73f97f05c340b86f9c895c865ae14bbdcaf00.png)\
 *Sometimes you just have to smear Eldrazi guts on your face and turn everything sideways.*
 
 **Results-Oriented Thinking**

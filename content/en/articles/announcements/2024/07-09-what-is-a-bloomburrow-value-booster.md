@@ -62,7 +62,7 @@ render_recovery: []
 ---
 *Bloomburrow* is a place of big adventures, even bigger dangers, and trials for creatures of all sizes.
 
-![Bloomburrow Value Booster](https://media.wizards.com/2024/images/daily/en_k722ntRmfeuw.png)
+![Bloomburrow Value Booster](https://i.ormos.uk/5e/12/5e123ea34498eda50d63a8b0c3ac2e9ba41e346c99cfd666bb15956309955d6d.png)
 
 *Bloomburrow* Value Booster
 

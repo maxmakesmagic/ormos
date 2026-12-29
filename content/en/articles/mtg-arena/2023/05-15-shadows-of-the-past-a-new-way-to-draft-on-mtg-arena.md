@@ -60,7 +60,7 @@ archive_source:
   sha256: e32a3b8a96915e065a65c597aefcab445b1c8ef73fe02c9cd6e4e4300f00a84f
 render_recovery: []
 ---
-![Butcher's Cleaver card art by Jason Felix](https://media.wizards.com/2023/images/daily/1920x1080_ISD_Butchers%20Cleaver.jpg)
+![Butcher's Cleaver card art by Jason Felix](https://i.ormos.uk/5f/32/5f326a3aacc612a7930323150ca076147aefb3fc8bc7a39f92e9c96eca1a9aa2.jpg)
 
 Butcher's Cleaver | Art by: [Jason Felix](https://web.archive.org/web/20230515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Jason%20Felix%22])
 

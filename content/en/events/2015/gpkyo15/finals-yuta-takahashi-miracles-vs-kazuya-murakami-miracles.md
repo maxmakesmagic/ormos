@@ -58,7 +58,7 @@ His opponent, Yūta Takahashi, was also playing Miracles, but his version was qu
 
 While both players had access to the devastating [Counterbalance](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance)-[Sensei's Divining Top](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) combo, only one of them could hold the trophy at the end of the tournament.
 
-![](http://media.wizards.com/2015/events/gpkyo15/FN_takahashiVSmurakami_EN.jpg)
+![](https://i.ormos.uk/9b/a5/9ba515631e74f3ab614e10ca0792ff1356a347382c7154fe6b00f7272a4752c4.jpg)
 
 # The Games
 
@@ -72,7 +72,7 @@ Murakami simply drew a second copy of [Stoneforge Mystic](https://web.archive.or
 
 Takahashi fell quickly to the [Batterskull](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull). When he tried to muster a defense with a [Vendilion Clique](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique), Murakami revealed a [Monastery Mentor](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Mentor) on the top of his library. When Takahashi found a [Venser, Shaper Savant](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venser%2C+Shaper+Savant), Murakami had [Swords To Plowshares](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+To+Plowshares). When Takahashi found [Jace, the Mind Sculptor](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor), Murakami had [Force of Will](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will).
 
-![](http://media.wizards.com/2015/events/gpkyo15/FN_murakami_EN.jpg)  
+![](https://i.ormos.uk/19/33/1933dacdfe1a914d550dcc6434d33253ace0b869d18b6adcd2eef68618039a29.jpg)\
 *Kazuya Murakami*
 
 After a few more turns and a few more attacks Takahashi succumbed to Murakami's onslaught and prepared for the second game.
@@ -107,7 +107,7 @@ Takahashi had a second [Counterbalance](https://web.archive.org/web/201504190000
 
 Takahashi spent his entire turn looking for answer; Murakami was visibly excited when Takahashi shuffled with two [Ponder](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)s. During Murakami's upkeep, however, Takahashi activated his [Sensei's Divining Top](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) and cast [Terminus](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminus). Murakami simply passed the turn back and Takahashi played a [Jace, the Mind Sculptor](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor).
 
-![](http://media.wizards.com/2015/events/gpkyo15/FN_takahashi_EN.jpg)  
+![](https://i.ormos.uk/91/f1/91f14b954093e1c1848e45f71f4bb4da4b65769f0f0f840ca8abbf0608199d4b.jpg)\
 *Yūta Takahashi*
 
 The following turn, Takahashi played [Vendilion Clique](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique). After that, it took little time for Takahashi to control the game with Jace. Once Takahashi found [Venser, Shaper Savant](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venser%2C+Shaper+Savant) it was just a matter of time until Murakami extended his hand and Yūta Takahashi became Grand Prix Kyōto 2015 Champion.

@@ -71,7 +71,7 @@ Teams of four players have qualified. The player in each country with the highes
 
 There will be text and live video coverage of every round of this unique tournament. I caught up with some of the people I will be working with throughout the weekend to find out what they are expecting to see. Joining me at the round table were...well, why don't I let them introduce themselves?
 
-![](http://media.wizards.com/2015/images/daily/TWTW20151204_Roundtable_Collage.png)
+![](https://i.ormos.uk/d9/8c/d98cb59406f871cc67bc3918e87c96e8b5de8580939d2fd53d411cf905371162.png)
 
 *From left: Rich Hagon, Nate Holt, Randy Buehler, Tim Willoughby,  
  Neale Talbot, Marshall Sutcliffe, and Tobi Henke*
@@ -98,7 +98,7 @@ There will be text and live video coverage of every round of this unique tournam
 
 **Sutcliffe:** It's the electricity in the room. Sure, you get the whole "playing for my country" thing, which is amazing, but I love the mix of full-time professional *Magic* players with the bright-eyed WMCQ winners, many of whom are playing their first event on this level. I'd describe it as a nervous excitement. Each team is excited about the possibility of being the next World *Magic* Cup Champion, but given the offbeat nature of the formats and the fact that the team members are often not able to get together for extensive testing, there is a palpable curiosity about if their strategies will work out. I love it.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ISD_Curiosity.jpg)
+![](https://i.ormos.uk/b4/2f/b42f7ff4d36b56fbde2ba7316fff9aae87a5d9bb9269f139ca8b01225f683521.jpg)
 
 [Curiosity](https://web.archive.org/web/20151204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=230767) | Art by [Igor Kieryluk](https://web.archive.org/web/20151204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Igor+Kieryluk%22%5D)
 
@@ -122,7 +122,7 @@ There will be text and live video coverage of every round of this unique tournam
 
 **Sutcliffe:** Italy. Marco Cammilluzzi and Andrea Mengucci are solid headliners for a team that is easy to overlook. That's a solid piece of Pro Tour experience to act as a foundation for a winning team.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_NlqBS1Kf87.jpg)
+![](https://i.ormos.uk/ee/96/ee96a2c73db67264808170c41b4dcb916fd899864dd28796be4c3e4b2ca456d5.jpg)
 
 [Ally Encampment](https://web.archive.org/web/20151204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ally+Encampment) | Art by [Jonas De Ro](https://web.archive.org/web/20151204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jonas+De+Ro%22%5D)
 
@@ -144,7 +144,7 @@ There will be text and live video coverage of every round of this unique tournam
 
 pros), but depth matters, and both the American and Japanese teams are deeper. I think I've got to give it to Japan, as their third is either the guy who came second [at the last Pro Tour](/en/articles/event-coverage/undated/pro-tour-battle-for-zendikar)—Ryoichi Tamada—or a slightly out-of-form Hall of Famer in Kenji Tsumura. I like Neil Oliver a lot, but either of those is probably better than Neil, and none of the Americans can quite go toe-to-toe with Yuuya Watanabe.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Desolation-Twin.jpg)
+![](https://i.ormos.uk/21/68/21689e4ea85802f4d1eb2d0595c204ee81ca72ac71156ec6bc06662f278e9f42.jpg)
 
 [Desolation Twin](https://web.archive.org/web/20151204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desolation+Twin) | Art by [Jack Wang](https://web.archive.org/web/20151204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jack+Wang%22%5D)
 

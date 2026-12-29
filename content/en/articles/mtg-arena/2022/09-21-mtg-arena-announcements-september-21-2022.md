@@ -81,7 +81,7 @@ render_recovery: []
 # This Weekend:  
  The Arena Championship 1!
 
-![Tune in to the Arena Championship 1 Saturday, September 24 starting at 9 a.m. on Twitch](https://media.wizards.com/2022/images/daily/blog_arena_championship_1.jpg)
+![Tune in to the Arena Championship 1 Saturday, September 24 starting at 9 a.m. on Twitch](https://i.ormos.uk/68/74/6874986dfa8599fceffc7ab1832d9075792f2a2f10450a73199c735f143677c0.jpg)
 
 The biggest *MTG Arena* Premier Play event is finally here! [Arena Championship 1](https://magic.gg/events/arena-championship-1) will host [top *MTG Arena* players](https://magic.gg/standings/Arena%20Championship%201) September 24–25 for an epic competition with a $200,000 total prize pool and that will determine who goes on to the *Magic* World Championship.
 
@@ -89,7 +89,7 @@ This is an event you don't want to miss—and you won't, because you can [watch 
 
 # Bonus Play-In with Arena Championship 1 Decks!
 
-![Play with decks from the Arena Championship 1](https://media.wizards.com/2022/images/daily/bonus_playin_decks_org.jpg)
+![Play with decks from the Arena Championship 1](https://i.ormos.uk/2e/d6/2ed67be29641ce52d0ddd005da3c4233934d731f81e20bb1da851504ada31e6a.jpg)
 
 We've got a special bonus event happening alongside the [Arena Championship 1](http://magic.gg/events/arena-championship-1)—and it can even get you into next month's Qualifier Weekend. The Bonus Play-In: Arena Championship Showcase event features Best-of-One matches with the same decks used by the competitors in Arena Championship 1!
 
@@ -97,7 +97,7 @@ The Bonus Play-In: Championship Showcase event starts September 24 at 6 a.m. PT 
 
 # Arena Open Next Weekend!
 
-![Arena Open Dominaria United Limited, October 1–2, 2022](https://media.wizards.com/2022/images/daily/arena_open_oct_DMU.jpg)
+![Arena Open Dominaria United Limited, October 1–2, 2022](https://i.ormos.uk/74/81/7481bc8377c68ba1070649e70a0ee5563376a071a837854565e32140a5a60a3d.jpg)
 
 October starts off big with the Arena Open! Next weekend, October 1–2, compete in Best-of-One and Best-of-Three *Dominaria United* Limited matches for prizes up to $2,500! Plus, everyone who enters receives the Sheoldred, the Apocalypse Phyrexian card style:
 

@@ -54,7 +54,7 @@ render_recovery: []
 ---
 China's last hopes to retain the Champion trophy on local soil lay in the hands of Liu Yuchen, He Yue and Zhang Zhiyang. It wasn't going to be easy though, because they were matched against Yuuya Watanabe, Makihito Mihara and Yuuki Ichikawa in their semifinals.
 
-![](http://media.wizards.com/2015/events/gpbej15/SF2LiuHeZhang.jpg)  
+![](https://i.ormos.uk/d1/de/d1de97c6ccc6fba36bd2bb7e8d60a3567434f36c165129a2dab3dee8c1e9cc58.jpg)\
 *Liu Yuchen, He Yue and Zhang Zhiyang, China's final stalwarts!*
 
 * * *
@@ -119,7 +119,7 @@ Despite Zhang's best attempts, no creature could slip by, aside from the unblock
 
 **Zhang Zhiyang 0—Yuuki Ichikawa 2**
 
-![](http://media.wizards.com/2015/events/gpbej15/SF2IchikawaMiharaWatanabe.jpg)  
+![](https://i.ormos.uk/97/df/97df0d70c01dcd939e9dbd642aedc4b31140fa0693b7fe7b86f0e56ffab21b36.jpg)\
 *Yuuki Ichikawa, Makihito Mihara and Yuuya Watanabe will attempt to dazzle us one more time in the finals.*
 
 **Watanabe/Mihara/Ichikawa sweeps Liu/He/Zhang 3-0 and moves on to the second and final team draft of the weekend, where they will be playing to become potential Grand Prix Champions!**

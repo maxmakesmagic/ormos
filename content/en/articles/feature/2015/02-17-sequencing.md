@@ -117,7 +117,7 @@ Many cards fit into multiple categories. [Bitter Revelation](https://web.archive
 
 Let's return to the example involving [Awaken the Bear](https://web.archive.org/web/20150217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awaken+the+Bear). You've untapped, drawn your card, and face the following board state.
 
-![](http://media.wizards.com/2015/images/daily/LO20150216_card_plane.jpg)
+![](https://i.ormos.uk/6f/e0/6fe06b57517c18d6e52c64010fd2695fa23f50ca816ec5698baae404aaecf153.jpg)
 
 Your hand is Swamp, [Awaken the Bear](https://web.archive.org/web/20150217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awaken+the+Bear), and [Bitter Revelation](https://web.archive.org/web/20150217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitter+Revelation) and your opponent has no cards in his or her hand.
 
@@ -143,7 +143,7 @@ Play a land.
 
 Consider a slightly different situation.
 
-![](http://media.wizards.com/2015/images/daily/LO20150216_card_plane2.jpg)
+![](https://i.ormos.uk/d1/1b/d11b958fe45a7695fa2de7f7ea6487f4550bb220f22c3d92a4fd60e76d3f04e5.jpg)
 
 You've untapped and drawn and your hand contains Forest, [Rakshasa's Secret](https://web.archive.org/web/20150217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakshasa%27s+Secret), [Awaken the Bear](https://web.archive.org/web/20150217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awaken+the+Bear) and [Empty the Pits](https://web.archive.org/web/20150217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empty+the+Pits). Your opponent has three cards in his or her hand.
 

@@ -65,7 +65,7 @@ But it offers a pile of strong cards, that also allow for variability as new car
 
 I caught up with two Pro Tour Hall of Fame legends, Ben Stark and No. 14 Paulo Vitor Damo da Rosa to talk about why they are on this relatively fair deck, and what changes *Eldritch Moon* has brought the perennial deck.
 
-![](http://media.wizards.com/2016/events/gpind16/gpindianapolis16_Paulo-Playing.jpg)
+![](https://i.ormos.uk/cf/6b/cf6b46e042a922ec7ec6a814e85da822a482778361ac0facc3f4c348ef0dafa3.jpg)
 
 Damo da Rosa started, “To play the unfair deck, you need to get the metagame right. And not even really, ‘the metagame,' but you need to dodge people who are playing good sideboard cards against you.”
 
@@ -87,7 +87,7 @@ Here, Damo da Rosa referenced some of them changes he, Stark, and others have be
 
 [Grim Flayer](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Flayer) has already made its presence known in Standard at Pro Tour *Eldritch Moon*. The ability to have a conditional 4/4 for two mana, while also sculpting your draws and graveyard is just the sort of value that Abzan wants.
 
-![](http://media.wizards.com/2016/events/gpind16/gpindianapolis16_Ben-Stark.jpg)
+![](https://i.ormos.uk/82/2c/822c76a037ee3f761d696bd25392ee0f234643a2b887548faaf73b34e9c33953.jpg)
 
 It's a [Putrid Leech](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrid+Leech) from the days of yore that also helps in other areas. “And hitting [Lingering Souls](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) off [Grim Flayer](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Flayer) feels so good,” Stark said.
 
@@ -109,7 +109,7 @@ Though both [Grim Flayer](https://web.archive.org/web/20160827000000/http://gath
 
 The two-time World Champion Shahar Shenhar is a well-known enjoyer of Burn in Modern, and Stark outlined just why it's so impactful against decks like his. “Gain life; take a three-damage burn spell from their hand; and usually kill a creature. It's fantastic.” He also added that being able to escalate the spell by discarding a card like [Thoughtseize](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), which is terrible in the match up, just sweetens the deal.
 
-![](http://media.wizards.com/2016/events/gpind16/damo2.jpg)
+![](https://i.ormos.uk/b3/b5/b3b5559aa89d0e17c3726b09443be0febcbb927ebbcbfb56fe825f245846aebc.jpg)
 
 Though Abzan might be disadvantaged against a field of unfairness, these pros have figured out ways to turn that into flexibility. Though they all see potential for more committed delirium strategies for the deck, the whole point they are playing the deck is to less susceptible to the sideboard swingers—while packing a veritable ton of their own.
 

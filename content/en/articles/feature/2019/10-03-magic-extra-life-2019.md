@@ -91,7 +91,7 @@ Look how cute they are:
 
 The *Ponies: The Galloping* card set will be sold on HasbroPulse.com Oct. 22–Nov. 5 and will cost $50. Wizards of the Coast will donate thirty dollars ($30.00) to Extra Life benefiting Seattle Children's Hospital for each copy of *Ponies: The Galloping* trading card set it sells.
 
-![](https://media.wizards.com/2019/images/daily/3ABpKypdmH.png)
+![](https://i.ormos.uk/83/b4/83b4bdfaba8df94f15bd48b1e7d5d80060b1c5d5d2701437a8f13eeeb09556f9.png)
 
 # *Ponies: The Galloping* Playmats
 
@@ -107,7 +107,7 @@ Enchant your friends, rivals, and opponents with this playmat set featuring Prin
 
 *Ponies: The Galloping* playmat set will be sold on HasbroPulse.com Oct. 22–Nov. 5 and will cost $100 for the set of three playmats. Wizards of the Coast will donate eighty dollars ($80.00) per sale to Extra Life benefiting Seattle Children's Hospital.
 
-![](https://media.wizards.com/2019/images/daily/YfxKjvUP2J.png)
+![](https://i.ormos.uk/4c/fb/4cfb69914feec1dd45bbcbbd3cd8bbf5e7d47aa6e23f6ad65c3996f50de44391.png)
 
 # Uncut Sheet Auctions
 
@@ -129,7 +129,7 @@ Nov. 2, 4 p.m.–12 a.m. PT
 
 Finally, we're holding something of a competition among streamers to raise the most for Extra Life. Interested streamers can create Extra Life pages and join the [*Magic* super team](https://web.archive.org/web/20191003000000/http://extralife.wizards.com/)—competing either alone or in teams of up to six. The Top 8 teams will get access to codes for their audience, featuring an early-access premium card style for [Inspiring Veteran](https://web.archive.org/web/20191003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inspiring+Veteran).
 
-![](https://media.wizards.com/2019/images/daily/EMkHl6SKv4.png)
+![](https://i.ormos.uk/c6/cc/c6cc34ebb0a45fb21d612aa3cda1ed1a95139e603467f336ab8bac479ccedd0b.png)
 
 # Everything Else
 
@@ -137,16 +137,16 @@ There are even more ways to participate coming as well.
 
 *   4 *My Little Pony* and 1 Extra Life logo sleeves on *MTG Arena* with the proceeds (*less transaction fees*) donated to Extra Life, benefiting Seattle Children's Hospital.
 
-![](https://media.wizards.com/2019/images/daily/qmz7yoqryO.png)![](https://media.wizards.com/2019/images/daily/CTpxQPUOXD.png)![](https://media.wizards.com/2019/images/daily/CdK4gYM4Go.png)
+![](https://i.ormos.uk/93/e2/93e21a14163f76e36e8511e4adc5d27a2c6f5be0e723c02a837b6df56b642f87.png)![](https://i.ormos.uk/d6/16/d61659fbd927ce17c693c30d46bdcbd5b71467264503bd4aac54e62a165cc39b.png)![](https://i.ormos.uk/6a/b0/6ab0869f5e197b300fd6eb0dce09a562d02bc70d5c886ba33a1200aa05e37aac.png)
 
-![](https://media.wizards.com/2019/images/daily/8BtkzPPHy3.png)![](https://media.wizards.com/2019/images/daily/WuiedwRXPX.png)
+![](https://i.ormos.uk/5b/33/5b330f58d2290c8cac27adbd9ffef020942de6b50201aa02a3e33edda19b219a.png)![](https://i.ormos.uk/d5/37/d5379518b08529fa06e65fa781b499b8d293f0bc57abdf9f76e4d906886e413c.png)
 
 *   Donations of at least $20 during the Wizards of the Coast Extra Life streaming event on Nov. 2 from 3 p.m.–midnight PT will receive a *Magic Online* code, distributed by Extra Life, that redeems for one of each of the following:
     *   1 random alternate-art shock land (chosen from among [Blood Crypt](https://web.archive.org/web/20191003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Crypt), [Temple Garden](https://web.archive.org/web/20191003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+Garden), [Godless Shrine](https://web.archive.org/web/20191003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godless+Shrine), [Watery Grave](https://web.archive.org/web/20191003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watery+Grave), [Hallowed Fountain](https://web.archive.org/web/20191003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Fountain), [Sacred Foundry](https://web.archive.org/web/20191003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Foundry), [Overgrown Tomb](https://web.archive.org/web/20191003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Tomb), [Steam Vents](https://web.archive.org/web/20191003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steam+Vents), [Stomping Ground](https://web.archive.org/web/20191003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground), and [Breeding Pool](https://web.archive.org/web/20191003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breeding+Pool))
     *   1 nontradeable Ajani, Extra Life Mascot avatar
     *   1 nontradeable Twilight Sparkle, Princess of Magic and Friendship avatar
 
-![](https://media.wizards.com/2019/images/daily/23BmLW6QmG.png)![](https://media.wizards.com/2019/images/daily/2tv3xFPKyK.png)![](https://media.wizards.com/2019/images/daily/d8Kjex5eSD.png)
+![](https://i.ormos.uk/0f/48/0f48b0323db3aa2d45a764795a0ee805dfc38e58885d4f80783727f9ad00d238.png)![](https://i.ormos.uk/a7/b1/a7b17ad9b892b9751d708987940c6af8ff82c46e997e1b1c8a35f13c7f94b689.png)![](https://media.wizards.com/2019/images/daily/d8Kjex5eSD.png)
 
 ![](https://media.wizards.com/2019/images/daily/9UIHZolEIk.png)![](https://media.wizards.com/2019/images/daily/GGbyMFXdkU.png)![](https://media.wizards.com/2019/images/daily/t64LLTpZlv.png)
 

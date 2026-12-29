@@ -165,7 +165,7 @@ Let me show something most us have never seen in person.
 
   
 
-![](http://media.wizards.com/images/magic/daily/sf/sf220_box.jpg) 
+![](https://i.ormos.uk/e2/9e/e29eb02b0c3b12340110d53df861f1b4e6c8a0feff50f13a0e59058fb2034527.jpg)
 
   
 
@@ -185,7 +185,7 @@ The [recent Grand Prix in Philadelphia](/en/events/2012/gpphi12/nakamura-storms-
 
 Since time travel hasn't been invented (yet?), I needed a creative way to put us back into 1996. When I saw the box of *Mirage* it hit me: When we played in 1996 it was with "whatever we had opened from packs," just like in a Sealed event. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf220_equip.jpg) 
+![](https://i.ormos.uk/71/b5/71b542e7abd81df7c764f692b67c4fc947aa5fe9a30ab6ede4878314c326de89.jpg)
 
   
 
@@ -197,25 +197,25 @@ Let's meet the players:
 
 Nate Holt is one half of the [Walking the Planes](/en/articles/feature/2012/11-02-walking-the-planes-episode-8) duo. The traveler of the Multiverse would be a formidable opponent. Philadelphia was home-plane advantage for him. His mystical powers are only surpassed by his wit. Upon seeing the box of *Mirage* he quipped that it "Does not contain more than 70% ash." *Mirage* is, indeed, *old*. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf220_nate.jpg) 
+![](https://i.ormos.uk/ef/f6/eff68d02de3fb2418b214d82630a3c3d19ec8f0d442aa03142224a3614457dc8.jpg)
 
   
 
 Shawn Delp is the Silent Bob to my Jay. His fearsome beard is proof alone. He's also the guy I've shared **Magic** with all these years. Every time we meet I give him a new batch of cards to work with and test out the updated configurations of whatever Commander deck he just worked on. We know how each other plays so well that it's almost impossible to trick the other in games. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf220_shawn.jpg) 
+![](https://i.ormos.uk/8b/03/8b0338a3d20636c343a93bd51e4a52cc3108001fc0ac1182a56171fbe8dce72c.jpg)
 
   
 
 Mike Cummings is the newest face to **Magic** at the table. I shared the game with him in college about seven years ago, when *Ravnica: The City of Guilds* was released. I gave him a Tolsimir Wolfblood as one of his first cards. He still has it today, sitting in his Rhys the Redeemed Commander deck (one of three he had for the weekend). 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf220_mike.jpg) 
+![](https://i.ormos.uk/be/b0/beb015309a9598c45dcf2848e76bc1ee8f2aa37dd094d4391508a17265537b6c.jpg)
 
   
 
 Jon Corpora is a writer I've had the chance to work with in other ventures. While he carries himself to be a more competitive player, he isn't afraid to jump in where there's fun to be had. One whiff of *Mirage* and he was hooked. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf220_jon.jpg) 
+![](https://i.ormos.uk/2a/c5/2ac5a19e4ea5451b4f76e65772f2f953e6c710da5e032d01bf97e0f906df0d2f.jpg)
 
   
 
@@ -499,7 +499,7 @@ To frame just what we were working with, here are the decks we each built in the
 
 These decks were no joke.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf220_deck.jpg) 
+![](https://i.ormos.uk/5a/7d/5a7d056a19a27d7de87f896faaf3be14a9f86061c30836b745164680351f46b5.jpg)
 
   
 
@@ -511,7 +511,7 @@ While the cards were created eons ago, we played with the experience and knowled
 
 Except for Jon, who just played three Mountains in a row, we all had some action. Mike switched to attack mode by adding Crypt Cobra on his third turn and Unseen Walker on his fourth. Shawn, to Mike's left, had plenty of Forests. My fourth turn let me play both Cadaverous Knight and Feral Shadow. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf220_unseen.jpg) 
+![](https://i.ormos.uk/2c/ed/2ced0fd30f36e5cc7d2606242624a02e3002a4739768c8dc67fc67c701fdee08.jpg)
 
   
 
@@ -559,13 +559,13 @@ While in a precarious position and asking his enemy for help, Jon didn't relent 
 
 Nate skipped stealing back the Djinn and just added Quirion Elves and Sea Scryer to the table. I didn't hesitate in taking the Emberwilde Djinn with ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif) before I cast Regeneration on Giant Mantis. With a lethal attack at Jon incoming, he fired back in a dying flail by Dark Banishing my enchanted Mantis. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf220_banish.jpg) 
+![](https://i.ormos.uk/8b/50/8b5036d88ccc23aaaca136e34cf644d03035351ccf859c768d9f0b61d6d1df05.jpg)
 
   
 
 Mike took the Djinn on his upkeep again and attacked Shawn with Unseen Walker. At 7 life, Shawn passed on the Djinn game and instead tapped Subterranean Spirit to wipe out a pile of creatures with 1 toughness. He dug Nate down to 10 before adding Burning Shield Askari to the mix. Nate's lonely Stalking Tiger didn't seem enough to stop the bleeding. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf220_sub.jpg) 
+![](https://i.ormos.uk/33/39/3339b85a860f052b080663bf5617d6ea86ca37c6fbf88732a5d2418df6b99936.jpg)
 
   
 
@@ -575,7 +575,7 @@ Shawn put an upkeep ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3
 
 I untapped and couldn't pay 2 life fast enough for the Djinn, then sacrificed it for Ravenous Vampire's upkeep cost. Nate's audible "Ah ha!" was followed by concern when I played my eighth land and pointed a 7-damage Kaervek's Torch at Shawn's head. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf220_torched.jpg) 
+![](https://i.ormos.uk/2e/6f/2e6ff178370afb0b6d66e75c54a38416abe9191360871884c0b81540dad1567b.jpg)
 
   
 
@@ -583,7 +583,7 @@ He died surprised.
 
 My follow-up attack on Nate was less than successful thanks to the regenerating Locust Swarm. Nate's Sandbar Crocodile phased out and he simply passed back to me. With Zombie Mob already in hand I decided to sacrifice Feral Shadow to Ravenous Vampire, putting it up to a 5/5, and attack. Nate's Stalking Tiger traded with my Dirtwater Wraith and the Locus Swarm regenerated from my Vampire. But that set the stage for a massive Zombie Mob with five +1/+1 counters. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf220_mob.jpg) 
+![](https://i.ormos.uk/a0/78/a07883d72a3882f32a39695fe63dfe5ccb4e3c6fce2371a76586f321becfe19c.jpg)
 
   
 
@@ -621,6 +621,6 @@ Join us next week when a hare-brained scheme comes to fruition. See you then!
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Top.jpg) 
+![](https://i.ormos.uk/7b/a8/7ba8e27def8e622359160b196a7eb150b7c0445ebac192b4297895936d4745e8.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20130709061619/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/returntoravnica/productinfo) [![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20121106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&set=[%22Return%20to%20Ravnica%22])
+[![](https://i.ormos.uk/4e/db/4edb5adbc1813e89efc1723d254f487220c70b1d0556c71934deebcbd51a7bab.jpg)](https://web.archive.org/web/20130709061619/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/returntoravnica/productinfo) [![](https://i.ormos.uk/c0/e4/c0e43759660621d7f8ee70ca40d6e96a07ffd5dfc2b12dff3c8b14ed7a33bb77.jpg)](https://web.archive.org/web/20121106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&set=[%22Return%20to%20Ravnica%22])

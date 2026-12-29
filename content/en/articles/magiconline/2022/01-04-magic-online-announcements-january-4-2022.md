@@ -101,7 +101,7 @@ All paid accounts on file as of last week's downtime have been given a Vintage P
 
 **This is the last week to use your Vintage Point if you haven't yet done so!** *Unused Vintage Points will be removed from accounts on January 12.*
 
-![Vintage Cube Entry](https://media.wizards.com/2021/images/daily/img_vintagecubeentry.png)
+![Vintage Cube Entry](https://i.ormos.uk/7c/e9/7ce9048fd34a1925924c0681b88520377119caa3ca3260f434a787d4ea7eba39.png)
 
 * * *
 

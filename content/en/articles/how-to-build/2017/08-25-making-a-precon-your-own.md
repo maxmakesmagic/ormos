@@ -60,7 +60,7 @@ archive_source:
   sha256: 29d9caa017f231638d4db70c456c5c37b9afea6ecc5dd974c177d37859f0037b
 render_recovery: []
 ---
-![](http://media.wizards.com/2017/images/daily/HB20170825_C17.png)
+![](https://i.ormos.uk/e5/f7/e5f7617bc2be6e8b5ad1a81f4e6c656486c3cf684d9a10ecde56dfe24c541af5.png)
 
 You've just gotten one of the *Commander (2017 Edition)* preconstructed decks. After a few games, you start thinking about customizing the deck, adding improvements and refinements that make it yours. You could move in any direction with all the cards available to you—but where does one start?
 
@@ -92,11 +92,11 @@ Every deck is a series of trade-offs, so it's best to arrange the deck in way th
 
 For "Feline Ferocity," the major theme is Cat tribal, so I would use a search like this:
 
-![](http://media.wizards.com/2017/images/daily/HB20170825_Criteria.jpg)
+![](https://i.ormos.uk/b2/e3/b2e364434521e8ae3d782547f34253576daccd458ae13d4ca88060b18060cb57.jpg)
 
 To get results [like this](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?page=0&action=advanced&output=spoiler&method=visual&color=+@%28+%5BG%5D%7C%5BW%5D%29&subtype=+%5B%22Cat%22%5D):
 
-![](http://media.wizards.com/2017/images/daily/HB20170825_Results.jpg)
+![](https://i.ormos.uk/62/48/62483413c232ab86e8ce8c2eb5254b32e620ff72e256768fc6b4efb9522927d9.jpg)
 
 I keep a document with links for each useful set of searches to make it easier to revisit and revise in the future.
 

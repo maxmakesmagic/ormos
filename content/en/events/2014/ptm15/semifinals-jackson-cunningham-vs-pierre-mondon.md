@@ -58,7 +58,7 @@ As they sat down to their match, Pierre Mondon offered Jackson Cunningham his ha
 
 It was a very similar match-up to the one Cunningham had faced against Yuuki Ichikawa in the quarters. Cunningham thought his White-Green Aggro was an underdog overall, but had managed to take down Ichikawa's Jund Planeswalkers in three games. Mondon's list differs by having more main-deck removal and [Read the Bones](https://web.archive.org/web/20140804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Read+the+Bones) over some of the Planeswalkers. 
 
-![](http://media.wizards.com/2014/events/ptm15/sf_cunningham_mondon.jpg)
+![](https://i.ormos.uk/f6/98/f69813328d09a3c231e762b5f6cefdfe7021fe3404d7a2ceb911374fc880889a.jpg)
 
 *Jackson Cunningham and Pierre Mondon intend to make the most of their first Pro Tour Top 8s.* 
 
@@ -88,7 +88,7 @@ Again Cunningham had to ship back his opening seven in Game 2. Mondon had turntw
 
 It was hardly the beatdown draw that Cunningham had hoped for. He spent his third turn on [Mana Confluence](https://web.archive.org/web/20140804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Confluence) and [Voice of Resurgence](https://web.archive.org/web/20140804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence). Mondon played a second Courser and then a land off the top, gaining two. Cunningham turned both his monsters sideways. Mondon put one of his Coursers in front of the [Experiment One](https://web.archive.org/web/20140804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Experiment+One) and watched it fall to Cunningham's [Selesnya Charm](https://web.archive.org/web/20140804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Charm). He didn't mind. Who can complain when they're at 18 on turn five against a beatdown deck and sitting on a handful of action? 
 
-![](http://media.wizards.com/2014/events/ptm15/sf_mondon.jpg)
+![](https://i.ormos.uk/c4/b5/c4b52f373357b8f10d5c5c562f12a03410ee3e6086690d226e09ae504af2284b.jpg)
 
 *Mondon's suite of removal and planeswalkers allows for a powerful game-plan based on attrition.* 
 

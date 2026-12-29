@@ -167,7 +167,7 @@ So how to build around Heartless Summoning? Good question. Let's see if I can an
 
 There are a couple things I need to keep in mind about Heartless Summoning before I begin. First, it costs two mana. The ideal mana-curving play, then, would be to cast a five-drop creature of some sort of terrifying nature. It would roll out for only three mana! Of course, it'll be weakened by my heartlessness, so it should have a toughness greater than one.
 
-![](http://media.wizards.com/images/magic/daily/ftl/fygdfhgjkhnilujduyfjbgjsndthjgfhj.jpg) 
+![](https://i.ormos.uk/f0/8c/f08c5c3b96110e3210897b1de76ce961140a7096b6e192e5e048d20656fa2f93.jpg)
 
 Heartless Summoning | Art by [Anthony Palumbo](https://web.archive.org/web/20110915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Anthony+Palumbo%22])
 
@@ -252,7 +252,7 @@ There's lots of rotating ideas in this one. As always, be sure to pick your own 
 
 This fully black concoction jumbles together lots of the cool ![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif) or ![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif) cards. Magus of the Coffers seems fun; Drana, Kalastria Bloodchief seems extra fun... with extra mana! The deck really found its direction when I reread Reaper of Sheoldred. The Reaper never really impressed me during its debut some four or five months ago. Due to the amount of quality black infect creatures to reduce with Heartless Summoning, however (I'm thinking full doses of Skithiryx, the Blight Dragon and Hand of the Praetors), I decided to go Phyrexian.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl160_sheoldred.jpg) 
+![](https://i.ormos.uk/92/d9/92d94550a8c3012d8a6627eb0bde208f19a8cb702c4bcf16237d38906a02b67b.jpg)
 
   
 

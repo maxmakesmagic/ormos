@@ -71,7 +71,7 @@ render_recovery: []
 ---
 *"Masters of the arcane savor a delicious irony. Their study of deep and complex arcana leads to such a simple end: the ability to say merely [yes or no](https://web.archive.org/web/20150817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)."*
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Calculated-Dismissal.jpg)
+![](https://i.ormos.uk/b3/a7/b3a7f283713a2917b670ccd6cb00a73d8c11285f5bf0b17468436f911935b691.jpg)
 
 [Calculated Dismissal](https://web.archive.org/web/20150817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Calculated+Dismissal) | Art by [Karl Kopinski](https://web.archive.org/web/20150817000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Karl%20Kopinski%22%5D)
 
@@ -187,7 +187,7 @@ We've touched on playing with permission spells in our [previous discussions of 
 
 Later in the game, though, you sometimes have the luxury of being more selective with your permission.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Clash-of-Wills.jpg)
+![](https://i.ormos.uk/93/06/9306b9371ea74a953a15a42e7db9e0258fce28fd95cf010e6aa99a9e5b3034a6.jpg)
 
 [Clash of Wills](https://web.archive.org/web/20150817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clash+of+Wills) | Art by [Yan Li](https://web.archive.org/web/20150817000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Yan+Li%22%5D)
 
@@ -203,7 +203,7 @@ Permission spells do have one weakness that can sometimes be exploited: They mus
 
 If you can create a situation where you're ahead on the board, then your opponent won't be able to continue sitting on his or her counters. If your opponent passes with three Islands untapped, you might just want to attack with your [Rakshasa Deathdealer](https://web.archive.org/web/20150817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakshasa+Deathdealer) and pump it up! After a few turns of this, you'll force your opponent to make the first move, and perhaps open a window for you to resolve a spell.
 
-![](http://media.wizards.com/2015/images/daily/cardart_KTK_Rakshasa-Deathdealer.jpg)
+![](https://i.ormos.uk/fa/7c/fa7ca3b719e13c31d32558fe2274ea63a541901b444361f057b276a6410d158c.jpg)
 
 [Rakshasa Deathdealer](https://web.archive.org/web/20150817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakshasa+Deathdealer) | Art by [John Severin Brassell](https://web.archive.org/web/20150817000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22John+Severin+Brassell%22%5D)
 

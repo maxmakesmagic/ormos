@@ -67,39 +67,39 @@ Today's news is a bit less earth-shattering, but it's still the newest nugget of
 
 First, we have the booster packs, and first up on the booster packs is the baddest Demon Planeswalker this side of the Multiverse.
 
-![](http://media.wizards.com/2015/images/daily/u55vORv4FD.png)
+![](https://i.ormos.uk/2d/26/2d267982c15d3087bb40dcae63e7e9e9e6c1c1d9c0677d06bc834c82e4a59c7e.png)
 
 Next up is a familiar-looking Merfolk. Kiora, is that you?
 
-![](http://media.wizards.com/2015/images/daily/sdvcQSOBSH.png)
+![](https://i.ormos.uk/1f/ff/1ffff53e147abec53f24ea2ca75eb3d2781fe48740d6d626e2262e9c16cbc826.png)
 
 Next up we have this . . . thing. It's an Eldrazi I presume, but man is that thing terrifying.
 
-![](http://media.wizards.com/2015/images/daily/eaRmSpElg4.png)
+![](https://i.ormos.uk/85/cc/85cc57172722e05268f84feee1acc315e52c950d5b5af2b3a1375571bd018a33.png)
 
 Back on the other end of the normal/weird scale, we have a creature that might look familiar to anyone who has picked up *Duel Decks: Zendikar vs. Eldrazi*—Veteran Warleader!
 
-![](http://media.wizards.com/2015/images/daily/wQPtnUDKM0.png)
+![](https://i.ormos.uk/02/ad/02ad80d4a739db9c2a75c1aa1d2dd7820c1fad2538b72fe1a66f7501cafdadde.png)
 
 Finally, we have a mug you should start getting used to. Gideon's all over *Battle for Zendikar*, and boy does he have his determined face on.
 
-![](http://media.wizards.com/2015/images/daily/WbvMjXXUQO.png)
+![](https://i.ormos.uk/12/e3/12e3bd72bd6f8b7bdcf0547fc9f6d0e2364a0a9264c8ae5f4597955aa96cecfe.png)
 
 The boosters can all be picked up in booster boxes that look a little like this. Look, more Gideon!
 
-![](http://media.wizards.com/2015/images/daily/OnYHIdyxyo.png)
+![](https://i.ormos.uk/a5/b4/a5b4736098d9d1c392c7cd7dedcdc67232e5ad13ff63bfa0d1964199624960b2.png)
 
 And, of course, we have the Fat Pack as well, with Gideon looking pretty menacing in the foreground, and facing off against Ulamog in the background.
 
-![](http://media.wizards.com/2015/images/daily/h7tQa6ux0J.png)
+![](https://i.ormos.uk/e5/0c/e50c2a9a3b43e37f5b86b5949f9c67f36ab29f77933dab4507d2997fa1c23b67.png)
 
 Taking a break from Gideon, *Battle for Zendikar* will also have an Event Deck! This one looks a little something like this:
 
-![](http://media.wizards.com/2015/images/daily/g0SbtVDaBQ.png)
+![](https://i.ormos.uk/3c/38/3c38884f045905800860f7a9fbdc324c03355d5f35273cb227bef3b677a810a7.png)
 
 Which brings us to the Intro Packs. We showed off four of the face cards at PAX, but we figure we might as well just show off all five today. Because we like you.
 
-![](http://media.wizards.com/2015/images/daily/cBLFNymhj2.png)
+![](https://i.ormos.uk/30/f3/30f36a2118396c3abadd7e957e81ee6dd6f445987f9b04f35a6794dc61f715c5.png)
 
 Let's take a better look at the one face card you haven't seen.
 
@@ -107,4 +107,4 @@ Let's take a better look at the one face card you haven't seen.
 
 You can get all of these, together with so, *so much* Gideon determined-face staring back at you, when *Battle for Zendikar* releases October 2. And come back next week as previews for the set kick into high gear!
 
-![](http://media.wizards.com/2015/images/daily/BvfgphQ8kD.png)
+![](https://i.ormos.uk/c6/99/c699c3b4de8a90ed461f602cf04661dd639762219b9c6409ee2a807f2e6f4f7e.png)

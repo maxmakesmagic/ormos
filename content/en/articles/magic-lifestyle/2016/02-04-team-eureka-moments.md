@@ -89,7 +89,7 @@ With the Pro Tour still several weeks away, the first chance for the team to get
 
 "I believe that everyone goes to the Prerelease!" Larsson exclaimed. "Prereleases have been something me and my teammates have always has been fond of—just like any other *Magic* player. While trying to have fun, we try to remember what works and what doesn't in the new Limited format and discuss it in the forums right after the event."
 
-![](http://media.wizards.com/2016/images/daily/ML20160204_EU.jpg)
+![](https://i.ormos.uk/35/8a/358ad60d1d997baac9aa3407ca21e261a2677564a64180e6b944fe11ec7803db.jpg)
 
 You might think there is a temptation to take a weekend off for the release of the new set, but with the team spread out across so many European nations, it is actually crucial to attend Release events, since that is the first real opportunity to play with the new cards in the Booster Draft format.
 

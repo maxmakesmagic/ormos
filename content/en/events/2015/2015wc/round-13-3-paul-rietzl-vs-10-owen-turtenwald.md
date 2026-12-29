@@ -73,7 +73,7 @@ When asked how he felt about the matchup, Rietzl was characteristically himself.
 
 "I think Abzan Control is considered favored against Hangarback Control, but my list is fairly different—obviously." Rietzl's deck has the [Hangarback Walker](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker)s, but skews much more controlling than the other lists generally did. Many of the "Hangarback Abzan" lists are Abzan Aggro with [Hangarback Walker](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker)s; Rietzl's deck is decidedly not that.
 
-![](http://media.wizards.com/2015/events/2015wc/r13_rietzl_turtenwald.jpg)  
+![](https://i.ormos.uk/76/82/76829254eef49bde30dfb7a13dd4adbfc54c311659bf1f50beebf3337413ab7b.jpg)\
 *While Paul Rietzl was keeping his head above water, Owen Turtenwald had his sights set on a near Top 4 lock.*
 
 The board sweepers in Turtenwald's Abzan Control can provide some advantage, but the seemingly endless kill spells from the deck can do that as well. It looks on paper like Owen is advantaged, but there are some whammies that can do some work for Paul.
@@ -86,7 +86,7 @@ For Rietzl, things weren't as clear-cut. He missed his turn four land drop, and 
 
 The next turn, Rietzl went to town even more. Turtenwald cast an [Elspeth, Sun's Champion](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion) and made three blockers, but the morphed creature was [Den Protector](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector). So Paul's clean line was to megamorph it, return [Dromoka's Command](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command), then cast the instant to add a third +1/+1 counter and attack the Elspeth. The little Soldiers couldn't block, so Rietzl took down the powerful Planeswalker, no fuss, no muss. Though the den mother was hit by [Ultimate Price](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ultimate+Price), she did some serious work.
 
-![](http://media.wizards.com/2015/events/2015wc/r13_rietzl.jpg)  
+![](https://i.ormos.uk/15/ab/15ab2aca039cc7958fa03fc3db9aeea19c2639c27844b62068a456f86d2fa6b7.jpg)\
 *Rietzl was not one to back down from a classic Abzan standoff of one-for-ones for days.*
 
 At this point, all the one-for-ones had drained Turtenwald of cards, and he was sitting on just the lonely [Dragonlord Dromoka](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Dromoka). However, it played a pretty good roadblock, especially with newly minted [Nissa, Sage Animist](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Sage+Animist). Rietzl's army was now [Fleecemane Lion](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion), [Siege Rhino](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) [Wingmate Roc](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc), and [Wingmate Roc](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc)'s buddy, and the scores were 13-10 in Rietzl's favor. Rietzl had figured out that Turtenwald didn't have the [Languish](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish) he was fearing, so the [Wingmate Roc](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc)s were battlefield ready.
@@ -97,7 +97,7 @@ That's when the game-deciding play came down. Turtenwald drew and cast a [Den Pr
 
 On Rietzl's turn, he cast the Elspeth and destroyed all creatures with power four or greater. Turtenwald megamorphed his [Den Protector](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) and returned [Bile Blight](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight). He then targeted his [Dragonlord Dromoka](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Dromoka), bringing its power below the Elspeth threshold, but not enough to kill it. This Dragonlord-saving technique, plus a [Siege Rhino](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) off the top finished Rietzl before he could get deep into his rhino chain.
 
-![](http://media.wizards.com/2015/events/2015wc/r13_turtenwald.jpg)  
+![](https://i.ormos.uk/93/a7/93a7aaaa2a59d61b07fef349ba2b8406b91753eb624674e85abf309164f42858.jpg)\
 *Turtenwald remains focused, no matter what's at stake.*
 
 While sideboarding, Rietzl kept having to refer to his notes. "How am I supposed to take something out, when everything's perfect, you know?" he asked.

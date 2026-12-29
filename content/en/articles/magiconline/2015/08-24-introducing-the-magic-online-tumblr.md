@@ -67,21 +67,21 @@ We wanted to make a place where you could ask questions and see what's on the mi
 
 The *Magic Online* Tumblr is maintained by two folks on the *Magic Online* team—Robert Schuster answers questions from the perspective of MTGO R&D while Lee Sharpe gives insight into how we run events. They were kind enough to [introduce themselves](http://wizardsmtgo.tumblr.com/post/125380573609/the-magic-online-tumblr-begins) via a Tumblr post too:
 
-![](http://media.wizards.com/2015/mtgo/8-24-2015_Tumblr_img.5.png)
+![](https://i.ormos.uk/8d/71/8d719f885819efd80af6b86217f0e764d8bc51c215e3947e415d5a2c4c8e0170.png)
 
 The Tumblr has been running for a few weeks now and they've already covered a wide variety of topics.
 
 Lee has given some [helpful tips](http://wizardsmtgo.tumblr.com/post/125808658764/ive-had-a-mtgo-account-for-a-while-but-rarely) about *Magic Online* hotkeys:
 
-![](http://media.wizards.com/2015/mtgo/8-24-2015_Tumblr_img1.png)
+![](https://i.ormos.uk/95/65/9565204c7d7836eaa6ccf8226e7c2c2278a429c74f7e80a64fa3bb5401103b81.png)
 
 Robert has given [shout outs](http://wizardsmtgo.tumblr.com/post/125463308834/today-is-a-good-day-for-a-mtgo-stream) to some great *Magic Online* streamers (check out [LoadingReadyRun](http://www.twitch.tv/loadingreadyrun) if you haven't already).
 
-![](http://media.wizards.com/2015/mtgo/8-24-2015_Tumblr_img2.png)
+![](https://i.ormos.uk/e6/fa/e6faf57cb2741a2ac2e7d4a569035580d11e914fffffb6df458f97ab1b93eea3.png)
 
 It's not all helpful advice and development stories—some [truly bizarre things](http://wizardsmtgo.tumblr.com/post/126487519264/what-has-been-the-most-entertaining-mtgo-bug-to) have been born from the Tumblr, baby Giddeons for example:
 
-![](http://media.wizards.com/2015/mtgo/8-24-2015_Tumblr_img3.png)
+![](https://i.ormos.uk/4d/c8/4dc81776261f22d18ef1a6183e44553f91cce721538837838f052c9544cb536e.png)
 
 Big thanks to [chandra-nalaar](http://chandra-nalaar.tumblr.com/post/126445675096) for the illustration. She really captured the fatherly love in Gideon's eyes.
 

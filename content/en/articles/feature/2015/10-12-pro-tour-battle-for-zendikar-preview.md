@@ -73,7 +73,7 @@ Whatever their record (ranging from 0-3 to 3-0), all the players get to continue
 
 On Friday afternoon, everyone will play five rounds of Standard. Just like the Draft rounds, it's best two out of three, spread over 50-minute rounds (plus extra turns to help settle most of the outstanding matches at the end of the round). Once again, players are paired by record, and although the math isn't always perfect, you always end up with only one or two players ending Day One with a perfect 8-0 record (approximately 200 people win Round 1, get paired against each other in Round 2, 100 get to 2-0, 50 to 3-0 etc.). For almost everyone, it isn't about getting to 8-0. The number that matters is *twelve*—that's 12 *match points*, with 3 awarded for each win and 1 awarded to each player after the (relatively infrequent) drawn matches. You get nothing for losing, so winning four matches is the threshold for making Day Two.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Dutiful-Return.jpg)
+![](https://i.ormos.uk/38/62/3862f025c3fc9d0aba2131c0fd455fc9b81b775608e520a88969ca8c28a742d8.jpg)
 
 [Dutiful Return](https://web.archive.org/web/20151012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dutiful+Return) | Art by [Anna Steinbauer](https://web.archive.org/web/20151012000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Anna+Steinbauer%22%5D)
 
@@ -99,7 +99,7 @@ There's a clue somewhere in the name—Pro Tour *Battle for Zendikar* has the ne
 
 In the Draft rounds, you're going to see a breathtaking range of gameplay. This definitely isn't a set where you're going to see the same cards over and over and over again. Just think about the uncommons for a moment—with 24 booster packs being opened in a draft, and three uncommons in each pack (ignoring the mildly-math-messing issue of foils), that makes 72 uncommons at a draft table. That's less than one of each uncommon! In smaller sets, you can see players building up many copies of particular commons, and even hitting several of particular uncommons. That's just much harder to do in *BFZ*, and it's going to favor the players who have really done their homework.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Rolling-Thunder.jpg)
+![](https://i.ormos.uk/96/d4/96d4f8729e882d1d0521a3aa862c05cbd3cf8fefdeb19a69d25836c1b82754fb.jpg)
 
 [Rolling Thunder](https://web.archive.org/web/20151012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rolling+Thunder) | Art by [Yohann Schepacz](https://web.archive.org/web/20151012000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Yohann+Schepacz%22%5D)
 
@@ -133,7 +133,7 @@ The Hall of Famers are entitled to play at every Pro Tour, and it's always excit
 
 *Silver* is the level with the most diversity. There are players here with fantastic results—Pro Tour champions like Stanislav Cifka, *Magic Online* champions like Lars Dam, World *Magic* Cup captain Tzu Ching Kuo, or 2013-14 Player of the Year, Jérémy Dezani of France. Then there are people like Fabrizio Anteri, busily compiling one of the best Grand Prix careers imaginable without yet quite being able to deliver on the highest stage. This could be his season to shine.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Angelic-Gift.jpg)
+![](https://i.ormos.uk/e8/bd/e8bd0227235475fff938e75d9969e3534ecb89680ceb5122647ffe6e99bf41d4.jpg)
 
 [Angelic Gift](https://web.archive.org/web/20151012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Gift) | Art by [Josu Hernaiz](https://web.archive.org/web/20151012000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Josu+Hernaiz%22%5D)
 

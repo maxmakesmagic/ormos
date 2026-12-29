@@ -62,7 +62,7 @@ That was not to say that they were a weak team. After all, they're all Grand Pri
 
 Their style was pretty clean and crisp. After separating their cards by colors, they sorted all cards in each color by mana cost, just to get a feel of what each color's mana curve looked like. This way, it was easy to identify which color lacked two-drops, or had too many four-drops, for example. As a matter of fact, this is one of the ways you'll be able to compensate for the lack of a good curve, by pairing a color with a adequate two-drops with another color that is devoid of any.
 
-![](http://media.wizards.com/2015/events/gpbej15/KatoYasookaKakumae1.jpg)  
+![](https://i.ormos.uk/60/a5/60a522073f914ba0a0cf93c497926af1f5ca4b597f4c27dafb06cbf15d73a7a6.jpg)\
 *The embarrassing pool of Black cards.*
 
 It was clear as day that they didn't have the Blue-Black Ingest deck they desired. [Murk Strider](https://web.archive.org/web/20151025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murk+Strider)s were spotted on the sidelines and Kakumae could only lament that they didn't have the Ingest deck. As a matter of fact, their Black cards were pretty embarrassing and offered nothing spectacular. Kato said, "these Black cards such as [Mire's Malice](https://web.archive.org/web/20151025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mire%27s+Malice) would probably serve as the sideboard for the Blue deck. We will swap out the Red for the Black when we play against Black-Green Ramp decks. That way, we have a way to empty after hands after they spend a lot of resources to ramp their mana."
@@ -77,7 +77,7 @@ Nope, not really. They didn't have the staples for that either. Instead, it was 
 
 "Red-Green, no good," Yasooka couldn't have put it any simpler.
 
-![](http://media.wizards.com/2015/events/gpbej15/KatoYasookaKakumae2.jpg)  
+![](https://i.ormos.uk/cc/2a/cc2a34630d6a57fc2539b31cf831b994efa89c24709cd23b4ffa38518cb2e160.jpg)\
 *Shota Yasooka, Kazuki Kato and Teruya Kakumae wrecking their brains.*
 
 # What's Next?
@@ -86,7 +86,7 @@ Nope, not really. They didn't have the staples for that either. Instead, it was 
 
 Double [Lifespring Druid](https://web.archive.org/web/20151025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifespring+Druid), double [Natural Connection](https://web.archive.org/web/20151025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Natural+Connection)s and a single [Nissa's Renewal](https://web.archive.org/web/20151025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Renewal) formed the cornerstone of the mana base, further supplemented by [Canopy Vista](https://web.archive.org/web/20151025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canopy+Vista) and a pair of [Evolving Wilds](https://web.archive.org/web/20151025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds). The powerful Green bombs naturally joined the foray, including [Greenwarden of Murasa](https://web.archive.org/web/20151025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greenwarden+of+Murasa) and [Oran-Rief Hydra](https://web.archive.org/web/20151025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oran-Rief+Hydra).
 
-![](http://media.wizards.com/2015/events/gpbej15/KatoYasookaKakumae3.jpg)  
+![](https://i.ormos.uk/a8/20/a820d9ab2f0025de090c5f520981d09e3fb66a1fcca15f75b4ac11c393fd4e9b.jpg)\
 *Shota Yasooka endorses the 5-Color deck to jam in as much power as possible.*
 
 What were the payoff cards for dabbling into all five colors?

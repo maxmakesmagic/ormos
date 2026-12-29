@@ -109,7 +109,7 @@ But it's the other ability that really provides the crucial bit, the sought-afte
 
 Let this sink in: *Even if your opponent kills it, you're still getting three cards.*
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/sewngzfqnm_rc25_cardart1.jpg)
+![](https://i.ormos.uk/aa/1d/aa1d9f345db63ca61eab805367c9b0a1fd9795b70dc89f03f38e3982a536c7a7.png)
 
 Soul of Innistrad | Art by [Adam Paquette](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Adam+Paquette%22%5D)
 
@@ -256,7 +256,7 @@ The graveyard deck has been close for a while in Standard—and Soul of Innistra
 
 The deck has always been outstanding at milling itself quickly, but it had a problem with drawing the right combinations of cards. What if you draw all self-mill and didn't find any gas? What if your opponent killed off your one or two huge [Nighthowler](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nighthowler)s? Then you would suddenly find yourself sitting in a town called Mercy, staring at the top of your library and desperately hoping to find a [Whip of Erebos](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos).
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/sewngzfqnm_rc25_2.jpg)
+![](https://i.ormos.uk/4b/d6/4bd6d32592d54a33f0923158ada622d47e8bdc423b37700e0c7ac34eff328bb2.jpg)
 
 Soul of Innistrad radically changes how this deck plays. Now it almost never runs out of gas!
 

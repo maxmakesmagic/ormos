@@ -66,7 +66,7 @@ Austria's Oliver Polak-Rottmann is no stranger to GP Top 8's. This was his fourt
 
 Both players are playing extremely similar versions the Jeskai Black deck that propelled both Jon Finkel and Owen Turtenwald to the Top 8 of Pro Tour Battle for Zendikar. Polak-Rottmann has [Dragonlord Silumgar](https://web.archive.org/web/20151025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Silumgar), [Negate](https://web.archive.org/web/20151025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate), and an extra [Kolaghan's Command](https://web.archive.org/web/20151025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kolaghan%27s+Command) where Lanthier has [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20151025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan%2C+the+Dragonspeaker), an extra [Wild Slash](https://web.archive.org/web/20151025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Slash) and an extra [Dispel](https://web.archive.org/web/20151025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel). The decks are packed to the gills with reactive two-for-ones. It was unlikely to be a quick affair.
 
-![](http://media.wizards.com/2015/events/gpqc15/gpqc15-SemiFinal-Lanthier.jpg)  
+![](https://i.ormos.uk/4f/72/4f7277a81d43b6773f668c128676abf13f55e50a7e97a8c28244d51712c0109f.jpg)\
 *Dan Lanthier*
 
 **The Games**
@@ -91,7 +91,7 @@ Polak-Rottmann found a [Mystic Monastery](https://web.archive.org/web/2015102500
 
 Lanthier untapped, got a free dragon, and now the end was in sight. [Duress](https://web.archive.org/web/20151025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) took Polak-Rottmann's last card, and not even a topdecked Tasigur could save him.
 
-![](http://media.wizards.com/2015/events/gpqc15/gpqc15_SemiFinal-Polak-Rottmann.jpg)  
+![](https://i.ormos.uk/a0/73/a073be43f97bfcc223ec7a2395f5742deecf826cf7eae532091b60682bc2528b.jpg)\
 *Oliver Polak-Rottmann*
 
 *Polak-Rottamnn 1 – Lanthier 1*

@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Coming off of his top eight at Pro Tour *Magic 2015* a few weeks ago, Yuuki Ichikawa has come within striking distance of a top eight here at Grand Prix Kobe. Looking at the standings, a win this round would likely put him into top eight, while a loss will keep him on the sidelines. So far this weekend his Blue-Red [Splinter Twin](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) deck treated him very well.
 
-![](http://media.wizards.com/2014/events/gpkob14/r15_ichikawa_ougi.jpg)
+![](https://i.ormos.uk/48/e2/48e29a704eef57bed774f937c88d2cd183364c22696904f3c8129b6cf3a76943.jpg)
 
 His opponent, Tokyo area player Hirato Ougi, sat down to the feature match area with his White-Blue-Red midrange deck. Having had success with it so far this Pro Tour Qualifier Season, he hoped to ride his [Lightning Angel](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Angel)s and [Vendilion Clique](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique)s past the two-time Pro Tour top eight competitor and into his first Grand Prix top eight.
 
@@ -80,7 +80,7 @@ Ougi, unphased, fired up his [Celestial Colonnade](https://web.archive.org/web/2
 
 **Ichikawa 1-1 Ougi**
 
-![](http://media.wizards.com/2014/events/gpkob14/r15_ougi.jpg)
+![](https://i.ormos.uk/17/b1/17b1f6795e4195d4859c209ac0fcdbb96ffd7a3fb920c3088da1c76d8999f18d.jpg)
 
 *Hirato Ougi*
 

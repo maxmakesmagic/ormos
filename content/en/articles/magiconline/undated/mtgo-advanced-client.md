@@ -58,18 +58,18 @@ There are a handful of ways you can change the stops you have set in *Magic Onli
 
 *Before a Match Begins:* Click on the **Account** tab at the top, then In-Duel Settings on the left. Toggle the arrows on and off to set stops – the opponent’s turn on top, your turn on bottom – and use the links provided for each game step to determine what works best for you.
 
-![](https://media.wizards.com/2018/mtgo/advanced/pic01stopset.png)
+![](https://i.ormos.uk/e6/db/e6dbd75715969c9af831de0d3d1273257be77a6caff2804bc0de7234d4856f89.png)
 
 *During a Game:* Manipulating the Phase Bar during the game has two distinct components:
 
 1.  If you desire real-time control over stops, the Phase Bar can be unlocked by clicking the padlock icon on the Bar’s right-hand end. Once unlocked, you can left-click to turn stops on and off.
 
-![](https://media.wizards.com/2018/mtgo/advanced/pic02phasebarlock.png)
+![](https://i.ormos.uk/35/40/354087ea5f3f26f0baf10ed6f81044ac949192c7d74b76c84c59cdb4f0021c81.png)
 
 1.  While the Phase Bar is locked, you can still turn stops on and off. First, right-click the phase or step you want to toggle, then left-click either *Stop on opponent’s turn* or *Stop on my turn* as appropriate (top row for opponent, bottom row for you). A checkmark indicates the stop is currently turned on.
 2.  From that right-click menu, you can also choose *Yield Until Here on Opponent’s Turn* or *Yield Until Here on My Turn* to skip all priority until the next instance of the clicked phase. The chosen phase will turn yellow on the Phase Bar. The game must be past the chosen phase on the current turn to activate this feature.
 
-![](https://media.wizards.com/2018/mtgo/advanced/pic03singlestopset.png)
+![](https://i.ormos.uk/e0/d2/e0d215155dca524b7da8687094af4d3b0b06fe1311a1604eb5f4252a3a9dd82b.png)
 
 **Reminder**: The stop must be turned on before the game would begin that phase or step.
 
@@ -172,7 +172,7 @@ If you have a card combination that involves sacrificing a card over and over ag
 *   Always yield to triggered abilities from cards named {CARD NAME\] you control.
 *   Yield to triggered abilities from this \[CARD NAME\] until end of turn.
 
-![](https://media.wizards.com/2018/mtgo/advanced/pic04finksyield.png)
+![](https://i.ormos.uk/2c/a3/2ca388e0084ec4c901847a5e3286619716da1ee61828a590d21903dc33fc95c5.png)
 
 **Auto-Yield to Recurring Triggers**
 
@@ -180,7 +180,7 @@ The same principle is true for triggers that produce energy and certain other re
 
 *   Yield to all energy-generating abilities.
 
-![](https://media.wizards.com/2018/mtgo/advanced/pic05puzzleknotyield.png)
+![](https://i.ormos.uk/9c/1e/9c1ee76602413280b22816580bd84ea5d1a6f5a8fef83bcbe56ff5c3d58b1d29.png)
 
 **Auto-Yield to Unintuitive Decisions**
 
@@ -188,11 +188,11 @@ Say you control a trigger that could help your opponent’s creatures because yo
 
 *   Always zero to opponent’s creatures
 
-![](https://media.wizards.com/2018/mtgo/advanced/pic06bandaryield.jpg)
+![](https://i.ormos.uk/a5/69/a56980b75bb8b9487a9853fbdbbff02a7c4b3d7e267ca2f82a0f8e1959b15e28.jpg)
 
 In Scrounging Bandar’s case, for maximum time savings, choose the first and third options.
 
-![](https://media.wizards.com/2018/mtgo/advanced/pic07sagesyield.png)
+![](https://i.ormos.uk/81/7a/817a97c4c1a47c9e3e7ac7be89484e5d0d5f87b93982b531e30ef93e03163082.png)
 
 For graft triggers, this option will optimize your gameplay:
 
@@ -208,7 +208,7 @@ For graft triggers, this option will optimize your gameplay:
 
 Additional options and displays are available when you play in a [Commander](https://web.archive.org/web/20221004000024/https://magic.wizards.com/en/content/commander-format), [Commander 1v1](https://web.archive.org/web/20221004000024/https://magic.wizards.com/en/game-info/gameplay/rules-and-formats/banned-restricted/magic-online-commander) or [Brawl](https://web.archive.org/web/20221004000024/https://magic.wizards.com/en/game-info/gameplay/formats/brawl) game. Right-clicking the shield icon within your avatar will detail the sources of Commander damage.
 
-![](https://media.wizards.com/2018/mtgo/advanced/pic08cmdrdamagedisplay.jpg)
+![](https://i.ormos.uk/af/6c/af6cb2219ebbde15ec0218f5b5d91f448f6c4bd57ffcf5218bcab97a6b69a861.jpg)
 
 Rather than producing a prompt every time your Commander would leave the battlefield, you get to pre-set the destination of your deck’s leader. The default choices are listed below.
 
@@ -219,7 +219,7 @@ If {COMMANDER NAME} would change zones, it goes to …
 *   Command zone instead of library
 *   Command zone instead of exile zone
 
-![](https://media.wizards.com/2018/mtgo/advanced/pic09isamaruzones.png)
+![](https://i.ormos.uk/0a/3d/0a3d49089f94eabcb6b70ba84897e7acede3a0a1c768cd210e7dc2d8f93da6b8.png)
 
 Any time you have priority, you can right-click your Commander, then left-click an option to toggle the zone change.
 
@@ -229,13 +229,13 @@ Any time you have priority, you can right-click your Commander, then left-click 
 
 Want to go back and check your picks for each pack in a *Magic Online* draft event? Before the event begins, click the box shown below in the Account scene to have a text output of your draft saved to your computer. Use the *Change Location* button if you want to alter the file path on your machine. The log will show the cards that were available in each pack you reviewed, which cards you reserved, and which cards you selected.
 
-![](https://media.wizards.com/2018/mtgo/advanced/pic11draftlogs.jpg)
+![](https://i.ormos.uk/fe/97/fe97fe45138d3509e9c222832cc34e9bfda59c0051c3850c920683f597799ae4.jpg)
 
 **Downloading Decklists**
 
 All decklists featured on magicthegathering.com include a button you can use to download the decklist as a Text file. Once done, you can import it into *Magic Online* from the Collection scene when you create a new deck or join an event.
 
-![](https://media.wizards.com/2018/mtgo/advanced/pic12decklistdownload.jpg)
+![](https://i.ormos.uk/18/d6/18d68e44922afa9f1ba4c85442b239c1f208de97b3e713befaaeb27b810552c1.jpg)
 
 Account Information & Settings
 

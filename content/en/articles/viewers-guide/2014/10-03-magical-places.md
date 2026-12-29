@@ -71,11 +71,11 @@ This week, we've got the Gag Reel finale, as well as some more *Khans of Tarkir*
 
 As a heads-up: the Vintage Super League is taking time off in lieu of next weekend's Pro Tour, as both host Randy Buehler and many of the League competitors will be in Honolulu either working or competing. Stay tuned to the Viewing Guide and [VintageSuperLeague.com](http://vintagesuperleague.com/) for more details on the next episode.
 
-![](http://media.wizards.com/images/magic/daily/vg/2014/spellslingers_vg20140912.jpg)
+![](https://i.ormos.uk/92/c5/92c5232ca63d0752b571fd266871e956d618bd53d898ab56a736164dc55a264b.jpg)
 
 The *Spellslingers* Season 2 finale aired last week with Sean "Day\[9\]" Plott's battle against Frag Doll Michelle "Esper" Roberson. However, that doesn't mean the fun is over. The gag reel from the season finale is now posted! You can watch all the hilarity below!
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Orlando-Black.png)
+![](https://i.ormos.uk/74/57/7457e3d5486c98c8b0ad0cc3cdc82d9336a5245d9ab1348ccd3c0d267912cf84.png)
 
 Tune in this weekend to witness the new set, *Khans of Tarkir*, in action for the first time at a Grand Prix! With more than 1,100 players already preregistered for this event as of me writing this, Grand Prix Orlando is sure to be a phenomenal spectacle of *Khans of Tarkir* Limited action.
 

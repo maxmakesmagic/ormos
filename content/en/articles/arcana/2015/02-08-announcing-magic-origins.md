@@ -61,9 +61,9 @@ archive_source:
   sha256: bbb660d85a84e8a74363c3f6d14d1e675008cb6c61155b4a3d1e09eb174866d0
 render_recovery: []
 ---
-![](http://media.wizards.com/2015/images/daily/EN_ORI_logo.png)
+![](https://i.ormos.uk/7d/9c/7d9c8db496416f8681d7918e44f86e141c197a8a47ccf7afb3a67d06042d67e5.png)
 
-![](http://media.wizards.com/2015/images/daily/ORI_ExpansionSymbol.png)
+![](https://i.ormos.uk/12/b4/12b4de20df6ca7a240a46a01c6cda1bc452818c48ab9d9137766658b5731f80f.png)
 
 **Set Name** 
 
@@ -165,6 +165,6 @@ English, Chinese Simplified, Chinese Traditional, French, German, Italian, Japan
 
 Booster Packs, Intro Packs\*, Fat Pack\*, Clash Pack\* (\*-Not available in all languages.)
 
-![](http://media.wizards.com/2015/images/daily/ARC20150209_8s4nxt32cc.jpg)
+![](https://i.ormos.uk/8d/ef/8def7195d00593b127dd7c5b5350fa13eabd581d1b29767500e4150d1bb6ceea.jpg)
 
 Art by [Chase Stone](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Chase+Stone%22%5D)

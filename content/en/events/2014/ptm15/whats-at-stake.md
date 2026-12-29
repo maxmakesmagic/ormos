@@ -69,19 +69,19 @@ However, there's a catch. If a player earns multiple qualifications, those extra
 
 Now let's talk numbers. Every player competing this weekend will earn a minimum of three Pro Points, even if they lose every match they play. A Top 50 finish will only earn them six. Top 25 is ten. Top 16 is fifteen. Playing in the Top 8 on Sunday guarantees you at least 20, and the champion will book 30. Keep those in mind while you're watching the races.
 
-![](http://media.wizards.com/2014/events/ptm15/dezani_wc.jpg)
+![](https://i.ormos.uk/3a/fc/3afc05500254007391b2a98ac4d302540e210c66088ff15631d82a804716837f.jpg)
 
 *Jeremy Dezani currently leads the 2013-2014 Player of the Year race.*
 
 Armed with that knowledge and the awesome power of mathematics, we come up with a couple additional certainties. First, Jeremy Dezani will be one of the Top 2 European players, so that guarantees a sixth At-Large slot. Second, Reid Duke will get an invitation. Even if he gets the minimum 3 points, loses the Player of the Year race, gets passed by two North Americans, AND the eight players beneath him all Top 8, he will still have enough Pro Points to earn one of the At-Large slots. So let's throw his smiling face up there.
 
-![](http://media.wizards.com/2014/events/ptm15/duke_wc.jpg)
+![](https://i.ormos.uk/ce/fd/cefdf8f357bf4588a7f1286b1cefecb1f7874dde9cbbc83659d63efdd1cda047.jpg)
 
 *Reid Duke is also playing for that Player of the Year title, and is behind the current leader by only a single point.*
 
 Now let's take a look at the various races.
 
-![](http://media.wizards.com/2014/events/ptm15/boetccher_wc.jpg)
+![](https://i.ormos.uk/5f/55/5f55b9805e023e40f3761d52de472220a05e29934c4632d681677ee8feeb1bcc.jpg)
 
 *Jared Boettcher is very close to having his World Championship slot locked up.*
 
@@ -97,7 +97,7 @@ The APAC race is even more buttoned up, with Lee Shi Tian sitting comfortably on
 
 Europe only has one non-Dezani slot to give, and the current frontrunner is Pro Tour Champion Stanislav Cifka. He's ten points ahead of Shahar Shenhar, which means it would take at least Top 16 finish to surpass him, but that also applies to Pierre Dagen. There's a laundry list of misers who could steal it with a Top 8, including Raphael Levy, Patrick Dickmann, Guillaume Wafo-Tapa, Matej Zatlkaj, the red-hot Robin Dolar, and Martin Juza, just to name a few.
 
-![](http://media.wizards.com/2014/events/ptm15/watanabe_wc.jpg)
+![](https://i.ormos.uk/9c/b9/9cb9c3bd3464f6235c794b63eb59c9a573c04a628b5872530ff1a7cd66ebec7f.jpg)
 
 *Yuuya Watanabe doesn't have a firm lock on one of Japan's slots for the World Championship, but he's got a sizable lead.*
 

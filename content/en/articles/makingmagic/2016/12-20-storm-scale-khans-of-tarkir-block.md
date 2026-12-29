@@ -84,7 +84,7 @@ It all began innocently enough with a simple question on [my blog](http://markro
 
 Today, I've decided to bring my Storm Scale to Making *Magic*. I am going to explain it in detail—more detail than I've ever even explained on my blog—and then use it to look at all the mechanics from the *Khans of Tarkir* block, a number of which will soon be rotating out of Standard with the release of *Shadows over Innistrad*.
 
-![](http://media.wizards.com/2016/images/daily/cardart_KTK_Arrow-Storm.jpg)
+![](https://i.ormos.uk/f8/bf/f8bf834d05f7d30047f55bbfb2dfa6ddfc826de3570a1d6c8595f403f3bcba77.jpg)
 
 [Arrow Storm](https://web.archive.org/web/20161220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrow+Storm) | Art by [Steve Prescott](https://web.archive.org/web/20161220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Steve+Prescott%22%5d)
 

@@ -81,7 +81,7 @@ render_recovery: []
 ---
 In the heart of Towashi is Boseiju, the oldest living tree on Kamigawa and the only remnant of Jukai Forest left within city limits.
 
-![Boseiju Reaches Skyward](https://media.wizards.com/2022/images/daily/N237s7dwee.jpg)
+![Boseiju Reaches Skyward](https://i.ormos.uk/08/63/0863f56f6517a8c809f155dfbe920d79c07f793aeaab1a3661c7438537f64b1e.jpg)
 
 Boseiju Reaches Skyward | Art by: [Zezhou Chen](https://web.archive.org/web/20220121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Zezhou%20Chen%22%5D)
 

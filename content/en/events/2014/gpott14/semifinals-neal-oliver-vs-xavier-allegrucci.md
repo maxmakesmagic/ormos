@@ -80,7 +80,7 @@ Allegrucci sent [Surrak Dragonclaw](https://web.archive.org/web/20141123000000/h
 
 Even after this big swing of events, neither player could make a move and the game continued to progress as a stalemate. 
 
-![](http://media.wizards.com/2014/events/gpott14/SemiAllegrucci.JPG)
+![](https://i.ormos.uk/c4/77/c477a14f3b6c64a6a69a659cd306969ba6a623283c011ff6f912d9f9587a43fe.jpg)
 
 *Xavier Allegrucci* 
 

@@ -104,15 +104,15 @@ Often what brings people in is the flavor. And *Magic* has some of the best flav
 
 In general, this greatly works in our favor. People can latch onto things they know: a love of Greek myths, ancient Egypt, or even their favorite horror movies.
 
-![](https://media.wizards.com/2018/images/daily/cardart_THS_Ordeal-of-Nylea.jpg)
+![](https://i.ormos.uk/cb/7c/cb7c27eaad9eb92891391f55392597c99e6ccdcf679505fdfd6dbbc0e521b7a3.jpg)
 
 [Ordeal of Nylea](https://web.archive.org/web/20180607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Nylea) | Art by: [David Palumbo](https://web.archive.org/web/20180607000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BDavid%5D+%5BPalumbo%5D)
 
-![](https://media.wizards.com/2018/images/daily/cardart_AKH_Glorybringer.jpg)
+![](https://i.ormos.uk/cf/60/cf60641f5c7ca37d9f84b831986f9955b03e656a5407800032332b754cd7141f.jpg)
 
 [Glorybringer](https://web.archive.org/web/20180607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorybringer) | Art by: [Sam Burley](https://web.archive.org/web/20180607000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BSam%5D+%5BBurley%5D)
 
-![](https://media.wizards.com/2018/images/daily/cardart_ISD_Endless-Ranks-of-the-Dead.jpg)
+![](https://i.ormos.uk/55/95/5595c1c20a82eff61e9dc92f05682a3a950c6a059103cb6cffdef14be2b7e879.jpg)
 
 [Endless Ranks of the Dead](https://web.archive.org/web/20180607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+Ranks+of+the+Dead) | Art by: [Ryan Yee](https://web.archive.org/web/20180607000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BRyan%5D+%5BYee%5D)
 
@@ -168,7 +168,7 @@ This was perfect.
 
 We could use the well-known myths, locations, and creatures from this world to inspire a new one, filled with *Magic*'s takes on these creatures. And indeed, many of the art pieces in the final product are directly reminiscent of creatures described in the classic: a snake with two bodies, a crane with one leg, and so on.
 
-![alt text](https://media.wizards.com/2018/images/daily/c4rd4r7_Jn0ze7gGZA.jpg)
+![alt text](https://i.ormos.uk/fd/14/fd14f71bba68280da01f02c11d867323af1a916c89261419f59d27058f396823.jpg)
 
 Feiyi Snake | Art by: Qiu De En
 
@@ -178,7 +178,7 @@ We wanted to make sure the entire *Global Series* set had an authentically Chine
 
 Here are some of the turnarounds of the characters we ended up going with (cosplayers, rejoice!):
 
-![](https://media.wizards.com/2018/images/daily/ea2NfRLVxh.jpg)![](https://media.wizards.com/2018/images/daily/2MnRm9m1PQ.jpg)![](https://media.wizards.com/2018/images/daily/s62Xp3ld32.jpg)
+![](https://i.ormos.uk/34/40/344049ddaf3f05d617fab5e7ae3a45f5dc99eced32ec54c01f4ce0353f965a8c.jpg)![](https://i.ormos.uk/e0/33/e033287d37819cedb34bedfc62d768c120da4b88f143e445829cacd6370f7480.jpg)![](https://i.ormos.uk/c6/48/c648a60d31e22320883628442a6279514373a20cd2f84d5688d0c5f3575bf818.jpg)
 
 All the art descriptions were given to Chinese artists, chosen with the help of our Chinese team. Some of them are actually quite big names!
 
@@ -234,7 +234,7 @@ One final thing worth noting: you will see this sold differently in different pl
 
 This was always intended to be a teaching tool for China. And the gaming landscape is a little different there. Since we geared every aspect of this experience to be best for the Chinese audience, this is no different. In China, this will be sold online, and come packaged a lot differently than in the US.
 
-![](https://media.wizards.com/2018/images/daily/rvU3ePsXtL.png)
+![](https://i.ormos.uk/28/9a/289af5982c9a2ffc31e78f25d4e5e7b3694e178e4ddec11a686df6f84a71184c.png)
 
 However, we didn't want to leave *Magic* players at large out of the opportunity to get these cards. One thing that happened with *Portal Three Kingdoms* was that it has a very limited release, but lots of players, especially collectors, wanted access to the cards. And, as I mentioned before, *Magic* is a global game. And that works both ways!
 
@@ -242,7 +242,7 @@ Plus, the product—and those lands—turned out pretty sweet, too!
 
 So, in other parts of the world, you'll be able to find *Global Series: Jiang Yanggu & Mu Yanling* in stores on June 22, and packaged like this.
 
-![](https://media.wizards.com/2018/images/daily/f5cIEOFopR.png)
+![](https://i.ormos.uk/55/6c/556c6b592ce0aefb3f6d5222f08dfd28cea34a467922b5f0cfe6bc5649b20e2d.png)
 
 And, of course, the cards are all translated into English from Chinese.
 

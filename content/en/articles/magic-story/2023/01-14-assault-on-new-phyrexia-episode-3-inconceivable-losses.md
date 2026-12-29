@@ -69,7 +69,7 @@ The tunnel plunged downward, arrowing for the heart of New Phyrexia. The enclosi
 
 Elspeth clung to the cart, aware that a single bump could leave her tumbling and alone in the depths of this hostile, breathtaking darkness.
 
-![](https://media.wizards.com/2022/images/daily/01cKbSnCZL.jpg)
+![](https://i.ormos.uk/d6/85/d685d8e13488f55077b6e459626ff4b39e899bf9ef4e27ff29177a373ba40e65.jpg)
 
 Art by: [Yeong-Hao Han](https://web.archive.org/web/20230114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Yeong-Hao+Han%22%5d) 
 
@@ -219,7 +219,7 @@ Elspeth turned back to the entrance and stepped into Sheoldred's Coliseum.
 
 The interior was a vast, gutted-out bowl surrounded by high ranks of backless seating, so steep that there was little doubt that eager spectators could tumble from the heights if they weren't careful. A pitted black-metal floor stretched through the center of the bowl, a pool of bubbling necrogen visible at its center and around the edges. It was a pit of horrors.
 
-![](https://media.wizards.com/2022/images/daily/csqA19hvW0.jpg)
+![](https://i.ormos.uk/e6/55/e655a5375cb9cb81fd6f21b907e57f5f6611278755f1df3677dcb838b10fd341.jpg)
 
 Art by: [Dibujante Nocturno](https://web.archive.org/web/20230114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Dibujante%20Nocturno%22]) 
 
@@ -307,7 +307,7 @@ They stepped straight into the middle of a war.
 
 The fight inside the coliseum had been anything but quiet. They had killed and screamed and shouted for each other without consideration for the fact that they might be overheard. With Jace still inside, there was nothing concealing them from the combatants on the field, most of whom were no longer scattered, but had come together outside the coliseum. They had arranged themselves in ranks ranging from multi-legged, human-size creatures to hulking constructs of sinew and bone.
 
-![](https://media.wizards.com/2022/images/daily/ND2jDwhj23Dw.jpg)
+![](https://i.ormos.uk/fd/53/fd5378f8178f3e3be7d812d9bb47111964531b460b461f61bdb419929aff26bc.jpg)
 
 Art by: [Lie Setiawan](https://web.archive.org/web/20230114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Lie%20Setiawan%22]) 
 
@@ -361,7 +361,7 @@ He tasted the lies on her lips as something stabbed the palm of his right hand, 
 
 "For the glory of Phyrexia," she purred.
 
-![](https://media.wizards.com/2022/images/daily/LLoE9puqpH.jpg)
+![](https://i.ormos.uk/1f/eb/1feb37ec13a13ce55394f6bc2cda8a4dcb27b44b8a14b79386666f01a9de4ab1.jpg)
 
 Art by: [Martina Fačková](https://web.archive.org/web/20230114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Martina%20Fa%C4%8Dkov%C3%A1%22]) 
 
@@ -381,7 +381,7 @@ The bony growth on her spine was spreading, as if ripping this much power out of
 
 She met Jace's eyes across the broken battlefield, her own eyes now black from side to side, like extinguished coals. "Don't let this be for nothing," she said. "Finish the job."
 
-![](https://media.wizards.com/2022/images/daily/1AEHKVQUjL.jpg)
+![](https://i.ormos.uk/04/5d/045dda0f81337566532ff313b2ffa5b6d07642d48405f606ef5c9ff68699965d.jpg)
 
 Art by: [Andrey Kuzinskiy](https://web.archive.org/web/20230114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Andrey%20Kuzinskiy%22]) 
 

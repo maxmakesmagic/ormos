@@ -139,7 +139,7 @@ Coming into the Top 3, here's how each contestant had fared:
 *   Jeremy: One win, three seconds, and a third
 *   Chris: One second and three thirds
 
-![alt text](https://media.wizards.com/2018/images/daily/CbTg6L6xgo.jpg)
+![alt text](https://i.ormos.uk/15/b9/15b9e1353d68e5c284d96d051d609cb45e47cbf52389de41bfde4f83e0cc10c9.jpg)
 
 *From left: Mark Rosewater, Ari Nieh, Jeremy Geist, and Chris Mooney*
 
@@ -188,7 +188,7 @@ You will have until 3:00 pm to design three cards meeting the criteria above. Yo
 
 Here is the art:
 
-![](https://media.wizards.com/2018/images/daily/cardart_DKA_Seance.jpg)
+![](https://i.ormos.uk/7b/5e/7b5ec466213a66b99e891ee3894465aec35717c7c548fc587300559a2b34ae0f.jpg)
 
 [Séance](https://web.archive.org/web/20180612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=S%C3%A9ance) | Art by: [David Rapoza](https://web.archive.org/web/20180612000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BDavid%5D+%5BRapoza%5D)
 
@@ -306,7 +306,7 @@ It came down to a choice between Ari and Jeremy. We went back and forth and talk
 
 Congratulations, Ari!
 
-![alt text](https://media.wizards.com/2018/images/daily/ZtIVjWBD3o.jpg)
+![alt text](https://i.ormos.uk/e4/94/e494f650546623910fac50413eedac4ba84adac22e62603e61ea32c631b93c3c.jpg)
 
 *Ari Nieh poses with a foil rare sheet of* Dominaria *cards signed by the GDS3 crew.*
 

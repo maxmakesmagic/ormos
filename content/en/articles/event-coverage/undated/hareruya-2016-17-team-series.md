@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/teamlogos/hareruya.jpg)
+![](https://i.ormos.uk/22/7c/227c9e2c209f52b4639535db9203685b7c01000d232b1811c3b957d18198dcc2.jpg)
 
 Hareruya's pro features three familiar faces from the professional scene in Japan alongside three of Europe's top players as the Europe/Japanese alliance tackles the Pro Tour’s best.
 

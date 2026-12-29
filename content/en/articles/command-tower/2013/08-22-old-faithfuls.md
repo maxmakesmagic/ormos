@@ -666,7 +666,7 @@ What makes a deck your favorite?
 
   
   
- ![](http://media.wizards.com/images/magic/daily/ct/ct261_planeswakersfavor.jpg)
+ ![](https://i.ormos.uk/86/49/86497850a5b3e134eaa88ab7f0b63956c1c4aa2c6aba87f4b9be883b92c5147a.jpg)
 
 Planeswalker's Favor | Art by [Rebecca Guay](https://web.archive.org/web/20130822000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22rebecca%20guay%22])
 
@@ -684,7 +684,7 @@ This is a cross-section of decks you shared, and it covers a remarkable breadth 
 
 There's one type of deck that, if personified, would be the closest thing to Commander's mascot: The Group Hug deck.
 
-![](http://media.wizards.com/images/magic/daily/ct/ct261_phelddagrif.jpg) 
+![](https://i.ormos.uk/23/8b/238bc62ddedb6960f139c83f772717c8fa55face66844ebccae5279f29c2035b.jpg)
 
 Phelddagrif | Art by [Amy Weber](https://web.archive.org/web/20130822000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22amy%20weber%22])
 
@@ -1921,7 +1921,7 @@ That primordial experience of sharing can lead to a deck we just can't let go. K
 > 
 > The idea of the deck is to ramp into big, fat, efficient creatures and then hit people in the face with them through either combat or fling effects. Through constant refinement it has become a little similar to most Kresh decks but mine focuses a lot more on Fling than most builds I've seen. Plus, I'm a fan of tutorless Commander and I've removed them from most of my decks now. This is always fun to play and always wins in an explosive, entertaining way. It's often hard to resist using another deck over this as it's such a blast to play.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Fling" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Fling&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/ct/ct261_nodemonictutor.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Fling" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Fling&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/9c/87/9c87eb9795e7e071b52936c8b1edc0e0c71769f94a182d554a0d2eb3b0556213.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
 
@@ -1957,9 +1957,9 @@ Join us next week when we get a boatload of action from just two cards. See you 
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_FNM_Top.jpg) 
+![](https://i.ormos.uk/70/ea/70ea3d75c030bf5b29df0f455a7487787bebdc4b624b8ae4fe97f8f148b3c98c.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20140219062636/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/magic2014/productinfo) [![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20140217002906/http://www.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/magic2014/cig) 
+[![](https://i.ormos.uk/90/ac/90acbd831dca9ae93200f6947517e6ced268a5f8cf59bdf14f6b29fe75c972cb.jpg)](https://web.archive.org/web/20140219062636/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/magic2014/productinfo) [![](https://i.ormos.uk/ba/d3/bad380815ab426ca02cfaae5d1d450d582eda21b89c07ac3170658a8e13fa644.jpg)](https://web.archive.org/web/20140217002906/http://www.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/magic2014/cig)
 
   
   
@@ -1967,7 +1967,7 @@ Join us next week when we get a boatload of action from just two cards. See you 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

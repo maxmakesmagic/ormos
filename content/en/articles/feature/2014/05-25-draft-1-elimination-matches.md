@@ -76,7 +76,7 @@ Going into Round 12, the final round of the first Booster Draft for today, there
 
 Round 12 presented a number of incredible match-ups, where players were battling for their tournament life.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/r12_vidi_ochoa.jpg)
+![](https://i.ormos.uk/ea/45/ea45cac3a24595bfbce49fc37e789c9e61a73fe1dcc6f7b2ebc436ad5022d8b0.jpg)
 
 **Table 114**
 
@@ -90,7 +90,7 @@ Ultimately, it would be Wijaya who persevered, giving him a good shot at achievi
 
 **Ochoa 0 – Wijaya 2**
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/r12_friedman_skarren.jpg)
+![](https://i.ormos.uk/82/a6/82a6619d101fe8e2f6e5160e9b75d65d0dd9e2b0d4eef88adbd49e153e29ceb2.jpg)
 
 **Table 112** 
 
@@ -102,7 +102,7 @@ Conveniently (or rather inconveniently), both players were on white-red aggressi
 
 **Friedman 2 – Skarren 1** 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/r12_mondon_wafotapa.jpg)
+![](https://i.ormos.uk/56/2a/562a6aab634f267a3e328466c5235622256347be5c410dc49cfc3566d92b8cf6.jpg)
 
 **Table 110** 
 
@@ -116,7 +116,7 @@ Ultimately, it would be Wafo-Tapa's pursuit of Platinum that truly remains alive
 
 Hmm...I seem to be forgetting two big matches.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/r12_bigmatches.jpg)
+![](https://i.ormos.uk/c8/dc/c8dc23669229feedbd5a3116b01d6fdf191c9687bb1eb1891bae80fc620acfb5.jpg)
 
 Oh right! These two matches.
 

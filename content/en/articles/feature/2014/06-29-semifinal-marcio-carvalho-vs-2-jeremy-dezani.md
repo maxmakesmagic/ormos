@@ -73,7 +73,7 @@ Carvalho started strong with [Deathbellow Raider](https://web.archive.org/web/20
 
 Game 2
 
-![](http://media.wizards.com/2014/events/gpmil14/sf1_carvalho.jpg)
+![](https://i.ormos.uk/09/c1/09c11464e6b07b9bccdd69eba60c2eb7c47ea7582b09f0532f185f289f0bac03.jpg)
 
 This time, Dezani led the charge with a pair of [Oreskos Sun Guide](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oreskos+Sun+Guide)s. Carvalho stabilized by bestowing [Nyxborn Shieldmate](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyxborn+Shieldmate) upon [Satyr Hoplite](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Hoplite). However, Dezani took to the air with [Coastline Chimera](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coastline+Chimera) and [Hopeful Eidolon](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hopeful+Eidolon). Meanwhile, Carvalho got his own offense going with [Fearsome Temper](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fearsome+Temper) on [Elite Skirmisher](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elite+Skirmisher), but Dezani had gained way too much life to be in any serious danger. More creatures accumulated on each side of the board, until Dezani finally got the upper hand with a massive [Evangel of Heliod](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evangel+of+Heliod).
 

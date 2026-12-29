@@ -90,7 +90,7 @@ The scent of angel's blood. There was nothing like it in all the Multiverse: a b
 
 She had witnessed the mad angel's descent on Lambholt from afar; the divine being had dived down, past the rooftops and steeples. Cries of horror and flashes of light had followed. Moments later, the angel had surfaced, wings bloody and sword aflame, only to plunge in once more.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Flameblade-Angel.jpg)
+![](https://i.ormos.uk/8b/78/8b784d48f17af68d529637f2b54b8df7c0dd5e387fabfa106f3fcff9caa044b4.jpg)
 
 [Flameblade Angel](https://web.archive.org/web/20160608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flameblade+Angel) | Art by [Cynthia Sheppard](https://web.archive.org/web/20160608000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Cynthia+Sheppard%22%5d)
 
@@ -158,7 +158,7 @@ Together they completed the final prayer to Avacyn, calling the words out betwee
 
 They found the town of Havengul ablaze. As Leighton had warned, hordes of wicked devils hung from every bough, swung from the rafters, and danced in the streets. A group of a dozen or so of the fiends cavorted across the town's highest rooftops, launching fireballs at anything that was not already burning, and more just to add to the flames. One perched on an old man's head, slashing at his face from above with its needle-like fingers, while two others hung from the man's hands to prevent him from swatting the first away. Another of the devils toyed with a young man who was only barely conscious, scraping foul designs into his skin with its dirt-encrusted nails, letting just enough blood to keep him alive while causing just enough pain that he wished he was not. Their laughter rang out above the crackling flames, their lungs unaffected by the choking smoke that had driven so many of the townsfolk to their knees. Arlinn hated them instantly.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_aJHbdn9L23.jpg)
+![](https://i.ormos.uk/ac/24/ac24d523e83d180f5d97edc5320b1b45e5607488b78c59b629b4eb05954cafbc.jpg)
 
 Art by [Filip Burburan](https://web.archive.org/web/20160608000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Filip+Burburan%22%5d)
 
@@ -222,7 +222,7 @@ This time he didn't hesitate. He let her guide him through the center of Havengu
 
 "In the name of Avacyn, the fallen protector, I will strike you down!" The wail of a mad angel's voice rang out as Arlinn crested the gorge. She plowed ahead only to skid to a stop, claws digging into the forest floor, as a clearing opened up before her. The mad angel was on the ground in the center of the ring of trees. Arlinn stayed low in the brush; remaining undetected would give her the advantage. She peered through the branches, breathing in great mouthfuls of air laced with angel's blood. The angel was bound with rope, an arrow protruding from her gut, wings bloodied. Cathars surrounded her on all sides, their weapons poised. In spite of all of it, the angel was the one with the upper hand. She was a being of unfathomable power, made all the more potent in her madness.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Clip-Wings.jpg)
+![](https://i.ormos.uk/49/5d/495d1e27515d60e580161c7443b2a7589f294887ba9ee0a5ff782113e4e7b93b.jpg)
 
 [Clip Wings](https://web.archive.org/web/20160608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clip+Wings) | Art by [Howard Lyon](https://web.archive.org/web/20160608000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Howard+Lyon%22%5d)
 
@@ -320,7 +320,7 @@ Another human charged at the werewolf, sword and shield blazing with blinding li
 
 One after another. They all fell at the werewolf's mercy.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Arlinn-Embrace-by-the-Moon.jpg)
+![](https://i.ormos.uk/96/b3/96b3c969e79df7e8b44252c05b1309cad8a70a99205a0a3b89c7652a245fe6c5.jpg)
 
 [Arlinn, Embraced by the Moon](https://web.archive.org/web/20160608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arlinn%2C+Embraced+by+the+Moon) | Art by [Winona Nelson](https://web.archive.org/web/20160608000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Winona+Nelson%22%5d)
 
@@ -382,7 +382,7 @@ Arlinn trod over the wet earth, her nose, exceptionally sensitive even in her hu
 
 She had thought she was ready. She had faced all the others; she had visited the graves, Reeves's, Leighton's, all of them. She had prayed in Avacyn's churches across Nephalia, sending litanies of confessions and reparations; she had spoken to the angels, looked into their eyes, admitted her acts and stood in their shadows to be judged.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Reaper-of-Flight-Moonsilver.jpg)
+![](https://i.ormos.uk/11/cd/11cd4d60679a0e9c69df0d6928ec5f63d0ef1bbe09dd2db0f8f9fa54d4266df8.jpg)
 
 [Reaper of Flight Moonsilver](https://web.archive.org/web/20160608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+of+Flight+Moonsilver) | Art by [Magali Villeneuve](https://web.archive.org/web/20160608000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Magali+Villeneuve%22%5d)
 
@@ -442,7 +442,7 @@ She stretched her paw further, silently begging him to take it.
 
 A rumble rose up in Arlinn's throat, but she swallowed it down. It was pain and fear that had brought those words to his lips. There was so very much pain between them. But there was also a bond. One of Goldnight. Always. Arlinn closed her eyes and welcomed the transformation to her human form; she would not let the archmage perish here tonight on account of fear. When she opened her eyes again, it was her human hand she saw reaching out before her. "Take my hand," she said to Rembert.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Arlinn-Kord.jpg)
+![](https://i.ormos.uk/f4/b9/f4b9e590238bfd75d1562f6763ace40f43a60ae69dabd5cba3ff69a2bdb28924.jpg)
 
 [Arlinn Kord](https://web.archive.org/web/20160608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arlinn+Kord) | Art by [Winona Nelson](https://web.archive.org/web/20160608000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Winona+Nelson%22%5d)
 

@@ -58,7 +58,7 @@ If there is one card that defined the Modern metagame of the 2014 *Magic Online*
 
 While Burn may be the most played deck of the sixteen competitors, the deck that deserves the spotlight this weekend is the one that Jasper De Jong brought with him to this tournament. That deck is Melira & Company, a deck that takes the old Melira Pod shell prior to the banning of [Birthing Pod](https://web.archive.org/web/20150515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) deck and adds some new tools to the creature suite that allow De Jong to assemble a combo that has, for lack of a better term, persisted through the history of Modern.
 
-![](http://media.wizards.com/2015/events/mtgochamp14/mtgochampday1_dejong-2.jpg)  
+![](https://i.ormos.uk/c2/2f/c22fc76cd49df0216097523b8840b04c7db99ac294d03aaf6cf1411f2f783b56.jpg)\
 *Jasper De Jong blasted through one opponent after another with his Melira & Company deck, a strategy that sported four copies of the relatively new rare to the Modern scene.*
 
 In De Jong's deck, [Collected Company](https://web.archive.org/web/20150515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) serves two critical purposes:
@@ -92,7 +92,7 @@ This redundancy, and the ability to go off from virtually nowhere, has been big 
 
 However, De Jong isn't the only player who is seeing success with the card (although he is the most successful today). Hall of Famer Olle Råde, along with his teammate Magnus Lantto, came into the Modern portion of this event with an Elf deck sporting multiple copies of [Collected Company](https://web.archive.org/web/20150515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company).
 
-![](http://media.wizards.com/2015/events/mtgochamp14/mtgochampday1_rade.jpg)  
+![](https://i.ormos.uk/bf/e2/bfe282025b03ccacb77c1903ff8b9f7b82949e81164b038e3c063acc149852cc.jpg)\
 *Hall of Famer Olle Råde also put [Collected Company](https://web.archive.org/web/20150515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) to good use in his Elf deck.*
 
 Råde's deck opted out of putting combo pieces in his deck, and relied more on just overwhelming the board with elvish beatdowns instead. Of course, honorary "elf" [Eternal Witness](https://web.archive.org/web/20150515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness) made an appearance as one of the solid creatures you were capable of hitting with [Collected Company](https://web.archive.org/web/20150515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company), and she also happened to add two devotion for Råde's Nykthos, Shrine to Nyx.

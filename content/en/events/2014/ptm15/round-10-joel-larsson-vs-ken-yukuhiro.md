@@ -60,7 +60,7 @@ Opposite him sat Joel Larsson of Sweden. He rose to prominence under the Sunday 
 
 Both players were sitting at 7-2, an enviable position. Yukuhiro had passed a relatively quiet year on the circuit, and this start gave him a good shot at reaching the Top 25 finish he needs to secure Gold Pro Status for the coming season.
 
-![](http://media.wizards.com/2014/events/ptm15/r10_larsson_yukuhiro.jpg)
+![](https://i.ormos.uk/6b/a3/6ba3dcd94803ec7b2d7a10fdf39f17adab33191cd394dae99c6f0ab1d63c6d43.jpg)
 
   
 
@@ -72,7 +72,7 @@ Yukuhiro was fast off the blocks in Game 1, with [Oreskos Swiftclaw](https://web
 
 Larsson untapped and paused briefly before casting [Kinsbaile Skirmisher](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kinsbaile+Skirmisher), boosting his [Juggernaut](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut), and then convoking out [Stoke the Flames](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames) on the Vampire. The [Juggernaut](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut) made it 14 all. Yukuhiro wasn't out of gas yet, though. He brought out [Heliod's Pilgrim](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heliod%27s+Pilgrim) and tutored up the mighty [Spectra Ward](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectra+Ward). Larsson went to push through more damage with [Hammerhand](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hammerhand) on his Skirmisher, stunning Yukuhiro's, and swung with both creatures. Unfortunately for him, Yukuhiro was ready: [Devouring Light](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devouring+Light) took care of the [Juggernaut](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut), and the dead Cat left Larsson empty-handed. 
 
-![](http://media.wizards.com/2014/events/ptm15/r10_larsson.jpg)
+![](https://i.ormos.uk/da/2d/da2d59b49b76aa7c1bbf6ae2b3ddb702392d5f76b43da6104a16fe17aa73695b.jpg)
 
   
 

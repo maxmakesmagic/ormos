@@ -66,7 +66,7 @@ Trejo hit the ground running with a curve of [Ainok Guide](https://web.archive.o
 
 Martinez finally got something on the board, and it was a doozy: [Siege Rhino](https://web.archive.org/web/20150131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino). Trejo hit for two in the air, then played [Reach of Shadows](https://web.archive.org/web/20150131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reach+of+Shadows). Martinez came back with a morph, but Trejo dispatched that with [Hunt the Weak](https://web.archive.org/web/20150131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunt+the+Weak), growing his flier to a 3/3. Martinez played an unimpressive [Battle Brawler](https://web.archive.org/web/20150131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+Brawler), and when Trejo bashed and brought out [Lightform](https://web.archive.org/web/20150131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightform) it looked like the writing was on the wall.
 
-![](http://media.wizards.com/2015/events/gpmex15/r9trejo.jpg)
+![](https://i.ormos.uk/76/d6/76d6c834e3c7a0ecb55785c91e8b08a38b98a92b47da71d114d36bbae6a7872b.jpg)
 
 Martinez had just the thing, however: [Duneblast](https://web.archive.org/web/20150131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duneblast). Adding insult to injury was the fact that Trejo’s [Lightform](https://web.archive.org/web/20150131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightform) had manifested [Ivorytusk Fortress](https://web.archive.org/web/20150131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivorytusk+Fortress). Trejo tried to rebuild with [Daghatar the Adamant](https://web.archive.org/web/20150131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daghatar+the+Adamant), but Martinez had [Reach of Shadows](https://web.archive.org/web/20150131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reach+of+Shadows). He also had [Soulfire Grand Master](https://web.archive.org/web/20150131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulfire+Grand+Master), but that fell to [Murderous Cut](https://web.archive.org/web/20150131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut). Both were empty-handed. Martinez had the only creature.
 
@@ -74,7 +74,7 @@ Trejo drew and quickly passed. Martinez hit for two, then showed that he had dra
 
 **Martinez 1 – Trejo 0**
 
-![](http://media.wizards.com/2015/events/gpmex15/r9martinez.jpg)
+![](https://i.ormos.uk/9c/82/9c82d751fb5cf6823058134ab065994dc93537e0ddb652b0cc4a309c90661ef8.jpg)
 
 Between games Trejo boarded out his fast creatures for cards better suited to a long, grindy game. Martinez swapped out [Alabaster Kirin](https://web.archive.org/web/20150131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alabaster+Kirin) for [Smite the Monstrous](https://web.archive.org/web/20150131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smite+the+Monstrous). They shuffled up and checked their openers. Martinez kept. Trejo went to six. They did not inspire confidence – six lands. After a long think he chose to keep.
 
@@ -84,7 +84,7 @@ Trejo’s draws had dried up. He took a hit from the morph which revealed itself
 
 **Axel Martinez defeats Erik Trejo Garcia 2-0**
 
-![](http://media.wizards.com/2015/events/gpmex15/r9martineztrejo.jpg)
+![](https://i.ormos.uk/3f/db/3fdb87ea5389d5ff368d67aef0d7e7a8e789bf6d88292019885b4dab847b9c4f.jpg)
 
 # The Aftermath
 

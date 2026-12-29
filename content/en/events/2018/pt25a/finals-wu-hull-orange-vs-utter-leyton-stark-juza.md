@@ -121,5 +121,5 @@ But the Hotauce Games squad was not to be denied.
 
 Somehow, they had done it. The trio fought through almost 200 teams of the best *Magic* players in the world, and after they accomplished the unbelievable, all Hull could do was look to the sky in disbelief.
 
-![](http://media.wizards.com/2018/events/pt25a/pt25a_winners.jpg)  
+![](https://i.ormos.uk/b3/5f/b35f6c9f9bc1bff3426df076c0567f80eff21e9d66b4ac7c6c96433c9737a3c9.jpg)\
 *Congrats to Gregory Orange, Ben Hull and Allen Wu, the winners of Pro Tour 25th Anniversary!*

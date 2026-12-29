@@ -204,7 +204,7 @@ Other competitors went the opposite direction. Take Paul Reitzl, for example, an
 </div>
 </section>
 
-![](http://media.wizards.com/2019/events/2019MC2/Reitzl-Playing.jpg)  
+![](https://i.ormos.uk/b9/fb/b9fb13bffd0e28be098add512985169b49a2e436314ff3f35f2089355c2afce5.jpg)\
 *Paul Reitzl*
 
 "Look, draft is always self-correcting," the Hall of Famer explained. "When I heard that Grixis was doing well on Day 1, I wanted to sit at a table and look for the aggressive green or white cards. Blue or black may be the best color, but that doesn't matter if everyone's fighting over them. The draft will self-balance, and I think you saw that today."

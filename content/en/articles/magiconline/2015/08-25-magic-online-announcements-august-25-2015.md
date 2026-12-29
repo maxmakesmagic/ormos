@@ -114,7 +114,7 @@ Read about some of the highlights from our first few weeks [here](/en/articles/m
 
 Starting Wednesday, August 26, you'll start seeing this in *Magic Online*:
 
-![](http://media.wizards.com/2015/mtgo/8-17-2015_img_2.png)
+![](https://i.ormos.uk/f9/4a/f94a4058a745b4957735f452ebe785eec3d4c372c02a54a6c34069e6371dfaf1.png)
 
 As mentioned in Chris Kiritz's latest [article](/en/articles/magiconline/2015/08-17-magic-online-leagues-update), the basic Constructed Leagues infrastructure will be deployed during tomorrow's downtime. This deployment included a few changes to *Magic Online*.
 
@@ -122,11 +122,11 @@ First, the Home Scene will be updated to include a Featured Leagues area. At fir
 
 If you're already in a League or two, the Leagues you've joined will be displayed here instead, and will show a brief summary of your progress.
 
-![](http://media.wizards.com/2015/mtgo/8-17-2015_img_1.png)
+![](https://i.ormos.uk/06/44/0644ca3f247697861302fa71b63a242bdc511b2e7ec3e11446641f5d8f79a3f2.png)
 
 Second, the Play Lobby will be updated to include buttons for Leagues in both the Constructed Tournaments and the Limited Tournaments room. All available Leagues, including the Featured League, can be found here and all the normal Play Lobby filters will work.
 
-![](http://media.wizards.com/2015/mtgo/8-17-2015_img_2.png)
+![](https://i.ormos.uk/f9/4a/f94a4058a745b4957735f452ebe785eec3d4c372c02a54a6c34069e6371dfaf1.png)
 
 Finally, the Help section has been updated to include some basic League information. For more information after Leagues are available to the general public, check out the [resources page](https://web.archive.org/web/20150825000000/http://magic.wizards.com/en/en/gameinfo/products/magiconline/resources) on [MTGO.com](https://web.archive.org/web/20150825000000/http://magic.wizards.com/en/game-info/products/magic-online).
 

@@ -92,7 +92,7 @@ But before we get into the details:
 
 July 31 starts off Arena Open with Best-of-One and Best-of-Three matches, and everyone who participates will receive the Lair of the Hydra card sleeve!
 
-![Lair of the Hydra card sleeve](https://media.wizards.com/2021/images/daily/LCvi478FE0.png)
+![Lair of the Hydra card sleeve](https://i.ormos.uk/71/75/7175e216f13daec9119c97d97b031e02c58c23df6de942a2fc6cc0c765043eb3.png)
 
 **Play Best-of-One matches**: The format is Standard, and seven wins earns you a qualification token for entry to the Day 2 competition.
 

@@ -143,7 +143,7 @@ In full-block Draft, however, [Wingsteed Rider](https://web.archive.org/web/2014
 
 I have kept my eye on this for a while, and it finally seems to be the case that there are enough important 1-toughness creatures running around to justify playing spells that kill exclusively those creatures.
 
-![](http://media.wizards.com/images/magic/daily/li/2014/li_wk24_3cards.jpg)
+![](https://i.ormos.uk/15/11/1511e47f2ed8bdd0bd1db36c66f63517bef3b9d53c38a3caa175735dd27cb700.jpg)
 
 Instead of focusing on this type of card, let's focus on what it kills.
 

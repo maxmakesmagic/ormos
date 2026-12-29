@@ -138,7 +138,7 @@ The following cards from *Commander Legends: Battle for Baldur's Gate* will be a
 
 Good news. All-Access Weeks are back! From June 8–25, the Mythic Event Token will be available in the *Magic Online* Store, allowing players to use almost every card on *Magic Online* during the 20th Anniversary Series.
 
-![Mythic 20th Anniversary All-Access Event Token](https://media.wizards.com/2022/images/daily/20th%20Anniversary%20All-Access%20Event%20Token%20-%20Drop%20Shadow.png)
+![Mythic 20th Anniversary All-Access Event Token](https://i.ormos.uk/74/2b/742be5de602c1970c9a7dc8e1d5884cf86be5a187158eedd109d7db01e46294a.png)
 
 The Token is $25.00 USD, and the access will last until downtime on June 29. We'll remove all the Mythic Event Tokens from accounts and turn off All-Access during that downtime.
 

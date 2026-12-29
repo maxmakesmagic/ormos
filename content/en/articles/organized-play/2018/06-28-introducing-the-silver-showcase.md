@@ -78,7 +78,7 @@ All matches apart from the finals will best two out of three. The finals will be
 
 We invited a total of eight players to participate in the Silver Showcase. The first four of those players are the top lifetime Pro Point earners from each geo-region as of the conclusion of [Pro Tour *Dominaria*](/en/articles/event-coverage/undated/pro-tour-dominaria).
 
-![alt text](https://media.wizards.com/2018/images/daily/OP20180628_Levy.jpg)
+![alt text](https://i.ormos.uk/4a/d2/4ad269b5842dc9c74750e62ede5ef2bf761bd8a165714ecc8b5d2975a9840239.jpg)
 
 Raphaël Lévy, Top Lifetime Pro Point Earner of Europe
 
@@ -86,7 +86,7 @@ French Hall of Fame competitor Raphaël Lévy made his debut on the Pro Tour in 
 
 * * *
 
-![alt text](https://media.wizards.com/2018/images/daily/OP20180628_Nakamura.jpg)
+![alt text](https://i.ormos.uk/8c/4d/8c4d93ce95145dd07ca324c740aae8def51d98dd6dda7f305d368b87e57cecf3.jpg)
 
 Shuhei Nakamura, Top Lifetime Pro Point Earner of Asia-Pacific
 
@@ -94,13 +94,13 @@ Shuhei Nakamura is one of Japan's original mainstays on the Pro Tour after makin
 
 * * *
 
-![alt text](https://media.wizards.com/2018/images/daily/OP20180628_Finkel.jpg)
+![alt text](https://i.ormos.uk/9c/c9/9cc9e5f4c6becf8d64e367573e960e6a8d474f293da3c6843c67bf6990f353ce.jpg)
 
 Jon Finkel, Top Lifetime Pro Point Earner of North America
 
 With sixteen Pro Tour Top 8s, Jon Finkel of the USA is regarded as one of the world's very best *Magic* players. He started playing at the very first Pro Tour in New York 1996 as part of the Juniors division.
 
-![alt text](https://media.wizards.com/2018/images/daily/OP20180628_DamodaRosa.jpg)
+![alt text](https://i.ormos.uk/b3/12/b3128759f1be2615b6d5f3ea01ae60635a4297792626ccd81259f0d22c8d494e.jpg)
 
 Paulo Vitor Damo da Rosa, Top Lifetime Pro Point Earner of Latin America
 
@@ -110,25 +110,25 @@ A past and present Pro Tour legend, Paulo Vitor Damo da Rosa is Brazil's most su
 
 The above four players will be joined by four individuals who were hand-selected by Wizards of the Coast as recognition for their contributions to competitive gaming history, either on the Pro Tour or elsewhere.
 
-![](https://media.wizards.com/2018/images/daily/OP20180628_Kibler.jpg)
+![](https://i.ormos.uk/6f/ab/6fab23313ac18045003f857fa73e8a19708a206d2c6e355493b72cbafe00d50d.jpg)
 
 [Brian Kibler](https://www.twitch.tv/bmkibler) has been playing on the Pro Tour since 1996. He has won two Pro tour titles and was inducted into the Pro Tour Hall of Fame in 2010. Kibler has been a long-time all-around gamer, and in recent years, he has become a regular face on Twitch as a streamer as well as a regular commentator for the competitive *Hearthstone* circuit.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/OP20180628_Cifka.jpg)
+![](https://i.ormos.uk/d7/57/d7574afb332aff502b92e59819bf5cd2eae5dd98544acbcdccc4f21630ad614f.jpg)
 
 [Stanislav Cifka](https://www.twitch.tv/stanislavcifka) is perhaps best known in the *Magic* community for winning [Pro Tour *Return to Ravnica*](https://web.archive.org/web/20180628000000/https://magic.wizards.com/en/content/pro-tour-return-ravnica) in 2012 with the famous "Eggs" deck in Modern that used [Second Sunrise](https://web.archive.org/web/20180628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Sunrise) with a variety of cheap artifacts like [Chromatic Star](https://web.archive.org/web/20180628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Star) alongside [Ghost Quarter](https://web.archive.org/web/20180628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter)s and [Lotus Bloom](https://web.archive.org/web/20180628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom)s to win in one epic turn. He is a renowned chess player, having earned the title of FIDE Master from the World Chess Federation, and was on the winning Czech Republic team of the *Hearthstone* Global Games in 2017. Cifka is also a regular streamer on Twitch.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/OP20180628_Williams.jpg)
+![](https://i.ormos.uk/8a/a0/8aa04de9eefd06545cca5fc074fa3fb89deba9ca985c9424d89fc4fb7fb4c303.jpg)
 
 David Williams has been playing on the Pro Tour since New York in 1997, and in the decades since has risen to fame as a competitive poker player and runner up in the seventh season of Fox's *MasterChef*, where he showcased his cooking skills to millions.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/OP20180628_Amaz.jpg)
+![](https://i.ormos.uk/76/fd/76fd6d7671cced5e63c908b853904941203560acdcb822632a4f663b9423a110.jpg)
 
 [Jason Chan](https://www.twitch.tv/amazhs), perhaps better known by the video game community as Amaz, is one of Twitch's most prominent collectible card game streamers and is ranked in the Top 100 for most followed broadcasters on the platform. His first Pro Tour was in [Kyoto in 2017](/en/articles/event-coverage/undated/pro-tour-hour-of-devastation), and he has been an avid Draft fanatic on *Magic Online* since he started playing a few years ago.
 

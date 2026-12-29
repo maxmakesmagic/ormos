@@ -128,7 +128,7 @@ Evasion, card draw, and bounce spells are all things we've seen through the year
 
 As a potential first pick in *Time Spiral Remastered* drafts, this is absolutely a reason to force being in blue. [True-Name Nemesis](https://web.archive.org/web/20210226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=True-Name+Nemesis) joined *Magic* through a Commander release long after the move to the modern frame. Now, Legacy enthusiasts and value khans alike can name their enemy with a stylish and almost unstoppable card to remind everyone blue is the color to fear. (But not *of* fear—that's black. There's *a lot* of mechanics in this set!)
 
-![True-Name Nemesis](https://media.wizards.com/2021/images/daily/c4rd4r7_True-Name-Nemesis.jpg)
+![True-Name Nemesis](https://i.ormos.uk/36/da/36daf75692cd3fe5536e52a335624c5a6cde3455feaf99282f014193e0840ad6.jpg)
 
 [True-Name Nemesis](https://web.archive.org/web/20210226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=True-Name+Nemesis) | Art by: [Zack Stella](https://web.archive.org/web/20210226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Zack%20Stella%22%5D)
 

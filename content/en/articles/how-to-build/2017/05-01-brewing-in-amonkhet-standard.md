@@ -175,7 +175,7 @@ Discard synergies are spread across all the colors, so don't think you need to j
 
 # It's a Bird! It's a Plane!
 
-![. . . It's a flying Metalwork Colossus!](http://media.wizards.com/2017/images/daily/HB20170501_Fling.png)
+![. . . It's a flying Metalwork Colossus!](https://i.ormos.uk/ca/4d/ca4d9ab292aba12d751c2360e593a2233782d21adf9bea795b4864dda81be460.png)
 
 *. . . It's a flying [Metalwork Colossus](https://web.archive.org/web/20170501000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalwork+Colossus)!*
 
@@ -219,7 +219,7 @@ But what do they need for proper worship?
 
 First, they need followers.
 
-![](http://media.wizards.com/2017/images/daily/HB20170501_Wide.png)
+![](https://i.ormos.uk/5f/d0/5fd0318c7d30c3f11b595b537a8a44168407d6207cd6d0e9c05038e664ceab8a.png)
 
 I mean *a lot* of followers.
 

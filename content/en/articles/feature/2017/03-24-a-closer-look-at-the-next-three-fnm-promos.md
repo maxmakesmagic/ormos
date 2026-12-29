@@ -65,18 +65,18 @@ Blake already announced the Friday Night *Magic* promos through June [back in Ja
 
 **April**
 
-![Servo Exhibition](http://media.wizards.com/2017/images/daily/tEHH0tTrGr_Servo.jpg)
+![Servo Exhibition](https://i.ormos.uk/85/df/85dfad48cfba7cfd682917d49091e2aab779f2f0423bf130a8cc6e44b375787f.jpg)
 
 [Servo Exhibition](https://web.archive.org/web/20170324000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Servo+Exhibition) | Art by [Vincent Proce](https://web.archive.org/web/20170324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Vincent+Proce%22%5d)
 
 **May**
 
-![Unlicensed Disintegration](http://media.wizards.com/2017/images/daily/cB7qjeNrZZ_Unlicensed.jpg)
+![Unlicensed Disintegration](https://i.ormos.uk/0e/0f/0e0fea78c4d46338b4508f040aa3388b1958b9c5d73a9ddb8f45481819d9b6f3.jpg)
 
 [Unlicensed Disintegration](https://web.archive.org/web/20170324000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unlicensed+Disintegration) | Art [Florian De Gesincourt](https://web.archive.org/web/20170324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Florian+De+Gesincourt%22%5d)
 
 **June**
 
-![Aether Hub](http://media.wizards.com/2017/images/daily/FIg2umBgPV_Aether.jpg)
+![Aether Hub](https://i.ormos.uk/ad/44/ad448317f4342fe060d52a229560a8053247e17050967de793df2caf79539632.jpg)
 
 [Aether Hub](https://web.archive.org/web/20170324000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Hub) | Art by [Jonas De Ro](https://web.archive.org/web/20170324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jonas+De+Ro%22%5d)

@@ -87,7 +87,7 @@ render_recovery:
 ---
 Welcome back to Perilous Research! We're just a few days away from the *Journey into Nyx* Prerelease. Prereleases are excellent opportunities to meet other players in our local area. We might learn about new and exciting interactions or be given a chance to share our own discoveries with others. Most importantly, the Prerelease is a chance to be among the very first players to play with *Journey into Nyx*. Today, we'll be taking a break from dissecting **Magic Online** metagames to discuss the potential impact *Journey into Nyx* will have on the Standard metagame.
 
-![](http://media.wizards.com/images/magic/daily/pr/2014/pr_wk16_296_cardart_atheros.jpg)
+![](https://i.ormos.uk/b1/f4/b1f45424771118ce02c052dc9f69eb08385f85a0045d34318dc9d12e4197d9bc.jpg)
 
 Athreos, God of Passage | Art by [Ryan Barger](https://web.archive.org/web/20140424000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22ryan%20barger%22%5D)
 

@@ -79,7 +79,7 @@ In fact, there are a few too many to show all of the new art in this one Arcana,
 
 [Sacred Mesa](https://web.archive.org/web/20141218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Mesa) was once a tournament powerhouse, and even part of an early [Earthcraft](https://web.archive.org/web/20141218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthcraft) combo with a Plains and [Wild Growth](https://web.archive.org/web/20141218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Growth). It was reprinted once in [Time Spiral](https://web.archive.org/web/20141218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Spiral), but has never had new art. Until now. [Robbie Trevino](https://web.archive.org/web/20141218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Robbie+Trevino%22])'s update paints a gorgeous landscape that makes us believe it's home to pegasi.
 
-![](http://media.wizards.com/2014/images/daily/cardart_sacredmesa_c14.jpg)
+![](https://i.ormos.uk/97/3c/973c701b8df61ae085e78c3d717b564a6b7a0b4ad3b168fe33a942edfd0ce21d.jpg)
 
 Sacred Mesa | Art by [Robbie Trevino](https://web.archive.org/web/20141218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Robbie+Trevino%22])
 
@@ -89,7 +89,7 @@ Sacred Mesa | Art by [Robbie Trevino](https://web.archive.org/web/20141218000000
 
 Originally designed by Olle Råde as a prize for winning the old *Magic* Invitational, this is actually [Sylvan Safekeeper](https://web.archive.org/web/20141218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Safekeeper)'s first reprinting ever. Along with gaining new wording (shroud and the Human Wizard type), [Magali Villeneuve](https://web.archive.org/web/20141218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Magali+Villeneuve%22]) also updates the look of the Safekeeper.
 
-![](http://media.wizards.com/2014/images/daily/cardart_sylvansafekeeper_c14.jpg)
+![](https://i.ormos.uk/af/5a/af5a2559873a1c061463584c2481621636afeda2ff200f36109a5de4dfe7d43d.jpg)
 
 Sylvan Safekeeper | Art by [Magali Villeneuve](https://web.archive.org/web/20141218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Magali+Villeneuve%22])
 
@@ -99,7 +99,7 @@ Sylvan Safekeeper | Art by [Magali Villeneuve](https://web.archive.org/web/20141
 
 Let's stay in green for a moment to revisit an old, old favorite. [Desert Twister](https://web.archive.org/web/20141218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desert+Twister) has actually been reprinted a number of times. Originally from *Arabian Nights*, one of the few green cards ever able to destroy a nonflying creature then jumped into the core set with *Revised* and popped up occasionally over the years, yet it only received new art once, in *Mercadian Masques*. Now, [Noah Bradley](https://web.archive.org/web/20141218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Noah+Bradley%22]) has provided a third take on the iconic card, one that certainly matches the flavor text: *Massive, mindless, and imbued with one terrible purpose.*
 
-![](http://media.wizards.com/2014/images/daily/cardart_deserttwister_c14.jpg)
+![](https://i.ormos.uk/91/d5/91d52d36e9e04761c43a40a04627963597b5e843a36a5c55e7d2f4d40e6df195.jpg)
 
 Desert Twister | Art by [Noah Bradley](https://web.archive.org/web/20141218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Noah+Bradley%22])
 
@@ -109,6 +109,6 @@ Desert Twister | Art by [Noah Bradley](https://web.archive.org/web/2014121800000
 
 Finally, at least for today, we jump over to an old *Invasion* favorite that has never seen new art. There's so much value here, how could we not show it off? Oh, and [Greg Staples](https://web.archive.org/web/20141218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Greg+Staples%22])'s new take is pretty spiffy too.
 
-![](http://media.wizards.com/2014/images/daily/cardart_exclude_c14.jpg)
+![](https://i.ormos.uk/38/ae/38ae2ce76df947666b827756ddbfe42780766f504df09b375e69e1105ea4e203.jpg)
 
 Exclude | Art by [Greg Staples](https://web.archive.org/web/20141218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Greg+Staples%22])

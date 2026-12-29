@@ -54,7 +54,7 @@ render_recovery: []
 ---
 It's safe to say that Saturday was a roller coaster for the Kaechs. We [featured the family team in our coverage yesterday](/en/events/2014/gppor14/a-family-affair) after the father/son/son team defeated the pro trio of Ari Lax, Craig Wescoe and No. 18 Ranked Player Alexander Hayne to move to 4-0 on the day and wow the large crowd of spectators at Grand Prix Portland.
 
-![](http://media.wizards.com/2014/events/gppor14/IMG_5092.JPG)
+![](https://i.ormos.uk/72/cb/72cbac38af71030987e421ba614fe38b611d66fb4a42ec0f4718e2d55cf9eee9.jpg)
 
 Things didn't go as smoothly from there.
 

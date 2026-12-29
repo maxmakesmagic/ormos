@@ -61,7 +61,7 @@ render_recovery:
 ---
 All right. So Esper Dragons players are bemoaning the loss of [Dig Through Time](https://web.archive.org/web/20160507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time), and any source of large swaths of card advantage. Blue-based control decks thrive on that card-advantage juice. It's usually their lifeblood. If a three-color control deck is having trouble finding what it needs, surely a one-color control deck can't exist. Right?
 
-![](http://media.wizards.com/2016/events/gpny16/gpny16_monou_sullivan-1.jpg)  
+![](https://i.ormos.uk/dc/85/dc8512dc73e7ade2debac7533e5caa94f6a633d48091daec40c7198b36588fb4.jpg)\
 *Adrian Sullivan*
 
 Pro Tour *Dragons of Tarkir* Top 8 finisher Adrian Sullivan thinks otherwise.
@@ -74,7 +74,7 @@ Sullivan found the deck while scrounging around for Standard deck lists. “I we
 
 “Honestly,” he said, “I really just didn't want to play Green-White ... If I'm up against a person who's been playing the deck a week longer than me, I don't expect to win a three-game match.” Many of the more aggressive decks have complicated interacts that reward loyal pilots. Sullivan knew he lacked that loyalty.
 
-![](http://media.wizards.com/2016/events/gpny16/gpny16_monou_sullivan-2.jpg)
+![](https://i.ormos.uk/62/a4/62a41c36bde1b2909925c17eda3ec9e4ff6cb274c4cfc4191361a75035ae8f1a.jpg)
 
 So after toiling, he stumbled on Mono-Blue Control in an *Magic Online* Pro Tour Qualifier Top 8, from the player “Chiralane.”
 

@@ -69,7 +69,7 @@ Though it wasn't added until much later, the converge mechanic dates back to ear
 
 The team explored a number of "color matters" themes to represent the fight against the Eldrazi. We tried various mechanics that played around in the space of counting your basic land types or colors among permanents you control, and even hybrid mana. The problem with hybrid mana was that, while it *looks* very colorful, a hybrid *cost* is actually closer to colorless than a single-colored cost. A white-red hybrid-mana card can be cast for *either* white mana *or* red mana, similar to how a colorless artifact can be cast for white *or* blue *or* black *or* red *or* green mana. We figured out that hybrid was taking us in the wrong direction! We were worried that with both hybrid and colorless, decks would just be a soup of cards with little color identity or distinguishing elements.
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150907_Card-Color-Costs.png)
+![](https://i.ormos.uk/4d/e4/4de47944812640b13e7467b3cef6bb0aa2060eddbef1cc9661e61e34436731d0.png)
 
 *[Sunhome Guildmage](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunhome+Guildmage) **must** be cast with white **and** red mana, [White Knight](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=White+Knight) **must** be cast with white mana, [Boros Guildmage](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Guildmage) can be cast with **either** white **or** red mana, [Bronze Sable](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bronze+Sable) can be cast with any color of mana.*
 

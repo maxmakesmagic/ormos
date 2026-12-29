@@ -123,7 +123,7 @@ It's time.
 
 *Journey into Nyx* previews are here! I've been waiting to talk about this set for ages, and now I can finally spill (some of) the beans about what's going on. For example, I can emphatically tell you this set is *not* about the rock band, Journey. (Although I would recommend that, with five new gods in the set, you definitely don't stop believing.) 
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/40hg7j153c_1.jpg) 
+![](https://i.ormos.uk/aa/4d/aa4de4cf62fc032b8cc14e1d25960cbeea462f5c470dcb26969884ecba836cd6.jpg)
 
 Keranos, God of Storms | Art by [Daarken](https://web.archive.org/web/20140408000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22daarken%22])
 
@@ -143,7 +143,7 @@ For two mana, you buy a 2/2 body. That's pretty average on its own, so clearly t
 
 First up is its lifegaining constellation ability.
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/49hg7j153c_2.jpg) 
+![](https://i.ormos.uk/da/72/da72521f565de89931e7cec06327af971723584abf7e87d252877cfbe7516bc6.jpg)
 
   
 
@@ -151,7 +151,7 @@ The 1 life may not seem like that much, but it can add up *very* fast if every c
 
 And, fortunately, you can put all of that life to good use with the second ability.
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/49cg7j153c_3.jpg) 
+![](https://i.ormos.uk/c7/ed/c7edeb96d896cbfa97863c8c0996d7fa1135a9cc229fe7b27d9bb81039ac7061.jpg)
 
   
 
@@ -313,7 +313,7 @@ If you're interested in a deck like this, I'd definitely keep your eye on [*Jour
 
 And there you have it: a first look at Underworld Coinsmith! I'm excited to see where all of the constellation cards from Journey show up—it's the walking enchantment revolution players have been waiting for since *Theros*. Time to get out there and build some decks! 
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/4phg7j153c_4.jpg) 
+![](https://i.ormos.uk/56/0c/560c0a80ee538ef6319c471e1ab376c05021ded97dbf8a87ac745deb4802c583.jpg)
 
 Underworld Coinsmith | Art by [Mark Winters](https://web.archive.org/web/20140408000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22mark%20winters%22])
 
@@ -350,14 +350,14 @@ Gavin
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/JOU/EN_JOU_ArticleFooter_Prerelease_Details_Static.png)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) [![](http://media.wizards.com/images/magic/daily/footers/JOU/EN_JOU_ArticleFooter_Prerelease_Minisite_Static.png)](https://web.archive.org/web/20140411231705/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/journeyintonyx) 
+[![](https://i.ormos.uk/6a/f1/6af19438b6c5df794d0b76c75d7e0fb8c7a72b1fb5e2f21fa46accdedd2309df.png)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) [![](https://i.ormos.uk/7e/2f/7e2f721e833e1906529e9b9d08416c9486ed6137113a27497b7036ba8362f12b.png)](https://web.archive.org/web/20140411231705/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/journeyintonyx)
 
   
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

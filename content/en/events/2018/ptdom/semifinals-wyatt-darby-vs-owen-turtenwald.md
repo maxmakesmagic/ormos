@@ -65,7 +65,7 @@ While the two players from the United States shuffled up for their match, they e
 
 I didn't want to go there, but these two forced my hand when they talked about how this would be spun into a tale of David versus Goliath. They agreed that it was a good story. "But wait, Goliath loses!" Turtenwald cried out in mock horror. "I don't like that at all. And wasn't the point of the story that Goliath was big and dumb?"
 
-![](http://media.wizards.com/2018/events/ptdom/sf_darby_turtenwald.jpg)  
+![](https://i.ormos.uk/9d/85/9d85670384ad855c05c45e740f8f25d4abc3c46ee8c18a4f0882cf14bc70665d.jpg)\
 *Cliché David and Goliath jokes aside, both Wyatt Darby and No. 14 Owen Turtenwald had put in some serious performance this weekend and weren't read to settle for an end in the semifinals.*
 
 So much for the fun part. On the business end, Red-Black Aggro player Turtenwald casually asked for Darby's take on the matchup. "Do you feel you're generally at an advantage in the red mirror?"
@@ -84,7 +84,7 @@ Darby led with [Kari Zev, Skyship Raider](https://web.archive.org/web/2018060300
 
 This time, Turtenwald went straight to four mana. He cast [Chandra, Torch of Defiance](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Torch+of+Defiance) and used it to kill the menacing Skyship Raider, leaving two Chainwhirlers staring each other down. Turtenwald hoped for a standoff. He couldn't expect his shaky defense to hold up though, and it didn't. [Abrade](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrade) took down his 3/3 and Darby also summoned [Earthshaker Khenra](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthshaker+Khenra), killing Chandra and taking Turtenwald to 15.
 
-![](http://media.wizards.com/2018/events/ptdom/sf_turtenwald.jpg)  
+![](https://i.ormos.uk/6e/45/6e4547610918bb67e2759daeea93d3b610f49ef2ccff2eeaa3bd53699fb004a4.jpg)\
 *Turtenwald spared no minute of preparation as he sought to make the most of his fifth Pro Tour Top 8.*
 
 Turtenwald's next play of [Pia Nalaar](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pia+Nalaar) met [Shock](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) and the Thopter couldn't block either as Darby had another [Earthshaker Khenra](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthshaker+Khenra). Turtenwald fell to 8 life. On his turn, he made another Chandra and shot down [Goblin Chainwhirler](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chainwhirler).
@@ -105,7 +105,7 @@ For the first time this match, Darby got to have the first turn. He wasn't able 
 
 Things looked to be going well for Turtenwald. He had [Chandra, Torch of Defiance](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Torch+of+Defiance) on turn four and [Glorybringer](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorybringer) on five.
 
-![](http://media.wizards.com/2018/events/ptdom/sf_darby.jpg)  
+![](https://i.ormos.uk/3b/79/3b79c9c761aae24afabd093c1ea98cb3adf54975d0e92423d2e89e9d1f75635f.jpg)\
 *Darby wasn't about to let the gauntlet of Pro Tour veterans that he had to face in the Top 8 stop him from a trophy.*
 
 Things took a sudden turn, however, when Darby drew his fifth Mountain, cast [Glorybringer](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorybringer) himself—enabling Hazoret to attack in the process—and crashed in for 9.

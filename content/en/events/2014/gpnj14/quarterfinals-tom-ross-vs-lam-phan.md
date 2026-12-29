@@ -66,7 +66,7 @@ Ross came out swinging in game one, using [Daze](https://web.archive.org/web/201
 
 Out of infectious creatures, Ross could only hold out so long without any reinforcements until the Factory built Phan a game win.
 
-![](http://media.wizards.com/2014/events/gpnj14/gpnj_semi_ross.jpg)
+![](https://i.ormos.uk/d5/21/d521ae9895a6c6983f1f38ffca3b0307e372fcc1d1928a011652b5f2797f9e57.jpg)
 
 *Tom Ross* 
 
@@ -78,7 +78,7 @@ The second game was paced more favorably for Ross. Despite Ross's best effort wi
 
 The final game of their match started with Ross taking a mulligan and keeping a hand without any creatures to infect with. When Phan cast a third turn [Standstill](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standstill), Ross used [Crop Rotation](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crop+Rotation) in response to grab [Inkmoth Nexus](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus). Using his own [Wasteland](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland) against Phan's tapped on to protect it, [Inkmoth Nexus](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) began to chip away as Phan passed back turn after turn behind the blue enchantment. 
 
-![](http://media.wizards.com/2014/events/gpnj14/gpnj_qaurter_phan.jpg)
+![](https://i.ormos.uk/b9/bc/b9bc6771f640ad313dc8773114408bd2804da75f0ce48261bc7abbb2152d47ed.jpg)
 
 *Lam Phan* 
 

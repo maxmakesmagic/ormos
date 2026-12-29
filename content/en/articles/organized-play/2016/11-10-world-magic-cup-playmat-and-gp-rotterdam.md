@@ -68,7 +68,7 @@ We have some updated information regarding this week's coverage of Rotterdam, sp
 
 As with Pro Tours, the World *Magic* Cup will also have an event-exclusive playmat at the merch booth that visitors have the chance to purchase. This year's playmat meshes the Planeswalker group shot from [Dramatic Reversal](https://web.archive.org/web/20161110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dramatic+Reversal) with a skyline shot showcasing De Rotterdam, one of the many unusual and intriguing architectural designs existing in a city skyline that is, fittingly, very modern.
 
-![](http://media.wizards.com/2016/images/daily/Awvs1jarXl.png)
+![](https://i.ormos.uk/6d/84/6d841e59f2055b30636eafc9e99b210e598ae58e98ff0174c7a7529f5cd25b4e.png)
 
 The World *Magic* Cup will take place November 18–20 and feature 73 countries as they compete across *Kaladesh* Team Sealed and Team Unified Modern for their share of $250,000 and the title of 2016 World *Magic* Cup Champions. Tune in starting at 10 a.m. local time (CET)/1 a.m. PT/4 a.m. ET/9 a.m. UTC on [twitch.tv/magic](https://www.twitch.tv/magic) to see which countries rise to the top!
 

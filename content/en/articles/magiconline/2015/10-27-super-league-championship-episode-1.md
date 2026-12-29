@@ -74,7 +74,7 @@ The twelve qualified players will be divided at random into three groups of four
 
 Now that decklists are in, it’s time to reveal the groups and the first week’s slate of games, which will be played tonight:
 
-![](http://media.wizards.com/2015/mtgo/SLC_Wk1_Schedule.jpg)
+![](https://i.ormos.uk/5c/de/5cde9f6e4ad90cbaa5155661cf7b4604693915f0c32bd28e12ef1cee6194387c.jpg)
 
 Finally, we can also now reveal the decklists that everyone will be using for the Group Stage of the competition. Players can submit new decklists for the playoff show (on November 17), but [click here](https://web.archive.org/web/20160508090524/http://magic.wizards.com/en/MTGO/articles/archive/magic-online/super-league-championship-decklists-2015-10-27) to see what everyone will be playing for the next three weeks.
 

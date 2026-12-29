@@ -67,7 +67,7 @@ Reiter led off his first turn with [Blinkmoth Nexus](https://web.archive.org/web
 
 [Galvanic Blast](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast) with metalcraft killed the Exarch, but when Reiter attacked with his 3/3, Braun-Duin's [Vendilion Clique](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique) jumped in to block.
 
-![](http://media.wizards.com/2015/events/gpokc15/sf_gpokc15_ReiterSF.jpg)  
+![](https://i.ormos.uk/34/43/3443e4f7197774d732e509979a5ef9321b9c4f88b4c6838b964dae6aaa3812cb.jpg)\
 *Joseph Reiter kept a close eye on what Brian Braun-Duin was up to in each game.*
 
 Now stabilized, Braun-Duin uased a flurry of defensive spells like [Remand](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand), as well as [Desolate Lighthouse](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desolate+Lighthouse), to begin digging into his deck. Reiter began a plan of activating [Inkmoth Nexus](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) and attacking with [Signal Pest](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest). [Snapcaster Mage](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) for [Electrolyze](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrolyze) answered that angle for Braun-Duin, but Reiter's comeback with [Etched Champion](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion) was a tougher.
@@ -86,7 +86,7 @@ He cast the first [Lightning Bolt](https://web.archive.org/web/20150913000000/ht
 
 “That was a crazy game. I never [Splinter Twin](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin)ed a copy of [Snapcaster Mage](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) before,” Braun-Duin said.
 
-![](http://media.wizards.com/2015/events/gpokc15/sf_gpokc15_BraunDuinSF.jpg)  
+![](https://i.ormos.uk/17/86/17866b7904214bad615039903a23c219a3d946419672b96f86b1b4c12127c864.jpg)\
 *Brian Braun-Duin was able to recover from missing one way to victory by finding another.*
 
 The second game was a slower start for Reiter: just [Springleaf Drum](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum) and [Inkmoth Nexus](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) to lead off. Braun-Duin massaged his hand with [Serum Visions](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions) before Reiter made [Arcbound Ravager](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager).

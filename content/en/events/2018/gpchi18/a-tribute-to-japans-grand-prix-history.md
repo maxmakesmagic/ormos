@@ -68,7 +68,7 @@ Special thanks to Masashi Koyama, Genki Moriyasu, and Seo Asako for their collec
 
 Satoshi Nakamura
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_SatoshiNakamura.jpg)
+![](https://i.ormos.uk/a5/17/a51725b046f7a81389bfc814511f3ebc0a004eb0f11e506f648a5e1c2df03612.jpg)
 
 *   7 Grand Prix Top 8s with 1 win
 *   Grand Prix Sapporo 2000 Champion
@@ -77,7 +77,7 @@ Satoshi Nakamura
 
 Tsuyoshi Fujita
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_TsuyoshiFujita.jpg)
+![](https://i.ormos.uk/db/4c/db4c47df7fd8621b68221413ec814b490f7d81bbd87fb72d3fa3f215a87295fd.jpg)
 
 *   Pro Tour Hall of Fame
 *   4 Pro Tour Top 8s
@@ -89,7 +89,7 @@ Tsuyoshi Fujita
 
 Kazuaki Arahori
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_KazuakiArahori.jpg)
+![](https://i.ormos.uk/9c/35/9c350ec06c88d98c230d31874f6973d21331a4356e013048c8879b7413cb8ce2.jpg)
 
 *   Grand Prix Sendai 2001 Champion
 
@@ -97,7 +97,7 @@ Kazuaki Arahori
 
 Akira Asahara
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_AkiraAsahara.jpg)
+![](https://i.ormos.uk/e2/79/e279ee0eae4e53cb067474a2c3a34a1b60ae912c4cc9c720f7f688fc1561925b.jpg)
 
 *   2 Pro Tour Top 8s
 *   10 Grand Prix Top 8s with 2 wins
@@ -108,7 +108,7 @@ Akira Asahara
 
 Shu Komuro
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_ShuKomuro.jpg)
+![](https://i.ormos.uk/9c/0e/9c0e08d68289ca0ebaa3160d8b5374d9bbc8d74f9ef734a2fa2673cc5f08162a.jpg)
 
 *   1 Pro Tour Top 8 with a win
 *   6 Grand Prix Top 8s with 2 wins
@@ -120,7 +120,7 @@ Shu Komuro
 
 Tomohiro Kaji
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_TomohiroKaji.jpg)
+![](https://i.ormos.uk/59/bd/59bdbce1a2ee3e79b50bab97ab191f054b1f9d22d7e13b05e17175332fb29f21.jpg)
 
 *   3 Pro Tour Top 8s with 1 win
 *   3 Grand Prix Top 8s with 1 win
@@ -130,7 +130,7 @@ Tomohiro Kaji
 
 Shuhei Nakamura
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_ShuheiNakamura.jpg)
+![](https://i.ormos.uk/ef/7c/ef7ca751f063bef628f835c1bdc3c96eff56cf22292532f697784984f691b27a.jpg)
 
 *   Pro Tour Hall of Fame
 *   6 Pro Tour Top 8s
@@ -148,7 +148,7 @@ Shuhei Nakamura
 
 Yuuya Watanabe
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_YuuyaWatanabe.jpg)
+![](https://i.ormos.uk/c0/39/c039333c5011e58bd68e2ee1264d69be618047640627feead4f04a96e373ecfd.jpg)
 
 *   Pro Tour Hall of Fame
 *   4 Pro Tour Top 8s
@@ -169,7 +169,7 @@ Yuuya Watanabe
 
 Junya Iyanaga
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_JunyaIyanaga.jpg)
+![](https://i.ormos.uk/f4/57/f457f9032195651b94ec6aa1cf9d80161c9ad06845baa20458e10aa78e234eb7.jpg)
 
 *   5 Grand Prix Top 8s with 1 win
 *   Grand Prix Kitakyushu 2007 Champion
@@ -179,7 +179,7 @@ Junya Iyanaga
 
 Yuta Takahashi
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_YutaTakahashi.jpg)
+![](https://i.ormos.uk/c4/19/c419f7b1bb30f45ae2137d4e4e87c74d8e61d184078070cbd91ef1221a4a8788.jpg)
 
 *   2 Pro Tour Top 8s
 *   12 Grand Prix Top 8s with 3 wins
@@ -191,7 +191,7 @@ Yuta Takahashi
 
 Makihito Mihara
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_MakihitoMihara.jpg)
+![](https://i.ormos.uk/bc/50/bc508e3c8989dea5b47c834748bc6e16895d021f9a3a6d54c720cda3f3611150.jpg)
 
 *   Pro Tour Hall of Fame
 *   5 Pro Tour Top 8s with 1 win
@@ -205,7 +205,7 @@ Makihito Mihara
 
 Tomoharu Saito
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_TomoharuSaito.jpg)
+![](https://i.ormos.uk/6e/84/6e84072c8dab4d0c964bd288de2981fc4cecf8a5966306f67b4b344d064128be.jpg)
 
 *   5 Pro Tour Top 8s with 1 win
 *   26 Grand Prix Top 8s with 4 wins
@@ -220,7 +220,7 @@ Tomoharu Saito
 
 Taisuke Ishii
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_TaisukeIshii.jpg)
+![](https://i.ormos.uk/f2/08/f2081ead45887552e7c519957ed6979f09c5990bdd07dd4d74ab209594b2ed13.jpg)
 
 *   2 Grand Prix Top 8s with 1 win
 *   Grand Prix Kitakyushu 2009 Champion
@@ -229,7 +229,7 @@ Taisuke Ishii
 
 Shota Yasooka
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_ShotaYasooka.jpg)
+![](https://i.ormos.uk/32/65/326569e4fd1732ee2fcfe0ff327542ee02e5da399f7092dfd5a704441a6cd6ef.jpg)
 
 *   Pro Tour Hall of Fame
 *   4 Pro Tour Top 8s with 2 wins
@@ -246,7 +246,7 @@ Shota Yasooka
 
 Jyun'ichi Miyajima
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_JyunichiMiyajima.jpg)
+![](https://i.ormos.uk/f7/c9/f7c97bebc699adb9a3d5be3fe2e4f33748ac9bcea18e2e9c577dcd99dfe04024.jpg)
 
 *   Grand Prix Yokohama 2012 Champion
 
@@ -254,7 +254,7 @@ Jyun'ichi Miyajima
 
 Masaya Kitayama
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_MasayaKitayama.jpg)
+![](https://i.ormos.uk/74/9f/749f3d062aac421c535ddb29538af0205d38cdf0dc91746312bec731a04d2acd.jpg)
 
 *   3 Grand Prix Top 8s with 1 win
 *   Grand Prix Yokohama 2013 Champion
@@ -263,7 +263,7 @@ Masaya Kitayama
 
 Ryo Nakada
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_RyoNakada.jpg)
+![](https://i.ormos.uk/f4/08/f4083ae6ce9a4a8f3f270960b377bc0e066dc29888464d1d3eb5afa8f9942815.jpg)
 
 *   Grand Prix Shizuoka 2013 Champion
 
@@ -271,7 +271,7 @@ Ryo Nakada
 
 Ryousuke Kasuga
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_RyousukeKasuga.jpg)
+![](https://i.ormos.uk/9e/11/9e112d0de304bc11f58ebaf5bd9bbb69b4b3cd6c09a8d318a9261c29e5013ddc.jpg)
 
 *   Grand Prix Nagoya 2014 Champion
 
@@ -279,7 +279,7 @@ Ryousuke Kasuga
 
 Teruya Kakumae
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_TeruyaKakumae.jpg)
+![](https://i.ormos.uk/7e/fa/7efad98987ed2120e252f3fa4262bc721c5f38065999e8323bd8b3d5ff02aef2.jpg)
 
 *   3 Grand Prix Top 8s with 2 wins
 *   Grand Prix Kobe 2014 Champion
@@ -289,7 +289,7 @@ Teruya Kakumae
 
 Akito Shinoda
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_AkitoShinoda.jpg)
+![](https://i.ormos.uk/3d/6f/3d6fe26481be737c554c80f54379a1682e8e5e8aeab8c9ff845fa6ad56c367c7.jpg)
 
 *   Grand Prix Shizuoka 2015 Champion
 
@@ -297,7 +297,7 @@ Akito Shinoda
 
 Yuki Matsumoto
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_YukiMatsumoto.jpg)
+![](https://i.ormos.uk/8f/11/8f11bdd5567ec62d91bb41b4fc48f81d98c1d3521764c967af0b82c1b499ead7.jpg)
 
 *   4 Grand Prix Top 8s with 4 wins
 *   Grand Prix Chiba 2015 Champion
@@ -307,7 +307,7 @@ Yuki Matsumoto
 
 Tomonori Hirami
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_TomonoriHirami.jpg)
+![](https://i.ormos.uk/75/14/751479b89220d3528ba5c6fb8abaa4ca596e91e78838a5de3d5eacfec31bc34a.jpg)
 
 *   2 Grand Prix Top 8s with 1 win
 *   Grand Prix Nagoya 2016 Champion
@@ -316,7 +316,7 @@ Tomonori Hirami
 
 Riku Kumagai
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_RikuKumagai.jpg)
+![](https://i.ormos.uk/25/b9/25b9555a9b1b5f3d1eae982f0ee781ce88f2d23af3bb9ae0967a829656f095de.jpg)
 
 *   9 Grand Prix Top 8s with 4 wins
 *   Grand Prix Tokyo 2016 Champion
@@ -325,7 +325,7 @@ Riku Kumagai
 
 Kazuyuki Takimura
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_KazuyukiTakimura.jpg)
+![](https://i.ormos.uk/8a/b2/8ab2410209eaf51b5934b00ffadff815051f1f9208c067f9ec7e4187b9c1a913.jpg)
 
 *   2 Pro Tour Top 8s with 1 win
 *   5 Grand Prix Top 8s with 1 win
@@ -336,7 +336,7 @@ Kazuyuki Takimura
 
 Yuuki Ichikawa
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_YuukiIchikawa.jpg)
+![](https://i.ormos.uk/9f/5c/9f5cf41a21f7f9b1ae2d9398337b7fc52e1de1770f1e3a8b93e41436c58a1e66.jpg)
 
 *   2 Pro Tour Top 8s
 *   9 Grand Prix Top 8s with 4 wins
@@ -349,7 +349,7 @@ Yuuki Ichikawa
 
 Kentaro Yamamoto
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_KentaroYamamoto.jpg)
+![](https://i.ormos.uk/12/fc/12fc432d156a5ff7fefb2f90ac1f69ca07f633b20c9238e9fa0c97f1d7a5d05c.jpg)
 
 *   3 Pro Tour Top 8s
 *   9 Grand Prix Top 8s with 1 win
@@ -359,7 +359,7 @@ Kentaro Yamamoto
 
 Kentarou Tachibana, Michio Abe and Syo Hayakawa
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_KentarouTachibanaMichioAbeSyoHayakawa.jpg)
+![](https://i.ormos.uk/85/b0/85b07909b52f78d31a7f58ff6170008127134b6286f01c57f3a9dc51499b5067.jpg)
 
 *   Grand Prix Shizuoka 2017 (Fall) Champions
 
@@ -367,7 +367,7 @@ Kentarou Tachibana, Michio Abe and Syo Hayakawa
 
 Ryouichi Yamamoto, Kazuki Takamura and Yuusuke Matsubara
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_RyouichiYamamotoKazukiTakamuraYuusukeMatsubara.jpg)
+![](https://i.ormos.uk/e9/05/e905fad6f067586a7d9f8da75b5c4082bb3106f846af46a1f2b988c6d718f7bb.jpg)
 
 *   Grand Prix Kyoto 2018 Champions
 
@@ -375,5 +375,5 @@ Ryouichi Yamamoto, Kazuki Takamura and Yuusuke Matsubara
 
 Collectively, the words from these individuals meld together to represent one of the strongest voices in the world. Such spirit originates from their deep cultural roots of maintaining a peaceful unity and conformity within a social group, where members prefer the continuation of a harmonious community over their personal interests. Japan has inspired us to become strong and united as they are and to keep marching forward towards perfection.
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_JapanWMC.jpg)  
+![](https://i.ormos.uk/48/5a/485abedb1024f41436d7b9efedaffea00015cb40e76190052e1a562db0653955.jpg)\
 *Japan, the reigning World* Magic *Cup Champions!*

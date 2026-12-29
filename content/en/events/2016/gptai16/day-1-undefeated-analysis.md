@@ -61,7 +61,7 @@ render_recovery:
 ---
 793 players came to compete but only so many can return tomorrow. 266 to be exact. Among them are four undefeated players, three at 9-0 and one at 8-0-1. Let's zone in on these valiant heroes for a moment, shall we?
 
-![](http://media.wizards.com/2016/events/gptai16/gptai16-undefeated-shi-tian.jpg)  
+![](https://i.ormos.uk/5f/12/5f12bc5542d81c4721490a9478d864e70b6d843808a0d6234ea0e27497b3cb87.jpg)\
 *Lee Shi Tian, one Bant Coco enthusiast.*
 
 Right at the top of the Swiss standings is Platinum Pro Lee Shi Tian. It should come as no surprise that he is on Bant Company, since he has been very vocal about his love for the archetype. Somehow, he has found space to accommodate [Eldrazi Displacer](https://web.archive.org/web/20160625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Displacer) and [Bounding Krasis](https://web.archive.org/web/20160625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bounding+Krasis) for the best of both worlds and the nice balance of [Jace, Vryn's Prodigy](https://web.archive.org/web/20160625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy), [Nissa, Vastwood Seer](https://web.archive.org/web/20160625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Vastwood+Seer) and [Tireless Tracker](https://web.archive.org/web/20160625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker) is also what makes the deck tick.
@@ -128,7 +128,7 @@ Right at the top of the Swiss standings is Platinum Pro Lee Shi Tian. It should 
 </div>
 </section>
 
-![](http://media.wizards.com/2016/events/gptai16/gptai16-undefeated-wen-che.jpg)  
+![](https://i.ormos.uk/17/a3/17a3a454db77560ddc73d88d1a5a09f82e284028ce3edf10fceda019fa99f5f3.jpg)\
 *Huang Wen Che, a new player with big dreams.*
 
 The second of three 9-0 players is Huang Wen Che of Chinese Taipei. What is most amazing about Huang is that he has a win streak that is way more impressive than any other in the even grounds today.

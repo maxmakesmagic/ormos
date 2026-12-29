@@ -69,7 +69,7 @@ McLaren sat down with the format's most popular deck this weekend: Jeskai Wins. 
 
 Seibold arrived to battle with one of the format's more unexplored decks: Sidisi Whip. Utilizing its namesakes [Sidisi, Brood Tyrant](https://web.archive.org/web/20141012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sidisi%2C+Brood+Tyrant) and [Whip of Erebos](https://web.archive.org/web/20141012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos), the deck focuses on "milling" itself with cards like [Satyr Wayfinder](https://web.archive.org/web/20141012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder) and the legendary shaman herself. That allows it to both make hordes of Zombie tokens and set up goodies like [Hornet Queen](https://web.archive.org/web/20141012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen) to whip back into play. In a format that largely plays cards that trade one-for-one outside of [Dig Through Time](https://web.archive.org/web/20141012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time), it's a strategy that attacks from an unpredictable and often-uncontrollable angle. 
 
-![](http://media.wizards.com/2014/events/ptktk/r14_mclaren_seibold.jpg)
+![](https://i.ormos.uk/2e/b8/2eb8b9f493a563843fac36dc47d3e8ed436b29a5fedc9719576b191acc27e3a6.jpg)
 
  *The two Pro Tour *Born of the Gods* Top 8 competitors had to battle, both fighting to secure a second Pro Tour Top 8 to add to their resume.* 
 
@@ -89,7 +89,7 @@ The first game wasn't how anyone wants their match of *Magic* to go, but Seibold
 
 It was an advantage that would pay off, as McLaren played the next game with the cards he would sideboard in against the control decks rather than the cards he desperately needed against the army of zombies Seibold was able to produce thanks to a pair of [Sidisi, Brood Tyrant](https://web.archive.org/web/20141012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sidisi%2C+Brood+Tyrant). 
 
-![](http://media.wizards.com/2014/events/ptktk/r14_seibold.jpg)
+![](https://i.ormos.uk/fe/cf/fecf1c2885cfad7e95b655060b49523d3c1aebca0b632af872bf7b681882f2cf.jpg)
 
 *Seibold's deck attacks players from a very different angle than many expect in this Standard format.* 
 
@@ -103,7 +103,7 @@ In case you're wondering, Seibold's gambit paid off perfectly in the second game
 
 A turn 2 [Sylvan Caryatid](https://web.archive.org/web/20141012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) was a strong start for Seibold, and while it slowed the bleeding from the [Goblin Rabblemaster](https://web.archive.org/web/20141012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster) that was deployed the next turn, it wasn't enough to stop it as Seibold dug for removal. 
 
-![](http://media.wizards.com/2014/events/ptktk/r14_mclaren.jpg)
+![](https://i.ormos.uk/38/fb/38fbf72b8490d96d7c81ba49c448a55bc938c61dc357440b418200577a363bb2.jpg)
 
 *McLaren's deck is efficient, and it gets even better once he knows what to sideboard in.* 
 

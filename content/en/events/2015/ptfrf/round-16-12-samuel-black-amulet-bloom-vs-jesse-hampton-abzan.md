@@ -72,7 +72,7 @@ Hampton was unimpressed, "Yeah, I Top 8'd my first Pro Tour. Then I got beat by 
 
 Black looked over at me and smiled. "Do you know who that guy was?"
 
-![](http://media.wizards.com/2015/events/ptfrf/r16_black_hampton.jpg)  
+![](https://i.ormos.uk/c8/52/c85208b006e67499a1e986eb8dae4cfa7d92eb76e94df8af2162ed8a3d041496.jpg)\
 *Twelfth-ranked Samuel Black and Jesse Hampton have a little Pro Tour history already. Now, they were about to create a little more.*
 
 It was him. These two battled against one another in the Top 8 of Pro Tour Philadelphia in 2011 and Black emerged victorious.
@@ -95,7 +95,7 @@ Black set up his hand with [Serum Visions](https://web.archive.org/web/201502070
 
 Hampton had [Maelstrom Pulse](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Pulse) for Black's [Amulet of Vigor](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amulet+of+Vigor) and his [Liliana of the Veil](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil) went to six counters. Now it was Black that was forced to have the answer.
 
-![](http://media.wizards.com/2015/events/ptfrf/r16_hampton.jpg)  
+![](https://i.ormos.uk/9b/b8/9bb8cf99a08b80d1e5125eb5765e19c6c3bddc5d94dc5ea8fc9f3bbe798eb680.jpg)\
 *Hampton has the disruption for a combo deck, but would he have the right pieces at the right time?*
 
 [Slayer's Stronghold](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slayer%27s+Stronghold) pumped up the plant and put [Liliana of the Veil](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil) down to four loyalty.
@@ -122,7 +122,7 @@ Hampton was a bit more aggressive this game with an early [Tarmogoyf](https://we
 
 It looked as if Black was going to combo out when he cast [Summer Bloom](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summer+Bloom) with [Amulet of Vigor](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amulet+of+Vigor) in play, but he simply set up [Primeval Titan](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) for the following turn and stuck [Leyline of Sanctity](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Sanctity) to block Hampton's discard spells.
 
-![](http://media.wizards.com/2015/events/ptfrf/r16_black.jpg)  
+![](https://i.ormos.uk/e2/ce/e2ce0389faf249d0b5b86f9753bd8e3d6f4caa65308bf80617c65a67f5285c6f.jpg)\
 *Black's deck can bloom some monsters, but the monsters still needed to stick.*
 
 Hampton pushed harder with [Siege Rhino](https://web.archive.org/web/20150207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino).

@@ -112,7 +112,7 @@ render_recovery:
 Let's start things off gently with a little metaphysical icebreaker in the company of one Benjamin Sisko, commander of *Star Trek: Deep Space Nine*, as he attempts to utilize the fine sport of baseball in order to explain the nature of linear existence to a puzzled alien. Let's be honest here—nothing says "GOOD MORNING!" quite like a conversation about the nature of linear existence (except possibly an extra strong cup of coffee)...
 
   
- ![](http://media.wizards.com/images/magic/daily/features/feature194_sis.jpg)
+ ![](https://i.ormos.uk/7a/25/7a2594df796d639ac3a920e6dc3d37fcce661eff351cb9e5874e49237f00d40a.jpg)
 
 **SISKO:** In the end, it comes down to throwing one pitch after another, and seeing what happens. With each new consequence, the game begins to take shape.
 
@@ -126,7 +126,7 @@ Let's start things off gently with a little metaphysical icebreaker in the compa
 
 **Magic** players are true explorers, seeking not just the answers to our questions, but for new questions. How will this matchup go? What should I sideboard? How will the new expansion shake up Standard? Block? Modern? Will the new Draft format be fast? How powerful are the mythic rares this time around? The truth is, with **Magic** we need never fear knowing all the answers. No sooner has a format been "solved" by the brightest minds in the game, then the landscape shifts dramatically as new boosters are cracked, new stories written, and new players rise to prominence across a global network of events.
 
-![](http://media.wizards.com/images/magic/daily/features/feature194_logo.jpg) 
+![](https://i.ormos.uk/b1/9f/b19ff7b9433e882bffb590f573680dd17e26852189f3aeff403f3527492e4789.jpg)
 
 [*Pro Tour* Avacyn Restored](/en/events/2012/avacynrestored12/pro-tour-avacyn-restored-event-information), *May 11 – 13*
 
@@ -140,7 +140,7 @@ I love Block Constructed. I always have. I even played in a Block Pro Tour once,
 
 Start with 244 cards in *Avacyn Restored*. Take out the basic land, take out the vastly overcosted. Take out the cards that are strictly worse than other options in *Innistrad* or *Dark Ascension*. Take out the cards that beg for Commander or Grand Melee. Use your laser analysis to carve out every micron of value from what's left, looking for the synergies, the power, the combo. You end up with a list of playable cards for Block Constructed. Start shifting them around a little, and tantalizing glimpses of the winning deck swim momentarily into view, before being drowned out by the voice of pragmatism.
 
-![](http://media.wizards.com/images/magic/daily/features/feature194_ava.jpg) 
+![](https://i.ormos.uk/36/8c/368cba82c3b837bf3eea8e362024a18a0fe70a87edfab824ef07578cb0dae0e8.jpg)
 
 Avacyn, Angel of Hope | Art by [Jason Chan](https://web.archive.org/web/20120507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Jason+Chan%22])
 
@@ -162,7 +162,7 @@ How many 4/4s do you need with Entreat the Angels? Is now the time to reset the 
 
 I hope most of you have had the chance to play some Limited games with *Avacyn Restored*, either at the Prerelease or at the release events this past weekend. It has been some time since I've had so much fun at a Prerelease weekend. Partly, that's due to the fabulous bunch of players and staff who hunkered down at [Chimera in Nottingham](http://www.chimeraccg.co.uk/Nottingham) to the serious business of crafting bonkers Sealed pools all weekend long. Partly, that's due to the thrill of the new. I mean, we're explorers, remember?
 
-![](http://media.wizards.com/images/magic/daily/features/feature194_peel.jpg) 
+![](https://i.ormos.uk/62/4b/624b6537bff2f255cf809011523f7f3ee80e214f341d07c0cfbbf3e7db1c0abb.jpg)
 
 Peel from Reality | Art by [Jason Felix](https://web.archive.org/web/20120507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Jason+Felix%22])
 
@@ -178,32 +178,32 @@ With eight rounds down, the shape of the tournament is starting to come into foc
 
 Wow. The Player's Championship is going to be *insane*. But what else is there to play for in Barcelona? While there are only sixteen players who can make it to the Seattle showdown, closer to two hundred will make their way to the inaugural World **Magic** Cup in Indianapolis, with three World **Magic** Cup Qualifier winners joining the top pro player from each country. Paulo Vitor Damo da Rosa locked up the top pro slot for Brazil sometime in early February, and Richard Bland must be confident of carrying the flag for Great Britain, but there are some brilliant last-day-of-the-season finishes to national pro races. Here's half a dozen to whet your appetite:
 
-![](http://media.wizards.com/images/magic/daily/features/feature194_aus.jpg)
+![](https://i.ormos.uk/c7/77/c777f03126977cce47ed1aa72bb381e399fb45597e07bbf9f1a655bf0a51375b.jpg)
 
 **Australia:** Jeremy Neeman has a healthy 14-point lead, but both Daniel Unwin and Aaron Nicoll have top-level form, and Top 8 in Barcelona is worth at least 20 points. Chances are that Neeman will have yet another strong finish—you don't lead Luis Scott-Vargas 5–2 in matches between them without knowing how to play **Magic**—but expect to see him pushed all the way.
 
   
- ![](http://media.wizards.com/images/magic/daily/features/feature194_cze.jpg)
+ ![](https://i.ormos.uk/d7/75/d775eec5b0b85c886646b7db6d30e3fe1a5381a932f58232f246a7867e624e40.jpg)
 
 **Czech Republic:** No prizes for guessing that Martin Juza leads the way. Stanislav Cifka and Lukas Blohon are both more than 15 points back, but watch out for another Lukas—this time Jaklovsky. He made the Top 8 of [Worlds in Chiba 2010](/en/articles/event-coverage/undated/2010-magic-the-gathering-world-championships), and is only 7 points behind Juza. Given that another Top 8 is well within his grasp, it might be the young pretender claiming the throne come Sunday.
 
   
- ![](http://media.wizards.com/images/magic/daily/features/feature194_jap.jpg)
+ ![](https://i.ormos.uk/9c/d9/9cd944697c9e58edcbf295954fb556c43cdd774525df480a315a9e51cda705dc.jpg)
 
 **Japan:** Only four players can still represent Japan as their leading pro. The gaps look quite large—Chikara Nakajima 23 behind, Shouta Yasooka at -19, and Shuuhei Nakamura a dozen points adrift—but leader Yuuya Watanabe will almost certainly need a strong finish of his own if he's to hold off his fellow Player of the Year winners (Yasooka '06, Nakamura '08).
 
   
- ![](http://media.wizards.com/images/magic/daily/features/feature194_net.jpg)
+ ![](https://i.ormos.uk/75/64/75640812f872b8b91cbd407c15ede73a39609c6757c3197b8195c1218fe5deec.jpg)
 
 **Netherlands**: The Dutch haven't had a great deal to shout about since the halcyon days of the mid-2000s. Ruben Snijdewind looks to be the best of the latest group, and he comes into Barcelona 1 point behind Hall of Famer Jelger Wiegersma, who leads thanks to his PT *Dark Ascension* Top 8 performance. It could yet be a Hall of Fame clash down the stretch, with both Bram Snepvangers and Frank Karsten in the likely start list, and within reach.
 
   
- ![](http://media.wizards.com/images/magic/daily/features/feature194_slo.jpg)
+ ![](https://i.ormos.uk/f7/f3/f7f36de375ac96519de49fc04fd850a80b716bed133d31631f1faabea821be3e.jpg)
 
 **Slovak Republic:** Five years ago, it would be unimaginable that we'd be talking about this nation in terms of **Magic**. Now, however, two current pros and former Team World Champions from 2010—Ivan Floch and Robert Jurkovic—look set to do battle, with Floch holding a slender 2-point advantage.
 
   
- ![](http://media.wizards.com/images/magic/daily/features/feature194_spa.jpg)
+ ![](https://i.ormos.uk/91/82/918248d803d28f69db705250e39243fb0278cef34c9196b2b09856a06ddd1866.jpg)
 
 **Spain:** On home soil, and in the city that saw him claim a memorable [Grand Prix victory with Seismic Swans](/en/events/2009/gpbar09/calafell-cascades-to-victory), Joel Calafell will look to maintain his 6-point lead over another [Grand Prix Barcelona winner, Martin Scheinin](/en/events/2011/gpbar11/scheinin-beats-them-black-and-blue), with David Garcia Copete leading a large chasing pack that could all get there with a big finish.
 
@@ -219,7 +219,7 @@ How much will the players have learned from the first draft? **Magic** has come 
 
 Whether soulbond is going to make the jump to Block Constructed, and beyond that to Standard, is unclear, another of our Known Unknowns. In Limited, however, it's the business. One of the things that made *Lorwyn* so special was the way in which you were able to draft incredibly powerful cards very late in packs, because they were only powerful for your deck. Nobody else could possibly want them, as you were the only Elves drafter at the table, or the only Giants drafter, and so on. When it came to game play, you felt super-powerful, but so did your opponents, because they'd managed to draft all the super-synergies for *their* strategy too. What made this so neat was that the cards themselves weren't particularly powerful in isolation. It required a peculiar alchemy to make them good, meaning that R&D could confidently print crazy-good Limited cards, knowing they would safely avoid being abused in a wider Constructed context.
 
-![](http://media.wizards.com/images/magic/daily/features/feature194_mis.jpg) 
+![](https://i.ormos.uk/ba/be/babeebbd4ef6c772df2d088e554feb6b0807cf9324463d4430675c01c693678b.jpg)
 
 Mist Raven | Art by [John Avon](https://web.archive.org/web/20120507000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22John+Avon%22])
 
@@ -243,7 +243,7 @@ Hmm. Food for thought there. Maybe I need to change some of my picks—Outwit mi
 
 This is where most of the races will be won and lost. One of them will be the race for Rookie of the Year, with contenders looking to follow in the proverbial footprints of the likes of Randy Buehler, Masashi Oiso, Yuuya Watanabe, and current title holder Matthias Hunt. Many players could snatch the title with a stellar finish in this final event of the season, but rarely down the years has there been a more convincing leader than America's Jesse Hampton.
 
-![](http://media.wizards.com/images/magic/daily/features/feature194_jes.jpg) 
+![](https://i.ormos.uk/6c/29/6c290326867398439f1a778fbd6203b539a347df888789753aa117a9f4fd1409.jpg)
 
 *Jesse Hampton* 
 
@@ -251,40 +251,40 @@ It took Hampton a full decade from his first sanctioned match to his first Pro T
 
 Meanwhile, with the rounds ticking down, those **Magic** World Cup slots are going to be filling up. Let's take a look at the best National races that could still be live during those last crucial rounds:
 
-![](http://media.wizards.com/images/magic/daily/features/feature194_can.jpg)
+![](https://i.ormos.uk/9b/10/9b10634b4784187ebd3218ed26d0c6b08981885e6c130e190c1cc6153843c84d.jpg)
 
 **Canada:** When Rich Hoaen departed the tournament scene, it looked as if Canada would be largely bereft of contenders. That's not true anymore. Pro Marc Anderson leads the way on 24 points, but Alexander Hayne, David Caplan, Noah Long, and Dan Lanthier are all within 10 points of claiming the title, and Caplan and Lanthier in particular have demonstrated that they belong at the top tables. Could be very tight.
 
   
- ![](http://media.wizards.com/images/magic/daily/features/feature194_ger.jpg)
+ ![](https://i.ormos.uk/7c/2e/7c2ebdf1b9f483f42be7787f13fc878bcc15abaabee7066b1e5dac46b0460cb1.jpg)
 
 **Germany:** There's an intriguing upset on the cards here. Bernd Brendemühl leads the way, followed by **Magic Online** Championship finalist Florian Pils, long-time player Jörg Unfried, and young contender Jonas Köstler. However, sitting 11 points adrift, and with barely a whisper in 2012, is [Pro Tour San Diego 2010 Champion Simon Görtzen](/en/events/2010/ptsd10/gortzen-goes-all-the-way-in-san-diego). This is someone with phenomenal attention to detail, ice in his veins, and all the experience you could want. It wouldn't surprise me to see him in contention as the rounds dwindle.
 
   
- ![](http://media.wizards.com/images/magic/daily/features/feature194_nor.jpg)
+ ![](https://i.ormos.uk/92/0d/920dffb64230676314920bfa7a73049774f5fac839e445f0ba920bfdb0daa4b0.jpg)
 
 **Norway:** This one's really simple. Once they were teammates, and now they're not. Andreas Nordahl and Sveinung Bjørnerud are locked together on 25 points, with the third team member Kristoffer Jonassen 6 points back. In San Francisco last year, they came within an ace of claiming the world title, ultimately losing to Japan in an epic final that saw Makihito Mihara at the top of his game. Now, though, it's Highlander time, as there can be only one.
 
-![](http://media.wizards.com/images/magic/daily/features/feature194_and.jpg) 
+![](https://i.ormos.uk/55/cd/55cda1ad5b68144b360e64ee5b2a25dd768e0afe4bff14b4ebee03413dd7e031.jpg)
 
 *A nail biting race for top player; Norway's Sveinung Bjørnerud and Andreas Nordahl.* 
 
-![](http://media.wizards.com/images/magic/daily/features/feature194_pol.jpg)
+![](https://i.ormos.uk/82/cd/82cdc6e3c9d0757a9e008c2dec6ca21225d8b946011741325bab196c1634e7db.jpg)
 
 **Poland:** In terms of raw numbers, no nation has a tighter race coming into Barcelona than Poland. Lukasz Musial leads perennial pro Mateusz Kopec by a solitary point, with Tomasz Figarski and Tomek Pedrakowski 2 points back. It's going to be a four-way dogfight in a nation that has steadily been improving over recent years, and their eventual team could be a dark horse for success come the main event in Indianapolis.
 
   
- ![](http://media.wizards.com/images/magic/daily/features/feature194_swe.jpg)
+ ![](https://i.ormos.uk/95/9c/959c76833e8432b7c67a7efe5d7a87e8ff2ca88f68faaefce8ea20b7142f575c.jpg)
 
 **Sweden:** If I were Joel Larsson, I'd expect to have to reach at least the Top 8 to outlast my rivals for the World **Magic** Cup. That's because they include Kenny Öberg (-2), Elias Watsfeldt (-7), Martin Berlin (-8), and Denniz Rachid (-8), all of whom are well capable of seeing Sunday play. With Block Constructed such an important part of the next few days, Öberg in particular looks a danger, as he's always a live contender for breaking a format.
 
   
- ![](http://media.wizards.com/images/magic/daily/features/feature194_swi.jpg)
+ ![](https://i.ormos.uk/ee/68/ee68be6c03c967770834b6fa0cb86e09282cf2d05d4a190f8dd9380ce7ce8358.jpg)
 
 **Switzerland:** Andreas Ganz has gone all around the world to deliver his slender lead, but both Matthias Künzler and Nico Bohny are well within range. All three would be excellent leaders for a team that traditionally does well on the global stage.
 
   
- ![](http://media.wizards.com/images/magic/daily/features/feature194_usa.jpg)
+ ![](https://i.ormos.uk/d8/4b/d84b19b9d1475a0481258b389e65e59d8c4e8f9a0b497f90b7fa20185bcd2aa7.jpg)
 
 **USA:** I've saved the best for last. If this race is decided by the end of Saturday, I'll be frankly astonished. Imagine a Top 8 of Luis Scott-Vargas, Josh Utter-Leyton, Matthew Costa, David Ochoa, Tom Martell, Conley Woods, Sam Black, and Owen Turtenwald. Nobody there looks remotely out of place, and any one of them reaching Sunday would guarantee them somewhere between 20 and 30 points.
 

@@ -65,19 +65,19 @@ How big a fan of your clan are you? Can you use the raindrops as stepping stones
 
 Show your colors with the *Khans of Tarkir* Clan Fankits! Download your favorite! (Or grab them all. Don't worry, I won't tell Narset.[\[1\]](#_ftn1 ""))
 
-[![](http://media.wizards.com/2014/images/daily/clanheader_short_abzan_en.jpg)  
+[![](https://i.ormos.uk/2c/62/2c62197a0b03e76ad78ccd48c29a471bb89d55d002af591e551744b99444c337.jpg)\
  Download the Abzan kit.](http://magic.wizards.com/en/community/fan-kits/ktk-abzan-fan-kit) 
 
-[![](http://media.wizards.com/2014/images/daily/clanheader_short_jeskai_en.jpg)  
+[![](https://i.ormos.uk/b0/a8/b0a836628e176d7f961c979ad540fbbebd2021b1cc44ad9ff688cfe2a3747eb2.jpg)\
  Download the Jeskai kit.](http://magic.wizards.com/en/community/fan-kits/ktk-jeskai-fan-kit) 
 
-[![](http://media.wizards.com/2014/images/daily/clanheader_short_sultai_en.jpg)  
+[![](https://i.ormos.uk/86/f9/86f9eb998c5502814c5e38ec9a362a297ba4c961b7243d706cea826f75ba343c.jpg)\
  Download the Sultai kit.](http://magic.wizards.com/en/community/fan-kits/ktk-sultai-fan-kit) 
 
-[![](http://media.wizards.com/2014/images/daily/clanheader_short_mardu_en.jpg)  
+[![](https://i.ormos.uk/59/83/5983aa5c4f0411da13248c9fce70a8ba2c72c9189944fb213e5b4ca2f01907fb.jpg)\
  Download the Mardu kit.](http://magic.wizards.com/en/community/fan-kits/ktk-mardu-fan-kits) 
 
-[![](http://media.wizards.com/2014/images/daily/clanheader_short_temur_en.jpg)  
+[![](https://i.ormos.uk/8b/fa/8bfa394c16fc43a047b180c3c75032b86bac136983cd843d59a72412b173eeda.jpg)\
  Download the Temur kit.](http://magic.wizards.com/en/community/fan-kits/ktk-temur-fan-kit) 
 
 (These, and some previous, fankits can be found in the [community section](https://web.archive.org/web/20140917000000/http://magic.wizards.com/en/fan-kits) of the website as well.)
@@ -86,15 +86,15 @@ So what's a fankit and why do you want it? It's a set of assets that allow you t
 
 That could be changing the background on your phone:
 
-![](http://media.wizards.com/2014/images/daily/wallpapersthumb_arc20140917.png)
+![](https://i.ormos.uk/39/12/3912dd9aaf9df9459b0f7fa67a0502b2b82b617c7dd76e0077041bb35bd898cc.png)
 
 Your avatar on Twitter:
 
-![](http://media.wizards.com/2014/images/daily/avatars_arc20140917.png)
+![](https://i.ormos.uk/43/9b/439bf350dc11b29223d1b9b766fffa08500d70f3d7ec2bf5852d3e1b66b5bc6c.png)
 
 Or theming your whole personal or store website!
 
-![](http://media.wizards.com/2014/images/daily/graphics_arc20140917.png)
+![](https://i.ormos.uk/9b/3b/9b3bdd8dbb37b668537bf84ff426114b3d31061b7dfa14c23866b162dd4854a1.png)
 
 The *Khans of Tarkir* Clan Fankits include:
 

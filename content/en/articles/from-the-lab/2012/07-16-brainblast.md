@@ -163,7 +163,7 @@ Hello and welcome back to the Lab. It's a Lab on wheels this time around; I'm ty
 
 I've met some friendly folks so far on my literally coast-to-coast journey. I'll throw a quick shout-out to [Games +1](http://gamesplus1.com/) of Davenport, Iowa, where I participated in a ***Magic** 2013* Prerelease event, which was a blast. It reminded me of how fun Prereleases can be (it was my first proper one in quite a while). The Limited experience (opening packs, building a forty-card deck, playing it against similar from-scratch decks, making the tiniest modifications throughout) remains a thrilling mind-whirl. I went with a white-blue deck filled with little beaters and topped off with a Captain of the Watch, which turned out to play extremely well with Griffin Protector and Healer of the Pride (the Healer was best buds with my Rhox Faithmender). Sleep handed me a few tight games also.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl204_omni.jpg) 
+![](https://i.ormos.uk/22/3e/223e3f1f76c05ad05e1cb972162e8cab77315cb003b35c8ccc6f8394281d4f75.jpg)
 
 Omniscience | Art by [Jason Chan](https://web.archive.org/web/20120716000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Jason%20Chan%22])
 

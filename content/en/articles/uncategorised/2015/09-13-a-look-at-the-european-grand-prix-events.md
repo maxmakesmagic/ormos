@@ -68,7 +68,7 @@ One of Anteri's most valuable cards in London, in his Standard deck, had been [H
 
 During deck construction, Anteri had a feeling that his deck was solid, but due to the absence of 5- and 6-drops, he didn't feel like he could go undefeated. In that regard, his 40 cards were performing well above expectations. In fact, he did manage to go 9-0 on Day 1 and found himself once again in the familiar position of being able to make a run at the Top 8.
 
-![](http://media.wizards.com/2015/events/gpmad15/GPMAD15_look_anteri.jpg)  
+![](https://i.ormos.uk/fd/37/fd37f93747639d7368ff114d36af89780daf9c9e66f7019be74627f5a6db4989.jpg)\
 *Fabrizio Anteri*
 
 Unfortunately for Anteri, the higher prize payout would only be given out in 2016, so he wasn't going benefit from the changes this weekend already. Asked about the increased prize support, Anteri admitted that he was extremely happy with the announcement: "It is basically twice the money for Top 16."

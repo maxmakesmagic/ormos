@@ -79,7 +79,7 @@ render_recovery:
 
 * * *
 
-![Modern Horizons 3 logo](https://media.wizards.com/2024/images/daily/en_8Gi3cJr5I77Z.png) 
+![Modern Horizons 3 logo](https://i.ormos.uk/e8/70/e870a35578e192da35f12b3c0c9852db48b784dc7f2d77f1292ee48057f4ca69.png)
 
 ## Preorder *Modern Horizons 3* Bundles Now until June 11
 
@@ -91,7 +91,7 @@ $49.99 USD
 
 [Preorder the Sorin Pack Bundle](https://pex8.adj.st/store/?adj_t=nr03woc&adj_deep_link=mtga%3A%2F%2Fplay.mtgarena.com%2Fstore%2F%3Fmtg_campaign%3DArena_MTGArena_MH3_Daily%26mtg_adgroup%3Dwizards-web-otj&mtg_campaign=Arena_MTGArena_MH3_Daily&mtg_adgroup=wizards-web-otj&adj_fallback=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dweb%26utm_campaign%3Dmh3-weekly-announcements-mtgarena&adj_redirect_macos=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dweb%26utm_campaign%3Dmh3-weekly-announcements-mtgarena&adj_redirect=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dweb%26utm_campaign%3Dmh3-weekly-announcements-mtgarena) 
 
-![Sorin of House Markov preorder sleeve](https://media.wizards.com/2024/images/daily/preorder_mh3_sleeve_sorin_packbundle_qkfjtzpyfn3r.webp)
+![Sorin of House Markov preorder sleeve](https://i.ormos.uk/d7/12/d7126e53f066474b3a5929662c4b9a9f7e9ddd27569efbf0c3947864fcd54231.webp)
 
 Sorin Sleeve 
 
@@ -112,11 +112,11 @@ $24.99 USD
 
 [Preorder the Tamiyo Play Bundle](https://pex8.adj.st/store/?adj_t=nr03woc&adj_deep_link=mtga%3A%2F%2Fplay.mtgarena.com%2Fstore%2F%3Fmtg_campaign%3DArena_MTGArena_MH3_Daily%26mtg_adgroup%3Dwizards-web-otj&mtg_campaign=Arena_MTGArena_MH3_Daily&mtg_adgroup=wizards-web-otj&adj_fallback=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dweb%26utm_campaign%3Dmh3-weekly-announcements-mtgarena&adj_redirect_macos=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dweb%26utm_campaign%3Dmh3-weekly-announcements-mtgarena&adj_redirect=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dweb%26utm_campaign%3Dmh3-weekly-announcements-mtgarena)
 
-![Tamiyo, Seasoned Scholar preorder sleeve](https://media.wizards.com/2024/images/daily/preorder_mh3_sleeve_tamiyo_playbundle_q5wgrsozidff.webp)
+![Tamiyo, Seasoned Scholar preorder sleeve](https://i.ormos.uk/61/35/6135db21b7ba57124d0561c4a1c3eea58c05bd15f2ec09274d0ac4b99074d6db.webp)
 
 Tamiyo Sleeve 
 
-![Oozewagg companion](https://media.wizards.com/2024/images/daily/companion_mh3_oozewagg_vk8r0aceguji.webp) 
+![Oozewagg companion](https://i.ormos.uk/f6/e1/f6e1d9f3ee9d72245add3ee40a6c18bcba8ce2dfe940b43cad5ce0942eba2f67.webp)
 
 ***Available at purchase**:* 
 
@@ -170,7 +170,7 @@ Plus, we have answers to your most-asked questions about *Modern Horizons 3* on 
 
 ## *Modern Horizons 3* Rewards in Psychic Frog's Horizon Hideaway
 
-[![](https://media.wizards.com/2024/images/daily/hero_mh3_psychic_frog_pete_venters_yahljjkumsgx.webp)](https://web.archive.org/web/20240528000000/https://magic.wizards.com/news/mtg-arena/psychic-frogs-horizon-hideaway-on-mtg-arena) 
+[![](https://i.ormos.uk/37/d5/37d52a982e6197ef3283031e72c99a2996735f66927e70f51621f28439b75128.webp)](https://web.archive.org/web/20240528000000/https://magic.wizards.com/news/mtg-arena/psychic-frogs-horizon-hideaway-on-mtg-arena)
 
 Soon you'll be able to accumulate rewards in Daily Wins and Quests for *Modern Horizons 3*! Earn special Horizon Hideaway tickets you can redeem for card styles, avatars, packs, and more. Get full details on earning and redeeming tickets in the [Psychic Frog's Horizon Hideaway article](https://web.archive.org/web/20240528000000/https://magic.wizards.com/news/mtg-arena/psychic-frogs-horizon-hideaway-on-mtg-arena).
 
@@ -178,7 +178,7 @@ Soon you'll be able to accumulate rewards in Daily Wins and Quests for *Modern H
 
 ## Only Days Remain for the WPN Draft Promotion!
 
-[![](https://media.wizards.com/2024/images/daily/otj_wpn_arena_cross_promo_social_1920x1080_en_yemgw38xg3h1.webp)](https://web.archive.org/web/20240528000000/https://magic.wizards.com/news/announcements/draft-at-a-wpn-store-in-may-get-rewarded-in-june-on-mtg-arena) 
+[![](https://i.ormos.uk/b3/27/b3274bfb0bc2e4fbf3c85dfd45691a49c462194027d2d2ac95bccf1486d70921.webp)](https://web.archive.org/web/20240528000000/https://magic.wizards.com/news/announcements/draft-at-a-wpn-store-in-may-get-rewarded-in-june-on-mtg-arena)
 
 The clock is ticking down on your opportunity to grab *MTG Arena* goodies for playing at your local WPN game store. You have until June 2 to join in on Draft events—one event gets you a card style for High Noon; participate in two events and you add a Goblin card sleeve to your haul; squeeze in a third event and make it a trifecta by earning the last promo during the period: a Draft token!
 
@@ -188,7 +188,7 @@ Get the [full details on how to participate in the WPN promotion](https://web.ar
 
 ## Play *Chromatic Cube* and Flashback Drafts
 
-![Guilds of Ravnica Premier Draft, May 28–June 3, and Chromatic Cube, May 28–June 10](https://media.wizards.com/2024/images/daily/events_chromatic_flashback_2.webp) 
+![Guilds of Ravnica Premier Draft, May 28–June 3, and Chromatic Cube, May 28–June 10](https://i.ormos.uk/1f/56/1f5646cefa46fbf64c13432a376fac4500efed40898300bc1293b03721036bf6.webp)
 
 *Modern Horizons 3* is tantalizingly close, but what to do while you wait? If you've already [put in your preorders](https://pex8.adj.st/store/?adj_t=nr03woc&adj_deep_link=mtga%3A%2F%2Fplay.mtgarena.com%2Fstore%2F%3Fmtg_campaign%3DArena_MTGArena_MH3_Daily%26mtg_adgroup%3Dwizards-web-otj&mtg_campaign=Arena_MTGArena_MH3_Daily&mtg_adgroup=wizards-web-otj&adj_fallback=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dweb%26utm_campaign%3Dmh3-weekly-announcements-mtgarena&adj_redirect_macos=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dweb%26utm_campaign%3Dmh3-weekly-announcements-mtgarena&adj_redirect=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dweb%26utm_campaign%3Dmh3-weekly-announcements-mtgarena), why not get in some games in the full-spectrum power [*Chromatic Cube*](https://web.archive.org/web/20240528000000/https://magic.wizards.com/news/mtg-arena/chromatic-cube-draft-mtg-arena), or get nostalgic with flashback Draft events like the *Guilds of Ravnica* Premier Draft happening now.
 
@@ -297,9 +297,9 @@ The May 2024 Ranked Season begins April 30 at 12:05 p.m. PT (UTC-07:00) and ends
 *   Diamond Reward: 4 *Outlaws of Thunder Junction* packs + 1,000 gold + Beastbond Outcaster card style + Stoic Sphinx card style
 *   Mythic Reward: 5 *Outlaws of Thunder Junction* packs + 1,000 gold + Beastbond Outcaster card style + Stoic Sphinx card style
 
-![Beastbond Outcaster card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_beastbond_outcaster.webp) 
+![Beastbond Outcaster card style](https://i.ormos.uk/c2/e4/c2e42e441a8b5f498d3985a236952385bf769ede729cf19f2b558b05f3a45940.webp)
 
-![Stoic Sphinx card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_stoic_sphinx.webp) 
+![Stoic Sphinx card style](https://i.ormos.uk/fc/c9/fcc97f9ca6b579f93ad4c667d6ed0a4bc061db21a0fc900be952565eec3febc8.webp)
 
 ## June 2024 Ranked Season
 
@@ -312,9 +312,9 @@ The June 2024 Ranked Season begins May 31 at 12:05 p.m. PT (UTC-07:00) and ends 
 *   Diamond Reward: 4 *Outlaws of Thunder Junction* packs + 1,000 gold + Ruthless Lawbringer card style + Slickshot Show-Off card style
 *   Mythic Reward: 5 *Outlaws of Thunder Junction* packs + 1,000 gold + Ruthless Lawbringer card style + Slickshot Show-Off card style
 
-![Beastbond Outcaster card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_ruthless_lawbringer.webp) 
+![Beastbond Outcaster card style](https://i.ormos.uk/4b/c2/4bc202b8c03cc58b50e73ba28a21ecb14974a7b9602e60b99339e297f161679a.webp)
 
-![Stoic Sphinx card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_slickshot_show-off.webp) 
+![Stoic Sphinx card style](https://i.ormos.uk/38/1c/381cf3e977d62cd821c7f4659ed4480de1bbc6bd43bcd3a0f7f6e46fd906ce08.webp)
 
 * * *
 

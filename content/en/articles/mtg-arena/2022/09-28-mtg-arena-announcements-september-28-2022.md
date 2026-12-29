@@ -86,7 +86,7 @@ render_recovery: []
 ---
 # Congratulations to the Arena Championship 1 Winner and Runners-Up!
 
-[![Arena Championship 1 winner Sam Rolph](https://media.wizards.com/2022/images/daily/850_Sam_champ.jpg)](http://magic.gg/events/arena-championship-1)
+[![Arena Championship 1 winner Sam Rolph](https://i.ormos.uk/72/03/7203893955f6843990cd723120bad3ebba6985bcd0a0b80ead6bea3b59ae6ac7.jpg)](http://magic.gg/events/arena-championship-1)
 
 Arena Championship 1 saw some exciting gameplay, and four players emerged to claim the top spots.
 
@@ -98,7 +98,7 @@ Check out [the final standings](https://magic.gg/news/arena-championship-1-final
 
 # Win $2,500 This Weekend in the Arena Open!
 
-[![Arena Open October 1–2 with entry reward Phyrexian card style of Sheoldred, the Apocalypse](https://media.wizards.com/2022/images/daily/850_arena_open_oct1-2.jpg)](/en/articles/mtg-arena/2022/09-21-october-2022-arena-open-dominaria-united-limited)
+[![Arena Open October 1–2 with entry reward Phyrexian card style of Sheoldred, the Apocalypse](https://i.ormos.uk/6f/81/6f8121ab5d059b80d5c53462dcf51ce2e549416b1259243936981b5a088ba6b6.jpg)](/en/articles/mtg-arena/2022/09-21-october-2022-arena-open-dominaria-united-limited)
 
 This weekend, October 1–2, the Arena Open returns with two days of play and prizes—up to $2,500—and it's all about *Dominaria United* in Limited formats! Everyone who enters also receives the Phyrexian-language card style of Sheoldred, the Apocalypse.
 
@@ -120,7 +120,7 @@ This is a Phantom event, so these cards aren’t added to your collection.
 
 # *Alchemy: Dominaria* Arrives Next Week
 
-![What power will be revealed? Tune in to WeeklyMTG at 2:30 Thursday, September 29](https://media.wizards.com/2022/images/daily/nxwpa52n793.jpg)
+![What power will be revealed? Tune in to WeeklyMTG at 2:30 Thursday, September 29](https://i.ormos.uk/68/2a/682a36499b15127d2ed8ecf517991cbcf17b2cc918a809893aea1f0afa68efb1.jpg)
 
 Next Thursday, October 6, *Alchemy: Dominaria* will be released on *MTG Arena*, bringing with it new cards and strategies for your Alchemy matches. More details are on the way, so tune in to tomorrow's [WeeklyMTG on twitch.tv/magic](https://www.twitch.tv/magic) for your first look at what *Alchemy: Dominaria* holds!
 

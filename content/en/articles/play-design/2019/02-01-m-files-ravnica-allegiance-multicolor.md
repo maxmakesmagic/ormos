@@ -60,7 +60,7 @@ archive_source:
   sha256: 84f7ca7b387ff0960c8558f1d3008ed613e58a108ccf342427c89624dc2986de
 render_recovery: []
 ---
-![Mfiles](https://media.wizards.com/2018/images/daily/Mfiles2018.jpg)
+![Mfiles](https://i.ormos.uk/fa/f7/faf79626a378410ba865c72ccca355ae4ee29d8e8d0c3380b5f181e2b713999e.jpg)
 
 It's multicolor time, folks! In this installment of the M-Files, we finish off *Ravnica Allegiance* by going through some of the most interesting and thought-provoking design comments our internal database has to offer. If you're new here, members of Magic Design and Development are encouraged leave comments on all the cards currently being worked on.
 
@@ -68,29 +68,29 @@ Click below to find out who's talkin':
 
 ## Cast of Commenters
 
-**![Jules Robins](http://media.wizards.com/2016/images/daily/Jules_Robbins.jpg) JDR** – Jules Robins, designer  
+**![Jules Robins](https://i.ormos.uk/35/43/35438afe971b374c1becc398c36ffbc0f53d897202a99416ae4bdb18ebb4f244.jpg) JDR** – Jules Robins, designer\
 **![Sam Stoddard](https://i.ormos.uk/10/d0/10d0efafaed92172c7bb146c04b6e71f82b6edbef0b7f8b7586ffbb4adaca9c1.jpg) SPS** – Sam Stoddard, lead set designer\
 **![Ken Nagle](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg) KEN** – Ken Nagle, set designer\
-**![Glenn Jones](http://media.wizards.com/2016/images/daily/mfiles_glenn-jones.jpg) GJ** – Glenn Jones, editor  
-**![Tom Ross](https://media.wizards.com/2019/images/daily/authorpic_No-photo.jpg) TOMR** – Tom Ross, former play designer  
-**![Eli Shiffrin](http://media.wizards.com/2016/images/daily/authorpic_Eli-Shiffrin.jpg) ELI** – Eli Shiffrin, rules manager  
-**![Andrew Brown](https://media.wizards.com/2017/images/daily/authorpic_andrewbrown.jpg) ABRO** – Andrew Brown, play designer  
-**![Melissa DeTora](https://media.wizards.com/2016/images/daily/mfiles_melissa-detora.jpg) MDT** – Melissa DeTora, play designer  
+**![Glenn Jones](https://i.ormos.uk/5c/bf/5cbfaea6502ae9342b6d573f9edd9b8ccac53be3a0cd16066f3c4780e4e7397c.jpg) GJ** – Glenn Jones, editor\
+**![Tom Ross](https://i.ormos.uk/82/03/8203e54721fc4f012b32f121c1bbfb3c79d07e591c5e1d71d45433029e629cc1.jpg) TOMR** – Tom Ross, former play designer\
+**![Eli Shiffrin](https://i.ormos.uk/dd/5b/dd5b36ed5c5c918218371bda13c7064cf292be614b36fc53d9679ecd6b71588e.jpg) ELI** – Eli Shiffrin, rules manager\
+**![Andrew Brown](https://i.ormos.uk/ae/44/ae44f5efd1b347b79dac49271ca1bb3fe5f3043d0369f06e99b86aa894d36fc6.jpg) ABRO** – Andrew Brown, play designer\
+**![Melissa DeTora](https://i.ormos.uk/19/49/1949645a01d310c86c6b0ac3edcf907cff356780740f155304fc31430b5cc543.jpg) MDT** – Melissa DeTora, play designer\
 **![Del Laugel](https://i.ormos.uk/a9/0c/a90c93246e1c543ad1616b44e6648d77c13eeeea6364f3d3e7fbe09ed759b875.jpg) DEL** – Del Laugel, editor\
 **![Ian Duke](https://i.ormos.uk/82/2b/822b917034ff4543ec86ea9e0a479c80f7232f507471856a098422ca9b0c809b.jpg) ID** – Ian Duke, play design lead\
-**![Donald Smith, Jr.](http://media.wizards.com/2018/images/daily/authorpic_donaldsmithjr.jpg) DSJ** – Donald Smith, Jr., play designer  
+**![Donald Smith, Jr.](https://i.ormos.uk/39/86/3986c2b117d52443524155fb683f803dfed074d3c8a6a7b491c36c132f752b92.jpg) DSJ** – Donald Smith, Jr., play designer\
 **![Aaron Forsythe](https://i.ormos.uk/cc/88/cc886ad1801d000e9f8ccad3e73a31d571306e9ce45cdc656ac198f23d06f9f0.jpg) AF** – Aaron Forsythe, senior director of R&D\
-**![Ethan Fleischer](http://media.wizards.com/2015/images/daily/authorpic_ethanfleisher.jpg) EEF** – Ethan Fleischer, designer  
+**![Ethan Fleischer](https://i.ormos.uk/39/49/3949c350f34b7a828d48a053045a7bc1cd1619c5e23b3276653cb8b0dea83f04.jpg) EEF** – Ethan Fleischer, designer\
 **![Adam Prosak](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg) AP** – Adam Prosak, play designer  
-**![Bryan Hawley](http://media.wizards.com/2015/images/daily/Bryan_Hawley.jpg) BRH** – Bryan Hawley, play design manager  
-**![Allen Wu](http://media.wizards.com/2019/images/daily/Authorpic_Allen-Wu.jpg) AW** – Allen Wu, former play designer  
+**![Bryan Hawley](https://i.ormos.uk/8b/f8/8bf8b99d2d2a4ae192213f9c95a86e8da8d4ac6707a5b2e0affb9ff0d7f517a5.jpg) BRH** – Bryan Hawley, play design manager\
+**![Allen Wu](https://i.ormos.uk/14/c9/14c9032d593ef13499a13f49ca62d2554c0365a62e07c5f469ec246f6a6ab133.jpg) AW** – Allen Wu, former play designer\
 **![Mark Globus](https://i.ormos.uk/92/ce/92ceeab73eb3a7f33920535b070768559eb14c5b512cccee052bbb624575be15.jpg) MJG** – Mark Globus, director of product design\
-**![Alli Medwin](http://media.wizards.com/2016/images/daily/mfiles_alli_medwin.jpg) ALLI** – Alli Medwin, digital liaison  
-**![Michael Majors](http://media.wizards.com/2019/images/daily/Authorpic_Michael-Majors.jpg) MMAJ** – Michael Majors, play designer  
+**![Alli Medwin](https://i.ormos.uk/af/ad/afad134c39a8069844fd333432659cc60d7d6b9581524321fb4ae35e443bbc9e.jpg) ALLI** – Alli Medwin, digital liaison\
+**![Michael Majors](https://i.ormos.uk/44/dc/44dc0a28fb6dea9bc6ea51b9658e59d37a67cdc136d2cbc373593a3451223e50.jpg) MMAJ** – Michael Majors, play designer\
 **![Dave Humpherys](https://i.ormos.uk/ef/72/ef720e25ac1b4ff1389d81c9977841b7deca7e5cf8d15df7528af1b3635b7ad0.jpg) DGH** – Dave Humpherys, set designer\
 **![Mons Johnson](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg) MJJ** – Mons Johnson, *Duel Masters* lead developer  
-**![Mark Heggen](https://media.wizards.com/2018/images/daily/authorpic_markheggen.jpg) MH** – Mark Heggen, product architect  
-**![Dan Musser](http://media.wizards.com/2018/images/daily/authorpicM_Dan-Musser.jpg) DMUS** – Dan Musser, play designer
+**![Mark Heggen](https://i.ormos.uk/39/05/390500c79b7d105f628af96a891a7c678b36989106ae611cc43d5be0897a4fec.jpg) MH** – Mark Heggen, product architect\
+**![Dan Musser](https://i.ormos.uk/85/af/85af9384b993c201d89b83c6d7a339df4e96bd1ec5030b95718b98f9c41dab33.png) DMUS** – Dan Musser, play designer
 
  
 

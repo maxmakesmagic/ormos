@@ -112,38 +112,38 @@ Our upcoming January game update brings the highly anticipated Viking-inspired p
 
 ## Foretell
 
-![](https://media.wizards.com/2020/images/daily/m7g4ren4_foretell_cast.jpg)
+![](https://i.ormos.uk/fc/76/fc7657277520f9ba8238783b3f37d3ae58a76bc4d527b9f82dcb1a8e90f56a22.jpg)
 
 Casting a card with foretell uses an interface similar to an Adventurer card or a card with kicker. While you always cast the spell as normal, any time during your turn, you can pay {2} and exile a card with foretell "face down"—in *MTG Arena*, this means it'll appear as a near-hand castable.
 
 You can target a "face down" card to see additional information—such as the modified casting cost, whether it entered exile this turn—and the helpful reminder that a foretell card in exile is private information. Your opponent will just see a card back!
 
-![](https://media.wizards.com/2020/images/daily/m7g4ren4_foretell_facedown.jpg)
+![](https://i.ormos.uk/f2/8b/f28b8daa5c99b0fee4d60caa3287d348c842f1beaf6a329ba110d982d8cb6f95.jpg)
 
 Since you can foretell a card any time during your turn, this does allow you to pay the cost and exile the card at times when you would otherwise be unable to cast it. Using our friend Augury Raven, you can foretell the notably flashless creature card mid-combat—though the normal creature version is grayed out.
 
-![](https://media.wizards.com/2020/images/daily/m7g4ren4_foretell_battle.jpg)
+![](https://i.ormos.uk/33/24/3324c085e7c6c3fc0b1f71f779238e20e21ef3c51ae86e0418cc252d357db68c.jpg)
 
 ## Boast
 
-![](https://media.wizards.com/2020/images/daily/m7g4ren4_boast_pre_combat.jpg)
+![](https://i.ormos.uk/c2/13/c2133ae8bc2c36e2a5120c95c0e2e5035e0bc6ff5328acab4e9350bbbd86a464.jpg)
 
 A boast ability is an activated ability that can be activated once a turn, but only if the creature that has the ability has attacked that turn. Did you attack with this creature this turn?
 
 *   If yes, you can boast about it! Activate the ability by clicking the card and paying any additional boast costs.
 *   If no, you have nothing to boast about.
 
-![](https://media.wizards.com/2020/images/daily/m7g4ren4_boast_post.jpg)
+![](https://i.ormos.uk/f1/e6/f1e6f02e36a13e293ddc6d6b659e4308594b4cb383d4ac9991feda29de4cbd9e.jpg)
 
 As a reminder, you can activate a boast ability any time in the turn after the creature was declared as an attacker—this includes during the attack step!
 
 ## Snow-Covered Basic Lands
 
-![](https://media.wizards.com/2020/images/daily/m7g4ren4_snow_lands.jpg)
+![](https://i.ormos.uk/23/f6/23f6aeb0e3102f628a1f3db31d03fdcf84dbd4a65709d38f71a3c56ed74e683d.jpg)
 
 Last thing to cover in our *Kaldheim* "*snow* and tell"—the returning to *Magic* but new-to-*MTG Arena* supertype, snow! As discussed in the *Kaldheim* mechanics article, snow doesn't really do anything by itself, but it can be referred to by other cards in various ways.
 
-![](https://media.wizards.com/2020/images/daily/m7g4ren4_snow_mana_pool.jpg)
+![](https://i.ormos.uk/3c/2f/3c2f9dbc0bc56bd5793210bdf6b2a123228ad095ba50c7ec8bc3e1fd7fa517ed.jpg)
 
 When tapping a snow mana source, we'll track the mana separate in your mana pool—even if producing the same color of mana as a non-snow type. For those of you who want to know how to add these super-nice basic lands to your collection, there's two ways to go about it:
 
@@ -171,7 +171,7 @@ You will also find plenty of screenshots and descriptions to guide your way thro
 
 ## Gameplay Overview
 
-![Battlefield](https://media.wizards.com/2020/images/daily/m7g4ren4_battlefield_shot.png)
+![Battlefield](https://i.ormos.uk/f2/80/f28041e5b286a6a1154f66089959b09e97967bc76a3dee18124b4ce5672d9358.png)
 
 Okay, let's start with the most important part—playing *Magic*. We made various adjustment to the battlefield layout to balance playing on the smaller and slightly more rectangular aspect ratio that mobile devices use, such as changing the size and location of player avatars.
 
@@ -181,7 +181,7 @@ Tapping each respective zone (graveyard, library, exile, etc.) will bring up a b
 
 We recommend playing a few bot matches against Sparky to familiarize yourself with some of the control and layout differences!
 
-![Gameplay](https://media.wizards.com/2020/images/daily/m7g4ren4_gameplay.png)
+![Gameplay](https://i.ormos.uk/dd/75/dd754e56e068c34dc99750f4f254d3d4c61219f93f776e80375deb568c200c62.png)
 
 ## Cards in Hand, Casting Spells, and You
 
@@ -209,7 +209,7 @@ You will be able to sort your collection using all the tools available on deskto
 
 ## Draft
 
-![Mobile Draft](https://media.wizards.com/2020/images/daily/m7g4ren4_draft.png)
+![Mobile Draft](https://i.ormos.uk/cb/4d/cb4d1621b06e6c3bba7cb913f314e612035b2d5d5e1033de263d04cb0e8a7049.png)
 
 You will be able to participate in all our current events on mobile devices, including Player Draft! During the draft, tapping once will select a card as your current pick. You can confirm your pick by either quickly double-tapping the card or selecting a card and dragging it to your list.
 

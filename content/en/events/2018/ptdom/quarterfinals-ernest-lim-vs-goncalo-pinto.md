@@ -65,7 +65,7 @@ All of us except Ernest Lim, that is.
 
 The Singapore Pro is playing in his first Top 8 as the lone holdout against the whirl. While the seven other players have variations on [Goblin Chainwhirler](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chainwhirler) decks, Lim isn't playing a single Mountain. Instead, he's holding out the hope of control players everywhere with his Esper Control list.
 
-![](http://media.wizards.com/2018/events/ptdom/lim_qf.jpg)  
+![](https://i.ormos.uk/f6/61/f66122989e8bcd78136027b191d58694960dff0d5931156e1b279c769de53f0b.jpg)\
 *Ernest Lim battling during the quarterfinals of Pro Tour *Dominaria*.* 
 
 When the consensus best control deck coming into the weekend was White-Blue with four copies of [Teferi, Hero of Dominaria](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Hero+of+Dominaria) (win conditions may vary), Lim went against the grain and played essentially a Blue-Black control deck splashing for Teferi. Old friends [Torrential Gearhulk](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk) and [The Scarab God](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God) aren't quite dead yet.
@@ -90,7 +90,7 @@ That anything was [The Scarab God](https://web.archive.org/web/20180603000000/ht
 
 From there, it didn't take much for Pinto to take Lim's last few life points away.
 
-![](http://media.wizards.com/2018/events/ptdom/limpinto_bomat.jpg)  
+![](https://i.ormos.uk/d0/71/d071e4c7dc1bde2936036ba28457249efe18b684afe375456fa735d563382841.jpg)\
 *Gonçalo Pinto (right) hits the red zone (now in stylish gray) with [Bomat Courier](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomat+Courier)s holding many, many cards.*
 
 # Game 2
@@ -113,7 +113,7 @@ No early [Bomat Courier](https://web.archive.org/web/20180603000000/http://gathe
 
 The [Duress](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) prompted Lim to cast [Vraska's Contempt](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vraska%27s+Contempt) for [Scrapheap Scrounger](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger), but the discard spell spelled doom for [Teferi, Hero of Dominaria](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Hero+of+Dominaria), and a second [Scrapheap Scrounger](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger) made its presence felt anyway. Disappointing, sure, but it just meant Lim would have to make do with [The Scarab God](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God) on turn five instead. [Unlicensed Disintegration](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unlicensed+Disintegration) moved it out of the way for the time being while [Chandra, Torch of Defiance](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Torch+of+Defiance) kept the pressure on.
 
-![](http://media.wizards.com/2018/events/ptdom/pinto_qf.jpg)  
+![](https://i.ormos.uk/d9/e5/d9e560f99feeb9e0c4dcdef8036fd7a6d7478dd8251b8fb0481c265b88061fc7.jpg)\
 *Gonçalo Pinto looks to make his mark on the Sunday Pro Tour stage.*
 
 For every advance Lim tried to make, Pinto one-upped him. Lim never quite seemed to find the right answers to Pinto's every question. Lim just kept flipping through his hand as if hoping it would transform in front of him, perhaps revealing a much-needed removal spell or [Torrential Gearhulk](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk)—a savior hiding behind the extra lands and awkward [Syncopate](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate)s.

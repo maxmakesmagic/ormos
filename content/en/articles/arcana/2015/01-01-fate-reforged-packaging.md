@@ -69,32 +69,32 @@ Hints abound as we look at the wrappers, boxes, and containers that hold all of 
 
 First up we have our boy, the colorless dragon you all know and love and saw on [Christmas Day](https://web.archive.org/web/20150101000000/http://magic.wizards.com/node/321776).
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/co5sseipua_en_bstr_01.png)
+![](https://i.ormos.uk/35/d5/35d5e6d7aa7568fb9930cfae85644821b2321d146b19ef74ecf3e12163f5fdaa.png)
 
 Next up is some packaging featuring the art on a card that was revealed earlier this week by the [European Community Team](https://www.facebook.com/MagicTheGathering?fref=nf), Temporal Trespass.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/h7sarrplnj_en_bstr_01.png)
+![](https://i.ormos.uk/8c/8d/8c8de32c016adb94af60b688f9fff118204f18486679dd9e4eece10986653033.png)
 
 Finally we have this…well…I'm not even sure what this thing is. Whatever it is, it looks ugly. And mean.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/tr94cnplzz_en_bstr_01.png)
+![](https://i.ormos.uk/79/d4/79d4b7737fc171116998c7000d1296e3ce3d33dca72075bf87215f5ff8364fc1.png)
 
 And all of them are going to come in booster boxes that look a bit like this:
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/ohw6z19i8x_en_bstrbx.png)
+![](https://i.ormos.uk/39/54/3954079924a51adcaca054ba558422f4a41eea407dbc9b18f397a0ce7ee86c43.png)
 
 # Fat Pack
 
 As we often do, we'll also be selling Fat Packs with *Fate Reforged*, giving you an opportunity to pick up a pretty epic-looking box containing nine booster packs and a Spindown™ life counter.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/sx6irv66hg_en_ftpkslv.png)
+![](https://i.ormos.uk/91/0b/910b7844e96b1dab4d845469a0c1b99bd54800e74ded4a6b2c9a32f272c9606e.png)
 
 # Clash Pack
 
 Finally, *Fate Reforged* also features the return of Clash Packs! These customizable decks meant to be played against one another or combined are fun and popular additions to the lineup. We're going to hide the cards on the front until the week after preview season, but trust me, they're pretty spicy!
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/22d6dm9w69_en_clshpk.png)
+![](https://i.ormos.uk/6c/f5/6cf51e927df7e15992d48503283bef588a0c2b51f3f1e2f8da5127635d264b6a.png)
 
 You'll be able to get all of these when *Fate Reforged* releases at a store near you on January 23, 2015. Choose your fate.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/nwe0bu0n9w_FtPkFmly.png)
+![](https://i.ormos.uk/a7/a5/a7a5c1c7b0e8b23d94ab814e1e9d3669b7839b638219aae0feb3d6e4496ba4ae.png)

@@ -74,7 +74,7 @@ Being part of a team is an opportunity to work with other individuals to reach c
 
 Strange things start to happen when we start talking openly about every single play. Things that have always seemed obvious to us are revolutionary for teammates. Things that seemed obvious to teammates are groundbreaking for us. You'll be surprised at how much and how little you know about playing *Magic*. The ability to create a narrative around cards being played in a specific order also gives us the ability to better foresee what cards or types of cards might remain in an opponent's hand in a real game.
 
-![Elegant Edgecrafters](http://media.wizards.com/2016/images/daily/cardart_KLD_Elegant-Edgecrafters.jpg)
+![Elegant Edgecrafters](https://i.ormos.uk/5f/47/5f4793470fe370f2a714bd3428a9db34e5d1636221137a87eb19e36ef101bbfe.jpg)
 
 [Elegant Edgecrafters](https://web.archive.org/web/20161108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elegant+Edgecrafters) | Art by [Sean Sevestre](https://web.archive.org/web/20161108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Sean+Sevestre%22%5d)
 

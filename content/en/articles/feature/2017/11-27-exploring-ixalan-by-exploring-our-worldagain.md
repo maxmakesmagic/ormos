@@ -69,7 +69,7 @@ So, to keep playing along with the story, we're putting a tribal twist on the ge
 
 Here's how it's going to work. We'll be distributing 4,000 trackable items: 1,000 each for Dinosaurs, Merfolk, Vampires, and Pirates. We'll be tracking the mileage of all the trackables *and* each individual tribe.
 
-![Thaumatic Compass](https://media.wizards.com/2017/images/daily/cardart_XLN_Thaumatic-Compass.jpg)
+![Thaumatic Compass](https://i.ormos.uk/e0/7e/e07e5e2527d04ef62e5631396d1692ac06c8b6a4763cea2584fbd916d7366189.jpg)
 
 [Thaumatic Compass](https://web.archive.org/web/20171127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thaumatic+Compass) | Art by [Yeong-Hao Han](https://web.archive.org/web/20171127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Yeong-Hao+Han%22%5d)
 

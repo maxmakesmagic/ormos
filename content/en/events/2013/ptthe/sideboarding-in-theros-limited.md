@@ -80,7 +80,7 @@ Jacob van Lunen, Pro Tour Champion and **Magic** Coverage Reporter extraordina
 
 "It's a 1/4 body that gives me a way to keep my life total high and slowly kill my opponent," he told me. "It's an incredibly powerful card, but I was able to get them late in the packs. Once I realized that I was the only BW drafter at the table, I was able to pass a Scholar at one point and get it back out of that pack."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/jvl.jpg)
+![](https://i.ormos.uk/36/47/3647821312664d809aa99fb3ba8eb2247dd5c02ea25dd8cf3dbb1fa2ea12148c.jpg)
 
   
 *Coverage Reporter, Pro Tour Champion, and DailyMTG writer Jacob van Lunen is a huge advocate of drafting decks in *Theros* Limited and not simply picking cards.*
@@ -97,7 +97,7 @@ Van Lunen had another great example of a card that is seemingly broad on its sur
 
 Taking this concept of niche uses to the next level are the cycle of five color hosers in the set: [Glare of Heresy](https://web.archive.org/web/20131012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Heresy), [Gainsay](https://web.archive.org/web/20131012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gainsay), Dark [Betrayal](https://web.archive.org/web/20131012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Betrayal), [Peak Eruption](https://web.archive.org/web/20131012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peak+Eruption), and [Hunt the Hunter](https://web.archive.org/web/20131012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunt+the+Hunter). These cards are obviously only good if your opponent is playing the appropriate color, but, if they are, they get *good*.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/cycle.jpg)
+![](https://i.ormos.uk/62/5e/625e54885cd1f5dd9c5f7bf5564e4ba6f1198153045a63e59802a082eeb633ae.jpg)
 
   
 *Cards like these were designed to be the perfect sideboard options for players who value them at the right point in a draft.*

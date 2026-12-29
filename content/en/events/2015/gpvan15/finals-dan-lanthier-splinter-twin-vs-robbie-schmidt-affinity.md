@@ -72,7 +72,7 @@ Lanthier had done a lot of damage, but Schmidt had the right draws that and took
 
 Robbie Schmidt 1 – 0 Dan Lanthier
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan-finals-schmidt.jpg)  
+![](https://i.ormos.uk/cd/63/cd630f319658ddeb6de17340dbfa0e8b9e6d78a660e996114538cd8fdae5f6f7.jpg)\
 *Robbie Schmidt*
 
 This time Lanthier was on the play, which gave him some firm steps in the crag-filled Affinity match-up. Another foothold was his first turn [Grim Lavamancer](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer). When it came down, Schmidt shook his head. If Lanthier was able to repeatedly kill off his small creatures, it would be quite the stumbling block.
@@ -83,7 +83,7 @@ To add insult to injury, Lanthier wasn't content with lands left for his opponen
 
 Robbie Schmidt 1 – 1 Dan Lanthier
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan-finals-lanthier.jpg)  
+![](https://i.ormos.uk/6f/49/6f49153db051051ca516160c9d78d86619c460ab7709b61eb8fe0f57b685d02f.jpg)\
 *Dan Lanthier*
 
 Before the deciding game, Dan Lanthier extended his hand and wished his opponent good luck. Robbie Schmidt shook it vigorously and wished him the same. Either player was going to win respectfully. It was a hard-fought weekend, and both players had exceptional matches for two straight days. Now it was down to this. The two released their grips and readied for the end.

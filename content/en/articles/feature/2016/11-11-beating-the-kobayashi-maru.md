@@ -105,7 +105,7 @@ So that's game, right?
 
 Right?
 
-![](http://media.wizards.com/2016/images/daily/BB20161110_Puh-Puh-Puh-Pokerface.jpg)
+![](https://i.ormos.uk/a7/73/a773ce6cddd560f729d2ef4bb6b28372e9d2277311e5987ac66ac22357917b56.jpg)
 
 One of the most iconic scenes in *Star Trek II: The Wrath of Khan* is the opening: the *Kobayashi Maru*.
 
@@ -139,7 +139,7 @@ Before you can figure out what you need to do to turn this situation in your fav
 
 In the opening situation, it's pretty clear what problem you need to solve for: the [Wind Drake](https://web.archive.org/web/20161111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Drake) that is about to attack you. But a lot of the time, it's a little less clear. Maybe the board is cluttered and building up to an alpha strike. Maybe it's the removal spell for your [Platinum Angel](https://web.archive.org/web/20161111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel) that you know your opponent [Mystical Tutor](https://web.archive.org/web/20161111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Tutor)ed for. But, regardless, for any plan to form, first you have to figure out what the problem is.
 
-![Stroke of Genius](http://media.wizards.com/2016/images/daily/cardart_C15_Stroke-of-Genius.jpg)
+![Stroke of Genius](https://i.ormos.uk/1b/33/1b331916ec5e04abd56ccd5dc9db3f2e0ebff25cf9bb2c72b4e4dfd8fbac89b2.jpg)
 
 [Stroke of Genius](https://web.archive.org/web/20161111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stroke+of+Genius) | Art by [Stephen Daniele](https://web.archive.org/web/20161111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bStephen%5d+%5bDaniele%5d)
 
@@ -193,7 +193,7 @@ Now, to be clear, I certainly don't condone or recommend sneaking into places yo
 
 You have to create the reality you want to be true.
 
-![Scapeshift](http://media.wizards.com/2016/images/daily/cardart_MOR_Scapeshift.jpg)
+![Scapeshift](https://i.ormos.uk/13/55/1355e232b00750ec14599c95fe00be2cb6683ab224cb822c80d3c7f12c944835.jpg)
 
 [Scapeshift](https://web.archive.org/web/20161111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) | Art by [Fred Fields](https://web.archive.org/web/20161111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Fred+Fields%22%5d)
 
@@ -219,7 +219,7 @@ Now, to be absolutely clear, if they attack with the Piker you can't try and blo
 
 But if you hesitate too much, pick up and read the Cyclops for a while, or any number of things, this plan might not work at all! For a bluff at this level to work, you need to play crisply and with confidence in the reality you want to be true.
 
-![Cyclops Tyrant](http://media.wizards.com/2016/images/daily/cardart_M14_Cyclops-Tyrant.jpg)
+![Cyclops Tyrant](https://i.ormos.uk/a9/d1/a9d1bff39ec11991c0eb3faa64e7d06f8c54ad907dd15299a461b51e47368de2.jpg)
 
 [Cyclops Tyrant](https://web.archive.org/web/20161111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cyclops+Tyrant) | Art by [Zack Stella](https://web.archive.org/web/20161111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zack+Stella%22%5d)
 

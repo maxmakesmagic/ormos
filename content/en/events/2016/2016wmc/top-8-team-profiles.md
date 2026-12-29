@@ -58,11 +58,11 @@ Below are the profiles from each of the eight countries represented in the 2016 
 
 # Belgium
 
-![](http://media.wizards.com/2016/events/2016wmc/t8_belgium2.jpg)
+![](https://i.ormos.uk/67/2b/672be424e5d9beb0613e9325d87a6d30ff15357d23e46573949cdf47b1a482af.jpg)
 
 Team Belgium returns to the World *Magic* Cup Top 8 for the first time since 2013. Featuring a team that has plenty of Pro Tour and Grand Prix experience, Belgium showed that they are a returning powerhouse on the global *Magic* stage.
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC_Bastogne.jpg)**
+**![](https://i.ormos.uk/69/ae/69ae4d4f90888def3a7a4b6bff9b7f0940066b973703fec5e0d566b6ed331ff9.jpg)**
 
 **Name:** 
 
@@ -90,7 +90,7 @@ As a "new" player, it really feels like a first accomplishment and I know that B
 
 * * *
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC-PeterVieren.jpg)**
+**![](https://i.ormos.uk/03/ef/03efb01ea15ae6bbe0b9568d9cdb6061d8c772526210c72dc61b90697a82357b.jpg)**
 
 **Name:** 
 
@@ -118,7 +118,7 @@ For me, it would feel like the greatest achievement of my life. It's incredible 
 
 * * *
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC_Neirynck.jpg)**
+**![](https://i.ormos.uk/89/31/8931bac72faa096d52fe79331e978641fcc2d209877ad966a1d6c5b2ca5c9cbf.jpg)**
 
 **Name:** 
 
@@ -146,7 +146,7 @@ Achieving a dream, which I first had 13 years ago when I started playing this ga
 
 * * *
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC_PascalVieren.jpg)**
+**![](https://i.ormos.uk/9b/5c/9b5c11a5595e28264b4d8d05ccbaa6b22c695ea90e22c574249d899fbdedc52f.jpg)**
 
 **Name:** 
 
@@ -176,11 +176,11 @@ To me, a lot, especially with my brother (and an amazing team)! The entire Belgi
 
 # Finland
 
-![](http://media.wizards.com/2016/events/2016wmc/t8_finland2.jpg)
+![](https://i.ormos.uk/30/8b/308b8b59f36f1652cae24f3dc4e12606b2818a697366baeaf8dc100c8335dd7e.jpg)
 
 Team Finland features four new but talented players who ensured their Top 8 berths in the penultimate round before Top 8. This was the first World *Magic* Cup for all competitors.
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC_Kuisma.jpg)**
+**![](https://i.ormos.uk/06/01/0601f42ba26c2d559300fcf58feab3c3b70464b97e38636f05dab9ccde84ba5a.jpg)**
 
 **Name:** 
 
@@ -208,7 +208,7 @@ It would be so nice.
 
 * * *
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC_Pispa.jpg)**
+**![](https://i.ormos.uk/5b/56/5b56a751ddd628fe41e98f56fdbeb39a364580e01bca017e30960926c397b2b4.jpg)**
 
 **Name:** 
 
@@ -236,7 +236,7 @@ It would be so nice.
 
 * * *
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC_Tuominen.jpg)**
+**![](https://i.ormos.uk/89/23/8923de850079b534050ad804fea2101c5c53565ba8671beda93e6a389961c613.jpg)**
 
 **Name:** 
 
@@ -264,7 +264,7 @@ It would be nice.
 
 * * *
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC_Lahonen.jpg)**
+**![](https://i.ormos.uk/30/53/30534c8a7a35c43acccf64a6fc5a10c59bb228739b44ad3d51a8f228829ef4c8.jpg)**
 
 **Name:** 
 
@@ -294,11 +294,11 @@ It would be nice.
 
 # Greece
 
-![](http://media.wizards.com/2016/events/2016wmc/t8_greece2.jpg)
+![](https://i.ormos.uk/cc/e8/cce8fd72967ff87091717e4af3b576d645791c1a216d2c6041774b2b19261508.jpg)
 
 The 2014 World *Magic* Cup finalists are back after a heartbreaking miss last year. For Greece's team captain, a win would be reclaiming the near success achieved two years ago.
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC-Papadopoulos.jpg)**
+**![](https://i.ormos.uk/bf/6b/bf6bf49d502f05a06656d2920304051a98394e6c5f9ecf93194a841baec8a50d.jpg)**
 
 **Name:** 
 
@@ -326,7 +326,7 @@ It would motivate more people back in Greece, and it would be a lifetime goal fu
 
 * * *
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC_Kaponis.jpg)**
+**![](https://i.ormos.uk/76/41/764120079d3e72b22d69306ddc6bf0546197f963a7e51ce307921f3b50a9c27f.jpg)**
 
 **Name:** 
 
@@ -354,7 +354,7 @@ Pride.
 
 * * *
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC_Tziotis.jpg)**
+**![](https://i.ormos.uk/89/79/8979f6e2be3121068e6a28495d91b330155d4fb4c0bbc433e119c8b0d3b2dc2f.jpg)**
 
 **Name:** 
 
@@ -382,7 +382,7 @@ Peace and prosperity.
 
 * * *
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC_Chronopoulos.jpg)**
+**![](https://i.ormos.uk/4e/88/4e88208b5b9014cd5a1b7561cc4431fa6ee115c37eec3bb364112a60d5a309a5.jpg)**
 
 **Name:** 
 
@@ -412,11 +412,11 @@ Fulfilling a goal that we so much wanted to achieve two years ago.
 
 # Australia
 
-![](http://media.wizards.com/2016/events/2016wmc/t8_australia2.jpg)
+![](https://i.ormos.uk/69/78/69787f33f2bf69599d897c2af37551325b3b2fbe53272edc3198e9ca0b11bc71.jpg)
 
 The Australian national team put up an impressive performance all weekend, taking down powerhouse teams to get it thus far. This year marked each team member's first showing at the World *Magic* Cup.
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC_Mines.jpg)**
+**![](https://i.ormos.uk/7a/15/7a158ad61a1424e409ff7e767dbdcb14213721d55d97d7892ba6b7463b3b83bd.jpg)**
 
 **Name:** 
 
@@ -444,7 +444,7 @@ Getting to finally give Australian *Magic* the push it needs to be taken serious
 
 * * *
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC_Lau.jpg)**
+**![](https://i.ormos.uk/a5/0b/a50b3dd4c11592fbad32774dfd7eca4b49e33b989634e2903b525859d4ecc10d.jpg)**
 
 **Name:** 
 
@@ -472,7 +472,7 @@ Unbelievable. I'm so proud to represent Australia. Hopefully a win will introduc
 
 * * *
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC_Wilks.jpg)**
+**![](https://i.ormos.uk/22/93/229315216e04770b9b7673182a157c7f94519f83272c0d8c2208866eb612ddd4.jpg)**
 
 **Name:** 
 
@@ -500,7 +500,7 @@ It would mean putting Australian *Magic* back on the map and showing the world t
 
 * * *
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC_Cubit.jpg)**
+**![](https://i.ormos.uk/8c/dd/8cdda685995c5580e3de0c8f838ea69b8262224944162bb819e34dc39a7f5e0d.jpg)**
 
 **Name:** 
 
@@ -530,11 +530,11 @@ It would be great for the country and help Australia get respect on the world st
 
 # Italy
 
-![](http://media.wizards.com/2016/events/2016wmc/t8_italy2.jpg)
+![](https://i.ormos.uk/68/1a/681a45925a11301890f74c8618a3147291e703ab05b495624edb2a19b1a3e447.jpg)
 
 The reigning World *Magic* Cup winners are back! Italy has earned back-to-back Top 8s this weekend with a team that features one of last year's winning team members and three Pro Tour Top 8s among the four competitors. Winning this event would make Italy the first country to win the title for multiple years.
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC_Portaro.jpg)**
+**![](https://i.ormos.uk/bc/87/bc87a7c4e5fe4c516c358781d2de6d3ceff3c3899844acffd9a80c5e8c96d280.jpg)**
 
 **Name:** 
 
@@ -562,7 +562,7 @@ Winning would mean Italy will be the first country with two titles, and Marco Ca
 
 * * *
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC_Mengucci.jpg)**
+**![](https://i.ormos.uk/f6/c9/f6c9b18ba8196c6bad82e68909197fb87f691a839fcc36a69d2d5766d7617fed.jpg)**
 
 **Name:** 
 
@@ -590,7 +590,7 @@ Last year, it was the best experience of my life. Doing it twice would be the be
 
 * * *
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC_Rizzi.jpg)**
+**![](https://i.ormos.uk/45/28/452824c4f74382d7f03de7e4983b89d3bb97d77ac9ed56a99e34640308b5a18b.jpg)**
 
 **Name:** 
 
@@ -618,7 +618,7 @@ Winning would be the best experience of my life.
 
 * * *
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC_Casamenti.jpg)**
+**![](https://i.ormos.uk/38/d4/38d486be3b50e8b464c1d25de732819aab0c7fa26c2412aacc10c1c04146ac3f.jpg)**
 
 **Name:** 
 
@@ -652,7 +652,7 @@ Top 8ing is already an insane result because I'll play in my first Pro Tour, but
 
 Historically a country that has typically gotten to Day Two, Ukraine had never broken through the Top 8 until this weekend. Featuring a captain with multiple Grand Prix Top 8s, the team will finally get their chance on the Sunday stage this weekend.
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC-Babych.jpg)**
+**![](https://i.ormos.uk/f8/c6/f8c6255ff31cb2d349c35c7388b554de687f690779f3e63ecd47f0caba535c80.jpg)**
 
 **Name:** 
 
@@ -680,7 +680,7 @@ Getting a nice cup to decorate my living room.
 
 * * *
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC_Sushalskyy.jpg)**
+**![](https://i.ormos.uk/56/4b/564bf255deba2579825357305fc0f8f23cf2cb70e87d40f70bb8e8935766042b.jpg)**
 
 **Name:** 
 
@@ -708,7 +708,7 @@ Ultimate success!
 
 * * *
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC_Fedorchenko.jpg)**
+**![](https://i.ormos.uk/17/db/17dbcb8937fb34ff25d60f98a6340247880e269ec8473e51110f04d4e6eaa606.jpg)**
 
 **Name:** 
 
@@ -736,7 +736,7 @@ Making history for my country.
 
 * * *
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC_Bogdan.jpg)**
+**![](https://i.ormos.uk/da/67/da6708b508991691f8411a4dee3d4abef496f2a4472554a87993dc23da28ce9f.jpg)**
 
 **Name:** 
 
@@ -766,11 +766,11 @@ It means so much for us and even more for our country because Ukraine has never 
 
 # Belarus
 
-![](http://media.wizards.com/2016/events/2016wmc/t8_belarus2.jpg)
+![](https://i.ormos.uk/0c/28/0c28987a4d6ef0ddbbf65846071df4c9d38bc6f28b5b4dfd451c5e00e6cdda62.jpg)
 
 Belarus had a true underdog story last year, but ultimately fell just short of their first Top 8 in 9th place. They are now guaranteed to improve on that finish, and with returning World *Magic* Cup competitors, come into Sunday with some solid experience.
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC_Hleb.jpg)**
+**![](https://i.ormos.uk/94/af/94af62154222856132408369a49603ed2dd9a16b9161ec451314380b65aa0045.jpg)**
 
 **Name:** 
 
@@ -798,7 +798,7 @@ For my country, more people would know about Belarus, and *Magic* in Belarus wou
 
 * * *
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC_Miadzvedski.jpg)**
+**![](https://i.ormos.uk/2f/ba/2fba9517c2da969e356897b812f04e422e5e8b99adafbd986b49be7adbdca0d1.jpg)**
 
 **Name:** 
 
@@ -826,7 +826,7 @@ More pro level players in Belarus!
 
 * * *
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC_Klionski.jpg)**
+**![](https://i.ormos.uk/9c/95/9c95848881b766cdd9fd8531438d99bfe15ad1400383b698a1f2b116f78e3499.jpg)**
 
 **Name:** 
 
@@ -854,7 +854,7 @@ It would be great! And I hope we would have more professional players and better
 
 * * *
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC_Andronchik.jpg)**
+**![](https://i.ormos.uk/a3/53/a3536bcf0ada04697eef2f1246469d32afed969e96e1d4ab490845b2ee776486.jpg)**
 
 **Name:** 
 
@@ -884,11 +884,11 @@ It would be the first victory for me and our country.
 
 # Panama
 
-![](http://media.wizards.com/2016/events/2016wmc/t8_panama2.jpg)
+![](https://i.ormos.uk/3b/13/3b13f7d0c807b9666cc3d2f61afd6befe228df38e963c09c0c8a748416c19d05.jpg)
 
 For Team Panama, this year was a huge leap forward. The country had yet to make it to Day Two before, but with a team featuring plenty of World *Magic* Cup experience, the Latin American country finally came through in a big way with their first Top 8.
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC_Alvarado.jpg)**
+**![](https://i.ormos.uk/35/8e/358e4db93e3b76ad6e26f2926f4a0f3d5f4d6695450ede3f0b5d568e012d88be.jpg)**
 
 **Name:** 
 
@@ -916,7 +916,7 @@ I would be proud. Representing my country is already a good thing, but winning w
 
 * * *
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC_Segovia.jpg)**
+**![](https://i.ormos.uk/b1/f7/b1f72d9dc1c8511f18383ecd4ef11e9f07e4f623cce9054734c65d2cd2f4c117.jpg)**
 
 **Name:** 
 
@@ -944,7 +944,7 @@ After so many years of playing *Magic*, being able to accomplish this with a gre
 
 * * *
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC_Bonilla.jpg)**
+**![](https://i.ormos.uk/c0/45/c04567c66a0ea1c19eef25f18eede4f0962c33ac7507d17fa618e91f18bc6d0f.jpg)**
 
 **Name:** 
 
@@ -972,7 +972,7 @@ For my country, it will mean that even in the smallest of places, one can find t
 
 * * *
 
-**![](http://media.wizards.com/2016/events/2016wmc/2016WMC_Succari.jpg)**
+**![](https://i.ormos.uk/b0/e5/b0e57d6798253381ff5bba3124ec4b0acab8dd85f5378335fc306e1936866625.jpg)**
 
 **Name:** 
 

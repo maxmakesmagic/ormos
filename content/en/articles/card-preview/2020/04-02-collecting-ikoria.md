@@ -84,7 +84,7 @@ So, with Ikoria featuring the first *Magic* set focused on a world dominated by 
 
 Each Collector Booster will have the following contents:
 
-![Collector Booster info](https://media.wizards.com/2020/images/daily/IKO_Collector-Booster_updated.jpg)
+![Collector Booster info](https://i.ormos.uk/9b/5c/9b5cdffe17b2bcc0ec34424851e507ed04a7d70ea9f31082e535dbaadd880007.jpg)
 
 *   4 Foil commons or common dual lands
 *   2 Foil uncommons

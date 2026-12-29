@@ -303,7 +303,7 @@ Whenever CARDNAME attacks, put two +1/+1 counters on another target tapped creat
 
 This swap let us make sure that the Abzan had a creature that could go over the top of [First Response](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=First+Response).
 
-![](http://media.wizards.com/2015/images/daily/cardart_PromiseofPower.jpg)
+![](https://i.ormos.uk/a8/86/a8862162792c86a86c8e0e9c61e39cd1b170d36d15fb7ae485d828813be0a4c2.jpg)
 
 [Promise of Power](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Promise+of+Power) | Art by [Kev Walker](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kev+Walker%22%5d)
 

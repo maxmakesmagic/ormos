@@ -75,7 +75,7 @@ We've kept our twentieth anniversary celebrations fairly low-key, but with so mu
 
 We are marking the anniversary on Friday night, August 2, 2013, with International Crack-a-Pack Day!
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1277_achievementunlocked_crackapack.jpg) 
+![](https://i.ormos.uk/12/a4/12a425a8539a1d3336b8e6aa11a0101c9a79577c11543d96994e564b12fbdd21.jpg)
 
   
 
@@ -86,7 +86,7 @@ So, on August 2, 2013, take part in International Crack-a-Pack Day, whether at y
 I don't know about you all, but with all the packs people will bust to celebrate **Magic**'s birthday, I'm hoping to smell that new-pack smell in the wind.
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
 
  
 

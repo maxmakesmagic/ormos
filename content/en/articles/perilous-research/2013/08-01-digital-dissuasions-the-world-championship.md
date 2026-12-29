@@ -272,7 +272,7 @@ render_recovery:
 ---
 Sixteen of **Magic: The Gathering**'s best and brightest have assembled in Amsterdam this week to face off against each other in the [World Championship](/en/events/2013/2013/2013-magic-world-championship-event-information). Testing for a tournament like the World Championship is an extraordinarily difficult task. Learning one format well is difficult enough, but players at the World Championship have been charged with learning four different formats to be played over three days of competition. 
 
-![](http://media.wizards.com/images/magic/daily/features/feat258a_worldchampionship.jpg) 
+![](https://i.ormos.uk/be/55/be554a82a329c69aaa608c366f64ce25a5b9b65b6aa888af154015f741728567.jpg)
 
   
 
@@ -938,7 +938,7 @@ Be sure to tune in to all the action unfolding this week at the **Magic** World 
   
   
 
-![](http://media.wizards.com/images/magic/daily/footers/Worlds/M14_ArticleFooter_WW_Top.jpg) [![](http://media.wizards.com/images/magic/daily/footers/Worlds/M14_ArticleFooter_WW_Button01_Static.jpg)](/en/events/2013/2013/2013-magic-world-championship-event-information) [![](http://media.wizards.com/images/magic/daily/footers/Worlds/M14_ArticleFooter_WW_Button02_Static.jpg)](/en/articles/event-coverage/undated/2013-world-magic-cup) 
+![](https://i.ormos.uk/e6/b5/e6b5f8a65ddf59698e97f8158591ca737034b7dd54fcd613888f38b683c07a9d.jpg) [![](https://i.ormos.uk/2b/e9/2be9efb4c4292ad02bf95954eaea74d29f2dbb6f2c90ef297c427bbb50819784.jpg)](/en/events/2013/2013/2013-magic-world-championship-event-information) [![](https://i.ormos.uk/72/b6/72b6a50614471baa0760c2810dc97b6f0e4e18d84f48041704f4433527041a2f.jpg)](/en/articles/event-coverage/undated/2013-world-magic-cup)
 
   
   
@@ -946,7 +946,7 @@ Be sure to tune in to all the action unfolding this week at the **Magic** World 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

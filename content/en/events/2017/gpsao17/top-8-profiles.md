@@ -54,7 +54,7 @@ render_recovery: []
 ---
 The field of 1200 players is now down to just 8. Let's get to know these talented players for a bit!
 
-**![](http://media.wizards.com/2017/events/gpsao17/t8_mopesto.jpg)Name:** Danilo Ramos Mopesto
+**![](https://i.ormos.uk/2d/da/2dda619a245e3ef6012c9dd363476945eb64ac08fea2958c6d23bde852f23dd3.jpg)Name:** Danilo Ramos Mopesto
 
 **Hometown:** Londrina, Paraná, Brazil
 
@@ -83,7 +83,7 @@ Raphael Finardi pretending to be a crocodile. I’ never going to forget that sc
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpsao17/t8_romao.jpg)Name:** Carlos Romao
+**![](https://i.ormos.uk/c5/ca/c5ca94fbf42bbccdfaa1ed357245d7275e4cbed68db5a3f003bc814e3c0c1d53.jpg)Name:** Carlos Romao
 
 **Hometown:** São Paulo, Brazil
 
@@ -112,7 +112,7 @@ It has to be the Top 8. It’s been a while since my last Top 8.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpsao17/t8_lelis.jpg)Name:** Joao Lelis
+**![](https://i.ormos.uk/20/b1/20b141934ec289f7228608e3e66f4303f8b9b46ff5ba521da3b7d2e735ee6bef.jpg)Name:** Joao Lelis
 
 **Hometown:** Pindamonhangaba, São Paulo, Brazil
 
@@ -141,7 +141,7 @@ An inside joke among my friends, called “Come EV”.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpsao17/t8_grassato.jpg)Name:** Vitor Grassato
+**![](https://i.ormos.uk/e6/cc/e6cccdd27425301f42db6d4955ab5125dffc3132d27308ad2a236b9b04937e4f.jpg)Name:** Vitor Grassato
 
 **Hometown:** São Paulo, Brazil
 
@@ -170,7 +170,7 @@ When I was paired against Carlos Romao in Round 15. We took and ID and I locked 
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpsao17/t8_nunez.jpg)Name:** Fabian Nunez
+**![](https://i.ormos.uk/cf/fb/cffbcfc0f3bae820122e64ea8057fc3c730e8881631fb442e78e9e0e6eb5eb9e.jpg)Name:** Fabian Nunez
 
 **Hometown:** Santiago, Chile
 
@@ -199,7 +199,7 @@ My friends cheering me on during the final few rounds. It’s nice to do well bu
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpsao17/t8_reyes.jpg)Name:** Julian Reyes
+**![](https://i.ormos.uk/fc/41/fc4188417d8cf9e66ec7c651115d66c51b0e0f94ccd0e74a23a00ccc88ddf825.jpg)Name:** Julian Reyes
 
 **Hometown:** Mar del Plata, Buenos Aires, Argentina
 
@@ -228,7 +228,7 @@ Changing my deck choice one hour before this Grand Prix.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpsao17/t8_zaghi.jpg)Name:** Rafael Costa Zaghi
+**![](https://i.ormos.uk/69/cb/69cbcd35737fbdaf36c0e0235d9a5c411bc7f6a141626b38720ea18051f20fc3.jpg)Name:** Rafael Costa Zaghi
 
 **Hometown:** São Paulo, Brazil
 
@@ -257,7 +257,7 @@ In Round 15, my opponent and I could not ID and had to play it out.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpsao17/t8_sato.jpg)Name:** Jean Sato
+**![](https://i.ormos.uk/df/14/df1455c3da261cb7041082cfe1035aca5c31b92be4f8e2c4761dc93ff47a6c1a.jpg)Name:** Jean Sato
 
 **Hometown:** Jundiaí, São Paulo, Brazil
 

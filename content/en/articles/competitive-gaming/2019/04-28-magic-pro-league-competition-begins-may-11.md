@@ -76,13 +76,13 @@ The first split—called the Spark Split—will see players competing in four di
 
 Check out the four divisions here:
 
-![](https://media.wizards.com/2019/images/daily/MPL_SPLIT_PEARL.jpg)
+![](https://i.ormos.uk/82/9f/829f0841061ab585d3bc8e4cd00feaba1751b4f3fe960efc57e9502897ec6165.jpg)
 
-![](https://media.wizards.com/2019/images/daily/MPL_SPLIT_EMERALD.jpg)
+![](https://i.ormos.uk/c3/79/c3791c5d9e5b8b50808b8128ef348ddb6492cd833ded00e415a05012e778130f.jpg)
 
-![](https://media.wizards.com/2019/images/daily/MPL_SPLIT_RUBY.jpg)
+![](https://i.ormos.uk/0c/47/0c47f19df929f5fdd708c88409e82f5d895e9c5871c216074baf0246bc443eb4.jpg)
 
-![](https://media.wizards.com/2019/images/daily/MPL_SPLIT_SAPPHIRE.jpg)
+![](https://i.ormos.uk/79/9c/799c7f39f84acdb3b8af214bc6f6cc8db2d00213e358edea6f8fc2d0012783e7.jpg)
 
 Each week in the Spark Split, players will play Best-of-Three Standard. We'll then air matches and highlights Saturdays during the split from noon–4 p.m. PT on twitch.tv/magic. The Spark Split runs May 11–June 8.
 

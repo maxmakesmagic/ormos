@@ -83,7 +83,7 @@ render_recovery:
 ---
 There are ways for writers to work around bad things they've written. Historically, one needed very specific information to find a very specific work. Paper has a way of being unmanageable when you start stacking up into the thousands of pages without an index.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf202_faith.jpg)
+![](https://i.ormos.uk/e1/f4/e1f49d9576d381c947b62de5ef28e4794c1ad022fb2a4caccd35af2a3cb0a014.jpg)
 
 Faith's Reward | Art by [Raymond Swanland](https://web.archive.org/web/20120703000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Raymond%20Swanland%22%5D)
 
@@ -154,7 +154,7 @@ One of the most common questions I get around cubing is "How do you get started?
 
 Here are some of the commons I want to have fun with.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf202_white.jpg)  
+![](https://i.ormos.uk/c5/28/c52802d67793da4d3fc3eb64eb802024993f4081c88251002a46e5802321af4e.jpg)
 
 Ajani's Sunstriker and Attended Knight each feel like half of the fabulous [Knight of Meadowgrain](https://web.archive.org/web/20120703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+Meadowgrain). One half is two mana for 2 power with lifelink, the other is first strike with a bonus attached. Both are very strong cards in the world of common Cubes, and while it will take some game time to find which work best I'm excited to see both as available options.
 
@@ -162,11 +162,11 @@ Ajani's Sunstriker and Attended Knight each feel like half of the fabulous [Knig
 
 Related, there are numerous Soldiers and Knights spread across white at common. War Falcon would feel right at home with anyone who wants to make those creature types matter. [Veteran Swordsmith](https://web.archive.org/web/20120703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Swordsmith) and [Veteran Armorsmith](https://web.archive.org/web/20120703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Armorsmith) agree.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf202_blue.jpg)  
+![](https://i.ormos.uk/21/77/2177372e90fb44fd3ce3b5717097cef39460bb9e62bcb02702e2404c08a92dbb.jpg)
 
 Blue is particularly endearing at common for ***Magic** 2013*. Some cards are almost identical to cards we recently received: Encrust to [Claustrophobia](https://web.archive.org/web/20120703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Claustrophobia) and Faerie Invaders to [Spire Monitor](https://web.archive.org/web/20120703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spire+Monitor). Neither of these "new" cards are overly different, but that can be a great thing. If you're like me, you enjoy ensuring every color has access to things it needs, and both of these updated versions add to blue's repertoire of locking things down and waiting until the last moment to react.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf202_black.jpg)  
+![](https://i.ormos.uk/be/99/be99ebc96e1845ec535fb23b098f34bf1c851ded1c540c57746972c376f11b74.jpg)
 
 Not every new card is necessarily the cat's meow, despite what I might imply elsewhere. Take Murder for example. "Destroy target creature" is *awesome*. Three mana is fair. It's definitely a common. This should be a home run, right?
 
@@ -176,7 +176,7 @@ Not every new card is necessarily the cat's meow, despite what I might imply els
 
 There are definitely other options to keep an eye on. Vile Rebirth is a strange common that can do some surprising things. As the games go on, creatures will die. Getting to sneak an extra one into play at the end of a turn, or in the middle of combat, will certainly wreck some of your opponent's best-laid plans. Servant of Nefarox brings the potential of 3 power for three mana to black, but adds in exalted for flavor. I really want to see how the Servant serves me soon.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf202_red.jpg)  
+![](https://i.ormos.uk/e5/3c/e53c61b1ba64e6900158c1283c0f0dfb24a7569459f53c1be0bbb9ece1e2b053.jpg)
 
 Let's talk about Dragon Hatchling. He's cute and cuddly in a I-hope-you're-wearing-something-flame-retardant way. Red usually doesn't get very efficient flying creatures at common, but being able to fly in for a [Firebreathing](https://web.archive.org/web/20120703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebreathing) strike early is definitely interesting.
 
@@ -184,7 +184,7 @@ Let's talk about Dragon Hatchling. He's cute and cuddly in a I-hope-you're-weari
 
 Rummaging Goblin is the red twist on the "looting" mechanic. I'm happy to have [Merfolk Looter](https://web.archive.org/web/20120703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter) get rid of cards I don't want, and for a color filled with burn, getting to do the same will be terrifying. I mean, I already love [Volcanic Hammer](https://web.archive.org/web/20120703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer) and [Fire Ambush](https://web.archive.org/web/20120703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire+Ambush), and we'll have an instant-speed version in Searing Spear soon too.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf202_green.jpg)  
+![](https://i.ormos.uk/48/37/48379e27c96fbb130f74989cddc5ef20619fba03f44a6a3f30f265568a2a5ed9.jpg)
 
 While green has been the leader in awesome additions over the past few sets, I think I'm going to need to play with the cards to see what shakes out. Sentinel Spider seems like something that would be at home in my flying-heavy Cube, but perhaps there's plenty of options already in there.
 

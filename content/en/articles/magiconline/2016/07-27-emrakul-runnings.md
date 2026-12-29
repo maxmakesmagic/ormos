@@ -87,7 +87,7 @@ At the same time, I'm thinking a lot about the details of tokens. I'd just finis
 
 I had a thought strike me, and I stopped listening to the devs long enough to furiously type out the text of a creature with a complicated tap ability. The first thought I had was pretty evocative: a necromancer that could exile a creature card from the graveyard to return both the body and soul, but not together. The body would be a Zombie the exact same size as the creature and the soul would be a Spirit with all its abilities. These are the words I typed:
 
-![](http://media.wizards.com/2016/images/daily/MD20160727_Necromancer.jpg)
+![](https://i.ormos.uk/b8/96/b896579eeb9804e0c6eff4a9885434fbb13122fbe2199767bfde0e927757799e.jpg)
 
 The card was adorable. Everyone loved it. It went into the file—but it didn't stay there long. Ken Nagle, also on the team, decided that he wanted it for his set "Fears," which would later get the name *Eldritch Moon*.
 
@@ -113,17 +113,17 @@ There are times when the right solution involves crafting something new, and the
 
 The two-mode escalate cards are effectively entwine cards, so we knew we didn't want to reinvent the wheel on this one. Entwine is presented like a normal two-mode modal spell, with a line at the bottom labeled "Entwine," which is comprehensible shorthand for "do both these things." The same can work for two-mode escalate cards, like this:
 
-![](http://media.wizards.com/2016/images/daily/MD20160727_Escalate.jpg)
+![](https://i.ormos.uk/3e/10/3e107ccdad6b75bbc0f0afb2a1891e121c21a4ea6b28fa148d7129bd0e2874a3.jpg)
 
 The three-mode, seven-option escalate cards are a different beast altogether. One possible implementation would be to treat it like a [Command](https://web.archive.org/web/20160727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397793), presenting all the legal options in the menu used to cast the card. The problem is, casting [Cryptic Command](https://web.archive.org/web/20160727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) looks like this:
 
-![](http://media.wizards.com/2016/images/daily/MD20160727_Cryptic.jpg)
+![](https://i.ormos.uk/94/8a/948a8b184671727494a98d3aec7542bdcc2c5cfde814fe3c99bd8d8751c48e0e.jpg)
 
 I'm a professional editor well-accustomed to lots of words, and I'm the woman who dreamed up one of the wordiest cards in the set. That [Cryptic Command](https://web.archive.org/web/20160727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) menu is not something I want to inflict on *myself* in the middle of an intense game, let alone players who want to play the game more than read the cards.
 
 The other interface that makes sense here is a variant of the [Confluence](https://web.archive.org/web/20160727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&name=+%5bConfluence%5d&set=+%5b%22Commander%202015%22%5d) dialog box. I discussed this in [my design article on the *Legendary Cube*](/en/articles/magiconline/2015/11-10-worthy-of-legend), but for a refresher, here's how it works: once you've clicked the card in your hand to cast it, a dialog box appears, allowing you to choose how many times you want to use each mode. It looks something like this:
 
-![](http://media.wizards.com/2016/images/daily/MD20160727_Confluence.jpg)
+![](https://i.ormos.uk/58/d2/58d269232891c1c2ab6500da6507041f1921358cc2dfe3c16dcbb9e95f147ddb.jpg)
 
 The problem is that it's pretty click-intensive. If you're going to cast [Collective Brutality](https://web.archive.org/web/20160727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Brutality) for all three modes regularly, you want that process clear and concise. Using this dialog box to cast a spell for all three modes requires six clicks: one to open the menu, a second to open the escalate dialog box, three more to choose each of the three modes, then a sixth click on the Cast button. Then, if there's a targeting step or three, that's even more clicks. That's just too many clicks.
 
@@ -131,7 +131,7 @@ The Confluence dialog box opens to help players make choices in a straightforwar
 
 If you want to cast an escalate card for three modes, there's another option on the initial menu allowing you to cast it without opening the dialog box at all. If you want to cast a three-mode escalate card with only two modes, you'll need to use the dialog box, but that's because you have choices to make: which of the three modes are you going to use?
 
-![](http://media.wizards.com/2016/images/daily/MD20160727_Escalate02.jpg)
+![](https://i.ormos.uk/fd/3c/fd3cc98bfc5cc5a867fa01c8bc1af8513b7dca877b23a272cad16b54d5e1d45c.jpg)
 
 The goal, of course, is to make sure that when you're playing these cards, especially a three-mode escalate card with all three modes, you can have an excuse to say "[Boy...that escalated quickly.](https://www.youtube.com/watch?v=FONN-0uoTHI)"
 
@@ -153,7 +153,7 @@ Two: it's new art. And not new art in the way that *Magic Online* normally uses.
 
 Three: the art is fantastic. That's subjective, I'll admit. So instead I'll let the card concept and art speak for themselves.
 
-![Doomsday\"](http://media.wizards.com/2016/images/daily/cardart_PRM_Doomsday.jpg)
+![Doomsday\"](https://i.ormos.uk/95/26/95265c1d4a86b834077cd50c9ef8fd1f61e68d311681de25df3631f4ceef01c3.jpg)
 
 [Doomsday](https://web.archive.org/web/20160727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomsday) (Promo) | Art by [Joseph Meehan](https://web.archive.org/web/20160727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Joseph+Meehan%22%5d)
 
@@ -171,7 +171,7 @@ Mood: "I will have my way even at the cost of the world!"
 
 And who knows what promos may lie undiscovered in the future?
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_-WdRA7R62sC.jpg)
+![](https://i.ormos.uk/28/9e/289e3c22b3ba91f5a66dc069b4c8584f438819afd452a86ac8b7773df8290e61.jpg)
 
 Art by Grzegorz Rutkowski
 

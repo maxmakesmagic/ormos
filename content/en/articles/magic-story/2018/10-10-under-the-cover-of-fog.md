@@ -84,7 +84,7 @@ A silver-winged surveillance fly buzzes near my ear, and I resist the urge to sh
 
 "Can't Warwick do it?" I ask. A little fog I can handle, but despite a year of training, I don't have enough focus to clear the harbor. Can't concentrate hard enough to inflict nightmares or purge memories. As a covert agent of House Dimir, I don't have much to offer except the ability to work a crowbar of malintent.
 
-![Wall of Mist](https://media.wizards.com/2018/images/daily/c4rd4r7_hQ5qvk9qCN.jpg)
+![Wall of Mist](https://i.ormos.uk/2a/b3/2ab32f9f2a13fe668b54074ba4e27639dfb4a2bb38cb04eba330e8de2f248ead.jpg)
 
 [Wall of Mist](https://web.archive.org/web/20181010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Mist) | Art by: [Tianhua X](https://web.archive.org/web/20181010000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BTianhua%5D+%5BX%5D)
 
@@ -136,7 +136,7 @@ I stand there for a moment, trying to figure out how *this* has become my life. 
 
 Stealing from the grocer isn't nearly as easy as stealing from the market at Keyhole Downs. Oh, they're nice enough here. Seems I've got a personal escort, following five steps behind me, big smile on his face. I try to lose him, snaking up and down the aisles past a display of steaming minced elk pies, a floating pile of blemish-free fruits, and bins containing twelve different types of live maggots for the discerning Viashino. But no matter what I do, the market clerk is still there. I guess the same scarred face that says "don't mess with me" to the vendors of Keyhole Downs, screams "thief" here in this posh neighborhood.
 
-![](https://media.wizards.com/2018/images/daily/5WTMOoIFIx.png)
+![](https://i.ormos.uk/19/44/1944b63e0ddebb321c3edb4313433c67c2265654506d8b11df2af4211bfd6547.png)
 
 Art by: [Wesley Burt](https://web.archive.org/web/20181010000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BWesley%5D+%5BBurt%5D)
 
@@ -160,7 +160,7 @@ She yawns, and I see every single tooth in her gummy mouth. Nothing threatening 
 
 But the elixir, I'm feeling it now. Scattered thoughts come into focus, and I start flexing muscles I never knew I had. My fingertips glow, and nearly forgotten spells suddenly sit upon my lips. I draw on magic, and her mind opens up to me like a map. I tug here, push there, and suddenly I'm invisible to her. She's inches from touching me, chewing, chewing, chewing. . .mouth open, eyes distant.
 
-![](https://media.wizards.com/2018/images/daily/cardart_GRN_Unexplained-Disappearance.jpg)
+![](https://i.ormos.uk/e7/4e/e74ea5a6656b65b8f717c95fda77fad546b2520eeb0cdfe597519219b6b8458a.jpg)
 
 [Unexplained Disappearance](https://web.archive.org/web/20181010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unexplained+Disappearance) | Art by: [Izzy](https://web.archive.org/web/20181010000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BIzzy%5D)
 
@@ -198,7 +198,7 @@ Then he's past me, throwing open the door to the cupboard. Tashi is inside, whim
 
 The tips of my fingers dance with light, and the threads of my boss's mind open up to me. I pull and tug, weaving a nightmare, especially for him, constructed of his deepest fears. Now Grimbly Wothis is screaming, too, a piercing and perfectly pitched note that rattles the glass of our gas lamps. He fights the invisible foes before him, throwing pots and pans, tipping over chairs. He's stomping all over the place, not watching where he's going. My nerves go tight as he stomps closer to the pile of blankets Soche is hiding under. *Those hooves*. . .my focus wanes, just for a moment, but it's enough for Grimbly Wothis to throw off the nightmares and make a run for my son.
 
-![Smelt-Ward Minotaur](https://media.wizards.com/2018/images/daily/c4rd4r7_HoI7gRh8vn.jpg)
+![Smelt-Ward Minotaur](https://i.ormos.uk/2d/56/2d56ebed8550e9a377d7661b559892ab34d6b18f40ce098955843e84b591332b.jpg)
 
 [Smelt-Ward Minotaur](https://web.archive.org/web/20181010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smelt-Ward+Minotaur) | Art by: [Wisnu Tan](https://web.archive.org/web/20181010000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BWisnu%5D+%5BTan%5D)
 
@@ -230,7 +230,7 @@ But the baby isn't listening. His eyes are focused across the room. Then I see t
 
 The baby pushes up again, and suddenly he's standing. . .wobbling back and forth and back again, before taking his first timid step. He smiles for a moment, proud of himself, then takes another step, and another, until momentum gets the best of him, and he falls right into Lazav's arms. Lazav hoists the baby up into his lap.
 
-![Lazav, the Multifarious](https://media.wizards.com/2018/images/daily/c4rd4r7_YVyBwfIX2O.jpg)
+![Lazav, the Multifarious](https://i.ormos.uk/44/ba/44ba94b46ebeddb0728b0f49fbefa8bd141cd02f3324747af8706597d140e26e.jpg)
 
 [Lazav, the Multifarious](https://web.archive.org/web/20181010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lazav%2C+the+Multifarious) | Art by: [Yongjae Choi](https://web.archive.org/web/20181010000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BYongjae%5D+%5BChoi%5D)
 

@@ -969,7 +969,7 @@ render_recovery:
 ---
 Hey all, and welcome back to the Lab. Today's title is a bit more ... gripping than usual, but it'll work as a template. (I'm sure my psychiatrist will see it as *another* subconscious cry for help in the wake of Dio's death\*, which totally isn't true ... really.) Three intimidating words will shortly lead to three interesting decks, based around three intriguing cards from ***Magic** 2011*. All of these three are, in my eyes, bluntly straightforward and yet, deliciously exciting at the same time. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl103_dio2.jpg) 
+![](https://i.ormos.uk/de/96/de968421992d99f05cc12350ae8fb2226d56de11357666129bd0475f729695cb.jpg)
 
   
 
@@ -981,13 +981,13 @@ And with *Scars of Mirrodin* on the horizon, (don't worry, we'll be there before
 
 Every time I scroll through the alphabetical list of ***Magic** 2011* cards, I always get ambushed in a torrent of flame just as I hit the letter C. First of all, I see Chandra Nalaar, and the now iconic red planeswalker lulls me into a false sense of security. Then the brand new double whammy of Chandra's Outrage and Chandra's Spitfire hits me like a one-two punch made of molten lava. Just as I'm happily reeling from the amazing redness, Combust comes along and finishes me off. (I suppose Cyclops Gladiator is extra insurance.)
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl103_spit.jpg) 
+![](https://i.ormos.uk/06/0b/060b96b10d8e55adc8f8a57e0236bda2f8a32ac851715334583734cde2c6ca9b.jpg)
 
   
 
 Chandra's Spitfire is definitely a card I'd like to build around today. It fits into that small niche of red cards that amplify damage based on the number of burn spells you cast. Tok-Tok, Volcano Born (the flip side of Akki Lavarunner) is another example of such a red card. Casting a giant Banefire won't crack the potential of these cards, but a bunch of little repeatable burn spells, such as Flame Jab or Punishing Fire, just might.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl103_2Cards1.jpg) 
+![](https://i.ormos.uk/5b/5c/5b5ca78d39fe3d361b798dc176a2f430439bff9733c20028f095e1bd5ea340ce.jpg)
 
   
 
@@ -1051,13 +1051,13 @@ I had to put both versions of Chandra in the deck, as well as her Outrage. The *
 
 A recent [Card of the Day](https://web.archive.org/web/20090602121426/http://www.wizards.com/Magic/Magazine/Archive.aspx?tag=cardoftheday&description=Card%20of%20the%20Day) explained the change of the Skeleton guard in terms of core sets. For years Drudge Skeletons had represented the gruesome flavor of skeletons, up until now. I quote the Card of the Day blurb: "Reassembling Skeleton delivers more directly on the flavor of, well, reassembling."
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl103_skeleton.jpg) 
+![](https://i.ormos.uk/c7/72/c772a9b94b427373dde635ffdc4bba49efe1dab6b9f75a67e2ac3a4ddd3dd965.jpg)
 
   
 
 At first, I was mildly amused by Reassembling Skeleton. "It's a neat riff on the flavor of Skeletons, and does some nifty graveyard stuff, I guess," was my initial reaction to the card. I then tried to think of complicated ways to abuse his ability, ranging from Skill Borrower to Volrath's Shapeshifter (which is too insane on its own to bother pairing with anything!)
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl103_borken.jpg) 
+![](https://i.ormos.uk/21/fd/21fd25e8184552ff6ad1606ff146d2090e1f1e92b27e49cca9f425757d6211c6.jpg)
 
   
 
@@ -1134,7 +1134,7 @@ There are tons of interactions here, try to find them all!
 
 Steel Overseer is quietly one of the most potent cards in ***Magic** 2011*. Putting a +1/+1 counter on each of your artifact creatures (including itself!) is quite powerful. I'm sure it'll only get better when *Scars of Mirrodin* comes out this fall.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl103_steel.jpg) 
+![](https://i.ormos.uk/24/a5/24a53df62559333a0caac4e6060809d7d89c51d4322829083b40d2773f3bf3ad.jpg)
 
   
 

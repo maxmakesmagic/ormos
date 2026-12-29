@@ -81,14 +81,14 @@ Come and play **Magic: The Gathering – Duels of the Planeswalkers** with membe
 
 **Magic: The Gathering – Duels of the Planeswalkers** from Wizards of the Coast is an epic game of fantasy and strategy, where you unleash a torrent of fantastic creatures and devastating spells to destroy online foes in your quest for domination. Complete with crisp 3D graphics and animations, robust game play and a user-friendly interface, players can battle real life opponents or play through an extensive single-player campaign that offers unrivaled depth in which each game is different.
 
-![Robot Chicken](http://media.wizards.com/images/magic/digital/gwf_robotchicken.jpg "Robot Chicken")
+![Robot Chicken](https://i.ormos.uk/c9/49/c9491eb2ab4ba03166c16899a3d7a0f012d7aa48d35fb146e766f5c1bee5b7be.jpg "Robot Chicken")
 
 **Robot Chicken** is the highly rated stop-motion animated sketch comedy series where action figures find new life as players in frenetic sketch-comedy vignettes that skewer TV, movies, music, and celebrities. The show debuted in February 2005 and currently airs in the US as part of Cartoon Network's Adult Swim block. Its latest season (season 5) is set to premiere on January 9th, 2011 and will include a new hour long *Star Wars* special scheduled to air on December 19, 2010 and a Christmas Special on December 12th, 2010.
 
 The following members of the Robot Chicken creative team will be ready to take on challengers in the featured game, Duels of the Planeswalkers, in the PSN Home Gamer's Lounge between 3pm – 5pm PDT on December 10, 2010. Come say hello, challenge them to a duel, and if you manage to win you will be one of the first to earn the limited Spellslinger trophy!
 
   
-![Douglas Goldstein](http://media.wizards.com/images/magic/digital/gwf_douggoldstein.jpg "Douglas Goldstein")
+![Douglas Goldstein](https://i.ormos.uk/f6/60/f6609b008275274de0cd786390a5d3a0f70ccfc49958b3cf5add0968f5a4b435.jpg "Douglas Goldstein")
 
 **Douglas Goldstein** is the co-head writer and co-executive producer of Robot Chicken, the most popular original show on the late-night Adult Swim programming block. Robot Chicken's fifth and sixth seasons plus the third Star Wars special all go into production soon.
 
@@ -98,16 +98,16 @@ Before starting the show, Douglas Goldstein was a founding member of Wizard Ente
 
 It should lastly be noted that Douglas Goldstein is the writer of Robot Chicken's famous "Emperor's Phone Call" sketch, no matter what Breckin Meyer tells you.
 
-![Mike Fasolo](http://media.wizards.com/images/magic/digital/gwf_mikefasolo.jpg "Mike Fasolo")
+![Mike Fasolo](https://i.ormos.uk/54/4d/544d5fad77b87be4eba187acaa30328bcd6706de8797f220168631307c6bfb53.jpg "Mike Fasolo")
 
 **Mike Fasolo** is a Writer, Voice Actor and Creative Director on Adult Swim's Robot Chicken. Any sketch that makes you laugh is most likely one he wrote. He enjoys dog sledding, shark wrangling, Revolutionary War reenactments and video games. He once played a game for 17 hours straight without getting up to go to the bathroom. The smell has never quite left his room.
 
   
-![Hugh Sterbakov](http://media.wizards.com/images/magic/digital/gwf_hughsterbakov.jpg "Hugh Sterbakov")
+![Hugh Sterbakov](https://i.ormos.uk/86/45/8645909c82d54df2a553c17f3fa4eabfd774bdb20ab33b0c090361fddbfd58d9.jpg "Hugh Sterbakov")
 
 The Earth-shatteringly powerful **Hugh Sterbakov** has an MFA in Screenwriting from UCLA and you don't. He co-created and wrote the critically acclaimed comic book "Freshmen," and has written over 1000 articles for such illustrious rags as Time Out New York, GamePro, World of Warcraft: The Official Magazine, ToyFare, Gamespot and CNN.com. He has sold TV and feature scripts to AMC, UPN, Urban Entertainment, the SciFi Channel and Disney, and is currently developing "Freshmen" as a feature film. If you're still not impressed, Hugh also story edited a reality TV show called "The Mansion" and created missions for Spore Galactic Adventures. Oh, and he was nominated for an Emmy as a writer for the Star Wars: Robot Chicken special, and you weren't.
 
   
-![Clare Grant](http://media.wizards.com/images/magic/digital/gwf_claregrant.jpg "Clare Grant")
+![Clare Grant](https://i.ormos.uk/25/1a/251ab9a902364207a9832b9404646784b19493c5594591b4257579648e28e605.jpg "Clare Grant")
 
 **Clare Grant** is a Memphis born actor who grew up in the local theatre scene. After graduating from the University of Memphis for Theatre Performance, she had a short modeling run overseas before she began acting professionally after booking a small but pivotal role in Walk the Line, after which, she moved to LA to pursue acting full time. While in Memphis, Clare met local director, Craig Brewer, who cast her in several indy films before casting her in his first studio film Black Snake Moan & then later in his MTV series $5 Cover. Since then, Clare has found luck in LA, booking leading roles in the Emmy award winning Showtime series Masters of Horror as well as several other films an television shows, including voicing several characters on Robot Chicken. Clare has also produced & starred in the short film Saber, which won two awards in the Star Wars Fan Film Awards, as well as the viral hit Team Unicorn: G33K & G4M3R Girls.

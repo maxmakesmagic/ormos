@@ -88,7 +88,7 @@ render_recovery:
 ---
 The air crackles with powerful *Magic* cards as the *Modern Horizons 2* Prerelease event approaches. For three days, June 11–13, you can jump in SpellTable Prerelease matches and in-store events to celebrate that latest card to join Modern!
 
-![Rise and Shine](https://media.wizards.com/2021/images/daily/c4rd4r7_pLVXYraioB.jpg)
+![Rise and Shine](https://i.ormos.uk/6a/78/6a786214e9f169be21df932d3b2a693017282154a7241128769c5d45c26deee6.jpg)
 
 Rise and Shine | Art by: [Franz Vohwinkel](https://web.archive.org/web/20210527000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Franz%20Vohwinkel%22%5D)
 
@@ -133,7 +133,7 @@ We have a lot of activities and games happening during the *Modern Horizons 2* P
 
 Are you Team Chatterfang, Team Dakkon, or Team Garth? Join your favorite *Magic* personalities on one of three teams and compete in a points-scoring competition during the SpellTable Prerelease. Earn points by playing matches and participating in the between-match activities!
 
-![Team Chatterfang members](https://media.wizards.com/2021/images/daily/mh2release-social-team-chatterfang.jpg)
+![Team Chatterfang members](https://i.ormos.uk/38/74/387457df516969aceabaa43a381059fe8094e2dd938ff1fc9a055b5a69f7bd4a.jpg)
 
 **Team Chatterfang**
 
@@ -146,7 +146,7 @@ Are you Team Chatterfang, Team Dakkon, or Team Garth? Join your favorite *Magic*
 *   [Maria Bartholdi](https://twitter.com/MissMariapants)
 *   [Ladee Danger](https://twitter.com/Brttnymchlle)
 
-![Team Dakkon members](https://media.wizards.com/2021/images/daily/mh2release-social-team-dakkon.jpg)
+![Team Dakkon members](https://i.ormos.uk/6f/85/6f85ba67f4732009b8f80ea1068c3831f4fe67e3e635843af22cc7099bff9d6b.jpg)
 
 **Team Dakkon**
 
@@ -159,7 +159,7 @@ Are you Team Chatterfang, Team Dakkon, or Team Garth? Join your favorite *Magic*
 *   [TappyToeClaws](https://twitter.com/TappyToeClaws)
 *   [Olivia Gobert-Hicks](https://twitter.com/goberthicks)
 
-![Team Garth members](https://media.wizards.com/2021/images/daily/mh2release-social-team-garth.jpg)
+![Team Garth members](https://i.ormos.uk/da/25/da2593f88eb0a1427ceadba309cfae8bf67bc9a85d4b4cc3d6a8482b0d0da99f.jpg)
 
 **Team Garth**
 
@@ -211,13 +211,13 @@ Follow these steps to set up your mobile device as your webcam:
 1.  Log into [SpellTable beta](https://spelltable.com/login) on your computer using your Wizards Account.
 2.  Select **Configure Inputs** in the upper right corner of the page.
 
-![Configure Inputs](https://media.wizards.com/2021/images/daily/fDCW0C7Qke.jpg)
+![Configure Inputs](https://i.ormos.uk/46/e2/46e2bf8558d1011fa0345bc94f93addc7ed0c312a3e64fe4815c900c24b1b364.jpg)
 
 If you're currently in a game, select the gear icon in the left game bar, and then select **Configure Inputs**.
 
 1.  Check the box next to **Use mobile device as webcam**.
 
-![Use Mobile](https://media.wizards.com/2021/images/daily/fCqxG3no60.jpg)
+![Use Mobile](https://i.ormos.uk/5a/7b/5a7bfa9ce35b052ada9d7a97272c54d719cc3ee545a207295f790e74f1e8a709.jpg)
 
 1.  Select **Apply**.
 2.  On your computer, join a game.
@@ -234,7 +234,7 @@ SpellTable beta has some great features that help identify cards in play in real
 
 If you have a cardboard box on hand, here's a quick DIY setup you can try yourself:
 
-![Phone stand/box](https://media.wizards.com/2021/images/daily/Ehs6sEsDse.png)
+![Phone stand/box](https://i.ormos.uk/70/b6/70b6b3e10caaac85cce2882fe00c217994412fb897f8609d1f8069f1ab564df5.png)
 
 1.  Use a box with a height + length of one top flap equaling 15 inches or more.
 2.  Flatten box.

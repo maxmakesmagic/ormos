@@ -94,7 +94,7 @@ But all of it was so much theater. The real battle was being waged over [Emrakul
 
 Emrakul did perish to the [Blighted Fen](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Fen), but her mind-controlling powers stripped Blohon of much of the advantage he had earned. He kept some gas in the tank and was ready to begin the fight anew.
 
-![](http://media.wizards.com/2016/events/ptemn/ptemn_qf_blohon.jpg)  
+![](https://i.ormos.uk/bc/4e/bc4efd73c81deb7476b5c7950045047c5e8d9f522880521ec9653e6591725184.jpg)\
 *Lukas Blohon, seen here doing his best Emrakul impression.*
 
 Until Emrakul once again came out of the skies for Yukuhiro'mrakul.
@@ -111,7 +111,7 @@ And all the while Emrakul hung over the proceedings. It looked like Yukuhiro mig
 
 From there, Blohon started attacking with [Shambling Vent](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Vent)s, but did little else to advance his board position. So even while Yukuhiro drew little to nothing, Blohon couldn't punish him for it. He could remove just about anything Yukuhiro played, but he couldn't stop the inevitable. He couldn't stop the Promised End.
 
-![](http://media.wizards.com/2016/events/ptemn/ptemn_qf_blohon_yukuhiro_table.jpg)  
+![](https://i.ormos.uk/96/e2/96e2a5cd74a9496d166caf625483b904a1722bd82b12f680b55f5d23fd13895d.jpg)\
 *Emrakul warps both Blohon and Yukuhiro to suit her purposes.*
 
 Once again, given enough time, Emrakul swooped in to take away any and all advantages Blohon might have scraped together. It was only a matter of time'mrakul.
@@ -130,7 +130,7 @@ Unfortunately for Yukuhiro, the damage was done, and Blohon's hand was such that
 
 The tide was turning. There was hope.
 
-![](http://media.wizards.com/2016/events/ptemn/ptemn_qf_yukuhiro.jpg)  
+![](https://i.ormos.uk/bd/74/bd74bf0c067f3c9fef67adc02adca939152874243902392d3e66381f7b4c1985.jpg)\
 *Ken Yukuhiro stares into the abyss, hoping for a sign of the Promised End.*
 
 Emrakul's influence seemed to be waning post-sideboard, as Blohon, on the back of [Gideon, Ally of Zendikar](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar), was able to pressure Yukuhiro fast enough to stop Emrakul from mattering. The fourth game went much like the third, with a touch of disruption right from the start followed by a [Gideon, Ally of Zendikar](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar), followed by Yukuhiro losing too much time and too many resources dealing with it. This time, Emrakul never even factored in while [Archangel Avacyn](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn) swooped in for the kill.

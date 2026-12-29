@@ -94,7 +94,7 @@ Some topics I'm not allowed to answer for all sorts of reasons, including previe
 
 Now that I've said that, on with the questions:
 
-![@gaydelemeydele](https://media.wizards.com/2020/images/daily/KaQRdsutOp.jpg)
+![@gaydelemeydele](https://i.ormos.uk/b4/9b/b49bf7e29ee97e7050e61c6d5a13cce6520e12d29f85c0697e49624e48f40977.jpg)
 
 Here's the criteria for a Planeswalker to be the face of a core set:
 
@@ -108,15 +108,15 @@ Here's the criteria for a Planeswalker to be the face of a core set:
 
 Taking all this into account, we made a short list and, from that, selected Teferi. Because he had a long history, we knew that we would be able to find numerous legendary characters to connect to him. (More on this below.)
 
-![@hvnlyevan](https://media.wizards.com/2020/images/daily/MxHOHPGRUl.jpg)
+![@hvnlyevan](https://i.ormos.uk/d7/c3/d7c3aaf2387113dffef9276b403f0179467cc11786dbde7ffefeff7c3be46f86.jpg)
 
 One of the issues that comes up a lot in making a trading card game is that you do something once and players assume it's the start of something. The three Chandras in *Core Set 2020* were not intended as the beginning of a new approach to core set Planeswalker faces of the set. It was just a cool idea the *Core Set 2020* team had for that product. It's the same reason every core set doesn't have a double-faced planeswalker even though *Core Set 2019* had a double-faced Bolas. I don't believe there was ever any plan to have three Teferis in *Core Set 2021*.
 
-![@BenEv12](https://media.wizards.com/2020/images/daily/xdIIVUqX0S.jpg)
+![@BenEv12](https://i.ormos.uk/92/cc/92cc9c057919ce2afb35b8dd933e212516817315b2706a1bcbe4f8289132cc73.jpg)
 
 I believe it was something Aaron Forsythe built into the set's vision in vision design. Aaron recognized that core sets have the easiest time incorporating reprints as they don't have the issue of the reprints needing to match the world. He also recognized that the last set of the year (from a rotation perspective) could be the most adventurous in power level as its time in Standard is the smallest.
 
-![@Achivementdude](https://media.wizards.com/2020/images/daily/gHgEoW7J1S.jpg)
+![@Achivementdude](https://i.ormos.uk/52/9f/529f4015b40b155c1389aaea0a6cea11d9fea3068a92df585a3caa72e0b3364d.jpg)
 
 I'm about to utter a sentence I predict few of you will see coming. We're experimenting with making phasing deciduous. What? Let me clarify. We're experimenting with making phasing things out deciduous. Again, what? Let me explain.
 
@@ -148,7 +148,7 @@ At first, they thought they couldn't bring it back, as it wasn't an evergreen or
 
 So that, in so many words, is why phasing (or, more accurately, phasing out) is back.
 
-![@ItsSamObbard](https://media.wizards.com/2020/images/daily/rt6zetzoKz.jpg)
+![@ItsSamObbard](https://i.ormos.uk/9d/73/9d73c170d45e2c278b4a1960cf4a8efdd056fb66dd92a0a7d4a5d007bcaeb1cc.jpg)
 
 ![Fiery Emancipation](https://media.wizards.com/2020/m21/en_cCCHNT2tb3.png)![Furnace of Rath](https://gatherer.wizards.com/Handlers/Image.ashx?multiverseid=4819&type=card)
 
@@ -158,11 +158,11 @@ Many years ago, I made the card [Furnace of Rath](https://web.archive.org/web/20
 
 I heard they were raining together, and the topic just came up.
 
-![@InfamousFridge](https://media.wizards.com/2020/images/daily/XPOOGoL6Bt.jpg)
+![@InfamousFridge](https://i.ormos.uk/1c/f7/1cf7e986053524e42a4c513481fb6a19f9f52f79702527155877886733e71c30.jpg)
 
 He was part of a cycle of monocolor legendary creatures tied thematically to Teferi. (That cycle is Mangara, Barrin, Kaervek, Subira, and Jolrael.) He's base black, so we felt okay printing him as a mono-black card. Note that this version doesn't mean the character isn't still black-red.
 
-![@Sheentaku](https://media.wizards.com/2020/images/daily/H8KHMEkc5p.jpg)
+![@Sheentaku](https://i.ormos.uk/ca/bc/cabc4154bd1da65c44381587e79aeebccd253bea080943843283bebfa4e7cb5f.jpg)
 
 Let's take a look at past core sets and see how many legendary creatures they had.
 
@@ -175,47 +175,47 @@ Let's take a look at past core sets and see how many legendary creatures they ha
 
 Okay, it's got two less than last year, but it's in a three-way tie for second for the most ever in a core set, so I don't think I'd say "so little." It also does have a rare cycle of legendary enchantments, although obviously those can't be commanders.
 
-![@NoCHillDC](https://media.wizards.com/2020/images/daily/NzR5ODhEmf.jpg)
+![@NoCHillDC](https://i.ormos.uk/8a/36/8a3681271427dda462a2444d5b353e3644a70dcfa79cf4352624e4d72a087c25.jpg)
 
 One of the challenges of continually making new Planeswalkers is making sure that we're not cutting too badly into the mechanical design space of an existing planeswalker card. Vivien and Garruk are a great example of this problem. How do we handle it? First off, caring about creatures is a pretty big area, especially in green, so the space to play in is larger than almost any other mechanical space. In other words, green can easily handle two green planeswalkers focused on creatures. Vivien, with her animal bow, is most often trying to find the exact right animal for the job. That's why she often impulses (looks at some number of cards off the top of the library) for creatures. It's also why, for example, her *Ikoria* planeswalker card lets you customize your token by choosing one of three keyword counters. Garruk, in contrast, makes big, dumb beasts that smash everything in their path. In other words, Vivien uses some subtlety while Garruk doesn't know what that word means. It's not a lot but allows each Planeswalker to have a slightly different feel.
 
-![@SedronF](https://media.wizards.com/2020/images/daily/QZct4ZhL5W.jpg)
+![@SedronF](https://i.ormos.uk/11/65/1165498d8c6b35655c6f9068e642374dc9cf26b5a382761a2a7e573c5a8c58c4.jpg)
 
 When prowess got demoted from evergreen status, we didn't just kick it out completely, we made it deciduous, meaning it's available to sets that need it, which includes core sets.
 
-![@Gavken](https://media.wizards.com/2020/images/daily/HtqVPvxFyA.jpg)
+![@Gavken](https://i.ormos.uk/53/2e/532e2c55940daa798b72daa479272d207417881518e7bc662d484acab81942d1.jpg)
 
 We considered all of them, but we had a new Planeswalker we'd designed, and this felt like the right place to debut him. It's often hard fitting new Planeswalkers that aren't part of the story into non-core premier sets. We do enjoy Elspeth, Teyo, and the Wanderer and will find other opportunities for them.
 
-![@ccantman](https://media.wizards.com/2020/images/daily/htr9DqJFCr.jpg)
+![@ccantman](https://i.ormos.uk/15/ad/15ad90aa4eec702772b692227a83cba524c31cdd8585c41d6eb240961d2f7484.jpg)
 
 Here's the division. If you're turning a creature into another creature and you don't know what you're going to get, that's now red. If you know what you're turning the creature into, that's blue. The [Polymorph](https://web.archive.org/web/20200629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=3353) ability (named after the card [Polymorph](https://web.archive.org/web/20200629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=3353) from *Mirage*) is mostly the former, so that's now a red ability.
 
-![@white_dye](https://media.wizards.com/2020/images/daily/KwmitJFVZU.jpg)
+![@white_dye](https://i.ormos.uk/1e/b8/1eb832682de6642640e893c2445345ef08e9f8d79d7ad29d78a4086605aadd7e.jpg)
 
 Here's my best guess at what happened. Green rare and mythic rare were probably pretty tight (R&D slang for "there are more cards than we can fit in the available slots"), so they moved the Hydra down to uncommon.
 
-![@kombo_karl](https://media.wizards.com/2020/images/daily/6IIR3Z1cWj.jpg)
+![@kombo_karl](https://i.ormos.uk/28/8e/288e508ce89d97483066042a2f254fdade1b8ff44c707702df96ab15fd0eca54.jpg)
 
 We will if I have anything to do with it.
 
-![@NylundBradley](https://media.wizards.com/2020/images/daily/aaZ3PmWgb9.jpg)
+![@NylundBradley](https://i.ormos.uk/51/40/514073f274c97c47248ddb9262408c8c09c20b6006af39095f44ef5c4b55d2f2.jpg)
 
 Milling was already essentially evergreen in that we do it in almost every set. All we did with the ability was give it a keyword action (aka name it). If history has anything to do with it, though, having a keyword tends to increase how much we use something.
 
-![@thepidude314](https://media.wizards.com/2020/images/daily/0fWs0ZfyZs.jpg)
+![@thepidude314](https://i.ormos.uk/5c/fe/5cfeb05c6d012af5c5d3be15b2bf56e8fcbacf774246c6ac4d88e6f563d80833.jpg)
 
 Ever since core sets returned with *Core Set 2019*, we ended the practice of bringing back a keyword. Both phasing and prowess did make the set, though.
 
-![@Rhythm2716](https://media.wizards.com/2020/images/daily/mob6GpMXFI.jpg)
+![@Rhythm2716](https://i.ormos.uk/3e/35/3e350bdfa28094b76b9187fc4b11a9a080afe474330ad56e1b2c0707cdba1d4f.jpg)
 
 The pendulum swings, but the center of the pendulum is meat and potatoes fantasy creatures. The fanciful Cats and Dogs of *Core Set 2021* is not a sign that you won't be seeing plenty of Goblins and Zombies in the future.
 
-![@CarnageAsada08](https://media.wizards.com/2020/images/daily/97tAMKycuO.jpg)
+![@CarnageAsada08](https://i.ormos.uk/87/83/87833f5e76aae9112e387ae8a56ba76ae598cd6f64918c33e76576b44053bd82.jpg)
 
 We've removed the restriction that white can't have 4-power creatures at common. This doesn't mean every set will have them, just that it's no longer off-limits. (For those not in the know, until very recently, R&D had an internal rule that said white couldn't have a 4-power creature at common.)
 
-![@Magical__Hacker](https://media.wizards.com/2020/images/daily/Tc84emBzRO.jpg)
+![@Magical__Hacker](https://i.ormos.uk/ed/94/ed94cb561fce77d5614114f1af2207b4a9ba88982e9571b8f610803036c5e90e.jpg)
 
 Because legendary creatures play such a central role in the Commander format, I think there's this misconception that all legendary creatures are designed specifically for Commander. There are many players who don't play Commander that also enjoy legendary creatures, and we have to design for them as well.
 

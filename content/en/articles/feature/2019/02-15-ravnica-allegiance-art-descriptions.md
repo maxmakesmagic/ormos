@@ -65,7 +65,7 @@ render_recovery: []
 
 # Bankrupt in Blood
 
-![](https://media.wizards.com/2019/images/daily/P1EtjP1nus.jpg)
+![](https://i.ormos.uk/5b/9b/5b9ba691d3c6da6b859f30cbdeb06760dffd4e8e195f59e221f6102ec559cdd4.jpg)
 
 [Bankrupt in Blood](https://web.archive.org/web/20190215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bankrupt+in+Blood) | Art by: [Seb McKinnon](https://web.archive.org/web/20190215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Seb%20McKinnon%22%5D)
 
@@ -81,7 +81,7 @@ render_recovery: []
 
 # Captive Audience
 
-![](https://media.wizards.com/2019/images/daily/7ffVNoR57j.jpg)
+![](https://i.ormos.uk/df/b9/dfb952a8c04883da9b9a764c19578da66ac017b60eb2e55ffe03bf1ac8b6d08b.jpg)
 
 [Captive Audience](https://web.archive.org/web/20190215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captive+Audience) | Art by: [Dmitry Burmak](https://web.archive.org/web/20190215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Dmitry%20Burmak%22%5D)
 
@@ -100,7 +100,7 @@ We do want to get an important gag in here: make sure one of the audiences is Fb
 
 # Clear the Mind
 
-![](https://media.wizards.com/2019/images/daily/xiVbutMOAg.jpg)
+![](https://i.ormos.uk/df/97/df977f75c4e62dc8bed4380312d2e0f80cf7680a0e45bc01650964c483c6e62b.jpg)
 
 [Clear the Mind](https://web.archive.org/web/20190215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clear+the+Mind) | Art by: [David Palumbo](https://web.archive.org/web/20190215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22David%20Palumbo%22%5D)
 
@@ -115,7 +115,7 @@ We do want to get an important gag in here: make sure one of the audiences is Fb
 
 # Cult Guildmage
 
-![](https://media.wizards.com/2019/images/daily/rtY26W21HB.jpg)
+![](https://i.ormos.uk/e1/47/e1474c004dc02f250af58984ea448be1745fe48be2ca0cd3f45a30e2c521cc88.jpg)
 
 [Cult Guildmage](https://web.archive.org/web/20190215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cult+Guildmage) | Art by: [Victor Adame Minguez](https://web.archive.org/web/20190215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Victor%20Adame%20Minguez%22%5D)
 
@@ -129,7 +129,7 @@ We do want to get an important gag in here: make sure one of the audiences is Fb
 
 # Gruul Guildgate
 
-![](https://media.wizards.com/2019/images/daily/t31sutM8UC.jpg)
+![](https://i.ormos.uk/85/a4/85a4a09bd8a2d99e7d88120e9005ec41b848a5d9671d8750be71d1421d00d5e9.jpg)
 
 [Gruul Guildgate](https://web.archive.org/web/20190215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=457394) | Art by: [Alexander Forssberg](https://web.archive.org/web/20190215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Alexander%20Forssberg%22%5D)
 
@@ -143,7 +143,7 @@ We do want to get an important gag in here: make sure one of the audiences is Fb
 
 # Kaya's Wrath
 
-![](https://media.wizards.com/2019/images/daily/ocTm91dPPl.jpg)
+![](https://i.ormos.uk/31/32/313274c34f34531070f206e2f0bfd3155c0c57d6dec85c5f9d1bef057eef2437.jpg)
 
 [Kaya's Wrath](https://web.archive.org/web/20190215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaya%27s+Wrath) | Art by: [Victor Adame Minguez](https://web.archive.org/web/20190215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Victor%20Adame%20Minguez%22%5D)
 

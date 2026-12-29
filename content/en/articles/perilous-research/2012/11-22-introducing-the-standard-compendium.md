@@ -118,7 +118,7 @@ Leaving no stone unturned, I will dissect every archetype you can expect to see 
 
 Before we get into the decklists, we should take a look at some Premier Event results from November 10 through 12 for a snapshot of the Standard metagame in its current form. Here's a breakdown of the decks that managed to Top 8 by archetype.
 
-![](http://media.wizards.com/images/magic/daily/pr/pr221_chart.jpg)  
+![](https://i.ormos.uk/c1/62/c1622219cc3d24e4b458be1e897d8ad2132bb28e85976769259160b0e161d5b7.jpg)
 
 Let's get into this!
 
@@ -1152,6 +1152,6 @@ Knowledge is Power!
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Top.jpg)
+![](https://i.ormos.uk/7b/a8/7ba8e27def8e622359160b196a7eb150b7c0445ebac192b4297895936d4745e8.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20121122000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/returntoravnica/productinfo)[![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20121122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;set=%5B%22Return%20to%20Ravnica%22%5D)
+[![](https://i.ormos.uk/4e/db/4edb5adbc1813e89efc1723d254f487220c70b1d0556c71934deebcbd51a7bab.jpg)](https://web.archive.org/web/20121122000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/returntoravnica/productinfo)[![](https://i.ormos.uk/c0/e4/c0e43759660621d7f8ee70ca40d6e96a07ffd5dfc2b12dff3c8b14ed7a33bb77.jpg)](https://web.archive.org/web/20121122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;set=%5B%22Return%20to%20Ravnica%22%5D)

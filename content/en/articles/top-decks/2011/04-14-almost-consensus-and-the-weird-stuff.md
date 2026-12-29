@@ -194,7 +194,7 @@ It's been a while since we could say something like this, but the Top 8 of [Gran
 > *   32 copies of Jace, the Mind Sculptor
 > *   32 copies of Preordain
 
-![](http://media.wizards.com/images/magic/daily/td/td138_jace.jpg) 
+![](https://i.ormos.uk/03/2c/032c96c6314f703389292098c7be16f318cd2be656f779919c2dcee3f243b2a5.jpg)
 
   
 
@@ -576,7 +576,7 @@ Mana Leak (a four-of in each and every one of the pre-*Mirrodin Besieged* blue-b
 
 But Jace, the Mind Sculptor? Nary a mention!
 
-![](http://media.wizards.com/images/magic/daily/td/td138_noJace.jpg) 
+![](https://i.ormos.uk/8e/6d/8e6d5bfc995a02669a6f6d4619e9fd8f276d13e50011b43bc5ef15305b6d4514.jpg)
 
   
 
@@ -598,7 +598,7 @@ Despite 32 Preordains and 32 big Jaces in a Grand Prix Top 8, many players don't
 
 Now speaking of White-Blue Control, remember how it was on-again, and off-again extinct? How we were all so shocked when Kyle Sanchez brought back Wall of Omens to take down the TCGPlayer.com event by disrupting Valakut with Spell Pierces, or how Kurt Speiss tried the first Contagion Clasp alongside Luminarch Ascension?
 
-![](http://media.wizards.com/images/magic/daily/td/td138_2Cards1.jpg) 
+![](https://i.ormos.uk/0d/fe/0dfef6c3b3258dc3e6d457dd39a7ed7d25ffd10cac923102cfbf44f2e566b9a3.jpg)
 
   
 
@@ -606,7 +606,7 @@ I thought it was great when Ben Stark, Tom Martell, and crew dominated [Pro Tour
 
 Caw-Blade is a "White-Blue Control" deck like Slivers is.
 
-![](http://media.wizards.com/images/magic/daily/td/td138_hawk.jpg) 
+![](https://i.ormos.uk/fe/0b/fe0b94df50f63b869c7ef0d3fae0a08c04b8b5eac9bd1086d31ea7a44024f35a.jpg)
 
   
 
@@ -622,7 +622,7 @@ Blue-Red-Green is a deck that could play with longtime darling Frost Titan or th
 
 A cool card that was played as either a two-of or three-of in all the RUG decks was Precursor Golem.
 
-![](http://media.wizards.com/images/magic/daily/td/td138_golem.jpg) 
+![](https://i.ormos.uk/86/ae/86ae86befdbfab518cfa485635fc35aab3eb339ae3ab6a4f3df104b17d484323.jpg)
 
   
 

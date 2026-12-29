@@ -77,7 +77,7 @@ render_recovery:
 ---
 I like to imagine that I'm an "Idea Guy." We all have that friend who always seems to have interesting ideas or inventions. She's the one who comes up with an interesting new way to do something or build something and you say to yourself, "Why didn't I think of that?"
 
-![](http://media.wizards.com/2014/images/cardart/cardart_firemindsforesight.jpg)
+![](https://i.ormos.uk/d4/7a/d47a298d82ac4300ad4c01988f019987676bc0a073bd1bff03cae0d13f6a0331.jpg)
 
 [Firemind's Foresight](https://web.archive.org/web/20140729000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firemind%27s+Foresight) | Art by [Dan Scott](https://web.archive.org/web/20140729000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Dan%20Scott%22%5D)
 
@@ -97,7 +97,7 @@ Winning Friends and Influencing People
 
 So this lack of interesting ideas makes new decks a painful proposition. I stare and stare at cards and get nowhere. I find that I need a kick-start from others to engage my brain. Where do I get that kick-start?
 
-![](http://media.wizards.com/2014/images/cardart/cardart_vorelofthehullclade.jpg)
+![](https://i.ormos.uk/ac/a1/aca1ba6839e0adbf88b3443b98493fd94b1be1ce0879832e0070f919cdbf63c3.jpg)
 
 [Vorel of the Hull Clade](https://web.archive.org/web/20140729000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vorel+of+the+Hull+Clade) | Art by [Mike Bierek](https://web.archive.org/web/20140729000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Mike%20Bierek%22%5D)
 

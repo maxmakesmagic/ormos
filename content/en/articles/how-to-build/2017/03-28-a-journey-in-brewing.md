@@ -91,7 +91,7 @@ Metagames are complex beasts that evolve in small and large movements. It's impo
 
 Looking at Standard, I saw this triangle:
 
-![](http://media.wizards.com/2017/images/daily/HB20170328_Meta.png)
+![](https://i.ormos.uk/69/f1/69f19f34b4f7f3541e081a14daf9399f1bcbad62c387f708a918e396ffc1e640.png)
 
 There are many other decks outside that triangle waiting to get in. Many of these decks are great and very, very close to being inside.
 

@@ -106,7 +106,7 @@ Your choice. Your fun. Your way.
 
 The next few months will be some of the biggest ever in Wizards of the Coast history, and we're sharing a season-long set of experiences you don't want to miss. It's the Summer of Legend, and it has something for everyone—and then *even more*.
 
-![Summer of Legend logo/calendar](https://media.wizards.com/2021/images/daily/2sdEdjwehdfD.jpg)
+![Summer of Legend logo/calendar](https://i.ormos.uk/6b/65/6b65926668c45420cc86fea0ac5f72fe4ad4bec33fc9447d3b5aa1aee0b74b99.jpg)
 
 From groundbreaking *Magic: The Gathering* and *MTG Arena* releases and more opportunities for loving your local game store to the launch of *DARK ALLIANCE* and beyond, there's never been a season quite like the Summer of Legend—all unfolding through the next three months.
 
@@ -118,7 +118,7 @@ The Summer of Legend begins now.
 
 You can't start a legend without an adventure, and you'll have plenty of opportunity to set out on one in the coming months.
 
-![Dark Alliance logo](https://media.wizards.com/2021/images/daily/en_3YDnweyed3.png)
+![Dark Alliance logo](https://i.ormos.uk/1e/bc/1ebcf29b624038d844b128ae766e0d608c57cad7a0686af879102e119046d88e.png)
 
 *DARK ALLIANCE* releases June 22, and you won't need to build your own character sheet to jump straight into the action. Pick your platform—PC, PlayStation®4, PlayStation®5, Xbox One Consoles, or Xbox Series X/S—then battle with real-time combat and dynamic co-op gameplay, pitting Drizzt Do'Urden and his legendary companions, Catti-brie, Bruenor, and Wulfgar, against some of the most iconic monsters from the world of *Dungeons & Dragons*.
 
@@ -130,7 +130,7 @@ There's plenty of *Magic* leading the way in the Summer of Legend, starting with
 
 ![MH2 Logo](https://i.ormos.uk/d0/ac/d0ac4982258bf5b9e7325c8470e4065323503dce41bd1bcf9213678c4213646d.png)
 
-![MH2 Set Symbol](https://media.wizards.com/2021/images/daily/en_8UUsheDysS.png)
+![MH2 Set Symbol](https://i.ormos.uk/4d/b3/4db33d61ba45be9ae93554f293e8d4d7eebd61ff31f0310b501f6de23094f7e4.png)
 
 [We told you](/en/articles/feature/2020/09-01-zendikar-debut-and-announcement-day-recap) our second direct-to-Modern release would be epic by including fan-favorite enemy fetch lands. They're here, included as rares ready for you to open, draft, and play when the set releases worldwide on June 18.
 
@@ -156,9 +156,9 @@ And, [as we shared earlier](/en/articles/feature/2021/03-18-strixhaven-school-of
 
 ![MH2 Collector Booster display](https://i.ormos.uk/3b/5c/3b5c4cbef5a845436b250bf65209a88b7217b62ad5402805889d93ac82a01ef0.png)
 
-![MH2 Bundle](https://media.wizards.com/2021/images/daily/en_38DnewuYYd.png)
+![MH2 Bundle](https://i.ormos.uk/ba/27/ba271b2d76877d9839be6c7ba4829a431d4d111da2296074eede8177bb1b1fcf.png)
 
-![MH2 Prerelease Pack](https://media.wizards.com/2021/images/daily/en_Juweb6EyuF.png)
+![MH2 Prerelease Pack](https://i.ormos.uk/ae/37/ae371ebd4901d391914976a39ebc90841c1b5995744f63b703ba33ea3ce149ae.png)
 
 Given a wider range of products, like our Standard set releases this year, you may be wondering if there are also special card frames and treatments as well. Short answer: yep!
 
@@ -206,11 +206,11 @@ Plus, for select sketch frame cards, instead of flavor text, we've taken lines f
 
 *Modern Horizons 2* is just the first of our Summer of Legend *Magic* releases. There's another which is a legendary achievement itself.
 
-![AFR logo](https://media.wizards.com/2021/images/daily/EN_A7sSweuDys.png)
+![AFR logo](https://i.ormos.uk/ce/b2/ceb248c534a9189451c3cf6f50b6c5dab8d5c96ce5619687d7b6249d0aa52751.png)
 
-![AFR set symbol](https://media.wizards.com/2021/images/daily/en_AHsye26D6s.png)
+![AFR set symbol](https://i.ormos.uk/ec/41/ec41556806a011635fd298b163cdcd7116d8099ed391cf90d5e27ca1e09d48d7.png)
 
-![AFR Draft Booster display key artwork](https://media.wizards.com/2021/images/daily/en_d2DywjdueD.png)
+![AFR Draft Booster display key artwork](https://i.ormos.uk/45/fb/45fbd266fa538a6247624c88555dd9225003c031ed92884d28d56bc798515e14.png)
 
 After celebrating a set that leans entirely into the very deepest ends of *Magic*, we'll finally enjoy a moment over 25 years in the making. *Adventures in the Forgotten Realms* is *Magic*'s take on the most popular *Dungeons & Dragons* setting, bringing the characters and experiences of the world's greatest roleplaying game to life in the world's greatest card game on *MTG Arena* July 8 and in local game stores worldwide on July 23.
 
@@ -250,15 +250,15 @@ While we're keeping the text a reward for the adventure of preview season, the a
 
 Let's take a quick look at some of the products where you'll find these treasures and monsters.
 
-![AFR Draft Booster display](https://media.wizards.com/2021/images/daily/en_jwu376dsdh.png)
+![AFR Draft Booster display](https://i.ormos.uk/26/17/2617ca95745f76f38001a4093702182dedabacfbc0246c94a936d4900691c56f.png)
 
-![AFR Set Booster display](https://media.wizards.com/2021/images/daily/en_827sdhwyDs.png)
+![AFR Set Booster display](https://i.ormos.uk/13/44/13442583c3341df338892f42e4b0922893284f863299ee123b2c58520e805e80.png)
 
-![AFR Collector Booster display](https://media.wizards.com/2021/images/daily/en_238sdsyweh.png)
+![AFR Collector Booster display](https://i.ormos.uk/0d/22/0d22510b81c30f7f6c0fa5091ef7f96cad2480f58e50a85ac6395b1eddb31d94.png)
 
-![AFR Bundle](https://media.wizards.com/2021/images/daily/en_weyDw38dsn.png)
+![AFR Bundle](https://i.ormos.uk/30/d8/30d8f692f5f05545d03d0d9dd6a9892c23318297c953c40e6c3385c51eeaed43.png)
 
-![AFR Prerelease Pack](https://media.wizards.com/2021/images/daily/en_msjWydhsje.png)
+![AFR Prerelease Pack](https://i.ormos.uk/17/73/1773ef6a17ca79ae71ead2fa95c48ee3498b7317f4490f6f2f4dc450cf4aef00.png)
 
 There is also a Theme Booster for each color—plus a sixth we're excited to share more about later.
 
@@ -275,7 +275,7 @@ We do have one more card to show you, though: our Buy-a-Box promotional card for
 
 There's much more in store for the cards of *Adventures in the Forgotten Realms*, but you'll have to wait until we kick off all the reveals—beginning June 29—to see even more.
 
-![Secret Lair general logo](https://media.wizards.com/2019/images/daily/V28pO3oDii.png)
+![Secret Lair general logo](https://i.ormos.uk/b2/45/b24598b4413c9e218becb4f4b446e5b92754c2ce10a463498e669bbbc403afcb.png)
 
 Between these two *Magic* releases, we have one more release—something exciting and different to enjoy from *Secret Lair*. You can expect more details on this treat soon, but rest assured, *Secret Lair*'s next superdrop will be totally refreshing!
 
@@ -311,7 +311,7 @@ We're already at work planning more legendary opportunities. You can expect more
 
 The Summer of Legend isn't only packed with tabletop experiences but goes beyond to your favorite mobile, tablet, and PC devices, too. Wherever you want to play, you can bring legendary experiences with you thanks to *Magic: The Gathering Arena*.
 
-![MTG Arena mobile now available graphic](https://media.wizards.com/2021/images/daily/uweh23nsnf.jpg)
+![MTG Arena mobile now available graphic](https://i.ormos.uk/9c/f1/9cf1685eff92dde9b81ebe3afbef37401ffacf9749cb648f5dd0489537bffa95.jpg)
 
 With so many new cards joining the format, the Summer of Legend will be Historic throughout thanks to Historic Anthology 5. Releasing on May 27, it adds 25 new cards to the Historic format—including some that are completely legendary.
 

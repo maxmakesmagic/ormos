@@ -87,7 +87,7 @@ If you see this, please, heed the call. The renegades need you, now more than ev
 
 Will you join us?
 
-![Art by Deruchenko Alexander](http://media.wizards.com/2016/images/daily/c4rd4r7_7s20YggPQI.jpg)
+![Art by Deruchenko Alexander](https://i.ormos.uk/29/42/2942137b596fe758211ec1b71f5e02a60b545d9d957604433980d33519357cc9.jpg)
 
 Art by [Deruchenko Alexander](https://web.archive.org/web/20170109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Deruchenko+Alexander%22%5d)
 
@@ -131,11 +131,11 @@ You're all set! Now it's time to actually go and open up some of those cards!
 
 When you head into the Prerelease and sit down to play, you'll be handed a deck box containing everything you need to build your deck. Take a look!
 
-![](http://media.wizards.com/2016/images/daily/aGkWFYOc1b.png)
+![](https://i.ormos.uk/b5/4d/b54d6983ba03760708343bcef9e3b844ce454a93f452293d26ab4af8e023796c.png)
 
 Everything you will be playing with comes right in the box—plus a lovely Spindown d20 you'll get to walk away with:
 
-![](http://media.wizards.com/2016/images/daily/WObPdSbiVF.png)
+![](https://i.ormos.uk/9c/bf/9cbf616f2df23e028a82a5b86d2cb01a2030165e6b9664456952c1f15b28fb0a.png)
 
 Now there's still one major element I haven't covered yet, which may actually be the most crucial: deck building! So prepare yourself, because it's time to...
 
@@ -179,7 +179,7 @@ A good "mana curve" of creatures is crucial to a successful Sealed Deck. You don
 *   5 mana: 3 creatures
 *   6+ mana: 1–2 creatures
 
-![](http://media.wizards.com/2016/images/daily/sealed-curve.png)
+![](https://i.ormos.uk/69/18/6918e7a212384a6bca350ea897f7a32c7bc390d4b65fbcf563bb12ecdb719127.png)
 
 That's far from hard and fast, but it's a good place to start. Cull your creatures down to these numbers by choosing your favorites.
 

@@ -68,7 +68,7 @@ archive_source:
   sha256: 9da008be6d257706343c9b08f49ef6ab44f5e06a96914066bc2678eeb323bde6
 render_recovery: []
 ---
-![](http://media.wizards.com/2017/images/daily/AKH_Sun_aD4Yf.png)
+![](https://i.ormos.uk/a9/76/a9769b631810ffaeb1684088851b409d3cbd7ea78b702770554639de8e1ec8b3.png)
 
 **Previous story**:[Renewal](/en/articles/magic-story/2017/02-02-renewal)
 
@@ -82,7 +82,7 @@ render_recovery: []
 
 *The wind carried on, oblivious to their presence.*
 
-![Art by Noah Bradley](http://media.wizards.com/2017/images/daily/c4rd4r7_b8FWB0ufsV.jpg)
+![Art by Noah Bradley](https://i.ormos.uk/a0/bb/a0bb42a2f35c3fc5ecfcc88c2fb4783f370e185cda259bc4092e9128e1b1372d.jpg)
 
 Art by [Noah Bradley](https://web.archive.org/web/20170329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Noah+Bradley%22%5d)
 
@@ -146,7 +146,7 @@ Man, who woulda guessed Amonkhet would be nothing but a giant pit of wasteland a
 
 Then again, I guess this *is* the home of a giant evil dragon who sends evil henchmen out to destroy all that's good on other worlds with their . . . evilness. So never mind. This place makes total sense.
 
-![Art by Volkan Baga](http://media.wizards.com/2017/images/daily/c4rd4r7_8B1bipyEYq.jpg)
+![Art by Volkan Baga](https://i.ormos.uk/df/21/df2152083ecdd20d425001302d5bcc2bbba5205ab5fc62f5fc105f48e6e5a5da.jpg)
 
 Art by [Volkan Baga](https://web.archive.org/web/20170329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Volkan+Baga%22%5d)
 
@@ -196,7 +196,7 @@ Visible even through the sandstorm, against the murky red-orange of the horizon,
 
 "Looks like we're definitely in the right place, at least," I offer.
 
-![Art by Noah Bradley](http://media.wizards.com/2017/images/daily/c4rd4r7_9gw4NKWrve.jpg)
+![Art by Noah Bradley](https://i.ormos.uk/9b/5a/9b5a73ea31815118b6dea29f303bcb5a0886a2c844cdaa4df8f195a7391c55ff.jpg)
 
 Art by [Noah Bradley](https://web.archive.org/web/20170329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Noah+Bradley%22%5d)
 
@@ -234,7 +234,7 @@ That's when the sand dune *came alive.*
 
 The first ones attacked Jace. Because that's the sort of luck that boy has. One moment, we were standing, waiting for Chandra and Nissa. The next, rotting hands burst forth from the sand, grabbed Jace by the legs, and pulled him under. Jace let out an undignified little yelp as he sank up to his waist. Only Beefslab's reflexes saved Jace as the larger man turned and grabbed Jace's arm with one hand, keeping him from slipping under. I let loose a barrage of necrotic energy, withering the already-desecrated limbs grasping at Jace into dust. Around my feet, the sand broiled as more hands reached up, grasping hungrily at the air. I stepped back, cloaking myself in an aura of decay that withered all flesh that came near me.
 
-![Art by Daarken](http://media.wizards.com/2017/images/daily/c4rd4r7_tUHkp0KxH0.jpg)
+![Art by Daarken](https://i.ormos.uk/21/60/2160d38fce0547b933e4fc492690d842510d378e958861a3fc26aeb234cf3ff2.jpg)
 
 Art by [Daarken](https://web.archive.org/web/20170329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daarken%22%5d)
 
@@ -268,7 +268,7 @@ I turned my attention back toward the hordes pressing in against Chandra and Nis
 
 "*Flee.*"
 
-![Art by Kieran Yanner](http://media.wizards.com/2017/images/daily/c4rd4r7_n4izAnle2Q.jpg)
+![Art by Kieran Yanner](https://i.ormos.uk/5c/90/5c908843afd6c28cb1502b706ef5914eeb25ad605e5181fac70edeb616f9d54a.jpg)
 
 Art by [Kieran Yanner](https://web.archive.org/web/20170329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kieran+Yanner%22%5d)
 
@@ -326,7 +326,7 @@ Nissa's yell yanked me out of my thoughts and back to the battlefield below.
 
 "SAND WURM!"
 
-![Art by Steve Belledin](http://media.wizards.com/2017/images/daily/c4rd4r7_bsT2xtSxIm.jpg)
+![Art by Steve Belledin](https://i.ormos.uk/5b/b3/5bb39cbefae5adce395ecb269becd7b931c3a89df0e5c6e7cf482285ea214956.jpg)
 
 Art by [Steve Belledin](https://web.archive.org/web/20170329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Steven%20Belledin%22%5D)
 
@@ -354,7 +354,7 @@ HOLY FIERY RIVERS OF REGATHA WHAT IN THE WORLD IS THAT THING AND DID IT JUST EAT
 
 Endless teeth. Hands that ended in talon-like claws. The press of putrid flesh all around me. I strained to bring my sural to bear, but the sheer number of them held me down. My defenses shimmered, the familiar golden glow dancing before my eyes as they chewed and grasped, pressing my face into the sand and tearing at my limbs, trying to rip me asunder.
 
-![Art by Seb McKinnon](http://media.wizards.com/2017/images/daily/c4rd4r7_tZW3PFuQgz.jpg)
+![Art by Seb McKinnon](https://i.ormos.uk/77/19/7719d2ed8297c02d655337135aad6aeb715e3a224ef7436a70646902e3ccaa39.jpg)
 
 Art by [Seb McKinnon](https://web.archive.org/web/20170329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Seb+McKinnon%22%5d)
 
@@ -380,7 +380,7 @@ Nicol Bolas's realm held far more horrors than we could have imagined.
 
 .
 
-![Art by Slawomir Maniak](http://media.wizards.com/2017/images/daily/c4rd4r7_pTiNlDVXTS.jpg)
+![Art by Slawomir Maniak](https://i.ormos.uk/37/f6/37f6748621cceceed07813be6a06ee3ca66190d66a7a4a79f0f5d472eaf7792c.jpg)
 
 Art by [Slawomir Maniak](https://web.archive.org/web/20170329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Slawomir+Maniak%22%5d)
 
@@ -396,7 +396,7 @@ I nearly jump out of my skin as I turn and see a behemoth of a blue, glowing sco
 
 I see Gideon and Nissa racing toward us, with Gideon waving his sural and yelling, trying to draw the attention of the wurms. The two remaining (wait, four, when did two more show up?!) turn and wind their way with unexpected speed toward Gideon, the sound of scales on sand cutting across the dry, dead air. My eyes follow one of them and I pull free of Jace's hand to sprint after the wurm. I throw twin bolts of fire at it, and they glance harmlessly off its body, but it peels off from the others to circle back toward me. Behind me Jace is yelling something probably dumb. I clench my fists, focusing points of white hot flame between my fingers.
 
-![Art by Slawomir Maniak](http://media.wizards.com/2017/images/daily/c4rd4r7_WegnP0IDd2.jpg)
+![Art by Slawomir Maniak](https://i.ormos.uk/0f/75/0f751c1f08a36390a70c7210256cf784c825feb833d26fe9bb6a868f262dd3d5.jpg)
 
 Art by [Slawomir Maniak](https://web.archive.org/web/20170329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Slawomir+Maniak%22%5d)
 
@@ -452,7 +452,7 @@ That's when I noticed the wurm behind Jace stirring.
 
 I felt it before I understood what it was—a sudden shift in the air, like the quiet pressure right before the bursting of a rainstorm. Only this shift was a magical one, a surge in ethereal tensions, a pull on the pulse and shadow of the world's leylines. Some power—ancient, deep to this world—stirred. I slowed in my running, distracted and curious, looking around for what changed. Gideon's shouts of alarm drew my attention back to Jace, and that's when I finally noticed, too late.
 
-![Art by Jose Cabrera](http://media.wizards.com/2017/images/daily/c4rd4r7_gvHRsZRnRk.jpg)
+![Art by Jose Cabrera](https://i.ormos.uk/db/b6/dbb6ac84211a4a47551193a80ea1858f02f926996d208124270d8866782a2a98.jpg)
 
 Art by [Jose Cabrera](https://web.archive.org/web/20170329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jose+Cabrera%22%5d)
 
@@ -494,7 +494,7 @@ A massive arrow, blazing with burning white light, pierced the wurm that loomed 
 
 The remaining wurms, both undead and living, roared and began to flee. The one that held Nissa left her unconscious form unceremoniously behind, and I ran to her. Before I even reached her, a giant blur of gold and red charged across the sands, moving with such speed and zeal that I could barely follow its movements. Only when it caught up to the wurms did I see its form.
 
-![Art by Chase Stone](http://media.wizards.com/2017/images/daily/id1a1QUl9s.jpg)
+![Art by Chase Stone](https://i.ormos.uk/54/78/547824d78032ada82f50affd02f8f5afb7486b716a1649c3b11c77e7b79aaae0.jpg)
 
 Art by [Chase Stone](https://web.archive.org/web/20170329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase+Stone%22%5d)
 
@@ -532,7 +532,7 @@ And I needed to know.
 
 When we had rested best we could, we gathered ourselves and continued our march toward the horns, alert and on guard. We encountered a few more marauding undead, but Liliana turned those aside with ease. Wild beasts and hyenas largely fled before us, or did so when encouraged by Chandra's flames. Soon, we walked up the ridge where I had seen Her disappear. And when we reached the top, we all gasped.
 
-![Art by Jonas De Ro](http://media.wizards.com/2017/images/daily/c4rd4r7_tJTFWdgbnP.jpg)
+![Art by Jonas De Ro](https://i.ormos.uk/e8/da/e8da81b045a84b6bd02c2afbb0cd9e6fcdefcd9817e214270952da51fe19a7d1.jpg)
 
 Art by [Jonas De Ro](https://web.archive.org/web/20170329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jonas+De+Ro%22%5d)
 
@@ -562,7 +562,7 @@ We all followed behind, minds abuzz with more questions than answers.
 
 *The wind carried on, oblivious to all that came before.*
 
-![Art by Min Yum](http://media.wizards.com/2017/images/daily/c4rd4r7_AgIDafCeCb.jpg)
+![Art by Min Yum](https://i.ormos.uk/b8/09/b8099deb1ad152b7b71e911bfea0db464efdd519522501eaf869a6b45c2497eb.jpg)
 
 Art by [Min Yum](https://web.archive.org/web/20170329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Min+Yum%22%5d)
 

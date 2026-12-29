@@ -65,7 +65,7 @@ A little over two weeks ago, Tulio Jaudy was set and ready to attend Pro Tour Jo
 
 "I suppose this will do, too," he joked on his way to his Top 4 draft table. Here alongside his teammates Carlos dos Santos Esteves, better known as \_batutinha, the **Magic Online** end-boss, and Guilherme Merjan, Jaudy has a chance to just flat-out win an invite to Portland. Still, there is one more team to defeat if he and his teammates are going to grab their invitations, and they are also quite skilled players. Lucas Esper Berthoud, Paulo Ricardo Cortez, and Walter Perez are three old-school Brazilian **Magic** players with Pro Tour experience, and we've seen just how good some of the old guard can be in team events. Think Hron/Hayne/Hoaen and Longo/Phillipps/Berger. It's going to be a tough road, and it all begins with a successful three-on-three draft. 
 
-![](http://media.wizards.com/events/2014/gpsao14/t4_draft.jpg)
+![](https://i.ormos.uk/29/03/290361bc0424ebc6e9a748c9ea9164a0c72a12df4dd30e389d731ff0826125de.jpg)
 
  *Both teams would love the qualification for Pro Tour **Magic** 2014, but only one will come away with it.* 
 
@@ -79,7 +79,7 @@ After a reasonable first pack, his second pack offered a good amount of support 
 
 One thing that he was noticeably missing, however, were enough bodies to support his creature enhancers. As great as [Fearsome Temper](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fearsome+Temper) is, it's pretty terrible if it's rotting in hand because of a lack of creatures. While Jaudy looked to remedy this hole in his deck in the third pack, the gods of *Theros* apparently had other ideas. His open in the final pack was one of the most abysmal packs I've ever seen for a Red/Green drafter. That said, it was an incredible pack for a Black/Blue drafter. [Lash of the Whip](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lash+of+the+Whip), [Omenspeaker](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omenspeaker), [Shipwreck Singer](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shipwreck+Singer), [Erebos's Emissary](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erebos%27s+Emissary), and the powerful [Prognostic Sphinx](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prognostic+Sphinx) all make fantastic additions to a good Black/Blue control deck. Unfortunately for Jaudy, the options for Green/Red were hilariously limited. He ended up with a [Portent of Betrayal](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Portent+of+Betrayal) out of the pack, which isn't that bad in his aggressive deck, but it's still nowhere near as good as the other cards in his pack. 
 
-![](http://media.wizards.com/events/2014/gpsao14/t4_sphinx.jpg)
+![](https://i.ormos.uk/ba/48/ba48f5b0da5bfc30f37c1ae0c5e5ca6115c6b87c83e2679f6680f639187d504b.jpg)
 
  *Why couldn't you be a [Stormbreath Dragon](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon)?* 
 
@@ -99,7 +99,7 @@ After looking over his team's deck, though, he felt a little better about their 
 
 "They can carry me," he laughed.
 
-![](http://media.wizards.com/events/2014/gpsao14/t4_build.jpg)
+![](https://i.ormos.uk/d4/89/d4897295ff90572174ee7ebb98a23147059e8aaa542074a5116ecb6a25723967.jpg)
 
  *Seeing his teammates decks definitely brought a bit of a smile to Jaudy's face.* 
 

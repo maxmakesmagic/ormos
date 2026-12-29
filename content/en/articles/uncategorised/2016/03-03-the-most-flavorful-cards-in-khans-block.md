@@ -126,7 +126,7 @@ One of my favorite *Magic* community moments of all time happened last winter, d
 
 If you attended [Grand Prix Toronto](/en/articles/event-coverage/undated/grand-prix-toronto-2015) last year, you might have run into a familiar Planeswalker meditating on the convention hall floor:
 
-![](http://media.wizards.com/2016/images/daily/WtP20160303_Narset.jpg)
+![](https://i.ormos.uk/9e/8e/9e8eaad9061198bedcdc504acbeb4d9b6e872cf6e5c0ab6085215245a4cd45db.jpg)
 
 This is Erin Adams, and I was able to catch up with her a little bit later so we could talk about her experience cosplaying Tarkir's most enlightened master.
 

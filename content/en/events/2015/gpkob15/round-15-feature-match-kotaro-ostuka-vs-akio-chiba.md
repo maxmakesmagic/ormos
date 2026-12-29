@@ -64,14 +64,14 @@ Ostuka's first two plays were countered by Chiba; [Nantuko Husk](https://web.arc
 
 Without a lot of early action Chiba pulled ahead with a sixth turn [Silumgar, the Drifting Death](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%2C+the+Drifting+Death).
 
-![](http://media.wizards.com/2015/events/gpkob15/R15_chiba.jpg)  
+![](https://i.ormos.uk/66/b5/66b5d5a6c9c12faf2223f6d87648af270864a78deffd126aa0329d99a155f822.jpg)\
 *Akio Chiba*
 
 From there Ostuka attempted to get some card advantage by playing two copies of of [Grim Haruspex](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Haruspex). Silumgar continued to attack Ostuka before he was eventually able to mount an army and force a standstill.
 
 Eventually, Ostuka attacked with his army and Chiba blocked with his Silumgar and used [Utter End](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Utter+End) and [Foul-Tongue Invocation](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foul-Tongue+Invocation) to remove Ostuka's creatures.
 
-![](http://media.wizards.com/2015/events/gpkob15/R15_chiba_ohtsuka.jpg)  
+![](https://i.ormos.uk/71/47/7147969b8d1864d8b8a66d49a402c9b39984b934250afb74f8bdd8fd8e611cd9.jpg)\
 *Akio Chiba (left) and Kotaro Ostuka (right)*
 
 At the beginning of Chiba's following turn, Ostuka cast [Rally the Ancestors](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Ancestors) for 5, but Chiba had been holding a hand full of countermagic and used a [Clash of Wills](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clash+of+Wills) to counter the instant. From there he cast [Dragonlord Ojutai](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai). Ostuka conceded a turn later.
@@ -86,7 +86,7 @@ Chiba was stuck between a rock and a hard place. He wanted to come up with answe
 
 Again the game stalled out with a Husk on Ostuka's side and a transformed Jace on Chiba's side. A few turns later, Chiba went for the combo kill: he attacked with Husk and attempted to cast [Rally the Ancestors](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Ancestors). Chiba had [Clash of Wills](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clash+of+Wills), but he fell to 3 from Ostuka's Husk.
 
-![](http://media.wizards.com/2015/events/gpkob15/R15_ohtsuka.jpg)  
+![](https://i.ormos.uk/0e/76/0e76a2e76cf52819a9a1a99a3c4379f2f4b6de9371d44a5fe22bda5af0860714.jpg)\
 *Kotaro Ostuka*
 
 Chiba removed the insect with an [Ultimate Price](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ultimate+Price) and looked poised to win the game with a hand full of countermagic when time in the round was called. With Ostuka unable to close the game out the match ended with a 1-0-1 victory for Chiba.

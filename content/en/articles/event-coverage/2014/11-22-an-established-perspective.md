@@ -54,7 +54,7 @@ render_recovery: []
 ---
 At this point, we've had well over a month to draft and play Sealed Deck with *Khans of Tarkir*. I sat down with some players that have a ton of experience playing or watching the new Limited format at every level of competition. I asked them about card power levels and their own personal preferences in an effort to better understand the pick orders of the new Limited format. Here's what they had to say:
 
-![](http://media.wizards.com/2014/events/gpott14/GPOmackl.JPG)
+![](https://i.ormos.uk/99/6c/996cbf20b2b9ba0addab2b74aa1944729eb5838c0bee0cc3a2481420a9a85b8d.jpg)
 
 *Valentin Mackl*
 
@@ -94,7 +94,7 @@ At this point, we've had well over a month to draft and play Sealed Deck with *K
 
 "Raiders' Spoils"
 
-![](http://media.wizards.com/2014/events/gpott14/GPOTurtenwald.JPG)
+![](https://i.ormos.uk/9f/04/9f04c5230a7904ba7a82d25773a6a2f31cb3d1ceb88068d7b6819a899768386c.jpg)
 
 *Owen Turtenwald*
 
@@ -134,7 +134,7 @@ At this point, we've had well over a month to draft and play Sealed Deck with *K
 
 "[Mardu Roughrider](https://web.archive.org/web/20141122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Roughrider)"
 
-![](http://media.wizards.com/2014/events/gpott14/GPOSutcliffe.JPG)
+![](https://i.ormos.uk/b9/dd/b9dd30f05bda8b087676ee3a853c7a817a19c37127d0b3e2ef4162e30c3eccc6.jpg)
 
 *Marshall Sutcliffe*
 
@@ -174,7 +174,7 @@ At this point, we've had well over a month to draft and play Sealed Deck with *K
 
 "[Ponyback Brigade](https://web.archive.org/web/20141122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponyback+Brigade)"
 
-![](http://media.wizards.com/2014/events/gpott14/GPOOLIVER.JPG)
+![](https://i.ormos.uk/7e/f0/7ef0639dda88bdccf1a623c73d9239c4093bfd2444484309c246007b08766a14.jpg)
 
 *Neal Oliver*
 

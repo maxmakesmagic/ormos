@@ -74,7 +74,7 @@ Cuneo led off with an early Wandering Champion, but Watanabe’s plentiful remov
 
 [Tormenting Voice](https://web.archive.org/web/20150316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormenting+Voice) into [Suspension Field](https://web.archive.org/web/20150316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suspension+Field) handled Daghatar, leading to a face-off between [Highspire Mantis](https://web.archive.org/web/20150316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Highspire+Mantis) on each side. After combat, Cuneo used [Howl of the Horde](https://web.archive.org/web/20150316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howl+of+the+Horde) to magnify the effect of [Tormenting Voice](https://web.archive.org/web/20150316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormenting+Voice) and drew six cards, stocking his hand fully.
 
-![](http://media.wizards.com/2015/events/gpcle15/gpcleveland-2015-qf-cuneo.jpg)  
+![](https://i.ormos.uk/9f/e9/9fe99335c05e407b305320e2d3d9f2a254bdc1d4b65bc0800545b67f206528a9.jpg)\
 *Andrew Cuneo’s [Howl of the Horde](https://web.archive.org/web/20150316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howl+of+the+Horde) drew more than enough cards to handle Yuuya Watanabe’s wide army.*
 
 Watanabe was being buried in card advantage.
@@ -85,7 +85,7 @@ The second game was a similar race, with Cuneo angling to push his [Wandering Ch
 
 However, Cuneo’s morph was [Watcher of the Roost](https://web.archive.org/web/20150316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watcher+of+the+Roost) after Jeskai Charm, giving Cuneo plenty of life to outrace Watanabe. With a Ponyback Brigade, Watanabe presented a wide army but Cuneo’s 3/3 [Warden of the Eye](https://web.archive.org/web/20150316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+Eye) returned [Jeskai Charm](https://web.archive.org/web/20150316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Charm) for another round.
 
-![](http://media.wizards.com/2015/events/gpcle15/gpcleveland-2015-qf-watanabe.jpg)  
+![](https://i.ormos.uk/40/58/4058b66742fec46568ca2898e0c66e91f77e2aec8401dee23599251a8b23f14f.jpg)\
 *Yuuya Watanabe sat under the threat of [Jeskai Charm](https://web.archive.org/web/20150316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Charm) the entire second game.*
 
 Take up Arms and a second [Ponyback Brigade](https://web.archive.org/web/20150316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponyback+Brigade) put a ton of creatures into play for Watanabe, who now had enough to bash through despite the attrition. A second [Mardu Hordechief](https://web.archive.org/web/20150316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Hordechief) joined Watanabe’s side as Cuneo continued to hold back the Jeskai Charm: It’s life gain was the critical edge Cuneo needed to ensure the race stayed favorable for him.

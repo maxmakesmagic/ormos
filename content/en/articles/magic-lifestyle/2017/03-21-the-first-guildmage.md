@@ -66,9 +66,9 @@ For Jeff Zandi, it was the beginning.
 
 The year was 1996, and the Pro Tour was in its infancy. So new, in fact, that one of the ways to play in the first Pro Tour was simply to respond to a postcard ([Black Lotus](https://web.archive.org/web/20170321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) art, of course) from Wizards of the Coast that gave a number to call at Wizards headquarters. A lucky few who called the line would be awarded an invitation.
 
-![](http://media.wizards.com/2017/images/daily/ML20170321_front.jpg)
+![](https://i.ormos.uk/7d/6a/7d6ae3f2bf5b9e440f6baf68724a40c2b0a3780aa664a878fe0c74aa562aae6c.jpg)
 
-![](http://media.wizards.com/2017/images/daily/ML20170321_back.jpg)
+![](https://i.ormos.uk/a2/88/a2886d2e534665349d01f937d40a8446035b1c9e044d56e07a17d52fe3296fc0.jpg)
 
 Like many at the time, Zandi spammed the phone lines as well as he could, but to no luck. However, one player from Zandi's hometown of Dallas, Texas, *did* get through—and was subsequently able to participate in what is affectionately remembered simply as "Pro Tour One."
 
@@ -88,7 +88,7 @@ In an age of super teams and sponsorships and e-sports, the Guildmages still put
 
 And there's no lack of star power. David Williams, a Pro Tour Top 8 competitor and well-known *Magic* personality, was one of the first players to join the team after the original eight. Neil Reeves, a two-time Pro Tour Top 8 competitor and once considered among the best Limited players in the world, hails from the Guildmages. The third member of the Texas Guildmages' "Mount Rushmore," as Zandi termed it, is Hunter Burton, who was once ranked No. 1 in the world. Burton made the Top 8 of Pro Tour Austin in 2009, where he lost [in a memorable match](/en/events/2009/ptaus09/pro-touraustin-semifinals-slinging-in-the-rain) against eventual Champion and Hall of Famer Brian Kibler.
 
-![The original Texas Guildmages](http://media.wizards.com/2017/images/daily/ML20170321_guildmages.jpg)
+![The original Texas Guildmages](https://i.ormos.uk/81/54/81541cb95896db30c712b8371d12d3a7221e56be8d7338c226ca83245e898f55.jpg)
 
 *The original Texas Guildmages at Pro Tour Dallas in 1996. From left, James Murphy, Minh Huynh, James Stroud, Cortney Cunningham, Scot Martin, James Jenkins, Andrew Finch (a guest), and Jason Page. (Photograph by Jeff Zandi.)*
 
@@ -98,7 +98,7 @@ Zandi is woven into the fabric of *Magic* history, and he loves nothing more tha
 
 He manages what is possibly the most extensive memorabilia bulletin board this side of Renton. All the Top 8 pins ever awarded to Guildmages, Burton's Level 4 Pro Player's Club pin, the famous [Black Lotus](https://web.archive.org/web/20170321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) postcard, his original DCI card, a pamphlet from Pro Tour Mainz in 1997, even a piece of the floor from Grand Prix Dallas in 2000 after water damage affected the event. It's a walk through 25 years of *Magic* history on one wall.
 
-![](http://media.wizards.com/2017/images/daily/ML20170321_BB.jpg)
+![](https://i.ormos.uk/a6/80/a6809ba766a873b57565559f98ba856a143d80b59b8f433d3edecd84fef0312f.jpg)
 
 And he's given back to the community at every opportunity. Nothing [illustrates this better than the Hunter Burton Memorial Open](/en/articles/magic-lifestyle/2016/04-11-more-than-a-memory), a charity tournament that Burton's parents turned to Zandi to help them put on to raise suicide awareness since Burton's death in 2013. The tournament has grown year after year, and Zandi is at the heart of those efforts.
 
@@ -116,6 +116,6 @@ The secret to success for the Guildmages is easy to spot—it's the enduring det
 
 For the *Magic* community Zandi has devoted his life to, it's added up to plenty.
 
-![Jeff Zandi](http://media.wizards.com/2017/images/daily/ML20170321_Zandi.jpg)
+![Jeff Zandi](https://i.ormos.uk/ad/40/ad4064e06c29f5bf5f33d95e9dd2477f0fd4a49ced774fa672800800fe87af49.jpg)
 
 *Jeff Zandi*

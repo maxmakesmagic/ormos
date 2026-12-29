@@ -71,11 +71,11 @@ With a new card set on the horizon, we've brought back Jay Parker, *MTG Arena*'s
 
 Okay, so how exciting can a core set be? It's about the basics, the fundamentals, and ensuring that *Magic* is fun and accessible to everyone. Also the return of scry lands, Leylines, a new cycle of legendary wedge creatures, one ferocious pup, a really big hammer, and *three Chandras* (well, there's also the Planeswalker Decks, so make that *four* Chandras*)*. If you haven't checked out the [*Core Set 2020* Card Image Gallery](/en/articles/card-image-gallery/2019/06-25-core-set-2020), we highly recommend doing so—because there's a lot this set has to offer.
 
-![](https://media.wizards.com/2019/images/daily/MD20190627_Kykar.gif)
+![](https://i.ormos.uk/8d/8b/8d8b2e30d41d846406620f854db2c52db40cbdac45cb41f0755fbc8f4ab8d125.gif)
 
 And while you may have seen some of these cards, mechanics, and keywords before, their return to Standard means that starting next week, you'll be able to play with them on *MTG Arena*.
 
-![](https://media.wizards.com/2019/images/daily/MD20190627_Scry.jpg)
+![](https://i.ormos.uk/81/b2/81b2b83f1761f844dc1a7c9bd8034bdd115f77fa7d5fb5f52af5c6ad802fe1e2.jpg)
 
 Are you excited? Because we're excited.
 
@@ -106,13 +106,13 @@ As always, we'll be keeping an eye on things (specifically, match waiting times 
 
 Back in February, we introduced a revamped tutorial and on-boarding system for players new to *Magic: The Gathering Arena*, generally referred to as the "New Player Experience" (or NPE for short). This new system changed the way players unlocked decks and rewards, adding more autonomy to their choices as well as a more interesting way for players to learn the basics of *Magic: The Gathering Arena*. We received a lot of positive feedback with the new system, so we decided to expand it beyond something just for new players. With *Core Set 2020*, we're introducing a Set Mastery system to help players explore the latest card set release—and earn more rewards in the process.
 
-![](https://media.wizards.com/2019/images/daily/MD20190627_Mastery.jpg)
+![](https://i.ormos.uk/81/99/81992b774ab60b6d0ec4f1f4cb0eca2b9d9dfcfc67c32ad376dabba21175cb46.jpg)
 
 All players will gain access to the standard Set Mastery system, with the Mastery Tree and reward track (which will replace the Weekly Win rewards). Each Set Mastery will be available once a new set is released on *MTG Arena*, and players will have access to it until the next set releases. Using *Core Set 2020* as an example, players will have access to the M20 Set Mastery starting on July 2 and will be able to earn rewards from the Core Set Mastery until the release of our fall set.
 
 Okay, so where does the cat come in?
 
-![](https://media.wizards.com/2019/images/daily/MD20190627_Cat.gif)
+![](https://i.ormos.uk/d0/f1/d0f1a4279738e4dd113b4df185024378ff738898b83ac19735801efb75fef38f.gif)
 
 Players looking to earn even more rewards can do so by purchasing a Mastery Pass, which expands the number and types of items players can receive by playing. In addition to more booster packs, the Mastery Pass adds gold, gems, individual card rewards, card sleeves, and, yes, an Elemental Cat companion to your rewards. Your new feline friend will celebrate your victories, comfort you in defeat, and . . . yep, cough up fur balls (or are they fire balls?). Players who purchase the Mastery Pass will gain access to the Elemental Cat and it's five color options immediately (yes, it's WUBRG; yes, we checked), and as you increase your Set Mastery, you will unlock additional upgrades for your cat companion.
 
@@ -124,7 +124,7 @@ Lastly, a general reminder that with the release of *Core Set 2020*, the mulliga
 
 For those of you who participated in our *War of the Spark* Chronicles events, you may have already tried out these new rules as part of [our technical test](https://forums.mtgarena.com/forums/threads/56520) earlier this month. A big thank you to everyone who participated, since your feedback and reports allowed us to fix some bugs and improve the user experience. You'll be seeing the new mulligan rules across all formats and events in *MTG Arena* starting on July 2!
 
-![](https://media.wizards.com/2019/images/daily/MD20190627_Mull.jpg)
+![](https://i.ormos.uk/d5/ba/d5baa1dc293da5cd98aeaa7cbd6566d9897f246d8fcd473ceb406f4fc91db411.jpg)
 
 # The Road to Rotation
 

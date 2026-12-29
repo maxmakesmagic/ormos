@@ -84,7 +84,7 @@ The Mono-Blue Tempo deck Burchett piloted was capable of explosive starts, but e
 
 But although Ikawa's deck would undoubtedly own the late game, he had to get there first. And while Burchett's start may have been slow, that only meant they had plenty of countermagic when a creature finally did stick. That's exactly what happened on the next turn, as [Spell Pierce](https://web.archive.org/web/20190225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Pierce) and then [Negate](https://web.archive.org/web/20190225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) protected a [Pteramander](https://web.archive.org/web/20190225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pteramander) that soon picked up a [Curious Obsession](https://web.archive.org/web/20190225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curious+Obsession).
 
-![](http://media.wizards.com/2019/events/2019MC1/2019MC1_Finals_1.jpg)  
+![](https://i.ormos.uk/8a/c9/8ac994091c3826935a0078ec31885030be736c988eeb76cf6ed252d75896dd73.jpg)\
 *Autumn Burchett piloted Mono-Blue Tempo all the way to the finals.*
 
 Ikawa tried to fight back with [Thought Erasure](https://web.archive.org/web/20190225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Erasure) to clear the way, but when he saw Burchett's hand of [Tempest Djinn](https://web.archive.org/web/20190225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempest+Djinn), [Spell Pierce](https://web.archive.org/web/20190225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Pierce), and a pair of [Wizard's Retort](https://web.archive.org/web/20190225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wizard%27s+Retort)s, all he could do was laugh as he realized just how far behind he had fallen in the game.
@@ -103,7 +103,7 @@ But it's never easy at this level, and Burchett roared back immediately, landing
 
 All the while, Burchett played to hold up the most interaction possible, and [Thought Erasure](https://web.archive.org/web/20190225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Erasure) from Ikawa revealed a hand of even more countermagic for Burchett. Unfortunately for them, that countermagic came in the form of [Essence Capture](https://web.archive.org/web/20190225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Capture), which couldn't protect the Trickster from a third [Mortify](https://web.archive.org/web/20190225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortify).
 
-![](http://media.wizards.com/2019/events/2019MC1/2019MC1_Finals_2.jpg)  
+![](https://i.ormos.uk/06/95/0695a8b105b002aa923fdd63bda7be9fb0061f41f33d4db8d20d8169bcf4e9db.jpg)\
 *Yoshihiko Ikawa fought hard to even the series at 1-1.*
 
 With both boards now empty, it was a race to find board presence—and actually resolve it. Burchett did so first, with a lowly [Mist-Cloaked Herald](https://web.archive.org/web/20190225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mist-Cloaked+Herald) surviving to attack and fuel [Chart a Course](https://web.archive.org/web/20190225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chart+a+Course). Ikawa was down to 6 life; he needed a big turn and he needed it now. He led with a decoy spell, hoping to bait a counter from Burchett. That's exactly what happened, as they countered it and possibility opened the door for Ikawa to resolve the spell he really wanted: [The Eldest Reborn](https://web.archive.org/web/20190225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Eldest+Reborn) he tapped out for.
@@ -126,5 +126,5 @@ For viewers, the Mythic Championship ends with the final game. But for winners, 
 
 **Congratulations to Autumn Burchett, 2019 Mythic Championship I Champion!**
 
-![](http://media.wizards.com/2019/events/2019MC1/2019MC1_Trophy.jpg)  
+![](https://i.ormos.uk/fd/b9/fdb94922a40ab017fa967f6b1ef30ff95d1714557fb7bf27eda81bb025362372.jpg)\
 *Autumn Burchett*

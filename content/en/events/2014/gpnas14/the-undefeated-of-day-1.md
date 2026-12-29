@@ -70,7 +70,7 @@ Martell and Gregath clashed in a Mardu mirror. In two quick games, Martell took 
 
 In the middle seats, Damo da Rosa and Boccio had longer games. The Brazilian Hall of Famer had planted a Jeskai deck, but it bore no fruit against Boccio's Temur deck: In two games Boccio outmaneuvered the all star, using a [Barrage of Boulders](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barrage+of+Boulders) to pummel the smaller creatures Damo da Rosa had cast to claim the win. 
 
-![](http://media.wizards.com/2014/events/gpnas14/boccio_team1.jpg)
+![](https://i.ormos.uk/9c/1c/9c1c2dc9ea14eead20264dc1b05e0bbbdb02aa8f4228074fdd83768c4bec58d4.jpg)
 
 *Brent Gregath, Matthew Boccio, and Tillman Bragg were in a tough spot against even tougher opponents.* 
 
@@ -84,7 +84,7 @@ The decisive third game wasn't a miracle moment however, as Shenhar curved [Jesk
 
 At the highest table sat the other two teams attempting to claim the throne. Matthew Sommerhalter played a red-green deck with just a hint of blue. While Temur cards were available in his sideboard, it was the decidedly monocolor cards that he used to great effect. Bob Baker had a more typical Mardu deck, spread across the colors evenly to support casting two copies of [Mardu Roughrider](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Roughrider) and a [Mardu Charm](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Charm). 
 
-![](http://media.wizards.com/2014/events/gpnas14/kane_vs_kowal1.jpg)
+![](https://i.ormos.uk/d3/c0/d3c099d4556272b1a232f57b26c0ba5e417c8683b056cb7d529e716d4cf416f4.jpg)
 
 *From left to right, Matthew Sommerhalter, Dewitt Kane, and Riley Carron faced off against Mike Heup, Brian Kowal, and Bob Bake for the undefeated crown.* 
 
@@ -106,7 +106,7 @@ Despite having sided into his red mana sources and [Ponyback Brigade](https://we
 
 "He recovered well from the [Duneblast](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duneblast)," Kowal quipped about Carron to his teammate after the first fired in the second game. It looked like Carron would make the comeback, but the second [Duneblast](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duneblast) was just was Heup needed. 
 
-![](http://media.wizards.com/2014/events/gpnas14/gpnash_undef1.jpg)
+![](https://i.ormos.uk/ed/8a/ed8a724ee121421ac849e216ed89db8a0fd0a887c30aec36b80f7723d59e45b7.jpg)
 
   
 

@@ -56,7 +56,7 @@ In this weekend’s Modern-flavored variation on Quick Questions, we ask [Fact o
 
 ### Brian Braun-Duin
 
-**![](http://media.wizards.com/2016/events/gpcha16/Brian-Braun-Duin.jpg)**
+**![](https://i.ormos.uk/a8/5b/a85b25c8ef5e0c5f77241a1191be0918daebb81ff5aa3e41f557cf023fbf0b98.jpg)**
 
 **Fact or Fiction: Modern should be a turn four format.**
 
@@ -74,7 +74,7 @@ Fact. I wrote an article, probably over a year ago, talking about getting rid of
 
 ### Adrian Sullivan
 
-**![](http://media.wizards.com/2016/events/gpcha16/Adrian-Sullivan.jpg)**
+**![](https://i.ormos.uk/0c/38/0c38018a60dc611efb29037de5a27b84174f12895a5138670783f370c67aff06.jpg)**
 
 **Modern should be a turn four format.**
 
@@ -92,7 +92,7 @@ Fact. Anything that searches the library slows down the game immensely and makes
 
 ### Cedric Phillips
 
-**![](http://media.wizards.com/2016/events/gpcha16/Cedric-Phillips.jpg)**
+**![](https://i.ormos.uk/1e/93/1e93c60cd09222725d2199d742896159d01f08aed30a3730e164ff24b1f13b05.jpg)**
 
 **Modern should be a turn four format.**
 
@@ -110,7 +110,7 @@ Fiction. I understand that people don’t like shuffling, but besides that one o
 
 ### Matt Costa
 
-**![](http://media.wizards.com/2016/events/gpcha16/Matt-Costa.jpg)**
+**![](https://i.ormos.uk/76/d9/76d9b21682ce99dab233d91f3d9a3867cbbf188369823beeb3425bab620b1349.jpg)**
 
 **Modern should be a turn four format.**
 
@@ -128,7 +128,7 @@ Fact. I don’t know that it would be a better format, but it would be a more en
 
 ### Mike Sigrist
 
-**![](http://media.wizards.com/2016/events/gpcha16/Mike-Sigrist.jpg)**
+**![](https://i.ormos.uk/f5/f5/f5f5a5fb79bd10509cbc539ffc7478ad32603bc7ee786f7c6031ae3f1a2853f4.jpg)**
 
 **Modern should be a turn four format.**
 

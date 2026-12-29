@@ -121,4 +121,4 @@ For Butakov, the win cements his legacy in competitive *Magic* as one of the gam
 
 Dmitriy Butakov will return to the Pro Tour, and he’ll be back and competing at next year’s *Magic Online* Championship. For now, he reigns as the *Magic* player of the weekend, becoming the first ever two-time *Magic Online* Champion.
 
-![](http://media.wizards.com/2018/events/mocs17/mtgochamp17_winner.jpg)
+![](https://i.ormos.uk/b0/26/b0267b1212879833fbfec16b072625750d9a26efa4924d6e6c08512a9ef8a933.jpg)

@@ -77,7 +77,7 @@ I think that playing on *Magic Online* is the single best way to improve your ga
 
 Of course, the thing you get to do way more than you can in any other setting is play a ton of *Magic*. Ask any professional player, and they'll tell you that a key part of improving your game is simply playing a lot of *Magic*. *Magic Online* was my way of doing that, and it can be yours too.
 
-[![](http://media.wizards.com/2015/images/daily/Download_MTGO-Button_WOL.png)](https://web.archive.org/web/20151111000000/http://magic.wizards.com/node/823031)
+[![](https://i.ormos.uk/c0/07/c00718764ccc496204d22807328295b1d1600fb2b07494fba507269b2a99d425.png)](https://web.archive.org/web/20151111000000/http://magic.wizards.com/node/823031)
 
 So this was me getting that off of my chest. I do feel better for it as well. And look, *Magic Online* isn't a perfect program, but I think it's moving in the right direction. I've used it nonstop for years, and will continue to for as long as they let me.
 
@@ -97,7 +97,7 @@ AP: We wanted to make a third cube for *Magic Online*, one that wasn't tied to a
 
 To go a bit further, the original vision was a multicolored-only cube, but after the first few playlists, Randy Buehler came up with the idea of 100% legendary creatures, and we ran with that. That ended up becoming the focus of the cube.
 
-![](http://media.wizards.com/2015/images/daily/cardart_C15_Word-of-Seizing.jpg)
+![](https://i.ormos.uk/d0/1b/d01ba6254b8927796d9837595a678f5f3805adacdaf7276be830389e42637617.jpg)
 
 [Word of Seizing](https://web.archive.org/web/20151111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Word+of+Seizing) | Art by [Vance Kovacs](https://web.archive.org/web/20151111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Vance+Kovacs%22%5D)
 
@@ -119,7 +119,7 @@ The thing is, a lot of the cool legends are multicolored. There ended up being a
 
 AP: Yes. This cube is unbelievably fun. Because the power level of the removal is a bit lower, you have more room to do crazy stuff.
 
-![](http://media.wizards.com/2015/images/daily/cardart_MMA_Progenitus.jpg)
+![](https://i.ormos.uk/b4/1b/b41b1d1e170a7414904ddfd4225d04afb6b6b769bd24bbe8b5e29013b69c65bf.jpg)
 
 [Progenitus](https://web.archive.org/web/20151111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Progenitus) | Art by [Jaime Jones](https://web.archive.org/web/20151111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jaime+Jones%22%5D)
 
@@ -151,7 +151,7 @@ Since everyone is playing these big, expensive spells, cards like [Kaervek the M
 
 AP: It is.
 
-![](http://media.wizards.com/2015/images/daily/cardart_FRF_Heros-Blade.jpg)
+![](https://i.ormos.uk/da/be/dabeb51133dc4ce42d3bec38ea0f4ac102dc95c5c1a1c179ad55fb9a47618ee0.jpg)
 
 [Hero's Blade](https://web.archive.org/web/20151111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Blade) | Art by [Aaron Miller](https://web.archive.org/web/20151111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Aaron+Miller%22%5D)
 

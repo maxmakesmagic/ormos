@@ -89,7 +89,7 @@ I am sorry, Mr. Editor, I fully intended to bring you a breaking story from here
 
 I landed yesterday afternoon and spent most of the day wandering around in a jet-lagged haze trying desperately NOT to fall asleep. I was well past the twenty-fourth hour of being awake—I had not been able to fall asleep on the plane at all—but I knew that going to sleep any time before a "normal" bedtime would be potentially disastrous.
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/twtw_wk07_287_venue.jpg) 
+![](https://i.ormos.uk/b8/95/b895ea35f67927c81128cd0a565e54725cda69aa641f9b01fdcfc8840352048b.jpg)
 
  *The venue for Pro Tour *Born of the Gods*.* 
 
@@ -103,7 +103,7 @@ There was conceivably a window when I could have written this column yesterday, 
 
 I went into the draft with an eye toward the Black-Red Minotaur deck and had the perfect window to try it out when I picked up [my preview card](/en/articles/theweekthatwas/2014/01-17-inspired-deck-building)—Felhide Spiritbinder—which I had not had the chance to play with previously. The deck turned out to be pretty solid—better than it looked to me as I laid it out—and the Spiritbinder was simply amazing. It copied everything from my opponent's Disciple of Phenax to his Abhorrent Overlord. On the common side of the spectrum, Kragma Butcher turned out to be a premium common that was better than I first expected it to be when looking at the preview. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/twtw_wk07_287_draftone.jpg) 
+![](https://i.ormos.uk/b1/f6/b1f6ae26ae6d2bffcd04179e6b93ab5733aad888d4f481059c5f229634ed33f1.jpg)
 
  *The Minotaur army is ready to serve.* 
 
@@ -113,7 +113,7 @@ I went 3–0 with the deck before we wandered off into the Valencia night in sea
 
 This one did not turn out as well, record-wise, despite me liking this deck a little more than the one from the night before. In this deck, I got to try out Hero of Leina Tower—two of them, in fact—a card that has gotten mixed reviews from people who have had the chance to draft it. I was actually very happy with it and managed to win one game when God's Willing turned it into an unblockable 8/8. The deck was a little awkward, though—although there was more than enough of that to go around in this particular draft—and I only went 1–2, losing to Blake Rasmussen's green-blue deck and Rashad Miller's white-black deck. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/twtw_wk07_287_drafttwo.jpg) 
+![](https://i.ormos.uk/ab/b9/abb97757e018c96d7d4c873cbcfd2353f4d8d3082a2601f437051de6f6c6cffd.jpg)
 
  *A heroic attempt falls short.* 
 
@@ -141,14 +141,14 @@ In the meantime, make sure to tune in at the time below for [the start of the co
 
 <table>&#10;  <tbody><tr>&#10;    <td>City</td>&#10;    <td>Friday</td>&#10;    <td>Saturday</td>&#10;    <td>Sunday</td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>Valencia</b>&#10;    </td>&#10;    <td>&#10;      <b>9 a.m. </b>&#10;    </td>&#10;    <td>&#10;      <b>9 a.m. </b>&#10;    </td>&#10;    <td>&#10;      <b>10 a.m.</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Los Angeles</td>&#10;    <td>Midnight</td>&#10;    <td>Midnight</td>&#10;    <td>1 a.m.</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Chicago</td>&#10;    <td>2 a.m.</td>&#10;    <td>2 a.m.</td>&#10;    <td>3 a.m.</td>&#10;  </tr>&#10;  <tr>&#10;    <td>New York</td>&#10;    <td>3 a.m.</td>&#10;    <td>3 a.m.</td>&#10;    <td>4 a.m.</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Rio de Janeiro</td>&#10;    <td>5 a.m.</td>&#10;    <td>5 a.m.</td>&#10;    <td>6 a.m.</td>&#10;  </tr>&#10;  <tr>&#10;    <td>London</td>&#10;    <td>8 a.m. </td>&#10;    <td>8 a.m. </td>&#10;    <td>9 a.m.</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Paris</td>&#10;    <td>9 a.m.</td>&#10;    <td>9 a.m.</td>&#10;    <td>10 a.m.</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Berlin</td>&#10;    <td>9 a.m.</td>&#10;    <td>9 a.m.</td>&#10;    <td>10 a.m.</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Moscow</td>&#10;    <td>Noon</td>&#10;    <td>Noon</td>&#10;    <td>1 p.m.</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Tokyo</td>&#10;    <td>5 p.m.</td>&#10;    <td>5 p.m.</td>&#10;    <td>6 p.m.</td>&#10;  </tr>&#10;  <tr>&#10;    <td>Sydney</td>&#10;    <td>7 p.m.</td>&#10;    <td>7 p.m.</td>&#10;    <td>8 p.m.</td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="4"> Find other corresponding start times around the world <a href="http://www.timeanddate.com/worldclock/fixedtime.html?iso=20140221T0800">here</a>. </td>&#10;  </tr>&#10;</tbody></table>
 
-[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_PTPre_Details_Static.png)](/en/events/2014/bornofthegods14/pro-tour-born-of-the-gods-event-information) 
+[![](https://i.ormos.uk/dd/88/dd885683fd5e36e384b95c878f02d430f1b55f5534aaef34102c5f4d004da126.png)](/en/events/2014/bornofthegods14/pro-tour-born-of-the-gods-event-information)
 
   
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

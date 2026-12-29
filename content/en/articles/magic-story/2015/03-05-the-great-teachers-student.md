@@ -124,7 +124,7 @@ Her mother hemmed and hawed, her fingers alighting first on one apple and then a
 
 She was trapped.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Him7J5o6wl.jpg)
+![](https://i.ormos.uk/66/46/6646b6924663ce2b4152c38e1e89b8858d79b17a3a3a1cd8afc7e6953f019128.jpg)
 
 Art by [Daniel Ljunggren](https://web.archive.org/web/20150305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Daniel+Ljunggren%22%5D)
 
@@ -180,7 +180,7 @@ Her mother's hand on Narset's wrist cut her off. "Please," her mother said. "You
 
 Narset didn't bother to say that that's what she had been trying to do: make it right. She didn't want to argue any further because her mother had uttered the words she had been waiting desperately to hear. She was finally allowed to escape the too-tight marketplace; she was permitted to go outside.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ZjA3v7cPlJ.jpg)
+![](https://i.ormos.uk/88/96/8896e5a87e3a9a495242a9844aab368ace6e29bd439c366a8e3bd6f9223e8582.jpg)
 
 Art by [Florian de Gesincourt](https://web.archive.org/web/20150305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Florian%20de%20Gesincourt%22%5D)
 
@@ -210,7 +210,7 @@ She could see nothing but the low bushes that lined the water, the grassy field 
 
 Narset staggered back, floundering to find her balance. It was. She knew exactly what she was looking at although she had never seen it before. There in the distance was the grandest of all the sanctuaries: Dragon's Eye. And perched atop it at the highest point was Dragonlord Ojutai, the Great Teacher. She knew him the moment she saw him, although he was a distant figure. She could make out his sleek, strong body silhouetted against the sun.
 
-![](http://media.wizards.com/2015/images/daily/cardart_hE0ohV0qKP.jpg)
+![](https://i.ormos.uk/7e/94/7e94e9ce5d5d12e0c4aa3f7ed992b28eecae3357c1017183bc0076562ec19eb9.jpg)
 
 Art by [Filip Burburan](https://web.archive.org/web/20150305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Filip+Burburan%22%5D)
 
@@ -258,7 +258,7 @@ Over the next three years, Narset studied, trained, and practiced under the Grea
 
 With her dragon as her guide she studied the draconic aspect of cunning and sharpened her mind, working through puzzles and solving riddles. She exercised her body, too, learning what to do by watching Ojutai's silhouette and mimicking his movements. She practiced in every spare moment she could find, and quickly increased her strength, stamina, balance, and dexterity. The bags she carried back from the marketplace soon felt as light as bags of cotton. And if she had wanted them to be lighter, she could have cast a spell to make it so. Her curious mind adored the complexities of spellcasting. There were so many moving parts, so much to keep track of, so many concepts and layers to become intimately familiar with. And she threw herself into the task of it. She learned how to wield the magic of the plane like the dragons of Tarkir had done for ages.
 
-![](http://media.wizards.com/2015/images/daily/cardart_G3RwiVA8CY.jpg)
+![](https://i.ormos.uk/28/ce/28ce2ed82d634e77e4bf0703bbfb0ed0e539244ccb741d4f205a14f55fe2e62f.jpg)
 
 Art by [Lake Hurwitz](https://web.archive.org/web/20150305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Lake%20Hurwitz%22%5D)
 
@@ -282,7 +282,7 @@ Narset gaped. The aven wore a robe, which she recognized—a dragonspeaker's rob
 
 "Ojutai." Narset said the dragon's name without thinking, but as she said it certainty set in. The dragonspeaker's robe was not just any dragonspeaker's robe—the lines of the fabric, the decoration, it was unmistakable. Blood rushing away from her head, Narset lowered herself into a bow. "Dragonspeaker Ishai."
 
-![](http://media.wizards.com/2015/images/daily/cardart_MIAN5bXzIz.jpg)
+![](https://i.ormos.uk/5e/91/5e910ffb67750e9056c4cb380cfef8cfd36bf7d6d035f467a2e5120f05bebffe.jpg)
 
 Art by [Zack Stella](https://web.archive.org/web/20150305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Zack+Stella%22%5D)
 
@@ -318,7 +318,7 @@ Their first meeting had been everything she had hoped, everything she had dreame
 
 Often, she felt his words too were meant for her alone to hear. It was as though the two of them were engaged in a private conversation and others were merely eavesdropping. No one else could hope to understand the true depth of meaning in what passed between them, for no one else had a mind like hers and Ojutai's—not even the skywise. Narset did not mean to be arrogant, those were just the facts. Her mind was more like a dragon's mind than a human's. She learned more and faster than any other student at the Sanctuary, and the more she learned the closer she felt to her teacher.
 
-![](http://media.wizards.com/2015/images/daily/cardart_qGAf84f3y3.jpg)
+![](https://i.ormos.uk/39/40/394080a0abad32e7ece883ccd2af337e2a44e270be3929255a8a0560daef37ef.jpg)
 
 Art by [Chase Stone](https://web.archive.org/web/20150305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Chase+Stone%22%5D)
 
@@ -338,7 +338,7 @@ It felt strange.
 
 The students below her cheered—or at least most of them. The skywise soared around her in a display of celebration. And Ojutai's bright bursts of magic danced and cavorted in the sky.
 
-![](http://media.wizards.com/2015/images/daily/cardart_pieu8iRsWc.jpg)
+![](https://i.ormos.uk/ec/a6/eca62619e51f7bfc4bf737f5317e5e7c0a7b109d127395d8b83f3f50a4ec5105.jpg)
 
 Art by [Willian Murai](https://web.archive.org/web/20150305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Willian%20Murai%22%5D)
 
@@ -374,7 +374,7 @@ At first, her restlessness reared, but before it could sink its claws into her, 
 
 As she raced to the nearest scroll, desperate, she was vaguely aware of where she must be. It had to be an ancient archive, a place that she had only heard of in legend, a place that Ojutai had all but forbidden. She did not care, could not care—all she could feel was the need to search, to seek, to know.
 
-![](http://media.wizards.com/2015/images/daily/cardart_bpWJPQ1LRw.jpg)
+![](https://i.ormos.uk/d0/21/d021639327216c2486ac59c9629c502d286e71f9be62f36926294bba1e641601.jpg)
 
 Art by [Chase Stone](https://web.archive.org/web/20150305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Chase+Stone%22%5D)
 
@@ -396,7 +396,7 @@ When she ran out of scrolls to read in the archives under Dragon's Eye, she deci
 
 "Taigam, please, out of my way. I must go." The restlessness was buzzing inside Narset, the burning need to know the truth was a force of its own pushing her from within. She would not be able to resist it much longer.
 
-![](http://media.wizards.com/2015/images/daily/cardart_TieYj78hEE.jpg)
+![](https://i.ormos.uk/98/84/988407498ddec76239d51a1703bdf90f595e3a982c91139a8fa3ef9e214d32da.jpg)
 
 Art by [Jason A. Engle](https://web.archive.org/web/20150305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jason+A.+Engle%22%5D)
 
@@ -430,7 +430,7 @@ The writing was rushed and smudged, as though whoever had written it knew there 
 
 The scroll was an account of a meeting between the khans of long ago.
 
-![](http://media.wizards.com/2015/images/daily/cardart_kBs46LNG4L.jpg)
+![](https://i.ormos.uk/35/d5/35d5895fc433e67767ff8c640591fe795585d2a32335cb6eb0a5db57665d3369.jpg)
 
 Art by [Yeong-Hao Han](https://web.archive.org/web/20150305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Yeong-Hao+Han%22%5D)
 
@@ -462,7 +462,7 @@ Ojutai.
 
 Her dragon, her teacher, silhouetted against the first rays of the rising sun. He had come out on his perch to teach the morning's lesson.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DMDSj4ityY.jpg)
+![](https://i.ormos.uk/3a/4d/3a4ded42cc5fc83327a358b08fa2e6c720d66250c896204f26589148dd78d40c.jpg)
 
 Art by [Steve Prescott](https://web.archive.org/web/20150305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Steve+Prescott%22%5D)
 
@@ -490,6 +490,6 @@ Ojutai nodded. And Narset knew that while she could not see it he was smiling to
 
 "Thank you," Narset said. Her words were carried away on the winds of Tarkir as she let go.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Hrsrs9fBMI.jpg)
+![](https://i.ormos.uk/98/ae/98ae66b2491649c9337f0e1031ebb1381a3c529e58af490debd5fce5e407780a.jpg)
 
 Narset Transcendent | Art by [Magali Villeneuve](https://web.archive.org/web/20150305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Magali+Villeneuve%22%5D)

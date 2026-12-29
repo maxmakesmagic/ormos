@@ -120,7 +120,7 @@ render_recovery: []
 
 Powerful new cards. Iconic throwbacks. Dogs.
 
-![](https://media.wizards.com/2020/images/daily/m21_pet.gif)
+![](https://i.ormos.uk/93/26/9326b0e490add953ec25d878e8f44f023b2c0d6a0ce7048b210b923c4f3d5b00.gif)
 
 *Core Set 2021* arrives on *MTG Arena* this Thursday, June 25, and it comes jam-packed with both old dogs and new tricks. If you haven't kept up with preview season, you can head over to our [product page](https://web.archive.org/web/20200623000000/https://magic.wizards.com/en/products/core2021?source=MX_Nav2020) for all the exciting details, including a the full-card gallery and a look at the showcase card frames (which we'll be implementing as card styles on *MTG Arena).*
 
@@ -128,7 +128,7 @@ Powerful new cards. Iconic throwbacks. Dogs.
 
 Okay, we fully admit that our timeline for this got a little wonky, and considering the nature of this set, Teferi may or may not have been involved. Regardless, the wait is over, it's finally here—yes, starting with *Core Set 2021*, in partnership with Epic Games Store, you will be able to play *MTG Arena* natively on macOS. Same game, same collection, new platform.
 
-[![](https://media.wizards.com/2020/images/daily/macOS.jpg)](/en/articles/mtg-arena/2020/06-22-announcing-mtg-arena-for-macos)
+[![](https://i.ormos.uk/cc/54/cc54b2a68569916fbef5578621f6b5cda25d2cc6efc4df4ab2ffb5dcff5c3a2a.jpg)](/en/articles/mtg-arena/2020/06-22-announcing-mtg-arena-for-macos)
 
 If you missed [yesterday's announcement](/en/articles/mtg-arena/2020/06-22-announcing-mtg-arena-for-macos), you can still peer through time to get all the relevant information, including details on what this means for existing players who wish to play on this new platform.
 
@@ -232,19 +232,19 @@ Yes, it is almost that time again. *Zendikar Rising* is only a few months away, 
 
 Last, but certainly not least, you can also expect some quality-of-life improvements when it comes to deck building on *MTG Arena*. Did you know that the in-game search function supports advanced searching terms? Well, if you didn't, it does! And if you did know, you'll now have an easy way to reference it in-game!
 
-![](https://media.wizards.com/2020/images/daily/deck_search.png)
+![](https://i.ormos.uk/53/e3/53e36747dd5af680ba3d30a988320d2146f9ad0cb3f6f8796742b6f3fb25f125.png)
 
 As you can see, it's a robust system that allows you to set a lot criteria beyond what's available using our Advanced Filters—though the two are compatible, so feel free to combine the two when looking for particular cards.
 
 We're also adding some fancy new tools for deck building in Draft and Sealed events! With this update, you'll have the ability to expand the amount of space used when viewing your deck in the horizontal layout, as well as quickly add cards by their color identity.
 
-![](https://media.wizards.com/2020/images/daily/deck_editor.gif)
+![](https://i.ormos.uk/f5/e6/f5e6143cc5c2876dd18a680e1c84b081200f39d38737bf7d346af9fe6cee63b8.gif)
 
 # Cleanup Step
 
 The dog days of summer are here! *Core Set 2021* arrives in just a few days, so keep an eye on our status page for the latest information on maintenance times. If Thursday can't come soon enough, you can tune into our Early Access event start this Wednesday at 8 a.m. PT!
 
-![](https://media.wizards.com/2020/images/daily/MTGA_JS_Graphic.jpg)
+![](https://i.ormos.uk/e1/e7/e1e781a31efac1a54fd7bb1b3acb576d853caa803bff1d3b58d3e7c22aedde5f.jpg)
 
 We'll be back in just a few weeks to talk more about *Jumpstart*, as well as to give you an updated roadmap for *MTG Arena*'s plans for the year ahead.
 

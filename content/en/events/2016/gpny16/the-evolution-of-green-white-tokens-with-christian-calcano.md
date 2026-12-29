@@ -139,7 +139,7 @@ Christian Calcano is defending home turf this weekend here at Grand Prix New Yor
 
 Calcano always wants to win, but this weekend carries a heavier burden.
 
-![](http://media.wizards.com/2016/events/gpny16/gpny16_tokens_calcano.jpg)  
+![](https://i.ormos.uk/a8/0c/a80c7eb9ff66ddfd7a849f398fb7791b13c867e4a3666712dcaf4af36eb5f3fc.jpg)\
 *Christian Calcano*
 
 With victory on the brain, Calcano practiced on Magic Online for countless hours in the week leading up to this event. Green-White Tokens became his weapon of choice.

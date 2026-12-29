@@ -244,7 +244,7 @@ Though Caw-Blade showed up multiple times in each National Championship Top 8, t
 
 Both Top 8s we will look at today ([Great Britain](/en/events/2011/gbnat11/daniel-royde-crowned-king-of-great-britain) and [Canada](/en/events/2011/canat11/anderson-reigns-in-the-great-white-north)) featured six different decks, with Caw-Blade and Red Deck variants doubling up in each. Let's see how they bore out!
 
-![](http://media.wizards.com/images/magic/daily/td/td157_chart1.jpg) 
+![](https://i.ormos.uk/d8/b0/d8b0c7b6d158a22ebd4471c2ff908007d6302a4d4e3efbb9deb92d803d11498a.jpg)
 
   
 
@@ -321,7 +321,7 @@ Both Top 8s we will look at today ([Great Britain](/en/events/2011/gbnat11/danie
 
 The first thing that jumps out at us in this Top 8 is champion Daniel Royde's Mono-Green Eldrazi Ramp deck. Though we have seen a fair amount of action from Valakut, the Molten Pinnacle since the bannings of Jace, the Mind Sculptor and Stoneforge Mystic, performances by onetime Primeval Titan peer Mono-Green Ramp have been fewer and farther between.
 
-![](http://media.wizards.com/images/magic/daily/td/td157_ulamog.jpg) 
+![](https://i.ormos.uk/92/51/92519c324e9b6da1ca4add3374483306bb89fcb4530c05dd0f1dc12bc68e0cd8.jpg)
 
   
 
@@ -418,7 +418,7 @@ But as we've already said, there are a fair number of customizations going on in
 
 Eduardo's Caw-Blade is more conventional relative to the current card pool. Phantasmal Image is finding quite a bit of adoption in Caw-Blade lists, doing everything from copying the opponent's Squadron Hawk to pulling Caw-Blade players out of mana screw by pilfering a Solemn Simulacrum's abilities.
 
-![](http://media.wizards.com/images/magic/daily/td/td157_hawk.jpg) 
+![](https://i.ormos.uk/52/cf/52cf8ae4c9ebf446a0b73e230c1449a40700c4014a7e289accfb286d2e0054cf.jpg)
 
   
 
@@ -798,7 +798,7 @@ In the vein of "cutting four-mana artifact creatures" we *also* don't see any Pe
 
 William played arguably the most unique deck in either Top 8, a green-blue "good stuff" aggro-control deck combining. William's deck is basically good spells and better creatures, featuring mana acceleration and much the same Equipment advantage we see Caw-Blade trying to maintain, but also strange nuts like second-turn Beast Within... your land.
 
-![](http://media.wizards.com/images/magic/daily/td/td157_skinshifter.jpg) 
+![](https://i.ormos.uk/e6/22/e622cd70756a4b6a55d432a1f7a6838bd8bf46aa0ba8c726a3828e676ebddf05.jpg)
 
   
 
@@ -889,7 +889,7 @@ The main innovation in this deck is the inclusion of Nantuko Shade—onetime Cad
 
 Across the Atlantic, the Canada National Championship showed us a Top 8 that looked like this:
 
-![](http://media.wizards.com/images/magic/daily/td/td157_chart2.jpg) 
+![](https://i.ormos.uk/c5/64/c56431628ec8643004f2a110a6e0f01bad20454f4347e2653d9d8800a80a859e.jpg)
 
   
 
@@ -970,7 +970,7 @@ Across the Atlantic, the Canada National Championship showed us a Top 8 that loo
 
 Marc played what can be considered the default blue-red-green Birthing Pod deck, Twin Pod. This deck, highly reminiscent of Aaron Nicoll's [Australia National Championship](/en/events/2011/aunat11/nicoll-nails-it) deck, features both a standard Birthing Pod engine, and also the Deceiver Exarch + Splinter Twin infinite combo.
 
-![](http://media.wizards.com/images/magic/daily/td/td157_birthing.jpg) 
+![](https://i.ormos.uk/7b/19/7b1925e63c95bf18818b18847d32f96508183ffd60029c332305ece4dd05e247.jpg)
 
   
 
@@ -980,7 +980,7 @@ The advantage of this build relative to most other decks in the field (let alone
 
 As you can see, Marc only has one copy of most of his creature cards: one Acidic Slime, one Frost Titan at six, one Sea Gate Oracle, and so on. This is because he is taking up eight of his deck slots with combo pieces. So on the one hand, he can just come out and kill the opponent with a super sick two-card combination, but on the other hand, he doesn't have the elegant Hero of Oxid Ridge out-of-nowhere alpha strike kills, or the ability to lean on multiple Inferno Titans in a creature mirror.
 
-![](http://media.wizards.com/images/magic/daily/td/td157_3Cards1.jpg) 
+![](https://i.ormos.uk/30/ed/30eda240a4f77226b87923047d21524509301f12da7c95956618024aa7329e3a.jpg)
 
   
 
@@ -1263,7 +1263,7 @@ By contrast, Mani Davoudi played a fairly different Caw-Blade variant (while sti
 
 The Canada Red Decks were a bit less Chandra's Phoenix–focused than their Great Britain counterparts; Ronald Be played only two copies of Chandra's Phoenix main, and Paul MacKinnon none at all!
 
-![](http://media.wizards.com/images/magic/daily/td/td157_grim.jpg) 
+![](https://i.ormos.uk/6f/43/6f43eab66ebb616007f11dc095f8bb663f1bdf44b56ad61994e765b47c7894bd.jpg)
 
   
 
@@ -1345,7 +1345,7 @@ Between the various takes at red, Be had perhaps the most interesting innovation
 
 Jeremie Ross-Latour went with a ramp / acceleration strategy that aims to put a fourth-turn Titan onto the battlefield (hence the name).
 
-![](http://media.wizards.com/images/magic/daily/td/td157_3Cards2.jpg) 
+![](https://i.ormos.uk/99/56/9956ac30cb2ba64cefc3002c23de0ca0bc34a06598274bc8055d075512e43920.jpg)
 
   
 
@@ -1424,7 +1424,7 @@ There are a couple of ways you can do this; one of them is by drawing two accele
 
 Lanthier's Splinter Twin deck is fairly reminiscent of a large chunk of the Twin decks you will encounter today... lower land count at 23, but buoyed by a large number of cantrips (Gitaxian Probe, Ponder, Preordain, Shrine of Piercing Vision)... No real other way to win beside setting up a combo kill.
 
-![](http://media.wizards.com/images/magic/daily/td/td157_splinterTwin.jpg) 
+![](https://i.ormos.uk/9c/96/9c96eb2be362deca22db306920cfef52ecc90fdf023cb964d3e88b5211b9c4d9.jpg)
 
   
 
@@ -1500,7 +1500,7 @@ Lanthier played Dragonmaster Outcast in his sideboard, which seems unusual to me
 
 Last but not least, we have Noah Long with Valakut.
 
-![](http://media.wizards.com/images/magic/daily/td/td157_valakut.jpg) 
+![](https://i.ormos.uk/ee/dc/eedc448a3f56b0f192cd60d03a9c9e86d3d779c5ebedbd3cebe5066272d35213.jpg)
 
   
 
@@ -1522,7 +1522,7 @@ So where do these Championships leave us in terms of a metagame?
 
 For players aiming for this weekend's Standard [Grand Prix Pittsburgh](/en/events/2011/pittsburgh11/grand-prix-pittsburgh-event-information), or the LCQ for next week's [Pro Tour Philadelphia](/en/events/2011/philadelphia11/magic-weekend-philadelphia-event-information), there are—as there largely have been—a lot of options. You can play established decks like Valakut or Caw-Blade, or innovate new ones like Turn Four Titan or Green-Blue "good stuff." In a sense the lack of a truly dominant archetype is freeing, but in another sense... You really don't want to let your guard down.
 
-[![](http://media.wizards.com/images/magic/daily/td/td157_ptPhilly.jpg)](/en/events/2011/philadelphia11/magic-weekend-philadelphia-event-information) 
+[![](https://i.ormos.uk/e2/34/e2341e37de4d41d3497efd2884c4e89a1229df6d06eec964485d626f23a1eeb7.jpg)](/en/events/2011/philadelphia11/magic-weekend-philadelphia-event-information)
 
   
 

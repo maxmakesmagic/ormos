@@ -72,7 +72,7 @@ He loved it. The strategy, the depth, the rush of needing a particular card and 
 
 And he was committed. So committed that 10 years ago when he wanted to buy a plane ticket to fly to San Diego for the Junior Super Series—a tournament series that awarded scholarships to players under 18 and an event that he wasn't even qualified for—he lobbied his parents to let him do so on his own dime. To their credit, his parents trusted their son to fly across the Pacific for a card game they didn't understand, and that was the start of a whirlwind tour for Pottenger. He won a last-chance qualifier for the Junior Super Series, and a few years later he took the next step and qualified for his first Pro Tour.
 
-![](http://media.wizards.com/2014/events/ptktk/jss05_farrell_pottenger.jpg)
+![](https://i.ormos.uk/66/89/6689c980a3f3c470ab91209763e9f5f9f0ee968150de98784ed005268cef18fc.jpg)
 
 *Sean Pottenger (right) at his first JSS from 2005.* 
 
@@ -114,7 +114,7 @@ But not any ordinary field trip. Pottenger contacted Wizards of the Coast hoping
 
 The kids who were able to make the trip—Timothy, Xander, Ryder, Coby and Rain, a ninth-grader who took Pottenger's class last year and now volunteers her time to help—got the grand tour. They received a behind-the-scenes tour from Director of Global Brand Marketing Mark Purvis complete with a trip to the filming studio and Top 8 area (Timothy couldn't believe how bright it was under the lights), an intimate question-and-answer session with *Magic* R&D members Dave Humpherys and Eric Lauer, and plenty of free decks to play with as they watched the Top 8. 
 
-![](http://media.wizards.com/2014/events/ptktk/ptktktour1.jpg)
+![](https://i.ormos.uk/58/f6/58f605c97cfc040befabbad50a3275b0146b2e08ad15087285359a71cd3fe7fc.jpg)
 
 *Pottenger's students are given the Pro Tour back-stage tour.* 
 
@@ -128,7 +128,7 @@ As Pottenger looks across at the little group of students who made the trip to P
 
 "The end goal?" he asked himself as he watched Ryder correct an earlier mistake by finally attacking with his [Terra Stomper](https://web.archive.org/web/20141013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terra+Stomper), "I know it's a long way away, but if one of my kids won a Pro Tour, that would be way better than me winning a Pro Tour could ever be." 
 
-![](http://media.wizards.com/2014/events/ptktk/ptktktour2.jpg)
+![](https://i.ormos.uk/05/d9/05d99ab1dd29f48215801e365ae2538f51b73b3daddd7fe5fab756a2301460ff.jpg)
 
 *Future Pro Tour competitors, perhaps!* 
 

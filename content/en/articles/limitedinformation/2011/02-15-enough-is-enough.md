@@ -259,7 +259,7 @@ Did I end up with a very competitive deck? Yes.
 
 My first three picks in this draft were actually Cryptoplasm, Spread the Sickness and Blisterstick Shaman—yet I wound up drafting a green-white deck. 
 
-![](http://media.wizards.com/images/magic/daily/li/li130_3Cards3.jpg) 
+![](https://i.ormos.uk/2c/9b/2c9bc17fd180b0df7024be996638f4c3d75d12667a6ee047a25c71b5e021634a.jpg)
 
   
 
@@ -287,7 +287,7 @@ Some cards get a bad rap because they don't work too well when paired with other
 
 In my first draft at Paris, my deck had a number of "bad cards" in it. Loxodon Wayfarer and Barbed Battlegear are much more likely to find their way into peoples' sideboards than they are to end up in a starting forty. But when you pair them together, they both get a lot better. 
 
-![](http://media.wizards.com/images/magic/daily/li/li130_equippedloxodon2.jpg) 
+![](https://i.ormos.uk/46/12/46120cab05977355bf99b5e5f3d41250d879a0ffb97b2ea4f3f2e33519d1f2a8.jpg)
 
   
 
@@ -369,7 +369,7 @@ Really.
 
 Would I recommend trying to draft a deck like this? Definitely not—but if you have the chance to pick up some of the components on the cheap—there's no reason not to, at the very least, keep your options open. 
 
-![](http://media.wizards.com/images/magic/daily/li/li130_3shriek.jpg) 
+![](https://i.ormos.uk/eb/45/eb4531aedb31aded4b5b60fa5f959d1fa2ab888687affa5d23eacb21f1cd446b.jpg)
 
   
 
@@ -379,7 +379,7 @@ When Kelly started his draft off with a Black Sun's Zenith, he had no intention 
 
 When Kelly then picked up a Contagion Clasp, a Trinket Mage and a bunch of late Screeching Silcaws, there was no reason for him not to go for it. A Grindclock in the third pack only served to make things better for Kelly.
 
-![](http://media.wizards.com/images/magic/daily/li/li130_3cards1.jpg) 
+![](https://i.ormos.uk/b7/d2/b7d2b1232559c4ae1c914e69b18badea30cb3d6470ff72ccc67a1d62eed785aa.jpg)
 
   
 
@@ -393,7 +393,7 @@ The reason why the deck doesn't mulligan very well is because it requires a lot 
 
 An isolated Shriekhorn does next to nothing. Even two Shriekhorns don't do much of anything (two Shriekhorns leads to a turn twenty-one kill via decking—which is hardly worth two cards). 
 
-![](http://media.wizards.com/images/magic/daily/li/li130_shriek.jpg) 
+![](https://i.ormos.uk/89/14/89147ae1431ebf6a9f31c352db843662656255f43da6da848c9c0a9c90d87da0.jpg)
 
   
 
@@ -403,7 +403,7 @@ You aren't going to get the cards for a Shirekhorn mill deck in every draft—bu
 
 In my second draft at Pro Tour Paris, I started things off with two Blightwidows and a Spread the Sickness—not a bad way to start off a draft, if I do say so myself.
 
-![](http://media.wizards.com/images/magic/daily/li/li130_3cards2.jpg) 
+![](https://i.ormos.uk/f9/14/f914aa65e5a28b6d3218a150f4e2db0c71316254a6ca30eb26846a2e062a6eab.jpg)
 
   
 
@@ -503,7 +503,7 @@ Note that it can be incredibly costly to spend too much time trying to draft inf
 
 Instead of taking a Contagious Nim (which would have spent the draft collecting dust in my sideboard), I took Molder Beast. Instead of taking Throne of Geth (which could theoretically help me inflict those last few poison counters on my opponents), I instead took Alpha Tyrranax.
 
-![](http://media.wizards.com/images/magic/daily/li/li130_2over.jpg) 
+![](https://i.ormos.uk/7e/01/7e01adb3e89fa2f4060a173d1ff95d464a7278ea714c01b8198365246c01c46b.jpg)
 
   
 

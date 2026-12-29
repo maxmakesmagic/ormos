@@ -73,7 +73,7 @@ McLaren meanwhile was playing—hold on, I'll give you one guess. Exactly one. G
 
 Did you say Jeskai? Good job! You win!
 
-![](http://media.wizards.com/2014/events/2014WC/r4_jensen_mclaren.jpg)
+![](https://i.ormos.uk/4a/a2/4aa2791beb43ae51ca7671b8d51e285cd1064ee74ae5a9fd5cc15a881d6ae6e5.jpg)
 
  *While Hall of Famer William Jensen went with the oft-forgotten [Pyromancer Ascension](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension) deck, McLaren went with his standard go-to: Jeskai.* 
 
@@ -93,7 +93,7 @@ Meanwhile, McLaren played an 0/4 wall.
 
 Still, [Spell Snare](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Snare) was a heck of a card for Jensen to try to play around. Two of his key spells—Pyromancer's Ascension and [Goblin Electromancer](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Electromancer)—cost exactly two mana, not to mention various rituals. 
 
-![](http://media.wizards.com/2014/events/2014WC/r4_jensen.jpg)
+![](https://i.ormos.uk/3f/ba/3fba030f58ad09ccdad8a84ffb22a03d63a9b8e7f8297a23312028f29619d459.jpg)
 
  *Jensen looks for his prime time to go off.* 
 
@@ -107,7 +107,7 @@ After a McLaren mulligan and some mana troubles, the second game all came down t
 
 Early on, with McLaren struggling for mana, Jensen cast [Gitaxian Probe](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe), granting him perfect information. [Gitaxian Probe](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe) revealed [Dispel](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel), [Mana Leak](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak), two [Snapcaster Mage](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage)s and a Dig through Time—plenty of disruption, to be sure, but with McLaren on only two mana, he could only deploy one piece per turn. He used the first on a [Pyretic Ritual](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyretic+Ritual) and the second on a [Treasure Cruise](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise)—which Jensen saved with [Dispel](https://web.archive.org/web/20141202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel). 
 
-![](http://media.wizards.com/2014/events/2014WC/r4_mclaren.jpg)
+![](https://i.ormos.uk/f2/a2/f2a25f82f6429a22b313fe207e87c0afe571708ae225d70c3e76c9b1ae1ca48c.jpg)
 
 *It's all about those small little edges when it comes to McLaren's strategy.* 
 

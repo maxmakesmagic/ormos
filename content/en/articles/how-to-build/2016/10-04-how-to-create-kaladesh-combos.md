@@ -72,7 +72,7 @@ Want to get inventive? Have a combo in mind that will blow your friends away? *
 
 [Durable Handicraft](https://web.archive.org/web/20161004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Durable+Handicraft) is an uncommon enchantment from *Kaladesh* that combines well with creatures with persist. When you put a +1/+1 counter on a creature with a -1/-1 counter on it, both counters disappear, leaving your creature ready to live and die and live again, again.
 
-![](http://media.wizards.com/2016/images/daily/HB20161004_Finks.png)
+![](https://i.ormos.uk/33/79/33793caf69ad97126607d4258799b52c264cb8ef7c9aabec34ac38bb4f6447c4.png)
 
 Played with a creature like [Glen Elendra Archmage](https://web.archive.org/web/20161004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glen+Elendra+Archmage), this pairing of persist and [Durable Handicraft](https://web.archive.org/web/20161004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Durable+Handicraft) results in a virtually infinite number of [Negate](https://web.archive.org/web/20161004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)s. Great value like this isn't the only upside of the interaction between the *Kaladesh* enchantment and persist.
 

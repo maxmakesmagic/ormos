@@ -78,7 +78,7 @@ After April comes [Abzan Beastmaster](https://web.archive.org/web/20150423000000
 
 ![](http://media.wizards.com/2015/images/daily/EN_card_EcGW7POkyr.png)
 
-![](http://media.wizards.com/2015/images/daily/cardart_promo_AbzanBeastmaster.jpg)
+![](https://i.ormos.uk/9b/f7/9bf7f9f599d315dc4f577e172ef6a63c25fdd0fb4b282a1a8dc1500e427e2882.jpg)
 
 Abzan Beastmaster Promo | Art by [Scott Murphy](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Scott%20Murphy%22%5d)
 
@@ -88,7 +88,7 @@ It's warm outside, but it's getting frosty at Friday Night *Magic* as [Frost Wal
 
 ![](http://media.wizards.com/2015/images/daily/EN_cardpromo_FrostWalker.png)
 
-![](http://media.wizards.com/2015/images/daily/cardart_promo_FrostWalker.jpg)
+![](https://i.ormos.uk/f6/7b/f67b2e21ec6be747e2e36b6ab78f79927ba911e4a86482b4055ba2d3421bdb58.jpg)
 
 Frost Walker Promo | Art by [Peter Mohrbacher](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Peter%20Mohrbacher%22%5d)
 
@@ -98,6 +98,6 @@ Your eyes do not deceive you. Participate in an FNM in July and you might just w
 
 ![](http://media.wizards.com/2015/images/daily/EN_cardpromo_PathofExile.png)
 
-![](http://media.wizards.com/2015/images/daily/cardart_promo_PathtoExile.jpg)
+![](https://i.ormos.uk/85/b6/85b644709cf09adb8969dc2c71e3eef651f6492aeeb790502d7866de2a83cbd2.jpg)
 
 Path to Exile Promo | Art by [Raf Sarmento](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raf%20Sarmento%22%5d)

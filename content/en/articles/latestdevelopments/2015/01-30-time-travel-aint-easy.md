@@ -69,7 +69,7 @@ As Mark Rosewater has mentioned many times, this block was based around its unus
 
 While we haven't done a format like this before, we have done an unorthodox draft format before—namely *Return to Ravnica* block, when we had two large sets, then a third that was meant to draft with them both.
 
-![](http://media.wizards.com/2015/images/daily/LD20150130_RavnicaBlockBoosters.png)
+![](https://i.ormos.uk/3d/97/3d97a5ede4fd343d2519589eda1707bba991026212501396a0820d5f89a67b5e.png)
 
 It was a grand experiment, and one I am happy with overall, but it came with some downsides. *Magic* R&D is a team that is all about iteration and improving from our mistakes, but when we do something new, we can only take our best guess and get as much right as we can. Only after we are done, and people have had the chance to interact with it, can we really figure out what worked, what didn't, and how to improve it in the future. It important for us to keep trying new things—basically every block has something new—but at the same time, it's important for us to not throw everything away. After all, we worked hard on refining our processes to get most of our processes to the point we are at today.
 
@@ -83,7 +83,7 @@ The solution was to move the schedules for *Dragons of Tarkir* and *Fate Reforge
 
 Now comes one of the most fun and interesting parts of developing sets—making schedules! Okay, so it's not very exciting, but it is an important, even if mundane, part of the job. Setting aside the correct amount of time to get the work we actually need to get done at the time when we can actually get it done is vital.
 
-![](http://media.wizards.com/2015/images/daily/cardart_digthroughtime.jpg)
+![](https://i.ormos.uk/46/56/46568dd390cb12201a9b9067788ce91a07c66a0de91fd1de6dbcacf47eee4c77.jpg)
 
 [Dig Through Time](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) | Art by [Ryan Yee](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Ryan+Yee%22%5D)
 
@@ -101,7 +101,7 @@ Tarkir block is a time-travel story. Drafting AAA, BAA, then CCB was Mark Rosewa
 
 One of the earliest plans for the block was to have all three sets have totally different mechanics—with *Fate Reforged* having "proto" versions of some of the mechanics. This was eventually thrown out for two reasons—one, we would be using entirely too many keywords in the block, and two—it's pretty hard to get fun mechanics with the goal of "let's show the less cool version of the mechanic!" Instead, the decision was made to feature some of the mechanics from *Dragons of Tarkir*. It would let us show off the time travel gag, but going with the "things changed in the alternative timeline route" trope, as opposed to the "primordial soup" trope. All in all, I am much happier with this implementation, and I think it will be better for the players as well.
 
-![](http://media.wizards.com/2015/images/daily/cardart_tormentingvoice.jpg)
+![](https://i.ormos.uk/9f/2f/9f2fe82a245fab0735920c6bff1d8a71bef74becec1f871e390163164b3a2ef1.jpg)
 
 [Tormenting Voice](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormenting+Voice) | Art by [Volkan Baga](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Volkan+Baga%22%5D)
 

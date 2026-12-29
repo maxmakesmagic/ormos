@@ -54,20 +54,20 @@ render_recovery: []
 ---
 Players have only just begun to explore the world of *Shadows over Innistrad* Limited, but already some impressions had to be revised. We asked some of the pro players in attendance at Grand Prix Barcelona this weekend for cards which they initially underrated.
 
-**![](http://media.wizards.com/2016/events/gpbar16/qq_black.jpg)  
+**![](https://i.ormos.uk/44/a9/44a9ef77939d41753f42056143af760a96a1bd38b130f316843b8cc0a2d04579.jpg)\
  No. 8 Sam Black:** [Fevered Visions](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fevered+Visions). I like it in aggressive decks and was impressed with how hard it is for opponents to stop taking damage from it.
 
-**![](http://media.wizards.com/2016/events/gpbar16/qq_dickmann.jpg)  
+**![](https://i.ormos.uk/0e/b6/0eb6e846fcf19488dceac9cff08559522b65251b3862694550233344c7821f1f.jpg)\
  Pro Tour *Oath of the Gatewatch* semifinalist Patrick Dickmann:** I definitely underrated [Morkrut Necropod](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morkrut+Necropod). It's fine on its own already, but what really puts the card over the top are all the small synergies in this format, like tokens, delirium, creatures you can exile from the graveyard for value … [Silent Observer](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silent+Observer) is another card which has impressed me. Not much gets past this 1/5.
 
-**![](http://media.wizards.com/2016/events/gpbar16/qq_maynard.jpg)  
+**![](https://i.ormos.uk/67/09/6709864f0a857a0e2538cb555d0488c9fb08bb729719ed28b1f67e975e1903ab.jpg)\
  Pro Tour *Oath of the Gatewatch* quarterfinalist Pascal Maynard:** [Morkrut Necropod](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morkrut+Necropod). I thought it would be a little bit clunky, but it's just the biggest creature in the format. It's a great finisher for black decks.
 
-**![](http://media.wizards.com/2016/events/gpbar16/qq_scott-vargas.jpg)  
+**![](https://i.ormos.uk/16/d6/16d6bfdcfd9d5508f0a735074138fe8c093f3cdef99c473d1bb09a19c009ab10.jpg)\
  Hall of Famer Luis Scott-Vargas:** [Sanitarium Skeleton](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanitarium+Skeleton). It ends up that there are a lot of ways to get incidental value out of it. And the fail case of just blocking and getting it back is not that bad.
 
-**![](http://media.wizards.com/2016/events/gpbar16/qq_shenhar.jpg)  
+**![](https://i.ormos.uk/9c/6f/9c6f72262f9c98767f5a207f50ed220da018f563d7d3e33dff76603199cc1d59.jpg)\
  Two-time World Champion Shahar Shenhar:** [Tenacity](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tenacity). The format goes to a lot of damage races, with lots of attacking and blocking. It's hard to block, and this is the perfect card for damage races.
 
-**![](http://media.wizards.com/2016/events/gpbar16/qq_polak-rottmann.jpg)  
+**![](https://i.ormos.uk/24/ef/24efca3d816843933323e8c001bad8ffaac21a321df073de29bc0a3348c002d1.jpg)\
  Gold-level pro (missing four points to lock Platinum) Oliver Polak-Rottmann:** [Morkrut Necropod](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morkrut+Necropod)! Thought it was so-so, but actually it's a great curve topper. Super solid six drop which may even get you to delirium.

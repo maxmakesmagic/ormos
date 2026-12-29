@@ -74,25 +74,25 @@ That was a year ago. With scars from the invasion fading, the excitement (and re
 
 New and returning characters, mechanics, and creatures—including Dinosaurs, of course—are all here.
 
-![The Lost Caverns of Ixalan Key Art](https://media.wizards.com/2023/images/daily/5UK4owRxnQy.jpg)
+![The Lost Caverns of Ixalan Key Art](https://i.ormos.uk/b2/21/b221856360acbc68fafab7940b7778c3db60d50081f11cdc556d401ada8920b3.jpg)
 
 Art by: [Anna Podedworna](https://web.archive.org/web/20230922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Anna%20Podedworna%22])
 
 The race is on to Chimil, at the center of Ixalan itself, where familiar groups will encounter the unfamiliar beneath the land.
 
-![Chimil, the Inner Sun](https://media.wizards.com/2023/images/daily/Ti7arDrpAL5.jpg)
+![Chimil, the Inner Sun](https://i.ormos.uk/11/99/11994c616a1d1eb9e9da131412e640351b4d6562b47006566aea6a1145249d82.jpg)
 
 Chimil, the Inner Sun | Art by: [Adam Paquette](https://web.archive.org/web/20230922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Adam%20Paquette%22])
 
-![Burning Sun Cavalry](https://media.wizards.com/2023/images/daily/YTQaAGcHB3Z.jpg)
+![Burning Sun Cavalry](https://i.ormos.uk/71/40/7140cec134372a09471930e19073eef8280fac4c12a371862ec5ad90e7ec9dca.jpg)
 
 Burning Sun Cavalry | Art by: [Josu Hernaiz](https://web.archive.org/web/20230922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Josu%20Hernaiz%22])
 
-![Explorer's Cache](https://media.wizards.com/2023/images/daily/3WcHss1TBOe.jpg)
+![Explorer's Cache](https://i.ormos.uk/85/44/85443de3bebe0e8d82daecde12b4a87d2e5a19f72a7580bd8bc7f4702793745b.jpg)
 
 Explorer's Cache | Art by: [Nereida](https://web.archive.org/web/20230922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Nereida%22])
 
-![](https://media.wizards.com/2023/images/daily/nz6dwKRC6iw.jpg)
+![](https://i.ormos.uk/ff/98/ff98ce4d8ac591f7195d1a7eb248831e5f6802b36eaf52c23969ec259938bd14.jpg)
 
 Art by: [Zack Stella](https://web.archive.org/web/20230922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Zack%20Stella%22])
 
@@ -106,15 +106,15 @@ The story for *The Lost Caverns of Ixalan* picks up with both Huatli and Saheeli
 
  
 
-![Quintorius Kand](https://media.wizards.com/2023/images/daily/ZzObFmGGsZR.jpg)
+![Quintorius Kand](https://i.ormos.uk/2c/a3/2ca3797c28abb9e260225aa8cb4ef72172ae9b8730b9d881d0bd8499f11dc256.jpg)
 
 Quintorius Kand | Art by: [Zolton Boros](https://web.archive.org/web/20230922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Zolton%20Boros%22])
 
-![Saheeli, the Sun's Brilliance](https://media.wizards.com/2023/images/daily/90WfLPqkzh9.jpg)
+![Saheeli, the Sun's Brilliance](https://i.ormos.uk/6d/8d/6d8d9e8ec9f94b3e9fad244f275dc7bb4d31d326a9abf5e00cee33bf64a5a81b.jpg)
 
 Saheeli, the Sun's Brilliance | Art by: [Cynthia Sheppard](https://web.archive.org/web/20230922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Cynthia%20Sheppard%22])
 
-![Kellan, Daring Traveler](https://media.wizards.com/2023/images/daily/KkUbSOaQcDt.jpg)
+![Kellan, Daring Traveler](https://i.ormos.uk/6d/40/6d405cee46d2f9d835eb50be5df74a863c56170b4e50fbfc2ad64f5e9972f20c.jpg)
 
 Kellan, Daring Traveler | Art by: [Marta Nael](https://web.archive.org/web/20230922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Marta%20Nael%22])
 
@@ -244,7 +244,7 @@ We'll share more from *Special Guests* on October 24 with the debut for *The Los
 
 Sixty-five million years in the making, this *Universes Beyond* partnership with Universal Pictures and Amblin Entertainment brings the excitement and thrills of the blockbuster franchise *Jurassic World* to *Magic: The Gathering*.
 
-![Jurassic World Logo](https://media.wizards.com/2023/images/daily/ErOaT96rrvw.png)
+![Jurassic World Logo](https://i.ormos.uk/3c/64/3c6474d746b7b542583c1d332edaf74b5d1290d45e187bb4f244048f1f46fb76.png)
 
 Including charismatic characters, clever dinosaurs, and fantastic locations, these cards will delight fans of *Ixalan* and *Jurassic World* alike.
 
@@ -266,7 +266,7 @@ Including charismatic characters, clever dinosaurs, and fantastic locations, the
 
 Found occasionally in Set Boosters and in every Collector Booster, the 26 *Jurassic World Collection* cards available in *The Lost Caverns of Ixalan* feature their own expansion symbol and the set code REX.
 
-![Jurassic World Collection Set Symbol](https://media.wizards.com/2023/images/daily/mTISbaSWJBQ.png)
+![Jurassic World Collection Set Symbol](https://i.ormos.uk/c7/fb/c7fb86aa678118d914871bd9c28d53edf46aba711d03ab2f374256a6e2ef36c6.png)
 
 *Jurassic World Collection*
 
@@ -276,16 +276,16 @@ Plus, *Secret Lair* will join in the celebration with even more cards—we'll sh
 
 ## *The Lost Caverns of Ixalan* Details
 
-![The Lost Caverns of Ixalan Set Logo](https://media.wizards.com/2023/images/daily/en_3IDr80rFP5G.png) 
+![The Lost Caverns of Ixalan Set Logo](https://i.ormos.uk/e1/3c/e13c8a8ceb285a2c735fcb4bbf83e434b18b35f7f607b2538d51d599c91c3f8d.png)
 
-![The Lost Caverns of Ixalan Set Symbol](https://media.wizards.com/2023/images/daily/0FjPUcJNI0G.png)
+![The Lost Caverns of Ixalan Set Symbol](https://i.ormos.uk/3c/98/3c9849b24f0964279334d333d9b59f92c396a690adc54bd8d9663d983033a41f.png)
 
 *The Lost Caverns of Ixalan* 
 
-![The Lost Caverns of Ixalan Commander Set Symbol](https://media.wizards.com/2023/images/daily/uxnCZObZcJN.png)  
+![The Lost Caverns of Ixalan Commander Set Symbol](https://i.ormos.uk/bf/80/bf80d12de22acf1d66da91fdefcba2da485bdd1efabd7b82ba20391137333f6a.png)\
 *The Lost Caverns of Ixalan* Commander 
 
-![Special Guests Set Symbol](https://media.wizards.com/2023/images/daily/mfXfUbpcYYQ.png)  
+![Special Guests Set Symbol](https://i.ormos.uk/f6/50/f65068babc2abaf06607a95f0b4e082b0bd0eebd0fb2488e3973543297348899.png)\
 *Special Guests* 
 
  
@@ -300,49 +300,49 @@ Plus, *Secret Lair* will join in the celebration with even more cards—we'll sh
 
 ## Preorder Now
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20230922000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/kzrtUOtFm) 
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20230922000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/kzrtUOtFm)
 
  
 
 *The Lost Caverns of Ixalan* is available to preorder at [your local game store](https://web.archive.org/web/20230922000000/https://locator.wizards.com/), online at [Amazon](https://gtly.to/kzrtUOtFm), and elsewhere *Magic* products are sold.
 
-![The Lost Caverns of Ixalan Draft Booster Display](https://media.wizards.com/2023/images/daily/en_BPwC9oRSH3n.png)
+![The Lost Caverns of Ixalan Draft Booster Display](https://i.ormos.uk/09/30/0930778e3566445baa9c80cd94a13bd8e7c3919321cc6cf974b860d0ccaa5c54.png)
 
 *The Lost Caverns of Ixalan* Draft Booster Display
 
-![The Lost Caverns of Ixalan Set Booster Display](https://media.wizards.com/2023/images/daily/en_5jX19Z8sVhp.png)
+![The Lost Caverns of Ixalan Set Booster Display](https://i.ormos.uk/36/2e/362e45aba5825d6636b23c137dbcbcdfe4580398f14090c2ae0cb06b2815bb5d.png)
 
 *The Lost Caverns of Ixalan* Set Booster Display
 
-![The Lost Caverns of Ixalan Collector Booster Display](https://media.wizards.com/2023/images/daily/en_FxA6F3AuJBP.png)
+![The Lost Caverns of Ixalan Collector Booster Display](https://i.ormos.uk/2e/ee/2eee929c56f4eb18dd2fb8da24a903dc3a43526c3c74c552c2a43154a534c806.png)
 
 *The Lost Caverns of Ixalan* Collector Booster Display
 
-![The Lost Caverns of Ixalan Bundle](https://media.wizards.com/2023/images/daily/en_m2uK38ekqxQ.png)
+![The Lost Caverns of Ixalan Bundle](https://i.ormos.uk/a7/e2/a7e25b55c5074a246fb8b3c22f553570d4f489e2604aad0a68fc27537c21fc23.png)
 
 *The Lost Caverns of Ixalan* Bundle
 
-![The Lost Caverns of Ixalan Bundle: Gift Edition](https://media.wizards.com/2023/images/daily/hGiVJyT3jCo.png)
+![The Lost Caverns of Ixalan Bundle: Gift Edition](https://i.ormos.uk/f7/01/f701dd1c27a0c3c23b87b9a53a04aab61d10234c1534805087d3c682154cbe33.png)
 
 *The Lost Caverns of Ixalan* Bundle: Gift Edition
 
-![The Lost Caverns of Ixalan Prerelease Pack](https://media.wizards.com/2023/images/daily/en_dP44SmzWbMC.png)
+![The Lost Caverns of Ixalan Prerelease Pack](https://i.ormos.uk/1f/40/1f4007677bc3df7b307965d4a961a810e625fabb557e6239f059efc173d31e3f.png)
 
 *The Lost Caverns of Ixalan* Prerelease Pack
 
-![The Lost Caverns of Ixalan Ahoy Mateys Commander Deck](https://media.wizards.com/2023/images/daily/en_NTJoZlNtjyP.png)
+![The Lost Caverns of Ixalan Ahoy Mateys Commander Deck](https://i.ormos.uk/3e/95/3e9590dda9858852f24536f743673ca8525a3bdbd716a72a5e3b32f35cccd95f.png)
 
 *The Lost Caverns of Ixalan* Ahoy Mateys Commander Deck
 
-![The Lost Caverns of Ixalan Blood Rites Commander Deck](https://media.wizards.com/2023/images/daily/en_JBRYmYZLfZU.png)
+![The Lost Caverns of Ixalan Blood Rites Commander Deck](https://i.ormos.uk/78/f9/78f9d4f818a9764ce0250c805ace8c6c00fc635569cb7a7dcaf72811ed080a59.png)
 
 *The Lost Caverns of Ixalan* Blood Rites Commander Deck
 
-![The Lost Caverns of Ixalan Explorers of the Deep Commander Deck](https://media.wizards.com/2023/images/daily/en_maBBlhD3ioG.png)
+![The Lost Caverns of Ixalan Explorers of the Deep Commander Deck](https://i.ormos.uk/9d/5c/9d5c4a13d866dc00134632955e1997b38df51c5ef264ebad62a7a236fb8a47f1.png)
 
 *The Lost Caverns of Ixalan* Explorers of the Deep Commander Deck
 
-![The Lost Caverns of Ixalan Veloci-Ramp-Tor Commander Deck](https://media.wizards.com/2023/images/daily/en_M5ARuzqNxBn.png)
+![The Lost Caverns of Ixalan Veloci-Ramp-Tor Commander Deck](https://i.ormos.uk/c1/6e/c16ef444a22867bb32401385996a2f513844647c467071290fc132723f8666c9.png)
 
 *The Lost Caverns of Ixalan* Veloci-Ramp-Tor Commander Deck
 

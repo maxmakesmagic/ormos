@@ -73,7 +73,7 @@ I started with Cifka after watching him take down Hall of Famer Gabriel Nassif i
 
 All of which fit in exactly to the plan he developed heading into the tournament.
 
-![](http://media.wizards.com/2014/events/ptktk/cifka_draft.jpg)
+![](https://i.ormos.uk/d1/67/d167884833bc495517b34124e8c911851e7b08064634b97d81eac39dd8290617.jpg)
 
 *The Temur mythic is one of the few cards that will convince Cifka to add a third color, as he did in his second draft of the tournament.*
 

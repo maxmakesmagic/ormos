@@ -71,7 +71,7 @@ While most players are pairing green with white for access to [Gideon, Ally of Z
 
 And what a top end it is. [Dragonlord Atarka](https://web.archive.org/web/20160625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka) — the deck's only red card — is joined by [World Breaker](https://web.archive.org/web/20160625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=World+Breaker), [Woodland Bellower](https://web.archive.org/web/20160625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodland+Bellower) and all the way up to [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20160625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger).
 
-**![](http://media.wizards.com/2016/events/gppit16/GP_PITT16_Black.jpg)**  
+**![](https://i.ormos.uk/39/a0/39a09eb2f9dadc933edfac0d9f7af4ce025598bf83f955926a591deba8573a6e.jpg)**\
 *Tenth-ranked Sam Black may not be playing the tournament’s most popular deck, but he did find plenty of success with his innovative Jund build.*
 
 “I want to go over the top of my opponents, and dragons that are good against planeswalkers are the best way to do that,” said Black, who had spent some time testing with [Dragonlord Silumgar](https://web.archive.org/web/20160625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Silumgar) before the tournament. “Silumgar is good, but Atarka is a lot more reliable because even if they kill it you always got an Atarka's worth of value.”

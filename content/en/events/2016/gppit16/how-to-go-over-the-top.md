@@ -64,7 +64,7 @@ What began as a few targeted sideboard options for the long game — [Tragic Arr
 
 “You need to be able to go over the top in the grindy mirrors,” explained Matt Severa, who is playing [Eldrazi Displacer](https://web.archive.org/web/20160625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Displacer) this weekend to try and do just that. “The aggressive white weenie decks have not been performing because it's so hard to be more efficient than [Collected Company](https://web.archive.org/web/20160625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company), so people are planning for ways to beat the green-white deck in the long games.”
 
-![](http://media.wizards.com/2016/events/gppit16/gppitt16_over_severa.jpg)  
+![](https://i.ormos.uk/c7/79/c7797dfe6c8df2727b132b9a613967f7db412a59e3d04f944417ecb8c42a5722.jpg)\
 *Matt Severa knows his way around a long, grindy match, and arrived in Pittsburgh prepared to fight that battle.*
 
 The metagaming changes come in the subtle and the flashy. Cutting a few [Declaration in Stone](https://web.archive.org/web/20160625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Declaration+in+Stone) to avoid giving opponents a clue will fly under the radar, but going so far as to play [Chandra, Flamecaller](https://web.archive.org/web/20160625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Flamecaller) — as [Raphael Levy](http://magic.tcgplayer.com/db/article.asp?ID=13328&writer=Raphael+Levy&articledate=6-10-2016) did to win Grand Prix Manchester — is a bit more jarring.

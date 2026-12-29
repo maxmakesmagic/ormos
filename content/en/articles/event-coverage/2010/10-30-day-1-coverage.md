@@ -498,7 +498,7 @@ Between [Deathmark](https://web.archive.org/web/20101030000000/https://gatherer.
 
 One of the good things about the 'no sell' list is that because Belledin works in oils, they are just great to put up on the wall.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpboch10/srtfully%20done.jpg"></div>&#10;&#10;			<div><i>Artfully done.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/6e/93/6e93e9f3be592f66822844f52cdaaab4f6a5c1a041ff1fa7da55514d79642d3f.jpg"></div>&#10;&#10;			<div><i>Artfully done.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 "I am an oil painter for better or for worse. I guess that makes me a bit of a dinosaur. I have sometimes had to make small modifications digitally but really, I feel a bit rubbish with digital - it just doesn't flow for me in the same way."
 

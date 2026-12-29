@@ -65,7 +65,7 @@ already, just a few picks into the first Day 2 draft. He grabbed [Bygone Bishop]
 
 This draft was the champ’s ninth or tenth draft in the format. He felt he had a pretty good handle on things when it came to when to commit. “Flexibility is good, but committing to one color early isn’t really a problem.” But like most formats, he was wary of two-color early picks. “The Planeswalkers, and the enchantments with off-color activations are really risky.”
 
-![](http://media.wizards.com/2016/events/gpalb16/Manfield-Drafting.jpg)
+![](https://i.ormos.uk/04/2c/042c09dfe5b67da311c57fa154c87822ff4f51e05f8140d5aaf6af53f520a986.jpg)
 
 In the first pack Manfield stayed solid, while passing some solid other colors, until he saw a sixth pick [Aberrant Researcher](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aberrant+Researcher). “It’s not amazing or anything, but I was like, ‘Oh, I guess I’m supposed to take this.’” Though Blue had be going around previously, that high of a card was good enough for him to make the switch. “It’s pretty good, and that was definitely later than I was expecting it.”
 
@@ -73,7 +73,7 @@ In the first pack Manfield stayed solid, while passing some solid other colors, 
 
 “I hadn’t drafted this archetype before, but I think it can work pretty well.” He made some specific picks to make that possible. Out of packs two and three, both his first picks were two-drops—Thraben Gargoyle and [Unruly Mob](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unruly+Mob). And he picked them over much more powerful cards. This led into how important Seth feels low drops are in the format.
 
-![](http://media.wizards.com/2016/events/gpalb16/Manfield-Playing-1.jpg)
+![](https://i.ormos.uk/2b/e6/2be6ae89f86a59b32a1fb85dcafe66187a69c8ffba0df4e9171e1b82da8e23c3.jpg)
 
 “It’s not that the format’s blazingly fast ... but the rewards for the top-end just aren’t there,” he said. Or at least aren’t there as strongly as they often are (unless you’re in a linear archetype like Rise from the Tides—see Jake Van Lunen’s article on [Chris Fennell’s masterpiece](/en/events/2016/gpbar16/the-best-draft-deck-ever-chris-fennells-blue-black-spells)). Add that to the Clue tokens to use your extra mana, and you have a smaller-costed format.
 
@@ -83,7 +83,7 @@ In the first pack Manfield stayed solid, while passing some solid other colors, 
 
 “If I put the Censer on one of these [Drownyard Explorers](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drownyard+Explorers) they’re 4/5 vigilance that drew me a card.” That seemed worth it to him, though he was still unsure about his last choice. “Still trying to figure out how many lands to play. I’m pretty low, I could go to 16.” But looking at his two [Angelic Purge](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Purge)s, he considered otherwise. “I can usually afford to sacrifice two lands but maybe not if I have sixteen ... unconditional removal in this format is just so good.”
 
-![](http://media.wizards.com/2016/events/gpalb16/Manfield-Playing-2.jpg)
+![](https://i.ormos.uk/a1/50/a150d828637cefb5754f66c7b677c875fda2aa6635b73274931354584a32ca5d.jpg)
 
 Manfield settled on 17 lands, and wound up with a solid deck. When East-West Bowl teammate and Pro Tour *Oath of the Gatewatch* Top 8 finisher Andrew Brown saw the deck, he immediately said, “Wow. Ok. That’s a good deck.” Manfield just smirked.
 

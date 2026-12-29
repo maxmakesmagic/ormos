@@ -54,11 +54,11 @@ render_recovery: []
 ---
 Which clan do you like to draft the most? 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Han-Bing2.jpg)
+![](https://i.ormos.uk/46/04/4604fb4dfacf86e02ab6208af843f162306dc556038c82d77a94349f2f4da032.jpg)
 
  ***Han Bing:** Mardu. I love the raid mechanic and it allows me to build the best tempo-based deck.* 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Shouta-Yasooka.jpg)
+![](https://i.ormos.uk/d1/ec/d1ec79bc5af5364ac40e73e1d1606ca6a7154dc2c66b45c4c3d419ceb6ca4bd1.jpg)
 
  ***Shouta Yasooka:** Sultai or five-color control. Delve is very powerful.* 
 
@@ -66,15 +66,15 @@ Which clan do you like to draft the most?
 
  ***Zhang Mengqiu:** Abzan. Outlast is a very good mechanic and cards like [Abzan Falconer](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Falconer) can dominate the board.* 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Albertus-Law.jpg)
+![](https://i.ormos.uk/49/f6/49f68ebc4f82c57edffd66c8dce46a899d235787a58639b3b5845fbe87eb93f1.jpg)
 
  ***Albertus Law:** Raid is easy to trigger and many of the Raid cards are very solid on its own.* 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Yuuki-Ichikawa.jpg)
+![](https://i.ormos.uk/2b/c0/2bc00cd697ad23d314359a90f3eb1b63e4dfd3bed52a7ff07b76e565490144d4.jpg)
 
  ***Yuuki Ichikawa:** Sultai. Talgam's Scheming and [Scout the Borders](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scout+the+Borders) make the deck broken.* 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Ryan-Young.jpg)
+![](https://i.ormos.uk/45/a5/45a5407092b9efd4b34853e4952eed9e8882f69a6028ad1a4564640d63d6a457.jpg)
 
  ***Ryan Young:** Abzan or Sultai. I like to start off by drafting black and green cards then decide my third color later.* 
 

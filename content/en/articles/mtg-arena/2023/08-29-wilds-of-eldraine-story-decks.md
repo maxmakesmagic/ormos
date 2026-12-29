@@ -73,13 +73,13 @@ Keep watch on this page as more story decks are added over the next week. Each n
 
 Be sure to check out the [*Wilds of Eldraine* Card Image Gallery](https://web.archive.org/web/20230829000000/https://magic.wizards.com/en/products/wilds-of-eldraine/card-image-gallery) and the [*Wilds of Eldraine* Mechanics](/en/articles/feature/2023/08-15-wilds-of-eldraine-mechanics) to learn the cards and how they work in the new set.
 
-![Edgewall Inn card art by Deborah Garcia](https://media.wizards.com/2023/images/daily/cardart_edgewall_inn.jpg)
+![Edgewall Inn card art by Deborah Garcia](https://i.ormos.uk/46/ee/46ee64c00794262765013f4282112d42a4edc69f73661646527bdf6c2417f838.jpg)
 
 Edgewall Inn | Art by [Alayna Danner](https://web.archive.org/web/20230829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5b%22Alayna%20Danner%22%5d)
 
 ## Gruff 'n' Tuff
 
-![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png) ![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png) ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)
+![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png) ![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png) ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)
 
 (Sultai)
 
@@ -125,7 +125,7 @@ One, two, and brother three, not afraid of a troll are thee! Dance along the bea
 
 ## Heroic Quests
 
-![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png) ![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png) ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png)
+![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png) ![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png) ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png)
 
 (Naya)
 
@@ -177,7 +177,7 @@ Ever had a fae lord summon you for a grand adventure to save the plane? Kellan h
 
 ## Brawl at the Ball (Archetype Focused)
 
-![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png) ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png)
+![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png) ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png)
 
 (Boros)
 
@@ -225,7 +225,7 @@ Grab your fanciest armor and best sword, because it's time for the brawl! Join A
 
 ## Red Riding, Witch Fighting (Archetype Focused)
 
-![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png) ![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)
+![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png) ![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)
 
 (Gruul)
 
@@ -272,7 +272,7 @@ Alone in the woods? No problem—Ruby's got you covered! Re-enact the story of k
 
 ## Awaken for Peace
 
-![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png) ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png) ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png)
+![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png) ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png) ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png)
 
 (Jeskai)
 
@@ -320,7 +320,7 @@ Will has ascended to king of the realm in the aftermath of the Phyrexians. With 
 
 ## Slumber for War
 
-![White mana symbol](https://media.wizards.com/2023/images/daily/w.png) ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png) ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png)
+![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png) ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png) ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png)
 
 (Mardu)
 
@@ -369,7 +369,7 @@ Rowan has turned twisted, her brother is weak, and her parents lied all the way 
 
 ## Piping-Hot Pests (Archetype Focused)
 
-![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png) ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png)
+![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png) ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png)
 
 (Rakdos)
 
@@ -417,7 +417,7 @@ Food everywhere, great tunes, and a huge community of friends—working for Lord
 
 ## Insomniacs Anonymous (Archetype Focused)
 
-![White mana symbol](https://media.wizards.com/2023/images/daily/w.png) ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png)
+![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png) ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png)
 
 (Orzhov)
 
@@ -465,7 +465,7 @@ A juicy apple and the perfect sleep aid, Eriette has the hottest health trend fo
 
 ## Bad Apprenticeship (Archetype Focused)
 
-![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png) ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png)
+![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png) ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png)
 
 (Izzit)
 
@@ -510,7 +510,7 @@ Between studying spells, sorting the library, and cleaning the tower, being a so
 
 ## Hylda's Icy Reach (Archetype Focused)
 
-![White mana symbol](https://media.wizards.com/2023/images/daily/w.png) ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)
+![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png) ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)
 
 (Azorius)
 
@@ -557,7 +557,7 @@ Sleet. Hail. Snowcaps and glaciers. Hylda made her sanctuary of ice, and intrude
 
 ## Giant's Loot
 
-![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png) ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png) ![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)
+![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png) ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png) ![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)
 
 (Temur)
 
@@ -607,7 +607,7 @@ Move over amateurs, because the ultimate collector is here, and she's down from 
 
 ## Candy and Crumbs (Archetype Focused)
 
-![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png) ![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)
+![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png) ![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)
 
 (Golgari)
 
@@ -654,7 +654,7 @@ Greta has lost her brother. To make matters worse, now her only revenge is to ta
 
 ## Beanstalk Blitz (Archetype Focused)
 
-![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png) ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)
+![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png) ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)
 
 (Simic)
 
@@ -702,7 +702,7 @@ Everyone loves to strike gold—some dig for it, some stumble upon it, Troyan .
 
 ## Beauty and the Beasts (Archetype Focused)
 
-![White mana symbol](https://media.wizards.com/2023/images/daily/w.png) ![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)
+![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png) ![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)
 
 (Selesnya)
 
@@ -747,7 +747,7 @@ Love is blind. But it should still notice when your partner turns into a hairy w
 
 ## Zzzzz... (Archetype Focused)
 
-![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png) ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)
+![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png) ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)
 
 (Dimir)
 

@@ -242,7 +242,7 @@ Last time I looked at a Standard deck, I worked on something that was practicall
 
 How does a third-turn kill in *Standard* sound to you?
 
-![](http://media.wizards.com/images/magic/daily/rc/rc197_ink.jpg) 
+![](https://i.ormos.uk/30/e5/30e5721609e014c0e0834cbca48ef8c1b62025888eb2f5c44a152ffb595b59ae.jpg)
 
 Inkmoth Nexus | Art by [Jung Park](https://web.archive.org/web/20120529000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Jung+Park%22])
 
@@ -323,7 +323,7 @@ Let's take a look at today's deck, submitted in by Robbi Ramirez.
 
 This deck's plan is to be the stereotypical school cafeteria lunch lady, doling out overly generous helpings of poison counters as consistently as possible. It wants to hit hard and fast, winning the game before the opponent can go over the top with a powerful endgame. By using cheap infect creatures in tandem with extremely efficient power-increasing spells, you can put pressure on your opponent in a hurry.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc197_wil.jpg) 
+![](https://i.ormos.uk/0e/74/0e745f7bab5268e7620f4f7853c97192f0ed326079ff3f2fad6be12daeb226e7.jpg)
 
 Wild Defiance | Art by [Slawomir Maniak](https://web.archive.org/web/20120529000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Slawomir+Maniak%22])
 
@@ -401,7 +401,7 @@ This is a nice way to push your creature through for lethal poison and also serv
 
 Ah, yes, Constructed staple Artful Dodge.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc197_fan.jpg) 
+![](https://i.ormos.uk/5d/b9/5db98959b2130acfd53f5dea16df0b9e4d6a86ff5beec5c2b2e2d3228e897c02.jpg)
 
   
 
@@ -417,7 +417,7 @@ But before we get into what I do recommend adding, it's worth talking about what
 
 On the surface, these seem completely sweet in an infect deck. If you play turn-one Glistener Elf and miracle Blessings of Nature on turn two, you're in *pretty* good shape.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc197_inc.jpg) 
+![](https://i.ormos.uk/81/9a/819a7f5dc54ac758bfd2e0078c7d32519a0c036d8ef33392044c80e99f6589c5.jpg)
 
 Increasing Savagery | Art by [Steve Prescott](https://web.archive.org/web/20120529000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Steve+Prescott%22])
 
@@ -522,7 +522,7 @@ Before going over the sideboard plans, let me explain what each card is there fo
 
 In a deck like this, you have to be wary of sideboarding too much. This deck's core strategy is solid, and often players will over-sideboard and remove crucial pieces. You don't want to sideboard too much unless you're aware of the large ramifications it can have on your deck.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc197_rat.jpg) 
+![](https://i.ormos.uk/c5/80/c580db7b9ac751f24abb9f5f674bb9597d780b7bd76e659f67db95812661491a.jpg)
 
 Ratchet Bomb | Art by [Austin Hsu](https://web.archive.org/web/20120529000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Austin+Hsu%22])
 
@@ -549,7 +549,7 @@ Let's take a look at each kind of matchup:
 
 These matchups depend a lot on what kind of beatdown decks you are playing against. In general, you want to make sure you don't get blown out by their removal spells and that you can attack past them for an infect victory. The methods of doing that depend on the deck. The one tenet is that, especially against beatdown, you definitely want to be careful not to change too much while sideboarding or the core strategy of your deck might just cease to function.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc197_apo.jpg) 
+![](https://i.ormos.uk/c7/91/c791ff77eebaec31da242e3b97d1e53dcd0a3e5824d20d7584aa8210724e7b17.jpg)
 
 Apostle's Blessing | Art by [Brad Rigney](https://web.archive.org/web/20120529000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Brad+Rigney%22])
 
@@ -589,7 +589,7 @@ It is worth noting that sometimes the game will work out differently, opening wi
 
 Just as with beatdown, what exactly to sideboard depends on the nature of their decks. You might want to leave Gut Shot in, for example, if they are reanimator with a bunch of mana Elves. In general Resolve is good, but against Birthing Pod you don't even want them.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc197_cor.jpg) 
+![](https://i.ormos.uk/69/ef/69efda5923675b818af8c3c5d2d9c271e602e4e993271fc89253986099e02ce5.jpg)
 
 Corrupted Resolve | Art by [Greg Staples](https://web.archive.org/web/20120529000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Greg+Staples%22])
 

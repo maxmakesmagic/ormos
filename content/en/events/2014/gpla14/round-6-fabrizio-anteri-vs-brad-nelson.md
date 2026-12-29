@@ -70,7 +70,7 @@ In the first game Nelson's deck did exactly what it was supposed to—one-for-on
 
 "You have three cards?" Nelson asked. He used [Hordeling Outburst](https://web.archive.org/web/20141019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst) to get a little presence on the board. Each player went back and forth countering or killing each other's spells, but Nelson was getting the better end each time. [End Hostilities](https://web.archive.org/web/20141019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=End+Hostilities) from Anteri against three Goblin tokens was a net win. Tapping out with not presence of his own wasn't the way Anteri would win this game.
 
-![](http://media.wizards.com/2014/events/gpla14/R6%20-%20Anteri.jpg)
+![](https://i.ormos.uk/69/4a/694a3a1b425f1f16468449c863f7c34788501c8b8f86b6100e595dde7a35fb51.jpg)
 
 *Fabrizio Anteri*
 

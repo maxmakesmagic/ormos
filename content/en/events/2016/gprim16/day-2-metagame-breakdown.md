@@ -60,7 +60,7 @@ In Rimini, however, fewer than 1,000 players registered for the main event, whic
 
 According to this data, there are four big archetypes in Standard: Bant Company, U/R Fevered Burn, W/B Control, and Emrakul decks. (The class of Emrakul decks, good in total for 14.1% of the metagame, contains Temur Emerge, R/G Ramp, and Jund Delirium.) Together, these four make up almost 3/4th of the entire Day 2 field. 
 
-![](http://media.wizards.com/2016/events/gprim16/Day-2-Pie-Chart.jpg)
+![](https://i.ormos.uk/99/1e/991ef4df080aa822d42fe38e36876f12ab2dea1b35a0e5d19fc0069c3dfdd0f1.jpg)
 
 While Bant Company, W/B Control, and Emrakul decks were seen in the Top 8 of [Pro Tour *Eldritch Moon*](/en/articles/event-coverage/undated/pro-tour-eldritch-moon) last weekend, the breakout deck for this weekend is U/R Fevered Burn. 
 

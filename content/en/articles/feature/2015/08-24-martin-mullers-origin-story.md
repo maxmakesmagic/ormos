@@ -65,7 +65,7 @@ Not every *Magic* player at the World Championship has been playing since the 
 
 And then there's Martin Müller, this year's youngest competitor at seventeen years old and the prologue of the very prominent rise of Scandinavian players that we have seen since the 2014 World *Magic* Cup. More on that in a moment. Let's start with where it all began.
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_muller.jpg)  
+![](https://i.ormos.uk/74/26/7426623f832a8b735d544948e3daad7727732d8abfa3f070b2ace4df008293f9.jpg)\
 *2015 World Championship Competitor Martin Müller*
 
 "My *Magic* story started the classic way," Müller recalled. "I was twelve years old and *Scars of Mirrodin* was just released. I had a friend in school that was trying to convince me to go to this *Magic* store called Fanatic in Roskilde, Denmark. The store I went to was luckily very good at creating a fun environment and hosting tournaments for players under 18 every Friday before FNM. Ever since that day, I was hooked."
@@ -76,7 +76,7 @@ While Müller's history in the game is relatively short, he has quickly taken th
 
 While Pro Tour *Born of the Gods* may have been Müller's first Pro Tour experience, it would be far from his last. Müller finished 17th place at his very first Pro Tour, earning him $2,500 and an invitation to the next one, where he finished 45th and earned $1,500. He continued the streak into Pro Tour *Magic 2015* with a 66th place finish for $1,000 and enough Pro Points to lead Denmark as its team captain…
 
-![](http://media.wizards.com/2015/events/2015wc/WC-20141207-3833.jpg)
+![](https://i.ormos.uk/cd/82/cd827b6a6466560e2e7e6d716982d105cfa9269535190e73f262c3e19fcd00e8.jpg)
 
 …which, to say the least, was a pretty reasonable weekend for Müller and his team.
 

@@ -84,7 +84,7 @@ It was all Nissa could do to keep up—with the events of the day, with Chandra'
 
 "The Dhund," Mrs. Pashiri said, shaking her head. "Of all places."
 
-![](http://media.wizards.com/2016/images/daily/cardart_KLD_Oviya-Pashiri.jpg)
+![](https://i.ormos.uk/20/e9/20e9f0cf6dff4f934ede6581b37593ebc33a4165aafcc4cfa234c35d60c0a364.jpg)
 
 [Oviya Pashiri, Sage Lifecrafter](https://web.archive.org/web/20160928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oviya+Pashiri%2C+Sage+Lifecrafter) | Art by [Magali Villeneuve](https://web.archive.org/web/20160928000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Magali%20Villeneuve%22%5D)
 
@@ -126,7 +126,7 @@ Chandra looked physically pained by having to stay in her seat while a small ski
 
 But for those few minutes, away from the lights and the noise and the people of the city, Nissa looked up at the stars and the swirling, shifting blues of the aethersphere and felt calm...tempered only by the nagging worry that Chandra, in her anger and impatience, might set their little boat on fire. The strongest aether current in the sky mirrored the path of the river almost perfectly, and Nissa could *feel* the agreement between them, as if aether and water were companions bound on the same journey together.
 
-![](http://media.wizards.com/2016/images/daily/cardart_KLD_Island-3.jpg)
+![](https://i.ormos.uk/f7/b2/f7b20f95d70757da3cfbefef1f1518ce8094db08ca8b7b422aa617447c95be95.jpg)
 
 [Island](https://web.archive.org/web/20160928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=417828) | Art by [Johannes Voss](https://web.archive.org/web/20160928000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Johannes%20Voss%22%5D)
 
@@ -136,7 +136,7 @@ But in the whirlwind of fighting Eldrazi, she had found little opportunity to so
 
 When she touched Ashaya, energy...mana...no, *life* flowed between them, uniting them—joining Nissa to the natural essence of Zendikar. The closest she had come to that with anyone else was Jace's wordless communication, the directness of his thoughts in her mind. In the heat of battle with the other Planeswalkers, with Jace facilitating their communication, she could control the flow of mana among them. She could lose herself in that flow and let herself be a part of their larger effort. She and Chandra had shared a powerful bond in those moments, open together to the flow of magic through the planes.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Nissa-Voice-of-Zendikar.jpg)
+![](https://i.ormos.uk/82/79/8279758859d2561a18601932fd217d2498d9fc72e3d481235a1d21deb1b4f105.jpg)
 
 [Nissa, Voice of Zendikar](https://web.archive.org/web/20160928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Voice+of+Zendikar) | Art by [Raymond Swanland](https://web.archive.org/web/20160928000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Raymond%20Swanland%22%5D)
 
@@ -158,7 +158,7 @@ Chandra wheeled on her, eyes blazing. "I don't *want* to calm down," she said, h
 
 *Interesting,* she thought. Aether traced winding paths through her awareness, blown by stray gusts of wind, carried by ventilation systems. *I wonder...*
 
-![](http://media.wizards.com/2016/images/daily/cardart_KLD_Nissa-Vital-Force.jpg)
+![](https://i.ormos.uk/70/00/70000903125f6348a69c0f8ea54d4d4020d79c269346fd2440663b22495fd8dd.jpg)
 
 [Nissa, Vital Force](https://web.archive.org/web/20160928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Vital+Force) | Art by [Clint Cearley](https://web.archive.org/web/20160928000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Clint%20Cearley%22%5D)
 
@@ -188,7 +188,7 @@ Nissa met her gaze, and suddenly all of Chandra's pain and anger and frustration
 
 The world suddenly sprawled vast across her awareness, like a map unrolled and spread upon a table. Aether flowed through the plane like a vast river network, soaring through the sky here, dipping down to kiss the earth there; mirroring the paths of streams at times, winding through city streets at others. Refined aether, a different taste, streamed through pipelines above and below the street. Little knots of concentrated aether nestle underground in places, where it could not flow as easily.
 
-![](http://media.wizards.com/2016/images/daily/cardart_KLD_Attune-with-Aether.jpg)
+![](https://i.ormos.uk/d3/4f/d34f5cfefda74efd4591345642620f6783f139890252bf96e10c291e768fc28f.jpg)
 
 [Attune with Aether](https://web.archive.org/web/20160928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Attune+with+Aether) | Art by [Wesley Burt](https://web.archive.org/web/20160928000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Wesley%20Burt%22%5D)
 
@@ -216,7 +216,7 @@ As if accepting Chandra's invitation, a massive hulk of a man strode over, backe
 
 "Hey, now," he said. "Where do you think you're going?"
 
-![](http://media.wizards.com/2016/images/daily/cardart_KLD_Embraal-Bruiser.jpg)
+![](https://i.ormos.uk/0a/7f/0a7f7429872222001d2a070287ec02b1f5e9ad75da5bcbf863212784db5ed7d6.jpg)
 
 [Embraal Bruiser](https://web.archive.org/web/20160928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embraal+Bruiser) | Art by [Sidharth Chaturvedi](https://web.archive.org/web/20160928000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Sidharth+Chaturvedi%22%5d)
 
@@ -308,7 +308,7 @@ Mrs. Pashiri stood at a four-way intersection of unmarked identical tunnels some
 
 Pouring a blast of fire down the tunnel to the right, Chandra roared, "No!" The twin roars of the flames and her voice echoed in the small passages. "You've been leading us around in circles while they have my mom?" She wheeled around and grabbed Nissa's shoulders again. "Nissa! Do your thing. Feel the aether flow or whatever. Figure it out!"
 
-![](http://media.wizards.com/2016/images/daily/cardart_KLD_Furious-Reprisal.jpg)
+![](https://i.ormos.uk/70/7a/707a509267001a3be1c7d5673a6bbba4baa6993f505d42acf5b87c0b037b116b.jpg)
 
 [Furious Reprisal](https://web.archive.org/web/20160928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furious+Reprisal) | Art by [Svetlin Velinov](https://web.archive.org/web/20160928000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Svetlin%20Velinov%22%5D)
 
@@ -354,7 +354,7 @@ There could be no question now that they were on the right track, and Nissa expe
 
 Nissa looked up and saw armored figures closing in on them from every side, the blue glow from the aether pipeline glimmering on metal armor and drawn blades.
 
-![Art by Victor Adame Minguez](http://media.wizards.com/2016/images/daily/story4r7_KLD_qpHd0df8SQ.jpg)
+![Art by Victor Adame Minguez](https://i.ormos.uk/52/00/520023632d75d0e1abc6c3b31b125ce4476009357ae2d3b2523136931cdfc4a4.jpg)
 
 Art by [Victor Adame Minguez](https://web.archive.org/web/20160928000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Victor+Adame+Minguez%22%5d)
 
@@ -400,7 +400,7 @@ Baral did not turn back around, and his voice was barely audible. "No."
 
 Chandra roared, all words banished from her mind, and a wave of fire erupted from her body and crashed against the door. Like the sea washing against the great dam of Sea Gate, it sent up a great spray of blue sparks and then turned back on her.
 
-![](http://media.wizards.com/2016/images/daily/cardart_ZEN_Chandra-Ablaze.jpg)
+![](https://i.ormos.uk/c0/8f/c08fef631545880e63e117a1c6f6606d8ef89b92fb1a78aad6e4aa2b7f698abf.jpg)
 
 [Chandra Ablaze](https://web.archive.org/web/20160928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Ablaze) | Art by [Steve Argyle](https://web.archive.org/web/20160928000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Steve%20Argyle%22%5D)
 
@@ -478,7 +478,7 @@ For just a moment, it looked like it was working—Chandra's arm moved forward..
 
 "Damn it!" she yelled. "Damn you, Baral! Damn you, Consulate! Damned Kaladesh! Why the hell did I ever come back here? Damn-damn-damn-damn-damn!" She accented each expletive by slamming her fist into the door, creating a little spray of blue sparks each time.
 
-![](http://media.wizards.com/2016/images/daily/cardart_KLD_Deadlock-Trap.jpg)
+![](https://i.ormos.uk/db/19/db1950e56a6e8716eaf4e3c7d8651ae7add64bdc147a358636c9231266cfa8c8.jpg)
 
 [Deadlock Trap](https://web.archive.org/web/20160928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadlock+Trap) | Art by [Jason Rainville](https://web.archive.org/web/20160928000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jason%20Rainville%22%5D)
 
@@ -506,7 +506,7 @@ Nissa blinked. "Being a part of something larger than ourselves..."
 
 "No. Just being a part of *something.* Together. Having a family, no matter what plane we're on." She smiled weakly. "Having friends."
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Zendikar-Resurgent.jpg)
+![](https://i.ormos.uk/3d/dc/3ddc17a46014fb421368a12c9edf5354803c22b37f0382ceb8e877879408de20.jpg)
 
 [Zendikar Resurgent](https://web.archive.org/web/20160928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zendikar+Resurgent) | Art by [Chris Rallis](https://web.archive.org/web/20160928000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rallis%22%5D)
 

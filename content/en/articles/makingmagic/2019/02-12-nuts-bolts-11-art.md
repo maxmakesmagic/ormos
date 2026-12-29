@@ -134,7 +134,7 @@ A big part of game design is creating an emotional response in your players. The
 
 I played many finalized, completed sets on stickers. It was just the reality of how R&D played *Magic*. And then, we would get the boosters in of the actual product. The first game with actual cards was such a different experience. None of the text was different. The only change was the addition of art, and it felt like a different, better set. R&D realized this was so important that we changed how we made playtest cards to maximize the ability to get art on the cards as early in the process as possible. We won't even do an outside playtest without art (provided the art exists at the time).
 
-![Modern Playtest Cards](https://media.wizards.com/2018/images/daily/kqKP58ZMsb.png)
+![Modern Playtest Cards](https://i.ormos.uk/0f/20/0f20b517d9d21436a99a2003758be1080cf55708cd827c0fc23e0fc9e7e5d58a.png)
 
 When Richard Garfield first tested *Magic* with his playtesters, he made tiny pieces of cardboard (about three inches by one and a half inches) with the text photocopied on them. Even those earliest playtest cards had pictures on them because Richard understood the very concept I'm explaining now—pictures help convey the flavor and make the game a richer experience.
 

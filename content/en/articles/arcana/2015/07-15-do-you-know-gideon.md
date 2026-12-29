@@ -78,7 +78,7 @@ Let's get started!
 9.   Though not depicted in the name or flavor text (so no Gatherer search, ya cheater), Gideon is featured in the art of what alternate-win condition card from *Rise of the Eldrazi*?
 10.  What was the name of the unofficial "king" of the prison where Kytheon was jailed?
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_GideonBattleForged.jpg)
+![](https://i.ormos.uk/63/bc/63bc205b07393796783d8e26f9372de74088c52133f7ff6272123bf8468871d0.jpg)
 
 [Gideon, Battle-Forged](https://web.archive.org/web/20150715000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Battle-Forged) | Art by [Willian Murai](https://web.archive.org/web/20150715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5b%22Willian%20Murai%22%5d)
 

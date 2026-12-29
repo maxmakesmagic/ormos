@@ -71,7 +71,7 @@ archive_source:
   sha256: 227c13690f63aba139f8eec602c51849cab9f4f1aef832624ec7413d8cb0cf59
 render_recovery: []
 ---
-[![](http://media.wizards.com/images/magic/tcg/resources/VansLogo_Small.jpg)](http://vanswarpedtour.com/)
+[![](https://i.ormos.uk/7f/2a/7f2a1f785239db492ba4ebdc05494033f82c30bdadbaa7f964b0e8c095e87c17.jpg)](http://vanswarpedtour.com/)
 
 The [Vans Warped Tour 2012](http://vanswarpedtour.com/) features over 90 bands performing at 43 stops across North America. And this year, [**Magic: The Gathering** is a sponsor](http://vanswarpedtour.com/sponsor/magic-the-gathering)!
 
@@ -79,7 +79,7 @@ This means two things that may interest you. First, we have tickets to give away
 
 Second, when you're *at* the Warped Tour, look for the **Magic** truck. It'll look something like this:
 
-![](http://media.wizards.com/images/magic/tcg/resources/M13_WarpedTour_InsideHeader_TruckImage.jpg) 
+![](https://i.ormos.uk/0c/a0/0ca0819549d42326420fbfd40a9e0949445a2ffb4af29856075cae7b92b147dc.jpg)
 
   
 

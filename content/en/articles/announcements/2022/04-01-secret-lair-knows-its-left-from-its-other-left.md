@@ -82,7 +82,7 @@ We believe this wrong has gone unrighted (unlefted?) for too long. No more will 
 
 # *FINALLY! LEFT-HANDED MAGIC CARDS*
 
-![FINALLY! LEFT-HANDED MAGIC CARDS product image](https://media.wizards.com/2022/images/daily/d9cdm25a64x.jpg)
+![FINALLY! LEFT-HANDED MAGIC CARDS product image](https://i.ormos.uk/35/73/3573104ffe92f7e58e407b7681894697fee51daaa41051c54f5840ecd162e9cb.jpg)
 
 ![Left-Handed Sisay, Weatherlight Captain](https://media.wizards.com/2022/images/daily/qcxhdu5pm3w.png)![Left-Handed Empress Galina](https://media.wizards.com/2022/images/daily/wk98uwh32qf.png)![Left-Handed Geralf's Messenger](https://media.wizards.com/2022/images/daily/4evmttx33yg.png)
 

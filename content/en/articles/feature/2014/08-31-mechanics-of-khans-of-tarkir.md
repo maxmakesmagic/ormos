@@ -81,7 +81,7 @@ Ferocious
 Morph  
 Modal Spells and Abilities
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/7uhasdf2usnhz/divider_sldjkfhkdf.jpg)
+![](https://i.ormos.uk/69/9c/699c409390b47a706c0452133072b177e0738ae19c9b083b3920e64d9a4f801d.jpg)
 
 # Outlast
 
@@ -91,7 +91,7 @@ The Abzan (the white-black-green clan) signature ability is outlast. Outlast is 
 
 The Abzan are all about endurance, and nothing prepares you for a long game better than growing your creatures over time. You can activate an outlast ability during your main phase if the stack is empty—otherwise known as any time you could cast a sorcery. Outlast abilities include the tap symbol (![Tap](/assets/mana/tap.svg)), so a creature's outlast ability can't be activated unless that creature has been under your control continuously since the start of the turn (unless it has haste). When an outlast ability resolves, put a +1/+1 counter on the creature. Several other cards in the set give bonuses to creatures with +1/+1 counters. This works great with outlast, although any +1/+1 counter will count.
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/7uhasdf2usnhz/divider_sldjkfhkdf.jpg)
+![](https://i.ormos.uk/69/9c/699c409390b47a706c0452133072b177e0738ae19c9b083b3920e64d9a4f801d.jpg)
 
 # Prowess
 
@@ -105,7 +105,7 @@ Creature spells won't cause prowess to trigger, even if those spells have other 
 
 When prowess triggers, it goes on the stack on top of the spell that caused it to trigger, meaning it will resolve first. Once prowess has triggered, it doesn't matter what happens to the noncreature spell. If it gets countered, prowess will still resolve, as long as the creature with prowess is still around.
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/7uhasdf2usnhz/divider_sldjkfhkdf.jpg)
+![](https://i.ormos.uk/69/9c/699c409390b47a706c0452133072b177e0738ae19c9b083b3920e64d9a4f801d.jpg)
 
 # Delve
 
@@ -117,7 +117,7 @@ Spells with delve are very powerful, but usually have a high mana cost. Fortunat
 
 Delve can't pay for any colored mana in the spell's mana cost. Also, you can't exile more cards than the amount of colorless mana in the mana cost. So you couldn't exile more than seven cards while casting Shambling Attendants, even if for some reason you wanted to. If the spell with delve is countered, you don't get those cards back from exile, just as you don't get a refund on your mana.
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/7uhasdf2usnhz/divider_sldjkfhkdf.jpg)
+![](https://i.ormos.uk/69/9c/699c409390b47a706c0452133072b177e0738ae19c9b083b3920e64d9a4f801d.jpg)
 
 # Raid
 
@@ -127,7 +127,7 @@ The Mardu (the red-white-black clan) signature mechanic is raid. Raid is an abil
 
 Speed defines the Mardu's every action, so if you want to win with them, keep on the move and attack! Each raid ability is different, so read each carefully to determine what it does. Raid abilities care only that you've attacked with a creature. It doesn't matter how many creatures you attacked with, and it doesn't matter if those creatures attacked an opponent or an opposing Planeswalker. Raid abilities won't mean much on your opponent's turn or before your combat phase, but your aggression will be well-rewarded.
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/7uhasdf2usnhz/divider_sldjkfhkdf.jpg)
+![](https://i.ormos.uk/69/9c/699c409390b47a706c0452133072b177e0738ae19c9b083b3920e64d9a4f801d.jpg)
 
 # Ferocious
 
@@ -139,7 +139,7 @@ The Temur rely on savagery to survive Tarkir's brutal landscape. Each ferocious 
 
 Instants and sorceries with ferocious abilities check if you control a creature with power 4 or greater as they resolve. If the ferocious ability says "instead," that effect will replace some or all of the normal effect of that instant or sorcery. If it doesn't say "instead," the effect of the ferocious ability happens in addition to the spell's normal effect.
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/7uhasdf2usnhz/divider_sldjkfhkdf.jpg)
+![](https://i.ormos.uk/69/9c/699c409390b47a706c0452133072b177e0738ae19c9b083b3920e64d9a4f801d.jpg)
 
 # Morph
 
@@ -173,7 +173,7 @@ If you control more than one face-down creature, you must make sure they can eas
 
 If a face-down creature leaves the battlefield, reveal it to all players to show them it was a creature card with morph. Do this no matter where the card is going—back to your hand, to exile, to your graveyard, or elsewhere. You also have to reveal your face-down creatures if the game ends or if you leave a multiplayer game. This is especially important in tournament games.
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/7uhasdf2usnhz/divider_sldjkfhkdf.jpg)
+![](https://i.ormos.uk/69/9c/699c409390b47a706c0452133072b177e0738ae19c9b083b3920e64d9a4f801d.jpg)
 
 # Modal Spells and Abilities
 

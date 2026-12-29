@@ -90,7 +90,7 @@ As solid ground coalesced beneath his feet and the world took shape around him, 
 
 He was standing before the hedron cocoon, exactly where he had been a mere moment before—no, hundreds, or perhaps thousands of years before. If he had been a man of lesser awareness, if he had not understood the chain of time, he might have guessed that he had never left; he might have surmised that he'd had an episode of vertigo or that he'd simply lost his bearings. But even then, even if he was not in tune with temporal forces and the flow of history, he could not have missed the clues on the cocoon itself that spoke of the passage of innumerable years.
 
-![](http://media.wizards.com/2015/images/daily/cardart_CrucibleoftheSpiritDragon.jpg)
+![](https://i.ormos.uk/66/56/66563d53779acbb10616c2736feb8eeb7a6ab282090ef7d9e06b2cabcd484829.jpg)
 
 [Crucible of the Spirit Dragon](https://web.archive.org/web/20150226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+the+Spirit+Dragon) | Art by [Jung Park](https://web.archive.org/web/20150226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jung+Park%22%5D)
 
@@ -124,7 +124,7 @@ Yasova. Tenacious, powerful Yasova. What she had done was not her fault. She had
 
 Dragons!
 
-![](http://media.wizards.com/2015/images/daily/cardart_4UDVrsz6H9.jpg)
+![](https://i.ormos.uk/c3/8f/c38f783729dd014954adf22649485e7342b606ee6bf42a7e69abcd99b4c54767.jpg)
 
 Art by [Steve Prescott](https://web.archive.org/web/20150226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Steve+Prescott%22%5D)
 
@@ -146,7 +146,7 @@ As Sarkhan soared with his adopted herd, he took in the new world of Tarkir. The
 
 The land itself had changed, too. Where once there had been ruins and piles of dragon bones, now there were fields and forests. The snowy tundra that in a different time was blanketed in endless white was now only partially covered; large swaths of it were charred black. Dragonfire! Sarkhan dropped into a spiraling dive of glee, letting the aroma of burnt undergrowth flood his nostrils. This land had changed because there were dragons here!
 
-![](http://media.wizards.com/2015/images/daily/cardart_Xb1934cvBu.jpg)
+![](https://i.ormos.uk/66/db/66db70684a689cccd3020fd040f1342edd6ca67ec7f406ab34dc9017233f24f1.jpg)
 
 Art by [Titus Lunter](https://web.archive.org/web/20150226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Titus%20Lunter%22%5D)
 
@@ -184,7 +184,7 @@ But he could not rejoice for long, for the dragons of this Mardu herd, a fifth u
 
 The attack was led by an ancient and powerful dragon with a leathery fringe that encircled her face, and horns that lined her snout and back. She was made for speed, her body agile and taut, her wings strong…and she was barreling straight at Sarkhan.
 
-![](http://media.wizards.com/2015/images/daily/cardart_cQaTjfXsct.jpg)
+![](https://i.ormos.uk/90/d0/90d0a321e9c82a89f095b945d20e665b5e68c8dd8f33b5e17e214c38cb450eb4.jpg)
 
 Art by [Jaime Jones](https://web.archive.org/web/20150226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jaime+Jones%22%5D)
 
@@ -192,7 +192,7 @@ For an instant, time stood still. Sarkhan looked into the great dragon's eyes. H
 
 Oh how the world had changed!
 
-![](http://media.wizards.com/2015/images/daily/cardart_DragonThroneofTarkir.jpg)
+![](https://i.ormos.uk/7a/a0/7aa09ed9f8f68967fb55792f7594264f3e2d51e2be43a333890345919c549ed0.jpg)
 
 [Dragon Throne of Tarkir](https://web.archive.org/web/20150226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Throne+of+Tarkir) | Art by [Daarken](https://web.archive.org/web/20150226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Daarken%22%5D)
 
@@ -236,7 +236,7 @@ Sarkhan realized they were charged by the glowing liquid in the vial. He recogni
 
 The goblin launched the vial.
 
-![](http://media.wizards.com/2015/images/daily/cardart_qPXARLjhQG.jpg)
+![](https://i.ormos.uk/20/b3/20b3ea3047599909b7847aa6a5a5f73deef84e2eb24b02c766ab5b46a93055d0.jpg)
 
 Art by [Franz Vohwinkel](https://web.archive.org/web/20150226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Franz%20Vohwinkel%22%5D)
 
@@ -280,7 +280,7 @@ Sarkhan ignored her. He searched Zurgo's face. "You once led the Mardu."
 
 "Get off him, Breaker," Zurgo spat, swatting the goblin away. "I say let the man speak if he wants death. Go ahead, stranger, call your words to the sky. Make your affront to Kolaghan herself."
 
-![](http://media.wizards.com/2015/images/daily/cardart_qtcpFTe09Z.jpg)
+![](https://i.ormos.uk/5b/72/5b720bf8fb4daa27201102b51e5bb7d78fb5279b4da64af93144668292480e22.jpg)
 
 Art by [Jason Rainville](https://web.archive.org/web/20150226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jason%20Rainville%22%5D)
 
@@ -344,7 +344,7 @@ Sarkhan knew that of all of Ojutai's pupils, Narset would be the best. She would
 
 The closer he got to the top, the more right everything felt. This was where she must be; Narset at the highest perch in the land; Narset in the sky with the dragons. His insides stirred at the thought of it.
 
-![](http://media.wizards.com/2015/images/daily/cardart_7jDEmwhwYE.jpg)
+![](https://i.ormos.uk/e5/d0/e5d0b5d048d6d76126a7e6e805043d3d192c8e748e94d0374d9d29f04cb69d61.jpg)
 
 Art by [Florian de Gesincourt](https://web.archive.org/web/20150226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Florian%20de%20Gesincourt%22%5D)
 
@@ -382,7 +382,7 @@ He gripped the wall, straining to hold on against Master Taigam's power. "You do
 
 "Leave, heretic." With another wave of Master Taigam's hand, Sarkhan was thrust through the door and sent tumbling down the stairs.
 
-![](http://media.wizards.com/2015/images/daily/cardart_1tpwXILTsV.jpg)
+![](https://i.ormos.uk/00/b9/00b9fe80dd72644e3c5836ab1e1bf0b363fd1b309bfd925056ab596f7963920b.jpg)
 
 Art by [David Gaillet](https://web.archive.org/web/20150226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22David+Gaillet%22%5D)
 

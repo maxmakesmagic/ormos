@@ -70,7 +70,7 @@ Difficult, but not impossible, because sometimes there's a player who spends ten
 
 And that is someone you can believe in.
 
-![William \"Huey\" Jensen, 2017 Magic World Champion](https://media.wizards.com/2017/images/daily/OP20171003_Jensen.jpg)
+![William \"Huey\" Jensen, 2017 Magic World Champion](https://i.ormos.uk/3c/50/3c50dce571cc53d8101e3f8d78515ddd694a8dec883c99ee892f29bdbc3eccfa.jpg)
 
 *William "Huey" Jensen, 2017* Magic *World Champion*
 
@@ -108,7 +108,7 @@ The trio's (known as Peach Garden Oath) shared commitment to the game and dedica
 
 "For the 2013 World Championship, when I didn't have a team to work with, Huey travelled to New York and played dozens of hours of nonstop *Magic* to help me, even though he wasn't qualified for the event himself," Duke said. "Since Huey has been with me through so many important moments in my own life, it makes me that much happier to be there when it's finally his turn."
 
-![Jensen with Peach Garden Oath teammates Reid Duke (left) and Owen Turtenwald (right).](https://media.wizards.com/2017/images/daily/OP20171010_16.jpg)
+![Jensen with Peach Garden Oath teammates Reid Duke (left) and Owen Turtenwald (right).](https://i.ormos.uk/7e/80/7e80b4701dd9f333ccf830958b81631d9795cec6342f9807af04398edd6eedcd.jpg)
 
 *Jensen with Peach Garden Oath teammates Reid Duke (left) and Owen Turtenwald (right).*
 
@@ -124,7 +124,7 @@ The players who qualify for the World Championship are familiar with long days, 
 
 With that guiding philosophy, it followed that if Jensen wanted to win the World Championship, he had to put in an almost superhuman amount of work.
 
-![](https://media.wizards.com/2017/events/2017WC/sf_jensen.jpg)
+![](https://i.ormos.uk/70/aa/70aa7a1def8e8fad764035f12b8d94be6ddaef3eabae420570f395f356d59078.jpg)
 
 His late-season qualification, a hometown event, and hours of testing created a perfect storm for Jensen, who started the tournament with a twelve-round win streak that put him a full four victories ahead of the rest of the field. He went into Sunday as the top-seeded player of the Top 4 by a wide margin.
 
@@ -132,7 +132,7 @@ His late-season qualification, a hometown event, and hours of testing created a 
 
 "Watching Huey win was very special," Duke said. "He's a loyal friend, and one of the most selfless people I know. Throughout Sunday, I found myself thinking back to all the times that Huey has been there for me and for his other friends. He's always the first one to offer to help you practice your Top 8 matchup, to congratulate you when things go right, or to cheer you up when things go wrong."
 
-![](https://media.wizards.com/2017/events/2017WC/jensen_winner.jpg)
+![](https://i.ormos.uk/d4/16/d416f7e3b86ec303c57a7370f93ffaae2d3c0336db677527772e1314c1a961d1.jpg)
 
 Of course, it wasn't just his incredible amount of preparation or his philosophy that you get out of *Magic* what you put into it that led Jensen to his World Championship title. He has an innate talent for the game that the people around him, from the players who lent a skilled thirteen-year-old their decks to his current teammates, have been noticing for years.
 
@@ -140,7 +140,7 @@ Of course, it wasn't just his incredible amount of preparation or his philosophy
 
 "What sets Huey apart from other elite *Magic* players is the depth at which he understands what's happening in a game," Duke said. "Huey has a knack for long-term planning that seems superhuman. When you play against him, he knows how the game is going to end, and can predict what you're going to do before you even know it yourself!"
 
-![William Jensen with his father, William Jensen.](https://media.wizards.com/2017/images/daily/OP20171010_08.jpg)
+![William Jensen with his father, William Jensen.](https://i.ormos.uk/68/9a/689ae932caeb30d4de9662b4e7ec53cf22e0ea8946d8ea3838a5b9e93c8e8fe5.jpg)
 
 *William Jensen with his father, William Jensen.*
 

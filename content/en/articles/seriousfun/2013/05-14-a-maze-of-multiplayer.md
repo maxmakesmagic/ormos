@@ -282,7 +282,7 @@ This is still a work in progress, but the general idea is to set up a solid defe
 
 [\[1\]](#footnotetop) I should mention that this just sounds miserable to me. If you plan on doing this, please have a way to finish everyone quickly. A lock like this will leave your opponents hanging on, believing they just need to find some removal to end the misery. Thus, they will not concede, and it becomes a miserable game where you do some damage on your turn while your opponents pray that the next topdeck will save them all. Don't do that to your friends. Be ready to quickly crush them underfoot like the puny bugs they are![\[Return\]](#footnotetop)
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_Top.jpg) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_leftOfButton.jpg) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_Button_Static.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_RightOfButton.jpg) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_Bottom_Static.jpg)](https://web.archive.org/web/20140218210758/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo) 
+![](https://i.ormos.uk/78/1c/781c219798c08c119b3aaf4b9fca5b84a3d7abf7fd455b68b4dde4da001ae6f3.jpg) ![](https://i.ormos.uk/d1/ce/d1ce7ee13ef3bd9a437833c34347fa91539220743ecee526abcf01b480efcc7b.jpg) [![](https://i.ormos.uk/d6/bb/d6bb76c3b333a6699d01ee837cc1b84e06ead8f954c0ca40bfaa1e38ace8872c.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](https://i.ormos.uk/ee/ef/eeef61bf1067dec30d237aef269a3db3f5f678160d6031b6835c82070a0c4bf9.jpg) [![](https://i.ormos.uk/9b/9a/9b9af3329b10bced27fe25cb511972f0136f04290fb44a941ffcd3562c34d622.jpg)](https://web.archive.org/web/20140218210758/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo)
 
   
   
@@ -292,7 +292,7 @@ This is still a work in progress, but the general idea is to set up a solid defe
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/orzhov_02.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/de/30/de303f5e23ab1533d90a63a6fb60455b9ef4ba14f45027f9cf33a63f9da81942.jpg)
 
  
 

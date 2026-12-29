@@ -79,7 +79,7 @@ Our maintenance will be Wednesday, July 29, and will start at 9 a.m. PT as usual
 
 That's right! Each time you make your first selection from a pack in *Double Masters*, you'll get to make two selections. And since we had to update *Magic Online* to support the feature, we went ahead and overhauled the Draft scene to boot. Let's look at what changed.
 
-![](https://media.wizards.com/2020/images/daily/Draft%20View%201.png)
+![](https://i.ormos.uk/16/bd/16bda5d948b16813c9a90f3fffa43a7c45b6e7c33f9ca87aa83b705e95dd0644.png)
 
 *(Editor's Note: No pack will contain this many Expedition Maps.)*
 
@@ -87,7 +87,7 @@ Most obvious are the updated visuals, which now match the Play Lobby and other r
 
 In addition, we've added a new display section that houses the sideboard, the table view, the filters, and the format and pack information. Hovering over those icons will temporarily open the desired area and let you interact with the contents while your cursor is there. Clicking on the icon will open the desired area and lock it open.
 
-![](https://media.wizards.com/2020/images/daily/Draft%20View%202.png)
+![](https://i.ormos.uk/23/99/23999d4c5d261d7b76f06d6999d9ed2d4e2466c5227fd67750981f08bea4fe10.png)
 
 *(Editor's Note: This is also an impossible number of Expedition Maps. But, hey, we're still in the middle of previews.)*
 
@@ -189,7 +189,7 @@ Draft a special Gen Con Cube in a scheduled three-round event. As a scheduled ev
 **Size**: 8–672 Players  
 **Duration**: 3 rounds
 
-![](https://media.wizards.com/2020/images/daily/GenCon-Badges.png)
+![](https://i.ormos.uk/d0/14/d014885e9cdcc7d387ee44c3c77161e6506913f8765b8a9b5d6bf223c0e486e6.png)
 
 # *DOUBLE MASTERS* TREASURE CHEST UPDATE
 

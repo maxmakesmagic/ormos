@@ -62,7 +62,7 @@ Eventually down to 8 life from the Krumar, Chung again found a big turn, attacki
 
 “Am I dead?” Chung asked as he passed back the turn to Cameron, who had the Mastodon and the 5/5 Krumar.
 
-![](http://media.wizards.com/2015/events/gpauc15/QF_Jason_Chung.jpg)  
+![](https://i.ormos.uk/c5/00/c50087de9fa33023e558b76c334d3be210d326df2c6e0bba9b61de6e225880ec.jpg)\
 *Jason Chung puts his life in the hands of his opponent.* 
 
 He was not. Unable to attack back for the win, Cameron passed. Chung added creature after creature to the table, and was soon able push past Cameron’s blockers to take Game 1.
@@ -89,7 +89,7 @@ Game 3 started very much like the others, with Chung quickly backing Cameron int
 
 “So it’s not another [Valley Dasher](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valley+Dasher) then?”
 
-![](http://media.wizards.com/2015/events/gpauc15/QF_Maitland_Cameron.jpg)  
+![](https://i.ormos.uk/33/87/3387cfff78edc8571725fc4e9bab4c31962a6abcaabbce202379b0f9257a9105.jpg)\
 *Maitland Cameron is quite relieved that Jason Chung doesn’t have a[Valley Dasher](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=+Valley+Dasher).* 
 
 Chung eventually attacked, and an [Abzan Charm](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) took down the Grizzly, while the Krumar traded with the Warshrieker.

@@ -68,7 +68,7 @@ Get ready for MagicCon 2024 with Festival in a Box events in *Magic: The Gatheri
 
 Play in either, or both, of the Festival in a Box events and reach six wins to receive a Festival in a Box shipped to you[\*](#asterisk).
 
-![Festival in a Box: Las Vegas 2023 bundle contents](https://media.wizards.com/2023/images/daily/fiab_2023_1200.jpg) 
+![Festival in a Box: Las Vegas 2023 bundle contents](https://i.ormos.uk/86/52/865294b765dee168a23779a27a594ddbc92d4f59abcdef32e71776fbc791cadd.jpg)
 
 The Festival in a Box: Las Vegas 2023 includes:
 

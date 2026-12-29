@@ -64,7 +64,7 @@ One of the green drafters in the 3-0 bracket was former Player of the Year and e
 
 Sigrist drafted a deck with lots of energy, including two [Longtusk Cub](https://web.archive.org/web/20161015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longtusk+Cub)s, his MVP. "I first picked [Bristling Hydra](https://web.archive.org/web/20161015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bristling+Hydra)," he explained. "I had two [Live Fast](https://web.archive.org/web/20161015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Live+Fast) and a [Riparian Tiger](https://web.archive.org/web/20161015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riparian+Tiger)." Sigrist feels that the format is fairly aggressive and combat tricks are important. His best trick was [Rush of Vitality](https://web.archive.org/web/20161015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rush+of+Vitality). This two-mana combat trick can completely change the tempo of a game. It not only saves a creature in combat, but can also trade with an opposing creature while gaining you life.
 
-![](http://media.wizards.com/2016/events/ptkld/sigrist_draftday1.jpg)  
+![](https://i.ormos.uk/a3/bb/a3bbb1ae26474d53c7ff3c8530e2251463f6f8132df540943a1fc521fd9282bf.jpg)\
 *Mike Sigrist found the most success in this format by looking to take green cards, especially ones that made splashing a trivial task.*
 
 Another strong color pair among the 3-0 drafters today was White-Black. In *Kaladesh* Limited, White-Black is known as the "value" color with lots of two-for-ones, fabricate creatures, [Restoration Gearsmith](https://web.archive.org/web/20161015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Gearsmith), and combat tricks like [Subtle Strike](https://web.archive.org/web/20161015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Subtle+Strike) and [Acrobatic Maneuver](https://web.archive.org/web/20161015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acrobatic+Maneuver). With all this value to be had, it's no surprise that the color combination is both powerful and appealing.
@@ -77,7 +77,7 @@ Red and blue underperformed this weekend, but many strong players did well with 
 
 "My most important card was the 3/2 that pings when it taps \[[Spireside Infiltrator](https://web.archive.org/web/20161015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spireside+Infiltrator)\]. You get to curve out into very aggressive starts with him, especially with turn two [Sky Skiff](https://web.archive.org/web/20161015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky+Skiff). This format has lots of stalls and not many flying creatures, so you can get in a situation where you're crewing end-of-turn to deal extra damage."
 
-![](http://media.wizards.com/2016/events/ptkld/pvddr_draftday1.jpg)  
+![](https://i.ormos.uk/82/ec/82ec69bd0a89581f7c816fef4f5d4e696058915cc682efdadf893407fb24e8bb.jpg)\
 *Paulo Vitor Damo da Rosa saw success with Red-White Vehicles as his draft archetype today. In his deck, [Spireside Infiltrator](https://web.archive.org/web/20161015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spireside+Infiltrator) did some extra heavy lifting.*
 
 Paulo's other key card in his 3-0 deck was [Pia Nalaar](https://web.archive.org/web/20161015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pia+Nalaar). Pia is great in any red deck, but strongest in a deck with artifact synergies and vehicles. It provides two bodies to help crew, pumps vehicles, and can clear out blockers.
@@ -86,7 +86,7 @@ One of the weaker 3-0 decks I've seen today was piloted by newly inducted Hall o
 
 Owen ended up splashing blue, and felt splashing was easy in this format. A weak deck can usually recover through splashing a powerful off-color card. [Prophetic Prism](https://web.archive.org/web/20161015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Prism) and [Aether Hub](https://web.archive.org/web/20161015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Hub) help smooth out your mana, but even if you don't manage to draft those, having a high quantity of artifacts in your deck means you can get away with playing a shakier mana base, as you can cast your artifacts first while buying time to draw into your splash lands.
 
-![](http://media.wizards.com/2016/events/ptkld/turtenwald_draftday1.jpg)  
+![](https://i.ormos.uk/56/25/5625c6760ebc6be5394e1f6cd81f06e2c519ac96240f2737bb0e1ca0252d49bb.jpg)\
 *Newly inducted Pro Tour Hall of Fame Owen Turtenwald made the most of a difficult draft, and saw 3-0 success due to his ingenuity.*
 
 While blue appeared to be the weakest color today, there were many strong blue decks that performed well, including a White-Blue Control deck piloted by Hall of Famer Shota Yasooka. White-Blue is another "value" color that looks to gain card advantage off of creatures with enters-the-battlefield triggers and either blink and bounce effects. However, instead of going wide with servos, White-Blue looks to control the board with defensive creatures like [Consulate Skygate](https://web.archive.org/web/20161015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consulate+Skygate).

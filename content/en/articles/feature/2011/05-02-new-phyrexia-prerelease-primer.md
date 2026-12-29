@@ -119,7 +119,7 @@ The Phyrexian cards that have me the most excited are those that I can cast fair
 
 Gut Shot and Mutagenic Growth are not the sort of spells you want to be casting too early. These are precision strikes that are built to catch people unawares, especially as you can cast them at any time. Typically I can only see myself casting Gut Shot targeting a player if it kills them or one of their planeswalkers. Likewise, I never want to cast Mutagenic Growth unless it kills a creature, a planeswalker, or a player. Gut Shot could kill a 1-toughness creature, but often I'll be looking for it to do even more than that: making my small creature trade with a larger one.
 
-![](http://media.wizards.com/images/magic/daily/features/feature141_growth.jpg) 
+![](https://i.ormos.uk/b3/2e/b32ec0cb4553043d173bb27ef7fe4a2d5d0c6c9298d0693110df30e16f5dba97.jpg)
 
   
 
@@ -131,7 +131,7 @@ I mentioned a few other formats in my initial run-down of what happens at the Pr
 
 At the *Mirrodin Besieged* Prerelease, my partner in crime, Glenn Goldsworthy, and I wreaked havoc on unsuspecting opponents with some fairly devastating decks sporting plenty of powerful cards, including one blight dragon by the name of Skithiryx. We had various games that were back and forth, exciting and close. We also had one game that was ended in decisive fashion when my Skithiryx came in with haste and immediately got pumped to lethal size by Glenn's Untamed Might.
 
-![](http://media.wizards.com/images/magic/daily/features/feature141_attacking.jpg) 
+![](https://i.ormos.uk/9e/d1/9ed18e1a81145be8c3d15997e8530a5079c3169ec40edc5fff52cf6669200eca.jpg)
 
   
 

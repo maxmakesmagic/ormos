@@ -73,7 +73,7 @@ It's Modern Week here on DailyMTG.com, but as you may have predicted, we will no
 
 We may be eschewing the Modern discussion this week in favor of something more forty-card-oriented, but we won't be traveling too far. After all, part of what makes this set special is that we'll be able to draft these amazing cards. For the first time, for a lot of us. This week I'd like to take a look at the ten color-pairs and how they are generally represented in Limited. To pay homage to Modern Week, we'll also highlight a few of the color pairs that caught my eye from *Modern Masters 2015 Edition*.
 
-![](http://media.wizards.com/2015/images/daily/cardart_MoxOpal.jpg)
+![](https://i.ormos.uk/97/53/975339fb499d5422bc32adb4a6d51a0d1940e092ab9d07a9a8cda319795a7e7e.jpg)
 
 [Mox Opal](https://web.archive.org/web/20150520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Opal) | Art by [Volkan Baga](https://web.archive.org/web/20150520000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Volkan%20Baga%22%5d)
 
@@ -163,7 +163,7 @@ If most Limited decks are midrange in nature, these are the midrangiest. You get
 
 White-black is probably the color pair that is toughest to nail down as an archetype. Generally, it has access to some of the best removal available, but the creatures don't usually mesh very well. White gives you a bunch of small creatures and maybe some tokens. Black gives you a range of creatures, but rarely do you get the big hitters you'd like to see in a removal-heavy pair like this. You can assume your removal will be good, so the question focuses on how good the creatures are at capitalizing on this.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ThiefofHope.jpg)
+![](https://i.ormos.uk/03/4d/034d028f5cdfb0015d67846bb1ac0b4440be527c44b0a8abe3a5cbf10f0a371b.jpg)
 
 [Thief of Hope](https://web.archive.org/web/20150520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thief+of+Hope) | Art by [Greg Hildebrandt](https://web.archive.org/web/20150520000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&&method=visual&&action=advanced&&artist=+%5B%22Greg%20Hildebrandt%22%5D)
 
@@ -209,7 +209,7 @@ A good example is versus the white-blue deck we talked about earlier. If you jus
 
 I don't have much to add for the archetype in *Modern Masters 2015 Edition* other than to point out that one of the sweetest creatures with the sweetest artwork is getting reprinted here, [Apocalypse Hydra](https://web.archive.org/web/20150520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Apocalypse+Hydra):
 
-![](http://media.wizards.com/2015/images/daily/cardart_ApocalypseHydra.jpg)
+![](https://i.ormos.uk/01/e2/01e212dd8e3a4d78e54eed94327013e382af2d95c179b9c18f2175cf2536f134.jpg)
 
 [Apocalypse Hydra](https://web.archive.org/web/20150520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Apocalypse+Hydra) | Art by [Jason Chan](https://web.archive.org/web/20150520000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason%20Chan%22%5d)
 

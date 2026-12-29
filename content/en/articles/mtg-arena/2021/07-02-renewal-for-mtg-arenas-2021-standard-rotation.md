@@ -86,7 +86,7 @@ render_recovery: []
 ---
 Each September, a new *Magic* year begins, and the Standard format starts anew. To help keep Standard fresh, sets that have been in Standard for longer than a year "rotate out" to make room for another year's worth of *Magic* sets. Here's how that will work in September 2021:
 
-![Standard Rotation](https://media.wizards.com/2021/images/daily/DYebfwBDFE.jpg)
+![Standard Rotation](https://i.ormos.uk/ba/23/ba23f802ca76c54d8cd14e6011c661a89266faae072a8261209036aede6d3305.jpg)
 
 We know the idea of rotation can be concerning, especially to newer players. Know that you still can play sets rotating out—they will remain legal in Historic, after all. But to address your concerns, we'll be doing some stuff to help you out along the way, and this article will be a resource for that.
 

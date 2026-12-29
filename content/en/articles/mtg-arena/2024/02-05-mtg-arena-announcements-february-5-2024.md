@@ -81,7 +81,7 @@ render_recovery: []
 
 * * *
 
-![Murders at Karlov Manor logo](https://media.wizards.com/2024/images/daily/logo_mkm.png) 
+![Murders at Karlov Manor logo](https://i.ormos.uk/bd/de/bdde6b3498d81bbba13a64424ccbd033633345189347753a3594acd572297d04.png)
 
 ## *Murders at Karlov Manor* Is Out Tomorrow!
 
@@ -103,7 +103,7 @@ Take up the case and [**help solve the mysteries**](https://web.archive.org/web/
 
 ## February Premier Play Events Kick Off This Weekend
 
-![Murders at Karlov Manor Best-of-One Qualifier Play-In this weekend, February 10](https://media.wizards.com/2024/images/daily/MKM-PlayIn-Bo1-1920x1080.jpg) 
+![Murders at Karlov Manor Best-of-One Qualifier Play-In this weekend, February 10](https://i.ormos.uk/4e/7b/4e7b1c7f759c9ed2202fae3d2f58b4a30d54df247f1fd13923ea42c48b2c80d0.jpg)
 
 Your path into *Magic* competitive play begins this Saturday, February 10, with the [Best-of-One Qualifier Play-In event](https://magic.gg/events/qualifier-play-in). The format is *Murders at Karlov Manor* Sealed Deck, so this is a chance to face opponents using the newest set when it's fresh and players are still learning it. Perform well, and you can earn an invitation to the February Qualifier Weekend event.
 
@@ -217,9 +217,9 @@ The February 2024 Ranked Season begins January 31 at 12:05 p.m. PT and ends Febr
 *   Diamond Reward: 4 *Murders at Karlov Manor* packs + 1,000 gold + Lightning Helix card style + Steamcore Scholar card style
 *   Mythic Reward: 5 *Murders at Karlov Manor* packs + 1,000 gold + Lightning Helix card style + Steamcore Scholar card style
 
-![Lightning Helix card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_lightning_helix.png) 
+![Lightning Helix card style](https://i.ormos.uk/6f/ef/6fefc9bd8fa2ed205b767b76b449756fc90a4938fc1bd1a99b91357915c10ec4.png)
 
-![Steamcore Scholar card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_steamcore_scholar.png) 
+![Steamcore Scholar card style](https://i.ormos.uk/ba/c1/bac1a706daf747ebd72c469fa2f19b7a8494993e81997d67c40e9d6998fe1de5.png)
 
 * * *
 

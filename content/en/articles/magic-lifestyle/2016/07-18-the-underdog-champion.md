@@ -76,7 +76,7 @@ Those reasons didn't stop him from battling when he could, winning thousands of 
 
 "I won a Grand Prix Trial ahead of time, \[which\] meant I had three byes," he said. "In Daytona \[Beach\] I felt comfortable. It was my second or third Grand Prix at the time. When you keep winning, your confidence just grows and grows. I went 9-0 on Day One. Even though I knew all these other players—Luis Scott-Vargas was my win-and-in for the Top 8, and many might remember me playing Paulo Vitor Damo da Rosa in the finals—I just knew *Lorwyn* Limited and felt very comfortable. I was fortunate to make Top 8 at 12-3."
 
-![A young(er) Seth Manfield hoists the Grand Prix Daytona Champion trophy in 2007.](http://media.wizards.com/2016/images/daily/ML20160718_GPWinnerSeth.jpg)
+![A young(er) Seth Manfield hoists the Grand Prix Daytona Champion trophy in 2007.](https://i.ormos.uk/68/26/6826867d4afb7b9f63a101b83df9ca94fb3fa7c6e95ae93c7c7297331af17847.jpg)
 
 *A young(er) Seth Manfield hoists the Grand Prix Daytona Champion trophy in 2007.*
 
@@ -102,7 +102,7 @@ Coming from behind to defeat Owen Turtenwald in five games for the World Champio
 
 "I feel like I've always played with Pro Tour teams that are 'underdog' teams," he said. "Not the 'A team' or 'B team,' but what the community would call the 'C team.' That works for me. I'm not going to be the guy \[who's\] expected to win and does it. It makes it so much sweeter when I do."
 
-![Seth Manfield poses with the 2015 World Champion trophy outside an Eldrazi-torn PAX 2015](http://media.wizards.com/2016/images/daily/ML20160718_World-Champ.jpg)
+![Seth Manfield poses with the 2015 World Champion trophy outside an Eldrazi-torn PAX 2015](https://i.ormos.uk/ed/fc/edfcca52b189c54c88dbb5ddde0d1ca8e8051ea2757e1d2ae23e5db0edc938af.jpg)
 
 *Seth poses with the 2015 World Champion trophy outside an Eldrazi-torn PAX 2015.*
 

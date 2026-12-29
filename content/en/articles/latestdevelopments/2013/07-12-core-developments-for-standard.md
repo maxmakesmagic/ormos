@@ -169,9 +169,9 @@ Until next time,
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Top.jpg) 
+![](https://i.ormos.uk/63/32/63329f40b4ec9bc443762265e8ab19a9a9a3f334663ee7949b9d47d704fc8085.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_LeftOfButton01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Button01_Static.jpg)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) ![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_RightOfButton01.jpg) ![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Middle.jpg) ![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_LeftOfButton02.jpg) [![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Button02_Static.jpg)](https://web.archive.org/web/20140510030402/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/magic2014coreset) 
+![](https://i.ormos.uk/e2/67/e267cb4309b67523d26136c040a9c84772ddbc7efc2bcccaef163f5263a76ac5.jpg) [![](https://i.ormos.uk/af/74/af742e3e2559ac24cfd5c31a4919e2dd979d4529b9eedfba7ef28cdeac761d25.jpg)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) ![](https://i.ormos.uk/0e/60/0e600f68496088b48ff98cee8bbe8823927afca66d04f7614342c80d3a1781d4.jpg) ![](https://i.ormos.uk/bb/40/bb40de021b6748aabcd277f4ac997bb999e81525fe569cde1abceeef2ea11960.jpg) ![](https://i.ormos.uk/1c/ba/1cbab1691336e5bc3382524715316a5963c77b920940cc0475783b9c1c16afc3.jpg) [![](https://i.ormos.uk/08/f6/08f6e62c26c24d5bf4a78c0d7e8f7c8bdab40137bde5f836905ebc6d85345ecc.jpg)](https://web.archive.org/web/20140510030402/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/magic2014coreset)
 
   
   
@@ -180,7 +180,7 @@ Until next time,
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/rakdos_02.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/de/fe/defe04bd8e7e7ef679f9c8ba5ee5a83dde5750363ead09f9d8232939746190d7.jpg)
 
  
 

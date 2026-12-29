@@ -113,7 +113,7 @@ The second game had an interesting start, with Shenhar casting and resolving [Ni
 
 Shenhar had Jace, Architect of his own, which got him a land and [Syncopate](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate) before his Specter took out Butakov's copy of the planeswalker. Shenhar passed with two up, but lossed his Jace to a [Mistcutter Hydra](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistcutter+Hydra) for two from Butakov on the next turn. [Nightveil Specter](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter) got Shenhar an Island on his first successful attack into Butakov. [Elspeth, Sun's Champion](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion) met [Negate](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate), and a second [Jace, Architect of Thought](https://web.archive.org/web/20140407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought) from Butakov found the Russian player two basic lands before succumbing to the Specter. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/r10_butakov.jpg)
+![](https://i.ormos.uk/d6/91/d691eafd5f6dd00cf7e0bde1979cac8d734c9871778ee323ec8cfcbc5f065968.jpg)
 
 *Dmitriy Butakov* 
 

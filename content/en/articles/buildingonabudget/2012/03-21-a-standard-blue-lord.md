@@ -128,7 +128,7 @@ Hello and welcome to Lord Week here on **DailyMTG.com**. Today, I'd like to talk
 
 I've had some pretty big ideas in the past when I've used Grand Architect. I usually have a Wurmcoil Engine or Mindslaver somewhere that's ready to come down after I've assembled some blue guys with a Grand Architect. Today, I'd like to play more on the safe side. I'm going to be using Grand Architect's activated ability to advance my board state with cards like Spined Thopter or to punish opponents for tapping out with a huge damage-output card like Runechanter's Pike.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab187_grand.jpg) 
+![](https://i.ormos.uk/6d/61/6d618ec831c1cfddb11fd73f31f5cf6c83cffbcc25cfb17d20a5f9cf01aadbe6.jpg)
 
 Grand Architect | Art by [Steven Belledin](https://web.archive.org/web/20120321000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Steven+Belledin%22])
 
@@ -213,10 +213,10 @@ This deck is extremely easy to get together, but you can easily invest more into
 
 I played a few games with the deck to see how it fared against what people at my shop were playing.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab187_game1.jpg) 
+![](https://i.ormos.uk/31/95/31953d83f7c3438f3de4ecb0be379e86d477dd35297ced9983290ecd7e39b34a.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab187_stra.jpg)
+ ![](https://i.ormos.uk/9b/09/9b0997dc82d89827ff98b1bced22704bd00c0062886598ca2cedda0beb2e8ae9.jpg)
 
 I won the roll; sent back a hand with no lands; and kept Island, Island, Ponder, Mana Leak, Grand Architect, and Dismember. 
 
@@ -236,10 +236,10 @@ The Red-Green Aggro deck is probably a bad matchup for us. The deck has a lot of
 
 This deck does some good work in the efficiently costed flying-creature department. Grand Architect is also a nice answer to Strangleroot Geist—sure it bashes in and just becomes a 3/2 for two mana, but I'm not really worried about Garruk's Companion so much.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab187_game2.jpg) 
+![](https://i.ormos.uk/68/25/682555fa5bc3fc53d6024940852559497d8d5a30f63e3cc0606fe037d5282d27.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab187_inf.jpg)
+ ![](https://i.ormos.uk/bf/08/bf08208e31ae6977c7d688ac7eba97d4baff5995eec00f56c34c4c1391c90468.jpg)
 
 I lost the roll and kept Island, Island, Island, Negate, Delver of Secrets, Dissipate, and Vapor Snag. 
 

@@ -118,7 +118,7 @@ Looming ahead of him was a towering archway, tall enough that six Jaces stacked 
 
 He stepped into the archway and the stone walls enfolded him.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_UL2RlnhTzq.jpg)
+![](https://i.ormos.uk/cf/b6/cfb6d939c7c958546211eae9145c754f3be98181f0874a6012a0496053aaaaab.jpg)
 
 [Foreboding Ruins](https://web.archive.org/web/20160330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foreboding+Ruins) | Art by [Adam Paquette](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Adam+Paquette%22%5d)
 
@@ -162,7 +162,7 @@ My heart-steps echo louder in this smaller passage. Glaring on the stone walls, 
 
 "Why did you come here?" My voice is harsh, too loud. Yes, that was my voice. Talking to myself.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4rt_6pCkFyzhKe.jpg)
+![](https://i.ormos.uk/21/a4/21a4e4ec431189673be661ecc7a91884201458f4a15b914a011b9ed4e8ec3319.jpg)
 
 Clue Token | Art by [Cliff Childs](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Cliff+Childs%22%5d)
 
@@ -200,7 +200,7 @@ He's holding a book.
 
 His stone hands clutch the book protectively to his chest. It's wrapped in blue leather, held shut with a red and green strap of silk. It's out of place here—not just in this castle, but on this plane.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_f8L5R18SI7.jpg)
+![](https://i.ormos.uk/cc/43/cc432987b63aa7658b02ca33aac8f3a2c9ec20a9d997bd23a4cafddf3b57323f.jpg)
 
 [Tamiyo's Journal](https://web.archive.org/web/20160330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tamiyo%27s+Journal) | Art by [Chase Stone](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase+Stone%22%5d)
 
@@ -258,7 +258,7 @@ My feet take me to another hall. It looks familiar.
 
 I don't know. I open the book and look through the pages for an answer.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_GPEC2sCxCp.jpg)
+![](https://i.ormos.uk/8b/fa/8bfa3f44ea325a37c9ce23f63c417e0da790b9d2f353630ac165268048b0aa49.jpg)
 
 [Pore Over the Pages](https://web.archive.org/web/20160330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pore+Over+the+Pages) | Art by [Magali Villeneuve](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Magali+Villeneuve%22%5d)
 
@@ -290,7 +290,7 @@ So, so dark. And I feel a presence in the darkness, a hunger, a desire. But stil
 
 I turn my back on the darkness, pass through the soaring entryway, and leave Markov Manor.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_ihKN2Ka8vs.jpg)
+![](https://i.ormos.uk/18/ef/18ef5dd334a01cf35379b75b4ec06b38021b15a249393558399dba53051fced2.jpg)
 
 [Jace, Unraveler of Secrets](https://web.archive.org/web/20160330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Unraveler+of+Secrets) | Art by [Tyler Jacobson](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler+Jacobson%22%5d)
 

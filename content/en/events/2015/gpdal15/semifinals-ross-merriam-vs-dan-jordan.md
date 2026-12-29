@@ -78,7 +78,7 @@ In the second meeting, Jordan actually had a curve, and it was working out well 
 
 Merriam tried to stabilize the board with a [Managorger Hydra](https://web.archive.org/web/20150727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Managorger+Hydra)—usually a good road block. But though it was imposing, and grew impossibly fast, [Titan's Strength](https://web.archive.org/web/20150727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titan%27s+Strength) and a [Mighty Leap](https://web.archive.org/web/20150727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mighty+Leap) from Jordan stole the last points from an air-defense-lacking Ross Merriam.
 
-![](http://media.wizards.com/2015/events/gpdal15/gpdal15_sf-jordan.jpg)  
+![](https://i.ormos.uk/59/4e/594e76cbdda519bd85b14cd8aa9a0c87cc8c1e138a878af21bdef7f7f9ebf418.jpg)\
 *Dan Jordan*
 
 Dan Jordan had tied up the match.
@@ -105,7 +105,7 @@ Someone needed to draw something.
 
 The two top-decked, and then it was Merriam who hit what he was looking for. He put a [Rogue's Passage](https://web.archive.org/web/20150727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rogue%27s+Passage) into play hastily—almost pre-tapped. He showed his Colossus the route past Jordan's defenses, and swiped the last points away.
 
-![](http://media.wizards.com/2015/events/gpdal15/gpdal15_sf-merriam.jpg)  
+![](https://i.ormos.uk/39/8d/398d2f04acfd31279c03dc441ab74f9a0b630a6eda615d34fa73a7e0344709a5.jpg)\
 *Ross Merriam*
 
 The match-up was swingy to say the least, but Merriam stuck out just slightly longer than Jordan could.

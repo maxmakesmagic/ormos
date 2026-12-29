@@ -96,7 +96,7 @@ Swamp
 
 The first interesting moment came on Hatto’s fourth turn, after Portaro had just exiled [Shaman of the Great Hunt](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaman+of+the+Great+Hunt) with Ashiok. Hatto had three lands and an [Elvish Mystic](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) in play, and he decided to cast [Fanatic of Xenagos](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fanatic+of+Xenagos) by tapping two lands and an [Elvish Mystic](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) rather than three lands. This way, he left a [Temple of Abandon](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Abandon) rather than an [Elvish Mystic](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) untapped, even though the [Elvish Mystic](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) could attack to whittle down Ashiok’s loyalty.
 
-![](http://media.wizards.com/2015/events/gpsev15/r7fm_hatto.jpg)
+![](https://i.ormos.uk/2b/72/2b7276d7a5030eceeb7cc168743bcd34df33f41f526b3019a244741fae897509.jpg)
 
 The reason for his play was [Wild Slash](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Slash): He wanted to be able to kill [Shaman of the Great Hunt](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaman+of+the+Great+Hunt) before it could grow into a 5/3. But the way he tapped his lands spewed a lot of information, and it was up to Portaro to make the most of that. Did Hatto really have [Wild Slash](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Slash), and if so, would it be wise to put [Shaman of the Great Hunt](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaman+of+the+Great+Hunt) in play? Could it be a bluff? Or could he have just tapped his mana incorrectly?
 
@@ -106,7 +106,7 @@ As Portaro told me after the match, he anticipated the [Wild Slash](https://web.
 
 A few planeswalkers, removal spells, sweepers, and card selection spells later, the board was clear and Hatto’s resources were exhausted, but Portaro was down to a very precarious two life. Any burn spell, even another [Wild Slash](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Slash), would be lethal. But none were near the top of Hatto’s deck. Via Ashiok (the third one of the game), Portaro got [Shaman of the Great Hunt](https://web.archive.org/web/20150214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaman+of+the+Great+Hunt) in play, and Hatto eventually succumbed to his own creature.
 
-![](http://media.wizards.com/2015/events/gpsev15/r7fm_portaro.jpg)
+![](https://i.ormos.uk/7f/57/7f57e387cf2db9a69d38ef54eaeb8ad7f407798a0b40bc2848ea42a9bd03e723.jpg)
 
 “I made a primary choice to play 4 Ashiok maindeck because I want to play it on turn three. I think it’s very good in the mirror match and against Abzan,” Portaro commented after the match.
 

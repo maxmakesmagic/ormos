@@ -314,7 +314,7 @@ And it's only going to flare up even more.
 
 I think we all know which Planeswalker is responsible for this.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc257_chandra.jpg)  
+![](https://i.ormos.uk/72/a2/72a249a45acd80ec66a47ca09c79e95e4b2f84b1b73ca68457a12039a2c1452e.jpg)
 
 Some archetypes never seem to go away. No matter how many formats we go through, there always seem to be staples that are, at the very least, viable. Blue-White Control. White Weenie. And, of course, the Red deck.
 
@@ -384,7 +384,7 @@ The first is a more creature-centric approach. In Standard, that would mean usin
 
 The second is a more spell-heavy approach. In this deck, your burn spells do the heavy lifting, going to your opponent's noggin turn after turn, while a few creatures serve as repeated damage sources. While you give up as many repeated damage sources, you do gain something else: the ability to ignore a lot of your opponent's creatures and creature removal. Even if your opponent gums up the ground or is gripping a hand full of Doom Blades, burn spells go up top just as well as Michael Jordan in [*Space Jam*](http://en.wikipedia.org/wiki/Space_Jam). 
 
-![](http://media.wizards.com/images/magic/daily/rc/rc257_burnspells.jpg)  
+![](https://i.ormos.uk/9b/96/9b96048f862792133dcf67976bd4daecacb745ace3f2d1df6785cdb1c6974dcc.jpg)
 
 Sawatzky's deck is the latter.
 
@@ -456,7 +456,7 @@ The first thing I'd look for here are which provide the best damage ratio, follo
 
 The ones that immediately spark my interest are Brimstone Volley, Searing Spear, and Skullcrack. 
 
-![](http://media.wizards.com/images/magic/daily/rc/rc257_tripleburn.jpg)  
+![](https://i.ormos.uk/79/7f/797f793e1f207ff3cdfb85deb948f29e3cbf313fe498b094023fa9a301a3266c.jpg)
 
 Searing Spear is a Constructed staple, offering 3 damage anywhere for two mana. It's no Lightning Bolt, but it's plenty good. 
 
@@ -466,7 +466,7 @@ Brimstone Volley starts to creep into the three-mana range, which is a little ex
 
 After those three, you begin to look at the next level of options.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc257_secondtripleburn.jpg)  
+![](https://i.ormos.uk/3c/38/3c38d35c107cad5e4653c640513ede1a0b8f61a0dda24dd1333c2767c9ca5b41.jpg)
 
 Thunderbolt is certainly a lot worse than Searing Spear or Skullcrack... but 3 damage for two mana is still where you want to be to start turning the screws on your opponent early on. I'll play four of this. 
 
@@ -1438,7 +1438,7 @@ Gavin
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/dimir_02.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/62/c9/62c9af2ba581b4594537f09aff8562993e9cbef1017b282e20d1f630e7ee2399.jpg)
 
  
 

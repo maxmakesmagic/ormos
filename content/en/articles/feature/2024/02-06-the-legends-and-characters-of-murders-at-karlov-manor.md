@@ -67,11 +67,11 @@ Get to know the key players in the unfolding plot with this helpful casebook of 
 
 [*Murders at Karlov Manor* launches worldwide on February 9](https://web.archive.org/web/20240206000000/https://magic.wizards.com/en/products/murders-at-karlov-manor), but you can get a jump on your investigation by preordering booster displays, Commander decks, and other products from [your local game store](https://web.archive.org/web/20240206000000/https://locator.wizards.com/), online retailers like [Amazon](https://gtly.to/v4ijOqNU_), and elsewhere *Magic: The Gathering* is sold.
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20240206000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/v4ijOqNU_) 
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20240206000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/v4ijOqNU_)
 
 ## *Murders at Karlov Manor*
 
-![Murders at Karlov Manor set icon depicting a short sword](https://media.wizards.com/2024/images/daily/flJ4dnMXakJ8.png) 
+![Murders at Karlov Manor set icon depicting a short sword](https://i.ormos.uk/85/19/851962964ed8e5dcf98050d7d130d567462a9d22bbbf6a681e1733ed3832e762.png)
 
 **Kaya, Spirits' Justice**
 
@@ -421,7 +421,7 @@ A primal harvest god of planting and growth, Anzrag is one of the Utmungr, the g
 
 ## *Murders at Karlov Manor* Commander
 
-![Murders at Karlov Manor set icon depicting a short sword](https://media.wizards.com/2024/images/daily/sLyAD5IVWlQx.png) 
+![Murders at Karlov Manor set icon depicting a short sword](https://i.ormos.uk/e9/75/e97501ced58ba0ead70cfd6fa7da33f7c5805719bb3f1dc4b25c62f39948d1de.png)
 
 **Kaust, Eyes of the Glade**
 
@@ -559,7 +559,7 @@ First spotted roaming the Rubblebelt after a failed summoning rite by Yarus, Dus
 
 ## *Ravnica: Clue Edition* (*Ravnica: Cluedo Edition*)
 
-![Murders at Karlov Manor set icon depicting a short sword](https://media.wizards.com/2024/images/daily/VrATwjqEv0Lv.png) 
+![Murders at Karlov Manor set icon depicting a short sword](https://i.ormos.uk/12/3e/123ed4f178962e6c8e1ccc64873f4ac835f0bca345a57286d6368604125afc5d.png)
 
 **Lavinia, Foil to Conspiracy**
 
@@ -591,7 +591,7 @@ Amzu was a Golgari death priest and one of Vraska's most devoted followers. She 
 
 Available only in [*Murders at Karlov Manor* Prerelease Packs](https://magic.gg/news/murders-at-karlov-manor-prerelease-primer)
 
-![Murders at Karlov Manor set icon depicting a short sword](https://media.wizards.com/2024/images/daily/flJ4dnMXakJ8.png) 
+![Murders at Karlov Manor set icon depicting a short sword](https://i.ormos.uk/85/19/851962964ed8e5dcf98050d7d130d567462a9d22bbbf6a681e1733ed3832e762.png)
 
 **Voja, Jaws of the Conclave**
 
@@ -621,4 +621,4 @@ A weird of the Izzet League, Melek was resurrected to act as an ongoing liaison 
 
 Get ready to play by preordering *Murders at Karlov Manor* products from [your local game store](https://web.archive.org/web/20240206000000/https://locator.wizards.com/), online retailers like [Amazon](https://web.archive.org/web/20240206000000/https://magic.wizards.com/en/products/murders-at-karlov-manor), and elsewhere *Magic* products are sold.
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20240206000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/v4ijOqNU_)
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20240206000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/v4ijOqNU_)

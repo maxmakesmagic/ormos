@@ -69,7 +69,7 @@ The first thing I did, as always, was to look at the rares and the lands and see
 
 From there, it looked like White and Green was solid, while Black and Red had too weak creatures to be the any of the base colors of the pool. White/Red actually looked pretty good, and with two lands it could allow a small black splash of Ponytail Brigade, maybe a [Throttle](https://web.archive.org/web/20141129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Throttle) and something else. 
 
-![](http://media.wizards.com/2014/events/gpstr14/Mardu.jpg)
+![](https://i.ormos.uk/08/c0/08c0df5923322749f43f0de80ef02806053250d7ecfd64f64c1cedc4a1442630.jpg)
 
 *Mardu* 
 
@@ -77,7 +77,7 @@ From there, it looked like White and Green was solid, while Black and Red had to
 
 However, the cards just turned out to be too few. With so little mana fix you can't really splash too many cards. So I discarded the White/Red base as well. Next on the menu was a combination that the lands even might allow. Sultai. A good Green curve, backed up with Black removal and Blue tricks. Sounds good, right?
 
-![](http://media.wizards.com/2014/events/gpstr14/Sultai.jpg)
+![](https://i.ormos.uk/5d/e7/5de7e1a4601d50b4011e84379ed9029cb9287d2a839e18f6085d3bc9a92d76a0.jpg)
 
 *Sultai* 
 
@@ -87,7 +87,7 @@ In the end decent, but not spectacular. And not using any of the powerful rares 
 
 It turned out the Red removal suited up pretty well with the Green creature curve. And the [Ashcloud Phoenix](https://web.archive.org/web/20141129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashcloud+Phoenix), if you are heavy Red enough to be able to cast it face up is a very strong card. So I went to Temur and it looked like I had finally reached a good combination in terms of creatures, lands and spells. The lands even allowed a "free" Black splash, so I decided to upgrade a few of the weaker Red morphs to [Abomination](https://web.archive.org/web/20141129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abomination)s of Gull. In the end. Here's how the deck ended up looking: 
 
-![](http://media.wizards.com/2014/events/gpstr14/Temur.jpg)
+![](https://i.ormos.uk/22/19/22199e718435d2e3eeb1e2cc3a86a6b67524f79373b87d32477e3ee69f5638e9.jpg)
 
 *Temur* 
 

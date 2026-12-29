@@ -94,7 +94,7 @@ There wasn't really a unified way to play casual multiplayer Standard beforehand
 
 That was what we expected. However, there was something else we weren’t as sure would resonate with players that took off as well: one-on-one Brawl.
 
-![Art by Clint Cearley](http://media.wizards.com/2017/images/daily/c4rd4r7_8CLDZrz78P.jpg)
+![Art by Clint Cearley](https://i.ormos.uk/14/38/14382fb5383a6a8544dfc57079f8d9606fe5a11716896255ce5500e2e1517a63.jpg)
 
 [Vraska's Contempt](https://web.archive.org/web/20180510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vraska%27s+Contempt) | Art by [Clint Cearley](https://web.archive.org/web/20180510000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bClint%5d+%5bCearley%5d)
 
@@ -124,7 +124,7 @@ However, in cases where the needs of the two formats are at odds, multiplayer sh
 
 Why? Because one of the most important parts of this format existing is that it creates that casual, relaxed multiplayer format for the Standard card pool. Especially for new or recently returning players, having a format that gives utility to a wide variety of easily accessible cards is hugely important. *Magic* has been missing an easy way to start playing socially with friends. We believe Brawl fills that hole and we don't want to compromise that.
 
-![Art by Steve Prescott](http://media.wizards.com/2017/images/daily/cardart_XLN_Rowdy-Crew.jpg)
+![Art by Steve Prescott](https://i.ormos.uk/7e/58/7e589f117240aea0ed138d7cbe92b6614a7c59ea70920adc7ef7ac90b7f643b5.jpg)
 
 [Rowdy Crew](https://web.archive.org/web/20180510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rowdy+Crew) | Art by [Steve Prescott](https://web.archive.org/web/20180510000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bSteve%5d+%5bPrescott%5d)
 
@@ -150,7 +150,7 @@ So, how might this practically be applied?
 
 Well, one way is in terms of banned lists. We are not interested in banning a card just for one-on-one play and letting it still be legal in multiplayer, or vice versa. That means that if you have your deck and a different number of people want to play than you have prepared for, you just can't do it.
 
-![Art by Adam Paquette](http://media.wizards.com/2018/images/daily/c4rd4r7_8TS0kbuU0F.jpg)
+![Art by Adam Paquette](https://i.ormos.uk/a1/ee/a1eea331b873c11150e5db0791457bab575040c6dba7e114382f6820aac5ff73.jpg)
 
 [Damping Sphere](https://web.archive.org/web/20180510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damping+Sphere) | Art by [Adam Paquette](https://web.archive.org/web/20180510000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bAdam%5d+%5bPaquette%5d)
 
@@ -187,7 +187,7 @@ Some of Brawl's most fun pieces are:
 
 That's not everything, of course, but those are a few important key elements. And as we continue to move forward, we will always to make decisions that support the aspects that make Brawl awesome rather than those that might harm it. (As just an example, if we made Brawl let you have two copies of any given card, that would hinder some of its singleton fun.)
 
-![Art by Igor Kieryluk](http://media.wizards.com/2018/images/daily/cardart_DAR_Helm-of-the-Host.jpg)
+![Art by Igor Kieryluk](https://i.ormos.uk/df/75/df75469dbe78c8f31151f8bd4701fb51063b175cb30f46ab7a918963eaad4c08.jpg)
 
 [Helm of the Host](https://web.archive.org/web/20180510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helm+of+the+Host) | Art by [Igor Kieryluk](https://web.archive.org/web/20180510000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bIgor%5d+%5bKieryluk%5d)
 
@@ -229,7 +229,7 @@ Here's the more technical version of this, courtesy of Matt Tabak:
 
 Start building up your Karn decks today!
 
-![Art by Chase Stone](https://media.wizards.com/2018/images/daily/cardart_DAR_Karn-Scion-of-Urza.jpg)
+![Art by Chase Stone](https://i.ormos.uk/ba/26/ba26dc5f0af6b7838562ffcd4c328f6f40c05b880894abe173c9f4e5c28c611f.jpg)
 
 [Karn, Scion of Urza](https://web.archive.org/web/20180510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn%2C+Scion+of+Urza) | Art by [Chase Stone](https://web.archive.org/web/20180510000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bChase%5d+%5bStone%5d)
 
@@ -292,7 +292,7 @@ In researching the *Magic Online* one-on-one metagame, we've observed that many 
 
 Since cards in Standard are balanced around one-on-one play starting at 20 life and seven cards in hand, a higher starting life total fundamentally favors these controlling decks that focus on drawing cards and removing or countering the opponent's threats. We've concluded that it would be difficult, if not impossible, to achieve long-term strategic diversity and balance through individual card bans alone so long as one-on-one Brawl maintains a much higher starting life total.
 
-![Art by Chris Rallis](https://media.wizards.com/2018/images/daily/c4rd4r7_wrMnKNXNBS.jpg)
+![Art by Chris Rallis](https://i.ormos.uk/70/82/7082e7e1539455111fac35a4bb7dcb2021489ac760e332afcf7da9710b84d45f.jpg)
 
 [Danitha Capashen, Paragon](https://web.archive.org/web/20180510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Danitha+Capashen%2C+Paragon) | Art by [Chris Rallis](https://web.archive.org/web/20180510000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bChris%5d+%5bRallis%5d)
 

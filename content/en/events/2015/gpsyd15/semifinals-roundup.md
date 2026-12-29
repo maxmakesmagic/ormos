@@ -64,7 +64,7 @@ In Game 2, Chew's [Carrier Thrall](https://web.archive.org/web/20151011000000/ht
 
 **Alex Ball defeats Kelvin Chew 2-0.**
 
-![](http://media.wizards.com/2015/events/gpsyd15/GPSydney_Semis_Chew.jpg)  
+![](https://i.ormos.uk/5a/6e/5a6e957b8a0b9f9ee5880be8f488dfceac7d4779379f2af193d72e86bbd2c671.jpg)\
 *Kelvin Chew struggles to fend off Alex Ball’s Red-White aggressors.*
 
 # Pathirana Prad (Blue-Green) VS John Seaton (Blue-Black)
@@ -75,5 +75,5 @@ In Game 2, Pathirana traded his [Skyrider Elf](https://web.archive.org/web/20151
 
 **John Seaton defeats Pathirana Prad 2-0.**
 
-![](http://media.wizards.com/2015/events/gpsyd15/GPSydney_Semis_Pathirana.jpg)  
+![](https://i.ormos.uk/96/2f/962f7a51f4d6f61b39366945a6ba7f7febec180303104ac603f1ce440bcde528.jpg)\
 *Prads Pathirana is slowly ingested by John Seaton’s Blue-Black deck.*

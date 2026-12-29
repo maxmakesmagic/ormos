@@ -58,7 +58,7 @@ In a way, it feels like it's all on the line for him now, though. He has already
 
 His opponent in this round is the hometown hero Emilio de Diego who hasn't been playing in a feature match before. Could the underdog beat the odds and de-throne Goliath or would Dezani's experience help him to start his comeback?
 
-![](http://media.wizards.com/2014/events/gpmad14/emilio-de-diego.jpg)
+![](https://i.ormos.uk/00/fb/00fb9881f8b2d574200a1a97e8e5bbe88029b8ad79f2543b2c58fcb409163f74.jpg)
 
 *Emilio de Diego found himself staring down a lot of pressure early on!*
 

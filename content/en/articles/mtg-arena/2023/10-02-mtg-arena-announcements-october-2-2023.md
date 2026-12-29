@@ -93,7 +93,7 @@ Back in May, Benjamin Broadstone claimed the Arena Championship 3 title—who wi
 
 ## *Alchemy: Eldraine* Arrives October 10
 
-![Transluscent fairy on dark backdrop with text, Alchemy: Eldraine available October 10](https://media.wizards.com/2023/images/daily/5ewrizecomu3.jpg) 
+![Transluscent fairy on dark backdrop with text, Alchemy: Eldraine available October 10](https://i.ormos.uk/ee/c5/eec579ace4fe4b2187bb141968a102c58544eef6b5d462e382e1dade54a7f01d.jpg)
 
 It has been a while since our last Alchemy set, *Alchemy: Phyrexia*. Usually, we release Alchemy sets between Standard sets, but with *March of the Machine: The Aftermath* and *The Lord of the Rings: Tales of Middle-earth™* we took a break. Now, we are back with a 30-card Alchemy set that will introduce more cards into Alchemy and Historic formats. These cards are digital-only and have digital-only mechanics, such as draft, seek, perpetual, and more, and they create a fast, ever-evolving *Magic* experience.
 
@@ -105,7 +105,7 @@ The event festivities for *Wilds of Eldraine* continue with two more festivals�
 
 ## October 2–6: Season of Growth Standard
 
-![Season of Growth card art by Maël OLLIVIER-HENRY](https://media.wizards.com/2023/images/daily/cardart_woe_season_growth_standard.jpg) 
+![Season of Growth card art by Maël OLLIVIER-HENRY](https://i.ormos.uk/bc/ea/bceaaaaf1903ce44e6b691ef7b608a10fcbb967097f6c4bc641b4c5b8a1db575.jpg)
 
 ### Event Details: Season of Growth Standard
 
@@ -123,11 +123,11 @@ The event festivities for *Wilds of Eldraine* continue with two more festivals�
 | 2 Wins | Pollen-Shield Hare Adventure card style |
 | 1 Win | Bramble Familiar Adventure card style |
 
-![Virtue of Loyalty Adventure card style](https://media.wizards.com/2023/images/daily/86722_VirtueofLoyalty.png) ![Horned Loch-Whale Adventure card style](https://media.wizards.com/2023/images/daily/86741_HornedLoch-Whale.png) ![Questing Druid Adventure card style](https://media.wizards.com/2023/images/daily/86958_QuestingDruid.png) ![Pollen-Shield Hare Adventure card style](https://media.wizards.com/2023/images/daily/86956_Pollen-ShieldHare.png) ![Bramble Familiar Adventure card style](https://media.wizards.com/2023/images/daily/86869_BrambleFamiliar.png) 
+![Virtue of Loyalty Adventure card style](https://i.ormos.uk/dc/46/dc46fa63ee3a9b5227e2b957ae5c18c4df4a0795d214967638cfeba5bd869e5e.png) ![Horned Loch-Whale Adventure card style](https://i.ormos.uk/dd/2e/dd2ecf884ded44a32a3933929e116c20627cdbe2496e43e343ea9025f4588f2b.png) ![Questing Druid Adventure card style](https://i.ormos.uk/1a/96/1a96a6bece48540cd40bfa83b46151870efea5864d68396f56813a722c1e322d.png) ![Pollen-Shield Hare Adventure card style](https://i.ormos.uk/a7/be/a7be7585c46a5030b44fb7e3998400c12e745a499d39f2e26c2b32cbab351afe.png) ![Bramble Familiar Adventure card style](https://i.ormos.uk/83/05/8305f25866266d800c9f242ef169d590d8e2972094f8977437480f40bf3eac49.png)
 
 ## October 6–10: Gift Bag Historic
 
-![Virtue of Knowledge card art by Josu Hernaiz](https://media.wizards.com/2023/images/daily/cardart_woe_giftbag_historic.jpg) 
+![Virtue of Knowledge card art by Josu Hernaiz](https://i.ormos.uk/e3/2b/e32bfefabfb6e9e97aaabde6b6ccbf5c82af0d65b79cc8cbc6987fef8fbdc3f8.jpg)
 
 ### Event Details: Gift Bag Historic
 
@@ -145,7 +145,7 @@ The event festivities for *Wilds of Eldraine* continue with two more festivals�
 | 2 Wins | Cruel Somnophage Adventure card style |
 | 1 Win | Twining Twins Adventure card style |
 
-![Beluna Grandsquall Adventure card style](https://media.wizards.com/2023/images/daily/86930_BelunaGrandsquall.png) ![Virtue of Knowledge Adventure card style](https://media.wizards.com/2023/images/daily/86768_VirtueofKnowledge.png) ![Mosswood Dreadknight Adventure card style](https://media.wizards.com/2023/images/daily/86952_MosswoodDreadknight.png) ![Cruel Somnophage Adventure card style](https://media.wizards.com/2023/images/daily/86934_CruelSomnophage.png) ![Twining Twins Adventure card style](https://media.wizards.com/2023/images/daily/86970_TwiningTwins.png) 
+![Beluna Grandsquall Adventure card style](https://i.ormos.uk/e4/5f/e45fbc95d5e9db015404d6562c57ac9837bde709838e291b9979b6bdebaf34a6.png) ![Virtue of Knowledge Adventure card style](https://i.ormos.uk/a9/01/a90187ed48a9774630835724d38fc6eb0bdaf7ee161956230a87f96b39582f80.png) ![Mosswood Dreadknight Adventure card style](https://i.ormos.uk/b3/9f/b39fbcbc1583114caadbb94a8e1ffc6ad9c78092461d12633c2f7411b13959c2.png) ![Cruel Somnophage Adventure card style](https://i.ormos.uk/0b/1f/0b1f0083111444b0399ee7755fde459a92c5f39d8302b613b5f508badcffa1bd.png) ![Twining Twins Adventure card style](https://i.ormos.uk/97/2f/972fb8dc1ec46cb7ed1ecebd2ebca8fcc5fd86d0f7b1f840570eb9f7af7bd765.png)
 
 ## EVENT SCHEDULE
 
@@ -234,9 +234,9 @@ The October 2023 Ranked Season begins September 30 at 12:05 p.m. PT and ends Oct
 *   Diamond Reward: 4 *Wilds of Eldraine* packs + 1,000 gold + Glass Casket card style + Bramble Familiar card style
 *   Mythic Reward: 5 *Wilds of Eldraine* packs + 1,000 gold + Glass Casket card style + Bramble Familiar card style
 
-![Glass Casket card style](https://media.wizards.com/2023/images/daily/cardstyle_woe_glass_casket.png) 
+![Glass Casket card style](https://i.ormos.uk/ac/32/ac325de47f1feff5c0c107c4ae7c397ceeb7550f754ea6548da2e53378f1dd6e.png)
 
-![Bramble Familiar card style](https://media.wizards.com/2023/images/daily/cardstyle_woe_bramble_familiar.png) 
+![Bramble Familiar card style](https://i.ormos.uk/a1/88/a188dfff167d28b6a24e2862285f9fcff5f7e8618f07605bbfa3788d08474006.png)
 
 * * *
 

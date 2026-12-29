@@ -56,22 +56,22 @@ It's a battle for Modern here in Detroit, and the front lines are intense in the
 
 On the other side is everyone else. That includes a number of different decks all trying to defeat the Eldrazi menace, and some of them are finding success. I dove headlong into the battle at the top tables and escaped to bring you a report of what decks are faring best against the alien threat.
 
-![](http://media.wizards.com/2016/events/gpdet16/gpdet16_top-tables-1.jpg)  
+![](https://i.ormos.uk/a6/f7/a6f7389bfecc812374828a579a18132fb42a1553f57cd19e55983485eaa8a1a1.jpg)\
 *Abzan Company has been one of the most popular choices to fight against the Eldrazi this weekend.*
 
-![](http://media.wizards.com/2016/events/gpdet16/gpdet16_top-tables-2.jpg)  
+![](https://i.ormos.uk/91/f4/91f48268bfe65565196951801a58809fa19434cbd6598913f792e2c58ac47289.jpg)\
 *One of the surprise decks of the weekend has been Elves. With the ability to play out its entire hand as fast or even faster than Eldrazi, Elves can flood the board and pull ahead late with [Collected Company](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) or [Chord of Calling](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling).*
 
-![](http://media.wizards.com/2016/events/gpdet16/gpdet16_top-tables-3.jpg)  
+![](https://i.ormos.uk/65/c6/65c62847cfee549198990281bc40b475fe5e8e1718d08052a78cc8d3e79c738f.jpg)\
 *Tim Sussino is finding success with a blast from the past. His Storm deck didn't drop a match through the first 10 rounds as he rattled off a string of wins against Eldrazi and non-Eldrazi alike.*
 
-![](http://media.wizards.com/2016/events/gpdet16/gpdet16_top-tables-4.jpg)  
+![](https://i.ormos.uk/4a/f7/4af7f3cf689c9c30c446ad850fd4c5191d0bc1c3978f2a36e1080209a1cb2822.jpg)\
 *Rather than try to be as fast as the Eldrazi, Adam Jansen took a different tact, opting to battle with a dedicated White-Blue Control deck that relied on spot removal and [Supreme Verdict](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) to clear out the Eldrazi.*
 
-![](http://media.wizards.com/2016/events/gpdet16/gpdet16_top-tables-6.jpg)  
+![](https://i.ormos.uk/bc/ef/bcefdc0cade7a86dd0949d0527d4e2b02652e9544f912c377fbc9b1908efe6eb.jpg)\
  Living End has also found consistent success against the Eldrazi, and even put three copies into the Top 8 of Grand Prix Melbourne earlier today.
 
-![](http://media.wizards.com/2016/events/gpdet16/gpdet16_top-tables-7.jpg)  
+![](https://i.ormos.uk/ab/05/ab05d35acd5c0d6b512db1db223934c8b0107ea5b0fb3e14814c5c609999a200.jpg)\
 *One of the decks that has found success against Eldrazi in the recent weeks but was struggling over this triple-Grand Prix weekend is Merfolk, but Sebastian Tremblay was able to move to 9-1 with his blue-red take on the deck.*
 
 Eldrazi may dominate the field in terms of percentages, but it's facing a tough time at the top tables as players pilot decks designed to prey on the otherworldly monsters as much as any deck can. What will rise to the top? Will it be the Eldrazi, or will the rest of the field rise up to keep the aliens out of the Top 8?

@@ -56,7 +56,7 @@ Here are the highlights that stood out from Day 1.
 
 Well, the answer is I can’t even fully show you what such a truly massive event looks like, because despite climbing as high as I could in the convention hall, I still couldn’t capture the entire tournament.
 
-![](http://media.wizards.com/2018/events/gplv18-modern/gplv18-open.jpg)
+![](https://i.ormos.uk/ed/ac/edac008cceed99325b6b7d44276b87a3877cb2bb6a55a8ad54197cf5599d595f.jpg)
 
 Well, that’s at least what *part* of such a large event looks like – and we still have *Dominaria* Limited to go, as the second Grand Prix event of the weekend starts Saturday morning.
 
@@ -66,7 +66,7 @@ As mentioned, Grand Prix Vegas is about more than just the main event – after 
 
 And, as it turns out, age is no barrier to enjoying Grand Prix Vegas.
 
-![](http://media.wizards.com/2018/events/gplv18-modern/gplv18-cutekid1.jpg)![](http://media.wizards.com/2018/events/gplv18-modern/gplv18-cutekid2.jpg)
+![](https://i.ormos.uk/92/40/92400d36207f6e0a33cc2de5de75962c18025b407da11f70492482ab8a4cacd6.jpg)![](https://i.ormos.uk/9a/6a/9a6a6db0704af48cc76205c693eb9e0c276e7700d59534fa6ca9327181899714.jpg)
 
 > Nissa is facing off against Nicol Bolas ([@1CookieAtATime](https://twitter.com/1CookieAtATime?ref_src=twsrc%5Etfw) ) [#GPVegas](https://twitter.com/hashtag/GPVegas?src=hash&ref_src=twsrc%5Etfw) [@ChannelFireball](https://twitter.com/ChannelFireball?ref_src=twsrc%5Etfw) [pic.twitter.com/8kzjmfMRFh](https://t.co/8kzjmfMRFh)
 > 
@@ -74,9 +74,9 @@ And, as it turns out, age is no barrier to enjoying Grand Prix Vegas.
 
 Cosplayers are one of the highlights of any event, and it’s no surprise that Vegas upped the ante.
 
-![](http://media.wizards.com/2018/events/gplv18-modern/gplv18-cosplay1.jpg)
+![](https://i.ormos.uk/b2/e2/b2e283d682044f8289ab1cc686a03b6898ec6efc8b897a819002a760475b1e01.jpg)
 
-![](http://media.wizards.com/2018/events/gplv18-modern/gplv18-cosplay2.jpg)
+![](https://i.ormos.uk/2c/68/2c682252a6e8b27a35990ce33bc58011f0e8706ca7375d50f9a32e148edfd7db.jpg)
 
 Even [Marwyn, the Nurturer](https://web.archive.org/web/20180616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marwyn%2C+the+Nurturer) made it out to the desert from *Dominaria.*
 
@@ -92,9 +92,9 @@ Even [Marwyn, the Nurturer](https://web.archive.org/web/20180616000000/https://g
 
 [Serra Angel](https://web.archive.org/web/20180616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel) is one of – if not *the* most iconic creature in *Magic* history, and Grand Prix Vegas featured a giant, beautiful version of everyone’s favorite 4/4 flying vigilant creature.
 
-![](http://media.wizards.com/2018/events/gplv18-modern/gplv18-serra1.jpg)
+![](https://i.ormos.uk/04/14/041446e52aa4265b397243a8924283ea27e4d2eeb0f57934f98b932cd3d42b54.jpg)
 
-![](http://media.wizards.com/2018/events/gplv18-modern/gplv18-serra2.jpg)
+![](https://i.ormos.uk/22/55/22558027d28873d33b9cdd6ebff404c1d5976a77dea3d41a499fe40e8207a5f3.jpg)
 
 More than two decades later, the Angel still shines above the rest.
 
@@ -104,9 +104,9 @@ This event has been a celebration of *Magic’s* history from the beginning. Wit
 
 And Eduardo Sajgalik played a card from every one of those years.
 
-![](http://media.wizards.com/2018/events/gplv18-modern/gplv18-eduardo.jpg)
+![](https://i.ormos.uk/06/20/0620adb80c38a427a2cb5fafa508c94acf49b808edb4cdadf2a7ef7965f93b90.jpg)
 
-![](http://media.wizards.com/2018/events/gplv18-modern/gplv18-elves.jpg)
+![](https://i.ormos.uk/3d/c8/3dc803cf29e533884626d77c3b63b05d0ab40f5c0178ab61ede31cdc296c0f8d.jpg)
 
 “I had to get a few of the Forests here to make it happen, but it was cool to realize the deck worked out this way," he explained.
 
@@ -118,7 +118,7 @@ Jack Kiefer has earned a reputation as one of the best up-and-coming players in 
 
 Jack is also celebrating his 16th birthday today – and all he wanted to do to celebrate was play *Magic.* He had a chance to do that on the big stage in Round 8, as he faced off against David Oberlin in feature match win-and-in for Day 2.
 
-![](http://media.wizards.com/2018/events/gplv18-modern/gplv18-r8feature.jpg)
+![](https://i.ormos.uk/e9/08/e90833b2013e05fe196b002e4314da0befd6d5ab05d7fecdf80e7accca75fe0e.jpg)
 
 That would be David Oberlin, touring keyboardist for the famous metal band Korn. The group was formed in Bakersfield, California in 1993, and has achieved enormous success in the 25 years since and earned two Grammy awards in the process. Oberlin began touring the world with the band nearly two years ago, but still makes time for all the *Magic* he can, particularly at his home store of Kingslayer Games in Fountain Valley, California.
 

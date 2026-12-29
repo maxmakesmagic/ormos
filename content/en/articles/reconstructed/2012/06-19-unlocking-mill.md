@@ -93,7 +93,7 @@ Some **Magic** players out there have a collection of thousands of cards, with a
 
 Considering how central that audience is to the game's core, it might surprise you then that a gargantuan number of **Magic** players build decks very much the opposite way. How that group builds decks might look something like this:
 
-![](http://media.wizards.com/images/magic/daily/rc/rc200_deck.jpg)  
+![](https://i.ormos.uk/ca/16/ca16af164ccf6ee57fe593ab9631e08c169eded59bcf6d549bd635f646642434.jpg)
 
 Instead of building the deck then acquiring the cards, this group plays **Magic** in a fashion more akin to **Duels of the Planeswalkers**. You already have several decks, and then you "unlock" cards—also known as buying booster packs—to fit into your deck.
 
@@ -191,7 +191,7 @@ Yes, for everyone counting, this deck is sixty-two cards. You nearly always want
 
 When you first start playing with a **Duels of the Planeswalkers** deck, it will look something like the deck above: full of one-ofs. Eventually, the goal will be to whittle down the singletons and create a more cohesive deck, but to start with your deck is going to be full of all kinds of cards that came stag to the party. As you unlock more cards you're going to choose cards to cut—but how?
 
-![](http://media.wizards.com/images/magic/daily/rc/rc200_wreath.jpg)
+![](https://i.ormos.uk/e0/f2/e0f2f0d725ba81ace15e758b3d0d4810a9919fed3b521b333632e9910849ca62.jpg)
 
 [Wreath of Geists](https://web.archive.org/web/20120619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wreath+of+Geists) | Art by [Jason A. Engle](https://web.archive.org/web/20120619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Jason+A.+Engle%22%5D)
 
@@ -217,7 +217,7 @@ Category #2: Powerful Cards
 
 When looking very broadly, there are two kinds of decks: decks based on synergy and decks based on power. In general, I feel like synergy usually trumps power, but the two are very close. There are certainly some decks where I would reverse the question, and there are some decks which have the simple goal of "play the most powerful cards you can," in which case both categories are rolled into one.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc200_splinter.jpg)
+![](https://i.ormos.uk/ce/a7/cea7efec85414976d191551fd0dcdf073bbb019888615d2f41e5120b471ba024.jpg)
 
 [Splinterfright](https://web.archive.org/web/20120619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinterfright) | Art by [Eric Deschamps](https://web.archive.org/web/20120619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Eric+Deschamps%22%5D)
 
@@ -239,7 +239,7 @@ A [Wurm's Tooth](https://web.archive.org/web/20120619000000/https://gatherer.wiz
 
 **2) How large is this creature at this point in the game?** A 5/5 creature has a tremendous impact—if it can hit the board quickly. Though it doesn't directly affect the board immediately, the impact still radiates throughout your opponent's game plan. A 5/5 on turn four forces the opponent to act or be on the back foot.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc200_azure2.jpg)
+![](https://i.ormos.uk/ec/87/ec879bc66f2551dca53b3278b785c1b8499219a0608b95479b194843c1c38613.jpg)
 
 [Azure Mage](https://web.archive.org/web/20120619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azure+Mage) | Art by [Izzy](https://web.archive.org/web/20120619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Izzy%22%5D)
 
@@ -275,7 +275,7 @@ Searing Spear? Yes! It will deal with a single small-medium creature, especially
 
 **4) Does this card keep me at card parity or better?** If every one of your cards either provides you with an additional card or trades for one of your opponent's cards, you can hope to have the same number or more cards in hand than your opponent. If you have the same number of cards in your hand as your opponent you will be on roughly equal footing, and if you have more cards than your opponent that means you will have extra options to help win you the game.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc200_divin2.jpg)
+![](https://i.ormos.uk/8a/af/8aaf3bac5602543c453072bde1cfc1a04a26755bdafef4aefa8dc78210c6f2e0.jpg)
 
 [Divination](https://web.archive.org/web/20120619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divination) | Art by [Scott Chou](https://web.archive.org/web/20120619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Scott+Chou%22%5D)
 
@@ -309,7 +309,7 @@ Category #3: Cards that Fill the Missing Pieces
 
 The final named category is cards that help plug any remaining holes in the deck. These are cards that don't synergize and aren't necessarily super powerful, but make for some nice utility cards.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc200_negate.jpg)
+![](https://i.ormos.uk/f0/7c/f07ca232f545503b947d48acdbfe41b9ea724aec59a4208604aff20aac2a5781.jpg)
 
 [Negate](https://web.archive.org/web/20120619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) | Art by [Jeremy Jarvis](https://web.archive.org/web/20120619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Jeremy+Jarvis%22%5D)
 
@@ -329,7 +329,7 @@ You've Unlocked a New Card!
 
 To put all of this discussion into action, I wanted to unlock some cards of our own and then talk about the changes I would make using them. However, since this isn't a **Duels of the Planeswalker** 2013 deck, I needed to "unlock" some cards of my own—the old fashioned way!
 
-![](http://media.wizards.com/images/magic/daily/rc/rc200_box.jpg)  
+![](https://i.ormos.uk/21/66/2166ba0d7390f20c2fb2c095685f230ed970a783d861b4388bfb0c3b296194be.jpg)
 
 To simulate the computerized process of unlocking cards and replicate the real process of opening packs, I'm going to open up three packs of my own! Then I'll go through the blue and green (and land and artifact) cards in each, and talk about how I would look at each one as though I unlocked it in this deck.
 
@@ -343,7 +343,7 @@ But let's not get too distracted. (Though c'mon, you gotta respect the smell.)
 
 Oh, right, where was I before I opened that pack? Oh yes: cards to cut.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc200_spider.jpg)
+![](https://i.ormos.uk/61/c5/61c58ff3897c147edb71e0a5f5a66c0bbc4f85649801d333ba54a38071ba8604.jpg)
 
 [Spider Spawning](https://web.archive.org/web/20120619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spider+Spawning) | Art by [Daniel Ljunggren](https://web.archive.org/web/20120619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Daniel+Ljunggren%22%5D)
 
@@ -361,7 +361,7 @@ Especially for synergy purposes, this deck doesn't want many noncreature spells,
 
 Anyway. Right. The pack.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc200_pack1.jpg)  
+![](https://i.ormos.uk/e0/12/e0121671305a254f7c855644a15d4eaf9934358b3cc564157e212b4538679d22.jpg)
 
 This pack started on a pretty strong note, with seven cards we could potentially play!
 
@@ -403,7 +403,7 @@ Now, this card is *not* a category #1. Its only synergy is being a creature. How
 
 Alright, the first pack was pretty good for this deck. What does Pack 2 have in store for us? Time to rip this open...
 
-![](http://media.wizards.com/images/magic/daily/rc/rc200_pack2.jpg)  
+![](https://i.ormos.uk/9d/97/9d973890aaf420568a02a425ed48efe58bc454b27c1ee7b3d40ddc9691b5483a.jpg)
 
 Alright! Pack 2 wasn't nearly as strong for us as the first pack, but there are still four cards to talk about.
 
@@ -427,7 +427,7 @@ Now this card is actually fairly exciting. It's not particularly synergistic, bu
 
 Alright, two packs down and there have been plenty of good options. I can feel the deck slowly improving, piece by piece. Now let's tear into that third pack!
 
-![](http://media.wizards.com/images/magic/daily/rc/rc200_pack3.jpg)  
+![](https://i.ormos.uk/60/99/6099ef9d06ede7284c81049c62f7c68a2e32c71758304208a2b98b5a90e272fa.jpg)
 
 ...alrighty, let's see what we have here. Looks like there are five options this time around.
 
@@ -889,7 +889,7 @@ Another week, another deck down! I have an exciting one for you next week, as I 
 
 It might be hard to believe, but in two weeks' time, the full ***Magic** 2013* spoiler will be up! My article will be going up the day after we show off the entire set, and so I'll take the opportunity to look over your Standard deck and tweak it with all kinds of ***Magic** 2013* cards.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc200_servant.jpg)
+![](https://i.ormos.uk/b6/d6/b6d6206378efc9f1282cec90f84ed060460b5bf73d3dfbf68a6dcf12f6e877a3.jpg)
 
 Servant of Nefarox | Art by [Igor Kieryluk](https://web.archive.org/web/20120619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Igor+Kieryluk%22%5D)
 

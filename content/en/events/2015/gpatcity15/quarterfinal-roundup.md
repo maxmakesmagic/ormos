@@ -54,7 +54,7 @@ render_recovery: []
 ---
 The quarterfinals at Grand Prix Atlantic City was stacked with experience. Whoever ended up taking home the trophy would have to battle their way through an intimidating gantlet of Hall of Famers, former Grand Prix champions, and Pro Tour mainstays. It might be satisfying, but it wouldn't be easy.
 
-![](http://media.wizards.com/2015/events/gpatc15/qf_jessevcalcano.jpg)  
+![](https://i.ormos.uk/71/43/7143eebed06e6a2497a77626d9e8f45bf4809db2eca1bd9041b9246a6165ef31.jpg)\
 *Jesse faces down a quick start from Calcano.*
 
 **Christian Calcano v. Zachary Jesse**
@@ -65,7 +65,7 @@ Jesse fell behind on the board early again in Game 2, as Calcano laid a [Typhoid
 
 **Calcano 2 – Jesse 0**
 
-![](http://media.wizards.com/2015/events/gpatc15/qf_nealvwilson.jpg)  
+![](https://i.ormos.uk/c2/dd/c2ddc1fbfcf639d70bc469d50b7e2a9a3caa97317e862d5e2b7fb8af7e9d6589.jpg)\
 *Neal and Wilson's quarterfinal was a battle Blue-Black-based decks.*
 
 **Stephen Neal v. Jacob Wilson (14)**
@@ -78,7 +78,7 @@ Game 3 saw Neal start with a mulligan to six and get temporarily stuck on two la
 
 **Wilson 2 – Neal 1**
 
-![](http://media.wizards.com/2015/events/gpatc15/qf_lsvvhayne.jpg)  
+![](https://i.ormos.uk/ed/2e/ed2e0d398d2007d2855065277ffacc88235e3ef425f5689c0f0fd09b3b423d93.jpg)\
 *The quarterfinal between Scott-Vargas and Hayne was a dragon-centric affair.*
 
 **Luis Scott-Vargas v. Alexander Hayne (24)**
@@ -91,7 +91,7 @@ Game 3 was decidedly less flashy for Hayne, but every bit as effective. He suite
 
 **Hayne 2 – Scott-Vargas 1**
 
-![](http://media.wizards.com/2015/events/gpatc15/qf_gottliebvvidugiris.jpg)  
+![](https://i.ormos.uk/8d/de/8dde63856d4bfddb571a04be9494302bbe8eabf824417dd5e58f742f8f5ab792.jpg)\
 *Vidugiris was put on the backfoot by Gottlieb's aggressive Red-Green deck in their quarterfinal.*
 
 **Bryan Gottlieb v. Gaudenis Vidugiris**

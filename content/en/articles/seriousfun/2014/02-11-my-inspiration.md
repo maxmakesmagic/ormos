@@ -157,11 +157,11 @@ For me, inspiration comes from everywhere. One of my readers, Travis, provided m
 
 While I appreciate the inspiration I get from my readers (keep it coming!), I want to take a little more holistic view of Inspired Week here at DailyMTG.com and talk about what inspires me. Actually, it is probably just easier to show you what inspires me.
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk06_286_fireplace.jpg)  
+![](https://i.ormos.uk/73/d0/73d0391f4a33e9b61b438faac6dd0a6b5a34af5be16d161f3a87b43e4c64c9b8.jpg)
 
 These are some of the young players who were at my *Born of the Gods* Prerelease. When your Prerelease is as small as mine is, there are no table numbers. I simply call out the pairings and the boys find table space in the library to play out their matches. Here, we see one of the players explaining how the inspired creatures worked to the two players actually playing the game. While I encourage them to call a judge, I also encourage resourcefulness. By the time they were done, everyone understood how it was supposed to work. Their resourcefulness inspired me. 
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk06_286_willie.jpg)  
+![](https://i.ormos.uk/a4/3c/a43c14efac276a60d4c96d4a3c322529c0b6f03a75d4aadc07508f4a33073e62.jpg)
 
 More than twenty players between eight and fifteen years of age played in my *Born of the Gods* Prerelease. I held it, once again, at our local library. It is always a tight fit, but these guys play for the fun of it. 
 
@@ -169,31 +169,31 @@ I wanted to bring something extra to this Prerelease, so I added a team aspect t
 
 Willie was one of only two players who chose white. He and Bennett both won their first round and were the leading team after the first round. They stayed close to the lead through each round and were always checking with each other to see how things were going. The unabashed support of teammates was inspiring.
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk06_286_rhylan.jpg)  
+![](https://i.ormos.uk/3e/9f/3e9ff4026c19c7f2dc55264641ddbcbb1acc92362de31aff39efdd59ab4c9768.jpg)
 
 This is Rhylan. It was his first Prerelease and first experience building a sealed deck. He stepped in without fear and played well through all four rounds. While it may not seem like much to others who have done it so often, his courage to try something new inspired me.
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk06_286_caden.jpg)  
+![](https://i.ormos.uk/28/50/285042cadff753c67fc27118c71a23d4c4468e83c82989c98b6dbdc3e35a1c37.jpg)
 
 Caden is Rhylan's older brother. It can be a pain bringing your younger brother to an event that was exclusively yours, but he did it, and everything else at the tournament, with a smile. Caden is a joy to play against and is the kind of opponent who leaves you smiling after the round is over, whether you won or lost. Caden understands the fun in the game and brings that fun to everyone. Caden inspires me.
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk06_286_sean.jpg)  
+![](https://i.ormos.uk/90/db/90dbfcc7a0ddd6bda04c6b193fb20dd9f7fd750f825d2fa1224958ecd6766de7.jpg)
 
 Sean has struggled in his Prerelease experiences. This time around he had a great deck, and his solid play gave him a 2–0 start. He ended 3–1 and was ecstatic to get his prize packs. Sean loves the game and enjoys the interactions. It makes me smile just watching him play for all the excitement he has playing the game. No one was more thrilled to complete his *Born of the Gods* card than Sean. You can see him wearing his pin with pride. His exuberance over every part of the game is infectious. Sean inspires me. 
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk06_286_ollieandjohnny.jpg)  
+![](https://i.ormos.uk/94/6c/946c25d40774f18eef10fb9eb7ba460b57f81b75b9e1fafba67996ecd8b1cb1f.jpg)
 
 Ollie (on the left) and Johnny inspire me to try harder. When running a tournament filled with players who are eight to fifteen years of age, it is easy to focus everything on the youngest players and forget that many of the players who come for this tournament are talented players who should be treated like adults. Too often, I find myself underestimating the players in my tournaments. These guys are talented, capable players who inspire me to always try a little harder.
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk06_286_asa.jpg)  
+![](https://i.ormos.uk/b3/d1/b3d113c78b96ce32ec9adda91bf6b9430f5a7e29ac9c9ba4214b889d97036c8d.jpg)
 
 Asa has been coming to these Prereleases for years. This time around, he proved to be an end boss, going 4–0. This was a long time coming. He was one of the younger players who was very quiet and watched everything. He is now one of the outspoken players who understands what is expected of him and what he can expect from me. He has matured in both his play skill and as a member of our **Magic** community. His perseverance and maturity inspire me. 
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk06_286_sam.jpg)  
+![](https://i.ormos.uk/2e/2b/2e2b93fe550dc39b2642cc7cc33b85e539173b1eb8b26c1ff3bb5f838c7a9516.jpg)
 
 Sam gives you that innocent look and you drop your defenses, but take a closer look. He chose blue. He has Kiora on the battlefield with five counters and two creatures in play that are ready to wipe out his opponent. Sam knows the value of the subtle play over bluster and bombast. Sam inspires me to do the same in my multiplayer games!
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk06_286_griffin.jpg)  
+![](https://i.ormos.uk/fc/03/fc03af1173583dbd95a7ff2d3c4df7700d5bbd1e907c903b1b1e2b6a4e31da93.jpg)
 
 More than anything, Griffin was inspiring. Griffin started the **Magic** Club years ago and it has grown into this. He is the most talented player in the group; I don't remember the last time he went worse than 3–1 at one of my Prereleases, and 4–0 is the norm. I asked him if he would help me run the Prerelease this time around and he jumped at the chance. He helped set up tables and chairs, and picked up garbage. He cleared up some rules questions from the players. He picked up lunch for the both of us, passed out door prizes, and just did anything I asked him to do. 
 
@@ -201,10 +201,10 @@ Griffin could have easily turned me down. The Prerelease is usually an opportuni
 
   
 
-[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_MTGOPre_Details_Static.png)](https://web.archive.org/web/20140211000000/http://archive.wizards.com/Promo/HerosPath/Default.aspx)
+[![](https://i.ormos.uk/e2/27/e2278b96846b78a5f6f31cd81513c7427852f86af249285626dd07cc6a327eab.png)](https://web.archive.org/web/20140211000000/http://archive.wizards.com/Promo/HerosPath/Default.aspx)
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Bruce Richard](https://i.ormos.uk/9f/9f/9f9f6858855f1fbb0efb9a2c9c3bda9a464e12f67b5a79627c1903901ced8cea.jpg)**Bruce Richard**  
 [@manaburned](https://twitter.com/manaburned)  

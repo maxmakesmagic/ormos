@@ -88,7 +88,7 @@ It was a nearly unprecedented event; just once before had there been a tie, and 
 
 It was an innovative take, and one that brought out the best of both players. The match itself was an exciting back-and-forth affair from start to finish, until Salvatto [took it down in the end to earn the title of 2017–18 Player of the Year and etch his name into the annals of *Magic* history.](/en/events/2018/ptgrn/how-luis-salvatto-became-the-2017-18-player-of-the-year)
 
-![](http://media.wizards.com/2018/events/ptgrn/PT2GRN-20181111-740.jpg)  
+![](https://i.ormos.uk/7c/81/7c8192faf2699a85f13ab15ee151d26202012e4e2f9ff66386ff0a555a6b5a38.jpg)\
 *Congratulations to Luis Salvatto, 2017–18 Player of the Year!*
 
 # More Than a Game
@@ -97,7 +97,7 @@ It was an innovative take, and one that brought out the best of both players. Th
 
 And for some people like Dustin Wade Roberson and his father Vance, it's—in their own words—something to live for. The pair [shared their story with us this weekend](/en/events/2018/ptgrn/dustin-wade-roberson-pro-tour-competitor), and having them at the Pro Tour was a special moment for everyone involved.
 
-![](http://media.wizards.com/2018/events/ptgrn/PT2GRN-20181110-029.jpg)  
+![](https://i.ormos.uk/fb/d3/fbd31f8d057bc4a97c1c64b24da7a0dad1eee651f6af3c130607ef027f582b41.jpg)\
 *Dustin Wade Roberson (left) and his father Vance Morgan*
 
 # White Weenie Winning Again
@@ -194,5 +194,5 @@ Making the called shot, and ensuring he didn't let his excitement to even the ma
 
 The rest of Elenbogen's victory is history.
 
-![](http://media.wizards.com/2018/events/ptgrn/PT2GRN-20181111-780.jpg)  
+![](https://i.ormos.uk/d8/88/d888adf410e2e8e01be7bc7d9dedd9a1e98c10f36f51d6f65323a74d7b5140a7.jpg)\
 *Congratulations to Andrew Elenbogen, Pro Tour *Guilds of Ravnica* Champion!*

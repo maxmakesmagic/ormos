@@ -120,7 +120,7 @@ archive_source:
   sha256: 18ed15a83272e1cd3642590133d61a63b527b065a6e4870aaf7c66e2ae886edf
 render_recovery: []
 ---
-![](https://media.wizards.com/2021/images/magic/daily/MTGA_Mobile-Hype_800x450.png)
+![](https://i.ormos.uk/37/24/372446d1b7d2dac01c862e924b0ba0c090bdcfba324927b5fd9f5206ec63e1d2.png)
 
 Vikings. Gods. Myths. Legends. *Mobile*.
 

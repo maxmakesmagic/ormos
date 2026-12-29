@@ -63,7 +63,7 @@ render_recovery: []
 ---
 There are few things as painful in life as the sting of a missed opportunity. A few weeks ago, Tulio Jaudy was informed that his visa application to the US had been denied, forcing him to miss Pro Tour *Journey into Nyx*. Here in Latin America, missing a Pro Tour for which you are qualified is a very big deal. There are so few opportunities to get the points needed to make Silver or Gold, so every shot at the Pro Tour counts for so much more. While players in the Canada, the US, or Europe may be playing with thoughts of hitting Platinum or placing in the money on their minds, most of the Latin American players are simply looking for an additional opportunity to play on the Pro Tour. This match marks the final hurdle on Jaudy's way to reclaiming an invitation to the Pro Tour for him and his friends Guilherme Merjan and Carlos dos Santos Esteves. 
 
-![](http://media.wizards.com/events/2014/gpsao14/Semis_table1.jpg)
+![](https://i.ormos.uk/65/0f/650f31f92bc77646319585034488ebb19daa352c6560ca24df07dfdc0afcebab.jpg)
 
 *From near to far: Perez, Berthoud, and Cortez on the left, and Esteves, Jaudy, and Merjan on the right* 
 
@@ -91,7 +91,7 @@ It was bound to be an interesting matchup against Cortez's black/red deck. Rathe
 
 This match was the first to begin and easily the first to finish. Esteves's two-drops did what they were supposed to do, as a [Bassara Tower Archer](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bassara+Tower+Archer) and [Swordwise Centaur](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swordwise+Centaur) ran roughshod over Perez's early game. The only defense he could muster was a [Bronze Sable](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bronze+Sable), but it wasn't able to stem the tide of creatures that poured from Esteves's hand onto the table, ending the game in short order. 
 
-![](http://media.wizards.com/events/2014/gpsao14/Semis_Perez.jpg)
+![](https://i.ormos.uk/63/cd/63cd5e7ec36ec6e68a04d05a7161fdc43b88d6b02a982f6b2c0278873ec62d2f.jpg)
 
 *Perez just can't quite keep up with the speed of Esteves's blue/green deck.* 
 
@@ -105,7 +105,7 @@ Merjan was behind early in the first game of this match. Between [Bladetusk Boar
 
 And then Merjan had a chance to prove how underrated [Disciple of Deceit](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+Deceit) is right now. Thanks to [Stratus Walk](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stratus+Walk), Merjan got to effectively tutor every turn thereafter, grabbing the perfect card for each situation. [Felhide Minotaur](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Felhide+Minotaur) turned into [Asphyxiate](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Asphyxiate) to kill an [Insatiable Harpy](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insatiable+Harpy). [Blood-Toll Harpy](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood-Toll+Harpy) turned into an Ashiok, [Nightmare](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightmare) Adept. [Nyxborn Eidolon](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyxborn+Eidolon) turned into a [Feast of Dreams](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feast+of+Dreams). Merjan was slowly crawling back to a semblance of control. 
 
-![](http://media.wizards.com/events/2014/gpsao14/Semis_Cortez.jpg)
+![](https://i.ormos.uk/85/81/8581256c6927c38d3e909d40c65249c353c2ea112ac26edc7ddceabc699c3ce0.jpg)
 
  *Merjan's [Disciple of Deceit](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+Deceit) helps him crawl back into his match against Cortez.* 
 
@@ -119,7 +119,7 @@ The second game once again showcased the Disciple, with Merjan using it in conju
 
 This match was playing faster. At first it looked like this match may end up in the same manner as Esteves's, but for the other side. Jaudy's deck failed to cough up any creatures with which he could defend himself, and a [Battlewise Hoplite](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlewise+Hoplite)/[Loyal Pegasus](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loyal+Pegasus) combo proved more than enough to put Jaudy out of his misery. 
 
-![](http://media.wizards.com/events/2014/gpsao14/Semis_Jaudy.jpg)
+![](https://i.ormos.uk/a2/d9/a2d98f25a1a6a99fae6afc52804bcd35e9606240c8ca3ad0e77af1ad5ab7d958.jpg)
 
  *I'm sorry, [Prognostic Sphinx](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prognostic+Sphinx), but your services won't be needed this game.* 
 

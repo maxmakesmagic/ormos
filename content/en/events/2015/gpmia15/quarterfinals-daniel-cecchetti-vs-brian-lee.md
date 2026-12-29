@@ -66,7 +66,7 @@ Cecchetti attempted to stabilize his light 10 life with Course of Kruphix, but [
 
 The Courser's life gain did some padding and [Polukranos, World Eater](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater) shortly followed, but when Heelcutter ran into the Courser and a [Wild Slash](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Slash) went to Cecchetti's face, dropping him to 3, the Madison resident was worried. “That's disconcerting...” Cecchetti said.
 
-![](http://media.wizards.com/2015/events/gpmia15/gpmia15_qf_lee.jpg)  
+![](https://i.ormos.uk/25/5d/255d0aff61ec81d5061e84a48d1193a92c73c5703dd16b876fbadf9ec3b19e20.jpg)\
 *Brian Lee*
 
 He made the only play he could: a [Whisperwood Elemental](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental), a shrug, and a pass of the turn. “You haven't Stoked me yet!” Cecchetti said, when Lee hesitated on a play on the next turn.
@@ -77,7 +77,7 @@ Lee's second game looked like an even worse situation for the Mono-Red Aggro pla
 
 However, things got even more awkward when Brian Lee's [Goblin Rabblemaster](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster), played immediately after he found a third land, started stirring up the insects in Cecchetti's [Hornet Nest](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Nest) follow-up. Lee winced at the limited options he had, opting to tap the goblins he made on the next turn to aim a [Stoke the Flames](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames) at Cecchetti's freshly cast [Polukranos, World Eater](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater). A follow-up Lightning Arc let him finish off the hydra as well as the [Hornet Nest](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Nest), but not before granting Cecchetti two more insects.
 
-![](http://media.wizards.com/2015/events/gpmia15/gpmia15_qf_cecchetti.jpg)  
+![](https://i.ormos.uk/07/f4/07f4cfc5b3e43e36e49b7b2ae1eecea008074a62b80fc80b1da4313bd1d1b6e6.jpg)\
  Daniel Cecchetti
 
 On the next turn, an attack from the Rabblemaster's tokens warranted a brutal [Setessan Tactics](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Setessan+Tactics) from Cecchetti. This left Lee with few resources and Cecchetti with a high life total, more than enough padding to deploy a [Fleecemane Lion](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion), followed by a new Polukranos to replace the one that attacked with the Lion on the next turn.

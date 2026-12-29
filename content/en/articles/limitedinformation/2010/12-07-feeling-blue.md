@@ -136,7 +136,7 @@ When you are playing in the Top 8 of a Pro Tour Qualifier, it is do or die time.
 
 Pretty sexy first prize, right?
 
-![](http://media.wizards.com/images/magic/daily/li/li120_invisimancer.jpg) 
+![](https://i.ormos.uk/74/fc/74fc47fc21357c2bc520537a30e56476e55c5dd76f5131e5e95dcb67fcdd4155.jpg)
 
   
 
@@ -341,7 +341,7 @@ And Darwin Goh was able to battle his way to the top at a recent 294 player PTQ 
 
 Blue is seriously under-drafted right now, so players willing to take the dive and grab those late Sky-Eel Schools, Vedalken Certarches, Darkslick Drakes and Volition Reins are being rewarded with some pretty excellent decks and quite a few wins.
 
-![](http://media.wizards.com/images/magic/daily/li/li120_reins.jpg) 
+![](https://i.ormos.uk/d4/6d/d46df24c5a5e9c778dced93337618b4aebb6cc3b59a9e5f53b92c0ae3af1049c.jpg)
 
   
 

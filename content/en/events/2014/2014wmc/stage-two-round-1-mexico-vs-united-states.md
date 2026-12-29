@@ -58,7 +58,7 @@ So, naturally, they flew halfway across the world to do it.
 
 And there couldn't be more on the line. As both teams sat down for the first round of the final group stage, they did so in vastly different situations. As the top seed of the group, Mexico has multiple avenues to finish in the Top 8 of the tournament and return on Sunday. The United States, as team captain and No. 1 Ranked Player Owen Turtenwald put it, has been playing from the bottom of the standings all weekend. As the fourth seed in the pool, the Americans would likely need to 3-0 the group to advance to play on Sunday.
 
-![](http://media.wizards.com/2014/events/2014WMC/r11_mexico_usa.jpg)
+![](https://i.ormos.uk/6c/9d/6c9d7372d5685bed88d24496024a28a05962a91e78de5a4d58c5494f6f58d3d2.jpg)
 
 *The neighboring North American countries squared off at the start of the second stage for team pool play.* 
 
@@ -80,7 +80,7 @@ There was some back-and-forth in Oliver's game, but it had nothing on the game B
 
 Things started off slower than the Heroic deck would like. Sanchez was on the play and was the first to the board with a [Fleecemane Lion](https://web.archive.org/web/20141206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion), which began trading damage with a [Battlewise Hoplite](https://web.archive.org/web/20141206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlewise+Hoplite) from Baeckstrom. With both life totals beginning to dwindle, the two players began to go in opposite directions.
 
-![](http://media.wizards.com/2014/events/2014WMC/r11_mexico.jpg)
+![](https://i.ormos.uk/ce/cb/cecb4184961a52833cca7457ef579bb2e2492396bb2ed49736051065a481db36.jpg)
 
 *Mexico started off strong in their matches, but things quickly halted in the other matches.* 
 
@@ -92,7 +92,7 @@ The Pilgrim-into-[Ordeal of Heliod](https://web.archive.org/web/20141206000000/h
 
 Meanwhile, Oliver put the Americans up a match as he took advantage of a mana-light Luna to swarm over him with tokens. That shifted the attention back to Turtenwald and Freeman, who were locked in a Game 3 that could decide the entire match.
 
-![](http://media.wizards.com/2014/events/2014WMC/r11_usa.jpg)
+![](https://i.ormos.uk/e9/98/e998d42da892a0a32b613123a44e9f73e9093abad71b05429263dc10db2abf9a.jpg)
 
 *The United States need a 3-0 to ensure a Top 8 appearance,but with the number one ranked player of the world as their captain, anything is possible.* 
 

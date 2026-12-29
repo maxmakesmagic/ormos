@@ -54,7 +54,7 @@ render_recovery: []
 ---
 It was David and Goliath in Round 2, with Team South Africa playing the plucky underdog to Team Slovak Republic's terrifying juggernaut.
 
-![](http://media.wizards.com/2014/events/2014WMC/teamsouthafrica.jpg)
+![](https://i.ormos.uk/8d/9c/8d9c3d740308ca79ca3f4efebacd94bfdff208a5361825be7de95af1290f9d02.jpg)
 
   
 
@@ -70,7 +70,7 @@ C Seat: Neil Stacey
 
 Last year Team South Africa continued a history of over-performing by putting up their fifth Top 16 finish. With an inexperienced team this year, however, they'll be hard-pressed to make it six. Captain Keraan Chetty will need to lead by example. He's been here before as a member of the 2012 team, and this year put up his first Grand Prix Top 8 at Moscow.
 
-![](http://media.wizards.com/2014/events/2014WMC/teamslovakia.jpg)
+![](https://i.ormos.uk/c6/9d/c69d0df836f5ad099ea9bb894ff332fc121d2c9ba79e75650502030eec9e0b02.jpg)
 
   
 
@@ -112,7 +112,7 @@ Stacey started with a mulligan and couldn't seem to stop taking them. Guldan had
 
 However, Zatlkaj had other plans. He tapped five and dropped a devastating [Death Frenzy](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Frenzy) that wiped Chetty's whole board. Chetty had nothing in the tank, and Zatlkaj had no trouble converting the position into a win. 
 
-![](http://media.wizards.com/2014/events/2014WMC/r2_slovakia.jpg)
+![](https://i.ormos.uk/d9/a6/d9a6fdd686dae68c26081e2f6e7d6812debb37e1e9cc72e5659276979e59b8a4.jpg)
 
 *Zatlkaj's win earned Team Slovakia the lead over South Africa in their Round 2 team match.* 
 

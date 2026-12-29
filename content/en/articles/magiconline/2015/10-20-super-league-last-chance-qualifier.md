@@ -63,12 +63,12 @@ render_recovery: []
 ---
 For months now we've been building up to the Super League Championship. Ten players have already qualified themselves for the twelve-person event, and the last two slots will be awarded in tonight's Last Chance Qualifier.
 
-![](http://media.wizards.com/2015/images/daily/FEAT20151006_SLC_Teaser_PostMSL.jpg)
+![](https://i.ormos.uk/95/6c/956c3aba6ca0dbcabbbd5051607deb38f38f8690cc21b903019b3f149bf08b60.jpg)
 
 The field for the LCQ consists of the next highest finishers from the most recent Vintage, Standard, and Modern Super League seasons, plus the four players who won the [Fan Vote](/en/articles/magiconline/2015/10-06-super-league-last-chance-qualifier). There were so many good choices for the fan vote that Kai Budde, arguably the best player in the history of the game, was the bubble boy—finishing fifth in the vote behind Reid Duke, David Williams, Kenji Egashira, and Luis Scott-Vargas.
 
 Tonight we'll watch every match as these eight players try their hand at the new Standard format. It's single elimination with two spots available, so players just need to go 2-0 in order to come back for next week's championship. Here is the bracket that will determine their fates:
 
-![](http://media.wizards.com/2015/mtgo/LCQ_Teaser.jpg)
+![](https://i.ormos.uk/e8/4c/e84ca899701981f789a1c858f3a41d37e9a03afc806a12f0ec2326c210f0cef3.jpg)
 
 The players had to submit their decklists yesterday (before they knew who they would be playing). How did they all react to the results of last weekend's Pro Tour? Click [here](/en/articles/magiconline/2015/10-19-super-league-championship-last-chance-qualifier-decklists) and see! Then tune in Tuesday, October 20, at 6:00 p.m. Pacific (UTC-7) on [twitch.tv/magic](http://www.twitch.tv/magic) to see who wins. If you have a moment, we’d love for everyone who has ever watched Super League to take a [survey](http://www.mtgo.com/SuperLeagueSurvey) and tell us what you think of the show!

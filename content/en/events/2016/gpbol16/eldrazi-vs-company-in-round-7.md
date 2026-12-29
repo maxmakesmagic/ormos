@@ -60,7 +60,7 @@ Both were 6-0 in the tournament so far, already qualified for the second day of 
 
 In the first game, Blohon led with [Noble Hierarch](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch), followed by [Viscera Seer](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viscera+Seer) and [Anafenza, Kin-Tree Spirit](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+Kin-Tree+Spirit). With [Collected Company](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) already in his hand, it looked as if Blohon might assemble the three-card combination with [Kitchen Finks](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) for infinite life as early as turn three!
 
-![](http://media.wizards.com/2016/events/gpbol16/gpbol16_fm7_rizzi.jpg)  
+![](https://i.ormos.uk/67/e9/67e9efc5e369e6640589fe02447920cd6b593fb81a3cf8b81d7b144c68ef0cc9.jpg)\
 *Mattia Rizzi*
 
 Alas, it was not to be. Rizzi's [Kozilek's Return](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Return) reduced Blohon's board to a mere two lands. Next turn, [World Breaker](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=World+Breaker) did the same. Then, [Thought-Knot Seer](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer) took [Collected Company](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) out of Blohon's hand and that was that.
@@ -69,7 +69,7 @@ The second game began with Blohon losing a card to a mulligan. He subsequently l
 
 After the match, the players discussed Blohon's line of play in the first game where he didn't even try to play around [Kozilek's Return](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Return). "I think you were definitely correct in going for a fast combo there," Rizzi said. Blohon was not about to argue. "If you have it I'm in trouble anyway."
 
-![](http://media.wizards.com/2016/events/gpbol16/gpbol16_fm7_blohon.jpg)  
+![](https://i.ormos.uk/e5/eb/e5ebd55bbd5ad1b4527be501104806549dd06d62043b0828ac006bc4ea04ca80.jpg)\
 *Lukas Blohon*
 
 The games here had been extremely one-sided, but Blohon claimed the matchup was definitely doable. "I'm 2-1 against the deck now," he said. But Rizzi had beaten Abzan Company before as well. "Especially with this version," he pointed at all of his removal spells, [Lightning Bolt](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), [Dismember](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember), [Kozilek's Return](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Return), sideboarded [All Is Dust](https://web.archive.org/web/20160305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=All+Is+Dust), "I think the matchup is great."

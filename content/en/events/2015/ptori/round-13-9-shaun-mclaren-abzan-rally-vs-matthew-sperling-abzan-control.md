@@ -65,7 +65,7 @@ This match-up would be a slow burner. Abzan Control can make for some very grind
 
 McLaren's Abzan Rally would often plays out slowly as well, depending on the match-up, waiting for the perfect turn to craft a giant [Rally the Ancestors](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Ancestors), drawing tons of cards and attacking for huge amounts of damage, thanks to cards like [Nantuko Husk](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk). McLaren learned about the deck last weekend, but really tweaked the numbers to streamline things a bit. When I asked what changes he liked the most, he just pointed his finger at the [Elvish Visionary](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Visionary) and tapped the card emphatically.
 
-![](http://media.wizards.com/2015/events/ptori/r13_mclaren_sperling.jpg)  
+![](https://i.ormos.uk/41/c4/41c42189653bce81b2bdb482267a951635623d6dc5b64cc1f3e0c353c7dda7eb.jpg)\
 *While both players were representing Abzan, both Shaun McLaren and Matthew Sperling had very different game-plans.*
 
 McLaren likes his match-up here, and he's hoping to escape the control deck's grasp.
@@ -78,7 +78,7 @@ Sperling's deck was slithering along just fine. Two [Siege Rhino](https://web.ar
 
 To the untrained observer, Sperling looked to be in the lead. He was getting McLaren's creatures in the bin, but for the [Rally the Ancestors](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Ancestors) deck, that wasn't always a good thing. McLaren had been putting his creatures there himself, thanks to [Nantuko Husk](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk) and two [Merciless Executioner](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merciless+Executioner), and he was building to something big.
 
-![](http://media.wizards.com/2015/events/ptori/r13_mclaren.jpg)  
+![](https://i.ormos.uk/bb/7e/bb7ee7cb06dbcf4f0bdc1b6e37b1ef3558e37c2e36c313f024999e0547d5ae4d.jpg)\
 *McLaren rallies back from behind.*
 
 Though Sperling seemed to be doing everything right, he actually falling behind.
@@ -99,7 +99,7 @@ Sperling's first-turn [Thoughtseize](https://web.archive.org/web/20150801000000/
 
 Four turns later, McLaren had just found his second land. Though all Sperling was doing was dropping lands and drawing cards of [Abzan Charm](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm), the full grip would certainly bury McLaren. He was paying life with reckless abandon, from [Abzan Charm](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm)s and [Thoughtseize](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)s, as he saw McLaren was basically paralyzed.
 
-![](http://media.wizards.com/2015/events/ptori/r13_sperling.jpg)  
+![](https://i.ormos.uk/38/e5/38e528e8cee432ddf3f73950f7a734e8d8601611d2f9d4b6a6fe2062454756af.jpg)\
 *Sperling clamps down with Abzan Control's grindy game-plan.*
 
 There wasn't much to this game after Sperling flipped into [Nissa, Sage Animist](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Sage+Animist) on his seventh turn and created an Ashaya, the Awoken World. Especially considering that McLaren was *still* stuck on two lands.

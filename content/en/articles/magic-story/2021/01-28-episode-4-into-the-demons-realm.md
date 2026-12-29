@@ -107,7 +107,7 @@ Down on the partially cooled surface of the magma lake, a few oddly straight lin
 
 In an easy, almost practiced motion, Tyvar hopped over the lip of the ridge. He kicked off a spire of rock, then slid down a slope of glassy gravel. His momentum stopped just in front of the magma flats, where he looked back up at her. "Coming?"
 
-![Immersturm Skullcairn](https://media.wizards.com/2020/images/daily/c4rd4rt_Immersturm-Skullcairn.jpg)
+![Immersturm Skullcairn](https://i.ormos.uk/78/ae/78ae3857b3ef1e16d2ea2eb041c6019de556ac78d839fef5016f39dc91a8f5bf.jpg)
 
 Immersturm Skullcairn | Art by: [Cliff Childs](https://web.archive.org/web/20210128000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Cliff%20Childs%22%5D)
 
@@ -151,7 +151,7 @@ Cutting a path toward them, through the chunks of cooled magma, was—improbably
 
 "Demons," said Tyvar. "Ready yourself."
 
-![Demon Berserker Token](https://media.wizards.com/2020/images/daily/c4rd4rt_Demon-Berserker.jpg)
+![Demon Berserker Token](https://i.ormos.uk/5d/54/5d54d3717cf897670b42a5e4b43c624e3448467299e900fb98ab1e373d954d51.jpg)
 
 Demon Berserker Token | Art by: [Grzegorz Rutkowski](https://web.archive.org/web/20210128000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Grzegorz%20Rutkowski%22%5D)
 
@@ -233,7 +233,7 @@ Tyvar slapped her shoulder and grinned. "I'm certain you'll put them to good use
 
 "Actually," said Kaya, glancing back at where the demon longship was wedged into the black stone path. "I've got a better idea."
 
-![Kaya](https://media.wizards.com/2020/images/daily/iTqoZQutw3.jpg)
+![Kaya](https://i.ormos.uk/71/ba/71ba4362770cb317f8d24d65f792b415e5d48fa76e256a68b2eb22643a38a64c.jpg)
 
 As vessels went, Kaya had much preferred Cosima's longship. On top of its uncanny ability to take one wherever they needed to go, there was no chance of impaling herself along the gunwale or setting her hair on fire adjusting the boom. Luckily, Tyvar seemed to have a bit more experience sailing than she did, and once the demon ship built up speed, it smashed through the plates of cooled magma floating on the lava's surface without so much as a judder.
 
@@ -271,7 +271,7 @@ A bolt of searing flame shot down from the switchback of stairs above them; Kaya
 
 Grinning down at them from the ridge above was Tibalt. A curl of red, jittering flame wreathed one hand; in the other, he held that sword of shimmering, colorful glass.
 
-![Sword of the Realms](https://media.wizards.com/2020/images/daily/c4rd4rt_Sword-Realms.jpg)
+![Sword of the Realms](https://i.ormos.uk/e0/9c/e09c78d42ec3b62b5c61aa4802b4f82e3d798f8b19e50827e5b7d2844c118515.jpg)
 
 Sword of the Realms | Art by: [Lie Setiawan](https://web.archive.org/web/20210128000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Lie%20Setiawan%22%5D)
 
@@ -353,7 +353,7 @@ He shook his head. "My talents *do* have their limits, you know."
 
 Despite everything—the iron reek of blood, the tear in the sky—that forced a laugh from Kaya. It died in her throat, though, when she saw the first figures rising from the fiery lake far below them. With each beat of their leathery wings, they rose higher into the air, bearing swords and spears, halberds and hammers, the weight of the weapons and armor dragging at them but not keeping them from their steady, dreadful progress. There must have been thousands of them, all headed for that hole in the sky. Their invitation to pillage, to burn, to destroy not just one world but all the worlds this plane had to offer. At their center, rising from a ship with two vast masts of fire, was a demon that dwarfed all the others. In one hand he dragged a great double-bladed axe; he seemed to be beating his wings with manic fury, bowling past others in his need for escape. She knew his name, even before Tyvar whispered it, dumbstruck. She had heard it spoken enough times during her time with the Omenseekers: Varragoth.
 
-![Varragoth, Bloodsky Sire](https://media.wizards.com/2020/images/daily/c4rd4rt_Varragoth-Showcase.jpg)
+![Varragoth, Bloodsky Sire](https://i.ormos.uk/01/73/017341ae98481e8a2d0dc3066f1fefb4a392485d8a7d604fd3520f84b2b0ecf2.jpg)
 
 Varragoth, Bloodsky Sire | Art by: [Ian Miller](https://web.archive.org/web/20210128000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ian%20Miller%22%5D)
 

@@ -130,7 +130,7 @@ Here are the full contents of the VIP Edition.
 *   2 foil full-art basic lands (only found in VIP edition, 2 randomly selected from among the 10 options)
 *   2 foil tokens (only found in VIP edition, token on both sides)
 
-![VIP Edition Product Shot](https://media.wizards.com/2020/images/daily/en_zsmylLULpZ.png)
+![VIP Edition Product Shot](https://i.ormos.uk/f2/84/f284cf5b69d4c4497c8ce02c2b8b1e37ce4ec3829c63dc317ac577c0e8ea5366.png)
 
 Thanks, all, for reading! As always, you can find me on Twitter [@mturian](https://twitter.com/mturian). I'll leave you with one of my favorite borderless cards in the set, and one that we knew we just had to include in any set called *Double Masters*.
 

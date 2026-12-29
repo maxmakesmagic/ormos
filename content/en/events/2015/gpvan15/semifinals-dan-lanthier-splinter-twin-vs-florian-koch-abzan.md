@@ -74,7 +74,7 @@ Though Koch tried to get him down, Lanthier was able to tempo him out, with the 
 
 Lanthier was up in the first game.
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan_sflanthier.jpg)  
+![](https://i.ormos.uk/ca/57/ca5784262c801ab0a72b244946404326214a637b22e458369c20a9a25f477cb1.jpg)\
 *Dan Lanthier*
 
 In the second game, Koch took a [Pestermite](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite) with his first-turn [Thoughtseize](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize). This move slightly puzzled Lanthier, as he thought either of his [Remand](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)s would have been better to take. But Koch knew [Splinter Twin](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) could be knocked off kilter if attacked in just the right way. Koch took the most aggressive creature away from Lanthier, thinking he could play the longer game.
@@ -85,7 +85,7 @@ After using [Snapcaster Mage](https://web.archive.org/web/20150222000000/http://
 
 Koch was under pressure, but still had some tricks up his sleeve. When the three creatures attacked him, he animated a [Stirring Wildwood](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stirring+Wildwood) and blocker a Snapcaster, used [Path to Exile](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) on the other one, then cast a [Slaughter](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slaughter) Pact on the [Deceiver Exarch](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch). This last card was extremely important. Koch had 7 life, and Lanthier had two [Lightning Bolt](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)s in his hand. If Koch took even one more damage, it would be game over.
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan_sfkoch.jpg)  
+![](https://i.ormos.uk/ce/1d/ce1dfd4ee4002cbb7307dd269982e236a1e064a421378d650a0516a5d1d6e1c3.jpg)\
 *Florian Koch*
 
 But that’s not how it happened. Though Koch might still be at a virtual 1 life, he was still at actual 7 and Lanthier’s army had just evaporated. A [Tasigur, the Golden Fang](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang) came down next turn, and just like that, Koch was now the one presenting the pressure to Lanthier. The Canadian sunk to 10, and was on a two-turn clock.

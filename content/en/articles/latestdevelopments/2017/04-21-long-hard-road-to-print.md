@@ -124,25 +124,25 @@ Because so much of the set changes, it can often feel like very little of your i
 
 One of the things I do whenever I lead a set is print out a copy of the set as it existed at the design handoff, a copy of each card near the end of development, and then the final version of each card. This is to help me remember how things changed over the process of a set, and it doubles as a good example to newer members of R&D about what kinds of changes they can expect to see. It's a good reminder to me of what I was thinking about during the whole process. As you will see, a lot of the first columns are blank—these are cards that don't have a direct descendant from the original design handoff. I will show you a few pages of my *Magic Origins* binder to give you all an idea of what a set looks like at different points of its lifecycle.
 
-![](http://media.wizards.com/2017/images/daily/pJFyJ7VWV3.jpg)
+![](https://i.ormos.uk/d0/20/d020bc39baa503d7274611a0f367e3ecfb4f68a52160133103c60c2ea65c4431.jpg)
 
 Gideon's Fortitude started off as a sort of "signature spell" for the Planeswalker that got better if you had spell mastery. A good enough idea, but it ended up changing for very basic reasons: the upgrade wasn't meaningful enough, and it wasn't playing enough into the go-wide renown deck that red-white was trying to encourage. The final version of the card ([Kytheon's Tactics](https://web.archive.org/web/20170421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kytheon%27s+Tactics)) helped to better tie in to Kytheon's story of who he was as the leader of a small gang and to call back to [Desperate Stand](https://web.archive.org/web/20170421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desperate+Stand) from *Journey into Nyx*.
 
-![](http://media.wizards.com/2017/images/daily/VKEbPJN1nl.jpg)
+![](https://i.ormos.uk/0a/56/0a56b5e96550abc1a07fe66716f661c1f2b3fa931f1dd7d4ef3c257c117c4458.jpg)
 
 Jace's Path to [Sphinx's Tutelage](https://web.archive.org/web/20170421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Tutelage) is a very common example of how a card can change pretty significantly but still be very much the same original idea. When Shawn Main handed off *Origins*, he had a cycle of "Path" cards that represented the . . . well, path each Planeswalker had to go down to become who they were. Each of these were very much build-arounds that have a quest involved. When I took over the file, I kept the idea, but ended up just making them build-arounds that represented the plane and worked with the general strategy of the Planeswalker, not actual quests.
 
-![](http://media.wizards.com/2017/images/daily/3FougI9AE8.jpg)
+![](https://i.ormos.uk/de/d3/ded3439b0874cd0ed8af08ffcea56f447ee8e45e665c3752d769f1b5874660b0.jpg)
 
 Man of Impeccable Timing, which became [Firefiend Elemental](https://web.archive.org/web/20170421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firefiend+Elemental), is a card that the design team got mostly right (having a haste creature with renown was a good way of showing off the mechanic); we just spent a lot of time fidgeting with numbers. We found that 3/2 haste for five was too weak, but it was also weak as a four-mana 3/1. Both had the same problem, though: it was super punishing if you ever got hit with it, the five-mana one being more so, since the extra toughness added a lot of resilience there. In the end, we ended up learning a lot about how big the reward should be for renown and how much fun it was on either side of the table.
 
 Also on this page, Chandra's Scorching (which became [Fiery Impulse](https://web.archive.org/web/20170421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Impulse)) shows how we will end up changing things to fit curves. There was nothing wrong with the original spell; we just needed a [Shock](https://web.archive.org/web/20170421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) to better work against the early renown creatures, and it also helped to make it an interesting possibility in Constructed.
 
-![](http://media.wizards.com/2017/images/daily/aaFW3utfJT.jpg)
+![](https://i.ormos.uk/53/6d/536d781e8e2bafcf638d22bc7eb4e8161cca01da48dd90db83e1b01eba37afe6.jpg)
 
 Giant Enchantress was intended to be a reward card for the red-white deck, which was at that time an enchantments-matter deck to better tie into *Theros*. As we worked on the set, we decided that we needed to pare down on some of those kinds of sideways themes and ended up removing that aspect of red-white and focusing just on renown. I still liked a big creature that could be a finisher and ended up turning the Giant into Landslide Elemental (and then [Seismic Elemental](https://web.archive.org/web/20170421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seismic+Elemental)) to better work with the red-green deck that was based around ramp. The sacrificing of the land was mostly just for flavor and ended up getting cut to make the card cleaner.
 
-![](http://media.wizards.com/2017/images/daily/KKePxmRBUE.jpg)
+![](https://i.ormos.uk/ca/2c/ca2c88939bae06ef4fe3b8c13ce00d95aeec65fc9a1cd73b9e54dde7f694ff59.jpg)
 
 Woodrager is an example of a cool idea for a card that both works a little wonkily in the rules and just generally can create some real problems for formats like Commander. The card looks good enough, but because any mana-sifting ability ends up letting this become arbitrarily large, it isn't actually that fun. It also led to some weird gameplay around having to track activated abilities, so we changed it to the version that got counters. In the end, we decided it might be a really cool Constructed card at lower numbers and not scaling so heavily.
 

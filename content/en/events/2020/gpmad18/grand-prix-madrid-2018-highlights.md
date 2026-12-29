@@ -155,7 +155,7 @@ Linden's team had an excellent Day 1, being one of the three teams to finish wit
 
 Linden is a Legacy specialist. He's been playing Legacy “forever” in his words and plays about “200 matches a week on MTGO”.
 
-![](http://media.wizards.com/2018/events/gpmad18/MAD_topstories1.jpg)
+![](https://i.ormos.uk/4b/12/4b12cfe2ec34a8c17123ca961c5765ce41258e56e5aa8f317afafb63a8009115.jpg)
 
 He loves playing the aggressive Tempo decks that open with cheap, efficient creatures and defend against whatever the opponent tries to do with [Force of Will](https://web.archive.org/web/20180311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will), [Daze](https://web.archive.org/web/20180311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daze) and [Stifle](https://web.archive.org/web/20180311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stifle). His deck of choice used to be Canadian Threshold (an Aggro-Control deck with [Nimble Mongoose](https://web.archive.org/web/20180311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimble+Mongoose) as the signature card). That became worse when [Deathrite Shaman](https://web.archive.org/web/20180311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) started to be widely adopted and he switched to 4-color Delver decks.
 
@@ -211,7 +211,7 @@ And if you don't like or have dual lands, you can always lock them up with [Bloo
 
 Okay, this is mini-moment rather than a full-fledged story, but it tickled me as I was wandering around the tournament area and saw this all-Scottish clash.
 
-![](http://media.wizards.com/2018/events/gpmad18/MAD_topstories2.jpg)
+![](https://i.ormos.uk/be/12/be12432a3844869591a4d2e939c398bf8c947d20683ace68565669e593a8843a.jpg)
 
 Gary Campbell is a regular fixture on the Grand Prix circuit. He travels to most of the European Grand Prix. This weekend he teamed up with Drew Martin and Anand Alagappan. Spread between Dundee and Aberdeen, they nominally represent Highlander Games.
 
@@ -231,11 +231,11 @@ On Saturday the big story was of the super team of Mengucci, Calcano, and Doming
 
 Four straight wins later and they were in the feature match area and playing the British team of Christoph Green, Ben Jones, and Charles Eliatamby for what would likely be the right to intentionally draw into the Top 4.
 
-![](http://media.wizards.com/2018/events/gpmad18/MAD_topstories4.jpg)
+![](https://i.ormos.uk/ae/79/ae79ed7816da0fcc735026a8e960051d9d863e0b23a150d648dde009a49fddcd.jpg)
 
 That match was exactly what you'd expect for a likely Top 4 decider. It all came down to the deciding game in the Grixis Energy mirror between Mengucci and Green.
 
-![](http://media.wizards.com/2018/events/gpmad18/MAD_topstories3.jpg)
+![](https://i.ormos.uk/0c/ba/0cba83419069a2e82b1f4a1dcb833cd8b06915d93029944f43ed6c46261bd5e6.jpg)
 
 No pressure, Christoph Green. You just have to beat a guy with three Sunday appearances on the Pro Tour stage.
 
@@ -283,7 +283,7 @@ In contrast, the Danes, who'd been in formidable form all weekend, had a hard-fo
 
 The final was a reverse of their Round 14 battle. In that match Bonde had won the Standard clash, Petersen in Modern, and Eliatamby had the consolation of a win in Legacy.
 
-![](http://media.wizards.com/2018/events/gpmad18/MAD_topstories5.jpg)
+![](https://i.ormos.uk/fc/0f/fc0fcdc391ece88b3155b836cc7370723a83a2f7f34c07c9f04de03bacb71151.jpg)
 
 In the final the Brits took an early lead as Green got a Scarab God to stick against Bonde and Jones took the first game in the Modern clash.
 
@@ -291,7 +291,7 @@ In the Legacy match, Eliatamby's Eldrazi got off to a fast start against Enevold
 
 On the middle table Jones was able to get his life down low enough for a Death's Shadow to survive a tussle with a [Primeval Titan](https://web.archive.org/web/20180311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan). Unfortunately, it also put his life down low enough for Petersen to simply play a [Stomping Ground](https://web.archive.org/web/20180311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground) and send two Valakut triggers at his head.
 
-![](http://media.wizards.com/2018/events/gpmad18/MAD_topstories6.jpg)
+![](https://i.ormos.uk/75/08/75082a9bcc346cfc3ae306403e288ecf8eb8a21170cdf65ad6ad3c2d3e9853e7.jpg)
 
 Already 1-0 up, Green got the dream start of double [Glint-Sleeve Siphoner](https://web.archive.org/web/20180311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint-Sleeve+Siphoner) versus Bonde's control deck. From there he was always on top and when Bonde's Scarab God was countered, the Dane extended the hand to give the British team a 1-0 lead.
 
@@ -299,4 +299,4 @@ Back on the middle table and Petersen was in trouble. His draw hadn't panned out
 
 Revenge was achieved, but more importantly the British team earned themselves the title of Champions of Grand Prix Madrid 2018. The Danish team, despite a phenomenal run which saw this as their only loss on the weekend, would have to settle for the runner-up prize.
 
-![](http://media.wizards.com/2018/events/gpmad18/MAD_topstories7.jpg)
+![](https://i.ormos.uk/34/ac/34acc775f30807cbc81359faa5f05bec89cc9a5dfd00c3f14edf0cb7c5a20cb5.jpg)

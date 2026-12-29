@@ -54,36 +54,36 @@ render_recovery: []
 ---
 ### Which card are people playing in Eldritch Moon / Shadows over Innistrad sealed that they should not?
 
-![](http://media.wizards.com/2016/events/gpmon16/qq_Chin.jpg)
+![](https://i.ormos.uk/64/61/64611684477995fa60314cda0c093d52aa4adc3e8187db89a3e055bc08f16c74.jpg)
 
 **Ricky Chin, Top 8 Pro Tour Battle for Zendikar:** [Lunarch Mantle](https://web.archive.org/web/20160730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lunarch+Mantle). I don't think it's playable at all.
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpmon16/qq_Fabiano.jpg)
+![](https://i.ormos.uk/5c/9b/5c9b6ba53b488bf4359a1f00aa38b7800ef82fe6e60a5f24738941327dc07ef6.jpg)
 
 **Gerard Fabiano, GP Montreal 2014 Champion:** I think people are overvaluing [Ruthless Disposal](https://web.archive.org/web/20160730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruthless+Disposal).
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpmon16/qq_Dean.jpg)
+![](https://i.ormos.uk/2e/24/2e248a73a1c668b3a20d2ecea85870f9508991161b506f75f17d13c23dd193bc.jpg)
 
 **Paul Dean, Top 4 Pro Tour Battle for Zendikar:** [Succumb to Temptation](https://web.archive.org/web/20160730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Succumb+to+Temptation).
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpmon16/qq_skarren.jpg)
+![](https://i.ormos.uk/2b/78/2b780c4fb19664841c8fe9a3a050b45029eccb8aca0f802a1ff65f8d01d90834.jpg)
 
 **Frank Skarren, Two-Time Grand Prix Champion:** Any vanilla 2/2 for 2. You need your cards to do more than that.
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpmon16/qq_Siow.jpg)
+![](https://i.ormos.uk/78/0c/780c41df86a6203a3f0f5a2245fd7e5f9f8f7710cace5177358377654cec4d79.jpg)
 
 **Lucas Siow, Grand Prix Toronto 2015 Champion:** [Murderer's Axe](https://web.archive.org/web/20160730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderer%27s+Axe). You have to have a LOT of good reasons to justify playing this.
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpmon16/qq_Parke.jpg)
+![](https://i.ormos.uk/7f/3f/7f3fc7b321df228f515b66785938462cbbf748acde5966201938df3e47bcef1d.jpg)
 
 **Jamie Parke, 4 GP Top 8's:** Any one-toughness creature. There are a lot of cards that make them into liabilities.

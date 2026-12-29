@@ -56,7 +56,7 @@ After fifteen rounds, only eight players remained in the running for fame, fortu
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpwar18/GPWarsaw18_T8_Nuijten.JPG)
+![](https://i.ormos.uk/e0/b3/e0b3e8a7bd9b096c6e3c75a486caada1d5645c85f07d080e18a6c53857cc147d.jpg)
 
 ### Julien Nuijten
 
@@ -87,7 +87,7 @@ Golgari splashing white, 3-0, Dawn of Hope
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpwar18/GPWarsaw18_T8_Kerem.JPG)
+![](https://i.ormos.uk/53/e0/53e090a104ea60b8543553a6307a3c005ff3ea5a11e869daa4565f57258cd8ce.jpg)
 
 ### Hannes Kerem
 
@@ -119,7 +119,7 @@ My opponent did not show up for round 9
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpwar18/GPWarsaw18_T8_Babych.JPG)
+![](https://i.ormos.uk/7d/b4/7db41c6cc1e654b855d74b9c229f9ad113b6146bd4e6566955763b785552ea92.jpg)
 
 ### Iurii Babych
 
@@ -146,7 +146,7 @@ Find / Finality, Golgari splashing Blue 3-0
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpwar18/GPWarsaw18_T8_Berteaux.JPG)
+![](https://i.ormos.uk/6f/cd/6fcd234a89416cbc126181c292522bbf4d6a784dda8aed328f729e5d6d54a786.jpg)
 
 ### Julien Berteaux
 
@@ -175,7 +175,7 @@ Legion Warboss, Boros, 1-1-1
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpwar18/GPWarsaw18_T8_Wallner.JPG)
+![](https://i.ormos.uk/7a/69/7a69853a5ccf9c3262f0b2d7701d0df09824ff3ce1fd76b276f45d61e0311e5e.jpg)
 
 ### Johann Wallner
 
@@ -207,7 +207,7 @@ To have such an awesome group to draft with (Mittwochsdraft) and to play with th
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpwar18/GPWarsaw18_T8_Vieren.JPG)
+![](https://i.ormos.uk/89/34/8934fdd3c2389ed28d498bf76b9e0164c4ccab7f5bba389195611148977156a8.jpg)
 
 ### Pascal Vieren
 
@@ -238,7 +238,7 @@ Dimir, House Guildmage, 2-0-1
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpwar18/GPWarsaw18_T8_Seibold.JPG)
+![](https://i.ormos.uk/5a/f7/5af7cee256ff6ed60b587c4cf1663ff39de59c3be70a365c1c1479147b1b1c40.jpg)
 
 ### Christian Seibold
 
@@ -269,7 +269,7 @@ Dimir, 3-0, Nightveil Predator
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpwar18/GPWarsaw18_T8_Sajgalik.JPG)
+![](https://i.ormos.uk/d0/1f/d01fd3d2b34d1f699caba18acd8918cca6cd7b91fb4028f6667421259e077359.jpg)
 
 ### Eduardo Sajgalik
 

@@ -55,7 +55,7 @@ render_recovery: []
 Learn more about Pro Tour *Hour of Devastation* Top 8 competitors—including who they are, what they’ve done in the game, and more—by taking a look through their profiles!
 
   
-**![](http://media.wizards.com/2017/events/pthou/t8_sasabe.jpg)Name:** Yusuke Sasabe
+**![](https://i.ormos.uk/a7/26/a7269d2fdb652fa1772ddf10a703966320c76a7b49a4d54d530b1192b433790c.jpg)Name:** Yusuke Sasabe
 
 **Age:** 27
 
@@ -126,7 +126,7 @@ FUN. Let’s go to the PT with me, friend!
 * * *
 
   
-**![](http://media.wizards.com/2017/events/pthou/t8_yam.jpg)Name:** Yam Wing Chun
+**![](https://i.ormos.uk/47/86/4786c5613dd392876f0687a4e3dc4faf0f6166aa15b6b2a525b5aae020cbdf78.jpg)Name:** Yam Wing Chun
 
 **Age:** 25
 
@@ -236,7 +236,7 @@ A childhood dream come true (been playing *Magic* since *Revised* edition almost
 * * *
 
   
-**![](http://media.wizards.com/2017/events/pthou/t8_manfield.jpg)Name:** Seth Manfield
+**![](https://i.ormos.uk/61/c9/61c9b956c98f46bf26f110156e9373a742bf362df287ab2c84c8b61acfecae29.jpg)Name:** Seth Manfield
 
 **Age:** 26
 

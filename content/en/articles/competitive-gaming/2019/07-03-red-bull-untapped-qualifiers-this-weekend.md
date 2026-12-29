@@ -60,7 +60,7 @@ archive_source:
   sha256: 8c8b6f27dba15865f7fc5755905104773e16d1ff3dc6c670afaa4db7cc341525
 render_recovery: []
 ---
-![Red Bull Untapped](https://media.wizards.com/2019/images/daily/evojkpuqY9.png)
+![Red Bull Untapped](https://i.ormos.uk/b6/01/b601f33773404915216b355f949a4e13e54de56e14a72dec94ea733c1221024f.png)
 
 The Red Bull Untapped series is now in full swing! To date, we've had two online qualifiers in *MTG Arena*, with prize pools of $10,000 each—but that was just the start.
 

@@ -79,7 +79,7 @@ In *Commander (2017 Edition)*, one memorable cycle tells the story of the unluck
 
 **Curse of Vitality**
 
-![Curse of Vitality](http://media.wizards.com/2017/images/daily/jZhcGU3gE8_Curse_of_Vitality.jpg)
+![Curse of Vitality](https://i.ormos.uk/08/6a/086a7c071b154b20095d913ca8b7d24709a386d9756a63ec5c03d40f4bb59dfc.jpg)
 
 [Curse of Vitality](https://web.archive.org/web/20170822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+Vitality) | Art by [Kieran Yanner](https://web.archive.org/web/20170822000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Kieran+Yanner%22%5d)
 
@@ -94,7 +94,7 @@ In *Commander (2017 Edition)*, one memorable cycle tells the story of the unluck
 
 **Curse of Verbosity**
 
-![Curse of Verbosity](http://media.wizards.com/2017/images/daily/jZhcGU3gE8_Curse_of_Verbosity.jpg)
+![Curse of Verbosity](https://i.ormos.uk/52/9c/529cb9bdb19146dd2edfbda9378a1b497397edb151807696b28950098dd84a6a.jpg)
 
 [Curse of Verbosity](https://web.archive.org/web/20170822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+Verbosity) | Art by [Kieran Yanner](https://web.archive.org/web/20170822000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Kieran+Yanner%22%5d)
 
@@ -109,7 +109,7 @@ In *Commander (2017 Edition)*, one memorable cycle tells the story of the unluck
 
 **Curse of Disturbance**
 
-![Curse of Disturbance](http://media.wizards.com/2017/images/daily/jZhcGU3gE8_Curse_of_Disturbance.jpg)
+![Curse of Disturbance](https://i.ormos.uk/47/e8/47e872b9fed944ba08fd8a066ec3bf1e8cef6ade573fc69ab041aac1cb219b00.jpg)
 
 [Curse of Disturbance](https://web.archive.org/web/20170822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+Disturbance) | Art by [Kieran Yanner](https://web.archive.org/web/20170822000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Kieran+Yanner%22%5d)
 
@@ -124,7 +124,7 @@ In *Commander (2017 Edition)*, one memorable cycle tells the story of the unluck
 
 **Curse of Opulence**
 
-![Curse of Opulence](http://media.wizards.com/2017/images/daily/jZhcGU3gE8_Curse_of_Opulence.jpg)
+![Curse of Opulence](https://i.ormos.uk/19/2e/192e27ff49ac4e0115cd4500074a1f170837d69cf8cb5bdbc47b4cb52544852b.jpg)
 
 [Curse of Opulence](https://web.archive.org/web/20170822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+Opulence) | Art by [Kieran Yanner](https://web.archive.org/web/20170822000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Kieran+Yanner%22%5d)
 
@@ -139,7 +139,7 @@ In *Commander (2017 Edition)*, one memorable cycle tells the story of the unluck
 
 **Curse of Bounty**
 
-![Curse of Bounty](http://media.wizards.com/2017/images/daily/jZhcGU3gE8_Curse_of_Bounty.jpg)
+![Curse of Bounty](https://i.ormos.uk/e0/60/e060457064c16ff97a072fe6c168f09542ee7077372a735761c9a7c6af789dcb.jpg)
 
 [Curse of Bounty](https://web.archive.org/web/20170822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+Bounty) | Art by [Kieran Yanner](https://web.archive.org/web/20170822000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Kieran+Yanner%22%5d)
 

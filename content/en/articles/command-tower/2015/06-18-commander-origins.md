@@ -78,7 +78,7 @@ Beginnings are usually the best part about discovering things. While it's possib
 
 Among all the formats I've learned, Commander has the lead in players telling others how sweet it is.
 
-![](http://media.wizards.com/2015/images/daily/cardart_PropheticFlamespeaker.png)
+![](https://i.ormos.uk/6c/35/6c35ec4a213ea77374bc2f8e6f48cbec71cc9593c0f3f0add7054a75a4a0d91e.png)
 
 [Prophetic Flamespeaker](https://web.archive.org/web/20150618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Flamespeaker) | Art by [Cynthia Sheppard](https://web.archive.org/web/20150618000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Cynthia%20Sheppard%22%5d)
 

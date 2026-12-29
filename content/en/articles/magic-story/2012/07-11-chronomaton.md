@@ -116,7 +116,7 @@ He had abandoned his dreams of a wife, children, and even mentoring his own appr
 
 But this—this was the pinnacle of his work. He had nearly gone blind cutting the thousands of gears the legs required. The chest cage was the most difficult by far and required two huge keys—front and back—to wind its springs. Working with only one arm, he had come up with a way to turn the keys simultaneously: twist the front one enough and the clockwork arm sprung to life and turned the one in the back. It had taken him a year to figure that out, and another year to get the movements to align precisely. The memory made him smile.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur203_chron.jpg)
+![](https://i.ormos.uk/1d/bd/1dbd297d9e3be454d923e2b7829437ba84b75bb9978d14212ccab83900152f95.jpg)
 
 [Chronomaton](https://web.archive.org/web/20120711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chronomaton) | Art by [Vincent Proce](https://web.archive.org/web/20120711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Vincent%20Proce%22%5D)
 
@@ -132,7 +132,7 @@ This morning, he looked warily at his surroundings to see if he would be surpris
 
 He approached it cautiously, slowly reaching out his good hand as if he expected the thing to jump to life and grab him. He winced as he touched it, but the thing didn't move at all. Something was just not right about this artifact. Something that tugged at the back of Bazzle's mind.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur203_wild.jpg)
+![](https://i.ormos.uk/e2/34/e2346540b5105b51168960a55928b5e196cd771a03f50626299d751015f14540.jpg)
 
 [Wild Guess](https://web.archive.org/web/20120711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Guess) | Art by [Lucas Garciano](https://web.archive.org/web/20120711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Lucas%20Garciano%22%5D)
 
@@ -156,7 +156,7 @@ He frantically tugged at the thing's chest key, but he was still sleep-weak and 
 
 On the second morning, Bazzle woke up on his own, a splitting headache reminding him of the previous day's attack. He looked around frightfully, trying to remember where he had thrown the key. With it, he might regain control of his creation and dismantle it, ending this terrible endeavor and perhaps saving the old man some of his waning dignity.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur203_captain.jpg)
+![](https://i.ormos.uk/d7/b6/d7b6da91242793b2af75b1059abac2434fe35c924393b3bb77665e35a6c7aa63.jpg)
 
 [Captain of the Watch](https://web.archive.org/web/20120711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captain+of+the+Watch) | Art by [Greg Staples](https://web.archive.org/web/20120711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Greg%20Staples%22%5D)
 
@@ -184,7 +184,7 @@ One look around the room told him why: his formerly good arm lay severed on the 
 
 He looked down at his creation; *his* metal body. The body he had spent six years making. The body that had helped him cheat the creeping plague death. Bazzle realized all too late that the thing wasn't making a companion. It wasn't constructing an army. It had merely decided it would no longer share a body with a rotting old clockmaker.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur203_cleaver.jpg)
+![](https://i.ormos.uk/2c/5b/2c5b4c2f498ee558bfdc2bbb401615c5b0c67f3388e588835fae5fbba8ada2ec.jpg)
 
 [Butcher's Cleaver](https://web.archive.org/web/20120711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher%27s+Cleaver) | Art by [Jason Felix](https://web.archive.org/web/20120711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Jason%20Felix%22%5D)
 

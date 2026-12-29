@@ -74,7 +74,7 @@ Black and Martell was the first match to finish. In the first game, Black came o
 
 The second game was slightly longer. Martell created a small army of morphs and delayed Black as long as possible. Forced to cast his creatures and extend into Martell's battlefield, [End Hostilities](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=End+Hostilities) reset the clock. However, if Martell thought Black had run dry of threats is wasn't true. A few turns, and several removal spells later, Martel pulled the trigger on his [Duneblast](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duneblast) as well. While Martell had pulled out all the stops to stabilize, his life total was precariously low. When Black ripped [Arc Lightning](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc+Lightning) for the turn he claimed a win for his team. 
 
-![](http://media.wizards.com/2014/events/gpnas14/gpnash_semis_black_team.jpg)
+![](https://i.ormos.uk/be/8b/be8bfd4237888e2c181a5fcf7f09252d9b0c520e03ed9ac8397c086873f92a48.jpg)
 
 *Despite winning a match against Martell, it was Black, Severa, and Vidugiris looking for ways to climb back into the match.* 
 
@@ -84,7 +84,7 @@ Vidugiris and Shenhar played three games but finished second. The first game was
 
 The second and third games were faster, but they didn't got he way Vidugiris had planned. While both games had an early [Temur Ascendancy](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Ascendancy) for him, Vidugiris ran low on threats. In the second game Shenhar grew his [Swarm of Bloodflies](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swarm+of+Bloodflies) to 5/5 and pummeled Vidugiris with removal, eventually flying all the way to the win. The third game saw Vidugiris stumble to make creatures at all, and Shenhar curved out with a backbreaking [Krumar Bond-Kin](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krumar+Bond-Kin) to claim a match for his team. 
 
-![](http://media.wizards.com/2014/events/gpnas14/gpnash_semis_martell_team.jpg)
+![](https://i.ormos.uk/c3/96/c396d81c87786d5736777010c68ba27615e35b00ea0bf33b847ceb2dd4c59e55.jpg)
 
 *Damo da Rosa asked plenty of questions, and trusted the answers his teammates Martell and Shenhar provided.* 
 

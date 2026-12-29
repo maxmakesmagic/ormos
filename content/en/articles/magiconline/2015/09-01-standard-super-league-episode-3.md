@@ -63,9 +63,9 @@ render_recovery: []
 ---
 It is win-and-in time tonight on Standard Super League! While two spots in the playoffs have already been clinched (by Gaby Spartz and Josh Utter-Leyton), the schedule for this last week of Group Stage matches has worked out such that all the 1-1 players are paired up against each other. That means we have fully *four* win-and-in matches tonight:
 
-![](http://media.wizards.com/2015/mtgo/SSL_S2_Wk3_Standings.jpg)
+![](https://i.ormos.uk/f9/70/f970fa01d514ea1e305e6612a5bcd86f136aed87dc8da399a59a2b788b62de1a.jpg)
 
-![](http://media.wizards.com/2015/mtgo/SSL_S2_Wk3_Schedule.jpg)
+![](https://i.ormos.uk/aa/e7/aae75ffddb6e7aa33406bc374a3d9443d88b619df97191fddab5a7e598c214d1.jpg)
 
 * * *
 
@@ -79,6 +79,6 @@ Gaby and Josh still have plenty to play for as well, since the two best group wi
 
 Since the Top 4 finishers qualify for the Super League Championship, a playoff bye also advances a player directly into the fall tournament as well. So there's lots of the line tonight, and it should be a great show!
 
-![](http://media.wizards.com/2015/mtgo/SLC_Teaser_PostVSL.JPG)
+![](https://i.ormos.uk/d2/b6/d2b63522e9754fc6cb087d536c8b0712a36d93ab67b8f1c28f634e2b590447aa.jpg)
 
 For more information about *Magic Online*, please visit [mtgo.com/signup](http://mtgo.com/signup).

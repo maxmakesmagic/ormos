@@ -113,7 +113,7 @@ Meanwhile, six players sat at 8-6. One would make it through to Sunday, and anot
 
 Despite a rough second day, Carvalho's solid Day One performance gave him the boost he needed when faced with a six-way tie, propelling him into the Top 4.
 
-![](http://media.wizards.com/2017/events/mtgochamp16/top4.jpg)  
+![](https://i.ormos.uk/a1/92/a1923643dedb49a2617a3c5a9801a8b730b616439065b4b839c2a639ed98e7ad.jpg)\
 *Left to Right: Josh Utter-Leyton, Ryosuke Urase, Lukas Blohon, Márcio Carvalho*
 
 One of these four players will be crowned the *Magic Online* champion, and will win the $25,000 first place prize, the guaranteed Platinum status in the Pro Tour Players Club, and the invitations to the 2017 *Magic* World Championship as well as next year's *Magic Online* Championship that come with it.

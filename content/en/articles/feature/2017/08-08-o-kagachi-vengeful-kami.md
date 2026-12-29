@@ -69,7 +69,7 @@ While the story of *Magic*'s visit to Kamigawa was one filled with flavor and me
 
 My first draft was *Champions of Kamigawa*–*Betrayers of Kamigawa*–*Saviors of Kamigawa*, and I nearly won. My aggressive, [Wicked Akuba](https://web.archive.org/web/20170808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wicked+Akuba)–fueled deck ran straight into the wall of the double-[Earthshaker](https://web.archive.org/web/20170808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthshaker) deck my finals opponent had drafted. Cracking my prize packs in glee, I opened a card that blew my mind: [Final Judgment](https://web.archive.org/web/20170808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Judgment).
 
-![Final Judgment](http://media.wizards.com/2017/images/daily/cardart_BOK_Final-Judgment.jpg)
+![Final Judgment](https://i.ormos.uk/da/1f/da1fcee0168826d78a610ab26c4597c3c84e5bd52124ee0e926d88a1f4a4affb.jpg)
 
 [Final Judgment](https://web.archive.org/web/20170808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Judgment) | Art by [Kev Walker](https://web.archive.org/web/20170808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Kev+Walker%22%5d)
 
@@ -139,7 +139,7 @@ Soulshift, a mechanic [unique to *Kamigawa* block](https://web.archive.org/web/2
 
 While O-Kagachi will be happy enough to play along with its Dragon buddies in *Commander 2017*, I'm gleefully excited to see the first true Spirit Commander deck out in the wild soon—especially once the updates can officially hit places like [EDHREC](https://edhrec.com/tribes/spirits).
 
-![O-Kagachi, Vengeful Spirit](http://media.wizards.com/2017/images/daily/c4rd4r7_s0LSMCjZTV.jpg)
+![O-Kagachi, Vengeful Spirit](https://i.ormos.uk/60/95/609590786430441dca4ed91393260d60ac9001e40a4e7918a4eede794bbf7544.jpg)
 
 O-Kagachi, Vengeful Spirit | Art by [Daarken](https://web.archive.org/web/20170808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Daarken%22%5d)
 

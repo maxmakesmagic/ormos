@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Although the Grand Prix is running late, most players were still hungry for victory. Especially those who has to win their last match to end the day with a 7-2 record and make it to Day Two. As it turned out a lot of big names had their back against the wall as they shuffled their decks for the last time of today and battled it out.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/r9_duke.jpg)
+![](https://i.ormos.uk/2d/cb/2dcba916f47db37e77be7606d2adca622f406d403135773db72502535f480cb8.jpg)
 
 *No. 1 Ranked Player Reid Duke* 
 
@@ -79,7 +79,7 @@ In game two, Butakov matched Duke's flying forces and was able to out tempo Duke
 
 **Dimitriy Butakov 2 - 0 Reid Duke** 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/r9_turtenwald.jpg)
+![](https://i.ormos.uk/de/7e/de7e67c9c720b30c5aa96eb39a6bfc597854d150639dc97712b6430af81ddb16.jpg)
 
 *No. 5 Ranked Player Owen Turtenwald* 
 
@@ -91,7 +91,7 @@ Things were looking grim for Owen Turtenwald as his opponent won the first game,
 
 **Owen Turtenwald 2 - 1 Minh Diep** 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/r9_stark.jpg)
+![](https://i.ormos.uk/4f/ed/4fed0cc63d8d2796aea517661e582d09c83a78949a2f60a0b02bc13942cf7846.jpg)
 
 *No. 10 Ranked Player Ben Stark* 
 

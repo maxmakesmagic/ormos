@@ -69,7 +69,7 @@ The same was true, of course, for Petr Brozek who was looking to add a third Gra
 
 Here, Brozek's deck got off to an impressive start: [Traveling Philosopher](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traveling+Philosopher), bestowed [Nyxborn Shieldmate](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyxborn+Shieldmate), bestowed [Hopeful Eidolon](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hopeful+Eidolon), followed by [Wingsteed Rider](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingsteed+Rider) and bestowed [Spiteful Returned](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiteful+Returned) for that; as well as a [Baleful Eidolon](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baleful+Eidolon) for defense. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/fm13_brozek.jpg)
+![](https://i.ormos.uk/4e/ca/4eca6cdb74d310fcf07d1b8c82f72e518fd27e8c66d8ec25c8c665dd8de5f92d.jpg)
 
   
 
@@ -79,7 +79,7 @@ Any [Retraction Helix](https://web.archive.org/web/20140323000000/https://gather
 
 The second game was similarly lopsided and was decided by Seibold's [Bident of Thassa](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bident+of+Thassa). After both players had mulliganed, Seibold led with [Crackling Triton](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Triton) and the aforementioned Bident, while Brozek only had his first play on turn four in the form of [Hopeful Eidolon](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hopeful+Eidolon). The lonely 1/1, or rather the threat of whatever might be lurking in Brozek's hand to go along with it, kept [Crackling Triton](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Triton) at bay for a turn. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/fm13_seibold.jpg)
+![](https://i.ormos.uk/a5/12/a5121fead8958456ba67c922c1984798cee5763c2c55f29af684b33a1cd882ba.jpg)
 
   
 
@@ -89,7 +89,7 @@ But on the next turn, after countering [Gray Merchant of Asphodel](https://web.a
 
 The final game was a real nailbiter, full of back and forths, and a worthy conclusion to an exciting match. Early on, Brozek took the lead by heaping [Nyxborn Shieldmate](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyxborn+Shieldmate) and [Hopeful Eidolon](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hopeful+Eidolon) on his [Blood-Toll Harpy](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood-Toll+Harpy). Seibold had [Ephara's Enlightenment](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ephara%27s+Enlightenment) for his [Triton Fortune Hunter](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triton+Fortune+Hunter), but despite the extra card he only found his fourth land when he cast [Stratus Walk](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stratus+Walk) on the Hunter on turn five. He then kept his 3/3 Hunter and two lands untapped to be able to take down the opposing 4/4 Harpy with the assistance of [Battlewise Valor](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlewise+Valor). Brozek didn't attack, though, and instead cast [Gray Merchant of Asphodel](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel). Seibold had no fifth land but desperately needed to cast [Crackling Triton](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Triton) as a blocker for the Gray Merchant. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/fm13.jpg)
+![](https://i.ormos.uk/72/f0/72f009a518220179d445a8097d3c0a5b99b9f17c22c08dbfd5f952d24487e3c7.jpg)
 
   
 

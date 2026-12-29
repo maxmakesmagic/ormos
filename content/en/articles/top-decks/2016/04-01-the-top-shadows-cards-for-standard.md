@@ -315,7 +315,7 @@ Olivia is the centerpiece of the deck. She's a 3/3 flier for three with major up
 
 What these four cards have in common is that they allow you to discard cards as you please, which comes with multiple upsides. The first is that you get a benefit for discarding, such as a 1/1 Vampire token or dealing 5 damage. Equally important is that they enable your madness cards to be played for a huge discount, which is really what's mobilizing this deck.
 
-![](http://media.wizards.com/2016/images/daily/TD20160401_Descartes.png)
+![](https://i.ormos.uk/1c/4a/1c4aa47382e34574a617b7b34838edf3c93eaecb709f368c6e62e7e364d54ad5.png)
 
 The other side of the madness equation is the payoffs for discarding. [Lightning Bolt](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) isn't a bad one, nor is a 4/3 haste for three mana. [Falkenrath Gorger](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Falkenrath+Gorger) makes every other Vampire into a madness card, letting you get tons of extra out of your one-drop. The real star here is Avacyn, or more specifically her Judgment. Dealing X damage, split as you choose, is a great deal for XR, and it being an instant really brings it to the next level. The "fail case" of casting [Twin Bolt](https://web.archive.org/web/20160401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twin+Bolt) is still a very good one, and overall this is one of the main reasons to consider going down the path of madness.
 

@@ -91,7 +91,7 @@ render_recovery:
 ---
 Last week I made a prediction that Faeries would take at least seven of the first twenty Pro Tour Qualifier victories this season. At the time the only PTQ I knew of was the Faeries win we talked about in [Anybody Who's Anybody](/en/articles/top-decks/2011/01-06-anybody-whos-anybody). But there was actually a PTQ at the Pro Tour before that. And now? We have lots more results from last week. 
 
-![](http://media.wizards.com/images/magic/daily/td/td125_bitter.jpg)  
+![](https://i.ormos.uk/bc/10/bc101fbe7c387c1422074cd7c3dfda8a7753e689bd507ccd704ce3f8f252d6c7.jpg)
 
 So, what are some of the other decks that have won Nagoya's coveted Blue Envelopes?
 
@@ -199,7 +199,7 @@ Despite winning at a point that was prior to Fae's emergence as the early frontr
 > *   [Cloudthresher](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudthresher)
 > *   [Stillmoon Cavalier](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stillmoon+Cavalier)
 
-![](http://media.wizards.com/images/magic/daily/td/td125_4Cards1.jpg)  
+![](https://i.ormos.uk/f2/45/f2452759bef5fd1db44ab402c5d584129ab2b6c16e2091a20c9e05b1ca55ccf8.jpg)
 
 [Great Sable Stag](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Great+Sable+Stag) is impossible to counter or block; [Chameleon Colossus](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chameleon+Colossus) and [Stillmoon Cavalier](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stillmoon+Cavalier) are difficult and unprofitable to block. Even [Thoughtseize](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) can prove highly relevant, taking out key cards just prior to curve appearances.
 
@@ -290,13 +290,13 @@ This deck is the evolution of Zvi Mowshowitz's Mythic engine, applied to Extende
 > *   4 [Nest Invader](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nest+Invader)
 > *   4 [Knight of the Reliquary](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary)
 
-![](http://media.wizards.com/images/magic/daily/td/td125_5Cards1.jpg)  
+![](https://i.ormos.uk/35/87/3587f89a91d27f49a46e40eb79480339d7b7996eca3f416a4c947ec574208a8c.jpg)
 
 [Nest Invader](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nest+Invader) is kind of like [Lotus Cobra](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra) junior with some additional upside alongside [Windbrisk Heights](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windbrisk+Heights). 
 
 The signature of the Mythic engine is the synergy between [Knight of the Reliquary](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary) and [Lotus Cobra](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra). Both cards are absurdly powerful, but together they can power out truly absurd cards. How about just hard-casing [Iona, Shield of Emeria](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iona%2C+Shield+of+Emeria)? No problem.
 
-![](http://media.wizards.com/images/magic/daily/td/td125_iona.jpg)  
+![](https://i.ormos.uk/07/ed/07ed84b4896c15ed1b5feb2404b7520cb841d53605304c8f70323b828b12d117.jpg)
 
 They worked well together in Standard, first in the original Mythic deck, then in the Mythic Conscription deck that performed so well over the summer. In Extended, [Knight of the Reliquary](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary) doesn't *just* get fetch lands and man-lands ... It can also find hideaway lands.
 
@@ -387,7 +387,7 @@ If your first impression was "Isn't that just a Standard deck from last summer?"
 
 Well, yes with an asterisk next to the "yes" but, yes, the spiritual core of this deck is very close to that of the deck that was pretty popular last summer. The main differences would be [Copperline Gorge](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copperline+Gorge) and [Razorverge Thicket](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razorverge+Thicket) improving the mana base, plus a little bit of *Lorwyn* block in the sideboard, viz. [Spitebellows](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spitebellows) as a singleton silver bullet to find with [Fauna Shaman](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fauna+Shaman).
 
-![](http://media.wizards.com/images/magic/daily/td/td125_fauna.jpg)  
+![](https://i.ormos.uk/19/9a/199ab338f12902b02c7f80013a73f60f1db68e6ec1b4b8803a0bce80d81c19ec.jpg)
 
 So, how does (faux-Standard deck) Naya [Vengevine](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine) work?
 
@@ -443,7 +443,7 @@ Red Decks
 
 And now for something completely different ... [Tattermunge Maniac](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tattermunge+Maniac)!
 
-![](http://media.wizards.com/images/magic/daily/td/td125_tatter.jpg)  
+![](https://i.ormos.uk/ea/18/ea18f1074056f1d53fc15c2ec6d684dbd68c03dfa537f26e9d5047c29bcf1a07.jpg)
 
 <section class="archive-deck" data-deck id="greg_hatchs_red_deck_wins">
 <h2>Greg Hatch's Red Deck Wins</h2>
@@ -566,7 +566,7 @@ Michael Belfatto didn't go with [Tattermunge Maniac](https://web.archive.org/web
 
 We see the same 23-land configuration, with [Arid Mesa](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arid+Mesa) and [Scalding Tarn](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scalding+Tarn) powering up not just [Searing Blaze](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blaze) (as in the Hatch deck), but also [Plated Geopede](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plated+Geopede). [Teetering Peaks](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teetering+Peaks) lends a hand with—again—significant haste threats, but with [Boggart Ram-Gang](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boggart+Ram-Gang) tagging in on three.
 
-![](http://media.wizards.com/images/magic/daily/td/td125_3Cards1.jpg)  
+![](https://i.ormos.uk/b0/b5/b0b54562f684054d3a00e61378893f8151bf78e02c704939a0b08a38a014ad37.jpg)
 
 Both decks made ample use of new cards, including [Arc Trail](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc+Trail) and [Koth of the Hammer](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Koth+of+the+Hammer).
 
@@ -662,7 +662,7 @@ Here is a player who wants to win the mirror!
 
 No copies of [Doom Blade](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) or [Disfigure](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disfigure); no [Smother](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother) ... But four copies of [Peppersmoke](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peppersmoke)! Die other Faeries player, die!
 
-![](http://media.wizards.com/images/magic/daily/td/td125_4Pepper.jpg)  
+![](https://i.ormos.uk/11/42/11428356d54ecc30414e24287f5c2137ccafee17f9743bf19a11edd3c4f37d5f.jpg)
 
 Additional customization—[Jace Beleren](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) main and [Jace, the Mind Sculptor](https://web.archive.org/web/20110113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) side.
 

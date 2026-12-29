@@ -56,7 +56,7 @@ In this puzzle, you will be taking the role of an Allies player in a game of *Ba
 
 It is your first main phase, and you've just drawn a Swamp. Can you set up a sequence of plays that allows you to win this turn?
 
-![](http://media.wizards.com/2015/events/gplyo15/LYO_dmh1.png)
+![](https://i.ormos.uk/71/6e/716e658da9e839e15451ad1ca9641b047a714fd6a7368603aeae180207909037.png)
 
 *   **Opponent:** 35 life; tapped [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20151031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger) and untapped [Void Winnower](https://web.archive.org/web/20151031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Void+Winnower) in play; no cards in hand.
 *   **Your battlefield:** [Chasm Guide](https://web.archive.org/web/20151031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chasm+Guide), [Beastcaller Savant](https://web.archive.org/web/20151031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beastcaller+Savant), [Makindi Patrol](https://web.archive.org/web/20151031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Makindi+Patrol), [Kor Castigator](https://web.archive.org/web/20151031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Castigator), [Retreat to Emeria](https://web.archive.org/web/20151031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retreat+to+Emeria), [Ally Encampment](https://web.archive.org/web/20151031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ally+Encampment), two Mountains, two Plains, four Forests.
@@ -65,7 +65,7 @@ It is your first main phase, and you've just drawn a Swamp. Can you set up a seq
 
 Before you start to solve this puzzle, take a stopwatch, time yourself, and see if you can do it faster than Hall of Famer Raphaël Lévy. Lévy will be bringing you all the GP Lyon action on twitch.tv/magic from the video commentary booth this weekend, but he took the trophy at Grand Prix Madison (which was also *Battle for Zendikar* Limited) a few weeks ago.
 
-![](http://media.wizards.com/2015/events/gplyo15/LYO_dmh2.jpg)  
+![](https://i.ormos.uk/09/5c/095c7672f9b948f97be61365108828947e00bfca29e493c92a67c7300c6d0b53.jpg)\
 *Raphaël Lévy* 
 
 I approached him with a print-out of this game state in hand; provided him with pen, paper, and an abacus; and he went to work.
@@ -84,7 +84,7 @@ Eventually, 24 minutes after he started, Lévy managed to find the correct solut
 
 Afterward, your board state is as follows. Remember that the opponent still has an untapped [Void Winnower](https://web.archive.org/web/20151031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Void+Winnower) in play, so you can't play spells with even converted mana costs.
 
-![](http://media.wizards.com/2015/events/gplyo15/LYO_dmh3.jpg)
+![](https://i.ormos.uk/a7/2d/a72d7a68e128036e9b897aa0392d4f8311d01fe2be2e78aeeb805867a968247c.jpg)
 
 1.  Tap Plains and tap, sacrifice [Ally Encampment](https://web.archive.org/web/20151031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ally+Encampment) to return [Makindi Patrol](https://web.archive.org/web/20151031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Makindi+Patrol) to your hand.
 2.  Tap Forest and Mountain, and along with the white mana that’s still in your pool, recast [Makindi Patrol](https://web.archive.org/web/20151031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Makindi+Patrol). Get another [Tajuru Warcaller](https://web.archive.org/web/20151031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tajuru+Warcaller) trigger.

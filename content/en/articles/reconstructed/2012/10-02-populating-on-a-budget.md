@@ -229,7 +229,7 @@ Welcome back to ReConstructing on a Budget!
 
 Another budget article has been clamored for weeks since the last one back in July, and it's finally here! With *Return to Ravnica* in the mix and Standard completely shaken up, a lot of you will be looking to start collecting cards for your new deck as [the set releases this weekend](https://web.archive.org/web/20130702110827/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/returntoravnica). Many of you will also want to build a new deck without having to trade too much away in the process—and budget is a great way to do that!
 
-![](http://media.wizards.com/images/magic/daily/rc/rc215_wayfaring_temple_art.jpg) 
+![](https://i.ormos.uk/5a/0f/5a0fddfaea9d6544bb6202dc83c8fe9fdaa14fd67e00e37d9d2b0c2d7f533228.jpg)
 
  Wayfaring Temple | Art by [Peter Mohrbacher](https://web.archive.org/web/20121002000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22peter%20mohrbacher%22])
 
@@ -242,7 +242,7 @@ Before going further, let me briefly recap my rules for budget that I laid out i
 
 With those core principles refreshed for your memory, let's get into today's deck!
 
-![](http://media.wizards.com/images/magic/daily/rc/rc215_collective_blessing_art.jpg) 
+![](https://i.ormos.uk/62/8e/628ef8d48cafdf8119dab8bed7869da9c68b341524d2acb817efcb94ca5a7d3b.jpg)
 
  Collective Blessing | Art by [Svetlin Velinov](https://web.archive.org/web/20121002000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22svetlin%20velinov%22])
 
@@ -320,7 +320,7 @@ The trick for this deck is to ensure it can get its initial engine rolling and k
 
 Speaking of options, let's begin looking through the decklist!
 
-![](http://media.wizards.com/images/magic/daily/rc/rc215_rootborn_defenses_art.jpg) 
+![](https://i.ormos.uk/64/94/6494c9d818abea2ebb7923d952054220f092e86a306a7addd9791009f7b5cfbc.jpg)
 
  Rootborn Defenses | Art by [Mark Zug](https://web.archive.org/web/20121002000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22mark%20zug%22])
 
@@ -360,7 +360,7 @@ Finally, we get to the singleton Increasing Devotion. While I wouldn't want more
 
 What do I mean? Well, if it's in your hand, you can craft the game around it to ensure it's going to make a big impact. You can set up for a turn where your two Wayfaring Temples are going to grow by +5/+5 apiece out of nowhere, for example. You can attack and then have far more blockers than your opponent expected. Additionally, it is also good with Collective Blessing and helps refill your board after a sweeper or a slew of point-removal spells. I like having one copy of this card around, but wouldn't want more just because of how slow it is and because this deck isn't focused on pumping up its individual tokens.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc215_arbor_avacyns.jpg) 
+![](https://i.ormos.uk/a8/db/a8db6db8bc14e0ab3aab528e33a9382895938daa5b604b087f35de6a876cf7cc.jpg)
 
   
 
@@ -1008,4 +1008,4 @@ Gavin
 
 * * *
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_LeagueBegin_Top_2.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_LeagueBegin_leftOfButton.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_LeagueBegin_Button_Static.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_LeagueBegin_RightOfButton.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_LeagueBegin_Bottom.jpg)
+![](https://i.ormos.uk/8e/ce/8ece3149d9ccfe8bba7af4f8cd62c098b6cd922b2f45a1a65ed239dc707166fc.jpg) ![](https://i.ormos.uk/6f/53/6f53e43ba9e54ba4dc56735a15cf36772847783f2fcc56443e3c4f38e44b1623.jpg) [![](https://i.ormos.uk/83/55/83558896f937dd5697039250b65439718a41c2954cf95a7c401671b343a85f5e.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](https://i.ormos.uk/d3/c2/d3c2f2ad9f87eacc5fe8ee64fc49d287f97dbdb175c9c64593c583d58e2d54c8.jpg) ![](https://i.ormos.uk/42/14/4214ac2c49b31e4b503eaf7a29c84431218e2258b1729a7a4cb07ea0ca36d456.jpg)

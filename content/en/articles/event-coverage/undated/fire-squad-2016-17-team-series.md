@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/teamlogos/fire_squad.jpg)
+![](https://i.ormos.uk/a7/e5/a7e51d2c1345a655341e91440d25290dbcff649e81aeeeb96f66a67e219a7f93.jpg)
 
 Fire Squad is a combination of players with a spread of experience levels at Pro Tours, but plenty at Grand Prix and on *Magic Online*.
 

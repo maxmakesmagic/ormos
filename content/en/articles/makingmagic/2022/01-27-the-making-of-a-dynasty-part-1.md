@@ -86,7 +86,7 @@ render_recovery:
 ---
 Welcome, everyone, to the first preview week of *Kamigawa: Neon Dynasty*. Today, I'm going to introduce you to the Vision Design team, start telling you the story of the set's design, and show off two cool preview cards. I have plenty of stories to tell, so let's get to it.
 
-![Eiganjo, Seat of the Empire](https://media.wizards.com/2021/images/daily/Uy26sdgwte.jpg)
+![Eiganjo, Seat of the Empire](https://i.ormos.uk/7d/ac/7daca7a7626c924cf4c8440fe9d950c460eaaa918c896d46aceb8e358ea84091.jpg)
 
 Eiganjo, Seat of the Empire | Art by: ゾウノセ/ZOUNOSE
 
@@ -146,7 +146,7 @@ The result is that the set didn't do well. Sales were down. Play numbers were do
 
 For those who have never read my blog, it's called [Blogatog](http://markrosewater.tumblr.com/) and is on Tumblr. Every day, I answer questions from *Magic* players, and the site has a kind of ebb and flow to it where different subjects become the topic of conversation for the day. Certain themes come back over and over and have become almost an inside joke for the regulars on the blog. The biggest recurring theme was us returning to Kamigawa. I explained that it was a hard sell to my bosses, as the original set did so poorly on almost every metric, but as I learned with Contraptions, the more I say we can't do something, the more the audience wants to see it. In my heart, having talked to a lot of players over the years about it, I knew it was something we needed to do, but the path to get there was daunting. Today's story is about how we got from "absolutely not" to "let's do it!"
 
-![](https://media.wizards.com/2021/images/daily/mFzNUsLg9U.jpg)
+![](https://i.ormos.uk/8d/5b/8d5b4448713f5ba922a6ec62d2c5333bbadc6a4479c601ee4cfb1d3cece96f36.jpg)
 
 Art by: [Rudy Siswanto](https://web.archive.org/web/20220127000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Rudy%20Siswanto%22%5D)
 
@@ -164,7 +164,7 @@ The big breakthrough interestingly started when I asked a completely different q
 
 The idea was that half the set could represent the new cyberpunk, pop culture-inspired plane we'd be making while the other half could play up ancient tradition. But not just any ancient tradition, a past that existed in *Magic* history. What if the second half of the set reflected Kamigawa as we'd seen it in *Champions of Kamigawa* block? What if we didn't have to choose between the option of new Japanese plane and old Japanese plane? What if the set was both and the core conflict was between them? That would mean this plane had to be Kamigawa, and we could have our cake and eat it too. All we had to do is mechanically represent the two sides in a way that felt opposite yet played well together. That's all.
 
-![Boseiju, Who Endures](https://media.wizards.com/2021/images/daily/Nn28sd623b.jpg)
+![Boseiju, Who Endures](https://i.ormos.uk/02/74/027471d40a4578c596547b5c5be5de771859802f4afa2866f011e519e6179b33.jpg)
 
 Boseiju, Who Endures | Art by: えすてぃお/ESUTHIO
 

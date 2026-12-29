@@ -77,7 +77,7 @@ That's exactly what Chapin did in the weeks leading up to the Pro Tour along wit
 
 Chapin had some predictions for the draft decks that would rise to the top by the end of the tournament: Decks playing two of the three Grixis colors (blue, black and red) would find consistent success thanks to the strength of the ingest/process mechanics that exist on the many powerful devoid cards in those colors, and that green would have a difficult time succeeding.
 
-**![](http://media.wizards.com/2015/events/ptbfz/day1draft_chapin.jpg)**  
+**![](https://i.ormos.uk/92/d2/92d2e9a72ac4f801ff8584936b587d498a19a9580d6d54c62e9df04d683ee7d2.jpg)**\
 *Hall of Famer Patrick Chapin knows what he does and doesn't like in* Battle for Zendikar*. He must have liked what he had in the first draft of the tournament, as he finished the draft rounds undefeated.*
 
 "I don't mind green if you're the only person playing it, but in general I think a lot of the green cards are over-drafted compared to their strength," Chapin said. "The color requires some really good uncommons like Tajuru Warcaller or rares to be good."

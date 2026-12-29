@@ -63,7 +63,7 @@ Just like Scott Lipp before in him the semifinals, Deltour had an uphill battle 
 
 **The Games**
 
-**![](http://media.wizards.com/2016/events/gpny16/Finals---Manfield.jpg)**
+**![](https://i.ormos.uk/7c/4c/7c4cf5a1c0706e502eaad7f84e7be1ff25a6d080193dad042d5cc6d43c8927d0.jpg)**
 
 In the first game, looking a bit like Manfield’s semifinals match, the World Champ kept any creature he was afraid of off the board. He slowly and calmly added lands and [Gideon, Ally of Zendikar](https://web.archive.org/web/20160509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) to the battlefield, with little fear of reprisal. He moved through the game, completely unimpeded and unencumbered.
 
@@ -81,7 +81,7 @@ But during all this lamentation, Deltour was amassing something of a board. Manf
 
 But though Deltour was trying to break out of his prison and was just inching through the final drainpipe, someone yanked him from the pipe and threw him in an oubliette. That someone was [Sorin, Grim Nemesis](https://web.archive.org/web/20160509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%2C+Grim+Nemesis).
 
-![](http://media.wizards.com/2016/events/gpny16/Finals---Deltour.jpg)
+![](https://i.ormos.uk/8c/d9/8cd9fdfaf2ad291a9af4d23228aee041b5fb61de9ff77b0353033c9f7a243781.jpg)
 
 Deltour sank back into his chair. More Zombies, more cards. More death, more killing. Deltour couldn’t take it anymore. “So many cards... he said. “How long, man?”
 

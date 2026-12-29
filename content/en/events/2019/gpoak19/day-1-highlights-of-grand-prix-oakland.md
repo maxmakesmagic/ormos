@@ -56,27 +56,27 @@ Day 1 of GP Oakland has come to an end. Out of 1,118 players who began 217 advan
 
 # Day 1 Undefeated Players
 
-![](http://media.wizards.com/2018/events/gpoak19/2019-GP-Oakland-D1-Undefeated-Black.jpg)  
+![](https://i.ormos.uk/37/5c/375cd208561b216ca33b28fd465173ec5030874b524ec6530f852173ec80e648.jpg)\
 *Sam Black*
 
-![](http://media.wizards.com/2018/events/gpoak19/2019-GP-Oakland-D1-Undefeated-Daniel.jpg)  
+![](https://i.ormos.uk/c7/d8/c7d8ec6337fba610dcda0d45c462ac11ee8fed3326c4217bac544d4ee28a88b5.jpg)\
 *Johnny Daniels*
 
-![](http://media.wizards.com/2018/events/gpoak19/2019-GP-Oakland-D1-Undefeated-Nass.jpg)  
+![](https://i.ormos.uk/07/fa/07fac4c65000e38176fbe3a631820f79dc78ff941338b9afa9eb79a32bc591d1.jpg)\
 *Matt Nass*
 
 Congratulations to our undefeated players: Sam Black, Johnny Daniels, and Matt Nass!
 
 With two copies of KCI in the hands of undefeated players Day 1, it is the deck to keep an eye on for the home stretch of the tournament. Matt Nass, who derives so much pure joy out of the deck it could light a city, and Sam Black might be onto something here. Our final undefeated from Day 1 is Johnny Daniel on Burn. While it *is* the deck he always plays, he thinks it's actually very well positioned in the current metagame as people have gravitated to slower gameplans.
 
-![](http://media.wizards.com/2018/events/gpoak19/2019-GP-Oakland-D1-Technically-Undefeated-Kassis.jpg)  
+![](https://i.ormos.uk/64/08/640832d57b7bc41e647fb0fa82b160d7e8b0a19ed1d45bc6abb9e5772f5ac03a.jpg)\
 *Eli Kassis*
 
 An honorable mention to technically undefeated Eli Kassis, who finished 8-0-1. Because as everyone knows, technically correct is the best kind of correct.
 
 # Blast from the Past
 
-![](http://media.wizards.com/2018/events/gpoak19/2019-GP-Oakland-Cade-and-Quan.jpg)
+![](https://i.ormos.uk/d9/21/d9214e1bb279ee1c50955d7d6bc435bec4ade3ef439dda97e97fdc097f7b9d08.jpg)
 
 "When I think of the early writers of *Magic*, I think of Mike Flores, Adrian Sullivan, and Chris Cade," says Brian David-Marshall, who came of age with the message boards of Usenet and The Dojo as the go-to places for online *Magic* content. "Ever hear the phrase ‘better lucky than good'? That's Cade, he coined it."
 
@@ -92,7 +92,7 @@ Reflecting on the game, Cade says that players are much better now. "The game ha
 
 # Modern Family
 
-![](http://media.wizards.com/2018/events/gpoak19/2019-GP-Oakland-Cades-1.jpg)
+![](https://i.ormos.uk/ec/43/ec438ca1d172f44078c42dac17aab1322aac79db7c6b87500ad0c5e82decd189.jpg)
 
 Five years ago Cade brought his son Quan into the game and now they play together. Yes, *Magic* does teach math and vocabulary, but Cade says that the best thing his son can learn from the game is losing gracefully, "because when you play *Magic* you lose. A lot!"
 
@@ -107,11 +107,11 @@ Quan, who turned 12 on the Friday of GP Oakland, celebrated his birthday with a 
 
 The friendship has also brought together two friends (and competitors) of yesteryear, Chris Cade and Adam Fischer, who now say they're close to being taught by their kids. These days the pair follow a gang of up-and-comer planeswalkers including Quan, Dana, and Liam.
 
-![](http://media.wizards.com/2018/events/gpoak19/2019-GP-Oakland-MYM-2.jpg)
+![](https://i.ormos.uk/04/1b/041bdf2e7e4565693490ee0ecf9af2e8329f9732c1293d0a90515f41c46fa1ca.jpg)
 
 # A Frenzy of Affinity
 
-![](http://media.wizards.com/2018/events/gpoak19/2019-GP-Oakland-Jarvis-Yu.jpg)  
+![](https://i.ormos.uk/09/65/09650c7370871f294021cfec3a8a9d3b3840c87a909f13f1847ef3acf3fb14dc.jpg)\
 *Jarvis Yu*
 
 Let it not be said that Jarvis Yu is faint of heart. Indeed, as those who regularly watch his stream on twitch.tv/jarvisyu know, he is one to experiment. Especially with [Experimental Frenzy](https://web.archive.org/web/20190106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Experimental+Frenzy).
@@ -126,7 +126,7 @@ When asked what his favorite part of the deck was, Jarvis snapped off "the flavo
 
 # Breaking Hunted Phantasm
 
-![](http://media.wizards.com/2018/events/gpoak19/2019-GP-Oakland-Yovino.jpg)  
+![](https://i.ormos.uk/a7/9a/a79a792f09054f915cafb9695d47f698aaa784086b27fc09f3df0b2d367e6892.jpg)\
 *David Yovino*
 
 David Yovino, a Bay Area local, began playing *Magic* in High School, but returned to the game about six months ago. This was around the time that he met the card [Hunted Phantasm](https://web.archive.org/web/20190106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Phantasm). He spent six months mulling over this card, thinking that there must be a way to make it great. Over the Holidays is when he found its other half: [Avatar of Might](https://web.archive.org/web/20190106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avatar+of+Might).

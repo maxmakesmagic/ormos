@@ -258,7 +258,7 @@ Sparks flew nearby. The conversation between Vraska and Ral had escalated.
 
 Oko gripped the medallion tightly. "There's something you should know about me," he said carefully, facing his son. There was no illusion of kindness. No half-truths to disguise himself. He was showing Kellan a part of him that existed deep in his very core. "*I don't like people telling me what to do.*"
 
-![](https://media.wizards.com/2024/images/daily/789mc559pte8.png) 
+![](https://i.ormos.uk/73/e8/73e8b5c1e42ed8a69adc3220b417c021dd215032875a177dca10f5ee88b9a38c.png)
 
 Art by: [Andreas Zafiratos](https://web.archive.org/web/20240325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Andreas]+[Zafiratos]) 
 
@@ -284,7 +284,7 @@ Vraska tilted her head toward the door with an impatient huff. "Let's just get t
 
 Oko held the key to the center lock. The metal gave a shudder before snapping into place. The spikes stretched out into the glowing door, clicking and turning as the center spun in an erratic pattern.
 
-![](https://media.wizards.com/2024/images/daily/pzo3htmvj8az.png) 
+![](https://i.ormos.uk/70/3a/703a059dfb32f71dd35c9132ae4f648e7d7cdd3549b3b41de09f86c669501fcc.png)
 
 Art by: [Leon Tukker](https://web.archive.org/web/20240325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Leon]+[Tukker]) 
 

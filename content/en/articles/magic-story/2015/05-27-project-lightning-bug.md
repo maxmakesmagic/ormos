@@ -80,7 +80,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_UnderworldConnections.jpg)
+![](https://i.ormos.uk/f2/3c/f23c551eb2515a276a2643fbaa31dbca08f0a7985a79b962017d379d1580c2e5.jpg)
 
 [Underworld Connections](https://web.archive.org/web/20150527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections) | Art by [Yeong-Hao Han](https://web.archive.org/web/20150527000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Yeong-Hao%20Han%22%5d)
 
@@ -118,7 +118,7 @@ Ral stopped at a door in the tunnel wall. He electrified the handle for a moment
 
 "How much does Niv-Mizzet suspect?" Beleren's voice echoed.
 
-![](http://media.wizards.com/2015/images/daily/cardart_JaceArchitectofThought.jpg)
+![](https://i.ormos.uk/b2/72/b272b6bd90798af9c7f5a651ec5ce9e1c6839987715cd2ab70aae03f2afd21f7.jpg)
 
 [Jace, Architect of Thought](https://web.archive.org/web/20150527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=253653) | Art by [Jaime Jones](https://web.archive.org/web/20150527000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jaime%20Jones%22%5d)
 
@@ -148,7 +148,7 @@ As dangerous as it was, he had agreed to lead the project immediately. Better to
 
 Ral had to admit, he was the right man for the job—his methods were brilliant. He couldn't help himself once Niv-Mizzet handed him the project—his mind spun, crackling with ideas on how to track the Guildpact. He helped design a subtle enchantment that would deliver a small energetic pulse whenever it experienced a discontinuity, such as a planeswalk. An Izzet underling had planted the enchantment on Beleren's cloak. Then Ral conjured a dynamic amplification field above the Tenth—which the district's denizens had experienced as the last month of annoyingly-persistent drizzly weather. The drizzle field would magnify the tracking enchantment's small pulses into detectable cracks of lightning overhead, while not being blatant enough to raise suspicion.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BlastofGenius.jpg)
+![](https://i.ormos.uk/37/5c/375ce9c85d955099c3a3cc55c059396ffa8a9526283a0ae82fae9cbc1269c808.jpg)
 
 [Blast of Genius](https://web.archive.org/web/20150527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blast+of+Genius) | Art by [Terese Nielsen](https://web.archive.org/web/20150527000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Terese%20Nielsen%22%5d)
 
@@ -210,7 +210,7 @@ This was bad, he thought.
 
 "This is good," said Niv-Mizzet. "You're starting to show consistent repetitions here, Zarek."
 
-![](http://media.wizards.com/2015/images/daily/cardart_NivMizzettheFiremind.jpg)
+![](https://i.ormos.uk/80/62/8062d1c2df159a65e992b9798db88d4992930e27c62014e09df75da23a8d0dfb.jpg)
 
 [Niv-Mizzet, the Firemind](https://web.archive.org/web/20150527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Niv-Mizzet%2C+the+Firemind) | Art by [Todd Lockwood](https://web.archive.org/web/20150527000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Todd%20Lockwood%22%5d)
 
@@ -260,7 +260,7 @@ Ral and Beleren continued down the moss-draped tunnel. Rhythmic chants and march
 
 They emerged in a side street next to a Boros garrison, facing a main thoroughfare lit by lamps in the evening gloom. Ral and Beleren kept hidden in a sunken doorway of the garrison building, watching Boros Legion soldiers march past in a training exercise, their boots splashing in the shallow puddles that dotted the street. Ral glanced up at the drizzle field overhead and verified the time from a nearby clock tower.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BorosGuildgate.jpg)
+![](https://i.ormos.uk/dc/a6/dca6eecb0b034a21898ec1fa30657f58f124c02bdd96232d5696ca4ad06cc322.jpg)
 
 [Boros Guildgate](https://web.archive.org/web/20150527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=366390) | Art by [Noah Bradley](https://web.archive.org/web/20150527000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Noah%20Bradley%22%5d)
 
@@ -314,7 +314,7 @@ Ral hadn't slept much.
 
 "All taken care of," said the Chamberlain, handing him two flexible, humming cables. "You can socket directly into Nivix's supply." She tried to find his eyes. "And Zarek—about the extension we did. I didn't mean to overstep my bounds. It's your project. I should have consulted you."
 
-![](http://media.wizards.com/2015/images/daily/cardart_IzzetCharm.jpg)
+![](https://i.ormos.uk/37/e9/37e9766c66999facf8632589b0054f55c0a8a21bf86fb5cf95c0e0b8eafc6aff.jpg)
 
 [Izzet Charm](https://web.archive.org/web/20150527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Charm) | Art by [Zoltan Boros](https://web.archive.org/web/20150527000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zoltan%20Boros%22%5d)
 
@@ -334,7 +334,7 @@ Ral completed the spell, and felt power leave his arms and pulse into the storm 
 
 Despite everything that had happened, it was times like this that made him certain he was in the right guild.
 
-![](http://media.wizards.com/2015/images/daily/cardart_RalZarek.png)
+![](https://i.ormos.uk/df/bc/dfbc08a6d47db7805f86fb0d6f70b34c20fb559a2f60b3e537474965dea0fb9a.png)
 
 [Ral Zarek](https://web.archive.org/web/20150527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ral+Zarek) | Art by [Eric Deschamps](https://web.archive.org/web/20150527000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric%20Deschamps%22%5d)
 
@@ -362,7 +362,7 @@ Ral made a display of studying the dots on the device with a critical eye. "Hmm.
 
 The Chamberlain cranked a dial on the measuring device and read it again, exasperated. "But that's what all our data is based on. The subjects weren't actually disappearing—they were just becoming invisible to the storm."
 
-![](http://media.wizards.com/2015/images/daily/cardart_SV_NivMizzettheFiremind.jpg)
+![](https://i.ormos.uk/e9/62/e962e271e649fd45a04e74274f8d28d58a49ca321edd0610f32e4d149767a159.jpg)
 
 [Niv-Mizzet, the Firemind](https://web.archive.org/web/20150527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=292738) | Art by [Svetlin Velinov](https://web.archive.org/web/20150527000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Svetlin%20Velinov%22%5d)
 
@@ -400,6 +400,6 @@ The Izzet mage, for his part, crawled down into a sewer grate and disappeared ou
 
 The Planeswalker stroked the cropped stubble on his chin. He was no longer being tracked, so that was a positive. And he had learned a critical new piece of information about the arbiter of the guilds—a productive stakeout, well worth altering his usual schedule. He inspected a dent in his armor as the last strains of the Boros infantry chant faded away, and abandoned his position.
 
-![](http://media.wizards.com/2015/images/daily/art_RichardWright.jpg)
+![](https://i.ormos.uk/4f/90/4f9036aceaa91829349eaa76ada9f370e51e1f6a6de5381770a3d32a392d51a9.jpg)
 
 Art by [Richard Wright](https://web.archive.org/web/20150527000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Richard%20Wright%22%5d)

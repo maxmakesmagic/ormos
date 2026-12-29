@@ -56,7 +56,7 @@ Wescoe/Hoaen/Hron were pretty much at the top of the standings all weekend, and 
 
 Their opponents' (Ishimura/Ikawa/Takimura) road wasn't as smooth-sailing though. As one of the two teams going 11-3, only one team would make it to the Top 4 and they were able to triumph over Kato/Yasooka/Kakumae at “War of the Tiebreakers”.
 
-![](http://media.wizards.com/2015/events/gpbej15/SF1TakimuraIkawaIshimura.jpg)  
+![](https://i.ormos.uk/bf/35/bf3531992a891497f5da620cb2407400152f808177bc0852a42288c1b803a488.jpg)\
 *Kazuyuki Takimura, Yoshihiko Ikawa and Shintaro Ishimura attempt to take revenge!*
 
 After navigating through fourteen rounds of Team Sealed, both teams will now be facing the daunting challenges of Team Draft. Not only would they need to assemble the best deck possible, they also need to be careful about passing good cards to their opponents.
@@ -85,7 +85,7 @@ Fearing Ondu's Uprising, Ishimura tread carefully and declined to attack when We
 
 After that nerve-wrecking episode, the board returned to a stalemate, with both parties loading threats onto the table. However, approximately a hundred turns later, Ishimura drew into [Vampiric Rites](https://web.archive.org/web/20151025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Rites), [Brood Butcher](https://web.archive.org/web/20151025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brood+Butcher) and finally, the [Swarm Surge](https://web.archive.org/web/20151025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swarm+Surge) that would secure him the first game.
 
-![](http://media.wizards.com/2015/events/gpbej15/SF1WescoeHoaenHron.jpg)  
+![](https://i.ormos.uk/23/ae/23aec27f2e1dca1ac309a095568964bc1b7d63e86a6127ce62a1217bc3c40623.jpg)\
 *Mike Hron's match is concluded as he watches Rich Hoaen's and Craig Wescoe's match. Did he win?*
 
 A few turns into his second game, Wescoe received updates that he didn't need to play out his next two games. That could only mean good news. Or the worst.

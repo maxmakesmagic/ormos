@@ -153,7 +153,7 @@ Transform sideboards can be fun and impressive when they work out, but I recomme
 
 Building your sideboard is a task that's as challenging and as important as building your main deck. From my experience, though, it's typically given only a small fraction of the attention it deserves.
 
-![](http://media.wizards.com/2015/images/daily/LO20150810_Sideboard.png)
+![](https://i.ormos.uk/a6/6a/a66ac8a4e1d280b8097876a8a881b22e34003f3385a9e917bd100dc4cbf7ef05.png)
 
 **The Elephant Method**
 

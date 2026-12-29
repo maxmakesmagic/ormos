@@ -75,7 +75,7 @@ However, Harane managed to find [Ancient Tomb](https://web.archive.org/web/20150
 
 Another attack brought him down to just four life but the additional turn was all he needed. Using [Cunning Wish](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) to fetch [Wipe Away](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wipe+Away), Harane managed to get rid of the opposing Thalia, allowing him to [Dig Through Time](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time). He eventually found [Cunning Wish](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) for Eladamri's Call, and in turn Emrakul, the Aeons Torn for the win.
 
-![](http://media.wizards.com/2015/events/gpkyo15/r12_harane_EN.jpg)  
+![](https://i.ormos.uk/97/ba/97ba76fcb5877f5bdf942844621fc57403cb62828e5cc5e240b80304b69f462d.jpg)\
 *Kenta Harane maneuvers around [Thalia, Guardian of Thraben](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Guardian+of+Thraben) to secure Game One.* 
 
 **Yoshitaka Iwaide 0 – Kenta Harane 1** 
@@ -84,7 +84,7 @@ Another attack brought him down to just four life but the additional turn was al
 
 The dynamic duo of [Mother of Runes](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mother+of+Runes) and [Thalia, Guardian of Thraben](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Guardian+of+Thraben) were Iwaide's first creatures and they were soon joined by [Stoneforge Mystic](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic). Harane shrugged them off and simply used [Pyroclasm](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) to clear the board.
 
-![](http://media.wizards.com/2015/events/gpkyo15/r12_iwaide_EN.jpg)  
+![](https://i.ormos.uk/43/b4/43b4489eb1b9824b2f71c5c4b4afe6f8080caea9603c5ed6f37f9b86a73eedbe.jpg)\
 *Yoshitaka Iwaide is wrecked by a sideboarded Pyroclasm.* 
 
 Yoshitaka tried to jam up all future cantrips with [Chalice of the Void](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) set to one, but it was a futile attempt. Harane had the perfect combination of [Show and Tell](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell), [Omniscience](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omniscience) and Cunning Wish.

@@ -62,7 +62,7 @@ Beyond immediate personal glory, Floch is also trying to overtake countryman and
 
 The depth of talent in the United States means that Finkel isn't in the hunt for the Captain's chair. Really, the only thing he has left to do is remind people that he's still the Greatest of All Time. Conveniently, a win this weekend would catapult him to Platinum Pro Club status.
 
-![](http://media.wizards.com/2014/events/ptm15/r13_finkel_floch.jpg)
+![](https://i.ormos.uk/28/01/280176a6835cdbfd0d7f50c085436cf879d44032fbca39db5c875c15f0df27aa.jpg)
 
  *Jon Finkel and Ivan Floch square off, Finkel battling mainly to reassure his place in *Magic* history, and Floch fighting for World *Magic* Cup captaincy.* 
 
@@ -88,7 +88,7 @@ Floch dropped land number five and passed. Finkel summoned [Desecration Demon](h
 
 Finkel animated his [Mutavault](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) and hit for 8, then tried [Blood Baron of Vizkopa](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Baron+of+Vizkopa), but that fell to [Dissolve](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve). Worse for Finkel, Floch kept his card on top. Floch untapped and played Elspeth, who brought three soldiers to the party. A [Lifebane Zombie](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie) from Finkel revealed that Floch's two cards in hand were [Dissolve](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve) and [Sphinx's Revelation](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation). He went to attack, and Floch sacrificed a soldier to keep the demon at bay a turn. Finkel animated his [Mutavault](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) and swung in. Floch was happy to trade off his last two tokens for it. Finally Finkel played [Hero's Downfall](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) on Elspeth. 
 
-![](http://media.wizards.com/2014/events/ptm15/r13_floch.jpg)
+![](https://i.ormos.uk/15/ae/15ae957129cb66c93f2a1a023bc10155e707d378897a4e8159e220f8bedef5aa.jpg)
 
 *Floch's Revelations are the perfect comeback after having his hand stripped away.* 
 

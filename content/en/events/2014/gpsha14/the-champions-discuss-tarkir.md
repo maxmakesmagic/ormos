@@ -66,7 +66,7 @@ Then there's the issue of speed. How fast is the format? Do you want to hop onto
 
 Where's a bottle of Xanax when I need one? Fortunately for me, now that the rosters for the World *Magic* Cup are set, it seemed like the best opportunity to pick the brains of the top Pros of some of the top countries in the region. What's everyone's take on *Khans of Tarkir*? I figured it would be a great idea to hear a little advice from the very best. 
 
-![](http://media.wizards.com/2014/events/gpsha14/Kuo-Tzu-Ching.jpg)
+![](https://i.ormos.uk/36/44/36445f6d79b5cf1c70e0a74ae9ec2ca2b251aef99e1f1e48ce61d6ae08429563.jpg)
 
  *Kuo Tzu Ching has a little advice from the sidelines.* 
 
@@ -78,7 +78,7 @@ His strategy is to start off by sticking to an enemy color pair, before deciding
 
 Kuo also stresses that Morphs are really important and whomever reaches five mana first has a huge advantage. He feels that this format is very combat-centric, so he would be inclined to pick quality creatures over quality spells.
 
-![](http://media.wizards.com/2014/events/gpsha14/Han-Bing.jpg)
+![](https://i.ormos.uk/c8/cf/c8cf3f56b68ff94952ad36d3e371fc9acb3d88754d4c06a371e7cc2b7e07382e.jpg)
 
  *Han Bing, China's National Champ, knows what he is doing!* 
 
@@ -86,7 +86,7 @@ Kuo also stresses that Morphs are really important and whomever reaches five man
 
 Han Bing, China's National Champion, was one of the three players to go undefeated yesterday. He feels that the power level of commons and uncommons are comparable, with no particular standout cards. He prefers stability over power and values manafixing lands highly, especially the cycle of tri-colored lands. "The correct tri-land is worth a first pick. It can win you more games than you can feel or imagine." In a previous Quick Questions interview, he has even cited [Mardu Hordechief](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Hordechief) as the best common. This is proof that he prefers to stick to the basics, rather than greedy multi-colored cards that stretch the manabase. "At the end of the day, if you can't cast your spells and keep up with the tempo of the game as a result of manascrew, you're throwing a game away needlessly."
 
-![](http://media.wizards.com/2014/events/gpsha14/Lee-Shi-Tian.jpg)
+![](https://i.ormos.uk/c7/e3/c7e30819c76ef6d10b7f05b91c6c885cc4499a65f8452bae8b9ce930e7c5900d.jpg)
 
  *Lee Shi Tian suggests to never force an archetype.* 
 
@@ -110,7 +110,7 @@ Kelvin Chew, Singapore's National Champion and Pro Tour *Return to Ravnica* Top 
 
 Last but not least, Japanese National Champ Yuuya Watanabe is agonizing over his first few picks as we speak. Perhaps we will check back in later with him to see how he is doing, seeing how he "usually" ends up winning the Grand Prix after scraping Day 2. "I don't really know how to draft yet. Nobody really knows. After all, this is the first Grand Prix using *Khans of Tarkir*." 
 
-![](http://media.wizards.com/2014/events/gpsha14/Yuuya-Watanabe.jpg)
+![](https://i.ormos.uk/3a/0f/3a0f920e4da0adbdd411a5791ffa7ad5c6817e8a80e60b79ece3fe30de8f29a0.jpg)
 
  *Yuuya Watanabe is not quite sure how to tackle this format yet. Humility or being tight-lipped? =)* 
 

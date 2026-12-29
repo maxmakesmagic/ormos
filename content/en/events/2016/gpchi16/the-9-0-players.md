@@ -56,7 +56,7 @@ Over 2,500 players showed up at Grand Prix Chiba but only so many players can ma
 
 Without further ado, let's meet some of the 9-0 players and talk to them about their deck choices, their tournament experience and their involvement with Magic!
 
-![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_D1_1aoki_taishi.jpg)  
+![](https://i.ormos.uk/92/c3/92c318977e6f6716c4f3a75a05ad651fabf4058c4e9f875c5092e7ba201d1e6c.jpg)\
 *Aoki Taishi*
 
 In Table 1, it was Taishi Aoki of Tokyo who triumphed with his Big Red deck. He attended Grand Prix Chiba last year, but only to play side events and to hang out with his friends. Since he plays only Legacy, he was waiting for a Legacy Grand Prix near home. His fiery deck is built around highly disruptive cards such as [Trinisphere](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinisphere) and [Magus of the Moon](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Moon) and his win conditions include [Sin Prodder](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sin+Prodder), [Thunderbreak Regent](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderbreak+Regent), [Thundermaw Hellkite](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundermaw+Hellkite) and triple [Chandra, Torch of Defiance](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Torch+of+Defiance)! It's awesome to see Kaladesh cards making a splash in Legacy. Also, the most interesting addition is the full playset of [Fiery Confluence](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Confluence), which he named as his most valuable card of the day.
@@ -67,7 +67,7 @@ In Table 1, it was Taishi Aoki of Tokyo who triumphed with his Big Red deck. He 
 
 "I've only played Legacy for a year and I really enjoy the format greatly. Using online research, I built this deck five days ago and I'm really happy with my result. This is also my very first Grand Prix and I can't imagine that I am 9-0! There are a lot of decks in the format but my deck is best against Eldrazi, Shardless Sultai and Delver decks."
 
-![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_D1_2uchiyama_yasuyuki.jpg)  
+![](https://i.ormos.uk/37/d5/37d5b5dbcf50b0fbfd5af0b9ab859d88ff0ab10b3692433c74f533e0c9f0b407.jpg)\
 *Utiyama Yasuyuki*
 
 Next we have Utiyama Yasuyuki at Table 2 who was playing Shardless Sultai, a deck that Aoki had designed to beat. The maindeck is very Standard and textbook, but some cool cards in the sideboard result in some cool stories.
@@ -84,7 +84,7 @@ This is also the first Grand Prix that he is participating in. Just like Aoki, h
 
 "I can't! I'm from Hokkaido!"
 
-![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_D1_3hata_hideaki.jpg)  
+![](https://i.ormos.uk/b4/d5/b4d58b7872c8aea81275e580c270c486dda1b9b307a3dca80e20e842180e272e.jpg)\
 *Hata Hideaki*
 
 Moving to the next table was Hata Hideaki who smashed through the competition with [Reality Smasher](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Smasher) and friends. To beat the metagame, he's running along with 2 All is Dust in the maindeck, as well as [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger) to beat slow decks such as Miracles! However, the most interesting addition has to be [Coercive Portal](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coercive+Portal).
@@ -95,7 +95,7 @@ Moving to the next table was Hata Hideaki who smashed through the competition wi
 
 If you're an Eldrazi player, you might want to consider these options consider how well they have served Hideaki!
 
-![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_D1_6kageyama_koki.jpg)  
+![](https://i.ormos.uk/a9/88/a988146c16575a9423f9ea925248f5ea48c64c4647bc5bec86217c95b089d08b.jpg)\
 *Kageyama Koki*
 
 Skipping past Tables 4 and 5, we arrive at Table 6 where Kageyama Koki won with the most interesting deck of all! This is his third Grand Prix and he started playing Magic only during Khans of Tarkir block.
@@ -108,7 +108,7 @@ Skipping past Tables 4 and 5, we arrive at Table 6 where Kageyama Koki won with 
 
 Wow, just a couple of weeks after [Eternal Scourge](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Scourge) won a Grand Prix, are we going to see it win a Legacy Grand Prix as well? To search and exile his key cards, he runs [Manipulate Fate](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manipulate+Fate) which is definitely very, *very* sexy.
 
-![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_D1_7miyabe_kouichi.jpg)  
+![](https://i.ormos.uk/a7/de/a7de5c6283607df50c413e90e9c407376ab568977e813328fba215ae1476c9bd.jpg)\
 *Miyabe Kouichi*
 
 After speaking to a bunch of young players who're participating in their first or first few events, I arrived at the end of the spectrum. Kouichi Miyabe has been playing Magic for over 20 years and began during the times of Tempest. Today, he is armed with a White-Blue Control deck that looks like Miracles, but isn't Miracles.
@@ -123,7 +123,7 @@ Well, almost everything.
 
 "I'm deciding between the [Force of Will](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) Judge Promo or the Eternal Masters version. I'm hoping that it will make these cards easier to collect. This is a deck that I will be playing for a long time to come and I enjoy my cards looking shiny and pretty. I'm still saving up but if I win the Grand Prix tomorrow, I'm getting my playset immediately!"
 
-![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_D1_8toyota_shimpei.jpg)  
+![](https://i.ormos.uk/12/e7/12e775088e024f0de1623861b1b4a984a2dbc997fc6b023fa8041a6e7579cd7c.jpg)\
 *Shimpei Toyota*
 
 Last but not least, the sixth 9-0 player we had a chance to speak to was Shimpei Toyota from Tokyo. Piloting 4-Color Delver, he explains that it was chosen because it is good against Miracles, Eldrazi and Shardless Sultai, three decks he had expected to be popular. In anticipation, he is playing four copies of [Gurmag Angler](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gurmag+Angler) which he cites as the most important card in his entire deck.

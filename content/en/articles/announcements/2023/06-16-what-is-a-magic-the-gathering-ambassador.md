@@ -69,7 +69,7 @@ render_recovery:
 ---
 *Magic: The Gathering* Ambassadors (MTG Ambassadors) are creators in the *Magic: The Gathering* community. Their content comes in many different forms and speaks to different parts of the game we all love. MTG Ambassadors work with the Wizards of the Coast Creator team to share excitement over upcoming sets and events. They embody the limitless passion, inspiration, and excitement that our game has to offer.
 
-![MTG Ambassador logo](https://media.wizards.com/2023/images/daily/j8nw2beyw2ds.png) 
+![MTG Ambassador logo](https://i.ormos.uk/2a/55/2a55b367e78bb6d9d526e73397308814356a078cdf8eb4f8e02e5ec533e9e590.png)
 
  
 

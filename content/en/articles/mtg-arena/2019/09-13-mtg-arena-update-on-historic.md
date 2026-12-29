@@ -64,7 +64,7 @@ Historic, the non-rotating format coming soon to *Magic: The Gathering Arena*, i
 
 The below will take effect in *MTG Arena* on September 26 with the release of *Throne of Eldraine*.
 
-![](https://media.wizards.com/2019/images/daily/cI7tgeUt5U0.jpg)
+![](https://i.ormos.uk/4d/9a/4d9a5cf9a3737f308db9af46a31b852cf056af803671f0ae1cef541f28612191.jpg)
 
 # Wildcard Redemption
 

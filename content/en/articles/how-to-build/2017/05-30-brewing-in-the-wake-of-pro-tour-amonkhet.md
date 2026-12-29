@@ -91,7 +91,7 @@ Given this summary, where can we fit in with a brew? What tools does Standard of
 
 # Anti-Censorship
 
-![](http://media.wizards.com/2017/images/daily/fnVL1Dmebg.png)
+![](https://i.ormos.uk/b3/13/b313d7b16213e23403b61032138db9fba1affde586756960cfc58d1b2c8d391e.png)
 
 [Censor](https://web.archive.org/web/20170530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Censor) is a great tool that seems to define current control. [Censor](https://web.archive.org/web/20170530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Censor) allows slower decks to make space starting on the second turn. Even better, when the card starts to become irrelevant, it can be cycled away.
 

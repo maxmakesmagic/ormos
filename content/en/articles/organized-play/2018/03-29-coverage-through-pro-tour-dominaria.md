@@ -159,7 +159,7 @@ DC also leads into . . . 
 
  
 
-![](https://media.wizards.com/2018/images/daily/YH9TYx1GQD_PT.png)
+![](https://i.ormos.uk/f6/24/f62497ba8e667ef92738727479ae86578fd19cf3d26584dcc368a6ccd79af444.png)
 
 # Pro Tour Weekend!
 

@@ -99,7 +99,7 @@ Nationals this year didn't start off quite so well for the wunderkind – a 1-2 
 
 His back may be against the wall, but you can't count the defending champion out.
 
-![](http://media.wizards.com/2018/events/2018natus/tamajko.jpg)
+![](https://i.ormos.uk/df/6d/df6d3c0f657dea9663064a447b3a8b3aaedda6527686992064ed1365bb967aff.jpg)
 
 # Perennial Favorites
 
@@ -280,7 +280,7 @@ Just ask Max Margolis, who went back to the drawing board after toying with vari
 </div>
 </section>
 
-![](http://media.wizards.com/2018/events/2018natus/margolis.jpg)
+![](https://i.ormos.uk/8d/4d/8d4dec69ee37422a8485ac117a5a4ddc993344b8b1abd3f21159102bdd2224ed.jpg)
 
 # Sifting for Answers
 
@@ -386,4 +386,4 @@ After eight rounds of intense *Magic* – five Standard and three *Dominaria* dr
 
 The three pace the field, but it's anyone's tournament as head into Day 2 on Sunday – and you can tune in tomorrow to catch the end of the action at twitch.tv/magic!
 
-![](http://media.wizards.com/2018/events/2018natus/2018natusd1ud.jpg)
+![](https://i.ormos.uk/d4/bd/d4bd0b4ac0a5d1d0790d7dbcab2eb338511e37ccf4c3161bac7c0a424f9e6617.jpg)

@@ -61,7 +61,7 @@ archive_source:
   sha256: 571c11c0e05639e87a752d7cea4532837ebc2084583f104ec04d61df8e063f1a
 render_recovery: []
 ---
-![](http://media.wizards.com/2014/images/daily/TomMartell_Stats_2014WC.png)
+![](https://i.ormos.uk/a7/65/a7658c475ccb842f36efb80eaa25e3b100349c21e61ac5aa075030a9357b3afd.png)
 
 *Magic: the Gathering* might be one of the best teaching tools there is. It can teach you about the value of things, cause and effect, sportsmanship, the importance of being decisive, critical thinking…the list goes on and on.
 

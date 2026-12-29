@@ -68,7 +68,7 @@ Other times, your opening pack is a bellwether for the under-picked colors and y
 
 The powerful gold cards can be just those rewards Sam was talking about. Black specified that you will rarely first-pick gold cards ("except for something like Prophet"), but rather they are the spoils for being open to your surroundings. Rather than a windmill slam on the first pick, they are the slam on fifth pick, while serving as the indicator that your strategy is going to work. When I asked about first-picking one of the good uncommons, like [](https://web.archive.org/web/20131012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shipwreck+Singer)Shipwreck Singer, for example, Black said only out of a really mediocre pack. "The best commons in each color are much better first-picks." Stay open and read the signals.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/qf_black.jpg)
+![](https://i.ormos.uk/cc/7f/cc7f2494ffab53af011a2d04ebfb5139a88e4afd210c6652dd4a38f8b26786b9.jpg)
 
   
 *Sam Black values the gold cards as payoffs for staying open, rather than as powerful first picks.*
@@ -81,7 +81,7 @@ This strategy ended up giving some fits to the person to his left, David Caplan.
 
 "I probably should have gotten out of green, but by the third pack, it was way too late." However, when it comes to reading the signals, the Canadian wasn't really the person to ask anyway; Caplan's strategy has been to force an archetype. Bucking the entire convention of the pros, Caplan comes with a specific deck in mind, and he said it's been pretty easy to get...that is, until the rest of his team found out. Since then they've all been doing it or at least reevaluating draft picks. And before you poo-poo the idea, know that Caplan's testing partners were Grand Prix Columbus finalist Lucas Siow and limited super-ultra-master Rich Hoaen. They're not in the bush league.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/caplan.jpg)
+![](https://i.ormos.uk/8e/83/8e833c4c436001ba9e890e0f64712ad0cc5979c89cb04a7fad752e806fede26d.jpg)
 
   
 *David Caplan has seen success with his teammates by bucking the trends of *Theros* Limited and forcing an archetype.*

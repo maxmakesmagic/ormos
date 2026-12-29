@@ -79,11 +79,11 @@ First, a brief introduction is in order for those of you who might be new to the
 
 The Super League Championship series began in July, and has now worked its way through three different formats. Before we get into the details of what happened in each of those seasons, let's take a look at the big picture. Ten players have earned spots in the upcoming SLC:
 
-![](http://media.wizards.com/2015/images/daily/FEAT20151006_SLC_Teaser_PostMSL.jpg)
+![](https://i.ormos.uk/95/6c/956c3aba6ca0dbcabbbd5051607deb38f38f8690cc21b903019b3f149bf08b60.jpg)
 
 The last two spots in in the Championship will be determined by a last chance qualifier—a single-elimination Standard tournament to be broadcast on October 20. Four of the eight spots in that LCQ were awarded to high finishers in the last three Super Leagues. The other four spots, however, are up to you to determine!
 
-![](http://media.wizards.com/2015/images/daily/FEAT20151006_LCQ_Teaser.jpg)
+![](https://i.ormos.uk/5c/fe/5cfe469736fa964e4eb83c3726d50dd7731b13e265ca2f47aac1a7ae9df7d298.jpg)
 
 Here are your choices. The top four vote-getters from amongst these ten players (all of whom have previously appeared in Super Leagues) will get the chance to earn a spot in the Super League Championship through next week's LCQ. Simply click below on the player you'd most like to see play, and we'll tally the results!
 
@@ -93,7 +93,7 @@ The first-ever Super League used the Vintage Constructed format, and the current
 
 The winner of the VSL mini-season that fed into the SLC was, well, me. I played a Grixis deck featuring the tremendous synergy between [Young Pyromancer](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer) and [Cabal Therapy](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy). (You can see all the decklists [here](/en/articles/magiconline/2015/07-07-vintage-super-league-decklists).) The deck was initially designed by fellow Hall of Fame pro Olle Rade, and was also used by Rade's teammate Magnus Lantto when Lantto won the *Magic Online* Championship back in May. I thought the card advantage from [Snapcaster Mage](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) and [Cabal Therapy](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) would be good against all the blue decks I expected folks to run, and I also hoped that the [Pulverize](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulverize)s in my sideboard would be good enough to help me beat any [Mishra's Workshop](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Workshop) decks I might face. I suffered a Round 1 loss to Tom Martell, but the format was double-elimination and everything worked out pretty much the way I hoped it would from there. I got revenge against Martell with a spot in the Championship on the line, and then I managed to beat the No. 1-ranked player in the world, Eric Froehlich, twice in a row to win the whole thing.
 
-![](http://media.wizards.com/2015/images/daily/FEAT20151006_VSL-Final-Bracket.jpg)
+![](https://i.ormos.uk/a0/eb/a0ebec7645bc82076105cccf98c85efe72295011ff5132c4cbbb67e0d45d494e.jpg)
 
 You can catch up on all the matches [on YouTube](https://www.youtube.com/playlist?list=PL3rP64NRtmbjUuj8PGzvY5LtPhMPWIJNG), but here's one to get you started (and give you a chance to see [Pulverize](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulverize) in action):
 
@@ -105,7 +105,7 @@ Several interesting things have happened to Vintage since then. One thing direct
 
 Our second "mini season" was Standard, and it featured twelve players divided up into three groups of four that each played a round robin before then sending their top two players to the playoff bracket.
 
-![](http://media.wizards.com/2015/images/daily/FEAT20151006_SSL_S2_PromoTeaser.jpg)
+![](https://i.ormos.uk/88/d5/88d57e1ff77fa8a11df7dcf962286f76f150d15c3b232140666fbc1e3740fd7d.jpg)
 
 The only player who went undefeated in the Group Stage was Gaby Spartz, who crushed her competition with a Goblin deck that relied heavily on [Obelisk of Urd](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obelisk+of+Urd) (check out all the decklists [here](/en/articles/magiconline/2015/08-11-standard-super-league-season-2-decklists)). Gaby continued crushing in the playoffs, as her Mardu Dragons deck first took down 2012-13 Player of the Year Josh Utter-Leyton and then Hall of Fame pro Paul Rietzl.
 
@@ -119,7 +119,7 @@ Standard will also be the format used for the LCQ and the SLC itself. However, S
 
 The third format we used is the one that just finished in the debut season of the Modern Super League. Pro Tour Valencia champion Shaun McLaren was victorious in the end, but he actually abandoned his trademark Jeskai colors and played a Jund deck. If even Shaun doesn't think he can win with a blue-based control deck right now, that's got to be a really bad sign for the archetype in the current metagame.
 
-![](http://media.wizards.com/2015/images/daily/FEAT20151006_MSL_S1_FINAL_Bracket.jpg)
+![](https://i.ormos.uk/fa/43/fa436bf7947ac3d403ae95c3c0defb9a11a8a2bbac3145540432b257e36b1082.jpg)
 
 The finals was actually a rematch of a Top 8 match from the Modern Pro Tour that Shaun won, as [Splinter Twin](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) innovator Patrick Dickmann once again came up short against him. Patrick may not have won, but check out the [Bounding Krasis](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bounding+Krasis) tech in his deck. It's a much better [Pestermite](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite) if you have green mana in your deck anyway, and it even helps back up your [Tarmogoyf](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) beatdown plan.
 

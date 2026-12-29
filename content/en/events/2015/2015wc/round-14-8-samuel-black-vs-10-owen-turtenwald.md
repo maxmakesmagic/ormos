@@ -65,7 +65,7 @@ Eighth-ranked Samuel Black and tenth-ranked Owen Turtenwald had been in similar 
 
 For Black, winning would mean getting a shot at the 9-5 sweat where the final results from other matches would shift the points to either give him his first World Championship Top 4, or leave him looking in from the outside.
 
-![](http://media.wizards.com/2015/events/2015wc/r14_black_turtenwald.jpg)  
+![](https://i.ormos.uk/c1/75/c175c06cabce4369097952b54f15b8fdc022a54038aa9e7b7d35dcbcecbec45c.jpg)\
 *Samuel Black needed a win here to have a shot at Top 4. For Owen Turtenwald, this round was improving his pole position for Sunday.*
 
 **The Decks**
@@ -88,7 +88,7 @@ Now gaining life with every land he played, and showing [Siege Rhino](https://we
 
 "I could do a better job of drawing spells that game but that's pretty much how the first game plays out," Black said as they shuffled up. "Even if I have another creature or two you just grind me out there."
 
-![](http://media.wizards.com/2015/events/2015wc/r14_turtenwald.jpg)  
+![](https://i.ormos.uk/70/42/70423a54fe5c12b14a5f952fd5aaa1a226c57f90f9dfb506aa00b45ceb0aebce.jpg)\
 *Turtenwald's Abzan deck does exactly what it needs to do.*
 
 Black took a mulligan to start off that second duel, and didn't have a first turn creature. [Knight of the White Orchid](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+White+Orchid) was just a 2/2, but [Mastery of the Unseen](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen) was a more problematic follow up Black presented. Chaining creatures onto the battlefield would give Black inevitability against the hail of removal and answers Turtenwald would use.
@@ -105,7 +105,7 @@ A manifest activation from [Mastery of the Unseen](https://web.archive.org/web/2
 
 The third game finally featured a first turn creature for Black as [Soldier of the Pantheon](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+of+the+Pantheon) began to attack. [Mastery of the Unseen](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen) followed, and it looked like a familiar sequence for Black's successful game.
 
-![](http://media.wizards.com/2015/events/2015wc/r14_black.jpg)  
+![](https://i.ormos.uk/c6/8c/c68c712bf2059dcd43922935536f5bc06cb5b78c13e025479f5cf2fdb1954e3e.jpg)\
 *Black's White Devotion deck has a couple of interesting tricks up its sleeve.*
 
 However, even digging down with [Abzan Charm](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) after multiple scry triggers from lands wasn't enough for Turtenwald to hit his fourth land on time. [Archangel of Tithes](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+of+Tithes) was next for Black as Turtenwald fell to 11 life from his fouth land: [Windswept Heath](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windswept+Heath). With [Atarka's Command](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atarka%27s+Command) into [Valorous Stance](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valorous+Stance), Turtenwald answered the Angel and enchantment, but Black persisted in a [Hangarback Walker](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) with two +1/+1 counters.

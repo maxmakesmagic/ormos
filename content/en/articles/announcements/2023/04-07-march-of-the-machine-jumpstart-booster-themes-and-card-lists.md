@@ -69,7 +69,7 @@ Elesh Norn, the imperious Phyrexian praetor of the Machine Orthodoxy, is on a mi
 
 And that means a new set of Jumpstart Boosters featuring *March of the Machine* cards—and cards designed specifically for the *Jumpstart* format!
 
-![March of the Machine Jumpstart Booster display](https://media.wizards.com/2022/images/daily/en_w8yww2uw3cbq.png) 
+![March of the Machine Jumpstart Booster display](https://i.ormos.uk/61/16/61165e7f565507c3ce62a512d98450fffecc1c6245b7f7aeab452fee7a5c7913.png)
 
 Jumpstart Boosters get you into the fun of a *Magic* game quickly. Simply open two Jumpstart Boosters, shuffle them together, and start playing—no time required to build your deck. Plus, Jumpstart Boosters are backwards compatible: try mixing in Jumpstart Boosters from previous sets, like those from [*Phyrexia: All Will Be One*](/en/articles/announcements/2023/02-01-phyrexia-all-will-be-one-jumpstart-booster-themes-and-card-lists) and [*Jumpstart 2022*](/en/articles/feature/2022/11-23-jumpstart-2022-booster-themes-and-card-lists), to unlock more possibilities!
 
@@ -134,7 +134,7 @@ Jump into the full contents of each Jumpstart Booster below, and don't forget to
 
 ## Preorder Now
 
-[![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/XkWuLY3ab) [![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20230407000000/https://locator.wizards.com/) 
+[![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/XkWuLY3ab) [![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20230407000000/https://locator.wizards.com/)
 
 ## *March of the Machine* Jumpstart Booster Card Lists
 

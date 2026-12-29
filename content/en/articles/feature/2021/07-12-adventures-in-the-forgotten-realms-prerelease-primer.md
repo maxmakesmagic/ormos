@@ -147,11 +147,11 @@ You're all set and ready to see what this long-anticipated set has to offer! Now
 
 What does a Prerelease Pack for *Adventures in the Forgotten Realms* look like? Well, it's a little something like this:
 
-![AFR Prerelease pack](https://media.wizards.com/2021/images/daily/en_msjWydhsje.png)
+![AFR Prerelease pack](https://i.ormos.uk/17/73/1773ef6a17ca79ae71ead2fa95c48ee3498b7317f4490f6f2f4dc450cf4aef00.png)
 
 You don't even have to go through a dungeon crawl to get one of these beauties! And there is indeed a lot of good loot inside—let's take a look at everything you get inside:
 
-![Everything inside the Prerelease pack](https://media.wizards.com/2021/images/daily/en_7sdfdhweyE.png)
+![Everything inside the Prerelease pack](https://i.ormos.uk/fe/69/fe699e2471d582ee3eae0042cc7d696a596960469df365a623ba1be9137e4f3e.png)
 
 And, of course, front and center are those booster packs. Let's get to it!
 
@@ -189,7 +189,7 @@ A good "mana curve" of creatures is crucial to a successful sealed deck. You don
 *   5 mana 1–3
 *   6+ mana: 0–2
 
-![Mana Curve](https://media.wizards.com/2017/images/daily/BB20170525_New-curve.png)
+![Mana Curve](https://i.ormos.uk/42/6d/426d9986c000ac3415657002bbf89e06a3ab4963545d9f7417e1dc219c756cea.png)
 
 That's far from hard and fast, but it's a good place to start. Cull your creatures down to these numbers by choosing your favorites.
 
@@ -239,7 +239,7 @@ One such great opportunity is our [*Adventures in the Forgotten Realms* Prerelea
 
 Is Commander more your bag? Grab an *Adventures in the Forgotten Realms* Commander deck, and they'll be matchmaking that, too.
 
-![CFB Promo](https://media.wizards.com/2021/images/daily/Uehyefen23.jpg)
+![CFB Promo](https://i.ormos.uk/fc/59/fc598433accbabb6cdf47c2ebf3cfd5127390a86a0e629a7d7b95b9aae27faf7.jpg)
 
 There are regular games and all kinds of other fun stuff going on—read more on [ChannelFireball's event page](https://shop.channelfireball.com/pages/events) as well.
 

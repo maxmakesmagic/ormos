@@ -79,7 +79,7 @@ render_recovery:
 
 *Control decks* represent the polar opposite of aggro decks. Where aggro decks strive for speed, control decks are geared for the long game. While aggro decks win by executing their own game plan, control decks focus on shutting down the opponent, and win the game later, at their own convenience. We call them control decks because their goal is not to kill the opponent, but merely to *control* the game. Their top priority is to *stop* the opponent from executing *his or her* game plan. This can be an amazingly effective strategy and particularly appeals to players who enjoy playing long, and oftentimes complex, games.
 
-![](http://media.wizards.com/2014/images/daily/triforce_lo20141006_2.jpg)
+![](https://i.ormos.uk/bf/de/bfdeab3125286a68bf2b0378c5122bef4e1d82f1a43252bc859f628d81ab91ed.jpg)
 
 # Card Advantage in Control Decks
 
@@ -196,7 +196,7 @@ A second advantage of having a low creature count is that your deck is configure
 
 Finally, this control deck features a category of cards that we've not yet discussed in Level One. These are *permission spells* (as in: "Please, Reid, may I pleeease cast my spell?").
 
-![](http://media.wizards.com/2014/images/daily/4blue_lo20141006.jpg)
+![](https://i.ormos.uk/1b/f5/1bf5e27b25dfaa0c598425ce78e989537f24606c25e39c680840087c56b1cf66.jpg)
 
 We also call these *counterspells* because of their wording and in honor of their most iconic ancestor. ([Counterspell](https://web.archive.org/web/20141006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) itself would be too powerful by today's standards and has not been printed for many years).
 

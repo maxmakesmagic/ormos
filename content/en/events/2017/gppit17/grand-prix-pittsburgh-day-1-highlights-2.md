@@ -61,7 +61,7 @@ render_recovery:
 ---
 More than 1,300 players arrived in snowy Pittsburgh to fire things up in Standard. After the unexpected dominance of Mardu Vehicles at the Pro Tour in Dublin last week, the metagame seemed ready for a change and players prepared for the trip to Pennsylvania with a clear target to aim for.
 
-![](http://media.wizards.com/2017/events/gppit17/GPPitt17_From-the-Rafters.jpg)
+![](https://i.ormos.uk/61/25/61256aaab0fcbe9e8c0d09cb0e3cf63c774d0f4ab18aff7e682ddc413d94ece7.jpg)
 
 That would explain why the major buzz before the tournament didn't belong to the dominant Pro Tour deck or even the much-hyped "Copycat" combo of [Saheeli Rai](https://web.archive.org/web/20170211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saheeli+Rai) and [Felidar Guardian](https://web.archive.org/web/20170211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Felidar+Guardian). Instead, it belonged to the breakout deck of the week.
 
@@ -85,7 +85,7 @@ As we head to Day Two, one of the major storylines to follow is how well black-g
 
 While Black-Green Constrictor was undoubtedly the most represented deck in the room, it may not necessarily have been the best. At least, if Steve Rubin has anything to say about it.
 
-![](http://media.wizards.com/2017/events/gppit17/gppitt17_R5-Steve-Rubin.jpg)
+![](https://i.ormos.uk/e3/93/e3934ee81f17cbd443f7e2af78de478ad5b0e3abdc9ecf046e7afadcca199615.jpg)
 
 The Pro Tour *Shadows Over Innistrad* champion arrived with an innovative and, frankly, wild Blue-Red Zombies deck that took full advantage of [Fevered Visions](https://web.archive.org/web/20170211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fevered+Visions) with Constructed "standouts" like [Advanced Stitchwing](https://web.archive.org/web/20170211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Advanced+Stitchwing) and [Wretched Gryff](https://web.archive.org/web/20170211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wretched+Gryff). The world's seventh-ranked player finished Day One with an 8-1 record as his deck ground out win after win against Black-Green Constrictor, going 4-0 against the archetype on the day.
 
@@ -109,7 +109,7 @@ The Team Series made its debut at the Pro Tour last week, and the new initiative
 
 For many, that goes beyond just the Pro Tour, as Team Cardhoarder was eager to show in Pittsburgh. The sprawling organization – with 10 regular team members playing and two members of the support staff on hand – is the most visible display of the new dynamic the Team Series is bringing to the game.
 
-![](http://media.wizards.com/2017/events/gppit17/GP_Pitt17_Cardhoarder.jpg)
+![](https://i.ormos.uk/ba/7c/ba7c632f76f5892f469dd8c64cc8d33a0c4a3619df649e8050ba353c74155c9d.jpg)
 
 "We love to be able to come and represent Cardhoarder at these events," team manager Ken Crocker said. "We have a lot of players ready to do well this weekend."
 
@@ -119,11 +119,11 @@ As fun as it is to follow the competitive aspect of the Grand Prix, it's importa
 
 Grand Prix Pittsburgh was an extraordinary field trip for Cannaday's group, and from the Two-Headed Giant Sealed event they played to an incredible meeting with their favorite player.
 
-![](http://media.wizards.com/2017/events/gppit17/GP_Pitt17_KidsGroupPhoto.jpg)
+![](https://i.ormos.uk/02/a3/02a39a1c1f732830921d088015ee927ea77aad95430cc9b69105e3fa953ad8a8.jpg)
 
 It was a meeting sure to make an impression on the group, as they traded questions and jokes with Nelson – who was more than happy to give back to the community – and it was a Grand Prix the kids won't soon forget.
 
-![](http://media.wizards.com/2017/events/gppit17/GP_Pitt17_Nelson1.jpg)  
+![](https://i.ormos.uk/42/af/42af967de43e3839f36233ff640fde1738295540cacf3eee6c89722ebcbae5d5.jpg)\
 *Brad Nelson, the world's 11th-ranked player, 2010 Player of the Year and all-around good guy took time out of his tournament to meet with the kids from Yellow Breeches.*
 
 # Single Card Spotlights
@@ -144,7 +144,7 @@ Just ask Steve Rubin, who used the card to great effect in his 8-1 Blue-Red Zomb
 
 # Six Stand at the Top
 
-![](http://media.wizards.com/2017/events/gppit17/gppitt17_Undefeated.jpg)
+![](https://i.ormos.uk/30/b4/30b4b9dab0f88453625ca78bfa3e3c89285004d0fec39f5f28835d61600705b5.jpg)
 
 For all the talk of Black-Green being the top deck this weekend, the six undefeated lists at the top of the Swiss following nine rounds told a slightly different story. After nine rounds of play, it's Matthew Long, Eli Kassis, David Haass, Hunter Nance, Adam Van Fleet and Edward Sockol sit atop the standings, and there's four decks between the six of them.
 

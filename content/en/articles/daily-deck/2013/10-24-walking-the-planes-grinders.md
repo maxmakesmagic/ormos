@@ -80,13 +80,13 @@ How badly do you want to play on the Pro Tour? Enough to live out of your suitca
 
   
 
-[![](http://media.wizards.com/images/magic/daily/footers/CMD13/Commander_Footer_Left_Button_02_Static.png)](https://web.archive.org/web/20131024000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/commander13/productinfo)[![](http://media.wizards.com/images/magic/daily/footers/CMD13/Commander_Footer_Right_Button_03_Static.png)](https://web.archive.org/web/20131024000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/commander2013/cig)
+[![](https://i.ormos.uk/7a/93/7a935cf42e3294704f74d05e319512e455356aa1d9edfc6b0431b6db4de24590.png)](https://web.archive.org/web/20131024000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/commander13/productinfo)[![](https://i.ormos.uk/f4/78/f4781f917a6a30b39a3f22aa5b85a3cb819f19cd9d06698398950f3542f2da8e.png)](https://web.archive.org/web/20131024000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/commander2013/cig)
 
   
 
   
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Nathan Holt and Shawn Kornhauser](https://i.ormos.uk/f4/bb/f4bb382501e4a3704eb00763ebb4da231d6187878cf4f3d2d5c8c31beadbd794.jpg)**Nathan Holt and Shawn Kornhauser**  
 [@WalkThePlanes](https://twitter.com/WalkThePlanes)  

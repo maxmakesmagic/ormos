@@ -76,7 +76,7 @@ Some teams were so high on this guy at the Pro Tour, many decks were playing fou
 
 Mashi Scanlan, from Northern California–based ChannelFireball (perhaps you've heard of them), added to the [Hushwing Gryff](https://web.archive.org/web/20141018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hushwing+Gryff) story, but had a couple more of his own to add. He started with [Drown in Sorrow](https://web.archive.org/web/20141018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drown+in+Sorrow) and [End Hostilities](https://web.archive.org/web/20141018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=End+Hostilities). These are very important to know. Control had been declared "dead" before the Pro Tour, but after No. 5 Ivan Floch's Top 8 performance—among others like Greg Orange, Andrew Cuneo, No. 1 Owen Turtenwald, and No. 10 Stanislav Cifka—people believe they can tame the beasts. Beasts like mantises, goblins, and rhinos are hard to contain, but [End Hostilities](https://web.archive.org/web/20141018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=End+Hostilities) and [Drown in Sorrow](https://web.archive.org/web/20141018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drown+in+Sorrow) can go a long way to getting there.
 
-![](http://media.wizards.com/2014/events/gpla14/Mashi%20Scanlan.jpg)
+![](https://i.ormos.uk/28/0e/280e34b8ec98bfc6ae19f69c7c22dd2ca7775fed7357fd97a0c0b457049958d9.jpg)
 
  
 

@@ -68,7 +68,7 @@ ChannelFireball's Patrick Cox is a well-known lover of the Zoo strategies, and t
 
 "You're really aiming to get a turn-two [Geist of Saint Traft](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft), then a turn-three [Siege Rhino](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino). That's basically unbeatable for most decks." That's especially true if you plan to clear the way for the Geist with Lightning bolt or [Lightning Helix](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix).
 
-![](http://media.wizards.com/2015/events/ptfrf/cox_zoo.jpg)  
+![](https://i.ormos.uk/98/7c/987c160b0c2b75063a455d5c276d0a892920f320c5340c50b80fc1b6f292795b.jpg)\
 *Gold-level Pro Patrick Cox championed Zoo as the strategy to play this weekend for its nearly unbeatable creature starts as well as its potent burn.*
 
 With Zoo, Cox says, "You get all the best cards, and don't have to really worry about the drawbacks too much. I mean, [Wild Nacatl](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl), three power on turn one is just too good of a rate."
@@ -85,7 +85,7 @@ There's a whole team of players here on infect. The Pantheon, many of the player
 
 Tom Ross, who until very recently was the most popular player not qualified for the Pro Tour, got himself back in the game and is on the deck he made famous—Infect.
 
-![](http://media.wizards.com/2015/events/ptfrf/ross_infect.jpg)  
+![](https://i.ormos.uk/dd/9a/dd9adff633b05227f27b277af77ee0b0d705f4bda17e9e84ee62203648f28c79.jpg)\
 *It was Tom Ross, Infect aficionado and new member of the Pantheon, that convinced the rest of the team to learn to love poison counters.*
 
 Getting your little men in the there and poisoning people to death is certainly a solid strategy, but the deck hasn't gotten much clout in the last year. Why are the likes of Pro Tour Hall of Fame members No. 8 William Jensen and Jon Finkel on the deck?
@@ -112,7 +112,7 @@ Many pros are on the robotic plan this weekend. To no one's surprise, both Alex 
 
 This card, along with a few main deck [Dispatch](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispatch), changes the role of Affinity enough that even if you expected the deck, it won't play like you think it would. This was important for both Sperling and Rietzl when it came to playing proactive match-ups.
 
-![](http://media.wizards.com/2015/events/ptfrf/rietzl_sperling_affinity.jpg)  
+![](https://i.ormos.uk/01/5f/015fe99af870f55e5a4eed346d8ec7e7a62c175f91fba32d92c9eadfbb3c2b97.jpg)\
 *Both Hall of Famer Paul Rietzl and Matthew Sperling sleeved up a unique take on Affinity this weekend.*
 
 "Zoo is very expected. And if Abzan tunes to beat Zoo, you just can't beat it," Rietzl said.
@@ -133,7 +133,7 @@ Each person I talked to agreed that in a diverse metagame. You want to be "as pr
 
 “Affinity is too explosive and too inconsistent," he continued. "\[Zoo was\] worse against Abzan, and that's the biggest deck you're trying to beat."
 
-![](http://media.wizards.com/2015/events/ptfrf/shenhar_burn.jpg)  
+![](https://i.ormos.uk/40/b2/40b25510cc7e38cf2d1e41686e9e3fd75d99eaf7336e94347703ccb3addf7e9d.jpg)\
 *It was little surprise to see Shahar Shenhar playing Burn, and for good reason.*
 
 He and Damo da Rosa settled on Burn because of how good the match-up was about Abzan. "It blanks all of their best cards and removal spells." Though Lee Shi Tian was openly ambivalent on Twitter concerning the deck, he conceded that it was "a good metagame call," and his team was having good success with it.

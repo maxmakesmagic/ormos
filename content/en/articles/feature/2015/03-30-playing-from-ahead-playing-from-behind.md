@@ -84,7 +84,7 @@ When you're behind, you need to give yourself every chance to steal a win. When 
 
 If you can come back to win one out of a hundred games that look hopeless, you'll be a better *Magic* player for it. If you allow one out of every hundred would-be wins to slip through your fingers, your chances of winning tournaments will plummet.
 
-![](http://media.wizards.com/2015/images/daily/cardart_MagesContest.jpg)
+![](https://i.ormos.uk/4e/03/4e0348e793e7a7fdbd00cc45654984d0fd2bc944a15b71b113debe1677626f8f.jpg)
 
 [Mages' Contest](https://web.archive.org/web/20150330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mages%27+Contest) | Art by [Bradley Williams](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Bradley+Williams%22%5d)
 
@@ -161,7 +161,7 @@ Losing hope when you're behind is a sure fire way to lose a game. Overconfidence
 
 My advice for playing from ahead is going to be the mirror image of my advice for playing from behind. However, that might not be quite as simple as it sounds.
 
-![](http://media.wizards.com/2015/images/daily/cardart_PresstheAdvantage.jpg)
+![](https://i.ormos.uk/04/f0/04f074602fe08f7aa18b21c0038680086f8ee26cd3391387567fdc5bea606dbb.jpg)
 
 [Press the Advantage](https://web.archive.org/web/20150330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Press+the+Advantage) | Art by [Marco Nelor](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Marco+Nelor%22%5d)
 
@@ -203,7 +203,7 @@ Sometimes, if I feel like being especially considerate about not slowrolling, I'
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_Refocus.jpg)
+![](https://i.ormos.uk/1e/64/1e64c571938adb6cc8109729350bc66098ed792839f452fe197b4e946b1913cf.jpg)
 
 [Refocus](https://web.archive.org/web/20150330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Refocus) | Art by [Kev Walker](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kev+Walker%22%5d)
 

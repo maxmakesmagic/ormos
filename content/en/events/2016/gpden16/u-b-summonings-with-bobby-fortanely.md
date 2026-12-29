@@ -65,7 +65,7 @@ U/B Summonings brews have been popping up at Standard Showdowns across the count
 
 “There are no main-deck cards in the entire format that answer [Metallurgic Summonings](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metallurgic+Summonings),” Fortanely points out, “and there are very few sideboard answers. Blue decks have countermagic, black and green decks have [Transgress the Mind](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transgress+the+Mind) and [Appetite for the Unnatural](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Appetite+for+the+Unnatural), but that’s about it.”
 
-![](http://media.wizards.com/2016/events/gpden16/gpDenver16_BobbyFortanely2.jpg)
+![](https://i.ormos.uk/99/ee/99ee448994a9cc0f80714070336db1727cd590fa6557c4f6f8160803ed082b0c.jpg)
 
 This makes the powerful enchantment a reliable finisher that can close games quickly, Fortanely says. His deck features three copies of Summonings and three copies of [Torrential Gearhulk](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk) – a versatile and potentially game-ending threat, but one that is sadly vulnerable to popular removal spells like [Stasis Snare](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis+Snare) and [Ruinous Path](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruinous+Path). Summonings is the star of this show, and the hulking creature is often simply a means to an end.
 
@@ -79,7 +79,7 @@ Fortanely and Nguyen also made some unconventional choices with their manabase. 
 
 Fortanely says he barely sideboards against Emrakul decks like B/G Delirium and [Aetherworks Marvel](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel), against which he feels strongly favored. “The deck is generally good against Emrakul, because they can’t do very much when they take your turn,” he says. “Any spell they cast will just give you more Construct tokens.”
 
-![](http://media.wizards.com/2016/events/gpden16/gpDenver16_BobbyFortanely.jpg)
+![](https://i.ormos.uk/11/a1/11a1083080eb1e905274fc434d40fcc5a0348d2fa59de8029a2de7013ad7a568.jpg)
 
 Aggro decks are a weak point for the deck, however, and Fortanely says his sideboard is built to combat Mardu Vehicles and W/U [Flash](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash). His sideboard includes three copies of [Contraband Kingpin](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contraband+Kingpin), which hasn’t seen much Constructed play this season, even in sideboards. Fortanely feels the card is particularly well-positioned against aggressive strategies, however – “there are very few proactive plays on turn two in this format,” he claims – and his plan is to force his opponents to overextend into [Flaying Tendrils](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flaying+Tendrils). He brings in about ten cards for each aggro match-up.
 

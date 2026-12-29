@@ -92,7 +92,7 @@ What *Shadows over Innistrad* cards are the competitors most excited about, what
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/MD20160331_Jonathan.jpg)
+![](https://i.ormos.uk/d3/e3/d3e3739e2d0bef2a7162225c60b8dd22e66f92bd27ab7c1614d28d234f4315c5.jpg)
 
 # Jonathan Anghelescu (JPA93)
 
@@ -140,7 +140,7 @@ Top 16 at GP New Jersey in 2014.
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/MD20160511_Sam_Black.jpg)
+![](https://i.ormos.uk/87/dc/87dc777be7a1f240c437f071ba425e80a19b278dcaf899d7f19c3a6c894d4bca.jpg)
 
 # Sam Black (Vicalis)
 
@@ -184,7 +184,7 @@ Two PT Top 8s, eleven GP Top 8s, the Team Worlds title for the US in 2008. I've 
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/MD20160331_Daniel.jpg)
+![](https://i.ormos.uk/b4/be/b4bed3ea03004f5535f5799aac8a176f2d0f3fc755c0737a4cfb8178ed3dc8d2.jpg)
 
 # Daniel Gräfensteiner (smother2)
 
@@ -228,7 +228,7 @@ One Pro Tour Top 8 and one Grand Prix win.
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/MD20160331_Alexander.jpg)
+![](https://i.ormos.uk/2f/55/2f556e91d558c368fd86b55948c755bbb922037a1a1e4b7fe7fdee23cc963db9.jpg)
 
 # Alexander Ivanov (BeReborn)
 
@@ -270,7 +270,7 @@ Sam Black.
 
 I don't have any good results in *Magic* yet.
 
-![](http://media.wizards.com/2016/images/daily/MD20160331_Magnus.jpg)
+![](https://i.ormos.uk/92/81/9281a8d68933a530461cdaa058ddcfc9b00298cadcf1f33b53d51bcab59775c6.jpg)
 
 # Defending Champion Magnus Lantto (Lantto)
 
@@ -312,7 +312,7 @@ Winner of last year's *Magic Online* Championship, 5th place at Worlds 2015, win
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/MD20160331_Niels.jpg)
+![](https://i.ormos.uk/2d/ef/2def27837efa6d684e01e438a021e643d24725fefcc3c66938c9ba267154451d.jpg)
 
 # Niels Noorlander (NielsieBoi)
 
@@ -356,7 +356,7 @@ Top 4 Worlds with the Dutch team, one Grand Prix Top 8, qualified for eight Pro 
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/MD20160331_Bernardo.jpg)
+![](https://i.ormos.uk/3d/2a/3d2a51be1eb7a2a9bb89f22317fb6635c171ed90d4872ddb6ab54cf3b63d4a0f.jpg)
 
 # Bernardo Santos (bernardoccsa)
 
@@ -408,7 +408,7 @@ I don't have a lot of other *Magic* accomplishments. I've qualified for Pro Tour
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/MD20160331_Sigrist.jpg)
+![](https://i.ormos.uk/d8/42/d842251b5fcd10b5d63f1074643a998386c56bf023e9409e831a4e118d63dd94.jpg)
 
 # Mike Sigrist (msigrist)
 
@@ -460,7 +460,7 @@ Two-time GP champion, two PT Top 8s, and 2014–2015 Player of the Year.
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/MD20160331_Spanier.jpg)
+![](https://i.ormos.uk/a0/3e/a03e21cffbb9d64853bb3519545efc3335965cf6980b78457fea99a6970ee5d0.jpg)
 
 # Joe Spanier (ExisFlame)
 
@@ -504,7 +504,7 @@ I have never chewed a piece of gum. Yes, really. Someone offered me a piece of g
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/MD20160331_Gerry.jpg)
+![](https://i.ormos.uk/42/18/4218a1ab9a647bade43fb5004a4d5384847daeb336b9d43bcb589dbe7715921b.jpg)
 
 # Gerry Thompson (Thage)
 
@@ -560,7 +560,7 @@ I am the only person to win both StarCityGames.com Opens in the same weekend. Th
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/MD20160331_Oliver.jpg)
+![](https://i.ormos.uk/6d/4f/6d4f3a0685963b9ce0b195ed330fb0536147aa6cb8a58a6e270f306d0c2a488d.jpg)
 
 # Oliver Tiu (tiutangclan)
 
@@ -612,7 +612,7 @@ Top 16 Pro Tour *Oath of the Gatewatch*, Top 8 Grand Prix Providence.
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/MD20160331_Peter.jpg)
+![](https://i.ormos.uk/1a/7a/1a7a9ab0d5817dbcb26a7ce522d0d2a1269f73c1cf5b2dfd8fef204e7129d623.jpg)
 
 # Peter Yeh (DeepFinesse)
 

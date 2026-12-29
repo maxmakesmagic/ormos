@@ -119,7 +119,7 @@ Lastly, the Mono-Red Aggro deck. A variant of the red-black strategies that stil
 
 Whelp, that's it. There wasn't any interesting archetype left out, right? Surely, if one of the best players in the world were showing up to the World Championship playing an off-kilter, unexpected take on the format, no one would miss it in the list...
 
-![](http://media.wizards.com/2018/events/2018wc/ken-drake.jpg)  
+![](https://i.ormos.uk/9d/c5/9dc531caaf46a0472c14efffd3bf9505ddf2519170bd0a8714d7d54acfe0649c.jpg)\
 *Ken Yukuhiro sees your Triple R and counters with Triple U.*
 
 Perhaps we'll have to take a more fine-toothed comb to this archetype list again later.

@@ -58,7 +58,7 @@ It's also a great time to goof around, enjoy each other's company and have a hel
 
 # #5: Unsung Heroes
 
-![](http://media.wizards.com/2015/events/gpbej15/IshumuraIkawaTakimura.jpg)  
+![](https://i.ormos.uk/8f/92/8f927067cd5af3e7092b62d4c59ccc254965efd6f76d6f96f76fbb05cf102a3e.jpg)\
 *Shintaro Ishimura, Kazuyuki Takimura, and Yoshihiko Ikawa*
 
 All three players have made it through to the Sunday stage at the Pro Tour (each have exactly one, as a matter of fact), one of the very few teams in the entire tournament to have this statistic.
@@ -71,7 +71,7 @@ Most notably, Kazuyuki Takimura's the guy to watch out for, considering that he 
 
 # #4: Why So Serious?
 
-![](http://media.wizards.com/2015/events/gpbej15/KatoYasookaKakumae.jpg)  
+![](https://i.ormos.uk/b2/45/b245012e2cf13aab78612c46f29d625c51f212a46e3776e9ae2e5e47beed7acc.jpg)\
 *Kato Kazuki, Shota Yasooka, and Teruya Kakumae*
 
 Both Kato Kazuki and last season's Grand Prix Master frontrunner Teruya Kakumae have each won two Grand Prix, while Shota Yasooka has only won one.
@@ -84,7 +84,7 @@ One thing's for sure though. Judging from their mean looks and death stares, the
 
 # #3: Kamehameha!
 
-![](http://media.wizards.com/2015/events/gpbej15/SaitoTsumuraTakahashi3.jpg)  
+![](https://i.ormos.uk/2b/ba/2bba0c4678dd34ef544a6b8fde769ad0608dc5e59eb42f740d309c0c960ee3ff.jpg)\
 *Tomoharu Saito, Kenji Tsumuran, and Yuta Takahashi*
 
 It's a Dragon Ball reference, but is anyone familiar with Goku's signature energy attack, the Kamehameha?
@@ -99,7 +99,7 @@ They're fully aware that they've already begun to play for the Top 8. At 11, the
 
 # #2: That Smile!
 
-![](http://media.wizards.com/2015/events/gpbej15/KajiJuzaNakamura.jpg)  
+![](https://i.ormos.uk/50/68/5068c200a459ab18e6fbaa4fc31e58252717ecf5ed7cd61625448b287a3cd17f.jpg)\
 *Tomohiro Kaji, Martin Jůza, and Shuhei Nakamura*
 
 Probably the most prolific team this weekend in terms of *Magic* achievements, they're also on a mission codenamed: **[Operation Kaji](/en/events/2015/gpbej15/operation-kaji)**). Ten Pro Tour Top 8s and over 50 Grand Prix Top 8s are not the coolest thing about the trio. An additional reason why they're second on this list is because of the bonus points for Kaji's cheeky smile!
@@ -108,7 +108,7 @@ Probably the most prolific team this weekend in terms of *Magic* achievements, t
 
 # #1: Lighting It Up
 
-![](http://media.wizards.com/2015/events/gpbej15/WatanabeMiharaIchikawa.jpg)  
+![](https://i.ormos.uk/9a/ba/9ababe29de20fa144b5efd9fe40ba9448f417be9454be8f6829792c7a74d84b5.jpg)\
 *Yuuya Watanabe, Makihito Mihara, and Yuuki Ichikawa*
 
 As many combined Pro Tour Top 8s as the previous team, but "only" two-thirds as many Grand Prix Top 8s. Then again, in a contest comparing Grand Prix Top 8s, you'll likely lose against Martin Jůza and Shuhei Nakamura, even if you have Yuuya Watanabe on your team.

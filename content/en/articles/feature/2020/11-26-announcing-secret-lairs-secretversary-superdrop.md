@@ -85,7 +85,7 @@ Can you believe it? A whole year of *Secret Lair* is in the books. We've had kit
 
 Join us **November 30 to December 14** for our Secretversary Superdrop!
 
-![Secretversary](https://media.wizards.com/2020/images/daily/T656hbcF7U.png)
+![Secretversary](https://i.ormos.uk/88/8b/888b44087e4c44442c9c9f1ad357da74f6d2c56498840b86150e7a5d23d4a3aa.png)
 
 We tried lots of new things throughout this year, but to celebrate our first anniversary, we're pulling out all the stops for something brand new we think you'll really enjoy!
 
@@ -95,7 +95,7 @@ Now, let's dive into these brand-new drops!
 
 # *A Box of Rocks*
 
-![A Box of Rocks](https://media.wizards.com/2020/images/daily/nBI1DbBbdi.png)
+![A Box of Rocks](https://i.ormos.uk/53/10/53107d71aefe1185ca70559db9fca9890341fee035620810a4a5151b4788fb61.png)
 
 ![](https://media.wizards.com/2020/images/daily/ZhqC1u4KBu.png)![](https://media.wizards.com/2020/images/daily/MjsWywhu22.png)![](https://media.wizards.com/2020/images/daily/EmY72fdpWb.png)
 
@@ -122,7 +122,7 @@ Mana rocks are the foundation (see what we did there?) of many games of *Magic*,
 
 # *Artist Series: Seb McKinnon*
 
-![Artist Series: Seb McKinnon](https://media.wizards.com/2020/images/daily/KLFRLzTwVd.png)
+![Artist Series: Seb McKinnon](https://i.ormos.uk/58/fa/58fabfe703989a77553d16a24ec2209cde5703ac56d6e1a8f3cc199baadb0911.png)
 
 ![](https://media.wizards.com/2020/images/daily/cKvemGI4Zt.png)![](https://media.wizards.com/2020/images/daily/aKAVu8wx1K.png)
 
@@ -149,7 +149,7 @@ Welcome to the first of (hopefully many!) *Secret Lair*'s Artist Series drops wh
 
 # *Happy Little Gathering*
 
-![Happy Little Gathering](https://media.wizards.com/2020/images/daily/gUz2fBhbbs.png)
+![Happy Little Gathering](https://i.ormos.uk/13/1c/131cdecbd2a14e855ebdf085b1bc9398a7a009d2935a700ae45609f7caef07dc.png)
 
 ![](https://media.wizards.com/2020/images/daily/yaDDnEayJ2.png)![](https://media.wizards.com/2020/images/daily/CCWc3WHr8q.png)![](https://media.wizards.com/2020/images/daily/eBSZmJKNIm.png)
 
@@ -183,7 +183,7 @@ This is a real special treat we have today. This drop includes ten different bas
 
 # *Party Hard, Shred Harder*
 
-![Party Hard, Shred Harder](https://media.wizards.com/2020/images/daily/zAoBnBxEe3.png)
+![Party Hard, Shred Harder](https://i.ormos.uk/81/0b/810b7a4cc1611129384a2c7f4cc8b396f9c6456b97fd669971c9910b2eb4142c.png)
 
 ![](https://media.wizards.com/2020/images/daily/zHqIWZpkDh.png)![](https://media.wizards.com/2020/images/daily/SSvWGX9151.png)![](https://media.wizards.com/2020/images/daily/ZUPPNodC0A.png)
 
@@ -207,7 +207,7 @@ Here it is: the heaviest, crushingest, most brutal *Secret Lair* drop of all tim
 
 # *We Hope You Like Squirrels*
 
-![We Hope You Like Squirrels](https://media.wizards.com/2020/images/daily/5B0aVOFv42.png)
+![We Hope You Like Squirrels](https://i.ormos.uk/ac/ca/accab1bd94ab1055e8ca6f0d16eb6283785175f6c6fe61d39aa3f7033a9a0d8e.png)
 
 ![](https://media.wizards.com/2020/images/daily/Upa1ZyVvS9.png)![](https://media.wizards.com/2020/images/daily/ZyfEfofrC5.png)![](https://media.wizards.com/2020/images/daily/BPxYx0M0xZ.png)
 
@@ -275,7 +275,7 @@ And finally, if you don't want to miss a second of this Secretversary celebratio
 
 ## *The Bundle Bundle*
 
-![The Bundle Bundle](https://media.wizards.com/2020/images/daily/F7i3vd3rhd.png)
+![The Bundle Bundle](https://i.ormos.uk/34/42/3442144b1841697942c33dad73c49773522ef2641fd38769e325a675b4dfd385.png)
 
 **Contents**:
 
@@ -303,7 +303,7 @@ That's right, this Secretversary party ain't just cards! We've partnered with ou
 
 **Playmats from Ultra PRO**
 
-![Damnation Playmat](https://media.wizards.com/2020/images/daily/yK76EoXCh5.jpg)
+![Damnation Playmat](https://i.ormos.uk/e5/d3/e5d3a3107ddbcde00644ed958740e91aba4897c3724d80d0388604ad0a089fab.jpg)
 
 Ultra PRO will have four playmat options using the art from Caramelaw's Chromatic Lantern, Seb McKinnon's Damnation, Rudy Siswanto's Squirrel Mob, and Robbie Trevino's Thraximundar. Head over to [shop.ultraPRO.com](https://shop.ultrapro.com/) to grab yours before it's too late!
 
@@ -311,7 +311,7 @@ Ultra PRO will have four playmat options using the art from Caramelaw's Chromati
 
 **Apparel from Design By Humans**
 
-![Apparel from Design By Humans](https://media.wizards.com/2020/images/daily/E4E0ZCMkkD.png)
+![Apparel from Design By Humans](https://i.ormos.uk/fc/11/fc11e58496fc2c3d365bba093690f29b7900f4ee436e9b5ace7e0843abdbeafb.png)
 
 Design By Humans will offer apparel showcasing five pieces of art from Secretversary drops: Caramelaw's Chromatic Lantern, Seb McKinnon's Damnation, Mab Graves's Gilded Lotus, Rudy Siswanto's Squirrel Mob, and Robbie Trevino's Thraximundar. Check out those items—and all the other great *Magic* apparel—at [designbyhumans.com](https://www.designbyhumans.com/shop/?q=Magic+The+Gathering)!
 

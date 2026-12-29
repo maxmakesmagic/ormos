@@ -218,13 +218,13 @@ Melissa DeTora
 
 A couple weeks ago, we moved to different corner of the third floor, closer to the windows. We got new cubicles and new tables, and each team was allocated its own section. Play Design used to have to be careful not to disturb other teams when we playtested, but now we can joke and dagger and discuss matchups in our own space. Facilities even dug up some oversized playmats.
 
-![Play Design feature matches can get boisterous.](https://media.wizards.com/2017/images/daily/PD20171103_match.jpg)
+![Play Design feature matches can get boisterous.](https://i.ormos.uk/ac/9d/ac9d41fc1cbc2c2eae59757cbe97cba42063675a5b4389a86903b60baec1c444.jpg)
 
 *Play Design feature matches can get boisterous.*
 
 We also got some sweet new couches and the nicest land boxes I've ever seen.
 
-![Note the casual Dragons in the background.](https://media.wizards.com/2017/images/daily/PD20171103_sofas.jpg)
+![Note the casual Dragons in the background.](https://i.ormos.uk/77/80/77807743c83f7e2d1906dea5dd9d748b454de4265347426c32d847b6807b03fd.png)
 
 *Note the casual Dragons in the background.*
 
@@ -232,7 +232,7 @@ However, the most exciting part of the move isn't the playmats or the sofas. It 
 
 Andrew Brown and Bryan Hawley made a bet to see who could grow the tallest plant in six months. The whole team went to a hardware store to help them pick out plants last week, and they'll compare heights come May 1. Bryan's plant is on the left in the picture below, and Andrew's is on the right.
 
-![The runners](https://media.wizards.com/2017/images/daily/PD20171103_plants.jpg)
+![The runners](https://i.ormos.uk/33/ba/33ba7de993cbf9f114c55354fe5cf36f90987c4b6e91666e5bc1f2c124a4bc8c.jpg)
 
 *The runners*
 

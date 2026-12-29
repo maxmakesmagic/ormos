@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/teamlogos/hotsauce_games.jpg)
+![](https://i.ormos.uk/5e/2d/5e2d534910d176da140c852456277994e9b09ef0d24cdc56ffd3b194967e3e6a.jpg)
 
 The Illinois-based stores pro team features a familiar line-up of Midwest players as they join up with some veterans from coast to coast in this seasons Team Series.
 

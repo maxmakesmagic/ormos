@@ -326,4 +326,4 @@ Until then, may you have a chance to look back at your own last year to see how 
 
 * * *
 
-![](https://i.ormos.uk/bf/d6/bfd6b8f0bde6c031232d964e16cb86035f8c846b3129aa428127ca3c2074d217.jpg)[![](http://media.wizards.com/images/magic/daily/footers/MDDIvsG_ArticleFooterBanner_Button_Active.jpg)](https://web.archive.org/web/20131203000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/izzetvsgolgari/productinfo)
+![](https://i.ormos.uk/bf/d6/bfd6b8f0bde6c031232d964e16cb86035f8c846b3129aa428127ca3c2074d217.jpg)[![](https://i.ormos.uk/41/2d/412d7d471122e8ac45538156f3eae6e575bcb7886d2fc1c8a966be436aef34c5.jpg)](https://web.archive.org/web/20131203000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/izzetvsgolgari/productinfo)

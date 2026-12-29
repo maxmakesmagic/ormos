@@ -60,7 +60,7 @@ Things started off slowly. Siow was first on the board with a morph. Magalhaes t
 
 Draconic Roar took care of the face-down [Den Protector](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) before it could escort another Rhino to the party. [Foul-Tongue Invocation](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foul-Tongue+Invocation) completed the sweep of Siow's board. He replaced it with a rather anemic [Courser of Kruphix](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) while Magalhaes sent [Stormbreath Dragon](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) overhead. Siow's sixth mana let him enlist Elspeth's help and she went to one loyalty to get rid of the Dragon.
 
-![](http://media.wizards.com/2015/events/gpsao15/Finals---Magalhaes.jpg)
+![](https://i.ormos.uk/ac/b8/acb86547e390d32c7bde6f06b033b9c2e50d1d7198880153b64ed755221ea267.jpg)
 
 Magalhaes wasn't out of gas yet. An end-of-turn [Murderous Cut](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut) (at a full discount) took care of the Courser, and then a second Stormbreath hit play and sent Elspeth packing. Siow had yet another removal spell for this dragon, but the bad news was that it was joined by a dashing Kolaghan, Storm's Fury. [Abzan Charm](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) caught it a turn later, but Magalhaes got it back with Haven of the Spirit Dragon, and finally Siow was forced to admit that that was enough dragons.
 
@@ -74,7 +74,7 @@ They played two lands apiece.
 
 “Moment of truth…” murmured Siow.
 
-![](http://media.wizards.com/2015/events/gpsao15/Finals---Siow.jpg)
+![](https://i.ormos.uk/c8/ef/c8eff200b59cbd4501727ef3e0add3f9648e71007569bef1d13b891e353e263d.jpg)
 
 Magalhaes peeled [Thoughtseize](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize). Not ideal, but far from the worst. He caught Elspeth and left Siow with a dismal hand of [Hero's Downfall](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) and [Dromoka's Command](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command). Siow drew a brick and passed. Magalhaes slid his card up… another miss.
 

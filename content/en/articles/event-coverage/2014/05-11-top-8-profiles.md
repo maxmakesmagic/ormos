@@ -71,7 +71,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/images/daily/events/gpmin14/t8laehn.jpg)
+![](https://i.ormos.uk/ca/75/ca753e84d5289fd96a1ebe68f242adc018007090bac0659f6813097b79bc1b5f.jpg)
 
 ### Taylor Laehn
 

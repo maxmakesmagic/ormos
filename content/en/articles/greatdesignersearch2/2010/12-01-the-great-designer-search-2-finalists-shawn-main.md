@@ -71,7 +71,7 @@ archive_source:
   sha256: 5bde0b6f22b46cd6d1e0640c7c12aa2a93637354cf347995712fa6b1d4f6ab4d
 render_recovery: []
 ---
-![](http://media.wizards.com/images/magic/daily/features/GDS2_shawnMainSmall.jpg)
+![](https://i.ormos.uk/a5/f6/a5f6b0b329f1f77343080edb6cf3e2728d2d74f6f47cc847e583a1f591a0e7d8.jpg)
 
 ### Shawn Main
 

@@ -77,7 +77,7 @@ In other words, you can create a new "version" of *Magic* just by including diff
 
 If you want to have a new experience in *Magic*, you need not create in-depth variant rules. Careful selection of cards and altering the parameters of the game let you build formats that are accessible and fun. We'll talk about what goes into format creation and look at some examples.
 
-![](http://media.wizards.com/2016/images/daily/cardart_MIR_Promise-of-Power.jpg)
+![](https://i.ormos.uk/36/02/360261335c784641fca9dfd3edf7b5d15ca23b191b6885b8a53b7e53c334f463.jpg)
 
 [Promise of Power](https://web.archive.org/web/20160217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Promise+of+Power) | Art by [Kev Walker](https://web.archive.org/web/20160217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kev+Walker%22%5d)
 
@@ -105,7 +105,7 @@ Casual formats emphasize creativity and expression. Casual formats allow as many
 
 The commander we mentioned earlier might seem like an added element, but it extends something that exists in *Magic*—a creature. The commander is a creature given more "screen time" and extra rules interactions. *Archenemy*'s Scheme cards or *Planechase*'s Plane cards and planar die are great examples of added elements. These elements only exist in their format. This is the blessing and curse of added elements; you add novelty to your format but also add gameplay objects or rules with little ability to enter other formats. Added elements tend not to be portable, but they allow you to create unique formats and experiences.
 
-![](http://media.wizards.com/2016/images/daily/cardart_ROE_Sea-Gate-Oracle.jpg)
+![](https://i.ormos.uk/24/32/243283756a71ef188be22ddf54f4a1f54dfaa9dd62160f30dc05fb5573ae65bd.jpg)
 
 [Sea Gate Oracle](https://web.archive.org/web/20160217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sea+Gate+Oracle) | Art by [Daniel Ljunggren](https://web.archive.org/web/20160217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daniel+Ljunggren%22%5d)
 
@@ -135,7 +135,7 @@ So we understand a lot more about what defines a format, and we have a view into
 
 **Rinse, repeat.** You'll keep repeating the process of playtesting and tweaking your rules over and over. The best part about making games and formats is that you're never finished. Each format we've discussed still needs regular care and attention. Yours will too.
 
-![](http://media.wizards.com/2016/images/daily/cardard_RAV_Compulsive-Research.jpg)
+![](https://i.ormos.uk/a0/d7/a0d74248693eaec6557a51ddc7fe715d0ef975c0ad750294591b3da60d12d767.jpg)
 
 [Compulsive Research](https://web.archive.org/web/20160217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsive+Research) | Art by [Michael Sutfin](https://web.archive.org/web/20160217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Michael+Sutfin%22%5d)
 
@@ -153,6 +153,6 @@ Further defining the format, I wanted a wizard duel but with more variance, so I
 
 Playtesting is showing the game to be fun, but I am always looking for more and more decklists and play reports so it can evolve. The rules for Sorcerer can be found [here](http://brooligans.tumblr.com/post/139205779514/sorcerer-v05-rules-and-decklist). I hope it provides inspiration for you as you build your own *Magic* formats.
 
-![](http://media.wizards.com/2016/images/daily/cardart_RTR_Epic-Experiment.jpg)
+![](https://i.ormos.uk/c4/89/c4893e73203421c69071aed652ee9264a5cd8b0f3bcddf7cf581d72224fdc235.jpg)
 
 [Epic Experiment](https://web.archive.org/web/20160217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Epic+Experiment) | Art by [Dan Scott](https://web.archive.org/web/20160217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dan+Scott%22%5d)

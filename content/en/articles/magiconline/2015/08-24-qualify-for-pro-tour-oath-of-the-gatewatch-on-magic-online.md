@@ -71,7 +71,7 @@ The *Magic: The Gathering* Pro Tour is a tournament series where legends are bor
 
 Learn more about the Pro Tour [here](https://web.archive.org/web/20150824000000/http://magic.wizards.com/en/content/pro-tour-magic-event-types-events).
 
-![](http://media.wizards.com/2015/mtgo/8-24-2015_img1.png)
+![](https://i.ormos.uk/ea/fc/eafcb9e1c07e25c07c28c348f402f47970f97797d6cc4681f7c750a123c35d58.png)
 
 [Pyromancer's Goggles](https://web.archive.org/web/20150824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer%27s+Goggles) | Art by [James Paick](https://web.archive.org/web/20150824000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22James%20Paick%22%5D)
 

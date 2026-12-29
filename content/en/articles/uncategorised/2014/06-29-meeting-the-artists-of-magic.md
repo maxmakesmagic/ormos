@@ -62,7 +62,7 @@ render_recovery: []
 ---
 Allen Sun had traveled to Grand Prix D.C. for one reason: To play *Theros* Block Sealed Deck.
 
-![](http://media.wizards.com/2014/events/gpdc14/sun.jpg)
+![](https://i.ormos.uk/8f/ad/8faddefc2ee301dadc49bd8afe3f155f2f51d75e905449b4ad2e18cdc9f46027.jpg)
 
 *Allen Sun came as a VIP but left with much more than he bargained for.* 
 

@@ -71,7 +71,7 @@ Tools like these are critical to improving your play, because they bridge the ga
 
 If you're having a heated debate with your draft group about why a card isn't as good as they think it is, you can use these tools to show on paper where you are coming from.
 
-![](http://media.wizards.com/2015/images/daily/cardart_GoblinDiplomats.jpg)  
+![](https://i.ormos.uk/87/9f/879f950ed952a2c97a934109d7c232d8d7242828601c16f1b55210800905cb69.jpg)\
 [Goblin Diplomats](https://web.archive.org/web/20150617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Diplomats) | Art by [Izzy](https://web.archive.org/web/20150617000000/http://gatherer.wizards.com/Pages/Advanced.aspx?action=advanced&artist=+%5B%22Izzy%22%5D&output=spoiler&method=visual)
 
 Once you start implementing this way of thinking, it becomes second nature.
@@ -92,7 +92,7 @@ No, the point of the test is to help set your expectation on what may appear in 
 
 If you want to take it a step further, you can also go for the ultra-euro French Vanilla Test! So trendy.
 
-![](http://media.wizards.com/2015/images/daily/LI20150617_UltraTrendy.png)
+![](https://i.ormos.uk/2e/5b/2e5b55e9808415ee1fb51c06a7b6741e3bd919089360087d018f083298e4d82f.png)
 
 It's actually just a slightly more advanced Vanilla test, which incorporates common abilities like flying, trample, or first strike. Where a 2/2 for 2U wouldn't pass the, um, vanilla Vanilla Test, a 2/2 with flying for 2U would. Because we see cards like this so often in Limited, it's a reasonable shortcut to just include the flying part in the test.
 
@@ -176,7 +176,7 @@ Additionally, sometimes people just cast a bunch of cards that you get to see, w
 
 Remember: Just because *you* know you are dead doesn't mean that they do. Even if they *show* you that they have the card to beat you, make sure you make them cast it.
 
-![](http://media.wizards.com/2015/images/daily/cardart_XathridNecromancer.jpg)
+![](https://i.ormos.uk/65/dd/65dda5db8675e5350546b62b7edc3275ad79ac32974f8d74056f66828f8ba43a.jpg)
 
 [Xathrid Necromancer](https://web.archive.org/web/20150617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xathrid+Necromancer) | Art by [Maciej Kuciara](https://web.archive.org/web/20150617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Maciej+Kuciara%22%5D)
 

@@ -56,11 +56,11 @@ GP Santiago has featured amazing cosplay, year on year, and 2016 is no exception
 
 **[Chandra, Torch of Defiance](https://web.archive.org/web/20161030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Torch+of+Defiance) & [Saheeli Rai](https://web.archive.org/web/20161030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saheeli+Rai) ([Claudia Sepulveda](https://www.facebook.com/claudita0xd))**
 
-![](http://media.wizards.com/2016/events/gpsan16/GPC_Chandra4.jpg)
+![](https://i.ormos.uk/d6/d7/d6d7f5329059bf5a588acaf4d37a871dd25a8c2bfe54c783e52348b1fbe30c0c.jpg)
 
-![](http://media.wizards.com/2016/events/gpsan16/GPC_Chandra5.jpg)
+![](https://i.ormos.uk/a7/f7/a7f7ff901111ff6b810a4dcb8fe1e6c5236d75a1ef55d9288a4df94145f4a868.jpg)
 
-![](http://media.wizards.com/2016/events/gpsan16/GPC_Saheeli_Rai.jpg)
+![](https://i.ormos.uk/c2/f6/c2f688bdc8c9c4f593220b29e7bddbc2cb404d4fe2a463c91137c9adb55f25c6.jpg)
 
 “I've been cosplaying now for three years. I enjoy the craft and process of creating the costume, I enjoy playing the character, and I especially enjoy sharing with the community. I've always liked card games, I played back in high school. What draws me to Magic is the lore. I've read up about it, and I like the power of bringing the characters to life from a picture.”
 
@@ -70,13 +70,13 @@ GP Santiago has featured amazing cosplay, year on year, and 2016 is no exception
 
 **[Archangel Avacyn](https://web.archive.org/web/20161030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn)/[Avacyn, the Purifier](https://web.archive.org/web/20161030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%2C+the+Purifier) & [Nahiri, the Harbinger](https://web.archive.org/web/20161030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nahiri%2C+the+Harbinger) ([Fauna](https://www.facebook.com/faunacosplay))**
 
-![](http://media.wizards.com/2016/events/gpsan16/GPC_Avacyn1.jpg)
+![](https://i.ormos.uk/81/d6/81d6ced9b3584c183411f260ce416f5ac041303bcbd8d8ea3de913f5b7712f96.jpg)
 
-![](http://media.wizards.com/2016/events/gpsan16/GPC_Avacyn2.jpg)
+![](https://i.ormos.uk/84/ea/84ea21bdcb944ba32b991b30c52ea99828dfab7977f23c8485f38a0ff6cfb953.jpg)
 
-![](http://media.wizards.com/2016/events/gpsan16/GPC_Nahiri3.jpg)
+![](https://i.ormos.uk/4c/eb/4ceb5829e3e93c2185a280a0c5518a5965aae3a9626fe6598a34e4535f38dce5.jpg)
 
-![](http://media.wizards.com/2016/events/gpsan16/GPC_Nahiri5.jpg)
+![](https://i.ormos.uk/b1/5b/b15b511c0fd1a468c52811c70d4b52ccd85fc45ade28068e6b8d6fd575764542.jpg)
 
 “I've been doing cosplay for four or five years, but I've been doing fashion design, leather goods, and other artisan work for 15 years. I've been cosplaying Magic now for three years. I cosplay Magic as I think it is so much more than just a card game. The artwork is amazing, the design, the art direction is so beautiful.”
 

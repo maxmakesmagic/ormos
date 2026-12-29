@@ -63,7 +63,7 @@ After ten rounds of competition only one player remained with a perfect record, 
 
 The deck plays very much like a traditional control deck, relying on a wealth of efficient, flexible answers backed by the raw power of [Dig Through Time](https://web.archive.org/web/20151025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) and [Jace, Vryn's Prodigy](https://web.archive.org/web/20151025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy). It gets countermagic from [Clash of Wills](https://web.archive.org/web/20151025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clash+of+Wills) and [Ojutai's Command](https://web.archive.org/web/20151025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ojutai%27s+Command), and ever plays the format's new wrath, [Planar Outburst](https://web.archive.org/web/20151025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Outburst). Winning is an afterthought. I asked Duke how he settled on this deck and how his tournament has gone so far.
 
-![](http://media.wizards.com/2015/events/gpqc15/gpqc15_duke-esper.jpg)  
+![](https://i.ormos.uk/0e/fa/0efa35e57145f1b78eec0d0367fa3b7d9629c306bd2d1c96f285a2562d5567fe.jpg)\
 *Reid Duke*
 
 “This was my deck for the Pro Tour. I was the only one on the team to play it – everyone else was on Dark Jeskai.” Why deviate from the team plan? “This was a unique experience for me in a new format, in that this was basically the first deck I built during testing. It felt consistent and powerful, and it suited my play style.”

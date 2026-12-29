@@ -102,7 +102,7 @@ In the end Boussad's hand ended up so full of removal that he had to discard to 
 
 Boussad played out the game with patience and even got to resolve a [Thoughtseize](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) or two, but it left Vieren with a handful of removal and card drawing spells that allowed him to eventually finishing the game with [Pearl Lake Ancient](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pearl+Lake+Ancient).
 
-![](http://media.wizards.com/2015/events/gppra15/gppra15_finals_vieren.jpg)  
+![](https://i.ormos.uk/89/68/8968884890746508ecea841f90eb5e6667677fb574aa5343d2160d4487837b5b.jpg)\
 *Peter Vieren*
 
 “I drew a lot of removal after my first few threats, so I couldn't really get anywhere in the game,” Boussad explained before reaching for his sideboard.
@@ -153,7 +153,7 @@ Boussad was now faced with the dilemma of adding more to his board and being blo
 
 [Thoughtseize](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) for Vieren's final [Negate](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) followed but [Kolaghan's Command](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kolaghan%27s+Command) did the last point of damage, and Boussad was not yet out of his chance at the title.
 
-![](http://media.wizards.com/2015/events/gppra15/gppra15_finals_boussaud.jpg)  
+![](https://i.ormos.uk/de/b2/deb2efc94c1ebf2cd6d3fd049cb760c420aecc8fd52e1a7827a06d9da6488009.jpg)\
 *Eliott Boussaud*
 
 “If you're hoping for a quick game, you might be disappointed,” Vieren told the spectators as the players shook hands before the beginning of the last and final game.

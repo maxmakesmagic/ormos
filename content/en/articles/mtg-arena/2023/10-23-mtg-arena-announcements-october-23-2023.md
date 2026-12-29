@@ -88,7 +88,7 @@ render_recovery:
 
 The countdown to the release of *The Lost Caverns of Ixalan* on *MTG Arena* has begun!
 
-![The Lost Caverns of Ixalan logo text](https://media.wizards.com/2023/images/daily/logo_lci.png) 
+![The Lost Caverns of Ixalan logo text](https://i.ormos.uk/a2/7e/a27e4d911b968364c0c953674c5dc0fb675e91865c8d07aba511b5b7eb018418.png)
 
 ## Join Us for *The Lost Caverns of Ixalan* Debut
 
@@ -100,7 +100,7 @@ We'll be talking about the new set, showing a hoard of new cards, discussing mec
 
 ## *The Lost Caverns of Ixalan* Preorders Begin Tomorrow!
 
-![The Lost Caverns of Ixalan Debut starts at 9 a.m. PT on Twitch and YouTube Magic channels](https://media.wizards.com/2023/images/daily/lci_debut.jpg) 
+![The Lost Caverns of Ixalan Debut starts at 9 a.m. PT on Twitch and YouTube Magic channels](https://i.ormos.uk/9f/8e/9f8e551f49069c4441da2ee15d8f1c6ca34f2bd2872ac00e883cec8171bbf1e2.jpg)
 
 Preorders open tomorrow, October 23, following the update. Pick from three bundles that fit the way you play.
 
@@ -112,7 +112,7 @@ $49.99/€53.99
 
 *   The Sun's Brilliance sleeve
 
-![The Sun's Brilliance sleeve](https://media.wizards.com/2023/images/daily/sleeve_lci_suns_brilliance.png) 
+![The Sun's Brilliance sleeve](https://i.ormos.uk/2a/c5/2ac53af50c9c25be0239ce2839bb0e6bf0640a9ba937bde91c0a21d4ee8008d6.png)
 
 ***Available at release (November 14)**:* 
 
@@ -131,7 +131,7 @@ $24.99/€26.99
 
 *   Fanatic of Aclazotz sleeve
 
-![Fanatic of Aclazotz sleeve](https://media.wizards.com/2023/images/daily/sleeve_lci_fanatic_aclazotz.png) 
+![Fanatic of Aclazotz sleeve](https://i.ormos.uk/3a/fc/3afcbd02661ecd2f9b9e41725ed13ed0c7552ab11194c6e0bd1c87c04abd87bd.png)
 
 ***Available at release (November 14)**:* 
 
@@ -151,7 +151,7 @@ $14.99/€16.49
 
 *   Quintorius Kand sleeve
 
-![Quintorius Kand sleeve](https://media.wizards.com/2023/images/daily/sleeve_lci_quintorius_kand.png) 
+![Quintorius Kand sleeve](https://i.ormos.uk/d1/a6/d1a64cfc79acb36b89f659ab7f9bf4dbb7de4bbd025ecddc79927cb32e7fc155.png)
 
 ***Available at release (November 14)**:* 
 
@@ -185,11 +185,11 @@ If you're a *Magic* content creator interested in the Streamer Event, you may be
 
 As part of our ongoing efforts to unify card printings and card styles, we've made updates to our Preferred Printing feature as part of tomorrow's release. Card styles will appear alongside printings in the Preferred Printing menu, meaning all visualizations of a card are all found in the same place.
 
-![Screenshot showing the card Opt with several of its printings](https://media.wizards.com/2023/images/daily/preferred_printing_cards.jpg) 
+![Screenshot showing the card Opt with several of its printings](https://i.ormos.uk/67/3a/673a41e5d35f149a0e0569f2c34b9f5d845311ed5db23a85f4ef2c1eae81aa02.jpg)
 
 Not only does this make it easier to find the visualization you want, but it also means that you can finally favorite card styles themselves. Favoriting any visualization can be done the same way as before: by selecting the **favorite heart icon** on the printing or style you prefer.
 
-![Screenshot showing the selected heart icon to favorite a particular card visualization](https://media.wizards.com/2023/images/daily/preferred_printing_favorite.jpg) 
+![Screenshot showing the selected heart icon to favorite a particular card visualization](https://i.ormos.uk/a7/b0/a7b01741bfb09fb0dfbd6602ccfe7e86f5392215e2499821ab7482d244d8014a.jpg)
 
 Your decks will now default to the printing or style you've chosen. You can do this for any style in your collection!
 
@@ -203,11 +203,11 @@ Here are some additional notes about this feature:
 
 ## Arena Open *Wilds of Eldraine* Limited, October 28–29
 
-![Fight for your fairy-tale ending: Arena Open Wilds of Eldraine Limited October 28–29](https://media.wizards.com/2023/images/daily/arena_open_woe_oct28.jpg) 
+![Fight for your fairy-tale ending: Arena Open Wilds of Eldraine Limited October 28–29](https://i.ormos.uk/ff/31/ff31d559c08ffeecc0a15b62a8b7e3f472538686f1cdca8ad2e9e3d1989847b2.jpg)
 
 The [Arena Open returns October 28–29](https://web.archive.org/web/20231023000000/https://magic.wizards.com/news/mtg-arena/arena-open-wilds-of-eldraine-limited-october-28-29)! Compete on Day 1 in *Wilds of Eldraine* Sealed matches for your invitation to Day 2 events—and claim the Mak Fawa sleeve just for participating! 
 
-![Mak Fawa sleeve in MTG Arena](https://media.wizards.com/2023/images/daily/sleeve_mak_fawa.png)
+![Mak Fawa sleeve in MTG Arena](https://i.ormos.uk/c6/c4/c6c41b14db1091d9f023382472a19c2d0e68ab517a4171d9c8034ba6c809cd89.png)
 
 Entry Reward: Mak Fawa Sleeve
 
@@ -217,7 +217,7 @@ Perform well on Day 1, get your invitation, and return on Day 2 for the high-sta
 
 ## *Shadows over Innistrad Remastered* Fatal Flashback Returns
 
-![Always Watching card art by Chase Stone](https://media.wizards.com/2023/images/daily/event_sir_fatal_flashback.jpg) 
+![Always Watching card art by Chase Stone](https://i.ormos.uk/51/68/516871941b2219faa27f2095bccfc27f8705dc4128479a3e9d28438a71f01663.jpg)
 
 *Shadows over Innistrad Remastered* Limited events are open right now until November 1!
 
@@ -277,7 +277,7 @@ Unburial Rites
 
 ## Alchemy Ladder Deck Showcase
 
-![Play in the Alchemy Ladder Deck Showcase Midweek Magic event, October 24–26](https://media.wizards.com/2023/images/daily/mwm_alchemy_ladder_decks.jpg) 
+![Play in the Alchemy Ladder Deck Showcase Midweek Magic event, October 24–26](https://i.ormos.uk/26/7c/267c65c85ed6edf51e6f882cdc704c3de6184e071deccfd5833b72bad923196d.jpg)
 
 Take preconstructed Alchemy decks out for a spin in [this week's Midweek *Magic* event](/en/articles/announcements/2022/03-16-this-week-in-midweek-magic)! Running from Tuesday, October 24, at 2 p.m. PT, until Thursday, October 26, at 2 p.m. (UTC-7:00), select from five different competitive Alchemy decks and test them out on the Alchemy Ladder. Change decks as often as you want to find the one you like best!
 
@@ -488,7 +488,7 @@ Here are the five decks to try (select each to view):
 
 If you haven't visited the *MTG Arena* Store, be sure to stop by to see the new cosmetics from two of your favorite movies: *The Evil Dead* and *The Princess Bride*!
 
-![The Princess Bride sleeves in MTG Arena](https://media.wizards.com/2023/images/daily/cosmetics_princess_bride.jpg) ![The Evil Dead sleeves in MTG Arena](https://media.wizards.com/2023/images/daily/cosmetics_evil_dead.jpg) 
+![The Princess Bride sleeves in MTG Arena](https://i.ormos.uk/d6/0e/d60e49369350ce137c4e0b5269c0d345afab8fc5129c260736423c38daff142c.jpg) ![The Evil Dead sleeves in MTG Arena](https://i.ormos.uk/a1/70/a1705d296a557685a02aa0ec1b67f509ed089aa3f9998101f395f0d0ac20d8c3.jpg)
 
 * * *
 
@@ -575,9 +575,9 @@ The October 2023 Ranked Season begins September 30 at 12:05 p.m. PT and ends Oct
 *   Diamond Reward: 4 *Wilds of Eldraine* packs + 1,000 gold + Glass Casket card style + Bramble Familiar card style
 *   Mythic Reward: 5 *Wilds of Eldraine* packs + 1,000 gold + Glass Casket card style + Bramble Familiar card style
 
-![Glass Casket card style](https://media.wizards.com/2023/images/daily/cardstyle_woe_glass_casket.png) 
+![Glass Casket card style](https://i.ormos.uk/ac/32/ac325de47f1feff5c0c107c4ae7c397ceeb7550f754ea6548da2e53378f1dd6e.png)
 
-![Bramble Familiar card style](https://media.wizards.com/2023/images/daily/cardstyle_woe_bramble_familiar.png) 
+![Bramble Familiar card style](https://i.ormos.uk/a1/88/a188dfff167d28b6a24e2862285f9fcff5f7e8618f07605bbfa3788d08474006.png)
 
 * * *
 

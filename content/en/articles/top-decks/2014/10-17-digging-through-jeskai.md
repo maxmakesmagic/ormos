@@ -69,7 +69,7 @@ render_recovery:
 ---
 Now that we have the results from [Pro Tour *Khans of Tarkir*](/en/articles/event-coverage/undated/pro-tour-khans-of-tarkir-coverage-events), the new season of Standard is well and truly under way. There is always plenty of interesting information leading up to the Pro Tour, but the Pro Tour tends to introduce a bunch of new decks to the metagame, as well as going a long way toward refining the decks that were already known quantities. We also get our first glimpse at decks that will retain their value long-term, and part of the trick in doing well is picking those out from the decks that were only good in the short term (or perhaps not even then).
 
-![](http://media.wizards.com/2014/images/daily/cardart_digthroughtime.jpg)
+![](https://i.ormos.uk/46/56/46568dd390cb12201a9b9067788ce91a07c66a0de91fd1de6dbcacf47eee4c77.jpg)
 
 [Dig Through Time](https://web.archive.org/web/20141017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) | Art by [Ryan Yee](https://web.archive.org/web/20141017000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Ryan%20Yee%22%5D)
 
@@ -441,7 +441,7 @@ I get the idea behind this card, but I don't think it's right for what I expect 
 
 There are times where this is a huge blowout in the mirror, but there are also times where you need any proactive card to get the job done, and this doesn't help at all.
 
-![](http://media.wizards.com/2014/images/daily/cardart_flyingcranetechnique.jpg)
+![](https://i.ormos.uk/83/60/836014706612c20e96ce0ea0dae1c047c13b6b063408f34befa5fc5bb5bf3e59.jpg)
 
 [Flying Crane Technique](https://web.archive.org/web/20141017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flying+Crane+Technique) | Art by [Jack Wang](https://web.archive.org/web/20141017000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jack%20Wang%22%5D)
 

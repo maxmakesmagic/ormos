@@ -76,7 +76,7 @@ Kumena plunged into a nearby river and swam with the current. The power of the g
 
 The river widened. Ahead the water dropped away over the lip of a vast waterfall, and Kumena swam with the current until he stopped himself at an outcropping of gold. The ankle-deep water rushed past, and strange golden spires pierced the treetops of the valley before him.
 
-![Kumena, Tyrant of Orazca](https://media.wizards.com/2017/images/daily/c4rd4r7_xIs5RNNjXa.jpg)
+![Kumena, Tyrant of Orazca](https://i.ormos.uk/71/f0/71f09a04f27e46dd397f230541e4ad629ea53e2e00fdf3cbdf73bed666280a39.jpg)
 
 [Kumena, Tyrant of Orazca](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kumena%2C+Tyrant+of+Orazca) | Art by [Tyler Jacobson](https://web.archive.org/web/20180111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler+Jacobson%22%5d)
 
@@ -92,7 +92,7 @@ His heart raced and fins quivered. Who else had climbed this staircase in the la
 
 No, not why. He knew why. They built it for this moment, for him to climb. The stones beneath his feet rippled with power, but it was his own power reflecting back at him.
 
-![Hadana's Climb](https://media.wizards.com/2017/images/daily/c4rd4r7_nglLUdo2Nf.jpg)
+![Hadana's Climb](https://i.ormos.uk/78/f4/78f4e9d785dda369781938993663ea80955004175a9dd3a1b306eef70ac7a56a.jpg)
 
 [Hadana's Climb](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hadana%27s+Climb) | Art by [Titus Lunter](https://web.archive.org/web/20180111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Titus+Lunter%22%5d)
 
@@ -172,7 +172,7 @@ The city was hidden, but it was not fortified, and his rivals had no doubt alrea
 
 He flexed his fingers, and the city lurched upward, separating from the rock around it. The ground shook. Spires hidden for centuries reached upward through the jungle, and the little canyon behind the city yawned wider and farther, surrounding the city like a moat. Rivers plunged into it. Veins of gold beneath the earth ripped open—vast riches, not that Kumena cared. It was nothing but useless metal to him, just a part of the city's absurd bounty, for which he had no need or use.
 
-![Winged Temple of Orazca](https://media.wizards.com/2017/images/daily/c4rd4r7_RO12B9hvwy.jpg)
+![Winged Temple of Orazca](https://i.ormos.uk/37/5a/375a4581db74ffb4c8aae7051856a8d06febb5e35d86c824a77d26d6465bfcac.jpg)
 
 [Winged Temple of Orazca](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winged+Temple+of+Orazca) | Art by [Titus Lunter](https://web.archive.org/web/20180111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Titus+Lunter%22%5d)
 
@@ -182,7 +182,7 @@ They had all been racing for the golden city, but the race was over. The fight f
 
 Outside himself, around himself, bathed in golden light, Kumena began to laugh.
 
-![Kumena's Awakening](https://media.wizards.com/2017/images/daily/c4rd4r7_yUWpxBYaQJ.jpg)
+![Kumena's Awakening](https://i.ormos.uk/4a/3f/4a3f19c70546e508ccc50e4a25b3b9c9f40ffa7ed11aa71ca36e0719e9c61f33.jpg)
 
 [Kumena's Awakening](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kumena%27s+Awakening) | Art by [Zack Stella](https://web.archive.org/web/20180111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zack+Stella%22%5d)
 
@@ -218,7 +218,7 @@ She gripped his flesh with unnatural strength, and before Kumena could react, sh
 
 Kumena's eyes went wide, and as he fell through the window he saw Vona above him, grinning with manic malice.
 
-![Vona's Hunger](https://media.wizards.com/2017/images/daily/c4rd4r7_0vre3VEMH9.jpg)
+![Vona's Hunger](https://i.ormos.uk/72/a0/72a05f8807e89537ab2f7fee208e236b08c947b59193c317a24190d37dbec9d5.jpg)
 
 [Vona's Hunger](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vona%27s+Hunger) | Art by [Zack Stella](https://web.archive.org/web/20180111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zack+Stella%22%5d)
 
@@ -236,7 +236,7 @@ Vraska knew a serious injury could cause memory loss or make problem-solving dif
 
 She was nearly at the shore now. A sharp pain traversed her temples, and Vraska groaned. Another memory appeared in her mind—
 
-![Sea Gate Wreckage](https://media.wizards.com/2017/images/daily/cardart_OGW_Sea-Gate-Wreckage.jpg)
+![Sea Gate Wreckage](https://i.ormos.uk/c7/0a/c70a8cb9b6c8da74db25b98002c9bf7b70524942342348b1380538135140768c.jpg)
 
 [Sea Gate Wreckage](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sea+Gate+Wreckage) | Art by [Zack Stella](https://web.archive.org/web/20180111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zack+Stella%22%5d)
 
@@ -250,7 +250,7 @@ The image vanished as her feet touched the riverbed below. She yelled Jace's nam
 
 He was in agony.
 
-![Flood of Recollection](https://media.wizards.com/2017/images/daily/c4rd4r7_sfIuqdQD8a.jpg)
+![Flood of Recollection](https://i.ormos.uk/30/72/307281c3eca1e4b80043555757285041d27f7c80d6cf660a46649436107eb030.jpg)
 
 [Flood of Recollection](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flood+of+Recollection) | Art by [Magali Villeneuve](https://web.archive.org/web/20180111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Magali+Villeneuve%22%5d)
 
@@ -270,7 +270,7 @@ The mind mage shut his eyes and Vraska saw what spilled up and out of his memori
 
 The sound of the river vanished and the hot air of the jungle turned chill.
 
-![Art by Karl Kopinski](https://media.wizards.com/2017/images/daily/MBS_XTyDoWdicS.jpg)
+![Art by Karl Kopinski](https://i.ormos.uk/4c/6b/4c6b794046d68333378f264811d3220b80a6298f49ab10488fdad5e19f919e7e.jpg)
 
 Art by [Karl Kopinski](https://web.archive.org/web/20180111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karl+Kopinski%22%5d)
 
@@ -292,7 +292,7 @@ Vraska saw bright shimmering lights and felt a deep pain in her head once again.
 
 Vraska's sighed in relief. A familiar sight. Ravnica was before her once again.
 
-![Gruul Turf](https://media.wizards.com/2017/images/daily/cardart_GPT_Gruul-Turf.jpg)
+![Gruul Turf](https://i.ormos.uk/7f/00/7f00f80915f72bed4b5501962a5dbcd0c00a6f2045f2443b2f999b21f7a395c5.jpg)
 
 [Gruul Turf](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gruul+Turf) | Art by [John Avon](https://web.archive.org/web/20180111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22John+Avon%22%5d)
 
@@ -332,7 +332,7 @@ Vraska found herself in a small bedroom with bare walls and two chairs in front 
 
 Jace was seated in front of the fire, across from a woman in violet.
 
-![Art by Mathias Kollros](https://media.wizards.com/2017/images/daily/SOI_9juFlBMz5i.jpg)
+![Art by Mathias Kollros](https://i.ormos.uk/92/9e/929ea98031f10faadfde6cdde384b7442c5e53b01c3d724d4648b899dcf18697.jpg)
 
 Art by [Mathias Kollros](https://web.archive.org/web/20180111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mathias+Kollros%22%5d)
 
@@ -428,7 +428,7 @@ The woman topped up both of their glasses and lifted hers. "To new good old days
 
 To Vraska's relief, the illusion dissolved, and the riverbed returned.
 
-![Island](https://media.wizards.com/2017/images/daily/c4rd4r7_g9ULLIx8OI.jpg)
+![Island](https://i.ormos.uk/ab/d3/abd352e8959f65ffa4f7e26d81baad1d55a1458688be35509075f40dee6494a7.jpg)
 
 Island | Art by [Dimitar](https://web.archive.org/web/20180111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dimitar%22%5d)
 
@@ -444,7 +444,7 @@ Jace gasped in surprise, his eyes still blown out and blue with the flood of his
 
 —and a massive circular structure blinked into Vraska's view.
 
-![Mage Ring Network](https://media.wizards.com/2017/images/daily/cardart_ORI_Mage-Ring-Network.jpg)
+![Mage Ring Network](https://i.ormos.uk/e1/13/e113b8a8850bcddb34680f23c79d7fe6c71b55377c4ef5af3d0993686e6e564d.jpg)
 
 [Mage-Ring Network](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mage-Ring+Network) | Art by [Jung Park](https://web.archive.org/web/20180111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jung+Park%22%5d)
 
@@ -496,7 +496,7 @@ A flash of reality—the true Jace was on the ground, his hands in his hair and 
 
 Encompassing, overwhelming, dominating it all . . . was a sphinx.
 
-![Sphinx's Tutelage](https://media.wizards.com/2017/images/daily/cardart_ORI_Sphinxs-Tutelage.jpg)
+![Sphinx's Tutelage](https://i.ormos.uk/84/52/845296c2581e822d2f63aa20f5818bba64f5d742d682a746a0806c3560f54cfd.jpg)
 
 [Sphinx's Tutelage](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Tutelage) | Art by [Slawomir Maniak](https://web.archive.org/web/20180111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Slawomir+Maniak%22%5d)
 
@@ -510,7 +510,7 @@ She felt Jace's past rage roil in her chest. She saw how this mentor had betraye
 
 The sphinx stood on his hind legs, and Vraska felt it as they dove into each other's minds.
 
-![Clash of Wills](https://media.wizards.com/2017/images/daily/cardart_ORI_Clash-of-Wills.jpg)
+![Clash of Wills](https://i.ormos.uk/54/8f/548f2d59f69c7bc4c1acf9632327037ae0af3eb7b069ac50892f1f34aa1b5739.jpg)
 
 [Clash of Wills](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clash+of+Wills) | Art by [Yan Li](https://web.archive.org/web/20180111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Yan+Li%22%5d)
 
@@ -604,7 +604,7 @@ The golden walls and spires reached high above even the tallest trees of the jun
 
 She pulled out the compass, and sure enough, its light pointed an arrow-straight line toward the tower.
 
-![Metzali, Tower of Triumph](https://media.wizards.com/2017/images/daily/c4rd4r7_49QbFh09gx.jpg)
+![Metzali, Tower of Triumph](https://i.ormos.uk/35/fb/35fb280934b85d6124b7ac8bfde4cfeab4b33e6885c8e7d930ef24ff0a4d9309.jpg)
 
 [Metzali, Tower of Triumph](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metzali%2C+Tower+of+Triumph) | Art by [Victor Adame Minguez](https://web.archive.org/web/20180111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Victor+Adame+Minguez%22%5d)
 

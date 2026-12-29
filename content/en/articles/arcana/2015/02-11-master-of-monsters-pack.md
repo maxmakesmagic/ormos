@@ -65,7 +65,7 @@ If you play [*Magic 2015—Duels of the Planeswalkers*](https://web.archive.org/
 
 (And don't worry Xbox 360 and Xbox One players, yours are coming soon!)
 
-![](http://media.wizards.com/2015/images/daily/ARC20150211_cutout.jpg)
+![](https://i.ormos.uk/96/8a/968ad499e31b39ba292380b7847d3ffe6804adccf7e37e55b7c58e86c48601d5.jpg)
 
 So what is a Master of Monsters Pack? Glad you asked! Here's the information:
 

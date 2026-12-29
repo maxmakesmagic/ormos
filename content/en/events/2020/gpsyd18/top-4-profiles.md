@@ -56,7 +56,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsyd18/T4_gpsyd18_Venturi-Yau-Beaujard.jpg)  
+![](https://i.ormos.uk/84/99/849950060292c2019d062a628095b672d2ebcdd039a451fc0fd399a33ce4b85d.jpg)\
 *L-R: Benny Yau, Jonathan Venturi, and Mathieu Beaujard.*
 
 # 39 Points – Venturi/Yau/Beaujard
@@ -90,7 +90,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsyd18/T4_gpsyd18_Crasto-Rogers-Barlow.jpg)  
+![](https://i.ormos.uk/6f/a8/6fa89acd2af5dbd0aee57ecafd5190697d62dd21a73112bb3b5265e692fc2830.jpg)\
 *L-R: Dirk Crasto, Matt Rogers, and Nick Barlow.*
 
 # 34 Points – Crasto/Rogers/Barlow
@@ -124,7 +124,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsyd18/T4_gpsyd18_Estephan-Lewis-Jonns-Saunders.jpg)  
+![](https://i.ormos.uk/d2/0b/d20be4fe055a2d85afecdb4421ceb9e31c8318690fd910f78523073ffc6d1993.jpg)\
 *L-R: Lachlan Saunders, Ryan Lewis-Jonns, and Jessica Estephan.*
 
 # 33 Points – Estephan/Lewis-Jonns/Saunders
@@ -158,7 +158,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsyd18/T4_gpsyd18_ORourke-Golding-Frisch.jpg)  
+![](https://i.ormos.uk/f4/77/f477324566eafa9ae8c97c2223cfad6bf37486b4667ed8ee930d5490a15c863b.jpg)\
 *L-R: Aidan Frisch, James O'Rourke, and Jacob Golding.*
 
 # 33 Points – O'Rourke/Golding/Frisch

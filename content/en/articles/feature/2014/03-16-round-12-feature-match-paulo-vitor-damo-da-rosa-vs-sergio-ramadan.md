@@ -75,7 +75,7 @@ Ramadan led off quickly with [Fleecemane Lion](https://web.archive.org/web/20140
 
 The Verdict swept the board, but Ramadam did not miss a beat, end-stepping a [Boon Satyr](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Satyr) and knocking Damo da Rosa to 6. [Elvish Mystic](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) gave Ramadan another creature, and passed again with mana up. Damo da Rosa unleashed his second [Supreme Verdict](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict), and Ramadan replaced his creatures with a 2/2 vigilance token courtesy of [Selesnya Charm](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Charm). [Banisher Priest](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banisher+Priest) and [Scavenging Ooze](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze) gave Ramadan a new board, but his hand was empty and he would have troubles against a third sweeper. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/r12_pv.jpg)
+![](https://i.ormos.uk/27/c9/27c9221272ef2abb218ecdb44a8a557635fd1707fc586740045f8da739b813d7.jpg)
 
 *Hall of Famer Paulo Vitor Damo da Rosa* 
 

@@ -171,7 +171,7 @@ During the San Diego Comic Con **Magic** panel, Aaron Forsythe casually commente
 
 Reactions were, as always, mixed, with many players very excited about the change—Frank Karsten among them. In fact, the Hall of Famer was not planning on attending the Pro Tour at all due to disinterest in the well-explored Extended format. He announced on his Facebook page:
 
-> ![](http://media.wizards.com/images/magic/daily/twtw/twtw157_fb.jpg)
+> ![](https://i.ormos.uk/2d/44/2d44b6b0a964f766754673f81f3f7e849e3702f9ff70c29717a483d10a73060e.jpg)
 > 
 > I wasn't originally planning on attending Pro Tour Philadelphia, but the new format exites me. Aiming to break the format, I just booked a flight! Philly, here I come!
 
@@ -179,13 +179,13 @@ Reactions were, as always, mixed, with many players very excited about the chang
 
 I have been in the Wizards offices all week doing Hall of Fame research, and I stumbled across an old picture of Frank that I posted on his Facebook wall.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw157_frank.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Frank Karsten and friend.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/f5/b3/f5b3394fcb2f907abfead99404b04e73700bf9666c4c34be369e6804601f8bf9.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Frank Karsten and friend.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
 I also asked Frank how playtesting for the new format was coming. To give you an idea of some of the crazy interactions that are possible with this card pool, I present to you his response—but keep in mind that Frank is also going to be playing the "War of Attrition" event deck at Nationals this weekend, so you might not want to try this at home:
 
-> ![](http://media.wizards.com/images/magic/daily/twtw/twtw157_fb.jpg)  
+> ![](https://i.ormos.uk/2d/44/2d44b6b0a964f766754673f81f3f7e849e3702f9ff70c29717a483d10a73060e.jpg)
 > 
 > Bubbles used to be our lucky team mascot :)
 > 
@@ -260,13 +260,13 @@ If you are looking for something a little more relevant to get a sense of the fo
 
 The tournament produced six undefeated players sporting five different archetypes. There were even more deck possibilities lurking in the 3-1 bracket but from that scrum of players one deck emerged as the early front-runner: TwelvePost.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw157_cloud.jpg) 
+![](https://i.ormos.uk/c3/21/c321c0a584170edf49fd2d63fb03d1128a3c3e6e8af4a1f3988d379c1df84ddb.jpg)
 
   
 
 The origins of TwelvePost go back to [Pro Tour Kobe](/en/events/2004/ptkob04/live-coverage-of-2004-pro-tour-kobe) and Pro Tour Hall of Famer Gabriel Nassif. The format for the event was *Mirrodin* Block Constructed and Nassif played a Tooth and Nail deck that ramped into and entwined the game-breaking card with Cloudpost—and eight more virtual Cloudposts in the form of Sylvan Scrying and Reap and Sow to fetch additional copies.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw157_3Cards1.jpg) 
+![](https://i.ormos.uk/a3/23/a3233b3cc319f59161ccaea9f168efd3a4d41a747c20cccb2b7ab8f1d1143c6a.jpg)
 
   
 
@@ -341,7 +341,7 @@ The deck carried him all the way to the finals, and the name has stuck with the 
 
 Two different versions of the deck went undefeated in that first Daily Event. When the format and banned list were first announced there was some concern that Zoo decks would run rampant, but when a deck capable of playing a turn-three Primeval Titan—Cloudpost on turn one, Cloudpost and Simic Signet on turn two, play a green source on turn three, and you can make a Titan—can also gain you 8 life off of two copies of Glimmerpost and another 10 life when you attack, things can go really far south, really fast for a deck trying to scratch together 20 damage with a limited supply of creatures and burn.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw157_gTitan.jpg) 
+![](https://i.ormos.uk/e2/79/e279aad0bfb77c3449cbee51509027d6990115639b4caa4c339d8a4eb5cb5000.jpg)
 
   
 
@@ -353,7 +353,7 @@ The two undefeated versions of the deck went about their business in very differ
 
 Take a look at the two decks side by side and you can see where they overlap and some of the significant differences:
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw157_venn.jpg) 
+![](https://i.ormos.uk/c5/4d/c54d982da7b100972291df47c87e3ebe68c0fac96b4e4410d9841727669a25ec.jpg)
 
   
 
@@ -422,7 +422,7 @@ Paukan and Ume\_Nao were not the only players in the undefeated bracket to harke
 
 There was definitely a question as to how well the Affinity archetype could hold up with the banning of all its crucial colored-mana-producing artifact lands, but this version has very few colored-mana spells in its main deck—just a set of Galvanic Blasts, Flings, and Atog, which it is able to run off of four Mountains, Mox Opal, and Springleaf Drum. The deck gets exciting after sideboarding, when it brings in six Blood Moon effects to slow down archetypes ranging from Gifts Ungiven-based four-color decks to the aforementioned TwelvePosts.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw157_3Cards2.jpg) 
+![](https://i.ormos.uk/2a/90/2a902323b31ffd3203c31838427ad652be910a4fd7008963c8c027c1a0789609.jpg)
 
   
 
@@ -432,4 +432,4 @@ You can find all the undefeated deck lists—which include Elves, Melira combo, 
 
 Personally I cannot wait for next week and Pro Tour Philadelphia to arrive. Rich Hagon and I will be bringing you as many deck techs as we can cram into the queue as this fledgling format steps onto the Sunday stage for the first time in the hands of the game's best players. In the meanwhile if you see me on **Magic Online**, I will likely be tuning up my version of TwelvePost complete with Panoptic Mirror, Plow Under, and Time Warp—I think I am kidding, but I'm not sure.
 
-[![](http://media.wizards.com/images/magic/daily/td/td157_ptPhilly.jpg)](/en/events/2011/philadelphia11/magic-weekend-philadelphia-event-information)
+[![](https://i.ormos.uk/e2/34/e2341e37de4d41d3497efd2884c4e89a1229df6d06eec964485d626f23a1eeb7.jpg)](/en/events/2011/philadelphia11/magic-weekend-philadelphia-event-information)

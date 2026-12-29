@@ -66,7 +66,7 @@ Frank Karsten: "We saw Lukas Blohon with a turn five [Dragonlord Atarka](https:/
 
 Tim Willoughby: "Matteo \[Orsini Jones\] hosts a weekly podcast about *Magic* (tbepodcast.com). His brother Marco and their friend Daniel Gardner haven't been playing for around three years. All three of them have Pro Tour experience, so they aren't bad players, they are just not very experienced in the format.
 
-![](http://media.wizards.com/2015/events/gpflo15/GPFLO15_highlights.jpg)  
+![](https://i.ormos.uk/53/f7/53f7884b78da8baf7c73d7230ed45b964300d4415b076eacf140a0326b4dd4f9.jpg)\
 *Left to right: Frank Karsten, Matej Zatlkaj* 
 
 "Basically, Matteo sat in the middle, trying desperately to keep the other two on track. They had a match against Ben Stark, Huey Jensen, and Reid Duke. Matteo wins, but he had around four or five turns where he forgot that his creature had flying and he could have finished the game much earlier. So that was quite something to watch."

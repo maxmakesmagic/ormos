@@ -71,7 +71,7 @@ There are other removal options, like [Reave Soul](https://web.archive.org/web/2
 
 Ultimately, black isn't a color that has a clear goal in this set. You have to adapt the cards you get to the strategy you'd like to employ. This may mean that black is better served as a secondary color rather than your primary one. This allows you to cherry-pick the specific cards that are best for your build.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Reave-Soul.jpg)
+![](https://i.ormos.uk/af/8e/af8e7ce1385f52e99df32708c84423df8b1400ca3a9e085febeebcbe546c5119.jpg)
 
 [Reave Soul](https://web.archive.org/web/20150729000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reave+Soul) | Art by [David Palumbo](https://web.archive.org/web/20150729000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22David%20Palumbo%22%5d)
 

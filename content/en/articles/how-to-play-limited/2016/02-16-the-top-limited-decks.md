@@ -64,7 +64,7 @@ Talk of our new Eldrazi overlords is dominating the post–Pro Tour chatter, but
 
 # Format Guidelines
 
-![](http://media.wizards.com/2016/images/daily/cardart_ZEN_Goblin-Guide.jpg)
+![](https://i.ormos.uk/e2/b2/e2b25bd88f34c8dcb249f744c8750937938296fe2bdb97640e5ba0a77c55b4c6.jpg)
 
 [Goblin Guide](https://web.archive.org/web/20160216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide) | Art by [Warren Mahy](https://web.archive.org/web/20160216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Warren+Mahy%22%5d)
 
@@ -104,7 +104,7 @@ White-Black Allies represents one of the best color pairs in the format, if not 
 
 **Key Commons**
 
-![](http://media.wizards.com/2016/images/daily/PL20160216_WB.png)
+![](https://i.ormos.uk/d6/37/d637338d23d9441928709255b2171a47c21d8d0ae25567daea6e3b1653d42f38.png)
 
 *Why do no-land hands always look so good?*
 
@@ -122,7 +122,7 @@ This deck, besides occasionally playing the unsung hero of the format ([Bone Saw
 
 **Key Commons**
 
-![](http://media.wizards.com/2016/images/daily/PL20160216_UR.png)
+![](https://i.ormos.uk/33/14/3314d12bffa7c40ce5f6b4e0cbf27886160849a78657c929cd82ec19bd00106c.png)
 
 Like white-black, the premium removal spells in each color are where I'd start, with the rest of the list changing based on your individual deck. As with any blue deck, the colorless theme is often part of your plan, and [Cultivator Drone](https://web.archive.org/web/20160216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cultivator+Drone) can move up in priority as a result. My favorite iteration of this deck is a blue-red-colorless controlling deck that uses high-quality removal to control the game and fliers plus finishers to close it out—but you can also draft a lower-curve version that uses cards such as [Slip Through Space](https://web.archive.org/web/20160216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slip+Through+Space) and [Expedite](https://web.archive.org/web/20160216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Expedite) to play early [Jwar Isle Avenger](https://web.archive.org/web/20160216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jwar+Isle+Avenger)s and [Goblin Freerunner](https://web.archive.org/web/20160216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Freerunner)s.
 
@@ -134,7 +134,7 @@ Red-White Aggro is a simple archetype, but a very strong one. It combines the gr
 
 **Key Commons**
 
-![](http://media.wizards.com/2016/images/daily/PL20160216_RW.png)
+![](https://i.ormos.uk/1c/4b/1c4b2d56d022370763201b896f7313a0dca0da6c4c7cdd6eb46c6b23234cad0c.png)
 
 Once again, we start with removal. It may seem repetitive, but it's the best, and you won't see much of it past the first few picks. After that, it gets interesting. [Zada's Commando](https://web.archive.org/web/20160216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zada%27s+Commando) is consistently excellent, and can even get damage in once the board has stalled. War Cleric is a little more defensive, but still great in the deck. The biggest thing to note here is that I have [Akoum Flameseeker](https://web.archive.org/web/20160216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akoum+Flameseeker) over [Reality Hemorrhage](https://web.archive.org/web/20160216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Hemorrhage). The looter ability on Flameseeker has really impressed me, and I think it's a better card for this deck than the burn. At the Pro Tour, my team planned on picking [Reality Hemorrhage](https://web.archive.org/web/20160216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Hemorrhage) higher because we figured we could get Flameseeker later, but I do think the Flameseeker is better.
 
@@ -146,7 +146,7 @@ The last of the four decks I want to cover today is Green-White Aggro. This arch
 
 **Key Commons**
 
-![](http://media.wizards.com/2016/images/daily/PL20160216_GW.png)
+![](https://i.ormos.uk/f5/ff/f5ff5ed4fccad489259ae972ecfb66d999bae1a3adad30ea4600e66a5acba9e9.png)
 
 [Saddleback Lagac](https://web.archive.org/web/20160216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saddleback+Lagac) is one of the more underrated cards, and I got a pair of them fifth and sixth picks during the first Pro Tour draft. They prompted me to switch into green, and I was very happy with the results. If you curve into Lagac, you usually win, and if you think of it as 5/3-worth of stats, 2/2 of which has haste, it starts sounding very strong.
 

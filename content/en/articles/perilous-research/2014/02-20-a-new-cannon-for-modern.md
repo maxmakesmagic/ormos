@@ -87,7 +87,7 @@ render_recovery:
 ---
 We're just one day away from Pro Tour *Born of the Gods*. The best players in the world have gathered in Valencia, Spain, with dreams of hoisting a trophy above their heads on Sunday afternoon. The Constructed portion of Pro Tour *Born of the Gods* is Modern. Modern is a fast-paced format with a huge pool of available cards. We'll be watching combo strategies that deal millions of damage on the fourth turn, aggressive decks that are capable of fast victories while effectively disrupting any opponent, and control decks that have access to some of the most skill-intensive cards ever. Today, in preparation for Pro Tour *Born of the Gods*, we'll be taking a look at the new landscape of the Modern format in its current state. 
 
-![](http://media.wizards.com/images/magic/daily/features/2014/feat_hagon_wk07_287_ptbng.jpg)
+![](https://i.ormos.uk/1a/0d/1a0de580926cd17bdbfdbe3fd86b124a9b78d5c926d15c650f250d16e8a75543.jpg)
 
   
 

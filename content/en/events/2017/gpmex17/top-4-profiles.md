@@ -56,9 +56,9 @@ render_recovery: []
 
 ### Kazuyuki Takimura / Shota Takao / Toru Inoue
 
-![](http://media.wizards.com/2017/events/gpmex17/a_gpMexico2017_Top8_Team1_TakimuraTakaoOnoue.jpg)
+![](https://i.ormos.uk/ed/0c/ed0c2cabe7a9d42e4a9658858aa066fede21c59e470b73282757991fa9b4609c.jpg)
 
-**![](http://media.wizards.com/2017/events/gpmex17/gpMexico2017_Top8_Team1A_Inoue.jpg)Name:** Toru Inoue
+**![](https://i.ormos.uk/78/4f/784f863f35c9a87ca9e1d7b63a1c9bad474d2aa0e174f0aa31b6a3c5c31cd284.jpg)Name:** Toru Inoue
 
 **Age:** 28
 
@@ -89,7 +89,7 @@ Cycling Dual Lands.
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpmex17/gpMexico2017_Top8_Team1B_Takao.jpg)Name:** Shota Takao
+**![](https://i.ormos.uk/7d/ac/7dac0fcb1d5f213a56ef4816ef7f71fb5174ee8d2012dd6103ef069f6b6d1424.jpg)Name:** Shota Takao
 
 **Age:** 28
 
@@ -120,7 +120,7 @@ Soul-[Scar](https://web.archive.org/web/20170409000000/http://gatherer.wizards.c
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpmex17/gpMexico2017_Top8_Team1C_Takimura.jpg)Name:** Kazuyuki Takimura
+**![](https://i.ormos.uk/68/a6/68a6505c73125a27e9436eaac4a6407f7585b0b622c4de0ab7a0033e60215e81.jpg)Name:** Kazuyuki Takimura
 
 **Age:** 32
 
@@ -153,9 +153,9 @@ Soul-[Scar](https://web.archive.org/web/20170409000000/http://gatherer.wizards.c
 
 ### Andrew Cuneo / Eric Froehlich / Ben Stark
 
-![](http://media.wizards.com/2017/events/gpmex17/a_gpMexico2017_Top8_Team2_CuneoFroehlichStark.jpg)
+![](https://i.ormos.uk/e7/03/e703a919e8a9c71377e2e3c994c44f6ebfe92ee3665b12215a0158b52bdfbf6c.jpg)
 
-**![](http://media.wizards.com/2017/events/gpmex17/gpMexico2017_Top8_Team2A_Cuneo.jpg)Name:** Andrew Cuneo
+**![](https://i.ormos.uk/df/75/df75b27fbc6d00867b3ab34842ef37b7f68ed96fb01d61bd8f34424997bbe862.jpg)Name:** Andrew Cuneo
 
 **Age:** 41
 
@@ -186,7 +186,7 @@ Irrigated Farmland (or the rumored [Miscalculation](https://web.archive.org/web/
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpmex17/froelich_edit.jpg)Name:** Eric Froehlich
+**![](https://i.ormos.uk/f6/4c/f64c5b50392a5e4bb2de6988f806694570172878115ca792e4f6541250a0a92e.jpg)Name:** Eric Froehlich
 
 **Age:** 33
 
@@ -217,7 +217,7 @@ I haven't checked the new cards out yet.
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpmex17/stark_edit.jpg)Name:** Ben Stark
+**![](https://i.ormos.uk/e2/05/e205b15236e67f5052784853c2f73c74e173c8bb970de6b6e0034012b7603905.jpg)Name:** Ben Stark
 
 **Age:** 33
 
@@ -250,9 +250,9 @@ Gideon of the Trials
 
 ### Jon Stern / Greg Ogreenc / Stephen Neal
 
-![](http://media.wizards.com/2017/events/gpmex17/article_gpMexico2017_Top8_Team3_SternOgreencNeal.jpg)
+![](https://i.ormos.uk/b6/aa/b6aacd778f342c2517e394b8e006b0587ec8b1dbebe90cffce8cc23a070809d5.jpg)
 
-**![](http://media.wizards.com/2017/events/gpmex17/gpMexico2017_Top8_Team3A_Stern.jpg)Name:** Jon Stern
+**![](https://i.ormos.uk/31/40/3140779f9d44fba3e4538ee5c56c2b61ea983a51f6ee51c4e5797f336d897ab3.jpg)Name:** Jon Stern
 
 **Age:** 39
 
@@ -283,7 +283,7 @@ Cycling Dual Lands.
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpmex17/gpMexico2017_Top8_Team3B_Ogreenc.jpg)Name:** Greg Ogreenc
+**![](https://i.ormos.uk/76/e2/76e2b3abf754890370d13f0a9cb7b97aa0546bf990d4999fe81eb2cb08a4c0d5.jpg)Name:** Greg Ogreenc
 
 **Age:** 30
 
@@ -314,7 +314,7 @@ Not sure, haven't looked at the cards yet.
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpmex17/gpMexico2017_Top8_Team3C_Neal.jpg)Name:** Stephen Neal
+**![](https://i.ormos.uk/56/16/5616674f61a6f71aa2e1a7bf0b12454c8e41f102a1b19f3642f54381c3c74bb2.jpg)Name:** Stephen Neal
 
 **Age:** 31
 
@@ -347,9 +347,9 @@ Regal Caracal.
 
 ### Jacob Wilson / Matthew Nass / Samuel Pardee
 
-![](http://media.wizards.com/2017/events/gpmex17/a_gpMexico2017_Top8_Team4_WilsonNassPardee.jpg)
+![](https://i.ormos.uk/4d/be/4dbef547a6d11c415a83c8c327aa56c5b30d1a3757d64f2afc7553bad2fb3c5b.jpg)
 
-**![](http://media.wizards.com/2017/events/gpmex17/gpMexico2017_Top8_Team4A_Nass.jpg)Name:** Matthew Nass
+**![](https://i.ormos.uk/f7/f0/f7f0eab702d0a2f3a287ca65549af367e3decde718ef79e79863537ab2d76740.jpg)Name:** Matthew Nass
 
 **Age:** 25
 
@@ -380,7 +380,7 @@ Hazoret the Fervent
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpmex17/gpMexico2017_Top8_Team4B_Wilson.jpg)Name:** Jacob Wilson
+**![](https://i.ormos.uk/23/d2/23d2c56129096fa2c3dfe1eafe890c883a234fddf51641a75accaede59435163.jpg)Name:** Jacob Wilson
 
 **Age:** 22
 
@@ -411,7 +411,7 @@ Haven't checked it out yet.
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpmex17/gpMexico2017_Top8_Team4C_Pardee.jpg)Name:** Samuel Pardee
+**![](https://i.ormos.uk/92/e2/92e2767234e55360907c4cae38faaa7da48e954c4c61021929c2c5383cca02da.jpg)Name:** Samuel Pardee
 
 **Age:** 27
 

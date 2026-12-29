@@ -91,7 +91,7 @@ The spirits of Towashi do not take kindly to her intrusion, nor the intrusion of
 
 She can shed those histories that no longer matter. This one does; she must bring it to its conclusion.
 
-![](https://media.wizards.com/2023/images/daily/5MvnLNsfRUzd.jpg)
+![](https://i.ormos.uk/83/fa/83fa0c7a54ad00ab1caa3b6cdb35b692010cda8480f81f06567504e4d897b63f.jpg)
 
 Art by: [Artur Nakhodkin](https://web.archive.org/web/20230317000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Artur%20Nakhodkin%22])
 
@@ -145,7 +145,7 @@ Phasing through the fallen supports is easy enough. Normally, phasing the boy ou
 
 A fair question, given the sight in front of him: the whole side of the building's been torn off. Towashi looms—or what remains of it. Floors and furniture tumble to the ground as smoke rises from the earth, an acrid, oily smoke Kaya doesn't want to think about too closely. The streets are packed with those fighting against the invasion and those furthering it. Black oil seeps from the mouths and eyes of the attackers and foul Phyrexian symbols glow on every surface. Worse—every few minutes a thundering boom shakes the plane once more, heralding the attack of Norn's skeletal, glowing branches.
 
-![](https://media.wizards.com/2023/images/daily/YFzGU6w4xVS8.jpg)
+![](https://i.ormos.uk/0b/f3/0bf3042dd0faec54b428089961239cacf47442a7358f5a76ca1446183c1a1632.jpg)
 
 Art by: [Titus Lunter](https://web.archive.org/web/20230317000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Titus%20Lunter%22])
 
@@ -347,7 +347,7 @@ Nashi, at last comprehending what is about to happen, turns away.
 
 A flash of white light, the sound of a blade unsheathing, the whistle of a distant gale.
 
-![](https://media.wizards.com/2023/images/daily/6hTWsjLJuhVn.jpg)
+![](https://i.ormos.uk/1f/b0/1fb0edea6b9d306616ce3d0ba9c7f88c3a769697394decd1dac62a9dab1ff95d.jpg)
 
 Art by: [Tran Nguyen](https://web.archive.org/web/20230317000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Tran%20Nguyen%22])
 

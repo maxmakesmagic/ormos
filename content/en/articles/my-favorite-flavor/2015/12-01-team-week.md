@@ -78,7 +78,7 @@ What might this entail beyond the standard restrictions of the format? Well, let
 
 If you want to make your Two-Headed Giant team as authentic as possible, make sure that your decks are similar but complementary. They should both be trying to achieve similar goals, but they should take different paths to get there. The best way I've found to do this is to add a restriction where each deck is limited to two colors and each team must share one (and only one) of those colors between their decks. This gives each 2HG team a primary color identity (their shared color) but allows each "head" room to explore its own individuality.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Pia-and-Kiran-Nalaar-Intro.jpg)
+![](https://i.ormos.uk/12/77/12770cc9639cd14880d5fc2c2263eef8a4b063955950d7eb07fa496e66a66ac2.jpg)
 
 [Pia and Kiran Nalaar](https://web.archive.org/web/20151201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pia+and+Kiran+Nalaar) | Art by [Tyler Jacobson](https://web.archive.org/web/20151201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Tyler+Jacobson%22%5D)
 
@@ -98,7 +98,7 @@ Turn order progresses clockwise around the table, but it skips a player each tim
 
 Your goal is to kill the two players across from you. They're the only people you can attack—your teammates are off-limits. Other than that, you can be as magnanimous or as cutthroat toward your teammates as you'd like. All alliances are unsteady in Five Star, though; the teammate on your left is trying to kill the teammate on your right, and vice versa. If one of them succeeds, your best option will be to ally with your remaining companion and try for a shared victory.
 
-![](http://media.wizards.com/2015/images/daily/cardart_MM2_Electrolyze.jpg)
+![](https://i.ormos.uk/fa/28/fa287c169df8d8a079e8ec04dbec08a4f2aece506c099a5bbe55a3a88624755a.jpg)
 
 [Electrolyze](https://web.archive.org/web/20151201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrolyze) | Art by [Zoltan Boros & Gabor Szikszai](https://web.archive.org/web/20151201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Zoltan+Boros+%26+Gabor+Szikszai%22%5D)
 

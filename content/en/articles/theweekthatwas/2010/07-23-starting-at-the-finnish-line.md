@@ -91,14 +91,14 @@ render_recovery:
 ---
 Nationals season is rumbling into top gear this weekend as the Canadian, French, and Australian Championships will be covered [here](https://web.archive.org/web/20100723000000/http://archive.wizards.com/Magic/Magazine/Events.aspx) this weekend as they happen. Everyone will be looking to the results of these events to glean information about the post-M11 Standard metagame. It is likely, though, that this weekend's competitors will be looking to the less-heralded Finnish National Championships that occurred this past weekend—and the first Nationals to incorporate M11 into the Standard card pool. 
 
-[![](http://media.wizards.com/images/magic/daily/twtw/twtw100_canada.jpg)](https://web.archive.org/web/20100723000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/canada)[![](http://media.wizards.com/images/magic/daily/twtw/twtw100_france.jpg)](https://web.archive.org/web/20100723000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/france)[![](http://media.wizards.com/images/magic/daily/twtw/twtw100_australia.jpg)](https://web.archive.org/web/20100723000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/australia)
+[![](https://i.ormos.uk/b5/f0/b5f0c688ff1157e36386b639a518219dedfbb9b38c653e652e4ac7b1553e4d43.jpg)](https://web.archive.org/web/20100723000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/canada)[![](https://i.ormos.uk/fe/ba/feba00adcee281c1b157bee590bf1390ea4887ef7f50eadff221b8fea3ec3082.jpg)](https://web.archive.org/web/20100723000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/france)[![](https://i.ormos.uk/51/b7/51b71947153364406e22e98ffdbe268a12a13041e8880aae197fc22ee1f7c78e.jpg)](https://web.archive.org/web/20100723000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/australia)
 
   
   
 
 Finland is a country that is no slouch when it comes to producing Pro Tour-caliber players. Hall of Famer Tommi Hovi headlines a cast that includes Pro Tour–New Orleans finalist Tomi Walamies, and former World Champion Antti Malin. As far back as 1996, the Finnish National Championships has warped metagames in its wake when Tommi Hovi took the first steps of his Hall of Fame journey by introducing the world to Stasis-Lock. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw100_players.jpg)  
+![](https://i.ormos.uk/4b/fb/4bfb82f37376935019e76cc7f1aefb00d56e7ccd9f457bbcffc200fbf3b31c57.jpg)
 
 Jani Lindroos, the winner of this year's Finnish Nationals, did not feature much in the way of innovation—unless you count not playing the suddenly ubiquitous [Mana Leak](https://web.archive.org/web/20100723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)—with his white-blue control deck, but it was not for the lack of trying. Jani actually wanted to play the deck that placed 8th in the tournament but his team could not cobble enough copies of that deck in time. He lost the coin flip ... and won the tournament. 
 
@@ -182,7 +182,7 @@ Jani Lindroos, the winner of this year's Finnish Nationals, did not feature much
 </section>
 
   
-[![](http://media.wizards.com/images/magic/daily/twtw/twtw100_storeLogo.jpg)](http://poromagia.com/index.php?expand=mtg)
+[![](https://i.ormos.uk/67/05/6705c8a39fcc5369e201121241925c0b57cacb1e3bb5afa53ee1c7bd1d94b121.jpg)](http://poromagia.com/index.php?expand=mtg)
 
 The 26-year-old student is also the owner of a game store in Pasila, Finland, along with co-owner Antti Malin, called [Caribou Magic](http://poromagia.com/). He has been playing the game since *Ice Age* was released in his hometown.
 
@@ -194,7 +194,7 @@ As a 16-year old headed for the Pro Tour, Jani did not know any of the Pros from
 
 With a stake in a game store, Jani has plenty of opportunities to play **Magic**, from FNM and daily Drafts to more casual formats like Cube Draft and Singleton. With Nationals approaching he found himself within striking distance of qualifying for the next Pro Tour after finishing tiebreakers away from the money in San Juan. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw100_team2.jpg)  
+![](https://i.ormos.uk/b8/89/b889b18ff558c86934e44420cd944d641bd2af8b88e2c4e56f76073a36a2e448.jpg)
 
 "My goal was to go 5-0 then drop and qualify for Pro Tour–Amsterdam. After losing my first round I had to play it through to get enough rating," laughed Jani, who had about as good a tournament as you can when you consider how many things did not work out the way he planned. "I would have liked to play the [Megrim](https://web.archive.org/web/20100723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megrim) deck that my teammates and business partner—Antti Malin—designed and which took Hannu Vallin to the Top 8. For some reason, we didn't have enough copies of that deck and after a coin flip I was forced to play white-blue. It was so cool to see people resolve [Pelakka Wurm](https://web.archive.org/web/20100723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pelakka+Wurm) against that deck and still lose."
 
@@ -261,13 +261,13 @@ With a stake in a game store, Jani has plenty of opportunities to play **Magic**
 
 After starting the tournament out with a 1-2 record in Standard, Jani rattled off six straight wins in Limited. He drafted black control decks with a smattering of blue cards each time. In his first draft he took [Doom Blade](https://web.archive.org/web/20100723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) out of an otherwise bombless pack and in the second draft he took [Corrupt](https://web.archive.org/web/20100723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corrupt) from a pack that was unspectacular. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw100_doom.jpg)  
+![](https://i.ormos.uk/d9/18/d918d934913b1ff07355817976a3450edce605dfa22e5d7aed6e6795165056ac.jpg)
 
 "I didn't exactly win the 'open the nuts' prize," said Jani before adding: "Although I got passed [Mind Control](https://web.archive.org/web/20100723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Control) both drafts ..."
 
 When asked if there were any key plays en route to making the Top 8, Jani looked to a narrow escape after making a judgment call during the second round of Limited play. He and his opponent were in the second game of a match after a long Game 1. Both players had almost complete knowledge of the other players deck and they knew they were both in top-deck mode. Jani was waiting for a [Corrupt](https://web.archive.org/web/20100723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corrupt) to float to the top while sitting on [Flashfreeze](https://web.archive.org/web/20100723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flashfreeze) and [Assassinate](https://web.archive.org/web/20100723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assassinate) in his hand and his opponent needed a [Fling](https://web.archive.org/web/20100723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling) or [Act of Treason](https://web.archive.org/web/20100723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Act+of+Treason) to end the game. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw100_3Cards1.jpg)  
+![](https://i.ormos.uk/9f/76/9f762dac711b2c78b74ba7b72245e3cb81c9d53d55c8b9decd37205581830d1c.jpg)
 
 "During combat, my opponent wanted to use [Lightning Bolt](https://web.archive.org/web/20100723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) to kill one of my bears after I double blocked a [Canyon Minotaur](https://web.archive.org/web/20100723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canyon+Minotaur) with them," Jani explained. "Since the [Canyon Minotaur](https://web.archive.org/web/20100723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canyon+Minotaur) was his only relevant creature I decided to counter the Bolt and kill the Minotaur in combat. However, my 2/2 creatures were irrelevant and I should have just let them die, [Assassinate](https://web.archive.org/web/20100723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assassinate) the Minotaur during my turn and continue the top deck-race while I would still be holding a counter for most of his 'I win' cards. I got lucky and drew the card I needed before he drew his."
 
@@ -560,7 +560,7 @@ Joining Jani and Erkki on the National team will be Kalle Sundberg who played Tu
 
 "I'm lucky to be a co-owner of Caribou Magic and I am very excited because we will have a good opportunity to do some serious testing at our store," said Jani, who was looking forward to his first World Championships as a competitor. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw100_champion.jpg)  
+![](https://i.ormos.uk/1a/e3/1ae3aee0a6978c13209b20adb051a92865d6428fd043fca7e689f21b034ed35c.jpg)
 
 "I've travelled with my friends to attend Worlds both in New York and Rome, even when I was not qualified," said the team captain. "It certainly is an honor to play against the best players in the world. Being on the National team is something I have dreamed of ever since I qualified for my first Pro Tour with Blue Skies, since it certainly is something very special to represent your home country, even though I'm not all that patriotic. I suppose since Finland is a very small country, it feels more like representing the whole scene back at home."
 
@@ -568,7 +568,7 @@ Looking Ahead to Canadian Nationals: Five Questions with Lucas Siow
 
 Lucas Siow is a formidable player who has bounced around North America for the past few years. After starting out as a member of the flourishing **Magic** scene in California he moved to the East Coast after graduating from school. He now finds himself living in Canada and preparing for North America's northernmost Nationals. Lucas is a player who has been found playing deep into Day Two of multiple Pro Tours and posted one of the best Constructed seasons on the Tour in 2009. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw100_lucas.jpg)  
+![](https://i.ormos.uk/53/5a/535a8a82eb00889f16b67e79da1efee8b9020d570a2ebe91d586f6e38b91a55d.jpg)
 
 **Question 1:** What is the impact of M11 on the Standard format and what cards do you expect to see play deep into Day Two?
 
@@ -632,7 +632,7 @@ People don't expect it. When I was doing practice drafts for Nats, people seem g
 
 People are testing against bad versions of it. Playing Naya or Mythic against the no [Blightning](https://web.archive.org/web/20100723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning)/[Lightning Bolt](https://web.archive.org/web/20100723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) versions of Jund would convince anyone it's dead. Even testing against a version without [Blightning](https://web.archive.org/web/20100723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning) gives you completely skewed results. Bloodbraid into [Blightning](https://web.archive.org/web/20100723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning) is just as good today as it was two weeks ago. Testing against poorly built versions of the deck make people underestimate, and sometimes prepare incorrectly for it. Part of the issue is that every internet author is telling you to do something different. Gavin Verhey, Manuel Bucher, Gerry Thompson, and Craig Wescoe have all written about Jund in the last seven days—but all four were writing about very different decks.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw100_blightning.jpg)  
+![](https://i.ormos.uk/06/90/0690bd8790e7212459a73b43359d31d57e263db54adddcd6fa3db0ae647b9e50.jpg)
 
 People don't update. Owen Turtenwald / Tommy Ashton's Jund was the dominating deck towards the end of the M10 Pro Tour Qualifier season. But you can't just stand still. There are all these new ramp decks and the new [Fauna Shaman](https://web.archive.org/web/20100723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fauna+Shaman) deck, which require you reinvent a bit. But people don't like playing Jund, generally, so rather than try to evolve it, they try to brew new decks. This is often the case. But people underestimate how good it can be if you just work on perfecting a known quantity—see Zoo a couple of years ago in the hands of Tomoharu Saito.
 

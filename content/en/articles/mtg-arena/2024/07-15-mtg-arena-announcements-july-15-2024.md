@@ -74,7 +74,7 @@ render_recovery: []
 
 ## Congratulations to the Winner of Arena Championship 6, Wouter Noordzij!
 
-![Arena Championship logo](https://media.wizards.com/2024/images/daily/logo_arena_championship_red_1920x1080.webp) 
+![Arena Championship logo](https://i.ormos.uk/84/3f/843f2a1cdb3a2eae5816c943df0e7af882ab9ee3895b16149740997c0aff5e82.webp)
 
 Wouter Noordzij claimed the winner's spot during this past weekend's Arena Championship 6, while Marcus Wosner took second place. They both faced a field of talented *Magic* players to reach the top, Wouter with his Boros Energy deck that has been much discussed with the release of *Modern Horizons 3*, and Marcus with the deck designed to challenge it, Jeskai Lotus Field.
 
@@ -84,19 +84,19 @@ In the end, Boros Energy in the hands of Wouter couldn't be stopped. Both now he
 
 ## Win $2,000 and an Invite to Qualifier Weekend in Arena Open This Weekend
 
-[![Arena Open Modern Horizons 3 July 20–21](https://media.wizards.com/2024/images/daily/splash_arenaopen_mh3_july.webp)](https://web.archive.org/web/20240715000000/https://magic.wizards.com/news/mtg-arena/arena-open-modern-horizons-3-july-20-21) 
+[![Arena Open Modern Horizons 3 July 20–21](https://i.ormos.uk/fb/d7/fbd7a21f1a0d78c9abb2ae150bc47ed25f8b7c7d30e383b65497d7e97f3af168.webp)](https://web.archive.org/web/20240715000000/https://magic.wizards.com/news/mtg-arena/arena-open-modern-horizons-3-july-20-21)
 
 This weekend, take your hard-earned skills in Sealed and Draft with *Modern Horizons* 3 and bring them to [Arena Open *Modern Horizons 3*](https://web.archive.org/web/20240715000000/https://magic.wizards.com/news/mtg-arena/arena-open-modern-horizons-3-july-20-21) this weekend, July 20–21, because they could win you $2,000 and an invitation to the August Qualifier Weekend!
 
 Everyone who enters the event will receive the Blade Splicer sleeve, too!
 
-![Card sleeve showing two streams of energy, one blue and one red, colliding and spraying outward along a diagonal line, neither allowing the power of the other to cross that line](https://media.wizards.com/2024/images/daily/sleeve_blade_splicer_greg_staples_09xxoz05hmop.webp) 
+![Card sleeve showing two streams of energy, one blue and one red, colliding and spraying outward along a diagonal line, neither allowing the power of the other to cross that line](https://i.ormos.uk/86/26/86263224081de3ec939193b22d430304b3fbb7180ca41966c213952c77f9447c.webp)
 
 * * *
 
 ## Arena Direct Returns with 2x *Outlaws of Thunder Junction* Play Booster Boxes
 
-![Fantasy desert scene with cacti and floating stone platforms in the background, an Outlaws of Thunder Junction Play Booster box in the foreground](https://media.wizards.com/2024/images/daily/splash_arenadirect_otj.webp) 
+![Fantasy desert scene with cacti and floating stone platforms in the background, an Outlaws of Thunder Junction Play Booster box in the foreground](https://i.ormos.uk/a1/1f/a11f5da5ec7affcced2f786c78f92a995014dd78a6efd99b0429180fc703ecc1.webp)
 
 Turn your digital wins into physical rewards! The next Arena Direct event happens July 26–28, featuring *Outlaws of Thunder Junction* Best-of-One Sealed matches. Rack up six wins before hitting two losses, and you'll earn *two*—that's right, count 'em!—two *Outlaws of Thunder Junction* Play Booster boxes delivered to you!
 
@@ -140,7 +140,7 @@ $49.99 USD
 
 [Preorder the Ral Pack Bundle](https://pex8.adj.st/store/?adj_t=nr03woc&adj_deep_link=mtga%3A%2F%2Fplay.mtgarena.com%2Fstore%2F%3Fmtg_campaign%3DArena_MTGArena_MH3_Daily%26mtg_adgroup%3Dwizards-web-blb&mtg_campaign=Arena_MTGArena_MH3_Daily&mtg_adgroup=wizards-web-blb&adj_fallback=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dblog%26utm_campaign%3Dmh3-weekly-announcements-mtgarena&adj_redirect_macos=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dblog%26utm_campaign%3Dmh3-weekly-announcements-mtgarena&adj_redirect=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dblog%26utm_campaign%3Dmh3-weekly-announcements-mtgarena) 
 
-![Ral, Crackling Wit preorder sleeve](https://media.wizards.com/2024/images/daily/sleeve_blb_ral_ozdpgh62m3is.webp)
+![Ral, Crackling Wit preorder sleeve](https://i.ormos.uk/f0/d5/f0d54eec85ebf19147fbb275308a38941ab6e42c33bf2f0a1b737d28ce48a781.webp)
 
 Ral, Crackling Wit Sleeve 
 
@@ -163,13 +163,13 @@ $24.99 USD
 
 [Preorder the Mabel Play Bundle](https://pex8.adj.st/store/?adj_t=nr03woc&adj_deep_link=mtga%3A%2F%2Fplay.mtgarena.com%2Fstore%2F%3Fmtg_campaign%3DArena_MTGArena_MH3_Daily%26mtg_adgroup%3Dwizards-web-blb&mtg_campaign=Arena_MTGArena_MH3_Daily&mtg_adgroup=wizards-web-blb&adj_fallback=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dblog%26utm_campaign%3Dmh3-weekly-announcements-mtgarena&adj_redirect_macos=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dblog%26utm_campaign%3Dmh3-weekly-announcements-mtgarena&adj_redirect=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dblog%26utm_campaign%3Dmh3-weekly-announcements-mtgarena) 
 
-![Mabel, Heir to Cragflame preorder sleeve](https://media.wizards.com/2024/images/daily/sleeve_blb_mabel_9aipukzjbwp5.webp)
+![Mabel, Heir to Cragflame preorder sleeve](https://i.ormos.uk/19/28/1928d3d171f1f8c41ed54c2ed971243e5c4598d174cc514c7b6d5af53e316668.webp)
 
 Mabel, Heir to Cragflame Sleeve 
 
 Mabel, Heir to Cragflame 
 
-![Mabel companion](https://media.wizards.com/2024/images/daily/companion_blb_mabel_pw74qbib71ut.webp)
+![Mabel companion](https://i.ormos.uk/db/30/db3069a24bfedc249873f0ada5f7961f13be28d1a79e64f2bfd8fb914f29e61e.webp)
 
 Mabel Companion 
 
@@ -192,7 +192,7 @@ $14.99 USD
 
 [Preorder the Hugs Pass Bundle](https://pex8.adj.st/store/?adj_t=nr03woc&adj_deep_link=mtga%3A%2F%2Fplay.mtgarena.com%2Fstore%2F%3Fmtg_campaign%3DArena_MTGArena_MH3_Daily%26mtg_adgroup%3Dwizards-web-blb&mtg_campaign=Arena_MTGArena_MH3_Daily&mtg_adgroup=wizards-web-blb&adj_fallback=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dblog%26utm_campaign%3Dmh3-weekly-announcements-mtgarena&adj_redirect_macos=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dblog%26utm_campaign%3Dmh3-weekly-announcements-mtgarena&adj_redirect=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dblog%26utm_campaign%3Dmh3-weekly-announcements-mtgarena) 
 
-![Hugs, Grisly Guardian preorder sleeve](https://media.wizards.com/2024/images/daily/sleeve_blb_hugs_lnjdry97d9cb.webp)
+![Hugs, Grisly Guardian preorder sleeve](https://i.ormos.uk/e5/09/e50947bfac4e5cdf129690158dbf35a75bac0a67f65b5c8e61bddfd6ac0b55f2.webp)
 
 Hugs, Grisly Guardian Sleeve 
 
@@ -210,7 +210,7 @@ Hugs, Grisly Guardian
 
 ## More Previews, More *Bloomburrow* Cards!
 
-[![A rabbitfolk with a pack and walking staff and a mousefolk, sprinting in the lead, adventure through a forest together](https://media.wizards.com/2024/images/daily/splash_blb_cig_0715.webp)](https://web.archive.org/web/20240715000000/https://magic.wizards.com/products/bloomburrow/card-image-gallery?cigfreshness=all-cards&cigproduct=all-products) 
+[![A rabbitfolk with a pack and walking staff and a mousefolk, sprinting in the lead, adventure through a forest together](https://i.ormos.uk/f8/33/f8335173a52e4c686a3bdc03285c2048314f496ef2571b61370c6f9c900736be.webp)](https://web.archive.org/web/20240715000000/https://magic.wizards.com/products/bloomburrow/card-image-gallery?cigfreshness=all-cards&cigproduct=all-products)
 
 We've added more cards to the [*Bloomburrow* Card Image Gallery](https://web.archive.org/web/20240715000000/https://magic.wizards.com/products/bloomburrow/card-image-gallery?cigfreshness=all-cards&cigproduct=all-products) since [Debut last week](https://youtu.be/y6PzsnusrIA?si=360JPIPHTGL1G86H) as preview season has rolled along, like The Infamous Cruelclaw and Warren Warleader.
 
@@ -220,7 +220,7 @@ Stop by and see what's been revealed so far, and keep your eyes open for more as
 
 ## *Magic: The Gathering® – Assassin's Creed®* Bundles
 
-[![Nine Assassin's Creed sleeves and MTG Arena avatar with the text, Everything Is Permitted, Available In-Store Now](https://media.wizards.com/2024/images/daily/splash_acr_bundles.webp)](https://pex8.adj.st/store/?adj_t=nr03woc&adj_deep_link=mtga%3A%2F%2Fplay.mtgarena.com%2Fstore%2F%3Fmtg_campaign%3DArena_MTGArena_MH3_Daily%26mtg_adgroup%3Dwizards-web-acr&mtg_campaign=Arena_MTGArena_MH3_Daily&mtg_adgroup=wizards-web-acr&adj_fallback=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dblog%26utm_campaign%3Dmh3-weekly-announcements-mtgarena&adj_redirect_macos=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dblog%26utm_campaign%3Dmh3-weekly-announcements-mtgarena&adj_redirect=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dblog%26utm_campaign%3Dmh3-weekly-announcements-mtgarena) 
+[![Nine Assassin's Creed sleeves and MTG Arena avatar with the text, Everything Is Permitted, Available In-Store Now](https://i.ormos.uk/51/30/5130b25de971df34997a57acfab4161b1c901303fad2003e5c1cbd3d546f4f31.webp)](https://pex8.adj.st/store/?adj_t=nr03woc&adj_deep_link=mtga%3A%2F%2Fplay.mtgarena.com%2Fstore%2F%3Fmtg_campaign%3DArena_MTGArena_MH3_Daily%26mtg_adgroup%3Dwizards-web-acr&mtg_campaign=Arena_MTGArena_MH3_Daily&mtg_adgroup=wizards-web-acr&adj_fallback=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dblog%26utm_campaign%3Dmh3-weekly-announcements-mtgarena&adj_redirect_macos=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dblog%26utm_campaign%3Dmh3-weekly-announcements-mtgarena&adj_redirect=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dblog%26utm_campaign%3Dmh3-weekly-announcements-mtgarena)
 
 *Magic: The Gathering® – Assassin's Creed®* is available in stores! Join the Brotherhood with two new *Assassins Creed®* bundles. Enter the Animus with [ten full-art basic lands inspired by the world of *Assassin's Creed®*](https://pex8.adj.st/store/?adj_t=nr03woc&adj_deep_link=mtga%3A%2F%2Fplay.mtgarena.com%2Fstore%2F%3Fmtg_campaign%3DArena_MTGArena_MH3_Daily%26mtg_adgroup%3Dwizards-web-acr&mtg_campaign=Arena_MTGArena_MH3_Daily&mtg_adgroup=wizards-web-acr&adj_fallback=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dblog%26utm_campaign%3Dmh3-weekly-announcements-mtgarena&adj_redirect_macos=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dblog%26utm_campaign%3Dmh3-weekly-announcements-mtgarena&adj_redirect=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dblog%26utm_campaign%3Dmh3-weekly-announcements-mtgarena).
 
@@ -232,11 +232,11 @@ Don the Hood and become Ezio on MTG Arena. Get the Ezio Avatar and nine assassin
 
 ## Preorder *Duskmourn: House of Horror* Play Booster Box on Amazon, Get a Special *MTG Arena* Sleeve
 
-[![Duskmourn: House of Horror Play Booster Box and promotional MTG Arena card sleeve](https://media.wizards.com/2024/images/daily/splash_promo_dsk_amazon.webp)](https://gtly.to/gVkZ_QDza) 
+[![Duskmourn: House of Horror Play Booster Box and promotional MTG Arena card sleeve](https://i.ormos.uk/a2/90/a29013298b03b17adfe5563b920a959b5f88a5f4a35bb39cc0c87533352abc30.webp)](https://gtly.to/gVkZ_QDza)
 
 Preorder a *Duskmourn: House of Horror* Play Booster box on [Amazon US](https://gtly.to/gVkZ_QDza) now through July 31 to receive a code on September 27 redeemable for a special *Duskmourn*-themed *MTG Arena* sleeve!
 
-![MTG Arena promo sleeve with art by Julie Dillon available when preordering Duskmourn: House of Horror on Amazon before July 31](https://media.wizards.com/2024/images/daily/sleeve_promo_dsk_amazon_julie_dillon.webp) 
+![MTG Arena promo sleeve with art by Julie Dillon available when preordering Duskmourn: House of Horror on Amazon before July 31](https://i.ormos.uk/f0/49/f049c5b5afb8e53791407fe9aadb4c333810535e8c7f4996125f52f431f9e47c.webp)
 
 You must [purchase a Play Boosters box directly from Amazon US](https://gtly.to/gVkZ_QDza) between June 28 and July 31. The code will be delivered and redeemable starting on September 27 after your order is shipped or fulfilled. Codes are valid for a year (through September 27, 2025) and are not available in all regions. [See additional terms and conditions](https://web.archive.org/web/20240715000000/https://magic.wizards.com/en/promotions).
 
@@ -320,9 +320,9 @@ The July 2024 Ranked Season begins June 30 at 12:05 p.m. PT (UTC-07:00) and ends
 *   Diamond Reward: 4 *Bloomburrow* packs + 1,000 gold + Harnesser of Storms card style + Three Tree City card style
 *   Mythic Reward: 5 *Bloomburrow* packs + 1,000 gold + Harnesser of Storms card style + Three Tree City card style
 
-![Harnesser of Storms card style](https://media.wizards.com/2024/images/daily/pcj1gq09iyn6.webp) 
+![Harnesser of Storms card style](https://i.ormos.uk/d0/67/d06757d004851fdfd3e35379dd33f52560a9af730f538729cf308890939cfd35.webp)
 
-![Three Tree City card style](https://media.wizards.com/2024/images/daily/km4l535y8bv6.webp) 
+![Three Tree City card style](https://i.ormos.uk/22/35/2235f67e3d0431d108b5f263216289bc1d562dbeeb2d25e316be0c76ef12f454.webp)
 
 * * *
 

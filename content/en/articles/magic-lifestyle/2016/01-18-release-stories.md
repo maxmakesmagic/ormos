@@ -90,7 +90,7 @@ Pro Tour player Serena Quinn gets pretty hyped for Release Day. (She also loves 
 
 If it's a Standard staple, Serena tries to make sure they have two playsets of the card. And even though she's a Pro Tour player, Serena isn't immune to the lure of foils. "I still like opening packs and I get excited when I open something rare and shiny," she admits. Don't we all, Serena, don't we all.
 
-![](http://media.wizards.com/2016/images/daily/LIFE20160118_Serena.jpg)
+![](https://i.ormos.uk/27/18/2718785d2c723c5cf24884977355f975c413cbfd6ca5eb547d8bb97a5ff2d673.jpg)
 
 *Serena gets ready to crack some playsets from* Return to Ravnica*.*
 
@@ -108,7 +108,7 @@ New player Nick DeFeo and his friends call their Release Day ritual "Booster Box
 
 Nick does not respond.
 
-![](http://media.wizards.com/2016/images/daily/LIFE20160118_Nick-B.png)
+![](https://i.ormos.uk/07/d3/07d39c08f33a2c62a2f9bced341c0fa6f350a3e70b1bde85075d901b43cc7153.png)
 
 *Nick's playgroup builds sealed decks and does battle.*
 
@@ -130,7 +130,7 @@ Steve hopes when little Benjamin gets older, he'll enjoy the game as much as Ste
 
 Whatever, Steve. You make the rest of us look bad. Benjamin...can you read yet? No, you can't, you're not even one year old. As soon as you learn to read, read this: play Rakdos. You won't regret it.
 
-![](http://media.wizards.com/2016/images/daily/LIFE20160118_Steve-Packs.png)
+![](https://i.ormos.uk/b4/91/b491c7230af728e3ab0883dd1235faf929a754583110b19e7f812a3289247c28.png)
 
 *Steve's draft set collection for his nephew so far, and the adorable Benjamin.*
 
@@ -142,15 +142,15 @@ The way we celebrate Release Day in the US isn't so different from the rest of t
 
 Side note: *The Joy of Opening Packs Together* is my new series for PBS where I sit in an empty studio and open packs for the viewers. I enjoy all the happy little rares.
 
-![](http://media.wizards.com/2016/images/daily/LIFE20160118_Maria.jpg)
+![](https://i.ormos.uk/7c/e1/7ce1f6f76da14743192f7df5af5322753e4b43b4b2a87c8fdff045965e4c6260.jpg)
 
 Yuuichi's store uses Release Day as an opportunity to easily welcome new players into the world of *Magic*.
 
 "We keep the events casual," he says. "Players can talk to each other during drafts, there is no time limit, and they can review picks." After the draft has ended, the rares are distributed among the players in the pod. I guess when it comes to loving *Magic*, things aren't so different on the other side of the globe.
 
-![](http://media.wizards.com/2016/images/daily/LIFE20160118_Japan-1.jpg)
+![](https://i.ormos.uk/9c/6c/9c6c21d74d32c4d393df5f6b896eea7af5aacffe6eb05c860b8e53078de3acdf.jpg)
 
-![](http://media.wizards.com/2016/images/daily/LIFE20160118_Japan-2.jpg)
+![](https://i.ormos.uk/07/63/07638713faea998b2bec5b081448cf35e0bb65f454b95f242997e7952baf254c.jpg)
 
 *アノアデザイン celebrates Release Day.*
 
@@ -164,7 +164,7 @@ Miles and miles and miles away from Japan, they'll be celebrating the release of
 
 One especially exciting event happened during *Battle for Zendikar*. "We had a player open a *Zendikar Expedition* in their Prerelease pool, then draft one the following week on release. They were pretty pumped."
 
-![](http://media.wizards.com/2016/images/daily/LIFE20160118_F2F-1.jpg)![](http://media.wizards.com/2016/images/daily/LIFE20160118_F2F-2.jpg)
+![](https://i.ormos.uk/09/41/09419fc49f92e9a936d70de906b23e137b03491360bf4b15176d6dc1b826a1a1.jpg)![](https://i.ormos.uk/e1/19/e119603a3e8730f4b3d6db720801493b8296491c198bb132c0095917cb94b61b.jpg)
 
 *Nothin' better than Release Day.*
 
@@ -176,11 +176,11 @@ For example...
 
 "Your store snacks sound like what I have on my Pinterest board," I say, as I book my plane ticket to Canada.
 
-![](http://media.wizards.com/2016/images/daily/LIFE20160118_F2F-3.jpg)
+![](https://i.ormos.uk/31/f7/31f7da6b0f839c68b718de55f4562e95a25bab46e0a410976268c8de0eff05a6.jpg)
 
 *Face to Face Games serves up awesome snacks.*
 
-![](http://media.wizards.com/2016/images/daily/LIFE20160118_Nissa-Oath.png)
+![](https://i.ormos.uk/1c/c2/1cc2bdf1fde3679b9b112af3b83cb71c3773ee5a4a2b890e350a149ccb49f9c1.png)
 
 Release Day is all about celebrating the new and looking forward to what the future holds. Daniel is among the people who will be brewing up some new Standard shenanigans as he watches the countless packs getting cracked. "I'm hoping there will be some new tools for [Rally the Ancestors](https://web.archive.org/web/20160118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Ancestors) or Aristocrats decks," he says. "Graveyard synergies are extremely fun, and I love it when a pile of seemingly bad cards is able to randomly win the game."
 

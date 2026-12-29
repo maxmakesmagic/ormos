@@ -58,7 +58,7 @@ His opponent, Royce Walter is a Software Developer from Syracuse, New York. Desp
 
 In the first game, Jordan got off to a fast start with [Delver of Secrets](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) into [Young Pyromancer](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer).
 
-![](http://media.wizards.com/2015/events/gpnj14/qf_jordan.jpg)
+![](https://i.ormos.uk/48/5d/485d939ff64e05771248d169111b29366c1593097c46ba6e015e07f166420075.jpg)
 
 The pressure mounted quickly and Walter was forced to go for his combo. A well-timed [Force of Will](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) from Jordan was enough to force a second game.
 
@@ -68,7 +68,7 @@ The second game would be even faster, with Walter actually winning on the first 
 
 Jordan 1 - 1 Walter
 
-![](http://media.wizards.com/2015/events/gpnj14/qf_walter.jpg)
+![](https://i.ormos.uk/b3/ba/b3baf6b4da6035c302329ae92a1ef60dbc48e155f8bcc180c191c838b00e4ef9.jpg)
 
 Jordan looked to be on the table with [Young Pyromancer](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer) in the third game, but Walter used [Cabal Therapy](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) to strip [Force of Will](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) from his hand. Then, as Storm decks often do, Walter generated enough mana and storm count to fire off a lethal Tendrils on the second turn of the game.
 

@@ -455,7 +455,7 @@ Adam Prosak
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Details_Static.png)](https://web.archive.org/web/20140427185532/http://www.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm) [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20140406121204/http://www.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros) [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=[%20Theros%20]) 
+[![](https://i.ormos.uk/02/ee/02ee7e0068e350463f2c7f92594837ea7cf5486b9f7000f6bad050a63be30af1.png)](https://web.archive.org/web/20140427185532/http://www.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm) [![](https://i.ormos.uk/c3/a7/c3a7e15fe1cbf59d1b9ab535960ab62210eb63a5633b739de0530c33739a9917.png)](https://web.archive.org/web/20140406121204/http://www.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros) [![](https://i.ormos.uk/35/00/350061253df6d4997cf732c2f0e8c558efc73e1e6d82ffbe696877dbc55d4198.png)](https://web.archive.org/web/20131206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=[%20Theros%20])
 
   
   
@@ -463,7 +463,7 @@ Adam Prosak
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

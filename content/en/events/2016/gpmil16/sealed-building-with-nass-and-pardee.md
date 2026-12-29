@@ -58,7 +58,7 @@ This is often how longtime friends—and now both Pro Tour Top 8 players—Matt 
 
 Together, they always interact with punctuated pure honesty, and punctuated pure trolling. Listening to them, you know they've been doing all this stuff together for a while.
 
-![](http://media.wizards.com/2016/events/gpmil16/gpmil_sealed_nass_pardee.jpg)
+![](https://i.ormos.uk/51/55/5155499e88f4097729b5dcee6f517d9964bc9d750b9e7ffd1485f7acefa89efc.jpg)
 
 When they sat down with the [Kaladesh Practice Sealed Pool](/en/events/2016/gpmil16/gp-practice-sealed-build)—that we saw Shaheen Soorani, Brandon Nelson, and Christian Calcano [fiddle with earlier](/en/events/2016/gpmil16/sealed-building-with-soorani-nelson-and-calcano)—they often working both sides of a coin to figure out the best build, sometimes in sync, sometimes looking for that syncing channel.
 
@@ -70,7 +70,7 @@ As Nass went through the colors, he kept asking, "What are the highlights?" to k
 
 Nass laughed when he got to the blue pile. "\[Our\] Blue has all the flying creatures that people think are good, but really aren't at all." He held up [Weldfast Wingsmith](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weldfast+Wingsmith) and [Wind Drake](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Drake), specifically, although [Long-Finned Skywhale](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Long-Finned+Skywhale) was right there too. "These look like 'real' *Magic* cards, but they're not."
 
-![](http://media.wizards.com/2016/events/gpmil16/gpmil_sealed_nasspardee_building.jpg)
+![](https://i.ormos.uk/4b/77/4b770486f2a75900758dcd94fd47a87cc05a163868eb046fc2a3db4a3581d9bb.jpg)
 
 After cycling through the rest, while Pardee tossed the unplayables of each color diligently, Nass concluded, "I think our Green is a slam dunk; It's legit good."
 
@@ -88,7 +88,7 @@ After that build, they went straight to Nass's Temur Energy as promised. "Get th
 
 "*If* I built this, I would probably go greedy and go double-off-color. You need too." Nass added. But his tense was foretelling.
 
-![](http://media.wizards.com/2016/events/gpmil16/gpmil_sealed_temuremerge.jpg)
+![](https://i.ormos.uk/bd/e9/bde9ec5a6fc279579fb7cacb8ad5c0b48d343bc01f733d8266def3e60d95221f.jpg)
 
 Their joint enthusiasm to the deck soon faded.
 
@@ -102,7 +102,7 @@ The pair kept slightly disagree on everything. Pardee liked [Fortuitous Find](ht
 
 Then, they stood back and checked out the pile broadly. It looked pretty good to both of them. But when it came to deciding which was better—Green-White or Black-Green—they disagreed again. How many [Midnight Oil](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Oil) to include if any; was [Live Fast](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Live+Fast) better than the second [Midnight Oil](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Oil); all that. They lined the two decks up side by side, both lamenting that [Syndicate Trafficker](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syndicate+Trafficker) is basically a 3/1 do-nothing either way.
 
-![](http://media.wizards.com/2016/events/gpmil16/gpmil_sealed_bwfirstpass.jpg)
+![](https://i.ormos.uk/5c/6c/5c6c6b073941b8ba3f1f8a05eb8318f02426071c3cba98b63ed215b814550204.jpg)
 
 Nass said, "Black-Green is just *worse* than Green-White."
 
@@ -110,7 +110,7 @@ Nass said, "Black-Green is just *worse* than Green-White."
 
 That's when Nass started his persuasion. He said, "What's the best card in Black?" Pardee brought up [Tidy Conclusion](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidy+Conclusion). "Ok," Nass continued, "What's the best card in White?" Pardee brought up Skywhaler's Shot, and they faced the cards off on the table. "Which one's better?" Nass asked. This continued down the line for the best four of five cards of each color.
 
-![](http://media.wizards.com/2016/events/gpmil16/gpmil_sealed_cardforcard.jpg)
+![](https://i.ormos.uk/52/f3/52f3f6d5ae38a9e43a838ddf3cad0d434f13af43a031c9647e5ce55e55f83d43.jpg)
 
 Though this method had its holes, it was a good way to visually compare. The two jostled between which card was slightly better, and in which circumstances. "You are only going to cast [Unlicensed Disintegration](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unlicensed+Disintegration) 65% of the time in your deck. That's gotta mean something, right?"
 
@@ -124,4 +124,4 @@ These two showed throughout this building process how well they know each, and h
 
 Though both players finally got their first individual Pro Tour Top 8s this year, with teamwork like this, the next time Team Pro Tours show up, they'll probably be up in the lights again—this time side by side.
 
-![](http://media.wizards.com/2016/events/gpmil16/gpmil_sealed_nasspardee.jpg)
+![](https://i.ormos.uk/94/21/94210fa88bbbcc5652111d26d262460d609591838928a9f2ee1d547e1f2774c1.jpg)

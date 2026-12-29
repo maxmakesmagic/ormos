@@ -65,7 +65,7 @@ Oh what? That's not a short enough time frame for you? Well then consider the ma
 
 Both Lee and McLaren have faced each other already this weekend, and playing the same decks, too. Lee's version of the [Jeskai Ascendancy](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy) Combo differs somewhat from many around the hall this weekend, which Lee attributes to the mana base more than his choice in spells, something he worked on with the *Magic* community in Hong Kong. 
 
-![](http://media.wizards.com/2014/events/ptktk/qf_lee_mclaren.jpg)
+![](https://i.ormos.uk/ef/b7/efb7d3a3271c03ab92f6cea86de537d06d6423b8d2c08934d1227924baf63b85.jpg)
 
 *Lee and McLaren did this dance once before in the event. McLaren was hoping that their previous match's results would repeat in the Quarterfinals.* 
 
@@ -79,7 +79,7 @@ Having finished in a higher place at the end of Round 16, McLaren chose to play 
 
 Lee confided in me last night that he did not feel this was a good match-up for him. He would need to win Game 1 so that he could hope to get lucky in one of the sideboarded games once McLaren had transformed his deck into an Anti-Jeskai Ascendency Combo killing machine. Lee starting the match with a mulligan tilted the odds just that little bit further in McLaren's favor.
 
-![](http://media.wizards.com/2014/events/ptktk/qf_lee.jpg)
+![](https://i.ormos.uk/0e/d1/0ed16fa036a17c2583521adab4596ed394e3c12c311e4a07c98a5c7d92293b25.jpg)
 
 *16th-ranked Lee Shi Tian can tell when he has an uphill battle ahead of him.* 
 
@@ -123,7 +123,7 @@ To give you an idea of what Lee's up against, here's how McLaren sideboarded:
 
 Game 2 began a little better for Lee, who played [Commune with the Gods](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commune+with+the+Gods) to find a [Kiora's Follower](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiora%27s+Follower), and followed that up with a turn four [Polukranos, World Eater](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater). However, Lee probably would have been better off had Polukranos's nickname been "Mantis Eater," because McLaren played two [Mantis Rider](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider)s in quick succession and a [Stoke the Flames](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames) on the Follower. 
 
-![](http://media.wizards.com/2014/events/ptktk/qf_mclaren.jpg)
+![](https://i.ormos.uk/1a/12/1a12a911d7a5e9eeb4c6ce802582130b5ddcd9cf28158b5dee06bac15f4ffcc1.jpg)
 
 *haun McLaren knows he's favored in this match.* 
 

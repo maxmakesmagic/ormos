@@ -208,7 +208,7 @@ And perhaps, again, the solution would become a flagship.
 
 Boros Reckoner could lock arms with Blasphemous Act, a one-minotaur bloodbath-to be, or join forces with Azorius Charm and Boros Charm, a triumph of resilience and life itself. It could be played in all different kinds of decks: beatdown, control, other beatdown,... even midrange! Although an ostensibly offensively packaged card, Boros Reckoner was perhaps more effective *against* offensive strategies when played in control decks: a veritable stop sign. 
 
-![](http://media.wizards.com/images/magic/daily/td/td241_stop.jpg) 
+![](https://i.ormos.uk/22/6e/226ee513445c28751b53896ae01191d1cff2fa0087167bb7ccf24dfa6bdd2a20.jpg)
 
   
 
@@ -335,7 +335,7 @@ Bigger decks—Ramp decks and Tokens decks for instance—might not get there qu
 
 Can it really be Fog? 
 
-![](http://media.wizards.com/images/magic/daily/td/td241_fog.jpg) 
+![](https://i.ormos.uk/c0/06/c00600ac17fd9792b1877057c1f05d7a5ba39e74feb0795db7c70baf67d8d38f.jpg)
 
   
 
@@ -415,9 +415,9 @@ Speaking of *Dragon's Maze*: Starting next week, Top Decks will bring you the la
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_FNM_Top.jpg) 
+![](https://i.ormos.uk/34/73/347328f66bffbdde1fe683201f4a65da6e30303a4b7bf473827e196b3f6d296e.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20130404000000/http://staging.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo) [![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20130404000000/http://staging.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/gatecrash/cig) 
+[![](https://i.ormos.uk/64/40/6440694adb8ea0012bb1ec3193d43d43dfaafee8d41ea0b7a14f2563c4638912.jpg)](https://web.archive.org/web/20130404000000/http://staging.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo) [![](https://i.ormos.uk/ca/3a/ca3a38cfcd067c0c81d2c94852517ce6ef6b833d1fe0abe32a41e9e5e08eb14f.jpg)](https://web.archive.org/web/20130404000000/http://staging.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/gatecrash/cig)
 
   
   
@@ -426,7 +426,7 @@ Speaking of *Dragon's Maze*: Starting next week, Top Decks will bring you the la
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
 
  
 

@@ -72,7 +72,7 @@ render_recovery: []
 
 ## *Shadows over Innistrad Remastered* Next Week!
 
-![Shadows over Innistrad launches March 21, 2023](https://media.wizards.com/2023/images/daily/en_hero_sir.jpg) 
+![Shadows over Innistrad launches March 21, 2023](https://i.ormos.uk/dc/16/dc166b02142a1c5e38afaf26514180bccf880ce1dd0b777fc31c320c9bdd2cc4.jpg)
 
 *Shadows over Innistrad Remastered* launches March 21—just a week away—so there's still time to [preorder your bundle](/en/articles/mtg-arena/2023/03-06-mtg-arena-announcements-march-6-2023#sirpreorder)! With the launch, there will be extra creepiness in your packs, too: Shadows of the Past!
 
@@ -89,7 +89,7 @@ Check out the article for all the [details on Shadows of the Past and card lists
 
 ## This Weekend: Arena Championship 2
 
-![Arena Championship 2, March 18–19](https://media.wizards.com/2023/images/daily/hero_ac2.jpg) 
+![Arena Championship 2, March 18–19](https://i.ormos.uk/b8/66/b8660b2a9d4e28860432f2ee69ee418829573d688a8e6f9a2d84cf45468ad5f4.jpg)
 
 The pinnacle of *MTG Arena* competitive play happens this weekend when Arena Championship 2 kicks off on March 18. [Some of the best *MTG Arena* players](https://magic.gg/standings/arena-championship-2) will challenge one another in *Phyrexia: All Will Be One* Traditional Draft and Traditional Historic matches to find the best of the best.
 
@@ -97,7 +97,7 @@ Check out [the Arena Championship 2 viewer's guide](https://magic.gg/news/arena-
 
 ## WeeklyMTG First Look at *The Lord of the Rings: Tales of Middle-earth™*
 
-![Tune into WeeklyMTG Tuesday, March 14, for a first look at The Lord of the Rings: Tales of Middle-earth](https://media.wizards.com/2023/images/daily/hero_weeklymtg_ltr_firstlook.jpg) 
+![Tune into WeeklyMTG Tuesday, March 14, for a first look at The Lord of the Rings: Tales of Middle-earth](https://i.ormos.uk/48/64/4864c342da95a1b11284c8441347e4ab681cdefa7acefe8d60aea253c91246d8.jpg)
 
 Your journey there and back again in *Magic: The Gathering* begins with *The Lord of the Rings: Tales of Middle-earth*. The characters you know and the story you love set out on a new adventure in this *Universes Beyond* set where you can join the filthy, cruel Hobbitses on their quest or seize the power of the dark lord to rule them all. This set is . . . Precious . . . to all of us.
 
@@ -105,7 +105,7 @@ Your journey there and back again in *Magic: The Gathering* begins with *The Lor
 
 ## *March of the Machine* Stories Begin Thursday
 
-![March of the Machine Magic stories begin Thursday, March 16](https://media.wizards.com/2023/images/daily/hero_story_eleshnorn.jpg) 
+![March of the Machine Magic stories begin Thursday, March 16](https://i.ormos.uk/b1/49/b1494f31524786f0815ab6204d571801d3f402b0e02e3e0ac586ff148d6e3193.jpg)
 
 Elesh Norn is making her move on the Multiverse, and the epic plane-spanning conflict is chronicled in the *March of the Machine* stories. [Check out the first episodes on Thursday, March 16](https://web.archive.org/web/20230313000000/https://magic.wizards.com/en/story).
 
@@ -194,7 +194,7 @@ The March 2023 Ranked Season begins February 28 at 12:05 p.m. PT and ends on Mar
 *   **Diamond Reward**: 4 *Phyrexia: All Will Be One* packs + 1,000 gold + Ossification card style + Dragonwing Glider card style
 *   **Mythic Reward**: 5 *Phyrexia: All Will Be One* packs + 1,000 gold + Ossification card style + Dragonwing Glider card style
 
-![Ossification card style](https://media.wizards.com/2023/images/daily/cardstyle_ossification.png) ![Dragonwing Glider card style](https://media.wizards.com/2023/images/daily/cardstyle_dragonwing_glider.png) 
+![Ossification card style](https://i.ormos.uk/c5/19/c519dafa926ec5b9a6992aeb3136ec9a75d0be84a812977234148a7db011261e.png) ![Dragonwing Glider card style](https://i.ormos.uk/20/97/20972573ec8d86758041f136025cb5e351b93af3c561ce3e2465361ecaaf12a1.png)
 
 * * *
 
@@ -209,5 +209,5 @@ Keep up with the latest *MTG Arena* news and announcements on:
 *   [*MTG Arena* YouTube channel](https://www.youtube.com/channel/UCjfPrgkpGi_5GCMDhxJwfpA)
 *   [*Magic: The Gathering* Discord channel](https://discord.gg/wizards-magic)
 
-![Puppet Jace pet of the month](https://media.wizards.com/2023/images/daily/pet_month_ebondeath.gif)  
+![Puppet Jace pet of the month](https://i.ormos.uk/a0/32/a0320043fc57fb6ce6566c18263317b8480fcbd03f47e1021b0229e40c761ad4.gif)\
  Get the Ebondeath pet of the month in the *MTG Arena* Store!

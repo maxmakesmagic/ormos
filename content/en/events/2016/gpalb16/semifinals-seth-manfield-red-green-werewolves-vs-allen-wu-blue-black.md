@@ -62,7 +62,7 @@ Could this 22-year-old student overcome the reigning World Champion?
 
 **Game 1**
 
-![](http://media.wizards.com/2016/events/gpalb16/SF---Wu.jpg)  
+![](https://i.ormos.uk/70/4c/704ce25dce58d5af3f67a3a9ab664a4be98afb28490c58d2bed3fe10a963c773.jpg)\
 *Allen Wu*
 
 Manfield had [Ravenous Bloodseeker](https://web.archive.org/web/20160418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Bloodseeker) for the first play that affected the board.
@@ -83,7 +83,7 @@ Allen Wu 1 - 0 Seth Manfield
 
 **Game 2**
 
-![](http://media.wizards.com/2016/events/gpalb16/SF---%283%29-Manfield.jpg)  
+![](https://i.ormos.uk/c9/2c/c92cad7f36f5f1c47f1caa1e4db0c5b9b821f1fca5329681fc0d87a7541663f2.jpg)\
 *Seth Manfield*
 
 Manfield was glad to be on the play in the second game of the match.

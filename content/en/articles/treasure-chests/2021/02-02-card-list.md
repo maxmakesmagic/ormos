@@ -344,7 +344,7 @@ archive_source:
 <tr id="b24-257"><td>Zendikar Rising Set</td><td>ZNR</td><td>5</td></tr></tbody></table></div><p><small><a href="#chest-page">Back to top</a></small></p>
 <h2 id="b25">Treasure Chest Avatars</h2>
 <p id="b26">The following Treasure Chest avatar can currently be found in the Bonus Slot. Each has a Relative Drop Rate of 1, meaning that each has an absolute 1% chance to appear and they will never appear together in the same Treasure Chest.</p>
-<img src="https://media.wizards.com/2020/images/daily/Infernal%20Pet%20Avatar.jpg" alt="Infernal Pet Avatar" width="256" height="210">
+<img src="https://i.ormos.uk/08/ee/08eedd81b311cc07a31b0e8ccf772da83ed52ba8874cf376aabd79b6d21d5fa9.jpg" alt="Infernal Pet Avatar" width="256" height="210">
 </div>
 <p><a href="/en/articles/treasure-chests/2020/11-18-card-list">← Earlier</a> · <a href="/en/articles/treasure-chests#year-2021">All 2021 lists</a> · <a href="/en/articles/treasure-chests/2021/04-12-card-list">Later →</a></p>
 </div>

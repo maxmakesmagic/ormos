@@ -194,7 +194,7 @@ Peering through the wheel's spokes, Rankle saw the queen's gloved hand lightly t
 
 As the two passed by him, Rankle caught a glimpse of Ayara's face. He felt like he'd been smacked by a troll. He couldn't breathe. He couldn't think. He just lay in the center of the road while knights spurred their horses onward and the carriage rolled over him, leaving strange black tracks in its wake.
 
-![](https://media.wizards.com/2023/images/daily/TL0WknNRWmo0.png)
+![](https://i.ormos.uk/67/00/6700704382a82b82adbb65f511d18cbb5dfa0f9448a414639a87b8621879bad6.png)
 
 Art by: [Anna Podedworna](https://web.archive.org/web/20230322000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Anna%20Podedworna%22])
 
@@ -302,7 +302,7 @@ But as he approached it, a low hum began emanating from its chest, and the spine
 
 Seeing as how the dwarf had a big axe *and* a shiny ring, Rankle followed.
 
-![](https://media.wizards.com/2023/images/daily/raopk7bblXe2.png)
+![](https://i.ormos.uk/74/56/7456bc839f887dd372ce7fd72bbec08836310d88b915073cdcd5d1c77690a697.png)
 
 Art by: [Viko Menezes](https://web.archive.org/web/20230322000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Viko%20Menezes%22])
 
@@ -402,7 +402,7 @@ A trumpet sounded, and the queen emerged from the grim castle. To Rankle's shock
 
 Rankle stared at the love potion clutched in his hands. "Perhaps I was too hasty in my affections."
 
-![](https://media.wizards.com/2023/images/daily/VDfifgrG8kpJ.png)
+![](https://i.ormos.uk/67/db/67db4781078cb101fed74eb880e17b7f43cf6c50407c5b46e8889663ee243381.png)
 
 Art by: [Anna Podedworna](https://web.archive.org/web/20230322000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Anna%20Podedworna%22])
 

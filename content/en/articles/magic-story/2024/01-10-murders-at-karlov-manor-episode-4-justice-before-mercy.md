@@ -172,7 +172,7 @@ Kellan looked confused but didn't resist her pulling him away. The other investi
 
 "Detective Proft went to speak with the prisoner in Azorius custody. When he got there, she was gone. They can't tell us where she went. A few of them have even gone so far as to imply that Proft may have had something to do with her disappearance." Kellan sounded personally offended by this challenge to his colleague's honor. Then he paused, frowning. "Did you need something?"
 
-![](https://media.wizards.com/2024/images/daily/xguMd4Cnn6pd.png)
+![](https://i.ormos.uk/fc/46/fc460f386895938f3ca29ed897b74d71382733abfb5002ec0ea4ddbc25cee794.png)
 
 Art by: [Andreas Zafiratos](https://web.archive.org/web/20240110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Andreas%20Zafiratos%22])
 
@@ -310,7 +310,7 @@ Kaya inclined her head respectfully toward him. "Master Kos," she said. "To what
 
 "I didn't realize you'd joined the Agency," said the ghostly figure. "Planning to start a cross-planar franchise?"
 
-![](https://media.wizards.com/2024/images/daily/TKrmoObRFMFF.png)
+![](https://i.ormos.uk/f2/87/f28789914148edb2293cf09dc5b6d82a9e1f55a9ce943d5b6794cf5fba66a781.png)
 
 Art by: [Jason A. Engle](https://web.archive.org/web/20240110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Jason%20A.%20Engle%22])
 
@@ -422,7 +422,7 @@ Judith's lips stretched in a long, thin smile. She waited to reply, clearly savo
 
 Judith raised a hand. "No. That's quite enough. You can go now. I've seen you."
 
-![](https://media.wizards.com/2024/images/daily/nKyVI13vNSJ8.png)
+![](https://i.ormos.uk/c8/4d/c84dc99f7523779a5638f69a90e6eb1d79be1c9a2c075d510e34f9e4650c043d.png)
 
 Art by: [Jodie Muir](https://web.archive.org/web/20240110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Jodie%20Muir%22])
 

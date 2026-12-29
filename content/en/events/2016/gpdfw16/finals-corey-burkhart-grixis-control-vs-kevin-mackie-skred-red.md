@@ -58,7 +58,7 @@ Standing in his way was Kevin Mackie, who set the Modern world on fire this week
 
 Combined with Burkhart's improbable undefeated run with Grixis Control, Mackie's Cinderella story with a rogue deck was a sign of how exploitable Modern's metagame entering Grand Prix Dallas was to the right deck with the right pilot.
 
-![](http://media.wizards.com/2016/events/gpdfw16/Finals-2-Shot.jpg)
+![](https://i.ormos.uk/f6/70/f67007fad6bce8f1d9fae0f873ff0279f3f3fcfaf273a3ce26288194d4e8a409.jpg)
 
 # The Games
 
@@ -70,7 +70,7 @@ Burkhart fought back to catch up. Snapcaster and Bolt took down one thopter, and
 
 [Skred](https://web.archive.org/web/20161106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skred) ended that plan, taking down the Tar Pit before attacking with his thopter to put Burkhart in [Lightning Bolt](https://web.archive.org/web/20161106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) range. Tanking on the play, Burkhart opted to play around the possible burn by burning his Bolt on the token. It fell, and [Anger of the Gods](https://web.archive.org/web/20161106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger+of+the+Gods) took out the Snapcasters following combat.
 
-![](http://media.wizards.com/2016/events/gpdfw16/Finals-Mackie.jpg)
+![](https://i.ormos.uk/18/2d/182d424d3a83ab743109aaea76bbcb5d4256700ad58d34de954a6f281a59f485.jpg)
 
 That left the game teetering on the edge, and it was Mackie that had the gamebreaker, resolving [Chandra, Torch of Defiance](https://web.archive.org/web/20161106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Torch+of+Defiance) on his next turn. That revealed [Eternal Scourge](https://web.archive.org/web/20161106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Scourge), which he cast. When [Stormbreath Dragon](https://web.archive.org/web/20161106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) followed on the next, Burkhart scooped up his cards.
 
@@ -78,7 +78,7 @@ As the second game developed, Burkhart suspended [Ancestral Vision](https://web.
 
 Facing down the planeswalker, Burkhart needed an answer, and he looked to the [Ancestral Vision](https://web.archive.org/web/20161106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision) to find it. Unfortunately, all it turned up was three lands to go along with the one he drew for his turn. The best he could manage was Tasigur, which at least served as a threat to Koth.
 
-![](http://media.wizards.com/2016/events/gpdfw16/Finals-Burkhart.jpg)
+![](https://i.ormos.uk/06/47/06475ec9449693d50e99bfa1d96628e44fc61d12a1b70dabe89438aafdbebc0a.jpg)
 
 That is, until [Skred](https://web.archive.org/web/20161106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skred) took it down. [Blood Moon](https://web.archive.org/web/20161106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) followed, and as Burkhart failed to find an answer Koth went ultimate. As the players and judges around the feature table looked for something to represent a Koth emblem, Burkhart took matters into his own hands.
 
@@ -86,4 +86,4 @@ That is, until [Skred](https://web.archive.org/web/20161106000000/https://gather
 
 **With that, Mackie is your Grand Prix Dallas champion!**
 
-**![](http://media.wizards.com/2016/events/gpdfw16/Finals-Aftermath.jpg)**
+**![](https://i.ormos.uk/8e/1e/8e1edec508476108621639d8f5f50ea892ce904182a15d4ea8cbbc2a54d53192.jpg)**

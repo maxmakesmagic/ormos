@@ -82,7 +82,7 @@ You play a land per turn, and maybe even accelerate with a touch of artifact man
 
 But *Ixalan* adds a new wrinkle: temporary mana—or as we know it, Treasure.
 
-![](https://media.wizards.com/2017/images/daily/D8087R7Y4I.png)
+![](https://i.ormos.uk/ec/4a/ec4ad92a7767930d5b59a60f7b9e8454a8a050bea964df2b0a3886c79100c35e.png)
 
 Treasure gives you in an interesting quandary: Is this mana going to be better spent now, or later? It's a pretty new question—and can make a big difference in the outcome of a game.
 
@@ -112,7 +112,7 @@ This question is all about thinking ahead. Do you want to play this creature now
 
 I'm reminded, in some ways, of the marshmallow test.
 
-![](https://media.wizards.com/2017/images/daily/BB20171109_Mallow.png)
+![](https://i.ormos.uk/6a/c2/6ac29a362129f4b13d8b63411bf5f0be8e5349077395aef23dd24af7a7d90a12.png)
 
 The Stanford marshmallow experiment was a psychology experiment performed with kids, where a marshmallow was put in front of them, and the kid was told that if they didn't eat that marshmallow, they would be given an additional marshmallow when the researcher came back.
 
@@ -136,7 +136,7 @@ At its core, Treasure is about tempo. You are spending a resource to get a tempo
 
 And when you do that, the relative power of your cards when deployed earlier matters a lot.
 
-![Charging Monstrosaur](https://media.wizards.com/2017/images/daily/cardart_XLN_Charging-Monstrosaur.jpg)
+![Charging Monstrosaur](https://i.ormos.uk/4e/99/4e99f51ac7df21ded2714b32ef550053551d9684911ca78ea335b2d2a301f61c.jpg)
 
 [Charging Monstrosaur](https://web.archive.org/web/20171110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Charging+Monstrosaur) | Art by [Zack Stella](https://web.archive.org/web/20171110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Zack+Stella%22%5d)
 
@@ -190,7 +190,7 @@ That is, unless you draw one.
 
 You do get another draw step between now and then. So, theoretically, you could find a card that costs four or less that you could cast.
 
-![Opt](https://media.wizards.com/2017/images/daily/cardart_XLN_Opt.png)
+![Opt](https://i.ormos.uk/e1/a4/e1a49bcae03b535f07f46b5d77c73b0bf28d9454fc49727bbfe2c83af24d2d9b.png)
 
 [Opt](https://web.archive.org/web/20171110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opt) | Art by [Craig J Spearing](https://web.archive.org/web/20171110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Craig+J+Spearing%22%5d)
 

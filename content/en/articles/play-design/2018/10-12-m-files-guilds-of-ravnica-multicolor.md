@@ -60,7 +60,7 @@ archive_source:
   sha256: b1ef4b16bb3cd2137bcaab559e3ba4d403657701b3d8fe75477070be1a057289
 render_recovery: []
 ---
-![](https://media.wizards.com/2018/images/daily/Mfiles2018.jpg)
+![](https://i.ormos.uk/fa/f7/faf79626a378410ba865c72ccca355ae4ee29d8e8d0c3380b5f181e2b713999e.jpg)
 
 You're here for the stunning conclusion to the *Guilds of Ravnica* M-Files. Don't forget to check out the first half of the series where we talked about monocolor cards [here](/en/articles/play-design/2018/10-05-m-files-guilds-of-ravnica-monocolor). Today, in true Ravnica fashion, we bring you all that sweet multicolor action.
 
@@ -74,23 +74,23 @@ Speaking of comments, click below to check out who you'll be hearing from today.
 
 ![](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg)**GSV** – Gavin Verhey, designer
 
-![](http://media.wizards.com/2016/images/daily/authorpic_Eli-Shiffrin.jpg)**ELI** – Eli Shiffrin, rules manager
+![](https://i.ormos.uk/dd/5b/dd5b36ed5c5c918218371bda13c7064cf292be614b36fc53d9679ecd6b71588e.jpg)**ELI** – Eli Shiffrin, rules manager
 
 ![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg)**KEN** – Ken Nagle, set designer
 
-![](https://media.wizards.com/2017/images/daily/authorpic_andrewbrown.jpg)**ABRO** – Andrew Brown, play designer
+![](https://i.ormos.uk/ae/44/ae44f5efd1b347b79dac49271ca1bb3fe5f3043d0369f06e99b86aa894d36fc6.jpg)**ABRO** – Andrew Brown, play designer
 
-![](https://media.wizards.com/2016/images/daily/mfiles_melissa-detora.jpg)**MDT** – Melissa DeTora, play designer
+![](https://i.ormos.uk/19/49/1949645a01d310c86c6b0ac3edcf907cff356780740f155304fc31430b5cc543.jpg)**MDT** – Melissa DeTora, play designer
 
-![](http://media.wizards.com/2017/images/daily/authorpic_natmoes.jpg)**NKM** – Nat Moes, editor
+![](https://i.ormos.uk/58/18/58182c8f04c91d292b0c044d72c2c3a5c48f40a95f28905aeed0ac4f507059d4.jpg)**NKM** – Nat Moes, editor
 
 ![](https://i.ormos.uk/cc/88/cc886ad1801d000e9f8ccad3e73a31d571306e9ce45cdc656ac198f23d06f9f0.jpg)**AF** – Aaron Forsythe, senior director of R&D
 
 ![](https://i.ormos.uk/2c/11/2c11e3c83c00b431c9ce63bd3fec77756dcb56c64267c66df8a0bdfce240983d.jpg)**TABAK** – Matt Tabak, editor
 
-![](http://media.wizards.com/2016/images/daily/Jules_Robbins.jpg)**JDR** – Jules Robins, designer
+![](https://i.ormos.uk/35/43/35438afe971b374c1becc398c36ffbc0f53d897202a99416ae4bdb18ebb4f244.jpg)**JDR** – Jules Robins, designer
 
-![](http://media.wizards.com/2015/images/daily/authorpic_ethanfleisher.jpg)**EEF** – Ethan Fleischer, designer
+![](https://i.ormos.uk/39/49/3949c350f34b7a828d48a053045a7bc1cd1619c5e23b3276653cb8b0dea83f04.jpg)**EEF** – Ethan Fleischer, designer
 
 ![](https://i.ormos.uk/a3/b8/a3b88e7d7f0d7e9bc111f4e1149c808d9a8720ad945e30ef48046e924f760e83.jpg)**DOUGB** – Doug Beyer, lead writer
 
@@ -100,13 +100,13 @@ Speaking of comments, click below to check out who you'll be hearing from today.
 
 ![](https://i.ormos.uk/10/d0/10d0efafaed92172c7bb146c04b6e71f82b6edbef0b7f8b7586ffbb4adaca9c1.jpg)**SPS** – Sam Stoddard, set designer
 
-![](https://media.wizards.com/2018/images/daily/authorpic_andrewveen.jpg)**VEENA** – Andrew Veen, designer
+![](https://i.ormos.uk/51/aa/51aa2e9958b47d78a992a5980d1d517432ec548b1682adc045d48830f8382a78.jpg)**VEENA** – Andrew Veen, designer
 
 ![](https://i.ormos.uk/ef/72/ef720e25ac1b4ff1389d81c9977841b7deca7e5cf8d15df7528af1b3635b7ad0.jpg)**DGH** – Dave Humpherys, set designer
 
-![](http://media.wizards.com/2018/images/daily/authorpic_donaldsmithjr.jpg)**DSJ** – Donald Smith, Jr., play designer
+![](https://i.ormos.uk/39/86/3986c2b117d52443524155fb683f803dfed074d3c8a6a7b491c36c132f752b92.jpg)**DSJ** – Donald Smith, Jr., play designer
 
-![](http://media.wizards.com/2015/images/daily/Bryan_Hawley.jpg)**BRYAN** – Bryan Hawley, play designer
+![](https://i.ormos.uk/8b/f8/8bf8b99d2d2a4ae192213f9c95a86e8da8d4ac6707a5b2e0affb9ff0d7f517a5.jpg)**BRYAN** – Bryan Hawley, play designer
 
 * * *
 
@@ -480,7 +480,7 @@ The initial design here was a costly convoke spell that made loads of tokens. Af
 
 Be sure to check out the amazing art by Zack Stella, who added a little something special. Can you find it?
 
-![](https://media.wizards.com/2018/images/daily/cardart_GRN_March-of-the-Multitudes.jpg)
+![](https://i.ormos.uk/8d/a6/8da69404da862694e75e2e4871505a1e4f8b94b790be42438af42e5aefa287c3.jpg)
 
 [March of the Multitudes](https://web.archive.org/web/20181012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+of+the+Multitudes) | Art by: [Zack Stella](https://web.archive.org/web/20181012000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Zack%20Stella%22%5D)
 

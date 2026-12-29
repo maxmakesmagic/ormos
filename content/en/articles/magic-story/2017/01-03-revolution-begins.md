@@ -85,7 +85,7 @@ Ghirapur was constantly reinventing itself. Buildings were torn down all the tim
 
 But there were places. Narrow alleys where too many shadows seemed to fall, spots where the permits for renovation kept failing to be approved, spaces that most simply circumnavigated out of habit. Chandra Nalaar followed closely behind her mother into one of these forgotten causeways, a hood pulled up over her hair, and her eyes cast firmly on the ground in front of her feet.
 
-![Concealed Courtyard](http://media.wizards.com/2016/images/daily/cardart_KLD_Concealed-Courtyard.jpg)
+![Concealed Courtyard](https://i.ormos.uk/9f/64/9f64ee15779cd4e44c182adb971338d1231123d7cf4c3fa57c0e3e7e26da87ec.jpg)
 
 [Concealed Courtyard](https://web.archive.org/web/20170103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Concealed+Courtyard) | Art by [Jung Park](https://web.archive.org/web/20170103000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jung+Park%22%5d)
 
@@ -165,7 +165,7 @@ Some of the group moved, but Chandra didn't cross the threshold. "You betrayed u
 
 Gonti gestured behind them, and a guard opened a wide door, revealing a glittering storeroom. "Fortuitously, I have some small experience at keeping the hands of the Consulate away from my valuables."
 
-![Art by Darek Zabrocki](http://media.wizards.com/2016/images/daily/c4rd4r7_Xpg73uSfqN.jpg)
+![Art by Darek Zabrocki](https://i.ormos.uk/13/6a/136ac0ba6fa28762dac1e8d58c915724258f4913441ac4738bc947b34002ba79.jpg)
 
 Art by [Darek Zabrocki](https://web.archive.org/web/20170103000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Darek+Zabrocki%22%5d)
 
@@ -177,7 +177,7 @@ Gonti's eyes glittered like stars in winter. "I expect that will depend on how u
 
 * * *
 
-![Art by Chris Rahn](http://media.wizards.com/2016/images/daily/c4rd4r7_eyedwOe3qz.jpg)
+![Art by Chris Rahn](https://i.ormos.uk/b7/45/b745e5e7fa28e34546e867bbc1444be85ae1eed8cfab92b4612b7d4ff8ed4016.jpg)
 
 Art by [Chris Rahn](https://web.archive.org/web/20170103000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 
@@ -209,7 +209,7 @@ Sram stopped chewing, considered, and left the pliers in his mouth as he turned.
 
 There was Kambal—*Consul* Kambal—with his shrewd eyes and his hovering attendants. Thick scents of camphor and sandalwood attar flooded the room; the man must have soaked his coat in it. The Consul, on the short side for a human, still loomed over Sram, and took evident pleasure in doing so.
 
-![Kambal, Consul of Allocation](http://media.wizards.com/2016/images/daily/c4rd4r7_K8Au3uuy6t.jpg)
+![Kambal, Consul of Allocation](https://i.ormos.uk/a2/2f/a22f5e741e616099cc8cbce37818641e000b27fa8c28f0efed48bf805fdde481.jpg)
 
 [Kambal, Consul of Allocation](https://web.archive.org/web/20170103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kambal%2C+Consul+of+Allocation) | Art by [Vincent Proce](https://web.archive.org/web/20170103000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Vincent+Proce%22%5d)
 
@@ -371,7 +371,7 @@ One of the renegades from the gondola stepped forward and removed her goggles—
 
 He stood up straight.
 
-![Pia Nalaar](http://media.wizards.com/2016/images/daily/c4rd4r7_ZTDJyldtW5.jpg)
+![Pia Nalaar](https://i.ormos.uk/c8/61/c8611833be162ec37165dc8fbc79bd615163a1a9c551b018339a875a2a82d603.jpg)
 
 [Pia Nalaar](https://web.archive.org/web/20170103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pia+Nalaar) | Art by [Tyler Jacobson](https://web.archive.org/web/20170103000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler+Jacobson%22%5d)
 
@@ -399,7 +399,7 @@ Lighting in the cavernous warehouse was dim, in part to conserve aether—the re
 
 In the middle of the vast, shadowy space sat the massive skyship, nearly as immense as the warehouse itself: the *Tezzeret's Ruin*.
 
-![Art by Christine Choi](http://media.wizards.com/2016/images/daily/c4rd4r7_stjEHCTVlS.jpg)
+![Art by Christine Choi](https://i.ormos.uk/01/aa/01aa8e3a0ee2c8129616031800e66fc87767649ad3e76f8a0a63091de003ba09.jpg)
 
 Art by [Christine Choi](https://web.archive.org/web/20170103000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Christine+Choi%22%5d)
 

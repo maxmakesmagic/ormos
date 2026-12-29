@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Mark Rosewater has been running his Question Mark trivia game show at *Magic* World Championships for at least 75 years (EDITOR: please fact-check this). This year, it was a cross between a trivia game show and a panel discussion, as each person who answered a question correctly got to ask Mark a question in return. And we have Mark's questions right here! You won't get to ask Mark your question, but you'll get to feel clever for knowing so much about *Magic*.
 
-![](http://media.wizards.com/images/magic/daily/events/worlds2010/questionmark_1.jpg)
+![](https://i.ormos.uk/4e/e7/4ee7a19b5480ea434f1b0923586a36a8e8109f22b3abb69368e5794e0b7c862e.jpg)
 
 **1) How many cards in Scars of Mirrodin have proliferate?**
 
@@ -72,7 +72,7 @@ Antiquities
 
 Affinity, entwine, equipment, and imprint
 
-![](http://media.wizards.com/images/magic/daily/events/worlds2010/questionmark_2.jpg)
+![](https://i.ormos.uk/7e/8c/7e8c7f68d5bf26f08dab7ea84f4c6b9e230afdbb72f4d00af3c341cb4579ba2c.jpg)
 
 **5) What was the first set to have poison counters?**
 
@@ -90,7 +90,7 @@ Six. Artifacts, Plains, Islands, Swamps, Mountains, and Forests
 
 Seven. [Copper Myr](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copper+Myr), [Gold Myr](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gold+Myr), [Ichorclaw Myr](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ichorclaw+Myr), [Iron Myr](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iron+Myr), [Leaden Myr](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaden+Myr), [Perilous Myr](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Myr), and [Silver Myr](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Myr)
 
-![](http://media.wizards.com/images/magic/daily/events/worlds2010/questionmark_3.jpg)
+![](https://i.ormos.uk/8c/83/8c831be9d86bbef1619b0c70d2830be7c3914fc52ed89083cb3cf645c00fa2b2.jpg)
 
 **9) Scars of Mirrodin uses charge counters. What was the first set to use charge counters?**
 
@@ -130,7 +130,7 @@ Alara, Kamigawa, Mirrodin, and Urza's
 
 [Skithiryx, the Blight Dragon](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skithiryx%2C+the+Blight+Dragon)
 
-![](http://media.wizards.com/images/magic/daily/events/worlds2010/questionmark_5.jpg)
+![](https://i.ormos.uk/e1/f7/e1f7174cd3b93ebcc71072e8a84e2c4e8ebe8defdf82986b215fa8fbc09a5344.jpg)
 
 **18) Name a creature in Scars of Mirrodin that has a power higher than its converted mana cost.**
 
@@ -148,7 +148,7 @@ Eighteen.
 
 Human Artificer
 
-![](http://media.wizards.com/images/magic/daily/events/worlds2010/questionmark_6.jpg)
+![](https://i.ormos.uk/93/43/9343331d2a35fe9060bf26939b8b18412c25fc2103b5558b54940641c4b6f047.jpg)
 
 **22) There are two repeats in Scars of Mirrodin that are not from Mirrodin block. What are they?**
 
@@ -174,7 +174,7 @@ Seven. [Lux Cannon](https://web.archive.org/web/20101211000000/https://gatherer.
 
 Three. They all do. [Elspeth, Knight-Errant](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Knight-Errant) was given errata to grant an emblem.
 
-![](http://media.wizards.com/images/magic/daily/events/worlds2010/questionmark_7.jpg)
+![](https://i.ormos.uk/62/45/6245acf311aaf58e21fe589dcc58db17902bf86bbc688f5091738451f89e582f.jpg)
 
 **28) Arrest is reprinted in Scars of Mirrodin. What was the first set it appeared in?**
 

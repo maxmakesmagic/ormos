@@ -190,14 +190,14 @@ Beyond that, MTGO will look exactly the same post-transition. All Leagues will s
 
 The MTGO support site's landing page contains a knowledge base with answers to the most frequently asked questions.
 
-![Support Home Page](https://media.wizards.com/2022/images/daily/bYfJ3l3cK0.jpg)
+![Support Home Page](https://i.ormos.uk/8a/ec/8aec0db9aa4de21b2b37b7e3fb9dbf9303a1a77a11004b3197e3bd612cd0b6e3.jpg)
 
 If you still need assistance at that point, you want to provide feedback, or you want to file for reimbursement:
 
 *   Click "Submit a request" at the top right of the landing page.
 *   Log in to the support site using the same username and password as MTGO.
 
-![Sign-In Page](https://media.wizards.com/2022/images/daily/HGg9KdWcDI.jpg)
+![Sign-In Page](https://i.ormos.uk/fd/08/fd0819d0e26867620192cfc03d40d07e2fa1abfb45f17e679af7cc245eb4c439.jpg)
 
 *   Fill out the support form as completely as possible.
 
@@ -207,7 +207,7 @@ If you still need assistance at that point, you want to provide feedback, or you
 
 **A**: Like past systems, *Magic Online* will have a forum available when we come up from transition downtime. That forum will be accessible at [forums.mtgo.com](https://forums.mtgo.com/). If someone has already reported your issue, you can upvote it.
 
-![Forums Home](https://media.wizards.com/2022/images/daily/TZeaHjGJJU.jpg)
+![Forums Home](https://i.ormos.uk/aa/77/aa776be23f4375afe6b4a698b9e8e46027ac4a7d5c7f032d2e91d49e87b7983c.jpg)
 
  
 

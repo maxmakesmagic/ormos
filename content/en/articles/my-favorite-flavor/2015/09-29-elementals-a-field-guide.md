@@ -78,7 +78,7 @@ Back in the early 1500s, well before the advent of the periodic table, a Greek a
 
 Elementals have been part of *Magic* from the beginning. *Alpha* has four Paracelsus-style Elementals, and if you played *Magic* back in the '90s, you might remember them:
 
-![](http://media.wizards.com/2015/images/daily/MFF20150928-Elementals.png)
+![](https://i.ormos.uk/d6/b1/d6b176c0a6aac68173f96436910d1f4586dd9d9aad81d4edc7396f75de2f1447.png)
 
 These four Elementals hail from the earliest days of *Magic* design, so there isn't much mechanical cohesion between them. [Air Elemental](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Elemental) flies, but the other three are vanilla creatures. Garfield used flavor text, not game mechanics, to explain his Elementals' personalities. Through this text, we learn that [Water Elemental](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Water+Elemental)s are fickle, [Fire Elemental](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire+Elemental)s are ruthless, [Earth Elemental](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earth+Elemental)s are strong, and [Air Elemental](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Elemental)s are whimsical. I can't help but think that if *Alpha* were released using today's design sensibilities we'd have gotten one Elemental in each color and each would have a color-specific and evocative keyword.
 
@@ -94,7 +94,7 @@ More specific variants of the *Alpha* Elementals were also printed during this e
 
 This doesn't mean there wasn't innovation going on, though. Check out these four cards:
 
-![](http://media.wizards.com/2015/images/daily/MFF20150928-Elementals2.png)
+![](https://i.ormos.uk/ee/b7/eeb7dedb631626eb2914d8c5ba47c957706a8d300e4788d4aee6cb34fe35de44.png)
 
 These cards may have been printed years apart, but they are united by what they represent: new ways of thinking about Elementals.
 
@@ -108,7 +108,7 @@ These cards may have been printed years apart, but they are united by what they 
 
 Mirrodin doesn't have many Elementals—there are thirteen in all six sets combined—but the ones that do exist are interesting. [Plasma Elemental](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plasma+Elemental) and [Quicksilver Elemental](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksilver+Elemental) are cool attempts at reimagining the idea of a water Elemental on a plane where almost everything is made from metal. [Spark Elemental](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spark+Elemental) continues the [Skizzik](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skizzik) idea of giving electric and lightning Elementals to red. [Tornado Elemental](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tornado+Elemental) explores the possibility of giving air Elementals to green in the vein of [Desert Twister](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desert+Twister).
 
-![](http://media.wizards.com/2015/images/daily/MFF20150928-Elementals3.png)
+![](https://i.ormos.uk/32/eb/32ebb8f2fdc46e973a580ec3f69b0baf780667ef347badf18642f72ff2efa492.png)
 
 Mirrodin also has a few conceptual Elementals. [Desecration Elemental](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Elemental) is a new take on horror, [War Elemental](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=War+Elemental) follows in the chimeric footprints of [Time Elemental](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Elemental), and [Ageless Entity](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ageless+Entity) somehow manages to seem more alien than both of them.
 
@@ -138,7 +138,7 @@ Ravnica also gave us [Molten Sentry](https://web.archive.org/web/20150929000000/
 
 Ravnica doesn't have many conceptual Elementals, but [Cobblebrute](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cobblebrute), [Wayfaring Temple](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wayfaring+Temple), and [Rumbling Slum](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rumbling+Slum) bring the cityscape to life in a (literally) concrete but evocative manner. Ravnica also introduces the Weirds, an Izzet fusion of water and fire Elementals.
 
-![](http://media.wizards.com/2015/images/daily/MFF20150928-Elementals4.png)
+![](https://i.ormos.uk/6e/36/6e36a9eaa94585c3a1c527d2bb74b555847ff5e9ae611b206c7e95861283e517.png)
 
 # The Elementals of Lorwyn and Shadowmoor
 
@@ -156,7 +156,7 @@ Beyond the Flamekin, *Lorwyn* is filled with the biggest rogue's gallery of conc
 
 Mechanically, paying an evoke cost is a way to represent the idea of the creature without having the creature itself in play. From a flavor perspective, though, these are among the most evocative creatures in *Magic*—cards designed to conceptually represent abstract ideas. The cycle of rare Elemental Incarnations ([Guile](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guile), [Hostility](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostility), [Purity](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purity), [Vigor](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vigor), and [Dread](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dread)) are the clearest examples, but cards from [Mournwhelk](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mournwhelk) to [Mulldrifter](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) take an abstract approach toward Elemental representation. Talk about a [Horde of Notions](https://web.archive.org/web/20150929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horde+of+Notions)!
 
-![](http://media.wizards.com/2015/images/daily/MFF20150928-Elementals6.png)
+![](https://i.ormos.uk/bd/35/bd3573708805fdb548a792fb336144c6303a4ebd1ab570bee006436f09d298e9.png)
 
 # The Elementals of Alara
 

@@ -74,7 +74,7 @@ The start of the 2014–2015 Premier Play season, where everyone once again begi
 
 The Standard format continued on in Utrecht last weekend, as 1,509 players made the trek to the Netherlands in order to battle with their best 60-card concoctions, many with the goal of a Pro Tour invitation and a trophy, others with the hopes of starting the Premier Play season strong with a good early finish.
 
-![](http://media.wizards.com/images/magic/daily/op/player_winner_rottman_op20140813.jpg)  
+![](https://i.ormos.uk/02/f6/02f689abb34ee5b4977c4032474f23ec8f931bf418c885f85fd01b2b055410f6.jpg)\
 *Oliver Polak-Rottman*
 
 In the end, it was Austrian Oliver Polak-Rottman who emerged victorious through the weekend on the back of Blue Devotion. This was an interesting development, as the Blue Devotion archetype made few waves (har har) at [Pro Tour *Magic 2015*](/en/articles/event-coverage/undated/pro-tour-magic-2015-coverage-events) the weekend before. In fact, many teams chose decks on the hopes that Blue Devotion would be underrepresented, and they were correct.
@@ -91,7 +91,7 @@ Here are a couple of highlights from reporters Tobi Henke and Oliver Gehrmann fr
 
 However, Utrecht was not the only Grand Prix that was happening last weekend. In Portland, many players stayed after the Pro Tour to compete in teams of three in last weekend's Team Sealed main event. Three of those players included No 2.-ranked player Owen Turtenwald, third-ranked player and [new DailyMTG.com columnist](https://web.archive.org/web/20220517103449/https://magic.wizards.com/en/articles/archive/257841) Reid Duke, and No. 4 William Jensen.
 
-![](http://media.wizards.com/images/magic/daily/op/player_winner_duke_jensen_turtenwald.jpg)  
+![](https://i.ormos.uk/21/7b/217bd64a8c4b84125d7f2b6f85b6a8b6c66c440d1e105608c133f0179e826d5c.jpg)\
 *Reid Duke, William Jensen, and Owen Turtenwald*
 
 Naturally, they won. The three Platinum pros, commonly referred to in social media as the [Peach Garden Oath](https://web.archive.org/web/20140813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peach+Garden+Oath) Brothers, had an incredible 2013–2014 season, and with their win last weekend, they're off to an amazing start for this season as well.

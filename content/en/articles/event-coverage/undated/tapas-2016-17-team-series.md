@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/teamlogos/tapas.jpg)
+![](https://i.ormos.uk/17/e9/17e9bd4b7755b99df6a597267c4b3c1731e550537b3190890176ec158c7481df.jpg)
 
 Relatively new to the Pro Tour scene, Tapas features the Australian World *Magic* Cup team that just recently earned a Top 8 at 2016's event joining together with some fresh faces from down under.
 

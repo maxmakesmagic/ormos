@@ -84,7 +84,7 @@ But it is the best hour the humans of Stensia have had in weeks. With the moon h
 
 For when the vampires wake from their little jest, they will doubtless hunger, and when they hunger, they hunt, and when they hunt, people die.
 
-![](https://media.wizards.com/2021/images/daily/hwysd6F6we.jpg)
+![](https://i.ormos.uk/c5/1d/c51d7eeb8818eb4cdf4f0b5a98988dc0ad61b634babcc31e469378819501945d.jpg)
 
 Art by: [Lucas Graciano](https://web.archive.org/web/20211028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Lucas%20Graciano%22%5D)
 
@@ -152,7 +152,7 @@ He can only hope she, too, is sleeping soundly.
 
 * * *
 
-![](https://media.wizards.com/2021/images/daily/27sd6webed.jpg)
+![](https://i.ormos.uk/6f/9d/6f9d22ad32c399f632c266094bec589421dbf745283010467810333efb8e17e4.jpg)
 
 Art by: [Ilse Gort](https://web.archive.org/web/20211028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ilse%20Gort%22%5D)
 
@@ -262,7 +262,7 @@ Adeline kneels. "You've already helped plenty," she says. From the folds of her 
 
 * * *
 
-![Sorin the Mirthless](https://media.wizards.com/2021/images/daily/DNnjysdt2d.jpg)
+![Sorin the Mirthless](https://i.ormos.uk/2e/1c/2e1cb14d0ec64f7a76f840b657a1efecfcb357bde961ff4bd2baebbeab10a01d.jpg)
 
 Sorin the Mirthless | Art by: [Martina Fackova](https://web.archive.org/web/20211028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Martina%20Fackova%22%5D)
 
@@ -338,7 +338,7 @@ The only thing keeping him from smashing it is the thought that his grandfather 
 
 Onward. His grandfather rests in a mausoleum at the very end of the corridor, protected by a massive stone door. Often, Edgar woke for small spells. Sorin left him books for those cases—things he thought exemplified the current state of Innistrad. Sometimes, when he needed his grandfather's counsel, he would even wake him. The two would speak in the drawing room of the dead, and when it was done, Edgar would rest once more. It always left Sorin feeling like a child—but the advice had not once failed him.
 
-![Fateful Absence](https://media.wizards.com/2021/images/daily/Cciweuhsd7.jpg)
+![Fateful Absence](https://i.ormos.uk/cc/ae/ccae4a7bf5be4ddca265d2ad57acd1c400b399216e556af3ee2c202fb1b8877b.jpg)
 
 Fateful Absence | Art by: [Eric Deschamps](https://web.archive.org/web/20211028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Eric%20Deschamps%22%5D)
 
@@ -388,7 +388,7 @@ And, if honesty is the name of the hour. . .
 
 He throws the letter upon the table. The thief snatches it up first, the pyromancer leaning over her shoulder to read. Like a child, the latter cannot conceal her shock.
 
-![Wedding Invitation](https://media.wizards.com/2021/images/daily/nwuys7dbwe.jpg)
+![Wedding Invitation](https://i.ormos.uk/75/c9/75c9af7cbdd2090dfe2dcfaa885e692f53d2b50e0a375c8aa71edd1a5d32d8b0.jpg)
 
 Wedding Invitation | Art by: [Justyna Gil](https://web.archive.org/web/20211028000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Justyna%20Gil%22%5D)
 

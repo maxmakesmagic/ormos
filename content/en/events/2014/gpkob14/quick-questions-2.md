@@ -54,15 +54,15 @@ render_recovery: []
 ---
 What deck are you most afraid of this weekend?
 
-![](http://media.wizards.com/2014/events/gpkob14/kao_mihara2.jpg)
+![](https://i.ormos.uk/c5/3d/c53d844785f7e9255761cae8116ddf860e207ab57732bcb69a2baa93a15c9264.jpg)
 
 ***Makahito Mihara:** – The Rock* 
 
-![](http://media.wizards.com/2014/events/gpkob14/kao_yasooka2.jpg)
+![](https://i.ormos.uk/64/31/64313890c8de1c2c8317134dc6074b9adcb569ba94c663d17ea6f6bdf139b3d3.jpg)
 
 ***Shota Yasooka:** – Tron* 
 
-![](http://media.wizards.com/2014/events/gpkob14/kao_watanabe2.jpg)
+![](https://i.ormos.uk/61/bd/61bd2315c6e88b4ab490323e9ba78306f61bdd328cf468dad1db9ad9cdd1ddec.jpg)
 
 ***Yuuya Watanabe:** – Burn* 
 
@@ -70,7 +70,7 @@ What deck are you most afraid of this weekend?
 
 ***Kuo Tzu Ching:** – Merfolk and Storm* 
 
-![](http://media.wizards.com/2014/events/gpkob14/kao_tsumura2.jpg)
+![](https://i.ormos.uk/d0/e1/d0e1a99a6eec33366ec24d3240b392cd754d31b0cda5afee77d0c28d8df11713.jpg)
 
 ***Kenji Tsumura:** – Affinity* 
 

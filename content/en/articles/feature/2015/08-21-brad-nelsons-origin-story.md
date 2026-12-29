@@ -65,7 +65,7 @@ A titan of *Magic Online*'s earlier days and now a titan of professional *Magic*
 
 Originally more recognized by his *Magic Online* username "FFFreak," Nelson is now primarily recognized by his first and last name at every tournament he goes to. When he isn't regularly providing content as one of StarCityGames.com's pro players, Brad Nelson can be seen traveling the world, crushing virtually every Standard event that he plays in.
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_nelson.jpg)  
+![](https://i.ormos.uk/7e/6e/7e6e7b8df0d151735b9b02fb684a755d6deb4cfdfd6cf6bc04bf29aeb3554364.jpg)\
 *2015 World Championship Competitor Brad Nelson*
 
 However, Nelson's beginnings with *Magic* go even before his ascension toward one of *Magic Online*'s most feared players.

@@ -100,7 +100,7 @@ Playing in events isn’t all food and fun, or is it? Even playing the game they
 
 “Yesterday I played a red-green ferocious deck with no ability to win and no playables,” Froehlich continued, adding some modest exaggeration given their undefeated record. “We thought Luis’ deck was good but I think we overstated it. We just ran really well. In the last couple Grand Prix I took the best deck so I was happy to take the bad one this time.”
 
-![](http://media.wizards.com/2015/events/gpsj15/gpsj_pbod2.jpg)  
+![](https://i.ormos.uk/07/a0/07a0a09f47a622138c20d3c49860eb1b09867eaaf8e10cd6621a77a17ec6d1f7.jpg)\
 *Paul Cheon (left) and Luis Scott-Vargas (center) watch as Eric Froehlich fought to find a win in round 10. His opponent’s mistake ensured their record remained untouched.*
 
 While Cheon had one hope to play in Pro Tour *Fate Reforged* next weekend – *win* Grand Prix San Jose today – both Froehlich and Scott-Vargas had been testing. How did they balance out looking into the new Modern format against Team Limited?

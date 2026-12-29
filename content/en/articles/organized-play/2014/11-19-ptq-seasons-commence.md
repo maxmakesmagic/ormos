@@ -66,7 +66,7 @@ No time for small talk today, everyone. There's a lot to get into, and a whole l
 
 Starting in December, you'll have not one, but *two* Pro Tours to qualify for! The Pro Tour Qualifier season that awards invitations and airfare to Pro Tour *Dragons of Tarkir* kicks off at the same time as the Preliminary Pro Tour Qualifier round that will start players down their path to qualifying for the Pro Tour in Vancouver, Canada that is set to take place July 31 to August 2.
 
-![](http://media.wizards.com/2014/images/daily/graphic_PTDTK.png)
+![](https://i.ormos.uk/bd/c7/bdc706245f2683e9e07b24386f45493494c456842fa4293530b4321527efbb2b.png)
 
 As a reminder, the PTQ season for *Dragons of Tarkir* and the Preliminary PTQ round for Pro Tour Vancouver 2015 *will be running concurrently*. This means that from December 6, 2014 through February 22, 2015, players will have opportunities to compete in tournaments for the following two event types.
 
@@ -94,7 +94,7 @@ This weekend features Grand Prix Ottawa, where players looking to show off their
 
 However, aside from the main event, GP Ottawa will also feature a huge selection of side events starting Friday. Many of these events offer up a sweet playmat featuring the art from [Ashcloud Phoenix](https://web.archive.org/web/20141119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashcloud+Phoenix) (while supplies last), so if you're planning to go, be sure to enter one to pick up your own!
 
-![](http://media.wizards.com/2014/images/daily/gpplaymat_ottawa2014.png)
+![](https://i.ormos.uk/61/68/61688dcec8c5c500e9d2e452af4c20498572c1c01bce4dba1578a3b7b603de41.png)
 
 All players who make it to Day Two will receive the playmat too, and Super Sunday Series events at GP Ottawa will guarantee you a playmat as well.
 
@@ -110,7 +110,7 @@ You can see a complete schedule of *Magic* events taking place the event [here](
 
 We're officially less than two weeks away from the star of 2014 Worlds Week, featuring the [2014 World Championship](https://web.archive.org/web/20141119000000/http://magic.wizards.com/en/content/fact-sheet-2014-magic-world-championship) and [2014 World *Magic* Cup](https://web.archive.org/web/20141119000000/http://magic.wizards.com/en/content/event-information-2014-world-magic-cup) ! The World Championship's first two days will be held on December 2 and 3, while the first two days of the World *Magic* Cup will be held on December 5 and 6. Both events will host their playoff matches and conclude on Sunday, December 7, starting with the World *Magic* Cup Top 8, followed by the Top 4 matches of the World Championship.
 
-![](http://media.wizards.com/2014/images/daily/graphic-MTG-WorldsWeek.png)
+![](https://i.ormos.uk/c6/33/c633f619f475052bb71c2943bea314cb81c1643ca3f091ce79ccfe726b196d2a.png)
 
 Leading up to the big week, we've been featuring profiles of the 24 competitors you'll find in the 2014 World Championship this year. Below is a list of published profiles up until this point, so if you'd like to learn more about the competitors playing in *Magic*'s most prestigious event, click on the links below and get to know some of *Magic*'s best players!
 
@@ -141,7 +141,7 @@ Two Constructed Grand Prix took place last weekend, each showcasing formats feat
 
 First up was Grand Prix Madrid, featuring Modern for the first time since the release of *Khans of Tarkir*. The big fear going into the weekend was of [Jeskai Ascendancy](https://web.archive.org/web/20141119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy), a card that generated a large amount of controversy upon release. However, the reality is that the deck made a very small showing.
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Madrid-Black%202.png)
+![](https://i.ormos.uk/07/03/0703edbcfe2f6a950ea471d7915818b870969fcfb198ddc87ebebc6e0d37106d.png)
 
 What *didn't* make a small showing, however, was the new eternal format all-stars [Treasure Cruise](https://web.archive.org/web/20141119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) and [Dig Through Time](https://web.archive.org/web/20141119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) (as well as Standard mainstay [Siege Rhino](https://web.archive.org/web/20141119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino), courtesy of players like Marcio Carvalho). [Dig Through Time](https://web.archive.org/web/20141119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) was a huge new addition to [Scapeshift](https://web.archive.org/web/20141119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) decks, and Grand Prix winner Immanuel Gerschenson was one of *many* Delver deck pilots in the room taking advantage of the powerful [Treasure Cruise](https://web.archive.org/web/20141119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise).
 
@@ -155,7 +155,7 @@ Full coverage of the event can be found [here](/en/articles/event-coverage/undat
 
 Meanwhile, while Madrid was taking place, roughly 4,000 players converged in New Jersey [last weekend](/en/articles/event-coverage/undated/grand-prix-new-jersey-2014-coverage-events) to show their love for Legacy, the format featuring some of *Magic*'s greatest hits. As it has been established in both the Legacy Championship and in other events in recent weeks, the big card of Legacy is [Treasure Cruise](https://web.archive.org/web/20141119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise), but while Delver decks sporting the draw-three effect showed up in droves, the format at the start of Day Two featured a wide spread of archetypes...and Day One, even more.
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-NewJersey-Black%202.png)
+![](https://i.ormos.uk/90/a3/90a3fb488682f80a62f65ee6c50f1f3e4153abd1f37ec6afb8ebd7cf44145605.png)
 
 The fun part about these mega Grand Prix (events with 3,000 or more players) is the variety of *Magic* fans that it brings into a single convention center hall. From the wide range of pro players from both modern and historical *Magic* eras, to the Grand Prix first-timers coming out to experience the excitement of a big weekend in person, these events are always a blast.
 

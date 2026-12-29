@@ -83,7 +83,7 @@ I started following their match a little more closely as McLaren found himself o
 
 In the second game, once Mclaren's resources were down to just lands, Goldman-Kirst was able to place the [Aluren](https://web.archive.org/web/20151108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren) once again.
 
-![](http://media.wizards.com/2015/events/gpsea15/gpsea15_dt_goldman-kirst.jpg)  
+![](https://i.ormos.uk/de/a1/dea1d023215953ef43b0d37bd4087709dc328a0de041953c40e669baef246328.jpg)\
 *Martin Goldman-Kirst, showing the combo sequence.*
 
 However, in that game, Goldman-Kirst did not need to go through the motions of the combo. With that, Goldman-Kirst went on to 10-0, furthering his lead in a race to clinch the Top 8.

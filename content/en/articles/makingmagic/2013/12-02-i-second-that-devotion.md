@@ -97,11 +97,11 @@ The origin of devotion goes back to the design of *Fifth Dawn*, the third set in
 
 Aaron ended up doing awesomely, coming up with both the two new mechanics in the set, scry and sunburst. This would lead us to giving him a job in Ramp;D. Aaron would ultimately parlay that into a job as the director of **Magic** Ramp;D. Anyway, in *Fifth Dawn* design, Aaron turned in the following card:
 
-![](http://media.wizards.com/images/magic/daily/mm/mm276_littlewhitebutterflies.jpg)  
+![](https://i.ormos.uk/fd/15/fd15051a4cb40c710f5d65dac364da5b405c3fbd8777024dae20725ee8fb319c.jpg)
 
 I liked the card and put it into the file. Aaron then turned in a second card:
 
-![](http://media.wizards.com/images/magic/daily/mm/mm276_undeadbeancounter.jpg)  
+![](https://i.ormos.uk/ab/2a/ab2ae26180bb53f5cb0faca083a367e15ef2b66e3ead7c88466d21f554807f55.jpg)
 
 I liked this one even more. So much that not only didn't I put it into the set but I removed Little White Butterflies. Why? Because I realized that Aaron had stumbled onto a mechanic with a lot of potential. It was something bigger than just a card or two. Also, *Fifth Dawn*, being an artifact set with a smaller number of colored mana symbols than normal was the absolute wrong place for this mechanic.
 
@@ -135,7 +135,7 @@ I was disappointed, because I saw great promise in chroma. I felt like we had me
 
 We now flash forward to *Theros* design. Many years ago, Bill Rose realizing that we needed to be better at maintaining our design resources laid down a dictum that we had to start bringing back a mechanic at least once each block. I had come to the same conclusion and agreed with Bill that it was a good idea. This meant that, sometime early in design, I always asked the design team to think about what mechanic(s) should come back.
 
-![](http://media.wizards.com/images/magic/daily/mm/mm276_evangel.jpg)  
+![](https://i.ormos.uk/92/0c/920c784d3f7dbe5511699b8b5029422ff3f8bfc5f1b21f1a83692393f5570b9e.jpg)
 
 When this happened in *Theros* design, [Zac Hill](https://web.archive.org/web/20131202000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=Zac%20Hill), the development representative on the design team, said he had an idea. What about chroma? Zac and I had talked about the mechanic and he agreed with me that it was a better mechanic than its reception implied. I had stated on many occasions that I wanted to give chroma a second chance. Zac said he thought chroma might be a good fit because *Theros* was going to be a set with a lot of enchantments on the battlefield, which meant that it would have more colored mana symbols to count.
 
@@ -147,7 +147,7 @@ Here was the problem: Obviously, we had done something wrong with chroma last ti
 
 On the function-to-flavor scale, where the absolute of the one side is pure function without flavor and the absolute of the other side is pure flavor without function (you can think of this as the Melvin/Vorthos scale), chroma was way too far on the function side. It did a thing that was interesting but completely devoid of any flavor. While there are many players who will say it doesn't matter, time has showed us that it does.
 
-![](http://media.wizards.com/images/magic/daily/mm/mm276_merchant.jpg)  
+![](https://i.ormos.uk/d8/33/d833142d6012af1d2e2706b5317f19a8700237110503ebbb7538a66373da65fb.jpg)
 
 Ramp;D has learned the importance of resonance—of players being aided in understanding a card because the card carries with it a meaning and a connection that allows the players to use preexisting information to help them process it. When a mechanic has a flavor, it helps the players bond with it and comprehend it faster. It also helps the overall aesthetic, because the mechanic feels right.
 
@@ -161,7 +161,7 @@ The good news was I had the perfect fit for the flavor of the mechanic. It was g
 
 I'm a word guy. I have spent my entire life playing around with words and I'm a firm believer that words have a lot of power. Giving something a proper name gives it meaning, and that meaning gives it power. It allows people to talk about it and it, in turn, spurs how people think about it.
 
-![](http://media.wizards.com/images/magic/daily/mm/mm276_master.jpg)  
+![](https://i.ormos.uk/cc/b5/ccb586d09e9711ce7bba0a0f87461650c5577deb28b00d5e88d7e5983fed1ea9.jpg)
 
 Chroma was a bad name. It was functional (*chroma* meaning "color" in Latin) but it was boring. Yes, it referred to an aspect of the mechanic—it looked at colored mana symbols) but it did nothing to make the mechanic have any substance to it. It wasn't quite as bad a name as "Counts Colored Mana Symbols" but it wasn't that far away.
 
@@ -171,7 +171,7 @@ The solution to this problem was pretty clear. I had to give it a new name. That
 
 You'll see a running theme as I explain some of the promises with chroma. There were decisions made in *Future Sight* that would later impact the mechanic, although not a lot of thought was put into the decisions when they were first made. Above, I talked about a decision the creative team made. This time, I'll talk about one that design made.
 
-![](http://media.wizards.com/images/magic/daily/mm/mm276_marauder.jpg)  
+![](https://i.ormos.uk/00/ff/00ffbed71ecbd4f4b3fa08b724774fba276cc9b5669fb29ca01c6741761bb640.jpg)
 
 [Phosphorescent Feast](https://web.archive.org/web/20131202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phosphorescent+Feast) looks at the hand. Why? I don't know. It could have just as easily looked at the battlefield. But because I made that choice when I designed the card and I really wanted to support *Future Sight* by using the futureshifted card, I forced chroma to matter about more than one thing.
 
@@ -189,7 +189,7 @@ Third, it just played better. The mistake I made in *Future Sight* was a simple 
 
 Once again, a decision made on the one card in *Future Sight* forced our hand. On [Phosphorescent Feast](https://web.archive.org/web/20131202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phosphorescent+Feast), chroma was an ability word and not a keyword. This is a little bit technical so please stay with me. A keyword is a word that represents an ability that is constant. The keyword is a shorthand for that longer meaning. This means that every card that uses the same keyword has to use it in the same way. Chroma, because it changed where it looked at to count the mana symbols, couldn't be a keyword.
 
-![](http://media.wizards.com/images/magic/daily/mm/mm276_nykthos.jpg)  
+![](https://i.ormos.uk/9f/5b/9f5b5fc2b88bc08fa7d13f770d6ad72dee5d6a652cd8cfdb416eb93e0ffd472c.jpg)
 
 Ability words are a naming convention to group like things together that cannot be keyworded. The way you can tell something is an ability word is twofold. First, it is always in italics, with a dash at the beginning of the rules text. Second, if removed from the card, the rules text would still read perfectly fine. Keywords, in contrast, are within the rules text and would make the text incomplete if removed.
 
@@ -201,7 +201,7 @@ This is crucial in *Theros* because we wanted to be able to have devotion impact
 
 Okay, this one really is a development thing and not a design thing, but it's important enough that I'm going to talk about it. When preparing this article I was talking with [Erik Lauer](https://web.archive.org/web/20131202000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=Erik%20Lauer), *Theros*'s lead developer and **Magic**'s head developer, about why chroma did so poorly. He had a simple answer: "The cards with it sucked."
 
-![](http://media.wizards.com/images/magic/daily/mm/mm276_disciple.jpg)  
+![](https://i.ormos.uk/0d/15/0d15a93cd8fc11eb8d8a82ec3390bb8730095f0fe909acd725a67a6d02e6ee8b.jpg)
 
 Erik then explained that one of the things that makes a mechanic popular is that it has good cards. Playing with a mechanic that helps you win goes a long way to helping you like a mechanic. A big part of the failure of chroma, Erik believes, was the lack of tournament-relevant cards with the mechanic.
 
@@ -260,13 +260,13 @@ This podcast is my last one in my series on card types. It's finally time to tal
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Details_Static.png)](https://web.archive.org/web/20131202000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20131202000000/http://archive.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=%5B%20Theros%20%5D)
+[![](https://i.ormos.uk/02/ee/02ee7e0068e350463f2c7f92594837ea7cf5486b9f7000f6bad050a63be30af1.png)](https://web.archive.org/web/20131202000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm)[![](https://i.ormos.uk/c3/a7/c3a7e15fe1cbf59d1b9ab535960ab62210eb63a5633b739de0530c33739a9917.png)](https://web.archive.org/web/20131202000000/http://archive.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros)[![](https://i.ormos.uk/35/00/350061253df6d4997cf732c2f0e8c558efc73e1e6d82ffbe696877dbc55d4198.png)](https://web.archive.org/web/20131202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=%5B%20Theros%20%5D)
 
   
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Mark Rosewater](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_markrosewater.jpg)**Mark Rosewater**  
 [@maro254](https://twitter.com/maro254)  

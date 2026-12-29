@@ -64,7 +64,7 @@ Dolar had played quite a few mirrors himself this weekend, but was unable to mat
 
 As in so many mirror matches we've seen this weekend, both players did nothing but play lands for the first few turns. As there is no real reason to tap out to play a threat into open mana only to have it dealt with and your opponent resolving something like a [Dragonlord Ojutai](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) on their turn.
 
-![](http://media.wizards.com/2015/events/gpkra15/gpkra15_finals_hayne.jpg)  
+![](https://i.ormos.uk/16/be/16be0b4d8d9fe48d32fdb7e2025e575764a5488952d6d1a5da3e2a873656e849.jpg)\
 *Alexander Hayne*
 
 Play started cautiously, Alexander Hayne seemingly most calm about doing nothing, not even casting a single spell for the first eight turns of the game. Would it come down to one crucial turn with [Thoughtseize](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) and counterspells flying left and right? Or would one player cast a Dragonlord with enough mana to make sure it stuck on the battlefield with counterspells? Even though the finals was a mirror match, the way it plays out is quite unpredictable, depending on which spells the players draw.
@@ -86,7 +86,7 @@ It looked like an easy victory, as Hayne got to draw twice with his [Dragonlord 
 
 In the end though Alexander Hayne resolved his third(!) [Dig Through Time](https://web.archive.org/web/20150419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) to Robin Dolar's zero, and after recurring his Ojutai and drawing extra cards while getting attacks in became a route to victory, even though Dolar and his recurring Ugin put up a good fight, finally conceding on turn 25 when Hayne for the second time countered his Ugin, the Spirit Dragon.
 
-![](http://media.wizards.com/2015/events/gpkra15/gpkra15_finals_dolar.jpg)  
+![](https://i.ormos.uk/2c/7b/2c7b15941b13a12e38948cbc47bbbd90524a0631f5000fc52077087848d891e7.jpg)\
 *Robin Dolar*
 
 “It feels nice not having to rush this, like we would have if we'd played during the Swiss,” Hayne commented in between games, fully enjoying the untimed final. He also predicted that the start of the second game would be a classic “land, land, land, land”-start.

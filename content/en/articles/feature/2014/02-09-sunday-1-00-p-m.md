@@ -67,14 +67,14 @@ render_recovery: []
 
 ******There are many amazing things going on here at the first-ever Super Sunday Series Championship. There is $20,000 on the line, sure; we're at the Wizards of the Coast headquarters, yes; but for many players here, the joys are much simpler. Some as simple as the ability to see the glorious motherland covered in snow.******
 
-******![](http://media.wizards.com/legacy/mtg/images/daily/events/sss14/snow.jpg)******
+******![](https://i.ormos.uk/7c/9f/7c9fd5724762db448d0bade7fb57fb8e4015dccce4b5d3b31d4c9955d3b08a14.jpg)******
 
   
 *******Snowy WoTC******* 
 
 ******For Hokkaido, Japan native, Takahito Kobayashi, the word of the weekend was "comfortable." After competing in only tournaments with a large number of players, the intimate setting and the relaxed environment is a truly welcome change. Though during the games, there is a strong sense of competition, between rounds, players wander into the lounge area, and converse with the player that just crushed them. And this was emphasized by the giant restaurant trip that all the players took last night.******
 
-******![](http://media.wizards.com/legacy/mtg/images/daily/events/sss14/gamers1.jpg)******
+******![](https://i.ormos.uk/ad/3f/ad3fed9f0adc100609f38698c47cb35a14fe72f3c81dcb2610b5742f121bc731.jpg)******
 
   
 *******Gamers gonna game.******* 
@@ -87,14 +87,14 @@ render_recovery: []
 
 **********"Vacation" is the best way to describe this event for all players, regardless of how high-profile you are. Owen Turtenwald and Reid Duke showed up early to the lounge area just to sling some cards as R&D member Sam Stoddard watched.**********
 
-**********![](http://media.wizards.com/legacy/mtg/images/daily/events/sss14/stoddardduketurtenwald.jpg)**********
+**********![](https://i.ormos.uk/03/54/0354a6ebd8f7c79ff528b6cb39fae57fbe768b3e91b4c1e30e632112932fffcc.jpg)**********
 
   
 ***********Sam Stoddard, Reid Duke, and Owen Turtenwald*********** 
 
 **********Hochman, to whom everyone here owes their thanks, told me his goal was to make a "buddies weekend." And that extends not just to the players and the Wizards of the Coast members, but even for him and the four national tournament organizers here. When you're used to running thousand-person tournaments, " the things you're concerned with, just don't happen here ... I've been able to interact with everyone in a way I'm just not used to." He continued, that everyone at the restaurant last night (and again tonight) rubbing elbows—competitors, Wizards employees, tournament organizers, even coverage staff (\*wink\*)—was a big impetuous for the event. It's been a shining success, and the mood at the *Magic *mecca couldn't be more estatic.************
 
-************![](http://media.wizards.com/legacy/mtg/images/daily/events/sss14/hockman.jpg)************
+************![](https://i.ormos.uk/65/52/6552eee56de572902427a42855bdb38b6bf8ec25dcff9ac9234d1f5a8190ad09.jpg)************
 
   
 *************Alan Hochman************* 

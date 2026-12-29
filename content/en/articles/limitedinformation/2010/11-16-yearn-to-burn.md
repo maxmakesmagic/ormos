@@ -85,7 +85,7 @@ Is it hot in here, or is it just Burn Week?
 
 Alright, I guess that's strike three on Burn Week jokes. Looks like someone's throwing some real heat. 
 
-![](http://media.wizards.com/images/magic/daily/li/li117_arc.jpg)  
+![](https://i.ormos.uk/89/82/8982b87af8b341c31d25a8b8a0c0cab8c6f9b4a3151d0412a5b91e89e6edaa87.jpg)
 
 But fortunately for those of us who like it when our opponents are a bit crispy even if my jokes this week are ice cold, there's still plenty to talk about. Burning stuff has always been an awesome thing to do in Limited. From the [Fireball](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)s and [Lightning Bolt](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)s that people were playing in the mid 90s, to the [Fireball](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)s and [Lightning Bolt](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)s that people started playing again this summer, to the [Arc Trail](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc+Trail)s and [Galvanic Blast](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast)s that people started playing a handful of weeks ago.
 
@@ -101,19 +101,19 @@ Why wouldn't it be that great?
 
 Well, it would certainly be good at pretty much any point in **Magic**'s history, allowing you to kill a small evasion creature, or a mana producer that would otherwise give you a lot of trouble. And heck, sometimes you would even be able to kill a second creature with it—putting you up a card for the low, low price of two mana. 
 
-![](http://media.wizards.com/images/magic/daily/li/li117_burntCards1.jpg)  
+![](https://i.ormos.uk/e0/6b/e06ba744df87e688f6094318b4561e32b93f8e59eed9227ac49d318dbfca04b0.jpg)
 
 But if games are being dominated by big threats and powerful spells, then being able to scorch little critters won't always be too important. For example, [Forked Bolt](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forked+Bolt) was a decent card in *Rise of the Eldrazi* drafts—but there were plenty of more attractive options to choose from in the set.
 
-![](http://media.wizards.com/images/magic/daily/li/li117_burntCards2.jpg)  
+![](https://i.ormos.uk/5c/eb/5cebdc2fcb2156bc7408955241dea29073950985ffe7820fe39e1ad191633c1a.jpg)
 
 While in a slower format, you would commonly have to use your [Arc Trail](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc+Trail) to trade one-for-one with a low-end creature; in *Scars of Mirrodin*, when everyone's deck is full of 1- and 2-toughness creatures, it becomes pretty amazing.
 
-![](http://media.wizards.com/images/magic/daily/li/li117_burntCards3.jpg)  
+![](https://i.ormos.uk/73/00/730017205d6342d05f3db2298fdb28c4bcb6078ffaad88e615c10d34d41f731f.jpg)
 
 [Arc Trail](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc+Trail) is one of the best cards in the format. Everyone plays with an abundance of 1- and 2-toughness creatures—so killing a [Silver Myr](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Myr) and a [Chrome Steed](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Steed), or a [Plague Stinger](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Stinger) and a [Contagious Nim](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagious+Nim), or a [Goblin Gaveleer](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Gaveleer) and a [Sunspear Shikari](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunspear+Shikari), or even a [Spikeshot Elder](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Elder) and an [Embersmith](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embersmith) on your third turn is a pretty common occurrence.
 
-![](http://media.wizards.com/images/magic/daily/li/li117_burntCards4.jpg)  
+![](https://i.ormos.uk/aa/b1/aab18d51f10b1a8a7c849bfd3cedf49b064589dd2b0d3eb27bd8b96588efcc76.jpg)
 
 So a card like [Arrest](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest), which can deal with pretty much anything for a reasonable—but not altogether cheap—price, would be a stronger pick than [Arc Trail](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc+Trail) in a slower format, like *Rise of the Eldrazi* Limited. But in *Scars of Mirrodin*, I will take [Arc Trail](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc+Trail) over pretty much anything but the bombiest of bombs, like [Carnifex Demon](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnifex+Demon).
 
@@ -121,7 +121,7 @@ It just does so much for so little mana.
 
 While [Galvanic Blast](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast) isn't quite up to [Arc Trail](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc+Trail)'s level in *Scars of Mirrodin* Limited, it's still an excellent card to start your draft with.
 
-![](http://media.wizards.com/images/magic/daily/li/li117_blast.jpg)  
+![](https://i.ormos.uk/0e/cf/0ecff172fa2d523233d0fa8c0e1f8dc5d76f94121c75c4864c619b7403f4e50e.jpg)
 
 For only one mana, you get an answer to: 
 
@@ -164,11 +164,11 @@ You don't really need to do anything special to make [Arc Trail](https://web.arc
 
 Next let's look at [Exsanguinate](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exsanguinate) (okay, this, unlike [Necrogen Censer](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necrogen+Censer), actually drains—but I'm hoping you will give me a pass). 
 
-![](http://media.wizards.com/images/magic/daily/li/li117_ex.jpg)  
+![](https://i.ormos.uk/41/16/411608d4418ae5c4a5faa314f73b5337b3230f67b6981a12dc9d86c0dcb3cb61.jpg)
 
 Have you ever drafted a [Fireball](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball), or a [Blaze](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blaze), or a [Demonfire,](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonfire%2C) or a [Consume Spirit,](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit%2C) or some other ![X generic mana](/assets/mana/x.svg) spell and then felt extremely reluctant to ever use it to kill a creature? 
 
-![](http://media.wizards.com/images/magic/daily/li/li117_3Cards1.jpg)  
+![](https://i.ormos.uk/5e/68/5e68ef459a13d5c22de543f66bd1f12b34ff437c784201bffa2cd18c539d1bc5.jpg)
 
 Maybe you break down and [Fireball](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) that [Spined Wurm](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spined+Wurm) because you don't want to get hammered for 5 damage a turn ... but you aren't happy about doing it because you really wanted to save that [Fireball](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) to finish your opponent off—with a giant ball of fire!
 
@@ -194,7 +194,7 @@ The lesson here is twofold:
 
 **Two:** You are probably playing your [Fireball](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)s and [Blaze](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blaze)s wrong. Unless you have a deck that desperately needs a way to win, you should not think of your [Fireball](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)s and [Blaze](https://web.archive.org/web/20101116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blaze)s as finishers that occasionally can be used as removal spells (but only under desperate circumstances). Instead think of them as multi-purpose cards that can be used to fit whatever your needs are that game.
 
-![](http://media.wizards.com/images/magic/daily/li/li117_fireball.jpg)  
+![](https://i.ormos.uk/09/43/0943ff75c4fa40e102953fa5544a3bf4a0e1b8538b0888bbf16683b939077edc.jpg)
 
 Need a finisher? Then hold onto your ![X generic mana](/assets/mana/x.svg) spell until you can torch your opponent out of the room.
 
@@ -204,4 +204,4 @@ Need some insurance for later? Then hold onto your [Fireball](https://web.archiv
 
   
 
-[![](http://media.wizards.com/images/magic/daily/features/FireAndLightning-Article-Banner_left.jpg)](https://web.archive.org/web/20101116000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/pdsfirelightning/productinfo)[![](http://media.wizards.com/images/magic/daily/features/FireAndLightning-Article-Banner_right.jpg)](/en/articles/arcana/2010/11-08-fire-lightning-and-a-deck-list)
+[![](https://i.ormos.uk/4d/42/4d42c62e98b687daf7d2b09d094dc9e7becc6741d88f6b018642e20c06ea724d.jpg)](https://web.archive.org/web/20101116000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/pdsfirelightning/productinfo)[![](https://i.ormos.uk/af/fa/affae849dbcaae34f9c347dc2986b25f4b52a5f29b2ca76aa831a100be51823c.jpg)](/en/articles/arcana/2010/11-08-fire-lightning-and-a-deck-list)

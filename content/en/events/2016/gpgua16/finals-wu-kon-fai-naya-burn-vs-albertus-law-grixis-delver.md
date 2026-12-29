@@ -84,7 +84,7 @@ Law couldn't wait any longer and needed to quickly clock Wu before he could draw
 
 Well, life isn't always a bed of roses and things did not turn out the way Law wanted. Wu flipped over the game-winning [Lightning Bolt](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) from the top of his deck, to the roar of an excited crowd.
 
-![](http://media.wizards.com/2016/events/gpgua16/gpGuangzhou_T8_FinalsAlbertusLaw.jpg)  
+![](https://i.ormos.uk/91/e0/91e0c7e9b29dbcadf25f5e486d7eaaac836c5709870a55deaf41d51e03dcc0eb.jpg)\
 *Albertus Law is down one game. Concerned (and nosey) teammates watch on anxiously.*
 
 In Game 2, Wu pondered hard about keeping his initial seven without any one drops but decided he wasn't going to mulligan a hand with [Eidolon of the Great Revel](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+the+Great+Revel). Suspending [Rift Bolt](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Bolt) on turn 1, he used it to kill Law's [Young Pyromancer](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer) before dropping the enchantment creature. If Law couldn't cough up a removal spell, he would be taking damage with almost every spell he casts.
@@ -97,7 +97,7 @@ Déjà vu?
 
 If Wu could repeat what he did in Game 1 (topdecking a burn spell Craig Jones style), the tournament would be over there and then. Long story short, Wu failed this time and quickly fell to Tasigur and [Gurmag Angler](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gurmag+Angler), with Law still in possession of [Lightning Bolt](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) and [Snapcaster Mage](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage)s for the overkill.
 
-![](http://media.wizards.com/2016/events/gpgua16/gpGuangzhou_T8_FinalsWuKonFai.jpg)  
+![](https://i.ormos.uk/3f/5e/3f5ebd0460180c121b346da0ec40f0d670bf29ed199f4e74d5dbb04e2809f101.jpg)\
 *Wu Kon Fai bricks in a crucial draw step, losing Game 2.*
 
 The tense weekend was soon coming to an end and both players calmly deliberated about their fate-changing opener. Both players agreed that their respective hands were acceptable.
@@ -112,5 +112,5 @@ Things started to go downhill for Wu, as he bricked during his next two draw ste
 
 Wu's next draw was [Path to Exile](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile), an ineffective card against Law's board of 7 creatures. With utterly no way to turn the tables, Wu extended his hand in the face of lethal damage from Law's overwhelming position.
 
-![](http://media.wizards.com/2016/events/gpgua16/gpGuangzhou_T8_GroupShot.jpg)  
+![](https://i.ormos.uk/4d/cc/4dcc73d2c263ebd86f2309f08cae30ecfb26043b027ff97b1ba2ac263d383597.jpg)\
 *Albertus Law wins Grand Prix Guangzhou and thanks his fellow Singaporeans for their unwavering support!*

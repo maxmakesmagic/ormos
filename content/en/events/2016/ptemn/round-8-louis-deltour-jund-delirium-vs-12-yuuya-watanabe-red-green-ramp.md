@@ -70,7 +70,7 @@ On the other side of the table was France's Louis Deltour. He's a player on the 
 
 He was running the team's Jund Delirium deck that they had been working on for a long time. "With this deck, we just went through so many iterations." he said. "We eventually kind of merged everything together. Rebuild it, rebuild it, rebuild it. Take it apart again. We must have gone through 20 different decks."
 
-![](http://media.wizards.com/2016/events/ptemn/r8_deltour_watanabe.jpg)  
+![](https://i.ormos.uk/22/15/221510281396d64f1aa7944a8ed2b7847430e696e2eeeaa28410c0289cca297f.jpg)\
 *Both Louis Deltour of Team EUreka and Yuuya Watanabe of Team Cygames were playing to end the day at a solid 7-1.*
 
 Both decks are looking to explode in the midgame, trumping whatever the other had been doing. If either player can get an early foothold they can try to leverage it, but there are many surprises in both players' decks that can basically invalidate everything that had come before—the decks were full of knockout punches.
@@ -83,7 +83,7 @@ Both players ticked up their respective counters, then Watanabe made a play that
 
 "Ah, delirium. Now I get it." Deltour said. The [Impulse](https://web.archive.org/web/20160805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impulse) and the Walker added the second, third, and fourth card type for delirium. On Watanabe's next turn, now flush with tokens, he added [Chandra, Flamecaller](https://web.archive.org/web/20160805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Flamecaller) for even *more* tokens and swung at Deltour with all his might. In basically two turns, he'd gone from a 2/2 [Hangarback Walker](https://web.archive.org/web/20160805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) to thirteen power worth of attackers.
 
-![](http://media.wizards.com/2016/events/ptemn/r8_watanabe.jpg)  
+![](https://i.ormos.uk/82/91/8291219310bcf63eb85a68da604ccf20b483edbb87d76fcbaba1df314939782a.jpg)\
 *Pro Tour Hall of Fame elect Yuuya Watanabe was and continues to be a player you dread having to face off a against.*
 
 Deltour had been a busy beaver himself. But rather than amassing tokens, he was amassing cards in his graveyard via [Grapple with the Past](https://web.archive.org/web/20160805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grapple+with+the+Past). There was a [Kozilek's Return](https://web.archive.org/web/20160805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Return) staring back at him but it was not providing any guidance right now while Deltour was staring at a bunch of creatures turned sideways.
@@ -114,7 +114,7 @@ He rubbed the next card facedown on the table, hoping to magically transform it 
 
 [Collective Defiance](https://web.archive.org/web/20160805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Defiance)! Watanabe slammed the card down and pumped his fist. He burned Deltour for 4 damage, and with his life total at 1, it was more than enough.
 
-![](http://media.wizards.com/2016/events/ptemn/r8_deltour.jpg)  
+![](https://i.ormos.uk/d8/7b/d87b9f4dd1529fb294d69c1c3873be995aff663c309b6ba2a87460ada7301bc1.jpg)\
 *Deltour had learned a lot with his team, and he was aiming for gold.*
 
 In the second game, Deltour started strongly with [Pick the Brain](https://web.archive.org/web/20160805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pick+the+Brain) into [Mindwrack Demon](https://web.archive.org/web/20160805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindwrack+Demon). The black discard spell showed Deltour [Dragonlord Atarka](https://web.archive.org/web/20160805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka), [Nissa's Pilgrimage](https://web.archive.org/web/20160805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Pilgrimage), two [Tormenting Voice](https://web.archive.org/web/20160805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormenting+Voice), and [Tireless Tracker](https://web.archive.org/web/20160805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker). After thinking about it hard, he took [Nissa's Pilgrimage](https://web.archive.org/web/20160805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Pilgrimage) over the Atarka. This was a choice he later questioned, but Watanabe assured him it was the right call.

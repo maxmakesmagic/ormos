@@ -69,7 +69,7 @@ One of those other red decks was piloted by now-opponent Sam Black. Black naviga
 
 Black was almost playing for fun this round. Though he was obviously in it to win in, he got over his biggest hurdle last round. By winning in the Quarterfinals, Black clinched both Platinum and a World Championship slot as well. He seemed quite content no matter the outcome.
 
-![](http://media.wizards.com/2017/events/pthou/sf_black_pardee.jpg)  
+![](https://i.ormos.uk/3b/b1/3bb11744f56a02679b9e3cfd72ea1da9e2b2fd1d46f43cc07235096c651511ea.jpg)\
 *Samuel Black and Samuel Pardee face off in a semifinals where both players look to improve on an already stellar day.*
 
 This contentment would come in handy in the first game.
@@ -88,7 +88,7 @@ After the first game action of the second game, it was already better than the f
 
 Pardee, who had kept a slower opener, was getting swiftly punished for his mistake. He only managed to cast a [Walking Ballista](https://web.archive.org/web/20170730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Ballista) before succumbing to the repeated assaults charging through the red zone. This match was definitely better than the first, but admittedly not by much.
 
-![](http://media.wizards.com/2017/events/pthou/sf_black.jpg)  
+![](https://i.ormos.uk/47/94/47949052eca9cc94a9bd13b56026845428457ecf0f1330f3ad936bcefa6f8f3f.jpg)\
 *Black seeks opportunity after a series of unfortunate Game 1 mulligans.*
 
 For those hoping for challenging games with tough decisions, Black and Pardee had yet to reward us. But if you were hoping for an even matchup, at least both players were still on equal footing.
@@ -115,7 +115,7 @@ As if being a game away from defeat wasn't hard enough for Pardee, his additiona
 
 It was a tough challenge for sure, but lucky for him, Black had also given himself such a drawback. He tried to see if he could win on only two lands. I don't just mean in his opening hand, I mean the entire game.
 
-![](http://media.wizards.com/2017/events/pthou/sf_pardee.jpg)  
+![](https://i.ormos.uk/75/51/7551fa016cb93b40d98282014c7451e20f387416a8220d6301d9e542ac0290ee.jpg)\
 *Pardee pieces together his options.*
 
 Though Black's early game was rather effective, it dried up soon after. The [Bomat Courier](https://web.archive.org/web/20170730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomat+Courier) and company were little match for an increasing army of Constrictors and Flayers. Damo da Rosa's hand could've easily kept up, but the land count was prohibitive, even being able to cast multiple [Abrade](https://web.archive.org/web/20170730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrade)s in the process.

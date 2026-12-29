@@ -305,7 +305,7 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/sunday_opening.jpg) 
+![](https://i.ormos.uk/87/a7/87a71acd2a05848683e2495f1bc5cb546b0cb0c5da966ed0b3c85e950dd46538.jpg)
 
   
 
@@ -460,7 +460,7 @@ Jensen's first play of the game, Deepwater Hypnotist, was matched by Tymaret, th
 
 The Enlightenment then came down again, this time on the Hippocamp, but the gold artifact Holiday got from Gild allowed him to stonewall the attacking Hippocamp with his Blood-Toll Harpy courtesy of Coordinated Assault. A Disciple of Phenax on the next turn then gave Holiday his pick from Jensen's four card hand: Ordeal of Heliod, Calvary Pegasus, Lagonna-Band Elder, and Retraction Helix. The Helix hit the graveyard, and attacks dropped Jensen to 11. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/r10_holiday.jpg)  
+![](https://i.ormos.uk/4c/2d/4c2d8a73a0987f64d1532cce4e5061e44c967ffc6c582a974ba77cb75fcacbe0.jpg)\
  *Nathan Holiday* 
 
   
@@ -497,7 +497,7 @@ Round 11 saw two players both with 10-1 records, but Jasper Johnson-Epstein had 
 
 Coming into the event Canadian Jon Stern has 32 Pro Points, being virtually locked for Gold by showing up at Pro Tour **Magic** 2015 this summer. With Platinum status right around the corner he is on the hunt for more points. But has to make top 16 to earn any, since he already has Pro Point finishes from five Grand Prix. Johnson-Epstein might not be as well known as his opponent with four Grand Prix top 8's, but according to fellow Madison-resident Sam Black, he has numerous PTQ top 8's and is looking for his first Grand Prix one this weekend. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/r11_epstein.jpg)  
+![](https://i.ormos.uk/ab/ec/abec6c26115091b6c7b25261a36404c8a0304ffb9bfb4001150d24d20b134e6d.jpg)\
  *Jasper Johnson-Epstein* 
 
   
@@ -522,7 +522,7 @@ On Jon Stern's side of the table a Oreskos Sun Guide was joined by a Font of Fer
 
 The deciding game would once again be decided by the Heroes. As Jon Stern had probably the best draw his deck could deliver, with Font of Tranquility into Hero of Iroas, enchanting it once again with Ordeal of Heliod, following up with Chronicler of Heroes, Supply-Line Cranes and Nessian Asp. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/r11_stern.jpg)  
+![](https://i.ormos.uk/12/0e/120ebcb1f6cc2e825cf55a1ad793d9b4fbebc3dee45988ba79ddb0950d003e5b.jpg)\
  *Jon Stern* 
 
   
@@ -581,7 +581,7 @@ This draft taught us that (i) when there are no reasonable playables in your col
 
 His third pick was one of the more interesting picks of the draft. Basically, do you abandon Red or not? Nyxborn Shieldmate would find a spot in his deck no matter what and would go well with his double Oreskos Swiftclaw, but Fall of the Hammer is more powerful and Martin could still reasonably go into Red/White. Martin went with the Hammer, but regretted his pick afterwards. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/juzadraft3.jpg) 
+![](https://i.ormos.uk/68/7a/687a7a4652683fdb604eae5486dc6e79044f70f0cf340b2fc40a28c9b304057e.jpg)
 
   
 
@@ -620,7 +620,7 @@ Round 12 presented a number of incredible match-ups, where players were battling
 
 ### Table 114: David Ochoa vs. Vidianto Wijaya
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/r12_vidi_ochoa.jpg)  
+![](https://i.ormos.uk/ea/45/ea45cac3a24595bfbce49fc37e789c9e61a73fe1dcc6f7b2ebc436ad5022d8b0.jpg)\
  *Vidianto Wijaya (left) and David Ochoa (right)* 
 
   
@@ -635,7 +635,7 @@ Ultimately, it would be Wijaya who persevered, giving him a good shot at achievi
 
 ### Table 112: Ben Friedman vs. Frank Skarren
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/r12_friedman_skarren.jpg)  
+![](https://i.ormos.uk/82/a6/82a6619d101fe8e2f6e5160e9b75d65d0dd9e2b0d4eef88adbd49e153e29ceb2.jpg)\
  *Ben Friedman (left) and Frank Skarren (right)* 
 
   
@@ -648,7 +648,7 @@ Conveniently (or rather inconveniently), both players were on White-Red aggressi
 
 ### Table 110: Pierre Mondon vs. Guillaume Wafo-Tapa
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/r12_mondon_wafotapa.jpg)  
+![](https://i.ormos.uk/56/2a/562a6aab634f267a3e328466c5235622256347be5c410dc49cfc3566d92b8cf6.jpg)\
  *Pierre Mondon (left) and Guillaume Wafo-Tapa (right)* 
 
   
@@ -661,7 +661,7 @@ Ultimately, it would be Wafo-Tapa's pursuit of Platinum that truly remains alive
 
 Hmm...I seem to be forgetting two big matches. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/r12_bigmatches.jpg) 
+![](https://i.ormos.uk/c8/dc/c8dc23669229feedbd5a3116b01d6fdf191c9687bb1eb1891bae80fc620acfb5.jpg)
 
   
 
@@ -689,7 +689,7 @@ With both players at 11-1 this round 13 feature might just be the last win neede
 
 Yuuya shrugged his shoulders, hoping to win regardless.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/r13_yuuya.jpg)  
+![](https://i.ormos.uk/4a/f3/4af3b092a4dc9077a247ecfd455c83cc73cf38a007927d695b6b06724f4053e6.jpg)\
  *Yuuya Watanabe* 
 
   
@@ -866,7 +866,7 @@ Friedman led off with Oreskos Sun Guide into Kragma Butcher, while Fennell start
 
 Fennell inspired his Daring Thief, swapping his Nyxborn Triton for the Eagle of the Watch. Vulpine Goliath hit play, with Friedman's best follow-up being the re-played Kragma Butcher. The Goliath's twin came down after an attack on the next turn. An attack from the two oversized vulpines forced a triple-block on one of them from Friedman, with Fennell taking out the two three-toughness blockers. Friedman dropped to 6. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/r14_fennell.jpg)  
+![](https://i.ormos.uk/63/3a/633aa0f56d7084086def2d9a638f07ad2403c66b8e96a40d0067bc6ac3c289c2.jpg)\
  *No. 18 Ranked Player Chris Fennell* 
 
   
@@ -921,7 +921,7 @@ So, who was the mystery drafter who went 0-3 in his first draft and had high hop
 
 His record in the second draft today? A little better than the first, but not a lot, ending it at 1-2 after losing to Jeremy Dezani, who drafted Blue/Black on van Cleave's left. A first picked King Macar, the Gold-Cursed won at least one of the games for the Frenchman. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/treyvancleave.jpg)  
+![](https://i.ormos.uk/79/54/79540f7da9ae506d69fb46fe0b0556f6f1a5018b07f1285f76d5178e34b55abd.jpg)\
  *Trey van Cleave* 
 
   
@@ -947,7 +947,7 @@ Eight players entered the feature match area for the last round of Swiss in Atla
 
 ### (12) Shaun McLaren (Blue/White) vs. (5) Owen Turtenwald (4 color Boulderfall)
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/r15_mclaren.jpg)  
+![](https://i.ormos.uk/a4/ed/a4edfd7cca9aca1ef16881999870b968525b8a2d726be263559dd3162c13679b.jpg)\
  *Shaun McLaren* 
 
   
@@ -958,7 +958,7 @@ Owen Turtenwald's deck was one of the more interesting as the day drew to an end
 
 ### Nathan Holiday (Black/Green/Red) vs. Tomaharo Saito (Blue/Black)
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/r15_holiday.jpg)  
+![](https://i.ormos.uk/48/63/486324e7d4ae4fd0ad3ed63c1222f22280ff082726981b3ec08310d3dd6b4411.jpg)\
  *Nathan Holiday* 
 
   
@@ -969,7 +969,7 @@ Nathan Holiday went into the last draft needing only two wins to guarantee his s
 
 ### (19) Shuhei Nakamura (Green/Blue/Red) vs. Charley Murdock (Red/White)
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/r15_murdock.jpg)  
+![](https://i.ormos.uk/a1/38/a138541754dd3336dc0bb9080b5631b4be5c515f3ba9dc58b122747532c53e7a.jpg)\
  *Charley Murdock* 
 
   
@@ -978,7 +978,7 @@ The other match between Japan and the US for a seat in the top 8 draft also came
 
 ### **Jeremy Clunan (Blue/White) vs. (18) Chris Fennell (Green/Blue)**
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/r15_clunan.jpg)  
+![](https://i.ormos.uk/73/27/7327fffe54bee22502e6d0fbdb12a79166ac68402fa4cafa3e326db967d15e0b.jpg)\
  *Jeremy Clunan* 
 
   
@@ -1004,7 +1004,7 @@ And there have been fewer times than today where that consistency really needed 
 
 And when Fennell began his draft with Hubris (over Akroan Mastiff) into Daring Thief into Sigiled Starfish (over Fleetfeather Cockatrice), it became clear that he had a plan. Pin to the Earth and Hubris followed, and then Golden Hind and Dictate of Karametra. Blue was his strong point, and it appeared Green was open. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/fennell.jpg)  
+![](https://i.ormos.uk/63/3a/633aa0f56d7084086def2d9a638f07ad2403c66b8e96a40d0067bc6ac3c289c2.jpg)\
  *WNo. 18 Ranked Player Chris Fennell* 
 
   

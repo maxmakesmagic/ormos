@@ -60,7 +60,7 @@ Friendly throughout the match and familiar with each other from their time on th
 
 ### The Decks
 
-![](http://media.wizards.com/2016/events/gpcol16/sf_GPCOLUMBUS_16WALKERt4.jpg)  
+![](https://i.ormos.uk/d3/7f/d37f097fe10a2d14c9111a5e4a3fc8ee247d905988e9776a5b7f5669d35d797a.jpg)\
 *Noah Walker*
 
 Lossett made a name for himself piloting Miracles, the same deck that brought him to the Top 8 in Ohio. The evolution of the age-old [Sensei's Divining Top](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top)-[Counterbalance](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance) combo, Miracles could change the game in an instant with a simple spin of the Top, turning over [Terminus](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminus) or [Entreat the Angels](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entreat+the+Angels) to control the board whenever needed. And once the deck had control over the field it commandeered all control of the stack thanks to the CounterTop combo. Once assembled, resolving spells becomes practically impossible for an opponent, and the Miracles player will eventually close out the game after assembling the lock.
@@ -75,7 +75,7 @@ Falling behind in the counterspell war, Walker nonetheless kept up the pressure 
 
 Fortunately for Lossett, he did just that, finding [Swords to Plowshares](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares) to send the Delver farming and finally clear the board with the lock in place. A few turns of futility for Walker followed, and Lossett's [Vendilion Clique](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique) cleaned up from there.
 
-![](http://media.wizards.com/2016/events/gpcol16/f_GPCOLUMBUS_16LOSSETTt4.jpg)  
+![](https://i.ormos.uk/ef/87/ef8739f41c7d3f5326eddf627600a3b54bfa4110ff9f540677dbf415da7e7158.jpg)\
 *Joe Lossett*
 
 Game 2 was an entirely different story. While Lossett was able to clear the board early thanks to a “Miracle” [Terminus](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminus), he had no answer to [Young Pyromancer](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer) churning out an army of tokens. As he dug into his deck for an answer, Lossett found himself tapped low and completely unprepared for the follow-up [Winter Orb](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winter+Orb) that locked him out of most of his lands. Falling perilously low and trying to lean on a [Vendilion Clique](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique) to hold the fort, Lossett couldn't answer the [Deathrite Shaman](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) that arrived to finish the game.

@@ -56,33 +56,33 @@ render_recovery: []
 
 Following the domination of Grand Prix Krakow by [Dragonlord Ojutai](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) and friends Esper Control has a target on its back. I asked the pros about which tools are worth stocking up on if you want to send it packing.
 
-![](http://media.wizards.com/2015/events/gptor15/QQ_Jensen.jpg)  
+![](https://i.ormos.uk/98/34/9834e48501a50b310b2c61c535cbefea29170bdcd43b29b892d834d8263314db.jpg)\
 **William Jensen, Hall of Famer** – [Thoughtseize](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize). The way these control decks play, it’s about matching up their cards against yours. [Thoughtseize](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) lets you blow that up.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gptor15/QQ_Nelson.jpg)  
+![](https://i.ormos.uk/9f/51/9f5120f6489466007e51f8a43f9e93c77c83b86caa893d77695d9da505149f8b.jpg)\
 **Brad Nelson, 15th Ranked Player** – [Den Protector](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector), especially in black decks.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gptor15/QQ_Sullivan.jpg)  
+![](https://i.ormos.uk/7d/62/7d6271bf50568a06099f5460cb003f9d58d3f779ea6874b3cdfe210a683e5531.jpg)\
 **Adrian Sullivan, Top 4 Pro Tour *Dragons of Tarkir*** – [Ashiok, Nightmare Weaver](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashiok%2C+Nightmare+Weaver). It’s a threat that comes down early and puts them on their heels.
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gptor15/qq_cuneo.jpg)  
+**![](https://i.ormos.uk/57/3f/573ff1986e0395bcd2f872d8417389aa5778601d2deb738ac6ea398e6c72ec66.jpg)\
  Andrew Cuneo, 18th Ranked Player** – I’m going to say [Crackling Doom](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Doom). It’s probably wrong, but it’s still my answer.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gptor15/QQ_Wescoe.jpg)  
+![](https://i.ormos.uk/7b/fa/7bfad70b9800a3c5d093c43b376ceea4b02c524ac27a0b9fd60d63959edd5103.jpg)\
 **Craig Wescoe, 19th Ranked Player** – There are a lot of good answers, but I’ll go with [Mastery of the Unseen](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen).  
   
 
 * * *
 
-![](http://media.wizards.com/2015/events/gptor15/qq_rietzl.jpg)  
+![](https://i.ormos.uk/f0/39/f0396fc4005359c1620d222c515fd1a1408cd0e3dcdf2fc2b85889db63eadd98.jpg)\
 **Paul Rietzl, Hall of Famer** – [Thoughtseize](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), but really you have to make it so you come at them from multiple angles, so some combination of things like Card Advantage, Discard, Planeswalkers or cheap creatures. However, you have to be careful not to dilute your deck’s overall plan.  
   
 

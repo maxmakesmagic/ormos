@@ -57,7 +57,7 @@ Welcome back to "On the Mirrodin Site," where we show off some of the recent hig
 
 **Swamp** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/activity/da675_swordofwarandpeace.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sword of War and Peace</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/cf/38/cf3858c6f5ae8ba4237e13c6bee6b00be2b59bfc5a3dcbedfa680ba4b194b4fd.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sword of War and Peace</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -65,4 +65,4 @@ Welcome back to "On the Mirrodin Site," where we show off some of the recent hig
 
 **Mountain** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/activity/da675_omenmachine.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Omen Machine</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/ae/bc/aebca818a1901b68fc7e1c610ad72b0680d586ac0c87e097865cb8bb09a4596d.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Omen Machine</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>

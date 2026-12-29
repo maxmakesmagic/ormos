@@ -66,7 +66,7 @@ Then the Pro Tour happened, and Rolf found himself in the Top 8. While that expe
 
 "If I could just play how I play behind the computer, I could show what I'm capable of."
 
-![](http://media.wizards.com/2018/events/2018wc/2018wc-John-Rolf-1.jpg)
+![](https://i.ormos.uk/2c/ff/2cffd968813dca3f970e339de5b31d6e5c575d62b802540719985680306f5006.jpg)
 
 That's the challenge Rolf is embracing this weekend. It's his return trip beneath the bright lights—no spotlight is brighter than the one on the World Championship—and he's determined this time will be different.
 
@@ -82,4 +82,4 @@ The other challenge for Rolf this weekend has been managing his own expectations
 
 Rolf has done plenty of winning thus far, and is in the hunt for a Top 4 berth. Whether he makes it to the elimination rounds or not, Rolf has already demonstrated just how much he's learned from his Pro Tour *Ixalan* Top 8 experience, and he's well on his way to showing everyone he's more than capable—he belongs here.
 
-![](http://media.wizards.com/2018/events/2018wc/2018wc-John-Rolf-2.jpg)
+![](https://i.ormos.uk/a7/42/a742401b262c7bb829f36708a78def5aef3e6241855ef67bbecfd97cb4eaea8c.jpg)

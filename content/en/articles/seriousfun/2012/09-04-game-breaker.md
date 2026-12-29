@@ -227,13 +227,13 @@ Yeah. So *that's* happening. But this is for the end of today's story. As much a
 
 The very beginning; where we've been before.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf211_x8ikwxg71p.jpg) 
+![](https://i.ormos.uk/63/9b/639b599569e24d0aeb45114820544c72ab9fefb137f4098b3c6bd98c2232b754.jpg)
 
 Worldspine Wurm | Art by [Richard Wright](https://web.archive.org/web/20120904000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22richard%20wright%22])
 
 ### Adventures in Commander
 
-![](http://media.wizards.com/images/magic/daily/sf/sf211_box.jpg)
+![](https://i.ormos.uk/63/e4/63e42e9ebf764be72e8e154ce16013c89583be60e1dea819df28f114aa332ca4.jpg)
 
 More than a year ago I decided to pile a copy of every card I'd ever want for Commander into [my Commander Box](/en/articles/seriousfun/2011/11-08-boxing-day). The box doubled in size since it was first pictured; it's only natural, since I've been working out with it through a year of new sets.
 
@@ -241,7 +241,7 @@ What's important about the box isn't that it's most of my awesome cards, but tha
 
   
 
-![](http://media.wizards.com/images/magic/daily/sf/sf211_sort.jpg) 
+![](https://i.ormos.uk/b2/7e/b27e975d8680c5dc6d42a0a9e3dd5e9ccbbcb804af372b3ba6b1e09d7192e1c7.jpg)
 
   
 
@@ -251,7 +251,7 @@ Why build a new deck at Gen Con? The only Commander options I had were stale, we
 *   The more you update and tweak the same deck, the stronger it becomes. I'll rarely make a change that *weakens* a deck, as I'm usually plugging some hole I found in it.
 *   Playing a powerful deck that I knew inside-out wasn't the type of Commander I was interested in playing at Gen Con. I was looking for an experience with friends, not a notch on my victory belt.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf211_sort_2.jpg) 
+![](https://i.ormos.uk/6f/2d/6f2d0bdc48ac6a6fd4588c808db1ca688731dcf860a73fbb5f083f87cc533acf.jpg)
 
   
 
@@ -267,7 +267,7 @@ There was one legendary force that shouted for something different.
 
 Maelstrom Wanderer is a deceptively powerful Commander. "Cascade, cascade" in the text box translates to "get two more spells out of your library for free." Seven mana for three spells is a great deal, but that's *not* what I was most interested in.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf211_haste.jpg) 
+![](https://i.ormos.uk/e0/2b/e02b70c1e5cf218a1f27fbbef89ee9817972bf7f76760cb8049bdfcd1faece34.jpg)
 
   
 
@@ -419,7 +419,7 @@ How it works is simple:
 
 How it performs is a story for a few weeks from now. I guarantee you should stay tuned for it.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf211_y0rjjsa00t.jpg) 
+![](https://i.ormos.uk/61/9a/619a448b157a8e77f3819270c46c776858812c639c835e1cd289dc136657a72a.jpg)
 
 Art by [Steve Prescott](https://web.archive.org/web/20120904000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22steve%20prescott%22])
 
@@ -562,7 +562,7 @@ We get to be an aggressive Elf deck, bumping out and potentially trampling over 
 
 A 15/15 trampler that leaves behind friends is an end-game that works when a fast rush of Elf creatures fails, and that same fast rush fuels playing it or the Genesis Wave that will. But tricky tricks and cheaty cheats to put Worldspine Wurm into play pale compared to going the old-fashioned way.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf211_32jzrpec00.jpg) 
+![](https://i.ormos.uk/c5/a4/c5a428ff02b6fd469c8ecc03fd8dbf12a7cdab54474175b1bec7d1ded65e9fc3.jpg)
 
 Art by [Karl Kopinski](https://web.archive.org/web/20120904000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22karl%20kopinski%22])
 
@@ -622,7 +622,7 @@ Making lands and casting fatties is as primal as **Magic** gets. Here, I've upda
 
 However, why a classic ramp deck came to mind was that it also made perfect sense for next week's preview, \[CENSORED\]. What makes it a good fit here will have to wait until next time: Sometimes making the ordinary extraordinary changes everything.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf211_zbztge2rg4.jpg) 
+![](https://i.ormos.uk/83/34/8334fdcbd251f156134de4388ff2c0cf7c9757ea5500b4c33c4c63e2e3dfc94f.jpg)
 
 Art by [Matt Stewart](https://web.archive.org/web/20120904000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22matt%20stewart%22])
 
@@ -652,4 +652,4 @@ Join me next week when I overload on the awesome. See you then!
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_Celebration_ArticleFooterBanner_Top.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_Celebration_ArticleFooterBanner_leftOfButton.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_Celebration_ArticleFooterBanner_Button_Static.jpg)](/en/articles/event-coverage/undated/celebrate-magic-the-gathering-with-us) ![](http://media.wizards.com/images/magic/daily/footers/EN_Celebration_ArticleFooterBanner_rightOfButton.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_Celebration_ArticleFooterBanner_Bottom.jpg)
+![](https://i.ormos.uk/f9/77/f977e1ddb122588e5504c46159f75ad501c19edbb7375751b569aed31dffbf85.jpg) ![](https://i.ormos.uk/de/c0/dec08f4852663f7ebe1cd4d14348176f447644abc7aaf97eb11c3b772f996933.jpg) [![](https://i.ormos.uk/39/a4/39a47e7da414fc065c683c60a910160f4ae991166884aaabf28875dc5cfa237c.jpg)](/en/articles/event-coverage/undated/celebrate-magic-the-gathering-with-us) ![](https://i.ormos.uk/63/2f/632ff1b8ec4da21f76193aea326d255bebc25eab19b357e35e1380da809572f0.jpg) ![](https://i.ormos.uk/63/c1/63c1097764d586bdf1ff7e7702bd86011f2e353f6329a0ab98795fdbd28d66b2.jpg)

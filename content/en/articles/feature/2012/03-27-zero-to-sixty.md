@@ -89,7 +89,7 @@ ReConstructed is a brand new weekly column here on **DailyMTG.com** that focuses
 
 This column is all about **YOU**! Each week, I'm going to take a reader's decklist, look over the deck and what its creator is looking to change, and then remodel it appropriately.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc188_wurm.jpg)
+![](https://i.ormos.uk/e4/24/e424758e1bf32c1d82a8751f478fa5b9744a00c8254bc52022382c19246bc487.jpg)
 
 [Wurmcoil Engine](https://web.archive.org/web/20120327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine) | Art by [Raymond Swanland](https://web.archive.org/web/20120327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Raymond+Swanland%22%5D)
 
@@ -109,7 +109,7 @@ Every deck needs to have a goal.
 
 I don't mean some nebulous goal like "win the game," but more of a crucial central strategy that is how your deck plans to operate. Is the deck aggressive or defensive? Does it plan to disrupt the opponent or single-mindedly further its own plan? Identifying which kind of deck you are playing will help you tailor the rest of the deck toward that strategy.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc188_dis.jpg)
+![](https://i.ormos.uk/53/3c/533c462d0ff14a9c06d0edd54650e1b4e13430947f1385ef0294e2932ac91012.jpg)
 
 [Dissipate](https://web.archive.org/web/20120327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissipate) | Art by [Tomasz Jedruszek](https://web.archive.org/web/20120327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Tomasz+Jedruszek%22%5D)
 
@@ -151,7 +151,7 @@ Real Estate
 
 My dad doesn't know a lot about **Magic**. He has never played the game, and, in his eyes, when I tap mana to cast a spell I might as well be doing some sort of avant-garde interpretive dance.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc188_for.jpg)
+![](https://i.ormos.uk/19/3d/193db4ff0c05a9dd05e70b5285bc3ee450b969da01003975873132132b808f0c.jpg)
 
 [Forest](https://web.archive.org/web/20120327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) | Art by [Jung Park](https://web.archive.org/web/20120327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Jung+Park%22%5D)
 
@@ -179,7 +179,7 @@ In short, if you think my decks skew a land or two higher than normal, and have 
 
 As if that wasn't enough to convince you, there's even a meme going around about me advising you to play more lands. And really, when has a meme ever steered you wrong?
 
-![](http://media.wizards.com/images/magic/daily/rc/rc188_fireball.jpg)
+![](https://i.ormos.uk/f0/7f/f07fbfbac577d99843dbd354589465ee0dcf2abc05daa83de5cd4e8aa29b62c7.jpg)
 
 Image taken from [ChannelFireball](http://www.channelfireball.com/articles/in-development-all-your-victories-begin-here/).
 
@@ -197,7 +197,7 @@ I'll go down each number in descending order.
 
 Cards that you play four copies of make up the core of your deck. You want to see these cards the most, and they are often the most powerful cards in your deck. In many cases, they might be the driving force behind why you're playing this particular deck.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc188_tarm4.jpg)  
+![](https://i.ormos.uk/62/1f/621f83cdd33bdff0012debe6db0508ba475af78b506cf5c2ad04493aeacca568.jpg)
 
 Noted **Magic** pro Michael Jacob once said, "A four-of is a card you can't ever complain about if you draw three of," and I mostly agree.
 
@@ -212,7 +212,7 @@ Good reasons to play four copies of a card are:
 
 While four copies of a card means you are, for the most part, always happy to draw one, three copies of a card means you only want to draw it under certain conditions. What are some of those conditions? Let's look them over:
 
-![](http://media.wizards.com/images/magic/daily/rc/rc188_wurm3.jpg)  
+![](https://i.ormos.uk/d8/8e/d88ea840f1c24b5d78e5111318756d0eac5cd463e270c2fbbc78d57882b22e9a.jpg)
 
 > *   **The card is strong, but expensive for your deck.** While cheap cards are great to draw early on and make excellent four-ofs, you often don't want to have your hand clogged with expensive cards. A card like [Wurmcoil Engine](https://web.archive.org/web/20120327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine) is strong, and you want to draw one, but you seldom play four copies outside of a ramp deck because you can't afford to have two or three of them rotting in your hand early on.
 > *   **This card is only good in certain situations.** The card is strong with your other cards, but weak on its own. The traditional example here might be something like an aura or equipment. [Angelic Destiny](https://web.archive.org/web/20120327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Destiny) is very powerful, but most decks can't risk playing four copies because they run the risk of drawing a hand with three Destinies.
@@ -249,7 +249,7 @@ There's Two Sideboards to Every Story
 
 I'm only going to briefly touch on sideboarding today, but I wanted to lay some groundwork for future weeks.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc188_kes.jpg)
+![](https://i.ormos.uk/94/d6/94d66b9b32716ff382c6086e85f4d91b493be22e2761761c3ff469210b4b7e48.jpg)
 
 [Kessig Cagebreakers](https://web.archive.org/web/20120327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kessig+Cagebreakers) | Art by [Wayne England](https://web.archive.org/web/20120327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Wayne+England%22%5D)
 
@@ -283,7 +283,7 @@ Now it's time to put all of this deck building theory into action. Send me your 
 
 Here's how this is going to work out. Each week, I'm going to tell you any themes or restrictions you need to know for the next week. Then, you're going to send me a deck that meets those restrictions. In your email you need to send:
 
-![](http://media.wizards.com/images/magic/daily/rc/rc188_hel.jpg)
+![](https://i.ormos.uk/ae/fd/aefde5d99c7ab07fb9fc9c3e1763d0f22f446fa292d8ced3bb7314aac4ab6552.jpg)
 
 [Helvault](https://web.archive.org/web/20120327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helvault) | Art by [Jaime Jones](https://web.archive.org/web/20120327000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Jaime+Jones%22%5D)
 

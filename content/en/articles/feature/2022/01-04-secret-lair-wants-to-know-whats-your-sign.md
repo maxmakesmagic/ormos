@@ -69,7 +69,7 @@ archive_source:
   sha256: 69ab997841f026567098d9c96cd487c787741fe10507fadca739c98d9323bbe9
 render_recovery: []
 ---
-![The Astrology Lands on a red to purple backdrop with stylized astrological symbols such as moons, comets, suns, planets, hands and eyes](https://media.wizards.com/2021/images/daily/vs26hystr9.jpg)
+![The Astrology Lands on a red to purple backdrop with stylized astrological symbols such as moons, comets, suns, planets, hands and eyes](https://i.ormos.uk/e2/85/e285709a97bfaa8a140c7d374aa3d779e2ea4be48e6ceef7ba518ac9e4014207.jpg)
 
 # Introducing *The Astrology Lands*
 
@@ -81,7 +81,7 @@ Check your star chart and get ready for a year full of astounding basic lands in
 
 # *The Astrology Lands: Capricorn*
 
-![The Astrology Lands: Capricorn set showing five Swamp basic land cards](https://media.wizards.com/2021/images/daily/nwyebdy237.jpg)
+![The Astrology Lands: Capricorn set showing five Swamp basic land cards](https://i.ormos.uk/45/16/4516e34cb20ad8f7005c8aabc04b6f8b3bb527741c191954ad17b76a66c95277.jpg)
 
 ![](https://media.wizards.com/2021/images/daily/en_Un27sdbtwe.png)![](https://media.wizards.com/2021/images/daily/en_Un27sdbtwe.png)![](https://media.wizards.com/2021/images/daily/en_Un27sdbtwe.png)
 
@@ -110,7 +110,7 @@ Make Capricorn ascendant in your decks with these bundles. Each bundle includes 
 
 ## *NON-FOIL CAPRICORN BUNDLE*
 
-![The Astrology Lands foil bundle showing five sets of five Swamp basic lands](https://media.wizards.com/2021/images/daily/Ju27sdbtwe.jpg)
+![The Astrology Lands foil bundle showing five sets of five Swamp basic lands](https://i.ormos.uk/5c/05/5c05e3e7f75ccff1619b0648f21d5ec1dc4fe2743d797b4e4630097ca27a15eb.jpg)
 
 **Contents**:
 
@@ -124,7 +124,7 @@ Make Capricorn ascendant in your decks with these bundles. Each bundle includes 
 
 ## *FOIL CAPRICORN BUNDLE*
 
-![The Astrology Lands foil bundle with foil badge, showing five sets of five Swamp basic lands](https://media.wizards.com/2021/images/daily/N2y26sdbte.jpg)
+![The Astrology Lands foil bundle with foil badge, showing five sets of five Swamp basic lands](https://i.ormos.uk/37/8b/378bf63a1e0cb72056bd5a93c54f861ff1562714f079cd57ad7cc7875c5d7ea1.jpg)
 
 **Contents**:
 

@@ -93,7 +93,7 @@ There are going to be, in total, 51 new cards legal in Eternal formats (Vintage 
 **Final Game Design & Development:** Billy Moreno (lead), Ethan Fleischer, Ron Foster, Mark Globus, and Dave Guskin, with contributions from Matt Tabak  
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
 
  
 

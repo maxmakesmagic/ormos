@@ -64,7 +64,7 @@ render_recovery:
 ---
 I love these words. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf207_pretty_quote.jpg)  
+![](https://i.ormos.uk/32/20/3220f0929039c81006c5df64c94a31d80b29a757be3cfa441ee89520bcf7d752.jpg)
 
 Commander is a restrictive format. Take another look at [all the rules for deck construction and play](http://mtgcommander.net/rules.php): It's a lengthy list that's a daunting task to remember when you first learn about the format. But for those of us who have built hundreds or thousands of deck, and spent countless hours trawling [Gatherer](https://web.archive.org/web/20140227000000/http://gatherer.wizards.com/Pages/Default.aspx) for cards we may have missed along the way, Commander can still feel vast. 
 
@@ -824,10 +824,10 @@ Join us next week when we debate the merits of one color or at least two. See yo
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_GameDay_Details_Static.png)](https://web.archive.org/web/20140227000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/gameday-facts)[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_GameDay_Minisite_Static.png)](https://web.archive.org/web/20140227000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)
+[![](https://i.ormos.uk/d5/57/d557cc2b5cadc517660b083467501413b8754d7172664b023562f9176a7a7d17.png)](https://web.archive.org/web/20140227000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/gameday-facts)[![](https://i.ormos.uk/4e/e6/4ee677a8de2c7aa2e842a659c1cf74ef62ba349e298d9e1e7f4176fddce57162.png)](https://web.archive.org/web/20140227000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Adam Styborski](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_adamstyborski.jpg)**Adam Styborski**  
 [@the\_stybs](https://twitter.com/the_stybs)  

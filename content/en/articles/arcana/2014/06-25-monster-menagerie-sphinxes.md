@@ -91,7 +91,7 @@ Sphinxes are pretty amazing as well, and they are part cat! Depending on the myt
 
 M15 has a shiny new Sphinx card for us! It's an outside-designer card by David Sirlin, but we're here about art! I like my [Sphinxes old, wise, and fluffy](https://web.archive.org/web/20140625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx+of+the+Chimes). I also prefer benevolent sphinxes, perhaps with some indication that a wild *Neverending Story*–type adventure could happen with my wise, winged friend! That seems pretty unlikely with Master of Predicaments.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_masterofpredicaments.jpg)
+![](https://i.ormos.uk/fd/5e/fd5e0c38f717c127069edb9725b7276c17799055843ca2e65a887abd94c73075.jpg)
 
 Master of Predicaments | Art by [Matt Stewart](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Matt%20Stewart%22%5D)
 

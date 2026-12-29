@@ -72,7 +72,7 @@ After all, [Ondu War Cleric](https://web.archive.org/web/20160131000000/http://g
 
 Takeuchi wasn't about to let that happen, and used [Press into Service](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Press+into+Service) to pump his team, while stealing [Spawnbinder Mage](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawnbinder+Mage) momentary to attack for 7. [Ondu War Cleric](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ondu+War+Cleric)'s ability cushioned the blow, putting Hirami at a comfortable 13. If left unchecked, this powerful two-drop could undo all of Takeuchi's efforts.
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya16_FN_takeuchi.jpg)  
+![](https://i.ormos.uk/a5/e2/a5e289bf1551c79d3d9f205363497a6ef3c2b53955097236353893f32d9846c9.jpg)\
 *Ryota Takeuchi attempts to end the game quickly.*
 
 Oh, is that an [Outnumber](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outnumber)? I guess the life-gain shenanigans are out of the window then.
@@ -89,12 +89,12 @@ The tournament was in its final throes and both players made several adjustments
 
 When Takeuchi attacked with [Slaughter Drone](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slaughter+Drone), Hirami surprisingly declined to trade with [Stalking Drone](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stalking+Drone). The reason was apparent the next turn, when he pointed [Searing Light](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Light) at it. [Broodhunter Wurm](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodhunter+Wurm) was quickly killed with [Grasp of Darkness](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+Darkness), but Hirami bounced back with [Spawnbinder Mage](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawnbinder+Mage) and [Scythe Leopard](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scythe+Leopard).
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya16_FN_hirami.jpg)  
+![](https://i.ormos.uk/22/b0/22b0e86ba27b78a6ba9f3edc7a59eec20b8474a4865c74f0a4a66afb6cd71e07.jpg)\
 *Tomonori Hirami's aggressive deck capitalizes on his opponent's stumble.*
 
 Even without that dominating board, Takeuchi was in serious trouble. Controlling only 4 Swamps and no way to cast any of the Red spells in his hand, he could only watch as Hirami's team marched into his empty city over the course of the next two turns. Failing to find his second color did him in, and he extended his hand to congratulate Hirami for winning Grand Prix Nagoya!
 
 **Tomonori Hirami 2 vs. Ryota Takeuchi 0**
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya16_FN_last.jpg)  
+![](https://i.ormos.uk/5a/fe/5afe9e03775b6eadd972036103d8a21431915318eeb0d064f9ade2118a96d2ca.jpg)\
 *Tomonori Hirami wins Grand Prix Nagoya 2016!*

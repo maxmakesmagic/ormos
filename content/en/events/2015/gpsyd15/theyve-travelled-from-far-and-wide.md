@@ -62,5 +62,5 @@ Berni's no stranger to competitive *Magic*, his first Grand Prix Top 8 came in K
 
 Berni local store is Pat's Games in Austin. "Pat really looks after us, she runs a great community. We usually get around 300 players for our Prereleases, and it can get pretty tight for space, but Pat doesn't mind. She'll find a chair for everybody."
 
-![](http://media.wizards.com/2015/events/gpsyd15/GPSydney_D2_Berni.jpg)  
+![](https://i.ormos.uk/5d/04/5d048a95aa7e2172999b85c861ecce295fef80149de52b7ceb6f8f6f28d43743.jpg)\
 *Grand Prix Phoenix 2014 champion Robert Berni happened to be in the region, and made Day 2 here in Sydney this weekend, too.*

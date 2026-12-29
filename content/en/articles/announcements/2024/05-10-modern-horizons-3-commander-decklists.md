@@ -62,43 +62,43 @@ render_recovery: []
 ---
 New cards and old favorites return to Modern when [*Modern Horizons 3*](https://web.archive.org/web/20240510000000/https://magic.wizards.com/products/modern-horizons-3) hits stores worldwide on June 14, 2024, and with it, four new Commander decks and Collector's Edition Commander decks make their debut. Check out all the details here as well as decklists once they have been previewed.
 
-![Tricky Terrain](https://media.wizards.com/2024/images/daily/en_KabtgBX0g3XU.png)
+![Tricky Terrain](https://i.ormos.uk/27/ab/27ab315f315426652d8932be707f02461c1801e8026ae6064b0ab67de2a10e80.png)
 
 Tricky Terrain
 
  
 
-![Tricky Terrain Collector's Edition](https://media.wizards.com/2024/images/daily/P1e1PepHzfv8.png)
+![Tricky Terrain Collector's Edition](https://i.ormos.uk/9d/2b/9d2b2e370dbc1bf5f3b6e827bbf61bc39c5a7462e2a786acd8ae30fc14f4164c.png)
 
 Tricky Terrain Collector's Edition
 
-![Graveyard Overdrive](https://media.wizards.com/2024/images/daily/en_GG2uOfhp36St.png)
+![Graveyard Overdrive](https://i.ormos.uk/c8/9d/c89da24fb32f09d59d7bcf121afb4ad34ef1d1f3be5b7f7ccf0ec5a7a076b2e6.png)
 
 Graveyard Overdrive
 
  
 
-![Graveyard Overdrive Collector's Edition](https://media.wizards.com/2024/images/daily/tf4slCyo2NuH.png)
+![Graveyard Overdrive Collector's Edition](https://i.ormos.uk/40/f4/40f4954455d314268c8f05b34fae59bb830657938ad317208e8619f55fc1d968.png)
 
 Graveyard Overdrive Collector's Edition
 
-![Creative Energy](https://media.wizards.com/2024/images/daily/en_SgH0VEx6p2tx.png)
+![Creative Energy](https://i.ormos.uk/cd/2c/cd2c15723d2cea03a42d6a227549002b768ad304072b099fc7689ea45aeb81c3.png)
 
 Creative Energy
 
  
 
-![Creative Energy Collector's Edition](https://media.wizards.com/2024/images/daily/WmS1MBIDxhWt.png)
+![Creative Energy Collector's Edition](https://i.ormos.uk/83/f2/83f25dab9a4b7fe3b2e8e27f6b1cab981f8290d90f195c5b684c07dc67d4a9d0.png)
 
 Creative Energy Collector's Edition
 
-![Eldrazi Incursion](https://media.wizards.com/2024/images/daily/en_qDch4ZpOkWlz.png)
+![Eldrazi Incursion](https://i.ormos.uk/17/42/17423276e4fa82608efcc0a0979cb18b58862df52d957f0c82c494d57a74f699.png)
 
 Eldrazi Incursion
 
  
 
-![Eldrazi Incursion Collector's Edition](https://media.wizards.com/2024/images/daily/8cpKxCYlGD6Y.png)
+![Eldrazi Incursion Collector's Edition](https://i.ormos.uk/9f/8f/9f8f16dae68629f4eab1d7580d1690cc6face1e2bb68cd33bdc78636b80c1f75.png)
 
 Eldrazi Incursion Collector's Edition
 
@@ -121,7 +121,7 @@ This time around, each [*Modern Horizons 3* Commander deck](https://web.archive.
 
 You can preorder *Modern Horizons 3* Commander decks now from your [local game store](https://web.archive.org/web/20240510000000/https://locator.wizards.com/), online retailers like [Amazon](https://gtly.to/uTbxog6M5), and elsewhere *Magic* products are sold!
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20240510000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/uTbxog6M5) 
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20240510000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/uTbxog6M5)
 
 * * *
 
@@ -142,7 +142,7 @@ In addition to featuring the new ripple foil treatment on all 100 cards, each [*
 
 You can preorder *Modern Horizons 3* Collector's Edition Commander decks now from your [local game store](https://web.archive.org/web/20240510000000/https://locator.wizards.com/), online retailers like [Amazon](https://gtly.to/6YIXZYEKg), and elsewhere *Magic* products are sold!
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20240510000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/6YIXZYEKg) 
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20240510000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/6YIXZYEKg)
 
 * * *
 

@@ -58,7 +58,7 @@ But there has been another country, bubbling under the surface, and in the last 
 
 Perusing the standings here at the Grand Prix, you are almost smacked with the large amount of Uruguayans, especially considering how small the country is. And right near the top of the standings, sitting and 7-1, were Uruguayans’ Matias Rouband, Matias Urbon, and Ceasar Giacosa. There were all piloting their decks very well, and I stopped for a chat with some of the players to see what the deal is just south of Brazil. However, it proved difficult to talk to just one player, because the other players were all so close and so excited, each time I started to talk to one of them, more and more just appeared—eager to share their joy about the growing community of Uruguay *Magic*.
 
-![](http://media.wizards.com/2015/events/gpbue15/uruguay_community_1.jpg)
+![](https://i.ormos.uk/0e/90/0e90d362ed497a1bc0721f4a619041d0f34a633ee288edf7e9f85a819932794f.jpg)
 
 “We have about 40 people here for Uruguay,” Joaquin Fuentes said. Though that might not seem like a large number, it is when you consider what he said next. “We only have about 60 *Magic* players in the country.” Literally two-thirds of their entire *Magic* community came out to Grand Prix Buenos Aires. This was pretty astonishing to me, but all the other players just smiled and nodded in agreement. Of course they all came; that’s just how they roll.
 
@@ -66,7 +66,7 @@ Diego Prato told me why it happens that way. “It’s one of the advantages of 
 
 Though Uruguayan *Magic* clearly focuses on communal participation, based on their recent results, it also focusing on winning, and encouraging the community to get better at the game. As friends do better, they help everyone grow. Prato said, “There are about fifteen people trying really hard to get into the game, and they are getting very good—I’m not one of them,” he laughed.
 
-![](http://media.wizards.com/2015/events/gpbue15/uruguay__community_2.jpg)
+![](https://i.ormos.uk/a0/2a/a02a13aefa9a2605ef2158123a7d1d03e194a75c109d6b6dd0bd53745d2159b9.jpg)
 
 Fuentes, one of the fifteen, said, “It’s super-encouraging to see all your friends do well. It shows you that you can do it too.” Everyone else in the group agreed wholeheartedly (at this time the group had grown to about eight or nine). Once the first person does it, anyone can do it—it sounds like this is how a lot of the community felt about Sebastin Martinez’ recent finishes. It’s the classic “Four-Minute Mile” idea. It was considered impossible to run a mile in four minutes. But once one guy did it, people starting do it all over. At the World *Magic* Cup, Team Uruguay is starting to get used to finishing in the Top 16. Once they break that Top 8 barrier, there might be no looking back.
 
@@ -74,7 +74,7 @@ There are still many hurdles for Uruguayan *Magic*. A large economic crisis a de
 
 Another thing Prato said that is good about small countries is that, “we all have problems, but it’s easy to put them aside and band together.” Because there is only one major store in the country, no matter where people are scattered throughout Montevideo and beyond, they all come together to play. (Although players made sure that I note that the player base is outgrowing the space available in just one store—someone in Uruguay should get on that.)
 
-![](http://media.wizards.com/2015/events/gpbue15/unofficial_team_brazil_3.jpg)
+![](https://i.ormos.uk/e0/b8/e0b88a5a7fbd6cb5b49480b95f3a9d3768270d01ce0a36a779d6c58b78783e9c.jpg)
 
 Not only is the community of players growing, but their competitive streak is real. When Diego Prato told me he lost to Damo da Rosa in the feature match, I said in consolation, “Well, you can’t feel too bad losing to the only Hall-of-Famer in the room.” But I was immediately corrected. Fuentes said, “Yeah, but that’s the wrong way to think about it. Every loss is a loss.” He was absolutely right, and showed me why I’m the writer, and they are the players. These guys are in it to win it, and aren’t about to let a Pro Tour Hall of Fame badge stand in their way.
 

@@ -58,7 +58,7 @@ render_recovery: []
 
 "Two years ago, though, I only narrowly beat someone in the race for captain, and he immediately won the next WMCQ. So he thought he was way better than me," Müller said, then added with a smile, "I think he was proven wrong."
 
-![](http://media.wizards.com/2016/events/2016wmc/2014-wmc-trophy-mx2.jpg)  
+![](https://i.ormos.uk/ed/de/edde349324acdf048918f0d6682d1991b4c48b3c81e08bfaac1ef0a44410d3fc.jpg)\
 *Martin Müller (second from the left) and the victorious 2014 Danish national team!*
 
 This year, there really was no arguing with Müller's claim to the title of National Champion. With Top 8s at the [2015 World Championship](/en/articles/event-coverage/undated/2015-world-championship), [Grand Prix Brussels](/en/articles/event-coverage/undated/grand-prix-brussels-2015), and [Pro Tour *Battle* *for Zendikar*](/en/articles/event-coverage/undated/pro-tour-battle-for-zendikar), along with another Top 16 at [Pro Tour *Eldritch Moon*](/en/articles/event-coverage/undated/pro-tour-eldritch-moon), the 2015–16 season was a spectacular one for Müller. He secured the top spot in the Danish race for most Pro Points of the season with a double-digit lead and was ranked No. 14 in the world.
@@ -79,7 +79,7 @@ Müller counseled caution concerning coaching, saying, "If you interfere too muc
 
 Talking about teammates, Müller recalled, "Anders \[Gotfredsen\] was on the team in 2011. He's a Grand Prix grinder. I think he just lost his win-and-in in Warsaw a few weeks back." "Asger \[Lundblad\] is more of a new player," Nielsen said. He plays a lot, though."
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC-20161117-Denmark-1342.jpg)  
+![](https://i.ormos.uk/8c/7a/8c7ab019c6b4fe98ffcbb44833bc6c4f79583f563b7a423a678347e08c78b0c0.jpg)\
 *Team Denmark 2016: (from left) Martin Muller, Asger Lundblad, Anders Gotfredsen, and Simon Nielsen*
 
 21-year-old Lundblad, a computer programming student, was the last one to join the team, winning the final Modern WMCQ. He was also the last of the four to discover *Magic*. Said Lundblad, "I've only been playing for three years. I was really excited when I qualified for the team. Playing with these guys is great; testing was great."

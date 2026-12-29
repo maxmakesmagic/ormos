@@ -209,19 +209,19 @@ render_recovery:
 ---
 The Pro Tour Qualifier season for the inaugural Pro Tour of 2011 is [several weeks old](/en/events/2010/paris11ptq/pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists-34) and it seems like we are learning something about *Scars of Mirrodin* Limited with each and every week that passes. At the close of each weekend a different draft archetype has been trumpeted as the best deck—from white-blue flyers, to infect, to Furnace Celebration decks. There are still two months of opportunities for players to earn an invite and airfare to compete in Pro Tour–Paris and who better to talk to than a handful of players who have already been the recipients of a metaphorical Blue Envelope. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw115_tom2.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Tom 'The Boss' Ross</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/81/03/81034904e0dead96b937e28e393ba9afb264c0d35346eebb9ad02230c806f96c.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Tom 'The Boss' Ross</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Tom "The Boss" Ross burst onto the competitive scene last season in Honolulu and cemented his place in deck-building history as the innovator of the breakout deck of Pro Tour San–Diego, the eponymous Boss Naya, which carried him to 9th in that event. The 27-year-old "sometimes game developer, all-time gamer" hails from the preposterously named Bossier City, Louisiana. Worlds will mark his 12th time playing on the Pro Tour and with his PTQ win in Lafayette, Louisiana assured himself an opportunity to make it a baker's dozen. 
 
 Tom Visconti is a 23-year-old student from Long Island, New York who will be headed to his second Pro Tour when the 2011 season rolls around. Both times he has qualified it has happened through the PTQ circuit, adding this Limited win to a Constructed win in Extended with Boat Brew. Tom started playing the game after picking up gold-bordered World Championship decks after getting into trading card games through other card games at the start of the millennium. He began PTQing regularly around *Shards of Alara* block and attributes his success to being a regular **Magic Online** player. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw115_ali2.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ali Aintrazi</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/cf/41/cf412cb72bd6576cf8b91f112d3a93a926b777ed5387b075a740779d43641fe2.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ali Aintrazi</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Ali Aintrazi is making a second appearance in The Week That Was, hot on the heels of winning Virginia States with Lighthouse Control a few weeks ago. The 23-year-old student from Mint Hill in Matthews, North Carolina is widely known as a Constructed specialist after his success in the Star City Open Series and for putting Turboland on the metagame map in Standard. This is his third Pro Tour Qualifier win and he will be playing in either his third or fourth Pro Tour when he gets to Paris. Ali is invited to play in Worlds based on his rating but has expressed that a student's salary might not suffice to get him to Japan. 
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw115_tim2.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Tim Bulger and his Madison teammates.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/52/a3/52a38cbecd0642c2e31b5d011dfab496b09717b0b9466e8e65ed850385b39631.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Tim Bulger and his Madison teammates.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Tim Bulger is a 24-year-old professional poker player from Minneapolis with a Grand Prix trophy on his mantle—or at least visitation rights to the trophy he shares with Brian Ziegler and Takanobu Sato for winning Grand Prix–Madison. He has been playing **Magic** for more than a decade and has played on the Pro Tour a handful of times. He recently became motivated to qualify for the Pro Tour again when his friend Gerry Thompson moved back to Minneapolis. After grinding through a 500-person event online only to lose in the Top 8 he decided to try his hand at the "smaller" live PTQs. 
 
@@ -229,7 +229,7 @@ Tim Bulger is a 24-year-old professional poker player from Minneapolis with a Gr
 
 **Bulger:** No doubt in my mind. Molten-Tail Masticore, Skithiryx, and Carnifex Demon.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw115_3Cards1.jpg) 
+![](https://i.ormos.uk/91/f6/91f6941432058d22b75d01985d15c9fdddfa9ae8f5ea36b799e34d9112a5d62f.jpg)
 
   
 
@@ -271,7 +271,7 @@ If a sealed has obvious synergy (read: nuts infect) then it's easy. With an aver
 
 **Visconti:** That was actually one of the big decisions I had to make building my sealed deck for the Pro Tour Qualifier. I had the Hand of the Praetors, three Plague Stingers, Ichorclaw Myr, Untamed Might, Asceticism, and a couple other random infect cards. If you want to play strong infect in this Sealed format you need to have at least two-thirds poison creatures in your deck. Also, a decent amount of them need to be difficult trades (Plague Stinger, Ichorclaw Myr, Cystbearer). Have a couple tricks that go well with the deck, too. I decided not to go with infect because the rest of my cards were so strong but you could have definitely made a case for playing infect.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw115_poison.jpg) 
+![](https://i.ormos.uk/77/61/7761cc943e5c2ffed00ce775ae98083385f78570893e0807d03c7fad9acf25c2.jpg)
 
   
 

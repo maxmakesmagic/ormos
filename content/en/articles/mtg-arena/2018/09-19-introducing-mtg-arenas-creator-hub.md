@@ -74,7 +74,7 @@ For creators looking to improve their content and grow their audiences, we have 
 
  
 
-![Streamlabs](https://media.wizards.com/2018/images/daily/MD20180919_streamlabs.png)
+![Streamlabs](https://i.ormos.uk/e3/19/e319e75502c5de82a813241650b5554ec56f18e8a29f4d268762d823c6325d9f.png)
 
  
 
@@ -90,7 +90,7 @@ You can download the Streamlabs overlays today [right here](https://streamlabs.c
 
 # *Guilds of Ravnica* Early Access on September 26
 
-![](https://media.wizards.com/2018/images/daily/6f44RPaNT7.jpg)
+![](https://i.ormos.uk/a8/13/a81390614f3e92d63aa30079e1207a03de26b1fdd8fd0bc80a3e051b8be24fc2.jpg)
 
 We'll be kicking off our new creator support efforts at 8:00 a.m. PT on September 26 with the *Guilds of Ravnica* Early-Access Event. This will be the first look into the Open Beta. During this time, invited streamers will have full access to our Open Beta build and will be free to stream for as much or as little as they want throughout the 24 hours following. Then, beginning at 1:00 p.m. PT on September 27, Open Beta will be available to the public.
 

@@ -69,7 +69,7 @@ render_recovery:
 ---
 Everyone loves Fridays. But as *Magic* players, we *really, really* love Fridays. We love Fridays so much we just might marry them.
 
-![](http://media.wizards.com/2016/images/daily/WTP20160128_Friday.jpg)  
+![](https://i.ormos.uk/a7/69/a7692352a9a56d6d39995a733eb8be39249154226d5d276cb8f94640206c65fb.jpg)\
 *Aww yiss.*
 
 Especially the first Friday night after a new set is released.
@@ -136,7 +136,7 @@ The deck I'm most excited to play is something entirely new in Standard. I don't
 
 Much like a jelly doughnut, this deck is filled with awesome. Not only do you get to play a lot of unique lands, you get to play a classic aggro deck. It's also mega-disruptive and messes with your opponent's hand (exhibit A: [Thought-Knot Seer](https://web.archive.org/web/20160128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer), exhibit B: [Warping Wail](https://web.archive.org/web/20160128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warping+Wail)) to keep them from playing anything that will mess with your game plan. I'll be looking to cast an early [Eldrazi Mimic](https://web.archive.org/web/20160128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Mimic), slap a discounted [Ghostfire Blade](https://web.archive.org/web/20160128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire+Blade) on it (thanks, colorless creatures!), and go to beatdown town...population ME.
 
-![](http://media.wizards.com/2016/images/daily/WTP20160128_Beatdown.png)
+![](https://i.ormos.uk/92/14/92141899f0502bfaf2fed7878545deda11eb8acd85e4a7babd7e22c0ef5706f4.png)
 
 Will this deck be good? That remains to be seen! The first FNM after a new set is all about testing the waters. No one really knows if their decks will sink or swim. Another option if you're looking to throw down with Eldrazi at FNM is this decklist from Frank Karsten, which pairs black with our colorless Eldrazi friends.
 
@@ -368,7 +368,7 @@ If attacking your opponent just isn't for you, here you go! This combo has alrea
 
 If you're the kind of player who's more interested in an *interesting* way to win rather than winning outright, good news: you're not alone. More good news: *Oath of the Gatewatch* offers a card that is tailor-made to give you warm tinglies in your heart.
 
-![](http://media.wizards.com/2016/images/daily/WTP20160128_Dating.jpg)
+![](https://i.ormos.uk/ec/17/ec17fbd7ad5f808780357e9324d1db91648d9f80493ed0c5b628147e2adf983b.jpg)
 
 If this card makes you want to swipe right, take a look at the deck below. [Carlos Gutierrez brainstormed a Legacy deck](http://www.gatheringmagic.com/carlosgutierrez-01202016-daily-deck-list-hedron-alignment-combo/) that is designed for you to win the game with [Hedron Alignment](https://web.archive.org/web/20160128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Alignment)'s unique (some would say borderline impossible) win condition.
 

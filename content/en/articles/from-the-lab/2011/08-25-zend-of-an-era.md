@@ -163,7 +163,7 @@ Hello and welcome back to the Lab. On this last week before *Innistrad* previews
 
 Anyway, I realized a while ago that I would need a juicy theme to slide into this week every year. That's why, before the first preview week of each new fall release (or sometime around there), I like to dedicate a column to the block that rotates to make room. This year, it's *Zendikar* block. You can check out my previous farewells to [Alara block](/en/articles/from-the-lab/2010/08-26-adios-alara), [*Lorwyn* and *Shadowmoor*](/en/articles/from-the-lab/2009/09-24-waving-goodbye-to-lorwyn-and-shadowmoor), and [*Coldsnap*](/en/articles/from-the-lab/2008/09-24-the-final-snap) through the power of internet linkage if you wish.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl157_byZen.jpg) 
+![](https://i.ormos.uk/04/28/04286e27061a4afb58553f8433b310b0cfcbbe863fd0108be309de405481fd03.jpg)
 
   
 
@@ -175,7 +175,7 @@ But enough talk. Let's see what cards and strategies tickle my creative side fro
 
 Zendikar came with the promise that lands would have an extra impact on game play, and this promise was delivered on via landfall, the flagship mechanic of the set. *Worldwake* continued the trend while riffing on it in subtle ways. While I admit I was hoping for some Dryad Arbor design space nuttiness during the block, landfall turned out to create some pretty wacky situations.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl157_baloth.jpg) 
+![](https://i.ormos.uk/18/cc/18ccd55aba9b34529c12a5d36a4d649453eaa6698e92c1ecf3084db26a54c1bf.jpg)
 
   
 
@@ -318,7 +318,7 @@ Selective Memory makes me think of Treasure Hunt, which is a decent one-two card
 
 Before we leave *Worldwake*, there's another combo I'd like to revisit and update. During [Multikicker Week](/en/articles/from-the-lab/2010/02-25-zendikicking-without-limits) I created a deck around Marshal's Anthem. Its aim was to ramp up to twelve mana and return four creatures with an Anthem: Riftwing Cloudskate, and three copies of either Cloudgoat Ranger or Sengir Autocrat. Target the Anthem itself with the Cloudskate, and then sacrifice everything to Phyrexian Altar for thirteen mana, gaining one mana for each iteration.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl157_anthem.jpg) 
+![](https://i.ormos.uk/23/16/2316283a64e7222678ccf36bd428333092e3da532833ae843e3a18106a928da6.jpg)
 
   
 
@@ -381,7 +381,7 @@ Last time I had Buried Alive to set up my graveyard. This time I'll go with Faun
 
 I'm a big fan of *Rise of the Eldrazi*. The set needed to deliver a unique experience, since it was positioned to be the end to the radical block design of *Zendikar* Block. Stuffed to burst with Eldrazi, Eldrazi Spawn, totem armor, rebound, defender matters, and level up, it was such an off-beat switch from the first two sets that I had to embrace it.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl157_18G.jpg) 
+![](https://i.ormos.uk/c4/9f/c49fc13ae220ba19ea36ffd0b8ce006399e14a48dbcc66fe60d27faf09ac2faf.jpg)
 
   
 

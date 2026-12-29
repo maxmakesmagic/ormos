@@ -56,7 +56,7 @@ render_recovery: []
 
 In an unprecedented move by any tournament organizer, 20% of the field didn't pay an entry fee to participate in Grand Prix Chiba. To nurture the next generation of Magic players, Tomoharu Saito (CEO of Hareruya) opened up [500 free entries](/en/events/2016/gpchi16/building-the-japanese-community-with-hareruya) to students, on a first-come, first-served basis. If you notice, amongst [Day 1's 9-0 players](/en/events/2016/gpchi16/the-9-0-players), there were a handful of players who were playing in their very first Grand Prix. Clearly, this initiative had allowed many students to come forth and try their hand at a Premier Event with little to no cost.
 
-![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_Moment5.jpg)  
+![](https://i.ormos.uk/26/00/2600de3e725c7321dcc13563fe60a3cfafdd2e4afe8e8698ece3bc0ef537fc0d.jpg)\
 *Tomoharu Saito, CEO of Hareruya, offers 500 free entries to students to help nurture the next generation of* Magic *players.* 
 
 There was no promise that any future event could follow suit but Grand Prix Chiba will be fondly remembered by at least 500 participants who didn't have to fork out a single penny to compete and still went home with a bunch of freebies, in addition to enjoying a weekend of premier VIP hospitality!
@@ -68,14 +68,14 @@ Saito cited the reasoning that "our youth is our future and we believe that enco
 
 ### 4\. Becoming The Monarch and also losing it.
 
-![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_Moment4a.png)  
+![](https://i.ormos.uk/88/c5/88c59ccf52cf7148eac7b5529a3f911c40930dbe34815bd2a176ce7afb5bb8cc.png)\
 *It looks like Death and Taxes is as strong as ever.*
 
 There was no question that some cards from *Conspiracy: Take the Crown* were going to be good in Death and Taxes, one of the most powerful and popular archetypes in Legacy. It was also obvious that [Sanctum Prelate](https://web.archive.org/web/20161127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanctum+Prelate) and [Recruiter of the Guard](https://web.archive.org/web/20161127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recruiter+of+the+Guard) were going to impact the format greatly but there was a lot of speculation as to whether it was worth the trouble in trying to become The Monarch.
 
 Liu Jin, the only non-Japanese player in the Top 8, made history when he successfully resolved [Palace Jailer](https://web.archive.org/web/20161127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palace+Jailer). This marked the first time that someone became The Monarch in a Top 8 of a Premier Event, and amusingly it is also the first time someone actually stole it! Watanabe counterattacked with a horde of [Monastery Mentor](https://web.archive.org/web/20161127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Mentor) tokens and took The Monarch for himself!
 
-![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_Moment4b.jpg)  
+![](https://i.ormos.uk/cd/37/cd3705a48676d2c114c7980183d9ebdd29c42afab889a61e7839e4f799b2c9e7.jpg)\
 *Liu Jin is the first player to become The Monarch in the Top 8 of a Premier Event, while Yuuya Watanabe is the first player to steal it away!*  
   
 
@@ -103,7 +103,7 @@ Whatever it is, it is nice to see new cards make it into Legacy, because that wa
 
 Prior to Grand Prix Chiba, Hall of Famer and No 13-Ranked Yuuya Watanabe did not feel confident at all. Chatting with Pro Tour Battle for Zendikar Champion and No. 25-Ranked Kazuyuki Takimura, Watanabe said that he would never make the Top 8 of a Legacy Grand Prix.
 
-![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_T8_Moment2a.jpg)  
+![](https://i.ormos.uk/d7/a3/d7a3c74b149ef17f5a19bb3c8c414ea4dcaafedd632962006f47676c4e5cbee9.jpg)\
 *Kazuyuki Takimura and Yuuya Watanabe make a pact.*
 
 "I've only played in one Legacy Grand Prix before. This is my second one. I spend a lot of time practicing Standard, Limited and Modern and don't have any time for Legacy. The Legacy players in Japan are very good. Some of them even play only Legacy. I have no chance."
@@ -114,7 +114,7 @@ After taking the ID in Round 15 to lock up his spot, we quickly asked him when h
 
 In the meantime, we'll have to make do with this!
 
-![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_T8_Moment2b.jpg)  
+![](https://i.ormos.uk/e9/a2/e9a2ae67bab8d7a3ff566d8c33628c85723a3c094ce94229624bef9ba5f89b26.jpg)\
 *\>An "artist's impression" of what's coming your way!*
 
 Regardless of what happens, this is a hilarious story that will be remembered within the Japanese community for a long, *long* time to come! More importantly, the moral of the story is to never stop believing in yourself and trust that you have what it takes to accomplish something you've never done.  
@@ -132,7 +132,7 @@ It's no secret that Yamamoto loves combo decks and has a penchant for cheating c
 
 However, this is Legacy we're talking about and Yamamoto receives [Show and Tell](https://web.archive.org/web/20161127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell) and [Sneak Attack](https://web.archive.org/web/20161127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack) as significant upgrades!
 
-![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_T8_Moment1b.png)
+![](https://i.ormos.uk/64/fc/64fc2e91a087c5debb1c0187de35e91802f40daafbbbfb583abc08db15806f44.png)
 
 In the first game of the finals, he was dealt the above opening hand on the play, which was unbeatable unless finalist Atsuki Kihara had two [Force of Will](https://web.archive.org/web/20161127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)s and two other blue cards! A turn-one Emrakul paved the way for Kentaro's ultimate victory and he went home $10,000 richer and five pounds heavier. Luckily for him, home is just thirty minutes away and he doesn't need to lug his shiny trophy around for too long!
 
@@ -140,5 +140,5 @@ Coincidentally, Yamamoto was also recently dropped from rankings and fell out of
 
 No matter because the entire Japanese community is wholeheartedly rejoicing this well-deserved and long-awaited victory. Congratulations once again to Kentaro Yamamoto for winning his first Grand Prix!
 
-![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_T8_Moment1a.jpg)  
+![](https://i.ormos.uk/22/4c/224ccc56d453618b385bffa3acc3faf6f168573c6ae92b253d1067fd0b3bf159.jpg)\
 *Kentaro Yamamoto, Grand Prix Chiba 2016 Champion*

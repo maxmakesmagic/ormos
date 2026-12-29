@@ -56,7 +56,7 @@ After fifteen rounds of Modern, with a total of 2,050 others eliminated, only ei
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplyo18/gplyo_t8_kowalski.jpg)
+![](https://i.ormos.uk/6a/6a/6a6a499c4b2d2f7d26b6a9d57455ea91c2a1c4dbc44da20febe4adc831aff94e.jpg)
 
 **Name:** Grzegorz Kowalski
 
@@ -84,7 +84,7 @@ Red-Green "Fork" Eldrazi. It's a great deck that we figured out before the Pro T
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplyo18/gplyo_t8_carvalho.jpg)
+![](https://i.ormos.uk/63/61/636109906e17592971d250713feace07de43eb8792ec5036c4d6215bf5f788c1.jpg)
 
 **Name:** Márcio Carvalho
 
@@ -112,7 +112,7 @@ Abzan, because I like the playstyle.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplyo18/gplyo_t8_bausch.jpg)
+![](https://i.ormos.uk/c6/55/c655342e17f5ed7b701dfb92d3543f0028037bc5016e929ca01e60d957105791.jpg)
 
 **Name:** Joshua Bausch
 
@@ -140,7 +140,7 @@ Mono-Green Tron. I think it was the best metagame call and I tested it a lot wit
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplyo18/gplyo_t8_stihle.jpg)
+![](https://i.ormos.uk/1c/6c/1c6cd942376e85bba579742162f098a1b2cc9337b24aeab2cfeab618152cdcf1.jpg)
 
 **Name:** Julien Stihle
 
@@ -168,7 +168,7 @@ Tron! I've played this deck for years.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplyo18/gplyo_t8_cappiello.jpg)
+![](https://i.ormos.uk/41/31/4131f80cc8bc0d599d6b5523d84c09a6834b6d629f2509bb56ba434d5649df75.jpg)
 
 **Name:** Davide Cappiello
 
@@ -196,7 +196,7 @@ I don't need any card in my sideboard.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplyo18/gplyo_t8_juric.jpg)
+![](https://i.ormos.uk/c5/8d/c58d9ed6a7a0f7054673d64398f6cc83ca06ad6f16a241b0b287a3d41f8ecd68.jpg)
 
 **Name:** David Juric
 
@@ -224,7 +224,7 @@ Jeskai Control, not Tempo.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplyo18/gplyo_t8_de-togni.jpg)
+![](https://i.ormos.uk/78/91/7891913aceae5aa1df67b32e7900e5a37530242837cd2c53a22febfa90dced26.jpg)
 
 **Name:** Marco De Togni
 
@@ -252,7 +252,7 @@ Abzan. I'll always play what Reid Duke plays.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gplyo18/gplyo_t8_penko.jpg)
+![](https://i.ormos.uk/13/fa/13fa67ca3e8f87c0df697fd1dcd5cfa3a89e19874dce8bccf4812d7e0d889e76.jpg)
 
 **Name:** Matic Penko
 

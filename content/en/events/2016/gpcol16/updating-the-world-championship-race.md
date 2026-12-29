@@ -67,7 +67,7 @@ Choosing to battle with Eldrazi, Saito crossed the finish line first, finishing 
 
 A respectable finish, but one that left the door open for the challengers battling in Columbus. And entering Day 2, they stood poised to make a run. Duke limped into Day 2 with a 6-3 record, but Braun-Duin and Manfield both made the cut at 7-2, both alive for the Top 8 and a shot at enough points to pull into the lead.
 
-![](http://media.wizards.com/2016/events/gpcol16/GP_COL16_BBD.jpg)
+![](https://i.ormos.uk/20/41/204185c64f88ae3bd94344c0f68b3b872ebeacc2d6cd9319a44737e5d5e81240.jpg)
 
 For Manfield — who already has a berth secured at the World Championship thanks to his victory last year — the day ended early as he fell out of contention. That left Braun-Duin and Duke, who both moved to Round 15 out of Top 8 contention but alive and well in the quest for points.
 

@@ -63,7 +63,7 @@ Cohen is playing Amulet Bloom, a staggeringly complex concoction that's capable 
 
 His opponent, Antonio Del Moral León, is competing in his fourth Pro Tour and this is his first time making it to the elimination rounds. Del Moral León play-tests *Magic* constantly throughout the day and night. *Magic* is a labor of love for Del Moral León and victory here would validate all of the hard work he's put into the game. Del Moral León is known by his countrymen as a master of [Splinter Twin](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) and it's no surprise to see him piloting the powerful combo strategy this weekend.
 
-![](http://media.wizards.com/2015/events/ptfrf/f_cohen_leon.jpg)  
+![](https://i.ormos.uk/2d/12/2d128862693f5b3bc8e29082bfc6fdf319c71fa3c0aa31e9025f78b98eb29d57.jpg)\
 *Both Justin Cohen and Antonio Del Moral León, one newcomer and the other relatively fresh on the Pro Tour scene, put a lot of time and effort into this event. Now, one of these players was just one match from the ultimate payoff for their work.*
 
 The two players sat quietly as they waited for the finals to begin. There was a tangible tension in the air. The players were taking deep breaths as their hearts pumped fast.
@@ -78,7 +78,7 @@ Cohen made a ton of mana and used [Ancient Stirrings](https://web.archive.org/we
 
 Cohen then activated [Slayers' Stronghold](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slayers%27+Stronghold) and attacked with [Primeval Titan](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan), finding [Selesnya Sanctuary](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Sanctuary) and another [Simic Growth Chamber](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Growth+Chamber). 
 
-![](http://media.wizards.com/2015/events/ptfrf/f_cohen.jpg)  
+![](https://i.ormos.uk/f7/12/f712dff32d60f051d744c272910f586172fee22a1911dc2dcc64e327a53bf87e.jpg)\
 *Cohen demonstrates why his deck is fearsome.*
 
 [Pestermite](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite) attempted to tap down [Primeval Titan](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) at the beginning of Cohen's next combat step, but [Pact of Negation](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pact+of+Negation) tried to play defense. Del Moral León had [Dispel](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel), however, and it looked like the game would end in the blink of an eye if Del Moral León found [Splinter Twin](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) on the top of his deck.
@@ -99,7 +99,7 @@ Del Moral León had the first play of the game in [Spellskite](https://web.archi
 
 [Deceiver Exarch](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch) came down on the end step of Cohen's fourth turn, but Del Moral León couldn't find the requisite [Splinter Twin](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) to win the game on the spot. He passed the turn after attacking.
 
-![](http://media.wizards.com/2015/events/ptfrf/f_leon.jpg)  
+![](https://i.ormos.uk/fa/7a/fa7a5c4abc61bba26e0ace645a6b7545c38b687f2df839282149dec5fe236106.jpg)\
 *Leon looks at how his cards can trip up his opponent's combo.*
 
 Cohen went for [Ancient Stirrings](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Stirrings) and Del Moral León used [Cryptic Command](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) to counter it and draw a card. Cohen transmuted [Tolaria West](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolaria+West) into [Pact of Negation](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pact+of+Negation) before passing the turn.
@@ -112,7 +112,7 @@ On the next tun, Cohen used [Summoner's Pact](https://web.archive.org/web/201502
 
 Cohen attempted to cast [Summer Bloom](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summer+Bloom) on the second turn in the fourth game, but Del Moral León had [Spell Snare](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Snare) to contain any of Cohen's absurd plays.
 
-![](http://media.wizards.com/2015/events/ptfrf/f_cohen2.jpg)  
+![](https://i.ormos.uk/a5/f6/a5f69625d043cb90587ada892be3257052b8dfb13af52b360f6f7f52e31cd8b6.jpg)\
 *His back against the wall, Cohen seeks any way to gain the upper hand before his tournament life is cut short in the final stretch.*
 
 [Simic Growth Chamber](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Growth+Chamber) came down to reset a [Gemstone Mine](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gemstone+Mine) that had already been tapped twice for mana, but the bounce-land was punished when Del Moral León used [Pestermite](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite) to tap it down during his upkeep.
@@ -129,7 +129,7 @@ Cohen did all he could, casting [Summer Bloom](https://web.archive.org/web/20150
 
 Del Moral León sent in his team, presenting lethal on the following turn. Cohen found nothing waiting on top, and with a handshake offered, the match was over. Del Moral León had done it!
 
-![](http://media.wizards.com/2015/events/ptfrf/f_winner_shot.jpg)  
+![](https://i.ormos.uk/33/bc/33bc2d53807bf6f33633e44d924e8ed1e53d2431401f8a4f0ac34f369b56a23d.jpg)\
 *Congratulations to Antonio Del Moral León, Pro Tour *Fate Reforged* champion!*
 
 *   [Complete coverage of Pro Tour *Fate Reforged*](https://web.archive.org/web/20150208000000/http://magic.wizards.com/node/342211)

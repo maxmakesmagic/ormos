@@ -86,7 +86,7 @@ Seat B: Robin Dolar using White-Blue Control, a deck that used one-for-one remov
 
 Seat C: Nejc Juric equipped by Sidisi Whip.
 
-![](http://media.wizards.com/2014/events/2014WMC/team_slovenia.png)
+![](https://i.ormos.uk/73/e9/73e97236338e96e111e487e275c16a65d03a3c3db29cc4eaf985c85584a28d2b.png)
 
 *Team Slovenia, captained by Robin Dolar* 
 
@@ -106,7 +106,7 @@ With enough tokens Detecnik was able to keep the pressure on despite losing his 
 
 Brazil now had the point and was up a game for another.
 
-![](http://media.wizards.com/2014/events/2014WMC/team_brazil2.png)
+![](https://i.ormos.uk/cd/b4/cdb410c8683a47f3a78bed656c71502e2892116dcd55fe00e108f3a0b29cfb17.png)
 
 *Team Brazil, captained by Willy Edel* 
 

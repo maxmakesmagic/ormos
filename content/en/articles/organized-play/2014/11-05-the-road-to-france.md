@@ -71,7 +71,7 @@ You'll be joining us, won't you? After all, both of these events tend to have so
 
 The World Championship will take place on December 2, 3, and 7. Coverage will start at 9 a.m. local time (CET), 12 a.m. PT, 3 a.m. ET, 8 a.m. GMT, and will showcase 24 of the world's best *Magic* players as they compete across four different formats and multiple days in hopes of earning a spot on December 7's Top 4 playoff.
 
-![](http://media.wizards.com/2014/images/daily/graphic_MTG-WorldChampionship.png)
+![](https://i.ormos.uk/e6/28/e6287368adac220fc5faa482cb6c92b55fc0d7047de059c8753ff3a93324ae4c.png)
 
 Day One is an adventure into cards from prior decades. The competitors will kick off the World Championship with a *Vintage Masters* draft. However, unlike most players who draft this *Magic Online­* –exclusive set, these competitors will be drafting from physical booster packs created specifically for this event! You are, of course, welcome to join in on the fun at home, though, as *Vintage Masters* queues will be up on *Magic Online* during the World Championship.
 
@@ -114,7 +114,7 @@ From the juggernaut teams such as Sweden and the United States, to the success s
 
 Two events took place in different hemispheres last weekend. One, a Standard spectacular. The other, a Team Limited showcase. Let's jump right in.
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Sanitago-Black.png)
+![](https://i.ormos.uk/3e/c4/3ec4b6fd10586deaf90c3c9aa604be5de30e4266e522793484ddb4ab1c7e5fcf.png)
 
 Last weekend concluded the four-week Standard world tour that started in [Honolulu](/en/articles/event-coverage/undated/pro-tour-khans-of-tarkir-coverage-events); stopped in [Los Angeles](/en/articles/event-coverage/undated/grand-prix-los-angeles-2014-coverage-events); then [Stockholm](/en/articles/event-coverage/undated/grand-prix-stockholm-2014-coverage-events); and finally [Santiago, Chile](/en/articles/event-coverage/undated/grand-prix-santiago-2014-coverage-events). A total of 643 players showed up to Santiago, primarily Chileans who aimed to keep the trophy home.
 
@@ -130,7 +130,7 @@ Full coverage of the event can be found [here](/en/articles/event-coverage/undat
 
 Grand Prix Nashville featured fourteen rounds of Team Sealed, two Team Booster Drafts, and a list of Top 16 teams featuring a host of names you can pick out by...well, simply following the last few weeks of coverage, because the success of the pros at this event was a real sight to behold.
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Nashville-Black.png)
+![](https://i.ormos.uk/5f/16/5f165bf53dcdbb134b5323f9eedaf36de10fcf2612518faa2d89b581fdce94c8.png)
 
 The final match of the tournament was a testament to this, featuring four out of six players who will be competing in the 2014 World Championship in just a few weeks. While the juggernaut trio of 18th-ranked Tom Martell, 20th-ranked Shahar Shenhar, and Hall of Famer Paulo Vitor Damo da Rosa displayed some truly astounding skill all weekend, it was the West-Coast trio featuring 19th-ranked Jacob Wilson, Matt Nass, and Jesse Hampton—who had to drive through a blizzard after his flight stalled in Charlotte in order to arrive on time Saturday—that took home the trophies for this event.
 

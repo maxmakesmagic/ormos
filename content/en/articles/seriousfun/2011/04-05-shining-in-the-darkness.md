@@ -94,7 +94,7 @@ render_recovery:
 
 *Relentless. Fanatical. Repetitive. Like golems that know only to produce themselves, there are no real differences within the ranks of the defiled. Flesh, sinew, bone, metal, mechanical—all of it becomes one organized amalgam, neither truly alive nor dead forever.*
 
-![](http://media.wizards.com/images/magic/daily/sf/sf137_phyrexian.jpg)  
+![](https://i.ormos.uk/33/cd/33cd3bceee67086f398de7e4bef4eb91c25c42afa82515e8c04f699d6a32789b.jpg)
 
 *They come in swarms, the smallest massing and overwhelming through sheer numbers. The largest carelessly scoop up victims, taking all the pieces and parts away only for those to be seen again later, misshapen and mutilated beyond recognition.*
 
@@ -120,13 +120,13 @@ To Boldly Go
 
 Phyrexians have been **Magic** baddies since **Magic** first started getting baddies. Ominously mentioned as early as *Antiquities* with cards like [Gate to Phyrexia](https://web.archive.org/web/20110405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gate+to+Phyrexia), and growing into the culminating final boss of the *Weatherlight* Saga in *Invasion* block, Phyrexians have a rich history the reaches every generation of player.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf137_oldPhyrexian.jpg)  
+![](https://i.ormos.uk/ed/12/ed1253fadf786c6a52fcfacffc617fb3da6be0e9ac8350ba4293a27175531e88.jpg)
 
 While Mirrans have been the feature in just two blocks, Phyrexians have influenced more than the six years from *Weatherlight* through *Apocalypse*, and have something to offer every player. There are more than just [six reasons to love Mirrodin](/en/articles/seriousfun/2011/03-22-6-reasons-we-love-mirrodin), and the same is true for Phyrexia.
 
 Instead of just listing out a dozen reasons or so, I turned to a few players like you to explain the awesomeness that is Phyrexia. Calvin is first.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf137_calvin.jpg)  
+![](https://i.ormos.uk/13/ad/13ad02968c21c175b11535a91922bd53f0606898ce230791d9d8cf7d31fd9ca5.jpg)
 
 Calvin is our resident green player (other than myself, of course), but he's enjoyed Phyrexia since the good ol' days of yore. He's rather fond of the "biomechanical reanimation," as he put it, that permeates classic Phyrexian art—cards like [Exhume](https://web.archive.org/web/20110405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exhume) show this well.
 
@@ -134,8 +134,8 @@ Calvin is our resident green player (other than myself, of course), but he's enj
 
 Laurel and Amir had slightly different reasons.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf137_laurel.jpg)  
-[![](http://media.wizards.com/images/magic/daily/sf/sf137_dreamWizards.jpg)](http://www.dreamwizards.com/)
+![](https://i.ormos.uk/bd/b0/bdb070ec90fe70b9808199ce2ad39a353494266882958e2388a5b653e7d1cf59.jpg)\
+[![](https://i.ormos.uk/ce/98/ce98573a6cafbda982e196ccf22e0c8e9972232ac1fa051a802042b7c795d853.jpg)](http://www.dreamwizards.com/)
 
 Laurel is the owner of my local shop (Dream Wizards, in Rockville, MD), and Amir was helping run the place for the night. Laurel, being the organizer for many of our events, loves that Phyrexia brought back plenty of players who had played before, pointing out to the thirty or more **Magic** players slinging cardboard.
 
@@ -143,7 +143,7 @@ And "the monsters are beautiful, and well-designed!" she beamed.
 
 While I'm not sure [Massacre Wurm](https://web.archive.org/web/20110405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Massacre+Wurm) and similar creatures can really be called *beautiful*, Amir chimed in agreement.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf137_prettyMassacre.jpg)  
+![](https://i.ormos.uk/8c/a8/8ca88ea778133b52fd1d753eff427a11a3e8fea0c692f0d7a82a877288e4661d.jpg)
 
 "I love the scary monsters! It's great to see things that look like they're from a horror movie!"
 
@@ -153,7 +153,7 @@ While I'm not sure [Massacre Wurm](https://web.archive.org/web/20110405000000/ht
 
 Tim, stationed just a few steps down the counter, had a little different view.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf137_tim.jpg)  
+![](https://i.ormos.uk/ab/c8/abc8b7a6b2d601940f182e035963e3bcd9035669a555362facf3ddafb281a4b7.jpg)
 
 "Phyrexians are the bad guys who got it right," he firmly stated. "They're cold and calculating, and did what the other bad guys have tried to do." When pressed, he shared that he was a fan of [Phyrexian Arena](https://web.archive.org/web/20110405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Arena) and [Phyrexian Rager](https://web.archive.org/web/20110405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Rager) (something @Norbert88 on Twitter [had also brought up](http://twitter.com/#!/norbert88/status/53604385862844416)).
 
@@ -161,11 +161,11 @@ Tim, stationed just a few steps down the counter, had a little different view.
 
 Moving out among the tables, I spotted David looking positively Phyrexian.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf137_david.jpg)  
+![](https://i.ormos.uk/b5/36/b536546d9d3bf9629b81243b58057da71d350f43de5fe9a8fd32399d0ad1544d.jpg)
 
 No, not David himself; his *cards*.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf137_davidCommander.jpg)  
+![](https://i.ormos.uk/fc/2a/fc2a0153ea0444f26ce44fecc1246f669ac13dce71746f3e87104425cbb1972e.jpg)
 
 "They're the original badasses of **Magic**!" was all David had to say as he pointed at his incredible Commander board. "I mean, just look!"
 
@@ -298,7 +298,7 @@ I didn't get David's deck list, but here's a similar one built around the same c
 
 [Glissa, the Traitor](https://web.archive.org/web/20110405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glissa%2C+the+Traitor) is a very popular Zombie Elf around the Commander players. This take is about bringing the poison, slipping in a little bit to start the infection , and proliferating it all the way if needed—or pumping a lonesome infector into a hulking monstrosity of poisonous doom. What else do you plan to do with stuff like [Stonewood Invocation](https://web.archive.org/web/20110405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonewood+Invocation)?
 
-![](http://media.wizards.com/images/magic/daily/sf/sf137_glissa.jpg)  
+![](https://i.ormos.uk/5c/58/5c5845583fcbd2c75d57c2b5055f9bf0fb0c741deb4de5e378da5a000b0fdb7e.jpg)
 
 Glissa is very handy for getting back things like [Wayfarer's Bauble](https://web.archive.org/web/20110405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wayfarer%27s+Bauble) and [Nihil Spellbomb](https://web.archive.org/web/20110405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nihil+Spellbomb), but also more provocative tools like [Culling Dais](https://web.archive.org/web/20110405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Culling+Dais) (a new personal favorite of mine) and [Executioner's Capsule](https://web.archive.org/web/20110405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Executioner%27s+Capsule) (the official "machine-gun your dudes down" card of the deck). And the feeling of getting back your infectors, like [Corpse Cur](https://web.archive.org/web/20110405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpse+Cur), or good utility creatures like [Solemn Simulacrum](https://web.archive.org/web/20110405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum) is usually "Pretty good!"
 
@@ -312,7 +312,7 @@ Pack to Power
 
 There were other Phyrexian pleasures to be found circulating about. A quintuple of fine, upstanding gentlemen decided to embark on a very special [Group Game Draft](/en/articles/seriousfun/2010/01-05-group-game-draft): four players each had four Phyrexian faction-rich boosters left over from [the *Mirrodin Besieged* Prerelease](/en/articles/seriousfun/2011/02-01-unleash-the-fury).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf137_phyrexianGGD.jpg)  
+![](https://i.ormos.uk/e3/3f/e33f46663e9e63637adc26cd7dfe918e02362a1d84da0a081e9ffa77d67020a2.jpg)
 
 JD is part of the original braintrust that tried, tested, and perfected Group Game Draft as a format. While he was generous enough to let me take a swing at explaining it—and discovering that, in fact, many of you enjoy it just as much as we do—he's also nice enough to give me updates I may not always be privy to.
 
@@ -332,7 +332,7 @@ That yielded a grin and a shrug from him.
 
 Another player strolled in and was pointed out to me as having an "infect deck" of sorts.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf137_aurora.jpg)  
+![](https://i.ormos.uk/22/e7/22e796ff16f8c71b50a0111ca3b4e47867173031ec12d44ac3e6fbef14142321.jpg)
 
 Aurora shared that she felt it was "hard not to like infect. It's devastating and nasty! And it works in all sorts of combos!" I didn't need to ask for further elaboration.
 

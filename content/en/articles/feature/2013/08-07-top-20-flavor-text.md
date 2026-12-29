@@ -532,18 +532,18 @@ Well, it's back to the flavor mines for me, but stay tuned, fellow Vorthosians! 
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_GameDay_Top.jpg)![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_GameDay_LeftOfButton01.jpg)[![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_GameDay_Button01_Static.jpg)](https://web.archive.org/web/20130807000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/gameday)![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_GameDay_RightOfButton01.jpg)
+![](https://i.ormos.uk/04/8e/048ec9af1360f701eb37565736be23d2f498455ba299e4699620b8d69fdcadf8.jpg)![](https://i.ormos.uk/15/5b/155b7b5f1078e691b29ad81b6b4653af76f8b8b9bf692b544639536246085bcc.jpg)[![](https://i.ormos.uk/4d/15/4d154bd0ca1a997a98c3f23fc3a8292d7ef39f29f3b1435bd3688c8035259bde.jpg)](https://web.archive.org/web/20130807000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/gameday)![](https://i.ormos.uk/c7/32/c7325f7a154a8d7563744203be6a5e6bce1c30acda071d35b050293b2f6fdd49.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_GameDay_Middle.jpg)![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_GameDay_LeftOfButton02.jpg)
+![](https://i.ormos.uk/1e/a4/1ea47ec91654720ceef455056ed1213fe76c3933249dec3895f4f7e556632f80.jpg)![](https://i.ormos.uk/d1/60/d1605f99231a0bdf1ee3286000610f9c5f5d0e9098d1d38fdedafaa33d464774.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_GameDay_Button02_Static.jpg)](https://web.archive.org/web/20130807000000/http://archive.wizards.com/magic/TCG/products.aspx?x=mtg/tcg/products/magic2014)
-
-  
-  
-  
+[![](https://i.ormos.uk/20/a7/20a7b2e8b87ed3e164c817033488df85b96d1f3ce147b15754c629661748e816.jpg)](https://web.archive.org/web/20130807000000/http://archive.wizards.com/magic/TCG/products.aspx?x=mtg/tcg/products/magic2014)
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+  
+  
+
+  
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Adam Lee](https://i.ormos.uk/24/06/2406e2ec701d1bd5594d048381f2906d3921a5ff21cc2a17f605b56c8828a458.jpg)**Adam Lee**  
   

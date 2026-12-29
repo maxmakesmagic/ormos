@@ -78,7 +78,7 @@ It's going to be an epic year for *Magic: The Gathering Arena*, and it all begin
 
 # *Theros Beyond Death*
 
-![Erebos](https://media.wizards.com/2019/images/daily/erebos_etb_4.gif)
+![Erebos](https://i.ormos.uk/78/8b/788b6458bb88e73141151ff03994d836787c278febcc7c7365c97acd8c12a5b1.gif)
 
 (Yes, those are Nyx basic lands! They won't be available with this release, but we'll have more information on how you can obtain these lands and other showcase card styles in a future update.)
 
@@ -86,7 +86,7 @@ It's going to be an epic year for *Magic: The Gathering Arena*, and it all begin
 
 In *MTG Arena*, constellation, devotion, and escape will each feature their own badge and brief explanation text on how the mechanic works for quick reference in-game.
 
-![Badges](https://media.wizards.com/2019/images/daily/mechanics_badges.png)
+![Badges](https://i.ormos.uk/a1/b8/a1b82fc37ca69c85c97f804623427c2f6265ade8eadef9a4a74a228632a94642.png)
 
 # Epic Games Store
 
@@ -102,11 +102,11 @@ For those you eagerly awaiting to open those *Theros Beyond Death* boosters that
 
 When opening booster packs, the first time you receive a card for your collection it will be emblazoned with the (you guessed it) "First" tag:
 
-![Booster First](https://media.wizards.com/2019/images/daily/booster_first.png)
+![Booster First](https://i.ormos.uk/64/f2/64f2ded500e3dc1b01de767fb79995bf7d416f6298e906e0e55ffb028bfe68d4.png)
 
 When viewing your collection, all cards that were recently added will also appear with the aptly named New tag. This will include any new card to your collection, and not just the first copy—though you will not see a New tag for copies you receive beyond a playset. The pips above each card will showcase which copy of the playset was added, including if you recently opened more than one (such as with [Plummet](https://web.archive.org/web/20200111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plummet)):
 
-![New tag](https://media.wizards.com/2019/images/daily/new_tag.png)
+![New tag](https://i.ormos.uk/0b/99/0b9903a53730c9a716ee5b70bc3d00ea28a3a9a80b96a1e9f2219bc4f7121aaa.png)
 
 As you can also see, cards flagged as being new to your collection will automatically be sorted first when viewing your collection, and mousing over the card will dismiss the tag.
 
@@ -120,13 +120,13 @@ To Favorite a deck, select the deck you wish to give a shiny little star to and 
 
 Favoriting decks can be used alongside other filtering options as well. For example, if you sort by alphabetical, your favorite decks will be sorted alphabetically, followed by the rest of the decks in your collection (also in alphabetical order, of course):
 
-![Decks](https://media.wizards.com/2019/images/daily/favorite_alphabetical.png)
+![Decks](https://i.ormos.uk/3e/f3/3ef32bd8df995c7ad9a354834d2438f66c2ba3dde410991a77a07ddad9fc076c.png)
 
 Last Played will sort all your decks based on how recently the deck has been played, starting with the most recent and going backwards from there.
 
 We've also tweaked how sorting by color identity works. Selecting multiple colors will now work as an AND filter, instead of an OR. We hope this makes sorting by color identity a little more intuitive.
 
-![Color](https://media.wizards.com/2019/images/daily/color_and.gif)
+![Color](https://i.ormos.uk/bc/26/bc26b428b439b75abc67c4a593a7ffc2e96956a900342c90a485399ffb65e8f1.gif)
 
 # Historic Events
 
@@ -146,11 +146,11 @@ We've also seen a noticeable uptick in the number of people playing Brawl in Dir
 
 And to think, escaping from the Underworld is how we decided to *start* our year. There's still a long journey ahead of us, so let's take a look at our updated roadmap to help guide our way.
 
-![Coming Soon](https://media.wizards.com/2019/images/daily/RoadMap_Jan2020_ComingSoon.png)
+![Coming Soon](https://i.ormos.uk/d8/3a/d83a9e48e139a5f9e31ce10b0b78aa2799bee13f6f9a332fab8e12995aa47dd6.png)
 
-![In Development](https://media.wizards.com/2019/images/daily/RoadMap_Jan2020_InDevelopment.png)
+![In Development](https://i.ormos.uk/ef/15/ef1500e21d3581d2efdd543081caab9c7eccb3249c0dc132d52a071e35913063.png)
 
-![In Concept](https://media.wizards.com/2019/images/daily/RoadMap_Jan2020_InConcept.png)
+![In Concept](https://i.ormos.uk/52/08/520823d78a976e7e584e0780d713546fc3762c0f90c38edd0ae179446b36072c.png)
 
 *   **Coming Soon**: Clean, shine, and polish. Features listed here are going through the final stages of development as our quality assurance team puts them to the test. This is when things are "close enough" to release that we can start talking about timelines and release dates.
 *   **In Development**: Turning ideas into reality. Items listed here are in active development, with dedicated developer resources and task lists to complete.

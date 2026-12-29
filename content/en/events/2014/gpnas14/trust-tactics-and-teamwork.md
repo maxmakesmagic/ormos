@@ -58,7 +58,7 @@ There's a balance to strike between play skill and communication. And there's no
 
 That was the exact first word out of Pro Tour Nagoya winner David Sharfman's mouth. "You need to trust that \[your teammates\] can win the match." It's truly sage advice, because it's literally impossible to win without them.
 
-![](http://media.wizards.com/2014/events/gpnas14/David1.JPG)
+![](https://i.ormos.uk/ae/e3/aee3b55fe79eaa39ff9b4cb7ca3851549a7de0e672e6bcf360336f7ccffddb89.jpg)
 
 *David Sharfman, Pat Cox, Orrin Beasley* 
 
@@ -74,7 +74,7 @@ This went triple for the next team I talked to. The answer out of Ben Swartz's m
 
 That was the exact first word out of Pro Tour Nagoya winner David Sharfman's mouth. "You need to trust that \[your teammates\] can win the match." It's truly sage advice, because it's literally impossible to win without them.
 
-![](http://media.wizards.com/2014/events/gpnas14/Ben1.JPG)
+![](https://i.ormos.uk/88/8a/888abebe189d58c1712935b74435c59ec1b76e5609222901d30b6886a6b3804f.jpg)
 
 *Ben Swartz, Matt Ferrando, Jason Ford* 
 
@@ -92,7 +92,7 @@ However, there are some teams who look at the communication angle differently. A
 
 "Wow. Succinct," said teammate Matt Severa, with Gaudenis Vidugiris close behind.
 
-![](http://media.wizards.com/2014/events/gpnas14/Vidugiris1.JPG)
+![](https://i.ormos.uk/bd/91/bd9153e54a177af26eba10a105aeebaa11abb0d714dd5c6116bdb15da86c5ed5.jpg)
 
 *Gaudenis Vidugiris, Sam Black, Matt Severa* 
 
@@ -102,7 +102,7 @@ This is exactly what Brian Braun-Duin, Chris VanMeter, and Michael Majors talked
 
 Ok, but back to being derailed from productivity. "When things go badly, you need to be able to shake it off," Braun-Duin said. VanMeter added that it's nice to excel in different deckbuilding areas (Majors is playing tempo, Braun-Duin is playing midrange, and VanMeter's playing control), but also to "remain flexible." That's very important, because three different people have to agree on how and who plays three different decks.
 
-![](http://media.wizards.com/2014/events/gpnas14/Chris1.JPG)
+![](https://i.ormos.uk/51/e3/51e33bb5744bbd1b1f7ec935a2f495b225ee04e23f089fa38d0d6600d3561e85.jpg)
 
 *Chris VanMeter, Brian Braun-Duin, Michael Majors* 
 

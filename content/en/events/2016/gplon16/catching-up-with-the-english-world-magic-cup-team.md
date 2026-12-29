@@ -62,7 +62,7 @@ Sajgalik is one of those nomadic *Magic* Pros where home nation is simply where 
 
 Some thought should be spared for 2014 English team member Francesco Giorgio. Not only did he finish second to Eduardo Sajgalik in the race for English team captain, he was also beaten in the final of not one, but two of this year's WMCQs. There's close, and there's *close*.
 
-![](http://media.wizards.com/2016/events/gplon16/gplon16_wmc_close.jpg)
+![](https://i.ormos.uk/52/03/5203eb155203bf0a60c7185b841238dc5db69a84590611e5685451df8e1e9059.jpg)
 
 *This is the face of "close".*
 
@@ -72,7 +72,7 @@ Two players that did win their respective WMCQs are Graeme Mcintyre and Pete War
 
 Graeme Mcintyre is formerly from Scotland (The Scots stealing our slots, mumble, grumble…) but has been living in Nottingham for the past three years. Mcintyre has high-level play experience. He played in the last European Championships in 2003 and has also played on 5 Pro Tours.
 
-![](http://media.wizards.com/2016/events/gplon16/gplon16_WMC_mcintyre.jpg)
+![](https://i.ormos.uk/b4/4a/b44a8748a2cbabd43504c77a34e93d1ce1e8b5b1d274159aea0f7809769cfdec.jpg)
 
 On a personal note, I was really pleased to see him win his WMCQ and make the national squad. I've known Mcintyre for a long time, ever since he was the young Scottish kid travelling to the PTs with us. For while he was a little burnt out on the game. With the change to the PTQ system and then introduction of the PPTQs, Mcintyre hit the road for as many events as possible, 41 overall as he told me, and had one of those horror runs of multiple Top 8 appearances without ever hitting that magic win that would qualify him for the RPTQ. That had sapped his enthusiasm. As he put it:
 
@@ -96,7 +96,7 @@ I asked him about the other preparations and linking up with the rest of the tea
 
 Pete Ward is only 19, but a veteran of playing trading card games. He'd been quite successful at another trading card game, but then that had died and he switched to *Magic*.
 
-![](http://media.wizards.com/2016/events/gplon16/gplon16_WMC_ward.jpg)
+![](https://i.ormos.uk/25/bb/25bb717cc7e86839f5698b3fe43696aeced041c8f86a279391996324e4d1f794.jpg)
 
 “It's taking me a while to get as good at *Magic*,” he told me.
 

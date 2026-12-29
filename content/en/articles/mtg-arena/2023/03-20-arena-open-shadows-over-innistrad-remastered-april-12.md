@@ -64,7 +64,7 @@ render_recovery: []
 
 You can see all the cards from the new set in the [*Shadows over Innistrad Remastered* Card Image Gallery](/en/articles/card-image-gallery/2023/03-14-shadows-over-innistrad-remastered-card-image-gallery). Plus, check out the Shadows of the Past article to find out about the bonus cards that are creeping into packs, including the [Fatal Flashback! theme cards from Shadows of the Past](/en/articles/mtg-arena/2023/03-13-shadows-of-the-past-card-list-and-schedule) that will appear in this Arena Open!
 
-![April 1–2 Arena Open Shadows over Innistrad Remastered](https://media.wizards.com/2023/images/daily/hero_arena_open_sir.jpg) 
+![April 1–2 Arena Open Shadows over Innistrad Remastered](https://i.ormos.uk/68/09/6809aaa22d3037b98bf95c72bc8f7a70adeb8d40b658581336eaeeed950d1356.jpg)
 
 There are a few points we need to cover before getting to the dark, pounding heart of this Arena Open:
 
@@ -89,7 +89,7 @@ You may enter Day 1 events as many times as you like, but multiple Day 2 invitat
 
 Everyone who enters will receive The Promised End sleeve:
 
-![The Promised End card sleeve entry reward for Arena Open](https://media.wizards.com/2023/images/daily/sleeve_promised_end_z4thaf6tune9.png) 
+![The Promised End card sleeve entry reward for Arena Open](https://i.ormos.uk/6f/06/6f0673a5ce717869dc2360e2d9a3f62386560c0b9092a1e295daf4c4cda7ac5c.png)
 
 ### Day 1 Event Details
 

@@ -56,7 +56,7 @@ One of the adages about Magic is that players never really quit the game. They m
 
 Names like Jeroen Remie, Wessel Oomens, Bas Postema, Ruud Warmenhoven, Victor Van Den Broek might not be so familiar now, but a few years back they were part of a regular Dutch contingent that performed very well on the Pro Tour. Then real life and other things intervened and they faded out of the game for a while. Fellow Dutch player, Dolf Hendrikx gave me the story for how they all came to be here. They still meet up to draft cube every so often, but real life commitments being what they are, someone was always crying off for one reason or another. Hendrikx thought the best way to guarantee them showing up for cube draft was to get them all to book flights/hotel to GP Liverpool.
 
-![](http://media.wizards.com/2015/events/gpliv15/Dutch-Dinos.jpg)
+![](https://i.ormos.uk/9e/53/9e5391ec4809d4483367e90b60d708beb73ec79089ebbfdb44da98143526f8a8.jpg)
 
 Hendrikx also gave me one of the more amusing stories I've heard at the GP so far. Last night the Dutchies were up in their room playing Magic when they heard a knock on the door. Answering it they were faced with the odd sight of a man wearing not very much at all.
 

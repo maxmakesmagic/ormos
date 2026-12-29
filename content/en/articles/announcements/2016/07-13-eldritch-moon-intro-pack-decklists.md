@@ -89,7 +89,7 @@ That means this is the last time I'll be writing the article introducing the dec
 
 First up, here's what they'll look like in stores:
 
-![](http://media.wizards.com/2016/images/daily/hMrc2O6pwZ.png)
+![](https://i.ormos.uk/5d/19/5d190f1a54005cdd5f87ff8dbebc30fc4acb2fd6b68e6ca8bc15ff8deb52ee06.png)
 
 Note that you can typically start playing with Intro Packs at your Prerelease July 16 and 17. Or you can wait till *Eldritch Moon* is officially on sale July 22!
 

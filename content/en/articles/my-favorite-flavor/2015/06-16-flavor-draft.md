@@ -64,7 +64,7 @@ Stitcher Sargath wandered the Moorland, searching for some eyeballs. They were n
 
 "You can’t equip a [Blazing Torch](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blazing+Torch) to your [One-Eyed Scarecrow](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=One-Eyed+Scarecrow)!"
 
-![](http://media.wizards.com/2015/images/daily/cardart_OneEyedScarecrow.jpg)
+![](https://i.ormos.uk/26/d9/26d9dfe332f2ef5107aba1f99edc94bb5de558bdc201f5f3abc6e6a72d11ffb3.jpg)
 
 [One-Eyed Scarecrow](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=One-Eyed+Scarecrow) | Art by [Dave Kendall](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5b%22Dave%20Kendall%22%5d)
 

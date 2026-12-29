@@ -64,27 +64,27 @@ I freely admit it: I get incredibly excited every time I get to reveal new Duel 
 
 Last week, I finally got to try one of the Duel Decks I've been most looking forward to since I heard about it, *Duel Decks: Elspeth vs. Kiora*. Two of my favorite Planeswalkers battling it out on *Theros*? I was incredibly stoked.
 
-![](http://media.wizards.com/2014/c14/aakdfnppleih2/thao3q9rp0_product_ddo_en.jpg)
+![](https://i.ormos.uk/c3/a0/c3a0dc757c855af274f079be17ec992d589578b1f4f7198780baedb5215f6bf5.jpg)
 
 So very excited, in fact, that I might have gone a little overboard adding boxes and playmats to the equation (sold separately)...
 
-![](http://media.wizards.com/2015/images/daily/Planeswalkerception.jpg)
+![](https://i.ormos.uk/d6/5d/d65d68dd54d79eba34484d710d73c9131dc88079bf8ae86198ab7e6653801db1.jpg)
 
 *Yo dawg, I hear you like Elspeth and Kiora, so I put Elspeth and Kiora in Elspeth and Kiora boxes in an Elspeth and Kiora box on an Elspeth and Kiora playmat.*
 
 My partner in dueling this time around was one Sean Gibbons, the same Sean you see Tweeting back to you from [@Wizards\_Magic](https://twitter.com/wizards_magic). He chose to start with Elspeth because "My heart said Kiora, but my head said Elspeth." Here he is studying his clearly inferior hand.
 
-![](http://media.wizards.com/2015/images/daily/Opening_Hands.jpg)
+![](https://i.ormos.uk/cc/59/cc59f2a7df7929b3d586ca39e345abd745cd503ae0f84e3bc94c7c30a8b46f65.jpg)
 
 How do I know it's inferior? Because mine had all I would ever need in an opening hand ever.
 
-![](http://media.wizards.com/2015/images/daily/All_You_Need.jpg)
+![](https://i.ormos.uk/9b/a0/9ba04a3c22ff507ad91e778c30b66ba37554734029ee2a03dcacc941f4e68e44.jpg)
 
 How could I lose?
 
 The answer is that I couldn't. Oh, Sean put on a good show. He started here:
 
-![](http://media.wizards.com/2015/images/daily/Javelineers.jpg)
+![](https://i.ormos.uk/2a/11/2a1156122ac0b7fbdd763a43dd83c70cc6dbb91c9976efde49f2a6cef1c1c9f9.jpg)
 
 Let's take a closer look at this little guy.
 
@@ -128,7 +128,7 @@ Pretty, but let's move on to the third game. The third game, the third game was 
 
 Once again armed to the teeth with Elspeth's Soldiers at my side, I was able to assemble an early squad of battle-hardened Soldiers led by an Elephant and saved from above by a savior wearing a cloak of gust (or something like that). Either way, even the mighty [Nessian Asp](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Asp) and the followers of Kiora weren't able to stop the beats.
 
-![](http://media.wizards.com/2015/images/daily/Send_in_the_Soldiers!.jpg)
+![](https://i.ormos.uk/70/ec/70ec40f0f18cfdbf4e7dff2a5f1c26666783467c13deec4aec00c4171deb2a96.jpg)
 
 And with that, Elspeth had battled back to crush her soggy foe. And, more importantly, I won 2–1. Because that's what really matters.
 

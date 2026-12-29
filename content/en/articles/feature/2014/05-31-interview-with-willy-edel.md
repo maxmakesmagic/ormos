@@ -65,7 +65,7 @@ When you think of Brazilian **Magic**, the first name that leaps to mind in most
 
 Past PV, I'm hoping that the next name that popped into your head was Willy Edel's. Edel is a bit of an enigma on the Pro Tour. He has been around seemingly forever, but he unfortunately often goes recognized as the Brazilian player who isn't PV. This belies his incredibly strong and steady performances, including six Grand Prix and four Pro Tour Top 8s and a number of other very near misses. It also fails to fully grasp just how important Edel has been to Brazilian **Magic**, and how different things would be if he had taken a different path. 
 
-![](http://media.wizards.com/events/2014/gpsao14/Edel.jpg)
+![](https://i.ormos.uk/01/a7/01a7962e6b416206374fe78cc7062794427768e8283b2c62047a94feed797387.jpg)
 
  *Willy Edel: A pillar of Brazilian **Magic**.* 
 
@@ -77,7 +77,7 @@ Like many of the professional **Magic** players I've spoken to over the years, E
 
 "My Pro debut was Pro Tour New York in 2000, the team event," he told me. "I went to the PTQ, which at the time didn't offer flights. At the time there was no help, like sponsorship or anything, so PTQs in Brazil were more like just a big event. Instead of a local event with like 30 people, they were little more than a bigger event with close to 100 people. But I ended up qualifying and deciding to go with two friends. Neither of the guys I teamed with had ever been to the US before, so their fathers helped them to come up with the money for them to take the trip. We have so much fun! If I'm not mistaken we went 3-3 and lost playing for Day 2 in the last round, but it was still an amazing experience. My second Pro Tour wasn't until 2005. I tried for five years to qualify again (I was so bad at the time), but I kept improving and kept improving. The Internet was starting to become a great tool for **Magic** at that time. We had The Dojo and several other websites, so I was able to improve, and, in 2005, I made the Brazilian National team and played at Worlds. Then in 2006, I qualified for Charleston and have managed to keep it up since then." 
 
-![](http://media.wizards.com/events/2014/gpsao14/edel_team1.jpg)
+![](https://i.ormos.uk/f7/8f/f78f7e63da9c314668ae6c1982e0ea9d473e6fbf73d8603acb6e475d1aa9a8bf.jpg)
 
  *Edel's first Brazilian national team in 2005. It would not be his last.* 
 
@@ -99,7 +99,7 @@ Still, I think that things are moving in the right direction. They're getting be
 
 And those big finishes really do help. Players that have big finishes at major events are highly celebrated in the Latin American community, much as Edel is in Brazil. Brazil has been fortunate to have a number of very celebrated professional players over the years, from Edel and da Rosa to former World Champion Carlos Romão. This has done wonders for their community down here, and is one of the major reasons that they are leaders in the region. But Edel wants that influence and celebration to spread outside the borders of Brazil. By incorporating players from other Latin American countries, Edel hopes to create beacons for all of the other countries in the region, to see their communities grow the way his own has.
 
-![](http://media.wizards.com/events/2014/gpsao14/Edel_Kibler.jpg)
+![](https://i.ormos.uk/a6/74/a6747bbacc55405329d80edb83a750950703e22d81fa3535e2864f03b6a211c8.jpg)
 
  *Willy Edel: Kiblering before it was cool...* 
 
@@ -115,7 +115,7 @@ Keep doing well was the appropriate thing to say, as Edel has had a very good ye
 
 "The World Championship last year was amazing," Edel gushed. "I played in the last Invitational in 2007, and it was the best tournament ever. The World Championship feels really close to that. They make you feel so important. They do a lot of advertising and publicity. And the other fifteen players were all really good! If I play here and leave 6-6, I would be really disappointed. You can't be disappointed with a 6-6 performance against the actual top players in the world. I really want to go back, this time prepare a little bit better. This year, there are two Latin American spots, so I would love for the two delegates to be myself and Paulo. He always works so hard and he's such a good player, I know that if we went and prepared together that we could do well."
 
-![](http://media.wizards.com/events/2014/gpsao14/Edel1.jpg)
+![](https://i.ormos.uk/6a/ed/6aed4bc5f432b8ad48919e638c7409cca5ed6c2ff1a69fff6ed64765fb3713aa.jpg)
 
  *Edel played against da Rosa at the 2008 World Championships. This year, he hopes that they're on the same side.* 
 
@@ -123,7 +123,7 @@ Keep doing well was the appropriate thing to say, as Edel has had a very good ye
 
 "For me, though, the best tournament in the world is the World **Magic** Cup. If it were between that and the World Championship, I would take the chance to represent my country in a heartbeat. I always wanted to be a soccer player, but I am so bad...there's just no way. I just love the thought of being on my national team, people cheering and singing the national anthem... I really like the thought of this. There's just such pride at the World **Magic** Cup, not just for the individual player, but for the country as a whole. I have never gotten as much support as I got when I was on the World **Magic** Cup team. And I can do exactly what I have been practicing for all of these years for the Pro Tour. I get to take my teammates, get everyone together, and work together with the other Brazilians. The last World **Magic** Cup was such a good experience! We had a very good team. We came just short, losing a very close match to miss out the Top 8. And I've never felt so sad for being unable to qualify my friends for the Pro Tour. I was really sad. I really want to go and really want to try again." 
 
-![](http://media.wizards.com/events/2014/gpsao14/Edel_team2.jpg/%3E%0A%3C/div%3E%0A%3Cdiv%20align=) *Willy Edel and the 2013 Brazilian World **Magic** Cup team.* 
+![](https://i.ormos.uk/cb/1a/cb1a814ee25f439773760694b615d3ba01923544383faab80b5509b0f36c1314.jpg) *Willy Edel and the 2013 Brazilian World **Magic** Cup team.*
 
   
 

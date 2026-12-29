@@ -69,7 +69,7 @@ There was a little throwback to some old school *Magic* lovers today—Diego Ost
 
 Brazil capitalized with players like now-Hall of Famers Paulo Vitor Damo da Rosa and Willy Edel, but Argentina lied dormant for a while. It's only recently that players like Luis Salvatto and Sebastian Pozzo have picked up the mantel that Ostrovich created. Seeing him here was a bit like seeing Romão showing up at tournaments again. But when I caught up with him, Ostrovich was quick to downplay his return.
 
-![](http://media.wizards.com/2018/events/gpmex18/gpmex18_DiegoOstravich.jpg)
+![](https://i.ormos.uk/59/7b/597b4dd88c36c9dfd7cc8a54440d7b75484ce4f6c72a066f50ee805a13f85d20.jpg)
 
 "No, no, I'm not back full time or anything," he said. "The travel is very hard, and I have a two-year-old." But that didn't stop him from traveling from Buenos Aires to Mexico City. He had his reasons for that. "My friend \[Francisco Sifuentes\] is trying to make Silver, and he said ‘Come to Denver with me.' And this is on the way to Denver, so..." he shrugged for a moment, "...here I am!" He added, "Plus, I've never to Mexico City before, so, you know, why not?"
 
@@ -79,7 +79,7 @@ Though we talked after Ostrovich had slaughtered his first two rounds, the rest 
 
 There was a silent killer in the midst of Grand Prix Mexico City, but you'd be forgiven if you missed him. And though he's a well-worn Pro Tour vet, he has skirted fame outside his home country. Mario Flores has Top 8'ed three of the five individual Grand Prix Mexico City events ever held—2012, 2014, and 2015.
 
-![](http://media.wizards.com/2018/events/gpmex18/gpmex18_MarioFlores1.JPG)
+![](https://i.ormos.uk/ae/19/ae1982dcb12123a582442999d2ac2eec70ce406f06b8529ff1cf128916d0fc87.jpg)
 
 Though he swears he's been moving away from the game lately—as he's studying for degrees in both Engineering and Philosophy—his results here seem to demur. He was undefeated for the majority of the first day, and is still in prime position to get another great finish again.
 
@@ -87,7 +87,7 @@ Though he swears he's been moving away from the game lately—as he's studying f
 
 This caused part-translator, part-co-interviewee Marcelino Freeman to roll his eyes. "So humble, Mario. So humble."
 
-![](http://media.wizards.com/2018/events/gpmex18/gpmex18_MarcelinoFreeman.JPG)
+![](https://i.ormos.uk/b0/f0/b0f0f535b954b009cc9b51c604183f7520c06cab40a5b82f234c326761af8dbc.jpg)
 
 Flores shrugged it off in a way reminiscent to a Gerry Thompson shurg, and continued. When I asked which of his majors was harder, Flores had an immediate answer—"Philosophy. Philosophy." He explained, "You don't have one answer. You ... can't."
 
@@ -95,7 +95,7 @@ This thought process explained why he loves *Guilds of Ravnica*. "I always love 
 
 "I should have played red instead of green." That's right, Flores' *one* mistake was completely changing his main color. It didn't seem like that hurt him too much, as he finished Round 8 with one loss and advanced to the second day.
 
-![](http://media.wizards.com/2018/events/gpmex18/gpmex18_MarioFlores2.JPG)
+![](https://i.ormos.uk/11/9b/119b07a8aa866d13f9b0979e30a9c4a04c0f49457754e1d881e9b70583af2f6c.jpg)
 
 # Card Highlights
 
@@ -103,7 +103,7 @@ This thought process explained why he loves *Guilds of Ravnica*. "I always love 
 
 "I just love formats where you have fixing!" It was the most declarative statement I'd heard from Martin Jůza in a long while. "It's very hard to build ... it's more fun that just ‘I have enough good red cards, so throw in some Mountains." Jůza's general feeling on the *Guilds of Ravnica* Sealed reverberated through the other hardened pros in attendance. In a group of Sam Black, Corey Burkhart, Steve Rubin, and Jůza, they all chimed in about different aspects of the newest set's Sealed bona fides.
 
-![](http://media.wizards.com/2018/events/gpmex18/gpmex18_MartinJuza.JPG)
+![](https://i.ormos.uk/8e/c3/8ec3432076c5aa1080a4f098b3d5859c7542596dba4d95cd4cb2699fc7fa820b.jpg)
 
 *I JUST LOVE FORMATS WHERE YOU HAVE FIXING.*
 
@@ -117,7 +117,7 @@ Another aspect that Jůza discussed was the sheer amount of playables. "It's act
 
 Sam Black chimed in, "There's only like two unplayable cards in the whole set." So everything is on the table.
 
-![](http://media.wizards.com/2018/events/gpmex18/gpmex18_SamBlack2.JPG)
+![](https://i.ormos.uk/ff/e5/ffe59900e652fbf5f3c8cb1761afc5855e20325a439609d8d255515afc912816.jpg)
 
 The best part about this, as Jůza said, "It's very hard to have a trainwreck." You can get the cards you need. "It's not like the packs are full of [Demystify](https://web.archive.org/web/20181007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demystify) and [Demolish](https://web.archive.org/web/20181007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demolish) and you literally can't build a deck." It's putting them optimally together that's the hard part.
 
@@ -158,7 +158,7 @@ Martin Jůza said, "R&D did a fantastic job with this whole set. There's so much
 
 And sometimes-pro/sometimes-coverage-writer Chapman Sim joined in: "I literally flew here specifically because of how fun the format is. I booked my ticket on Monday!"
 
-![](http://media.wizards.com/2018/events/gpmex18/gpmex18_ChapmanSim.JPG)
+![](https://i.ormos.uk/5f/36/5f3645e0be688acdce092c4527eb4f90bc52c334d366255f339f2571006bb714.jpg)
 
 There is so much play to each pool—and it's the first Sealed in a long time with a real, honest-to-Hazoret aggressive deck that isn't indicative of a fast format, it's just delineated properly in the Sealed metagame. How crazy is that?!
 
@@ -170,7 +170,7 @@ Today at the end of Round 8, there were three 8-0 players—Carlos Pal, Sam Blac
 
 *Sam Black*
 
-![](http://media.wizards.com/2018/events/gpmex18/gpmex18_SamBlack9-0.JPG)
+![](https://i.ormos.uk/b7/35/b7356830c36cbd363a7c381c7761254988a33d037edc2f64088f3b6ed4b6b4b8.jpg)
 
 Sam literally didn't drop a game until Round 9. His solid Grixis deck did exactly what he wanted it to do, with Niv Mizzet, Parrun cleaning up almost all the games, "as long as it wasn't in the bottom three cards of my library," Black said.
 
@@ -258,7 +258,7 @@ Given the small tournament, Black is pretty confident he only has to 3-3 to Top 
 
 *Carlos Pal*
 
-![](http://media.wizards.com/2018/events/gpmex18/gpmex18_CarlosPal.JPG)
+![](https://i.ormos.uk/32/77/3277902f43c790a0b41b2b9078f941c1c65f298f9518ff823c1edb1c44320c2f.jpg)
 
 The Costa Rican Carlos Pal only recently returned to the game (in August) after considerable time off. He is a former Costa Rican National Champion, and due to a regimented point-chasing at the end of the season, has locked up captain status for Costa Rica at the World *Magic* Cup. After missing the last needed point at Grand Prix Detroit, he flew himself to Sweden to play Grand Prix Stockholm and sewed up captaincy.
 
@@ -270,7 +270,7 @@ At the beginning of the day he did not like his chances with his fairly standard
 
 *Juan Jose Valladares Grimaldo*
 
-![](http://media.wizards.com/2018/events/gpmex18/JuanJoseValladaresGrimaldo.JPG)
+![](https://i.ormos.uk/09/cb/09cb27a53e543cdfcf03f542b6a67178fe1e48194cfb00879f44f3ef7b6e3de8.jpg)
 
 Juan Jose Valladares Grimaldo is a fitness coach who lives outside Mexico City. He considers the game his "second hobby"—because his first is his work which he absolutely loves. Talking about it, he couldn't help but pull out photos of his clients who were just doing awesome, he was so proud of them.
 

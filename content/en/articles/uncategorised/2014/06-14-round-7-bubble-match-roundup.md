@@ -48,7 +48,7 @@ The bubble here in Moscow might not be the biggest, as only 532 players are in a
 
 **Alessandro Portaro (Esper Control) vs. Vitaly Korol (Black Devotion with Green)**
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/Alessandro-Portaro.jpg)
+![](https://i.ormos.uk/f7/6a/f76aa32be62768c8bcf5ab8fc920a27a7e745df17b9b68a287a114fa96d51f82.jpg)
 
 The young Italian, who has made a claim to fame lately not only by being a regular at the European Grand Prix circuit, but also by making the top 8 at 10 PTQs this year, without picking up the much desired invite to the Pro Tour.
 
@@ -60,7 +60,7 @@ The third and deciding game was a race of [Underworld Connections](https://web.a
 
 **Trey van Cleave (Mono-Blue) vs Dimitriy Pavlov**
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/Trey-van-Cleave.jpg)
+![](https://i.ormos.uk/06/62/0662c188c2a649898b8989c2f69cb0cdcb5c182f433444b3295535cdeb231502.jpg)
 
 A named player who wasn't quite as lucky was Trey van Cleave, who despite valiantly having made the trip to Moscow saw his army of [Flying Men](https://web.archive.org/web/20140614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flying+Men) being raced y multiple copies of [Nemesis of Mortals](https://web.archive.org/web/20140614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nemesis+of+Mortals), while [Nyx Weaver](https://web.archive.org/web/20140614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyx+Weaver) held the ground and [Shadowborn Demon](https://web.archive.org/web/20140614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowborn+Demon) showed up right on time in both games for a pretty lopsided victory.
 

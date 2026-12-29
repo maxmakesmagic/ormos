@@ -70,7 +70,7 @@ Just as a caveat before we move on, some people might wonder about the one white
 
 So who navigated these water traps most effectively? Out of the 57 3-0s from Day One, six managed to convert to a solid 6-0 finish: No. 7–ranked Owen Turtenwald, Bryan Hohns, Guillaume Matignon, Elias Watsfeldt, Yao Zile, and "Mr. 76%" Yuki Matsumoto. Most of these six are still in Top 8 contention, thanks to the leg up the Draft rounds provide at the Pro Tour.
 
-![](https://media.wizards.com/2017/events/ptxln/Banner1.jpg)  
+![](https://i.ormos.uk/00/d8/00d8479eaf38b62b7c09978b2b70ddc357b662f70bad8b886cbf0b4a4b3c54e8.jpg)\
 *Pro Tour* Ixalan *6-0 drafters, from left: Owen Turtenwald, Yao Zile, Elias Watsfeldt, Byran Hohns, Guillaume Matignon, and Yuki Matsumoto*
 
 First up, Yuki Matsumoto. I referred to him by Pro Tour Host Rich Hagon's "Mr. 76%" nickname because as of right now, Matsumoto has an absurdly high win rate in Limited at Grand Prix and Pro Tours. At the moment, he's batting 76% in Draft, which dips down to a still-crazy 74% in Limited overall. These numbers are buttressed by his two Grand Prix wins in Chiba and Kyoto, and a third Top 8 in Shizuoka. But strong Pro Tour performances—like a 6-0 this weekend—certainly don't hurt.

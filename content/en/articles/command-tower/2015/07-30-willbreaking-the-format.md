@@ -76,7 +76,7 @@ render_recovery:
 ---
 A few weeks ago I shared *Magic Origins*'s [Willbreaker](https://web.archive.org/web/20150730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willbreaker) with the world. It was a lovely Johnny-meets-my-birthday surprise that led me to consider a thematic deck built around [Skeleton Ship](https://web.archive.org/web/20150730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skeleton+Ship). You know, *[Skeleton Ship](https://web.archive.org/web/20150730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skeleton+Ship)*, that wildly popular blue-black commander everyone raves about and is all-too-common on the battlefield?
 
-![](http://media.wizards.com/2015/images/daily/cardart_IA_Skeleton-Ship.jpg)
+![](https://i.ormos.uk/63/e5/63e5247835136ae50b9192ef089fe08205f922fc8625c45ac4950b215b8bc622.jpg)
 
 [Skeleton Ship](https://web.archive.org/web/20150730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skeleton+Ship) | Art by [Amy Weber & Tom Wänerstrand](https://web.archive.org/web/20150730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=%7C%5b%22Amy%20Weber%22%5d%7C%5b%22Tom%20W%C3%A4nerstrand%22%5d)
 
@@ -493,7 +493,7 @@ The deck is pretty straightforward, and includes many of my hallmarks when build
 *   Keep Planeswalkers on the battlefield typically means keeping creatures off. Every from [Wrath of God](https://web.archive.org/web/20150730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) and [Supreme Verdict](https://web.archive.org/web/20150730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) to [Deathbringer Regent](https://web.archive.org/web/20150730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathbringer+Regent) and [Merciless Eviction](https://web.archive.org/web/20150730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merciless+Eviction) are on hand to help. If I can't set up [Willbreaker](https://web.archive.org/web/20150730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willbreaker) + [Cowardice](https://web.archive.org/web/20150730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cowardice), I can just do the next best thing and kill all the creatures.
 *   Some modest Oloro synergies in [Batterskull](https://web.archive.org/web/20150730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull), [Ob Nixilis of the Black Oath](https://web.archive.org/web/20150730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis+of+the+Black+Oath), and [Alhammarret's Archive](https://web.archive.org/web/20150730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alhammarret%27s+Archive) join the cause too.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI-Alhammarrets-Archive.jpg)
+![](https://i.ormos.uk/fc/24/fc247ee488905c7e2151d80ace2fd880683301f7c95f072eb9a2185163ed0864.jpg)
 
 [Alhammarret's Archive](https://web.archive.org/web/20150730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alhammarret%27s+Archive) | Art by [Richard Wright](https://web.archive.org/web/20150730000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Richard+Wright%22%5D)
 

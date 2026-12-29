@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/FirstStrike_Team.jpg)
+![](https://i.ormos.uk/b7/97/b797e94cc01b43d08785f84327249f43cd4dbf504ac9a3b225fcf87cd29cf6f8.jpg)
 
 First Strike is a combination of Silver-level pros and some relatively fresh faces teaming together, with Pro Tour invitations and more on their radar.
 

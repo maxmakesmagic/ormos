@@ -83,7 +83,7 @@ render_recovery:
 ---
 [Last week](/en/articles/makingmagic/2017/07-24-odds-ends-hour-of-devastation-part-1) I started answering your questions about *Hour of Devastation*. You had so many good ones, I had to keep on answering them.
 
-![](http://media.wizards.com/2017/images/daily/nBq0lbk0tp.jpg)
+![](https://i.ormos.uk/49/67/4967848f9551fa6d541cf090e9ff6ace5f9fc1cecff35c7a7ea5075ff4af172a.jpg)
 
 From day one, we knew Zombie tribal was going to be a part of the block. Cat tribal also happened very early in design. The rest of the tribal cards just happened along the way. I don't remember us particularly thinking about either Naga tribal or Jackal tribal, but I also wouldn't be surprised if one popped up in design or early development and then got cut as the set evolved.
 
@@ -91,7 +91,7 @@ My social media accounts have really been hammering home recently how much playe
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/o8GoZ9UNAu.jpg)
+![](https://i.ormos.uk/80/25/80250207398637e65b49ab57746cbc81724cb9ad122825b9d993a0f1da2a3ecf.jpg)
 
 Each has its challenges. The challenge of a new plane is that you have to figure out everything from scratch. What kind of creatures are here? What kind of gameplay? What's the focus mechanically? What's the emotional feel we're trying to get out of the world? A blank slate can be fun, but it's also intimidating. Amonkhet, for example, allowed us to explore an Egyptian-inspired world and also let us dig a bit deeper into Nicol Bolas's psyche. It was fun seeing where these new inspirations took us, but it was also frustrating. New worlds create a lot more dead ends and require more rework and polishing than return sets. Part of figuring out an identity is trying various things and slowly coalescing as you iterate.
 
@@ -101,13 +101,13 @@ The question though is which one is harder. If I had to pick one, I guess I'd pi
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/bl0SxpdyFG.jpg)
+![](https://i.ormos.uk/86/07/86076a494122431c9eb245a7cf6d0b0a7a8fff44acf99f68fdaa4940c2fe99b2.jpg)
 
 Interesting question. In a vacuum, my guess would be that yes, we're planning to do this cycle some time in the future in a set that revolves around arcs (three colors that appears in a row around the color wheel). It's clean and practical. The one thing that gives me pause though is the name. It's pretty world/story specific. Okay, my guess is yes, we'll eventually see the cycle, but the blue-black-red one might get renamed.
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/Er5F18sp3v.jpg)
+![](https://i.ormos.uk/78/1f/781f666dbde03e4bafb31a9d354a7609acb152d79288201608334acc9a361823.jpg)
 
 Tribal support falls into three categories for me.
 
@@ -121,7 +121,7 @@ Third is sporadic support. These are creature types that mostly don't get tribal
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/DVBWxWE6oG.jpg)
+![](https://i.ormos.uk/b9/df/b9dfc5ea05f69ebad718153cdf9ad98a8d342af1225eff52525ae01f3d6eff75.jpg)
 
 Because Zombies are way easier to make than Planeswalkers. Anyone can be turned into a Zombie. Only a person with a spark can become a Planeswalker. Here's my little play about what would happen if Bolas tried a Planeswalker farm rather than a Zombie farm:
 
@@ -159,13 +159,13 @@ And scene.
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/8v2t2HwqRr.jpg)
+![](https://i.ormos.uk/a6/7d/a67d50e8a56e81a8a319a91f51cdffe4a9c6bce81a47af9a3af92ccb9604fac2.jpg)
 
 No, for two reasons. One, while I had high hopes for the Cat tribal in the block, it was done more speculatively than anything else. It was never intended as a major theme, just something light that some players could build around. Two, we tend to build our legendary creatures from the story, and Cats just aren't a big part of it. They were much more for Egyptian-inspired flavor than anything else. Now that we've made some Cat tribal cards and seen the extremely positive reaction, that increases the possibility that we'll make a green-white legendary Cat in the future.
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/sB55ZKwXeV.jpg)
+![](https://i.ormos.uk/cb/fe/cbfede083538e0ab2aa2ee8c3c64d03fc91e7220874f6b693154fac550efbc58.jpg)
 
 I would make a horrible Eternal. First, I'm pretty small. Have you seen this video?
 
@@ -179,7 +179,7 @@ Fourth, I like to believe in a time of crisis I'd spark and then be far away hop
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/M2nVSWs893.jpg)
+![](https://i.ormos.uk/1c/d6/1cd616abc8eb75a4a496cda5303bfa3acabe53e34080071a857c6e07ee6cd569.jpg)
 
 [The Scorpion God](https://web.archive.org/web/20170731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scorpion+God) killed Oketra and Bontu before the Hour of Devastation ever occurred, so I'm calling this story acceptable. Hazoret, um, faked her death so Bolas wouldn't know.
 
@@ -187,13 +187,13 @@ We do try to think about interactions between cards as they relate to story, but
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/6nHzbUUaXI.jpg)
+![](https://i.ormos.uk/8a/7a/8a7aa9daad576b2cd7786cf876a8b9168ef21f804ac2f8716b4b7a39204cba20.jpg)
 
 It doesn't. So what exactly is Bolas up to? That's a fine question. Something I hope all of you discuss. Part of our commitment to having an ongoing story is having a much tighter payoff timeline. In *Magic* story of old, we might start a thread that took over a decade to resolve. We're trying not to stretch things out quite as far. Bolas has a plan and you all will learn of it in future sets—and not ones ten years from now.
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/5OFodUitvJ.jpg)
+![](https://i.ormos.uk/4f/f9/4ff9924724568e815310c9da390bd93bfb77e87d2efe101fe255815867e11271.jpg)
 
 When the Council of Colors looks at cards to see if they are acceptable within the color pie, they give each card a grade it from 1 to 4. A grade of 1 means a card is within the color's normal slice of the color pie. A 2 means it's a bit of a stretch but it makes sense in the set that it's in. A 3 means it's a bit of a stretch and doesn't fit within the set it's in. Finally, 4 means it's clearly not in that color's slice of the color pie. For shorthand, 1 is "normal," 2 is "an acceptable bend," 3 is "an unacceptable bend," and 4 is "a break."
 
@@ -205,7 +205,7 @@ So yes, this is blue messing in black space, but in a way that, for this set, ma
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/vK7k7aV5Sx.jpg)
+![](https://i.ormos.uk/c2/9e/c29ec2b1890a8f7619847ecbc7e4cb05aee2c9de75683e7a4a6a840cca5a037c.jpg)
 
 One of the things we always do early in design is make a list of any reprint mechanics we could use in the set. On average, we tend to bring back one mechanic per block, but are willing to bring back more if they make sense. I don't believe offering made our short list of mechanics to bring back. Here's why:
 
@@ -223,13 +223,13 @@ An important part of bringing back mechanics is making sure we're returning to t
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/jb6pIV1X6n.jpg)
+![](https://i.ormos.uk/9d/29/9d29e573183ce124664b46b3edd16dd23c1444fb5b9742699ef5f2e31fd3514d.jpg)
 
 Our rule on legendary creature cards for Planeswalkers is that we only use them to represent a Planeswalker prior to their spark igniting or after they've lost their spark, basically when they're not a Planeswalker. There are a few exceptions, like Xenagos when he ascended to godhood, but in general, if a character is a Planeswalker, we show them in card-form as a planeswalker.
 
 * * *
 
-![](http://media.wizards.com/2017/images/daily/vfVBx9VDyQ.jpg)
+![](https://i.ormos.uk/57/80/5780ee80929583bcb8d39ddd06350d6f5f1fe6415816e98286959f6037404c27.jpg)
 
 We've messed around with color imbalances before (the sets *Torment* and *Judgment* being the biggest examples). What we have found is that they cause more problems than the good they do, so we try very hard to keep our colors mostly in balance. This was Bolas's set, so we wanted a little nod to his colors (blue, black, and red), but we were very careful to keep it in check. The three insectoid Gods seemed to be the best place to push this, so that is where we put our emphasis of Bolas's influence.
 

@@ -62,7 +62,7 @@ According to Cuneo, the match is an unfavorable one for him because the [Hardene
 
 As the two players scanned their opponent's deck list and shuffle their decks, they chattted about the differences between the two coasts they lived on, Jacobson grumbling about how long it takes to get anywhere in California. He chose the play in Game 1 and took a look at his opening seven.
 
-![](http://media.wizards.com/2016/events/gphou16/SF---Andrew-Cuneo.jpg)  
+![](https://i.ormos.uk/53/f4/53f478aa9ac56e33637f712b58017df5f439384ed7a06d4825d1fd1cfc628aab.jpg)\
 *Andrew Cuneo*
 
 “Whew, that's a hot hand,” Jacobson said. “I'm gonna throw it back though.”
@@ -97,7 +97,7 @@ In the second game Jacobson, on the play, once again shipped back his opening h
 
 “I think I did horrible at that one,” Cuneo replied.
 
-![](http://media.wizards.com/2016/events/gphou16/SF---Mark-Jacobson.jpg)  
+![](https://i.ormos.uk/ca/a1/caa1e00637fb95b8ba6667fe2529d70756e45c768a8fc368b04963edc0c6b176.jpg)\
 *Mark Jacobson*
 
 Jacobson kept his five-card hand, scried to the top, and opened with an [Endless One](https://web.archive.org/web/20160229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+One) with one lonely counter on it. He followed up on his next turn with another 4/3 [Avatar of the Resolute](https://web.archive.org/web/20160229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avatar+of+the+Resolute), which Cuneo [Roast](https://web.archive.org/web/20160229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roast)ed on his turn.

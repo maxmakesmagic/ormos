@@ -187,23 +187,23 @@ So, here's my patented (they're not patented) Five Steps to Building an Aggro De
 
 Before we decide what cards to put in our deck, we need to decide on our colors.
 
-![](http://media.wizards.com/2017/images/daily/HB20170202_R.png)
+![](https://i.ormos.uk/b9/0b/b90b7660798a23095b9a73a751a984daa1d0592f8b958b573045f26155bf5b5f.png)
 
 Red is the color most traditionally associated with aggressive strategies in *Magic*; it has small powerful creatures and access to direct damage. In fact, red is *so good* at aggro it doesn't even need to be paired with another color. Mono-red (also known as "Red Deck Wins") is an archetype we regularly see pop up across all formats. Need proof? Play pretty much any cube! Red does not, however, have a monopoly on the archetype.
 
-![](http://media.wizards.com/2017/images/daily/HB20170202_W.png)
+![](https://i.ormos.uk/5e/d2/5ed258e03ffdf6bafa7d25593fb41b6f9a17ec9a830ab23faba4ff67c1e50843.png)
 
 The second most popular color option for aggressive decks is white, which also can be played alone. We see this deck-building strategy used in what we call "White Weenie" decks. These decks play lots of small creatures (sometimes making use of token or "go-wide" strategies), and use pump spells, board wipes, or exile effects to help out in the late game. In fact, the first ever true "aggro deck" was a White Weenie deck played by [Tom Chanpheng in the 1996 World Championship](/en/articles/arcana/2002/05-09-1996-world-champion).
 
-![](http://media.wizards.com/2017/images/daily/HB20170202_B.png)
+![](https://i.ormos.uk/22/97/2297a895fdc02878573a39b50530e315050a9e2a9535dcb81846017ebc825c5e.png)
 
 Black is interesting because it can be both an aggressive color or a controlling one. Black-red is a popular aggro color combination, and was back-breaking in *Return to Ravnica* Draft thanks to the aggro player's dream mechanic: unleash. Black gives access to small creatures such as Zombies, but more importantly, it gives you a ton of removal. After all, your creatures often need a little support to kill blockers! It's also an aggro all-star when paired with white and red. (We'll chat more about Mardu later in this article.)
 
-![](http://media.wizards.com/2017/images/daily/HB20170202_G.png)
+![](https://i.ormos.uk/93/c8/93c81be0f64b471eedd114b89d0b611777d513049d96d56e05354f03df5fa536.png)
 
 Like black, green is a good support color in aggro decks. Green-White Humans recently brought Craig Wescoe to the [Top 32 at Grand Prix Denver](https://web.archive.org/web/20221003181932/https://magic.wizards.com/en/events/coverage/gpden16/9-64th-decklists-2016-12-04) and was an excellent example of how white and green can work together to create a cohesive aggressive strategy. Traditionally, green helps out by providing creatures with solid power/toughness stats and +1/+1 counters. Speaking of counters, I think a certain [Winding Constrictor](https://web.archive.org/web/20170202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winding+Constrictor) might be willing to help out with that in our current Standard format . . . ? (More about this powerful lil' snek later.)
 
-![](http://media.wizards.com/2017/images/daily/HB20170202_U.png)
+![](https://i.ormos.uk/b7/40/b740da525cfac034e11abfb517957cb5bfba32681584c0d3fcece22b9c7e19b4.png)
 
 Blue?! That's right. Even an aggro player's worst nightmare can sometimes be their best friend. Blue can often be found helping out aggro strategies through the use of *tempo*. (Again, we'll talk more about that later!)
 
@@ -278,7 +278,7 @@ Mardu Vehicles has thirteen one-mana creatures, eight two-mana creatures, and fo
 
 It's time for two important aggro buzz terms: *mana efficiency* and *tempo advantage*.
 
-![](http://media.wizards.com/2017/images/daily/HB20170202_Lights.png)
+![](https://i.ormos.uk/15/6b/156ba96adf40ce05289ebde9097f5cf891bed159fbe167cc466841fb3b64e6a9.png)
 
 Part of the success of aggressive strategies comes from mana efficiency. For every card in your deck, choose *the most cost-effective option available*. While a six-mana 5/5 flier might be *awesome*, it takes too long to be able to cast (hopefully the game is over by turn six) and isn't the right tool for our job. We *do* want to be dealing a lot of damage (and a 5/5 hits hard), but we want to do it quickly—and hopefully spend less mana to cast our threats than our opponent does to answer them (and vice versa). This gives us what we call "tempo advantage." We'll be two steps ahead of our opponent by casting threats early and often, beating them down to 0, and winning while they still have expensive cards stuck in their hands.
 

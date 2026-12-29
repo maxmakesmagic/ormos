@@ -96,7 +96,7 @@ There will be plenty of things for people to do at the event aside from the two 
 To learn more about the event, the side event being offered, and the full prizes for all events, visit the official information site at [CardTitan.com](http://www.cardtitan.com/eternal_weekend).
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

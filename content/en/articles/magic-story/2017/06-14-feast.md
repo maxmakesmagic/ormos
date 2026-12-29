@@ -132,7 +132,7 @@ Liliana abruptly stopped speaking. The demon lowered his wings. His words—smoo
 
 As soon as his words hit her ears, Liliana felt her shoulders draw back and her face fall slack. The labyrinth of tattoos that covered her skin alit with the demon's call, and she screamed in the privacy of her mind as, without urging or permission, her body waded forward into the river of blood.
 
-![Art by Titus Lunter](http://media.wizards.com/2017/images/daily/c4rd4r7_Nd41R0tgy0.jpg)
+![Art by Titus Lunter](https://i.ormos.uk/d1/43/d1434b3f66b524ea86ee83623aada4589aa0faaec1045eb538fb13efe879185f.jpg)
 
 Art by [Titus Lunter](https://web.archive.org/web/20170614000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Titus+Lunter%22%5d)
 

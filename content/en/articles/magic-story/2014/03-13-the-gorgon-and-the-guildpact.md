@@ -120,7 +120,7 @@ The newly built halls of the Chamber of the Guildpact echoed with the distinct s
 
 The minotaurs immediately shifted their bellowing to him.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk10_290_cardart_borosbattleshaper.jpg)
+![](https://i.ormos.uk/6b/7a/6b7aca09e896238f58bddd91f7c6e08026d8902fb0f68367cbb32946c67be71a.jpg)
 
 [Boros Battleshaper](https://web.archive.org/web/20140313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Battleshaper) | Art by [Zoltan Boros](https://web.archive.org/web/20140313000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Zoltan+Boros%22%5D)
 
@@ -176,7 +176,7 @@ Lavinia nodded.
 
 "Oh." Jace heaved a breath. He really needed to get a desk at some point, with a big leather-bound chair that he could slump into at times like this. "Well. All right."
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk10_290_cardart_laviniaofthetenth.jpg)
+![](https://i.ormos.uk/22/c3/22c3e047144765ad034e26e76c9e64ba78f96feb75048e06912c2339dabf1376.jpg)
 
 [Lavinia of the Tenth](https://web.archive.org/web/20140313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavinia+of+the+Tenth) | Art by [Willian Murai](https://web.archive.org/web/20140313000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Willian+Murai%22%5D)
 
@@ -308,7 +308,7 @@ Vraska's tendrils rippled around her face. Jace caught sight of a fangy smile. "
 
 Jace's face darkened. "The person who seems to live in Emmara's home is one of my illusions," he said carefully. "Emmara has gone into deep cover. Her entire house is an elaborate trap. Your assassins will be arrested as soon as they strike."
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk10_290_cardart_emmaratandris.jpg)
+![](https://i.ormos.uk/7d/eb/7debe044b060c81478057433fe74e7369051712c595310da6ab429632e9ad5fc.jpg)
 
 [Emmara Tandris](https://web.archive.org/web/20140313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emmara+Tandris) | Art by [Mark Winters](https://web.archive.org/web/20140313000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Mark+Winters%22%5D)
 
@@ -354,7 +354,7 @@ And then the statues' lips began to move.
 
 "You win," they said in unison, in Jace's voice.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk10_290_cardart_jacesingenuity.jpg)
+![](https://i.ormos.uk/19/84/1984f9562717d21e37dbc0bff389c5904947c26f30ea0484e85f3d29f4c00702.jpg)
 
 [Jace's Ingenuity](https://web.archive.org/web/20140313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Ingenuity) | Art by [Igor Kieryluk](https://web.archive.org/web/20140313000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Igor+Kieryluk%22%5D)
 
@@ -404,7 +404,7 @@ Jace shook his head. "I barely had the presence of mind to distract her, distort
 
 He looked out the window. Streetlamps threw illumination down at the cobblestones and up at the city spires. The skyline looked like the looming mountain ranges of Zendikar. "I'm sure you and Isperia can help guide them."
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk10_290_cardart_rtr_mountain_paquette.jpg)
+![](https://i.ormos.uk/f7/e1/f7e18adfb9d72db9ff32052c96b0f3255c7780eda08dc24cd5677cdb653a47b4.jpg)
 
 [Mountain](https://web.archive.org/web/20140313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) | Art by [Adam Paquette](https://web.archive.org/web/20140313000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Adam+Paquette%22%5D)
 

@@ -48,7 +48,7 @@ The 1603 person Grand Prix Toronto has left many players at 12-2 records playing
 
 This included both No. 17 Ranked Player Owen Turtenwald, who was seeking his third Grand Prix victory in a row, and No. 7 Ranked Player Samuel Black, who was playing for his incredible fifth major event Top 8 in a row (including his Top 8 at Pro Tour *Theros*).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/r15_tables.jpg)
+![](https://i.ormos.uk/8c/3d/8c3d3b00e91c146d1087b5c0863da46b64108073df6990a7b99f06ac7645cafa.jpg)
 
 *The two big stories going into this weekend, Samuel Black and Owen Turtenwald, found themselves playing win-and-in matches in the final round of swiss at Grand Prix Toronto.* 
 

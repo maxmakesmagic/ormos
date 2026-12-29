@@ -72,9 +72,9 @@ Though I didn't know it at the time, my first Prerelease experience was somewhat
 
 It's the story of my first Prerelease, but with a change of location it could be my second or fourth or sixth. Every time I've said I'll never go to another midnight Prerelease, I've found myself at my local game store at 11:30 on Friday night, dice and playmat in hand, to revel in that electric atmosphere. I know I'll be exhausted, but I also know that there's nothing else quite like it—no better place to experience such an abundance of gleeful anticipation and to celebrate my favorite game with 40 or a hundred new friends.
 
-![](http://media.wizards.com/2016/images/daily/LIFE20160111_PAT2.jpg)
+![](https://i.ormos.uk/93/2e/932ec14ebc4b5169eec445405b60d0f01037a5c76141308703447332fd4df34d.jpg)
 
-![](http://media.wizards.com/2016/images/daily/LIFE20160111_PAT3.jpg)
+![](https://i.ormos.uk/8e/b8/8eb87ae5c895fd82fc0bcf26c22f6e14c5b041fc6af1d9e8523876e159b8bea7.jpg)
 
 The above is my story. Below, I've collected a few more from players and stores to illustrate how Prerelease weekend is an opportunity to engage with the game whether you prefer casual or competitive play, one-on-one or multiplayer, the anticipation or the camaraderie.
 
@@ -90,7 +90,7 @@ Prereleases are known for drawing out casual, new, and returning players in addi
 
 These days, Prereleases are a tradition for the two players. "It's interesting to me that in a world where my daughter's interests seem to change as often as the weather, she still looks forward to every Prerelease," Brennon says. "She always wants to go. Even though she is fifteen years old, hanging out with her dad on Prerelease day is still cool."
 
-![](http://media.wizards.com/2016/images/daily/LIFE20160111_CAMnBRE.jpg)
+![](https://i.ormos.uk/9c/5a/9c5a10674e9563a6f1127f525a015506801d6c6447794aab33f7ef892dcf28d8.jpg)
 
 *Camryn and Brennon*
 
@@ -102,7 +102,7 @@ Sarah and Anthony began playing Two-Headed Giant at their local game store. They
 
 "Two-Headed Giant was a great way for us to play the new set and a great way to play together. We gave it a shot for *Theros*, and ever since we have made it a tradition at our LGS. We start by separating out all of the cards by color and we see what commons we have. We go in knowing the types of decks we want based on the previews, and normally have a decent idea what works. She always makes the control deck and I make the more straightforward aggro deck. Not sure how that came about, but it became tradition. We very much wanted to have a way for us both to experience the new sets at the same time. Then we found out we were real good at it."
 
-![](http://media.wizards.com/2016/images/daily/LIFE20160111_ANTnSAR.jpg)
+![](https://i.ormos.uk/1c/f5/1cf5c25c88c626542a49c786327e69ce6466ca5fcee1f4c4e31fd1a2dd36499d.jpg)
 
 The picture above is of Anthony and Sarah at the *Born of the Gods* Prerelease, where they won the Two-Headed Giant event. "It wasn't really close," Anthony says. "We made the best decks we could and didn't think they would work. They very much did."
 
@@ -112,7 +112,7 @@ While winning is a nice bonus, for Anthony, Prerelease is about the people. "Not
 
 Big Orbit Games, in rural Evesham in the UK, focuses on decorating their store to fit the theme of the upcoming set. The picture below shows the store decorated for the *Battle for Zendikar* Prerelease last September—thankfully pre-Ulamog.
 
-![](http://media.wizards.com/2015/images/daily/FEAT20151021_bfzfalls.jpg)
+![](https://i.ormos.uk/bc/56/bc5600c8f1326fbb1bbc35930c687797ba5f2a7bfe302448daafe2654d7276db.png)
 
 "The effort that we put into creating a theme for the shop gives us lots of material for marketing Prerelease—ensuring that we get good attendance even though we are in a rural location," says owner Paul. "There is always a lot of excitement, especially at the midnight event."
 
@@ -130,7 +130,7 @@ Due to its unique location, Good Games Town Hall has experience catering to a wi
 
 Good Games Town Hall runs both casual and competitive events for the Prerelease, the difference between the two events being the prize structure. Casual events more evenly distribute the boosters in the prize pool with less emphasis on wins, while competitive events reward more wins with more boosters. Whether their preference is finding and exploring strategy or spending time with friends, players can find an event that suits them.
 
-![](http://media.wizards.com/2016/images/daily/LIFE20160111_GGTH.jpg)
+![](https://i.ormos.uk/d2/45/d245d6cbd3af5b198bae33342f8f6cb4c20b521bc1e3bdee081b3755a7542237.jpg)
 
 "I think gamers are fairly similar across the world, and we all love being part of getting to play something for the first time and enjoy/talk about it with mates," Marty says. "Prereleases are opportunities where we are all able to 'geek out' together."
 

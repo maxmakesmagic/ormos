@@ -73,7 +73,7 @@ For both players, this match was about making their own stand among some of the 
 
 Fulk's [Banishing Light](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banishing+Light) on John's [Bident of Thassa](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bident+of+Thassa) avoided an avalanche of card draw as [Chorus of the Tides](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chorus+of+the+Tides), [Flitterstep Eidolon](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flitterstep+Eidolon), and [Nessian Asp](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Asp) formed an army that Fulk couldn't effectively slow down. While the ground was gummed up beyond even what a monstrous [Nessian Asp](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Asp) could overpower, once [Riptide Chimera](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riptide+Chimera) joined John's fight there was too much in the air for Fulk to survive. 
 
-![](http://media.wizards.com/2014/events/gpdc14/q_fulk.jpg)
+![](https://i.ormos.uk/98/45/984567469137d3de99371b3bdfc51d7e0ed815bda88002e6c925e0fa904baea6.jpg)
 
 *David Fulk was aiming to take the next step, but Alex John wasn't going to give it up easily.* 
 

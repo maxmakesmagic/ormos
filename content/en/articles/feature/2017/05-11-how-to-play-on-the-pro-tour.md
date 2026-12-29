@@ -82,7 +82,7 @@ It's an electrifying room full of *Magic*'s greatest players, all casting spells
 
 It's the big show. The pinnacle of competition. And, for many of us, what we strive for: the coveted chance to play in a Pro Tour hall and forge our own chance at that first-place trophy.
 
-![Lucas Esper Berthoud](http://media.wizards.com/2017/images/daily/BB20170510_PTAER.jpg)
+![Lucas Esper Berthoud](https://i.ormos.uk/69/c0/69c0a98b2e9eabe49e926fc691813757e19c0e3de527226d108929aed35a125b.jpg)
 
 *Pro Tour* Aether Revolt *Champion Lucas Esper Berthoud*
 
@@ -114,7 +114,7 @@ Instead, I'm going to distill it down to the two most common ways to do it. Yes,
 
 So, let's talk about Pro Tour Qualifiers (or PTQs for short).
 
-![](http://media.wizards.com/2017/images/daily/BB20170510_PTQ.png)
+![](https://i.ormos.uk/6b/e9/6be976af5ae2ba5194cdbf6d7a380dbb93f4f6349d0a734c040d743770645643.png)
 
 This is a two-step system. First, you need to win a local Preliminary PTQ. These are smaller events, often held in stores, of which there are plenty over the course of a few months. Then, after winning a Preliminary PTQ, you go play in a large Regional PTQ, featuring other people who won their Preliminaries. Win that, and you're on your way to the Pro Tour.
 
@@ -132,7 +132,7 @@ Unlike a Preliminary PTQ, which is a small tournament in your local store, or th
 
 And they're awesome.
 
-![](http://media.wizards.com/2017/images/daily/BB20170510_GrandPrix-Venue.jpg)
+![](https://i.ormos.uk/92/72/9272e4cdd83484933e651dc21d5e1cec1342f05b0595e0a7e5578d67f7435c6e.jpg)
 
 There's tons to do at a Grand Prix, whether it's the main event, side events, or just meeting artists and getting cards signed. Whenever a Grand Prix rolls anywhere remotely nearby, I always try to go check it out. They're huge, great fun, and, in this case, excellent training for a Pro Tour. Oh, and unlike PTQs, Grand Prix award thousands of dollars in prizes.
 
@@ -162,7 +162,7 @@ First, it's crucial to understand how tournaments work. At a Preliminary PTQ, yo
 
 Everybody is there to win, and judges are there to help answer questions and enforce rules. I'll reiterate something I've said in past articles: if you ever have any questions about anything, call a judge. There's nothing to feel bad about in doing so.
 
-![Balance](http://media.wizards.com/2017/images/daily/cardart_EMA_Balance.jpg)
+![Balance](https://i.ormos.uk/84/5f/845ff04b9e8a5ea7dba6a37b1e5cb1dea7cb0445c061eeaed8a65ce79ffc5f7c.jpg)
 
 [Balance](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balance) | Art by [Kev Walker](https://web.archive.org/web/20170511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kev+Walker%22%5d)
 
@@ -196,7 +196,7 @@ It's incredibly important to understand that you're probably not going to win yo
 
 I'm not saying that because I don't have faith in you, fellow *Magic* player. But given all the factors that go in here, between the format, your opponents and matchups, and getting used to the PTQ or Grand Prix scene—well, there's a lot to take in.
 
-![Enter the Infinite](http://media.wizards.com/2017/images/daily/cardart_GTC_Enter-the-Infinite.jpg)
+![Enter the Infinite](https://i.ormos.uk/71/a1/71a1909bdbafbe10dbc38a8e8d7e9499fd980c1253cd860445af2b019c884f3e.jpg)
 
 [Enter the Infinite](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enter+the+Infinite) | Art by [Terese Nielsen](https://web.archive.org/web/20170511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Terese+Nielsen%22%5d)
 
@@ -210,7 +210,7 @@ But it's important to not get battered down. Play in events. Meet people. Make f
 
 With Pro Tour *Amonkhet* this weekend, if you want to be on top of your game for local PTQs, I can't stress enough how important it is that you check out the coverage. Not only will you get to see the latest and greatest in Standard decks, but you can watch some of the best in the game play *Magic*. Learning from them can go a long way toward success.
 
-![](http://media.wizards.com/2017/images/daily/BB20170510_PTAKH.png)
+![](https://i.ormos.uk/02/ba/02bae97aa53c9798bc4f69d2ab4a635765032b182ae75bcfd1b7d80cdc19835c.png)
 
 I hope you found this look helpful and inspiring on your quest to go qualify! If it's something that interests you at all, I recommend at least giving it a try.
 

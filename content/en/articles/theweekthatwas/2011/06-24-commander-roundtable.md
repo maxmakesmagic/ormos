@@ -87,31 +87,31 @@ I am exhausted from just covering three of the five events. I can only imagine h
 
 With all the excitement about the new product, it seemed like a perfect opportunity to look back on the format with some of the players who introduced me to the format—and with whom I have played more Commander than anyone else—to give you some perspective on deck building, the format's philosophy, and maybe a couple of cards you might want to trade for to add to one of the five decks you purchased over the last week.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw148_sheldonBIG.jpg)
+![](https://i.ormos.uk/22/9c/229c1c2004e5942497354eee9385170c44e53ba2d93e63f93347a32586d496d3.jpg)
 
 Joining me for the roundtable were Judge Emeritus Sheldon Menery, one of the most famous faces of the Commander format going all the way back to five friends in Alaska playing the format originally known as Elder Dragon Highlander, after the five Legends dragons that were the headliners for each deck.
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw148_scottBIG.jpg)
+![](https://i.ormos.uk/ac/2a/ac2ac5d603096fa22dd8cd4c35666003ed793301a68119825a522e282cb97268.jpg)
 
 Organized Play Program Manager Scott Larabee and Sheldon advocated the format to me for years before I finally took the plunge. Not only is frequent TWTW source Larabee an advocate for the format, but he got the chance to be on the design team for the new decks.
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw148_ronBIG.jpg)
+![](https://i.ormos.uk/72/21/72212c96cd53e86843b7c840e82452212ade0678cf16833eb7171d2e4773204d.jpg)
 
 I had played a couple of times without the format sticking by the time I went to Grand Prix Kobe a couple of seasons ago. It was there I first tried out Japan Organized Play meister Ron Foster's [Momir Vig](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momir+Vig) deck and became hooked by the possibilities of playing all my favorite green and/or blue cards in the same deck.
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw148_rashadBIG.jpg)
+![](https://i.ormos.uk/ff/55/ff557fcf258e9fb10e0809fc30ce7143124b5eb04cef37dfd76ea3c9264d91d0.jpg)
 
 Also joining us is GGSLive guru Rashad Miller. I have probably played more heads-up Commander against Rashad than against any other player, usually ending in me grousing about [Godo, Bandit Warlord](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godo%2C+Bandit+Warlord) and [Sword of Body and Mind](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Body+and+Mind), or Rashad complaining about how much land I play in my deck.
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw148_tobyBIG.jpg)
+![](https://i.ormos.uk/eb/8f/eb8f7b55cd5a8dd131ca5d39f89b39caca8234db31e6874822b9b6733dabecb6.jpg)
 
 Finally, Level 5 Judge Toby Elliott is one part Don Quixote and two parts Rube Goldberg when it comes to Commander, tilting 100-card piles in the direction of crazy machinations that promise spectacular wins—even if the winner is not always him.
 
@@ -122,7 +122,7 @@ Finally, Level 5 Judge Toby Elliott is one part Don Quixote and two parts Rube G
 
 ***BDM: How would you describe your approach to Commander? What do you get from playing the format?***
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw148_sheldonSMALL.jpg)
+![](https://i.ormos.uk/4d/0c/4d0cc79c8f4c0834880f18b95e8652256a8af4c699f76683e7e529bd33365031.jpg)
 
 **Sheldon:** My approach is trying to build decks that are strong but are geared toward playing a longer game while not taking the game away from the other players. The reason is my answer to what I get: the social interaction. Social interaction is why I've tried to engineer the format in the direction I have. Turn-four kills don't lead to social interaction. I want to play with and against the people at the table. I want a combination of deckbuilding, play skill, and politics to be what matters. I want to see things happen that make all the players at the table cheer. I'd rather lose an interesting game than win a boring one—which is opposite my attitude in one-on-one **Magic**.
 
@@ -130,15 +130,15 @@ Finally, Level 5 Judge Toby Elliott is one part Don Quixote and two parts Rube G
 
 **Scott:** I really like the deckbuilding aspect. I have always enjoyed Constructed over Limited. Ask anyone—"Larabee don't draft!" The singleton restriction on deckbuilding makes for some really interesting choices. I remember the first Commander deck I built on my own. I thought it would be easy. I mean, 100 cards! No duplicates? This will be easy. I started pulling cards and ended up with about 300. I also enjoy the politics of multiplayer. I am a big board game fan, and I love how playing Commander is like playing a board game—trying to convince the other players that YOU are NOT in the lead... pick on that other guy! But my favorite aspect is the social nature of the format. Sitting around, playing **Magic**, and cutting up with friends is the best.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw148_ronSMALL.jpg)
+![](https://i.ormos.uk/04/e0/04e0aac82849b7e9f573f99b758beeed2e939a57eb27d851aff353ab797eff91.jpg)
 
 **Ron:** I enjoy the potential interactions between cards and decks. I appreciate that I can play with just about any card from any set, while the singleton aspect and social banned list help it from becoming too degenerate. That also ensures that nearly every game is different, even with the same decks. The choice of commander colors informing the deck's makeup makes thinking of decks fun.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw148_rashadSMALL.jpg)
+![](https://i.ormos.uk/b4/2b/b42b1a037604a98bffb78f6709345c1fef4e33c86ee16631d56fc42207dbea2d.jpg)
 
 **Rashad:** I build my decks with the commander as the focus. My game plan is to cast my commander as fast as possible and to win the game with the abilities of my commander. The thing I really like about the format is that it is a low-maintenance format. You invest effort into building your deck initially, then as time goes on, you only need to make minor tweaks when new sets are released.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw148_tobySMALL.jpg)
+![](https://i.ormos.uk/87/d1/87d161a4e4cae4d2a5517204e706fe9a197f20e14db173bcf7954cc4028c41da.jpg)
 
 **Toby:** Commander to me is an excuse to get together with friends and have a social game. If it takes multiple hours and there's breaks to have dinner, that's not really a problem. Who wins isn't all that relevant; it's who comes out with the best story. I build decks with big, splashy effects, and try to find mad-scientist moments. There tends to be a point during each game where it looks like I've assembled an unstoppable doomsday machine, at which point someone finds a weak spot and it all comes crashing down. It would have worked, too, if it wasn't for those meddling kids!
 
@@ -147,7 +147,7 @@ Finally, Level 5 Judge Toby Elliott is one part Don Quixote and two parts Rube G
 
 ***BDM: Who are your favorite commanders of all time and how did you build around them?***
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw148_sheldonSMALL.jpg)
+![](https://i.ormos.uk/4d/0c/4d0cc79c8f4c0834880f18b95e8652256a8af4c699f76683e7e529bd33365031.jpg)
 
 **Sheldon:** I have a special place in my heart for [Phelddagrif](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phelddagrif). Back in 2003, when I first got together with the Virginia group, I needed to tone down things a bit because their collections weren't particularly large. They were stereotypical kitchen-table **Magic** players. I chose [Phelddagrif](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phelddagrif) because it's not particularly good. Then, I just started building a "good stuff" deck in the colors and what I could get in foil.
 
@@ -171,19 +171,19 @@ Probably the absolute best deck I've ever built was [Intet, the Dreamer](https:/
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw148_ronSMALL.jpg)
+![](https://i.ormos.uk/04/e0/04e0aac82849b7e9f573f99b758beeed2e939a57eb27d851aff353ab797eff91.jpg)
 
 **Ron:** That's a hard one...I've built so many decks. Right now, I carry twelve decks around with me. Of them, probably my [Hazezon Tamar](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazezon+Tamar), [Horde of Notions](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horde+of+Notions), and [Sek'kuar, Deathkeeper](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sek%27kuar%2C+Deathkeeper) decks are my favorites. The first deck is pretty much a red zone deck that's designed to get lots of land into play quickly and rush opponents. It's capable of explosive turns where dozens of Sand Warriors get generated who are all buffed with things like [Balefire Liege](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balefire+Liege) and [Wilt-Leaf Liege](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wilt-Leaf+Liege) and have haste. I've actually been able to take two opponents out at once with it. The other two are more combo-ish, one relying on graveyard recursion and the other on enter-the-battlefield abilities. They both have a high level of versatility and are like giant puzzles—nearly every card in the deck can interact with another in some way, and there are multiple potential unbounded ("infinite") combos in both. The [Horde of Notions](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horde+of+Notions) one is particularly fun because it's just creatures and lands—no other spells of any type. That design effectively makes a lot of reactive cards in other people's decks useless against me.
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balefire+Liege"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Balefire+Liege"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wilt-Leaf+Liege"><img alt="" src="https://i.ormos.uk/71/86/718634ab8f7f56d125876fba01366e09787e1c0187c19534b143633042120768.jpg"></a></div></div></td></tr></tbody></table>
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw148_rashadSMALL.jpg)
+![](https://i.ormos.uk/b4/2b/b42b1a037604a98bffb78f6709345c1fef4e33c86ee16631d56fc42207dbea2d.jpg)
 
 **Rashad:**[Captain Sisay](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captain+Sisay) / [Seton, Krosan Protector](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seton%2C+Krosan+Protector). My [Captain Sisay](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captain+Sisay) deck was one of my first decks. I basically used her as a card advantage / tutor engine, searching for legendary land early game and for big monsters late game. My [Seton, Krosan Protector](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seton%2C+Krosan+Protector) deck uses Seton as an explosive mana acceleration tool. I'm pretty sure I have every druid ever printed with mana cost ![Green mana](/assets/mana/green.svg) in the deck, along with card drawing and utility creatures.
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captain+Sisay"><img alt="" src="https://i.ormos.uk/1d/5e/1d5e5747de16013fe491f88ce06eb8630ebb72cee357de2e6f8181054ef7cd0c.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seton%2C+Krosan+Protector"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Seton%2C+Krosan+Protector"></a></div></div></td></tr></tbody></table>
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw148_tobySMALL.jpg)
+![](https://i.ormos.uk/87/d1/87d161a4e4cae4d2a5517204e706fe9a197f20e14db173bcf7954cc4028c41da.jpg)
 
 **Toby:** I initially stared with a [Barrin, Master Wizard](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barrin%2C+Master+Wizard) deck. Everyone else had enormous Dragons and similar generals, and I thought it'd be funny to bring a 1/1 to the table. There were two main win conditions: assemble cards from other players into some weird contraption or fall back on [Myr Matrix](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Matrix).
 
@@ -204,7 +204,7 @@ Finally I built [Ulasht, the Hate Seed](https://web.archive.org/web/201106240000
 
 ***BDM: What are your five favorite cards to play with in Commander that were not Constructed staples in 60-card decks?***
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw148_sheldonSMALL.jpg)
+![](https://i.ormos.uk/4d/0c/4d0cc79c8f4c0834880f18b95e8652256a8af4c699f76683e7e529bd33365031.jpg)
 
 **Sheldon:** Decks come in 60 cards???  
 [Scrabbling Claws](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrabbling+Claws): Graveyard hate is a must in the format and people still don't do enough of it.  
@@ -225,19 +225,19 @@ Finally I built [Ulasht, the Hate Seed](https://web.archive.org/web/201106240000
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wound+Reflection"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wound+Reflection"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commander+Eesha"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Commander+Eesha"></a></div></div></td></tr></tbody></table>
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw148_ronSMALL.jpg)
+![](https://i.ormos.uk/04/e0/04e0aac82849b7e9f573f99b758beeed2e939a57eb27d851aff353ab797eff91.jpg)
 
 **Ron:** Another difficult question. There are so many cards that are better in multiplayer than one-on-one. Naturally, anything that affects more than one opponent is great. I've had lots of fun with [Eternal Dominion](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Dominion) in my mono-blue deck. Surprise damage cards like [Soulblast](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulblast) and [Inferno](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno) are great, especially in response to board sweepers—everyone forgets they're instants. [Burgeoning](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burgeoning) is a great early-game drop in multiplayer, especially in conjunction with things like [Kodama's Reach](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach) or [Yavimaya Elder](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Elder) that put lands into your hand. Cards like [Tel-Jilad Stylus](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Stylus) or [Rishadan Pawnshop](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rishadan+Pawnshop) are good ways to recycle cards, and are key to my [Zirilan of the Claw](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zirilan+of+the+Claw) deck. I love to torment Ken Nagle with [Hall of Gemstones](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hall+of+Gemstones) in my mono-green [Sachi, Daughter of Seshiro](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sachi%2C+Daughter+of+Seshiro) deck—he has a great talent at not naming the color he needs to play the card he draws each turn.
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Dominion"><img alt="" src="https://i.ormos.uk/9d/55/9d55f94b9a92574675013b314a1594304b79f621b9786e7eafefa1f7a510b796.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zirilan+of+the+Claw"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Zirilan+of+the+Claw"></a></div></div></td></tr></tbody></table>
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw148_rashadSMALL.jpg)
+![](https://i.ormos.uk/b4/2b/b42b1a037604a98bffb78f6709345c1fef4e33c86ee16631d56fc42207dbea2d.jpg)
 
 **Rashad:**[Mana Geyser](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Geyser), [Syphon Mind](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syphon+Mind), [Karmic Justice](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karmic+Justice), [Brooding Saurian](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brooding+Saurian), [Darksteel Ingot](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Ingot)
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Geyser"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mana+Geyser"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brooding+Saurian"><img alt="" src="https://i.ormos.uk/f5/87/f587af66358854c8bae2ee5fb39ab9f904e22639ca873463b403b6b586a828ee.jpg"></a></div></div></td></tr></tbody></table>
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw148_tobySMALL.jpg)
+![](https://i.ormos.uk/87/d1/87d161a4e4cae4d2a5517204e706fe9a197f20e14db173bcf7954cc4028c41da.jpg)
 
 **Toby:**[Cultural Exchange](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cultural+Exchange): I adore the art and the card made me laugh every time I played it and gave someone a bunch of Myr in exchange for their team.  
 [Warp World](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warp+World): kind of a fringe Constructed card, but it's as big an effect as you can get and everyone gets to join in on the fun. Odds are you'll come put on top, but if the rest of the table has big splashy decks, craziness can ensue.  
@@ -252,7 +252,7 @@ Finally I built [Ulasht, the Hate Seed](https://web.archive.org/web/201106240000
 
 ***BDM: Your best win ever in Commander?***
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw148_sheldonSMALL.jpg)
+![](https://i.ormos.uk/4d/0c/4d0cc79c8f4c0834880f18b95e8652256a8af4c699f76683e7e529bd33365031.jpg)
 
 **Sheldon:** The first one that comes to mind is when Florida SuperJudge Ben McDole and I were in a game with two other players in which he had a pile of mana, [Vedalken Orrery](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Orrery), [Future Sight](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Future+Sight), and [Sensei's Divining Top](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top). At the end of the turn of the player to his right, Ben eventually tapped out to draw a quarter of his deck or so. I asked "How many cards did you draw?" and then cast [Cerebral Vortex](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cerebral+Vortex) targeting him.
 
@@ -272,17 +272,17 @@ Finally I built [Ulasht, the Hate Seed](https://web.archive.org/web/201106240000
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rings+of+Brighthearth"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Rings+of+Brighthearth"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack"><img alt="" src="https://i.ormos.uk/6e/eb/6eeb503d3a34b4947174e9b93c0c01df5d95222dd5963295a098edbf172d0770.jpg"></a></div></div></td></tr></tbody></table>
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw148_ronSMALL.jpg)
+![](https://i.ormos.uk/04/e0/04e0aac82849b7e9f573f99b758beeed2e939a57eb27d851aff353ab797eff91.jpg)
 
 **Ron:** There are so many good stories! A recent good one was using [Pernicious Deed](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed) while one of my opponents had [Enchanted Evening](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enchanted+Evening) out, leaving my [Mycoloth](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycoloth) with four counters on it as the only permanent. I've also been known to attack out of nowhere for over 100 points of trample damage with my [Hazezon Tamar](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazezon+Tamar) deck.
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed"><img alt="" src="https://i.ormos.uk/49/96/4996b657b30ecacff0c75dce95da832a1220d13fdd57272918be747c553f7fdd.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enchanted+Evening"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Enchanted+Evening"></a></div></div></td></tr></tbody></table>
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw148_rashadSMALL.jpg)
+![](https://i.ormos.uk/b4/2b/b42b1a037604a98bffb78f6709345c1fef4e33c86ee16631d56fc42207dbea2d.jpg)
 
 **Rashad:** Right [here](http://www.youtube.com/watch?v=399XR1cGZ8g).
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw148_tobySMALL.jpg)
+![](https://i.ormos.uk/87/d1/87d161a4e4cae4d2a5517204e706fe9a197f20e14db173bcf7954cc4028c41da.jpg)
 
 **Toby:** Who remembers those? I'll tell you about a couple great games, though:
 

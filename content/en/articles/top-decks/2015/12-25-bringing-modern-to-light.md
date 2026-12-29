@@ -73,7 +73,7 @@ deck_sources:
 
 One of the coolest parts of a new set's release is seeing what combos the new cards enable. Every time a set comes out, it shakes up Constructed—but I'm talking about more than that. I'm talking about specific interactions that weren't around before, because those have a very different feel than normal decks full of new cards. I'm not saying those aren't interesting too, because they are, but what really expands the borders of *Magic* are the unique combinations that become possible. Let's take a look at what *Battle for Zendikar* has to offer.
 
-![](http://media.wizards.com/2015/images/daily/KOR_RET.png)
+![](https://i.ormos.uk/dd/bc/ddbcea75a2055e486a9a2b97a2556dc951af556531d09e79536ce038263e1925.png)
 
 This one has a lot of people talking. When you combine these two cards, you get as many [Knight of the Reliquary](https://web.archive.org/web/20151225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary) activations as you have Plains and Forests in your deck (with extra Retreat triggers to boot, thanks to lands like [Windswept Heath](https://web.archive.org/web/20151225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windswept+Heath)), which looks a little something like this:
 
@@ -319,29 +319,29 @@ My first thought is to put [Bring to Light](https://web.archive.org/web/20151225
 
 Make no mistake, this is still a Gifts deck, but that synergizes perfectly with [Bring to Light](https://web.archive.org/web/20151225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bring+to+Light). Here are some common Gifts piles.
 
-![](http://media.wizards.com/2015/images/daily/Solar-Flare.png)
+![](https://i.ormos.uk/c8/84/c88469e3e6a90b7021e16720cfd3e74f17b0fd6be2367e6cda53565352d93822.png)
 
 The main combo in the deck is one I'm well-acquainted with: Cast [Gifts Ungiven](https://web.archive.org/web/20151225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven), select only [Unburial Rites](https://web.archive.org/web/20151225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unburial+Rites) and Elesh Norn (or [Iona, Shield of Emeria](https://web.archive.org/web/20151225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iona%2C+Shield+of+Emeria), if you are playing against a deck with more spells than creatures), and your opponent is forced to put both into your graveyard. Flash back [Unburial Rites](https://web.archive.org/web/20151225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unburial+Rites) and win the game with your expensive reanimation target.
 
-![](http://media.wizards.com/2015/images/daily/TD20150925_Gifts-Pile-Loam.png)
+![](https://i.ormos.uk/17/e1/17e11e6e523a248dee7800d5799720c77b24eae87a2d4519adfe08b7c9bc721f.png)
 
 Against opposing control decks or decks like Amulet Bloom or Red-Green Tron, you can get this disruption package. [Life from the Loam](https://web.archive.org/web/20151225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) lets you recur [Ghost Quarter](https://web.archive.org/web/20151225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter) (or [Tectonic Edge](https://web.archive.org/web/20151225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tectonic+Edge)) against a mana base full of nonbasics, and [Raven's Crime](https://web.archive.org/web/20151225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raven%27s+Crime) lets you discard excess lands to wipe your opponent's hand. Urbog allows you to cast [Raven's Crime](https://web.archive.org/web/20151225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raven%27s+Crime) off of any land, even fetch lands, though you can certainly swap that one out if you have enough black. [Lingering Souls](https://web.archive.org/web/20151225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) also commonly goes in this pile, as the flashback lets it generate value no matter where it lands.
 
-![](http://media.wizards.com/2015/images/daily/TD20150925_Gifts-Pile-Kill-Spells.png)
+![](https://i.ormos.uk/85/b6/85b632b4d47252c1998fd2a2b93ffb576c626485ef7d1728e7a5aac269242b54.png)
 
 Sometimes you just need to kill a creature, and getting four removal spells means you are guaranteed at least two of them. [Damnation](https://web.archive.org/web/20151225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation) and [Engineered Explosives](https://web.archive.org/web/20151225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Explosives) can also slot in here, as well as [Inquisition of Kozilek](https://web.archive.org/web/20151225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek) or [Thoughtseize](https://web.archive.org/web/20151225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) if the opponent still has a bunch of cards in hand.
 
-![](http://media.wizards.com/2015/images/daily/Snap-Eternal.png)
+![](https://i.ormos.uk/c8/9a/c89a07b7c08893cf548be6715b7683dcd151eeb000c1256c67b20d8f621f45b5.png)
 
 These two are the cards you get if you absolutely need something specific. By getting Snapcaster and Witness, you have access to any spell you put into the pile, or any spell you've used previously this game. Having effects like this in a Gifts deck is extremely powerful.
 
-![](http://media.wizards.com/2015/images/daily/TD20150925_Gifts-Pile-Gotcha.png)
+![](https://i.ormos.uk/1a/45/1a454a2d9f6b1018d59cf2849efc434b84046bd2c961b58a72befbcca329158a.png)
 
 It turns out that [Unburial Rites](https://web.archive.org/web/20151225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unburial+Rites) is a castable card, and you can just get it plus a bunch of high-quality creatures and run your opponent over. I like getting these game-ending threats, especially in the face of removal, because Rites, [Thragtusk](https://web.archive.org/web/20151225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk), and Archmage are extremely resilient.
 
 Remember that in any of these piles you can swap one or two cards depending on the situation, and figuring out what you want is a huge part of this deck. Now, let's take a look at what our new addition brings.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Bring-to-Light.jpg)
+![](https://i.ormos.uk/d2/c2/d2c2a9685015a942fff271c238324c136a6ac849c5abcf8a4c4c2ded8c295ea5.jpg)
 
 [Bring to Light](https://web.archive.org/web/20151225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bring+to+Light) | Art by [Jonas De Ro](https://web.archive.org/web/20151225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Jonas+De+Ro%22%5D)
 

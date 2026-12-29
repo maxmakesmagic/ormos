@@ -69,7 +69,7 @@ For the *Oath of the Gatewatch* prelease, players will reacquaint themselves wit
 
 I talked to two qualified teams, and a certain celebrity team, and found out about them and their experiences, and just what the heck they're expecting in this upcoming *Oath of the Gatewatch* Two-Headed Giant Sealed World Premiere.
 
-![](http://media.wizards.com/2016/events/gpoak16/gpoak16_2hg_laughlin-knorr.jpg)  
+![](https://i.ormos.uk/6b/62/6b624c8a8bb5f436f0e2666966856ada21829c5e06a5b04153b516fa17d39d01.jpg)\
 *Jackson Knorr and Pierson Laughlin*
 
 First up was the team of Jackson Knorr and Pierson Laughlin. They came to compete in the main event, but when they got in on Friday and saw that a Two-Headed Giant tournament was starting in a half-hour, they changed their Friday plans and suited up.
@@ -88,7 +88,7 @@ Finishing up, I asked what their strategy would be when they face Luis Scott-Var
 
 These two are ready. Not just for later today, but they'll also have a leg up for the *Oath of the Gatewatch* Prerelease this Friday.
 
-![](http://media.wizards.com/2016/events/gpoak16/gpoak16_2hg_brown-selski.jpg)  
+![](https://i.ormos.uk/09/29/0929880e4f0d26447c8ae415db7cabe30c69b78d21a4aff83a9934b577bff849.jpg)\
 *Grant Brown and Ben Selski*
 
 The next team I caught up with, in between rounds of the main event, was Grant Brown and Ben Selski, from right here in California. Though this is the first time they've played Two-Headed Giant, they've been drafting together for a long time.
@@ -113,7 +113,7 @@ They had some advice for others this weekend and beyond for Two-Headed Giant. Br
 
 When I asked if they were excited to play with *Oath of the Gatewatch*, Brown almost cut me off exclaiming, “Definitely!”
 
-![](http://media.wizards.com/2016/events/gpoak16/gpoak16_2hg_cheon-lsv-1.jpg)  
+![](https://i.ormos.uk/34/a0/34a08d6c8e551fb8cb7d03b6a9739fa87506ecd046146127433ef82fae774052.jpg)\
 *Paul Cheon and Luis Scott-Vargas*
 
 The last team I talked to was the marquee team of the event, Pro Tour Hall of Fame member Luis Scott-Vargas and streamer extraordinaire Paul Cheon. (You know they're friends in real life, too.) Though Paul's competing in the main event and LSV is in the coverage booth, they are both ready for the World Premiere tournament.
@@ -138,5 +138,5 @@ The World Premiere *Oath of the Gatewatch* Two-Headed Giant Sealed will start to
 
 Remember the tips. Work as a team, looking for synergies, and don't argue; Don't break the oath.
 
-![](http://media.wizards.com/2016/events/gpoak16/gpoak16_2hg_cheon-lsv-2.jpg)  
+![](https://i.ormos.uk/5a/7a/5a7a918736875736dffef72bc38c69ba1007c53f6a0cf79d268640ff0130365e.jpg)\
 *Paul Cheon and Luis Scott-Vargas*

@@ -58,7 +58,7 @@ Turtenwald stated that Standard is the format that matters the most since it wil
 
 Despite their focus, both players posted average results at the Standard portion, winning only two out of their four matches on Friday. Regardless, it was sufficient to grant them their very first Top 4 appearance at the World Championship, where they will now face off for two Pro Points, a spot in the finals, and a shot at becoming the 2015 World Champion!
 
-![](http://media.wizards.com/2015/events/2015wc/sf_rietzl_turtenwald.jpg)  
+![](https://i.ormos.uk/c3/b0/c3b08b170506907a7996daef620d10e6f8ffe8271138032a3eb9f463c0cf468e.jpg)\
 *Would this match go to Paul Rietzl's Hangarbaack Abzan, or Owen Turtenwald's Abzan Control?*
 
 **The Decks**
@@ -83,7 +83,7 @@ Dropping to 14 by casting two copies of [Thoughtseize](https://web.archive.org/w
 
 [Anafenza, the Foremost](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost) was Rietzl's expected turn three play, but it was immediately dispatched with [Murderous Cut](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut). A morph was Turtenwald's follow up, while Nissa went in for her second hit.
 
-![](http://media.wizards.com/2015/events/2015wc/sf_rietzl.jpg)  
+![](https://i.ormos.uk/78/4c/784cf245f264cb496f167689e80811139f0be385483184df25c63adb70893a8b.jpg)\
 *Rietzl has plenty of experience. Would it be enough?*
 
 Rietzl fell to 14, casting [Abzan Charm](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) in the hopes of drawing into some gas. A second [Anafenza, the Foremost](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost) appeared, prompting Turtenwald to unmorph [Den Protector](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) to reuse [Murderous Cut](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut).
@@ -100,7 +100,7 @@ Rietzl ditched double [Dromoka's Command](https://web.archive.org/web/2015083100
 
 Both players spent their first two turns fixing their Abzan mana base in the second game, ensuring that they had all three colors from then on. Turtenwald's first play of [Nissa, Vastwood Seer](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Vastwood+Seer) netted him an additional Forest, while Rietzl drew two with [Abzan Charm](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm).
 
-![](http://media.wizards.com/2015/events/2015wc/sf_turtenwald.jpg)  
+![](https://i.ormos.uk/15/29/15294a2b53cb137bd00324b0a2c0a2f9fe6ea4a89fef311a0596c0aa8085ea81.jpg)\
 *Turtenwald has been seeking a win at the top for so long. Would it come today?*
 
 Rietzl's [Siege Rhino](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) was quickly exiled by Turtenwald's [Abzan Charm](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm), and he rebuilt his board with [Fleecemane Lion](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) and a 1/1 [Hangarback Walker](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker). Rietzl kept up the pressure, using [Self-Inflicted Wound](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Self-Inflicted+Wound) and [Hero's Downfall](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) to kill Nissa and [Siege Rhino](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino). This forced Turtenwald to cast [Languish](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish), relieving himself of some pressure but granting Rietzl a pair of Thopter tokens in the process.
@@ -115,7 +115,7 @@ Turtenwald chose to play in the third game, not wanting to fall behind. Rietzl t
 
 Rietzl's [Fleecemane Lion](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) appeared right on time, as did Turtenwald's [Courser of Kruphix](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) and [Siege Rhino](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino). A pair [Hero's Downfall](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) cleared the path for [Fleecemane Lion](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) to connect twice, reducing Turtenwald to 14. Since Rietzl was about to arrive at his fifth land, Turtenwald decided to cast [Hero's Downfall](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) to avoid the possibility of an indestructible, untargetable lion.
 
-![](http://media.wizards.com/2015/events/2015wc/sf_rietzl2.jpg)  
+![](https://i.ormos.uk/0a/5a/0a5addcbc00607d4b3c9ac9277b9ebcd032e72c278b8df6ddee6172641bab86d.jpg)\
 *Rietzl evaluates his options.*
 
 Solemn, Solemn Visitor was the replacement, and Rietzl opted to create a Vampire token to face off against Turtenwald's pair of morphs. The duo of facedown [Den Protector](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector)s signified that Turtenwald would not be running out of gas any time soon.
@@ -138,7 +138,7 @@ With Rietzl's back against the wall, the only away he could turn it around was t
 
 Unfortunately, he was forced to mulligan again. In the midst of the tension and due to the fact that it was a relatively new rule, Rietzl forgot to scry. Thankfully, that didn't punish him at all because he wanted the top card of his deck anyway, as evidenced by a turn one [Temple of Silence](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Silence).
 
-![](http://media.wizards.com/2015/events/2015wc/sf_turtenwald2.jpg)  
+![](https://i.ormos.uk/05/f7/05f76fcaa930b8fbc657c011bd22c7ee1daf77249ff95f6e5dde16a10bf33cb9.jpg)\
 *Turtenwald stays focused.*
 
 Rietzl's first [Fleecemane Lion](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) met with [Bile Blight](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight), but his second one was able to attack past Turtenwald's [Nissa, Vastwood Seer](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Vastwood+Seer).
@@ -155,7 +155,7 @@ Failing to draw [Hero's Downfall](https://web.archive.org/web/20150831000000/htt
 
 Rietzl tried to threaten both Turtenwald's Planeswalkers with a raided [Wingmate Roc](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc) and piled on three +1/+1 counters on one of them to create a 6/7 Bird tokens. However, Turtenwald was ready with [Valorous Stance](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valorous+Stance) and [Hero's Downfall](https://web.archive.org/web/20150831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) to convince Rietzl to extend his hand.
 
-![](http://media.wizards.com/2015/events/2015wc/sf2_handshake.jpg)  
+![](https://i.ormos.uk/01/45/0145bf52c8d0f4894dff6696109b9fe5fbe7a571ded9e476f761082d0f016c19.jpg)\
 *"Good luck in the finals, buddy," said Rietzl.*
 
  

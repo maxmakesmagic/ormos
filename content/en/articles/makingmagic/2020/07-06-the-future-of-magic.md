@@ -130,9 +130,9 @@ Double-faced cards come with even more baggage than new frames, so it's not some
 
 # Punch-Out Technology
 
-![](https://media.wizards.com/2020/images/daily/AKH_counters.png)
+![](https://i.ormos.uk/8d/66/8d66bb6a1c2101c16993cfcc33b69dde121ff61d669716002e5249783050efeb.png)
 
-![](https://media.wizards.com/2020/images/daily/3me4gK9Z89.png)
+![](https://i.ormos.uk/68/84/6884d21e77692ac974ceb10f1ad275a432dff2cc0d516ce411700a6887d1cd95.png)
 
 Another area that shows a lot of promise is punch-out cards. First seen in *Amonkhet* block, these are cards, the same size as normal *Magic* cards, that have elements you can punch out of them and use as gameplay components. Like new frames and double-faced cards, the design potential for punch-out technology is pretty huge. As we're printing them, they have a lot of flexibility in what they can represent, how big they can be, and what can be written on them. One of the biggest restrictions on new design space is the limitation of the audience to follow what's going on. If things provide too many memory issues, we can't print it. Punch-out technology helps with this because it gives the players tools to help them remember. It also has potential to provide a lot of flavor. Finally, it fits inside a booster pack, meaning we can ensure that players get their hands on them.
 

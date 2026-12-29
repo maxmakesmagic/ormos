@@ -92,7 +92,7 @@ render_recovery:
 ---
 One more weekend. Just one more weekend until we get to see the greatest **Magic** players in the world put the cards from *Gatecrash* through their paces at the highest level of competition. Somewhere in the neighborhood of four hundred players are heading to Montreal for [Pro Tour *Gatecrash*](https://web.archive.org/web/20130208000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/gatecrash13) for six rounds of drafting with the new set and ten rounds of the brand-new Standard format. It seems pretty likely that if you are reading this column you will be watching the live coverage at home. 
 
-[![](http://media.wizards.com/images/magic/daily/twtw/twtw233_protour.jpg)](https://web.archive.org/web/20130208000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/gatecrash13#viewer)
+[![](https://i.ormos.uk/31/c4/31c4348d52d258f7a199acdaae92e68204930cbf49285b33a615e89586ec0c2d.jpg)](https://web.archive.org/web/20130208000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/gatecrash13#viewer)
 
 That also means it is time for the [Fantasy Pro Tour](/en/articles/arcana/2013/01-30-fantasy-pro-tour-gatecrash) on [Facebook](http://apps.facebook.com/magicfantasyprotour/). You get to pick cards in ten different categories. Once the top Standard decks from the Pro Tour are in, you will be awarded points for each time your cards appear in one of those lists. For this event, I decided to get together with my fellow Pro Tour *Gatecrash* video commentators and do a rotisserie version of the Fantasy Draft. I randomly drew draft positions for [myself](https://web.archive.org/web/20130208000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Brian%20David-Marshall), [Rich Hagon](https://web.archive.org/web/20130208000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Hagon), [Marshall Sutcliffe](https://web.archive.org/web/20130208000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Marshall%20Sutcliffe), [Zac Hill](https://web.archive.org/web/20130208000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Zac%20Hill), [Rashad Miller](https://web.archive.org/web/20130208000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Rashad%20Miller), and [Tim Willoughby](https://web.archive.org/web/20130208000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Tim%20Willoughby) (who is subbing in for the absent Sheldon Menery for this event) and kicked off our draft with Rashad picking first in the small creature category. 
 
@@ -360,10 +360,10 @@ The steal here is clearly Rich, with the player who is on the verge of winning h
 
 Just one more weekend and then we will see which *Gatecrash* cards carry which Pro Tour hopefuls across the finish line. Make sure to [tune in and watch with us](https://web.archive.org/web/20130208000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/gatecrash13#viewer) but don't forget to submit your Fantasy Pro Tour lineup in the meanwhile. 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_PTPre_GTC_ArticleFooter_TopLeft.jpg)[![](http://media.wizards.com/images/magic/daily/footers/EN_PTPre_GTC_ArticleFooter_Button01_Static.jpg)](https://web.archive.org/web/20130208000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/gatecrash13)
+![](https://i.ormos.uk/ea/cb/eacb654e76073237431714fe6b58b37145814a146262b1f986dd01ea56af3e23.jpg)[![](https://i.ormos.uk/9d/64/9d6449f9fa0b6d37b600b30f6f499b445e9ef67b2a23e7cee86cf501529b0abc.jpg)](https://web.archive.org/web/20130208000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/gatecrash13)
 
-![](http://media.wizards.com/images/magic/daily/footers/PTPre_GTC_ArticleFooter_Middle.jpg)
+![](https://i.ormos.uk/69/62/696213ba13874751e2994ddb112f8dbd067f83d1447cbe87212e44dea10d0f3c.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/PTPre_GTC_ArticleFooter_Right.jpg)
+![](https://i.ormos.uk/f2/53/f253cfa97eab327a47a796bc75a1195baee7be5b5aaa9948f31b72d5e578afbc.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/EN_PTPre_GTC_ArticleFooter_Button02_Static.jpg)](https://apps.facebook.com/magicfantasyprotour/)
+[![](https://i.ormos.uk/ac/b4/acb4c9bdb10e2a81581655fb6e3d482f14b02cf9ace40c5e53bcdfda20dea355.jpg)](https://apps.facebook.com/magicfantasyprotour/)

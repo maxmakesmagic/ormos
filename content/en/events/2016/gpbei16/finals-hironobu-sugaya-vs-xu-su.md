@@ -68,7 +68,7 @@ Thanks to Sugaya's enchantment, neither player wanted to trade away their creatu
 
 Xu matched Sugaya's attack with his own and evened the life totals at 6 a piece. He then cast [Heir of Falkenrath](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heir+of+Falkenrath) and a second [Ghoulcaller's Accomplice](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghoulcaller%27s+Accomplice).
 
-![](http://media.wizards.com/2016/events/gpbei16/gpBeijing16_FinalsFMXu.jpg)
+![](https://i.ormos.uk/ad/41/ad41a3a560c1ebf74a35ad54efd501d717be2ba0bab1237a3b464519ef168b09.jpg)
 
 Sugaya continued his aggression, swinging in with his creatures on the following turn. Not wanting to lose a creature, Xu opted not to block Sugaya's [Ember-Eye Wolf](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember-Eye+Wolf) which gave Sugaya the opportunity to cast [Rush of Adrenaline](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rush+of+Adrenaline) dealing lethal and taking the first game.
 
@@ -78,7 +78,7 @@ Sugaya had another quick start for the second game: [Sanguinary Mage](https://we
 
 With two copies in his deck, Sugaya was bound to draw a [Stensia Masquerade](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stensia+Masquerade). Sugaya played it on his next turn and followed it up with a [Voldaren Duelist](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voldaren+Duelist). The vampire took a bite out of Xu's life total and dropped him to 9, but Xu looked to stabilize with a [Murderous Compulsion](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Compulsion).
 
-![](http://media.wizards.com/2016/events/gpbei16/gpBeijing16_FinalsFMSugaya3.jpg)
+![](https://i.ormos.uk/34/94/3494fbc910c562008323a3144b9983605dfeb25a147d4b5b99ff804037bb3852.jpg)
 
 This gave Xu the opportunity to be on the aggressive; Xu attacked with all of his creatures and dropped Sugaya down to 6.
 
@@ -86,6 +86,6 @@ When Sugaya looked for a lethal attack on his turn, Xu cast [Tenacity](https://w
 
 On the following turn, all Xu could muster up was [Accursed Witch](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accursed+Witch). With no opposition to his Vampires, Sugaya took the trophy!
 
-![](http://media.wizards.com/2016/events/gpbei16/gpBeijing16_FinalsFMSugaya2.jpg)
+![](https://i.ormos.uk/c0/19/c0192fa76eddadfbb02d752567cb65b592b2f8706e9997a60d67a9be2c8d6cdf.jpg)
 
 **Hironobu Sugaya defeats Xu Su 2-0 to become the Champion of Grand Prix Beijing 2016**

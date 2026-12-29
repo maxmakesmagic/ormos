@@ -106,7 +106,7 @@ render_recovery:
 ---
 Mana costs are one of the more interesting, nuanced parts of **Magic** and, in my opinion, one of the most difficult parts of both design and development. The problem is that there aren't really great goalposts for what exactly one mana is worth, and even if there were, they wouldn't be that useful. Making a 1/1 with a small upside generally costs a white or green mana. Drawing a card generally costs one blue mana. Dealing 2 damage generally costs one red mana. Forcing an opponent to discard a card generally costs one black mana. If we were playing the one-mana game, things would be easy, but costs tend to get more complicated when you begin to scale cards up. 
 
-![](http://media.wizards.com/images/magic/daily/ld/ld246_onemana.jpg) 
+![](https://i.ormos.uk/53/49/534952c30193b8aa3addfdc5bfcd7123e2bef1674cec3f23486e25a39054e6bb.jpg)
 
   
 
@@ -130,7 +130,7 @@ One of the fascinating parts of working on **Magic** is that the resource system
 
 With all of that out of the way, I want to talk about split cards and what they have to do with this equation. Split cards, when they were originally developed, took these rules into account, and tended to charge about half of one mana more than you would generally expect to pay or ding the card in another way. Looking at an old split card, Assault & Battery, Batteryis one mana more than you would generally pay for a 3/3 token, and Assault, being a sorcery-speed Shock, was generally worse than other options at the time. If you were playing a red-green deck, however, you were more than happy to include the card in your deck, because of the versatility it provided. In no other split card from the original batch is this more evident than Fire & Ice, where both halves are not quite good enough for a tournament-caliber card, but it has seen a huge amount of tournament play because of how amazingly versatile it is, sometimes slowing an opponent down on turn two or delaying an attacker and replacing itself, sometimes killing a creature. 
 
-![](http://media.wizards.com/images/magic/daily/ld/ld246_assault.jpg) 
+![](https://i.ormos.uk/c3/59/c359f248bcee2b41830efefff3bff1af4803741a5545a872920616b7f01ab7ed.jpg)
 
   
 
@@ -155,7 +155,7 @@ Turn & Burn goes a very different direction, and instead of attempting to just h
 
 I hope the selection of fuse cards we came up with accomplishes the goals we had when we set out to make them—fun and versatile cards that would make for more interesting games of **Magic**. I know that in my playing, I have had a lot of fun attempting to get two-for-ones out of Turn & Burn, and bouncing my own creature with Far & Away for good effect, while also appreciating the times when using a Wear by itself was worth more than holding out hope my opponent would cast an enchantment to Tear. I believe it is precisely these kinds of decisions that keep **Magic** interesting, and I hope we can bring more of them to you in the future. 
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_Top.jpg) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_leftOfButton.jpg) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_Button_Static.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_RightOfButton.jpg) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_Bottom_Static.jpg)](https://web.archive.org/web/20140425110727/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo) 
+![](https://i.ormos.uk/78/1c/781c219798c08c119b3aaf4b9fca5b84a3d7abf7fd455b68b4dde4da001ae6f3.jpg) ![](https://i.ormos.uk/d1/ce/d1ce7ee13ef3bd9a437833c34347fa91539220743ecee526abcf01b480efcc7b.jpg) [![](https://i.ormos.uk/d6/bb/d6bb76c3b333a6699d01ee837cc1b84e06ead8f954c0ca40bfaa1e38ace8872c.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](https://i.ormos.uk/ee/ef/eeef61bf1067dec30d237aef269a3db3f5f678160d6031b6835c82070a0c4bf9.jpg) [![](https://i.ormos.uk/9b/9a/9b9af3329b10bced27fe25cb511972f0136f04290fb44a941ffcd3562c34d622.jpg)](https://web.archive.org/web/20140425110727/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo)
 
   
   
@@ -163,7 +163,7 @@ I hope the selection of fuse cards we came up with accomplishes the goals we had
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/rakdos_02.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/de/fe/defe04bd8e7e7ef679f9c8ba5ee5a83dde5750363ead09f9d8232939746190d7.jpg)
 
  
 

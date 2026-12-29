@@ -107,7 +107,7 @@ In a non-guild-based set, you can choose essentially any color pair available as
 
 First-pick Wojek Halberdiers? Shambleshark? These kinds of cards guide us down some pretty specific paths. It's not that you are stuck in that guild; you can still change, but that often means not playing your first few picks. That's far from a disaster, but this restraint conditions how we proceed from the very early stages of the draft. We are highly rewarded for being in a guild and taking cards from that guild—especially the gold cards. 
 
-![](http://media.wizards.com/images/magic/daily/li/li241_blindobedience.jpg) 
+![](https://i.ormos.uk/16/f2/16f2c2747ffe2a7356ac5103b6ee56340b0b4565da4830dbf5577cc1b1ff4e16.jpg)
 
 Blind Obedience | Art by [Seb Mckinnon](https://web.archive.org/web/20130403000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22seb%20mckinnon%22])
 
@@ -123,7 +123,7 @@ Let's take a look at the creatures that have extort first.
 
 If you break it down, there are [eight](https://web.archive.org/web/20130403000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&set=+[%22Gatecrash%22]&text=+[extort]&type=+[%22Creature%22]&rarity=+![R]+![M]) non-rare cards with extort in the set. Let's start with the best of the best. 
 
-![](http://media.wizards.com/images/magic/daily/li/li241_creatures.jpg) 
+![](https://i.ormos.uk/7e/4e/7e4eee833e33a5b74586523318874aa694c8c2e03fefb0ef0c783ea90484a82e.jpg)
 
   
 
@@ -269,7 +269,7 @@ Undercity Informer is quite good as a 2/3 for three mana. It also can act as an 
   
   
 
-![](http://media.wizards.com/images/magic/daily/li/li241_grislyspectacle.jpg) 
+![](https://i.ormos.uk/da/89/da89a8fef2f8e477212b29474e8f8f98da2a1aa1c478d4442493891981ba84fe.jpg)
 
 Grisly Spectacle | Art by [Zoltan Boros](https://web.archive.org/web/20130403000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22zoltan%20boros%22])
 
@@ -346,7 +346,7 @@ These two removal spells work pretty well together, and we will usually run them
 
 ### Taxation
 
-![](http://media.wizards.com/images/magic/daily/li/li241_greed.jpg)
+![](https://i.ormos.uk/35/be/35be0045eaa51dce3e0dbc5307cab5faf3f7d5218be2640d93efbb4c7868565b.jpg)
 
 I'm not able to cover all the cards in Orzhov, as I want to get to some general strategy tips for playing the deck.
 
@@ -368,9 +368,9 @@ I hope this is a helpful starting point on how to approach collecting your first
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_FNM_Top.jpg) 
+![](https://i.ormos.uk/34/73/347328f66bffbdde1fe683201f4a65da6e30303a4b7bf473827e196b3f6d296e.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20130403000000/http://staging.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo) [![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20130403000000/http://staging.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/gatecrash/cig) 
+[![](https://i.ormos.uk/64/40/6440694adb8ea0012bb1ec3193d43d43dfaafee8d41ea0b7a14f2563c4638912.jpg)](https://web.archive.org/web/20130403000000/http://staging.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo) [![](https://i.ormos.uk/ca/3a/ca3a38cfcd067c0c81d2c94852517ce6ef6b833d1fe0abe32a41e9e5e08eb14f.jpg)](https://web.archive.org/web/20130403000000/http://staging.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/gatecrash/cig)
 
   
   
@@ -379,7 +379,7 @@ I hope this is a helpful starting point on how to approach collecting your first
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
 
  
 

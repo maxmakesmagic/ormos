@@ -54,18 +54,18 @@ render_recovery: []
 ---
 *Khans of Tarkir* brought us one of the most acclaimed Standard formats in recent memory. In a quest to better understand what mattered and why in this Standard environment, I sat down with some talented planeswalkers and asked, "What card defines the current Standard format?" 
 
-![](http://media.wizards.com/2014/events/gpden15/stark.jpg)
+![](https://i.ormos.uk/81/86/8186317a603fd38048fc0c723b609b4bc828df2e5a546e93d61ba35cf13fcf57.jpg)
 
  ***Ben Stark:** "[Siege Rhino](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) is probably the most powerful card in Standard. Cards like [Dig Through Time](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) and [Treasure Cruise](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) are better in formats like Modern, but [Siege Rhino](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino)'s power adjusted for its casting cost is unmatched in Standard."* 
 
-![](http://media.wizards.com/2014/events/gpden15/mackl.jpg)
+![](https://i.ormos.uk/5a/be/5abecfd07daec3a59a1c07d66a194ab472689adb68023aa4a5d13a3019508426.jpg)
 
  ***Valentin Mackl:** "[Temple of Malady](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Malady) is played in a huge portion of the tier one decks. The card fixes mana exactly how we need it to with cards like Sadisi, Brood Tyrant and [Siege Rhino](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) defining the third or fourth turn of most competitive games. The format would likely be very different if it weren't for [Temple of Malady](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Malady)."* 
 
   
   
 
-![](http://media.wizards.com/2014/events/gpden15/sutcliffe.JPG)
+![](https://i.ormos.uk/f2/ef/f2eff728bea808675fd4606b247d9bc9e7d7dd8a8bad37fe91c200c5060efbb7.jpg)
 
  ***Marshall Sutcliffe:** "[Siege Rhino](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino)! A player is doing themselves a huge disservice when they make a deck choice without taking [Siege Rhino](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) into consideration. It might be the actual best card in the format, and it's so good against so many decks that the ability to beat a turn three or four [Siege Rhino](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) can be a litmus test for whether or not a deck is playable in this format."* 
 
@@ -76,7 +76,7 @@ render_recovery: []
   
   
 
-![](http://media.wizards.com/2014/events/gpden15/pardee.JPG)
+![](https://i.ormos.uk/7f/38/7f38863b7892e10941b409a17b42d9549500047651f93905c4f820bc55b35f46.jpg)
 
  ***Sam Pardee:** "[Siege Rhino](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino). You're either playing [Siege Rhino](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) or you have a very good plan to beat it."* 
 

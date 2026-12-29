@@ -61,7 +61,7 @@ archive_source:
   sha256: 5aa95e349fad7f80463f33ca5ff64550eb756b5fd000a76cbd5153707ef0cb57
 render_recovery: []
 ---
-![](https://media.wizards.com/2018/images/daily/GDS3_Wilson.png)
+![](https://i.ormos.uk/f0/e0/f0e0a1f60c706f68a9abe4ba886ad69421c3af4b07f85615d1934db80f1440f5.png)
 
 ## Trial 2
 
@@ -71,23 +71,23 @@ Scored 75/75
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800515_Fleischer.png)
+![](https://i.ormos.uk/b9/2f/b92f00e2f5d2db62f538db49c9064a6fa261bdb439f416b219c13cc3ba5197bf.png)
 
 Guest judge Ethan Fleischer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 
@@ -278,23 +278,23 @@ You have numerous designs that show me glimpses of a truly great designer. You h
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800517_Janson.png)
+![](https://i.ormos.uk/8a/50/8a50e56d4f041b8157244a457b9f2a0d95728c72f796020cefa51c5760f78164.png)
 
 Guest judge Alexis Janson
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 
@@ -472,23 +472,23 @@ Scott, you stumbled a bit this week, but I can see lots of exciting raw ideas. F
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800522_Forsythe.png)
+![](https://i.ormos.uk/e0/b6/e0b6d488d5b0318a06f43fa3824d616043ea5e2fb5b747cd946d941d0ea21175.png)
 
 Guest judge Aaron Forsythe
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 
@@ -674,23 +674,23 @@ Scott, I see a lot of promise in you, but I also know that you sometimes get led
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800523_Robins.png)
+![](https://i.ormos.uk/9b/a7/9ba7e5fa1a8ce50065d59a8ad01ded844159f887df1fb0d2045d042ea7314ef2.png)
 
 Guest judge Jules Robins
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 
@@ -866,23 +866,23 @@ Scott, I feel of all the candidates, you've been playing it the safest. You made
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800528_Helland.png)
+![](https://i.ormos.uk/a6/36/a636862046d712aca83d30534e3c0c0c4e16a8f91b0f7417a75547cce7446e55.png)
 
 Guest judge Jenna Helland
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 
@@ -905,7 +905,7 @@ With this challenge, my goal was to innovate and explore new design territory. I
 
 **Palace Sanctuary** (uncommon)  
  3W  
-![Stairs](https://media.wizards.com/2018/images/daily/K_Stairs.jpg)  
+![Stairs](https://i.ormos.uk/9d/e4/9de4f2489ff6be0cfd902fe665650fb1c93b9465b36df262f190b33745f17563.jpg)\
  Enchantment  
  Beast, Bird, and Plant creatures you control get +2/+2.  
 *All things grow rich inside the palace, especially the inhabitants of its courtyard.*
@@ -922,7 +922,7 @@ The art is a great match for the card effect. The card effect though is a bit qu
 
 **Wizened Arbiter** (rare)  
  WW  
-![Hammer](https://media.wizards.com/2018/images/daily/B_Hammer.jpg)  
+![Hammer](https://i.ormos.uk/d9/45/d945151ac643b23242a9e39b02ed73ed5af4637d5fcb72b5fcda0c611d7d4c1d.jpg)\
  Creature — Human Soldier Wizard  
  2/1  
  When Wizened Arbiter enters the battlefield, you may reveal a white card you own from outside the game. If you do, exchange that card with a card in your hand.  
@@ -944,7 +944,7 @@ The art isn't a slam dunk, but I think it captures the card well enough. As Erik
 
 **Riverborn Transmogrifier** (common)  
  2U  
-![Snakes](https://media.wizards.com/2018/images/daily/A_Snakes.jpg)  
+![Snakes](https://i.ormos.uk/b2/7f/b27fd81d749029ea2d5c70354e1d82b75d94ba5d3fa7524a1bebbe54c810e13f.jpg)\
  Creature — Lizard Wizard  
  2/2  
  When Riverborn Transmogrifier enters the battlefield, return another target creature to its owner's hand. That creature's controller creates a 1/1 blue Turtle creature token.  
@@ -964,7 +964,7 @@ The art seems like a good match. If the creature is transmogrifying the creature
 
 **Wisps Between Worlds** (mythic rare)  
  U  
-![Wisps](https://media.wizards.com/2018/images/daily/L_Wisps.jpg)  
+![Wisps](https://i.ormos.uk/55/1b/551b4df660ddd74b26063342b373dcb99e4868436a84e9ca65a06fa38fa7121b.jpg)\
  Enchantment  
  1U: Target player exiles the top card of their library.  
  3UU, Exile Wisps Between Worlds: Put target exiled permanent card onto the battlefield under your control.  
@@ -984,7 +984,7 @@ The art does a fine job of representing the Wizard casting the spell. I'm not su
 
 **Bloodrite Vassal** (common)  
  B  
-![Cauldron](https://media.wizards.com/2018/images/daily/E_Cauldron.jpg)  
+![Cauldron](https://i.ormos.uk/79/c2/79c238145fa56df5957577fa408237297d2421ec1fe1750e3b18efd9389805e1.jpg)\
  Creature — Human Cleric  
  1/1  
  1B: Bloodrite Vassal gets +3/+0 until end of turn. Activate this ability only once each turn. Sacrifice it at the beginning of the next end step.  
@@ -1002,7 +1002,7 @@ Another good art match-up. I agree with Melissa though that you didn't really me
 
 **Devourer of the Skies** (mythic rare)  
  5BB  
-![Teeth](https://media.wizards.com/2018/images/daily/D_Teeth.jpg)  
+![Teeth](https://i.ormos.uk/37/0a/370a0ab1db01a66a4c2c67a927356f10516ba3ed58875df72c9bbb9b54a45fbc.jpg)\
  Creature — Wurm  
  3/3  
  If a creature with flying that an opponent controls is attacking, you may cast Devourer of the Skies for 3BB and as though it had flash.  
@@ -1022,7 +1022,7 @@ The art does a great job of capturing the card effect. I like the overall effect
 
 **Hellfire Blessing** (rare)  
  RRR  
-![Huge](https://media.wizards.com/2018/images/daily/F_Huge.jpg)  
+![Huge](https://i.ormos.uk/45/30/4530381ffe0380432ad916a00d05c4c4156961dbfc4481e3f310c66ba1b737fa.jpg)\
  Sorcery  
  Hellfire Blessing deals 10 damage to you.  
  Whenever you cast a red instant or sorcery spell, if Hellfire Blessing is in your graveyard, create a 2/1 red Berserker creature token with haste.  
@@ -1045,7 +1045,7 @@ The art seems like a good match. I agree with Melissa that you basically made an
 
 **Shock Goblin** (uncommon)  
  3RR  
-![Leap](https://media.wizards.com/2018/images/daily/G_Leap.jpg)  
+![Leap](https://i.ormos.uk/bc/0e/bc0e9bcff3012f8c561a73d1fab651cf980077d743bcf4f993085b4d8507d829.jpg)\
  Creature — Goblin Warrior  
  4/2  
  Whenever Shock Goblin becomes blocked by a creature, it deals 2 damage to that creature.  
@@ -1064,7 +1064,7 @@ This art is more of a mismatch for me. The creature attacking could be a Goblin,
 
 **Blobification** (uncommon)  
  1G  
-![Blob](https://media.wizards.com/2018/images/daily/H_Blob.jpg)  
+![Blob](https://i.ormos.uk/e0/15/e0151f03c8648db82b2f936a4ce2d877d29e1fc1bfc6e20f7a0625cdd4df4491.jpg)\
  Enchantment — Aura  
  Enchant permanent you control  
  Enchanted permanent is a 3/3 Ooze creature in addition to its other types.  
@@ -1086,7 +1086,7 @@ The art hits the Ooze part of the spell but, as Jenna points out, none of the gr
 
 **Secret of the Vines** (common)  
  2G  
-![Mask](https://media.wizards.com/2018/images/daily/J_Mask.jpg)  
+![Mask](https://i.ormos.uk/b1/e0/b1e0e6a5c7d63021e6727c3d22c7eb2165e9c51532d3a4f1f82caaa6d89eb010.jpg)\
  Sorcery  
  Search your library for a basic land card or a Plant creature card with converted mana cost 2 or less and put that card onto the battlefield tapped. Then shuffle your library.  
 *Vines grow around ancient secrets, ready to share with those who seek them.*
@@ -1115,23 +1115,23 @@ Scott, this was another week where you squeaked by. You have so many great ideas
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800530_Nagle.png)
+![](https://i.ormos.uk/e6/3e/e63e7a649a77f5f161d041ad926b85a9fdfa45b58f5d443ff880a5e6cb24f2a1.png)
 
 Guest judge Ken Nagle
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 

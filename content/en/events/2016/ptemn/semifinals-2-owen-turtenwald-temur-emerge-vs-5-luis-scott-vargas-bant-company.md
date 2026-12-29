@@ -68,7 +68,7 @@ Before the game began, Scott-Vargas signed one of his pro player tokens and pass
 
 "I'm going to report you to social services for not playing Naya," Turtenwald joked as they shuffled. Scott-Vargas recently became a father and named his daughter "Naya", but he'd elected to play Bant Company this weekend. Turtenwald was playing a Temur Emerge that would dominate the late game if given the chance. Scott-Vargas would be aiming to attack early and keep Turtenwald on the back foot with his disruptive creatures.
 
-![](http://media.wizards.com/2016/events/ptemn/sf_PTEMN-20160806-552.jpg)  
+![](https://i.ormos.uk/83/e5/83e5c34152120f0b01e0e40ab601828b380951952f166fb84903089347891113.jpg)\
 *Owen Turtenwald was joking about calling Social Services everybody, settle down.*
 
 # The Games
@@ -89,7 +89,7 @@ Turtenwald looked over his options with a furrowed brow. In hand, Scott-Vargas h
 
 "I bet I could have done a better job of that turn," Scott-Vargas laughed as he drew his card for the turn, and then scooped them all up.
 
-![](http://media.wizards.com/2016/events/ptemn/sf_PTEMN-20160806-560.jpg)  
+![](https://i.ormos.uk/49/78/4978aba846211c6cbce084390afa3b9e8f47a3bcf1333b9511b2589400aa87e1.jpg)\
 *Luis Scott-Vargas can see the funny side of [Emrakul, the Promised End](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End).*
 
 Now armed with their sideboards, Scott-Vargas held the board early, playing more creatures as quickly as Turtenwald could remove them. When Turtenwald tried to make a [Corrupted Grafstone](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corrupted+Grafstone), Scott-Vargas was waiting with a [Spell Queller](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller). When he tried to summon a [Pilgrim's Eye](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pilgrim%27s+Eye), Scott-Vargas was there again with an [Ojutai's Command](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ojutai%27s+Command), returning his [Sylvan Advocate](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate) to play. Between that and a [Tireless Tracker](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker), Scott-Vargas soon had Turtenwald down to 6 life. When his next card couldn't save him, Turtenwald moved them on to Game 4.
@@ -114,7 +114,7 @@ Scott-Vargas sighed. He sacrificed a Clue token, and played a [Selfless Spirit](
 
 Turtenwald replayed his [Wretched Gryff](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wretched+Gryff), and a turn later he flashed [Elder Deep-Fiend](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Deep-Fiend) into play and cleared a path for him to take the match.
 
-![](http://media.wizards.com/2016/events/ptemn/sf_PTEMN-20160806-593.jpg)  
+![](https://i.ormos.uk/ff/be/ffbe965f8d24b9e124168de23dbb026b16dec3346e0d662555a121874350b413.jpg)\
 *Luis Scott-Vargas congratulates Owen Turtenwald on making the finals of Pro Tour* Eldritch Moon*.*
 
 **Owen Turtenwald defeats Luis Scott-Vargas 3–2 and advances to the Pro Tour finals.**

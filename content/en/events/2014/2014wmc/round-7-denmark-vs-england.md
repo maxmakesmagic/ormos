@@ -60,7 +60,7 @@ Things got worse from there for England, as they started off 0-2 before staging 
 
 That match was Team Sealed, while this was Unified Standard Constructed. Not exactly a perfect rematch, but close enough. And with both teams sitting at 4-2 heading into the final round of the day, the rematch would decide which squad would guarantee themselves a first or second seed in Day Two with a win and which team would be hoping they didn't fall beneath the cut.
 
-![](http://media.wizards.com/2014/events/2014WMC/r7_denmark_england.jpg)
+![](https://i.ormos.uk/bc/06/bc06379712c949f10fccd39b4b7392122ae2c24445aa3773dd7072a2c8a7fa40.jpg)
 
 *A win for either Denmark or England ensured Day Two advancement. A loss put their fates up to the tirebreakers.* 
 
@@ -80,7 +80,7 @@ What resulted instead was a trio of interactive match-ups, including Birch's Abz
 
 Giorgio went first and got off to a quick start. A [Seeker of the Way](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way) was followed by a [Hordeling Outburst](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst) that fed a [Butcher of the Horde](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+the+Horde) on the next turn to crash through the typical [Sylvan Caryatid](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid)-[Courser of Kruphix](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) opening. Next came a second [Hordeling Outburst](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst) to further load up the battlefield.
 
-![](http://media.wizards.com/2014/events/2014WMC/r7_england.jpg)
+![](https://i.ormos.uk/77/4f/774fa661ac97704c02de906870cd8ba9c82ce21aaf26c8ea564b3d1bb18073ab.jpg)
 
 *With England's rocky start earlier in the day, a win would prove all the more critical.* 
 
@@ -94,7 +94,7 @@ And Game 2 started off well for Birch. His [Thoughtseize](https://web.archive.or
 
 Giorgio called to his side [Chandra, Pyromaster](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Pyromaster), who picked off the Wayfinder and survived with one loyalty after tangling with the Rhino. Of course, the Rhino on the table was the least of his concerns after [Whip of Erebos](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos) hit the table for Lirch.
 
-![](http://media.wizards.com/2014/events/2014WMC/r7_denmark.jpg)
+![](https://i.ormos.uk/a2/16/a216a71cfd377fce7bc50c78f69a61779f9504f9218e54086b1ec33cd253a53e.jpg)
 
 *Denmark was fighting to keep their head above their water, their tournament life potentially on the line.* 
 

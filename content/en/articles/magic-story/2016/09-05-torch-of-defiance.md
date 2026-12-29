@@ -78,7 +78,7 @@ Home was an atrophied muscle. The path back to Kaladesh was covered over with ti
 
 Chandra stood in the center of a plaza of warm brick, reeling in surreal familiarity. Cardamom and incense, welded copper and gear grease, the musk of passing arborbacks, the tang of bandar fur. There were the familiar traces of aether in the air, fresh and open like sun-soaked linen, but with a prickle of action in it. It was the aether smell that told her, finally, that she was home—the raw potential that curled the clouds in the sky, surged in the hearts of airships, and coursed through the city in thick glass pipes.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_TmZXsddl4l.jpg)
+![](https://i.ormos.uk/65/f3/65f34b274f30ae37b4daf9e8ffa0e06fdcd2d1edee319775ec53e81fecf4afdc.jpg)
 
 Art by [Jonas De Ro](https://web.archive.org/web/20160905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jonas%20De%20Ro%22%5D)
 
@@ -102,7 +102,7 @@ As she climbed, the city spread out before her. Vehicles and people surged throu
 
 Chandra started, then scowled. Standing on the formerly unoccupied balcony next to her was Liliana, leaning her crossed arms on a rail and looking out over Ghirapur.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_oKBdeyIZ4r.jpg)
+![](https://i.ormos.uk/d5/d2/d5d2f92dece9392ee1524f5b64c5f5ae41147b348efb81bcc917df9a9bbddcf9.jpg)
 
 Art by [Jonas De Ro](https://web.archive.org/web/20160905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jonas%20De%20Ro%22%5D)
 
@@ -140,7 +140,7 @@ Chandra cocked an eyebrow. "I'm here to accomplish something."
 
 "We can still look for your precious renegade along the way. But look at you! You're not even enjoying the giant party going on down there. Besides. I think you and I, in this town? Could get ourselves into some deeply satisfying trouble."
 
-![](http://media.wizards.com/2016/images/daily/cardart_0D3bQJ4YgE.jpg)
+![](https://i.ormos.uk/21/75/217545d06dfd9c5cc1fefc02f2c640e1ab7888da068d17f955855b18bdde50c0.jpg)
 
 Art by [Mark Winters](https://web.archive.org/web/20160905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Mark%20Winters%22%5D)
 
@@ -224,7 +224,7 @@ They caught their breath, leaning on opposite walls. Shafts of daylight scraped 
 
 But Chandra was just looking at the mosaic on the wall beside her.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_SOvHMolH9X.jpg)
+![](https://i.ormos.uk/4d/d4/4dd4be120317a68c18bedd5ee06cbd27874db4972337547e6256edf7cbb0e659.jpg)
 
 Art by [Greg Opalinksi](https://web.archive.org/web/20160905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Greg+Opalinski%22%5d)
 
@@ -262,7 +262,7 @@ Chandra looked into the eyes of her father. She grasped the hem of the shawl, he
 
 Liliana smirked. "If Baral hated your family that much, we should find out if he's still around, just to be safe. And besides, if we ran into him, you could look *him* in the eye, instead of that portrait, and tell him what you think of him. You deserve that."
 
-![](http://media.wizards.com/2016/images/daily/story4r7_i4jKQfPkAO.jpg)
+![](https://i.ormos.uk/19/00/19008d642955b252f51a18d6d78848990724dd40124366e808b9de4cc147f65d.jpg)
 
 Art by [Cynthia Sheppard](https://web.archive.org/web/20160905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Cynthia%20Sheppard%22%5D)
 
@@ -282,7 +282,7 @@ Liliana's voice was a low whisper. "It's only right to pay back the pain he caus
 
 "It's only right," Chandra murmured, and her hair caught fire.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_8x2kqNGgiF.jpg)
+![](https://i.ormos.uk/15/66/1566f5cfaf48a37c07ec7d092a973e29befba1986ea225dfb6f0c58796c5d52d.jpg)
 
 Art by [Magali Villeneuve](https://web.archive.org/web/20160905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Magali%20Villeneuve%22%5D)
 
@@ -332,7 +332,7 @@ Liliana nodded, and they leaped. Their feet hit the pavement before the train ha
 
 "There. In the hood."
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_S2qwxrfLIE.jpg)
+![](https://i.ormos.uk/67/10/6710e9fdd55edbcc7eead2ee12e0025aeb8c2a6b91545cf66f0ad90fd91a39b7.jpg)
 
 Art by [Daarken](https://web.archive.org/web/20160905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5BDaarken%5D)
 
@@ -346,7 +346,7 @@ Either he didn't hear, or "Hey you!" was exactly what the Fair-disrupting renega
 
 Chandra and Liliana gave chase, catching up to him only once he stopped to accost an older woman.
 
-![](http://media.wizards.com/2016/images/daily/story4r7_UAa3hnW1NI.jpg)
+![](https://i.ormos.uk/11/9b/119bd6b0dfcfd420ec36d784cb6a9bf0965143b4ff98c89148e47261ed1f5e8c.jpg)
 
 Art by [Raymond Swanland](https://web.archive.org/web/20160905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Raymond+Swanland%22%5d)
 

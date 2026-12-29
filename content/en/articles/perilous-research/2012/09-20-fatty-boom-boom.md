@@ -210,7 +210,7 @@ Six mana, 10 points of trampling power, resistant to spot removal.
 
 Here's a win condition that I can get behind. The Titans and Wurmcoil Engine are rotating out of Standard and everyone has been asking what six-drops people will play. Armada Wurm has a lot of selling points. Armada Wurm isn't very forgiving to opposing players—an unanswered Armada Wurm ends the game in two swings. I'd happily play a 10/10 trampler for six mana in a lot of strategies, but I'd rather play Armada Wurm. This is one monstrous creature that's sure to see some competitive play and will undoubtedly become a Commander favorite and a must-have for Cubes.
 
-![](http://media.wizards.com/images/magic/daily/pr/pr213_cvjycuwdms.jpg) 
+![](https://i.ormos.uk/e0/94/e09484898a903d7d8568274ad4f1d425ab1577b070a22627e3b7bfa4ee816074.jpg)
 
 Armada Wurm | Art by [Volkan Baga](https://web.archive.org/web/20120920000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22volkan%20baga%22])
 
@@ -220,7 +220,7 @@ I've spent the last two weeks talking about Standard and not paying much attenti
 
 The Modern format is wide open. There's no dominant deck and even the most established archetypes only account for tiny fractions of the current metagame. Take a look at the myriad decks that went 4–0 in last Saturday's Daily Events:
 
-![](http://media.wizards.com/images/magic/daily/pr/pr213_chart_bjrxojvmir.jpg) 
+![](https://i.ormos.uk/14/84/1484b8cffd9d6a3fd712495e7493dbbb54a77619428919c41a2449495bd3b00f.jpg)
 
   
 
@@ -534,7 +534,7 @@ Birthing Pod is an exceptionally powerful card that will probably get a lot bett
 
 DreamKing20XX chose to go the Kiki-Jiki, Mirror Breaker route. This version of the deck can win completely out of nowhere. Think about it this way: if you have any two-drop and any four-drop on the table, a Birthing Pod and two mana will be enough to win you the game. Simply tap the Birthing Pod and sacrifice the two-drop to grab Deceiver Exarch, untap the Birthing Pod, tap the Birthing Pod and sacrifice the four-drop to grab Kiki-Jiki, Mirror Breaker. It's that easy! The deck is deceptively fast and it's often difficult to gauge when the deck is going to kill you. This makes opposing players wary of tapping out on any turn and can often give DreamKing20XX time to set up combo pieces or construct a plan to battle through disruption. I'm planning on battling with Birthing Pod once Modern rolls around. This deck is absolutely absurd.
 
-![](http://media.wizards.com/images/magic/daily/pr/pr213_hawfwzbzso.jpg) 
+![](https://i.ormos.uk/3b/06/3b06a9b012f815e53b8e1e5be9516c1e3d20caf70795a395dfa938d4c339dc03.jpg)
 
 Abrupt Decay | Art by [Svetlin Velinov](https://web.archive.org/web/20120920000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22svetlin%20velinov%22])
 
@@ -552,7 +552,7 @@ Knowledge is Power!
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_Top.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_LeftOfButton01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_Button01_Static.jpg)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_RightOfButton01.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_Middle.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_LeftOfButton02.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_Button02_Static.jpg)](https://web.archive.org/web/20130702110827/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/returntoravnica) 
+![](https://i.ormos.uk/56/5b/565bc9bc46fca2ea92e6c50945c8c14d461a945c8d310b1332b7b40274179a26.jpg) ![](https://i.ormos.uk/d3/23/d323e04a9b2c1d69ba757773f9bda1737749427dcd661f4effb67a4a8ab874fe.jpg) [![](https://i.ormos.uk/c2/60/c2603b59c01a561b49b1117a109849f9df4e3c6361c5cdad8a0e3381478461d3.jpg)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) ![](https://i.ormos.uk/6c/90/6c90c95b62b001942db9a2d32d6acd7aec07f7463963ce2fd79a4936aa076a3f.jpg) ![](https://i.ormos.uk/a4/99/a4994bf040783e1fc1a65af5f97807881ffc7d4d4a2e1f7e196f9e4673c044b3.jpg) ![](https://i.ormos.uk/0f/83/0f83c69e8338c0ad4c32d0404589db6fb763d3cebaac8e6550ff0e533a6e3310.jpg) [![](https://i.ormos.uk/92/47/92470b7e6ad815498b271921374237e1ef80d960fb28ab3958fbe8099390c62e.jpg)](https://web.archive.org/web/20130702110827/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/returntoravnica)
 
   
  [![](https://i.ormos.uk/12/ad/12ad663d1eb872e3387e0d406e50621106a178eb70b9b761bc31d5da8fa22616.jpg)](http://www.mtgmerch.com/)

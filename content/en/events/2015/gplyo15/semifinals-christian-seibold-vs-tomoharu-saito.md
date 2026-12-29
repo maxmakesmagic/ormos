@@ -62,7 +62,7 @@ Meanwhile, Seibold came equipped with a solid white-blue deck: ground defense, a
 
 Both players went off to a somewhat slow start into this match. Saito led with [Lifespring Druid](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifespring+Druid), Seibold with [Cloud Manta](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloud+Manta). Saito had a [Catacomb Sifter](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catacomb+Sifter) next, then [Valakut Invoker](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut+Invoker) and [Natural Connection](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Natural+Connection), while Seibold was happy to add further fliers with a pair of [Ghostly Sentinel](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostly+Sentinel)s.
 
-![](http://media.wizards.com/2015/events/gplyo15/sf1_saito.jpg)  
+![](https://i.ormos.uk/5d/9f/5d9fe2429142adfce9a69ec1227f6f1cb3c3115d14a5cc08977c484025a70845.jpg)\
 *Tomoharu Saito*
 
 However, both were taken out via [Bone Splinters](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+Splinters) and an activation of [Valakut Invoker](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut+Invoker), and now Seibold was facing, well, an active Invoker! It appeared as if his air force would come up short.
@@ -73,7 +73,7 @@ Seibold cast, and subsequently, lost another [Ghostly Sentinel](https://web.arch
 
 Various creatures on both sides—[Kor Castigator](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Castigator) and a pair of [Incubator Drone](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incubator+Drone)s plus their tokens for Seibold, [Broodhunter Wurm](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodhunter+Wurm) and [Eyeless Watcher](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eyeless+Watcher) plus its tokens for Saito—quickly clogged up the ground. But Seibold's trusty [Shadow Glider](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadow+Glider) kept attacking and managed to bring Saito all the way down to 12 before he shot it down with [Bone Splinters](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+Splinters).
 
-![](http://media.wizards.com/2015/events/gplyo15/sf1_seibold.jpg)  
+![](https://i.ormos.uk/4e/f7/4ef7e46de9b497dd437b450c66caa0624df02678333c277cdf30c8d4874c8027.jpg)\
 *Christian Seibold*
 
 Left in Saito's hand at this point were only lands whereas, in Seibold's hand, [Planar Outburst](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Outburst) was waiting for its big entrance. It wiped the board and left behind a land with four +1/+1 counters.

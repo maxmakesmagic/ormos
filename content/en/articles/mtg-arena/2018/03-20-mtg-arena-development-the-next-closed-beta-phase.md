@@ -88,13 +88,13 @@ What this means is that any cards, gold, or packs earned in current player accou
 *   Three packs each of *Amonkhet*, *Hour of Devastation*, *Ixalan*, and *Rivals of Ixalan*.
 *   One rare Wildcard, two uncommon Wildcards, and four common Wildcards.
 
-![](https://media.wizards.com/2018/images/daily/FuPIEfw9iR.jpg)
+![](https://i.ormos.uk/57/60/5760e4ad39a6e697f48534bf285c262aea88cdf360f24d27bc838bd07b401025.jpg)
 
 # *Amonkhet* and *Hour of Devastation*
 
 We’ll be adding more content in this update! All of *Amonkhet* and *Hour of Devastation* will be added and available on *MTG Arena*. Some *Amonkhet* block cards will be included in your starting collection, and you can always get them through packs or by redeeming Wildcards. We've given the same visual and effects polish to these sets as we did for *Ixalan* and *Rivals of Ixalan*, so get ready to utterly dominate battlefields with [The Scarab God](https://web.archive.org/web/20180320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God) or, my personal favorite, [Glorybringer](https://web.archive.org/web/20180320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorybringer).
 
-![](https://media.wizards.com/2018/images/daily/Jy2BmqLYbT.jpg)
+![](https://i.ormos.uk/a4/fc/a4fc248adbfbbb9a60c5388a9d9242ef465c076bfae3b9d25bc8363fe65930ee.jpg)
 
 # Lifting the Veil
 
@@ -102,4 +102,4 @@ This new phase is an exciting time for us. As we're still in Closed Beta, we're 
 
 So stream, share, discuss, and play as much as you like. We'll see you in the forums—and many, many other places. Thank you for joining us on our quest to bring you the best Magic digital experience we can.
 
-![](https://media.wizards.com/2018/images/daily/9x88JSa6Pz.jpg)
+![](https://i.ormos.uk/6d/ed/6ded97bbffe6cc42f62ffa65c0a2333b06edee5551adcfe897b9f8b7be39bcd9.jpg)

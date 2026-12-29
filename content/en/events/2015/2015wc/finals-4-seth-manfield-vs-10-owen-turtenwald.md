@@ -60,7 +60,7 @@ Fourth-ranked Seth Manfield had taken just one match loss during the World Champ
 
 As a new father, he wanted to balance playing the highest level of competitive *Magic* around the world against being a dad at home. Winning would be the best step possible to ensure that.
 
-![](http://media.wizards.com/2015/events/2015wc/f_manfield_turtenwald.jpg)  
+![](https://i.ormos.uk/79/33/7933ebb958105cbed60163161c6940ced1ea318d0b12ff6de4401a8616481677.jpg)\
 *Two titans of the last year of Magic were all that remained before a World Champion could be crowned. Who would win? The crowd watched, waiting for see who would be crowned.*
 
 **The Decks**
@@ -75,7 +75,7 @@ The first game began as most Abzan Control battles do. Manfield's [Thoughtseize]
 
 Manfield played his [Siege Rhino](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) into the open mana, and Turtenwald's [Abzan Charm](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) was waiting to exile it away. Another [Thoughtseize](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) from Turtenwald took away [Elspeth, Sun's Champion](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion) from Manfield before a face-down [Den Protector](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) joined the fray.
 
-![](http://media.wizards.com/2015/events/2015wc/f_manfield1_.jpg)  
+![](https://i.ormos.uk/f7/17/f71762e01f0d4348727fd4147a85b09163e6869c002e395899d6985d7b14d974.jpg)\
 *Manfield surveys the board, cards in hand, and life totals as he makes his play.*
 
 Manfield pressed the attack, putting Turtenwald down to 8 life. The [Den Protector](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) brought back Nissa for Turtenwald and the game slowed down. Manfield found a second [Courser of Kruphix](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix), then a third. Transforming [Nissa, Vastwood Seer](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Vastwood+Seer) with his seventh land, Manfield attacked Turtenwald down to 5 life. He had declined to block with his Protector or Nissa of his own.
@@ -86,7 +86,7 @@ He didn't have another answer that time.
 
 The second game started similar to the first, with Turtenwald using [Thoughtseize](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) to take out [Glare of Heresy](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Heresy) from Manfield. Turtenwald's third turn [Courser of Kruphix](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) was met by Manfield missing his third land and playing [Den Protector](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) face-up.
 
-![](http://media.wizards.com/2015/events/2015wc/f_turtenwald1.jpg)  
+![](https://i.ormos.uk/c2/41/c241e60c3c981793503a0a9ef4fc845b45772729110c71402306611871ff80f6.jpg)\
 *Turtenwald thinks about all possible lines of play.*
 
 [Siege Rhino](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) from Turtenwald followed by a fast pass of the turn back from Manfield made it clear the game was over long before the final damage was dealt. Three turns later and Manfield never drew that third land.
@@ -109,7 +109,7 @@ At the end of the turn, Turtenwald put two +1/+1 counters onto his face-down Pro
 
 The fourth game featured more mana for Manfield as [Fleecemane Lion](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) led the way again. They matched [Courser of Kruphix](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix)s next, though [Abzan Charm](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) splitting the counters between Manfield's two creatures killed Turtenwald's on the block.
 
-![](http://media.wizards.com/2015/events/2015wc/f_manfield2.jpg)  
+![](https://i.ormos.uk/7c/1b/7c1b7d70c879f2a9273fa71291d8c412ddc2d629488c7386b620b2ff02a55ad7.jpg)\
 *Manfield, on the edge of his seat in one of the most important matches of his life.*
 
 [Siege Rhino](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) evened the life score back up, but [Hero's Downfall](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) let Manfield attack Turtenwald down to 10 life. [Tasigur, the Golden Fang](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang) appeared afterwards.
@@ -130,7 +130,7 @@ Turtenwald fell to 4 life for the next Rhino run from Manfield, but there was on
 
 Turtenwald transformed his Nissa next turn, and then cast the [Siege Rhino](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) he just drew. After making a 4/4 Elemental, Turtenwald passed to Manfield who started similarly by transforming Nissa into her Planeswalker side. Manfield instead went up an additional land from her loyalty ability before making [Sorin, Solemn Visitor](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%2C+Solemn+Visitor) and a 2/2 flying Vampire.
 
-![](http://media.wizards.com/2015/events/2015wc/f_turtenwald2.jpg)  
+![](https://i.ormos.uk/c4/03/c403fc5165f4070cb4e91d7a5a5ce3c8001d086e6ee6ca557fba797956d34296.jpg)\
 *Experienced in high pressure situations, Turtenwald focuses on what needs to be done in order to maximize his chances to win.*
 
 After going to ten mana with the same loyalty ability, Turtenwald cast [Ugin, the Spirit Dragon](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon) to "Ghostfire" away the face-down [Den Protector](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector). Manfield increased Sorin's loyalty and attacked: the Vampire token at Nissa, and a [Siege Rhino](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) at Ugin. Turtenwald's block just traded his Courser for the Rhino. Manfield used [Abzan Charm](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) to draw down to [Hero's Downfall](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall), solving the Ugin issue for him before he played a face-down [Den Protector](https://web.archive.org/web/20150830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) again.
@@ -151,5 +151,5 @@ One look at his face and you could see that the will to win for his family was f
 
 Now, like his father before him, Manfield became a World Champion in the game he loved to play.
 
-**![](http://media.wizards.com/2015/events/2015wc/f_WCPAX-20150830-3021.jpg)  
+**![](https://i.ormos.uk/9f/a5/9fa5ad148266565b034589233768019f8bd077e84fdff95f4414cf447998e9e9.jpg)\
 *Congratulations to Seth Manfield, the 2015 World Champion!***

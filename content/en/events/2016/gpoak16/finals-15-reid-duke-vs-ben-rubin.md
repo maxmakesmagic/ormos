@@ -60,7 +60,7 @@ Rubin was chasing something of his own. In this case, history. His hall of fame 
 
 That tournament had ended in the quarterfinals. This time around, Rubin hoped to go all the way.
 
-![](http://media.wizards.com/2016/events/gpoak16/Finals---Rubin.jpg)
+![](https://i.ormos.uk/fb/07/fb076a0e7b24af0fc96e07cd4ec3e96be44227535f3b1aee91f5f3be62216284.jpg)
 
 **The Decks**
 
@@ -68,7 +68,7 @@ Duke was the lone survivor with the Top 8's most populous deck: [Rally the Ances
 
 The Abzan deck that Rubin was piloting looked much like the deck that had been floating around Standard for more than a year, but in reality the hall of famer's deck was much different. He pushed his mana base as far as it would go, splashing blue in order to take advantage of a few critical cards: [Jace, Vryn's Prodigy](https://web.archive.org/web/20160110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy) and [Stubborn Denial](https://web.archive.org/web/20160110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stubborn+Denial). Both were stellar for Rubin all weekend, with [Stubborn Denial](https://web.archive.org/web/20160110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stubborn+Denial) being the key gamechanger that won him his quarterfinal match. Against Duke's [Rally the Ancestors](https://web.archive.org/web/20160110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Ancestors) deck, the one-mana counterspell could be particularly devastating.
 
-![](http://media.wizards.com/2016/events/gpoak16/Finals---Duke.jpg)
+![](https://i.ormos.uk/b8/76/b8768264406fa7a35dd3ccda944579965cd511b7818f0b56614bbb267d245bf5.jpg)
 
 **The Games**
 
@@ -88,7 +88,7 @@ Both players took a few deep breaths to unwind from a mentally draining first ga
 
 “Still 64?” He asked to a laugh from the hall of famer.
 
-![](http://media.wizards.com/2016/events/gpoak16/Finals---Rubin-%28additional%29.jpg)
+![](https://i.ormos.uk/02/17/021728abefec83c695ba9229dd3554235ede8709d42f61d280e18aa0aee4bfec.jpg)
 
 Rubin's opener had exactly what he needed against Duke: a pair of [Anafenza, the Foremost](https://web.archive.org/web/20160110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost) would stop [Rally the Ancestors](https://web.archive.org/web/20160110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Ancestors) in its tracks. The only problem? He lacked the green mana needed to actually cast the legend. After a lengthy trip to the tank, Rubin opted to keep the hand.
 

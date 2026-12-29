@@ -62,13 +62,13 @@ render_recovery: []
 ---
 ## Qualifier Play-In Best-of-Three This Friday
 
-![Qualifier Play-In Best-of-Three event December 9](https://media.wizards.com/2022/images/daily/play-in_dec9.jpg)
+![Qualifier Play-In Best-of-Three event December 9](https://i.ormos.uk/f2/bc/f2bcf78622a8125f79447d3a3dbbc1e55a01407eb1cbbe22833aa1254e447e36.jpg)
 
 We're heading into another big Premier Play weekend on *MTG Arena*. It kicks off on Friday, December 9, with the [Qualifier Play-In Best-of-Three event](https://www.magic.gg/events/qualifier-play-in). This is your last chance to squeeze into the December Qualifier Weekend also happening this coming weekend if you haven't yet earned an invitation to the event!
 
 ## Qualifier Weekend This Saturday
 
-![Qualifier Weekend logo](https://media.wizards.com/2022/images/daily/logo_qw_400.png)
+![Qualifier Weekend logo](https://i.ormos.uk/6a/c8/6ac8a2c3beb64ff999c4201c61455b303d411e6058ec3c67809615435aa97490.png)
 
 Immediately following the Qualifier Play-In, [the December Qualifier Weekend event begins on Saturday, December 10, at 6 a.m. PT (UTC-08:00)](https://magic.gg/events/qualifier-weekend). You'll need to have earned an invitation to participate in this two-day event, such as from the November ranked season—or maybe you'll get yours during the Qualifier Play-In that happens this Friday just prior to this event?
 
@@ -76,7 +76,7 @@ However you earn your invitation, this is a big event that can catapult you into
 
 ## Explorer Anthology 2 and *Alchemy: The Brothers' War* Arrive December 13!
 
-![Norn's Disassembly artwork](https://media.wizards.com/2022/images/daily/y5e5255pgsze1.jpg) 
+![Norn's Disassembly artwork](https://i.ormos.uk/aa/39/aa39bda05792b700b75256ca7b371c73a7d96ce36f796c2dccd2e9f1d29170da.jpg)
 
 December brings with it two cool sets to expand your formats, collections, and strategies. Both Explorer and Historic formats get an influx of curated cards with Explorer Anthology 2. There are 25 cards in the set, and you can [check them out in the Explorer Anthology 2 details article](/en/articles/mtg-arena/2022/12-05-explorer-anthology-2-arrives-december-13) (we'll add more the day after they are previewed).
 
@@ -100,7 +100,7 @@ We've made some changes to country-specific card sleeves in *MTG Arena*. [Please
 
 ## The Brothers' Brawl: The Battle Continues until December 9!
 
-[![](https://media.wizards.com/2022/images/daily/hero_brothersbrawl.jpg)](/en/articles/mtg-arena/2022/11-21-battle-in-the-brothers-brawl-on-mtg-arena-december-29) 
+[![](https://i.ormos.uk/40/41/4041815f807ed2ff12ae354c3d449d0d1c8d39cec5b5d1cb3c4055617a535542.jpg)](/en/articles/mtg-arena/2022/11-21-battle-in-the-brothers-brawl-on-mtg-arena-december-29)
 
 Time is running out to pick a side in the battle between *Magic*'s mightiest brothers and add some sweet schematic card styles to your collection. [Join a side in The Brothers' Brawl event](/en/articles/mtg-arena/2022/11-21-battle-in-the-brothers-brawl-on-mtg-arena-december-29) before Friday, December 9, at 8 a.m. PT (UTC-08:00)!
 
@@ -169,7 +169,7 @@ We won't have editions of our weekly announcements on December 26 and January 2 
     *   Day 1, December 17: [*Arena Cube*](/en/articles/mtg-arena/2022/11-28-the-arena-cube-draft-december-13january-1) Player Draft Best-of-One and Best-of-Three
          All participants will receive the Pacifism card sleeve:
 
-        ![Pacifism card sleeve](https://media.wizards.com/2022/images/daily/card_sleeve_pacifism.png)
+        ![Pacifism card sleeve](https://i.ormos.uk/d0/c6/d0c6b93241c12d15b8c808e79ea23c04670f620a3947000a4bcfd59287f6cd28.png)
 
     *   Day 2, December 18: [*Arena Cube*](/en/articles/mtg-arena/2022/11-28-the-arena-cube-draft-december-13january-1) Player Draft 
         There are two Player Draft events on Day 2.
@@ -185,7 +185,7 @@ The December 2022 Ranked Season begins November 30 at 12:05 p.m. PT and ends on 
 *   **Diamond Reward**: 4 *The Brothers' War* packs + 1000 gold Monastery Swiftspear card style + Simian Simulacrum card style
 *   **Mythic Reward**: 5 *The Brothers' War* packs + 1000 gold Monastery Swiftspear card style + Simian Simulacrum card style
 
-![Monastery Swiftspear card style](https://media.wizards.com/2022/images/daily/cardstyle_monastery_swiftspear.png) ![Simian Simulacrum card style](https://media.wizards.com/2022/images/daily/cardstyle_simian_simulacrum.png) 
+![Monastery Swiftspear card style](https://i.ormos.uk/94/08/9408f8c1b30c1c35e529a41f6febe0b60b9e9a75b0724a94a95b16b43caa2847.png) ![Simian Simulacrum card style](https://i.ormos.uk/f1/47/f1475b7d524d93514f1b8553f755f69ae79537d84dbf5fd9edefb69f4e6aa112.png)
 
 * * *
 

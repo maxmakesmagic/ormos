@@ -75,7 +75,7 @@ And lots of playtesting. And a set of standards that are now in place but at the
 
 Still, rough around the edges as it was, it was a huge step in the right direction, and one we are still benefiting from to this day.
 
-![](http://media.wizards.com/2015/images/daily/cardart_RollingThunder.jpg)
+![](https://i.ormos.uk/63/43/634381fb29a3e0a3ee67e3b9be04e05a2f5a07f845ea77a5cdcf52d8bdf72e08.jpg)
 
 [Rolling Thunder](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rolling+Thunder) | Art by [Richard Thomas](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Richard%20Thomas%22%5d)
 
@@ -95,7 +95,7 @@ Since the set only has 269 cards in it, this meant that they had to cut almost h
 
 This also means that the set will be significantly different from the way it was before. Which is a good thing; back when it was designed, it had some pretty major flaws.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Recycle.jpg)
+![](https://i.ormos.uk/12/55/12555691bbb4b820c9e8cd2b3f23f4398c9ea2b4bc3bf9ce36407795d51f5eed.jpg)
 
 [Recycle](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recycle) | Art by [Phil Foglio](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Phil%20Foglio%22%5d)
 
@@ -119,7 +119,7 @@ The good news is that the designers had a lot of wiggle room in this particular 
 
 It was what was left over that mattered. And what we have is a sweet set that will bring you back to the good old days if you were around, and give you taste of it if you weren't.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ExaltedDragon.jpg)
+![](https://i.ormos.uk/91/89/91890e0d4743811b5c344814e5e3addfaebcf4c49d460e22a97d7e3281c80719.jpg)
 
 [Exalted Dragon](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Dragon) | Art by [Matthew D. Wilson](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=%7C%5b%22Matthew%20D.%20Wilson%22%5d%7C%5b%22Matthew%20Wilson%22%5d)
 

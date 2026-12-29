@@ -100,7 +100,7 @@ Equipment as a subtype has made some great strides within the past couple of yea
 
 I'm not sure whether [Puresteel Paladin](https://web.archive.org/web/20110519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puresteel+Paladin) even listens to low-fi indie rock. My guess is he and the rest of the Mirran resistance are too busy hanging by a thread to enjoy some tunes. The Phyrexians, on the other hand? They've won the war and have some extra time to kill. (Phyrexians don't waste time. They *kill* it.) I'd guess their tastes lie in metal and its various subcategories. The black faction gets doom metal, blue gets thrash metal (seriously... those are some well thought out compositions), green gets acoustic metal (which exists... Rodrigo y Gabriela, anyone?), white gets neo-classical metal, and red gets metal as it was understood forty years ago (the energy and passion of Zeppelin, Deep Purple, etc.).
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl143_puresteel.jpg)
+![](https://i.ormos.uk/a3/b9/a3b99508eda7f97cb549d7af2c0418c1d5d9c1a5355e5ed4737a6d6610a95cb5.jpg)
 
 Musical tangents aside (I'd love to go on them more, but I digress further!), [Puresteel Paladin](https://web.archive.org/web/20110519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puresteel+Paladin) is quite amazing. For each Equipment that drops onto the battlefield under your control, you'll get a card. And if you control three or more artifacts, any creature can just sidle over and pick one up, free of charge! Overall, pretty astounding.
 
@@ -185,7 +185,7 @@ As you can see, Dan protected his combo with a full four [Pact of Negation](http
 
 Lots of cards made my jaw drop during my scanning of *New Phyrexia*. [Karn Liberated](https://web.archive.org/web/20110519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn+Liberated) was one. (His Lab blueprint should show up within the month. At least, it better. Got that, subconscious?) [Viral Drake](https://web.archive.org/web/20110519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viral+Drake) actually won the award for Most Hyperventilation-Inducing—one of my favorite mechanics ever (yep, really)... on a repeatable activated ability (one of my most sensitive Johnny areas in all of **Magic**)? I experienced at least 117 seconds of mouth frothing.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl143_brawl.jpg)
+![](https://i.ormos.uk/9a/75/9a750ea5ac7a58aeb90760b8279db1c9ee8ca08bcfc90d7edd4f2259622e814c.jpg)
 
 Close behind [Viral Drake](https://web.archive.org/web/20110519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viral+Drake), though, was [Bludgeon Brawl](https://web.archive.org/web/20110519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bludgeon+Brawl) (about 100 seconds, give or take.) Open ended cards like this make for ripe deckbuilding potential, and readers who emailed in had similar thoughts on how to take advantage of the Brawl. One of the major ideas was [Kemba, Kha Regent](https://web.archive.org/web/20110519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kemba%2C+Kha+Regent), or any similar creature that loves having lots of Equipment attached to it ([Goblin Gaveleer](https://web.archive.org/web/20110519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Gaveleer), [Loxodon Punisher](https://web.archive.org/web/20110519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Punisher), etc.). Suit any of those guys up with cheap artifacts like the artifact lands, or [Darksteel Relic](https://web.archive.org/web/20110519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Relic) (which is therefore not useless. I'll check that off my list) for big bonuses. [Puresteel Paladin](https://web.archive.org/web/20110519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puresteel+Paladin) slides in perfectly to this sort of Equipment-focused deck as well.
 
@@ -257,7 +257,7 @@ Jonathan Sheets sent me a fun deck that stuck many of these ideas together. I al
 
 ...a.k.a. the hardest reality show ever. Contestants would actually get massacred (or completed) onscreen. Incidentally, the show would set ratings records.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl143_survivor.jpg)
+![](https://i.ormos.uk/b4/2d/b42d7ee4ab9cfd62da192e84dae7bb36f472e6e6f3f4ebd9d2e273393ad6b73f.jpg)
 
 [Auriok Survivors](https://web.archive.org/web/20110519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Survivors) stood out to me especially during my scan of the set, as all of the cards that I write about do. Returning Equipment from the graveyard back to the battlefield could be interesting. Were there any Equipment that did neat things whenever they hit the 'field? Turns out, there are. The living weapons (of which there are now nine) make Germs. Interesting, but the Survivors' ability is a one-shot effect... or is it?
 
@@ -329,7 +329,7 @@ I just adore five-card combos. Of course, they need a bit of set up. [Stoneforge
 
 Speaking of living weapon, the craziest one yet is turning heads. And then battering them. [Batterskull](https://web.archive.org/web/20110519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull) starts out as essentially a 4/4 with vigilance and lifelink for ![5 generic mana](/assets/mana/colorless5.svg). Pretty sweet. And if the Germ bites the bullet, you can attach it to something else. If there isn't anything else, promptly pay ![3 generic mana](/assets/mana/colorless3.svg) and return it to your hand!
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl143_batterskull.jpg)
+![](https://i.ormos.uk/5b/6e/5b6e2f60bc3e1a2f89cd677555b7915ddb09577774fa81aa8179665d9bce6ed0.jpg)
 
 Looks like a straightforward beatdown card, right? Hmm. Okay then, I'm just going to make infinite mana with it. You see, [Batterskull](https://web.archive.org/web/20110519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull)'s last ability was taunting me. It was practically tattooed on the back of my eyelids (a new Phyrexian trend). I began hearing disembodied voices moaning, "Breaaakk meeee..." They echoed. And echoed. Until I finally thought, "[Mana Echoes](https://web.archive.org/web/20110519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Echoes)!"
 
@@ -339,7 +339,7 @@ If I have seven other Germs out, when I cast [Batterskull](https://web.archive.o
 
 The trouble is getting seven other Germs to stick. Fortunately, earlier this year I [built a deck](/en/articles/from-the-lab/2011/03-10-germs-in-of-the-machine) that tried to make as many Germs as possible, using cards like [Doubling Season](https://web.archive.org/web/20110519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season) and [Rhys the Redeemed](https://web.archive.org/web/20110519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhys+the+Redeemed) to explode their population, while [Veteran Armorer](https://web.archive.org/web/20110519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Armorer) kept them alive. Cast lots of living weapon cards, double the Germs with Rhys, and you should have seven in no time.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl143_3Cards1.jpg)
+![](https://i.ormos.uk/4b/d4/4bd444bb4a751be3a6f924edf66926c42e25a931266139066b216781078274dc.jpg)
 
 [Puresteel Paladin](https://web.archive.org/web/20110519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puresteel+Paladin) is a workhorse today. Since [Mana Echoes](https://web.archive.org/web/20110519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Echoes) can often pay for [Flayer Husk](https://web.archive.org/web/20110519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flayer+Husk)s and [Mortarpod](https://web.archive.org/web/20110519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortarpod)s by itself, adding the Paladin turned the deck into a fast-paced monster. Changelings are versatile with [Mana Echoes](https://web.archive.org/web/20110519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Echoes) as well. Especially [Mirror Entity](https://web.archive.org/web/20110519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Entity), which becomes the perfect mana sink. Swing with infinitely powered Germs!
 

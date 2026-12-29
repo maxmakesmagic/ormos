@@ -60,7 +60,7 @@ archive_source:
   sha256: 67a6cb4e7d2318d367595a6b9dd788393d0620dfbb7de2001ae67cdcbbcc8e79
 render_recovery: []
 ---
-![](https://media.wizards.com/2018/images/daily/Mfiles2018.jpg)
+![](https://i.ormos.uk/fa/f7/faf79626a378410ba865c72ccca355ae4ee29d8e8d0c3380b5f181e2b713999e.jpg)
 
 The M-Files are back, and so is Ravnica! Today, we lift the curtain and get to peek behind the scenes at the design, development, and everything in between for *Guilds of Ravnica*. *Magic* R&D members are encouraged to make regular commentary on cards as part of their daily responsibilities. Those comments are stored in Drake, formerly called "Multiverse," and then transported through space and time directly to your computer screen here in this very article series!
 
@@ -70,22 +70,22 @@ If you want to know who is commenting on today's selection of cards, click below
 
 ## Cast of Commenters
 
-**![Jules Robins](http://media.wizards.com/2016/images/daily/Jules_Robbins.jpg) JDR** – Jules Robins, designer  
+**![Jules Robins](https://i.ormos.uk/35/43/35438afe971b374c1becc398c36ffbc0f53d897202a99416ae4bdb18ebb4f244.jpg) JDR** – Jules Robins, designer\
 **![Gavin Verhey](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg) GSV** – Gavin Verhey, designer\
 **![Ken Nagle](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg) KEN** – Ken Nagle, set designer\
 **![Erik Lauer](https://i.ormos.uk/62/d7/62d7e2c9ff49bab730e0151784d179a3178e53289b8a9fd4e5f808c086ac4351.jpg) EVL** – Erik Lauer, lead set designer\
 **![Doug Beyer](https://i.ormos.uk/a3/b8/a3b88e7d7f0d7e9bc111f4e1149c808d9a8720ad945e30ef48046e924f760e83.jpg) DOUGB** – Doug Beyer, lead writer\
-**![Nat Moes](http://media.wizards.com/2017/images/daily/authorpic_natmoes.jpg) NKM** – Nat Moes, editor  
-**![Alli Medwin](http://media.wizards.com/2016/images/daily/mfiles_alli_medwin.jpg) ALLI** – Alli Medwin, digital liaison  
-**![Eli Shiffrin](http://media.wizards.com/2016/images/daily/authorpic_Eli-Shiffrin.jpg) ELI** – Eli Shiffrin, rules manager  
-**![Yoni Skolnik](http://media.wizards.com/2015/images/daily/authorpic_YoniSkolnik.jpg) YS** – Yoni Skolnik, designer  
-**![Andrew Brown](https://media.wizards.com/2017/images/daily/authorpic_andrewbrown.jpg) ABRO** – Andrew Brown, play designer  
-**![Melissa DeTora](https://media.wizards.com/2016/images/daily/mfiles_melissa-detora.jpg) MDT** – Melissa DeTora, play designer  
+**![Nat Moes](https://i.ormos.uk/58/18/58182c8f04c91d292b0c044d72c2c3a5c48f40a95f28905aeed0ac4f507059d4.jpg) NKM** – Nat Moes, editor\
+**![Alli Medwin](https://i.ormos.uk/af/ad/afad134c39a8069844fd333432659cc60d7d6b9581524321fb4ae35e443bbc9e.jpg) ALLI** – Alli Medwin, digital liaison\
+**![Eli Shiffrin](https://i.ormos.uk/dd/5b/dd5b36ed5c5c918218371bda13c7064cf292be614b36fc53d9679ecd6b71588e.jpg) ELI** – Eli Shiffrin, rules manager\
+**![Yoni Skolnik](https://i.ormos.uk/4d/dc/4ddc1a5610e25bdea670cea138b2b38fc61dbeefc03c0bcaea1898697863b95a.jpg) YS** – Yoni Skolnik, designer\
+**![Andrew Brown](https://i.ormos.uk/ae/44/ae44f5efd1b347b79dac49271ca1bb3fe5f3043d0369f06e99b86aa894d36fc6.jpg) ABRO** – Andrew Brown, play designer\
+**![Melissa DeTora](https://i.ormos.uk/19/49/1949645a01d310c86c6b0ac3edcf907cff356780740f155304fc31430b5cc543.jpg) MDT** – Melissa DeTora, play designer\
 **![Mark Rosewater](https://i.ormos.uk/36/f7/36f721b7d86cd6baa42e539d43b8e75e0b0213a5a1b8570f547b0e9cfc889867.jpg) MR** – Mark Rosewater, lead vision designer\
 **![Ian Duke](https://i.ormos.uk/82/2b/822b917034ff4543ec86ea9e0a479c80f7232f507471856a098422ca9b0c809b.jpg) ID** – Ian Duke, play design lead\
-**![Donald Smith, Jr.](http://media.wizards.com/2018/images/daily/authorpic_donaldsmithjr.jpg) DSJ** – Donald Smith, Jr., play designer  
+**![Donald Smith, Jr.](https://i.ormos.uk/39/86/3986c2b117d52443524155fb683f803dfed074d3c8a6a7b491c36c132f752b92.jpg) DSJ** – Donald Smith, Jr., play designer\
 **![Aaron Forsythe](https://i.ormos.uk/cc/88/cc886ad1801d000e9f8ccad3e73a31d571306e9ce45cdc656ac198f23d06f9f0.jpg) AF** – Aaron Forsythe, senior director of R&D\
-**![Ethan Fleischer](http://media.wizards.com/2015/images/daily/authorpic_ethanfleisher.jpg) EEF** – Ethan Fleischer, designer  
+**![Ethan Fleischer](https://i.ormos.uk/39/49/3949c350f34b7a828d48a053045a7bc1cd1619c5e23b3276653cb8b0dea83f04.jpg) EEF** – Ethan Fleischer, designer\
 **![Matt Tabak](https://i.ormos.uk/2c/11/2c11e3c83c00b431c9ce63bd3fec77756dcb56c64267c66df8a0bdfce240983d.jpg) TABAK** – Matt Tabak, senior editor\
 **![Mons Johnson](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg) MJJ** – Mons Johnson, *Duel Masters* lead developer
 

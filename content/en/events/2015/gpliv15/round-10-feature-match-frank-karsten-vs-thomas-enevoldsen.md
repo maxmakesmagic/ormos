@@ -58,7 +58,7 @@ His opponent, Thomas Enevoldsen from Denmark, has a Grand Prix title under his b
 
 Oh, he's also part of the Danish team that are reigning World *Magic* Cup champions. Probably should have remembered that bit.
 
-![](http://media.wizards.com/2015/events/gpliv15/FM10-Karsten.jpg)  
+![](https://i.ormos.uk/ee/b4/eeb458c7ed36a213c753e231f2772e31dbd784c42f186fd44703afdabd408bf1.jpg)\
 *Frank Karsten*
 
 Karsten had drafted Jeskai while Enevoldsen looked to be on Abzan.
@@ -81,7 +81,7 @@ Well, not quite time for game two. An early finish in one of the televised featu
 
 So I can run off and grab a bite to eat...? Apparently not.
 
-![](http://media.wizards.com/2015/events/gpliv15/FM10-Enevoldsen.jpg)  
+![](https://i.ormos.uk/d5/8a/d58ace09d525e287be3242b087d7183484b096f3b58e9785c1edfb5db5568668.jpg)\
 *Thomas Enevoldsen*
 
 Game two started with Karsten taking an aggressive line of attacking with his creatures and representing tricks with his open mana. Enevoldsen chose not to risk blocks and raced back with his creatures.

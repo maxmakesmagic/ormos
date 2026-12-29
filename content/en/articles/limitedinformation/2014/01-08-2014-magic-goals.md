@@ -100,7 +100,7 @@ Too often, these resolutions aren't met. Sometimes the goals are just too big, a
 
 Playing **Magic** is fun. A simple sentence, but one that gets lost in the fray sometimes. I try to keep this column aimed in the general direction of improving at Limited **Magic**. I find that playing **Magic** is fun no matter what, but that winning at it and seeing a marked improvement makes investing time and effort into the game that much more rewarding. I also feel that one can grow as not only a gamer, but as a person, as a result of improving at **Magic**. 
 
-![](http://media.wizards.com/images/magic/daily/li/li281_wk01_rhysticstudy.jpg) 
+![](https://i.ormos.uk/23/e9/23e92f52f79fe5bdc8ae78f9a2f50334af79bb6676ad0b0e14470a8757a0eb3c.jpg)
 
 Rhystic Study | Art by [Terese Nielsen](https://web.archive.org/web/20140108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=[%22Terese%20Nielsen%22])
 
@@ -112,7 +112,7 @@ Fast forward to my later twenties. I had moved onto a better job and was shoppin
 
 What was the difference this time?
 
-![](http://media.wizards.com/images/magic/daily/li/li281_wk01_syndicoftithes.jpg) 
+![](https://i.ormos.uk/4c/af/4caf799e075277ae1c9966a4a463a3d45b761441b6568bd569370a1dea16bead.jpg)
 
 Syndic of Tithes | Art by [Steve Prescott](https://web.archive.org/web/20140108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=[%22Steve%20Prescott%22])
 
@@ -152,7 +152,7 @@ My goal here is to be able to actually verbalize *why* I am making the play that
 
 If I can force myself to properly justify my actions in these complicated situations, I think it will help me make the best decision possible more frequently.
 
-![](http://media.wizards.com/images/magic/daily/li/li281_wk01_lightningstrike.jpg) 
+![](https://i.ormos.uk/7a/40/7a4080756b1e71868b0aee614ac40b6df3f8e41cfc7f9799f0611c5a528158fd.jpg)
 
 Lightning Strike | Art by [Adam Paquette](https://web.archive.org/web/20140108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=[%22Adam%20Paquette%22])
 
@@ -180,7 +180,7 @@ Until next week!
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Details_Static.png)](https://web.archive.org/web/20140427185532/http://www.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm) [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20140409221955/http://www.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros) [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20140108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=[%20Theros%20]) 
+[![](https://i.ormos.uk/02/ee/02ee7e0068e350463f2c7f92594837ea7cf5486b9f7000f6bad050a63be30af1.png)](https://web.archive.org/web/20140427185532/http://www.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm) [![](https://i.ormos.uk/c3/a7/c3a7e15fe1cbf59d1b9ab535960ab62210eb63a5633b739de0530c33739a9917.png)](https://web.archive.org/web/20140409221955/http://www.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros) [![](https://i.ormos.uk/35/00/350061253df6d4997cf732c2f0e8c558efc73e1e6d82ffbe696877dbc55d4198.png)](https://web.archive.org/web/20140108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=[%20Theros%20])
 
   
   
@@ -188,7 +188,7 @@ Until next week!
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

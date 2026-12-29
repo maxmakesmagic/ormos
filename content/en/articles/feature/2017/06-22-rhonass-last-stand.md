@@ -136,7 +136,7 @@ It's easy to see a mana cost and think, "On this turn, I should try and play tha
 
 For example, let's say you've built an aggressive green deck, or perhaps something like the midrange black-green decks you see in Standard. You have enough other early drops that you play one of them instead of Rhonas's Last Stand on turn two. And then, come turn five, you tap two lands and fire off the powerful self-exert spell.
 
-![Rhonas's Last Stand](http://media.wizards.com/2017/images/daily/c4rd4r7_Gr3H4kmzlS.jpg)
+![Rhonas's Last Stand](https://i.ormos.uk/99/4a/994af13fed78866cb83dae86e7d862e4522f08ef5b800bbbf2bd69ca5933f27f.jpg)
 
 Rhonas's Last Stand | Art by [Winona Nelson](https://web.archive.org/web/20170622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Winona+Nelson%22%5d)
 

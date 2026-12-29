@@ -64,7 +64,7 @@ While Grand Prix Trial winning decklists hinted at the potential for renegades a
 
 Nine rounds into GP New Jersey, seven players – Paul Rietzl, Ari Lax, Brad Nelson, Jarvis Yu, Peter Maginnis, Charles League, and Nate Sturm – stood undefeated, their decks a sampling of Standards most well know, and most powerful, cards.
 
-![](http://media.wizards.com/2017/events/gpnj17/Day1Undefeated.jpg)
+![](https://i.ormos.uk/a3/df/a3df31664f79d6ea69a22a35011520e26f8a266307ab784f3d15ad82d083c332.jpg)
 
 Ari Lax, a member of Massdrop West, played Mardu Vehicles thanks to friend and teammate Jarvis Yu, from Massdrop East, who also finished the day undefeated.
 

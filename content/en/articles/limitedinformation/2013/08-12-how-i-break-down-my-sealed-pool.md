@@ -159,15 +159,15 @@ Until next week!
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_FNM_Top.jpg)
+![](https://i.ormos.uk/70/ea/70ea3d75c030bf5b29df0f455a7487787bebdc4b624b8ae4fe97f8f148b3c98c.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20130812000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/magic2014/productinfo)[![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20130812000000/http://archive.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/magic2014/cig)
-
-  
-  
+[![](https://i.ormos.uk/90/ac/90acbd831dca9ae93200f6947517e6ced268a5f8cf59bdf14f6b29fe75c972cb.jpg)](https://web.archive.org/web/20130812000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/magic2014/productinfo)[![](https://i.ormos.uk/ba/d3/bad380815ab426ca02cfaae5d1d450d582eda21b89c07ac3170658a8e13fa644.jpg)](https://web.archive.org/web/20130812000000/http://archive.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/magic2014/cig)
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+  
+
+  
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Marshall Sutcliffe](https://i.ormos.uk/5d/fa/5dfa5364ee6ac174ecd91416d0779c2fe37ab231ff2173a809334c164e876cad.jpg)**Marshall Sutcliffe**  
 [@Marshall\_LR](https://twitter.com/marshall_lr)  

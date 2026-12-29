@@ -85,7 +85,7 @@ Here are the main things to know about Pro Tour *Dominaria* whether you're a Pro
 
 Pro Tour *Dominaria* has a lot, and as always, Rich Hagon does a great job of breaking down [everything you need to know about this Pro Tour](/en/articles/organized-play/2018/05-28-pro-tour-dominaria-preview). But in case you are only looking for quick hits . . . 
 
-![](https://media.wizards.com/2018/images/daily/f4ah7RGVZK.png)
+![](https://i.ormos.uk/65/03/6503d86b3b36624c09faefa10349285010c04baf71d700b6e7f53fa0610da1a2.png)
 
 # Key Stories for this Pro Tour
 

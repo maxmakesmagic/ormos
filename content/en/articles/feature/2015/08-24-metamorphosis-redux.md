@@ -74,7 +74,7 @@ render_recovery:
 
 *Magic* is, at its core, a game about change. I believe the reason that *Magic* is as healthy as it is (and has lasted as long as it has) stems from the fact that R&D accepts that *Magic* is an ever-evolving system. We don't fight change but rather allow it to be a tool that lets the game constantly reinvent itself. We use this as an opportunity to keep making *Magic* better and better.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Abbot-of-Keral-Keep.jpg)
+![](https://i.ormos.uk/2b/87/2b87dc89b9df6ff38ffd2eb39a2e7c189e6dcaffa9abf40d39199f62b009b644.jpg)
 
 [Abbot of Keral Keep](https://web.archive.org/web/20150824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abbot+of+Keral+Keep) | Art by [Deruchenko Alexander](https://web.archive.org/web/20150824000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Deruchenko%20Alexander%22%5D)
 
@@ -94,7 +94,7 @@ Here's the issue. Every year, we make a block that consists of three expansions:
 
 Since the beginning of the block structure (*Mirage* block, way back in 1996), the third set has always been a problem child. It needs to have enough cohesion to feel as if it belongs to the block, but it has to have enough differences that it manages to spark the interest of the players, who have already been playing the environment for seven or more months.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/1-third-set.jpg)
+![](https://i.ormos.uk/a9/7b/a97b1d3eb1c2c72143e627d480ed238ebd88b75975e6ced033e8880d9a217e9e.jpg)
 
 We've tried all sorts of tricks: sharp mechanical turns, strong divisions, major story events, a complete mechanical reboot, etc. Eighteen years later, we're still struggling. In fact, in last week's ["State of Design"](/en/articles/makingmagic/2014/08-18-state-of-design-2014) article, I explained how, in *Theros* block, we overcompensated for the third set, causing the second set of the block to suffer. Suffice to say, this is a problem we've been trying to tackle for a long time.
 
@@ -106,7 +106,7 @@ Who exactly is the core set for? If it's for beginners, why do we only put it ou
 
 If it's for the experienced players, why do we keep the overall complexity so low? Why do we only use returning mechanics and only one at a time? Why do we strictly limit what the set can do? The experienced players don't need any of that and it only leads to making the set less engaging.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/2-core-set.jpg)
+![](https://i.ormos.uk/e5/fb/e5fba8687bd00bb76c2318920099f2decab8f00630bca59dedb2e87023c66e1a.jpg)
 
 The core set has an identity problem. It's trying to make two different audiences happy at the same time and it's led to us making a set full of very odd compromises.
 
@@ -144,7 +144,7 @@ This, of course, led to the idea of doing two blocks a year, the first being a t
 
 What did that mean? Well, for starters, it meant that both blocks would have to have two sets—ideally one larger set to start and one smaller set to follow. That meant we'd have to add another set to the year. The Two-Block Paradigm already meant extra work for design and development, and especially creative, which would be on the hook to design not one, but two worlds a year. Aaron believed he could solve the extra workload issue with more staffing, but trying to fit a fifth normal expansion into the calendar proved an impossible task.
 
-![](http://media.wizards.com/2015/images/daily/cardart_hlfypJIyZd.jpg)
+![](https://i.ormos.uk/c5/6e/c56e1c859c0a172194899e615f5d8659b8c4ef4924da2eed954c8096ee8ad760.jpg)
 
 [Dromoka's Command](https://web.archive.org/web/20150824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) | Art by [James Ryman](https://web.archive.org/web/20150824000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22James%20Ryman%22%5D)
 
@@ -168,7 +168,7 @@ Before I begin walking you through the changes, I need to explain something very
 
 Starting with *Battle for Zendikar* block in September 2015, each block will have one large set that introduces the world and one small set that builds upon it. (I should note that this is the default and we reserve the right to have sets of different sizes if it serves the block.) Blocks will no longer have a third set.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/en_change1.png)
+![](https://i.ormos.uk/59/32/593260e59d964b884d71b645fe37c415e05486f7bd2682a6b03d971912dc9219.png)
 
 **Change #2: Beginning in the Fall of 2015, *Magic* Will Have Two Blocks Per Year** 
 
@@ -176,7 +176,7 @@ Here's the typical schedule of the *Magic* year, with all the usual caveats abou
 
 **Change #3: Beginning in 2016, the Core Sets Are No More**
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/en_change2-3.png)
+![](https://i.ormos.uk/c1/70/c1709f83b3d1d2f578f21d99c62011cceb0165d4ae88c513b3d575ef8376fd67.png)
 
 The summer of 2015 will have the last core set release, and in 2016, the summer set will be the second set of the block that started in spring of 2016.
 
@@ -184,9 +184,9 @@ The summer of 2015 will have the last core set release, and in 2016, the summer 
 
 This in some ways isn't a change, but rather an adaptation to match the new Two-Block Paradigm. The first set of a block has always caused a rotation in the past. The Two-Block Paradigm just means that this now happens twice a year (in the fall *and* in the spring) rather than just in the fall.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/en_change4-5_pt1.gif)
+![](https://i.ormos.uk/06/04/0604542372671bdecc6107f68b36d3491bfdba2c6c19a4cdf8ea60c60cdacc6c.gif)
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/en_change4-5_pt2.gif)
+![](https://i.ormos.uk/84/e4/84e44ea7777f389f508374b02f56dbf9fbddf93498804a8d83b91f2d8c7c2279.gif)
 
 **Change #5: Beginning in 2016, Standard Will Be Three Blocks Rather Than Two Blocks**
 
@@ -194,7 +194,7 @@ To keep the metagame more robust, we are changing the size of Standard. This cha
 
 Let me show you a chart to explain how this will work.
 
-![](http://media.wizards.com/2015/images/daily/en_schedule2.gif)
+![](https://i.ormos.uk/25/d8/25d84d4ee03c868c10bf0d6cd64bc4b77cb5ec87a24afc4c0c6c1cf798ac1fd7.gif)
 
 <table><tbody><tr><td><strong>Time of Release</strong></td>&#10;			<td><strong>Large Set Released</strong></td>&#10;			<td><strong>Block/Sets Rotating Out</strong></td>&#10;			<td><strong>Standard, in Blocks</strong></td>&#10;		</tr><tr><td>&#10;			<p>Fall 2014</p>&#10;			</td>&#10;			<td>&#10;			<p><em>Khans of Tarkir</em></p>&#10;			</td>&#10;			<td>&#10;			<p><em>Return to Ravnica</em></p>&#10;			</td>&#10;			<td>&#10;			<p>Still two three-set blocks</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Spring 2015</p>&#10;			</td>&#10;			<td>&#10;			<p><em>Dragons of Tarkir</em></p>&#10;			</td>&#10;			<td>&#10;			<p>Nothing rotates</p>&#10;			</td>&#10;			<td>&#10;			<p>Still two three-set blocks</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Fall 2015</p>&#10;			</td>&#10;			<td>&#10;			<p><em>Battle for Zendikar</em></p>&#10;			</td>&#10;			<td>&#10;			<p><em>Theros</em> block</p>&#10;			</td>&#10;			<td>&#10;			<p>Still two three-set blocks</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Spring 2016</p>&#10;			</td>&#10;			<td>&#10;			<p>&quot;Tears&quot;</p>&#10;			</td>&#10;			<td>&#10;			<p><em>Khans of Tarkir</em> and <em>Fate Reforged</em></p>&#10;			</td>&#10;			<td>&#10;			<p>Now three two-set blocks</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Fall 2016</p>&#10;			</td>&#10;			<td>&#10;			<p>&quot;Lock&quot;</p>&#10;			</td>&#10;			<td>&#10;			<p><em>Magic Origins</em> and <em>Dragons of Tarkir</em></p>&#10;			</td>&#10;			<td>&#10;			<p>Three two-set blocks</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Spring 2017</p>&#10;			</td>&#10;			<td>&#10;			<p>&quot;Barrel&quot;</p>&#10;			</td>&#10;			<td>&#10;			<p><em>Battle for Zendikar</em> block</p>&#10;			</td>&#10;			<td>&#10;			<p>Three two-set blocks</p>&#10;			</td>&#10;		</tr></tbody></table>
 

@@ -77,7 +77,7 @@ To play first is to make the popular choice. If you choose to play first 100% of
 
 But don't stop reading just yet! It's important to understand the reasons behind the decision. Even more, it's important to understand how whether you're on the play or on the draw can change the dynamics of the rest of the game.
 
-![](http://media.wizards.com/2015/images/daily/cardart_KZrolv1MSl.jpg)
+![](https://i.ormos.uk/12/62/12625e3c043af7eee650f71209a57bad09e67c79a5accfe848ccce6f7afd389c.jpg)
 
 Learn from the Past | Art by [Chase Stone](https://web.archive.org/web/20150316000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Chase+Stone%22%5D)
 
@@ -93,7 +93,7 @@ The advantages of going first are magnified based on the speed and power level o
 
 Being on the play or the draw is sometimes fairly unimportant in Limited, but can mean life or death in fast formats like Modern and Legacy.
 
-![](http://media.wizards.com/2015/images/daily/cardart_fcn1bqaz5R.jpg)
+![](https://i.ormos.uk/6a/1a/6a1a64cd6a4a80eccbce3ed02953e42dd2bb30587f87a63b266ac3e81cdc6e48.jpg)
 
 Mountain | Art by [Titus Lunter](https://web.archive.org/web/20150316000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Titus%20Lunter%22%5D)
 
@@ -113,7 +113,7 @@ It's also better to be on the draw if you have a bad hand. If you mulligan to fo
 
 The trouble, of course, is that you don't know what each player's hand is going to look like until after you've chosen either to play first or to draw first. This fits with the issue of speed and power, mentioned above. In formats where the decks are faster and more consistent, the advantages of being on the draw are not likely to be important. In a format like Sealed Deck, however, where a shaky mana base and a low power level might lead players to be slower out of the gates, these advantages could prove helpful.
 
-![](http://media.wizards.com/2015/images/daily/cardart_0qCKjH3pVR.jpg)
+![](https://i.ormos.uk/30/5c/305cb1905ecd70303c08d68f239697537c94c24c72c22fc2ae3c32974885ff00.jpg)
 
 Island | Art by [Florian de Gesincourt](https://web.archive.org/web/20150316000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Florian%20de%20Gesincourt%22%5D)
 
@@ -186,7 +186,7 @@ All that said, there can exist a perfect set of circumstances where it is in you
 
 Such circumstances come up regularly in Sealed Deck (although not always, and perhaps not even a majority of the time), they come up occasionally in Booster Draft, but they almost never come up in Constructed. I have chosen to draw first in Constructed before, but only under the most extreme and unlikely conditions.
 
-![](http://media.wizards.com/2015/images/daily/cardart_SK2ml1KkXg.jpg)
+![](https://i.ormos.uk/20/ad/20ad454caa92731e5b2316ec1c98f7e1b9855b3b8ef4a2c3b2f7de3cd154891d.jpg)
 
 Anticipate | Art by [Lake Hurwitz](https://web.archive.org/web/20150316000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Lake%20Hurwitz%22%5D)
 

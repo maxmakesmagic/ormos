@@ -79,7 +79,7 @@ The Sultai are known as the ruthless clan. They take any and every advantage and
 
 The Sultai just give you a push into a pit of crocodiles and end it now.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DeadDrop.jpg)
+![](https://i.ormos.uk/95/2a/952a74a34fdd1d8a4ab7a15992b91c9fd165c4c4b18d18539b250f542c086a90.jpg)
 
 [Dead Drop](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dead+Drop) | Art by [Greg Staples](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Greg+Staples%22%5d)
 
@@ -166,7 +166,7 @@ I'm talking about those games where you can eliminate an opponent on turn four, 
 
 Or are you?
 
-![](http://media.wizards.com/2015/images/daily/cardart_tasigurscruelty.jpg)
+![](https://i.ormos.uk/03/b9/03b901c87e8e15798aed8dcbc83d72614cbb43f18a2858d6121b38c2b64b0116.jpg)
 
 [Tasigur's Cruelty](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%27s+Cruelty) | Art by [Chris Rahn](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Chris+Rahn%22%5D)
 
@@ -184,7 +184,7 @@ Often this is an ideal solution. Many players who are eliminated early are simpl
 
 In situations where there aren't multiple opponents, a variant called Respawn is an option. Former Serious Fun writer, Kelly Digges, [wrote about this variant](/en/articles/seriousfun/2009/02-24-play-it-again). Roughly, it involves the eliminated player rejoining the game, either with the same deck or a new deck. The player gets three consecutive turns, then the game continues. As with any format, there are some issues, and certainly ways to break the format, but the format certainly eliminates the downside of a player waiting for a game to end.
 
-![](http://media.wizards.com/2015/images/daily/cardart_SibsigMuckdraggers.jpg)
+![](https://i.ormos.uk/01/11/011159a5d97e7db1df9293a5092f956a63e3826ed0e726986559df54dcbebd1d.jpg)
 
 [Sibsig Muckdraggers](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sibsig+Muckdraggers) | Art by [Zack Stella](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zack+Stella%22%5d)
 
@@ -198,7 +198,7 @@ The answer could be on the psychological level: acceptance.
 
 If your group understands that early eliminations can happen, and the players involved truly accept it, that may be all you need to remove the dichotomy between fun and the correct strategic play. Getting an entire group to this stage of acceptance is not easy, but it can be done. For many players, understanding the reason for the early elimination makes it easier to take. When you couple it with the idea that players are often eliminated early because they are seen as the primary threat, it can make acceptance much easier. When players associate an early elimination with a belief that your friends and players view you and your deck as the most serious threat on the board, an early elimination can bring the satisfaction that you are deemed one of the more talented players in the group. While that is not always the case, it can make an early elimination more tolerable.
 
-![](http://media.wizards.com/2015/images/daily/cardart_SultaiRunemark.jpg)
+![](https://i.ormos.uk/b9/4e/b94e536f3a0a4db16612d04235d39b1b0086ab807b6195c7a17d5c164c93ae3e.jpg)
 
 [Sultai Runemark](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Runemark) | Art by [Volkan Baga](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Volkan+Baga%22%5d)
 

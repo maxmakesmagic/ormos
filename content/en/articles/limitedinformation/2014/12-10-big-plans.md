@@ -83,7 +83,7 @@ But if we change the coin to say, a four-sided die, the equation changes. Now we
 
 In drafting, we have to make a similar calculation. By going after a niche archetype that needs certain cards to be opened and for them to reach us in the draft, we are taking on significant risk. Does the reward justify the risk?
 
-![](http://media.wizards.com/2014/images/daily/cardart_briberspurse.jpg)
+![](https://i.ormos.uk/56/b3/56b358ec415bd563634ae0af6dd1f3b19c94b85c76634982055882e237c03187.jpg)
 
 [Briber's Purse](https://web.archive.org/web/20141210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Briber%27s+Purse) | Art by Steve Argyle
 

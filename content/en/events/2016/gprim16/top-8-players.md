@@ -216,4 +216,4 @@ After 15 rounds of Standard, with a total of 881 others eliminated, only eight p
 
 * * *
 
-![](http://media.wizards.com/2016/events/gprim16/gprim_t8_all.jpg)
+![](https://i.ormos.uk/44/aa/44aaa2f54883ddaade770fe55e6b9fcc6f84cbdca4efa2ba2bd89e651fc6c41d.jpg)

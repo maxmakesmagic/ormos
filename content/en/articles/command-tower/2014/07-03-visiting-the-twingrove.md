@@ -85,7 +85,7 @@ render_recovery:
 ---
 There's an idea I keep coming back do that many of you share too: Lands are where it's at in Commander.
 
-![](http://media.wizards.com/images/magic/daily/ct/2014/olmddi3gkn_cardart1.jpg)
+![](https://i.ormos.uk/53/48/53486e79a879c0f34badbce8e9c35d174fb2cb60057b167b30a6eb0f298aa066.jpg)
 
 [Forest](https://web.archive.org/web/20140703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=249720) | Art by [Noah Bradley](https://web.archive.org/web/20140703000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Noah+Bradley%22%5D) 
 
@@ -129,7 +129,7 @@ So, of course I asked you to consider your Commander decks that work well with a
 
 Of all her abilities, there's one that jumped out at me above the others:
 
-![](http://media.wizards.com/images/magic/daily/ct/2014/olmddi3gkn_cardsection.jpg)
+![](https://i.ormos.uk/b4/13/b413afe106f1ab072515d28eb2f31c92681b7346c12bdc823196f357e1771505.jpg)
 
 While the original [Garruk Wildspeaker](https://web.archive.org/web/20140703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Wildspeaker) might lend himself to a whole variety of cheeky lands ([Cabal Coffers](https://web.archive.org/web/20140703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Coffers), [Gaea's Cradle](https://web.archive.org/web/20140703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Cradle), [Oran-Rief, the Vastwood](https://web.archive.org/web/20140703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oran-Rief%2C+the+Vastwood), [Thawing Glaciers](https://web.archive.org/web/20140703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thawing+Glaciers), and many more!), Nissa's ability is one I can't wait to pair with [Vernal Bloom](https://web.archive.org/web/20140703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vernal+Bloom) or [Gauntlet of Power](https://web.archive.org/web/20140703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gauntlet+of+Power) to generate an unbelievable amount of mana. 
 

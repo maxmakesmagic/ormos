@@ -106,7 +106,7 @@ Vidugiris successfully avoided the Ascendancy in the first game, and just played
 
 Once he could safely spend his turn casting [Treasure Cruise](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise), his next was building an army. Vidugiris won shortly after that. 
 
-![](http://media.wizards.com/2014/events/gpnas14/R10%20%2822%29%20Black,%20Severa,%20Vidugiris.JPG)
+![](https://i.ormos.uk/fe/9d/fe9d41df356d3deed0412d3436b3abcd33a8b1964983ab999d1d5f5d2887cb16.jpg)
 
 *(22) Sam Black, Matt Severa, Gaudenis Vidugiris* 
 

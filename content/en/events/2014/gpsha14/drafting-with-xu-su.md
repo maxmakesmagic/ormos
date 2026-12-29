@@ -63,7 +63,7 @@ Xu Su is one of the most experienced players in all of China. Ever since placing
 
 Entering Pod 1 for the second draft with a 11-1 record, he would probably need only a win and a draw to secure his berth for the final draft of the day.
 
-![](http://media.wizards.com/2014/events/gpsha14/Xu-Su.jpg)
+![](https://i.ormos.uk/78/1b/781bb5484df1177bb6a60157589ff5cd514b3a1df7d38eefb6ea913dc0594145.jpg)
 
  *Xu Su* 
 

@@ -60,7 +60,7 @@ I talked to four players who all acknowledged they received very strong pools. T
 
 There were rumblings about Vancouver-ite Mani Davoudi’s deck percolating around the halls, but it was pretty mysterious, and often elusive. I would hear about a fleeting card or two, and I couldn’t seem to find Davoudi in the sea of people. With basically eight Grand Prix going on, finding anything or anyone is a Herculean challenge. I finally caught him as pairings were being posted—only getting a minute or two with him—and even when I saw the deck, it was only for an instant. Like that one photo of Bigfoot. But, man, was it beautiful. Just like that one photo of Bigfoot.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/gpveg15_sealed_mani-davoudi.jpg)
+![](https://i.ormos.uk/34/0f/340f874ce817bbc5b025f81ac1f774ab88880141b28dfe1348d785a489cc5fff.jpg)
 
 Davoudi’s deck had two copies of [Scatter the Seeds](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scatter+the+Seeds), two [Scion of the Wild](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scion+of+the+Wild)s, and a [Spectral Procession](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Procession), which were joined by a [Selesnya Guildmage](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Guildmage), a [Wilt-Leaf Liege](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wilt-Leaf+Liege), and an [Elesh Norn, Grand Cenobite](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elesh+Norn%2C+Grand+Cenobite) to top it off. Add a few dollops of removal—an [Oblivion Ring](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring) here, a couple Sunlance there—a couple solid cards like [Kozilek's Predator](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Predator) and some [Nest Invader](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nest+Invader), and the deck basically built itself.
 
@@ -70,7 +70,7 @@ Madisonian Matt Severa’s list was even more straight forward.  “Well, I hav
 
 “We’ve been practicing Sealed for a while now, and it’s rare to see a two-color deck this good.” He continued, “Even then, I’ve seen like one or two tokens decks. Not any build like this.”
 
-![](http://media.wizards.com/2015/events/gpveg15-1/gpveg15_sealed_matt-severa.jpg)
+![](https://i.ormos.uk/61/37/613791e1ba8131886243c73a03889fc03fb25fa9079fd07bb0c157dc60c72164.jpg)
 
 The two were hanging around the top tables all day, and understandably so. Unicorns should be leading the charge.
 
@@ -78,7 +78,7 @@ The two were hanging around the top tables all day, and understandably so. Unico
 
 Pro Tour Paris winner, Ben Stark is playing 16 lands, including two on-color bouncelands and two cyclers. When you have cards like [Profane Command](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Profane+Command), [Mirror Entity](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Entity), two [Pelakka Wurm](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pelakka+Wurm)s, and a [Savage Twister](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Twister), you’re going to play all of them if you can. And whether you can will come down to lands. After giving a dissection of his land split and his [Fiery Fall](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Fall) and [Sylvan Bounty](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Bounty), Stark said, “It’s pretty much perfect.”
 
-![](http://media.wizards.com/2015/events/gpveg15-1/gpveg15_sealed_ben-stark.jpg)
+![](https://i.ormos.uk/b5/ba/b5ba9d2e02cae3dbbd7045ae52be4fc9b3fdd2d0a5a8e50b970437e3c01aee9d.jpg)
 
 “I love Sealed formats that are multi-colored, rather than two-colored.” Stark continued, “Whether you go three-color, four-color, or five-color is hard, and it’s lots of fun.” This was a sentiment players like Jon Stern echoed exactly. It’s a skill-testing format, and you get rewarded if you pass the test.
 
@@ -86,7 +86,7 @@ Second-ranked Sam Black went even a little further when he talked about the land
 
 Black was extremely happy with his pool (which Stark said he put in the top 2% of all pools), and was happier to get it than he would have with one of the linear decks. “I think the super-linear decks are a little overrated. They all,” he paused, “have bad matchups. I mean, even if I had the best artifact deck, I’d still want a second deck to side into when they bring in all their artifact removal.”
 
-![](http://media.wizards.com/2015/events/gpveg15-1/gpveg15_sealed_sam-black.jpg)
+![](https://i.ormos.uk/24/54/2454ccc256f6c4ef7eec8e53333bb154852c48975b080ea4bfb0c1ecb9339064.jpg)
 
 Despite Black’s apprehension to the synergy strategy, it was working like charm for both Severa and Davoudi.
 

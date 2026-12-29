@@ -79,7 +79,7 @@ Sun's deck was, perhaps, a little more exciting. With two copies each of [Jugger
 
 It was a strange start for the top ranked player. While Rietzl swarmed the board with three copies of [Generator Servant](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Generator+Servant) – two of which traded early – it was Sun that ran into trouble stuck on three lands. Stranded cards in Sun's hand meant Rietzl's slower start could have taken off, but he seemed to find more lands than he needed. 
 
-![](http://media.wizards.com/2014/events/gpslc14/sun_rd13.jpg)
+![](https://i.ormos.uk/d6/fd/d6fd347d5a326278058ac14e69de5f92336f1994c9b982d5a637c47df6510ddf.jpg)
 
 *Allen Sun wanted to hold the King of the Hill crown, but his mana wasn't cooperative.* 
 

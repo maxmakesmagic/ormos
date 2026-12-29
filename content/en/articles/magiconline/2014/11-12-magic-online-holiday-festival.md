@@ -67,7 +67,7 @@ If you qualified through Legacy, you might be asking yourself, “Why should I b
 
 Not enough Vintage for you? The oldest format deserves some gold treatment; we’ve decided it’s time for the return of an old *Magic Online* favorite: Gold queues! These 2-player Vintage queues have an entry fee of 10 event tickets, and award the match’s winner five *Khans of Tarkir* boosters!
 
-![](http://media.wizards.com/2015/mtgo/image_holiday_cube_booster_v5.png)
+![](https://i.ormos.uk/b7/6c/b76cdc12df7cf370d242ac30cf2eb6e022d9d2c301c199acdd104e9556b08310.png)
 
 Holiday Cube Booster Pack
 

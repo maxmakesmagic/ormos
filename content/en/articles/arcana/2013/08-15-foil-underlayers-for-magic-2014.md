@@ -105,7 +105,7 @@ And lastly I wanted to show you all Dark Prophecy.
 
 ![](https://i.ormos.uk/ff/84/ff844cf9cba4dbbcce8987395371c40c2ff6061bbf7218a0848f266cb00f6f90.jpg) ![](https://i.ormos.uk/3e/e7/3ee7b85616b0da0037d7fdbad2384ab242853c02e345ee3fb2b5a94877c017f1.jpg)  
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

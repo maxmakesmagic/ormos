@@ -106,7 +106,7 @@ It had been a very good plan. Synchronize a hedron network with Khalni Heart, an
 
 The plan was good, but the plan had failed. The idea that some Planeswalker other than Nahiri would actually want to save this horrible plane had really not factored highly into my thought process. I had contingencies in place for *her*, but I admit I wasn't prepared for an insane Joraga who could draw upon the heart of a dying world showing up *hours* before my ritual would have been complete, upending a century's worth of work, and burying me alive.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Nissas-Renewal.jpg)
+![](https://i.ormos.uk/bd/34/bd346c7e4feaab832ab35f8fac2ed01bf382a452ded6c1216dd74f35ded016b7.jpg)
 
 [Nissa's Renewal](https://web.archive.org/web/20151126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Renewal) | Art by [Lius Lasahido](https://web.archive.org/web/20151126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Lius+Lasahido%22%5d)
 
@@ -120,7 +120,7 @@ Option two: I go after the elf, and take the Heart back. Complication: Taking on
 
 Option three: Team up with a greater power. Oh, it's never my first choice, but sometimes it's the only way. I had studied the Eldrazi almost as thoroughly as I had studied the hedrons. While they couldn't be bargained with, they had shown themselves willing to work through allies—old Kalitas learned that the hard way—and I would certainly relish helping them bring this world to ashes and end. But then what? They have no sense of gratitude, no sense of fairness. The idea that they would reward me in any way would be impossibly alien to them. A pyrrhic victory is merely the most palatable kind of defeat.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Sire-of-Stagnation.jpg)
+![](https://i.ormos.uk/f3/9f/f39f077028ef361125243bc663f8eae49d3a14cd8d7fbd3e588a6ec26c88c1ed.jpg)
 
 [Sire of Stagnation](https://web.archive.org/web/20151126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sire+of+Stagnation) | Art by [Tyler Jacobson](https://web.archive.org/web/20151126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Tyler+Jacobson%22%5d)
 
@@ -149,7 +149,7 @@ Well. That had been enough sentiment to last me another decade. Or, more likely,
 
 I ran a pulse of magic through two of the larger hedrons in my network, and they floated up above the sand, turning themselves slowly until they found alignment. From there, I activated the keystone and moved it slowly around the pair, feeling the push and pull of energy from the stones. Lithomancy was a subtle art, and though I knew I had only scratched the surface of it, it still offered me a versatility of magic that I had not known before. The basic function of a hedron is to redirect energy—but that simple function can be used to empower, summon, imprison, or destroy.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Lithomancers-Focus.jpg)
+![](https://i.ormos.uk/32/8f/328ffee734f346cb3f909b38e385ce1bc92121ada8dd9da57b0d1f8dfe219f19.jpg)
 
 [Lithomancer's Focus](https://web.archive.org/web/20151126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lithomancer%27s+Focus) | Art by [Cynthia Sheppard](https://web.archive.org/web/20151126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Cynthia+Sheppard%22%5d)
 
@@ -171,7 +171,7 @@ As I covered the miles on my approach to Sea Gate, it was clear that I was headi
 
 I could hear the roar of battle from miles away. Such a beautiful thing. But it was nothing compared to what I saw when I crested the wall.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Aligned-Hedron-Network.jpg)
+![](https://i.ormos.uk/c1/1f/c11f0bc4f26f7fa2d664e4cb100a87414b70f79e2860896eefd95cc296e935d9.jpg)
 
 [Aligned Hedron Network](https://web.archive.org/web/20151126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aligned+Hedron+Network) | Art by [Richard Wright](https://web.archive.org/web/20151126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Richard+Wright%22%5d)
 
@@ -185,7 +185,7 @@ Only a fool plans on luck, but it is a greater fool who fails to take advantage 
 
 I found a good vantage point to study the network, gently displacing the kor sentries who had been using it as a lookout station. The network was straining to contain Ulamog, but the titan was starting to weaken as well. I was impressed. The Zendikari might have actually been able to kill it. Full marks for effort and inventiveness. But it was time to add a minor wrinkle to that plan.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Demons-Grasp.jpg)
+![](https://i.ormos.uk/80/8e/808eebe4c074f4b8fba4b6677814a17345905dce3282e0039251679be0ebd551.jpg)
 
 [Demon's Grasp](https://web.archive.org/web/20151126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demon%27s+Grasp) | Art by [David Gaillet](https://web.archive.org/web/20151126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22David+Gaillet%22%5d)
 
@@ -213,7 +213,7 @@ There was one last thing I needed to do first.
 
 Deep beneath the surface, it was already beginning to stir. I whispered to it, heedless of distance. I dared not focus my mind too directly on it—reality recoiled and splintered merely from my thoughts approaching. But the power was there, and power spoke to power. It did not have a consciousness, not in any sense I could describe, but it had a *will*, and that will wanted nothing more than to be given purpose.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_-VxY1TFS7My.jpg)
+![](https://i.ormos.uk/3b/e7/3be772fa8a5f8908ffa0ab3e4b2bb6330432abd45e1a333a46f9741e674582f7.jpg)
 
 [Ob Nixilis Reignited](https://web.archive.org/web/20151126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis+Reignited) | Art by [Chris Rahn](https://web.archive.org/web/20151126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Chris+Rahn%22%5d)
 

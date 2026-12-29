@@ -64,7 +64,7 @@ Slind is a Spokane, Washington native and today he capitalized on his 9-0 finish
 
 Slind had drafted a powerful, three-color deck with a healthy colorless bent. It was full of stompers like [Reality Smasher](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Smasher), but it was definitely not as quick as Jansen's deck. “I'm going to have to try to survive the first five turns. If I can do that, I think I can turn the corner,” Slind said. We'll see how it plays out.
 
-![](http://media.wizards.com/2016/events/gpvan16/SF---Slind.jpg)
+![](https://i.ormos.uk/44/67/44671de1f2c3dd45341e3c4cb074acaf6e65a5514c6f01f556d1e2c11bec1a14.jpg)
 
 **The Games**
 
@@ -90,7 +90,7 @@ Jansen tried to find a way out of it—he had finally hit his eighth land to ign
 
 Slind's deck did exactly what he said it needed to do. It survived, then turned the corner. Just one more time.
 
-![](http://media.wizards.com/2016/events/gpvan16/SF---Jansen.jpg)
+![](https://i.ormos.uk/53/d8/53d882cc7e12de178cfc16d022924516d1b15afff3eed9f17b41eaca1790d5fa.jpg)
 
 In the third game, Jansen was back on the play—a scary thought for Slind. But again Jansen lacked a play until the third turn with an [Eldrazi Skyspawner](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Skyspawner). However, Slind was yet to show a flyer, so perhaps the Skyspawner would do some work.
 

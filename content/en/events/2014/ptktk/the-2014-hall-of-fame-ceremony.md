@@ -58,13 +58,13 @@ Pro Tour Historian and Master of Ceremonies Brian David-Marshall guided the clos
 
 Regretfully, Guillaume Wafo-Tapa was unable to attend this weekend, due to unavoidable prior commitments which his schooling, although that didn't stop BDM light-heartedly claiming that it was because he was still playing a control mirror match from Pro Tour *Magic 2015* in Portland. Via the wonders of modern technology (mostly a speech he prepared earlier and emailed through to us), Wafo-Tapa spoke about how much of an honor it was to be inducted into the Hall of Fame, and how intimidating it was to now be considered alongside of the heroes he'd spent so many years looking up to. He thanked his friends who helped him get to this point.
 
-![](http://media.wizards.com/2014/events/ptktk/wafo_tapa.jpg)
+![](https://i.ormos.uk/63/a7/63a7296d54360923cc8a6786814643bc7e782c157d3fa6a9ad4966fdb30ea956.jpg)
 
 *Though unavoidable schedule conflicts prevented him from attending, Hall of Famer Guillaume Wafo-Tapa was able to deliver his speech through the host during the Hall of Fame celebration.*
 
 Paul Reitzl then took to the stage and fondly remembered his late Grandfather, who played an important and formative role in Reitzl's love of gaming. Reitzl's girlfriend also presented him with a professionally printed book entitled "The Adventures of Little Darwin" which apparently catalogues every decklist he's ever had success with, every article he's written, every feature match written about him, and man, I dunno, probably every tweet posted by or sent to @paulrietzl on Twitter, too. It looked that awesome.
 
-![](http://media.wizards.com/2014/events/ptktk/rietzl_hof.jpg)
+![](https://i.ormos.uk/45/cd/45cdfae65a4311fb3252dd4d70f6f9aa87f844df5ad24cf93f4332167f5ba3a1.jpg)
 
 *Hall of Famer Paul Rietzl*
 

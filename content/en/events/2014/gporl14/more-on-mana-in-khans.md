@@ -96,7 +96,7 @@ Sol Malka won Grand Prix Tampa over a decade ago, and never stopped cracking boo
 
 "I like talking about mana and mana bases," Malka said. "Back in *Invasion*, the first time I played Nationals, I had a [Grixis](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grixis) deck and [Crosis, the Purger](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crosis%2C+the+Purger) primarily in black and I was cutting more powerful cards in favor of more black to decrease my chances of not casting my spells."
 
-![](http://media.wizards.com/2014/events/gporl14/gporlando_malka-mana.jpg)
+![](https://i.ormos.uk/5d/bb/5dbb45259bf380813ea3e8a224e67dfbd0023c187046a89a1d2d352515d62e20.jpg)
 
 *Sol Malka has played *Magic* for well over a decade. Limited, it turns out, is an ever-appealing prospect.* 
 

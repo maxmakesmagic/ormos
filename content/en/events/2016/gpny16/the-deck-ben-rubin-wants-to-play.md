@@ -143,7 +143,7 @@ Rubin tried a few different decks leading up to the weekend of Grand Prix New Yo
 
 “I tried some control decks with [Languish](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish), but they weren’t impressing me. Then I tried a Red-White deck that wasn’t great. I really liked [Lightning Axe](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Axe) and I thought it’d be good if I could discard [Deathmist Raptor](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor) to it.”
 
-![](http://media.wizards.com/2016/events/gpny16/Rubin1.jpg)
+![](https://i.ormos.uk/9d/d7/9dd7e795bd77ea03cf160a7138efa422f05a082c5578e21fe3d0031a9d0f6a5e.jpg)
 
 A bit of brewing later and Rubin was starting to put together an entirely new Standard strategy.
 

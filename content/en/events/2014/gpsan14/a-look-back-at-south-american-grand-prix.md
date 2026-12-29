@@ -58,7 +58,7 @@ South America has been hosting Grand Prix since the earliest days of professiona
 
 I'll let a picture do the talking first.
 
-![](http://media.wizards.com/2014/events/gpsan14/GPRio98.png)
+![](https://i.ormos.uk/58/e1/58e1c15955f83d767b45d425486d469b216f2dd29696cb8d1db13229459ce324.png)
 
   
 

@@ -93,7 +93,7 @@ Modern is a format that consistently crosses the streams of past and present. Wi
 
 The overlap? *Kamigawa* and *Innistrad* blocks.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc198_blended.jpg)  
+![](https://i.ormos.uk/d5/d9/d5d9d37d83772ddeace3327b1b36ecb512b59e7319c3ee459d873975c1b713c6.jpg)
 
 *Kamigawa* certainly had its Spirit tribal mojo going on. Spirits were a major theme of the block, and several mechanics interacted between them. On *Innistrad*, Spirits have a small tribal component as well.
 
@@ -179,7 +179,7 @@ The Battle Plan
 
 [Tallowisp](https://web.archive.org/web/20120605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tallowisp) is a bit of an oddball card that received very little fanfare when it was initially printed. However, this certainly isn't the first time The Little Spirit That Could has made a run at Constructed.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc198_tallow.jpg)
+![](https://i.ormos.uk/fb/d2/fbd2635c5a68a4bcfe02a1c73c3e2ee53eb1d93dc6d67229ff16cfb0c936dc12.jpg)
 
 [Tallowisp](https://web.archive.org/web/20120605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tallowisp) | Art by [Ron Spears](https://web.archive.org/web/20120605000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Ron+Spears%22%5D)
 
@@ -237,7 +237,7 @@ If this deck wants a four-drop creature, [Dungeon Geists](https://web.archive.or
 
 This deck features four huge, top-end creatures.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc198_four.jpg)  
+![](https://i.ormos.uk/8e/6b/8e6b506c04a7d8f4a42850d9d6e242c979ed590abedbd62b7a1724b10b01e30a.jpg)
 
 The idea is sound—survive until you can slam down one of these, then proceed to victory. The problem is, that doesn't work as well as you might think.
 
@@ -303,7 +303,7 @@ While you do have [Temporal Isolation](https://web.archive.org/web/2012060500000
 
 The big piece this deck was missing for its game plan was disruption, and the best form of disruption in blue is countermagic! The counterspells this kind of deck wants should cost one or two mana and be good at gaining tempo.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc198_remand.jpg)
+![](https://i.ormos.uk/99/65/9965a55965ecf80b991a70e55118b3dad3a5e708231594f979b3fd6afaa9a4fe.jpg)
 
 [Remand](https://web.archive.org/web/20120605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) | Art by [Mark A. Nelson](https://web.archive.org/web/20120605000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Mark+A.+Nelson%22%5D)
 
@@ -399,7 +399,7 @@ In a moment I'm going to give you a guide for how to sideboard with this deck—
 
 [Kataki, War's Wage](https://web.archive.org/web/20120605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kataki%2C+War%27s+Wage) is a Spirit, which works well with [Tallowisp](https://web.archive.org/web/20120605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tallowisp), and it also happens to be pretty good against the Affinity deck. It's certainly not anywhere close to the powerhouse it once was when Affinity had all of its artifact lands, but it's still a good card against the deck. I would also bring it in against any deck that plays more than a couple artifacts, such as Red-Green Urzatron.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc198_kataki.jpg)
+![](https://i.ormos.uk/6f/84/6f849483ce0f7cbec61a77d2ee18130de42fb961c0cb188a8b772bc2884e2948.jpg)
 
 [Kataki, War's Wage](https://web.archive.org/web/20120605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kataki%2C+War%27s+Wage) | Art by [Matt Thompson](https://web.archive.org/web/20120605000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Matt+Thompson%22%5D)
 
@@ -953,7 +953,7 @@ Why? There are two big reasons. One is so you have more time to work on decks to
 
 The second reason is so I'll have more time to look at and work on those decks. The more time I have to look through and think about the decks I work on, the more refined decks I can show off!
 
-![](http://media.wizards.com/images/magic/daily/rc/rc198_duels.jpg)
+![](https://i.ormos.uk/e9/ed/e9ed103075579c2f74d37d98e559ad58eada2994627d5de5c1fd4aea8a2245f5.jpg)
 
 This means that next week I'll be doing another "[Zero to Sixty](/en/articles/feature/2012/03-27-zero-to-sixty)" article—and it's about the right time for one anyway, considering I have a sweet new card from **Duels of the Planeswalker** to show off!
 

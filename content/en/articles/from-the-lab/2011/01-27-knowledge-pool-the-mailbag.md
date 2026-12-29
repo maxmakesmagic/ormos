@@ -169,7 +169,7 @@ render_recovery:
 ---
 Hello everyone, and welcome back to the first From the Lab since a small internet-based explosion hit my mailbox [last week](/en/articles/from-the-lab/2011/01-20-the-ultimate-think-tank). This explosion resulted due to a massive tidal wave of emails, which flooded my inbox. Apparently the synapse-shattering sickness that is Knowledge Pool cannot be contained to just one column.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl127_envelope2.jpg) 
+![](https://i.ormos.uk/f7/16/f716a3de61cfe22e3037a0580de89c75b8fc46f6cf3868a37b1a8dc0a2b9004d.jpg)
 
   
 
@@ -179,7 +179,7 @@ So back to Knowledge Pool, the card that finally broke my brain. I'm floored it'
 
 ### Perplexing Pool
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl127_knowledgePikmin.jpg) 
+![](https://i.ormos.uk/f6/0e/f60e30ce629dfa935bdb87c105ee8ad068e5ff344f8430161216a26614973c8b.jpg)
 
   
 
@@ -187,7 +187,7 @@ So back to Knowledge Pool, the card that finally broke my brain. I'm floored it'
 
 Will Cooper was excited about adding the Knowledge Pool to his already potent Sphinx-Bone Wand deck, which he kindly shared with me. As he said, "The deck might have to be reworked slightly to properly support Knowledge Pool, but it will definitely be worth it, because that can give me potentially TWO Sphinx-Bone Wand triggers for every spell I cast. Also, my deck is designed to cast lots and lots of cheap spells, so I should tend to get the majority of the good stuff that ends up in the Pool, especially if I up the number of instants that I can respond with if my opponent tries to snag something good from the Pool." Sounds synergistic to me.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl127_2Cards1.jpg) 
+![](https://i.ormos.uk/df/43/df43d985c28cfae5c1aaf0d2530ddbce7727a8a57963fdb7685ed2b6fc7dda01.jpg)
 
   
 
@@ -336,13 +336,13 @@ Nate explains: "There are a lot of obvious uses for Knowledge Pool. There are al
 
 Knowledge Pool triggers when you cast a spell and allows you to cast another spell. If both spells are Spirits, then all of your spiritcraft abilities will trigger twice. With a supercharged Elder Pine of Jukai/Loam Dweller/Soilshaper engine, or just a Kodama of the South Tree and a large army, it shouldn't be too hard to attack for the win.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl127_3Cards1.jpg) 
+![](https://i.ormos.uk/c8/5d/c85de8561e39011fd2ec27976f86aa2e8e2b53bd5f9b66c62aa071c19583cdc0.jpg)
 
   
 
 Of course, if your opponent tries to cast something scary, feel free to steal that instead. Gather Courage can potentially steal your opponent's best spell for no mana at instant speed. Meanwhile, most of your spells provide less of a benefit if your opponent manages to cast them. Most opponents won't be able to benefit from spiritcraft or pump Chameleon Colossus. There are several lands with useful abilities, which can be found using Elder Pine of Jukai but which your opponent cannot access with Knowledge Pool."
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl127_x.jpg) 
+![](https://i.ormos.uk/dd/25/dd25287316dc15e5dd26d3f29172acb785a0de023380af90397c0a75cd6aab15.jpg)
 
   
 
@@ -445,13 +445,13 @@ Many people were rather brutish about their use of Knowledge Pool (in a good way
 
 Nick wrote, "Trinket Mage to search for ![0 Mana](https://www.wizards.com/images/Symbols/Symbol_0_mana.gif) cost artifacts. Treasure Mage to search for Knowledge Pool. Leyline allows you to play the ![0 Mana](https://www.wizards.com/images/Symbols/Symbol_0_mana.gif) cost artifacts as instants (just in case your opponent tries to take advantage of you by casting an instant after you play Knowledge Pool). Preordain and Foresee to make sure you're not going to exile crap when you play Knowledge Pool (and obviously for some card draw). And Blightsteel just seems like a cool card to cast for zero."
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl127_blightCard.jpg) 
+![](https://i.ormos.uk/5c/de/5cde6a9676c99eed284ddb8c6b31fdbd0035061dc02bad9603af0a59865ac3f7.jpg)
 
   
 
 I love it. And by the way, people, we need a nickname for artifacts that Treasure Mage can fetch. Trinket Mage fetches "cogs." Something similarly monosyllabic and witty would be perfect.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl127_treasureCard.jpg) 
+![](https://i.ormos.uk/5d/69/5d6948677d8cf3423452dadfa6c241da2aaf200fa82ccc9c94db5113ad1de482.jpg)
 
   
 
@@ -563,7 +563,7 @@ There were a TON of suggestions for the [Pacts](https://web.archive.org/web/2011
 
 Ross wrote: "The goal for this deck goes something like this: Hold a Pact or three in a color your opponent can't pay, Second Sight to stack both decks the way you like them, then cast the Pool (or drop it in for ![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif) with the Transmuter). If there are any cards in the Pool that aren't Pacts (and you should have put them there on purpose), cast the ones from your hand to pull them out (they cost ![0 Mana](https://www.wizards.com/images/Symbols/Symbol_0_mana.gif)!). At the end of your turn, all your opponent can do is watch their spells get at sea—I mean in the Pool. And if they're in danger of casting two in the hopes of getting one back, another consequent-free Pact allows you to pull it out from under their nose!
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl127_3Cards2.jpg) 
+![](https://i.ormos.uk/61/05/610572b4c4b56f90f0dbfed9ab335e6e32533bb430dc427f93e6113af8952b15.jpg)
 
   
 
@@ -619,7 +619,7 @@ I dare you to play it and tell me what happens.
 
 Obviously the point is to cast your whole deck with Mind's Desire. I honestly don't know what happens after that. I also suggest not asking any judges who you plan to be friends with either.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl127_3Cards3.jpg) 
+![](https://i.ormos.uk/29/1f/291f66a6b74a9c6aebfa1ba2dcd1154ebe26acd18dbfa83eb23ec007cacb97a1.jpg)
 
   
 

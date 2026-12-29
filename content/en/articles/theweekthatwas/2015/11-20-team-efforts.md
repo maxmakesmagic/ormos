@@ -82,7 +82,7 @@ Blohon had some advice for players looking to play in a Standard Grand Prix. Eve
 
 Heading into the Top 8, Blohon was hoping to avoid the one Atarka Red matchup. Instead the Cabin Crew player faced off against three straight opponents from Team EUreka in Magnus Lantto, Martin Müller, and Simon Nielsen, all playing their team's [Rally the Ancestors](https://web.archive.org/web/20151120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Ancestors) deck. All three of those matches were long and grindy, and the last two matches went the full three games, but Blohon emerged the victor despite the youth and vigor of Müller and Nielsen.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20151120_Blohon.jpg)
+![](https://i.ormos.uk/73/4d/734d61e745888bd8b1cd43603e1584657262dbb325bf5cb87abd407424355121.jpg)
 
 *Lukas Blohon*
 
@@ -108,7 +108,7 @@ Tom Martell is always a threat to win a tournament, but he is a couple of years 
 
 Part of finding that balance has included finding the right team that would accommodate where he was in his life. Over the last several years, he has played with ChannelFireball, the Pantheon, and now Team Ultra Pro.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20151120_Martell.jpg)
+![](https://i.ormos.uk/2b/2c/2b2cbde2cd5137014261c4b8d6fab9e8645a140625d0fbb48907af4907b70ef5.jpg)
 
 *Tom Martell*
 
@@ -128,7 +128,7 @@ Heading into the Top 8, Martell knew he had a tough table with Owen Turtenwald a
 
 Martell and Black both ended up in green, but managed to avoid fighting over the same cards. Black fell in the quarterfinals, but Martell saved the best player for last as he had to get past former Player of the Year Owen Turtenwald in the finals. It was a matchup of players who have both won Grand Prix and have multiple Pro Tour Top 8 appearances. Exactly the type of matchup the hyper-competitive Martell wanted to have to go through in order to win.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20151120_Turtenwald.jpg)
+![](https://i.ormos.uk/47/28/47289d7a6509e1707dde193fd32ee91d57ff583f43a46d88bad2cfbb1d1aac2d.jpg)
 
 *Owen Turtenwald*
 
@@ -150,7 +150,7 @@ Check back next week for a closer look at the World *Magic* Cup teams. The event
 
 # October Player of the Month: Kazuyuki Takimura
 
-![](http://media.wizards.com/2015/images/daily/TWTW20151120_Kazuyuki.jpg)
+![](https://i.ormos.uk/d0/70/d07002c169036e71893fd9d61531a327cfe1a49d6e5e4d0c43ce2673f3cf787f.jpg)
 
 *Kazuyuki Takimura*
 

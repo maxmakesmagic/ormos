@@ -67,7 +67,7 @@ render_recovery: []
 
 ## *The Lord of the Rings: Tales of Middle-earth* Mastery Pass
 
-![MTG Arena Mastery Pass with Gandalf holding a staff with magic energy at the top, with a spring ent and an autumn ent in the background](https://media.wizards.com/2023/images/daily/sp2p93spuxlb.png) 
+![MTG Arena Mastery Pass with Gandalf holding a staff with magic energy at the top, with a spring ent and an autumn ent in the background](https://i.ormos.uk/ab/2c/ab2ccbbc4e1e7bd3b020331731b559f684b12c16e039d024fb6bc556ead6b370.png)
 
 ### AVATARS
 

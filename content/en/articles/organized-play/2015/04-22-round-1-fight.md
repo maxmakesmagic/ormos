@@ -78,7 +78,7 @@ While there is still a big prize on the line for the top finishers of an RPTQ, e
 
 Participants also get one of these deck boxes.
 
-![](http://media.wizards.com/2015/images/daily/MTG_RPTQ_deck.png)
+![](https://i.ormos.uk/84/6b/846b733609021f36860867cc4c62dc81f574dbf7f6430a92506ea0dfc45ff234.png)
 
 Not qualified for this weekend's RPTQ? That's too bad. The deck box is exclusive to this round of Regional Pro Tour Qualifiers. The [Liliana of the Veil](https://web.archive.org/web/20150422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil) promo, however, is available at the other rounds of RPTQs taking place in 2015, so there are still opportunities for you to get one.
 
@@ -90,7 +90,7 @@ There are 31 Regional Pro Tour Qualifiers taking place worldwide this weekend. I
 
 And now on to something that is taking place a little later than this Saturday…
 
-![](http://media.wizards.com/2015/images/daily/MTGMM2_black_Logo_Weekend.png)
+![](https://i.ormos.uk/12/0e/120e33e6a3679be2a91cb9130c06ea8ff73275704952d4211f972f2c8ed09dbc.png)
 
 *Modern Masters* Weekend—the multi-day celebration of Modern *Magic* across three very special Grand Prix—takes place at the end of May. Today, one of those GPs is our prime focus: Las Vegas.
 
@@ -111,7 +111,7 @@ Oh, and if you haven't done so already, pre-register while you're there. After a
 
 # 
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Kyoto-Black%202.png)
+![](https://i.ormos.uk/81/6b/816bb5a94aac28e74f61fd6e1728c4f7aca4493a17a013ffc4f9ab57f543621f.png)
 
 Grand Prix Kyoto went into the history books as Asia's very first Legacy Constructed Grand Prix. 1,943 players took their best shot at winning the Grand Prix title, with a variety of strategies. While [Delver of Secrets](https://web.archive.org/web/20150422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) decks may have been the most popular deck archetype of Day Two, it was Miracles that ended up being on the grand stage by the end of the tournament, as Kazuya Murakami faced off against veteran Yuuta Takahashi in an all-[Counterbalance](https://web.archive.org/web/20150422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance) finals.
 
@@ -137,7 +137,7 @@ In true Takahashi fashion—and as a player who owes his two prior Grand Prix tr
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/GP-City-Only-Krakow-Black%202.png)
+![](https://i.ormos.uk/36/ed/36ed62ef291e83a8099250aac43eceddadd510339cf6ca323d0645ce1aa355b8.png)
 
 While Kyoto was all Eternal all the time, Grand Prix Krakow was a continuation of the Pro Tour's Standard format. The big story from Krakow was all about Esper Dragons, the deck that made its debut via the ChannelFireball and Face to Face Games team members who played it at Pro Tour *Dragons of Tarkir*. The control deck put up big finishes in Krakow, landing six of its pilots in the Top 8.
 

@@ -77,4 +77,4 @@ For the Abzan Houses, it's the dragon's scale; for the Jeskai Way, the eye. The 
 
 And what's a wedge, you might ask? Well, we [discussed it quite a bit last week](/en/articles/arcana/2014/08-27-wedges-by-the-numbers), but if you missed it, maybe this will help.
 
-![](http://media.wizards.com/images/magic/daily/ld/2014/ktkwedge.gif)
+![](https://i.ormos.uk/94/db/94db4cffa8d289e12bf024bdcd8ce7301c1ca1a18c62b37441692857f253314b.gif)

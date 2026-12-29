@@ -274,7 +274,7 @@ I mean look at the [Top 8 decks](/en/events/2010/worlds10/2010-magic-the-gatheri
 
 Well ... I guess a different man might make the argument that the Guillaumes meeting in the finals with their three Grave Titan / two Sea Gate Oracle configurations might make for a different conclusion. But the point is the point: Sea Gate Oracles show you the path to take with your Grave Titans, if what you want is to win.
 
-![](http://media.wizards.com/images/magic/daily/td/td121_gravetitan.jpg) 
+![](https://i.ormos.uk/99/54/99545cf5143a8cb3cb3d04d15ef673328d03761af7549d3576f48a667e5395b1.jpg)
 
   
 
@@ -1030,7 +1030,7 @@ Meanwhile Australia's Adam Witton answered with a straight Merfolk deck, splashi
 
 And the Legacy side event looked like this:
 
-![](http://media.wizards.com/images/magic/daily/td/td121_chart.jpg) 
+![](https://i.ormos.uk/8f/9b/8f9b2947fd17f7870584cdcb318a83a8f1e282f27f4d952e41bd9f96b8d89fb7.jpg)
 
   
 

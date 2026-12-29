@@ -138,7 +138,7 @@ Once we have recognized which decks survive the rotation, the next step is to id
 
 The other big card we're losing is [Stubborn Denial](https://web.archive.org/web/20161221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stubborn+Denial). *Shadows over Innistrad* doesn't have a counterspell that's as efficient as [Stubborn Denial](https://web.archive.org/web/20161221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stubborn+Denial), but there are some great options in other Standard-legal sets. The first is [Clash of Wills](https://web.archive.org/web/20161221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clash+of+Wills). [Clash of Wills](https://web.archive.org/web/20161221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clash+of+Wills) is one of my favorite counterspells in Standard because it has the greatest opportunity to counter your opponent's best spells for only two mana. Another card that works here is [Warping Wail](https://web.archive.org/web/20161221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warping+Wail). While it only counters sorceries, it also has two other modes, making it incredibly versatile.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Asylum-Visitor.jpg)
+![](https://i.ormos.uk/90/e4/90e4a8623c676842820d277697f400e0c2f0d13e159ce2102284e25ceac10555.jpg)
 
 [Asylum Visitor](https://web.archive.org/web/20161221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Asylum+Visitor) | Art by [Bastien L. Deharme](https://web.archive.org/web/20161221000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Bastien+L.+Deharme%22%5d)
 

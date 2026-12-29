@@ -56,7 +56,7 @@ New Zealand is broken into two large island, North Island and South Island. The 
 
 # The Wellingtonians
 
-![](http://media.wizards.com/2015/events/gpauc15/GPNZ_Wellingtons.jpg)  
+![](https://i.ormos.uk/66/5b/665bddbb6b1b3c33509c16dc3e47c486729449167216c81ffce880eb04c35b44.jpg)\
 *Jamie McMahon, Jason Graham, Megan Kraemer, Keith Labad, and Louis Thomson-Gregg (not pictured Hamish Davel, Matthew Little, John Eastgate-Brown, Mark Tung, Stephen Morris, Ralph Tiu)*
 
 “We all play at the same store in Wellington, Cerberus Games. Keith, Hamish, Matt, John and I are staying at Base Backpakers together, about five minutes away.” said Megan. “Most of us caught the bus up as a unit. 10 hours on a bus was a bonding experience, and torture. We chatted, talked about the magic, and watched 30 Rock in the back seat.”
@@ -69,7 +69,7 @@ New Zealand is broken into two large island, North Island and South Island. The 
 
 # The Cantabrians
 
-![](http://media.wizards.com/2015/events/gpauc15/GPNZ_Christchurch.jpg)  
+![](https://i.ormos.uk/64/8e/648e81392431384e79eecb916f0d42f12c13e02efd424ea441bd8c8108967636.jpg)\
 *Chris Entwistle, Steven Pinkham, Sam Weily, Hayden Dale, and Dan Dan McKay (not pictured, Mo Nicholson)*
 
 “We play at The Wizard’s Retreat in Christchurch,” said Dan, “We played a few Sealeds together - well not sam, but the rest of us. But turns out he didn’t have to play anyway.”
@@ -84,7 +84,7 @@ New Zealand is broken into two large island, North Island and South Island. The 
 
 # The Southlanders
 
-![](http://media.wizards.com/2015/events/gpauc15/GPNZ_-Invercargill.jpg)  
+![](https://i.ormos.uk/c4/97/c4973704d45c421bc66c28c7ef75c07ac41744d5f634f0f0b90b4e87061556fc.jpg)\
 *Richard Wendell and Reegen Spencer*
 
 “We flew up separately from Invercargill.” explained Richard, “Reegen flew up with his family. Actually, It’s my first time to Auckland. There's no store in Invercargill, so we practice together as friends. I usually play with a group of older guys; We regularly meet up on a Wednesday night and play EDH. I played a wee bit online, but not a lot really, just sealed pools.”

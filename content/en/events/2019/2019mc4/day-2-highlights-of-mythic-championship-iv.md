@@ -73,7 +73,7 @@ render_recovery:
 
 # Meet the Top 8 of Mythic Championship IV
 
-![](http://media.wizards.com/2019/events/2019MC4/Top-8-Manuel-Lenz.jpg)
+![](https://i.ormos.uk/e8/83/e8839cf2af6a2dfbea72a84ca086c909cc9690ba4b35862d3c3852f069f79eba.jpg)
 
 #### Manuel Lenz
 
@@ -83,7 +83,7 @@ His favorite draft formats reflect his focus on finishing well. They include *Ka
 
 In Modern, he and a team of friends tested Urza ThopterSword against a lot of Izzet Phoenix, Eldrazi Tron, and Jund, because those were the match-ups with the most play to them. Lenz was particularly grateful to Immanuel Gerschenson, who first pointed him toward Urza ThopterSword. His favorite moments piloting the deck where when he knew he had the win – Teferi on the battlefield, and combo in hand. "You know, it's tough," Lenz said. "The people here have put a lot of work into preparing, and then you need a lot of luck to get into the Top 8."
 
-![](http://media.wizards.com/2019/events/2019MC4/Top-8-Alvaro-Fernandez-Torres.jpg)
+![](https://i.ormos.uk/a1/10/a1102f15cb0137e2e80eed9aec50fb79039601dc85adbebc9f844208ef945639.jpg)
 
 #### Alvaro Fernandez Torres
 
@@ -91,7 +91,7 @@ Alvaro Fernandez Torres comes from humble beginnings. Learning *Magic* in a smal
 
 Battling with hometown friends in the team trios RPTQ, they qualified for Pro Tour 25th Anniversary where they placed 14th—enough to earn qualification through Mythic Championship IV. Now "Varo" can be cheered on by his friends as he fights for the trophy on Sunday.
 
-![](http://media.wizards.com/2019/events/2019MC4/Top-8-Sean-Gifford.jpg)
+![](https://i.ormos.uk/a6/c7/a6c762223bf3b38f619188afb6f7d2dd38b7dc4923931fa88f1c7c80323c2dbd.jpg)
 
 #### Sean Gifford
 
@@ -99,7 +99,7 @@ Entering this Top 8, the Canadian native has a Mythic Championship career record
 
 Gifford streams at twitch.tv/BlinkyMTG and is active in the Canadian *Magic* scene. He's sure ot have plenty of fans watching from across the Atlantic.
 
-![](http://media.wizards.com/2019/events/2019MC4/Top-8-Thoralf-Severin.jpg)
+![](https://i.ormos.uk/36/0c/360cb7e9a1a484746db401a2a17d182831a4ff0a54513004028b8ccdce9c76d2.jpg)
 
 #### Thoralf Severin
 
@@ -107,13 +107,13 @@ The field may have been full of graveyard-centric decks and new cards this weeke
 
 What's old is good again, and Severin now has his first Mythic Championship Top 8 appearance to show for it. Fun fact: he tried out for the popular singing competition TV show *The Voice*, and made it quite deep into the process, just one step away from appearing on TV. That's not particularly relevant to his Top 8 run here in Barcelona, but it was enough for him to realize he doesn't enjoy spotlights and cameras – not that you could tell my his incredible run through the feature match area this weekend on his way to the Top 8.
 
-![](http://media.wizards.com/2019/events/2019MC4/Top-8-David-Mines.jpg)
+![](https://i.ormos.uk/04/a3/04a3ed6240f54595b707567ce3ac430699062b4b46de003fe8a36306ed0dc932.jpg)
 
 #### David Mines
 
 The perennial captain of Australian *Magic*, David Mines, has led his country to honors. With two World *Magic* Cup Top 8 appearances and a Grand Prix win to boot, the event Mines dreamed of winning the most was a Mythic Championship. With his last qualification on the line, Mines achieved his dream and looks to take another trophy on his long flight home.
 
-![](http://media.wizards.com/2019/events/2019MC4/Top-8-Juan-Jose-Rodriguez-Lopez.jpg)
+![](https://i.ormos.uk/01/ad/01aded9c88bbec171a3f916b84f063c91bd1bc066f330b552169a37450208312.jpg)
 
 #### Juan José Rodríguez López
 
@@ -123,13 +123,13 @@ He logged a lot of hours on *Magic Online* preparing for the tournament. "I prep
 
 To his friends: "Marquito, Cazadores de Iguanas (esos fenix buenos de Oli) y los q han estado aqui (Javi, Efren, Duri). Me lo merezco :)"
 
-![](http://media.wizards.com/2019/events/2019MC4/Top-8-Martin-Muller.jpg)
+![](https://i.ormos.uk/e3/50/e3508cde8d7eeb2fa871c995ecdc39954b0416b36359310e581d4cfbb48b9f16.jpg)
 
 #### Martin Müller
 
 After winning the World *Magic* Cup in 2014, and earning two Mythic Championship Top 8s at Pro Tour *Battle for Zendikar* and Pro Tour *Amonkhet*, Martin Müller felt his *Magic* career was winding down. Thanks to his Mythic Championship Team Series teammates helping him qualify for one last Mythic Championship, Müller put his sights on qualifying for the MPL. Notching his third Top Finish in Barcelona is the required step to winning the weekend and putting the MPL within his reach.
 
-![](http://media.wizards.com/2019/events/2019MC4/Top-8-Zhiyang-Zhang.jpg)
+![](https://i.ormos.uk/6a/2c/6a2cfb5c27e62efc07e7cb16731c66ab95cd763ce487a027568dee11f71468ee.jpg)
 
 #### Zhiyang Zhang
 
@@ -165,10 +165,10 @@ It came thanks to *Magic* Pro League member Christian Hauck, who drafted one of 
 
 If that didn't work, well, there was always Marit Lage's Slumber, and there's really no better way to do what Hauck pulled off in the feature match en route to a Top 16 finish than a simple before-and-after.
 
-![](http://media.wizards.com/2019/events/2019MC4/MC_Barcelona19_MaritLageBefore.jpg)  
+![](https://i.ormos.uk/d8/5d/d85d36268679659caa37289172e7aa46fbfedf928e18758c5adaa4e5b0ac26f0.jpg)\
 *MPL member Christian Hauck found Marit Lage where she slumbered...*
 
-![](http://media.wizards.com/2019/events/2019MC4/MC_Barcelona19_MaritLageAfter.jpg)  
+![](https://i.ormos.uk/f5/85/f58533076befcb758960c70531cee3183e13ea5df8d21978512ba22b778a737e.jpg)\
 *But with enough snow permanents in play, she slumbers no more.*
 
 Hauck's opponent, meanwhile, went to sleep with the fishes soon after.

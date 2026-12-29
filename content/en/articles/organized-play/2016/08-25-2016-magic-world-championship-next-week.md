@@ -97,7 +97,7 @@ Next up are the Masters (those who were awarded titles for a solid performance):
 
 **Brian Braun-Duin**: No country was too far in the 2015–16 season for Brian Braun-Duin, who traveled around the world and maintained strong consistency across enough Grand Prix to secure the title of Grand Prix Master and the World Championship invitation that went along with it.
 
-![Art by Titus Lunter](http://media.wizards.com/2016/images/daily/cardart_CNS_Recruiter-of-the-Guard.jpg)
+![Art by Titus Lunter](https://i.ormos.uk/c4/27/c427d21518913b21548521562426ad2bdd2b70cb4e2ea62b3030fe62801a60dd.jpg)
 
 [Recruiter of the Guard](https://web.archive.org/web/20160825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recruiter+of+the+Guard) | Art by [Jason Rainville](https://web.archive.org/web/20160825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jason%20Rainville%22%5D)
 
@@ -123,7 +123,7 @@ And finally, the following top Pro Point earners who were not already invited to
 
 **Mike Sigrist**: And finally, last year's Player of the Year Mike Sigrist will return to the World Championship as the last uninvited top Pro Point earner.
 
-![Art by Titus Lunter](http://media.wizards.com/2016/images/daily/OP20160825_WC.jpg)
+![Art by Titus Lunter](https://i.ormos.uk/32/ac/32acb0aed4d0a35c3449801cee8f31932d87977c3faac49c999cb143a6e06816.jpg)
 
 You can learn a little bit more about what winning the World Championship would mean to these players by checking out the 2016 *Magic* World Championship playlist on YouTube, which features short interviews with each of this year's competitors:
 

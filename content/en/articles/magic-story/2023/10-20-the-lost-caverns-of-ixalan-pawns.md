@@ -143,7 +143,7 @@ Saheeli would like that, she thought. The slow way, with Huatli. She leaned in. 
 
 Saheeli smiled. She would like that very much.
 
-![](https://media.wizards.com/2023/images/daily/ot271aojz6px.png)
+![](https://i.ormos.uk/16/8a/168ab4209a1479f86482a5881c5d3c7a627f78a01d2ac9d8df6745d9c050b745.png)
 
 Art by: [Kieran Yanner](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Kieran%20Yanner%22])
 
@@ -169,7 +169,7 @@ This was peace. A sweet drink, a meal of spiced meat and citrus, and boredom. Sa
 
 "Darling," Huatli whispered, leaning in to interrupt Saheeli's moment of reflection. "They want to know how far along your automatons are. Your mechanoquetzacama."
 
-![](https://media.wizards.com/2023/images/daily/vhg01zbbwz0m.png)
+![](https://i.ormos.uk/ed/1a/ed1a7b4d3d5af4b81a7a7fc83c74a3ea050551cefa372fb435fdb8ce0b20874b.png)
 
 Art by: [Cynthia Sheppard](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Cynthia%20Sheppard%22])
 

@@ -82,7 +82,7 @@ render_recovery: []
 ---
 The artisans of Kamigawa pride themselves on their ability to infuse storytelling into their craft. They felt the hilt of a masterwork sword would be the most appropriate place to immortalize the history of the devastating Shattered States Era.
 
-![The Shattered States Era](https://media.wizards.com/2022/images/daily/Ju23nsd23s.jpg)
+![The Shattered States Era](https://i.ormos.uk/a7/50/a7505c374172e1f144c7970d21230f9bfb02ff291d22f7e3ab50e770fbdae998.jpg)
 
 The Shattered States Era | Art by: [David Gaillet](https://web.archive.org/web/20220118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22David%20Gaillet%22%5D)
 

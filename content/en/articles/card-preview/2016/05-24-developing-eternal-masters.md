@@ -73,15 +73,15 @@ We didn't want to make either another *Vintage Masters* or another *Modern Maste
 
 # The Development Team
 
-![](http://media.wizards.com/2016/images/daily/desdev_EMA_Prosak.png)
+![](https://i.ormos.uk/ae/4a/ae4a7cd290833e1a00c112c82a40621efde5901e4f2c227c9163bc3e307951d6.png)
 
 **Adam Prosak**—That's me! I work on the development team, mainly contributing to the Future Future League (where we playtest future Standard). Previously, I've worked on *Vintage Masters* and *Modern Masters (2015 Edition)*, and I really enjoy working on *Masters* sets. I love finding new ways to play with old cards. I think that one of the strengths of *Magic* is that there is a near-endless combination of things to do, and the *Masters* sets highlight much of what I love about *Magic*.
 
-![](http://media.wizards.com/2016/images/daily/desdev_EMA_Hawley.png)
+![](https://i.ormos.uk/9f/cb/9fcbad3a77f09f2b47df43411cb95edf9aff02773419de86b06831c8c9b1bac9.png)
 
 **Bryan Hawley**—Like myself, Bryan works on the development team. His main roles are with the FFL team and *Magic Duels*, and he was also on the development team for the upcoming *Eldritch Moon*. Bryan carried over from the *Eternal Masters* design team, and did excellent work helping us keep the design vision intact.
 
-![](http://media.wizards.com/2016/images/daily/desdev_EMA_Stoddard.png)
+![](https://i.ormos.uk/dd/5d/dd5de35ed6c1695caf9281810529402fce0f6d951f1e8e3cca7ccbfcb634d5ff.png)
 
 **Sam Stoddard**—Sam writes our [Latest Developments column](/en/articles/columns/undated/latest-developments), in addition to being one of my favorite people in the entire world. He was also the most experienced person on the *Eternal Masters* development team, having led *Magic Origins* and the upcoming *Eldritch Moon*.
 
@@ -97,7 +97,7 @@ The only unfortunate thing about [Balance](https://web.archive.org/web/201605240
 
 Finding mythic rares for sets like *Eternal Masters* can often be difficult, since many of the cards we want to use come from sets without mythic rares. Cards like [Balance](https://web.archive.org/web/20160524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balance) make things a bit easier, as the combination of Limited power level and splashy effect make for a perfect mythic rare.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_tfJj97SD3M.jpg)
+![](https://i.ormos.uk/0a/0b/0a0b9afa45390030fc14375ab2e4afad4ff99c959c1ea0b894f6814550bdd581.jpg)
 
 [Balance](https://web.archive.org/web/20160524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balance) | Art by [Kev Walker](https://web.archive.org/web/20160524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kev+Walker%22%5d)
 

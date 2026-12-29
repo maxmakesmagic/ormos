@@ -76,7 +76,7 @@ Here are this year's competitors.
 
 **Niels Noorlander—"Nielsieboi"**
 
-![](http://media.wizards.com/2017/images/daily/MD20170207_Noorlander.jpg)
+![](https://i.ormos.uk/68/70/6870183edecbfe3a6cca24568f5121df64dbb759d52a072fb5c7b450a93604d5.jpg)
 
 *Defending* Magic Online *Champion*
 
@@ -86,7 +86,7 @@ Niels Noorlander's life-changing win last year propelled him into the top tables
 
 **Brian Braun-Duin—"BBD"**
 
-![](http://media.wizards.com/2017/images/daily/MD20170207_Braun-Duin.jpg)
+![](https://i.ormos.uk/72/df/72dff9e378db0cfba78d82b2038cc726e20c00ba18ad05a6138c205b4b8c957e.jpg)
 
 Magic *World Champion*
 
@@ -96,7 +96,7 @@ The latest World Champion has been on fire since the start of the season, and no
 
 **Simon Korzunov—"twop"**
 
-![](http://media.wizards.com/2017/images/daily/MD20170207_Korzunov.jpg)
+![](https://i.ormos.uk/7b/82/7b82c77406b375f1aab1474c0f42e90c9d2b8cd5fc43197ce145fca8f7ce9efd.jpg)
 
 *MOCS Playoff #1 Winner*
 
@@ -106,7 +106,7 @@ Simon Korzunov rallied many ancestors in his path to victory in the first MOCS P
 
 **Simon Nielsen—"TombSimon"**
 
-![](http://media.wizards.com/2017/images/daily/MD20170207_Nielson.jpg)
+![](https://i.ormos.uk/ae/83/ae838c044fab3228d0077b182e190b6338a411b07fd4e608dbbc38be1446c9af.jpg)
 
 *MOCS Playoff #1 Finalist*
 
@@ -116,7 +116,7 @@ Simon Nielsen, team member of the 2014 World *Magic* Cup–winning team, has see
 
 **Piotr Glogowski—"kanister"**
 
-![](http://media.wizards.com/2017/images/daily/MD20170207_Glogowski.jpg)
+![](https://i.ormos.uk/d4/ee/d4eefc46d8c90937e486991aa3685a0ab493bda72958e22bad68f35ab2e3a8dc.jpg)
 
 *MOCS Playoff #2 Winner*
 
@@ -126,7 +126,7 @@ Simon Nielsen, team member of the 2014 World *Magic* Cup–winning team, has see
 
 **Owen Turtenwald—"mothkebab"**
 
-![](http://media.wizards.com/2017/images/daily/MD20170207_Turtenwald.jpg)
+![](https://i.ormos.uk/52/82/5282634e74ce047da02099d691c03b5d7c9d3bbd0065edf8da3c21caffea3934.jpg)
 
 *MOCS Playoff #2 Finalist*
 
@@ -136,7 +136,7 @@ Regarded as one of the best players in the world, Owen Turtenwald locked up an i
 
 **Jacob Wilson—"zyxwvutsrqpon"**
 
-![](http://media.wizards.com/2017/images/daily/MD20170207_Wilson.jpg)
+![](https://i.ormos.uk/14/89/14895f2fe52b4147b3e8d4a64a36448360a0daac2dd267b6e347fa35fd8bb034.jpg)
 
 *MOCS Playoff #3 Winner*
 
@@ -146,7 +146,7 @@ Pro Tour veteran Jacob Wilson, aside from possessing one of the more, uh . . 
 
 **Ryosuke Urase—"lighdar"**
 
-![](http://media.wizards.com/2017/images/daily/MD20170207_Ryosuke.jpg)
+![](https://i.ormos.uk/6f/26/6f2670da2ecb37414eae9e4fa8f804d3bfa5f0fbba156c9da5545e376dc7bf31.jpg)
 
 *MOCS Playoff #3 Finalist*
 
@@ -156,7 +156,7 @@ Known primarily for his digital play, Ryosuke Urase battled his way to the final
 
 **Lukas Blohon—"buky"**
 
-![](http://media.wizards.com/2017/images/daily/MD20170207_Blohon.jpg)
+![](https://i.ormos.uk/e8/f7/e8f7a9c40ec2f10c9ae8964d9e6c8bd277febfc990255ef8d1e98a52a13a2150.jpg)
 
 *MOCS Playoff #4 Winner*
 
@@ -166,7 +166,7 @@ Lukas Blohon had a very exciting year. Not only did he win [Pro Tour *Eldritch M
 
 **Lucas Duchow—"duke12"**
 
-![](http://media.wizards.com/2017/images/daily/MD20170207_Duchow.jpg)
+![](https://i.ormos.uk/c9/d1/c9d11bf6b9687062419e0e30bcd831dced26899ef84cce387b119fb03f77b0b8.jpg)
 
 *MOCS Playoff #4 Finalist*
 
@@ -176,7 +176,7 @@ Regular *Magic Online* competitors likely recognize Lucas Duchow, a veteran of t
 
 **Anssi Alkio—"Anssi A"**
 
-![](http://media.wizards.com/2017/images/daily/MD20170207_Alkio.jpg)
+![](https://i.ormos.uk/89/90/8990138c56a35719806fe66d87b0da65c350b0ca4ee8981f5a6c0d0f2e0c2ce1.jpg)
 
 *MOCS Leaderboard*
 
@@ -186,7 +186,7 @@ A series of deep runs in the MOCS events last year secured one of the leaderboar
 
 **Benjamin Weitz—"BSWeitz"**
 
-![](http://media.wizards.com/2017/images/daily/MD20170207_Weitz.jpg)
+![](https://i.ormos.uk/54/f1/54f1935304bf7f28407aa02e61ce5ec4f27aa6288a4276f8d8e2fc5854e858c0.jpg)
 
 *MOCS Leaderboard*
 
@@ -196,7 +196,7 @@ Ben Weitz had a breakout season in 2015–16 as one of the many East West Bowl t
 
 **Márcio Carvalho—"Kbol\_"**
 
-![](http://media.wizards.com/2017/images/daily/MD20170207_Carvalho.jpg)
+![](https://i.ormos.uk/d7/ef/d7ef56200814c0a9f5777bf44c7131b3f98675faf4fdaecf1dcaced613bb1222.jpg)
 
 *MOCS Leaderboard*
 
@@ -206,7 +206,7 @@ The 2015–16 Draft Master showcased his consistency in Limited especially well 
 
 **Thiago Saporito—"bolov0"**
 
-![](http://media.wizards.com/2017/images/daily/MD20170207_Saporito.jpg)
+![](https://i.ormos.uk/68/01/6801f31e42c38f691eaa9b5f702c40edbb9d4b73f51221fa40600689241018c8.jpg)
 
 *MOCS Leaderboard*
 
@@ -216,7 +216,7 @@ Although now a known figure on the Pro Tour, Thiago Saporito's legacy truly bega
 
 **Lee Shi Tian—"leearson"**
 
-![](http://media.wizards.com/2017/images/daily/MD20170207_Shi-Tian.jpg)
+![](https://i.ormos.uk/5f/19/5f1981fc06a908b363fb6191ae82076342cc488d568c7edec308b9ecd909a3e4.jpg)
 
 *MOCS Leaderboard*
 
@@ -226,7 +226,7 @@ While five-time Pro Tour Top 8 competitor Lee Shi Tian wasn't able to close in a
 
 **Josh Utter-Leyton—"wrapter"**
 
-![](http://media.wizards.com/2017/images/daily/MD20170207_Utter-Leyton.jpg)
+![](https://i.ormos.uk/a2/42/a242c0b37442fdd02f5d9dd239c39e0ebcd79008a5238ecbb75ba37ce4f6890d.jpg)
 
 *MOCS Leaderboard*
 

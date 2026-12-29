@@ -71,7 +71,7 @@ render_recovery: []
 **Entry Gift**: All players who enter will receive the Thopter Pie Network sleeve.  
 **Event Record**: 8 wins or 3 losses (whichever comes first)
 
-![Thopter Pie card sleeve](https://media.wizards.com/2021/images/daily/thopter_pie_sleeve.png)
+![Thopter Pie card sleeve](https://i.ormos.uk/1d/8d/1d8ddbb3b48ec47ca0457db2e6dbbd7686a01b079e75e350cb75a0fb3e59e19b.png)
 
 ## Rewards
 

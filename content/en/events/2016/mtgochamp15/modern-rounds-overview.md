@@ -56,7 +56,7 @@ The final four rounds of Swiss—all Modern—featured some surprising deck choi
 
 In the fourteenth and final round of Swiss, Black found himself at 7-6. Normally, this record would be out of contention, but given the unusual nature of the weekend, he found himself in a position where he could sneak in to the Top 4 if he could beat the opponent he was paired up against: Jonathan Anghelescu, who was sitting at 24 points.
 
-![](http://media.wizards.com/2016/events/mtgochamp15/black_modern.jpg)  
+![](https://i.ormos.uk/e7/37/e7379aad0cb574e3fec15bbfaff0c56b2d4af9eee960d079fae3d5a68b59d530.jpg)\
 *Sam Black*
 
 Anghelescu has been proving his skill across multiple formats all weekend. While Legacy was his definitive specialty, his tournament had gone rather well elsewhere. He found himself in a position where a win would lock him for Top 4, and a loss still gave him a reasonable shot regardless, should the other 24 point player—Niels Noorlander—lose in his final match.
@@ -65,7 +65,7 @@ The first game had Black behind on [Tarmogoyf](https://web.archive.org/web/20160
 
 The second game was no better, as Black found himself fighting against an army of creatures, including two [Voice of Resurgence](https://web.archive.org/web/20160515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence). [Kessig Wolf Run](https://web.archive.org/web/20160515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kessig+Wolf+Run) from Anghelescu gave him the driver's seat to dictate the pace of the game, and when Black's [Traverse the Ulvenwald](https://web.archive.org/web/20160515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traverse+the+Ulvenwald) turned up no options, Black offered his opponent the handshake.
 
-![](http://media.wizards.com/2016/events/mtgochamp15/anghelescu_modern.jpg)  
+![](https://i.ormos.uk/f7/40/f740fa3aac799a33f78473330385b1cc558f3b950a499cb4e17d4220a9de1458.jpg)\
 *Jonathan Anghelescu*
 
 The win locked Anghelescu in the Top 4. Alexander Ivanov, however, who was already locked for Top 4, lost his match playing for seeding against Mitchell Manders, who made quite a run to get up to 21 match points. That brought Manders up to 24 in what was one of the most impressive runs from the bottom to the top in this tournaments.
@@ -83,5 +83,5 @@ When Thompson went for [Lightning Bolt](https://web.archive.org/web/201605150000
 
 With that win, the Top 4 was locked. Congratulations to Jonathan Anghelescu, Gerry Thompson, Alexander Ivanov, and Niels Noorslander. One of these four competitors would be crowned the *Magic Online* Champion.
 
-![](http://media.wizards.com/2016/events/mtgochamp15/EOD2Social.jpg)  
+![](https://i.ormos.uk/e1/8e/e18ee5043f5f9cbaa9be1aecc29b5aa7b7fcead11198f26ec01a5a359660b969.jpg)\
 *And in a day, we'll know who that is.*

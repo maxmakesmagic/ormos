@@ -60,7 +60,7 @@ Cucunato arrived armed with the deck that has served him well for more than a de
 
 Bianchi’s deck was another Modern favorite, though with a unique twist. He was playing the classic [Splinter Twin](https://web.archive.org/web/20151122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) combo, but rather than the strict blue-red shell most pilots opted for Bianchi added white to his deck. The Jeskai flavor gave him access to [Path to Exile](https://web.archive.org/web/20151122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) as removal and [Celestial Colonnade](https://web.archive.org/web/20151122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Colonnade) as a way to build late-game pressure. Unlike many modern-day Twin decks, Bianchi also opted to go all-in on the combo, shaving down to just one [Cryptic Command](https://web.archive.org/web/20151122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) to include copies of [Restoration Angel](https://web.archive.org/web/20151122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) and [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20151122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker).
 
-**![](http://media.wizards.com/2015/events/gppit15/GP_PITT_15_Bianchi.jpg)**  
+**![](https://i.ormos.uk/c0/b0/c0b07d0affe4d888f90dab34cf919607ce85414ffd51e07a696477c82b6b6d5d.jpg)**\
 *Alex Bianchi’s unique [Splinter Twin](https://web.archive.org/web/20151122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) deck carried him into the Top 8 and punched his ticket to the Pro Tour.*
 
 **The Games**
@@ -75,7 +75,7 @@ One of the biggest draws to Affinity is the sheer power it can spew out in the f
 
 With [Path to Exile](https://web.archive.org/web/20151122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) in hand, Bianchi could potentially handle an attack or two from the [Memnite](https://web.archive.org/web/20151122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnite), but instead Cucunato tapped it to [Springleaf Drum](https://web.archive.org/web/20151122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum) to cast [Etched Champion](https://web.archive.org/web/20151122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion). When it resolved and was equipped by [Cranial Plating](https://web.archive.org/web/20151122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating), the game ended two quick turns later.
 
-**![](http://media.wizards.com/2015/events/gppit15/GP_PITT_15_Cucunato.jpg)**  
+**![](https://i.ormos.uk/7c/37/7c3750104de4cb2c94d0de1a2b74798402403cf2390632377395f81cf9daac55.jpg)**\
 *Robert Cucunato has been a friend of the robots for years, and they served him well this weekend.*
 
 That sent the pair into the decider, and after a mulligan from Cucunato, Bianchi sent himself to 17 to cast [Serum Visions](https://web.archive.org/web/20151122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions) on the first turn. The life was well worth it, though, as Visions turned up a [Stony Silence](https://web.archive.org/web/20151122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stony+Silence) that he cast on the next turn.

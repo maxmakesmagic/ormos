@@ -327,7 +327,7 @@ render_recovery:
 
 There has never been, and likely never will be, a more powerful line of text on a **Magic** card. Think of the most broken, degenerate, and absurd cards that have ever been printed. Tinker. Skullclamp. Yawgmoth's Will. Those cards still aren't better than the actual printed text "You win the game."
 
-![](http://media.wizards.com/images/magic/daily/rc/rc203_battle.jpg) 
+![](https://i.ormos.uk/4b/90/4b90544d8b4100c5fd0ae555c975e2d4e7a0ce6925675b447f497c4f1089cfde.jpg)
 
 Battle of Wits | Art by [Jason Chan](https://web.archive.org/web/20120710000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Jason%20Chan%22])
 
@@ -705,7 +705,7 @@ So, I've established that I want at least blue and black. If this deck wanted to
 
 However, just laying out the cards I want to play, blue and black have more than enough. It sounds completely ridiculous, but in only two colors there are so many strong cards that I already need to make difficult cuts from my 240-card deck. Furthermore, the mana might work okay, but it's certainly a little rough.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc203_doom.jpg) 
+![](https://i.ormos.uk/65/74/6574def8c53d516d44abf842dc2ba4e29fd60196506f489f101f16c129f743ea.jpg)
 
 Doom Blade | Art by [Chippy](https://web.archive.org/web/20120710000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Chippy%22])
 
@@ -755,7 +755,7 @@ This deck wants to dig, dig, dig to try and find a Battle. Cantrips and digging 
 
 I won't list all of the pieces I chose, but I will talk for a moment about a very unique one you likely haven't seen played elsewhere since I know it'll raise some eyebrows. The card? Distant Memories!
 
-![](http://media.wizards.com/images/magic/daily/rc/rc203_distant.jpg) 
+![](https://i.ormos.uk/9e/5c/9e5c5f9c617dca17d04c0048630026162151379c346f18cd1996764894905c3d.jpg)
 
 Distant Memories | Art by [Karl Kopinski](https://web.archive.org/web/20120710000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Karl%20Kopinski%22])
 
@@ -787,7 +787,7 @@ After making several painful incisions I finally settled on a mix of both.
 
 Snapcaster Mage and Solemn Simulacrum are cards I knew I wanted to play here. The acceleration is invaluable when you're trying to tutor with cards like Diabolic Revelation, and Snapcaster is just too good to not play. Phantasmal Image is also excellent, killing Geist of Saint Trafts and copying creatures to block in the early game while becoming a 5/5 Squadron Hawk later on if a Rune-Scarred Demon hits the battlefield.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc203_run.jpg) 
+![](https://i.ormos.uk/69/0c/690cba6e1caf7351d64bfb415bd19dfa1624d041f372e07a773d7a368a6786cd.jpg)
 
   
 

@@ -56,7 +56,7 @@ After 15 rounds of Standard at Grand Prix Orlando 2018 we were left with just ei
 
 * * *
 
-![](http://media.wizards.com/2018/events/gporl18/gpOrlando2018_Top8_Kyle%20Cooper.JPG)
+![](https://i.ormos.uk/8c/bb/8cbbe3aca5f1cf88c447db80a11036b6cc01cd9fded733e270454aabca0978d7.jpg)
 
 **Name:** Kyle Cooper
 
@@ -82,7 +82,7 @@ Hazoret. It attacks very well and comes in a lot.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gporl18/gpOrlando2018_Top8_Adam%20Fox.JPG)
+![](https://i.ormos.uk/37/c5/37c5aed21e92d9410a847362f4344c24d694102ce22452f17a95a6515f82cf9c.jpg)
 
 **Name:** Adam Fox
 
@@ -108,7 +108,7 @@ Grixis Midrange. Everything but Mono-Green felt beatable.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gporl18/gpOrlando2018_Top8_Gabriel%20Joglar.JPG)
+![](https://i.ormos.uk/83/51/835107c21762fb3e7a7ab72fab76a7df93f973fa429e98e5d4fcb98b089f3f72.jpg)
 
 **Name:** Gabriel Joglar
 
@@ -134,7 +134,7 @@ Teferi is the best planeswalker printed in a long time. ([Seal Away](https://web
 
 * * *
 
-![](http://media.wizards.com/2018/events/gporl18/gpOrlando2018_Top8_Andrew%20Calderon.JPG)
+![](https://i.ormos.uk/f3/62/f3626de1f4fa712c923b5c37082d726ee02db6f56548ae396346f9a48d0ea75e.jpg)
 
 **Name:** Andrew Calderon
 
@@ -160,7 +160,7 @@ Esper Control. I made the deck to beat RB and I did.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gporl18/gpOrlando2018_Top8_Greg%20Sokol.JPG)
+![](https://i.ormos.uk/68/f5/68f5b495c968261ef0de1c94931200283714a60ff1c4028a0f7e4f488aa801cb.jpg)
 
 **Name:** Greg Sokol
 
@@ -186,7 +186,7 @@ Anti-Red Black. Join 'em (with Harvesters)
 
 * * *
 
-![](http://media.wizards.com/2018/events/gporl18/gpOrlando2018_Top8_Ian%20Plantz.JPG)
+![](https://i.ormos.uk/f2/33/f233f6191c5a5f098568066f44581e968b0b63b8b384cac143b0cc89c17fcc18.jpg)
 
 **Name:** Ian Plantz
 
@@ -212,7 +212,7 @@ GB Constrictor, because I feel it has a great Control and Turbo Fog matchup.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gporl18/gpOrlando2018_Top8_Corey%20Burkhart.JPG)
+![](https://i.ormos.uk/56/e5/56e5fd9f98214d39f611cb0ee49c74009e1c12b8265941955d5366119bbb1db2.jpg)
 
 **Name:** Corey Burkhart
 
@@ -238,7 +238,7 @@ UB Midrange. Has the Grixis interaction, but a better mana base. Shout out to fo
 
 * * *
 
-![](http://media.wizards.com/2018/events/gporl18/gpOrlando2018_Top8_Arseniy%20Egorov.JPG)
+![](https://i.ormos.uk/a7/e6/a7e65a6aa2dd92f35db27a89c484e1f518afda19616475103217e69834dd2249.jpg)
 
 **Name:** Arseniy Egorov
 

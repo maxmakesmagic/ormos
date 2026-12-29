@@ -184,7 +184,7 @@ render_recovery:
 ---
 Welcome back to Perilous Research, DailyMTG.com's exclusive **Magic Online** column. [Pro Tour *Dragon's Maze*](/en/events/2013/dragonsmaze13/pro-tour-dragons-maze-event-information) starts tomorrow. Be sure to follow along with the live coverage here on [DailyMTG.com](/en/events/2004/webcast/magic-the-gathering-webcast-schedule) or [Twitch.tv](http://www.twitch.tv/magicprotour). Pro Tour *Dragon's Maze* will pit the best players in the world against each other in matches of *Return to Ravnica* Block Constructed and DGR drafts. [Last week](/en/articles/top-decks/2013/05-09-pummeling-the-prerelease), I examined the new Limited format and talked about some of the archetypes I've had success with thus far. This week, I'm going to take a look at the new Block Constructed format in an effort to better understand what's about to unfold tomorrow on the biggest stage in competitive **Magic**. 
 
-![](http://media.wizards.com/images/magic/daily/pr/pr247_dgmprotour.jpg)
+![](https://i.ormos.uk/fb/dd/fbdd77f3284636fd129b6666638b06fe9b23730e8ac716aea231ae1fa8338d1b.jpg)
 
 The first results of post-*Dragon's Maze Return to Ravnica* Block Constructed are in! We finally have some groundwork for the upcoming PT that should help us set the stage for all the action. The best players in the world will be using these decklists to establish a metagame. Let's get right into it with some decklists: 
 
@@ -641,7 +641,7 @@ We're just one day away from the [Pro Tour](/en/events/2013/dragonsmaze13/pro-to
 
 Knowledge is Power!
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_Top.jpg) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_leftOfButton.jpg) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_Button_Static.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_RightOfButton.jpg) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_Bottom_Static.jpg)](https://web.archive.org/web/20140425110727/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo) 
+![](https://i.ormos.uk/78/1c/781c219798c08c119b3aaf4b9fca5b84a3d7abf7fd455b68b4dde4da001ae6f3.jpg) ![](https://i.ormos.uk/d1/ce/d1ce7ee13ef3bd9a437833c34347fa91539220743ecee526abcf01b480efcc7b.jpg) [![](https://i.ormos.uk/d6/bb/d6bb76c3b333a6699d01ee837cc1b84e06ead8f954c0ca40bfaa1e38ace8872c.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](https://i.ormos.uk/ee/ef/eeef61bf1067dec30d237aef269a3db3f5f678160d6031b6835c82070a0c4bf9.jpg) [![](https://i.ormos.uk/9b/9a/9b9af3329b10bced27fe25cb511972f0136f04290fb44a941ffcd3562c34d622.jpg)](https://web.archive.org/web/20140425110727/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo)
 
   
   
@@ -649,7 +649,7 @@ Knowledge is Power!
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/dimir_02.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/62/c9/62c9af2ba581b4594537f09aff8562993e9cbef1017b282e20d1f630e7ee2399.jpg)
 
  
 

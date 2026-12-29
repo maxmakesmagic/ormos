@@ -65,7 +65,7 @@ Adrian's deck is a pure control deck. It looks to delay the game by countering e
 
 The real beauty behind this deck is how quickly it can cast an [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20160528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger). There are so many ways to get this out early, such as [Hedron Archive](https://web.archive.org/web/20160528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Archive), [Mage-Ring Network](https://web.archive.org/web/20160528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mage-Ring+Network), and [Conduit of Ruin](https://web.archive.org/web/20160528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conduit+of+Ruin). Ulamog is pretty tough to deal with already but when you're playing a blue permission deck it only makes it that much harder.
 
-![](http://media.wizards.com/2016/events/gpmin16/gpmin16_u-control_sullivan.jpg)  
+![](https://i.ormos.uk/b8/73/b87386cb7705827b2e8cd8bbc1487062fe74046df320dc289fb38f2b15b68ebb.jpg)\
 *Adrian Sullivan*
 
 When Adrian was asked why he chose to play this style of deck, he said, “I hated everything in Standard but this list looked interesting. I kept winning with it versus most things. Even the worst matchups are an okay fight. The deck loses to ramp and hyper-aggressive decks, but you still have plenty of game. Neither of those decks are common, making this a great choice”

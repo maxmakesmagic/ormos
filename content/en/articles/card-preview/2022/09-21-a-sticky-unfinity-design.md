@@ -92,7 +92,7 @@ Now without further ado, let's look at some preview cards!
 
 Stickers were something we knew would be in the set from day one, and we spent a lot of time experimenting with different ways of using them. Below you can see a few playtest cards from early in design exploring different ways for art stickers to be used.
 
-![Examples of Unfinity playtest cards Prize-Winning Plant and Shady Vendor](https://media.wizards.com/2022/images/daily/p5efrjxdphk.jpg)
+![Examples of Unfinity playtest cards Prize-Winning Plant and Shady Vendor](https://i.ormos.uk/0a/71/0a71702d5de9f6b3c69d0924da748979dfbc69345428f619b599de3b0da89da1.jpg)
 
 Art and name stickers were a lot of fun to play. They created silly moments and allowed players to get creative and make their own jokes, but the more impactful, mechanically relevant stickers were the ability and power/toughness stickers, which allowed you to permanently alter a creature. In order to properly balance these stickers, we created tickets, a new resource that you spend to buy more powerful stickers.
 
@@ -184,7 +184,7 @@ Galaxy Foil Showcase
 
 And last but certainly not least is the distinguished Ambassador Blorpityblorpboop! Ambassador B. speaks on behalf of the stranded aliens who now call the Astrotorium home, but this little green friend can pack a BIG punch with the right support. Blue-green in *Unfinity* rewards you for using power/toughness stickers, and Ambassador B. can serve as a powerful way to finish games. If you draft blue-green, look for creatures that would be powered up by receiving a size boost, such as smaller creatures with flying or trample.
 
-![Ambassador Blorpityblorpboop Unfinity art](https://media.wizards.com/2022/images/daily/t77pbmc6tnx.jpg)
+![Ambassador Blorpityblorpboop Unfinity art](https://i.ormos.uk/b8/d0/b8d02a4fefbda6d0f42afa8ceb1c3e3f26aabd905809089b493a54690a391a96.jpg)
 
 Ambassador Blorpityblorpboop | Art by: [Dave Greco](https://web.archive.org/web/20220921000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Dave%20Greco%22%5D)
 

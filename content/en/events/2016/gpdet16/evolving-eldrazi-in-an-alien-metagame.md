@@ -142,7 +142,7 @@ That led Holcomb to make a decision he wasn't thrilled with — he chose to join
 
 “People are fighting the good fight, but why be the good guy when you can play 5/5s for two mana? It's like when the Phyrexians took over Mirrodin, they take the good guys and turn them into the bad guys,” he explained. “The Eldrazi deck is just kind of overwhelming; Affinity can't just be Affinity to beat them, it has to be Affinity plus Lantern Control cards. Tron can't just be Tron, it has to be Tron-Eldrazi. I had a trump card for a week, but now everyone knows about it so it was better to just play the deck myself.”
 
-**![](http://media.wizards.com/2016/events/gpdet16/GP_DET16_Holcomb.jpg)**  
+**![](https://i.ormos.uk/41/2c/412c2ea734bbcc1c2585f3b867589bb5c2cf134b1644e9eb79a4b91366875c2f.jpg)**\
 *Holcomb defeated White-Blue Eldrazi two weeks ago, but he decided the deck was too good not to play with in Detroit.*
 
 [Kozilek, the Great Distortion](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%2C+the+Great+Distortion) twists reality around him, and while the titan himself hasn't seen play yet in Modern Eldrazi, his underlings have definitely twisted Modern around them. Some people play Eldrazi, and some people have a plan to beat them.
@@ -157,7 +157,7 @@ The reason for that? Besides the fact that it plays a functionally different gam
 
 Nelson's deck isn't the only Red-Green Eldrazi deck in the room, though it is the only one taking the controlling route. Others have gone back to the deck's aggressive roots with [Eldrazi Obligator](https://web.archive.org/web/20160305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Obligator), another card that is extremely good in the Eldrazi mirrors provided there isn't a Displacer on board.
 
-**![](http://media.wizards.com/2016/events/gpdet16/GP_DET16_Nelson.jpg)**  
+**![](https://i.ormos.uk/bc/2a/bc2a9994af144c889094f6e8b143c72daf9269f271e6d9f39aa55a34e3779003.jpg)**\
 *No. 16 Brad Nelson jumped out to a fast 7-0 start thanks to his controlling take on Red-Green Eldrazi.*
 
 The deck — or more accurately, decks — have come a long way since Pro Tour *Oath of the Gatewatch,* but one thing is sure — the Eldrazi have left their tentacled mark on Modern.

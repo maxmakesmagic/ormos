@@ -89,7 +89,7 @@ Perhaps, most importantly, things will change over the course of the draft forma
 
 First to Strike
 
-![](http://media.wizards.com/images/magic/daily/li/li235_firefist_striker.jpg)
+![](https://i.ormos.uk/e1/8e/e18e174045dfaff53385af878d9aae1ba3650e64aeb81469995794a414f0bc3e.jpg)
 
 [Firefist Striker](https://web.archive.org/web/20130220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firefist+Striker) | Art by [Tyler Jacobson](https://web.archive.org/web/20130220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Tyler%20Jacobson%22%5D)
 
@@ -113,7 +113,7 @@ Double Trouble
 
 Hitting a quality two-drop on turn two is the most important step to winning in Boros. And boy do they have some quality two-drops:
 
-![](http://media.wizards.com/images/magic/daily/li/li235_combo01.jpg)  
+![](https://i.ormos.uk/41/a1/41a1a7a710e825f74498e5eeb8757645c06dad7aee959c5d176f16943dbf68d5.jpg)
 
 [Wojek Halberdiers](https://web.archive.org/web/20130220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wojek+Halberdiers), [Truefire Paladin](https://web.archive.org/web/20130220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Truefire+Paladin), and [Sunhome Guildmage](https://web.archive.org/web/20130220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunhome+Guildmage) are excellent, and they are all loyal to the Legion, and the Legion alone. Sure, these could be splashed in other decks, but it often isn't worth it for a color-intensive two-drop. These three will end up in a Boros deck most of the time. 
 
@@ -127,7 +127,7 @@ A quick aside: "Threat-of-activation" is a term I use to describe creatures that
 
 Filling out the two-drop slot is easy, as well, with these solid options:
 
-![](http://media.wizards.com/images/magic/daily/li/li235_combo02.jpg)
+![](https://i.ormos.uk/23/da/23dae84e74ee0ac01af54bd88714e01e2dd5732070877da9f3ab6a1238af06b3.jpg)
 
 *[Bomber Corps](https://web.archive.org/web/20130220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomber+Corps), [Daring Skyjek](https://web.archive.org/web/20130220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daring+Skyjek), [Firefist Striker](https://web.archive.org/web/20130220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firefist+Striker), [Skinbrand Goblin](https://web.archive.org/web/20130220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skinbrand+Goblin), [Syndic of Tithes](https://web.archive.org/web/20130220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syndic+of+Tithes)*
 
@@ -139,7 +139,7 @@ Filling in the Gaps
 
 Here are some other creatures that make this deck tick:
 
-![](http://media.wizards.com/images/magic/daily/li/li235_combo03.jpg)
+![](https://i.ormos.uk/7b/f1/7bf1636f98d29a7b89fcc38e9fc24b874b94fddab75f23688a580ca83190f4cf.jpg)
 
 *[Skyknight Legionnaire](https://web.archive.org/web/20130220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyknight+Legionnaire), [Ember Beast](https://web.archive.org/web/20130220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Beast), [Court Street Denizen](https://web.archive.org/web/20130220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Court+Street+Denizen), [Warmind Infantry](https://web.archive.org/web/20130220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warmind+Infantry)*
 
@@ -161,7 +161,7 @@ Boom: Victory.
 
 I'm taking some liberties here, but from my experience, if I can get three battalion hits in one game, the third will usually seal the deal. Boros has many cards that can enable the next battalion hit.
 
-![](http://media.wizards.com/images/magic/daily/li/li235_combo04.jpg)
+![](https://i.ormos.uk/d1/7d/d17d545efc372fe43059286af1d4c76c2d6bb4062263d049118285dfba9b2dd9.jpg)
 
 *[Act of Treason](https://web.archive.org/web/20130220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Act+of+Treason), [Aerial Maneuver](https://web.archive.org/web/20130220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aerial+Maneuver), [Boros Charm](https://web.archive.org/web/20130220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Charm), [Martial Glory](https://web.archive.org/web/20130220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martial+Glory), [Shielded Passage](https://web.archive.org/web/20130220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shielded+Passage), [Righteous Charge](https://web.archive.org/web/20130220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Righteous+Charge)*
 
@@ -181,13 +181,13 @@ Marshall[Martial Glory](https://web.archive.org/web/20130220000000/https://gathe
 
 Boros Blasters
 
-![](http://media.wizards.com/images/magic/daily/li/li235_aurelias_fury.jpg)
+![](https://i.ormos.uk/0d/1e/0d1e42463a8a8f134cd89fb1a9161b671c2af13d061815641aa9eee5451d557e.jpg)
 
 [Aurelia’s Fury](https://web.archive.org/web/20130220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aurelia%E2%80%99s+Fury) | Art by [Tyler Jacobson](https://web.archive.org/web/20130220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Tyler%20Jacobson%22%5D)
 
 The removal in Boros is not what I would call top tier, but in conjunction with the combat tricks we just talked about, it works out.
 
-![](http://media.wizards.com/images/magic/daily/li/li235_combo05.jpg)
+![](https://i.ormos.uk/ee/ca/eeca0fabb508352e11650da3a2591d29a2571587b2ff84098da831395ea43062.jpg)
 
 *[Arrows of Justice](https://web.archive.org/web/20130220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrows+of+Justice), [Homing Lightning](https://web.archive.org/web/20130220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Homing+Lightning), [Massive Raid](https://web.archive.org/web/20130220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Massive+Raid), [Mugging](https://web.archive.org/web/20130220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mugging), [Smite](https://web.archive.org/web/20130220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smite)*
 
@@ -223,7 +223,7 @@ There is certainly a place for cards like this in the metagame, but I expect the
 
 Trap Cards
 
-![](http://media.wizards.com/images/magic/daily/li/li235_pitfall_trap.jpg)
+![](https://i.ormos.uk/23/72/2372ea24dc9a0381819ea6ac70f38d781f8ee5746f8137222e39c56de61151f6.jpg)
 
 [Pitfall Trap](https://web.archive.org/web/20130220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pitfall+Trap) | Art by [Franz Vohwinkel](https://web.archive.org/web/20130220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Franz%20Vohwinkel%22%5D)
 
@@ -243,7 +243,7 @@ To be fair, I have also had stunningly fast wins with the help of this creature.
 
 While it has potential, I think this card is dangerous and I won't be prioritizing it with my picks. I will look to bring it in versus slow decks or in the mirror.
 
-![](http://media.wizards.com/images/magic/daily/li/li235_combo06.jpg)  
+![](https://i.ormos.uk/f9/dd/f9dd71b75dadb85dfe3bae358c5a2cf3325f7651bb6236bcdbee1f6bbddfe6b8.jpg)
 
 Each of these is a fine creature. But they don't fit well in a finely tuned Boros deck. Six-mana creatures are not where I want to be in this type of deck. They are simply too slow to enable battalion hits and get stranded in your hand when you need a critical play early in the game. I can see bringing them in from the sideboard if our opponent has tons of removal, but I am much happier to bench them in Game 1. Since every draft won't go perfectly, they will end up in the main deck often, and that isn't the end of the world.
 

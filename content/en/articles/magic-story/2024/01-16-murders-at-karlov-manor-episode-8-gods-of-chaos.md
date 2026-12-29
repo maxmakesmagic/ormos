@@ -82,7 +82,7 @@ Kaya didn't rise to the bait. "The request was for the head of the guild to come
 
 "Yes, well, His Viciousness is somewhat too preoccupied preparing for war against the rest of Ravnica to attend your little soiree," said Judith, waving Kaya's words away. "Although it seems fitting that this little drama should begin *and* end with an Orzhov attempt at entertainment. Who are you going to kill to keep us all amused today?"
 
-![](https://media.wizards.com/2024/images/daily/g0Q11FtoDS3l.png)
+![](https://i.ormos.uk/f8/5a/f85a9453f1c528b1377e521a703cb55e3b6a4840127c53b31b07a5cd55dcbd3c.png)
 
 Art by: [Aldo Dominguez](https://web.archive.org/web/20240116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Aldo%20Dominguez%22])
 
@@ -150,7 +150,7 @@ Kaya fixed Krenko with a stern look. "You know, it's only because you sound unha
 
 "I doubt there's any place on Ravnica safer than right here," Kaya said and opened the door to Trostani's sanctum, which had been turned into their makeshift gathering place for today's salon. It was large enough, but even so, with every chair occupied and every corner filled with unhappy murmurs, it certainly seemed to be at capacity. Even Trostani herself looked displeased, her arms twined together and complementary, if not identical, frowns on all three of her faces.
 
-![](https://media.wizards.com/2024/images/daily/DVtpE4JcJ0MI.png)
+![](https://i.ormos.uk/47/52/4752c2264baa02a3e6aa93a691d16e4aa2da1ddaccb0af909cd387a2afd41ce5.png)
 
 Art by: [Evyn Fong](https://web.archive.org/web/20240116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Evyn%20Fong%22])
 
@@ -272,7 +272,7 @@ Utterly baffled, Kaya followed him back into the hall. "Were you planning to tel
 
 "I'm planning to tell *everyone* what that was all about. Who committed these terrible crimes, why Etrata and any others accused are innocent under Ravnican law, and how we can bring this terrible chapter in our city's history to a conclusion." He flashed her a tight smile. "You wouldn't rob a hard-working detective of his opportunity to gloat, now would you?"
 
-![](https://media.wizards.com/2024/images/daily/B0wjj9QMXlAt.png)
+![](https://i.ormos.uk/2c/66/2c6643b50abccf50c7a210dbc17285c9908f91573c7068832236253e3403d41b.png)
 
 Art by: [Quintin Gleim](https://web.archive.org/web/20240116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Quintin%20Gleim%22])
 
@@ -322,7 +322,7 @@ Proft turned back to Ezrim. "After Etrata explained her lack of memory to me, I 
 
 "This flower is *not* Phyrexian in origin. It shares none of the attributes of their terrible creations, and while I believe it to have unnatural origins, now that it exists, it is a fully natural thing, one which may well plague us for years if it successfully takes root and spreads. I knew that if I came here and declared that I was on the cusp of unraveling the mystery I would make a target of myself, and our killer would have no choice but to attempt to eliminate me at once. They depend on secrecy to continue their terrible work. Announcing my intent to interview you all was a ruse. By selecting a famous interplanar assassin as my first interview, I presented the perfect opportunity to strike. Who better to kill me and flee the scene, only to be so ashamed of her actions that she could never return to Ravnica?"
 
-![](https://media.wizards.com/2024/images/daily/kTNAm17OFrq0.png)
+![](https://i.ormos.uk/dd/12/dd12e520d282aab2d4617196f5bb98da6753c681c86e4af4289837f5df2a991c.png)
 
 Art by: [Justyna Dura](https://web.archive.org/web/20240116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Justyna%20Dura%22])
 

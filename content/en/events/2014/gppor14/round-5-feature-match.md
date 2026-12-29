@@ -56,7 +56,7 @@ Round 5 featured a tough battle for Rob Kofsky, Michael Scovazzo, and Monique Ga
 
 How did these matches play out? Let's find out. 
 
-![](http://media.wizards.com/2014/events/gppor14/r5_kofskyteam.jpg)
+![](https://i.ormos.uk/9d/a8/9da8cb046d09373ab8c5123d1e77cc0aa1c712dee5ed260d4b7e221153653b59.jpg)
 
 *Left to right: Monique Garraud, Michael Scovazzo, and Rob Kofsky* 
 

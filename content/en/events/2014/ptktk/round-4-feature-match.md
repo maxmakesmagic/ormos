@@ -67,7 +67,7 @@ With three Grand Prix Top 8s, including a win, Christian Calcano is certainly no
 
 Both players would be looking to take an aggressive stance in this match. Calcano's Red-White Aggro deck would seek to get creatures on the table as quickly as possible, and back it up with a handful of burn spells to turn that into quick reduction in his opponent's life total. Scott-Vargas on the other hand, would be less interested in what's going on over on the other side of the table, and mostly concerned with setting up his Jeskai Ascendency combo and destroying Calcano in One Big Turn.
 
-![](http://media.wizards.com/2014/events/ptktk/r4_calcano_lsv.jpg)
+![](https://i.ormos.uk/af/e4/afe40efd858fb7b3e015d568f63e6b9f4c8d136200f121a0d0137af69c38f640.jpg)
 
 *Gold-level pro Christian Calcano squares off with Hall of Famer Luis Scott-Vargas in the first of five Standard Constructed rounds for the day.* 
 
@@ -77,7 +77,7 @@ Both players would be looking to take an aggressive stance in this match. Calcan
 
 Calcano won the roll and elected to drive, relegating Scott-Vargas to the passenger seat. Calcano summoned a turn two [Seeker of the Way](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way), while Scott-Vargas played a [Rattleclaw Mystic](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rattleclaw+Mystic). Chain to the Rocks exiled the Mystic and sent the [Seeker](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker) in for 3. Scott-Vargas fell to 15 from his [Mana Confluence](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Confluence) to cast an [Astral Cornucopia](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Astral+Cornucopia) for 1, and Calcano attacked Scott-Vargas down to 13 before adding an [Ashcloud Phoenix](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashcloud+Phoenix) to the board. Scott-Vargas cast [Commune with the Gods](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commune+with+the+Gods), finding and playing a [Sylvan Caryatid](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid). Calcano attacked again and to get the most out of his [Seeker](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker) during combat, pointed a [Stoke the Flames](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames) at Scott-Vargas, dropping him to 1. 
 
-![](http://media.wizards.com/2014/events/ptktk/r4_calcano.jpg)
+![](https://i.ormos.uk/b8/36/b836028999978e277a83f948f5db7462336f298e1bbe0ced3dd9bf81313b572c.jpg)
 
 *Christian Calcano is in the driver's seat.* 
 
@@ -97,7 +97,7 @@ This time Calcano did not need to pull over for gas, summoning a [Goblin Rabblem
 
 **Calcano 1 – Scott-Vargas 1** 
 
-![](http://media.wizards.com/2014/events/ptktk/r4_lsv.jpg)
+![](https://i.ormos.uk/60/6c/606c1eafdfff53cf9be8c91cfe97cd77a6d05facba4970933f5f0c24056ef77c.jpg)
 
 *It was finally Scott-Vargas's turn to drive.* 
 

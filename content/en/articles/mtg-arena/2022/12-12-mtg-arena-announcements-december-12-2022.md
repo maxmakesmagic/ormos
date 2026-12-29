@@ -80,7 +80,7 @@ Players who previously purchased the lands should have them available and workin
 
 ## The Arena Open: *Arena Cube* This Weekend
 
-![The Arena Open: Arena Cube event December 17–18](https://media.wizards.com/2022/images/daily/9aqaq63vjhrf.jpg) 
+![The Arena Open: Arena Cube event December 17–18](https://i.ormos.uk/8b/a2/8ba2705aa302fadc13e288dc4b2d298c3f01492c89245fbe0b0562e220bf1f87.jpg)
 
 The Arena Open is back with competitive play in the *Arena Cube* format this weekend, December 17–18.
 
@@ -90,7 +90,7 @@ Then, get ready for [this weekend's Arena Open](/en/articles/mtg-arena/2022/12-0
 
 All participants in the Arena Open this weekend will receive the Pacifism sleeve:
 
-![Pacifism card sleeve](https://media.wizards.com/2022/images/daily/card_sleeve_pacifism.png) 
+![Pacifism card sleeve](https://i.ormos.uk/d0/c6/d0c6b93241c12d15b8c808e79ea23c04670f620a3947000a4bcfd59287f6cd28.png)
 
 ## *Unfinity* Lands Disappear Tomorrow!
 
@@ -180,7 +180,7 @@ The December 2022 Ranked Season begins November 30 at 12:05 p.m. PT and ends on 
 *   **Diamond Reward**: 4 *The Brothers' War* packs + 1,000 gold Monastery Swiftspear card style + Simian Simulacrum card style
 *   **Mythic Reward**: 5 *The Brothers' War* packs + 1,000 gold Monastery Swiftspear card style + Simian Simulacrum card style
 
-![Monastery Swiftspear card style](https://media.wizards.com/2022/images/daily/cardstyle_monastery_swiftspear.png) ![Simian Simulacrum card style](https://media.wizards.com/2022/images/daily/cardstyle_simian_simulacrum.png) 
+![Monastery Swiftspear card style](https://i.ormos.uk/94/08/9408f8c1b30c1c35e529a41f6febe0b60b9e9a75b0724a94a95b16b43caa2847.png) ![Simian Simulacrum card style](https://i.ormos.uk/f1/47/f1475b7d524d93514f1b8553f755f69ae79537d84dbf5fd9edefb69f4e6aa112.png)
 
 * * *
 

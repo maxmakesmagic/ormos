@@ -143,7 +143,7 @@ First, the red decks, both of which are actually very different in both construc
 
 This has been the most popular red deck recently, and it's about as single-minded as it gets. Every card in the deck besides [Young Pyromancer](https://web.archive.org/web/20140620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer) and [Chained to the Rocks](https://web.archive.org/web/20140620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chained+to+the+Rocks) is a burn spell, with Pyromancer providing a resilient threat and Chained dealing with the opponent's resilient threats. It only has eight creatures that aren't [Mutavault](https://web.archive.org/web/20140620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault)s, and while [Chandra's Phoenix](https://web.archive.org/web/20140620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Phoenix) isn't literally a burn spell, it may as well be.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_chandrasphoenix.jpg)
+![](https://i.ormos.uk/dd/87/dd87d187a72bce872c1a4c19bbc3c95d2574939a676ab5044db81848b40df45b.jpg)
 
 [Chandra's Phoenix](https://web.archive.org/web/20140620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Phoenix) | Art by [Aleksi Briclot](https://web.archive.org/web/20140620000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Aleksi%20Briclot%22%5D)
 

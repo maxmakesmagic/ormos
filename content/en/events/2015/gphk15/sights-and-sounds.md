@@ -58,31 +58,31 @@ If you've never been to a Grand Prix, here are some of the amazing sights and so
 
 * * *
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D1_Photo_Esay_Deck_Swap.jpg)
+![](https://i.ormos.uk/de/91/de913e8f103f76f11634582669c59e580faa7696b51a873bca0aa9dc5f862ed1.jpg)
 
 Grand Prix are the largest open events, often drawing hundreds or even thousands of participants. Meet fellow Magic enthusiasts and spend a great weekend among friends!
 
 * * *
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D1_Photo_Esay_Young_Boy.jpg)
+![](https://i.ormos.uk/48/b4/48b4623f79d8c139591a1fd4ecf52af17beedbfc431fad8f4135bf74771497fd.jpg)
 
 It doesn't matter if you're 5 or 55. You can still enjoy a well-spirited weekend of fun. The youngest competitor this weekend looks like he is having a great time!
 
 * * *
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D1_Photo_Esay_Steve_Argyle.jpg)
+![](https://i.ormos.uk/b7/6f/b76f8d733161bc38809446e8a422f81bf17f604b0a2254ede91dcccb377fd01a.jpg)
 
 Meet renowned artists, get your favorite cards autographed and request for your playmats to be altered! Steve Argyle unleashes his million-dollar smile for the camera amidst a horde of supportive fans.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D1_Photo_Esay_Uncut_Sheet.jpg)
+![](https://i.ormos.uk/1d/b1/1db14e4c1b43592588b03af2d5caaf329f014cd7492997f94de6c0fff4602ff3.jpg)
 
 Unique surprises await you at each Grand Prix. This time, tournament organizers have put up a couple of foil Uncut Sheets filled with Planeswalkers for redemption. Word on the street is that one of them is gone, causing a furious scramble for the other!
 
 * * *
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D1_Photo_Esay_Team_MTG_Mint_Card.jpg)
+![](https://i.ormos.uk/78/e1/78e19c6fa85b1ab2a9161da5773121613baf65b54e6fd28acee40fecd3a4cd71.jpg)
 
 Meet Pro Players and watch them in action! Learn from the very best and improve your skills. Team MTG Mint Card figures out how best to build a particularly challenging Sealed Deck.
 

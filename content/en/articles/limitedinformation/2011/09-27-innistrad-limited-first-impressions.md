@@ -94,7 +94,7 @@ This past weekend I played in the *Innistrad* Prerelease at [Jim Hanley's Univer
 
 It's interesting to go from playing ***Magic** 2012*, where players would jump through hoops to be able to block and trade with creatures early because of bloodthirst, to *Innistrad*, where players are incentivized to go out of their way to keep their opponents' creatures alive because of morbid (and because of cards like [Stitched Drake](https://web.archive.org/web/20110927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stitched+Drake) that require you to exile creatures from your graveyard).
 
-![](http://media.wizards.com/images/magic/daily/li/li162_drake.jpg)
+![](https://i.ormos.uk/63/4d/634d0fe5cb269366a4eb1e91e5dff37a76ddc62c1e4c679d80e8c5c39ea87c98.jpg)
 
 [Stitched Drake](https://web.archive.org/web/20110927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stitched+Drake) | Art by [Chris Rahn](https://web.archive.org/web/20110927000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Chris+Rahn%22%5D)
 
@@ -338,7 +338,7 @@ While [Avacynian Priest](https://web.archive.org/web/20110927000000/https://gath
 
 Even if you don't have any cards that directly benefit you for having Humans, you're going to want to prioritize Humans over non-Human creatures whenever you get the chance (unless you have other tribal synergies going for you). Doing so will minimize the effectiveness of opposing [Avacynian Priest](https://web.archive.org/web/20110927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacynian+Priest)s and [Bonds of Faith](https://web.archive.org/web/20110927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonds+of+Faith). This is especially relevant for cards at the top of your curve—the cards that you really want to attack with.
 
-![](http://media.wizards.com/images/magic/daily/li/li162_preist.jpg)
+![](https://i.ormos.uk/17/b4/17b4070c9f599a5b62ce8e0d1fb844e94d9cf050434aa8b4cda934680ee0f672.jpg)
 
 [Avacynian Priest](https://web.archive.org/web/20110927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacynian+Priest) | Art by [Greg Staples](https://web.archive.org/web/20110927000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Greg+Staples%22%5D)
 

@@ -68,7 +68,7 @@ But Schmidt resolved an [Etched Champion](https://web.archive.org/web/2015022200
 
 Only a few turns later, an unblockable, nigh-untargetable eight-powered beatstick got in there and took the last points from Moulton.
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan_qfmoulton.jpg)  
+![](https://i.ormos.uk/95/dd/95ddcc3f1124e1b7f4c684a39ba4373c187d00a7c91dcd1c94d1b0e48bc59e53.jpg)\
 *Jesse Moulton*
 
 Schmidt got the first game.
@@ -85,7 +85,7 @@ Moulton had to stabilize, and quickly. He took three life to cast a [Noble Hiera
 
 Schmidt kept coming in. Thanks to a [Master of Etherium](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Etherium), he was able to keep up pressure, despite a fresh [Lingering Souls](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) from Moulton.
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan_qfschmidt.jpg)  
+![](https://i.ormos.uk/ef/15/ef154ebaa4fb7397946a93780eda2516a6cb351f7859bb5581cc9a4f89ae4363.jpg)\
 *Robbie Schmidt*
 
 The inevitability was in Moulton’s favor. If he could make some good blocks with the Spirit tokens, Schmidt would need something else. But [Etched Champion](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion) was again that “something else.”

@@ -193,7 +193,7 @@ And while we're talking about a fetch-land mana base, another noticeably absent 
 
 [Dark Confidant](https://web.archive.org/web/20131015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) is one of my favorite cards to cast of all time, and I probably don't have to sell you on why it is usually awesome. (And especially so in this deck, which has a low curve and wants to keep up on cards as much as possible so it can attrition its opponent further.) So instead of saying why [Dark Confidant](https://web.archive.org/web/20131015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) is good, here's a picture of cute ducklings instead: 
 
-![](http://media.wizards.com/images/magic/daily/rc/rc269_duckies.jpg)*Photo Courtesy of Brad Singley*
+![](https://i.ormos.uk/34/f8/34f8be69fb14477bc8d27d15e38e99f2989f89788f1cb99b35e940114c035a17.jpg)*Photo Courtesy of Brad Singley*
 
   
 
@@ -1007,13 +1007,13 @@ Gavin
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_GameDay_Details_Static.png)](https://web.archive.org/web/20131015000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/gameday-facts)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_GameDay_Minisite_Static.png)](https://web.archive.org/web/20131015000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros)
+[![](https://i.ormos.uk/e8/5a/e85a04a52dabdd2c13e5a5919ccb3b11880324a513df66bfad8e216af38c3818.png)](https://web.archive.org/web/20131015000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/gameday-facts)[![](https://i.ormos.uk/03/d6/03d678a0d349e09c644f64de2cb937d532431dc9723b50a2d6f3e0936c74d81b.png)](https://web.archive.org/web/20131015000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros)
 
   
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Gavin Verhey](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg)**Gavin Verhey**  
 [@GavinVerhey](https://twitter.com/gavinverhey)  

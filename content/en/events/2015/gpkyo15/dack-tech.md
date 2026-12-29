@@ -61,7 +61,7 @@ render_recovery:
 ---
 Unlike what his last name suggests, Akio Chiba is a Japanese player from Hokkaido. His notable performances are a Top 50 finish at the 2010 World Championships, and most recently at 29th place finish at Pro Tour Return to Ravnica. 
 
-![](http://media.wizards.com/2015/events/gpkyo15/Chiba.jpg)  
+![](https://i.ormos.uk/d5/e6/d5e6d9e9056e601fdc73f528be346f69cdf896eac3a799944919e4f8cf4076a6.jpg)\
 *Akio Chiba and his "combolicious" Dack Fayden Control deck!* 
 
 He has an interesting weapon of choice this weekend, Dack Fayden Control. It is a Blue Red White control deck that plays similarly to Miracles, albeit with a twist. In fact, he shared with me that Miracles was one of his best matchups and he beat a few on the way up.

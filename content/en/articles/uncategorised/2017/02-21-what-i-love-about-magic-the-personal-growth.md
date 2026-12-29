@@ -88,7 +88,7 @@ For Courtney "Frenchie" Donovan, the focus and problem-solving *Magic* requires 
 
 Then, Courtney began playing *Magic*.
 
-![Scrapper Champion](http://media.wizards.com/2017/images/daily/cardart_AER_Scrapper-Champion.jpg)
+![Scrapper Champion](https://i.ormos.uk/70/6b/706b9645d699e4d85e2f1f945e85d394aa98c3d10188114b688af77b25f9a734.jpg)
 
 [Scrapper Champion](https://web.archive.org/web/20170221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapper+Champion) | Art by [Magali Villeneuve](https://web.archive.org/web/20170221000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Magali+Villeneuve%22%5d)
 
@@ -128,7 +128,7 @@ For some players, it's the challenge of being social that pushes them in new dir
 
 "Before playing *Magic*, I felt very alone in the world," Gemma Hammens said. "I knew there were plenty of other people like me that existed, but I rarely saw evidence of them. Since joining the *Magic* community, I have never felt alone in that same way. I can see people like me all the time: people who are kind, caring, creative, intelligent, and a little weird in various ways."
 
-![Art by John Stanko](http://media.wizards.com/2017/images/daily/storyart_AER_Duels5B.jpg)
+![Art by John Stanko](https://i.ormos.uk/00/06/0006230e9719311350707cf681346f1c194dbb907f0dfd9e4bb822f2db497eed.jpg)
 
 Art by [John Stanko](https://web.archive.org/web/20170221000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22John+Stanko%22%5d)
 

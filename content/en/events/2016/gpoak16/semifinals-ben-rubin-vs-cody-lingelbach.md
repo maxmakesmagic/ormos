@@ -70,7 +70,7 @@ As Rubin was looking over Lingelbach’s decklist he exclaimed, “You beat the 
 
 The two presented the decks and readied for battle.
 
-![](http://media.wizards.com/2016/events/gpoak16/SF---Rubin.jpg)
+![](https://i.ormos.uk/a8/7d/a87d66e4b30b49bb33aae68a2ad84c525139e72d4bcc364f0cf770e9a2d7b219.jpg)
 
 **The Games**
 
@@ -86,7 +86,7 @@ He wasn’t drawing lands. He had drawn zero lands.
 
 Though the [Murderous Cut](https://web.archive.org/web/20160110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut) took out the Anafenza, Lingelbach was far from out of the woods. But really, Lingelbach would’ve been content with a couple woods, or some sort of landscape.
 
-![](http://media.wizards.com/2016/events/gpoak16/SF---Lingelbach.jpg)
+![](https://i.ormos.uk/c1/01/c1010365933ee9073c1331696fafcb261f7b5051bd1ade56291d39499919e913.jpg)
 
 Ben Rubin refilled his board with a second Walker and a [Tasigur, the Golden Fang](https://web.archive.org/web/20160110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang). The field was all Rubin. Rubin was recurring cards before Lingelbach drew his third land.
 

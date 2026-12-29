@@ -54,7 +54,7 @@ Huang's [Thoughtseize](https://web.archive.org/web/20140825000000/http://gathere
 
 Yukuhiro summoned the Agent of Fates and attacked with his Hero, threatening all manner of heroic triggers on his following turn. Huang waited until Yukuhiro animated and attacked with a [Mutavault](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) to [Doom Blade](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) it, but Yukuhiro kept his land hanging around with his [Boon of Erebos](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+of+Erebos). Huang had a [Detention Sphere](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere) for the Agent of Fates, but looked to be falling behind.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/r5_yukuhiro.jpg)
+![](https://i.ormos.uk/54/ab/54ab12e161f2a627eba472f1d8c0487f509a43cafa7769974fa7b06d33c6edfc.jpg)
 
 *Ken 'Heroic' Yukuhiro, Level 17 Shenaniganist* 
 
@@ -66,7 +66,7 @@ Yukuhiro attacked, then summoned a [Pain Seer](https://web.archive.org/web/20140
 
 Yukhiro started things off with [Tormented Hero](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormented+Hero). His follow-up [Xathrid Necromancer](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xathrid+Necromancer) got [Dissolve](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve)d, and [Tormented Hero](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormented+Hero) took his [Last Breath](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Breath) fairly shortly thereafter. Yukuhiro powered up with a [Pain Seer](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pain+Seer) and dropped a [Hidden Strings](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hidden+Strings) on it. Huang tried to off it with a [Last Breath](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Breath), and when that got countered, a [Dark Betrayal](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Betrayal), but Yukuhiro had a [Mizzium Skin](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mizzium+Skin) to keep the [Dark Confidant](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)-wannabe around for another untap step.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/r5_Huang.jpg)
+![](https://i.ormos.uk/d8/f0/d8f0b3707e4da3296fe90498d973344451743012de7185c8dd69ff31a0686721.jpg)
 
 *Huang plots the demise of a certain [Pain Seer](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pain+Seer).* 
 

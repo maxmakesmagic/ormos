@@ -76,7 +76,7 @@ But as it turns out, that was not the only form of Eternal that was created.
 
 During the *Hour of Devastation* story, the three gods of destruction laid waste to the city-state of Naktamun and all within it. The merciless Scorpion God hunted down Amonkhet's revered gods, and four of them—Oketra, Kefnet, Bontu, and Rhonas perished. Hazoret managed to escape destruction, but the world's pantheon was shattered, completing Bolas's ruination of the plane.
 
-![](https://media.wizards.com/2019/images/daily/cardart_HOU_Tragic-Lesson.jpg)
+![](https://i.ormos.uk/c1/fb/c1fb3feac7570bc18df46895ac7cec590f0c646d42aaa3ed1d8aea650f959caf.jpg)
 
 [Tragic Lesson](https://web.archive.org/web/20190411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tragic+Lesson) | Art by: [Joseph Meehan](https://web.archive.org/web/20190411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Joseph%20Meehan%22%5D)
 
@@ -84,7 +84,7 @@ But they didn't just die. At Bolas's command, the dead gods were hauled away to 
 
 And now we see those four God-Eternals step through the Planar Bridge and into Ravnica.
 
-![](https://media.wizards.com/2019/images/daily/c4rd4r7_TBix6wjDfD.jpg)
+![](https://i.ormos.uk/26/7c/267c3026128d8e6002cc087dce809625f082a0bb7a347f59b88b8c2e44ead3e3.jpg)
 
 Enter the God-Eternals | Art by: [Daniel Ljunggren](https://web.archive.org/web/20190411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Daniel%20Ljunggren%22%5D)
 
@@ -112,7 +112,7 @@ Named after a poem by sixteenth-century Catholic saint San Juan de la Cruz (St. 
 
 And in the *War of the Spark* previews so far, things have been going okay—almost *well*—for the heroes. We've seen Ravnicans protesting at Bolas's looming Citadel.
 
-![](https://media.wizards.com/2019/images/daily/c4rd4r7_bYJnDMpwre.jpg)
+![](https://i.ormos.uk/41/f0/41f092a3410b72985fbead318fa4527bd4ab5a52edcb41790b3753bea6984259.jpg)
 
 Mobilized District | Art by: [Jedd Chevrier](https://web.archive.org/web/20190411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jedd%20Chevrier%22%5D)
 
@@ -120,7 +120,7 @@ We've seen new alliances form between Planeswalkers and Ravnicans, and an exchan
 
 Eternals have marched into guild territory, but we saw Nissa animate Vitu-Ghazi, famous guildhall of the Selesnya Conclave, into a massive force for good.
 
-![](https://media.wizards.com/2019/images/daily/c4rd4r7_RhIZ4n4T3s.jpg)
+![](https://i.ormos.uk/6a/32/6a32c339c8e5bcfbd93747f51800e7365809a8ef5ea7bd38a3cb390c76585e36.jpg)
 
 Awakening the Vitu-Ghazi | Art by: [Jaime Jones](https://web.archive.org/web/20190411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jaime%20Jones%22%5D)
 

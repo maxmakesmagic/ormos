@@ -219,7 +219,7 @@ With soul-destroying despair.
 
 Nissa unsheathed the thin, tapered sword hidden in her staff and raised it into the air. "Forward!" she ordered. The mechanical soldiers, followed by lumbering clay statues, led the way down the rampart and onto the field. "Stand your ground! Defend the tower!"
 
-![](https://media.wizards.com/2022/images/daily/EWqNAKMGs5.jpg)
+![](https://i.ormos.uk/66/cf/66cfff330d5ddaa0df381f26ef8faa9098ebf6c859ae7f77ae51f0537ef176a3.jpg)
 
 Art by: [Chris Cold](https://web.archive.org/web/20221026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Chris%20Cold%22])
 

@@ -48,4 +48,4 @@ Operation Gratitude's mission is to forge strong bonds between Americans and the
 
  
 
-![](https://media.wizards.com/2018/images/magic/Misc/OperationGratitude_LOGO.png)
+![](https://i.ormos.uk/35/e0/35e0a8bf99c4416793a58b83d3cf56922eb3f324b4cbfc3cb3ad3575e2ea6b62.png)

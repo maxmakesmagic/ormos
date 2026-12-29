@@ -72,12 +72,12 @@ You're going to miss attacking with a 6/6 [Riparian Tiger](https://web.archive.o
 
 You're going to miss fabricating Servos via [Propeller Pioneer](https://web.archive.org/web/20170409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Propeller+Pioneer) or [Maulfist Squad](https://web.archive.org/web/20170409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maulfist+Squad). You're going to miss tapping those Servos to improvise [Maverick Thopterist](https://web.archive.org/web/20170409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maverick+Thopterist) to help summon an undercosted [Gearseeker Serpent](https://web.archive.org/web/20170409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gearseeker+Serpent).
 
-![](http://media.wizards.com/2017/events/gpmex17/gpMexico2017-Top5Moments5a.jpg)  
+![](https://i.ormos.uk/03/1f/031f1ccec0fe86898abcf9c67f49640fae29bbe4d232e0a5c2590f00e0d70208.jpg)\
 *James Morphis, Daniel Ward, and Russell Komor showing off the best Vehicles from their Sealed pool.*
 
 You'll also miss finding ways to trigger revolt (oooh, don't we all *love* our [Renegade Map](https://web.archive.org/web/20170409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Renegade+Map)s?) in order to draw a card from [Silkweaver Elite](https://web.archive.org/web/20170409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silkweaver+Elite) or to recruit a 3/3 [Night Market Aeronaut](https://web.archive.org/web/20170409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night+Market+Aeronaut). You *won't* miss being mauled to death by [Renegade Freighter](https://web.archive.org/web/20170409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Renegade+Freighter) or [Untethered Express](https://web.archive.org/web/20170409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Untethered+Express) though.
 
-![](http://media.wizards.com/2017/events/gpmex17/gpMexico2017_Top5Moments5b.jpg)  
+![](https://i.ormos.uk/35/9e/359ebdf3cce61b5444683fa8c16cc37d306cf00c9567aa43c18e9a7134aae5dc.jpg)\
 *In case you were wondering, [Sol Ring](https://web.archive.org/web/20170409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring) is absurd!* 
 
 Lastly, we'll never get to see stamped *Kaladesh* Masterpieces being cracked open again. Thankfully, we have the *Amonkhet* Invocations to look forward to! Goodbye for now, Kaladesh!
@@ -88,7 +88,7 @@ Lastly, we'll never get to see stamped *Kaladesh* Masterpieces being cracked ope
 
 The Mexican community, like all others, is a *Magic*-loving one. This weekend was not only about *Kaladesh* Limited, but also about friends and family. For example, the Gonzalez family might not have enough members of age to participate in the main event (Dad wisely teamed up with two of his friends instead of his children) but it didn't stop them from showing up to soak in the atmosphere. Not only did they crack open a *Modern Masters 2017* booster box and traded for cards they needed, they were also happy to spend the weekend among friends and fellow enthusiasts.
 
-![](http://media.wizards.com/2017/events/gpmex17/gpMexico2017-Top5Moments4a.jpg)  
+![](https://i.ormos.uk/66/36/66368b3b979a1c1214e93ca655d788303b0d6e92bcff54e3f10e72f0f53c076b.jpg)\
 *The Gonzalez family, featuring baby Nahiri!*
 
 David Gonzalez Romeo and Rosa Medina Galicia have two daughters. The elder is Eowyn, the name inspired by the character in The Lord of the Rings trilogy. As dedicated fans of *Magic* as well, they decided to name their younger, Nahiri!
@@ -97,7 +97,7 @@ David Gonzalez Romeo and Rosa Medina Galicia have two daughters. The elder is Eo
 
 While we've encountered several baby Jaces and baby Nissas, baby Nahiris are certainly unheard of until today! Oh, speaking of Jace and Nissa, they also came to live at Grand Prix Mexico this weekend!
 
-![](http://media.wizards.com/2017/events/gpmex17/gpMexico2017-Top5Moments4b.jpg)  
+![](https://i.ormos.uk/9b/85/9b8596cbc4a967924141fad18f8fd9921e6fb5906e0ca81db131c95904d418d3.jpg)\
 *[Jace Beleren](https://web.archive.org/web/20170409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren), [Chandra Nalaar](https://web.archive.org/web/20170409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Nalaar), [Liliana Vess](https://web.archive.org/web/20170409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess), [Luminous Angel](https://web.archive.org/web/20170409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Luminous+Angel), [Kari Zev, Skyship Raider](https://web.archive.org/web/20170409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kari+Zev%2C+Skyship+Raider), and [Nissa Revane](https://web.archive.org/web/20170409000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa+Revane)!*
 
 You can read more about the Akroma's Army and their cause in the [Day 1 Highlights](/en/events/2017/gpmex17/day-one-highlights-from-grand-prix-mexico-city) and remember that we should always live for the moments that we cannot put into words.
@@ -110,14 +110,14 @@ Three all-Japanese teams made the trip to Mexico City despite the long, costly f
 
 Winning a lot.
 
-![](http://media.wizards.com/2017/events/gpmex17/gpMexico2017_Top5Moments3a.jpg)  
+![](https://i.ormos.uk/c1/f4/c1f400fe45e34f4023d367f37104a0c9d051ac5a520a02f70399c06c9cb870ea.jpg)\
 *Toru Inoue, Shota Takao, and Kazuyuki Takimura*
 
 As a matter of fact, they steamrolled through the competition and finished Day 1 as the only 9-0 team. In particular, Inoue was the heavy-lifter, winning all nine of his matches. Throughout the Swiss rounds, their only loss was handed to them by Cuneo-Froehlich-Stark in Round 10 but the Japanese still locked up their spot in the Top 4 way before any other team did!
 
 In fact, they could even afford to sit out of Round 13 and Round 14 and still make the Top 4! They didn't, of course, because they stayed around to work on their seedings, eventually completing the Swiss rounds by maintaining their first-place position all weekend. This was also important because it allowed all three of them to play first in the playoffs, which is a huge benefit and bonus for their excellent run in the Swiss rounds.
 
-![](http://media.wizards.com/2017/events/gpmex17/gpMexico2017_Top5Moments3b.jpg)  
+![](https://i.ormos.uk/00/86/00861cd15747f9c37f27b842ff3bc174469119487b082a3e30368115f389fd77.jpg)\
 *These guys know what they're doing!*
 
 Although they failed to advance to the finals, their hot streak was the talk of the town all day. Also, this is a tale of how three men with a common dream decided to take a leap of faith to pursue a goal they believed it, and were rewarded handsomely.
@@ -152,7 +152,7 @@ At Table 4, Smith-Chung-Ravenzwaaij was at 28 points which looked like they had 
 
 Hence, the toss up was really between the first three 31s and in the end it was the Mexicans who lost out. Despite that, an honorable mention goes out to Ricardo Guerra, Ramon Vazquez, and Abraham Sosa for being the top finishing Mexican team!
 
-![](http://media.wizards.com/2017/events/gpmex17/gpMexico2017_Top5Moments2a.jpg)  
+![](https://i.ormos.uk/cb/95/cb95ea0d96e4de9e0025f6eb6039cc6f6c25af51203a042b04d3b7a69fbe32fa.jpg)\
 *Ricardo Guerra, Ramon Vazquez, and Abraham Sosa, the top finishing Mexican team this weekend!*
 
 Don't worry, the entire Mexican community are still really proud of your strong showing!
@@ -163,11 +163,11 @@ Don't worry, the entire Mexican community are still really proud of your strong 
 
 As Eric Froehlich mentioned in his [Player Profile](/en/events/2017/gpmex17/top-4-profiles), this weekend was yet another "smooth and awesome run by ChannelFireball". This was before he headed for the Top 4 playoffs. A few hours later, Froehlich and his team claimed the trophy for ChannelFireball.
 
-![](http://media.wizards.com/2017/events/gpmex17/gpMexico2017-Top5Moments1a.jpg)  
+![](https://i.ormos.uk/92/59/9259a10fddbfb949f301543c732523b356f3f07024186ee292eb53a255999859.jpg)\
 *The finals Team Booster Draft between Cuneo-Froehlich-Stark and Nass-Wilson-Pardee!*
 
 Despite the small attendance, it turned out to be one of the most difficult tournaments in recent memory. 17 of the Top 25 Ranked Players were present, as well as 10 Hall-of-Famers and over 20 Platinum Pros. As the Swiss rounds progressed, as did their difficulty. Finishing right on top was certainly not an easy feat! Most importantly, this victory marks Cuneo's first Grand Prix win and also Froehlich's and Stark's second title!
 
-![](http://media.wizards.com/2017/events/gpmex17/gpMexico2017-Top5Moments1b.jpg)
+![](https://i.ormos.uk/89/f7/89f71cc5da2591b7af7bb38e4fe4287bc4b4ccc71061cfe88293076bbd57ecc4.jpg)
 
 **Congratulations to Andrew Cuneo, Eric Froehlich, and Ben Stark. You guys are the Grand Prix Mexico City 2017 Champions!**

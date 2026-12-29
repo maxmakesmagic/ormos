@@ -72,14 +72,14 @@ Who better than friends at your side to take on the Magic world?
 
 Each side had divvied their pool apart in similar ways.
 
-![](http://media.wizards.com/2015/events/gpsj15/gpsjr4-neuschwander-chien-henry.jpg)  
+![](https://i.ormos.uk/44/6d/446da0ec2a3a5446b3fb596feef25bb22abf2705af5404f381f4c6980e121b7e.jpg)\
 *From left to right, Justin Neuschwander, Arthur Chien, and Cameron Henry.”*
 
 *   Neuschwander had a white-green heavy approach to Abzan, with [Dromoka, the Eternal](https://web.archive.org/web/20150131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%2C+the+Eternal), [Archfiend of Depravity](https://web.archive.org/web/20150131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archfiend+of+Depravity), and two copies of [Abzan Charm](https://web.archive.org/web/20150131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) to dole out counters and removal.
 *   Chien was a tight white-red deck without any splashy rares, instead relying on speedy consistency with [War Flare](https://web.archive.org/web/20150131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=War+Flare) and [Pyrotechnics](https://web.archive.org/web/20150131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrotechnics) to push damage through.
 *   Henry used a Temur with several heavy hitter, such as [Avalanche Tusker](https://web.archive.org/web/20150131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avalanche+Tusker), [Savage Knuckleblade](https://web.archive.org/web/20150131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Knuckleblade), and [Icy Blast](https://web.archive.org/web/20150131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Blast) to cap off a midrange beatdown.
 
-![](http://media.wizards.com/2015/events/gpsj15/gpsjr4-rietzl-willaims-sperling-play.jpg)  
+![](https://i.ormos.uk/c2/fa/c2fa49344f3d8b92d70a1f7b6647b5e3d525e951bd92cdc8583a32fc8cab78e2.jpg)\
 *Paul Rietzl  (left) and David Williams (center) drew looks of concern from Matt Sperling (right) at times.*
 
 *   Sperling also used a Temur deck, but his was focused on evasion, using multiple copies of [Jeskai Windscout](https://web.archive.org/web/20150131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Windscout) and [Aven Surveyor](https://web.archive.org/web/20150131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Surveyor) to fly over the opponent. [Supplant Form](https://web.archive.org/web/20150131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supplant+Form) served as both bounce spell and a copy of whatever bomb creature he saw.

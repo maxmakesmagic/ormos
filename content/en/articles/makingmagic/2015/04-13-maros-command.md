@@ -121,7 +121,7 @@ The set had Equipment, affinity for artifacts, imprint, and a final mechanic whi
 
 My other three mechanics were all tied to permanents (okay, affinity from artifacts went on spells as well as permanents), so Bill wanted this missing mechanic to be spell-based. The set was also very artifact-focused so Bill was hoping that this mechanic could appeal to the players who might not be the biggest artifact fans. The clock was ticking, though, as the handoff to development was just a few weeks away.
 
-![](http://media.wizards.com/2015/images/daily/cardart_SpectralShift.jpg)
+![](https://i.ormos.uk/96/be/96be2a5ae25a08a1a30c1efd592bed0918558a161687a09e75d6cc881df994ad.jpg)
 
 [Spectral Shift](https://web.archive.org/web/20150413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Shift) | Art by [John Avon](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22John+Avon%22%5d)
 
@@ -157,7 +157,7 @@ The solution to this problem was to create a splashy rare cycle that would do so
 
 Aaron was then inspired by a black/red uncommon card he had made in *Dissension* design called Rakdos Choose-Two Charm. (*Dissension* was Aaron's first time as a design lead.) I think it didn't make it because it felt like part of a larger cycle, and the *Ravnica* block was already two-thirds done. Aaron was trying to find a way to make the cards feel rare, and choosing two modes instead of one felt more grandiose. But it wasn't quite enough. Aaron wanted just one more deviation from a charm. What if instead of three choices, you had four? That helped it feel a little different, and more, helped justify it being a rare cycle.
 
-![](http://media.wizards.com/2015/images/daily/cardart_CrypticCommand.jpg)
+![](https://i.ormos.uk/1a/05/1a057a949314e3983463a8db9d6c0ee9a01f87ebf2465de4f88aa81d14c5ba16.jpg)
 
 [Cryptic Command](https://web.archive.org/web/20150413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) | Art by [Wayne England](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wayne+England%22%5d)
 

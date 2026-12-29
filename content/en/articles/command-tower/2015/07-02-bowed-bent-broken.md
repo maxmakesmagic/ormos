@@ -76,7 +76,7 @@ render_recovery:
 ---
 Today is—at least to my memory—the first time I've written an article that's published on my birthday and brings an amazing new card to show off. My birthdays are usually quiet affairs with friends and food. A gift is something extraordinary, and here it is in my hands.
 
-![](http://media.wizards.com/2015/images/daily/Cardart_DNEj1047pHx.jpg)
+![](https://i.ormos.uk/f9/a2/f9a28d9b8eea81f48c7f6ef0c288b6457ed1372d34cb3baf4c76174fcf42596e.jpg)
 
 Art by [Dan Scott](https://web.archive.org/web/20150702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dan%20Scott%22%5d)
 

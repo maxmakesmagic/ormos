@@ -55,7 +55,7 @@ render_recovery: []
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-![](http://media.wizards.com/images/magic/digital/newPlayerExp/EN_New_Player_Header.jpg)
+![](https://i.ormos.uk/f4/9f/f49f8edf27ffa31139f4ae34184532d485d232b7c11c242c6b8701ea03a4f1ad.jpg)
 
 Play Online  
  With an easy-to-use tutorial, ***Magic** 2014* - *Duels of the Planeswalkers* is the best way to get to know the game. You can play it on Xbox, PlayStation, PC, iPad, or your Android tablet device. And once you've mastered your strategy playing against the computer you'll be ready to challenge your friends face-to-face. [Learn More](https://web.archive.org/web/20080812000000/http://archive.wizards.com/Magic/digital/duelsoftheplaneswalkers.aspx?x=mtg/digital/d14/whatis). 
@@ -90,7 +90,7 @@ Born of the Gods
 
 Everything you need in one cohesive, ready-made deck plus two booster packs. 
 
-![](http://media.wizards.com/images/magic/digital/newPlayerExp/New_Player_IntroPack.png)
+![](https://i.ormos.uk/44/ba/44ba08042544c087c677f56ac4b114ed32c305ba793309b2dfb9d40eb3f53a8c.png)
 
   
   
@@ -115,4 +115,4 @@ Find a Prerelease near you
   
   
 
-![](http://media.wizards.com/images/magic/digital/newPlayerExp/Bottom_Shadow.png)
+![](https://i.ormos.uk/a2/32/a2326455b9da964bf92bcf631a2797de45141d3490121b890622c3432f37e089.png)

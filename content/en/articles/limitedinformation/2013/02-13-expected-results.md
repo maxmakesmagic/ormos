@@ -89,7 +89,7 @@ With the new Limited format still in its infancy, questions abound about which c
 
 Thankfully, we have a great way to take a huge knowledge chunk out of this problem. It's called the Pro Tour.
 
-[![](http://media.wizards.com/images/magic/daily/li/li234_protourgtc.jpg)](/en/events/2013/gatecrash13/pro-tour-gatecrash-event-information)
+[![](https://i.ormos.uk/d1/a3/d1a39ddaec8c5796156ac77747df8e5faf49572e563e8241ba7ed0202f272283.jpg)](/en/events/2013/gatecrash13/pro-tour-gatecrash-event-information)
 
 *Starting this Friday, watch the live [webcast](/en/events/2013/gatecrash13/pro-tour-gatecrash-event-information#viewer) of Pro Tour* Gatecrash.
 
@@ -115,7 +115,7 @@ Orzhov is one of the harder guilds to play. Deciding between an important extort
 
 An issue I foresee with Orzhov is theft. Will Boros and Dimir pilfer the white and black cards for their own use? Boros welcomes a [Syndic of Tithes](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syndic+of+Tithes) or a [Knight of Obligation](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+Obligation), and Dimir wouldn't turn away a [Basilica Screecher](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basilica+Screecher) or a [Syndicate Enforcer](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syndicate+Enforcer).
 
-![](http://media.wizards.com/images/magic/daily/li/li234_orzhov.jpg)
+![](https://i.ormos.uk/1a/2f/1a2f2cba036b6cdf54e01a0c0de1120d957ccaf302b7c72b5899304cf47bf7c7.jpg)
 
 *[Knight of Obligation](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+Obligation), [Syndic of Tithes](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syndic+of+Tithes), [Syndicate Enforcer](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syndicate+Enforcer), [Basilica Screecher](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basilica+Screecher)*
 
@@ -135,7 +135,7 @@ Dimir is similar. With conflicting messages about the guild, it's hard to say ex
 
 Cipher is also quite powerful, and shouldn't be overlooked this weekend.
 
-![](http://media.wizards.com/images/magic/daily/li/li234_dimir.jpg)
+![](https://i.ormos.uk/b2/fe/b2fe9ceccfae91075ad87ab009ecb93c3145a793d7dfc55ecc3fada40094194d.jpg)
 
 *[Shadow Slice](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadow+Slice), [Call of the Nightwing](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Nightwing), [Last Thoughts](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Thoughts), [Hands of Binding](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hands+of+Binding)*
 
@@ -163,7 +163,7 @@ With the ability to kill quickly, it has the best matchup versus non-cohesive st
 
 Boros carries the weight of responsibility on its shoulders. It will likely act as the format's enforcer, ensuring that no deck gets too greedy. Anyone fiddling around with clunky mana bases or extreme long-game strategies will be promptly punched in the mouth by the Boros Legion.
 
-![](http://media.wizards.com/images/magic/daily/li/li234_assemblethelegion.jpg)
+![](https://i.ormos.uk/d7/32/d732086842570f83b98d49900fe9daf6b69e565cf0d3a6a66c16ffe920a288fd.png)
 
 [Assemble the Legion](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assemble+the+Legion) | Art by [Eric Deschamps](https://web.archive.org/web/20130213000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22eric%20deschamps%22%5D)
 
@@ -177,7 +177,7 @@ Simic looks like a midrange draft strategy. Even though most Limited decks fall 
 
 I have, however, seen the potential for powerful curve-outs with Simic.
 
-![](http://media.wizards.com/images/magic/daily/li/li234_simic.jpg)
+![](https://i.ormos.uk/63/d6/63d6b6524ef171375301f8eab1e38b7389a71645868c08641e9624b9bbf713c1.jpg)
 
 *[Cloudfin Raptor](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudfin+Raptor), [Shambleshark](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambleshark), [Drakewing Krasis](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drakewing+Krasis), [Crowned Ceratok](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crowned+Ceratok)*
 
@@ -193,7 +193,7 @@ In *Return to Ravnica*, there were huge incentives to stay on-guild. Sticking wi
 
 Will this be the case in *Gatecrash*?
 
-![](http://media.wizards.com/images/magic/daily/li/li234_manafix.jpg)
+![](https://i.ormos.uk/f3/ea/f3ea82893cd3c85e9e3c989732b62c7a6c7a09c6f138ae4ca8ef9e31aa0f4a60.jpg)
 
 *[Prophetic Prism](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Prism), [Urban Evolution](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urban+Evolution), [Verdant Haven](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Haven), [Greenside Watcher](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greenside+Watcher)*
 
@@ -209,7 +209,7 @@ Ok, now this is where things get interesting. There are some awesome interaction
 
 This seems like a pretty sweet way to win a game. Play your innocuous [Biovisionary](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Biovisionary) then at some point down the line, encode an evasive guy with [Stolen Identity](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stolen+Identity) after copying the original [Biovisionary](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Biovisionary). If your flier gets in for a hit, you are three-quarters (and one combat step) away from winning the game.
 
-![](http://media.wizards.com/images/magic/daily/li/li234_mill.jpg)
+![](https://i.ormos.uk/60/1b/601be78dcda6540272610fe9675b58d4889c68848d8c6db93e9683788e14cd42.jpg)
 
 *[Consuming Aberration](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consuming+Aberration), [Coerced Confession](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coerced+Confession), [Duskmantle Guildmage](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskmantle+Guildmage), [Grisly Spectacle](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grisly+Spectacle), [Mind Grind](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Grind), [Mindeye Drake](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindeye+Drake), [Paranoid Delusions](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paranoid+Delusions), [Psychic Strike](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Strike), [Sage's Row Denizen](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage%27s+Row+Denizen), [Undercity Informer](https://web.archive.org/web/20130213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undercity+Informer)*
 

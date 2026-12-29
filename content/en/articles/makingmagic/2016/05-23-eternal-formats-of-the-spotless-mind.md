@@ -94,7 +94,7 @@ The problem was that Richard's assumption turned out to not be true. Players did
 
 The long-term answer was to readjust the average card power. Things like the Power Nine (*Alpha*'s [Black Lotus](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus), [Ancestral Recall](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall), [Time Walk](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Walk), [Timetwister](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timetwister), [Mox Pearl](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Pearl), [Mox Sapphire](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Sapphire), [Mox Jet](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Jet), [Mox Ruby](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Ruby), and [Mox Emerald](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Emerald)) were just too powerful when players could acquire four copies of them. The problem was, new cards would have trouble competing with the old cards if they couldn't be at as high a power level. The only solution was to create a way to play where they didn't have to compete. And that is when the idea of formats was first introduced.
 
-![](http://media.wizards.com/2016/images/daily/cardart_LEA_Black-Lotus.jpg)
+![](https://i.ormos.uk/74/51/7451248d79b453e5944b67e5a48aa80f55bb18874325ec7188ef95692da743aa.jpg)
 
 [Black Lotus](https://web.archive.org/web/20160523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) | Art by [Christopher Rush](https://web.archive.org/web/20160523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Christopher+Rush%22%5d)
 
@@ -112,25 +112,25 @@ Years later, Vintage and Legacy, along with a number of other less-played format
 
 Now that we have the history of the formats out of the way, let's get to the product itself. *Eternal Masters* is a little different from a normal *Magic* expansion, but it still has a design team, so I'll introduce them.
 
-![](http://media.wizards.com/2016/images/daily/desdev_EMA_LaPille.png)
+![](https://i.ormos.uk/84/99/8499e1d99a3081aac06f7b29b482d9528cac929083b20b7cc77a6391fd08603a.png)
 
 **Tom LaPille (lead)**
 
 It's unusual to see a developer leading a design team, but reprint products are a bit of a different animal when it comes to design. Because the cards already exist, designing a set like *Eternal Masters* is more about balancing an environment than creating something from scratch. Probably the closest analogy is making a cube, something Tom is well known for and one of the things that helped him land his job in R&D in the first place. This was the last product Tom worked on before leaving Wizards to work elsewhere in the game industry. Tom is missed, but we all have one last *Magic* set to remember him by.
 
-![](http://media.wizards.com/2016/images/daily/desdev_EMA_Fleischer.png)
+![](https://i.ormos.uk/05/5a/055af384cba872ecf492b63ad6e73f2020b84c1cd66780532a354b632ea74c9b.png)
 
 **Ethan Fleischer**
 
 Ethan had worked on *Vintage Masters* (a product exclusive to *Magic Online*), which was similar in many ways to *Eternal Masters*. A lot of Ethan's research on *Vintage Masters* proved invaluable in putting *Eternal Masters* together. Most of the time, Ethan is designing brand-new cards, so he enjoyed the challenge of making sets by combining old cards. Ethan is very much a historian of the design of the game, so he loves finding old cards that most players have forgotten about and finding ways to work them into sets, a skill well suited for *Eternal Masters*.
 
-![](http://media.wizards.com/2016/images/daily/desdev_EMA_Forsythe.png)
+![](https://i.ormos.uk/49/85/49856d9bb5f24d9aa0e11e1f1c62163fc0c47dfdeeba4bde4ee737ee2590f5f4.png)
 
 **Aaron Forsythe**
 
 As Senior Director of *Magic* R&D, Aaron gets to be the boss, which has plenty of perks. The one big downside, though, is he doesn't get to dive into design and development teams as much as he'd like. He *does* get to pick and choose the few teams he does join, meaning *Eternal Masters* was something he very much wanted to design. Like Tom and Ethan, Aaron is also a fan of cards from way back when, and he also had great fun finding hidden gems to include in the product.
 
-![](http://media.wizards.com/2016/images/daily/desdev_EMA_Hawley.png)
+![](https://i.ormos.uk/9f/cb/9fcbad3a77f09f2b47df43411cb95edf9aff02773419de86b06831c8c9b1bac9.png)
 
 **Bryan Hawley**
 

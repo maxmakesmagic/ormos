@@ -60,7 +60,7 @@ The two players began the first game by developing their boards: Chew with a [Fl
 
 Chew's land situation was a little suspect; he quickly fell to 12 life thanks to [Llanowar Wastes](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Wastes) and attacks from Tan's creatures, sitting with a pair of uncastable [Hero's Downfall](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall)s in his hand.
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_r4Chew2.jpg)  
+![](https://i.ormos.uk/e6/94/e69440df9b36202ea6be06035bc73dba68394d247dbbf2227fb5b0cbeacc238b.jpg)\
 *Kelvin Chew* 
 
 When Chew went to trade his lion for Tan's, Tan cast [Abzan Charm](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm)—saving his lion and dropping Chew to 6.
@@ -71,11 +71,11 @@ Raymond Tan 1 – 0 Kelvin Chew
 
 Both players began the second game with [Fleecemane Lion](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion)s. Chew found a second lion, and, when he offered a trade, Tan blocked and used [Abzan Charm](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) to make his lion a 5/5.
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_r4TanVSChew2.jpg)
+![](https://i.ormos.uk/d4/91/d4912a94f0782602e71b56f4bf85acd1e49987580a7289c3df40fc9486027490.jpg)
 
 Tan removed Chew's second Lion with another copy of [Abzan Charm](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm). Under the pressure of the 5/5 Chew was forced to hard cast a [Den Protector](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector).
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_r4Tan2.jpg)  
+![](https://i.ormos.uk/71/49/7149cf195565b5fa462119275f2ba1de3032a3a8787206276e16a5947fad5364.jpg)\
 *Raymond Tan* 
 
 The two traded blows back and forth; Tan quickly dropped to 4 after he found his 5/5 Lion exiled by [Abzan Charm](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm). Tan fought back, however, playing a [Warden of the First Tree](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+First+Tree) and a [Fleecemane Lion](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion). After Tan used [Self-Inflicted Wound](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Self-Inflicted+Wound) to drop Chew to 6 and without access to a fifth land for his [Crux of Fate](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crux+of+Fate), Chew crumbled to Tan's army.

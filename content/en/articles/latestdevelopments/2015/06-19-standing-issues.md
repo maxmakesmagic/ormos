@@ -79,9 +79,9 @@ We spent a lot of time theory crafting how to keep Standard interesting under th
 
 Things are more complicated now. Imagine a rotation like this.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/en_change4-5_pt1.gif)
+![](https://i.ormos.uk/06/04/0604542372671bdecc6107f68b36d3491bfdba2c6c19a4cdf8ea60c60cdacc6c.gif)
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/en_change4-5_pt2.gif)
+![](https://i.ormos.uk/84/e4/84e44ea7777f389f508374b02f56dbf9fbddf93498804a8d83b91f2d8c7c2279.gif)
 
 We need to seed cards into sets A-B, to go with set E- F, but the development and design times between those sets is further away than C-D was to E or F, which means we are going to have less accurate shots. We run the risk of making a seed card that is too strong, or having to put too much stuff in E and F because the seed cards missed. If we put hate cards in C and D to deal with A and B, they have to also not risk the themes in E-F or G-H. And because we theoretically want to some overlap between A and B's themes and E and Fs themes, that is difficult.
 
@@ -103,7 +103,7 @@ I don't expect our large sets to go down to 15 words or so to even out the whole
 
 This is a big one. While red does see its share of top-tier Constructed decks, they almost always do the same thing. Attack with small creature and burn the face. Or attack with medium sized creatures and burn the face. Part of the problem is that a lot of red's power is in burning the face, and not in other things. Over time, we have decreased what red can do as a color, removing cards like [Stone Rain](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Rain), [Wheel of Fortune](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wheel+of+Fortune), and the like…but not added enough to make up for it. Making prowess evergreen helps. It gives us a keyword on creatures that scales better than haste or first strike. Menace also does a lot, as it gives an evasion ability that is much more fun than intimidate.
 
-![](http://media.wizards.com/2015/images/daily/cardart_WheelofFortune.jpg)
+![](https://i.ormos.uk/7f/80/7f803bb509583cfa6ae8f8080f9ae5fed310fe4c2f3490aaf7752880d619f00b.jpg)
 
 [Wheel of Fortune](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wheel+of+Fortune) | Art by [John Matson](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22John%20Matson%22%5d)
 
@@ -117,7 +117,7 @@ We have some plans of things to try out, and to try rebalancing red away from be
 
 Hexproof, as a keyword, has a lot of problems. One of the challenges with making new evergreen keywords, which hexproof was in M12, is that it leads us to overusing them in the first year or two. Once we have an easy way of quantifying it and using it in our toolbox, the barrier to putting it on cards becomes lower. And it's more likely to get used when a card is right on the line but needs a little push to get it to where it needs to be. If you look at *Innistrad* block, it is the largest offender, with cards like [Invisible Stalker](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invisible+Stalker); [Geist of Saint Traft](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft); and [Sigarda, Host of Herons](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigarda%2C+Host+of+Herons) all being cards that were definitely a little more powerful than they needed to be.
 
-![](http://media.wizards.com/2015/images/daily/cardart_SigardaHostofHerons.jpg)
+![](https://i.ormos.uk/53/59/53594e87fb33c10ac580b3f92a386e6333de4a5da9055c771c06e13eccbb1329.jpg)
 
 [Sigarda, Host of Herons](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigarda%2C+Host+of+Herons) | Art by [Chris Rahn](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris%20Rahn%22%5d)
 

@@ -63,7 +63,7 @@ When we sat down with Pro Tour *Dragons of Tarkir* Top 8 competitor Jason Chung 
 
 Takahashi has had a string of excellent finished in this region, finishing in the Top 8 of Grand Prix Sydney in 2013, 9th at GP Brisbane 2013, 11th GP Auckland 2012, and 21st at GP Auckland earlier this year. He even won a Pro Tour Qualifier in 2010 when he was only 13 years old. Takahashi picked up where Chung left off: 
 
-![](http://media.wizards.com/2015/events/gpsyd15/GPSydney_D2_DraftTakahashi.jpg)  
+![](https://i.ormos.uk/11/15/1115e5a283a714e2c11a8926382f8e9cded428caf1db24596a8742c81127b53a.jpg)\
 *Zen Takahashi has a handle on* Battle for Zendikar *draft.* 
 
 "Blue and Red are the deepest colours in draft, they have the most playable commons and uncommons, and can support Blue-Red devoid and Blue-Black ingest. I like to avoid Green because ramp isn't great. Black-Green sacrifice is good because it doesn't tend to share many of its cards with other archetypes. Stuff like [Bone Splinters](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+Splinters), [Vampiric Rites](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Rites), [Blisterpod](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blisterpod), and anything that makes Eldrazi Scions, really. The best part is that you can build a deck from two boosters worth of cards, so you can move into it if it's open later than usual and still end up with a good deck."
@@ -145,5 +145,5 @@ I also checked in on Jason Chung, who had gone 2-1 with a Red-Green landfall dec
 
 "It's all about the 1-drops in this format," he stated, before making cat noises and hissing and sneering at me. I left him purring as he fanned out his trio of [Scythe Leopard](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scythe+Leopard)s.
 
-![](http://media.wizards.com/2015/events/gpsyd15/GPSydney_D2_CatmodeChung.jpg)  
+![](https://i.ormos.uk/87/3f/873f83744c7ad258680d11bd347c78cf84972dc2249ddbc89ea6bdd236c47098.jpg)\
 *Jason Chung in Cat-Mode.*

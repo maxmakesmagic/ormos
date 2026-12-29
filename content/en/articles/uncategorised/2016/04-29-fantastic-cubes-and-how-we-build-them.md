@@ -72,7 +72,7 @@ Zac Fisher is a player from Dayton, Ohio, whose first *Magic* love is Limited.
 
 [Photos of his triple-*Innistrad* Booster Draft cube](http://imgur.com/a/64rql), complete with a Vampire slayer's kit, garnered significant internet attention last year.
 
-![](http://media.wizards.com/2016/images/daily/WtP20160429_Zac-1.jpg)
+![](https://i.ormos.uk/93/f0/93f0d9b92dfefe741ea21b4592439fe2d47b3a96cdbfa3881c845e7aa937b3f9.jpg)
 
 "*Innistrad* is widely considered to be one of the greatest Draft formats of all time, but I didn't start playing until *Magic 2014*. I wanted to see what all the fuss was about."
 
@@ -80,13 +80,13 @@ His *Innistrad* cube follows the traditional structure for set cubes: it include
 
 "It supports all the same archetypes that a normal *Innistrad* draft would. Yes, you can spawn Spiders to your heart's delight!"
 
-![](http://media.wizards.com/2016/images/daily/WtP20160429_Zac-2.jpg)
+![](https://i.ormos.uk/fc/4e/fc4eec8b62fefd29a648d8ee55b572dd07197ab41796b75a892878bcfc52c303.jpg)
 
 While Zac had all he needed to draft the fondly remembered set, he decided to go a step further and make an on-theme home for the cards.
 
 "I searched 'Vampire slayer's kit' online and used the images as inspiration for the build. I'm really proud of scrounging up thrift store items and handcrafting most of the wood pieces to bring my vision to life. The book cover booster pack holders are my favorite thing about the Innistrad-themed Draft cube. I actually used pages from the books themselves to wrap the pre-constructed packs. Carrying your booster packs around in an old worn book cover really ups the flavor factor!"
 
-![](http://media.wizards.com/2016/images/daily/WtP20160429_Zac-3.jpg)
+![](https://i.ormos.uk/7c/91/7c9179b9813168ba66a5caf9eb22e639fec23a59d3a5fc0a186c609b7462d2ae.jpg)
 
 While Zac's cube already shines thanks to its flavorful accessories, he isn't quite satisfied.
 
@@ -112,7 +112,7 @@ April King is a longtime Minneapolis *Magic* player and a level 2 judge. She mai
 
 As she says, "That means it contains a lot of really broken cards—[Upheaval](https://web.archive.org/web/20160429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval), [Jace, the Mind Sculptor](https://web.archive.org/web/20160429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor), [Natural Order](https://web.archive.org/web/20160429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Natural+Order), etc.—but none of the truly busted cards that lead to unfun game states, such as [the Moxen](https://web.archive.org/web/20160429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&set=+%5b%22Limited%20Edition%20Alpha%22%5d&name=+%5bMox%5d), [Sol Ring](https://web.archive.org/web/20160429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring), or [Black Lotus](https://web.archive.org/web/20160429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus)."
 
-![](http://media.wizards.com/2016/images/daily/WtP20160429_April-1.jpg)
+![](https://i.ormos.uk/aa/28/aa280e9adc831c850e688fbd44d32f10af8a1bd526641f289d546147e88fa704.jpg)
 
 April's primary concern in cube development is gameplay and ensuring that the colors remain balanced in relation to each other.
 
@@ -124,13 +124,13 @@ April's cube is also sized and curated to support a wide variety of archetypes.
 
 April is also a big participant in the *Magic* art community and owns a prized collection of original *Magic* art. This is reflected in what she calls the cube's "excessive 'bling' factor."
 
-![](http://media.wizards.com/2016/images/daily/WtP20160429_April-2.jpg)
+![](https://i.ormos.uk/be/8d/be8d35f1b78b32bab84cc98631ee32f5fb2499602b993a4d1facdd239be195f6.jpg)
 
 "Most of the cards are either *Limited Edition (Alpha)* or *Limited Edition (Beta)* or premium foil printings. There are about a dozen or two foil artist proof cards with sketches on the back. They're marked with a silver S on the sleeve, and you can pull them out as you draft and see the art. I love the looks on people's faces as they open up packs of my cube for the first time. When they see a foil [Force of Will](https://web.archive.org/web/20160429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will), [Gaea's Cradle](https://web.archive.org/web/20160429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Cradle), [Jace, the Mind Sculptor](https://web.archive.org/web/20160429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor), or the San Diego Comic-Con blacked-out cards, you can see the color drain from their faces. It's the best!"
 
 Like Ben, April sees Cube as a truly limitless format.
 
-![](http://media.wizards.com/2016/images/daily/WtP20160429_April-3.jpg)
+![](https://i.ormos.uk/a3/9a/a39a677680388e2bcd79b5348f0422d5b0fb8f20b492326bd67f4c6e275b9836.jpg)
 
 "Play around with things that you could never do in a normal draft," she says. "Four packs? Sure! Want to use 20-card packs? Why not! The cube is your oyster!"
 
@@ -142,7 +142,7 @@ Elliot and Mike have even gone so far as to create a new Cube format, Vintage Co
 
 "Originally, I began building a cube because I saw the challenge as kind of like a massive Commander deck," Elliot says. "I've always been fascinated by the subtle interactions of *Magic* and how picking up on those can make a deck tick."
 
-![](http://media.wizards.com/2016/images/daily/WtP20160429_Elliot-1.jpg)
+![](https://i.ormos.uk/c1/c3/c1c3be58d18dfe9c48e81e697d3f43d8d1f06dce4eb162e10381ed1423e80d30.jpg)
 
 Elliot puts considerable time into honing his frequently played cubes and crafting an experience that players will enjoy, and it's a constantly ongoing process.
 
@@ -162,7 +162,7 @@ For Kelly, building a cube initially began as a way to meet new people and feel 
 
 Kelly's cube is more than a snapshot of her *Magic* journey—it's an entire photo album. Her approach to building has led to a cube that reflects her experiences rather than traditional cube-building philosophies.
 
-![](http://media.wizards.com/2016/images/daily/WtP20160429_Kelly-1.jpg)
+![](https://i.ormos.uk/17/1f/171fe63a8827b38299bd606f4c29b2a3a3b40a1bc268d0badf1870b08051a422.jpg)
 
 "Don't let the opinion of others dissuade you from building a cube that represents you. Know that it will take time to build and doesn't need to be perfect the first time you play. Building a cube has been my most enriching *Magic* experience, and will continue to be for years to come. Over the years, I have improved the cube from a pitiful pile to something that I think is beautiful, fun, powerful, and different—just like me."
 

@@ -80,7 +80,7 @@ He tried to end the game there with [Summoner's Pact](https://web.archive.org/we
 
 On Lee's upkeep, he tapped all his three lands for mana, and added a 4th mana with [Simian Spirit Guide](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simian+Spirit+Guide). [Manamorphose](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manamorphose) converted a red mana into green, allowing him to pay for [Summoner's Pact](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoner%27s+Pact) to stay alive.
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_R5_Watanabe.jpg)  
+![](https://i.ormos.uk/53/44/5344662da73f96f657fdd318355a6cee7189182dbed414cdf32d4f56683ea579.jpg)\
 *Yuuya Watanabe fails to kill with [Hive Mind](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hive+Mind) trickery and goes with brute force instead.*
 
 However, Watanabe simply untapped the next turn and cast [Summer Bloom](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summer+Bloom) to generate sufficient mana for a pair of [Primeval Titan](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan)s.
@@ -115,7 +115,7 @@ That was the perfect answer to Lee's [Blood Moon](https://web.archive.org/web/20
 
 Lee was ready with a replacement copy of [Blood Moon](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon), cheating death once again. Watanabe once again sank into the rut, immobilized.
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_R5_Lee.jpg)  
+![](https://i.ormos.uk/42/75/4275ad2144e079cd26db9ee3166c9aef5b0b64fab8a54db3daa926580aeff016.jpg)\
 *Lee Shi Tian's trusty [Blood Moon](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)s paves the way for an unobstructed victory.*
 
 Flashing back [Faithless Looting](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting), Lee found [Goryo's Vengeance](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goryo%27s+Vengeance) which allowed him to reanimate [Griselbrand](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand). Going through the motions of drawing almost his entire deck by chaining [Nourishing Shoal](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nourishing+Shoal)s, Watanabe eventually extended his hand while lamenting how bad a matchup this actually was.

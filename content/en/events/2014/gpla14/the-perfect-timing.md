@@ -54,7 +54,7 @@ render_recovery: []
 ---
 It's been a while since I've played anything in my own draw step, but I heard a great story from Gold level pro Fabrizio Anteri, who is attending Grand Prix Los Angeles on the way back from the Pro Tour in Honolulu and it currently sitting at a comfortable 12-2 record with his controlling take on Jeskai Wins.
 
-![](http://media.wizards.com/2014/events/gpla14/Fabrizio%20Anteri.JPG)
+![](https://i.ormos.uk/2e/bb/2ebbcbb28a7e2d72fcf0fafd2f45071affe3097dd48de0265dba72f6131d3d1c.jpg)
 
   
 

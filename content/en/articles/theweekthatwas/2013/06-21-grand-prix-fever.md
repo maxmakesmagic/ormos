@@ -88,7 +88,7 @@ render_recovery:
 ---
 When you look at the list of players with three of more Grand Prix titles to their name you see a lot of Hall of Fame rings. On that list are some of the today's heartiest road warriors as well as a couple of names from the early days of the Grand Prix. What you don't see a lot of are teenagers. With his win this past weekend at Grand Prix Houston, Shahar Shenhar just added his name to that list, all before his twentieth birthday.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw252_shenhar_trophy.jpg) 
+![](https://i.ormos.uk/54/c2/54c28d548af1c453d819011f256c3359eb9a8d224882a86c7db7a60b3f91e9ab.jpg)
 
 *Grand Prix Houston Winner Shahar Shenhar* 
 
@@ -142,9 +142,9 @@ You will get a chance to see Shenhar in action again this weekend at the colossa
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_FNM_Top.jpg) 
+![](https://i.ormos.uk/a4/f1/a4f1b2b86150f4bf9ca0a6142651d8af005d45065cd7bb1c8052d7a68c504ef9.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20130621000000/http://staging.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20130621000000/http://staging.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/dragonsmaze/cig) 
+[![](https://i.ormos.uk/6e/dd/6edd38371e3216ac3023cc466ac9432e06761a412d3c8295d10e70e72c775982.jpg)](https://web.archive.org/web/20130621000000/http://staging.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo) [![](https://i.ormos.uk/02/29/0229f009344fe596819e7b5a03ebcd7b7cc4454fd8059f60f1bf8eb6eb23a274.jpg)](https://web.archive.org/web/20130621000000/http://staging.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/dragonsmaze/cig)
 
   
   
@@ -152,7 +152,7 @@ You will get a chance to see Shenhar in action again this weekend at the colossa
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
 
  
 

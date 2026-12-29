@@ -72,7 +72,7 @@ Paton’s Merfolk were going to town, pumped by [Lord of Atlantis](https://web.a
 
 “I don’t know what I should be putting in or taking out here!” Roorda admitted between fits of chuckles.
 
-![](http://media.wizards.com/2015/events/gpoma15/QF_paton.jpg)
+![](https://i.ormos.uk/78/21/7821f15f74a75b5f2da612a989ab311b1b7c742d422352a008e6b6190a4beb0e.jpg)
 
 The second game was a [Kird Ape](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape) off Stomping ground start for Roorda, typically a strong play from Zoo, but [Vapor Snag](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vapor+Snag) and missing lands meant his aggression stalled out immediately. Aether Vial meant Paton could begin flashing creatures in: The problem was that he didn’t have any.
 

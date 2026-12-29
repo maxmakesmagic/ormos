@@ -70,7 +70,7 @@ Ward had the aggro down, and even a [Dryad Arbor](https://web.archive.org/web/20
 
 “This game’s not over yet...” Koch said after a late [Thoughtseize](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize). Though he was in a commanding lead, the [Rancor](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor) and [Unflinching Courage](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unflinching+Courage) left in Ward’s hand after the discard spell meant that his draws were still live. Koch wasn’t quite out of the slippery woods.
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan_qfkoch.jpg)  
+![](https://i.ormos.uk/fd/23/fd23f85b03d83b13c6c70339c9389451c5cc27960712f4272c248e7952d56b15.jpg)\
 *Florian Koch*
 
 But Ward did not draw what he needed in time. The [Batterskull](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull) came down and took over the game. Koch won the first of a tough match-up against Hexproof by battering Ward into submission.
@@ -85,7 +85,7 @@ Koch took the second Scout, confident he could remove the lonely creature on the
 
 Ward evened up the scores at 1-1.
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan_qfward.jpg)  
+![](https://i.ormos.uk/0d/7a/0d7a3c8cd4b167ba68375ebb3c0de1f838714f7b62a482e4a38686c1167785dd.jpg)\
 *Daniel Ward*
 
 In the last game, both players mulliganed themselves down hard.

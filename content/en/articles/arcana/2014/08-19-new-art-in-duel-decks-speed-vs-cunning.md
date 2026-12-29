@@ -69,7 +69,7 @@ Yesterday [we revealed the full contents](/en/articles/feature/2014/08-18-duel-d
 
 But let's take a closer look at the new art and figure out what's going on.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_repeal_ddn.jpg)
+![](https://i.ormos.uk/8c/1c/8c1ca58da86ce35e75b1287710c55cfdf067147c8af92159237e83c58282e9da.jpg)
 
 [Repeal](https://web.archive.org/web/20140819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repeal) | [Anthony Palumbo](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Anthony+Palumbo%22%5d)
 
@@ -77,7 +77,7 @@ According to the art description, what we're seeing here is a demon being sent b
 
 Meanwhile, the art on [Goblin Bombardment](https://web.archive.org/web/20140819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Bombardment) from *Tempest* is an old-school favorite, but the new version is a pretty cool update.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_goblinbombardment_ddn.jpg)
+![](https://i.ormos.uk/09/8e/098e084550abaf303e8d90dbd94c2f21a35359b100de27ed648e2985583f8284.jpg)
 
 [Goblin Bombardment](https://web.archive.org/web/20140819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Bombardment) | [Dave Kendall](https://web.archive.org/web/20140819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Dave%20Kendall%22%5d)
 

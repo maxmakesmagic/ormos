@@ -73,7 +73,7 @@ render_recovery: []
 ---
 Welcome to Tarkir, Planeswalker.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/m25r9r3whp_en_lo.jpg)
+![](https://i.ormos.uk/64/d8/64d8745758ed76f55574e987734ce9b133f06ad7883793922aaf78971557aabb.jpg)
 
 Tarkir is filled by members of five ancestral clans. Locked in war with each other, they always welcome new recruits—and now, the door to join one of the clans is open for you. Which of the five clan banners will you choose to raise
 
@@ -95,7 +95,7 @@ Okay. So step one is you actually have to get to one of these mysterious "Prerel
 
 If you don't already have a local shop you frequent, be sure to check out the [store locator](https://web.archive.org/web/20140915000000/http://locator.wizards.com/) to find one near you! That store may even offer preregistration. Prereleases are one of the most popular events we put on, so be sure to check and see if they preregister. The best time to find out an event is full is decidedly not when you show up and learn you can't play, so be sure to look ahead.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/m25r9r3whp_store.jpg)
+![](https://i.ormos.uk/10/82/10826d11f2d4a3ecbac581480d9ada36c9bbd83cf3d535f55804329c74411af8.jpg)
 
 Okay. Great. You've found your store—excellent!
 
@@ -109,37 +109,37 @@ Khancepting Your Deck
 
 *Khans of Tarkir* is a little different than anything we've ever done in *Magic* : it is a set focused around clans, each of which encompasses three "wedge" colors. A wedge means two "allied" colors and one "enemy" color.
 
-![](http://media.wizards.com/images/magic/daily/ld/2014/ktkwedge.gif)
+![](https://i.ormos.uk/94/db/94db4cffa8d289e12bf024bdcd8ce7301c1ca1a18c62b37441692857f253314b.gif)
 
 Each clan stands for something and has its own awesome ability that only it gets (which I'll get into a little bit later) but the first choice you have to make is which clan you want to align yourself with. You will be handed a box that contained everything you need to make a deck, which includes a special booster pack full of cards that help you play a clan deck!
 
 Not sure which clan is for you? Well, here's a quick guide:
 
-![](http://media.wizards.com/2014/images/daily/clanheader_short_abzan_en.jpg)
+![](https://i.ormos.uk/2c/62/2c62197a0b03e76ad78ccd48c29a471bb89d55d002af591e551744b99444c337.jpg)
 
 Abzan
 
 The weathered warriors of Abzan are known for their endurance. Their creatures get bigger over time thanks to the outlast ability—hold down the early game, and your Abzan legion can take over the long game!
 
-![](http://media.wizards.com/images/magic/daily/features/2014/m25r9r3whp_js.jpg)
+![](https://i.ormos.uk/51/ea/51ea135b4071304ee1e7fd273b54197cff68466a43c84edc0dd2a8ead661f7d0.jpg)
 
 Jeskai
 
 The nimble monks and enlightened students of cunning outdo their opponents through wit in combat. The prowess ability threatens that their creatures grow out of nowhere in combat, making each opponent think twice before tangling with a Jeskai warrior.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/m25r9r3whp_md.jpg)
+![](https://i.ormos.uk/4f/80/4f80d1131af0347525e9af9eefe3355cb7fbaf2d04cf43d47b50efee977fdf17.jpg)
 
 Mardu
 
 The Mardu clan embodies the speed of the dragon, and these bloodthirsty warriors tend to be just that in the game of *Magic* ! Fast, brutal, and unrelenting, many Mardu cards have raid—which gives you an additional bonus if you attacked this turn—and since you're Mardu, of course you did!
 
-![](http://media.wizards.com/images/magic/daily/features/2014/m25r9r3whp_st.jpg)
+![](https://i.ormos.uk/3e/27/3e2766c24bb7712d46f553bd27ed088ac83c51871d136bd25c9a3d5edec970b3.jpg)
 
 Sultai
 
 The Sultai clan deals in opulence and wealth—but make no mistake, for it is ruthless. Using the dead as a resource, the Sultai harness the delve mechanic to play their huge threats far earlier than they otherwise would.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/m25r9r3whp_tm.jpg)
+![](https://i.ormos.uk/d3/80/d3800107e12a18f7b4fb94558c4d46e90c340ebb80274981586e978d964e06d6.jpg)
 
 Temur
 
@@ -283,7 +283,7 @@ If you want to dive really deep into Sealed, here are a few articles you can che
 
 Some stores also support a version of Sealed Deck called Two-Headed Giant (often abbreviated "2HG"), where two players team up against other pairs of players. Each pair gets two Prerelease Packs (they don't have to be the same ones, even; you can figure out which two clans go well together—or double up on the same clan!) from which the players build their decks. Your tournament organizer can tell you more about 2HG if your store supports it.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/m25r9r3whp_thg.jpg)
+![](https://i.ormos.uk/66/cd/66cd8db343db43b177aa8ffcf6a94caad90e8801cf3e1f9b53ef59aa2de5df81.jpg)
 
 Dragon-Style Twins | Art by [Wesley Burt](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Wesley%20Burt%22])
 
@@ -309,11 +309,11 @@ Of course, not everything is different.
 
 Inside your box you still get a cool *Khans of Tarkir* Spindown™ life counter, and there's also an achievement card for each clan:
 
-![](http://media.wizards.com/images/magic/daily/features/2014/m25r9r3whp_ach.jpg)
+![](https://i.ormos.uk/d1/a2/d1a24910b0146d527dd8fee73862cc93f2fd4499667250ec44119d209b26e6b2.jpg)
 
 But there's something else special about these achievement cards:
 
-![](http://media.wizards.com/images/magic/daily/features/2014/m25r9r3whp_en_ach2.jpg)
+![](https://i.ormos.uk/12/02/1202da73ef9ed75abf309eda3ab9e0fe41af79f647a87fec67eebc437f6fd7a6.jpg)
 
 Well, that means it's time to talk about...
 
@@ -323,11 +323,11 @@ In *Khans of Tarkir* , there's a fun little activity included inside each Prerel
 
 Each store has five banners, one for each clan. They look something like this:
 
-![](http://media.wizards.com/images/magic/daily/features/2014/m25r9r3whp_ban.jpg)
+![](https://i.ormos.uk/d0/ac/d0acc072d566bff36608ec9e9e597d228ee276a79037bd9f86c6f96da2e84b11.jpg)
 
 Cool enough—but to make it even more awesome, you have the opportunity to adorn the banners with your mark of victory. Inside each Prerelease box is a sticker that looks like this:
 
-![](http://media.wizards.com/images/magic/daily/features/2014/m25r9r3whp_stick_en.jpg)
+![](https://i.ormos.uk/d6/7c/d67cd94b477770682a8a4f9aad270e970f0107a47640cff4eb8a7289582ee2fd.jpg)
 
 You get to write your name on it and put it onto your clan's banner! How do you begin this festooning process?
 

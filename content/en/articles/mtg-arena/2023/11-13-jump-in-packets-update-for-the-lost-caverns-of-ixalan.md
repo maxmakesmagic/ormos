@@ -67,7 +67,7 @@ render_recovery:
 ---
 *The Lost Caverns of Ixalan* is here, and we have eleven new packets coming to *Jump In!* with the *MTG Arena* set release on November 14. Dinosaurs, new mechanics, and more feature in these, so check out the contents of each packet below.
 
-![The Lost Caverns of Ixalan splash](https://media.wizards.com/2023/images/daily/lci_debut.jpg) 
+![The Lost Caverns of Ixalan splash](https://i.ormos.uk/9f/8e/9f8e551f49069c4441da2ee15d8f1c6ca34f2bd2872ac00e883cec8171bbf1e2.jpg)
 
 ## *JUMP IN!* EVENT DETAILS
 

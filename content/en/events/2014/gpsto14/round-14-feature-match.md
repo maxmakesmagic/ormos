@@ -58,7 +58,7 @@ Both players entered the round with a record of 11-2. A victory here could possi
 
 Sjöblom was running a Mardu Midrange deck, Zatlkaj had brought Jeskai, a deck much maligned in the aftermath of Grand Prix Los Angeles, where it put up rather disappointing results. Zatlkaj was still convinced of its power though and "determined to show 'em."
 
-![](http://media.wizards.com/2014/events/gpsto14/fm14_sj%C3%B6blom.jpg)
+![](https://i.ormos.uk/7b/3d/7b3d845d0c64e2b15ba5da14d4c57c7dbb2f5163ac44c1f28b95f85e0ea515bf.jpg)
 
 *Max Sjöblom*
 

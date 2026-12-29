@@ -195,7 +195,7 @@ So it's Transformation Week, finally. Finally. Double-faced cards were inherentl
 
 ### New Vamps
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl171_bloodline.jpg) ![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png) ![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
+![](https://i.ormos.uk/8b/97/8b9752e1e4366138bb4ee12cf8551b896531004e1a10f80826414b96ec2258d9.jpg) ![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png) ![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
 
 Bloodline Keeper and Lord of Lineage | Art by [Jason Chan](https://web.archive.org/web/20111201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Jason+Chan%22])
 
@@ -267,7 +267,7 @@ With any deck of mine comes some fun singletons to spice up game play. Olivia Vo
 
 ### Relentless Innovation
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl171_garukk.jpg) ![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png) ![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
+![](https://i.ormos.uk/d4/ee/d4ee7dd9f5f4b8a56cdf64f8635f60ae4ec63bfa4fb9b255e97481191194e785.jpg) ![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png) ![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
 
 Garruk Relentless and Garruk, the Veil-Cursed | Art by [Eric Deschamps](https://web.archive.org/web/20111201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Eric+Deschamps%22])
 
@@ -277,13 +277,13 @@ Someone reading that forum and digesting Garruk Relentless would bug out. I know
 
 Garruk Relentless also stands on the shoulders of whoever is relentlessly innovating within the depths of **Magic** design, as he bears so much weirdness. The funky moon symbol raises eyebrows and expectations for continued riffing on a card's visuals. In a somewhat ironic twist, the moon symbol comes in the same set as the return of flashback, a mechanic which has been stripped of its equally perplexing tombstone symbol. My personal theory: the moon symbol means way more than we think it does.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl171_sunMoon.jpg) 
+![](https://i.ormos.uk/75/d9/75d9f35e766332eb251f5c8938b851b9af720e83664af95e0c5fec6807305963.jpg)
 
   
 
 Finally, there's that supercute dot—oh, sorry, color indicator—that features on the double-faced cards. Garruk holds yet another unique mantle by having the first and only multicolored dot. Gorsh, what a card.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl171_dot.jpg) 
+![](https://i.ormos.uk/d4/bc/d4bcc998e6d2c9e56d1528cb60df4b7a3bfbce7b727a58f6eac72f79116bbab9.jpg)
 
   
 
@@ -309,7 +309,7 @@ I was nearing the singleton slots at this point. First I snapped up Spider Spawn
 
 And my jaw dropped hard.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl171_essence.jpg) 
+![](https://i.ormos.uk/45/5b/455bdff50d66c4784e563f5aa96cee19b46e066352e0036cd4bd1754ad182a56.jpg)
 
 Essence of the Wild | Art by [Terese Nielsen](https://web.archive.org/web/20111201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Terese+Nielsen%22])
 
@@ -371,7 +371,7 @@ Essence of the Wild radiates this deck from the sunny hummings of synergy to a t
 
 ### Civil Madness
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl171_scholar.jpg) ![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png) ![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
+![](https://i.ormos.uk/db/90/db90bce26d5b68bdff5d3b16789e5374639f55ae3a10c2da8411a71a2b5ad12f.jpg) ![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png) ![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
 
 Civilized Scholar and Homicidal Brute | Art by [Michael C. Hayes](https://web.archive.org/web/20111201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Michael+C.+Hayes%22])
 

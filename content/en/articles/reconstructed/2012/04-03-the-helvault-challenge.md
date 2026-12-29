@@ -197,7 +197,7 @@ Last week, we went over some important deck-building basics. This week, we're go
 
 The response to [week one](/en/articles/feature/2012/03-27-zero-to-sixty) was absolutely phenomenal—well over a hundred decks were sent my way! Thanks to everybody who wrote in, whether submitting a deck or just providing general feedback. Helvault isn't an easy card to build a deck around, and you guys blew me away with your innovation! At the end of this column, I'll show off a few bonus decks that I thought were inspiring and very nearly became the feature of today.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc189_bla.jpg) 
+![](https://i.ormos.uk/10/cc/10cc658c96631716f643c877a15e347cda41ee7985afb58af7f48deeb2297850.jpg)
 
  Blade Splicer | Art by [Greg Staples](https://web.archive.org/web/20120403000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22greg+staples%22])
 
@@ -280,7 +280,7 @@ Both of Helvault's abilities work exceedingly well in this deck. It's not hard t
 
 Whether this deck wins by attacking quickly or by playing a longer game against beatdown decks, it's going to be winning by forcing the opponent to play on this deck's terms. You're going to either halt your opponent's attacks and set up or attack while forcing your opponent to cast spells into your reactive pieces.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc189_fie.jpg) 
+![](https://i.ormos.uk/f9/3e/f93ed7ed8da328f7eeeac3e441d6adc5bef5c26bf9a7bf7a03a3e18baa465d93.jpg)
 
  Fiend Hunter | Art by [Wayne Reynolds](https://web.archive.org/web/20120403000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22wayne+reynolds%22])
 
@@ -488,7 +488,7 @@ This was the other two-drop I added in. It helps shore up potential holes in the
 
 Although it does cost five mana, the synergy with Helvault, Venser, Phyrexian Metamorph, and Architect all make it outstanding here. I can certainly imagine some outstanding early turns involving this guy. Yes, he is bad against cards like Vapor Snag that are popular right now, but if they don't have the spell right away then he and his buddies are going to crack in for some serious damage. It's also worth noting Spellskite can redirect all three spells if you have the mana—or life—available to do so.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc189_pre.jpg) 
+![](https://i.ormos.uk/07/2f/072f4ad4541e82b15c43dfa841b4129a72367d2253e1e045e99d4534cb65e353.jpg)
 
  Precursor Golem | Art by [Chippy](https://web.archive.org/web/20120403000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22chippy%22])
 
@@ -519,7 +519,7 @@ Oh, you're ready to move onto my numbers? Well, hold up—let's look at the mana
 
 The mana base for a deck like this is fairly straightforward, but that doesn't mean there isn't some room to tinker with it. On top of tweaking the basic lands, there are plenty of specialty lands that could fit right in!
 
-![](http://media.wizards.com/images/magic/daily/rc/rc189_phy.jpg) 
+![](https://i.ormos.uk/3a/13/3a1390799031f54795750494b6fe0b752859d58225d860bbf0bab4dddc9c6895.jpg)
 
  Phyrexia's Core | Art by [Franz Vohwinkel](https://web.archive.org/web/20120403000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22franz+vohwinkel%22])
 
@@ -562,7 +562,7 @@ It's time to unveil how I built the combination of cards in the main deck! I'll 
  4 Ponder  
  4 Mana Leak
 
-![](http://media.wizards.com/images/magic/daily/rc/rc189_met.jpg) 
+![](https://i.ormos.uk/bb/b7/bbb7788ff09cf6402dd8a15815af97b777277ad768acaf222aa0499cc92ba10d.jpg)
 
  Phyrexian Metamorph | Art by [Jana Schirmer & Johannes Voss](https://web.archive.org/web/20120403000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22schirmer%22])
 
@@ -583,7 +583,7 @@ These are all cards you don't necessarily want to draw a ton of, but do help out
 
 As mentioned in my last article, I have an extreme distaste for two-ofs and try not to use them. Spellskite and Ratchet Bomb are kind of pieces of a unique 3/2 two-drop split that are good in different matchups. The matchups that you really need Ratchet Bomb for are more popular, and you really need the Bomb early. Oblivion Ring, on the other hand, is part of a 2/1 split with Fiend Hunter—more on that in a moment.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc189_obl.jpg) 
+![](https://i.ormos.uk/e6/2e/e62ec012932203b317d3b51821b3e952fced2351c0a10db766c25f9d387f53b0.jpg)
 
  Oblivion Ring | Art by [Franz Vohwinkel](https://web.archive.org/web/20120403000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22franz+vohwinkel%22])
 
@@ -609,7 +609,7 @@ And how about the lands? The mana base I went with was:
 
 With twenty-five lands and four Ponders to help you with your colors, I feel comfortable playing four colorless lands. Other than that, I slanted a little higher on Islands than Plains.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc189_moo.jpg) 
+![](https://i.ormos.uk/13/1b/131bacb2eeb67cd248657133812abbd7963bb4a930c0bccd1711ebbf4350ab91.jpg)
 
  Moorland Haunt | Art by [James Paick](https://web.archive.org/web/20120403000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22james+paick%22])
 

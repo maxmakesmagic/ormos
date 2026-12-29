@@ -54,25 +54,25 @@ render_recovery: []
 ---
 The bubble is a scary place to be indeed. Under usual circumstances, all the 7-2 records will advance to Day 2, and everything less dies in a blaze of glory (or a pitiful, weakly ember—context dependent). Going into the last round, there were many recognizable faces at 6-2. If they won in Round 9, they'd be coming back tomorrow. If not, well, at least they'd get to work on time Monday morning. (18) Alex Hayne, teammate Jon Stern, Matt Sperling, (2) Owen Turtenwald, Christian Calcano, Marshall Sutcliffe, and "The" Ben Seck were all hoping to stay strong through the last round.
 
-![](http://media.wizards.com/2014/events/gpslc14/Christian%20Calcano%20and%20James%20Zou.jpg)
+![](https://i.ormos.uk/cd/f3/cdf3b9b04dc500c993ac2a30cc9031eb7f4d4d6e5e2cd71a38f8e1a1708db5ca.jpg)
 
   
 
 The first finished match was Christian Calcano's. His solid, consistent Red-White deck did exactly what it was supposed to against James Zou's mirror. In the first game, he was able to use his [Hoarding Dragon](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hoarding+Dragon) (with a [Will-Forged Golem](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Will-Forged+Golem) underneath and a huge [Cone of Flame](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cone+of+Flame) to take out Zou. In the second game, let's just say no archetype is better positioned to capitalize on land stumbling than aggressive Red-White. Calcano snagged 7-2 and advanced to tomorrow. 
 
-![](http://media.wizards.com/2014/events/gpslc14/Jon%20Stern%20and%20Eric%20Edvalson.jpg)
+![](https://i.ormos.uk/72/6a/726a86b24dda1c685add54e461c2ac7dfe9b102388b2a6540f892a12096dd9df.jpg)
 
   
 
 The second was Jon Stern and his Black-Red removal-laden deck against Eric Edvalson's Black-White. Despite what you might think about three-for-one [Cone of Flame](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cone+of+Flame), they don't always win the game. Edvalson's Spirits (often coming from Spirit Bond) were just too much pressure for Stern to handle. Edvalson won and advanced while Stern will not see the draft portion of the weekend. Stern was disappointed, but he saw the limitations of his deck. Recognizing that Black-Red is one of the weakest archetypes in the format, he had some killer removal (like In Garruk's Wake), but not enough consistent dragon-slayers to put down anything with higher than four toughness. In the end, simple things like [Siege Wurm](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Wurm) would just destroy his deck. It was a tough final round for Stern. 
 
-![](http://media.wizards.com/2014/events/gpslc14/Brandon%20Johnson%20and%20Ben%20Seck.jpg)
+![](https://i.ormos.uk/fb/e3/fbe3dd93003c895b020a59069116cb15967e3d39b3eb3cbc1a33db3978ad41b4.jpg)
 
   
 
 Next was Ben Seck's game against Brandon Johnson. Though Seck's Red-White deck could be a bit curve-dependent, in the first game he curved straight up the mana chain—up to and including a [Constricting Sliver](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Constricting+Sliver) (to turn on his [Warden of the Beyond](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+Beyond)) into a [Resolute Archangel](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Resolute+Archangel). Johnson's Blue-Red Artifact deck didn't stand a chance. The second game was much closer, but on a key turn Seck tapped out and attacked into a seemingly better board of [Gargoyle Sentinel](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gargoyle+Sentinel) and [Scrapyard Mongrel](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapyard+Mongrel). The Mongrel jumped up to block, but a [Stoke the Flames](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames) via convoke took Johnson by surprise and gave Seck the win. The Ben from down under will be drafting tomorrow. 
 
-![](http://media.wizards.com/2014/events/gpslc14/Aris%20Najeeb%20and%20Owen%20Turtenwald.jpg)
+![](https://i.ormos.uk/1f/45/1f45933c3fc6fb63a41ba743c192f3df8381d3072308e0f7085258f1280aa828.jpg)
 
   
 
@@ -88,13 +88,13 @@ Matt Sperling had an impressive green-based deck. He was able to use convoke and
 
 The second game was less exciting, as Dye stumbled early on mana and a giant [Scuttling Doom Engine](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scuttling+Doom+Engine) wrecked havoc all over his body. Though Sperling felt that his deck could've done better throughout the day, he said, "It's hard to complain about 7-2." Then paused and said, "See you tomorrow." 
 
-![](http://media.wizards.com/2014/events/gpslc14/Alex%20Hayne%20and%20Mark%20Apker.jpg)
+![](https://i.ormos.uk/85/4c/854cd515affb6dd671908645baa10aace625734e3c83108e1f70780799c9bf6a.jpg)
 
   
 
 Alex Hayne's opponent, Mark Apker, played a Blue-Red tempo game. He had more than enough bounce to hold off big creatures while impressive little plinky ones (like [Goblin Rabblemaster](https://web.archive.org/web/20140907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster)) got in there for twenty damage. In the first game, that was exactly what happened and Hayne sunk to 0-1. But in the next two games, Hayne showed how weak tempo strategies could be against White. You can only bounce so many 1/1s and 3/1s before it just gets inefficient. In two games Hayne came back to win 2-1, and net the last three points needed to get him a slot. 
 
-![](http://media.wizards.com/2014/events/gpslc14/Marshall%20Sutcliffe%20andAlfred%20Quan.jpg)
+![](https://i.ormos.uk/d1/b3/d1b34b1ea1e87f49659f4c4fb1c12581835107b9f9e0b9d00b4a40cb39fd6d63.jpg)
 
   
 

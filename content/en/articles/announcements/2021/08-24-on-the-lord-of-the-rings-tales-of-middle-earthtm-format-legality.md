@@ -75,7 +75,7 @@ Earlier this year, [we looked at the future of *Universes Beyond*](/en/articles/
 
 And we've taken great care to create new art that captures the essence of the characters, locations, and stories of Middle-earth while staying true to *Magic*'s art style. This image of Gandalf from the set, for example, has the visual effects and colorful composition found in many *Magic* worlds.
 
-![Gandalf Art](https://media.wizards.com/2021/images/daily/llHM3PBL8K.png)
+![Gandalf Art](https://i.ormos.uk/0a/41/0a4172b6634cd368967f3459298aba777d939012de3fbd58b3b2e42265707a3b.png)
 
 So, in *Tales of Middle-earth™*, you'll meet *Magic*'s take on Gandalf, Frodo, Aragorn, The One Ring, and so much more. We've taken great care to make the experience seamless between the Middle-earth loved by many, and the *Magic* aesthetic dear to fans.
 

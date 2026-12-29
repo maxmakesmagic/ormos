@@ -77,7 +77,7 @@ We are often tasked with creating a Planeswalker to fully inhabit and represent 
 
 For *Core Set 2021* (M21), we developed Basri Ket to bring a fresh face to the Core Set. I have gathered Senior Narrative Designer Gerritt Turner, Senior Art Director Daniel Ketchum, and Game Designer Sydney Adams to answer some questions about the process of bringing Basri into being.
 
-![](https://media.wizards.com/2020/images/daily/Oketra-the-True_CardArt.jpg)
+![](https://i.ormos.uk/09/be/09beae9ac6a55ba0dcec7bb8f911314c46e18fba7d6f4b981e771a490c459942.jpg)
 
 [Oketra the True](https://web.archive.org/web/20200608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oketra+the+True) | Art by: [Chase Stone](https://web.archive.org/web/20200608000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chase%20Stone%22%5D)
 
@@ -97,7 +97,7 @@ Obviously, this was a pretty shocking turn of events for Basri and it took time 
 
 **GT**: Even though Basri manages to find hope in what happened to him and his world, he still carries the baggage of those events with him. The entire worldview of Amonkhet was framed around competing to become worthy, and that point of view will always be with Basri to some degree. As a character, he's going to struggle with that sense of worthiness and where to find it now that the God-Pharaoh's true identity and motives have been revealed. The ideal of Oketra lives on in his mind, and as he grapples with his loss, her "voice" helps guide him—not in a literal way, but in a figurative sense. If Basri can feel worthy of Oketra's memory, then maybe he can find peace.
 
-![](https://media.wizards.com/2020/images/daily/Oketras-Monument%20_CardArt.jpg)
+![](https://i.ormos.uk/df/cb/dfcb65231d819dc799df7172ba50b258f8c6600890c4a3a512ecafacd2a53222.jpg)
 
 [Oketra's Monument](https://web.archive.org/web/20200608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oketra%27s+Monument) | Art by: [Christine Choi](https://web.archive.org/web/20200608000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Christine%20Choi%22%5D)
 
@@ -111,7 +111,7 @@ Obviously, this was a pretty shocking turn of events for Basri and it took time 
 
 **GT**: And as Daniel mentioned, when Basri's Spark ignited, he was holding one of Oketra's arrows, and this came along with him when he Planeswalked for the first time. As a symbol of his dedication to Oketra, he turned this arrow into his signature weapon—part spear, part javelin, part battleax. It takes a lot of skill to wield, but Basri's training lets him handle it with deadly precision.
 
-![](https://media.wizards.com/2020/images/daily/Art-of-Amonkhet.jpg)
+![](https://i.ormos.uk/95/ad/95ad1772b9034cad08f0595675d7a22a3738352b56b435799391320acb96c255.jpg)
 
 Art of Amonkhet | Art by: [Titus Lunter](https://web.archive.org/web/20200608000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Titus%20Lunter%22%5D)
 
@@ -129,7 +129,7 @@ Art of Amonkhet | Art by: [Titus Lunter](https://web.archive.org/web/20200608000
 
 As a religious person with friends from all walks of life, I didn't want Basri to represent the negative experiences he endured. Basri is filled with support, compassion, and love. He's meant to be a positive symbol of faith, especially in the face of tragedy. In one way or another, we all have faith.When you're knocked down, you get up because you believe in something. You believe that it gets better, that this too shall pass, that the sun will come out tomorrow. I wanted people to see their own journey in this character.
 
-![](https://media.wizards.com/2020/images/daily/Oketras-Last-Mercy%20_CardArt.jpg)
+![](https://i.ormos.uk/2e/d5/2ed538e206a77e8b0bab36245c14cd5081c7486f2c118098fffb506b900f3520.jpg)
 
 [Oketra's Last Mercy](https://web.archive.org/web/20200608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oketra%27s+Last+Mercy) | Art by: [Howard Lyon](https://web.archive.org/web/20200608000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Howard%20Lyon%22%5D)
 

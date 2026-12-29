@@ -58,7 +58,7 @@ Qi Wentao isn't one to mince words.
 
 Qi and the rest of team MTGSheep are doing their best to deliver. And the run they're putting together at Pro Tour *Ixalan* is just the start.
 
-![](https://media.wizards.com/2017/events/ptxln/PTIxalan-20171104-2012.jpg)  
+![](https://i.ormos.uk/2e/e5/2ee5c056187d8cb34eadca9095b006eff2bf22c3a8a9cbb90bfbf764dc593c5d.jpg)\
 *Qi Wentao at Pro Tour* Ixalan
 
 There have been exactly two Chinese players to ever make the Top 8 of a Pro Tour. Xu Ming accomplished the feat at [Pro Tour Kuala Lumpur in 2008](/en/articles/event-coverage/undated/the-magic-is-back-2), advancing to the semifinals before losing to Mario Pascoli. It was a crowning achievement for the Chinese *Magic* community, and one that looked like it might lead to a rise in professional play in the region.
@@ -87,5 +87,5 @@ But no matter how things end up this weekend, a Top 8 berth or a disappointing e
 
 "There are so many people at home watching who are excited to see us here," Liu said proudly. "The Chinese community isn't very big, but we're doing everything we can do help things grow."
 
-![](https://media.wizards.com/2017/events/ptxln/MTGSheep_SC_YZ_LY_BZ_QW_YD.jpg)  
+![](https://i.ormos.uk/db/be/dbbe9d75c00c3b4d547ee9183922ac5cdf5296e53f0fe7ced062dfdba0860d0c.jpg)\
 *MTGSheep, from left: Sun Chuan, Yao Zile, Qi Wentao, Liu Yuchen, Bolun Zhang, and Yi Ding*

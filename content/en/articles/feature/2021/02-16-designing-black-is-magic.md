@@ -143,7 +143,7 @@ Guardian angels have taken many forms in popular media, but in my home, they hav
 
 Many of the angel figurines cover children with their wings, a visual sign of their protection. In this card, I wanted to imagine who Shalai would protect in our world, and how she'd go about it. The wings of a Serra Angel are special, so I envisioned Shalai spreading her wings wide to shield the innocent, to be like so many women of color and put her heart, soul, and body on the line for her community.
 
-![BHM Shalai, Voice of Plenty](https://media.wizards.com/2020/images/daily/c4rd4r7_e5gZeM4wcS.jpg)
+![BHM Shalai, Voice of Plenty](https://i.ormos.uk/ce/79/ce797155a761fc3bddcbf483b952240bd1e1bcb4adc16d78efb1e338340374a8.jpg)
 
 Shalai, Voice of Plenty | Art by: Ernanda Souza
 
@@ -219,7 +219,7 @@ The concept of religion for some Black American, African American, and African p
 
 In modern times, there has been a rise in young Black Americans seeking out these lost traditions as a grounding way to heal and build community. I wanted this card to be a nod to this transition. It shows an elder, most notably our new *Ikoria* commander, [Rielle, the Everwise](https://web.archive.org/web/20210216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rielle%2C+the+Everwise), guiding a young seer. They are both in [white clothing and headscarves](https://time.com/longform/african-churches-christianity-london/), and there is a sense of power and excitement in the air. You can see African bangles on the young girl's arms, and it brings me back because I grew up with bangles in my culture. Ejiwa "Edge" Ebenebe did such a beautiful and realistic portrayal of how older Black women support younger ones, and the eagerness the younger generation has for seeking a connection with what they have lost, not to mourn, but to build a better future for themselves.
 
-![BHM Ponder](https://media.wizards.com/2020/images/daily/c4rd4r7_jf4hPN1smi.jpg)
+![BHM Ponder](https://i.ormos.uk/7b/17/7b17c19a3b87e2bfb49c17c68f78c0f6913e783f7c5e847f80f349431e90151d.jpg)
 
 Ponder | Art by: Ejiwa "Edge" Ebenebe
 
@@ -248,7 +248,7 @@ We see two beautiful Black children growing the [Black Lotus](https://web.archiv
 
 In my mind, I created this brother and sister who live in a normal fantasy village, and in their backyard, they have a lush magical farm. Fantastical flowers, fruits, and vegetables grow in abundance, and the source of the land's power is this lotus that the children care for. In their culture, they grow the Black Lotus as a reminder to confront difficulty with optimism and joy. Everyone in that town gets one in their yard. Everyone has access to that joy.
 
-![BHM Cultivate](https://media.wizards.com/2021/images/daily/c4rd4r7_8R7CEcHjmF.jpg)
+![BHM Cultivate](https://i.ormos.uk/02/4c/024c60f8e7670eabfad41f4ca1abfd4dea3d8f8b80e1987c3c6787591db241e4.jpg)
 
 Cultivate | Art by: Hillary Wilson
 
@@ -273,7 +273,7 @@ Is it her constant battle to free the oppressed from bondage and to uphold her o
 
 Kaya is the reason I know *Magic*. A couple years back, I saw her leaning against a door with her sculpted cheekbones, and I was intrigued. I looked her up, found *Magic: The Gathering*, and the rest is history. She is proof that representation matters, and Dani Pendergast gave us this phenomenal version of her. Kaya played a pivotal role in the War of the Spark. After eliminating the corrupt ghost officials, she took over as the Orzhov leader in their place, maintaining the façade of a cruel, calculated zealot, while on the side freeing ghosts from eternal bondage and debt. Kaya would also fight alongside the Gatewatch to protect the people of Ravnica and swear an oath to watch over the Multiverse as a member. This card is what happened after Bolas was defeated. Kaya stands in the rubble just outside of the Orzhov Guild, a little battered, but incredibly triumphant. She looks powerful because she is, and her hair is of course, perfect. Kaya's afro is one of her most iconic features and a multigenerational symbol of Black power and pride. I told Dani I wanted it to remind me of [Diana Ross](https://www.wegow.com/en-us/artists/diana-ross), the diva of divas. Here's to the Black female trailblazers that change our lives and all the people supporting them. You can see Kaya in her latest adventure in *Kaldheim* [here](/en/articles/magic-story/2021/01-08-episode-1-travelers).
 
-![BHM Kaya, Ghost Assassin](https://media.wizards.com/2021/images/daily/c4rd4r7_weC58Zi5Bj.jpg)
+![BHM Kaya, Ghost Assassin](https://i.ormos.uk/6b/0b/6b0b120ea756170d31fbc8a00923803360d928391fc667a530f0f2d75de6faa2.jpg)
 
 Kaya, Ghost Assassin | Art by: Dani Pendergast
 
@@ -311,7 +311,7 @@ Subira is smart, witty, and level-headed. There's instant chemistry between her 
 
 There is so much of their story left to our imaginations. We know Subira has their daughter, Niambi, that Teferi becomes a stay-at-home dad to care for her, and Subira rejoins the caravan when Niambi is older—a bold and progressive move on both their parts. I also really appreciated that the writer, Martha Wells, made sure to note that Subira visited regularly and was an active mother. The next time we see Niambi, she is an accomplished healer, often going with her father on adventures and doing her best to keep him out of trouble. This card is what I imagine it would have been like during those years that Teferi healed from his trauma and learned to live again, bolstered by Niambi and Subira's love. So much is known about the Time Mage Teferi, but the women who made him are sometimes absent. Subira made her first visual appearance in our game in *Core Set 2021*, and now that we know what she looks like, I wanted to complete the family. KNIIO managed to convey the love and nurturing between them in such a small space. Every time I look at it, I think of my parents, and I can see myself and my family in his family.
 
-![BHM Teferi, Hero of Dominaria](https://media.wizards.com/2021/images/daily/c4rd4r7_fcTzxg3fC1.jpg)
+![BHM Teferi, Hero of Dominaria](https://i.ormos.uk/e6/36/e636bbe32c814f97fee7f9dc412aa1c5659faf7c5b352165c56b36e9514ba709.jpg)
 
 Teferi, Hero of Dominaria | Art by: KNIIO
 
@@ -333,7 +333,7 @@ When concepting this card, I was inspired by the jewelry from the Maasai tribe. 
 
 What started out as a desire to appreciate a culture with a beautiful tradition turned into the realization of the power they themselves were losing. There was now this added component to the card. The art Thomas Zenteno provided is a *Magic* interpretation that imbues the user with power and light. It is not only my hope to show how beautiful and meaningful Maasai jewelry is but also to bring attention to the tribe and their conservation efforts. The modern world will continue to expand, but it is our responsibility to preserve the culture and dignity of all peoples as we move forward. And to do so together.
 
-![BHM Sol Ring](https://media.wizards.com/2021/images/daily/c4rd4r7_BHM_Sol_Ring.jpg)
+![BHM Sol Ring](https://i.ormos.uk/a1/f1/a1f1dbfd63665d47668b7128fc2448cf65a9c95ce3d019bdb11abdb2f3d170fe.jpg)
 
 Sol Ring | Art by: Thomas Zenteno
 
@@ -350,13 +350,13 @@ For more information:
 
 With this final card, I wanted to pay homage to one of the ancestors of *Magic*'s Black history, [Jolrael, Empress of Beasts](https://web.archive.org/web/20210216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jolrael%2C+Empress+of+Beasts).
 
-![Jolrael, Empress of Beasts](https://media.wizards.com/2021/images/daily/c4rd4r7_Jolrael_Empress_of_Beasts.jpg)
+![Jolrael, Empress of Beasts](https://i.ormos.uk/00/ff/00ff4e125f6637ae879450f7a783b7e0449f19784c42f2696bb66804e58f5bc1.jpg)
 
 [Jolrael, Empress of Beasts](https://web.archive.org/web/20210216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jolrael%2C+Empress+of+Beasts) | Art by: [Matthew D. Wilson](https://web.archive.org/web/20210216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Matthew+D.+Wilson%22%5d)
 
 Jolrael was one of the oldest surviving Zhalfirins, a powerful and influential court mage for the capital, and a dear friend of Teferi. As a recluse in the Mwonvuli Jungle, she was the embodiment of a green-aligned character, preferring the company of animals over her bureaucratic peers. Jolrael didn't need anyone but her own magic and moral compass, but when her people needed her, she showed up. She served as a court mage at the royal houses of magic in Ki'pamu in Jamuraa, enduring the scrutiny of her colleagues who saw her as mean-spirited and unhinged. Despite this, the republic would not have survived without her, and when the Capital was stable, she returned to her solitude. Later during the Mirage Wars, she was able to see through attempts to manipulate her and ultimately made the choices that helped end the war. At home, she used her abundant magical power and connection to nature spirits to enlist the help of her animal friends, who helped her build not one but two luxurious jungle palaces. Teferi would visit her occasionally, and they remained close, their friendship built on mutual respect and admiration.
 
-![Jolrael's Favor](https://media.wizards.com/2021/images/daily/c4rd4r7_Jolraels_Favor.jpg)
+![Jolrael's Favor](https://i.ormos.uk/e5/bd/e5bd2e01cb658da8b980978cbc00840d3bee59ebab8734973778a163942e114a.jpg)
 
 [Jolrael's Favor](https://web.archive.org/web/20210216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jolrael%27s+Favor) | Art by: [Daren Bader](https://web.archive.org/web/20210216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Daren+Bader%22%5d)
 
@@ -372,7 +372,7 @@ Imagine a little Zhalfirin boy reading about Jolrael in his history book and bei
 
 I like to think our ancestors look over us. Wishing us well and hoping that their contributions made a difference in our lives; connected to everything we do, and truly at peace. None of us know how we will be remembered, nor do we have much control over it. We can only hope that our efforts will be seen for what they are and taken the way we intend.
 
-![BHM Path of Ancestry](https://media.wizards.com/2021/images/daily/c4rd4r7_BHM_Path_of_Ancestry.jpg)
+![BHM Path of Ancestry](https://i.ormos.uk/f9/a2/f9a25ab964cac95c5b33799126b083f7974ddc140e47b65db45d6f249d800361.jpg)
 
 Path of Ancestry | Art by: Julio Reyna
 

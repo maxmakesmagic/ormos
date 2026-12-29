@@ -77,11 +77,11 @@ render_recovery:
 ---
 [*Phyrexia: All Will Be One*](https://web.archive.org/web/20230118000000/https://magic.wizards.com/en/products/phyrexia-all-will-be-one) hits stores worldwide on February 10, and for Commander fans, we have two new Commander decks featuring awesome legends, reprints, and all-new cards.
 
-![Phyrexia: All Will Be One Commander Deck Corrupting Influence](https://media.wizards.com/2023/images/daily/en_L4b3x5WZu9ve.png)
+![Phyrexia: All Will Be One Commander Deck Corrupting Influence](https://i.ormos.uk/37/58/3758092921ef3eb61a131e019a78b847d74c537c0fd170b72a28104eb56ad91d.png)
 
 Corrupting Influence
 
-![Phyrexia: All Will Be One Commander Deck Rebellion Rising](https://media.wizards.com/2023/images/daily/en_ovWbbW0JREl7.png)
+![Phyrexia: All Will Be One Commander Deck Rebellion Rising](https://i.ormos.uk/81/da/81da232c4d7e6f11202d3ef39b6befcfc243b72c1820b9576aed0abc9dc27ddb.png)
 
 Rebellion Rising
 

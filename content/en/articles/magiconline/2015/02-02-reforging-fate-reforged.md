@@ -80,7 +80,7 @@ In person, the physicality of the cards helps you recall what happened with them
 
 Similar to the text tweaks on the morph overlay, though, we wanted to take advantage of the digital medium to make life a little easier for *Magic Online* players. The reminder text you’ll see on your manifested cards is going to be somewhat different than on the manifest overlay cards you can pull out of a pack of physical *Fate Reforged*. Manifested cards with Morph (even you, [Zoetic Cavern](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zoetic+Cavern)!) are clear that they can be turned up for their morph cost. Manifested creature cards (not you, [Zoetic Cavern](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zoetic+Cavern)!) are clear about how they can be turned face up, and manifested creature cards with morph (still not you, [Zoetic Cavern](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zoetic+Cavern)!) spell out that you can do either. And of course, manifested creatures that aren’t creature cards or have a morph cost won’t even be highlighted, because you can’t turn them face up at all.
 
-![](http://media.wizards.com/2015/mtgo/MTGO_2-2-2015_img3.png)
+![](https://i.ormos.uk/a6/ca/a6ca9d4cb656bbd7b433117f8ab554fa8baa8d5919df24d40fe2dac6f928d9db.png)
 
 Your opponent, on the other hand, won’t see any of this. All your opponent will be able to tell is if your face-down creature is manifested or cast as a face-down creature, and the order in which they showed up. And as an added bonus for *Magic Online* players, your opponent won't see if your face-down card is premium or not, though you’ll still see the foil treatment on a face-down premium card you control.
 
@@ -94,7 +94,7 @@ We’re exploring lots of ways to improve the look and feel of *Magic Online* go
 
 This might look familiar to some of you:
 
-![](http://media.wizards.com/2015/mtgo/MTGO_2-2-2015_img1.png)
+![](https://i.ormos.uk/93/48/934830fe304cfc3b3c17e469cb2fb592712d9499619ff8e9e296f1173c08a12d.png)
 
 This was one of the early design decisions we made starting with *Magic 2015* that didn’t work out quite as well as we wanted. Our goal was noble: we wanted to reduce the number of clicks the opponent had to make in order to get through your Demon’s triggered ability. The opponent is suffering enough, there’s no point in prolonging it with a multi-stage process. So we presented players with this prompt box, and we highlighted creatures, intending for players to discover the ability to click on the creature itself to opt for the sacrifice option.
 
@@ -104,7 +104,7 @@ To address this issue, we went back to the source material and found a tool that
 
 Here’s the prompt box from the resolution of [Write into Being](https://web.archive.org/web/20150202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Write+into+Being):
 
-![](http://media.wizards.com/2015/mtgo/MTGO_2-2-2015_img2.png)
+![](https://i.ormos.uk/ac/70/ac70a42feadd59e44ff51c32eed8db4e511ef326cd40a851289650969d1839bc.png)
 
 The game is asking you to manifest a card, and as a faithful translation of *Magic* the game asks you to do the same. The first time a player manifests a card, absent this reminder text, trying to figure out what to do next can pull the player out of the zen of the game. With it there, the game is telling you not only what it’s time to do, but how to do the thing that you just cast the spell to do.
 

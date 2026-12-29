@@ -61,7 +61,7 @@ render_recovery:
 ---
 On Thursday evening, right after registration, I checked in with Pascal and Peter—the Vieren brothers who carried the Belgian team to the finals of the 2016 World *Magic* Cup. Peter is the best-known of the two, as he is a Gold level pro with a reputation for brewing powerful new decks.
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-pyromancer-vierens.jpg)  
+![](https://i.ormos.uk/c6/05/c6053e6d72c7b59ba77432dcaa18d0f93e949d006670baa7b4dc26e0211072cc.jpg)\
 *Pascal and Peter Vieren opted for the unexpected but powerful Blue-Red Pyromancer deck at Pro Tour *Rivals of Ixalan* this weekend.*
 
 "So, what are you playing?" I asked the brothers on Thursday. "Surely the same deck, but anything sweet?"

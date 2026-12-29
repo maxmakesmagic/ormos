@@ -216,7 +216,7 @@ Mitul's focus was uninterrupted. "I will now proceed to document all observable 
 
 Rashmi ran her fingers over the filigree. There were a few dents and scratches, but nothing that should interfere with the functionality. The functionality that moved matter across the room! "We actually did it," Rashmi whispered. She glanced over her shoulder at the vase. Part of her didn't believe it was really there, but it was. "I should never have doubted." She closed her eyes. There was the Great Conduit, shining brilliantly in front of her. Its warmth enveloped her. She reached for it.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_70LrsPLsDh.jpg)
+![](https://i.ormos.uk/fc/3c/fc3cddfd31185bce4be9b5397ed615b99ce312eae6e6c5d2f7400eab4da7816e.jpg)
 
 Art by [Magali Villeneuve](https://web.archive.org/web/20160831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Magali+Villeneuve%22%5d)
 
@@ -232,7 +232,7 @@ Art by [Magali Villeneuve](https://web.archive.org/web/20160831000000/http://gat
 
 Rashmi shielded her eyes against the brightness. Everything shone in the light of the waning sun: the polished metal automatons, the gleaming architecture, and the streaming banners, ribbons, and festoons that covered the square.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_L81Pau8YDN.jpg)
+![](https://i.ormos.uk/65/f3/65f34b274f30ae37b4daf9e8ffa0e06fdcd2d1edee319775ec53e81fecf4afdc.jpg)
 
 Art by [Jonas De Ro](https://web.archive.org/web/20160831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jonas+De+Ro%22%5d)
 
@@ -268,7 +268,7 @@ The automaton refused to let Mitul pass. "Please remember that gremlins are not 
 
 Rashmi hastened to push the cart past the reeling automaton that was telling them to enjoy their time at the Inventors' Fair. She had never seen Mitul so forceful before. She glanced back at him, scrutinizing for a moment; was it possible that he was feeling the tug of the Conduit too? Perhaps someday she could yet convince him that there were forces that his analytical view couldn't explain. Together they picked up the pace, jogging toward the golden filigreed marketplace.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_Hff67x3muJ.jpg)
+![](https://i.ormos.uk/e5/ab/e5ab2bad79f1251a8e0330c8076fc5df8b3e0b6de67811309e0554b1de6e782a.jpg)
 
 Art by [Craig J Spearing](https://web.archive.org/web/20160831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Craig+J+Spearing%22%5d)
 
@@ -330,7 +330,7 @@ She was no longer panicked, no longer angry, she was only heartbroken. It was mo
 
 Rashmi's stomach grew tight. She found herself staring directly at a passing mail courier automaton so she wouldn't have to look at her friend.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_64Ol7tXd4o.jpg)
+![](https://i.ormos.uk/9c/28/9c2868611e62e1bf425fdad8756423e679b11076aa33005d651481a92f0c2b3c.jpg)
 
 Art by [Craig J Spearing](https://web.archive.org/web/20160831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Craig+J+Spearing%22%5d)
 
@@ -344,7 +344,7 @@ The inquirium wasn't where Rashmi wanted to be right now, but she didn't want to
 
 "Saheeli?" The bright young inventor was standing in the middle of the workshop, practically glowing in the elegant web of shimmering colorful metal that was wound elegantly around her arms and waist. She looked like the sun on a cloudy day.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_7v7W2QxKzv.jpg)
+![](https://i.ormos.uk/e4/cf/e4cf075585936d1744e5e5d68dc8a6468a925c2f4873bbd6af720e4ba23741af.jpg)
 
 Art by [Willian Murai](https://web.archive.org/web/20160831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Willian+Murai%22%5d)
 
@@ -426,7 +426,7 @@ Since her first match, she had pounded through no less than two dozen metallic c
 
 The crowd in the stands cheered as Saheeli launched her bird in an attack, aiming for the giant automaton's neck.
 
-![](http://media.wizards.com/2016/images/daily/story4r7_0a9Lnqal46.jpg)
+![](https://i.ormos.uk/53/0b/530b22d9cbcf11e3c3ccba450cad36777482a3b4226a102e83a0c77b6436d48b.jpg)
 
 Art by [Victor Adame Minguez](https://web.archive.org/web/20160831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Victor+Adame+Minguez%22%5d)
 
@@ -520,7 +520,7 @@ Rashmi flicked a filigree switch, and the transporter ring whirred to life. Sahe
 
 The ring floated up from the table, and as it did, the vase flickered away.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_lfhX5IQHKX.jpg)
+![](https://i.ormos.uk/e9/ab/e9abd3502ab82553e635e4c6aa345da7a60068c4616f23066a156524883cbf63.jpg)
 
 Art by [Nils Hamm](https://web.archive.org/web/20160831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Nils+Hamm%22%5d)
 
@@ -582,7 +582,7 @@ Padeem nodded. "Welcome."
 
 Mitul approached and set the vase on the table, careful to center it perfectly. After he had stepped back, Rashmi moved forward, lifted the transporter ring, and slid it over the top of the vase to rest on the tabletop. Finding herself not quite ready to begin, she exhaled a long steady breath and looked into the Conduit. At first she thought it was gone, but then she understood that she was standing within it, its light all around her. This was the moment she had been chasing for so long. Now that she was here, she realized that she didn't know what would come next. All she knew was that after this moment there would be no turning back. Once they showed Padeem what they had done, the world would never be the same. Perhaps that was enough. Rashmi took a step back and shifted her gaze to the vedalken judge.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_E2FJcOMl8X.jpg)
+![](https://i.ormos.uk/04/55/04553e0aec7ceb1f408f54944f2b01be2b91de8bcf89ab548bfe060836319a90.jpg)
 
 Art by [Matt Stewart](https://web.archive.org/web/20160831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Matt+Stewart%22%5d)
 

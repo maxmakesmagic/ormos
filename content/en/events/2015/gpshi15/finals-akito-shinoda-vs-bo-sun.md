@@ -58,7 +58,7 @@ Shinoda had drafted a five-color deck based around four Jeskai rares: [Mantis Ri
 
 Sun, on the other side of the table, had drafted a solid three-color Mardu deck that could win the game in various ways: He could go for an aggressive plan headlined by the one-two-punch of [Ponyback Brigade](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponyback+Brigade) plus [Master of Pearls](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Pearls), but he also had the option of going for a controlling game based around [Bitter Revelation](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitter+Revelation) and [Necropolis Fiend](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropolis+Fiend). His deck didn’t have as much power as Shinoda’s, but it certainly had the capability of adapting to a diverse set of scenarios.
 
-![](http://media.wizards.com/2015/events/gpshi15/Finals-Bo-Sun-and-Akito-Shinoda.jpg)  
+![](https://i.ormos.uk/78/cd/78cdf139a71b71d33ecf6f56d79613194fdb9c1833f8f7e988a1d8404dfa01d5.jpg)\
 *Bo Sun (left) and Akito Shinoda (right)*
 
 **Game 1**
@@ -67,7 +67,7 @@ Shinoda got to play first. Between Wind-Scarred Crag, [Rugged Highlands](https:/
 
 Sun, in the meantime, answered them all: [Kill Shot](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kill+Shot) dealt with [Mantis Rider](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider), [Bring Low](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bring+Low) took out [Longshot Squad](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longshot+Squad), and [Throttle](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Throttle) killed the morph. But eventually, the removal spells ran out: When Shinoda added [Sage of the Inward Eye](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage+of+the+Inward+Eye) to the battlefield, Sun didn’t have an answer anymore.
 
-![](http://media.wizards.com/2015/events/gpshi15/Finals-Akito-Shinoda.jpg)  
+![](https://i.ormos.uk/8f/59/8f598280164b08023ce6631d7642fc3e055594d452c0bbcd2771d1b2a4f97c5a.jpg)\
 *Akito Shinoda*
 
 All that Sun had was a [Sultai Scavenger](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Scavenger) and a face-down [Ponyback Brigade](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponyback+Brigade) along with a bunch of lands in hand, so the best he could do was to bravely attack with both of his creatures, hoping to bluff through several points of damage. It worked, but it wasn’t enough to win the game: On the next turn, Shinoda played [Crippling Chill](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crippling+Chill) on [Sultai Scavenger](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Scavenger), getting a lifelink trigger from [Sage of the Inward Eye](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage+of+the+Inward+Eye) to swing the race greatly in his favor. Although an Archer’s Parapet and an unmorph of [Ashcloud Phoenix](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashcloud+Phoenix) dealt the final points of damage, it was the lifelink from [Sage of the Inward Eye](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage+of+the+Inward+Eye) that swung around the game.
@@ -80,7 +80,7 @@ The early turns played out as many games in this format do, with morphs facing o
 
 But this small tempo advantage was about to be eclipsed by Shinoda’s more powerful cards. [Sage of the Inward Eye](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage+of+the+Inward+Eye) came down on turn six, and his seventh turn casually featured [Ashcloud Phoenix](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashcloud+Phoenix) plus [Abzan Ascendancy](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Ascendancy). In other words, a first-pickable bomb rare plus a boost that allowed him to get in for an eight-point life swing with [Sage of the Inward Eye](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage+of+the+Inward+Eye).
 
-![](http://media.wizards.com/2015/events/gpshi15/Finals-Bo-Sun.jpg)  
+![](https://i.ormos.uk/99/07/99074f4375e71b28a5ef253375789d2e8abcf227df125279f90f5e34cce8f357.jpg)\
 *Bo Sun*
 
 What was Sun to do against that? He was fighting an uphill battle, and [Mardu Roughrider](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Roughrider) alone wasn’t enough to claw back in the damage race. The top of Sun’s deck then provided him with a [Mardu Charm](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Charm), but that was couldn’t answer Shinoda’s flyers either: Thanks to [Abzan Ascendancy](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Ascendancy), [Sage of the Inward Eye](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage+of+the+Inward+Eye) had grown to 5 toughness, and [Ashcloud Phoenix](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashcloud+Phoenix) would just come back from the grave.
@@ -89,7 +89,7 @@ In desperation, Sun did burn [Ashcloud Phoenix](https://web.archive.org/web/2015
 
 Akito Shinoda 2 - Bo Sun 0
 
-![](http://media.wizards.com/2015/events/gpshi15/Akito-Shinodas-friends.jpg)  
+![](https://i.ormos.uk/18/c8/18c8a1c0b5c09d2c8def1c4e1554e7cff736735719a97f2ba20894dda1cabc0c.jpg)\
 *Akito Shinoda’s friends were ecstatic that he took the trophy!*
 
 *   [Complete coverage of Grand Prix Shizuoka](https://web.archive.org/web/20150111000000/https://magic.wizards.com/node/326306)

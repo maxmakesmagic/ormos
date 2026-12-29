@@ -113,13 +113,13 @@ Finding the right balance of power and consistency can be tricky. When it comes 
 
 In the simplest case, you'll only have basic lands (Plains, Island, Swamp, Mountain, and Forest) to work with.
 
-![](http://media.wizards.com/2015/images/daily/LO20150706_mana.png)
+![](https://i.ormos.uk/70/9e/709e5554f12ce05afe0a6dccb4253a2c15a4073234b8303c2d5d56554bdccaf6.png)
 
 When you're working with basic lands, a two-color deck is virtually always where you'll strike the right balance between power and consistency. If you only want to play one color, that's a perfectly fine choice, but if there's an appealing card that you'd like to play in a second color, you can feel safe in doing so. With two colors, you'll be able to cast both colors of spells in most games (not all games, but what most players would consider "an acceptably high" percentage of games). With more than two, you'll begin to notice problems.
 
 However, that's a description of the simplest case. A deck builder is like a carpenter—the better the tools the carpenter has access to, the more complex projects he or she can undertake. Nonbasic lands, as well as nonland ways to produce mana, can be quite powerful and can assist you in playing multiple colors in your deck.
 
-![](http://media.wizards.com/2015/images/daily/LO20150706_NonbasicLandsSpread.png)
+![](https://i.ormos.uk/ba/bc/babcc04ff023395827a6281fe5d8950aeddee68d48d4dee11029b9a6cc292c64.png)
 
 *[Meteorite](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meteorite), [Evolving Wilds](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds), [Caves of Koilos](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Caves+of+Koilos), [Shivan Reef](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Reef)*
 
@@ -140,7 +140,7 @@ A deck's *mana curve* is the balance it strikes between cards of varying mana co
 
 It would be a mistake to play with all cards that cost five mana, because you'd have nothing to play in the first four turns of the game! On the other hand, if your deck was made up entirely of weaker, one-mana spells, you wouldn't be making the best possible play on any turn beyond the first one. There's a lot of value in having at least a couple of cards of each mana cost.
 
-![](http://media.wizards.com/2015/images/daily/LO20150706_ManaCurve.png)
+![](https://i.ormos.uk/ba/3c/ba3c15bcd888db01def953a4b709497b31c9a0842fde8ebc53bee915253963fd.png)
 
 Like most things, the mana curve is not an exact science. There's no "master formula" for how many cards of each mana cost you should play. The answer to that question depends a lot on context. What cards do you have access to? What's your strategy for winning the game? What are your opponents likely to be doing at each point in the game?
 
@@ -158,7 +158,7 @@ There are things you can do to manage being mana hosed and mana flooded, both in
 
 To mitigate the risks of mana flood, one thing you can do is look for *mana sinks.* Mana sinks are cards that, while not necessarily expensive in themselves, can make use of your extra mana in late-game scenarios.
 
-![](http://media.wizards.com/2015/images/daily/LO20150706_ManaSinks.png)
+![](https://i.ormos.uk/eb/5f/eb5f2d3724ff441db34f4977f24b113db1b9d48632210ec09935f6a76004d916.png)
 
 *To view the entire cards, check them out in the* *[*Card Image Gallery*](/en/articles/card-image-gallery/2015/07-03-magic-origins).*
 

@@ -206,7 +206,7 @@ It's Azorius week! That means it's time to talk about all of Isperia's provision
 
 ...No, just kidding. This week, I won't be putting you in jail or reciting the entirety of Isperia's 14th proclamation. In fact, we're going to rebel a little from the Azorius code—it's time to go on the offensive!
 
-![](http://media.wizards.com/images/magic/daily/rc/rc219_lyev_skyknight.jpg) 
+![](https://i.ormos.uk/a8/4f/a84fe3797fd42a35ebd5588b5999748387801086b6ddddda8048e0983f8357e8.jpg)
 
 Lyev SkyKnight | Art by [Johannes Vess](https://web.archive.org/web/20121030000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22johannes%20vess%22])
 
@@ -270,7 +270,7 @@ Countermagic, bounce, and temporarily disallowing a creature from blocking—by,
 
 I'm sure the first place many of your minds will go when I mention white-blue beatdown is Delver—but this deck is far different. Izzy's deck certainly leans more white than blue. It uses an aggressive Humans base that can come out of the gates quickly, as opposed to some of the Delver hallmarks. In fact, it has such a different, creature-focused core that it doesn't even play two of the most ballyhooed cards in the Delver deck: Snapcaster Mage and Delver of Secrets itself! 
 
-![](http://media.wizards.com/images/magic/daily/rc/rc219_x_cards_2.jpg) 
+![](https://i.ormos.uk/d5/7c/d57c04d2d7d02e7e813ea824eef534d39a6b720270146e685b1ef1b457bd663f.jpg)
 
   
 
@@ -443,7 +443,7 @@ My largest advice is to not overextend into board sweepers. Supreme Verdict is e
 
 Play around board sweepers and use your tempo cards wisely, and you should be able to take down many of Standard's top decks successfully. Give it a try!
 
-![](http://media.wizards.com/images/magic/daily/rc/rc219_supreme_verdict.jpg) 
+![](https://i.ormos.uk/43/f1/43f168e06b99e3144cf711fdcf649ab68ba1468dc7f0368c686140e50515e8e0.jpg)
 
 Supreme Verdict | Art by [Sam Burley](https://web.archive.org/web/20121030000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22sam%20burley%22])
 
@@ -1048,6 +1048,6 @@ Gavin
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Top.jpg) 
+![](https://i.ormos.uk/7b/a8/7ba8e27def8e622359160b196a7eb150b7c0445ebac192b4297895936d4745e8.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20140425110822/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/returntoravnica/productinfo) [![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20121030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&set=[%22Return%20to%20Ravnica%22])
+[![](https://i.ormos.uk/4e/db/4edb5adbc1813e89efc1723d254f487220c70b1d0556c71934deebcbd51a7bab.jpg)](https://web.archive.org/web/20140425110822/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/returntoravnica/productinfo) [![](https://i.ormos.uk/c0/e4/c0e43759660621d7f8ee70ca40d6e96a07ffd5dfc2b12dff3c8b14ed7a33bb77.jpg)](https://web.archive.org/web/20121030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&set=[%22Return%20to%20Ravnica%22])

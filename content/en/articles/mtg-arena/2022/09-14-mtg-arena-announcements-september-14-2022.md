@@ -96,7 +96,7 @@ Now you're in the *Magic* Premier Play big leagues!
 
 # Arena Championship 1 Begins September 24
 
-![Arena Championship 1 September 24 to 25](https://media.wizards.com/2022/images/daily/blog_arena_championship_1.jpg)
+![Arena Championship 1 September 24 to 25](https://i.ormos.uk/68/74/6874986dfa8599fceffc7ab1832d9075792f2a2f10450a73199c735f143677c0.jpg)
 
 The [Arena Championship 1](https://magic.gg/events/arena-championship-1) is just a little over a week away, kicking off on Saturday, September 24. This is the pinnacle of *MTG Arena* Premier Play with a total prize pool of $200,000, where the very best converge to prove who has the chops to make it to the *Magic* World Championship.
 
@@ -110,7 +110,7 @@ Phyrexian sleeper agents are everywhere—even among the cards in your hand! Fac
 
 Plus, claim stained-glass showcase card styles like these:
 
-![Squee, Dubious Monarch stained-glass card style](https://media.wizards.com/2022/images/daily/a5x2n735h67.png)![Vohar, Vodalian Desecrator stained-glass card style](https://media.wizards.com/2022/images/daily/pbr2mc6txs8.png)![Zur, Eternal Schemer](https://media.wizards.com/2022/images/daily/w5ek8z5zghp.png)
+![Squee, Dubious Monarch stained-glass card style](https://i.ormos.uk/0e/86/0e8663e2e27b969560f91b0628e92a57addb73649f3b849cbc193766c40a588a.png)![Vohar, Vodalian Desecrator stained-glass card style](https://i.ormos.uk/c2/03/c2038d5def567ffddc999fe2086e0c1c263bc228208420060b1a06ad4150dcba.png)![Zur, Eternal Schemer](https://media.wizards.com/2022/images/daily/w5ek8z5zghp.png)
 
 Get all the details on [the Sleeper Agents event page](https://web.archive.org/web/20220914000000/https://magic.wizards.com/en/archive/earn-stained-glass-card-styles-sleeper-agents-event)!
 

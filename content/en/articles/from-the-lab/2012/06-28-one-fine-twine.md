@@ -163,7 +163,7 @@ Spelltwine is no lightweight. Join me as I dizzy-spin my way through this card's
 
 Okay, so where to begin? Let's see what this card's most broad brushstroke is, and progress to the nimbler nuances. At its base use, it functions as a sort-of Rise from the Grave for instants and sorcery cards. That effect alone is pretty darn cool. Then factor in the potential of any other instant or sorcery card in your opponent's graveyard. Spelltwine thus will have a ton of different iterations on battlefields everywhere!
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl201_4vo8tbe56r.jpg) 
+![](https://i.ormos.uk/f2/2a/f22ae1883381a7c1b5ad186c48626130fee3aabc44d626151374a852de14d2c8.jpg)
 
 Spelltwime | Art by [Noah Bradley](https://web.archive.org/web/20120628000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Noah%20Bradley%22])
 
@@ -230,7 +230,7 @@ The last members were Dimir Signet as a mana artifact and two Mnemonic Walls to 
 
 Spelltwine seems like one of those cards that spirals with possibilities, especially when the various methods of playing **Magic** are considered. I wonder what hijinks it could spill within ***Magic** 2013* Limited, for example. In Standard play, it sure seems fun in an Arcane Melee deck. The enchantment would reduce Spelltwine's cost to ![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif), and as a deck centerpiece it necessitates a ton of revolving instants and sorceries. With the somehow unexpected popularity of Delver of Secrets (yea, a 3/2 flyer on turn one wound up being pretty good) there should be a plethora of Spelltwine targets.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl201_heretic.jpg) 
+![](https://i.ormos.uk/d9/9d/d99d65145a560aa09de7df6c7d6a692f4e61848791a1a36822aaf2a432c16fe6.jpg)
 
 Heretic's Punishment | Art by [Vincent Proce](https://web.archive.org/web/20120628000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Vincent%20Proce%22])
 

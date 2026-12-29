@@ -106,7 +106,7 @@ We're not exactly used to seeing the word "random" on *Magic* cards, so it may b
 
 *Battlebond* is a multiplayer format, so we have both our creatures *and* our partner's creatures to consider when endeavoring to make one of them the Last One Standing. The most obvious way to take advantage of this is to . . . drum roll, please . . . have more creatures in play than your opponents. How do you do that? Think token creators, going hard on creatures across your two decks, or strategies that involve playing out a bunch of creatures and then backing them up with protection from removal or combat tricks to keep your dudes in play while killing off your opponents'.
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_l5qd08BP5Q.jpg)
+![](https://i.ormos.uk/0c/51/0c5149d774101e914bde2f4766766db61e74ecbdca71bc1d716271bed06aab99.jpg)
 
 Art by: [Svetlin Velinov](https://web.archive.org/web/20180523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BSvetlin%5D+%5BVelinov%5D)
 

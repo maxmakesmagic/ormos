@@ -112,7 +112,7 @@ Ready? Let's get started!
 
 Damia, Sage of Stone
 
-![](http://media.wizards.com/images/magic/daily/rc/rc271_damiasageofstone.jpg)
+![](https://i.ormos.uk/ac/2c/ac2c1180787e7a158f92081693221dc15eb3941a44b74a104c52a5df17e8f61a.jpg)
 
 [Damia, Sage of Stone](https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damia%2C+Sage+of+Stone) | Art by [Steve Argyle](https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Steve%20Argyle%22%5D)
 
@@ -282,7 +282,7 @@ In the realm of big creatures to consider, [Sylvan Primordial](https://web.archi
 
 Celestial Kirin
 
-![](http://media.wizards.com/images/magic/daily/rc/rc271_celestialkirin.jpg)
+![](https://i.ormos.uk/00/a6/00a639a72e762900bffd5b229d9cae2bc9e9c314c05e33adf13ef2108fdc98e5.jpg)
 
 [Celestial Kirin](https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Kirin) | Art by [Adam Rex](https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Adam%20Rex%22%5D)
 
@@ -431,7 +431,7 @@ I would pick one side and stick to it. You could go further down the aggressive 
 
 Zo-Zu the Punisher
 
-![](http://media.wizards.com/images/magic/daily/rc/rc271_zozuthepunisher.jpg)
+![](https://i.ormos.uk/72/3b/723bbf317dc5194f269fc6dcfa473747a412140c7f2b8888272545fe42a07fb9.jpg)
 
 [Zo-Zu the Punisher](https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zo-Zu+the+Punisher) | Art by [Matt Cavotta](https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Matt%20Cavotta%22%5D)
 
@@ -617,7 +617,7 @@ And hey, if you don't manage to kill all your opponents in Commander, hopefully 
 
 "Sliver Queen" 
 
-![](http://media.wizards.com/images/magic/daily/rc/rc271_sliverqueen.jpg)
+![](https://i.ormos.uk/45/d9/45d9a9a50df1e6653ad235cc0665837a32a443df0abe7008bd1d07d3a2aef1b0.jpg)
 
 [Sliver Queen](https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen) | Art by [Ron Spencer](https://web.archive.org/web/20131029000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Ron%20Spencer%22%5D)
 
@@ -817,10 +817,10 @@ Have fun with Commander and cookies, and I'll be back next week with a look at p
 Gavin  
 [@GavinVerhey](https://twitter.com/GavinVerhey)
 
-[![](http://media.wizards.com/images/magic/daily/footers/CMD13/Commander_Footer_Left_Button_02_Static.png)](https://web.archive.org/web/20131029000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/commander13/productinfo)[![](http://media.wizards.com/images/magic/daily/footers/CMD13/Commander_Footer_Right_Button_03_Static.png)](https://web.archive.org/web/20131029000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/commander2013/cig)
+[![](https://i.ormos.uk/7a/93/7a935cf42e3294704f74d05e319512e455356aa1d9edfc6b0431b6db4de24590.png)](https://web.archive.org/web/20131029000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/commander13/productinfo)[![](https://i.ormos.uk/f4/78/f4781f917a6a30b39a3f22aa5b85a3cb819f19cd9d06698398950f3542f2da8e.png)](https://web.archive.org/web/20131029000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/commander2013/cig)
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Gavin Verhey](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg)**Gavin Verhey**  
 [@GavinVerhey](https://twitter.com/gavinverhey)  

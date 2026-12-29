@@ -71,7 +71,7 @@ This Standard format has plenty left to discover, and last week's [Grand Prix in
 
 Here is the Top 8:
 
-![](http://media.wizards.com/2015/images/daily/GPM_Top8_chart.jpg)
+![](https://i.ormos.uk/f5/8b/f58bf8d4a1271b97badac9ce1930a3538f60a2cefdee08405fbf292dcb80e44d.jpg)
 
 That sure is a lot of Abzan, but four of the five of those Abzan decks stand out because of the four [Fleecemane Lion](https://web.archive.org/web/20150227000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion)s in the sideboard. The Abzan Control main deck is fairly typical for the archetype, but even just changing the sideboard in this manner was enough to give the pilots a significant edge against people who didn't take the semi-aggro plan into account.
 

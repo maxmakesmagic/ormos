@@ -78,7 +78,7 @@ A pair of [Hero's Downfall](https://web.archive.org/web/20140821000000/http://ga
 
 Before folding to the pressure, Karsten took a peek at the last card from Wu's hand via [Thoughtseize](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) and had to read the rather interesting card twice. Apparently [Armed](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armed) // Dangerous is as dangerous as it looks.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/r11_tong.JPG)
+![](https://i.ormos.uk/59/94/5994392f8cbe00e85d8661bf7241549f05797287bd8fbc666ab3a7154cbc1221.jpg)
 
 *Wu Tong takes Game One with a pair of [Boon Satyr](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Satyr)s, dishing out speedy beatings.*
 

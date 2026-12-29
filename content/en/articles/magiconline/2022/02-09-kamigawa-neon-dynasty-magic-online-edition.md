@@ -180,7 +180,7 @@ Now, let's check out the avatars you'll be able to find in *Kamigawa: Neon Dynas
 
 As usual, we include an avatar in our New Account Starter Kit and Deck Builder's Essentials: *Kamigawa: Neon Dynasty*, which you can find in the store. For this set, we have a drafter's best friend: the Spirited Companion doggo!
 
-![](https://media.wizards.com/2022/images/daily/Doggo%20Avatar.png)
+![](https://i.ormos.uk/2a/aa/2aaa06a5e0be12e6a52ab07a9e327bf34fb13dcdda429e3b408916a1ff7a2417.png)
 
 Next, here are the Prestige avatars up for grabs! As a reminder, you get five points for each Competitive Trophy you earn in leagues and one for each Friendly Trophy. At the end of the *Kamigawa: Neon Dynasty* season, you'll earn every avatar you qualify for:
 
@@ -188,7 +188,7 @@ Next, here are the Prestige avatars up for grabs! As a reminder, you get five po
 *   Earning at least 20 points nabs you the rare Tamiyo, Compleated Sage Prestige avatar. All Will Be One, or something.
 *   Earning 40 points or more rewards you with the mythic The Wandering Emperor Prestige avatar. Hats off to all those who wander enough to earn this one!
 
-![](https://media.wizards.com/2022/images/daily/Prestige%20Avatars.png)
+![](https://i.ormos.uk/da/d8/dad8e8397992da9a767256cf7bd4c1d0a8923128029d66fbd1b32c7a66bc03ee.png)
 
 And finally, here are the other residents of Kamigawa that can be found as avatars in Treasure Chests. From the kawaii to the kowaii, they can all be found in Treasure Chests and are always tradeable.
 
@@ -203,7 +203,7 @@ The Treasure Chest avatars for *Kamigawa: Neon Dynasty* are:
 *   Invigorating Hot Spring Saru
 *   Towashi Songshaper
 
-![](https://media.wizards.com/2022/images/daily/Regular%20Avatars.png)
+![](https://i.ormos.uk/fc/c6/fcc6f8f5c340e984cab29b9bc5d0024c99d93963b8ddc45675435ee09e88a546.png)
 
 # Digital Love
 

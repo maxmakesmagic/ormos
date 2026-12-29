@@ -77,7 +77,7 @@ Game 1 was all Navas early, as he utterly refused to let Pozzo get off the groun
 
  
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/navas_r5.jpg)
+![](https://i.ormos.uk/59/18/59181e66ad52e5a9364fd6e42dc157c0d950390fcb30efac01b5d7893a3964b1.jpg)
 
 *Grand Prix Santiago winner Luis Navas is but one of an army of invading Chilean players.*
 

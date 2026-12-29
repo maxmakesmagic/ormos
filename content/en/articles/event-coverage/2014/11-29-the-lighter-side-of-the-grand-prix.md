@@ -48,7 +48,7 @@ There's some great camaraderie going around here, and some great fun. There's so
 
 For example, here's a group of players representing Top Deck Gaming Center here in San Antonio. I thought they might have been some local ringers I'd yet to meet based on their wear, until I saw "Team Super Casual" embroidered on the front of the shirts right above each of the individual names.
 
-![](http://media.wizards.com/2014/events/gpsna14/Team%20Super%20Casual%201.jpg)
+![](https://i.ormos.uk/79/1b/791bd79f06c5bd909030cfe323edcff6f606fa6b77434a4398b62ddc549579f5.jpg)
 
  
 
@@ -58,7 +58,7 @@ Allison Brannan, Julian Bruneault, David Pizzini, and Steve Smith had been playi
 
 However, they are not made for the Grand Prix quite yet. After a few rounds of play, they lived up to their team name. But great gaming wear!
 
-![](http://media.wizards.com/2014/events/gpsna14/Team%20Super%20Casual%202.jpg)
+![](https://i.ormos.uk/32/bc/32bc83a83a831dfdbb4efea825573bd922e585c0785051aa78311798d69f5737.jpg)
 
  
 
@@ -66,7 +66,7 @@ Next, I ran into Christine Sprankle and her adoring fans.
 
  
 
-![](http://media.wizards.com/2014/events/gpsna14/Sprankle%20Fans.jpg)
+![](https://i.ormos.uk/19/81/19810b352c57544b8ea45d2622b488597ce94e03a305b74c2d4a45c908f9d4cd.jpg)
 
  
 
@@ -74,7 +74,7 @@ I had to wait in a line to talk to her, just like all the other fans, but I got 
 
  
 
-![](http://media.wizards.com/2014/events/gpsna14/Sprankle%20&%20her%20handler.jpg)
+![](https://i.ormos.uk/15/d5/15d5f228de07143209c05cb1b667724201193043432d3384752250b3466078c5.jpg)
 
  
 
@@ -82,7 +82,7 @@ And last, but certainly not least, I finally perused artist rk post's now-extens
 
  
 
-![](http://media.wizards.com/2014/events/gpsna14/RK%20Tokens.jpg)
+![](https://i.ormos.uk/5d/9d/5d9d324233119b5f883e3fe3c41f26daa6f2dba1a5d5dad1da202ba0407644e5.jpg)
 
  
 
@@ -90,7 +90,7 @@ He's been making tokens for just about anything people want—he really likes th
 
  
 
-![](http://media.wizards.com/2014/events/gpsna14/RK%20Posing.jpg)
+![](https://i.ormos.uk/f5/f1/f5f15ca2fef30ce059dfd95429eb4dbda6e7fff3dfc0ca76b2d6e2d5ea003a61.jpg)
 
  
 
@@ -98,7 +98,7 @@ And he's even started making custom tokens for each Grand Prix event! This one f
 
  
 
-![](http://media.wizards.com/2014/events/gpsna14/Armadillo%20Morph.png)
+![](https://i.ormos.uk/c5/49/c549b10602faf1db1e6ce17d8ceea3b58fd7a337a9944d2ea294ae8805b6f4c8.png)
 
  
 

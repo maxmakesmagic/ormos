@@ -158,7 +158,7 @@ In deck building, there's something I like to call a "split." It's a technique u
 
 For example, a split would be to play 3 [Doom Blade](https://web.archive.org/web/20160825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade)s and 1 [Hero's Downfall](https://web.archive.org/web/20160825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) in your black deck.
 
-![](http://media.wizards.com/2016/images/daily/BB20160825_Split.png)
+![](https://i.ormos.uk/d3/4f/d34f272307f8a223a740ab98c91f2e10ba52b765d6adbb22163479a1fd428b78.png)
 
 In many situations they're going to be similar—but [Hero's Downfall](https://web.archive.org/web/20160825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) just makes you slightly better against planeswalkers and removes one useless removal spell from your deck against planeswalker control decks. It also gives you one less card that's weak against other black decks.
 

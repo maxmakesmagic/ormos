@@ -63,32 +63,32 @@ render_recovery: []
 ---
 With *Theros* going on sale today, we wanted to also let you know about some new shirts that are available on [MTGMerch.com](http://www.mtgmerch.com/).
 
-[![](http://media.wizards.com/images/magic/daily/arcana/arc1335_gods.jpg)](http://www.mtgmerch.com/hsb-theros-5-character-tee.html) 
+[![](https://i.ormos.uk/44/1d/441d8050a0183a500b8c2da6033ea862ed84529f4e85e6bd48a0e172db9d9e6f.jpg)](http://www.mtgmerch.com/hsb-theros-5-character-tee.html)
 
   
 
  **[Theros Mana Tee](http://www.mtgmerch.com/hsb-theros-5-character-tee.html)** 
 
-[![](http://media.wizards.com/images/magic/daily/arcana/arc1335_starry.jpg)](http://www.mtgmerch.com/theros-key-art-tee.html) 
+[![](https://i.ormos.uk/57/ec/57ece9184b40c15fec4f4f79eac36942366a55e9fa48fc40f594ca8b3705a8cf.jpg)](http://www.mtgmerch.com/theros-key-art-tee.html)
 
   
 
  **[Theros Planeswalker Tee](http://www.mtgmerch.com/theros-key-art-tee.html)** 
 
-[![](http://media.wizards.com/images/magic/daily/arcana/1335_ghm.jpg)](http://www.mtgmerch.com/gods-heros-monsters-tee.html) 
+[![](https://i.ormos.uk/0f/96/0f9681dd705732aee371301e5a476a4aac6a1ca49810e2bf78734a1a071f47be.jpg)](http://www.mtgmerch.com/gods-heros-monsters-tee.html)
 
   
 
  **[Gods, Heroes, Monsters Tee](http://www.mtgmerch.com/gods-heros-monsters-tee.html)** 
 
-[![](http://media.wizards.com/images/magic/daily/arcana/arc1335_starry_nologo.jpg)](http://www.mtgmerch.com/starry-planeswalker-tee.html) 
+[![](https://i.ormos.uk/4f/44/4f4442edd2e1ac4c86078c2e43a3c5748e276b6bca1a165fe41cd127b9763556.jpg)](http://www.mtgmerch.com/starry-planeswalker-tee.html)
 
   
 
  **[Theros Starry Tee](http://www.mtgmerch.com/starry-planeswalker-tee.html)** 
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

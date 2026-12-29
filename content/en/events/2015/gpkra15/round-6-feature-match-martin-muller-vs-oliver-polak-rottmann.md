@@ -68,7 +68,7 @@ As one might expect, the close-to-75-card-mirror played out in a quite complex w
   
  Did I mention that the quick and complex decisions in the mirror match was hard to follow? In fact, it was near impossible to figure out what would be the mirror-breaker. In a classic control on control fashion both players seemed to agree that it was good to keep playing lands, and build up mana to resolve key spells at the end of their opponents turns. This prompted the game to go into somewhat of a stalemate after Polak-Rottman answered Müller's first attempt at action – a [Dragonlord Ojutai](https://web.archive.org/web/20150418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai), with [Foul-Tongue Invocation](https://web.archive.org/web/20150418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foul-Tongue+Invocation).
 
-![](http://media.wizards.com/2015/events/gpkra15/gpkra15_r6fm_muller.jpg)  
+![](https://i.ormos.uk/95/15/95154b2b115b80da30fa3f1f10b2bafb173f7db3a7ba3f9019842e851bd592cf.jpg)\
 *Martin Müller*
 
 A few turns later it looked like the Dane had pulled ahead slightly in the lands-in-play race, with eight to Polak-Rottman's five.  
@@ -103,7 +103,7 @@ A few scrylands and [Anticipate](https://web.archive.org/web/20150418000000/http
   
  Müller opened his next turn with [Thoughtseize](https://web.archive.org/web/20150418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), which was countered by Polak-Rottmann. But Müller, keen to see the Austrians hand, countered back with [Dissolve](https://web.archive.org/web/20150418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve) and saw three dragons in Polak-Rottmann's hand, but only a lone [Silumgar's Scorn](https://web.archive.org/web/20150418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%27s+Scorn) for defense. He quickly discarded the counterspell to ensure that he could keep resolving his card drawing spells that weren't already uncounterable.
 
-![](http://media.wizards.com/2015/events/gpkra15/gpkra15_r6fm_pr.jpg)  
+![](https://i.ormos.uk/9f/88/9f88dc438d1f0f6e239d6229f6db5c4429fd701202e146e63b424257d63ba3ac.jpg)\
 *Oliver Polak-Rottmann*
 
 Polak-Rottmann, now desperate to do something, tapped out for [Dragonlord Ojutai](https://web.archive.org/web/20150418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) on his turn, but Müller answered with [Silumgar's Scorn](https://web.archive.org/web/20150418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%27s+Scorn).  

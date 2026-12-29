@@ -60,7 +60,7 @@ The first game showcased one of the worst Limited matchups imaginable for Sim. E
 
 Sim eventually found Dromoka, The Eternal, but it was quickly dealt with via [Grim Contest](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Contest) using a massive [Abzan Battle Priest](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Battle+Priest).
 
-![](http://media.wizards.com/2015/events/gpmex15/sf-maynard.jpg)
+![](https://i.ormos.uk/e9/8c/e98c0abae5976ee44e80609767f0c3731308c4ca66b73518462a0cb7cddfc67f.jpg)
 
 Before too long, Maynard had [Necropolis Fiend](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropolis+Fiend) and [Abomination of Gudul](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abomination+of+Gudul) attacking without resistance in the air while Sim’s ground army was halted by an army of walls and [Temur Sabertooth](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Sabertooth) backed up by a lot of mana. Sim picked up his cards and was ready for a second game.
 
@@ -68,7 +68,7 @@ Sim got off to a fast start in the second game. [Ainok Bond-Kin](https://web.arc
 
 Maynard tried to keep up with [Mer-Ek Nightblade](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mer-Ek+Nightblade), but [Dragonscale Boon](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonscale+Boon) gave Sim’s [Ainok Bond-Kin](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ainok+Bond-Kin) First Strike and enough power to overtake Maynard’s four drop.
 
-![](http://media.wizards.com/2015/events/gpmex15/sf-sim.jpg)
+![](https://i.ormos.uk/11/48/1148a953d5840f7b8051a4482054cf233663b4599f52fa6390c927efaa64d0fb.jpg)
 
 Maynard looked to be getting back into the game when Daghatar, the Adamant came down, but Sim’s [Alabaster Kirin](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alabaster+Kirin), now suited up with [Temur Runemark](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Runemark), was attacking in the air. Maynard couldn’t find an answer in time and they were on to a third game.
 

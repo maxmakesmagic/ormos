@@ -89,7 +89,7 @@ render_recovery: []
 ---
 They came in ships like nothing the villagers of Sevalgr had seen before. Long and trim, inscribed with tales of glorious battle and cunning victory, gliding over the waves like the drakes and serpents carved into their prows. They were nothing like the meager fishing boats, which provided the sole source of food for the village now that they could no longer go into the forest.
 
-![Mistgate Pathway](https://media.wizards.com/2020/images/daily/cardart_KHM_Mistgate-Pathway.jpg)
+![Mistgate Pathway](https://i.ormos.uk/bf/74/bf74cd9e048e75736d5e126db7c5dd49794b1d693e16a32166649a156deefb77.jpg)
 
 Mistgate Pathway | Art by: [Yeong-Hao Han](https://web.archive.org/web/20210108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Yeong-Hao%20Han%22%5D)
 
@@ -129,7 +129,7 @@ The villagers had seen her, of course. That woman in strange garb, loitering by 
 
 * * *
 
-![Inga Rune-Eyes](https://media.wizards.com/2020/images/daily/cardart_KHM_Inga-Rune-Eyes.jpg)
+![Inga Rune-Eyes](https://i.ormos.uk/06/af/06afcadac31f68cb057d446c38ba2858f276fc6eba9200b086dacfd317e61e27.jpg)
 
 Inga Rune-Eyes | Art by: [Bram Sels](https://web.archive.org/web/20210108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Bram%20Sels%22%5D)
 
@@ -177,7 +177,7 @@ It landed on his arm, then hopped to his shoulder, where it seemed to lean close
 
 * * *
 
-![Kaya the Inexorable](https://media.wizards.com/2020/images/daily/cardart_KHM_Kaya-Inexorable.jpg)
+![Kaya the Inexorable](https://i.ormos.uk/76/b4/76b45cfb83d2213ff8fb086749a21f938c205a9e502d1269da817397b9dd3238.jpg)
 
 Kaya the Inexorable | Art by: [Tyler Jacobson](https://web.archive.org/web/20210108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Tyler%20Jacobson%22%5D)
 
@@ -261,7 +261,7 @@ Then she was tumbling back onto the cave floor, a few feet to the monster's left
 
 It was only then that she noticed the pavonine, shifting radiance that now filled the cave. She looked back at the Omenseekers and saw Asi.
 
-![Alrund, God of the Cosmos](https://media.wizards.com/2020/images/daily/cardart_KHM_Alrund-Cosmos.jpg)
+![Alrund, God of the Cosmos](https://i.ormos.uk/95/9d/959ded5b88d1a969cf4145f261ee4dd66d097d1f4d00752bd8cb47d97eaeb08a.jpg)
 
 Alrund, God of the Cosmos | Art by: [Kieran Yanner](https://web.archive.org/web/20210108000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Kieran%20Yanner%22%5D)
 

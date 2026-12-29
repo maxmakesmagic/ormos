@@ -65,11 +65,11 @@ Psst, hey, want to see something cool? I mean, really cool? And also adorably ti
 
 Check this out:
 
-![](http://media.wizards.com/2015/images/daily/MTG_GamePices.jpg)
+![](https://i.ormos.uk/fd/80/fd80f460317d1b9c359e9c507b75624584793c80b3600fc0e0c9500a2122dd83.jpg)
 
 Some of you may know what we're getting at already. Some of you may have even been among the lucky few to see early versions of, well, of this:
 
-![](http://media.wizards.com/2015/images/daily/Arena_PW_logo.png)
+![](https://i.ormos.uk/b6/ec/b6ecc640502b969f967ecbf10c58706da7e4d7cb7e8014bdaa8a1fcc2d1528ef.png)
 
 *Magic: The Gathering Arena of the Planeswalkers* is the *Magic: The Gathering* strategy board game we told you about [way back when](/en/articles/feature/2014/10-16-announcing-the-magic-the-gathering-strategy-board-game). It's a game where you play as one of Gideon, Jace, Liliana, Chandra, or Nissa, summoning armies and casting game-changing spells to outmaneuver your opponents. The goal is to be the last Planeswalker standing.
 
@@ -77,4 +77,4 @@ Created for two to five players, *Magic: The Gathering Arena of the Planeswalker
 
 *Magic: The Gathering Arena of the Planeswalkers* is scheduled for release in Summer 2015, and we'll be sure to keep you updated as we get closer to the release.
 
-![](http://media.wizards.com/2015/images/daily/MTG_BoardGame.png)
+![](https://i.ormos.uk/f8/35/f8351fb72fabbf3ae720cfbe66f6b13c207734741aea654006ed77015a8a99b1.png)

@@ -65,7 +65,7 @@ render_recovery:
 
 With the green-white take on the [Mastery of the Unseen](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen) archetype leading to lengthy, drown-out slogs thanks to the deck's ample life gain—and mirror matches ending in inconclusive Game 1 draws—Wescoe had turned to an Abzan build to give himself an edge. What are black's main attractions? “Thoughtseize helps a lot in the control match-up and [Siege Rhino](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) provides the four-mana threat I was looking for,” he said.
 
-![](http://media.wizards.com/2015/events/gpmia15/miamifeature1.jpg)  
+![](https://i.ormos.uk/39/4d/394d326ddac59172d07f658e2b54fa077aa73fd5bfe3b9c562f2fcfdadb7a758.jpg)\
 *In a recurring activity throughout Day 1, Wescoe adds to his life total courtesy of [Mastery of the Unseen](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen).*
 
 Adding Swamps to his deck also provided Wescoe a more flexible sideboard, with the removal spells [Murderous Cut](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut) and [Utter End](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Utter+End) often coming in for Games 2 and 3 to answer problematic creatures and assorted permanents (such as opposing copies of [Mastery of the Unseen](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen)).
@@ -80,7 +80,7 @@ After Jones laid [Sarkhan, the Dragonspeaker](https://web.archive.org/web/201503
 
 In the second game, the *Fate Reforged* enchantment showed what it was capable of for Wescoe. As each of his four copies hit the board at one point over the course of a long Game 2. The first met a Glare of Hersey from Jones. But the second copy stuck and was soon joined by the third and then the fourth, padding Wescoe's life total and providing a seemingly unending stream of colorless 2/2s.
 
-![](http://media.wizards.com/2015/events/gpmia15/miamifeature2.jpg)  
+![](https://i.ormos.uk/fb/30/fb30c71ddd3f08d18a38e6e8018fa483d2dd140bdfd3de6475ede4d2afdf023a.jpg)\
 *An army of manifest tokens for Wescoe face off against Elspeth Sun's Champion for Jones.*
 
 Those manifest tokens had their work cut out for them, however, as Jones was able to resolve [Elspeth, Sun's Champion](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion) on his sixth turn, a card which is ordinarily more than capable of holding off a ground assault, through the Planeswalker's ability to spit out three Soldiers a turn.

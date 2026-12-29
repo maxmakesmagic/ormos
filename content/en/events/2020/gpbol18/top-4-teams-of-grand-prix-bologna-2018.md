@@ -56,7 +56,7 @@ After fourteen rounds of *Dominaria* Team Sealed Deck play, with a total of 1,42
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbol18/t4a.jpg)  
+![](https://i.ormos.uk/ec/59/ec5992c21b91d3db2992f9847f81ec978b6cacf07a9ae6f5dc9ca4af8e3f174e.jpg)\
 *Joonas Eloranta, Jori Hukka, Matti Kuisma (left to right)*
 
 **Name:** Joonas Eloranta
@@ -137,7 +137,7 @@ Black-red, [Memorial to Folly](https://web.archive.org/web/20180429000000/https:
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbol18/t4b.jpg)  
+![](https://i.ormos.uk/da/84/da84db0a47d94edd9e61fb0c48511fecd61b637143c637fb1c13e5074b879cac.jpg)\
 *Antonio Pinto, Davide Miani, Usama Sajjad (left to right)*
 
 **Name:** Antonio Pinto
@@ -218,7 +218,7 @@ Tap five lands, play [Siege-Gang Commander](https://web.archive.org/web/20180429
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbol18/t4c.jpg)  
+![](https://i.ormos.uk/d7/47/d7475d3f3e534a596da8de4bb5e20cb18ce5022b6d37b453353ee0bb52724b07.jpg)\
 *Matthew Foulkes, Fabrizio Anteri, Peter Ward (left to right)*
 
 **Name:** Matthew Foulkes
@@ -299,7 +299,7 @@ Every time I was looking over, Matt was blowing up people's lands with [Haphazar
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbol18/t4d.jpg)  
+![](https://i.ormos.uk/13/a7/13a7791da4423e83418367e886118125a07d475b1dc1e7a69316b4eaf28eedca.jpg)\
 *Andrej Rutar, Robin Dolar, Davor Detecnik (left to right)*
 
 **Name:** Andrej Rutar

@@ -103,7 +103,7 @@ Here's why it's good news.
 
 About a month ago, our trusty sticker printer, named Tordeck, started having a bit of an existential crisis. It wasn't sure whether it wanted to be a printer or a petulant diva, so it started getting very picky about the way paper was presented to it. First it started rejecting paper from the second tray as being beneath it, and quickly the third tray followed. We developed a series of notes about the behavior that Tordeck appreciated—namely having paper in the first tray (the bypass tray), and only face-up paper would do. Soon, even this was not enough to appease Tordeck, and we had to press "OK" between each printed page.
 
-![Andrew Brown (left) and Dan Burdick struggle to contain their rage as Tordeck (center) willfully ignores them.](http://media.wizards.com/2017/images/daily/PD20170818_01.jpg)
+![Andrew Brown (left) and Dan Burdick struggle to contain their rage as Tordeck (center) willfully ignores them.](https://i.ormos.uk/98/49/9849a64d62a7c94d71253080e1cff84822cabdd9af5d8eeed686953c3f3dd48f.jpg)
 
 *Andrew Brown (left) and Dan Burdick struggle to contain their rage as Tordeck (center) willfully ignores them.*
 
@@ -118,6 +118,6 @@ Once we got a new printer, there was a great search for a new name. We eventuall
 *   Serum Printer
 *   Boomshakalaka
 
-![Andrew Brown celebrates the arrival of Lorthos and the promise of stress-free playtest printing.](http://media.wizards.com/2017/images/daily/PD20170818_02.jpg)
+![Andrew Brown celebrates the arrival of Lorthos and the promise of stress-free playtest printing.](https://i.ormos.uk/d9/c8/d9c840097d29702b136afde1362c2b1f5e2db2365aee002dcd2117f6750348ac.jpg)
 
 *Andrew Brown celebrates the arrival of Lorthos and the promise of stress-free playtest printing.*

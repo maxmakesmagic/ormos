@@ -227,9 +227,9 @@ In both *Ravnica* and *Return to Ravnica* blocks, there was a ten-card multicolo
 
 **Watermarks**
 
-![](https://media.wizards.com/2018/images/daily/kyoKXWJ4HT.png)![](https://media.wizards.com/2018/images/daily/WZu1WgzNvf.png)![](https://media.wizards.com/2018/images/daily/yhXiE4tfyX.png)
+![](https://i.ormos.uk/f1/2f/f12f9d4266fdb051cea237e93b85ecf0d31401d56d6c1c49d9d202e854d102c1.png)![](https://i.ormos.uk/d1/ad/d1ad90979ef360f120d91db85ce8d84d1d63eefb3c203e386dcff6a64b09adab.png)![](https://i.ormos.uk/d0/84/d0842652035d0d80c8673cea48e0cf7431fb6889a7312f4dc9c9d703967d278a.png)
 
-![](https://media.wizards.com/2018/images/daily/CLOjkEoqvG.png)![](https://media.wizards.com/2018/images/daily/eUNmP8vxnF.png)
+![](https://i.ormos.uk/e2/b6/e2b6a9bfd687bdd389a6016ad6227b4c4e2204c3af145c76d77c3c1af5eef55f.png)![](https://i.ormos.uk/b1/70/b1700c6ff6a71b0c92e55e980d9a202babfb40c8ef3e283d5abb7ad92eb9d3ae.png)
 
 Another old component coming back are guild watermarks. Guild watermarks show up on any card with either both colors of the guild, the guild mechanic, or that requires both colors to optimize the card. (*Guilds of Ravnica* and *Ravnica Allegiance* don't have any cards with off-color activations.)
 

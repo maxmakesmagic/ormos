@@ -75,7 +75,7 @@ I hope that anyone with the desire to play in a Grand Prix gets the opportunity 
 
 Attending a Grand Prix has the potential to be a truly excellent experience. However, big tournaments can be hectic, stressful, and emotionally charged. In this two-part series, I'd like to give you what advice I can to help bring out the best aspects of playing in tournaments, and avoid anything that might make your experience less than perfect.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Distress.jpg)
+![](https://i.ormos.uk/1d/c0/1dc089fb1fc6707e575c3e9a006b97eb2ee462fb6a967e850ee0befdc3438bb4.jpg)
 
 [Distress](https://web.archive.org/web/20150518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=236908) | Art by [Michael C. Hayes](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Michael%20C.%20Hayes%22%5d)
 
@@ -95,7 +95,7 @@ Moreover, there are two specific risks to setting a hard-line goal for yourself.
 
 The most helpful goals are the ones that you can work on regardless of how you're doing in the tournament. For example, "My goal is not to get distracted when I'm playing." Or, "My goal is to be very careful with my mulligan decisions." Or, "My goal is to forget as few of my triggers as possible."
 
-![](http://media.wizards.com/2015/images/daily/cardart_IroasGodofVictory.jpg)
+![](https://i.ormos.uk/7e/e2/7ee28f76dbc08e033e0ca460296682ff6233b954eeb646dfd0d6d0217a0ff639.jpg)
 
 [Iroas, God of Victory](https://web.archive.org/web/20150518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iroas%2C+God+of+Victory) | Art by [Slawomir Maniak](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Slawomir+Maniak%22%5D)
 
@@ -126,7 +126,7 @@ Equally important is being in a positive and focused state of mind. I've already
 
 Anything you can do on Friday night that will make Saturday morning less hectic is a good idea. Double check that you're registered for the event. If it's Constructed, have your deck built and your bag packed. If you're coordinating travel with friends, make sure everyone is on the same page. You already have enough on your plate playing the tournament, you don't need extra stress like rushing to find a card you need or waiting on a friend who thought the tournament started an hour later than it did.
 
-![](http://media.wizards.com/2015/images/daily/cardart_VictorysHerald.jpg)
+![](https://i.ormos.uk/4f/fa/4ffa9ba6ea4579b3f4f0c41d5cacbe53f7f1c33953e9def0f0719d50a7c44716.jpg)
 
 [Victory's Herald](https://web.archive.org/web/20150518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Victory%27s+Herald) | Art by [rk post](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22rk+post%22%5D)
 
@@ -150,7 +150,7 @@ Announce everything clearly. If you're unsure exactly what your opponent is doin
 
 I'd like to put an extra emphasis on the fact that you and your opponent should always be crystal clear on both players' life totals. Keep track of both life totals with pen and paper. Verbally confirm any time there's a change in someone's life total. If you see that your opponent has an incorrect life total written down, you are required, by the rules, to clear up any confusion. The last thing you want is to make a decision thinking that you're at 8 life when you're really at 6 life. Worse yet, you don't want a life total discrepancy to go by for a few turns—until it might be too late to correct it.
 
-![](http://media.wizards.com/2015/images/daily/cardart_LensofClarity.jpg)
+![](https://i.ormos.uk/58/d3/58d39f07a1638408f0ae3811877b63c35026ddfd564a1f48a067ac1a02818b1f.jpg)
 
 [Lens of Clarity](https://web.archive.org/web/20150518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lens+of+Clarity) | Art by [Raymond Swanland](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22raymond+swanland%22%5D)
 

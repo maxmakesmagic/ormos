@@ -91,7 +91,7 @@ And that's a pretty nice spot for you to be.
 
 Once you're able to flip Journey to Eternity into Atzal, Cave of Eternity, you're sitting pretty. The power to recur creatures from your graveyard cannot be overstated. As soon as you've amassed an army that can never really die, what can your opponent do? Not to mention, it also ramps your mana!
 
-![](https://media.wizards.com/2017/images/daily/jkyGSp5AJC.jpg)
+![](https://i.ormos.uk/f9/fa/f9fa8b995f074f0269ca77678d9af5f6cf99a40023307f7203de6996d7da02db.jpg)
 
 It's important to note that because this card lends itself to a long game and cumulative advantage, you should build your deck around it appropriately. That means making sure you play creatures and spells that allow you to survive long enough to be able to flip this card. You're not looking to swing in for massive amounts of damage turn after turn. You're also not looking to counter spells from your opponent or play big Walls. You're looking to play solid creatures on curve and be able to deal with anything problematic that hits the battlefield opposite you.
 

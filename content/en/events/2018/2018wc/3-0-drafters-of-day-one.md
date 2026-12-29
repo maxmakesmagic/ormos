@@ -56,7 +56,7 @@ The first three rounds of Limited at the World Championship are in the books! An
 
 # Grzegorz Kowalski
 
-![](http://media.wizards.com/2018/events/2018wc/2018wc-30-kowalski.jpg)
+![](https://i.ormos.uk/1b/07/1b07b5b20c4b010bbcd69d86a877c931e8618dae82f70ac4435d10bd459c4bb5.jpg)
 
 Grzegorz Kowalski has had a great season this year, which is quite something considering last year he was captaining the finals-finishing Polish World *Magic* Cup team. He's Platinum this year for the first time, and earned his first trophy, taking down Grand Prix Lyon; he now has seven Grand Prix Top 8s to his name.
 
@@ -80,7 +80,7 @@ But once he knocked the rust off, Kowalski reveled in the depth he loved—and h
 
 # Mike Sigrist
 
-![](http://media.wizards.com/2018/events/2018wc/2018wc-30-2.jpg)
+![](https://i.ormos.uk/4d/d1/4dd17e4d77d9017cf9c75f389995afb4330a8bb82c3307c39d55dcbbd292d8be.jpg)
 
 But though Kowalski loved the options in *Dominaria* Limited, the second 3-0 drafter, Mike Sigrist, was a little more skeptical of that openness. The 2014–15 Player of the Year (who got his third Pro Tour Top 8 at Pro Tour *Ixalan*) loves the format, but doesn't want to overstate the commonly used word "depth."
 
@@ -96,7 +96,7 @@ This isn't Sigrist's first rodeo at Worlds, but this time his method has changed
 
 # Ben Stark
 
-![](http://media.wizards.com/2018/events/2018wc/2018wc-30-1.jpg)
+![](https://i.ormos.uk/e0/0e/e00eb94934d7f12820172ab11387bc3cc50298a4e4e08b74662b9ae26ab8752a.jpg)
 
 But being "the best" is a concept that's a bit foreign to Pro Tour Hall of Famer Ben Stark, the last 3-0 drafter. It's almost a privilege for him to feel that way, as he is certainly one of the best—Pro Tour Paris winner, multi-time Grand Prix Champion, more Pro Tours played than anyone else here, and, you know, that whole Hall of Fame thing. But he's got a valid point.
 

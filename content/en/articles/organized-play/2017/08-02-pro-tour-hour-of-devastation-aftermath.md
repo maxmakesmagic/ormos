@@ -78,7 +78,7 @@ The Top 8 competitors at each Game Day get to up their full-art action with a co
 
 And finally, the winner of each Game Day can lay claim to the title of champi—er, Mastermind!
 
-![](http://media.wizards.com/2017/images/daily/qgxCUm9cYE.png)
+![](https://i.ormos.uk/61/84/61840545715ea8573d36cbe1a5ecccd676d113cdc5fe46cddc8e4745d92c158d.png)
 
 In case you're looking for a little inspiration for this weekend's Game Day, there were plenty of masterminds at last weekend's Pro Tour. We've got their decklists for you to look through.
 

@@ -66,7 +66,7 @@ Let's take a look at some of the top archetypes in the format, along with some a
 
 For instance, the Red-Green Landfall decks are easier to build, since it relies so heavily on its signature low drops such as [Snapping Gnarlid](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapping+Gnarlid), [Makindi Sliderunner](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Makindi+Sliderunner) and [Valakut Predator](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut+Predator). In addition, you're almost guaranteed to get a combat trick or two, cards that you want a couple of, but never too many anyway.
 
-![](http://media.wizards.com/2015/events/gpbej15/RedGreenLandfall.jpg)
+![](https://i.ormos.uk/8c/7e/8c7e74fb5a5db9219d50028b04d7694fccdd32c3da6770e4be1bbda3968b8ae9.jpg)
 
 The chance of opening [Evolving Wilds](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds) has also increased, but team members will need to decide how to best allocate this precious resource. Most players opt to give it to the Landfall deck for that extra kick.
 
@@ -74,7 +74,7 @@ The chance of opening [Evolving Wilds](https://web.archive.org/web/2015102400000
 
 The Blue-Black Ingest decks also value specific commons greatly. While [Culling Drone](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Culling+Drone) might do the trick in regular Limited formats, you cannot count it to break through your opponent's defenses . In times like this, you need specific commons for the job, in particular [Sludge Crawler](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sludge+Crawler), [Mist Intruder](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mist+Intruder) and [Benthic Infiltrator](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Benthic+Infiltrator), three of the most reliable ways to quickly exile a card for processing.
 
-![](http://media.wizards.com/2015/events/gpbej15/BlueBlackDevoid.jpg)
+![](https://i.ormos.uk/de/c5/dec50f5621eb5215727187ba57d8f9f6b8b96b36d4a9a759bfb12c6aa16d9073.jpg)
 
 Once that little problem is out of the way, it's time for the [Murk Strider](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murk+Strider)s, [Ulamog Nullifier](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog+Nullifier)s and [Ruin Processor](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruin+Processor)s to come out to play. Coupled with a light touch of removal, bounce and countermagic, the Blue-Black Devoid deck is one of the most obvious and most powerful strategies that most teams will be happy to adopt.
 
@@ -106,7 +106,7 @@ Another way to full extract value from the entire card pool is to build a deck t
 
 Coincidentally, many of these "ramp" cards such as [Natural Connection](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Natural+Connection) and [Lifespring Druid](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifespring+Druid) also provide the ability to splash a third (or fourth color), perfect for stuffing in Converge cards and off-color bombs into your forty.
 
-![](http://media.wizards.com/2015/events/gpbej15/EldraziRamp.jpg)
+![](https://i.ormos.uk/a3/e6/a3e693d307f0192a18c21baa61a1bb27d83581c1385641e0de08006dc239da49.jpg)
 
 For example, the Black-Green Eldrazi deck would be happy to include a single Island to splash [Sire of Stagnation](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sire+of+Stagnation), rather than keeping a powerful mythic relegated to the sidelines. Some other gold cards such as [Roil Spout](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roil+Spout), [Skyrider Elf](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyrider+Elf) and "not-quite-gold" [Radiant Flames](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radiant+Flames) are also best in the Green deck who can afford the manafixing.
 
@@ -116,6 +116,6 @@ The chance of assembling the Allies deck has also improved, since the archetype 
 
 If anything, the Ally deck is the biggest victim of Sealed Deck, since a lot of the archetypes irreplaceable and gamebreaking cards are in the uncommon and rare spot.
 
-![](http://media.wizards.com/2015/events/gpbej15/Allies.jpg)
+![](https://i.ormos.uk/19/28/1928d8eb95eaecc911d05170e37bb7776781dc7e9584ae219b64a6798a20544e.jpg)
 
 Aside from [Kalastria Healer](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalastria+Healer), the other common Allies are not particularly exciting in multiples. To make matters worse, a lot of the game-swinging Allies are in the uncommon and rare slot, including [Lantern Scout](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lantern+Scout), [Veteran Warleader](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Warleader), [Hero of Goma Fada](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Goma+Fada), [Tajuru Warcaller](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tajuru+Warcaller) and [Resolute Blademaster](https://web.archive.org/web/20151024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Resolute+Blademaster).

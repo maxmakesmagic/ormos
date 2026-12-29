@@ -81,7 +81,7 @@ render_recovery:
 
 ## Preorder *The Lord of the Rings: Tales of Middle-earth* Now!
 
-![The Lord of the Rings: Tales of Middle-earth logo and splash](https://media.wizards.com/2023/images/daily/zUmzIA6JI3A3.jpg) 
+![The Lord of the Rings: Tales of Middle-earth logo and splash](https://i.ormos.uk/6a/e9/6ae93694008509516d8903cada844d070913d552268aeb72551d91ffacd90fd0.jpg)
 
 Join the Fellowship—choose a bundle for your epic adventure there and back again!
 
@@ -89,13 +89,13 @@ Join the Fellowship—choose a bundle for your epic adventure there and back aga
 
 $49.99/€53.99
 
-![Aragorn Pack Bundle](https://media.wizards.com/2023/images/daily/pr7s4rijlcri.png) 
+![Aragorn Pack Bundle](https://i.ormos.uk/aa/60/aa608f9b033864366813ab1a6cfa53f0866c2ac89518cd110ba49a91405e3bb8.png)
 
 ***Available at purchase**:* 
 
 *   Aragorn, the Uniter sleeve
 
-![Aragorn, the Uniter sleeve in MTG Arena](https://media.wizards.com/2023/images/daily/sleeve_aragorn_6ug2kuwubana.png)
+![Aragorn, the Uniter sleeve in MTG Arena](https://i.ormos.uk/91/51/91513e3a7aa36898c4036a3ac4c4492affabe928c11535ba1ef60f9797bb3a7b.png)
 
 ***Available at release (June 20)**:* 
 
@@ -110,13 +110,13 @@ $49.99/€53.99
 
 $14.99/€16.49
 
-![Gandalf Pass Bundle](https://media.wizards.com/2023/images/daily/bredri6hape5.png) 
+![Gandalf Pass Bundle](https://i.ormos.uk/43/a5/43a506e02aa674b09b3eb77a0168f26d2241ee8f473ee9744b25b8bd20c24466.png)
 
 ***Available at purchase**:* 
 
 *   Gandalf the White sleeve
 
-![Gandalf the White sleeve in MTG Arena](https://media.wizards.com/2023/images/daily/sleeve_gandalf_5hos3r0jaceb.png) 
+![Gandalf the White sleeve in MTG Arena](https://i.ormos.uk/4b/40/4b40cb4dcf373953c8f6434e0fe3ec0dc63b88cd3c4ed5dfdc69fc03b16252f0.png)
 
 ***Available at release (June 20)**:* 
 
@@ -130,26 +130,26 @@ $14.99/€16.49
 
 3,000 Gems/15,000 Gold
 
-![The One Ring Bundle](https://media.wizards.com/2023/images/daily/pibr4foteyis.png) 
+![The One Ring Bundle](https://i.ormos.uk/33/f8/33f823060aad6334a6087abc9fb1f3c85434ad383e46d5295c1d0d5858e4bd43.png)
 
 ***Available at purchase**:* 
 
 *   The One Ring pet
 *   Sauron, the Lidless Eye sleeve
 
-![Sauron, the Lidless Eye sleeve in MTG Arena](https://media.wizards.com/2023/images/daily/sleeve_sauron_phosplphupr4.png) 
+![Sauron, the Lidless Eye sleeve in MTG Arena](https://i.ormos.uk/07/59/07597521830cbc26d4d1ace38989ff07a80eab852d3784368659ae5425a9cbbc.png)
 
 ## Play Bundle
 
 $24.99/€26.99
 
-![Play Bundle](https://media.wizards.com/2023/images/daily/trecapre0etu.png) 
+![Play Bundle](https://i.ormos.uk/60/7f/607f22f80368978d2f78cfc608ddf377d01847b73294d67501f07b89f46bc471.png)
 
 ***Available at purchase**:* 
 
 *   Burst Lightning sleeve
 
-![Burst Lightning sleeve in MTG Arena](https://media.wizards.com/2023/images/daily/sleeve_burst_lightning_ganiwrivo4re.png)
+![Burst Lightning sleeve in MTG Arena](https://i.ormos.uk/31/bc/31bc37725ce0a7a770fd6e413deb1f27160521f4c4c33b42e81e4267f484d8ce.png)
 
 ***Available at release (June 20)**:* 
 
@@ -173,7 +173,7 @@ If you're a streamer or creator interested in Early Access, we may have room for
 
 ## Best-of-Three Qualifier Play-In Friday, June 9
 
-[![Qualifier Play-In logo on a blue mist background](https://media.wizards.com/2023/images/daily/play-in_bo3_6-9-2023.jpg)](https://www.magic.gg/events/qualifier-play-in) 
+[![Qualifier Play-In logo on a blue mist background](https://i.ormos.uk/65/3d/653da5e982430bb6d4cf645e4f098f50a2e8b7a5646d9e41bb076406ecf23d9d.jpg)](https://www.magic.gg/events/qualifier-play-in)
 
 The Arena Championship 3 wrapped recently with Benjamin Broadstone claiming the top winner's spot. Maybe you'll be the next champion? Get a kickstart on your own climb to the top and an invitation to Arena Championship with the Best-of-Three Qualifier Play-In and then the Qualifier Weekend events.
 
@@ -181,7 +181,7 @@ Beginning Friday, June 9, at 6 a.m. PT (13:00 UTC), take your Traditional Histor
 
 ## Qualifier Weekend Saturday & Sunday, June 10–11
 
-![Qualifier Play-In logo on a blue mist background](https://media.wizards.com/2022/images/daily/logo_qualifier_weekend_blue_850.png) 
+![Qualifier Play-In logo on a blue mist background](https://i.ormos.uk/aa/e8/aae8940636cc78a6fdc354d2a1b2c60e149ee434dc2faafc057ac352c1511da4.png)
 
 The main event kicks off at 6 a.m. PT (13:00 UTC) on Saturday, June 10! [The June Qualifier Weekend event](https://magic.gg/events/qualifier-weekend) is two days of Traditional Historic competition culminating in a chance to score an invitation to Arena Championship 4!
 
@@ -197,7 +197,7 @@ The main event kicks off at 6 a.m. PT (13:00 UTC) on Saturday, June 10! [The Jun
 
 ## The Week That Was: Broadstone's Breakthrough
 
-[![Benjamin Broadstone, Winner Arena Championship 3](https://media.wizards.com/2023/images/daily/1920x1080_AC3_Ben_Broadstone_Winner_Graphic.png)](https://www.magic.gg/events/arena-championship-3) 
+[![Benjamin Broadstone, Winner Arena Championship 3](https://i.ormos.uk/9d/ea/9dea252df97636a7adb4b91ec2d8dc6ef0b365494edfd439e950e12b16ab06d6.png)](https://www.magic.gg/events/arena-championship-3)
 
 Ben Broadstone faced fierce competition from some of the world's top *Magic* players in the Arena Championship 3, held May 27–28, to emerge as the champion. [Corbin Hosler talked with Ben about his journey](https://magic.gg/news/the-week-that-was-broadstones-breakthrough) to the top of competitive digital play and what he was up against during those two days in May.
 
@@ -269,11 +269,11 @@ The June 2023 Ranked Season begins May 31 at 12:05 p.m. PT and ends on June 30 a
 *   Diamond Reward: 4 *March of the Machine* packs + 1,000 gold + Council's Deliberation + Orcish Bowmasters card style
 *   Mythic Reward: 5 *March of the Machine* packs + 1,000 gold + Council's Deliberation + Orcish Bowmasters card style
 
-![Council's Deliberation card style](https://media.wizards.com/2023/images/daily/cardstyle_councils_deliberation.png) 
+![Council's Deliberation card style](https://i.ormos.uk/e0/15/e015b5f6645b8a043e1f2fe9a9a7e3a21e1946e7c03903a5ce67aadcec01f074.png)
 
  
 
-![Orcish Bowmasters card style](https://media.wizards.com/2023/images/daily/cardstyle_orcish_bowmasters.png) 
+![Orcish Bowmasters card style](https://i.ormos.uk/1a/f0/1af0042daaa7eb1a5cbec071a74f339ffaa03bc60c87f1b6ba1e7481570cc0c2.png)
 
 * * *
 

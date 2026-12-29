@@ -65,7 +65,7 @@ There were plenty of great moments, decks, players, cards, and stories over the 
 
 Going into the event, many people expected the metagame to be dominated by Mardu variants and Four-color Saheeli. That prediction largely came true, although in contrast to last weekend's Grand Prix events (which were won by Four-color Saheeli) the best-performing archetype in Shizuoka was Mardu.
 
-![](http://media.wizards.com/2017/events/gpshi17/m_GPShizuoka2017_Moment-5_Metagame.jpg)
+![](https://i.ormos.uk/9a/92/9a92a298061a9916dd547f076851cced165e5f52dcb80d0acda2f6526af127c1.jpg)
 
 Even control masters like No. 2 Shota Yasooka chose the deck, and it put six players in the Top 8, including eventual winner Ryohei Kirino. A possible reason for Mardu's dominance this weekend might be that after many weeks of evolution, the perfect version may have been found.
 
@@ -399,12 +399,12 @@ Matsuda's deck is a fun, yet competitive option for people who enjoy having acce
 
 **3\. Grand Prix Shizuoka was a three-day celebration of the game**
 
-![](http://media.wizards.com/2017/events/gpshi17/m_GPShizuoka2017_Moment-3_Full-venue-from-above.jpg)
+![](https://i.ormos.uk/04/8d/048d7851dc6c86ad76cd4f6d52c3d4b24aa5557ddee28156f19872c685b3b249.jpg)
 
 Over 2,700 players entered the main event, but the Grand Prix offered much more than that. As always, there were side events in all kinds of formats, artists who were happy to sign your cards, dealer booths to complete your deck, and much more.
 
-![](http://media.wizards.com/2017/events/gpshi17/m_gpshizuoka2017_Moment3_a.jpg)![](http://media.wizards.com/2017/events/gpshi17/m_gpshizuoka2017_Moment3_b.jpg)  
-![](http://media.wizards.com/2017/events/gpshi17/m_gpshizuoka2017_Moment3_c.jpg)![](http://media.wizards.com/2017/events/gpshi17/m_gpshizuoka2017_Moment3_d.jpg)
+![](https://i.ormos.uk/3d/70/3d7045227c3b86a9db68ef43d72cae73f28626802e85492e97d81082727f4506.jpg)![](https://i.ormos.uk/f1/ad/f1add9cb42fab152774afc316417b4d02820b3ae9cf2d265a127a4e47e7d6d28.jpg)\
+![](https://i.ormos.uk/07/59/075957d003fd5965e53eca9542ad84610c602f5441e1e4ca5635732cb37f4f11.jpg)![](https://i.ormos.uk/4f/e6/4fe6d7fdfbab59b5b878844471e98bc5969989df92309a5bf35345f6f7928b4c.jpg)
 
 It's essentially one big three-day Magic festival, and you don't have to be a hyper-competitive player to enjoy it. There was something for every type of player, also in the school-themed events that Big Magic (the Grand Prix organizer) offered on a big classroom stage.
 
@@ -444,13 +444,13 @@ Indeed, I saw a lot of happy faces all weekend, as attending a Grand Prix is alw
 
 A lot of great games and awesome plays occurred over the weekend. It's hard to pick highlights, but I have two.
 
-![](http://media.wizards.com/2017/events/gpshi17/m_Ishkanah.jpeg)![](http://media.wizards.com/2017/events/gpshi17/m_player1_3.jpg)
+![](http://media.wizards.com/2017/events/gpshi17/m_Ishkanah.jpeg)![](https://i.ormos.uk/d5/c1/d5c1c173078baf6baa1541758d77a598d60fef599283b1fb0f3e6465fe710cf8.jpg)
 
 First, Australia's Justin Robb, who played Ben Friedman's Delirium Saheeli deck, found a creative way to victory in Round 11: blink Ishkanah twice, then activate for 10 life loss!
 
 He had to jump through some hoops to achieve it—such as finding his singleton Ishkanah in the first place, ultimating [Nahiri, the Harbinger](https://web.archive.org/web/20170319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nahiri%2C+the+Harbinger) for [Felidar Guardian](https://web.archive.org/web/20170319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Felidar+Guardian) to get another blink, and having [Servant of the Conduit](https://web.archive.org/web/20170319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Servant+of+the+Conduit) for black mana—but it clearly showed that the deck can win without the Copy Cat combo.
 
-![](http://media.wizards.com/2017/events/gpshi17/m_Distended%20Mindbender.jpeg)![](http://media.wizards.com/2017/events/gpshi17/m_player2_3.jpg)
+![](http://media.wizards.com/2017/events/gpshi17/m_Distended%20Mindbender.jpeg)![](https://i.ormos.uk/15/97/1597e888da97c6658ab8c434e6440da623e00930adb27cc7967b8d75b5862d1a.jpg)
 
 The other highlight was selected by NicoNico commentator Tomohiro Kaji. He told me that in Round 9, Takehiro Fujimoto emerged [Distended Mindbender](https://web.archive.org/web/20170319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distended+Mindbender) by sacrificing…Skysovereign, Consul Flagship. That has got to be one of the weirdest sacrifices ever. I'm not even sure how it's supposed to work—the consulate offers a flying ship, and suddenly an Eldrazi appears from the Blind Eternities?
 
@@ -462,7 +462,7 @@ Either way, Fujimoto used the cast trigger to take a [Felidar Guardian](https://
 
 When Ryohei Kirino entered the venue earlier on Saturday morning, this is what he saw.
 
-![](http://media.wizards.com/2017/events/gpshi17/m_GPShizuoka2017_Moment-1_Entrance.jpg)
+![](https://i.ormos.uk/cd/4d/cd4db4807d24ed61df984e1d29c2f05dd3ad90f0c77235c4365fe4f64b70a5c3.jpg)
 
 The 27-year-old from Okayama, Japan had only picked up the game last year with the release of Eldritch Moon. Immediately fascinated by this game, he began to visit local game stores and won a Grand Prix Trial in less than half a year. This weekend marked the very first Grand Prix he ever played.
 
@@ -476,6 +476,6 @@ Equipped with the right deck, he finished Day 1 with a 9-0 record and acclimatiz
 
 Eventually, after two days of competition, the trophy that Kirino saw on Saturday morning belonged to him. "I cannot believe it," he said. "Everything I saw, everything I experienced this weekend was fresh. I'm very fortunate to have such a great Grand Prix debut."
 
-![](http://media.wizards.com/2017/events/gpshi17/m_GPShizuoka2017_Moment-1_Kirino.jpg)
+![](https://i.ormos.uk/68/75/687517847625a91c47dd0faca9d5e2a2402b490c4b4e3d5a05fea7f04ad9631b.jpg)
 
 Surely, all the events of today will be in Kirino's memory forever. It's the kind of Cinderella story that keeps us all dreaming. Congratulations again to Ryohei Kirino, your Grand Prix Shizuoka 2017 champion!

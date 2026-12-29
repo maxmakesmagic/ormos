@@ -56,7 +56,7 @@ Team tournaments have to power to bring people together. It doesn't matter if it
 
 Known as "Chief" by many, the soft-spoken Japanese player was one of Japan's star players in the late 2000s, making the Top 4 of Pro Tour Charleston and the Top 8 of Pro Tour Yokohama before going on to crown his achievements with a Pro Tour win in Honolulu in 2009.
 
-![](http://media.wizards.com/2016/events/gpkyo16/mitamurahonolulu.jpg)  
+![](https://i.ormos.uk/97/5d/975dbc1f9c4e19cd74267baa5543c61d07dda4cf50a61692076998d3076daaf0.jpg)\
 *Kazuya Mitamura at Pro Tour Honolulu 2009*
 
 Around 2011 he went into the workforce and effectively fell off the face of the *Magic* earth. "My last event was GP Shanghai 2011," he mentioned. While he showed up occasionally to nearby GPs since then to spend time with friends, Shanghai was the last one he entered. Since it had been so many years since he last played it came as a surprise to many when he posted the following to social media on Friday: "I'm in KYOTO. Finally I come back to MAGIC the gathering!"
@@ -65,14 +65,14 @@ I asked him what brought him back after all these years and he said simply, "Nak
 
 His team for this event is Chikara Nakajima and Shingo Kurihara, both accomplished players in their own right. Nakajima has two Pro Tour Top 8s, one with Mitamura as part of D-25 at Pro Tour Charleston 2006, and one from Pro Tour Philadelphia 2011.
 
-![](http://media.wizards.com/2016/events/gpkyo16/t4_d25.jpg)  
+![](https://i.ormos.uk/24/13/24137577876b3d10e9972bc493879cea3d420b6d4ba06a5dcccd3d565166b047.jpg)\
 *(left to right) Chikara Nakajima, Ryuichi Arita, Kazuya Mitamura*
 
 Shingo Kurihara has a Pro Tour Top 8 of his own from Pro Tour Geneva in 2007 and 5 Grand Prix Top 8s over his career. Both of his teammates have been playing *Magic* consistently since the 2000s. Nakajima works at a *Magic* store in Tokyo and attends Grand Prix regularly.
 
 Since it had been 5 years since Mitamura's last event I wondered how it felt for him to get back into *Magic*. "I'm certainly not a pro," he mentioned, explaining that he was playing this weekend "for fun." He came into this event cold: "I didn't really prepare for this event and I don't know many cards," Mitamura confessed.
 
-![](http://media.wizards.com/2016/events/gpkyo16/gpKyoto16_NakajimaKuriharaMitamura.jpg)  
+![](https://i.ormos.uk/60/b9/60b9cf14643e1343e4cec6b528d1fcfc2d8ace8b3baefc09d45ce1d4252507f0.jpg)\
 *(left to right) Chikara Nakajima, Shingo Kurihara, Kazuya Mitamura*
 
 While he has attended tournaments for fun and played a little since he stopped playing in 2011, he's been cold for a while: "I haven't play MTGO in a long time. Even back in the day I didn't really use MTGO to practice--I would just go to tournaments every week."

@@ -61,7 +61,7 @@ archive_source:
   sha256: 9b7f7e3845eb7c4333676b7b84d377886833f4e084350bbf5ff49d6eb9ede713
 render_recovery: []
 ---
-![](http://media.wizards.com/2016/images/daily/Mfiles2016.jpg)
+![](https://i.ormos.uk/f3/01/f3018baa62f83fc23b4e59a6effc51f0b187d6cbb4a479da437621d08afa8e79.jpg)
 
 It's time once again to return to the M-Files! Frequent readers of this column will know that Multiverse is our internal database, used to track *Magic* cards already printed, early in design, and everything in between. One of the duties of being a designer or developer is making occasional passes on the cards in Multiverse and leaving comments. Looking back on the file a year later provides insights on the design and development processes, as well as a few laughs. You'll find both here.
 
@@ -73,7 +73,7 @@ If you'd like to have a face to put with each name, click below to review our ca
 
 ![](https://i.ormos.uk/36/f7/36f721b7d86cd6baa42e539d43b8e75e0b0213a5a1b8570f547b0e9cfc889867.jpg)**MR**—Mark Rosewater, design co-lead for *Kaladesh*
 
-![](http://media.wizards.com/2015/images/daily/authorpic_shawnmain.jpg)**SM**—Shawn Main, design co-lead for *Kaladesh*
+![](https://i.ormos.uk/35/bc/35bc055f7ac594ea120804b3520e30f14bd19b8cbebe751081d884fb96835d8a.jpg)**SM**—Shawn Main, design co-lead for *Kaladesh*
 
 ![](https://i.ormos.uk/10/d0/10d0efafaed92172c7bb146c04b6e71f82b6edbef0b7f8b7586ffbb4adaca9c1.jpg)
 
@@ -89,19 +89,19 @@ If you'd like to have a face to put with each name, click below to review our ca
 
 ![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg)**AP**—Adam Prosak, developer
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_jamessooy.jpg)**JS**—James Sooy, UX designer
+![](https://i.ormos.uk/7f/82/7f82c12d21888d98f4b1bacce004711c832de13227d4c1fa72a03be980e9664f.jpg)**JS**—James Sooy, UX designer
 
-![](http://media.wizards.com/2015/images/daily/authorpic_JackieLee.jpg)**JL**—Jackie Lee, designer
+![](https://i.ormos.uk/51/7b/517be19a8552863cf92ccec022dfcd5b721bdbf48d4c1c122218c7280e59d32a.jpg)**JL**—Jackie Lee, designer
 
 ![](https://i.ormos.uk/cc/88/cc886ad1801d000e9f8ccad3e73a31d571306e9ce45cdc656ac198f23d06f9f0.jpg)**AF**—Aaron Forsythe, The Big Boss Man (senior director)
 
-![](http://media.wizards.com/2015/images/daily/Bryan_Hawley.jpg)**BrH**—Bryan Hawley, developer
+![](https://i.ormos.uk/8b/f8/8bf8b99d2d2a4ae192213f9c95a86e8da8d4ac6707a5b2e0affb9ff0d7f517a5.jpg)**BrH**—Bryan Hawley, developer
 
-![](http://media.wizards.com/2015/images/daily/authorpic_YoniSkolnik.jpg)**YS**—Yoni Skolnik, developer
+![](https://i.ormos.uk/4d/dc/4ddc1a5610e25bdea670cea138b2b38fc61dbeefc03c0bcaea1898697863b95a.jpg)**YS**—Yoni Skolnik, developer
 
 ![](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg)**GSV**—Gavin Verhey, designer
 
-![](http://media.wizards.com/2016/images/daily/mfiles_melissa-detora.jpg)**MDT**—Melissa DeTora, playtester
+![](https://i.ormos.uk/19/49/1949645a01d310c86c6b0ac3edcf907cff356780740f155304fc31430b5cc543.jpg)**MDT**—Melissa DeTora, playtester
 
 ![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg)**KEN**—Ken Nagle, editor
 
@@ -109,7 +109,7 @@ If you'd like to have a face to put with each name, click below to review our ca
 
 ![](https://i.ormos.uk/79/aa/79aa3f6b0ec8239d064b1235bef8d373790b129748e7bd8799b2a49b5c5581d8.jpg)**TJA**—Tim Aten, editor (former)
 
-![](http://media.wizards.com/2016/images/daily/Jules_Robbins.jpg)**JDR**—Jules Robins, designer
+![](https://i.ormos.uk/35/43/35438afe971b374c1becc398c36ffbc0f53d897202a99416ae4bdb18ebb4f244.jpg)**JDR**—Jules Robins, designer
 
 With that out of the way, let's get to the cards:
 

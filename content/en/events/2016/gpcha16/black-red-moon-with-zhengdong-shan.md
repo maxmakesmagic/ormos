@@ -61,7 +61,7 @@ render_recovery:
 ---
 With nine rounds of Modern in the books, only twelve players remain undefeated here at Grand Prix Charlotte. One of these players, Zhengdong Shan, managed to achieve his flawless Day 1 record with an exciting new strategy that's clearly a force to be reckoned with.
 
-![](http://media.wizards.com/2016/events/gpcha16/gpcha16_br-moon_shan-1.jpg)  
+![](https://i.ormos.uk/d3/bf/d3bf121708941626e744396b4f237f63fda81a04b2dfa81a8e17364ba4a9c9f4.jpg)\
 *Zhengdong Shan*
 
 It makes sense to attack opponents' mana bases In a format where three and four color decks run rampant. [Blood Moon](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) has always been the card of choice for decks with this plan of attack. Previously, [Blood Moon](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) strategies have augmented their strategy with Blue cards, but Shan decided to break the mold and use powerful Black removal and disruption to control the board once he locks his opponent out of casting spells.
@@ -72,7 +72,7 @@ I sat down with the creator and pilot of this innovative strategy to talk about 
 
 Playing Black with [Blood Moon](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) also means that Shan gets to play [Liliana of the Veil](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil), one of the best cards in Modern. Liliana is especially good in this type of deck because Shan can use the +1 ability to discard extra copies of [Blood Moon](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) or discard spells that are no longer relevant against an opponent with no lands in play.
 
-![](http://media.wizards.com/2016/events/gpcha16/gpcha16_br-moon_shan-2.jpg)  
+![](https://i.ormos.uk/07/a3/07a350002f61ad7fb12ce95ee8376436e2cc565dc828594fbc35a01384589486.jpg)\
 *Zhengdong Shan's innovative Black Red deck is making a big splash this weekend!*
 
 As far as the matchups go, Shan was confident in his deck's ability to beat opponent's with ambitious mana bases.

@@ -79,7 +79,7 @@ Of all the concepts we'll cover in Level One*,* [tempo](/en/articles/feature/201
 
 Part of the problem is that tempo and card advantage frequently compete with one another. You make sacrifices in tempo to gain card advantage, or you make sacrifices in card advantage (or card quality) to gain tempo. These tradeoffs can stem from either the way you build your deck or the way you play the games.
 
-![](http://media.wizards.com/2014/images/daily/cardart_cancel_ktk.jpg)
+![](https://i.ormos.uk/f0/aa/f0aaad461162e1f6b053fdf744a4a6dfab08543443a745ee408a7aabbdeb01fa.jpg)
 
 [Cancel](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel) | Art by [Slawomir Maniak](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Slawomir%20Maniak%22%5D)
 

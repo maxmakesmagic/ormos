@@ -63,7 +63,7 @@ Spirits are blue, fire is red, if they combine, the deck's quite fine … Or som
 
 The theme of instants and sorceries mattering had already been present in *Shadows over Innistrad* with a few cards like [Pyre Hound](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyre+Hound), [Thing in the Ice](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thing+in+the+Ice), and the odd prowess creature. But now the archetype really came into its own. Now, *Eldritch Moon* gave the strategy some obvious power tools in [Mercurial Geists](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mercurial+Geists), [Docent of Perfection](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Docent+of+Perfection), [Bedlam Reveler](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bedlam+Reveler), [Weaver of Lightning](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weaver+of+Lightning), and [Curious Homunculus](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curious+Homunculus), not to mention more instants and sorceries, specifically card draw and [Shreds of Sanity](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shreds+of+Sanity). Even the innocuous looking [Thermo-Alchemist](https://web.archive.org/web/20160731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thermo-Alchemist) made a huge impact.
 
-![](http://media.wizards.com/2016/events/gpsto16/gpsto16_draftboussaud_2.jpg)
+![](https://i.ormos.uk/f9/c6/f9c61341e824f962c5189e6cd0692d9ccf1b85cb698af7767b7ccd47d7e8d1ad.jpg)
 
 \>
 
@@ -91,7 +91,7 @@ Obviously, some things could have gone better, but Boussaud was definitely happy
 
 <--
 
-![](http://media.wizards.com/2016/events/gpsto16/gpsto16_draftboussaud_1.jpg)
+![](https://i.ormos.uk/4b/16/4b16cc9639b3b9af6cf566bc315625901355c1037af38356ff9314d8f804fc6a.jpg)
 
  
 

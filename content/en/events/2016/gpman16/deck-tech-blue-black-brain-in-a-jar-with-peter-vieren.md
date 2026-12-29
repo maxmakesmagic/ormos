@@ -63,7 +63,7 @@ If you pack a brain neatly in a jar, then a flock of Zombies will happily rise f
 
 # The Player
 
-![](http://media.wizards.com/2016/events/gpman16/GPMan16_PeterVieren.jpg)  
+![](https://i.ormos.uk/d0/ad/d0ad6b40028d0f420c178b9ea43ac33598cde9ef68bc18f54a7a7964f7a6c1cf.jpg)\
 *Peter Vieren*
 
 Peter Vieren is a 30-year old player from Leuven, Belgium who has been playing *Magic* for a long time. He has had a good season so far, finishing second at Grand Prix Prague and 14th at Pro Tour *Battle for Zendikar*. As a result, he will likely be the captain of the Belgian team at the World *Magic* Cup later this year.

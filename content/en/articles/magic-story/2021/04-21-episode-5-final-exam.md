@@ -78,7 +78,7 @@ render_recovery: []
 ---
 The bellowing of the thing in the Snarl was like nothing Will had ever heard before. The roar reached down into his heart, promising every variety of violence and death. With each moment that passed, the creature dragged itself a little farther out of the vortex of power. Above Will and Rowan, a rafter plummeted to the floor, crashing with a phenomenal sound inches from their feet.
 
-![Awaken the Blood Avatar](https://media.wizards.com/2021/images/daily/c4rd4r7_Ydhw38Dsye.jpg)
+![Awaken the Blood Avatar](https://i.ormos.uk/04/81/048135a3a14cfe09bc7eac59e243c7b0dc923ebd3d4fbc8421e4e2980028cbaf.jpg)
 
 [Awaken the Blood Avatar](https://web.archive.org/web/20210421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awaken+the+Blood+Avatar) | Art by: [Kekai Kotaki](https://web.archive.org/web/20210421000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Kekai%20Kotaki%22%5D)
 
@@ -102,7 +102,7 @@ She didn't look at him, though, only stared up at the sky, eyes wide, fur standi
 
 The dragonfire scoured the cobblestones where he had been standing a moment before, scorching the pathway black. The swath of mage hunters close by ignited almost instantly, screeching and hissing as they died. Flashes of searing pain flooded his mind all at once, and he severed the link before he could be overwhelmed.
 
-![Draconic Intervention](https://media.wizards.com/2021/images/daily/c4rd4r7_sye37dssde.jpg)
+![Draconic Intervention](https://i.ormos.uk/62/19/6219b35fe5f7a7fdc9fe45c141a0a9e5e5e2eaabccde2ff347c17980ddf9e1d4.jpg)
 
 [Draconic Intervention](https://web.archive.org/web/20210421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draconic+Intervention) | Art by: [Johan Grenier](https://web.archive.org/web/20210421000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Johan%20Grenier%22%5D)
 
@@ -152,7 +152,7 @@ There was no way that some pitiful first-year would be the one to ruin all of hi
 
 *Was there?*
 
-![Crackle with Power](https://media.wizards.com/2021/images/daily/c4rd4r7_U3Ds3dDesS.jpg)
+![Crackle with Power](https://i.ormos.uk/1a/a6/1aa6c4b4dc15d1036cffe7a343c0ff6dae090e36d6b3d4bdcda430e28fcace56.jpg)
 
 [Crackle with Power](https://web.archive.org/web/20210421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackle+with+Power) | Art by: [Micah Epstein](https://web.archive.org/web/20210421000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Micah%20Epstein%22%5D)
 
@@ -214,7 +214,7 @@ Will grinned and turned toward Extus and the Blood Avatar, red light swirling ar
 
 Suddenly, a red halo of light snapped into place around the Blood Avatar's helmed head.
 
-![Culmination of Studies](https://media.wizards.com/2021/images/daily/c4rd4r7_Nnshe6sdDw.jpg)
+![Culmination of Studies](https://i.ormos.uk/35/2a/352a5fd69c84f680ac122d5b554e8bd689a3bd58a8904453cdb8f4b9385d6985.jpg)
 
 [Culmination of Studies](https://web.archive.org/web/20210421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Culmination+of+Studies) | Art by: [Bryan Sola](https://web.archive.org/web/20210421000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Bryan%20Sola%22%5D)
 

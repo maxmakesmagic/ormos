@@ -99,7 +99,7 @@ When talking about Commander it's easy to get wrapped up in the details: The car
 
 Just like looking at just one leaf while you still can't see the forest for the trees.
 
-![](http://media.wizards.com/images/magic/daily/ct/ct252_animar.jpg) 
+![](https://i.ormos.uk/fb/1b/fb1b6c621cb15c8c1038ee019d4c674feea6c4effa203fcdd9ecff504eca5826.jpg)
 
 Animar, Soul of Elements | Art by [Peter Mohrbacher](https://web.archive.org/web/20130620000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22peter%20mohrbacher%22])
 
@@ -119,7 +119,7 @@ Jeffery looks for uniqueness:
 
 > The very first thing I do when building a Commander deck is to look for a commander that is outright amazing. Something with pizzazz that no one in my playgroup has considered. This gives me the baseline as to what other awesome cards I can play or gives me a theme to begin building my ninety-nine. The commander is generally the focus of many decks and should rightfully be first to be decided. My very first commander, Scion of the Ur-Dragon, not only gave me five colors, but gave me something to focus on when building (tribal).
 
-![](http://media.wizards.com/images/magic/daily/ct/ct252_ur-dragon.jpg) 
+![](https://i.ormos.uk/ca/e1/cae169b9391d63c19fc0b4ac75e736aafb89c94edac66946c508ba60af97eead.jpg)
 
 Scion of the Ur-Dragon | Art by [Jim Murray](https://web.archive.org/web/20130620000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22jim%20murray%22])
 
@@ -201,7 +201,7 @@ Samuel put all of the above ideas together as a three-way choice:
 > 2.  I build the deck off of a commander. ex: My Progenitus deck (he is my favorite).
 > 3.  (Most Important) I build off of what's fun to play with, not an infinite combo. (I try to stay away from those.)
 
-![](http://media.wizards.com/images/magic/daily/ct/ct252_teferi.jpg) 
+![](https://i.ormos.uk/91/ab/91ab24a9221b0da7fccdbec6ecebfccc104a8162374f30555175954a1957c2a6.jpg)
 
 Teferi, Mage of Zhalfir | Art by [Volkan Baga](https://web.archive.org/web/20130620000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22volkan%20baga%22])
 
@@ -241,9 +241,9 @@ Join us next week when we extract the very best of building decks you have to of
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_FNM_Top.jpg) 
+![](https://i.ormos.uk/a4/f1/a4f1b2b86150f4bf9ca0a6142651d8af005d45065cd7bb1c8052d7a68c504ef9.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20130620000000/http://staging.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20130620000000/http://staging.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/dragonsmaze/cig) 
+[![](https://i.ormos.uk/6e/dd/6edd38371e3216ac3023cc466ac9432e06761a412d3c8295d10e70e72c775982.jpg)](https://web.archive.org/web/20130620000000/http://staging.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo) [![](https://i.ormos.uk/02/29/0229f009344fe596819e7b5a03ebcd7b7cc4454fd8059f60f1bf8eb6eb23a274.jpg)](https://web.archive.org/web/20130620000000/http://staging.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/dragonsmaze/cig)
 
   
   
@@ -251,7 +251,7 @@ Join us next week when we extract the very best of building decks you have to of
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
 
  
 

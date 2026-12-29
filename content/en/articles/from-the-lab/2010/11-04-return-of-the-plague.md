@@ -91,7 +91,7 @@ render_recovery:
 ---
 Hello again and welcome back to the Lab. If you're a Mirran, you've no doubt come in search of a cure for that mysteriously infecting oil that's spreading throughout your land. To which I must reply, with my best mad scientist laugh, TOO BAD! I'm all about the Phyrexian side today, indulging my newly rekindled love for all things poison. (Which means if you're a Phyrexian, come on in. There's refreshments by the operating table \[specifically the one from [Instill Infection](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Instill+Infection)'s artwork\].)
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl115_oilParty2.jpg)  
+![](https://i.ormos.uk/81/ab/81ab4d400eaabeee8fa503fd96132c5d40eff059e6deea17ed018cde01146a7a.jpg)
 
 Seriously though, I'm all about infect today—I mean it *is* Infect Week. Between various infect granters and actual infect creatures (from the lowly [Contagious Nim](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagious+Nim) to the mighty [Hand of the Praetors](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+the+Praetors)) I've cooked some hopefully worthy combos. Let's get cracking!
 
@@ -103,7 +103,7 @@ That intro was a bit shorter than usual, huh? Fortunately, I'm saving all my nor
 
 Poison had a pretty extreme effect on my playgroup. Some hated it and would kill my Scorpion at every opportunity. Some, like my friend Wes, loved it. It became Wes's dream to create a great poison deck, using [Swamp Mosquito](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp+Mosquito)es, [Marsh Viper](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marsh+Viper)s, and various shadow givers. Since this was years ago, he was overjoyed when he learned infect was to be a large part of the block this fall. Since then, we've had a great time slinging [Ichorclaw Myr](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ichorclaw+Myr)s and such.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl115_corpseCur.jpg)  
+![](https://i.ormos.uk/aa/3d/aa3d43f48f2d702076b56a1e0819f860bc17acefd9b787b8186e1c76681d5fac.jpg)
 
 This brings me to my first deck building point. Wes and I agreed on one important aspect of 'the infect deck', which was that [Corpse Cur](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpse+Cur) was basically broken. [Gravedigger](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger) has never been so plain stupid. [Corpse Cur](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpse+Cur) is often, I have noticed, more psychologically damaging than anything else. Imagine a game against a deck loaded with infect creatures, in which killing just one is a cause for celebration. [Corpse Cur](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpse+Cur), then, is the crusher of dreams.
 
@@ -117,7 +117,7 @@ Naturally, I loaded the deck with a lot more infect creatures. I guess you could
 
 Here's how it works. Have a [Semblence Anvil](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Semblence+Anvil) out, with any creature imprinted on it. This makes all your creature spells cost ![2 generic mana](/assets/mana/colorless2.svg) less to cast. You also should have a [Hand of the Praetors](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+the+Praetors) and the Altar on the battlefield and a [Corpse Cur](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpse+Cur) in your graveyard. Cast a second [Corpse Cur](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpse+Cur) from your hand for two mana. Return the first Cur to your hand. Then, sacrifice the Cur that you just cast for ![2 generic mana](/assets/mana/colorless2.svg) mana with the Altar. Repeat this process, with the [Hand of the Praetors](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+the+Praetors) slowly adding poison counters anywhere you choose (preferably, your opponent.)
 
-![](http://media.wizards.com/images/magic/daily/li/li115_poison.jpg)  
+![](https://i.ormos.uk/2c/f2/2cf242d893e566512a9a9435092cabcfac49455f8c137cb2597cd8116d20ec12.jpg)
 
 The deck doesn't have to rely on the combo, though. Just try and poison your opponent to death. I was trying to find a poison related outlet for possible colorless mana from [Ashnod's Altar](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashnod%27s+Altar), and I came up with [Serpent Generator](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serpent+Generator) (another old school card that was played in my poison days of yore) and [Sigil of Distinction](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigil+of+Distinction) (which can be very surprising in a poison deck ... suddenly that [Plague Stinger](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Stinger) isn't so mediocre.)
 
@@ -173,7 +173,7 @@ Tainted Spare? Nah.
 
 That's a pretty straightforward infect deck, as I've said, leaving me a disturbing lack of options for the rest of this article. I mean, infect guys are pretty simple. Just attack with them as much as possible! 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl115_tainted.jpg)  
+![](https://i.ormos.uk/08/03/08035fecb611b27c0344516cc105bd19ecba03a324e57312dd9da51d9b12e023.jpg)
 
 However, infect still has some interesting tricks up its sleeve. Just ask [Tainted Strike](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tainted+Strike), the "infect instant." I had a lot of fun with this spell at the Prerelease and after, using it for multiple surprise poison-filled beats. My favorite play was facing lethal damage from a huge guy (I believe it was [Sky-Eel School](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky-Eel+School)). I used the Strike on the School, which gave me five poison counters instead of dealing me 5 actual damage. I swung for the win next turn!
 
@@ -245,7 +245,7 @@ Infect With Honor
 
 Now let's move from one infect granter to another. This one comes in the form of [Grafted Exoskeleton](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grafted+Exoskeleton), one of the better uncommons in the new set, in my opinion. It seems pretty good in Limited, and is definitely good in casual decks as well. Like [Tainted Strike](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tainted+Strike), giving one of your creatures infect is pretty powerful, and I want to abuse the Exoskeleton just as I did the Strike. Namely, another one-shot kill.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl115_grafted.jpg)  
+![](https://i.ormos.uk/dc/c9/dcc9cfcefa393fa34c6f5f572f07c43ae2192cf09710e8ab5efbf143095eb424.jpg)
 
 Let's examine the Exoskeleton, first. It's not too costly to equip, but the flip of this is that whenever you equip to something else, you have to sacrifice the former bearer. I guess Phyrexians don't really like sharing their infectious secrets.
 
@@ -257,11 +257,11 @@ The first thing I did was search for creatures with a power of 3 that also had d
 
 Samurai! Who would have thought the most honorable of fighters would take up the Phyrexian cause. There were not one, but two 3-powered double strikers of the bushido code. [Kenzo the Hardhearted](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kenzo+the+Hardhearted) was appealing, as its non-flipped self is one of the more tempting cards around. Fortunately, a [Grafted Exoskeleton](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grafted+Exoskeleton) on the [Bushi Tenderfoot](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bushi+Tenderfoot) can flip it easier and instantly create a 5/6 double striking infecting and bushido-ing behemoth. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl115_iizuka.jpg)  
+![](https://i.ormos.uk/da/bd/dabdf3805ee180cb1862643ada92ae81d1c3e86870cd45529b299453d8edda37.jpg)
 
 What excited me more, though, was [Iizuka the Ruthless](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iizuka+the+Ruthless). What a great Legend! Not only will it give double strike to itself, but to the rest of your Samurai as well, making a swing with many attackers dually effective (and with the Exoskeleton, infective, as well.)
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl115_3Cards1.jpg)  
+![](https://i.ormos.uk/91/de/91de322294fb913a351656bbf0b6ce5143f78b1f37ee17f117106bf6ed6d971c.jpg)
 
 Of course, we'll need a thematic way to fetch your trusty Equipment ... [Godo, Bandit Warlord](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godo%2C+Bandit+Warlord) is the perfect fit. Although not a Samurai, he is a solid tutor for Equipment and gives your bushido guys another attack phase. If you've given all your guys double strike as well with [Iizuka](https://web.archive.org/web/20101104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iizuka), well, that can be painful. For your opponent.
 

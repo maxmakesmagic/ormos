@@ -58,7 +58,7 @@ The showdown between Luis Salvatto's Lantern Control deck and Gerry Thompson's M
 
 "It's not a terrible matchup, but I would have preferred to play somebody else in the finals," Salvatto confessed. "Not only is Gerry a great player, but his deck can also handle artifacts and can potentially apply a lot of early pressure."
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-f-thompson-salvatto.jpg)  
+![](https://i.ormos.uk/5b/46/5b46a3f5a353c69cefc7d1bebe994956e4c3a1f1e259873e790b205d9ff83b01.jpg)\
 *Would Luis Salvatto become the game's first Argentinian Pro Tour champion, or would Gerry Thompson be able to secure a second Pro Tour title in less than a year after winning his first?* 
 
 # The Games
@@ -73,7 +73,7 @@ Salvatto's inquiry was not without cause. Since Thompson chose to keep that card
 
 "This might be the last damage I deal you this game. Go to 18? What are my odds of winning from here? Zero?" Thompson began thinking out loud.
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-f-salvatto.jpg)  
+![](https://i.ormos.uk/48/54/485433f69c15f1a2b22670de8a7fd36adcafa53464d25181bf8db3ba70fc2103.jpg)\
 *After playing Lantern Control for three months, Salvatto had gotten very fast and efficient at piloting the intensely intricate lock deck.* 
 
 "I think it's about 1%," Salvatto answered. "You need to have all three [Kolaghan's Command](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kolaghan%27s+Command)s on the top of your deck stacked one after another. And even if that happens, I can use [Codex Shredder](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Codex+Shredder) and [Pyxis of Pandemonium](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyxis+of+Pandemonium) to get rid of the first two, and I can sacrifice [Lantern of Insight](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lantern+of+Insight) to force you to shuffle away the third. You might have a chance if you draw it back immediately."
@@ -86,7 +86,7 @@ After both players scryed, Salvatto sacrificed [Mishra's Bauble](https://web.arc
 
 "Curious?" Thompson asked. "It's a [Young Pyromancer](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer). It's not even good." Regardless, Salvatto pointed [Abrupt Decay](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay) at it when it landed. When Thompson used [Thoughtseize](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) on Salvatto, he responded with [Whir of Invention](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whir+of+Invention) for [Codex Shredder](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Codex+Shredder), emptying his hand.
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-f-thompson.jpg)  
+![](https://i.ormos.uk/07/f1/07f1eb15759d48b5682778e697019d4be940adbc6af1b9e4b3fb068b5c9a8502.jpg)\
 *Thompson couldn't help but smile and jest when facing circumstances each game that were nearly insurmountable.* 
 
 Thompson finally had enough resources to cast [Bedlam Reveler](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bedlam+Reveler), but he drew nothing relevant. Meanwhile, Salvatto built his prison, brick by brick, tile by tile. First, two [Pithing Needle](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle)s, and then [Ensnaring Bridge](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge), and then a pair of [Codex Shredder](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Codex+Shredder)s. At this point, both players began discussing Thompson's odds of victory again.
@@ -125,7 +125,7 @@ Thompson got curious again. "What are my chances now?"
 
 "That's not bad, 5% isn't 0%."
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-f-lastgame.jpg)  
+![](https://i.ormos.uk/d7/6d/d76dc1cae7c933ee812ca66ab8488e7d2c2af67cd4dae7465e81a8e367e654bb.jpg)\
 *As Thompson felt the door closing on his second title, he couldn't help but enjoy the ride.* 
 
 After [Ancient Stirrings](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Stirrings) found [Codex Shredder](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Codex+Shredder), Salvatto amended his response.
@@ -144,5 +144,5 @@ Finding [Pyxis of Pandemonium](https://web.archive.org/web/20180204000000/https:
 
 The ultimate victory in competition is derived from the inner satisfaction of knowing that you have done your best and that you have gotten the most out of what you had to give. This weekend was all about Luis Salvatto's flawless performance with Lantern Control. Sweeping through the finals against the toughest adversary made Salvatto's win even sweeter. Not only will he be upgraded to Platinum status immediately, he also earned himself a seat at the 2018 World Championship.
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-f-winner.jpg)  
+![](https://i.ormos.uk/c3/19/c31940d5985f791953e7fb058be6f3893b159d9ab24c64b7e4ebd49e32a1c6c8.jpg)\
  *Congratulations to Luis Salvatto, Pro Tour *Rivals of Ixalan* Champion!*

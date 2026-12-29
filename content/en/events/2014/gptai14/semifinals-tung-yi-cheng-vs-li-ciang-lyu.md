@@ -58,7 +58,7 @@ And it was just as gruesome as advertised. Game 1 ended as quickly as it started
 
 **Tung Yi Cheng 1 – Li Ciang Lyu 0**
 
-![](http://media.wizards.com/2014/events/gptai14/T4_Cheng.jpg)
+![](https://i.ormos.uk/7f/39/7f393d00f88ed4a3f08194e7d282150ad23d931808da7a59d48cee9f8ade36d0.jpg)
 
 *Tung Yi Cheng is always hoping for a miracle.* 
 

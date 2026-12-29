@@ -131,7 +131,7 @@ Chain to the Rocks, in particular, does some extra work with new mainstay [Monas
 
 But the real star of this deck, and the card that has been making a big impact on the games I've observed, is [Outpost Siege](https://web.archive.org/web/20150125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outpost+Siege). The new red enchantment does a fantastic impression of Chandya, Pyromaster's zero cost loyalty ability, and its non-legendary status makes multiples of the new red card-drawing engine utterly devastating once online. With multiple forms of creature control and two different cheap creatures that enable lifegain, reaching the point where [Outpost Siege](https://web.archive.org/web/20150125000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outpost+Siege) gets going is far from difficult.
 
-![](http://media.wizards.com/2015/events/2015SSSC/yukuhiro_standard.jpg)  
+![](https://i.ormos.uk/aa/66/aa66eb25e91d5f485626058d1180bc6561522e696492c7b09f5a4edc43eefa45.jpg)\
 *Watching Yukuhiro play with the card is a good reminder on how drawing extra cards each turn is very, very good.*
 
 Another big Japanese name that has been sporting a recognized deck with a sick suite of new cards is Tomoharu Saito, with Blue-Black Control.

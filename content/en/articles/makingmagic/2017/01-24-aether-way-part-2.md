@@ -196,7 +196,7 @@ Technically artifact comes first as we list the permanents types in alphabetical
 
 **The Implement Cycle**
 
-![](http://media.wizards.com/2017/images/daily/YPNOu29JrH.png)
+![](https://i.ormos.uk/7a/1a/7a1aabd6aa19a11443256885206b44a6521171b936b8ecf976103e549ff917d6.png)
 
 This cycle is all artifacts with a colored activation and a sacrifice cost to generate an in-color ability. They also all draw you a card when they're put into the graveyard from the battlefield. This cycle exists because it manages to fulfill multiple functions all at once:
 

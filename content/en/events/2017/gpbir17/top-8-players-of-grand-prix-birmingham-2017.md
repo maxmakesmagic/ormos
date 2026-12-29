@@ -58,7 +58,7 @@ After fifteen rounds of Modern, with a total of 1,735 others eliminated, only ei
 
 ### Steve Hatto
 
-![](http://media.wizards.com/2017/events/gpbir17/t8_hatto.jpg)
+![](https://i.ormos.uk/87/54/87549f3c3ee125bee232eb7019f2dfc776d2792adcc2bf760f3aa2f170fb4fcf.jpg)
 
 **Age:** 34
 
@@ -86,7 +86,7 @@ Black-Green Rock, because people told me it's unplayable.
 
 ### Simon Nielsen
 
-![](http://media.wizards.com/2017/events/gpbir17/t8_nielsen.jpg)
+![](https://i.ormos.uk/28/d2/28d28b6f895ef757d36d3d26832ccc72ad4bdea19b094790129282d66fe1f640.jpg)
 
 **Age:** 23
 
@@ -114,7 +114,7 @@ Red-Green Valakut, simple deck for a simple player. Also I think it's too powerf
 
 ### Oscar Christensen
 
-![](http://media.wizards.com/2017/events/gpbir17/t8_christensen.jpg)
+![](https://i.ormos.uk/b7/ac/b7ace3828c7c04bd3aa5d670142c041a3f28c488ccc414204b08343154d47dc0.jpg)
 
 **Age:** 21
 
@@ -142,7 +142,7 @@ Abzan Company,. because it is my kind of deck—mana dorks, [Kitchen Finks](http
 
 ### Piotr Głogowski
 
-![](http://media.wizards.com/2017/events/gpbir17/t8_glogowski.jpg)
+![](https://i.ormos.uk/bc/78/bc784b3ef31a2746198f212cc0767868cfe9ac499c7c649d393f8cdf39951b3c.jpg)
 
 **Age:** 22
 
@@ -170,7 +170,7 @@ Lantern, because it defeats everything besides Mono-Blue Tron. Luckily, Shooktro
 
 ### Loïc Le Briand
 
-![](http://media.wizards.com/2017/events/gpbir17/t8_lebriand.jpg)
+![](https://i.ormos.uk/c1/31/c1313bcbd4271a7396d9d09a4f3f102f16bacfe28a82ef223f1afb8fda920f57.jpg)
 
 **Age:** 33
 
@@ -198,7 +198,7 @@ Burn with [Shrine of Burning Rage](https://web.archive.org/web/20170813000000/ht
 
 ### George Channing
 
-![](http://media.wizards.com/2017/events/gpbir17/t8_channing.jpg)
+![](https://i.ormos.uk/a1/44/a1440bb596ff00b0f1d090238b3aa9c36029827711763225e91d99b7652198c8.jpg)
 
 **Age:** 30
 
@@ -226,7 +226,7 @@ Grixis Shadow as I have a lot of experience with it after my team captain Tom to
 
 ### Ivan de Castro Sanchez
 
-![](http://media.wizards.com/2017/events/gpbir17/t8_decastrosanchez.jpg)
+![](https://i.ormos.uk/85/14/8514448d44d442cf29944bf06f91851e37d1b0ef1ce82db660b10c6b0a04dcc8.jpg)
 
 **Age:** 32
 
@@ -254,7 +254,7 @@ Bant Humans Knightfall. Very good in this metagame.
 
 ### Alberto Galicia
 
-![](http://media.wizards.com/2017/events/gpbir17/t8_galicia.jpg)
+![](https://i.ormos.uk/2e/c1/2ec167dd2fac8a9eaf65d4d2e3773cb7ccec0219e3b5847d20ef410a4ce25b42.jpg)
 
 **Age:** 29
 

@@ -81,7 +81,7 @@ Unwin sent his deck out to players in both Cabin Crew and MTG Mint Card. Some pl
 
 Meanwhile, Japanese superstar Akira Asahara had discovered a similar version of the deck and demolished a local tournament with it last weekend. He apparently only lost a single game that day, and that was a procedural loss for a deck registration error. This inspired several Japanese players to try and tune the list for this weekend, with Yuuki Ichikawa leading the way and Masashi Oiso playing a similar build without Amalgams.
 
-![](http://media.wizards.com/2016/events/ptemn/PTEMN-20160806-BartlomiejLewandowski-GrzegorzKowalski-MaciejJanik-profile-872.jpg)  
+![](https://i.ormos.uk/26/79/2679cf07b850aec36ebc162cf4ede02deddf2e0864fd83367fbdec3277647f9f.jpg)\
 *From right: Martin Jůza may have chickened out of playing it, but Maciej Janik, Grzegorz Kowalski, and Bartlomiej Lewandowski are all representing Unwin's deck on Day Two.*
 
 Many players playing graveyard strategies have been embracing the power of [Emrakul, the Promised End](https://web.archive.org/web/20160806000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End) this weekend, but this deck is not interested in the colossal Eldrazi. I asked Unwin why.

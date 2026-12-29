@@ -101,7 +101,7 @@ You've arrived back at *Magic*'s home: Dominaria.
 
 And so have the Phyrexians. The plane faces an ages-old enemy, and every ally makes a difference.
 
-![Dominaria United artwork](https://media.wizards.com/2022/images/daily/9hdng3bf2us.jpg)
+![Dominaria United artwork](https://i.ormos.uk/26/38/2638265c7e530cedd6bd1f75d41f317c6fa341d811191d2ae4d42cac69f74dda.jpg)
 
 Art by: [Aurore Folny](https://web.archive.org/web/20220818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Aurore%20Folny%22%5D)
 
@@ -130,17 +130,17 @@ While our heroes battle against the forces of Phyrexia, those already compleated
 
 *Magic* story stays on Dominaria but takes us back to its distant past for the devastating conflict between brothers, Urza and Mishra, with *[The Brothers' War](https://web.archive.org/web/20220818000000/https://magic.wizards.com/en/products/)*.
 
-![The Brothers' War artwork](https://media.wizards.com/2022/images/daily/thGgrn38Qi.jpg)
+![The Brothers' War artwork](https://i.ormos.uk/74/f2/74f2842814b8d3c22e2158baac04027968bc4e14f4065e256d1b23ad94bcc0cb.jpg)
 
 Art by: [Dominik Mayer](https://web.archive.org/web/20220818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Dominik%20Mayer%22%5D)
 
 As we follow familiar Planeswalkers traveling to one of Dominaria's key historical moments, we'll learn more about the people and places of the time—and the awesome power that colossal robots and machines of war offer.
 
-![The Brothers' War set logo](https://media.wizards.com/2022/images/daily/en_xjJuyJtWKW.png)
+![The Brothers' War set logo](https://i.ormos.uk/bd/15/bd154710cb0633aab2431bee289dcf95fa7dea4a6af30af8e21144b12a485fbd.png)
 
-![The Brothers' War set symbol](https://media.wizards.com/2022/images/daily/6CzUexC8Y6.png)
+![The Brothers' War set symbol](https://i.ormos.uk/aa/4d/aa4d133d39f32087d20669e7672ac9e212cace3ce495e93f4c74f478d8e8f38d.png)
 
-![The Brothers' War Draft Booster Display](https://media.wizards.com/2022/images/daily/en_oiHEvPYXO4.png)
+![The Brothers' War Draft Booster Display](https://i.ormos.uk/94/85/94856f7a66d9e6a83e91739b69c2c67f2eadd8d3038672610d2e8c952d0ff82b.png)
 
 ***The Brothers' War* Set Code**: BRO
 
@@ -156,7 +156,7 @@ As we follow familiar Planeswalkers traveling to one of Dominaria's key historic
 
 *The Brothers' War* Prerelease events are tabletop *Magic* play you don't want to miss.
 
-![The Brothers' War Prerelease Pack (Urza's Iron Alliance)](https://media.wizards.com/2022/images/daily/en_2iNAomWgHY.png)![The Brothers' War Prerelease Pack (Mishra's Burnished Banner)](https://media.wizards.com/2022/images/daily/en_2iNAomWgGY.png)
+![The Brothers' War Prerelease Pack (Urza's Iron Alliance)](https://i.ormos.uk/e6/9c/e69cb2496e086568220b313a09e762c485c92500408862194c92f6110792b5a2.png)![The Brothers' War Prerelease Pack (Mishra's Burnished Banner)](https://i.ormos.uk/e9/2e/e92ef318d906a0decc16085d896d20a32b0c24f4fa6333c67ae44a06455e1445.png)
 
 In addition to Prerelease Kits, each with six *The Brothers' War* Draft Boosters inside, you can jump straight into the action with *The Brothers' War* Jumpstart Boosters as well. Whichever way you play with new cards from *The Brothers' War*, you can receive even more of the *Magic* 30th Anniversary promos.
 
@@ -172,49 +172,49 @@ We'll share more about *The Brothers' War* later with our first look arriving Se
 
 In the first quarter of 2023, we return to another plane—this time among the most dangerous of all.
 
-![Phyrexia: All Will Be One set logo](https://media.wizards.com/2022/images/daily/en_mpHPd4K9qq.png)
+![Phyrexia: All Will Be One set logo](https://i.ormos.uk/30/eb/30ebb7b37dc400b819c38d911362ba2b38c2a9b3e350acbe6999d1f65b391a2d.png)
 
 *Phyrexia: All Will Be One* continues the *Magic* story where it left off in *The Brothers' War* as the battle against the Phyrexians of the modern *Magic* era heats up.
 
-![Phyrexia: All Will Be One artwork](https://media.wizards.com/2022/images/daily/kqVEH3zOpS.jpg)
+![Phyrexia: All Will Be One artwork](https://i.ormos.uk/c8/54/c854aac368a28a68801aa8dbf1c339af6f0e03819446e23547486b82329338c0.jpg)
 
 Art by: [Magali Villeneuve](https://web.archive.org/web/20220818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Magali%20Villeneuve%22%5D)
 
 Then, the drums of battle continue in the second quarter of 2023.
 
-![March of the Machine set logo](https://media.wizards.com/2022/images/daily/en_6CqOPgCI59.png)
+![March of the Machine set logo](https://i.ormos.uk/a8/33/a833f5205d57429093ba6e07c63b694aecfaa868abe399814c640f7d74e44647.png)
 
 *March of the Machine* is the epic conclusion of the four-set story arc that began with *Dominaria United*—and ends with *Magic* forever changed.
 
-![March of the Machine artwork](https://media.wizards.com/2022/images/daily/e1zfSYlQzh.jpg)
+![March of the Machine artwork](https://i.ormos.uk/e3/13/e3133cc04973931a1acd6bcaec25f2dcfce41490cd40bff3a6015fd455b405e1.jpg)
 
 Art by: [Billy Christian](https://web.archive.org/web/20220818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Billy%20Christian%22%5D)
 
 How will *Magic* change? Once the dust settles, we'll take a closer look with *March of the Machine: The Aftermath*, a small set release providing an epilogue to the events, tying up loose ends of an incredible story arc.
 
-![March of the Machine: The Aftermath set logo](https://media.wizards.com/2022/images/daily/en_uLtvmrglOj.png)
+![March of the Machine: The Aftermath set logo](https://i.ormos.uk/0f/5c/0f5c386b7fcacd30758ffa6fc639c3738b24968e7a972cd6cb2bf3415f9b6d88.png)
 
 So where do we go next?
 
-![Wilds of Eldraine logo](https://media.wizards.com/2022/images/daily/en_MoJN6zZK9S.png)
+![Wilds of Eldraine logo](https://i.ormos.uk/70/a3/70a323633b8fe646bd8847709605459dd5a571fc18d98ba2cfbcd45db6e14cd6.png)
 
 *\*Logo not yet final*
 
 In the third quarter of 2023, the storybook world of Eldraine awaits as we venture beyond the kingdoms with *Wilds of Eldraine*, a return to a plane filled with fairy-tale wonder—and danger.
 
-![Wilds of Eldraine artwork](https://media.wizards.com/2022/images/daily/IDkUfUIEa7.jpg)
+![Wilds of Eldraine artwork](https://i.ormos.uk/4a/30/4a300350c85b30878079018d8d8bed0fe1e2b6e64c346208c4410dbf22cf4df9.jpg)
 
 Art by: [Magali Villeneuve](https://web.archive.org/web/20220818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Magali%20Villeneuve%22%5D)
 
 And adventure doesn't stop there for *Magic* next year.
 
-![Lost Caverns of Ixalan logo](https://media.wizards.com/2022/images/daily/en_C11OGjnOve.png)
+![Lost Caverns of Ixalan logo](https://i.ormos.uk/30/63/3063b348f020aa78deca8dc854e05ee153cb13149c25cd3bc0e3810127121b5a.png)
 
 *\*Logo not yet final*
 
 In the fourth quarter of 2023, we return to the plane packed with pirates (and dinosaurs) in *Lost Caverns of Ixalan*. We've seen the sea and land of Ixalan, but what lurks beneath?
 
-![Lost Caverns of Ixalan artwork](https://media.wizards.com/2022/images/daily/GY4IevktLr.jpg)
+![Lost Caverns of Ixalan artwork](https://i.ormos.uk/a7/fb/a7fbdbc6dba16cce6c2dac780600ec4b85eb265d5697a00425768aa5d67bbad7.jpg)
 
 Art by: [Alix Branwyn](https://web.archive.org/web/20220818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Alix%20Branwyn%22%5D)
 
@@ -224,11 +224,11 @@ Standard-legal sets aren't all you can look forward to for *Magic* in 2023. Whet
 
 Our first stop is one more nod to *Magic*'s home with *[Dominaria Remastered](https://web.archive.org/web/20220818000000/https://magic.wizards.com/en/products/)*.
 
-![Dominaria Remastered set logo](https://media.wizards.com/2022/images/daily/en_B3bRveluxP.png)
+![Dominaria Remastered set logo](https://i.ormos.uk/75/18/75180a42edaeb13e5bf1c06144204d556344649cbbc72ec8bb66e3528af63dc8.png)
 
 *Dominaria Remastered* reaches across *Magic*'s sets to bring together a mix of the familiar and nostalgic cards representing the breadth of Dominaria's history, from our earliest sets through to the modern day.
 
-![Dominaria Remaster artwork](https://media.wizards.com/2022/images/daily/JSjCyqHjhM.jpg)
+![Dominaria Remaster artwork](https://i.ormos.uk/df/1c/df1cd20787dba05a8058154e7ca19072f977ac142ab4c59d3a3b5ce51b8ff379.jpg)
 
 Art by: [Ryan Pancoast](https://web.archive.org/web/20220818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ryan%20Pancoast%22%5D)
 
@@ -266,17 +266,17 @@ Retro frame Force of Will
 
 Dive into the flavorful history and fun with Draft Boosters, or unwrap the coolest versions of returning cards with Collector Boosters: *Dominaria Remastered* is perfect for any longtime or returning *Magic* fan.
 
-![Dominaria Remastered Draft Booster display](https://media.wizards.com/2022/images/daily/en_Cs3FsIuegs.png)
+![Dominaria Remastered Draft Booster display](https://i.ormos.uk/85/e2/85e2366a73549280fe0f66d3968eb18a574d7198bb729c6157e59f2e151d983c.png)
 
-![Dominaria Remastered Collector Booster display](https://media.wizards.com/2022/images/daily/en_wzvi1LWL08.png)
+![Dominaria Remastered Collector Booster display](https://i.ormos.uk/7d/10/7d10f06fa869b5b5fcef28589fa003571e2cb3d579ebd028aa8803b8fb772eca.png)
 
 *Dominaria Remastered* releases early in 2023 and will be available to play first at WPN Premium game store Preview Events one week prior to release. Plus, it will be available to preorder online at [Amazon](https://gtly.to/6yVyGT8gC) and at [your local game store](https://web.archive.org/web/20220818000000/https://locator.wizards.com/).
 
 2023 also heralds the long-awaited *Universes Beyond* set *The Lord of the Rings: Tales of Middle-earth*™.
 
-![The Lord of the Rings: Tales of Middle-earth™ set logo](https://media.wizards.com/2022/images/daily/en_WaVAD56lND1m.png)
+![The Lord of the Rings: Tales of Middle-earth™ set logo](https://i.ormos.uk/57/6a/576a0ff0e07174a3191571f09a32d22dccc898193d07d3c21b94fdfdad5ee830.png)
 
-![The Lord of the Rings: Tales of Middle-earth™ artwork 1](https://media.wizards.com/2022/images/daily/llHM3PBL8K.jpg)
+![The Lord of the Rings: Tales of Middle-earth™ artwork 1](https://i.ormos.uk/bd/a8/bda81a65e19ab32e483c3bc5701618b411339eeafcfcc59e3c8b13499f7a98ba.jpg)
 
 Art by: [Dmitry Burmak](https://web.archive.org/web/20220818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Dmitry%20Burmak%22%5D)
 
@@ -289,13 +289,13 @@ The folks at Middle-earth Enterprises take their roles as stewards very seriousl
 
 The results are breathtaking. Here is just a sample of the art you'll see when *The Lord of the Rings: Tales of Middle-earth*™ releases in 2023.
 
-![The Lord of the Rings: Tales of Middle-earth™ artwork 2](https://media.wizards.com/2022/images/daily/4zzp2k8pVa.jpg)
+![The Lord of the Rings: Tales of Middle-earth™ artwork 2](https://i.ormos.uk/d8/ff/d8ffb143366ae19580d2b612b16aa453d71c8447604074751517f74633248777.jpg)
 
 Art by: [Magali Villeneuve](https://web.archive.org/web/20220818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Magali%20Villeneuve%22%5D)
 
 Plus, some of this incredible artwork deserves more than just one card and expands to many more with new borderless scene cards that beautifully capture the story—such as the Battle of the Pelennor Fields outside of Gondor.
 
-![The Lord of the Rings: Tales of Middle-earth™ artwork 3](https://media.wizards.com/2022/images/daily/OZnaiZBICP.jpg)
+![The Lord of the Rings: Tales of Middle-earth™ artwork 3](https://i.ormos.uk/ba/b8/bab8273749061cbc7295b2a9c9cfe42588f78617621bb0e046b36dfcb375d736.jpg)
 
 Art by: [Tyler Jacobsen](https://web.archive.org/web/20220818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Tyler%20Jacobsen%22%5D)
 
@@ -305,11 +305,11 @@ Art by: [Tyler Jacobsen](https://web.archive.org/web/20220818000000/https://gath
 
 [*Warhammer 40,000* Commander decks release October 7 globally](https://web.archive.org/web/20220818000000/https://magic.wizards.com/en/products/warhammer-40000-commander), bringing the grimdark lore, iconic art, and warring factions of the *Warhammer 40,000* universe into *Magic*'s multiverse. Fans of *Magic* and *Warhammer 40,000* alike can look forward to awesome artwork and visuals across the entire *Magic: The Gathering*'s *Universes Beyond Warhammer 40,000* collaboration.
 
-![Warhammer 40,000 Commander decks artwork 1](https://media.wizards.com/2022/images/daily/v50poOfXMA.jpg)
+![Warhammer 40,000 Commander decks artwork 1](https://i.ormos.uk/07/e9/07e971c027f579045ebb2dee90b69faac998b8a05f4e44473788d24a90dfa56c.jpg)
 
 Art by: [Lie Setiawan](https://web.archive.org/web/20220818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Lie%20Setiawan%22%5D)
 
-![Warhammer 40,000 Commander decks artwork 2](https://media.wizards.com/2022/images/daily/lJHZmQGZup.jpg)
+![Warhammer 40,000 Commander decks artwork 2](https://i.ormos.uk/ae/1b/ae1b983590068006091bb78066e4d86b18b14c6289a332ee8c1bba41ea12a48a.jpg)
 
 Art by: [Anton Solovianchyk](https://web.archive.org/web/20220818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Anton%20Solovianchyk%22%5D)
 
@@ -321,23 +321,23 @@ The collaboration includes three *Secret Lair* drops—*Secret Lair x Warhammer 
 
 And there's even more on the horizon for *Universes Beyond* and *Magic*.
 
-![Doctor Who brand logo](https://media.wizards.com/2022/images/daily/en_U9AI2XO0rq.png)
+![Doctor Who brand logo](https://i.ormos.uk/7f/20/7f20c32e6beaa07bc18d4e36b8e09dca96410d3875b0e0a858fa7da90b5649d5.png)
 
-![Universes Beyond Doctor Who artwork 1](https://media.wizards.com/2022/images/daily/VbWzNbcXTv.jpg)
+![Universes Beyond Doctor Who artwork 1](https://i.ormos.uk/38/d3/38d30f6d58f630819b4187143a1ee5503e234783913ede4722624e12bb1f85ec.jpg)
 
 Art by: [Justyna Dura](https://web.archive.org/web/20220818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%7c%5b%22Justyna+Dura%22%5d%7c%5b%22Justyna+Gil%22%5d)
 
-![Universes Beyond Doctor Who artwork 2](https://media.wizards.com/2022/images/daily/sk3IA7BBXl.jpg)
+![Universes Beyond Doctor Who artwork 2](https://i.ormos.uk/40/55/40555e5f8407788b1660fd7a2d20aa7fcf140b22c3ce09dbd219be5aac5b88a3.jpg)
 
 Art by: [Alexander Gering](https://web.archive.org/web/20220818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Alexander%20Gering%22%5D)
 
 *Magic* meets the TARDIS when the *Universes Beyond Doctor Who* collaboration arrives in 2023. With four Commander decks, special card treatments, Collector Boosters, and a *Secret Lair* as well, this collaboration has flavor and fun for fans of every Doctor from across 60 years of *Doctor Who* stories.
 
-![Secret Lair logo](https://media.wizards.com/2019/images/daily/V28pO3oDii.png)
+![Secret Lair logo](https://i.ormos.uk/b2/45/b24598b4413c9e218becb4f4b446e5b92754c2ce10a463498e669bbbc403afcb.png)
 
 Speaking of *Secret Lair*, did you know the August Superdrop is almost here?
 
-![Secret Lair August 2022 Superdrop Banner Image](https://media.wizards.com/2022/images/daily/9BPH4thgdG.jpg)
+![Secret Lair August 2022 Superdrop Banner Image](https://i.ormos.uk/f4/85/f4855e8ecda5a326c076da32928bb069080a6415e80b46a2a0d373e8e586aa3f.jpg)
 
 Hop over to [MagicSecretLair.com beginning at 9 a.m. PT August 22 to see all the incredible drops available for preorder](https://web.archive.org/web/20220818000000/https://secretlair.wizards.com/?utm_source=daily_mtg&utm_medium=article_announcement&utm_campaign=august-superdrop-2022)!
 

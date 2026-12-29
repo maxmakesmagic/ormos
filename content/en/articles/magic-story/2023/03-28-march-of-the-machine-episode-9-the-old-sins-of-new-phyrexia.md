@@ -111,7 +111,7 @@ They protect.
 
 Like motes of dust, they travel the winds toward their destination. Some wrap about the throat of a thrashing sea monster, holding it in place long enough for a crew of sailors to sever its heads. Others make their way to temples. The gods who call it home matter not; supplicants in need of protection soon find it. The black oil smeared across a fleeing woman's arm miraculously avoids her wounds; a javelin thrower turns the second before he would have found himself skewered.
 
-![](https://media.wizards.com/2023/images/daily/9xBoG1mFIPUF.jpg)
+![](https://i.ormos.uk/b3/46/b346e3466801b4c6aa65c29380eafd15a809131238294f2f734dab95cd257147.jpg)
 
 Art by: [Dominik Mayer](https://web.archive.org/web/20230328000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Dominik%20Mayer%22])
 
@@ -155,7 +155,7 @@ The Multiverse is afraid of New Phyrexia.
 
 Very well. Let Zhalfir look after that.
 
-![](https://media.wizards.com/2023/images/daily/ZUJskgSsmLV9.jpg)
+![](https://i.ormos.uk/f3/de/f3debac73334253ef82a632e8873a979afd03db418d974ce8068b047d8b6ee5b.jpg)
 
 Art by: [Chris Rallis](https://web.archive.org/web/20230328000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Chris%20Rallis%22])
 
@@ -249,7 +249,7 @@ When the praetor turns to behold the splendor of their valor, he laughs, for he 
 
 "Look around," Teferi calls. "It seems to me New Phyrexia's the one getting left behind."
 
-![](https://media.wizards.com/2023/images/daily/oCPcuyNyToIo.jpg)
+![](https://i.ormos.uk/7d/64/7d64bee42179cd10d4813a8f5024295e5ea5f76a4870db8e51b28389a09a081f.jpg)
 
 Art by: [Chris Rallis](https://web.archive.org/web/20230328000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Chris%20Rallis%22])
 
@@ -357,7 +357,7 @@ He hates it. As his magic works on Norn's body, tearing porcelain from wire, he 
 
 Violence, even in the service of the greater good, should never be easily wrought.
 
-![](https://media.wizards.com/2023/images/daily/2VfZOe0Pe08P.jpg)
+![](https://i.ormos.uk/5c/ba/5cba4683595e3b8b52b3989448b816dda4fe785d36baf1f0951db22d47f5ba02.jpg)
 
 Art by: [Scott Murphy](https://web.archive.org/web/20230328000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Scott%20Murphy%22])
 

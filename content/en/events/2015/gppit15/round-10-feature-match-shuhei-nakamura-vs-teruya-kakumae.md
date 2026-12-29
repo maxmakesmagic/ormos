@@ -58,7 +58,7 @@ This weekend, Czech pro Martin Jůza decided to make the trip to Kobe and convin
 
 Kakumae decided to bring a more Green heavy version of Atarka Red with him. Featuring the standard suite of Atarka red cards–[Become Immense](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Become+Immense), [Monastery Swiftspear](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear), and [Temur Battle Rage](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Battle+Rage), he decided to dip more heavily into Green for cards like [Scythe Leopard](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scythe+Leopard) and [Den Protector](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector). Throughout yesterday, Kakumae was seen crushing his opponents in no time flat.
 
-![](http://media.wizards.com/2015/events/gpkob15/R10_kakumae_nakamura.jpg)  
+![](https://i.ormos.uk/25/25/252595c9301c757e71fe326f4e4c9d6444f8d963ce71ed045b5a11dbf174dc31.jpg)\
 *Teruya Kakumae (left) and Shuhei Nakamura (right)*
 
 # The Games
@@ -69,7 +69,7 @@ Game 1 started off quickly for Kakumae with a [Scythe Leopard](https://web.archi
 
 Despite the early roadblocks that Nakamura put up, Kakumae's early aggresion was able to drop the Pro Tour Hall of Famer down to 10.
 
-![](http://media.wizards.com/2015/events/gpkob15/R10_kakumae.jpg)  
+![](https://i.ormos.uk/10/67/106717e63c924606ec5569f6203b1dd385ba48304b676379f912ffc91c6e5da4.jpg)\
 *Teruya Kakumae*
 
 From there it was elementary for Kakumae. He untapped and attacked with his [Den Protector](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector). Without a potential blocker from Nakamura, Kakumae used [Become Immense](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Become+Immense) and [Titan's Strength](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titan%27s+Strength) to take the first game.
@@ -80,7 +80,7 @@ Kakumae exploded early in Game 2 with a pair of [Monastery Swiftspear](https://w
 
 The only answer Nakamura had on his fourth turn was a [Foul-Tongue Invocation](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foul-Tongue+Invocation), which removed a Swiftspear and padded Nakamura's life total to a seemingly healthy 14.
 
-![](http://media.wizards.com/2015/events/gpkob15/R10_nakamura.jpg)  
+![](https://i.ormos.uk/10/cf/10cff18d7da256a5995b4a7d16129448abbb7d57baac438c66172b2bd5e275f6.jpg)\
 *Shuhei Nakamura*
 
 Unfortunately for Nakamura, 14 was not healthy enough; Kakumae untapped and cast [Become Immense](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Become+Immense) and [Temur Battle Rage](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Battle+Rage) on his Swiftspear to take the match and remain undefeated at Grand Prix Kobe 2015

@@ -61,7 +61,7 @@ Even as we finish up our tour of *Magic 2015*, the next set looms on the horizon
 
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_jd5w4y8jud.png)
 
-![](http://media.wizards.com/2014/events/gpslc14/jensen_d11.jpg)
+![](https://i.ormos.uk/55/42/5542a6d8793c77ea6f2131c0385de4350f6d836d55eba9f07252b964ca817aa1.jpg)
 
 "I like Sarkhan, the Dragonspeaker. It's liken a [Stormbreath Dragon](https://web.archive.org/web/20140906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) that can't be killed by sorcery speed removal, and even some instant speed I think. In general, I really like Planeswalkers." 
 
@@ -69,7 +69,7 @@ Even as we finish up our tour of *Magic 2015*, the next set looms on the horizon
 
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_418qct0i98.png)
 
-![](http://media.wizards.com/2014/events/gpslc14/pardee_d1.jpg)
+![](https://i.ormos.uk/d7/91/d791165ac1737125ed8a1df006c5b09859441949dfd9bb735bd229984eb4324a.jpg)
 
 "I really like Mantis Rider. That card is sweet. I like aggressive creatures. It seems like the perfect aggressive midrange creatures; It can block the aggressive decks and clock the control decks pretty well."
 
@@ -85,7 +85,7 @@ Even as we finish up our tour of *Magic 2015*, the next set looms on the horizon
 
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_iskmjq2jd9.png)
 
-![](http://media.wizards.com/2014/events/gpslc14/stern_d1.jpg)
+![](https://i.ormos.uk/db/09/db099abb43c1d1ee8508bccb5ad30b6a3f7237eacdc5c761dfe7b2fe0037b780.jpg)
 
 "Fetch lands and Mantis Rider. I'm most interested in playing is [Courser of Kruphix](https://web.archive.org/web/20140906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) with fetch lands. The new Lighting Angel, Mantis Rider, is really good too. I'm also looking forward to the Draft format: Any format with multicolor cards and triple color costs is going to be interesting." 
 

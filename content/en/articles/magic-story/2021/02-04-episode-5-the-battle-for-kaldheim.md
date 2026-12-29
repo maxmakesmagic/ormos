@@ -89,7 +89,7 @@ render_recovery: []
 ---
 Far above the Feltmark, wheeling between the columns of smoke that rose from the many chimneys of the Beskir Stronghold, a raven sailed through the air. A raven, it is known, can cover a hundred miles in a day, and this one had done just that. It had passed over the high ridges of the Tusk mountains, seen the fire giants scaling the cliffsides while Tuskeri braveswords rolled cut logs and boulders to knock them back to earth. The raven, with one black and inscrutable eye, had watched the Skelle gather in their marshes and swear oaths by blood, readying for war. It had followed the coast for some time, where longships dotted the horizon, the greatest fleet of the age riding the wind westward, to the one place in Bretagard that all flock to in times of crisis.
 
-![Bretagard Stronghold](https://media.wizards.com/2020/images/daily/c4rd4r7_Bretagard-Stronghold.jpg)
+![Bretagard Stronghold](https://i.ormos.uk/c8/8e/c88efea09636b3147d27ff96efeb9ac276529a8d0d05aa52bd2a4e7e61468c93.jpg)
 
 Bretagard Stronghold | Art by: [Jung Park](https://web.archive.org/web/20210204000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jung%20Park%22%5D)
 
@@ -115,7 +115,7 @@ Rune-Eyes stood from her seat. "This is Tyvar, of Skemfar, and Kaya, of—elsewh
 
 "No serpent-kissing elf can call himself my friend," growled Fynn. "Least of all their prince."
 
-![Fynn, the Fangbearer](https://media.wizards.com/2020/images/daily/c4rd4r7_Fynn-Fangbearer.jpg)
+![Fynn, the Fangbearer](https://i.ormos.uk/ab/13/ab1362195fa006ba734712eefdaac1aeac8b16f8d33f31f177ba94288c9cfcda.jpg)
 
 Fynn, the Fangbearer | Art by: [Lie Setiawan](https://web.archive.org/web/20210204000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Lie%20Setiawan%22%5D)
 
@@ -145,7 +145,7 @@ A moment of silence passed between them. Fynn was the first to break it. "But wi
 
 "There is one, yet, who can wield it," came a voice from the darkened corner of the room where the light of the braziers didn't quite reach. A fifth figure stepped from the shadows—an old man, in a long, heavy traveling cloak. There was a raven perched on his shoulder. "The god for whom the sword was meant. Halvar, God of Battle."
 
-![Strategic Planning](https://media.wizards.com/2020/images/daily/c4rd4r7_yEc35Lu1Ji.jpg)
+![Strategic Planning](https://i.ormos.uk/45/ef/45ef41a3a9edb6c4d8c69a08df38b668455a35bdf8348fd1930f51331d195bab.jpg)
 
 Strategic Planning | Art by: [Donato Giancola](https://web.archive.org/web/20210204000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Donato%20Giancola%22%5D)
 
@@ -177,7 +177,7 @@ But Tyvar's eyes, as he turned to face her, locked on to something else. A shado
 
 She saw the rest in individual moments, separate frames as she fell: the raven, its wing bent into an unnatural position; Tyvar and Arni, arms wheeling around them as they started to fall, grabbing for handholds that weren't there; above them all, a massive horned figure with two leathery, ragged wings, carrying a heavy-looking, long-handled axe.
 
-![Varragoth, Bloodsky Sire](https://media.wizards.com/2020/images/daily/c4rd4r7_Varragoth-Bloodsky-Sire.jpg)
+![Varragoth, Bloodsky Sire](https://i.ormos.uk/5f/da/5fda25bdbf188159261e223901a45fc1524fdc29da50069a9472fb8f20133b4e.jpg)
 
 Varragoth, Bloodsky Sire | Art by: [Tyler Jacobson](https://web.archive.org/web/20210204000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Tyler%20Jacobson%22%5D)
 
@@ -201,7 +201,7 @@ With effort, she pulled them all back to corporeal form, and at once, they were 
 
 Arni was the one that caught the branch along the bank; with Kaya's help, they hauled Tyvar out of the water. He was still gasping for air, clutching his arms as if freezing. It was lucky, she guessed, that the draugr on all sides seemed too surprised to take a swing at them before she'd found her footing again.
 
-![Grim Draugr](https://media.wizards.com/2020/images/daily/c4rd4r7_Grim-Draugr.jpg)
+![Grim Draugr](https://i.ormos.uk/e8/37/e837dda1284d188d6cdec20f179a94cbab3ca9188cb0a64a7b6d926131d3416b.jpg)
 
 Grim Draugr | Art by: [Grzegorz Rutkowski](https://web.archive.org/web/20210204000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Grzegorz%20Rutkowski%22%5D)
 
@@ -223,7 +223,7 @@ Over the dead-choked fields rose a sound Kaya had never heard before. A few chan
 
 It sounded again, and Kaya followed it to the gentle curve of a hill some ways off. A line of figures had begun to form—most carried shields of bronze, stained with the green patina of age. Some carried spears, some swords. Kaya only needed to see how Tyvar looked at them to know who they were: the elves of Skemfar, marching to war.
 
-![Harald, King of Skemfar](https://media.wizards.com/2020/images/daily/c4rd4r7_Harald-Showcase.jpg)
+![Harald, King of Skemfar](https://i.ormos.uk/6f/a1/6fa1b871842783a5931475158aa81233dda763224513aad730bb9deaeae43cd3.jpg)
 
 Harald, King of Skemfar | Art by: [Collin Estrada](https://web.archive.org/web/20210204000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Collin%20Estrada%22%5D)
 
@@ -245,7 +245,7 @@ An earth-trembling footstep shook her from her trance, freezing her where she st
 
 Just as it began to move toward her, there was a splashing sound to Kaya's left. She saw, hanging in the air, the most unlikely thing: a dolphin. Oddly majestic, almost pristine in the middle of all the chaos and carnage. It was arcing through the air toward her, gray skin wet and sleek—it must have jumped from the whitewater rapids next to her, Kaya realized. Seamlessly, that shining skin billowed back into the shape of a cloak, and the creature landed on now human legs; the cloak settled on slender, brown shoulders. In front of Kaya and the troll stood a middle-aged woman with wild, unbound hair. She said nothing, only raised her hands. As her eyes glowed with shifting, multi-colored light, Kaya realized she was looking at one of the gods of Kaldheim.
 
-![Cosima, God of the Voyage](https://media.wizards.com/2020/images/daily/c4rd4r7_Cosima-Voyage.jpg)
+![Cosima, God of the Voyage](https://i.ormos.uk/8d/55/8d553c20d6557a34c41af82a480c29d1f19f407c763ace07caf94fb91de2d210.jpg)
 
 Cosima, God of the Voyage | Art by: [Andy Brase](https://web.archive.org/web/20210204000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Andy%20Brase%22%5D)
 
@@ -289,7 +289,7 @@ Kaya set her weight into a balanced stance and took a deep breath. Yeah, she cou
 
 The first of Varragoth's demons stepped out of the crowd, shoving draugr aside. There were two more behind him, and who knew how many beyond that. She bent her knees, prepared again to leap forward—and was interrupted by the familiar sound of a horn blowing, much closer this time.
 
-![Warhorn Blast](https://media.wizards.com/2020/images/daily/c4rd4r7_Warhorn-Blast.jpg)
+![Warhorn Blast](https://i.ormos.uk/43/bf/43bf70e9bd2b0d2d737dbbe12ec0af33ffb9350dcd581ce918effe2f5f21ab84.jpg)
 
 Warhorn Blast | Art by: [Bryan Sola](https://web.archive.org/web/20210204000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Bryan%20Sola%22%5D)
 
@@ -361,7 +361,7 @@ The closest draugr had formed into ranks, marching toward Kaya and Harald at a s
 
 She was watching the demons rise on those black wings—that's why she saw it. A roiling, stretching pattern across the sky, like the very air was wearing thin. It began to tear, spilling that divine light—another rift in the world, like the one the draugr still spilled out of. There was something different about this one, though. Where the sky was held taut, she could make out something, pressing into the back of the developing rift like a hand against cloth. With a sound like thunder, it tore open.
 
-![Koma's Coil](https://media.wizards.com/2020/images/daily/c4rd4r7_Komas-Coil.jpg)
+![Koma's Coil](https://i.ormos.uk/f9/8c/f98cc5a1bce9dcfd78b222b9a8ddbe548dc132ce09d883796f092f85390e5dc2.jpg)
 
 Koma's Coil Token | Art by: [Simon Dominic](https://web.archive.org/web/20210204000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Simon%20Dominic%22%5D)
 
@@ -375,7 +375,7 @@ As the serpent reached the rift into Karfell, it paused. Those great gaping nost
 
 Kaya's relief was so great she almost didn't notice the other beings spilling out of the rift Koma had just torn open. Angels, it looked like, with great feathered wings of white and black and brown and red, armed and armored, many of them roaring with sudden and startling fury. Not angels, she realized after a moment—Valkyries. Inga had told her about them. Arbiters of judgement, guardians of the heroic souls forever fighting and feasting in Starnheim. They slammed into the demons from above, feathered wings tangling with leather membrane as they tumbled out of the air together or rebounded off clashing steel.
 
-![Starnheim Unleashed](https://media.wizards.com/2020/images/daily/c4rc4r7_DzXSp163p3.jpg)
+![Starnheim Unleashed](https://i.ormos.uk/c9/13/c913c8af1a9a7952e9567f1250f4a247a3c2889a4cf536ac650d888db2caefb9.jpg)
 
 Starnheim Unleashed | Art by: [Johannes Voss](https://web.archive.org/web/20210204000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Johannes%20Voss%22%5D)
 
@@ -395,7 +395,7 @@ The stranger twitched their head away from the arcing weapon—in the right dire
 
 That didn't sound like the name of a Kaldheimr. "Great. We'll handle the rest of the introductions later."
 
-![Shard Token](https://media.wizards.com/2020/images/daily/c4rd4r7_Shard-Token.jpg)
+![Shard Token](https://i.ormos.uk/a0/2f/a02f1fb15bde355efb4351062e0d528666d9cc17aab87fc7fcad4a0897f2ab05.jpg)
 
 Shard Token | Art by: [Aaron Miller](https://web.archive.org/web/20210204000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Aaron%20Miller%22%5D)
 
@@ -413,7 +413,7 @@ Kaya didn't even have time to exhale. Behind them came a sudden rushing sound, l
 
 Kaya didn't know if the draugr were mindless undead, but they were at the very least slow-witted; they didn't notice their reinforcements cut off. Across the field, she saw the demons who weren't engaged with the Valkyries take flight, panic finally overcoming their bloodlust. She turned to find Halvar standing, the Sword of the Realms pointing straight up into the air. Light poured from it in a dazzling, kaleidoscopic rush. Behind him, something caught her eye: motion, in one of the windows of the village across the bridge. There, the moony, wide-eyed face of a child stared, open-mouthed, as the god of battle sealed up the holes in the world. *Yeah*, thought Kaya. *This one will make a pretty good saga.*
 
-![Halvar, God of Battle](https://media.wizards.com/2020/images/daily/c4rd4r7_eksa2B405m.jpg)
+![Halvar, God of Battle](https://i.ormos.uk/e1/ff/e1ff2e255f5eb49da836343287301cc3caffe9899a52997d68617d3d1abb4c72.jpg)
 
 Halvar, God of Battle | Art by: [Lie Setiawan](https://web.archive.org/web/20210204000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Lie%20Setiawan%22%5D)
 
@@ -453,7 +453,7 @@ Harald, too, was close by, flanked by a retinue of brass-armored honor guard. He
 
 "We broke the draugr lines and drove off their main body," said Sigrid. "Our scouts are pursuing the stragglers, but we'll never catch them all. Unless draugr melt in the warmer months, we'll be dealing with them for years. But any trouble they cause will be nothing compared to the demons that escaped."
 
-![Sigrid, God-Favored](https://media.wizards.com/2020/images/daily/c4rd4r7_Sigrid-God-Favored.jpg)
+![Sigrid, God-Favored](https://i.ormos.uk/98/fe/98fec8c80f702dd7e6cfd5947d8d51c6119df8b7ff10a2704cb65c4e9577d7ac.jpg)
 
 Sigrid, God-Favored | Art by: [Johannes Voss](https://web.archive.org/web/20210204000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Johannes%20Voss%22%5D)
 
@@ -481,7 +481,7 @@ Kaya looked at them in surprise. It was hard to believe that name mentioned here
 
 Esika was dying. That wasn't supposed to happen—she was a god. It was by her hand, in fact, that the gods were freed from their mortality, from aging, from that final closing in of the dark. It was Esika who brewed the potion of divinity from the sap of the World Tree, the draught that kept death at bay, and yet she could feel the life escaping her. Running down her arms, her body, her face. She couldn't move her legs—she would have fallen to the ground by now, if the monster who had done this was not holding her up with one raw, flesh-colored claw. It tilted her to one side, regarding her with those dark, empty eye sockets. It had found her, this thing, in her sanctum, the place where she drew the sap and brewed the Cosmos Elixir. Nobody—nothing—had ever found her here.
 
-![Esika, God of the Tree](https://media.wizards.com/2020/images/daily/c4rd4r7_Esika-Tree.jpg)
+![Esika, God of the Tree](https://i.ormos.uk/6a/b8/6ab8af23c740b478ca015819776fbf7bbae72aa63d3df64b1442ef7fc3e815d8.jpg)
 
 Esika, God of the Tree | Art by: [Collin Estrada](https://web.archive.org/web/20210204000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Collin%20Estrada%22%5D)
 
@@ -493,7 +493,7 @@ Esika tried to raise her arms—she had never been a warrior, not like Halvar or
 
 She watched, helpless, as the monster reached the well. What poison would it use? What corruption would it seed in this most sacred place?
 
-![Tyrite Sanctum](https://media.wizards.com/2020/images/daily/c4rd4r7_Tyrite-Sanctum.jpg)
+![Tyrite Sanctum](https://i.ormos.uk/78/6d/786d940c3399d8e1f17c94cde94b994240a3e63a89b6e255d9605fc5690f70dd.jpg)
 
 Tyrite Sanctum | Art by: [Volkan Baga](https://web.archive.org/web/20210204000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Volkan%20Baga%22%5D)
 
@@ -507,6 +507,6 @@ The light in the room seemed to be fading, or maybe that was just her vision goi
 
 From the other side of the portal came a sound so unearthly and strange, she almost didn't recognize it as a voice: "*Welcome back, Vorinclex. We step ever closer to perfection.*"
 
-![Vorinclex, Monstrous Raider](https://media.wizards.com/2020/images/daily/c4rd4r7_Vorinclex-Showcase.jpg)
+![Vorinclex, Monstrous Raider](https://i.ormos.uk/d3/39/d3395b172975d153af414a1136d92b5e35b521c88872fa48fd6227b1cc7ba701.jpg)
 
 Vorinclex, Monstrous Raider | Art by: [Richard Luong](https://web.archive.org/web/20210204000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Richard%20Luong%22%5D)

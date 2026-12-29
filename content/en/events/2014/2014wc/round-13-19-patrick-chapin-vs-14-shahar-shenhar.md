@@ -69,7 +69,7 @@ They came to the table in a mock-argument about which of them had earned their w
 
 They compared decklists and agreed that Shenhar's Sidisi-Whip was a favorite against Chapin's Abzan Midrange.
 
-![](http://media.wizards.com/2014/events/2014WC/r13_chapin_shenhar.jpg)
+![](https://i.ormos.uk/ff/53/ff539d798ee85f61e2b259457d4a695a0d47d28f3b45067a9279127fc381f1f0.jpg)
 
  *Despite a rough match-up against Shahar Shenhar, Patrick Chapin was looking to overcome odds to secure his spot in the Top 4.* 
 
@@ -81,7 +81,7 @@ Chapin led off with [Thoughtseize](https://web.archive.org/web/20141203000000/ht
 
 Shenhar upped Ashiok again and it was another miss. He played Sidisi and got a zombie in the bargain. Brimaz swung at the planewalker. Shenhar declined to risk a double-block, simply eating the token and letting Ashiok fall to four. On his turn Ashiok finally hit a [Courser of Kruphix](https://web.archive.org/web/20141203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix), but by then Chapin was ready with [Hero's Downfall](https://web.archive.org/web/20141203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall). Shenhar dispatched Brimaz and got in for 6 damage, but Chapin was quick to rebuild his defenses. Soon he was safe behind [Courser of Kruphix](https://web.archive.org/web/20141203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) and a replacement Brimaz. 
 
-![](http://media.wizards.com/2014/events/2014WC/r13_shenhar.jpg)
+![](https://i.ormos.uk/14/7e/147edba930f81411f9acd218117e713e1a98812dd50699b34671218ddbce1599.jpg)
 
  *Shenhar seeks leverage in a good match-up.* 
 
@@ -101,7 +101,7 @@ Chapin swung out with the team at Ashiok. Thanks to the Cut in hand it would be 
 
 Shenhar's turn-three Ashiok met [Hero's Downfall](https://web.archive.org/web/20141203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall), and [Thoughtseize](https://web.archive.org/web/20141203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) from Chapin left him with a hand of two [Murderous Cut](https://web.archive.org/web/20141203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut), [Hero's Downfall](https://web.archive.org/web/20141203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall), and [Soul of Innistrad](https://web.archive.org/web/20141203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Innistrad). Seeing all that, Chapin knew he was in for a grindy game. Fortunately his deck was serving up the appropriate goods. [Abzan Charm](https://web.archive.org/web/20141203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm)s drew him extra cards and scry-lands kept the blanks at bay. 
 
-![](http://media.wizards.com/2014/events/2014WC/r13_chapin.jpg)
+![](https://i.ormos.uk/1c/7c/1c7ca730ef6a1f391561817e7c701978d56f9119890710b80a92038a5f350a3e.jpg)
 
  *Chapin presses his advantage, a clinch for Top 4 drawing near.* 
 

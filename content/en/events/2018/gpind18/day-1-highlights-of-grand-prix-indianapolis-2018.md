@@ -56,13 +56,13 @@ Eight rounds of Team Limited took place today, and any team that fared 6-2 or be
   
  As we shut the lights out, take a peek at the top happenings this exciting Saturday!
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_Day1Highlights_Venue.jpg)
+![](https://i.ormos.uk/52/eb/52eb9350eef1ebbc3d96c407c0bfe9f7b1c99d77e3135d4dd297083a5fd1bd17.jpg)
 
 # Three Blazing-Hot Teams to Watch
 
 #### Damo Da Rosa-Froehlich-Stark
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_Day1_DamoDaRosaFroehlichStark.jpg)
+![](https://i.ormos.uk/0a/07/0a070813a1f0e28c37cfa5964a87a2c09a4d0e8c481164b9c2a5ffad7fe127fa.jpg)
 
 This wasn't the first time that (7) Damo Vitor Damo da Rosa, Eric Froehlich and Ben Stark teamed up together. Most recently, at Grand Prix Santa Clara, they put their rapport to the test, and they placed 19th overall. The three members were also teammates for the [Pro Tour Team Series](/en/articles/event-coverage/undated/2017-18-pro-tour-team-series-leaderboard), a race that they currently sit in an impressive second place.
 
@@ -70,7 +70,7 @@ As the only team in the room comprised of three Pro Tour Hall of Famers, the thr
 
 #### Jůza-Nakamura-Burkhart
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_Day1_BurkhartNakamuraJuza.jpg)  
+![](https://i.ormos.uk/fd/89/fd8930958ef5bf9808baf8332418c1f72f4a907d6ccfdaf0a1815f57a88f07a7.jpg)\
 *(5) Martin Jůza, Shuhei Nakamura and Corey Burkhart*  
 *"Team Japan"*
 
@@ -82,7 +82,7 @@ Among them were 64 Grand Prix Top 8s with 12 victories and with any luck, that s
 
 #### Turtenwald-Jensen-Duke
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_Day1_TeamTurtenwaldJensenDuke.jpg)  
+![](https://i.ormos.uk/b6/0d/b60df82d2b87c31d0d78bb520a5527f0a928ab5d05f90f4e8a4b385a78a8f87a.jpg)\
 *"But... Did you forget that I'm the World Champion."*
 
 And of course, as with any Team tournament of late, we have to consider Peach Garden Oath as the strongest contenders seriously. (3) Owen Turtenwald, (8) William Jensen, and (2) Reid Duke were all ranked within the Top 25, and that also means PGO was the highest-ranked team in the tournament hall (for the umpteenth time!).
@@ -91,7 +91,7 @@ Turtenwald has 24 Grand Prix Top 8s, while Jensen and Duke have 25 and 23 respec
 
 # Indianapolis, the City of Blessings
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_Day1_Indianapolis.jpg)
+![](https://i.ormos.uk/28/a7/28a74d9a2be0fcb57c50b146a1aa23faa24aef8e6986bf70c17d4392d4e3847f.jpg)
 
 According to USA Today, Indianapolis was voted as the No. 1 convention destination in the country. Yes, numero uno! A city known for blockbuster events, Indianapolis has likewise picked up approval for a prospering culinary scene, thriving cultural institutions, and legendary hospitality.
 
@@ -105,7 +105,7 @@ Indeed, Indianapolis has got the city's blessing!
 
 Ascend is the new keyword from *Rivals of Ixalan*, and it unlocks different bonus on different cards - but only if you have the city's blessing! Cards like [Secrets of the Golden City](https://web.archive.org/web/20180121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Secrets+of+the+Golden+City) are decent, but it becomes way more powerful if you have ten permanents or more!
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_Day1_SethManfield.jpg)  
+![](https://i.ormos.uk/1c/3b/1c3be7e51e36fdea43d66c94220f41a48919cc657f3fbd404f759434c1206333.jpg)\
 *Seth Manfield playing against Josh Utter-Leyton in Round 1.*
 
 No. 1-Ranked Seth Manfield is the reigning Pro Tour *Ixalan* champion, and he was teamed up with Adam Bursavich and Ben Friedman. Not even seven minutes into Round 1, we witnessed Manfield amass ten permanents with his saucy White-Black Vampires deck.
@@ -186,24 +186,24 @@ Most people overlook how important our friends and family are. Who do you call w
 
 Our community is kept closely-knitted by these bonds between old friends, father and daughter, couples, and enthusiastic gamers. In our world, we fall in love with *Magic* and then seek to find others who share the same passion, by scouring through our social circle.
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_Day1_Maddock1.jpg)  
+![](https://i.ormos.uk/9b/a4/9ba4be25423405f4ff902ba469904d9075941ee703ea974724cbfafc9d045d21.jpg)\
 *Ainsley Maddock and Annika Maddock*
 
 This weekend, the Maddock sisters received a lot of attention for their excellent cosplay. Since there were plenty of vampires in Ixalan, they decided to immerse in the atmosphere with a couple of homemade outfits. One of them dressed up as a conquistador - possibly vicious - while the other dressed up as [Elenda, the Dusk Rose](https://web.archive.org/web/20180121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elenda%2C+the+Dusk+Rose)!
 
 Matt Poljanic, who called himself a casual player, was not their father. Poljanic had been friends with Todd Maddock since the girls were babies. "Since I was Todd's family friend for so long, the girls felt very comfortable being my teammates this weekend."
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_Day1_Maddock2.jpg)  
+![](https://i.ormos.uk/fd/df/fddfcd2194ccf588535741c63167710c5c4d7ad49080d4962a7c519512521605.jpg)\
 *Applying a cosmetic [Vampire's Bite](https://web.archive.org/web/20180121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire%27s+Bite)!*
 
 But why didn't Daddy Todd just team up with his two little girls? Upon a bit of prying, Todd shared with us that he had aspirations of his own. "I would have loved to play with both my daughters, but they still have a lot to learn. I hope to qualify for the Pro Tour one day, so I decided to play with two players who are more experienced. This is why I got Matt to team up with my daughters. Both my wife and I trust him."
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_Day1_Maddock3.jpg)  
+![](https://i.ormos.uk/41/52/415257760b53b47b8e6f41f190b92a5ededc6807740e07aa2efa84721533d247.jpg)\
 *Annika Maddock, Matt Poljanic, Ainsley Maddock, and Todd Maddock*
 
 "Yea, the girls know what they're doing. They built a Vampire deck (double [Legion Lieutenant](https://web.archive.org/web/20180121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Legion+Lieutenant)) and a Merfolk deck themselves. They know the rules of the games, but I still watch over them when they're playing."
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_Day1_Maddock4.jpg)  
+![](https://i.ormos.uk/35/d4/35d498219d0a3bfd1847132d4870e97ed365ab249d18f0a000e6167d5e730639.jpg)\
 *"Some help would be nice! Thanks!"*
 
 According to the sisters, they have played *Magic* for around three-and-a-half years. "We live in Michigan, and we love everything about *Magic*! There was one time, we even met Andrew Elenbogen and Max McVety, and they taught us how to improve. We had some Sealed Deck practice to get ready for this tournament."
@@ -212,7 +212,7 @@ Elenbogen and McVety not only have two Grand Prix Top 8s each but also had great
 
 Poljanic: "We would like more players to play *Magic*, boys and girls alike. For Ainsley and Annika, they're learning new words, playing a game they love, interacting with other gamers, cosplaying, and having the best time of their life. The attention they've received so far is also positive and filled with support. *Magic* is not just about playing *Magic*. *Magic* is about spending time with your friends and family. It has been interesting watching these girls grow up!"
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_Day1_Maddock5.jpg)  
+![](https://i.ormos.uk/ec/ac/ecac8263c3fff442adb26bc9d32dad20e6c8edfe863e8cfc57295d05de00d1c5.jpg)\
 *A* Magic *pro in the making.*
 
 Win or lose, you might not remember it. But these avid fans of *Magic* will remember every Grand Prix they attend. It's critical that you have people in your life who you care for. In the end, it's not the years in your life that count. It's the life in your years.
@@ -239,7 +239,7 @@ While [Buccaneer's Bravado](https://web.archive.org/web/20180121000000/http://ga
 
 Only two teams went for a perfect 8-0 score after the first day. One was barely surprising, the other, a bit more. Eric Froehlich, (7) Paulo Vitor Damo da Rosa, Ben Stark—the ChannelFireball Hall of Famers, and Jason German, Joe Angelo, Adam Hicks, the unknown team for Rochester, Minnesota.
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_Day1_Undefeated1.jpg)
+![](https://i.ormos.uk/aa/54/aa5482602b4058e656385955fa5032ea24d95e332a8f9e662a1bc0ac49e2f3f0.jpg)
 
 "The last format was tough for us as a team," Froehlich said. "*Ixalan* was a tough format." Though Team Limited is well known as the format where the pros can minimize variance, *Ixalan* Limited proved a sticky wicket for even those hardened vets. "We still went X-2-1, which is a fine finish, but we were still disappointed."
 
@@ -247,7 +247,7 @@ Froehlich feared that *Rivals of Ixalan* would be more of the same, but was surp
 
 In the final round, they defeated Matt Costa, Dave Shiels and Adam Snook—not slouches themselves, and The team of Froehlich, Damo da Rosa, and Stark sail across over the first day's hurdle.
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_Day1_Undefeated2.jpg)
+![](https://i.ormos.uk/bd/20/bd202e42be7a825ce0b689f15ec59a57d49671f42506e68d1d4bdbbb0d2ea948.jpg)
 
 On the flip side of the pro coin, the other undefeated team are rank amateurs, bucking Froehlich's ideas, and wiggling their way into the top spot. Adam Hicks, Jason German, and Joe Angelo had to win some squeakers, but they got there.
 
@@ -265,6 +265,6 @@ Now in their fourth Grand Prix as a team, they are an oiled machine, and they ea
 
 These two teams—the Pros and the Amateurs—will undoubtedly square off tomorrow, and we'll see who makes it out alive.
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_Day1_Undefeated3.jpg)
+![](https://i.ormos.uk/66/99/669975151c6b3db75d620b5fb57fa8ff2431337083b23bab766d7dcecddad28a.jpg)
 
 Tomorrow, 69 teams—207 players—will return to the Indiana Convention Centre and build three new decks from fresh boosters. After that, the relentless runs to the top ensue!

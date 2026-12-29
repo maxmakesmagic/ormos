@@ -58,20 +58,20 @@ Enjoy!
 
 # Forged in Stone
 
-![](http://media.wizards.com/2014/images/daily/c14_prodtuct_white_en.jpg)
+![](https://i.ormos.uk/ce/d8/ced825adb13513a9d3fb7b0a13fe2ad53c037c159a5610f9eea0795756859817.jpg)
 
 # Peer Through Time
 
-![](http://media.wizards.com/2014/images/daily/c14_prodtuct_blue_en.jpg)
+![](https://i.ormos.uk/fd/bb/fdbb2bb259c9bf2c1fed0e39b3967586dc3e41882fb55f106c3bc90891403049.jpg)
 
 # Sworn to Darkness
 
-![](http://media.wizards.com/2014/images/daily/c14_prodtuct_black_en.jpg)
+![](https://i.ormos.uk/86/33/8633ef6b0d3a9d697fc5bc3e4d277c2fdd08450bfe282eae8b0f655c22bc154e.jpg)
 
 # Built from Scratch
 
-![](http://media.wizards.com/2014/images/daily/c14_prodtuct_red_en.jpg)
+![](https://i.ormos.uk/61/c5/61c5a0909ef7a4aa3cb9217dae183523061647bf9c09d2a0cad43abca2ff219f.jpg)
 
 # Guided by Nature
 
-![](http://media.wizards.com/2014/images/daily/c14_prodtuct_green_en.jpg)
+![](https://i.ormos.uk/cb/e2/cbe2dde562f7fca209e4f46b17f3fdef5baaf72138b91fb9de44831eb982b4af.jpg)

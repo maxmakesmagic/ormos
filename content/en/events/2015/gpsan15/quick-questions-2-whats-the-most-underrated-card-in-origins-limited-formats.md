@@ -56,28 +56,28 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsan15/gpsan15_qq_edel.jpg)  
+![](https://i.ormos.uk/5e/f2/5ef2c9340fd177be33826407c75753d04f79ac89169a47ea97154d6df4d51d22.jpg)\
 *Willy Edel*
 
 **Willy Edel:** [Aspiring Aeronaut](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aspiring+Aeronaut) - it's two flying bodies, and there’s also the artifact synergy to consider.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsan15/gpsan15_qq_saito.jpg)  
+![](https://i.ormos.uk/ad/37/ad37ebb916e2050c20d7579d293890a06fb3926d9edad7035c62c10ad6991d02.jpg)\
 *Tomoharu Saito*
 
 **Tomoharu Saito:** [Volcanic Rambler](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Rambler). It’s good at closing out both short games and long games.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsan15/gpsan15_qq_denicola.jpg)  
+![](https://i.ormos.uk/69/38/693864310cedde89aa6c22ac93daa5aacdf8ec284194114e4e5b78cd09c29c47.jpg)\
 *Nicolás de Nicola*
 
 **Nicolás de Nicola:** [Fiery Impulse](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Impulse).
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsan15/gpsan15_qq_sanchez.jpg)  
+![](https://i.ormos.uk/68/cf/68cffabc6f51003edadfa4c95521f7759da7c8be94df441a7111957ddf5ca6f4.jpg)\
 *Maximiliano Sanchez*
 
 **Maximiliano Sanchez:** [Cobblebrute](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cobblebrute).

@@ -56,7 +56,7 @@ After fifteen rounds of Modern, with a total of 1,539 others eliminated, only ei
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbar18/t8-dominguez.jpg)
+![](https://i.ormos.uk/57/9e/579ea7a355d030bfc7212ddab9b685ea0d971f0b347882157e115462baea2b4d.jpg)
 
 **Name:** Javier Dominguez
 
@@ -84,7 +84,7 @@ Jeskai. I wanted to beat Humans.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbar18/t8-dagen.jpg)
+![](https://i.ormos.uk/b1/cc/b1ccb03b3433c99ad35686ad73f5081f552cc2a6db2ff85da526095223feafe8.jpg)
 
 **Name:** Pierre Dagen
 
@@ -112,7 +112,7 @@ White-Blue Control, I think I play it well and it is always relevant in any meta
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbar18/t8-deltour.jpg)
+![](https://i.ormos.uk/ba/d9/bad9e50aa7320f7cf657af43dadeff9a03264f91d75a663afd9a337ff52ea0b8.jpg)
 
 **Name:** Louis Deltour
 
@@ -140,7 +140,7 @@ KCI. I love playing combo decks and I felt like the field would still be unprepa
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbar18/t8-waugh.jpg)
+![](https://i.ormos.uk/a9/a2/a9a2b90005e090fb4b5057971cea500ebdf0da4b29e1f834a5a52a2699eb25e2.jpg)
 
 **Name:** Nick Waugh
 
@@ -168,7 +168,7 @@ Probably [Rest in Peace](https://web.archive.org/web/20180701000000/https://gath
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbar18/t8-poroszkai.jpg)
+![](https://i.ormos.uk/60/4f/604fff626d88107291027274fe0c98de7b2b0774374e2c79178a7bf2a1e59011.jpg)
 
 **Name:** Laszlo Poroszkai
 
@@ -196,7 +196,7 @@ No idea. My sideboard is boring.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbar18/t8-kuisma.jpg)
+![](https://i.ormos.uk/21/15/21150490a31206eecb57ffcf14ab169805e3bec5604bfcf7ef712c3ef5d9c411.jpg)
 
 **Name:** Matti Kuisma
 
@@ -224,7 +224,7 @@ GP Bologna Top 4, WMC Top 8.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbar18/t8-duroy.jpg)
+![](https://i.ormos.uk/0f/0b/0f0b4daf5c30e6035730ddf2decb6595de1cf48d28a742d29a1f4a6d0c091ca0.jpg)
 
 **Name:** Maxence Duroy
 
@@ -252,7 +252,7 @@ Grixis Shadow, I don't play much anymore and I have experience with it.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpbar18/t8-ballestin.jpg)
+![](https://i.ormos.uk/ee/ff/eeffeb1f744b1951c417b01c8866a0cfda227d87795a1dc54b0e2ba5b9c18e0b.jpg)
 
 **Name:** Daniel Ballestin
 

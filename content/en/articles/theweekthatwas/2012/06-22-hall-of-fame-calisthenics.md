@@ -83,7 +83,7 @@ render_recovery:
 ---
 Early next week, the ballots for the 2012–13 class of the Pro Tour Hall of Fame will be going out to both the player and selection committees to determine who will be enshrined alongside the likes of Jon Finkel, Kai Budde, and dozens of the game's best and brightest. This year's ballot is a challenging mix of players looking to improve on last year's near misses, like Patrick Chapin and William Jensen, and players new to the ballot like Masashi Oiso, Kenji Tsumura, and Paulo Vitor Damo da Rosa.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw200_logo.jpg)  
+![](https://i.ormos.uk/54/f7/54f7774927d3ec2109efc9be9e4edd9372c731473e2da2414b458cf09ef7e073.jpg)
 
 We will be talking much more about the Hall of Fame over the coming months and you can expect to see a lot of discussion about people's ballots in various columns and on social media—the Twitter hashtag is [#MTGHoF](https://twitter.com/#!/search/%23mtghof%20). And even if you don't have a ballot you can still chime in to the discussion.
 
@@ -91,7 +91,7 @@ I wanted to step back from the narrow focus of this year's ballot and take a bro
 
 I decided to reach out to a decidedly non-scientific sampling of players, commentators, and Hall of Famers for their Top 5 players to try and sort it out. I assigned 5 points for a first-place vote, 4 points for second, and so on, to determine the power ranking for the Top 5. I will also include some of the reasoning that respondents included when they made their Top 5 selections.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw200_finkel.jpg)
+![](https://i.ormos.uk/a6/12/a612ea3f3f60123fb6823b8977c2d46873b204391622b0e9f68578b729d816ca.jpg)
 
 *Jon Finkel*
 
@@ -105,7 +105,7 @@ Pro Tour Berlin Champion Luis Scott-Vargas also had Finkel in first place by the
 
 > I have Jon slightly edging out Kai on raw skill, but I'd question the credentials of anyone who doesn't think these are the two best players **Magic**‘s ever seen."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw200_budde.jpg)
+![](https://i.ormos.uk/20/a9/20a9d34dc9fb1c83020b9923fb46ae61dc7c74126f000c2607f26353e7b541cd.jpg)
 
 *Kai Budde*
 
@@ -115,7 +115,7 @@ First-time Hall of Fame nominee Kenji Tsumura felt there was one thing that made
 
 > He is the best player in **Magic** history and he is my hero. He won Pro Tour Chicago 2002, which was my first PT. I watched him through the weekend \[and\] realized that **Magic** is a skill game. I wanted to be the best player like Kai, but I realized that no one gets seven wins at the Pro Tour except Kai.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw200_nassif.jpg)
+![](https://i.ormos.uk/a2/81/a281e4b77d02f15b6c587c51afe7e3eb6eef2bae4839d7639e10a202dc673054.jpg)
 
 *Gabriel Nassif*
 
@@ -129,7 +129,7 @@ Pro Tour Hall of Famer Nassif got a fourth place vote from my boothmate, Pro Tou
 
 > My number four is easy—Gabriel Nassif. Stupid numbers of Top 8s, staggering will to win, and plenty of winning despite playing other games for a living.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw200_rosa.jpg)
+![](https://i.ormos.uk/5c/b7/5cb7748d4e9ade1f467b56f4c964badc95a958c534b395d5b05b0b829ca8fca9.jpg)
 
 *Paulo Vitor Damo da Rosa*
 
@@ -149,7 +149,7 @@ Finally, his teammate Luis Scott-Vargas had this to say:
 
 > Paulo is the player on this list I've played the most with and against, by an extremely wide margin. We have playtested together for years, and after watching countless matches as both a spectator and an opponent, I'm firmly convinced that he belongs in the Top 5. His technical play and theoretical grasp of **Magic** are incredibly good, and I certainly owe a lot of my success to how much I played with him. Luckily, his nine Pro Tour Top 8s make that a pretty easy argument to make, even for those who haven't seen PV play hundreds of hours of **Magic**.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw200_maher.jpg)
+![](https://i.ormos.uk/cc/53/cc530d70fab4fa782070e1c282f134b5a4119ce4e583979b461aa2d380840269.jpg)
 
 *Bob Maher*
 
@@ -171,7 +171,7 @@ Veteran writer, player, and commentator Adrian Sullivan had Maher in the Top 3 o
 
 Honorable mentions right below the Top 5 go to Kenji Tsumura, Masashi Oiso, and Luis Scott-Vargas.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw200_3.jpg)
+![](https://i.ormos.uk/89/88/8988d8fe57e45689f95561dfef197c48af5c189ca07556f924deeb691583e3f4.jpg)
 
 *Kenji Tsumura, Masashi Oiso, and Luis Scott-Vargas*
 

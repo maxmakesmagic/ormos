@@ -69,7 +69,7 @@ render_recovery:
 ---
 We've got a double Grand Prix weekend coming up, with Modern in Vancouver and Standard in Memphis. Next week I'm sure I'll be looking at what did well in those tournaments (and hoping one of the lists I get to talk about is whatever I end up playing), but for now I'll tackle the other side of that, and run down what I think are some of the best choices in either format. I did just talk about [Modern](/en/articles/top-decks/2015/02-13-modern-reforged), so let's start with the results from [Grand Prix Seville](/en/articles/event-coverage/undated/grand-prix-seville-2015), the Standard Grand Prix that was held last weekend.
 
-![](http://media.wizards.com/2015/images/daily/GPS_Chart.jpg)
+![](https://i.ormos.uk/8d/27/8d2748cffe9b65542594d1546fd8027949bc7121d12e5f5b5555c4c1254d5223.jpg)
 
 This is a diverse Top 8. Not only are there seven different archetypes in the Top 8 (although the two Abzan lists are pretty close together), there are big differences in how those archetypes play out. You have control in the form of Blue-Black, the eventual winner; you have aggro/combo in White-Blue Heroic; Green Devotion and Sidisi Whip are both in the midrange/combo territory; and Jeskai is an aggressive tempo deck. The Abzan lists go from aggro to control, although both are very capable of playing to the board in true midrange style, and between every deck in the Top 8, just about every major archetype (aggro, control, combo, midrange) is accounted for.
 

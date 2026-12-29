@@ -70,7 +70,7 @@ render_recovery:
 ---
 Welcome to Vorthos Week! When I think "Vorthos," I think Mike Linnemann. Mike has been waving the Vorthos flag at GatheringMagic for a long time, and is the image of a Vorthos for many of us who have been reading his work all along. Mike is mostly focused on the art aspect of Vorthos, but he also has his fingers in a variety of projects any Vorthos would love. I thought I would use this week to introduce Mike and his projects to those of you who aren't aware of what he brings to the *Magic* community.
 
-![](http://media.wizards.com/2015/images/daily/Linneman.JPG)
+![](https://i.ormos.uk/24/23/2423a2a9109a5ad2889cf8605f6d83f2352f0c1d2c85008ab366df2c7a2bb0af.jpg)
 
 **Mike, tell us a little about yourself? I understand you're from Wisconsin? Big Badgers fan?**  
 
@@ -94,7 +94,7 @@ Love of art at the age of two. I was in a medieval armory museum and thought it 
 
 I grew up in Germany as a little kid. My upbringing was *Sesamstraße*, not *Sesame Street*, and Grimm's macabre fairy tales, not *Reading Rainbow*. Basically, I grew up in *Innistrad*'s Kessig, complete with werewolves and the subsequent art traditions—fairy tales and illuminated manuscripts were just precursors to *Magic*'s art. All those tropes and familiar things you see come from somewhere, after all.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ISD_Gavony-Township.jpg)
+![](https://i.ormos.uk/e6/96/e69682c95800507b3249cf13873483415c203074ba97a75adb3bd916b7e843fa.jpg)
 
 [Gavony Township](https://web.archive.org/web/20150901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gavony+Township) | Art by [Peter Mohrbacher](https://web.archive.org/web/20150901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Peter+Mohrbacher%22%5d)
 
@@ -124,7 +124,7 @@ Collectors can be fully anonymous, as all art has some shaky provenance that can
 
 Surely such a travesty has never occurred.
 
-![](http://media.wizards.com/2015/images/daily/SF20150901Mikes-Weins.jpg)
+![](https://i.ormos.uk/0f/39/0f39cc17fcdaaa308e3468a63537052ab36fd911d32cf781977b20b38562240e.jpg)
 
 *Mike’s Wein’s | From left: Toblerone, Milk Dud, and Phillip Jenkins*
 
@@ -132,7 +132,7 @@ Surely such a travesty has never occurred.
 
 [Archivist](https://web.archive.org/web/20150901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archivist) by Donato Giancola. It's one of his early masterpieces hidden in a core set. I felt so strongly about it, I bought it.
 
-![](http://media.wizards.com/2015/images/daily/cardart_VII_Archivist.jpg)
+![](https://i.ormos.uk/44/22/442220eb2f371bdd42608eafd5f4986a2a9b17ed95ea084b76037b13d3ca24b5.jpg)
 
 [Archivist](https://web.archive.org/web/20150901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archivist) | Art by [Donato Giancola](https://web.archive.org/web/20150901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Donato%20Giancola%22)
 
@@ -162,7 +162,7 @@ The Chesley Awards are awarded during the World Science Fiction Convention (Worl
 
 Awards are always validating and great for print sales! [Eric Deschamps](https://web.archive.org/web/20150901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Eric%20Deschamps%22), after being accepted into *Spectrum* (an annual book of great art), put the Jace *Worldwake* Fat Pack image on his business cards. It's incredibly important to be recognized with art awards; they catapult your career onward and upward.
 
-![](http://media.wizards.com/2015/images/daily/cardart_JOU_Pharika-God-of-Affliction.jpg)
+![](https://i.ormos.uk/65/b3/65b3d390f2abb4882ea237b1232bbe00757beff1be9b3334afe7c9bc5a8b3454.jpg)
 
 [Pharika, God of Affliction](https://web.archive.org/web/20150901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pharika%2C+God+of+Affliction) | Art by [Peter Mohrbacher](https://web.archive.org/web/20150901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Peter+Mohrbacher%22%5d)
 

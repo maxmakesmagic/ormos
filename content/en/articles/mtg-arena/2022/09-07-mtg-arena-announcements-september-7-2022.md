@@ -93,11 +93,11 @@ Enjoy the Ajani, Sleeper Agent avatar—Ajani definitely isn't!—for a limited 
 
 Take Ajani, Sleeper Agent out for a spin on the battlefield, and after September 15 you’ll be able to purchase him in the *MTG Arena* Store!
 
-![Ajani, Sleeper Agent avatar shown on the Profile tab](https://media.wizards.com/2022/images/daily/avatar_ajani_phyrexian.jpg)
+![Ajani, Sleeper Agent avatar shown on the Profile tab](https://i.ormos.uk/6b/ac/6bac31d1dc5f8da02b5ae21e0a8d7ddcbba20189e83da1ff59598b5d104a7fd9.jpg)
 
 # This Weekend: Best-of-One Qualifier Play-In
 
-![Qualifier Play-In banner](https://media.wizards.com/2022/images/daily/logo_play-in_blue_850.jpg)
+![Qualifier Play-In banner](https://i.ormos.uk/5e/66/5e66ba6682cb77805d42837d4b53325549fde6f6f80d46cbdbd6903d007790de.jpg)
 
 The [September Best-of-One Qualifier Play-In](https://www.magic.gg/events/qualifier-play-in) is happening this weekend! Entry opens on Saturday, September 10 at 6 a.m. PT (13:00 UTC) and closes on Sunday, September 11 at 6 a.m. PT (13:00 UTC). This is your first step on [the Premier Play path](https://www.magic.gg/mtg-arena?section=the-path-to-the-arena-championship#mtg-arena) that culminates in the 2023 Arena Championship 2!
 
@@ -105,7 +105,7 @@ The format for this weekend's Qualifier Play-In is *Dominaria United* Phantom Se
 
 # Standard Metagame Challenge This Friday!
 
-![Metagame Challenge splash](https://media.wizards.com/2022/images/daily/ep9v8y4c9ya.jpg)
+![Metagame Challenge splash](https://i.ormos.uk/25/c0/25c0d19ab39216753e7c957aa9db1515377be7e903c12a31f7bab5421df30727.jpg)
 
 Test your metagame skills in the freshly rotated Standard format beginning this Friday, September 9 at 8 a.m. PT (15:00 UTC)! Bring your Standard deck and play Best-of-Three matches to earn up to 5,000 gold and 30 *Dominaria United* packs for a strong performance!
 

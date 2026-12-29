@@ -106,27 +106,27 @@ In addition, we've added additional information in the prompt box for all spells
 
 Let's see what that looks like in action:
 
-![start casting embereth](https://media.wizards.com/2019/images/daily/start%20casting%20embereth.png)
+![start casting embereth](https://i.ormos.uk/53/4c/534c183f3b9864fb5a89a09c08e767a9756209487649704d053a0123cfa687d5.png)
 
 Now tap a Mountain . . .
 
-![casting embereth 1](https://media.wizards.com/2019/images/daily/casting%20embereth%201.png)
+![casting embereth 1](https://i.ormos.uk/9d/40/9d40a2b74b9833532cea3dc0b1c820954398661ad0c4016904af068abf876134.png)
 
 . . . and a Forest . . .
 
-![casting embereth 2](https://media.wizards.com/2019/images/daily/casting%20embereth%202.png)
+![casting embereth 2](https://i.ormos.uk/4d/96/4d96c14d2dd1c87c36b947a63170c9a704818a1656f10b4fd361415299bf3e73.png)
 
 . . . and a Swamp . . .
 
-![casting embereth 3](https://media.wizards.com/2019/images/daily/casting%20embereth%203.png)
+![casting embereth 3](https://i.ormos.uk/7a/79/7a7968db19c5f64540345409857d7fbe63c2ca66302743d1321abc2139c3677e.png)
 
 . . . and a Tournament Grounds for the first ability . . .
 
-![adamant support stoppage](https://media.wizards.com/2019/images/daily/adamant%20support%20stoppage.png)
+![adamant support stoppage](https://i.ormos.uk/f1/24/f1246317b9a1ea1c0f58cbb4d61b40864eb4dc3c8e4ef6aad96c37215a10b8f0.png)
 
 . . . and you'll get stopped. You need to pay three R to cast with adamant support. If you hadn't use the "Cast (with adamant support)" option, though, you'd see this instead:
 
-![casting embereth 4](https://media.wizards.com/2019/images/daily/casting%20embereth%204.png)
+![casting embereth 4](https://i.ormos.uk/c7/73/c7732c12577e06435b29e69c6f19796b88009f8c740e78f3eeaa1325a86f4ac2.png)
 
 There's still time to realize your mistake here, but why take the risk? If you want to be confident that you're casting the adamant spell for full value, I recommend using the adamant support cast option.
 
@@ -142,7 +142,7 @@ First, yes, it doesn't *technically* have adamant. Saying that it's not an adama
 
 Second, even if you're casting for adamant support, you need to divide damage. Even if there's a self-replacement that's going to happen, part of casting the spell involves dividing up the damage between targets. That's just part of the rules of *Magic*. (Specifically, the process of casting spells is governed by rule 601, and dividing damage is covered in rule 601.2d.) Like other effects that divide damage between targets, targeting comments will appear on the target(s) to make it clear what's being affected and how. If it was cast for seven R, it'll even specify 7 damage in addition to the division amount.
 
-![sundering stroke targeting](https://media.wizards.com/2019/images/daily/sundering%20stroke%20targeting.png)
+![sundering stroke targeting](https://i.ormos.uk/01/e8/01e88c6594f551f6a4d0df0b1d639bf77bf015fe1775915868ebe1db31d09fc0.png)
 
 Third, the division amount is still important because we're living in a world that's full of spell-copying effects. And if you copy a Sundering Stroke that was cast with seven R, you may become *very* disappointed. Thanks to rule 706.10, a copy of a spell isn't cast, and since your copy wasn't cast, it can't have been cast for seven R. And thanks to that same rule, the number of targets and division of damage between them can't change for the copy, even if the targets themselves change (as most spell-copy effects allow). So, if you're copying the Sundering Stroke shown in that image, you're not going to get three targets for 7 damage each; you're going to get one target hit for 4, one target hit for 1, and one target hit for 2. That's not bad, but it's not what every copy effect dreamed of when they were little.
 
@@ -154,25 +154,25 @@ Six new avatars are being introduced with *Throne of Eldraine*.
 
 [New accounts](#hearye) will get the new The Royal Scions avatar. This will also be in the Deck Builder's Essentials for *Throne of Eldraine* for those players who already have accounts and are interested in showing off the twins Will and Rowan.
 
-![The Royal Scions Avatar](https://media.wizards.com/2019/images/daily/The%20Royal%20Scions%20Avatar.png)
+![The Royal Scions Avatar](https://i.ormos.uk/d2/06/d20698a510f3ac28e466ed72711635aa6eb9947ddab312941af8a7b21f26b2bc.png)
 
 In Treasure Chests, you'll be able to find these two cuties: the Flaxen Intruder avatar and the Inquisitive Puppet avatar. These replace the previous Treasure Chest avatars, but unlike those avatars, these *are* tradeable. If you want these, you can trade for them with other players in addition to opening them in Treasure Chests. You can tell the difference because the treasure chest symbol indicates untradeability, while the Planeswalker fork indicates that it can be freely traded.
 
-![Flaxen Intruder Avatar](https://media.wizards.com/2019/images/daily/Flaxen%20Intruder%20Avatar.png)![Inquisitive Puppet Avatar](https://media.wizards.com/2019/images/daily/Inquisitive%20Puppet%20Avatar.png)
+![Flaxen Intruder Avatar](https://i.ormos.uk/fe/1d/fe1d95e5296152acc20a653ea42cb59d664ca741f5dd4121d343adab20af0167.png)![Inquisitive Puppet Avatar](https://i.ormos.uk/8c/ee/8cee8f9221cff0395a66d252e23f32103912ba2dbe456a71dc6e118dafdf5eee.png)
 
 And for those players who do well in events, we have three prestige avatars as usual. As with *Core Set 2020*, players will earn Competitive and Friendly trophies for doing well in events (see individual events for details). At the end of the season, each Friendly trophy is worth 1 point, each Competitive trophy is worth 5 points, and each prestige avatar is based on a simple point threshold.
 
 For this set, the uncommon prestige avatar (5 points) will be the new Planeswalker, Oko, Haver of Many Abs Thief of Crowns.
 
-![Oko, Thief of Crowns Prestige Avatar](https://media.wizards.com/2019/images/daily/Oko,%20Thief%20of%20Crowns%20Prestige%20Avatar.png)
+![Oko, Thief of Crowns Prestige Avatar](https://i.ormos.uk/65/a7/65a75f0d6c83d457f7a57bdfdd1b4e2012656786d76858b2d4556c8c786f1e54.png)
 
 At rare, and a 20-point threshold, a prestige avatar celebrating the removal of Garruk's Liliana-and-the-Chain-Veil-imposed curse: the Garruk Restored prestige avatar.
 
-![Garruk Restored Prestige Avatar](https://media.wizards.com/2019/images/daily/Garruk%20Restored%20Prestige%20Avatar.png)
+![Garruk Restored Prestige Avatar](https://i.ormos.uk/24/f3/24f311a177f33a7d433b0fbfab2d878d3bdd6a195d61f8aed4e7ee6872e432bd.png)
 
 The mythic rare prestige avatar for *Throne of Eldraine* season, available to players who reach a 40-point threshold, is the Rowan Kenrith prestige avatar featuring the stunning Magali Villeneuve art you've probably seen elsewhere.
 
-![Rowan Kenrith Prestige Avatar](https://media.wizards.com/2019/images/daily/Rowan%20Kenrith%20Prestige%20Avatar.png)
+![Rowan Kenrith Prestige Avatar](https://i.ormos.uk/7a/40/7a40c8eb7871f2151c6b6e829a89960973d0667e0f3fdb5eaaed6b48bd6d7abe.png)
 
 # Alternative Play Calendar, or, "If We're Going Back to High Fantasy Already . . ."
 
@@ -394,7 +394,7 @@ Starting after the downtime on September 25, we'll be eliminating both the onlin
 
 This basic account includes hundreds of cards that players can use to build decks and battle as much as they want in the casual play areas. Opening the New Player Starter Kit gives you two of every common and one of every uncommon currently legal in Standard, as well as two player avatars, [Birds of Paradise](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) and a seasonal avatar, which for *Throne of Eldraine* is The Royal Scions. The basic account can only have 20 different decks at any given time, but that is enough to build a few decks in a variety of formats.
 
-![Scions Art](https://media.wizards.com/2019/images/daily/HaLV2MqAsU.jpg)
+![Scions Art](https://i.ormos.uk/ba/69/ba697ef1a0479174db06fd4b061de0bc7bfe68567e7aa9a1c42c705da2c055fe.jpg)
 
 The Royal Scions | Art by: [Paul Scott Canavan](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22paul%20scott%20canavan%22%5D)
 
@@ -479,7 +479,7 @@ We've also adjusted where the buddies and clan information lives. In a future up
 
 Finally, the MTGO Store has also been updated. Beyond updating the visuals, we've simplified the navigation to consist of Featured items (your Event Tickets and booster packs), Deck products (like Deck Builder's Essentials and Planeswalker Decks), and Redemption.
 
-![MTGO store](https://media.wizards.com/2019/images/daily/MTGO%20store.png)
+![MTGO store](https://i.ormos.uk/9b/87/9b8707ff3d813bb737e30de376e64efb4eaa0a8fca875d9260c9b4a2c272c5c8.png)
 
 # Tell Your Epic Tale
 

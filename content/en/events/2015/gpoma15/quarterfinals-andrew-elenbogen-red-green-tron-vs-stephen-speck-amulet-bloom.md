@@ -69,7 +69,7 @@ The big-daddy Planeswalker immediately started by stealing a land from play, the
 
 Andrew Elenbogen 1 – 0 Stephen Speck
 
-![](http://media.wizards.com/2015/events/gpoma15/QF_elenbogen_b.jpg)
+![](https://i.ormos.uk/66/02/6602bdd452b6647a2d11cd348fb8b3f92b8222cede708b1223df8cb0d462a54a.jpg)
 
 The second game started and finished in very short order.  Andrew Elenbogen tried to slow down Speck with a [Ghost Quarter](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter) on one of the many non-basic lands in Speck’s deck, but it was like a single blip on radar screen.  Speck didn’t care at all.  On the fourth turn, he cast a [Hive Mind](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hive+Mind) with the Summoner’s Pact sitting waiting in his hand.
 
@@ -77,7 +77,7 @@ Speck cast the Summoner’s Pact, which Elenbogen mandatorily copied thanks to [
 
 Andrew Elenbogen 1 – 1 Stephen Speck
 
-![](http://media.wizards.com/2015/events/gpoma15/QF_speck_b.jpg)
+![](https://i.ormos.uk/46/12/461212ddb16a3d2252bcc993326b23039a21ff84894a9b30aea0774f7071ac2a.jpg)
 
 “Urza’s Power Plant, [Chromatic Sphere](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere), [Chalice of the Void](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) on zero, go.”  That’s how Elenbogen started the last game.  Chalice could be extremely powerful in the match-up because it could shut off Speck’s ability to win by casting Summoner’s Pact.  Elenbogen just had to hope that Speck’s other way to win, a big [Primeval Titan](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan), was nowhere in sight.
 

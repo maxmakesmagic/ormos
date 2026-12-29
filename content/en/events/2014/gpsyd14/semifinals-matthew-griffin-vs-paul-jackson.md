@@ -110,7 +110,7 @@ The audience gasped. [Spectra Ward](https://web.archive.org/web/20140824000000/h
 
 Was it over for Jackson? Not quite yet.
 
-![](http://media.wizards.com/2014/events/gpsyd14/T4_Jackson.jpg)
+![](https://i.ormos.uk/89/fa/89fa60f497a1d6416fa6f80d20e5412a8ec567ba8b62534fe0aacad8f5deb0f9.jpg)
 
 *Paul Jackson's not done yet.*
 

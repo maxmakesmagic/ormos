@@ -88,7 +88,7 @@ Way back in 2007's *Lorwyn* block, the designers were searching for a new kind o
 
 So, they invented something new. They invented a new type of card that would be felt throughout all of *Magic*. They invented Commands.
 
-![](http://media.wizards.com/2015/images/daily/RC20150303_Lorwyn5cardspread.png)
+![](https://i.ormos.uk/3f/d8/3fd86652793eed36c1507e57cc123db1468f257ca534e4135401b199cdc15b18.png)
 
 Instead of "merely" choosing one of three options, this time around you got to choose two of four! There's a good chance you're familiar with one of them: a little card called [Cryptic Command](https://web.archive.org/web/20150303000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command).
 
@@ -114,23 +114,23 @@ And these Commands are…. Well, let's just say you can expect to see them playe
 
 Okay, so Ojutai's Command. Let's look at that for a moment.
 
-![](http://media.wizards.com/2015/images/daily/RC20150303_yduz1kt3d3.jpg)
+![](https://i.ormos.uk/31/63/31636f8876ed2dd43cac1c831f5d3af0f8ff2c8ea4ad68dc777ef6b4f5adae48.jpg)
 
 Draw a card is part of the special sauce that has made numerous cards so powerful. When you use a Command to draw and do something else, you're in excellent shape: you know you're going to end ahead on the exchange since it didn't cost a card to cast at all! You'll choose this mode when casting this spell a lot of the time—and that's excellent. It's a huge part of this card's strength.
 
-![](http://media.wizards.com/2015/images/daily/RC20150303_-pznzuzxx58.jpg)
+![](https://i.ormos.uk/ee/1a/ee1a745276db99d5e21b4c32abca6905ced07f3b91c4329b61685e8b42417d06.jpg)
 
 *"Counter and draw."*
 
 Ever since the days of [Dismiss](https://web.archive.org/web/20150303000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismiss), this simple phrase has made blue mages' hearts soar everywhere. It was great on [Dismiss](https://web.archive.org/web/20150303000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismiss). It was great on [Exclude](https://web.archive.org/web/20150303000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exclude). It was great on [Cryptic Command](https://web.archive.org/web/20150303000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command). And here it's excellent once again. While it only hits creature spells, that's okay: that means you can use it when it's good in the matchup and ignore it if not. Unlike something like [Bone to Ash](https://web.archive.org/web/20150303000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+to+Ash), which rots in your hand if your opponent isn't playing a lot of creatures or has too much of an on-board presence already, Ojutai's Command gives you the flexibility of using this mode when it's awesome and doing something else if it's not.
 
-![](http://media.wizards.com/2015/images/daily/RC20150303_vwtaa61j9p.jpg)
+![](https://i.ormos.uk/15/ef/15efe5a8ab740e626292256fc485a5edec65bab2b1244f91779eeaeeeb5c579a.jpg)
 
 So maybe you're being beat down by a creature you didn't manage to counter. Like many breeds of white-blue decks, you're desperately trying to stabilize. Can I interest you in turning your [Bone to Ash](https://web.archive.org/web/20150303000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+to+Ash) into gaining 4 life and drawing a card? While that's not a card you'd play on its own merits, it's a card you're certainly happy to have in your hand.
 
 Imagine you're playing against a burn deck. Normally, you wouldn't be packing much main-deck lifegain. Now, you just incidentally have a way to gain a bunch of life in your main deck! That can make all the difference.
 
-![](http://media.wizards.com/2015/images/daily/RC20150303_8aqcrsrigy.jpg)
+![](https://i.ormos.uk/79/cc/79cca4520ea1ec4b1cd420f04bf2d259da6dbcef13445fbb6b7ebef1b804d41b.jpg)
 
 Now here's the one that was perhaps a little more unexpected. This is the one that makes it a bit more universally applicable outside of just control.
 
@@ -389,6 +389,6 @@ Gavin
 
 [GavInsight](http://gavinverhey.tumblr.com/)
 
-![](http://media.wizards.com/2015/images/daily/cardart_ck93342iam.jpg)
+![](https://i.ormos.uk/25/bc/25bc0f7952a79c8429f30272509db5419fe0369073f4b698fba2f17ded4e3a71.jpg)
 
 Ojutai's Command | Art by [Willian Murai](https://web.archive.org/web/20150303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Willian+Murai%22%5D)

@@ -93,7 +93,7 @@ archive_source:
   sha256: 0a369d4d937e68f2158bbcdf40bd8552dfa67dcb7a53fe4ccad055310fcbbe65
 render_recovery: []
 ---
-![](https://media.wizards.com/2020/images/daily/IKO-Key-Artwork.gif)
+![](https://i.ormos.uk/35/b6/35b69b0bdb88ea8d83c491ed6f233d00717d214d36cd42a0b5cbf1ebf9386f34.gif)
 
 Art by: [Viktor Titov](https://web.archive.org/web/20200402000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Viktor%20Titov%22%5D)
 
@@ -103,11 +103,11 @@ My name is Vivien Reid. If you are reading this guide, it means that you seek th
 
 ## Monsters
 
-![Page 52](https://media.wizards.com/2020/images/daily/8D24E6vR5P.png)
+![Page 52](https://i.ormos.uk/5b/33/5b336cdd36f1db130581516e71e7d19a528dc063de762b0f94f15b485df641d0.png)
 
 Ikoria is a world of monsters. I have seen many fantastic creatures in my travels, but I assure you that no other plane in the multiverse compares to Ikoria. Monsters here come in all shapes and sizes, from terrifying, city-stomping behemoths to clever little beasties small enough to perch on your shoulder. Skysharks soar over herds of lumbering goriaks, winged foxes flit through crystalline forests, and brooding nightmare creatures emerge from the shadows to hunt the unsuspecting. Monsters are everywhere, and they are all amazing in different ways!
 
-![](https://media.wizards.com/2020/images/daily/dxJnNcZlM9.png)
+![](https://i.ormos.uk/78/a2/78a23e939f38a86292f12c05434aa0f6c818f78076722427d7ed13f54774b5f8.png)
 
 Art by: [Jesper Ejsing](https://web.archive.org/web/20200402000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jesper%20Ejsing%22%5D)
 
@@ -131,13 +131,13 @@ Each bonder forms their eludha differently. Some connect with their monster inst
 
 A bonder named Winota told me how she lost her arm trying to kill the monster that she ended up bonding with! Now she and her companion travel Ikoria helping other bonders and monsters learn to fight side by side.
 
-![](https://media.wizards.com/2020/images/daily/SXV3JvTigu.png)
+![](https://i.ormos.uk/55/4d/554d346ab713334dec04ddc42a5fe83ddad58120710b2bca561ed7be376030ee.png)
 
 Art by: [Magali Villeneuve](https://web.archive.org/web/20200402000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Magali%20Villeneuve%22%5D)
 
 Monsters are incapable of human speech, but bonders and monsters communicate in a variety of nonverbal ways. In addition to body language and intonation, their eludha provides an empathic link shared between the partners. According to bonders, this link works at a subconscious level, meaning neither they nor their companion can hide their true feelings from the other. I have lived alongside animals all my life, but even I am jealous of the innate intimacy between bonders and their monsters.
 
-![Page 157, B](https://media.wizards.com/2020/images/daily/MwMcyxOKW3.png)
+![Page 157, B](https://i.ormos.uk/70/52/7052b40c9782901c26328c3c971d6ff7f02b450329b55d83846c4ee6953148e4.png)
 
 Bonders often wear clothing or gear to mimic the look of their monster. I met one with a handcrafted headdress that matched her monster's elaborate antlers. Another dyed his hair to match his monster's patterned fur. Some bonders with small monsters wear clothing covered in handholds so their critter can easily climb up their body, while others with larger monsters build struts and handlebars into their armor so they can easily be picked up and carried.
 
@@ -147,7 +147,7 @@ Though bonders share the adaptability and creative spirit of city-dwelling human
 
 # Triomes
 
-![](https://media.wizards.com/2020/images/daily/I9SNCYlgZ1.png)
+![](https://i.ormos.uk/9e/0c/9e0c7f01d8f2d63570552e4a33d970a562fedb10b8df6777f0d4f25e2132c7c6.png)
 
 Art by: [Jonas De Ro](https://web.archive.org/web/20200402000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jonas+De+Ro%22%5d)
 
@@ -155,7 +155,7 @@ Ikoria has five major geographical regions called "triomes." Each triome has its
 
 # Savai
 
-![](https://media.wizards.com/2020/images/daily/7xh5WneUBl.png)
+![](https://i.ormos.uk/b1/50/b1507fab586bff4a66396f12b9fbc88839b2fe9ab43c77b67cb70d7d9f194169.png)
 
 Art by: [Titus Lunter](https://web.archive.org/web/20200402000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Titus%20Lunter%22%5D)
 
@@ -175,23 +175,23 @@ Savai is a cracked plain of arid grasslands along an expansive coastline, with b
 
 The Cat clade of monsters are ferocious carnivores that roam in prides across the plains and mesas of Savai, hunting grazers like oxen, antelope, and elephants. Similar to cats you might be familiar with from other planes, Ikorian cats enjoy playing with their food. The larger members of the clade delight in hunting humans: turning the tables on monster hunters, stalking traveling merchants, and circumventing the defenses of sanctuary cities through their strength, agility, and cunning. When bonded, cats often use food as gifts to show affection.
 
-![](https://media.wizards.com/2020/images/daily/HhG6i8FMUu.png)
+![](https://i.ormos.uk/21/10/2110ff6664995d32c0859f364728208db129b0904d66a2364e9a36654e7a6e8f.png)
 
 Art by: [Sidharth Charturvedi](https://web.archive.org/web/20200402000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Sidharth%20Charturvedi%22%5D)
 
 You can identify cat clade monsters by some common features they share with more "traditional" cats. They have similar ears, tails, and paws, and often feature lion-like manes or fur patterns reminiscent of tigers, cheetahs, or jaguars. Many Ikorian cats also have wings. To my surprise, the locals seem to treat this as a natural feature of the clade rather than a special mutation. In either case, my advice is the same: always keep an eye on the sky.
 
-![Page 58, A](https://media.wizards.com/2020/images/daily/j1H83K0Jne.png)
+![Page 58, A](https://i.ormos.uk/b0/83/b0835ad17132cd0d3f121bd0619fbd98cb89dec757ed79015f64ddd61b1b0733.png)
 
 ## Snapdax, the All-Hunter
 
-![](https://media.wizards.com/2020/images/daily/dSd16FkF5W.png)
+![](https://i.ormos.uk/9b/d2/9bd26717bd00cb416dcd9550fee8b70356cdaf227c205795d1b93cbaf66a56a7.png)
 
 Art by: [Viktor Titov](https://web.archive.org/web/20200402000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Viktor%20Titov%22%5D)
 
 Savai is home to the cavern lair of the apex monster Snapdax, a ferocious hunter that collects trophies from its kills. Trophy hunting is among humanity's greatest cruelties, so there's a twisted justice to a monster that collects trophies from humans (though I'm sure the Ikorians wouldn't see the humor). Snapdax is unrivaled as a predator, combining cat-like cleverness and nightmarish stealth with dinosaur aggression. It would be hard to imagine a more efficient killing machine.
 
-![](https://media.wizards.com/2020/images/daily/JZKGlZqfdl.png)
+![](https://i.ormos.uk/69/15/6915ba2c898f8a1828040c57c3ff11608f4c84c2135d4567637f6dc07e0bf817.png)
 
 Art by: [Seb McKinnon](https://web.archive.org/web/20200402000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Seb%20McKinnon%22%5D)
 
@@ -205,17 +205,17 @@ Drannith is built around the Argalith, the largest single crystal in the world a
 
 Drannith's survival strategy is strength; they face monstrous threats head-on, beating them back from within their walls. The Drannith Defense Force, informally called the Coppercoats for their banded uniforms and polished buttons, is the most well-resourced, powerful military force in the world. The Coppercoats are a tight-knit militia of city defenders, uniformed defense mages, and magistrates.
 
-![Page 104](https://media.wizards.com/2020/images/daily/3tmwzhClRV.png)
+![Page 104](https://i.ormos.uk/8f/ec/8fec5f78ba7cd07a9d12156ee82a639e4c509a6f884e9c66d07def7a7e6c7fb2.png)
 
 Soldiers use pikes, ballistae, nets, and other anti-monster weaponry to keep monsters at bay. Mages engage monsters directly with attack spells and defensive enchantments and help maintain the crystal alarm system that warns of incoming monsters. I find their methods brutish, but I acknowledge their tenacity and solidarity. Coppercoat soldiers fight together just like the bonders and monsters that they reject from their city.
 
-![](https://media.wizards.com/2020/images/daily/TPYkzWdUvC.png)
+![](https://i.ormos.uk/35/c8/35c82583cd2c0b7ae3881c34dcf522e4230b2e7d9c5952753b4df68199fb066d.png)
 
 Art by: [Zoltan Boros](https://web.archive.org/web/20200402000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Zoltan%20Boros%22%5D)
 
 # Ketria
 
-![](https://media.wizards.com/2020/images/daily/m8bOdgaW3f.png)
+![](https://i.ormos.uk/84/d9/84d98753012b3969dfc42ac5c3bdd9d662d32501aebd62ac2099fe0bcf491434.png)
 
 Art by: [Sam Burley](https://web.archive.org/web/20200402000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Sam%20Burley%22%5D)
 
@@ -233,29 +233,29 @@ Ketria is a river-fed temperate forest full of crystal formations. Waterfalls pl
 
 ## Elementals
 
-![Page 59](https://media.wizards.com/2020/images/daily/2UYA08PDub.png)
+![Page 59](https://i.ormos.uk/5a/c6/5ac6f83fcc18a13dbd320aee3ed7373c6a48f6366028d6e8338eb6068a4d8ab3.png)
 
 In the crystal-infused forests of Ketria, air, water, earth, and fire are just as much alive as any plant or animal. The elemental clade of monsters are manifestations of these natural forces. They take on familiar forms of animals, but with vivid colors, ethereal silhouettes, and cracked or disconnected anatomical features that defy gravity.
 
 Just as crystals are a natural part of Ketria's landscapes, they're also integrated into these elementals, hovering around them or growing out of their skin.
 
-![](https://media.wizards.com/2020/images/daily/9c8DM3L7yl.png)
+![](https://i.ormos.uk/8c/eb/8cebece4ebcb4bd49059fe1eb3068228a3a5d18ab61f7d2020a0b73cb617a131.png)
 
 Art by: [Lie Setiawan](https://web.archive.org/web/20200402000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Lie%20Setiawan%22%5D)
 
 Elementals are naturally aloof, but they can be quite friendly once you have gained their trust. However, do not forget their primal nature, or you could very quickly find yourself caught in a localized natural disaster. An earth elemental is as dangerous as a landslide, with a similar level of concern for your safety.
 
-![Page 61, A](https://media.wizards.com/2020/images/daily/M78oh6HYm2.png)
+![Page 61, A](https://i.ormos.uk/2d/83/2d83de7c9c04f5b716a088fda8d9d0a8cabfd530c75ca56cfc9b74ace18f359d.png)
 
 ## Illuna, the Wish-Giver
 
-![](https://media.wizards.com/2020/images/daily/PVJqygwnHf.png)
+![](https://i.ormos.uk/56/a9/56a993bed6c9168ee4a5f13ad7d10de259253cb820bcc4355721eff94fb68d42.png)
 
 Art by: [Chris Rahn](https://web.archive.org/web/20200402000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rahn%22%5D)
 
 Floating through Ketria from crystal to crystal is the apex monster Illuna, an ethereal being with the power to weave dreams and grant wishes. Little is known for certain about Illuna, and what *is* known seems to defy the logic of the waking world. Illuna is said to quite literally make dreams come true, though it seems to bestow its gifts entirely at its own whim. I have witnessed the cry of Illuna, an unforgettably beautiful chord that seemed to harmonize with the world itself.
 
-![](https://media.wizards.com/2020/images/daily/R8CnnteWfE.png)
+![](https://i.ormos.uk/8c/21/8c21e5d1286249a9c5510f36528c21728ddc2139e8bd36ce0633d6e38932098d.png)
 
 Art by: [Seb McKinnon](https://web.archive.org/web/20200402000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Seb%20McKinnon%22%5D)
 
@@ -263,19 +263,19 @@ Rielle tells an ancient tale of Illuna conjuring a creature from dreams, but eve
 
 ## Crystals & Mutation
 
-![Land Montage](https://media.wizards.com/2020/images/daily/R5NMl1TA3T.png)
+![Land Montage](https://i.ormos.uk/95/a7/95a7fa9a00d290072feaa4ed6e98e9e04655fe56fa3d5f7c242cfa3e9c274586.png)
 
 Naturally occurring crystals are a common sight throughout Ikoria, though they are most plentiful in Ketria. These crystal formations are not well understood by both city dwellers and bonders, but they are known to power the growth and evolution of monsters. Throughout a monster's lifetime, it can grow, warp, and change into new forms. Some monsters simply become bigger or more powerful. In other cases, they may gain entirely new traits. I have witnessed monsters spontaneously sprout wings, extra limbs, full coats of feathers, and even an extra head!
 
-![Page 38](https://media.wizards.com/2020/images/daily/g3riQ6Gn0b.png)
+![Page 38](https://i.ormos.uk/74/14/741456d4333d743692c45a792745638bfd4b4775caba9e17a52969c2ac61c461.png)
 
-![](https://media.wizards.com/2020/images/daily/dPPdJOOG8v.png)
+![](https://i.ormos.uk/71/b1/71b1c4af57341ceaf9b6d4625eadc151ba30704db1164ca3f7fffc77ad4ef07b.png)
 
 Art by: [Jason A. Engle](https://web.archive.org/web/20200402000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jason+A.+Engle%22%5d)
 
 Some monsters mutate into hybrids, blending characteristics of multiple monster clades (like a dino-tiger or an elemental-wildebeest).
 
-![](https://media.wizards.com/2020/images/daily/D7WR8qolBp.png)
+![](https://i.ormos.uk/cc/58/cc585e3b65e2361ec9625c74def434ec46f3a1931147558d67780f52a4af41e0.png)
 
 Art by: [Cristi Balanescu](https://web.archive.org/web/20200402000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Cristi%20Balanescu%22%5D)
 
@@ -283,13 +283,13 @@ Many of Ikoria's crystals flare when monsters are near, a property that city-dwe
 
 # Indatha
 
-![](https://media.wizards.com/2020/images/daily/ZI5rrOrvJb.png)
+![](https://i.ormos.uk/84/4d/844d70d2dbbb53af438057c092930814ed0a0ec7321641b3ee51044993c74eab.png)
 
 Art by: [Noah Bradley](https://web.archive.org/web/20200402000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Noah%20Bradley%22%5D)
 
 Indatha is a stretch of low hills and mysterious lowlands, lit by eerie, luminous creatures. The helica trees and the chilly frondlands are said to draw in travelers, which in turn feed the region's fearsome nightmares. Indatha is a land of sparse cover and clear sightlines, meaning most predators rely on stealth to ambush their prey.
 
-![Page 30](https://media.wizards.com/2020/images/daily/RoRplVbwof.png)
+![Page 30](https://i.ormos.uk/da/19/da19b80f0b7cc5c6ecde5a57a6d59ce380d70a0a61ea4aa7a1a20fcbe4b579d6.png)
 
 ## Quick Facts
 
@@ -297,7 +297,7 @@ Indatha is a stretch of low hills and mysterious lowlands, lit by eerie, luminou
 
 **Dominant monster clade** – Nightmares
 
-![Land Montage](https://media.wizards.com/2020/images/daily/n0xKswGvhK.png)
+![Land Montage](https://i.ormos.uk/0c/2c/0c2c3a67a19c42a82cb777b6b0a69b7a442f8d7487f924912a63a47c9a52203e.png)
 
 *   It is said that some of Indatha's lowlands were formed by a long trail of enormous footprints, leading from the forests of Zagoth in the south to Indatha's northwestern coast. Rielle believes they were made by the largest monster that ever walked the plane, before it vanished into the sea long ago.
 *   Indatha supports several varieties of nightcats, batbirds, insects, and other creatures whose bodies produce a phosphorescent glow. Even the gloomiest valleys of Indatha are often lit by eerie, bioluminescent animals.
@@ -305,13 +305,13 @@ Indatha is a stretch of low hills and mysterious lowlands, lit by eerie, luminou
 
 ## Nightmares
 
-![Page 66, A](https://media.wizards.com/2020/images/daily/1KLk7Wp4uG.png)
+![Page 66, A](https://i.ormos.uk/1b/17/1b17adc49b8ab18f6bccb80efebccf1a61b43608077c009f1844b30ca96e6cc1.png)
 
 Nightmares, as their names suggest, are the inspiration for humanity's darkest and most primal fears (or perhaps the corporeal manifestation of those fears). They hunt at night through the shadowy hills, forests, and lowlands of Indatha, their eyes (sometimes as many as ten of them) gleaming in the dark. They seem to take genuine pleasure from stalking prey. Some survivors of nightmare attacks swear the monsters actually feed on fear itself.
 
 While the nightmare clade of monsters are quite varied in shape and size, they are easy to identify thanks to some strikingly horrifying anatomical features. Nightmares often have a more-than-usual number of appendages, be they spindly arms or slinking tails. They almost always have extra sets of eyes, occasionally positioned in places other than their heads (though I've definitely seen one with no eyes at all).
 
-![](https://media.wizards.com/2020/images/daily/NSSqSHdi9K.png)
+![](https://i.ormos.uk/a1/1e/a11ec4cafe69784e356ab3f6a99e446f57c5cccf467c143aebb9584f436b9a14.png)
 
 Art by: [Antonio José Manzandeo](https://web.archive.org/web/20200402000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Antonio+Jos%u00e9+Manzanedo%22%5d)
 
@@ -321,7 +321,7 @@ I won't mince words: it is hard to recommend that you seek out interacting with 
 
 ## Nethroi, the Death-Dweller
 
-![](https://media.wizards.com/2020/images/daily/FE8DiB2pLG.png)
+![](https://i.ormos.uk/a8/fb/a8fbe9cc47c97a8d4c156e1c5fd7ca7dc54acb30c70de5fac53fc2a803e030a6.png)
 
 Art by: [Slawomir Maniak](https://web.archive.org/web/20200402000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Slawomir%20Maniak%22%5D)
 
@@ -331,11 +331,11 @@ Rielle tells an ancient tale of Nethroi's first kill. The sages believe being ea
 
 ## Skysail
 
-![Page 124](https://media.wizards.com/2020/images/daily/PM74oT1P9U.png)
+![Page 124](https://i.ormos.uk/98/37/9837297743946892736b9870b5b16c8d172ba599c0155398826eb6bc05be73eb.png)
 
 Skysail is a "city" in the sky made of dozens of balloon-driven airships. The sanctuary's balloons and rudder-sails grant it almost permanent flight, allowing it to fly high above the threat of monsters that walk, crawl, or swim. Its floors and girders are made from extremely light wood and hollow pterodactyl bones, and individual balloon-ships can detach or reattach at will.
 
-![](https://media.wizards.com/2020/images/daily/06Md1JyWnl.png)
+![](https://i.ormos.uk/88/79/8879509497e6104788069471bd35a97755db7db6ecf036aa1b0bb536697142bb.png)
 
 Art by: [Piotr Dura](https://web.archive.org/web/20200402000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Piotr%20Dura%22%5D)
 
@@ -343,19 +343,19 @@ Skysail's survival strategy is mobility. The sanctuary never stays in one place 
 
 The people of Skysail are bold and independent, preferring a life on the move to sitting and waiting for an attack. Though the sanctuary still boasts a military force, I appreciate that their approach to hostile monsters is mostly to leave them alone.
 
-![World Guide Sketches](https://media.wizards.com/2020/images/daily/ajyiOl2pDq.png)
+![World Guide Sketches](https://i.ormos.uk/bd/21/bd216c5319478ba8eaaaffe47f91d9018f4aeaed13ac37be0d2d367ead9dbe4e.png)
 
 The sky dwellers tell me that many generations ago, there was once a walled sanctuary in Indatha called Orn. The city stayed safe by training bioluminescent nightcats and batbirds to circle the sanctuary and nest in its towers, keeping the sanctuary lit at all hours. But one night, for unknown reasons, the luminous creatures did not come, and nightmares breached the gates under cover of darkness. Some of the residents of Orn escaped, salvaging some of Orn's raw materials to construct rudimentary hot-air balloons. Over time, more and more balloonists joined their vessels together, forming what's now known as Skysail. Personally, I hope that the citizens may one day return to the ways of their ancestors, learning to live alongside monsters as partners instead of enemies.
 
 # Raugrin
 
-![](https://media.wizards.com/2020/images/daily/4n1nH5wGTL.png)
+![](https://i.ormos.uk/e6/46/e64656653e41ad01c61fb5ac6fad76d27aca905cd22d42d7fe2301814468ee87.png)
 
 Art by: [Jonas De Ro](https://web.archive.org/web/20200402000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jonas+De+Ro%22%5d)
 
 Raugrin is a rim of volcanic peaks, white-sand beaches, and lava-dripping cliffs that runs along the coast. The region is separated from the rest of the continent by the Ongra mountain range. The sanctuary of Lavabrink is built in the mountains between a volcanic shelf and Kauld, the lake of lava.
 
-![Page35](https://media.wizards.com/2020/images/daily/jAI03XsNni.png)
+![Page35](https://i.ormos.uk/eb/ba/ebba506454c0cb9f99a9bf8549d968d33e42e30eb1ae8d441893a2d5c38a067a.png)
 
 ## Quick Facts
 
@@ -363,7 +363,7 @@ Raugrin is a rim of volcanic peaks, white-sand beaches, and lava-dripping cliffs
 
 **Dominant monster clade** – Dinosaurs
 
-![Land Montage](https://media.wizards.com/2020/images/daily/olFmPQ6294.png)
+![Land Montage](https://i.ormos.uk/38/7f/387f47023301007fe1dd36f772b44faf91c2d142384f4638b78c204b8df3af79.png)
 
 *   Raugrin's bright white beaches stretch for hundreds of miles, and the coastline is still growing! Lava flow from the Ongra mountains spills into the sea, creating igneous jetties and slowly extending the land's reach.
 *   The Jal Korcha, or "terror road," winds for thousands of miles from Lavabrink in the southwest, through the Ongra range, along the shore of Attayal, and to Drannith on the great Egali plain. The Raugrin stretch of the Jal Korcha is lined with alarm crystals that warn of the approach of dinosaurs and other monster threats.
@@ -371,7 +371,7 @@ Raugrin is a rim of volcanic peaks, white-sand beaches, and lava-dripping cliffs
 
 ## Dinosaurs
 
-![Page69](https://media.wizards.com/2020/images/daily/4eFFYmhmAl.png)
+![Page69](https://i.ormos.uk/4b/fc/4bfc2c7750ce8b8859b27b85656ad4f4b14bb82d241d3f430bcb75b5d379c211.png)
 
 Thriving in the sweltering environment of volcanic Raugrin, the dinosaur clade of monsters embody all the violence and fury of churning molten rock. They hunt without subtlety or discrimination, eating anything that moves and demolishing anything that stands between them and a meal. They are not above eating carrion, but they prefer prey that struggles and wriggles going down.
 
@@ -381,7 +381,7 @@ One bonder I spoke with said the best way to gain a dinosaur's respect is to squ
 
 ## Vadrok, the Thunder-Raptor
 
-![](https://media.wizards.com/2020/images/daily/8gzKXdPcQv.png)
+![](https://i.ormos.uk/7c/d0/7cd0235ead6bc181bb219ae8d20ee85ed5341eeee8f90580bde246c128a51a64.png)
 
 Art by: [Zack Stella](https://web.archive.org/web/20200402000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Zack%20Stella%22%5D)
 
@@ -393,7 +393,7 @@ Rielle tells an ancient tale of Vadrok burning a human sanctuary to ash. She cla
 
 Lavabrink is a sanctuary city tucked under a huge volcanic shelf in the Ongra Range in Raugrin. Rivulets of lava pour over the shelf into carefully maintained canals and floodways, running out to Kauld, the lava lake. Lavabrink's dwellings and marketplaces are built on bridges and walkways over these canals of lava.
 
-![Page 117](https://media.wizards.com/2020/images/daily/42oDdgSov1i.png)
+![Page 117](https://i.ormos.uk/1a/88/1a884439bb6149afa940f7650a15c2c95b177135a39cb35e93f5ec83ddd1c865.png)
 
 Lavabrink's survival strategy is inaccessibility. By building under a volcanic shelf, Lavabrink has created a powerful defense mechanism that offers a compelling incentive for hungry monsters to find another less-deadly meal elsewhere. Mages called stonesingers can call out to the huge igneous dams on the slopes above the town, tuning the flow of lava as they desire. In dire circumstances, Lavabrink can create an almost continuous curtain of lava in front of the entire city, blocking entry to all but the most persistent of monsters.
 
@@ -405,7 +405,7 @@ Lavabrink citizens have excellent access to around-the-clock volcanic heat and a
 
 Zagoth is a vast, dense rainforest of mushroom-like trees and humid swamps. Lumbering, herbivorous greatbeasts graze among the fanspore groves, and iridescent insects alight on the vast lily pads floating in Zagoth's shallow ponds and wetlands.
 
-![Page 141 and 142](https://media.wizards.com/2020/images/daily/afE64Tx2OD.png)
+![Page 141 and 142](https://i.ormos.uk/b4/90/b490d150aa6decbd48269bb3f67ebcdf1b770c1470d1850508bd73e3759e5bcc.png)
 
 ## Quick Facts
 
@@ -413,7 +413,7 @@ Zagoth is a vast, dense rainforest of mushroom-like trees and humid swamps. Lumb
 
 **Dominant monster clade** – Beasts
 
-![Land Montage](https://media.wizards.com/2020/images/daily/Cfp3kzufai.png)
+![Land Montage](https://i.ormos.uk/a3/fb/a3fb58235777e01f3004454b53b3bb29097235f63b49e74176b476e824e63d80.png)
 
 *   The sturdy forests of Zagoth often root in muggy wetlands. The ponds that make up these wetlands support Zagoth's mighty lily plants. These giant plants can grow to over thirty feet in diameter and are strong enough to support the weight of multiple creatures at once. For ground walkers like me, the giant lilies are the easiest method to traverse the waterways.
 *   The beast herds of Zagoth move with the vegetation they most prefer. Some herbivorous species follow each other's migration paths—as one group feeds on a woodland's sturdy outer leaves, the next group feeds on the tender, unprotected fruits left behind.
@@ -427,13 +427,13 @@ Beasts have many telltale traits: shaggy hides, thick skin, antlers and tusks, s
 
 ## Brokkos, the Forever-Beast
 
-![](https://media.wizards.com/2020/images/daily/AVQJLVGSfo.png)
+![](https://i.ormos.uk/d9/d3/d9d3f6840518f3c4688c5d6414553c6a2d3d922961e206106055a7f9e2dd9c6f.png)
 
 Art by: [Filip Burburan](https://web.archive.org/web/20200402000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Filip%20Burburan%22%5D)
 
 All of the apex monsters are ancient, but Brokkos is believed to predate them all. This gentle giant roams the forests of Zagoth with a miniature forest of its own growing on its back. It is said that Brokkos experiences time differently from the rest of us: its blinks take minutes, its breaths take hours, and its naps take weeks! But just like time itself, Brokkos is an unstoppable force. Once it starts moving, nothing can halt it, be it humans, monsters, or the land itself. According to Rielle, Brokkos's movements coincide with the changing of seasons on Ikoria, though it's unknown whether Brokkos follows the seasons or the seasons follow Brokkos.
 
-![](https://media.wizards.com/2020/images/daily/ILh3ZT4Ggw.png)
+![](https://i.ormos.uk/4c/5d/4c5d1d2a1dc9ce57410cfaa47d8c3f611bb5548cacf54f9ed029ab6d02832627.png)
 
 Art by: [Seb McKinnon](https://web.archive.org/web/20200402000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Seb%20McKinnon%22%5D)
 
@@ -443,17 +443,17 @@ Rielle tells an ancient tale of Brokkos. According to legend, the first human wa
 
 Only the most foolhardy, diehard, desperate, and cruel of humanity take up the life of a monster hunter, wandering far from the relative safety of the sanctuary cities in search of their prey. Some hunt for the thrill and sport of it; some nurse personal vendettas against certain monsters; others sell monster parts to interested parties. In my eyes, all are equally vile.
 
-![Page 141 and 142](https://media.wizards.com/2020/images/daily/beyGW0jz1x.png)
+![Page 141 and 142](https://i.ormos.uk/6a/7f/6a7ff8674d5c56a60881a6d8da3429384539391ad4cab1791064fa25f38e0630.png)
 
 Most other humans agree to some extent. Though hunters are rarely barred from entering the cities, they tend to be unwelcome. In turn, most hunters find civilization and its rules stifling—perhaps the only point on which we agree. Some hunters are outcasts who are no longer welcome in certain sanctuaries, and others are survivors of sanctuaries that have been destroyed. I have little sympathy for them. A soldier who fights to protect their home is understandable, but I cannot abide the callous destruction of life for profit or sport.
 
-![](https://media.wizards.com/2020/images/daily/B11z8srwZw.png)
+![](https://i.ormos.uk/42/99/4299ceb141ed6a576cce92c3dee9818ebb91ef78d2cfdf0ea591dfaf7022577c.png)
 
 Art by: [Svetlin Velinov](https://web.archive.org/web/20200402000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Svetlin%20Velinov%22%5D)
 
 Hunters deploy both mundane and magical traps to snare their quarry. Capturing and returning monsters alive is a rare and often ill-advised task, but it's not unheard of among the most skilled hunters.
 
-![](https://media.wizards.com/2020/images/daily/0P4PWY38wX.png)
+![](https://i.ormos.uk/df/5e/df5ef5f4cf1d3f8824df35deb81767e9feabbdba724f55e5ddee117816fb7cbe.png)
 
 Art by: [Livia Prima](https://web.archive.org/web/20200402000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Livia%20Prima%22%5D)
 

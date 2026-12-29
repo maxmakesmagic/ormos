@@ -58,7 +58,7 @@ Ian Farnung comes into the Top 8 here with the dubious distinction of being the 
 
 DeTora was the more active in the early game, although playing multiple Banners might be stretching the definition of 'active'. At least there was a [Bear's Companion](https://web.archive.org/web/20141006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bear%27s+Companion) too. [Tusked Colossodon](https://web.archive.org/web/20141006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tusked+Colossodon) dwarfs a lot of things, and it certainly dwarfed Farnung's Jeskai board, which was, to put it bluntly, unimpressive. As you'd expect, however, his deck was full of spells designed to make his creatures somewhat less unimpressive. [Arc Lightning](https://web.archive.org/web/20141006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc+Lightning) and [Feat of Resistance](https://web.archive.org/web/20141006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feat+of+Resistance) certainly helped his cause.
 
-![](http://media.wizards.com/2014/events/gporl14/Quarterfinals%20-%20Ian.jpg)
+![](https://i.ormos.uk/9b/76/9b767804f6a1463822088a218513a5b4fe994708a67cbf50861d261adc776d1c.jpg)
 
  
 
@@ -72,7 +72,7 @@ Tricks versus Power continued to be the theme. Farnung avoided a nasty [Savage P
 
 Same decks, same story. Farnung opened with morphs, cheap flyers, and tricks. DeTora had the Power of [Bear's Companion](https://web.archive.org/web/20141006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bear%27s+Companion) and [Tusked Colossodon](https://web.archive.org/web/20141006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tusked+Colossodon). She also had [Incremental Growth](https://web.archive.org/web/20141006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incremental+Growth) again. When you see your opponent offer one of your creatures a +1+1 counter, you know you're in trouble. Usually, you're then dead.
 
-![](http://media.wizards.com/2014/events/gporl14/Quarterfinals%20-%20Melissa.jpg)
+![](https://i.ormos.uk/ad/1c/ad1cd52de47214b514f24eaca2ffad92d2858d641a389f8625f4fad591155f58.jpg)
 
  
 

@@ -76,13 +76,13 @@ When the [**Magic** Pro Tour Hall of Fame](/en/articles/event-coverage/undated/t
 
 Here's what Alan Comer looked like a few days ago:
 
-![](http://media.wizards.com/images/magic/daily/arcana/984_long.gif)
+![](https://i.ormos.uk/31/5e/315ed4ce9837868a7c205e725ca1f7b90cf5d69515bf1916c6a3410a5cd3e2bb.gif)
 
 
 
 He's been growing his hair long, intending to donate it to Locks of Love. So here's what he looks like now:
 
-![](http://media.wizards.com/images/magic/daily/arcana/984_short.gif)
+![](https://i.ormos.uk/1c/6a/1c6a7a1fa98af07106834e448907e9065d75fdbaa582845abf19b3629e4b557c.gif)
 
 
 

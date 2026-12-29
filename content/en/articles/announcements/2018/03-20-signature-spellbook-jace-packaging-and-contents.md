@@ -64,7 +64,7 @@ render_recovery: []
 
 *Signature Spellbook: Jace* releases June 15, 2018.
 
-![packaging](https://media.wizards.com/2018/images/daily/d3piESj2ib.png)
+![packaging](https://i.ormos.uk/55/40/55401d6d678c579c2d20dccca2f57f7c0b646b69b84f222704fb04a0854a1125.png)
 
 ![](https://i.ormos.uk/79/8c/798cb19aa1a727414b7e2ffc0a7f77066d28ed345e85e330a5a56dd61b31a2bb.png)![](https://i.ormos.uk/ed/9d/ed9dbddcb0cad35bb77761a834f0497881ff090a566f4f5ce245307dcbb4614f.png)![](https://i.ormos.uk/61/23/6123dca1f8a10a5abe11e3c366f3a5ccfbdea5359ca21d309ea1775d0b81167f.png)
 

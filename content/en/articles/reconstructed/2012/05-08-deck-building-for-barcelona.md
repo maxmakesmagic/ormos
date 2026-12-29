@@ -89,7 +89,7 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
-![](http://media.wizards.com/images/magic/daily/rc/rc194_map.jpg)
+![](https://i.ormos.uk/af/44/af444de7a78dbbdb3f580c47c8f6c5da85d54920a7546ad2c3bbe88b4a6cf3b5.gif)
 
 The blinding sunlight sends your body into sunshock as you step outside of the airport. It's about 70 degrees, or at least that's what the sweat rolling down your brow would have you believe. The air smells like a mix of blue ocean and copper city stench rolled into one.
 
@@ -101,7 +101,7 @@ And yet, as you take the view in, all you can *really* think about is your Const
 
 Welcome to Barcelona.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc194_bar.jpg)
+![](https://i.ormos.uk/44/75/44757345f972cb4717d460877dd7fb2e234df347d4593c9ef480d3cb2ab9cc54.jpg)
 
 [*Pro Tour* Avacyn Restored](https://web.archive.org/web/20120508000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/avacynrestored12)*; May 11 – 13 in Barcelona, Spain*
 
@@ -184,7 +184,7 @@ The Battle Plan
 
 In a format comprised of only *Innistrad* and *Dark Ascension*, a blue control deck has been almost completely unseen. Beatdown and midrange decks have been ruling the day. With *Avacyn Restored*, however, that looks to change.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc194_dro.jpg)
+![](https://i.ormos.uk/58/ea/58ea43cdc28d4b719863ed6dab861f64403f4171c090766b6293bb72557529dd.jpg)
 
 [Drogskol Reaver](https://web.archive.org/web/20120508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drogskol+Reaver) | Art by [Vincent Proce](https://web.archive.org/web/20120508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Vincent+Proce%22%5D)
 
@@ -216,7 +216,7 @@ The downside, however, is significant: it's a creature. It turns on all of the [
 
 Have you ever attacked with a [Drogskol Reaver](https://web.archive.org/web/20120508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drogskol+Reaver)? If you haven't, imagine casting [Kiss of the Amesha](https://web.archive.org/web/20120508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiss+of+the+Amesha) every turn. Oh, and you also hit for 6. Reaver can pull you out from terrible situations, providing you a gigantic life boost each turn while also finding you the control elements to deal with any enemy creatures. Unlike [Gisela, Blade of Goldnight](https://web.archive.org/web/20120508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gisela%2C+Blade+of+Goldnight), you quite meaningfully permanently gain life.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc194_ent.jpg)
+![](https://i.ormos.uk/39/ac/39acdcb09a0f9620f3334a3371b81e86507a300630593ad26f22556a82ad34e7.jpg)
 
 [Entreat the Angels](https://web.archive.org/web/20120508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entreat+the+Angels) | Art by [Todd Lockwood](https://web.archive.org/web/20120508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Todd+Lockwood%22%5D)
 
@@ -230,7 +230,7 @@ The correct answer seems to be some number of each, like Dustin has done here. I
 
 These cards are what make this deck work.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc194_ter3.jpg)  
+![](https://i.ormos.uk/74/ef/74ef83e3090567acbee9408d22c8b4f34382882508f6ee8a03d824eca6d95cfd.jpg)
 
 The addition of two huge board sweepers, all of which are effective against [Invisible Stalker](https://web.archive.org/web/20120508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invisible+Stalker) no less, gives you plenty of ammo against the aggressive decks. The two miracles are great to miracle early against beatdown, and even if they start in your hand they work just fine.
 
@@ -296,7 +296,7 @@ As you saw above, the main deck has mostly solid components. However, there are 
 
 Yes, [Cavern of Souls](https://web.archive.org/web/20120508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+of+Souls) exists. However, contrary to popular belief, that hasn't obsoleted countermagic. While you might not be able to counter [Huntmaster of the Fells](https://web.archive.org/web/20120508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells) as well as you once could, a lot of the cards [Dissipate](https://web.archive.org/web/20120508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissipate) really wants to hit are noncreatures in the first place. This kind of control deck taps out a lot, and so you're not going to be Dissipating a lot of early cards in the first place.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc194_dis.jpg)
+![](https://i.ormos.uk/20/0b/200b0c35d037862a4cf3766d25eb977ca0285ab8377fe1c19a941eba105d1399.jpg)
 
 [Dissipate](https://web.archive.org/web/20120508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissipate) | Art by [Tomasz Jedruszek](https://web.archive.org/web/20120508000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Tomasz+Jedruszek%22%5D)
 
@@ -803,7 +803,7 @@ That's right, no deck-building restrictions! Send in whatever Standard deck you'
 
 As always, you can reach me on Twitter ([@GavinVerhey](https://twitter.com/#!/GavinVerhey)) with any questions or comments you have. I'll be tweeting about the Pro Tour all weekend while watching it unfold—it should be an exciting one!
 
-[![](http://media.wizards.com/images/magic/daily/rc/rc194_screen.jpg)](https://www.facebook.com/MagicTheGathering/app_319401148097860)
+[![](https://i.ormos.uk/a1/fd/a1fdfd69ae2c1f4503d809cb8abfd1c6d60c1a40f7b7b62aae1ddf3e4d947ae2.jpg)](https://www.facebook.com/MagicTheGathering/app_319401148097860)
 
 *Screen Shot, [Fantasy Pro Tour for Facebook](https://www.facebook.com/MagicTheGathering/app_319401148097860)*
 

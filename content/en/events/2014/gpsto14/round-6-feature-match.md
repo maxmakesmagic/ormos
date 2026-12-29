@@ -62,7 +62,7 @@ Let's see how their decks match up!
 
 Polak-Rottmann started off the game by filling up both his graveyard and his board with Sylvan Wayfinder and [Sidisi, Brood Tyrant](https://web.archive.org/web/20141025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sidisi%2C+Brood+Tyrant). Meanwhile, van der Vegt wasn't doing much, passing on turns one and two without playing a single creature.
 
-![](http://media.wizards.com/2014/events/gpsto14/The-two-players-squaring-off.jpg)
+![](https://i.ormos.uk/d9/93/d993e83b349f75af4c32b58118883534985ccda23793d27855db3e7c6084ee1c.jpg)
 
 *The two players squaring off.*
 
@@ -82,7 +82,7 @@ Van der Vegt still had [Gods Willing](https://web.archive.org/web/20141025000000
 
 Van der Vegt came out of the gates quickly with [Favored Hoplite](https://web.archive.org/web/20141025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Favored+Hoplite) and [Ordeal of Thassa](https://web.archive.org/web/20141025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Thassa), and he was able to protect it as well. Thanks to [Stubborn Denial](https://web.archive.org/web/20141025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stubborn+Denial) and [Gods Willing](https://web.archive.org/web/20141025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gods+Willing) to say no to [Sultai Charm](https://web.archive.org/web/20141025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Charm) and Hero's Downfall, Van der Vegt made sure his threat stuck around, and started attacking for a bunch. When he had [Aqueous Form](https://web.archive.org/web/20141025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aqueous+Form) to make sure that blocking was not an option either, Van der Vegt quickly took the second game.
 
-![](http://media.wizards.com/2014/events/gpsto14/Oliver-Polak-Rottmann.jpg)
+![](https://i.ormos.uk/66/e9/66e9a1a0e2f6e013169d855f3d3f4cfa80e4d413a401b9a15950cf5741c1dbab.jpg)
 
 *Oliver Polak-Rottmann*
 

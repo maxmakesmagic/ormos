@@ -80,7 +80,7 @@ Additionally, creatures that produce colorless mana are also important. They don
 
 Let's talk about archetypes. Most of the archetypes in *Battle for Zendikar* Limited are not going to be present in *Oath of the Gatewatch.* The color pairs are doing different things. Blue-black devoid previously had a focus on control and had a lot of synergy with ingest and Processors. That mechanic is not in *Oath*, so the deck takes a different approach. The focus is more on producing colorless mana and using that mana to gain small advantages. For example, [Blinding Drone](https://web.archive.org/web/20160203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Drone) can control the board while [Essence Depleter](https://web.archive.org/web/20160203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Depleter) can slowly drain your opponent. You can also go a different direction and have a more aggressive deck with cards like [Sky Scourer](https://web.archive.org/web/20160203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky+Scourer) and as many colorless cards as possible.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Essence-Depleter.jpg)
+![](https://i.ormos.uk/51/00/510093ff9417d6cc8b99f8e82708d7aa1a54ed6b9567c5aefaf6ce9482001257.jpg)
 
 [Essence Depleter](https://web.archive.org/web/20160203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Depleter) | Art by [Chase Stone](https://web.archive.org/web/20160203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase+Stone%22%5d)
 

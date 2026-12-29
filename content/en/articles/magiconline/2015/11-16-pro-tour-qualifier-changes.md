@@ -80,7 +80,7 @@ Hello, I'm Lee Sharpe, the Digital Product Manager for *Magic Online* events! To
 
 *Magic Online* is a great way to qualify for the Pro Tour. You start off by playing in a five-round PTQ Preliminary event, and this qualifies you for a PTQ Finals event. The event structures aren't changing, but what will change is that an entry token will be added to your collection as part of the prizes when you get four or five wins in a Preliminary event. You'll then use that entry token as your entry to join the PTQ Finals event. See the entry objects below:
 
-![](http://media.wizards.com/2015/mtgo/PTQ_EntryObject_Red_Constructed.png)![](http://media.wizards.com/2015/mtgo/PTQ_EntryObject_Red_Limited.png)![](http://media.wizards.com/2015/mtgo/PTQ_EntryObject_Blue_Constructed.png)![](http://media.wizards.com/2015/mtgo/PTQ_EntryObject_Blue_Limited.png)
+![](https://i.ormos.uk/84/9a/849ab363cdb36390bf7c4d8a60eb67071e5c2b1a6e4b7925cf18228457b4e8e8.png)![](https://i.ormos.uk/b8/6e/b86ef99f8640b1832ed5d5cbb5be187371dd3010b7633a0d12da53e30ffe5dec.png)![](https://i.ormos.uk/13/c6/13c612beb20add93704b2502681559027f85b0c317ba47b16182acd4ced9167b.png)![](https://i.ormos.uk/94/f5/94f526d5f4359bed2e36bf8d8d6770b6c30b16be09bc5d6a38bb9877d5ddb120.png)
 
 **Why make this change?**
 

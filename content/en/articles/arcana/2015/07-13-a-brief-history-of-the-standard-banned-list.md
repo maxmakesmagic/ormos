@@ -73,7 +73,7 @@ With the *Magic Origins* Prerelease weekend behind us, [Pro Tour *Magic Origins*
 
 It has been some time since a card was banned in Standard, with the last Standard banning happening in 2011. In celebration of the upcoming Pro Tour and the ripples *Magic Origins* is sure to make on the format, let's take a look back at the history of the Standard Ban List.
 
-![](http://media.wizards.com/2015/images/daily/cardart_VM_Jace-the-Mind-Sculptor.jpg)
+![](https://i.ormos.uk/35/d0/35d0319bc3101b245e30c0ea1327602d567150530ab9a90b50241ac96f1e87c1.jpg)
 
 [Jace, the Mind Sculptor](https://web.archive.org/web/20150713000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) | Art by [Jason Chan](https://web.archive.org/web/20150713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5b%22Jason%20Chan%22%5d)
 

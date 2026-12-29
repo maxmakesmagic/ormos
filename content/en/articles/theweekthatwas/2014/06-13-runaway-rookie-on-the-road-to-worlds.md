@@ -98,7 +98,7 @@ With his rookie season winding down, Boettcher had some advice for those of you 
 
 The player in this best position to catch Boettcher is Raymond Perez, Jr., who, despite being in 4th place in the race, is the next person on the list qualified for Portland. [I interviewed Perez](/en/articles/theweekthatwas/2013/10-18-heroic-efforts-in-dublin) after his Top 16 finish at [Pro Tour *Theros*](/en/events/2013/ptths13/dezani-proclaims-allez-les-bleus-at-pro-tour), but his year has been a rollercoaster since then, including falling back into the PTQ ranks in order to lock up an invitation for Pro Tour ***Magic** 2015*. Not only did he have to return to the PTQs but he had to risk alienating one of his closest friends in the process.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw269_perez.jpg)
+![](https://i.ormos.uk/48/fe/48fef92bf041cb768e756192fa84a841c377e05172330cf43a88febd6a988da0.jpg)
 
 *Raymond Perez, Jr. at Pro Tour *Theros**
 

@@ -132,6 +132,6 @@ Over his long tenure as the Sheriff of our community, Sheldon Menery has sculpte
 
 Without his influence, the Pro Tour, casual community, player base, cadre of judges, the way we enjoy the game...none of them would be the same. It's time to find a new sheriff. After all, knowing the example he set, everyone he has affected will be striving to follow the example he laid out for them...lest he return, guns drawn.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/judges_1.jpg)
+![](https://i.ormos.uk/1b/57/1b577b349d9cd34b52bb792657adec15f72ade4e44149c0b258d21dc97b8a003.jpg)
 
 *Thanks, Sheldon.*

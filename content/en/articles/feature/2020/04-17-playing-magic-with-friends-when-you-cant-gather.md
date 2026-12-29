@@ -82,7 +82,7 @@ What's a *Magic* player to do?
 
 First and foremost, of course, we've got two great digital versions of the tabletop *Magic* game: *MTG* *Arena* and *Magic Online*.
 
-![](https://media.wizards.com/2020/images/daily/IKO-GamePlay-Arena.gif)![](https://media.wizards.com/2020/images/daily/IKO-GamePlay-MTGO.jpg)
+![](https://i.ormos.uk/e5/56/e5566e503c76b7057532c5ec557b0dc42a6fe9bb6199792ec3edd02f2fa99617.gif)![](https://i.ormos.uk/d2/db/d2dbc1f12e62305ea08514c7da6160d15876dab2e6a8bfdea9cb9a5b310db2d2.jpg)
 
 If you haven't fired either of those up in a while, now is a great time: a lot of improvements have been made and are forthcoming (did you hear about [*MTG Arena*'s 8-player drafts](/en/articles/mtg-arena/2020/04-13-mtg-arena-state-of-the-game-april-2020#playerdraft)?!) that make playing online better than ever. To play multiplayer formats like Commander, many people I know are flocking to *Magic Online* to play on there with some form of voice chat running in the background with friends. Oh, and not to mention Cube Draft is available too!
 

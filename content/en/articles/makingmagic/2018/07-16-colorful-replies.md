@@ -86,7 +86,7 @@ And from here, I'll hand the column off to White, Blue, Black, Red, and Green.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/cutNfKe7ar.jpg)
+![](https://i.ormos.uk/ef/9a/ef9abb59591319927d02586674027f23e4402f9382cf6e12eb58092ce24306d0.jpg)
 
 I keep a list of things that I'd like to do one day. You know, ideas to pass along to R&D, because I think it would be cool to branch out and do new things. I believe counterspells are on the list. I'm pretty sure. I mean, I haven't seen the list for a while. It's somewhere. I'll find it. And if counterspells aren't on it, I'll add them. You know, if I remember.
 
@@ -102,31 +102,31 @@ My point exactly.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/X2BBMoH6Om.jpg)
+![](https://i.ormos.uk/cd/f8/cdf8891102c193f67aa6050974fc433fef561c01152a38c87f79593d7fa6ff5b.jpg)
 
 Look, I represent something that most people just don't want to face: that their success in life is based upon their own merits, that if they're unhappy, it's their fault. It's hard to own up to that. It's easier to just demonize the voices that are telling them they're not a victim. Is it hard to always be portrayed as the bad guy? It's more frustrating than anything else, but I've realized feeling bad about yourself because of how other people judge you is a recipe for disaster. Be proud of who you are and own it, and if other people don't understand because they're too caught up in their own fantasy of what life is supposed to be, you've got to learn to brush that off.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/ZqEJeZu1ne.jpg)
+![](https://i.ormos.uk/63/72/63723fc5b8a845bc11092877bb2f8df4d3c39190b3c53c9f6663c3d6496cdc2b.jpg)
 
 You ever watch a reality show and someone seems a certain way, but then someone interviews them outside of the context of the show and they say that's just the way they're edited. It's kind of like that. I'm constantly offering cool card concepts—Passionate Kiss, Mournful Sorrow, Joyous Celebration—and R&D's always like, "How about we take Unbridled Fury?" I'm trying. My new strategy is to just not show the anger, but then as soon as I think about myself not being able to be angry, it pisses me off, and then I get mad and they make a new card. So I don't know if this trend is going to end anytime soon, but I'll keep trying to show them my softer side.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/2gpueTbtDB.jpg)
+![](https://i.ormos.uk/e5/17/e517e6cc822b37f9565e609cd4732503dde630a2068092d316747e98bac9659a.jpg)
 
 Destruction is never something one should take lightly, so it is always with great sorrow that I'm forced to resort to violence of any kind. The forces of evil never rest though, so there are times I wished I had access to the tool. Then I feel bad as it saddens me that there aren't more peaceful ways to find resolutions to life's problems, so yes, I miss it, but I truly wish I didn't.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/Mp9MqGbbHm.jpg)
+![](https://i.ormos.uk/71/fe/71fe9c7f4c52d0014d57ecf250532ceffebeba0f2002aeffa2ee22e600d9f3af.jpg)
 
 As with many issues in life, it stems from a misunderstanding. If people would just take the time to slow down and examine the world around them, they would realize that we are all more similar than different and that the interconnectivity between us is what defines us. Also, watching a big creature being taken down by an army of squirrels is just plain funny, so there should be more of that.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/KYoXsMTZSj.jpg)
+![](https://i.ormos.uk/08/44/08448b2842089ceff9600eb525160224923758676b054afe255012e66bfbffd7.jpg)
 
 *Jenga* is all about recognizing the stress points of the structure. I guess there's also a little finesse of manipulation in replacing the pieces. I usually start by evaluating and taking notes. By tracking the upcoming turns, you can usually map out the ideal strategy.
 
@@ -140,19 +140,19 @@ The rulebook doesn't say anything about the methods you're allowed to use while 
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/J2jreOEMoO.jpg)
+![](https://i.ormos.uk/45/23/4523e27b1085d72db065e0e195172b3951817e24044f076b44ec7415aec1fe1c.jpg)
 
 While I'm willing to pay whatever cost is necessary to get the things I need, not everything, sadly, has a price. That said, when something seems impossible, that doesn't mean I won't explore means that others are too squeamish to investigate. I'm really good at finding ways to make things happen. So, there are things I can't do, but if they matter, I don't give up easily.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/7Hi56qDMJq.jpg)
+![](https://i.ormos.uk/fb/f2/fbf2ec29387578a917641a01d98f2900239522c861d7ce0fa10c3da282b23034.jpg)
 
 I need to give that offer some thought. I'll send you a preliminary questionnaire for you to fill out. You're also going to need to take a battery of tests. No one yet has proven worthy of such a union, but I'm not one to prematurely shut down potential options.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/FT3fvjM8TI.jpg)
+![](https://i.ormos.uk/ae/9a/ae9a10836d1876c1e58c0a11a28b45a7e1b99510a45d5d85acd8e48dc9cdf7cd.jpg)
 
 This isn't on me. I'm pretty likeable.
 
@@ -190,7 +190,7 @@ I think we have. Bye!
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/Pmcn2BXWjF.jpg)
+![](https://i.ormos.uk/27/33/27337f6146eb82c3efef8e08b923b39814a1d3b6e1cb7ab75ce8803c96caaf0f.jpg)
 
 I don't think that was called for.
 
@@ -210,25 +210,25 @@ No, I meant it as a compliment.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/95c8NPSm8f.jpg)
+![](https://i.ormos.uk/b6/93/b69354181dae91091e855d729316f212e8081d681729a7bffce17a30d7819973.jpg)
 
 Retirement? I don't know what I'm doing an hour from now. Skydiving sounds fun. So, does skeet shooting. Ooh, skydiving skeet shooting. That's a thing, right? I'll be honest, the chance of me making it to retirement is pretty low, so I'm not sweating it.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/vzNgPdQOKT.jpg)
+![](https://i.ormos.uk/9b/34/9b34bd603377af440e714843ce9875cab69b1ca6b2df58b6f696b12147439760.jpg)
 
 A number of years ago, I started CLASS, the Counterspell Lovers Appreciation Sunday Society. We meet every Sunday night to share our passion about spell prevention. It has proven sadly to be a very acquired taste. I'm currently the president and vice president and secretary and treasurer of the club. I've invited all the colors to attend, but with a few rare exceptions, they have opted to stay away. Apparently, most others don't rank it as "fun" like you and I do. By the way, we'd love to see you there this Sunday. We're talking about X counterspells, so you know it's going to be pretty engaging.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/r2A5X78nnQ.jpg)
+![](https://i.ormos.uk/a5/ec/a5ec7deaf5e659a204d9868a7c59ab93b4a6eab92e4b058b6aaed1f55e6675fc.jpg)
 
 Here's something important to understand: there is right and there is wrong. Right comes from understanding the issues at hand and making the conscious choice to work to protect the greatest number of people. As long as you're doing that, there's no falling behind. Playing fair isn't a handicap, it's a virtue. It means you understand what matters in this world and you're working toward making it better. So, do I ever re-evaluate my life choices? Never, because I know what I'm doing is a righteous cause.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/6LGSoOBjrb.jpg)
+![](https://i.ormos.uk/4b/6b/4b6bf00873b3173cd57cb05e2a99ab8688020cd05c84404c4569b0684666d65a.jpg)
 
 You're asking us to put ourselves at a long-term tactical disadvantage. I don't mean to be rude, but do people usually answer that question for you?
 
@@ -242,13 +242,13 @@ Keep going, everyone. I'm taking notes.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/VO0rRwIOco.jpg)
+![](https://i.ormos.uk/f0/52/f052f6512e91a478f42adfc27838ec7686dd2e017f1eb0e36054c2b6aebba36c.jpg)
 
 If I chop a living tree down, I'm performing an unnatural act. It doesn't matter whether I'm part of nature. You can be part of nature and perform unnatural acts. One is not connected with the other. The issue that matters is how and why you're doing what you're doing, not who you are.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/4yPNwh4Zt2.jpg)
+![](https://i.ormos.uk/e3/4c/e34cd6da4faf603f83603a4cefc62a61e08e0757634fddad26088f6e3b892910.jpg)
 
 I'm pretty likeable.
 
@@ -266,7 +266,7 @@ I'm pretty sure it's just me. And probably your bounce spells. Those are kind of
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/cE50sPSPQg.jpg)
+![](https://i.ormos.uk/8c/b7/8cb71e0425baacb6549ae4e5079f611151179c01511f5a706358f67cbf3e0d37.jpg)
 
 I made a comprehensive list of potential thematic overlaps.
 
@@ -288,19 +288,19 @@ It came back suggesting "flying creatures."
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/PzmBbRYen5.jpg)
+![](https://i.ormos.uk/30/61/3061c2ea3c1d0b4c322c0a5835a566353a2b24c58b7c4311d840de0d4f906e6e.jpg)
 
 Why is everyone's first response to problem creatures always to kill them? There are so many ways to answer problems without resorting to murder. I make efforts to find alternate choices to deal with creatures, like jailing them to allow you time to rehabilitate them, and I'm the one that gets the intervention?! Is my continually not killing creatures problematic for everyone else?! Is it worrisome that I show actual concern for other living things?! I'm sorry. I shouldn't have yelled. It just rubs me the wrong way that we never have an intervention to stop other colors from killing creatures right and left.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/qafQBPn45U.jpg)
+![](https://i.ormos.uk/4b/08/4b08be7c35f0de9825460b7dfb0042f4b1e47e3cec8c80882d0c4dd87c8d1426.jpg)
 
 I'm not this monster that people make me out to be. I'm resourceful and willing to do what needs to be done, which means that I understand when being polite and helping others is most efficient. Making allies tends to get you further than constantly making enemies. I don't believe people can truly be selfless, but I do believe that actions can be in multiple people's best interests at the same time. So yes, sometimes the best play is helping others.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/y1G5Pt44T5.jpg)
+![](https://i.ormos.uk/1f/7f/1f7ff0c3a702e38b14a267f6094cc478dc10f2ec34304a4defe2953b82d7576d.jpg)
 
 Something I admire? Okay. I admire how Red works so hard to make emotional bonds with other people and the methodical nature with which Black plans ahead.
 
@@ -314,7 +314,7 @@ I admire Black's ability to see value in things others disregard and Blue's adap
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/uhrKX4p1MR.jpg)
+![](https://i.ormos.uk/a8/b5/a8b592eabef66bfe46254c03a87c3e708487f26594e30b8f6f734f4762f146d0.jpg)
 
 Look, I'd rather not talk about enchantments. My therapist says it's better to focus on the things I can change and not on the things I can't, because if I spent like 2 seconds thinking about how much I hate it when, like, White throws down some stupid enchantment that I can't do anything about! Yeah, I want to break it, but they just don't break. I've tried! Oh, how I've tried! You just throw fireball after fireball and. . .nothing! It's just sitting there smiling at you, looking so smug! Explosion after explosion and after the smoke clears, it's still there! IT'S STILL THERE!
 
@@ -322,19 +322,19 @@ Close your eyes, Red. Breathe in. Breathe out. Find your happy place. Let's move
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/ORR0i8m8eB.jpg)
+![](https://i.ormos.uk/b7/68/b768fd91e44cdc077de3394112bbc07a74a161696d6ef6784dea8a809291351b.jpg)
 
 I actual prefer reading nonfiction to fiction, but if I had to pick a genre, I guess I'd choose science fiction. I like works that explore what potential futures might look like.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/KQOH50hsZ5.jpg)
+![](https://i.ormos.uk/b6/06/b60608d202a6748f4e75a2231e0caba3f3d458f706d76d7780889e1fe49a007d.jpg)
 
 I'm hesitant to use the word "goodness," as I'm not big on the concept of morality. I think it's a tool used to control people. But I do want to create systems that grant people the potential to achieve things. I'm very big on merit, which as far as I'm concerned is the fairest way to set up the world. Anyone should have the opportunity to advance provided they're capable of excelling. People should be rewarded based on their abilities and not on factors outside of their control. As far as I'm concerned, that's what "goodness" is. And you don't need to go to other colors to get that.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/5ys9t70lsE.jpg)
+![](https://i.ormos.uk/82/6b/826b258cab3192764a27dbb7d0561dd9ccc15c12ccc22f5e7983482a827b25c4.jpg)
 
 Easy, Innistrad. A world of darkness filled with monsters is right up my alley.
 
@@ -348,7 +348,7 @@ I'd have to pick Ravnica. How can you not love a word as structured as Ravnica?
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/WdC1Ll5uAH.jpg)
+![](https://i.ormos.uk/0b/17/0b17556245dcdb7c841efe89bfde6832b04a8f2d6dea90599b840bc41e2d9506.jpg)
 
 For sure you put up a wall. The death of one person is a better outcome than the death of four.
 

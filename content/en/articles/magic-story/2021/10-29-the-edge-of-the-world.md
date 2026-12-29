@@ -86,7 +86,7 @@ Jacob doesn't like it. He has the impression Nellick is telling a joke he is not
 
 "No need to thank me," he says. "I was in the neighborhood."
 
-![](https://media.wizards.com/2021/images/daily/j2377dweyw.jpg)
+![](https://i.ormos.uk/03/33/033346e144e6e33bb35c5ae88edc38446d0f2eeefe71ecda798c71dc508850b9.jpg)
 
 Art by: [Aurore Folny](https://web.archive.org/web/20211029000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Aurore%20Folny%22%5D)
 
@@ -170,7 +170,7 @@ She laughs. "What makes you think you're better suited to it than me? Your esote
 
 "Oh, it's vacant. A necro-alchemist lived there, but not anymore. There was an incident a few months ago. A geistbomb misfired. Killed a bunch of people."
 
-![](https://media.wizards.com/2021/images/daily/j7sdndywe7.jpg)
+![](https://i.ormos.uk/a1/f1/a1f1356e385b8f6c2a4cd656193f972d464ebe32432fc0db9b76340d4f5750e6.jpg)
 
 Art by: [E. M. Gist](https://web.archive.org/web/20211029000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22E.%20M.%20Gist%22%5D)
 
@@ -210,7 +210,7 @@ Jacob swears and thrusts his hands out again, summoning up every ounce of muscle
 
 The screaming woman turns on him, finally solid enough for him to make out details. Wild hair, round eyes, strong shoulders, and a furious mouth.
 
-![](https://media.wizards.com/2021/images/daily/9f8eyryer7.jpg)
+![](https://i.ormos.uk/e2/7a/e27ad92e2d29ae999ff86db6bccd7e869833c08e493d88467f32a69837163bad.jpg)
 
 Art by: [Anato Finnstark](https://web.archive.org/web/20211029000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Anato%20Finnstark%22%5D)
 
@@ -564,7 +564,7 @@ Jacob closes his eyes. "I'm just tired."
 
 * * *
 
-![](https://media.wizards.com/2021/images/daily/Bshwy2sd34.jpg)
+![](https://i.ormos.uk/7d/55/7d55ef7db611670aa61ae1a4f1eb80c7782afedca43788c166ff02310a4c1740.jpg)
 
 Art by: [Jarel Threat](https://web.archive.org/web/20211029000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jarel%20Threat%22%5D)
 

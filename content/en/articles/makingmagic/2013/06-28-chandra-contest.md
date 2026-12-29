@@ -92,7 +92,7 @@ render_recovery:
 This summer, you could win a trip to the PAX of your choice in 2014. How, you ask? Audition to become a Planeswalker by submitting a photo at [igniteyoursparkcontest.com](http://igniteyoursparkcontest.com/)! 
 
   
- ![](http://media.wizards.com/images/magic/daily/features/feat253d_red.jpg)  
+ ![](https://i.ormos.uk/8d/c0/8dc0fd0138945c4cd002f863c846258a907d6d7502ef449d6de8b87884708e17.jpg)\
  ![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png) ![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
   
   
@@ -109,9 +109,9 @@ You also may recognize a few people starring in the video. [Felicia Day](http://
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Top.jpg) 
+![](https://i.ormos.uk/63/32/63329f40b4ec9bc443762265e8ab19a9a9a3f334663ee7949b9d47d704fc8085.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_LeftOfButton01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Button01_Static.jpg)](https://web.archive.org/web/20131125220757/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/magic2014/productinfo) ![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_RightOfButton01.jpg) ![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Middle.jpg) ![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_LeftOfButton02.jpg) [![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Button02_Static.jpg)](https://web.archive.org/web/20130830003104/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/magic2014) 
+![](https://i.ormos.uk/e2/67/e267cb4309b67523d26136c040a9c84772ddbc7efc2bcccaef163f5263a76ac5.jpg) [![](https://i.ormos.uk/af/74/af742e3e2559ac24cfd5c31a4919e2dd979d4529b9eedfba7ef28cdeac761d25.jpg)](https://web.archive.org/web/20131125220757/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/magic2014/productinfo) ![](https://i.ormos.uk/0e/60/0e600f68496088b48ff98cee8bbe8823927afca66d04f7614342c80d3a1781d4.jpg) ![](https://i.ormos.uk/bb/40/bb40de021b6748aabcd277f4ac997bb999e81525fe569cde1abceeef2ea11960.jpg) ![](https://i.ormos.uk/1c/ba/1cbab1691336e5bc3382524715316a5963c77b920940cc0475783b9c1c16afc3.jpg) [![](https://i.ormos.uk/08/f6/08f6e62c26c24d5bf4a78c0d7e8f7c8bdab40137bde5f836905ebc6d85345ecc.jpg)](https://web.archive.org/web/20130830003104/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/magic2014)
 
   
   
@@ -120,7 +120,7 @@ You also may recognize a few people starring in the video. [Felicia Day](http://
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/ab/40/ab400592d278d807794078b05168bc55bfeff9fe74a080eb8e83d33e2e0a6bc5.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/ab/40/ab400592d278d807794078b05168bc55bfeff9fe74a080eb8e83d33e2e0a6bc5.jpg)
 
  
 

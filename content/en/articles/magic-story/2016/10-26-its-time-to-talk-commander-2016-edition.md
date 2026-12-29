@@ -80,7 +80,7 @@ So now you may be wondering: who are these formidable legends worthy of a place 
 
 ![](http://media.wizards.com/2016/bn8f9t2zc_C16/maZewzwzSE_EN.png)
 
-![Kynaios and Tiro of Meletis](http://media.wizards.com/2016/images/daily/c4rd4r7_Mqb6h9nDdn.jpg)
+![Kynaios and Tiro of Meletis](https://i.ormos.uk/ac/b0/acb0188476245371fe01c83896507ef35382864600830e22e69c089c40dd6ac3.jpg)
 
 Art by [Willian Murai](https://web.archive.org/web/20161026000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Willian+Murai%22%5d)
 
@@ -90,7 +90,7 @@ In the age of antiquity, the humans of the region that would one day become the 
 
 **Ludevic, Necro-Alchemist**
 
-![Ludevic, Necro-Alchemist](http://media.wizards.com/2016/images/daily/c4rd4r7_8QsDQKUuax.jpg)
+![Ludevic, Necro-Alchemist](https://i.ormos.uk/bd/fd/bdfd43d7e08c8b641a7f9491b048696dcb59be56b4ab1383b2b7121c5dc5c4ff.jpg)
 
 Art by [Aaron Miller](https://web.archive.org/web/20161026000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Aaron+Miller%22%5d)
 
@@ -100,7 +100,7 @@ From his remote laboratory in Nephalia, Ludevic has established himself as the m
 
 **Kraum, Ludevic's Opus**
 
-![Kraum, Ludevic's Opus](http://media.wizards.com/2016/images/daily/c4rd4r7_DttltdNOtN.jpg)
+![Kraum, Ludevic's Opus](https://i.ormos.uk/12/9c/129cced7404fc978d25f968758e869da48a36fb098caf80126e76dda13099d8d.jpg)
 
 Art by [Aaron Miller](https://web.archive.org/web/20161026000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Aaron+Miller%22%5d)
 
@@ -110,7 +110,7 @@ Since creating Kraum, the necro-alchemist Ludevic has spent almost a decade tryi
 
 **Sidar Kondo of Jamuraa**
 
-![Sidar Kondo of Jamuraa](http://media.wizards.com/2016/images/daily/c4rd4r7_DHaaIefdWp.jpg)
+![Sidar Kondo of Jamuraa](https://i.ormos.uk/dd/af/ddafb8c405b32709920c8afde2236f3c3c801732e3cac0343d1ecf5d74ca7c9e.jpg)
 
 Art by [Ryan Alexander Lee](https://web.archive.org/web/20161026000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Ryan+Alexander+Lee%22%5d)
 
@@ -120,7 +120,7 @@ In his homeland of Jamuraa on the plane of Dominaria, Sidar Kondo was a leader d
 
 **Commander of the "Entropic Uprising" Deck**
 
-![Yidris, Maelstrom Wielder](http://media.wizards.com/2016/images/daily/c4rd4rt_UMv0MRksVW.jpg)
+![Yidris, Maelstrom Wielder](https://i.ormos.uk/f8/47/f847b806e87f91b517549dd353bd5804ced4f8697fc1fd71697eab4b71abe238.jpg)
 
 Art by [Karl Kopinski](https://web.archive.org/web/20161026000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karl+Kopinski%22%5d)
 
@@ -130,7 +130,7 @@ An ogre from the Grixis shard of Alara, Yidris was one of the Incurables afflict
 
 **Kydele, Chosen of Kruphix**
 
-![Kydele, Chosen of Kruphix](http://media.wizards.com/2016/images/daily/c4rd4r7_HfMejvzQYw.jpg)
+![Kydele, Chosen of Kruphix](https://i.ormos.uk/fa/eb/faeb782ade64c786aad1979e0b696ad979d5c2bae76e2d64915772577d6b4694.jpg)
 
 Art by [Bastien L. Deharme](https://web.archive.org/web/20161026000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Bastien+L.+Deharme%22%5d)
 
@@ -140,7 +140,7 @@ Kydele serves as the primary oracle to Kruphix, Theros's enigmatic god of horizo
 
 **Thrasios, Triton Hero**
 
-![Thrasios, Triton Hero](http://media.wizards.com/2016/images/daily/c4rd4r7_k12UTJAPad.jpg)
+![Thrasios, Triton Hero](https://i.ormos.uk/b0/5c/b05c0d1354b9481997a0edb3296883f5fc9b7049c1c35e74ab049a6d6d1c835a.jpg)
 
 Art by [Josu Hernaiz](https://web.archive.org/web/20161026000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Josu+Hernaiz%22%5d)
 
@@ -150,7 +150,7 @@ Thrasios is a triton, one of the few living alongside humans in the massive coas
 
 **Vial Smasher the Fierce**
 
-![Vial Smasher the Fierce](http://media.wizards.com/2016/images/daily/c4rd4r7_ZIexrLbLqn.jpg)
+![Vial Smasher the Fierce](https://i.ormos.uk/7c/ce/7cce3b6fcf4b4f1bfb372189aeae238266cbf5563a5c81f650daac105c8cef56.jpg)
 
 Art by [Deruchenko Alexander](https://web.archive.org/web/20161026000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Deruchenko+Alexander%22%5d)
 
@@ -160,7 +160,7 @@ The denizens of Tarkir are all too familiar with the destructive power of dragon
 
 **Commander of the "Open Hostility" Deck**
 
-![Saskia the Unyielding](http://media.wizards.com/2016/images/daily/c4rd4r7_sRiXFurkpR.jpg)
+![Saskia the Unyielding](https://i.ormos.uk/e6/d5/e6d56a8e048624eaec5cf28f2c1a9a082d4ba5c49ab8edb77a96280e87e72edb.jpg)
 
 Art by [Greg Opalinski](https://web.archive.org/web/20161026000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Greg+Opalinski%22%5d)
 
@@ -170,7 +170,7 @@ Saskia was the sole survivor of a massacre conducted against her village by an i
 
 **Tymna the Weaver**
 
-![Tymna the Weaver](http://media.wizards.com/2016/images/daily/c4rd4r7_vwrTkgZNYn.jpg)
+![Tymna the Weaver](https://i.ormos.uk/99/29/9929e6b601e06f248a154cd59b1e481e22219ecaefdad5851a916bef60540ebb.jpg)
 
 Art by [Winona Nelson](https://web.archive.org/web/20161026000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Winona+Nelson%22%5d)
 
@@ -180,7 +180,7 @@ Tymna the Weaver is one of the few mortals on Theros to have mastered the magic 
 
 **Ravos, Soultender**
 
-![Ravos, Soultender](http://media.wizards.com/2016/images/daily/c4rd4r7_IfgDmfiu3S.jpg)
+![Ravos, Soultender](https://i.ormos.uk/7f/ce/7fcebcced56f94981c62364218d6697686772c4c96ac38c941609fefbe267bcb.jpg)
 
 Art by [Zezhou Chen](https://web.archive.org/web/20161026000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zezhou+Chen%22%5d)
 
@@ -190,7 +190,7 @@ As an oracle of Athreos, the god of passage, Ravos knew the fleeting nature of l
 
 **Tana, the Bloodsower**
 
-![Tana, the Bloodsower](http://media.wizards.com/2016/images/daily/c4rd4r7_H2CSnW7R9s.jpg)
+![Tana, the Bloodsower](https://i.ormos.uk/52/5c/525cdf1078cfb43b520303adcd0942b594c887bce4252cd6c9af9fe834614675.jpg)
 
 Art by [Magali Villeneuve](https://web.archive.org/web/20161026000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Magali+Villeneuve%22%5d)
 
@@ -200,7 +200,7 @@ Locals whisper of a forest spirit whose thirst for the blood of travelers knows 
 
 **Commander of the "Breed Lethality" Deck**
 
-![Atraxa, Praetors' Voice](http://media.wizards.com/2016/images/daily/c4rd4r7_cpViwQKN0o.jpg)
+![Atraxa, Praetors' Voice](https://i.ormos.uk/18/70/18709f52e0eac82967d265c6c50e28b3a0fdafa8acc5a3aae404eb9a16019c09.jpg)
 
 Art by [Victor Adame Minguez](https://web.archive.org/web/20161026000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Victor+Adame+Minguez%22%5d)
 
@@ -210,7 +210,7 @@ Atraxa marks the final victory in the Phyrexian conquest of Mirrodin. Once a Mir
 
 **Ikra Shidiqi, the Usurper**
 
-![Ikra Shidiqi, the Usurper](http://media.wizards.com/2016/images/daily/c4rd4r7_jbhXqqeK5r.jpg)
+![Ikra Shidiqi, the Usurper](https://i.ormos.uk/0c/f5/0cf5e436c65b8747f36eb251c5a471aa6e66d8afc6d5fb52938d22f78b918c44.jpg)
 
 Art by [Josu Hernaiz](https://web.archive.org/web/20161026000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Josu+Hernaiz%22%5d)
 
@@ -220,7 +220,7 @@ Among the clans of Tarkir, the Sultai revered ruthlessness above all other virtu
 
 **Reyhan, Last of the Abzan**
 
-![Reyhan, Last of the Abzan](http://media.wizards.com/2016/images/daily/c4rd4r7_yHmRp5IV3t.jpg)
+![Reyhan, Last of the Abzan](https://i.ormos.uk/42/c2/42c281a97cca40d004826b2b220899495bee0038b29df438af8fdd088b5fe184.jpg)
 
 Art by [Chris Rallis](https://web.archive.org/web/20161026000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rallis%22%5d)
 
@@ -230,7 +230,7 @@ Over a thousand years ago, the khan of the Abzan surrendered to the dragonlord D
 
 **Ishai, Ojutai Dragonspeaker**
 
-![Ishai, Ojutai Dragonspeaker](http://media.wizards.com/2016/images/daily/c4rd4r7_ED209uq6Jd.jpg)
+![Ishai, Ojutai Dragonspeaker](https://i.ormos.uk/49/30/4930c6eda5b6068f4851ffb44f9e2ff9d1e02dcc2e95302d2e7a25e7d6da59c1.jpg)
 
 Art by [Zack Stella](https://web.archive.org/web/20161026000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zack+Stella%22%5d)
 
@@ -240,7 +240,7 @@ Ishai is the personal attendant of Ojutai, a wise and ancient dragonlord of Tark
 
 **Commander of the "Invent Superiority" Deck**
 
-![Breya, Etherium Shaper](http://media.wizards.com/2016/images/daily/c4rd4r7_3rXj1wUSCj.jpg)
+![Breya, Etherium Shaper](https://i.ormos.uk/87/8f/878f04c3eeb5aa6e8482a715ed14a5117d662cdfdbf4d98f2fd925df5c0567a1.jpg)
 
 Art by [Clint Cearley](https://web.archive.org/web/20161026000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Clint+Cearley%22%5d)
 
@@ -250,7 +250,7 @@ The Esper shard of Alara is driven by the "Noble Work," an effort to augment all
 
 **Akiri, Line-Slinger**
 
-![Akiri, Line-Slinger](http://media.wizards.com/2016/images/daily/c4rd4r7_kNAuJG0JoU.jpg)
+![Akiri, Line-Slinger](https://i.ormos.uk/10/18/10189f1590c97275ba22db9d698ec76cf0aecb401909961543abfc424c3c6b78.jpg)
 
 Art by [David Gaillet](https://web.archive.org/web/20161026000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22David+Gaillet%22%5d)
 
@@ -260,7 +260,7 @@ Akiri once guided a kor band on Zendikar, but she struck out on her own when an 
 
 **Bruse Tarl, Boorish Herder**
 
-![Bruse Tarl, Boorish Herder](http://media.wizards.com/2016/images/daily/c4rd4r7_hW4uI8zMZ9.jpg)
+![Bruse Tarl, Boorish Herder](https://i.ormos.uk/a6/4f/a64fc188dc3cac7afb8d3d76588443ef5b373b55d08fb9568ffe6f7dc38c3dbb.jpg)
 
 Art by [Anthony Palumbo](https://web.archive.org/web/20161026000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Anthony+Palumbo%22%5d)
 
@@ -270,7 +270,7 @@ A Zendikar native, Bruse Tarl was once a humble nomadic herder known mostly for 
 
 **Silas Renn, Seeker Adept**
 
-![Silas Renn, Seeker Adept](http://media.wizards.com/2016/images/daily/c4rd4r7_BYFPqyfHhr.jpg)
+![Silas Renn, Seeker Adept](https://i.ormos.uk/f9/d3/f9d3b40c0ca34bd0a6d22ada876549fca9c9a0c0f08cda79ec55148021b74a3c.jpg)
 
 Art by [Joseph Meehan](https://web.archive.org/web/20161026000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Joseph+Meehan%22%5d)
 

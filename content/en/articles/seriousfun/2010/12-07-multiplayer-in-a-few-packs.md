@@ -774,7 +774,7 @@ render_recovery:
 ---
 Multiplayer is a curious beast. While we often spend time putting particular effort into "[multiplayerizing](/en/articles/seriousfun/2009/02-17-multiplayerizing)" our deck ideas, how often are these decks the sixty card size? Have you ever had to craft and coax a deck "for multiplayer" out of something a bit more restricted like, say, six booster packs?
 
-![](http://media.wizards.com/images/magic/daily/sf/sf120_boosters.jpg) 
+![](https://i.ormos.uk/84/ea/84ea032790bad299c3d5ba8d304649609bb30e8b5ffe7e412b71733796ff404d.jpg)
 
   
 
@@ -786,7 +786,7 @@ And why you, too, should consider flexing multiple players into your Limited gam
 
 Limited—any time you choose to play by drafting booster packs or using only a set number of boosters to create your deck—is usually in the domain of duels. There's certainly a strong appeal to having just two of us sit down and duke it out without the limitless resources of all of **Magic** available to us. It's part of why drafting and the like is so popular: it's darn good fun.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf120_archenemyArt.jpg) 
+![](https://i.ormos.uk/ec/98/ec988e7a53119712bc6ad66dbb7e4a8d97ca11346c1b5007c9ed73e25a3a39c8.jpg)
 
   
 

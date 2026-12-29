@@ -82,7 +82,7 @@ We'll be closely monitoring feedback on the Team Series from participants and vi
 
 # Apply for the Pro Tour Team Series Soft Launch
 
-[![](http://media.wizards.com/2016/images/daily/6pxAizqLpZ.png)](http://media.wizards.com/2016/downloads/Pro%20Tour%20Team%20Series%20Eligibility%20and%20Rules.pdf)
+[![](https://i.ormos.uk/b7/7d/b77da8a18972d64a81c93988ae3f53ded0d99c976d00f22a68ae879361019433.png)](http://media.wizards.com/2016/downloads/Pro%20Tour%20Team%20Series%20Eligibility%20and%20Rules.pdf)
 
 Teams can apply to participate in the *Magic: The Gathering* Pro Tour Team Series soft launch starting with Pro Tour *Aether Revolt* by having the team captain email premierplay@wizards.com with their team roster (names and DCI numbers), team name, and team logo by **January 13, 2017**. Any submissions after that date will be considered late registrations for Pro Tour *Amonkhet*, and the team will not score points through results at Pro Tour *Aether Revolt*.
 

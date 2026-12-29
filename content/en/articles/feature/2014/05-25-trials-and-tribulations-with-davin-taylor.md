@@ -71,7 +71,7 @@ This was not the solution Taylor was fine with, and it was not the one he was go
 
 Taylor and his friend got a ride to a bus stop, chartering that into Atlanta and abandoning his car for the week in a state he does live in so that he could attend and enjoy this weekend's Grand Prix. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/davin_taylor.jpg)
+![](https://i.ormos.uk/21/dd/21dd2fc08a17fd0a1e05914c549cb3a791c833d096359b87ba285f4e492c0f4b.jpg)
 
 *Davin Taylor was intent on attending his third Grand Prix, so much that he was unwilling to let a silly little thing like a shot car engine stop him from making the journey.* 
 

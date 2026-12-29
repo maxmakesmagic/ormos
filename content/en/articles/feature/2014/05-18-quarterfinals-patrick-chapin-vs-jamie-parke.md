@@ -87,7 +87,7 @@ Before the match, one of the things Chapin told me about the match-up was that t
 
 "Their game just gets infinitely better if they can get a Caryatid down on turn two," he explained.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/qf_parke1.jpg)
+![](https://i.ormos.uk/d1/7e/d17e146ec267b5162b6430c2e94246dcde58796756977ea373f48739e5476cd6.jpg)
 
  *Parke's BUG Control deck's star creature, aside from the Caryatid/Courser combo, is the resilient [Prognostic Sphinx](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prognostic+Sphinx).* 
 
@@ -99,7 +99,7 @@ With a large advantage to this point in the match, Parke couldn't have been happ
 
 Chapin began indirectly attacking Parke's hand. During Parke's upkeep, Chapin used a [Hero's Downfall](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) to effectively tap the Sphinx and force Parke to discard a card. This also helped clear the way for his team to attack on the next turn, the Lion hitting Parke down to 9. Chapin also cast a [Polukranos, World Eater](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater), but it was immediately dispatched, alongside his [Courser of Kruphix](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix), by a [Silence the Believers](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silence+the+Believers). 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/qf_chapin1.jpg)
+![](https://i.ormos.uk/b1/1a/b11a22e1ce0aea4c34c0c325cdfef3ed52a314818d2a0957c1c1633670df8a4a.jpg)
 
  *With plenty of Pro Tour experience and a masterful team backing him, Chapin battles with a fiery desire for a Pro Tour victory.* 
 
@@ -117,7 +117,7 @@ Chapin began the second game with a pair of cats: [Fleecemane Lion](https://web.
 
 This allowed him to begin to cast the Coursers from his hand. The key turn in the game came when Chapin [Thoughtseize](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)d Parke, noting a Caryatid, Prognostic Sphix, [Psychic Intrusion](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Intrusion), and Kiora. Chapin thought for the full amount of time he was allowed before taking the Caryatid from Parke's hand. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/qf_parke2.jpg)
+![](https://i.ormos.uk/06/1f/061fddc6348af9e35000e06a83577fe6cdccb8011958a39f1c9b5f6e04b4b407.jpg)
 
  *Parke hopes for some mana, looking to change the tides of this game.* 
 
@@ -133,7 +133,7 @@ Chapin's gut appeared to be correct, as Parke found himself unable to draw a lan
 
 Parke never drew another land, which was complicated further when Chapin was able to use a sacrificial attack from Brimaz and the rest of his team to take Kiora out. When Chapin added an [Arbor Colossus](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Colossus) that Parke was forced to trade his [Reap](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reap)er for, the game was effectively over. With no defense and no fourth land, Parke conceded to a superfluous Elspeth from Chapin. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/qf_chapin2.jpg)
+![](https://i.ormos.uk/b3/1a/b31af22027e76637f11c144a6c3971a9fdaa68071e327d1606cef17f79741d2a.jpg)
 
  *Chapin unleashes the power of the Sun's Champion.* 
 
@@ -145,7 +145,7 @@ In the third and final game, a simple one-mana spell determined the outcome of t
 
 He took the planeswalker and proceeded to set about drawing out all of Parke's removal with a steady stream of threats, though he was careful not to walk into [Silence the Believers](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silence+the+Believers). Parke did manage to remove the next four threats that Parke had in hand, but eventually he took the lead. As the saying goes, all it takes is one threat that doesn't die to get the job done. Once he had drawn out all of the removal spells in Parke's hand, Chapin made the big swing, bestowing a [Boon Satyr](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Satyr) on a leftover Elspeth Soldier token to drop Parke to two. Parke made a show of drawing his next card, passing the turn to Chapin. When Chapin drew and cast [Thoughtseize](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) to strip the final card in Parke's hand, he flipped it over to reveal [Mana Confluence](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Confluence), extending his hand to Chapin. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/qf_chapinhandshake.jpg)
+![](https://i.ormos.uk/f3/bd/f3bd7475f5813bd9c3643484b4e6ee5c831a7a3737b348283ceee81062b0220d.jpg)
 
  *Chapin's hope to qualify for the World Championship with a Pro Tour victory remains alive and well.* 
 

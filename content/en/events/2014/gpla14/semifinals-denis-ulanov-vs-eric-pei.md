@@ -62,7 +62,7 @@ That is the weirdest thing I've heard in a Grand Prix Top 8 for a while. The two
 
 This was a funny match. [Firedrinker Satyr](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firedrinker+Satyr) and [Monastery Swiftspear](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear)s abounded, and both players were really hesitant to make the first move. Each attack, each spell, was deliberate. Eric Pei was sitting with a handful of burn, while Ulanov had more early creatures. That would prove all the difference. 
 
-![](http://media.wizards.com/2014/events/gpla14/SF%20-%20Ulanov.jpg)
+![](https://i.ormos.uk/81/6a/816a0e1e4cf54bcb8ce8408d3b95e3827524c1e8a0b1c91491404b02779e687a.jpg)
 
 *Denis Ulanov* 
 

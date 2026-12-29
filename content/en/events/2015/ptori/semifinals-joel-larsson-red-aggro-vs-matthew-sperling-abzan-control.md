@@ -65,7 +65,7 @@ Ultra PRO's Matthew Sperling is doing his team proud this weekend. He got his se
 
 Sweden's Joel Larsson, suave doppelganger to Hall of Famer Brian Kibler, came close to being crowned Champion at Pro Tour *Gatecrash* and he's been hunting for another Top 8 ever since. This weekend he managed to secure Platinum status for the coming season with his quarterfinal win. It was a distant dream before his Top 8 at Grand Prix Dallas and his run here in Vancouver. He's here as a member of Team Thommo, the collaboration of top pros from Scandinavia and mainland Europe. 
 
-![](http://media.wizards.com/2015/events/ptori/ptori_sf_larsson_sperling.jpg)  
+![](https://i.ormos.uk/8d/c5/8dc58f0c0a264c101ffd2fd5c4f7a07f7859f960ab737f77fee8438809e6a710.jpg)\
 *Joel Larsson and Matthew Sperling were both looking to cement a win in their second Pro Tour Top 8s.* 
 
 # The Games
@@ -80,7 +80,7 @@ Sperling, on the play, went down to six cards and they were off. Larsson opened 
 
 Larsson drew and found fortune was on his side. [Lightning Berserker](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Berserker) dashed in with the rest of the crew and Sperling was already down to 8. He played out [Courser of Kruphix](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix), and then played a scry-land to gain 2 and send away the [Den Protector](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) on top of his deck, revealing a second Courser. Larsson was happy to throw his handful of fire at the Courser, and between damage from [Searing Blood](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blood) and the creatures, Sperling was hanging on at just 1 life. He played his new Courser and saw [Hero's Downfall](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) on top of his deck, then started packing up his cards.
 
-![](http://media.wizards.com/2015/events/ptori/ptori_sf_sperling.jpg)  
+![](https://i.ormos.uk/62/72/6272aaebba1718a049fe7bdaebb7466ffa9ca0bafc2b814b198d3b58601b643e.jpg)\
 *Sperling's Abzan deck has a lot of removal, but few ways to interact early.* 
 
 Again Sperling had to play off six cards. He led with a tapped land. Larsson hit for 1 with [Monastery Swiftspear](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear). Sperling played [Windswept Heath](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windswept+Heath) and passed. Larsson sent in his Swiftspear again, and Sperling fetched out a forest to enable [Ultimate Price](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ultimate+Price). Larsson replaced it with [Lightning Berserker](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Berserker). Another fetch-land put Sperling to 17 and he summoned [Courser of Kruphix](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix).
@@ -89,7 +89,7 @@ Larsson brought out a [Monastery Swiftspear](https://web.archive.org/web/2015080
 
 Here Sperling went into the tank. He chose to bring out [Fleecemane Lion](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) and a face-up [Den Protector](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector). Larsson killed the Lion with [Lightning Strike](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike), then dashed in a second [Lightning Berserker](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Berserker) and attacked. [Den Protector](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) traded for the non-dashed Berskerer and Sperling was down to ten. One more big play could stabilize the game for him.
 
-![](http://media.wizards.com/2015/events/ptori/ptori_sf_larsson.jpg)  
+![](https://i.ormos.uk/ed/a5/eda5947a359d28f29e230e2b6e592c6191d6338d87fdf8e592bc49c2bb7db235.jpg)\
 *Larsson's game has been on fire all weekend.* 
 
 He drew, played a scry-land, and passed. Larsson again dashed the Berserker and spent all his mana without fear, leaving Sperling at 5. He untapped, drew and played [Courser of Kruphix](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix). [Windswept Heath](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windswept+Heath) off the top put him to six, and he fetched immediately to get a land off the top of his deck. After shuffling he flipped up [Sandsteppe Citadel](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandsteppe+Citadel). So much for that.

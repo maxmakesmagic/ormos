@@ -60,7 +60,7 @@ Team Nass/Wilson/Pardee discovered they were all playing White, and were convinc
 
 There is nothing quite like Team Draft, and after they'd settled on their final cards, these veteran teams were ready to settle it on the battlefield.
 
-![](http://media.wizards.com/2015/events/gpdet15/GPD-SF-Nass,-Wilson,-Pardee.jpg)
+![](https://i.ormos.uk/ee/94/ee9431cbbd857db39f24471850e254beb541a02791b422f88f62645b4845b958.jpg)
 
 **The Games**
 
@@ -78,7 +78,7 @@ The match stalled out hard. It was like the World War I trenches—but if the Fr
 
 The scores were 15-15. And neither player was budging. But perhaps we'll return to this match later. There were two others going on.
 
-![](http://media.wizards.com/2015/events/gpdet15/GPD-SF-Parker,-Costa,-Shenhar.jpg)
+![](https://i.ormos.uk/21/1e/211e684b468ba0a5e940609539ec2c7f969302c234e4231d9c32f6cefd810312.jpg)
 
 **(17) Shahar Shenhar (Black-Green) vs. Matt Nass (White-Black)**
 
@@ -98,7 +98,7 @@ In the last game, Nass got the offensive draw his deck couldn't possibly have. A
 
 Shenhar was frustrated, and stalled for as long as he could, but the honored spirits of dead flew over for the victory, and team Nass/Wilson/Pardee's first match win.
 
-![](http://media.wizards.com/2015/events/gpdet15/GPD-SF-Shenhar-vs.-Nass,-etc.jpg)
+![](https://i.ormos.uk/48/f0/48f0e616cf7695c4c4eeaaa5352ec79a37c405660dae0ff5e16bdce26cefe3c6.jpg)
 
 **Brock Parker (Black-Red) vs. Sam Pardee (Green-White)**
 

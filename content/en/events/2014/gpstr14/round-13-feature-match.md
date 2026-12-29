@@ -58,7 +58,7 @@ Before the match Nakamura described his deck as "Ok, but nothing special," which
 
 "Exactly one year we faced each other at Grand Prix Hong Kong in round 13. That time we drew in the Swiss and met later in the finals. That was sweet." Jůza reminisced before the match started.
 
-![](http://media.wizards.com/2014/events/gpstr14/fm13_nakamura.jpg)
+![](https://i.ormos.uk/52/22/5222061a6f873bb25b7195caaaea1a9b52aceb6aef1cab45307ffeb3eae8a376.jpg)
 
 *Shuhei Nakamura*
 

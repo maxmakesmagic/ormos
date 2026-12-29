@@ -79,7 +79,7 @@ Setting: TARKIR
  Focus: The avalanche of goblins  
  Mood: Chaos is on its way, and it's traveling at great speed.
 
-![](http://media.wizards.com/2014/images/daily/cardart_goblinslide.jpg)
+![](https://i.ormos.uk/b8/3f/b83ff46a4c857c75b48a9b495892ee1775d4556b264ff09f31e06bac727faaac.jpg)
 
 [Goblinslide](https://web.archive.org/web/20141119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblinslide) | Art by [Kev Walker](https://web.archive.org/web/20141119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Kev%20Walker%22%5D)
 
@@ -96,7 +96,7 @@ Setting: TARKIR
  Mood: What they lack in size, they make up for in viciousness.  
  Notes: It is essential that three goblins be shown to support the card mechanic
 
-![](http://media.wizards.com/2014/images/daily/cardart_hordelingoutburst.jpg)
+![](https://i.ormos.uk/f4/bc/f4bc95c9829634d964f30368e6f1a0daf8dca570a6b0db53483c13a102d7b6ec.jpg)
 
 [Hordeling Outburst](https://web.archive.org/web/20141119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst) | Art by [Zoltan Boros](https://web.archive.org/web/20141119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Zoltan%20Boros%22%5D)
 
@@ -112,7 +112,7 @@ Setting: TARKIR
  Focus: The goblin thief  
  Mood: Humorous, but should be illustrated realistically (not cartoonish). This guy is a real thorn in the side of the other clans.
 
-![](http://media.wizards.com/2014/images/daily/cardart_jeeringinstigator.jpg)
+![](https://i.ormos.uk/90/e0/90e0be4742608c6e8331504885a488c6a926b049568c513048230bebbff56524.jpg)
 
 [Jeering Instigator](https://web.archive.org/web/20141119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeering+Instigator) | Art by [Willian Murai](https://web.archive.org/web/20141119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Willian%20Murai%22%5D)
 
@@ -128,6 +128,6 @@ Setting: TARKIR
  Focus: The four goblins  
  Mood: This is a funny scene, but it'll work best if you play it straight (illustrate them realistically). These gobbos believe they're fierce, proud warriors of the Mardu Horde.
 
-![](http://media.wizards.com/2014/images/daily/cardart_ponybackbrigade.jpg)
+![](https://i.ormos.uk/7a/e1/7ae1ebac9d04756798d6c1c133d7c5af923c4035ce59278cdc1444e9478d2dbb.jpg)
 
 [Ponyback Brigade](https://web.archive.org/web/20141119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponyback+Brigade) | Art by [Mark Zug](https://web.archive.org/web/20141119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Mark%20Zug%22%5D)

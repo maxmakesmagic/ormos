@@ -56,7 +56,7 @@ In this all-Czech feature match, No. 6-ranked Stanislav Cifka met Lukas Blohon. 
 
 Blohon brought White-Black Midrange, while Cifka came equipped with White-Blue Control. Before sideboarding, the match-up favored the control deck but for the second and third game the black deck would be able to replace superfluous creature removal with more discard. Also, [Pack Rat](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat) has been known to steal games, no matter what.
 
-![](http://media.wizards.com/2014/events/gputr14/fm13_cifka.jpg)
+![](https://i.ormos.uk/6f/f5/6ff515c2df57d9a033b668d2f8a984433bf38c89ffea8dd2ef4c67e0268680fa.jpg)
 
 *No. 6-ranked Stanislav Cifka* 
 

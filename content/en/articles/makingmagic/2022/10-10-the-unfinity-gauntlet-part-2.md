@@ -92,7 +92,7 @@ render_recovery:
 
 One of our goals when working on stickers was trying to find different ways to use them. Yes, you could change the nature of a card, but could we make individual cards that cared about stickers in different ways beyond that? This led to the team, spearheaded by Chris (Mooney, my strong second and right-hand person), to make a bunch of cards that had some element of the art that you interacted with. Astroquarium was a card that cared about sticker size. It wanted players to use the biggest stickers they could. (Juggletron did the opposite, encouraging players to use the smallest stickers possible.) The flavor from the beginning was that this was a tank of water that had cracks in the glass and that you had to use your stickers to keep the water from getting out. If you did, you got a bonus. To playtest these cards, Chris drew sketches and had those sketches put into our database so that they would appear on the playtest cards.
 
-![alt text](https://media.wizards.com/2022/images/daily/72nDYwebyE.jpg)
+![alt text](https://i.ormos.uk/63/86/638690d06c60bcda31224106edfe0d09e31f30953b06c6dbb6f9f1244aeecbe4.jpg)
 
 *Example of Drawn Stickers on Playtest Cards*
 

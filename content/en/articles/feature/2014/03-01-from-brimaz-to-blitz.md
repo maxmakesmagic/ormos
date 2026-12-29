@@ -144,7 +144,7 @@ The problem is that the deck is reliant, over-reliant really, on these tiny kitt
 
 This is why we are going to take out the [Wild Nacatl](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl)s and replace them with four copies of [Purphoros, God of the Forge](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purphoros%2C+God+of+the+Forge).
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/rc_wk13_293_cardheader_purphorosi.jpg)
+![](https://i.ormos.uk/f9/3a/f93a1e4db97568ac2c6f3b19c74bce80e585fc702c98ead7478ea84b5fdb7ba6.jpg)
 
 Purphoros can be seen as a controversial change, but consider it for a moment. Even in a deck where Purphoros will never be a creature (he is the only red permanent in the deck), this indestructible enchantment adds 2 points of damage to every opponent you face, every time you add a creature to the battlefield. With the number of creatures in the deck, Purphoros will likely be able to add 10 points of damage to each opponent without any real loss of power to the deck. Purphoros is also less of a strain on your mana base, since you won't be needing the red source of mana until the mid-game. [Wild Nacatl](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl) wants that red source the turn after it enters the battlefield.
 
@@ -168,7 +168,7 @@ I am a fan of [Steppe Lynx](https://web.archive.org/web/20140301000000/https://g
 
 The Bobcat is slower than the Lynx but it plays an interesting style of defense. With Purphoros in play, your opponents are more reluctant to attack you, preferring to attack others. The Bobcat can block and bring his black shadow on to the battlefield, along with 2 more damage. The [Steppe Lynx](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steppe+Lynx)'s ability to get bigger is nice, but the Bobcat's ability to spawn a replacement defender and deal 2 bonus points of damage to every opponent wins me over here.
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/rc_wk13_293_cardheader_qsalipridemage.jpg)
+![](https://i.ormos.uk/c0/d5/c0d5ed115e7d92a2ae44de5f70cfe746fc878188476c265c31e2072fc61b94e9.jpg)
 
 The Pridemage brings a bonus when a single Cat attacks and is useful as a way to take out artifacts and enchantments, but that white mana cost just isn't going to work in the new deck. I'm replacing the Pridemage package with [Naturalize](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize). The new deck isn't looking to add a single power and toughness to one creature as a way to win, so I don't see that as a loss. While I'm disappointed to drop a Cat from the theme, [Naturalize](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize) gets the job done, at the same two mana cost, but now at instant speed!
 
@@ -176,7 +176,7 @@ The Pridemage brings a bonus when a single Cat attacks and is useful as a way to
 
 **The Bigger Package**
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/rc_wk13_293_cardheader_biggerpackage.jpg)
+![](https://i.ormos.uk/44/92/44929e05272c512ae5e7034e0c444dcffae258a995f1f25fcd6a21139ec5779e.jpg)
 
 Other than a bigger body, [Fleecemane Lion](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) offers little else. Rather than pay a monstrous monstrosity cost, I opted for [Waiting in the Weeds](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waiting+in+the+Weeds). This card keeps us on the Cat theme and gives us more Cats for Purphoros to love. In a worst-case scenario, [Waiting in the Weeds](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waiting+in+the+Weeds) nets you only two Cats and 4 points of damage, but with the mana base we have in mind, I suspect you'll be getting six Cats every time you cast this.
 

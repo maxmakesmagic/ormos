@@ -52,7 +52,7 @@ archive_source:
   sha256: 017b2e99ae80e372ae0bae6840d7cec9634d41e8d35ef4bd3fd38f546f21d033
 render_recovery: []
 ---
-![](http://media.wizards.com/images/magic/tcg/products/m14/m14_logo_en.jpg)  
+![](https://i.ormos.uk/45/3b/453bcf60986d2574e2d5e95cb2649158cfe8c7b6a2771fbaa24b3fd69b5c9aaa.png)
 
 **Prerelease Events**: July 13-14, 2013  
 **Release Date**: July 19, 2013  
@@ -60,7 +60,7 @@ render_recovery: []
 **Magic Online Release**: July 29, 2013  
 **Game Day**: August 10-11, 2013 
 
-![](http://media.wizards.com/images/magic/tcg/products/m14/m14_expsym.jpg)  
+![](https://i.ormos.uk/3a/c7/3ac7de5461f8d7257290dda688bbe5c79b54a1bc7986ff37141af6b8f50cd3d0.jpg)
 
 Ignite Your Spark
 
@@ -79,9 +79,9 @@ Ignite Your Spark
 
 Illustration by [Brad Rigney](https://web.archive.org/web/20130128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Brad%20Rigney%22%5D)
 
-[![](http://media.wizards.com/images/magic/tcg/products/m14/headers/EN_M14_InsideHeader_PRODUCTINFO.jpg)](https://web.archive.org/web/20130128000000/https://magic.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2014coreset)
+[![](https://i.ormos.uk/92/5e/925e7029e9c39f8f12f2f6c9434f4db8b8e46c52c76e492e9ac7da901717dca4.jpg)](https://web.archive.org/web/20130128000000/https://magic.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2014coreset)
 
-![](http://media.wizards.com/images/magic/tcg/products/m14/m14_expsym.jpg)  
+![](https://i.ormos.uk/3a/c7/3ac7de5461f8d7257290dda688bbe5c79b54a1bc7986ff37141af6b8f50cd3d0.jpg)
 
 ### Set Information
 
@@ -118,7 +118,7 @@ Ignite Your Spark
 
 ### Event Deck
 
-[![Rush of the Wild](http://media.wizards.com/images/magic/daily/arcana/m14ev_odi22gp714.jpg)  
+[![Rush of the Wild](https://i.ormos.uk/1f/2d/1f2db9be97d5ed156807331cc1531c6a0b803f92a598c4d90d58da19bf81c9da.jpg)\
 Rush of the Wild](https://magic.wizards.com/en/articles/archive/productarticle.aspx?x=mtg/tcg/magic2014/eventdeck#deck1 "Click to view Rush of the Wild.")
 
   

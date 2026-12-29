@@ -76,7 +76,7 @@ But first, if you need to catch up on the story, download the full story in eBoo
 
 # The Team
 
-![Combustible Gearhulk](http://media.wizards.com/2016/images/daily/cardart_KLD_Cumbustible-Gearhulk.jpg)
+![Combustible Gearhulk](https://i.ormos.uk/3d/f5/3df5404a4ae04522b8350cc38ab2ced62d26a907e0714ded16080e60d72f6142.jpg)
 
 [Combustible Gearhulk](https://web.archive.org/web/20161110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Combustible+Gearhulk) | Art by [Daarken](https://web.archive.org/web/20161110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daarken%22%5d)
 
@@ -84,11 +84,11 @@ Big projects require teams of powerful minds. So, too, building any new world in
 
 Leading our team are principal designer of worlds and intellectual property (IP) Jeremy Jarvis and design managers Jenna Helland and Colin Kawakami. Next are the team's art specialists, which includes art directors Cynthia Sheppard, Mark Winters, Dawn Murin; lead concept artist Sam Burley; graphic designer Liz Leo; and concept artist Tyler Jacobson (pictured below from top left to bottom right).
 
-![](http://media.wizards.com/2016/images/daily/MS20161109_Art.png)
+![](https://i.ormos.uk/8b/b6/8bb68f46a865b3261fa8e2addcc3e7d543f0614669af7a79149a831cf5bd6f6d.png)
 
 And finally, our story specialists Doug Beyer (*Kaladesh*'s story lead), Kelly Digges, Matt Knicl, Kimberly Kreines, Ari Levitch, Mel Li, and James Wyatt (pictured from top left to bottom right).
 
-![](http://media.wizards.com/2016/images/daily/MS20161109_Story.png)
+![](https://i.ormos.uk/94/65/94656eddd60254b665a9ac88e6c42b439de99b7808f859eb7dc33fc67fe2eaa8.png)
 
 Together, the worlds and story team began the long process of worldbuilding back in 2012 when we were looking for what Chandra's home plane in *Magic Origins* might look like. Over the course of the next few years, this collaboration produced the locations, inventions, and inhabitants of the plane of Kaladesh with the assistance of additional concept artists, writers, and consultants. There was a lot to do, but we had a plan for how to get there.
 
@@ -102,7 +102,7 @@ This phase begins with a topline—the core concept of the world. Starting from 
 
 For Kaladesh, our starting topline was "optimistic steampunk." At this point we knew that design wanted to express a theme of invention through artifacts, and the main mechanic that they handed to us was energy. One of the first inspirations that struck us was the idea of using the bright, brilliant colors and cultural inspiration of India. We loved the color pallet that fell out of that, the beauty of that world, and the opportunity that it presented for us to explore a place that *Magic* hadn't been yet.
 
-![Concept art of Kaladesh building interiors and exteriors](http://media.wizards.com/2016/images/daily/MS20161109_Architecture.png)
+![Concept art of Kaladesh building interiors and exteriors](https://i.ormos.uk/da/ad/daadaaa2fad774d90449f27a2aaa0a04f4676aede43a6b6670247d85e6b25ec3.png)
 
 Concept art of Kaladesh building interiors and exteriors | Art by [Sam Burley](https://web.archive.org/web/20161110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Sam%20Burley%22%5d)
 
@@ -110,25 +110,25 @@ Next we considered the "steampunk" theme. Steampunk is often about new and creat
 
 One of the first things we did was some visual explorations into the look of the gear. We wanted to reinvent it as something unique and specific to this new world. Our concept artists started with inspiration from jewelry and found that there was a space we could play in there, to make this aesthetically our own, belonging to this new India-inspired Kaladesh that we were creating. We loved the careful, beautiful craftsmanship that we were seeing and how it cares about the most intricate pieces and designs. These would be artifacts made completely by the inventors here, not integrated with organic material like on Mirrodin. Instead, on Kaladesh artifacts like thopters, automatons, and constructs would be incorporated as parts of the inhabitants' daily lives ("technology, not biology").
 
-![Concept art of Kaladeshi designs and motifs](http://media.wizards.com/2016/images/daily/MS20161109_Artifacts.jpg)
+![Concept art of Kaladeshi designs and motifs](https://i.ormos.uk/73/4e/734eedfbe18d545f31b73aa84a84ba166ce67a776913467071ead02b1170efa4.jpg)
 
 Concept art of Kaladeshi designs and motifs | Art by [Cynthia Sheppard](https://web.archive.org/web/20161110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Cynthia%20Sheppard%22%5d)
 
 But the steampunk genre has implications of soot and grime, and we didn't want a gray, gloomy world that evoked the look of the Industrial Revolution or of the *Innistrad* block that would precede *Kaladesh*. Instead we were looking for inventions that were works of art and energy that was clean and tied into the world itself. We needed to find a form of energy that could allow the world to remain clean and bright. That was when we decided on aether. Aether is the same material that occurs as the magical energy that inhabits the space between planes. Here on Kaladesh, though, it's concentrated and abundant throughout the planes' environments. Unlike the coal and soot of the Industrial Revolution, aether is a life-giving resource that infuses the natural world, from the trees that bend to be near it to the mountains and creatures who echo its swirling patterns.
 
-![Concept art of aether](http://media.wizards.com/2016/images/daily/MS20161109_Aether01.jpg)
+![Concept art of aether](https://i.ormos.uk/b8/11/b8110486ca528aeec74872c02fad2e80a8b8bdd8c1ed4e628af70835fb728083.jpg)
 
 Concept art of aether collection | Art by [Sam Burley](https://web.archive.org/web/20161110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Sam%20Burley%22%5d)
 
-![Aether Reservoir](http://media.wizards.com/2016/images/daily/c4rd4r7_AN6AkSxNLQ.jpg)
+![Aether Reservoir](https://i.ormos.uk/9a/56/9a56cf8b058bd3b4166f9c565cec12ad9433980a0a0b960acf792ebd9f16491e.jpg)
 
 [Aetherflux Reservoir](https://web.archive.org/web/20161110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherflux+Reservoir) | Art by [Cliff Childs](https://web.archive.org/web/20161110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Cliff%20Childs%22%5d)
 
-![Island concept art](http://media.wizards.com/2016/images/daily/MS20161109_Island.jpg)
+![Island concept art](https://i.ormos.uk/b1/b6/b1b6f9b5c6393fa83a8906e293a5003af10c8928c4f2cb8446113a67afbc0b2b.jpg)
 
 Island concept art | Art by [Sam Burley](https://web.archive.org/web/20161110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Sam%20Burley%22%5d)
 
-![Island](http://media.wizards.com/2016/images/daily/c4rd4r7_PWlqwyNQUI.jpg)
+![Island](https://i.ormos.uk/36/f4/36f4b053ff9a701700a8ac9dfe2b8e629b7edea65f4305ff9af16849f11eb6cd.jpg)
 
 [Island](https://web.archive.org/web/20161110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=417828) | Art by [Johannes Voss](https://web.archive.org/web/20161110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Johannes%20Voss%22%5d)
 
@@ -136,7 +136,7 @@ Island concept art | Art by [Sam Burley](https://web.archive.org/web/20161110000
 
 After exploratory design, our next step is to flesh out the exploratory concepts from the bare bones of what would eventually become the world and story guide that advises our artists and external writers. This is the part of the process in which we determine the themes, creature types/races, and/or factions that would exist in each world. Our main goal from this step is to decide what creatures would be here, what sort of locations we would see here, and ideas for the history and use of aether itself. Although we don't have many visuals at this point, prewriting provides suggestions for what we might and might not see so that we can give clear guidance to the concept artists who will come aboard at the next step (the "concept push").
 
-![](http://media.wizards.com/2016/images/daily/MS20161109_Pie.png)
+![](https://i.ormos.uk/a5/25/a525cce610884a09292a22d84d143d62882f4257076379883b1c645033370874.png)
 
 For Kaladesh, we took a unique approach—we began by taking the concept of "inventor world" and "aether" and imagined how this would exist in the five colors of *Magic* as a five-step "cycle of invention." It begins with inspiration, then innovation, building, liberating, and reclamation, before starting all over again. This gave us a theme and associated race for each color:
 
@@ -150,17 +150,17 @@ For Kaladesh, we took a unique approach—we began by taking the concept of "inv
 
 When pre-writing is done, the art directors bring concept artists to translate those ideas into the visual look of the plane. Over the course of a few weeks, these concept artists generate and refine hundreds of images, exploring the look and feel of every aspect of the world.
 
-![Art review during the concept push.](http://media.wizards.com/2016/images/daily/MS20161109_Concepts.jpg)
+![Art review during the concept push.](https://i.ormos.uk/48/9a/489a4633be8a488329bbfe72b035aafa292c51463456962d14e2c9aed3fe0b41.jpg)
 
 *Art review during the concept push.*
 
 Kaladesh brought together an all-star team of concept artists, including [Sam Burley](https://web.archive.org/web/20161110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Sam%20Burley%22%5d), [Steven Belledin](https://web.archive.org/web/20161110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Steven%20Belledin%22%5d), [Chris Rahn](https://web.archive.org/web/20161110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Chris%20Rahn%22%5d), [Cynthia Sheppard](https://web.archive.org/web/20161110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Cynthia%20Sheppard%22%5d), [Daarken](https://web.archive.org/web/20161110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Daarken%22%5d), [Tyler Jacobson](https://web.archive.org/web/20161110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Tyler%20Jacobson%22%5d), and [Kieran Yanner](https://web.archive.org/web/20161110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Kieran%20Yanner%22%5d). Their work produced our first images of creatures, devices, costuming, weapons, and architecture that created a unifying look and feel for the plane. After a few more rounds of discussion and refinement, these would be the visuals used in the next step's world guide.
 
-![Concept art of the Inventors' Fair](http://media.wizards.com/2016/images/daily/MS20161109_Fair.jpg)
+![Concept art of the Inventors' Fair](https://i.ormos.uk/38/78/387824cd81e831256cb9e9759fcd0bebf5748e259a67d8daca11ef4a48635f74.jpg)
 
 Concept art of the Inventors' Fair | Art by [Cynthia Sheppard](https://web.archive.org/web/20161110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Cynthia%20Sheppard%22%5d)
 
-![Art by Jonas De Ro](http://media.wizards.com/2016/images/daily/c4rd4r7_oKBdeyIZ4r.jpg)
+![Art by Jonas De Ro](https://i.ormos.uk/d5/d2/d5d2f92dece9392ee1524f5b64c5f5ae41147b348efb81bcc917df9a9bbddcf9.jpg)
 
 Art by [Jonas De Ro](https://web.archive.org/web/20161110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Jonas%20De%20Ro%22%5d)
 
@@ -170,7 +170,7 @@ Since we were using inspirations from a living culture, we decided to take a dif
 
 To help us treat our cultural references with respect and care, we enlisted help from a team of Indian colleagues at Wizards, including Jisi Kottakuzhiyil, Sandeep Kedlaya, Narayanan Raghunathan, Sathish Ramamurthy, Basha Mohideen, and Trinadh Nemaniat. With their guidance throughout multiple phases of our process, we honed aspects of the world—from the look of a field in a basic [Plains](https://web.archive.org/web/20161110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=417824) to the visuals for the races on the plane to the phonemes in names—to try to reflect Indian inspirations in Kaladesh. They oversaw our progress throughout the concept push all the way through to reviewing art that appears in the card set. They let us know what they found exciting and what were points to avoid. They guided us toward what they felt was an interesting mixture of elements from Northern and Western India in the patterned rhinoceros mount of [Armorcraft Judge](https://web.archive.org/web/20161110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armorcraft+Judge), and cautioned us against the use of colors or shapes with strong religious connotations, including saffron-colored robes or green domes in architecture.
 
-![Armorcraft Judge](http://media.wizards.com/2016/images/daily/cardart_KLD_Armorcraft-Judge.jpg)
+![Armorcraft Judge](https://i.ormos.uk/80/d6/80d62fbe76d5bf60389ce632ca05d610107b4e69329a79443e27864fbcf18b6d.jpg)
 
 [Armorcraft Judge](https://web.archive.org/web/20161110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armorcraft+Judge) | Art by [David Palumbo](https://web.archive.org/web/20161110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22David%20Palumbo%22%5d)
 
@@ -201,37 +201,37 @@ Action: Show a gremlin (pp. 71–73) that has wrecked an intricate, once-beautif
 Focus: The gremlin  
 Mood: Destructive yet innocent*
 
-![Gremlins concept art](http://media.wizards.com/2016/images/daily/MS20161109_gremlins.jpg)
+![Gremlins concept art](https://i.ormos.uk/76/ed/76ed75ed3f171de5e2065f9b11f7b3cb47a79e1241f0bd64db149c0afab22e68.jpg)
 
 Gremlins concept art | Art by [Steven Belledin](https://web.archive.org/web/20161110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Steven%20Belledin%22%5d)
 
-![Demolish](http://media.wizards.com/2016/images/daily/cardart_KLD_Demolish.jpg)
+![Demolish](https://i.ormos.uk/0a/27/0a2718c7410aca8ae8806c3d007992200fba7422783381fb4fbcca566daec613.jpg)
 
 [Demolish](https://web.archive.org/web/20161110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demolish) | Art by [Steven Belledin](https://web.archive.org/web/20161110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Steven%20Belledin%22%5d)
 
 Here's a look at some of the other creatures of Kaladesh from their concept art to their final card art.
 
-![Aetherborn concept art](http://media.wizards.com/2016/images/daily/MS20161109_aetherborn.jpg)
+![Aetherborn concept art](https://i.ormos.uk/6a/9d/6a9d7d74b8fb93ca85a431d107327f3741383cb9fe2f4d8eaf519c8cac3b1ca8.jpg)
 
 Aetherborn concept art | Art by [Daarken](https://web.archive.org/web/20161110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Daarken%22%5d)
 
-![Die Young](http://media.wizards.com/2016/images/daily/c4rd4r7_kj8xmpiVZy.jpg)
+![Die Young](https://i.ormos.uk/e5/fc/e5fc3b7e7887b121da974acf14b4d5a90bd5917aca7ca924017706debeb0baff.jpg)
 
 [Die Young](https://web.archive.org/web/20161110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Die+Young) | Art by [Ryan Yee](https://web.archive.org/web/20161110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Ryan%20Yee%22%5d)
 
-![Contraband Kingpin](http://media.wizards.com/2016/images/daily/cardart_KLD_Contraband-Kingpin.jpg)
+![Contraband Kingpin](https://i.ormos.uk/48/b8/48b83c96f3f7911d4d73adfd06d7532a3ba124f3c2a13f1f4f620ee43565fe80.jpg)
 
 [Contraband Kingpin](https://web.archive.org/web/20161110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contraband+Kingpin) | Art by [Anna Steinbauer](https://web.archive.org/web/20161110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Anna%20Steinbauer%22%5d)
 
-![Dwarves concept art](http://media.wizards.com/2016/images/daily/MS20161109_Dwarves.jpg)
+![Dwarves concept art](https://i.ormos.uk/12/89/1289545338177ef9e210aa73f1d2f4ece9bc4240db5424d51403728cf7e898c4.jpg)
 
 Dwarves concept art | Art by [Cynthia Sheppard](https://web.archive.org/web/20161110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Cynthia%20Sheppard%22%5d)
 
-![Glint-Sleeve Artisan](http://media.wizards.com/2016/images/daily/cardart_KLD_Glint-Sleeve-Artisan.jpg)
+![Glint-Sleeve Artisan](https://i.ormos.uk/4e/f8/4ef8a81e0780b3c5f8ab623831613d43225795cc47bd51ebe1669a9b3e5272b9.jpg)
 
 [Glint-Sleeve Artisan](https://web.archive.org/web/20161110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint-Sleeve+Artisan) | Art by [Ryan Pancoast](https://web.archive.org/web/20161110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Ryan%20Pancoast%22%5d)
 
-![Acrobatic Maneuver](http://media.wizards.com/2016/images/daily/cardart_KLD_Acrobatic-Maneuver.jpg)
+![Acrobatic Maneuver](https://i.ormos.uk/ef/50/ef50384b8f6ba925474a93d9fab9adad4a78bd45038027815484fa4d2ad36208.jpg)
 
 [Acrobatic Maneuver](https://web.archive.org/web/20161110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acrobatic+Maneuver) | Art by [Winona Nelson](https://web.archive.org/web/20161110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Winona%20Nelson%22%5d)
 
@@ -249,13 +249,13 @@ Finally, the commissioning phase was also around when we needed to add certain u
 
 Just as the world guide is used to provide a cohesive sense of Kaladesh's visuals, we produce an episode guide for *Magic* Story. This begins back when the world guide is being written and the main beats of the story mapped out, and it is finally finished near the time that the card set is finalized—though still months before the first story needs to be written and submitted. It's a time when we can check over character development, plot pacing, and coordination with events like PAX and the set's Prerelease.
 
-![Cathartic Reunion](http://media.wizards.com/2016/images/daily/cardart_KLD_Cathartic-Reunion.jpg)
+![Cathartic Reunion](https://i.ormos.uk/6b/e1/6be1b845ff4eb858da684873cb97fd675ed87eb1bc310b99a262f57290dae6da.jpg)
 
 Kaladesh*'s story includes big moments like the ones shown in our Story Spotlights, but also less plot-heavy character moments, such as this one pictured in [Cathartic Reunion](https://web.archive.org/web/20161110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathartic+Reunion).* | Art by [Howard Lyon](https://web.archive.org/web/20161110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Howard+Lyon%22%5d)
 
 In its final form, the episode guide plans stories week by week for *Magic*'s fiction writers—a group comprising the worlds and story team's writing specialists alongside wordsmiths Nik Davidson, Chris L'Etoile, Alison Luhrs, Ken Troop, and Michael Yichao. Throughout the block, different writers will take on stories from the episode guide while other team members review their work and coordinate continuity between stories that will be written until just weeks before the end of the block.
 
-![Each of Kaladesh's weekly Magic Story entries has its start in our block-spanning episode guide for stories.](http://media.wizards.com/2016/images/daily/MS20161109_Inception.jpg)
+![Each of Kaladesh's weekly Magic Story entries has its start in our block-spanning episode guide for stories.](https://i.ormos.uk/25/ec/25ec2b9b61c1d215cca253fe09d70106a1dcc9d8b8fc2985ad149387a0f55fdd.jpg)
 
 *Each of* Kaladesh*'s weekly* Magic *Story entries has its start in our block-spanning episode guide for stories.*
 

@@ -67,7 +67,7 @@ CAST THE BIG CREATURES AND MAKE THE LOUD NOISES A LOT.
 
 It's as easy as that. You summon monsters and then you make all your stuff FEROCIOUS and PUNCH THINGS, it's AWESOME. Seriously, spells played by other clans are actually tame while ours are literally ferocious. How can you possibly top that? You can't, that's how!
 
-![](http://media.wizards.com/2014/events/ptktk/temur_kibler.jpg)
+![](https://i.ormos.uk/f3/68/f3684e71f1f7c7984a3459bba668656b5b3e736a6350db078b40eaa08521dd11.jpg)
 
 *Brian Kibler understands the power of Temur!* 
 

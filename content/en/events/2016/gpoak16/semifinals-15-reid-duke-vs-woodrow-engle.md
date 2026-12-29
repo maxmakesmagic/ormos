@@ -58,7 +58,7 @@ For Engle, it was an opportunity to further etch his name into the competitive s
 
 For Duke — the Pro Tour veteran with one PT Top 8 to his name along with an astounding 15 previous Grand Prix Top 8 appearances — it was a chance to add a fourth Grand Prix title to his name while picking up precious Pro Points as he tried to make up ground in the race for the title of Grand Prix Master – and the World Championship invitation that comes with it. At 19 points entering Grand Prix Oakland, he sat six points behind leader Tomoharu Saito before the weekend began.
 
-![](http://media.wizards.com/2016/events/gpoak16/SF---Duke.jpg)
+![](https://i.ormos.uk/62/e1/62e15bf6826831a3b0d923aaca29cb54cecbd331d3013cf0a2dcbaee1dd16c90.jpg)
 
 **The Decks**
 
@@ -66,7 +66,7 @@ Engle's deck has been around since *Magic* began: red-based aggro. But this seas
 
 Duke's four-color deck was possibly the most unique in the format, not to mention the most trigger-intensive. [Rally the Ancestors](https://web.archive.org/web/20160111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Ancestors) takes advantage of a glut of small creatures that synergize incredibly well. [Nantuko Husk](https://web.archive.org/web/20160111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk), [Catacomb Sifter](https://web.archive.org/web/20160111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catacomb+Sifter), [Grim Haruspex](https://web.archive.org/web/20160111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Haruspex) were the heavy hitters of the deck, but a host of small, value creatures like [Elvish Visionary](https://web.archive.org/web/20160111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Visionary), [Sidisi's Faithful](https://web.archive.org/web/20160111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sidisi%27s+Faithful) and [Zulaport Cutthroat](https://web.archive.org/web/20160111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zulaport+Cutthroat) allowed the deck to get into the mid and late game where returning the team with the deck's namesake would create an insurmountable amount of beneficial triggers.
 
-![](http://media.wizards.com/2016/events/gpoak16/SF---Engle.jpg)
+![](https://i.ormos.uk/31/c2/31c22e40cd1673743d7f590bb4f4fb965987e3f4e4965b31e7ac9f3742712250.jpg)
 
 **The Games**
 

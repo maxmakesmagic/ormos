@@ -66,7 +66,7 @@ Patrick Sullivan addressed it as the “failure rate” of decks. That is, almos
 
 That would explain why some players have opted to avoid those risks entirely.
 
-**![](http://media.wizards.com/2016/events/gpoak16/GP_OAK_15_Elsik.jpg)**  
+**![](https://i.ormos.uk/fa/de/fadebe277a1a84e632a5e66ef31e1a15b511af294c8f7e766b11c56f8594c2a7.jpg)**\
 *Zac Elsik opted for White-Black Tokens in Oakland, taking advantage of risk-free mana to punish stumbling opponents.*
 
 Black-Red Dragons was one of the more popular decks on the weekend, leveraging its two-color manabase to get onto the board fast and punish opponents trying to assemble three or more colors at once.
@@ -77,7 +77,7 @@ The benefits go beyond just punishing opponents who stumble. With fewer colors t
 
 There’s plenty more where that came from. The [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger) ramp decks are happy running the full suite of colorless lands in [Sanctum of Ugin](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanctum+of+Ugin) and [Shrine of the Forsaken Gods](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrine+of+the+Forsaken+Gods), which [Haven of the Spirit Dragon](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haven+of+the+Spirit+Dragon) and even [Blighted Fen](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Fen) have been spotted at the top tables as well.
 
-**![](http://media.wizards.com/2016/events/gpoak16/GP_OAK_15_Cochran2.jpg)**  
+**![](https://i.ormos.uk/c8/cb/c8cbcecee6aa2848b496e096feca0170b7c2f0c421b63510aa2bff8315c9a02c.jpg)**\
 *With just a small splash of a third color, Cochran was able to take advantages of the powerful-but-seldom-used [Foundry of the Consuls](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foundry+of+the+Consuls).*
 
 When *Battle for Zendikar* first premiered, competitors rushed to add all the colors of mana they could. Only recently have we seen the pushback, as the two-color decks have made a resurgence and sent players to the top alongside their [Crackling Doom](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Doom)-[Mantis Rider](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) peers. Will one of the increasingly-popular two-color decks rise to the top in Oakland, or will the old favorites power through? We’re just a few short hours away from finding out.

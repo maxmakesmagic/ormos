@@ -60,7 +60,7 @@ His opponent, Eric Blanchet, is also playing an aggressive strategy, but he’s 
 
 In the first game, Blanchet seemed to have the perfect two mana creature, Jeskai Student, to stave off Tsang’s army of 2/1s, but he quickly fell behind as Tsang mounted more and more pressure.
 
-![](http://media.wizards.com/2015/events/gpcle15/QFBlanchet.jpg)
+![](https://i.ormos.uk/f2/b2/f2b20b7b6e5c94d0a083ea904a6ddfdebb1872ebebd390779d6c1bef48f115bb.jpg)
 
 Tsang’s [Humble Defector](https://web.archive.org/web/20150316000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Humble+Defector), Valley Dasher, and [Bloodfire Expert](https://web.archive.org/web/20150316000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodfire+Expert) continued getting in for damage as Tsang chained tricks turn after turn.
 
@@ -74,7 +74,7 @@ Tsang laughed, “ready for that Valley Dasher?”
 
 “I was.”
 
-![](http://media.wizards.com/2015/events/gpcle15/QFTsang.jpg)
+![](https://i.ormos.uk/f0/14/f01406bc29a052e8ba95d51df00c4f58e130a5a8af7032bfadec0e217aaa42ae.jpg)
 
 Tsang’s board quickly grew out of control as Leaping Master, [Humble Defector](https://web.archive.org/web/20150316000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Humble+Defector), and [Mardu Scout](https://web.archive.org/web/20150316000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Scout) mounted an offense.
 

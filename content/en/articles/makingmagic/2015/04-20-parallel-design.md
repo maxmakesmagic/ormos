@@ -86,7 +86,7 @@ Parallel Design can work in several different ways. Let's walk through them.
 
 So who designed the dash mechanic? I did. And Sam Stoddard did. Did we work on it together? No. Interestingly we created it independently at the exact same time. Let me explain. In design, the lead designer of a set will give out homework for the design team to work on in their own time and bring to the next (or sometimes a more future) meeting. The lead designer usually is very specific on what they are looking for. Sometimes, depending a lot on where in the design you are, it will be to fill a specific hole; while in others, it might be a call for designs within a chosen area.
 
-![](http://media.wizards.com/2015/images/daily/cardart_goblinheelcutter.jpg)
+![](https://i.ormos.uk/f0/50/f0504c97e40521e9fac770ec8d0569d375794616d09176ede833c8587cfa4fc9.jpg)
 
 [Goblin Heelcutter](https://web.archive.org/web/20150420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Heelcutter) | Art by [Jesper Ejsing](https://web.archive.org/web/20150420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jesper+Ejsing%22%5d)
 
@@ -122,7 +122,7 @@ The Jeskai needed a mechanic in *Khans of Tarkir*. As we normally do, we set a b
 
 The mechanic boosted creatures +1/+1 for any spell you cast. Too strong. It then boosted creatures for any instant or sorcery you cast. Too weak. How about any noncreature spell? For a while, we even toyed with *Khans of Tarkir* caring about noncreature spells while *Dragons of Tarkir* would care about creature spells. Anyway, we fiddled with the mechanic until we finally got it to the prowess mechanic.
 
-![](http://media.wizards.com/2015/images/daily/cardart_jeskaisage.jpg%20)
+![](https://i.ormos.uk/d5/44/d5443e1020be6c0e6865edb55b642b261365f2ba1f9c7c26d2b8d2b15f9fceba.jpg)
 
 [Jeskai Sage](https://web.archive.org/web/20150420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Sage) | Art by [Craig J Spearing](https://web.archive.org/web/20150420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Craig+J+Spearing%22%5d)
 
@@ -140,7 +140,7 @@ This was back before the tribal theme was a proven thing, so I was making the ca
 
 For example, the spells either had to count the number of a particular creature type, had to target just that creature type, or just tended to do things that took a lot of words. I was eager to find a mechanic that would allow me to do simple basic effects, but in a way that mattered in a tribal environment. At one point I came up with a novel approach—a split card where half of the card was an instant or sorcery, and the other half was a creature of one of the supported creature types. The idea was that I could have a Zombie or a zombie-like spell. There was just one small problem—split cards can't support permanents.
 
-![](http://media.wizards.com/2015/images/daily/cardart_lifebanezombie.jpg)
+![](https://i.ormos.uk/03/7b/037b20e6f827d0ec404a420d3e8c0cee46947990e1d6a5586431f38ddf14a580.jpg)
 
 [Lifebane Zombie](https://web.archive.org/web/20150420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie) | Art by [Min Yum](https://web.archive.org/web/20150420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Min+Yum%22%5d)
 

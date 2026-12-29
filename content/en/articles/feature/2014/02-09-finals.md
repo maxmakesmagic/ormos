@@ -75,7 +75,7 @@ There are two giants in the finals—No. 12 Owen Turtenwald up against No. 13 Ma
 
 Further, even into the Top 8, Mihara's draft was far from the best deck he's drafted. Taking an [Esperzoa](https://web.archive.org/web/20140209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Esperzoa) then immediately abandoning his plan, he had to settle for a Red-Green Midrange deck that relies heavily on two [Rude Awakening](https://web.archive.org/web/20140209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rude+Awakening) to finish out the game. Granted, that's exactly what he did in both of the previous match-ups, but still.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/sss14/f_all.jpg)
+![](https://i.ormos.uk/e7/85/e785839cc0603fa6449abc01725d99e72d1cc2d4b75c87437382732d1e1980c3.jpg)
 
   
 *(13) Makihito Mihara vs. (12) Owen Turtenwald* 
@@ -92,7 +92,7 @@ Owen Turtenwald started by suspending an [Errant Ephemeron](https://web.archive.
 
 I mean, "might have been" in the sense that if you overlooked the fact that the dinosaur was bounced by [Cloudskate](https://web.archive.org/web/20140209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudskate), and the [Marsh Flitter](https://web.archive.org/web/20140209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marsh+Flitter) and [Rathi Trapper](https://web.archive.org/web/20140209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rathi+Trapper) were given free reign to get on in there from Owen. So really, Mihara "wasn't" in the lead.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/sss14/f_owen.jpg)
+![](https://i.ormos.uk/87/38/873847f6f6b4612925ab5de971b626464933f18f0caafa1b1416131bd9fc6885.jpg)
 
   
 *(12) Owen Turtenwald* 
@@ -115,7 +115,7 @@ Mihara could only laugh when the correct reveal to Owen's [Thieving Sprite](http
 
 Owen only had two power of creatures against Mihara's eight, but Owen sure didn't seem like he was losing, even when he sunk to 10 life (against Owen's 18) on an attack from a [Pallid Mycoderm](https://web.archive.org/web/20140209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pallid+Mycoderm), [Riftsweeper](https://web.archive.org/web/20140209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftsweeper), [Thallid](https://web.archive.org/web/20140209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thallid), and some tokens (with a [Thallid Germinator](https://web.archive.org/web/20140209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thallid+Germinator) waiting in the wings). Turtenwald kept threatening to swing the game in his favor, but like Mihara last game, he seemed to keep falling shy.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/sss14/f_mihara.jpg)
+![](https://i.ormos.uk/03/7b/037bef004bb370e832d6787d44d1a232cf91de1ec0cf24468bdfec351849a4de.jpg)
 
   
 *(13) Makihito Mihara* 

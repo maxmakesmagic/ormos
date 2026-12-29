@@ -56,7 +56,7 @@ However, the game quickly turned into Stern's control with a fourth-turn [Course
 
 The Iconoclast was particularly troublesome, and a bestowed [Nyxborn Triton](https://web.archive.org/web/20140525000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyxborn+Triton) allowed Rachid to dispose Stern of the enchantment creatures that soon followed. With Stern at 6 and his opponent at 18, racing was hardly an option.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/stern_r7.jpg)
+![](https://i.ormos.uk/ae/06/ae062a044cbbe78d5a1ac7a11e8ef1190808dca3e304936b69f29a665c5d0cfa.jpg)
 
 *Jon Stern*
 
@@ -68,7 +68,7 @@ Before the third game got underway, the two were moved under the camera as a bac
 
 ...which ended up playing a factor, as the enchantment creature hit play on the second turn from Rachid. It earned a [Pin to the Earth](https://web.archive.org/web/20140525000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pin+to+the+Earth) from Stern, and each player had different three-power flying creatures on the fourth turn: Rachid with [Cloaked Siren](https://web.archive.org/web/20140525000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloaked+Siren) and Stern with Chorus of the Rides. The two creatures traded, with Rachid deploying [Leonin Iconoclast](https://web.archive.org/web/20140525000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Iconoclast) and [Loyal Pegasus](https://web.archive.org/web/20140525000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loyal+Pegasus) on the next turn. The Swedish pro used [Launch the Fleet](https://web.archive.org/web/20140525000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Launch+the+Fleet) on the next turn, giving him three attacking tokens and dropping Stern to 15.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/r7_rachid.jpg)
+![](https://i.ormos.uk/d9/07/d9076c451dc6729f3f7be2a87fca3c78945798a3892c0048ef3bde65c912766a.jpg)
 
 *Denniz Rachid*
 

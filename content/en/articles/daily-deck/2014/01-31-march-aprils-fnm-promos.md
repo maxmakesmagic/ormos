@@ -103,7 +103,7 @@ Find an FNM Near You!
 ![](https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png)
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Trick Jarrett](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_trickjarrett.jpg)**Trick Jarrett**  
 [@TrickMTG](https://twitter.com/TrickMTG)  

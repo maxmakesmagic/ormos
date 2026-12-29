@@ -114,7 +114,7 @@ I sigh. "Now, the other way you could have determined this—" I reel out my own
 
 "Fine current you've got here, Medge," he says to me, flexing his new body parts and fishing for a compliment.
 
-![](https://media.wizards.com/2019/images/daily/cardart_GRN_Growth-Chamber-Guardian.jpg)
+![](https://i.ormos.uk/85/66/85668c888fcb9ab3a982950e9f585d14e25aa8229d3a585fc7202a19a67e08ce.jpg)
 
 [Growth-Chamber Guardian](https://web.archive.org/web/20190207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Growth-Chamber+Guardian) | Art by: [Bram Sels](https://web.archive.org/web/20190207000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Bram%20Sels%22%5D)
 
@@ -188,7 +188,7 @@ So Kaszira, Miko, and I swim into the mouth of the breached hull, into darkness,
 
 Miko looks around the deck, searching for something to break, but then stops dead right next to the helm. "Do you see that?" Barnacles cling to the ship's deck, the only thing that's keeping it from falling apart completely. But there's one area where the barnacles grow in an odd circular pattern. Miko presses his hand through the brittle wood. It gives, and when he pulls his hands back out, he's holding a golden medallion as big as his face, bearing the symbol of a bloated, eight-legged starfish. "This has got to be worth some shells!" he says, yanking at the rope it's attached to, but the knots hold firm.
 
-![](https://media.wizards.com/2019/images/daily/cardart_RNA_Treasure.jpg)
+![](https://i.ormos.uk/33/27/33270b90f0d99702330fdcc3baa3d6a47858f7e8237f6aa9a656078995b47b32.jpg)
 
 Treasure | Art by: [Mark Behm](https://web.archive.org/web/20190207000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Mark%20Behm%22%5D)
 
@@ -226,7 +226,7 @@ Kaszira is showing empathy. And Miko is using his observation skills for a chang
 
 "Merfolk, eh? Ah, beasts of the water, then." He clears his throat several times, but it doesn't resolve the rasp. "I am seaman Andrik, most unfortunate sole survivor of the *Heckless*. Ship was sunk by pirates, long ago. Sat at the bottom of the river for decades, my only pleasure watching the glimmer of sunlight reaching through the blue. Sad sight it was, but I didn't know how good I had it, until the riverbed started sinking, sinking. Swallowed the whole ship and me with it, down a hole and into this here dark and wretched hellscape. I'd given up on seeing a living soul some time ago."
 
-![](https://media.wizards.com/2019/images/daily/cardart_RNA_Island.jpg)
+![](https://i.ormos.uk/ca/b6/cab6800cd1894d18909d463c87fc7c8514fa09fa4964557e0ef95115f45807a4.jpg)
 
 [Island](https://web.archive.org/web/20190207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) | Art by: [Eytan Zana](https://web.archive.org/web/20190207000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Eytan%20Zana%22%5D)
 
@@ -270,7 +270,7 @@ The ghost starts to fidget as we finally near the zonot. I'm nervous, too. I've 
 
 "Wasn't all this when I came through the drain," the ghost says, eyeing the Guardians that hold watch at the base of the zonot. A group of three merfolk swim up to the frog mutant guards, surrender some coinage, and after a brief inspection, they are allowed through into the zonot.
 
-![](https://media.wizards.com/2019/images/daily/cardart_RNA_Simic-Guildgate-B.jpg)
+![](https://i.ormos.uk/96/f6/96f6ffa4cf91e2bd5fc9d77ab17050454cdbb532aa559a5cb182893c2051f29a.jpg)
 
 [Simic Guildgate](https://web.archive.org/web/20190207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=457402) | Art by: [Adam Paquette](https://web.archive.org/web/20190207000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Adam%20Paquette%22%5D)
 
@@ -312,7 +312,7 @@ The wreck is obliterated, but the class gathers up the Simic artifacts in their 
 
 His mouth gropes for words before he finally says, "If I'm not mistaken, this is Momir Vig's keyrune. Stolen nearly a century ago. There's a popular exhibit about it here in the zonot. Come. I shall bring you to the museum curator, so you can tell your tale."
 
-![](https://media.wizards.com/2019/images/daily/cardart_GTC_Simic-Keyrune.jpg)
+![](https://i.ormos.uk/bc/01/bc01745f312e2a08dabe0d85f43937b41960afd9610a77aa8ecf3cab0187b601.jpg)
 
 [Simic Keyrune](https://web.archive.org/web/20190207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=366357) | Art by: [Daniel Ljunggren](https://web.archive.org/web/20190207000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Daniel%20Ljunggren%22%5D)
 
@@ -366,7 +366,7 @@ I cannot let this pass. "If anyone is to be banned from the zonots, my dear spea
 
 Kaszira nods, now standing tall, straight as a rockfish spine. "It is, Aunty. More than anything."
 
-![](https://media.wizards.com/2019/images/daily/cardart_RNA_Zegana-Utopia-Speaker.jpg)
+![](https://i.ormos.uk/a8/f4/a8f4bc00b72ca785bfbab6719cbb04e77034470bd87681e6083ad75c8b1d5549.jpg)
 
 [Zegana, Utopian Speaker](https://web.archive.org/web/20190207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zegana%2C+Utopian+Speaker) | Art by: [Slawomir Maniak](https://web.archive.org/web/20190207000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Slawomir%20Maniak%22%5D)
 

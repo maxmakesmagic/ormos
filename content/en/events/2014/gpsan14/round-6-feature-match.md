@@ -60,7 +60,7 @@ Round 6 saw another clash of neighborly rivalry between Niho Francisco Campos, r
 
 Working out which player was going to be the beatdown wouldn't be hard in this matchup. Campos was playing Jeskai, looking to get ahead early, and stay ahead, long before any late game shenanigans. That was exactly the opposite of what Edel had in mind. He was playing Sidisi-Whip, and was hoping to close down the ground early with format staples [Sylvan Caryatid](https://web.archive.org/web/20141101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) and [Courser of Kruphix](https://web.archive.org/web/20141101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix), before allowing the signature [Whip of Erebos](https://web.archive.org/web/20141101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos) to take him firmly out of burn range.
 
-![](http://media.wizards.com/2014/events/gpsan14/Edels_Opening_Hand.jpg)
+![](https://i.ormos.uk/35/4a/354a4797e255b9c3ba2d01b9d7163cad6bb3f8df55c85a1972d39b4365ee16d4.jpg)
 
 *Edel's Opening Seven*
 
@@ -70,7 +70,7 @@ Working out which player was going to be the beatdown wouldn't be hard in this m
 
 The key to Rabblemaster is to go wide. Make lots of Goblins, keep making them, get things out of control. Edel had found a way to keep his life in double digits, and now he had both [Courser of Kruphix](https://web.archive.org/web/20141101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) and [Sagu Mauler](https://web.archive.org/web/20141101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sagu+Mauler) on the battlefield. Then it was Edel's turn to go wide with [Hornet Queen](https://web.archive.org/web/20141101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen). There was still a small window for Campos to pull things out – he had gained a lot of life with his [Jeskai Charm](https://web.archive.org/web/20141101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Charm) – but it was Edel who threatened lifegain with [Whip of Erebos](https://web.archive.org/web/20141101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos) on top of his deck, and that was enough to send us to game two.
 
-![](http://media.wizards.com/2014/events/gpsan14/A_Lot_of_Willy_Edels.jpg)
+![](https://i.ormos.uk/50/43/5043c5425d6561dba7c8a1d1f4cc6a5071f732a8c53768f4537e68fdf4c36e60.jpg)
 
 *A Lot of Willy Edels*
 

@@ -131,7 +131,7 @@ One of the problems we've encountered in the past when drafting multiple packs o
 
 Another problem that can crop up when drafting multiple boosters of a small set is that you see the same cards drafted last a lot. This problem is exacerbated when there's a low-powered cycle, such as the Runemark cycle from *Fate Reforged*. Then the last several picks all look more or less the same.
 
-![](http://media.wizards.com/2015/images/daily/FEAT20151228_Runemarks.png)
+![](https://i.ormos.uk/d1/4b/d14b182816d31172359f0de64d3b93859688568b3d01534a28aaeee136d2025b.png)
 
 We decided to avoid cycles entirely at common for *OGW*. Some future sets will be structured in such a way that common cycles will be important, and those will have to be designed with great care, but *OGW* wasn't that kind of set.
 
@@ -153,7 +153,7 @@ There have been teams of Planeswalkers who banded together against threats to th
 *   Tevesh Szat
 *   Lord Windgrace
 
-![](http://media.wizards.com/2015/images/daily/cardart_AP_False-Dawn.jpg)
+![](https://i.ormos.uk/31/10/31108336410e05ee11ec4964fe71757f5319b3639d9c5cec6e73657754fe85c7.png)
 
 [False Dawn](https://web.archive.org/web/20151228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=False+Dawn) | Art by [Dave Dorman](https://web.archive.org/web/20151228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Dave+Dorman%22%5D)
 
@@ -165,7 +165,7 @@ These Planeswalkers teamed up to thwart the Phyrexian invasion of Dominaria. It 
 *   [Nahiri](https://web.archive.org/web/20151228000000/http://magic.wizards.com/en/story/planeswalkers/nahiri-lithomancer)
 *   [Sorin Markov](https://web.archive.org/web/20151228000000/http://magic.wizards.com/story/planeswalkers/sorin-markov)
 
-![](http://media.wizards.com/2015/images/daily/3PW_storyshot.jpg)
+![](https://i.ormos.uk/66/9b/669ba47ae53acd8863199f9e0f89cc7ba7c897d805e0aa648694086035db1022.jpg)
 
 Art by [Igor Kieryluk](https://web.archive.org/web/20151228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Igor+Kieryluk%22%5D)
 
@@ -178,7 +178,7 @@ Six thousand years ago, these Planeswalkers trapped the Eldrazi on the plane of 
 *   [Jace Beleren](https://web.archive.org/web/20151228000000/http://magic.wizards.com/story/planeswalkers/jace-beleren)
 *   [Nissa Revane](https://web.archive.org/web/20151228000000/http://magic.wizards.com/story/planeswalkers/nissa-revane)
 
-![](http://media.wizards.com/2015/ogw_239nCi30ks3/2ZSCPxatyF.jpg)
+![](https://i.ormos.uk/0b/63/0b63298f1cb73b21d27211de08aad7055b5226f859675b9eb12992666b5b0e3f.jpg)
 
 Art by [Yefim Kligerman](https://web.archive.org/web/20151228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Yefim+Kligerman%22%5D)
 

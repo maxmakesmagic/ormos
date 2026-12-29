@@ -138,7 +138,7 @@ As you can see with Ruthless Sniper and Soulstinger, you also have the ability t
 
 The removal in *Amonkhet* follows the trend we've seen for a while now: it's a bit slow but gets the job done. I've picked some of the staple removal spells to look at; let's start with white:
 
-![](http://media.wizards.com/2017/images/daily/kQH7RiPoaI_W.png)
+![](https://i.ormos.uk/c8/6b/c86b0c7ca405de74d81c3889dbcf50a0f5b86d845f49af3282402dd06edfd5c0.png)
 
 Cast Out may be the best non-rare removal spell in the set. One thing we'll keep in mind as we consider the removal spells is how they interact with embalm creatures. Exiling is always best, but with embalm it's especially important. Cast Out prevents embalming and also somehow has cycling attached to it, though it will be rare for you to cycle a premium removal spell like this.
 
@@ -168,7 +168,7 @@ Splendid Agony is a very nice removal spell. It's only three mana, it's an insta
 
 When it comes to red removal, you know we're talking burn spells, and this set doesn't disappoint in that department.
 
-![](http://media.wizards.com/2017/images/daily/aOj5OD3QvX_R.png)
+![](https://i.ormos.uk/42/de/42de35cd42706bfa3db370f59d7b5d1522260c1146afb6901191e44b03589b8a.png)
 
 I deem Deem Worthy worthy. Of being first picked. That card is fantastic! Even if you have to cycle it, you are still picking off a small creature and drawing a card. And I have to imagine it kills just about anything when you cast it for full price.
 

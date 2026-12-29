@@ -140,7 +140,7 @@ Who says innovation in Standard is dead?
 </div>
 </section>
 
-**![](http://media.wizards.com/2016/events/gpoak16/GP_OAK_15_Cochran2.jpg)**  
+**![](https://i.ormos.uk/c8/cb/c8cbcecee6aa2848b496e096feca0170b7c2f0c421b63510aa2bff8315c9a02c.jpg)**\
 *Hunter Cochran arrived in Oakland with a self-described “brew of a deck.” That didn't stop him from rattling off a 5-0 start.*
 
 “Most people see [Thopter Engineer](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thopter+Engineer) and run the other way,” Cochran admitted. “But I think this deck really has legs and is better than a lot of the meta decks.”
@@ -161,4 +161,4 @@ With so many small threats and resiliency to removal, Cochran lists Dark Jeskai 
 
 “This deck still has room to grow; I think it needs another [Fiery Impulse](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Impulse) in the main and there's a few sideboard slots I'm not sure on. But I think it has what it takes to become a major part of the meta, and I'm happy to be playing it.”
 
-**![](http://media.wizards.com/2016/events/gpoak16/GP_OAK_15_Cochran1.jpg)**
+**![](https://i.ormos.uk/91/a1/91a13255b69f64f6779bd90b95188b188aa7096155ff2ce4b9968af2acc804a9.jpg)**

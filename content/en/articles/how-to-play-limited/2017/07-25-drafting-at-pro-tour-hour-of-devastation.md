@@ -78,7 +78,7 @@ A good example would be a card like [God-Pharaoh's Gift](https://web.archive.org
 
 In a format as fast as *Amonkhet* was, even a powerful, colorless card like [God-Pharaoh's Gift](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=God-Pharaoh%27s+Gift) feels too slow to take over an efficient beatdown card like, say, [Oketra's Avenger](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oketra%27s+Avenger). The example I like to use for *Amonkhet* is [Cruel Reality](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Reality) versus [Gust Walker](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gust+Walker).
 
-![](http://media.wizards.com/2017/images/daily/PL20170725_VS.png)
+![](https://i.ormos.uk/2c/91/2c915d02f9600e6a3a343670c5006728dd8a5320e50b08caf1a42d17d74b84b0.png)
 
 [Cruel Reality](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Reality) is a powerful and sweet card, but you wouldn't take it over a [Gust Walker](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gust+Walker) if you were serious about winning your draft. The good news is that now you have a reasonable decision to make. You can go for the risky but powerful expensive card or the more reliable but lower-ceiling aggressive card. And I think you can make a case for either pick, which is right where you want a format to be.
 

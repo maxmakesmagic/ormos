@@ -67,7 +67,7 @@ So, without further ado, enjoy!
 
 Aggressive Mining
 
-![](http://media.wizards.com/2014/images/cardart/cardart_aggressivemining.jpg)
+![](https://i.ormos.uk/6d/ca/6dca70f570bdd4320c20e3c66621f22e33ec6f3e6320d4d3fc92a4d3a4178d7e.jpg)
 
 Aggressive Mining | Art by [Franz Vohwinkel](https://web.archive.org/web/20140703000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Franz+Vohwinkel%22%5D)
 
@@ -81,7 +81,7 @@ Setting: SHANDALAR
 
 Avarice Amulet
 
-![](http://media.wizards.com/2014/images/cardart/cardart_avariceamulet.jpg)
+![](https://i.ormos.uk/8e/d4/8ed4a495888566e171cfacbbce6b5cd99e5015dfb00af8bf3c8c65ef12c5c911.jpg)
 
 Avarice Amulet | Art by [Steven Belledin](https://web.archive.org/web/20140703000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Steven+Belledin%22%5D)
 
@@ -92,7 +92,7 @@ Color: Colorless artifact
 
 Genesis Hydra
 
-![](http://media.wizards.com/2014/images/cardart/cardart_genesishydra.jpg)
+![](https://i.ormos.uk/bd/a3/bda334637052aed36ff3a1c65a5558f23a4ab3087eb9672a6080e6e0fda551a5.jpg)
 
 Genesis Hydra | Art by [Peter Mohrbacher](https://web.archive.org/web/20140703000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Peter+Mohrbacher%22%5D)
 
@@ -106,7 +106,7 @@ Setting: SHANDALAR
 
 Hot Soup
 
-![](http://media.wizards.com/2014/images/cardart/cardart_hotsoup.jpg)
+![](https://i.ormos.uk/64/11/6411f92e621ba5cf42b8093cf201801aea198ac2bd49c4da0c2842c95fff922d.jpg)
 
 Hot Soup | Art by [David Palumbo](https://web.archive.org/web/20140703000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22David+Palumbo%22%5D)
 
@@ -119,7 +119,7 @@ Color: Colorless artifact
 
 Master of Predicaments
 
-![](http://media.wizards.com/2014/images/cardart/cardart_masterofpredicaments.jpg)
+![](https://i.ormos.uk/fd/5e/fd5e0c38f717c127069edb9725b7276c17799055843ca2e65a887abd94c73075.jpg)
 
 Master of Predicaments | Art by [Matt Stewart](https://web.archive.org/web/20140703000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Matt+Stewart%22%5D)
 
@@ -127,7 +127,7 @@ We already took a close look at this card, [so go check it out](/en/articles/arc
 
 Shield of the Avatar
 
-![](http://media.wizards.com/2014/images/cardart/cardart_shieldoftheavatar.jpg)
+![](https://i.ormos.uk/4c/b2/4cb2e52bfa595809b30114ccab3243eef8deed1f0855ecb9fafce8c5206e50a5.jpg)
 
 Shield of the Avatar | Art by [Volkan Baga](https://web.archive.org/web/20140703000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Volkan+Baga%22%5D)
 
@@ -139,7 +139,7 @@ Color: Colorless artifact
 
 Warden of the Beyond
 
-![](http://media.wizards.com/2014/images/cardart/cardart_wardenofthebeyond.jpg)
+![](https://i.ormos.uk/b6/5c/b65c7c438989e935b21f9d4e96d51f9848a57c2ca17c3ea8dd48b25ac27bf55a.jpg)
 
 Warden of the Beyond | Art by [Raymond Swanland](https://web.archive.org/web/20140703000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Raymond+Swanland%22%5D)
 
@@ -153,7 +153,7 @@ Setting: SHANDALAR
 
 Xathrid Slyblade
 
-![](http://media.wizards.com/2014/images/cardart/cardart_xathridslyblade.jpg)
+![](https://i.ormos.uk/fb/6e/fb6ea657af072f27cf88ecf1514d337dd99ff447e50867fe4f9711c44f714e7e.jpg)
 
 Xathrid Slyblade | Art by [Steve Prescott](https://web.archive.org/web/20140703000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Steve+Prescott%22%5D)
 

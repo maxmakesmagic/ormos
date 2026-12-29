@@ -67,7 +67,7 @@ Not a bad result for either side.
 
 While it was mostly pride on the line for Hron and Hoaen, there was more on the line for their teammates. With players on both sides chasing pro points — a win would lock Severa for Silver and give Cohen the first trophy of his career in what was also his first appearance inside the Top 16 of a Grand Prix — the finals match had plenty going for it.
 
- **![](http://media.wizards.com/2016/events/gpdc16/finals_GP_DC16_Hronteam.jpg)**  
+ **![](https://i.ormos.uk/56/94/569482aea4d1b39b5010ed8b1152c906792247144c6daf8c490700449082c023.jpg)**\
 *Mike Hron, Matt Severa and Justin Cohen were trying to finish off an impressive won that would award Hron an astounding third Team Grand Prix title in in his last three attempts.* 
 
 As it was, Hoaen squared off against Cohen, with his grindy black-green deck squaring off against Cohen's aggressive red-green deck. And that deck got off to a hugely aggressive start in the first game, with a [Grove Rumbler](https://web.archive.org/web/20160314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grove+Rumbler) crashing in several turns in a row. With counters from Support triggers and landfall benefits, the Rumbler quickly outgrew Hoaen's attempts to block it. When he finally did triple-block the Rumbler to get it off the battlefield, it was quickly replaced by [Immobilizer Eldrazi](https://web.archive.org/web/20160314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Immobilizer+Eldrazi), which rendered enough of Hoaen's blockers useless to give Cohen the first game.
@@ -76,7 +76,7 @@ Meanwhile, both other matches stretched deep into Game 1, with Hron's [Dampening
 
 In the middle match, Severa fought through [Deceiver of Form](https://web.archive.org/web/20160314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+of+Form)s on Spaulding's side thanks to several whiffs on its ability and a [Blinding Drone](https://web.archive.org/web/20160314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Drone) keeping it bay. He too eventually fought through with a host of fliers to take the game.
 
- **![](http://media.wizards.com/2016/events/gpdc16/finals_GP_DC16_Hoaenteam.jpg)**  
+ **![](https://i.ormos.uk/59/a5/59a528054e784ce0abf520703b250964e5b985899d0e8399ed174fa5b92b3e65.jpg)**\
 *Used to pairing with Hron, Hoaen — in search of a third straight Team Grand Prix title of his own — was trying to defeat his friend's team in the finals.* 
 
 With Cohen's team all up a game, he opened Game 2 with Hoaen ready to slam the door. And while his aggressive start began to work on his life total, Hoaen was able to stabilize with [Kozilek's Translator](https://web.archive.org/web/20160314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Translator), [Vampire Envoy](https://web.archive.org/web/20160314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Envoy) and more. As their game developed into a long board stall, attention shifted back to the other matches, which saw both Martell and Spaulding even things up in lightning-fast fashion.
@@ -89,4 +89,4 @@ That demanded a risky play from Severa, and he wasn't afraid to make it. He cast
 
 It was a risky move, but it was one Spaulding wasn't ready to answer. When the top card of his library didn't reveal an answer, the Inverter finished its work and sent Hron, Severa and Cohen to the title at Grand Prix Washington D.C.
 
-![](http://media.wizards.com/2016/events/gpdc16/Trophy-Shot-1.jpg)
+![](https://i.ormos.uk/f1/cb/f1cbb6c8e20958a921f0a8e42272a2f2cc4344d30933518dd33a81569ebd5e3c.jpg)

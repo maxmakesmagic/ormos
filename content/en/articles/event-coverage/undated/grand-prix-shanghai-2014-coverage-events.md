@@ -1253,7 +1253,7 @@ DAY ONE   [1](https://web.archive.org/web/20210502210721/https://magic.wizards
 
 DAY TWO    [10](https://web.archive.org/web/20210502210721/https://magic.wizards.com/node/285236) [11](https://web.archive.org/web/20210502210721/https://magic.wizards.com/node/285251) [12](https://web.archive.org/web/20210502210721/https://magic.wizards.com/node/285286) [13](https://web.archive.org/web/20210502210721/https://magic.wizards.com/node/285301) [14](https://web.archive.org/web/20210502210721/https://magic.wizards.com/node/285326) [15](https://web.archive.org/web/20210502210721/https://magic.wizards.com/node/285341) 
 
-[![](http://media.wizards.com/2014/events/gpsha14/twitter.jpg)](https://twitter.com/search?q=%23gpshanghai) 
+[![](https://i.ormos.uk/82/87/82871339677d195d14fb0cc74d8ec6939e67afbd18f0d936aa6b03ef4357bc9e.jpg)](https://twitter.com/search?q=%23gpshanghai)
 
 ## FULL COVERAGE ARCHIVE
 

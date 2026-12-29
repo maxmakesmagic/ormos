@@ -116,15 +116,15 @@ If this is the first time you're hearing about this brand-new product, you can c
 
 Playing *Jumpstart* on *MTG Arena* is easy—you join the event, you pick your packets, and you play! Let's show you how it works.
 
-![](https://media.wizards.com/2020/images/daily/jmp_event.jpg)
+![](https://i.ormos.uk/15/f7/15f7945aa9d39ed15d66e03e9524558bc9577d8f30043af548dd922cd4a1ff2b.jpg)
 
 When you join the event, you'll first get to pick from one of three possible themes, pulled from all those possibilities we listed above.
 
-![](https://media.wizards.com/2020/images/daily/pick_1.jpg)
+![](https://i.ormos.uk/ba/d1/bad12a0af983e9fb37f337082a61642623ff9f7a44cbd91a9618a39b6498bb73.jpg)
 
 Once you've selected your first theme, you will then pick your second theme from three new-ish ones. New-ish, because while you might see the same theme both times, most themes have multiple possible card lists (and for more info on that, you can view the [tabletop decklists](/en/articles/feature/2020/06-20-jumpstart-decklists-2) here).
 
-![](https://media.wizards.com/2020/images/daily/pick_2.jpg)
+![](https://i.ormos.uk/5a/d5/5ad514494235513b8c2a91b58bd4210281a7e0e5f084e5416f0d16c684e6477d.jpg)
 
 Once you've picked your second theme—boom, you're done! You have a 40-card deck, complete with lands ready to go. All you need to do is hit play! You'll be allowed to play each of your *Jumpstart* decks during the event as much as you like—and you'll earn two rare *Jumpstart* individual card rewards for your first two wins.
 
@@ -132,15 +132,15 @@ If you ever grow tired of your Tree-Hugging Vampires, you can always resign from
 
 . . . Speaking of lands, let's talk about how you get those beautifully themed basic lands. When making your theme selections, hovering over each option will showcase the included basic land.
 
-![](https://media.wizards.com/2020/images/daily/land_1.jpg)
+![](https://i.ormos.uk/f8/ad/f8ad7605cbef3ecd649797524ca3a8e9954e6a902d9b7b60d155bbd136199969.jpg)
 
 We'll automatically keep track of which ones have been added to your collection—if you see a checkmark by the land, it means you've picked this theme before and that land is already in your collection.
 
-![](https://media.wizards.com/2020/images/daily/land_3.jpg)
+![](https://i.ormos.uk/30/27/30270f376bf1cff6235900c7a754210141f9bd4b2b3c9cfe69f2577c22331fca.jpg)
 
 It's also important to note that *MTG Arena* will support *Jumpstart* in English, Brazilian Portuguese, French, Italian, German, Spanish, Russian, Japanese, and Korean\*. . .and, yes, Phyrexian.
 
-![](https://media.wizards.com/2020/images/daily/jmp_swamp.jpg)
+![](https://i.ormos.uk/fe/ca/fecae762b38730b343711c1cf1805e0d766e66a119b4954d43b76c984005b529.jpg)
 
 *\*Korean language support is available for Windows PCs only.*
 

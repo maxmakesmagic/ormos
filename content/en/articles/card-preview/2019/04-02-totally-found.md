@@ -87,11 +87,11 @@ When *Gatecrash* launched, players loved the poor little guy. The combination of
 
 Before we knew it, we were finding ways to put out Fblthp plushies:
 
-![Fblthp plush](https://media.wizards.com/2019/images/daily/fblthp_plush.jpg)
+![Fblthp plush](https://i.ormos.uk/bf/5d/bf5dddb9518a3098032cfee78e048b0864695913c55cba4e14ae396456d35564.jpg)
 
 We were hiding Fblthp in artwork:
 
-![Captive Audience](https://media.wizards.com/2019/images/daily/7ffVNoR57j.jpg)
+![Captive Audience](https://i.ormos.uk/df/b9/dfb952a8c04883da9b9a764c19578da66ac017b60eb2e55ffe03bf1ac8b6d08b.jpg)
 
 [Captive Audience](https://web.archive.org/web/20190402000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captive+Audience) | Art by: [Dmitry Burmak](https://web.archive.org/web/20190402000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Dmitry%20Burmak%22%5D)
 
@@ -123,7 +123,7 @@ Our social media team is great at this—and they definitely noticed fans' love 
 
 But similarly, I've taken a lot of this to heart in my product architecture philosophy. (As has my team.) Part of what we do is keep our ear to the ground to hear what players like and figure out how to deliver on those interests. And as we see things grow—characters, cards, decks, formats, and so on—we try bringing those to life. Because we never know where the next Fblthp or Commander is going to come from. For example, we recently saw this with the scorpion in *MTG Arena*—or, as the community has nicknamed it, Pinchy McStingbutt. People loved it, and it took hold, so then our company amplified it. And while not *quite* a black-border name, perhaps we'll see Sir Pinchy appear in an upcoming *Un*\- set!
 
-![MTG Arena scorpion](https://media.wizards.com/2019/images/daily/scorpion.jpg)
+![MTG Arena scorpion](https://i.ormos.uk/85/8e/858ebb7491fbe77420a69e9eb1a28cef52b728a0fc4f7a96afbc52d8835788b3.jpg)
 
 However, for us, this also grows large expectations. How are we going to make good on what people expect from a Fblthp? I mean, Mark and I have even received requests for a Fblthp planeswalker card!
 
@@ -164,7 +164,7 @@ You wouldn't necessarily have expected this to be a Constructed all-star, but it
 
 Okay, so Fblthp isn't an Elf. That's true. But it does have something else going on that's quite important: he's legendary!
 
-![](https://media.wizards.com/2019/images/daily/fblthp_the_lost_legendary.jpg)
+![](https://i.ormos.uk/da/b8/dab8be213fb3cbb6ab03169677ec1b7102a02cc8ce6e8a271f619f21530b1b33.jpg)
 
 This means Fblthp isn't just a two-mana creature that replaces itself—it also turns on all of your historic and legendary-matters activations at a very, very low price.
 

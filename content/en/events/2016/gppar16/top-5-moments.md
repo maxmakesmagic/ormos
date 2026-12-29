@@ -56,7 +56,7 @@ We've had an excellent weekend all around here in Paris, but from all the great 
 
 **5\. Old-School Pro Sebastian Thaler Returns with Blue-Black Aristocrats**
 
-![](http://media.wizards.com/2016/events/gppar16/gppar16_t5m-5.jpg)
+![](https://i.ormos.uk/3e/00/3e009c7832083f8209688bd751511bb6d23195caa184ea0c79508c449496775a.jpg)
 
 Sebatian Thaler is a German player who claimed two Pro Tour Top 8s back in 2007 and 2008, but took a bit of a break from the competitive side of the game after the birth of his son. But he's back. After a Day 2 finish at Grand Prix Brussels and Grand Prix Bologna earlier his season, he showed up again this weekend. More importantly, he did so with an interesting Standard deck: Blue-Black Aristocrats with [Grasp of Darkness](https://web.archive.org/web/20160320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+Darkness) and [Eldrazi Skyspawner](https://web.archive.org/web/20160320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Skyspawner). You can check out the decklist at the end of his [Round 6 Feature Match report](https://web.archive.org/web/20160421185502/http://magic.wizards.com/en/events/coverage/gppar16/round-6-feature-match-strasky-vs-thaler-2016-03-19).
 
@@ -64,7 +64,7 @@ After an 8-0 start, he eventually finished 11-4 in the event. "The break was goo
 
 **4\. Oliver Gheysen, Who Traveled All the Way from Dubai, Went Undefeated on Day 1**
 
-![](http://media.wizards.com/2016/events/gppar16/gppar16_t5m-4.jpg)
+![](https://i.ormos.uk/a1/1e/a11ea2a763dfbe5596ac61d7aaa287b7f1d747aea185d619eb7849c8009fa9a6.jpg)
 
 There were four undefeated 9-0 players at the end of Day 1. Amidst Martin Jůza from the Czech Republic, Ryoichi Tamada from Japan, and Steve Bains from Great Britain, we also had Olivier Gheysen from…the United Arab Emirates? I didn't even know there was a *Magic* store in that country!
 
@@ -74,7 +74,7 @@ As it turned out, Gheysen, who originally hails from Belgium, was personally res
 
 **3\. Antonio Del Moral León Comboing Out with Jeskai Ascendancy**
 
-![](http://media.wizards.com/2016/events/gppar16/gppar16_t5m-3.jpg)
+![](https://i.ormos.uk/11/a2/11a285156d0868fb53ce82491d10aa1c5a9c20e919ac3cd471442fd46dae897f.jpg)
 
 Pro Tour *Fate Reforged* champion Antonio Del Moral León didn't disappoint as far as deck choice was concerned. Given that this was his last chance to try an exciting Standard brew with cards from both *Khans of Tarkir* and *Oath of the Gatewatch* at a major event, he combined [Jeskai Ascendancy](https://web.archive.org/web/20160320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy) with [Expedite](https://web.archive.org/web/20160320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Expedite), [Slip Through Space](https://web.archive.org/web/20160320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slip+Through+Space), and [Elemental Uprising](https://web.archive.org/web/20160320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elemental+Uprising).
 
@@ -82,7 +82,7 @@ His combo turns, in which he repeatedly untapped an animated [Mystic Monastery](
 
 **2\. Kalitas, Traitor of Ghet Cementing its Power in the Semifinals**
 
-![](http://media.wizards.com/2016/events/gppar16/gppar16_t5m-2.jpg)
+![](https://i.ormos.uk/54/ef/54efe396012fec99db6c1505f06c9ef2a92fd3128c53bb427f20cb98b43f8afd.jpg)
 
 Both semifinals were dominated by the legendary vampire from *Oath of the Gatewatch*. In one game, Martin Jůza had [Gideon, Ally of Zendikar](https://web.archive.org/web/20160320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) going, but promptly lost it to Ben Stark's 5/6 Kalitas that grew out of hand shortly after. In another game, Petr Sochůrek learned via a discard spell that Ryoichi Tamada had three [Collected Company](https://web.archive.org/web/20160320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) in hand, but he wasn't worried—he simply assumed the beatdown role and went on the offense with Kalitas and his army of Zombies to take the game.
 
@@ -90,7 +90,7 @@ If you're not scared by Kalitas yet, you should be. Especially since Vampires an
 
 **1\. Petr Sochůrek Going for Double Gold**
 
-![](http://media.wizards.com/2016/events/gppar16/gppar16_t5m-1.jpg)
+![](https://i.ormos.uk/21/9e/219e6d5bec3db7b191901fe24a4f2e1b3f12a8a31e75beaaf4b35a87a6812e5b.jpg)
 
 To many fans of the game, the name Petr Sochůrek may not ring a bell. But the players who know this young Czech talent have a lot of respect for him. His long-time rival and 13th-ranked player Ondřej Stráský called him "one of the Top 3 players in Europe right now." As Stráský said, "whenever I talk about a game play situation with him, I feel like he understands it way more than I do. Plus he has great hair!”
 

@@ -154,7 +154,7 @@ render_recovery:
 ---
 When *Mirrodin* first arrived I was pretty awestruck. A bountiful abundance of artifacts, many with unique and interesting effects, occupied my mind like no other set had yet. While some of these ideas turned out to be a bit more than bargained for, in the shadow of affinity was imprint doing its own thing and not bothering anyone.
 
-![](http://media.wizards.com/images/magic/daily/li/li119_anvil.jpg) 
+![](https://i.ormos.uk/d9/c2/d9c2c98d5a3cc8fc5d2f118282a385743e46a12d089ebb6517d16c7256a8805e.jpg)
 
   
 
@@ -164,7 +164,7 @@ Jumping forward to the present we have returned to Mirrodin in *Scars of Mirrodi
 
 I [touched a bit on imprint](/en/articles/seriousfun/2010/09-28-mirrodin-reforged) right around the *Scars of Mirrodin* release and shared some silliness built around Prototype Portal, a new take on another favorite of mine: Soul Foundry. However, there's a lot more to imprint than just my personal favorites. Let's take a trip down a few more choice hits and see what else is lurking with the artifacts that exile for fun.
 
-![](http://media.wizards.com/images/magic/daily/li/li119_strata.jpg) 
+![](https://i.ormos.uk/c7/06/c706762f616f58bd89a7fb07b39c83ece2d2d6cf80692c50a158786ee6426676.jpg)
 
   
 
@@ -229,7 +229,7 @@ And Strata Scythe will ensure that the damage is massive.
 
 Wait, wait. Shadow creatures and Strata Scythe certainly get the damage through, but a deck of aggressive creatures can benefit from other (slightly cheaper) equipment. Where Strata Scythe *really* belongs is in a deck with lots of lands—lots and *lots* of the same land. And there's only one land that's up for that job.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf119_superForest.jpg) 
+![](https://i.ormos.uk/b1/05/b10547525ac8a80e4d7fdfd4cd798f2daaf4ebe55eec6087406c5a1ff96390f7.jpg)
 
   
 
@@ -287,7 +287,7 @@ The mass of Forests will certainly allow you to supercharge the scythe but the r
 
 Strata Scythe is pretty close to being my favorite new card from *Scars of Mirrodin*. Another close competitor is Prototype Portal. But I already worked out some interesting things to do with that. Instead let's take a look at Clone Shell.
 
-![](http://media.wizards.com/images/magic/daily/li/li119_clone.jpg) 
+![](https://i.ormos.uk/57/e6/57e6beb0eaf3c99a7b83035deca68581975962015f609daa4e76b31b657f6967.jpg)
 
   
 
@@ -350,7 +350,7 @@ What if I said we already solved this issue? Remember the Quest for Ula's Temple
 
 This little deck is a surprising source of consistency in multiplayer games. But my fellow players are onto the trick of zapping the quest as soon as possible—they've already learned that I don't have any way to get it back from the graveyard.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf119_questDestroyed.jpg) 
+![](https://i.ormos.uk/40/0b/400be145ab406d332aaa900ffb6c0226697a1aec1cdcead7faba46f003a584a5.jpg)
 
   
 
@@ -410,7 +410,7 @@ Messing with a deck that's working well is always tricky business—if it works 
 
 The biggest addition is the team of Clone Shell and Culling Dais: drop the Shell and imprint a creature of the sea, then sacrifice the Shell to the Dais. Get a Leviathan and draw a card later, smile immediately. Since I usually drop this down for multiplayer madness, two other cards get a chance to shine: Propaganda helps buy some time to get a Quest active or set up a Shell, and Mimic Vat is one of those beautiful cards for when creatures are coming and going all the time—like 8/8 islandwalking Leviathans that no one else seems to like.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf119_cloneAndCulling.jpg) 
+![](https://i.ormos.uk/74/97/74976d6eb8dde85f5d57a994be63f9c3e3017dc814b6ddc5ce97306f6f636384.jpg)
 
   
 
@@ -471,7 +471,7 @@ The real jazz is when Soul Foundry (and Mimic Vat—have I mentioned that card i
 
 There are a few more interesting pieces of imprint that are worth a second look, or your first if they're new to you:
 
-![](http://media.wizards.com/images/magic/daily/sf/sf119_card01a.jpg) ![](http://media.wizards.com/images/magic/daily/sf/sf119_card01b.jpg)
+![](https://i.ormos.uk/c8/78/c878976fd446afafd5da7a5abea401e6b9112cde1319d6c4a3b1832ddce7512d.jpg) ![](https://i.ormos.uk/8b/6f/8b6f20e0762b22dc1da736c4746c2f3ffacbad3adf01f4d5c392186912187268.jpg)
 
 Recently struck with the foil treatment in *From the Vault: Relics*, Isochron Scepter gives instants a little more pizzazz. While Counterspell and Orim's Chant have been features in some of the decks I've seen, there are other cards that can be slotted in to create some entertainment:
 
@@ -481,13 +481,13 @@ Recently struck with the foil treatment in *From the Vault: Relics*, Isochron Sc
 
 I'm sure you can find dozens more to choose from!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf119_card02a.jpg) ![](http://media.wizards.com/images/magic/daily/sf/sf119_card02b.jpg)
+![](https://i.ormos.uk/98/ff/98ffaa961ce85314c7c515ed25739eb5dda041167d0aeb981ec9810773bb4ecb.jpg) ![](https://i.ormos.uk/5f/23/5f2375a23593a2d7357db8c5bd6cd0c629b44fe8bc2771342adc76f8cc2cb8ff.jpg)
 
 Mana is always a handy thing to have. When you can make more of the mana you need most you're going to be happy. Extraplanar Lens does exactly that: taking one of your lands to increase all the mana those lands can make.
 
 While basic lands are the most handy for having a lot of land with the same name, just as with Strata Scythe, Vesuva can also be used to copy a land that has the same name as the imprinted land: Copying awesome lands like Reflecting Pool or Cloudpost can certainly join in the action.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf119_card03a.jpg) ![](http://media.wizards.com/images/magic/daily/sf/sf119_card03b.jpg)
+![](https://i.ormos.uk/63/9f/639fd3c11089728f43b714ec984731b668665aacb4386058a79cfe69387dea77.jpg) ![](https://i.ormos.uk/a4/4d/a44d0649b88823fff0d9d7690fbbae32ca526abfe876402a6676c1002a76832c.jpg)
 
 I've sung praises on Mimic Vat already and the original from *Mirrodin* is still one of my favorites. While Duplicant doesn't get us an exact copy of a creature we also don't have to wait around for the one we want to fall over and die. Whether we're using our own or seeing others big guys, Duplicant gets to be one too.
 
@@ -501,7 +501,7 @@ Despite appearing on relatively few cards there is so much to imprint that I can
 
 There are many more imprint cards that can be used in creative ways: Semblance Anvil, Spellbinder, Panoptic Mirror, and Summoner's Egg all feature very unique ways to do some things. I hope this trip through imprint has some deck ideas budding—and the contest will give you a place to put them.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf119_4Cards1.jpg) 
+![](https://i.ormos.uk/a8/84/a884d08c4634c1d497165ac2dc9e149ed50f2b16cde2648245109e536f6cbc6c.jpg)
 
   
 

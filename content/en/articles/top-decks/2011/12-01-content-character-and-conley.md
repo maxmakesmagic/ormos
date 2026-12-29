@@ -124,7 +124,7 @@ You know why?
 
 *Character* is infinitely more interesting and compelling than *content*.
 
-![](http://media.wizards.com/images/magic/daily/td/td171_3Pics.jpg)  
+![](https://i.ormos.uk/78/9b/789bad080366e62784a731596554a3e1b0bbc186e20ae43b4d57d33d358dcc71.jpg)
 
 Only decklist nerds like YT remember things like that Tom's Boss Ross deck had the [Basilisk Collar](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basilisk+Collar) + [Cunning Sparkmage](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Sparkmage) combo *in the sideboard* (a combo that became so prevalent main deck). And while Patrick Chapin could rattle off the differences in Elves decks from Berlin (and why their group's was fastest), most fans just remember LSV. They remember LSV's run, or they remember LSV's come from behind and ultimate success.
 
@@ -142,7 +142,7 @@ This line, the one between content and character, is the essence of what makes f
 
 All of those names are only three letters long, yet pack fireballs full of passion and fairy tales. I mean how many *Roberts* are there in the world? How many *Bob*s? Yet I can say "Bob" and those three letters conjure up so many meanings for basically every **Magic** aficionado.
 
-![](http://media.wizards.com/images/magic/daily/td/td171_bob.jpg)
+![](https://i.ormos.uk/d9/45/d9450355adbb3c3a89dae7aace453ffe5e0855c9b9a4486bf96992c88d31cc47.jpg)
 
 Bob Maher, as seen in his invitational card, [Dark Confidant](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)
 
@@ -158,7 +158,7 @@ Transformation Week: The Transformation of Conley Woods
 
 The Conley of the 2011 World Championships seemed like a different man than the rogue deck designer we have all been cheering for the past couple of years. This Conley was sober stone at the feature match table, a calculating executor—and executioner—with only two losses over the first three days, both ultimately helping Woods teammates Luis Scott-Vargas and Paulo Vitor Damo da Rosa achieve Top 8 themselves. His quarterfinals save against Craig Wescoe will likely spark discussions for years to come.
 
-![](http://media.wizards.com/images/magic/daily/td/td171_woods.jpg)  
+![](https://i.ormos.uk/04/e2/04e27cb12a0b9db6958da016449fb4d8b3e48673e3f0e9b6878183b71aa94e7a.jpg)
 
 More than his play at the tables, Conley—a player who made his fame in **Magic** by summoning [Sorin Markov](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin+Markov) in an Extended [Martyr of Sands](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyr+of+Sands) deck, or by journeying to Magical Christmas Land with [Lotus Cobra](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra), four [Violent Ultimatum](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Violent+Ultimatum)s, *and four [Cruel Ultimatum](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Ultimatum)s—*dominated Standard as part of a ChannelFireball.com cadre, boasting a streamlined [Tempered Steel](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel) deck as his weapon of choice.
 
@@ -235,13 +235,13 @@ Four members of Team ChannelFireball.com—Conley Woods, Luis Scott-Vargas, Paul
 
 **How Does Tempered Steel Work?**
 
-![](http://media.wizards.com/images/magic/daily/td/td171_steel.jpg)
+![](https://i.ormos.uk/4b/f0/4bf0bf96f1d917d87fbcae954e5d58efc58b334e1ce51c4d06e1f1042aa08c26.jpg)
 
 [Tempered Steel](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel) | Art by [Wayne Reynolds](https://web.archive.org/web/20111201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Wayne+Reynolds%22%5D)
 
 While superficially it is a bunch of artifact dudes pumped up by the enchantment [Tempered Steel](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel), I think it is important to note how many evasion creatures this deck packs. [Glint Hawk](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint+Hawk), [Vault Skirge](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge), [Glint Hawk Idol](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint+Hawk+Idol), and [Inkmoth Nexus](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) all fly. [Signal Pest](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest) kind of flies (on offense). [Etched Champion](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion) doesn't fly... but then again the average flyer can't block it.
 
-![](http://media.wizards.com/images/magic/daily/td/td171_3Cards1.jpg)  
+![](https://i.ormos.uk/50/92/50923bcfc0c9352f9c084ff81473253fbcc8e51468b5ea280995eb67e4b53d4c.jpg)
 
 So it's not just that your undercosted artifact dudes hit extra hard due to [Tempered Steel](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel); opponents also have a hard time blocking them.
 
@@ -253,7 +253,7 @@ As with many decks of the current era, the ChannelFireball.com version of [Tempe
 
 ...And yes, [Moorland Haunt](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moorland+Haunt)'s spawn also fly.
 
-![](http://media.wizards.com/images/magic/daily/td/td171_hauntAndSpirit.jpg)  
+![](https://i.ormos.uk/f3/75/f3755297ca442feccc1aecd242ab73870cbe4785b496b2724d486c6003d55fee.jpg)
 
 Conley remained the hero of this tournament through the quarterfinals, where his three CF teammates fell to decks various (Green-Red Wolf Run Ramp, Mono-Red Beatdown, Green-White Token Town), but Woods defeated base-white aggro rival Craig Wescoe to keep his *character* alive in the dramatic saga of the 2011 World Championships:
 
@@ -331,7 +331,7 @@ Conley remained the hero of this tournament through the quarterfinals, where his
 
 **How Does Geist Aggro Work?**
 
-![](http://media.wizards.com/images/magic/daily/td/td171_craig.jpg)  
+![](https://i.ormos.uk/e5/7d/e57deecbcf8476645bdf6f360a03ce1813bbfb2e1aaab76fab3a8f7b7fbd8708.jpg)
 
 Craig's deck is an update on the White-Blue Humans archetype we have looked at a couple of times over the course of the season. A core White Weenie deck, Craig's plays fast drops and [Honor of the Pure](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honor+of+the+Pure) to pump them up.
 
@@ -429,7 +429,7 @@ While Craig ran the once-again-ubiquitous [Oblivion Ring](https://web.archive.or
 </section>
 
   
-![](http://media.wizards.com/images/magic/daily/td/td171_bland.jpg)  
+![](https://i.ormos.uk/2f/06/2f06dfd064d1f15ded7e25969691dc4d20f26e388763c0e4fc209ee320fc99bc.jpg)
 
 Richard Bland played a different white beatdown deck. [Mirran Crusader](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirran+Crusader) and [Hero of Bladehold](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Bladehold) he had... but no [Moorland Haunt](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moorland+Haunt)s. Instead, Bland harnessed the power of [Gavony Township](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gavony+Township) in a Green-White Token Town build packed with Pilgrims, Paradise, planeswalkers, and punching power.
 
@@ -437,11 +437,11 @@ Richard Bland played a different white beatdown deck. [Mirran Crusader](https://
 
 Bland's Green-White has tons of mana: 25 lands plus 4 [Birds of Paradise](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) plus 4 [Avacyn's Pilgrim](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%27s+Pilgrim). The accelerators can help him hit second-turn [Blade Splicer](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade+Splicer)s and [Mirran Crusader](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirran+Crusader)s, or ramp up to the expensive bomb portion of his deck (planeswalkers or [Geist-Honored Monk](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist-Honored+Monk)).
 
-![](http://media.wizards.com/images/magic/daily/td/td171_geistWithTokens.jpg)  
+![](https://i.ormos.uk/70/87/7087659ea5c463696ce755db66c661225c794307e3d981e1c4df68b5520a851a.jpg)
 
 A great many of Bland's cards produce tokens—the planeswalkers, obviously, and many of the creatures (Splicer, Monk, Hero)—but it is really studly that his *removal* does, too (hello, [Mortarpod](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortarpod)!). Interestingly, he chose not to play [Overrun](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun) even with all those token creatures, instead opting for the off-mana (free, really) [Gut Shot](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gut+Shot) as a Phyrexian two-of.
 
-![](http://media.wizards.com/images/magic/daily/td/td171_splickerWithTokens.jpg)  
+![](https://i.ormos.uk/a6/16/a6168ab86dfcfddc701582d5deda7529e0db10598e2582c188ae80b5c8d76a1d.jpg)
 
 Bland's acceleration and quality threats made it all the way to the finals before giving up the Worlds title to eventual winner Junya Iyanaga.
 
@@ -515,7 +515,7 @@ David Caplan played the [Volt Charge](https://web.archive.org/web/20111201000000
 
 **How Does Volt Charge Red Work?**
 
-![](http://media.wizards.com/images/magic/daily/td/td171_caplan.jpg)  
+![](https://i.ormos.uk/54/9f/549fef8192030d3889f8d8457d58113047edd37b361f9760347653343a001850.jpg)
 
 Now let's assume you are on the play and a savage miser. You cast [Stromkirk Noble](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stromkirk+Noble) and pass.
 
@@ -539,7 +539,7 @@ Now you [Volt Charge](https://web.archive.org/web/20111201000000/https://gathere
 
 I don't know who or what you [Volt Charge](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volt+Charge). Maybe you clear the blocker. Maybe you attack and wait for the disaster-to-be to go on the stack. But you [Volt Charge](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volt+Charge). *Before* rumbling completes, your [Stromkirk Noble](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stromkirk+Noble) is a 3/3 and your [Stormblood Berserker](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormblood+Berserker) is a whopping 4/4! Basically this card is a full-on blowout in Standard RDW, and even does exciting stuff when you *don't* have the Strom/Storm god-draw.
 
-![](http://media.wizards.com/images/magic/daily/td/td171_volt.jpg)
+![](https://i.ormos.uk/c5/98/c598197121a6e2056a109798c8905db74b35644b612af34c8acab6f37a23fdea.jpg)
 
 [Volt Charge](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volt+Charge) | Art by [Jana Schirmer amp; Johannes Voss](https://web.archive.org/web/20111201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Schirmer%22%5D+%5B%22Voss%22%5D)
 
@@ -621,7 +621,7 @@ Finally we have World Champion Junya Iyanaga:
 </section>
 
   
-![](http://media.wizards.com/images/magic/daily/td/td171_junya.jpg)  
+![](https://i.ormos.uk/4f/93/4f93d314e8c2658a9e6636ca1ffc27728d6c0c706206c031485b6df6a4eb00c6.jpg)
 
 If the first part of the World Championships—more than three days—cast Conley Woods in the character of *Character*, Iyanaga was spoiler, Dragonslayer, and ultimately big winner. Iyanaga was playing basically an anti–[Tempered Steel](https://web.archive.org/web/20111201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel) deck... just atrocious for the ChannelFireball.com crew, our storyline's anointed hero of this event.
 

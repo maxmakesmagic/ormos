@@ -109,7 +109,7 @@ First things first, you'll start with a table of either six or eight players, mo
 
 Ideally, you'll be seated at the table in a random order. Then you'll be handed your product, in this case three booster packs.
 
-![](http://media.wizards.com/2016/images/daily/PL20160405_Draft-Set.jpg)
+![](https://i.ormos.uk/10/d7/10d743183ba4f730ed33ce989d72b41fa77c28abd1bfdbd111d8f74208e96381.jpg)
 
 After everyone is settled in, you'll be instructed along with everyone else to open your first booster pack.
 
@@ -124,7 +124,7 @@ A few things to note about your typical booster pack:
 
 I'm using *Shadows over Innistrad* as the example for this article, because it's coming out at the time of writing and I'm excited about it.
 
-![](http://media.wizards.com/2016/images/daily/PL20160405_P1-P1.jpg)
+![](https://i.ormos.uk/de/c0/dec08b02609d9da92d390f71c49da74d62cab3aa57e82ed870b4c96b2e097c44.jpg)
 
 This, for many people, is the scary part. It can be pretty overwhelming to stare down fourteen cards, but fret not—it's not nearly as scary as it seems.
 
@@ -144,7 +144,7 @@ For your first few drafts, just take the card that looks the most interesting an
 
 I'm going to take the [Murderous Compulsion](https://web.archive.org/web/20160405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Compulsion), because it can kill a creature and I like killing creatures in Limited.
 
-![](http://media.wizards.com/2016/images/daily/PL20160405_P1-Pool.jpg)
+![](https://i.ormos.uk/69/ab/69ab10545153fa92ba42fa3de05a46978ffb9929a01ef48a1093c769f4188b52.jpg)
 
 So now we have a [Murderous Compulsion](https://web.archive.org/web/20160405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Compulsion) in our pool, and it's time to pass the rest of the pack to the player on our left.
 
@@ -154,29 +154,29 @@ We'll now have a pack of thirteen cards in our hand (remember, the player to our
 
 Here's our pack:
 
-![](http://media.wizards.com/2016/images/daily/PL20160405_P1-P2.jpg)
+![](https://i.ormos.uk/22/ca/22ca2523ec7ab31a77359484af9d07b7796df29393bf76d35ba8bfa9d3875bc4.jpg)
 
 Here, we'll take the [Thalia's Lieutenant](https://web.archive.org/web/20160405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%27s+Lieutenant), a cool-looking rare, and again pass the twelve remaining cards to the player on our left side.
 
 Now our card pool looks like this:
 
-![](http://media.wizards.com/2016/images/daily/PL20160405_P2-Pool.jpg)
+![](https://i.ormos.uk/e4/b9/e4b9c18caa52409478269769cc2e53e9d7dd83d44f60948e5c5e169e42da55f1.jpg)
 
 Once again, here comes the third pack from the player on our right side. We'll take one card from it and pass the rest to the left like we did before. Here's our pack:
 
-![](http://media.wizards.com/2016/images/daily/PL20160405_P1-P3.jpg)
+![](https://i.ormos.uk/2c/41/2c4195d3bf12503c0d2bb798c05e0fe441b819d4bbad3acad6c692c21a27c604.jpg)
 
 We'll grab a [Rancid Rats](https://web.archive.org/web/20160405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancid+Rats) for our card pool and pass the rest of the pack to the player on our left side again.
 
 Our card pool looks like this now:
 
-![](http://media.wizards.com/2016/images/daily/PL20160405_P3-Pool.jpg)
+![](https://i.ormos.uk/6f/5c/6f5c4e2c305c7b109bfbfd759f0156c30fc471c1917459eb1f67f391d28bb51f.jpg)
 
 And thus it continues, until there aren't any more cards left in the pack.
 
 Our card pool may look something like this after the first pack is done:
 
-![](http://media.wizards.com/2016/images/daily/PL20160405_Final-Pool.jpg)
+![](https://i.ormos.uk/0f/e1/0fe1ce221a44c646d7c9247561bb59d1f040c6a6ca34f657cb402bb3998e3d6d.jpg)
 
 After all of the cards are taken from the first packs, you'll get a little time to look over your picks, and then we'll move on to pack two!
 

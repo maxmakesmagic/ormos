@@ -71,7 +71,7 @@ How does it feel to cast [Rakdos's Return](https://web.archive.org/web/201305170
 
 Both veteran players of the Pro Tour, Juza and Nassif know the value in winning early rounds of a Pro Tour. Better tiebreakers come through victories on Day One, and each had set out to do that with aggressive decks.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r2_juza_nassif.jpg)  
+![](https://i.ormos.uk/73/c4/73c417797eab9ca9b88df65c218ecbed111173b1c7777c6b9e7ef165722ca49b.jpg)\
 *While Martin Juza's Boros deck had some aggressive creatures, Nassif's Rakdos deck packed a real punch with [Goblin Piker](https://web.archive.org/web/20130517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piker)s, auras, and some powerful removal.* 
 
  
@@ -86,7 +86,7 @@ Juza was tight on mana across all three games, but particularly in Game 1. "I co
 
 [Rakdos's Return](https://web.archive.org/web/20130517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos%27s+Return) for 4 damage and four cards when Nassif hit his sixth mana in as many turns left Juza without anything to hold onto. While Juza's notepad was covered with the powerful spells he saw from Nassif's deck, losing to two copies of [Bomber Corps](https://web.archive.org/web/20130517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomber+Corps), one with [Deviant Glee](https://web.archive.org/web/20130517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deviant+Glee), was a high price to pay for the knowledge.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r2_nassif.jpg)  
+![](https://i.ormos.uk/74/fb/74fbdef78e263fa1444fb0a81382cb91b368753a295b7e5491ddab47f466057b.jpg)\
 *Nassif closed out a first game off of a deadly [Rakdos's Return](https://web.archive.org/web/20130517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos%27s+Return) while his opponent was struggling to find lands.* 
 
  
@@ -95,7 +95,7 @@ The second game showed Juza's resilience. He wanted to curve out even after a mu
 
 He got his wish on six cards, leading [Boros Mastiff](https://web.archive.org/web/20130517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Mastiff) into [Pyrewild Shaman](https://web.archive.org/web/20130517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrewild+Shaman), then [Basilica Guards](https://web.archive.org/web/20130517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basilica+Guards). Nassif's [Bellows Lizard](https://web.archive.org/web/20130517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bellows+Lizard) and [Spike Jester](https://web.archive.org/web/20130517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spike+Jester) sat at home a turn before trading away favorably for Juza, who followed up with [Syndic of Tithes](https://web.archive.org/web/20130517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syndic+of+Tithes) and two copies of [Concordia Pegasus](https://web.archive.org/web/20130517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Concordia+Pegasus), plenty of extort getting paid for along the way. By the time Nassif hit a [Launch Party](https://web.archive.org/web/20130517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Launch+Party) to clear some of the incoming damage, he had run out of creatures to cast.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r2_juza.jpg)  
+![](https://i.ormos.uk/ac/25/ac25c1d8cca75c26717f74cef7a8eb744bf01023be2c78c9f957ba1377497be1.jpg)\
 *Juza may have been short on removal, but the quality of his creatures was high.* 
 
  

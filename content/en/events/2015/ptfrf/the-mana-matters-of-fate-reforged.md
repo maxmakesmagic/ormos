@@ -64,7 +64,7 @@ At both Grand Prix last weekend—San Jose and Mexico City—players continued t
 
 But some things have changed. "However, with *Fate Reforged*, it's slightly more likely you can end up in a two-color deck. There are no strong three-color cards in the set," he said. "If you end up in a straight two-color deck you don't need to put that much emphasis on the lands. If you pick up one it's nice for your mana, but unless you have double colored cards you don't *need* to pick them up. You can spend your middle picks on more powerful cards."
 
-![](http://media.wizards.com/2015/events/ptfrf/karsten_ptfrf.jpg)  
+![](https://i.ormos.uk/de/7b/de7bbb11f87b4300906d7cd6d8453398c8ce3c9f908dbd4eaebd7c43102b701c.jpg)\
 *Hall of Famer Frank Karsten, known for crunching the numbers, offers some insight on mana in a post-*Fate Reforged* Limited environment.* 
 
 "In general, if you are three colors then you should still pick up the lands early enough," he continued. "You never want to be in a situation where you drafted a nice three color deck but have to make do with a six-six-six manabase," referring to using six of three different basic lands. "That's the worst situation to be in. Strike a balance between picking the lands early, keeping yourself open, and picking the powerful cards. Also keep an eye on the number of playables. If after two packs I have eighteen playables in my two colors I'll emphasize lands because I don't want end up with way more cards than I can use, so I'd rather improve my mana considerably than my card selection slightly. If I have only fourteen I'll take the good cards and hope the lands come, or make do with a weaker mana-base."

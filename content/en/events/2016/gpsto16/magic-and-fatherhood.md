@@ -62,7 +62,7 @@ Ironically, he figured that more Magic could also be a solution. "As a full-time
 
 So, naturally, what had to give was the Magic part of Lybaert's life. "At least for the first few years," he said. "My son's seven months old now. This weekend, he's staying with Grandmommy and Granddaddy, while my wife and I took a little vacation."
 
-![](http://media.wizards.com/2016/events/gpsto16/STO_fathers1.jpg)  
+![](https://i.ormos.uk/35/30/3530a8c834a51c7f518bf2d14b5049c709dedc20ba1ea5507834a38572b90523.jpg)\
 *Marijn Lybaert rocking his baby son; not pictured: son*
 
 And it really was a vacation for him. Lybeart laughed about the fact that he got more sleep here than at home. "You don't have to wake up at six in the morning, you can actually sleep until 7:30!"
@@ -79,7 +79,7 @@ Nico Bohny, meanwhile, was skeptical about this idea of having more time when ch
 
 Nowadays, most of Bohny's Magic playing had moved online. "Magic Online is a great tool to stay connected to the game. Not so much to the community, though. I don't know what's going on in my local community. But I stay in touch with old Magic friends. We often do video chat sessions while drafting," said Bohny. "There's still time for a draft or two on the weekends or during the week after eight p.m. when the little one is asleep.
 
-![](http://media.wizards.com/2016/events/gpsto16/STO_fathers2.jpg)  
+![](https://i.ormos.uk/53/97/53979d2b099b8b9a509bfe1b58dab8755560b26a49883f31fe13262cf59a37a0.jpg)\
 *Nico Bohny, proud father*
 
 "But the opportunities for real-life Magic really are far and few between, a Grand Prix here or there, but only on rare occasions," said Bohny. "More just isn't possible. Although me being more busy at work is probably also a factor.

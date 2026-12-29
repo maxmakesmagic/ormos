@@ -60,7 +60,7 @@ Jackson started with an quick [Chief of the Edge](https://web.archive.org/web/20
 
 Jackson fired off a [Sandblast](https://web.archive.org/web/20150313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandblast) to kill a Mystic of the Hidden Way, but a flipped [Mistfire Weaver](https://web.archive.org/web/20150313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistfire+Weaver) saved the shifty monk from an early death. It wasn’t for long, through, as Jackson found a [Reach of Shadows](https://web.archive.org/web/20150313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reach+of+Shadows) the next turn and used it to finally slay the Mystic.
 
-![](http://media.wizards.com/2015/events/gpauc15/R7_Pic1.jpg)  
+![](https://i.ormos.uk/2a/19/2a19659bf057cfbae41ce18159749856dea88e09db93af0868109f72902364b9.jpg)\
 *Loy counts up his opponent’s life total.*
 
 Loy looked to be in trouble as Jackson cast an Arc Lighting after blockers to kill the Parapet and the Misfire Weaver, clearing Loy’s board. Loy top-decked a [Temur War Shaman](https://web.archive.org/web/20150313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+War+Shaman) and his new army regain control of the battlefield. Loy’s continual morphs and manifestations, and their ability to fight each of Jackson’s creatures, allowed him to eventually overcome Jackson and take the first game.
@@ -74,7 +74,7 @@ The two players started trading blows, Jackson in the air and Loy on the ground.
   
  Finally, Jackson drew a [Reach of Shadows](https://web.archive.org/web/20150313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reach+of+Shadows) in immediately used it to kill the Temur War Shaman. Loy, on 5, assessed the board, pulled the trigger on his Duneblast, leaving behind a solo Glacial Stalker, which he used to drop Jackson to 5 as well.
 
-![](http://media.wizards.com/2015/events/gpauc15/R7_Pic2.jpg)  
+![](https://i.ormos.uk/38/11/38110cfb7f78700eefd8220681ae60e7cbee806c6dfe3c9e2552132f4140ae51.jpg)\
 *Jackson considers his options.*
 
 Jackson cast a [Venerable Lammasu](https://web.archive.org/web/20150313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venerable+Lammasu) and passed the turn. Loy forced the big elemental into the red zone and Jackson declined to block. With no pump spell from Loy, Jackson fell to 1. Loy cast a morph and passed.

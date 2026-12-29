@@ -70,7 +70,7 @@ Another deck that didn't do too well was Esper Control. Lybaert commented on the
 
 One interesting highlight of the presentation was Lybaert pointing out that the many other decks added 6 % to their overall share when comparing their initial number to the decks that ended up 7 - 3 and better. That means that this is the time to innovate and try something new rather than sticking with the decks that have been proven time and again that they are a force to be reckoned with.
 
-![](http://media.wizards.com/2014/events/gputr14/02-white-blue.jpg)
+![](https://i.ormos.uk/50/22/502262c91cc0c780eca2fd81c8b16c5a6468ccc5874d771dda68ac8cf2c563d7.jpg)
 
 *Lybaert was a much bigger fan of Paulo Vito Damo da Rosa's take on the archetype.*
 

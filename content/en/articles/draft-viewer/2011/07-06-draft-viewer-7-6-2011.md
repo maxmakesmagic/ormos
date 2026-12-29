@@ -330,7 +330,7 @@ render_recovery:
 ---
 Welcome back to the Draft Viewer! Today we've got a *New Phyrexia / Mirrodin Besieged / Scars of Mirrodin* draft from the Top 8 of a Premier Event on [**Magic Online**](https://web.archive.org/web/20110806184535/http://www.wizards.com/Magic/Digital/MagicOnline.aspx?).
 
-[![](http://media.wizards.com/images/magic/daily/activity/da748_ss.jpg)](https://web.archive.org/web/20110706000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=2536819) 
+[![](https://i.ormos.uk/e6/63/e663618bdf69fa96d53b62c3f651f974d711ff75ec1437f93c04843071ae95c9.jpg)](https://web.archive.org/web/20110706000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=2536819)
 
 Wanna see the bracket? Click here!
 

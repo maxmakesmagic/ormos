@@ -433,10 +433,10 @@ For two decks focused on winning the game as quickly as possible without much in
 
 Nass settled for attacking with a pair of [Scrap Trawler](https://web.archive.org/web/20180416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrap+Trawler) and [Myr Retriever](https://web.archive.org/web/20180416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Retriever), actually threatening Mapson’s life total by knocking him to 10. But Mapson had a bomb ready on the next turn: [Ruric Thar, the Unbowed](https://web.archive.org/web/20180416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruric+Thar%2C+the+Unbowed).
 
-![](http://media.wizards.com/2018/events/gphar18/gphar18_thur.jpg)
+![](https://i.ormos.uk/77/84/7784734e74fe26bbacea097ea55b41c6d84e259ab342bdaa9852c3b88511ff0c.jpg)
 
 That was enough to hold off Nass from comboing, but an unfortunate quirk of the card is that Ruric Thar *must* attack each turn if able. That meant Mapson had no choice but to run it into a pair of waiting [Scrap Trawler](https://web.archive.org/web/20180416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrap+Trawler), creating a trade that gave Nass plenty of gas back into his hand. From there it was elementary, and not even the [Pact of Negation](https://web.archive.org/web/20180416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pact+of+Negation) was enough to stop Nass from closing it out with the combo. A few loops and Scrapyard Trawler later and Mapson extended his hand.
 
 Congrats to Matt Nass, the winner of Grand Prix Hartford!
 
-![](http://media.wizards.com/2018/events/gphar18/gphar18_winner.jpg)
+![](https://i.ormos.uk/2b/67/2b67e20df5068b62c46b9e4c36d441cd46700a5fbcbdbce07ddc66a4f3281510.jpg)

@@ -62,7 +62,7 @@ render_recovery: []
 ---
 Charge up your Lightning Bolt and hold onto your Counterspell, because today we're introducing Timeless, a new Constructed format where *all* cards on *Magic: The Gathering Arena* are playable. In this article I will explain why we are creating this format, what makes it unique, and our plans leading up to its release and beyond.
 
-![A sorceress adorned with cold rings, chains, and nails holds her hands around the magical mists that form an ephemeral dragon above a cauldron, with the text Introducing Timeless, New Play Format Available December 12th](https://media.wizards.com/2023/images/daily/glbo7ecicrik.png) 
+![A sorceress adorned with cold rings, chains, and nails holds her hands around the magical mists that form an ephemeral dragon above a cauldron, with the text Introducing Timeless, New Play Format Available December 12th](https://i.ormos.uk/ba/0a/ba0abec9f3e1af9b8ce078ead752c5bb4498d5ffd59b5542b2b1c27252927efe.png)
 
 # Why a New Format, and Why Now?
 
@@ -74,7 +74,7 @@ But what about Historic? The Historic format began as "the place to play with al
 
 # What Is Timeless?
 
-![Same sorceress image as above, but with the text Timeless, What Is It? and bullet points: Nonrotating, Constructed format with 60-card decks; Any card you can collect on MTG Arena; and Rebalanced digital cards & original tabletop printings](https://media.wizards.com/2023/images/daily/wanifrudosw0.png) 
+![Same sorceress image as above, but with the text Timeless, What Is It? and bullet points: Nonrotating, Constructed format with 60-card decks; Any card you can collect on MTG Arena; and Rebalanced digital cards & original tabletop printings](https://i.ormos.uk/fe/1a/fe1a08dd63409b53d5a1889b6280d0f3f04d6f5ac8ad463a3e270a8545433018.png)
 
 Timeless is a nonrotating, Constructed format played with 60-card decks where every card on *MTG Arena* is legal. This includes digital-only cards, the upcoming *Khans of Tarkir* set release, and any future set releases. Timeless will use the rebalanced versions of all digital-only cards, but the original tabletop printings of all non-digital cards. We hope Timeless will be filled with fast, fun, and exciting games as players will have access to the most powerful cards in *MTG Arena*.
 

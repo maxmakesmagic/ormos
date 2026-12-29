@@ -93,7 +93,7 @@ And he needs things to be hard in practice. He wants things to be child's play a
 
 "It's all about the win," he said with a deadly serious look in his eyes. "There is nothing else. All I care about is making it to the World Championship. I've never won a Grand Prix or a Pro Tour, so the win would certainly be nice, but my eyes are on the Championship. It's the top-level competition that drives me."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/un_chapin.jpg)
+![](https://i.ormos.uk/35/e6/35e6c4e3f662be96f83e23402c8354be257ac17b6ecea3373d7e8c9029b34cbc.jpg)
 
 *While Hall of Famer Patrick Chapin is happy about his undefeated Day One finish, his journey isn't complete yet. He has a slot at the World Championship on his mind, and he's hoping to earn one this weekend.*
 

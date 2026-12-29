@@ -72,7 +72,7 @@ Mondon meanwhile crafted a deck closer to true clan roots. Building an aggressiv
 
 Malka led the first game early with [Rakshasa Deathdealer](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakshasa+Deathdealer), backed up with removal like [Debilitating Injury](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Debilitating+Injury). Mondon spent a [Mardu Charm](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Charm) to deal with it before unleashing [Ankle Shanker](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ankle+Shanker) upon the world. Malka declined to block with [Kheru Bloodsucker](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kheru+Bloodsucker) and [Sultai Scavenger](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Scavenger), but used [Mardu Skullhunter](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Skullhunter) and Rakshasa's Secret to shred everything out of Mondon's hand. 
 
-![](http://media.wizards.com/2014/events/gporl14/Quarterfinals%20-%20Pierre.jpg)
+![](https://i.ormos.uk/50/e9/50e9821fd73fe701fbcdc4d44b9e2b159837b8ca15bfd6e6540e48e785ba2bc7.jpg)
 
   
 

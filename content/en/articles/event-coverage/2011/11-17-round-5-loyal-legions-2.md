@@ -77,7 +77,7 @@ Conley Woods
 
 Like a good breakfast starts the day, a strong start in Standard often leads to a strong performance at Worlds.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/r5_levy_vs_woods.jpg)
+![](https://i.ormos.uk/67/39/6739ae8fa98a856fd437bd708b31b3b610235de8336a6f929825e76e1ee444b0.jpg)
 
 *Raphael Levy and Conley Woods square off to see who can keep their Standard records spotless going into the sixth round.*
 

@@ -73,7 +73,7 @@ Both players brought explosive decks. For Sperling, it was [Experimental Frenzy]
 
 Loveman was on Humans, another staple deck in Modern and one that sent three pilots into the Top 8. Between the aggression of [Champion of the Parish](https://web.archive.org/web/20190428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+the+Parish) and Thalia's Lieutenant and the disruption of [Kitesail Freebooter](https://web.archive.org/web/20190428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitesail+Freebooter) and [Meddling Mage](https://web.archive.org/web/20190428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage), the archetype had the tools to take on any deck in the format, and that's exactly what Loveman did when he put together a perfect 8-0 run on Saturday to make the Top 8.
 
-![](http://media.wizards.com/2019/events/2019MC2/Finals-EL-vs-MS.jpg)
+![](https://i.ormos.uk/7c/14/7c14cdc394794e9d98a7bdb13cf0b94b032204d1a3b6d9bbc778d98c17b9519c.jpg)
 
 # The Games
 
@@ -107,4 +107,4 @@ Loveman untapped for what could be the deciding turn of the Mythic Championship,
 
 But Sperling wasn't out of tricks. With two Ravager and an Ornithoper in play – one he had almost chumped with earlier – he sacrificed one Ravager to the other but chose to move its three counters to the [Ornithopter](https://web.archive.org/web/20190428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter), taking down one [Mantis Rider](https://web.archive.org/web/20190428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) in combat. But [Reflector Mage](https://web.archive.org/web/20190428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage) followed and nipped the flyer out of the air, forcing Sperling to fall to 4 on the next attack. When his draw step failed to yield anything, Sperling extended his hand and congratulated Loveman on becoming the Mythic champion.
 
-![](http://media.wizards.com/2019/events/2019MC2/Eli-Loveman-MC2-Trophy-Portrait.jpg)
+![](https://i.ormos.uk/8c/36/8c36f96356b17bec55ac2c0fe913bbe66ca4f23029a3d2ddbe51176953fd4aa7.jpg)

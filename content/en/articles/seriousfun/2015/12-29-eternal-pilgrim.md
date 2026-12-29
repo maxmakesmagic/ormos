@@ -109,7 +109,7 @@ Ayli is a 2/3 with deathtouch for two mana: one white and one black. While it ca
 
 Ayli's strength is going to lie in her abilities. The first ability is useful. There are plenty of times when you'll want to be able to sacrifice your creatures. Between opponents using mass removal, surprises in combat, and theft of your creatures, there are plenty of situations where sacrificing your creatures for a benefit would be useful. Having to pay a mana to activate the ability can be annoying, but in most games, one mana shouldn't be too hard to find. In fact, the single-mana cost should be cheap enough to allow you to sacrifice multiple creatures in the same turn if need be.
 
-![](http://media.wizards.com/2015/ogw_239nCi30ks3/YmfqkQ0Qqc.jpg)
+![](https://i.ormos.uk/ab/e6/abe61eb5fcf6220aec263c8aa8b05a6de290c4c82afa523dc978df75367aeff0.jpg)
 
 Ayli, Eternal Pilgrim | Art by [Cynthia Sheppard](https://web.archive.org/web/20151229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Cynthia+Sheppard%22%5D)
 

@@ -99,7 +99,7 @@ You may enter Day 1 events as many times as you like, but winning multiple Day 2
 
 Everyone who enters will receive the Urabrask, Heretic Praetor card style:
 
-![Urabrask card style](https://media.wizards.com/2022/images/daily/8tc6gynr76m.png)
+![Urabrask card style](https://i.ormos.uk/44/05/440550be05731b55e3a0713bacf20a959f2dfabf3fa5726a2ec45651f07a2bfe.png)
 
 ## Event Details
 

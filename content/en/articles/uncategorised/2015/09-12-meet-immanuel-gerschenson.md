@@ -68,7 +68,7 @@ Gerschenson told me that he first started playing Magic around the time the Kami
 
 Gerschenson turned 18 in 2012 and decided to pursue his Magic career a little more seriously; in that same year, he attended his first ever Grand Prix in Madrid. He didn't explicitly confirm my suspicion, but I'm fairly certain that Spain is his favorite Magic country. After all, he won both of his trophies here!
 
-![](http://media.wizards.com/2015/events/gpmad15/GPMAD15_gerschenson.jpg)  
+![](https://i.ormos.uk/70/d7/70d7b83510565fbd17a0a144763e9601efe8b5dbaa41ae0b5bc53b431a9b843b.jpg)\
 *Immanuel Gerschenson*
 
 Despite putting in a lot of hours and doing well at local events ("countless PTQ Top 8 and finals appearances", as Gerschenson put it), success at the championship level eluded the Austrian up until Grand Prix Madrid 2014. Gerschenson admitted that he hadn't really changed his approach for this particular event, though. That meant he got together with the same group of regulars at his local shop and played lots of Magic to get a better understanding of the format.

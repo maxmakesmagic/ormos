@@ -60,7 +60,7 @@ archive_source:
   template: drupal
   sha256: 0a8e53dfe43474fb29fc67778080ea6d308ffda7643853596002d3338847ed8c
 ---
-![](https://media.wizards.com/2019/images/magic/arena/launch/event_details/mtga_pad_wec.jpg)
+![](https://i.ormos.uk/0a/1d/0a1dd4ee6da4f7530a2df7e41e4ef32133adc3e6e85216da1f796a8e41280ead.jpg)
 
 # **WIN EVERY CARD CHALLENGE** **– STANDARD**
 

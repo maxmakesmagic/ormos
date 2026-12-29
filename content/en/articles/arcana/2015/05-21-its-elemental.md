@@ -67,7 +67,7 @@ But those notions didn't spring fully formed from the minds of the artists, tale
 
 And, for the record, [Mirror Entity](https://web.archive.org/web/20150521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Entity) is totally an Elemental. And a Spirit. And whatever else you need it to be.
 
-![](http://media.wizards.com/2015/images/daily/cardart_HordeofNotions.jpg)
+![](https://i.ormos.uk/3a/6c/3a6c5ec02c18824407067ffa4470e9bb1784ec236491fb87cab8dcbca027b312.jpg)
 
 [Horde of Notions](https://web.archive.org/web/20150521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horde+of+Notions) | Art by [Adam Rex](https://web.archive.org/web/20150521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Adam+Rex%22%5D)
 
@@ -87,7 +87,7 @@ And, for the record, [Mirror Entity](https://web.archive.org/web/20150521000000/
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_Smokebraider.jpg)
+![](https://i.ormos.uk/d1/f7/d1f7325a5a476571bf4e52b46b77b16e192f1d4a869d82b025fa8f241ad5288f.jpg)
 
 [Smokebraider](https://web.archive.org/web/20150521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokebraider) | Art by [Anthony S. Waters](https://web.archive.org/web/20150521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Anthony%20S.%20Waters%22%5D)
 
@@ -105,7 +105,7 @@ And, for the record, [Mirror Entity](https://web.archive.org/web/20150521000000/
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_IncandescentSoulstoke.jpg)
+![](https://i.ormos.uk/b4/21/b4212f3eeb3692f19c486456a7ae76f9239a1bb82d15b6d6b96e3dd99b27c728.jpg)
 
 [Incandescent Soulstoke](https://web.archive.org/web/20150521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incandescent+Soulstoke) | Art by [Todd Lockwood](https://web.archive.org/web/20150521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Todd%20Lockwood%22%5D)
 
@@ -123,7 +123,7 @@ And, for the record, [Mirror Entity](https://web.archive.org/web/20150521000000/
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_MirrorEntity.jpg)
+![](https://i.ormos.uk/e3/8a/e38afc09120fef897eea7ab69ce402e398e40b96fb0118e9e167d44d9d64a0ff.jpg)
 
 [Mirror Entity](https://web.archive.org/web/20150521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Entity) | Art by [Zoltan Boros & Gabor Szikszai](https://web.archive.org/web/20150521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Zoltan+Boros+&+Gabor+Szikszai%22%5D)
 

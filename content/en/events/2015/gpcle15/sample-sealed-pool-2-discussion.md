@@ -189,43 +189,43 @@ The first thing we want to do when building a Sealed Deck is organize our cards.
 
 White:
 
-![](http://media.wizards.com/2015/events/gpcle15/clevelandwhite.jpg)
+![](https://i.ormos.uk/b6/99/b699fb4f30172f2a593a929fba9695b69e2f71a7f2cee2ce5fa045502c812dc7.jpg)
 
 White is by far our deepest color. We managed to open the two best white uncommons in Fate Reforged, [Elite Scaleguard](https://web.archive.org/web/20150314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elite+Scaleguard) and Valorous Stance, and two copies of the best white common, Sandsteppe Outcast. In Sealed Deck, [Valorous Stance](https://web.archive.org/web/20150314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valorous+Stance) essentially feels like a split card where both halves cost 1W and the modes are [Terminate](https://web.archive.org/web/20150314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate) or Negate. [Elite Scaleguard](https://web.archive.org/web/20150314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elite+Scaleguard) has the ability to win a game by itself when we get ahead early. High quality cards like [Feat of Resistance](https://web.archive.org/web/20150314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feat+of+Resistance) and [Seeker of the Way](https://web.archive.org/web/20150314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way) make it pretty clear that we'll be playing White, probably as our primary color.
 
 Blue:
 
-![](http://media.wizards.com/2015/events/gpcle15/clevelandblue.jpg)
+![](https://i.ormos.uk/82/8e/828e0f4cc04cb7649ee1fe70eee0173053dd8bedb3db12107f3adc5ff1b5793d.jpg)
 
 Our Blue is fairly unexciting. [Aven Surveyor](https://web.archive.org/web/20150314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Surveyor) and [Monastery Siege](https://web.archive.org/web/20150314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Siege) are both very powerful, but our other good playables require very specific decks. [Will of the Naga](https://web.archive.org/web/20150314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Will+of+the+Naga) is very strong if we're playing sixteen or more creatures, especially those with a lot of power, but the card requires two blue mana and it seems unreasonable to assume our mana base will be able to support that. Blue seems like it's unlikely to be a major player here, but that could change when we look at our gold cards.
 
 Black:
 
-![](http://media.wizards.com/2015/events/gpcle15/clevelandblack.jpg)
+![](https://i.ormos.uk/b7/39/b739a856e1a658317a2e321207a3df6b54075151ffdb187fd1780d8614dd122e.jpg)
 
 Our black is exactly what we're looking for when playing Sealed Deck. We have two copies of [Bitter Revelation](https://web.archive.org/web/20150314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitter+Revelation) to win long games, two copies of [Typhoid Rats](https://web.archive.org/web/20150314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Typhoid+Rats) to trade or hold off large monsters while developing our board, and a few other playables to round out the deck.
 
 Red:
 
-![](http://media.wizards.com/2015/events/gpcle15/clevelandred.jpg)
+![](https://i.ormos.uk/37/41/374146cf9e00f75d8e09072b1d51648fe3e9e8928162fb0a228989e5712fa259.jpg)
 
 Crater's Claws is one of the best cards in the format and its easy enough to splash that we'll basically be playing with it no matter what the rest of our deck ends up looking like. From there, there's not a lot here for the red deck. The inexpensive cards aren't of very high quality, [Bring Low](https://web.archive.org/web/20150314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bring+Low) is a lackluster removal spell, and [Arrow Storm](https://web.archive.org/web/20150314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrow+Storm) will likely be too difficult to cast.
 
 Green:
 
-![](http://media.wizards.com/2015/events/gpcle15/clevelandgreen.jpg)
+![](https://i.ormos.uk/31/d2/31d28cd3f25a9d83f4917f7ad9ae8e643620769cd828b5bc3d504195980d71b7.jpg)
 
 Our green lacks creatures, but we do have access to Sansteppe Mastodon, which is definitely a bomb in this format. We Also have Abzan Beastmaster, but it seems unlikely our deck will be able to consistently trigger it.
 
 Multicolor:
 
-![](http://media.wizards.com/2015/events/gpcle15/clevelandgold.jpg)
+![](https://i.ormos.uk/60/a0/60a01f85286e84ae4df24a66d7a32f104651a028171e3ca83c5f1c218dff0aa9.jpg)
 
 We have a lot of good Blue/Green cards here and we're lucky enough to have Ojutai, Soul of Winter, which performs very well in the Sealed format. Mardu Charm, Chief of the Scale, and [Mardu Roughrider](https://web.archive.org/web/20150314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Roughrider) pull us in the other direction.
 
 Lands and Artifacts:
 
-![](http://media.wizards.com/2015/events/gpcle15/clevelandmana.jpg)
+![](https://i.ormos.uk/5d/a9/5da9e0d06af7a89cb430ffb18eed48e02919704b7855151c130147b3497691c5.jpg)
 
 The first thing we'll notice when looking at our lands is that we don't have any lands that produce green mana. We know we want to be playing White, and we don't have deep enough green to commit to that as a main color. This means we'll likely have to abandon Green altogether and lose access to our Blue/Green and Sultai multicolored cards. Our blue is weak, but we have enough lands to easily splash [Ojutai, Soul of Winter](https://web.archive.org/web/20150314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ojutai%2C+Soul+of+Winter) to play on the top end.
 

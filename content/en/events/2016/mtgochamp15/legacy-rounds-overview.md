@@ -60,7 +60,7 @@ For Lantto, his performance in Legacy was close to mirroring his results in last
 
 "I think \[Lands\] is a great deck," Lantto said. "It's one of the best 5-6 decks in Legacy." Lantto went with Lands, after working a bit with resident Lands expert Daryl Ayers (one of last year's *Magic Online* Championship competitors). He felt that the deck would be advantaged in a field where he anticipated a lot of players to spend the least amount of time testing Legacy. 
 
-![](http://media.wizards.com/2016/events/mtgochamp15/legacy_lantto.jpg)  
+![](https://i.ormos.uk/63/5a/635ab55787b68f9fa1860ab8834d8558e17ea1effbb6e60a2d56c7404eb2773a.jpg)\
 *Magnus Lantto* 
 
 "I was thinking many players would go with something like Eldrazi, or something easier to play," Lantto said. "Lands has a very favorable matchup against decks like those." His fallback, should he play against troublesome combo decks like Ad Nauseam Tendrils (ANT), was to have a sideboard that could pick apart combo decks trying to go off early.
@@ -71,7 +71,7 @@ That is precisely what happened in their match, as Anghelescu first dropped a [G
 
 Anghelescu's familiarity with casting [Show and Tell](https://web.archive.org/web/20160513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell)s was strong, although his background was primarily in the [Sneak Attack](https://web.archive.org/web/20160513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack) variety, known as Sneak and Show. That familiarity was backed with, by far, the most experience in the format of this field, as Anghelescu has played well over 3,500 matches on *Magic Online* in the format. 
 
-![](http://media.wizards.com/2016/events/mtgochamp15/legacy_angelhescu.jpg)  
+![](https://i.ormos.uk/eb/6e/eb6e0ec0773aeea6bd0f943d0a57ca1dfb5d4658741af51fc5c71ad0ff42d7b7.jpg)\
 *Jonathan Anghelescu* 
 
 "I am less confident about Standard," Anghelescu said at lunch, looking forward to the rest of Day One. His experiences with Standard, where he fell off the tracks quickly in the format at Pro Tour *Shadows over Innistrad*, requiring him to re-think the format. Would he be able to overcome the next four rounds? 

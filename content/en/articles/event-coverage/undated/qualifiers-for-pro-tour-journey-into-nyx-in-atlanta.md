@@ -131,7 +131,7 @@ Entry fee varies from location to location. Check with local organizer for speci
 *   Top 8 playoff participants receive an exclusive Pro Tour Qualifier Top 8 playmat.
 *   Other prizes are determined by the organizer of each event. Contact the organizer for additional details.
 
-![](http://media.wizards.com/images/magic/promotional/PTQ_JOU_playmat.jpg) 
+![](https://i.ormos.uk/fc/d0/fcd0db31f81b649244969a779f4644f32a0a38423749d5ced8168d3eaba70fd4.jpg)
 
   
 

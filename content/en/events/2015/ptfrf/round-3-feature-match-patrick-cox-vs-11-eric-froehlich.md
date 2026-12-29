@@ -58,7 +58,7 @@ His opponent, Patrick Cox, is no slouch either. Cox earned his second Pro Tour T
 
 The players waited in the feature match area while the tournament at large got underway with the third round.
 
-![](http://media.wizards.com/2015/events/ptfrf/r3_cox_froehlich.jpg)  
+![](https://i.ormos.uk/3d/f8/3df8fba36655ee2147d9b9bd36f0125a57378d525ed4fae99b16dc840730356c.jpg)\
 *No slouches to the game, both Eric Froehlich and Patrick Cox squared off to enter the Modern rounds with an undefeated draft record.*
 
 Froehlich lamented. "This is the problem with starting 2-0 and getting a feature match. We might end up with a shorter lunch break.”
@@ -79,7 +79,7 @@ With no play on his turn, it looked like Froehlich had a big instant or an impre
 
 Here’s where the game swung massively in Froehlich’s favor. Froehlich unmorphed [Abzan Guide](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Guide) on Cox’s end step. On his turn he used [Hunt the Weak](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunt+the+Weak) to dispatch of Cox’s dragon and gain 6 life. Then he attacked with the [Abzan Guide](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Guide) and, when Cox went for the block, used [Become Immense](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Become+Immense) to take out [Summit Prowler](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summit+Prowler) and gain another 12 life.
 
-![](http://media.wizards.com/2015/events/ptfrf/r3_froehlich.jpg)  
+![](https://i.ormos.uk/72/b3/72b30485b2531f6e70ab80d69a5622646653cbd406d98ef13f21e4f02915b862.jpg)\
 *Froehlich found his opening.*
 
 From here, the superior board of Froehlich never faltered. With a 5/5 [Armament Corps](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armament+Corps) repeatedly attacking and a 6/6 [Abzan Guide](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Guide) playing defense it was only a matter of time before Cox was forced to move on to the second game.
@@ -90,7 +90,7 @@ Cox had a morph and [Gore Swine](https://web.archive.org/web/20150206000000/http
 
 Froehlich thought for a bit and, having seen little in the way of removal from Cox, deployed one of the most powerful rares in the format, [High Sentinels of Arashin](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Sentinels+of+Arashin).
 
-![](http://media.wizards.com/2015/events/ptfrf/r3_cox.jpg)  
+![](https://i.ormos.uk/35/52/355277f26d9747724d33454cd26b9887f68a2ddade10bd3d4a82d5d05b2ab6ba.jpg)\
 *Cox looks for an answer to one of the block's most dominating flying creatures.*
 
 With such a powerful rare on the other side of the table, Cox knew he had to turn the game into a race. [Elite Scaleguard](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elite+Scaleguard) came down, pumping [Gore Swine](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gore+Swine) and clearing the way for his team through Froehlich’s blocking force.

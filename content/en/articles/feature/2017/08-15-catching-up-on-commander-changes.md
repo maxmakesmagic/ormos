@@ -105,7 +105,7 @@ As you look back through the years, Commander's evolution is all about keeping t
 
 Outside of Commander refining its rules, *Magic* clarified an important one: colorless mana. Now, [Sol Ring](https://web.archive.org/web/20170815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring) gives you two colorless mana, like before, but colorless mana itself can now be spent on specific colorless costs.
 
-![](http://media.wizards.com/2015/images/daily/Colorless-symbol.png)
+![](https://i.ormos.uk/01/e9/01e9a877145e63405f7e4e92a23609b6ed585c3c4b7b1071836ef7dcc58d8e62.png)
 
 Colorless costs are hanging around on *Oath of the Gatewatch* cards like [Kozilek, the Great Distortion](https://web.archive.org/web/20170815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%2C+the+Great+Distortion), and I'd wager we'll see more of them in the future. By definition, "colorless" isn't a color you can choose—it isn't a color of mana, just a type. This new symbol was introduced to make more clear the distinction between colorless mana and generic mana requirements. [The *Oath of the Gatewatch* mechanics primer has a great breakdown](/en/articles/feature/2015/12-28-oath-of-the-gatewatch-mechanics) on what this new symbol means for the cards you might want to cast in Commander.
 

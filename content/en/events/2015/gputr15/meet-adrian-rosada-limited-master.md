@@ -56,7 +56,7 @@ When Adrian Rosada and his team took the title at Grand Prix Florence two weeks 
 
 "Actually, it was Iris Schwarz and Anna Tosenko, two other players from Berlin, who came up with the idea, but it was of course a joke. There might be some truth to it since we have a strong group of Limited players who get together and draft every week, but to call us to the Limited capital—I wouldn't say that," Rosada explained.
 
-![](http://media.wizards.com/2015/events/gputr15/Adrian-Rosada3.jpg)  
+![](https://i.ormos.uk/c2/f8/c2f8d941e6c13ad458b28e211b7148c30ec19aefa6ece8f488fbf83a860896c4.jpg)\
 *Adrian Rosada*
 
 Adrian Rosada might not be the paragon of *Magic* superstars these days. He has a full-time job as a doctor of internal medicine, has an infant at home, and basically only finds the time for *Magic* in the weekly drafts in Berlin. He is, however, a hell of a Limited player, and has played long enough to remember Kai Budde as a new figure on the German *Magic* scene. "When I studied to be a doctor, I spent a year in Düsseldorf and used to travel to Cologne for *Magic*. I still remember this up-and-coming team called Phoenix Foundation with those younger talented players," he said. Phoenix Foundation, of course, went on to win multiple Pro Tours.
@@ -73,7 +73,7 @@ Talking to Adrian Rosada, it sounded like he had had a foot all over Germany in 
 
 "Every time I come home from a tournament that I have done well at I joke with my girlfriend that I should quit my job to become a professional *Magic* player. But I don't think she's worried that I might follow through on this. Although," he added, "I think everyone who has played *Magic* has sometimes had the dream to do that, but I think some dreams are better off as dreams than actually living them."
 
-![](http://media.wizards.com/2015/events/gpflo15/GPFLO15_f_1.jpg)
+![](https://i.ormos.uk/f7/04/f704697918dff3613fac3d0830a4acbaf0234c993671f1b4ba6844213e40bc75.jpg)
 
 After playing *Magic* for so long, Rosada has seen both the game and player base change. And he said he liked where the game was going. "It seems to be constantly growing and getting better and better. Both the game itself and how tournaments are organized. This weekend they finally had seatings online, for example. I remember when I started playing in the mid-nineties that the game had more of a casual character. Now it's at a completely different level. With a lot of good players streaming, and there are so many good websites with strategy content."
 

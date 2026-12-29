@@ -67,7 +67,7 @@ But to do so he had to get through Hall of Famer and nineteenth-ranked Patrick C
 
 It wasn't quite the highest of stakes—those would come Sunday—but it was certainly the level just below that. The medium highest stakes, if you will.
 
-![](http://media.wizards.com/2014/events/2014WC/r14_chapin_mclaren.jpg)
+![](https://i.ormos.uk/06/08/0608934c43792720aa15fc740120421b08af0b2175ef74b54a8a331c7e0a276f.jpg)
 
  *For Chapin, a win meant pole position on the Sunday stage. For McLaren, a win meant an outside chance at Top 4 if things went his way.* 
 
@@ -95,7 +95,7 @@ Chapin made the first real advance in the game, getting McLaren to block [Siege 
 
 But then a certain "sick" card made an appearance, as McLaren managed to scry his lone [Duneblast](https://web.archive.org/web/20141203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duneblast) to the top of his library, resetting the board and leaving Chapin with no hand, no creatures and just the top of his deck for a friend... 
 
-![](http://media.wizards.com/2014/events/2014WC/r14_chapin.jpg)
+![](https://i.ormos.uk/72/c5/72c5ddc7c678a7288e0c6f72a1f1b0691da918e6e5a973f96d91a98a381e018d.jpg)
 
  *Tough but fair!* 
 
@@ -115,7 +115,7 @@ The difference in play was palpable right at the start, as the battlefield remai
 
 McLaren leapt onto the battlefield first with a [Siege Rhino](https://web.archive.org/web/20141203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino), but lost it immediately to [Abzan Charm](https://web.archive.org/web/20141203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm). A second Rhino tipped the life totals far in McLaren's direction—24 to 11—but it soon met an [Utter End](https://web.archive.org/web/20141203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Utter+End). 
 
-![](http://media.wizards.com/2014/events/2014WC/r14_mclaren.jpg)
+![](https://i.ormos.uk/31/4e/314e85553f68739f5c9ae584d607cf83f3d24a29e91286bb16b885fda2e615a5.jpg)
 
  *McLaren's haymaker-fueled Abzan deck turned up some powerful cards throughout the match.* 
 

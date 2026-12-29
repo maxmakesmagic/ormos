@@ -71,7 +71,7 @@ Greetings, laboratorians! Today we're kicking off Top 8 Week in honor of the upc
 
 The big 8 in this case is [Bosh, Iron Golem](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bosh%2C+Iron+Golem), and he sits right at the top of the Commander deck I put together this week. Bosh is a card I've wanted to build a deck around ever since the introduction of color identity allowed him to be a commander. With the release of *Commander* (2014 Edition), the Golem has several awesome new tools to work with.
 
-![](http://media.wizards.com/2014/images/daily/cardart_boshirongolem.jpg)
+![](https://i.ormos.uk/25/21/25214ae94178769949f99a752ea163409b70e1b13aca6f2b930c751c7c543ebf.png)
 
 [Bosh, Iron Golem](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bosh%2C+Iron+Golem) | Art by [Brom](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Brom%22%5D)
 

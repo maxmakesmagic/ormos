@@ -60,7 +60,7 @@ Two-time Pro Tour champion and Pro Tour Hall of Fame member, Brian Kibler believ
 
 "At the end of the first pack, all I'm looking to do is be settled in *a* color." Kibler said. Then he'll speculate picks from there, netting the best cards in the pack that aren't in his color. "Usually I'll end up with like six or seven cards in one color, like, a red card, a blue card, then a bunch of land." He laughed.
 
-![](http://media.wizards.com/2015/events/ptfrf/kibler_ptfrf.jpg)  
+![](https://i.ormos.uk/b7/fb/b7fb247fc797ceda1ec9eed803a6a7905d94b23e721bf6ae02051a07cb11c04b.jpg)\
 *Hall of Famer Brian Kibler's approach to the draft format is to stick to two colors, perhaps with a splash.*
 
 Catching up with him after the draft, Kibler said, "I stuck to it, and I think I've got a good deck." Plan executed.
@@ -87,7 +87,7 @@ Then there's Jelger.
 
 When I asked Pro Tour Hall of Fame member and four-time Pro Tour Top 8 competitor Jelger Wiegersma about drafting the first pack, his first response was to chuckle. "I just take all the rares and lands in all five colors."
 
-![](http://media.wizards.com/2015/events/ptfrf/wiegersma_ptfrf.jpg)  
+![](https://i.ormos.uk/66/21/6621e1ec5b2cba01efc447ac648cea9b8ac2edd483aa90d7ab7d774aa6dd1b5c.jpg)\
 *Hall of Famer Jelger Wiegersma's draft strategy is to have it all.*
 
 Going deeper than Kibler's "One Color + We'll See," Wiegersma's strategy seems to be "Take the Power; Figure it Out Later." That was his strategy the first day and it paid off in spades, going a straight 3-0. Maybe there's something to this idea. Players are bending their pick orders to accommodate many of the powerful cards in *Fate Reforged* anyway, and Wiegersma just takes that to its logical extreme.

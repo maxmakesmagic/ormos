@@ -84,7 +84,7 @@ In just a few moments, gone was the reclusive and obstinate kid who wasn't inter
 
 For both teen and adult, that day was a turning point. The child suddenly found himself with a reason to work toward the behavior goals that had been set for him. Accomplishing those goals was met with new decks or opportunities to play. It provided a tangible reward for meeting benchmarks and moving forward with his life. He worked hard to meet those goals and today has conquered many of the challenges he faced.
 
-![Blessed Alliance](http://media.wizards.com/2016/images/daily/cardart_EMN_Blessed-Alliance.jpg)
+![Blessed Alliance](https://i.ormos.uk/96/97/969745b865223c649ea239afc73c7ecf0b3a4647b007d1363e42e71c01030702.jpg)
 
 [Blessed Alliance](https://web.archive.org/web/20160725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blessed+Alliance) | Art by [Johann Bodin](https://web.archive.org/web/20160725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Johann+Bodin%22%5d)
 

@@ -62,7 +62,7 @@ I talked with each member in attendance—Owen, Lee, and Paul—to find out a li
 
 ***(3) Owen Turtenwald—Captain***
 
-***![](http://media.wizards.com/2016/events/gpdfw16/gpdfw16_Owen-Turtenwald.jpg)***
+***![](https://i.ormos.uk/1b/38/1b3850709f07ce45f35ccc72d60a26233b4d658c5cb53a6f4eb5c5dc83aa59c9.jpg)***
 
 Obviously the biggest name on the team is two-time Player of the Year, Owen Turtenwald. All the players are so glad to have him, and have been looking to him to ready themselves.
 
@@ -76,7 +76,7 @@ Once he said this, both Marino and Yeem nodded thoroughly. The spirit of the Cup
 
 ***Lee Marino***
 
-***![](http://media.wizards.com/2016/events/gpdfw16/gpdfw16_Lee-Marino.jpg)***
+***![](https://i.ormos.uk/0d/57/0d5792fba8a50de756dc619849c5167b6efcf58c0f553e8d2ea333f152fffdab.jpg)***
 
 The country pride aspect of the World *Magic* Cup was also big for Denver's Lee Marino. “I've been getting messages from people at my local store, and all around the country, saying ‘Do us proud!' Man, is that what's it's like?” He laughed. The fate of the country's *Magic* resting on his shoulders is what hit Marino the most.
 
@@ -96,7 +96,7 @@ Rotterdam will be all about teamwork, in every aspect.
 
 ***Paul Yeem***
 
-***![](http://media.wizards.com/2016/events/gpdfw16/Paul-Yeem.jpg)***
+***![](https://i.ormos.uk/79/47/7947aab4efa7597c2574d5b9e1ba5779def706b7bd6fff8031424f175f75b27e.jpg)***
 
 Northern California's Paul Yeem was the quietest of the group. Though he's an extremely skilled player on Team East-West Bowl, maybe part of the reason for his muteness was from the odd way he made it to the team.
 
@@ -114,4 +114,4 @@ Seeing these three standing together, it was clear they didn't know how well the
 
 After this weekend, they'll take a last look at the Modern field, and set to work. Kevin Jones, the last piece of the puzzle, will soon be joining them and after that, it's off to the races for Team USA.
 
-![](http://media.wizards.com/2016/events/gpdfw16/gpdfw16_Team-USA-Marino,-%283%29-Turtenwald,-and-Yeem-%5Bmissing-Kevin-Jones%5D.jpg)
+![](https://i.ormos.uk/e4/8e/e48e627c55b21be9b0d2eac7a8b8d8e7d7e8137dec993f28740755c7ac15af74.jpg)

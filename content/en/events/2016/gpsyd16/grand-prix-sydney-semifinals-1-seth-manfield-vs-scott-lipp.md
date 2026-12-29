@@ -76,7 +76,7 @@ The next turn Lipp uncrossed his arms, then combat-tricked his way to the last f
 
 That was exactly how Lipp drew it up. He shuffled up for the next game hoping to replicate that success.
 
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd16_semifinals_manfield.jpg)
+![](https://i.ormos.uk/27/5d/275d73f52c243635386bfe8f975d053fc0bc0cf72d809b26875695b7181d9929.jpg)
 
 In the second meeting Manfield cast a second-turn [Wharf Infiltrator](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wharf+Infiltrator) and earned an audible grunt from Lipp. The Infiltrator is difficult to block, and can build an army quicky and painlessly. Well, painlessly for Manfield, of course. This was already a giant kink in Lipp's plan.
 
@@ -106,7 +106,7 @@ Lipp was fighting well, but in one spectral swoop Manfield wrenched things back 
 
 It all came down to the third game. Would Lipp get his semifinals revenge? Or would Manfield's reign of terror continue in the Finals?
 
-![](http://media.wizards.com/2016/events/gpsyd16/gpsyd16_semifinals_lipp.jpg)
+![](https://i.ormos.uk/9e/07/9e07bd5d4ed90a7d56f0a6f99a6ec5fbcdb74b74b22cc22821afdc8c8a6de374.jpg)
 
 In the rubber game, Lipp started with [Noose Constrictor](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noose+Constrictor) into [Militant Inquisitor](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Militant+Inquisitor). Manfield had kept his original seven cards, but had to consider it for a while. As he was taking damage from the creatures while revealing only Plains in play, it became clear what he had been pondering about his hand. He was missing his second color.
 

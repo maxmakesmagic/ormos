@@ -87,7 +87,7 @@ render_recovery: []
 ---
 The Neon Arcade is the hottest spot for the best players in the city. Are you a whiz at pinball? A fighting-game master? A hero of jukebox dance-offs? No matter your play style, this is where you can turn that skill into ultimate gaming glory. So, drop in your coin, rack up all the points you can, and shoot for the stars!
 
-![A Kamigawa cityscape with buildings trimmed in neon lights](https://media.wizards.com/2022/images/daily/neon_arcade.jpg)
+![A Kamigawa cityscape with buildings trimmed in neon lights](https://i.ormos.uk/13/c9/13c9958c30de39100f0b7681a4af718cb661c516df5e2baf5e6767f84669abb1.jpg)
 
 # Neon Arcade Event Details
 
@@ -113,7 +113,7 @@ Whenever you cast a spell, if its mana value is greater than the number of charg
 
 Example of soft glow card style:
 
-![Neon blue soft glow treatment on the Tezzeret, Betrayer of Flesh card](https://media.wizards.com/2022/images/daily/zhp7y2qfsp6u_1.png)
+![Neon blue soft glow treatment on the Tezzeret, Betrayer of Flesh card](https://i.ormos.uk/d5/4b/d54b28c4ff68c45c2ec87ff2d5317820b46a6a7229bad5fb2e53033de0209833.png)
 
 # Soft Glow Card Style Rewards
 

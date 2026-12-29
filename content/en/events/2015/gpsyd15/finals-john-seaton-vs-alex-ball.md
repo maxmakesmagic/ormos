@@ -60,7 +60,7 @@ Seaton's Blue-Black ingest deck would look to grind the top off of Ball's librar
 
 However, Ball's early game was less aggressive than it could have been, and Seaton looked like he was going to dig out of his mulligans with an [Ugin's Insight](https://web.archive.org/web/20151011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%27s+Insight) for 4. Both players developed their boards – Seaton attacking in the air with small fliers while Ball shot back with a pair of [Nettle Drone](https://web.archive.org/web/20151011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettle+Drone)s and a [Tunneling Geopede](https://web.archive.org/web/20151011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tunneling+Geopede).
 
-![](http://media.wizards.com/2015/events/gpsyd15/GPSydney_Finals_Ball.jpg)  
+![](https://i.ormos.uk/98/f6/98f6d84600cb8a80cd1393d5404696bd0000375f3b0b7dc23b066c6afa96e7b3.jpg)\
 *Alex Ball sends in his team.* 
 
 Seaton eventually dealt with the Drones, and looked like would manage to outrace Ball's landfall triggers on a paltry 2 life. With his back against the wall, Ball drew and pointed a [Rolling Thunder](https://web.archive.org/web/20151011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rolling+Thunder) at Seaton's face to steal Game 1.
@@ -83,7 +83,7 @@ Both players wished each other good luck before the final game, and laid out the
 
 Ball again looked like he might stall on land, but found enough to summon a [Kor Bladewhirl](https://web.archive.org/web/20151011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Bladewhirl) and a pair of [Nettle Drone](https://web.archive.org/web/20151011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettle+Drone)s. Sensing weakness, Seaton summoned and attacked with a [Cryptic Cruiser](https://web.archive.org/web/20151011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Cruiser), and followed it up with a [Kalastria Nightwatch](https://web.archive.org/web/20151011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalastria+Nightwatch), triggering a [Kalastria Healer](https://web.archive.org/web/20151011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalastria+Healer) he already had in play.
 
-![](http://media.wizards.com/2015/events/gpsyd15/GPSydney_Finals_Seaton.jpg)  
+![](https://i.ormos.uk/de/16/de1615f66b7e9737b39052966f35372f7d6be91792deecddaef449be4adc737a.jpg)\
 *John Seaton goes for the kill.* 
 
 Seaton played an Ugin's [Insight](https://web.archive.org/web/20151011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insight) for 5, and on the following turn, tried to go over the top by summoning a [Nirkana Assassin](https://web.archive.org/web/20151011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nirkana+Assassin).

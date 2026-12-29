@@ -70,7 +70,7 @@ render_recovery: []
 ---
 *The Brothers' War* arrives in *MTG Arena* on November 15, and you'll have a little over a week to [review the card image gallery](/en/articles/card-image-gallery/2022/09-29-the-brothers-war-card-image-gallery), learn the cards, and practice your Sealed and Draft skills in preparation for the Arena Open: *The Brothers' War* Mixed Limited happening November 26–27!
 
-![Arena Open: The Brothers' War Mixed Limited November 26–27](https://media.wizards.com/2022/images/daily/zjwpmk5c5v5.jpg)
+![Arena Open: The Brothers' War Mixed Limited November 26–27](https://i.ormos.uk/b4/cd/b4cd4c0f0317fc66d340ffe30533a8c9efe1cc21b2125200bccd9d74b2709835.jpg)
 
 Day 2 of this Arena Open is a little different from previous Limited Arena Opens, and you'll find these [details below](#structure) and in the [State of the Game – *The Brothers' War* article](/en/articles/mtg-arena/2022/11-09-mtg-arena-state-of-the-game-the-brothers-war).
 
@@ -93,7 +93,7 @@ You may enter Day 1 events as many times as you like, but multiple Day 2 invitat
 
 Everyone who enters will receive *The Brothers' War* card sleeve:
 
-![The Brothers' War card sleeve in MTG Arena](https://media.wizards.com/2022/images/daily/wjan3wewk8z.png)
+![The Brothers' War card sleeve in MTG Arena](https://i.ormos.uk/92/65/92653e46e17af9bb971965c6552e89951e202d5c367a2ef104477c0d0f30e765.png)
 
 ### Day 1 Event Details
 

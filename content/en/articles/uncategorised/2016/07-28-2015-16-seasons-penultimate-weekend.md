@@ -129,7 +129,7 @@ We will be closely following the race for Grand Prix Master this weekend, so tun
 
 **Constructed Master and Draft Master**: See above. I hear Rich Hagon might have a word or a thousand on this and the At Large races (and more) for you to look forward to next week. You should check back then.
 
-![Deploy the Gatewatch](http://media.wizards.com/2016/images/daily/cardart_EMN_Call-the-Gatewatch.jpg)
+![Deploy the Gatewatch](https://i.ormos.uk/0c/fb/0cfba8152af7315b3a8e0e55d53f8e8ce89ed3815d5ace98aedb185003f108a4.jpg)
 
 [Deploy the Gatewatch](https://web.archive.org/web/20160728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deploy+the+Gatewatch) | Art by [Wesley Burt](https://web.archive.org/web/20160728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bWesley%5d+%5bBurt%5d)
 

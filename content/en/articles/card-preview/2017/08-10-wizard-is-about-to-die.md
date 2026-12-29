@@ -86,7 +86,7 @@ First and foremost for me when I look at this card is trying to figure out how t
 
 There are no shortage of clone effects to play with this card, from [Clone](https://web.archive.org/web/20170810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone) to [Vizier of Many Faces](https://web.archive.org/web/20170810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vizier+of+Many+Faces). Vizier is sweet because it represents two copies thanks to embalm. [Phantasmal Image](https://web.archive.org/web/20170810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmal+Image) is a great and easy-to-kill clone, but if you really want to Lich it up, you should be looking at Sultai and the always reliable [Progenitor Mimic](https://web.archive.org/web/20170810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Progenitor+Mimic) for a slow and steady stream of Liches during each of your upkeep steps. Taking additional upkeeps with [Paradox Haze](https://web.archive.org/web/20170810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paradox+Haze) is strongly encourage anytime you play with the Mimic.
 
-![Art by Toma Feizo Gas](http://media.wizards.com/2017/images/daily/c4rd4r7_I6aMvqDgLC.jpg)
+![Art by Toma Feizo Gas](https://i.ormos.uk/ad/2a/ad2a8e8837424330a64569211123328211718a13e70fb73a78833b0bd677a179.jpg)
 
 Art by Toma Feizo Gas
 

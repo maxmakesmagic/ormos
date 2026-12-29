@@ -67,7 +67,7 @@ Seriously, the lands in *Commander (2016 Edition)* are home runs. With three ver
 
 Personally, I'm a fan of Rebecca Guay, but my individual favorite is the Kev Walker Plains, which manages to be haunting and serene at the same time.
 
-![Plains](http://media.wizards.com/2016/images/daily/V9pr1xWOgp_KW_Plains.jpg)
+![Plains](https://i.ormos.uk/64/03/640390a28ac419f13ba1cfe44a3687b860cdcbe94d5d0786eb0111e77269db98.jpg)
 
 [Plains](https://web.archive.org/web/20161025000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) | Art by [Kev Walker](https://web.archive.org/web/20161025000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kev+Walker%22%5d)
 

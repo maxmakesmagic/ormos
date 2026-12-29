@@ -85,7 +85,7 @@ Hunting down inspiration isn't always easy. Ideas have great camouflage in their
 
 Many people try to find inspiration by sitting in one place, waiting for something to jump out at them. While this might work eventually, there are far more efficient ways of hunting your prey. One method I'm rather fond of is finding breeding grounds for new ideas. These areas are loaded with the mental food necessary for an idea to grow, and digging around will almost always yield results.
 
-![](http://media.wizards.com/images/magic/daily/ftl/2014/ftl-_wk06_286_cardart_inspiration.jpg)
+![](https://i.ormos.uk/35/31/35316ec1ed574648e3550ffc88b9db889baa84dec29be5f8a86d4a260e128bc0.jpg)
 
 [Inspiration](https://web.archive.org/web/20140212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inspiration) | Art by [Izzy](https://web.archive.org/web/20140212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Izzy%22%5D)
 

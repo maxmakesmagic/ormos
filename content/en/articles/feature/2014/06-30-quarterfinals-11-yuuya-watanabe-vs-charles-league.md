@@ -71,7 +71,7 @@ World travelers and top pros lose all the time, after all. The standings outside
 
 Watanabe's early [Brain Maggot](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Maggot) took League's [Fleetfeather Cockatrice](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleetfeather+Cockatrice) from hand, and Watanabe assembled a controlling board position behind [Shipwreck Singer](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shipwreck+Singer). [Triton Tactics](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triton+Tactics) from League helped slow the steady march of Watanabe's [Marshmist Titan](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marshmist+Titan) and a flying friend, but there weren't enough creatures with enough toughness on League's side to hold out forever.
 
-![](http://media.wizards.com/2014/events/gpdc14/q_league.jpg)
+![](https://i.ormos.uk/be/88/be8896596ceebd8bbfc73d044b7722415715983c57f23b75efea4f22bf5f938e.jpg)
 
 *Charles League was whittled down from a persistent [Shipwreck Singer](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shipwreck+Singer) and Marsh Titan.* 
 

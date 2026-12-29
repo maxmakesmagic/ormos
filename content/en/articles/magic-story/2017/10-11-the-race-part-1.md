@@ -74,7 +74,7 @@ render_recovery: []
 
 * * *
 
-![Adanto, the First Fort](https://media.wizards.com/2017/images/daily/cardart_XLN_Adanto-the-First-Fort.jpg)
+![Adanto, the First Fort](https://i.ormos.uk/69/5a/695af8bd80d2a70cb61611b16fffaff7f3ce8a11354046e9122a8cf8bc10512f.jpg)
 
 [Adanto, the First Fort](https://web.archive.org/web/20171011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adanto%2C+the+First+Fort) | Art by [Svetlin Velinov](https://web.archive.org/web/20171011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Svetlin+Velinov%22%5d)
 
@@ -120,7 +120,7 @@ The man yelled in surprise, and Mavren Fein bit madly at the metal covering betw
 
 The priest wrestled Mavren Fein to his feet and began to walk him toward the prison cells.
 
-![Inspiring Cleric](https://media.wizards.com/2017/images/daily/cardart_XLN_Inspiring-Cleric.jpg)
+![Inspiring Cleric](https://i.ormos.uk/5a/d4/5ad472b09a85367676332a38199314479119229ede6e5a12623567a2ac469cd8.jpg)
 
 [Inspiring Cleric](https://web.archive.org/web/20171011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inspiring+Cleric) | Art by [Randy Gallegos](https://web.archive.org/web/20171011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Randy+Gallegos%22%5d)
 
@@ -192,7 +192,7 @@ Mavren Fein smiled gently. "A change of clothes. A staff. I have no need for a c
 
 # VONA
 
-![Vona, Butcher of Magan](https://media.wizards.com/2017/images/daily/cardart_XLN_Vona-Butcher-of-Magan.jpg)
+![Vona, Butcher of Magan](https://i.ormos.uk/01/3b/013b189beaf6b2bffc7c9445b56ccd7ab9b8b5960ac6f507659920c3c0408c25.jpg)
 
 [Vona, Butcher of Magan](https://web.archive.org/web/20171011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vona%2C+Butcher+of+Magan) | Art by [Volkan Baga](https://web.archive.org/web/20171011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Volkan+Baga%22%5d)
 
@@ -210,7 +210,7 @@ As soon as Queen Miralda had announced she was assembling a fleet to voyage in s
 
 It only worked if she told no one else how little she cared for the rules that bound her. The secret kept it exciting.
 
-![Dusk Legion Dreadnought](https://media.wizards.com/2017/images/daily/cardart_XLN_Dusk-Legion-Dreadnought.jpg)
+![Dusk Legion Dreadnought](https://i.ormos.uk/4c/e2/4ce220a5683579f5e89bebcda850b3f3376a6017eb9720c9969d0950ec991a43.jpg)
 
 [Dusk Legion Dreadnought](https://web.archive.org/web/20171011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dusk+Legion+Dreadnought) | Art by [Titus Lunter](https://web.archive.org/web/20171011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Titus+Lunter%22%5d)
 
@@ -238,7 +238,7 @@ Vona saw the white line where the beach met an outcropping of rocks. Her eyes we
 
 She fell overboard and tumbled through the waves, body loose as a rag doll in the violent push and pull of the sea, and eventually she pulled herself to the surface.
 
-![Settle the Wreckage](https://media.wizards.com/2017/images/daily/cardart_XLN_Settle-the-Wreckage.jpg)
+![Settle the Wreckage](https://i.ormos.uk/e5/21/e5218d0a878e5a115ff4039941e56dbec097340891e8a7bc12fd4a89e6614a0d.jpg)
 
 [Settle the Wreckage](https://web.archive.org/web/20171011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Settle+the+Wreckage) | Art by [Dimitar](https://web.archive.org/web/20171011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Dimitar%22%5d)
 
@@ -284,7 +284,7 @@ She wasn't the patient type. She knew her crew would follow suit when they could
 
 Besides, she did not need them for the task ahead. She was the Butcher of Magan, and the Immortal Sun was hers for the taking.
 
-![Paladin of the Bloodstained](https://media.wizards.com/2017/images/daily/cardart_XLN_paladin-of-the-Bloodstained.jpg)
+![Paladin of the Bloodstained](https://i.ormos.uk/f5/50/f55014cc2e9d9cdcb70a31e6ede18bd44f06555155dda497da7ab5d9e26f1c56.jpg)
 
 [Paladin of the Bloodstained](https://web.archive.org/web/20171011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paladin+of+the+Bloodstained) | Art by [Bastien L. Deharme](https://web.archive.org/web/20171011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Bastien+L.+Deharme%22%5d)
 
@@ -392,7 +392,7 @@ Vraska was busying herself trying to capture the dwindling breeze in her sails. 
 
 The canopy began to close over them.
 
-![Forest](https://media.wizards.com/2017/images/daily/cardart_XLN_Forest01.jpg)
+![Forest](https://i.ormos.uk/6e/ad/6eade4d1ceac5554233817c6088f2b836054d5a7b7c812c6878e19f41620ef16.jpg)
 
 [Forest](https://web.archive.org/web/20171011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=435440) | Art by [Min Yum](https://web.archive.org/web/20171011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Min+Yum%22%5d)
 
@@ -478,7 +478,7 @@ Thick mangroves gave way to plush sand, and Huatli felt her mount sink slightly 
 
 This is where she would find her guide to lead her to the Golden City.
 
-![Huatli, Dinosaur Knight](https://media.wizards.com/2017/images/daily/cardart_XLNPW_Huatly-Dinosaur-Knight.jpg)
+![Huatli, Dinosaur Knight](https://i.ormos.uk/e7/65/e765902b7db2726b97eb11800afda763e57c1f291baaba420fbeb13e7239cd86.jpg)
 
 [Huatli, Dinosaur Knight](https://web.archive.org/web/20171011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huatli%2C+Dinosaur+Knight) | Art by [Anna Steinbauer](https://web.archive.org/web/20171011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Anna+Steinbauer%22%5d)
 
@@ -510,7 +510,7 @@ On the beach behind them, they heard a man's scream. Huatli didn't turn to watch
 
 There, lying on the rock overlooking the vast, unending ocean, was an unconscious female merfolk.
 
-![Tishana, Voice of Thunder](https://media.wizards.com/2017/images/daily/cardart_XLN_Tishana-Voice-of-Thunder.jpg)
+![Tishana, Voice of Thunder](https://i.ormos.uk/21/e1/21e1d8c6a1304d5206b4612e5840532b23574b4e1d20d85d8974ff15f6d44603.jpg)
 
 [Tishana, Voice of Thunder](https://web.archive.org/web/20171011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tishana%2C+Voice+of+Thunder) | Art by [Anna Steinbauer](https://web.archive.org/web/20171011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Anna+Steinbauer%22%5d)
 
@@ -610,7 +610,7 @@ Tishana looked at the hand as if it were made of insects. "I will travel indepen
 
 The merfolk lifted a small jade item from a bag at her side and set it on the ground.
 
-![Sentinel Totem](https://media.wizards.com/2017/images/daily/cardart_XLN_Sentinal-Totem.jpg)
+![Sentinel Totem](https://i.ormos.uk/b3/1f/b31f2aae42f3c61ec9c11af95c8b255fa46d4c2398d84218a44971e41b3155ea.jpg)
 
 [Sentinel Totem](https://web.archive.org/web/20171011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sentinel+Totem) | Art by [Anthony Palumbo](https://web.archive.org/web/20171011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Anthony+Palumbo%22%5d)
 
@@ -618,7 +618,7 @@ She lifted a hand, and the jade lit from within, a firefly glow encased in mottl
 
 The rock and vines that lined the outcropping of rock they stood on began to vibrate, moving toward the jade totem as iron to a magnet. The rock and wood curved and expanded, picking up the totem as it did so, and began to form the shape of an elemental. Within moments, where once was a beautiful carving was now a fierce elemental that stood as tall as Huatli's clawfoot.
 
-![Wildgrowth Walker](https://media.wizards.com/2017/images/daily/cardart_XLN_Wildgrowth-Walker.jpg)
+![Wildgrowth Walker](https://i.ormos.uk/45/d9/45d990a6c2671842d2f953f557279b1baaaf1ce88a129e72c7b09833982b990a.jpg)
 
 [Wildgrowth Walker](https://web.archive.org/web/20171011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildgrowth+Walker) | Art by [Ryan Alexander Lee](https://web.archive.org/web/20171011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Ryan+Alexander+Lee%22%5d)
 

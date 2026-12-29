@@ -62,7 +62,7 @@ As for his drafting strategy: He had been favoring controlling decks with high-t
 
 Ichikawa’s draft started with an [Archers' Parapet](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archers%27+Parapet) from a relatively weak booster, and he shortly combined it with [Kin-Tree Invocation](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kin-Tree+Invocation). He then moved into Sultai, although [Scoured Barrens](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scoured+Barrens) still gave him an outside shot at Abzan if he wanted.
 
-![](http://media.wizards.com/2015/events/gpshi15/Ichikawa-started-off.jpg)  
+![](https://i.ormos.uk/8e/3e/8e3ed0133d53a49a402c0450f44f3329fdfc1d23eb49f92911510bdba64281b1.jpg)\
 *Ichikawa started off the draft with an [Archers' Parapet](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archers%27+Parapet).*
 
 At the end of the first booster, I peeked at the drafters to Ichikawa’s right. His direct right neighbor was drafting Mardu, and the person to that player’s right was on Temur. So Sultai would be open, at least in the third booster. But would it also be open in the second booster? Let’s take a look!
@@ -73,7 +73,7 @@ At the end of the first booster, I peeked at the drafters to Ichikawa’s right.
 
 After receiving a third-pick [Sultai Charm](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Charm) and a fourth-pick [Abomination of Gudul](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abomination+of+Gudul), Ichikawa was locked into Sultai. Now, most Sultai decks are controlling in nature, based around the synergy of delve cards like [Sultai Scavenger](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Scavenger) and graveyard-fueling cards like [Scout the Borders](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scout+the+Borders), but Ichikawa decided to take his draft in a different direction: his deck was starting to look like Sultai aggro. With combat tricks like [Become Immense](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Become+Immense) and tempo spells like [Singing Bell Strike](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Singing+Bell+Strike), he would be able to push his advantage if he could get on board early.
 
-![](http://media.wizards.com/2015/events/gpshi15/Ichikawa-making-his-picks.jpg)  
+![](https://i.ormos.uk/c5/13/c513fdb4e831bb7f2efda7c4ed9d25887cad2704e06ef0ce909cbedc5f2f11d5.jpg)\
 *Ichikawa making his picks.*
 
 However, at the end of the second pack, he didn’t quite have the creature count necessary to take advantage of his combat tricks and tempo spells yet. So, filling out his creature base was bound to be on his mind for the last pack.
@@ -84,7 +84,7 @@ However, at the end of the second pack, he didn’t quite have the creature coun
 
 With the third pack, Ichikawa rounded out his creature count and curve. His mana base looked good as well, with two copies of [Opulent Palace](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opulent+Palace) that would give him access to all of his colors. Now it was on to the deck construction table.
 
-![](http://media.wizards.com/2015/events/gpshi15/Ichikawa-building-his-deck.jpg)  
+![](https://i.ormos.uk/eb/ef/ebefcc627cb40f2dc6f3a312788b5b6ec58949b078875817af0625f7550d8eb2.jpg)\
 *Ichikawa building his deck.*
 
 You will be able to find Ichikawa’s final list in the Top 8 decklists. When asked what he thought of his deck, Ichikawa replied with a non-committal “so-so”. As it turned out, he managed to quickly win his quarterfinals 2-0, but then fell to Akito Shinoda in the semifinals.

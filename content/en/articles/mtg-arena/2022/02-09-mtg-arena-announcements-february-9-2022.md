@@ -88,7 +88,7 @@ render_recovery: []
 ---
 # *Kamigawa: Neon Dynasty* Launches Tomorrow, February 10!
 
-![](https://media.wizards.com/2021/images/daily/DvfP0kSxSs.png)
+![](https://i.ormos.uk/fc/d7/fcd75bf013824ff42c9f8f99a92609ba525ebfddbaf447e036d15fae50037d8b.png)
 
 *MTG Arena* is about to burst with the neon glory of Kamigawa, with the launch of [*Kamigawa: Neon Dynasty*](https://web.archive.org/web/20220209000000/https://magic.wizards.com/en/products/kamigawa-neon-dynasty)! Stay tuned to the [status page](https://magicthegatheringarena.statuspage.io/) tomorrow, February 10, for updates on the release schedule.
 
@@ -106,7 +106,7 @@ There's just one more day of [Double Feature Draft](/en/articles/mtg-arena/2022/
 
 Note: card styles will be granted shortly after the February 10 release of *Kamigawa: Neon Dynasty*.
 
-![Jonathan Harker (Jacob Hauken, Inspector) Dracula card art](https://media.wizards.com/2022/images/daily/nbafsaqhr2fa_500.jpg)
+![Jonathan Harker (Jacob Hauken, Inspector) Dracula card art](https://i.ormos.uk/be/98/be98426b8b7e69e398a086e9c609fe1760887ad64d5a335d147e5b2dcb59fd6a.jpg)
 
 [Jonathan Harker (Jacob Hauken, Inspector)](https://web.archive.org/web/20220209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=544466) | Art by [Slawomir Maniak](https://web.archive.org/web/20220209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Slawomir%20Maniak%22%5D)
 

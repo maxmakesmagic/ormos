@@ -56,7 +56,7 @@ Even in a room filled with accomplished players it's hard to find a player more 
 
 But first, like everyone else here this weekend, Lévy needed to turn a pool of 84 *Khans of Tarkir* cards into one 40-card deck to battle through today's Sealed Deck rounds. He began by going through all the colors, getting rid of the undesirables. Then he looked at the gold cards, all good, and continued with the lands of which he sadly only had three: [Mystic Monastery](https://web.archive.org/web/20141129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Monastery), [Swiftwater Cliffs](https://web.archive.org/web/20141129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swiftwater+Cliffs), and [Jungle Hollow](https://web.archive.org/web/20141129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jungle+Hollow).
 
-![](http://media.wizards.com/2014/events/gpstr14/sdc_levy1.jpg)
+![](https://i.ormos.uk/a7/90/a790ee4021417fcf0649467a7dd045d81e642bdc5c79697d1d0fc54c112bd3ee.jpg)
 
 *Raphaël Lévy*
 

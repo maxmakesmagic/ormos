@@ -152,7 +152,7 @@ It's time for us, and a few choice friends, to go hunting through the freshly fi
 
 There is a cycle of artifacts from *Tempest* I'm rather fond of: [the medallions](https://web.archive.org/web/20110920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&name=+[Medallion]&set=+[%22Tempest%22]).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf161_5Cards1.jpg) 
+![](https://i.ormos.uk/a2/7b/a27bf2ebcc09ced8d1770d69e073c6600c6dee75dd2427a17838625fafd08953.jpg)
 
   
 
@@ -391,7 +391,7 @@ As always, I expect your versions of the same idea to be wilder, wackier, and we
 
 You might be expecting a Zombie or Werewolf deck here. It's certainly a reasonable suspicion to hold, and I will grant that you're correct in that I want to share a deck for each of those tribes. However, you're wrong if you think I'm going to come up with it.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf161_cross1.jpg) 
+![](https://i.ormos.uk/7e/97/7e978022a905b4084a041f81256f26188629f5ed886c0368f45f370a75fb1512.jpg)
 
   
 

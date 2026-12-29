@@ -179,7 +179,7 @@ You can find these golden age cards in Set, Draft, and Collector Boosters, in bo
 
 You know you've hit the big time in New Capenna when you find a gilded version of the golden age cards. Gilded cards are the next level of foil golden age cards: on gilded cards, the golden frame elements are three-dimensionally embossed in gold atop a traditional foil card.
 
-![Gilded card gif](https://media.wizards.com/2022/snc/n2usdywebb.gif)
+![Gilded card gif](https://i.ormos.uk/09/e7/09e7c6d6dab02674312ee9fd40cdd7559b028fb4c187649fc8eb1a90388b2937.gif)
 
 (The Obscura swindled us at the printers—the embossing isn't real gold.)
 
@@ -199,7 +199,7 @@ You can open the art deco cards in Set, Draft, and Collector Boosters, in both t
 
 When Ob Nixilis heard that the golden age cards had the ultra-cool gilded versions, he wanted to know where the ultra-cool version of his art deco card was. Lucky for us, he was pleased to hear that foil-etched versions of all nine art deco cards can be found exclusively in *Streets of New Capenna* Collector Boosters.
 
-![Foil-etched card gif](https://media.wizards.com/2022/images/daily/27sdhYEWBw.gif)
+![Foil-etched card gif](https://i.ormos.uk/c0/73/c073f08d73a165b04078a8455657efe64b698b20da595bc550b48a91901d5c1a.gif)
 
 # Skyscraper
 

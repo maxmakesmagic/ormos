@@ -65,7 +65,7 @@ After the opening trades of [Fleecemane Lion](https://web.archive.org/web/201502
 
 He proceeded to deftly play around the [Disdainful Stroke](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disdainful+Stroke) by casting [Rakshasa Deathdealer](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakshasa+Deathdealer) and [Anafenza, the Foremost](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost) instead of [Siege Rhino](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino). Gerschenson, stripped of the right answer by that devastating [Thoughtseize](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), didn't have the tools to claw back and quickly succumbed to the Abzan-colored creatures.
 
-![](http://media.wizards.com/2015/events/gpsev15/gpsev_finals_sommen.jpg)
+![](https://i.ormos.uk/38/54/385456a0dea3919e8616299415f7205e8f8cbbfa3ac1625f48b2a4a5172214aa.jpg)
 
 Immanuel Gerschenson 0 - Pierre Sommen 1
 
@@ -113,7 +113,7 @@ Sommen would just have to hope that Gerschenson would not be draw a new answer t
 
 A few turns later, it was Ugin time. The first Ugin exiled [Anafenza, the Foremost](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost) and was then dealt with via [Hero's Downfall](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall). The second Ugin shot Sorin out of the sky, but bit another [Hero's Downfall](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall). Even though Gerschenson seemed to have the game well under control, especially after casting another [Dig Through Time](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time), his win conditions kept dying, and he hadn't locked up the game yet. [Ashiok, Nightmare Weaver](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashiok%2C+Nightmare+Weaver) from the top changed that. Sommen lacked an answer, and scooped up his cards in defeat soon enough.
 
-![](http://media.wizards.com/2015/events/gpsev15/gpsev_finals.jpg)
+![](https://i.ormos.uk/fc/e5/fce523ad109d2417c01224963d182674285bc4d06d2ee049052e3f8ac23bb40a.jpg)
 
 Immanuel Gerschenson 1 - Pierre Sommen 1
 
@@ -127,7 +127,7 @@ Sifting through his deck with multiple [Dig Through Time](https://web.archive.or
 
 He started by casually casting [Ugin, the Spirit Dragon](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon) and [Ashiok, Nightmare Weaver](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashiok%2C+Nightmare+Weaver) in one turn. On the next, he proceeded with [Dissolve](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve) and [Pearl Lake Ancient](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pearl+Lake+Ancient). All that digging had paid off, and Sommen (whose deck doesn't contain any blue card selection spells) had been unable to set up his mana base in time before the biggest blue, black, and colorless win conditions overpowered him. [Crux of Fate](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crux+of+Fate) and [Ugin, the Spirit Dragon](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon) may have made a difference after all.
 
-![](http://media.wizards.com/2015/events/gpsev15/gpsev_finals_gerschenson.jpg)
+![](https://i.ormos.uk/20/eb/20ebcd2860460ca4952dd11030bce3724cd66ba133231f6f65e4e0b3a0dc653f.jpg)
 
 Immanuel Gerschenson 2 - Pierre Sommen 1
 

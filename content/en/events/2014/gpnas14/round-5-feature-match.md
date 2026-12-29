@@ -56,7 +56,7 @@ render_recovery: []
 
 What happens when titans collide? Skill, experience, and knowledge are among the most important aspects the greatest bring to the game. But if everyone in a match carries their own weight, which team hits harder?
 
-![](http://media.wizards.com/2014/events/gpnas14/gpnash_rd5.jpg)
+![](https://i.ormos.uk/b2/ee/b2eeafa5730d5ccb104fc291a934757cc16ec9fb04b0faa854fcb0ee73c32f3e.jpg)
 
 *It was masters versus masters in Round 5. From left to right: Chris Fennell, Niel Reeves, (13) Ben Stark, David Ochoa, Andrew Cuneo, and Brock Parker.* 
 
@@ -92,7 +92,7 @@ Parker packed the less-common Jeskai colors to build an unstoppable air force. W
 
 The matches within the match ended sequentially, and the first to close was the showdown between Reeves and Cuneo. While Reeves found a little time to outlast both his [Ainok Bond-Kin](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ainok+Bond-Kin)s in the second game, the aggressive starts Cuneo had in both games took their toll. The first game was a blink-and-you'll-miss-it trampling session. "Stop playing so many guys!" was Reeves exclamation during that rout. 
 
-![](http://media.wizards.com/2014/events/gpnas14/reeves_fennel-tokens.jpg)
+![](https://i.ormos.uk/be/d3/bed320b30ba359f4ae22ef318f90c8f23d088110bfc4c5444d24d840ec4f2aea.jpg)
 
 *Reeves's trinkets from the Pro Tour featuring his teammate Fennell weren't enough to stop Cuneo's assault in the first game.* 
 
@@ -106,7 +106,7 @@ With one match each going to both sides, the longest duel fell to Fennell and Pa
 
 Both players had good mana early but executed different plans: Fennell used a morph, [Armament Corps](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armament+Corps), and [Dragonscale Boon](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonscale+Boon) to continually pressure Parker, who lost several creatures including [Riverwheel Aerialists](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riverwheel+Aerialists) as he pulled the game to stability by trading. Without a fatty crashing in from Fennell, Parker took to the skies with [Jeskai Windscout](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Windscout) and more. 
 
-![](http://media.wizards.com/2014/events/gpnas14/parker_team_talk.jpg)
+![](https://i.ormos.uk/e1/de/e1de014bec1b15d751925a7ab8c02c4b737eae4da8c688daf866a32822f4ba5f.jpg)
 
 *Ochoa and Cuneo helped sort out the best way for Parker to take back the game from Fennell.* 
 

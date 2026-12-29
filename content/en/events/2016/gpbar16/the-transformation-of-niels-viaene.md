@@ -56,9 +56,9 @@ In many stories, transformations play a big role. This is especially the case in
 
 This article will tell one such story: The story of how and why Belgium's Niels Viaene turned from Pro Tour Top 8 competitor into Level 3 Magic judge.
 
-![](http://media.wizards.com/2016/events/gpbar16/BCN16_viaene1.jpg "")
+![](https://i.ormos.uk/ae/18/ae1856fd25f70a06c5da702f3a8c0426a20dd46aa911dc766c5d2459602d69f5.jpg "")
 
-![](http://media.wizards.com/2016/events/gpbar16/BCN16_viaene2.jpg "")
+![](https://i.ormos.uk/96/ac/96ac8fc742a402ea5736430f57a2a42d64307e3dcf0b822a0a1d7a2c36faf25f.jpg "")
 
 **Humble Beginnings**
 
@@ -74,7 +74,7 @@ Niels made his first Day 2 at Grand Prix Brussels 2008, and he continued to play
 
 "In the last round, I'm paired against an opponent with a super-aggressive black-red deck. In Game 1, he puts every card that is good in that archetype on the table, and he crushes me mercilessly. In Game 2, I mulligan to six, then to five, then to four, and my heart sinks. I then look at my four-card hand: two Plains, [Journey to Nowhere](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Journey+to+Nowhere), and a Day of Judgement that he hadn't seen yet. Alright. He swarms the board with creatures, attacks me down to a low life total, and plays even more creatures into my board of three Plains. I topdeck the fourth land, slam it on the table so hard that I hurt my hand, and sweep the board for a 7-for-1. The next turn, he merely casts [Trusty Machete](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trusty+Machete) and passes the turn …
 
-![](http://media.wizards.com/2016/events/gpbar16/BCN16_viaene3.jpg)
+![](https://i.ormos.uk/e2/12/e212796e61811160008b97b0be2927a1a1cf3585d600290c7b49e4cd286ed6e0.jpg)
 
 "I don't remember the rest of the match, but I won," Viaene finished. "This qualified me for Pro Tour San Diego, for which Mark Dictus and I built an [Open the Vaults](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Open+the+Vaults) deck with [Filigree Angel](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Filigree+Angel). The tournament went really well, and I again played for Top 8 in the last round. But it was the complete opposite of that Grand Prix because my opponent played [Stirring Wildwood](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stirring+Wildwood) on turn one. This told me that he was playing Bant Mythic, which was a huge relief since I had a 95% win percentage against that deck in testing.
 
@@ -96,7 +96,7 @@ On the Grand Prix circuit, Niels quickly stood out as someone who tried to give 
 
 Niels still fondly remembered that test, which took place at Grand Prix Liverpool 2015. At a certain point, he was told, "OK Niels, you can go outside and get some fresh air while we discuss." So he went outside, walked around the building, and waited. But when the panel members went outside to call him back in, they couldn't find him! When Niels walked back in by himelf 25 minutes later, his anxious panel members excitedly told him that he had passed his Level 3 test. The funny part was that in the meantime, someone had made the joke that Niels had gotten onto the nearby ferris wheel, which weirdly turned into a huge urban legend.
 
-![](http://media.wizards.com/2016/events/gpbar16/BCN16_viaene4.jpg)
+![](https://i.ormos.uk/a5/21/a521208992cdd6d3ecd223a03b8dea977fe9a0766976b0fbcb561ec85c437ef4.jpg)
 
 Niels did not in fact climb onto a ferris wheel, though he did climb the ladder of the judge program. Since Niels became a Level 3 judge, he picked up more tournament organizer tasks, such as manning the prize wall or cooking dinner for everyone. "For me, judging is fantastic. I started to take judging seriously because I was looking for something where I could always grow. Level 3 in particular now has so many possibilities for growth: Rules knowledge, mentoring, community building, logistics, team leading, and so on. In the judge program, it's really about improving yourself as a person, and I like that a lot."
 

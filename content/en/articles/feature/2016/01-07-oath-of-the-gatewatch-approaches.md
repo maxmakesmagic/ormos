@@ -95,6 +95,6 @@ Thanks for your continued passion and support.
 
 *Oath of the Gatewatch* will be hitting *Magic Online* on January 29. Also on that day will be a streamer showdown of the Prerelease! (Check the [MTGO.com](http://mtgo.com/) Weekly Announcements next week for more information on where and when to tune in.) Watch some sweet games go down, then jump in on the action yourself—play in Prerelease events January 29 through February 1, then enjoy Release events February 1–17.
 
-[![](http://media.wizards.com/2015/images/daily/Download_MTGO-Button_WOL.png)](https://web.archive.org/web/20160107000000/http://magic.wizards.com/en/content/download)
+[![](https://i.ormos.uk/c0/07/c00718764ccc496204d22807328295b1d1600fb2b07494fba507269b2a99d425.png)](https://web.archive.org/web/20160107000000/http://magic.wizards.com/en/content/download)
 
 Are you ready to take the oath and battle for Zendikar? Don't miss your chance to play with the latest cards!

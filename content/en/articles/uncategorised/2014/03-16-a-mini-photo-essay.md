@@ -68,60 +68,60 @@ Over the course of the weekend, we have seen some great things in or around the 
 
   
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/photo2.jpg)
+![](https://i.ormos.uk/a7/18/a71837fcfb708f45991c0d2838897e701c8085f0bc5a3431d992ec951e1ba341.jpg)
 
  *Another thing that comes out of these events is some great fan shirt work. These two were sporting some **Magic** pride with custom-made shirts based off a classic phrase.* 
 
   
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/photo3.jpg)
+![](https://i.ormos.uk/fc/e9/fce94e7879d1bff37a6308c822ca97e0b00eab6889635ae6328376c4534e05d7.jpg)
 
  *It looks like the beast has already been unleashed.* 
 
   
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/photo4.jpg)
+![](https://i.ormos.uk/dd/98/dd98af69373be902b4be373fd2d442ca33952afcd0c5ab22a44a66595352c24c.jpg)
 
  *The Grand Prix Buenos Aires 2014 judge staff, ready to go to work...* 
 
   
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/photo5.jpg)
+![](https://i.ormos.uk/11/86/118615e8a53ce57d63e976742e3cf70a662d2d4ab4ab41789aaf4e545f2e4671.jpg)
 
  *...or they're ready for a judge dog pile.* 
 
   
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/photo6.jpg)
+![](https://i.ormos.uk/01/27/012731f16d2595c75d48946fb9450940990918fe395d5658c6804b68b4d94f35.jpg)
 
  *Yo dawg, I hear you like [Detention Sphere](https://web.archive.org/web/20140316000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere)s...* 
 
   
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/photo7.jpg)
+![](https://i.ormos.uk/b1/d9/b1d94a6d767e07d23ea5fe657921a25a843f70af211abeec2b21f541a9020227.jpg)
 
  *Seriously, dawg, I hear you like [Detention Sphere](https://web.archive.org/web/20140316000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere)s...* 
 
   
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/photo8.jpg)
+![](https://i.ormos.uk/03/0c/030c201254c003ef11f82601a22b6f192e566994b6a6be2edecc8348b794a5a9.jpg)
 
  *Peru's **Magic** team in attendance, excited to compete here this weekend.* 
 
   
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/photo9.jpg)
+![](https://i.ormos.uk/ed/0e/ed0ec83eb34b4f0d9341d642228d1f960e50113a6295ada69d86fa20c40cad2e.jpg)
 
  *Chile's **Magic** scene also came out in force, just one of many teams representing their country in one of South America's Grand Prix main events.* 
 
   
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/photo10.jpg)
+![](https://i.ormos.uk/f4/b7/f4b7c3b087e4ef8d2f1b66da2002692147ade3c6ca5a6a31d52f23b5e42f36ea.jpg)
 
  *Step outside the tournament venue, and this is the kind of weather you're going to enjoy. While rain dampened things a bit on Friday, the weather and the park outside the venue has been gorgeous both yesterday and today.* 
 
   
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/photo11.jpg)
+![](https://i.ormos.uk/41/29/41298ca4258223af7b79587dea0875b280017e71667d5d5e72c208fbe8586fdd.jpg)
 
  *Perhaps one of the biggest stories to come out of this weekend has been Hall of Famer Paulo Vitor Damo da Rosa's success with Esper Control. Looking to see how he is doing? Just look for the crowd of spectators, and you'll find him...somewhere in there.*

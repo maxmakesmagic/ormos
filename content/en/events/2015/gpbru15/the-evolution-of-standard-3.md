@@ -61,7 +61,7 @@ render_recovery:
 ---
 The Standard metagame is always changing and marching ever onward. As you can see in the following picture, the top archetypes have experienced some notable shifts in popularity over the course of the past few weeks.
 
-![](http://media.wizards.com/2015/events/gpbru15/Metagame-Evolution.jpg)
+![](https://i.ormos.uk/a0/a3/a0a3d41d5323510403373b00afe333b5fd967ed7c119a6315a66aecf71035204.jpg)
 
 The numbers are based on the Day 2 metagame breakdowns at [Pro Tour *Battle for Zendikar*](/en/events/2015/ptbfz/pro-tour-battle-for-zendikar-day-two-standard-metagame-breakdown), [Grand Prix Quebec City](/en/events/2015/gpqc15/day-2-metagame-breakdown), [Grand Prix Indianapolis](/en/events/2015/gpind15/day-2-archetype-breakdown), and the [StarcityGames Open event in Philadelphia](http://www.starcitygames.com/events/coverage/3544_day_2_metagame_breakdown_.html). I limited the chart to the seven most popular archetypes, which in total comprise around 80% of the field, but each individual archetype's share of the metagame has changed substantially from week to week. In this primer, I'll analyze these changes, the reasons behind them, and developments in card choices. 
 

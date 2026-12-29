@@ -219,7 +219,7 @@ For this to work, you'll need to give your opponent your [Notion Thief](https://
 
 A Time for War
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl246_deadbridgesphinx.jpg)
+![](https://i.ormos.uk/69/26/6926c8cf3d75bafa61e2294621e58e7b1acea4a01f1925d5ecb9f4bce8460a3c.jpg)
 
 Our competitors have entered the arena, and the time has come to put these two decks to the ultimate test. Only one can leave alive. Will Deadbridge take total control, or will the Sphinx's gifts be too much to handle? Let's find out.
 
@@ -265,7 +265,7 @@ After talking about my favorite card from *Dragon's Maze* today, I thought I'd a
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
 
 ![Mike Cannon](https://i.ormos.uk/ce/8a/ce8a700add8da987aef1b9803600770bb042b7f1e074e7444159aea1108732c1.jpg)**Mike Cannon**  
 [@MTGCannon](https://twitter.com/MTGCannon)  

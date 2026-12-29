@@ -78,7 +78,7 @@ render_recovery: []
 ---
 *More than a thousand years before the present day, Tarkir was a rugged place, fraught with perils for dragon and human alike.*
 
-![](http://media.wizards.com/2015/images/daily/cardart_157216.jpg)
+![](https://i.ormos.uk/3b/9b/3b9badcc6eea862f407e1b20588651117a5dd693a3e35c44178b265612ab1cb3.jpg)
 
 Art by [Slawomir Maniak](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Slawomir+Maniak%22%5D)
 
@@ -94,7 +94,7 @@ They're the same clans shown in *Khans of Tarkir*, but with important difference
 
 Tarkir's past is even more perilous than its present, as the plane of the past is under the constant threat of dragons. The Abzan understand that they need to work together to survive both the dragons and the harsh environment.
 
-![](http://media.wizards.com/2015/images/daily/cardart_157226.jpg)
+![](https://i.ormos.uk/7c/54/7c54f8c886c8004dfaab95bde92bda384e5c1d4f8f3ca7c40cd96340a087726e.jpg)
 
 Art by [James Ryman](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22James+Ryman%22%5D)
 
@@ -104,7 +104,7 @@ The Abzan have adopted the scale of the dragon as their symbol. Metaphorically, 
 
 Daghatar the Adamant, the khan of the Abzan, relies on careful strategy to achieve his goals. He constantly analyzes his surroundings, and this can make him seem aloof. Daghatar rides on a black ibex, and he is clad in elaborate mail crafted from dragon scales. The head of his impressive mace is hewn from amber, in which a malevolent spirit is bound.
 
-![](http://media.wizards.com/2015/images/daily/cardart_157144.jpg)
+![](https://i.ormos.uk/40/7d/407dfc2023c4506e6dd095a1ecf2a7162b5bedf9318cdc746b738f3d506bf3a6.jpg)
 
 Art by [Zack Stella](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Zack+Stella%22%5D)
 
@@ -112,7 +112,7 @@ Art by [Zack Stella](https://web.archive.org/web/20150108000000/http://gatherer.
 
 The Jeskai are martial artists and mystics who seek spiritual enlightenment. Their rigorous training for the body and the mind begins at an early age and continues throughout life. Under the constant threat of dragons, though, this training takes a distinctly defensive turn.
 
-![](http://media.wizards.com/2015/images/daily/cardart_157178.jpg)
+![](https://i.ormos.uk/d9/3d/d93dfd3bcf94c26bc911c01600d0071634fe35ae7f596e8f6ce3a19f891853f4.jpg)
 
 Art by [Craig J Spearing](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Craig+J+Spearing%22%5D)
 
@@ -120,13 +120,13 @@ Within isolated strongholds, the Jeskai maintain various mystical styles and sch
 
 The Jeskai take the dragon's eye as their symbol, representing both enlightenment and vigilance. They rely on cunning and strategy in combat, using flexible weapons that entangle and immobilize their enemies. A favored tactic is to ensnare dragons with chains and weighted ropes, and then finish them off with hurled spears. The most daring warriors ascend the ropes to engage the dragons in close combat.
 
-![](http://media.wizards.com/2015/images/daily/cardart_157335.jpg)
+![](https://i.ormos.uk/69/e8/69e8b9661fede4deee201d3445786555506d19dbe07a077d98add85a0e6a0d07.jpg)
 
 Art by Lake Hurwitz
 
 Shu Yun, the Silent Tempest, is the leader of the Jeskai. His relatively youthful appearance belies the fact that he is among the oldest people on Tarkir. Shu Yun is an extremely skilled fighter, having mastered every form of combat known to the Jeskai, and he bears the dragon mark of a ghostfire warrior. He is dedicated to improving the combat skills of every member of the clan.
 
-![](http://media.wizards.com/2015/images/daily/cardart_157157.jpg)
+![](https://i.ormos.uk/1c/92/1c924c50b8feb6682841fdd5d8c08d9625814683a48fa48ce98ec4e1e6c5ebe7.jpg)
 
 Shu Yun, the Silent Tempest | Art by [David Gaillet](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22David+Gaillet%22%5D)
 
@@ -138,7 +138,7 @@ Within the catacombs of the Ojutai, Shu Yun and his disciples collect secret kno
 
 The decadent Sultai rule with cruelty, treachery, and an ever-growing legion of undead servants. The clan's rulers made pacts with demons known as rakshasa to secure their elite status. While naga command respect as dreaded necromancers, they don't dominate the clan.
 
-![](http://media.wizards.com/2015/images/daily/cardart_157222.jpg)
+![](https://i.ormos.uk/76/0c/760cf5e639416b078d07432c35a5ab9cce4d061051bf6233f0bb50b4940e0198.jpg)
 
 Art by [Volkan Baga](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Volkan+Baga%22%5D)
 
@@ -148,7 +148,7 @@ The Sultai's symbol is the fang of the dragon, which represents their readiness 
 
 Tasigur, the Golden Fang is the young, pampered heir to the Sultai fortune. Pale and slender, he is a hedonist who indulges in cruel pleasures and spares no thought for ruling his realm. He is usually carried about the palace on an ornate platform borne by zombies. Tasigur wears elaborate golden adornments and carries a long, sharp-tipped whip, which he uses on others when he is displeased or simply bored. He especially enjoys tormenting enemies by sending their own undead kin against them.
 
-![](http://media.wizards.com/2015/images/daily/cardart_157155.jpg)
+![](https://i.ormos.uk/b9/21/b921c66eabdc2994e35796ccee7d68bd81cf9250336072f8b78fc67a2da19dcc.jpg)
 
 Art by [Chris Rahn](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Chris+Rahn%22%5D)
 
@@ -156,7 +156,7 @@ Art by [Chris Rahn](https://web.archive.org/web/20150108000000/http://gatherer.w
 
 The Mardu are feared warriors who live for battle. They constantly raid other clans with thundering waves of humans, orcs, ogres, and goblins, but they rarely hold the territory they take. They follow a remorseless battle code, and they pillage whatever resources they need from the other clans. Although the Mardu have a mobile lifestyle, they gather in grand encampments between raids.
 
-![](http://media.wizards.com/2015/images/daily/cardart_157205.jpg)
+![](https://i.ormos.uk/26/fe/26fe26abcc1478b6cd8ff710cf4bc74768233adff133cd0f88313cad033e76c7.jpg)
 
 Art by [Viktor Titov](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Viktor+Titov%22%5D)
 
@@ -170,7 +170,7 @@ Although Alesha, Who Smiles at Death is only nineteen years old, she is the Mard
 
 The Temur value strength, savagery, and independence in those in their ranks. They carve out clanholds in the inhospitable Qal Sisma mountain range, and they venture forth frequently from these encampments, spending much of the year hunting game.
 
-![](http://media.wizards.com/2015/images/daily/cardart_158968.jpg)
+![](https://i.ormos.uk/44/93/44938aa2a77234abb7f253f99ed650437b05153a5b5bb5a5d10207ffee748daf.jpg)
 
 Art by [Nils Hamm](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Nils+Hamm%22%5D)
 
@@ -180,7 +180,7 @@ All adult members of the clan—and many of the children—are formidable fighte
 
 Yasova completed a ritual challenge to prove herself worthy of the title of dragonclaw. She is now the khan of the Temur. She is a powerful shaman, adept at calling upon the elemental forces of the mountains and turning her enemies' power against themselves. Yasova is always accompanied by her enormous sabertooth companion.
 
-![](http://media.wizards.com/2015/images/daily/cardart_157208.jpg)
+![](https://i.ormos.uk/2c/8d/2c8d953f313f02d9b90bf8e6bf2bc33224d885c5ae31a302058bc0bc12b130ec.jpg)
 
 Art by [Winona Nelson](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Winona+Nelson%22%5D)
 
@@ -192,7 +192,7 @@ Over the millennia, the spirit dragon Ugin's magic coalesced into powerful storm
 
 To the Abzan, Dromoka is the only dragon worthy of admiration. Dromoka and her brood have breath like a ray of searing light, but their greatest strength is their armored hide: even the heaviest weapons shatter uselessly off their impenetrable scales.
 
-![](http://media.wizards.com/2015/images/daily/cardart_157145.jpg)
+![](https://i.ormos.uk/51/91/51913684cd841af8141887df6f5da7df4e485806d4da6e96db7395a60b4384a9.jpg)
 
 Art by [Zack Stella](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Zack+Stella%22%5D)
 
@@ -202,7 +202,7 @@ Dromoka and her brood were drawn to the hot, sunny region where the Abzan settle
 
 To the Jeskai, Ojutai is the dragon that best embodies their ideal of cunning. Gliding silently on feathered wings, Ojutai and his brood freeze prey with their icy breath and pick off the weak. When fighting clans, the dragons confound them with patient tactics, waiting for the clans to make fatal mistakes.
 
-![](http://media.wizards.com/2015/images/daily/cardart_157168.jpg)
+![](https://i.ormos.uk/56/c3/56c3b2f523b361af56382261379dd9c89d3e6a4ce4e21892802d4e545a79c002.jpg)
 
 Art by [Chase Stone](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Chase+Stone%22%5D)
 
@@ -212,7 +212,7 @@ Ojutai and his brood are cold-loving creatures that lay claim to high peaks, so 
 
 To the Sultai, dragons represent ruthlessness, and Silumgar stands out above the rest. Silumgar and his brood gloat over the treasure they pillaged from the clans. Any who dare to defy them must face their toxic, corrosive breath.
 
-![](http://media.wizards.com/2015/images/daily/cardart_157159.jpg)
+![](https://i.ormos.uk/78/d3/78d3bf9ac04bbf7cb67df09c056996b25875d8317678a5900f50e1b9c38cd51d.jpg)
 
 Art by [Steven Belledin](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Steven+Belledin%22%5D)
 
@@ -222,7 +222,7 @@ Silumgar and his brood are slimy creatures that are at home in steaming jungles 
 
 The Mardu honor speed above all, and thus Kolaghan is the dragon they revere. Kolaghan and her brood strafe the earth with blazing torrents of lightning, and they are able to hunt down even the swiftest prey. Like the Mardu, they leave nothing behind but ash.
 
-![](http://media.wizards.com/2015/images/daily/cardart_157164.jpg)
+![](https://i.ormos.uk/8e/5a/8e5a4aa22d19b143473ef6913372f5b513b2824addbfe2257b15c97f7bddb30a.jpg)
 
 Art by [Jaime Jones](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Jaime+Jones%22%5D)
 
@@ -232,7 +232,7 @@ Kolaghan and her brood strive to control the rocky hills and steppes of Tarkir. 
 
 The Temur revere only one dragon: Atarka. Atarka and her brood thunder across the sky, wreaking destruction with their giant plumes of dragonfire. Few can withstand the savagery of their onslaught as they patrol Tarkir to satiate their hunger.
 
-![](http://media.wizards.com/2015/images/daily/cardart_157169.jpg)
+![](https://i.ormos.uk/85/f9/85f92b9e3c749cd4dac0d5b7009ca9661c6a76c19b01edf11ea1b7d1f3da7672.jpg)
 
 Art by [Karl Kopinski](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Karl+Kopinski%22%5D)
 
@@ -242,7 +242,7 @@ Atarka and her brood prefer to hunt in the snowy mountains where the Temur have 
 
 Ugin, the Spirit Dragon, is a Planeswalker, and he is ancient beyond measure. His long life has given him a unique perspective on the Multiverse; he sees it as an unbroken whole and seeks to understand its deepest mysteries. He has studied the energetic patterns of entire planes—their creation, destruction, and renewal—and he has applied these universal principles to creating his own form of magic. Ugin's magic deals with the transmutation of matter into energy, and it is a power that can be wielded by all.
 
-![](http://media.wizards.com/2015/images/daily/cardart_157170.jpg)
+![](https://i.ormos.uk/cd/93/cd93302e6df8af55c2ee1f2c1af34cb90469e5ccbba5932df45dd9db6117c2e2.jpg)
 
 Art by [Raymond Swanland](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Raymond+Swanland%22%5D)
 
@@ -256,7 +256,7 @@ The Eldrazi are another enigma that Ugin has dedicated his life to understanding
 
 After a rivalry that spanned eons, Nicol Bolas and Ugin—two of the most powerful Planeswalkers the Multiverse has ever known—finally clashed in the sky above Tarkir. When Sarkhan arrived on the scene, he watched in awe as these ancient dragon masterminds unleashed torrents of magic upon each other.
 
-![](http://media.wizards.com/2015/images/daily/cardart_157220.jpg)
+![](https://i.ormos.uk/09/7c/097c9b055f2f9b6546f4a288f53d439738ca1b43810954ffd45544c7fcdda95c.jpg)
 
 Art by [Michael Komarck](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Michael+Komarck%22%5D)
 

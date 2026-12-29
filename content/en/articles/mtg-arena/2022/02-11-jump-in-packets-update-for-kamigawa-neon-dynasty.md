@@ -87,7 +87,7 @@ Like a bolt of neon lightning, *Kamigawa: Neon Dynasty* has struck *MTG Arena*, 
 
 In *Jump In!*, you select from themed packets to build a ready-to-play deck. There are hundreds of potential combinations, and each packet has some built-in variance, so you never know what to expect next.
 
-![Splash screen for MTG Arena Jump In! showing a lich and a shaman](https://media.wizards.com/2021/images/daily/qwZv6RmmJ8Qa.jpg)
+![Splash screen for MTG Arena Jump In! showing a lich and a shaman](https://i.ormos.uk/12/c9/12c9a5203698f17a9217bd2970ec80d47bd0aae15fecca42f2ea5d43a3fe67b3.jpg)
 
 # Event Details
 

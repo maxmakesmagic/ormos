@@ -64,7 +64,7 @@ Where has he been? And what brought him back? Both answers are the same: Dancing
 
 “Playing *Magic* \[at a competitive level\] tends to knock all the room out for anything else. You can’t just play for three hours on a Friday and not suck. You’re going to suck.” And Conley got very good at *Magic*. He was a consummate guest in the convention halls every weekend, and put up great results his own way—will cool brews, and unorthodox tactics that made other players look at him askance. He wrote articles for multiple websites at a time, even doing a stint on the Wizards of the Coast site. But as he put it, “There was a lot of pressure building up.”
 
-![](http://media.wizards.com/2015/events/gpatl15/Conley-Woods-in-the-Semifinals-of-Pro-Tour-Honolulu-2009.jpg)
+![](https://i.ormos.uk/2e/59/2e59c2f03958e483766e79e4fd7e0a6078d4c021f994b5a523d3e2b121042fa5.jpg)
 
 “One day, I woke up and remembered thinking, ‘I’ve got something to do today, right?’ But couldn’t remember what it was. Then I got a notification on my phone that I had missed my flight to Seattle. It wasn’t that I was running late; I couldn’t even remember that I was leaving town.” This was a moment of recognition for him, even if that recognition came later. The *Magic* had consumed him, and he couldn’t even function properly in his day to day. The final bell came soon after.
 
@@ -84,7 +84,7 @@ That shift after Pro Tour Hawaii caused what Conley called a “cascade”—lik
 
 “I’m evolving into a much more positive person. I was naturally skeptical of anything everyone said ... but when you’re questioning everything everybody does, that’s really taxing.” It had been getting to him. But it took a grander life change, started by an insignificant invite to go to a concert, that added up to much more.
 
-![](http://media.wizards.com/2015/events/gpatl15/Conley-Woods-1.jpg)
+![](https://i.ormos.uk/67/2b/672be32f129768221bab7a8261abbc19446bd03c3661d87c47052e54af5e6c45.jpg)
 
 “You know, I looked at it all and said, ‘There’s enough \[stuff\] burdening me already. I don’t need this.’” He said about himself, “I’ve been transitioning and changing, and dancing is the manifestation of that.”
 
@@ -102,7 +102,7 @@ And now he’s back in the game. He’s streaming once a week, for about 5 to 6 
 
 “\[When I stopped everything\] I kinda went cold turkey, which I needed; but I’ve been re-adding things one at a time.” But only things that matter.
 
-![](http://media.wizards.com/2015/events/gpatl15/Conley-Woods-2.jpg)
+![](https://i.ormos.uk/b4/88/b4887944496cc56be3903d2eae72d22dc687ae805eeacaf5687213142fe1cdd8.jpg)
 
 The biggest thing that changed, he said: “Finding what matters.”
 

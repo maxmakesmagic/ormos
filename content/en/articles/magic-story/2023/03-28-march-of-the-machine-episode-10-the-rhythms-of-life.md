@@ -145,7 +145,7 @@ So, he ended up here on this grassy hill overlooking town. A few oaks are within
 
 Teferi digs. The earth is warm, the soil dark and rich. He lays the acorn in the little clearing he has made, then fills it in. Water from his own gourd he offers her. He sits next to the little mound and sighs.
 
-![](https://media.wizards.com/2023/images/daily/35tI4ndxHYs5.jpg)
+![](https://i.ormos.uk/95/37/95370a77900be6ed4a361558385bd90e3ca22eafa4bc20d0ee7d0e969eaa94ef.jpg)
 
 Art by: [Gaboleps](https://web.archive.org/web/20230328000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Gaboleps%22])
 
@@ -203,7 +203,7 @@ The air in the room is taut as a bowstring when Teferi enters. All at once he ca
 
 Aside from their breathing and the occasional twitching of their eyes, they are motionless. Between them—and with some help from Saheeli, during her brief visit—they think they understand why. Wrenn swapped New Phyrexia and Zhalfir's places in the Multiverse. That means New Phyrexia is off somewhere nothing can reach.
 
-![](https://media.wizards.com/2023/images/daily/LHDbFG67zOJs.jpg)
+![](https://i.ormos.uk/3f/3e/3f3e0e7b6655aea81eec487ace31836a135a178cb47e9ceb0bd2075778a0f4de.jpg)
 
 Art by: [Anato Finnstark](https://web.archive.org/web/20230328000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Anato%20Finnstark%22])
 
@@ -433,7 +433,7 @@ Teferi drops his spell—and drops to his knees. Sweat slicks his brow. The drum
 
 His answer comes when Ajani's good eye flutters open, when breath returns to his scarred chest. Despite his injuries, he forces himself to sit up. "What . . . Where am I?"
 
-![](https://media.wizards.com/2023/images/daily/NEYUtPpUaIsV.jpg)
+![](https://i.ormos.uk/5e/60/5e60c15d9a085cbab217af41121d35493a616c9ce6be91e496c18b0d9405661d.jpg)
 
 Art by: [Viko Menezes](https://web.archive.org/web/20230328000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Viko%20Menezes%22])
 

@@ -80,7 +80,7 @@ Aside from being multiplayer, a *Conspiracy* cube contains cards from the *Consp
 
 The conspiracies don't take up a spot in a 40-card deck and most of the cards that interact with the draft aren't really great for decks. To compensate for this, a *Conspiracy* cube should be larger and draft more packs than a regular cube. While a regular cube drafts three packs of fifteen, my *Conspiracy* cube drafts five packs of twelve. Instead of a minimum of 360 cards, you end up needing at least 504 (thanks, [Lore Seeker](https://web.archive.org/web/20160823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lore+Seeker)s!). My personal recommendation is to have a cube of 720 and a couple random booster packs at home. A cube of 720 cards is large enough that you can have twelve people draft. The random packs you keep at home can add some unexpected fun when you've already drafted the cube several times.
 
-![Lore Seeker](http://media.wizards.com/2016/images/daily/cardart_CNS_Lore-Seeker.jpg)
+![Lore Seeker](https://i.ormos.uk/b2/d8/b2d8cabca4b2801298d267fc0dfee186498453ff462f9a9126f2b8174c703bb9.jpg)
 
 [Lore Seeker](https://web.archive.org/web/20160823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lore+Seeker) | Art by [Jason Felix](https://web.archive.org/web/20160823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jason+Felix%22%5d)
 
@@ -98,7 +98,7 @@ For my personal *Conspiracy* cube, I chose to go with an overall theme built aro
 
 Outside of sticking with themes, cards for a *Conspiracy* cube should be judged on their multiplayer merit over the one-on-one power level. A card like [Tendrils of Agony](https://web.archive.org/web/20160823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Agony) that would be perfectly at home in a regular cube doesn't do as much work as a card that hits all players like [Exsanguinate](https://web.archive.org/web/20160823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exsanguinate). The smaller creatures that get included end up in these cubes based on synergies or utility. Again, you are much more likely to see a [Priest of Titania](https://web.archive.org/web/20160823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Priest+of+Titania) than a [Tarmogoyf](https://web.archive.org/web/20160823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf).
 
-![Muzzio's Preparations](http://media.wizards.com/2016/images/daily/cardart_CNS_Muzzios-Preparations.jpg)
+![Muzzio's Preparations](https://i.ormos.uk/98/7c/987cb7e110048c699e77503e0807a70cb94b65be9aaec8f8b42ce894479ffa29.jpg)
 
 [Muzzio's Preparations](https://web.archive.org/web/20160823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muzzio%27s+Preparations) | Art by [Karl Kopinski](https://web.archive.org/web/20160823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Karl+Kopinski%22%5d)
 

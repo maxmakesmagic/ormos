@@ -84,7 +84,7 @@ The white-blue upgrades mainly found their way in Azorius Aggro, Esper Control, 
 
 # Popular Decks
 
-![Popular Decks](https://media.wizards.com/2019/images/daily/CG20190515_MPL_Week1_Popular.jpg)
+![Popular Decks](https://i.ormos.uk/b5/ce/b5ce90cace033d666b8b09e67bf886479d7a7b5e8dce893cdb0b71090391d956.jpg)
 
 White Aggro was most popular in Week 1 overall, with ten players bringing [Dauntless Bodyguard](https://web.archive.org/web/20190515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dauntless+Bodyguard), [Legion's Landing](https://web.archive.org/web/20190515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Legion%27s+Landing), and [Benalish Marshal](https://web.archive.org/web/20190515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Benalish+Marshal). These decks are capable of blazingly fast starts and could have run over Simic Nexus if any had shown up. Moreover, some of the deck's weaknesses were shored up by *War of the Spark* additions.
 
@@ -159,7 +159,7 @@ White Aggro was most popular in Week 1 overall, with ten players bringing [Daunt
 
 # Rogue Decks
 
-![Rogue Decks](https://media.wizards.com/2019/images/daily/CG20190515_MPL_Week1_Rogue.jpg)
+![Rogue Decks](https://i.ormos.uk/93/57/9357ae1f597a1aa0d69aa5275ef65292616fc1d6d64c96ff546166d14afba199.jpg)
 
 The two most interesting brews were registered by Ken Yukuhiro and Grzegorz Kowalski.
 

@@ -52,7 +52,7 @@ archive_source:
   sha256: b921066df48639ab09d8ed2c797d9367d8a273424bd810a3d2feac3f34b4c6b2
 render_recovery: []
 ---
-![](http://media.wizards.com/2018/events/gpvan18/t8nakamura.jpg)
+![](https://i.ormos.uk/61/9d/619dc5e995d66657ed84c61e8f86a0f4b5ff20567f88d60a3df3693cc3aaf6cc.jpg)
 
 **Name:** Shuhei Nakamura
 
@@ -90,7 +90,7 @@ No idea!!
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpvan18/t8elenbogen.jpg)
+![](https://i.ormos.uk/df/5a/df5aa0000a2a7c1774865b6d43e017eaf106153f8931d066c8ee44db50b81aeb.jpg)
 
 **Name:** Andrew Elenbogen
 
@@ -134,7 +134,7 @@ Prove Pro Tour *Guilds of Ravnica* was not a fluke. Write articles I am proud of
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpvan18/t8smith.jpg)
+![](https://i.ormos.uk/09/20/092001a44ea318f7154295fbe99339d23393db587f43641d9fd706c252641ca1.jpg)
 
 **Name:** Chris Smith
 
@@ -174,7 +174,7 @@ Be more like [Basking Rootwalla](https://web.archive.org/web/20181231000000/http
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpvan18/t8wong.jpg)
+![](https://i.ormos.uk/f9/b1/f9b1d6438a4a7ea45c955b04774e27db2b965ce0f85fde2c20a0f34b7e84af5b.jpg)
 
 **Name:** Charles Wong
 
@@ -218,7 +218,7 @@ Max out my Roth IRA and 401k. Buy a house. Tell my mom I love her.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpvan18/t8tallarico.jpg)
+![](https://i.ormos.uk/a0/71/a071adeae5a9a880d3a0f673e721dc32f08d5904e718b35c6ffe6e5ae6d09b8c.jpg)
 
 **Name:** Santo Tallarico
 
@@ -258,7 +258,7 @@ Keep having fun at competitive events.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpvan18/t8rietzl.jpg)
+![](https://i.ormos.uk/66/b7/66b7f7b574dd1d743d2a6a2f42ddd5f23afef5e8926eb7a26f8a85fc6c084cbc.jpg)
 
 **Name:** Paul Rietzl
 
@@ -302,7 +302,7 @@ Find ways to offset the damage I'm doing to the environment with all the air tra
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpvan18/t8fleurant.jpg)
+![](https://i.ormos.uk/cf/dd/cfddc67fc3b451805301410fc94739bee1b57ae8e928a532d978c2fe22c6f732.jpg)
 
 **Name:** Jason Fleurant
 
@@ -342,7 +342,7 @@ I'm going to stream for 365 days straight. Twitch.com/jasonfleurant
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpvan18/t8cunningham.jpg)
+![](https://i.ormos.uk/b3/e6/b3e6ece52f8950f2b51c3f7acc1b8da219b42939976c5339eb9f2ba12513a05a.jpg)
 
 **Name:** Jeff Cunningham
 

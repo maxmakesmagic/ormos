@@ -83,7 +83,7 @@ The road to the final victory started with the quarterfinals, and over the cours
 
 # Hong Kong Defeats Slovakia
 
-![](http://media.wizards.com/2018/events/2018wmc/T8-Team-Hong-Kong-2018.jpg)  
+![](https://i.ormos.uk/eb/d7/ebd7efb8683c581f724fd3b251e7a0d5b350b084248560ef2ade4546f8bf647c.jpg)\
 *Team Hong Kong 2018: (left to right) Alexander Dadyko, Wu Kon Fai, Lee Shi Tian*
 
 Hong Kong made their first World *Magic* Cup Top 8 with a bang. Headlined by recently minted Hall of Famer Lee Shi Tian, who has five Pro Tour Top 8s on his resume, they went 8-0 on Friday and Saturday. In fact, they were the sole team who hadn't dropped a single match yet throughout the event, and they didn't stop in the quarters.
@@ -106,7 +106,7 @@ Although Floch then won the second game with [Niv-Mizzet, Parun](https://web.arc
 
 # Israel Defeats China
 
-![](http://media.wizards.com/2018/events/2018wmc/T8-Team-Israel-2018.jpg)  
+![](https://i.ormos.uk/b9/68/b968012f844eedd07f4ad3b3baf5c9f47cf83d1835f07747d98fb70593d0a2f1.jpg)\
 *Team Israel 2018: (left to right) Yuval Zuckerman, Amit Etgar, Shahar Shenhar*
 
 For Team China, captain Liu Yuchen returned from the national team that made Top 8 at last year's World *Magic* Cup. Both he and Xu Ming had a Pro Tour Top 8 to their name already, making them among the worthiest *Magic* players from China. Although teammate Song Long hadn't won as much, he was hoping to carry his teammates today. But his opponent, the captain of Israel, was a tough one.
@@ -129,7 +129,7 @@ But their third game was one for the ages, as Shenhar managed to beat not one, n
 
 # France Defeats Japan
 
-![](http://media.wizards.com/2018/events/2018wmc/T8-Team-France-2018.jpg)  
+![](https://i.ormos.uk/5c/3a/5c3ab644910f37288f67196c6109c586fe5862712bbd594abe6ec81a82ec2987.jpg)\
 *Team France 2018: (left to right) Timothée Jammot, Arnaud Hocquemiller, Jean-Emmanuel Depraz*
 
 Japan took the trophy at last year's World *Magic* Cup, so they were the defending Champions hoping for two consecutive victories. This year's captain, Ken Yukuhiro, has four Pro Tour Top 8s and ten Grand Prix Top 8s to his name. Together with teammates Moriyama Masahide and Naoya Nanba, they went 6-0 in all Standard rounds they played on Friday and Saturday.
@@ -151,7 +151,7 @@ In Seat B, Arnaud Hocquemiller was able to execute his Jeskai Control game plan 
 
 # Italy Defeats Australia
 
-![](http://media.wizards.com/2018/events/2018wmc/T8-Team-Italy-2018.jpg)  
+![](https://i.ormos.uk/e0/99/e099dd73151dbc4a41c2168288899277a891414c5c12f5043a7176775c2c4795.jpg)\
 *Team Italy 2018: (left to right) Tian fa Mun, Mattia Basilico, Andrea Mengucci*
 
 Team Italy made the Top 8 of the World *Magic* Cup for the fourth year in a row. The common factor in all of those years was Andrea Mengucci, leading multiple people to refer to this event as the "Mengucci Invitational." According to him, the secret is hard work: "If you want to do well, it's all about playtesting. If you put the work into it, you have an edge. My teammates said they've never worked this hard for an event, so I'm really confident."

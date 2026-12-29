@@ -63,7 +63,7 @@ render_recovery: []
 ---
 In just over two short weeks, the historic $1 million Mythic Invitational will take place at PAX East and in front of thousands of fans on [twitch.tv/magic](https://www.twitch.tv/magic), and we're pulling out all the stops—including bringing eight Challengers from the Mythic ranks of *MTG Arena* to compete head to head against some of the most well-known players in the world!
 
-![](https://media.wizards.com/2019/images/daily/Y6SpKMgHhh.jpg)
+![](https://i.ormos.uk/65/80/658013aa72076588a6e72c3016f0e8b29c21a965e265972ef148b51e2014ad67.jpg)
 
 The eight Challengers joining the [56 players we already announced](/en/articles/uncategorised/2019/01-31-the-mtg-arena-mythic-invitational) are:
 

@@ -56,7 +56,7 @@ Less than a week ago, Brian Braun-Duin stood on top of the *Magic* world — lit
 
 For a man who never expected to find himself at the World Championship, winning was a revelation for Braun-Duin, a life-changing experience that the PTQ grinder of five years ago could never have envisioned.
 
-**![](http://media.wizards.com/2016/events/gplou16/2016wc_EOD4.jpg)**  
+**![](https://i.ormos.uk/e0/af/e0af2c1c128b145810dc0f602816a7136c1500e9c1ecdeb79634582252420e7c.jpg)**\
 *Brian Braun-Duin didn't expect to find himself in the World Championship, but he made the most of the opportunity.*
 
 But whether it's fully sunk in or not — “I don't even know what that would feel like,” Braun-Duin confessed — the man known as “BBD” is the world champion. And as he sat down for the first round of Grand Prix Louisville with teammates Craig Wescoe and Shaheen Soorani, there could be no forgetting it. His nervous opponents shook his hand and congratulated him before the match — dubbing him “the people's champion” —Braun-Duin got his first taste of what exactly it means to be the world champion.
@@ -75,7 +75,7 @@ Soorani has been with Braun-Duin through it all. He was part of the team that to
 
 “I was playing in the Top 8 of an Open, and I was checking the coverage on my phone in between games,” he said. “I was more excited about what he was doing than I was the event I was in the Top 8 of.”
 
-**![](http://media.wizards.com/2016/events/gplou16/GP_LOU16_BBDTEAM.jpg)**  
+**![](https://i.ormos.uk/df/3c/df3c97318ff9456494c38661b3061fc3aafbbb5e1981aa799d9b89006f7fc255.jpg)**\
 *Shaheen Soorani and Craig Wescoe teamed up with Braun-Duin for Grand Prix Louisville.*
 
 Soorani was far from the only one. The outpouring of support Braun-Duin's victory generated once again surpassed his expectations.

@@ -61,7 +61,7 @@ render_recovery:
 ---
 Out of 1,429 players, only seven managed to escape the first day's eight rounds with their pristine records still intact: Sebastian Pozzo, Vitor Warzynski, Luiz Marins, Vinicius Back, Murilo Marquez, Guilherme Monea, and Sebastian Quintana (pictured below, left to right).
 
-![](http://media.wizards.com/2018/events/gpsao18/gpSaoPaulo2018_Day1_8-0Players.jpg)
+![](https://i.ormos.uk/29/12/291206784c1068c8af74b45d666d7a9284782e96fce483d2705a9f1940bfcd17.jpg)
 
 Their decks? Merfolk, Titan Breach, Jund as well as two copies each of Hollow One and Krark-Clan Ironworks …
 

@@ -62,7 +62,7 @@ render_recovery: []
 ---
 The Arena Open returns to *The Lost Caverns of Ixalan* January 20–21! You've been playing with the latest set now for a while, so this first Arena Open of 2024 lets you put your accumulated skills to the test to win a range of prizes, up to $2,000 plus an invitation to the February Qualifier Weekend!
 
-![Card art of Huatli, Poet of Unity by Tyler Jacobson depicting Huatli leading a charge of dinosaurs and riders](https://media.wizards.com/2024/images/daily/splash_lci_huatli_poet_unity.jpg) 
+![Card art of Huatli, Poet of Unity by Tyler Jacobson depicting Huatli leading a charge of dinosaurs and riders](https://i.ormos.uk/54/95/549558c82b6df043dc22ac4c151d06497c89ff597b228ae3402960e0de7f4531.jpg)
 
 Before we get into the Arena Open event specifics, let's cover a few important details:
 
@@ -96,7 +96,7 @@ You may enter Day 1 events as many times as you like, but you can only claim one
 *   **Rewards**:
     *   Entry reward: Quintorius Kand sleeve
 
-![Quintorius Kand sleeve entry reward, art by Psydrian](https://media.wizards.com/2024/images/daily/sleeve_quintorius_kand_psydrian_clri7hafecap.png) 
+![Quintorius Kand sleeve entry reward, art by Psydrian](https://i.ormos.uk/b6/40/b640237b1c31f6c8b03353b43aec485d17a8de5b0fe460d581ff97f5fad1e65b.png)
 
 Day 1  
 *The Lost Caverns of Ixalan* Sealed  

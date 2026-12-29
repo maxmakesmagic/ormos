@@ -55,7 +55,7 @@ Dutch streamer, *Magic Online* grinder and Cube expert Jan van der Vegt is playi
 
 The deck very much has the feeling of it's Legacy counterpart, or other similar combo decks from the more heavy combo format of Legacy. Jan van der Vegt also compares in to the Sneak and Show deck. "Fist of the Sun is sort of like Show and tell and Through the [Breach](https://web.archive.org/web/20140112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breach) acts as a one time [Sneak Attack](https://web.archive.org/web/20140112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack)," he explains.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/dt_van.jpg)  
+![](https://i.ormos.uk/97/35/9735ce1a47d31e4513de8d67efe6e287bf1223ae7f80cf5fd5396b60212aa22b.jpg)\
 *Jan van der Vegt* 
 
 The dream opener for the deck involves casting Fist of the Sun as early as turn 2 or 3 and following it up by casting Emrakul for 5 different mana the next turn. Getting the [Time Walk](https://web.archive.org/web/20140112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Walk)-effect, and being able to attack for 15, wiping out your opponent's board in the process.

@@ -82,7 +82,7 @@ Chapin didn't seem to think that the match-up really went in the favor of either
 
 Chapin had earlier said that one of the things that makes or breaks this match-up is whether or not the BUG deck gets an early [Sylvan Caryatid](https://web.archive.org/web/20140518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid). Utter-Leyton did, and even managed to follow it up with a [Courser of Kruphix](https://web.archive.org/web/20140518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix). This fantastic start petered off very quickly, however, as his deck revealed a string of cards that weren't lands on the top of his deck. Stuck on lands, Utter-Leyton quickly found himself in danger from Chapin's aggressive draw. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/sf_chapin.jpg)
+![](https://i.ormos.uk/03/dd/03ddf887a998bcae1a1af267105fc7629be65e30ed9a738a4478dbbee474d4b9.jpg)
 
 *Chapin's deck is able to punish slower control players with some brutal beaters early on.* 
 
@@ -94,7 +94,7 @@ Utter-Leyton failed to find a fourth land for multiple turns, drawing [Sylvan Ca
 
 The second game looked like it was all in Utter-Leyton's hands at the outset. His first-turn [Thoughtseize](https://web.archive.org/web/20140518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) revealed that Chapin had potentially gotten a bit greedy, keeping a one-land hand. He had two [Fleecemane Lion](https://web.archive.org/web/20140518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion)s, a [Sylvan Caryatid](https://web.archive.org/web/20140518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid), [Temple of Silence](https://web.archive.org/web/20140518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Silence), and a couple copies of [Hero's Downfall](https://web.archive.org/web/20140518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall). Utter-Leyton thought for a minute about what to take before deciding to strip away one of the Lions. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/sf_wrapter.jpg)
+![](https://i.ormos.uk/ad/4e/ad4e3d80cb8a41952abb0fb63df1e53b8c955463a93f50798c28d862fd445090.jpg)
 
 *Utter-Leyton is not one to let awkward draws and hands stifle his ability to find a way to win.* 
 
@@ -106,7 +106,7 @@ Utter-Leyton aimed a second [Thoughtseize](https://web.archive.org/web/201405180
 
 The audible gasp from the audience that came during Chapin's draw step was deafening. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/sf_crowdreaction.jpg)
+![](https://i.ormos.uk/c4/42/c4420ea46313b6593484da4af69fd073c5d3fb10ecbf22d2afbbc9d3566c0ef5.jpg)
 
 *The reaction from Chapin's teammates was booming when Chapin's draw yielded him an untapped land to cast his Fleecemane Lion.* 
 
@@ -120,7 +120,7 @@ When the crowd erupted once more during Chapin's draw step, Utter-Leyton shot hi
 
 Chapin laughed at that and nodded his head. When he attacked on the following turn, with Utter-Leyton still sitting on a mere two Swamps, Chapin earned his victory, accepting Utter-Leyton's concession.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/sf_chapinhandshake.jpg)
+![](https://i.ormos.uk/68/49/68495983deab92bfdce685969a9c6b23cc0f3b8c5e3d0fd27c2c12cdfa324192.jpg)
 
 *In the second game, fortune favored Chapin when he and Utter-Leyton needed to draw lands, earning him a quick second game as well as the match.* 
 

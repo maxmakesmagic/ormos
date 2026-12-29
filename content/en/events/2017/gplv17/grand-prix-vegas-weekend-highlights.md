@@ -58,7 +58,7 @@ Grand Prix Vegas was a Magic event of unprecedented scope, incorporating four da
 
 Whether it was in one of the main events or at the side event tables playing Two-Headed Giant, GP Vegas was the place for Magic-playing fathers and their kids to enjoy Father's Day weekend.
 
-![](http://media.wizards.com/2017/events/gplv17/m_Adam-and-Dana-Fischer,-better.jpg)
+![](https://i.ormos.uk/a6/47/a6473cc2a1f576ebdc209e95a05c7403ffc8f26680a4d69370cba5533178ccdc.jpg)
 
 The most famous father-child pair of the weekend has to be six-year-old Dana Fischer and her father Adam. A recently semi-regular pair on the Grand Prix, the two have been stealing the show at each convention hall they attend.
 
@@ -76,13 +76,13 @@ But this weekend was a new milestone her—she had an on-camera Feature Match in
 
 What an amazing father's day gift for Adam, who cannot be more proud of his amazing daughter. Her goal was to get five wins in the Grand Prix, and that's exactly what she got—beginning with that monumental win in the first round.
 
-![](http://media.wizards.com/2017/events/gplv17/m_Mark-and-Ethan-Brown.jpg)
+![](https://i.ormos.uk/7e/1d/7e1d4917c28f11222e792f092c72945ea739bf64efd6f636cf0d899eb98ac4bc.jpg)
 
 Another father-child pair well known to the pro circuit is Ethan and Mark Brown. At 13 years old, Ethan became the youngest Grand Prix finalist of all time. Since that amazing Modern finish with Affinity, Ethan and Mark have traveled across the world together playing Magic. This weekend, their journey took them here to Las Vegas, and Ethan went deep into the second day of Modern with his deck, the tried and true robots.
 
 I asked Mark if Ethan had gotten him anything for Father's Day, and he laughed. "He gifted me with his presence."
 
-![](http://media.wizards.com/2017/events/gplv17/m_Mainn-and-his-daughter.jpg)
+![](https://i.ormos.uk/18/e4/18e4cdf9fe983527438a9c9d45e2a2b934ffea4045a11be06f429bc77aa4fe59.jpg)
 
 Lastly, Tzu-Mainn Chen is a name you might recognize, as he finished in the Top 8 of the Limited Grand Prix this weekend. But for him, that finish was less important than the Father's Day gift he received today—when he teamed back up with his daughter, Miley. Their Two-Headed Giant team, "Team Potatofart" has a stellar record they were looking to add to. And they got to do just that.
 
@@ -108,7 +108,7 @@ Like the last Grand Prix Vegas, this event drew players from around the U.S. and
 
 Players from South Africa were in search of a few pro points to put them in the lead for the race to World Magic Cup team captaincy, a group of Venezuelan players made sure they had time to take in the Vegas sights, and Scottish players got decked out in their national flag.
 
-![](http://media.wizards.com/2017/events/gplv17/south_africans.jpg)
+![](https://i.ormos.uk/e8/c1/e8c1615eda52cd455ab481feb673d8f4f89f66d9e5d6b6146e8f8ff6f310f058.jpg)
 
 Read more about the international travelers at Grand Prix Vegas in the Day 2 Highlights [here](/en/events/2017/gplv17/day-2-top-moments). 
 
@@ -118,7 +118,7 @@ Read more about the international travelers at Grand Prix Vegas in the Day 2 Hig
 
 Late on Friday afternoon, a crowd filled the seats and encircled the arena, ready to watch a game of Massive Magic pitting the Gatewatch against the arch-villain of the multiverse, Nicol Bolas. The event included twists and turns of fate, a lot of showboating by the nefarious dragon, and, of course, a whole bunch of Hour of Devastation previews.
 
-![](http://media.wizards.com/2017/events/gplv17/m_the-revelation.jpg)
+![](https://i.ormos.uk/d0/8c/d08c39053612673fda626edf708b765988a0e4813c8e6720d91bdcb717c10554.jpg)
 
 Watch the broadcast and read the full recap of the Hour of Devastation Massive Magic preview event [here](/en/events/2017/gplv17/nicol-bolas-brings-devastation-to-vegas).
 
@@ -140,7 +140,7 @@ Some side events had bounties for beating players like LoadingReadyRun’s Graha
 
 At the arena, events like live podcasts, cosplayers giving their best tips and tricks for getting started, chats with members of R&D, and Innistrad Dungeons & Dragons drew crowds eager to learn from (or enjoy the silly antics of) their favorite content creators.
 
-![](http://media.wizards.com/2017/events/gplv17/m_Innistrad-D&D.jpg)
+![](https://i.ormos.uk/71/4c/714cf2331faed71ae2c30e6c31361faa88df5a63a3406fa5757890153bdc0b8f.jpg)
 
 **Modern Winner!**
 

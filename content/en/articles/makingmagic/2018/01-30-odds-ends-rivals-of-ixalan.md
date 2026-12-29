@@ -101,7 +101,7 @@ As always, I try to answer as many questions as I can, but here's why I might no
 
 With that out of the way, let's get to the questions.
 
-![](https://media.wizards.com/2017/images/daily/VU5LphFGRb.jpg)
+![](https://i.ormos.uk/1a/64/1a647fd0e66a27741756ac4e86352dd182d46f9ef33c8793d5c8b04dd484c334.jpg)
 
 The same data that led us to make the shift from the large-small-large-small set model to the large-large-large-core set model showed us that one of the reasons that small-small-large drafts weren't as much fun as just large-large-large drafts was that the need to not repeat cards was making us use worse versions of effects in the small set. Essentially, the first set would make the best version of a particular effect and then the next set would make the second-best version. Sometimes the differential in quality was minimal, but oftentimes it was a significant drop-off.
 
@@ -111,19 +111,19 @@ As for different art, we've found that in high-level tournament play and coverag
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/07pr9Rb84W.jpg)
+![](https://i.ormos.uk/55/ec/55ecd09ec53af42dad62ae9bbf1f26a5db8b9c8974baff7129aa61f8d9c235ff.jpg)
 
 The cycle is based on a *Lorwyn* cycle and included reprinting [Silvergill Adept](https://web.archive.org/web/20180130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silvergill+Adept). As we wanted the whole cycle to work the same and [Silvergill Adept](https://web.archive.org/web/20180130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silvergill+Adept), as a reprint, couldn't change, we kept it as just a reveal-from-hand cost. In addition, while having a Dinosaur in play for [Thunderherd Migration](https://web.archive.org/web/20180130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderherd+Migration) probably wouldn't have changed its cost, many of the other cards might have had to cost more with that added functionality.
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/mSjXOjsQit.jpg)
+![](https://i.ormos.uk/c7/7b/c77bb6df58d0ce893e95bc6c709daebb33a2132b71781fd9020b3fd7dc462f93.jpg)
 
 Here's the issue at hand. Standard wants enough mana fixing that players can play various color combinations, but not so much that the divide between colors becomes meaningless and everyone is just playing the same grouping of powerful cards. As such, R&D has to regulate how many lands in the Standard environment can produce more than one color of mana. This means the lands must be carefully doled out over time. The result of all this is that while individual sets can sway the decision, the choices of when and where to print various lands is based on larger Standard concerns. Because we're trying to keep a general balance between ally and enemy colors, which cycle goes into which block is sometimes determined more by larger concerns than by the individual set's concerns. For example, *Innistrad* had an enemy dual land cycle even though the set had an ally [tribal](/en/articles/makingmagic/2017/08-07-cats#tribal) theme.
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/m3ySw3DgZi.jpg)
+![](https://i.ormos.uk/1f/41/1f41f45c7022594711564b4b259a9ab1507d4e0bc934083b89075381e3a67891.jpg)
 
 When you're designing a *Magic* set, you have to juggle a lot of concerns from many different places. Besides design concerns, there are art concerns, story concerns, tournament concerns, digital concerns, marketing concerns, brand concerns, plus many other internal concerns. Then there are external concerns. Certain formats need things, certain colors need things, certain tribes need things, certain archetypes need things. The list goes on and on. This can result in 20, 30, 40 balls in the air all at once, and sometimes one or more of the balls get dropped.
 
@@ -137,37 +137,37 @@ The short answer is that this is one of the balls that got dropped and, yes, we'
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/2cYXOJEEyk.jpg)
+![](https://i.ormos.uk/07/d7/07d7144e8b3eb8deb671dfaafa4accc9c716bc605deb337075d1be4caacd4704.jpg)
 
 Every block has some tribal component, and tribal blocks, such as *Ixalan*, occur on a pretty regular basis, so I don't really see us upping tribal all that much. That said, one of the keys to finding innovations is always being willing to question things you've done regularly in the past. This can be done in any set, including ones with a larger tribal component. Take *Ixalan* block as an example. In the past, whenever we've done factions, we've made them of equal size and color combinations. *Ixalan* block played around with two of the factions both being bigger and hitting more colors, which led to a Draft environment where certain tribes had more Draft combinations. That's us being innovative within a tribal block, so the two things aren't exclusive of one another.
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/J2FK3YJpYt.jpg)
+![](https://i.ormos.uk/43/dd/43ddcabe3e87ae55ed01ed2e4eb7017a3d4536c54780948737f084d012aae19b.jpg)
 
 That's a lot of work, but yes, if you do all that, you can use [Moonmist](https://web.archive.org/web/20180130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonmist) to transform [Azor's Gateway](https://web.archive.org/web/20180130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azor%27s+Gateway) (or any of the double-faced *Ixalan* block lands, for that matter).
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/wFU1tmlQwk.jpg)
+![](https://i.ormos.uk/46/78/467824b2817e70585ed5aab21eba777be19a98b8f37098821e02d11ef95e8114.jpg)
 
 Part of working on any set is doing internal research with non–*Magic* R&D folks at Wizards to see what in the set is exciting to the more casual crowd. With *Ixalan*, the data was very clear—*DINOSAURS!* So, Ben and his design team decided for *Rivals of Ixalan* to do something to broaden them a little. Much like we make a cycle of Dragons in a Dragon set (remember Dragons are normally red's iconic creature), they made a Dinosaur cycle. I believe the idea of them being Elder Dinosaurs came after the cycle was originally designed. This would allow casual fans who play blue or black to get their hands on at least one Dinosaur. Essentially, we threw casual fans a couple Dinosaur bones.
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/O11RCrJ3Xv.jpg)
+![](https://i.ormos.uk/d4/33/d433c56bd45d93deb6c85bb803c7a074a79e36d3f650fcd446db519c70ad0898.jpg)
 
 I get many messages sent my way. One of them has been a desire for more red-white strategies that aren't just aggressively attacking. We've heard you and we're slowly making some. Note that there are a lot of red-white players who enjoy aggressively attacking, so we're still going to be making those cards, but we're consciously trying to mix things up a bit.
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/3S76gsAXa6.jpg)
+![](https://i.ormos.uk/dc/be/dcbe5c0e70f1c948a474f3280b18f4e12d207fbc1bc7e954cf7bf0d2c9ba9810.jpg)
 
 It's hard to design cards for tournament formats larger than Standard that won't themselves be too disruptive in Standard, but we do make them occasionally, usually in one of two ways. One, we make a card for Standard and realize that it would work well in other formats, sometimes with a tiny bit of tweaking. Two, there are certain areas where we can push toward other formats in ways that aren't problematic to Standard, and we design those accordingly. The answer to your question is "when we can," which ends up usually being a few cards in most sets but more when the theme of the set has some synergy with older formats.
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/gb7hypuRkD.jpg)
+![](https://i.ormos.uk/58/19/581994342979f306b5232c2c7b742e5f3ce2342e7ec8fb5cac18ba14344dcd9f.jpg)
 
 Once it was clear that we were making a double-faced card that turned into [Gaea's Cradle](https://web.archive.org/web/20180130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=10422) and another that turned into [Tolarian Academy](https://web.archive.org/web/20180130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=383133), we thought about [Serra's Sanctum](https://web.archive.org/web/20180130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=9674). ([Gaea's Cradle](https://web.archive.org/web/20180130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=10422), [Tolarian Academy](https://web.archive.org/web/20180130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=383133), and [Serra's Sanctum](https://web.archive.org/web/20180130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=9674) are part of a five-card land cycle from *Urza's Saga*, but the three cards work similarly to each other, and differently from the other two, so sometimes are thought of as a three-card cycle.)
 
@@ -181,7 +181,7 @@ What stopped us was that *Ixalan* block (and Standard in general) is not recepti
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/diepD0gN8d.jpg)
+![](https://i.ormos.uk/5c/23/5c238b22ff890e64f6d986f5be944eca593cf3bbfd6860dfde2741165c723831.jpg)
 
 I'd call it a partial success. I really like what it did for the larger impression of the set and it allowed us to explore some design space we normally couldn't do in a faction set. It also just got more Dinosaurs and Pirates into players' hands and kept Draft from warping (in early playtests too many people were trying to draft Dinosaurs, for example). It's only a partial success, though, because it caused a huge amount of tactical problems for what we now call set design. Our systems assume balance, so things start falling apart when systems aren't balanced. Not all the problems had great solutions, so if we do this again (and I think we will), there's going to be a bunch of problem-solving to work through.
 
@@ -193,13 +193,13 @@ Another way to think of it:
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/XeFfCQSGFr.jpg)
+![](https://i.ormos.uk/ec/63/ec6316e1fee623c082390396e20fd8ba052b0d325a189c0b13d27188b09bd868.jpg)
 
 We made one in *Ixalan* design. There were just other removal spells that worked better ([Walk the Plank](https://web.archive.org/web/20180130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walk+the+Plank), for instance) and it got cut along the way. This is a similar explanation for why *Theros* didn't have a Hercules-like character. I'm not sure if the creative team ever toyed around with concepting one of the removal spells as Keelhaul.
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/34u6jYv2ef.jpg)
+![](https://i.ormos.uk/e6/83/e6833b0614754dadda76174923f23d4e5258310ccbbb2f655c61e4d0a4add8de.jpg)
 
 What led to all the tribes making the tribe the win condition?
 
@@ -207,7 +207,7 @@ We purposefully tried to change the speed and strategy of all the tribes, but as
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/TUXNAKWn5b.jpg)
+![](https://i.ormos.uk/10/12/1012196d182aa896ecc343f6e791838b14239c050a15d48026f6a6257d203950.jpg)
 
 Here's the problem: This is a no-win situation for us. If we make the cycles four-card cycles, we get complaints from people like you who dislike cycles not being five-color, as that's what we traditionally do. But if we make them five-card cycles, we get complaints from the players who feel like we're not following the four-faction theme of the set. Essentially, there are aesthetic reasons for doing either, and part of the audience wants one and part of the audience wants the other. The reason we chose to do four-card cycles is that when we have an opportunity to do things differently than normal, and enough players will enjoy it, we steer in that direction because we have a lot of sets to make and we like them to feel different from one another.
 

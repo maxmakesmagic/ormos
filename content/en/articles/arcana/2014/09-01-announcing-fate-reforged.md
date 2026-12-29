@@ -53,8 +53,8 @@ archive_source:
   sha256: 6cd11478f621c34567ca3cf6f476475505264d8ae2a2875d61429166da40836d
 render_recovery: []
 ---
-![](http://media.wizards.com/images/magic/daily/arcana/19skbbbfex_en.jpg)  
-![](http://media.wizards.com/images/magic/daily/arcana/exp_a3fhiuaer.jpg)
+![](https://i.ormos.uk/98/64/98645489b316100dbb2acebd6532d7ad3e6b626bef4bc3dfd3c6faca3cbc2c2c.jpg)\
+![](https://i.ormos.uk/97/13/9713ae57830f58447c80d2509fc67c526f9dbf8bebca34212decd753fcc4b4de.jpg)
 
 Set Name:
 
@@ -150,6 +150,6 @@ Available in:
 Booster Packs, Intro Packs\*, Fat Pack\*, and Clash Packs\*  
  (\* - Not available in all languages)
 
-![](http://media.wizards.com/images/magic/daily/arcana/key_a3fhiuaer.jpg)
+![](https://i.ormos.uk/68/34/6834dda1c749f3484da957a992eff405c5820f2fc2f02af6cfbf0f429e377f74.jpg)
 
 Art by [Jason Chan](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jason%20Chan%22%5D)

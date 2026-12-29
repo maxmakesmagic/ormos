@@ -72,7 +72,7 @@ Both players were playing variations of the tournament's breakout deck. Nakamura
 
 Tao had an even more unique take on the deck, playing cards like [Eldrazi Skyspawner](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Skyspawner) and [Vile Aggregate](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vile+Aggregate) that are rarely seen outside of a draft. But thanks to the deck's explosive mana base, the cards combined alongside [Eldrazi Mimic](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Mimic) and [Eldrazi Obligator](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Obligator) to create a very aggressive shell that still retained the top end of the curve with [Drowner of Hope](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drowner+of+Hope), a key card to break board stalls. The deck, pioneered by Team East West Bowl, had sent two players to the Top 8, and was one of the more terrifyingly fast decks in the format.
 
-![](http://media.wizards.com/2016/events/ptogw/qf_nakamura_tao.jpg)  
+![](https://i.ormos.uk/78/ef/78ef8dd271cf80c909dcb63ebe250198370804981bc665587c69df33038ad4e0.jpg)\
 *Shuhei Nakamura and Jiachen Tao were the first to match up in the Top 8 of Pro Tour Oath of the Gatewatch.*
 
 # The Games
@@ -87,7 +87,7 @@ The next game was much slower than the first, relatively speaking, though it was
 
 Things kicked into overdrive from there, as [Eye of Ugin](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin) plus the Eldrazi Scion token allowed Tao to play [Reality Smasher](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Smasher) on the third turn and get aggressive. Nakamura had the [Dismember](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember) for it and followed with a [Reality Smasher](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Smasher) of his own to even life totals at 12 apiece. A second Skyspawner arrived for Tao, though the Scion it brought with it was felled by a [Ratchet Bomb](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ratchet+Bomb).
 
-![](http://media.wizards.com/2016/events/ptogw/qf_nakamura.jpg)  
+![](https://i.ormos.uk/78/fe/78fe3feb23203114b317c525c977b385defa586e22d22fa5de691fb91296d580.jpg)\
 *Nakamura is one of the game's masters.*
 
 The players traded creatures over the next two turns, and the board ended up with a [Spellskite](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) on Nakamura's side and nothing but tokens for Tao. But that was before the American played one of the pseudo-mirror's ultimate trump card: [Drowner of Hope](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drowner+of+Hope). Sacrificing the tokens at the end of Nakamura's turn to help activate [Eye of Ugin](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin), the [Reality Smasher](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Smasher) the Eye turned up was enough to even the games at one apiece.
@@ -100,7 +100,7 @@ That changed when Tao answered with [Drowner of Hope](https://web.archive.org/we
 
 That presented Nakamura with an interesting decision: Thanks to the [Scalding Tarn](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scalding+Tarn) being all but useless in his deck, the Hall of Famer had access to exactly four mana, with two creature lands available to block alongside [Spellskite](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) against Tao's two lethal [Drowner of Hope](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drowner+of+Hope). After several moments of consideration, Nakamura opted to use [Ghost Quarter](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter) to remove the Tomb, leaving back just one land to block.
 
-![](http://media.wizards.com/2016/events/ptogw/qf_tao.jpg)  
+![](https://i.ormos.uk/4d/82/4d824368fd9d01b1e47aca0dbd2b778dacf0003b5a8acb7f3987535a4893eb5f.jpg)\
 *Tao's deck has been taking down players all weekend.*
 
 That proved to be a fatal decision. Tao had the removal spell for the [Blinkmoth Nexus](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus), and [Drowner of Hope](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drowner+of+Hope) ended the game and gave him his first lead of the series.

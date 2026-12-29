@@ -106,7 +106,7 @@ Looking to see some of the Top 8 Standard decks that came out of each event? We 
 
 Last weekend, I proposed a question to the community on who deserves May's Player of the Month honors between Seth Manfield and Raphaël Lévy. In the end, Chandra in his Green-White Tokens deck drew enough attention to Raph's Grand Prix victory, earning him the title as May's Player of the Month.
 
-![](http://media.wizards.com/2016/images/daily/OP20160623_Levy.jpg)
+![](https://i.ormos.uk/62/bb/62bbaf06c5caa4075e03e6215d62eeebaac8d0ec2b75271702fbd3b6f25be6ad.jpg)
 
 Raph's win was much more significant than simply being about his deck. In his career as a Pro Tour Hall of Famer, it marked his 21st Grand Prix Top 8 (he is now tied for 6th place in lifetime Top 8s), as well as his sixth win, putting him just one Grand Prix victory short of being tied with Kai Budde, Shuhei Nakamura, and Yuuya Watanabe for the most wins.
 

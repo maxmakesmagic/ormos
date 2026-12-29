@@ -78,7 +78,7 @@ Records will indicate that Ben Stark beat Gaudenis Vidugiris in the fourth round
 
 A mulligan to five, a blisteringly fast start, and mana screw made for three equally quick and equally lopsided games as Stark's Boros Blitz deck easily bested Vidugiris' [Bant](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bant) Control list in three games.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r4_stark_vidugiris.jpg)  
+![](https://i.ormos.uk/64/b9/64b933b1268ce8749fd032356485f4586539125076d2b33be8417d7dc98956b9.jpg)\
 *Both Ben Stark and Gaudenis Vidugiris played through three very quick and very lopsided games of **Magic** in Round 4.* 
 
  
@@ -89,7 +89,7 @@ Well, three "games."
 
 The first game featured Stark sending one-land and zero-land hands back before settling on one that had two lands and two [Burning-Tree Emissaries](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning-Tree+Emissaries). All it took for Vidugiris to clean that mess up was a [Voice of Resurgence](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence) and a [Supreme Verdict](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict). From there, it was mostly academic when [Ætherling](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling) hit the table.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r4_stark.jpg)  
+![](https://i.ormos.uk/a7/12/a712000364df937e87f2462115e59b125b52e257317896642e3adcf741a89953.jpg)\
 *Stark agonizes over a first game that was completely out of his control.* 
 
  
@@ -104,7 +104,7 @@ The Team SCG player made a show of it with three [Voice of Resurgence](https://w
 
 "You mull to five, I don't draw land three," Vidugiris said. "It happens."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r4_vidugiris.jpg)  
+![](https://i.ormos.uk/3b/04/3b040d87bf6298b940397a51dfe366205d065dd15a54a5281d527529288148de.jpg)\
 *While fortune favored Vidugiris in the first game, the same could not be said for the second or the third game.* 
 
  

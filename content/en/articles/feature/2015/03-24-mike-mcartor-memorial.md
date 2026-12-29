@@ -69,7 +69,7 @@ archive_source:
   sha256: c930abde32a8435a4c8195c4a10d26bd815dd81e4d43801195060e1a2fd308b0
 render_recovery: []
 ---
-![](http://media.wizards.com/2015/images/daily/Peace_BW.JPG)
+![](https://i.ormos.uk/57/3a/573a53167eac3c23631fce450ae9fd7ab99b98ec9d802fd4d9168f0314a5a180.jpg)
 
 Mike McArtor, copy editor of DailyMTG.com, coworker, friend, and one of the best men you could ever hope to know, died on Monday.
 
@@ -95,7 +95,7 @@ We just wish he were here to edit them.
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/Hiking_BW.JPG)
+![](https://i.ormos.uk/7f/42/7f42dd9c20b8bb97f93900efaaecea91ee7721985b923503bcb25947c2126470.jpg)
 
 As far as I can tell, this is only the second time words I have written will appear on DailyMTG.com without first passing through the hands of Mike McArtor. The first time was during one of his very rare bits of vacation, and now this.
 
@@ -135,7 +135,7 @@ I'll indulge in it only so far as saying, "I'll miss you, Mike. Every . . . sing
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/Play_BW.JPG)
+![](https://i.ormos.uk/3a/75/3a757fb36531a60aa8748f1152ea4f9dc065cd066a7ccd46458761250622ca9d.jpg)
 
 I wept as I drove home, the news hitting me that one of my dearest friends and coworkers at Wizards, Mike McArtor, passed away.
 
@@ -177,7 +177,7 @@ I had the fortune of getting to meet Mike in person at Pro Tour *Magic 2015* in 
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/Stonehenge_BW.JPG)
+![](https://i.ormos.uk/b3/a9/b3a9427a38af4f0f10a777e6232714dced180edc0a486ca4e37e299a03d508a5.jpg)
 
 Tall, lean, with a pony tail and disarming grin: It wasn't the mental image I had concocted for Mike, but after talking with him a few minutes it was clear I had the real deal. Gen Con 2012 was where the first World *Magic* Cup took place, and the entire crew of Wizards folks out running the coverage included him. That was where I first met Mike personally, where we played a several games of Commander with other *Magic* luminaries.
 
@@ -209,7 +209,7 @@ My relationship with Mike McArtor was mostly professional, but even at that, I f
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/Chicken2_BW.JPG)
+![](https://i.ormos.uk/98/02/98028f12a2fc13b69df91e2d38ee1e331c05621912862cd37ff520db8ebe0ac3.jpg)
 
 Aside from the joys of saying Mike over and over again in the back-and-forth emails and assignment hand-offs, like so:
 
@@ -257,7 +257,7 @@ Mike McArtor was my first copy editor. As I hadn't previously written on a weekl
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/Coop_BW.JPG)
+![](https://i.ormos.uk/32/18/3218c4d403c28d4c78a92673af4865574b499b70f3a58d5eea089f48f8cb2c1b.jpg)
 
 "Have you ever imagined having someone replying to your article submission with the following?
 
@@ -293,7 +293,7 @@ For someone with an ultimately narrow perspective (like YT) Mike was a hell of a
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/Chicken3_BW.JPG)
+![](https://i.ormos.uk/9e/39/9e3967d0e3229a8a1947414336e27195dd3dd3ef0c1d5c57c87bf43ac181595d.jpg)
 
 Sunday was a perfect day.
 
@@ -309,4 +309,4 @@ I will never forget the last draft we shared, and I will never forget our dear f
 
 –Alison Luhrs, associate community manager for *Magic Online*
 
-![](http://media.wizards.com/2015/images/daily/Chicken_BW.JPG)
+![](https://i.ormos.uk/15/b9/15b964597a516279e85fe00af78b83935d48b5e01f87e5e9edda99dd05603767.jpg)

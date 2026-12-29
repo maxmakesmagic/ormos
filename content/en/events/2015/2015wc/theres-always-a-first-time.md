@@ -56,7 +56,7 @@ render_recovery: []
 
 Manfield told me later, "That was the best assembly of eight players I've ever sat down with." He said, "I already get nervous; I'm just a nervous person normally, but much more here." It's a harrowing feeling, but he was not alone, feeling uneasy in the room, not even close.
 
-![](http://media.wizards.com/2015/events/2015wc/ft_startofday.jpg)  
+![](https://i.ormos.uk/6d/ac/6dac8099b0077a19271e11ce680940dff1e817ab56e7aad26e453a25f521266c.jpg)\
 *As the day got underway, Rietzl may have joked about it, but a number of players sitting at the draft feature table were understandably nervous in their first World Championship.*
 
 This weekend, exactly half the field is made up of players who've never been to the World Championship before. (7) Ari Lax, (15) Joel Larsson, Magnus Lantto, Martin Dang, Thiago Saporito, Martin Müller, (17) Steve Rubin, (9) Brad Nelson, Antonio Del Moral León, Stráský, Manfield, and even Player of the Year (2) Mike Sigrist are all sitting in the hallowed halls for the first time.
@@ -79,7 +79,7 @@ As the North American Top Pro Point–getter Brad Nelson said, "This literally f
 
 "We're like Little League…it's T-Ball over here," Lax concluded.
 
-![](http://media.wizards.com/2015/events/2015wc/ft_firsttimers.jpg)  
+![](https://i.ormos.uk/bf/c9/bfc90737cf37fab2cae754e9e84b6ba6987cdc78fb27f0e4671e6de5eea7b1ae.jpg)\
 *World Championship first-timers (left to right): Steve Rubin, Seth Manfield, Brad Nelson, Ondřej Stráský, Ari Lax.*
 
 And that's just the preparation. That's before people have even gotten the site!

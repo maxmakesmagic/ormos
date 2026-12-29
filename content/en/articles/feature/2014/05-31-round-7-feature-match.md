@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This would be the first round that Tulio Jaudy, Guilherme Merjan, and Carlos dos Santos Esteves were the reigning Kings of the Hill. They had just come off of dethroning Hervas, Gaston, and Piratelli just one round ago, and they looked sharp. Jaudy had a great breakout event at Grand Prix Buenos Aires 2008 with an 18th place finish, even going on to secure himself a spot at Worlds in 2010. He most recently won a PTQ for Pro Tour *Journey into Nyx* but was unable to attend the Pro Tour. His teammates are two other very good Brazilian players who were actually pointed out by Willy Edel as players that I should keep my eye on. Facing them down this round are Nicolau Maldonado, Leonardo de Castro, and Henrique Bejgel.
 
-![](http://media.wizards.com/events/2014/gpsao14/Rd7_KotH.jpg)
+![](https://i.ormos.uk/6c/22/6c22945b34e0b188aa8c69f7486ddca7171f1f0a82dc51329857bede27dd67f4.jpg)
 
 *Esteves/Merjan/Jaudy on the left, Bejgel/de Castro/Maldonado on the right*
 
@@ -83,7 +83,7 @@ In the second game, Jaudy's [Harvestguard Alseids](https://web.archive.org/web/2
 
 That all came crashing down when Maldonado cast [Anthousa, Setessan Hero](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anthousa%2C+Setessan+Hero). He had played the powerful Green rare in the first game, when it didn't matter, but, in this case, it most certainly did. A [Savage Surge](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Surge) on Anthousa allowed Maldonado to attack with thirteen creatures, threatening to win the game in one fell swoop. Jaudy tried to line his blockers up as best as he could, but, after a few minutes of wracking his brain about it, realized it was futile and conceded.
 
-![](http://media.wizards.com/events/2014/gpsao14/Rd7_Anthousa.jpg)
+![](https://i.ormos.uk/06/f9/06f9d10c13a571382de0f7494edff48ea5c0e732ab08ac08b4ea764d013c1ced.jpg)
 
 "This certainly did lead to one [Savage Surge](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Surge)..."
 
@@ -105,7 +105,7 @@ The slow grind of the first game was replaced with blazing speed in the second. 
 
 [Ornitharch](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornitharch), but the damage was done. Skirmishers kept it out of the picture as the early advantage snowballed into a win.
 
-![](http://media.wizards.com/events/2014/gpsao14/Rd7_Hoplite.jpg)
+![](https://i.ormos.uk/a3/17/a3175ff5c551f39d9ce1b004da7e5b3e4e311ba1a55bc180371f369e6f0d5284.jpg)
 
 Merjan and de Castro' dueling Hoplites.
 

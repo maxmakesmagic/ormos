@@ -124,7 +124,7 @@ render_recovery:
 
 Sixteen players are poring over the latest iteration of the **Magic Online** Cube as they prepare for the [**Magic Online** Championship](/en/events/2013/mocs2012/2012-magic-online-championship-event-information) , which will be taking place at PAX East next weekend—which we will be streaming to you live—to see if they can wrest the trophy from the hands of reigning champion Reid Duke. We caught up with a handful of the competitors [a few months back](/en/articles/theweekthatwas/2012/12-07-meet-the-mocs-2013-edition), but with the full roster set, all the formats laid out in front of us, and the event looming on the horizon, it seemed like a fine time to check in with more of the people we will be getting to know throughout the coverage next weekend. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw238_vandervegt.jpg)  
+![](https://i.ormos.uk/1f/3c/1f3c20c5f4875e30170ea3f49be421a1b39a694bd8a31c3d8c82688cce91dceb.jpg)
 
 If you follow people who regularly stream **Magic** events you are likely aware of Season 5 winner Jan van der Vegt who goes by the name Dzy on **Magic Online**. The twenty-five-year-old student from Amsterdam does not even recall where his online persona originates, only that is was an online nickname that he has had since his early teens. As a **Magic** player, he was involved with the game on and off since *Urza's Saga* until he returned a couple of years ago and started playing **Magic Online** regularly. Offline, he has a Top 16 at [Grand Prix Amsterdam](/de/events/2011/gpams11/grand-prix-amsterdam-2011-final-standings) and qualified and played at [Pro Tour *Dark Ascension*](/en/events/2012/ptdka12/kibler-triumphs-in-epic-pro-tour). 
 
@@ -215,7 +215,7 @@ Following in the footsteps of Reid Duke and becoming a fixture on the Pro Tour w
 
 "I've met a lot of awesome people via **Magic** and that's what I like a lot," he said. "So hopefully I do well at a PT and get to Play the Game, See the World." 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw238_pardee.jpg)  
+![](https://i.ormos.uk/f5/21/f5215bed0d852141dab3496929735991384cfc179e91ff4b4bad2b676f103935.jpg)
 
 Sam Pardee is a web designer from Berkeley, California, who goes by the online name Smdster—which is a combination of misclicking on his own initials and his dad's last name. The Early Times clan member has been playing online since 2008 but has been playing the game of **Magic** since *Ice Age*. 
 
@@ -302,7 +302,7 @@ Pardee has been working with some people from ChannelFireball to prepare for the
 
 Pardee is in fine form heading into the MOCS, with a PTQ win for [Pro Tour *Dragon's Maze*](/en/articles/event-coverage/undated/qualifiers-for-pro-tour-dragons-maze) and a finals appearance at [Grand Prix Toronto](/en/events/2012/gptor12/edel-tops-toronto). He is sitting on 16 Pro Points and will need a couple of strong finishes to fulfill his goal of reaching Gold status this season. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw238_hartman.jpg)  
+![](https://i.ormos.uk/c3/2a/c32a285d6b913e895d7d484255960e4f010e94d032f87edb520654d9bc490402.jpg)
 
 Season 9 saw Christophe Hartman, a thirty-four-year-old systems administrator from Phoenix, Arizona, win the **Magic** 2013 Sealed Qualifier. He goes by the name cozmo when playing online—the name is a reference from the movie Sneakers—and has had his account for more than a decade. He has been playing **Magic** offline for almost as long as it has been around. 
 
@@ -314,7 +314,7 @@ Playing in the MOCS is the clear highlight of Hartman's career but he knows he i
 
 "Unfortunately, one of my disadvantages is the amount of time I'm able to spend preparing for the MOCS. Having a full-time job and a family limits my available time to focus on practicing. I also don't have a group of people that I can prepare with, so I spend any available practice time playing on **Magic Online** or watching streams on twitch. I also read the DailyMTG section and keep eye on the What's Happening section of the **Magic Online** website." 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw238_shaun.jpg)  
+![](https://i.ormos.uk/32/af/32afdd158b2df711349d960662a28e9fe6565b6028bcfc4b5c3683b6a276bf80.jpg)
 
 Season 10 brought us Shaun McClaren, a twenty-five-year-old from Alberta, Canada. He goes by the name ArsenalMunch on **Magic Online**, which is an anagram of his name. McClaren was a Canadian Nationals finalist [in 2007](/en/events/2007/canat07/pharmacy-student-has-the-prescription-for-victory) and recently picked up a virtual blue envelope when he won a"**Magic Online** PTQ for Pro Tour *Dragon's Maze*. After winning the MOCS he wrote [a highly entertaining article](http://www.starcitygames.com/article/25517_a-doorkeeper.html) about the event for StarCityGames.com. 
 
@@ -414,7 +414,7 @@ Holm is making sure to play plenty of *Gatecrash* Sealed and as much Standard as
 
 "I think Cube will be my 'worst' format. Mostly because it's hard to get in practice without being able to play with the Cube online," said Holm, who was positive about the changes made to the Cube. "I have played a lot of Cube the last time it was around so I have a decent feel for it. I think the biggest change is the adding of a lot of new lands. Bounce lands, Alara tri-lands, filter-lands from *Shadowmoor*, and the *Mirage* fetchlands. That's a lot of fix being added. Apart from that, I think this change will make decks even more powerful than they were before. A lot of the cards you would play 40% of the time are being removed while the cards that take their place are cards you want to play 70% of the time." 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw238_pinazo.jpg)  
+![](https://i.ormos.uk/6e/e9/6ee96fbb7b9d5c1607d767a47a431bebd2e1c07429892684e1b0e9f401f24d59.jpg)
 
 The final season of the MOCS went to a thirty-three-year-old electronics engineer from Barcelona, Spain. Jorge Pinazo (painas on **Magic Online**) has been playing the game since he was drawn into it when watching his chess buddies play the game. 
 

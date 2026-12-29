@@ -71,7 +71,7 @@ Commons are the bread and butter of *Magic*. Mythic rares and rares may be splas
 
 And they have a potent place even in Commander.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ROE_Might-of-the-Masses.jpg)
+![](https://i.ormos.uk/5d/3c/5d3c81d182507449af7b93fd540a3d08207f6373781659ba6ba6ee3979514621.jpg)
 
 [Might of the Masses](https://web.archive.org/web/20151203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Might+of+the+Masses) | Art by [Johann Bodin](https://web.archive.org/web/20151203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Johann+Bodin%22%5D)
 

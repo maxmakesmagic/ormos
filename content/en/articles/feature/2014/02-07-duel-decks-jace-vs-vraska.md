@@ -69,9 +69,9 @@ archive_source:
   sha256: 901ed6968dd588428fd7d96ac9a22e82b38bb1ba3ce6c850a454ab497250ddf5
 render_recovery: []
 ---
-![Jace vs. Vraska Duel Deck Header](http://media.wizards.com/images/magic/tcg/products/ddm-jvv/EN_DDM_JaceVsVraska_Header.jpg)
+![Jace vs. Vraska Duel Deck Header](https://i.ormos.uk/73/84/738443f17b8714d4df88097840af27decca0275860dff8b7c1ff26fd679e71c2.jpg)
 
-![](http://media.wizards.com/images/magic/tcg/products/ddm-jvv/EN_DDM_JaceVsVraska_ProductShot.jpg)  
+![](https://i.ormos.uk/4d/86/4d863a1874920f938af2ffed021d5c0a3613a2cf0d79555b77255099fcd238aa.jpg)
 
 Collector's Highlights
 
@@ -102,9 +102,9 @@ Each of the cards in the two 60-card decks will be black-bordered and tournament
 
  *In the wrong hands, Vraska’s skills could destabilize an entire world. With a few key assassinations, suspicions would lead to accusations, and accusations could lead to war. Jace, the caretaker of Ravnica’s peace, refuses to let that happen.* 
 
-![](http://media.wizards.com/images/magic/tcg/products/ddm-jvv/DDMRare_GathererSymbol_Large.png)  
+![](https://i.ormos.uk/c6/de/c6debfe892f63d5707216c4973f4c4029df5217ecdd83e4a03b1f8be19801a3c.png)
 
   
-![](http://media.wizards.com/images/magic/tcg/products/ddm-jvv/DDM_JaceVsVraska_PWCards.jpg)
+![](https://i.ormos.uk/0f/4f/0f4f8305114ee7a0bd322956bcfca66c6b0836fe108c416065100844def316c1.jpg)
 
-<table><tbody><tr><td><img src="http://media.wizards.com/images/magic/tcg/products/ddm-jvv/DDM_JaceVsVraska_BG.jpg"><p> Art by <a href="https://web.archive.org/web/20140207000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Igor%20Kieryluk%22%5D">Igor Kieryluk</a></p></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/41/6e/416e58881788c611f9b2d369516e2322f487d8343cd4442bd71cf382251d3c6e.jpg"><p> Art by <a href="https://web.archive.org/web/20140207000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Igor%20Kieryluk%22%5D">Igor Kieryluk</a></p></td></tr></tbody></table>

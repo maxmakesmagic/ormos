@@ -213,7 +213,7 @@ render_recovery:
 ---
 Welcome to Selesnya Week here on DailyMTG.com. Today, I'm going to take a look at two of the more overlooked formats played on **Magic Online**, Pauper and Legacy. We'll start with a look at the **Magic Online** Legacy metagame. The **Magic Online** Legacy metagame was full of combo decks a few months ago, but that all seems to be changing. Blue-Red-Green (aka "RUG") Delver decks and other more controlling brews are rising to the occasion and ruining the combo decks' chances at victory. I believe this could be the perfect time for a Selesnya uprising in **Magic Online**'s Legacy landscape. We're going to jump into a full metagame analysis of Pauper after our Legacy discussion. Bushwhacker Storm is flexing its muscles again. Savvy players are packing Seismic Shudder and other similar effects, but it seems like the Storm deck has all the necessary tools to power through the available hate. Let's get right into it! 
 
-![](http://media.wizards.com/images/magic/daily/pr/pr215_knight_of_the_reliquary.jpg) 
+![](https://i.ormos.uk/77/36/77368272a613de4ba1d37a47b5124411c1fd68f8ebd402f204591bd622318973.jpg)
 
 Knight of the Reliquary | Art by [Michael Komarck](https://web.archive.org/web/20121004000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22michael+komarck%22])
 
@@ -399,7 +399,7 @@ Legacy is gaining momentum on **Magic Online** and the format is fun and excitin
 
 Pauper has become one of the more popular Constructed formats on **Magic Online**. Pauper decks have become very powerful and the lack of multi-situational/powerful disruption makes the format ripe for combo to rise to the top. Here's a breakdown of the decks that managed to go 4–0 in Pauper Daily events this past weekend: 
 
-![](http://media.wizards.com/images/magic/daily/pr/pr215_standard_chart.jpg)  
+![](https://i.ormos.uk/40/08/4008fe55a5276352b07606da70e170bcf76790bdd24554e369fafca35ee7d11d.jpg)
   
 
 <section class="archive-deck" data-deck>
@@ -695,4 +695,4 @@ PS: I tried a new layout for my Legacy discussion this week and I'd like to know
 
 * * *
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_LeagueBegin_Top_2.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_LeagueBegin_leftOfButton.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_LeagueBegin_Button_Static.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_LeagueBegin_RightOfButton.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_LeagueBegin_Bottom.jpg)
+![](https://i.ormos.uk/8e/ce/8ece3149d9ccfe8bba7af4f8cd62c098b6cd922b2f45a1a65ed239dc707166fc.jpg) ![](https://i.ormos.uk/6f/53/6f53e43ba9e54ba4dc56735a15cf36772847783f2fcc56443e3c4f38e44b1623.jpg) [![](https://i.ormos.uk/83/55/83558896f937dd5697039250b65439718a41c2954cf95a7c401671b343a85f5e.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](https://i.ormos.uk/d3/c2/d3c2f2ad9f87eacc5fe8ee64fc49d287f97dbdb175c9c64593c583d58e2d54c8.jpg) ![](https://i.ormos.uk/42/14/4214ac2c49b31e4b503eaf7a29c84431218e2258b1729a7a4cb07ea0ca36d456.jpg)

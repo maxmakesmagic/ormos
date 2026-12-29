@@ -58,7 +58,7 @@ Their decks were obviously insane, each in its own way. That is, Kazanskis's pla
 
 **The Games**
 
-**![](http://media.wizards.com/2016/events/gpbar16/sf1_saadi.jpg)**
+**![](https://i.ormos.uk/53/90/53901d6dc23f1a181152c60a498e050796639224f9ed68b056ca576122b5655a.jpg)**
 
 Kazanskis, playing first due to his higher finish in the Swiss, led with [Ghoulcaller's Accomplice](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghoulcaller%27s+Accomplice), [Vampire Noble](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Noble), and [Stromkirk Mentor](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stromkirk+Mentor), all while Saadi was still sorting his mana with [Fork in the Road](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fork+in+the+Road).
 
@@ -74,7 +74,7 @@ Saadi cast [Kindly Stranger](https://web.archive.org/web/20160417000000/https://
 
 Mehdi Saadi 1-1 Viktors Kazanskis
 
-![](http://media.wizards.com/2016/events/gpbar16/sf1_kazanskis.jpg)
+![](https://i.ormos.uk/ea/4b/ea4b9af2ef76de544321b53cb52c013edd5f62b3c5f67b1408460b000a861e27.jpg)
 
 By the deciding game, the transformation of Saadi's deck to the aggressive side seemed complete. His opening of [Thalia's Lieutenant](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%27s+Lieutenant) plus [Tooth Collector](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+Collector) not only gave him 5 power by turn three, he was also able to kill Kazanskis's [Rancid Rats](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancid+Rats)!
 

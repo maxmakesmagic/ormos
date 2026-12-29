@@ -83,7 +83,7 @@ There are a number of things. First off, I think we should try to limit the numb
 
 Likely not, much in the same way that each of the individual pieces of Kaldra were a little weak on their own. The card is really intended to be part of a package, even if you haven't seen all the pieces yet. But don't worry; we're not pulling your leg. God-Pharaoh's Gift is in *Hour of Devastation*.
 
-![Gate to the Afterlife](http://media.wizards.com/2017/images/daily/cardart_AKH_Gate-to-the-Afterlife.jpg)
+![Gate to the Afterlife](https://i.ormos.uk/08/e7/08e7545330936770ff79296d6663e5857d1a937c340c01ffdc0ab7b8158abfac.jpg)
 
 [Gate to the Afterlife](https://web.archive.org/web/20170526000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gate+to+the+Afterlife) | Art by [Christine Choi](https://web.archive.org/web/20170526000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Christine+Choi%22%5d)
 

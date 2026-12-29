@@ -89,7 +89,7 @@ Owen Turtenwald remains in the lead after his decision to follow Luis Scott-Varg
 
 Instead Owen has feasted on Grand Prix Sundays, with six Top 8 finishes over the course of the season. That number matches Yuuya Watanabe's 2009 season and exceeds Kai Budde's 2001-2002 season, years in which both players took home the Player of the Year hardware. After making the Top 8 with Extended in Atlanta Owen has been all over the format map with Top 8 finishes playing Standard ([Dallas/Ft. Worth](/en/events/2011/gpdal11/shiels-stands-alone-in-dallas)), Scars Block Limited ([Denver](/en/events/2011/gpden11/vidugiris-victorious-in-denver)), Legacy ([Providence](/en/events/2011/gppro11/a-legacy-champion-descends-from-jupiter)), Standard ([Singapore](/en/events/2011/gpsin11/da-rosa-reigns-supreme-in-singapore)), and finally *Innistrad* Limited ([Santiago](/en/events/2011/gpsan11/ghoulcallers-chants-of-victory-in-chile-for-pinto)). A historic seventh Top 8 would go a long way to cementing the title for Owen this weekend.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw143_martin1.jpg)  
+![](https://i.ormos.uk/dd/58/dd5808010467678d12c24064775132e2e6ae378cfb9dc5015d8bc8efb851f0a9.jpg)
 
 Martin Juza has leapfrogged over more than half a dozen players in the last couple of weeks. I thought he was crazy when I saw him at the Santiago airport about to depart for [Hiroshima](/en/events/2011/gphir11/juza-the-hero-in-hiro) after staggering into Chile from the previous weekend in Australia. To his credit, the travel just seems to make him stronger. After a 99th-place finish in [Brisbane](/en/events/2011/gpbri11/neeman-stays-on-top-in-australia), he pulled off a Top 8 in Chile and then managed to win Hiroshima despite it being a Constructed event for the Limited specialist. They were the third and fourth Top 8s of the season for Juza—who, like Owen, has not made the Top 8 of a PT yet this season—and he heads into San Diego just two points off the lead.
 
@@ -115,7 +115,7 @@ Yuuya is already the only player to have both a Rookie of the Year and Player of
 
 Shouta Yasooka won the title in 2006 and has always been a force to be reckoned with as a **Magic** player, but he has been quietly and steadily marching toward the front of the pack throughout the year. He has finished in the top 32 of all three Pro Tours so far this season and has three Grand Prix Top 8s as well, including a win at [GP Kobe](/en/events/2011/gpkob11/holy-cow-shouta-back-on-top) over former World Champion Makihito Mihara. His under-the-radar resurgence has certainly gotten me reevaluating Yasooka for when Hall of Fame ballots get distributed next year. He is only 10 points off the lead, winning a second Player of the Year title—or just getting a second career Pro Tour Top 8—would go a long way toward earning my vote.
 
-![](http://media.wizards.com/images/magic/daily/events/worlds2010/top8_paulo.jpg)  
+![](https://i.ormos.uk/49/98/4998b624d88c38c8e298147f12884500e84bc34dfaace5ec7c4bb0ab254c48ce.jpg)
 
 Paulo Vitor Damo da Rosa, much like LSV, has done pretty much everything there is to do in the game of **Magic**, from Nationals to Grand Prix to Pro Tour Champion. He has racked up Pro Tour Top 8s at a historic pace, but he has not won a Player of the Year race. He finished 3rd last year and came within a match of winning the whole thing. The year before that he placed 5th in the race after finishing 9th in 2008. He keeps getting closer.
 

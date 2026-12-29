@@ -62,7 +62,7 @@ render_recovery: []
 ---
 *The Brothers' War* highlights the devastating conflict between Urza and Mishra. This war spanned decades and continents, shaping the lives of the two men, the fate of their nations, and the history of their plane. It's an epic so large that we couldn't fit it into a single event!
 
-![The Brothers' Brawl event, December 2–9](https://media.wizards.com/2022/images/daily/hero_brothersbrawl.jpg) 
+![The Brothers' Brawl event, December 2–9](https://i.ormos.uk/40/41/4041815f807ed2ff12ae354c3d449d0d1c8d39cec5b5d1cb3c4055617a535542.jpg)
 
 Join Urza's Armies or Mishra's Forces (or both!) December 2–9 in The Brothers' Brawl and square off using Historic Brawl decks each helmed by a legendary brother and their allies. Each event has ten schematic card styles you can collect.
 
@@ -129,10 +129,10 @@ Here are just a few you can win:
 
 ### Mishra's Forces Card Style Examples
 
-![Phyrexian Processor schematic card style](https://media.wizards.com/2022/images/daily/mishra_hqg42auxe8q.png) ![Ichor Wellspring schematic card style](https://media.wizards.com/2022/images/daily/mishra_y3rdbmpj9ut.png) ![Ramos, Dragon Engine schematic card style](https://media.wizards.com/2022/images/daily/mishra_ybkxyc5dm83.png)
+![Phyrexian Processor schematic card style](https://i.ormos.uk/49/96/4996f85b71f586eb901f371fe6a908df80a3478d62653b76d2544a430c657a63.png) ![Ichor Wellspring schematic card style](https://i.ormos.uk/6d/14/6d14b69c2d8de0a59b605775999ea78630c6c22b6ee196fdddc7b50175e98014.png) ![Ramos, Dragon Engine schematic card style](https://i.ormos.uk/53/61/53619039fb6b14d49843b3e3026e3d98b0bff208e723abc4a78429e419975f6c.png)
 
 ### Urza's Army Card Style Examples
 
-![Key to the City schematic card style](https://media.wizards.com/2022/images/daily/urza_chcd6b49ew8.png) ![Self-Assembler schematic card style](https://media.wizards.com/2022/images/daily/urza_dxvsmnuq52z.png) ![Ornithopter schematic card style](https://media.wizards.com/2022/images/daily/urza_gfga4djykfm.png)
+![Key to the City schematic card style](https://i.ormos.uk/4e/70/4e7098ea84dab64dd8f7cb027fbe8c431c49e380ddf23fe44c4a35e47c1182ea.png) ![Self-Assembler schematic card style](https://i.ormos.uk/f2/7e/f27e62f03850f24518446ffead77df5deaaf1755515ae2ba900144f9402b309f.png) ![Ornithopter schematic card style](https://i.ormos.uk/ed/ab/edab7ae39f94b6e3cfa09c8ba351ee9db6eaf27dfa5dc30670673c264f5f2f22.png)
 
 Entrants for each event will receive any remaining card styles when the event ends, but the more you play and win, the faster you'll complete your set of card styles!

@@ -66,7 +66,7 @@ Butakov compared it to other sports. "You have like football and other sports," 
 
 "We want to do the best," Belova said, glancing around to her teammates.
 
-![](http://media.wizards.com/2014/events/2014WMC/r1_russia.jpg)
+![](https://i.ormos.uk/18/ce/18ce2652186c68790749a5c834acfff6c93eb162832fb9be93bf056bf7279bce.jpg)
 
 *Team Russia, captained by Dmitriy Butakov, gets set into their first match of the tournament.* 
 
@@ -78,7 +78,7 @@ Solving Team Sealed is always a tricky proposition, but *Khans of Tarkir* amplif
 
 France took an approach that scaled up in colors across the decks. Kevin Sauvageon packed a strictly green-blue deck with a little evasion in blue but plenty of end-game fatties and the tricky spells—Savage Punch, Awaken the Bear, Dragonscale Boon—that took advantage of them. Captain Jérémy Dezani was focused on an aggressive red-white deck, splashing a touch of black for the likes of Ponyback Brigade. Removal and tricks, like three copies of Feat of Resistance, meant he could both keep his creatures around and force through the last few points of damage.
 
-![](http://media.wizards.com/2014/events/2014WMC/r1_france.jpg)
+![](https://i.ormos.uk/e0/c0/e0c084f6a782e63d0ce022122117dc4c8b41da78c71771ee336ae25c65484c28.jpg)
 
 *Team France, captained by Jérémy Dezani, sought consistency among all else.* 
 
@@ -104,7 +104,7 @@ Dezani came out of the gate quick, with Monastery Swiftspear, Alabaster Kirin, M
 
 Dezani had one of his own, and used it to ensure Heart-Piercer could clear away a morphed Abzan Guide. Armament Corps was her follow up, providing a stiff ground defense alongside Chief of the Scale.
 
-![](http://media.wizards.com/2014/events/2014WMC/r1_belova.jpg)
+![](https://i.ormos.uk/54/9b/549b816e81eaa8af2239795b816a19d6b3db0674cdfff7e441bd583f9cb4cc7f.jpg)
 
 *Zoya Belova seeks a solution to her opponent's aggressive start.* 
 
@@ -120,7 +120,7 @@ As Belova and Dezani shuffled, Butakov and Sauvageon plowed ahead. Butakov's str
 
 Dezani started that second game with just five cards. While Seeker of the Way threatened to gain Dezani life, Belova's steady stream of creatures and a timely Feat of Resistance kept her ahead on the race early. With plenty of flying – Alabaster Kirin and Sultai Scavenger – she continued to pressure the captain of France and kept his life total down despite his tricks: Act of Treason became a way to force Belova to trade her Mardu Hordemate in against her own Chief of the Scale, and leaning on Hordeling Outburst Dezani preserved his life on the next counterattack.
 
-![](http://media.wizards.com/2014/events/2014WMC/r1_dezani.jpg)
+![](https://i.ormos.uk/a2/fb/a2fb7930eab56a1a4496e1dfc04c7651a30f79bb7f82a117af0672d0b2e04542.jpg)
 
 *Dezani attempts to recover from a rough start in the second game.* 
 

@@ -127,7 +127,7 @@ Jhoira emerged from the lower decks, two human technologists at her heels. She r
 
 Jhoira waved. "Fire!"
 
-![](https://media.wizards.com/2022/images/daily/5d2yc2sufwq.jpg)
+![](https://i.ormos.uk/76/99/76997bd4d5afe12fb99496cb168efe6c381db295954d723d39344d087e23e20e.jpg)
 
 Art by: [Sidharth Chaturvedi](https://web.archive.org/web/20220818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Sidharth%20Chaturvedi%22])
 
@@ -203,7 +203,7 @@ With a savage growl in reply, Ajani turned and laid into the Phyrexians.
 
 Grappling hooks launched from the *Golden Argosy* as it drew in close to the Mana Rig. The Phyrexians still climbing the sides were crushed as the *Golden Argosy* ground into position alongside the Mana Rig's stern section. The crew from the *Argosy* threw planks across to bridge the gap, and Jaya led the charge, followed by Danitha Capashen in her house's colors and Radha with her people's battle cry on her lips. Keldon warriors and Benalish knights poured from the *Argosy* onto the Mana Rig's decks. They laid into the Phyrexians with their massive blades, cleaving the creatures into spare parts.
 
-![](https://media.wizards.com/2022/images/daily/7t38wz3m3zg.jpg)
+![](https://i.ormos.uk/b3/61/b361531486a016990dad96cc98eb35edb561a8db7efb190aa2c5e8f420572ac9.jpg)
 
 Art by: [Zoltan Boros](https://web.archive.org/web/20220818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Zoltan%20Boros%22])
 
@@ -275,7 +275,7 @@ Jaya made a noise of disbelief. Teferi stepped forward. Noâ€”Ajani couldn't beâ€
 
 Ajani's good eye widened with horror. He shook his head in denial and mouthed *no, no, no* gripping his own arms as if he could restrain the Phyrexian fibers beneath his skin and prevent them from emerging. But they engorged, ripping open muscle and fur, to reveal a sleek, dense Phyrexian musculature that had been installed beneath his own.
 
-![](https://media.wizards.com/2022/images/daily/7xccxja2pmY.jpg)
+![](https://i.ormos.uk/9f/7f/9f7f9570107c8faaef8a4ec635461c381d1b18b4a3ef124ccede59aa188fa722.jpg)
 
 Art by: [Victor Adame Minguez](https://web.archive.org/web/20220818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Victor%20Adame%20Minguez%22])
 
@@ -293,7 +293,7 @@ Teferi raised his hands, his magic slowing Ajani's attack. Karn rushed the leoni
 
 Jaya coughed. "Maybe. But not alone." Fire poured outward from Jaya's body, a white and scarlet conflagration; Ajani snarled and leaned back, his fur burning away to reveal blackened wires and cables below the skin, the air filling with the reek of charred oil. With a thrust of his ruined hand, he hurled Jaya over the edge of the Mana Rig.
 
-![](https://media.wizards.com/2022/images/daily/rz3m5uvqkvf.jpg)
+![](https://i.ormos.uk/0d/c1/0dc11866bc815697829b3fdde61ad09fc2e9b7bedfa14cbd689bc6a20a97abe2.jpg)
 
 Art by: [Ekaterina Burmak](https://web.archive.org/web/20220818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Ekaterina%20Burmak%22])
 

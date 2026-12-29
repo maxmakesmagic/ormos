@@ -61,7 +61,7 @@ render_recovery:
 Not all Commander questions come directly to me.  
   
 
-![](http://media.wizards.com/images/magic/daily/ct/2014/ct_wk07_287_cardart_questionelemental.jpg)
+![](https://i.ormos.uk/d3/04/d304c5dffe794e64df1f691436baf9560930c95d4dfdd7766e33a57d080bc53a.jpg)
 
 [Question Elemental](https://web.archive.org/web/20140220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Question+Elemental) | Art by [Edward P. Beard, Jr.](https://web.archive.org/web/20140220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Edward+P.+Beard%2c+Jr.%22%5D)
 

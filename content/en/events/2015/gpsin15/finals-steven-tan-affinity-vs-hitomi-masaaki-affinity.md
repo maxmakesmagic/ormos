@@ -76,7 +76,7 @@ Masaaki was ready with [Galvanic Blast](https://web.archive.org/web/201506280000
 
 A second [Cranial Plating](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating) and [Spellskite](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) was the final nail in the coffin for Tan.
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_Finals_Masaaki.jpg)  
+![](https://i.ormos.uk/59/7d/597de95c2966c04828b3980efd73ed2f0a8bcca6fcec7b215edaf37799f58e40.jpg)\
 *Hitomi Masaaki takes the first game with triple [Galvanic Blast](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast).* 
 
 **Steven Tan 0 – Hitomi Masaaki 1** 
@@ -89,7 +89,7 @@ Masaaki did not have the [Galvanic Blast](https://web.archive.org/web/2015062800
 
 Masaaki had [Ancient Grudge](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Grudge) to kill both [Arcbound Ravager](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) and [Steel Overseer](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Overseer). Regardless, Tan had the board advantage, backed up with [Dispatch](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispatch) and [Wear & Tear](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wear+%2F%2F+Tear). It was certain that Masaaki could not recover from that ill-fated series of mulligans.
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_Finals_Tan.jpg)  
+![](https://i.ormos.uk/e7/ef/e7efc5d9e71a84c6794b6c7b1eb14bce6f44a4e6ac55884d6768c572db93b464.jpg)\
 *Steven Tan capitalizes on his opponent's mulligans and equalizes the score.* 
 
 In under five minutes, Tan had forced the rubber game!

@@ -87,4 +87,4 @@ Win or lose, Team Series success or not, the captain is confident in the way the
 
 "You're definitely going to see us next season," Soorani promised.
 
-![](http://media.wizards.com/2017/events/teamlogos/lingering_souls.jpg)
+![](https://i.ormos.uk/74/a5/74a528f656c893c3915ec65c4a294207cb387fb88400ef0c79c89f4a8e2a7050.jpg)

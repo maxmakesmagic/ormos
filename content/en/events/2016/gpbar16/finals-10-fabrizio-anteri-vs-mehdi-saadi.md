@@ -60,7 +60,7 @@ On the other side of the table, we had Mehdi Saadi, a 24-year-old pharmacy stude
 
 **Game 1**
 
-**![](http://media.wizards.com/2016/events/gpbar16/finals_anteri.jpg)**
+**![](https://i.ormos.uk/ac/a0/aca0ecc1151610c6802b0eceee0b0121ff45ce4991fc7e0ab73b93e0efbddb28.jpg)**
 
 Saadi was on the play because he had finished higher in the Swiss rounds, but Anteri was on board quickly with [Gibbering Fiend](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gibbering+Fiend), [Geier Reach Bandit](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geier+Reach+Bandit), and [Howlpack Wolf](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howlpack+Wolf).
 
@@ -74,7 +74,7 @@ Fabrizio Anteri 1 – Mehdi Saadi 0
 
 **Game 2**
 
-**![](http://media.wizards.com/2016/events/gpbar16/finals_saadi.jpg)**
+**![](https://i.ormos.uk/cd/68/cd680c85b090c3c5154a052166e95bcd7042e3d516da49a7d6a2065bd86bb586.jpg)**
 
 The second game lasted much longer, but for most of the game it seemed like Anteri didn't stand a chance. Saadi seemed to have it all: He gummed up the board with creatures like [Moldgraf Scavenger](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moldgraf+Scavenger) and [Stallion of Ashmouth](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stallion+of+Ashmouth). He generated value with [Tooth Collector](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+Collector) and [Macabre Waltz](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Macabre+Waltz). And he started to make tokens with [Call the Bloodline](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+the+Bloodline).
 

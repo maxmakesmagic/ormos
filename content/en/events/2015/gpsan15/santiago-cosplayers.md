@@ -56,31 +56,31 @@ Grand Prix Santiago was well supported by the cosplay community. We had a chance
 
 **Liliana ([Eva Ortega](https://www.facebook.com/faunacosplay))**
 
-![](http://media.wizards.com/2015/events/gpsan15/gpsan15_cp_liliana_healer.jpg)  
+![](https://i.ormos.uk/95/19/9519e9b92711c3311d7ddec6f1bfffc3da7e3bd0e55ce506d7c1043f48ee7763.jpg)\
 *Eve Ortega as [Liliana, Heretical Healer](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%2C+Heretical+Healer)*
 
-![](http://media.wizards.com/2015/events/gpsan15/gpsan15_cp_liliana_necromancer.jpg)  
+![](https://i.ormos.uk/48/e1/48e17a3bae7f5dfdb3b0916f95ad71945e8b4ffeac099868b3700fc9e8c4863d.jpg)\
 *Eve Ortega as [Liliana, Defiant Necromancer](https://web.archive.org/web/20150829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%2C+Defiant+Necromancer)*
 
 “I have been doing cosplay for four years. I taught myself photo editing with a friend, and then taught myself leatherworking, making custom costume for theatre. Then a friend told me about cosplay; I saw her pictures and I fell in love with the idea. So I started making my own costumes. I picked Liliana because I love strong women - I feel well represented by her. I also love graveyards!”
 
 **Nissa ([Claudia Sepulveda](https://www.facebook.com/LabdyCosplay))**
 
-![](http://media.wizards.com/2015/events/gpsan15/gpsan15_cp_nissa.jpg)  
+![](https://i.ormos.uk/92/64/9264417ed6acc39e1f611beadab7c1e68d5211ba020d6e16d350d4a537dd4e64.jpg)\
 *Claudia Sepulveda as Nissa*
 
 “I like impersonating, making the costumes, and hanging out with people. I was at an event and I liked the people doing cosplay, and wanted to do it myself. I taught myself how to make costumes. I chose Nissa because she’s a warrior, she’s bonded to nature, and I love the elvish traits that Nissa has.”
 
 **Jace ([Vicente Peromarta](https://www.facebook.com/agrarianmaik))**
 
-**![](http://media.wizards.com/2015/events/gpsan15/gpsan15_cp_peromarta.jpg)**  
+**![](https://i.ormos.uk/01/65/016502d028b512f9ab65ccd5685adfc75fc776c4c22545a30672afe22af3c23f.jpg)**\
 *Vicente Peromarta as Jace*
 
 “I always wanted to cosplay; I like the geek world around Magic and the artistic feel of cosplaying. But I needed to find something that would match my physical appearance. I thought Jace was the perfect planeswalker to cosplay for me. I really like magic and magicians, so I thought Jace was just right for what I wanted to do.”
 
 **Avacyn ([Lucy Moon](https://www.facebook.com/lucy.luna.moon))**
 
-**![](http://media.wizards.com/2015/events/gpsan15/gpsan15_cp_avacyn.jpg)**  
+**![](https://i.ormos.uk/ee/b6/eeb6d1114241f826f2da7b713441c6af0a45e7684e2b35224a93df484bb0839c.jpg)**\
 *Lucy Moon as Avacyn*
 
 “My best friend from school, he’s a cosplayer too. He insisted to me so much that we had to cosplay together, and I loved it. That was three years ago. Now I’m doing it more professionally, getting paid for it. I picked Avacyn because I looked at her artwork and I was, like, woah! I’d never done something with wings and armour, it was a personal challenge. It was awesome, I hope I pulled it off.”

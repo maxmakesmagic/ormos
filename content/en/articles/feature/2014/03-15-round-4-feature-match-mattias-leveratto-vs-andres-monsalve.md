@@ -89,7 +89,7 @@ That second [Mutavault](https://web.archive.org/web/20140315000000/https://gathe
 
 While Leveratto had [Detention Sphere](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere) to keep from having his deck plunged into his graveyard, Monsalve had a trump with [Revoke Existence](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revoke+Existence) to free his five-mana Jace from detention, and it got to work once again. Leveratto dug for an answer with his Jace, but only found three lands as he took the two-card pile. He had [Detention Sphere](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere) at the ready regardless, and also had [Gainsay](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gainsay) ready to stop Monsalve's copy of the counterspell. [Pithing Needle](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle) came down naming [Mutavault](https://web.archive.org/web/20140315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault), and suddenly Monsalve went from a dominating position to struggling. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/leveratto_rd4.jpg)
+![](https://i.ormos.uk/8e/7f/8e7f7f81e0bf625be6de1dcc74ece03a6b1fde98c5c77045d288ad75f20209b6.jpg)
 
 *Mattias Leveratto* 
 

@@ -82,7 +82,7 @@ Welcome to the first week of *Theros Beyond Death* previews. Today, I'm going to
 
 **Ethan Fleischer (lead)**
 
-![Ethan Fleischer](https://media.wizards.com/2019/images/daily/MM20190102_Fleischer.png)
+![Ethan Fleischer](https://i.ormos.uk/24/cf/24cfad29dd424b8b36d97acd07158294311839cd127e0ebd3ba85ff471c4b6a7.png)
 
 This was Ethan's first time as the lead of a Vision Design team, although he'd led many previous design teams under the old system, including *Journey into Nyx*, one of the original *Theros* sets. I led all the initial Vision Design teams as we were finding our feet with the new design process, but Ethan was my first choice for someone else to lead a vision design. Ethan had been on the design team for all three sets of the original *Theros* block and was well versed in Greek mythology. I even had him do a research project for the original *Theros* design (you can read about it [here](/en/articles/makingmagic/2013/09-02-an-even-handed-tale)). We obviously learned a lot from the original block, and Ethan did a great job capturing the best parts of the original visit while adding in some new elements for our return. (I'll be discussing this when I get to the design-story portion of today's column.)
 
@@ -90,7 +90,7 @@ This was Ethan's first time as the lead of a Vision Design team, although he'd l
 
 **Ken Nagle**
 
-![Ken Nagle](https://media.wizards.com/2019/images/daily/MM20190102_%20Nagle.png)
+![Ken Nagle](https://i.ormos.uk/6b/65/6b65e6a172436860bd219e413d58592f9c22668412f3c5938d5a37f9a1400551.png)
 
 Ken had been on the *Theros* design team and had led the *Born of the Gods* design team. It's nice to get designers who are familiar with the world when you do a return, so I was glad to have Ken on the team. Ken's been working very hard on numerous non-*Magic* products (the *Transformers TCG* being the thing sucking up most of his time), so it was nice to work with him on *Magic* again.
 
@@ -98,7 +98,7 @@ Ken had been on the *Theros* design team and had led the *Born of the Gods* desi
 
 **Paul Cheon**
 
-![Paul Cheon](https://media.wizards.com/2019/images/daily/MM20190102_Cheon.png)
+![Paul Cheon](https://i.ormos.uk/c1/36/c136f3b88f6f5aafb424540db99c4cc324b9b50e65056269a2d130fd7245a952.png)
 
 Paul was our initial play designer on the team. It's important to have a play designer in Vision Design because you want to make sure that your mechanics can be balanced down the road. Having someone from downstream in the process can help ensure that what you're making can be properly fine-tuned later. For those unfamiliar with Paul, he's a well-known former pro player who now does commentary for the Mythic Championships. He was brought into R&D on the Play Design team. Paul has since moved over to the esports team as that's where his passion lies. I believe this was my first time working with Paul on a design team. I very much appreciated having his perspective.
 
@@ -106,7 +106,7 @@ Paul was our initial play designer on the team. It's important to have a play de
 
 **Donald Smith, Jr.**
 
-![Donald Smith, Jr.](https://media.wizards.com/2019/images/daily/MM20190102_Smith.png)
+![Donald Smith, Jr.](https://i.ormos.uk/22/8d/228d562b9d4b58c10cfd1d389ee9572d7a4a9115848e77b83ba02dcc06a2166e.png)
 
 Partway through, we had to swap out Paul for Donald as the play designer on the team. This was also my first time working with Donald. Donald, like Paul, is a former pro player that was brought onto the Play Design team to help do the final design work on sets (and note that goes far beyond just balancing the cards). One of my favorite things about working with Donald is that he's played *Magic* far shorter than most of R&D (which makes his ability to grok new *Magic* concepts so quickly extra impressive), so often when we bring up old *Magic* cards or mechanics we get to watch Donald experience them for the first time. Donald is full of enthusiasm and great insight, so it's always a treat watching him experience things that most of us experienced years ago. Donald's instincts are so good—and tend to come from a different perspective—that he always brings a lot to any design discussion.
 
@@ -114,7 +114,7 @@ Partway through, we had to swap out Paul for Donald as the play designer on the 
 
 **Sam Stoddard**
 
-![Sam Stoddard](https://media.wizards.com/2019/images/daily/MM20190102_%20Stoddard.png)
+![Sam Stoddard](https://i.ormos.uk/b6/82/b682874b97666c0c781481f436f6476b0cf93e4d277a3b25e72264afe794cd76.png)
 
 We like to have the set design lead at handoff be on the Vision Design team if possible. This allows them to get a good understanding of what the Vision Design team is up to and gives them the ability to provide input that ensures the set design gets to a good place. Sam has led the development/set design for many sets—*Magic *Origins**, *Eldritch Moon*, *Ixalan* (co-lead), and *Ravnica Allegiance*. I enjoy how much Sam likes to get into the nitty-gritty of how the components are working, always looking ahead to how everything will fit together.
 
@@ -122,7 +122,7 @@ We like to have the set design lead at handoff be on the Vision Design team if p
 
 **Mark Rosewater**
 
-![Mark Rosewater](https://media.wizards.com/2019/images/daily/MM20190102_%20Rosewater.png)
+![Mark Rosewater](https://i.ormos.uk/42/fc/42fcf2e7e00cbb4ccb46c9b1b22e0d8b94764b870a3de21fde812ed243427933.png)
 
 As the head designer, I like to be on all the Vision Design teams. Part of my job is keeping up on all the sets, and I find it easiest to do that when I'm in the middle of working on them. It was nice to sit back and let someone else take the reins.
 

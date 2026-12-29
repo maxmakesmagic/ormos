@@ -113,7 +113,7 @@ render_recovery:
 ---
 It's time to go back to one of *Magic* players' favorite planes: Innistrad.
 
-![](https://media.wizards.com/2021/images/daily/gBOYHkzfc7.jpg)
+![](https://i.ormos.uk/fa/3c/fa3c7adfb0213a863f1e716fb045c3904f93dbe43ce93c4c4ab6bc663f5ce1c7.jpg)
 
 A spooky plane based on gothic horror—filled with Vampires, Werewolves, Zombies, Spirits, and, of course, Humans just trying to get by—loaded with fun and full of flavor. We're really returning to the heart of Innistrad here, and I cannot wait for you to give it a try.
 
@@ -149,7 +149,7 @@ You're all set and ready to see what this return to Innistrad has to offer! Now 
 
 What does a Prerelease Pack for *Innistrad: Midnight Hunt* look like? Well, it's a little something like this:
 
-![](https://media.wizards.com/2021/images/daily/fVuRzLqPJg.png)
+![](https://i.ormos.uk/cf/6b/cf6b1c5287f980b75479e4ae043a0f26f3d8d71b855f11175f6f572a96c0ec06.png)
 
 You don't even have to brave the werewolf-laden forests of Kessig to get one of these beauties. And there is indeed a lot of good stuff inside—here's everything you'll get:
 
@@ -163,15 +163,15 @@ You don't even have to brave the werewolf-laden forests of Kessig to get one of 
 
 The spindown life counters come in all five *Magic* colors:
 
-*![Prerelease Spindown Life Counter](https://media.wizards.com/2021/images/daily/sJcSmz6RQA.png)![Prerelease Spindown Life Counter](https://media.wizards.com/2021/images/daily/qLxaGdykOW.png)![Prerelease Spindown Life Counter](https://media.wizards.com/2021/images/daily/lWxdH7DcjO.png)*
+*![Prerelease Spindown Life Counter](https://i.ormos.uk/35/c8/35c805d8451e91b4bcbcce449920b33d9d7c99bbcef2b0d092a44893d692511b.png)![Prerelease Spindown Life Counter](https://i.ormos.uk/a4/c0/a4c0aa18262346a9debe74aa2b2ebc4f443140f0079a48fab8169fd9f21f19c4.png)![Prerelease Spindown Life Counter](https://i.ormos.uk/d7/09/d7097473867fc3dfc0b1b8d37f3275273c70a34d8543630cb64aadde30e52f90.png)*
 
-*![Prerelease Spindown Life Counter](https://media.wizards.com/2021/images/daily/mstGMmpIuh.png)![Prerelease Spindown Life Counter](https://media.wizards.com/2021/images/daily/4hCqcfi0us.png)*
+*![Prerelease Spindown Life Counter](https://i.ormos.uk/11/e8/11e835ac86113ff4c738d0b838915e1bc14ebccd0bc099b343933352681b1fa5.png)![Prerelease Spindown Life Counter](https://i.ormos.uk/a9/24/a92426e5e8152b9f9ca0de379ee3cd072cea41cac68ec45bd2c13922eb2ce32d.png)*
 
 And of course, front and center, are those Draft Boosters.
 
-![](https://media.wizards.com/2021/images/daily/9spHKTXQcz.png)
+![](https://i.ormos.uk/16/6e/166e98e3a935dd9eeea3665e4ff9b17ef13d52b37d3a72c3ca80149e0064de29.png)
 
-![](https://media.wizards.com/2021/images/daily/en_d7Getwe63D.jpg)
+![](https://i.ormos.uk/ae/63/ae63b93eb08cd3592d2de5c4f35e28f8b43223fd43e9358357dfe2b2d4792e39.jpg)
 
 You'll find six Draft Boosters, which is exactly what you need to get started building your sealed deck. First thing's first: crack them open! Then, you'll have a stack of cards.
 
@@ -207,7 +207,7 @@ A good "mana curve" of creatures is crucial to a successful sealed deck. You don
 *   5 mana 1–3
 *   6+ mana: 0–2
 
-![Mana Curve](https://media.wizards.com/2017/images/daily/BB20170525_New-curve.png)
+![Mana Curve](https://i.ormos.uk/42/6d/426d9986c000ac3415657002bbf89e06a3ab4963545d9f7417e1dc219c756cea.png)
 
 That's far from hard and fast, but it's a good place to start. Cull your creatures down to these numbers by choosing your favorites.
 

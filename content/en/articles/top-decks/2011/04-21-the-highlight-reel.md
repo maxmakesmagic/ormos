@@ -97,7 +97,7 @@ At the time of this writing I had access to deck lists from nine of the twenty-o
 
 Of the Top 8s that I *do* (again, at the time of this writing) have access to, this is how the National Qualifiers various shook out:
 
-![](http://media.wizards.com/images/magic/daily/td/td139_chart.jpg)  
+![](https://i.ormos.uk/f5/74/f574cff1a43367d59d2ec2de4ef37c920f67177f5a01e4f959e1995501e953b8.jpg)
 
 Looking at these results, my opinion is that the conversation is a bit off-center. I don't really think it's a question about [Jace, the Mind Sculptor](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) so much as it should be a conversation about Caw-Blade.
 
@@ -105,7 +105,7 @@ Caw-Blade is a better-performing deck in Standard than... well... almost any dec
 
 Caw-Blade is a highly interactive, skill-intensive deck that consistently rewards great players. Case in point, Joshua Ravitz easily cruised to a 6-0 finish in New York this weekend past, before double-drawing into his US Nationals invitation. Josh has played [Stoneforge Mystic](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) five times now. Of those five, he made Top 8 of consecutive StarCityGames.com Open Series events, won a PTQ (albeit in Extended), and now went undefeated at his Nationals Qualifier. So he didn't Top 8 the Grand Prix... You can't win 'em all!
 
-![](http://media.wizards.com/images/magic/daily/td/td139_hawk.jpg)  
+![](https://i.ormos.uk/52/cf/52cf8ae4c9ebf446a0b73e230c1449a40700c4014a7e289accfb286d2e0054cf.jpg)
 
 If it were *really* about [Jace, the Mind Sculptor](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor), wouldn't we have had some greater indication before *Mirrodin Besieged*?
 
@@ -302,11 +302,11 @@ For a minority (or at least now-minority) take on the same, consider a red-white
 
 When this style of deck came out, it was considered the answer to the newly anointed best deck in the format.
 
-![](http://media.wizards.com/images/magic/daily/td/td139_cunning.jpg)  
+![](https://i.ormos.uk/6d/d9/6dd9ff6063da4221818f45c36fec7a01b035f27a67427006ce340250ccdcaebc.jpg)
 
 The red version retains most of the non-[Tectonic Edge](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tectonic+Edge) functionality of Caw-Blade, and adds more efficient removal. Because of the presence of [Cunning Sparkmage](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Sparkmage) and [Inferno Titan](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan), Angry Birds will usually opt for [Basilisk Collar](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basilisk+Collar) as the secondary (that is, non-[Sword of Feast and Famine](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine)) piece of Equipment. [Basilisk Collar](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basilisk+Collar) can gain life like a [Sylvok Lifestaff](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvok+Lifestaff), but essentially makes [Cunning Sparkmage](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Sparkmage) into an even better [Royal Assassin](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Royal+Assassin), and transforms [Inferno Titan](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan) into something else entirely. Something awesome!
 
-![](http://media.wizards.com/images/magic/daily/td/td139_2Cards1.jpg)  
+![](https://i.ormos.uk/ef/d9/efd9a03c0ef96c0dc73fe597293bf354d727dae61e45e2d9a2f543c37a27e6f3.jpg)
 
 Without leaving white and blue we have a variety of different strategies we can explore. This is what a successful deck might look like without [Stoneforge Mystic](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) and [Sword of Feast and Famine](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine):
 
@@ -401,7 +401,7 @@ The real gem, though, is [Contagion Clasp](https://web.archive.org/web/201104210
 
 The Clasp makes any and all [Tumble Magnet](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tumble+Magnet)s infinite and has significant synergy with all the deck's many planeswalkers. You can go Ultimate with [Jace, the Mind Sculptor](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) while [Brainstorm](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)ing every turn, or similarly buoy Gideon or Venser (especially when the former is aggressively and defensively sticking his neck out). Venser the Sojourner has a special place in a deck with so many counters... You can reset a permanent on zero (for example, a spent [Tumble Magnet](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tumble+Magnet)), returning it to functionality.
 
-![](http://media.wizards.com/images/magic/daily/td/td139_3Cards1.jpg)  
+![](https://i.ormos.uk/a2/f0/a2f050bfb0f996debc3dd8b9e0f073c9aad3222af9b8fdf49a1520025d0bf85a.jpg)
 
 <section class="archive-deck" data-deck id="max_goldsteins_bantblade">
 <h2>Max Goldstein's BantBlade</h2>
@@ -556,7 +556,7 @@ Speaking of interesting, here is a deck that likes the other Jace better:
 
 A first-turn [Hedron Crab](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Crab) can prove pretty annoying in this deck. Every land that King played would mean three cards from the opponent's deck, and the rest is full of surprises, too.
 
-![](http://media.wizards.com/images/magic/daily/td/td139_crab.jpg)  
+![](https://i.ormos.uk/05/df/05df795f552715b09e106b84e5c3a0cf2f14378d43a78701603dfd2d18cd11c7.jpg)
 
 King's deck can present the elusive unbeatable opening hand. I mean what do you call it when he has two copies of [Archive Trap](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archive+Trap) on a natural draw, alongside [Trapmaker's Snare](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trapmaker%27s+Snare)? The opponent plays [Squadron Hawk](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk) or [Stoneforge Mystic](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic)... and then what happens next? Thirty-nine cards come off the top? Does that even leave enough deck left to win the game? With [Hedron Crab](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Crab) in the mix?
 
@@ -643,7 +643,7 @@ Of course my favorite Top 8 competitor was Virginia's Lukasz Hall:
 
 Hall ran the Green-Blue [Genesis Wave](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave) deck, largely as described in my friend Brian David-Marshall's [column](/en/articles/theweekthatwas/2011/03-11-doing-the-wave-at-the-edison-open) after the StarCityGames.com Open Series event in Edison, New Jersey.
 
-![](http://media.wizards.com/images/magic/daily/td/td139_wave.jpg)  
+![](https://i.ormos.uk/3f/71/3f71a008e91220a7268b38a952f06b0238838ca6805c88c19de585b15f3a69fa.jpg)
 
 [Genesis Wave](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave) is arguably the most powerful deck in the metagame, kind of like the next level evolution of Mono-Green Eldrazi... Sorta that deck, if it had [Jace, the Mind Sculptor](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor).
 
@@ -738,13 +738,13 @@ Jonathan Sukenik, again from the NYC Qualifier:
 
 Sukenik is an up-and-coming eighteen-year-old from New Jersey. He has played in one TCGPlayer.com event and three StarCityGames.com Open Series, and made Top 8 of all four; as Watchwolf92 on **Magic Online**, Jonathan is currently in 17th place in the Player of the Year race, but for our purposes, he may have a key to unlocking this metagame.
 
-![](http://media.wizards.com/images/magic/daily/td/td139_tez.jpg)  
+![](https://i.ormos.uk/10/a3/10a32e253db97bffd484fc975f832f2f13de6b94886c69fac4c6add94c936a03.jpg)
 
 The Grixis Tezzeret deck will be sending Jonathan to US Nationals via wins over Caw-Blade and RUG and other decks, for a 6-0-2 finish.
 
 "The deck has a lot of game and synergies that involve a lot of practice. For example, you really want to have a [Mountain](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) in play on turn two. The reason for this is [Koth of the Hammer](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Koth+of+the+Hammer). Many people questioned Koth, but let's just say that it kills both Jaces, indirectly gains life against aggro, and if you ever get an emblem, you're in good shape. You want to use your [Scalding Tarn](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scalding+Tarn)s to get [Mountain](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s as often as possible.
 
-![](http://media.wizards.com/images/magic/daily/td/td139_3Cards2.jpg)  
+![](https://i.ormos.uk/d0/6f/d06fe13ce0faefe60ffc2ee9f6fc0d4082f81475b2bbf76284276900cb8c0f2a.jpg)
 
 "Another sleeper in the deck is [Contagion Clasp](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagion+Clasp), with all of the Planeswalkers. I beat Black-Red Vampires in Game 3 by Jace-ing into Tezzeret, playing it, proliferating, and draining him for 10... Only to play another Tezzeret next turn, and doing the same thing to take the match.
 
@@ -823,7 +823,7 @@ In the spirit of [Koth of the Hammer](https://web.archive.org/web/20110421000000
 
 Luke played a ton of artifacts in his Big Red deck, giving him the ability to re-buy [Kuldotha Phoenix](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kuldotha+Phoenix).
 
-![](http://media.wizards.com/images/magic/daily/td/td139_phoenix.jpg)  
+![](https://i.ormos.uk/48/03/4803c7b867f7a9f1e9ed06e881e45a5b2c3d347cee4d5e3547e272848b41ef25.jpg)
 
 As with many decks adopting the colorless breakout card, Luke's first line of defense is [Tumble Magnet](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tumble+Magnet). But with eight two-mana artifact accelerators, Tommy is set up not only for metalcraft sometime in the future, but can play his planeswalker on turn three!
 

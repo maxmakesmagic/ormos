@@ -82,7 +82,7 @@ When designing *Adventures in the Forgotten Realms*, we knew we wanted to repres
 
 How did we end up making Classes in *Adventures in the Forgotten Realms*? It all started very early in the design process. Whenever we are in early stages of designing a set, we brainstorm previous *Magic* mechanics and identify any mechanic that would make sense in terms of flavor in the world we're working on. Level up was one mechanic that was identified as being a flavorful mechanic for D&D. The name was very resonant, as leveling up was literally something you do in D&D! It was so on the mark for flavor and was added to the set early in design.
 
-![Cleric Class](https://media.wizards.com/2021/images/daily/c4rd4r7_9nBpAUluJY.jpg)
+![Cleric Class](https://i.ormos.uk/d9/ba/d9ba3470a2130ef5c07c5d437bda46c241d776a8516f02c431bf9aed6ad8912e.jpg)
 
 Cleric Class | Art by: [Alayna Danner](https://web.archive.org/web/20210702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Alayna%20Danner%22%5D)
 
@@ -114,7 +114,7 @@ This was my favorite Class to play in Future Future League (FFL—our Standard p
 
 The ability that we loved and that tied the card and deck together was the level three ability. A deck of mostly mana dorks can often suffer from drawing too many cards that generate mana, so having a way to refuel the battlefield once you've run out of cards in hand gave a deck like this more late-game power and made it more fun to play.
 
-![Bard Class](https://media.wizards.com/2021/images/daily/c4rd4r7_KsofAYGhOp.jpg)
+![Bard Class](https://i.ormos.uk/53/b9/53b9e25a188daf5834d94fdbcb9302f4f357cdb9ad901dcb4a1d7f75702ff09d.jpg)
 
 Bard Class | Art by: [Andrew Mar](https://web.archive.org/web/20210702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Andrew%20Mar%22%5D)
 

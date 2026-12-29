@@ -56,7 +56,7 @@ We're approaching the end of the 2014–2015 Professional Points season. This ad
 
 Tomoharu Saito is one of the most famous *Magic* players to come out of Japan. He has five Pro Tour Top 8s and was the Pro Player of the Year in 2007. Going into the weekend, Tomoharu Saito found himself without an invite for Pro Tour *Magic Origins* at the end of the month.
 
-![](http://media.wizards.com/2015/events/gplil15/LIL15_silver1.jpg)  
+![](https://i.ormos.uk/6d/9d/6d9dcf40e85e960a67e3b6adbd004b2fd671414dd79e1e2d320dd2f2902ead00.jpg)\
 *Tomoharu Saito* 
 
 However, the Pro Points on the line at this Grand Prix might enable him to cross the threshold into the Silver level of the Pro Players Club. That's a pretty big deal as it would not only earn him an invite to PT *Magic Origins* but also the first Pro Tour of the next season.
@@ -76,7 +76,7 @@ He already had six Grand Prix finishes. A one-point finish would simply replace 
 
 Looking at the pay-out schedule from the Fact Sheet, we can see that the next bracket is 36–38 match points. So in order to achieve his goal Saito needed a record at this Grand Prix of twelve wins or better. He couldn't have asked for a better start as he was one of the three players with perfect 9-0 records yesterday. Day 2 had seen a wobble as he picked up two early losses. I just watched the end of a very tight match against Kai Sawatari where Saito [Force of Will](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)'ed a key card in extra turns to take the win. With two rounds to go, that put him at eleven wins and one win away from his goal.
 
-![](http://media.wizards.com/2015/events/gplil15/LIL15_silver2.jpg)
+![](https://i.ormos.uk/80/fe/80fe151076846384e772912660292fe14bbe1c444ace4123d0eff4784c3da489.jpg)
 
 As he put it: "Next round is a double PTQ."
 

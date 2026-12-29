@@ -78,7 +78,7 @@ render_recovery:
 
 ## Play *Wilds of Eldraine* Today!
 
-![Wilds of Eldraine logo](https://media.wizards.com/2023/images/daily/en_rN2rFy3zNX13.png) 
+![Wilds of Eldraine logo](https://i.ormos.uk/43/94/439499144b5b3cee8f2877a13ab45ab8b8c8edc48bfee19d8423249717f39796.png)
 
 The fairy tale begins today! Start spinning your own tales with *Wilds of Eldraine* in *MTG Arena* with new store items, new events, and Renewal! Log in after this morning's update to see what's new, play with the new cards, and enjoy the opening of your Renewal Egg!
 
@@ -86,7 +86,7 @@ The fairy tale begins today! Start spinning your own tales with *Wilds of Eldrai
 
 In case you missed it, get an overview of the new set in [the *Wilds of Eldraine* Release Notes](/en/articles/mtg-arena/2023/08-31-mtg-arena-release-notes-wilds-of-eldraine). It covers collecting the new set on *MTG Arena*, set mechanics, duplicate protection details, improvements for advanced filters, that cool new multiple pack opening animation in the video above, and more.
 
-[![Golden Pack](https://media.wizards.com/2022/images/daily/GoldenPack_475x265.png)](/en/articles/mtg-arena/2023/09-05-updates-to-golden-packs-and-individual-card-rewards) 
+[![Golden Pack](https://i.ormos.uk/5b/79/5b79cf92959580dd6bc578025818509fd420e5f91d35db5b88350cdb94269026.png)](/en/articles/mtg-arena/2023/09-05-updates-to-golden-packs-and-individual-card-rewards)
 
 ## Updates to Golden Packs and ICRs
 
@@ -104,7 +104,7 @@ Get complete details on [how to earn XP playing *Magic* at a WPN store](/en/arti
 
 ## Arena Open: *Wilds of Eldraine* September 16–17
 
-[![Necropotence artwork by Abigail Larson](https://media.wizards.com/2023/images/daily/850x478_hero_woe_necropotence.jpg)](https://web.archive.org/web/20230905000000/https://stage.magic.wizards.com/en/news/mtg-arena/arena-open-wilds-of-eldraine-september-16-17) 
+[![Necropotence artwork by Abigail Larson](https://i.ormos.uk/0d/d5/0dd53d9ecd520ee24fbab7437a169164061e215701d55187e75bbeab0acaa312.jpg)](https://web.archive.org/web/20230905000000/https://stage.magic.wizards.com/en/news/mtg-arena/arena-open-wilds-of-eldraine-september-16-17)
 
 You have about a week and a half to squeeze in some practice play with *Wilds of Eldraine* before the big two-day tournament [Arena Open: *Wilds of Eldraine*](https://web.archive.org/web/20230905000000/https://stage.magic.wizards.com/en/news/mtg-arena/arena-open-wilds-of-eldraine-september-16-17) on September 16–17! It'll feature both Best-of-One and Best-of-Three Sealed competitions on Day 1. Perform well, and you'll get invited to Day 2 where you'll face top players in back-to-back *Wilds of Eldraine* Draft events. Top players can walk away with invitations to the October Qualifier Weekend event and *up to $2,000*!
 
@@ -191,9 +191,9 @@ The September 2023 Ranked Season begins August 31 at 12:05 p.m. PT and ends Sept
 *   Diamond Reward: 4 *Wilds of Eldraine* packs + 1,000 gold + Ego Drain card style + Regal Bunnicorn card style
 *   Mythic Reward: 5 *Wilds of Eldraine* packs + 1,000 gold + Ego Drain card style + Regal Bunnicorn card style
 
-![Ego Drain card style](https://media.wizards.com/2023/images/daily/cardstyle_woe_ego_drain.png) 
+![Ego Drain card style](https://i.ormos.uk/17/97/17971114f5b38dfc43a9b0a5583bd265d99dceda6b668ea3383f47deeb41689b.png)
 
-![Regal Bunnicorn card style](https://media.wizards.com/2023/images/daily/cardstyle_woe_regal_bunnicorn.png) 
+![Regal Bunnicorn card style](https://i.ormos.uk/79/97/79976dc29d68eb0868bb94569a32a378b7ffbf0f95d862f9041004f77e6111a7.png)
 
 * * *
 

@@ -210,7 +210,7 @@ The example in *Magic* comes from the *New Phyrexia* expansion. The *Scars of Mi
 
 When designing the set, we wanted to make sure it conveyed how much the world had changed when the Phyrexians conquered it. To do that, we explored mechanics that created a sense of how toxic the world had become. One thing we tried was having riders on spells where the opponent lost life. Normally, we only allow life loss to players in black (with red doing damage directly to players). It wasn't something white, blue, or green traditionally did, but it allowed us to capture the feel we wanted with few words.
 
-![Gut Shot](http://media.wizards.com/2016/images/daily/cardart_NPH_Gut-Shot.jpg)
+![Gut Shot](https://i.ormos.uk/fc/ac/fcac15888deffaac6e860b5e47840f139f9f6614f0302480cc8ace1b2b5ee7f1.jpg)
 
 [Gut Shot](https://web.archive.org/web/20161206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gut+Shot) | Art by [Greg Staples](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Greg+Staples%22%5d)
 

@@ -143,7 +143,7 @@ Ensuring the health and wellbeing of our employees, fans, and partners remains o
 
 As before, these events will have no in-game entry fee and will reward rare or mythic rare individual card rewards (ICRs) for your first and second win. For those of you who connect with your participating WPN stores, you'll also be eligible to receive an additional promotional code that can be redeemed for extra in-game rewards. Starting with the April game update, these will be in the form of a *MTG Arena* Promo Pack code, inspired by the (you guessed it) promo packs you receive at your local store.
 
-![](https://media.wizards.com/2020/images/daily/FNM_Bonus_Pack.png)
+![](https://i.ormos.uk/c5/f1/c5f1d962ff1872d789cdbbb05e18fefdeca9f09a7ed53aadfa921ec7172db3c6.png)
 
 You'll be able to redeem up to one code every week, and each code redemption will reward you two in-game cosmetic items—including all 36\* Sleeves featuring the Japanese Planeswalker alternate art, new Guild-themed sleeves, *Ikoria* card styles, the Tamiyo player avatar, and more!
 

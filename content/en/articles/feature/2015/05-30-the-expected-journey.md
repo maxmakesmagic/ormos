@@ -65,14 +65,14 @@ Call it enthusiasm, call it devotion, call it obsession. Regardless, over ten th
 
 Perhaps what is most amazing about our passion for *Magic* is how it also keeps families closely knitted together. You might have already checked out our ["Around the Multiverse" Facebook Gallery](https://www.facebook.com/media/set/?set=a.10155551238040307.1073741881.201120755306&type=1) earlier, but just in case you haven't, here is a picture of Richmond Tan and his beautiful family.
 
-![](http://media.wizards.com/2015/events/gpchi15/gpChiba15_RichmondTanFamilyAtChiba2.jpg)  
+![](https://i.ormos.uk/e8/0d/e80dbc1433364a7eb38af67e1f0cb281ce6246adaa79823d21e45364570617c5.jpg)\
 *Richmond Tan and his family at Grand Prix Chiba 2015.*
 
 Richmond is one of the most well-known and well-respected members of the Philippines *Magic* Community and has been playing *Magic* for a long, long time. Together with his wife and their two sons, they have made the trip to Chiba to indulge in a weekend of *Magic* festivities with thousands of other *Magic* fans.
 
 **Richmond:** It's the biggest event of the year, as a hardcore *Magic* fan, I could not possibly miss out on this one. It was not a matter of whether I wanted to go, but which event I would bring my family to. I only have eight days, so I chose to come to Chiba. If I was given another week, I would seriously reconsider flying to Utrecht or Las Vegas.
 
-![](http://media.wizards.com/2015/events/gpchi15/gpChiba15_JaceApproves2.jpg)  
+![](https://i.ormos.uk/10/5e/105ec96c3fb293d61c86ccbdad014ed4e077be48f3d711b508f26b0641c71300.jpg)\
 *Jace approves of Richmond Tan's decision to definitely NOT miss this* Modern Masters Weekend*.*
 
 Richmond has been a hobbyist for as long as he could remember. He once told me that, he used to collect basketball cards but he couldn't play with those.

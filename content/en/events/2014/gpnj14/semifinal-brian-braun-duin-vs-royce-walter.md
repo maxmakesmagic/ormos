@@ -58,7 +58,7 @@ Braun-Duin’s opponent? Royce Walter armed with Ad Nauseam Tendrils. One of the
 
 Would Walter’s battering storm sink the cruise Braun-Duin was sailing?
 
-![](http://media.wizards.com/2015/events/gpnj14/qf_walter.jpg)
+![](https://i.ormos.uk/b3/ba/b3baf6b4da6035c302329ae92a1ef60dbc48e155f8bcc180c191c838b00e4ef9.jpg)
 
 **The Games**
 
@@ -82,7 +82,7 @@ The second game reversed the start, with Walter leading [Gitaxian Probe](https:/
 
 In other words, there was nothing to stop Braun-Duin from doing as he pleased.
 
-![](http://media.wizards.com/2015/events/gpnj14/sf_braun-duin.jpg)
+![](https://i.ormos.uk/8b/ee/8bee3a18e875feb444b7d2faf1ff4a026fa527f6aef06fcf9e93ba9bb341b8ed.jpg)
 
 Casting another [Probe](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Probe) and making a second token on that turn, Braun-Duin was threatened 6 damage chunks going forward. At 11 life it was a short clock for Walter to find a way out.
 

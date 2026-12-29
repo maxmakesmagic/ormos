@@ -55,7 +55,7 @@ render_recovery: []
 After fifteen rounds of Standard, with a total of 1,238 others eliminated, only eight players remained in the running for the fame and the fortune, the title and the trophy. Find out more about these people here!
 
   
-**![](https://media.wizards.com/2017/events/gpwar17/t8_vuillot.jpg)Name:** Samuel Vuillot
+**![](https://i.ormos.uk/28/a6/28a6953dfd39c449c70aff821d05f5764be3b4e6c415af4f8ef80629255d03a7.jpg)Name:** Samuel Vuillot
 
 **Age:** 27
 
@@ -82,7 +82,7 @@ Four-Color Temur, really strong deck.
 * * *
 
   
-**![](https://media.wizards.com/2017/events/gpwar17/t8_bachaud.jpg)Name:** Louis Bachaud
+**![](https://i.ormos.uk/7d/b4/7db44ea7190ce2efe8c57e47775817032b8da7b87b955291c076ad9718abd583.jpg)Name:** Louis Bachaud
 
 **Age:** 21
 
@@ -109,7 +109,7 @@ Sultai Energy. No time to test, and this was closest to what I was used to playi
 * * *
 
   
-**![](https://media.wizards.com/2017/events/gpwar17/t8_depraz.jpg)Name:** Jean-Emmanuel Depraz
+**![](https://i.ormos.uk/de/5d/de5dc3e81a1f69587ef8d6a486beac156971c6ef84be9b854ab30b5af95b6386.jpg)Name:** Jean-Emmanuel Depraz
 
 **Age:** 22
 
@@ -136,7 +136,7 @@ No card really stood out, it's more like a package of decent cards. I guess mayb
 * * *
 
   
-**![](https://media.wizards.com/2017/events/gpwar17/t8_luminati.jpg)Name:** Valerio Luminati
+**![](https://i.ormos.uk/83/00/8300f8d4f3527caaefe5f1b01d14ed59ae3a6eea92eaac3395efdfb8b6573cd3.jpg)Name:** Valerio Luminati
 
 **Age:** 21
 
@@ -163,7 +163,7 @@ Promo version of [Glorybringer](https://web.archive.org/web/20171112000000/https
 * * *
 
   
-**![](https://media.wizards.com/2017/events/gpwar17/t8_privalov.jpg)Name:** Alexander Privalov
+**![](https://i.ormos.uk/bd/af/bdaf6e916958bdd8aa1cc4a1bd422fc7a533edc11b3f566542d3d0f4829ce333.jpg)Name:** Alexander Privalov
 
 **Age:** 29
 
@@ -190,7 +190,7 @@ Mardu Vehicles, also known as "Mashinki!" I played this deck for a long time, si
 * * *
 
   
-**![](https://media.wizards.com/2017/events/gpwar17/t8_szmyd.jpg)Name:** Jedrek Szmyd
+**![](https://i.ormos.uk/92/3b/923b7fbc264a3455ea9634555ad5994a0e3ba0afc1325de3c5dc4d22d7533ca9.jpg)Name:** Jedrek Szmyd
 
 **Age:** 23
 
@@ -217,7 +217,7 @@ The dream team of [Angel of Sanctions](https://web.archive.org/web/2017111200000
 * * *
 
   
-**![](https://media.wizards.com/2017/events/gpwar17/t8_kowalski.jpg)Name:** Grzegorz Kowalski
+**![](https://i.ormos.uk/fa/01/fa01ca173b86b4cf158b83c18b555575bf28e70537d2b1002cce1c779fe3e9af.jpg)Name:** Grzegorz Kowalski
 
 **Age:** 26
 
@@ -244,7 +244,7 @@ Four-Color Energy. The black cards are powerful enough to make the splash worthw
 * * *
 
   
-**![](https://media.wizards.com/2017/events/gpwar17/t8_kerem.jpg)Name:** Hannes Kerem
+**![](https://i.ormos.uk/3c/c1/3cc118950eac78e9ba638af41844efa07d032e73605a482542ebca77443cf0f5.jpg)Name:** Hannes Kerem
 
 **Age:** 30
 

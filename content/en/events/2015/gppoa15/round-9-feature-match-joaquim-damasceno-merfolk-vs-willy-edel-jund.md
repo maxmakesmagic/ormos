@@ -64,7 +64,7 @@ Being low on resources, Edel declined to trade with his [Dark Confidant](https:/
 
 Just like that the Hall of Famer was down on game. Back against the wall.
 
-**![](http://media.wizards.com/2015/events/gppoa15/gppoa15_008Edel.jpg)**  
+**![](https://i.ormos.uk/8b/d0/8bd0eaf11bf474b630db84cf60c228e1f787c340fbb4a4d8e01c6785c2032e82.jpg)**\
 *Willy Edel tries his very best to fight back!*
 
 **Joaquim Damasceno 1 – Willy Edel 0**
@@ -81,7 +81,7 @@ With *[Æther Vial](https://web.archive.org/web/20151031000000/http://gatherer.w
 
 When Edel tried [Night of Souls' Betrayal](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night+of+Souls%27+Betrayal), that was stopped by [Negate](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate). To make matters worse, Damasceno had elected to tick [Æther Vial](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial) up to 4. Was it a ruse?
 
-**![](http://media.wizards.com/2015/events/gppoa15/gppoa15_008Damasceno.jpg)**  
+**![](https://i.ormos.uk/06/b7/06b7c971764aca21bdfb7dfeabd568784390366708eb6496ab09581190067878.jpg)**\
 *Joaquim Damasceno rides his Merfolk to Day 2!*
 
 Regardless, he had the [Spreading Seas](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Seas) to Islandwalk his way to victory. Even after Edel had used [Abrupt Decay](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay), [Terminate](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate) and [Maelstrom Pulse](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Pulse) to rid himself of a trio of creatures, a pair of [Vapor Snag](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vapor+Snag)s cleared away the [Dark Confidant](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) and [Scavenging Ooze](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze) for him to sneak in the final few damage.

@@ -69,7 +69,7 @@ As the match unfolded, Cheng was able to take Nam's life down to a perilously lo
 
 The first game was all about a flurry of early burn from Cheng, as Nam's [Thoughtseize](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) displayed a panapoly of [Warleader's Helix](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warleader%27s+Helix), [Shock](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock), [Lightning Strike](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) and an [Ash Zealot](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ash+Zealot). Once the Zealot hit the bin, Cheng wasted no time in reducing Nam's life total as rapidly as possible. Nam managed to resolve a Nightveil Spectre and followed up with a [Duress](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress). Cheng had enough burn to drop Nam to 5 in response, but had nothing for Nam's follow-up [Desecration Demon](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon). Cheng was forced to look to the top of his deck for answers. None arrived in time, the powerful 6/6 Demon taking the first game in short order. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/r10_cheng.jpg)
+![](https://i.ormos.uk/6f/5b/6f5bcf764d45314be8772ec6a14d7446ef01918c94bf7b7a612c1d3cfa72d75d.jpg)
 
 *Cheng feels a little Desecrated.* 
 
@@ -81,7 +81,7 @@ The first game was all about a flurry of early burn from Cheng, as Nam's [Though
 
 Nam dominated the early turns of Game 2 with a volley of triple [Duress](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress), taking a pair of Cheng's Chained To The Rocks and some burn. Cheng summoned an [Ash Zealot](https://web.archive.org/web/20140330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ash+Zealot) and threw what he had at Nam, who eventually offed the Zealot. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/r10_nam.jpg)
+![](https://i.ormos.uk/5a/d0/5ad04c24823547be2072b1ace3112b3dd3e21549b397e5e4246b8443d618ee0b.jpg)
 
 *Nam carefully takes control of the game.* 
 

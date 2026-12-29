@@ -268,4 +268,4 @@ None at the moment.
 
 [Gideon, Ally of Zendikar](https://web.archive.org/web/20161204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar), duh. But [Key to the City](https://web.archive.org/web/20161204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Key+to+the+City) was great all weekend. Thanks for the tech, Rob Catton!
 
-![](http://media.wizards.com/2016/events/gpmad16/t8_group.jpg)
+![](https://i.ormos.uk/42/09/4209d79807c7fa0a48543ac7d6645581f3d78a95283fbbdef79a936c6af58d71.jpg)

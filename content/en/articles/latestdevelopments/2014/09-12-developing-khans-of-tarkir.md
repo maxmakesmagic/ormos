@@ -69,27 +69,27 @@ As we have done for the last few sets, the entire set of *Khans of Tarkir* is no
 
 First, I'll start off with the developers on this team. It is customary to have all of the lead developers of each set in a block work on the first set. This helps to make sure that the block has some consistency of theme and gameplay.
 
-![](http://media.wizards.com/images/magic/daily/ld/2014/askl67dfue_lauer.jpg)
+![](https://i.ormos.uk/ad/30/ad30fc92c9d96112a380a28d31f2e053fbf283b897997f61843ab47fdb052ba4.jpg)
 
 **Erik Lauer:** Erik is the most experienced developer working on *Magic*, and the head developer—sort of the corollary to Mark Rosewater's head of design. His previous sets include *Magic 2010*, *Magic 2011*, *Mirrodin Besieged*, *Innistrad*, *Return to Ravnica*, and *Theros*. He's also leading next year's fall set—codenamed "Blood."
 
-![](http://media.wizards.com/images/magic/daily/ld/2014/askl67dfue_humpherys.jpg)
+![](https://i.ormos.uk/c2/ce/c2cef2dd53e74c2391f66d42dff9e82f1453409185bfc72378c2b2ae400c409f.jpg)
 
 **David Humpherys:** Dave is a Pro Tour Hall of Famer, the development manager, and also the lead of *Gatecrash*, *Avacyn Restored*, *Journey into Nyx*, and another set in this block. Of all of the developers, Dave probably was the biggest fan of morph, and played hundreds of drafts of *Onslaught*-Block Draft on *Magic Online*.
 
-![](http://media.wizards.com/images/magic/daily/ld/2014/askl67dfue_lapille.jpg)
+![](https://i.ormos.uk/84/d7/84d7e37d94bce89c56264d5671cd651d969f08c0766091f7a0bed020f92b9802.jpg)
 
 **Tom LaPille:** Although Tom has recently moved from development to working on *Magic Online*, he is still a valuable part of the *Magic* R&D team. Tom has been the lead of several sets—*Magic 2012*, *Dark Ascension*, and *Born of the Gods*, as well as an unannounced set in this very block.
 
-![](http://media.wizards.com/images/magic/daily/ld/2014/askl67dfue_main.jpg)
+![](https://i.ormos.uk/d5/ef/d5efa6e9de2d5eb6a0001f983ebb225d0562d305ced19d35a0195e7cfe736626.jpg)
 
 **Shawn Main:** It's important that the development team have both a designer on it (to help design cards and carry over design's philosophy) as well as a member of the design team who can explain the team's decisions and make sure the set is keeping those intact. In this case, Shawn Main played both roles. Shawn, who came to work at Wizards from the [Great Designer Search 2](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2), led the design of *Conspiracy*.
 
-![](http://media.wizards.com/images/magic/daily/ld/2014/askl67dfue_beyer.jpg)
+![](https://i.ormos.uk/36/9f/369fd54cbe41daab82a4ddfd09c9b7f31de170216b3ac3a9e01bcb3627b87945.jpg)
 
 **Doug Beyer:** Doug also has some experience as a designer, having led the design of *Magic 2013*, but his main role is as a senior designer for *Magic*'s creative team. Basically, Doug is one of the people in charge of *Magic*'s story, and having him for the development of *Khans of Tarkir* made sure the set would meet the creative vision for both the world and the clans.
 
-![](http://media.wizards.com/images/magic/daily/ld/2014/askl67dfue_prozak.jpg)
+![](https://i.ormos.uk/f0/7b/f07b9121171ae39f982d37cff7c351bee5ad9dc799f5cf7f3efb2dde622f9d3c.jpg)
 
 **Adam Prosak:** One of the newest additions to the development team, Adam began working on *Khans of Tarkir* as an intern, getting his feet wet and learning how we develop sets. Adam brought to the table a combination of high-level tournament experience as well as a love for goofy and wacky gameplay. It was great to get his opinions on the set when he started, since it gave us a good baseline for how our target demographic would react to some of the crazier things the set was trying to accomplish. Like, you know, the largest returning mechanic of the set.
 

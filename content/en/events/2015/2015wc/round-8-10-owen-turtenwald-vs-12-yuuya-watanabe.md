@@ -60,7 +60,7 @@ Tenth-ranked Owen Turtenwald was similarly positioned at 5-2, looking to add to 
 
 But as every competitor was keenly aware, defeating Watanabe was far easier said than done.
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_r8_turtenwald_watanabe.jpg)  
+![](https://i.ormos.uk/f3/79/f379b3f908c8b67a394c5eb8ccb9fdd768f5f4bdc73d541cb4230d014080e651.jpg)\
 *Two titans of the game square off in the first round of Day 2.*
 
 **The Decks**
@@ -77,7 +77,7 @@ The first game was a slow affair. Watanabe didn't have a second turn play, but T
 
 From there, Turtenwald began to take off. [Read the Bones](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Read+the+Bones) set up his next turn to cast [Kothophed, Soul Hoarder](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kothophed%2C+Soul+Hoarder) against [Mage-Ring Bully](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mage-Ring+Bully) with the Sidearm equipped. Watanabe paused—he had to attack—and used [Fiery Impulse](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Impulse) to get the flying Demon off the battlefield when Turtenwald blocked.
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_r8_watanabe.jpg)  
+![](https://i.ormos.uk/f4/f4/f4f429ab2312dcaecc625cf2b92d8755e1ffc7d2f459ea97a5e8436bcacb105b.jpg)\
 *Watanabe does what he can to stay in the game.*
 
 [Shadows of the Past](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadows+of+the+Past) kept the scry triggers going for Turtenwald, and both [Cleric of the Forward Order](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cleric+of+the+Forward+Order) and [Knight of the Pilgrim's Road](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Pilgrim%27s+Road) followed. Turtenwald attacked into an empty battlefield—though [Shambling Ghoul](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Ghoul) was a blocker presumed for the next turn—but it wasn't enough. [Weight of the Underworld](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weight+of+the+Underworld) ensured Watanabe's options had run out.
@@ -86,7 +86,7 @@ The second game was a faster start as Watanabe had [Goblin Glory Chaser](https:/
 
 Now with scry triggers coming from every creature's death, Turtenwald traded off against the [Mage-Ring Bully](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mage-Ring+Bully) to pull out of the land deficit he was in before playing a [Returned Centaur](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Returned+Centaur) to hold the fort. Watanabe elected to keep his [Cobblebrute](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cobblebrute) back against the 2/4. Quickly catching up, Turtenwald played [Blood-Cursed Knight](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood-Cursed+Knight) next.
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_r8_turtenwald.jpg)  
+![](https://i.ormos.uk/79/78/79788afde03b3d752abb5eeee33107ed5317cd856bf408f123f7fbc4a868614a.jpg)\
 *Tick tock goes the [Shadows of the Past](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadows+of+the+Past) clock.*
 
 But Watanabe revealed one of his rares: [Priest of the Blood Rite](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Priest+of+the+Blood+Rite). A 5/5 flying demon would be much more problematic for Turtenwald than an array of creatures on the ground.

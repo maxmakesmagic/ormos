@@ -114,7 +114,7 @@ The group parted down the middle, making way for a large figure who stalked forw
 
 *Akul.*
 
-![](https://media.wizards.com/2024/images/daily/0ACn9wnfctJs.png) 
+![](https://i.ormos.uk/ac/6e/ac6e03f54cdfcdfe28d3db2f5afa349e88f627c9eb94202d726de8967c687b58.png)
 
 Art by: [Kekai Kotaki](https://web.archive.org/web/20240311000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Kekai]+[Kotaki]) 
 
@@ -170,7 +170,7 @@ A pang of dread roiled through her. She hated that a monster like Akul was wreak
 
 Akul wasn't someone she'd ever cross again. But she was happy to take the money he'd left behind.
 
-![](https://media.wizards.com/2024/images/daily/rIjtZKs1Nw5Q.png) 
+![](https://i.ormos.uk/55/ea/55ea434879d3075cbda04bb55087407b1164a463951532a948cc3ab3cd9515ed.png)
 
 Art by: [Kieran Yanner](https://web.archive.org/web/20240311000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Kieran]+[Yanner]) 
 
@@ -270,7 +270,7 @@ Pointed lanterns hung all around him, trailing down wires and ropes like a casca
 
 Kellan wiped the sweat from his brow with the back of his hand and looked over his shoulder at what was quickly becoming his new favorite view. The Omenpath sat wedged between the enormous rockface, crackling with blue energy. It was hard to believe it had only been a few weeks since he'd stepped through the portal.
 
-![](https://media.wizards.com/2024/images/daily/WY5yU3dtHJlU.png) 
+![](https://i.ormos.uk/ac/26/ac26537a066f52b4bfdd87d73618016707d69146bee83aecbee266d6b26ff882.png)
 
 Art by: [Magali Villeneuve](https://web.archive.org/web/20240311000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Magali]+[Villeneuve]) 
 
@@ -302,7 +302,7 @@ Some of the workers in the pit screamed. Others pointed in shock.
 
 Kellan didn't hesitate. Golden dust burst from his feet as he flew toward the man and wrapped his arms around him midair, plucking him from the sky like a piece of fruit before lowering him gently to the ground.
 
-![](https://media.wizards.com/2024/images/daily/fH7wQmVnbglf.png) 
+![](https://i.ormos.uk/1a/88/1a88d38c4e5a8f0fb3aafc5c5b580976d3fe6198f02db579e14222c79509fffc.png)
 
 Art by: [Raymond Bonilla](https://web.archive.org/web/20240311000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Raymond]+[Bonilla]) 
 

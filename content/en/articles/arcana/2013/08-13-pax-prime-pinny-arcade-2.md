@@ -76,7 +76,7 @@ That's Elspeth! She will be our third exclusive **Magic** pin available to the P
 We'll have more information soon about what's happening at PAX and what you need to know about attending our PAX Event—something we've done every year, growing it into one of the awesome events of every year's PAX.
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

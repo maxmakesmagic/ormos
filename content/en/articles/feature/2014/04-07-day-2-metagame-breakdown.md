@@ -65,7 +65,7 @@ Throughout Day One we watched the top tables metagame progress closer and closer
 
 The truth is slightly more complex:
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/Day2%20Meta%20Pie.png)
+![](https://i.ormos.uk/34/f0/34f007b4c93f985190e56942090a4bab48905850c06e547fb545c0ed5b086450.png)
 
   
 

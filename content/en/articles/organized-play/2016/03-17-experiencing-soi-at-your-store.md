@@ -98,7 +98,7 @@ If Friday Night *Magic* is your opportunity to explore the new set through a var
 
 Game Day is one of your first steps into a competitive store-level tournament, as the winner of Game Day will receive a really, really cool champion's playmat, and the Top 8 players get sweet full-art event-exclusive promo cards. Participants also get a full-art promo (while supplies last), so everyone has the opportunity to receive something for playing in Game Day.
 
-![](http://media.wizards.com/2016/images/daily/rLh3zbzajN_mat.png)
+![](https://i.ormos.uk/58/a4/58a4b3a38ff035a45f35d68e25a57b7e5efdf7bfbc3e78e1febe45d0e68a7dd4.png)
 
 ![](http://media.wizards.com/2016/images/daily/SGie3eh7cA.png)![](http://media.wizards.com/2016/images/daily/QaE7OpMBPZ.png)
 

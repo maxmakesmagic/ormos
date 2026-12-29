@@ -56,7 +56,7 @@ While many interesting tales were shared in the [Day One Highlights](/en/events/
 
 # Feliz Dia Dos Pais!
 
-![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_T8_WillyEdel.jpg)  
+![](https://i.ormos.uk/f8/c1/f8c178177cc078ede80150186a7b223bfc134d68defb6f6f3c9632873063cac6.jpg)\
 *Willy Edel and family*
 
 Some of the most precious things in the world are family and love. Father's Day is a celebration honoring fathers and celebrating fatherhood. It is a holiday which is observed by over forty countries. Though different countries have different dates, the Brazilians celebrate it three months after Mother's Day, which usually results in Father's Day being celebrated on the second Sunday of August, which is today!
@@ -79,7 +79,7 @@ Of the hundreds and thousands of amazing artifacts from our multiverse, none ama
 
 Dan is 72 years old this year and received his Bachelor of Fine Arts at the University of Colorado. He lived there and taught art in public schools. After two decades, Frazier left the teaching profession and started illustration in the gaming industry, starting around 1990. The Moxen were printed between the period of 1993 - 1994, which meant that Frazier was one of the original twenty five *Magic: The Gathering* artists to directly influence the look and the feel of the game. Thereafter, he was also given the opportunity to illustrate [Mox Diamond](https://web.archive.org/web/20170813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Diamond), [Jack-in-the-Mox](https://web.archive.org/web/20170813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jack-in-the-Mox) and nearly 150 other cards!
 
-![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_Day2_DanFrazier1.jpg)  
+![](https://i.ormos.uk/58/d5/58d5fb3b55de8543d499a62a9baf319aa3136e95051f3fc26adc9903d19f691c.jpg)\
 *Dan Frazier illustration a custom Moxen playmate as wife Kathy Frazier watches on!*
 
 Dan: When *Magic* first started, I was approached by Jesper Myrfors, the original art director of *Magic* . He rattled off the names of a few cards and I heard names like [Mox Ruby](https://web.archive.org/web/20170813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Ruby) and [Mox Sapphire](https://web.archive.org/web/20170813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Sapphire). I said that I could take the commissions but then I asked him what a Mox was. It was a funny moment, because he said he didn't know yet!
@@ -102,13 +102,13 @@ For the most of us, being a collector has nothing to do with financial gain - ev
 
 In Dan's case, being the creator of the Moxen artwork is part of his legacy, a legacy appreciated by millions around the globe. This weekend was probably one of the most touching moments of his entire illustration career. When presented with a set of custom-created Moxen necklaces from a fan, both Dan and Kathy Frazier (his wife of over thirty years) were elated beyond belief. Naturally, Kathy was swamped with requests but she maintained that they were not for sale. However, she was glad to share her newfound gifts with everyone! Take a look at these breathtaking beauties!
 
-![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_Day2_DanFrazier2.jpg)
+![](https://i.ormos.uk/2f/ef/2fefebcf7bef53a88ea3069446d500c8bb7fd05cff2216dcc14ca6a4f3881b8e.jpg)
 
-![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_Day2_DanFrazier3.jpg)
+![](https://i.ormos.uk/5e/02/5e02e228dbe5f3ac8061a8f12a62a55d3ec11008259ee05c8d9122bd4359ab99.jpg)
 
-![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_Day2_DanFrazier4.jpg)
+![](https://i.ormos.uk/d3/a6/d3a67b1fca95701d8bd606d0eef5c708ad2dfee957ee36210f56f40c7a5ce0fb.jpg)
 
-![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_Day2_DanFrazier5.jpg)
+![](https://i.ormos.uk/0c/03/0c03e32f946585766955c586436136e8a5f972098ee08ba291f0a7f69e856293.jpg)
 
 Kathy: A lot of people asked me if they could buy them, but of course I turned them down. It was a gift from a fan. Besides, they're mine! Mine, mine, mine! Seriously though, I really respect Dan's artistic work and I would like to keep them as our memory.
 
@@ -116,11 +116,11 @@ As Dan continued to work on his playmat, onlookers marveled at the sight of the 
 
 For more information on The Power Nine, [click here](/en/articles/uncategorised/2003/10-15-the-power-nine) to go back to an article from 2003 . To view a complete gallery of all Dan Frazier's illustrated cards, [click here](https://web.archive.org/web/20170813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Dan%20Frazier%22) .
 
-![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_Day2_DanFrazier6.jpg)
+![](https://i.ormos.uk/2d/dc/2ddceb8a242ab374a30530f4dfeee3c25c61b707ddc7cd5249cd03de76370faa.jpg)
 
 # #LifeisMagic
 
-![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_Day2_LifeIsMagic1.jpg)  
+![](https://i.ormos.uk/ef/bf/efbf7a0da97dad343fd122dbaebbaad1ff71ec0d6bfcde8b218b983b038c65f3.jpg)\
 *Cian Paiva Bareto and Bianca Papassoni Selmo*
 
 Every great dream begins with a dreamer or two. Cian Paiva Bareto, 23, and Bianca Papassoni Selmo, 27, are all about living life to the fullest and embracing the best moments. The sunrise in the morning. The sound of rain. Adventures with your favorite people. A good cup of coffee. Puppies and bunnies. Fresh air. Above all, being loved.
@@ -151,7 +151,7 @@ Bianca: There was a tall cliff just next to the beach and I would say it was abo
 
 Cian loved the idea instantly and asked Bianca to grab her camera (by the way, she's the master photographer who took all the great shots). Together, they climbed up the cliff together and spent three hours working on this photograph - well, you can't rush art - creating this masterpiece of a lifetime.
 
-![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_Day2_LifeIsMagic8.jpg)
+![](https://i.ormos.uk/f8/d5/f8d5b7abf57b10ef34e7d0d9d6d5944281880e97f069a39384f9b2cfc5e9e6dd.jpg)
 
 After the wonderful evening, Cian tossed and turned in bed, pondering overnight.
 
@@ -161,13 +161,13 @@ Travel the world, play *Magic*, and take great photos which last a lifetime.
 
 The next day, he pitched the idea to Bianca, who decided it was an adventure worth embarking upon. With that, they started a Facebook group and Instagram page named LifeIsMagicMTG. In addition, the organizers of the Grand Prix was happy to support the cause, and graciously allowed them to display their (partial) gallery of works. With the permission of Cian and Bianca, we are happy to share some of their favorite pieces.
 
-![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_Day2_LifeIsMagic3.jpg)
+![](https://i.ormos.uk/17/a5/17a5d97a70e2ec9606874795abe36c269c6f2dfefc8282bb0ab9f7f84a8e7a99.jpg)
 
-![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_Day2_LifeIsMagic4.jpg)
+![](https://i.ormos.uk/07/98/07981503f995fd35bafee3cdc7a573f970556d31ad3f788fb3c379c23126e441.jpg)
 
-![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_Day2_LifeIsMagic5.jpg)
+![](https://i.ormos.uk/24/1a/241ad6c1566c63ffd456f6c8180878df28e62ab05a458f695219b745e7c0145d.jpg)
 
-![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_Day2_LifeIsMagic6.jpg)
+![](https://i.ormos.uk/a4/75/a4754d9dc6267dea46c8901656fb7c9d81504aadc15119bdb4a2cb0d8fa6419f.jpg)
 
 Bianca: This project is about *Magic*, but it is also about love and all the good things in life. I also believe in helping artists, whether you're a writer, photographer, or painter. *Magic*, for us, started out as a game, but now our lives revolve around it. We're making friends wherever we go, and there was never a dull moment in *Magic* . We soon realized that *Magic* was more than just a game. *Magic* is life.
 
@@ -179,14 +179,14 @@ Bianca is the rainbow of Cian's cloud and their joint works form an everlasting 
 
 For myself, I decided to stick [Birds of Paradise](https://web.archive.org/web/20170813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) up a tree.
 
-![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_Day2_LifeIsMagic7a.jpg)  
+![](https://i.ormos.uk/3d/f0/3df017f6a25f8d9282869ab20648bfdd3ad60a74d9d79a09f397390195b87b66.jpg)\
 *#LifeisMagic*
 
 If you're passionate about *Magic* and life as much as we are, you can use the #lifeismagic hashtag on Social Media. How does a moment last forever? It takes just a minutes to create one. It starts with Cian and Bianca, it starts with the Brazilian community, and it starts with you and I.
 
 # Carlos Romao Takes Ten!
 
-![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_T8_CarlosRomao10.jpg)
+![](https://i.ormos.uk/41/e1/41e17cef0cee963c0f67704d77c12d1298238114ec23d279a1bebe993b8aa7e4.jpg)
 
 25th-ranked Carlos Romao was among the most esteemed players in the tournament hall this weekend. As one of four Brazilian Platinum Pros (can you name the other three?) and also a former World Champion, it was not surprising to see Romao make the Top 8. Starting out 8-1 in Day One and then going 4-0 early in Day Two, he quickly locked up his spot in the Top 8 after two intentional draws.
 
@@ -200,18 +200,18 @@ Joao Lelis could not have asked for a better day. Steamrolling through the compe
 
 Selecting a less-common archetype, he was able to surprise the field filled with Grixis Shadow, Titan Shift, Affinity, Eldrazi Tron, and other usual suspects. After taking down Julian Reyes in the quarters and eliminating Rafael Costa Zaghi in the semifinals, he was faced against Vitor Grassato's Titan Shift deck. While it was not the most horrible matchup in the world, Lelis professed that he did not enjoy "any Valakut-matchup".
 
-![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_T8_Finals1.jpg)  
+![](https://i.ormos.uk/00/50/00503b52640ffc9d38bd3b017db5e6bc117bbc0d1f655cba3cf821f1d37459b5.jpg)\
 *The Finals between Joao Lelis and Vitor Grassato*
 
 After taking down Game 1, it would seem like Grassato could make a comeback, but he said that the "sideboard games were more difficult because of counter magic".
 
-![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_T8_Finals2.jpg)  
+![](https://i.ormos.uk/5c/25/5c25e887e603366d1cd66ef5a2f9d2ea03cdc32630c156fdf180768f40005a17.jpg)\
 *Lelis was ready with [Flashfreeze](https://web.archive.org/web/20170813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flashfreeze) to stop a game-winning [Primeval Titan](https://web.archive.org/web/20170813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan)*
 
 Indeed, Lelis used two copies of [Flashfreeze](https://web.archive.org/web/20170813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flashfreeze) to counter both of Grassato's [Primeval Titan](https://web.archive.org/web/20170813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan)s, while still having a pair of [Spell Queller](https://web.archive.org/web/20170813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller)s to stop [Scapeshift](https://web.archive.org/web/20170813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift). In the end, Grassato crumbled to the unbreakable army of [Selfless Spirit](https://web.archive.org/web/20170813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selfless+Spirit), [Knight of the Reliquary](https://web.archive.org/web/20170813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary), and [Spell Queller](https://web.archive.org/web/20170813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller). When Grassato extended his hand in gracious defeat, the crowd roared and Lelis let out a sigh of relief against the roar of the crowd.
 
-![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_T8_Finals3JoaoLelis.jpg)
+![](https://i.ormos.uk/69/72/697250bef66e90744e7cfbf8e2b8a79a87a75511366ad6420fbebe4adcce805f.jpg)
 
-![](http://media.wizards.com/2017/events/gpsao17/gpSaoPaulo2017_T8_Finals4JoaoLelis.jpg)
+![](https://i.ormos.uk/d5/a0/d5a00c2305b4186791b0f2bfb252a4fcdf7b3ff3d217f14a249470eb0933d668.jpg)
 
 **Hearty congratulations once again, to Joao Lelis, your Grand Prix São Paulo Champion!**

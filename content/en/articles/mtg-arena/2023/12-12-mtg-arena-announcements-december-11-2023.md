@@ -73,7 +73,7 @@ render_recovery: []
 
 ## Are You Ready for *Khans of Tarkir*?
 
-[![Three Khans of Tarkir packs, set release on 12/12](https://media.wizards.com/2023/images/daily/ktk_release.jpg)](https://web.archive.org/web/20231212000000/https://magic.wizards.com/news/mtg-arena/khans-of-tarkir-card-image-gallery) 
+[![Three Khans of Tarkir packs, set release on 12/12](https://i.ormos.uk/2b/03/2b03e92989e3733b09340b9f327d4ba6bfd3e8764422a12e4c6e195f1ca67b66.jpg)](https://web.archive.org/web/20231212000000/https://magic.wizards.com/news/mtg-arena/khans-of-tarkir-card-image-gallery)
 
 This is it! Get ready, because tomorrow, December 12, *Khans of Tarkir* will be unleashed in *MTG Arena*, bringing more than 200 cards and fun Sealed and Draft events in a set that will excite veteran and new players alike. Stop by the [*Khans of Tarkir* Card Image Gallery](https://web.archive.org/web/20231212000000/https://magic.wizards.com/news/mtg-arena/khans-of-tarkir-card-image-gallery) to see all the cards.
 
@@ -83,7 +83,7 @@ Check your inboxes, too, because you'll find three *Khans of Tarkir* packs to ge
 
 ## It's Time for Timeless
 
-[![Same sorceress image as above, but with the text Timeless, What Is It? and bullet points: Nonrotating, Constructed format with 60-card decks; Any card you can collect on MTG Arena; and Rebalanced digital cards & original tabletop printings](https://media.wizards.com/2023/images/daily/wanifrudosw0.png)](https://web.archive.org/web/20231212000000/https://magic.wizards.com/news/mtg-arena/introducing-timeless-a-new-mtg-arena-format) 
+[![Same sorceress image as above, but with the text Timeless, What Is It? and bullet points: Nonrotating, Constructed format with 60-card decks; Any card you can collect on MTG Arena; and Rebalanced digital cards & original tabletop printings](https://i.ormos.uk/fe/1a/fe1a08dd63409b53d5a1889b6280d0f3f04d6f5ac8ad463a3e270a8545433018.png)](https://web.archive.org/web/20231212000000/https://magic.wizards.com/news/mtg-arena/introducing-timeless-a-new-mtg-arena-format)
 
 Are your decks *fetching?* They can be starting tomorrow with [the debut of the new Timeless format](https://web.archive.org/web/20231212000000/https://magic.wizards.com/news/mtg-arena/introducing-timeless-a-new-mtg-arena-format). Just in time for the release of *Khans of Tarkir*, you can build Timeless decks using any card in *MTG Arena*, including those sweet fetch lands.
 
@@ -97,7 +97,7 @@ Plus, don't forget to claim your Timeless Dragon card that you'll find in your i
 
 ## Play Commander, Get Four Legendary Creature Cards
 
-[![](https://media.wizards.com/2023/images/daily/lci_commander_party.jpg)](https://web.archive.org/web/20231212000000/https://magic.wizards.com/news/mtg-arena/get-commander-cards-on-mtg-arena-by-playing-at-your-local-wpn-store) 
+[![](https://i.ormos.uk/c9/4e/c94e69a02aa56226995ad2df6768375b5b83a9b4364e8d42675c51dd8975f5f1.jpg)](https://web.archive.org/web/20231212000000/https://magic.wizards.com/news/mtg-arena/get-commander-cards-on-mtg-arena-by-playing-at-your-local-wpn-store)
 
 Buff your Brawl decks! December 15–17—that's this Friday through Sunday—if you play in [*The Lost Caverns of Ixalan* Commander Party event](https://web.archive.org/web/20231212000000/https://magic.wizards.com/news/mtg-arena/get-commander-cards-on-mtg-arena-by-playing-at-your-local-wpn-store) at your local Wizards Play Network (WPN) game store, you'll receive four legendary creature cards in *MTG Arena* !
 
@@ -107,7 +107,7 @@ To be eligible, you will need to register for *The Lost Caverns of Ixalan* Comma
 
 ## *Jump Into Middle-earth* Returns, Plus Store Bundles!
 
-[![Samwise and Golum with a lightning bolt dividing the image diagonally, upper left to lower right, with Samwise on the right holding Galadriel's glowing phial gifted to Frodo, and Gollum in the left leering](https://media.wizards.com/2023/images/daily/ltr_jump_into_middle-earth.jpg)](https://web.archive.org/web/20231212000000/https://magic.wizards.com/news/mtg-arena/jump-into-middle-earth-on-mtg-arena) 
+[![Samwise and Golum with a lightning bolt dividing the image diagonally, upper left to lower right, with Samwise on the right holding Galadriel's glowing phial gifted to Frodo, and Gollum in the left leering](https://i.ormos.uk/f2/89/f289c83939772804fa6af4ba852baa4edd2f94345a12b3ea1c047f6702f83c93.jpg)](https://web.archive.org/web/20231212000000/https://magic.wizards.com/news/mtg-arena/jump-into-middle-earth-on-mtg-arena)
 
 *Jump Into Middle-earth* returns December 12! There are ten *Jump Into Middle-earth* packets that expand possibilities for strategies and synergies as you mix and match packets for fast and exciting *Jump Into Middle-earth* games.
 
@@ -125,7 +125,7 @@ Also, be sure to check the *MTG Arena* Store for *The Lord of the Rings: Tales o
 
 Everyone who enters [Arena Open: *Khans of Tarkir*](https://web.archive.org/web/20231212000000/https://magic.wizards.com/news/mtg-arena/arena-open-khans-of-tarkir-december-16-17) will receive the Jeskai Student sleeve as an entry reward:
 
-![Jeskai Student sleeve with card art of a bare-chested Jeskai student thrusting with a quarterstaff](https://media.wizards.com/2023/images/daily/sleeve_jeskai_student.png) 
+![Jeskai Student sleeve with card art of a bare-chested Jeskai student thrusting with a quarterstaff](https://i.ormos.uk/dd/4f/dd4f81fac21d909ed4430202950264cf320f32f87e57bfe2b5f80e06a3a73741.png)
 
 * * *
 
@@ -212,9 +212,9 @@ The December 2023 Ranked Season begins November 30 at 12:05 p.m. PT and ends Dec
 *   Diamond Reward: 4 *The Lost Caverns of Ixalan* packs + 1,000 gold + Volatile Fault card style + Sentinel of the Nameless City card style
 *   Mythic Reward: 5 *The Lost Caverns of Ixalan* packs + 1,000 gold + Volatile Fault card style + Sentinel of the Nameless City card style
 
-![Volatile Fault card style](https://media.wizards.com/2023/images/daily/cardstyle_lci_volatile_fault.png) 
+![Volatile Fault card style](https://i.ormos.uk/96/a9/96a9a006763df85210fc7ea581ac992439a4403abd354283a095cda65e5f206e.png)
 
-![Sentinel of the Nameless City card style](https://media.wizards.com/2023/images/daily/cardstyle_lci_sentinel_nameless_city.png) 
+![Sentinel of the Nameless City card style](https://i.ormos.uk/92/48/92481cda4e69ebcde105bd0de2af0269491fac8384beb4436dad2838be4fbb79.png)
 
 * * *
 

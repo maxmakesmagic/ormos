@@ -75,7 +75,7 @@ After the Eldrazi invaded Modern—another unfair deck brought partially by Team
 
 “The [Angel's Grace](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel%27s+Grace) and [Phyrexian Unlife](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Unlife) were just so good against \[Eldrazi\],” he said. The ability to effectively “[Fog](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog)” them for multiple turns was just too good. “And they don't play enchantment removal.”
 
-![](http://media.wizards.com/2016/events/gpind16/gpindianapolis16_Brown-1.jpg)
+![](https://i.ormos.uk/e8/ed/e8ed54d16195ad03694b762f6e06b06ddf3dcd4e5b922f6a4e0fe07ab7136360.jpg)
 
 Though Grace and Unlife aren't literal “Fog,” blanking all damage for a turn for a low price sure feels like a Fog to Brown—a card that is deceptively powerful in Modern. “If Modern is a four-turn format, if you buy yourself two turns, you're probably just going to win.”
 
@@ -97,7 +97,7 @@ This creature-based transformation plan from a completely creatureless deck is a
 
 “Bring it in against Naya Zoo, Burn, and against any counterspells.”
 
-![](http://media.wizards.com/2016/events/gpind16/gpindianapolis16_Brown-2.jpg)
+![](https://i.ormos.uk/a3/bb/a3bb5a7545240321866a35e9ded53f77d8550ff45339b66b3171ba31c5bed7d8.jpg)
 
 On the other choices, “Now the [Grave Titan](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan) is for Jund.” Though usually just worse than the dragon, Jund's [Liliana of the Veil](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil) provides an easy answer to the winged one. But the [Grave Titan](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan) drags some extra bodies with it onto the battlefield—ready to sacrifice to the powerful Planeswalker. “It's built-in anti-Liliana.”
 

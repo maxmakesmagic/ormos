@@ -145,7 +145,7 @@ Visit the [Arena Decathlon article](/en/articles/mtg-arena/2021/12-08-play-and-w
 
 There's a refreshed play blade coming to *MTG Arena* that will make finding events and replaying your last game mode a breeze!
 
-![](https://media.wizards.com/2021/images/daily/play_blade_events.jpg)
+![](https://i.ormos.uk/9d/63/9d63c4a9de5e579887df2bed1b53e9fbe689ed9a46e238b9de8f30d41f6d6281.jpg)
 
 Jay Parker reveals updates—including Alchemy info—coming to *MTG Arena* in his latest [State of the Game article](/en/articles/mtg-arena/2021/12-02-mtg-arena-state-of-the-game-alchemy). Check it out!
 

@@ -72,7 +72,7 @@ The *Khans of Tarkir* preview weeks are over, which means it's time to start tel
 
 # Abzan Ascendancy/Jeskai Ascendancy/Sultai Ascendancy/Mardu Ascendancy/Temur Ascendancy
 
-[![](http://media.wizards.com/2014/images/cycles/cardcycle_en_ascendancies.jpg)](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&set=%5B%22Khans+of+Tarkir%22%5D&name=%5B%22Ascendancy%22%5D)
+[![](https://i.ormos.uk/65/7e/657e9c0a7fbca37269f2d8b552a76e655bd00c8001d4591af394dfd4fe6d7705.jpg)](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&set=%5B%22Khans+of+Tarkir%22%5D&name=%5B%22Ascendancy%22%5D)
 
 This was one of those cycles that went through a lot of changes in design and development because we weren't quite sure what we wanted. So let's begin with what this cycle's role was supposed to be. Once we knew we were making a set with a wedge theme, the design team had a meeting where we listed everything players would expect. Down below, I'll get to some of the more obvious cycles. This one, though, was a little vaguer.
 
@@ -88,7 +88,7 @@ Abzan and Mardu each had one enchantment from *Apocalypse* and that was it. Jesk
 
 # Abzan Banner/Jeskai Banner/Sultai Banner/ Mardu Banner/Temur Banner
 
-[![](http://media.wizards.com/2014/images/cycles/cardcycle_en_banners.jpg)](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&set=%5B%22Khans+of+Tarkir%22%5D&name=%5B%22Banner%22%5D)
+[![](https://i.ormos.uk/91/e3/91e3c1775dd6fe11542ffca226bcf43abb34e5b3f1b5c725fa3c20a9c3a25e4c.jpg)](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&set=%5B%22Khans+of+Tarkir%22%5D&name=%5B%22Banner%22%5D)
 
 Many of the mana-producing cycles I'm talking about today were pretty much slam dunks. This cycle, to be blunt, was a pain in the neck. We knew we wanted two common mana-fixing cycles. The other common cycle were lands capable of producing two colors. That meant two things. First, this cycle probably wanted to produce three colors and, second, it most likely wanted to be an artifact cycle rather than a land cycle.
 
@@ -98,7 +98,7 @@ Erik Lauer, head developer and the lead developer of *Khans of Tarkir*, then sug
 
 # Abzan Charm/Jeskai Charm/Sultai Charm/Mardu Charm/Temur Charm
 
-[![](http://media.wizards.com/2014/images/cycles/cardcycle_en_ktk_charms.jpg)](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&set=%5B%22Khans+of+Tarkir%22%5D&name=%5B%22Charm%22%5D)
+[![](https://i.ormos.uk/3b/aa/3baadc5d14a0b08ba7fae59264b9792246df01c260595a9f54fc652cb46f1a05.jpg)](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&set=%5B%22Khans+of+Tarkir%22%5D&name=%5B%22Charm%22%5D)
 
 The day we added the fifth clan and it became apparent that we were going to be making a wedge set, the very first thing that popped into my head was, "We're going to have to make wedge charms." You see, the original charms appeared in *Mirage*. They were single-color instants for one mana that had three small spell effects you could choose from. We then did a second cycle of monocolor charms in *Visions*.
 
@@ -120,7 +120,7 @@ The one new thing actually came from templating. To make the cards easier to par
 
 # Abzan Guide/Efreet Weaponmaster/Abomination of Gudul/Ponyback Brigade/Snowhorn Rider
 
-[![](http://media.wizards.com/2014/images/cycles/cardcycle_en_ktk_morphcycle.jpg)](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&set=%5B%22Khans+of+Tarkir%22%5D&text=%5B%22morph%22%5D&name=%7C%5B%22Guide%22%5D%7C%5B%22Weaponmaster%22%5D%7C%5B%22Gudul%22%5D%7C%5B%22Ponyback%22%5D%7C%5B%22Snowhorn%22%5D)
+[![](https://i.ormos.uk/a3/28/a32848aefaa24791b69bb52bb57b499a4b6e52cf75e328026aee079695ad7479.jpg)](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&set=%5B%22Khans+of+Tarkir%22%5D&text=%5B%22morph%22%5D&name=%7C%5B%22Guide%22%5D%7C%5B%22Weaponmaster%22%5D%7C%5B%22Gudul%22%5D%7C%5B%22Ponyback%22%5D%7C%5B%22Snowhorn%22%5D)
 
 As I explained [last week](https://web.archive.org/web/20140915000000/http://magic.wizards.com/node/264981), morph has a role in the set that is larger than any one clan. As such, we made sure to use morph as a way to show off the differences between the clans. One way to do this was through a cycle. If the set was going to have both morph and wedge clans, we needed to find a nice, simple way to tie these two themes together at common. The answer was pretty straightforward: common wedge morph creatures.
 
@@ -204,7 +204,7 @@ In general, we don't do XX very much because it tends to confuse a lot of player
 
 # Flooded Strand/Polluted Delta/Bloodstained Mire/Wooded Foothills/Windswept Heath
 
-[![](http://media.wizards.com/2014/images/cycles/cardcycle_en_ktk_fetchlands.jpg)](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&set=%5B%22Khans+of+Tarkir%22%5D&type=+%5B%22Land%22%5D&text=+%5Bsearch%5D+%5Byour%5D+%5Blibrary%5D)
+[![](https://i.ormos.uk/54/b7/54b7d4cbaa5b0132300d622b1bba34a5977f7f68b3ae3dcbed643595ea6ad527.jpg)](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&set=%5B%22Khans+of+Tarkir%22%5D&type=+%5B%22Land%22%5D&text=+%5Bsearch%5D+%5Byour%5D+%5Blibrary%5D)
 
 Of all the questions I was asked about *Khans of Tarkir* before it came out, no question was asked more than, "Is it going to have [fetch lands](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&type=+%5B%22Land%22%5D&text=+%5Bsearch%5D+%5Byour%5D+%5Blibrary%5D&set=%7C%5B%22Onslaught%22%5D%7C%5B%22Mirage%22%5D%7C%5B%22Zendikar%22%5D)?" (So for those still curious, yes.) This leads to the next question, "Now that we know the set has them, how early in design was it decided that they would be in the set?" And the answer is, "Before design even began."
 

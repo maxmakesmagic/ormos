@@ -95,7 +95,7 @@ We know you're curious about *Universes Beyond*. We can't answer everything you 
 
 First, *Universes Beyond* will be branded slightly differently and will have a specific look as a result. These are still *Magic* cards, through and through, but the frame will be distinct and cards will have a holofoil stamp that denotes them as being from *Universes Beyond*. It will look like this:
 
-![Holofoil stamp from SL X The Walking Dead](https://media.wizards.com/2021/images/daily/TWD_foilstamp.png)
+![Holofoil stamp from SL X The Walking Dead](https://i.ormos.uk/34/3c/343c1b4dd442d551a6ce20aece53566e1bc9fdd7950a1988baef54126cba5cb6.png)
 
 If that stamp looks familiar, it's because it already exists on *Secret Lair X The Walking Dead* cards, which will be grandfathered into *Universes Beyond*.
 

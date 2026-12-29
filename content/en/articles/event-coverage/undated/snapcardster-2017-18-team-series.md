@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/Snapcardster_Team2.jpg)
+![](https://i.ormos.uk/74/d1/74d11d7d6dd3087743c21162550c2901ad433a80ad0e38e25d7cde3c7f036169.jpg)
 
 Snapcardster joins together Gold and Silver-level players from Europe alongside a Pro Tour newcomer from Brazil. The team is headlined by a few names that had great success in 2016–17, including Pro Tour *Kaladesh* Top 8 competitor Makis Matsoukas.
 

@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/MassdropEast_Team.jpg)
+![](https://i.ormos.uk/85/c2/85c2df34a48fd67577899a3624c8abce7fbdc58b377f6ec683a9470506f99cd0.jpg)
 
 Massdrop East returns for 2017–18, featuring many faces from last season's two teams, with a little switching around from one team to another.
 

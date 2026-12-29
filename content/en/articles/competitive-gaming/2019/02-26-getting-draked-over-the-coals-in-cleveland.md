@@ -71,7 +71,7 @@ render_recovery:
 
 I was already preparing my victory speech for when I won the Mythic Championship. A wise person once told me that winning isn't worth it if you don't have a powerful victory speech lined up to make the moment memorable. That person turned out to be making that up and was completely wrong about this and nearly everything else they told me, but at least it sounded pretty good at the time.
 
-![alt text](https://media.wizards.com/2019/images/daily/FEAT20190226_BBD1.jpg)
+![alt text](https://i.ormos.uk/c9/24/c924a61f78882d03f3fd8648ec08282dd54529c54ba8941a0cf1f604c6b0652a.jpg)
 
 *Brian Braun-Duin, 2016* Magic *World Champion and* Magic *Pro League competitor*
 
@@ -165,7 +165,7 @@ I believe deep down I knew that, and I chose to ignore that voice inside me tell
 
 That isn't always the case. Sometimes you do everything right, lose anyway, and there isn't much to take away from that. I can safely announce that this wasn't the case for me, and I'm grateful for that, at the very least.
 
-![alt text](https://media.wizards.com/2019/images/daily/FEAT20190226_BBD2.jpg)
+![alt text](https://i.ormos.uk/bb/c5/bbc5e1bc967d38943c7aec6cc7ef756560e5c488cc7306801bebdea917e56355.jpg)
 
 *BBD was all smiles in the feature match area at Mythic Championship I.*
 

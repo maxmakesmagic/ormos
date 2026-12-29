@@ -70,7 +70,7 @@ Paulo Vitor Damo da Rosa is similarly a member of the Pro Tour Hall of Fame. Cur
 
 Combined they had over 1,000 Pro points and a staggering $800,000 in lifetime earnings. Only one would advance toward increasing the most difficult of stat categories: A Pro Tour win.
 
-![](http://media.wizards.com/2015/events/ptbfz/qf_pv_finkel.jpg)  
+![](https://i.ormos.uk/77/c9/77c9a3a05976f056e4a12e50ac1a2f86c71a38025adf1272152263f656c2cb73.jpg)\
 *Hall of Famers Paulo Vitor Damo da Rosa and Jon Finkel had a combined 25 career Pro Tour Top 8s between them.*
 
 # The Decks
@@ -93,7 +93,7 @@ Forcing opponents to carefully consider each block as well as making them answer
 
 "I'll go first," Damo da Rosa answered, taking advantage of the higher seed he earned and wanted with his aggressive deck.
 
-![](http://media.wizards.com/2015/events/ptbfz/qf_paulo.jpg)  
+![](https://i.ormos.uk/90/b7/90b785c3db7d236d5d244b27bfa928e02c3ce93c25f432ec44ba97e6b0b35248.jpg)\
 *Damo da Rosa has been in this situation before. Even with a lot on the line, he was light of heart playing against a friend.*
 
 [Zurgo Bellstriker](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zurgo+Bellstriker) led the way for Damo da Rosa in the first game, but he missed his second turn play. [Fiery Impulse](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Impulse) killed the legendary Orc, and just [Monastery Swiftspear](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) followed it up.
@@ -106,7 +106,7 @@ Finkel continued to play and pass, waiting for Damo da Rosa to attack. The Swift
 
 Without any further resistance from Damo da Rosa, [Crackling Doom](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Doom) and a final attack took the first game for Finkel. The second game featured Damo da Rosa on the start again, though a mulligan to five meant his hand had to be excellent.
 
-![](http://media.wizards.com/2015/events/ptbfz/qf_finkel.jpg)  
+![](https://i.ormos.uk/ca/15/ca15f45b33f60677f55aa725875e9188339d1dd511c61783c22317e88a668aaf.jpg)\
 *Finkel's resume is legendary, and another Pro Tour win would etch another tally on an already astounding resume.*
 
 It wasn't.

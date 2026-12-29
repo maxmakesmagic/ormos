@@ -73,7 +73,7 @@ render_recovery: []
 
 ## *March of the Machine: The Aftermath* Is Out Now!
 
-![March of the Machine: The Aftermath logo](https://media.wizards.com/2023/images/daily/logo_mat.png) 
+![March of the Machine: The Aftermath logo](https://i.ormos.uk/63/5e/635ee50dda526efe055b0a4a8b6803e6fea5d958a77d70d74c0c95450f84732f.png)
 
 The fallout from the Phyrexian war has left survivors across the Multiverse to pick up the pieces of their homes and their lives. *March of the Machine: The Aftermath* is out on *MTG Arena* and catches us up with those survivors now with new cards.
 
@@ -83,13 +83,13 @@ We also sent out 2,000 XP to your inbox for the downtime experienced by Android 
 
 ## Arena Open This Weekend: *March of the Machine* Limited
 
-[![Archange Awakening sleeve entry reward for Arena Open Limited, May 20–21](https://media.wizards.com/2023/images/daily/jame4i9rlwit.png)](/en/articles/mtg-arena/2023/05-15-arena-open-march-of-the-machine-limited-may-2021) 
+[![Archange Awakening sleeve entry reward for Arena Open Limited, May 20–21](https://i.ormos.uk/c3/57/c35731dd30992972ec47b54dddcf0e2fa8c32cd6235dccf1736ff2ced39d6496.png)](/en/articles/mtg-arena/2023/05-15-arena-open-march-of-the-machine-limited-may-2021)
 
 The [next Arena Open happens this weekend, May 20 –21](/en/articles/mtg-arena/2023/05-15-arena-open-march-of-the-machine-limited-may-2021)! Challenge opponents in *March of the Machine* Sealed and Draft matches for an opportunity to win up to $2,000 and an invitation to the June Qualifier Weekend event.
 
 Everyone who enters will receive the Archangel Awakening sleeve:
 
-![Archangel Awakening sleeve Arena Open entry reward on MTG Arena](https://media.wizards.com/2023/images/daily/breye9i2rlqa.png) 
+![Archangel Awakening sleeve Arena Open entry reward on MTG Arena](https://i.ormos.uk/a7/6a/a76a49117498fa1ca52868bdc3492b20c4b7f1bd8639c17bbd501e1325bab8f8.png)
 
 ## Nathan Steuer: Pro Tour *March of the Machine* Winner!
 
@@ -101,13 +101,13 @@ Until then, [check out the coverage, brackets, decklists, videos, and more from 
 
 ## Speaking of Arena Championship 3 . . .
 
-![Arena Championship logo](https://media.wizards.com/2023/images/daily/logo_1920x1080_arena_championship_red.jpg) 
+![Arena Championship logo](https://i.ormos.uk/b5/01/b501f0af77aa124c68c1e957eb7789d9d6b1741ddd9702dd9ed84e94e7796ac2.jpg)
 
 We're rocketing toward Arena Championship 3, which is now just two weeks away. May 27 –28 promises to be a scorching showdown between [*MTG Arena*'s top qualifying players](https://magic.gg/standings/arena-championship-3), including Pro Tour *March of the Machine* Winner Nathan Steuer! Stay tuned to [the Arena Championship 3 event page](https://magic.gg/events/arena-championship-3) for more, including the viewer's guide coming soon.
 
 ## A Look at the Development of Shadows of the Past
 
-![Shadows over Innistrad Remastered artwork featuring Liliana Vess surrounded by a zombie horde](https://media.wizards.com/2023/images/daily/en_hero_sir.jpg) 
+![Shadows over Innistrad Remastered artwork featuring Liliana Vess surrounded by a zombie horde](https://i.ormos.uk/dc/16/dc166b02142a1c5e38afaf26514180bccf880ce1dd0b777fc31c320c9bdd2cc4.jpg)
 
 Shadows of the Past gave us a new twist on drafting in *MTG Arena*. Now, Senior Game Designer Jiachen Tao gives us a look behind the bonus sheet and how it became a reality in his article, "[Shadows of the Past: A New Way to Draft on *MTG Arena*](/en/articles/mtg-arena/2023/05-15-shadows-of-the-past-a-new-way-to-draft-on-mtg-arena)."
 
@@ -184,7 +184,7 @@ The Arena Open Day One entry window begins at 6 a.m. PT and closes to new entrie
          There are two Player Draft events on Day Two.
     *   Entry reward: Archangel Awakening sleeve
 
-        ![Archangel Awakening sleeve Arena Open entry reward on MTG Arena](https://media.wizards.com/2023/images/daily/breye9i2rlqa.png)
+        ![Archangel Awakening sleeve Arena Open entry reward on MTG Arena](https://i.ormos.uk/a7/6a/a76a49117498fa1ca52868bdc3492b20c4b7f1bd8639c17bbd501e1325bab8f8.png)
 
 ### Arena Championship 3
 
@@ -205,7 +205,7 @@ The May 2023 Ranked Season begins April 30 at 12:05 p.m. PT and ends on May 31 a
 *   Diamond Reward: 4 *March of the Machine* packs + 1,000 gold + Change the Equation card style card style + Nahiri's Warcrafting card style
 *   Mythic Reward: 5 *March of the Machine* packs + 1,000 gold + Change the Equation card style + Nahiri's Warcrafting card style
 
-![Change the Equation card style](https://media.wizards.com/2023/images/daily/cardstyle_change_equation.png) ![Nahiri's Warcrafting card style](https://media.wizards.com/2023/images/daily/cardstyle_nahiris_warcrafting.png) 
+![Change the Equation card style](https://i.ormos.uk/89/65/8965ccc082e797b23d5653ac73da894ce69d4b4ae38ba8696fa0ab2e0406e689.png) ![Nahiri's Warcrafting card style](https://i.ormos.uk/28/d7/28d76f145086d88dbf533dcc234a906bc738c8e2465de0ac288a3e016bc2c577.png)
 
 * * *
 

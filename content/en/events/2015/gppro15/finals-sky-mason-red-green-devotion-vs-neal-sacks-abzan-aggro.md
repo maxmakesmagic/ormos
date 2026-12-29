@@ -60,7 +60,7 @@ Neal Sacks had also played a tight three-game match in the semifinals, and had a
 
 Sacks was quick to begin applying pressure with a [Warden of the First Tree](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+First+Tree) that quickly grew to a 3/3, while Mason, who had mulliganed to 6, wasn't able to start playing defense until his [Courser of Kruphix](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) came down on turn three.
 
-![](http://media.wizards.com/2015/events/gpcop15/gpprov15_finalsMason.jpg)  
+![](https://i.ormos.uk/30/6e/306e66a7ca99ff4635c13eee0f5df8eba860feaa19f1425e6b13dac786bb584f.jpg)\
 *Mason tried to stave off Sacks's attack with Satyr tokens from [Xenagos, the Reveler](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+the+Reveler).*
 
 He followed that up with a copy of [Xenagos, the Reveler](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+the+Reveler), planning to gum up the ground against Sacks's army, which by now had grown to include [Anafenza, the Foremost](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost). But Sacks had [Dromoka's Command](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) to force a sacrifice of the Courser, and clear the way for his creatures to take down the Planeswalker.
@@ -77,7 +77,7 @@ Sacks 1 – Mason 0
 
 Both players kept seven cards this time, and Mason started off with face-up [Rattleclaw Mystic](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rattleclaw+Mystic), which promptly died of a [Self-Inflicted Wound](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Self-Inflicted+Wound) from Sacks. Mason went right on accelerating with a [Sylvan Caryatid](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid), while Sacks got set to begin attacking with a copy of [Rakshasa Deathdealer](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakshasa+Deathdealer).
 
-![](http://media.wizards.com/2015/events/gpcop15/gpprov15_finalsSacks.jpg)  
+![](https://i.ormos.uk/70/b3/70b34e9b23978f1c8473f3d47eb49b830f3e409b1548eb456f95c629e88097fc.jpg)\
 *Sacks tried to find a way around or over Mason's [Hornet Nest](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Nest) in Game 2.*
 
 First, however, he would have to find a way through Mason's [Hornet Nest](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Nest), which threatened to create an army of deathtouch Insects unless Sack could either remove it, or find a way to attack in the air. A [Genesis Hydra](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Hydra) dug Mason to a copy of Xenagos, which made a Satyr token, as the ground continued to get ever more clogged.

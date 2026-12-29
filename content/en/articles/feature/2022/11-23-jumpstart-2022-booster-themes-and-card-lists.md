@@ -68,11 +68,11 @@ render_recovery:
 ---
 [*Jumpstart 2022* arrives on December 2](https://web.archive.org/web/20221123000000/https://magic.wizards.com/en/products/jumpstart), ready for you to mash up more than 40 wild new theme combinations and jump right into playing!
 
-![Jumpstart 2022 hero image](https://media.wizards.com/2022/images/daily/j22_hero.jpg) 
+![Jumpstart 2022 hero image](https://i.ormos.uk/cd/9a/cd9accafa4d5deb67e142ae04db19492330bddf27ecf8840552a7459f3213de7.jpg)
 
 Want to play Blink Cats? You can enter the battlefield with feline ferocity. Perhaps you'd like to see what class is like when Zombies Go to School? Pedagogy for the corpuscularly challenged is in the curriculum. Or maybe you just want to regulate with Urza's Law? It's on the docket! Grab two *Jumpstart 2022* boosters, shuffle together, and play!
 
-![Jumpstart 2022 booster box with 24 boosters](https://media.wizards.com/2022/images/daily/j22_booster_displaybox.png)![Jumpstart 2022 unopened booster](https://media.wizards.com/2022/images/daily/j22_booster.png) 
+![Jumpstart 2022 booster box with 24 boosters](https://i.ormos.uk/ce/72/ce7284c4e9d95815f162abf3116d73fa7e6ba324bb3a01a54204617cab12fbd3.png)![Jumpstart 2022 unopened booster](https://i.ormos.uk/c8/fc/c8fce79a12ad08414f96f6237a8b1648f0b60f9585e89216d65f67c56e9859a5.png)
 
 Each *Jumpstart 2022* booster contains 20 cards along with all the lands you'll need, plus:
 

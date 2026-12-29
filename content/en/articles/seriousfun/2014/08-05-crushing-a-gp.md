@@ -78,7 +78,7 @@ render_recovery:
 ---
 When the recent [Grand Prix Boston](https://web.archive.org/web/20140805000000/http://magic.wizards.com/events/coverage/gpbos14) was announced, I knew I wanted to go. I live in a Boston suburb and the event itself was less than an hour from my house. Assuming I would be in Boston when the GP was on (I missed [the last one](/en/events/2012/gpbos12/demars-claims-victory-at-boston-worcester) as I was scheduled to be in the land of Cleve), I would attend.
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf20140805_gp.jpg)
+![](https://i.ormos.uk/14/25/14254b64ff3eb316c0edc6041a813baff7c60e6cc68f9354a79b0c4065a1c13c.jpg)
 
 I had a great time and wanted to use this week's article to encourage you all to go if you find an event in your area. The experience of being at an event with so many other *Magic* players doesn't come along all that often, so I encourage you to take the opportunity to go.
 
@@ -90,7 +90,7 @@ Getting the chance to be part of a massive tournament can be amazing. These tour
 
 Preparation ahead of time is key when you decide you are going to play in the tournament. There is no way to register on the day of the GP, so you'll need to do that ahead of time. For most Grand Prix, you'll need to have a deck ready long before you walk in the door.
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf20140805_gpboston.jpg)
+![](https://i.ormos.uk/75/83/75833d32f37f649603fa095b33ac4115489559de9ae94973b03794da9703e1a5.jpg)
 
 Side Events
 
@@ -102,7 +102,7 @@ Artists
 
 Every Grand Prix has several *Magic* artists in attendance, and GP Boston was no exception. Artists generally bring along prints of many of their pieces, as well as artist proofs. I personally love the proofs. Proofs are a copy of the card with their art on it, but with a blank white back. Wizards of the Coast provides the artists with many copies of these proofs for each image they create. Assuming the line isn't too long, many artists will do up a quick sketch on the back, giving each proof a more personal touch. Some artists will have playmats or even the original art of some of the cards!
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf20140804_deschamps.jpg)
+![](https://i.ormos.uk/67/c7/67c75f9be5d76b330c6f1c57f1076545d2e622c74338db25209ff1a6e0a1b3e3.jpg)
 
 Eric Deschamps was one of many artists at GP Boston-Worcester
 
@@ -118,7 +118,7 @@ Dealer Booths
 
 Dealers from all over the country were at GP Boston, offering most any card you could want. I don't remember exactly, but there were between ten and twenty different dealers there. Rows of shiny foils and stacks of Moxes sat alongside Commander staples, all lined up under the glass, waiting for you. And it wasn't just cards! Duel Decks, From the Vault sets, and other sealed *Magic* products were there. Deck boxes and sleeves of all sizes and shapes were available with several vendors. Blank playmats and playmats with all sorts of art on them were also available.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_ivylanedenizen.jpg)
+![](https://i.ormos.uk/39/90/39901c788e1506a46b20ffa5e1953c44f3136893427b9959276ad9830c778a35.jpg)
 
 [Ivy Lane Denizen](https://web.archive.org/web/20140805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivy+Lane+Denizen) | Art by [Winona Nelson](https://web.archive.org/web/20140805000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Winona%20Nelson%22%5D)
 
@@ -138,7 +138,7 @@ Food
 
 Relying on the site hosting the Grand Prix to have food is dicey and expensive. Keep in mind that you may be at the site through lunch and dinner, depending on your plans. At the very least, bring drinks and snacks. As the day wears on, you'll be glad you did.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_bountifulharvest.jpg)
+![](https://i.ormos.uk/ae/6f/ae6f9dd7e575333d0a04346cae462aa89d044acf2d28e8d9959bd110025fe26d.jpg)
 
 [Bountiful Harvest](https://web.archive.org/web/20140805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bountiful+Harvest) | Art by [Jason Chan](https://web.archive.org/web/20140805000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jason%20Chan%22%5D)
 
@@ -160,7 +160,7 @@ Over the course of the day, you are going to meet plenty of new people, whether 
 
 This was the best part of the Grand Prix for me. I met so many people who I'd only known online, and some I'd never spoken with at all. I got a chance to talk with them and play so many games. I was lucky enough to be part of a dinner on Saturday night with 25 others, most of whom I'd never met in person.
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_stybs.jpg)
+![](https://i.ormos.uk/8f/36/8f3606264e0246fcb8e9a03f30486e1a9959d2a82a41f56d107f11b6df33af79.jpg)
 
 *Meeting Adam "the Stybs" Styborski!*
 

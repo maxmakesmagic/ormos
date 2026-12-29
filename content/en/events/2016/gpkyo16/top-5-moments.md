@@ -56,7 +56,7 @@ This tournament, like every Grand Prix, was full of memorable stories, of exciti
 
 # 5\. Celebrating the Lunar Eclipse in Kyoto
 
-![](http://media.wizards.com/2016/events/gpkyo16/gpKyoto16_LunarExhibit.jpg)
+![](https://i.ormos.uk/20/a2/20a26ed77df11c9c8d113b0493f88305a53b891fa0b8e4c84d31769051061449.jpg)
 
 In preparation for the Penumbral Lunar Eclipse that is happening on the 16th, the tournament organizers set up an altar to the moon here in Kyoto. Cards whose art features moons have been posted on plaques and players have been able to grab pieces of paper and write their wishes to stick next to the images.
 
@@ -64,7 +64,7 @@ In order to make it even more authentic the tournament organizers have added riv
 
 # 4\. Mitamura's Return to Tournament *Magic*
 
-![](http://media.wizards.com/2016/events/gpkyo16/gpKyoto16_NakajimaKuriharaMitamura.jpg)
+![](https://i.ormos.uk/60/b9/60b9cf14643e1343e4cec6b528d1fcfc2d8ace8b3baefc09d45ce1d4252507f0.jpg)
 
 After a 5 year break from the game, Kazuya "Chief" Mitamura showed up to his first premier *Magic* tournament in five years. After many years, Teammate Chikara Nakajima finally convinced "Chief" to come play *Magic* for the weekend in Kyoto. The two of them joined forces with Shingo Kurihara to play some Team Limited
 
@@ -72,7 +72,7 @@ While their team failed to make day 2, many members of the Japanese *Magic* comm
 
 # 3\. Czech's near elimination before the Top 4
 
-![](http://media.wizards.com/2016/events/gpkyo16/SF_team_petr_EN.jpg)
+![](https://i.ormos.uk/bc/01/bc01339fdd815f144f791f6a7405233a5f264952ec99e3f2fd332f8919b4caaa.jpg)
 
 Things looked dire for the Czech team consisting of Pavel Matousek, Tom Ristovsky, and (25) Petr Sochůrek. After losing the first round on Saturday, it seemed like they were doomed to a 0-2 start. In the deciding game of their second round, Tom Ristovsky felt like he had a 2% chance of winning. After missing his third land drop, his opponent started to get far ahead on the board.
 
@@ -88,7 +88,7 @@ His opponents started laughing, he started laughing, soon everyone at the table 
 
 # 1\. Ichikawa/Matsumoto/Takimura Take down Grand Prix Kyoto
 
-![](http://media.wizards.com/2016/events/gpkyo16/gpKyoto16_top5MomentChampion.jpg)
+![](https://i.ormos.uk/5d/f0/5df0bc6f5ece140c73e6c663721f08305f229e607640063bfe5f21d02155fd61.jpg)
 
 Coming into the weekend Japanese players breathed a sigh of relief. Tired of having their team Grand Prix taken down by, Mike Hron, Rich Hoaen, and one more, they looked forward to a weekend without them. Japan's best formed the best teams they could. Among them, one stood out: Yuuki Ichikawa, Kazuyuki Takimura, and Yuki Matsumoto.
 

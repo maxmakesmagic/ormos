@@ -116,13 +116,13 @@ In the meantime, we've got some World *Magic* Cup Qualifier decklists for you, s
 
 Looking to experience *Battle for Zendikar* at its first Grand Prix?
 
-![](http://media.wizards.com/2015/images/daily/GP-Sydney-Orange-Black.png)
+![](https://i.ormos.uk/2f/57/2f57545942b78f21610b46460ceb29c13663e86b27ac84818984833b3c6102f9.png)
 
 If you're in Australia, then [Grand Prix Sydney](https://web.archive.org/web/20150924000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-sydney-2015) will be your destination for two days of *Battle for Zendikar* goodness. This event takes place October 9–11, featuring a wide variety of side events and, of course, the two-day main event featuring *Battle for Zendikar* Sealed Deck on Saturday and *Battle for Zendikar* Booster Draft on Sunday.
 
 If the main event doesn't go well for you, then check out the Super Sunday Series event on Sunday! The winner of this side event gets an invitation to compete in the [Super Sunday Series Championship](https://web.archive.org/web/20150924000000/http://magic.wizards.com/en/content/grand-prix/super-sunday-series-championship-2016-event-information) in January!
 
-![](http://media.wizards.com/2015/images/daily/GP-Madison-Orange-Black.png)
+![](https://i.ormos.uk/94/d4/94d4367e86a11625a3ade746a359ed04776035f7d401657c284b1267b5f8a8a6.png)
 
 If you're in North America, or if you're on your way to Pro Tour *Battle for Zendikar* in Milwaukee, Wisconsin, then [Grand Prix Madison](https://web.archive.org/web/20150924000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-madison-2015) is the stop for you! If you're looking to play in this Grand Prix, featuring a two-day *Battle for Zendikar* main event, then we highly advise [preregistering now](http://legionevents.com/grand-prix-madison/), as this Grand Prix is expected to sell out!
 
@@ -148,11 +148,11 @@ Showdown #2—6 p.m. PT/9 p.m. ET/1 a.m. UTC
 
 While the majority of this weekend is dedicated to *Battle for Zendikar* Prereleases, there are a few things you can watch today as well as on Tuesday.
 
-![](http://media.wizards.com/2015/images/daily/MTGO-Logo-Orange-BIG.png)
+![](https://i.ormos.uk/c6/7d/c67d136d0f0d3a1da97e50f28f603a7a78583c6143aab6d175d4f04a3e012d7d.png)
 
 *Magic Online* is hosting a Streamer Showdown today, featuring sixteen prominent *Magic Online* streamers as they do battle in the new Legacy Cube format. Check out the [*Magic Online* Tumblr page](http://wizardsmtgo.tumblr.com/post/129722105459/streamer-showdown) for more information on who is streaming and when!
 
-![](http://media.wizards.com/2015/images/daily/MSL_S1_Wk3_Bracket.png)
+![](https://i.ormos.uk/f2/74/f2742b77aba365a9a573f1f34d7e6f2ae2a3a0edfd68ca0f22c0fad2c2c488f2.png)
 
 The Modern Super League is nearing its conclusion, as there are only four players left! While Patrick Dickmann and Cedric Phillips have locked up their spots in the Super League Championship due to their places in the winner's bracket, Shaun McLaren and Lee Shi Tian will be squaring off for the final slot. Each of these players hopes to stay in the race, as the four competitors conclude their quest to be the Modern Super League Champion.
 

@@ -54,32 +54,32 @@ render_recovery: []
 ---
 # Which *Dragons of Tarkir* card has surprised you most with its performance in Limited?
 
-![](http://media.wizards.com/2015/events/ptdtk/qq_lax.jpg)  
+![](https://i.ormos.uk/08/80/0880e439067153858de6aa3e1ce09a3a3c2331d2b1c81f1e18b703f2db2d6f5c.jpg)\
 **Ari Lax, No. 5 Ranked Player:** [Illusory Gains](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusory+Gains). I thought it wouldn't be good, but it is very powerful. If the dash mechanic didn't exist, it would be a Top 10 card in the set. As it stands, it's either the best card in your deck, or one you have to side out.
 
 * * *
 
-![](http://media.wizards.com/2015/events/ptdtk/qq_turtenwald.jpg)  
+![](https://i.ormos.uk/34/97/3497f241d6fac990da25d3aca905662d9b6d589163ad2fc01f42c58252f44294.jpg)\
 **Owen Turtenwald, No. 1 Ranked Player:** [Berserkers' Onslaught](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Berserkers%27+Onslaught). In the past, cards like it haven't been that good, but in this format, it is excellent.
 
 * * *
 
-![](http://media.wizards.com/2015/events/ptdtk/qq_floch.jpg)  
+![](https://i.ormos.uk/1f/53/1f53b90dd0511390de06cc5e4c4b392adae19294874f3903c2f7628f98f1793d.jpg)\
 **Ivan Floch, No. 4 Ranked Player:** Two red rares: [Volcanic Vision](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Vision) and [Descent of the Dragons](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Descent+of+the+Dragons). Both are splashy, powerful effects, but neither one has a home.
 
 * * *
 
-![](http://media.wizards.com/2015/events/ptdtk/qq_Nakamura.jpg)  
+![](https://i.ormos.uk/8f/19/8f195854e0ad8eb462f878f13797460306697d6da03efe6c814586044c5594d2.jpg)\
 **Shuhei Nakamura, Hall of Famer:** [Sidisi's Faithful](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sidisi%27s+Faithful). It looks bad, but it's great in all three of its modes, either as an early blocker, a bounce spell, or both. It also combos with [Lose Calm](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lose+Calm) as a cheap exploit creature.
 
 * * *
 
-![](http://media.wizards.com/2015/events/ptdtk/qq_wilson.jpg)  
+![](https://i.ormos.uk/34/18/3418774f5b3861e48685618eaa2f52ae5dd268de8bff785ad77778d9850d3a74.jpg)\
 **Jacob Wilson, No. 12 Ranked Player:** [Atarka Beastbreaker](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atarka+Beastbreaker). This looked like a great card for beatdown strategies, and an early drop that could be powerful later, but it turns out that it's nothing exciting.
 
 * * *
 
-![](http://media.wizards.com/2015/events/ptdtk/qq_shenhar.jpg)  
+![](https://i.ormos.uk/17/fb/17fbfc6401c3ed9db181d02e8bd0e96865813b1b79a6f0930009274a534d8b30.jpg)\
 **Shahar Shenhar, No. 7 Ranked Player:** All of the dragonlords. They look fantastic, and they are somehow so much better. Each one of them feels like it's game over.
 
 *   [Complete coverage of Pro Tour *Dragons of Tarkir*](https://web.archive.org/web/20150410000000/http://magic.wizards.com/node/372356)

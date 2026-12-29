@@ -536,4 +536,4 @@ Check out the full list of cards contained in *Commander* (2013 Edition), releas
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_GameDay_Details_Static.png)](/en/events/2009/gameday-facts/world-wide-game-day) [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_GameDay_Minisite_Static.png)](https://web.archive.org/web/20140515230337/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros)
+[![](https://i.ormos.uk/e8/5a/e85a04a52dabdd2c13e5a5919ccb3b11880324a513df66bfad8e216af38c3818.png)](/en/events/2009/gameday-facts/world-wide-game-day) [![](https://i.ormos.uk/03/d6/03d678a0d349e09c644f64de2cb937d532431dc9723b50a2d6f3e0936c74d81b.png)](https://web.archive.org/web/20140515230337/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros)

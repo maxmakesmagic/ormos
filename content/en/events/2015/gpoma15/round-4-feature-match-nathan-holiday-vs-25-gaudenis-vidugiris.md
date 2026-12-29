@@ -77,7 +77,7 @@ Formalities out of the way, both players went straight for to their plans.
 
 Holiday curved out with [Noble Hierarch](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch) and [Voice of Resurgence](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence), and began attacking into Vidugiris. The namesake Ascendancy was Vidugiris’ third turn play, which Holiday wasted no time in using [Abrupt Decay](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay) on. The next attack left Vidugiris at just 5 life. Paying life for [Gitaxian Probe](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian%C2%A0Probe), Vidugiris found the last card in Holiday’s hand: [Siege Rhino](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) waiting.
 
-![](http://media.wizards.com/2015/events/gpoma15/20150110-gpomaha-holiday.jpg)  
+![](https://i.ormos.uk/23/dd/23ddc177b2776ad607a674838f90687b9a5249df0e1eb858ed9d0bcdbb15abee.jpg)\
 *“Nathan Holiday couldn’t hide his excitement showing lethal in his hand for the next turn.”*
 
 Dropping to 1 life with another Probe, Vidugiris found himself short what he needed to combo off.
@@ -88,7 +88,7 @@ The second game started slower, with mana development on both side though it was
 
 The value chain would remain unbroken after that.
 
-![](http://media.wizards.com/2015/events/gpoma15/20150110-gpomaha-vidugiris.jpg)  
+![](https://i.ormos.uk/1e/2c/1e2c64e9aaf1fe8b6f19f9bebc80c63ff67d0b8c60a8e6727f088ff7c7455956.jpg)\
 *“Twenty-fifth-ranked Gaudenis Vidugiris was fighting constant pressure from Nathan Holiday throughout the match.”*
 
 [Dig Through Time](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) was Vidugiris’s next move, finding him [Remand](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) and [Jeskai Ascendancy](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy).  Transforming [Voice of Resurgence](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence) into [Sin Collector](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sin+Collector) made the plan harder for Vidugiris, as Holiday picked away [Pyroclasm](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) to keep his troops safe. Vidugiris took his time over the next few turns, looking for a way out of the pressure Holiday had put him under. [Jeskai Ascendancy](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy) was where he went next, and it was Holiday’s turn to think.

@@ -82,7 +82,7 @@ You have just cast a [Territorial Hammerskull](https://web.archive.org/web/20171
 
 Do you block?
 
-![](https://media.wizards.com/2017/images/daily/BB20171012_Board01.png)
+![](https://i.ormos.uk/1e/3e/1e3e783c149ef239196bd4a14ba7f873878d7eec3c3f03f71fb67298ddd6abed.png)
 
 So, what do you think? Yes, I'm sure you'd like more information about your deck—but given what you've seen here, do you block?
 
@@ -136,7 +136,7 @@ If you don't block, then you're taking the surest outcome of 2 damage. You're es
 
 That doesn't sound so bad. But here's the counterargument. It's very important, and a core concept to situations like these: that combat trick doesn't go away.
 
-![Sure Strike](https://media.wizards.com/2017/images/daily/cardart_XLN_Sure-Strike.jpg)
+![Sure Strike](https://i.ormos.uk/b1/0a/b10a34be51bf0e51c3ea3885b91546f10a3dce1f29b4633438965affa4294a19.jpg)
 
 [Sure Strike](https://web.archive.org/web/20171011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sure+Strike) | Art by [Izzy](https://web.archive.org/web/20171011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Izzy%22%5d)
 
@@ -195,7 +195,7 @@ What's in your deck? If your deck has mostly large creatures at this point, mayb
 
 And then there's the fact you have two cards in your hand.
 
-![](https://media.wizards.com/2017/images/daily/BB20171012_Hand.png)
+![](https://i.ormos.uk/cd/00/cd000d7cc2ebb6d53eb72095221b3fa53c339f835767b268345c6eaebce11dee.png)
 
 Going one level deeper, Merida probably noticed you have two cards in your hand. If her plan is to combat trick and you have a removal spell of your own, that's a blowout in your favor. On the other hand, maybe she used some of these same processes to deduce that you have no trick. How much information have *you* given away?
 
@@ -207,7 +207,7 @@ That's a lot to take in about this one situation, let alone to process in the 10
 
 So, what would you do? And is it different from when this article started?
 
-![](https://media.wizards.com/2017/images/daily/BB20171012_Board01.png)
+![](https://i.ormos.uk/1e/3e/1e3e783c149ef239196bd4a14ba7f873878d7eec3c3f03f71fb67298ddd6abed.png)
 
 If it were me here, I'd block.
 

@@ -86,7 +86,7 @@ The forthcoming set *Streets of New Capenna* will be released on *MTG Arena* and
 
 The flashing [Neon Arcade](/en/articles/mtg-arena/2022/02-16-step-into-the-neon-arcade) opens its doors from March 4 until March 17. Here's your chance to add showcase soft glow card styles from *Kamigawa: Neon Dynasty* to your collection, like this one:
 
-![Tezzeret, Betrayer of Flesh](https://media.wizards.com/2022/images/daily/zhp7y2qfsp6u_1.png)
+![Tezzeret, Betrayer of Flesh](https://i.ormos.uk/d5/4b/d54b28c4ff68c45c2ec87ff2d5317820b46a6a7229bad5fb2e53033de0209833.png)
 
 The format for Neon Arcade is Alchemy Singleton with a High Score emblem. Find out what the emblem does and see all of the card styles you can earn in [the complete Neon Arcade event details](/en/articles/mtg-arena/2022/02-16-step-into-the-neon-arcade)!
 
@@ -100,7 +100,7 @@ Master the ways of the samurai in [The Unbroken Blade event](https://web.archive
 
 Prizes include twelve showcase Samurai card styles from *Kamigawa: Neon Dynasty*, such as this one:
 
-![Showcase Samurai card style](https://media.wizards.com/2022/images/daily/feghv895vvq1.png)
+![Showcase Samurai card style](https://i.ormos.uk/17/5f/175f28d6f09eab3d573596d3d1b4028af4a638df3c4f6877bb94667c998d2d4a.png)
 
 # Out of the Shadows, March 25–April 1
 
@@ -108,7 +108,7 @@ Following on the heels of The Unbroken Blade comes the next event, [Out of the S
 
 Prizes include twelve showcase Ninja card styles from *Kamigawa: Neon Dynasty*, like this one:
 
-![Showcase Ninja card style](https://media.wizards.com/2022/images/daily/5zekwj9nr6h.png)
+![Showcase Ninja card style](https://i.ormos.uk/ca/de/cade7489bbfa55dc61a6128a1decfdd3cabbb5b510a49bb8d1063e8df68de22b.png)
 
 # Event Schedule
 
@@ -144,7 +144,7 @@ Prizes include twelve showcase Ninja card styles from *Kamigawa: Neon Dynasty*, 
     *   Format: Traditional Alchemy (Best-of-Three)
     *   All players who enter get the Neon Ogre Mask sleeve!
 
-![Neon Ogre Mask sleeve](https://media.wizards.com/2022/images/daily/79rcsx6gxuh.png)
+![Neon Ogre Mask sleeve](https://i.ormos.uk/ff/90/ff90720667df8e750d4d5c4120a92086639d8c2bda94f506d029b2c95959a67c.png)
 
 ## March 2022 Ranked Season
 

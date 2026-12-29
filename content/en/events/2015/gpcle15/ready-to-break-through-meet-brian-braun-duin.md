@@ -60,7 +60,7 @@ Braun-Duin didn’t start playing until his years at Virginia Tech. One of his f
 
 “I got really into it!”
 
-![](http://media.wizards.com/2015/events/gpcle15/ClevelandReady.jpg)
+![](https://i.ormos.uk/b9/f8/b9f8c7e44a7da5d2bad7d2799250acbfac43239f4b71a43117a5118b518fbdbb.jpg)
 
 Braun-Duin dreamed of playing on the Pro Tour, but it didn’t seem realistic until Brad Nelson, Todd Anderson, and Gerry Thompson moved to town to work for StarCityGames.
 

@@ -71,7 +71,7 @@ Brisbane is usually unbearably hot at this time of year – even the locals will
 
 Well it turns out "Really, really hot" is perfect weather for Brisbanites to get out of their houses and head downtown to the Brisbane Convention Centre in Southbank for a spot of *Magic* between friends, which meant we more than doubled previous attendance record of 466 from 2013 with a whopping 966 players.
 
-![](http://media.wizards.com/2017/events/gpbri17/GPBrisbane_D1_TopPic.jpg)  
+![](https://i.ormos.uk/ec/3c/ec3c2826bea90ca91533519210cd736887770327976e7954ad8aa9f203a14db1.jpg)\
 *More players than you can shake a knife at. Or a spoon. We can tell the difference, you know.*
 
 # A Metagame as Wide Open as the Outback Itself
@@ -98,7 +98,7 @@ Sven Restel has been a long time member of the Australian competitive *Magic* Co
 
 "Back before the last Grand Prix Brisbane in 2013, I saw someone playing a Blue-Black Mill deck in a casual tournament. They kept losing with it, but only just, so I thought the deck could work with some tuning. I took it to the Grand Prix and I finished 41st, and that was in a metagame much more hostile towards it than it is now because people could still play with [Deathrite Shaman](https://web.archive.org/web/20170218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman). The deck used to be Esper, but I kept developing it and it gradually became just Blue-Black. It plays a lot of under-appreciated cards. Things like [Visions of Beyond](https://web.archive.org/web/20170218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Visions+of+Beyond) are very good. I hear drawing 3 cards for 1 blue mana is considered very good," he laughed.
 
-![](http://media.wizards.com/2017/events/gpbri17/GPBrisbane_D1_Restel.jpg)  
+![](https://i.ormos.uk/db/b1/dbb1b614bbd82ce134cbaa34e15da5ad800069c01778df3ef9ed562376a61027.jpg)\
 *Sven Restel has been grinding out his opponents this weekend.*
 
 Will Sven keep winning with it? I know I'll be interested in finding out. His only loss so far has been to an Esper Delve deck. "If they just have [Tasigur, the Golden Fang](https://web.archive.org/web/20170218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang) it can be ok, but he had [Gurmag Angler](https://web.archive.org/web/20170218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gurmag+Angler) as well and that made it tough. It made me wish I still had [Path to Exile](https://web.archive.org/web/20170218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) in the deck."
@@ -189,7 +189,7 @@ After Pro Tour Aether Revolt in Dublin a couple of weeks ago, Team MTG Mint Card
 
 "I didn't think we'd be on top of the leaderboard. I had hoped we could aim for Top 4 by the end of the season, but there are some great rosters competing. Japan's team (Musashi) is crazy, Channel Fireball's teams are crazy, Pantheon..."
 
-![](http://media.wizards.com/2017/events/gpbri17/GPBrisbane_D1_MTGMintCard.jpg)  
+![](https://i.ormos.uk/e1/8e/e18eddee5a3983ea76f9b14f876879efd26926e88535ef537c1caa0dfa7aa6c8.jpg)\
 *Team MTG Mint Card: Yam Wing Chun (non-roster), Huang Hao-Shan, Lee Shi Tian, Kelvin Chew, Zen Takahashi (non-roster), and Jason Chung.*
 
 Can MTG Mint Card hold their lead for the rest of the year? Can they get Nam Sung Wook back on the Pro Tour? They're off to a good start, at least!
@@ -204,7 +204,7 @@ On the other Feature Match table, Oliver Oks was piloting his trusty Lantern Con
 
 "I don't think we're going to need the additional turns," Oks admitted to the gathered audience. Lee finally flipped over an [Ancient Grudge](https://web.archive.org/web/20170218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Grudge) with just two cards left in his library. The Bridge collapsed and Lee sent in his team, eliciting a chuckle and a handshake from Oks.
 
-![](http://media.wizards.com/2017/events/gpbri17/GPBrisbane_D1_OksLee.jpg)  
+![](https://i.ormos.uk/3f/6d/3f6dfb5902a4275a299bced4f9f3646fee1e3a67af5535e9d899d110cf93e905.jpg)\
 *Oliver Oks can only watch as Lee Shi Tian Dredges up his entire library.*
 
 "They banned [Golgari Grave-Troll](https://web.archive.org/web/20170218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Grave-Troll), but I guess that wasn't enough," Lee laughed.
@@ -219,7 +219,7 @@ Also making the cut to Day 2 are Zen Takahashi, Anthony Lee, Kelvin Chew, John-P
 
 Come on now, it'd be unfair to publish their decklists before Day 2 starts, wouldn't it? I know, I know, you want to see Indrakesuma's cool Sram'O's Combo deck, or Lee's Dredge deck, and even Shinoda's Esper Delve list, but so do all of their Day 2 opponents, so bear with us and we promise to post them as the last round starts tomorrow, ok? I promise. Pinky promise, even.
 
-![](http://media.wizards.com/2017/events/gpbri17/GPBrisbane_D1_9-0.jpg)  
+![](https://i.ormos.uk/35/d6/35d65f3bb5ca9d9af772b0d4f2f8c899b20f4a9b10c562dd7ab50244823325e9.jpg)\
 *Lee Shi Tian, Akito Shinoda, and Taufik Indrakesuma are five plus four plus zero... The math checks out.*
 
 See? I told you I wouldn’t let you down. Here are the 9-0 decklists from Day 1. As I type this, I have no idea whether they’ll also be in the Top 8, but this post will at least be updated around an hour before the Top 8 is announced, so if they do, you can consider it a sneak peek.

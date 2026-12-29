@@ -105,7 +105,7 @@ render_recovery:
 ---
 On November 19, [*Innistrad: Crimson Vow*](https://web.archive.org/web/20211108000000/https://magic.wizards.com/en/products/innistrad-crimson-vow) releases in stores worldwide! Alongside Set Boosters, Collector Boosters, and more, two new Commander decks with exciting reprints and powerful new cards will arrive.
 
-![VOW Commander decks](https://media.wizards.com/2021/images/daily/j5Y0LDbdPI-en.png)
+![VOW Commander decks](https://i.ormos.uk/ab/12/ab124105056c405cf36cf76f5f0937edf8e51b127bb80d406093ef0cdc84c591.png)
 
 Check out all the new and returning cards in the *Innistrad: Crimson Vow* Commander Card Image Gallery (available tomorrow), extended-art versions of *Innistrad: Crimson Vow* Commander cards available in Collector Boosters in the [*Innistrad: Crimson Vow* Variant Card Image Gallery](/en/articles/card-image-gallery/2021/11-09-innistrad-crimson-vow-variants)—including cards not found in these decks [exclusive to *Innistrad: Crimson Vow* Set and Collector Boosters](/en/articles/feature/2021/10-28-collecting-innistrad-crimson-vow)!
 

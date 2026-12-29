@@ -132,7 +132,7 @@ However, when Yam eternalized Khenra [Earthshaker](https://web.archive.org/web/2
 
 As Yam packed up his cards, he broke into tears (as did fellow Hong Kong player Lee Shi Tian) and murmured, "Finally."
 
-![](http://media.wizards.com/2017/events/pthou/r16_yamwins.jpg)  
+![](https://i.ormos.uk/19/4a/194ae7b32de3bfb813b42e59de708fddc64a566aa1fd7c766d52dd2fde3efb0a.jpg)\
 *Yam Wing Chun secures his first Pro Tour Top 8, Gold in the Pro Club, and is embraced by all of his friends and testing partners.*
 
 **Black 1 – Yam 2**

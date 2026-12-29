@@ -53,7 +53,7 @@ render_recovery:
 ---
 Reid Duke is having a pretty sweet season of *Magic* that started with him competing in the [*Magic* Players Championship](/en/events/2012/tpc12/watanabe-wins-magic-players-championship) . While he finished last in that event, he got to rack up some exclusive chase-rare Pro Points in the process. From there he went to [Pro Tour *Return to Ravnica*](/en/events/2012/ptrtr12/cifka-savors-pro-tour-breakfast-of-champions) and finished in the Top 64 before rattling off [two](/en/events/2012/gpcha12/bolding-thunders-to-victory-in-charleston) Grand Prix [Top 8s](/en/events/2012/gpsan12/lytles-zombies-big-in-texas) after a Top 16 at [GP Chicago](/en/events/2012/gpchi12/jacob-wilson-is-first-in-the-second-city). He has racked up a healthy amount of points early in the year and looks to be a fixture on the Pro Tour for the foreseeable future.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw224_reid.jpg)
+![](https://i.ormos.uk/4d/58/4d5834675d3ba201e9b3f25098b73d833f5dd05b2cd4995cf06cbda00db80b0b.jpg)
 
 *Reid Duke*
 
@@ -68,7 +68,7 @@ They will be joined by Reid Duke, the two Last Chance Qualifier winners, and the
 * * *
 
   
-![](http://media.wizards.com/images/magic/daily/twtw/twtw224_butakov.jpg)
+![](https://i.ormos.uk/c1/a4/c1a42694f6c0f4b09795ac06bb8135858e2061ec8c4bd173d2e9f8a066a5998c.jpg)
 
 The first season of the year was won by Dmitriy Butakov, who uses his last name as his *Magic Online* handle. The twenty-four-year-old intellectual property manager from Barnaul, Russia, has been playing *Magic* since he was thirteen and was taught the game by his uncle. As he took the game more seriously and continued to improve the search for tougher opponents led him to *Magic Online*, where he became a member of the clan Against All Odds—a clan that would put three players into the Top 8 of the Modern season qualifier.
 
@@ -162,7 +162,7 @@ Butakov usually racks up in excess of 50 QPs each season and is going to be even
 * * *
 
   
-![](http://media.wizards.com/images/magic/daily/twtw/twtw224_caplan.jpg)
+![](https://i.ormos.uk/2f/b0/2fb0200d2de34bcd939287bc05985dfdf77c0d47ee6508685296b5c5d8d7190f.jpg)
 
 The third season of the MOCS was won by a familiar face to anyone who has followed this event series, pays attention to the Top 8s of Pro Tour events, or has noticed the recent resurgence of the Canadian *Magic* scene. I am talking about David Caplan, known as goobafish on *Magic Online*, who is the most tournament-accomplished player to emerge from the seasonal events. In addition to being the Season 6 winner from last year's MOCS, he has a Grand Prix Top 8 in 2009 and was in the Top 4 of Worlds during the same weekend he was competing in the last MOCS.
 
@@ -254,7 +254,7 @@ Caplan's preparation squad for the MOCS has learned a thing or two about prepari
 * * *
 
   
-![](http://media.wizards.com/images/magic/daily/twtw/twtw224_ari.jpg)
+![](https://i.ormos.uk/bf/82/bf82269634828d357317ede0859775c7e1ceeb770e5b93c627008ec134f8c3ff.jpg)
 
 Season 4 was **Magic* 2012* Limited and the finals were won by Ari Malka, a twenty-seven-year old marketing manager from Los Angeles who goes by the intimidating Lord.Nazgul on *Magic Online*. Malka has been playing the game for more than half his life, but rarely as a competitive player...until he started playing online.
 
@@ -328,7 +328,7 @@ Malka, who mostly just plays *Magic* as a drafter and has little tournament expe
 * * *
 
   
-![](http://media.wizards.com/images/magic/daily/twtw/twtw224_shout.jpg)
+![](https://i.ormos.uk/a7/8b/a78bad19c5780a566e45e81ff2431ecc2f18a8b21ed7e27219c8df39e85aeaf7.jpg)
 
 Another player who got there via Limited is Season 7 winner Andrew Shrout, who has one of my favorite *Magic Online* names in the field—JohnnyHotSauce. The twenty-five-year old from Louisville, Kentucky, started out playing the game online before *Magic Online* even existed. When he learned about the Junior Super Series he started playing paper *Magic* and bought his way into the game with a Blue Skies deck purchased from a then-unknown Ben Stark.
 
@@ -345,7 +345,7 @@ Like Butakov, Shrout plans to rely on Daily Events as his primary method of even
 * * *
 
   
-![](http://media.wizards.com/images/magic/daily/twtw/twtw224_jac.jpg)
+![](https://i.ormos.uk/44/b8/44b84056c6ac6aa4d9efe0cf9b8e71fb4937e286005da1953492ffd6908be789.jpg)
 
 Twenty-four-year old Jacek Sadurski—aka jacksad—from Lublin, Poland, won Season 8 playing Legacy. He has been playing since 2005 at the encouragement of a friend and soon sought out the worldwide player base of *Magic Online* to find enough tournaments to sate his appetites. In addition to being a solicitor at a large law firm, he occasionally writes about *Magic* for puremtgo.com You can find his account of the win [here](http://puremtgo.com/articles/how-i-won-mocs-season-8-legacy).
 

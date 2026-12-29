@@ -59,7 +59,7 @@ deck_sources:
 ---
 There were times when even the opponents of Dennis Spenner were rooting for him since he was running such a crazy deck this weekend. He decided to put his money on a Graveyard deck that would bring back "nutty" cards like [Hornet Queen](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen) or [Angel of Serenity](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Serenity). I wanted to talk a little strategy with him.
 
-![](http://media.wizards.com/2014/events/gputr14/spenner-in-action.jpg)
+![](https://i.ormos.uk/77/ef/77efc675c6ec384712650a9dc82b637cfd5f5c090c1a7609fe041b555c1cf684.jpg)
 
 *Even the opponents of Dennis Spenner were sometimes rooting for him!* 
 

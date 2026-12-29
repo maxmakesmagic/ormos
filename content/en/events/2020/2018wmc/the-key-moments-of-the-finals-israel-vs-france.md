@@ -93,4 +93,4 @@ Finding the key moment in Seat C was easy: the final turn of the final game of t
 
 Depraz, Hocquemiller, and Jammot are your 2018 World *Magic* Cup Champions, and France is the only country in the history of the game to win the event twice!
 
-![](http://media.wizards.com/2018/events/2018wmc/wmc2018-france-winner-article.jpg)
+![](https://i.ormos.uk/d3/90/d39045f462bd4ad42514805b4c6d94ec877bb461e3b5670a0aa5e719f511ed21.jpg)

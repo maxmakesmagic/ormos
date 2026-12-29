@@ -56,7 +56,7 @@ After thirteen rounds of Swiss, the field of 811 was down to just 8! Let's take 
 
 * * *
 
-![](http://media.wizards.com/2018/events/2018natjp/JPNATS2018-TOP8-Iwabuchi-So.jpg)
+![](https://i.ormos.uk/fc/d0/fcd0e60b6732b493ae0fd7850296b647cae01b2b741d59d020732df4b93fedf3.jpg)
 
 **Name:** So Iwabuchi
 
@@ -78,7 +78,7 @@ It feels like a difficult goal to reach.
 
 * * *
 
-![](http://media.wizards.com/2018/events/2018natjp/JPNATS2018-TOP8-Yukuhiro-Ken.jpg)
+![](https://i.ormos.uk/0f/61/0f6128052083f21e6b33d98a5e0c0531e166121bca061d89eafa6e15d2c78bd7.jpg)
 
 **Name:** Ken Yukuhiro
 
@@ -102,7 +102,7 @@ Winning Nationals is one of the goals I would love to accomplish. I also hope to
 
 * * *
 
-![](http://media.wizards.com/2018/events/2018natjp/JPNATS2018-TOP8-Boku-Takashi.jpg)
+![](https://i.ormos.uk/18/66/1866b47270fea089805099ecab68ea3155c531cebeaebf65d041d22cfa54fa22.jpg)
 
 **Name:** Boku Takashi
 
@@ -126,7 +126,7 @@ I’d be very happy!
 
 * * *
 
-![](http://media.wizards.com/2018/events/2018natjp/JPNATS2018-TOP8-Nanba-Naoya.jpg)
+![](https://i.ormos.uk/90/2d/902d67223a614d23aedc9528e66cd9bc2c9c1f641b1c92ebeb81a0535795227c.jpg)
 
 **Name:** Naoya Nanba
 
@@ -152,7 +152,7 @@ National Champion is a title which I can’t imagine achieving. If I get a chanc
 
 * * *
 
-![](http://media.wizards.com/2018/events/2018natjp/JPNATS2018-TOP8-Harane-Kenta.jpg)
+![](https://i.ormos.uk/1e/3a/1e3ad43aa372679875d563825de067475e3c57cc1a4ccc63af8637f214462760.jpg)
 
 **Name:** Kenta Harane
 
@@ -176,7 +176,7 @@ I would become the defending champion if I won today. I would also get a chance 
 
 * * *
 
-![](http://media.wizards.com/2018/events/2018natjp/JPNATS2018-TOP8-Moriyama-Masahide.jpg)
+![](https://i.ormos.uk/f6/cd/f6cde394db5593cb90e76da1f9d199b1a4b957bf91eccfbb1fc2b43ebb082c73.jpg)
 
 **Name:** Masahide Moriyama
 
@@ -198,7 +198,7 @@ Winning Nationals seems like a goal that is far to reach but going to the World 
 
 * * *
 
-![](http://media.wizards.com/2018/events/2018natjp/JPNATS2018-TOP8-Suzuki-Kazuhiro.jpg)
+![](https://i.ormos.uk/ce/e9/cee9fdf4bbcec10b83779aff64e100bb373e1c54f4fefc7d06475c61eb33e764.jpg)
 
 **Name:** Kazuhiro Suzuki
 
@@ -220,7 +220,7 @@ I’d be very happy to win Nationals and it’s always been my goal to go to the
 
 * * *
 
-![](http://media.wizards.com/2018/events/2018natjp/JPNATS2018-TOP8-Watanabe-Yuuya.jpg)
+![](https://i.ormos.uk/3f/6d/3f6d894db17e2a7ad14e095971c5f98aba4df35b9d1e343f72ec97c3dc817d77.jpg)
 
 **Name:** Yuuya Watanabe
 

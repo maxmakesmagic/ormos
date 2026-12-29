@@ -78,7 +78,7 @@ Oliver deployed an army of morphs, one after the next, while Black used his time
 
 They traded cards aggressively, with Oliver getting further and further ahead thanks to his early [Secret Plans](https://web.archive.org/web/20141124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Secret+Plans).
 
-![](http://media.wizards.com/2014/events/gpott14/qfblack.JPG)
+![](https://i.ormos.uk/56/78/5678f6cc01bd8f305bb3e3c66dfecbe29d0177fc9985c99093367b118f02b722.jpg)
 
 *Sam Black*
 

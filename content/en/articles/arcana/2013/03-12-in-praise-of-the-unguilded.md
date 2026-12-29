@@ -118,7 +118,7 @@ In *Gatecrash*, the defender of those without guilds is a noble Angel. That seem
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/ab/40/ab400592d278d807794078b05168bc55bfeff9fe74a080eb8e83d33e2e0a6bc5.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/ab/40/ab400592d278d807794078b05168bc55bfeff9fe74a080eb8e83d33e2e0a6bc5.jpg)
 
  
 

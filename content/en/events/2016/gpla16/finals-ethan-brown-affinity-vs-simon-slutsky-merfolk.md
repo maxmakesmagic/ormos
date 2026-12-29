@@ -68,7 +68,7 @@ But once games two and three hit, the powerful sideboard cards could wreck Brown
 
 # The Games
 
-![](http://media.wizards.com/2016/events/gpla16/Finals---Simon-Slutsky-1.jpg)  
+![](https://i.ormos.uk/5e/d8/5ed8b20d2fde3c745503eaa91ad5aad22a25eb3c9634fe918b088cad75d929d7.jpg)\
 *Simon Slutsky*
 
 Slutsky thought his opening hand was pretty good—some creatures, and a [Dismember](https://web.archive.org/web/20160523000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember) for anything too early. But as Slutsky hoped that he wouldn't get blown out of the game, he had to listen to Brown's first turn, and watch helplessly. "[Darksteel Citadel](https://web.archive.org/web/20160523000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Citadel), [Memnite](https://web.archive.org/web/20160523000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnite), [Mox Opal](https://web.archive.org/web/20160523000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Opal)..." Brown said. He continued. "...tap for a red and colorless, [Cranial Plating](https://web.archive.org/web/20160523000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating)."
@@ -113,7 +113,7 @@ After that, [Cranial Plating](https://web.archive.org/web/20160523000000/http://
 
 He clasped his hands. He was hoping that Slutsky didn't have the [Hurkyl's Recall](https://web.archive.org/web/20160523000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hurkyl%27s+Recall). We could almost hear him saying in his head, "Please don't have it; please don't have it."
 
-![](http://media.wizards.com/2016/events/gpla16/Finals---Brown-clasping-his-hands-in-anticipation.jpg)  
+![](https://i.ormos.uk/83/f5/83f59271ab59285931d2f55915caa301c73ec01330d441795bd57b4030a0891b.jpg)\
 *Ethan Brown*
 
 But Slutsky had it.
@@ -132,4 +132,4 @@ Slutsky threw his hands in the air, and couldn't believe he'd done it. In one ma
 
 **Simon Slutsky wins 2-1 over Ethan Brown!**
 
-![](http://media.wizards.com/2016/events/gpla16/Finals---Slutsky-2.jpg)
+![](https://i.ormos.uk/13/18/1318e1690c1994a04fe646a2ef753806dc3129c18fba7b2c9fb62b6f16663057.jpg)

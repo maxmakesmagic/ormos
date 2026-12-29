@@ -79,7 +79,7 @@ Come to the *Magic* panel and get an exclusive sneak peek at *Khans of Tarkir*, 
 
 The panel will be recorded and posted online after the event.
 
-![](http://media.wizards.com/images/magic/daily/news/news20140711_sdcc.jpg)
+![](https://i.ormos.uk/c2/6b/c26b2c9d5901a993c6d0ca5bb849b3ddfc3ddb3d382db1e7983d6045c246da89.jpg)
 
 SDCC Exclusive
 

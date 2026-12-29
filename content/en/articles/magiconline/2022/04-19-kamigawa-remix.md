@@ -69,11 +69,11 @@ archive_source:
   sha256: aef028733db623cfa53a3aab154916ea1daed392be047a7f7510226b4c616629
 render_recovery: []
 ---
-![Kamigawa Remix Logo](https://media.wizards.com/2022/images/daily/Q2sd8e3ns.png)
+![Kamigawa Remix Logo](https://i.ormos.uk/21/59/2159024a5ecf4a474a5127cf304c9b4f0f3f07e593f2abd342e2e63f98514005.png)
 
 Welcome to *Kamigawa Remix*! This is a new Draft format coming only to *Magic Online* for a week starting April 20 that features cards from all four *Kamigawa* sets! So, if you've ever wanted to open a pack with both [Kabuto Moth](https://web.archive.org/web/20220419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabuto+Moth) and [Voltage Surge](https://web.archive.org/web/20220419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltage+Surge), read on!
 
-![Kamigawa Remix Booster](https://media.wizards.com/2022/images/daily/N237nsdyw.png)
+![Kamigawa Remix Booster](https://i.ormos.uk/24/15/2415510971426848afe67c26ab68c589c8d1839f6fe7208f8d055d9c83235443.png)
 
 In *Kamigawa Remix*, the timelines of original *Kamigawa* block and *Kamigawa Neon Dynasty* are colliding! In this format, you'll see an equal representation of cards from *Kamigawa: Neon Dynasty* and the original Kamigawa block of sets *Champions of Kamigawa*, *Betrayers of Kamigawa*, and *Saviors of Kamigawa* collectively. You also won't see every single card in all four of these sets but rather just the cream of the crop from each set for drafting:
 

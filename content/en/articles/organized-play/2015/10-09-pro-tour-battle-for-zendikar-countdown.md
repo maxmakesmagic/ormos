@@ -145,7 +145,7 @@ Here's what's going on this weekend!
 
  
 
-![](http://media.wizards.com/2015/images/daily/GP-Madison-Orange-Black.png)
+![](https://i.ormos.uk/94/d4/94d4367e86a11625a3ade746a359ed04776035f7d401657c284b1267b5f8a8a6.png)
 
  
 
@@ -153,7 +153,7 @@ Get your first look at *Battle for Zendikar* at the premier play level with Gran
 
  
 
-![](http://media.wizards.com/2014/images/daily/openSeriesBanner.png)
+![](https://i.ormos.uk/25/d4/25d4a51630162631b3d35e763644679001aaf0e5d0e56c81d907952488c3900e.png)
 
  
 
@@ -161,7 +161,7 @@ The StarCityGames.com Open Series makes a stop in Atlanta, and it's once again s
 
  
 
-![](http://media.wizards.com/2015/images/daily/Scandinavian_open.png)
+![](https://i.ormos.uk/93/09/930953df912c7881879d6db8027c8099d30cef1c53b862d62ef3f06b9f5a40e0.png)
 
  
 

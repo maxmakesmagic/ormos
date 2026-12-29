@@ -101,7 +101,7 @@ A breeze cooled Quint's skin and set the grassy fields rippling. Quint pulled hi
 
 The distant figures darting among the reef began to return. Huatli was in front, Inti behind her, while Caparocti and Wayta trailed after them with the other soldiers.
 
-![](https://media.wizards.com/2023/images/daily/f14ngp1hehyk.png)
+![](https://i.ormos.uk/46/de/46de7513c5cfa40da791e34ff12b299e7d937f22123990c80ac523a7d1d7022f.png)
 
 Art by: [Evyn Fong](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Evyn%20Fong%22])
 
@@ -185,7 +185,7 @@ The chaos of battle destroyed any serenity the place had enjoyed. Merfolk drew w
 
 At the top of a pyramid like those in the Sun Empire, a door opened into a space that promised impossible skies, if Malcolm and Breeches could only reach it …
 
-![](https://media.wizards.com/2023/images/daily/ecugz38tp349.png)
+![](https://i.ormos.uk/a0/a7/a0a7f989cbb5815f2b423dcd6e316c274137e9194e71b58f83887f48a80e68fe.png)
 
 Art by: [Piotr Dura](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Piotr%20Dura%22])
 
@@ -263,7 +263,7 @@ The pain and pressure vanished, and Vito pulled his arm free. Crimson light spre
 
 A proper temple facade awaited, its columns rising to four times Vito's height. A stream of bats erupted from the entrance, as if to mark the occasion of his arrival. He waited for them to pass, then continued his procession, Clavileño and the others behind him like an honor guard.
 
-![](https://media.wizards.com/2023/images/daily/l7ws0gamz4up.png)
+![](https://i.ormos.uk/a3/53/a353b5070a9d714b1073d1306cc353707e6235137599fe280a4e2adbb59a049b.png)
 
 Art by: [Cristi Balanescu](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Cristi%20Balanescu%22])
 
@@ -301,7 +301,7 @@ Vito reached the god first, prostrating himself. "I am worthy," he said.
 
 Aclazotz bent down until his breath misted Vito's face, smelling of blood and some sickly-sweet flower in the throes of decay. The fangs of the god lengthened and sharpened. In a flash, he sank them deep into Vito's neck and torso. Vito screamed. Pain spread across his chest, then into his limbs, a fire beyond anything blood had ever ignited in his veins. Muscles spasmed and bones cracked and reformed, black spots dancing across his vision as unconsciousness threatened to claim him. The fangs of Aclazotz released him, and he dimly sensed that the others around him were being blessed as well, one after another.
 
-![](https://media.wizards.com/2023/images/daily/hrmkn0enwyoh.png)
+![](https://i.ormos.uk/5b/26/5b26d09df4748800848ae3208545e4223496a7013ef16738055dc0f2044a8ab0.png)
 
 Art by: [Antonio José Manzanedo](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Antonio%20Jos%C3%A9%20Manzanedo%22])
 
@@ -319,7 +319,7 @@ His largest wings stretched wide, then began to close, slowly, straining as if h
 
 The metal around the sun shifted, pieces rotating and locking together like a broken container being reassembled. Which was precisely what it was: Aclazotz wielded his power to reform a shattered sphere that would soon imprison Chimil.
 
-![](https://media.wizards.com/2023/images/daily/jju09w3o7lqd.png)
+![](https://i.ormos.uk/2b/c0/2bc07da773310d69bc3eb92b84f7d90656243a9bc0c33380fe6929e592677cb9.png)
 
 Art by: [Campbell White](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Campbell%20White%22])
 
@@ -353,7 +353,7 @@ Was it day anymore? It didn't matter. The sentiment held, even if she'd heard it
 
 Wayta didn't want another war. Not with a so-called god, not with the sun-forsaken vampires, not with anyone. But she would fight this battle, the one before her, the one forced on her. And she would win.
 
-![](https://media.wizards.com/2023/images/daily/cmq96mpoqe3d.png)
+![](https://i.ormos.uk/5c/f6/5cf62dadf08b3f7dcdf82196c9ab46056125d1e719718d44adff3e8f8fb8a52e.png)
 
 Art by: [Raoul Vitale](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Raoul%20Vitale%22])
 

@@ -120,13 +120,13 @@ render_recovery:
 ---
  ***Magic** 2011* is on the shelves! Everyone is brewing up new Standard decks to see how they match up against the existing metagame. I wrote about a Pyromancer Ascension deck a [few months ago](/en/articles/buildingonabudget/2010/05-26-surreal-ascension). The response to this deck was overwhelming; I received emails from hundreds of players looking to improve on the archetype and help it reach tier one status. 2011's core set gives the deck a number of huge improvements that I would like to talk about today. Don't worry, guys, you will be taking infinite turns in no time at all. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab100_callToMind.jpg) 
+![](https://i.ormos.uk/0d/f3/0df3c4965bf87dca9f3d63dbd004aec92f7ccc9de662ad45776f3c1e6cb87911.jpg)
 
   
 
 The biggest improvement from the new core set is the introduction of Call to Mind. Previously, the deck splashed white and green for Naya Charm. Call to Mind allows us to only play two colors, as opposed to four. Call to Mind and Time Warp create an infinite loop with an active Pyromancer Ascension on the battlefield. You cast the Time Warp, take two extra turns, use your next turn to Call to Mind the Time Warp and Call to Mind back to your hand, use the next turn to Time Warp again ... you get the picture. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab100_3Cards1.jpg) 
+![](https://i.ormos.uk/0e/4e/0e4eb3bf8e5687c9e467f066d0cc36460586ad82369957c19f3abbb4acc85d80.jpg)
 
   
 
@@ -146,7 +146,7 @@ I still had room for another suite of disruption, so I decided to play with a se
 
 I still want to play with Lightning Bolt. The power of an instant burn spell like this cannot be underestimated. Lightning Bolt also doubles as our win condition. Once we start taking infinite turns we can eventually engineer a turn where we can play enough Lightning Bolts to kill our opponent. It isn't even a lot of work. You get a second Ascension active, cast a Bolt, copy it twice, Call to Mind multiple Lightning Bolts or a single Lightning Bolt and other Call to Minds and then fire off a lethal dose of burn. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab100_3Cards2.jpg) 
+![](https://i.ormos.uk/bb/dc/bbdcb2128000b6c0bf18111ad5f7624521790e22e37e50c9d30baebf1e995084.jpg)
 
   
 
@@ -215,10 +215,10 @@ I also decided to include a single copy of Burst Lightning as an out to cards li
 
 I played some games with a friend to make sure the deck functioned properly. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab100_match1Header.jpg) 
+![](https://i.ormos.uk/ec/96/ec96b47cdeddcdfc688ed014d0485429e8ef94496c98e5bb1fe28cf6e2ae24dd.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab100_raging.jpg)
+ ![](https://i.ormos.uk/18/79/187904885e3a57646417766ea13169b9adda1eb5750c2e9b03ead6c09a667b56.jpg)
 
 I win the roll and keep Terramorphic Expanse, Mountain, Island, Spreading Seas, Ponder, Ponder, and Mana Leak. I play my Expanse and pass the turn. My opponent plays a Savage Lands and passes the turn back. I pop my Expanse on his end step and grab an Island. I draw a Time Warp, cast Spreading Seas on the Savage Lands, draw a Pyromancer Ascension, and pass the turn. My opponent uses his turn to play a Raging Ravine and passes the turn. I cast Ponder, see a Mountain, a Ponder, and another Spreading Seas. I put them back Spreading Seas on top, then Ponder, then Mountain. I draw the Spreading Seas, cast it on the Raging Ravine, draw the Ponder, and pass the turn. My opponent plays a Swamp and passes the turn. I draw the Mountain, play it, cast Pyromancer Ascension, then I cast Ponder, putting a counter on the Ascension. I shuffle my library and draw another Island, then cast the second Ponder. I find a Call to Mind, put a second counter on the Ascension, and finally pass the turn. My opponent plays a Savage Lands off the top of his library and passes the turn. 
 
@@ -230,10 +230,10 @@ Jund used to be a very difficult match-up. The match still isn't easy, especiall
 
   
 
-![](http://media.wizards.com/images/magic/daily/boab/boab100_match2Header.jpg) 
+![](https://i.ormos.uk/82/43/82432482a00a8d370a03980ed7b9dd973765a8668266f8db75ffb2e138a0725e.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab100_ball.jpg)
+ ![](https://i.ormos.uk/10/c9/10c9c2d6174566801458dcb53bf1585197b9178258d968e68d9d4a808e9fde44.jpg)
 
 I lose the roll and keep Island, Island, Ponder, Preordain, Lightning Bolt, Pyromancer Ascension, Call to Mind. My opponent casts a Goblin Guide, attacks and gives me a Mountain, then passes the turn. I draw another Mountain, play it, cast Lightning Bolt on the Goblin Guide (otherwise I need to discard) and pass the turn. My opponent casts a Hellspark Elemental and attacks me down to 15. I draw another Preordain, cast Pyromancer Ascension, and pass the turn. My opponent uses Hellspark Elemental's unearth ability, plays a Teetering Peeks, and attacks for 5, I go to 10. I draw a Terrmorphic Expanse, cast Preordain, find a Bolt, cast another Preordain, put a counter on the Pyromancer Ascension, find a Time Warp, then pass the turn. My opponent casts a Ball Lightning and I use Lightning Bolt to get a second counter on my Pyromancer Ascension. 
 
@@ -245,10 +245,10 @@ Red is surprisingly good for this deck. The first game can get very scary, but a
 
   
 
-![](http://media.wizards.com/images/magic/daily/boab/boab100_match3Header.jpg) 
+![](https://i.ormos.uk/13/47/1347a7f739b362ce6f178719f463506b56996a3748d9f95ae3b8262b3838b2da.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab100_fauna.jpg)
+ ![](https://i.ormos.uk/49/0d/490da63a686ff71a7563dadb67cb1d8a6e79e1d3536d8fcdfe5cfeaf93f8948f.jpg)
 
 I lose the roll again and keep Terramorphic Expanse, Island, Island, Foresee, Lightning Bolt, Lightning Bolt, Spreading Seas. My opponent plays a Raging Ravine and passes the turn. I draw a Mana Leak, play my Terramorphic Expanse, and pass the turn. My opponent plays an Arid Mesa, cracks it for a Plains, and casts Fauna Shaman. I crack my Expanse for a Mountain on his end step. I draw another Island, play one Island, cast Lightning Bolt on the Fauna Shaman, and pass the turn. My opponent plays another Arid Mesa, casts another Fauna Shaman, and passes the turn. I draw a second Spreading Seas, cast Lightning Bolt on the Fauna Shaman, cast Spreading Seas on the Raging Ravine, draw Time Warp, and pass the turn. My opponent plays a Stirring Wildwood and passes the turn. I continue cutting off his green sources by casting another Spreading Seas. I draw Pyromancer Ascension. My opponent draws his card and passes the turn. I draw Ponder, cast Foresee, get a land and another Ponder, cast Ponder, find another Time Warp, and pass the turn. My opponent plays an Evolving Wilds and passes the turn. I draw an Island, play my land, cast Time Warp, play my land, and take another turn. I draw another Foresee, cast Pyromancer Ascension, cast Foresee, put a counter on the ascension, get a backup Ascension and another Time Warp, and pass the turn. My opponent leaves the Evolving Wilds uncracked and uses his turn to Oblivion Ring the Ascension. 
 

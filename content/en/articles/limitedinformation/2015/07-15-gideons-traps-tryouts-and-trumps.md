@@ -69,7 +69,7 @@ So I'm putting a little twist on the whole Planeswalker Week thing, just for us.
 
 And yes, we'll also take a look at each of the Planeswalkers for that week as well. After all, you will probably get a chance to play with some of them at some point. Or against them.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Anointer-of-Champions.jpg)
+![](https://i.ormos.uk/aa/91/aa91c6ae946603d0bb74ae8853fd3df4b3e683a5d5f8e0be0a8fa4199936fe33.jpg)
 
 [Anointer of Champions](https://web.archive.org/web/20150715000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anointer+of+Champions) | Art by [Anna Steinbauer](https://web.archive.org/web/20150715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Anna%20Steinbauer%22%5d)
 

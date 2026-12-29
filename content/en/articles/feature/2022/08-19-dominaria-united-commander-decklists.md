@@ -80,7 +80,7 @@ render_recovery:
 ---
 *[Dominaria United](https://web.archive.org/web/20220819000000/https://magic.wizards.com/products/dominaria-united)* hits stores worldwide on September 9, and for Commander fans, we have two new Commander decks featuring powerful legends, reprints, and all-new cards.
 
-![Legends' Legacy](https://media.wizards.com/2022/images/daily/en_28NBweyydd.png)![Painbow](https://media.wizards.com/2022/images/daily/en_m2usdmweiy.png)
+![Legends' Legacy](https://i.ormos.uk/bc/c1/bcc189055e07a7742828b35dcaf0f87358d4807c38b39f699d132f44b9492a38.png)![Painbow](https://i.ormos.uk/49/75/497552a464cbf53491457e27c556025271ce576cfa6a02ed4487b74ec014d474.png)
 
 You can check out the cards in the [*Dominaria United* Commander Card Image Gallery](/en/articles/card-image-gallery/2022/07-21-dominaria-united-commander-card-image-gallery), as well as the regular cards in the [*Dominaria United* Card Image Gallery](/en/articles/card-image-gallery/2022/08-26-dominaria-united-card-image-gallery) and the [Booster Fun variants of *Dominaria United* cards](/en/articles/card-image-gallery/2022/07-21-dominaria-united-variant-card-image-gallery).
 
@@ -90,7 +90,7 @@ Look for the *Dominaria United* Commander decks at [your local game store](https
 
 * * *
 
-[![](https://media.wizards.com/2022/images/magic/dmu/daily_banners/Gr4PfFVbJo_EN_1023x200.jpg)](https://web.archive.org/web/20220819000000/https://magic.wizards.com/en/products/dominaria-united)
+[![](https://i.ormos.uk/44/3d/443d3416d4e6915a6dbfd11885dca3a02ee34ca928caf621d63507ec76dc3393.jpg)](https://web.archive.org/web/20220819000000/https://magic.wizards.com/en/products/dominaria-united)
 
 * * *
 
@@ -385,4 +385,4 @@ Jared Carthalion and Jenson Carthalion, Druid Exile are traditional foil cards.
 
 * * *
 
-[![](https://media.wizards.com/2022/images/magic/dmu/daily_banners/53exFIZCN7_EN_1023x200.jpg)](https://web.archive.org/web/20220819000000/https://magic.wizards.com/en/products/dominaria-united)
+[![](https://i.ormos.uk/ea/1f/ea1f5fa0dde68e31f03177100b0f68325fd16834d5faf57c966fe4c3f3508515.jpg)](https://web.archive.org/web/20220819000000/https://magic.wizards.com/en/products/dominaria-united)

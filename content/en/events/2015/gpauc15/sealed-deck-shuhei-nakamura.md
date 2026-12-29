@@ -71,7 +71,7 @@ Nakamura’s pile of nonbasic lands looked promising. If you happen to be lookin
 
 Knowing the overall power level of his pool was lacking somewhat, Nakamura’s focused on building around his white cards, as along with Ugin, [Mastery of the Unseen](https://web.archive.org/web/20150313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen) would give him the most power in a longer game.
 
-![](http://media.wizards.com/2015/events/gpauc15/Shuhei-Building.jpg)  
+![](https://i.ormos.uk/d6/60/d660e398229a312a0152c438bb015b662bc58439b79929f84023f8b3d95f862b.jpg)\
 *Shuhei Nakamura takes reference pictures as he goes. Or just posts them on twitter, or something.* 
 
 His black cards were clearly the best, giving him a pair of [Reach of Shadows](https://web.archive.org/web/20150313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reach+of+Shadows) and a [Throttle](https://web.archive.org/web/20150313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Throttle) to help deal with his opponent’s bombs, but his pool wasn’t deep enough to allow those to be his only colours. On top of that, only one of his nonbasics tapped for both white and black; a Sandsteppe Citadel. To compound matters, he also didn’t have any that tapped for green and either white or black, the other six tapped for either red or blue.

@@ -54,27 +54,27 @@ render_recovery: []
 ---
 **Which color combination do you prefer to play in *Magic 2015* sealed deck?** 
 
-![](http://media.wizards.com/2014/events/gpsyd14/01_QQ_SashaMarkovic.jpg)
+![](https://i.ormos.uk/67/5c/675c80548d8e7a6f26205a03aadeb2436123078e7c86ea2ceb0a834cf72a44f6.jpg)
 
 ***Sasha Markovic:** "W/X, white is the best color."* 
 
-![](http://media.wizards.com/2014/events/gpsyd14/01_QQ_SohWengHeng.jpg)
+![](https://i.ormos.uk/4a/b5/4ab54d28143e4a4608fdfc6dfec16a5ca0a264cd1f8a02164a93380c5cd4d7c9.jpg)
 
 ***Soh Weng Heng:** "B/W control. It has excellent longevity during rounds."* 
 
-![](http://media.wizards.com/2014/events/gpsyd14/01_QQ_MattRogers.jpg)
+![](https://i.ormos.uk/03/e6/03e6f4102d09b79d630cd35dfff931f060dbba53d49141c99b5d5f676db8126c.jpg)
 
 ***Matt Rogers:** "Red based aggro."* 
 
-![](http://media.wizards.com/2014/events/gpsyd14/01_QQ_JustinCheung.jpg)
+![](https://i.ormos.uk/95/ea/95ea56f1b8c40f9f0e68d49a167eccddd6dd7ace18e296094c7a7403da683a3b.jpg)
 
 ***Justin Cheung:** "R/W or W/G."* 
 
-![](http://media.wizards.com/2014/events/gpsyd14/01_QQ_TheBenSeck.jpg)
+![](https://i.ormos.uk/30/62/306239316a856054b7952b65de5e99f9dc72bb93db6f5e94978a314029e8099d.jpg)
 
 ***The Ben Seck:** "R/W or W/G, white being the deepest color."* 
 
-![](http://media.wizards.com/2014/events/gpsyd14/01_QQ_PatSullivan2.jpg)
+![](https://i.ormos.uk/58/e4/58e4526f46fdbc47f70a50eb8f62de598ee3621ec188209c310ce674eb206229.jpg)
 
 ***Patrick Sullivan:** "W/G, they're the deepest colors at common."* 
 

@@ -107,13 +107,13 @@ Tibalt wrapped Valki in magical chains and brought him to the coldest, most remo
 
 Never had Tibalt seen a greedier, more gold-crazed bunch of zombies! The denizens of the other realms, he knew, would need a bit more convincing before they were willing to march to war.
 
-![Valki, God of Lies](https://media.wizards.com/2020/images/daily/c4rd4rt_Valki-God-Lies.jpg)
+![Valki, God of Lies](https://i.ormos.uk/16/44/164458cee9e8b48b961b46ddb4762e7a8a9a2c768a80c3a8477ba1046f9c4782.jpg)
 
 Valki, God of Lies | Art by: [Yongjae Choi](https://web.archive.org/web/20210121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Yongjae%20Choi%22%5D)
 
 The next step in Tibalt's masterful plan was to suit up in his new disguise as Valki and visit Koll the Forgemaster. Koll was one of the dwarves—that metal-brained, oblivious species of blacksmiths—and it just so happened that Koll was the greatest of them all, for whatever that was worth. He was the only one who could work with Tyrite, the hardened sap of the World Tree, which had all sorts of interesting properties. Koll was making a sword out of the stuff, a blade which could open paths between all the realms of Kaldheim. It was supposed to be for Halvar, the god of battle—every plane has one of those dumb brutes, you know—but the thing was, Tibalt needed it. Crossing between the realms was a real pain otherwise, and he had a lot of work to do up and down the World Tree. Koll was awfully stubborn about handing it over to Valki—something about Halvar saving him from a giant wolf and Valki being the God of Lies—so Tibalt did the realms a favor and pushed the obnoxious dwarf right into his own forge.
 
-![The Trickster-God's Heist](https://media.wizards.com/2020/images/daily/c4rd4rt_Trickster-God-Heist.jpg)
+![The Trickster-God's Heist](https://i.ormos.uk/f0/45/f04519ba24e73933ed32212cde5f31bc6845771c5871d0d17087e8cf6330e771.jpg)
 
 The Trickster-God's Heist | Art by: [Randy Vargas](https://web.archive.org/web/20210121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Randy%20Vargas%22%5D)
 
@@ -121,7 +121,7 @@ Tibalt took his act to Skemfar, home of the elves, and sought an audience with t
 
 Oh, if you could have seen the royal court that day! The lies that clever Tibalt wove—the dark cloud that settled over Harald as he heard of all the terrible things the gods had planned for his people, too terrible even for the mischievous Valki to stand idly by! The only choice, if the elves were to survive, was clear: strike first.
 
-![Harald, King of Skemfar](https://media.wizards.com/2020/images/daily/c4rd4rt_Harald-King-Skemfar.jpg)
+![Harald, King of Skemfar](https://i.ormos.uk/de/35/de35eb576ee387471fd756ab4726c71e64e56840d4b07a4207820c2d2bebcb60.jpg)
 
 Harald, King of Skemfar | Art by: [Grzegorz Rutkowski](https://web.archive.org/web/20210121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Grzegorz%20Rutkowski%22%5D)
 
@@ -133,7 +133,7 @@ We pause the saga, for a moment, to recount a saying common throughout the multi
 
 Tibalt may have been both brilliant and powerful, but he wasn't strong enough to take on every shepherd and reaper in the halls of Starnheim. There was a being, though, that could! Koma, he was called—the Cosmos Serpent, first and oldest of the monsters birthed from the World Tree. Long ago, the Skoti had banished Koma from entering the realms, trapping him in the empty Cosmos. For eons, his restlessness grew, his hunger went unsated and his thirst for destruction unquenched. Tibalt pitied the poor snake; he really did. So, with the Sword of the Realms, he cut open a doorway to the home of the Valkyries, where the Cosmos Serpent could make up for lost time.
 
-![Open the Omenpaths](https://media.wizards.com/2020/images/daily/c4rd4rt_Open-Omenpaths.jpg)
+![Open the Omenpaths](https://i.ormos.uk/84/06/8406761f25e19682519e3aae5705e8ef618d88af169e3661caf182b534d0d995.jpg)
 
 Open the Omenpaths | Art by: [Eric Deschamps](https://web.archive.org/web/20210121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Eric%20Deschamps%22%5D)
 

@@ -86,19 +86,19 @@ render_recovery:
 ---
 [Last week](/en/articles/makingmagic/2021/02-09-odds-ends-kaldheim-part-1), I started answering your questions about *Kaldheim*. This week, I continue.
 
-![@slowbro76](https://media.wizards.com/2020/images/daily/pdfxWRT4mG.jpg)
+![@slowbro76](https://i.ormos.uk/5f/21/5f2170b7a92f8801f6d117288667b1dc94fd508aab3c8c353814cf363f78fc8e.jpg)
 
 Modal double-faced cards (MDFCs) require additional production issues (for example, they have to be printed on their own sheet) as well as create some logistical play issues (you need opaque sleeves or a helper card to play them), so they aren't something we can just throw in any set. That said, a large majority of the audience seems to really like them and there's a lot of (practical) design space left, so I'm optimistic they'll return, although I'm not sure it will be "regularly." Would you settle for "occasionally"?
 
-![@Natedogg316](https://media.wizards.com/2020/images/daily/k9RjVNA7P8.jpg)
+![@Natedogg316](https://i.ormos.uk/8d/b3/8db3008be9f0d92a2288163dee09424094d9b80f76a3b10feecd8f08fb5752ab.jpg)
 
 There's no mechanical correlation between them, so it's more happenstance than something planned. I do think the popularity of both items in *Modern Horizons* made it easier to bring them both back in *Kaldheim*.
 
-![@LotusViridis](https://media.wizards.com/2020/images/daily/ZkMGf4uLSd.jpg)
+![@LotusViridis](https://i.ormos.uk/0c/6b/0c6bf040e0b1cba7056cc074e1e33529af6fac336468fdf3abe6276ac06ed8e2.jpg)
 
 We've definitely talked about a creature type theme that encourages you to play all different creature types rather than traditional tribal themes, which require you to play a lot of one or a few creature types. The biggest issue is, ironically, Shapeshifters. Well, technically the changeling mechanic. It complicates things. For example, we can't make scaling cards that count creature types because a single changeling would ramp it up to. . .I'm not sure, but a pretty big number. That doesn't mean there aren't other solutions, but so far, no simple ones. I promise I'll keep looking as I, too, like the idea of this theme.
 
-![@MarkAvo](https://media.wizards.com/2020/images/daily/hxYZKiBdMm.jpg)
+![@MarkAvo](https://i.ormos.uk/74/07/74077ba7a2619404a0f2ce7cd4529eab89cecae499b171689ad52c3d103af2f8.jpg)
 
 It was not. In fact, it wasn't at all part of the vision design. It did come up. Obviously, one thinks of cold climates when thinking of Norse mythology, but, you see, snow's first three outings (*Ice Age*, *Alliances*, and *Coldsnap*) didn't really go all that well. Admittedly, part of that was the execution of the mechanic, but R&D has always been kind of cold to snow (pun, as always, intended). So, when it came up in vision design, we decided not to pursue it.
 
@@ -106,13 +106,13 @@ Meanwhile, *Modern Horizons* originally had a dual land cycle it was trying that
 
 When David Humpherys started set design on *Kaldheim*, he asked the same question we had at the beginning of vision design. Did the set want snow? But instead of three sets where it performed poorly as his model to look at, the latest set to use it was *Modern Horizons*, and although it hadn't been released yet, R&D was enjoying how snow was playing out in the set. Because we anticipated it would be popular, Dave was both more comfortable using snow and believed that there would be some expectation of it, so he added it to *Kaldheim*.
 
-![@GChappelll](https://media.wizards.com/2020/images/daily/YOnCKu7wDp.jpg)
+![@GChappelll](https://i.ormos.uk/41/89/41898c2e9955dad8fa47a0624a2bd050f61d527ff075d65b960716e99baf1b26.jpg)
 
 Most of the time, before a set begins, we have a decent sketch of what happens storywise big picture in the set. How does it fit into whatever larger storyline is going on? Usually, we only know the major characters of the story, which means the protagonists and antagonists, who are often planeswalkers. The Vision Design team figures out the major themes, the set structure, and usually the majority of the mechanics. We design cards, but they exist more as a proof of concept than necessarily the actual cards that will be printed in the final set. The rest of the characters are usually figured out and designed during set design. The details of the story are usually finalized once we get the writer, but that usually happens late during set design.
 
 That means the answer is (most often): big picture lore, main characters, mechanic design, some card design, legendary character selection, more card design, detail lore.
 
-![@Drewmanian](https://media.wizards.com/2020/images/daily/LF3bQq2z1i.jpg)
+![@Drewmanian](https://i.ormos.uk/96/1b/961bab2b8b777471eb26ced101ec399dfa273c880d65361905e0e16deecbc65a.jpg)
 
 The decision to make Phyrexian a creature type follows an age-old R&D process.
 
@@ -140,25 +140,25 @@ Vorinclex in *Kaldheim* was our next reintroduction of the Phyrexians. Again, th
 
 So, yes, we are planning to errata old cards. Everything that's a Phyrexian will be gaining the Phyrexian creature type (although there's some fuzziness on some creatures). I don't think anything will be losing a creature type, though. The change should just be additive.
 
-![@TolarianCollege](https://media.wizards.com/2020/images/daily/9nmDbfzuPY.jpg)
+![@TolarianCollege](https://i.ormos.uk/1f/bf/1fbf009ff8ab35cef677cb3c92b9b8682f2b08c18441923ef2b8f7ad789aeb51.jpg)
 
 I believe it was talked about, but it was decided that Centaurs are a little too Greek mythology to feel at home in a Norse-inspired set. That's one of the difficulties of trying to use futureshifted cards. They have to match both the mechanical and flavor identity of the set. Quite often, it perfectly fits one, but it's a mismatch with the other.
 
-![@tmstieler](https://media.wizards.com/2020/images/daily/m18hEEMs6f.jpg)
+![@tmstieler](https://i.ormos.uk/99/a6/99a6acef82ad91b9a247045d84790b6d17c8bc347888bbfaacac0bf811666de6.jpg)
 
 There are ramifications to being the most played format. R&D is going to design cards for it. However, that doesn't mean there isn't room for a lot of discovery. The key is to give yourself constraints for your deck that force you to look places you might normally not. For example, try playing a legendary creature that you've never seen played as a commander before. Pick a piece of pop culture you adore and use that as inspiration for a theme. Limit yourself to only ten sets to pull from. A lot of fun can come from giving yourself constraints.
 
 I do hear the larger note that we could be less prescriptive with the cards we design with Commander in mind. That is a note we've heard from numerous players and are taking to heart. The goal is to make more cards that let you explore cool things in Commander and less that force you to have to play a card if you're playing a certain theme.
 
-![@Giz_One_](https://media.wizards.com/2020/images/daily/SNYkd9rGEl.jpg)
+![@Giz_One_](https://i.ormos.uk/b7/ca/b7ca6399d925d1f91f1bb0c5ef91bd79a52e7448af2df255d4b48c1f12f890dd.jpg)
 
 I'd say we're experimenting with it. Dave Humpherys was the lead set designer for both *Ikoria: Lair of Behemoths* and *Kaldheim*, so I think he was trying to tackle a design problem that he realized was solved by using a keyword counter. I think the future of keyword counters, as a deciduous thing, has a lot to do with how we witness the audience using them in *Kaldheim*. I'm honestly not sure how it's going to turn out.
 
-![@Josh_Isnt](https://media.wizards.com/2020/images/daily/M4k5hYvnRR.jpg)
+![@Josh_Isnt](https://i.ormos.uk/c8/4f/c84f82267bab24d8e932525c8dab65286ccc889500e0d036681a6894799701af.jpg)
 
 I think you're oversimplifying things. Top-down designs are defined by the fact that they use the flavor as the glue to make various mechanics feel connected. *Innistrad* used graveyard because that played into its horror feel, but it also used transformation, tribal, and "death matters." *Kaldheim* is doing something similar. It has a combat-matters portion, a tribal portion, a spell tempo portion, and an MDFC portion. All those come together to give the set an overall feel. If you wanted to pick one theme to focus on, like you're doing with the other sets, I'd probably pick "combat matters," as that takes up the biggest footprint in the set. In short, nothing is changing with how we're designing top-down sets.
 
-![@reeplcheep](https://media.wizards.com/2020/images/daily/QCF3eBZGoL.jpg)
+![@reeplcheep](https://i.ormos.uk/58/fe/58fee12ff658eba09a75590c6ad694291170ab5913f3beb7345a09afc19bdeb2.jpg)
 
 Let me first answer the question you're technically asking, and then I'll answer the question I believe you're intending to ask.
 
@@ -170,17 +170,17 @@ Here's where this gets problematic. For most of *Magic*'s life, the most played 
 
 This is my long-winded way of saying we're going to occasionally make cards (and I'm honestly not sure if Bind the Monster is one of them) that push boundaries that with hindsight we might not have pushed. Designing *Magic* can get messy in parts, but I do believe that it's a byproduct of what makes the game so special.
 
-![@special_lil_guy](https://media.wizards.com/2020/images/daily/gT4HKmyc9R.jpg)
+![@special_lil_guy](https://i.ormos.uk/4a/f8/4af86aa8a4b9ca6d01dfa4278191232020a2beed7d2a08e8ebb5e0761fc3f9b5.jpg)
 
 During set design, they realized they had an opportunity to make a flavorful card. It was a legendary creature that granted the ability to creatures, meaning that as a Commander, it could let you build a poison deck with just one card that mentioned poison. That seemed pretty cool. This wasn't a case of a set that started with a giant poison theme and got whittled down to one card. Only one card ever had poison.
 
 This doesn't mean we won't do a set one day with a poison theme; it just means in this case, for this set, it was the best way to use poison. Remember, not every mechanic has to be blown out as a major theme to add value. [Mistform Ultimus](https://web.archive.org/web/20210216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Ultimus), for example, was a fun card that had every creature type without changeling having to be in the set.
 
-![@adtreadway](https://media.wizards.com/2020/images/daily/xAowvrIaLO.jpg)
+![@adtreadway](https://i.ormos.uk/b6/19/b6197b8e3e504d3200911c88cd7f429b6c580b7173d4a4642736c7d576089a5a.jpg)
 
 I think foretell is a very solid mechanic, and yes, I do think we'll see it again. Does it have the potential to become a keystone mechanic (things I grade as 3 on the Storm Scale—mechanics we use all the time that aren't deciduous—cycling, flashback, kicker, etc.)? It's far too early to tell. My gut says it's closer to a 4 or 5 than a 3 on the Storm Scale, but it wouldn't surprise me if it ends up being better than I think.
 
-![@ralfharing](https://media.wizards.com/2020/images/daily/L5L8LgBn3H.jpg)
+![@ralfharing](https://i.ormos.uk/c3/bb/c3bbdfba94eff6cc4908d22b4670cea01e74f45d2a2e26364c316e85c640c995.jpg)
 
 Let me start by clarifying something. Subtypes, things like Goblin or Rune or Shrine, belong to a single card type (with the exception that instants and sorceries can share a subtype). Supertypes, things like legendary or snow, can go on any card type. So, all supertypes are "cross-permanent" (or, more technically, cross-card type).
 

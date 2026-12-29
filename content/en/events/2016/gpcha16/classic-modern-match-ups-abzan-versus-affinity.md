@@ -60,7 +60,7 @@ Representing Affinity in today's article is Justin Bransfield, who started GP Ch
 
 Affinity's linear strategy doesn't vary much from one match-up to the next, and this is reflected in the opening hands the deck wants to see, whether it's playing Abzan or another deck in the field.
 
-![](http://media.wizards.com/2016/events/gpcha16/gpcha16_classic_bransfield.jpg)  
+![](https://i.ormos.uk/f9/4d/f94d15562a4057b58b962d80c0a48837427e11a642523efb61c153ffee355f00.jpg)\
 *Justin Bransfield*
 
 “I'm always looking for about two mana sources, one or two large threats - which for Affinity are your two-mana cards like [Cranial Plating](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating), [Arcbound Ravager](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager), [Steel Overseer](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Overseer), or [Master of Etherium](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Etherium) - and then a couple small enablers and mana accelerants like [Springleaf Drum](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum),” Bransfield said. “Against Abzan specifically, or decks that have targeted discard, the only thing that changes is that you should be much more reluctant to mulligan. If you mulligan, you will often only have one large threat in your opening hand which can then get Thoughtseized or Inquisitioned before you can actually play it.”
@@ -69,7 +69,7 @@ On the other side of the table, Abzan is hoping for a key card to hold off Affin
 
 “[Lingering Souls](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) is just the best card against Affinity,” Braun-Duin said. “They have a lot of flying creatures with one or two toughness, like [Signal Pest](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest), [Vault Skirge](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge), and the like. Beyond that I'm interested in removal spells. Removal spells are pretty important because you have to keep [Steel Overseer](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Overseer) and [Master of Etherium](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Etherium) off the table, as well as [Cranial Plating](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating). Generally you want something to clock them with while you're holding them off. Usually I'll keep a hand with [Tarmogoyf](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) too.”
 
-![](http://media.wizards.com/2016/events/gpcha16/gpcha16_classic_bbd.jpg)  
+![](https://i.ormos.uk/6a/9c/6a9c0d3ec701635d1d0f43cd1bff76b89225af3363ea3984923ff0527476b4cb.jpg)\
 *Brian Braun-Duin*
 
 Because Affinity puts a lot of pressure on its opponent in the early turns of the game, Abzan can't rely on their more powerful but also more expensive creatures.

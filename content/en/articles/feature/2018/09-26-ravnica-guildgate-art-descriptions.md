@@ -69,7 +69,7 @@ Let's take a look at the descriptions each artist was given to create both the s
 
 # House Dimir
 
-![Dimir Guildgate (a)](https://media.wizards.com/2018/images/daily/1Rn5O27Vly.jpg)
+![Dimir Guildgate (a)](https://i.ormos.uk/0a/e0/0ae0b62377d90cfc3535b459834e5530df0443216ccece924aa0fc3e1a20ac11.jpg)
 
 [Dimir Guildgate](https://web.archive.org/web/20180926000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=452995) (a) | Art by: [Cliff Childs](https://web.archive.org/web/20180926000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Cliff+Childs%22%5d)
 
@@ -82,7 +82,7 @@ Let's take a look at the descriptions each artist was given to create both the s
 **Focus**: The central archway should be clearly visible.  
 **Mood**: A supervillain's lair combined with a carnival funhouse; a place of illusions, secrets, and mysteries.
 
-![Dimir Guildgate (b)](https://media.wizards.com/2018/images/daily/AONLWGoaSy.jpg)
+![Dimir Guildgate (b)](https://i.ormos.uk/ed/89/ed8950e00d1a4419e2955e2ec173e81c9f89a2aa1c8224883789b395681652c6.jpg)
 
 [Dimir Guildgate](https://web.archive.org/web/20180926000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=452996) (b) | Art by: [Cliff Childs](https://web.archive.org/web/20180926000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Cliff+Childs%22%5d)
 
@@ -93,7 +93,7 @@ Let's take a look at the descriptions each artist was given to create both the s
 
 # Izzet League
 
-![Dimir Guildgate (a)](https://media.wizards.com/2018/images/daily/pcsyu0mP3S.jpg)
+![Dimir Guildgate (a)](https://i.ormos.uk/d7/59/d759b869c18a862bb1c8763855801b7f6a0ae27fdeaf6acb2d2e2a516f1c1211.jpg)
 
 [Izzet Guildgate](https://web.archive.org/web/20180926000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=453001) (a) | Art by: [Kirsten Zirngibl](https://web.archive.org/web/20180926000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Kirsten+Zirngibl%22%5d)
 
@@ -106,7 +106,7 @@ Let's take a look at the descriptions each artist was given to create both the s
 **Action**: This is a major Izzet lab complex—with spires and lightning-towers and steam boilers, all centered around a main gate or entryway. Maybe it has huge double doors styled to look like dragon's wings, opened up to reveal a tunnel lined with glass pipes of red and blue energy. Somewhere in the scene, show the dragon symbol of the Izzet.  
 **Focus**: The main central entryway should be clearly visible.
 
-![Izzet Guildgate (b)](https://media.wizards.com/2018/images/daily/KYhypJcg7O.jpg)
+![Izzet Guildgate (b)](https://i.ormos.uk/36/63/366320b4d01c9e5a57e582ab1da1300047fe8883f7505a977daa7baa398c35f5.jpg)
 
 [Izzet Guildgate](https://web.archive.org/web/20180926000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=453002) (b) | Art by: [Kirsten Zirngibl](https://web.archive.org/web/20180926000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Kirsten+Zirngibl%22%5d)
 
@@ -117,7 +117,7 @@ Let's take a look at the descriptions each artist was given to create both the s
 
 # Golgari Swarm
 
-![Golgari Guildgate (a)](https://media.wizards.com/2018/images/daily/EQIOuYzSVN.jpg)
+![Golgari Guildgate (a)](https://i.ormos.uk/0d/e5/0de53936c8d694416aba72dd674bc4ae583b10c4484bfb79c7df3b141aa816e7.jpg)
 
 [Golgari Guildgate](https://web.archive.org/web/20180926000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=452998) (a) | Art by: [Eytan Zana](https://web.archive.org/web/20180926000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Eytan+Zana%22%5d)
 
@@ -130,7 +130,7 @@ Let's take a look at the descriptions each artist was given to create both the s
 **Focus**: The central round gateway should be clearly visible.  
 **Mood**: Mysterious and impressive, as if we just stumbled on a legendary dark wonderland.
 
-![Golgari Guildgate (b)](https://media.wizards.com/2018/images/daily/WPwntkV7Ie.jpg)
+![Golgari Guildgate (b)](https://i.ormos.uk/6b/e7/6be7fc49409bbbc6a48a01c4b7c0503510d45d53fd61609ffbf77d5641e8db7f.jpg)
 
 [Golgari Guildgate](https://web.archive.org/web/20180926000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=452999) (b) | Art by: [Eytan Zana](https://web.archive.org/web/20180926000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Eytan+Zana%22%5d)
 
@@ -141,7 +141,7 @@ Let's take a look at the descriptions each artist was given to create both the s
 
 # Boros Legion
 
-![Boros Guildgate (a)](https://media.wizards.com/2018/images/daily/PBdKrFAacV.jpg)
+![Boros Guildgate (a)](https://i.ormos.uk/31/d1/31d13ac6e4867abb1a3ebef6710880d85adf679c90cfb9872ba56d133b037aec.jpg)
 
 [Boros Guildgate](https://web.archive.org/web/20180926000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=452993) (a) | Art by: [Titus Lunter](https://web.archive.org/web/20180926000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Titus+Lunter%22%5d)
 
@@ -154,7 +154,7 @@ Let's take a look at the descriptions each artist was given to create both the s
 **Focus**: The central archway should be clearly visible.  
 **Mood**: If a military barracks were elevated to the awe of a castle. It looks the way trumpets sound.
 
-![Boros Guildgate (b)](https://media.wizards.com/2018/images/daily/9TlddQI23z.jpg)
+![Boros Guildgate (b)](https://i.ormos.uk/69/f5/69f50e0c4ccab943781d06f72a71f2660bdc0f9f8159389367601b3ff0296309.jpg)
 
 [Boros Guildgate](https://web.archive.org/web/20180926000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=452994) (b) | Art by: [Titus Lunter](https://web.archive.org/web/20180926000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Titus+Lunter%22%5d)
 
@@ -165,7 +165,7 @@ Let's take a look at the descriptions each artist was given to create both the s
 
 # Selesnya Conclave
 
-![Selesnya Guildgate (a)](https://media.wizards.com/2018/images/daily/T5f1EXlnLy.jpg)
+![Selesnya Guildgate (a)](https://i.ormos.uk/9e/a7/9ea78504e6e845c88a4386668714c19aa36fbae806d55cd1c063f8d61b789abe.jpg)
 
 [Selesnya Guildgate](https://web.archive.org/web/20180926000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=453005) (a) | Art by: [Dimitar Marinski](https://web.archive.org/web/20180926000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Dimitar+Marinski%22%5d)
 
@@ -178,7 +178,7 @@ Let's take a look at the descriptions each artist was given to create both the s
 **Focus**: The central triple-gateway should be clearly visible.  
 **Mood**: Welcoming, open, natural. A breath of fresh air in a suspicious city.
 
-![Selesnya Guildgate (b)](https://media.wizards.com/2018/images/daily/4BDSIcW8ji.jpg)
+![Selesnya Guildgate (b)](https://i.ormos.uk/df/e3/dfe30cb6b13b34bba52abad5d82347a80c979dc7642c8f2e7b73d8f08fe1c8ae.jpg)
 
 [Selesnya Guildgate](https://web.archive.org/web/20180926000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=453006) (b) | Art by: [Dimitar Marinski](https://web.archive.org/web/20180926000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Dimitar+Marinski%22%5d)
 

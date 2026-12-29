@@ -136,7 +136,7 @@ Enter Tom LaPille's article on Winchester Draft. The gloomy skies of foreshorten
 
 Thanks to prize packs from the *Innistrad* Prereleases I attended, we had the chance to break in the latest set the way I love best: over lunch.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/sf/sf164_food.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Spicy, like good decks.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/e6/c9/e6c98e6e4e873a74141ee6e3d23d17b5443de33c94c46293e513af779686c563.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Spicy, like good decks.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -274,19 +274,19 @@ These are two very different decks, each with their own unique plan. I was all a
 
 Craig got to go first, but I had to mulligan as well. I kept a hand of four lands and two five-drops, but I would soon regret keeping only two big dudes as I drew nothing but lands for a few turns as Craig was able to muster Rakish Heir, then Riot Devils. I quickly slammed my Hollowhenge Scavenger when the Heir was a 4/4, but Craig was ready for that possibility with Ranger's Guile.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf164_tricky.jpg) 
+![](https://i.ormos.uk/a6/a8/a6a808290398b768ae7d9d7ec898ad22ca5d1f20bd574300ead9e3011172f813.jpg)
 
   
 
 A Moon Heron from Craig led to things looking a little grim for me. I took even more damage as I cast Bloodcrazed Neonate and Darkthicket Wolf, and Craig found Orchard Spirit and Mirror-Mad Phantasm. After a little bit of blocking, this is what things looked like:
 
-![](http://media.wizards.com/images/magic/daily/sf/sf164_army.jpg) 
+![](https://i.ormos.uk/e8/40/e840ce442314b475968efa3cc2b3b71e262b405cf2e8579512ef3ea9a2c50f97.jpg)
 
   
 
 What is a Spider-wielder to do? Well, with my life total at just a meager 7 life, I decided to give this crazy Phantasm a block. At first it seemed like Craig would just smash the Mirror-Mad Phantasm into the Spider and call it a day. But Craig is, if anything, *amusing* to play with, so, naturally, he used the Phantasm's activated ability to save it. It took every card except for the last in his library to get the Phantasm back.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf164_madMilling.jpg) 
+![](https://i.ormos.uk/99/f5/99f52843ce5af302656c853d65a0c6280396a9d2239a2a8a2b53aa0a35d9066e.jpg)
 
   
 
@@ -299,7 +299,7 @@ That's right: Craig had exactly one turn to kill me. I still had Somberwald Spid
 *   Cast Prey Upon targeting my Spider and his Scarecrow (4 damage dealt; lethal).
 *   Attack for exactly the last 7 life.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf164_pastInFlames.jpg) 
+![](https://i.ormos.uk/e4/97/e497bc890175ba07437117ab221ae65454b1bc9ee9b2cb57794dca3e079a0db7.jpg)
 
   
 
@@ -309,7 +309,7 @@ In a most spectacular fashion, Craig won!
 
 For the second game, neither of us changed out decks up; we just went straight back to work. This time my lead-off plays were much faster: a turn-three Villagers of Estwald into a Wooden Stake, equipped, on the subsequently transformed Howlpack of Estwald. A counterless Festerhide Boar joined the party too, as did a Hollowhenge Scavengers.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf164_agressive.jpg) 
+![](https://i.ormos.uk/a2/6c/a26c507684ada86719554fcb953a748f666bcc044a0450f4d447cefe0b91418c.jpg)
 
   
 
@@ -325,13 +325,13 @@ Our third game, for all the marbles (though neither of us seem to have many at a
 
 Before our third game Craig had decided to switch things up and bring in some of his white for green. His idea was to present more creatures, earlier, and better fight a Werewolf horde. He opened with an early Curse of the Bloody Tome and Moon Heron, but my Werewolf creatures transformed when I took a chance that he couldn't cast two spells right away on his turn.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf164_before.jpg) 
+![](https://i.ormos.uk/be/a7/bea7c904b137b2709cc6b16999b5c4e6b2ad2601c1795cbb18d39ab530dae301.jpg)
 
   
 
 It looked like I'd unleash a world of hurt after Craig's turn. But Craig had drawn a land for his turn, which then let him cast two more creatures in one shot: Orchard Spirit and One-Eyed Scarecrow.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf164_after.jpg) 
+![](https://i.ormos.uk/eb/1c/eb1cc41f59af416c1ba81979c8fd54751bdfff410a5af29a214f07e9c6b4c64b.jpg)
 
   
 

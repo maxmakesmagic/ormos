@@ -60,7 +60,7 @@ Coming into the weekend the potency of [Treasure Cruise](https://web.archive.org
 
 So we asked a simple question: Are you cruisin' or are you bruisin' this weekend?
 
-![](http://media.wizards.com/2014/events/gpnj14/gpnj_duke.jpg)
+![](https://i.ormos.uk/49/02/4902fb928fce4919ada4e592ff878e5b39b5f970c146936dbf9bf3373e0d9a67.jpg)
 
   
 
@@ -80,7 +80,7 @@ Ari Lax, the No. 6-ranked player, winner of Pro Tour *Khans of Tarkir*, and the 
 
 So what would it take to pull Lax off the steamboat to value town? "If there was a way to make the other decks a consistent as [Treasure Cruise](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) decks while maintaining the same power level of [Treasure Cruise](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) decks, sure." Lax's requirement sounded like a tall order. "The deck I'm playing with like Storm with Delver. Blue-Red Dlever is not your traditional aggro-tempo deck; it's this high velocity combo deck. It's not close to fair *Magic*." 
 
-![](http://media.wizards.com/2014/events/gpnj14/gpnj_wilson.jpg)
+![](https://i.ormos.uk/35/3a/353a0b01b98dea492adac29738e51be126bbaa43c84e0b6064a491899d4c783e.jpg)
 
   
 
@@ -88,7 +88,7 @@ Jacob Wilson, the No. 13-ranked player and member of the Grand Prix Nashville-wi
 
 "I'm definitely cruising," Wilson said. "It's a unique opportunity to get to play with it. I don't play many Legacy events in general and I wanted to play a new card. It made Delver a lot different. It used to have a really bad late game and you had to kill your opponent early. Now, I'd consider Delver to be like a control deck. It's pretty good." 
 
-![](http://media.wizards.com/2014/events/gpnj14/gpnj_turtenwald.jpg)
+![](https://i.ormos.uk/6c/41/6c41405ab865e2129e5e74884f2d4e42314e42e0d112d872c2c817a098d96aa5.jpg)
 
   
 

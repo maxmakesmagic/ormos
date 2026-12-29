@@ -1117,7 +1117,7 @@ DAY TWO    [10](https://web.archive.org/web/20150906110040/http://magic.wizard
 
 [![Grand Prix Stockholm 2014 Final: Einar Baldvinsson vs. Matej Zatlkaj](http://magic.wizards.com/)Grand Prix Stockholm 2014 Final: Einar Baldvinsson vs. Matej Zatlkaj](#) [![Grand Prix Stockholm 2014 Semifinals](http://magic.wizards.com/)Grand Prix Stockholm 2014 Semifinals](#) [![Grand Prix Stockholm 2014 Quarterfinals](http://magic.wizards.com/)Grand Prix Stockholm 2014 Quarterfinals](#) 
 
-[![](http://media.wizards.com/2014/events/gpsto14/gpsto14_twitter.png)](https://twitter.com/search?q=%23gpstockholm) 
+[![](https://i.ormos.uk/97/4b/974b45e12116471192c245905af76f8636fbb0345d5bc6c71573129a956247d2.png)](https://twitter.com/search?q=%23gpstockholm)
 
 ## FULL COVERAGE ARCHIVE
 

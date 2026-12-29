@@ -83,7 +83,7 @@ Watanabe rebuilt with a pair of [Patron of the Valiant](https://web.archive.org/
 
 That paved the way for [Possessed Skaab](https://web.archive.org/web/20150809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Possessed+Skaab) to resolve, and Kuo was able to pick up [Cruel Revival](https://web.archive.org/web/20150809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Revival) to in turn recur [Fleshbag Marauder](https://web.archive.org/web/20150809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleshbag+Marauder). With that immense advantage, Kuo was up one game.
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D2_FM12_Tzu_Ching_Kuo.jpg)  
+![](https://i.ormos.uk/31/06/310603055b333018fca06106d4cd0f96f5bbf07b20b8f99f238bbe0fe98a6d45.jpg)\
 *Tzu Ching Kuo locks up the first game with a chain of unfair recursions.*
 
 **Tzu Ching Kuo 1 – Yuuya Watanabe 0**
@@ -94,12 +94,12 @@ Kuo opened with [Thornbow Archer](https://web.archive.org/web/20150809000000/htt
 
 The life cushion bought Watanabe enough time to summon double [Patron of the Valiant](https://web.archive.org/web/20150809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patron+of+the+Valiant) and [Sentinel of the Eternal Watch](https://web.archive.org/web/20150809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sentinel+of+the+Eternal+Watch).
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D2_FM12_Yuuya_Watanabe.jpg)  
+![](https://i.ormos.uk/e4/21/e4213e050bee2917575ef3e7378d92f0713862dd5236eaec6b84f9d7a7b91565.jpg)\
 *Yuuya Watanabe faces his nemesis and looks visibly worried.*
 
 [Cruel Revival](https://web.archive.org/web/20150809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Revival) took care of the 4/6 but Kuo had no elegant solution to the pair of 4/4 Angels. [Priest of the Blood Rite](https://web.archive.org/web/20150809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Priest+of+the+Blood+Rite)'s 5/5 Peanut token kept them at bay, and Kuo used the momentary breathing room to regrow [Cruel Revival](https://web.archive.org/web/20150809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Revival) with [Possessed Skaab](https://web.archive.org/web/20150809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Possessed+Skaab).
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D2_FM12_Yuuya_Watanabe_Token.jpg)  
+![](https://i.ormos.uk/95/b0/95b058f41775fdee4b231e48aaf045817d8b48bbdaa254fcb777b1072065cf41.jpg)\
 *Yuuya Watanabe offers his "Peanut" token for Tzu Ching Kuo to use as a 5/5 Demon.*
 
 [Ampryn Tactician](https://web.archive.org/web/20150809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ampryn+Tactician) boosted the pair of Angels into 5/5s, allowing Watanabe to go on the offensive. With both players at 10 life, Kuo was forced to take the trade, taking 7 damage from the other Angel and a 2/4 [Stalwart Aven](https://web.archive.org/web/20150809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stalwart+Aven).

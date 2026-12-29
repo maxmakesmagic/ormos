@@ -100,7 +100,7 @@ I came for the German! Where is he?!" Osyp Lebedowicz bellowed as he sauntered i
 
 This was old-school *Magic*, folks. These two titans of a different time, Budde a Hall of Fame member and Lebodowicz a three-time Pro Tour Top 8 finisher with one title to his name, both came in here at 5-1 and treated the lighted, camera-ed feature match area as if it were their local game store. The match-up is a telling one of the format – Mono-Blue Devotion against Selesnya Aggro – but the focus here was two old pals slinging some cardboard. Though there were four feature matches in the area, these two owned the floor. They conversed loudly and often, as Budde bit Lebedowicz's trademark taunts and conversation at each opportunity. As they shuffled, Lebedowicz picked one conversation topic after another.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/r7_budde_osyp.jpg)
+![](https://i.ormos.uk/e5/a7/e5a7e8b68038cd6fcef87f5bd4c77640aebf4a1a22986aaf27e9a447520218e8.jpg)
 
   
 *Kai Budde and Osyp Lebodowicz, both legends from another era of *Magic*, entered the spotlights as though it were a local store and not one of the most prestigious stages for the game.* 
@@ -129,7 +129,7 @@ The first game started with Solider of the Pantheon from Lebedowicz, which he fo
 
 Spoiler Alert, he did not.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/r7_osyp.jpg)
+![](https://i.ormos.uk/68/7b/687b1de2da74f24b19d3ea30d1aaaeea9ee925bde52cbde31eb0a09b4914dbee.jpg)
 
   
 *Lebodowicz opened up with a fast start, his Selesnya deck capable of some powerful draws with larger than normal creatures.* 
@@ -156,7 +156,7 @@ Budde had kept [Cloudfin Raptor](https://web.archive.org/web/20131011000000/http
 
 And then, Lebedowicz was in trouble. He had kept a slow hand, and Budde drew the runner-runner. Though in this case it was Island-Island-Island. Lebedowicz sighed.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/r7_budde.jpg)
+![](https://i.ormos.uk/cb/2c/cb2cd757db0b8525461e5e767fb206313ce4a1956412ddf1bfda5c4003bc14af.jpg)
 
   
 *Budde backs Lebodowicz into a corner early on in the second game.* 

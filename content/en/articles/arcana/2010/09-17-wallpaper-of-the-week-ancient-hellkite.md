@@ -74,7 +74,7 @@ This week's wallpaper features Jason Chan's Ancient Hellkite artwork from *[**Ma
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/b3/7c/b37c1d4ba8af5055271a5ce096b97f17d17772bf9d0e2244cffae37cd3da0b73.jpg"><img alt="Ancient Hellkite" src="http://media.wizards.com/images/magic/daily/arcana/540_thumb.jpg" title="Ancient Hellkite"></a>
+    <a href="https://i.ormos.uk/b3/7c/b37c1d4ba8af5055271a5ce096b97f17d17772bf9d0e2244cffae37cd3da0b73.jpg"><img alt="Ancient Hellkite" src="https://i.ormos.uk/73/f5/73f5bc8c60fcbedb9545e8f94f0a536e1cfcf155eb6e6448b7394a516f6b68e1.jpg" title="Ancient Hellkite"></a>
     <ul>
       <li><a href="https://i.ormos.uk/b8/1b/b81be0f88b621570f08e119bfd09c9aedc9ee775ffb24f10520b862cd4178798.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/b3/7c/b37c1d4ba8af5055271a5ce096b97f17d17772bf9d0e2244cffae37cd3da0b73.jpg">1280x960 pixels</a></li>

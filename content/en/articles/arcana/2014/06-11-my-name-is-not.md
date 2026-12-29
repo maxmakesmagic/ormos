@@ -83,4 +83,4 @@ Now that we have that cleared up, let's check out the art! It's a bit hard to te
 
 We have a fun sketch with this one, so click through to see the sketch, the sketch overlaying the art for comparison, then the final art. Enjoy!
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1513_sketch.jpg)
+![](https://i.ormos.uk/f1/cf/f1cfc049ac0b7df0a548a83f39f40c39ea1212b4d54ae35e8d83fd17a90471ac.jpg)

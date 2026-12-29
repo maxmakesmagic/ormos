@@ -80,7 +80,7 @@ What's up, labbies? A few weeks ago I issued a [challenge](/en/articles/from-the
 
 Our first flavor deck comes from Travis Comstedt, who decided to represent *Battlestar Galactica*. I really liked the thought Travis put in when deciding which cards would represent different characters and aspects of the show. A few obscure cards appear here to support the theme, and the cards chosen for many of the main characters seem perfectly on point. I'll let Travis give you the rundown.
 
-![](http://media.wizards.com/2014/images/daily/cardart_skyshipweatherlight.jpg)
+![](https://i.ormos.uk/13/3c/133cb78f174fbb7e7c379edbc9f128ec7236ecb409f9a4816bbf5bce6e1c7afd.jpg)
 
 ##### [Skyship Weatherlight](https://web.archive.org/web/20141208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyship+Weatherlight) | Art by: [Mark Tedin](https://web.archive.org/web/20141208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B)\]
 

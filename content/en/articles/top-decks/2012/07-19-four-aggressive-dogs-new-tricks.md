@@ -217,7 +217,7 @@ The most recent StarCityGames Open Series event in St. Louis, MO, highlighted th
 
 Here is what that Top 8 looked like:
 
-![](http://media.wizards.com/images/magic/daily/td/td204_chart1.jpg) 
+![](https://i.ormos.uk/79/23/7923d97542305c80dd2881b538a7f3c06e38bdc4c99394f8f1eac710e18ed501.jpg)
 
   
 
@@ -389,7 +389,7 @@ The much-decorated Adam Prosak went with the archetype he used to win an earlier
 
 From the top level, Adam's deck is "just" a White-Blue Delver list that is substituting Talrand, Sky Summoner in the Restoration Angel slot (although he still has Restoration Angel in the side). That is not a fair or 100% descriptive assessment, though. Adam's deck is the lowest land-count Delver we have seen, putting the twenty-land Mono-Blue Infect and nineteen-land GP-winner to shame at the low Low LOW rate of eighteen lands!
 
-![](http://media.wizards.com/images/magic/daily/td/td204_talrand.jpg) 
+![](https://i.ormos.uk/9c/bb/9cbb25f236194d4a8ac8c7a1c75e7d66f0ba9d839c106fc52f0b57c6d4f0c6e2.jpg)
 
 Talrand, Sky Summoner | Art by [Svetlin Velinov](https://web.archive.org/web/20120719000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22svetlin+velinov%22])
 
@@ -480,7 +480,7 @@ I made much mention of his low land count, but Prosak did run an extra Cavern of
 
 The Naya Humans deck is not so far off from the other Naya decks in the format (or this Top 8, for that matter). The focus is—as you can probably tell—on Humans versus other creature types, and as such, Kettle's deck gets serious mileage out of the full number of Cavern of Souls.
 
-![](http://media.wizards.com/images/magic/daily/td/td204_odric.jpg) 
+![](https://i.ormos.uk/52/73/5273d67e9b14b186c695d17c02abbc3a00413c62ac08b033b655a52a2f9cb78e.jpg)
 
 Odric, Master Tactician | Art by [Michael Komarck](https://web.archive.org/web/20120719000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22michael+komarck%22])
 
@@ -561,7 +561,7 @@ At this stage—one week in and talking about a rare card—it is unclear how ma
 
 Rancor might be overshadowed by the spice of Augur of Bolas or the Sky Summoner, or the sheer cross-archetype applicability of Thragtusk, but it is hard to imagine a more appropriate or high-impact home than the Mono-Green Aggro deck.
 
-![](http://media.wizards.com/images/magic/daily/td/td204_rancor.jpg) 
+![](https://i.ormos.uk/43/47/4347db146134c1b69c70bc4817d3f01536377a86c784e91469e097cde398284b.jpg)
 
 Rancor | Art by [Kev Walker](https://web.archive.org/web/20120719000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22kev+walker%22])
 
@@ -926,7 +926,7 @@ Interesting reversal here is Wurmcoil Engine over Inferno Titan at the six; Wurm
 
 Austin Fritz's deck touches on many of the elements we've seen in some of the other Top 8 decks. He doesn't have a major Birthing Pod theme with only one Birthing Pod, but he can still pull off many of the Thragtusk tricks when it does come up. Certainly his Restoration Angels get along just as well with Thragtusk.
 
-![](http://media.wizards.com/images/magic/daily/td/td204_ajani.jpg) 
+![](https://i.ormos.uk/8e/aa/8eaabf34284547f731b055e53956b6100148a9b56e59a4d8b4c2984dca2f96a9.jpg)
 
 Ajani, Caller of the Pride | Art by [D. Alexander Gregory](https://web.archive.org/web/20120719000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22d.+alexander+gregory%22])
 

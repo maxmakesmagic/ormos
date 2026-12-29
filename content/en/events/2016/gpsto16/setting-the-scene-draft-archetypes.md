@@ -60,7 +60,7 @@ Two-color decks were the norm with triple Shadows over Innistrad Booster draft a
 
 Allied colors are the “tribal” colors.
 
-![](http://media.wizards.com/2016/events/gpsto16/Quentin-Martin.jpg)
+![](https://i.ormos.uk/3b/96/3b96eda7bd77ef9ac2b9275fc343656354100ef1d96f0a83b9c66343164a3330.jpg)
 
 W/U – Spirits. Evasion creatures with flying backed up with bounce and removal to give them time to close out the match. This is a classic white-blue draft archetype. In Shadows over Innistrad the creatures are mostly Spirits and there are a few Spirits matter cards. Eldritch Moon added a few more, including some constructed-quality Spirits, but as these are rare they were not likely to come up often in draft.
 
@@ -107,5 +107,5 @@ He turned to fellow Hall of Famer Nicolai Herzog, “Any preferences for this dr
 
 And, well, you know how they say a picture is worth a thousand words…
 
-![](http://media.wizards.com/2016/events/gpsto16/Nicolai-Herzog.jpg)  
+![](https://i.ormos.uk/ea/e2/eae2be4e8fb9fd2928dbfb28927fe940dfb910c67672dd52aea097266ba45012.jpg)\
 *Herzog was in Stockholm this weekend, but it was for a music festival on Saturday.*

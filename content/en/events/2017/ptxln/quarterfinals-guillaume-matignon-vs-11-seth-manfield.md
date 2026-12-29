@@ -75,7 +75,7 @@ No. 11–ranked Seth Manfield was on the play and had just about an optimal star
 
 Manfield cast [Attune with Aether](https://web.archive.org/web/20171105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Attune+with+Aether), then [Longtusk Cub](https://web.archive.org/web/20171105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longtusk+Cub), then [Winding Constrictor](https://web.archive.org/web/20171105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winding+Constrictor). Bing. Bam. Boom. Matignon took 4 damage from the Cub, as with help of the Snake, one pump grew the Cat to 4/4. On the American's next turn, he swung with both creatures, and Matignon's [Harnessed Lightning](https://web.archive.org/web/20171105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harnessed+Lightning) was foiled by [Blossoming Defense](https://web.archive.org/web/20171105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blossoming+Defense). Matignon took 12 more damage (the Cub become a 6/6, and the Constrictor was pumped by the [Blossoming Defense](https://web.archive.org/web/20171105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blossoming+Defense)s). It was turn four and Matignon was at 4 life.
 
-![](http://media.wizards.com/2017/events/ptxln/PTIxalan-20171105-2753.jpg)  
+![](https://i.ormos.uk/bd/7a/bd7ae45a0c57c52c37686659e6b898df8d96cdc8709feb6a5da01bc5f599516b.jpg)\
 *Guillaume Matignon sought to cull Manfield's creatures with [Harnessed Lightning](https://web.archive.org/web/20171105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harnessed+Lightning).*
 
 Manfield followed with a [Walking Ballista](https://web.archive.org/web/20171105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Ballista), and the presentation concluded. Manfield had shown Matignon the virtues of this Sultai Energy deck like he was teaching a class.
@@ -92,7 +92,7 @@ The French player laid his seventh land—which was when his deck got dangerous.
 
 Manfield had built up a board with [Winding Constrictor](https://web.archive.org/web/20171105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winding+Constrictor), [Glint-Sleeve Siphoner](https://web.archive.org/web/20171105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint-Sleeve+Siphoner), and the recently recast [Longtusk Cub](https://web.archive.org/web/20171105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longtusk+Cub). He had the tools to race, he just had to decide how best to use them. He drew a card off Siphoner and attacked for 10 damage, after pumping his [Longtusk Cub](https://web.archive.org/web/20171105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longtusk+Cub) to a 6/6. A post-combat [Walking Ballista](https://web.archive.org/web/20171105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Ballista) threatened lethal the next turn. Manfield had decisively put the ball back in Matignon's court.
 
-![](http://media.wizards.com/2017/events/ptxln/PTIxalan-20171105-2848.jpg)  
+![](https://i.ormos.uk/c4/94/c4949e66eb0c01fc415d2f171e9f3c54012cf55e5ee210860aada8750678f66b.jpg)\
 *Seth Manfield needed to keep Matignon on the back foot.*
 
 Matignon returned serve quickly, passing back to Manfield with almost all his lands untapped. Matignon had tried for a [Harnessed Lightning](https://web.archive.org/web/20171105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harnessed+Lightning), but to no avail. With two [Settle the Wreckage](https://web.archive.org/web/20171105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Settle+the+Wreckage)s in his hand, his route to survival was clear. Though Manfield would likely play around the first one, he had to hope the second would catch him off guard. If the control player could stave off just enough to clear the board, the winning follow-up [Approach of the Second Sun](https://web.archive.org/web/20171105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Approach+of+the+Second+Sun) would be within reach.
@@ -117,7 +117,7 @@ After amassing a double-Gearhulk army, led by Baral, Matignon quickly made Manfi
 
 Between games, the combatants checked in on the other quarterfinals match-up—sizing up the potential competition if they made it to the next round.
 
-![](http://media.wizards.com/2017/events/ptxln/PTIxalan-20171105-2853.jpg)  
+![](https://i.ormos.uk/a8/95/a895ed01480bb51ee85afba18ed1ff805d5b8d65edf80a0a5ae57448eb6c5f5b.jpg)\
 *Seth Manfield (left) took an opportunity to check on the other quarterfinals match while Guillaume Matignon (right) maintained his focus.*
 
 This break, Matignon kept the book out of reach. "I have to be in the world for that," he said. "It's not the time."
@@ -132,7 +132,7 @@ On his next turn, Manfield attacked for a lethal amount, but left a creature bac
 
 Matignon dug and dug something fierce, but his deck was not built to weather this kind of sustained aggression. The Frenchman extended his hand, and Seth Manfield shook it with rigor.
 
-![](http://media.wizards.com/2017/events/ptxln/PTIxalan-20171105-2845.jpg)  
+![](https://i.ormos.uk/bb/cc/bbcca203efc166abc6edb4c9d9844713c49a0fc1dba4cb7ddf1db6ca75c70c59.jpg)\
 *Guillaume Matignon (right) graciously extended his hand to congratulate Seth Manfield (left).*
 
 **No. 11–ranked Seth Manfield defeated Guillaume Matignon 3-1 and moved on to the semifinals!**

@@ -71,7 +71,7 @@ t was a very close match between two expert control players, but Eric Froehlich 
 
 A certain Hall of Fame candidate for this coming class, Eric Froehlich has been really making his presence felt in this last year, making four Grand Prix Top 8s and the Top 8 of Pro Tour *Gatecrash* this past February. A top-tier player, Froehlich was pleased to run his Esper Control deck into a field filled with control decks, eager for the opportunity to simply play better than opponents in a sea of intricate matchups. His opponent was no easy meat, however. Zvi Mowshowitz is a Hall-of-Famer known for his incredible deckbuilding prowess and his highly analytical play. The [Bant](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bant) Control deck he and a good number of the other members of Team StarCityGames are playing is the perfect foil for the Esper piloted by Froelich and many members of the rival ChannelFireball.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r8_froehlich_zvi.jpg)  
+![](https://i.ormos.uk/85/81/8581e8f5526c45daf01e212a55488262deaaeea3a5881f942adf9b8e4fa438cf.jpg)\
 *Eric Froehlich and Zvi Mowshowitz were used to settling in for long games and epic card drawing countermagic battles at this point.* 
 
  
@@ -80,7 +80,7 @@ As seems to be the tale of the tape for control mirrors, mana was the most impor
 
 "It took most of my mana to keep racing," Mowshowitz explained. "My hand had a pair of Sphnix's [Revelation](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revelation)s and two [Syncopate](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate)s, which are the worst cards for me to have when I'm locked down like that."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r8_zvi.jpg)  
+![](https://i.ormos.uk/a8/98/a898bd39320a43872ea4951aee18ee318f3a7ae832441f88f93974917f132608.jpg)\
 *Zvi pushes through in a tense control match, holding on until the last possible moment to swing.* 
 
  
@@ -93,7 +93,7 @@ The second game came down to another razor-thin margin.
 
 Down a game, thus deciding to play first, Froehlich began building his mana. He actually stumbled on turn four, not being able to play the Jace he was holding, but a complementary stumble from Mowshowitz allowed Froehlich the turn he needed to draw the land he needed. Noticing Froehlich's mana troubles, Mowshowitz split the land away from two spells. Froehlich went for the two spells, possibly regretting the decision when Mowshowitz used a Jace of his own to reset the board. This seemingly minor advantage meant all the difference in the game as Froehlich went on to land another Jace soon after, making him the only player to actually get use out of his Jaces all game. A few turns later, [Ætherling](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling) came to finish things off.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r8_froehlich.jpg)  
+![](https://i.ormos.uk/01/89/018961a158d12d3318e8ec3c97768ce1ea06db7044e7a56ba668b7fe5f4421b9.jpg)\
 *Jace and [Ætherling](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling). Two of the key cards in these control matches, and the player who's able to resolve both of them is likely to win.* 
 
  

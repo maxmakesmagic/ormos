@@ -77,10 +77,10 @@ Since they went into the [Card Image Gallery](https://web.archive.org/web/201404
 
 And here is their great art at a more appreciable size:
 
-![](http://media.wizards.com/images/magic/daily/arcana/jdhd7fvf_arc74_e.jpg)
+![](https://i.ormos.uk/97/c8/97c858f550231d229e75c5cc58f959d41822a3411b52ad6434eec17cc9000446.jpg)
 
 Temple of Epiphany | Art by [Noah Bradley](https://web.archive.org/web/20140417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Noah+Bradley%22%5D)
 
-![](http://media.wizards.com/images/magic/daily/arcana/jdhd7fvf_arc74_m.jpg)
+![](https://i.ormos.uk/08/b1/08b1391bad7681a2c6638eb7a81ca2d49e77ed36bd16010a29bf5a138ccdf40e.jpg)
 
 Temple of Malady | Art by [James Paick](https://web.archive.org/web/20140417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22James+Paick%22%5D)

@@ -92,7 +92,7 @@ Well, *three* for me in 2012. (Insert frown emoticon here.)
 
 While I have no reservations about telling you to go check in at [Steve Sadin's article](/en/articles/limitedinformation/2012/07-04-magic-2013-sealed-deck-fundamentals) for that Prerelease punch—I know personally he's quite the awesome guy—we do have a problem of handling ours today. So let's go deep. And legendary. And ninety-nine cards tall.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf203_odric.jpg)
+![](https://i.ormos.uk/25/e6/25e6a344f59a9bafc866c648de63c828d588a80c8eb8a1095fb2920584a1492e.jpg)
 
 [Odric, Master Tactician](https://web.archive.org/web/20120710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Odric%2C+Master+Tactician) | Art by [Michael Komarck](https://web.archive.org/web/20120710000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Michael%20Komarck%22%5D)
 
@@ -266,7 +266,7 @@ The Consuming Darkness
 
 Odric isn't the only new hero interested in attacking. The champion of black in ***Magic** 2013* is [Nefarox, Overlord of Grixis](https://web.archive.org/web/20120710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nefarox%2C+Overlord+of+Grixis). Grixis, for the unfamiliar, is the formerly separated shard of the plane of Alara where there was no white or green mana. Death, decay, and doom were the only absolutes.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf203_nefarox.jpg)
+![](https://i.ormos.uk/27/71/277119d31bdd5f64808e0655ab2612e7a352710c7932bf786f63e338a665560e.jpg)
 
 [Nefarox, Overlord of Grixis](https://web.archive.org/web/20120710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nefarox%2C+Overlord+of+Grixis) | Art by [Aleksi Briclot](https://web.archive.org/web/20120710000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Aleksi%20Briclot%22%5D)
 
@@ -420,7 +420,7 @@ Greener Pastures
 
 The final legendary leader we'll look at is [Yeva, Nature's Herald](https://web.archive.org/web/20120710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yeva%2C+Nature%27s+Herald).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf203_yeva.jpg)
+![](https://i.ormos.uk/e9/51/e951c29509bb61f0551e78250d782a46ae18d35128cff14060b5b5be020e6046.jpg)
 
 [Yeva, Nature's Herald](https://web.archive.org/web/20120710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yeva%2C+Nature%27s+Herald) | Art by [Eric Deschamps](https://web.archive.org/web/20120710000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Eric%20Deschamps%22%5D)
 

@@ -56,22 +56,22 @@ render_recovery: []
 
 We found a couple of well-known players and asked them to describe the impact of *Fate Reforged* on the Standard format. Here's what they had to say... 
 
-![](http://media.wizards.com/2015/events/gpsev15/qq-juza.jpg)  
+![](https://i.ormos.uk/10/27/1027d6adf534e327b67b4ba8a002384767a16ad3435200e2ae65dc4425a1fbe0.jpg)\
 **Martin Jůza:** There's a bunch of cool new cards. I really like where Standard is at right now. You can basically come up with a new deck every week. You can brew, you can innovate on sideboard cards, metagame... It's awesome! 
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsev15/qq-anteri.jpg)  
+![](https://i.ormos.uk/f5/8e/f58ecf5eaa46eef5004fed44131dbccd86c70fddfeeecac6197707a2c93e199d.jpg)\
 **Fabrizio Anteri:** I think it's more midrange-dominated now. 
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsev15/qq-lemoine.jpg)  
+![](https://i.ormos.uk/24/60/246081b113e0b7c18d4444db4a607e15a2c701350ff3fbdaf87140a8b1230e35.jpg)\
 **Vincent Lemoine:** *Fate Reforged* gave us some really good cards. But they're more like good additions for existing archetypes than sparking any new ones. Except for the revival of Blue/Black Control maybe. 
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsev15/qq-hatto.jpg)  
+![](https://i.ormos.uk/9b/77/9b77b0527786dc880da8a558e6231a29dab51f18441cb46b1ba009862f238289.jpg)\
 **Steve Hatto:** It's easier now for aggressive decks to fill holes in their mana curve, so we get to see a lot more two-color decks. 
 
 * * *

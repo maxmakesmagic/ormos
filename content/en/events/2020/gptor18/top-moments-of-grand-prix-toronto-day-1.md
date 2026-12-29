@@ -76,7 +76,7 @@ Dan Ward isn’t afraid to go against the grain. While there are certainly more 
 
 And it didn’t come easy. He started his tournament off with a trio of tough matchups for the deck of 1/1s – Eldrazi Tron, Ad Nauseum and 8-Rack. For a deck looking to load up one small creature with enchantments like [Rancor](https://web.archive.org/web/20180211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor) and [Daybreak Coronet](https://web.archive.org/web/20180211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daybreak+Coronet), the decks that could rip apart Ward’s hand or sweep his board with [Ugin, the Spirit Dragon](https://web.archive.org/web/20180211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon) were not what he was looking to compete against.
 
-![](http://media.wizards.com/2018/events/gptor18/gp_tor18d1_ward.jpg)
+![](https://i.ormos.uk/88/4b/884bfe3aad2e60329fdc89054d74355dafbe10776c5c26984c1dc15e437ca5ec.jpg)
 
 And yet he made the most of it. Sporting main deck [Leyline of Sanctity](https://web.archive.org/web/20180211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Sanctity), Ward made the correct call that Bogles was a good choice for the weekend, and after struggling through the tough matchups early cruised through the tournament in the latter half of the day. It sets him up perfectly for a strong Sunday run with a possible Top 8 at the end of the road.
 
@@ -86,7 +86,7 @@ Ten players finished Day 1 undefeated – with 10 different decks.
 
 That’s an incredible amount of diversity, and yet it only cracked the surface. Just below the top tables were decks far outside the norm. If there is such a thing as a top tier in Modern, it is a wide net, and all forms of decks were represented at the top tables. From combo decks like Esper Goryo’s [Vengeance](https://web.archive.org/web/20180211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengeance) to hardcore control decks like [Emeria, the Sky Ruin](https://web.archive.org/web/20180211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emeria%2C+the+Sky+Ruin) control to wacky decks like the 63-card Taking Turns brew, all of Modern was represented.
 
-![](http://media.wizards.com/2018/events/gptor18/gp_tor18_turn.jpg)
+![](https://i.ormos.uk/bd/05/bd0588f49cc9fd6783d98883dace7f875a17813e80a1d721a661ae2f7e5ca246.jpg)
 
 And nothing demonstrated that better than the decks from the undefeated players.
 
@@ -111,4 +111,4 @@ Perhaps most impressive? Only two of those 10 archetypes are decks that made the
 
 And with that, we head into Day 2 of Grand Prix Toronto. It’s been a wild ride so far, and things will only get better from here.
 
-![](http://media.wizards.com/2018/events/gptor18/gp_tor18_d1winner.jpg)
+![](https://i.ormos.uk/fe/b7/feb7735308d46cd47b3a2267312416f5f5733c0147ae1ce352d933564bb20f90.jpg)

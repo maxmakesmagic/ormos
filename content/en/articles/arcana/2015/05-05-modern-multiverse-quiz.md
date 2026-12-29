@@ -90,7 +90,7 @@ Now, on to the quiz!
 7.  **Del 11/19:** Awkward that the best play with Auras and Equipment is to split them from the permanents they're attached to, but I don't see an easy fix to that.
 
   
-![](http://media.wizards.com/2015/images/daily/en_u5iQ9o9neJ.png)
+![](https://i.ormos.uk/e3/10/e310cb81bd7ca5700045c9b7580697d6b954eddbb4012ff151eaa44a1cd05f3f.png)
 
 [Noble Hierarch](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch) | Art by [Mark Zug](https://web.archive.org/web/20150505000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mark%20Zug%22%5d)
 

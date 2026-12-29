@@ -69,7 +69,7 @@ That's how it is for Burkhart and Grixis Control, the deck he's piloted in vario
 
 “Know your deck inside and out, and know your matchups,” he explained. “Both my Modern Top 8s have come with Grixis. There's not very many thinking turns, it's a lot of autopilot for me at this point.”
 
-![](http://media.wizards.com/2016/events/gpdfw16/GP_DFW16_Burkhart1.jpg)  
+![](https://i.ormos.uk/f0/c7/f0c7b7a0a4c237e22757194bcd8fa677c21c95748d838e7c84ea57c346552b49.jpg)\
 *Corey Burkhart is in search of his third Grand Prix Top 8 in the last 12 months with Grixis Control.*
 
 Looking at Grixis Control, there are two distinct builds of the deck that Burkhart advocates for, each defined by its inclusion — or lack of — [Jace, Vryn's Prodigy](https://web.archive.org/web/20161106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy).
@@ -82,7 +82,7 @@ Once that decision is made, the rest of the pieces fall into place. A light coun
 
 “A big thing people miss is that I see them flashing in [Snapcaster Mage](https://web.archive.org/web/20161106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) on [Kolaghan's Command](https://web.archive.org/web/20161106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kolaghan%27s+Command) and using it immediately,” he explained. “Instead, you can just wait to use the spell and have more options. You can block with Snapcaster and then return it and finish off their creature, or you can use the other options. Another is [Snapcaster Mage](https://web.archive.org/web/20161106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) with [Cryptic Command](https://web.archive.org/web/20161106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command). You can use it to mess with their discard spell. If they cast it you can counter it and draw, or if they don't you can just use it to bounce the Snapcaster and draw a card at the end of the turn.”
 
-![](http://media.wizards.com/2016/events/gpdfw16/GP_DFW16_Burkhart2.jpg)  
+![](https://i.ormos.uk/d4/dc/d4dc383752e867617f5b1702063fcd7846d37b5202870eb54d65ea20926303d8.jpg)\
 *Burkhart is all smiles after a 12-0 start in Dallas.*
 
 As for the two biggest “bogeyman” decks in the room, Infect and [Dredge](https://web.archive.org/web/20161106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dredge), Burkhart likes his odds.
@@ -91,7 +91,7 @@ As for the two biggest “bogeyman” decks in the room, Infect and [Dredge](htt
 
 Burkhart is well-positioned to make an appearance in the Top 8 here in Texas. And he's doing it his own way.
 
-![](http://media.wizards.com/2016/events/gpdfw16/u_Burkhart.jpg)
+![](https://i.ormos.uk/95/eb/95ebe9c79c832f019429c2db110ca6c6129047088b55bf3ec7cb7b3e965ec97b.jpg)
 
 <section class="archive-deck" data-deck id="corey_burkharts_grixis_control">
 <h2>Corey Burkhart’s Grixis Control</h2>

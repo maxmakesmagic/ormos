@@ -68,7 +68,7 @@ Today we'll be looking at Time of Ice.
 
 There is a ton packed into the art on this one, so let's look at what's going on—right after looking at that art in a larger size.
 
-![Time of Ice](https://media.wizards.com/2018/images/daily/c4rd4r7_EwISfj8hZP.jpg)
+![Time of Ice](https://i.ormos.uk/2f/7d/2f7d30a99dd75f4ef4b348b1aa6021dc5f4c7348d4c9fa67967a6711c5371c20.jpg)
 
 Time of Ice | Art by [Franz Vohwinkel](https://web.archive.org/web/20180328000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Franz+Vohwinkel%22%5d)
 

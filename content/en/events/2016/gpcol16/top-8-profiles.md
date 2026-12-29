@@ -90,7 +90,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpcol16/t8_clay2.jpg)Clay Spicklemire
+### ![](https://i.ormos.uk/aa/3d/aa3d59f97074130cb7c8d74687253f1f82a0553ef46fbef29901cd4163fbc4ca.jpg)Clay Spicklemire
 
 **Hometown:** Indianapolis, IN
 
@@ -141,7 +141,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpcol16/t8_aaron.jpg)Aaron Kasprzak
+### ![](https://i.ormos.uk/e2/bb/e2bb680b1c2710a4d7730aebd25ccf73207c4f4d4dd343ad413fe0894cf99dc4.jpg)Aaron Kasprzak
 
 **Hometown:** Toronto, ON
 

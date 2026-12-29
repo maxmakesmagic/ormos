@@ -72,11 +72,11 @@ All players who participate in a Regional Pro Tour Qualifier this round will rec
 
 ![](http://media.wizards.com/2016/images/daily/GtTlCCwxhq.png)
 
-![](http://media.wizards.com/2017/images/daily/t15qWZE2Lu.png)
+![](https://i.ormos.uk/d1/00/d10069f1b799056a48686a646458978f8a8adcead349b4a653139af7d6b632d3.png)
 
 The Top 16 players at each RPTQ also receive an event-exclusive playmat.
 
-![](http://media.wizards.com/2017/images/daily/NycIVS3qw3.png)
+![](https://i.ormos.uk/df/f3/dff3404bc998ea1fff3de5c51c8ba2d982d72069b9b6fea6a1088963686c3470.png)
 
 The Top 4 players from each in-person RPTQ will receive invitations and airfare to compete in Pro Tour *Amonkhet*, hosted in Nashville, Tennessee, May 12–14.
 

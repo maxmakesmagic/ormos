@@ -88,7 +88,7 @@ We have two Premier Play events coming up that will get you into competitive *Ma
 
 ## Arena Open*: The Lord of the Rings: Tales of Middle-earth* Limited, July 1–2
 
-[![Arena Open, July 1–2, promotional graphic showing Aradune, thoughtful with eyes downcast, and his sword resting on his right shoulder](https://media.wizards.com/2023/images/daily/zatiqoz03rlz.jpg)](/en/articles/mtg-arena/2023/06-19-arena-open-the-lord-or-the-rings-tales-of-middle-earth-limited-july-12) 
+[![Arena Open, July 1–2, promotional graphic showing Aradune, thoughtful with eyes downcast, and his sword resting on his right shoulder](https://i.ormos.uk/98/09/98096103c5ed299cee5a997dd5932c935d114289dfcbf84677c106f621a26832.jpg)](/en/articles/mtg-arena/2023/06-19-arena-open-the-lord-or-the-rings-tales-of-middle-earth-limited-july-12)
 
 Two days of exciting competitive play await you in the [next Arena Open, July 1–2](/en/articles/mtg-arena/2023/06-19-arena-open-the-lord-or-the-rings-tales-of-middle-earth-limited-july-12).
 
@@ -97,11 +97,11 @@ Two days of exciting competitive play await you in the [next Arena Open, July 1�
 
 All players who enter the Arena Open will receive the Dragon Hoard sleeve:
 
-![Dragon Hoard sleeve](https://media.wizards.com/2023/images/daily/sleeve_dragon_hoard.png) 
+![Dragon Hoard sleeve](https://i.ormos.uk/9d/c3/9dc3760c67aa41be0863ee85f3d1181b02fb050ccb034bbb12adce5e0523ed55.png)
 
 ## Best-of-One Qualifier Play-In, July 8
 
-[![Qualifier Play-In, July 8. A white cloaked king wearing a crown kneels facing away with text, Now Come the Days of the King](https://media.wizards.com/2023/images/daily/hudl9tekospa.jpg)](https://www.magic.gg/events/qualifier-play-in) 
+[![Qualifier Play-In, July 8. A white cloaked king wearing a crown kneels facing away with text, Now Come the Days of the King](https://i.ormos.uk/7e/99/7e9936b6a3d4d049da72a8f6ce6e567f845083d5c604abcf3d5d395a6c96578d.jpg)](https://www.magic.gg/events/qualifier-play-in)
 
 The Friday following the Arena Open will feature [the first of July's Qualifier Play-In tournaments](https://www.magic.gg/events/qualifier-play-in). This Best-of-One event can earn you an invitation to the July Qualifier Weekend, July 15–16, that is the gateway to Arena Championship 4 later this year!
 
@@ -111,7 +111,7 @@ The Friday following the Arena Open will feature [the first of July's Qualifier 
 
 ## Quick Draft: *The Lord of the Rings: Tales of Middle-earth*
 
-![Quick Draft: The Lord of the Rings: Tales of Middle-earth happening now. Image of Shortcut to Mushrooms card art with Hobbits eating mushrooms. Text: Short Cuts Don't Always Make Long Delays](https://media.wizards.com/2023/images/daily/11ki2hirigaq.jpg) 
+![Quick Draft: The Lord of the Rings: Tales of Middle-earth happening now. Image of Shortcut to Mushrooms card art with Hobbits eating mushrooms. Text: Short Cuts Don't Always Make Long Delays](https://i.ormos.uk/6f/db/6fdb9f246bc18193def4a9a3202a67b24ff2bcca653d15ff672d10051d1dca98.jpg)
 
 Right now, you can play *The Lord of the Rings: Tales of Middle-earth* Quick Draft. Take your time drafting against bots, and then enjoy single matches against other players with your carefully considered 40-card deck. Earn prizes and keep the cards you draft! Read more in the [Quick Draft Guide](https://web.archive.org/web/20230630000000/https://magic.wizards.com/en/mtgarena/draft) and check [the schedule below](#schedule) for even more events.
 
@@ -127,7 +127,7 @@ Play, win *Core Set 2021* showcase basic lands, and change decks as much as you 
 
 ## July 7–9 Celebrate *Magic* at Your Local WPN Store 
 
-![People enjoying playing Magic in person at their local game store](https://media.wizards.com/2023/images/daily/hophich0sigl.jpg) 
+![People enjoying playing Magic in person at their local game store](https://i.ormos.uk/80/30/80304efc408871a0314a07db7a218434cadc42c3f5d49a3694dfc8340454ab10.jpg)
 
 Join us for the *Magic* Celebration Event at [your local WPN game store](https://web.archive.org/web/20230630000000/https://locator.wizards.com/) July 7–9! It takes just three easy steps: 
 
@@ -149,7 +149,7 @@ July is hot in *MTG Arena*! Two new anthologies arrive on July 18, introducing a
 
 ## Historic Anthology 7
 
-[![Historic Anthology 7, coming to MTG Arena July 18](https://media.wizards.com/2023/images/daily/switrlvevut2.jpg)](/en/articles/card-image-gallery/2023/06-30-historic-anthology-7-comes-to-mtg-arena) 
+[![Historic Anthology 7, coming to MTG Arena July 18](https://i.ormos.uk/ef/50/ef50dc04e6b6a8dc02375f59dc17a07cb69e635287dd41ca91c4347470eeece3.jpg)](/en/articles/card-image-gallery/2023/06-30-historic-anthology-7-comes-to-mtg-arena)
 
 [Historic gets an injection of 25 cards](/en/articles/card-image-gallery/2023/06-30-historic-anthology-7-comes-to-mtg-arena) to deepen the format even further. These are exciting cards from across *Magic*'s history that are coming to *MTG Arena* for the first time. Here are a few to whet your appetite!
 
@@ -157,7 +157,7 @@ July is hot in *MTG Arena*! Two new anthologies arrive on July 18, introducing a
 
 ## Explorer Anthology 3
 
-[![Explorer Anthology 3, coming to MTG Arena July 18](https://media.wizards.com/2023/images/daily/klc91tro1ren.jpg)](/en/articles/card-image-gallery/2023/06-30-explorer-anthology-3-arrives-on-mtg-arena) 
+[![Explorer Anthology 3, coming to MTG Arena July 18](https://i.ormos.uk/0d/a0/0da078484038028ad34d6718812b8e1334f4b1e6755703013601d1179b3e28ff.jpg)](/en/articles/card-image-gallery/2023/06-30-explorer-anthology-3-arrives-on-mtg-arena)
 
 Also on July 18, [the Explorer format gets 25 new-to-digital cards](/en/articles/card-image-gallery/2023/06-30-explorer-anthology-3-arrives-on-mtg-arena) that expand this exciting and growing format. It's not just Explorer that'll benefit from these additions—these cards will be legal in all Historic formats!
 
@@ -239,11 +239,11 @@ The June 2023 Ranked Season begins June 30 at 12:05 p.m. PT and ends on July 31 
 *   Diamond Reward: 4 *The Lord of the Rings: Tales of Middle-earth* packs + 1,000 gold + Shadow Summoning card style + Press the Enemy card style
 *   Mythic Reward: 5 *The Lord of the Rings: Tales of Middle-earth* packs + 1,000 gold + Shadow Summoning card style + Press the Enemy card style
 
-![Shadow Summoning card style card style](https://media.wizards.com/2023/images/daily/cardstyle_84918_ShadowSummoning.png) 
+![Shadow Summoning card style card style](https://i.ormos.uk/97/4a/974a4378a628be8112117857a82e9552adee80d1b7bc54ae81e4b598d04d1fec.png)
 
  
 
-![Press the Enemy card style](https://media.wizards.com/2023/images/daily/cardstyle_84757_PressTheEnemy.png) 
+![Press the Enemy card style](https://i.ormos.uk/78/e5/78e5671a6fc8ec1ebb7b7bbbddae524a707ee9bf7964829ccab98d85efd0feea.png)
 
 * * *
 

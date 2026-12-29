@@ -67,7 +67,7 @@ Jensen's list had several innovations, such as [Commit // Memory](https://web.ar
 
 Dominguez's Ramunap Red deck was standard, with eight one-drops and twelve burn spells. Dominguez felt that the deck was the best match for his skill set, as he felt more comfortable with aggro than with midrange or control. Teammate Christian Calcano called Dominguez "a red mage, all the way." Today, Dominguez certainly is a red mage all the way, as he's piloted Ramunap Red all the way into the finals of the World Championship.
 
-![](https://media.wizards.com/2017/events/2017WC/f_domginuez_jensen.jpg)  
+![](https://i.ormos.uk/e4/dd/e4ddb5fd580f52364b5d9c0852cca2cf931018204f4d6fe1a2fd3f25ef6a071e.jpg)\
 *Javier Dominguez. William Jensen. Two players. One trophy. Who would make it through to take it home?*
 
 Jensen had five games to avenge his loss from yesterday. Dominguez had five games to repeat his victory. The players shook hands and wished one another good luck.
@@ -82,7 +82,7 @@ Dominguez had hope, however, as he finally started hitting lands and was able to
 
 Dominguez still had three cards in hand when he cast Hazoret, meaning the *Amonkhet* God couldn't stride into battle quite yet. But on his next turn, Dominguez cast a [Chandra, Torch of Defiance](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Torch+of+Defiance), and used her second plus one ability to generate two red mana and cast an [Ahn-Crop Crasher](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ahn-Crop+Crasher).
 
-![](https://media.wizards.com/2017/events/2017WC/f_dominguez.jpg)  
+![](https://i.ormos.uk/1b/67/1b6724a5fa6095de62e01af6e559fb122dbcd9f2a84dffdaf677db2327ddbc3d.jpg)\
 *Dominguez, comfortable with his deck, kept the pressure on.*
 
 Jensen had a [Harnessed Lightning](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harnessed+Lightning) for the [Ahn-Crop Crasher](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ahn-Crop+Crasher), which meant no good attacks for Dominguez, except with Hazoret. The God wouldn't get through, but it would force Jensen to start using his energy to make Thopters to block with. Over the next few turns, Hazoret continued to attack, and [Whirler Virtuoso](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Virtuoso) continued to make Thopters to throw in her way.
@@ -101,7 +101,7 @@ Game 3 was the first of the post-sideboard games, which gave Jensen access to ca
 
 The early turns of the game were a flurry of creatures and removal spells, at the end of which Dominguez had a [Rampaging Ferocidon](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampaging+Ferocidon), a Kari Zev, and an [Earthshaker Khenra](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthshaker+Khenra), while Jensen had a [Rogue Refiner](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rogue+Refiner), a [Servant of the Conduit](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Servant+of+the+Conduit), and a [Longtusk Cub](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longtusk+Cub). That Cub began to grow, fed by a steady supply of energy, and outsize Dominguez's team. A Chandra gave Dominguez some hope for constructing a win out of his dwindling resources, and on turn six, Dominguez attempted to cast a [Glorybringer](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorybringer) that had the potential to turn the game around. But Jensen had an [Essence Scatter](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter) for it, and Jensen's board continued to dwarf Dominguez's.
 
-![](https://media.wizards.com/2017/events/2017WC/f_jensen.jpg)  
+![](https://i.ormos.uk/9f/e6/9fe6aee5cb5a5cd55d01a4cbeed04478970fa1a5ef01291fb32f63ccf4136495.jpg)\
 *Jensen found himself in multiple situations where one wrong step would spell a loss.*
 
 The Chandra did become a buffer for Dominguez's life total, as Jensen had to split up his attackers to keep Dominguez from using the planes walker's ultimate. When Dominguez added a Hazoret, a Kari Zev, and a [Bomat Courier](https://web.archive.org/web/20171008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomat+Courier) to his board over the span of two turns, it looked like he would have the chance to make a final big attack before dying to Jensen's relentless Thopters.
@@ -120,5 +120,5 @@ Dominguez drew what would be his final card, whether he won the game or Jensen d
 
 He couldn't quite get there. Dominguez extended his hand.
 
-![](https://media.wizards.com/2017/events/2017WC/jensen_winner.jpg)  
+![](https://i.ormos.uk/d4/16/d416f7e3b86ec303c57a7370f93ffaae2d3c0336db677527772e1314c1a961d1.jpg)\
 *Congratulations to William Jensen, the 2017 Magic: The Gathering World Champion!*

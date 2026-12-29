@@ -72,7 +72,7 @@ render_recovery: []
 
 ## Watch Pro Tour *Murders at Karlov Manor* This Weekend!
 
-[![Pro Tour Murders at Karlov Manor broadcast schedule, 2/23 Day 1: MKM Draft & Pioneer; 2/24 Day 2: MKM Draft & Pioneer; 2/25 Day 3: Pioneer Top 8 single elimination](https://media.wizards.com/2024/images/daily/PTMKM_1080x1080_Schedule.jpg)](https://magic.gg/news/pro-tour-murders-at-karlov-manor-viewers-guide) 
+[![Pro Tour Murders at Karlov Manor broadcast schedule, 2/23 Day 1: MKM Draft & Pioneer; 2/24 Day 2: MKM Draft & Pioneer; 2/25 Day 3: Pioneer Top 8 single elimination](https://i.ormos.uk/b5/53/b553e1c9d96dfd1522ce64973696e539be9aa20e7d5d6b68ec6070857e9c15c2.jpg)](https://magic.gg/news/pro-tour-murders-at-karlov-manor-viewers-guide)
 
 The first Pro Tour of 2024 is happening this weekend during MagicCon: Chicago, February 23–25! The [Pro Tour *Murders at Karlov Manor*](https://magic.gg/events/pro-tour-murders-at-karlov-manor) competition will be streamed live at [twitch.tv/magic](https://www.twitch.tv/magic), and there'll be plenty of social coverage from players, fans, and content creators using the hashtag **#PTKarlov**.
 
@@ -84,7 +84,7 @@ Check out the [Pro Tour *Murders at Karlov Manor* Viewers Guide](https://magic.g
 
 ## Arena Open: *Murders at Karlov Manor* March 2–3
 
-[![](https://media.wizards.com/2024/images/daily/hero_lamplight_phoenix_ryan_pancoast_2.jpg)](/en/articles/mtg-arena/2024/02-19-arena-open-murders-at-karlov-manor-march-23)
+[![](https://i.ormos.uk/6a/bb/6abbb5c25a4bdd3965fb829fa156edf6032870848c488359a86f45cbbf79c6b8.jpg)](/en/articles/mtg-arena/2024/02-19-arena-open-murders-at-karlov-manor-march-23)
 
 Lamplight Phoenix | Art by: [Ryan Pancoast](https://web.archive.org/web/20240219000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Ryan+Pancoast%22%5d) 
 
@@ -94,7 +94,7 @@ The Arena Open is also where you can earn an invitation to the April Qualifier W
 
 And everyone who enters receives the Warleaders Call sleeve featuring art by Aldo Dominguez!
 
-![Warleader's Call sleeve, art by Aldo Dominguez](https://media.wizards.com/2024/images/daily/sleeve_mkm_warleaders_call_aldo_dominguez.png) 
+![Warleader's Call sleeve, art by Aldo Dominguez](https://i.ormos.uk/ab/f1/abf1205324798039fcd14f9ab1aff644a53de62d4135841c7592b0b456fa0005.png)
 
 * * *
 
@@ -120,7 +120,7 @@ This addition is completely optional, and decklist files without it will continu
 
 ## Get Daily *MTG Arena* Updates
 
-![Liliana's left eye close up with the text, Follow MTG Arena on Instagram and Facebook](https://media.wizards.com/2024/images/daily/follow_wizards_social.jpg)
+![Liliana's left eye close up with the text, Follow MTG Arena on Instagram and Facebook](https://i.ormos.uk/94/21/94213bb7b2fcda35801f0f6bff111df8ff94f302a0e5bb749b78ebbaee45913d.jpg)
 
 Want to keep up with all things *MTG Arena*? Follow us on our official [Instagram](https://www.instagram.com/mtgarena/), [Facebook](https://www.facebook.com/MTGArena/), and [other social accounts](#social) to join in on the community's dreams and memes!
 
@@ -215,9 +215,9 @@ The February 2024 Ranked Season begins January 31 at 12:05 p.m. PT and ends Febr
 *   Diamond Reward: 4 *Murders at Karlov Manor* packs + 1,000 gold + Lightning Helix card style + Steamcore Scholar card style
 *   Mythic Reward: 5 *Murders at Karlov Manor* packs + 1,000 gold + Lightning Helix card style + Steamcore Scholar card style
 
-![Lightning Helix card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_lightning_helix.png) 
+![Lightning Helix card style](https://i.ormos.uk/6f/ef/6fefc9bd8fa2ed205b767b76b449756fc90a4938fc1bd1a99b91357915c10ec4.png)
 
-![Steamcore Scholar card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_steamcore_scholar.png) 
+![Steamcore Scholar card style](https://i.ormos.uk/ba/c1/bac1a706daf747ebd72c469fa2f19b7a8494993e81997d67c40e9d6998fe1de5.png)
 
 * * *
 

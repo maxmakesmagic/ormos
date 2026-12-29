@@ -135,7 +135,7 @@ We set a number of goals to solve some of these problems in the Beta, including:
 
  
 
-[![](http://media.wizards.com/images/magic/daily/features/feat226d_wireframe_collection_small.jpg)](https://i.ormos.uk/ce/16/ce16878d63ecef418d8e5237ba16d1750935205bf39420e1c10ba013316a2c2c.jpg)
+[![](https://i.ormos.uk/a1/70/a170dc71bbb33be72b7c12ced384dd009a4703fdbfb0d6373afdcc75d27e31e0.jpg)](https://i.ormos.uk/ce/16/ce16878d63ecef418d8e5237ba16d1750935205bf39420e1c10ba013316a2c2c.jpg)
 
 *Click to expand*
 

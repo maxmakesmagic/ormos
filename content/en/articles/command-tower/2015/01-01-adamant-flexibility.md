@@ -78,7 +78,7 @@ A concept I love in Commander is scaling. Many cards are simply what they say th
 
 Being a lonely Bear just isn't that exciting when there're three or more opponents to strike down.
 
-![](http://media.wizards.com/2014/images/daily/cardart_runeclawbear.jpg)
+![](https://i.ormos.uk/f5/9b/f59bd95f6658199bb04ad5f96f68ef328bca2cfc0640f6432f5c617521a4ab0f.jpg)
 
 [Runeclaw Bear](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runeclaw+Bear) | Art by [Jesper Ejsing](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jesper+Ejsing%22%5d)
 
@@ -277,7 +277,7 @@ Small synergies like that go a long way in turning forgotten cards into fresh me
 
 One of the features of including more than one legendary creature in a Commander deck that's eligible to be its commander is the scaling that choice provides itself. [Ghave, Guru of Spores](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghave%2C+Guru+of+Spores) may be the "stronger" commander in most circumstances, but against a newer player learning the ropes or a newer deck just getting itself sorted out in testing, it's worthwhile to try swapping Daghatar the Adamant into the lead role.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/ijehbsbdeh_cardart.jpg)
+![](https://i.ormos.uk/3e/fb/3efb0a5ea873a738058ba3830500af020c6c5c1ca8bf612ed18f08a91f0f9df2.jpg)
 
 Daghatar the Adamant | Art by [Zack Stella](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Zack%20Stella%22%5d)
 

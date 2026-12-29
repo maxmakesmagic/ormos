@@ -91,7 +91,7 @@ The match started slowly, just like Hayne liked it. He casually [Syncopate](http
 
 But things picked up considerably when a [Nightveil Specter](https://web.archive.org/web/20140324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter) was able to break through and pluck a [Jace, Architect of Thought](https://web.archive.org/web/20140324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought) from the top of Hayne's library. Hayne dispatched it with a [Mutavault](https://web.archive.org/web/20140324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) the following turn, but quite a bit of damage was already done. Despite the slow start and Hayne's removal, Pyka still had a hand full of gas and plenty of land to play them out.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpcin14/Rd%2012%20Hayne.JPG)  
+![](https://i.ormos.uk/dc/49/dc49e3e4015f025bf37d132e48333052bdb78b2223f739fb9a62c8c9855d83f1.jpg)\
 *Alexander Hayne might be on an insane streak, but in game one he was revealed as human and, apparently, actually beatable.*
 
  
@@ -108,7 +108,7 @@ Hayne could only smirk as the Sphere removed his Planeswalker, and a second Sphe
 
 Once again, Pyka was careful in the second game not to expose too many threats at once to Hayne's removal. [Frostburn Weird](https://web.archive.org/web/20140324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostburn+Weird) got in for a shot of four damage before giving way to [Master of Waves](https://web.archive.org/web/20140324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) with just a single token. Pyka wouldn't even cast anything in to open mana after Hayne telegraphed [Dissolve](https://web.archive.org/web/20140324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve) by playing a [Hallowed Fountain](https://web.archive.org/web/20140324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Fountain) untapped.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpcin14/Rd%2012%20Pyka.JPG)  
+![](https://i.ormos.uk/92/24/92241bcb991bef87f7f13b6f2eb2a1d27206a2ece339780973e0fd357cc0a3d1.jpg)\
 *Jeffrey Pyka just defeated Alexander Hayne on Day 2 of a Standard Grand Prxi vying to be the final person undefeated. What the heck is the difficultly level on that?*
 
  

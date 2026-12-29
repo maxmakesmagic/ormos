@@ -48,7 +48,7 @@ After fifteen rounds of play, the Legacy field at Grand Prix Seattle has been na
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsea18-legacy/gpsea18l_keatonwood.jpg)
+![](https://i.ormos.uk/6e/65/6e656ea46efb60783ad3759bfc905e7690327ec520d1e373c947aa519c15a95a.jpg)
 
 **Name:** Keaton Wood
 
@@ -80,7 +80,7 @@ A dream come true.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsea18-legacy/gpsea18l_walker.jpg)
+![](https://i.ormos.uk/a8/3c/a83cf76503873bd48d0305e52df8f9a36a5fa1650615be33844ebe673773bae9.jpg)
 
 **Name:** Noah Walker
 
@@ -112,7 +112,7 @@ Points toward gold and some good $$$.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsea18-legacy/gpsea18l_keith.jpg)
+![](https://i.ormos.uk/98/6f/986f43f7f13aa52b60635fa246b13a99fc2588766adac5e1b066685cfb60d92c.jpg)
 
 **Name:** Miranda Keith
 
@@ -144,7 +144,7 @@ A lot. I’ve definitely had dreams about it.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsea18-legacy/gpsea18l_black.jpg)
+![](https://i.ormos.uk/00/e9/00e9391d8f62e7ffcf2657f35b4feb93b1787c3cd9bc840437fc98ead2dbda8b.jpg)
 
 **Name:** Sam Black
 
@@ -180,7 +180,7 @@ I’d finally have an individual trophy.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsea18-legacy/gpsea18l_purcell.jpg)
+![](https://i.ormos.uk/39/63/3963ac0cd78f578b2779d10ab2ea3a4d39b177382f5cbbefb3917ec1bc562e6d.jpg)
 
 **Name:** Luke Purcell
 
@@ -210,7 +210,7 @@ Winning three matches in the Top 8
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsea18-legacy/gpsea18l_duterte.jpg)
+![](https://i.ormos.uk/e0/c3/e0c3aa066b59d6c27d503f43b4678f42e1698ee7ac9c76b260d81ff9f7294fbf.jpg)
 
 **Name:** Daniel Duterte
 
@@ -242,7 +242,7 @@ Successfully defending this house!
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsea18-legacy/gpsea18l_dezani.jpg)
+![](https://i.ormos.uk/19/55/195520e7b4c0894afc9e5d85909b94e7f244fee5e8d1f5d449ac450b1fc058fc.jpg)
 
 **Name:** Jeremy Dezani
 
@@ -278,7 +278,7 @@ I always say Legacy is my worst format. In Limited I have a chance, but in Legac
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpsea18-legacy/gpsea18l_rubin.jpg)
+![](https://i.ormos.uk/a7/d5/a7d55c6aa82838bc434bfb60191ab4d4d69ecbddbec2b3e5060e9e246d0d332f.jpg)
 
 **Name:** Steve Rubin
 

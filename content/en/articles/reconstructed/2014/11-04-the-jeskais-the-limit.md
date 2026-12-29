@@ -80,7 +80,7 @@ This is the second stop on our worldwide tour around the clans of Tarkir. Buckle
 
 Now, if you'll notice, we already took [one look at Jeskai](/en/articles/reconstructed/2014/09-16-the-way-of-the-jeskai) when *Khans of Tarkir* first came out, and in the meantime, a couple of Jeskai decks have risen to be top Standard competitors. So, what's left to do with Jeskai? 
 
-![](http://media.wizards.com/2014/images/daily/cardart_jeskaicharm.jpg)
+![](https://i.ormos.uk/7d/4b/7d4b004f80dee509b08572f662c1881723ff75b42d00d617c9842b7d10540d5a.jpg)
 
 [Jeskai Charm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Charm) | Art by [Mathias Kollros](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Mathias+Kollros%22]) 
 

@@ -80,7 +80,7 @@ render_recovery: []
 
 Persisting is the dream for so many, and an elite few are carved into the polished stone of the city with an unforgettable moniker. But a few were there before the "new" of New Capenna, such as the second of the Maestros—and the second vampire—Evelyn, the Covetous.
 
-![Evelyn, the Covetous](https://media.wizards.com/2022/images/daily/NzuljdgUF9.jpg)
+![Evelyn, the Covetous](https://i.ormos.uk/89/56/895601769c053b14b12f8d241b1b2558bb5c2515560d1e19f9942cb213ce2aca.jpg)
 
 Art by: [Marta Nael](https://web.archive.org/web/20220408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Marta%20Nael%22%5D)
 

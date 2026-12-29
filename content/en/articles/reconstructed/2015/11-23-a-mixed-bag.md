@@ -92,7 +92,7 @@ One of the most oft-repeated deck-building blunders I see is people going a litt
 
 To give context, a toolbox deck is a deck that has tutors—ways to find specific cards—and then a lot of one-of cards to go find as your "toolbox" of options.
 
-![](http://media.wizards.com/2015/images/daily/cardart_MM2_Primeval-Titan.jpg)
+![](https://i.ormos.uk/ad/7f/ad7fadc4cde73fed0ad38bdd747bdf2e5ec55b3d8a74982c773a09c0c9655fb3.jpg)
 
 [Primeval Titan](https://web.archive.org/web/20151123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) | Art by [Aleksi Briclot](https://web.archive.org/web/20151123000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Aleksi+Briclot%22%5D)
 
@@ -125,7 +125,7 @@ Well, 24 is a good default, but there are a lot of times I will go under. Some g
 *   Having a lot of cantrips that draw you additional cards or mana producers that aren't lands. In Modern or Legacy, for example, many decks run 20–22 lands. (Or fewer!)
 *   Your curve would prefer to be mana light rather than mana flooded. (Traditional mono-red, for example, can always cast its cheap burn spells later on, while if you draw too many lands you're just going to run out of things to do.)
 
-![](http://media.wizards.com/2015/images/daily/cardart_ZEN_Goblin-Guide.jpg)
+![](https://i.ormos.uk/e2/b2/e2b25bd88f34c8dcb249f744c8750937938296fe2bdb97640e5ba0a77c55b4c6.jpg)
 
 [Goblin Guide](https://web.archive.org/web/20151123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide) | Art by [Warren Mahy](https://web.archive.org/web/20151123000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Warren+Mahy%22%5D)
 
@@ -175,7 +175,7 @@ Coming in from my email inbox is John, with a great question!
 
 First of all: I get a lot of questions along these lines, "Why doesn't X work for me?" And I think it's very important to realize that not every deck is for everybody. Some people love playing mono-red. Some people dislike playing mono-red. That doesn't make them right or wrong—it's just their preference and what they find fun. It is a game, after all.
 
-![](http://media.wizards.com/2015/images/daily/cardart_THS_Thoughtseize.jpg)
+![](https://i.ormos.uk/bf/d9/bfd9e0cd6697170bd413d039f9fa4e4d803431deafb6e64e43a8d026c46852f7.jpg)
 
 [Thoughtseize](https://web.archive.org/web/20151123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) | Art by [Lucas Graciano](https://web.archive.org/web/20151123000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Lucas+Graciano%22%5D)
 
@@ -205,7 +205,7 @@ And in an aggro deck, this is truer than ever; if you cut your aggressive core, 
 
 At some point, there is a line between thematic and competitive. For example, your "Crew of the *Weatherlight*" theme deck is probably not going to go real far in tournaments—last I checked, [Gerrard Capashen](https://web.archive.org/web/20151123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gerrard+Capashen) wasn't tearing up the Legacy scene.
 
-![](http://media.wizards.com/2015/images/daily/RC20151123_Angry-Gerrard.png)
+![](https://i.ormos.uk/14/02/140210de9a10353d870d465626fcbbf0fbd09444146043ada76ebd3b9640c2e4.png)
 
 However, what can totally work are more linear, mechanic-grounded themes. For example, tribal, or building around a mechanic. Allies can totally work as a deck. Exploit can totally work as a deck. Ingest/process can totally work as a deck. These are all heavily themed decks that take advantage of having a lot of one mechanic—and might be a great place to start.
 

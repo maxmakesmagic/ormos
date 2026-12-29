@@ -88,7 +88,7 @@ So, for the benefit of Mengucci, as well as everyone else, here's the list of ev
 
 While Mengucci had lost his final round, he was now trailing the frontrunners in both races by just six points going into the final day. A testament to an extraordinary season on the Pro Tour, this singular achievement put Mengucci in an excellent position to clinch a World Championship qualification no matter what through one of the at-large invites.
 
-![](http://media.wizards.com/2018/events/ptdom/mengucci_master.jpg)  
+![](https://i.ormos.uk/f8/2d/f82de811319093460714bfb6669aaf6792284c73ac5b4bcccddeb838573ed5e0.jpg)\
 *Eleventh-ranked Andrea Mengucci found himself in the running for both the Draft Master and Constructed Master title.*
 
 No one had ever come this close to a double triumph, so we had to check the rules, just in case: If Mengucci were to claim both titles, neither of the two invites would be passed down to the next in line. Instead, another invite would go to the player with the most Pro Points following Pro Tour *25th Anniversary*.

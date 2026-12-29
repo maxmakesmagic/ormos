@@ -131,11 +131,11 @@ Earn these bonus points by having these college accoutrements on display during 
 
 You only have until May 31 to put your best spell forward and claim *MTG Arena* for a week. For the week after the College Cup, the college with the most points will be declared the winner, and *MTG Arena* will get a college-themed makeover to celebrate—and give the winners a well-deserved victory fist pump.
 
-![College Theme](https://media.wizards.com/2021/images/daily/cjxquMOlxE.jpg)
+![College Theme](https://i.ormos.uk/ba/71/ba717fad7c6a380b5b7f56af9fd19d58958e85b2805500fe52ea7acab873a0bf.jpg)
 
 But, no matter who wins, everyone scores a new card sleeve with the winning college's emblem! Just log in during the College Cup celebration week to claim yours.
 
-![Winning Sleeves](https://media.wizards.com/2021/images/daily/YTRjSmKxuB.png)
+![Winning Sleeves](https://i.ormos.uk/e1/dc/e1dce0b969abe229299b49d65e47178652228d430b3a7be3077a083a2725057e.png)
 
 Keep up with the latest on Twitter [@MTG\_Arena](https://twitter.com/MTG_Arena).
 
@@ -147,7 +147,7 @@ If you already have some of these lands in your collection, the cost for the bun
 
 But grab them fast, because on August 12, they leave the Store!
 
-![Full art basic land from Unsanctioned or Unstable sets](https://media.wizards.com/2021/images/daily/full-art_basics_28H3sdfh27.png)
+![Full art basic land from Unsanctioned or Unstable sets](https://i.ormos.uk/3f/4c/3f4cbc6f47620dbc3804f7faa7d605d51f0df8c75c429e2012d5dc3c8509dc7e.png)
 
 # *Jumpstart* Your June and July!
 

@@ -66,7 +66,7 @@ Braun-Duin opened the action with a [Gitaxian Probe](https://web.archive.org/web
 
 Ross tried to find [Inkmoth Nexus](https://web.archive.org/web/20141117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) with [Crop Rotation](https://web.archive.org/web/20141117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crop+Rotation) on Braun-Duin’s end step, but Braun-Duin happily traded two cards for two cards with [Force of Will](https://web.archive.org/web/20141117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will).
 
-![](http://media.wizards.com/2015/events/gpnj14/gpnj_finals_bruan-duin.jpg)
+![](https://i.ormos.uk/7b/fc/7bfcc29c64c2a82061ffe3be750f006b6330990962d38823d60475ed69ce3e2d.jpg)
 
  
 
@@ -96,7 +96,7 @@ No one in the feature match area seemed sure if he had drawn for [Gitaxian Probe
 
 Ross 0 - 1 Braun-Duin
 
-![](http://media.wizards.com/2015/events/gpnj14/gpnj_finals_ross.jpg)
+![](https://i.ormos.uk/72/6e/726ed60f43a1235ddfad80ad19fd68a75a775f5fa342c7bd79c0dbcd5cff58d4.jpg)
 
  
 

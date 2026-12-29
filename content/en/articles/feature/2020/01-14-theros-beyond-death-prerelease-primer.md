@@ -138,13 +138,13 @@ Okay. So you're going to sit down and play. What can you expect to get?
 
 Everyone will get a box that looks like this:
 
-![THB Box](https://media.wizards.com/2019/images/daily/lrr0Bjb3Pn.png)
+![THB Box](https://i.ormos.uk/de/cc/decc35f6e01c4fb980d5d8a6cb2dac8cbcc6472e3d4fff01aab9cacaad1c50e0.png)
 
 Inside, you'll get six *Theros Beyond Death* boosters . . . plus, a random stamped rare or mythic rare card as your Prerelease foil that could be any rare or mythic rare in the set!
 
 Then, of course, you'll get a couple other goodies—like a spindown life counter to keep track of your life total. Actually, you know what? Let's just crack one open and take a look!
 
-![What's Inside](https://media.wizards.com/2019/images/daily/77Iy0FBJZ0.png)
+![What's Inside](https://i.ormos.uk/0f/dc/0fdc8169b97f6d54d81e45f2381deb44ef712ea0cebf2d4164af2c81f72691c1.png)
 
 Excellent! You will get a ton of goodies here.
 
@@ -190,7 +190,7 @@ A good "mana curve" of creatures is crucial to a successful Sealed deck. You don
 *   5 mana 1–3
 *   6+ mana: 0–2
 
-![Mana Curve](https://media.wizards.com/2017/images/daily/BB20170525_New-curve.png)
+![Mana Curve](https://i.ormos.uk/42/6d/426d9986c000ac3415657002bbf89e06a3ab4963545d9f7417e1dc219c756cea.png)
 
 That's far from hard and fast, but it's a good place to start. Cull your creatures down to these numbers by choosing your favorites.
 

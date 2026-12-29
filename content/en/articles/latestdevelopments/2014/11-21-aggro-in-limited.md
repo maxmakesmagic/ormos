@@ -75,7 +75,7 @@ It's Mardu week, and I wanted to talk about the thing the Mardu clan is all abou
 
 It's important for us, while we are working on making *Magic* sets, to balance out Limited much in the same way that we balance out Standard to make sure that our "buckets" of aggro, midrange, combo/ramp, control, and disruptive aggro all exist. That means making sure that the format has the tools for decks of a variety of different speeds and play styles to exist. We want there to be a healthy mix of slow, mid-speed, and fast decks in Limited—as well as a number of sideways strategies of a variety of different speeds.
 
-![](http://media.wizards.com/2014/images/daily/cardart_erase.jpg)
+![](https://i.ormos.uk/d6/f8/d6f8048a2be2a46bcef7db41c3c847f83eb65ec3028e41bc3d81e645e26557f6.jpg)
 
 [Erase](https://web.archive.org/web/20141121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erase) | Art by [Zack Stella](https://web.archive.org/web/20141121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Zack%20Stella%22%5D)
 

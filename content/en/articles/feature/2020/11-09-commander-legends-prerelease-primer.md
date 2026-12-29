@@ -227,7 +227,7 @@ While you're at your store to pick up the packs to play your Prerelease experien
 
 *Commander Legends* also has two Commander decks! Be sure to talk with your store about these as well.
 
-![CMR Commander Decks](https://media.wizards.com/2020/images/daily/en_Ad7Dwud9.png)
+![CMR Commander Decks](https://i.ormos.uk/0e/70/0e70635db53ecc4185e00169f5987810cb2e1c47c4b48f0033808fce4e5303bd.png)
 
 # Become Legendary
 

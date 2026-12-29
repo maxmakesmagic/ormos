@@ -115,7 +115,7 @@ Preferably, you'll want another way to tap your creature (and ideally untap it s
 
 There are two parts here that need to be highlighted. The first part is the "may." You don't have to do this. If the only permanents you have in play are the Daring Thief, some land, and a [Simic Signet](https://web.archive.org/web/20140415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Signet), you may not want to swap. The Signet and the Thief may both be more valuable to you than anything anyone else has. This also means that if you miss it, you miss it. Some casual groups may let you go back and do it, but in many others (mine included), "may" means "you have to remember this and when you forget to do it we'll all laugh at you."
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/xcx09asa2f_art.jpg)
+![](https://i.ormos.uk/c5/50/c5507dbfd6a711fbc20b63abd9a204a41272c778877c75e4fda015212c407cf5.jpg)
 
 Daring Thief | Art by [Johann Bodin](https://web.archive.org/web/20140415000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22johann%20bodin%22%5D)
 

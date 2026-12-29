@@ -59,7 +59,7 @@ Abzan clogs up the ground, removes your creatures, and then makes big things to 
 
 But what about Jeskai?
 
-![](http://media.wizards.com/2014/images/daily/cardart_jeskaielder.jpg)
+![](https://i.ormos.uk/dd/23/dd236b24fc7e09e9f3a16925201e594c7b1d4615c2ffc52bfc08cdce74945cef.jpg)
 
 [Jeskai Elder](https://web.archive.org/web/20141105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Elder) | Art by [Craig J Spearling](https://web.archive.org/web/20141105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Craig+J+Spearling%22])
 

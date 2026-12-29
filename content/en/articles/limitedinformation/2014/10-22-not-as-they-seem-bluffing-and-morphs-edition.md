@@ -74,7 +74,7 @@ When it comes to removal spells, the most common bluffs come in the form of leav
 
 Here is an example from *Khans of Tarkir*:
 
-![](http://media.wizards.com/2014/images/daily/gamestate1.jpg)
+![](https://i.ormos.uk/18/91/189190aabc990437e4c9a5e1de535a1f6d7fb0ba5f7d3c26e49e151d50724584.jpg)
 
 In this very simple board state, you are attacking with an [Ainok Tracker](https://web.archive.org/web/20141022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ainok+Tracker), and you have six untapped red and black mana and four cards in hand.
 
@@ -82,7 +82,7 @@ The opponent has no untapped mana, and two [Mardu Warshrieker](https://web.archi
 
 The opponent would probably like to block with both Warshriekers, effectively trading one for the superior [Ainok Tracker](https://web.archive.org/web/20141022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ainok+Tracker). But with a full six mana available, you could have any number of removal spells that would kill one of the blocking [Mardu Warshrieker](https://web.archive.org/web/20141022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Warshrieker)s, leaving the other to die to the first strike from the Tracker.
 
-![](http://media.wizards.com/2014/images/daily/inline_li20141022.jpg)
+![](https://i.ormos.uk/4d/ba/4dbae9645c0bd15e7e68933c4394eb62539da69f385ea50211b5a9d207a0228e.jpg)
 
 That's right: The dreaded two-for-one.
 
@@ -94,7 +94,7 @@ Interestingly, the more experienced the player, the less likely they are to bloc
 
 Some bluff situations are even easier to sell:
 
-![](http://media.wizards.com/2014/images/daily/gamestate2.jpg)
+![](https://i.ormos.uk/35/a1/35a1bd25095e0f359fbde5ae1e3c45e75ba402112f4b2f47faf20b4036e6e9c4.jpg)
 
 In this scenario, the attack from [Seeker of the Way](https://web.archive.org/web/20141022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way) is almost mandatory. Even though the defending player may very well want to trade the morph for the Seeker, *any* instant from the attacking player leaves the morph dead if it blocks.
 

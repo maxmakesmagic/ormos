@@ -62,7 +62,7 @@ Congratulations to Mark Tocco on winning the 2014 Vintage Championship!
 
 For his victory, Mark receives a unique, framed, oversized version of [Mox Pearl](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Pearl) with a new piece of art by [Raoul Vitale](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Raoul%20Vitale%22%5d).
 
-![](http://media.wizards.com/2014/images/daily/cardart_moxpearl_prize.jpg)
+![](https://i.ormos.uk/c9/e5/c9e5d0c2486fc038fdaed41482bb15d8f6ca3da22d8e057af2667f88c1a675aa.jpg)
 
 [Mox Pearl](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Pearl) | Art by [Raoul Vitale](https://web.archive.org/web/20141028000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Raoul%20Vitale%22])
 

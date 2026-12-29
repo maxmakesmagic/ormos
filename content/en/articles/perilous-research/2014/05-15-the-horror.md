@@ -201,7 +201,7 @@ If we don't have the necessary ingredients to kill our opponent through the pres
 
 Vintage is awesome!
 
-![](http://media.wizards.com/images/magic/daily/pr/2014/pr_wk19_299_cardart_ichorid.jpg)
+![](https://i.ormos.uk/21/f4/21f477a907ed57a61d478b3f9bef9865445fbcf731c987827b9fb6575d8556e8.jpg)
 
 [Ichorid](https://web.archive.org/web/20140515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ichorid) | Art by [rk post](https://web.archive.org/web/20140515000000/http://gatherer.wizards.com/pages/search/default.aspx?action=advanced&artist=%5B%22rk%20post%22%5D)
 

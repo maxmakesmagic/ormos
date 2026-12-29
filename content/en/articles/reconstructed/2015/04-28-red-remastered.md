@@ -86,7 +86,7 @@ This little thing called "the internet" was really booming, and right around the
 
 As *Tempest Remastered* makes its way onto *Magic Online*, the key thing for Constructed players that comes to mind is just how much can be learned from this era of *Magic*.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Intuition.jpg)
+![](https://i.ormos.uk/5b/3e/5b3ef69d9a1765edee736ad6a91877fe60b4008ab4008eeb446f3a156cc45926.jpg)
 
 [Intuition](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition) | Art by [April Lee](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22April%20Lee%22%5d)
 

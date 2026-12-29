@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/UltraPRO_Team.jpg)
+![](https://i.ormos.uk/09/b6/09b69a9c5b52b2381715fbffc4c8ead7b7c7b1f2339b3079d730bf21d7312906.jpg)
 
 With eleven Pro Tour Top 8s and three wins across all six team members, Ultra PRO represents a spread of cross-format, cross-continent talent and one of 2017–18's powerhouse teams.
 

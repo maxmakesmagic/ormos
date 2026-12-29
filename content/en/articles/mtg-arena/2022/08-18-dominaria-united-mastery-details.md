@@ -84,7 +84,7 @@ render_recovery: []
 
 # *Dominaria United* Mastery Pass
 
-![](https://media.wizards.com/2022/images/daily/xdphkh7mqhg.png)
+![](https://i.ormos.uk/e0/c2/e0c294d7a7c729a70ca442ff626eccb104b6ef2753c3366ebc06382f0cfe5434.png)
 
 ## Avatar
 

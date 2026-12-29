@@ -62,7 +62,7 @@ At the beginning of the day, Maynard said to me, “Well, Alex earned one point 
 
 Who is Navarro to stand in front of this train? To add insult to injury, Navarro said that the match-up is really bad for him, and Maynard told me he hadn’t lost to Mardu Dragons in the last nine matches, across two Grand Prix. But maybe, just maybe, Navarro could be the one to take this monster down.
 
-![](http://media.wizards.com/2015/events/gpbue15/sf_maynard.jpg)  
+![](https://i.ormos.uk/84/a4/84a49f1fc521c98c7093fa08cb04aef09e1a102542746cf922d6f3b5b33e5f8d.jpg)\
 *Pascal Maynard*
 
 **The Games**
@@ -85,7 +85,7 @@ But Maynard tried to correct that imbalance himself with a resolved [Elspeth, Su
 
 Navarro couldn’t recover and this was going to game three.
 
-![](http://media.wizards.com/2015/events/gpbue15/sf_santos.jpg)  
+![](https://i.ormos.uk/75/12/75124471f8cff3a95e86318b19de4defc8a7dfaf0620faa719fb7fbc6199699e.jpg)\
 *Thales Santos Navarro*
 
 In the last match, just like the others, it went creature-removal-creature-removal-creature-removal. Both players had mulliganed, to which Navarro remarked, “Well, it looks like it will be a good game,” but really it was. Navarro was getting slightly disheartened at the percentages of this match. He felt he really had to draw well to win. But he only needed to draw well one more time.

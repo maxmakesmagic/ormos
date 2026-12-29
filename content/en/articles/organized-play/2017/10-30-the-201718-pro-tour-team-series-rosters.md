@@ -64,7 +64,7 @@ We're excited to reveal the Pro Tour Team Series teams that you'll see at the ne
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_Blitz.png)
+![](https://i.ormos.uk/3f/f6/3ff635fa525ddce66fac55342a35a4536b32e23fb48ba277e6529d7a3e12a266.png)
 
 **Blitz**
 
@@ -74,7 +74,7 @@ Jarron Puszet and Joe Soh headline a team featuring three first-time Pro Tour co
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_Cardhoarder.png)
+![](https://i.ormos.uk/60/39/603907dd3143a8262c9a6469a928e9482e1567c29da750e5c0902d3b10105c85.png)
 
 **Team Cardhoarder**
 
@@ -84,7 +84,7 @@ Team Cardhoarder is back for the 2017–18 season, headlined by four-time Grand 
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_CardHoarder_Brazil.png)
+![](https://i.ormos.uk/12/56/12568cb76f1ce721ee6258367de1eb2dad94b3f1b978a6b0d382ac67501006cd.png)
 
 **Team Cardhoarder Brazil**
 
@@ -94,7 +94,7 @@ Speaking of Team Cardhoarder, they have two teams in this season's Pro Tour Team
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_Cardmarket.png)
+![](https://i.ormos.uk/eb/d9/ebd9861b419053a215e8a568174ab83197d6bc28ebe80010734d1711a2e56a99.png)
 
 **Cardmarket**
 
@@ -104,7 +104,7 @@ Six of Europe's Grand Prix regulars—headlined by Slovenia's Robin Dolar—have
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_Catharsis.png)
+![](https://i.ormos.uk/d7/b1/d7b1c9ab2c9c7320d46cd3f832f7bdf7d8fe6f8bf60a960ce4d2d0c4b1998293.png)
 
 **Catharsis**
 
@@ -114,7 +114,7 @@ Catharsis is another European-based roster, with talent representing six differe
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_ChannelFireball.png)
+![](https://i.ormos.uk/cc/e6/cce6a90b6972378932dc0efb759c0ffbfb907c32702906e0628761ed269b0060.png)
 
 **ChannelFireball**
 
@@ -124,7 +124,7 @@ Already regarded as one of this season's super-teams, ChannelFireball is headlin
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_ChildsPlay.png)
+![](https://i.ormos.uk/65/b9/65b9ce023dd25ebbbb8167376f4d0d1537233ec23fa28ebfc075e9371c4bcca8.png)
 
 **Child's Play**
 
@@ -134,7 +134,7 @@ A global collection of Pro Tour competitors, Child's Play features six competito
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_CloudPostCrew.png)
+![](https://i.ormos.uk/af/bf/afbfa723e4d05495d6af6e42cc7263d33dfec8de56bc5d61f550c86f0ecb85e2.png)
 
 **Cloudpost Crew**
 
@@ -144,7 +144,7 @@ Cloudpost Crew features a team of relative Pro Tour newcomers (five of them, in 
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_ConnectedCompany.png)
+![](https://i.ormos.uk/68/b5/68b5ba0de7c0255166de150807f818f6c4f763d80d3bb5fa28c9d2dbdd9d4b24.png)
 
 **Connected Company**
 
@@ -154,7 +154,7 @@ A combination of three continents, including half of the incredibly successful M
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_DaveandAdams.png)
+![](https://i.ormos.uk/59/ca/59caaaf8af2b4f4f82eefd08aeb3984a70875018feb1f1301babc9fef0c63d22.png)
 
 **Dave & Adam's**
 
@@ -164,7 +164,7 @@ Dave & Adam's is back with an almost completely new roster, with only Pro Tour *
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_EUreka.png)
+![](https://i.ormos.uk/a1/dd/a1dd1e35bce1b21a603e23e28291ae15611c5794a19be38f05917e469f773820.png)
 
 **EUreka**
 
@@ -174,7 +174,7 @@ Team EUreka returns with only a few roster changes. These players consistently p
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_FacetoFaceGames.png)
+![](https://i.ormos.uk/b9/e6/b9e6eab2818ff2c659edb81d4c699a27543b64711c526cb9f249e5c9d5c30098.png)
 
 **Face to Face Games**
 
@@ -184,7 +184,7 @@ Featuring three Hall of Famers and some serious star power, Face to Face Games b
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_FinalLastSamurai.png)
+![](https://i.ormos.uk/5b/ce/5bce161bcb5683fec607f095e351a97299fe1b3ba755249189b8fd9f30be2f77.png)
 
 **Final Last Samurai**
 
@@ -194,7 +194,7 @@ A continuation of last season's Last Samurai squad, Final Last Samurai features 
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_FirstStrike.png)
+![](https://i.ormos.uk/5a/1a/5a1a8f2fd8aed0a2126325b84d864e90e33046dd541a39ce896e9c722b970f77.png)
 
 **First Strike**
 
@@ -204,7 +204,7 @@ First Strike is a combination of Silver-level pros and some relatively fresh fac
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_Genesis.png)
+![](https://i.ormos.uk/21/20/2120727e12d8ee4f748596c56d3e69b66c881d8666febd29cf6be73eaeb787ac.png)
 
 **Genesis**
 
@@ -214,7 +214,7 @@ Genesis is back after their 2nd-place finish in 2016–17 with a couple of chang
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_HareruyaLatin.png)
+![](https://i.ormos.uk/fd/34/fd344c50e4510aa12a12f0834548d29cbaffe5a483ab1e713bef1d0bf8ea7ac9.png)
 
 **Hareruya Latin**
 
@@ -224,7 +224,7 @@ Latin America's best players have joined under the Hareruya banner to form Harer
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_HotsauceGames.png)
+![](https://i.ormos.uk/09/1e/091e60c72acba18a45141dfa65402cfe880143658ae855aa244074620ecfa454.png)
 
 **Hotsauce Games**
 
@@ -234,7 +234,7 @@ Hotsauce Games is back for another season, with many familiar faces from the tea
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_Kusemono.png)
+![](https://i.ormos.uk/de/58/de5836a50ee8725d600779fd5c9b29fe1710884e16b1e36c94c465c9818c3cd5.png)
 
 **Kusemono**
 
@@ -244,7 +244,7 @@ Headlined by Pro Tour Hall of Famer Shuhei Nakamura, Kusemono features multiple 
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_LaPerlaNera.png)
+![](https://i.ormos.uk/1a/1e/1a1e7cca24cc7d7cc6598497a9bbbe64b678c0fa8c2987d139144e42ecad6abd.png)
 
 **La Perla Nera**
 
@@ -254,7 +254,7 @@ Comprising a spread of some relatively new faces alongside multiple Gold-level p
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_LingeringSouls.png)
+![](https://i.ormos.uk/6a/20/6a20b04289714610485db32613735cd1f2b741fa41355d63a8aca94702097b32.png)
 
 **Lingering Souls**
 
@@ -264,7 +264,7 @@ Lingering Souls lives up to its name from last season, this time uniting an almo
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_MagicCorsairsCrew.png)
+![](https://i.ormos.uk/f5/0c/f50c4654f4fe860b12a059573af658c08a2293d5f210f67020ab3cd13eeb08ba.png)
 
 **Magic Corsairs Crew**
 
@@ -274,7 +274,7 @@ Magic Corsairs Crew returns for another season, once again captained by Eliott B
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_ManaTraders.png)
+![](https://i.ormos.uk/92/66/9266133d9fc7e5f869b6f067bef35f90f40ed78ce0c4dccc56c315523ff07a7f.png)
 
 **ManaTraders**
 
@@ -284,7 +284,7 @@ Longtime players from North America, Canada, and Lithuania join forces under the
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_MassDropEast.png)
+![](https://i.ormos.uk/8d/80/8d800c7dd9123f614b809e39afa7519eef156676b042bb5eb9527bd3a24bfa62.png)
 
 **Massdrop East**
 
@@ -294,7 +294,7 @@ Massdrop East returns for 2017–18, featuring many faces from last season's two
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_MassDropWest.png)
+![](https://i.ormos.uk/8c/f1/8cf19152f8c293eebcbb58928a1b1282056a8ee3533368ec14214fabf32a944c.png)
 
 **Massdrop West**
 
@@ -304,7 +304,7 @@ Massdrop West makes up the other half of the East-West team, again with some shu
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_MetaGameGurusMoon.png)
+![](https://i.ormos.uk/1b/f0/1bf00d17daafa7cb83b4a1573c71d64c5979d701a0a3011623a62d166cae6178.png)
 
 **MetaGame Gurus Moon**
 
@@ -314,7 +314,7 @@ A new challenger emerges: MetaGame Gurus, featuring two teams in the 2017–18 P
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_MetaGameGurusSun.png)
+![](https://i.ormos.uk/25/be/25be2fb731e16ed2ea4b518961d01785aef731870b36d4ab7ecb17780d53d86a.png)
 
 **MetaGame Gurus Sun**
 
@@ -324,7 +324,7 @@ The second of the MGG rosters, MetaGame Gurus Sun includes half of last season's
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_MTGMintCard.png)
+![](https://i.ormos.uk/f4/ca/f4ca17f0388e925b5d40900bc815dbbb4116347823c4e5cfa046e4ad61171628.png)
 
 **MTG Mint Card**
 
@@ -334,7 +334,7 @@ MTG Mint Card returns with the vast majority of their roster unchanged, with the
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_MTGSheep.png)
+![](https://i.ormos.uk/44/4d/444d749b27597a00c3c722233a09a98ca777e3a236e0ba173606bdd36242cd1a.png)
 
 **MTGSheep**
 
@@ -344,7 +344,7 @@ China has entered the Pro Tour Team Series fray! Headlined by Pro Tour *Aether R
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_Musashi.png)
+![](https://i.ormos.uk/10/0d/100d729452f6a28b674b6f1dba7870907f1f7309ffc783cce1989f0feb28e3d5.png)
 
 **Musashi**
 
@@ -354,7 +354,7 @@ Last season's winners are back and remain unchanged, as Japanese super-team Musa
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_Phoenix404.png)
+![](https://i.ormos.uk/43/fb/43fb2191747fd90903131b372ab8cacb5e7fc78b6e2d29187f4c74b9f68eb9d4.png)
 
 **Phoenix: 404**
 
@@ -364,7 +364,7 @@ Phoenix: 404 represents an all-German *Magic* squad featuring multiple first-tim
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_Revalation.png)
+![](https://i.ormos.uk/9a/b4/9ab43697f75f21ff91f052d0687d16b6309865da7dcabf7983cea02a226de327.png)
 
 **Revelation**
 
@@ -374,7 +374,7 @@ Revelation represents the other half of the Genesis testing squad. Five out of t
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_Snapcardster.png)
+![](https://i.ormos.uk/89/d6/89d6390ab34b559ee889aa71ec6d70060c2fc1a19c8a512d44266a373ffc34bc.png)
 
 **Snapcardster**
 
@@ -384,7 +384,7 @@ Snapcardster joins together Gold and Silver-level players from Europe alongside 
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_Sourcery.png)
+![](https://i.ormos.uk/23/4e/234e18eed80b84c56f7bc28fe906ac921743bbd536186773e28959126047e80a.png)
 
 **Sourcery**
 
@@ -394,7 +394,7 @@ Sourcery features one longtime competitor alongside newcomers and young talent. 
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_TheComicBookStore.png)
+![](https://i.ormos.uk/49/44/4944aff3309c5eaeb3b79cc34f451d1be06c407e4cd6a0961ba5b0486220047e.png)
 
 **The Comic Book Store**
 
@@ -404,7 +404,7 @@ The Comic Book Store's roster features six Grand Prix regulars who consistently 
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_TowerGames.png)
+![](https://i.ormos.uk/29/15/2915d35615a1db62a023212b87fce6841a239bbc387202277fb89f1917a74703.png)
 
 **Tower Games**
 
@@ -414,7 +414,7 @@ Headlined by GP Vegas 2015 Champion Scott Markeson, Tower Games features three f
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/OP20180129_UGPro.png)
+![](https://i.ormos.uk/0f/09/0f098e2142f0f7bf8c6f3b4316c4cc63228181d4593c839ab37ea1b3fdc37205.png)
 
 **Ultimate Guard Pro Team**
 
@@ -424,7 +424,7 @@ Featuring four Pro Tour Hall of Famers—including 2017 World Champion William J
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_UltraPro.png)
+![](https://i.ormos.uk/2d/55/2d5541f95d4c68a30c703989a400317f58dafce3fa7f8c826710a16ef1c72ad0.png)
 
 **Team Ultra PRO**
 

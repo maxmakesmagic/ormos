@@ -67,7 +67,7 @@ Thompson was piloting Mono-Black Zombies, a synergy-driven tribal deck that aims
 
 Yukuhiro had entered the tournament with Black-Green Energy. Via [Attune with Aether](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Attune+with+Aether) and [Winding Constrictor](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winding+Constrictor), this deck could potentially attack with a 6/6 [Longtusk Cub](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longtusk+Cub) as early as turn three. A new *Amonkhet* addition unique to Yukuhiro's deck was [Bone Picker](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+Picker). In fact, among all Standard decks at this Pro Tour, there were only four [Bone Picker](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+Picker)s in total—all in Yukuhiro's deck. The Japanese Gold pro, who loves rogue brews and always plays with a passionate smile on his face, never fails to disappoint in the deck building department, and the fliers would prove useful to break through board stalls.
 
-![](http://media.wizards.com/2017/events/ptakh/wotc1702-22.jpg)  
+![](https://i.ormos.uk/28/b4/28b4f0389e045b8e4e0fe660c809a99434b0f584219b5e74a41f72d6b1770490.jpg)\
 *For one of these players, the tournament would soon end. The other would fight for the title of Pro Tour* Amonkhet *Champion!*
 
 But on the whole, it seemed like the matchup was in Thompson's advantage. "For a while, we were thinking of playing Black-Green Energy \[at the Pro Tour\]," he told me before the match, "but then we started playing against Zombies, and we just could not win in a million years. Black-Green Energy has the better early game, but after the first three turns, Zombies takes over with a bunch of lords, and it's hard for the energy deck to contain all that stuff because they're light on removal."
@@ -80,7 +80,7 @@ Yukuhiro, who was on the play as he had the higher seed after the Swiss, had one
 
 Thompson was able to take care of the [Bone Picker](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+Picker) with [Dark Salvation](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Salvation), but in the meantime Yukuhiro had added [Winding Constrictor](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winding+Constrictor) and [Rishkar, Peema Renegade](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rishkar%2C+Peema+Renegade) to the board. The 4/5 and 4/4 towered over the battlefield, and Thompson made a misstep by targeting the 4/5 Constrictor with [Grasp of Darkness](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+Darkness).
 
-![](http://media.wizards.com/2017/events/ptakh/wotc1702-18.jpg)  
+![](https://i.ormos.uk/4c/51/4c51fcc94fe340c0fe444a68ad1497db21712a74b92ce683cbcd7ed81e4adebd.jpg)\
 *Ken Yukuhiro took advantage of Thompson's mistake in Game 1.*
 
 But in the end, it didn't really matter. Yukuhiro added two [Bone Picker](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+Picker)s to the battlefield, and Thompson would have succumbed to the fliers no matter how he had used his removal spells.
@@ -107,7 +107,7 @@ Soon enough, the board got flooded with creatures, and the game threatened to di
 
 But Thompson got himself out of it. First, he made the seemingly unfavorable trade of [Lord of the Accursed](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+the+Accursed) against [Hissing Quagmire](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hissing+Quagmire) just to turn on [Fatal Push](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatal+Push). As a result, [Bone Picker](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+Picker) hit the graveyard.
 
-![](http://media.wizards.com/2017/events/ptakh/wotc1702-21.jpg)  
+![](https://i.ormos.uk/7f/d0/7fd0d0646ca7e16dc6bcc0b5d65016fc4182a0703717e6752f3d7b3b16a6db42.jpg)\
 *Gerry Thompson found a way to prevent Yukuhiro's [Bone Picker](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+Picker)s from taking over the game.*
 
 And then everything happened as Thompson predicted before the match, when he said that Zombies takes over in the late game. The key cards for the job were two copies of [Liliana's Mastery](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%27s+Mastery).

@@ -78,7 +78,7 @@ render_recovery: []
 ---
 <table><thead><tr><th colspan="2"><em>Modern Horizons 2</em>'s &quot;Legendary&quot; Chef</th></tr></thead><tbody><tr><td>Prep Time: 2+ years</td><td>Calories: N/A</td></tr><tr><td>Cook Time: 5 minutes</td><td>Servings: 3</td></tr></tbody></table>
 
-![Food Token](https://media.wizards.com/2021/images/daily/c4rd4r7_oukVivkGq2.jpg)
+![Food Token](https://i.ormos.uk/17/22/17223ea1f0d98d1ae3bcb3bf51f2363b42e2b7e120be1eaa0141bf06f229931f.jpg)
 
 Food Token | Art by: [Aaron Miller](https://web.archive.org/web/20210526000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Aaron%20Miller%22%5D)
 
@@ -98,7 +98,7 @@ The flavor text on one *Alpha* card, the quirky red rare [Granite Gargoyle](http
 
 Like many of the proper names introduced in *Alpha*, Asmoranomardicadaistinaculdacar—okay, "Asmor" for short—came with no further explanation than what you saw on the cards. Such names were more evocative than definitive. But, as the lore of *Magic: The Gathering* began being fleshed out in comic books and novels, most unturned stones were eventually, well, turned, including Asmor. A full story detailing her character and how she came to be an underworld chef—"Chef's Surprise" by Sonia Orin Lyris—was published as part of the *Distant Planes* anthology of short stories in 1996.
 
-![Asmoranomardicadaistinaculdacar](https://media.wizards.com/2021/images/daily/c4rd4r7_wlTgUYX88m.jpg)
+![Asmoranomardicadaistinaculdacar](https://i.ormos.uk/bc/c4/bcc402c59de515ff8b188e95e07d6924b5734e5d8b16074d390258f9132baaa8.jpg)
 
 Asmoranomardicadaistinaculdacar | Art by: [Ryan Pancoast](https://web.archive.org/web/20210526000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ryan%20Pancoast%22%5D)
 

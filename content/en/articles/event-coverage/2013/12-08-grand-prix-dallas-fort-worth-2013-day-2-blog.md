@@ -320,7 +320,7 @@ When asked about his thoughts on the matchup, Manfield was straight-forward abou
 
 Unfortunately for Manfield, stabilizing the board was not an option, as a first-turn [Thoughtseize](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) robbed him of [Supreme Verdict](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict), and a second-turn [Pack Rat](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat) from Hu was able to come down before Manfield's [Essence Scatter](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter)s were online. Manfield's draws also did not cooperate, as he took a chance on finding another blue source to turn on his two [Dissolve](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve)s, which he failed to find.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/r10_hu.jpg)
+![](https://i.ormos.uk/c4/38/c438c6dcc666c30e7b1b6e25c38d22e4b2b14d7b480824c5a4a2e8d5322552de.jpg)
 
   
 *Haibing Hu* 
@@ -335,7 +335,7 @@ However, the second game was more of the same. [Duress](https://web.archive.org/
 
 Manfield pulled the trigger on his [Detention Sphere](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere) on the next turn. Hu, without a board, led with [Thoughtseize](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), seeing a hand of [Dissolve](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve), [Last Breath](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Breath), [Ætherling](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling), and [Sphinx's Revelation](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation). Hu discarded the [Revelation](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revelation), clearing the way for [Desecration Demon](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon) while Manfield was tapped low.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/r10_manfield.jpg)
+![](https://i.ormos.uk/3d/bf/3dbf7c01dadb6945900de82517584b9f10eba8b8a2a6e8f1b10cd6526c01e14f.jpg)
 
   
 *Seth Manfield* 
@@ -467,7 +467,7 @@ Some called them obsessed. Many called them crazy. But by the end of Saturday, N
 
 As many of you may have seen or heard, either through social media following the #GPDFW hashtag or in our coverage, a brutal storm moved through Texas early on Friday. The result left the Dallas and Fort Worth areas recovering from an ice storm. The roads for Friday and Saturday were iced over, the asphalt turned into something more suited for ice skates than automobiles, which made driving to the venue a dangerous proposition.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/icyconditions.jpg)
+![](https://i.ormos.uk/3a/33/3a33a3d16dcc33a33015ac41327efd08a025231ca2562b4fbe6db835119222e9.jpg)
 
   
 *Sunday's icy roads were in rough shape, but it was even worse the previous two days.* 
@@ -484,7 +484,7 @@ But then, their flight got delayed, and their plan began to hang in jeopardy. Th
 
 "Luckily, we had a player I know from Maine pick us up. He just drove like a master on the road because he is used to that \[weather\], and we got here just in time for Round 6."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/calcano_demestrio.jpg)
+![](https://i.ormos.uk/97/53/975389b812e981019c63456739488ffe246e3effcc0491fc8e7e08213d1b0dbb.jpg)
 
   
 *Both No. 24 Ranked Player Christian Calcano and Joe Demestrio barely made it to the Grand Prix in time, thanks in part to some travel plans that finally cooperated with their desire to be here.* 
@@ -517,7 +517,7 @@ A pair of [Tidebinder Mage](https://web.archive.org/web/20131208000000/https://g
 
 "Yeah, that was unfortunate," Marschall sighed with a smile.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/r14_marschall.jpg)
+![](https://i.ormos.uk/9e/70/9e7075b2119556c2d17fbf98ca1ef6893fcd7354348c54e28b3781ccba344604.jpg)
 
   
 *Philip Marschall* 
@@ -540,7 +540,7 @@ The biggest shift in the game came when Marschall landed a [Jace, Architect of T
 
 The final game opened incredibly well for Beasley. On the play, he managed to resolve back-to-back [Precinct Captain](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Precinct+Captain)s, a portent of a massive army on the horizon. Matters were complicated by Marschall's lack of [Frostburn Weird](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostburn+Weird)s, giving him no defense for the Captains. In place of the Weirds, Maraschall had a pair of [Tidebinder Mage](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidebinder+Mage)s, much worse against the first-striking Captains. Things did change in his favor when he added a Jace, Architect of Though to his side of the table, neutering not only the Captains, but their Soldiers as well. Still, all of the creatures smashed into Jace, dropping him to two loyalty.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/r14_beasley.jpg)
+![](https://i.ormos.uk/e4/70/e4701f41c22e269be4bc95679269a7ffa8ed0cfc7c28b11d2277d8a24d386e0e.jpg)
 
   
 *Orrin Beasley* 

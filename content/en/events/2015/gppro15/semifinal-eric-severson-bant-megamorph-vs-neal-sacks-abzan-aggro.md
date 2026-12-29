@@ -62,7 +62,7 @@ Severson’s Bant Megamorph was the merge of two successful plans: The duo of [D
 
 Sacks was playing one of the many Abzan flavors that started the weekend: Abzan Aggro. Like Bant Megamorph, [Fleecemane Lion](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) appeared in Sacks deck but that’s where this similarities ended. [Rakshasa Deathdealer](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakshasa+Deathdealer), [Anafenza, the Foremost](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost), [Siege Rhino](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) and [Tasigur, the Golden Fang](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang) presented powerful, efficient threats quickly. Backed by disruption in [Thoughtseize](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), utility like [Abzan Charm](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm), and removal with [Hero's Downfall](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall), decks that couldn’t halt the onslaught of creatures quickly fell under heel.
 
-![](http://media.wizards.com/2015/events/gpcop15/gpprov15_sfsacks.jpg)  
+![](https://i.ormos.uk/67/45/6745f262c1e0ea59746f5ad71f3617bdae4cd8b5e8fd06653b989032e2c110ba.jpg)\
 *Neal Sacks looked to make the most of his first Grand Prix Top 8, pressing his aggressive deck to its fullest.*
 
 **The Games**
@@ -79,7 +79,7 @@ More morphing followed for Severson as [Siege Rhino](https://web.archive.org/web
 
 Severson’s post-[Valorous Stance](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valorous+Stance) attack was exactly enough for 8 lethal damage.
 
-![](http://media.wizards.com/2015/events/gpcop15/gpprov15_sfseverson.jpg)  
+![](https://i.ormos.uk/88/91/88916b3b589b008b2cce247ba913c550ff1b4d6ac9d054b623a265650e60350c.jpg)\
 *Eric Severson needed to fight through the finals to earn the Pro Points he needed for Silver status.*
 
 While Severson led the way with an early [Fleecemane Lion](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) in the second game, [Siege Rhino](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) looked to stabilize things for Sacks’s slow start. [Valorous Stance](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valorous+Stance) ended that option, but after Severson put a second Lion down two removal spells from Sacks leveled the battlefield.

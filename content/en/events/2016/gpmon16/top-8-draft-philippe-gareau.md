@@ -54,7 +54,7 @@ render_recovery: []
 ---
 It was his first Top 8, and nobody was happier for Philippe Gareau than his roommate Pascal Maynard.
 
-![](http://media.wizards.com/2016/events/gpmon16/gpmontreal2016_maynardpost.png)
+![](https://i.ormos.uk/4c/f7/4cf74881b1db2fabfc7463117b1e96b2c2dfc0c68b4fc94b5e89c22f70276be9.png)
 
 I caught Gareau just before the start of the quarters and asked for a quick run-down of the key points of his draft. It had started auspiciously with a mighty blue rare.
 

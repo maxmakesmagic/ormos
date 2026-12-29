@@ -64,19 +64,19 @@ Undefeated team Kuprewicz/Bush/Rolen lead the pack with an undefeated record, th
 
 Team Limited has a way of drawing *Magic*'s top players into fearsome superteams, so of course, there are some mages in Columbus that rival those of Dominaria and some pairings that would intimidate even Jhoira, Karn, and Teferi.
 
-![](http://media.wizards.com/2018/events/gpcol18/gpcol18_braun-duin-manfield-nelson.jpg)
+![](https://i.ormos.uk/f6/0e/f60e96c6348232d74b6a014939d4214296658e89a3b52dac1c6c76cf5462349e.jpg)
 
 The team of Brian Braun-Duin, Seth Manfield, and Brad Nelson, three names synonymous with powerhouse constructed play, held their own in Team Limited today. In Round 8, they had to battle the similarly formidable team of Steve Rubin, Alexander Hayne, and Mike Sigrist. Both teams began with six wins already securing them a Day 2 appearance, but it was Rubin/Hayne/Sigrist who emerged victorious to head into Day 2 at 7-1.
 
 The Hall of Fame juggernaut team of Paulo Vitor Damo Da Rosa, Eric Froehlich, and Ben Stark, who finished second at GP Indianapolis earlier this year, started their day 5-0. Though they picked up two losses in the next two rounds, they won their last round to finish 6-2.
 
-![](http://media.wizards.com/2018/events/gpcol18/gpcol18_rosa-froehlich-stark.jpg)
+![](https://i.ormos.uk/2c/8a/2c8af03fe404870d12f6646f11e786fa61e86bab4d5ab1f385fd7c623a769382.jpg)
 
 Going into Day 2, other notable teams still in the running for Top 4 include Black/Severa/Baeckstrom at 7-1 and Kassis/Walker/Soorani and Rietzl/Williams/Sperling at 6-2.
 
 And for those wondering, the iconic trio of Owen Turtenwald, William Jensen, and Reid Duke, known as the [Peach Garden Oath](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peach+Garden+Oath), started with a loss in Round 1, then rallied to 4-1 before picking up two more losses. With a team events record that’s nearly unbelievable, with seven Top 4s, we’re sure to see them rallying back at an event in the near future.
 
-![](http://media.wizards.com/2018/events/gpcol18/gpcol18_pgo.jpg)
+![](https://i.ormos.uk/65/c2/65c2df6da38465dd81224433c99db72c14a7eac08cd6b2b2c9866410ea51d2a1.jpg)
 
 # Family Fun
 
@@ -84,7 +84,7 @@ While members of the same professional *Magic* teams, longtime *Magic* friends, 
 
 Of the 440 teams at GP Columbus, 37 had at least two members who were related. Of those 37, five were teams on which all three members shared a last name.
 
-![](http://media.wizards.com/2018/events/gpcol18/gpcol18_sisters.jpg)
+![](https://i.ormos.uk/38/18/3818bc833d8427a85a32be2b1bb041806a3357822f328f04ec0c5ab89d46625f.jpg)
 
 There was Team Maddock, which included sisters Annika and Ainsley, who made a splash earlier this year at GP Indianapolis. They pair their competitive spirit with a lot of enthusiasm, plus some pretty sweet cosplay.
 
@@ -94,19 +94,19 @@ There was Team Maddock, which included sisters Annika and Ainsley, who made a sp
 
 Team Russell is a father-and-sons team from Pittsburgh, Pennsylvania who started playing about five years ago. Brothers Mason and Liam enjoy winning, and playing on a team with each other and dad Mark only increased the pressure they put on themselves to do well.
 
-![](http://media.wizards.com/2018/events/gpcol18/gpcol18_russell.jpg)
+![](https://i.ormos.uk/6e/dd/6edd7ae66d903c54af8a82626e0b0635fb1c4d9c489c5d1a234a33f913e5aeb6.jpg)
 
 Ken, Dane, and Haven Barker formed another father-and-sons team at GP Columbus. Ken learned *Magic* at a conference, and when he brought it home and taught it to his sons, it sparked a rivalry that led to them covertly buying and trading cards in an attempt to always lead the at-home standings. Today, though, they played together as part of team Barker/Barker/Barker.
 
-![](http://media.wizards.com/2018/events/gpcol18/gpcol18_barker.jpg)
+![](https://i.ormos.uk/c4/27/c42707c1c191394a6e12c82945f5d1196a589f2e314ce2ed8fd1b4e1f971d95a.jpg)
 
 Team Becker included Andrew, Matthew, and Jason, three brothers from Gary, Indiana. They’ve been playing since 2010, when Andrew learned the game from high school friends and then taught it to his brothers.
 
-![](http://media.wizards.com/2018/events/gpcol18/gpcol18_becker.jpg)
+![](https://i.ormos.uk/f1/3f/f13fb3aa52e7ec7493a8428e8eaf9f97aa23051c5abe6760ac2451ce88d70a6e.jpg)
 
 Brothers Scott, Andy, and Henry Ferguson were a second three-brother team, this one from Cincinnati. Dominaria’s a familiar plane for them, as they started playing during Onslaught.
 
-![](http://media.wizards.com/2018/events/gpcol18/gpcol18_ferguson.jpg)
+![](https://i.ormos.uk/e7/56/e756ebf7ea7cbbc65c1b5c7b8871013f23c9ea8f9fb4440c34dec6343d0513a3.jpg)
 
 # Getting to Know Dominaria
 
@@ -126,13 +126,13 @@ Hall of Famer Paulo Vitor Damo Da Rosa chose [Lyra Dawnbringer](https://web.arch
 
 And, okay, this last one isn’t technically a legendary creature, but level two judge Jacob Milicic, who’s playing these weekend as part of an all-judge team, did have some awesome stories about using [The Mirari Conjecture](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Mirari%C2%A0Conjecture) with [Fight with Fire](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fight+with+Fire) or [Jaya's Immolating Inferno](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jaya%27s+Immolating+Inferno), one of the new series of legendary sorceries, to kill his opponents out of the blue (or out of the red, as the case may be).
 
-![](http://media.wizards.com/2018/events/gpcol18/gpcol18_milicic.jpg)
+![](https://i.ormos.uk/16/bc/16bc81e3835e425d45b27f1a69a4d05ce2e0937771df9e6cbfe4d93b78ec6375.jpg)
 
 # Undefeated Teams
 
 Over 440 teams started Day 1, ready and eager to play the eight rounds ahead of them. At the end of those eight rounds, only a single team stood undefeated.
 
-![](http://media.wizards.com/2018/events/gpcol18/gpcol18_kuprewicz-bush-rolen.jpg)
+![](https://i.ormos.uk/c9/fa/c9fa5aaa85496968330fb83e3a1a8a1cba7584f1d9105edb903f0352f92a64f3.jpg)
 
 Sam Kuprewicz, James Bush, and Ryan Rolen are midwestern players, Kuprewicz and Bush from Chicago and Rolen from Milwaukee, who have been testing, playing, and competing together for years.
 

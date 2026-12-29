@@ -87,7 +87,7 @@ render_recovery:
 ---
 I get. I can't wait, either. I know you're anxious, excited, and ready. I am too. The [*Gatecrash* Prerelease](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) events are this weekend, and I know where I'll be heading to play. [I'm sure you do, too](https://web.archive.org/web/20130122000000/http://locator.wizards.com/). There's plenty of awesome in *Gatecrash*. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf231_frontline_medic.jpg) 
+![](https://i.ormos.uk/dd/36/dd3629eed79a86f533c0dff87066b1bb8b0b4b269d8ea8b5f21445fefb5763ef.jpg)
 
 Frontline Medic | Art by [Willian Murai](https://web.archive.org/web/20130122000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22willian%20murai%22])
 
@@ -177,7 +177,7 @@ High Priest of Penance and Treasury Thrull are a bit slower, but the Orzhov know
 
 It's tempting to look only for splashy, powerhouse creatures, but Frontline Medic is a nice hireling for aggressive decks. Insurance against things like Aurelia's Fury, while opening up a fearless attack, lets even cheap creatures do their thing as a hireling.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf231_combo_2.jpg) 
+![](https://i.ormos.uk/15/e8/15e8bf193639262eaea788222ece720ed181bac33323bdef06781521154398fc.jpg)
 
 *Rubblehulk, Luminate Primordial, Diluvian Primordial, Sepulchral Primordial, Molten Primordial, Sylvan Primordial* 
 
@@ -185,7 +185,7 @@ It's tempting to look only for splashy, powerhouse creatures, but Frontline Medi
 
 Rubblehulk and the Primordials —Luminate Primordial, Diluvian Primordial, Sepulchral Primordial, Molten Primordial, and Sylvan Primordial—are just the tip of the power-packed iceberg. While the Primordials have sweet spells attached to them, Rubblehulk is just going to be huge. Any of these creatures will leave an impact on the game, particularly when it's an off-color option. Getting to cast opponents' spells feels nice for a red-green deck, just as having a massive, tramping fatty is special for a blue deck.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf231_combo2.jpg) 
+![](https://i.ormos.uk/0a/d9/0ad94f6b4ab23f95d25bb69b99697e06091c327d45bfba0652ce6acab5d951d6.jpg)
 
 What do Lord of the Void, Hellkite Tyrant, and Giant Adephage have in common? Each has a powerful combat damage trigger. If your deck can get a creature to attack through defenses, or you need to find a way to go on the offensive, these are the types of creatures you look for. 
 
@@ -205,6 +205,6 @@ Don't forget to [choose your guild](https://web.archive.org/web/20130814161131/h
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Top_2.jpg) 
+![](https://i.ormos.uk/b3/20/b320728ce5b2bf1ce50035992dc7e7ec92cb2268383ad4f0575ba624481122d7.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_LeftOfButton01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Button01_Static.jpg)](https://web.archive.org/web/20130819074859/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo) ![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_RightOfButton01.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Middle.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_LeftOfButton02.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Button02_Static.jpg)](https://web.archive.org/web/20130809044838/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/gatecrash)
+![](https://i.ormos.uk/8d/f7/8df7bf2c6a0ce2a34b619e2222c594aae462c4d74979f68806b06e9442b9e755.jpg) [![](https://i.ormos.uk/df/6d/df6d579ed9cc8070310153887c3b3933f20758ef0cfdb43991f91ed21139db0b.jpg)](https://web.archive.org/web/20130819074859/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo) ![](https://i.ormos.uk/e6/61/e661a8b85a843742bf309f225c20ea17d58e092255121a28fa81b18862119515.jpg) ![](https://i.ormos.uk/68/d3/68d3577281f39cc284d3b1e96a8ef520433aa74512b32b65092fdabc2aa9cbc7.jpg) ![](https://i.ormos.uk/2a/89/2a8924ab7e337afb75dd2d881653e54eaacc3560e5654ae806c76e8d9dce7c11.jpg) [![](https://i.ormos.uk/d0/a8/d0a8067de72fab0996f8f369775686841fde596ba2120693f3a1dbadb8648fb8.jpg)](https://web.archive.org/web/20130809044838/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/gatecrash)

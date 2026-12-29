@@ -85,7 +85,7 @@ Then there are a few basic ways you can get cards in *MTG Arena*—in booster pa
 *   **Wildcards** are special cards that have a chance to appear in the place of each card at any rarity in every booster you open. Wildcards have their own rarity of common, uncommon, rare, and mythic rare. You can redeem a Wildcard one-to-one for a card at that same rarity.
 *   **The Vault** adds yet another layer of excitement to booster opening. Every time you open a booster, you earn progress toward unlocking The Vault. When you would collect a fifth copy (or more) of a card, you earn vault progress instead of adding that card to your collection. We are testing the rewards you can earn each time you open The Vault. We will start by awarding a number of Wildcards. We'll likely change the exact mix over time and during testing to get the balance correct and keep things exciting.
 
-![Storm the Vault](https://media.wizards.com/2018/images/daily/cardart_RIX_Storm-the-Vault.jpg)
+![Storm the Vault](https://i.ormos.uk/8f/7b/8f7b016c06149e4900fcb1f650c4fb903bb6894db7d663b5e1ee90f1636efdf8.jpg)
 
 [Storm the Vault](https://web.archive.org/web/20180117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Storm+the+Vault) | Art by [Victor Adame Minguez](https://web.archive.org/web/20180117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Victor+Adame+Minguez%22%5d)
 

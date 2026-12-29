@@ -68,53 +68,53 @@ If you'd like to put a face with each name, click below to meet our commentators
 
 ## Click to Reveal
 
-![](http://media.wizards.com/2017/images/daily/authorpic_benhayes.jpg)**BH** – Ben Hayes, Set Design lead
+![](https://i.ormos.uk/f9/17/f9175b9fde0455c82dd97a8f2b968a1fde3248c9f84da6717727682fccd992e0.jpg)**BH** – Ben Hayes, Set Design lead
 
 ![](https://i.ormos.uk/83/86/8386d3a0352f0f9c64abd141f66759ae4107f3d1b9d039051babb58d6b05c5b3.jpg)**MAGO** – Mark Gottlieb, set designer
 
 ![](https://i.ormos.uk/10/d0/10d0efafaed92172c7bb146c04b6e71f82b6edbef0b7f8b7586ffbb4adaca9c1.jpg)**SPS** – Sam Stoddard, designer
 
-![](http://media.wizards.com/2016/images/daily/authorpic_Eli-Shiffrin.jpg)**ELI** – Eli Shiffrin, set designer and rules manager
+![](https://i.ormos.uk/dd/5b/dd5b36ed5c5c918218371bda13c7064cf292be614b36fc53d9679ecd6b71588e.jpg)**ELI** – Eli Shiffrin, set designer and rules manager
 
 ![](https://i.ormos.uk/82/2b/822b917034ff4543ec86ea9e0a479c80f7232f507471856a098422ca9b0c809b.jpg)**ID** – Ian Duke, Play Design lead
 
-![](http://media.wizards.com/2015/images/daily/Bryan_Hawley.jpg)**BRYAN** – Bryan Hawley, play designer
+![](https://i.ormos.uk/8b/f8/8bf8b99d2d2a4ae192213f9c95a86e8da8d4ac6707a5b2e0affb9ff0d7f517a5.jpg)**BRYAN** – Bryan Hawley, play designer
 
-![](http://media.wizards.com/images/magic/daily/authorpics/authorpic_jamessooy.jpg)**ROSEJ** – James Rose, *MTG Arena* designer
+![](https://i.ormos.uk/7f/82/7f82c12d21888d98f4b1bacce004711c832de13227d4c1fa72a03be980e9664f.jpg)**ROSEJ** – James Rose, *MTG Arena* designer
 
-![](http://media.wizards.com/2016/images/daily/mfiles_glenn-jones.jpg)**GJ** – Glenn Jones, set designer and editor
+![](https://i.ormos.uk/5c/bf/5cbfaea6502ae9342b6d573f9edd9b8ccac53be3a0cd16066f3c4780e4e7397c.jpg)**GJ** – Glenn Jones, set designer and editor
 
-![](http://media.wizards.com/2016/images/daily/Jules_Robbins.jpg)**JDR** – Jules Robins, designer
+![](https://i.ormos.uk/35/43/35438afe971b374c1becc398c36ffbc0f53d897202a99416ae4bdb18ebb4f244.jpg)**JDR** – Jules Robins, designer
 
-![](http://media.wizards.com/2017/images/daily/authorpic_natmoes.jpg)**NKM** – Nat Moes, editor
+![](https://i.ormos.uk/58/18/58182c8f04c91d292b0c044d72c2c3a5c48f40a95f28905aeed0ac4f507059d4.jpg)**NKM** – Nat Moes, editor
 
 ![](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg)**GSV** – Gavin Verhey, product architect
 
 ![](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg)**MJJ** – Mons Johnson, *Duel Masters* lead developer
 
-![](https://media.wizards.com/2016/images/daily/mfiles_melissa-detora.jpg)**MDT** – Melissa DeTora, set designer
+![](https://i.ormos.uk/19/49/1949645a01d310c86c6b0ac3edcf907cff356780740f155304fc31430b5cc543.jpg)**MDT** – Melissa DeTora, set designer
 
 ![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg)**AP** – Adam Prosak, play designer
 
 ![](https://i.ormos.uk/a9/0c/a90c93246e1c543ad1616b44e6648d77c13eeeea6364f3d3e7fbe09ed759b875.jpg)**DEL** – Del Laugel, principal editor
 
-![](https://media.wizards.com/2017/images/daily/authorpic_andrewbrown.jpg)**ABRO** – Andrew Brown, play designer
+![](https://i.ormos.uk/ae/44/ae44f5efd1b347b79dac49271ca1bb3fe5f3043d0369f06e99b86aa894d36fc6.jpg)**ABRO** – Andrew Brown, play designer
 
-![](http://media.wizards.com/2015/images/daily/authorpic_ethanfleisher.jpg)**EEF** – Ethan Fleischer, designer
+![](https://i.ormos.uk/39/49/3949c350f34b7a828d48a053045a7bc1cd1619c5e23b3276653cb8b0dea83f04.jpg)**EEF** – Ethan Fleischer, designer
 
 ![](https://i.ormos.uk/2c/11/2c11e3c83c00b431c9ce63bd3fec77756dcb56c64267c66df8a0bdfce240983d.jpg)**TABAK** – Matt Tabak, senior editor
 
-![](https://media.wizards.com/2018/images/daily/authorpic_andrewveen.jpg)**VEEN** – Andrew Veen, *Duel Masters* designer/developer and part-time play designer
+![](https://i.ormos.uk/51/aa/51aa2e9958b47d78a992a5980d1d517432ec548b1682adc045d48830f8382a78.jpg)**VEEN** – Andrew Veen, *Duel Masters* designer/developer and part-time play designer
 
 ![](https://i.ormos.uk/92/ce/92ceeab73eb3a7f33920535b070768559eb14c5b512cccee052bbb624575be15.jpg)**MJG** – Mark Globus, product architect
 
 ![](https://i.ormos.uk/79/aa/79aa3f6b0ec8239d064b1235bef8d373790b129748e7bd8799b2a49b5c5581d8.jpg)**TJA** – Tim Aten, former editor
 
-![](https://media.wizards.com/2018/images/daily/authorpic_markheggen.jpg)**MKH** – Mark Heggen, product architect
+![](https://i.ormos.uk/39/05/390500c79b7d105f628af96a891a7c678b36989106ae611cc43d5be0897a4fec.jpg)**MKH** – Mark Heggen, product architect
 
-![](https://media.wizards.com/2017/images/daily/authorpic_peteingram.jpg)**PI** – Pete Ingram, former play designer
+![](https://i.ormos.uk/60/a8/60a81e81e91ef2acf42ca5339fe5ba2a92e1bddc09c029fc0c4943ee62560990.jpg)**PI** – Pete Ingram, former play designer
 
-![](http://media.wizards.com/2015/images/daily/RND_Alexis-Janson.jpg)**AEJ** – Alexis Jansen, *MTG Arena* developer, and winner of the *Great Designer Search 1*
+![](https://i.ormos.uk/00/a0/00a03128262eb4890dc04da58dcc600f42cd492f0cce99ab77b4b74979371f93.jpg)**AEJ** – Alexis Jansen, *MTG Arena* developer, and winner of the *Great Designer Search 1*
 
 * * *
 

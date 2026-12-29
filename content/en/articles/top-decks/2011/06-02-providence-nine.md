@@ -245,7 +245,7 @@ So this week we are going to recap the Legacy Top 8 from last weekend's [Grand P
 
 First up, Legacy:
 
-![](http://media.wizards.com/images/magic/daily/td/td145_chart.jpg) 
+![](https://i.ormos.uk/45/ee/45ee9f02dc661b182afadab2e2b5bf4758b41fda596742f9b0986d29b05d0c61.jpg)
 
   
 
@@ -340,7 +340,7 @@ We might as well start with our star, James Rynkiewicz's surprising Bant deck. T
 
 Force of Will is the pinnacle of Legacy Tier One, almost universally considered the best card in the format (or perhaps sharing that title with Brainstorm), with the vast majority of Open Series event winners since the banning of Survival of the Fittest playing Force of Will, and generally both cards. So James eschewing it this time around was a statement... And people certainly noticed.
 
-![](http://media.wizards.com/images/magic/daily/td/td145_noForce.jpg) 
+![](https://i.ormos.uk/38/86/388621a24f67e6086fc3012a35110796f6ba6e7d81ac8cce714bb2d23b93e039.jpg)
 
   
 
@@ -348,13 +348,13 @@ This is not to say that James had no permission... He ran both Daze and Mental M
 
 Enough about what it doesn't have. How does this deck actually work?
 
-![](http://media.wizards.com/images/magic/daily/td/td145_gSun.jpg) 
+![](https://i.ormos.uk/8d/42/8d42fddc4c3c34111f53624d0b199b7a300a8f1fcaf16fceb8214d61a44b5c2b.jpg)
 
   
 
 Per the section header, this deck gets most of its edge from acceleration, both traditional in the form of Birds of Paradise / Noble Hierarch at the one, and from Green Sun's Zenith. Green Sun's Zenith is "another" one-mana accelerator on the first turn, allowing James to procure Dryad Arbor and set up for three mana on turn two. Of course, in addition to getting ready for a fast Knight of the Reliquary, we have some supplementary tricks. Lead off on Tropical Island to Daze while tapped out, while still having sufficient mana for Tarmogoyf... or the Savannah in hand for Qasali Pridemage or Stoneforge Mystic on the two, etc.
 
-![](http://media.wizards.com/images/magic/daily/td/td145_3Cards1.jpg) 
+![](https://i.ormos.uk/fb/a5/fba55723d093f61b0b742cc6c68ef2658dc5e104b4920f83b3f10f0734859d8e.jpg)
 
   
 
@@ -841,7 +841,7 @@ Merfolk is a deck that thrives in a format of control and combo decks. You can g
 
   
 
-![](http://media.wizards.com/images/magic/daily/td/td145_stnadstill.jpg) 
+![](https://i.ormos.uk/9f/b0/9fb08b7ff9c753e8750fa6f018f6b136fac23e5fa5e46f9555f83cb05f93d997.jpg)
 
   
 

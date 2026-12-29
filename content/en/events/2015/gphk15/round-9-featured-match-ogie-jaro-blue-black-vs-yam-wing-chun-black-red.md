@@ -68,7 +68,7 @@ Jaro reloaded with [Aspiring Aeronaut](https://web.archive.org/web/2015080800000
 
 In the meantime, Yam was drawing nothing relevant and could only stare at the useless [Sigil of Valor](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigil+of+Valor) he was unable to utilize. When Yam tried to add Thopter Engineer to the board, a timely [Clash of Wills](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clash+of+Wills) shut out any chances of recovery.
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D1_Ogie_Jaro.jpg)  
+![](https://i.ormos.uk/45/cc/45cc8a696ba0dd48baf2168270c03106de98baa2ac3e84445b289a2f313b5fae.jpg)\
 *Ogie Jaro smiles for the camera, posing with a token of his precious daughter.*
 
 **Ogie Jaro 1 – Yam Wing Chun 0**
@@ -91,7 +91,7 @@ Both players kept their initial seven and the final game of the day began.
 
 Yam kickstarted with [Dragon Fodder](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Fodder) and [Ghirapur Gearcrafter](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghirapur+Gearcrafter), but found himself most unfortunately stuck on a trio of Mountains and no black mana sources.
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D1_Yam_Wing_Chun.jpg)  
+![](https://i.ormos.uk/5f/f2/5ff238bbf97a2888c45b631a1bc5ddd0bc5b3f4cf8b380bcc09b89db7b6563a4.jpg)\
 *Yam Wing Chun flicks his cards profusely, hoping for a miracle recovery.*
 
 Jaro dropped [Throwing Knife](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Throwing+Knife), and then recruited [Harbinger of the Tides](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harbinger+of+the+Tides) to unsummon one of the Goblin tokens. He also cast Reave Soul on [Ghirapur Gearcrafter](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghirapur+Gearcrafter) and forced the trade by turning his Merfolk into a 4/2.

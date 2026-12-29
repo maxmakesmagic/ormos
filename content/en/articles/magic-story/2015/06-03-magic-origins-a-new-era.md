@@ -126,42 +126,42 @@ In addition to the changes to how we tell story, there are also some new faces o
 
 > * * *
 
-![](http://media.wizards.com/2015/images/daily/StoryTeam_DougBeyer.jpg)
+![](https://i.ormos.uk/8d/d6/8dd6593927ee41fe07b9ffffd2abe9ccd7f59dba842cb959c5c9ac9cf618aea7.jpg)
 
 **Doug Beyer** — Doug is the senior writer on the creative team—a seasoned veteran, and a dedicated steward of *Magic* creative. You should check out [his Tumblr](http://dougbeyermtg.tumblr.com/), where he talks about things related to *Magic* story. Doug has worked on *Magic* creative since 2006 and been a part of worldbuilding for every set since that time. He was the design lead for *Magic 2013* and has served as creative liaison on numerous design and development teams including *Innistrad*, *Return to Ravnica*, and *Theros*. He's creative lead for the block that begins in late 2016 (just wait, it's going to be amazing).
 
 > * * *
 
-![](http://media.wizards.com/2015/images/daily/StoryTeam_KellyDigges.jpg)
+![](https://i.ormos.uk/f6/d7/f6d7671e5c9248d5b18052c955d1e28e6c260006f8166bd93e20ac6ce48e5eed.jpg)
 
 **Kelly Digges** — Kelly Digges has worked at Wizards since 2006, and he has an incredible knowledge of *Magic* lore. He's been an event text-coverage editor, card editor, copyeditor for DailyMTG.com, copyeditor *and* managing editor for DailyMTG.com, card editor again, and now creative designer. He's also served on design and development teams for a number of sets. He joined the story team last year after moonlighting on Uncharted Realms, and we've been thrilled to add someone with his experience to the team.
 
 > * * *
 
-![](http://media.wizards.com/2015/images/daily/StoryTeam_JennaHelland.jpg)
+![](https://i.ormos.uk/eb/9c/eb9ca869fe217ffd8e9d19c9666007199aaa55a4e7b44aefa053b7fc1013a937.jpg)
 
 **Jenna Helland** — I've been working on *Magic* for seven years. Some of my favorite projects have been concepting *Innistrad*, worldbuilding for *Return to Ravnica*, and writing Elspeth's story. Last year, I became manager of the story team. It gives me less time for writing, but it's a privilege to helm this amazing crew.
 
 > * * *
 
-![](http://media.wizards.com/2015/images/daily/StoryTeam_KimberlyKreines.jpg)
+![](https://i.ormos.uk/7f/37/7f377fcb2a3d909b8c953d15f3d1c65e68f3586758ee76ea9fc5de9dbc3b9b9d.jpg)
 
 **Kimberly Kreines** — Kimberly Kreines started at Wizards in June of 2014. Before she joined the team, she was a screenwriting professor, freelance author, and a neuroscientist. She says her favorite thing about working at Wizards is that she spends her time thinking about storytelling with a team who are just as passionate about writing as she is. A talented and relentless writer, she has demonstrated a knack for getting inside our character's heads and bringing them to life.
 
 > * * *
 
-![](http://media.wizards.com/2015/images/daily/StoryTeam_AriLevitch.jpg)
+![](https://i.ormos.uk/31/4c/314c96ad094be448b61de1d4fa322fa960f63fd317d8b997ea5903d1257b68c4.jpg)
 
 **Ari Levitch** — Ari has been with the team since 2013. Before Ari joined Wizards, he was a history teacher with a passion for writing, comics, and storytelling. Since he joined the team, he's brought that same passion to his worldbuilding, creative-text coordination, and concepting. Most importantly for this article, Ari was the creative lead for *Magic Origins*. This was his first time as creative lead. He says he was particularly excited about this project because he's always been intrigued by how a character's origin story establishes their motivation, and ultimately defines who they are.
 
 > * * *
 
-![](http://media.wizards.com/2015/images/daily/StoryTeam_MelLi.jpg)
+![](https://i.ormos.uk/71/91/7191ef47215ffee816c6e5a51065132885c12c456a44003e316280ad5d9350c3.jpg)
 
 **Mel Li** — Mel joined the Story Team in April. Previously, she was a postdoc in bioengineering and has been an avid *Magic* player since *Revised Edition*. She's says she's excited to be able to work with such a talented team on her favorite game.
 
 > * * *
 
-![](http://media.wizards.com/2015/images/daily/StoryTeam_JamesWyatt.jpg)
+![](https://i.ormos.uk/84/4d/844d8002c32bdf41c348d41b99b977007d879c10ebce587d600c2442b2de2e82.jpg)
 
 **James Wyatt** — James Wyatt started at Wizards in January of 2000. He worked on *Dungeons & Dragons* until June of last year. He's the author of five D&D novels, including the *Draconic Prophecies* trilogy set on the world of Eberron and award-winning D&D game products, including the *Eberron Campaign Setting*. For the latest edition, he was the lead writer for the *Player's Handbook* and a primary designer for the *Dungeon Master's Guide*. He's a master text wrangler, a veteran worldbuilder, and a Commander aficionado.

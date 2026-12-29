@@ -56,7 +56,7 @@ Any number of things influence a player when they sit down to draft a set of *Ma
 
 For 19th-ranked Mike Sigrist, sometimes his decision is even influenced by whom he's drafting with to start Day Two at Grand Prix Dallas/Fort Worth.
 
-![](http://media.wizards.com/2015/events/gpdal15/gpdfw2015_Sigrist-drafting.jpg)  
+![](https://i.ormos.uk/c2/d8/c2d897032e2d24b7f7d41e0df559a1f5e0b872b474bfa52432de1907869583df.jpg)\
 *No. 19 Mike Sigrist looks over a pack in the first draft of Grand Prix Dallas/Fort Worth.*
 
 Upon opening up his first pack and looking at [Lightning Javelin](https://web.archive.org/web/20150726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Javelin) and [Separatist Voidmage](https://web.archive.org/web/20150726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Separatist+Voidmage), Sigrist was faced with a tough choice right off the bat. On the one hand, Javelin is one of the best removal spells in the set and many times is an easy first pick. On the other, he knew that the player two seats to his right — 12th-ranked Josh Utter-Leyton — had a strong preference for red in the format. With Utter-Leyton passing cards to Sigrist for two of the three packs, he had a strong incentive to stay out of the color.
@@ -85,7 +85,7 @@ In the end, Sigrist ended up with what he described as a mediocre deck, though i
 
 Sigrist isn't the only player to think that way. Pro Tour *Fate Reforged* Top 8 competitor Jesse Hampton prefers to base his deck in white, and he got that opportunity on Sunday, drafting a black-white that eschewed the color combination's traditional enchantment theme in favor of efficient creatures. At a table full of some of the game's best — Jamie Parke, Michael Simon and Don Van Ravenzwaaij joined Sigrist, Utter-Leyton and Hampton at the table — Hampton's deck of economical creatures and removal spells seemed to have an edge, as he took down Utter-Leyton's red-black deck in the first round.
 
-![](http://media.wizards.com/2015/events/gpdal15/gpdfw2015_Jesse-Hampton-drafting.jpg)  
+![](https://i.ormos.uk/7a/80/7a8031126e3fff44e99c59156549366b10274991c70de4435bacbf24a5064636.jpg)\
 *Jesse Hampton*
 
 "The packs on my side were very strong," he said of the draft. "I have two [Blood-Cursed Knight](https://web.archive.org/web/20150726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood-Cursed+Knight), and even without the enchantments it's a strong creature. Of course, if you ever turn it on then it's great. Early on I tried to go blue with a [Sigiled Starfish](https://web.archive.org/web/20150726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigiled+Starfish) — that's the best uncommon in the set — but I'm still very happy with my deck."

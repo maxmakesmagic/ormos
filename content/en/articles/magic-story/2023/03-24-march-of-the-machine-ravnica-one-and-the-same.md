@@ -93,7 +93,7 @@ Now, I watch what we do through the haze of memory and dream. Watching us now, r
 
 ***I sit side-saddle on a great branch of the greatest tree, a gleaming limb of the mighty Realmbreaker, guiding it through Ravnica's slate-gray sky, descending the branches like a claw of slow-moving lightning. From up here I can hear the public panic, see clusters of flesh skitter like rats through the streets. The trifold structure of the Azorius Senate looms ahead and I smile, so many reasons to flatten it, so many methods. I choose the simplest one and order a branch to dive straight through its center. What dust and clouds arise in the impact are softened by the rain, and we can see the branch probe the insides of the Senate like a finger in a wound. We are delighted.***
 
-![](https://media.wizards.com/2023/images/daily/LhaJg0Ro7UeW.png)
+![](https://i.ormos.uk/2e/a7/2ea70243176470b68dddf91a2e4677c84d13cfb2b8c8fc23bdbaca4d35838c87.png)
 
 Art by: [Leon Tukker](https://web.archive.org/web/20230324000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Leon%20Tukker%22])
 
@@ -172,7 +172,7 @@ It is night on Ixalan, and I sing to the vast and buzzing jungle. Our little din
 
 ***Fortunately, a cohort of Selesnyan warriors tear through a hole in the maze*—how strange to see them down here!—*we are amused, how quaint their vision of unity is. They think they march as one, but they don't know what one is.***
 
-![](https://media.wizards.com/2023/images/daily/UdLdW37er3fE.png)
+![](https://i.ormos.uk/e2/63/e263e92bfbaa2bd8e3838e4689a0db97c1d72e0bef3fa59508473bfdeff911cd.png)
 
 Art by: [Artur Nakhodkin](https://web.archive.org/web/20230324000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Artur%20Nakhodkin%22])
 
@@ -214,7 +214,7 @@ To our right, where the south wall used to be, the city is in shambles. The Inva
 
 ***This headache is getting worse. Below me, I see many guilds running in terror, but others running in curiosity—a fleeing gaggle of Orzhov bankers takes off in one way while a few Simic biomancers approach as volunteers, curious with this new form of biomancy. A handful of Izzet we don't blind attempt to study the oil, naïve to the risk as they smear it between their fingers. I motion to welcome them.***
 
-![](https://media.wizards.com/2023/images/daily/xn0loSn8Z6us.png)
+![](https://i.ormos.uk/83/b9/83b9a60080d76c2cfff8febf874a23d9d655a46d42a28dacd59bb99db0e62c90.png)
 
 Art by: [Alex Brock](https://web.archive.org/web/20230324000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Alex%20Brock%22])
 

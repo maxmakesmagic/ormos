@@ -86,4 +86,4 @@ If you want to read the novel and get all the details in narrative form, that's 
 
 [![](https://i.ormos.uk/3f/db/3fdbd42bc50006870ed5e5231a971fddf930e6481b305c2f9452dc4d031bc9f7.jpg)](http://www.amazon.com/journey-into-nyx-godsend-part-ebook/dp/b00jnpf4ja/ref=sr_1_3?s=books&amp;ie=utf8&amp;qid=1398988543&amp;sr=1-3)
 
-[![](http://media.wizards.com/images/magic/daily/arcana/arc1493_nook_active.jpg)](http://www.barnesandnoble.com/w/journey-into-nyx-godsend-part-ii-jenna-helland/1119220726?ean=9780786965670)
+[![](https://i.ormos.uk/2d/e8/2de8e689c757bbd8e7fd832d6df03d893ece8ebba6284040638ef3d2ff545868.jpg)](http://www.barnesandnoble.com/w/journey-into-nyx-godsend-part-ii-jenna-helland/1119220726?ean=9780786965670)

@@ -217,7 +217,7 @@ render_recovery:
 ---
 Making the most with the least available is an admirable goal. Thousands of stories, both fiction and non, revolve around the success of ingenuity borne from missing resources. It's a well-worn trope that is personified by the titular character of the [1980s television series *MacGyver*](http://en.wikipedia.org/wiki/macgyver). 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf224_ghave_guru_of_spores.jpg) 
+![](https://i.ormos.uk/29/6c/296cf9eadf8158834b1e5817e6e6558b91284987510b991b041e83006444f566.jpg)
 
 Ghave Guru of Spores | Art by [James Paick](https://web.archive.org/web/20121204000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22james%20paick%22])
 
@@ -335,7 +335,7 @@ One of the reasons I use [a prescreened pile of cards](/en/articles/seriousfun/2
 *   Strangleroot Geist
 *   Young Wolf
 
-![](http://media.wizards.com/images/magic/daily/sf/sf224_creatures.jpg) 
+![](https://i.ormos.uk/bb/33/bb338a4aa8161edb6df4e0b22bb8634b7f71f3063c2ec4a671b826bdc968cf0d.jpg)
 
   
 
@@ -391,7 +391,7 @@ All of these swaps result from things I want to do better. I want to find what I
 
 Moving up the rarity line lets me add all sorts of things that I like more. While cards like Spare from Evil and Intangible Virtue can do a lot for tokens, it's easy to see how Collective Blessing and Cathars' Crusade work in bigger ways. Cards like Vitu-Ghazi Guildmage are the best available at uncommon, but Parallel Lives is the token card. Going bigger feels good. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf224_better.jpg) 
+![](https://i.ormos.uk/76/90/76908236db1222e7aeca3970f608df70a874afcffcbdaa18b133ed8df9e84560.jpg)
 
   
 
@@ -510,7 +510,7 @@ Tweaking the lands makes sense as we've increased our commitment to black and wh
 
 You don't need every card to be the coolest rare you can find, but choosing which you want to include the most yields a dramatic difference. Nineteen of one hundred cards is a fair chunk to change, and it should show in how the deck feels when playing it.
 
-[![](http://media.wizards.com/images/magic/daily/sf/sf224_mtgo.jpg)](https://web.archive.org/web/20130622061216/http://www.wizards.com/magic/digital/magiconline.aspx?x=mtg/digital/magiconline/download) 
+[![](https://i.ormos.uk/58/d1/58d179666b48adb0d360ea16295bfc857f5a424e6c2a519e7987011f0578d508.jpg)](https://web.archive.org/web/20130622061216/http://www.wizards.com/magic/digital/magiconline.aspx?x=mtg/digital/magiconline/download)
 
   
 
@@ -560,7 +560,7 @@ I pounced.
 
 With Golgari Decoy, Ring of Valkas, and Phantom General in hand, and the mana to play them all, I scored an exact 24 damage alpha strike against the Maelstrom Wanderer player. Just as I had been planning for a few turns, saving things for a one-shot wonder worked. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf224_pounce.jpg) 
+![](https://i.ormos.uk/60/34/603436aa4d91c670dcd39564a898bd7a056ff4959844aab6f3953dced7017c33.jpg)
 
   
 
@@ -580,6 +580,6 @@ Join us next week when we launch into one hell of a party. You're attending whet
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Top.jpg) 
+![](https://i.ormos.uk/7b/a8/7ba8e27def8e622359160b196a7eb150b7c0445ebac192b4297895936d4745e8.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20130709061619/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/returntoravnica/productinfo) [![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20121204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&set=[%22Return%20to%20Ravnica%22])
+[![](https://i.ormos.uk/4e/db/4edb5adbc1813e89efc1723d254f487220c70b1d0556c71934deebcbd51a7bab.jpg)](https://web.archive.org/web/20130709061619/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/returntoravnica/productinfo) [![](https://i.ormos.uk/c0/e4/c0e43759660621d7f8ee70ca40d6e96a07ffd5dfc2b12dff3c8b14ed7a33bb77.jpg)](https://web.archive.org/web/20121204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&set=[%22Return%20to%20Ravnica%22])

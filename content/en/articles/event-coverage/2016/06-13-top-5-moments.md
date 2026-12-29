@@ -68,7 +68,7 @@ Those people would be wrong.
 
 Zac Elsik and Eric Rill were among those who proved that you can innovate and Legacy and find success. Both advanced to Day 2 with unique decks, Elsik porting Lantern Control into [Legacy](/en/events/2016/gpcol16/legacy-lantern-with-zac-elsik) and Rill piloting an [Edric, Spymaster of Trest](https://web.archive.org/web/20160613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Edric%2C+Spymaster+of+Trest) deck that also integrated [Vengevine](/en/events/2016/gpcol16/deck-tech-cloudvine-with-eric-rill). While both decks have some room to grow — whether it be more removal in Elsik's deck or a possible shift to [Natural Order](https://web.archive.org/web/20160613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Natural+Order) in Rill's —they showed that you don't have to follow the established metagame to find success.
 
-![](http://media.wizards.com/2016/events/gpcol16/gpcol16_lantern_elsik.jpg)
+![](https://i.ormos.uk/38/95/389566ca7d109ebde70262169b8b82743d7200aab689900ede2ba63fe755a5e6.jpg)
 
 * * *
 
@@ -76,7 +76,7 @@ Zac Elsik and Eric Rill were among those who proved that you can innovate and Le
 
 The race for the Grand Prix Master spot at the 2016 World Championship was already tight entering the double Legacy weekend in Columbus and Prague, and it seemed inconceivable that the four-way race for first between Tomoharu Saito, Brian Braun-Duin, Seth Manfield and Reid Duke could get any more exciting.
 
-![](http://media.wizards.com/2016/events/gpcol16/m_GP_COL16_Duke.jpg)
+![](https://i.ormos.uk/1b/3f/1b3fa4ed7d28171d9009a3147f0f57906bd3b962da036e5814e3be6ec6cc58b4.jpg)
 
 But, somehow, that's exactly what happened. Saito picked up two points in Prague while Duke completed a 6-0 run on Sunday to pull himself into contention. Heading out of the tournament, Saito at Braun-Duin stand tied for the lead at 47 points, with Duke sitting one back at 46 and Manfield in the thick of things with 45.
 
@@ -88,7 +88,7 @@ Jarvis Yu won the last North American Legacy Grand Prix, taking down Grand Prix 
 
 He proved Sunday that it was no fluke, as he took an updated version of Lands — Shadows Over Innistrad's [Tireless Tracker](https://web.archive.org/web/20160613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker) made an appearance — back to the Top 8 in Columbus. It was a momentous achievement for Yu, but one that he hoped was only a stepping stone. With a win in the quarterfinals, Yu would lock up Gold in the Pro Players Club this year, a threshold he's been shooting for all season.
 
-![](http://media.wizards.com/2016/events/gpcol16/m_GP_COL16_Jarvis.jpg)
+![](https://i.ormos.uk/f0/60/f06020f6fc0e46a1ea0a7e400e3d3c69752531174602334facffd356926de872.jpg)
 
 The only problem? Sixteen-year-old Clay Spicklemire, whose Infect deck dispatched Yu in two quick games in the Top 8.
 
@@ -100,7 +100,7 @@ It may not have ended exactly where Yu had hoped — he'll have a few more chanc
 
 Joe Lossett is a regular on the regional tournament circuit, and he can almost always be found piloting his favorite Legacy deck: Miracles.
 
-![](http://media.wizards.com/2016/events/gpcol16/f_GPCOLUMBUS_16LOSSETTt4.jpg)
+![](https://i.ormos.uk/ef/87/ef8739f41c7d3f5326eddf627600a3b54bfa4110ff9f540677dbf415da7e7158.jpg)
 
 Fresh off his first Grand Prix Top 8 last month, Lossett was riding high entering his most comfortable format, and he showed exactly why in Columbus, breaking into the Top 8 with his trademark deck and then advancing all the way to the finals, with plenty of exciting games along the way.
 
@@ -138,4 +138,4 @@ Lossett sunk in his chair and activated his [Sensei's Divining Top](https://web.
 
 The crowd exploded with applause.
 
-![](http://media.wizards.com/2016/events/gpcol16/m_DSC_0025.jpg)
+![](https://i.ormos.uk/0e/5d/0e5d6c8c080de46c47b762a4b5ad59d4ef164f7ce72a65b1e018dc9a448d2856.jpg)

@@ -78,7 +78,7 @@ Hi, folks! It's time for another edition of From the Lab, and this week I'm doin
 
 Of course, picking a card at random doesn't really fit in with this week's theme, so this time I'm doubling down on the chaos and letting the Gatherer choose two cards at random. Once my tools have been chosen, I'll have to build a deck that uses both of them to win the game.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ChanceEncounter.jpg)
+![](https://i.ormos.uk/a5/7b/a57bb30070c01074b22371759f3234a6380e8eedc2ada5e2b0084758ff2ff3bd.jpg)
 
 [Chance Encounter](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chance+Encounter) | Art by [Mark Brill](https://web.archive.org/web/20150413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mark%20Brill%22%5d)
 

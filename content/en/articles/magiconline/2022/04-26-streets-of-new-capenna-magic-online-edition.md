@@ -91,15 +91,15 @@ As usual, we've added a lot of hotsy-totsy new additions to Treasure Chests that
 
 There are four new *Magic Online*-only promos with amazing new art! As with our other *Magic Online*-only promos, these will replace any previous versions found in Treasure Chests, cubes, and other events:
 
-![New Art Promos](https://media.wizards.com/2022/images/daily/238sndywe1_MTGO%20New%20Art%20Promos.png)
+![New Art Promos](https://i.ormos.uk/30/c4/30c42a4303d7099c1ac77a7f78ead616b709bcee5a6977a38267cb6f61e85ac2.png)
 
 We also have eleven new-to-*Magic Online* promo cards with that delicious retro frame! We hope that these "old but cool" promos help you completely "Old Border" out your existing constructed decks.
 
-![Old Border Promos](https://media.wizards.com/2022/images/daily/238usndy1_MTGO%20Old%20Border%20Promos.png)
+![Old Border Promos](https://i.ormos.uk/49/4c/494c776d4878768646229e33310d2f10e1582b838c07a59603f97de999642793.png)
 
 We've added the five cards from *Secret Lair*'s *Read the Fine Print* drop for a limited time:
 
-![Read the Fine Print](https://media.wizards.com/2022/images/daily/238sdnwe_Read%20the%20Fine%20Print.jpg)
+![Read the Fine Print](https://i.ormos.uk/cd/c2/cdc2a4b9a523173f6b19891307600b54bbc73f63e3e8eab3ba0e89408af2f373.jpg)
 
 We've got a couple of odds-and-ends cards:
 
@@ -138,7 +138,7 @@ Now, let's check out the avatars that are on the up and up in *Streets of New Ca
 
 As usual, we include an avatar in our New Account Starter Kit and Deck Builder's Essentials: *Streets of New Capenna*, which you can find in the store. For this set, we have just the thing to keep handy:
 
-![Brass Knuckles avatar](https://media.wizards.com/2022/images/daily/23sndywe11_Brass%20Knuckles%20Avatar.png)
+![Brass Knuckles avatar](https://i.ormos.uk/30/db/30dbfc17946b010d944f1ca6164f3d3c2ff0c5e6f9a0d70351aef04059f61103.png)
 
 *It's not just the expansion symbol, it's a fashion statement!*
 
@@ -148,7 +148,7 @@ Next, here are the spiffy prestige avatars up for grabs! As a reminder, you get 
 *   Earning at least 20 points nabs you the rare Ob Nixilis, the Adversary prestige avatar. Lord Xander won't know what hit him.
 *   Earning 40 points or more awards you with the mythic rare Elspeth Resplendent prestige avatar. Whether it's her sword skills or her fashion sense, there's just no contest.
 
-![Prestige avatars](https://media.wizards.com/2022/images/daily/2sd829d1_Prestige%20Avatars.png)
+![Prestige avatars](https://i.ormos.uk/7f/d7/7fd755b441cf0687d0fe31e1f9cecf99967b6ac266c072cf4f8196a66862129d.png)
 
 And finally, here's the rest of the crew you can align yourself with. These avatars can only be found in Treasure Chests during the *Streets of New Capenna* season and are always tradeable:
 
@@ -161,7 +161,7 @@ And finally, here's the rest of the crew you can align yourself with. These avat
 *   Brokers Initiate
 *   Jaxis, the Troublemaker
 
-![SNC avatars](https://media.wizards.com/2022/images/daily/Ywdsdnwu1_Treasure%20Chest%20Avatars.png)
+![SNC avatars](https://i.ormos.uk/0d/2b/0d2bce85c776d4a30ba5dc4b2f450dc1e46bf1e27b267e60670c2b5e743d4074.png)
 
 # Cube Is the Greatest Thing
 

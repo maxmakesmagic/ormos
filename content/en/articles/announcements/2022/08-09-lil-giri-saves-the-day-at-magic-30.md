@@ -89,7 +89,7 @@ Help the brave food fighter Li'l Giri save the day in these five adorable cards 
 
 This *Secret Lair* drop includes five cards in traditional foil available for purchase only at the [Las Vegas *Magic* 30 event](https://magic.gg/mtgfestivals/magic30) for $39.99, or as part of our [*Magic* 30 Festival in a Box package](https://magic.gg/news/magic-30-virtual-tickets-and-festival-in-a-box-details), while supplies last.
 
-![Last Chance art by kawasumi](https://media.wizards.com/2022/images/daily/pmxzjs2prty.jpg)
+![Last Chance art by kawasumi](https://i.ormos.uk/75/ff/75fff0c07ac17e5782ad97392552c623b03fe6562488739e6a30967616ab2d24.jpg)
 
 # Li'l Giri Saves the Day
 

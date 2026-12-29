@@ -66,7 +66,7 @@ The Dallas local knew that between [Reflector Mage](https://web.archive.org/web/
 
 Oh yeah, but also he's against the top-ranked player in the world.
 
-![](http://media.wizards.com/2016/events/gphou16/SF---Brock-Mosley2.jpg)  
+![](https://i.ormos.uk/41/30/4130471a287ed657b92210d0b43f7b8709fee2f799a3468951c21cc1b5788b40.jpg)\
 *Brock Mosley*
 
 **The Games**
@@ -89,7 +89,7 @@ In the second game, Mosley was on the play. As he had said earlier, this can sev
 
 Mosley led with a [Sylvan Advocate](https://web.archive.org/web/20160228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate), [Pia and Kiran Nalaar](https://web.archive.org/web/20160228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pia+and+Kiran+Nalaar) (with the accompanying Thopter tokens), and [Siege Rhino](https://web.archive.org/web/20160228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino). He had Turtenwald down to 11 life quickly. All Mosley needed was some follow-up. In this state, the 1/1s and 2/2s Turtenwald made looked less like an army than they had previously.
 
-![](http://media.wizards.com/2016/events/gphou16/SF---%281%29-Owen-Turtenwald.jpg)  
+![](https://i.ormos.uk/22/47/224785983945e07feceec7a3f3826d25c95e93efffddc046e06d7c323a5d0e30.jpg)\
 *Owen Turtenwald*
 
 But looks can be deceiving. In the first game, Turtenwald had zero creatures on the board, and then after multiple [Collected Company](https://web.archive.org/web/20160228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company), sewed up the game out of nowhere. And in this game, his plinky, paltry little creatures made [Nantuko Husk](https://web.archive.org/web/20160228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk) and unstoppable killing machine turn after turn. He just kept attacking up and eating a blocker each time.

@@ -60,7 +60,7 @@ As the two waited a minute for the camera crew, Hampton asked Cohen, "How'd you 
 
 "So you weren't qualified for Brussels already?" Cohen asked about Pro Tour *Dragons of Karkir*. "So we're both doing well for ourselves." Hampton nodded, both players were wearing smiles.
 
-![](http://media.wizards.com/2015/events/ptfrf/sf1_cohen_hampton.jpg)  
+![](https://i.ormos.uk/ac/ec/acec61f812f472bd54add1c54b89515a4c5f2dc20fd31db3d130800f8a69a0ee.jpg)\
 *Both Justin Cohen and Jesse Hampton, not players you typically see each week on the Grand Prix circuit, have put up impressive showings. While returning to the next Pro Tour was a nice bonus, the trophy was just two matches away.*
 
 The match-up would be an uphill battle for Hampton. The water cooler talk from the pros and the players who were testing the night before said Cohen's deck was favored pretty strong. If Amulet Bloom gets a fast start, the train could become just like that Denzel Washington movie—Unstoppable.
@@ -75,7 +75,7 @@ Over the course of a few turns, Cohen wasn't pressured, so he set up his board. 
 
 By this time he cast the first [Primeval Titan](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan), he had two more in his hand. He tried to protect it by transmuting for a [Pact of Negation](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pact+of+Negation), but an [Inquisition of Kozilek](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek) stripped it away. [Maelstrom Pulse](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Pulse) took out the first [Primeval Titan](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan), and the Rhino and Spirits to Cohen to 5. Hampton was close to taking a first game that was not in his favor.
 
-![](http://media.wizards.com/2015/events/ptfrf/sf1_hampton.jpg)  
+![](https://i.ormos.uk/bf/fc/bffcd6e3fdcfc6d127192f6c0220e5d89352b1f66eb9728beca7bc61d64f3ece.jpg)\
 *Hampton bucks the trends of his testing and looks to steal victory in the first game of a tough match-up.*
 
 Cohen laid his second Titan, used [Slayers' Stronghold](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slayers%27+Stronghold) to allow it to attack, stay back to block, and find him two more lands. He passed with two blockers. But it only took some simple removal spells to change that to number from "two" to "zero" as Hampton's squad swung for the kill.
@@ -88,7 +88,7 @@ Jesse Hampton's second-turn [Inquisition of Kozilek](https://web.archive.org/web
 
 He had toiled long enough on this decision that the judge had to nudge him to make a play. He was trying decide how proactive he could be. The [Summer Bloom](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summer+Bloom) or Amulet could be explosive, but would require a bounce-land Cohen's hand didn't have. Hampton decided he had to be proactive. And if his [Tarmogoyf](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) could die for zero mana, his hand wasn't going to win.
 
-![](http://media.wizards.com/2015/events/ptfrf/sf1_shot2.jpg)  
+![](https://i.ormos.uk/13/92/13922bdb389034a86164c2e0a2219aafecb4dd3b3e197daddd20623dc6d3c7b3.jpg)\
 *While Hampton had some disruption, Cohen's deck was still capable of going from few permanents to many off of a big [Summer Bloom](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summer+Bloom).*
 
 But leaving the cards he did allowed every top-deck to have incredible potential energy. A couple turns later, Cohen found a [Selesnya Sanctuary](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Sanctuary), and the energy became kinetic. He cast [Amulet of Vigor](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amulet+of+Vigor), laid the Sanctuary, cast [Summer Bloom](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summer+Bloom), then made six mana's worth of [Selesnya Sanctuary](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Sanctuary). Then [Summoner's Pact](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoner%27s+Pact) found a [Primeval Titan](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan). [Boros Garrison](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Garrison) and [Slayers' Stronghold](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slayers%27+Stronghold) came out, untapped from the [Vigor](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vigor).
@@ -113,7 +113,7 @@ With all the removal that could come from Hampton, this would be a safe route, i
 
 That changed when he resolved the Titan trigger, getting a [Ghost Quarter](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter) and a [Simic Growth Chamber](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Growth+Chamber), to put it into play untapped. Cohen began to rest easier, and went for a [Summoner's Pact](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoner%27s+Pact) with Hampton at only one card. But once you let your guard down is when bad things happen. Hampton's last card was [Aven Mindcensor](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Mindcensor).
 
-![](http://media.wizards.com/2015/events/ptfrf/sf1_cohen.jpg)  
+![](https://i.ormos.uk/f9/f2/f9f28c21fdcf821aeb2e0de48e6db961b045b84a44fa69bdb507d6b091d6e6c5.jpg)\
 *Cohen put up the shields in the third game, but shields can still be broken.*
 
 On this play, Cohen started to slightly shake. The new pro had gone all tournament long acting like nothing phased him. The first-time Pro Tour competitor had cruised through two days and the quarterfinals like it wasn't anything at all. But now, sitting in the third game of the semifinals match at 6 life, right after the coffin nail he was hammering in popped out, after a mana miscalculation, the nerves were beginning to show.

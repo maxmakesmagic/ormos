@@ -87,7 +87,7 @@ $49.99/€54.99
 
 *   Massacre Girl sleeve
 
-![Massacre Girl preorder sleeve](https://media.wizards.com/2024/images/daily/sleeve_mkm_massacre_girl_ue7psfwuhd9j.png) 
+![Massacre Girl preorder sleeve](https://i.ormos.uk/76/9f/769f6bcd8fd76f11a55f1650140ad2145157e377e688c5aa85bc6710eeafa1d6.png)
 
 ***Available at release (February 6)**:* 
 
@@ -107,9 +107,9 @@ $24.99/€27.49
 *   Forensic Thopter companion
 *   Alquist Proft sleeve
 
-![Forensic Thopter preorder companion](https://media.wizards.com/2024/images/daily/companion_mkm_forensic_thopter.png) 
+![Forensic Thopter preorder companion](https://i.ormos.uk/ec/ed/eced9cec1fdb75de26d90ef6e5612f8cd47ea93f0f9988f4f833919972193429.png)
 
-![Alquist Proft preorder sleeve](https://media.wizards.com/2024/images/daily/sleeve_mkm_alquist_proft_m59jrgu7dx5a.png) 
+![Alquist Proft preorder sleeve](https://i.ormos.uk/e2/18/e218f05296d9f901bfc22cb6e0a0da1d25cf3652aa9a76f0e0365916ec5c7b8a.png)
 
 ***Available at release (February 6)**:* 
 
@@ -129,7 +129,7 @@ $14.99/€16.49
 
 *   Kaya sleeve
 
-![Kaya preorder sleeve](https://media.wizards.com/2024/images/daily/sleeve_mkm_kaya_c4rhvk99xu2x.png) 
+![Kaya preorder sleeve](https://i.ormos.uk/fc/36/fc3670e511e5f8b2bcffbd0d57649f0e2d653ad1a17ad78b31d3e184c260668a.png)
 
 ***Available at release (February 6)**:* 
 
@@ -143,7 +143,7 @@ $14.99/€16.49
 
 ## Explorer Qualifier Weekend Starts Today!
 
-[![Qualifier Play-In Explorer January 2024](https://media.wizards.com/2024/images/daily/2024-01_play-in.jpg)](https://magic.gg/events/qualifier-weekend) 
+[![Qualifier Play-In Explorer January 2024](https://i.ormos.uk/43/5e/435e803cbb65d8b207acffdd7a0bdf765116ecbfcd87930c253027e82d2bcbbb.jpg)](https://magic.gg/events/qualifier-weekend)
 
 Be among the first players to qualify for Arena Championship 6! Beginning today, you can enter [the Best-of-Three Qualifier Play-In](https://magic.gg/events/qualifier-play-in) for an opportunity to earn an invitation to [the Qualifier Weekend event starting tomorrow, Saturday, January 13](https://magic.gg/events/qualifier-weekend)! Both events feature the Explorer format.
 
@@ -153,13 +153,13 @@ During the Qualifier Weekend Day One, rack up seven wins, and you'll be invited 
 
 ## Arena Open: *The Lost Caverns of Ixalan*, January 20–21
 
-[![Card art of Huatli, Poet of Unity by Tyler Jacobson depicting Huatli leading a charge of dinosaurs and riders](https://media.wizards.com/2024/images/daily/splash_lci_huatli_poet_unity.jpg)](https://web.archive.org/web/20240112000000/https://magic.wizards.com/news/mtg-arena/arena-open-the-lost-caverns-of-ixalan-january-20-21) 
+[![Card art of Huatli, Poet of Unity by Tyler Jacobson depicting Huatli leading a charge of dinosaurs and riders](https://i.ormos.uk/54/95/549558c82b6df043dc22ac4c151d06497c89ff597b228ae3402960e0de7f4531.jpg)](https://web.archive.org/web/20240112000000/https://magic.wizards.com/news/mtg-arena/arena-open-the-lost-caverns-of-ixalan-january-20-21)
 
 Now that you've been playing with *The Lost Caverns of Ixalan* for a while, here's another opportunity to put everything you've learned about the set to the test, maybe earn yourself an invitation to the February Qualifier Weekend, and possibly win as much as $2,000!
 
 The [Arena Open: *The Lost Caverns of Ixalan* is coming January 20–21](https://web.archive.org/web/20240112000000/https://magic.wizards.com/news/mtg-arena/arena-open-the-lost-caverns-of-ixalan-january-20-21) where you can have fun and earn prizes. Every player who enters will receive this amazing Quintorius Kand sleeve!
 
-![Multicolored stylized sleeve of two faces of the loxodon Quintorius Kand, one at the top of the sleeve and the other, a mirror of the first, at the bottom of the sleeve](https://media.wizards.com/2024/images/daily/sleeve_quintorius_kand_psydrian_clri7hafecap.png) 
+![Multicolored stylized sleeve of two faces of the loxodon Quintorius Kand, one at the top of the sleeve and the other, a mirror of the first, at the bottom of the sleeve](https://i.ormos.uk/b6/40/b640237b1c31f6c8b03353b43aec485d17a8de5b0fe460d581ff97f5fad1e65b.png)
 
 * * *
 
@@ -184,21 +184,21 @@ With this release we've turned our attention to a couple of archetypes that have
 
 **Sprouting Goblin**: 
 
-*   Activated ability cost now ![Tap symbol](https://media.wizards.com/2023/images/daily/t.png) (was ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png), ![tap symbol](https://media.wizards.com/2023/images/daily/t.png))
+*   Activated ability cost now ![Tap symbol](https://i.ormos.uk/07/3f/073fac33287c46e191def6158fde890858407d07c80e8b009ea51c8ae0afc3df.png) (was ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png), ![tap symbol](https://i.ormos.uk/07/3f/073fac33287c46e191def6158fde890858407d07c80e8b009ea51c8ae0afc3df.png))
 
 ![Sprouting Goblin rebalanced Alchemy card](https://media.wizards.com/2024/images/daily/91342_Printed_A-SproutingGoblin_c2vk3aob5s6b.png) 
 
 **Briar Hydra**: 
 
-*   Cost ![3 generic mana symbol](https://media.wizards.com/2023/images/daily/3.png)![Green symbol](https://media.wizards.com/2023/images/daily/g.png) (was ![5 generic mana symbol](https://media.wizards.com/2023/images/daily/5.png)![Green symbol](https://media.wizards.com/2023/images/daily/g.png))
+*   Cost ![3 generic mana symbol](https://i.ormos.uk/65/58/655854bbeb225639e72e6013f5a5eb434922473c1359ffd00441a0b1aa6794fd.png)![Green symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png) (was ![5 generic mana symbol](https://i.ormos.uk/4f/c8/4fc8ec3b7b97491703abefe3768459557a881eea8a7c2ff278b898b5f8106fea.png)![Green symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png))
 *   5/5 (was 6/6)
 
 ![Briar Hydra rebalanced Alchemy card](https://media.wizards.com/2024/images/daily/91356_Printed_A-BriarHydra_4ml1igia4pgz.png) 
 
 **Llanowar Greenwidow**: 
 
-*   Activated ability cost now ![5 generic mana symbol](https://media.wizards.com/2023/images/daily/5.png)![Green symbol](https://media.wizards.com/2023/images/daily/g.png) (was ![7 generic mana symbol](https://media.wizards.com/2023/images/daily/7.png)![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png))
-*   Changed: "... to the battlefield tapped **with a finality counter on it. This ability costs ![One colorless mana symbol](https://media.wizards.com/2023/images/daily/1.png) less to activate for each basic land type among lands you control.**"
+*   Activated ability cost now ![5 generic mana symbol](https://i.ormos.uk/4f/c8/4fc8ec3b7b97491703abefe3768459557a881eea8a7c2ff278b898b5f8106fea.png)![Green symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png) (was ![7 generic mana symbol](https://i.ormos.uk/50/2b/502bb696304be15b947aa756daf6b553d800bde7d2c89f086d76542818072df8.png)![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png))
+*   Changed: "... to the battlefield tapped **with a finality counter on it. This ability costs ![One colorless mana symbol](https://i.ormos.uk/54/11/5411187dff531e23be6814791d4c168a77a039f199d837ca83c0ad5158cfa09f.png) less to activate for each basic land type among lands you control.**"
 
 ![Llanowar Greenwidow rebalanced Alchemy card](https://media.wizards.com/2024/images/daily/91354_Printed_A-LlanowarGreenwidow_tedc9aguba05.png) 
 
@@ -211,26 +211,26 @@ With this release we've turned our attention to a couple of archetypes that have
 
 **Scout the Wilderness**: 
 
-*   Kicker cost ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png) (was ![1 generic mana symbol](https://media.wizards.com/2023/images/daily/1.png)![White mana symbol](https://media.wizards.com/2023/images/daily/w.png))
+*   Kicker cost ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png) (was ![1 generic mana symbol](https://i.ormos.uk/54/11/5411187dff531e23be6814791d4c168a77a039f199d837ca83c0ad5158cfa09f.png)![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png))
 
 ![Scout the Wilderness rebalanced Alchemy card](https://media.wizards.com/2024/images/daily/91333_Printed_A-ScouttheWilderness_vu09fr6c5ge5.png) 
 
 **Sunbathing Rootwalla**: 
 
-*   Activated ability cost ![1 generic mana symbol](https://media.wizards.com/2023/images/daily/1.png)![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png) (was ![3 generic mana symbol](https://media.wizards.com/2023/images/daily/3.png)![Greem mana symbol](https://media.wizards.com/2023/images/daily/g.png))
+*   Activated ability cost ![1 generic mana symbol](https://i.ormos.uk/54/11/5411187dff531e23be6814791d4c168a77a039f199d837ca83c0ad5158cfa09f.png)![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png) (was ![3 generic mana symbol](https://i.ormos.uk/65/58/655854bbeb225639e72e6013f5a5eb434922473c1359ffd00441a0b1aa6794fd.png)![Greem mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png))
 
 ![Sunbathing Rootwalla rebalanced Alchemy card](https://media.wizards.com/2024/images/daily/91338_Printed_A-SunbathingRootwalla_3knjgxlgl4yp.png) 
 
 **Nael, Avizoa Aeronaut**: 
 
-*   Cost ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png) (was ![2 generic mana symbol](https://media.wizards.com/2023/images/daily/2.png)![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png))
+*   Cost ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png) (was ![2 generic mana symbol](https://i.ormos.uk/2c/fd/2cfd819d2110cfb7c7f66c532f8a30b579f53033d982b79c19fc576265194b08.png)![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png))
 *   2/2 (was 2/4)
 
 ![Nael, Avizoa Aeronaut rebalanced Alchemy card](https://media.wizards.com/2024/images/daily/91350_Printed_A-NaelAvizoaAeronaut_ll5cc285p3xv.png) 
 
 **Radha, Coalition Warlord**: 
 
-*   Cost ![1 generic mana symbol](https://media.wizards.com/2023/images/daily/1.png)![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png)![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png) (was ![2 generic mana symbol](https://media.wizards.com/2023/images/daily/2.png)![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png)![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png))
+*   Cost ![1 generic mana symbol](https://i.ormos.uk/54/11/5411187dff531e23be6814791d4c168a77a039f199d837ca83c0ad5158cfa09f.png)![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png)![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png) (was ![2 generic mana symbol](https://i.ormos.uk/2c/fd/2cfd819d2110cfb7c7f66c532f8a30b579f53033d982b79c19fc576265194b08.png)![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png)![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png))
 *   Changed: "Whenever Radha, Coalition Warlord becomes tapped ..."
      To: "Whenever Radha, Coalition Warlord **enters the battlefield or** becomes tapped ..."
 
@@ -246,8 +246,8 @@ With this release we've turned our attention to a couple of archetypes that have
 
 **Soul of Windgrace**: 
 
-*   Activated ability cost ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png) (was ![1 generic mana symbol](https://media.wizards.com/2023/images/daily/1.png)![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png))
-*   Activated ability cost ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png) (was ![2 generic mana symbol](https://media.wizards.com/2023/images/daily/2.png)![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png))
+*   Activated ability cost ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png) (was ![1 generic mana symbol](https://i.ormos.uk/54/11/5411187dff531e23be6814791d4c168a77a039f199d837ca83c0ad5158cfa09f.png)![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png))
+*   Activated ability cost ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png) (was ![2 generic mana symbol](https://i.ormos.uk/2c/fd/2cfd819d2110cfb7c7f66c532f8a30b579f53033d982b79c19fc576265194b08.png)![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png))
 
 ![Soul of Windgrace rebalanced Alchemy card](https://media.wizards.com/2024/images/daily/91348_Printed_A-SoulofWindgrace_6gdhd42rsp9y.png) 
 
@@ -262,7 +262,7 @@ With this release we've turned our attention to a couple of archetypes that have
 **Uurg, Spawn of Turg**: 
 
 *   Surveil 2 (was surveil 1)
-*   Activated ability cost ![One generic mana symbol](https://media.wizards.com/2023/images/daily/1.png), sacrifice a land (was ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png)![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png), sacrifice a land)
+*   Activated ability cost ![One generic mana symbol](https://i.ormos.uk/54/11/5411187dff531e23be6814791d4c168a77a039f199d837ca83c0ad5158cfa09f.png), sacrifice a land (was ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png)![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png), sacrifice a land)
 
 ![Uurg, Spawn of Turg rebalanced Alchemy card](https://media.wizards.com/2024/images/daily/91346_Printed_A-UurgSpawnofTurg_c8rughg7gkm8.png) 
 
@@ -289,23 +289,23 @@ With this release we've turned our attention to a couple of archetypes that have
 
 **Geology Enthusiast**: 
 
-*   Cost ![2 generic mana symbol](https://media.wizards.com/2023/images/daily/2.png)![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png) (was ![3 generic mana symbol](https://media.wizards.com/2023/images/daily/3.png)![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png))
+*   Cost ![2 generic mana symbol](https://i.ormos.uk/2c/fd/2cfd819d2110cfb7c7f66c532f8a30b579f53033d982b79c19fc576265194b08.png)![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png) (was ![3 generic mana symbol](https://i.ormos.uk/65/58/655854bbeb225639e72e6013f5a5eb434922473c1359ffd00441a0b1aa6794fd.png)![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png))
 *   3/4 (was 2/5)
 *   Gained: vigilance
-*   Activated ability cost ![5 generic mana symbol](https://media.wizards.com/2023/images/daily/5.png) (was ![6 generic mana symbol](https://media.wizards.com/2023/images/daily/6.png))
+*   Activated ability cost ![5 generic mana symbol](https://i.ormos.uk/4f/c8/4fc8ec3b7b97491703abefe3768459557a881eea8a7c2ff278b898b5f8106fea.png) (was ![6 generic mana symbol](https://i.ormos.uk/24/42/244201227e2e9b17e6175a4af4dce584d29fc46b2e89b266b340afad94fe5fbe.png))
 
 ![Geology Enthusiast rebalanced Alchemy card](https://media.wizards.com/2024/images/daily/91370_Printed_A-GeologyEnthusiast_tzuh1ku1kelw.png) 
 
 **Hall of Tagsin**: 
 
-*   Activated ability cost ![3 generic mana symbol](https://media.wizards.com/2023/images/daily/3.png), ![Tap mana symbol](https://media.wizards.com/2023/images/daily/t.png) (was ![4 generic mana symbol](https://media.wizards.com/2023/images/daily/4.png), ![Tap mana symbol](https://media.wizards.com/2023/images/daily/t.png)
+*   Activated ability cost ![3 generic mana symbol](https://i.ormos.uk/65/58/655854bbeb225639e72e6013f5a5eb434922473c1359ffd00441a0b1aa6794fd.png), ![Tap mana symbol](https://i.ormos.uk/07/3f/073fac33287c46e191def6158fde890858407d07c80e8b009ea51c8ae0afc3df.png) (was ![4 generic mana symbol](https://i.ormos.uk/ae/f2/aef27803de08870a5a3b4c5c8fa14c8bfa3c19c3a45e7b6d3d77d4d58dea0a27.png), ![Tap mana symbol](https://i.ormos.uk/07/3f/073fac33287c46e191def6158fde890858407d07c80e8b009ea51c8ae0afc3df.png)
 
 ![Hall of Tagsin rebalanced Alchemy card](https://media.wizards.com/2024/images/daily/91361_Printed_A-HallofTagsin_eu5xxiuqr1g7.png) 
 
 **Hurkyl's Prodigy**: 
 
-*   Changed: "... you may pay ![3 generic mana symbol](https://media.wizards.com/2023/images/daily/3.png)."
-     To: "... you may pay ![2 generic mana symbol](https://media.wizards.com/2023/images/daily/2.png)."
+*   Changed: "... you may pay ![3 generic mana symbol](https://i.ormos.uk/65/58/655854bbeb225639e72e6013f5a5eb434922473c1359ffd00441a0b1aa6794fd.png)."
+     To: "... you may pay ![2 generic mana symbol](https://i.ormos.uk/2c/fd/2cfd819d2110cfb7c7f66c532f8a30b579f53033d982b79c19fc576265194b08.png)."
 
 ![Hurkyl's Prodigy rebalanced Alchemy card](https://media.wizards.com/2024/images/daily/84171_Printed_Hurkyl%27sProdigy_a3yc65nahc28.png) 
 
@@ -318,7 +318,7 @@ With this release we've turned our attention to a couple of archetypes that have
 
 **Mightstone's Animation**: 
 
-*   Cost ![](https://media.wizards.com/2023/images/daily/2.png)![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png) (was ![](https://media.wizards.com/2023/images/daily/3.png)![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png))
+*   Cost ![](https://i.ormos.uk/2c/fd/2cfd819d2110cfb7c7f66c532f8a30b579f53033d982b79c19fc576265194b08.png)![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png) (was ![](https://i.ormos.uk/65/58/655854bbeb225639e72e6013f5a5eb434922473c1359ffd00441a0b1aa6794fd.png)![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png))
 *   Changed: "... draw a card."
      To: "... draw **two cards, then discard a card**."
 
@@ -347,14 +347,14 @@ With this release we've turned our attention to a couple of archetypes that have
 
 **Urza, Powerstone Prodigy**: 
 
-*   Cost ![](https://media.wizards.com/2023/images/daily/1.png)![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png) (was ![](https://media.wizards.com/2023/images/daily/2.png)![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png))
+*   Cost ![](https://i.ormos.uk/54/11/5411187dff531e23be6814791d4c168a77a039f199d837ca83c0ad5158cfa09f.png)![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png) (was ![](https://i.ormos.uk/2c/fd/2cfd819d2110cfb7c7f66c532f8a30b579f53033d982b79c19fc576265194b08.png)![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png))
 *   Removed: vigilance
 
 ![Urza, Powerstone Prodigy rebalanced Alchemy card](https://media.wizards.com/2024/images/daily/91366_Printed_A-UrzaPowerstoneProdigy_gjmrshonjpaw.png) 
 
 **Mishra, Excavation Prodigy**: 
 
-*   Cost ![](https://media.wizards.com/2023/images/daily/1.png)![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png) (was ![](https://media.wizards.com/2023/images/daily/2.png)![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png))
+*   Cost ![](https://i.ormos.uk/54/11/5411187dff531e23be6814791d4c168a77a039f199d837ca83c0ad5158cfa09f.png)![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png) (was ![](https://i.ormos.uk/2c/fd/2cfd819d2110cfb7c7f66c532f8a30b579f53033d982b79c19fc576265194b08.png)![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png))
 *   Removed: haste
 
 ![Mishra, Excavation Prodigy rebalanced Alchemy card](https://media.wizards.com/2024/images/daily/91367_Printed_A-MishraExcavationProdigy_li57sob0qee1.png) 
@@ -514,9 +514,9 @@ The January 2024 Ranked Season begins December 31 at 12:05 p.m. PT and ends Janu
 *   Diamond Reward: 4 *The Lost Caverns of Ixalan* packs + 1,000 gold + Cenote Scout card style + Dire Flail card style
 *   Mythic Reward: 5 *The Lost Caverns of Ixalan* packs + 1,000 gold + Cenote Scout card style + Dire Flail card style
 
-![Cenote Scout card style](https://media.wizards.com/2023/images/daily/cardstyle_lci_cenote_scout.png) 
+![Cenote Scout card style](https://i.ormos.uk/26/b3/26b333342eb0d208d8d57fe25af388225408d808a5e4dc2f1499a4b906d54333.png)
 
-![Dire Flail card style](https://media.wizards.com/2023/images/daily/cardstyle_lci_dire_flail.png) 
+![Dire Flail card style](https://i.ormos.uk/4b/12/4b1223d41879ace20fd80c4844169a9b863cecc0b72f7bc3cdbb8e43602e10d8.png)
 
 * * *
 

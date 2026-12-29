@@ -69,7 +69,7 @@ This past weekend, at Toy Fair, Funko announced that they are creating new vinyl
   
 **Figures shown are prototypes and are not final.** 
 
-*![](http://media.wizards.com/images/magic/daily/arcana/pnlxwvgnhr_arc_pop_3g.jpg)*
+*![](https://i.ormos.uk/eb/39/eb39a61670ea83477a5ce3d02e431836b6bd42ea43ad5f2eb78cf93934709183.jpg)*
 
   
 **Figures shown are prototypes and are not final.** 

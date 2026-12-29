@@ -62,7 +62,7 @@ As the two shuffled up, with the cameras fixed on them, they discussed the feeli
 
 Manfield does not feel confident as the Burn player in this match-up. "There's nothing I can really do to stop him. I just have to hope he draws bad hands," he said. But Amulet Bloom is know for its bad hands, and even some of the good ones are difficult to discern.
 
-![](http://media.wizards.com/2015/events/ptfrf/qf2_cohen_manfield.jpg)  
+![](https://i.ormos.uk/d6/9f/d69f33708f3ad133c241c8c91f61a40505cdc79d2b0e0020505f9c02e404d540.jpg)\
 *Two players square off in the Pro Tour *Fate Reforged* quarterfinal in this first Pro Tour Top 8. While one is no stranger to top-level *Magic*, the other has reached the pinnacle in only six months.* 
 
 Either way, with [Lava Spike](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Spike).dec vs. Turn-Two-Titan, the match would likely be over fast. And there was one thing in Manfield's favor. He was higher seeded, so he would be on the all-important play in the first game.
@@ -79,7 +79,7 @@ He used a [Summer Bloom](https://web.archive.org/web/20150208000000/http://gathe
 
 But he would need to find another land. With the red spells breathing down his neck, Cohen would have to hit it immediately.
 
-![](http://media.wizards.com/2015/events/ptfrf/qf2_manfield.jpg)  
+![](https://i.ormos.uk/57/db/57dbeca67c37cc8ee240d17646de2324d3c7c59d2ff89353a959f49dedaacf04.jpg)\
 *Seth Manfield, the three-time Grand Prix champion, finally broke through to the Pro Tour Sunday stage. Now he just had to clear a primeval hurdle in order to keep the dream of a Pro Tour win alive.*
 
 Manfield continued doing what he does as [Monastery Swiftspear](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) joined the fray. Then he suspended [Rift Bolt](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Bolt). With Cohen at 9 life, Manfield passed the turn knowing he would kill Cohen on the next go-around.
@@ -94,7 +94,7 @@ So hard that Cohen reached his third turn with only one land in play, thanks to 
 
 Even [Goblin Guide](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide) revealed that Cohen was about to draw the he needed Summer, Cohen never got the turn passed back. At 6 life, Cohen saw a post-combat [Lava Spike](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Spike), then [Boros Charm](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Charm) pointed directly at his face. He knew he was going to a third game.
 
-![](http://media.wizards.com/2015/events/ptfrf/qf2_cohen.jpg)  
+![](https://i.ormos.uk/31/99/31998328a63f9083cd5bb388bd936f9a47d47ad99ba3ed476c3eaf2a59d93e9b.jpg)\
 *Madison resident Justin Cohen has put up an incredible performance at his first Pro Tour. Now he sought to improve upon it.*
 
 Until now, Cohen's deck had been operating on half strength. The deck's namesakes had never been used in concert for the big whammy the deck is known for.
@@ -113,7 +113,7 @@ Manfield let out a deep sigh. He was down to three cards in his hand, and his op
 
 After a turn or so, Justin Cohen casually assembled the [Hive Mind](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hive+Mind)/Summoner's Pact combo, and secured the match.
 
-![](http://media.wizards.com/2015/events/ptfrf/qf2_handshake.jpg)  
+![](https://i.ormos.uk/da/6e/da6e8218d0a9672db63115b223fd45bbbd31379cd0d6c5e4fc6fe38e26c49d15.jpg)\
 *Manfield did all he could, but overcoming a turn two [Primeval Titan](https://web.archive.org/web/20150208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) is far from easy, as Cohen advances with his combo strategy.*
 
 Manfield knew he was an underdog coming in, but that did take the sting out of the quarterfinals exit. Seth Manfield had an incredible run, going undefeated until deep into Saturday, but here's where his Pro Tour *Fate Reforged* story ended.

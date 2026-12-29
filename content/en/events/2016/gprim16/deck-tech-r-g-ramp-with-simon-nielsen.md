@@ -63,7 +63,7 @@ render_recovery:
 
 # The Player
 
-![](http://media.wizards.com/2016/events/gprim16/gprim_simon_nielsen.jpg)
+![](https://i.ormos.uk/68/ef/68ef9dc02d83c6ef179bcfc16461c5de4bede5d676d1c435702fead754f270db.jpg)
 
 Simon Nielsen is a 22-year old linguistics student from "soon to be Copenhagen." His previous Magic accomplishments include a World Magic Cup victory as a member of the Danish team in 2014 and a Top 8 at Grand Prix Brussels 2015. He is also known for his stream [(twitch.tv/redbuttontie](https://www.twitch.tv/redbuttontie)), for his love of red, button-decorated ties, and his prowess at brewing funky decks. 
 

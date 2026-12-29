@@ -72,7 +72,7 @@ Narset is a master of martial arts and mental discipline with an insatiable thir
 
 *—Narset (*[*Learn from the Past*](https://web.archive.org/web/20190417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=394614)*)*
 
-![](https://media.wizards.com/2019/images/daily/cardart_DTK_Learn-From-the-Past.jpg)
+![](https://i.ormos.uk/1e/3d/1e3d8929005432bff7c8f0bbc2e9f50cdfd5e0f3e47c341080ecedfeeaf97dc9.jpg)
 
 [Learn from the Past](https://web.archive.org/web/20190417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Learn+from+the+Past) | Art by: [Chase Stone](https://web.archive.org/web/20190417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chase%20Stone%22%5D)
 
@@ -92,7 +92,7 @@ In *War of the Spark*, Narset travels to a new plane to fight Bolas and his Elde
 
 She certainly isn't blocked by his magic. Narset, Parter of Veils showcases Narset emerging through a surreal veil, bending parts of the veil as she moves through it. This piece is painted by [Magali Villeneuve](https://web.archive.org/web/20190417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Magali+Villeneuve%22%5d), who also painted Narset's first planeswalker card.
 
-![](https://media.wizards.com/2019/images/daily/c4rd4r7_rD9HxktzIw.jpg)
+![](https://i.ormos.uk/49/54/495485a9351a7e8d74f0881063f8ea5440f35f17ff0a51a3406dbb93292584dd.jpg)
 
 Narset, Parter of Veils | Art by: [Magali Villeneuve](https://web.archive.org/web/20190417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Magali%20Villeneuve%22%5D)
 

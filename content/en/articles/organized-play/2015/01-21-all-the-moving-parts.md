@@ -110,7 +110,7 @@ There's plenty that is currently going on, but we've got quite a series of event
 
 **2015 Super Sunday Series Championship (2015 SSS Championship)**
 
-![](http://media.wizards.com/2015/images/daily/MagicSuperSundaySeries.png)
+![](https://i.ormos.uk/d4/16/d4169602a56d6c39c07b0c2e893ff12b07d577bf783cd7c3a2fb5a95871ca065.png)
 
 [The 2015 Super Sunday Series Championship](https://web.archive.org/web/20150121000000/http://magic.wizards.com/en/content/grand-prix/super-sunday-series-championship-2015-event-information) takes place this weekend here at Wizards of the Coast HQ. Super Sunday Series winners from all over the world will be traveling to Washington to compete in a tournament that boasts three different formats, a $20,000 prize purse, a tour of Wizards of the Coast, and a whole lot of time to hang out with Wizards R&D members.
 
@@ -122,27 +122,27 @@ Looking to qualify for an invitation-only event like this one? The first step is
 
 The next two Grand Prix (GPs) coming up are Grand Prix Mexico City and Grand Prix San Jose next weekend.
 
-![](http://media.wizards.com/2015/images/daily/GP-City-Only-MexicoCity-Black.png)
+![](https://i.ormos.uk/87/6d/876d1ef4fe21ea8595ea0705c2bd7e822e1587579b906d6f704085ad17048ca1.png)
 
 [Grand Prix Mexico City](https://web.archive.org/web/20150121000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-san-jose-2015) will be the first GP to feature Limited with *Fate Reforged* added to the mix. For many, it's a big opportunity to show off what they know of the new Limited environment. For a few, Mexico City represents the training ground for the Limited rounds of Pro Tour *Fate Reforged*.
 
 Regardless of your reason for attending, select participants in Grand Prix Mexico City will receive an event-exclusive playmat featuring original artwork from Clint Cearley.
 
-![](http://media.wizards.com/2015/images/daily/GP_MexicoCity_Playmat.png)
+![](https://i.ormos.uk/70/0f/700f2070cd958cbc45f9a5bc1e33a49442a848e7ded12f2b00f7f92aff820a74.png)
 
 The golden angel on this playmat is the Angel of Independence, arguably downtown Mexico City's most recognizable landmark.
 
-![](http://media.wizards.com/2015/images/daily/GP-City-Only-SanJose-Black.png)
+![](https://i.ormos.uk/24/6f/246f97884e532c51d73fa6bd9a086409ae0bc3096641f36e77e7d045a71d5802.png)
 
 While this is taking place, teams of three will be tearing into some *Khans of Tarkir* and *Fate Reforged* booster packs for [Grand Prix San Jose](https://web.archive.org/web/20150121000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-san-jose-2015). The format for this GP is Team Limited, and these formats have always been a hotbed for powerhouse teams, savvy play, and some brutally efficient Team Sealed decks.
 
 Each team that participates in the Grand Prix San Jose main event receives one of each event-exclusive playmat.
 
-![](http://media.wizards.com/2015/images/daily/GP_SanJose_Playmat_TreasureCruise.png)
+![](https://i.ormos.uk/43/18/431888ed6ec6051d7a8b9dd6463efa9dba356157c8d8f6af4e66a0b7567af739.png)
 
-![](http://media.wizards.com/2015/images/daily/GP_SanJose_Playmat_BrutalHordechief.png)
+![](https://i.ormos.uk/4b/3b/4b3b1cd1a629ac54047a74d2bdafcfa3b2849521689f6d709957d0c9ad777199.png)
 
-![](http://media.wizards.com/2015/images/daily/GP_SanJose_Playmat_SiegeRhino.png)
+![](https://i.ormos.uk/13/64/13648bbba6d3714f72aff0be0a13e281add65912546cd2c4a8da75d235c75cca.png)
 
 That's one each of a [Siege Rhino](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino), [Treasure Cruise](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise), and [Brutal Hordechief](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brutal+Hordechief) playmat. Hopefully, fighting over who gets which playmat doesn't disrupt any teamwork going into Saturday!
 
@@ -150,7 +150,7 @@ That's one each of a [Siege Rhino](https://web.archive.org/web/20150121000000/ht
 
 And finally, one of *Magic*'s most celebrated events, the Pro Tour (or PT), is coming up. [Pro Tour *Fate Reforged*](https://web.archive.org/web/20150121000000/http://magic.wizards.com/en/content/event-information-pro-tour-fate-reforged) takes place February 6–8 in Washington, DC, where hundreds of the world's best *Magic* players compete for their share of a massive $250,000 prize purse.
 
-![](http://media.wizards.com/2015/images/daily/LOGO_ProTour_FRF.png)
+![](https://i.ormos.uk/1b/47/1b47670fe7666cb606e16fe51287042dc7cc493bc6e61f3e5ce20eddd42b7048.png)
 
 The format for the Pro Tour tests a competitor's Limited prowess as well as their ability to construct and pilot a Modern deck. With the [recent Banned & Restricted list changes](/en/articles/feature/2015/01-19-january-19-2015-banned-and-restricted-announcement), Modern Constructed has been shaken up, and the Pro Tour will be your first chance to witness how things settle.
 

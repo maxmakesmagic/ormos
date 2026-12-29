@@ -78,7 +78,7 @@ However, Ben Seck felt the opposite. “Improvise makes you put all your cards o
 
 This same feeling was echoed by the Grand Prix San Jose Team Limited All-Stars—Paul Rietzl, Matt Sperling, and Dave Williams. “I mean, does anyone even need to play their sixth land?" Rietzl asked rhetorically, as the trio played games between rounds. The lack of “mana sinks”—cards that can benefit from extra land in the late game—meant that after turn five, they never wanted to draw another land.
 
-![](http://media.wizards.com/2017/events/gpsj17/Sperling,-Rietzl,-and-Williams.jpg)
+![](https://i.ormos.uk/7d/9a/7d9a5cb3b1ec617a56622dcbbc67edd79ba5269a37c17bcd52ea22d7b3fa1b34.jpg)
 
 At one point, frustrated, Rietzl said, “I mean, maybe I’m just missing it. Should I be playing fifteen lands?!" It sounds like he might be on to something. Perhaps he should talk to Berni.
 
@@ -96,7 +96,7 @@ Despite some side glances, Seck did highlight some of Aether Chaser’s benefits
 
 [Freejam Regent](https://web.archive.org/web/20170128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Freejam+Regent) is a true payoff card for the Improvise strategy. Multiple players relished the idea of a turn-four dragon—and [Aether Chaser](https://web.archive.org/web/20170128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Chaser) is one of the most proactive cards to get you there. Just add in an [Implement of Combustion](https://web.archive.org/web/20170128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Implement+of+Combustion), and you’re on your way.
 
-![](http://media.wizards.com/2017/events/gpsj17/%28The%29-Ben-Seck.jpg)
+![](https://i.ormos.uk/2d/d0/2dd08db75f760ab24054d5c874cb48f14794186bee27b38f405766048e19aa48.jpg)
 
 So maybe a 2/1 for two is better than solid removal? Seems like hearsay. Almost as much as fourteen lands in Sealed.
 
@@ -106,7 +106,7 @@ Well, that and the Undefeated decks and players ...
 
 **DAY 1 9-0s**
 
-![](http://media.wizards.com/2017/events/gpsj17/gpsj17_Undefeated-Group-EoD.jpg)
+![](https://i.ormos.uk/a7/c6/a7c6ae3f073a9d7ee70a34b4fb9d65efddcc1dc41c0e119e86146fcb63c5f112.jpg)
 
 Roberto Berni, Avanesh Pernankil, Adam Ragsdale, Basil Nabi, and Anand Khare were a cavalcade of combatants who crushed the competition, earning the right to a good night’s sleep going into the next day.
 
@@ -186,7 +186,7 @@ And it wasn’t just established names, but some newer ones too. Team NorCal is 
 
 Huaxing Bai was 8-0 going into the last round, and Dan Besterman, and Harold Chow were hanging around the top with the others only a win or so behind.
 
-![](http://media.wizards.com/2017/events/gpsj17/Team-NorCal.jpg)  
+![](https://i.ormos.uk/2c/de/2cde11b7a400754adbd9319ebaedd4f42d6b539443667659b7e01a6940b8b07e.jpg)\
 *Dan Besterman, Caleb Van Patten, Jason Smyth, Huaxing Bai, Mike Mei, and Harold Chow*
 
 Some of the players are newer, like Grand Prix Dallas Top 8er Mike Mei, and some are older players, like four-digit-DCI-having Harold Chow, but they are all dedicated to bring the entire community up. Though their listed team is only the currently qualified players, they emphasized that the true team is larger than this, and they're hoping to get them qualified for the Pro Tour soon too.

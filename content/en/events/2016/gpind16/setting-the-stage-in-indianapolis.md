@@ -60,7 +60,7 @@ So let's set the scene with an overview of what to expect this weekend in terms 
 
 As always with any Grand Prix, there are nine rounds on Saturday, with any player reaching at least 18 match points (that's 6 wins and 3 losses) advancing to the next day. On Sunday, there are six more rounds of Swiss competition, followed by a Top 8 cutoff and playoffs. In the end, one victorious player will hoist the trophy and the first-place prize of $10,000 and 8 pro points. Any player who clinches a 13-2 or better record will earn an invitation and airfare to Pro Tour *Kaladesh* in Honolulu in addition to prize money and pro points.
 
-![](http://media.wizards.com/2016/events/gpind16/Livestream-screenshot.jpg)
+![](https://i.ormos.uk/a6/63/a6633f587464f7d5d76b754257f826cfa9fbf1e567d29d231fdae09cb3c77916.jpg)
 
 To follow along with Grand Prix Indianapolis, you can watch live coverage at twitch.tv/channelfireball, starting every day at 6:15 a.m. PT/9:15 a.m. ET/1:15 p.m. UTC. Gaby Spartz, Luis Scott-Vargas, Marshall Sutcliffe, and William Jensen will guide you through the matches. You can also check back in on the [text coverage page](/en/articles/event-coverage/undated/grand-prix-indianapolis-2016) for deck techs and deck lists, and you can follow [@magicprotour](https://twitter.com/magicprotour) for results and photos from the site.
 

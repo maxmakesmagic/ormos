@@ -76,7 +76,7 @@ render_recovery:
 ---
 With Standard all shook up, 1082 players arrived at the Memphis Cook Convention Center for a weekend of Standard. Only 217 made it through to Day 2, and only one stood tall at the very end. Let's take a look at the top stories of Grand Prix Memphis and relive the weekend in a matter of minutes.
 
-![](http://media.wizards.com/2018/events/gpmem18/gpmem18_highlights_small.jpg)
+![](https://i.ormos.uk/75/51/75515d78bdf4398024585da9a3d5ae5b8fe27c905479d8a674a4c89626db1696.jpg)
 
 ### Day 2 Metagame Breakdown
 
@@ -435,6 +435,6 @@ After fifteen rounds of *Rivals of Ixalan* Standard, the field of 1082 was reduc
   
  Overruning Aaron Barich in the finals with a horde of resilient beaters, he also dispatched Matthew Kling in the semifinals, and even had to get past Pro Tour Hall of Famer Eric Froehlich in the quarterfinals.
 
-![](http://media.wizards.com/2018/events/gpmem18/gpmem18_trophy.jpg)
+![](https://i.ormos.uk/d7/b4/d7b4081359dc9ea3f7c567ef1b1670d8bbfc7a4a6131b5893adda1f3bef5bb42.jpg)
 
 Congratulations once again to Tyler Schroeder for winning Grand Prix Memphis 2018!

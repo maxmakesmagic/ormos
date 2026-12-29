@@ -66,7 +66,7 @@ On the way to the venue, I had a discussion about the Red-Green Dragons and how 
 
 Chung's deck doesn't really have that low curve. Its power is in 4 mana and 5 mana Dragons. The higher curve might allow the control decks time to answer the early threats one-to-one with their 3 mana cards like [Hero's Downfall](https://web.archive.org/web/20150412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) and [Dissolve](https://web.archive.org/web/20150412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve), and from there, take over the late game with their card drawing and finishers.
 
-![](http://media.wizards.com/2015/events/ptdtk/qf_chung_yasooka.jpg)  
+![](https://i.ormos.uk/80/c2/80c26231264211cbc30fede65914a2e4be7970116a54dfa44f0f5a977f358cb7.jpg)\
 *Jason Chung's Red-Green Dragons deck was very good at halting aggression, but would it be too slow to stop Shota Yasooka's end-game dragons?*
 
 # The Games
@@ -83,7 +83,7 @@ Should have.
 
 It didn't matter. Yasooka's deck answered every threat and still had time to cast two [Dig Through Time](https://web.archive.org/web/20150412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) for more answers.
 
-![](http://media.wizards.com/2015/events/ptdtk/qf_yasooka.png)  
+![](https://i.ormos.uk/74/0f/740fadeae68bf4d26175012a91a20c1b0cf3d6a493191032280537782610f32b.png)\
 *Yasooka has built up a stellar reputation as a control player through his dedication to the control craft.*
 
 Then he rode to victory on the back of [Silumgar, the Drifting Death](https://web.archive.org/web/20150412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%2C+the+Drifting+Death).
@@ -92,7 +92,7 @@ Game 2 featured Chung with the answers. His draw was a little slower this game, 
 
 But Chung had a card to deal with it, as a lowly [Plummet](https://web.archive.org/web/20150412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plummet) sent the Dragonlord crashing to the dirt. The Regent returned to the right side, was joined by a [Boon Satyr](https://web.archive.org/web/20150412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Satyr), and then a hasty [Stormbreath Dragon](https://web.archive.org/web/20150412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) to take the match to a decider.
 
-![](http://media.wizards.com/2015/events/ptdtk/qf_chung.png)  
+![](https://i.ormos.uk/eb/3e/eb3ef803b70c35ea245736c9011a4d9a8d23ffe9a273216adf7a885decca4032.png)\
 *Chung's natural talent got him this far, and as New Zealand's first Pro Tour Top 8 representative, he was ready to make the most of it.*
 
 Chung's deck threw up different threats in the third game, as [Xenagos, the Reveler](https://web.archive.org/web/20150412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+the+Reveler) made an appearance after the early critters had been dispatched. The steady stream of Satyr tokens couldn't be answered with one-to-one removal.

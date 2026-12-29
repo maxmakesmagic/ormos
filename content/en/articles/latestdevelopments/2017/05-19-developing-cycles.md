@@ -120,7 +120,7 @@ In the end, we ended up on U for cycling [Censor](https://web.archive.org/web/20
 
 Each individual cycling card had a ton of discussions for making sure the costs were correct. In the end, one mana to draw a card isn't exactly something that is super weak, so we didn't put too many cards with that cost.
 
-![Shefet Monitor](http://media.wizards.com/2017/images/daily/cardart_AKH_Shefet-Monitor.jpg)
+![Shefet Monitor](https://i.ormos.uk/1e/a2/1ea29c7b6ba4dac346e9435f1694ea7e13f7766fd54eead1810861e4ec1fdf60.jpg)
 
 [Shefet Monitor](https://web.archive.org/web/20170519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shefet+Monitor) | Art by [Viktor Titov](https://web.archive.org/web/20170519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bViktor%5d+%5bTitov%5d)
 

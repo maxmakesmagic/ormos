@@ -67,7 +67,7 @@ For Germany, this weekend marked their first World *Magic* Cup Top 8. Last year 
 
 For Slovakia, this was not their first success at the National Team competition in recent years. Ivan Floch was a member of the Slovakian team that won the 2010 Team World Championships, and he had led the team to a Top 8 finish in the 2012 and 2014 World *Magic* Cup tournaments. It was not a surprise to see Floch in the Top 8 again, but perhaps better than anyone else, the Pro Tour champion knew that it's a team event, and his teammates had carried him in many of the rounds so far.
 
-![](http://media.wizards.com/2017/events/2017wmc/qf_germany_slovakia.jpg)  
+![](https://i.ormos.uk/9b/11/9b11fa0a9f291978a70d6cb18160e0d35e54d30f14f4b13c89495d4210234b50.jpg)\
 *While Team Slovakia—led by team captain Ivan Floch—had a history of team success, it did not deter the hopes of Team Germany, led by captain Marc Tobiasch, a country looking to improve upon their first World *Magic* Cup Top 8.* 
 
 # Seat B: Ivan Floch (Temur Energy) vs. Marc Tobiasch (Four-Color Control)
@@ -86,7 +86,7 @@ But Tobiasch's conservative lines ultimately backfired: When he stabilized the b
 
 Germany had one of the more unique line-ups in the field, as they opted for a Mardu Vehicles deck without [Bomat Courier](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomat+Courier) and [Hazoret the Fervent](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazoret+the+Fervent) alongside their Ramunap Red deck. It paid off for them, as Krieger basically steamrolled Snoha.
 
-![](http://media.wizards.com/2017/events/2017wmc/qf_germany.jpg)  
+![](https://i.ormos.uk/3b/5e/3b5e2ea849d9f13d4b4b47f77fa5cc37fa549dcb4ad319f7cdd887d990f5afe8.jpg)\
 *Team Germany battles on, looking to best Slovakia in their quarterfinal match.*
 
 In Game 1, a curve featuring [Toolcraft Exemplar](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toolcraft+Exemplar), [Walking Ballista](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Ballista), and [Veteran Motorist](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Motorist) yielded a fifth-turn kill for Krieger. Snoha had done nothing but sift through his deck at that point. He may have hoped to find [Refurbish](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Refurbish) and [God-Pharaoh's Gift](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=God-Pharaoh%27s+Gift) by turn four, but failed to do so.
@@ -97,7 +97,7 @@ In Game 2, the nerves may have gotten to Snoha: After starting with [Glacial For
 
 Game 1 could be easily summarized: Temple attacked with [Hazoret the Fervent](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazoret+the+Fervent) on turn 4 on the play. There are few ways to beat such a draw in Standard, and although Kedrovic did his best to enter a damage race with [Heart of Kiran](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran), it was to no avail.
 
-![](http://media.wizards.com/2017/events/2017wmc/qf_slovakia.jpg)  
+![](https://i.ormos.uk/74/ae/74ae8d038249068b5aeca1405a98e13435ae6304e68a939cc2af9af14162529d.jpg)\
 *Team Slovakia discuss a line of play in one of their critical matches.*
 
 In Game 2, Kedrovic took the offensive role with a pair of [Scrapheap Scrounger](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger)s and a suite of accompanying creatures. Temple, who was on the draw with many reactive cards, started to toss his burn spells at Kedrovic's creatures, but those [Scrapheap Scrounger](https://web.archive.org/web/20171203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger)s just kept coming back from the graveyard. Temple never found a foothold in the game and was soon scooping up his cards.

@@ -100,7 +100,7 @@ The baron downed his brandy, poured himself a fresh serving, before he waved an 
 
 The nuns complied. As their magic wormed through the monstrosaur, it sighed and slumped, seeming to shrink onto itself, receding into the new numbness. Its eyes fluttered close and slowly, the break between each breath began to lengthen.
 
-![Pious Interdiction](https://media.wizards.com/2018/images/daily/cardart_XLN_Pious-Interdiction.jpg)
+![Pious Interdiction](https://i.ormos.uk/a4/4c/a44cf4f84be9b80f328e2be9d5c96fe8c394065897c6b67fb410f86b82aa0953.jpg)
 
 [Pious Interdiction](https://web.archive.org/web/20180907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pious+Interdiction) | Art by: [Lake Hurwitz](https://web.archive.org/web/20180907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BLake%5D+%5BHurwitz%5D)
 
@@ -134,7 +134,7 @@ The Planeswalker bit down on the impulse to lunge at the baron, schooled herself
 
 He signaled to a guard who might well have been a bull transformed into a more convenient form, the man so thick-necked, there was no separation between his throat and his jaw. He scowled at Vivien as he lumbered toward her, the forcefield arising to permit him entrance. The baron gestured at the nuns, and their voices rang out again, sealing the guard inside the containment area with Vivien.
 
-![Sanguine Sacrament](https://media.wizards.com/2018/images/daily/cardart_XLN_Sanguine-Sacrement.jpg)
+![Sanguine Sacrament](https://i.ormos.uk/be/18/be18d24d147adb9381f2656496a9ed5624e246d89656d854ff17257463c00420.jpg)
 
 [Sanguine Sacrament](https://web.archive.org/web/20180907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanguine+Sacrament) | Art by: [Bastien L. Deharme](https://web.archive.org/web/20180907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BBastien%5D+%5BL.%5D+%5BDeharme%5D)
 
@@ -174,7 +174,7 @@ She gave the baron no opportunity to answer, her power throbbing through the wor
 
 Engorged on Vivien's magic, the spider became the size of a small dog, the size of a jaguar, of a bear. *Grow*, she thought fiercely at the spider, scrawling a sigil in the air with her fingers, the movements quick and filthy. Alarmed by its growth, the arachnid turned and launched itself at the king. The nuns and the nobles let out screams at the sight, all attention suddenly turned toward their ruler. In the chaos, the former loosened their hold on Vivien's prison.
 
-![Giant Spider](https://media.wizards.com/2018/images/daily/cardart_M19_Giant-Spider.jpg)
+![Giant Spider](https://i.ormos.uk/89/f6/89f6e3e448d464d47e564dd5f802822104dbfba1f68128e5021b0af0c10558fc.jpg)
 
 [Giant Spider](https://web.archive.org/web/20180907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Spider) | Art by: [Randy Gallegos](https://web.archive.org/web/20180907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BRandy%5D+%5BGallegos%5D)
 
@@ -188,7 +188,7 @@ The monstrosaur's shimmering form strained against the firmament, splitting the 
 
 Despite the odds, the Baron of Vernot would not flee. Though abandoned by his cohorts, the ballroom already collapsing into ruin, he stood his ground, teeth bared and sword drawn, his frame doll-like in this juxtapositioning against the monstrosaur's enormity. He blurred into shadow, zigzagging upward, the comet's tail of his sped-up motions revealing an upward trajectory through the falling rubble. Vivien caught a flash of silver as the baron swung, but no matter one's abilities, no matter the power differentials offered by training, nature possessed empirical favorites.
 
-![Raging Swordtooth](https://media.wizards.com/2018/images/daily/cardart_XLN_Ragin-Swordtooth.jpg)
+![Raging Swordtooth](https://i.ormos.uk/bb/bf/bbbf0e56682b1d941df5aa67a39ca81a0f006e994af37c8399b010bf69b7e886.jpg)
 
 [Raging Swordtooth](https://web.archive.org/web/20180907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Swordtooth) | Art by: [Izzy](https://web.archive.org/web/20180907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BIzzy%5D)
 
@@ -232,7 +232,7 @@ She dropped her hand.
 
 Vivien closed her fist and the raptor freed a confused hiss, its body suddenly wracked with convulsions. Unlike the denizens of the Royal Menagerie, it did not grow in a uniformed fashion. Instead, the creature swelled up in fits, its growth metered by the movements of Vivien's hand and the motions of her power, uncoiling green and serpentine from her frame. Legs first, tail, then its head before at last, its torso followed suit. Throughout the process, its owner could only stare, slack-jawed in wordless perplexity.
 
-![Gigantosaurus](https://media.wizards.com/2018/images/daily/cardart_M19_Gigantosaurus.jpg)
+![Gigantosaurus](https://i.ormos.uk/9c/1f/9c1f916d1cdf4f88d1f1f6b19a507727618c077cfed8f78e659c5528f5c0410d.jpg)
 
 [Gigantosaurus](https://web.archive.org/web/20180907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gigantosaurus) | Art by: [Jonathan Kuo](https://web.archive.org/web/20180907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BJonathan%5D+%5BKuo%5D)
 
@@ -250,7 +250,7 @@ A second before the stampede erupted through the doors, Vivien took a sideways s
 
 The Royal Palace shook itself apart like a carcass worried to shreds by dogs. In starts and stops, without cogent sequence, the architecture fighting the whole while to remain vertical. Gravity, however, possessed an insatiable appetite. Soon enough, the Royal Palace fell, dust pluming into the air.
 
-![Siegehorn Ceratops](https://media.wizards.com/2018/images/daily/cardart_RIX_Siegehorn-Ceratops.jpg)
+![Siegehorn Ceratops](https://i.ormos.uk/35/a4/35a4db0e1a3aaadd52ca3e56caf4815d94b5ade5d7ebfb20abb5afba747a1d8d.jpg)
 
 [Siegehorn Ceratops](https://web.archive.org/web/20180907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siegehorn+Ceratops) | Art by: [Filip Burburan](https://web.archive.org/web/20180907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BFilip%5D+%5BBurburan%5D)
 
@@ -298,7 +298,7 @@ Much worse.
 
 The cafe that sat opposite of his own in their cul-de-sac gave way like a broken leg, even as animal bodies flooded the streets, tumbling over themselves in a downpour of fur and claws and howling throats. Under other circumstances, the proprietor might have delighted in the sight, but there wasn't time. There weren't even words to describe what he was seeing. Lemurs swung between the balustrades, hunted by hawks. Bovines of varying sizes, cats saber-toothed and more mundane. The sound of shattering porcelain tugged at the proprietor's attention.
 
-![Uncage the Menagerie](https://media.wizards.com/2018/images/daily/cardart_HOU_Uncage-the-Menagerie.jpg)
+![Uncage the Menagerie](https://i.ormos.uk/94/91/9491886abf6c7027a08c70ed8f80a9070161d42f7aa8cd8e482ae3dc60d1003c.jpg)
 
 [Uncage the Menagerie](https://web.archive.org/web/20180907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uncage+the+Menagerie) | Art by: [Simon Dominic](https://web.archive.org/web/20180907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BSimon%5D+%5BDominic%5D)
 
@@ -336,7 +336,7 @@ In the distance, Luneau rallied against the insurrection.
 
 Nothing slipped through the dusk, no sound except for the distant clamor of angry men-at-arms, and elephantine animals bellowing in challenge. Vivien rucked her brow before she chuckled good-naturedly.
 
-![Sulfur Falls](https://media.wizards.com/2018/images/daily/cardart_DAR_Sulfur-Falls.jpg)
+![Sulfur Falls](https://i.ormos.uk/84/79/8479d888a4c9d55cbab05e7e6a8170983553172e1e560361d4c753d625d1c23d.jpg)
 
 [Sulfur Falls](https://web.archive.org/web/20180907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfur+Falls) | Art by: [Cliff Childs](https://web.archive.org/web/20180907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BCliff%5D+%5BChilds%5D)
 

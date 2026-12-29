@@ -84,7 +84,7 @@ Tovolar grunted.
 
 He stared straight back at her, and she straight back at him. It only made sense to ask. She hugged her legs closer to her chest. "It's just—I think we can share."
 
-![Tovolar, Dire Overlord](https://media.wizards.com/2021/images/daily/VF5fHK9lfH.jpg)
+![Tovolar, Dire Overlord](https://i.ormos.uk/d5/47/d54745076bb2c99ca8d2586a2714c7b6fa858263b88017b35e9323d524076d55.jpg)
 
 Tovolar, Dire Overlord | Art by: [Chris Rahn](https://web.archive.org/web/20210908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rahn%22%5D)
 
@@ -200,7 +200,7 @@ Those wolves don't smell like Mondronen. They're not part of Tovolar's pack. So 
 
 This is more than just a hunt.
 
-![](https://media.wizards.com/2021/images/daily/qUxaxXgPax.jpg)
+![](https://i.ormos.uk/f1/7c/f17c3b53be4587f3f65f21586fc300e92318b707dc8db32fa95f97aec846c53e.jpg)
 
 Art by: [Ryan Pancoast](https://web.archive.org/web/20210908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ryan%20Pancoast%22%5D)
 
@@ -314,7 +314,7 @@ One by one the wolves around them change. How many are there, already changed? H
 
 Patience waited for her every day, once. Now Arlinn is the one who lingers.
 
-![](https://media.wizards.com/2021/images/daily/v5mQrhgD6h.jpg)
+![](https://i.ormos.uk/28/4b/284b8c44081f9924b5ff45ad5769f6c2bf95c32d8c5c4c5cd6868e8fb51ffe58.jpg)
 
 Art by: [Sam Rowan](https://web.archive.org/web/20210908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Sam%20Rowan%22%5D)
 
@@ -386,7 +386,7 @@ There are no wolves here.
 
 But there are people, and there is something close to holy light, and for tonight, it will have to do.
 
-![Dawnhart Wardens](https://media.wizards.com/2021/images/daily/oN7zFcysQn.jpg)
+![Dawnhart Wardens](https://i.ormos.uk/f0/35/f035e7ddd07330a5f90b06cb8d78924a06d4f2659be25f4a929735b352d19bcf.jpg)
 
 Dawnhart Wardens | Art by: [Joshua Raphael](https://web.archive.org/web/20210908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Joshua%20Raphael%22%5D)
 
@@ -438,7 +438,7 @@ By the time they arrive, there are a couple dozen new faces there, too. So many 
 
 Perhaps it will be the same for the gathered cathars and mages up ahead. No one Arlinn knows personally, but she knows all cathars and priests after a fashion—you wear someone's clothes long enough, you get an idea of their character. They stand in a throng centered on the witch: six or so cathars, a couple of priests, and the rest hardy Kessigers of no particular stripe. Standing the proudest among them is a dark-skinned woman in white armor, a light dust of snow on her shoulders. If you asked a child to describe the bravest cathar they knew, you'd get someone like her: the well-polished armor, the noble features, broad shoulders, and gentle eyes. She's listening as Katilda explains something—but both turn toward the approaching newcomers.
 
-![Adeline, Resplendent Cathar](https://media.wizards.com/2021/images/daily/wzGAwHGmSn.jpg)
+![Adeline, Resplendent Cathar](https://i.ormos.uk/0b/11/0b116a3d09fdc56ee3b34f15442626e5c315fb5276ea77c1b1c78dc0aec83a02.jpg)
 
 Adeline, Resplendent Cathar | Art by: [Bryan Sola](https://web.archive.org/web/20210908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Bryan%20Sola%22%5D)
 

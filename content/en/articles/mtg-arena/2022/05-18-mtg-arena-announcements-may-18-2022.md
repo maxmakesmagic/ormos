@@ -108,9 +108,9 @@ Each event's format is Alchemy Singleton with Best-of-One matches, but with a un
 
 Golden age card styles:
 
-![Rakish Revelers card style](https://media.wizards.com/2022/images/daily/8y86t4aq98n.png)![Brazen Upstart card style](https://media.wizards.com/2022/images/daily/yw6yu7gsjv6.png)![Rocco, Cabaretti Caterer card style](https://media.wizards.com/2022/images/daily/3w89a39utyt.png)
+![Rakish Revelers card style](https://i.ormos.uk/a7/d7/a7d7b6840e6e254148d2c277f610034ad122f899c4d4deb3c2983eb0bb60083b.png)![Brazen Upstart card style](https://i.ormos.uk/4a/6b/4a6b7eba6f6099a30072dc886da0be81a6d2a412808476788a0de8b8e00cf293.png)![Rocco, Cabaretti Caterer card style](https://i.ormos.uk/7e/94/7e9476e463e441017beaa01abbf2e356bdff6ae0faefa64c89d8bcb939dd4029.png)
 
-![Incandescent Aria card style](https://media.wizards.com/2022/images/daily/xp4y2argvrx.png)![Cabaretti Ascendancy card style](https://media.wizards.com/2022/images/daily/wdszeadt5z8.png)
+![Incandescent Aria card style](https://i.ormos.uk/cb/55/cb55f90bea6d5bcf0eccf2dad930f02c43d86e327b6ef5cc8514ba66c46a353b.png)![Cabaretti Ascendancy card style](https://i.ormos.uk/8f/3f/8f3fc939db4d409948a574a1e0ec9cfe903c63cd59d321014e8768de9df77d4b.png)
 
 **Rise of the Riveteers: May 21–24**
 
@@ -118,9 +118,9 @@ Golden age card styles:
 
 Golden age card styles:
 
-![Masked Bandits card style](https://media.wizards.com/2022/images/daily/473bb2fumbe.png)![Crew Captain card style](https://media.wizards.com/2022/images/daily/us3b8ypw66n.png)![Mr. Orfeo, the Boulder card style](https://media.wizards.com/2022/images/daily/4fv9cvxnv3m.png)
+![Masked Bandits card style](https://i.ormos.uk/dc/2c/dc2ce231502147499bf7d39140711cbd31d40e926af235b026c1141be9981c67.png)![Crew Captain card style](https://i.ormos.uk/a5/be/a5bebcc617731968896d86a2ac50378578cba04714461837d35d65ad032adeae.png)![Mr. Orfeo, the Boulder card style](https://i.ormos.uk/15/63/15634407b29ca876d7dae2910417e870d70c17b4cc905769f0b4851d96201073.png)
 
-![Unleash the Inferno card style](https://media.wizards.com/2022/images/daily/sfq7dda2c82.png)![Riveteers Ascendancy card style](https://media.wizards.com/2022/images/daily/z7ugkhkw388.png)
+![Unleash the Inferno card style](https://i.ormos.uk/64/ca/64ca9e0defd10695b8386b83ec85d37bfb1653b0e0383597ae078494413cd593.png)![Riveteers Ascendancy card style](https://i.ormos.uk/f4/ed/f4ed102b211a266542c475eac34a6f384dda3bc72ec0b04525487d695d0eca91.png)
 
 **Rise of the Brokers: May 24–27**
 
@@ -128,9 +128,9 @@ Golden age card styles:
 
 Golden age card styles:
 
-![Spara's Adjudicators card style](https://media.wizards.com/2022/images/daily/qfz7ma92hry.png)![Disciplined Duelist card style](https://media.wizards.com/2022/images/daily/dycxnc6a3f4.png)![Lagrella, the Magpie card style](https://media.wizards.com/2022/images/daily/c4tm57qrcdy.png)
+![Spara's Adjudicators card style](https://i.ormos.uk/00/49/0049eb2b725e6f9f5feabbbdf88a9157dbf9161d68731e35a409e02927399644.png)![Disciplined Duelist card style](https://i.ormos.uk/cb/72/cb72d5865fd3546b2a7ffc29c296fd60ccd24275218d841b52b2f4a7871f02ae.png)![Lagrella, the Magpie card style](https://i.ormos.uk/ad/7c/ad7cfb63b474f1587bcc4b28d2aae805e1504b48923a2dbc2d5674c3bf54dfb6.png)
 
-![Endless Detour card style](https://media.wizards.com/2022/images/daily/2p3sdzcdxp8.png)![Brokers Ascendancy card style](https://media.wizards.com/2022/images/daily/34ehwpy6mru.png)
+![Endless Detour card style](https://i.ormos.uk/48/82/4882c005908f04a5dd491753b3e108146ac564f1cc3574833cbd628af8df76bb.png)![Brokers Ascendancy card style](https://i.ormos.uk/40/ff/40ffbbb1ebc76a1d147fb82e6457ad1abc29e53939a06279e20e7b0cfb51bf36.png)
 
 Find complete [details on the Rise of the Families Festival events page](https://web.archive.org/web/20220518000000/https://magic.wizards.com/mtga-snc-rise-of-the-families)!
 
@@ -138,13 +138,13 @@ Find complete [details on the Rise of the Families Festival events page](https:/
 
 Simmering tensions between the families boil over into the final Festival event: [Turf Brawls](https://web.archive.org/web/20220518000000/https://magic.wizards.com/mtga-snc-turf-brawls)! May 27–June 2, compete in Best-of-One Brawl matches using preconstructed decks unique to each family and claim skyscraper showcase card styles!
 
-![Skybridge Towers card style](https://media.wizards.com/2022/images/daily/card_style_skybridge_towers.png)![Racer’s Ring card style](https://media.wizards.com/2022/images/daily/card_style_racers_ring.png)![Jetmir’s Garden card style](https://media.wizards.com/2022/images/daily/card_style_jetmirs_garden.png)
+![Skybridge Towers card style](https://i.ormos.uk/e6/01/e6010ebfc72df34adec27b900c4c4b6b281090d14fd75c9c06684af4ac11e164.png)![Racer’s Ring card style](https://i.ormos.uk/b0/d3/b0d3bad4fc8f6c6683f0a83fa2d26e98f9f357e593977bcc2204689f40790c4e.png)![Jetmir’s Garden card style](https://i.ormos.uk/90/1c/901cf73e122400c6378f811a19100b879fddc87075a2306357f4400f594c5707.png)
 
-![Botanical Plaza card style](https://media.wizards.com/2022/images/daily/card_style_botanical_plaza.png)![Ziatora’s Proving Ground card style](https://media.wizards.com/2022/images/daily/card_style_ziatoras_proving_ground.png)![Xander’s Lounge card style](https://media.wizards.com/2022/images/daily/card_style_xanders_lounge.png)
+![Botanical Plaza card style](https://i.ormos.uk/ac/85/ac85b5ea018e9afff0fa58355324ce0a43b0d514a8200ae87128230950f05048.png)![Ziatora’s Proving Ground card style](https://i.ormos.uk/23/de/23deb74be89ac15c266f67481cec1493de0f1f564c2dce8897f379f63f839de0.png)![Xander’s Lounge card style](https://i.ormos.uk/bf/e2/bfe23c3e9e92f47c202c572851f3d5087c3d8d67dba5c98a6f4e115ff20aa4f8.png)
 
-![Tramway Station card style](https://media.wizards.com/2022/images/daily/card_style_tramway_station.png)![Rafine’s Tower card style](https://media.wizards.com/2022/images/daily/card_style_raffines_tower.png)
+![Tramway Station card style](https://i.ormos.uk/64/a0/64a05e897cbc242e132583acff06c61d2cce081204099537e85181130e41d2d1.png)![Rafine’s Tower card style](https://i.ormos.uk/8f/57/8f57d2300666e5c2141d0e5257faa5ebdf95aa23737141907537854dc7f665e7.png)
 
-![Waterfront District card style](https://media.wizards.com/2022/images/daily/card_style_waterfront_district.png)![Spara’s Headquarters card style](https://media.wizards.com/2022/images/daily/card_style_sparas_headquarters.png)
+![Waterfront District card style](https://i.ormos.uk/9b/53/9b53340d91487b3ffb5328f2ddf9fffcede0f7a3057e724308d1d66ab8037334.png)![Spara’s Headquarters card style](https://i.ormos.uk/5a/75/5a75c7e60ea97f7bd17c8e208b9141d6641473e210cdb55a2c829780403680db.png)
 
 Check out [the Turf Brawls event page](https://web.archive.org/web/20220518000000/https://magic.wizards.com/mtga-snc-turf-brawls) for complete details!
 

@@ -62,11 +62,11 @@ render_recovery: []
 ---
 ## *Alchemy: Phyrexia* and *Shadows over Innistrad Remastered* First Looks!
 
-![Tune in to Weekly MTG on twitch.tv/magic on February 21 for first looks at Alchemy: Phyrexia and Shadows over Innistrad Remastered](https://media.wizards.com/2023/images/daily/weeklymtg_sir_alchemy.jpg) 
+![Tune in to Weekly MTG on twitch.tv/magic on February 21 for first looks at Alchemy: Phyrexia and Shadows over Innistrad Remastered](https://i.ormos.uk/54/b8/54b85be774bd02bb8723689469e5cf705a24c950edbab6316f80beabb37606b0.jpg)
 
 We have a special treat coming to tomorrow, February 21. [Tune into Weekly MTG starting at 10 a.m. PT](https://www.twitch.tv/magic) (18:00 UTC) for the first look at *Alchemy: Phyrexia* and *Shadows over Innistrad Remastered*! We'll be revealing release dates, plus showing off new cards, new features, and more.
 
-[![Let's get toxic! Best-of-Three Qualifier Play-In on February 24, 2023](https://media.wizards.com/2023/images/daily/wjt5anwek8z5.jpg)](https://www.magic.gg/events/qualifier-play-in) 
+[![Let's get toxic! Best-of-Three Qualifier Play-In on February 24, 2023](https://i.ormos.uk/c7/6b/c76b43ec3985d9fb7219d3f3b7f4e9eb9513e5b915bb465b6bbfa6318e21ded8.jpg)](https://www.magic.gg/events/qualifier-play-in)
 
 ## Best-of-Three Qualifier Play-In and Qualifier Weekend
 
@@ -80,11 +80,11 @@ Perform well, and you'll get invited to Day Two on Sunday, February 26, where se
 
 ## Arena Open – *Phyrexia: All Will Be One* March 4–5
 
-![The Eternal Wanderer artwork](https://media.wizards.com/2023/images/daily/eternal_wanderer.jpg) 
+![The Eternal Wanderer artwork](https://i.ormos.uk/d4/32/d432dc17b2cda009f6d7cfef78f88e9e9aed743255b046917a5390a2a33f002e.jpg)
 
 [The next Arena Open is March 4–5](/en/articles/mtg-arena/2023/02-20-arena-open-phyrexia-all-will-be-one-march-45), and there are prizes up to $2,000 and Qualifier Weekend invitations up for grabs. Plus, every entrant receives the Elesh Norn, Mother of Machines card style:
 
-![Phyrexian language Elesh Norn, Mother of Machines card style](https://media.wizards.com/2023/images/daily/cardstyle_ph_elesh_norn.png) 
+![Phyrexian language Elesh Norn, Mother of Machines card style](https://i.ormos.uk/04/aa/04aa36180cf403bd6d4ec6dbfdd1db795711cc71f4a9837ce2e9aabc14198c64.png)
 
 Bring your Limited format mastery to this two-day event and compete on Day 1 in matches of Best-of-One and Best-of-Three *Phyrexia: All Will Be One* Sealed Deck to earn an invitation to Day 2, where you'll face opponents to progress through two successive *Phyrexia: All Will Be One* Traditional Draft events where the big prizes await!
 
@@ -92,7 +92,7 @@ Get all the [details on the *Phyrexia: All Will Be One* Arena Open](/en/articles
 
 ## Don't Miss the Final Welcome to Phyrexia Festival Events!
 
-![The Fair Basilica artwork by Marc Simonetti](https://media.wizards.com/2022/images/daily/Xt8JPsRTChGo.jpg) 
+![The Fair Basilica artwork by Marc Simonetti](https://i.ormos.uk/a2/9e/a29e65344631910b340ed322781df1a890b2dd0ad83ddf6c5c22e83215fc8988.jpg)
 
 Your tickets to tour the deepest spheres of New Phyrexia await through the end of this month, along with ichor card styles you can win to kick your collection style up a notch or two, or three, or fifteen—there are five card styles you can claim for wins in *each* of [the Welcome to Phyrexia Festival events](/en/articles/mtg-arena/2023/01-30-welcome-to-phyrexia-festival) remaining!
 
@@ -118,13 +118,13 @@ This series of Singleton events, continuing February 19–28, features unique em
 
 Here are just a few card styles you can win in the festival events:
 
-![Tekuthal, Inquiry Dominus ichor card style reward from The Surgical Bay festival event](https://media.wizards.com/2023/images/daily/cardstyle_ichor_tekuthal.png)
+![Tekuthal, Inquiry Dominus ichor card style reward from The Surgical Bay festival event](https://i.ormos.uk/87/d3/87d32de297db045070c633325d803bd71f9b2c103fc35dea0a01df2b86064b76.png)
 
 ![Drivnod, Carnage Dominus
-ichor card style reward from the Dross Pits festival event](https://media.wizards.com/2023/images/daily/cardstyle_ichor_drivnod.png)
+ichor card style reward from the Dross Pits festival event](https://i.ormos.uk/17/be/17be0990f68ed66087bae44e4a158da94e03926a584075d1230f82c133365e9d.png)
 
 ![Mondrak, Glory Dominus
-ichor card style reward from the Fair Basilica festival event](https://media.wizards.com/2023/images/daily/cardstyle_ichor_mondrak.png)
+ichor card style reward from the Fair Basilica festival event](https://i.ormos.uk/d4/87/d4877fa4eeae0ebdbf115e76fa926d43ee610d8d3887d2ba007d6b77d6adc13e.png)
 
 Get all the [details on the Welcome to Phyrexia Festival](/en/articles/mtg-arena/2023/01-30-welcome-to-phyrexia-festival) and grab these card styles before the event series ends!
 
@@ -215,7 +215,7 @@ The February 2023 Ranked Season begins January 31 at 12:05 p.m. PT and ends on F
 *   **Diamond Reward**: 4 *Phyrexia: All Will Be One* packs + 1,000 gold + Drown in Ichor card style + Skrelv, Defector Mite card style
 *   **Mythic Reward**: 5 *Phyrexia: All Will Be One* packs + 1,000 gold + Drown in Ichor card style + Skrelv, Defector Mite card style
 
-![Drown in Ichor card style](https://media.wizards.com/2023/images/daily/cardstyle_drown_in_ichor.png) ![Skrelv, Defector Mite card style](https://media.wizards.com/2023/images/daily/cardstyle_skrelv_defector_mite.png) 
+![Drown in Ichor card style](https://i.ormos.uk/f1/94/f1946d0378c9875092ebcdc9cc4f25e8f418c983cde1884bfbb395c3f47dadf5.png) ![Skrelv, Defector Mite card style](https://i.ormos.uk/6b/b7/6bb73f4f2ed3ae05f7d7a1ac4f598a15c0693269f48b478b8deec258f478c98a.png)
 
 * * *
 
@@ -230,5 +230,5 @@ Keep up with the latest *MTG Arena* news and announcements on:
 *   [*MTG Arena* YouTube channel](https://www.youtube.com/channel/UCjfPrgkpGi_5GCMDhxJwfpA)
 *   [*Magic: The Gathering* Discord channel](https://discord.gg/wizards-magic)
 
-![Puppet Jace pet of the month](https://media.wizards.com/2023/images/daily/pet_jace.gif)  
+![Puppet Jace pet of the month](https://i.ormos.uk/71/7b/717b58540befa0267627d3decdfd67e3f0a721a6c8d82a089913c68fc4038185.gif)\
  Get the Puppet Jace pet of the month in the *MTG Arena* Store!

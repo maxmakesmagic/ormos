@@ -58,7 +58,7 @@ A lot of pros have travelled to Memphis this weekend because they don’t have e
 
 The first sailor I found was No. 11 Reid Duke. He’s wayward this weekend, as the rest of his [Peach Garden Oath](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peach+Garden+Oath) crew, No. 1 Owen Turtenwald, and No. 7 William Jensen, are attending Grand Prix Memphis. Duke said of his travels from New York state to Vancouver (which is much farther than to Memphis, in case you weren’t sure), “I like playing Modern a lot. I have a good deck and I have fun playing it.” He flashed his trademark easy smile.
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan_duke.jpg)
+![](https://i.ormos.uk/14/ba/14babd6cf8252b22752bd27b6d610c4ce489815314c9afd9aa028c0f61fba0de.jpg)
 
 But he understood pros looking elsewhere to claim trophies. “It’s hard to get a very big edge at any given tournament,” he said. “There’s a lot of picking and choosing which decks you want to beat.” This comes down to the gamut of proactive strategies that attack from various angles. The top three aggressive performers at the Pro Tour were Affinity, Burn, and Infect. It can be hard to beat all three of them. Two is easy, but you’ll be giving up the third.
 
@@ -72,7 +72,7 @@ Though reactive decks fight an uphill battle, Duke felt strongly that “the too
 
 “The Modern metagame is more like a pendulum, than something approaching an equilibrium.” Unlike Standard, Duke said, which “moves slowly towards a final point,” when people have figured out a few true top-tier strategies. Modern constantly shifts back and forth. Decks that were not right can become right again with subtle changes in maindecks and sideboards from month to month. But building a strong reactive strategy still starts with a few key cards.
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan_duke-cheon-ochoa.jpg)
+![](https://i.ormos.uk/25/2d/252d368d350f98d5a864de80ace78c91a9145fc8e55ae1c165882eb4607f2a05.jpg)
 
 When I asked Pro Tour *Return to Ravnica* Top 8 finisher David Ochoa and ChannelFireball streamer, three-time Grand Prix winner, and all-around mensch Paul Cheon about a reactive card like [Thoughtseize](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), Cheon knew exactly where I was going. “Actually, we were just talking about that at dinner last night,” he said. “[Thoughtseize](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) is *the* reactive spell of Modern.” And your build can flow from that important start. “The card you usually want to be pairing with [Thoughtseize](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) is [Tarmogoyf](https://web.archive.org/web/20150221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf),” Cheon said.
 
@@ -80,7 +80,7 @@ The fact that [Thoughtseize](https://web.archive.org/web/20150221000000/http://g
 
 Ochoa added, “There’re so many extreme decks in the format . . . so you should try to make your opponents’ spells not matter.” “\[Counterspells\] are just not good in Modern.” Ochoa said, “The linear decks are just so fast, you are putting your life in your hands with counterspells.”
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan_ochoa.jpg)
+![](https://i.ormos.uk/48/f6/48f6ff8c3a6915f315444998da8300c4230536ce1911af3b1ac5d37871ff767f.jpg)
 
 Modern is a minefield. There are so many ways to go blow yourself up, proactive strategies are a much easier way to hedge your bets. However, you still run the risk of hitting a prepared opponent. But, in the end, the biggest thing that matters is that Modern is undeniably fun. All three of these pros trotted out their passports this weekend for that exact reason.
 

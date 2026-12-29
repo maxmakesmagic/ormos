@@ -74,7 +74,7 @@ This week's wallpaper features Efrem Palacios's Garruk's Companion artwork from 
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/af/c8/afc8b94a9753de3c7bc5ba8f7bcdf073f2e2b4c967764ef4e69056faf61fa4a3.jpg"><img alt="Garruk's Companion" src="http://media.wizards.com/images/magic/daily/arcana/505_thumb.jpg" title="Garruk's Companion"></a>
+    <a href="https://i.ormos.uk/af/c8/afc8b94a9753de3c7bc5ba8f7bcdf073f2e2b4c967764ef4e69056faf61fa4a3.jpg"><img alt="Garruk's Companion" src="https://i.ormos.uk/47/70/4770e2976c7ec4b6666330c1923dd25328094ec9faa25471d7397758928223eb.jpg" title="Garruk's Companion"></a>
     <ul>
       <li><a href="https://i.ormos.uk/af/c8/afc8b94a9753de3c7bc5ba8f7bcdf073f2e2b4c967764ef4e69056faf61fa4a3.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/af/c8/afc8b94a9753de3c7bc5ba8f7bcdf073f2e2b4c967764ef4e69056faf61fa4a3.jpg">1280x960 pixels</a></li>

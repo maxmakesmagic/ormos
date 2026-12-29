@@ -61,7 +61,7 @@ render_recovery:
 ---
 Both players were the last men standing at Grand Prix Beijing. After navigating through the treacherous Swiss rounds as well as the quarterfinals and semifinals, Keita Kawasaki and Kelvin Chew found themselves one match away from taking home the silverware.
 
-**![](http://media.wizards.com/2017/events/gpbei17/gpBeijijng2017_Top8KelvinChewKeitaKawasaki.jpg)**  
+**![](https://i.ormos.uk/db/fe/dbfe7c6f7a7920c818667e525db7164056afa4be4dac12ff3b0f8b80bf13840e.jpg)**\
 *Kelvin Chew vs. Keita Kawasaki*
 
 Coincidentally, Kawasaki and Chew were both playing in their third Grand Prix Top 8, but neither had earned a title for themselves yet. This was the prime opportunity to realize their dreams of becoming a Grand Prix Champion for the very first time and the prize check of $10,000 couldn't hurt either.
@@ -242,7 +242,7 @@ Those [Sacred Cat](https://web.archive.org/web/20170507000000/https://gatherer.w
 
 The all-out attack knocked Kawasaki down to four life and it seemed like he was at the end of his line. Summoning [Nissa, Steward of Elements](https://web.archive.org/web/20170507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Steward+of+Elements) to hopefully find a solution, Kawasaki flipped over a useless Forest. Chew revealed [Mighty Leap](https://web.archive.org/web/20170507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mighty+Leap) from his hand, which enabled him to seal the game, all while having only three lands in play!
 
-**![](http://media.wizards.com/2017/events/gpbei17/gpBeijijng2017_Top8FinalsKelvinChew.jpg)**  
+**![](https://i.ormos.uk/0d/ba/0dba8ca3b672dfdb52beb82f84d2c49c2065905b7a0be258a01fe30d35458763.jpg)**\
 *Kelvin Chew took down Game 1 despite an unfortunate mulligan and mana problems.*
 
 **Game 2**
@@ -253,7 +253,7 @@ After some sideboarding to lower his curve slightly, Kawasaki managed [Doomed Di
 
 Kawasaki took a hit, shrugged it off, and summoned [Gravedigger](https://web.archive.org/web/20170507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger) (just to block) and then [Decimator Beetle](https://web.archive.org/web/20170507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decimator+Beetle). This proved to be a thorn in Chew's neck, since his deck had so many low-toughness creatures. The beetle picked off [Bloodlust Inciter](https://web.archive.org/web/20170507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodlust+Inciter) while [Final Reward](https://web.archive.org/web/20170507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Reward) cleared out Chew's board. Kawasaki's pair of 2/2s, along with the [Decimator Beetle](https://web.archive.org/web/20170507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decimator+Beetle) quickly made short work of Chew, forcing the third game.
 
-**![](http://media.wizards.com/2017/events/gpbei17/gpBeijijng2017_Top8FinalsKeitaKawasaki.jpg)**  
+**![](https://i.ormos.uk/cd/f6/cdf6f86446f300ac39e4d435293fa062def3a8009d6c33a4bf492a3eaeff8d9a.jpg)**\
 *Keita Kawasaki equalized the score by “locking down” his opponent with [Decimator Beetle](https://web.archive.org/web/20170507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decimator+Beetle)!*
 
 **Game 3**
@@ -268,5 +268,5 @@ When the news broke out, Chew's teammates and friends rushed towards him to offe
 
 Despite the arduous trials, Chew had proven that he was deemed worthy! Congratulations to Kelvin Chew once more! You've earned a place alongside the God-Pharaoh, if you're willing to accept the “high honor”!
 
-**![](http://media.wizards.com/2017/events/gpbei17/gpBeijijng2017_Top8TeamMTGMintCardwithKelvinChew.jpg)  
+**![](https://i.ormos.uk/c6/cd/c6cd5c7c5f92e7e99f2ba6e29d361e7d4f829acd8438bccbc1e11a1ecb5b6c8d.jpg)\
 *Congratulations to Kelvin Chew for winning Grand Prix Beijing 2017!***

@@ -121,11 +121,11 @@ The first thing I remember designing in design—meaning making actual cards to 
 
 Every weekday on all my social media ([Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), [Google+](https://plus.google.com/107824009487778543249), [Instagram](https://www.instagram.com/mtgmaro/)) I post a comic called "Tales from the Pit." As one of the most popular sub-elements of the comic, I have a "sit-com" called "Sparks" where all the Planeswalkers (that exist as Funco figures) live together. Bolas is the landlord and Tezzeret is the cranky next door neighbor. So, it hasn't hit television yet, but it does exist
 
-![](http://media.wizards.com/2016/images/daily/MM20161010_Sparks01.jpg)
+![](https://i.ormos.uk/55/9f/559f956ba6542c049cf26f295f9ea712450b4bd21f91471192b6fc147d2d8ac3.jpg)
 
-![](http://media.wizards.com/2016/images/daily/MM20161010_Sparks02.jpg)
+![](https://i.ormos.uk/8d/c8/8dc87be452192340b55fded9665fe4784d23fb8b1eb5325a6de97482a5b82c80.jpg)
 
-![](http://media.wizards.com/2016/images/daily/MM20161010_Sparks03.jpg)
+![](https://i.ormos.uk/38/92/389253f6d3233228129c6b46c718ee2af5ff601b0764d49c2396492bf2a5f488.jpg)
 
 > [@maro254](https://twitter.com/maro254) Why are servos not constructs? Why the extra creature type?
 > 

@@ -95,7 +95,7 @@ Maritta crumpled and fell with her back to the wall, reaching out to pull her tw
 
 The mob paraded by, filled with deranged glee. Homes, businesses, temples, and even government buildings, closed and barred their doors as the vanguard of the Rakdos approached. It was a terrifyingly long procession, composed of almost all of the Rakdos guild's ranks.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur217_gorehouse_chainwalker.jpg)
+![](https://i.ormos.uk/e1/ac/e1ac485236ffc3b321ee597088dc1e3223136726e393b37181c4498b5c688826.jpg)
 
 [Gore-House Chainwalker](https://web.archive.org/web/20121017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gore-House+Chainwalker) | Art by [Dan Scott](https://web.archive.org/web/20121017000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Dan+Scott%22%5D)
 
@@ -111,7 +111,7 @@ Darux's previous ringleader was the very unusual Stroko, a goblin who devoted hi
 
 He would start his own ring.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur217_rakdos_ringleader.jpg)
+![](https://i.ormos.uk/e7/f3/e7f3a2220046ba6f1b1959190af25c06b6d4a1cc80f127a0e94ee94a3443849d.jpg)
 
 [Rakdos Ringleader](https://web.archive.org/web/20121017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Ringleader) | Art by [Jason Felix](https://web.archive.org/web/20121017000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Jason+Felix%22%5D)
 
@@ -125,7 +125,7 @@ Because of this, Darux hoped to find his ring elevated after they proved themsel
 
 Only a few weeks ago he had recruited Vildika away from Massacre Girl. She walked beside him now, head held proudly high. She wore a form fitting and low cut dress with rows of piercings on her delicate features. In just these few weeks since her arrival Vildika had proven herself a valuable ally and confidant in the matters of the ring, and he had found himself falling for her.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur217_deviant_glee.jpg)
+![](https://i.ormos.uk/b3/af/b3af8b86ea16abf731591984da65ae9f4d7ee2f1440313daf02e9e8069d5c483.jpg)
 
 [Deviant Glee](https://web.archive.org/web/20121017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deviant+Glee) | Art by [Michael C. Hayes](https://web.archive.org/web/20121017000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Michael+C.+Hayes%22%5D)
 
@@ -135,7 +135,7 @@ As the enormous archway into the festival grounds neared he looked through it's 
 
 Though the games were only for the strongest of wills, it drew countless onlookers. They stood on the edge of the grounds, quick to retreat and scatter for fear of suddenly finding themselves the latest plaything in the games. They had all come to see the horrifying games as they played out, and they were never disappointed.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur217_rakdos_ragemutt.jpg)
+![](https://i.ormos.uk/3b/09/3b09532a304a04d41767fbdd9dd7209961ec5a228abe3b4af072d8f00b84cc42.jpg)
 
 [Rakdos Ragemutt](https://web.archive.org/web/20121017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Ragemutt+) | Art by [Ryan Barger](https://web.archive.org/web/20121017000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Ryan+Barger%22%5D)
 
@@ -153,7 +153,7 @@ Darux considered her response, it wasn't unsurprising. It was common for ringlea
 
 Vildika's sharp laugh rang through the ring's tents, "Have you seen the spikers from other rings? They're pathetic. Even Erzadalt, that hulk that Reneir has been grooming for years. He's hardly ready and I'll strike him down without a worry. It almost doesn't seem sporting this time around." She pricked her index finger in three quick motions, watching the blood well before it slid down her finger into her palm.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur217_slaughter_games.jpg)
+![](https://i.ormos.uk/bb/57/bb5732b97316fd3d784aba7f9d7c44898f7dae9e7e03a6ed18aa6b3e3cd71724.jpg)
 
 [Slaughter Games](https://web.archive.org/web/20121017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slaughter+Games) | Art by [Steve Prescott](https://web.archive.org/web/20121017000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Steve+Prescott%22%5D)
 

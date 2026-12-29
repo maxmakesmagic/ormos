@@ -554,7 +554,7 @@ DAY TWO    [10](https://web.archive.org/web/20150916054344/http://magic.wizard
 
 [![Grand Prix Chicago 2014 Finals: Tyler Blum vs. Jadine Klomparens (Standard)](http://magic.wizards.com/)Grand Prix Chicago 2014 Finals: Tyler Blum vs. Jadine Klomparens (Standard)](#) [![Grand Prix Chicago 2014 Semifinals (Standard)](http://magic.wizards.com/)Grand Prix Chicago 2014 Semifinals (Standard)](#) [![Grand Prix Chicago 2014 Quarterfinals (Standard)](http://magic.wizards.com/)Grand Prix Chicago 2014 Quarterfinals (Standard)](#) [![Grand Prix Chicago Round 15](http://magic.wizards.com/)Grand Prix Chicago Round 15](#) [![Grand Prix Chicago Round 13](http://magic.wizards.com/)Grand Prix Chicago Round 13](#) [![Grand Prix Chicago Round 12](http://magic.wizards.com/)Grand Prix Chicago Round 12](#) [![Grand Prix Chicago Round 11](http://magic.wizards.com/)Grand Prix Chicago Round 11](#) [![Grand Prix Chicago Round 10](http://magic.wizards.com/)Grand Prix Chicago Round 10](#) [![GP Chicago Round 9](http://magic.wizards.com/)GP Chicago Round 9](#) [![GP Chicago Round 8](http://magic.wizards.com/)GP Chicago Round 8](#) [![GP Chicago Round 7](http://magic.wizards.com/)GP Chicago Round 7](#) [![GP Chicago Round 6](http://magic.wizards.com/)GP Chicago Round 6](#) [![GP Chicago Round 5](http://magic.wizards.com/)GP Chicago Round 5](#) [![GP Chicago Round 4](http://magic.wizards.com/)GP Chicago Round 4](#) 
 
-[![](http://media.wizards.com/images/magic/daily/events/2014/gpchi14/twitter.png)](https://twitter.com/search?q=%23gpchicago)
+[![](https://i.ormos.uk/69/a5/69a5aef1fa49fe21649fceb00f44b332cbd80da54e7a2bf1066f54974054e750.png)](https://twitter.com/search?q=%23gpchicago)
 
 ## TOP 8 DECKLISTS
 

@@ -60,7 +60,7 @@ Huang was first on the board with a [Sungrace Pegasus](https://web.archive.org/w
 
 Joe Soh 1 – Hao-Shan Huang 0
 
-![](http://media.wizards.com/2014/events/gptai14/T8_Soh.jpg)
+![](https://i.ormos.uk/c1/30/c1302dc2a36f3b9e9fd1ee7d6ce2b4362b268e55804b8175b70c5f62f2be7293.jpg)
 
 *Joe Soh is in the driver's seat, and drives home game 1.* 
 

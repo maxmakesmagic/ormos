@@ -64,7 +64,7 @@ While escalate might not be as flashy as the tentacular squirmings of the new, a
 
 I asked a few of the more accomplished players how they thought the Limited format had changed with the addition of Eldritch Moon.
 
-![](http://media.wizards.com/2016/events/gpsto16/Steve-Hatto.jpg)
+![](https://i.ormos.uk/a4/bd/a4bdb1ab146bf83d2f3630e13bb0b5b41fe60a54d8e27842c043950f77f6698d.jpg)
 
 Hall of Famer Anton Jonsson: “The draft format with triple Shadows over Innistrad was pretty fast. And can be unforgiving. It might slow down with Eldritch Moon, but the jury's still out.” He added, “I haven't seen any really good control strategies other than ‘got all these removal spells'.”
 

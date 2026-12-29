@@ -67,7 +67,7 @@ That quote, attributed to Sam Black, is the crux of Bob Maher's plan for draftin
 
 "Some people took it too far to say you just have to have two-color decks no matter what," Maher continued, "I firmly disagree with that point of view. Having good mana is more important (other than the bombs) than having slightly upgraded commons and filler cards. As people saw in my draft, I took Gates over a lot of other things because now I'm playing a white-blue deck that has nine blue sources and nine white sources \[of mana\], but I'm also splashing a red card, a black card, and two green cards and I have three sources for each of those. In most games that hit turns seven to ten, I should have hit my off-color sources."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/draft_maher.jpg)  
+![](https://i.ormos.uk/47/28/4728d115950a8820c19384850422f91d3b30a271e69a716e063a374983989054.jpg)\
 *Hall of Famer Bob Maher firmly believes that the mana of your deck is one of the most important aspects to keep in mind when drafting* Return to Ravnica *Block.* 
 
  

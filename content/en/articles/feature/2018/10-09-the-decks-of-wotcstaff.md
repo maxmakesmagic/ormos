@@ -270,7 +270,7 @@ This is my favorite Modern deck Ad Nauseam. I love playing traditional, fair dec
 
 If you follow Elaine Chase on [Twitter](https://twitter.com/ElaineChase), this should come as no surprise. This is the deck she plays when she feels the need to curl up in a small box or knock a glass off the table.
 
-![](https://media.wizards.com/2018/images/daily/FEAT20181009_Chase_Cats.jpg)
+![](https://i.ormos.uk/ca/b2/cab2941e83124d5eb98d48b341b61334229a62c8732662297678c860a2dc4670.jpg)
 
 <section class="archive-deck" data-deck id="elaine_chases_singleton_cats">
 <h2>Elaine Chase's Singleton Cats</h2>
@@ -362,7 +362,7 @@ If you follow Elaine Chase on [Twitter](https://twitter.com/ElaineChase), this s
 
 I have around 30 Commander decks; it's my favorite format. The deck that is consistently the most fun is my [Reki, the History of Kamigawa](https://web.archive.org/web/20181009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reki%2C+the+History+of+Kamigawa) deck. My favorite way to win games of Commander is with cards that normally would be too weak to consider but, in the context of a specific deck, become powerful enough to defeat an entire table. Reki turns every legendary card into a cantrip, which vastly increases the range of potentially viable cards. The drawback, of course, is that you only have access to mono-green and colorless cards. This means that I had to look hard for cards to interact with my opponents (other than the standard interaction of a tide of giant green creatures slamming into the red zone). It's fun beating players with cards they may never have heard of!
 
-![](https://media.wizards.com/2018/images/daily/FEAT20181009_Fleischer_Reki.jpg)
+![](https://i.ormos.uk/45/ab/45ab10b9c0a014f3641b3d97289572dda0f7448a072c7ac9d533136d8c796943.jpg)
 
 <section class="archive-deck" data-deck id="reki_the_history_of_kamigawa">
 <h2>Reki, the History of Kamigawa</h2>
@@ -491,7 +491,7 @@ When I want to play *Magic* for fun, I usually fire up the *MTG Arena* Open Beta
 
 My oldest daughter gravitated toward [The Gitrog Monster](https://web.archive.org/web/20181009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Gitrog+Monster), Liliana, and Emrakul from the *Shadows over Innistrad* and *Eldritch Moon* packs we opened a few years ago, and this black-green delirium deck is still her favorite today. The real star of the show is the [Chittering Host](https://web.archive.org/web/20181009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chittering+Host) made by melding [Graf Rats](https://web.archive.org/web/20181009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Graf+Rats) and [Midnight Scavengers](https://web.archive.org/web/20181009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Scavengers).
 
-![](https://media.wizards.com/2018/images/daily/FEAT20181009_Forsythe_Delirium.jpg)
+![](https://i.ormos.uk/ee/98/ee98e80ec6ba251a16af0daeba335ba8ec549075dc99bc8dcb8781f9559d894d.jpg)
 
 <section class="archive-deck" data-deck id="black-green_delirum">
 <h2>Black-Green Delirum</h2>
@@ -577,7 +577,7 @@ This isn't my favorite deck, but it is my *newest* deck. After creating M'Odo th
 
 ![image of M'odo](https://media.wizards.com/2018/images/daily/Mwy2vcEKDk.png)
 
-![](https://media.wizards.com/2018/images/daily/FEAT20181009_Medwin_Modo.jpg)
+![](https://i.ormos.uk/ff/fd/fffdf8e1f04906942f3cff0ffeda4c43ba9e9ceb4008c87928743504617ba0e9.jpg)
 
 <section class="archive-deck" data-deck id="modo_the_gnarled_oracle">
 <h2>M'Odo, the Gnarled Oracle</h2>
@@ -929,7 +929,7 @@ I have two decks that vie for being my favorite, though, if I'm honest, I know w
 
 And somehow, it's not my almost all-foil [Azami, Lady of Scrolls](https://web.archive.org/web/20181009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azami%2C+Lady+of+Scrolls) Commander deck. Despite how much I enjoy having a foil [Foil](https://web.archive.org/web/20181009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foil).
 
-![](https://media.wizards.com/2018/images/daily/FEAT20181009_Blake_Azami.jpg)
+![](https://i.ormos.uk/d4/d2/d4d29fbf32bdf0a1541f698808369b3459ec52ba3fe4887281e3ce2f5e926dcd.jpg)
 
 <section class="archive-deck" data-deck id="shiny_azami">
 <h2>Shiny Azami</h2>
@@ -1058,7 +1058,7 @@ But I also get the warm and fuzzies from the nuts and bolts of the deck. [Impuls
 
 If you're not sure what Canadian Highlander is, [check here](https://canadianhighlander.wordpress.com/). If you already know the format (or after you learned about it just now, I guess), you can see my deck's point cards at the top of this photo.
 
-![](https://media.wizards.com/2018/images/daily/FEAT20181009_Blake_CHL.jpg)
+![](https://i.ormos.uk/87/65/87659e9f43d47ff50d5bb7a0d58f65f21eb9d183b81b4b253074eae37a635794.jpg)
 
 <section class="archive-deck" data-deck id="grixis_highlander">
 <h2>Grixis Highlander</h2>

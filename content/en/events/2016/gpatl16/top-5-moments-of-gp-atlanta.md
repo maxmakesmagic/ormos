@@ -94,7 +94,7 @@ We all knew that some moments like this would happen over the weekend, but in th
 
 #### 3\. **Ray Perez, Jr. Burns the Midnight Oil**
 
-![](http://media.wizards.com/2016/events/gpatl16/m_T5---Perez,-Jr.jpg)
+![](https://i.ormos.uk/d6/db/d6db45d222a577fa709abdfb0b8fd36147b8f33f6ede9e9c35cc1a5b28855be3.jpg)
 
 Ray Perez, Jr. willingly acknowledged that on Day 1 of Grand Prix Atlanta he didn't know exactly how the card [Midnight Oil](https://web.archive.org/web/20161010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Oil) worked. As a result he didn't know exactly how good the card was either.
 
@@ -110,7 +110,7 @@ So on the second day, he drafted [Midnight Oil](https://web.archive.org/web/2016
 
 Northeastern *Magic* mainstay Chris Pikula has been playing Magic for over 20 years. And a few years ago was inches away from being elected into the Pro Tour Hall of Fame. He barely—*barely*—missed, then became ineligible after the Pro Point–limit changed.
 
-![](http://media.wizards.com/2016/events/gpatl16/m_T5---Pikula.jpg)
+![](https://i.ormos.uk/0c/ad/0cad79312ae61c40240b501429aa90814cee7bb340dcee03391937caea49cabc.jpg)
 
 He tried hard to get the points necessary, but his playing had to take a back seat to make his family a priority. Pikula's battle to get back on the Hall of Fame ballot was chronicled in the *Magic* documentary *Enter the Battlefield*.
 
@@ -122,7 +122,7 @@ In past years he's come very close, and today he finally earned the last pro poi
 
 Brazilian Carlos Romão has been a perennial name over the last two decades of *Magic*. Though his banner year was 2002, when he won the World Championship, he's Top 8'ed Grand Prix in three different decades!
 
-![](http://media.wizards.com/2016/events/gpatl16/m_Top-8-Photo-of-Carlos-Romao.jpg)
+![](https://i.ormos.uk/87/cd/87cdb8429b9f2c582c30ee74128c28ab74907d8b77e5012ce173fa4a02a0d631.jpg)
 
 But 2016 might become a new milestone for Romão. In just a few months he's added two more trophies to his collections—both in São Paulo and right here in Atlanta. That makes a total of five Grand Prix wins in nine Top 8s. That's a heck of a conversion rate.
 
@@ -130,4 +130,4 @@ Romão showed resolve and consistency with his mostly-Mono-Green draft deck thro
 
 Romão will be playing his first Pro Tour of the year next week at Pro Tour *Kaladesh*. 2016 might just become the new high-water mark for the seasoned pro.
 
-![](http://media.wizards.com/2016/events/gpatl16/m_T5---Romao.jpg)
+![](https://i.ormos.uk/f6/6c/f66c6cf238388864277d7cad7ee5778ceeb392a7d4ce7c962fd8f9c09d5264fd.jpg)

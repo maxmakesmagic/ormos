@@ -125,4 +125,4 @@ Liu ended up losing the last match of his draft to Max Mick, to fall to 11-1, bu
 </div>
 </section>
 
-![](http://media.wizards.com/2018/events/gpsac18/2018_GPSAC_LastUndefeated.JPG)
+![](https://i.ormos.uk/1f/1a/1f1a6b12a8ef24a9f1e657382cdd32423959122cadda8cf971402042c35abd6e.jpg)

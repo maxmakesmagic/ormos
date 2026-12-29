@@ -128,7 +128,7 @@ So today, let's take a look at that.
 
 However, the implied bit here—and the one that gets much less discussion—is that *Magic* is a card game played between two humans. (Well, unless you're playing against an AI—but let's ignore that here. Today's article really focuses on in-person paper play.)
 
-![Blake doesn't have to be present, but it doesn't hurt.](https://media.wizards.com/2017/images/daily/BB20171026_Match.jpg)
+![Blake doesn't have to be present, but it doesn't hurt.](https://i.ormos.uk/ad/58/ad58fd2927c297698a927dd98c816ab359c80e548a1604b894d6517c452e0159.jpg)
 
 *Blake Rasmussen doesn't have to be present, but it doesn't hurt.*
 
@@ -230,7 +230,7 @@ Let's try something. Quickly: Can you recount all the meals you had through the 
 
 Seriously, try it. Can you do it in two minutes?
 
-![Curse of Bounty](https://media.wizards.com/2017/images/daily/cardart_C17_Curse-of-Bounty.jpg)
+![Curse of Bounty](https://i.ormos.uk/ea/62/ea62e24181824a7b5877f806ee9f6791e0a688cb8c68ddf8942aee25d6659613.jpg)
 
 [Curse of Bounty](https://web.archive.org/web/20171024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=433271) | Art by [Kieran Yanner](https://web.archive.org/web/20171024000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Kieran+Yanner%22%5d)
 
@@ -242,7 +242,7 @@ And in *Magic*, a game with thousands of different pieces and plenty of new card
 
 Fortunately, you have a way to store that information: your notepad.
 
-![Ad Nauseam](https://media.wizards.com/2017/images/daily/cardart_ALA_Ad-Nauseam.jpg)
+![Ad Nauseam](https://i.ormos.uk/07/e3/07e391dc235b6c718d7af678252e7c06b345b285b858041a6d72a1fd1d94183a.jpg)
 
 [Ad Nauseam](https://web.archive.org/web/20171024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=174915) | Art by [Jeremy Jarvis](https://web.archive.org/web/20171024000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jeremy+Jarvis%22%5d)
 

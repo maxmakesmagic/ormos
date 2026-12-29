@@ -78,7 +78,7 @@ It was a quick and ruthless victory.
 
 With life totals at 10 to 19, [Hunted Lammasu](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Lammasu) joined the air force threatening to finish Lepore off. [Abzan Guide](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Guide) bought Lepore some time, but unmorphing it was a one-trick pony: Villela was prepared and piled the blockers up to stop the flow of life gain. 
 
-![](http://media.wizards.com/2014/events/gporl14/Quarterfinals%20-%20Artur.jpg)
+![](https://i.ormos.uk/03/3d/033d1679173cc881bcafa4a4e0bf565b375fe9fa59856f6f204a2e4883126b24.jpg)
 
   
 

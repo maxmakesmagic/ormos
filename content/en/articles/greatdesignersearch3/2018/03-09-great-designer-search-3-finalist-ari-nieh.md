@@ -61,7 +61,7 @@ archive_source:
   sha256: 1eea047abf55206a135ca756e373b13dfe4cdd143f8a3ccdaed34cfd22ba93e6
 render_recovery: []
 ---
-![](https://media.wizards.com/2018/images/daily/GDS3_Nieh.png)
+![](https://i.ormos.uk/a1/c6/a1c6c8fcd4f20a32a86ed4184a3506154c0f0d5e629f50c2ddd7b3f2d2960d57.png)
 
 ## Trial 2
 
@@ -71,23 +71,23 @@ Scored 73/75
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800515_Fleischer.png)
+![](https://i.ormos.uk/b9/2f/b92f00e2f5d2db62f538db49c9064a6fa261bdb439f416b219c13cc3ba5197bf.png)
 
 Guest judge Ethan Fleischer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 
@@ -279,23 +279,23 @@ You had the second-best design test. There are a lot of cool ideas packed into t
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800517_Janson.png)
+![](https://i.ormos.uk/8a/50/8a50e56d4f041b8157244a457b9f2a0d95728c72f796020cefa51c5760f78164.png)
 
 Guest judge Alexis Janson
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 
@@ -467,23 +467,23 @@ Ari, neither you or anyone following should be surprised by this. You've been do
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800522_Forsythe.png)
+![](https://i.ormos.uk/e0/b6/e0b6d488d5b0318a06f43fa3824d616043ea5e2fb5b747cd946d941d0ea21175.png)
 
 Guest judge Aaron Forsythe
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 
@@ -668,23 +668,23 @@ Ari, you had a stumble, but you're still doing well overall. Brush Challenge #2 
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800523_Robins.png)
+![](https://i.ormos.uk/9b/a7/9ba7e5fa1a8ce50065d59a8ad01ded844159f887df1fb0d2045d042ea7314ef2.png)
 
 Guest judge Jules Robins
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 
@@ -870,23 +870,23 @@ Ari, I'm happy to see you bounced back this week. My advice for the next challen
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800528_Helland.png)
+![](https://i.ormos.uk/a6/36/a636862046d712aca83d30534e3c0c0c4e16a8f91b0f7417a75547cce7446e55.png)
 
 Guest judge Jenna Helland
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 
@@ -920,7 +920,7 @@ Many thanks to my insightful playtesters.
 
 **Shrine of Serenity** (uncommon)  
  3W  
-![Stairs](https://media.wizards.com/2018/images/daily/K_Stairs.jpg)  
+![Stairs](https://i.ormos.uk/9d/e4/9de4f2489ff6be0cfd902fe665650fb1c93b9465b36df262f190b33745f17563.jpg)\
  Enchantment  
  At the beginning of your end step, if you cast an enchantment or sorcery spell this turn, create a 2/3 white Dinosaur creature token.  
 *The eldest races know the wisdom of taking things slow.*
@@ -937,7 +937,7 @@ This is a good example of a design where all the pieces line up—you matched th
 
 **Hammersworn Paladin** (rare)  
  1W  
-![Hammer](https://media.wizards.com/2018/images/daily/B_Hammer.jpg)  
+![Hammer](https://i.ormos.uk/d9/45/d945151ac643b23242a9e39b02ed73ed5af4637d5fcb72b5fcda0c611d7d4c1d.jpg)\
  Creature — Human Knight  
  2/2  
  CARDNAME has flash as long as three or more creatures are attacking.  
@@ -955,7 +955,7 @@ I like the connection between flash and the smoke in the art, but it's odd that 
 
 **Kalau River Naturalist** (common)  
  3U  
-![Snakes](https://media.wizards.com/2018/images/daily/A_Snakes.jpg)  
+![Snakes](https://i.ormos.uk/b2/7f/b27fd81d749029ea2d5c70354e1d82b75d94ba5d3fa7524a1bebbe54c810e13f.jpg)\
  Creature — Merfolk Shaman  
  3/3  
  When CARDNAME enters the battlefield, if you control a Forest, look at the top card of your library. If it's a creature card, you may reveal it and put it into your hand.  
@@ -973,7 +973,7 @@ One of the tricky elements of this design challenge is that I asked you to desig
 
 **Whispers of the Unreal** (mythic rare)  
  1UU  
-![Wisps](https://media.wizards.com/2018/images/daily/L_Wisps.jpg)  
+![Wisps](https://i.ormos.uk/55/1b/551b4df660ddd74b26063342b373dcb99e4868436a84e9ca65a06fa38fa7121b.jpg)\
  Enchantment  
  Whenever you cast a spell, draw a card, then exile a card from your hand face down.  
  At the beginning of your end step, if five or more cards are exiled by CARDNAME, turn them all face up. Create an X/X blue Illusion creature token with trample, where X is the total converted mana cost of those cards. Sacrifice CARDNAME.
@@ -990,7 +990,7 @@ I think this spell does just fine matching the art. My issues are more with the 
 
 **Bloodrite Fanatic** (common)  
  B  
-![Cauldron](https://media.wizards.com/2018/images/daily/E_Cauldron.jpg)  
+![Cauldron](https://i.ormos.uk/79/c2/79c238145fa56df5957577fa408237297d2421ec1fe1750e3b18efd9389805e1.jpg)\
  Creature — Human Cleric  
  1/2  
  2, T, put a -1/-1 counter on CARDNAME: Target player discards a card. Activate this ability only any time you could cast a sorcery.
@@ -1007,7 +1007,7 @@ Again, you did a fine job matching the art to the card. My issues are with the m
 
 **Hellfire Oppressor** (rare)  
  5BB  
-![Huge](https://media.wizards.com/2018/images/daily/F_Huge.jpg)  
+![Huge](https://i.ormos.uk/45/30/4530381ffe0380432ad916a00d05c4c4156961dbfc4481e3f310c66ba1b737fa.jpg)\
  Creature — Demon  
  6/6  
  Flying  
@@ -1027,7 +1027,7 @@ I like this design. It matches the art and is a good execution of the mechanical
 
 **Seismic Hellion** (uncommon)  
  4RR  
-![Teeth](https://media.wizards.com/2018/images/daily/D_Teeth.jpg)  
+![Teeth](https://i.ormos.uk/37/0a/370a0ab1db01a66a4c2c67a927356f10516ba3ed58875df72c9bbb9b54a45fbc.jpg)\
  Creature — Hellion  
  5/5  
  When CARDNAME enters the battlefield, you may sacrifice a Mountain. If you do, CARDNAME fights target creature with flying.
@@ -1046,7 +1046,7 @@ The card and art match-up is great. I'm not sure why you need to sacrifice the M
 
 **Reckless Bombardment** (rare)  
  5R  
-![Ship](https://media.wizards.com/2018/images/daily/I_Ship.jpg)  
+![Ship](https://i.ormos.uk/25/4f/254f00afb2ffee1bc5dd4de6ebddafb4ef9f8c2bd7a0518ef43848aceee98801.jpg)\
  Sorcery  
  Cast target instant or sorcery card from a graveyard without paying its mana cost. If it targets only a single permanent or player, copy that spell for each other permanent or player the spell could target. Each copy targets a different one of those permanents and players.
 
@@ -1064,7 +1064,7 @@ This is another slam dunk for me. The design is cool and I feel it perfectly mat
 
 **Seek the Ruins** (common)  
  G  
-![Mask](https://media.wizards.com/2018/images/daily/J_Mask.jpg)  
+![Mask](https://i.ormos.uk/b1/e0/b1e0e6a5c7d63021e6727c3d22c7eb2165e9c51532d3a4f1f82caaa6d89eb010.jpg)\
  Sorcery  
  Choose one:  
  \* Search your library for a basic land card, reveal it, put it into your hand, then shuffle your library.  
@@ -1084,7 +1084,7 @@ These days we're more likely to have you search the top N cards of your library 
 
 **Brutal Energy** (uncommon)  
  2G  
-![Leap](https://media.wizards.com/2018/images/daily/G_Leap.jpg)  
+![Leap](https://i.ormos.uk/bc/0e/bc0e9bcff3012f8c561a73d1fab651cf980077d743bcf4f993085b4d8507d829.jpg)\
  Enchantment — Aura  
  Enchant creature you control  
  When CARDNAME enters the battlefield, enchanted creature must be blocked this turn if able.  
@@ -1114,23 +1114,23 @@ Ari, the end is in view. The judges picked you as the winner for this challenge.
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800530_Nagle.png)
+![](https://i.ormos.uk/e6/3e/e63e7a649a77f5f161d041ad926b85a9fdfa45b58f5d443ff880a5e6cb24f2a1.png)
 
 Guest judge Ken Nagle
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 

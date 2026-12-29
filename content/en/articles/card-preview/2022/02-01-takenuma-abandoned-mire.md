@@ -78,7 +78,7 @@ render_recovery: []
 ---
 Sometimes the past inspires the future. This is true in spades for [*Kamigawa: Neon Dynasty*](https://web.archive.org/web/20220201000000/https://magic.wizards.com/en/products/kamigawa-neon-dynasty).
 
-![](https://media.wizards.com/2021/images/daily/y2376sdwe.jpg)
+![](https://i.ormos.uk/fb/7b/fb7b43ba7af30f917c696bcbeb1f07abf9403e99fd39a021e57348ec4fef109a.jpg)
 
 Art by: [Billy Christian](https://web.archive.org/web/20220201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Billy%20Christian%22%5D)
 
@@ -96,7 +96,7 @@ It's also, sometimes, how new *Magic* cards come to be. Anyone familiar with our
 
 ![Takenuma, Abandoned Mire](https://media.wizards.com/2021/neo/en_2Kui8yfhWH.png)![Extended-art Takenuma, Abandoned Mire](https://media.wizards.com/2021/neo/en_5u7VPlokvI.png)![Alt-art Takenuma, Abandoned Mire](https://media.wizards.com/2021/neo/en_QVlZtqp6o1.png)
 
-![Takenuma, Abandoned Mire](https://media.wizards.com/2022/images/daily/Nj2usnwu3p.jpg)
+![Takenuma, Abandoned Mire](https://i.ormos.uk/97/55/9755c0746a320605e6025dc0e9c6e3adced34aa630505c51c6a4c54d43448eec.jpg)
 
 Takenuma, Abandoned Mire | Art by: [Sam Burley](https://web.archive.org/web/20220201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Sam%20Burley%22%5D)
 

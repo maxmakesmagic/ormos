@@ -65,7 +65,7 @@ That explains the friendly-but-serious atmosphere in the feature match area, as 
 
 For Turtenwald and Karsten, this was just step one.
 
-![](http://media.wizards.com/2016/events/ptogw/r12_karsten_turtenwald.jpg)  
+![](https://i.ormos.uk/08/c5/08c52701bf0c33e247cf1f9490fd9c840fb053d4e5229430ca83d5329fb92293.jpg)\
 *Both players needed to win for a guaranteed Top 8 appearance. Would it be No. 1 Owen Turtenwald, or Hall of Famer Frank Karsten?*
 
 # The Decks
@@ -84,7 +84,7 @@ Before Turtenwald had even taken a turn, Karsten had played six cards from his h
 
 Both players had access to sideboard cards now, and that meant that Turtenwald had artifact destruction, while Karsten had [Ghirapur Æther Grid](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghirapur+%C3%86ther+Grid) and [Spellskite](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite). That would be extremely relevant in the second game as Turtenwald used [Twisted Image](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twisted+Image) and [Nature's Claim](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nature%27s+Claim) to take out a first-turn [Steel Overseer](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Overseer) and [Ornithopter](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter). That cleared the way for [Ghirapur Æther Grid](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghirapur+%C3%86ther+Grid) from Karsten, but Turtenwald had a second [Nature's Claim](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nature%27s+Claim) to clear out the dangerous enchantment.
 
-![](http://media.wizards.com/2016/events/ptogw/r12_karsten.jpg)  
+![](https://i.ormos.uk/89/92/89926485a70dda898f13ea8bc187b2279615dc7d70d4ef25d95297a4f178bf2e.jpg)\
 *Karsten is one of the room's most respected Affinity players.*
 
 That cleared the way for Turtenwald's [Inkmoth Nexus](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) to begin attacking, and when it was joined by [Blighted Agent](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Agent) a turn later, a [Might of Old Krosa](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Might+of+Old+Krosa) was enough to end another lightning-fast game.
@@ -95,7 +95,7 @@ For the first time in the match, Karsten didn't have an explosive opening, inste
 
 [Arcbound Ravager](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) and then [Spellskite](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) followed next for Karsten, a resilient board but a slow kill. Turtenwald removed the [Spellskite](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) with a [Nature's Claim](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nature%27s+Claim), and then played out [Blighted Agent](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Agent) to present a threat of his own. [Rancor](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor) made that threat even scarier, and it clocked Karsten for four poison on the next turns thanks to a [Noble Hierarch](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch) trigger.
 
-![](http://media.wizards.com/2016/events/ptogw/r12_turtenwald.jpg)  
+![](https://i.ormos.uk/04/ca/04ca8fdaed2abf1d02cace4b6795ff57e1516846d0a8ed0e434a2a4f56fc658d.jpg)\
 *Turtenwald makes the most of his Pro Tour preparation in the weeks leading up to the tournament as part of The Pantheon.*
 
 Karsten untapped and attacked Turtenwald again, setting up a possible kill on the next turn, but unable to prevent Turtenwald from getting one more opportunity himself. The world's top-ranked player didn't waste his chance, and had a [Might of Old Krosa](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Might+of+Old+Krosa) to finish off the game.

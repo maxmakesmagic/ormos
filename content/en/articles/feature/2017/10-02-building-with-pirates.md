@@ -61,7 +61,7 @@ render_recovery:
 ---
 I know what you're thinking: I'm going to run face-first into Pirate puns and dragged-out "arr" sounds, right?
 
-![Walk the Plank](https://media.wizards.com/2017/images/daily/cardart_XLN_Walk-the-Plank.jpg)
+![Walk the Plank](https://i.ormos.uk/7c/24/7c24fe1ea79ec125e5184bb63e59067e1bdb1d0c391e4e78d981a927020c44f1.jpg)
 
 [Walk the Plank](https://web.archive.org/web/20171002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walk+the+Plank) | Art by [Kieran Yanner](https://web.archive.org/web/20171002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Kieran+Yanner%22%5d)
 
@@ -321,7 +321,7 @@ Two more Pirates that can shine in Commander are [Ruthless Knave](https://web.ar
 
 And when you put [Ruthless Knave](https://web.archive.org/web/20171002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruthless+Knave) together with [Captivating Crew](https://web.archive.org/web/20171002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captivating+Crew), the adventure is one opponents won't soon forget.
 
-![\"Where should I put these...?\"](https://media.wizards.com/2017/images/daily/azbn6An0iA.jpg)
+![\"Where should I put these...?\"](https://i.ormos.uk/01/ff/01ff597b3d188ef528ca7206891b1448cc5b956d3848e28d00a0ff3a773e307a.jpg)
 
 *"Come join the party of a lifetime."*
 

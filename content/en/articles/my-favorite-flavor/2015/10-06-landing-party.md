@@ -97,11 +97,11 @@ Keeping the deck mono-red also allows us to maximize [Molten Ravager](https://we
 
 [Akoum](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akoum) is the most inhospitable of Zendikar's continents, so many of the best [Akoum](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akoum)-related creatures and spells evoke the idea of the land itself crushing its enemies—through hidden pockets of magma, rocks hurled through the sky, or stones woken from their slumber and animated for battle:
 
-![](http://media.wizards.com/2015/images/daily/MFF20151006_ZEN_Red-Cards.png)
+![](https://i.ormos.uk/ca/93/ca936d2712426fd36bb1a80b560ec708cc4f2cf0a7e67eed465ae7ed786f49ff.png)
 
 The creatures of [Akoum](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akoum) tend to be hearty and lava-born, either able to thrive in the fiery landscape or small enough to dodge the continuous barrage of rocks and pillars of molten lava. There are non-red creatures on [Akoum](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akoum), but it's clear who has the advantage:
 
-![](http://media.wizards.com/2015/images/daily/MFF20151006_ZEN_Other-Red-Cards.png)
+![](https://i.ormos.uk/4f/e7/4fe7bdb18bf92a11dc44d51f6b564f14ab3e318ecf290d310059bf559176c9c9.png)
 
 I don't want to run a bunch of nonbasic lands in our [Akoum](https://web.archive.org/web/20151006000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akoum) deck since it's mono-red, but I'd still like to highlight some of the continent's more interesting terrain:
 

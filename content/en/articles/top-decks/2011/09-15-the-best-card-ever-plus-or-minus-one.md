@@ -92,7 +92,7 @@ Kind of a weird choice for the greatest **Magic** card of all time, no?
 
 [Impulse](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impulse)—given us in the context of *Visions* (which might still be YT's favorite *set* of all time)—was and did a great many significant things. It was, as part of a set that offered useful and desirable (but, with the exception of [Fireblast](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireblast), "not broken") effects, all at reasonable costs (again with the exception of [Fireblast](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireblast))... Might have been the useful-est, desirable-est, and reasonable-est of that very positively oriented bunch. [Impulse](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impulse) helped to usher in a whole new way of thinking about Magic cards and balancing mana from a land count perspective. The great Alan Comer (today a Hall of Famer) taught us the doctrine of one- and two-mana cantrips, and illustrated how we can use our cantrips early to dig for land, and late to dig for game-winners... a strategy and method of deck design that the aficionados of [Preordain](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain) continue with their game-winners even today, some fourteen years later.
 
-![](http://media.wizards.com/images/magic/daily/td/td160_impulse.jpg)  
+![](https://i.ormos.uk/c9/cd/c9cd86c029a49714e2cbdc131808d81277d5e60c868a61e3e98c008344735324.jpg)
 
 [Impulse](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impulse) guided the paths of Mono-Blue and White-Blue Control decks to higher and higher levels of design sophistication. It was essential for the very *existence* of the [Prosperous](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prosperity)[Bloom](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cadaverous+Bloom) deck that won the *Mirage / Visions* Pro Tour in Paris. And in later years, [Impulse](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impulse) continued to contribute to Combo Winter decks like [High Tide](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Tide), and later Extended Pro Tour winners like Blue-Red [Donate](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Donate).
 
@@ -110,7 +110,7 @@ So we haven't had a legitimate [Impulse](https://web.archive.org/web/20110915000
 
 Now some years after the heyday of [Impulse](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impulse) there was a bit of a controversy around how blue could or should draw cards, extra or otherwise. [Fact or Fiction](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) on four mana was... too good. Ultimately, blue mages were consigned to sorceries like [Compulsive Research](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsive+Research) and [Concentrate](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Concentrate)... good, but not *exactly* what they wanted. The thinking was that blue mages wanted to leave up mana for Counterspells, and by being forced to cast a three- or four-mana sorcery main phase to keep pace, they didn't get the full flexibility afforded them by being, you know, *blue*.
 
-![](http://media.wizards.com/images/magic/daily/td/td160_3Cards1.jpg)  
+![](https://i.ormos.uk/35/2c/352cf86dc1a633202136a561dc2f31fea99482752ff16268b16beb76189f8f42.jpg)
 
 Sure, there were some nice interactions (like dumping a pair of [Firemane Angel](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firemane+Angel)s to your [Compulsive Research](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsive+Research), or paying the discounted flashback on a [Deep Analysis](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis)), but for the most part, blue mages didn't like this sorcery stuff one bit.
 
@@ -124,11 +124,11 @@ These cards had the card type of an [Impulse](https://web.archive.org/web/201109
 
 [Think Twice](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice) was far less powerful a digging card than [Impulse](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impulse) (for the same cost), but its flashback option gave it a card advantage incentive—again at instant speed—that was very attractive for mages like a Guillaume Wafo-Tapa and his then-followers. Velocity and redundancy and smoothing out opening hands, all at once.
 
-![](http://media.wizards.com/images/magic/daily/td/td160_twice.jpg)  
+![](https://i.ormos.uk/c9/16/c916c3354b22ea29db9007ce9d8e26c6d150293a7099c0263afc47d39c9be441.jpg)
 
 [Mystical Teachings](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings) was a much more powerful card than any previously minted [Impulse](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impulse) or [Think Twice](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice). Instead of plucking "something" from a limited palette of one to four cards from the top of your deck, [Mystical Teachings](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings) let you get (in the appropriately built deck)... *anything*. If your deck was full of Instants, [Mystical Teachings](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings) could get most of your gas, on demand. You could build it on a redundant basis, or you could fill your deck with bullets (one of this, one of that, an answer for this, lots of flexibility with relatively lot commitment)... and you would have the tutor to get what you wanted, more or less when you wanted.
 
-![](http://media.wizards.com/images/magic/daily/td/td160_teachings.jpg)  
+![](https://i.ormos.uk/30/06/3006a2c312892fb70b9acecadbab344a6b93cf9756fd682d06d10e2049876628.jpg)
 
 Like [Think Twice](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice), [Mystical Teachings](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings) gave you the option of flashback card advantage hand-in-hand with the attractiveness of its instant card type. Flashback two-for-ones are in some ways better than "regular" two-for-ones, especially when playing against another blue mage. Your opponent might counter the first one (or a black mage might make you discard it with a [Duress](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress)), but it's going to take another one to stop the re-buy. You can bank on your graveyard like an extra card in hand, saving up for a rainy day turn.
 
@@ -187,14 +187,14 @@ The Flashback
 
 Now whether or not you have any of the previous segment's A+ Number One SuperGas online, Forbidden Alchemy gives you essentially the same kind of card advantage as a [Think Twice](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice) or [Mystical Teachings](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings), all by itself. That is, it is a self-contained two-for-one in the form of giving, then giving again, from the graveyard.
 
-![](http://media.wizards.com/images/magic/daily/td/ytdfghuikjhcdnukjfhsdkufjghskd.jpg)  
+![](https://i.ormos.uk/ed/cc/edcc527516ceca6ee9c439ce5710df9396d3e2c4e4fc8dddbb48aca6da18e4f0.jpg)
 
 On the one hand, no; Forbidden Alchemy is not quite the [Demonic Tutor](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Tutor) that [Mystical Teachings](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings) was in an instants-laden deck. On the other hand, it has three compelling plus signs that make it, in context, potentially even better.
 
 *The Cost*  
  The cost on this card makes it pretty unambiguously playable. It is too expensive to lower your mana count the way [Impulse](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impulse) and Alan Comer taught us to do, but the graveyard side effect is too powerful as an add-on for a two-mana cantrip. That said, it is cheaper than [Mystical Teachings](https://web.archive.org/web/20110915000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings)... and while the jury might be out on power v. raw power, being cheaper certainly has some sway.
 
-![](http://media.wizards.com/images/magic/daily/td/trdtfgklsdibhfisnek7rt4ymhiuvwj.jpg)  
+![](https://i.ormos.uk/f3/24/f324c0a6eb40119cd8bf8db17399c54545c88369f87b4d20417d07941cf8ec82.jpg)
 
 *The Color*  
  The truth is, if you are building for big ups from the graveyard, you may want to be heavily in black *anyway...* but there's plenty to do with Forbidden Alchemy before even looking to the color of its flashback cost.
@@ -208,7 +208,7 @@ New blue options like Snapcaster Mage seem positively devious.... Forbidden Alch
 
 Yes, you might Alchemy the next Alchemy straight into your hand... but don't forget that keeping *something else* and burying that next Forbidden Alchemy instead might be just as "Teachings for Teachings" in terms of card advantage, depending on how much mana you have got.
 
-![](http://media.wizards.com/images/magic/daily/td/yrdfghuijkhndjfkgjfgfgsgdgghfghf.jpg)
+![](https://i.ormos.uk/53/68/536806db42c6534fb6829937d2044bb062942d5fac0ccac95622089a9799136a.jpg)
 
 Forbidden Alchemy | Art by [David Rapoza](https://web.archive.org/web/20110915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22David+Rapoza%22%5D)
 

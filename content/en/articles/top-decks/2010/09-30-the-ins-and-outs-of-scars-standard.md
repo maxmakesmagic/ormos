@@ -1932,7 +1932,7 @@ S*cars of Mirrodin* is sure to spawn all new strategies and anti-strategies. Art
 
 Sure, Kibler had a transformative sideboard that brushed the white deck up against Tooth and Nail, but that door would never have even been opened if not for the burning desire to blow up a first-turn Seat of the Synod.
 
-![](http://media.wizards.com/images/magic/daily/td/td110_tooth.jpg) 
+![](https://i.ormos.uk/d0/e3/d0e392970afaaea377eb8dfedb0e957b90b65b36470e0feb366e3833797e1a76.jpg)
 
   
 
@@ -2024,7 +2024,7 @@ The genesis of the Mythic archetype by Zvi Mowshowitz last year was based in the
 
 The Mythic "engine"—lots of mana acceleration creatures, some gigantic high-end threats—can and will survive, but obviously not in its present form (how can it, with no Sovereigns of Lost Alara?).
 
-![](http://media.wizards.com/images/magic/daily/td/td110_trueOverSov.jpg) 
+![](https://i.ormos.uk/71/74/7174a4444c8fcc78017a099aa05e51a4c9808238ba1f0c7e5494820287871536.jpg)
 
   
 
@@ -2044,7 +2044,7 @@ With Joshua Utter-Leyton opening the door for Explore, what about the similar, b
 
 I don't know that most Mythic decks will be interested in finding a Memnite with Big Trinks, but if you go with a Fauna Shaman / Vengevine hybrid, Trinket Mage for Memnite can represent a Vengevine trigger; for that matter, in another hybrid (specifically one with Cunning Sparkmage), Trinket Mage can act as a Stoneforge Mystic to gather your Basilisk Collar.
 
-![](http://media.wizards.com/images/magic/daily/td/td110_memVengevine.jpg) 
+![](https://i.ormos.uk/ce/dc/cedc22d4eb91de6acb81c961914c15b60b3da8b48e5d8f3444c1d2b6d49fb97c.jpg)
 
   
 
@@ -2138,7 +2138,7 @@ Guillaume already plays Sun Titan.
 
 Why does this matter?
 
-![](http://media.wizards.com/images/magic/daily/td/td110_sun.jpg) 
+![](https://i.ormos.uk/8b/d1/8bd1db8c851f7b1051708b4ee3d242159bb1ef41452bdf9e2f9ea50828eca075.jpg)
 
   
 
@@ -2290,7 +2290,7 @@ Gone will be Ball Lightning, Hell's Thunder, Hellspark Elemental, and Earthquake
 
 What is really important is that RDW keeps Searing Blaze, which should be one of the most powerful cards in the upcoming format (Precursor Golem, anyone?). But what about the threats proper?
 
-![](http://media.wizards.com/images/magic/daily/td/td110_searingGolem.jpg) 
+![](https://i.ormos.uk/12/9b/129b08edd50baf84a2ba94a679d59ecd282e736764379c955d2ea7e31496c153.jpg)
 
   
 
@@ -2381,7 +2381,7 @@ I chose to focus on this one because it loses so little. Even Red-Green Valakut 
 
 Compare that to what Mono-Green Mana Ramp might gain ...
 
-![](http://media.wizards.com/images/magic/daily/td/td110_3Cards1.jpg) 
+![](https://i.ormos.uk/79/69/7969cadc6ca1c3b2e06f515f598ec4f7ed5c1feca5a5c63b092826c0ab1c0cf3.jpg)
 
   
 
@@ -2607,7 +2607,7 @@ What does Naya get in return?
 
 Unfortunately ... probably not what Naya is losing. However there are some slightly different angles that Naya can use.
 
-![](http://media.wizards.com/images/magic/daily/td/td110_3Cards2.jpg) 
+![](https://i.ormos.uk/cc/b2/ccb20bc068add81a7194e380e3b320ea21d1a56863a06fedf75ab77e73037a76.jpg)
 
   
 

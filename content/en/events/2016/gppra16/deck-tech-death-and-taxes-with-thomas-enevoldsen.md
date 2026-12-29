@@ -63,7 +63,7 @@ In a time when people usually pick their decks based on what they have seen some
 
 "In Denmark, back in 2012, a guy put up a [Mox Pearl](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Pearl) as prize for anyone who could build a deck with certain restrictions and still win a Legacy tournament. It had to be mono-colored, to have a certain curve, and there was a list of cards you couldn't use. My friend Andreas Petersen designed a white deck and ended up winning the [Mox Pearl](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Pearl), and that shell evolved into the Death and Taxes deck that I have been playing ever since," he said.
 
-![](http://media.wizards.com/2016/events/gppra16/PRA_taxes1.jpg)  
+![](https://i.ormos.uk/67/1e/671ea69d1facb233a7fdab9700d85fd046328e75bf0c0c36770c5174c70fe6f7.jpg)\
 *Thomas Enevoldsen* 
 
 Enevoldsen, not to be confused with the Danish football player of the same name, made a name for himself when he won the Legacy Grand Prix in Strasbourg in 2013. Which deck did he pilot? Essentially, the same Death and Taxes deck that he was also playing this weekend in Prague.
@@ -153,7 +153,7 @@ Death and Taxes might not look like the most complicated deck to play, but there
 
 When asked about the most popular deck in the room, the Eldrazi, Enevoldsen wasn't sure how good his strategy against it was.
 
-![](http://media.wizards.com/2016/events/gppra16/PRA_taxes2.jpg)
+![](https://i.ormos.uk/e7/2f/e72f33c58e2a508cf850a0855b651a65a73dbfe981c262505e4d00b2956b3930.jpg)
 
 "The plan against them is to kill all their creatures with removal and attack their mana with [Wasteland](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland). Other key cards are [Flickerwisp](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flickerwisp), which handles [Chalice of the Void](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) and [Endless One](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+One), and [Banisher Priest](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banisher+Priest) which adds more removal. But they usually win when they get either a fast start or get [Umezawa's Jitte](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) going. I've played against it twice so far and won both times."
 

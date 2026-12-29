@@ -97,13 +97,13 @@ Yuta Takahashi and Yoshihiko Ikawa—two Pro Tour veterans, long-time friends, a
 
 ## The Big Score Alchemy Preconstructed Festival April 30–May 7
 
-![The Big Score Precon Decks](https://media.wizards.com/2024/images/daily/event_hero_festival_otj_thebigscore.webp) 
+![The Big Score Precon Decks](https://i.ormos.uk/71/f2/71f2da0b2069322fdbba5b911486f2a60d8b6a8958ef2ef3997c3ff2a06deb2d.webp)
 
 No need to bring your deck for this festival, because we've got you covered! The vault is open from April 30 until May 7 for The Big Score festival event, and you'll have five Alchemy preconstructed decks to play with. Rack up some wins and claim some showcase vault frame card styles!
 
 ### Preconstructed Decks
 
-### ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png) ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)
+### ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png) ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)
 
 Token Resistance
 
@@ -145,7 +145,7 @@ Token Resistance
 </div>
 </section>
 
-### ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png) ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png)
+### ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png) ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png)
 
 ArtiFact or Fiction
 
@@ -185,7 +185,7 @@ ArtiFact or Fiction
 </div>
 </section>
 
-### ![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png) ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png)
+### ![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png) ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png)
 
 Saddle Up!
 
@@ -226,7 +226,7 @@ Saddle Up!
 </div>
 </section>
 
-### ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png) ![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)
+### ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png) ![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)
 
 Dino Might
 
@@ -267,7 +267,7 @@ Dino Might
 </div>
 </section>
 
-### ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png) ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png) ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png) ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png) ![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)
+### ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png) ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png) ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png) ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png) ![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)
 
 Open the Omenpaths
 
@@ -328,27 +328,27 @@ Open the Omenpaths
 *   **Structure**: Play as much as you want until the event ends.
 *   **Rewards**:
 
-![Oltec Matterweaver showcase vault frame card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_vault_oltec_matterweaver.png)
+![Oltec Matterweaver showcase vault frame card style](https://i.ormos.uk/77/0c/770cb75f6efaf94ccc4637c8c478616426cf6ce5857f432b933538f033cc004b.png)
 
 **Oltec Matterweaver  
 Showcase Vault Frame** 
 
-![Esoteric Duplicator showcase vault frame card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_vault_esoteric_duplicator.png)
+![Esoteric Duplicator showcase vault frame card style](https://i.ormos.uk/fa/76/fa76114214c6ce6a2e93a4836c576ab93fc73ec1c1cbd5ca2301e94c2743ba7f.png)
 
 **Esoteric Duplicator  
 Showcase Vault Frame** 
 
-![Bristlebud Farmer showcase vault frame card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_vault_bristelbud_farmer.png)
+![Bristlebud Farmer showcase vault frame card style](https://i.ormos.uk/cb/81/cb81e725e25aefa3ab9eaf80e278de2fc4b56bac0cde53e85665590524dc082a.png)
 
 **Bristlebud Farmer  
 Showcase Vault Frame** 
 
-![Vaultborn Tyrant showcase vault frame card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_vault_vaultborn_tyrant.png)
+![Vaultborn Tyrant showcase vault frame card style](https://i.ormos.uk/d0/f9/d0f97c3cb7f46c6456d0264a30b7cfcafe6d179335e5a2f97c79956d33bb46b8.png)
 
 **Vaultborn Tyrant  
 Showcase Vault Frame** 
 
-![Omenpath Journey showcase vault frame card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_vault_omenpath_journey.png)
+![Omenpath Journey showcase vault frame card style](https://i.ormos.uk/0b/cc/0bcc453f1cdf34c95450f04526458534f7a2c7cf589a7792a4fb8958f462f4e4.png)
 
 **Omenpath Journey  
 Showcase Vault Frame** 
@@ -359,7 +359,7 @@ Showcase Vault Frame**
 
 ## WPN *Outlaws of Thunder Junction* Promo
 
-[![Draft 3x in WPN Stores, get 1 Draft token on MTG Arena the entire month of May, plus score a bonus card style + sleeve](https://media.wizards.com/2024/images/daily/otj_wpn_arena_cross_promo_social_1920x1080_en_yemgw38xg3h1.webp)](https://web.archive.org/web/20240429000000/https://magic.wizards.com/news/announcements/draft-at-a-wpn-store-in-may-get-rewarded-in-june-on-mtg-arena) 
+[![Draft 3x in WPN Stores, get 1 Draft token on MTG Arena the entire month of May, plus score a bonus card style + sleeve](https://i.ormos.uk/b3/27/b3274bfb0bc2e4fbf3c85dfd45691a49c462194027d2d2ac95bccf1486d70921.webp)](https://web.archive.org/web/20240429000000/https://magic.wizards.com/news/announcements/draft-at-a-wpn-store-in-may-get-rewarded-in-june-on-mtg-arena)
 
 This May, we're running a special promotion that lets you get your own big score in the form of sweet rewards on *MTG Arena* for drafting at a WPN retailer. All you have to do is use [your Wizards Account](https://web.archive.org/web/20240429000000/https://myaccounts.wizards.com/login) that is connected to *MTG Arena* to enter and play in a Booster Draft event at your [local WPN store](https://web.archive.org/web/20240429000000/https://locator.wizards.com/).
 
@@ -369,7 +369,7 @@ Check out the [*Outlaws of Thunder Junction* WPN promo details](https://web.arch
 
 ## May Best-of-One Qualifier Play-In This Weekend
 
-![A part-snake, part-horse creature, saddled and rearing, with the text Qualifier Play-In, Best-of-One on May 4, Best-of-Three on May 10](https://media.wizards.com/2024/images/daily/hero_playin_may_2024.webp) 
+![A part-snake, part-horse creature, saddled and rearing, with the text Qualifier Play-In, Best-of-One on May 4, Best-of-Three on May 10](https://i.ormos.uk/cb/36/cb36b60d2b3b6f16c4bc53149857e34ad959884d036f7316e325f56219fd43fc.webp)
 
 The May Qualifier Weekend series of events kicks off on May 4 with the [Best-of-One Qualifier Play-In](https://magic.gg/events/qualifier-play-in). Compete in *Outlaws of Thunder Junction* Limited matches to secure an invitation to the Qualifier Weekend event happening later in the month where you could earn yourself a spot in Arena Championship 6!
 
@@ -377,7 +377,7 @@ The May Qualifier Weekend series of events kicks off on May 4 with the [Best-of-
 
 ## Arena Open: *Outlaws of Thunder Junction* May 4–5
 
-[![Arena Open, May 4–5, with card art for Gitrog, Ravenous Ride](https://media.wizards.com/2024/images/daily/hero_otj_arenaopen.webp)](https://web.archive.org/web/20240429000000/https://magic.wizards.com/news/mtg-arena/arena-open-outlaws-of-thunder-junction-may-4-5) 
+[![Arena Open, May 4–5, with card art for Gitrog, Ravenous Ride](https://i.ormos.uk/f2/d7/f2d78d346e39db54e3e1664e316610c55c74b9a9779b17ac80a365e1503f26ab.webp)](https://web.archive.org/web/20240429000000/https://magic.wizards.com/news/mtg-arena/arena-open-outlaws-of-thunder-junction-may-4-5)
 
 Arena Open is back May 4–5! Great rewards abound in Thunder Junction for those with the spurs to charge in and take them. The frontier can be yours with prizes up to $2,000 and an invitation to the Qualifier Weekend—if you've got the sand to claim them!
 
@@ -391,7 +391,7 @@ Check out the [Arena Open: *Outlaws of Thunder Junction* page](https://web.archi
 
 ## *Alchemy: Thunder Junction* Gallops into Town May 7
 
-![Alchemy: Thunder Junction logo](https://media.wizards.com/2024/y24-otj_ubemyda56naa/logo_y24-otj.webp) 
+![Alchemy: Thunder Junction logo](https://i.ormos.uk/03/3e/033e789c0b7292acef26f607bb1c2a519847ac92c7264ef1c8e3f063cbd2112e.webp)
 
 The next Alchemy set is coming to *MTG Arena* next Tuesday, May 7, and today we have two cards to preview: Grenzo, Crooked Jailer and Sapphire Collector!
 
@@ -486,9 +486,9 @@ The April 2024 Ranked Season begins March 31 at 12:05 p.m. PT (UTC-08:00) and en
 *   Diamond Reward: 4 *Outlaws of Thunder Junction* packs + 1,000 gold + Binding Negotiation card style + Aven Interrupter card style
 *   Mythic Reward: 5 *Outlaws of Thunder Junction* packs + 1,000 gold + Binding Negotiation card style + Aven Interrupter card style
 
-![Binding Negotiation card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_binding_negotiation_prbspc7wf0rz.webp) 
+![Binding Negotiation card style](https://i.ormos.uk/69/b3/69b37dbe114028619d7e2438726da86614800d21d70450993d56ed4a42189baf.webp)
 
-![Aven Interrupter card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_aven_interrupter_bdxrf2mgv6wu.webp) 
+![Aven Interrupter card style](https://i.ormos.uk/74/80/7480bea081bb4374fbdb6b5a7df9a5be7bd1d4eec9434404dca37f7d22c721cb.webp)
 
 ## May 2024 Ranked Season
 
@@ -501,9 +501,9 @@ The May 2024 Ranked Season begins April 30 at 12:05 p.m. PT (UTC-08:00) and ends
 *   Diamond Reward: 4 *Outlaws of Thunder Junction* packs + 1,000 gold + Beastbond Outcaster card style + Stoic Sphinx card style
 *   Mythic Reward: 5 *Outlaws of Thunder Junction* packs + 1,000 gold + Beastbond Outcaster card style + Stoic Sphinx card style
 
-![Beastbond Outcaster card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_beastbond_outcaster.webp) 
+![Beastbond Outcaster card style](https://i.ormos.uk/c2/e4/c2e42e441a8b5f498d3985a236952385bf769ede729cf19f2b558b05f3a45940.webp)
 
-![Stoic Sphinx card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_stoic_sphinx.webp) 
+![Stoic Sphinx card style](https://i.ormos.uk/fc/c9/fcc97f9ca6b579f93ad4c667d6ed0a4bc061db21a0fc900be952565eec3febc8.webp)
 
 * * *
 

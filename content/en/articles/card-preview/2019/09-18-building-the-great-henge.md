@@ -66,7 +66,7 @@ Sometime around the 12th century, British cleric Geoffrey of Monmouth recorded a
 
 Which then, of course, makes it a perfect bit of inspiration for the world of Eldraine.
 
-![Castle Garenbrig](https://media.wizards.com/2019/images/daily/VCGOqpABKx.jpg)
+![Castle Garenbrig](https://i.ormos.uk/d8/08/d8081862442dda092e0683e61d1dad394ae03fffe4f1ae9f9156a840562eee05.jpg)
 
 Castle Garenbrig | Art by: [Adam Paquette](https://web.archive.org/web/20190918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Adam%20Paquette%22%5D)
 
@@ -114,7 +114,7 @@ Making a *Magic* card that evokes Stonehenge is certainly cool, but earlier this
 
 In the days leading up to Mythic Championship II in London, I got to spend some time sightseeing (it was my first time in England!). Play Design manager Bryan Hawley and I took a tour bus to Windsor Castle, Oxford University, and, yes, Stonehenge. It was as magical as I had imagined.
 
-![Stonehenge](https://media.wizards.com/2019/images/daily/Forsythe_Stonehenge.jpg)
+![Stonehenge](https://i.ormos.uk/68/69/6869f52e515c68e435479174837c3476145f5c72d3a5c7a895f84fa22b767c46.jpg)
 
 *Aaron Forsythe (right) and Bryan Hawley at Stonehenge. Not pictured: giants, druids, Merlin, aliens.*
 

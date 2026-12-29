@@ -123,7 +123,7 @@ Keeping your opponent's life total in mind is crucial for playing riot correctly
 
 In the above case where they have a 2/2 and you have a 3/3 with riot, if they're at a lower life total—9 or below—I would consider hasting. Otherwise, generally, that +1/+1 counter is probably going to pay off long term. And, as always, there are plenty of other factors to take into account, like whatever has happened in the game and what is in your decks. (For example, if your opponent's deck is full of removal spells, perhaps you want to hit for damage before they remove your creature.)
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_xxF5e8qUp5.jpg)
+![](https://i.ormos.uk/87/ad/87adf1f80497842caff008db100533d976ad91a0a336cc2f96eac176fb6c74c1.jpg)
 
 Art by: [Zoltan Boros](https://web.archive.org/web/20190103000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Zoltan%20Boros%22%5D)
 

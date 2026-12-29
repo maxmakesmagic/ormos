@@ -61,7 +61,7 @@ render_recovery:
 ---
 Early on Saturday morning, the video team invited several well-known players to talk a bit about their Standard deck of choice. I took a moment to watch and listen to what these masters had to say.
 
-![](http://media.wizards.com/2015/events/gppar15/GPPAR15_decktech_juza.jpg)
+![](https://i.ormos.uk/47/aa/47aa658b332cb1e174e9f152aab36995bfc99b13ed9b6bf7a8cd5b7b482171e6.jpg)
 
 Platinum level pro Martin Jůza opted for Sultai Megamorph. We may have called this style of deck Sidisi-Whip in the past, but in Jůza's list, the legendary enchantment has been replaced by [Deathmist Raptor](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor). This change makes the deck less vulnerable to [Dromoka's Command](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) while retaining a Sidisi-fueled recusion engine. Jůza mentioned that his deck had Standard master Brad Nelson's stamp of approval, and you can't go wrong with that.
 
@@ -141,7 +141,7 @@ He also had some insights to share with regards to matchups. "This deck is good 
 
 After three byes and six rounds of competition, Jůza had only dropped a single match and was confidently sitting at 8-1.
 
-![](http://media.wizards.com/2015/events/gppar15/GPPAR15_decktech_anteri.jpg)
+![](https://i.ormos.uk/00/67/00674b4a3d773c6aaac4b5ecd40df7130cba4c689ece25e757c52ea07a9947f9.jpg)
 
 Gold level pro Fabrizio Anteri chose to go with Black/Green Megamorph featuring [Whisperwood Elemental](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental). "Eight is not enough morphs for [Deathmist Raptor](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor), and [Whisperwood Elemental](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental) does it all after they tap out or have their removal discarded with [Thoughtseize](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)."
 
@@ -225,7 +225,7 @@ His two-color deck is less powerful than Abzan Megamorph or Sultai Megamorph, bu
 
 At the end of Day 1, Anteri had snuck into the Sunday competition at 7-2.
 
-![](http://media.wizards.com/2015/events/gppar15/GPPAR15_decktech_nassif.jpg)
+![](https://i.ormos.uk/82/a5/82a5642f4edb87411fe1f7acd17708bb521b49c18d7d1dfe3e349ba074092c01.jpg)
 
 Hall of Famer Gabriel Nassif is known for his prowess with control decks, so people may not expect him to be on Abzan Aggro when sitting down for the match. As a result, they might keep an awful hand versus his creature deck. But throwing off opponents wasn't the main reason for his deck choice. "I didn't play much since the last Pro Tour and wanted to pick a deck I am comfortable with so that I won't make too many mistakes," Nassif explained.
 
@@ -300,7 +300,7 @@ Hall of Famer Gabriel Nassif is known for his prowess with control decks, so peo
 
 However, Nassif failed to make Day 2 and dropped out at 5-3.
 
-![](http://media.wizards.com/2015/events/gppar15/GPPAR15_decktech_dickmann.jpg)
+![](https://i.ormos.uk/ec/92/ec92d89a7f8ad2738296c951e77c77a91b8582d99c25508e38096ac9d2592387.jpg)
 
 Pro Tour *Born of the Gods* Top 8 competitor Patrick Dickmann registered a deck that is somewhat reminiscent of the Jeskai Dragons deck that he ran at Pro Tour *Dragons of Tarkir*, but now with black instead of blue. This gives him a good answer to [Dragonlord Ojutai](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) in the form of [Crackling Doom](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Doom). "[Thunderbreak Regent](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderbreak+Regent) and [Stormbreath Dragon](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) are well-positioned because they fly over the ground guys," he explained. "I've been playing this deck for two or three weeks now, so I wasn't happy to see Edgar Magelhaes put it on the radar with his second-place finish at Grand Prix Toronto last weekend, but I think it's well-positioned right now." 
 
@@ -372,7 +372,7 @@ His deck features several sweet combos with [Soulfire Grand Master](https://web.
 
 Dickmann made Day 2 with a 7-2 record.
 
-![](http://media.wizards.com/2015/events/gppar15/GPPAR15_decktech_dominguez.jpg)
+![](https://i.ormos.uk/ca/18/ca18b0aed3930f887a0f6f4ffadf097ef2fb656410ed716b25cdae5caa64c24a.jpg)
 
 The last Grand Prix in Paris was won by Javier Dominguez, and he had come back in the hope of renew his title. This time, he was piloting Green/White Company, featuring 27 creatures of three mana or less. [As determined here](http://www.channelfireball.com/articles/magic-math-the-record-based-metagame-breakdown-of-the-new-standard/), this gives him 1.84 creatures per [Collected Company](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) on average. To take full advantage of [Collected Company](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company), Dominguez has twelve 3-drops, and to support a curve heavy on threes, he has four [Elvish Mystic](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic)s for acceleration. 
 

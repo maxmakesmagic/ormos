@@ -67,7 +67,7 @@ I paced the tournament floor during Round 9 to follow several notable players wh
 
 **David Ochoa vs. Brian Stroh**
 
-![](http://media.wizards.com/2014/events/gpdc14/bubble_ochoa.jpg)
+![](https://i.ormos.uk/91/d6/91d62f85b137aa84371f4b88c0713b4a5e30aa466e396c3b73c7285835d31b6e.jpg)
 
 *Ochoa contemplates his next play as he stares down his opponent's [Banishing Light](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banishing+Light). Ochoa entered the final round 6-2 and needing a victory to advance to Day 2.* 
 

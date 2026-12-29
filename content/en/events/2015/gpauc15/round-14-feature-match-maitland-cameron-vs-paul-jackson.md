@@ -60,7 +60,7 @@ With the gauntlet well and truly thrown down, Jackson retaliated by coming screa
 
 Jackson only had four land in play, a Manifest creature, and a [Wetland Sambar](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wetland+Sambar). He played a Morph and passed back the turn.
 
-![](http://media.wizards.com/2015/events/gpauc15/GPNZ_R14_Paul_Jackson.jpg)  
+![](https://i.ormos.uk/02/a5/02a5f5e36a3489eb2cac0086cebf5ec5e78c68dc607a0f1eff637b31ff13d414.jpg)\
 *Paul Jackson was looking for revenge for Game 1.* 
 
 “Is it a [Master of Pearls](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Pearls)?” Cameron asked with a grin, “If it’s a [Master of Pearls](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Pearls), you can tell me.” Jackson remained tight lipped. Cameron played a Morph of his own and motioned back to Jackson.
@@ -71,7 +71,7 @@ Jackson played his fifth land, but it wasn’t a second white source, eliciting 
 
 Behind his 5/5 Angler and 2/2 Morph, Cameron had a [Dismal Backwater](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismal+Backwater), two Forests and a Swamp untapped and two cards in hand.
 
-![](http://media.wizards.com/2015/events/gpauc15/R14_Maitland_Cameron.jpg)  
+![](https://i.ormos.uk/37/d3/37d34b7e5c2bce735654ca09774c0503066546eefee4e17fb1b26bc93a5797b4.jpg)\
 *Maitland Cameron has his back up against the wall, but is not dead yet.* 
 
 Jackson attacked and Maitland blocked the Morph with his Angler, the Manifest with his Morph, and let the Sambar through. Jackson unmorphed an [Efreet Weaponsmith](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Efreet+Weaponsmith) and went for the kill by targeting the unblocked Sambar, but Cameron killed it in response with a [Sultai Charm](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Charm). Still alive, Cameron untapped and played a heavily discounted [Treasure Cruise](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise).

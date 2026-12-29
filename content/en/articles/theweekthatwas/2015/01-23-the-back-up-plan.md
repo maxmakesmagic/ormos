@@ -62,7 +62,7 @@ render_recovery: []
 ---
 Nobody with a Pro Point on their resume attends a Grand Prix with the intention of coming anywhere near a side event on Sunday. Pro players will be pretty realistic about their chances to win, but they always aim to make Day Two and work on a yearlong resume of deep finishes that will get them to [Gold or Platinum status](https://web.archive.org/web/20150123000000/http://magic.wizards.com/en/content/pro-players-club) in the Pro Player's Club. It doesn't always work out that way and even the best of the best will find themselves queuing up for the Sunday Super Series that runs on Day Two of Grand Prix all year long.
 
-![](http://media.wizards.com/2015/images/daily/MagicSuperSundaySeries.png)
+![](https://i.ormos.uk/d4/16/d4169602a56d6c39c07b0c2e893ff12b07d577bf783cd7c3a2fb5a95871ca065.png)
 
 Players can play in one of two events, either Standard or Sealed, that each feed the Top 4 into a single-elimination Booster Draft that awards the winner an invite to the [Super Sunday Series Championship](/en/articles/organized-play/2015/01-14-sunday-sunday-sunday) event. The most current iteration of the Championship takes place this weekend at Wizards of the Coast headquarters in Renton, and the previous year's Super Sunday Series from around the world have been flown in and housed to play some new Standard as well as an intriguing new take on Limited. The prize pool is $20,000 for the event with the top finisher—last year's champion was Owen Turtenwald—walking away with $6,000.
 

@@ -67,7 +67,7 @@ Let's take a closer look at these monsters in beautiful larger-than-card form, a
 
 # Helica Glider
 
-![](https://media.wizards.com/2020/images/daily/Helica-Glider_cardart.jpg)
+![](https://i.ormos.uk/a9/9f/a99f34651e6070a1d0e10d6282827000ca1db35e0a43b2a6e29a7e4360667388.jpg)
 
 [Helica Glider](https://web.archive.org/web/20200514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helica+Glider) | Art by: [Jehan Choo](https://web.archive.org/web/20200514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jehan%20Choo%22%5D)
 
@@ -80,7 +80,7 @@ Let's take a closer look at these monsters in beautiful larger-than-card form, a
 
 # Luminous Broodmoth
 
-![](https://media.wizards.com/2020/images/daily/Luminous-Broodmoth_cardart.jpg)
+![](https://i.ormos.uk/14/8e/148e2f212dc6d715a61f3c59e48e8261d0de9ec269e7972c32db2f7da7102669.jpg)
 
 [Luminous Broodmoth](https://web.archive.org/web/20200514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Luminous+Broodmoth) | Art by: [Lie Setiawan](https://web.archive.org/web/20200514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Lie%20Setiawan%22%5D)
 
@@ -93,7 +93,7 @@ Let's take a closer look at these monsters in beautiful larger-than-card form, a
 
 # Lurrus of the Dream-Den
 
-![](https://media.wizards.com/2020/images/daily/Lurrus-Dream-Den_cardart.jpg)
+![](https://i.ormos.uk/2f/d3/2fd3a918a2a9e769bfc1e8b75c739fdfefae90703f0f49df9fbe216659d659ad.jpg)
 
 [Lurrus of the Dream-Den](https://web.archive.org/web/20200514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lurrus+of+the+Dream-Den) | Art by: [Slawomir Maniak](https://web.archive.org/web/20200514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Slawomir%20Maniak%22%5D)
 
@@ -106,7 +106,7 @@ Let's take a closer look at these monsters in beautiful larger-than-card form, a
 
 # Fiend Artisan
 
-![](https://media.wizards.com/2020/images/daily/Fiend-Artisan_cardart.jpg)
+![](https://i.ormos.uk/a8/68/a868d95b827f095a8117da25e5eb1c42369729e5307687385f1239373e060ae9.jpg)
 
 [Fiend Artisan](https://web.archive.org/web/20200514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiend+Artisan) | Art by: [Yigit Koroglu](https://web.archive.org/web/20200514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Yigit%20Koroglu%22%5D)
 
@@ -121,7 +121,7 @@ Let's take a closer look at these monsters in beautiful larger-than-card form, a
 
 # Archipelagore
 
-![](https://media.wizards.com/2020/images/daily/Svetlin-Velinov_cardart.jpg)
+![](https://i.ormos.uk/09/c4/09c4bdf97f26f42e061d71d97a848bcc161f711d52195105b5c9e10f4fc157e1.jpg)
 
 [Archipelagore](https://web.archive.org/web/20200514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archipelagore) | Art by: [Svetlin Velinov](https://web.archive.org/web/20200514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Svetlin%20Velinov%22%5D)
 
@@ -135,7 +135,7 @@ Let's take a closer look at these monsters in beautiful larger-than-card form, a
 
 # Gyruda, Doom of Depths
 
-![](https://media.wizards.com/2020/images/daily/Gyruda-Doom-Depths_cardart.jpg)
+![](https://i.ormos.uk/71/0d/710d4893ebefa543668b0df061b476c0fd0f1f8cafa1fe6a00285b7083f42bf1.jpg)
 
 [Gyruda, Doom of Depths](https://web.archive.org/web/20200514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gyruda%2C+Doom+of+Depths) | Art by: [Tyler Jacobson](https://web.archive.org/web/20200514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Tyler%20Jacobson%22%5D)
 
@@ -148,7 +148,7 @@ Let's take a closer look at these monsters in beautiful larger-than-card form, a
 
 # Almighty Brushwagg
 
-![](https://media.wizards.com/2020/images/daily/Almighty-Brushwagg_cardart.jpg)
+![](https://i.ormos.uk/87/2a/872a8e11458f23a84b998b7a8c5204daab79ccc70a77be70af533867df75fa9d.jpg)
 
 [Almighty Brushwagg](https://web.archive.org/web/20200514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Almighty+Brushwagg) | Art by: [Dmitry Burmak](https://web.archive.org/web/20200514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Dmitry%20Burmak%22%5D)
 
@@ -162,7 +162,7 @@ Let's take a closer look at these monsters in beautiful larger-than-card form, a
 
 # Yidaro, Wandering Monster
 
-![](https://media.wizards.com/2020/images/daily/Yidaro-Wandering-Monster_cardart.jpg)
+![](https://i.ormos.uk/49/36/4936b570d4790e999ddbb96a60db450a54037018c66b79e103fdb8d8f41579bf.jpg)
 
 [Yidaro, Wandering Monster](https://web.archive.org/web/20200514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yidaro%2C+Wandering+Monster) | Art by: [Jesper Ejsing](https://web.archive.org/web/20200514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jesper%20Ejsing%22%5D)
 

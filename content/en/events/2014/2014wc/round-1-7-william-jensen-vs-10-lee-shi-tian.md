@@ -62,7 +62,7 @@ We'll get to more on that in a moment, but first let's meet our competitors. Jen
 
 Lee Shi Tian had an excellent season himself, and he started off the new season strong by recently and memorably making the Top 8 of Pro Tour *Khans of Tarkir*. He qualified as one of the two representatives of the Asia-Pacific region and is currently ranked tenth in the world. You can read more about him in his profile as well. 
 
-![](http://media.wizards.com/2014/events/2014WC/r1_jensen_lee.jpg)
+![](https://i.ormos.uk/52/37/52371c07f7b50d5b5fbef71e3b716d8b09728b951ca734db63115782a134e001.jpg)
 
  *Seventh-ranked William Jensen's sweet storm deck packed some power, but tenth-ranked Lee Shi Tian's deck had a lot a lot of brute force, with the ability to beat down before he gets stormed out.* 
 
@@ -94,7 +94,7 @@ And what a turn it was.
 
 [Gush](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gush) (floating two mana), into [Dark Ritual](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual), into [Plea for Power](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plea+for+Power), into a pause to think about it. He turned his 11 cards in hand into a [Temporal Fissure](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temporal+Fissure) for five, effectively wiping out Lee's army and making his [Psychatog](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) lethal at a moment's notice. It was the big turn Jensen's deck needed to win, and the textbook turn looked like it might have solidly put Jensen in the driver's seat. 
 
-![](http://media.wizards.com/2014/events/2014WC/r1_jensen.jpg)
+![](https://i.ormos.uk/0c/1a/0c1a0f9591f1fcfbc84ba34e2b94f13abe096fd2764c7500ea8142e0edc4286e.jpg)
 
  *Jensen runs the numbers, aiming to end the game on the back of a single [Psychatog](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) attack just like it was the early 2000s.* 
 
@@ -120,7 +120,7 @@ Jensen was dead. He was dead. He had to be. He had done little to nothing. Lee h
 
 But we'll come back to that.
 
-![](http://media.wizards.com/2014/events/2014WC/r1_lee.jpg)
+![](https://i.ormos.uk/e4/63/e463831b5fd1fb4ccbb2c09d700748797a5178c6b287d0df40b9194cb1b13bc7.jpg)
 
  *Lee's white-green deck is as subtle as a stampede, but you don't need subtlety or finesse when you have some of the format's most powerful aggressive cards.* 
 

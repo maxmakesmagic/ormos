@@ -79,7 +79,7 @@ render_recovery:
 
 ## *The Lost Caverns of Ixalan* Is Out Tomorrow!
 
-![The Lost Caverns of Ixalan logo text](https://media.wizards.com/2023/images/daily/logo_lci.png) 
+![The Lost Caverns of Ixalan logo text](https://i.ormos.uk/a2/7e/a27e4d911b968364c0c953674c5dc0fb675e91865c8d07aba511b5b7eb018418.png)
 
 We've arrived—*The Lost Caverns of Ixalan* will be available tomorrow, Tuesday, November 14 on *MTG Arena*! Collect your preorder goodies and start playing after the release update.
 
@@ -93,7 +93,7 @@ Speaking of preorders, there's still time to grab them, but only until the relea
 
 The new set release brings new mechanics like craft, descend, and discover, but also stickers, sleeves, and more. To see what's coming, check out the [*MTG Arena* Release Notes – *The Lost Caverns of Ixalan*](/en/articles/mtg-arena/2023/11-09-mtg-arena-release-notes-the-lost-caverns-of-ixalan) article.
 
-![Cabybara sticker showing the head of a capybara above water with two Magic cards resting on its muzzle, one slipping down, and floating in the water nearby, an orange and another Magic card](https://media.wizards.com/2023/images/daily/capybored.gif) 
+![Cabybara sticker showing the head of a capybara above water with two Magic cards resting on its muzzle, one slipping down, and floating in the water nearby, an orange and another Magic card](https://i.ormos.uk/7f/86/7f8680a81d649e2bd6728ad0b579e00b75e856b1c24b017e89933604ffd5144b.gif)
 
 * * *
 
@@ -105,7 +105,7 @@ Sleeves in *MTG Arena* come in three varieties: basic, bordered, and exquisite. 
 
 ## Best-of-Three Qualifier Play-In and Qualifier Weekend
 
-[![](https://media.wizards.com/2023/images/daily/nud8ivastetr.jpg)](https://www.magic.gg/events/qualifier-play-in) 
+[![](https://i.ormos.uk/fe/8c/fe8cbddfacc2139b81a00610626b76eb75250cb43ec21191474ec352430e3ed9.jpg)](https://www.magic.gg/events/qualifier-play-in)
 
 This is a big week with the release of the new set, and this weekend is also big for competitive *Magic*: it's the monthly back-to-back events of the Best-of-Three Qualifier Play-In and the Qualifier Weekend. This one is sure to be exciting, because the just-released cards from *The Lost Caverns of Ixalan* will be in the mix!
 
@@ -185,9 +185,9 @@ The November 2023 Ranked Season begins October 31 at 12:05 p.m. PT and ends Nove
 *   Diamond Reward: 4 *The Lost Caverns of Ixalan* packs + 1,000 gold + Deep-Cavern Bat card style + Sanguine Evangelist card style
 *   Mythic Reward: 5 *The Lost Caverns of Ixalan* packs + 1,000 gold + Deep-Cavern Bat card style + Sanguine Evangelist card style
 
-![Deep-Cavern Bat card style](https://media.wizards.com/2023/images/daily/cardstyle_lci_deep-cavern_bat.png) 
+![Deep-Cavern Bat card style](https://i.ormos.uk/92/0c/920c6cf0bbd89f4fa7299435bae2c62c6ba213e42033232f5e1b4792166f7ec4.png)
 
-![Sanguine Evangelist card style](https://media.wizards.com/2023/images/daily/cardstyle_lci_sanguine_evangelist.png) 
+![Sanguine Evangelist card style](https://i.ormos.uk/67/49/6749bbd09940a9aef2b9c499a392e885f404e1c62e96b22003ad4134a3c760fd.png)
 
 * * *
 

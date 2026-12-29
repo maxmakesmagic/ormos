@@ -88,7 +88,7 @@ But in Limited, this kind of gameplay is your bread and butter—the angle most 
 
 Enter: the mana curve.
 
-![](http://media.wizards.com/2017/images/daily/BB20170518_Curve.png)
+![](https://i.ormos.uk/d5/dc/d5dc986b1e20ff95592aef0b773a58d1d67ec57e6dd3e330ea8c771c277c107f.png)
 
 The mana curve is the idea that you have, well . . . *a curve* of mana costs. You draw more cards as the game goes on, meaning that you generally need more copies of cards that cost less and fewer copies of cards that cost more.
 
@@ -118,7 +118,7 @@ As a result, you should separate out your cards by whether you will want to play
 
 This is a card that I'm going to want to play on turn four if possible. Therefore, it should go in the top row since I actually want to cast it that turn. You should end up with something that looks like this:
 
-![](http://media.wizards.com/2017/images/daily/BB20170525_double-curve.png)
+![](https://i.ormos.uk/4c/f7/4cf764dd443d028045b4c0085b8503206aa24c2bfb2c5c30d73dc23c4340c598.png)
 
 You still want to separate the spells you aren't casting by mana curve because that's good to know. (For example: knowing all your removal spells cost four could be very informative to your creature curve.) But when it comes to figuring what you're going to cast each turn, the top primarily creature row is the most important.
 
@@ -183,7 +183,7 @@ As noted earlier, you generally want more cheap costs and fewer expensive costs,
 
 Or, in graphic form, like this:
 
-![](http://media.wizards.com/2017/images/daily/BB20170525_New-curve.png)
+![](https://i.ormos.uk/42/6d/426d9986c000ac3415657002bbf89e06a3ab4963545d9f7417e1dc219c756cea.png)
 
 Astute readers out there might notice these numbers are slightly different than my normal Prerelease primer numbers. That's because that article is geared more toward Sealed and less toward Draft (which tends to be more aggressive), and because y'all are getting some advanced caveats.
 
@@ -233,7 +233,7 @@ The third step is learning when to break the rules.
 
 And in *Magic*, well, there are certainly times to break the rules. (Well, at least when it comes to the "rules" in this article about building a mana curve.)
 
-![Forsake the Worldly](http://media.wizards.com/2017/images/daily/cardart_AKH_Forsake-the-Worldy.jpg)
+![Forsake the Worldly](https://i.ormos.uk/b9/2e/b92ec22d61bd796ca00dd77356226755cae076442aba00df0a9d0a98ef7b0e81.jpg)
 
 [Forsake the Worldly](https://web.archive.org/web/20170518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forsake+the+Worldly) | Art by [Steve Argyle](https://web.archive.org/web/20170518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Steve+Argyle%22%5d)
 

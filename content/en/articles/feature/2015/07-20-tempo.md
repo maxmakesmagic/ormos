@@ -83,7 +83,7 @@ Tempo, in the most basic form, is *board presence.* It's derived from how your c
 
 As a resource, tempo is very closely related to mana. It's often (but not always) related to life total as well. When it comes to card advantage, you'll sometimes have to choose between gaining tempo at the expense of card advantage, or vice versa. For example, if you take a turn to cast [Weave Fate](https://web.archive.org/web/20150720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weave+Fate), you gain card advantage, but you've spent a turn without improving your board presence, and so may have given up tempo in the process. Other times, though, you might be able to leverage a tempo advantage into card advantage instead. Say you're so far ahead on the board that your opponent is forced to *chump block*—block and lose a creature—just to preserve his or her life total!
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Whirler-Rogue.jpg)
+![](https://i.ormos.uk/00/71/00713da2f266b845b6e28468a1ac4400ce23b59a7b75527407523bfa465808c6.jpg)
 
 [Whirler Rogue](https://web.archive.org/web/20150720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Rogue) | Art by [Winona Nelson](https://web.archive.org/web/20150720000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Winona%20Nelson%22%5d)
 

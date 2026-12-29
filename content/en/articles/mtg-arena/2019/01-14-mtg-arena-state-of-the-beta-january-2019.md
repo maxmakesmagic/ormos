@@ -93,7 +93,7 @@ Now, onto the intricacies of how duplicate protection will work.
 *   If you receive an uncommon ICR that's upgraded to a rare or mythic rare, and you already have four copies of the upgraded ICR, the card will be replaced with Gems: 20 Gems for rares, 40 Gems for mythic rares.
 *   If you receive an uncommon ICR and you already have four copies of it, the card will go toward the Vault.
 
-![Gems](https://media.wizards.com/2019/images/daily/gemCard.png)
+![Gems](https://i.ormos.uk/2b/2d/2b2dbb97161ffde695ce7149218da80ffd4938f78cc2e12a0b47d0669182e2a7.png)
 
 # Ranked Constructed Best-of-Three
 
@@ -113,7 +113,7 @@ Those of you who are participating [in a Prerelease event at your local store](h
 
 And if you would like a sneak peek of *Ravnica Allegiance* and all the other changes coming in the January update, be sure to tune into our Early Access Streamer Event, featuring [hundreds of your favorite content creators](https://web.archive.org/web/20190114000000/https://magic.wizards.com/en/mtgarena/creators) from across the globe. The event kicks off January 16 at 8 a.m. PT (16:00 UTC) over on [twitch.tv/magic](https://www.twitch.tv/magic).
 
-![Early Access](https://media.wizards.com/2019/images/daily/DwAzr0tWsAMkL8g.jpg)
+![Early Access](https://i.ormos.uk/94/19/941976c26310989ac9ffadebad2e756aa572f036e838e3375aa348cb43c3fddf.jpg)
 
 # 0.11.00
 

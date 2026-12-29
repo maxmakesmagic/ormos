@@ -93,7 +93,7 @@ render_recovery:
 ---
 Sorry Simic fans. I don't have anything for you today, but I have to imagine that you are more than happy with what you have seen so far from the Combine. I added a double-digit number of cards from *Gatecrash* into my Momir Vig Commander deck and have loved every one of them. The cuts are going to be even harder this time out, as I have at least five cards I have already designated at must-adds to the deck. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw243_bog_gtugo07y8x.jpg) 
+![](https://i.ormos.uk/4e/b9/4eb93791df701fe86dbbd7c58599889e99611ccbb6bb689e9cf26bba967eb584.jpg)
 
 Art by [Terese Nielsen](https://web.archive.org/web/20130419000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22terese%20nielsen%22])
 
@@ -152,9 +152,9 @@ I sure hope so!
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_Top.jpg) 
+![](https://i.ormos.uk/16/41/1641f3f98c6da2be2e32e1b04d7e39adff57ec73722ee180b181ff2a26df3889.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_LeftOfButton01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_Button01_Static.jpg)](https://web.archive.org/web/20140218210758/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_RightOfButton01.jpg) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_Middle.jpg) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_LeftOfButton02.jpg) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_Button02_Static.jpg)](https://web.archive.org/web/20140216230203/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/dragonsmaze) 
+![](https://i.ormos.uk/05/a4/05a4b5c2cfe475afae2de0e1d22b360733b1e08aa0afda7020999bbf8d42722f.jpg) [![](https://i.ormos.uk/99/47/994775f1ec44cbe04bc44b97fd079e1ec6153d8324f19a76d3432a71d93a8eb4.jpg)](https://web.archive.org/web/20140218210758/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo) ![](https://i.ormos.uk/02/eb/02ebd3da920bc595e5368f17ae8581fd831c4e0d6ab2bd6480093a9cd7a3475b.jpg) ![](https://i.ormos.uk/5e/31/5e31bfa92d39d4025272993aaf7b8de3a7eafdd352c66cababb6a547c82e5bbd.jpg) ![](https://i.ormos.uk/07/0a/070a5f0d4ed8d9d6105147759b2603fd5f21b61c24d546e75ac8537e440eba07.jpg) [![](https://i.ormos.uk/e1/44/e14402933482e8f03181bc2bdd5103e0d3b5cd753b6464e1e0bd9e80c1d28681.jpg)](https://web.archive.org/web/20140216230203/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/dragonsmaze)
 
   
   
@@ -163,7 +163,7 @@ I sure hope so!
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
 
  
 

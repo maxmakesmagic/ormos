@@ -77,7 +77,7 @@ archive_source:
   sha256: 814786a4c8a643488f99ab9595f21ff9177f0b14b9fed9a74a0d13f5351f3949
 render_recovery: []
 ---
-![](http://media.wizards.com/2014/images/daily/inline_necropolisfiendart.jpg)
+![](https://i.ormos.uk/33/86/33863a686365f950398c0b9735168f04d02da931fd31b2f1929d988dbfadedc3.jpg)
 
 Necropolis Fiend | Art by [Seb McKinnon](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Seb%20McKinnon%22%5D)
 
@@ -201,7 +201,7 @@ While there's not necessarily a "best" process for building a Sealed Deck, it is
 
 First, I'll open all six packs and sort my cards. I'll separate the five individual colors and sort my multicolor cards into the five wedges: Abzan, Jeskai, Sultai, Mardu, and Temur.
 
-![](http://media.wizards.com/2014/images/daily/inline_jeskaiwindscoutart.jpg)
+![](https://i.ormos.uk/82/a3/82a32f2a42ec3be7d2be38672282c8a91c1057dc92a0ae3618b91e2909f9cd7b.jpg)
 
 Jeskai Windscout | Art by [Johann Bodin](https://web.archive.org/web/20140915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Johann%20Bodin%22%5D)
 

@@ -142,7 +142,7 @@ render_recovery:
 ---
 Hello and welcome back to the Lab. Today I'm excited to dive into some juicy *Mirrodin Besieged* cards. It's a pastime I truly enjoy for all new sets. Someday when I'm rich and can fill my Olympic-sized swimming pool with **Magic** cards, I can actually literalize that statement. But it is a swimming pool, so they would all have to be Islands.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl130_noelInPool.jpg) 
+![](https://i.ormos.uk/cd/15/cd15c7874b3037291cfc06993baeb62e3d456d2f592993a5701a4c0e9c11f33d.jpg)
 
   
 
@@ -154,13 +154,13 @@ Plus, since there are so many potential build around cards in *Mirrodin Besieged
 
 Let's begin with the big bad Massacre Wurm. Holy crow. Upon reading this monster, my eyebrows were raised so high they got lost in my hair. Boasting two absolute wrecking balls of abilities (with a modest 6/5 build to go with them), Massacre Wurm is pretty sweet.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl130_wurm.jpg) 
+![](https://i.ormos.uk/a9/d9/a9d9525eab74da6288e9c425b1aac2e8dc3eb2b3a3320bf329be01cdcb077455.jpg)
 
   
 
 Some Wurm purists could be frazzled by Massacre Wurm's black mana. After all, aren't most Wurms green? Not so fast. Although green does sire the most Wurms, there is a smattering of Wurms in all the other colors, including black. Just last year we met Skeletal Wurm from *Rise of the Eldrazi*. Massacre Wurm even shares its power and toughness with another old black Wurm, Carrion Wurm.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl130_3cards1.jpg) 
+![](https://i.ormos.uk/6b/8e/6b8e6aedb126ea3e6ef1c670e25965fcca87819327eb222fc55a36c902163ebe.jpg)
 
   
 
@@ -174,7 +174,7 @@ Being the crazy guy I am, I decided to make a deck that could instantly win with
 
 That's five down. Cast another Hunted Phantasm, and that's ten. A Massacre Wurm after that will win the game. And for redundancies sake, let's add Clone. Now it's easier to find another Hunted Phantasm—just copy the original one. And even without Goblin tokens of any sort, Clone Massacre Wurm itself, and try to videotape your opponent crying.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl130_crying.jpg) 
+![](https://i.ormos.uk/63/46/63460c502deaed2bd6e83af5cd4127fdf635f1c07f62b0e18c8891af00e7a056.jpg)
 
   
 
@@ -238,7 +238,7 @@ Obviously, sculpt that to your liking. I figured Sea Gate Oracle would be welcom
 
 I've got to make a nesting doll joke with Nested Ghoul. I've just got to. Fortunately the card itself helps me out a bit, as little Zombie tokens can jump from the big Zombie ... non-token. But can the Zombie tokens jump into and from each other? Not quite ... but now we have one of those great moments where an increasingly stupid joke provides the inspiration for an infinite combo. Why do you think I try?
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl130_nested.jpg) 
+![](https://i.ormos.uk/7f/4a/7f4ae6f858fceb02405acb0069e76af2ab1aa2c188b234ac3714a2257784fc82.jpg)
 
   
 
@@ -320,7 +320,7 @@ I love synergy decks!
 
 I like the idea behind the Phyrexian's five pseudo-lieutenants known as praetors. It makes me think fondly on the days of Phyrexia's yore, back when the only praetor around was Gix. Gix was the Trent Reznor of flavor text back in the day ("Grief is as useless as love." "All bonds are parasitic. Only rulership is pure.") The name Gix even showed up on some cards, most notably Priest of Gix. So, secretly, Priests of Norn is a nigh-perfect parallel card. Weird. If only the abilities matched up somehow.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl130_counsel.jpg) 
+![](https://i.ormos.uk/d2/ad/d2ad6e19d5901dd49d63d02163c62264334ecfd4668f7f5974a6dd99acca484a.jpg)
 
   
 

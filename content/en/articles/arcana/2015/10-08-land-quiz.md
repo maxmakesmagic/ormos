@@ -76,7 +76,7 @@ Take a shot at the quiz below—answers are after the art below.
 9.   How many lands can add one and a half mana to your mana pool?
 10.  What is the most recently printed land that doesn't have the ability to generate mana?
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Shambling-Vent.jpg)
+![](https://i.ormos.uk/e6/ff/e6ff135c029cf3283db27cd1795035000dc94b70fef8d45bcb9ae81d1099fd98.jpg)
 
 [Shambling Vent](https://web.archive.org/web/20151008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Vent) | Art by [Jung Park](https://web.archive.org/web/20151008000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bJung%5d+%5bPark%5d)
 

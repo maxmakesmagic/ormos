@@ -76,7 +76,7 @@ render_recovery:
 ---
 Making new Commander decks can feel like a full-time job. With a dizzying array of options and potential to consider, there's never an end to the opportunities available.
 
-![](http://media.wizards.com/2015/images/daily/cardart_AdNauseam.jpg)
+![](https://i.ormos.uk/99/99/99999fcedf7372791ce3a3d3cac30c9cdb23598481970594c7b0e0833797879c.jpg)
 
 [Ad Nauseam](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ad+Nauseam) | Art by [Jeremy Jarvis](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jeremy%20Jarvis%22%5d)
 
@@ -385,7 +385,7 @@ Casting colorless creatures becomes easy when [Animar, Soul of Elements](https:/
 
 I love some of John's modern-meets-classic combos with things like [Ghostfire Blade](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire+Blade) for all those older morphs, ensure the Equipment will always have something spicy to equip. And putting [Mischievous Quanar](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mischievous+Quanar) next to [Sagu Mauler](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sagu+Mauler) means opponents will really have no clue what's going to happen next.
 
-![](http://media.wizards.com/2015/images/daily/cardart_GhostfireBlade.jpg)
+![](https://i.ormos.uk/0e/d8/0ed88fba5c356ffd5f08ec0f8269968b5760d59d4a180bbfd4d1c224ffc37bee.jpg)
 
 [Ghostfire Blade](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire+Blade) | Art by [Cyril Van Der Haegen](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Cyril]+[Van]+[Der]+[Haegen])
 

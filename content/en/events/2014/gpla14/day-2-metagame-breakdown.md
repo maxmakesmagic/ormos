@@ -58,7 +58,7 @@ Day 2 of Grand Prix Los Angeles has begun, and we've got a metagame breakdown of
 
 Here's a graphical overview:
 
-![](http://media.wizards.com/2014/events/gpla14/Metagame%20correct.png)
+![](https://i.ormos.uk/c0/66/c066b9d780911aaf27462e910fb568e5532e195f4e1b93f906a10fe720ba3792.png)
 
 Two quick notes:
 

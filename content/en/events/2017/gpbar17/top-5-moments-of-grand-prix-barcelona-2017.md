@@ -81,7 +81,7 @@ Yet there was a silver lining. While it appeared that [Winding Constrictor](http
 
 Just as we were mourning the demise of [Winding Constrictor](https://web.archive.org/web/20170312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winding+Constrictor), a new challenger appeared to lift our spirits. Shota Takao and Toru Inoue both came all the way from Japan to save us from a stale metagame and to showcase their innovative Black-Red Eldrazi deck.
 
-![](http://media.wizards.com/2017/events/gpbar17/BCN_t5moments4.jpg)
+![](https://i.ormos.uk/5e/a7/5ea732e9f5bd0f3355349114019155f687e9ba84762e4f4a84145ad4b1efae65.jpg)
 
 Both had been on track for a possible Top 8 berth well into the second day. Takao had started the day on 8-1 to Inoue's 7-2, but eventually the latter overtook the former and ended the tournament in 20th place.
 
@@ -154,7 +154,7 @@ Using many of the staples of the format like [Scrapheap Scrounger](https://web.a
 
 It really split so neatly you wouldn't believe it! Not only was one half playing Four-Color Copy Cat, while the other was on Mardu Ballista. The final Swiss standings lined the players up in such a way that the quarterfinals featured four matches of the one deck against the other.
 
-![](http://media.wizards.com/2017/events/gpbar17/BCN_t5moments3.jpg)  
+![](https://i.ormos.uk/5c/5f/5c5f4b595a6710646404830c5f1e44455b044a2456fadc0485562468fc84f76c.jpg)\
 *Left to right: Mardu, Cat, Mardu, Mardu, Cat, Cat, Mardu, Cat*
 
 Then, as luck would have it, half of these matches went to the Cat players and half to the Mardu players. Now, this could have led to two mirror matches being played next. But it didn't. Instead, the semifinals were another round of Four-Color Copy Cat versus Mardu Ballista.
@@ -175,7 +175,7 @@ This led to some weird discussions. Like the following:
 
 The first game of the finals was a quick affair. Matthew Pope led with [Heart of Kiran](https://web.archive.org/web/20170312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran), [Thalia, Heretic Cathar](https://web.archive.org/web/20170312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Heretic+Cathar), and [Aethersphere Harvester](https://web.archive.org/web/20170312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethersphere+Harvester). Sochůrek was unable to defend himself against the fliers. He did have a [Felidar Guardian](https://web.archive.org/web/20170312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Felidar+Guardian), but when he killed the opposing Thalia with [Harnessed Lightning](https://web.archive.org/web/20170312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harnessed+Lightning), Pope returned the favor and pointed a [Fatal Push](https://web.archive.org/web/20170312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatal+Push) at [Felidar Guardian](https://web.archive.org/web/20170312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Felidar+Guardian). Pope also had [Gideon, Ally of Zendikar](https://web.archive.org/web/20170312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) for his next turn, a card which allowed him to crew both his Vehicles on its own. The fliers swiftly took the game for Pope.
 
-![](http://media.wizards.com/2017/events/gpbar17/BCN_t5moments2.jpg)
+![](https://i.ormos.uk/a4/01/a4013eaab37c50edc8ccae78bf392f3286bdbe959b02eadefc215b0094d529c9.jpg)
 
 Things were again going fine for Pope in the second game, maybe developing a little slow with just Mardu Ballista on turn two and [Aethersphere Harvester](https://web.archive.org/web/20170312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethersphere+Harvester) the turn after. Then disaster struck.
 
@@ -193,7 +193,7 @@ Pope activated [Shambling Vent](https://web.archive.org/web/20170312000000/https
 
 Pope, finally, didn't have an answer. [Saheeli Rai](https://web.archive.org/web/20170312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saheeli+Rai) joined the Guardian on the battlefield and Pope extended his hand in concession.
 
-![](http://media.wizards.com/2017/events/gpbar17/BCN_t5moments1.jpg)
+![](https://i.ormos.uk/c1/a7/c1a7dbbc2a4615193fb8c86b1b4f6da1093d821244cbecbc07a3b3dd94933513.jpg)
 
 Sochůrek really had infinite Cats, first just figuratively, then almost literally. The Czech Platinum pro certainly was happy with this conclusion and gladly picked up his second Grand Prix trophy, saying, "You know, it was exactly one year ago that I won Grand Prix Paris."
 

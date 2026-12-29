@@ -61,7 +61,7 @@ archive_source:
   sha256: 461e9addae406a535314ce6b9a01c2100c22c763736da2d3ef35153c91467a18
 render_recovery: []
 ---
-![](http://media.wizards.com/images/magic/daily/features/feat262a_ymtc_card.jpg) 
+![](https://i.ormos.uk/db/d5/dbd5e09becadcf59663114ad5b1b7e5dad92c7350877fffa2328bd9697db1718.jpg)
 
   
 
@@ -76,7 +76,7 @@ You Make the Card 4 is in its final stretch! We've designed a card, and now we'r
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

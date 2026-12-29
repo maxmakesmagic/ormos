@@ -69,7 +69,7 @@ Without further ado, the Community Team:
 
 **Kenji Egashira**
 
-**![](http://media.wizards.com/2015/images/daily/FEAT20150812CommCup_Kenji.jpg)**
+**![](https://i.ormos.uk/be/8c/be8cf7d277a5da56948682d93b309a1f08af6806a250857a2e33811efab4b509.jpg)**
 
 Kenji hails from Lynnwood, Washington, and has been playing *Magic* for over sixteen years. He returns to the Community team for the second time. You can follow him on Twitter at [@NumottheNummy](http://www.twitter.com/NumottheNummy) and watch his [Twitch](http://www.twitch.tv/numotthenummy) streams.
 
@@ -77,7 +77,7 @@ Kenji hails from Lynnwood, Washington, and has been playing *Magic* for over six
 
 **Joel Larsson**
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150812CommCup_Joel.jpg)
+![](https://i.ormos.uk/6d/36/6d3689188d5d97665dd103143079918b9aff2814dd2034ec822c6ea4775da022.jpg)
 
 Joel is the Pro Tour *Magic* *Origins* Champion and a Platinum pro. Follow him on Twitter at [@JoelLarsson1991](http://www.twitter.com/JoelLarsson1991).
 
@@ -85,7 +85,7 @@ Joel is the Pro Tour *Magic* *Origins* Champion and a Platinum pro. Follow him o
 
 **Meghan Wolff** and **Maria Bartholdi**
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150812CommCup_Meghan-Maria.png)
+![](https://i.ormos.uk/14/41/14417511088168737a4e0eaa9fb49a98bda4b4e970a3789428421a5b82cd54ae.png)
 
 Hosts of the [*Magic* the Amateuring](http://www.magictheamateuring.com/) podcast from Minneapolis! Both of these wonderful ladies will be part of our Community team. Follow them on Twitter [@MtACast](http://www.twitter.com/MtACast).
 
@@ -93,7 +93,7 @@ Hosts of the [*Magic* the Amateuring](http://www.magictheamateuring.com/) podcas
 
 **Gabe Reale**
 
-**![](http://media.wizards.com/2015/images/daily/FEAT20150812CommCup_Gabe.jpg)**
+**![](https://i.ormos.uk/f5/ce/f5ce1be2ea4d8a98fb73f73220dc853a826f14e598ecdb44134e9ff012e0cbe1.jpg)**
 
 Also known as "SGDoc," Reale is a law student in New York City. He started playing *Magic* back with *Mirage*, and these days you can catch him streaming *Magic* on his [Twitch channel](http://www.twitch.tv/sgdoc). Follow his Twitter at [@MtgoDoc](http://www.twitter.com/MtgoDoc).
 
@@ -101,7 +101,7 @@ Also known as "SGDoc," Reale is a law student in New York City. He started playi
 
 **Jimmy Wong**
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150812CommCup_Jimmy.jpg)
+![](https://i.ormos.uk/0e/e5/0ee598813500d51f3cb277fa30124ad503e39c536169f8248177b12583a0eb73.jpg)
 
 Living in LA, Jimmy Wong is a YouTuber and member of the [Command Zone podcast](http://www.rocketjump.com/podcasts#thecommandzone). He started slinging spells back around *Ice Age*. Check out his [channel](https://www.youtube.com/user/jimmy) and his [Twitter](http://www.twitter.com/jfwong).
 
@@ -109,7 +109,7 @@ Living in LA, Jimmy Wong is a YouTuber and member of the [Command Zone podcast](
 
 **Adam Styborski**
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150812CommCup_Adam.jpg)
+![](https://i.ormos.uk/cb/0e/cb0efffb35cfb0c6143ca1d53f150aa4cde3d084201ea2698fb965c9c747f1ff.jpg)
 
 Command Tower author, [Gathering*Magic*](http://www.gatheringmagic.com/) content manager, and coverage writer. We are excited to have "The Stybs" joining the Community team this year. Follow him on Twitter [@the\_stybs](http://www.twitter.com/the_stybs).
 
@@ -117,7 +117,7 @@ Command Tower author, [Gathering*Magic*](http://www.gatheringmagic.com/) content
 
 **Anthony D'Aconto** aka **"Wedge"**
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150812CommCup_Anthony.jpg)
+![](https://i.ormos.uk/77/ed/77edbf988a15f5d27b7274f8f45c0a13db491d9b9fce9942698c6068a85f06da.jpg)
 
 Host of [The Mana Source](https://www.youtube.com/user/TheManaSource) on YouTube and on Twitch.
 

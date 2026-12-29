@@ -79,7 +79,7 @@ render_recovery: []
 
 "You've caused me a great deal of trouble, creature." Meloku paced in a circle around the airy chamber, his feet tracing the swirls of smoky jade that spiderwebbed across the marble floor. He rubbed his temples with long, delicate fingers. As ambassador of the soratami, he had presided at many inquisitions—one needed information to make informed decisions, after all—but few of them were quite so…irritating. He expected little more of these land-dwellers than theft and other petty crime, but here, in his very chambers! The insolence was more than a personal affront; it was a thumbing of the nose at all the people of the sky, a biting of the fingers at the pale glory of the moon, an insult, an outrage….
 
-![](http://media.wizards.com/2015/images/daily/cardart_gi2r2akjz7.jpg)
+![](https://i.ormos.uk/60/6a/606af132af63c3c49a0c78f986e38ff8e2ec582fcd0d8f72dbdd875cb3292c41.jpg)
 
 [Meloku the Clouded Mirror](https://web.archive.org/web/20150506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meloku+the+Clouded+Mirror) | Art by [Scott M. Fischer](https://web.archive.org/web/20150506000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Scott%20M.%20Fischer%22%5d)
 
@@ -101,7 +101,7 @@ He had come to a flattish sort of place. He scanned the ground, his eyes darting
 
 *Little scaly fish-with-legs, searching with eager claws in water hungry for light. Turn back, little fish. You are not the only one who hungers.*
 
-![](http://media.wizards.com/2015/images/daily/cardart_xn3vre87te.jpg)
+![](https://i.ormos.uk/21/e2/21e28820c27966c6d10cbdd466999e1e21221e32b4eb9a105a569ab68ae81a0c.jpg)
 
 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20150506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker) | Art by [Steven Belledin](https://web.archive.org/web/20150506000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Steven%20Belledin%22%5d)
 
@@ -121,7 +121,7 @@ Kiki-Jiki bolted upright. Something was really wrong, and he had a pretty big su
 
 *Open your eyes, little fish. See the one who will end you. See me.*
 
-![](http://media.wizards.com/2015/images/daily/cardart_63bafj3olv.jpg)
+![](https://i.ormos.uk/22/82/22825d7072ce89178c470b160c7b83fdb57d72044442d5e3554c6c92ef5073f5.jpg)
 
 [Moonring Mirror](https://web.archive.org/web/20150506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonring+Mirror) | Art by [Christopher Rush](https://web.archive.org/web/20150506000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Christopher%20Rush%22%5d)
 
@@ -153,7 +153,7 @@ That voice! If only it would leave him alone. Let him die with some dignity. Oka
 
 The sun was shining. White clouds flitted by. And birds…there were birds wheeling against the blue sky. Kiki-Jiki was on a boat, swaying in an ocean. So calm, so peaceful. No cave, no mirror-scales, no voice in his head. He smiled. He felt the boat rise on the swell of a wave and a puffy white cloud floated close. So soft, so nice. "Hello cloud…" The cloud shot down and passed beneath him. By the Ancient Hardshell! He wasn't on any boat! He was flying! He looked down and saw his face looking back up from a mirror-bright blue scale. He was riding on the ryu's back! He remembered now—the voice saying it needed him to retrieve something that was stolen, a pearl of great value, kept in a floating palace in the sky…
 
-![](http://media.wizards.com/2015/images/daily/cardart_tr1vzqdf82.jpg)
+![](https://i.ormos.uk/1e/18/1e18a0701a94e87d4e121c2fd661557c685da07f0a59c2476424de823ac7b0c3.jpg)
 
 [Soratami Cloud Chariot](https://web.archive.org/web/20150506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soratami+Cloud+Chariot) | Art by [Franz Vohwinkel](https://web.archive.org/web/20150506000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Franz%20Vohwinkel%22%5d)
 
@@ -179,7 +179,7 @@ Kiki-Jiki wolfed down his fifth *biwa* from the heavily laden fruit tree in the 
 
 Kiki-Jiki heard a voice talking, followed by cold laughter as two soratami came floating out of a nearby doorway and past his hiding place. They were tall and slender, and wore long indigo robes inscribed with strange looping symbols and glittering threads of gold. One of them had wide red cuffs on his robe and it seemed that the patterns on his kimono robes twirled and shifted as he moved by. *That must be the ambassador.* Kiki-Jiki waited for them to disappear into one of the halls behind him before he slipped around the strange statue and through the doorway.
 
-![](http://media.wizards.com/2015/images/daily/cardart_gxofhm3ht4.jpg)
+![](https://i.ormos.uk/fc/16/fc168159340e63755daff37ba69a33869a8c46c6065df4b2f1cc4f6703bafba7.jpg)
 
 [Oboro Envoy](https://web.archive.org/web/20150506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oboro+Envoy) | Art by [Rob Alexander](https://web.archive.org/web/20150506000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Rob%20Alexander%22%5d)
 
@@ -229,7 +229,7 @@ Kiki-Jiki wasn't sure what "ephemeral" meant, but it sounded like some kind of m
 
 "Wait," Kiki-Jiki yelled, scratching between the bony plates on his forehead. "You mean I can make more reflections, whenever I want? I don't need those mirrors?" The ryu said nothing, but he thought he could feel a strange vibration through the great blue scales. A rumbling, like…laughter! The *ryu* was laughing! In a rush of motion, they looped up around a cloud and shot down through the air toward the hills below.
 
-![](http://media.wizards.com/2015/images/daily/cardart_4gq2hzqixx.jpg)
+![](https://i.ormos.uk/ab/58/ab58852e51ac609fccdda129ea1a4745077f5cf312d6666d805e4fb5b21c8e98.jpg)
 
 [Keiga, the Tide Star](https://web.archive.org/web/20150506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keiga%2C+the+Tide+Star) | Art by [Ittoku](https://web.archive.org/web/20150506000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Ittoku%22%5d)
 

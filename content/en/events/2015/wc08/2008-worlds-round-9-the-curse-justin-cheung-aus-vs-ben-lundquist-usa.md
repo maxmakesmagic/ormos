@@ -60,7 +60,7 @@ As Cheung sent his six-card hand back for five, Lundquist turned to Aten and res
 
 Australia’s Justin Cheung is undefeated coming into this round.
 
-![](http://media.wizards.com/2015/events/wc08/r9_cheung.jpg)
+![](https://i.ormos.uk/79/57/79576b4c5397fab18a55213bb12bd2df4b25f05a1323c81bf2dbc685dbc22ae6.jpg)
 
 The Aussie immediately set about undoing his two-card deficit with aCourier’s Capsule while Ben Lundquist drew a card of sorts by sacrificing [Grixis](https://web.archive.org/web/20081212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grixis) Panorama to find a Swamp. Justin Cheung missed his fourth land drop, however, and hadn’t played a spell since the Capsule sitting on just threeIslands for mana. Trying to capitalize his opponent played aViscera Dragger and went on the offensive.
 
@@ -86,7 +86,7 @@ Cheung opened the final game of the match on perfect Bant domain: Forest, Island
 
 Ben Lundquist is completely comfortable having his picture taken. Really.
 
-![](http://media.wizards.com/2015/events/wc08/r9_lundquist.jpg)
+![](https://i.ormos.uk/67/ed/67edf1aea66cfb53eb39b3b57b4dbdf16df3ff018f5dccd1396c0df0d9e5cd85.jpg)
 
 The players seemed to be running theme decks. Lundquist played a second Zombie in the form ofViscera Dragger while Cheung went for an exalted scheme, adding [Waveskimmer Aven](https://web.archive.org/web/20081212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waveskimmer+Aven) to his board. He quickly lost the 2/4, however, after using it to blockViscera Dragger then having the final point of toughness from the flyer removed by Ben’s post-combat Blister Beetle.
 

@@ -110,7 +110,7 @@ That, combined with our more focused storyline, our new model of short stories o
 
 Part of changing to the Two-Block Model was creating a different introductory path for new players. A key component of that was a new product called Planeswalker Decks. The Planeswalker Decks are preconstructed decks built around a Planeswalker. They use Standard-legal cards, with a few new designs including the planeswalker face card, and are created to be a good beginner-level play experience. (For more info on the Planeswalker Decks, you can read my column "[Ramp of Approval](/en/articles/makingmagic/2016/05-16-ramp-of-approval).") The Planeswalker Decks have proven to be very popular. Preconstructed decks plus Planeswalkers is a potent combo.
 
-![Liliana, Death Wielder](http://media.wizards.com/2017/images/daily/cardart_AKH_Liliana-Death-Wielder.jpg)
+![Liliana, Death Wielder](https://i.ormos.uk/4c/71/4c71016a0cd8eb0ce77d13c6b1c6ec61f5b9693342483802744d0c41da14fc9d.jpg)
 
 [Liliana, Death Wielder](https://web.archive.org/web/20170612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%2C+Death+Wielder) | Art by [Clint Cearley](https://web.archive.org/web/20170612000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Clint+Cearley%22%5d)
 
@@ -170,7 +170,7 @@ I feel this same phenomenon was happening with the *Masterpiece Series*. The *Ze
 
 It's important to start with the success and challenges because the change that's coming was built around trying to cope with these issues.
 
-![Dissenter's Deliverance](http://media.wizards.com/2017/images/daily/cardart_AKH_Dissenters-Deliverance.jpg)
+![Dissenter's Deliverance](https://i.ormos.uk/71/d6/71d6aeafc04f48ca478f281f771e88616e156e067d40651d90da784e7bf84d61.jpg)
 
 [Dissenter's Deliverance](https://web.archive.org/web/20170612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissenter%27s+Deliverance)| Art by [Bastien L. Deharme](https://web.archive.org/web/20170612000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Bastien+L.+Deharme%22%5d)
 
@@ -208,7 +208,7 @@ The set will be roughly half new cards and half reprints, and all the cards will
 
 Probably the biggest change about the new core set is a philosophy in how we think about it. In the past, we stuck the core set on equal footing with the other three major sets, but with its return we're going to treat it differently. It has a different purpose, different priorities, and it's going to be designed with a different approach. As such, we're not going to treat it as if it's just like the main three expansions.
 
-![](http://media.wizards.com/2017/images/daily/WoQ7zZCDjD_2018_Releases.gif)
+![](https://i.ormos.uk/00/0c/000c1040449a7f3ad29093ab287eb9b10bcf01e06e41ea34cf3d78cff99d9033.gif)
 
 **Change #3—A Different Approach to the Gatewatch**
 
@@ -230,7 +230,7 @@ I did though want to talk briefly about one R&D change today. Standard has had a
 
 The idea of Play Design is having a core set of people focused on the play environment (mostly Standard, Draft, and Sealed). They will be dedicated not just to playtesting but to be available from the very start of the process to the very end to make sure that decisions at every step are taking tournament play into account. This team is reinventing how we craft environments and how we monitor them throughout the R&D process to minimize the kind of things that have recently happen in Standard. An article by Dan introducing the team will be appearing later this week.
 
-![Evolving Wilds](http://media.wizards.com/2017/images/daily/cardart_DTK_Evolving_Wilds.jpg)
+![Evolving Wilds](https://i.ormos.uk/8d/69/8d6953320b5d99795c6ed6bf6b01aece187512e0363a9542076c62e761ad0d86.jpg)
 
 [Evolving Wilds](https://web.archive.org/web/20170612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=394568) | Art by [Andreas Rocha](https://web.archive.org/web/20170612000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Andreas+Rocha%22%5d)
 

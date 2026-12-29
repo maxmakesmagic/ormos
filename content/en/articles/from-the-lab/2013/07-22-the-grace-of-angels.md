@@ -126,7 +126,7 @@ render_recovery:
 ---
 With ***Magic** 2014* having just hit shelves this weekend, it's prime deck-building season. Players across the globe are experimenting with the new cards, trying to discover the next big thing. Of course, here at the Lab, experiments are our specialty, and I've suspended a couple of the set's rares in a plasmatic oxidative solution for further testing. My experiments yielded some intriguing results, and I'm happy to share them with you today. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl257_elitearcanist.jpg) 
+![](https://i.ormos.uk/1a/8f/1a8f77e3a7df2d92e483e366ea2a98215a4062dab9018ea8f0a5ad589b21ea0a.jpg)
 
   
 
@@ -324,7 +324,7 @@ I hope you enjoyed this look at some of the combos enabled by ***Magic** 2014*, 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

@@ -130,7 +130,7 @@ A good number of readers have weekly Extended tournaments at their local stores.
 
 I spent two columns ([In the Balance](/en/articles/buildingonabudget/2009/08-19-in-the-balance), and [More Restore](/en/articles/buildingonabudget/2009/09-09-more-restore)) last year talking about an interesting Extended archetype that approaches the game from a very unique angle. A lot has changed since last year. The recent Extended rotation changed the archetypes available. The banning of Hypergenesis has made powerful combos a lot harder to accomplish properly. I've always been a Johnny, though—I just can't help myself if there's an exploitable combo. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab103_restore.jpg) 
+![](https://i.ormos.uk/bb/59/bb59cf3cf184141561ea3c0714d4b0a3795667143966ae629c86fe5f62d3c338.jpg)
 
   
 
@@ -146,7 +146,7 @@ Lets take a look at the cards available after the rotation:
 
 The [Borderposts](https://web.archive.org/web/20100811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&name=+[borderpost]) are essential to this decks function. They ignore Restore Balance and have a converted mana cost of three. Playing with a healthy number of Borderposts will ensure that I always have a few copies to develop my board. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab103_5Cards1.jpg) 
+![](https://i.ormos.uk/33/61/33614a6e2f790eb11ad415acb4e5901447cbf56977532b6245c22255916803cd.jpg)
 
   
 
@@ -231,10 +231,10 @@ Here's the sideboard I'd play with.
 
 I played a few matches with the deck to see how things went. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab103_match1Header.jpg) 
+![](https://i.ormos.uk/36/5f/365f6aef6bcde6cfbc95ea5f0d930fee96928d363c0a69116ba934b14ff1ad2a.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab103_elf.jpg)
+ ![](https://i.ormos.uk/aa/5f/aa5f80ff732432207c299036ce292c2377c8a68cadbf9145db130723aad2b49f.jpg)
 
 I lost the roll and picked up Island, Mountain, Fieldmist Borderpost, Mistvein Borderpost, Coalition Relic, Coalition Relic, Violent Outburst. My opponent played a Raging Ravine and passed the turn. I drew a Greater Gargadon, play my Mountain, cast Mistvein Borderpost, and passed the turn. My opponent played a Misty Rainforest, popped it for an Island, suspended an Ancestral Vision, and passed the turn back. I drew a Firewild Borderpost and played my Mountain. I suspended Greater Gargadon, then cast Firewild Borderpost, and passed the turn. My opponent played a Flooded Grove and passed the turn. I drew another Violent Outburst and my opponent cast a Vendilion Clique during my draw step. My opponent wasn't sure what was going on and he took one of the Violent Outbursts. I drew a Rift Bolt. I played my Mountain again and cast Coalition Relic, I suspended my Rift Bolt and passed the turn. My opponent cast a Bloodbraid Elf and flipped into an Ancestral Vision. He attacked for 6 and passed the turn. 
 
@@ -244,10 +244,10 @@ I drew Ardent Plea after using the Rift Bolt on my opponent's face. I played my 
 
   
 
-![](http://media.wizards.com/images/magic/daily/boab/boab103_match2Header.jpg) 
+![](https://i.ormos.uk/96/e6/96e686607794c36f7a4db1459d4ba405f4a20a054c4ed6368cf390b01b77ca23.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab103_spellstutter.jpg)
+ ![](https://i.ormos.uk/0a/80/0a8025b229ff7c81f16d1f811dfe8a38179fdfaf068ac38b6edc0d28e52077a9.jpg)
 
 I won the roll, mulliganed, and kept Plains, Veinfire Borderpost, Wildfield Borderpost, Fieldmist Borderpost, Ardent Plea, Violent Outburst. My opponent opened with a Secluded Glen revealing a Bitterblossom and Thoughtseized me. He took the Violent Outburst and passed the turn. I drew a Tezzeret the Seeker, cast my Fieldmist Borderpost, and passed the turn. My opponent played a Mutavault and cast Bitterblossom. I drew a Greater Gargadon, cast Wildfield Borderpost, and passed the turn. My opponent played a Faerie Conclave tapped and passed the turn. I drew a Coalition Relic and attempted to cast it. My opponent had a Spellstutter Sprite. My opponent attacked me for 2, played a fourth land, and passed the turn. 
 
@@ -257,10 +257,10 @@ I drew another Coaltion Relic and attempted to cast it. My opponent used a Crypt
 
   
 
-![](http://media.wizards.com/images/magic/daily/boab/boab103_match3Header.jpg) 
+![](https://i.ormos.uk/e9/38/e93822ba39d862ac2c02b5db0a539d89e86abf497dc6a244d14b7179587398e6.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab103_chewer.jpg)
+ ![](https://i.ormos.uk/01/ca/01ca258b33e894a17896ff146fd94b20dfca4ebdd413ab91453d74564eb57b2a.jpg)
 
 I lost the roll and kept Island, Swamp, Veinfire Borderpost, Coalition Relic, Greater Gargadon, Demonic Dread, Restore Balance. My opponent played a land and passed the turn. I drew a Mountain, played it, suspended Greater Gargadon, and passed the turn. My opponent cycled a guy on my end step, drew for his turn, played another land and passed the turn. I drew a Mistvein Borderpost, cast both of my Borderposts, and passed the turn. My opponent cycled another creature on my end step. My opponent evoked an Ingot Chewer and destroyed one of my Borderpost before passing the turn. I drew a Wildfield Borderpost, cast it, and passed the turn back to my opponent. My opponent drew another Ingot Chewer off the top and evoked it. He cast an Ardent Plea and flipped into Living End, the Ingot Chewers destroyed the remainder of my mana and he attacked me with a 5/1. I drew for my turn and didn't find any help. I conceded. 
 
@@ -268,10 +268,10 @@ I lost the roll and kept Island, Swamp, Veinfire Borderpost, Coalition Relic, Gr
 
   
 
-![](http://media.wizards.com/images/magic/daily/boab/boab103_match4Header.jpg) 
+![](https://i.ormos.uk/62/de/62de55b3fc3f387a8ac2f28ee2e75672c54dcde909c9d4d08fbc059d70a913cd.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab103_hellspark.jpg)
+ ![](https://i.ormos.uk/bb/87/bb874ee08a92e88c2bcf6b52646671148d808ff340b90899518a257213896c96.jpg)
 
 I won the roll, mulliganed twice, and kept, Mountain, Greater Gargadon, Firewild Borderpost, Mistvein Borderpost, Coalition Relic. I played my Mountain, suspended the Greater Gargadon, and passed the turn. My opponent played a Mountain, cast a Goblin Guide, attacked for 2, I revealed a Violent Outburst, and passed the turn. I drew the Violent Outburst, cast a Borderpost, replayed my land, cast another Borderpost, and passed the turn. My opponent played another land, cast Hellspark Elemental, attacked me for 5, (I revealed another Borderpost) and passed the turn. I drew the Fieldmist Borderpost I had revealed the turn before. I played my land, cast Coalition Relic, cast my Fieldmist Borderpost, and passed the turn. My opponent unearthed the Hellspark Elemental and attacked for another 5. I revealed another Greater Gargadon and went to 8. 
 

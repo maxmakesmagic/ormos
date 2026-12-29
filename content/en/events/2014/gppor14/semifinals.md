@@ -92,7 +92,7 @@ Turtenwald, meanwhile, was stranded on a single white mana and no white creature
 
 Despite a sick turn with [Festergloom](https://web.archive.org/web/20140811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festergloom) on Turtenwald's part, he was unable to remove the [Stab Wound](https://web.archive.org/web/20140811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stab+Wound)ed creature, and ultimately bled to 0 before going to the second game.
 
-![](http://media.wizards.com/2014/events/gppor14/sf_lsv.jpg)
+![](https://i.ormos.uk/f4/3b/f43bf60642e8186b4e6c38e3d739064a1dc6d9cedfdf38c5fe23c12d1cfbb319.jpg)
 
  
 

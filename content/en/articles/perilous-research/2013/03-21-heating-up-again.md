@@ -141,7 +141,7 @@ Welcome back to Perilous Research, DailyMTG.com’s exclusive **Magic Online** c
 
 The latest Standard format has been in constant flux since its inception. Once again, the pendulum seems to be swinging toward more aggressive strategies as we see aggressive Naya, Gruul, and Red strategies performing well with consistency.
 
-![](http://media.wizards.com/images/magic/daily/pr/pr239_centaurhealer.jpg)  
+![](https://i.ormos.uk/fa/69/fa69e901c63004e6e213b789e329f2a931eca22646e55739699365f9f80f8fb9.jpg)
 
 ### Naya Humans
 
@@ -574,7 +574,7 @@ Knowledge is Power!
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/dimir_02.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/62/c9/62c9af2ba581b4594537f09aff8562993e9cbef1017b282e20d1f630e7ee2399.jpg)
 
  
 

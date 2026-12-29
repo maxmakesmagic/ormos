@@ -75,7 +75,7 @@ It's warm outside, but it's getting frosty at Friday Night *Magic* as Frost Walk
 
 ![](http://media.wizards.com/2015/images/daily/EN_cardpromo_FrostWalker.png)
 
-![](http://media.wizards.com/2015/images/daily/cardart_promo_FrostWalker.jpg)
+![](https://i.ormos.uk/f6/7b/f67b2e21ec6be747e2e36b6ab78f79927ba911e4a86482b4055ba2d3421bdb58.jpg)
 
 Frost Walker Promo | Art by [Peter Mohrbacher](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Peter%20Mohrbacher%22%5d)
 
@@ -85,7 +85,7 @@ Participate in an FNM in July and you might just walk away with one of the best 
 
 ![](http://media.wizards.com/2015/images/daily/EN_cardpromo_PathofExile.png)
 
-![](http://media.wizards.com/2015/images/daily/cardart_promo_PathtoExile.jpg)
+![](https://i.ormos.uk/85/b6/85b644709cf09adb8969dc2c71e3eef651f6492aeeb790502d7866de2a83cbd2.jpg)
 
 Path to Exile Promo | Art by [Raf Sarmento](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raf%20Sarmento%22%5d)
 
@@ -95,6 +95,6 @@ Do you see? Do you see? Your vision of the future will be 20/20 come August when
 
 ![](http://media.wizards.com/2015/images/daily/EN_cardpromo_SerumVisions.png)
 
-![](http://media.wizards.com/2015/images/daily/cardart_160402.jpg)
+![](https://i.ormos.uk/42/44/4244f7d7f80a8c8ee3e96aea137712e5965030dea01f58c51260465f26f20d66.jpg)
 
 Serum Visions Promo | Art by [Dan Scott](https://web.archive.org/web/20150512000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dan%20Scott%22%5d)

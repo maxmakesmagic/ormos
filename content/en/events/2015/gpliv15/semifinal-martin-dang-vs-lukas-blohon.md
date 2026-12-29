@@ -58,7 +58,7 @@ Here seasoned veteran of Grands Prix and Pro Tour Lukas Blohon met as yet unknow
 
 Blohon had a fine start with a morphed creature, [Dragon Bell Monk](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Bell+Monk) and [Mardu Hordechief](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Hordechief). However, it took him a while to draw a fourth land and even then was unable to find a second source of white mana.
 
-![](http://media.wizards.com/2015/events/gpliv15/sf1_blohon.jpg)  
+![](https://i.ormos.uk/80/8b/808b9b96ff15944d9433946bac6934115f16aaeadfb48547abccf4c35b93788c.jpg)\
 *Lukas Blohon*
 
 Meanwhile, Dang had his own morphs and a pair of [Jeskai Sage](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Sage)s along with [Orc Sureshot](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orc+Sureshot). At some point, he managed to put Blohon at 4 with the help of [Mindswipe](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindswipe) and [Swarm of Bloodflies](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swarm+of+Bloodflies) took the first game.
@@ -69,7 +69,7 @@ Meanwhile, Dang had his own morphs and a pair of [Jeskai Sage](https://web.archi
 
 Both players amassed quite a number of ground creatures, but Dang also had one [Swarm of Bloodflies](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swarm+of+Bloodflies) nibbling away at Blohon's lifetotal. Soon, Blohon was forced to get in there with his creatures.
 
-![](http://media.wizards.com/2015/events/gpliv15/sf1_dang.jpg)  
+![](https://i.ormos.uk/d3/1e/d31ec50167f5bffc8b02c8c47442c2449161a426aa36e032f5b1b66ac438a564.jpg)\
 *Martin Dang*
 
 The attack, during which he also unmorphed [Master of Pearls](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Pearls), did take away some of Dang's creatures and life points. However, it also turned [Swarm of Bloodflies](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swarm+of+Bloodflies) into a 5/5. And the resulting attack put Blohon well into the reach of Dang's [Crater's Claws](https://web.archive.org/web/20150308000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crater%27s+Claws).

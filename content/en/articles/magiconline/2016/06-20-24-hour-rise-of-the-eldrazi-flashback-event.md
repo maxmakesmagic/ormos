@@ -98,4 +98,4 @@ It's confirmed—Emrakul is the source of Innistrad's descent into madness. For 
 
 <table><thead><tr><th scope="col">Place</th>&#10;			<th scope="col">Prizes</th>&#10;			<th scope="col">QPs</th>&#10;		</tr></thead><colgroup><col span="3"></colgroup><tbody><tr><td>1st</td>&#10;			<td>200 Play Points</td>&#10;			<td>1</td>&#10;		</tr><tr><td>2nd</td>&#10;			<td>100 Play Points</td>&#10;			<td>0</td>&#10;		</tr><tr><td>3rd-4th</td>&#10;			<td>50 Play Points</td>&#10;			<td>0</td>&#10;		</tr></tbody></table>
 
-![](http://media.wizards.com/2016/mtgo/ROE_Events_6-20.jpg)
+![](https://i.ormos.uk/94/16/94163fdb9412dc5a63de9766cc82b274d1da824fcd22f3b6b39668a6ea6f4678.jpg)

@@ -87,7 +87,7 @@ To understand the appeal of *Planechase Anthology*, first you have to understand
 *   Strategy insert
 *   Did I mention the box is shiny?
 
-![](http://media.wizards.com/2016/images/daily/FEAT20161114_PCA_Unboxed.png)
+![](https://i.ormos.uk/cc/72/cc7203bdf1454712bb1ba5af23c0d6728a491e1217391096fddf98c965cc4f03.png)
 
 After a few minutes of ritual unboxing, you're ready to hit the table with up to three of your buddies for some four-player mayhem.
 

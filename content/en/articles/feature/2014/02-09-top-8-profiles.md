@@ -63,7 +63,7 @@ render_recovery: []
 ---
 ### Top 8 Profiles
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/sss14/t8_all.jpg)
+![](https://i.ormos.uk/76/96/7696975c9986b7d71ccc13b03074143696312970639e21f59946c060c58224fc.jpg)
 
   
 *Top 8 Players!* 

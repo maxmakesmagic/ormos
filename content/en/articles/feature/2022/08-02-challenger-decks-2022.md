@@ -76,7 +76,7 @@ View the complete decklists below, and then get ready to throw down the gauntlet
 
 ***(Editor's Note: The decklists below pull the newest printing of each card automatically from*** [***Gatherer***](https://web.archive.org/web/20220802000000/https://gatherer.wizards.com/Pages/Default.aspx)***, including printings which are not in this product. These decklists are not card-for-card product displays but rather interactive lists of the cards included in each deck.)***
 
-![Mono White Aggro Challenger Deck 2022 box](https://media.wizards.com/2022/images/daily/en_54eed5uhvk5t.png)
+![Mono White Aggro Challenger Deck 2022 box](https://i.ormos.uk/09/c3/09c3a4ad191190bd88ce647c961b1a206b7c0fc0b5ace2543af4255fb0072743.png)
 
 <section class="archive-deck" data-deck>
 <h2>Mono White Aggro</h2>
@@ -160,7 +160,7 @@ The Mono White Aggro Standard Challenger Deck set to release on April 1, 2022, w
 1.  For tabletop formats: This deck will still be legal for tournament play in tabletop *Magic: The Gathering* formats, but only as is. Specifically, the 60-card deck and 15-card sideboard will be legal as long as no changes are made to it.
 2.  For digital formats: Both *Magic: The Gathering Arena* and *Magic Online* will be handling these bans in the same way they normally handle Standard bans. Since the challenger decks are not offered as a product on either platform, there will not be an exception to Standard legality to allow that precise list of cards in Standard play.
 
-![Dimir Control Challenger Deck 2022 box](https://media.wizards.com/2022/images/daily/en_97nxwbkfm98r.png)
+![Dimir Control Challenger Deck 2022 box](https://i.ormos.uk/e8/3c/e83cb0060b2cc9ebb672f536d02fcf7a48d702184d004e53dd66b8ae0581d745.png)
 
 <section class="archive-deck" data-deck>
 <h2>Dimir Control</h2>
@@ -235,7 +235,7 @@ The Mono White Aggro Standard Challenger Deck set to release on April 1, 2022, w
 
 ![Night token](https://media.wizards.com/2021/vow/en_3swqdaO7oA.png)
 
-![Gruul Stompy Challenger Deck 2022 box](https://media.wizards.com/2022/images/daily/en_k9gxsa7xxdd3.png)
+![Gruul Stompy Challenger Deck 2022 box](https://i.ormos.uk/d5/53/d5535b6eb32e2c621e523ce90a52631fc583ee15b953f1d770e4e5c15216916c.png)
 
 <section class="archive-deck" data-deck>
 <h2>Gruul Stompy</h2>
@@ -304,7 +304,7 @@ The Mono White Aggro Standard Challenger Deck set to release on April 1, 2022, w
 
 ![Night token](https://media.wizards.com/2021/vow/en_3swqdaO7oA.png)
 
-![Rakdos Vampires Challenger Deck 2022 box](https://media.wizards.com/2022/images/daily/en_wdqmp6s3rxf2.png)
+![Rakdos Vampires Challenger Deck 2022 box](https://i.ormos.uk/39/8c/398c68ea836302967529d5202017a6e973edd7e4fe47089bfa47d29e8a22b89f.png)
 
 <section class="archive-deck" data-deck>
 <h2>Rakdos Vampires</h2>

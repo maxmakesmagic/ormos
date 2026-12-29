@@ -71,7 +71,7 @@ Welcome back to Perilous Research, DailyMTG.com's exclusive *Magic Online* colum
 
 As we discussed last week, [Thoughtseize](https://web.archive.org/web/20150205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) seems to be the biggest winner in the bannings. Now, we're starting to see some exceptionally interesting decks pop up that could be major players on the biggest stage next weekend. Let's take a look at some of the decks that have gone undefeated in Daily Events this last weekend.
 
-![](http://media.wizards.com/2015/images/daily/cardart_pathtoexile.jpg)
+![](https://i.ormos.uk/74/6c/746c4103a146b6434857be82040b83158bc5c9aa54614244de7d2731a72548e8.jpg)
 
 [Path to Exile](https://web.archive.org/web/20150205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) | Art by [Todd Lockwood](https://web.archive.org/web/20150205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Todd%20Lockwood%22%5D)
 

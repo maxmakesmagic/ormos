@@ -69,7 +69,7 @@ Yet that's the spot relative newcomer Raymond Tan finds himself in at the top of
 
 But standing in the way of this glorious rise to fame is Jacob Wilson, a Gold-level Pro with a Grand Prix title of his own on his trophy shelf. Despite being only 18, Wilson already has five Pro Tours under his belt and three Grand Prix top 8s. It almost seems like Wilson is an old hand at this game, but this early in his career he can pretty easily be classified as a rising star himself.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/r13_tan_wilson.jpg)
+![](https://i.ormos.uk/fb/28/fb28c471e3d8855da3d0c913632f35b24d7fe35a53bb05ee881bdf89d847e8f1.jpg)
 
 *Both Raymond Tan and Jacob Wilson are rising stars of the game, Tan with an astounding Grand Prix win match win percentage and Wilson with an impressive resume at only eighteen years of age.* 
 
@@ -101,7 +101,7 @@ But even if he had held the aura for later, it wouldn't have mattered. It turned
 
 Wilson found [Birthing Pod](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) and [Chord of Calling](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling), letting him search up both [Melira, Sylvok Outcast](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Melira%2C+Sylvok+Outcast) and [Kitchen Finks](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)/[Murderous Redcap](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Redcap), completing his combo from behind his wall of creatures and improbably taking a game that appeared to be over at about the one paragraph mark. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/r13_wilson.jpg)
+![](https://i.ormos.uk/3b/69/3b6941f6c2cdb752954095a640d08852001b5e44ffc87be2bac5088e46ca2c12.jpg)
 
 *Wilson's discipline in the first game served him well.* 
 

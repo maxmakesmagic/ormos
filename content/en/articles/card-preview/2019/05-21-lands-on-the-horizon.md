@@ -70,7 +70,7 @@ render_recovery: []
 ---
 Almost every dual land in the game comes from a cycle, either allied, enemy, or both. The glaring exception to this has always been [Horizon Canopy](https://web.archive.org/web/20190521000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horizon+Canopy). For years, *Magic* players around the world have looked in jealousy as green-white mages traded useless lands for spells in the late game while they flooded to oblivion. My preview article is here today to tell you that, with the release of *Modern Horizons*, this will no longer be the case. World, meet the enemy canopy lands!
 
-![Enemy Canopy Lands](https://media.wizards.com/2019/images/daily/en_eD1XSaEDDs.png)
+![Enemy Canopy Lands](https://i.ormos.uk/18/7c/187cf0140d4d144ca1114e4dcd7a307472b4f1c3c5bd2313d2faf0b5cbd92e67.png)
 
 (I'm sure the internet will come up with a suitable name for them, but in the meantime, for the sake of this article, I'm going to refer to them as canopy lands.)
 

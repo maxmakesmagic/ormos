@@ -104,7 +104,7 @@ While the Grand Prix circuit takes a one-week break in lieu of this Saturday's R
 
 Let's start off today with a look at something super.
 
-![](http://media.wizards.com/2015/images/daily/VSL_FinalsPromo.jpg)
+![](https://i.ormos.uk/14/24/14240dbef42225ea09a6b9bb24f2402ecd18c4f280af94617bb1ee4a9d595bb8.jpg)
 
 The second season of the [Vintage Super League](http://vintagesuperleague.com/) concludes this weekend with a best-of-five-*matches* showdown between Eric Froehlich, the No. 1 ranked player in the world, and Chris Pikula, [Meddling Mage](https://web.archive.org/web/20150424000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=26591) and the first seed of the post-season matches.
 
@@ -126,7 +126,7 @@ Join hosts Randy Buehler and Luis Scott-Vargas for the first week of the Standar
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/openSeriesBanner.png)
+![](https://i.ormos.uk/25/d4/25d4a51630162631b3d35e763644679001aaf0e5d0e56c81d907952488c3900e.png)
 
 Standard action continues through the weeks, as the [StarCityGames.com Open Series](http://www.starcitygames.com/pages/scgop/overview) stop in Cleveland will feature two days of Standard Constructed action. Will the Standard metagame follow Grand Prix Krakow's trends, featuring prominent numbers of Esper Dragons? Or will the trend move more toward what was seen at last weekend's SCG Open in Providence, where 14-year-old Oliver Tomajko won the tournament with Abzan Whip?
 
@@ -134,7 +134,7 @@ Join Cedric Phillips and Patrick Sullivan for live video coverage of SCG Open Cl
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/scandinavian_open.png)
+![](https://i.ormos.uk/93/09/930953df912c7881879d6db8027c8099d30cef1c53b862d62ef3f06b9f5a40e0.png)
 
 Looking for a little Legacy action? How about some Standard? [SvMTV](http://www.svmtv.org/) is hosting coverage of the fifth Scandinavian Open, which takes place this weekend in Gothenburg.
 
@@ -142,6 +142,6 @@ The weekend features multiple main events, with Saturday's Legacy main event and
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/downtime_graphic.png)
+![](https://i.ormos.uk/8d/1b/8d1b1a5a8f9d100a7461c817448f140acc8969a3afb12a1b40671edea11d20d1.png)
 
 And, as always, don't miss Downtime, the all-things-*Magic* show that takes place during *Magic Online*'s downtime, hosted by Rich Hagon. Downtime takes place on the [MTGRich Twitch Channel](http://www.twitch.tv/mtgrich) every Wednesday at 8 a.m. PT/11 a.m. ET/3 p.m. GMT.

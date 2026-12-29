@@ -67,4 +67,4 @@ You can pick from Coin Flip (where the game randomly determines who goes first),
 
 By default, the options are set to best-of-one and coin flip, and you'll want to coordinate with your friends if you make any changes.
 
-![Direct Challenge](https://media.wizards.com/2019/images/daily/mtga_challenge_options.gif)
+![Direct Challenge](https://i.ormos.uk/aa/20/aa20777c5177e027a376271f1597362ef6a0c49b2adcfaedacd0a565cdad9de8.gif)

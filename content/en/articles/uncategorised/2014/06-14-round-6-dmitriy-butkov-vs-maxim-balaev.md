@@ -48,7 +48,7 @@ If tables could speak, they would probably make more sense to a confused coverag
 
 **Magic Online** cover boy, and 2012 **Magic Online** champion Dmitriy Butakov lives in Barnaul in Siberia. And although his 25-year-old opponent Maxim Balaev "only" lives 1500 kilometers away, in Kurgan. The players weren't acquainted before the match. "Siberia is big, and full of bears," Butakov said, jokingly as we discussed the players hometowns.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/fm6-Siberian-battle.jpg)
+![](https://i.ormos.uk/86/d5/86d58b35d4b64f6a7e58de788aece9ea219a8c0bdf1d20cb58f292d8e9f9d724.jpg)
 
 **The Decks**
 
@@ -62,7 +62,7 @@ Maxim Balaev won the die roll and started with the classic opening of scryland, 
 
 Balaev tried his chances with [Nightveil Specter](https://web.archive.org/web/20140614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter), not too optimistic about it's chances after just having seen Butakov's hand. Butakov laid another scryland, and passed the turn.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/fm6-Dmitriy-Butakov.jpg)
+![](https://i.ormos.uk/10/26/10260701c7e71cae4bddb70b5d2f91665e400a656f812e82252d6b3d706d8893.jpg)
 
 *Dmitriy Butakov*
 
@@ -88,7 +88,7 @@ His turn four [Desecration Demon](https://web.archive.org/web/20140614000000/htt
 
 A Nightveil Spectre on his following turn was met with [Jace, Architect of Thought](https://web.archive.org/web/20140614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought)s, netting Butakov two cards before be played his crucial sixth land, threatening Elspeth of his next turn.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/fm6-Maxim-Balaev.jpg)
+![](https://i.ormos.uk/2b/de/2bde62dc1bbded5e4fd31965c5753b09809579e6808c82a9dabea69ca87c969d.jpg)
 
 *Maxim Balaev*
 

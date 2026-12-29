@@ -69,7 +69,7 @@ render_recovery:
 ---
 Generally speaking, better *Magic* cards cost more mana to cast. Throughout the game's history, successful strategies have aimed to cheat the time constraints of expensive spells by "ramping" themselves with extra mana production. Creatures such as [Llanowar Elves](https://web.archive.org/web/20160317000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves), [Noble Hierarch](https://web.archive.org/web/20160317000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch), [Sylvan Caryatid](https://web.archive.org/web/20160317000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid), and [Rattleclaw Mystic](https://web.archive.org/web/20160317000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rattleclaw+Mystic) have enabled decks to turbocharge themselves into impressive threats. Four-mana creatures in Constructed tend to be very powerful, but they become even more impressive when they're being played on the third turn! Today, we'll be taking a look at the newest way we'll be ramping our mana in Standard.
 
-![](http://media.wizards.com/2016/images/daily/cardart_9E_Llanowar-Elves.jpg)
+![](https://i.ormos.uk/0a/b9/0ab905f062934e3eba5c00aedfb25a4f8e6d2ed2b2a85f341c8e25c1b29f6bcd.jpg)
 
 [Llanowar Elves](https://web.archive.org/web/20160317000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) | Art by [Kev Walker](https://web.archive.org/web/20160317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Kev+Walker%22%5d)
 

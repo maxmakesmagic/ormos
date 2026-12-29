@@ -156,7 +156,7 @@ After looking at all the options, it was decided not to do a creature kill optio
 
 Every once in a while we hit upon a card that just captures some little goofy thing that we know players are going to fall in love with. How do we know? Because R&D falls in love with it first! The first time I heard about [Enthralling Victor](https://web.archive.org/web/20150817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enthralling+Victor) was from Sam Stoddard, the set's lead developer. I was the advisor for *Magic Origins* (more on that in some future week), so Sam and I would meet periodically to talk about the set. One day Sam said, "You have to see this," and he showed me the art for [Enthralling Victor](https://web.archive.org/web/20150817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enthralling+Victor) that had just come in.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Enthralling-Victor.jpg)
+![](https://i.ormos.uk/99/3f/993ff50bc632edbb3fc2af90e822eb074f916b961529d19987a11ff72c3af62a.jpg)
 
 [Enthralling Victor](https://web.archive.org/web/20150817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enthralling+Victor) | Art by [Winona Nelson](https://web.archive.org/web/20150817000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Winona+Nelson%22%5d)
 
@@ -202,7 +202,7 @@ As a *Magic* design historian, I'm always fascinated by odd outliers. For exampl
 
 As I've explained before, there are two ways to end up with a legendary creature design. The first is you make a cool design and either turn it into a character or happen to find a character that's a great fit for it. The second is to start with the character and top-down design a card to match. Hixus was the latter. The design team knew he was a prison warden and that he was white. They also knew that he was a good guy and a mentor to Gideon (called Kytheon at that point in his story).
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Hixus-Prison-Warden.jpg)
+![](https://i.ormos.uk/c9/ac/c9acb27f6c993a4fe561f63d9299f6dbcbc2c67f4114c230cf449751d45a928d.jpg)
 
 [Hixus, Prison Warden](https://web.archive.org/web/20150817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hixus%2C+Prison+Warden) | Art by [Chris Rallis](https://web.archive.org/web/20150817000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rallis%22%5d)
 
@@ -230,7 +230,7 @@ We couldn't tell Chandra's story without meeting her parents. And we couldn't ju
 
 Okay, trivia time. Whose goggles are these? They're legendary, so they're not just anyone's goggles but a specific person's.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Pyromancers-Goggles.jpg)
+![](https://i.ormos.uk/b3/d7/b3d76ebe12144db07df5987b572fdc4260066d94b62801b6480eecc5eecbe7c7.jpg)
 
 [Pyromancer's Goggles](https://web.archive.org/web/20150817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer%27s+Goggles) | Art by [James Paick](https://web.archive.org/web/20150817000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22James+Paick%22%5d)
 
@@ -278,7 +278,7 @@ The trick was to pull back a bit. Liliana's intentions were good, but the Raven 
 
 This is another card I've been getting a lot of color pie questions about. What's going on here? For starters, during Nissa's visit to Lorwyn after her first planeswalk, she witnessed Lorwyn changing into Shadowmoor through something known as [The Great Aurora](https://web.archive.org/web/20150817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Great+Aurora). Being such a crucial event in the story, it was decided that the event needed its own card. Thematically, the card wanted to be green. The change was a natural one, something that has been happening cyclically on the plane for many, many years. The big question was how to capture the flavor in a green card.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_The-Great-Aurora.jpg)
+![](https://i.ormos.uk/dc/e5/dce5e3fa7b78311e5d3d2fee96693a52112b667ad440d41bad9b3b6bda356e64.jpg)
 
 [The Great Aurora](https://web.archive.org/web/20150817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Great+Aurora) | Art by [Sam Burley](https://web.archive.org/web/20150817000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Sam+Burley%22%5d)
 

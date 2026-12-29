@@ -76,4 +76,4 @@ Watch all the previous episodes on our [Friday Nights](http://www.youtube.com/wa
 
 [![LoadingReadyRun.com](https://i.ormos.uk/0d/4f/0d4f8e0e20689a9d0a25a295170919fd9f3a7a92b5772e3da5a35711d6b5a3fb.png)](http://www.loadingreadyrun.com/) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_Launch_Details_Static.png)](/en/articles/event-coverage/undated/friday-night-magic-6) [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_Launch_BottomButton_Static.png)](https://web.archive.org/web/20130928224515/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros)
+[![](https://i.ormos.uk/82/4f/824f5312efdbb2f3045f8eb8a8a843639dbe9b74b4d1f1c2f1e06b22e47527bd.png)](/en/articles/event-coverage/undated/friday-night-magic-6) [![](https://i.ormos.uk/d2/58/d25868cfcdf49f837f0afec4a125a594793c26567ecc9eb683910d2a2540a7db.png)](https://web.archive.org/web/20130928224515/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros)

@@ -72,7 +72,7 @@ I've enjoyed trying to give players at my Prereleases something extra. We've set
 
 What I haven't tried is the "Go Big" attitude! I reached out to store owners around the globe who have the "Go Big" attitude. Stores like Lavka Orka, White Unicorn, and Magicsur understand "Go Big!" When they discovered *Magic* was going back to Innistrad, they decided just decorating their stores wasn't good enough. They turned their Prereleases into immersive experiences!
 
-![Lavka Orka in Stavropol, Russia](http://media.wizards.com/2016/images/daily/ML20160712_LO.jpg)
+![Lavka Orka in Stavropol, Russia](https://i.ormos.uk/13/37/133708a14a857907a1188d3aeff9c42d09d6393ccbb229ff71cf155abd8fdbeb.png)
 
 *Terror and mystery accompanied the* Shadows over Innistrad *Prerelease at Lavka Orka in Stavropol, Russia.*
 
@@ -90,7 +90,7 @@ Alexander Semkin, owner of Edinorog (White Unicorn) in Moscow, Russia, explained
 
 An investigation with clues?! Perfect flavor for *Shadows over Innistrad*!
 
-![Edinorog in Moscow, Russia](http://media.wizards.com/2016/images/daily/ML20160712_Unicorn.png)
+![Edinorog in Moscow, Russia](https://i.ormos.uk/35/91/3591a15b1ddd8f8d202fe267af150fe48a53de689f61b1d0e7f81d88fd57cd47.png)
 
 *Edinorog (or The White Unicorn) in Moscow, Russia, crafted props and puzzles for its own unique* Shadows over Innistrad *experience.*
 
@@ -120,7 +120,7 @@ While it was no surprise to discover that the players loved the extra attention,
 
 After seeing what these stores have done, I was curious what they would recommend to other TOs. As a TO who runs events from a location outside the store that sponsors me, I only have access to the building an hour before the event. Turning my library into a house of horrors in an hour would be very difficult! Each store answered my question very differently. Lavka Orka recommended keeping the focus on the players. Whatever you do should be just as exciting to the players who are struggling at 0-3 as it is for the players who are 3-0. White Unicorn recommended the quest idea. It involved minimal effort and provided an alternate source of excitement for the players, beyond the tournament games themselves. Magicsur suggested setting goals for your Prerelease event, then keeping the focus on those goals. They described the Prerelease as more than just a *Magic* tournament, but an evening of entertainment.
 
-![Magicsur in Santiago, Chile](http://media.wizards.com/2016/images/daily/ML20160712_Magiscur.jpg)
+![Magicsur in Santiago, Chile](https://i.ormos.uk/24/b1/24b1e079f007e4e46f85c225b3f203dd6d405002baa17a412cd52d7079a2c835.jpg)
 
 *Candlelit madness waited behind the curtains for Prerelease players at Magicsur in Santiago, Chile.*
 

@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/teamlogos/norcal.jpg)
+![](https://i.ormos.uk/29/2d/292d5c12618950aedef347e9f0217e43b77083bbbed6a27f273cf267bb5bb2b6.jpg)
 
 A collection of Regional Pro Tour Qualifier winners and Grand Prix top finishers, NorCal is undaunted by the competition ahead and ready to make the most of their Pro Tour experience.
 

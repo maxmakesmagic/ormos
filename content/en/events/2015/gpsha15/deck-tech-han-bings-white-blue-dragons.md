@@ -63,7 +63,7 @@ MTG Mint Card's Han Bing is the reigning China National Champion and is one of t
 
 Known as a master of control decks amongst the local community, he has shown up with yet another brew of his own and has already secured himself a spot in Day 2! He had an interesting view about the metagame and was happy to share his thoughts with me!
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_DeckTechHanBing.jpg)  
+![](https://i.ormos.uk/ac/60/ac60cc0d0121ab81337c4d8290b543f0d7645ee81dac51ec284abe598dbc9a28.jpg)\
 *Han's made the Top 8 at Grand Prix Shanghai 2014 and hopes to do it again!*
 
 <section class="archive-deck" data-deck id="han_bings_white_blue_dragons">
@@ -143,7 +143,7 @@ Known as a master of control decks amongst the local community, he has shown up 
 </div>
 </section>
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_DeckTechHanBingDeck.jpg)  
+![](https://i.ormos.uk/64/84/6484ea6ed5e339c13f92bab8032315f81762d2ecc3251056299e6b04f12e6790.jpg)\
 *A brew of his own specifically for this metagame!*
 
 Han's Blue White control deck contains similar elements to the Esper Dragons deck. He has a total of five dragons to support [Silumgar's Scorn](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%27s+Scorn), and also the full set of [Dissolve](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve) and a pair of [Ojutai's Command](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ojutai%27s+Command). That makes a total of up to 10 counterspells in his deck, which is considered high in this era.

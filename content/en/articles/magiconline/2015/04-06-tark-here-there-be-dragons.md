@@ -76,11 +76,11 @@ We’re also—and this is very exciting to me as an editor-slash-*Magic*-rules-
 
 So without further ado, here’s one of my favorite triggered abilities in all of *Dragons of Tarkir*:
 
-![](http://media.wizards.com/2015/mtgo/4-6_img_1.png)
+![](https://i.ormos.uk/aa/c8/aac8d8645ab4fe236d7cea54935db028e293edffa0793e0ea41b4948f88173af.png)
 
 And here’s what that looks like in a game:
 
-![](http://media.wizards.com/2015/mtgo/4-6_img_2.png)
+![](https://i.ormos.uk/97/cd/97cd212cfc7a3df228732e8782f2d8b689f708ea0bf98af4a153f8b24feace8f.png)
 
 She’s so hungry!
 
@@ -104,23 +104,23 @@ The solution came from the same tool we use when we’re identifying the spell t
 
 If this were to happen again, here’s what we’d see: My [Incremental Growth](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incremental+Growth) on the stack, targeting three Goblin tokens.
 
-![](http://media.wizards.com/2015/mtgo/4-6_img_3.png)
+![](https://i.ormos.uk/3a/7b/3a7bb7829a2d3e74ee3441d8fb903a1e866bc34beae1486f7923bfa6431798f1.png)
 
 With his [Winterflame](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winterflame) on the stack, I know which creature will be shocked and which will be tapped.
 
-![](http://media.wizards.com/2015/mtgo/4-6_img_4.png)
+![](https://i.ormos.uk/81/e0/81e089a32fda52a56fb8270609f63b711a48f8c2c0b5cf8ab6f76d1d0d5863ab.png)
 
 And if you point the cursor to the [Incremental Growth](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incremental+Growth), even with the [Winterflame](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winterflame) on the stack, you can see what the Growth is doing.
 
-![](http://media.wizards.com/2015/mtgo/4-6_img_5.png)
+![](https://i.ormos.uk/c5/a0/c5a05b137950ba8bd98808313da60e0ee662ecc07b56d469cd8b3b6cf44be155.png)
 
 So now the [Winterflame](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winterflame) has resolved…
 
-![](http://media.wizards.com/2015/mtgo/4-6_img_6.png)
+![](https://i.ormos.uk/04/fa/04fa3b5db707b72635176bd7aeb456e483a13365e208d01df5ae7879c6333ad7.png)
 
 And now the [Incremental Growth](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incremental+Growth) finally resolves. Much less exciting for my Goblins, but maybe this way Ryan can beat me.
 
-![](http://media.wizards.com/2015/mtgo/4-6_img_7.png)
+![](https://i.ormos.uk/9c/2d/9c2db741f0a8196c70b3780a0c3699b0cf644aa14baae6f46b276d03e1646f10.png)
 
 Ultimately, the goal of any good interface is to help you, the user, understand what’s going on. With these enhanced targeting comments, we’re making a pretty big leap forward in clarity.
 
@@ -140,7 +140,7 @@ The first change we made was simple: replace the button. Simply by changing the 
 
 The second change was to add more text to be helpful. The new button is labeled “Sacrifice,” and we’ve also added reminder text that’s explicit in what happens as soon as you press the button. Once you’re playing, this is what you’ll see:
 
-![](http://media.wizards.com/2015/mtgo/4-6_img_8.png)
+![](https://i.ormos.uk/93/d8/93d8c7d179a4ae051324ae45db62acd2f821f9a44cb3b053a57bdc1dda1561c6.png)
 
 I did say there was a third thing, and here it is: if you could choose more creatures than you’ve chosen, but you click Sacrifice, the game asks you for a confirmation click. *Magic Online* is typically a complex enough game that confirmation clicks are usually more of an inconvenience than helpful. There are so many decisions to make during a game of *Magic*, digitally or in person, that asking you to verify each action is just impractical.
 
@@ -148,7 +148,7 @@ What we learned from [Archfiend of Depravity](https://web.archive.org/web/201504
 
 And while I’m talking about confirmation, let’s show you the confirmation step. After all, if you really want to sacrifice all your creatures, you still can.
 
-![](http://media.wizards.com/2015/mtgo/4-6_img_9.png)
+![](https://i.ormos.uk/94/e1/94e16ff9b925537847cb000ab4ae983acf56f6de5f8c414f1651749b7bdca2d2.png)
 
 * * *
 

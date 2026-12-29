@@ -70,19 +70,19 @@ render_recovery: []
 
 It takes a lot to keep me from checking my social media feeds, but [#Make*Magic*History](https://twitter.com/hashtag/MakeMagicHistory?src=hash#_blank) might keep me from checking Twitter too many times this weekend. I already feel like I'm the only person not in Chiba, Utrecht, or Las Vegas. Clicking on images of great friends eating food, visiting golden castles, and already sitting down for *Modern Masters* side events has me feeling a little blue about missing out on the biggest weekend in the history of competitive *Magic*. As the Pro Tour Historian it seems like something I would want to be there for. And believe me I do…if it were on just about any other weekend of the year.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20150529_image1.jpg)
+![](https://i.ormos.uk/b8/0e/b80e71f354384b10f620bca3faf8f5fc1290ea2dca9358eddb190ffbb78f77ca.jpg)
 
 While I am sad to miss the weekend, I'm doing so only because it would make me much more sad to miss out on standing next to my best friend, Tony, at his wedding this Saturday. If I went to Las Vegas who would ham-handedly pretend to lose the wedding rings during the ceremony?
 
 I have known Tony since we were both kids who wandered into a long-forgotten comic book store on Coney Island in Brooklyn (only a couple of blocks away from where Kings Games now resides). We bonded as high score adversaries on the parade of arcade games that rotated through the store—Galaga, Ms. Pac-Man, Joust, Robotron, and (of course) Spy Hunter. It was to the [digital version of the Peter Gunn theme](https://www.youtube.com/watch?v=qqw6yRlWc2c) that our rivalry turned to a fast friendship.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20150529_image3.jpg)
+![](https://i.ormos.uk/88/f3/88f3d6f286175cee746befd720846435fbd5bbd6df3647ad2d05b2cea1852691.jpg)
 
 Over the years that followed, Tony and I would: start a comic book publishing company, fight over girls, and play just about every type of game we could get our hands on. Eventually that would include *Magic: The Gathering*. After being violently shaken by someone looking to find something called "*Magic*," Tony and I went to the Compleat Strategist and purchased a couple of Unlimited Starter Decks to give the game a try.
 
 We agreed that we would not buy more cards (a deal that I ultimately failed to keep) and just play with those two Starter Decks until one of us rendered the other player's deck unplayable. Cards would change hands through the long-abandoned notion of ante and to keep track of who had won the most cards we would…
 
-![](http://media.wizards.com/2015/images/daily/TWTW20150529_image2.jpg)
+![](https://i.ormos.uk/99/6d/996d9546207c2be9c8b9accc61fbbff4b677edda93108bb78e965b6f3462d893.jpg)
 
 * * *
 
@@ -126,31 +126,31 @@ Here are the top five players and their point totals heading into this huge *Mag
 
 **1) Alexander Hayne (31**)
 
-![](http://media.wizards.com/2015/images/daily/Player_AlexanderHayne.jpg)
+![](https://i.ormos.uk/7b/1a/7b1af9e3b45736664bfe49b8a17b52bd6554a8ffff3337895a6d31c979cbdccc.jpg)
 
 * * *
 
 **2) Teruya Kakumae (30)**
 
-![](http://media.wizards.com/2015/images/daily/Player_Kakumae.jpg)
+![](https://i.ormos.uk/bb/d3/bbd3f506d9d69c4ac1eaf3fbdcc2ec654c5c363cec3b18b225413653626bbd0f.jpg)
 
 * * *
 
 **3) Pascal Maynard (26)**
 
-![](http://media.wizards.com/2015/images/daily/Player_Maynard_2.jpg)
+![](https://i.ormos.uk/72/f0/72f0f11fdb2faaec5815b9ea2f6b8a7d818c4c435483d1d53ac4ce3cc24205f7.jpg)
 
 * * *
 
 **4) Craig Wescoe (25)**
 
-![](http://media.wizards.com/2015/images/daily/Player_Wescoe_2.jpg)
+![](https://i.ormos.uk/dc/18/dc18b43ccfc9a26644d1f28ecbb7456b002cd9081e05f0bb66717fe802d70fdd.jpg)
 
 * * *
 
 **5) Christian Calcano (25)**
 
-![](http://media.wizards.com/2015/images/daily/Player_Calcano.jpg)
+![](https://i.ormos.uk/b3/d3/b3d37d2f13c00538376505b419291df3301ff28fe28c0a3b60b376b8955ce294.jpg)
 
 None of these five are currently qualified for a berth otherwise, so this weekend is a tremendous opportunity to close some ground…or in the case of Hayne, pad the lead. Sitting in sixth is Eric Froehlich, who by virtue of his Pro Tour finishes is a virtual lock for one of the at-large berths even if he doesn't retain the current lead in the Player of the Year race. Tied with Eric at 24 points in Martin Juza, who will likely be alone at Grand Prix Utrecht from the players in the scrum for the Grand Prix Player of the Year title. It is reasonable to assume Kakumae will be alone at Grand Prix Chiba. That places five of the top seven players scuffling across the two events that will add up to Grand Prix Vegas.
 

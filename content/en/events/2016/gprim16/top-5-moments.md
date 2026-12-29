@@ -56,7 +56,7 @@ There were plenty of great moments, decks, players, cards, and stories over the 
 
 **5\. The Rise of Blue-Red Fevered Burn**
 
-![](http://media.wizards.com/2016/events/gprim16/gprim_moments_buky.jpg)
+![](https://i.ormos.uk/db/b4/dbb4219d662442c51aad875a39641e8654f86de64f2023b9263a0886328fc508.jpg)
 
 Last weekend at Pro Tour *Eldritch Moon* in Sydney, Pedro "\_megafone\_" Carvalho unveiled his creation and took it to a 9-1 record in Standard. Exploiting cards like [Thermo-Alchemist](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thermo-Alchemist) and [Fevered Visions](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fevered+Visions), it was a great foil to the many [Emrakul, the Promised End](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End) decks. While only a single player played it at the Pro Tour, it was the clear breakout deck at Grand Prix Rimini, at 14.9% of the [Day Two metagame](/en/events/2016/gprim16/day-2-metagame-breakdown).
 
@@ -66,7 +66,7 @@ As far as numbers are concerned—yes, I did the math—Blue-Red Fevered Burn ha
 
 **4\. The Dominance of Bant Company**
 
-![](http://media.wizards.com/2016/events/gprim16/gprim_moments_undefeated.jpg)
+![](https://i.ormos.uk/4a/46/4a463f224ede0b075d90a57d7d7548c682ce7e8d9a6263676f00485ad935d717.jpg)
 
 Bant Company made up 31.8% of the Day Two metagame and put [six players in the Top 8](https://web.archive.org/web/20220626001258/https://magic.wizards.com/en/events/coverage/gprim16/top-8-decklists-2016-08-14). One of them was three-time Grand Prix Top 8 competitor Jaroslav Boucek, who had been playing at Table 1 as the [sole undefeated player](https://web.archive.org/web/20221002080515/https://magic.wizards.com/en/events/coverage/gprim16/crossing-the-finish-line-day-1-undefeated-2016-08-13) for most of the day. But no matter who was holding the cards, [Reflector Mage](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage) and [Sylvan Advocate](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate) were all over the top tables.
 
@@ -88,7 +88,7 @@ Other brilliant card choices came from visionaries who foresaw the rise of Blue-
 
 **2\. The Stunning Performance by the World Championship Competitors**
 
-![](http://media.wizards.com/2016/events/gprim16/gprim_moments_yasooka.jpg)
+![](https://i.ormos.uk/18/a9/18a92ee72dfed3950b878c989b9c8297c776e1fe77e2bb662576d34ca7d5e5ab.jpg)
 
 Among the field of 881 competitors, there were three players who were also on the invitation list for the [2016 World Championship](https://web.archive.org/web/20160814000000/http://magic.wizards.com/en/protour/2016WC/event-information): (3) Lukas Blohon, (11) Shota Yasooka, and (12) Andrea Mengucci. Blohon was on Blue-Red Fevered Burn as already mentioned, Yasooka picked Bant Company because he was tired after spending several days sightseeing in nearby Venice, and Mengucci registered Bant Company because that's what he always does.
 
@@ -98,7 +98,7 @@ All in all, the excellence showcased by this trio should bode well for the World
 
 **1\. The Mastery Shown by Arne Huschenbeth**
 
-![](http://media.wizards.com/2016/events/gprim16/gprim_moments_huschenbeth.jpg)
+![](https://i.ormos.uk/64/6c/646c5d84ad14bef5fb3664de2c0d913b2fd8364e4400248dcd56b472abe53e60.jpg)
 
 In the end, only one player could claim the winner's trophy, and here in Rimini that was Arne Huschenbeth, a 19-year-old *Magic* grinder from Hamburg, Germany. Having finished in the Top 8 of Grand Prix Paris earlier this year, the rising star was quickly making a name for himself.
 

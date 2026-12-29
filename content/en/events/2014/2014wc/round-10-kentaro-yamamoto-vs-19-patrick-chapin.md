@@ -58,7 +58,7 @@ The overnight buzz was rightly on Patrick Chapin. Fans were lighting up social m
 
 Kentaro Yamamoto's 5-2 start was good enough to tie him for second place, and he's built on it with a 2-0 record in the draft rounds. Retribution would be doubly sweet as it would give him the clean sweep. He's playing a blue-green deck with a light red splash that looks to make the most of [Alpine Grizzly](https://web.archive.org/web/20141203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpine+Grizzly)s with a lot of tempo plays.
 
-![](http://media.wizards.com/2014/events/2014WC/r10_chapin_yamamoto.jpg)
+![](https://i.ormos.uk/5f/99/5f996e4405d3f36d2a6923317a60f00106fa03b418bafe965d800c45867c6320.jpg)
 
 *While Hall of Famer Patrick Chapin hopes to preserve near sterling record, Kentaro Yamamoto continues his race to the top.* 
 
@@ -72,7 +72,7 @@ Going first in the second game meant Chapin could get in under Yamamoto's aggres
 
 Chapin summoned [Mantis Rider](https://web.archive.org/web/20141203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) and attacked for 3, two mana open. Still Yamamoto was not deterred. He swung in with [Scaldkin](https://web.archive.org/web/20141203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scaldkin). Chapin let it by. Yamamoto passed the turn. The warning signs for Boon couldn't be brighter, and Chapin heeded them. He summoned [Bloodfire Mentor](https://web.archive.org/web/20141203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodfire+Mentor) and activated his Patrol, passing the turn without attacking. Yamamoto dutifully played the Boon on his [Scaldkin](https://web.archive.org/web/20141203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scaldkin), knowing they weren't fooling each other.
 
-![](http://media.wizards.com/2014/events/2014WC/r10_chapin.jpg)
+![](https://i.ormos.uk/ef/a5/efa5f89a34d24e437564637ed45cc0f932d6bfa7a09db4e78e55b90b6b353de2.jpg)
 
 *Chapin awaits his opponent's next big play.* 
 
@@ -80,7 +80,7 @@ The big [Scaldkin](https://web.archive.org/web/20141203000000/https://gatherer.w
 
 Yamamoto tried to find a way through the ground snarl but nothing seemed worth trying. He just hit for 4 in the air, summoned a morph, and put [Singing Bell Strike](https://web.archive.org/web/20141203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Singing+Bell+Strike) on the [Mantis Rider](https://web.archive.org/web/20141203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider). Hardly the ideal use of the card in the abstract, but with the race so close, depriving Chapin of six mana could be all the edge he needed. Chapin paid the untap tax and hit for three. They were tied at 7 life apiece. Yamamoto made it another 4 in the air, played a second Strike on the Rider, and summoned [Highland Game](https://web.archive.org/web/20141203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Highland+Game).
 
-![](http://media.wizards.com/2014/events/2014WC/r10_yamamoto.jpg)
+![](https://i.ormos.uk/2a/32/2a32f2389d0e48a03075d81c4b75ae883cc32b6335c1299b40b8384797acecc6.jpg)
 
 *Yamamoto sees the point where racing is required.* 
 

@@ -96,7 +96,7 @@ To learn more visit [CascadeGames.com](http://cascadegames.com/events/941).
 There will be an exclusive box set for sale at the Hasbro Toy Shop booth (#3329) available for $65 (tax included). After the event a limited number will be put up for sale on the Hasbro Toy Shop website for $59.99 plus tax.
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
 
  
 

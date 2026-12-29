@@ -204,7 +204,7 @@ render_recovery:
 ---
 Hello and welcome back to Perilous Research, DailyMTG.com's exclusive **Magic Online** column. The last eight or nine months have been [a hectic time for Standard](https://web.archive.org/web/20130703185029/http://www.wizards.com/magic/magazine/features.aspx?tag=standard%20deck%20compendium). The format seems to change every few weeks. It can be difficult at times to pinpoint the moment of a format shift. Luckily, I've been watching **Magic Online** event results like a hawk and I'm here to give you the scoop. 
 
-![](http://media.wizards.com/images/magic/daily/pr/pr250_steepleroc.jpg) 
+![](https://i.ormos.uk/c5/9e/c59ef815acac7ba9f552b8c2affd568bb09c9355f3100c4841138280ba6582b0.jpg)
 
   
 
@@ -770,13 +770,13 @@ Bant control decks have a new look. The deck can put a lot of pressure on its op
 
 Knowledge is Power!
 
-![](http://media.wizards.com/images/magic/daily/footers/MMA/MMA_Footer_Top_01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/MMA/MMA_Footer_Left_Button_02_Static.jpg)](https://web.archive.org/web/20140218012721/http://www.wizards.com/Magic/tcg/productarticle.aspx?x=mtg/tcg/modernmasters/productinfo) [![](http://media.wizards.com/images/magic/daily/footers/MMA/MMA_Footer_Right_Button_03_Static.jpg)](https://web.archive.org/web/20140218021313/http://www.wizards.com/Magic/tcg/article.aspx?x=mtg/tcg/modernmasters/cig)  
+![](https://i.ormos.uk/07/13/07132f8d9ea691fde05e8fa3086df1a0249f6d72ccc05bbed41a6ea557e9117b.jpg) [![](https://i.ormos.uk/0a/4e/0a4e62213e24c5563cfb36f845cf4d5b0738c7460b18312ca92cc8de66b2fdd7.jpg)](https://web.archive.org/web/20140218012721/http://www.wizards.com/Magic/tcg/productarticle.aspx?x=mtg/tcg/modernmasters/productinfo) [![](https://i.ormos.uk/ec/cd/eccdde9a97eacb1c17f844e2505b51517d54e05ce8525c96accc375059021fb1.jpg)](https://web.archive.org/web/20140218021313/http://www.wizards.com/Magic/tcg/article.aspx?x=mtg/tcg/modernmasters/cig)
   
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/dimir_02.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/62/c9/62c9af2ba581b4594537f09aff8562993e9cbef1017b282e20d1f630e7ee2399.jpg)
 
  
 

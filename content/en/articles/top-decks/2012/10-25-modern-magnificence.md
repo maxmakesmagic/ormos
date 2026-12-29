@@ -235,7 +235,7 @@ Seattle, Washington, near the home of **Magic: The Gathering**, was the site of 
 
 Here is how Pro Tour *Return to Ravnica*'s Top 8 shook out: 
 
-![](http://media.wizards.com/images/magic/daily/td/td218_top_8_chart.jpg)  
+![](https://i.ormos.uk/a0/73/a0739fb7cb859ce49d9b1d4d45faec550b98df76e58af21751cfb03b40e4daf2.jpg)
 
 ### Second Breakfast
 
@@ -875,7 +875,7 @@ Here's a slow one:
 *   Turn 2: Breeding Pool, Blighted Agent.
 *   Turn 3: Forest; Pendelhaven up the Blighted Agent to 2/3, Groundswell for +4/+4, and Vines of the Vastwood for another +4/+4. Just for good measure, attack with the Noble Hierarch bonus!
 
-![](http://media.wizards.com/images/magic/daily/td/td218_poison_counter.jpg)  
+![](https://i.ormos.uk/f6/4c/f64c991fa05385b6ec973d8eabb55a664a2cb848bf993b246eca9682b5cda5dd.jpg)
 
 ### WU Control
 
@@ -971,8 +971,8 @@ Pro Tour *Return to Ravnica* showcased multiple strategies, new and old, beatdow
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_GameDay_Top_FIX.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_GameDay_LeftOfButton01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_GameDay_Button01_Static.jpg)](/en/events/2010/gameday/magic-the-gathering-game-day) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_GameDay_RightOfButton01.jpg) 
+![](https://i.ormos.uk/fb/aa/fbaa0fb17202f1ba715deb01bf780c71647ef8daec3d55ff0e5918a895df62f7.jpg) ![](https://i.ormos.uk/6a/67/6a6775ce0e02718fc825fc9affdd2f296e369c2961d5967b5648c70f50736986.jpg) [![](https://i.ormos.uk/85/66/85666f457e51da5b73b9c8836a0f96f8fa16b0658495e0b4497c9852619674e1.jpg)](/en/events/2010/gameday/magic-the-gathering-game-day) ![](https://i.ormos.uk/89/0c/890c6a6069f5e35905ec71694c50997e46626345175b7bc3cc5ccfa698de21a2.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_GameDay_Middle.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_GameDay_LeftOfButton02.jpg)
+![](https://i.ormos.uk/98/8e/988ef70bfaa576e28cf9ed86ab1dff7200c74131e5851d96a49e1255b5031658.jpg) ![](https://i.ormos.uk/f5/e1/f5e16eacf34d2b26fdc962c298e2912147cea8aa9f99082164a02692170f4ea7.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_GameDay_Button02_Static.jpg)](/en/events/2010/gameday/magic-the-gathering-game-day)
+[![](https://i.ormos.uk/f9/94/f9946e65fddf1b3b1fb89cd972a8ff6505772486bb9732b74717597d5c9971b5.jpg)](/en/events/2010/gameday/magic-the-gathering-game-day)

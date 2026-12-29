@@ -108,7 +108,7 @@ So, why all the indestructible setup? Well, my mysterious yet perfectly timed se
 
 I've been doing a series covering individual mechanics. (You can check out my past ones, "[The Invention of Flying](/en/articles/feature/2017/02-04-the-invention-of-flying)," "[Striking First](/en/articles/feature/2017/03-23-striking-first)," and "[The Touch of Death](/en/articles/feature/2017/07-20-the-touch-of-death)" to see more.) After my last one on deathtouch, I received a specific request from reader Michael Pulley:
 
-![](https://media.wizards.com/2017/images/daily/YvzIxAvsYk.jpg)
+![](https://i.ormos.uk/e0/76/e076f83a576465b8e10c35b1012f0723f2ee76142e7b6ea58d433418ea0b15e2.jpg)
 
 So here we are! (And as a reminder, if you ever have any topic suggestions, either mechanics or otherwise, please feel free to send them my way!)
 

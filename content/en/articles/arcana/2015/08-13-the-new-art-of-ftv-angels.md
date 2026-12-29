@@ -69,7 +69,7 @@ First up, a classic given a face-lift. We think. We can't actually see its face.
 
 **Exalted Angel**
 
-![](http://media.wizards.com/2015/images/daily/cardart_V15_Exalted-Angel.jpg)
+![](https://i.ormos.uk/cc/8e/cc8e522552fd6d7b6f8b9186d6e2ec3b5bf36e64ab7a350384ca2f5df26ddba8.jpg)
 
 Exalted Angel | Art by [Tyler Jacobson](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5b%22Tyler%20Jacobson%22%5d)
 
@@ -83,7 +83,7 @@ Next up is a favorite reanimation target that also hearkens back to Zendikar, th
 
 **Iona, Shield of Emeria**
 
-![](http://media.wizards.com/2015/images/daily/cardart_V15_Iona-Shield-of-Emeria.jpg)
+![](https://i.ormos.uk/f6/3f/f63f06edc211f61b47ba1c1cc969cc0b32c1e98dac17054da7f27c9e806ba6a7.jpg)
 
 Iona, Shield of Emeria | Art by [Jason Chan](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5b%22Jason%20Chan%22%5d)
 
@@ -97,7 +97,7 @@ Many players have pointed to the next angel as having their favorite art in the 
 
 **Iridescent Angel**
 
-![](http://media.wizards.com/2015/images/daily/KObGBU7y9X.jpg)
+![](https://i.ormos.uk/4d/f4/4df43d3a116a34ac05d14d7b8425ed06c71d245f10fe8650e7b1498b9c1d7072.jpg)
 
 Iridescent Angel | Art by [Ryan Alexander Lee](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5b%22Ryan%20Alexander%20Lee%22%5d)
 
@@ -111,7 +111,7 @@ Last, but certainly not least, are the two Akromas—of Wrath and of Fury—read
 
 **Akroma, Angel of Wrath** and **Akroma, Angel of Fury**
 
-![](http://media.wizards.com/2015/images/daily/cardart_V15_Akroma-Angel-of-Wrath.jpg)
+![](https://i.ormos.uk/5e/9e/5e9e31bcb068145d61e644197a171eed619fa3b85655dca328196727284b109b.jpg)
 
 Akroma, Angel of Wrath | Art by [Terese Nielsen](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5b%22Terese%20Nielsen%22%5d)
 
@@ -122,7 +122,7 @@ Color: White creature
  Mood: An awe-inspiring leader of armies  
  Notes: In the story, Akroma rallied armies to follow her. She is meant to inspire and empower her followers. She is a stern leader and is driven to protect people, sometimes even from themselves.
 
-![](http://media.wizards.com/2015/images/daily/cardart_V15_Akroma-Angel-of-Fury.jpg)
+![](https://i.ormos.uk/22/00/2200bdbf9fef02ac6be6641b3e38e0a98c0b2511ee43776fb98c43ecdd0000e3.jpg)
 
 Akroma, Angel of Fury | Art by [Terese Nielsen](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5b%22Terese%20Nielsen%22%5d)
 

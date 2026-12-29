@@ -82,7 +82,7 @@ The man sighed as he nodded. "Follow me, then."
 
 * * *
 
-![Anowon, the Ruin Thief](https://media.wizards.com/2020/images/daily/7wEJsMcZjC.jpg)
+![Anowon, the Ruin Thief](https://i.ormos.uk/d6/62/d662ceade54fdfac1410f7cababb42e9151cac4f2f37981415adc48e2a162b8f.png)
 
 Anowon, the Ruin Thief | Art by: [Magali Villeneuve](https://web.archive.org/web/20200925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Magali%20Villeneuve%22%5D)
 
@@ -206,7 +206,7 @@ He nodded and continued.
 
 The sight that lay ahead had already entranced the selfish part of Anowon. Semicircular stone, still bearing the jagged red obsidian and pale striations of the earth it had fallen into, was now hovering before them, rich with stories older than the day Zendikar rumbled and broke to defend itself.
 
-![Anowon, the Ruin Thief](https://media.wizards.com/2020/images/daily/WCuhso1eyk.jpg)
+![Anowon, the Ruin Thief](https://i.ormos.uk/e5/7e/e57e6d51742549aeb20dfbdf31ef19a920045305280c65e03e8d8e969554854b.jpg)
 
 Skyclave Colonnade | Art by: [Johannes Voss](https://web.archive.org/web/20200925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Johannes%20Voss%22%5D)
 
@@ -348,7 +348,7 @@ He sighed as he nodded, adjusting the hooks on his clothes, making a mental note
 
 "We draw it in."
 
-![Grakmaw, Skyclave Ravager](https://media.wizards.com/2020/images/daily/Hix9VL3zPL.jpg)
+![Grakmaw, Skyclave Ravager](https://i.ormos.uk/fa/c8/fac8373f4c4fd1ac16a749634599a9f3170871fff66a09a2e3a540b5f0459501.jpg)
 
 Grakmaw, Skyclave Ravager | Art by: [Filip Burburan](https://web.archive.org/web/20200925000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Filip%20Burburan%22%5D)
 

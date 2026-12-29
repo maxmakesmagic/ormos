@@ -144,13 +144,13 @@ Alright, so you have a Prerelease pack in your hands! What can you expect from i
 
 Well, the box will look like this:
 
-![KHM Prerelease Pack](https://media.wizards.com/2020/images/daily/en_aQnbwBQtDG.png)
+![KHM Prerelease Pack](https://i.ormos.uk/9e/f9/9ef94da27343b91ee21ec8eab3db0ce4ac092fe20419c84bdd82bcab845505a9.png)
 
 And inside, you'll find six *Kaldheim* boosters . . . plus, a random stamped rare or mythic rare card as your Prerelease foil! This could be any rare or mythic rare in the set.
 
 Then, you'll get a few other goodies: an awesome spindown life counter, an insert . . . in fact, let's just crack it open and take a look!
 
-![KHM What's Inside](https://media.wizards.com/2020/images/daily/en_82syd2DsudiU.png)
+![KHM What's Inside](https://i.ormos.uk/d2/0d/d20d35ca04709069925e58af8dc88f1c1a154979aa02711cd728d46e900e5081.png)
 
 There's plenty in here to keep you warm (metaphorically speaking) on your *Kaldheim* adventure.
 
@@ -190,7 +190,7 @@ A good "mana curve" of creatures is crucial to a successful Sealed deck. You don
 *   5 mana 1–3
 *   6+ mana: 0–2
 
-![Mana curve](https://media.wizards.com/2017/images/daily/BB20170525_New-curve.png)
+![Mana curve](https://i.ormos.uk/42/6d/426d9986c000ac3415657002bbf89e06a3ab4963545d9f7417e1dc219c756cea.png)
 
 That's far from hard and fast, but it's a good place to start. Cull your creatures down to these numbers by choosing your favorites.
 

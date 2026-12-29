@@ -61,14 +61,14 @@ render_recovery:
 ---
 No. 3 Lee Shi Tian is the highest ranked player in the room today, but that is not the only reason we are checking in with our friend. This weekend is all about celebrating *Modern Masters 2015*, and I thought it would be a good idea to actually speak to a "Modern Master".
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba_Sat_Lee_Shi_Tian.jpg)  
+![](https://i.ormos.uk/48/08/48085ba315176a21b487130da61c779c3ec1741a3ba9542a4209d52bf70fef6e.jpg)\
 *Lee Shi Tian's reputation for being the "Modern Master" is not to be taken lightly.* 
 
 He is the only player in the world and in the entire history of the game to have made the Top 8 at three Modern Pro Tours (in addition to a Standard Pro Tour). To make his achievement seem even more monumental, he did in in three consecutive Modern Pro Tours and also, throw in the fact that there has only been four Modern Pro Tours to date.
 
 "Modern is possibly my favorite format and this weekend is especially important to me. The release of *Modern Masters 2015* simply means that more people are going to either start playing Modern or play even more Modern than ever before."
 
-![](http://media.wizards.com/2015/events/gpchi15/gpChiba15_GPChibaOpening.jpg)  
+![](https://i.ormos.uk/30/1f/301f77a241c6244b20e5c0ac1133ca3a92bb1c941c62adcaebd14b035c6296d4.jpg)\
 *Grand Prix Chiba 2015, the largest Grand Prix in Japan!* 
 
 As a matter of fact, over 4000 players are converged in Chiba today to celebrate this legendary weekend. This tournament marks the biggest tournament in the history of Japan. Players are rejoicing in the fact that they're ripping open a bunch of Modern staples to complete their decks.

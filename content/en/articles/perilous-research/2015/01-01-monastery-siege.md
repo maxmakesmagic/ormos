@@ -73,7 +73,7 @@ When playing Limited, the quality of the cards we draw in any particular game wi
 
 I didn't start drafting regularly until *Odyssey*. Back then, I tried to talk with the better players at my store. I asked tons of questions. I wanted to know what the best common in the set was. Nearly every one of the winning players agreed that [Cephalid Looter](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Looter) was easily the best. With [Cephalid Looter](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Looter) on the third turn, we'd find ourselves drawing a much higher mean level of quality with the cards that come off the top of our deck. Of course, flashback and threshold made looting even better. Since then, I've always valued looters very high. 
 
-![](http://media.wizards.com/2014/images/daily/en_cephalidlooter_cardart.jpg)
+![](https://i.ormos.uk/db/de/dbde97822a288f846f2674f1990404f47dec35a80b35d3000e35e1621ac70a51.jpg)
 
 [Cephalid Looter](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Looter) | Art by [Keith Garletts](https://web.archive.org/web/20150101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Keith%20Garletts%22]) 
 

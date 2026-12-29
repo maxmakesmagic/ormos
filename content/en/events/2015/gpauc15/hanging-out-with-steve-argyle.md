@@ -54,7 +54,7 @@ render_recovery: []
 ---
 The Top Deck Events Playmat for GP Auckland was designed by Steve Argyle, long time Magic art professional, and we were lucky enough to have is attendance in the Land of the Long White Cloud.
 
-![](http://media.wizards.com/2015/events/gpauc15/Steve-Argyle-Playmat.jpg)  
+![](https://i.ormos.uk/37/16/3716f39aa7b3887158c758b049644838596db3aa3bf6522d2be79a5ba67b4ff4.jpg)\
 *Steve Argyle*
 
 I had a chance to sit down with Steve to talk about his process for developing artwork for three of his iconic one-drops, Deathrite Shaman, [Monastery Swiftspear](https://web.archive.org/web/20150313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) and Glistener Elf.

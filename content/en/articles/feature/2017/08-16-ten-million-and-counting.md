@@ -75,20 +75,20 @@ Check out the photos below from the event, which was attended by Gavin Verhey an
 
 *Photos by Rob Johnson*
 
-*![](http://media.wizards.com/2017/images/daily/NEWS20170816_01.jpg)*
+*![](https://i.ormos.uk/f4/4b/f44b6037200ecfd4c3e37c698d05fd96a3c0c278ed2f849b19600c84e7d16c82.jpg)*
 
-*![](http://media.wizards.com/2017/images/daily/NEWS20170816_02.jpg)*
+*![](https://i.ormos.uk/b6/b6/b6b668b17ce7085b9670afb705e98f84b87ee0ea1c74dc3abe463ae9a27cd32b.jpg)*
 
-*![](http://media.wizards.com/2017/images/daily/NEWS20170816_03.jpg)*
+*![](https://i.ormos.uk/c9/03/c903254dc5cb16620a1fd631fabeacc787652b253dd58ad11cb51681364d37ad.jpg)*
 
-*![](http://media.wizards.com/2017/images/daily/NEWS20170816_04.jpg)*
+*![](https://i.ormos.uk/5f/c9/5fc92c7f6a0bcd5712496aceb98e0dd2d2e4c92b2704209fa26fac3cac0eb44a.jpg)*
 
-*![](http://media.wizards.com/2017/images/daily/NEWS20170816_05.jpg)*
+*![](https://i.ormos.uk/44/f2/44f2cf67d6c4eeb36b4d6e328ae6b3bd89de17e34015a20f9126848f3164e23d.jpg)*
 
-*![](http://media.wizards.com/2017/images/daily/NEWS20170816_06.jpg)*
+*![](https://i.ormos.uk/2c/bf/2cbf35b172077917e3487845b48b51b602deaabe4fafd41714f420f5d5181b47.jpg)*
 
-*![](http://media.wizards.com/2017/images/daily/NEWS20170816_07.jpg)*
+*![](https://i.ormos.uk/c0/d4/c0d45bae76992c7159f39bec3bdc364d702488ee38df845dc1f6d976fc929818.jpg)*
 
-*![](http://media.wizards.com/2017/images/daily/NEWS20170816_08.jpg)*
+*![](https://i.ormos.uk/96/53/9653e75947a3a7e7be5ea3c9faeaa1fda54432dfa25a129960ebd240964431b7.jpg)*
 
-*![](http://media.wizards.com/2017/images/daily/NEWS20170816_09.jpg)*
+*![](https://i.ormos.uk/89/96/8996868b1c10ae28c6bcca1e3ef0f0be524bce63da7ac82b7d76a754e883fe72.jpg)*

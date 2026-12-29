@@ -88,13 +88,13 @@ render_recovery:
 ---
 Building a Commander deck can be a daunting task, particularly for those of us who, well, to put it bluntly, suck at deck building.
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk22_302_ireallycantbuildcardhouses.jpg)
+![](https://i.ormos.uk/f8/c9/f8c9104392143e5458f64d253e267244ebc46c695595578f4ed0243138fd191d.jpg)
 
 *Not this kind of building with **Magic** cards*
 
 Commander demands you find about sixty different cards that work well together (and lands too!) and fit in your theme. This can be a serious uphill climb for players with more limited knowledge of**Magic**'s card pool, but it can also be a daunting task for players who know so many cards they get paralyzed when trying to build a deck from the thousands of **Magic** cards in existence. To help out both types of players, I'm going to suggest an alternative deck-building method that neatly attacks both problems:
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk22_302_internet.jpg)
+![](https://i.ormos.uk/70/34/7034558e8134dfe03538a4d293ddd657f15c62a01770c70ddcdba1fdddb862c8.jpg)
 
 I had grown tired of the Commander decks I had built and decided it was time to try something new. I even knew who I wanted for my Commander. I love me some counters and was lucky enough to be able to write [the preview](/en/articles/seriousfun/2013/04-09-double-your-pleasure-or-alex-id-like-to-buy-a-vorel) for [Vorel of the Hull Clade](https://web.archive.org/web/20140603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vorel+of+the+Hull+Clade), so I knew I had my guy. My problem was where to go from there. Grabbing random cards that made counters would be easy, but it wasn't going to make a deck. I knew I wasn't going to put in the [kind of effort Jud did for his dinosaur-themed Commander deck](/en/articles/seriousfun/2014/05-27-dinosaurs). The idea of searching through thousands of card images was simply too much to bear. I wanted some way to get me started, without feeling like I was entering a process that would demand days of work before I had a deck.
 
@@ -261,7 +261,7 @@ Erik Lauer is an R&D developer at Wizards of the Coast who is known to love valu
 
 While this sounds good, in my playgroup, the term has taken on a negative meaning. In multiplayer games, the Erik Lauer Experience translates into one player doing a bunch of irrelevant stuff that takes up game time to get a negligible benefit. Three or more other players start to look at this and decide that the game will run far more smoothly without the player doing the Erik Lauer Experience. So you get attacked. The negligible benefit becomes a substantial negative.
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk22_302_balance.jpg)
+![](https://i.ormos.uk/73/d9/73d9a3940a16d3b4b70e8207963b2aafb08297630e31a1a6e4584f7f921e04f8.jpg)
 
 [Balance of Power](https://web.archive.org/web/20140603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=+Balance+of+Power) | Art by [Adam Rex](https://web.archive.org/web/20140603000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22adam%20rex%22%5D)
 

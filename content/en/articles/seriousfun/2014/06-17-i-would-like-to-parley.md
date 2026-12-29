@@ -71,7 +71,7 @@ render_recovery:
 ---
 I hope all of you are enjoying your time with *Conspiracy*. I know my group is very excited about *Conspiracy*. How excited? This excited:
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk304_conspiracy.jpg)
+![](https://i.ormos.uk/82/4c/824cddc4ae1d29a56483c295e4b3b7ce1584f6fed33b4a8609192182de18cf77.jpg)
 
 As I write this, we haven't had the chance to crack into those boxes, but by the time you read this, I will be bloated and sated with many drafts of *Conspiracy*!
 
@@ -79,7 +79,7 @@ I wanted to spend this week talking about parley. This ability in *Conspiracy* i
 
 We'll start by breaking parley down into its most basic parts, then try to understand the card advantage aspect of parley. Finally, we'll look at the cards themselves and try to determine their value in our multiplayer games.
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk304_cardart_selvala.jpg)
+![](https://i.ormos.uk/40/9f/409f48d306ff2fa90e4e4b0260c11d0f4fb67fcd48043b43ab3748c979882a24.jpg)
 
 [Selvala, Explorer Returned](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selvala%2C+Explorer+Returned) | Art by [Tyler Jacobson](https://web.archive.org/web/20140617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Tyler+Jacobson%22])
 

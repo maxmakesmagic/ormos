@@ -78,7 +78,7 @@ render_recovery:
 ---
 [Last week](/en/articles/makingmagic/2020/03-09-nuts-bolts-12-part-1-limited-mechanics), I started talking about how your mechanics and their needs in Limited will shape your set. Please read it if you haven't yet before reading today's column. Today, I'm going to be talking about the other half of the puzzle—your themes. How does their role in Limited help define your set structure? Let's talk it out.
 
-![Heliod, Sun-Crowned](https://media.wizards.com/2020/images/daily/Heliod-SunCrowned_CardArt.jpg)
+![Heliod, Sun-Crowned](https://i.ormos.uk/f4/82/f4829b54c9f4e90cb3437fe6045c6bf7677988ab0f2af0491b4ab6e5ad88126a.jpg)
 
 [Heliod, Sun-Crowned](https://web.archive.org/web/20200316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heliod%2C+Sun-Crowned) | Art by: [Lius Lasahido](https://web.archive.org/web/20200316000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Lius%20Lasahido%22%5D)
 
@@ -142,7 +142,7 @@ As with the other themes, you have to make sure you have enough of these cards t
 
 No matter what your theme, the key is figuring out how many cards you need to make your as-fan work and then labeling your design skeleton so you understand what the set is asking of you. One of the recurring themes of last week and this week is that you have to take the time to figure out the math and then use your design skeleton to figure out where you can best fit it into your set. If your set needs an as-fan of three enchantments, for example, you need to figure out how many cards you need of each rarity and in what colors, and then you have to do the work to make that happen.
 
-![Eutropia the Twice-Favored](https://media.wizards.com/2020/images/daily/Eutropia_CardArt.jpg)
+![Eutropia the Twice-Favored](https://i.ormos.uk/48/c9/48c93d64d5ae7d05653884c6764c2d12315e3d4a0bdab5812a7feef866206cdd.jpg)
 
 [Eutropia the Twice-Favored](https://web.archive.org/web/20200316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eutropia+the+Twice-Favored) | Art by: [Sara Winters](https://web.archive.org/web/20200316000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Sara%20Winters%22%5D)
 

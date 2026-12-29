@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Even if you've proven time and again that you are one of the most decorated *Magic* players on the planet, you can't do well at every tournament you're attending. Therefore, it doesn't come as much of a surprise that we're seeing veterans like Pierre Dagen ([who missed Platinum by a notch](/en/events/2014/gputr14/missing-platinum-by-a-notch)), Marco Cammilluzzi, Timothee Simonot, Joost Vollebregt or Hall of Famer Olle Råde enrolling in the Public Events today rather than trying to claw their way into the Top 8 of the Grand Prix.
 
-![](http://media.wizards.com/2014/events/gputr14/public-events-overview.jpg)
+![](https://i.ormos.uk/40/de/40de8ed2d1a0ac4a777403368af4dbec87edeb1778ebe5f925162666242ecfcd.jpg)
 
 *Even if you can't make Day 2, there's plenty to do at the Grand Prix!* 
 

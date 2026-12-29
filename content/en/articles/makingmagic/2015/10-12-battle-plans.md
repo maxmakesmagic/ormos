@@ -104,7 +104,7 @@ Having these traits allows my design team to then assign mechanics and mechanica
 *   **Interconnected:** The Scions help get out the larger Eldrazi, while all the exiling helps feed the Processors.
 *   **Hungry:** The Eldrazi do a lot of exiling, which represents their endless hunger.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Vile-Aggregate.jpg)
+![](https://i.ormos.uk/67/a9/67a9b7498f7a7f57001468c485cdbf7a60639999580fbae9f59a781a7f04c7f9.jpg)
 
 [Vile Aggregate](https://web.archive.org/web/20151012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vile+Aggregate) | Art by [Chris Rallis](https://web.archive.org/web/20151012000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rallis%22%5d)
 
@@ -134,7 +134,7 @@ Once you have your factions, the next thing you need to do is figure out how to 
 
 The key to mechanical cohesion for the Eldrazi was making sure that every Eldrazi was either a threat or a card that helps enable the threats. For instance, the Eldrazi have a lot of big, threatening creatures. The Eldrazi Scion creature tokens were included because they do two important things. First, they can provide colorless mana to help cast the expensive Eldrazi, and second, they can be used defensively to chump block threats, allowing you to stay alive long enough to get your larger Eldrazi onto the battlefield. Likewise, we used exiling as a way to represent the Eldrazi eating things and then created a series of creatures, the Processors, that allowed you to take advantage of that resource.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Incubator-Drone.jpg)
+![](https://i.ormos.uk/8c/02/8c0211605544c3161a75cc28cf00ac1f92b810040a6d6acae1f26df7060ef31e.jpg)
 
 [Incubator Drone](https://web.archive.org/web/20151012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incubator+Drone) | Art by [Cynthia Sheppard](https://web.archive.org/web/20151012000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Cynthia+Sheppard%22%5d)
 
@@ -180,7 +180,7 @@ Let me give you a few examples of how we accomplished this task in *Battle for Z
 
 Let's look at the flip side. The Zendikari tend to play very aggressively. As such, a Zendikari deck rewards a "go wide" strategy, where you get a lot of little creatures onto the battlefield. To take advantage of this, the Zendikari have cards that count your creatures or give buffs to the entire team. Meanwhile, the Eldrazi make 1/1 Scion creature tokens as a means to help produce mana to cast the larger Eldrazi cards. But the Eldrazi Scions at 1/1 play well into the "go wide" strategy. So just as the Eldrazi can play awaken cards, the Zendikari can play cards that create Scion creature tokens.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Tandem-Tactics.jpg)
+![](https://i.ormos.uk/4e/d2/4ed24ace2f0b691bdbb2806b49c64d0dcff1208f2b461b509f0a03484b267283.jpg)
 
 [Tandem Tactics](https://web.archive.org/web/20151012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tandem+Tactics) | Art by [David Gaillet](https://web.archive.org/web/20151012000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22David+Gaillet%22%5d)
 

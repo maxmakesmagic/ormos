@@ -69,9 +69,9 @@ archive_source:
   sha256: c5b61d4ca24dcf47b16c677fc532c6f05deb7f7d6a7ac5217a3750578065314d
 render_recovery: []
 ---
-![](http://media.wizards.com/2016/images/daily/en_YE2mvkO5SG.png)
+![](https://i.ormos.uk/89/8f/898fbc590aa12a21a7014ed28cf51061b01ae266827c58329583c99ac1cbbb14.png)
 
-![](http://media.wizards.com/2016/images/daily/N4t3J7Q8Dk.png)
+![](https://i.ormos.uk/be/51/be51038fcd8aa165b02c4b8dd281a6a6cddc83d12f3aedf15f413a50cb9ed691.png)
 
 **Draft Through Eternity**
 
@@ -130,4 +130,4 @@ $9.99
 
 *Eternal Masters* will be releasing on *Magic Online* June 17 and will be available until July 6. The digital MSRP will be $6.99. It will not be available for redemption.
 
-![](http://media.wizards.com/2016/images/daily/aoTiakH5Vx.png)
+![](https://i.ormos.uk/6c/c2/6cc2ff431e9a91db566df10b4b7b56d47b2d10e8a5e48b6712edeba2d5c934a2.png)

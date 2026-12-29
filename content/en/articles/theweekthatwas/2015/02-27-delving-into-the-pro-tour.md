@@ -70,7 +70,7 @@ render_recovery:
 ---
 Grand Prix Memphis was quite a showing for Team TCGPlayer.com, with five different players reaching the Top 8 of the tournament, including the eventual champion Jack Fogle. The 24-year old from Lexington, Kentucky, was taking his last shot at qualifying for Pro Tour *Dragons of Tarkir* armed with Sultai Control.
 
-![](http://media.wizards.com/2015/images/daily/gpmemphis_winner.jpg)
+![](https://i.ormos.uk/58/71/5871b29b9ef93b069f65ee63f42de7a29a49de3bd45404f435043b551fd0883a.jpg)
 
 *Grand Prix Memphis Champion Jack Fogle*
 
@@ -80,7 +80,7 @@ Others who made the Top 8 were Chris Fennell, who made his first Constructed GP 
 
 Of the quintet, the only person I knew little about was Fogle. I didn't even know he was a member of Team TCGPlayer.com until I caught up with him while he was waiting for the rest of the Top 8 to be determined. I was even more surprised to learn that he had only been playing *Magic* since *Scars of Mirrodin* was released. After falling out of touch during high school, Fogle ran into an old middle school friend with whom he used to play other card games. During the intervening years, the friend had grown into *Magic* and wanted to share the game with his old friend.
 
-![](http://media.wizards.com/2015/images/daily/GPmemphis_group_one.png)
+![](https://i.ormos.uk/2a/cf/2acfb3aa1625d7944fdcc1260b058c7ae7dd9d30526ca5c6be45c30a0dcff5e0.png)
 
 *(Left to Right) Ben Stark, Chris Fennell, and Alex Majlaton*
 
@@ -90,7 +90,7 @@ He began attending PTQs in 2011 and did not have high expectations for himself. 
 
 "I finally won the 27th PTQ I attended in Richmond, Kentucky," said Fogle. "The format was Modern and I played WUR Kiki Control à la Shaun McLaren. I defeated my good friend, Lukas Parson, playing Affinity in the finals for a bittersweet ticket to Hawaii."
 
-![](http://media.wizards.com/2015/images/daily/GPmemphis_group_two.png)
+![](https://i.ormos.uk/1b/76/1b7616c23f768dacd00e6ef2a1bff0e63530f65794ff5d8e4652c9d882b53055.png)
 
 *(Left to Right) Eric Rath, Steve Rubin, and Brad Nelson*
 
@@ -102,7 +102,7 @@ Despite making it through to Day Two—no small feat for a first-time Pro Tour p
 
 His weapon of choice for the Standard tournament was a tournament winner for Gerard Fabiano at the [StarCityGames.com](http://www.starcitygames.com/) Open Series on the first weekend the new *Fate Reforged* cards were legal. In spite of its performance at that tournament, the deck hadn't gained a lot of traction with tournament players in the ensuing weeks.
 
-![](http://media.wizards.com/2015/images/daily/GPmemphis_BenStark.jpg)
+![](https://i.ormos.uk/24/33/2433a98116d0cbcca017452f08d328658cba349a72692456e1837d6d2a3b5a93.jpg)
 
 *Hall of Famer Ben Stark*
 

@@ -81,7 +81,7 @@ Last week's previews garnered many responses on Twitter and via email. People se
 
 This week, we are looking at five more uncommons from [*Magic 2015*](https://web.archive.org/web/20140701000000/http://magic.wizards.com/content/magic-2015-core-set-card-set-archive-products-game-info). This cycle—called Paragons—are also quite powerful, but in a different way from the cards we saw last week. How about we take a gander at them all at once, and then discuss afterward?
 
-![](http://media.wizards.com/images/magic/daily/li/2014/oks6753dfs_5_EN.jpg)
+![](https://i.ormos.uk/68/c1/68c160f060b92f14ad902a593b59e6e50d7a291f4834b25b06e1818cba82eaf7.jpg)
 
 Looking at the Paragons, you can see they all share four main traits.
 
@@ -102,7 +102,7 @@ Fourth, they all have activated abilities that grant another creature you contro
 
 The Paragon cycle sits at uncommon, and it's conceivable that you could have two of them in one deck. If you find yourself in that position, it may be correct to aggressively skew your deck toward one color.
 
-![](http://media.wizards.com/images/magic/daily/li/2014/oks6753dfs_art.jpg)
+![](https://i.ormos.uk/6c/b3/6cb3d78bab00a3dd3e97437be542b22729157834955c2fa23cf2726cdab13166.jpg)
 
 Paragon of Gathering Mists | Art by [Michael C. Hayes](https://web.archive.org/web/20140701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Michael%20C.%20Hayes%22%5d)
 
@@ -170,7 +170,7 @@ I put Paragon of Eternal Wilds ability slightly above Paragon of New Dawns's abi
 
 Trample falls somewhere in the middle. Again, the fact that the creature is going to be automatically pumped by the Paragon itself helps out a lot. Also, being able to choose after blockers are declared will be nice.
 
-![](http://media.wizards.com/images/magic/daily/li/2014/oks6753dfs_art2.jpg)
+![](https://i.ormos.uk/e3/55/e355a6800c30fcfe1c3a221982f925d62e41c8db268f509eeb222a18a42bbee4.jpg)
 
 Paragon of Eternal Wilds | Art by [Winona Nelson](https://web.archive.org/web/20140701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5BWinona%5D+%5BNelson%5D)
 

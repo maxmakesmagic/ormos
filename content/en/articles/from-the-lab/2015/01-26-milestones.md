@@ -76,7 +76,7 @@ render_recovery:
 ---
 Welcome to the lab, my magical compatriots. It's Time Travel Week here on DailyMTG.com, where we'll be looking at the core concept of *Khans of Tarkir* block and other tangentially related ideas. It also happens to be a special day for me, as this is my 101st article for From the Lab. I've decided to combine the two ideas, and today I'll be looking at some of my favorite articles from my earlier days on the job. Unless you've been reading the column every week for over two years, (in which case, thanks, you are awesome) there will probably be at least one or two you haven't seen before, and I'll be throwing in a deck idea here and there as well.
 
-![](http://media.wizards.com/2015/images/daily/cardart_timereversal.jpg)
+![](https://i.ormos.uk/2e/f1/2ef1fe374a6962820ecc1ebfd888aae830d36e9d313e5e9eac656463a1d33c0d.jpg)
 
 [Time Reversal](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Reversal) | Art by [Howard Lyon](https://web.archive.org/web/20150126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Howard+Lyon%22%5D)
 

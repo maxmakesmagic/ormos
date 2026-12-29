@@ -92,7 +92,7 @@ render_recovery:
 ---
 Hello and welcome back to the Lab! This week, as terribly non-theme as it is, I've decided to dedicate my thoughts and words to the soon to be rotated Alara block (made up of *Shards of Alara*, *Conflux*, and *Alara Reborn*.) It seems crazy that it's already time to say goodbye to the most triple colored of all the blocks in **Magic** history, but I guess every block eventually goes. I've made it an unofficial goal of mine to bid farewell to each block as it passes out of Standard, having paid tribute to *Lorwyn*, *Shadowmoor*, and *Coldsnap* similarly in the past. I even summed up *Time Spiral* block early on with a neat riff on [Riftmarked Knight](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftmarked+Knight).
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl105_rift.jpg)  
+![](https://i.ormos.uk/31/40/3140fa8b8c2b47c9009ccf6035e76031d5a5f7bf5450ea51e0a69dc4545c68d6.jpg)
 
 And now, I'm going to do the same with Alara Block. I realize I'm a tad early on this front then I have been in the past, but *Scars of Mirrodin* is really creeping on the horizon and such horizon-creeping makes me both excited and nervous that I may have missed something from Alara.
 
@@ -114,7 +114,7 @@ And now we get to our deck, based around an unfairly forgotten Grixis legend. [S
 
 A fun, casual Sedris deck doesn't have to be too complicated or combo frenzied. In my mind, all we need to do is land Sedris onto the battlefield unharmed, through creature-based resources. "Enters the battlefield" and "leave the battlefield" creatures should be staples. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl105_Sedris_the_Traitor_King.jpg)  
+![](https://i.ormos.uk/aa/3a/aa3a5105258baa0736a1fc8d94dda8d53f6f20de657858201c4b557d7072ab21.jpg)
 
 I looked up some unearth tricks that I had forgotten since prematurely dismissing the mechanic about a year ago. Any unearthed creature will be exiled if it were to leave play ... unless the spell that's removing it is also exiling it. Let's say I have both [Supreme Exemplar](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Exemplar) and [Mulldrifter](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) in my graveyard. If I unearth [Mulldrifter](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter), and then the Exemplar (with Sedris) I can champion the 'Drifter and swing with my flying 10/10. When the Exemplar's unearth trigger exiles it, my 'Drifter will come back as a normal [Mulldrifter](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter)!
 
@@ -202,7 +202,7 @@ In response to last week's Verdant Void deck, reader Guy Buckridge wrote in to e
 
 > "What do you mean, you've never done a Wurm deck! Are you kidding me?! Listen very carefully: [Charnelhoard Wurm](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Charnelhoard+Wurm) plus [Soul's Fire](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul%27s+Fire) is easily one of the funniest things I've done in Standard. You must try it."
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl105_Charnelhoard_Wurm.jpg)  
+![](https://i.ormos.uk/9e/1f/9e1fc5589f8a4976222c14aa532f01ea075f009b3fc9c193c2eb918b4782e3d0.jpg)
 
 Wow, that's pretty damn cool. With the Wurm on the battlefield, cast [Soul's Fire](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul%27s+Fire) targeting the Wurm and your opponent. The Wurm will deal 6 damage to your opponent, and since it did, its ability will trigger. By this time the [Soul's Fire](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul%27s+Fire) is already in your graveyard, so you can return it to your hand. Voila, a "![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg): 6 damage to anywhere" engine!
 
@@ -274,7 +274,7 @@ Solid Gold, Say Goodbye
 
 *Alara Reborn* holds the unique distinction of being the only set with 100% gold (multicolored) cards. It also introduced the wonderful cascade (led by torchbearer [Bloodbraid Elf](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf)) and used a bit of hybrid here and there. [Lorescale Coatl](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lorescale+Coatl) is a new Johnny classic, and [Wall of Denial](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Denial) is possibly the best Wall ever for multiple-card combo decks.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl105_Lorescale_Coatl.jpg)  
+![](https://i.ormos.uk/d3/df/d3dff7640bacb27046671658726cf50aad965a9b0933abe3ab2ca088ec6ff100.jpg)
 
 My card for this section is the woefully underappreciated [Sages of the Anima](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sages+of+the+Anima). Let's examine this Elf Wizard (these Elf Wizards?) for a second. Whenever you would draw a card, you'll reveal the top three cards and put any creatures into your hand, while flushing the rest to the bottom. This means you won't be drawing any non-creature cards for as long as the Sages are around. It also means [Lorescale Coatl](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lorescale+Coatl) is *not* a super combo with the Sages, as you aren't technically 'drawing' anymore.
 

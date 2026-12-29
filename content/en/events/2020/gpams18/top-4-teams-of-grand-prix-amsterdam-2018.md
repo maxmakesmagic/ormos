@@ -54,7 +54,7 @@ render_recovery: []
 ---
 After fourteen rounds of Team Sealed Deck play, with a total of 1,554 other players eliminated, only four teams of three remained in the running for the fame and the fortune, the titles and the trophies. Find out more about these people here!
 
-![](http://media.wizards.com/2018/events/gpams18/t4a.jpg)  
+![](https://i.ormos.uk/ae/91/ae919ee078900139f6159031b67ce8148f8e0883c8ab6d547723358983261373.jpg)\
 *Geoffrey Siron, Vincent Lemoine, Davy Loeb (left to right)*
 
 **Name:** Geoffrey Siron
@@ -137,7 +137,7 @@ Play your best *Magic*. Get yourself an awesome team.
 
  
 
-![](http://media.wizards.com/2018/events/gpams18/t4b.jpg)  
+![](https://i.ormos.uk/d3/86/d386bd17a7d28874ed8e08006e1e6ebeb71c3f9ff02b6d0579d1950818db9b86.jpg)\
 *Jeroen Kreijne, Simon Geurts, Pim Heijne (left to right)*
 
 **Name:** Jeroen Kreijne
@@ -220,7 +220,7 @@ Teamwork.
 
  
 
-![](http://media.wizards.com/2018/events/gpams18/t4c.jpg)  
+![](https://i.ormos.uk/85/07/8507a8e50635c71973b12cbe09f8bd9c577e694582bce0804351006a8ddb2a1b.jpg)\
 *Gervaise Pechler, Alex Ball, Guido Sondag (left to right)*
 
 **Name:** Gervaise Leroy Pechler
@@ -303,7 +303,7 @@ Give me the worst decks.
 
  
 
-![](http://media.wizards.com/2018/events/gpams18/t4d.jpg)  
+![](https://i.ormos.uk/16/81/1681eb9aa9f14e81f067fac13de5e57d822c94eb536666d7eaa2d11ddaea72e0.jpg)\
 *Jasper Grimmer, Thoralf Severin, Arne Huschenbeth (left to right)*
 
 **Name:** Jasper Grimmer

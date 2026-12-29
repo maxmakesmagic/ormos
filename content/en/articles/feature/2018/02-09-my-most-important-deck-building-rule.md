@@ -162,7 +162,7 @@ So this applies to Constructed decks, sure, but Booster Draft and Sealed not so 
 
 Actually, it absolutely applies to Limited formats . . . arguably even more so!
 
-![](https://media.wizards.com/2018/images/daily/SCyrHC4ZMl.png)
+![](https://i.ormos.uk/a1/5d/a15d419ab477a90f8bce99555aabd481a5acf7dd4f1fc68a17a8aa59b08367fb.png)
 
 Not only do you have the deck-building part to consider—you have to keep it in mind while you draft your entire deck! Four picks into the draft, what is your deck shaping up to do?
 

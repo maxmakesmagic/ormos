@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## Overview
 
-![](http://media.wizards.com/2018/events/teamseries/Cardmarket_Team.jpg)
+![](https://i.ormos.uk/33/bc/33bc6880e13527f5561953ea4feed43ae21eabd51e7cbdb50568c2a13a4ed52e.jpg)
 
 Six of Europe's Grand Prix regulars—headlined by Slovenia's Robin Dolar—have joined together as team Cardmarket. The six members have varying experience across their roster, but a fairly solid amount of experience at the Grand Prix level that they aim to leverage on *Magic*'s big stage.
 

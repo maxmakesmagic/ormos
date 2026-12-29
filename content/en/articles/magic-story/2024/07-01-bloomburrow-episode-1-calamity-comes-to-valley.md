@@ -84,7 +84,7 @@ render_recovery:
 
 Helga stared at the midmorning sunlight glinting on the rippling surface of the water, its patterns and portents as inscrutable as its darker depths. Cattails and long grasses swayed above her, and a bright dragonfly chased a cloud of gnats. Warm muck and growing things scented the air, comforting her uneasy heart. The pencil she gripped seemed to move of its own accord as her other hand balanced her leaf-bound journal on her lap.
 
-![](https://media.wizards.com/2024/images/daily/pijjrsca1q89.webp) 
+![](https://i.ormos.uk/f0/81/f081eb92c601645223382f3c9cf00ffcb8d4b05ba464ceae79d5423bc2f2962d.webp)
 
 Art by: [Andrea Piparo](https://web.archive.org/web/20240701000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Andrea]+[Piparo]) 
 
@@ -150,7 +150,7 @@ High above, a huge shadow soared and circled in eerie silence. The creature was 
 
 Maha. The Night Owl.
 
-![](https://media.wizards.com/2024/images/daily/fe051b2d92.jpg) 
+![](https://i.ormos.uk/db/91/db9121d661e8d171f94ed69bbf619397b840fc82fe974e41c50f6fdff955503c.jpg)
 
 Art by: [Alessandra Pisano](https://web.archive.org/web/20240701000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Alessandra]+[Pisano]) 
 

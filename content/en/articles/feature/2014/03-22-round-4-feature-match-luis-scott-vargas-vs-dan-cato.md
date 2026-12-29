@@ -111,7 +111,7 @@ That opened the window for Cato to resolve a spell, and that spell was [Xenagos,
 
 But the sphinx had revealed all the right answers to Scott-Vargas, who used [Detention Sphere](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere) to take care of the Xenagos and a [Supreme Verdict](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) to clear the board. A few draw steps later and [Jace, Architect of Thought](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought) turned up an [Ætherling](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling) that prompted Cato to scoop up his cards.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpcin14/fm4.JPG)  
+![](https://i.ormos.uk/33/29/33293534741f8cdd9acad6622f899790f87a3bae062e4e09fceff2bb6eb7dfc2.jpg)\
 *Cato dejectedly chooses which pile of cards he's going to give Scott-Vargas to win with.* 
 
  

@@ -76,7 +76,7 @@ What an awesome week last week was. Five days of **Magic** from Amsterdam, the N
 ![](https://i.ormos.uk/b2/e5/b2e5162ba7749597f2735e481b3530767d109de05f108fdca83cdb90a4ededca.jpg) 
 
   
- ![](http://media.wizards.com/images/magic/daily/arcana/arc1291_craiggibson.jpg)
+ ![](https://i.ormos.uk/3c/d0/3cd07e37996bb8c445828589ac5a0ba9b74f8831db50ddc8c05143e9c9e3632f.jpg)
 
 At Pro Tour events we bring in a professional photographer named Craig Gibson (pictured to the right). He's been working with us for several years now and I wanted to take today's Arcana as a chance to highlight some of his awesome photos.
 
@@ -112,23 +112,23 @@ Here are only a handful of the hundreds of photos he took over the course of the
 
 And then also here's an awesome look at the staff that worked on these events and made these five days of **Magic** happen.
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1291_staff.jpg) 
+![](https://i.ormos.uk/a2/ea/a2eaf2161cf51b96a1a5de59da7a2958b59f9d8980597c8c144fadf2425e1fca.jpg)
 
   
 
 And not to be missed, here are our two teams of judge staff.
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1291_wc_judges.jpg) 
+![](https://i.ormos.uk/cc/a0/cca026fb921f58b7390f4405332330d3a45c5545b77bbc8ef511fe7c1da3ad48.jpg)
 
 *World Championship Judge Staff  
  Level 5 Riccardo Tessitori, Level 5 Jason Lemahieu, Level 4 Kevin Desprez, and Level 3 Teun Zijp* 
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1291_wmc_judges.jpg) 
+![](https://i.ormos.uk/91/cf/91cf866dcaadd804ce6e443aeb7686aeb0ab477263fd7b871023089a8edceb3a.jpg)
 
 *World **Magic** Cup Judge Staff* 
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

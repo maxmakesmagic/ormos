@@ -58,7 +58,7 @@ Who it’s going to be is a race that’s going down to the wire between a resur
 
 How did we get here, two titans from Canada dueling it out for a chance to stand on top of the *Magic* world? It’s a different story for both.
 
-![](http://media.wizards.com/2015/events/gpmon15/worlds_haynes.jpg)  
+![](https://i.ormos.uk/da/28/da2890da37165258cfec88bcbf31538cbff4e914b11d0acb1d0b345aa2cb05ec.jpg)\
 *Alexander Hayne was looking to break the chase for Worlds tie with Pascal Maynard, and set about it winning his first two matches of Grand Prix Montreal in decisive fashion.*
 
 “I had a reasonable number of Grand Prix points but nothing that great until after the Pro Tour in Brussels,” Hayne said. “After Grand Prix Krakow I’ve been on a pretty good run. I won Krakow and cashed almost every Grand Prix I’ve played in. A couple X-3 or X-4 finishes – it’s been steady. Pascal either wins or comes in last at every tournament he plays in. He just won in Buenos Aires and he has the tiebreaker on me so I’m slightly behind in the race.”
@@ -73,7 +73,7 @@ Hayne was more focused on the immediate future, however. “I haven’t played t
 
 “My greatest fear is that I lose on tiebreaks,” Hayne continued. “I missed Worlds on tiebreaks last year. I lost out to people that got Pro Tour Top 8s last year but hadn’t gotten points all along the way. I’m a bit biased, but it’d be tough to lose out on breaks again. I definitely hope that doesn’t happen.”
 
-![](http://media.wizards.com/2015/events/gpmon15/worlds_maynard.jpg)  
+![](https://i.ormos.uk/40/c4/40c480257c8330ca119147062e438ff31cddec193b03a51fda14c0de1e24a521.jpg)\
 *Pascal Maynard had just won a Grand Prix to both tie Alexander Hayne in the Worlds race and earn the tiebreaker if it stayed that way.*
 
 Maynard’s story for the race started a bit different. “When they announced I was third – when they announced the Top 8 at Grand Prix Mexico City. The change was announced at Pro Tour Fate Forged and I knew,” Maynard said, referring to the Grand Prix points-for-World Championship slot announcement. Maynard was in the middle of a career resurgence after more than a year of disappointing finishes and results. The race propelled him to take chances, like his successful trip to Buenos Aires.

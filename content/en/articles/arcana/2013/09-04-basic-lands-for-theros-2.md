@@ -84,7 +84,7 @@ The lands of Theros are, simply put, gorgeous. But you don't have to take my wor
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/20/97/2097755bfacbb68bb1ad2f4acee51ccc6ff0090293f6470319891a8f181ea2fc.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/83/6f/836f6c5a558b1c5f9bfdf18dd47b221382768841223d5ae07604a8cd25fdaeb2.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/d1/7e/d17e56efdc4544b419064628aab84e53e506fea0cb47cdc43752729cd0608b2a.jpg">&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/25/8a/258a22e1b724e91bcdde9c4ad2708a597849654a11baac440b25e6a24efa2271.jpg">&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

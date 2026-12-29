@@ -89,7 +89,7 @@ Hulett attempted to resolve [Obzedat, Ghost Council](https://web.archive.org/web
 
 The soldier tokens, however, were enough to gum up the board long enough to fire off a [Sphinx's Revelation](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) for four. And, just like that, Pikula had all the answers. [Detention Sphere](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere) for Skyknight, Doomblade for [Imposing Sovereign](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imposing+Sovereign), another Sphere for [Ephara, God of the Polis](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ephara%2C+God+of+the+Polis) and another Elspeth to really lock up the board.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpcin14/r3_hulett.JPG)  
+![](https://i.ormos.uk/28/7f/287f439703b94a75b82a1efa11894a6251b0e0691f31a5635c19a7f584eb2f79.jpg)\
 *Kule Hulett's [Imposing Sovereign](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imposing+Sovereign) wasn't terribly imposing after all in the first game.* 
 
  
@@ -126,7 +126,7 @@ It looked that way for a moment, anyway.
 
 "[Sphinx's Revelation](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) for 10?"
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpcin14/r3_pikula.JPG)  
+![](https://i.ormos.uk/3f/65/3f654ef8782c3ad62f745c01826cf2e6757b051b2d49ae798d98bd54ef272c86.jpg)\
 *The next time you name [Sphinx's Revelation](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) with [Meddling Mage](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage), you can thank this guy. Meanwhile, Pikula himself is pretty thankful he's got the power of [Sphinx's Revelation](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) in his corner.* 
 
  

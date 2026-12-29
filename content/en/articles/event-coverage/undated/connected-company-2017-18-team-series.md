@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/ConnectedCompany_Team2.jpg)
+![](https://i.ormos.uk/41/d9/41d90ea65c7dae7e73c0568f6a0e1fe29f13b1ef646632c41a2300c256fc9d7d.jpg)
 
 A combination of three continents, including half of the incredibly successful MTG Bent Card team from last season, Connected Company unites former and current teammates as they head into the 2017–18 season.
 

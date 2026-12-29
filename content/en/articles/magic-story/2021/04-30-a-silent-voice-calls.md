@@ -78,7 +78,7 @@ render_recovery: []
 ---
 Twenty-three students of Silverquill, the College of Eloquence, stood at attention along the outer edge of the Rose Stage, while six of them sat on their heels, doubled over in pain, struggling to muffle their heartbroken cries. Upright or not, they had each positioned themselves in a circle and watched together as the one considered the best of them—Killian Lu—readied a curse meant to tear Professor Razineth apart.
 
-![Killian, Ink Dualist](https://media.wizards.com/2021/images/daily/c4rd4r7_Hsy38Dsd7D.jpg)
+![Killian, Ink Dualist](https://i.ormos.uk/a0/77/a0778763d1e447bcf952908c5be6f467e318f4e65dd9ab78c7972c89eafeb8ea.jpg)
 
 [Killian, Ink Duelist](https://web.archive.org/web/20210430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Killian%2C+Ink+Duelist) | Art by: [Ryan Pancoast](https://web.archive.org/web/20210430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ryan%20Pancoast%22%5D)
 
@@ -293,7 +293,7 @@ Embrose paused a moment before turning to leave, stirred by the stark formality 
 
 "This is for your own good, son. You will learn that one day."
 
-![Crushing Disappointment](https://media.wizards.com/2021/images/daily/c4rd4r7_37SayDsAsE.jpg)
+![Crushing Disappointment](https://i.ormos.uk/4e/af/4eaf9700fc1c7b8ba62902b39d9be6d96f49592055f569279e109eee73a053b8.jpg)
 
 [Crushing Disappointment](https://web.archive.org/web/20210430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crushing+Disappointment) | Art by: [Andrey Kuzinskiy](https://web.archive.org/web/20210430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Andrey%20Kuzinskiy%22%5D)
 
@@ -461,7 +461,7 @@ The helmet left her hands and floated over to Killian.
 
 "Free."
 
-![Tempted by the Oriq](https://media.wizards.com/2021/images/daily/c4rd4r7_sh37s7DssE.jpg)
+![Tempted by the Oriq](https://i.ormos.uk/11/b0/11b0af9af35afc0391e0c13b32dd614f5b1024aa8c29246cfc9b17a463fe3df2.jpg)
 
 [Tempted by the Oriq](https://web.archive.org/web/20210430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempted+by+the+Oriq) | Art by: [Billy Christian](https://web.archive.org/web/20210430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Billy%20Christian%22%5D)
 
@@ -483,7 +483,7 @@ Suddenly, Killian heard screams and spell blasts echoing from outside. Another b
 
 Doco morphed again into three hand symbols, and without turning around, Killian mimicked them with his own. *Light—bring—light.* At once the room rippled with blinding white magic. A swirling ball of gold light surrounded him, repelling the sharpened spears Fannessa launched in his direction. Everything the light touched seemed to shine like the sun. And like the sun, he rose high into the air.
 
-![Beaming Defiance](https://media.wizards.com/2021/images/daily/c4rd4r7_Hsy36Dsd6D.jpg)
+![Beaming Defiance](https://i.ormos.uk/3c/b3/3cb3da61606fba1a6e88e6510b655472b0364828204d3fa5739426af5809a238.jpg)
 
 [Beaming Defiance](https://web.archive.org/web/20210430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beaming+Defiance) | Art by: [Manuel Castañón](https://web.archive.org/web/20210430000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Manuel%20Casta%C3%B1%C3%B3n%22%5D)
 

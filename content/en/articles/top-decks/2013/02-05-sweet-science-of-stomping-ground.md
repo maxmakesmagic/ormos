@@ -83,7 +83,7 @@ render_recovery:
 ---
 This past weekend showed us the first glimpses of *Gatecrash* in Standard play. And *Gatecrash* has not disappointed thus far! Many notable decks at the most recent StarCityGames Standard Open in Atlanta, GA, featured new cards, both strategically and "just" as mana-base components. Yes—and this probably has nothing to do with beloved Boros Week—there were some Sacred Foundries (and company) kicking butt and burning down opposing defenses. For those who love a 5/5 for five mana, [Obzedat, Ghost Council](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obzedat%2C+Ghost+Council) made its first—presumably of very many—Top 8s. But in Atlanta and abroad, the biggest impact, at least thus far, seems to be from [Stomping Ground](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground)... [Stomping Ground](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground) in a variety of not just creature decks, but combo ones too! 
 
-![](http://media.wizards.com/images/magic/daily/td/td233_stomping_ground.jpg)
+![](https://i.ormos.uk/c5/02/c502af9f4992403c5ac881efd49992b573dba724e74f01623f9ed9c649a389d4.jpg)
 
 [Stomping Ground](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground) | Art by [David Palumbo](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22David%20Palumbo%22%5D)
 
@@ -153,7 +153,7 @@ Boros Beatdown
 
 New Cards: 
 
-![](http://media.wizards.com/images/magic/daily/td/td233_newboroscards.jpg)
+![](https://i.ormos.uk/58/13/5813c9af382b02f457e3e0e2f71a7fd54bc2ffdec2f4879f5ad15a4746903e1f.jpg)
 
 *[Boros Charm](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Charm), [Boros Reckoner](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner), [Sacred Foundry](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Foundry), [Skullcrack](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullcrack)*
 
@@ -268,7 +268,7 @@ Esper Spirits
 
 New Cards:
 
-![](http://media.wizards.com/images/magic/daily/td/td233_newespercards.jpg)
+![](https://i.ormos.uk/0c/db/0cdb2bcf26838df0f06f478af2195c9e92acdf72cfcab7142e7b8662c191e7b1.jpg)
 
 *[Blind Obedience](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blind+Obedience); [Devour Flesh](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devour+Flesh); [Obzedat, Ghost Council](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obzedat%2C+Ghost+Council); [Godless Shrine](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godless+Shrine)*
 
@@ -363,7 +363,7 @@ Combo Reanimator
 
 New Cards: 
 
-![](http://media.wizards.com/images/magic/daily/td/td233_newcombocard.jpg)
+![](https://i.ormos.uk/b6/94/b694f25f1c7290a91bebcd3f495c3b814f1face0dac475cc69c78afd833acf5d.jpg)
 
 *[Cartel Aristocrat](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cartel+Aristocrat), [CARTEL ARISTOCRAT](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=CARTEL+ARISTOCRAT), [CARTEL ARISTOCRAT](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=CARTEL+ARISTOCRAT)!; (and [Godless Shrine](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godless+Shrine)); [Stomping Ground](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground), of course!* 
 
@@ -468,7 +468,7 @@ Naya Humans
 
 New Cards:
 
-![](http://media.wizards.com/images/magic/daily/td/td233_newnayahumans.jpg)
+![](https://i.ormos.uk/67/aa/67aa69b6648c2dbf1b0c381b80597ae133de41515036ceb2766e15ca2ba5cd57.jpg)
 
 *[Boros Charm](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Charm), [Frontline Medic](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frontline+Medic), [Sacred Foundry](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Foundry), [Stomping Ground](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground)*
 
@@ -508,7 +508,7 @@ Saito!
 
 Tomoharu Saito... Pro Tour Champion, Grand Prix Champion, Player of the Year, and one of the [Top 10 deck designers of all time](http://www.starcitygames.com/magic/misc/22469-Innovations-The-10-Best-Deck%20builders-Of-All-Time-Kibler-And-Saito.html) takes us full circle this week. We started opening up the gates of *Gatecrash* with a Boros beatdown deck in part as a nod to Boros Week... Saito (in a completely different tournament, of course) Tweeted a different take on red-based beatdown, one that showcases the sweet science of [Stomping Ground](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground): 
 
-> ![](http://media.wizards.com/images/magic/daily/td/td233_twitpic.jpg)  
+> ![](https://i.ormos.uk/ca/cc/cacca1a81b928e5b2ff1135e2c7a739ceb882ada1078ba25c308d1ea3f956233.jpg)
 >   
 > [**TomoharuSaito**](https://twitter.com/TomoharuSaito) 5-0, I won tournament with my mono-red + Green.
 
@@ -579,7 +579,7 @@ Tomoharu Saito... Pro Tour Champion, Grand Prix Champion, Player of the Year, an
 
 New Cards: 
 
-![](http://media.wizards.com/images/magic/daily/td/td233_newmonoredgreen.jpg)
+![](https://i.ormos.uk/0d/04/0d044c28efcee691181de1a22c27e51c22ace0a1c98d6c9a6a1b99b7aee4eb95.jpg)
 
 *[Boros Reckoner](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner), [Burning-Tree Emissary](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning-Tree+Emissary), [Flinthoof Boar](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flinthoof+Boar), [Stomping Ground](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground)*
 
@@ -665,7 +665,7 @@ Experiment Jund
 
 New Cards:
 
-![](http://media.wizards.com/images/magic/daily/td/td233_newjundcards.jpg)
+![](https://i.ormos.uk/b0/4b/b04b1cae5c6037f315d52871aa77525f3ee11f52a246ac7ea6d1cbbb4dc8b07e.jpg)
 
 *[Experiment One](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Experiment+One), [Ghor-Clan Rampager](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghor-Clan+Rampager), [Skullcrack](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullcrack), [Stomping Ground](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground) (and [Flinthoof Boar](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flinthoof+Boar))* 
 
@@ -689,10 +689,10 @@ This is especially compelling in Experiment Jund, where the name of the game is 
 
 I hope you liked this showcase of [Stomping Ground](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground) and other new cards from this exciting new set. It will be interesting to see how the Standard format continues to shape up as we approach the upcoming Pro Tour *Gatecrash*! 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_PTPre_GTC_ArticleFooter_TopLeft.jpg)[![](http://media.wizards.com/images/magic/daily/footers/EN_PTPre_GTC_ArticleFooter_Button01_Static.jpg)](https://web.archive.org/web/20130205000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/gatecrash13)
+![](https://i.ormos.uk/ea/cb/eacb654e76073237431714fe6b58b37145814a146262b1f986dd01ea56af3e23.jpg)[![](https://i.ormos.uk/9d/64/9d6449f9fa0b6d37b600b30f6f499b445e9ef67b2a23e7cee86cf501529b0abc.jpg)](https://web.archive.org/web/20130205000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/gatecrash13)
 
-![](http://media.wizards.com/images/magic/daily/footers/PTPre_GTC_ArticleFooter_Middle.jpg)
+![](https://i.ormos.uk/69/62/696213ba13874751e2994ddb112f8dbd067f83d1447cbe87212e44dea10d0f3c.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/PTPre_GTC_ArticleFooter_Right.jpg)
+![](https://i.ormos.uk/f2/53/f253cfa97eab327a47a796bc75a1195baee7be5b5aaa9948f31b72d5e578afbc.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/EN_PTPre_GTC_ArticleFooter_Button02_Static.jpg)](https://apps.facebook.com/magicfantasyprotour/)
+[![](https://i.ormos.uk/ac/b4/acb4c9bdb10e2a81581655fb6e3d482f14b02cf9ace40c5e53bcdfda20dea355.jpg)](https://apps.facebook.com/magicfantasyprotour/)

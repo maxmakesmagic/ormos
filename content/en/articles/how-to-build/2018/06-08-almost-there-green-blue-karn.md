@@ -215,7 +215,7 @@ With this deck, there are three main ways of winning. The first is playing a fas
 
 The second way to win is with [Walking Ballista](https://web.archive.org/web/20180608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Ballista). [Scrap Trawler](https://web.archive.org/web/20180608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrap+Trawler) plays a role here because it lets you bring [Walking Ballista](https://web.archive.org/web/20180608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Ballista) back every time any artifact that costs one or more dies, including the Trawler itself. This is the reason [Implement of Ferocity](https://web.archive.org/web/20180608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Implement+of+Ferocity) is in the deck—it not only pumps Ballista if it's in play, but it also brings it back if it's in the graveyard (and it also counts as an artifact for Karn and [Metallic Rebuke](https://web.archive.org/web/20180608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metallic+Rebuke), of course).
 
-![](https://media.wizards.com/2018/images/daily/cardart_AER_Implement-of-Ferocity.jpg)
+![](https://i.ormos.uk/69/a8/69a8e2a146a9e39331b8b5753b2b3e5c1697a4e1071ee6c1aa827313c99c54d6.jpg)
 
 [Implement of Ferocity](https://web.archive.org/web/20180608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Implement+of+Ferocity) | Art by: [Jason Kang](https://web.archive.org/web/20180608000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BJason%5D+%5BKang%5D)
 

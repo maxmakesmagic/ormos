@@ -87,7 +87,7 @@ render_recovery:
 
 Here they are in all their glorious diversity:
 
-![](http://media.wizards.com/images/magic/daily/td/td239_sandiegochart.jpg)  
+![](https://i.ormos.uk/62/dd/62dd0aaf6e1c877e6f111b90b39c74d3d412bb41b7a835291744e7e636eb11a8.jpg)
 
 Eggs
 
@@ -738,7 +738,7 @@ When opponents try to stop your shuffling with [Aven Mindcensor](https://web.arc
 
 Transform!
 
-![](http://media.wizards.com/images/magic/daily/td/td239_wurmcoilcon.jpg)  
+![](https://i.ormos.uk/b3/e1/b3e17ade08bbdb1f519eebc7d7cb61daab1081053bf2897f3d197516363c04dd.jpg)
 
 Sharfman not only packs a ton of creature power in his sideboard, they are creatures with purpose. He has tons of mana acceleration, so six-drops are no problem; [Obstinate Baloth](https://web.archive.org/web/20130321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obstinate+Baloth) and [Wurmcoil Engine](https://web.archive.org/web/20130321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine) buy time against beatdown (while providing suitable size-to-cost ratios); and [Inferno Titan](https://web.archive.org/web/20130321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan) is like a [Bonfire of the Damned](https://web.archive.org/web/20130321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonfire+of+the+Damned) with feet. Like Brian Kibler’s [Loxodon Smiter](https://web.archive.org/web/20130321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Smiter)s, [Obstinate Baloth](https://web.archive.org/web/20130321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obstinate+Baloth) in [Scapeshift](https://web.archive.org/web/20130321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) also provides tremendous [Liliana of the Veil](https://web.archive.org/web/20130321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil) defense: if the opponent forces you to discard... he or she might not like what you discard.
 
@@ -845,7 +845,7 @@ San Diego provided Modern—and **Magic**—fans a truly diverse format. Tons of
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
 
 ![Mike Flores](https://i.ormos.uk/16/05/16053b7b64b9e7e5aa81d46a9f7443e364df99c959f8bc26ce8f2d50e0a65053.jpg)**Mike Flores**  
 [@FiveWithFlores](https://twitter.com/FiveWithFlores)  

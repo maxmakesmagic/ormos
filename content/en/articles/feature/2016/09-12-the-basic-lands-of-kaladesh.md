@@ -69,7 +69,7 @@ This is for the former group.
 
 *Kaladesh* basic lands are secretly (well, not anymore) my favorite basic lands to come out in a long time. In fact, I will take all of the foil versions of this Johannes Voss Island I can get my hands on.
 
-![Island](http://media.wizards.com/2016/images/daily/c4rd4r7_PWlqwyNQUI.jpg)
+![Island](https://i.ormos.uk/36/f4/36f4b053ff9a701700a8ac9dfe2b8e629b7edea65f4305ff9af16849f11eb6cd.jpg)
 
 Island | Art by [Johannes Voss](https://web.archive.org/web/20160912000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Johannes+Voss%22%5d)
 

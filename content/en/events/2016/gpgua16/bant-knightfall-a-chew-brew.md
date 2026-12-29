@@ -69,7 +69,7 @@ This time, he showed up with yet another concoction, piloting it to an 8-1 recor
 
 Chew has been playing Bant Knightfall ever since [Retreat to Coralhelm](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retreat+to+Coralhelm) was released in *Battle for Zendikar*. With both [Knight of the Reliquary](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary) and [Retreat to Coralhelm](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retreat+to+Coralhelm) in play, your [Knight of the Reliquary](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary) becomes an ever-growing, land-chopping machine. The combo is finite since you'll eventually run out of lands in your deck but you can usually make a 20/20 Knight pretty easily. [Kessig Wolf Run](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kessig+Wolf+Run) will trample past pesky chump blockers.
 
-![](http://media.wizards.com/2016/events/gpgua16/gpGuangzhou_D2_KelvinChewSpellQueller.jpg)  
+![](https://i.ormos.uk/93/b4/93b49bdfb798ee929850a3b3962023021e20536e37a2493e1f6118a980562e93.jpg)\
 *Kelvin Chew showcases the heart of his Bant Knightfall deck.*
 
 The beauty of Bant Knightfall is its ability to win games as early as turn 3. The core of the deck is focused on abusing [Collected Company](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company), a card which we have seen dominate in Standard for as long as it has been legal. However, this is Modern, and we have access to way more powerful cards that provide multi-faceted utility in Modern, with a little help from our friends in *Eldritch Moon*.
@@ -96,7 +96,7 @@ Despite extensive playtesting, Chew had an unpleasant hunch when he woke up this
 
 With all that said, will Chew be able to navigate his way to the Top 8?
 
-![](http://media.wizards.com/2016/events/gpgua16/gpGuangzhou_D2_KelvinChew.jpg)  
+![](https://i.ormos.uk/d7/32/d7324ff9e63dd0c30d23f9c0614c8cbfa669c5266f78a44a0d762f4327d93f11.jpg)\
 *Getting ready for some company!*
 
 *\*Decklist will be posted at the beginning of Round 15.*

@@ -81,7 +81,7 @@ A second win would not come as easily. Black tried to get ahead of Rubin with a 
 
 Not that he planned to let it get that far. He cast [Blood Mist](https://web.archive.org/web/20160912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Mist) and suddenly the power-toughness changing ability on the Skaab became truly dangerous thanks to the double strike the enchantment granted. Rubin tried to find a way to fight around the fearsome attacker, but several turns of attacks from the Skaab eventually overwhelmed his defenses and gave Black the first game.
 
-**![](http://media.wizards.com/2016/events/gplou16/GP_LOU16_FinalsOverview.jpg)**
+**![](https://i.ormos.uk/19/81/19819736fbef2abafaee10f8ac5da78ef709272d8e36d26cede2720794ac052d.jpg)**
 
 On the far end of the table Cohen was playing in one of the weekend's many Emerge mirrors. Fortunately for the 2014-15 Rookie of the Year, the creature he sacrificed to [Drownyard Behemoth](https://web.archive.org/web/20160912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drownyard+Behemoth) was [Accursed Witch](https://web.archive.org/web/20160912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accursed+Witch), and between the 5/7 beater and the continued drain from [Infectious Curse](https://web.archive.org/web/20160912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infectious+Curse) Cohen too was able to take the opener.
 
@@ -95,7 +95,7 @@ Black was locked in a tight game with Rubin trying to find exactly that. Under p
 
 Luckily for Rubin, [Enlightened Maniac](https://web.archive.org/web/20160912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlightened+Maniac) was exactly what he needed, even if he didn't know it. It and its Eldrazi friend jumped in front of the Outcast to allow Rubin to survive at exactly one life and crack pack for lethal on the next turn.
 
-**![](http://media.wizards.com/2016/events/gplou16/GP_LOU16_Sam.jpg)**  
+**![](https://i.ormos.uk/72/b3/72b3b46f450f2d23178814f462aa594667a1a6304a7629d5a21dd1aff346bed9.jpg)**\
 *Sam Black had helped his team cruise into the Top 4 and now found themselves just one win from a title.*
 
 With Rubin narrowly pulling out the game attention shifted back to Cohen and Bragg, who were locked in a tightly-contested board stall. Cohen was nipping away at Bragg's life total with [Infectious Curse](https://web.archive.org/web/20160912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infectious+Curse) and [Fogwalker](https://web.archive.org/web/20160912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fogwalker), but he was falling behind elsewhere. As the big creatures continued to accumulate for Bragg he found himself closer and closer to pulling his team back into the match.
@@ -106,4 +106,4 @@ The title and the trophy were nice, but what excited the world's 20th-ranked pla
 
 “There's six points in this cup,” Black said with a smile.
 
-**![](http://media.wizards.com/2016/events/gplou16/GP_LOU16_Trophy1.jpg)**
+**![](https://i.ormos.uk/4d/30/4d30080a9d5c75dd7601f712fe67d89c53f622e9e8f330d3ed42a30ddd9c45b6.jpg)**

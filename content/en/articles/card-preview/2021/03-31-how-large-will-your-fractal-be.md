@@ -104,7 +104,7 @@ Yes! Absolutely right! You *do* understand! While the relative progression dimin
 
 The outcome of variable spells merely *appears* random given a small sample!
 
-![Zimone, Quandrix Prodigy](https://media.wizards.com/2021/images/daily/c4rd4r7_7ds6Desdyy.jpg)
+![Zimone, Quandrix Prodigy](https://i.ormos.uk/2b/2f/2b2fe73dd35b367c93c2cfa578a8b53b855c6694ca78b0c9fbc4ffcfda44a68b.jpg)
 
 Zimone, Quandrix Prodigy | Art by: [Ryan Pancoast](https://web.archive.org/web/20210331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ryan%20Pancoast%22%5D)
 
@@ -130,7 +130,7 @@ Take a moment and relish this. You've had a breakthrough in your studies here. S
 
 Ah, yes, yes. This is *your* moment, not mine. Here's what you should do now: visit the Biblioplex and see what book you stumble across. I suspect you'll find it *most* interesting—and perhaps better suited for you than my tutoring.
 
-![Manifestation Sage](https://media.wizards.com/2021/images/daily/dFN9HVWl00.jpg)
+![Manifestation Sage](https://i.ormos.uk/85/39/8539ba2f3eaf6557332ce290175ac1897a399e244523481f0f052aaba881185a.jpg)
 
 Manifestation Sage | Art by: [Darren Tan](https://web.archive.org/web/20210331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Darren%20Tan%22%5D)
 

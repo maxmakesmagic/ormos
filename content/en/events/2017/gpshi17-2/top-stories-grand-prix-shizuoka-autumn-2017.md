@@ -74,7 +74,7 @@ For example, if you intend to adopt this practice, you would sort [Drover of the
 
 In no time at all, they quickly began working on the framework of three decks which looked the most obvious. Ichikawa grabbed the Merfolk, Takimura took all of the Pirates in the Grixis colors, while Matsumoto assembled Naya Dinosaurs. Since the Blue-Green Merfolk deck was rather straightforward, Ichikawa moved on to create a fourth potential choice, White-Black Vampires, which looked better than the mishmash of Grixis Pirates. Determining that Vampires were indeed better, Ichikawa was able to wholly acquire all the blue cards in from of Takimura while Matsumoto received additional red cards as options.
 
-![](http://media.wizards.com/2017/events/gpshi17-2/gpShizuokaAutumn2017_Day2_Matsumoto_Ichikawa_Takimura1.jpg)
+![](https://i.ormos.uk/a0/f8/a0f8e5432650c911f40d7aa39f5f2b49021470c1e84e1c366cd24853a75a1ada.jpg)
 
 Now that Ichikawa's own deck was complete, he moved on to help his teammates with theirs.
 
@@ -84,11 +84,11 @@ Matsumoto agreed it was better to put all the green eggs in one basket, because 
 
 Meanwhile Matsumoto's White-Red Dinosaur deck was looking very streamlined, consisting 15 Dinosaurs complete with Kinjalli's Caller, [Otepec Huntmaster](https://web.archive.org/web/20171001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Otepec+Huntmaster), [Pterodon Knight](https://web.archive.org/web/20171001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pterodon+Knight). Takimura continued to work on White-Black Vampires, a deck which he felt was "very average and so-so". Despite Takimura's best efforts, this was all he could come up with and he professed that it might be a tough day for him.
 
-![](http://media.wizards.com/2017/events/gpshi17-2/gpShizuokaAutumn2017_Day2_Matsumoto_Ichikawa_Takimura2.jpg)
+![](https://i.ormos.uk/34/e2/34e27e9cace7d6066de70a2748c3e7b6d5f31396ed0ab49dae8f982f12dc8ef5.jpg)
 
 One Dinosaur is much bigger than the others.
 
-![](http://media.wizards.com/2017/events/gpshi17-2/gpShizuokaAutumn2017_Day2_Matsumoto_Ichikawa_Takimura3.jpg)
+![](https://i.ormos.uk/7e/5e/7e5eaa2ab8ccd378ddeab59841dde782b45c98148bda6bfe0f47402f8e449650.jpg)
 
 "A decent Vampires deck but nothing spectacular."
 
@@ -115,7 +115,7 @@ With so many "creative" ways to perish in Ixalan, we polled a few teams on their
 
 **Who would you send to face off against [Admiral Beckett Brass](https://web.archive.org/web/20171001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Admiral+Beckett+Brass)?**
 
-![](http://media.wizards.com/2017/events/gpshi17-2/gpShizuokaAutumn2017_Day2_Quiz1.jpg)  
+![](https://i.ormos.uk/56/0f/560f7ec8f0525340f74f15dc3942be19a5efbbcb0d857d83fdd8d8ec7df2a5c7.jpg)\
 *(Wife) Erika Moriya, (Husband) Daisuke Moriya, and (Friend) Kazushi Yamauchi*
 
 Daisuke and Erika Moriya are a happily-married couple who chose to team up with Kazushi Yamuchi, a manager of a local card game store. When asked who had the ability to stand up against a pirate, the unanimous decision was Erika herself.
@@ -132,7 +132,7 @@ Daisuke and Erika Moriya are a happily-married couple who chose to team up with 
 
 Lost, stranded and desolate on Ixalan, you're presented with one of these five artifacts but you can only pick one. Hanging on a thread, your choice could mean the difference between life and death.
 
-![](http://media.wizards.com/2017/events/gpshi17-2/gpShizuokaAutumn2017_Day2_Quiz2.jpg)  
+![](https://i.ormos.uk/52/17/5217111c9ed49d02b3cf6b881aa4467c6509028f1fb5ab48a2bf7e7778087c25.jpg)\
 *Grand Prix Kyoto 2016 finalists Hiroaki Kitahara, 2Ken Yukuhiro, and Kentaro Yamamoto*
 
 Yamamoto was the first to pick and he went for the [Treasure Map](https://web.archive.org/web/20171001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Map). "Being lost on an island, it is important to have a map. Then, you can navigate and find your way around."
@@ -149,14 +149,14 @@ If you're roaming the unknown shores of a dodgy island, there is a good chance t
 
 Yuuki Ichikawa and Kazuyuki Takimura both pointed at Yuki Matsumoto, but for a different reason than we thought. Not that he was a martial artist, but both players felt that Matsumoto was the best beatdown player on the team. According to Ichikawa and Takimura, Matsumoto is well-known for bluffing attacks, pushing extra damage, or representing a combat trick which he doesn't have.
 
-![](http://media.wizards.com/2017/events/gpshi17-2/gpShizuokaAutumn2017_Day2_Quiz3.jpg)  
+![](https://i.ormos.uk/0b/ed/0bede268ad7554734e23fc82994fab95aa7ad1ea0ce2338229fff7b84469398e.jpg)\
 *Grand Prix Kyoto 2016 Champions Yuki Matsumoto, Yuuki Ichikawa, and Kazuyuki Takimura*
 
 Perhaps Matsumoto could extrapolate some of these trickery techniques in an actual showdown?
 
 Posing the same question to yet another superstar team, the results differed. With Teruya Kakumae and Keita Kawasaki pointing at each other and Ryoichi Tamade nominating himself, we seem to have reached an impasse.
 
-![](http://media.wizards.com/2017/events/gpshi17-2/gpShizuokaAutumn2017_Day2_Quiz4.jpg)  
+![](https://i.ormos.uk/85/e3/85e334fceb98630d048000488c0966e26fdb2daaab1ed1b297a53e5f6ec8e9ab.jpg)\
 *Two-time Grand Prix Champion Teruya Kakumae, three-time Grand Prix Top 8 competitor Keita Kawasaki, and Pro Tour* Battle for Zendikar *finalist Ryoichi Tamada*
 
 Tamada: "I thought everyone would pick me. I thought I was a beatdown player. But apparently not!
@@ -165,11 +165,11 @@ Well... since you volunteered, we'll send you when a brawl arises.
 
 **Who is most likely to get eaten by [Gishath, Sun's Avatar](https://web.archive.org/web/20171001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gishath%2C+Sun%27s+Avatar)?**
 
-![](http://media.wizards.com/2017/events/gpshi17-2/gpShizuokaAutumn2017_Day2_Gishath-Suns-Avatar.jpg)
+![](https://i.ormos.uk/a6/c5/a6c5a40b08ffd8bb5bd586b35d1d03640394b222006ced7d3ee54e340e224d49.jpg)
 
 The trio of Riphat-Soh-Robb are seasoned veterans of the Asia Pacific Grand Prix circuit with achievements in their own right. Often traveling for global events, they are seasoned explorers themselves. But what if they ran into a unfriendly, rampaging dinosaur with more teeth than can be counted?
 
-![](http://media.wizards.com/2017/events/gpshi17-2/gpShizuokaAutumn2017_Day2_Quiz5.jpg)  
+![](https://i.ormos.uk/44/13/4413d46efbfa300bb26a8a0c3dfc464439a9f5108ace0f7395834ac621e85827.jpg)\
 *Grand Prix Brisbane 2013 Champion Justin Robb, Indonesia Team Captain Aziz Riphat, and Grand Prix Kobe 2017 Champion Joe Soh*
 
 Robb shared, "That's a really easy question. At Grand Prix Sydney, our apartment was about 1 mile away from the tournament venue. Aziz nearly died from that walk. He is definitely dinosaur food."
@@ -188,7 +188,7 @@ It was a touching moment for two-time Grand Prix Champion Sugaya Hironobu and Gr
 
 Reminiscing a little, Kozakai shared bittersweet memories of his Pro Tour debut at Amsterdam 2010. "It was the only Pro Tour I have ever played in my life, and I went 0-7. However, that motivated me to continue improving and I hope to do better with my second chance."
 
-![](http://media.wizards.com/2017/events/gpshi17-2/gpshi17-2_TOP4-Ishii_Sugaya_Kozakai.jpg)  
+![](https://i.ormos.uk/d5/e0/d5e073e18b60cefdb4698c54f0f7b832bc96b08cd245f85e67d8b31c8d056b85.jpg)\
 *Taisuke Ishii, Sugaya Hironobu, and Kuzakai Yukio*
 
 Despite falling in the semifinals, Hironobu and Ishii were happy to contribute towards Yukio's dream of taking a second shot for a Pro Tour once again. In the words of Helen Keller, "alone we can do so little, together we can do so much". Since all three players were previously unqualified for the Pro Tour *Rivals of Ixalan*, they were more than happy to be headed for Bilbao together.
@@ -199,7 +199,7 @@ Leading into the World Championship, four out of five qualified players in the r
 
 With the exception of (23) Ken Yukuhiro who received an underwhelming card pool on Day 2 and dropped out, (7) Shota Yasooka, (9) Yuuya Watanabe, (12) Kelvin Chew, and (16) Lee Shi Tian all made it to the Top 4 playoffs. Coincidentally, they were also the [four highest ranked players](https://web.archive.org/web/20171001000000/https://magic.wizards.com/en/content/top-25-rankings-top-players-coverage-events) competing at Shizuoka.
 
-![](http://media.wizards.com/2017/events/gpshi17-2/gpShizuokaAutumn2017_WCCompetitors.jpg)
+![](https://i.ormos.uk/e5/cc/e5cc06d966affb33febd35710b17e9100f33f6085d5e9531aa7ad16ab5ecd287.jpg)
 
 In an unexplored format where everyone had little time to practice, they relied on years and years of accumulated knowledge to quickly evaluate the format in order to beat the rest of the competition! With this stellar performance, it acted as a great morale boost for these four players who now found even more motivation for the biggest tournament of their life in Boston, where they will compete for a total of $300,000 and the prestigious title of World Champion.
 
@@ -217,6 +217,6 @@ To achieve victory, they had to defeat (12) Kelvin Chew, (16) Lee Shi Tian, and 
 
 Together they stood, together they won, and together they took it all home for Japan.
 
-![](http://media.wizards.com/2017/events/gpshi17-2/gpShizuokaAutumn2017_TrophyShotTwitter.jpg)
+![](https://i.ormos.uk/ee/15/ee15707a6f496708d41246afa1fe9582742f8cb2fbcf341bb59e8c0fa743a02a.jpg)
 
 Once again, hearty congratulations to Michio Abe, Syo Hayakawa, and Kentarou Tachibana!

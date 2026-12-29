@@ -150,7 +150,7 @@ And I promise you that you'll find this at least interesting. I think it's a par
 
 It wasn't any sort of competitive drive; I truly loved the flavor of both *Mirrodin* and *Kamigawa* and put quite a bit of discretionary spending into acquiring cards. I immediately regretted it as soon as [this Arcana](/en/articles/arcana/2005/08-18-a-special-ravnica-preview) was revealed.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf109_templetop.jpg) 
+![](https://i.ormos.uk/e3/b6/e3b6a2f6193a318eec40dee111c869c46b15a1c5b7174798816b17d812f37156.jpg)
 
   
 
@@ -243,7 +243,7 @@ Either Beastmaster Ascension or a slightly more mana-demanding Coat of Arms will
 
 Genesis Wave can certainly be used to put things onto the battlefield. That's what the card reads as doing. But there is a subtle side that's worth a closer look:
 
-![](http://media.wizards.com/images/magic/daily/sf/sf109_wavebot.jpg) 
+![](https://i.ormos.uk/68/1c/681cace88c3204c00d6116d2d8450cbbd262813dd5d5b624748a0eb787376e50.jpg)
 
   
 
@@ -316,7 +316,7 @@ Hedron Crab and Looter *il*-Kor both serve the clear purpose of sending cards in
 
 Once a few choice critters and tucked under dirt any one of Breath of Life, Miraculous Recovery, or Karmic Guide will bring them out to play. For bonus points, use one to bring a Karmic Guide back and chain your reanimation together!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf109_manepqosjkl.JPG) 
+![](https://i.ormos.uk/57/37/5737e88a049bbec0c856bde2c7d52dd576fab8d1e1ea99b84a6b338fc88bced4.jpg)
 
 Genesis Wave | Art by [James Paick](https://web.archive.org/web/20100921000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22james%20paick%22])
 
@@ -346,7 +346,7 @@ With your heart settled and your eyes wide I want to hear your impressions, stor
 
 Send me your thoughts no later than Wednesday, September 29.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf109_mpokenan.jpg) 
+![](https://i.ormos.uk/32/9b/329b7e6274f22f6e9b367568a4acd9d85aa49a5a3b0d29690f4a1c2bcb709e7d.jpg)
 
 Art by [Matt Cavotta](https://web.archive.org/web/20100921000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22matt%20cavotta%22])
 

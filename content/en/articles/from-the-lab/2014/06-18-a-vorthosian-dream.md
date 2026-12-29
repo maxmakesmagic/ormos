@@ -69,7 +69,7 @@ render_recovery:
 ---
 Hello, and welcome to From the Lab! A few weeks ago, [I issued a challenge](/en/articles/from-the-lab/2014/05-28-not-my-type) to all of you fair readers to come up with flavor-based decks built around some part of *Magic*'s storyline. I received a wide variety of submissions, based on stories new and old. Today, I'll be highlighting a few of my favorites.
 
-![](http://media.wizards.com/images/magic/daily/ftl/2014/ftl_wk24_cardart_mazesend.jpg)
+![](https://i.ormos.uk/b9/fd/b9fdb0c352be3edf5ff1ed13b6ad7cc89a1805ced5f5922c28fc5582e0d6b4e3.jpg)
 
 [Maze's End](https://web.archive.org/web/20140618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maze%27s+End) Art by [Cliff Childs](https://web.archive.org/web/20140618000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Cliff%20Childs%22%5D)
 
@@ -444,7 +444,7 @@ Another laboratorian also decided to go way back with black. Garla Mapit built a
 
 "I started *Magic* at a young age with *Stronghold* and I've always loved how evil and corrupting Phyrexia is in its goals," wrote Garla. "I stayed true to its heart (or lack thereof) and remained all in black mana and focused heavily on corrupting, killing, and turning my opponents' creatures against them, all while endlessly returning my own creatures to combat."
 
-![](http://media.wizards.com/images/magic/daily/ftl/2014/ftl_wk24_cardart_glisteningoil.jpg)
+![](https://i.ormos.uk/ba/c5/bac51684975edd43f095e2164d1daf7f1a812bc59ea0765dd8a23af95e9e6792.jpg)
 
 [Glistening Oil](https://web.archive.org/web/20140618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glistening+Oil) Art by [Steven Belledin](https://web.archive.org/web/20140618000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Steven%20Belledin%22%5D)
 

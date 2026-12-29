@@ -73,13 +73,13 @@ Three events left. That's it. That is all that stands between this season's Pro 
 
 Last season saw the **Magic** Players Championship become the method for determining the Player of the Year, as the Top 16 players in the game battled for the title in a tournament format, memorably [won by Japan's Yuuya Watanabe](/en/events/2012/tpc12/watanabe-wins-magic-players-championship). What was once the Players Championship is now the World Championship, with the winner being crowned the World Champion—a title that was not given away last season. The Player of the Year once again will be determined—as it had been every other season since its inception—by the player with the most Pro Points over the course of the 2012–13 season. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw245_championship.jpg) 
+![](https://i.ormos.uk/09/76/0976d8b1fb50bd3b1a4f0da14512bceb0e2ce57e5a075540930c0ac98d679fac.jpg)
 
   
 
 With the turbo boost of Pro Points from winning the Player of the Year title coupled with a 2nd-place finish at [Pro Tour *Return to Ravnica*](/en/events/2012/ptrtr12/cifka-savors-pro-tour-breakfast-of-champions), it seemed like Yuuya Watanabe was going to run away with the third such trophy in his relatively young career. He had a quiet [Pro Tour *Gatecrash*](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour) and has not been going to as many GPs as he had in previous seasons. Yet, even if he did not show up for either GP or the Pro Tour he could coast into the coming season with Platinum locked up and a shot at winning the Player of the Year title—although it would take some pretty impressive **Magic** players all putting up unimpressive numbers at those events. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw245_watanabe.jpg) 
+![](https://i.ormos.uk/18/2a/182af1ea8a89acfbe993981f9c0c55747584baed61c698e173187ad36a5a9532.jpg)
 
 *Watanabe* 
 
@@ -93,7 +93,7 @@ Let's take a look at the top of the standings heading into the weekend:
 
 What was once a comfortable lead has become a tad snug for the two-time winner of the title. I have extended the list to the Top 12 players, although someone like Martin Juza or Brian Kibler would need some very strong finishes to close an 18-point gap, with Yuuya presumably playing in two events as well. Stark is the only player with a puncher's chance of passing Watanabe in Portland, but even just a Top 8 or Top 16 could close precious ground for the others.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw245_juza_kibler.jpg) 
+![](https://i.ormos.uk/ee/a3/eea3136167a6cdcdcba27410a50029e3004477a7e437ddc76a0397d19e7551de.jpg)
 
 *Juza* 
 
@@ -109,7 +109,7 @@ The Player of the Year title is prestigious—and winning for a third time would
 
 It is not inconceivable that Pro Tour Hall of Famer Shuhei Nakamura could catch and pass Watanabe, as 14 points over two events is not a stretch for someone with twenty Grand Prix Top 8s (including five wins) and five Pro Tour Top 8s in his career. He has not had a Top 8 at the Pro Tour level since his 2008 finish at [Pro Tour Hollywood](/en/events/2008/pthol08/gindy-puts-name-in-lights). He does have two Grand Prix wins this season—one after defeating a tremendous Top 8 bracket in [Costa Rica](/en/events/2012/gpcr12/shuhei-nakamura-trophy-summoner-adept-in-costa-rica) and the other just one month later in [Philadelphia](/en/events/2012/gpphi12/nakamura-storms-back-from-0-2-to-take-gp-philadelphia), navigating through another loaded Top 8. Shouta Yasooka, Watanabe's opponent from the finals of last year's Players Championship, could win both a GP and finish 2nd at PT *Dragon's Maze* and not pass Watanabe. The only way Yasooka is alive in the race is to win both events—which would bring him to 69 points—and not have Watanabe finish in the Top 25 of the Pro Tour or pick up some extra points in a GP. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw245_nakamura.jpg) 
+![](https://i.ormos.uk/8b/05/8b05a2744cab1fd7adebccad1dff669692285582682a8f72242f2cd9f1727eef.jpg)
 
 *Nakamura* 
 
@@ -125,7 +125,7 @@ On the ChannelFireball side we have Ben Stark, Josh Utter-Leyton, Eric Froehlich
 
 If it is going to be hard to get an edge on deck choice I would always look to Conley Woods to make some noise, but he has the third-steepest hill to climb among the contenders, needing 19 points to just catch Stark's current point total. Theoretically, Luis Scott-Vargas is in a slightly "better" position than Yasooka, who we talked about in the Japanese race. Catching Ben Stark is not the task that LSV—not Thompson, Woods, and Duke—will be focused on these next two weekends, as he needs to cobble together 13 points or he will not hit Platinum for next season. For Duke and Woods, they need to find 8 points, while Thompson needs 7. A Modern Top 16 in Portland would go a long way to relieving some of the pressure on these players as they fly down the coast to San Diego. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw245_woods_vargas.jpg) 
+![](https://i.ormos.uk/f8/08/f808252367b147f6e840527bd713876384785441400765c9f04ef53c71f86e6d.jpg)
 
 *Woods* 
 
@@ -142,7 +142,7 @@ Brazil's captaincy seemed like a foregone conclusion given how far ahead of his 
 
 Willy Edel has been having a resurgent season after coming out of the gates strong in the mid-2000s and he is comfortably ahead of both Carvalho and da Rosa—but it is not insurmountable. No offense to Carvalho, but all eyes will be on Paulo if he is anywhere near the top tables as the event hits the last legs of Block Constructed. In order to pull off the seemingly impossible task, Paulo is going to need to win the event—a 2nd-place finish will not cut it—and have a strong showing in Portland, with Edel failing to get out of the blocks.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw245_carvalho_rosa_2.jpg) 
+![](https://i.ormos.uk/e9/58/e9581596bc250a54abf5daaa93b1dbcb13ede90b613f8483d44bc1e3ccfa2a8e.jpg)
 
 *Carvalho* 
 
@@ -159,7 +159,7 @@ Stanislav Cifka had been doing well previous to his win at [Pro Tour *Return to 
 
 Lukas Jaklovsky is a player who has seemed poised to break out for the past couple of seasons and while 18 points is a strong wind to be running against, should he have a similar weekend to the one Cifka had at the start of the season, both Cifka and Juza could be watching him pass them at the finish line. At the very least, Jaklovsky is looking to assemble the 15 points to get above the Platinum threshold heading into next season.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw245_jaklovsky_cifka.jpg) 
+![](https://i.ormos.uk/b3/0b/b30b479dac837dcc6090691dbf0ee70045a80a448ae31f6a4a4cf665b5b9e94e.jpg)
 
 *Jaklovsky* 
 
@@ -176,7 +176,7 @@ In an interview with Nathan Holt for the most recent edition of [Walking the Pla
 
 We also see some of the new talent Levy is hoping to see step up their game in the coming seasons to return France to its place as one of the game's powerhouse nations. Jérémy Dezani could make a statement about the future of French **Magic** players by passing Nassif and Levy—two of the four HoFers from that country—and captaining the National team. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw245_levy_dezani.jpg) 
+![](https://i.ormos.uk/2e/78/2e78f24233ed0958559fe5429c25fe651ce59b61dca3b721d064b32ee9474819.jpg)
 
 *Levy* 
 
@@ -193,7 +193,7 @@ In England, [Pro Tour *Return to Ravnica*](/en/events/2012/ptrtr12/cifka-savors-
 
 It is not like Bland has not closed out a season strongly before. Bland was relatively unknown heading into the final weekends of the 2011 season but put up a 2nd-place finish at [Grand Prix San Diego](/en/events/2011/gpsd11/the-shahar-thing-grand-prix-san-diego) and then repeated that finish in the [World Championship in San Francisco](/en/events/2011/worlds11/japan-stands-tall-at-worlds-again). Even a couple of Top 16 finishes by either of these players would be enough to pass Sajgalik, who is not qualified for [Pro Tour *Dragon's Maze*](/en/events/2013/dragonsmaze13/pro-tour-dragons-maze-event-information) and will be standing pat on his 23 points. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw245_bland_sajgalik.jpg) 
+![](https://i.ormos.uk/8e/8f/8e8f66a68b1846bd6eebdbe299b28e6ece975ed3a53360f52706b642a059f187.jpg)
 
 *Bland* 
 
@@ -210,7 +210,7 @@ At the end of last season we saw another relatively unknown player catapult into
 
 Jon Stern is coming off a strong Top 16 finish at [Pro Tour *Gatecrash*](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour) but fending off Hayne in a Block Constructed tournament is going to be tough. Hayne also has his Grand Prix game on coming off of a Top 4 finish in the Legacy Grand Prix in [Strasbourg](/en/events/2013/gpstr13/danes-make-their-mark-in-strasbourg). Lucas Siow is the lone player on this list not qualified for the event. Both Maksym Gryn and Sebastian Denno won PTQs to qualify for this one and have a chance to let their blue envelope ride with a shot at the [World **Magic** Cup](/en/articles/event-coverage/undated/2013-world-magic-cup). 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw245_stern_hayne.jpg) 
+![](https://i.ormos.uk/2b/33/2b330bcb78c0c780e9ec4f8c7150138798762f1907e0668b7f6eed68af3e9648.jpg)
 
 *Stern* 
 
@@ -221,7 +221,7 @@ Jon Stern is coming off a strong Top 16 finish at [Pro Tour *Gatecrash*](/en/eve
 
 One player will also lock up a seat at the World Championship, which is awarded along with the $40,000 for winning the Pro Tour. Also to be settled in the waning rounds of San Diego will be the regional invites as well as the at-large bids. Don't miss a minute of the Pro Tour coverage in two weeks, which will be coming to you live all weekend long. And to whet your appetite, you can tune in to video and text coverage of the Modern GP in Portland or check out the text coverage of Beijing's Block Limited GP. *Dragon's Maze* has been released into the format and it will be our first chance to see the new cards in action. 
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueBegin_Top.jpg) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueBegin_LeftOfButton_01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueBegin_Button_01_Static.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueBegin_RightOfButton_01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueBegin_Bottom_Static.jpg)](https://web.archive.org/web/20130624062833/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo) 
+![](https://i.ormos.uk/fe/62/fe625bd619d26ba17007768470c630c54cf439d1bac6b0afdca9a17bd2024ccf.jpg) ![](https://i.ormos.uk/07/63/0763af8f794f97a3c7b305c5a1c7827a35a3f7f8c37821c385f592d88e4c3afb.jpg) [![](https://i.ormos.uk/16/3e/163e75ea566f1de7ab73f25fe19e205e42a2623d9893e800aabe01a4e278b167.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](https://i.ormos.uk/9b/b5/9bb50346446fa77eae5aa0160934c2d7d4dc0ad5101e196c1bd99ceb73cae49a.jpg) [![](https://i.ormos.uk/c1/08/c1085121f359029653c96f6852bbd6de21d42eb3f6474a49ef7f561698e314cf.jpg)](https://web.archive.org/web/20130624062833/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo)
 
   
   
@@ -229,7 +229,7 @@ One player will also lock up a seat at the World Championship, which is awarded 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
 
  
 

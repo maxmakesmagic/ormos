@@ -67,11 +67,11 @@ But that title—while tantalizing—is only part of the prize. Today, I'm going
 
 First up is a little something you might have already seen—a Champion playmat with the full map of Ixalan on it! This goes only to the big winner.
 
-![](https://media.wizards.com/2017/images/daily/BzvMpvQJFx.png)
+![](https://i.ormos.uk/ac/64/ac646f068600521b24113df62bb8080955aa8b887c89988cb2ccee7a7fe2dba0.png)
 
 Next up are deck boxes for the Top 8, featuring new art from *Rivals of Ixalan*:
 
-![](https://media.wizards.com/2017/images/daily/hssImDWla2.png)
+![](https://i.ormos.uk/e8/b2/e8b234a4d4d3aeece00e1e7d20ae57256d21570c119b04609aff02b24ac4ae81.png)
 
 And, finally, the part you all actually came here to see, is the full-art card from *Rivals of Ixalan* you can receive just for participating—and it's a freakin' Elder Dinosaur. World, meet Ghalta, Primal Hunger.
 

@@ -84,17 +84,17 @@ Innistrad was a flavorful, top-down world that was incredibly popular. As a resu
 
 And most recently, with Dominaria, you've said for years you want to return, so we went back. And if early signs are any indication, it's going to be wildly successful.
 
-![](https://media.wizards.com/2018/images/daily/0oPBuzKgFB.png)
+![](https://i.ormos.uk/4a/23/4a23fda9cf9ac65198ccf94f4a9fbeaec4cca772b2d4ae2082940f40c5e05951.png)
 
-![](https://media.wizards.com/2018/images/daily/kvXqDJIpIr.png)
+![](https://i.ormos.uk/72/bc/72bc352c8641d217a923e20ede1d13cc6707d69baedb019477b34e492fb68c79.png)
 
-![](https://media.wizards.com/2018/images/daily/CwxsTOYNZl.png)
+![](https://i.ormos.uk/35/c0/35c0cfa9db0d3ca271e74db0bb325ad0172cf39a619040ccb89cf3a06ffff93d.png)
 
 And this kind of feedback has evolved quite a bit. It used to be—as some of you may remember—that when you bought tournament packs (an old product used for Sealed Deck events), inside you'd find a little paper insert asking you to write down your feedback on the set and mail it back to Wizards.
 
 Can you imagine that?
 
-![](https://media.wizards.com/2018/images/daily/IdxHUaAcYo.jpg)
+![](https://i.ormos.uk/37/ed/37ed8fd7f05ddb563b856f835e6bbf2bc4bb0397bf7946a95f9909793ec0a6b4.jpg)
 
 Well, we've come a long way.
 
@@ -118,19 +118,19 @@ For example, in 2006, if you were a *Magic* player and wanted to get cards in pa
 
 I call this "The Expansion Era." Because really, that's all there was—expansion sets.
 
-![](https://media.wizards.com/2018/images/daily/UpywBmNFrr.png)
+![](https://i.ormos.uk/b7/39/b73968b2051dbff1520f36d84790a5ce298e4db366b54c63d4f37f4dba27baad.png)
 
-![](https://media.wizards.com/2018/images/daily/bLUo3sWq90.png)
+![](https://i.ormos.uk/3a/c6/3ac640cf94c9ad974047a34ae81d30722a83f8dbdd55469ccc31d9a8795a5c77.png)
 
-![](https://media.wizards.com/2018/images/daily/L5Wg6XVSGl.png)
+![](https://i.ormos.uk/a4/59/a459e54f7cef31737a439ef1a9a8fabbc900cf1d19457a1b871329f2ee4f82fe.png)
 
-![](https://media.wizards.com/2018/images/daily/FLjnYpsGbf.png)
+![](https://i.ormos.uk/55/0a/550a8155f906884cb408f733d43e72d89a7cb0a0a5e498c9895468d15f7b0555.png)
 
 So what changed in 2007? The schedule looked very similar. In paper, we released *Planar Chaos*, *Future Sight*, *Tenth Edition*, and *Lorwyn*.
 
 But toward the end of the year, one very special thing was released. This little beauty:
 
-![](https://media.wizards.com/2018/images/daily/g1tS6BC8Uj.png)
+![](https://i.ormos.uk/ed/2d/ed2d81a0e0bdc597fb7e3daf5f87354896875b12fd4c4e2c8ecc2cfa07fcd9ac.png)
 
 And this is where the second era begins, "The Deck Era."
 
@@ -138,9 +138,9 @@ The very first Duel Decks release, *Elves vs. Goblins*, is what, in my mind, kic
 
 These were all preconstructed decks, and quite popular. Eventually, it expanded into the third era: "The Draft Era." This started with *Modern Masters*, and hot on its heels was *Conspiracy*.
 
-![](https://media.wizards.com/2018/images/daily/THbVhwjBXn.png)
+![](https://i.ormos.uk/4b/af/4baf26f4b9dc2e1949b640a8db92f632ce32d614f26b5dec67253b858f9aa62e.png)
 
-![](https://media.wizards.com/2018/images/daily/WzlUEKItcZ.png)
+![](https://i.ormos.uk/bc/72/bc72956ceb3714b36457a2c7b59622f627c9f87ec5c0e64aa8db3a71ea6f4aac.png)
 
 These are fully draftable products, full of unique cards players wanted for casual play as well as Eternal formats. That was a brand-new thing for paper! (*Magic Online* pioneered them a bit with *Masters Edition* releases.) And now these are cornerstones of your *Magic* year. Players wonder what the innovation booster release each year will be.
 
@@ -158,7 +158,7 @@ The difference now is that we are doing tests of different products to see how t
 
 Let me start with a current example. If you've been playing *Magic* recently, there's a good chance you've seen these:
 
-![](https://media.wizards.com/2018/images/daily/l2GBfeq7dF.png)
+![](https://i.ormos.uk/77/05/77059aebb75e93949374123d9f2fbadf71bf29df6a3ba6898a16b51176726897.png)
 
 These Challenger Decks were something new for us: a powerful, ready to play out of the box, competitive Standard deck. And, though they've been a big hit, we truly weren't entirely sure how players were going to react to them before we released them.
 
@@ -190,7 +190,7 @@ Starting in this era, we're trying some things out in small, targeted markets be
 
 For example, if you've been keeping your ear to the ground (or, perhaps, your eyes to the shelves), you may have noticed some of these showing up in Walmart stores:
 
-![](https://media.wizards.com/2018/images/daily/vCYMpQYVgR.png)
+![](https://i.ormos.uk/0b/b4/0bb49670b6cd0bd8a6577e19e46c5082e9c6d7274e377184e6bd49bf843da492.png)
 
 This is something new we're trying with *Dominaria*, in a few hundred Walmart stores. These are theme boosters!
 

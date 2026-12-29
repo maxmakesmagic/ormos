@@ -99,7 +99,7 @@ render_recovery:
 ---
 If you have been anywhere near Facebook, Twitter, or the various independent sites that focus on **Magic,** then you are probably already aware that the ballots for the 2010 class of the [**Magic** Pro Tour Hall of Fame](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2) were sent out early this week. Judging by the early clamor, there are a couple of names new to the ballot that are slam dunks for inclusion alongside the likes of Jon Finkel, Bob Maher, Kai Budde and other past inductees. There does not, however, seem to be five new names—the number of votes each committee member receives—and that may open the door for some number of players who have been left out on past ballots to catch up this year. 
 
-[![](http://media.wizards.com/images/magic/daily/twtw/twtw102_hafBanner.jpg)](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2) 
+[![](https://i.ormos.uk/10/31/10316626ebc8a6e307298d62b825549a66881f241168639806887538934de5a7.jpg)](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2)
 
   
 
@@ -141,13 +141,13 @@ There are six different players on that list who have won a Pro Tour, another tw
 
 For me, the Pro Tour Hall of Fame is largely about Pro Tour performance. It is not the Grand Prix Hall of Fame, otherwise Alex Shvartsman would already be enshrined and Masahiko Morita, who has won four Grand Prix of sixteen Top 8 appearances, would be working on his acceptance speech. Despite being one of the most dominant players on the Grand Prix circuit and posting impressive numbers on the Pro Tour—he is 7th on the ballot this year in Median Finish—Morita has never stepped on the Sunday stage at the Pro Tour level.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw102_alexAndMorita.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Alex Shvartsman, Masahiko Morita</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/ce/14/ce143fbb43dbdfb629f81d03aa7a4066bd12ad4807d5f683a220965a2bf5b60e.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Alex Shvartsman, Masahiko Morita</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
 If you are looking at the numbers of Pro Tour Top 8s that a player has racked up, it is hard to ignore the nine Top 8s that Gabriel Nassif has accrued in forty-six attempts. That is just a hair under a 20% rate of making the Top 8 every time he shows up for a Pro Tour. If he makes his tenth Top 8 within the next four events he will nudge into the twenties in terms of percentage. And even when Nassif does not make Top 8, he is doing well and finishing in the money. His peak three-year median finish—taking into account his best three-year run of Pro Tours—is 46th. His median finish for the other seven years? 46th. His three-year median is exactly the same as his 10-year median finish. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw102_nassif.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Gabriel Nassif</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/99/66/9966d17eb85eb82220417c41be0aed60f97af2bfac4b550fac50c095a051c115.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Gabriel Nassif</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -167,7 +167,7 @@ He is a former Player of the Year, the shot-calling winner of Pro Tour–Kyoto 2
 
 The next logical candidate is Tomoharu Saito, fresh off of his sixteenth Grand Prix Top 8 and his fourth victory last weekend. Add to that his five Pro Tour Top 8s, which includes his victory in Charleston, his being one of the rare Japanese players who is writing about the game for a worldwide audience, and his Player of the Year title (not to mention a very real possibility that he will win that title again this year!) and you have a slam-dunk candidate for the Hall of Fame. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw102_saito.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Tomoharu Saito</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/c7/e8/c7e8077316797b59a3f3a66f381586ce5eb8c2c24a91f0b2f7bf7be3d40ef06b.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Tomoharu Saito</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -177,7 +177,7 @@ I did vote for Bob Maher, Jr. in his first year of eligibility and he had been s
 
 Going down the list in order of Pro Tour Top 8 finishes is Anton Jonsson—someone I thought would be getting a little more buzz as a candidate. Former coverage reporter Ted Knutson recently wrote a note on Facebook urging those with a Hall of Fame vote to consider the Limited specialist from Sweden. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw102_anton.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Anton Jonsson</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/0c/32/0c3257012a996b4a5b95fb7d5f9d6853ed664dabca2138b669355d0b5a702ba3.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Anton Jonsson</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -187,7 +187,7 @@ In the post Ted pointed to the five Pro Tour Top 8s and eight Grand Prix Top 8s.
 
 Guillaume Wafo-Tapa is a player that I would not be surprised to see step onto that stage in Chiba, although he does not get my vote this year. What is especially notable about the Pro Tour–Yokohama winner was his peak median finish of 22nd. That number is by far the best of any player coming onto the ballot this season. What is startling is the disparity between that and his median finish when you factor in results from the other seven seasons—which is 103rd. If Mattias Jorstedt, who had an amazing run concentrated in a few seasons, is not getting into the Hall of Fame—and he actually fell off the ballot this year—then I cannot see what GWT has done so far that sums up to a Hall of Fame career. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw102_wafo.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Guillaume Wafo-Tapa</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/39/1a/391a4c75efc5aa58a52367293318c8a565a288d846171626dad48855bc9bb641.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Guillaume Wafo-Tapa</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -199,7 +199,7 @@ Besides, this really does seem to be the year of the catch-up ballot. Guillaume 
 
 Mike has been very vocal about his ballot and in trying to get as many other committee members to align their votes to get as many players as possible onto the stage in Chiba to accept their rings. There was a change to the voting rules a few years ago that means players must appear on 40% of the ballots to get into the Hall as opposed to the Top 5 vote-getters earning the honor from the first three seasons. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw102_rings.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Pro Tour Hall of Fame 2008 inductees: Dirk Baberowski, Mike Turian, Jelger Wiegersma, Ben Rubin, and Olivier Ruel.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/7d/15/7d152ef655b02e348664a7bba8eca99a289cf5cdb83f0cd096599b4ae972e728.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Pro Tour Hall of Fame 2008 inductees: Dirk Baberowski, Mike Turian, Jelger Wiegersma, Ben Rubin, and Olivier Ruel.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -211,19 +211,19 @@ As for his votes for Steve O'Mahoney-Schwartz and Chris Pikula:
 
 "Even if you are going to be so myopic to just sort by stats, Steve has a better resume than many people already in the Hall and he got screwed by the rules change," said Mike. "He finished fourth last year and did not get into the Hall of Fame. The fact of the matter is, that at the time of his retirement he was the second best player in the World. Can he compete today? He has played in two tournaments since he retired and in one of them he won a Grand Prix." 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw102_steve.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Steve O'Mahoney-Schwartz</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/e7/d0/e7d0047724f5eb4210f0aa8959321ff075b3b3562d2f1528bfd02a2e73fc8ac6.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Steve O'Mahoney-Schwartz</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
 "Pikula has had a couple of times where he was the odd man out. He is the best argument for why we have a voting committee and don't just use the spreadsheet, but I think that it is pretty clear that he was one of the best players. Anyone who doesn't think he was one of the best simply never saw him play. Plus, Chris always held himself to a higher ideal than the rest of the room. He had two Top 8s when there had only been five Pro Tours."
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw102_chris.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Chris Pikula</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/51/80/51804d1a5b8da91282ecb2f07b172b0cf1b966ea38d03939c0a367942a52b8ea.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Chris Pikula</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
 While Mike and Jon have been banging the drum for Steve and Chris, and Kibler bangs his own drum by playing the best **Magic** of his career, Bram Snepvangers has been the focus of an effort by the Dutch **Magic** community to get him into the Hall of Fame. Bram has been on the ballot for years and has more Pro Points than any player from those previous classes that is not in the Hall of Fame. For the European community Bram is much more than the sum of his points though. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw102_bram.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Bram Snepvangers</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/4d/c2/4dc218f493dc01c8e00fb3cb9f7b6fdaf9b4ced18045e08a80d321394bea33cb.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Bram Snepvangers</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -233,7 +233,7 @@ There was a point when Tsuyoshi Ikeda and Brian Kibler were battling in Austin w
 
 If you take a quick scan of the players on this year's ballot you will notice an influx of seven Japanese players—a number that is likely to continue to rise with each ballot. It is because of the early success and community efforts of players like Ikeda that the Japanese **Magic** community has been able to flourish. According to Japan Territory Manager Ron Foster, there was a sea change in the Japanese **Magic** community a little more than ten years ago that saw players put aside personal and regional rivalries and begin to emulate the team building that they saw going on in Europe and America. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw102_ikeda.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Tsuyoshi Ikeda</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/6a/7d/6a7df9aa2e50e54785711c71859d49ea80d6431f76d76a80aacb3cbab34a689b.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Tsuyoshi Ikeda</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 

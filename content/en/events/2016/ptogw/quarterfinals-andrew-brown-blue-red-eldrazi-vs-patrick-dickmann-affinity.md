@@ -67,7 +67,7 @@ Dickmann tried to joke with Brown a bit before the match. "We were going to test
 
 "I'm just happy to be here," he continued. I won some games yesterday that I had no business winning. I even had an opponent cast [Shatter](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter)storm, leaving me with no cards in hand and nothing but three [Darksteel Citadel](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Citadel) in play. I won that game."
 
-![](http://media.wizards.com/2016/events/ptogw/qf_brown_dickmann.jpg)  
+![](https://i.ormos.uk/f1/c2/f1c28d3f912bf60d537267471990e13a12f8695bc592a2fa4d9674f2f98d2a3b.jpg)\
 *Andrew Brown was playing his team's talk of the tournament: Blue-Red Eldrazi. However, he faced a difficult opponent in Patrick Dickmann, renowned for his skill and his love of Modern.*
 
 It was an exciting story, but Brown was more interested in the task at hand.
@@ -98,7 +98,7 @@ Dickmann smiled. "You'll notice the life pads don't have a Game 4 either. The wr
 
 In the second game, Brown got things started with [Eldrazi Mimic](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Mimic) again. He heated things up with [Eldrazi Obligator](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Obligator) and got in for 6 damage, but Dickmann had [Whipflare](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whipflare) and was able to kill two of Brown's threats for a single 2-mana card.
 
-![](http://media.wizards.com/2016/events/ptogw/qf_dickmann.jpg)  
+![](https://i.ormos.uk/a7/de/a7dee0b144d8a0b1d644b5492e4b1164531b65bb6a20ddd17a853b27b0a1364b.jpg)\
 *Dickmann's experience and preparation with Affinity ensured he was strongly positioned against this weekend's field.*
 
 Brown tried to recoup with [Ruination Guide](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruination+Guide), and Dickmann couldn't find any aggression as he played out [Spellskite](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite), which was actually a somewhat impressive blocker given the composition of Brown's deck.
@@ -111,7 +111,7 @@ Brown continued to draw land and couldn't find a threat to put pressure on Dickm
 
 Brown only had a [Chalice of the Void](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void), which he played for one. Dickmann unloaded [Steel Overseer](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Overseer) with a pair of [Ornithopter](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter) from his hand. Finally, Brown was able to find [Reality Smasher](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Smasher) and try to turn the tides of battle.
 
-![](http://media.wizards.com/2016/events/ptogw/qf_brown.jpg)  
+![](https://i.ormos.uk/c3/67/c367c1ed6c8e3b3bd80cbf7fd34492324e967a200ec6de2299f695f3fe4ac996.jpg)\
 *Brown wasn't down for the count, and pressed on.*
 
 Dickmann wasn't going to be playing around the third copy of [Hurkyl's Recall](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hurkyl%27s+Recall), and he decided to sacrifice a slew of artifacts to his [Arcbound Ravager](https://web.archive.org/web/20160207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) to get in for lethal damage, and it looked as if his prediction of a three-game victory wasn't too farfetched.

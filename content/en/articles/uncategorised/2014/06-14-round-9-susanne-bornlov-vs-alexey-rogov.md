@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Sweden's Susanne Bornelöv has managed to win all of her games yesterday, leaving her with a perfect 8 - 0 record. Her G/B Devotion deck was working like a well-oiled machine and it hadn't failed her so far.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/fm9-susanne-bornelov.jpg)
+![](https://i.ormos.uk/79/3a/793aa74bbfc12877d7720e887b5c8d37076a009e540b9f1ddf999b0fd1f63eb1.jpg)
 
 *Susanne Bornelöv was sporting a perfect record yesterday!* 
 
@@ -56,7 +56,7 @@ It would be a first for both of these players to advance to the top 8 of a Grand
 
 Bornelöv tried to cripple Rogov's deck with two [Thoughtseize](https://web.archive.org/web/20140614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) in the first game, revealing this hand after the first activation:
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/fm9-thoughtseize-game-1.jpg)
+![](https://i.ormos.uk/0c/9f/0c9f398eefe2e57e103a890aefbfea078ee1df2daf85efca2e7957f2fd2594d5.jpg)
 
 *Rogov was off to a great start despite getting [Thoughtseize](https://web.archive.org/web/20140614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)d!* 
 
@@ -72,7 +72,7 @@ Rogov was running low on cards, but with [Elvish Mystic](https://web.archive.org
 
 Once again, Bornelöv found a [Thoughtseize](https://web.archive.org/web/20140614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) among the cards in her opening hand.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/fm9-thoughtseize-game-2.jpg)
+![](https://i.ormos.uk/3b/e7/3be7e6a446f8cd9c56c988cc5ed871ad242a9d15d3cc667eb6ac2f5f77ce81e3.jpg)
 
 *[Sylvan Caryatid](https://web.archive.org/web/20140614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) got sent to the graveyard.* 
 
@@ -88,7 +88,7 @@ Rogov needed a big draw; he must have prayed to the gods all night since his dec
 
 Bornelöv was thinking long and hard how to deal with the Planeswalker; she sent [Gray Merchant of Asphodel](https://web.archive.org/web/20140614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel) into it and it connected. It was still on the field, however.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/fm9-xenagos-game2.jpg)
+![](https://i.ormos.uk/38/7f/387f6f8e8d0814c91c5edff5aedfc53e726fcb56a35a937ba3335e81ee8332d0.jpg)
 
 *Rogov came back with [Xenagos, the Reveler](https://web.archive.org/web/20140614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+the+Reveler)* 
 
@@ -96,7 +96,7 @@ Over the course of the following turns, Bornelöv tried to get rid of the Planes
 
 Rogov was hanging in the ropes, but as long as his Planeswalker could do its dirty work, there was no reason for him to complain. Finally, he found [Domri Rade](https://web.archive.org/web/20140614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domri+Rade), but [Abrupt Decay](https://web.archive.org/web/20140614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay) dealt with it momentarily.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/fm9-domri-rade-game-2.jpg)
+![](https://i.ormos.uk/69/3f/693fa0d860175d6bf7e5384877f2c1c2f8569e2c99e375cde73b625ebda408a5.jpg)
 
 *Rogov's [Domri Rade](https://web.archive.org/web/20140614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domri+Rade) couldn't put in as much work as his other Planeswalker!* 
 
@@ -104,6 +104,6 @@ Bornelöv wasn't holding on to much more and when Rogov found [Courser of Kruphi
 
 She was desperately looking for answers, but her deck wouldn't provide her with them. Rogov was now up on 3 tokens and when he declared attacks, Bornelöv just said "That's it. Good luck for the next rounds!"
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpmos14/fm9-alexey-rogov.jpg)
+![](https://i.ormos.uk/3a/fa/3afac30c41ffbc949ddae59549b0faf3669781eef95c0c6f875f472df255161c.jpg)
 
 *Alexey Rogov ends Susanne Bornlöv's victory streak!*

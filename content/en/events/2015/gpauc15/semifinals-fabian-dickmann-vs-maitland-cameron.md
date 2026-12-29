@@ -60,7 +60,7 @@ Dickmann cast an [Alabaster Kirin](https://web.archive.org/web/20150315000000/ht
 
 **Cameron 1 - Dickmann 0** 
 
-![](http://media.wizards.com/2015/events/gpauc15/Semi_Maitland_Cameron.jpg)  
+![](https://i.ormos.uk/f1/59/f1595d73631a694753d53b5aed22bd6f5a7a7963382bd20bc67908cd52ce29b3.jpg)\
 *Maitland Cameron shuffles up.* 
 
 The second game was an aggro deck's worst nightmare, as Cameron played blocker after blocker. A [Typhoid Rats](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Typhoid+Rats), a [Disowned Ancestor](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disowned+Ancestor), and a [Rotting Mastodon](https://web.archive.org/web/20150315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rotting+Mastodon) all slowed Dickmann down.

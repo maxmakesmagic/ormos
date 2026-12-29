@@ -68,7 +68,7 @@ Wilson entered the arena with one of the format's more well-established—and fe
 
 While Wilson's deck adopted the control game, Duke's deck invented it. Settling on Esper Control for the tournament, Duke eschewed any of the dragons that sometimes accompany the archetype, and instead opted for a full suite of counterspells and removal. Outside of Jace, the only creatures in the main deck were a pair of [Arashin Cleric](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arashin+Cleric)s, while [Ugin, the Spirit Dragon](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon) (or occasionally an awakened land from [Planar Outburst](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Outburst)) did the hard lifting in terms of actually finishing off an opponent.
 
-![](http://media.wizards.com/2015/events/ptbfz/r13_duke_wilson.jpg)  
+![](https://i.ormos.uk/e9/d8/e9d815c45a72a34eeaf327b6144a0c6b29da6fdb683b9651ac2b64957e2b960a.jpg)\
 *Reid Duke and Jacob Wilson both had white and blue in their decks, but their third major color created a lot of key differences in deck choice.*
 
 # The Games
@@ -85,7 +85,7 @@ That created a small window for Wilson, and he took full advantage, casting anot
 
 With his back against the wall, Duke needed a big answer, and he found it in tapping out for [Ugin, the Spirit Dragon](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon), clearing away the board and leaving Ugin with three loyalty. Now it was Wilson who needed a perfect answer to stay in the game. He didn't disappoint, casting [Mantis Rider](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) and finishing off Ugin to swing things back the other way. Undeterred, Duke simply cast a second [Ugin, the Spirit Dragon](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon) and ticked it up to take out the Rider.
 
-![](http://media.wizards.com/2015/events/ptbfz/r13_duke.jpg)  
+![](https://i.ormos.uk/d2/fa/d2fa05c2bf505c4d7ead9f38fbf6fd528f567ba0453a71c8c1869fcb04adf08c.jpg)\
 *Yes. Three damage. Get that Mantis off the table.*
 
 That was the straw that broke the Mantis' back, and though Wilson tried valiantly to hang in the game, Duke was able to control the next few threats while working on Wilson's life total with Ugin. A few turns later, they were off to the second game.
@@ -98,7 +98,7 @@ Again it was [Planar Outburst](https://web.archive.org/web/20151017000000/http:/
 
 But Wilson wasn't worried about Duke gaining life. He refilled the board with creatures, and when Duke tapped out to bring back [Planar Outburst](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Outburst) with Jace, a [Disdainful Stroke](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disdainful+Stroke) allowed Wilson to knock Duke to just 3 life, a critical point since it meant a [Mantis Rider](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) could end the game on the spot.
 
-![](http://media.wizards.com/2015/events/ptbfz/r13_wilson.jpg)  
+![](https://i.ormos.uk/ab/67/ab67120ccd66e36a39a195893489ea85281d39993773053163543abe33b4277d.jpg)\
 *Knowing he's the aggressor in the matchup, Wilson couldn't let up in his games against Duke's Esper Control.*
 
 He had even better: [Kolaghan, the Storm's Fury](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kolaghan%2C+the+Storm%27s+Fury) was dashed in and sent a mighty army toward Duke. But again he had the perfect answers, in this case a pair of [Surge of Righteousness](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surge+of+Righteousness) to remove both [Mantis Rider](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) and the Dragonlord and finish the turn at 7 life.

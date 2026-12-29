@@ -115,7 +115,7 @@ Eventually, we started running playtests across Wizards, and had some of the hig
 
 And now I present it to you with *Dominaria* as Brawl!
 
-![Firesong and Sunspeaker](https://media.wizards.com/2018/images/daily/c4rd4r7_RUxqOLrnGK.jpg)
+![Firesong and Sunspeaker](https://i.ormos.uk/06/c4/06c4ce08890d27ef1f0064db1c06e279ac51db05d47ead9fd09c43b688310720.jpg)
 
 Firesong and Sunspeaker | Art by [Zoltan Boros](https://web.archive.org/web/20180322000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Zoltan%20Boros%22%5D)
 

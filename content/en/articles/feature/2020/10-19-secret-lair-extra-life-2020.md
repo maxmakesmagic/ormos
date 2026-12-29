@@ -98,7 +98,7 @@ The four premium foil alternate-art cards in this *Secret Lair* drop illustrate 
 
 *Secret Lair: Extra Life 2020* will be available to preorder on [secretlair.wizards.com](https://web.archive.org/web/20201019000000/https://secretlair.wizards.com/us) beginning 9 a.m. PT November 6 through 9 a.m. PT November 9. The drop will cost $60, and Wizards of the Coast will donate $30 to Extra Life benefiting Seattle Children's Hospital for each copy of *Secret Lair: Extra Life 2020* sold.
 
-![Extra Life 2020 product image](https://media.wizards.com/2020/images/daily/BzsebAz9hm.png)
+![Extra Life 2020 product image](https://i.ormos.uk/87/0c/870c51c596b2574789d4584e3d68f80d934c9db673687f4ecc53744a72af9a0d.png)
 
 # *Extra Life 2020* Playmats
 
@@ -106,13 +106,13 @@ The art on display in *Secret Lair:* *Extra Life 2020* is truly wonderful, and n
 
 These playmats will be available for $21.99 on [shop.ultrapro.com](https://shop.ultrapro.com/) for a limited time—the same dates as the *Secret Lair: Extra Life 2020* drop, November 6–9. A donation of $16 will be made to Extra Life for each playmat purchased.
 
-![Teferi's Protection playmat](https://media.wizards.com/2020/images/daily/HliClAi8hK.png)
+![Teferi's Protection playmat](https://i.ormos.uk/96/85/9685dbc5a49a1050d03c5d8f46bdc3adb86503ff39b02db4282bb9dc18901314.png)
 
-![Consecrated Sphinx playmat](https://media.wizards.com/2020/images/daily/ICDekAtKwR.png)
+![Consecrated Sphinx playmat](https://i.ormos.uk/1b/d4/1bd4986d81ccc7246c5482409e84431232292f3f1e1a6777b058a7466cb2f5fd.png)
 
-![Collected Company playmat](https://media.wizards.com/2020/images/daily/aKZJy1hZ0O.png)
+![Collected Company playmat](https://i.ormos.uk/1c/d5/1cd59a5f631f0e7548585d8ee43e1e0fa84b988981b88436fccd7c90a70d1ee4.png)
 
-![Amulet of Vigor playmat](https://media.wizards.com/2020/images/daily/34UteetUdx.png)
+![Amulet of Vigor playmat](https://i.ormos.uk/f4/e8/f4e88432cb9a225f6199a144bca2e8b28f57d6fc18111bfd279b9fa887b984bf.png)
 
 # Uncut Sheet Auctions
 
@@ -136,14 +136,14 @@ Did you think that was everything? There are more ways to participate coming, as
 
 We'll be offering an Extra Life logo sleeve on *MTG Arena* with the proceeds (*less transaction fees*) donated to Extra Life, benefiting Seattle Children's Hospital. This sleeve will be available November 6–9.
 
-![E.L. 2020 sleeve](https://media.wizards.com/2020/images/daily/9zQ1ItPwDQ.png)
+![E.L. 2020 sleeve](https://i.ormos.uk/fc/b5/fcb5c52429fdc30c65b67e6d6b7b4ee4118457acb6117ac018994b4ad9e6565e.png)
 
 And finally, we'll have Extra Life logo playmats and apparel available through the [MTG Pro Shop](https://mtgproshop.com/extra-life-shop/).
 
-![Extra Life 2020 Playmat](https://media.wizards.com/2020/images/daily/CwOSRsMGCt.png)
+![Extra Life 2020 Playmat](https://i.ormos.uk/84/a0/84a0740fb928a27434516a76db0e9948c6c2bd91e460b51250db8f7bb91e60b4.png)
 
-![Extra Life 2020 T-Shirts](https://media.wizards.com/2020/images/daily/bN0kVcML62.png)
+![Extra Life 2020 T-Shirts](https://i.ormos.uk/35/52/3552942556ebe3f384e5ec148643de010f4e0408ec2db11827d7e505bd0cb8e9.png)
 
-![Extra Life 2020 Enamel Pin](https://media.wizards.com/2020/images/daily/BmOVOLq7EC.png)
+![Extra Life 2020 Enamel Pin](https://i.ormos.uk/73/3b/733b92143b677faa7630a1077b5b20134e6cb6a20ce3afc51082154d4f630d20.png)
 
 That's a lot of ways to support Extra Life! We're extremely excited to make this the charity's biggest year ever, and we hope you'll join us in giving back over the coming weeks.

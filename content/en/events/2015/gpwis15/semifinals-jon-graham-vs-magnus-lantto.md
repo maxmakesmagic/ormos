@@ -58,7 +58,7 @@ Taking advantage of the best wall in Zendikar — [Fortified Rampart](https://we
 
 Across from him sat Magnus Lantto, who traveled to Grand Prix Madison from Sweden to compete in the same state as next week's Pro Tour *Battle for Zendikar.* He took down hall of famer Paul Rietzl in the quarterfinals, and was looking for another victory to face another in the finals, where Raphael Levy awaited after his own semifinal victory.
 
-**![](http://media.wizards.com/2015/events/gpwis15/GP_MADISON_15_LANTTO.jpg)**  
+**![](https://i.ormos.uk/39/8f/398f70c6e648a872660f5cf339e1ee241094dd6ccb610889c37b450376cc4e95.jpg)**\
 *Magnus Lantto looked to secure an all-Europe final, which he would do with a win over Jon Graham in the semifinals.*
 
 # The Games
@@ -75,7 +75,7 @@ It was Lantto who found it first, casting [Valakut Invoker](https://web.archive.
 
 The next game featured a much better start for Graham, who had [Coralhelm Guide](https://web.archive.org/web/20151012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coralhelm+Guide) on the second turn and [Makindi Patrol](https://web.archive.org/web/20151012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Makindi+Patrol) followed up. The start was somewhat held in check by [Herald of Kozilek](https://web.archive.org/web/20151012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herald+of+Kozilek) for Lantto, but after [Fortified Rampart](https://web.archive.org/web/20151012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fortified+Rampart) arrived to hold down the fort the hard-to-pin-down Merfolk simply made itself unblockable and continued to chip away at Lantto's life total. [Drowner of Hope](https://web.archive.org/web/20151012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drowner+of+Hope) bought Lantto a turn, but that was all as Graham snuck in the last points of damage and sent the pair into a decider.
 
-**![](http://media.wizards.com/2015/events/gpwis15/GP_MADISON_15_Graham.jpg)**  
+**![](https://i.ormos.uk/77/8a/778a39a2b8ac9690f9b6a213a93f049fcead7a865c2c2ce8f3e4ff6d33ecc3ae.jpg)**\
 *Graham's army of fliers had served him well all day, and now he stood just one match away from the finals.*
 
 The third game featured familiar starts, as Graham led with [Fortified Rampart](https://web.archive.org/web/20151012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fortified+Rampart) and Lantto responded in turn with [Herald of Kozilek](https://web.archive.org/web/20151012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herald+of+Kozilek). The white-blue player tried to take to the skies with [Eldrazi Skyspawner](https://web.archive.org/web/20151012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Skyspawner), but [Boiling Earth](https://web.archive.org/web/20151012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boiling+Earth) took down both it and its companion. That curved perfectly into a fifth-turn [Deathless Behemoth](https://web.archive.org/web/20151012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathless+Behemoth) for Lantto, and with that he finally had an all-important Rampart breaker.

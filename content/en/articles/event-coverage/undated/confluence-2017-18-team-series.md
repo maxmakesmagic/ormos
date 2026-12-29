@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/Confluence_Team.jpg)
+![](https://i.ormos.uk/74/2c/742c05dfd9bea137060ebda905fff6809bdfa10aafab1c5d3f48ec366b5d0796.jpg)
 
 Confluence is a combo of players primarily based out of Hong Kong who are seeking to turn their Pro Tour qualifications into a little bit more for the 2017–18 season.
 

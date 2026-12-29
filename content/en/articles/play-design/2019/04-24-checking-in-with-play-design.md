@@ -91,43 +91,43 @@ The way we think about designing *Magic* has grown and evolved as well, but we'l
 
 **Ian Duke**
 
-![](https://media.wizards.com/2019/images/daily/PD20190424_Duke.jpg)
+![](https://i.ormos.uk/a8/f2/a8f2a821a0d6bfa271ca8b048dcfa6cbde48421f93df916a466ae63c8d406e44.jpg)
 
 The incredible technical lead of Play Design, Ian's in charge of what the cards do at the end of the day and guides the philosophy of how we balance the game and interweave our sets to form awesome environments. Ian covers a lot of ground between working on sets, leading and arbitrating card discussions, and liaising with Arena. His experience as a veteran booster set lead is a huge asset to the team.
 
 **Adam Prosak**
 
-![](https://media.wizards.com/2019/images/daily/PD20190424_Prosak.jpg)
+![](https://i.ormos.uk/4f/3f/4f3f4ccedac103b049ee984420db2ae04d9305bc7d20f400b5258d6a252af49c.jpg)
 
 After a lengthy sabbatical leading *Modern Horizons*, Adam returned to the fold before another sabbatical leading another booster set (he's about a third of the way through that one). *Magic*'s design has a lot of designers working on a huge variety of things, but Adam is one of the most hybridized between Play Design and Set Design. He also takes it upon himself to ensure that every single new recruit to the design group finds a comfortable and welcoming home.
 
 **Andrew Brown**
 
-![](https://media.wizards.com/2019/images/daily/PD20190424_Brown.jpg)
+![](https://i.ormos.uk/2e/4c/2e4cd1dba92175208776c90223990817be73e0d68fa4b65c605a6baa3372ce8f.jpg)
 
 Evolving into one of the main pillars of Play Design as our trusty lieutenant, Andrew's skill at knowing which cards to tweak and how is remarkable. He's also the designer most likely to know the purpose and place for every card in all five(ish) sets in flight at all times off the top of his head. His expertise in deck building and play continue to shine bright.
 
 **Melissa DeTora**
 
-![](https://media.wizards.com/2019/images/daily/PD20190424_DeTora.jpg)
+![](https://i.ormos.uk/e4/92/e492cc07aa6681ff4149b2992c2883129fbaee25f07165194d29835fb532f6fe.jpg)
 
 A longtime mainstay of the [Future Future League](/en/articles/play-design/2017/07-07-designing-hour-of-devastation-cards-to-meet-ffl-goals), Melissa contributes greatly to our exploration of formats and excels at balancing the needs of competitive and casual play. She has some of the most varied interests and responsibilities, working on nearly all our oddball formats and helping test our Japanese card game, *Duel Masters*. She's also one of our most prominent public personas, between streaming, writing, social media, and traveling to events.
 
 **Michael Majors**
 
-![](https://media.wizards.com/2019/images/daily/PD20190424_Majors.jpg)
+![](https://i.ormos.uk/3a/87/3a87d59c1afa7215c526226a753f20b007453100db6ba2b43485840f5ab54a58.jpg)
 
 Our foremost deck builder and a keen mind for analyzing formats, Michael's insight is invaluable. Beyond our core Play Design work, he's often parachuted in to help us figure out complicated problems in never-before-investigated formats we're experimenting and tinkering with.
 
 **Donald Smith, Jr.**
 
-![](https://media.wizards.com/2019/images/daily/PD20190424_Smith.jpg)
+![](https://i.ormos.uk/9d/1f/9d1f3599d5e67e3a9942b4fba8ef72b22b8199716e599b9d618a6d181f91e69f.jpg)
 
 The newest full-time designer, fresh off the Platinum life, Donald is perhaps brighter than he is friendly, which is pretty unrealistic as it is. A discerning connoisseur of [Grizzly Bears](https://web.archive.org/web/20190424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Bears) and combat tricks, he's also key for slicing our upcoming Standard formats in dozens of ways to figure out how they work structurally.
 
 **Bryan Hawley**
 
-![](https://media.wizards.com/2019/images/daily/PD20190424_Hawley.jpg)
+![](https://i.ormos.uk/96/b9/96b91d7f3dd6100c713286f24f2d163abf7797c88156fd4ef79e5535b01d954c.jpg)
 
 That's me! I shifted from my role as a senior designer to design manager a bit less than a year ago, but before that, you could find me leading things like *Commander (2017 Edition)* or *Iconic Masters*, though I also designed the game system for the *Transformers TCG* we released recently. I still moonlight as a designer from time to time, but my main focus these days is on the people and process of Play Design.
 

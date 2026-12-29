@@ -59,6 +59,6 @@ If you haven't already, go check out the [small gift](/en/articles/magiconline/2
 
 Until next year, I leave you with this picture of Wizards wearing silly sweaters.
 
-![](http://media.wizards.com/2015/mtgo/MTGO_12-22-2015_holiday_image.png)
+![](https://i.ormos.uk/b2/83/b2833c0ab27e77af300fb037ef1b1b49810e21325a78a7573bee787d4a3e4f1c.png)
 
 Happy Holidays!

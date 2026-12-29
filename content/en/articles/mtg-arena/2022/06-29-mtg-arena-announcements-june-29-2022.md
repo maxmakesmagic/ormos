@@ -104,7 +104,7 @@ $49.99/€49.99
 
 *   Wyll, Pact-Bound Duelist sleeve (available at purchase)
 
-    ![Wyll, Pact-Bound Duelist sleeve](https://media.wizards.com/2022/images/daily/5jdz9k4y2qz.png)
+    ![Wyll, Pact-Bound Duelist sleeve](https://i.ormos.uk/da/09/da095ac2ca18b58940318b6f23baecde752cc7570dfb6252df405eb82f949878.png)
 
 **Available at Set Release (July 7, 2022)**
 
@@ -121,11 +121,11 @@ $49.99/€49.99
 
 *   Lae'zel, Githyanki Warrior sleeve
 
-    ![Lae'zel, Githyanki Warrior sleeve](https://media.wizards.com/2022/images/daily/fjafr6t83bv.png)
+    ![Lae'zel, Githyanki Warrior sleeve](https://i.ormos.uk/7e/9e/7e9e9da2338c681f227cb4f4fb0711a682adb952b505df4a03ac8ddf8f446b6a.png)
 
 *   Chardalyn Dragon pet
 
-    ![Chardalyn Dragon pet](https://media.wizards.com/2022/images/daily/rd4t5p3qbn3.jpg)
+    ![Chardalyn Dragon pet](https://i.ormos.uk/0e/54/0e547d3ab0c07cd48f2d61e9a676591811a6fc1177b20f15c2d7c6f05be1ecef.jpg)
 
 **Available at Set Release (July 7, 2022)**
 

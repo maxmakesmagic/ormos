@@ -80,7 +80,7 @@ Tasigur lifted a banana from the bowl at his side and turned it over in his hand
 
 The herald was still talking, yammering on about the heroic deeds of the warrior who stood proudly behind him. Yala was the so-called hero's name, a woman from a backwater region practically in Abzan lands. With her stocky frame, she might as well have been an Abzan—probably had been, before the last Sultai conquest. Tasigur's lip curled at the thought.
 
-![](http://media.wizards.com/2015/images/daily/cardart_tasigurthegoldenfang.jpg)
+![](https://i.ormos.uk/45/f6/45f6f090d0e677c68937c99f4353883048c9b31f17fee20744db64a003277ede.jpg)
 
 [Tasigur, the Golden Fang](https://web.archive.org/web/20150205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang) | Art by [Chris Rahn](https://web.archive.org/web/20150205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5BChris%5D+%5BRahn%5D)
 
@@ -104,7 +104,7 @@ Its sweet juice dribbled down his chin as the hero of the Sultai was escorted fr
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_dutifulreturn.jpg)
+![](https://i.ormos.uk/34/5b/345bd5c1f3dc62f3046d32f22c109ee8cada593a9fdded4b8794d377630ef737.jpg)
 
 [Dutiful Return](https://web.archive.org/web/20150205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dutiful+Return) | Art by [Seb McKinnon](https://web.archive.org/web/20150205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Seb+McKinnon%22%5D)
 
@@ -148,7 +148,7 @@ Darkness closed around Tasigur as the naga led him into the rakshasa's chamber. 
 
 The rakshasa stepped into the dim half-circle of light spilling into the room from the hallway outside. "My lord." His voice was a rumbling growl befitting his feline head.
 
-![](http://media.wizards.com/2015/images/daily/cardart_rakshasavizier.jpg)
+![](https://i.ormos.uk/7d/b2/7db274dfd57fa9ef04b4c275fb1522b1893931215ea2dd5714cc90794b1b907c.jpg)
 
 [Rakshasa Vizier](https://web.archive.org/web/20150205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakshasa+Vizier) | Art by [Nils Hamm](https://web.archive.org/web/20150205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Nils+Hamm%22%5D)
 
@@ -210,7 +210,7 @@ She bowed deeply. "Thank you, my khan."
 
 The fresh corpse shuffled out from the shadows, carrying a velvet pillow. Tasigur watched Yala's face, savoring the anticipation.
 
-![](http://media.wizards.com/2015/images/daily/cardart_sultaiemissary.jpg)
+![](https://i.ormos.uk/8b/ff/8bffe5a062d757ac06e9c836ade665a94bb6c17a985f327f751f40c4d008496e.jpg)
 
 [Sultai Emissary](https://web.archive.org/web/20150205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Emissary) | Art by [Mathias Kollros](https://web.archive.org/web/20150205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Mathias+Kollros%22%5D)
 
@@ -248,7 +248,7 @@ With the fourth lash, she could no longer scream. Sighing, he carefully coiled t
 
 Tasigur closed his eyes in a moment of concentration, and his hands began to glow with a purplish light. Grinning, he sunk his fingers into Yala's head and sifted through her thoughts.
 
-![](http://media.wizards.com/2015/images/daily/cardart_tasigurscruelty.jpg)
+![](https://i.ormos.uk/03/b9/03b901c87e8e15798aed8dcbc83d72614cbb43f18a2858d6121b38c2b64b0116.jpg)
 
 [Tasigur's Cruelty](https://web.archive.org/web/20150205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%27s+Cruelty) | Art by [Chris Rahn](https://web.archive.org/web/20150205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Chris+Rahn%22%5D)
 
@@ -268,7 +268,7 @@ A torch sputtered to life, and Tasigur turned to face the rakshasa. "You lied! Y
 
 "No," Khudal said. "The poison was mine."
 
-![](http://media.wizards.com/2015/images/daily/cardart_rakshasasdisdain.jpg)
+![](https://i.ormos.uk/5f/22/5f22c9c54a18dbf037cdbb73fa6ddf8c0c68c48fb1a5e7b82138b743cdcd8dc8.jpg)
 
 [Rakshasa's Disdain](https://web.archive.org/web/20150205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakshasa%27s+Disdain) | Art by [Seb McKinnon](https://web.archive.org/web/20150205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Seb+McKinnon%22%5D)
 
@@ -304,7 +304,7 @@ The naga hissed in the darkness behind him, and his neck suddenly prickled with 
 
 "And so the Sultai fall," the naga echoed, and she was gone, too.
 
-![](http://media.wizards.com/2015/images/daily/cardart_willofthenaga.jpg)
+![](https://i.ormos.uk/65/00/650050103a8daa87de77f0bf331c031f37fc792f611b429fd847f02e285d8e6a.jpg)
 
 [Will of the Naga](https://web.archive.org/web/20150205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Will+of+the+Naga) | Art by [Wayne Reynolds](https://web.archive.org/web/20150205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Wayne+Reynolds%22%5D)
 
@@ -324,7 +324,7 @@ No sooner had he swallowed that first bite than a herald—another new one—cam
 
 As if in answer, a chorus of shouts erupted outside—cries of warning, the screams of the dying, incoherent sounds of terror—followed in a moment by the wafting smell of something acrid and vile.
 
-![](http://media.wizards.com/2015/images/daily/cardart_palacesiege.jpg)
+![](https://i.ormos.uk/f5/cb/f5cb2280f0b70ed61e0c5d51841d20c0ee05bd4b6248487ce447d160318057b5.jpg)
 
 [Palace Siege](https://web.archive.org/web/20150205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palace+Siege) | Art by [Slawomir Maniak](https://web.archive.org/web/20150205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Slawomir+Maniak%22%5D)
 
@@ -340,7 +340,7 @@ A mass of troops formed a semicircle around him. Across the river stood the firs
 
 "Great dragonlord Silumgar!" he shouted. His voice seemed small and weak in the forest, barely audible over the rushing water. He wasn't sure the dragon could hear him at all.
 
-![](http://media.wizards.com/2015/images/daily/cardart_silumgarthedriftingdeath.jpg)
+![](https://i.ormos.uk/2c/fb/2cfb135e4535c58cce2131ff463244dc7f919c57884939876409c0113bda10ef.jpg)
 
 [Silumgar, the Drifting Death](https://web.archive.org/web/20150205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%2C+the+Drifting+Death) | Art by [Steven Belledin](https://web.archive.org/web/20150205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Steven+Belledin%22%5D)
 

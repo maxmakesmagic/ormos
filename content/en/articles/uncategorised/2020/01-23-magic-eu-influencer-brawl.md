@@ -60,13 +60,13 @@ archive_source:
   sha256: d6236d864d01d8d2551b9d100d92d062235e619cd7d225755ec49b84b4e38a77
 render_recovery: []
 ---
-![Logo](https://media.wizards.com/2020/images/daily/EUInfluencerBrawlLogo.png)
+![Logo](https://i.ormos.uk/95/b3/95b38b9b290d589ba479a33fdf332a538a1904b7374bae8788dc3e1c594bbf28.png)
 
 The latest *Magic: The Gathering* card set, *Theros Beyond Death*, has been available on *Magic: The Gathering Arena* for a week now. To celebrate the launch, we're hosting a special event with some of your favorite *Magic* influencers from across the EU—introducing the *Magic* EU Influencer Brawl. The *Magic* EU Influencer Brawl pits individual influencers from their respective countries against each other in a Best-of-One Brawl format event using Direct Challenge.
 
 *Magic* EU Influencer Brawl will run from January 25 to February 22—that's almost an entire month of influencer matches to tune in for! Keep an eye on the local EU Twitter and Facebook accounts to see the match-ups as they get announced.
 
-![Influencer Brawl](https://media.wizards.com/2020/images/daily/InfluencerBrawl-Announcements.jpg)
+![Influencer Brawl](https://i.ormos.uk/1a/3b/1a3b87eed882e9865a1394ceab5a784ef0d011e9a0fd787ed14d26ee3ecc7e8c.jpg)
 
 Each participating influencer will get a theme to build their Brawl deck around, whether it's the nightmare mage, Ashiok, or building a deck around the returning Saga mechanic. Ultimately, using an array of themes, we expect to have some never-seen-before decks and enthralling matches throughout the month as a result!
 

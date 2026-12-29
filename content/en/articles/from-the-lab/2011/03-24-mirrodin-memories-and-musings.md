@@ -143,7 +143,7 @@ Hello all, and welcome back to the Lab! This week is a glorious theme week, cent
 
 Since its Mirrodin Week after all, I'll share some fond memories I have of the original *Mirrodin* block, way back in the fall of 2003. Back then my primary fellow planeswalker was my **Magic**al buddy Wes. (Happily, we still remain close **Magic**al buddies.) Coming off of the heels of *Onslaught* block (perhaps my favorite block), which was filled with tribal, morph-y, Dragon-y goodness, we were both floored when the upcoming set's major theme was revealed to be artifacts.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl135_plane.jpg) 
+![](https://i.ormos.uk/fa/dd/fadd769a566454fb97379f5ada06d5805dd6a0c96974f0c3288e725d2b26ecac.jpg)
 
   
 
@@ -167,7 +167,7 @@ I'm sure you're all wondering when I'm going to get around to building decks tod
 
 Let's start off with Vedalken Archmage. Once thought of as the bizarro Verduran Enchantress, this Archmage is brilliant in that it draws you a card for each artifact you cast. Obviously, this is great in any artifact-heavy deck.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl135_artificer.jpg) 
+![](https://i.ormos.uk/70/64/7064ba2ef924ffd6cbb4cf5cb6ef746d27e8b296dccfc4263e3f6353f6c9203e.jpg)
 
   
 
@@ -179,7 +179,7 @@ You know what would be fun, though? If all my artifacts cost nothing to cast! A 
 
 They all cost two mana a piece, though, which is kind of a pain. I like pain more than most, but turning it into pleasure is mostly preferable. Enter Semblance Anvil.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl135_3Cards1.jpg) 
+![](https://i.ormos.uk/7c/9d/7c9d6670b799187f198e967c9be1e3b679feee4d27c6f48ad1b5875bf0b8da4b.jpg)
 
   
 
@@ -246,7 +246,7 @@ Take a gander at Synod Artificer. This powerful Vedalken has control over the ta
 
 I'll add some mana-accelerating artifacts, such as Worn Powerstone or Everflowing Chalice. The first goal is to get two Chalices out, along with a Magewright's Stone. The latter allows me to untap the Artificer for a low cost.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl135_archmage.jpg) 
+![](https://i.ormos.uk/89/d8/89d8372ccaa2b4bc7c71399ab72f862e58bb6b93a264b28eba6b4cc98db146f7.jpg)
 
   
 
@@ -303,7 +303,7 @@ I added some tap creatures for the Stone to trick around with, such as Enclave C
 
 *Fifth Dawn* has a ton of weird crazy artifacts, but none more weird than Possessed Portal. Talk about pressing pause. No more draws for anyone... ever. If no one has a way to deal with the Portal already, they won't find one. And the Portal also slowly sucks the universe into it, via either a global discarding or sacrificing effect.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl135_portal.jpg) 
+![](https://i.ormos.uk/78/0b/780b4fd1a8d5b7753b5d14b8ee0ae46d01dd3e74c1b7df1c06abce75d5d5e0ed.jpg)
 
   
 

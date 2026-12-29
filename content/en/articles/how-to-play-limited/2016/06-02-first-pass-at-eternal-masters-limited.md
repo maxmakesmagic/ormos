@@ -144,7 +144,7 @@ As you can see, if you are getting value from your discard outlets, you have a g
 
 Back that up with traditional control cards like these, and you have a rock-solid value shell:
 
-![](http://media.wizards.com/2016/images/daily/f3iF8VzNVx.png)
+![](https://i.ormos.uk/c3/37/c3371f6e58aaeeefc7b7dd4ff92ccc3e7351d45aa867b43857b6d316cbe53cb4.png)
 
 # Black-Red Sacrifice
 
@@ -178,7 +178,7 @@ Ol' Flinty encapsulates the ideals of this archetype quite nicely. Make big crea
 
 You get some nice, inexpensive creatures as well:
 
-![](http://media.wizards.com/2016/images/daily/yO3noKb4G2.png)
+![](https://i.ormos.uk/95/21/9521df40e80526a1532727c40bbc215021ad1b0d70f2bd9633f01228ba256052.png)
 
 You can see how this deck's creatures lend themselves to fast starts with oversize attacking creatures priced just right. But you can also augment said creatures in a few powerful ways:
 
@@ -248,7 +248,7 @@ I loved playing [Burning Vengeance](https://web.archive.org/web/20160602000000/h
 
 Of course, in order to cast spells from your graveyard you'll need to get spells into your graveyard. Here are a few choice ways to do so:
 
-![](http://media.wizards.com/2016/images/daily/JgkrkMqfTJ.png)
+![](https://i.ormos.uk/e4/5f/e45faa440370d40e9a049d07e0b6176682dad5b7b43f01f5285ac6bcbe90c0b3.png)
 
 So you've got these powerful self-mill cards lined up. [Dream Twist](https://web.archive.org/web/20160602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Twist) looks bad but is actually really sweet in a [Burning Vengeance](https://web.archive.org/web/20160602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Vengeance) deck, since it helps you find more things to cast from your graveyard *and* is a flashback spell itself.
 
@@ -264,7 +264,7 @@ These are the brooding, kind of angry version of Elves. Not just the happy mana-
 
 Like these:
 
-![](http://media.wizards.com/2016/images/daily/7kskQjvu8Z.png)
+![](https://i.ormos.uk/a2/b3/a2b3cee6fd6a3dd61c95a0cbbdb08c13049ceeaf2973b4ea024d17803e28ac5d.png)
 
 As you can see, you have some solid Elves already and some decent payoffs too ([Lys Alana Huntmaster](https://web.archive.org/web/20160602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lys+Alana+Huntmaster) can go insane with enough Elves in the deck). This deck is pretty straightforward really; it's a traditional tribal deck in most aspects, focusing on Elf cards and cards that care about Elf cards.
 
@@ -282,7 +282,7 @@ Red-white usually has an aggressive angle going on, and it does here as well. Th
 
 You get quite a few token-makers to help get that big board state online:
 
-![](http://media.wizards.com/2016/images/daily/CWBfYpCRuR.png)
+![](https://i.ormos.uk/5b/c4/5bc438550f8f3971f7011beb8404d4d86860d01cda5b327e93ec3602f1e83158.png)
 
 These cards are just good on their own, but when you combine them with some of the big payoff cards in the set, they get out of hand.
 
@@ -294,11 +294,11 @@ These cards let you translate multiple creatures into tons of damage, and can be
 
 Threshold is a mechanic that cares about whether you have seven or more cards in your graveyard. The payoff can be huge, often transforming your board from just okay into dominating. Take a look at the difference in power level between the pre-threshold and post-threshold states for these creatures:
 
-![](http://media.wizards.com/2016/images/daily/ev0eIQGBxo.png)
+![](https://i.ormos.uk/2b/7f/2b7f704bf079e3f99578d7e032183087e66847b23885617cdd43ad9ce101e98e.png)
 
 As you can see, you are heavily incentivized to get threshold online as soon as possible so you can capitalize on the bonuses before your opponent can stabilize. Thankfully, there are quite a few ways to do this:
 
-![](http://media.wizards.com/2016/images/daily/TGNhNL4rGa.png)
+![](https://i.ormos.uk/f9/53/f953362cb6830f2a1919995d388e8458cd91b1be34de9134edb81b1126e95d16.png)
 
 You can get threshold in a real hurry with cards like [Dream Twist](https://web.archive.org/web/20160602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Twist) and [Commune with the Gods](https://web.archive.org/web/20160602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commune+with+the+Gods). [Dream Twist](https://web.archive.org/web/20160602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Twist) being an instant means that it can even mess with combat (blue combat tricks!). You'll get incidental value from this strategy as well.
 

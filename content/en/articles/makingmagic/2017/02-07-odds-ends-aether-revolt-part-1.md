@@ -215,7 +215,7 @@ We learned many years ago that tribal themes (aka caring about a particular crea
 
 The Aetherborn lord came about because we'd decided to make a new tribe for black as none of our normal tribes were a good fit. Usually when we make a new race in enough volume, we often will add a lord or some other tribal focused card to allow players who want to build around the tribe to do so. We knew we were onto something cool with Aetherborn, so making a lord was a pretty obvious choice. [Midnight Entourage](https://web.archive.org/web/20170207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Entourage) plays into the flavor of Aetherborn living short lives, and thus it rewards you for having Aetherborn die.
 
-![Midnight Entourage](http://media.wizards.com/2017/images/daily/cardart_AER_Midnight-Entourage.jpg)
+![Midnight Entourage](https://i.ormos.uk/16/25/16251215f6033ddf00ce9a192ca9468d707679788da922771b88d7435e85f983.jpg)
 
 [Midnight Entourage](https://web.archive.org/web/20170207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Entourage) | Art by [Lius Lasahido](https://web.archive.org/web/20170207000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Lius+Lasahido%22%5d)
 

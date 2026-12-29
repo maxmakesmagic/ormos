@@ -68,7 +68,7 @@ When much of public gaming around the world closed down in early 2020, *Magic: T
 
 Alongside new events, we are refreshing how the *MTG Arena* competitive path works. During the past two years, playing the ranked ladders has been the primary way for a player to begin their competitive journey. As part of reworking our system, and looking to offer a greater variety of paths, we're de-emphasizing ladder play while creating new, flexible pathways for players to find their competitive footing on *MTG Arena*. Whether you play daily or only once in a while, we hope to have a competitive path that works for you.
 
-![Graphic](https://media.wizards.com/2022/images/daily/pU38snweyD.jpg)
+![Graphic](https://i.ormos.uk/a6/d8/a6d8106b46231106b237b4e1650dfbcc94ad4af35b20bc04ab3cf8ea8b7e2fe1.jpg)
 
 Let's dig into the details, starting at the top:
 

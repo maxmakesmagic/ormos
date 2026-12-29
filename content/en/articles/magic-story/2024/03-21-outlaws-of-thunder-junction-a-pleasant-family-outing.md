@@ -75,7 +75,7 @@ GERALF, YOU SELF-ABSORBED CORPSE-CATCHER! WE WON'T ADJUST TO OTHER PLANES! OTHER
 
 * * *
 
-![](https://media.wizards.com/2024/images/daily/ovafe5a60vmv.png) 
+![](https://i.ormos.uk/a5/b0/a5b0fe14dbd5ee453482ae51baef50d5ff05555c011fe4e1615ea75c20357d3f.png)
 
 Art by: [Chris Rahn](https://web.archive.org/web/20240321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Chris]+[Rahn]) 
 
@@ -111,7 +111,7 @@ To travel too long between planes is to risk the loss of your original alignment
 
 Are you saying my zombies are going to change to be whatever kind of zombies this place has normally? Don't be such a liver-sucker! I would never let that happen! My zombies are the *best* kind of zombies, and they're what I'm always, always going to call, and you can tell your stupid theories to stay away from me!
 
-![](https://media.wizards.com/2024/images/daily/afrdejia6a0f.png) 
+![](https://i.ormos.uk/ca/6a/ca6ab9980c086564422d97de2f6bcb6ead93ab73226f42c23bd8341b49d26618.png)
 
 Art by: [Chris Rahn](https://web.archive.org/web/20240321000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Chris]+[Rahn]) 
 

@@ -88,7 +88,7 @@ I pushed a little harder on the subject, asking which archetypes he'd found to b
 
 Manfield likes *Shadows over Innistrad* as a Draft format. He feels that the packs are deep enough that it's rare for a player to end up with a deck that's not capable of winning any matches.
 
-![Seth Manfield](http://media.wizards.com/2016/images/daily/PL20160419_Manfield.jpg)
+![Seth Manfield](https://i.ormos.uk/30/a9/30a957c45d25181e21238acc4092ff1f42106020f02534c6a8f4f464b01570a3.jpg)
 
 Seth Manfield
 

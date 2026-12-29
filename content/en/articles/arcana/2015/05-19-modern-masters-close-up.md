@@ -65,25 +65,25 @@ Sure, you're probably familiar with some of the big, splashy, mythic rares of *M
 
 1.  This little guy isn't so little, but he's *common*.
 
-![](http://media.wizards.com/2015/images/daily/cardart_zoomed_UlamogsCrusher.jpg)
+![](https://i.ormos.uk/61/c7/61c7484caf3978840f515630ddc6be9445c271defd7a12bc85e4658357bf091b.jpg)
 
 * * *
 
 1.  If you look closely, you can see the guild these guys are from! That gives a hint about the ability found on this card, which might give a hint of its name….
 
-![](http://media.wizards.com/2015/images/daily/cardart_zoomed_ConclavePhalanx.jpg)
+![](https://i.ormos.uk/9d/37/9d37f79f0e6b87ff440f07bd3be14d7a02de0b7d51f79c5cc1b1374022950fdf.jpg)
 
 * * *
 
 1.  Did you ever notice this poor little guy? He probably was just minding his business when that rude giant Keldon came a-smashing through!
 
-![](http://media.wizards.com/2015/images/daily/cardart_zoomed_BruteForce.jpg)
+![](https://i.ormos.uk/92/a2/92a2c6a95e5570e3c7402c5d79a5da1d8090090cbeff1dcc90fa74b334da2b65.jpg)
 
 * * *
 
 1.  I'm worried for her safety…mostly because I can't tell how gravity is working here.
 
-![](http://media.wizards.com/2015/images/daily/cardart_zoomed_FieryFall.jpg)
+![](https://i.ormos.uk/36/ed/36edb20f530581b3b56a7a80209e1ac11ccb7d9c136080f86ea0217bce036c09.jpg)
 
 * * *
 

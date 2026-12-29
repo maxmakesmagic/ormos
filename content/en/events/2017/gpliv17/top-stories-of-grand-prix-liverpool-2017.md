@@ -60,7 +60,7 @@ A lot of folks noted just how different the two Limited formats really were, esp
 
 Indeed, the two appeared to be following completely different rules. Mitchell Manders, champion of Grand Prix Bilbao 2013, summed it up best when he said, "In Sealed you want synergy and power. In Booster Draft, on the other hand, you want synergy and tempo. Auras and cheap tricks like [Skulduggery](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skulduggery) are often better than removal, while in Sealed Deck it's exactly the other way around."
 
-![](https://media.wizards.com/2017/events/gpliv17/LIV_topstories1.jpg)  
+![](https://i.ormos.uk/07/23/0723e2338ba630474684a194844dddb7f3f674b8d90fd87fde8230d6f6a3acd5.jpg)\
 *Mitchell Manders*
 
  
@@ -71,7 +71,7 @@ World Championship finalist (13) Javier Dominguez pointed out: "The big cards ar
 
 Gold pro Federico del Basso, in any case, was very fond of the format: "It's very beautiful. When drafting the solution is to find the open tribal deck. Personally, I love Merfolk. Merfolk is the absolute best!"
 
-![](https://media.wizards.com/2017/events/gpliv17/LIV_topstories2.jpg)  
+![](https://i.ormos.uk/05/10/0510ae7997954bf4e007eed26993da1add3197b60d715f7c442fccc18ece1056.jpg)\
 *Federico del Basso*
 
 Of course, everyone had their own opinions, and Aaron Brackmann, a blast from the past with a Pro Tour finals appearance dating eleven years ago, blasted Merfolk: "When you're drafting Merfolk, or Vampires—even if you moved into the archetype for very good reasons—it can happen that the cards just don't come and there's nothing you can do about it. In most draft formats, you can give up one of your two colors when it dries up and retain the other. But if you're on Merfolk and the Merfolk cards fail to materialize, you're \[in a pickle\]."
@@ -86,25 +86,25 @@ The draft format skews aggressive is a truism I've read somewhere or other befor
 
 For instance, there's this black-red strategy with lots of 1-drops and as many copies of [Swashbuckling](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swashbuckling) as possible, which was first popularized by Christian Calcano. Thoralf Severin tried to copy Calcano's deck in the second draft of Grand Prix Liverpool and he was quite succesful with it, entering the Top 8 in first place:
 
-![](https://media.wizards.com/2017/events/gpliv17/LIV_topstories3.jpg)
+![](https://i.ormos.uk/95/39/95395e01413a2533bdb994e71b92a5f2418e1a34359d62992d1debb59765a2ca.jpg)
 
 Severin was so happy with it, in fact, that he immediately drafted another copy of the deck in the Top 8!
 
 Red-white was another color combination which exemplified the aggressive nature of the format. The most beautiful incarnation that was to be found this weekend came courtesy of Dominic Ulke, a quarterfinalist at this year's German Nationals:
 
-![](https://media.wizards.com/2017/events/gpliv17/LIV_topstories4.jpg)
+![](https://i.ormos.uk/c3/a4/c3a466c7821841f9714c603712d13c4651c97e7ea81dc289d74ade9b3f2c6877.jpg)
 
 "[Goring Ceratops](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goring+Ceratops) may not belong here," Ulke admitted. "But when you have two [Otepec Huntmaster](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Otepec+Huntmaster), you kinda have to play it, right?"
 
 However, not all draft decks were all-in on aggression. Vampires, while obviously blood-thirsty, would often follow a game plan more geared toward the midgame…
 
-![](https://media.wizards.com/2017/events/gpliv17/LIV_topstories5.jpg)
+![](https://i.ormos.uk/09/3a/093a3aa56770da148225770eff8a5a57c928dc3f7161658f56da0fa8323cc449.jpg)
 
 Once again, one could rely on Thoralf Severin to deliver a perfect specimen of the archetype. The above, with its highlights of two [Anointed Deacon](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anointed+Deacon) and three rares, went undefeated in the first draft.
 
 Finally, something like a control strategy was possible as well, even in Draft. At least Alexander Kreuz, a longtime player with a bunch of Pro Tour appearances to his name, assured me of this. "Tempo is a big factor, but there are ways to keep up with the aggressive decks," he said. "Good blockers like [Desperate Castaways](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desperate+Castaways), [Skittering Heartstopper](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skittering+Heartstopper), and especially [Sailor of Means](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sailor+of+Means) can go a long way."
 
-![](https://media.wizards.com/2017/events/gpliv17/LIV_topstories6.jpg)
+![](https://i.ormos.uk/10/db/10db32a51693361b89df292fccc16596e9e94c680a758b2559b453532c3f1515.jpg)
 
 "This particular deck's game plan was rather dependent on [Arguel's Blood Fast](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arguel%27s+Blood+Fast) to pull ahead on cards and on [River's Rebuke](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=River%27s+Rebuke) to finish games," Kreuz admitted. "But the strategy as such is sound. Although it often involves splashing more cards off of treasure."
 
@@ -112,7 +112,7 @@ Finally, something like a control strategy was possible as well, even in Draft. 
 
 In the run-up to the following week's Pro Tour, most European pro players had already left the continent and spent this triple-GP weekend in the States. This opened up an opportunity for a new class of up-and-coming players to prove their mettle at Grand Prix Liverpool. And they did. The Top 8 featured but two players who had made it this far at a Grand Prix before: Carmine D'Aniello and Thoralf Severin. For all the others this was their first time in the spotlight.
 
-![](https://media.wizards.com/2017/events/gpliv17/LIV_topstories7.jpg)  
+![](https://i.ormos.uk/89/38/89383a32ffde6570b051b60d89b2f847c1be2a3f62068c07916a85c22eaa6b55.jpg)\
 *Left to right: Carmine D'Aniello, Friso Abcouwer, Bernardo Santos, Marc Purvis, Torsten Anders, Thoralf Severin, Hannes Mauch, Karl Sarap*
 
 D'Aniello and Severin, after the latter defeated the former in the quarterfinals, even fell as quickly as possible, leaving the newcomers to duke it out among themselves.
@@ -123,7 +123,7 @@ This also was one of the youngest Grand Prix Top 8s in recent memory, with a ful
 
 It probably needs mentioning that one of the above people had been around way longer than any of the others. I was already doing coverage when Thoralf "Toffel" Severin made his first Top 8, at German Nationals 2008, and when he first reached the playoffs of a Grand Prix a few years later.
 
-![](https://media.wizards.com/2017/events/gpliv17/LIV_topstories8.jpg)
+![](https://i.ormos.uk/d6/73/d673ee14ebd8e122b2463856fb2e491d20fce52130f7ee94914362d008863405.jpg)
 
 Severin even did a bit of video coverage himself and was regularly featured at European Grand Prix events when he didn't. It really was no coincidence that I took photos of Severin's draft decks long before he had secured a Top 8 berth at this tournament either.
 
@@ -139,7 +139,7 @@ Finalist Torsten Anders admitted that the white-black based deck he had drafted 
 
 Marc Purvis's Red-White Aggro, meanwhile, featured sizeable contributions by all of the same tribes, but this was accepted as one of the strengths of the archetype after all: the ability to operate on whatever creature type was available.
 
-![](https://media.wizards.com/2017/events/gpliv17/LIV_topstories9.jpg)  
+![](https://i.ormos.uk/ab/ae/abae3f6320a9beec34862fe3073af3ce7f0b9847d863d4358b1fce03a5b9d26e.jpg)\
 *Torsten Anders versus Marc Purvis*
 
 Now it all came down to one more match to determine the champion of Grand Prix Liverpool 2017. Would Purvis prevail or would Anders be able to take control in yet another match?
@@ -150,14 +150,14 @@ Anders's creatures could neither race nor block, especially when Purvis's [Repea
 
 Things took a while to end, but once Purvis had an eighth land and began recurring [Repeating Barrage](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repeating+Barrage), the actual kill was a mere formality.
 
-![](https://media.wizards.com/2017/events/gpliv17/LIV_topstories10.jpg)  
+![](https://i.ormos.uk/b6/ee/b6eeac20242a924d0b261dfcad5582095a2c7df0e0963081d02d8da9a3a5e0ad.jpg)\
 *Torsten Anders*
 
 For the second game, Purvis's deck simply decided not to cooperate. He again got his [Raptor Companion](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raptor+Companion) vanquished. but then made some headway with another Dinosaur carrying [Cobbled Wings](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cobbled+Wings) and [Pirate's Cutlass](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pirate%27s+Cutlass).
 
 Eventually, Anders assembled an army large enough to race the newly-winged Dino though. His biggest hitter was a splahed [Belligerent Brontodon](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Belligerent+Brontodon), summoned off of treasure, whereas Purvis had trouble casting any further spell at all. His flood forced a decider.
 
-![](https://media.wizards.com/2017/events/gpliv17/LIV_topstories11.jpg)  
+![](https://i.ormos.uk/e9/57/e957950180ed90e9b77e6d0c9c194c65f9a2875bcaf572f801224e72d03a5981.jpg)\
 *Marc Purvis*
 
 Here, Purvis opened strong: on [Sky Terror](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky+Terror), [Queen's Commission](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Queen%27s+Commission), and [Raptor Companion](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raptor+Companion). Anders managed to trade off most of them and he almost looked to be in a position to stabilize: with [Looming Altisaur](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Looming+Altisaur) and [Dark Nourishment](https://web.archive.org/web/20171029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Nourishment).

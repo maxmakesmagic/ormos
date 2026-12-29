@@ -60,7 +60,7 @@ Look, if there is a “mortal lock” for the Pro Tour Hall of Fame, it’s seco
 
 Both players had strong devoid strategies going on. Musser was on the more aggressive Black-Red colors, and Turtenwald was on Blue-Red midrange archetype. But don’t let those archetypes fool you. Turtenwald’s deck had multiple [Makindi Sliderunner](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Makindi+Sliderunner), with a [Guardian of Tazeem](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guardian+of+Tazeem) to finish things off, and Musser’s two [Molten Nursery](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Nursery) helped him control the board when he needed to. Both decks could play the roles they needed to in the matchup.
 
-![](http://media.wizards.com/2015/events/gpatl15/SF-BIG---Owen.jpg)
+![](https://i.ormos.uk/0a/bf/0abf184608b693e422be157014d9aa9426211fdc5e0628775dd704390e2bbe91.jpg)
 
 **The Games**
 
@@ -74,7 +74,7 @@ But he was going to have to climb quickly. Turtenwald countered a kill spell the
 
 A draw step later and [Guardian of Tazeem](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guardian+of+Tazeem) had claimed a victim in Musser.
 
-![](http://media.wizards.com/2015/events/gpatl15/SF-BIG---Musser.jpg)
+![](https://i.ormos.uk/9d/59/9d59b4ac521a938867bb1c42bde234f6937f6d8745e8554eaff7c4c11374a574.jpg)
 
 In the second game, Musser mustered a seven-card hand and had a Kozilek’s Sentinel into [Valakut Invoker](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut+Invoker), then [Molten Nursery](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Nursery). The devoid enchantment took out a [Makindi Sliderunner](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Makindi+Sliderunner) the following turn. The scores were 9-14 in Turtenwald’s favor—thanks to a [Valakut Predator](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut+Predator) that was hanging around—but Musser’s game was looking up.
 

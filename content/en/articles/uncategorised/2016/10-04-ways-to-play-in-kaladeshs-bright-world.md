@@ -84,7 +84,7 @@ Picture yourself as the lead designer in a large factory? [Aetherworks Marvel](h
 
 Don't forget to give your factory a couple of large and impressive inventions to work toward—things that might be impossible for the home tinkerer to create. [Dynavolt Tower](https://web.archive.org/web/20161004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dynavolt+Tower) and [Metalwork Colossus](https://web.archive.org/web/20161004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalwork+Colossus) are my personal favorites.
 
-![Dynavolt Tower](http://media.wizards.com/2016/images/daily/cardart_KLD_Dynavolt-Tower.jpg)
+![Dynavolt Tower](https://i.ormos.uk/85/8b/858bbc80ddd0a560da2da7b15adc66860b7307fbdb610660022970fa697ab215.jpg)
 
 [Dynavolt Tower](https://web.archive.org/web/20161004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dynavolt+Tower) | Art by [Titus Lunter](https://web.archive.org/web/20161004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Titus+Lunter%22%5d)
 
@@ -112,7 +112,7 @@ Who can get the biggest artifact creature onto the battlefield by the end of a c
 
 Tinkerer Speed Run games scale well and go quick, which is part of the appeal. I find that they work best when you increase or decrease the number of turns required across multiple games, which helps create a lot of interesting variation. I like rolling two six-sided dice and using whatever number comes out for the turn cutoff. You'll find that the optimal deck-building strategy for a turn-three win is very different than one that will crush the competition on turn eleven. Which path will you take?
 
-![Dubious Challenge](http://media.wizards.com/2016/images/daily/cardart_KLD_Dubious-Challenge.jpg)
+![Dubious Challenge](https://i.ormos.uk/aa/4e/aa4e2c5666eac6598e9e5913f65ab72573432efb0d141c5b422aa60373814f19.jpg)
 
 [Dubious Challenge](https://web.archive.org/web/20161004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dubious+Challenge) | Art by [Scott Murphy](https://web.archive.org/web/20161004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Scott+Murphy%22%5d)
 

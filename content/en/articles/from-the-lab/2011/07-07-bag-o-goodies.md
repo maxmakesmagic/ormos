@@ -224,7 +224,7 @@ Due to the unprecedented ***Magic: The Gathering** Commander* squished in betwee
 
 I might as well start off with that last one. A couple people seemed miffed that I didn't build actual Commander decks during Commander Week. I see how that would make sense, but still I opted to build 60-card decks as usual. Secretly though, in my Real Life chamber, I was playing around with the Political Puppets deck with fellow **Magic**ians. After some fun times with the deck, I decided to rebuild the deck from the ground up, with some of my stylistic touches.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl150_ruhan.jpg) 
+![](https://i.ormos.uk/15/e9/15e9306765010f50762898c623927825279c075607a2e5d2381b1bb526e18783.jpg)
 
   
 
@@ -358,19 +358,19 @@ There. That's my first try. Perhaps I'll tweak it as games go on and I notice th
 
 There's an idea that's been nibbling at me for a while. The Chancellor cycle from *New Phyrexia* intrigued me from the get go. Like the Leyline cycle of ***Magic** 2011 / Guildpact*, these cards have an effect on the board before the game has even begun, before the slightest land has filled the infinite void.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl150_chancellors.jpg) 
+![](https://i.ormos.uk/f3/37/f337bf16343bcf375c65fc96b57db9c513b58bf5da5204713279e999549e2205.jpg)
 
   
 
 With nine Leylines and five Chancellors now in existence, it wasn't long before mad mailbox mainstay Darth Parallax came up with a wacky deck list for them. It's very avant-garde; more than half the deck is made up of Chancellors and Leylines. The goal, quite obviously, is to have your opening hand explode like fireworks. "Oh, before we start... mill seven, I get a 1/1 Goblin token, and you can't counter my creature spells." I'd be grinning from ear to ear, and that's not even the god hand.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl150_leylines.jpg) 
+![](https://i.ormos.uk/38/12/38124f78d645af175d41ddb9d63161e41abee402131ed989a1e557dbd1e90e1f.jpg)
 
   
 
 The god hand is to get lots of Chancellors of the Tangle in your opening hand, and spend that green mana on Elvish Piper or (easier) Fauna Shaman, which can find Elvish Piper. Hypergenesis is another option. Once you start Piping creatures out, you can swarm with your Chancellors.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl150_gameState.jpg) 
+![](https://i.ormos.uk/22/9d/229ddb1765b4cbbb113bb5bbad1a683edb4965602658153ae557f56b7b30c63d.jpg)
 
   
 
@@ -438,13 +438,13 @@ And now to twist one section into another without a headline: Another *New Phyre
 
 However, I have come up with a new way to use Xenograft. A very new way. So new, it could have only come from ***Magic** 2012*. Specifically, the very first Spider lord, Arachnus Spinner.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl150_spinner.jpg) 
+![](https://i.ormos.uk/7d/4b/7d4b3ad08e89ede58e2d6b794684b4ff1ee75549ec775491f84a2b1da8d9628d.jpg)
 
   
 
 How could these two possibly be connected? Well, it's not a stretch to suggest naming Spiders with Xenograft. That way, any creature you tap will fetch an Arachnus Web. What's vital here is that the Web doesn't have to be in the library; it can also be in the graveyard.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl150_2Cards1.jpg) 
+![](https://i.ormos.uk/a9/5d/a95daa12b1946c121f79cd58497533687a743cb3158e9e38cbfb94014f0e4b1e.jpg)
 
   
 
@@ -510,7 +510,7 @@ To recap: Have Xenograft and Arachnus Spinner out, along with Bramble Elemental 
 
 Xenograft has lots of function in this deck. Name Spiders for Arachnus Spinner. Name Saprolings for Utopia Mycon. Name Insect, Rat, or Squirrel for Swarmyard (although it might as well be Spider). Arachnus Web and Deadly Recluse should slow down your opponent while you build for the combo. Fists of Ironwood is both an Aura and a token-maker. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl150_xenoArt.jpg) 
+![](https://i.ormos.uk/72/df/72df76cab23fd6fe1533a21cc6a318a2d8a59c35838fb5e7a56f3243f4487e04.jpg)
 
   
 
@@ -522,7 +522,7 @@ Today's last deck is another blue green deck that makes use of Utopia Mycon, alo
 
 Seriously though, this Mage cycle is freaking me out. Jade Mage can make a Saproling repeatedly for ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif). This is pretty silly when activated on Training Grounds, as only ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) will be required. Sacrifice the Saproling you just made to the Mycon for ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif), and you can go infinite, making and breaking Saprolings for a while until you end your turn with a Fresh Meat. Infinite 3/3 Beasts at the end of your opponent's turn sounds like fun.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl150_3Cards1.jpg) 
+![](https://i.ormos.uk/54/42/5442a20f8530b146d6c8a9f842483831fb680843bff8b449390686ab5c3f571e.jpg)
 
   
 

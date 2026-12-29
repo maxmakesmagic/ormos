@@ -85,7 +85,7 @@ I didn't play a ton of *Conspiracy: Take the Crown* in its design or development
 
 One of the first ideas for a "twist" on conspiracies in this set was to have a secret mission that you could go on and get a reward. Basically, if you ever met the condition on the card, you could trigger it, flip it up, then get either a static bonus or a spell effect. They were pretty cool in theory, in that it led people to making some very interesting decisions while playing, often avoiding killing someone right away so they could figure out how to trigger their secret mission.
 
-![Stunt Double](http://media.wizards.com/2016/images/daily/c4rd4r7_Y2l5FYB0lB.jpg)
+![Stunt Double](https://i.ormos.uk/e8/b5/e8b57eeb2b794535fe324b49359b7005ce622fd066c31553ab3a77c930bce874.jpg)
 
 Stunt Double | Art by [Joseph Meehan](https://web.archive.org/web/20160819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Joseph+Meehan%22%5d)
 

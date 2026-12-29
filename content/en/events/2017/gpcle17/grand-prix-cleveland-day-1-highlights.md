@@ -87,20 +87,20 @@ Speaking of endgames, one of the late-game cards to lock things up is [Sandwurm 
 
 And when Sandwurms converge, the board ends up looking something like this.
 
-![](http://media.wizards.com/2017/events/gpcle17/GP_CLE17_Wurms1.jpg)  
+![](https://i.ormos.uk/95/1a/951a2cc2465741dd1ae2e6ccac435c57f02d4ca7c102f64911f581aa5a2896d9.jpg)\
 *A pair of Sandwurm Convergence square off.*
 
-![](http://media.wizards.com/2017/events/gpcle17/GP_CLE17_Wurms2.jpg)  
+![](https://i.ormos.uk/64/79/64791aeb82f6e6b522f2c3a0fd4c4c2ba5b138ca1ec497fbc6429bfad609d9d0.jpg)\
 *When Wurms Attack*
 
 Two [Sandwurm Convergence](https://web.archive.org/web/20170625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandwurm+Convergence). Twenty-three Wurm tokens on the battlefield. Zero cards in library. One all-out attack.
 
-![](http://media.wizards.com/2017/events/gpcle17/GP_CLE17_Wurms3.jpg)  
+![](https://i.ormos.uk/6a/ac/6aac47e9d6a2b6a741376f5568356aa66b03b59e5b333f6bf5f424a3c4deca30.jpg)\
 *When Wurms Block*
 
 When the dust settled, it was Avi Grinberg whose Wurms took the match, as his opponent's [Synchronized Strike](https://web.archive.org/web/20170625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Synchronized+Strike) couldn't force through enough damage to end the game.
 
-![](http://media.wizards.com/2017/events/gpcle17/GP_CLE17_Wurms4.jpg)
+![](https://i.ormos.uk/c1/0a/c10a9e5b052a0ab4476c91e9618cc659b7d69ea74a5408ef8f121c48ab9a8725.jpg)
 
 Not a bad send-off for *Amonkhet*.
 
@@ -142,4 +142,4 @@ It was convenience that brought the team together, but don't be surprised to see
 
 It didn't slow down the newly formed trio, and a pair of tight games later they had emerged as the only undefeated team and the favorites to advance to the Top 4 as we enter Sunday.
 
-![](http://media.wizards.com/2017/events/gpcle17/GP_CLE17_Twitter1.jpg)
+![](https://i.ormos.uk/6b/fb/6bfbf17952795fc0415701319cbf2e165f54574d35a82ec05c578cf6cb4072c4.jpg)

@@ -71,7 +71,7 @@ So, due to popular demand, we've come back for another go-round with new art fro
 
 Originally printed in *Fifth Dawn*, [Tornado Elemental](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tornado+Elemental) made a return entry in *Planechase*. It wasn't until this year, however, that this bomb-y force of nature changed its art. [Richard Wright](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Richard%20Wright%22%5D) was definitely right on with his new vision of what a tornado brought to life would look like.
 
-![](http://media.wizards.com/2014/images/daily/cardart_tornadoelemental.jpg)
+![](https://i.ormos.uk/ae/d4/aed4b0a1561fed318d1fe8a49f86c3f9d1d02d139f019c35cf67052db8d7c641.jpg)
 
 [Tornado Elemental](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tornado+Elemental) | Art by [Richard Wright](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Richard%20Wright%22%5D)
 
@@ -81,7 +81,7 @@ Originally printed in *Fifth Dawn*, [Tornado Elemental](https://web.archive.org/
 
 [Wellwisher](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wellwisher) looks so unassuming at first, but anyone who has ever played an Elf deck knows this innocuous 1/1 can completely dominate some games, gaining dozens of life over multiple turns. [Karl Kopinski](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Karl%20Kopinski%22%5D) provides an update to the classic [Christopher Rush](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Christopher%20Rush%22%5D) look.
 
-![](http://media.wizards.com/2014/images/daily/cardart_wellwisher.jpg)
+![](https://i.ormos.uk/a5/d2/a5d29d245b296490637a0f5205dc2246e7e0f424f5148b14fb2e41bd6313301b.jpg)
 
 [Wellwisher](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wellwisher) | Art by [Karl Kopinski](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Karl%20Kopinski%22%5D)
 
@@ -91,7 +91,7 @@ Originally printed in *Fifth Dawn*, [Tornado Elemental](https://web.archive.org/
 
 Any time an artifact set comes around, it seems Cathodion sticks its amusing head up to say hello. Given the red deck's artifact theme, it's no surprise to see Cathodion return. What might have been a surprise was that Cathodion got a third new take in its third printing. This time, [Izzy](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Izzy%22%5D) takes on the built-to-die Construct with pleasing results.
 
-![](http://media.wizards.com/2014/images/daily/cardart_cathodion.jpg)
+![](https://i.ormos.uk/fb/ab/fbab8ef2cd0982dabbc38b6d29429c43d24a69ff064c94d908ee1c6af395352f.jpg)
 
 [Cathodion](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathodion) | Art by [Izzy](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Izzy%22%5D)
 
@@ -103,10 +103,10 @@ Additionally, your art-sense might have been set tingling when you saw these two
 
 [![](https://i.ormos.uk/27/4b/274b1cfd715d39ffe4a8ed729300a76848c1737ceaf494a24ebea6bb59dfed7b.jpg)](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp)
 
-![](http://media.wizards.com/2014/images/daily/cardart_forgottencave.jpg)
+![](https://i.ormos.uk/22/29/22298e231db8e241566f9286c8c47b0706e7d45b2e8fcfd4d32bd61aa5a57ff4.jpg)
 
 [Forgotten Cave](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Cave) | Art by [Noah Bradley](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Noah%20Bradley%22%5D)
 
-![](http://media.wizards.com/2014/images/daily/cardart_skullclamp.jpg)
+![](https://i.ormos.uk/9a/20/9a20f00790a224dfbb7dd126ff88cf8d3553a47819b0d442d9aa480fe622ccce.jpg)
 
 [Skullclamp](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) | Art by [Daniel Ljunggren](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Daniel%20Ljunggren%22%5D)

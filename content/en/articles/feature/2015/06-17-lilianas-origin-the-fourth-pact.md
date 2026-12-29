@@ -69,7 +69,7 @@ archive_source:
   sha256: 2a99c281572400e941d0702592ccf9c9e9e96b20a9bbc43086388871e6d44c3c
 render_recovery: []
 ---
-![](http://media.wizards.com/2015/images/daily/cardart_jliTjJXKq4.jpg)
+![](https://i.ormos.uk/36/a9/36a9909b5ec857f9d093c7c5f19cd234dc0b8f3183118372ca43dc717247bdca.jpg)
 
 Art by [Chase Stone](https://web.archive.org/web/20150617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase%20Stone%22%5d)
 
@@ -79,7 +79,7 @@ A man died somewhere nearby—too near—wasting his last breath on an inarticul
 
 She'd grown up walking the tracks and trails of the Caligo Forest and knew them as well as anyone—certainly better than any of the soldiers fighting and dying under its branches now. Even at night, the woods felt like home to her, with owls and nightingales calling softly among the dark boughs. But on this night the forest had become a battlefield, and the only calls were the screams of the dying and the harsh croak of ravens squabbling over the flesh of the dead.
 
-![](http://media.wizards.com/2015/images/daily/cardart_pguJpjtqcy.jpg)
+![](https://i.ormos.uk/ba/76/ba76bbd7f04be75dcf0e9baf4da9f77d6865ae3e7beda713ed77d31d3a0bd124.jpg)
 
 Art by [Karla Ortiz](https://web.archive.org/web/20150617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karla%20Ortiz%22%5d)
 
@@ -109,7 +109,7 @@ He held up his empty hands. "Your father is our lord and general. Of course I kn
 
 "Like you, I'd rather lie low in the woods than end up a headless corpse dragged behind the horses of your father's foes, my skin stretched over their shields and my skull dancing through the trees."
 
-![](http://media.wizards.com/2015/images/daily/cardart_vtntRQapZQ.jpg)
+![](https://i.ormos.uk/b9/b7/b9b7c3260aa1cc0dc512ae20e0514340b72eed222ac1642d1a0d782b799319d6.jpg)
 
 Art by [Chris Rahn](https://web.archive.org/web/20150617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris%20Rahn%22%5d)
 
@@ -167,7 +167,7 @@ All of her studies, her lessons, the daily routines of crushing herbs and mixing
 
 *Of course!* She nearly jumped at the unexpected thought. Over the years, she had expanded her studies beyond what Lady Ana could teach, dabbling in magic that took a more…direct approach to life and death. All in service to her work as a healer, of course. She knew magic that could turn even a burned and shriveled esis root into a cure for Josu. At least in theory.
 
-![](http://media.wizards.com/2015/images/daily/cardart_IxDftKyS6d.jpg)
+![](https://i.ormos.uk/0a/2d/0a2db145fba65f27fca4e052219c24ee4fe5e895dd745d585af59bf519903e17.jpg)
 
 Art by Bastien L. Deharme
 
@@ -215,7 +215,7 @@ She screamed.
 
 But she turned her scream into another spell, using the pain to focus her mind. The spell rolled from her mouth like the tolling of a bell, and a deathly chill soothed her burning skin as her magic took shape. Three spectral hands floated up from the ground at the crones' feet, trailing wisps of shadow like ghostly arms.
 
-![](http://media.wizards.com/2015/images/daily/cardart_jgnNdMzpMO.jpg)
+![](https://i.ormos.uk/b1/1c/b11c02e2b7341c44988321d8da2fd3405a94c807b6a1f3247f4c90cce1175a91.jpg)
 
 Art by [David Palumbo](https://web.archive.org/web/20150617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22David%20Palumbo%22%5d)
 
@@ -301,7 +301,7 @@ Liliana lifted her glowing vial, and its golden light glimmered in Josu's eyes a
 
 "Don't!" Lady Ana made one final protest, but too late.
 
-![](http://media.wizards.com/2015/images/daily/cardart_4gjUwewpJu.jpg)
+![](https://i.ormos.uk/e2/f6/e2f609e030fb6137d943de68f9ad18c086a701f4b7daaf7bd619399ab4d98cb1.jpg)
 
 Art by [Izzy](https://web.archive.org/web/20150617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Izzy%22%5d)
 
@@ -343,7 +343,7 @@ The foul air of his breath stung her nostrils even as she fought to inhale, tryi
 
 "Sorry!" He staggered to his feet and lurched at her. "You *damned* me, Sister!" Glaring at her, he brought his clawed fingers to his own neck. "Damned me to endless torment!" He raked his nails down his neck and onto his chest, tearing skin and cloth alike…but not a drop of blood welled in the gashes. "Torment!"
 
-![](http://media.wizards.com/2015/images/daily/cardart_zzUvSUab5V.jpg)
+![](https://i.ormos.uk/97/16/9716777af6a6d617fe5910be274c2b84478af594b4c0343920379284cca307b9.jpg)
 
 Art by [Izzy](https://web.archive.org/web/20150617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Izzy%22%5d)
 
@@ -399,7 +399,7 @@ Her soul burned in exquisite agony, and Josu's magic dissipated, unable to conta
 
 She stretched her hands to her sides and the corpses strewn about in the rubble rose up, her servants to command once more. The mob of zombies lurched at Josu, swallowed him up and overwhelmed him.
 
-![](http://media.wizards.com/2015/images/daily/cardart_v6eSXtfKVU.jpg)
+![](https://i.ormos.uk/ff/b4/ffb4bfadac869255701dfdfd3ce50f5d0034f1a00de7ffd91658afe979d447f4.jpg)
 
 Art by [Izzy](https://web.archive.org/web/20150617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Izzy%22%5d)
 
@@ -423,7 +423,7 @@ The floor shook again as the dragon chuckled, and Liliana turned to look at him�
 
 "I can help you, Liliana Vess," Bolas said. "But immortality is beyond the reach of us all, now."
 
-![](http://media.wizards.com/2015/images/daily/cardart_wwSxDjMM0T.jpg)
+![](https://i.ormos.uk/bd/72/bd72574b44c64f20990822e497e90109e0041229a0154d955c7f7aa314557e11.jpg)
 
 Art by [D. Alexander Gregory](https://web.archive.org/web/20150617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22D.%20Alexander%20Gregory%22%5d)
 
@@ -495,7 +495,7 @@ And she was still old.
 
 The dragon deposited her in another great hall. Leaping flames filled an archway in front of her, but as Bolas withdrew, the flames died down and the fourth demon came—slithered—into view. In place of legs, he had a bulbous tail trailing behind him into the fires. His bestial head jutted forward from his hulking shoulders, dominated by a leering grin that showed his sharp teeth. Two horns, surmounted by an elaborate headdress, swooped out to the sides from a tawny mane. Tattered, leathery wings stretched out from his shoulders. And his long arms trailed sharp claws almost to the ground.
 
-![](http://media.wizards.com/2015/images/daily/cardart_6uealrQZVL.jpg)
+![](https://i.ormos.uk/41/f3/41f30a093b50172de66abc69f8d3f50308ad5ea792e770e6e4ff0decfa4f3e07.jpg)
 
 Art by Tianhua X
 
@@ -565,7 +565,7 @@ He reached a claw toward her face again and she winced in anticipation, bringing
 
 His touch was more gentle, but still agonizing, as he traced the claw in whorls across her face. "You are a Planeswalker," he said as he worked. "That makes you special. You are also one of the most powerful mages in all the planes, and that makes you extraordinary."
 
-![](http://media.wizards.com/2015/images/daily/cardart_r355Gqt3Ei.jpg)
+![](https://i.ormos.uk/e6/6d/e66dfa7d9824d8473f7f06548c4e9f051fe4c4266e3d6c17bad1b76859781564.jpg)
 
 Art by [Aleksi Briclot](https://web.archive.org/web/20150617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Aleksi%20Briclot%22%5d)
 
@@ -585,6 +585,6 @@ But some part of Liliana knew that Kothophed was the one who should be afraid. S
 
 It was written on her skin.
 
-![](http://media.wizards.com/2015/images/daily/cardart_uwMVww8ftw.jpg)
+![](https://i.ormos.uk/ba/df/badfd77d7e81ab04bc39c3fe850afc9a281bd258d266202ee41aa70c2473855b.jpg)
 
 Art by [Karla Ortiz](https://web.archive.org/web/20150617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karla%20Ortiz%22%5d)

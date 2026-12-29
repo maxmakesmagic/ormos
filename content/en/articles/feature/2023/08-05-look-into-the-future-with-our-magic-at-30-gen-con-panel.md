@@ -72,9 +72,9 @@ Beyond supporting the joy of cosplay and fun of playing with friends, we wanted 
 
 Our *Magic* at 30 panel is something everyone can see now:
 
-![Magic in 2024 Timeline Graphic](https://media.wizards.com/2023/images/daily/en_OsI9fF58WE.jpg)
+![Magic in 2024 Timeline Graphic](https://i.ormos.uk/5f/29/5f29a55c7918f09039a8cd121451e2e8fa79f3e9081f066d2a0d8b487bd7ee4c.jpg)
 
-![Magic in 2025–26 Timeline Graphic](https://media.wizards.com/2023/images/daily/en_0U7DubOfQF.jpg)
+![Magic in 2025–26 Timeline Graphic](https://i.ormos.uk/69/8a/698ae0decf88ac3a5f378dacbdba05a004421312f5374c20dca1951d3342b0dd.jpg)
 
 Plus, as we announced at Gen Con, *Magic* fans ready to jump into the story—or revisit the epic moments again—can take our most recent stories with them everywhere with the complete digital collection of The Phyrexian Arc.
 

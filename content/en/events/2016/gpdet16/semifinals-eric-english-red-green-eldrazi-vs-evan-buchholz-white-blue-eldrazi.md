@@ -69,7 +69,7 @@ As the chatter slowly faded into shuffling and presenting, Buchholz put a button
 
 It was Red-Green Eldrazi versus White-Blue Eldrazi. The key cards are [World Breaker](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=World+Breaker) for the first, and [Eldrazi Displacer](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Displacer) for the second. If either stopped the initial push from the other Eldrazi aggression, it was one of those two cards that would hold the key to the game.
 
-![](http://media.wizards.com/2016/events/gpdet16/SF---English.jpg)  
+![](https://i.ormos.uk/58/41/5841f79aa1f8122877007d4c28dc266e29ad4ad77e8497aa44ff18dcbd744fec.jpg)\
 *Eric English*
 
 **The Games**
@@ -88,7 +88,7 @@ But Buchholz was holding a trump. English had worked very hard to take out the f
 
 When he cast a [Drowner of Hope](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drowner+of+Hope), English realized his opponent had found it. If he didn’t realize, he certainly did when Buchholz asked, “You’re at 7, right?” The Drowner’s Eldrazi Scions were sacrificed to tap down both of English’s blockers and Buchholz attacked for lethal damage.
 
-![](http://media.wizards.com/2016/events/gpdet16/SF---Buchholz.jpg)  
+![](https://i.ormos.uk/84/9d/849dcb47315f49c3959fbaf0be76f9fdbb56ef0dee161d61199f13dec6aacf0c.jpg)\
 *Evan Buchholz*
 
 In between games, Ralph Betesh asked how things were going from across the feature match area. English was sad to report the result, but was jocular about it. Soon Buchholz joined, and they were all conversing like before Game 1.

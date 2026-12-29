@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/teamlogos/massdrop_east.jpg)
+![](https://i.ormos.uk/f1/67/f1677f84a91363bc087fa5922299b468921db5f43d565141715eb63b209c0926.jpg)
 
 One part of the former East West Bowl that dominated the 2015–16 season, Massdrop East brings many of the East Coast North American players together under one banner.
 

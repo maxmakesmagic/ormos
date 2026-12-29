@@ -56,14 +56,14 @@ Pro Tour *Magic Origins* settled more than the folks facing off at the World Cha
 
 We had a chance to catch up with four of these rising stars at Grand Prix San Diego.
 
-![](http://media.wizards.com/2015/events/gpsd15/gpsd_sperling-playing.jpg)  
+![](https://i.ormos.uk/ad/1b/ad1b16b6216a441c4a5fe2dae40009af88a3fb97e216ae6b1d305c35d86d8a54.jpg)\
 *No. 20-ranked Matt Sperling’s second Pro Tour Top 8 put him firmly in the discussion for best players in the world.*
 
 No. 20-ranked Matt Sperling’s success ebbed and flowed throughout the year, but it was early on his sights were set on earning Platinum. “It’s huge. In January I got second in two different Grand Prix – it was a very good month. I set a goal for myself to make Platinum,” he explained. “The next couple Pro Tours weren’t kind to me so it was slipping out of my grasp. I needed a Top 8 or better in the last Pro Tour. I got to my goal but in a roundabout way.”
 
 What does it mean to hit Platinum? “It sets that stage to have a year where I’m getting appearance fees as ranked playing going in with confidence,” Sperling said. “I’m excited to go after Platinum again, and to go after the World Championship. I’m not setting it as my goal this year: My goal is to hit Platinum again. If I can go Platinum to Platinum I’m more than happy with that.”
 
-![](http://media.wizards.com/2015/events/gpsd15/gpsd_manfield-playing.jpg)  
+![](https://i.ormos.uk/fd/ca/fdcac9883c666c6634ce11d7c2768af2a88a1bfdbfdb81fbb8f07d6dc76c5ce2.jpg)\
 *No. 6-ranked Seth Manfield’s impressive year of play earned him both a Pro Tour Top 8 and Platinum status.*
 
 Sperling wasn’t alone in turning early success into a higher goal. No. 6-ranked Seth Manfield also leveled up to Platinum.
@@ -72,14 +72,14 @@ Sperling wasn’t alone in turning early success into a higher goal. No. 6-ranke
 
 Manfield has played *Magic* off and on for fifteen years, but it wasn’t that long ago he become the competitor we know now. “I got back into *Magic* two-and-a-half years ago, and started writing about it about a year ago. I even had a daughter – some life events happened along the way but it’s always great to play *Magic*,” he explained. “I always knew I was good but it was a matter of taking the time and putting in the effort, traveling to a bunch of tournaments. I want to do well at the World Championship and the Pro Tour, but doing well doesn’t stop me from wanting to achieve. It’s nice to have a group – the team I test with for the Pro Tour – and a lot of my friends play *Magic*: It’s hanging out and enjoying myself.”
 
-![](http://media.wizards.com/2015/events/gpsd15/gpsd_cheon-playing.jpg)  
+![](https://i.ormos.uk/51/36/513652ddc58a9b15b9a2219506858709256fe7ba9b78bf4f0deb3155563aa3b1.jpg)\
 *Paul Cheon catapulted back onto the pro player scene with a team Grand Prix victory in San Jose to lead him to Pro Tour Fate Reforged the following weekend. Earning Gold ensured he would return for many more.*
 
 Chasing Platinum was a common goal among the game’s elite. Paul Cheon’s heroic run at events locked him into an entire year of Pro Tours, but his goal was always higher. “I needed to go 12-4 last weekend, and I was in good position so I was pretty hopeful,” he explained about him run at Platinum. “If I could have replicated what I did Day 1 I would have been ok. Unfortunately I didn’t get there. I went 1-5 on Day 2. I still feel very blessed to be back.”
 
 “At the beginning I was aiming for Silver,” Cheon said. “Now it feels good to not worry about being qualified for the next tournament, like at Grand Prix San Jose. I can see how far I’ve come – just eight months ago I had zero byes. This is my first tournament with three byes in seven years. I know I’ve improved, and doing poorly at that Pro Tour just motivated me to do better. My goal is to hit Platinum. I’m going to focus even harder on the game and just get better.”
 
-![](http://media.wizards.com/2015/events/gpsd15/gpsd_cohen-playing.jpg)  
+![](https://i.ormos.uk/a1/01/a101116fba9d690e6b47edcc0dbfa50589f732f0629420c7354f5a6d11009786.jpg)\
 *Justin Cohen took his first Pro Tour appearance all the way to the finals. Now he had one goal in mind: Platinum.*
 
 Cheon wasn’t the only player to put in an exceptional season. Justin Cohen’s breakout performance at Pro Tour *Fate Reforged* was, to him, just the beginning.

@@ -96,7 +96,7 @@ render_recovery:
 ---
 Hello and welcome to Perilous Research, the newest column here on **DailyMTG.com**. Perilous Research is a column dedicated to the competitive world of **Magic Online**. Each week, I'm going to look at Daily Event results and explain how decks have changed from the week before. This column is an incredible tool for players looking to improve their results in competitive play. A quick read every week will give you a solid understanding of the metagame in all Constructed formats on **Magic Online**.
 
-![](http://media.wizards.com/images/magic/daily/pr/pr202_angel.jpg)
+![](https://i.ormos.uk/49/17/4917ed7ec03fcd62fac8445169d3ba2b12c2496b5ed67ce18a061bf0a86aac1c.jpg)
 
 [Restoration Angel](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) | Art by [Johannes Voss](https://web.archive.org/web/20120705000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Johannes%20Voss%22%5D)
 
@@ -108,7 +108,7 @@ Standard
 
 Two weeks ago, the Standard metagame was dominated by [Delver of Secrets](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets). The number of White-Blue Delver decks that had gone 4–0 was more than double that of the second most successful deck. Since then, White-Blue Delver has slowly loosened its grip on the format. Last week, red-green-white decks, both [Birthing Pod](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) versions and less complicated versions like the one played by Martin Juza at [Grand Prix Manila](/en/events/2012/gpmla12/watanabe-snags-his-sixth-win), became very popular. Juza's creature brew punished Delver players and many started picking up more aggressive decks that were well positioned against the red-green-white strategies. Here's a breakdown of the decks that managed to go 4–0 in last Saturday's Daily Events.
 
-![](http://media.wizards.com/images/magic/daily/pr/pr202_chart1.jpg)  
+![](https://i.ormos.uk/75/46/75467170163febc5f76455f52d31a601265a32a22a386222472f7905cb585227.jpg)
 
 White-Blue Delver builds remain similar to the past few weeks. Many players have decided to include a second or third [Gut Shot](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gut+Shot) to significantly improve their matchup against [Birds of Paradise](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise)/[Avacyn's Pilgrim](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=243212)/[Llanowar Elves](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) strategies. Versions with [Blade Splicer](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade+Splicer) performed better a few weeks ago, but this week, Delver made a return to form. All but one Delver deck to go 4–0 played three or four [Geist of Saint Traft](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft) and [Restoration Angel](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel).
 
@@ -422,7 +422,7 @@ White-blue midrange decks will be well-poised in this week's events. Their Delve
 
 It's no surprise that black-red-green decks continue to dominate *Innistrad* Block Constructed tournaments. Let's take a look at this week's Block Constructed results:
 
-![](http://media.wizards.com/images/magic/daily/pr/pr202_chart2.jpg)  
+![](https://i.ormos.uk/d7/4f/d74fa571177a5c63fc8cff39fa1fbdaf159763eb307b20f7806b775680b7a1a5.jpg)
 
 Black-red-green decks have an incredible, aggressive game plan against the *Innistrad* Block Constructed metagame. Cards like [Falkenrath Aristocrat](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Falkenrath+Aristocrat), [Huntmaster of the Fells](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells), and [Wolfir Silverheart](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wolfir+Silverheart) assure that you'll have a huge presence on the battlefield regardless of the matchup. Efficient removal like [Devil's Play](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=247419), [Bonfire of the Damned](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonfire+of+the+Damned), [Sever the Bloodline](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sever+the+Bloodline), [Tragic Slip](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tragic+Slip), and the versatile [Garruk Relentless](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Relentless) give you an excellent game against other creature strategies. Cards like [Borderland Ranger](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borderland+Ranger) and [Abundant Growth](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abundant+Growth) fix the deck's mana. [Borderland Ranger](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borderland+Ranger) serves double duty by providing valuable card advantage.
 
@@ -515,7 +515,7 @@ Modern
 
 The Modern metagame on **Magic Online** is healthy and diverse. No single archetype managed to make more than one 4–0 in last Saturday's daily events. Let's take a look at the breakdown:
 
-![](http://media.wizards.com/images/magic/daily/pr/pr202_chart3.jpg)  
+![](https://i.ormos.uk/fd/da/fdda9e601341fde0804310670d6690cb56c8b21ff1e877359507cb3af0a07b77.jpg)
 
 The format is diverse and healthy, even with a Grand Prix in the books. White Weenie, [Splinter Twin](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) Combo, Artifact Aggro, and Jund have all been around forever. The latest version of White-Blue Aggro Control plays some of the format's most powerful spells and seems well-positioned to become the deck to beat.
 
@@ -597,7 +597,7 @@ This is exactly the kind of deck you want to be playing in an unknown/open forma
 
 Pauper
 
-![](http://media.wizards.com/images/magic/daily/pr/pr202_chart4.jpg)  
+![](https://i.ormos.uk/62/d2/62d2b3b2ae1e560d4c9fc1147a1336647cfaf153c0187d69d19517ec77fffd47.jpg)
 
 It's always exciting when no storm decks have untarnished records. The latest iteration of the Blue Pauper deck is especially strong. It uses the tested and approved strategy of casting [Delver of Secrets](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets), flipping it, and following it up with strong disruption and tempo. The deck takes other [Delver of Secrets](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) strategies into consideration with an excellent trump card, [Spire Golem](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spire+Golem).
 

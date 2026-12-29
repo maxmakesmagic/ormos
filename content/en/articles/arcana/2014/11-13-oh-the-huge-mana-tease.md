@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Continuing in the series of etymological Arcana articles,[\[1\]](#_ftn1 "") today I'll be looking at a word that describes something vital to *Magic* and is sometimes contentious to its players. It's so important that Mark Rosewater has dubbed it one part of the Golden Trifecta (three concepts that make *Magic* great). Today, I'll be talking about *mana*.
 
-![](http://media.wizards.com/2014/images/daily/cardart_manaconfluence.jpg)
+![](https://i.ormos.uk/81/af/81afb8e78ad3c263190fc2bfe4c2c551deeafaa7e82a6d3e414ebdabcd00dfa4.jpg)
 
 [Mana Confluence](https://web.archive.org/web/20141113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Confluence) | Art by [Richard Wright](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Richard%20Wright%22%5D)
 
@@ -110,7 +110,7 @@ Despite the similarity in spelling, we don't get the word from the Greco-Hebrew 
 
 It's a simple word for a complex idea (as many words are), but [defined succinctly](http://www.merriam-webster.com/dictionary/mana) as "the power of the elemental forces of nature embodied in an object or person." Scroll down that Merriam-Webster page for a more in-depth look at the word and concept. According to M-W.com and my other sources,[\[2\]](#_ftn2 "") the word entered our language in 1843, yet it remained uncommon until relatively recently.
 
-![](http://media.wizards.com/2014/images/daily/inline_dictionary.jpg)
+![](https://i.ormos.uk/f9/8e/f98eac3c8b3e703699e9d9a15556a96add45e05adc8ada6b414c488910b473d0.jpg)
 
 *This beautiful tome, from 1966, does not include it.*
 

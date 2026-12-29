@@ -89,7 +89,7 @@ The brilliance of Two-Headed Giant is that it takes what is usually an individua
 
 Sharing a life total is a great twist on the game, and there is a lot of subtle strategy associated with this change. You also have to look out for certain cards that say "each opponent," as they'll be twice as good as they normally would be. (Each "head" is a player.)
 
-![](http://media.wizards.com/2015/images/daily/cardart_BFZ_Tandem-Tactics.jpg)
+![](https://i.ormos.uk/4e/d2/4ed24ace2f0b691bdbb2806b49c64d0dcff1208f2b461b509f0a03484b267283.jpg)
 
 [Tandem Tactics](https://web.archive.org/web/20151202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tandem+Tactics) | Art by [David Gaillet](https://web.archive.org/web/20151202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22David+Gaillet%22%5D)
 

@@ -94,7 +94,7 @@ Welcome to ReConstructing on a Budget!
 
 With [Building on a Budget](https://web.archive.org/web/20120724000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?tag=Building%20on%20a%20Budgetamp;description=Building%20on%20a%20Budget) retired, I've seen many of you clamoring for something to fill that hole. Two weeks ago, I put out the call for budget decks to see if this could be a popular recurring feature. All I can say is wow—the response was incredible! I'll definitely be taking a look at budget decks again in the future.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc205_infamy.jpg)
+![](https://i.ormos.uk/a5/26/a526e98a80663d6d23bdce56d77615d00934ed29c8ac0892e4cc4950ac81757a.jpg)
 
 [Knight of Infamy](https://web.archive.org/web/20120724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+Infamy) | Art by [Peter Mohrbacher](https://web.archive.org/web/20120724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Peter+Mohrbacher%22%5D)
 
@@ -114,7 +114,7 @@ With that said, at the end of the article I'll note some rares to consider and o
 
 The one exception to the above are mana-fixing lands. Often, these are rare cards. I refuse to compromise on mana, and neither should you. I might choose which decks to cover based on the mana feasibility—a five-color Modern deck that needs twelve *Ravnica* dual lands is out of the question—but for Standard purposes I'm going to be adding in lands as necessary.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc205_isolated.jpg)
+![](https://i.ormos.uk/dc/47/dc4773e6c82163cad7687f49b606ea4af9c87aef6daeeb4cf64a9488bbe4af5d.jpg)
 
 [Isolated Chapel](https://web.archive.org/web/20120724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isolated+Chapel) | Art by [Cliff Childs](https://web.archive.org/web/20120724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Cliff+Childs%22%5D)
 
@@ -132,7 +132,7 @@ Instead of trying to retrofit a top-end spaceship with go-kart engines, you're b
 
 Many competitive players seem to equate the word "budget" with "bad deck." That simply isn't true. Playing on a budget is about working with limited resources, and there are still plenty of good decks you can make with those resources. You can still build an awesome spaceship, you just might not be able to fit dinosaurs on it.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc205_oblivion.jpg)
+![](https://i.ormos.uk/60/31/6031c77bd5fd2393268dae44bf289f1f419eb430b6ab0e9121cd5c51046b9be2.jpg)
 
 [Oblivion Ring](https://web.archive.org/web/20120724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring) | Art by [Franz Vohwinkel](https://web.archive.org/web/20120724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Franz+Vohwinkel%22%5D)
 
@@ -192,7 +192,7 @@ The Battle Plan
 
 Solly's deck takes an aggressive midrange stance. A handful of removal can clear out any blockers while the creatures push into combat over and over, even larger than usual thanks to exalted. It is fairly straightforward: play creatures, attack, and use your removal to get any resistance out of the way.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc205_nefarox.jpg)
+![](https://i.ormos.uk/fe/4e/fe4e8df1a65566f509d46e63554678c0325976db2d43aa33c0d049dfe7c41831.jpg)
 
 [Nefarox, Overlord of Grixis](https://web.archive.org/web/20120724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nefarox%2C+Overlord+of+Grixis) | Art by [Aleksi Briclot](https://web.archive.org/web/20120724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Aleksi+Briclot%22%5D)
 
@@ -208,7 +208,7 @@ Solly has a good exalted start here. Is every piece necessary? Let's look throug
 
 I'll start right off with the suite of exalted creatures Solly provided. All twenty-two creatures in this deck have exalted, no doubt with the idea that having each creature pump your creatures up would work well in multiples.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc205_aven3.jpg)  
+![](https://i.ormos.uk/19/33/1933fd73d43106aba2ae4554e8f3626b3dee0ac73a92f8c6203324802357b6bc.jpg)
 
 It can be a little misleading though. Let's say you have three [Knight of Glory](https://web.archive.org/web/20120724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+Glory)s on the battlefield. Which deals more damage: attacking with one Knight or attacking with all three?
 
@@ -218,7 +218,7 @@ The way I view exalted is it's a nice bonus for combat and useful for dealing so
 
 For example, Servant of Neferox is a 3/1 with exalted for ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg). Would I play a 3/1 for ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg)? No. Exalted doesn't add enough to change that. On the other hand, a 2/1 with protection for two is certainly on the edge of Constructed playability. Toss in exalted, and you have a mighty fine card.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc205_knight3.jpg)  
+![](https://i.ormos.uk/3e/de/3edeed99e5370d263f73e270ff5101fca65e60805dea98d1ab36d4e3877b90b2.jpg)
 
 Using this criteria, the cards I am interested in keeping around are the [two Knights](https://web.archive.org/web/20120724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;name=+%5Bknight%5D+%5Bof%5Damp;set=+%5B%22Magic+2013%22%5D) and Nefarox. Neither [Duty-Bound Dead](https://web.archive.org/web/20120724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duty-Bound+Dead) or the Servant are cards I would normally want to play enough without exalted, and the exalted doesn't push them over the top.
 
@@ -344,7 +344,7 @@ If I was looking to unbudgetify this deck and start adding in rares, what might 
 
 One way would be to go a much more aggressive route. The Knights are humans, so a [Champion of the Parish](https://web.archive.org/web/20120724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+the+Parish)-powered deck with a full set of [Doomed Traveler](https://web.archive.org/web/20120724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomed+Traveler)s, Champions, Knights, and [Gather the Townsfolk](https://web.archive.org/web/20120724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gather+the+Townsfolk) would be a place to try. I'd top out with [Sublime Archangel](https://web.archive.org/web/20120724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sublime+Archangel), although you could also play one or two [Angelic Destiny](https://web.archive.org/web/20120724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Destiny) depending on how popular [Vapor Snag](https://web.archive.org/web/20120724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vapor+Snag) is in your metagame.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc205_champion.jpg)
+![](https://i.ormos.uk/1e/f4/1ef41a6bf3a43c3dcf9ae35f49a333e13444e9ea0e94a10cd17c3539a65ad374.jpg)
 
 [Champion of the Parish](https://web.archive.org/web/20120724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+the+Parish) | Art by [Svetlin Velinov](https://web.archive.org/web/20120724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Svetlin+Velinov%22%5D)
 
@@ -1123,7 +1123,7 @@ That's a budget deck in the books! Put it together and give one of ***Magic** 20
 
 In two weeks, I'll be writing a Zero to Sixty, meaning it won't feature a reader's deck and will instead focus on a specific aspect of deck building. This means you all don't need to send in a deck this week.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc205_glory.jpg)
+![](https://i.ormos.uk/41/a6/41a64c17455324969bead225ef80b643307ec46055e48f5335e3c9c620c8f1a9.jpg)
 
 [Knight of Glory](https://web.archive.org/web/20120724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+Glory) | Art by [Peter Mohrbacher](https://web.archive.org/web/20120724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Peter+Mohrbacher%22%5D)
 

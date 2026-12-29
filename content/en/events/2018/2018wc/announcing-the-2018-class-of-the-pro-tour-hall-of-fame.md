@@ -56,7 +56,7 @@ This year's class of the *Magic: The Gathering* Pro Tour Hall of Fame has been d
 
 # Seth Manfield
 
-![](http://media.wizards.com/2018/events/2018wc/HOF-SethManfield.jpg)
+![](https://i.ormos.uk/bc/a3/bca308926aee24aa1ded87b821e066eb4f2d079585021e1085cf93fb8e607037.jpg)
 
 Seth Manfield will be going into the Hall of Fame very much at the peak of his powers. Seth had already been on the ballot previous to this season, but when he added a fourth Pro Tour Top 8—which culminated in him winning Pro Tour *Ixalan*—to a resume that already included winning the 2015 World Championship, he was one of the most mentioned names as ballots were being sent out.
 
@@ -88,7 +88,7 @@ Manfield will have the opportunity to make some remarks during the induction cer
 
 # Lee Shi Tian
 
-![](http://media.wizards.com/2018/events/2018wc/HOF-LeeShiTian.jpg)
+![](https://i.ormos.uk/de/4f/de4fb8cff7b46b9b7b9cce9849023c5b95040fb846b686b67d02c748d8940c70.jpg)
 
 Hong Kong's Lee Shi Tian will become the first non-Japanese player from the APAC region to be inducted into the Hall of Fame, and Lee felt extra pressure on himself as he waited to hear the results of the balloting in his first year of eligibility. With five Pro Tour Top 8s and tremendous community contributions, he seemed like a slam-dunk candidate—but he did not want to make any assumptions. In fact, he did not even know he would get a call from Scott Larabee before the announcement this weekend, however the balloting turned out.
 

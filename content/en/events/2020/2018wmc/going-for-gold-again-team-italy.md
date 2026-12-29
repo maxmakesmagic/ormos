@@ -56,7 +56,7 @@ Team Denmark and Team Italy are two of the six countries to have won a previous 
 
 For Italy, this was Andrea Mengucci, who was in his fifth World *Magic* Cup appearance. To return to the team once is already a display that you're one of the worthiest *Magic* players from your country, but to return five times means that you're truly standing out. And since Mengucci has managed to place first, third, and fourth at the World *Magic* Cup, many people have started to refer to the event as the "Mengucci Invitational."
 
-![](http://media.wizards.com/2015/events/2015wmc/f_winners.jpg)  
+![](https://i.ormos.uk/c4/db/c4dbc14478155756e7b1b6ce7b31f1d3d912d2acfc6bcd7864e950183ed8a1a6.jpg)\
 *Team Italy 2015: (left to right, top to bottom) Marco Cammilluzzi, Andrea Mengucci, Francesco Bifero, and William Pizzi*
 
 Mengucci's favorite *Magic* memory remains the moment when Italy won the trophy in 2015. Back then, national teams consisted of four players, with one of them taking the role of coach. As a result, Francisco Bifero managed to win the tournament while hardly playing any games of *Magic*, which is a funny anecdote that this year's Italian team shared with a hearty laugh. But more than anyone, Mengucci knows that it's a team effort in the end, and the 2015 World *Magic* Cup couldn't have gone better for Italy as a whole.
@@ -65,7 +65,7 @@ In the subsequent years, no country came close to the stunning consistency displ
 
 So what's their secret? When I spoke to Mengucci and his 2018 teammates Tian fa Mun and Mattia Basilico, two things stood out.
 
-![](http://media.wizards.com/2018/events/2018wmc/Team-Italy-2018.jpg)  
+![](https://i.ormos.uk/a2/76/a2760df0eed73b97761ef1e0b2104e8ce412f990813e1e84324b9f267ceb5a3b.jpg)\
 *Team Italy 2018: (from left) Tian fa Mun, Mattia Basilico, and Andrea Mengucci*
 
 # Hard Work

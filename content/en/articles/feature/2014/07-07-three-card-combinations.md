@@ -171,7 +171,7 @@ To that end, please don't rate all two-card combinations on [Deceiver Exarch](ht
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vampire%20Hexmage)](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire%20Hexmage)
 
-![](http://media.wizards.com/2014/images/symbols/plus.jpg)
+![](https://i.ormos.uk/49/fb/49fbc4d433c419aba76ce1af1e133b7039ef3954eb5d0bafee5182e567b4a48e.png)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark%20Depths)](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark%20Depths)
 
@@ -179,7 +179,7 @@ Get a 20/20 creature. Granted, a 20/20 creature is pretty good! Especially when 
 
 [![](https://i.ormos.uk/a2/12/a212585827a4d56da26fdff17e803728625cb2d468dd2a842a52e6d2c68f94ff.jpg)](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusions%20of%20Grandeur)
 
-![](http://media.wizards.com/2014/images/symbols/plus.jpg)
+![](https://i.ormos.uk/49/fb/49fbc4d433c419aba76ce1af1e133b7039ef3954eb5d0bafee5182e567b4a48e.png)
 
 [![](https://i.ormos.uk/12/64/12646ac80c4d0b102703a1287247c6abbf3e5cf15512759d8cad05f9f767aa2f.jpg)](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Donate)
 
@@ -187,7 +187,7 @@ Gain 20 life/ultimately force the opponent to lose 20 life. This combination was
 
 [![](https://i.ormos.uk/73/61/7361173fb2e8a6dad9468e3e5650d5021e3deb8221f6e112d7d6b351cb965ad7.jpg)](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draco)
 
-![](http://media.wizards.com/2014/images/symbols/plus.jpg)
+![](https://i.ormos.uk/49/fb/49fbc4d433c419aba76ce1af1e133b7039ef3954eb5d0bafee5182e567b4a48e.png)
 
 [![](https://i.ormos.uk/12/64/12646ac80c4d0b102703a1287247c6abbf3e5cf15512759d8cad05f9f767aa2f.jpg)](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Donate)
 

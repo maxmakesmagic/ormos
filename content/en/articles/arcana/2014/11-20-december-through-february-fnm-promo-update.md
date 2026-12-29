@@ -71,7 +71,7 @@ December might be winter for the northern hemisphere, but [Stoke the Flames](htt
 
 ![](http://media.wizards.com/2014/images/daily/en_o2krxq81x0.png)
 
-![](http://media.wizards.com/2014/images/daily/cardart_stoketheflames_promo.jpg)
+![](https://i.ormos.uk/9f/c9/9fc9cc135425588941e35f054803f07aa2dd8cb0e3705dfb0dec746a75e7532f.jpg)
 
 [Stoke the Flames](https://web.archive.org/web/20141120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames) Promo | Art by [Mathias Kollros](https://web.archive.org/web/20141120000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Mathias%20Kollros%22%5D)
 
@@ -91,6 +91,6 @@ When your opponent tries to play a big spell to set up a strong endgame, you can
 
 ![](http://media.wizards.com/2014/images/daily/0002_EN_FNM.jpg)
 
-![](http://media.wizards.com/2014/images/daily/cardart_disdainfulstroke_prm.jpg)
+![](https://i.ormos.uk/5f/3f/5f3f586fdb0d29d303b337e3d891f84dbf9f69a835e9da10ffb1a5cd852fa4c9.jpg)
 
 [Disdainful Stroke](https://web.archive.org/web/20141120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disdainful+Stroke) Promo | Art by [Svetlin Velinov](https://web.archive.org/web/20141120000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Svetlin%20Velinov%22%5D)

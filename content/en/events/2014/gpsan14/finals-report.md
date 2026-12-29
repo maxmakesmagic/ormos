@@ -58,7 +58,7 @@ Vieira was first on the board with a [Satyr Wayfinder](https://web.archive.org/w
 
 Soto dropped a scryland and finally got on the board with [Heir of the Wilds](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heir+of+the+Wilds). Vieira declined to spend his [Banishing Light](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banishing+Light) on it. He simply played out his fourth land and passed. Soto summoned [Anafenza, the Foremost](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost), and that certainly warranted a Banishing. Soto replaced her with a [Fleecemane Lion](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion), and supercharged his Heir with counters from [Abzan Charm](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm).
 
-![](http://media.wizards.com/2014/events/gpsan14/Soto-%28left%29-and-Vieira-%28right%29.jpg)
+![](https://i.ormos.uk/0a/80/0a80f03452c8882fc187f25065d426054670dcd1455bb70e8e8b9068a34d3318.jpg)
 
 *Soto (left) and Vieira (right)*
 
@@ -86,7 +86,7 @@ Unfortunately for him, Soto's next play was Anafenza, who would need answering b
 
 Vieira untapped and played his last cards, a land and [Whip of Erebos](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos). He reanimated his [Siege Rhino](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino), dropping Soto to eight. He swung all-out. Four four-power creatures meant that Soto had limited options. He doubled up on the living Rhino with Courser and Anafenza to clear it out. His Rhinos stopped the Lions, and he took four from the unblocked Rhino, down to just four life. Vieira's lifetotal skyrocketed. He chose to kill off the Courser.
 
-![](http://media.wizards.com/2014/events/gpsan14/The-Final.jpg)
+![](https://i.ormos.uk/91/ce/91ced4c9eaa4c0945aaf6b133585fa7e601354f4f6e435ace61b5b44081f4d72.jpg)
 
 *The Final*
 

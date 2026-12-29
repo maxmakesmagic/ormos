@@ -64,7 +64,7 @@ Week in and week out, this column focuses on what the best players in this game 
 
 Nathan Calvin
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/tw_wk24_player_calvin.jpg)
+![](https://i.ormos.uk/cc/0c/cc0ce05ceefe0a344e8f6d1671bba186ad34e434e43b9f87ca315e89bd57aa71.jpg)
 
 Photo courtesy of StarCityGames
 
@@ -102,7 +102,7 @@ Calvin was very grateful to the *Magic* community that has supported him through
 
 Brandi Mason
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/tw_wk24_player_mason.jpg)
+![](https://i.ormos.uk/f7/e5/f7e50db4d41c6022d373b6fa520c7478a02d17363a241dc0ae73dfeadc0c7f28.jpg)
 
 Photo courtesy of Brandi Mason
 
@@ -130,7 +130,7 @@ Mason was planning to buy a booster pack to celebrate the *Magic* community's su
 
 Kenneth Siry
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/tw_wk24_player_siry.jpg)
+![](https://i.ormos.uk/2b/58/2b582dec83c184c2f7aa85c9e4b20699c93982bd0cf7143eebc6e7739ba6267e.jpg)
 
 Photo courtesy of Kenneth Siry
 

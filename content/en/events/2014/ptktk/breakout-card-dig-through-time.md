@@ -74,7 +74,7 @@ The last archetype here that makes incredible use of [Dig Through Time](https://
 
 "It costs two mana. I mean, what else do you want me to say?" Shenhar, like many pro mages, do like their card-drawing spells, and they like them cheap. About the versions of the deck that don't play the card, Shenhar said that "they must not know the match-ups." He continued, "Especially in the midrange or control match-up, they get you there." He said if you need a grip-full of burn, it'll find you a grip-full of burn.
 
-![](http://media.wizards.com/2014/events/ptktk/shenhar_dig.jpg)
+![](https://i.ormos.uk/d8/ab/d8ab0a7cb9debd0e0f1f9b21743e3105011b32d9b4e236f7029dcb8c870a4086.jpg)
 
 *Shahar Shenhar, who was on the popular Jeskai Wins archetype this weekend, was one of many pros who sang the praise of [Dig Through Time](https://web.archive.org/web/20141012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time).* 
 

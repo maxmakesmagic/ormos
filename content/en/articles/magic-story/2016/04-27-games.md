@@ -96,7 +96,7 @@ Sincerely,
 
 Geralf Cecani
 
-![](http://media.wizards.com/2016/images/daily/Cardart_C14-Stitcher-Geralf.jpg)
+![](https://i.ormos.uk/73/d0/73d01ecafed2d6d9f861c02a3847ffe61f9e8e7d9a7422bbfc276cdd5e77fb5f.jpg)
 
 [Stitcher Geralf](https://web.archive.org/web/20160427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stitcher+Geralf) | Art by [Karla Ortiz](https://web.archive.org/web/20160427000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karla+Ortiz%22%5d)
 
@@ -114,7 +114,7 @@ I will write when I know more.
 
 —Executive Officer Grete
 
-![](http://media.wizards.com/2016/images/daily/cardart_DKA_Zombie-Apocalypse.jpg)
+![](https://i.ormos.uk/1c/d3/1cd36536d8893f192aaf00876b7bf70c5b1f06dd188164c2f6e82c8375b57990.jpg)
 
 [Zombie Apocalypse](https://web.archive.org/web/20160427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Apocalypse) | Art by [Peter Mohrbacher](https://web.archive.org/web/20160427000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Peter+Mohrbacher%22%5d)
 
@@ -136,7 +136,7 @@ Why are you writing me from the old family house? I thought it was destroyed—s
 
 —Geralf
 
-![](http://media.wizards.com/2016/images/daily/cardart_C14_Ghoulcaller-Gisa.jpg)
+![](https://i.ormos.uk/65/95/6595ccaf4aa1a629fad573c061fc1e7e2996e50885deaa5c9d33dc46be4a5c43.jpg)
 
 [Ghoulcaller Gisa](https://web.archive.org/web/20160427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghoulcaller+Gisa) | Art by [Karla Ortiz](https://web.archive.org/web/20160427000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karla+Ortiz%22%5d)
 
@@ -156,7 +156,7 @@ Your loving sister,
 
 Gisa
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Ever-After.jpg)
+![](https://i.ormos.uk/4b/00/4b00bd92e05cad6fee39b0f4819ed69d1ef8510eb06425245be7912ab367daa0.jpg)
 
 [Ever After](https://web.archive.org/web/20160427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ever+After) | Art by [Ryan Alexander Lee](https://web.archive.org/web/20160427000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Ryan+Alexander+Lee%22%5d)
 
@@ -180,7 +180,7 @@ Your family has always been so playful in their love of the dark arts. Let us en
 
 —Ludevic
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Geralfs-Masterpiece.jpg)
+![](https://i.ormos.uk/5b/b7/5bb720f676882dc0fec6352dc987254af380ba31e1bc843d385ca5a3eed6b3d3.jpg)
 
 [Geralf's Masterpiece](https://web.archive.org/web/20160427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geralf%27s+Masterpiece) | Art by [Daarken](https://web.archive.org/web/20160427000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daarken%22%5d)
 
@@ -220,7 +220,7 @@ The situation grows more unsteady as each night passes. I will await further ins
 
 —Executive Officer Grete
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Gisas-Bidding.jpg)
+![](https://i.ormos.uk/f8/09/f80968cc510438cd86ad019d743595eaccf2a49868fb2a2b33478617d74696b9.jpg)
 
 [Gisa's Bidding](https://web.archive.org/web/20160427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gisa%27s+Bidding) | Art by [Jason Felix](https://web.archive.org/web/20160427000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Felix%22%5d)
 
@@ -266,7 +266,7 @@ I have others stationed in Nephalia reporting an odd structure being built off t
 
 —Commander Odric
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Drownyard_Temple.jpg)
+![](https://i.ormos.uk/38/6b/386b1e922d134bad8d458565c715242956cc090a8e8a30a08a5118652ac84551.jpg)
 
 [Drownyard Temple](https://web.archive.org/web/20160427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drownyard+Temple) | Art by [John Avon](https://web.archive.org/web/20160427000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22John+Avon%22%5d)
 
@@ -302,7 +302,7 @@ Your ignorance is insulting, and your insistence on clinging to our childish pas
 
 —Geralf
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Prized-Amalgam.jpg)
+![](https://i.ormos.uk/fe/56/fe56e88932b29dc63fb9e39f5673698ff5c56aa49c70dff5df1992614a60ed36.jpg)
 
 [Prized Amalgam](https://web.archive.org/web/20160427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prized+Amalgam) | Art by [Karl Kopinski](https://web.archive.org/web/20160427000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karl+Kopinski%22%5d)
 

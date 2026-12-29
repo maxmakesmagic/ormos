@@ -63,7 +63,7 @@ render_recovery: []
 ---
 It takes about two years from start to finish to make a *Magic* set. Think about that for a moment.
 
-![](http://media.wizards.com/2016/images/daily/cardart_JU_Lost-in-Thought.jpg)
+![](https://i.ormos.uk/34/5f/345f2861702ce14e35da812f6608cf34992304d87e59ce7216ece93e4bd4b3df.jpg)
 
 [Lost in Thought](https://web.archive.org/web/20160211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lost+in+Thought) | Art by [Ben Thompson](https://web.archive.org/web/20160211000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Ben+Thompson%22%5d)
 
@@ -73,7 +73,7 @@ Sure, we could start work on the fall 2030 *Magic* set right now, finish it, and
 
 For one thing, we certainly improve things over time within the building by improving our processes. I don't think you would like it if we had made a hundred sets in the *Fallen Empires*/*Ice Age*/*Homelands* era and sat on them until now.
 
-![](http://media.wizards.com/2016/images/daily/LD20160212_Homelands.png)
+![](https://i.ormos.uk/98/60/986003e67a4321408a3d12d9d70dc0e16a6b3dae3339863dd8fa6c6da23f175b.png)
 
 *Return to Homelands! Would it really be so bad?*
 

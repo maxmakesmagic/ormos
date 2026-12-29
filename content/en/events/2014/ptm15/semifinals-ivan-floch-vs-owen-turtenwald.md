@@ -56,7 +56,7 @@ No. 5 Ranked Player Owen Turtenwald is a titan of the current *Magic* scene. Thi
 
 His opponent, Ivan Floch, is a Pro Tour mainstay with over 160 lifetime Pro Points that's competing in his first Pro Tour Top 8. Floch is playing a dedicated White-Blue Control deck that wins a very long game by countering spells and wiping the board repeatedly before doing it all over again thanks to [Sphinx's Revelation](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) and [Elixir of Immortality](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elixir+of+Immortality). Both players have secured their place as the national champion of their countries, the United States and Slovakia respectively, by making it this far in the final Pro Tour of the year. 
 
-![](http://media.wizards.com/2014/events/ptm15/sf_floch_turtenwald.jpg)
+![](https://i.ormos.uk/a5/90/a59068aabdfb7a219f75080225fe139c011d4f3d6f7ce808f773457587ecd09f.jpg)
 
  *Ivan Floch and No. 5 Ranked Player Owen Turtenwald face off in a match between [Sphinx's Revelation](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation)s and [Underworld Connections](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections).* 
 
@@ -84,7 +84,7 @@ Both players kept their opening hands for the second game. Turtenwald resolved [
 
 [Last Breath](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Breath) got [Sin Collector](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sin+Collector) off the table, but Turtenwald would be drawing two cards a turn if Floch couldn't find an answer to [Underworld Connections](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections). The cards kept flowing and Turtenwald started playing threats. First came [Desecration Demon](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon). Floch had [Supreme Verdict](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict). Next was [Pack Rat](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat), and Floch didn't have an answer. In just one turn cycle, Turtenwald had three [Pack Rat](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat)s and two [Mutavault](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault)s in play. Floch was unable to find and answer to Turtenwald's rodent army and he died over the course of the next two turns. 
 
-![](http://media.wizards.com/2014/events/ptm15/sf_turtenwald.jpg)
+![](https://i.ormos.uk/9f/b2/9fb2630a0a4105d2ceb2229a73dd1e0c9bcf7112345f8e81ef1deccf18927147.jpg)
 
  *Turtenwald has been demonstrating the sheer power of [Pack Rat](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat) for most of the season.* 
 

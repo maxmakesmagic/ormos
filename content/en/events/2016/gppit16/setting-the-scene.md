@@ -60,7 +60,7 @@ This weekend, Saito is competing at Grand Prix Taipei, while Manfield, Duke, and
 
 “I'm feeling pretty great about the race. A month ago I wasn't even in it.” He said. “To me, it feels like both a free-roll and something I could actually win.” After putting up both consistent and stellar results recently, headlined by a Top 8 finish at Grand Prix Costa Rica, Braun-Duin is just happy to be here.
 
-![](http://media.wizards.com/2016/events/gppit16/gppitt16-bbd.jpg)  
+![](https://i.ormos.uk/57/17/5717e83871f7286c812d9f62c1b0c33829893d3c2802eee988facc526077ffa2.jpg)\
 *BBD in the Top 8 of Grand Prix Costa Rica*
 
 “I love that the competition is fierce and that they are some all-time great players like Reid, Seth, and Saito. I am just gonna play *Magic*, and if things work out, that's great. If not, that's OK too.”
@@ -81,7 +81,7 @@ And lastly, speaking of the North American WMCQ, there were two clear narratives
 
 “He was fairly merciless about killing all of us,” Benjamin Weitz laughed. Not only did Turtenwald dispatch both Severson and Yeem in the Top 8, in the last round of Swiss, he defeated Weitz, another East West guy, to keep him out of the elimination rounds.
 
-![](http://media.wizards.com/2016/events/gppit16/gppitt16-weitz.jpg)
+![](https://i.ormos.uk/e5/11/e51137f10f31f6046e996357246c67a1b74d7865d1646facb4a5eae86e848c36.jpg)
 
 Regardless of getting run over by the Turt Train, the East West Bowl model continues to prove successful. And though Weitz was quick to dispel praise—“Look, we have a big team,” he said—it's clear that Team East West Bowl will not slow into the next season.
 

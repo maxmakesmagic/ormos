@@ -83,7 +83,7 @@ render_recovery:
 ---
 Last week was Graveyard Week, so I decided to start talking about the design of some graveyard cards, mechanics and sets I've done. Turns out that I'm kind of fond of the graveyard and have done more than my share of graveyard cards, enough that I wasn't able to fit it all into one column. Today I'll talk about some more contributions I've made to graveyard-based strategies.
 
-![](https://i.ormos.uk/c7/c5/c7c5dee9da8159cc2fd171c57b78aeaca67cb72bcdba9162439f79611ea9674a.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm170_card01b.jpg)
+![](https://i.ormos.uk/c7/c5/c7c5dee9da8159cc2fd171c57b78aeaca67cb72bcdba9162439f79611ea9674a.jpg)![](https://i.ormos.uk/b5/1c/b51c1eea25562f2f7a6221ad8c7e926944342fcfe07dccc635ff987626c0e8e0.jpg)
 
 The design for this card was inspired by a card (a non-graveyard one) that I made a few years earlier. Hint: it was during the first set I led. Care to take a guess?
 
@@ -111,7 +111,7 @@ I designed this cycle because I liked the idea of playing around with other cost
 
 The one other thing to point out is the throwback to [Masticore](https://web.archive.org/web/20111121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Masticore) in the art and flavor text. [Deep Analysis](https://web.archive.org/web/20111121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis) was one of the first pieces of flavor text written by Doug Beyer, long before he became the man in charge of flavor text.
 
-![](https://i.ormos.uk/d1/af/d1af55005953f93b1ca0ee25de2a3223f0da583f071933359335135eaa738d08.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm170_card03b.jpg)
+![](https://i.ormos.uk/d1/af/d1af55005953f93b1ca0ee25de2a3223f0da583f071933359335135eaa738d08.jpg)![](https://i.ormos.uk/c6/9e/c69e0a0ac7632c1718fad18a8f75c2327ee3ce7e487b09b148dbfbd920f3df7d.jpg)
 
 I talk all the time about my Johnny impulses. I spent [a whole article](/en/articles/makingmagic/2007/12-17-seeing-the-forest-for-the-treefolk) once explaining one of my greatest Timmy moments. It turns out I actually have some Spike in me, and this card was my way of letting this part of me design a card. My Spike isn't so much about winning as it is about enjoying the mastery of resources. Something I learned long ago is that Spikes are the ones that love comprehending what makes the game tick. They love digging in deep to understand the minutiae of what matters.
 
@@ -121,7 +121,7 @@ The reason for this is simple. If you're trying to win, you need to understand w
 
 I don't think I set out to make the card as good as it was. I just think I made a very attractive card for Spike and the many Spike developers found it fun and kept it.
 
-![](https://i.ormos.uk/df/87/df87f284237837413b716629c57b0e6584f420f4a8fbca2c624efc91edc51a20.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm170_card04b.jpg)
+![](https://i.ormos.uk/df/87/df87f284237837413b716629c57b0e6584f420f4a8fbca2c624efc91edc51a20.jpg)![](https://i.ormos.uk/13/c6/13c6bfed8cde3f6802b0ed861746a86e3b4664e51d1d0ad7a67aee27e21cd52f.jpg)
 
 I often tell the story about how I have a pet card that I keep submitting until it finally sticks and sees print. [Cabal Therapy](https://web.archive.org/web/20111121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) is one of those stories, but with a twist. The original card I wanted to print was this one:
 
@@ -136,7 +136,7 @@ Flashback seemed like a perfect fit for the card. Not many cards get better the 
 
 And thus, Go Fish finally saw the light (or dark) of day.
 
-![](https://i.ormos.uk/3a/bd/3abd335337a8661916e6fecc28591d6fbda53d80e552b2c8718150f8f522faeb.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm170_card05b.jpg)
+![](https://i.ormos.uk/3a/bd/3abd335337a8661916e6fecc28591d6fbda53d80e552b2c8718150f8f522faeb.jpg)![](https://i.ormos.uk/f7/66/f7667e140706ec1c71760b63e3205ab2e01ee181383b14cbf0a3068992e4ef3c.jpg)
 
 Can you identify the card that inspired this design? Hint: it was in *The Dark*.
 
@@ -160,7 +160,7 @@ Let's suppose [Frankenstein's Monster](https://web.archive.org/web/2011112100000
 
 While working on *Judgment*, I thought it might be cool to capture the essence of [Frankenstein's Monster](https://web.archive.org/web/20111121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frankenstein%27s+Monster) without all the fiddly bits. Just like the original, you had to dig up corpses when casting it. Unlike the original, I decided that the bigger the corpses, the bigger the monster. I also took the ![X generic mana](/assets/mana/x.svg) out of the cost because, well, I'm not the biggest fan of ![X generic mana](/assets/mana/x.svg) and the card didn't feel like it needed it. (I will use an ![X generic mana](/assets/mana/x.svg) where it is necessary, but I like to avoid using ![X generic mana](/assets/mana/x.svg) when I can.)
 
-![](https://i.ormos.uk/2d/66/2d666ca995dfc14ff2144e1daf51d6f89c9317064eb316a8a113bfa20619ce2c.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm170_card06b.jpg)
+![](https://i.ormos.uk/2d/66/2d666ca995dfc14ff2144e1daf51d6f89c9317064eb316a8a113bfa20619ce2c.jpg)![](https://i.ormos.uk/6b/f0/6bf0a62a6b3d254aa8f4a34781c7bd60b7e1ca0a35f71e223702aa3cd6bc39eb.jpg)
 
 Last week, I talked about the design of [Intuition](https://web.archive.org/web/20111121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition) from *Tempest*. I explained how it was my intent for players to have to name different spells but that I didn't specify it on the design version, and by the time I realized my mistake it was too late. [Gifts Ungiven](https://web.archive.org/web/20111121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) was created to right this wrong. I changed it from three cards to four and allowed your opponent to choose two to mix it up a little, but make no mistake: this was [Intuition](https://web.archive.org/web/20111121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition) 2.0.
 
@@ -177,7 +177,7 @@ We tried mechanic after mechanic, but each one had problems. Finally, I decided 
 
 Playtesting showed that this mechanic was thought-provoking, and it got handed over to development. Interestingly, it was the development team (led by then head developer Brian Schneider) that came up with the additional milling cost. The original version just overcosted the cards to make up for the extra ability. There was no rider other than cost. Obviously, the milling rider turned out to be a very important part of the dredge mechanic.
 
-![](https://i.ormos.uk/61/ad/61ad20993206a7d4b9d443a9a1d8da09d8b2e68a50b8825bdfe010de10a2a823.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm170_card08b.jpg)
+![](https://i.ormos.uk/61/ad/61ad20993206a7d4b9d443a9a1d8da09d8b2e68a50b8825bdfe010de10a2a823.jpg)![](https://i.ormos.uk/0d/e5/0de5a06aeab6ca4bb82f64112e3e2e9f86826fb31463a3155664487027098c9e.jpg)
 
 Take a look at this card. Can you pick the part that the entire card was built around? The answer is the reminder text. This card started because I thought it would be really cool to reference a card type that didn't exist yet. The simplest way to do this was to have a future shifted card whose reminder text casually listed the card types. When we decided to push planeswalkers back from *Future Sight* to *Lorwyn* (that story is told [here](/en/articles/makingmagic/2007/11-05-planeswalk-on-the-wild-side-part-i) and [here](/en/articles/makingmagic/2007/11-12-planeswalk-on-the-wild-side-part-ii)), I knew I had the opportunity to tease an actual new card type that would soon exist. Before the card saw print, I was even able to add a second card type, tribal, which was also premiering in the next set, *Lorwyn* (although it had a cameo in *Future Sight* in the form of [Bound in Silence](https://web.archive.org/web/20111121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bound+in+Silence)).
 

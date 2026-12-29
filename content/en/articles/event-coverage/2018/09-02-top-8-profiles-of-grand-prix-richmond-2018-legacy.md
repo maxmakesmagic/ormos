@@ -74,7 +74,7 @@ The Top 8 is more than just the decks - here are the players who advanced to the
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpric18-legacy/GP_Richmond18_AlexChen.JPG)
+![](https://i.ormos.uk/32/a1/32a1bb758a7afbb3354e76d99244d8e36e26d280e198aae0772dcd2488167c74.jpg)
 
 **Name:** Alex Jay Chen
 
@@ -204,7 +204,7 @@ The Top 8 is more than just the decks - here are the players who advanced to the
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpric18-legacy/GP_Richmond18_KyleMiller.JPG)
+![](https://i.ormos.uk/3a/26/3a265196a709d3e20fed6b222d1a91fd5cff9957e434c181233f4c68a5ec0892.jpg)
 
 **Name:** Kyle Miller
 

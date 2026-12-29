@@ -70,7 +70,7 @@ render_recovery: []
 ---
 Who among you has not dreamt of glory while sleeping on the floor of inexpensive hotel room, in the bucket seats of the road trip jalopy, or on the lumpy couch at a friend's house on the eve of big *Magic* tournament? Isaac Sears tried to keep those grand dreams at bay by telling himself he would probably just go 0–3 and drop while he tried to find a comfortable position on Josiah Skallerup's couch the night before the 26-year-old went on to win the first 2014 WMCQ in the United States.
 
-![](http://media.wizards.com/images/magic/daily/op/isaacsears_player_winner_op20140820.jpg)  
+![](https://i.ormos.uk/10/21/1021aa481710be540ea256d7e4ab23fab138d5b0e701623f6983655f92b6416b.jpg)\
 *Isaac Sears, 2014 US National Team member* 
 
 "That way if I did worse I wouldn't be tilted but obviously hoped and knew I could do way better," said Sears, "but I only dreamt of doing as well as I did."
@@ -95,7 +95,7 @@ Sears was excited about the chance to play alongside two-time Pro Tour Top 8 com
 
 While playing in the World *Magic* Cup will be something completely new for Isaac Sears, it is old hat for another of last weekend's WMCQ winners. Pro Tour Hall of Famer Olle Råde has been playing high-level *Magic* since he won Pro Tour Columbus in 1996, and this past weekend he earned his third opportunity to try and win a team title for Sweden.
 
-![](http://media.wizards.com/images/magic/daily/op/ollerade_player_op20140820.jpg)  
+![](https://i.ormos.uk/9c/a4/9ca49089c19945373750122cb7cdff62cfd0202a4b248869f8faa1937b6411db.jpg)\
 *Olle Råde, Hall of Fame and 2014 Swedish National Team member* 
 
 "Which means that I join only a few other Swedes who have made it to the World Championship team event three times," said Råde. "Some may know that I made the World *Magic* Cup last year as well, but I suspect few recall that I actually played for the Swedish team in 1998 due to pass-down when the runner up of Swedish Nationals didn't end up going, due to his panic fear of flying."

@@ -56,7 +56,7 @@ Both teams have already been thoroughly introduced this weekend and it probably 
 
 Interestingly, Wescoe's, Hoaen's and Hron's most recent Grand Prix Top 8s all utilized Team Limited. Wescoe made the Top 4 at Grand Prix San Jose earlier this year, while Hoaen and Hron won Grand Prix Kyoto in 2013. Despite their excellent track records, their opponents' resumes were far more daunting.
 
-**![](http://media.wizards.com/2015/events/gpbej15/FinalsWatanabeMiharaIchikawa.jpg)**  
+**![](https://i.ormos.uk/57/46/57461febf5cc99e9b34730ef7f5b84a02d54a18f741392b6d0abd3ccb29faae3.jpg)**\
 *Let's get Yuuya Watanabe his 8th Grand Prix title!* 
 
 For instance, nobody messes with Yuuya Watanabe. When Shuhei Nakamura took down Grand Prix Dallas to overtake him as the greatest all-time Grand Prix Master, Watanabe vowed that he would regain that honor. Sure enough, he is now battling for his eighth Grand Prix title, and had the help of Hall of Famer Makihito Mihara and wildly-popular Magic streamer Yuuki Ichikawa.
@@ -115,7 +115,7 @@ Hron completed the one-two punch by sacrificing his final Eldrazi and casting [C
 
 **Rich Hoaen 2 – Makihito Mihara 1**
 
-**![](http://media.wizards.com/2015/events/gpbej15/FinalsWescoeHoaenHron.jpg)**  
+**![](https://i.ormos.uk/76/db/76db42cf15a617f3ad3d0c1bcf61b02d75a5eaf48ffd71380b6d7832f416fa94.jpg)**\
  The eyes on the prize!
 
 * * *

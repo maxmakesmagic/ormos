@@ -73,7 +73,7 @@ This week, I thought it might be interesting show you a bit about how we build c
 
 For this process it is best to use an example, and for this we will use [Brainstorm](https://web.archive.org/web/20180629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) from *Signature Spellbook: Jace*.
 
-![](https://media.wizards.com/2018/images/daily/NjRtBHvfPQ.jpg)
+![](https://i.ormos.uk/66/a4/66a43a0e317c11312ac5839cb853a7eb360a5838481d2a7d97c28b00dcb49aa2.jpg)
 
 First, James, our R&D creative designer, has a great idea for a card-frame design. The design he has in mind will also require a unique twist, a different shape for the holographic stamp that appears on all rare and mythic rare *Magic* cards.
 

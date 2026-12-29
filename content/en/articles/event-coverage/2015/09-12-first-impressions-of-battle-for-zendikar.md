@@ -46,7 +46,7 @@ render_recovery: []
 ---
 It’s preview time and over the course of the past few weeks, we’ve already been introduced to more than a quarter of the cards that make up the upcoming expansion *Battle for Zendikar*. That should certainly suffice for some of our veterans to come up with a few early predictions of what the future metagame or draft format might look like. Without further ado, let’s hear it from the pros …
 
-![](http://media.wizards.com/2015/events/gpmad15/gpmad15_bfz1.jpg)  
+![](https://i.ormos.uk/44/c4/44c4736648d45a5f25b77c2fb9acca41d5fd7ab72bcda8b4268dea13e8e2feba.jpg)\
 *Ondřej Stráský*
 
 Ondřej Stráský finished his round-four feature match in just ten minutes, so I expected him to have an amazing deck. Ever the level-headed 20 year old, he quickly pointed out that his opponent hadn’t drawn into any good cards, so it wasn’t as big of an accomplishment as one might imagine. He added that he really liked *Magic Origins*: “It’s like my favorite set in a long time. It’s probably the best core set I’ve ever played.”
@@ -61,7 +61,7 @@ Stráský told me that he was most excited for Pro Tour *Battle for Zendikar* wh
 
 His favorite card out of the ones he had seen already was Gideon, Ally of Zendikar. Asked about a “sleeper card” (a card others might underestimate in his opinion), he quickly pointed to Undergrowth Champion. He said that thanks to its powerful landfall effect, it might see a lot more play than people were expecting at this point in time.
 
-![](http://media.wizards.com/2015/events/gpmad15/gpmad15_bfz2.jpg)  
+![](https://i.ormos.uk/eb/7b/eb7b89964df64fdf3c24d828f316b5c13b0edd7b0efa166289e94d403b7b014d.jpg)\
 *Martin Dang*
 
 Martin Dang had already won a Grand Prix as well as a Pro Tour this year. The Dane was now aiming at a true hat trick, trying to travel back from the Spanish capital with yet another trophy in his luggage.
@@ -86,7 +86,7 @@ Unlike Stráský, Dang said that he liked Kiora, Master of the Depths the most o
 
 Before I let him off, Dang told me that he was a huge fan of the Zendikar Expeditions. He couldn’t wait to get his hands on some of these premium full art cards.
 
-![](http://media.wizards.com/2015/events/gpmad15/gpmad15_bfz3.jpg)  
+![](https://i.ormos.uk/9c/23/9c23718b2c2f6d489708f88ae9450b8c3afe743394db9b4ad8ca424522244d30.jpg)\
 *Raphaël Lévy*
 
 Raphaël Lévy was a lot more hesitant to point out cards that would have an impact in the future. He listed a number of reasons. Firstly, he thought it was very hard to make a correct prediction whether the new colorless (devoid) creatures were any good. Without enough support, they might not be that relevant.

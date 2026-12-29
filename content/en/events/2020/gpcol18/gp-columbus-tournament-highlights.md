@@ -60,17 +60,17 @@ At the end of two Team Sealed deck builds and fourteen rounds of play, the teams
 
 # The Top 4
 
-![](http://media.wizards.com/2018/events/gpcol18/gpcol18_tm_black-severa-baeckstrom.jpg)
+![](https://i.ormos.uk/9c/24/9c2433914edbcc48b27125d7cc1eb9c85439b3cf58f5a7f12878fc901eddb8d6.jpg)
 
 The four teams sat down to the first of two drafts. In the semifinals, Lavrenz, Lavrenz, and Lamb defeated Pastore, Noga, and Barkon in two matches to zero with their white-blue, green-black, and green-black splashing blue decks. Then, Goldfarb, Magalhaes, and Baugh defeated Black, Severa, and Baeckstrom in a tense three matches. It came down to a game three between Severa and Magalhaes, with Severa's blue-red artifacts deck eventually succumbing to Magalhaes' white-blue fliers.
 
-![](http://media.wizards.com/2018/events/gpcol18/gpcol18_tm_lavrenz-lavrenz-lamb.jpg)
+![](https://i.ormos.uk/c0/40/c0407a825f8d484480b33bfeee457c1ca3ebc28d7b4ee1062cafe9b5fd079c95.jpg)
 
 With that, the finals came down to Lavrenz, Lavrenz, and Lamb versus Goldfarb, Magalhaes, and Baugh, and another team draft. Magalhaes took the first match over James Lavrenz with his aggressive red-white deck, but then Lamb tied it up by defeating Baugh with a white-blue deck. It came down to Jeremy Lavrenz and his black-red deck headed up by [Demonlord Belzenlok](https://web.archive.org/web/20180430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonlord+Belzenlok) and Goldfarb and his blue-black deck with some powerful fliers and a lot of bounce.
 
 It was Goldfarb who took the match, securing a win for team Goldfarb, Magalhaes, and Baugh! Congratulations to the GP Columbus champions!
 
-![](http://media.wizards.com/2018/events/gpcol18/gpcol18_tm_winner.jpg)
+![](https://i.ormos.uk/3c/c0/3cc0e478fda47bf8134b271404664ff603ab913472208f523a1a074333d67511.jpg)
 
 # First Impressions
 
@@ -80,7 +80,7 @@ Players had their first chance to pick up *Dominaria* just a week ago. With comp
 
 “In general blue-red and black-green are pretty strong archetypes because the thallid synergies are really strong, and the wizard synergies can be strong, and there's also a spell theme with [Ghitu Chronicler](https://web.archive.org/web/20180430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghitu+Chronicler). So yesterday I had a deck that was just all spells, with a lot of those guys. It was really sweet."
 
-![](http://media.wizards.com/2018/events/gpcol18/gpcol18_tm_hayne-sigrist.jpg)
+![](https://i.ormos.uk/fd/98/fd986caa3adcf35a4c5102b8e67530417b93c08281c54823f78b06719103e6a3.jpg)
 
 Those same synergies that make for strong archetypes also make the deck building process more difficult.
 
@@ -88,7 +88,7 @@ Those same synergies that make for strong archetypes also make the deck building
 
 “I've kinda liked everything about it so far," pro and Hall of Fame member Eric Froehlich said of *Dominaria.* He's playing with fellow Hall of Fame members Paulo Vitor Damo Da Rosa and Ben Stark this weekend.
 
-![](http://media.wizards.com/2018/events/gpcol18/gpcol18_tm_darosa-froehlich-stark.jpg)
+![](https://i.ormos.uk/4f/bc/4fbc5db0d11d3dc042ecac03a2c5db8c2873e9e42e62f99d9bdf932dce977601.jpg)
 
 “I think that having things like kicker in a set, that allow you to have options and do things when you're short on mana and do things you're heavy on mana, adds to the game play dramatically," Froehlich said. “As long as there's answers to the best cards in the format, it's okay that they're really good. When you have something like Lyra, which is obviously a great card, but there's a common in red, a common in white, a common in black that all just kill it straight-up, that makes for a good Sealed format. It's a little bit slower, so you have your time to do things."
 
@@ -100,7 +100,7 @@ Team Sealed is a unique and challenging format that tasks players with building 
 
 “I think Sealed in general is usually challenging because a lot of times you want to play all your best cards, you kind of want to splash, but it really depends on how your mana works," Froehlich said. “There's a couple decent common mana fixers, which is usually good for that. Trying to build the deck to maximize your power and your consistency is usually the challenge in a lot of Sealed formats, and is still the case here."
 
-![](http://media.wizards.com/2018/events/gpcol18/gpcol18_tm_fungi.jpg)
+![](https://i.ormos.uk/9f/c9/9fc9f620b45b7e11fc1db5d8105ecaa2eab0bde286fb598db4756c50c8170b0b.jpg)
 
 Because the card pool is so large, Team Sealed often allows players to build decks more synergy-driven than a classic Sealed event. Decks focused on themes like historic or wizards are more likely to come together, and these powerful synergies can win games. Then again, focusing on classic Sealed decks that maximize removal and must-be-answered creatures is also a fine roadmap for success.
 
@@ -178,7 +178,7 @@ Okay maybe I'm going overboard, but honestly, not by much. It's not entirely unp
 
 [Skittering Surveyor](https://web.archive.org/web/20180430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skittering+Surveyor) is there for you when you're stuck on one of your two colors of mana. It's there for all of your gold cards and your spells with kicker. Sometimes, with a Tetsuko Umezawa in play, [Skittering Surveyor](https://web.archive.org/web/20180430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skittering+Surveyor) is unblock able and deals lethal damage to your opponent. I once thought about equipping a [Helm of the Host](https://web.archive.org/web/20180430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helm+of+the+Host) to a [Skittering Surveyor](https://web.archive.org/web/20180430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skittering+Surveyor) even though I had other creatures in play.
 
-![](http://media.wizards.com/2018/events/gpcol18/gpcol18_tm_surveyors.jpg)
+![](https://i.ormos.uk/a7/ad/a7ad2db618d2c7160b4b5432e44079e478a5b8a4138c2618539df6f311ebcd9f.jpg)
 
 Truly, there's nothing our little skittering friend can't do. Here's to the gold standard for *Dominaria* three-drops, the multipurpose 1/2 that we're probably going to use to chump block a few turns from now.
 

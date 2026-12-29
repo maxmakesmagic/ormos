@@ -66,7 +66,7 @@ The fire had been swift and merciless. It began upstairs and spread quickly, tor
 
 The belongings in the house were, of course, the last concern. What mattered most to Cramer was that his wife and daughters made it out safely. When everyone in the family was accounted for, the adrenaline slowed, but the unease quickened as reality began to set in. Everyone had escaped unscathed, but even though belongings in a home can be replaced, the things that made it home are not so easily exchanged. Family photos, gone. The kids' trinkets from school, the drawings and crafts projects, lost to the flames. The *Magic* cards Cramer spent years collecting, including the first rare—[Crosis, the Purger](https://web.archive.org/web/20170502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crosis%2C+the+Purger)—he ever opened? Well, cardboard doesn't stand up well to a blaze.
 
-![](http://media.wizards.com/2017/images/daily/ML20170502_dmg.jpg)
+![](https://i.ormos.uk/af/0e/af0e4566951c3b753749a216f5b93809e0ba2d1747035dd5a6acd510477e6f06.jpg)
 
 If you've read [many](/en/articles/magic-lifestyle/2016/05-17-the-third-miracle) of [my stories](/en/articles/uncategorised/2017/02-14-what-i-love-about-magic-the-community) around here, you can [probably guess](/en/articles/magic-lifestyle/2016/04-11-more-than-a-memory) where this [is going](/en/articles/magic-lifestyle/2017/03-21-the-first-guildmage). And this is yet another example of the *Magic* community stepping up to help a fellow Planeswalker in need. But this isn't your typical "community pitches in" story. For starters, this one is personal; Cramer plays at my local gaming store and is a friend whom I was devastated for upon hearing the heartbreaking news. But the way this story ended was unexpected, and it reaffirmed my belief that the *Magic* community is more a family than just a group of people who share a casual hobby.
 
@@ -84,7 +84,7 @@ Of course, neither did Cramer. And if I was nervous, he was floored.
 
 *Magic* has a funny way of making everything old new again, and this was no exception. What else would be waiting in the box of cards?
 
-![](http://media.wizards.com/2017/images/daily/ML20170502_Crosis.jpg)
+![](https://i.ormos.uk/30/ad/30ad54eead89bcd710553f0a88bca02f4c7863bdd6dcf6a5d75e626aff5984fc.jpg)
 
 In a "normal" story, this is where things would end. The community comes together, helps out a fellow player, and it's another example of how great *Magic* can be.
 
@@ -98,4 +98,4 @@ And so the plans were made, and in late April they came to fruition. Cramer work
 
 The fire may have destroyed Cramer's house, but it only fanned the flames of the bond among one LGS family.
 
-![](http://media.wizards.com/2017/images/daily/ML20170502_group.jpg)
+![](https://i.ormos.uk/a6/a2/a6a26c68b40f5708991554d87158de69cafdca578addf6a4c6dbbbd3bd355e5d.jpg)

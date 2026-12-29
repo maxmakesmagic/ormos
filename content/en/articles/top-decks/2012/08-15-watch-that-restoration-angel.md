@@ -73,7 +73,7 @@ Here at Top Decks, we spend a lot of time talking about the Standard format. Hec
 
 In light of this weekend's upcoming [World *Magic* Cup](https://web.archive.org/web/20120815000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/worldmagiccup)—which in addition to Standard embraces the formats of Modern and *Innistrad*-*Avacyn Restored* Block Constructed—I thought we'd touch on some of those other formats for a little World *Magic* Cup sneak preview action.
 
-![](http://media.wizards.com/images/magic/daily/td/td208_restoration_angel.jpg)
+![](https://i.ormos.uk/d3/79/d3798b608604393ca4ce2afbc255255eac84483de929aa055b855468596295e0.jpg)
 
 [Restoration Angel](https://web.archive.org/web/20120815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) | Art by [Johannes Voss](https://web.archive.org/web/20120815000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22johannes+voss%22])
 

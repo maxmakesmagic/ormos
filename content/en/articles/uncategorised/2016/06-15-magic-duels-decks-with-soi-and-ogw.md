@@ -77,7 +77,7 @@ Before we get too deep into specific strategies, let's take a moment to go over 
 
 Strategies that revolve around building around a specific rare in Standard don't work as well in *Magic Duels*, but archetypes that are heavily supported at common and uncommon are comparatively stronger because you have access to more of their supporting cards.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Ulrichs-Lindred.jpg)
+![](https://i.ormos.uk/9a/6b/9a6b2f7f1c223407d866b803b4224f7d7d04fd2324f5b8fd62e39b93a04fffb1.jpg)
 
 [Ulrich's Kindred](https://web.archive.org/web/20160615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulrich%27s+Kindred) | Art by [Josu Hernaiz](https://web.archive.org/web/20160615000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Josu+Hernaiz%22%5d)
 

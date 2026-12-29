@@ -134,7 +134,7 @@ Niambi turned over her shoulder and Pallar sat up from her relaxed position on h
 
 "You took the words right out of my mouth, Zar Ojanen," said Niambi, standing and bowing her head in respect.
 
-![](https://media.wizards.com/2022/images/daily/jfeq3ujjh8y.jpg)
+![](https://i.ormos.uk/c0/3e/c03ef83cc8551648006de402a502eb84d1340ba31040949b61ec654a66f8aaf8.jpg)
 
 Art by: [Justine Cruz](https://web.archive.org/web/20220817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Justine%20Cruz%22])
 
@@ -172,7 +172,7 @@ Another figure leaned forward from a rather blithe, comfortable position—his h
 
 Its awakening was felt three weeks ago, as an earthquake in the ground. Femeref scouts returned to the city in a panic with reports that a terrifying mechanical creature of gargantuan size and strength had emerged from beneath the sand, and it was steadily making its way to Femeref.
 
-![](https://media.wizards.com/2022/images/daily/qkksn9sa4fy.jpg)
+![](https://i.ormos.uk/ec/da/ecdac0395d9dcb8680fec72e93c9d82c61a6daa7fe2effa2e0b1d3e1d9fb895d.jpg)
 
 Art by: [Marc Simonetti](https://web.archive.org/web/20220817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Marc%20Simonetti%22])
 
@@ -498,6 +498,6 @@ Teshunda looked back up at Zar, straightening. "Zar Ojanen, what will you do whe
 
 "Stop," said Teshunda to the Council members, who obeyed immediately. While looking back at Niambi, he spoke again. "We can no longer let our fear corrupt us. If an enemy finds his way in our midst, we must have faith that champions who stand among us will rise up and defeat them." Then, he turned back, taking in the sea of hopeful, tear-filled eyes staring back at him and said, "Welcome to Femeref."
 
-![](https://media.wizards.com/2022/images/daily/gcsbnw8ddgb.jpg)
+![](https://i.ormos.uk/99/2d/992d16b0384218b061725fc959122ba794fcef072be3c4926f55f679bf7565e4.jpg)
 
 Art by: [Julia Metzger](https://web.archive.org/web/20220817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Julia%20Metzger%22])

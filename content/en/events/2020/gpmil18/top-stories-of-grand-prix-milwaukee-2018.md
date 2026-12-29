@@ -81,13 +81,13 @@ See how these and other decks fared by checking the tournament’s top decklists
 
 # For Goodness Drakes
 
-![](http://media.wizards.com/2018/events/gpmil18/laxallen.jpg)
+![](https://i.ormos.uk/05/57/055717f70da85764309514ac14dda18ea260927af960df1091bef357cbcf0b80.jpg)
 
 I had a chance to sit down and talk with Ari Lax and Corey Burkhart about their deck of choice for this weekend: Jeskai Control. The deck is based on Zach Allen’s list from Pro Tour *Guilds of Ravnica*, which he piloted to a 13th place finish, going 8-2 in the Standard portion.
 
 When asked how they liked their deck choice heading into this weekend, Lax quickly replied, “I love it, would 100% run it back." Burkhart nodded and added “This deck is broken. Legitimately broken. If you make your land drops, you win." While they did go on to have a debate over exactly where it placed on a scale from great to broken, the sentiment was the clear: they both think this is the deck for the post-PT metagame.
 
-![](http://media.wizards.com/2018/events/gpmil18/laxburkhart.JPG)
+![](https://i.ormos.uk/7d/e1/7de1032e196d2509132573a361a80d0810ab2aae805efd75648de42ee2684e78.jpg)
 
 “All the decks go so much more tuned, even though it’s just been a week," Burkhart said, commenting on the success of midrange and control and the shift away from Mono White and Boros Aggro. “Yeah," adds Lax, “Selesnya would’ve been a great choice last week, but not this one."
 
@@ -97,7 +97,7 @@ When asked how they liked their deck choice heading into this weekend, Lax quick
 
 “The best thing about Jeskai Control is that it’s secretly a midrange deck," Lax stated, “The better you are at playing a traditional draw-go control deck, the worse you’ll be playing this one."
 
-![](http://media.wizards.com/2018/events/gpmil18/sullidrakes.jpg)
+![](https://i.ormos.uk/e3/ec/e3ec5379802087810450738d476910ed41fd13cdf747849a02937d18871aea87.jpg)
 
 To no one’s surprise, Adrian Sullivan has his own take on Jeskai. “My Jeskai Control build is better," Sullivan said with a wink and a smile. “I’m not running [Crackling Drake](https://web.archive.org/web/20181119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Drake) or [Search for Azcanta](https://web.archive.org/web/20181119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Azcanta) because they’re bad. [Enigma Drake](https://web.archive.org/web/20181119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enigma+Drake) is sooo much better." Given his victory this weekend, others may soon follow suit.
 
@@ -107,22 +107,22 @@ If by some chance you have missed Adrian Sullivan vs Lucas Duchow in Round 14, I
 
 A tournament so close to Madison and within driving distance of Minneapolis was bound to draw a lot of local talent and they did not disappoint. Four of the nine Day 1 undefeated players were regional locals; Jackson Hicks and Alex Olson are both from Minneapolis, as is 2nd place Brian Lynn. Hicks and Lynn were cheering each other on in the Top 8 and were even smiles after they had to play each other in the Semis.
 
-![](http://media.wizards.com/2018/events/gpmil18/lynnhicks.jpg)
+![](https://i.ormos.uk/b0/2e/b02ec0a25f22df0be8e7a352cd24fefda3211d0364697b99ea43f5568bb6c2b0.jpg)
 
 Madison locals turned up in droves; some, such as the legendary Adrian Sullivan, making deep runs, while others, such as Molly, were joined by friends and players from her LGS. Expect great things from Molly, however, as she proclaimed this, her first GP, as the “beginning of her Pro career."
 
-![](http://media.wizards.com/2018/events/gpmil18/molly.jpg)
+![](https://i.ormos.uk/43/e5/43e5ec0831fde0d0f72b6544b0c2ceb8e8efbd69275428c589865ed64c507716.jpg)
 
 Last, but not least, Chicago served up its own dish of talent, lead by Michael Simon and his trusty Chocobo. This long-time player recently finished 10th at GP Denver on a team with Patrick Chapin and Matt Sperling, and was in contention for Top 8 until a loss in Round 14 knocked him down into Top 32.
 
-![](http://media.wizards.com/2018/events/gpmil18/simon.jpg)
+![](https://i.ormos.uk/9f/da/9fda67684ef5d32038dd9c466e006e5d69c0956cb3fced344f78dd920077ff21.jpg)
 
 # A Magical Lunchbox?
 
 Speaking of Adrian Sullivan, no article of local traditions could be complete without introducing Adrian’s Lunchbox. He’s been using it to carry his dice, deck, and sundry since the last century. This artifact of Magic history has been around longer than the Rookie of the Year Sam Ihlenfeldt. Could this be the secret of Sullivan’s success?
 
-![](http://media.wizards.com/2018/events/gpmil18/lunchbox.jpg)
+![](https://i.ormos.uk/78/44/78444f8f682a208101151e7d8dda35e82ec86330ccbf517b0bcdefb7c7000644.jpg)
 
-![](http://media.wizards.com/2018/events/gpmil18/lunchbox2.jpg)
+![](https://i.ormos.uk/8b/ac/8bac644dde10253392c9637b269bb853f4f47ca61d4aff7cbeac9e2a500c75cf.jpg)
 
 Congratulations to Adrian Sullivan, the winner of GP Milwaukee!

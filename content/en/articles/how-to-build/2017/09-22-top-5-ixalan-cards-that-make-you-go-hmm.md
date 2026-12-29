@@ -73,7 +73,7 @@ There are plenty of wild and exciting new cards to discover in *Ixalan*! Chart a
 
 I'll be honest: *Ixalan* hooked me when I heard Pirates were going to be fighting with Dinosaurs. And with Vampires. And with Merfolk. And with other Pirates. And there was going to be *real Treasure*, in token form, hanging around too.
 
-![Prosperous Pirates](https://media.wizards.com/2017/images/daily/cardart_XLN_Prosperous-Pirates.jpg)
+![Prosperous Pirates](https://i.ormos.uk/9f/fb/9ffb7bfdb9ce87b5b21e5dd712630538460198780046a4a40570f7109020b8b9.jpg)
 
 [Prosperous Pirates](https://web.archive.org/web/20170922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prosperous+Pirates) | Art by [Joss Hass](https://web.archive.org/web/20170922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Josh+Hass%22%5d)
 
@@ -432,7 +432,7 @@ Captain Vance is my hero for solving it first, and I'm looking forward to gettin
 
 *Ixalan* is packed with interesting and powerful effects. While these are the five that have my mind going, there are plenty more for you to set a new course toward.
 
-![Treasure Map](https://media.wizards.com/2017/images/daily/cardart_XLN_Treasure-Map.jpg)
+![Treasure Map](https://i.ormos.uk/0b/fd/0bfda2f4fd2b9352c6960b69cc0b28d6f7648da85ad50b5664b66770bb07f4a5.jpg)
 
 [Treasure Map](https://web.archive.org/web/20170922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Map) | Art by [Cliff Childs](https://web.archive.org/web/20170922000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Cliff+Childs%22%5d)
 

@@ -67,7 +67,7 @@ Blue/White Control is the purest of the Standard control strategies. Blue/White/
 
 In fact, a look at the top tables shows us the dominance of the Blue/White Control archetype this weekend. In round 12, table 1 featured a Blue/White Control mirror while Harry Corvese, also piloting Blue/White Control, quickly dispatched Yuuta Takahashi in the X-1 bracket on a video feature match.
 
-![](http://media.wizards.com/2014/events/gpchi14/r12_table.jpg)
+![](https://i.ormos.uk/3e/bc/3ebc61482a51332fb80d378e57c5f4a107c71e2bcb00d67c412e0715e0f2bdce.jpg)
 
   
 
@@ -81,7 +81,7 @@ Blue Devotion is a slamdunk matchup for the Blue/White Devotion decks. We haven'
 
 First, Red decks, especially the creature based versions, have found themselves in a rough spot on day 2. Blue Devotion was everywhere and the Red decks couldn't keep up. The Blue Devotion deck takes no damage from its lands, has a reasonable plan to race the red strategies, and its best card just happens to have protection from red. 
 
-![](http://media.wizards.com/2014/events/gpchi14/r12_vfm.jpg)
+![](https://i.ormos.uk/d7/63/d7638767c7037881545a5551abee67b994872ed7de53289d5f63131d7c996886.jpg)
 
   
 

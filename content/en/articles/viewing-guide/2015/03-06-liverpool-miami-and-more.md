@@ -100,7 +100,7 @@ And on top of that, we have the continuation of Tuesday night's Vintage.
 
 But first…
 
-![](http://media.wizards.com/2015/images/daily/LOGO_PaxEast.png)
+![](https://i.ormos.uk/83/35/83354d6fa725c496dfd8e3f074f5f77d4b79e75cc2dde63f3934d01b4d4b1d48.png)
 
 The *Magic* brand team, along with representatives from R&D and the creative teams, will be hosting a panel at [PAX East](http://east.paxsite.com/), which starts today in Boston! If you want to learn more about the story behind *Dragons of Tarkir*, catch a glimpse of some never-before-seen promos, and dive into the conception of *Magic Origins*, this is one broadcast you won’t want to miss!
 
@@ -108,13 +108,13 @@ The *Magic* panel at PAX East will be broadcast on the [PAX2 Twitch Channel](htt
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Liverpool-Black%202.png)
+![](https://i.ormos.uk/d3/2e/d32e0d9f8dab6b3ba0cea80380f7dfb7415364f28854d7e059ee04ceadfd8517.png)
 
 [ChannelFireball](http://www.channelfireball.com/)'s first-ever European Grand Prix takes place this weekend! [Grand Prix Liverpool](https://web.archive.org/web/20150306000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-liverpool-2015) features 1,850 players in the main event competing across two days of *Fate Reforged*/*Khans of Tarkir* Limited in an effort to claim the Grand Prix title and the $4,000 first prize.
 
 Join Matej Zatlkaj, Denniz Rachid, Simon Görtzen, Steven Leeming, Tim Willoughby, and Rich Hagon as they bring you live coverage of the Grand Prix Liverpool main event! Coverage begins on the [*Magic* Twitch Channel](http://www.twitch.tv/magic) Saturday at 2 p.m. local time (GMT)/6 a.m. PT/9 a.m. ET. Coverage resumes Sunday at 9 a.m. Local time (GMT)/1 a.m. PT/4 a.m. ET.
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Miami-Black%202.png)
+![](https://i.ormos.uk/9f/38/9f388cc4b695cf1f27db1b75ff6d1182b9521aee3d4857306551b528d3c7025e.png)
 
 Also going on this weekend is [Grand Prix Miami](https://web.archive.org/web/20150306000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-miami-2015), highlighting two days of Standard Constructed as the format continues to evolve and shift with each passing weekend. Miami has been the home of some excellent games of Standard in the past, and we'll see if familiar races—such as 2013 champion Reid Duke or finalist Brad Nelson—continue to build upon their already-incredible reputations.
 
@@ -122,7 +122,7 @@ Join hosts Cedric Phillips, Patrick Sullivan, and Matthias Hunt as they bring yo
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/MatchupsSlide_Week6.jpg)
+![](https://i.ormos.uk/95/b4/95b4c8fcfb8cf961eaa2811e1a428c9b8d5ebcbe949a1ad38d995ed14e725181.jpg)
 
 And don't miss the post-Grand Prix excitement Tuesday evening with Week 6 of the [Vintage Super League](http://vintagesuperleague.com/)!
 

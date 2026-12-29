@@ -98,7 +98,7 @@ As always, I'll try to answer as many questions as I can, but here's why I might
 
 That said, let's get to the questions. And I know which one to start with.
 
-![Why no Ugin?](https://media.wizards.com/2018/images/daily/MM20180730_95X8cezqWk.jpg)
+![Why no Ugin?](https://i.ormos.uk/ff/19/ff19c57e08da4c4d124eecc184283ab21a406dabeb7a19e5d56d7a1e698f48ef.jpg)
 
 The short answer is when we were making the set, Ugin wasn't in the story.
 
@@ -114,43 +114,43 @@ If you'd like to learn more about this from the Narrative team's perspective, be
 
 * * *
 
-![At which point did you decide Nicol Bolas would be a central theme? To the point that you would dedicate a whole sheet to his DFC](https://media.wizards.com/2018/images/daily/MM20180730_uVTUFT17hS.jpg)
+![At which point did you decide Nicol Bolas would be a central theme? To the point that you would dedicate a whole sheet to his DFC](https://i.ormos.uk/05/69/05698c8b864f3951a88c31b64495eef746453cff88f021d1bb7f00792e99287a.jpg)
 
 The plan to center the set around Nicol Bolas happened very early, like within a few weeks of us even discussing returning the core sets. As far as Bolas's double-faced card goes, I believe Ethan wanted it in the set the moment he was told he was leading the set and it was about Nicol Bolas. It might have taken him a week or two to get signoff from everyone, but Bolas's double-faced card was a given for the set basically the entire time.
 
 * * *
 
-![Were there internal concerns about only having one flip card in the set?](https://media.wizards.com/2018/images/daily/MM20180730_t6xzwfRTBD.jpg)
+![Were there internal concerns about only having one flip card in the set?](https://i.ormos.uk/6a/2a/6a2a6bc635ea324f48e17cce8f53e205b0690912eaa5aa5931b2186b489be978.jpg)
 
 We definitely talked about it, but there was never a plan that I remember that had more than just one double-faced card. This was Nicol Bolas's set, and it felt like one card embodying his sparking was the perfect number. The issue with only having one double-faced card is mostly a financial issue. Usually if you're going through the trouble of having double-faced cards, you fill up the sheet with various cards, but as *Magic Origins* showed us, sometimes it's better to focus on your theme. Having one splashy Bolas card in a set all about Bolas didn't end up being much of a hard sell to anyone at Wizards.
 
 * * *
 
-![Why so simple Bolas' transform condition? Is it due to core sets' complexity being toned down?](https://media.wizards.com/2018/images/daily/MM20180730_9XLI5QZ9Hd.jpg)
+![Why so simple Bolas' transform condition? Is it due to core sets' complexity being toned down?](https://i.ormos.uk/61/c2/61c263d350740f0b597699e804b68e196d5e7b8a49be39e83c73e8f4d2570525.jpg)
 
 The set design team tried various things, but sometimes simple just works the best. Bolas is a schemer who always plans ahead, so him being able to manipulate his own spark felt right. Also, note that this is the core set, so we wanted the premier card in it to be as straightforward as it could while still being as flavorful as possible.
 
 * * *
 
-![Bringing back a single old mechanic was one of the most universally liked aspects of previous core sets. Why did you choose not to do it in M19?](https://media.wizards.com/2018/images/daily/MM20180730_7k1tx1ijKj.jpg)
+![Bringing back a single old mechanic was one of the most universally liked aspects of previous core sets. Why did you choose not to do it in M19?](https://i.ormos.uk/11/05/11054bf94bb314410aeffadcf53e87ef6f1ac0471d69a9f0069cef95a1e57d8c.jpg)
 
 Back when [I talked about the core sets returning](/en/articles/makingmagic/2017/06-12-metamorphosis-2-0), I explained that when we came to a crossroads where the needs of the beginners fought with the needs of the more enfranchised players, we were going to side most of the time with the needs of the beginners. (In every other set we err the other direction.) Bringing back a mechanic made the enfranchised players happy, as it added more depth and a touch of nostalgia, but it was mostly downside for the beginner who had to learn yet another mechanic and vocabulary word. That's why we chose not to do it.
 
 * * *
 
-![Why a new Liliana and not another Black Planeswalker like Ob Nixilis? I feel that we have a couple of new Lilis in the past year](https://media.wizards.com/2018/images/daily/MM20180730_a5W7yQTMZz.jpg)
+![Why a new Liliana and not another Black Planeswalker like Ob Nixilis? I feel that we have a couple of new Lilis in the past year](https://i.ormos.uk/2a/e9/2ae9a4b3e1275949268833b05d14eaee54af6e2296dd70911d0e38a641e9f5bf.jpg)
 
 The planeswalkers for *Core Set 2019* were chosen because each one of them had an important interaction with Nicol Bolas. For the black slot, Liliana was the slam-dunk choice as not only are their pasts very intertwined, but it's super relevant to the current storyline. I don't want to spoil anything for those that haven't read the *Dominaria* story yet (which you can read [here](/en/articles/columns/undated/magic-story-archive)), but Nicol Bolas's relationship with Liliana plays an important role.
 
 * * *
 
-![One reasonable critique I've seen is that many of the rares intended as Modern answers are very unexciting for a new player to open. What in your opinion can future core sets do to improve that experience?](https://media.wizards.com/2018/images/daily/MM20180730_FDSQvoltoE.jpg)
+![One reasonable critique I've seen is that many of the rares intended as Modern answers are very unexciting for a new player to open. What in your opinion can future core sets do to improve that experience?](https://i.ormos.uk/2e/3a/2e3af0ba4c4b79a0c129f5d5e588e14b193bce7a7b735a3c378da3618c07f286.jpg)
 
 The goal is to make every rare something that someone is excited to open. Not every rare though has to be exciting for the beginner. Yes, many rares in the set are designed with them in mind, but we also want to encourage enfranchised players to play the set, and one way to do that is by including some cards, at higher rarities so the beginners see them less, that are useful in various older formats. Because the core set is the eighth set in Standard and has the smallest time in rotation, we've decided it's the best place to take some swings at cards for older formats.
 
 * * *
 
-![Why does the first legendary Bear not synergize with Bears?](https://media.wizards.com/2018/images/daily/MM20180730_TJX0SaJYvk.jpg)
+![Why does the first legendary Bear not synergize with Bears?](https://i.ormos.uk/50/07/5007a59813df523a888b9b0df549e1a20b5d9b05a89c751c24d132c3beb1392d.jpg)
 
 There are a number of reasons. One, most legendary creatures do not synergize [tribally](/en/articles/makingmagic/2017/08-07-cats#tribal) with the creature type they are. Yes, there are a few exceptions, but they're the outliers. This is due to the fact that, a) legendary being a downside for the non-Vorthos, non-Commander players means that if a tribal card has any value being played in multiple, we purposefully avoid making it legendary, and b) we tend not to make tribal commanders if there aren't enough of that tribe to make a Commander deck. For example, there are only 20 creatures with the creature type Bear (I'm not counting Changelings) and seven of those are [vanilla creatures](/en/articles/makingmagic/2017/10-16-odds-ends-ixalan-part-2#vanilla-creatures). Two, the card was flavorfully trying to capture a specific character that was both bigger than 2/2 and storywise had no connection or leadership over other Bears.
 
@@ -158,13 +158,13 @@ The other issue is what I call the Mel versus Vorthos issue with legendary creat
 
 * * *
 
-![Love Goreclaw. In the future, can we see a Bear legend that plays into Bears' identity as 2/2 creatures?](https://media.wizards.com/2018/images/daily/MM20180730_H0ieNP2Wxg.jpg)
+![Love Goreclaw. In the future, can we see a Bear legend that plays into Bears' identity as 2/2 creatures?](https://i.ormos.uk/5a/5b/5a5bacbd70a9644007e6099d655d02c7d94166798f16743b048f8dca997050d7.jpg)
 
 Now that we've made a very Vorthosian legendary bear, we open up the possibility of making one a bit more Mel-ish. While a lot of players really enjoy [Goreclaw, Terror of Qal Sisma](https://web.archive.org/web/20180730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goreclaw%2C+Terror+of+Qal+Sisma), I've heard from those of you who were hoping for something else. We have to find the right place for it, but when the opportunity for a legendary Bear that has a mechanical Bear relevance pops up, I promise we will make a legendary Bear more toward your liking.
 
 * * *
 
-![M19 has zero search/shuffle effects at common/uncommon. Lots of \"top N\" effects instead. Why the change?](https://media.wizards.com/2018/images/daily/MM20180730_CaamJU6ZN4.jpg)
+![M19 has zero search/shuffle effects at common/uncommon. Lots of \"top N\" effects instead. Why the change?](https://i.ormos.uk/52/cc/52cc1fce77306e1b6afcb0986d52fa2ea28d5b487b833542e297deada47d2e31.jpg)
 
 This is another example of the set leaning toward the beginner side of the spectrum. Here's something we've learned through years of focus tests: most beginning players can't shuffle a deck. Yes, you get good at it after doing it for years on end, but before you have a need for this particular skill, it's not something most humans are good at. As such, we find shuffling to be a bigger barrier for new players. I've personally seen multiple new players give up in a focus test because too much shuffling was asked of them.
 
@@ -172,13 +172,13 @@ Because of this, Ethan and his design team made the decision to minimalize shuff
 
 * * *
 
-![What is the expectation for the new Lilianna in Limited with only 3 Zombies at common?](https://media.wizards.com/2018/images/daily/MM20180730_7uKI7zWXz3.jpg)
+![What is the expectation for the new Lilianna in Limited with only 3 Zombies at common?](https://i.ormos.uk/9e/61/9e6165acf041896a219839fbd609c41f6f81684c53e6776f1396781ab9b10658.jpg)
 
 Not every mythic rare is designed with Limited in mind. This card is made for players to build a casual Constructed deck around. Do we expect players to have much success with Liliana in Limited? In Sealed, no. In Draft, if you open it early and prioritize taking Zombies, maybe it will work out some of the time. That's just not its main goal.
 
 * * *
 
-![It feels like the planeswalkers on the set are a bit more narrow than most of others in the past (like Sarkhan and Liliana only work in certain decks dedicated to it). It's just a coincidence or a shift of paradigm in pw design?](https://media.wizards.com/2018/images/daily/MM20180730_xoiH11AbhL.jpg)
+![It feels like the planeswalkers on the set are a bit more narrow than most of others in the past (like Sarkhan and Liliana only work in certain decks dedicated to it). It's just a coincidence or a shift of paradigm in pw design?](https://i.ormos.uk/75/d9/75d954ef95f9c72971ae0d4949f8ec281b7e48295bd6524f06efc793af4ce611.jpg)
 
 It's a conscious decision. Part of adding the core set back into the mix raises the overall amount of planeswalkers in Standard, so to help offset that, we're making some of the core set planeswalkers a little more niche than the average planeswalker. The idea being that they might still be tournament viable, but in a narrow range of decks.
 

@@ -90,7 +90,7 @@ render_recovery:
 ---
 As you get ready for the [Prerelease](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) for *Dragon's Maze*, I am excited as a game designer because I get to see how all of our effort at Wizards of the Coast R&D over two years translates into the player experience. *Dragon's Maze*/*Gatecrash*/*Return to Ravnica* is, in my opinion, one of the best Limited environments we have ever produced, and it is a worthy successor to the wildly popular *Ravnica*/*Guildpact*/*Dissension* of yesteryear. It teaches us something about how to design and develop better Limited environments, and I hope that you all enjoy it as much as we do. 
 
-![](http://media.wizards.com/images/magic/daily/ld/ld244_jelenn.jpg) 
+![](https://i.ormos.uk/2a/86/2a86488eb6c99154ceb4533588d8cb515227c2d04cf5a545ffdfc6599aa740b1.jpg)
 
 Jelenn Sphinx | Art by [Wesley Burt](https://web.archive.org/web/20130426000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22wesley%20burt%22])
 
@@ -106,7 +106,7 @@ One of the terms we use in R&D to discuss how sets look in Limited is "as-fan," 
 
 The side benefit of this is it got us focused on making more simple monocolored commons that would act at the glue to make the guild-focused decks work. Because uncommons and rares are generally stronger in Limited than commons, the focus in drafting would be to generally first take the more powerful gold cards and then have room to pick up the monocolored cards that, while less strong, are easier to cast and more likely to make your final deck. Cards like the Gatekeepers will fit in any guild combination that can play them but are easy enough to cast that you won't get run over if you can't get your mana to work exactly on curve. In our testing, this led to a happy balance of many of the movers and shakers in decks being multicolored but letting games play out interestingly when one player didn't have perfect mana.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld244_boosters_2.jpg) 
+![](https://i.ormos.uk/38/07/3807da12b0b70dceb530ddc66911f02ba83d53930f4870b1b017c79424a4d51d.jpg)
 
   
 
@@ -136,7 +136,7 @@ A related aside. In my opinion, one of the things that makes modern Limited work
 
 Making common removal either somewhat expensive or conditional means that a lot of the best cards at common simply aren't the removal spells. Under this paradigm, if your deck is high on removal, you will pass one of these in a way that you wouldn't normally ever pass a Terminate, and if your deck is low, you will take them. These kinds of cards make their way a bit further around the table and tend to just smooth out how the draft decks end up. There are fewer "nothing but removal and Gray Ogres" decks than were so popular during *Invasion* Limited and fewer "good creatures but no removal decks." Instead, everyone's decks tend to have a more interesting mix. End sort-of-aside. 
 
-![](http://media.wizards.com/images/magic/daily/ld/ld244_rakdosguildgate.jpg) 
+![](https://i.ormos.uk/ba/c1/bac1a649470b181bcdebd2b2cf127daf72b4b221dae8e8183c491bbea0f564c9.jpg)
 
 Rakdos Guildgate | Art by [Eytan Zana](https://web.archive.org/web/20130426000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22eytan%20zana%22])
 
@@ -154,9 +154,9 @@ Sam
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_Top.jpg) 
+![](https://i.ormos.uk/16/41/1641f3f98c6da2be2e32e1b04d7e39adff57ec73722ee180b181ff2a26df3889.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_LeftOfButton01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_Button01_Static.jpg)](https://web.archive.org/web/20140425110727/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_RightOfButton01.jpg) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_Middle.jpg) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_LeftOfButton02.jpg) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_Button02_Static.jpg)](https://web.archive.org/web/20140410014633/https://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/dragonsmaze) 
+![](https://i.ormos.uk/05/a4/05a4b5c2cfe475afae2de0e1d22b360733b1e08aa0afda7020999bbf8d42722f.jpg) [![](https://i.ormos.uk/99/47/994775f1ec44cbe04bc44b97fd079e1ec6153d8324f19a76d3432a71d93a8eb4.jpg)](https://web.archive.org/web/20140425110727/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo) ![](https://i.ormos.uk/02/eb/02ebd3da920bc595e5368f17ae8581fd831c4e0d6ab2bd6480093a9cd7a3475b.jpg) ![](https://i.ormos.uk/5e/31/5e31bfa92d39d4025272993aaf7b8de3a7eafdd352c66cababb6a547c82e5bbd.jpg) ![](https://i.ormos.uk/07/0a/070a5f0d4ed8d9d6105147759b2603fd5f21b61c24d546e75ac8537e440eba07.jpg) [![](https://i.ormos.uk/e1/44/e14402933482e8f03181bc2bdd5103e0d3b5cd753b6464e1e0bd9e80c1d28681.jpg)](https://web.archive.org/web/20140410014633/https://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/dragonsmaze)
 
   
   
@@ -166,7 +166,7 @@ Sam
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/rakdos_02.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/de/fe/defe04bd8e7e7ef679f9c8ba5ee5a83dde5750363ead09f9d8232939746190d7.jpg)
 
  
 

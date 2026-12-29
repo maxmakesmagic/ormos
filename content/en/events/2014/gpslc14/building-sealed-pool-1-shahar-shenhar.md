@@ -69,7 +69,7 @@ render_recovery:
 
 So how does a player like Shenhar handle *Magic* 2015 Sealed? Like many others, he sorted his pool by his own dimensions of playability. "There are cards I definitely want to play," he said, "but a card like this"pointing to [Fugitive Wizard](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fugitive+Wizard) "I'd never use." 
 
-![](http://media.wizards.com/2014/events/gpslc14/sorting.jpg)
+![](https://i.ormos.uk/ac/0b/ac0b650c89afc1d2e659c3ac2c56b6de1547472ebd9f9e44a7cec79c4f296b15.jpg)
 
   
 
@@ -79,7 +79,7 @@ Why doesn't Shenhar want to dip into a third color? "Mana fixing isn't good. The
 
 He laid the red and green cards out in front of him.
 
-![](http://media.wizards.com/2014/events/gpslc14/shenhar_gr.jpg)
+![](https://i.ormos.uk/30/62/3062fef5715625c0123334bb0f7d51bf3beea2d7f19693c2d219db32890665c2.jpg)
 
   
 
@@ -87,7 +87,7 @@ He laid the red and green cards out in front of him.
 
 He marched on through every combination of colors using green. "Green-black is also 20 cards, which is bad." When Shenhar laid out green-white he summed it up at once: "This is not a deck."
 
-![](http://media.wizards.com/2014/events/gpslc14/shenhar_gw.jpg)
+![](https://i.ormos.uk/55/4a/554a8354acece9768e491c452ce0b68bf0ee760b7385e1334fd5c80d18e58d47.jpg)
 
   
 
@@ -95,7 +95,7 @@ He marched on through every combination of colors using green. "Green-black is a
 
 Next Shenhar laid out the blue and green options.
 
-![](http://media.wizards.com/2014/events/gpslc14/shenhar_gu.jpg)
+![](https://i.ormos.uk/d6/da/d6da3c9018299ecd22f4b152e5dc844b02d7da2d3774f1f217a435c572f8d228.jpg)
 
   
 

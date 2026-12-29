@@ -112,7 +112,7 @@ Sumptuous disorder: both an aesthetic and a way of life in New Capenna.
 
 The impossible city indulged itself on strong, gilded lines that soared upward and broke apart into delicate ironwork. The decorations mirrored the waterscapes and fauna of the terraced gardens that were the signatures of Park Heights. If Xander could capture it in the stroke of a brush or pen, he would. But alas, his talents had never lain in the making of landscapes on canvas.
 
-![](https://media.wizards.com/2022/images/daily/3DJ2udnywe.jpg)
+![](https://i.ormos.uk/c5/0c/c50c91ef4c36f5d9422fcf94aa1237a41169a464984da8cef99054e74340bf28.jpg)
 
 Art by: [Grady Frederick](https://web.archive.org/web/20220328000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Grady%20Frederick%22%5D)
 
@@ -146,13 +146,13 @@ Anhelo's mouth tugged up on one side, a trademark smirk that revealed one of his
 
 Xander chuckled, setting down his tape and running his fingers over the assortment of pauldrons he'd selected from his collection. Anhelo's attire had been lacking for a few weeks now, and that simply would not do. Moreover, he needed some changes if he was to blend in properly with the rabble of lower levels.
 
-![](https://media.wizards.com/2022/images/daily/8sdnD3sd6D.jpg)
+![](https://i.ormos.uk/67/ba/67baab771974303f66a38e7caf3ca7c8ff7b1c0d13afa13b9321bcfc85df217f.jpg)
 
 Art by: [Christian Dimitrov](https://web.archive.org/web/20220328000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Christian%20Dimitrov%22%5D)
 
 Every level of New Capenna held its own. . .charms, from the lowest rungs of the utilitarian Caldaia, reimagined in its ghastly fashion by Ziatora and her Riveteers, to the bustling midtown of the Mezzio steeped in the crime and opportunity the Cabaretti promised. Xander's favorite level was, by far, his museum in the heavenly expanses of Park Heights. Which was one of the many reasons why he rarely left and Anhelo always came to him.
 
-![](https://media.wizards.com/2022/images/daily/uAN2aDN34u.jpg)
+![](https://i.ormos.uk/85/7d/857d6c6a0c0d88f63045bb1d4c31a84a866003e465a3de734e953d7f1e821243.jpg)
 
 Art by: [Christian Dimitrov](https://web.archive.org/web/20220328000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Christian%20Dimitrov%22%5D)
 
@@ -204,7 +204,7 @@ Anhelo departed, and rather than returning to his window, Xander headed to the f
 
 These were the last remaining histories of the founding of New Capenna, a time he should remember but that had become murky following his deal. Xander lifted two cotton gloves, donning them before leafing through the first text. He had read these words many times but had yet to give up hope that somewhere in the annals of the past, he just might find the key to their future.
 
-![](https://media.wizards.com/2022/images/daily/nNN2Wr38Dd.jpg)
+![](https://i.ormos.uk/50/8a/508a2b46a99db3b3285cd01912e0db7b65d8a86e1dd10034cc249905bea7029f.jpg)
 
 Art by: [Martina Fačková](https://web.archive.org/web/20220328000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Martina%20Fa%C4%8Dkov%C3%A1%22%5D)
 
@@ -260,7 +260,7 @@ Jinnie waved the notion away, causing the feline in her lap to give her a very o
 
 "Give them my best." Jetmir pushed away from his desk, situating his own sash around his shoulders and taking up his scepter. At its top was the face of a crowned leonin—the symbol of the Cabaretti.
 
-![](https://media.wizards.com/2022/images/daily/m48btQVgw2.jpg)
+![](https://i.ormos.uk/62/fe/62febc0f9e9ab4278b61881e1deabfb4ca47fef2c5b09ef3362d6cbc485c0397.jpg)
 
 Art by: [Ryan Pancoast](https://web.archive.org/web/20220328000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ryan%20Pancoast%22%5D)
 
@@ -300,7 +300,7 @@ The well-paved walkways above had given way to suspended streets of steel. Vivie
 
 She had seen many impressive places in her travels. But this was certainly a marvel unto itself. . .so long as she was willing to look past its grave errors in rejecting nature so completely.
 
-![](https://media.wizards.com/2022/images/daily/eu6yThdiwE.jpg)
+![](https://i.ormos.uk/70/f9/70f91492d28bf7368f3b0a6e602286debdbed8120d9ab4c3cad6de3d6d6c6868.jpg)
 
 Art by: [Jake Murray](https://web.archive.org/web/20220328000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jake%20Murray%22%5D)
 
@@ -370,7 +370,7 @@ Tezzeret huffed in amusement. "Understood."
 
 Elspeth startled at the transport that whizzed overhead, rattling on suspended tracks that hung a little too low for something so noisy. She blinked several times, eyes still adjusting to the bright lights of New Capenna as compared to the dim train. The city was teeming with people of every shape and size, wearing all manner of strange clothing.
 
-![](https://media.wizards.com/2022/images/daily/n84bwe3DwR.jpg)
+![](https://i.ormos.uk/71/64/716426c6c58c88aa4389f5988272995adc48797a4fe75e9abe61fb64e739aecc.jpg)
 
 Art by: [Thomas Stoop](https://web.archive.org/web/20220328000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Thomas%20Stoop%22%5D)
 
@@ -386,7 +386,7 @@ Her friend had never lied to her and had always given sound council, even when s
 
 So why had she never felt more out of place?
 
-![](https://media.wizards.com/2022/images/daily/kiUE28jwe4.jpg)
+![](https://i.ormos.uk/7e/85/7e853faa15d4affe27cfa89357657992f606d6ff99701a9e7c8fe00f2e1ef98a.jpg)
 
 Art by: [Sam Chivers](https://web.archive.org/web/20220328000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Sam%20Chivers%22%5D)
 

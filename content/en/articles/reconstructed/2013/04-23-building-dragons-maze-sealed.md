@@ -140,7 +140,7 @@ Normally, the bare minimum for deck size here on ReConstructed in sixty cards—
 
 DailyMTG.com ringleader and unofficial Wizards Mafioso [Trick Jarrett](https://web.archive.org/web/20140325203011/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Trick%20Jarrett) descended from his lofty cloud up on the fourth floor of Wizards headquarters last week with an offer I couldn't refuse: writing about deck building for the *Dragon's Maze* Prerelease. 
 
-![](http://media.wizards.com/images/magic/daily/rc/rc244_fluxcharger.jpg) 
+![](https://i.ormos.uk/d0/3e/d03e3d766f468673ad95cad4fdf9db69a56e6fe72f0ddfdd9e3d7df0b6b8639a.jpg)
 
 Fluxcharger | Art by [Willian Murai](https://web.archive.org/web/20130423000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22willian%20murai%22])
 
@@ -180,7 +180,7 @@ If you have an awesome bomb rare or removal spell that doesn't fit in your "assi
 
 And, of course, there's always the five-color special—but I'll get to that later...
 
-![](http://media.wizards.com/images/magic/daily/rc/rc244_tithedrinker.jpg) 
+![](https://i.ormos.uk/88/4d/884d89244dd84f1373e5113ffe106aaef753539b4ffd49e63d4d76a58cdd208d.jpg)
 
 Tithe Drinker | Art by [Slawomir Maniak](https://web.archive.org/web/20130423000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22slawomir%20maniak%22])
 
@@ -276,7 +276,7 @@ Now that's quite a bit to take in all at once. Right as you open them, *Dragon's
 
 I'll give you a moment to look all that over and internalize as much of it as you can before I jump forward. When you're ready to proceed, scroll past the artwork below.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc244_totallylost.jpg) 
+![](https://i.ormos.uk/dd/90/dd90e692671d29942f18ec4fccc8e0976730863406c2b59e458fcba142d347c7.jpg)
 
 Totally Lost | Art by [David Palumbo](https://web.archive.org/web/20130423000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22david%20palumbo%22])
 
@@ -356,7 +356,7 @@ If you went this route, your deck might end up looking something like this. Whil
 
   
 
-![](http://media.wizards.com/images/magic/daily/rc/rc244_exava.jpg) 
+![](https://i.ormos.uk/5d/52/5d52127119e6b2d91c41ba9e2f7bd50a354aff4629dce8c6c3ae78855979cb66.jpg)
 
 Exava, the Blood Witch | Art by [Aleksi Briclot](https://web.archive.org/web/20130423000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22aleksi%20briclot%22])
 
@@ -432,7 +432,7 @@ Out of the two options, I like the BRG Jund (or, on Ravnica, Rakdos-Golgari-Gruu
 
   
 
-![](http://media.wizards.com/images/magic/daily/rc/rc244_teysa.jpg) 
+![](https://i.ormos.uk/d9/03/d90300e8457e02cdc678eee235f6625725fdd1d76057d48524a8883f6d826109.jpg)
 
 Teysa, Envoy of Ghosts | Art by [Karla Ortiz](https://web.archive.org/web/20130423000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22karla%20ortiz%22])
 
@@ -545,9 +545,9 @@ Gavin
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_Top.jpg) 
+![](https://i.ormos.uk/16/41/1641f3f98c6da2be2e32e1b04d7e39adff57ec73722ee180b181ff2a26df3889.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_LeftOfButton01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_Button01_Static.jpg)](https://web.archive.org/web/20140218210758/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_RightOfButton01.jpg) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_Middle.jpg) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_LeftOfButton02.jpg) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_Button02_Static.jpg)](https://web.archive.org/web/20140216230203/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/dragonsmaze) 
+![](https://i.ormos.uk/05/a4/05a4b5c2cfe475afae2de0e1d22b360733b1e08aa0afda7020999bbf8d42722f.jpg) [![](https://i.ormos.uk/99/47/994775f1ec44cbe04bc44b97fd079e1ec6153d8324f19a76d3432a71d93a8eb4.jpg)](https://web.archive.org/web/20140218210758/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo) ![](https://i.ormos.uk/02/eb/02ebd3da920bc595e5368f17ae8581fd831c4e0d6ab2bd6480093a9cd7a3475b.jpg) ![](https://i.ormos.uk/5e/31/5e31bfa92d39d4025272993aaf7b8de3a7eafdd352c66cababb6a547c82e5bbd.jpg) ![](https://i.ormos.uk/07/0a/070a5f0d4ed8d9d6105147759b2603fd5f21b61c24d546e75ac8537e440eba07.jpg) [![](https://i.ormos.uk/e1/44/e14402933482e8f03181bc2bdd5103e0d3b5cd753b6464e1e0bd9e80c1d28681.jpg)](https://web.archive.org/web/20140216230203/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/dragonsmaze)
 
   
   
@@ -557,7 +557,7 @@ Gavin
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/dimir_02.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/62/c9/62c9af2ba581b4594537f09aff8562993e9cbef1017b282e20d1f630e7ee2399.jpg)
 
  
 

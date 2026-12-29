@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Martin Jůza, Ivan Floch and David Berka travelled together to Manila to enjoy New Year's Eve and play the first GP of the year in this country of islands. "I've never been to Manila," said Floch, "And the idea of spending New Year's Eve there with friends sounded fun, so we decided to make it a two-GP trip - Manila and Shizuoka."
 
-![](http://media.wizards.com/2014/events/gpman15/R8-Juza-Berka-and-Floch.jpg)  
+![](https://i.ormos.uk/2e/16/2e169eada4707bfc5c7b63a2a5dbbba1a83f942b182617ac566ae51dd5b48ad8.jpg)\
 *Martin Jůza, David Berka, and Ivan Floch Grand Prix Manila*
 
 Together, Czechoslovakian Martin Jůza and Slovakian Ivan Floch are a Magic powerhouse. Ivan recently won Pro Tour Portland and made Top 8 at Pro Tour Honolulu, while Martin Jůza has been on a GP tear, with 19 GP Top 8s, including four wins, since 2009.
@@ -65,7 +65,7 @@ The three arrived in Manila on Tuesday, then spent the next day catching up with
 
 The three settled on Abzan Whip as the deck to beat this weekend, preferring the bigger creatures to those of Sidisi Whip. "The maindeck creatures are better - I love Seige Rhino." confessed Jůza, "And we're not relying on our graveyard to win the game, like Sidisi Whip. It's more an advantage over the long game when we don't win early."
 
-![](http://media.wizards.com/2014/events/gpman15/R8-Ivan-Floch.jpg)  
+![](https://i.ormos.uk/20/09/2009d54d77de01af5cfa5f746c37cc2f5f9e78d2c5a31e664fc4e068d1d3de5f.jpg)\
 *Ivan Floch battling next to Christian Calcano*
 
 "The Sidisi and Abzan whip are very explored,"said Floch, "They're not going to change very much. People are playing the same 75 cards, I don't think that will change to much. G/B Constellation is the other [Whip of Erebos](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos) deck out there. You could try four colours, but three are more stable."
@@ -74,7 +74,7 @@ The three settled on Abzan Whip as the deck to beat this weekend, preferring the
 
 "Right now the best three drop in Standard might be [Anafenza, the Foremost](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost)." continued Jůza, "It's great against [Whip of Erebos](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos) decks and dodges [Bile Blight](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight), which kills [Mantis Rider](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider)s and Rabblemasters or Rabblemaster tokens. Next week it'll be different; for instance, [Hushwing Gryff](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hushwing+Gryff) is an excellent card right now."
 
-![](http://media.wizards.com/2014/events/gpman15/R8-Martin-Juza.jpg)  
+![](https://i.ormos.uk/30/a2/30a29836feb612c0d67a09c96a26883055decbca2323b8a359697acecbeddd5e.jpg)\
 *Martin Jůza piloting Abzan Whip at Grand Prix Manila*
 
 "But after Courser, is there anything else to consider?" asked "Floch, "Yes, there's Rabblemaster, but it's not that well positioned because tokens just crash into something bigger. Courser is the backbone of so many decks, Whip decks, Abzan Aggro, [Villainous Wealth](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Villainous+Wealth) decks, etc."

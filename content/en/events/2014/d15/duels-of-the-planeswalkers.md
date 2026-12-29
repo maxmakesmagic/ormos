@@ -45,9 +45,9 @@ archive_source:
   sha256: 264962d39a674fdad253dd7139b06c565ac1fe6ecf7d8f192e6a1df6fd5fdcb3
 render_recovery: []
 ---
-![](http://media.wizards.com/images/magic/digital/d15/asdjakwheader/EN_D15_InsideHeaders_Soon.jpg)
+![](https://i.ormos.uk/29/87/2987fb46c5307fc92944e7dfbbe61558437471a9ab7c8f67b9fb268bdbef9447.jpg)
 
-![](http://media.wizards.com/images/magic/digital/d15/EN_whatis_button_steam_01_static.jpg) ![](http://media.wizards.com/images/magic/digital/d15/whatis_button_xbox_02_static.jpg) ![](http://media.wizards.com/images/magic/digital/d15/whatis_button_ipad_03_static.jpg) ![](http://media.wizards.com/images/magic/digital/d15/whatis_button_google_05_static.jpg) ![](http://media.wizards.com/images/magic/digital/d15/whatis_button_amazon_06_static.jpg) ![](http://media.wizards.com/images/magic/digital/d15/whatis_button_xboxone_07_static.jpg) 
+![](https://i.ormos.uk/7f/e4/7fe4df73e93e4282b3dce2fead7535c3866ac9fcdc0a245f5f1cbe66ee376e12.jpg) ![](https://i.ormos.uk/d7/44/d7448913564ffdd69cfd3ecc50f93f9408760570be917b95bd7a068971cb8b99.jpg) ![](https://i.ormos.uk/e0/fd/e0fd307144c557dd1c9d560255bb859212a101509f64fe0586f9d08c167607dc.jpg) ![](https://i.ormos.uk/6e/8a/6e8a141d005f547eac667dbd9d782e1046ad55df475524668e39fd02c506da29.jpg) ![](https://i.ormos.uk/73/c0/73c0c5f5d81421f6bc5e612b69f92784074de53fe63836cd2c9db1d33fc076c5.jpg) ![](https://i.ormos.uk/a3/bf/a3bfbc1db6df908b659f279465097dd5c5d08ad4ee594f1ee626a0b2fcf15b1a.jpg)
 
   
   

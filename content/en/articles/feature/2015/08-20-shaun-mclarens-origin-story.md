@@ -65,7 +65,7 @@ When talking about Pro Tour preparation, the discussion and utilization of teams
 
 Then there's Shaun McLaren, two-time Pro Tour Top 8 competitor and Pro Tour *Born of the Gods* champion. McLaren has become famous for being a lone-wolf, showing up to tournaments relying primarily on *Magic Online* and his own wits to prepare for tournaments. The lone-wolf approach has worked out very well for him in the last two seasons, as he's attending his second consecutive World Championship event and nearly won another Pro Tour in the last season with his finals appearance at Pro Tour *Khans of Tarkir*.
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_mclaren.jpg)  
+![](https://i.ormos.uk/b4/09/b4096d9ea8ba3e36619088f1476cceaa353274861120df3cd4037360347dc473.jpg)\
 *2015 World Championship Competitor Shaun McLaren*
 
 For McLaren, *Magic* has been a constant element of curiosity and fun even from a very early age.

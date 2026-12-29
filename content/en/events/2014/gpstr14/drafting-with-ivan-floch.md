@@ -107,7 +107,7 @@ When asked how he thinks the draft went, Floch was actually happy, and a little 
 
 "I haven't really drafted *Khans of Tarkir* since the Pro Tour in Hawaii, since I've had so many other formats to test to prepare for the World Championships and the World *Magic* Cup. So it could have gone a lot worse." 
 
-![](http://media.wizards.com/2014/events/gpstr14/draft_floch2.jpg)
+![](https://i.ormos.uk/bb/de/bbdee5d4025e9e53f9c9b0bdbf0526cb87f9ab5b167e143895ec468dceb3362c.jpg)
 
   
 

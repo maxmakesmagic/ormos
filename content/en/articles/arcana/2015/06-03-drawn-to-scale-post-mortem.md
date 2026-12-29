@@ -69,14 +69,14 @@ Graphics by Anne Burker
 
 *Modern Masters* Weekend was one of the most memorable *Magic* events ever. Here are some stats that show you how amazing it was.
 
-![](http://media.wizards.com/2015/images/daily/MM2_InfoGraphic-post_01.jpg)
+![](https://i.ormos.uk/00/c8/00c82431e2822fa62973a49f6c66d559f330a2dad690af48826960cf438ba68e.jpg)
 
 ![](http://media.wizards.com/2015/images/daily/MM2_InfoGraphic-post_02.jpg)
 
-![](http://media.wizards.com/2015/images/daily/MM2_InfoGraphic-post_03.jpg)
+![](https://i.ormos.uk/c4/46/c4465c0bf39d7fd7df26040d807e457db5d3033f65268e386f425039b2053a5f.jpg)
 
-![](http://media.wizards.com/2015/images/daily/MM2_InfoGraphic-post_04.jpg)
+![](https://i.ormos.uk/54/c5/54c5429928b4c6209c451ac0e1f27a7af7c0bf6b3ce9ae739ad43c58ace9bcd0.jpg)
 
-![](http://media.wizards.com/2015/images/daily/MM2_InfoGraphic-post_05.jpg)
+![](https://i.ormos.uk/c1/ea/c1ea75d9c82b9f017bcb5ffc052f63c0cb0a930332933a32a97f3f5dd3ec3dd9.jpg)
 
 *   [Coverage of Modern Masters Weekend](https://web.archive.org/web/20150603000000/http://magic.wizards.com/node/335796)

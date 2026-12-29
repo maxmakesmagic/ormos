@@ -70,7 +70,7 @@ And though there's a lot riding on some ranked players, Froehlich's opponent, Ma
 
 When it came to actual placing, however, because each players' breakers were very bad, a win would not jump them into the Top 16, only help them remain in the Top 25. Froehlich wanted to offer a draw to help out Tobiasch, but looking over at Sigrist, he couldn't quite do it yet. The two discussed what a win, loss, or draw might mean for each of them, mathematically, after shuffling up.
 
-![](http://media.wizards.com/2015/events/ptori/r16_froehlich_tobiasch.jpg)  
+![](https://i.ormos.uk/dd/5b/dd5b720e10127398b723e60b38ec843ef93f02e1060a9da65e18c226b32c0ec7.jpg)\
 *While Eric Froehlich was looking to pad his Player of the Year lead, Mark Tobiasch's Silver status in the Pro Tour Players Club was on the line.* 
 
 Tobiasch comes in with the deck advantage. Froehlich and his Blue-Red [Ensoul Artifact](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact) deck has only lost two games of Constructed, both to Jeskai. And with the [Jeskai Charm](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Charm)s in his main deck, Tobiasch is playing one of the hardest versions of the deck to overcome. Full of flying hasters and endless burn, unless Froehlich comes screaming out the gates, Tobiasch could likely wait Froehlich out. It'll be a battle for sure.
@@ -83,7 +83,7 @@ By the fourth turn, Tobiasch had two [Mantis Rider](https://web.archive.org/web/
 
 But Froehlich saw it coming. After the [Mantis Rider](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider)s attacked, Froehlich sacrificed his [Hangarback Walker](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) to a [Shrapnel Blast](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast) (targeting one Rider) and made three Thopter tokens. They were 2/2 thanks to the Chief, and threaten to decimate Tobiasch's air assault, but a [Stoke the Flames](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames) took out the lord and Froehlich settled for trading the three Thopters for the second rider. No more fliers for Tobiasch.
 
-![](http://media.wizards.com/2015/events/ptori/r16_froehlich.jpg)  
+![](https://i.ormos.uk/9b/92/9b92981f9e3ba0a96cd3032accac8383c27d1de5cc90c83f6bf648b95163f78d.jpg)\
 *Froehlich's attention was as fixated on Sigrist's match as it was for his own.* 
 
 Throughout the match, you could see both Froehlich and Sigrist stealing glances at one another, checking in on board states and potential game wins or losses.
@@ -96,7 +96,7 @@ Meanwhile, on the front table, Mike Sigrist had won his first game over Bryan Go
 
 In the second game, Froehlich went for another strategy entirely. On turn two he cast [Ensoul Artifact](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact) on a [Ghostfire Blade](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire+Blade), then the next turn a second on [Darksteel Citadel](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Citadel). But Tobiasch was more than prepared and dispatched them both with ease. [Roast](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roast) and [Jeskai Charm](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Charm) staved off consecutive 5/5s. The Charm put Citadel on the top of Froehlich's deck, setting him back significantly.
 
-![](http://media.wizards.com/2015/events/ptori/r16_tobiasch.jpg)  
+![](https://i.ormos.uk/60/0c/600ca7c59d4a79a088b6856ac6b30b3d961124a0727f5932d45a5b53b28c973c.jpg)\
 *Knocking the Player of the Year off of his throne was no easy task, but Tobiasch was dead set on his goal of Silver.* 
 
 Froehlich was getting low on cards, but he wasn't done yet. His [Whirler Rogue](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Rogue) resolved, and then he tried for a [Thopter Spy Network](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thopter+Spy+Network). Against Tobiasch was on the ball with a [Negate](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate), and his [Mantis Rider](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) and [Soulfire Grand Master](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulfire+Grand+Master) kept him on the aggressive. It was 9-13 in the German's favor. Tobiasch had all the answers to Froehlich's questions.

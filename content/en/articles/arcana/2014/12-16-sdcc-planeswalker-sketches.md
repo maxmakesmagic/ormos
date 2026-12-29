@@ -71,7 +71,7 @@ render_recovery: []
 
 One of the coolest items available exclusively at SDCC is a *Magic 2015* Planeswalker Pack featuring Garruk's Axe by NERF, with all-new art for each of the six premium black-on-black core-set Planeswalkers by renown comic-book artist Jae Lee.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/pyi48m86yx_ga.jpg)
+![](https://i.ormos.uk/07/c7/07c727f95dba63ce0ed2cc848b9d2e72bfa07e829d66c5311f52646b2fbf648e.jpg)
 
 If you aren't familiar with Jae Lee's work, you really should be. He's worked on comics for Marvel, DC, and Image, including, most recently, the [Superman/Batman](http://www.dccomics.com/comics/batman-superman-2013/batmansuperman-1) series for DC Comics. He's also worked with such iconic characters as Namor, Captain America, Ozymandias (from Before Watchmen), and the Fantastic Four.
 
@@ -81,14 +81,14 @@ And once you're done drooling over the jaw-dropping art on these, get yourself t
 
 In the meantime, enjoy some seriously cool Jae Lee art (click on each image to see the progression).
 
-![](http://media.wizards.com/images/magic/daily/arcana/ajani1.jpg)
+![](https://i.ormos.uk/6c/4b/6c4b31402fd3d63020b6d0c8553589e42340044642e7c112e410ca77534921ba.jpg)
 
-![](http://media.wizards.com/images/magic/daily/arcana/jace1.jpg)
+![](https://i.ormos.uk/c8/48/c848e73a4288017dce6991343abb00fddb8815577a6b2a0b9f39493f52bbe7df.jpg)
 
-![](http://media.wizards.com/images/magic/daily/arcana/liliana1.jpg)
+![](https://i.ormos.uk/fe/8e/fe8eb47a4b656da346a1375860c626442509a491a947ebfcfe9c4f9c9747edc7.jpg)
 
-![](http://media.wizards.com/images/magic/daily/arcana/chandra1.jpg)
+![](https://i.ormos.uk/36/e0/36e0fe5c003d949b70b6d80e896d097ab81f7fab3cf6acdf6dd6c65d22a894e2.jpg)
 
-![](http://media.wizards.com/images/magic/daily/arcana/nissa1.jpg)
+![](https://i.ormos.uk/55/98/55985a1bd3a1187634c1e3ace0dd3cdb2d5482e9df247f21c6b364c7d8226065.jpg)
 
-![](http://media.wizards.com/images/magic/daily/arcana/garruk1.jpg)
+![](https://i.ormos.uk/f7/2c/f72c01843224273601a9a3bd5c5cdb2e94f3458bca480f8e724929479262570c.jpg)

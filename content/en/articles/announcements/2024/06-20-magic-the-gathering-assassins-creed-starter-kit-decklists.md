@@ -69,7 +69,7 @@ With the [*Magic: The Gathering® – Assassin's Creed®*](https://web.archive.o
 
 ## Everything Two Players Need to Get Started
 
-![Magic: The Gathering® – Assassin's Creed® Starter Kit](https://media.wizards.com/2024/images/daily/en_b4aLhefG2yHA.png)
+![Magic: The Gathering® – Assassin's Creed® Starter Kit](https://i.ormos.uk/08/d6/08d64a60fcd4f0d160fc10c9e0e057f430754e5bbf08c05a7303d95a9cabc027.png)
 
 *Magic: The Gathering® – Assassin's Creed®* Starter Kit
 
@@ -103,7 +103,7 @@ Plus, the new-to-*Magic* cards from the Start Kit are Modern legal, so you can b
 
 ## Preorder Now!
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20240620000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/ij6DQ-0Zb) 
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20240620000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/ij6DQ-0Zb)
 
 ***(Editor's Note: The decklists below pull the newest printing of each card automatically from our card database, including printings which are not in this product. These decklists are not card-for-card product displays but rather interactive lists of the cards included in each deck.)***
 

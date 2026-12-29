@@ -158,7 +158,7 @@ Cosplay has become more and more common in the *Magic* community. Not long ago i
 
 And we'll never get tired of seeing great cosplay.
 
-**![](http://media.wizards.com/2017/events/gptor17/m_GP_Tor17_BolasCosplay.jpg)**
+**![](https://i.ormos.uk/6a/3f/6a3f41a73e41e2a92375958eab232e2c17cd83fd462f9e6f958e50d1e3c9ef29.jpg)**
 
 The hour of devastation has come in Toronto… and what would that hour be without Nicol Bolas? Courtney “PurpleRogue” Pozzolo made sure the dragon could spread its wings, and thanks to a cosplay she spent two months working on, that's exactly what happened this weekend.
 
@@ -176,7 +176,7 @@ With the 9-0 in hand, Potter got serious. He woke up early Sunday, spending the 
 
 The strategy worked, and Potter found himself back in the Top 8 and back on the Pro Tour after a stint away the *Magic* circuit.
 
-**![](http://media.wizards.com/2017/events/gptor17/m_GP_TOR17_Potter.jpg)**
+**![](https://i.ormos.uk/28/b8/28b8da0742714d1e47bc977901bda4e1ca64cbba3ce8231e155d926ebd74cc08.jpg)**
 
 * * *
 
@@ -192,7 +192,7 @@ Weitz led the pack on Day 1, finishing 9-0 and setting his sights on the Top 8. 
 
 While he ultimately fell just short – a nail-biting semifinal match went to his opponent Allen Sun and left Weitz on the outside looking in.
 
-**![](http://media.wizards.com/2017/events/gptor17/m_GP_TOR17_Weitz.jpg)**
+**![](https://i.ormos.uk/87/cb/87cb869adfe55de2f6dc697cf95a167a51caa821a81ea471942b59bd7c0dea72.jpg)**
 
 For now. He still made major progress on the weekend, putting himself a position where a 10-6 finish at the Pro Tour – much more realistic than a Top 16 or Top 8 finish – will lock his status in for the next year.
 
@@ -212,4 +212,4 @@ Oketra's Attendant was the perfect draw for Anderson. It picked up a [Cartouche 
 
 The crowd roared, as Anderson's friends surrounded him in a giant group hug, congratulating him on becoming the champion of Grand Prix Toronto.
 
-**![](http://media.wizards.com/2017/events/gptor17/m_GP_TOR17_Winner2.jpg)**
+**![](https://i.ormos.uk/25/b0/25b0f4722ba7897ec063cb959176e27d30f65394e296a30a09c5807acffc75e2.jpg)**

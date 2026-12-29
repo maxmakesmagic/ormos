@@ -63,7 +63,7 @@ Kazuyuki Takimura ended Day 1 on 9-0 alongside Steven Setya and Chye Yian Hsiang
 
 Takimura drafted a double [Hot Soup](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hot+Soup) White-Blue deck, featuring [Avacyn, Guardian Angel](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%2C+Guardian+Angel), which he used to take down Hsiang's Black-Red deck 2-1, to advance to 10-0 and become the first King of the Hill of Grand Prix Taipei. 
 
-![](http://media.wizards.com/2014/events/gptai14/02_R12_KotH_01.jpg)
+![](https://i.ormos.uk/6d/ad/6dad7001ae3c957931789a17774178b86b792cc4d9bb2e249a53966c87cd2bc8.jpg)
 
 *Kazuyuki Takimura defeated Chye Yian Hsiang 2-1.* 
 
@@ -79,7 +79,7 @@ But Steven Setya won his match, too, so he was also now 10-0 and in his eyes, co
 
 Now the only remaining undefeated player, Takimura decided he really liked the look and feel of the throne, and again wasted no time beating Ken'Ichirou Oomori's Blue-Green deck 2-0, becoming the first person to lock up a spot in the Top 8.
 
-![](http://media.wizards.com/2014/events/gptai14/02_R12_KotH_03.jpg)
+![](https://i.ormos.uk/af/3a/af3a7de6a9edf81c4fce30399171c050489e097b11d054417fad01e7e3b244d1.jpg)
 
 *Kazuyuki Takimura crushedKen'Ichirou Oomori 2-0.* 
 

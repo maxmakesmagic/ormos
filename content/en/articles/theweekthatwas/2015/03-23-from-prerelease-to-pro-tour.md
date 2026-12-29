@@ -99,7 +99,7 @@ While Kakumae made it to the top of the GP points list with his win in Auckland,
 
 Maynard has racked up three Grand Prix Top 8 finishes just in this calendar year, and has four for the current Pro Tour season. Maynard confessed that he and Wescoe have enjoyed a rivalry as they both have been traveling to as many events as possible with an eye on the World Championship berth.
 
-![](http://media.wizards.com/2015/images/daily/Player_Maynard.jpg)
+![](https://i.ormos.uk/4b/ba/4bbaf3d7940ba466a413aa0042d7bd77c7ba17be57877a569fcd051a4feea980.jpg)
 
 "Absolutely, in fact, Craig Wescoe and I have been constantly rooting against each other the last couple GPs, even rubbing in each of our losses," laughed Maynard. "Of course I'd still be happy for him if he beat me in the race."
 
@@ -119,7 +119,7 @@ The World Championship invitation was only announced at the last Pro Tour and it
 
 Maynard's rival, Craig Wescoe, did not fare well at the GP but has been on a solid run with six Top-16-or-better finishes in the first half of the year, including a Top 8 finish in Baltimore and a Top 4 finish at GP San Jose.
 
-![](http://media.wizards.com/2015/images/daily/Player_Wescoe.jpg)
+![](https://i.ormos.uk/35/e1/35e1e053e55858a0e51be1a36e1f97b72ff41a2102449623ab2071e8ef1d78cc.jpg)
 
 "Given the cap, my plan was to attend fewer GPs," said the Pro Tour *Dragon's Maze* champion of the rule that only counts your best six finishes toward your Player Club status. "But with the Worlds slot announcement, I found myself in second place and with a new reason to continue attending every GP. It's a close race and I'm unlikely to win it, but I'm going to give it my best shot."
 
@@ -135,7 +135,7 @@ Craig Wescoe has been a central figure in Team TCGPlayer since before his Pro To
 
 Wescoe is far from the only player changing T-shirts for Pro Tour *Dragons of Tarkir*, and I had a chance to chat with two-time Pro Tour Top 8 competitor Jacob Wilson. Wilson, who is coming off of a Top 8 finish at PT *Fate Reforged* playing with Team Face to Face Games, is going to be working with the likes of Jon Finkel, William Jensen, Patrick Chapin, Owen Turtenwald, Reid Duke, and the everlasting all-star roster that is Team ChannelFireball: [The Pantheon](http://www.channelfireball.com/team-pantheon/).
 
-![](http://media.wizards.com/2015/images/daily/Player_Wilson.jpg)
+![](https://i.ormos.uk/9c/00/9c001fb2672f4992621cb67a6224bfe2b68d2f1d5ebbf412ece160a8ead2be93.jpg)
 
 "I joined Team Pantheon because I think it will increase my chances of winning the Pro Tour. When it comes to *Magic* fun and winning are interchangeable for me. I'm good friends with everyone on Team F2F and hope to maintain those relationships outside of the Pro Tour," said Wilson, who said he'd be playing ten hours a day for two weeks in the team's Belgian farmhouse to prepare for this event. Compared to his last Pro Tour, there should be little in the way of distractions for the young player who will all but certainly hit Platinum again this year.
 

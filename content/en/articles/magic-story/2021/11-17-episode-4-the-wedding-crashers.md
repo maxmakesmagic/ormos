@@ -80,7 +80,7 @@ A spear of light shatters the windows of Voldaren Manor. Invitation wards crumbl
 
 Tonight, they break down the doors of this awful castle. Tonight, they fight tooth, nail, claw, and sword to take back the day.
 
-![Sigarda's Summons](https://media.wizards.com/2021/images/daily/vnb8PjaevC.jpg)
+![Sigarda's Summons](https://i.ormos.uk/0f/20/0f20e34cbd8fc9b041720b60761ffa99271bc2c7f50c1f4c469d474ccce83ae7.jpg)
 
 [Sigarda's Summons](https://web.archive.org/web/20211117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigarda%27s+Summons) | Art by: [Nestor Ossandon Leal](https://web.archive.org/web/20211117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Nestor%20Ossandon%20Leal%22%5D)
 
@@ -142,7 +142,7 @@ She knows she isn't.
 
 The light up ahead is proof of that.
 
-![Resistance Squad](https://media.wizards.com/2021/images/daily/lBRUOyBtUK.jpg)
+![Resistance Squad](https://i.ormos.uk/29/81/2981dda47c8bb084b7dba90f5e30dd033f44725d88d073bf7c52743337b638dc.jpg)
 
 [Resistance Squad](https://web.archive.org/web/20211117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Resistance+Squad) | Art by: [Joshua Raphael](https://web.archive.org/web/20211117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Joshua%20Raphael%22%5D)
 
@@ -260,7 +260,7 @@ Arlinn can't take any chances. She leaps into the air, catching Kaya mid-fall, l
 
 "Leave the fight to us," Kaya says. "Go."
 
-![Kaya, Geist Hunter](https://media.wizards.com/2021/images/daily/AFMV0BxD0j.jpg)
+![Kaya, Geist Hunter](https://i.ormos.uk/0d/e2/0de2c03340a83d755e52ca268ba19d7967e1ea96a39ab74d5c8ec07b4a861278.jpg)
 
 [Kaya, Geist Hunter](https://web.archive.org/web/20211117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=541114) | Art by: [Ryan Pancoast](https://web.archive.org/web/20211117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ryan%20Pancoast%22%5D)
 
@@ -456,7 +456,7 @@ And maybe that's the last touch of anger she needs to send her over the edge.
 
 Senses sharpen. Strength returns to her as she grows, strength enough to keep fighting, at least for now. Her human mind is falling away, falling into the forest; she smells pine, tastes blood. Like the cry of a lost hunter, her last conscious thought: *this isn't the way we solve our problems.* But there is no one in the woods to hear it. Only the Moonsilver Key, only Olivia, only the faces staring back at her remain.
 
-![Sure Strike](https://media.wizards.com/2021/images/daily/lAvTEIQlZL.jpg)
+![Sure Strike](https://i.ormos.uk/c8/5c/c85c2aaf878a212fe3929f6ac214bbedb9f9b0c58c5bb2b96b1a844ff55bcd2c.jpg)
 
 [Sure Strike](https://web.archive.org/web/20211117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sure+Strike) | Art by: [Lie Setiawan](https://web.archive.org/web/20211117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Lie%20Setiawan%22%5D)
 

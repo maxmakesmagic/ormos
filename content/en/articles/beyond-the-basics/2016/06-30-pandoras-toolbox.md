@@ -90,7 +90,7 @@ But at the same time, everything you put into your toolbox (quite literally) wei
 
 Don't worry—this isn't some high-school math word problem. Welcome to building a *Magic* toolbox!
 
-![Jhoira's Toolbox](http://media.wizards.com/2016/images/daily/cardart_UL_Jhoiras-Toolbox.jpg)
+![Jhoira's Toolbox](https://i.ormos.uk/32/08/32089407258cc2bd1d12584b48fde9bf6b8c5a470fa63394a1775d47c04ec06c.jpg)
 
 [Jhoira's Toolbox](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jhoira%27s+Toolbox) | Art by [Mike Raabe](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mike+Raabe%22%5d)
 
@@ -222,7 +222,7 @@ What should you do?
 
 What you can do is split them three and one.
 
-![](http://media.wizards.com/2016/images/daily/BB20160630_Split.png)
+![](https://i.ormos.uk/c1/b7/c1b70e3df9a79f6d35c19823400d25acb3b6a89d29f57781bd19e16fd58bf9ed.png)
 
 This lets you have the card you generally think is better most of the time—but having one Kalitas in your deck allows you to tutor for it when you *really* need it. And, as previously noted, Kalitas is totally fine to draw in its own right and will be sometimes better than the Seer.
 

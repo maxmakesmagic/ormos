@@ -69,9 +69,9 @@ As *Magic* fans, many of you would like to share that with the world, be it on y
 
 Until now! From this week, we have launched a partnership with Zavvi to bring you high-quality, officially licensed *Magic* items, including T-shirts, sweatshirts, hoodies, and even coffee mugs. These are available in a range of designs celebrating *Magic*'s history, colors of mana, and our return to Dominaria. All items are available across Europe and Russia, with fast and reasonable shipping.
 
-![](https://media.wizards.com/2018/images/daily/9S0U6LjRza.jpg)
+![](https://i.ormos.uk/c7/7d/c77d570981e022245882772d20f894b34539bdbdbf590165c632e0a39ccf66d9.jpg)
 
-![](https://media.wizards.com/2018/images/daily/3FHsVoN0nY.jpg)
+![](https://i.ormos.uk/d6/3d/d63d879befa4eb715b75b295f1c99f102f2fa7f5e6031076ecfba0144f30e2f4.jpg)
 
 What's more, we will update the range of designs and items available regularly with upcoming sets. Bookmark the store or sign up for Zavvi's email updates to see latest additions, and make sure you don't miss any limited-edition items.
 

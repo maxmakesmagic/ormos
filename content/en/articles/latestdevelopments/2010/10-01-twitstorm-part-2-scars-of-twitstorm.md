@@ -100,7 +100,7 @@ Wednesday evening on Twitter, I asked ...
 
   
 
-> ![](http://media.wizards.com/images/magic/daily/ld/ld110_twitter1.jpg)
+> ![](https://i.ormos.uk/1d/90/1d9048ac9f34a40e2971e1ea1c365915cbedf922b59b3331219809dafb5cefc9.jpg)
 > 
 > [tomlapille](http://www.twitter.com/tomlapille) 
 > 
@@ -108,7 +108,7 @@ Wednesday evening on Twitter, I asked ...
 
 ... and you answered. Let's see what you wanted to know.
 
-> ![](http://media.wizards.com/images/magic/daily/ld/ld110_twitter2.jpg)
+> ![](https://i.ormos.uk/ce/0a/ce0acb030a721baf8c0b2c36fb7f05ec65e08164434d8d57e410ab3c18478432.jpg)
 > 
 > [azurecancer](http://www.twitter.com/azurecancer) 
 > 
@@ -120,7 +120,7 @@ Yes. As Mark Rosewater talked about in his second preview [article](/en/articles
 
 One way we could have done this was "metalcraft N", where the number of required artifacts changed from card to card. That would have given us more space, but it would also have been more confusing. It's been a while since we've done a variable threshold across cards with turned-on-or-off mechanics, and this is no exception. Both design and development experimented with numbers other than three, but three just felt right to both groups.
 
-> ![](http://media.wizards.com/images/magic/daily/ld/ld110_twitter3.jpg)
+> ![](https://i.ormos.uk/04/5a/045aa1149376c6254c6ef8531fa8da608ed638000f40aa0cdb8478e5899667cc.jpg)
 > 
 > [SeniorWatashi](http://www.twitter.com/SeniorWatashi) 
 > 
@@ -128,7 +128,7 @@ One way we could have done this was "metalcraft N", where the number of required
 
 This isn't a development call. Creative gets to decide what relationships characters will have with planes, and Design gets to choose how to implement said relationships on the cards. We play an advisory role in the process, but it's very rare that we decide to outright veto anything.
 
-> ![](http://media.wizards.com/images/magic/daily/ld/ld110_twitter4.jpg)
+> ![](https://i.ormos.uk/b6/b8/b6b88f2fde3ec13009a4199934044f9b795d19ceb1bb004ec284aad96613db16.jpg)
 > 
 > [itsthejohnes](http://www.twitter.com/itsthejohnes) 
 > 
@@ -138,11 +138,11 @@ This isn't a development call. Creative gets to decide what relationships charac
 
 With regard to poison counters, Mark Rosewater designed the block structure, and it was very important to him that poison [cannot be undone](/en/articles/makingmagic/2010/09-19-something-wicked-this-way-comes-part-3). We respected his wishes. If you're looking to get rid of poison counters, perhaps you should invest in some Leeches.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld110_leeches.jpg) 
+![](https://i.ormos.uk/03/66/0366b0a39342490a317944dcf5783c07940af218d4220728ceb1ebfe896a4e9b.jpg)
 
   
 
-> ![](http://media.wizards.com/images/magic/daily/ld/ld110_twitter5.jpg)
+> ![](https://i.ormos.uk/d2/93/d29370cdbef85df6067c43426d879cc8cc3b5d245b7c15046b6e94a20ff5add0.jpg)
 > 
 > [baturkey](http://www.twitter.com/baturkey) 
 > 
@@ -154,7 +154,7 @@ Here's an old spellbomb and a new spellbomb.
 
 Design identified two issues with the old spellbombs. One was that you had to choose between drawing a card and using their effect, which is a source of tension in game play. Do I want a random card, or do I want to deal 2 damage to something? They're a little simpler to play with if you just get to do both. Developers like the hard parts of **Magic** to be attacking and blocking and casting spells, not making fiddly decisions about marginal effects on a permanent, so that appealed to us. The other issue is that the fun part of the card is the effect, which originally was locked away from you if you weren't playing the right color. Why not give everyone access to the effects, Design wondered, and use the less sexy card draw as the reward for being on color? That's what they tried, and it stuck.
 
-> ![](http://media.wizards.com/images/magic/daily/ld/ld110_twitterX6.jpg)
+> ![](https://i.ormos.uk/d8/b4/d8b41dac17d3f2b869cb63b24db0f7852edcf575670f8d6eaf62f06decf139ca.jpg)
 > 
 > [DARKING665](http://www.twitter.com/DARKING665) 
 > 
@@ -162,7 +162,7 @@ Design identified two issues with the old spellbombs. One was that you had to ch
 
 We asked Design to put them in the set. They were fun, so we kept them. That's all there was to that.
 
-> ![](http://media.wizards.com/images/magic/daily/ld/ld110_twitter7.jpg)
+> ![](https://i.ormos.uk/98/45/98456f932c74fd8e127f5773cbfab096553b6f42b00b2e8837168312cdfc802b.jpg)
 > 
 > [goblinTactician](http://www.twitter.com/goblinTactician) 
 > 
@@ -174,7 +174,7 @@ There are two answers to this question. One answer is that there were some reall
 
 The other answer is that we played a lot of it. The best way to find out whether something is fun or not, and what must be done to make it more fun, is to just do it again and again. That's our time-honored method for making **Magic**. Play the set, make changes, play it more, make more changes, keep playing it. We just repeat that until we run out of changes to make, and at that point it's usually pretty awesome.
 
-> ![](http://media.wizards.com/images/magic/daily/ld/ld110_twitter8.jpg)
+> ![](https://i.ormos.uk/92/4c/924c2fd8eb581b6effa42c54b3c2df9856c9d1a80b83aa9d874cd605ef114a0e.jpg)
 > 
 > [santabunny3](http://www.twitter.com/santabunny3) 
 > 
@@ -184,19 +184,19 @@ The other answer is that we played a lot of it. The best way to find out whether
 
 Names and flavor text come entirely from the Creative team, not us. Every nonstandard vowel and consonant in that name was considered carefully. As it turns out, Phyrexians like bizarre spellings and hard consosants like k's and x's. Are you more intimidated by the thought of the dread reign of Firecsia or Phyrexia? I know which one I'm scared of.
 
-> ![](http://media.wizards.com/images/magic/daily/ld/ld110_twitter9.jpg)
+> ![](https://i.ormos.uk/31/ad/31ad6012061f19a87c9ab17690dd7acf63cd1f12cf10a766521569c109a21ac9.jpg)
 > 
 > [Shatter\_Guy](http://www.twitter.com/Shatter_Guy) 
 > 
 > @[tomlapille](http://www.twitter.com/tomlapille) Re: Draft—What special challenges go into an entire block designed to trick people into playing more targets for my Shatters?
 
-![](http://media.wizards.com/images/magic/daily/ld/ld110_shatter.jpg) 
+![](https://i.ormos.uk/ad/35/ad352e2b5b2c4d42c38f69caa505a738641b8bd60b70bf76897c07031518b93d.jpg)
 
   
 
 All we had to do was put tons of artifacts in. It wasn't hard. Enjoy your Shattering!
 
-> ![](http://media.wizards.com/images/magic/daily/ld/ld110_twitter10.jpg)
+> ![](https://i.ormos.uk/27/2a/272aab9c144172bb5c5e63cb7996542fc9dede738e9c278f0cfa052486da7a52.jpg)
 > 
 > [c\_jablonski](http://www.twitter.com/c_jablonski) 
 > 
@@ -210,7 +210,7 @@ I wouldn't say that there are any cards keeping me up at night, but there are ca
 
 There were also some responses on Facebook.
 
-> ![](http://media.wizards.com/images/magic/daily/ld/ld110_twitter11.jpg)
+> ![](https://i.ormos.uk/54/3d/543d179bcbd79f0844f474fdf5922df6469553e4c1b8a03c5ea9056f13a20397.jpg)
 > 
 > Eric Klug:
 > 
@@ -218,7 +218,7 @@ There were also some responses on Facebook.
 
 Nope. In my opinion, artifact lands were very cool for *Mirrodin* Limited, but they had ruinous effects on Constructed that have been documented elsewhere. With *Scars*, artifact lands in Constructed would have made metalcraft much harder to turn off with removal, which we were pretty sure wasn't worth the risk. 
 
-> ![](http://media.wizards.com/images/magic/daily/ld/ld110_twitter12.jpg)
+> ![](https://i.ormos.uk/27/df/27df0f268a727a06839de9a38c063345d871ad6578348fe65ea49e362b98c66b.jpg)
 > 
 > Gavin Verhey:
 > 
@@ -230,7 +230,7 @@ Nope. In my opinion, artifact lands were very cool for *Mirrodin* Limited, but t
 
 Near the end of *Scars of Mirrodin* development, there was concern that Sealed deck building was too difficult because of how many artifacts there were in the set. In most sets, you can just pick two colors and go, and that eliminates most of your cards. That is not true here. To address that concern, we took five artifacts that were completely colorless and gave them colored activations. Four of the changes were fairly clean: Soliton, Wall of Tanglecord, Saberclaw Golem, and Vector Asp all lended themselves just fine to the changes. The white one was tougher, and there was some contention about which card would get a white activation. The final choice went to Mike Turian, and he chose the Idol.
 
-> ![](http://media.wizards.com/images/magic/daily/ld/ld110_twitter13.jpg)
+> ![](https://i.ormos.uk/bd/ef/bdef5d894168b8802ab0bc3b0df1a214f69d1d4e9cf1610bc8d4cd6aa0407af4.jpg)
 > 
 > Dave Crewe:
 > 
@@ -242,7 +242,7 @@ It was considered, but rejected. I consider the power level of *Mirrodin*'s comm
 
 Equipment also has some unfortunate consequences for game play. We like it when the parts of your cards that make them different from one another matter during games. Powerful Equipment can suppress that. When you have a Sword of Body and Mind, for example, it doesn't much matter what you put it on; whatever creature carries it will be a significant threat. That's something that should happen more often in an artifact set than elsewhere, but it still shouldn't happen as often as it did in the first *Mirrodin*. Dave, your observation about this is keen; Darksteel Axe and Sword of Body and Mind both are shifted up one rarity from their *Mirrodin* equivalents, and that's because we've changed our minds about how often those things should happen.
 
-> ![](http://media.wizards.com/images/magic/daily/ld/ld110_twitter14.jpg)
+> ![](https://i.ormos.uk/0e/9f/0e9f96b92b03be2d01535feecf3f9e95a27930ed647cb39b543856acfa4d5fee.jpg)
 > 
 > Mike Turian:
 > 

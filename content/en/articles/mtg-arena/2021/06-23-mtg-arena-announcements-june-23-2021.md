@@ -96,7 +96,7 @@ Preorders begin Thursday, June 24, for *Adventures in the Forgotten Realms,* the
 *   50x *Adventures in the Forgotten Realms* packs (available on July 8)
 *   Lolth, Spider Queen card, plus depth art card style (available on July 8)
 
-![Lolth, Spider Queen card sleeve image](https://media.wizards.com/2021/images/daily/AfIoqXzBGt.png)
+![Lolth, Spider Queen card sleeve image](https://i.ormos.uk/6e/31/6e3151120432a65c17dfaf76c3587a43de80d5ef4ac755b81dce696c5f33b5e1.png)
 
 ## Ellywick Play Bundle
 
@@ -107,7 +107,7 @@ Preorders begin Thursday, June 24, for *Adventures in the Forgotten Realms,* the
 *   1 Sealed token (available on July 8)
 *   Ellywick Tumblestrum card, plus depth art card style (available on July 8)
 
-![Ellywick Tumblestrum card sleeve image](https://media.wizards.com/2021/images/daily/WavdpracmH.png)![Ebondeath black dragon pet from MTG Arena](https://media.wizards.com/2021/images/daily/Xm6CbqYoD1.png)
+![Ellywick Tumblestrum card sleeve image](https://i.ormos.uk/59/d9/59d9fbbd57ed049affe563c9ada21f928bda382a7588e81b5654b7f26d83aadb.png)![Ebondeath black dragon pet from MTG Arena](https://i.ormos.uk/54/12/54127a3e1d19a0147ad16a5937031c1ded2c65f9b92bdb1f485ba40524d399a7.png)
 
 (*You can catch the preview for the Ellywick card tomorrow, June 24, from our friends at* [Idle Champions of the Forgotten Realms](http://www.idlechampions.com/)*. Later, you'll get to meet Ebondeath over at* [*Dragon+*](https://web.archive.org/web/20210623000000/https://dnd.wizards.com/content/dragon) *on June 29!*)
 

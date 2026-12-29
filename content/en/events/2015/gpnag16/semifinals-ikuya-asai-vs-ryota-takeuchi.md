@@ -74,7 +74,7 @@ After the 3/1 hit the bin, Takeuchi replaced it with another 3/1, this time a [F
 
 When Takeuchi drew his fourth land, an [Oblivion Strike](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Strike) cleared away Asai's only creature, allowing him to swing for more than 10 lethal damage! Ouch!
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya16_SF_asai.jpg)  
+![](https://i.ormos.uk/56/17/5617db8e5ed92cec20797bb233a18c632961eaf94633bd078f13ce34b009c0b2.jpg)\
 *Ikuya Asai falls behind.*
 
 **Ikuya Asai 0 vs. Ryota Takeuchi 1**
@@ -87,7 +87,7 @@ When Takeuchi produced [Vestige of Emrakul](https://web.archive.org/web/20160131
 
 Unfortunately, he didn't need to worry about that anymore, because Takeuchi was about to teach him a lesson. Now that Asai was tapped out, Takeuchi mounted an all-out attack, lowering Asai to 10 life. Post-combat, [Grasp of Darkness](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+Darkness) and [Outnumber](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outnumber) was used to wreck Asai's once dominant board position.
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya16_SF_takeuchi.jpg)  
+![](https://i.ormos.uk/65/d3/65d38bebdc027006ed8c8221ebdf32614175aed04ecd17eb4342cbb1274d7086.jpg)\
 *Ryota Takeuchi regains dominance of the board.*
 
 Backed with an [Unnatural Endurance](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unnatural+Endurance), Takeuchi overran Asai with his horde of creatures. Asai's Izzet deck might be tricksy, but creature-light. It also didn't help that he was severely land-flooded.

@@ -145,7 +145,7 @@ But it was by embracing the Vampire side of the deck that took things to the nex
 
 After building a board, the deck transitions to its late game of anthem effects—[Angel of Invention](https://web.archive.org/web/20171104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Invention) or [Shefet Dunes](https://web.archive.org/web/20171104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shefet+Dunes), both of which can pump up an army of tokens to end the game in one big alpha strike. Of course, getting to five mana can be difficult with only 22 lands, but with four [Legion's Landing](https://web.archive.org/web/20171104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Legion%27s+Landing)s, the fact it can turn into a land is a key part of reaching the necessary mana to close the game.
 
-![](https://media.wizards.com/2017/events/ptxln/PTIxalan-20171103-1333.jpg)  
+![](https://i.ormos.uk/92/a1/92a14c2c123a8c95082aa1172cd237489af16b41e1c1911d8eba965e45996277.jpg)\
 *Wilson Hunter piloted Mono-White Vampires at Pro Tour* Ixalan*.*
 
 The deck has game against energy decks as well as Ramunap Red, but struggles against [Approach of the Second Sun](https://web.archive.org/web/20171104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Approach+of+the+Second+Sun) decks and token strategies. With the field expected to be comprised mainly of energy decks and Ramunap Red, Hunter decided to take a chance.
@@ -156,4 +156,4 @@ It paid off, as Hunter made a deep run into the tournament, advancing to 5-1 wit
 
 "This was a metagame call for the weekend, but it's also a legitimate deck," Hunter said. "It has an aggro plan, a midgame plan, and a late-game finish."
 
-![](https://media.wizards.com/2017/events/ptxln/PTIxalan-20171104-2430.jpg)
+![](https://i.ormos.uk/04/7f/047fe4507364099d9bd459caf79dbdfb98e9250a55a5412be487e04b2b3cc1fe.jpg)

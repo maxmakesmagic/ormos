@@ -83,25 +83,25 @@ render_recovery:
 ---
 Traditionally the first non-theme week after previews, I write my "cards" article where I go through the latest set and tell a whole bunch of little stories about individual cards. Due to the [Great Designer Search 2](/en/articles/greatdesignersearch2/2010/11-17-gds2-episode-1-contestants-submissions-2), I haven't had the chance to write this article yet for *Scars of Mirrodin*. Today I will right that wrong (or is that write that wrong?).
 
-![](https://i.ormos.uk/75/d6/75d64f3e6ecda562a0706ce24fdc4a669e1e4e2d20d4df1986d4e3021e3cd123.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm118_card01b.jpg)
+![](https://i.ormos.uk/75/d6/75d64f3e6ecda562a0706ce24fdc4a669e1e4e2d20d4df1986d4e3021e3cd123.jpg)![](https://i.ormos.uk/de/0d/de0d9df12bcf18e34b250abba3eb0b55254bf01799e0e11ac46fa6fb84960bd9.jpg)
 
 I am often asked if we design cards for the EDH format (a.k.a. Commander on **MagicOnline**). The answer is yes. [Argentum Armor](https://web.archive.org/web/20101122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Argentum+Armor), if my memory serves me, was designed by Ken specifically to put into his [Godo, Bandit Warlord](https://web.archive.org/web/20101122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godo%2C+Bandit+Warlord) deck.
 
-![](https://i.ormos.uk/df/15/df15d4d583b780123006f824b439845883e6c928a6bd6e69bc4d055c237f646c.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm118_card02b.jpg)
+![](https://i.ormos.uk/df/15/df15d4d583b780123006f824b439845883e6c928a6bd6e69bc4d055c237f646c.jpg)![](https://i.ormos.uk/f4/16/f416a4c3d6ca8a76d05ab2795539c960fb96c2342c9a267b39ebf6bb09944a46.jpg)
 
 Once it was clear that we were returning to *Mirrodin* (once again a story I'll have to tell you after this block is over), I asked my team to come up with reprints from *Mirrodin* block we could put in the set. I had decided early that I was going to restrict the reprints to *Mirrodin* block and I was eager to see what the team thought were the iconic cards of *Mirrodin*. I kept this goal all through design and almost made it through development—*Rise of the Eldrazi* would be this goal's downfall, but I'll explain that when I get to the card that broke the theme. 
 
 Anyway, [Arrest](https://web.archive.org/web/20101122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest) was one of the three reprints that started in that first set and made it all the way to print. The reason I wanted [Arrest](https://web.archive.org/web/20101122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest) over another [Pacifism](https://web.archive.org/web/20101122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism) variant is that artifact blocks tend to have more activations than the average block, and I wanted to make sure there were answers to them. This is the same reasoning for why I put [Arrest](https://web.archive.org/web/20101122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest) into *Mirrodin* in the first place.
 
-![](https://i.ormos.uk/d5/44/d544d1e0d3abb90eec3159e06bc670260a62987d93b5086f00df663dc1d233c0.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm118_card03b.jpg)
+![](https://i.ormos.uk/d5/44/d544d1e0d3abb90eec3159e06bc670260a62987d93b5086f00df663dc1d233c0.jpg)![](https://i.ormos.uk/56/77/56770d72fac569acdbcd2b4bc276b690e6d8e14890911f41b8b4dcefc458fdb2.jpg)
 
 One of the things we tried to do in design was make sure that there were reasons why you'd play various colors with infect. Red's theme, which got watered down a little in development, was that it did more to boost power than normal. [Assault Strobe](https://web.archive.org/web/20101122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assault+Strobe) was put into red common as part of this task.
 
-![](https://i.ormos.uk/17/24/17241d23764d28fca1a65cb989dbfa47a6d6b55a8ac948b7d261ae5580100abf.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm118_card04b.jpg)
+![](https://i.ormos.uk/17/24/17241d23764d28fca1a65cb989dbfa47a6d6b55a8ac948b7d261ae5580100abf.jpg)![](https://i.ormos.uk/fc/1e/fc1e40f7f130e5f44a26319e6593090a6c1d3145f312ab0ab34f3773b043eecc.jpg)
 
 There was a lot of grumbling when we changed fear to intimidate. The argument was that the two were so close, why bother. The answer was that fear made no sense out of black but intimidate made sense flavor-wise in all five colors. Intimidate is still primary in black, but we have been playing around a bit to figure out who wants to get it secondarily. My current front-runner is red, but this card did make a good argument for why we might want to use it in green from time to time.
 
-![](https://i.ormos.uk/3c/bd/3cbd636e9ca1162abf006afb2362e7889f0db1aaf37749f34b39cc5e6d2d912b.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm118_card05b.jpg)
+![](https://i.ormos.uk/3c/bd/3cbd636e9ca1162abf006afb2362e7889f0db1aaf37749f34b39cc5e6d2d912b.jpg)![](https://i.ormos.uk/86/3e/863e16524c6f9a4df501fa07dc8db7229a9adabebef8ebfce110486f2c1b2d42.jpg)
 
 If you follow things like Aaron's [Card of the Day](https://web.archive.org/web/20101122000000/http://archive.wizards.com/magic/magazine/archive.aspx?tag=cardofthedayamp;description=card%20of%20the%20day), you might already know this—but as many of you might be unaware, let me talk a little bit about haste. During *Future Sight*, I partook in a project that design had been wanting for years. I took all the evergreen creature keywords and figured out where I could stretch them to additional colors. (You can read all about it [here](/en/articles/makingmagic/2007/06-18-keyword-play).) The idea behind this was that restricting keywords we used every set to one color was crimping necessary design space, so I set out to find ways to expand wherever it made sense.
 
@@ -111,15 +111,15 @@ The problem was that development very much wanted haste in green. The compromise
 
 This card also came up because of one of the questions of the Great Designer Search 2 [multiple-choice test](/en/articles/greatdesignersearch2/2010/10-25-a-few-multiple-choice-words). It is an example of what I call a "double scoop of french vanilla" (that is it has two different keyword abilities and nothing else) at common. As I explained, this is something we do infrequently but is necessary when we introduce a keyword like infect that has to show up on so many common cards. We do some vanilla creatures with infect, but the sheer number forces us to put infect on a few french vanilla cards as well.
 
-![](https://i.ormos.uk/9c/1b/9c1b9b20ad1ec2b41abd54a839004586bd354b57155d83588826822d4f92ef88.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm118_card06b.jpg)
+![](https://i.ormos.uk/9c/1b/9c1b9b20ad1ec2b41abd54a839004586bd354b57155d83588826822d4f92ef88.jpg)![](https://i.ormos.uk/3e/2a/3e2ab7208e09d90e4cdf8b67e69e7c9954721f34aff01d9e35badc0fbdea795c.jpg)
 
 One of the things that design and development is conscious of is that there needs to be cards in each color that go into different draft decks. Part of the way to keep draft fresh is to make sure that each color has several different options built into it. [Bleak Coven Vampires](https://web.archive.org/web/20101122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bleak+Coven+Vampires), for example, needs to go into a metalcraft deck, which requires a lot of artifacts. The infect deck doesn't want this card—not only because it doesn't tend to play enough artifacts, but also because the drain effect is mostly meaningless to the deck.
 
-![](https://i.ormos.uk/3e/ad/3ead861c76c31f9c1697d694d859fc44b248054140f3bb22ede6b147a726ad21.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm118_card07b.jpg)
+![](https://i.ormos.uk/3e/ad/3ead861c76c31f9c1697d694d859fc44b248054140f3bb22ede6b147a726ad21.jpg)![](https://i.ormos.uk/ea/d7/ead7389c4fd8668e6732937787141d1ad07491b373b5ec836a0faea4469bc2a0.jpg)
 
 One of the things design was conscious of when designing infect was that we wanted to make sure there were some infect cards you could play even if your deck wasn't dedicated to an infect strategy. [Blight Mamba](https://web.archive.org/web/20101122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blight+Mamba) was one of the cards designed specifically with this goal in mind.
 
-![](https://i.ormos.uk/37/56/3756460042b9bc729aa78ff90dfe4cb067fb63437fca3db27c69c88346dba8ef.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm118_card08b.jpg)
+![](https://i.ormos.uk/37/56/3756460042b9bc729aa78ff90dfe4cb067fb63437fca3db27c69c88346dba8ef.jpg)![](https://i.ormos.uk/2b/4d/2b4d1cce225f1b32b1b276f79da64d7ae77791df38b94c7a6a4a3f717df993b0.jpg)
 
 I am often asked about how we know when to use *Future Sight* "pre-prints" (a.k.a. *Future Sight* cards timeshifted "from the future"). While I love that people believe we had the foresight to know what cards were going to be in a set five years later, the truth is that the pre-prints were designed in areas that we knew we wanted to explore. We didn't definitively know where they went but we knew it was something we were interested in exploring in the future.
 
@@ -131,7 +131,7 @@ The interesting thing is that when we did *Future Sight*, there were two differe
 
 As I talked about during the first week of [previews](/en/articles/makingmagic/2010/09-05-something-wicked-this-way-comes-part-1), we started *Scars* design assuming that poisonous was going to be our poison mechanic. Second was the card [Sarcomite Myr](https://web.archive.org/web/20101122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarcomite+Myr). We knew that one day we were going to do colored artifacts and the return to Mirrodin was one place we might explore that. In the end, Esper beat us to the punch and the mechanic was explored in *Shards of Alara* block.
 
-![](https://i.ormos.uk/1f/41/1f41a3c285d1c9a564422d795f9baf0e612f71395868e4b6bfa10e98273b8d20.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm118_card09b.jpg)
+![](https://i.ormos.uk/1f/41/1f41a3c285d1c9a564422d795f9baf0e612f71395868e4b6bfa10e98273b8d20.jpg)![](https://i.ormos.uk/c3/cd/c3cd3004da6f32a652f9bb68c0a43dcfffb3578d04c3da91d526534d514aa9f6.jpg)
 
 The 1/1 green tokens in the set were snakes all through design. I really liked the idea of a creature associated with poison having infect but snakes were just not meant to be. Well at least snake tokens, as [Blight Mamba](https://web.archive.org/web/20101122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blight+Mamba) will attest.
 
@@ -143,7 +143,7 @@ Meat Puppet was one of the first imprint cards I designed for *Scars*. It was he
 
 Maybe one day I'll refer to the card as [Clone Shell](https://web.archive.org/web/20101122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone+Shell), but it's also quite possible that the card will be Meat Puppet to me for the rest of time. Regardless of what you call it, it's one of my favorite imprint cards in the set.
 
-![](https://i.ormos.uk/3a/c5/3ac5a0e6f39c870b95780ac75e13b9281d78f4ae6a258821ecfc01e4d50d42d6.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm118_card11b.jpg)
+![](https://i.ormos.uk/3a/c5/3ac5a0e6f39c870b95780ac75e13b9281d78f4ae6a258821ecfc01e4d50d42d6.jpg)![](https://i.ormos.uk/e2/68/e268e921f65dab4acd656283d0dea871329042d581f102f9d7deaeeadb852fe5.jpg)
 
 The belief is that design makes crazy broken cards and that development depowers them and makes them printable. While that does happen, something that also happens that isn't talked much about is the mild design card that gets pumped up by development and turned into a Constructed juggernaut. (Okay, I'm not sure if this counts as a Constructed juggernaut but it's way better than what I turned in.)
 
@@ -151,11 +151,11 @@ The original [Contagion Clasp](https://web.archive.org/web/20101122000000/https:
 
 A side effect of this was that they pumped up the power of the six that stayed as well as made all but one of them create repeatable proliferate effects.
 
-![](https://i.ormos.uk/4e/07/4e077fff9f3e3ef7b622bda6802ec3b57cb86527e177e8b5de090c238c694f94.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm118_card12b.jpg)
+![](https://i.ormos.uk/4e/07/4e077fff9f3e3ef7b622bda6802ec3b57cb86527e177e8b5de090c238c694f94.jpg)![](https://i.ormos.uk/f5/61/f561bcf7b4f7d541263c44fe36e5cd24144faa1f8dc8085c7d1eb4d673ad8919.jpg)
 
 [Contagion Clasp](https://web.archive.org/web/20101122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagion+Clasp)'s transformation also had a big effect on [Contagion Engine](https://web.archive.org/web/20101122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagion+Engine). Why? Because originally [Contagion Engine](https://web.archive.org/web/20101122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagion+Engine) was the one with the "![4 generic mana](/assets/mana/colorless4.svg), ![Tap](/assets/mana/tap.svg):" activation. Once [Contagion Clasp](https://web.archive.org/web/20101122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagion+Clasp) was improved there was talk of getting rid of [Contagion Engine](https://web.archive.org/web/20101122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagion+Engine). That is when I suggested, "What if we just let it proliferate twice?" [Contagion Engine](https://web.archive.org/web/20101122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagion+Engine) was supposed to be a bigger [Contagion Clasp](https://web.archive.org/web/20101122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagion+Clasp) and doubling the amount of proliferate kept that relationship between them. The change was made and we never looked back.
 
-![](https://i.ormos.uk/85/fb/85fb4568de41bf3e68a4f849f4d52afa9b1b05fa8801715c7348b786ad727ab8.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm118_card13b.jpg)
+![](https://i.ormos.uk/85/fb/85fb4568de41bf3e68a4f849f4d52afa9b1b05fa8801715c7348b786ad727ab8.jpg)![](https://i.ormos.uk/c9/6d/c96d2bda6ff0973727c5829ca16c542d8f072a62db37acffa57835eb5ce248f2.jpg)
 
 Some cards stay the same from creation to print and some cards go through some changes. [Corpse Cur](https://web.archive.org/web/20101122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpse+Cur) is an example of the latter. The card started as this:
 
@@ -175,7 +175,7 @@ Playtesting showed that the card was stronger than they wanted for an artifact s
 
 While I understand why [Corpse Cur](https://web.archive.org/web/20101122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpse+Cur) had to go through the changes it did, I'll always have a soft spot in my heart for Gravefiller. (One of the designers for the Great Designer Search 2 actually designed this card for the first design challenge.)
 
-![](https://i.ormos.uk/3a/5d/3a5d74687bedd5e801f3486124cc0bbc6ed9ebb124df72a6f55f7b9bb1d5a48f.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm118_card14b.jpg)
+![](https://i.ormos.uk/3a/5d/3a5d74687bedd5e801f3486124cc0bbc6ed9ebb124df72a6f55f7b9bb1d5a48f.jpg)![](https://i.ormos.uk/2f/6b/2f6bec6c914817cd19e111957f20a2a2f2b13f73ed2b3c70023875b07efce0c3.jpg)
 
 It's time to play Name That Influence. [Culling Dais](https://web.archive.org/web/20101122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Culling+Dais) was me taking two cards I liked from the past and smooshing them together to make it fit in *Scars of Mirrodin*. The first card is a land from *The Dark* and the second is an artifact from *Mirage*. Can you name the two cards?
 
@@ -195,24 +195,24 @@ It was too close, so I knew I had to tweak the card. I still wanted to sacrifice
 
 Anyway, I always liked the idea of sacrificing creatures to build up some effect. I combined that idea with charge counters which was a big part of *Scars* design and voila I got a very interesting card.
 
-![](https://i.ormos.uk/7e/22/7e222cd339fd954ad6c8f5b08d31a6f7acf16fcec89673ff08db332ee75d990b.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm118_card15b.jpg)
+![](https://i.ormos.uk/7e/22/7e222cd339fd954ad6c8f5b08d31a6f7acf16fcec89673ff08db332ee75d990b.jpg)![](https://i.ormos.uk/ed/f4/edf46225d10119c7e291dfbef26209035520514b53db2e1141f5f4b6bd2d50c0.jpg)
 
 This card started as [Bonesplitter](https://web.archive.org/web/20101122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter). We were looking for repeats from *Mirrodin* block and what better equipment to be an iconic repeat than [Bonesplitter](https://web.archive.org/web/20101122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter)? There was only one problem. It turns out in the first set that we made equipment, we didn't quite get the power level right. [Bonesplitter](https://web.archive.org/web/20101122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter) was a little too good to reprint.
 
 I liked the homage so I wanted to find a way to tweak and keep the card. The answer was an awesome one. We just gave the card indestructible. On the surface it seems more powerful. Now this mighty axe couldn't be destroyed. Behind the scenes though, it let us mess with the numbers to pull down the power level enough that we could print it. (Note: the card is still pretty damn good, it's just not broken any more.)
 
-![](https://i.ormos.uk/32/12/321215ab6a1f0a3f05dae5b73ab9bb63e2ceeb9786d97d30920020609860dcc0.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm118_card16b.jpg)
+![](https://i.ormos.uk/32/12/321215ab6a1f0a3f05dae5b73ab9bb63e2ceeb9786d97d30920020609860dcc0.jpg)![](https://i.ormos.uk/52/60/526051b6bf9d7e3b3050a6a9fd9dd128e6c3783a7597bb398be4572db20b2f1e.jpg)
 
 The earliest version of this card was common and cost ![1 generic mana](/assets/mana/colorless1.svg). And then the card went to development.
 
   
-![](https://i.ormos.uk/03/d7/03d7a868a9d2b2160eb8c8d9ec32f3d016090a50726fec145b7776509420d5b2.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm118_card17b.jpg)
+![](https://i.ormos.uk/03/d7/03d7a868a9d2b2160eb8c8d9ec32f3d016090a50726fec145b7776509420d5b2.jpg)![](https://i.ormos.uk/13/44/1344732f456bd35e83233df8f2d427c00625baa1ce80a4f14b6712974715e5ba.jpg)
 
 One of the things that happens multiple times in development is that the design lead looks at the set and makes comments about all the changes. I was happy with most of Mike's changes, but there were a few things that got cut that I felt were important. In the design file, I had included an artifact creature with flash because I wanted the ability for metalcraft decks to occasionally surprise the opponent. Mike had cut the one we had submitted for numbers.
 
 When I complained Mike looked through the file and he chose this card as the best recipient to get flash added. I wasn't picky about which artifact creature got it and thus [Darksteel Sentinel](https://web.archive.org/web/20101122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Sentinel) got a little better.
 
-![](https://i.ormos.uk/c1/a4/c1a4f62a7a28687e1b764f75f9235c06f454c8d56897e103d43575b4dbd311f1.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm118_card18b.jpg)
+![](https://i.ormos.uk/c1/a4/c1a4f62a7a28687e1b764f75f9235c06f454c8d56897e103d43575b4dbd311f1.jpg)![](https://i.ormos.uk/f3/d7/f3d74b194b964aeee15e14e30c29bba60a4326bb2bc7ef985c6205af01f3add1.jpg)
 
 Earlier I talked about my quest to keep all the repeats from *Mirrodin* block. Development tried to keep my wish but things didn't quite go as planned. The card in the design file was [Regress](https://web.archive.org/web/20101122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Regress) from *Mirrodin*. 
 
@@ -226,11 +226,11 @@ The problem was that the *Scars* needed a nice simple blue bounce spell and the 
 
 Before I get letters that [Bloodshot Trainee](https://web.archive.org/web/20101122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodshot+Trainee) was not from *Mirrodin* block, I'll counter that as far as I'm concerned it was from *Scars of Mirrodin* block. Preprints get some latitude because the very concept of them is a little off the beaten path.
 
-![](https://i.ormos.uk/de/d7/ded78a3df1553e93b6fc58d3e74fe44f3255d04ad3cffc9f25efa92b1018e07c.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm118_card19b.jpg)
+![](https://i.ormos.uk/de/d7/ded78a3df1553e93b6fc58d3e74fe44f3255d04ad3cffc9f25efa92b1018e07c.jpg)![](https://i.ormos.uk/ce/78/ce7890b2d1b57d63cfaf15524ba85fb1819912291b6877a9d78010d9ad8b9305.jpg)
 
 The playtest name for this card was A Little Mercy. For those that don't get the joke, this card is a tweak of the card [No Mercy](https://web.archive.org/web/20101122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=No+Mercy) from *Urza's Legacy.* Because bouncing a creature is a little nicer than killing it, I gave it the playtest name above.
 
-![](https://i.ormos.uk/2b/f3/2bf3f3aa061974f50fd461c67a36f0f875d1a300775ccb152b05b886bd5d0dff.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm118_card20b.jpg)
+![](https://i.ormos.uk/2b/f3/2bf3f3aa061974f50fd461c67a36f0f875d1a300775ccb152b05b886bd5d0dff.jpg)![](https://i.ormos.uk/5a/2d/5a2d301ae3e6484750e51fbc34a7332b05a3719952cc9a0bd5369f9ac38edc5d.jpg)
 
 In the next installment, I'm going to talk a little more about some of the themes that design wove into the set that got lessened during development. One of these themes was a sacrifice theme. Black sacrificed creatures while red sacrificed artifacts. Both themes are still in the set but at a much lower level than they existed in design. This matters as it keeps the themes from being something one can consistently draft around. 
 
@@ -246,4 +246,4 @@ Until then, may your cards have equally interesting stories.
 
   
 
-[![](http://media.wizards.com/images/magic/daily/features/FireAndLightning-Article-Banner_left.jpg)](https://web.archive.org/web/20101122000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/pdsfirelightning/productinfo)[![](http://media.wizards.com/images/magic/daily/features/FireAndLightning-Article-Banner_right.jpg)](/en/articles/arcana/2010/11-08-fire-lightning-and-a-deck-list)
+[![](https://i.ormos.uk/4d/42/4d42c62e98b687daf7d2b09d094dc9e7becc6741d88f6b018642e20c06ea724d.jpg)](https://web.archive.org/web/20101122000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/pdsfirelightning/productinfo)[![](https://i.ormos.uk/af/fa/affae849dbcaae34f9c347dc2986b25f4b52a5f29b2ca76aa831a100be51823c.jpg)](/en/articles/arcana/2010/11-08-fire-lightning-and-a-deck-list)

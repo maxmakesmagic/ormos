@@ -157,23 +157,23 @@ If the name of the set didn't give it away, Ravnica is all about guilds. Guilds,
 
 What's a guild? On Ravnica, there are ten two-color factions called guilds. Each one has its own personality, mechanic, and style of play. In *Guilds of Ravnica*, we have five of them: the red-white righteous militia of Boros, the blue-red mad scientists of Izzet, the blue-black sneaky spies of Dimir, the black-green masters over life and death of Golgari, and the unified green-white conclave of Selesnya.
 
-![alt text](https://media.wizards.com/2018/images/daily/RTSDmSXNIr.jpg)
+![alt text](https://i.ormos.uk/50/90/5090fefdcf25a18aea6ffd825e5cbc38b31731cef4b1438ff58cc1e9a69bc0c6.jpg)
 
 Boros Legion
 
-![alt text](https://media.wizards.com/2018/images/daily/jbVK3Rh37B.jpg)
+![alt text](https://i.ormos.uk/d4/6a/d46aa56e9ccc38bf0df0c59b9881d93980c80b43402e6fbd063558ec6fcd3240.jpg)
 
 Izzet League
 
-![alt text](https://media.wizards.com/2018/images/daily/198Nh8Pbmu.jpg)
+![alt text](https://i.ormos.uk/bd/5a/bd5af805b41bc712055074fa6650bc0b22ccf571bc0c6ca1e2f878c93b4e7188.jpg)
 
 House Dimir
 
-![alt text](https://media.wizards.com/2018/images/daily/ICLUUS93Kp.jpg)
+![alt text](https://i.ormos.uk/27/41/2741ae064ffd2a524f6c69b2f0d8f2b9f9b0bb0d20ffaed1597ae760d0e778c4.jpg)
 
 Golgari Swarn
 
-![alt text](https://media.wizards.com/2018/images/daily/Cva6ZsqKjQ.jpg)
+![alt text](https://i.ormos.uk/4c/e0/4ce096cafa90be9cd7794fb49aef477aefbac51e0a647ccefc793caa668cf44c.jpg)
 
 Selesnya Conclave
 
@@ -183,21 +183,21 @@ Which guild you are is going to be really important. Because at the Prerelease, 
 
 When you sign up, you'll pick one of the five guilds. (While supplies last—so you will definitely want to preregister for your guild if you can!) Let's say you're like me and you like Dimir. You'll get a box that looks like this:
 
-![Dimir box](https://media.wizards.com/2018/images/daily/RZpTSlz614.png)
+![Dimir box](https://i.ormos.uk/5d/1a/5d1afdabb0b987f87acb933debb6ae02acf8b0aae437c256b6fb60aa27ad4b1a.png)
 
 Inside, you'll get five normal *Guilds of Ravnica* boosters *plus* a special "seeded" booster. This contains one of eight different rares or mythic rares as your Prerelease card, plus a ton of cards to give you a head start on building a two-color deck of that guild. There are some themes in the boosters built around the rares/mythic rare that you open (not to mention some mana fixing!) so this should really help your deck fire off on all cylinders.
 
 Now to continue with Dimir, let's take a look at the other goodies you get inside:
 
-![What's Inside](https://media.wizards.com/2018/images/daily/9zE3FNourV_b.png)
+![What's Inside](https://i.ormos.uk/58/5e/585e704a82da757bfa3a53645a0466bb5f3715c9e3023a04bbb1c52ecdc28fc2.png)
 
 So much cool stuff! Now welcome to Dimir—it looks like I sneakily convinced you to join! Ha!
 
 Or . . . maybe not. Okay, fine. Maybe one of the other four guilds appeals to you. Well, here's what those Prerelease packs look like too:
 
-![Boros Legion](https://media.wizards.com/2018/images/daily/4ItMjdDRdO.png)![Izzet League](https://media.wizards.com/2018/images/daily/XvXeDBUGEh.png)![Golgari Swarn](https://media.wizards.com/2018/images/daily/OWK7AqR9k3.png)
+![Boros Legion](https://i.ormos.uk/8c/c0/8cc09dfc5be74d939d90780ce8c25c24d1530c1bf2f405c59637e9999a8a8488.png)![Izzet League](https://i.ormos.uk/9e/70/9e7021b8646c17939fbeb41e984c076b9fc4416668e58afb223bc4d91582f310.png)![Golgari Swarn](https://i.ormos.uk/37/0d/370d3fef5a21aa60ea67488d9ecc114ec3e844926c5cdb930b5be93c45a93f12.png)
 
-![Selesnya Conclave](https://media.wizards.com/2018/images/daily/aE4H86x7t9.png)
+![Selesnya Conclave](https://i.ormos.uk/3c/b7/3cb7a1de45bc77b8b10dc8425c29a3bc44db11380da1816179ea3377cd61d2d8.png)
 
 Pretty nifty, right?
 
@@ -241,7 +241,7 @@ A good "mana curve" of creatures is crucial to a successful Sealed deck. You don
 *   5 mana 1–3 creatures
 *   6-plus mana: 0–2 creatures
 
-![](https://media.wizards.com/2017/images/daily/BB20170525_New-curve.png)
+![](https://i.ormos.uk/42/6d/426d9986c000ac3415657002bbf89e06a3ab4963545d9f7417e1dc219c756cea.png)
 
 That's far from hard and fast, but it's a good place to start. Cull your creatures down to these numbers by choosing your favorites.
 

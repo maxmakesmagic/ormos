@@ -78,13 +78,13 @@ A few months ago, Pro Tour Historian Brian David-Marshall tweeted a suggestion f
 
 Here at the Pro Tour, people are grinning while hitching up their trousers at each other like some kind of bizarre initiation ritual, and social media is aflutter with people sharing their sock choices for the weekend. I don't want to out myself as disorganized or a procrastinator here, but before I could even choose my own fancy socks to bring on this trip, my five-year-old daughter had already picked some out for me, and she chose exceptionally well. Today I am sporting cherries on righty, and the Beatle's Yellow Submarines on lefty.
 
-![](http://media.wizards.com/2018/events/pt25a/01_OddSocks_blisterguyMike.jpg)  
+![](https://i.ormos.uk/8b/95/8b950237301df0cbc8eede8dccf2ad76416932d8cb4293e02e5c94317c5ae105.jpg)\
 *Content Kiwi Ray "blisterguy" Walkinshaw and Content Manager Mike "Rosey" Rosenberg.*
 
-![](http://media.wizards.com/2018/events/pt25a/02_OddSocks_GerryNadine.jpg)  
+![](https://i.ormos.uk/f6/00/f600edc2a9787a173bbe81f94b07740254e7435320b80a5b6023e449583249bc.jpg)\
 *Gerry [@G3RRYT](https://twitter.com/G3RRYT) Thompson and Nadine [@NissaCosplay](https://twitter.com/NissaCosplay).*
 
-![](http://media.wizards.com/2018/events/pt25a/03_OddSocks_Craig.jpg)  
+![](https://i.ormos.uk/ba/28/ba2857ce98f8789b03421ea87589bd8482e90d7a9f34bcc962b8ef99ac4314e1.jpg)\
 *Veteran Pro Tour Photographer Craig Gibson. Definitely not a sea captain.*
 
 Richard Garfield would probably cringe at how much we're enjoying spending time talking about and sharing our odd socks with each other, given the whole idea in the first place was to save time that could be better utilized making *Magic*, but do yourself a favor: If you found yourself donning matching socks this morning, whip one off and find another that utterly fails to match so that you too can play *Magic* as Richard Garfield truly intended.

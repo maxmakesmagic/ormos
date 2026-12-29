@@ -191,7 +191,7 @@ A Trigon of Rage along with a 2/2 creature with infect means that it will only t
 
 Ouch!
 
-![](http://media.wizards.com/images/magic/daily/li/li109_mfixmqsojd.jpg) 
+![](https://i.ormos.uk/6a/3c/6a3c1b4dc149a8830fba761ac58ab4aa1a8642c49a07a3d027ecff0a8b4904f2.jpg)
 
 Trigon of Rage | Art by [Marc Simonetti](https://web.archive.org/web/20100921000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22marc+simonetti%22])
 

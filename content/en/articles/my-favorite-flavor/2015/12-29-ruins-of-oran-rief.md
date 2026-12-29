@@ -82,7 +82,7 @@ Of course, the most interesting part of this card is the new "represents colorle
 
 In the history of *Magic*, "colorlessness" has usually been reserved for artifacts: objects that can be accessed by Planeswalkers regardless of their color alignment. It doesn't matter if you're a white mage or a blue-red one—you can cast [Bonded Construct](https://web.archive.org/web/20151229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonded+Construct) or [Veteran's Sidearm](https://web.archive.org/web/20151229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran%27s+Sidearm) regardless of which lands you play. There are a few colorless, non-artifact spells in the game—[Karn Liberated](https://web.archive.org/web/20151229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn+Liberated) is one, and [Ugin, the Spirit Dragon](https://web.archive.org/web/20151229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon) is another—but they are exceptionally rare and they usually have a strong flavor justification for transcending color identity.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_tKMrK7Is6X.jpg)
+![](https://i.ormos.uk/8f/bc/8fbcb30d1ce367bbc019aed71602f8befb2df00684b63909860411545bd05675.jpg)
 
 Ruins of Oran-Rief | Art by [Jason Felix](https://web.archive.org/web/20151229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Felix%22%5d)
 

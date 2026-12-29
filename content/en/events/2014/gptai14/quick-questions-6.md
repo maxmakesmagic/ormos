@@ -58,23 +58,23 @@ Which color combination do you prefer to draft in *Magic 2015*?
 
 ***Shota Yasooka:** "White-Red or White-Blue."* 
 
-![](http://media.wizards.com/2014/events/gptai14/02_QQ_Nam.jpg)
+![](https://i.ormos.uk/6c/33/6c3373d4d959bde51b523b43ffd19f272560a6deda7c5778f0784de2600bce33.jpg)
 
 ***Sung Wook Nam:** "White-Red."* 
 
-![](http://media.wizards.com/2014/events/gptai14/02_QQ_Lee.jpg)
+![](https://i.ormos.uk/73/59/7359c181ab4bf4389d8fb7c56ed32ed72558e305dd8404d15c1dfa20894c3061.jpg)
 
 ***Lee Shi Tian:** "Red-Green."* 
 
-![](http://media.wizards.com/2014/events/gptai14/02_QQ_Kuo.jpg)
+![](https://i.ormos.uk/20/e6/20e6c7be4d4cbb7530a4728a46298cb88b42c045a9acbb9e747f487286113802.jpg)
 
 ***Tzu Ching Kuo:** "White, Black, and Red. Choose any two of those."* 
 
-![](http://media.wizards.com/2014/events/gptai14/02_QQ_Shimizu.jpg)
+![](https://i.ormos.uk/8b/85/8b85a3ee15c28dea9b9b58eccd50b6462de65526dae9042f3bec6dcd07315c04.jpg)
 
 ***Naoki Shimizu:** "White-X."* 
 
-![](http://media.wizards.com/2014/events/gptai14/02_QQ_Takahashi.jpg)
+![](https://i.ormos.uk/ad/00/ad0066a4e2798b5213047730a297eebe51a720865e6771894687c9c2afe2eb89.jpg)
 
 ***Yuuta Takahashi:** "White-Red."* 
 

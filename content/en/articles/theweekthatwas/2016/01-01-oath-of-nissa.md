@@ -76,7 +76,7 @@ I play a lot of these cards in green, whether I'm playing Standard, Modern, or c
 
 Velocity is not the only thing this card brings to the gaming table. It has an effect while in play that smooths out your mana when casting planeswalkers. It basically functions as a [Prismatic Omen](https://web.archive.org/web/20160101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prismatic+Omen) for planeswalkers, meaning you could play this on turn one off a Forest, find [Tibalt, the Fiend-Blooded](https://web.archive.org/web/20160101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tibalt%2C+the+Fiend-Blooded), play another Forest on turn two, and be able to cast Tibalt. You might want to do that; I won't judge you.
 
-![](http://media.wizards.com/2015/images/daily/cardart_AVR_TIbalt-the-Fiend-Blooded.jpg)
+![](https://i.ormos.uk/b3/4b/b34b0ee68b04d0115420c4648227a9fe5c3f4a41aaa43d1677c9b4c10b5a632d.jpg)
 
 [Tibalt, the Fiend-Blooded](https://web.archive.org/web/20160101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tibalt%2C+the+Fiend-Blooded) | Art by [Peter Mohrbacher](https://web.archive.org/web/20160101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Peter+Mohrbacher%22%5D)
 

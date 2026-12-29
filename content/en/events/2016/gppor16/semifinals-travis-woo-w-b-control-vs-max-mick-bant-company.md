@@ -66,7 +66,7 @@ Ironically for the creature-heavy Bant Company deck, the key card in the match-u
 
 ### The Games
 
-![](http://media.wizards.com/2016/events/gppor16/SF---Mick.jpg)
+![](https://i.ormos.uk/ef/58/ef586b71975b5d6673ab61d1fcbbe52a924f38c2f0cacf5182d48891dcc0b728.jpg)
 
 In the first game, Travis Woo had the play and started with a [Liliana, the Last Hope](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%2C+the+Last+Hope) and ticked it up against nothing. In a turn or two's time, he had added [Gideon, Ally of Zendikar](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) to the board to join it.
 
@@ -106,7 +106,7 @@ But the chuckle was a bit insidious from Mick's side. With this latest [Collecte
 
 The first [Reflector Mage](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage) bounced a blocker, and the second Mage in his hand cleaned the second. The [Lumbering Falls](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lumbering+Falls) that had plinked away previously was joined in the red zone with buddies for exactly the right damage to force a third game.
 
-![](http://media.wizards.com/2016/events/gppor16/SF---Woo.jpg)
+![](https://i.ormos.uk/db/a6/dba6466597fd7e04dff4449d8767be57f7be92500b3526c1135ee7427da6f5ae.jpg)
 
 “This is for, not an insignificant amount of marbles,” Woo said, shuffling up for the last game.
 

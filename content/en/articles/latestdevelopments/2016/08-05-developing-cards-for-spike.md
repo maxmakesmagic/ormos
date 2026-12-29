@@ -79,7 +79,7 @@ Spike cards aren't easy to make—in fact, they are some of the hardest. While t
 
 It is true that Spikes like powerful cards, but that doesn't mean we can just put powerful cards in a set and move on. First off, balance is important. Some Spikes are happy when an environment is dominated by one deck, but most want some variety. For the development team, it also means that we need to make sure both that the powerful cards are fun, and that some number of the most fun cards in the set are powerful. More than that, on a card-by-card basis, we need to make sure that the kinds of decks they promote are also fun, and are part of a diverse environment. This is really not an easy task, but if development is doing their job, it looks as if we didn't do much of anything.
 
-![Fact or Fiction](http://media.wizards.com/2016/images/daily/cardart_EMA_Fact-or-Fiction.jpg)
+![Fact or Fiction](https://i.ormos.uk/fb/44/fb44448d2b3553db76cece7f32a5e6087cf5b4601bf5a492fe272bba6a0c4f3e.jpg)
 
 [Fact or Fiction](https://web.archive.org/web/20160805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) | Art by [Terese Nielsen](https://web.archive.org/web/20160805000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Terese+Nielsen%22%5d)
 
@@ -125,7 +125,7 @@ One thing that is very true about Mark Rosewater's statement about Spikes is tha
 
 A question we ask ourselves a lot when making *Magic* sets is "Would this card be fun if it were strong?" That is an important question. There are people who get a huge kick out of playing cards that are somewhat weak, but do something really different. [The Great Aurora](https://web.archive.org/web/20160805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Great+Aurora), for example, is a fun build-around card that saw some play in the [Seasons Past](https://web.archive.org/web/20160805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seasons+Past) deck. I think it is a great card to be a one-of in a niche role; I don't think it is the kind of card we would want to be the thing that defines Standard. Not just because there is a large random element to it, but because of how long it takes to resolve, and what games look like if multiple copies resolve. It's better as a "card Standard is about" than [Warp World](https://web.archive.org/web/20160805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warp+World), but that is another card we wouldn't want to define the format. We are never going to know what the strongest card in Standard is when we finish developing a set. If we did, we would've weakened it. Something is always going to be the strongest, and the more we can make the strong things fun, the more likely it is people are happy with the format.
 
-![Collected Company](http://media.wizards.com/2016/images/daily/cardart_DTK_Collected-Company.jpg)
+![Collected Company](https://i.ormos.uk/a4/96/a49684523a3fd71cbab4fbe7b4fc610802198bd72f430ada6a86749773b842d9.jpg)
 
 [Collected Company](https://web.archive.org/web/20160805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) | Art by [Franz Vohwinkel](https://web.archive.org/web/20160805000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Franz+Vohwinkel%22%5d)
 

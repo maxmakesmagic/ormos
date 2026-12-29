@@ -56,7 +56,7 @@ After fifteen rounds, with 2 to the power of 10 (1,024) others eliminated, only 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gptur18/t8_kohl.jpg)
+![](https://i.ormos.uk/0f/06/0f060bec931ae4d155c8cc0aab7ed72d4752e1f5780c18027f9722fe50c439dd.jpg)
 
 **Name:** Reinhold Kohl
 
@@ -84,7 +84,7 @@ See above.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gptur18/t8_lemke.jpg)
+![](https://i.ormos.uk/4e/80/4e802c3398b0695cc85f6a49edc336660f2b181c156dc45f751a41db619d7c71.jpg)
 
 **Name:** Gero Lemke
 
@@ -114,7 +114,7 @@ My first draft in this format was a turbo draft on Friday ... so yeah.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gptur18/t8_brancewicz.jpg)
+![](https://i.ormos.uk/fb/91/fb91e5a026cd88d6979332a3aedcb11bb95dda448eb3dba98007669f40429cd6.jpg)
 
 **Name:** Michał Brancewicz
 
@@ -142,7 +142,7 @@ Black-green, [Bristling Boar](https://web.archive.org/web/20180729000000/https:/
 
 * * *
 
-![](http://media.wizards.com/2018/events/gptur18/t8_gauthier.jpg)
+![](https://i.ormos.uk/11/ea/11ea051ee068bcbc765796a118de57807941c925987cc892ffbd4e5b516696c2.jpg)
 
 **Name:** Guillaume Gauthier
 
@@ -170,7 +170,7 @@ Blue-red splashing black for ... [Nicol Bolas, the Ravager](https://web.archive.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gptur18/t8_mattioli.jpg)
+![](https://i.ormos.uk/b3/7a/b37aa1ed5e9221b87acdd9368837f214e1ace49d7408841a0cd42bd5587325c0.jpg)
 
 **Name:** Alberto Mattioli
 
@@ -198,7 +198,7 @@ The best card was [Star-Crowned Stag](https://web.archive.org/web/20180729000000
 
 * * *
 
-![](http://media.wizards.com/2018/events/gptur18/t8_kundegraber.jpg)
+![](https://i.ormos.uk/bf/e0/bfe050597585bfec634a66ef0df1abcbcb737b93e0638309dc08a1d48c40582b.jpg)
 
 **Name:** Michael Kundegraber
 
@@ -226,7 +226,7 @@ I played Red-Green Beats, the best card was [Vigilant Baloth](https://web.archiv
 
 * * *
 
-![](http://media.wizards.com/2018/events/gptur18/t8_gerardin.jpg)
+![](https://i.ormos.uk/52/8b/528b1161e05e1d6d666c1cbaee00f48ede21c5f8ab84d223cfc5984127180975.jpg)
 
 **Name:** Sebastien Gerardin
 
@@ -254,7 +254,7 @@ Played green-blue, switching to green-white about 50% of the time.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gptur18/t8_choca.jpg)
+![](https://i.ormos.uk/77/4a/774a6561cb7eb86b216b28d3785727f19000f3231e5fefa7ecdc57f45c3ee412.jpg)
 
 **Name:** Joao Choca
 

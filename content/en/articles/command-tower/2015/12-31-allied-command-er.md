@@ -69,7 +69,7 @@ render_recovery:
 ---
 War never changes, but *Magic* does. There's always something new around the corner, like the wonderful wave of awesome incoming with *Oath of the Gatewatch*. As a Commander aficionado, I'm constantly looking for a new way to engage in multiplayer mayhem.
 
-![](http://media.wizards.com/2015/ogw_239nCi30ks3/x0VSRSMy85.png)
+![](https://i.ormos.uk/96/ff/96ff5e16c103e80e65bb11188118cebbc70863d180f2ad80f81dbf84d7153b62.png)
 
 Joraga Auxiliary | Art by [David Gaillet](https://web.archive.org/web/20151231000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22David+Gaillet%22%5D)
 

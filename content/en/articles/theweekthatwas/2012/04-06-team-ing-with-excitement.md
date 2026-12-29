@@ -97,7 +97,7 @@ Obviously, holding a Grand Prix for the first time in Costa Rica is cause for ex
 
 Three-person team Limited is easily my favorite format in the history of **Magic**. Limited is pretty amazing to begin with, but then add in two friends and it just gets better. This has been a rumored event for the past two years, but it was not until the advent of the expanded Grand Prix schedule that Wizards of the Coast was able to take a chance on a format that has not always pulled the same numbers as individual Grand Prix. I spoke with **Magic** Organized Play Program Manager Scott Larabee about how formats are assigned to specific cities.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw189_ins.jpg)![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png)![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
+![](https://i.ormos.uk/c1/02/c1021048e0eafd69adf1b0e461e2800e68d31f26f1d8231f2dd4d2bfe1652acb.jpg)![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png)![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
 
 [Instigator Gang](https://web.archive.org/web/20120406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Instigator+Gang) and [Wildblood Pack](https://web.archive.org/web/20120406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildblood+Pack) | Art by [Greg Staples](https://web.archive.org/web/20120406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Greg+Staples%22%5D)
 
@@ -109,7 +109,7 @@ As the formats were being sorted out for this slate of cities there was an oppor
 
 The team responsible for deciding formats went back and forth between Limited and Constructed for the team event. The preference was for Limited, but Team Rochester Draft—the format that has been historically used for Day Two in these events—was not something Aaron felt comfortable asking players new to the team experience to dive into.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw189_dun.jpg)
+![](https://i.ormos.uk/81/b8/81b8ef880ac5daae0dcbfc9e219670439773ba6f517aff6ca546c60840c64c03.jpg)
 
 [Dungeon Geists](https://web.archive.org/web/20120406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dungeon+Geists) | Art by [Nils Hamm](https://web.archive.org/web/20120406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Nils+Hamm%22%5D)
 
@@ -121,7 +121,7 @@ But on Day Two, things will be different than past Team Limited Grand Prix.
 
 "We're ditching Team Rochester," said Forsythe. "That format is so alien and uncomfortable for most players that I don't see any benefit to highlighting it—and I made the Top 4 of two Pro Tours using that format, so I'm qualified to speak on its pros and cons. Most players I see doing team drafts do 3–on–3 booster drafts, so I really wanted to find a way to make that work."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw189_dis.jpg)
+![](https://i.ormos.uk/49/c3/49c34fa393efb7a897090e9bec91176a0645761a02b67c1455ca0894f69dcf07.jpg)
 
 [Distress](https://web.archive.org/web/20120406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distress) | Art by [Michael C. Hayes](https://web.archive.org/web/20120406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Michael+C.+Hayes%22%5D)
 
@@ -133,7 +133,7 @@ With teammates able to speak to each other while they play their rounds, Forsyth
 
 "**Magic** is generally a pretty isolated experience. No one is allowed to talk to you or help you in a normal tournament—you just have to sit there under everyone's burning gaze and hope you don't screw up. But in team events, you can ask if you aren't sure about something, root for your friends, and have a group experience."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw189_fee.jpg)
+![](https://i.ormos.uk/20/5b/205b967c5029b1c5f086c781b230fe6580ba248fe7a9d618d6e40d1474c82da6.jpg)
 
 [Feed the Pack](https://web.archive.org/web/20120406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feed+the+Pack) | Art by [Steve Prescott](https://web.archive.org/web/20120406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Steve+Prescott%22%5D)
 
@@ -145,7 +145,7 @@ It is not just the opportunity to try out new formats that makes the expanded Gr
 
 "Cities like Lincoln; Charleston; and San Jose, Costa Rica are perfect examples," he explained. "Block Constructed and Team Sealed are examples for format options that are now possible due to the expanded schedule. Going to smaller cities will work. Lincoln and Salt Lake City stand out here. We hope to bring the GP to similar cities. We don't have to stick with just the major cities in a given country."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw189_hon.jpg)
+![](https://i.ormos.uk/59/9b/599bc5d93d5c53f631814fdefb9a8a09e261369cb76a72fe5d77917e17148037.jpg)
 
 [Honor of the Pure](https://web.archive.org/web/20120406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honor+of+the+Pure) | Art by [Greg Staples](https://web.archive.org/web/20120406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Greg+Staples%22%5D)
 

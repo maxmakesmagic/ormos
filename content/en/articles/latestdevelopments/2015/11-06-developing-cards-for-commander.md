@@ -71,7 +71,7 @@ To that end, the mechanic myriad was designed with multiplayer in mind. Looking 
 
 Grasp of Fate is an example of a single card that is well positioned for multiplayer because it scales with the number of players, but also provides a lot of drama. While it is easy to assume that the other players would want to gang up on you to get their permanents out from under the Grasp, that may not always be true. Many times, if one player will be getting a real threat back, the other players may work to keep you alive. It's those kinds of individual card designs that we want to keep putting in *Commander* products, to help drive fun and interesting games.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4rt_nFihNA9aOw.jpg)
+![](https://i.ormos.uk/ad/7e/ad7e28592a5b77bc591cf6c68d82be4df10d224ede4d9cc97ca0cddc6cbdd079.jpg)
 
 Grasp of Fate | Art by [Tomasz Jedruszek](https://web.archive.org/web/20151106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tomasz+Jedruszek%22%5d)
 
@@ -87,7 +87,7 @@ To be sure, these Confluences took a lot of work to get right, on both the desig
 
 What's great about *Magic* R&D is that we like to iterate and build on things that work. Now that we have the ability to make these exact cards, they are something else like Charms or Commands that go into our bag of tricks that we can pull from in future sets—be they Commander or Standard sets. Commander sets let us do some experimentation on mechanics that may not be quite ready for a regular set, but that still have a lot of promise.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_UIGxeIgANn.jpg)
+![](https://i.ormos.uk/04/40/0440401ec877808a4469e92712a75b8de9aff928852875371ee8410016aea42e.jpg)
 
 Wretched Confluence | Art by [Kieran Yanner](https://web.archive.org/web/20151106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kieran+Yanner%22%5d)
 

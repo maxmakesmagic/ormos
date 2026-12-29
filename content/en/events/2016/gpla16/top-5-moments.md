@@ -64,7 +64,7 @@ render_recovery: []
 
 **4\. Legacy Specialists Transition to Modern**
 
-**![](http://media.wizards.com/2016/events/gpla16/a_Joe-Lossett-and-Javier-Dominguez.jpg)**
+**![](https://i.ormos.uk/67/9c/679cff6291af065ba61f8169479e27ce1bbf7167de582c68e494bd6b185d1bdd.jpg)**
 
 Both the names Joe Lossett and Javier Dominguez are almost synonymous with the Legacy format. Dominguez had won Grand Prix Paris in the format, and Lossett has all-but built his entire brand around the Legacy deck Miracles. With both players making the Top 8, they had added another format to their resumes—Modern.
 
@@ -83,7 +83,7 @@ JinLin Li gave hope to Mill players everywhere when he and his [Hedron Crab](htt
 
 **2\. Ethan Brown, the Thirteen-Year-Old Wunderkind**
 
-![](http://media.wizards.com/2016/events/gpla16/SF---Brown.jpg)
+![](https://i.ormos.uk/4e/17/4e177f5e8ee554c8a1fac38969ab1517c57b08dc4b56d7386bdc71616249fff3.jpg)
 
 There were whispers of Ethan Brown throughout the weekend. How people kept getting smashed into the ground by this unassuming kid across the table from him.
 
@@ -98,7 +98,7 @@ Though Brown lost in the finals, he has cemented a legacy of being the youngest 
 
  
 
-**![](http://media.wizards.com/2016/events/gpla16/Finals---Slutsky-2.jpg)**
+**![](https://i.ormos.uk/13/18/1318e1690c1994a04fe646a2ef753806dc3129c18fba7b2c9fb62b6f16663057.jpg)**
 
  
 

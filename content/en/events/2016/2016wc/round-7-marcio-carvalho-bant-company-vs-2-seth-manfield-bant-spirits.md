@@ -64,7 +64,7 @@ As family comes first for Manfield, he prepared little for this event until he g
 
 "Long way from that," Manfield answered with a smile.
 
-![](http://media.wizards.com/2016/events/2016wc/r7_carvalho_manfield.jpg)  
+![](https://i.ormos.uk/df/fa/dffa58265b922116d4c3cdadee62ece88de797a53862c6725807845d18c7f501.jpg)\
 *Márcio Carvalho and Seth Manfield squared off in a match that pitted one flavor of Bant against another.*
 
 Nevertheless, both players sat on top of the standings at the start of the round, and these were two of the best players in the world. Manfield has had a mind-boggling season, having won last year's World Championship, and then racking up multiple Grand Prix wins and as many as 88 pro points. Carvalho has also had a great 2015-2016 season, but his resume dates back to a Top 8 at the 2005 World Championships and a Top 8 at Pro Tour Kuala Lumpur in 2008.
@@ -77,7 +77,7 @@ Manfield had stumbled a bit as he had not been able to spend his mana on turn th
 
 Manfield had a better start in Game 2, with [Selfless Spirit](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selfless+Spirit) on turn two, [Collected Company](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) into double [Spell Queller](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller) on turn four, and [Collected Company](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) into [Selfless Spirit](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selfless+Spirit) and [Reflector Mage](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage) on turn five.
 
-![](http://media.wizards.com/2016/events/2016wc/r7_carvalho.jpg)  
+![](https://i.ormos.uk/48/8a/488a500f425d307b75ce86e021f33cb9e104c985acf5514a233926d64b7c63a4.jpg)\
 *While Carvalho was here as the 2015-16 Draft Master, he was proving he was no slouch in Constructed today as well.*
 
 [Reflector Mage](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage) bounced Carvalho's [Noose Constrictor](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noose+Constrictor), which he had left on defense in the hope of blocking one of Manfield's fliers, but that plan did not work out for him. Manfield swung in with his fliers and firmly took the lead in the damage race.
@@ -94,7 +94,7 @@ For the final game, Carvalho got to be on the play, which both players were more
 
 In part due to being on the play, Carvalho had the better board by the end of his fifth turn: He had [Krallenhorde Howler](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krallenhorde+Howler), [Sylvan Advocate](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate), and [Reflector Mage](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage) on the battlefield, while Manfield was staring at a lone [Selfless Spirit](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selfless+Spirit) and had missed his fourth land drop.
 
-![](http://media.wizards.com/2016/events/2016wc/r7_manfield.jpg)  
+![](https://i.ormos.uk/1c/a6/1ca681ccc67f545774e21b782b5135125fa25e91164aeee7afe7611672772c95.jpg)\
 *The reigning world champion attempts to battle his way out of some mana stumbles.*
 
 In fact, Manfield missed his land drop on turn five as well and simply passed the turn, discarding to hand size. Sure, he left [Spell Queller](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller) mana up, but Carvalho was able to cast [Duskwatch Recruiter](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskwatch+Recruiter) and win the counter-war with [Clash of Wills](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clash+of+Wills), progressing his board while denying Manfield any advancement.

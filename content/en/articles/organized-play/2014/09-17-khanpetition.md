@@ -55,7 +55,7 @@ Morphs, wedges, and more have been on the tips of many tongues in the *Magic* co
 
 The *Khans of Tarkir* Prerelease is your first opportunity to play with cards from *Magic*'s latest block. Show up to your local Prerelease, pick a clan, build your deck, and get to it! 
 
-![](http://media.wizards.com/2014/images/daily/cardart_marduascendancy.jpg)
+![](https://i.ormos.uk/54/26/542607b1439699add3c1d20cc6b44fa5fb8f7c2eb0b4e22350058fa3b5110e17.jpg)
 
 Mardu Ascendancy | Art by [Jason Chan](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Jason+Chan%22]) 
 
@@ -79,7 +79,7 @@ The first two Grand Prix of October take place in Shanghai and Orlando, with bot
 
 Players who also compete in the main event for both events will receive some awesome, event-exclusive playmats. First up is Shanghai's, which just went up on our [Fact Sheet](https://web.archive.org/web/20140917000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-shanghai-2014) for the GP earlier this week. 
 
-![](http://media.wizards.com/2014/images/daily/op20140917_shanghaiplaymat2.jpg)
+![](https://i.ormos.uk/22/5a/225aafc8732913478b73fbdb038cd3d5089c7c133e6fbcb3a73451f5d2877cda.jpg)
 
 *Get this playmat by registering for the Grand Prix Shanghai main event (while supplies last).* 
 
@@ -89,7 +89,7 @@ Dat Panda.
 
 [Orlando](https://web.archive.org/web/20140917000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-orlando-2014) is also sporting a fun and very thematic playmat, featuring the park map for fictional wonderland Dominaria Resort, the most magical place on earth! 
 
-![](http://media.wizards.com/2014/images/daily/op20140917_orlandoplaymat3.jpg)
+![](https://i.ormos.uk/e5/cd/e5cd2b50346b512fe6d5fa2a4ee2c1509115af3a6905cb34ddf12bfa402b2ad9.png)
 
 *All registrants for Grand Prix Orlando will receive this event-exclusive playmat.* 
 
@@ -111,7 +111,7 @@ If you'd like to check out *Khans of Tarkir* in action a week ahead of time, you
 
 The final round of 2014 World *Magic* Cup Qualifiers also took place, and a few key figures made it into the final slot of their countries' teams for the World *Magic* Cup, taking place this December. 
 
-![](http://media.wizards.com/2014/images/daily/op20140917_oliver.jpg)
+![](https://i.ormos.uk/81/ac/81ac0551778b5fb44183b0ba22bc4d2ea1cdf1a18f06dd0db641d2ae350f86c8.jpg)
 
  *Neal Oliver* 
 
@@ -119,7 +119,7 @@ The final round of 2014 World *Magic* Cup Qualifiers also took place, and a few 
 
 In the United States, the final slot was locked up by Neal Oliver, winner of *Magic*'s largest Grand Prix ([Las Vegas 2013](/en/events/2013/gpveg13/oliver-is-the-modern-master-in-las-vegas)). Oliver made a major effort to qualify this year, even finishing in the Top 8 in the first WMCQ four weeks ago. However, this time, he managed to go the distance, allowing him to join teammates Isaac Sears, Andrew Baeckstrom, and 2nd-ranked player Owen Turtenwald in Nice, France, later this year. 
 
-![](http://media.wizards.com/2014/images/daily/op20140917_hayne.jpg)
+![](https://i.ormos.uk/f0/2c/f02c560c3c4308599428ba68b6c619de1a13b6f6bcb6513f1e7ae78af1feda5b.jpg)
 
  *Alexander Hayne* 
 
@@ -127,7 +127,7 @@ In the United States, the final slot was locked up by Neal Oliver, winner of *Ma
 
 Canada's team is also growing in talent, as 18th-ranked player Alexander Hayne [earned Canada's final World *Magic* Cup team slot last weekend](http://manadeprived.com/alexander-hayne-wins-last-wmcq/) as well. He will join 8th-ranked player Shaun McLaren, David Goldfarb, and Daniel Fournier in representing Canada this December. 
 
-![](http://media.wizards.com/2014/images/daily/op20140917_matej.jpg)
+![](https://i.ormos.uk/7e/32/7e3282f186e8430ea1ab46957344ffd932d2fda226d0d71ed05a8ba4a72fb7ca.jpg)
 
  *Matej Zatlkaj* 
 

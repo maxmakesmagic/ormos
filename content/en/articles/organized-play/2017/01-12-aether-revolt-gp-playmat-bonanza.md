@@ -68,9 +68,9 @@ With the full set for *Aether Revolt* now unveiled, it's time to compile all the
 
 There are two Grand Prix remaining in January—[Prague](/en/events/2016/gppra17/fact-sheet-grand-prix-prague-2017) and [San Jose](/en/events/2016/gpsj17/fact-sheet-grand-prix-san-jose-2017)—each showcasing one art for their playmats. Those playmats feature the art from [Mechanized Production](https://web.archive.org/web/20170112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mechanized+Production).
 
-![](http://media.wizards.com/2017/images/daily/OP20170112_Prague.png)
+![](https://i.ormos.uk/b9/57/b95727a95fa347659d1c636758ea8f20f00f8d453fa46fd759ddf363a4663fc2.png)
 
-![](http://media.wizards.com/2017/images/daily/OP20170112_San-Jose.png)
+![](https://i.ormos.uk/d1/62/d162fab4e27a02f013218925ba5f8d4060f8a836e02416011521c888d239c83c.png)
 
 The initial tickets into the main event of Grand Prix Prague sold out, but the tournament organizer recently announced that 300 seats opened up thanks to space within their venue becoming free, so check out the [GP website for more info](https://tournamentcenter.eu/en/magic-gathering/tournaments/grand-prix-prague-prague-0) on signing up! Players who compete in the main event will receive the above playmat.
 
@@ -82,19 +82,19 @@ The month of February features three weekends of Grand Prix following the result
 
 The playmat for this event is available to players through different main event registration packages. For more information, visit the [GP Pittsburgh website](http://www.mtggp.com/). That said, if you're a fan of legendary skyship Pirates, then the playmat art of [Kari Zev's Expertise](https://web.archive.org/web/20170112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kari+Zev%27s+Expertise) is likely to pique your interest for this one!
 
-![](http://media.wizards.com/2017/images/daily/OP20170112_Pittsburgh.png)
+![](https://i.ormos.uk/b1/04/b10458ed2f8dbbd82f6e2b458f4e0979edabc78b735bfb7d360d3f28f902814b.png)
 
 One week after that is a double-Grand Prix Modern weekend, featuring main events in [Brisbane](/en/events/2016/gpbri17/fact-sheet-grand-prix-brisbane) and [Vancouver](/en/events/2016/gpvan17/fact-sheet-grand-prix-vancouver-2017-fact-sheet). All players who register for these main events will receive an event-exclusive playmat showcasing the beautiful art for [Pithing Needle](https://web.archive.org/web/20170112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle) from the *Kaladesh Inventions*.
 
-![](http://media.wizards.com/2017/images/daily/OP20170112_Brisbane.png)
+![](https://i.ormos.uk/26/b4/26b4a0ce21dc1fca45c61a3ade3c4ab3e8a6edd175e9e833c76a99b9a89db1d6.png)
 
-![](http://media.wizards.com/2017/images/daily/OP20170112_Vancouver.png)
+![](https://i.ormos.uk/01/43/014317b098e6df760294fd224a24019ab6e8612e695728071b5779ffca623b00.png)
 
 For more info on GP Brisbane registration, [check out their website](https://brisbane.cleventsgp.com/). Likewise, [head over here](http://gamekeeper.ca/gpvancouver/) for GP Vancouver registration info.
 
 Finally, the month of February concludes with a Standard main event at [Grand Prix Utrecht](/en/events/2017/gputr17/fact-sheet-grand-prix-utrecht-2017-fact-sheet). The playmat for this event is available for all players who sign up to participate in the main event, and features the powerful artwork of [Chandra's Revolution](https://web.archive.org/web/20170112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Revolution) and [Pia's Revolution](https://web.archive.org/web/20170112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pia%27s+Revolution) together in one complete piece. Check it out!
 
-![](http://media.wizards.com/2017/images/daily/OP20170112_Utrecht.png)
+![](https://i.ormos.uk/5c/6d/5c6dde77b1b2fa592016388857f218128df54fed21b28501760cda3cefd6d42d.png)
 
 For more info on signing up for GP Utrecht, [visit their website](http://gputrecht.homesteadcloud.com/).
 
@@ -102,18 +102,18 @@ For more info on signing up for GP Utrecht, [visit their website](http://gputrec
 
 The *Aether Revolt* playmats continue into March, starting off with Standard main events at [Grand Prix Barcelona](https://tournamentcenter.eu/en/magic-gathering/tournaments/grand-prix-barcelona-barcelona-0) and [Grand Prix New Jersey](http://www.gpnj2017.com/). The playmat for these two events features the artwork from [Glint-Sleeve Siphoner](https://web.archive.org/web/20170112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint-Sleeve+Siphoner).
 
-![](http://media.wizards.com/2017/images/daily/OP20170112_Barcelona.png)
+![](https://i.ormos.uk/8d/1a/8d1aa50555078577b8b39bc920d0fd6f7033de00dd41e55b28099e21b7ac1e18.png)
 
-![](http://media.wizards.com/2017/images/daily/OP20170112_New-Jersey.png)
+![](https://i.ormos.uk/16/03/160345cad144495b28e09346fd2ef357fc4a496e0dcff2724d9e4c6045c2edda.png)
 
 Next up for the month is Standard action in both Asia as well as Latin America, with [Grand Prix Shizuoka](/en/events/2017/gpshi17/fact-sheet-grand-prix-shizuoka-2017-fact-sheet) and [Grand Prix Porto Alegre](/en/events/2017/gppoa17/fact-sheet-grand-prix-porto-alegre-2017). The playmat for these events features the art from [Tezzeret's Touch](https://web.archive.org/web/20170112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tezzeret%27s+Touch).
 
-![](http://media.wizards.com/2017/images/daily/OP20170112_Shizuoka.png)
+![](https://i.ormos.uk/e8/ed/e8ed16af02a6db37c2dbfc70238f56243b7cc56c30fe29d0577fcb6d72e37fd7.png)
 
-![](http://media.wizards.com/2017/images/daily/OP20170112_Porto-Alegre.png)
+![](https://i.ormos.uk/f2/e0/f2e017485d7eabac4484211847ac72812956ce9c3bb7a201250a3334c48138ac.png)
 
 And finally, March winds down with a Limited Grand Prix in Orlando, Florida. The event-exclusive playmat for this Grand Prix features the art from [Scrapper Champion](https://web.archive.org/web/20170112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapper+Champion).
 
-![](http://media.wizards.com/2017/images/daily/OP20170112_Orlando.png)
+![](https://i.ormos.uk/f1/a9/f1a9598f1b21341b7a59db04aa011043b1f2d4d8cfa6625283bb9262a1fd27c2.png)
 
 Find a Grand Prix next you this quarter and get in on some Constructed or Limited action with *Aether Revolt*, and get your first taste of the new set by attending a [Prerelease](https://web.archive.org/web/20170112000000/http://magic.wizards.com/en/content/prerelease-events-types-events) near you this weekend!

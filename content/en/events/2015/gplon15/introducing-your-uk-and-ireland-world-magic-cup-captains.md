@@ -54,7 +54,7 @@ render_recovery: []
 ---
 With the conclusion of the 2014–2015 Professional Points season at Pro Tour *Magic Origins* earlier this month, the captains for the World Magic Cup had been decided. The United Kingdom, through a quirk of geography (it's complicated—I still get UK and Great Britain mixed up and I live here!), gets to send four separate teams, and I thought I'd track down the various team captains and give them an introduction.
 
-![](http://media.wizards.com/2015/events/gplon15/gplon15_captain_anteri.jpg)  
+![](https://i.ormos.uk/f2/7f/f27f0ce1745a839574fdf8ce638b4fcd471d5a12d40610f5a73fabedd0112eb6.jpg)\
 *Fabrizio Anteri*
 
 **Fabrizio Anteri – England**
@@ -75,7 +75,7 @@ I asked him about the standard of play in England as a whole. "I have no clue wh
 
 With a bit of luck Fabrizio, and players like him, will knock England into shape and drag us up to some sort of level on the international stage.
 
-![](http://media.wizards.com/2015/events/gplon15/gplon15_captain_murray.jpg)  
+![](https://i.ormos.uk/d9/6a/d96adcf30414ca20e41a0f1b3b5664145e3cbb8aad516a54e4d33c1a2c83119f.jpg)\
 *Stephen Murray*
 
 **Stephen Murray – Scotland**
@@ -96,7 +96,7 @@ I asked him his thoughts on the upcoming World Magic Cup and his preparation.
 
 We also joked a little about what sometimes happen with smaller countries having one recognizable player and three unknowns. Jokingly referred to as the [Cloudgoat Ranger](https://web.archive.org/web/20150815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudgoat+Ranger) team (A 3/3 that brings along three 1/1s) and how that never really works out.
 
-![](http://media.wizards.com/2015/events/gplon15/gplon15_captain_griffiths.jpg)  
+![](https://i.ormos.uk/dc/eb/dcebf6391861a7a6ab4f4dcda179d75ce1f8d6ebf3e118ac90cd0f97b7b0fc18.jpg)\
 *Pip Griffiths*
 
 **Pip Griffiths – Wales**
@@ -119,7 +119,7 @@ He mentioned one of the changes for next year he did like was that the WMCQs wer
 
 He ruefully mentioned his run as the Welsh captain might be in danger of coming to an end as another Welsh player had recently qualified at the last Regional Pro Tour Qualifier. Who knows, though? A good finish here at Grand Prix London …
 
-![](http://media.wizards.com/2015/events/gplon15/gplon15_captain_madden.jpg)  
+![](https://i.ormos.uk/4c/cc/4cccbbf7030a4897663b821f5fec6422943cfa03e3a745587da908f86d050d91.jpg)\
 *Stephen Madden*
 
 **Stephen Madden – Northern Ireland**

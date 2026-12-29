@@ -60,7 +60,7 @@ Let's start with the big one: Player of the Year. It's arguably *Magic*'s second
 
 Now, the Player of the Year race as well as all the others being contested this weekend will be settled by how many Pro Points players earn at this event. It can be a little daunting at first glance to understand what's going on, but stats maven Rich Hagon has your back. Since everyone gets a minimum of three points just for showing up this weekend, the important numbers are a player's tenth, eleventh and twelfth wins. A tenth win gets a player six points, three more than the minimum. The eleventh is worth ten, for a total gain of seven. The twelfth is fifteen. And of course, with thirteen wins you're all but guaranteed a spot in the Top 8 and the big points payouts. So as you follow along this weekend, remember that the jumps come with the tenth, eleventh and twelfth wins.
 
-![](http://media.wizards.com/2015/events/ptori/whatsatstake.jpg)  
+![](https://i.ormos.uk/f3/7d/f37db727ab82dd35201ef746139316b940b88ff8f9d3ad318453a883146afd0d.jpg)\
  *Whether it's a World Championship seat, World *Magic* Cup captaincy, or a Pro Tour Players Club level, every match matters in the last Pro Tour of the 2014-15 Premier Play season.* 
 
 Back to the Player of the Year race, Froehlich's closest competitors are second-ranked Samuel Black and third-ranked Lee Shi Tian, both three points behind him. What this means is that no-one can overtake him without notching at least ten wins. There are a total of 51 players who could become Player of the Year, but 33 of those would need to at least make the Top 8 to even be in the conversation. And let's not forget that if Froehlich makes another deep run like he did at Pro Tour *Dragons of Tarkir*, it gets even harder. 

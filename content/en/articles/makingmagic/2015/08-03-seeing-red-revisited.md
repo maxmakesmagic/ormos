@@ -100,7 +100,7 @@ Red wants freedom.
 
 Everyone seems preoccupied with the meaning of life. Red's not, because red already knows the answer. You see, your heart tells you what it needs in order to be fulfilled. All you have to do is listen to it and act accordingly. It's not a mystery. You are literally bombarded with constant feelings that guide you down the correct path. The problem is all the other colors ignore the message.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_FieryImpulse.jpg)
+![](https://i.ormos.uk/cf/a9/cfa997aac68509c2f3ba877cf3e670c1a7a000e8583f31408517b207f9d8985c.jpg)
 
 [Fiery Impulse](https://web.archive.org/web/20150803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Impulse) | Art by [Daarken](https://web.archive.org/web/20150803000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daarken%22%5d)
 
@@ -116,7 +116,7 @@ To outsiders, red might seem a bit chaotic; but that's only because others can't
 
 Red is a color of action. If you want something, you have to constantly be taking steps towards your goal. You can't cross the finish line if you're not in the race. Red achieves its goals because it prioritizes making things happen and it takes the steps to ensure that they will.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Mage-Ring-Bully.jpg)
+![](https://i.ormos.uk/24/f6/24f66484b00529d3412f64c4f33cf20004a69419c7e2247bcdd16ace6fc1efd3.jpg)
 
 [Mage-Ring Bully](https://web.archive.org/web/20150803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mage-Ring+Bully) | Art by [Karl Kopinski](https://web.archive.org/web/20150803000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karl+Kopinski%22%5d)
 
@@ -132,7 +132,7 @@ Red can be very tricky. It has an impish nature that it can tap into, which allo
 
 Red is relentless. As long as red cares about something, it will keep trying until it gets what it needs.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Ravaging-Blaze.jpg)
+![](https://i.ormos.uk/8e/62/8e62b1437d09fbf5f88ec3be8423ab950d68f55434547afecfbd5881aaa0b8ce.jpg)
 
 [Ravaging Blaze](https://web.archive.org/web/20150803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravaging+Blaze) | Art by [Aleksi Briclot](https://web.archive.org/web/20150803000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Aleksi+Briclot%22%5d)
 
@@ -148,7 +148,7 @@ Here are some things essential to red:
 
 **Impulse**—Red doesn't have time for thinking. Thinking takes way too long. Red's competitive advantage is its speed and the ability to make big decisions instantaneously. The way red can accomplish this is by relying on its impulses to make the right call. Your gut is just so much faster than your brain.
 
-![](http://media.wizards.com/2015/images/daily/cardart_M15_Act-On-Impulse.jpg)
+![](https://i.ormos.uk/df/e0/dfe07ec5ef78a4d8ab39ec229fefffc718c7137fcf43dd8246321a4ca4b628f4.jpg)
 
 [Act on Impulse](https://web.archive.org/web/20150803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Act+on+Impulse) | Art by [Brad Rigney](https://web.archive.org/web/20150803000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Brad+Rigney%22%5d)
 
@@ -174,7 +174,7 @@ Here are some things essential to red:
 
 **Fighting (Brawling)**—Red does not back down from a fight, but note that these fights are much more unstructured brawling than any formalized combat.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_GoblinPiledriver.jpg)
+![](https://i.ormos.uk/23/94/23940927ac53700d04cf75b81f7fca345809989ad73aa207265626c3956e271d.jpg)
 
 [Goblin Piledriver](https://web.archive.org/web/20150803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piledriver) | Art by [Matt Cavotta](https://web.archive.org/web/20150803000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Matt+Cavotta%22%5d)
 
@@ -188,7 +188,7 @@ Here are some things essential to red:
 
 Red doesn't like being frustrated or bored. The first happens when someone tries to inform red that it cannot do what it wants to do. Red's default reaction is to just do it anyway, but if something tries to stop red, red will figure out how to remove the obstacle in its way. Red likes to see itself as an unstoppable force that will just keep taking action until it get what it wants.
 
-![](http://media.wizards.com/2015/images/daily/cardart_FRF_Alesha-Who-Smiles-At-Death.jpg)
+![](https://i.ormos.uk/42/97/42979a2662a3dfbfb56c233d85358482c138a4529e37b1b6f1c1ae32b02acaef.jpg)
 
 [Alesha, Who Smiles at Death](https://web.archive.org/web/20150803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alesha%2C+Who+Smiles+at+Death) | Art by [Anastasia Ovchinnikova](https://web.archive.org/web/20150803000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Anastasia+Ovchinnikova%22%5d)
 
@@ -214,7 +214,7 @@ Red sees blue as a danger, because blue lives to undercut the value of feelings.
 
 Red's greatest strength is its ability to know what it wants. Red has purpose and clarity. In addition, red is committed to taking action to get the things it wants. Others might pine for things; red actively takes the steps to acquire them. This drive grants red a passion and speed that can often overwhelm its adversaries. Red's enthusiasm creates an energy that allows it to do amazing things.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DTK_Sarkhans-Rage.jpg)
+![](https://i.ormos.uk/31/b9/31b9233066e46e3fb636f333db4884f2684b3635fb00b3760e6ea772d5f2d252.jpg)
 
 [Sarkhan's Rage](https://web.archive.org/web/20150803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan%27s+Rage) | Art by [Chris Rahn](https://web.archive.org/web/20150803000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 

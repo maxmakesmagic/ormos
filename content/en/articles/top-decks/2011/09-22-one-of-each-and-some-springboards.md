@@ -276,7 +276,7 @@ Divine Reckoning + [Smallpox](https://web.archive.org/web/20110922000000/https:/
 
 The cards might be a little expensive for a deck with four copies of [Smallpox](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smallpox), but that is probably fix-able. One option would be to go a more "Solar *Flare*" route, play the fourth Unburial Rites, and replace [Smallpox](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smallpox) with some faster threats or plays ([Hero of Bladehold](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Bladehold), more [Wurmcoil Engine](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine)s, or maybe even [Dismember](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember)).
 
-![](http://media.wizards.com/images/magic/daily/td/td161_divine.jpg)  
+![](https://i.ormos.uk/05/da/05da316dd297d2971eb7227a19ffdf8dd37f883092135912dd5a39ff1b6b46d5.jpg)
 
 Think Twice
 
@@ -414,7 +414,7 @@ Even Snapcaster Mage has flash!
 
 Because we don't have [Teferi, Mage of Zhalfir](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Mage+of+Zhalfir) to give everything and everyone flash, we need another way to not tap out on the opponent's turn... I chose to go with Nephalia Drownyard as a card to try. You can Drownyard yourself (filling your graveyard with cards like Forbidden Alchemy or [Think Twice](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice), potentially), or you can kill your opponent with it over twenty or so grinding turns.
 
-![](http://media.wizards.com/images/magic/daily/td/td161_thinktwice.jpg)  
+![](https://i.ormos.uk/d7/1d/d71db7e6d8503d228b2d9b7ee642d593dc8e71f37759bac3af65e4bbeb3baeab.jpg)
 
 Liliana of the Veil
 
@@ -577,7 +577,7 @@ While we don't have [Sakura-Tribe Elder](https://web.archive.org/web/20110922000
 
 Bringing it back to the anti-beatdown, the presence of white allows us to go to [Timely Reinforcements](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timely+Reinforcements) sideboarded, rounding out awesome white, blue, and black threes, all, in this deck. I shied away from main-deck [Timely Reinforcements](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timely+Reinforcements) because I wanted to focus on the big guys / flashback theme. One thing that is great about [Primeval Titan](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) is that it doesn't take very long to get enough mana to run both sides of a Forbidden Alchemy!
 
-![](http://media.wizards.com/images/magic/daily/td/td161_liliana.jpg)  
+![](https://i.ormos.uk/0c/da/0cda2729ffd85c933cc5e62da191e2a5cda3e82c0b88847da001755af456eec3.jpg)
 
 Past in Flames
 
@@ -706,7 +706,7 @@ There are lots of ways you can go with this... You can actually play up the blac
 
 Now the point here was to make a deck around Past in Flames, but it is possible that pushing to an all instants / all sorceries / some [Frost Titan](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Titan)s model isn't the best way to go for a control deck. Maybe we actually want, say, a [Jace, Memory Adept](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Memory+Adept) (or four). Unknown at this stage... but again, that's the fun of brewing.
 
-![](http://media.wizards.com/images/magic/daily/td/td161_flames.jpg)  
+![](https://i.ormos.uk/e1/40/e140bdc3831a71120792b7d68217320501facf04d98691560c6cbe0516ea03a3.jpg)
 
 Mulch Garruk Relentless
 
@@ -811,7 +811,7 @@ While there are lots of analogues between new and super successful old, there is
 
 Man! I was all set to know about a cool [Mulch](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulch) deck, too! Oh well.
 
-![](http://media.wizards.com/images/magic/daily/td/td161_mulch.jpg)  
+![](https://i.ormos.uk/ee/37/ee37f2c00f7ac4813a730d62a76a9fe84d2f214ce21018d33f2264c2de97b939.jpg)
 
 Instead of beleaguering brontosaurus-brain even more, I decided to draw on a different parallel with a different interesting green card: Garruk Relentless.
 
@@ -963,7 +963,7 @@ Since we are no longer beholden to main-deck [Blightning](https://web.archive.or
 
 We have an eight-pack of two mana accelerators (again), with [Birds of Paradise](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) playing one end of the [Green Sun's Zenith](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Green+Sun%27s+Zenith) spectrum. The Zenith can "split card" into [Primeval Titan](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) on the top end. Black in the board can be used in a problem solving capacity—big discard or disruption, or removal for large creatures most likely.
 
-![](http://media.wizards.com/images/magic/daily/td/td161_garruk.jpg)  
+![](https://i.ormos.uk/55/80/5580e7098dd706a885ded8f46503a1bb7c4915df651fca8f0f079ff66c2823ec.jpg)
 
 Firestarter
 

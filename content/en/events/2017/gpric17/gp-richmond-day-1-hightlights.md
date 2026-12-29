@@ -72,18 +72,18 @@ It’s been a crazy day in Richmond. The inaugural outing of *Amonkhet* has been
 
 These Pros were all over the feature-match area and the floor—just like a magical infestation.
 
-![](http://media.wizards.com/2017/events/gpric17/Group-1.jpg)
+![](https://i.ormos.uk/23/f6/23f6408cb2282aacd74a6c21d5b1b26582c54cbc5163c089f679cf60b905663a.jpg)
 
-![](http://media.wizards.com/2017/events/gpric17/GRoup-2.jpg)  
+![](https://i.ormos.uk/b7/1a/b71a90b2cf35a5a8f465389ecca6b0a8c8c0ecbbc46875e9bc38e025246812f6.jpg)\
 *The Pros in the wild.*
 
-![](http://media.wizards.com/2017/events/gpric17/Massdrop-caught-me.jpg)  
+![](https://i.ormos.uk/fe/bb/febb435b997cb7b91293b4e7d4c90b5e602231962e182e82296c42175b6e72b7.jpg)\
 *Shoot! Massdrop members Neal Oliver and Ben Weitz caught me!*
 
-![](http://media.wizards.com/2017/events/gpric17/BBD-crowd.jpg)  
+![](https://i.ormos.uk/43/3f/433f07f7fa7493d76c3ec9ba80d723c455ab60f3709cb1589f281a390d58cd39.jpg)\
 *One particular World Champion, Brian Braun-Duin, became caught by a whole bunch more spectators*.
 
-![](http://media.wizards.com/2017/events/gpric17/Shaheen-with-Wurms2.jpg)  
+![](https://i.ormos.uk/05/01/05013b226e4ed7b06ddb217df0cf95773ade3919f877c62fde32816d55090d35.jpg)\
 *And just Shaheen Soorani hanging with some wurms*.
 
 But there was plenty more going on in Richmond than just Pro-spotting. This was the coming-out party for *Amonkhet*, and there was tons of Sealed to be played. What did the first day show us?
@@ -100,7 +100,7 @@ Braun-Duin said, “It’s good for *Magic*; just worse for teams."
 
 Larsson added, “The whole super-team thing doesn’t pay off as much anymore."
 
-![](http://media.wizards.com/2017/events/gpric17/Mike-Sigrist,-Steve-Rubin,-Joel-Larsson.jpg)  
+![](https://i.ormos.uk/34/5e/345e237060bbc1928d58c5ff5dc3e8c520b1ac09fc0952e2f97dd176a89101f2.jpg)\
 *(25) Mike Sigrist, (7) Steve Rubin, and Pro Tour winner Joel Larsson*
 
 For many non-Pros, this is likely welcome news. Players without a team going into the Pro Tour well know they are at a distinct disadvantage, and this allows them a leg-up, or at least an equal footing, to the Pros.
@@ -123,9 +123,9 @@ When I caught up with some Pros to ask how greedy is too greedy in this Sealed f
 
 In the feature match area on the Twitch stream we saw Eduardo Sagjalik going all in with a five-color monstrosity, thanks to a tip from mtgMintCard teammate Zen Takahashi. But Sajgalik was far from alone. And in Stark’s opinion, more should have gone for it. “Shuhei \[Nakamura\] is playing two colors, but with his pool, I would have definitely gone Five-Color Green. Definitely."
 
-![](http://media.wizards.com/2017/events/gpric17/The-Pile-1.jpg)
+![](https://i.ormos.uk/8f/26/8f266971ee21e89510e0137e244d7ff49234e2a43acb1a7154ab1b5c057ef656.jpg)
 
-![](http://media.wizards.com/2017/events/gpric17/The-Pile-2.jpg)
+![](https://i.ormos.uk/7c/70/7c70b7475967918dc57354ce726f6a5fdfc7c26a157b2822f5a52d7c4f1156e0.jpg)
 
 Steve Rubin chimed in, “I’ve seen *so* many decks I’m jealous of. They look great."
 
@@ -167,25 +167,25 @@ But, as usual, Limited opinion-haver Ben Stark summed up his counterargument fan
 
 Though in comparison to Draft, Stark said, “Sealed is harder because you have a lot of options. But the gameplay is worse—there are a lot of bombs out there." He continued, “Draft is the opposite." Stark said that the draft portion is simpler. “But the gameplay is so great. Most people think that I love the building portion \[so I’d like Sealed more\], but the draft building portion is like 30 minutes, and the gameplay is three hours."
 
-![](http://media.wizards.com/2017/events/gpric17/Ben-Stark3.jpg)
+![](https://i.ormos.uk/7b/54/7b542df3dae765f05da75bd29ff8b8a40f145c8bc6c357f353c090f61c688167.jpg)
 
 ***Interlude for some Cosplay!***
 
 In the midst of all this Sealed action, I caught up with Vanessa Martin, a relative newcomer to the *Magic* cosplay community. But boy did she come correct. Check out this amazing version of [Hazoret the Fervent](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazoret+the+Fervent):
 
-![](http://media.wizards.com/2017/events/gpric17/Mask2.jpg)
+![](https://i.ormos.uk/e5/ff/e5ffa70acf47c95bc3a64c1aea2b27e0c6ea8c47dfdd59054cd46763636c8245.jpg)
 
-![](http://media.wizards.com/2017/events/gpric17/Mask-2.jpg)
+![](https://i.ormos.uk/e6/56/e656cd54bd832468941ec1b90262d64a78e18ade75e0f6b296e6916794c74a0f.jpg)
 
 Let’s get a nice detail of that mask.
 
-![](http://media.wizards.com/2017/events/gpric17/Mask-detail.jpg)
+![](https://i.ormos.uk/ad/13/ad13a7861d799f10419c27599d24157903f8bb12c3013a365373d7c71f502d3c.jpg)
 
 You can catch Vanessa all day tomorrow on site, or [@VanessaLeighCos](https://twitter.com/VanessaLeighCos) on twitter.
 
 ***The Weekend That Almost Wasn’t***
 
-![](http://media.wizards.com/2017/events/gpric17/Ben-Seck.jpg)
+![](https://i.ormos.uk/9d/20/9d20f2916a5e0222600ffc1129c93633c63b619bf7bf3a60e9a15f5205257323.jpg)
 
 Another fun interlude was almost a premature coda. Ben Seck had a particularly harrowing story of taking a very, very expensive Uber trip from Newark, New Jersey down to Richmond, Virginia at 2 am and barely made it here.
 
@@ -205,26 +205,26 @@ This 9-0 felt great to him, because as a store owner, he only gets to play in th
 
 Maybe it will come off tomorrow.
 
-![](http://media.wizards.com/2017/events/gpric17/Robert-Coffman.jpg)  
+![](https://i.ormos.uk/ea/01/ea01330311699709fd8f58cfcaad0b6bbeca9b05aa6acee63c78e64367dc15b2.jpg)\
 *Robert Coffman with the reminder bracelet*
 
 Next up is a name we know from his Top 4 finish at Pro Tour *Aether Revolt*, 18th-ranked Eduardo Sajgalik. He was the terror of the Feature Match area all day with his five-color special.
 
-![](http://media.wizards.com/2017/events/gpric17/Eduardo-Sajgalik.jpg)  
+![](https://i.ormos.uk/06/30/0630da895f2fd0a9b31dffc8713d949e7198847cdbcf6928c9e1964991e84bb6.jpg)\
 *Eduardo Sajgalik*
 
 “That was the first time I was five color," he said. His pool also provided a White aggressive deck, but when he saw two [Gift of Paradise](https://web.archive.org/web/20170506000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gift+of+Paradise) in his pool, he remembered what his teammate Zen Takahashi wrote on their mtgMintCard forums: If you’re the “Gifts deck," you should try to go all out—just go for it.
 
 So Sajgalik went the full five colors, and it paid off in spades.
 
-![](http://media.wizards.com/2017/events/gpric17/Sajgalik-and-BBD-look-at-the-five-colors.jpg)  
+![](https://i.ormos.uk/04/07/0407120a859b37d3a1bf75f944d645ae9958325932b81d2b4eb2d1050affa188.jpg)\
 *Sajgalik and Braun-Duin discuss Sajgalik’s five-color behemoth*
 
 Sajgalik was excited, but didn’t get sentimental, as he was setting his sights higher. Even though his first time at Platinum Pro Player Level is within grasp, “I’m going for Worlds," he said.
 
 The other big name was even bigger—I mean, the reigning World Champion is a pretty big deal, right? Brian Braun-Duin did the BBD special, and prepared completely for this weekend. “I’ve done about 70 or so drafts," he said. But oddly enough, he had only done one or two Sealed. So how did he get here? With a little help from Shaheen Soorani.
 
-![](http://media.wizards.com/2017/events/gpric17/bbd2.jpg)
+![](https://i.ormos.uk/27/b8/27b87ab5d76ea19e74ac559eafd3812d8e8670980905d0ebdc54fc91cd97613f.jpg)
 
 “Shaheen told me attacking is bad, so I went with him." He explained a little further." I showed him three potential builds from the same pool, and the one he said was the best, I thought was clearly the worst." It had a bunch of cyclers, and didn’t “do anything." But when he tried a few games with his own build and failed miserably, then tried Soorani’s build and went undefeated, he changed his tune—Attacking is bad!
 
@@ -232,7 +232,7 @@ Devin Koepke is one of several standout players as a part of Team Cardhoarder. H
 
 Picking up Magic around *Alara Reborn*, he recalls a time when “Bloodbraid Elf was great—the whole Jund deck in fact." Travelling with teammates, and nightly meetings to discuss and test formats, led Koepke to be well-prepared for the weekend. “I did about 30 drafts on \[*Magic Online*\]," Koepoke said, “as well as practice Sealed. Bought boxes and everything."
 
-![](http://media.wizards.com/2017/events/gpric17/bDevin-Koepke.jpg)
+![](https://i.ormos.uk/1a/39/1a39a481a5a11e4eebf97c8428080a245155f903c7c8cf96bd64451db1754831.jpg)
 
 Picking at opponents all day with Bonepicker was one of his successes. “The tempo of playing removal to kill their creature and play a 3/2 with deathtouch," led to extra damage all day long, good enough to notch a 9-0 finish for Day 1.
 
@@ -242,11 +242,11 @@ He, too, benefitted from the earlier release of *Amonkhet* on Magic Online, play
 
 His opponents might argue that Aven Wind-Guide, and plenty of ways to make tokens, was bomb enough to clinch the 9-0.
 
-![](http://media.wizards.com/2017/events/gpric17/bDylan-Gellis.jpg)
+![](https://i.ormos.uk/69/ae/69ae761c949da0237487323ea7a7f41dc1dd0e8cbda0ea59618bc9a3c6d7a5b4.jpg)
 
 Another player at the top at the end of Day 1 was Mike Baraniecki, a long-time competitor that picked the game up when Urza’s Saga was in Standard. Driving in from Philadelphia, Pennsylvania with his close group of friends, Baraniecki earned his second lifetime 9-0 after Day 1 at a Grand Prix.
 
-![](http://media.wizards.com/2017/events/gpric17/Mike-Baraniecki.jpg)  
+![](https://i.ormos.uk/1f/e8/1fe8272c174535d827f6d674a0f65f8449320357d13c192c533329c6888a1eee.jpg)\
 *Mike Baraniecki*
 
 "*Theros* was the recent set when I did it last, playing at Grand Prix Philadelphia \[2014\]," he said. A factor for him to repeat was the earlier release of Amonkhet to Magic Online. “I played twelve Sealed Leagues in nine days," Baraniecki said. “Tomorrow will actually be my first *Amonkhet* draft!"
@@ -259,11 +259,11 @@ Though he’s since moved from Dallas, Texas to Washington, DC (“The people th
 
 But Kyle’s here at 9-0, and his father’s right by his side.
 
-![](http://media.wizards.com/2017/events/gpric17/Kyle-Thiele-and-his-Father-Robert-Thiele.jpg)  
+![](https://i.ormos.uk/11/1c/111c3e021eb72c0765954fa0863e1899c5081fa0574302f40eb4e7e452ad767b.jpg)\
 *Kyle Thiele and his father, Robert Thiele*
 
 That was just a taste of all the action on the first day of Grand Prix Richmond. And we’ll do it all again tomorrow!
 
 Congratulations to the 9-0 finishers (and Justin!).
 
-![](http://media.wizards.com/2017/events/gpric17/GP-Richmond-D1-9-0s.jpg)
+![](https://i.ormos.uk/b3/44/b344955a202540fab52e0de265a410f44dc94408eff492a790ca35b8147bded8.jpg)

@@ -92,7 +92,7 @@ render_recovery:
 ---
 Hello and welcome back to the Lab. This week marks the last bit of spoilers in regards to *Avacyn Restored*. At this point, [the entire set is available to scan](https://web.archive.org/web/20120426000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/avacynrestored/cig), and this weekend's Prerelease events should signal a bevy of miracles and soulbonded creatures. I know I'm a little excited to see what's inside the real-world [Helvault](https://web.archive.org/web/20120426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helvault). Will Avacyn and Griselbrand be lurking inside? I bet Wizards figured out how to awaken them from their ink-and-cardboard prisons. (Or at least digitally reincarnate them. That's a thing now.)
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl192_newhel.jpg)
+![](https://i.ormos.uk/8c/2c/8c2c5d56623688a138d0a7d9ec784e1464ec61f77c242061323a3cef6b7ccd12.jpg)
 
 *Break It Open [This Weekend](https://web.archive.org/web/20120426000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)*
 

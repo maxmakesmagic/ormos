@@ -109,7 +109,7 @@ Here are the criteria for your ten cards:
 
 And here are your art choices:
 
-![](https://media.wizards.com/2018/images/daily/kSVaIyEDdy.jpg)
+![](https://i.ormos.uk/e6/f6/e6f685f22d1357d24b018bc4aec3cacee009ac5e1fcacf6667014ffd64d13780.jpg)
 
 Your cards will be judged on the following criteria:
 
@@ -160,7 +160,7 @@ Wow us with your designs!
 
 Design Challenge #4 was all about constraints, as a big a part of designing *Magic* is designing to constraints. The biggest of the constraints is the art, so as our guest judge this week we've invited Jenna Helland, a design manager on our creative team. I'll let Jenna introduce herself.
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800528_Helland.png)
+![](https://i.ormos.uk/a6/36/a636862046d712aca83d30534e3c0c0c4e16a8f91b0f7417a75547cce7446e55.png)
 
 I began working at Wizards in 2007. I've been on worldbuilding teams since *Shards of Alara* and have been lead conceptor (the person who decides what the spell creatively represents) for multiple sets including *Innistrad*, *Dark Ascension*, and *Theros*. I became design manager of the worldbuilding team in 2014. For today's judging, I will be specifically evaluating how well the designers did on matching their mechanic to the art. I will be giving each card a letter grade along with an explanation.
 

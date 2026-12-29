@@ -69,7 +69,7 @@ render_recovery:
 ---
 Hmm . . . so if you carry the seven and divide by two, the variables cancel out and the mana—oh, hey, welcome to the library! It's Jace Week here on DailyMTG, so I thought I'd get some studying done. I'm starting graduate school in the fall, and while mana pressure equations probably aren't going to be part of my writing curriculum, it never hurts to get back into an educational mindset.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Jaces-Sanctum.jpg)  
+![](https://i.ormos.uk/b1/8c/b18c125440414c3dc1dec0d2fb9f5b773a0e6b37d464ccb47b98663003a2950a.jpg)\
 [Jace's Sanctum](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Sanctum) | Art by [Adam Paquette](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Titus+Lunter%22%5D)
 
 I went into this article intent on making the ultimate Jace deck. Much like any good academic, however, I soon realized that specialization would lead me to a much more desirable result. There have been six different Jaces printed since *Lorwyn* was released in October of 2007, and there are dozens of other cards that reference the powerful Planeswalker. Because he's such a beloved figure in *Magic*, there's very little in blue's section of the color pie that Jace hasn't dabbled in at least once or twice. A deck with all the best Jace cards would simply be a love song to the best that blue has to offer. Overwhelmed, I decided to dig a little bit deeper.

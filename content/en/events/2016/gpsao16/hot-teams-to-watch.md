@@ -58,9 +58,9 @@ What are some of the factors that result in the genesis of a trio? After scoutin
 
 # Team Degenerates
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D1_TeamDegeneratesBio.jpg)
+![](https://i.ormos.uk/6e/78/6e78c0e6cff0f337c669041261597d6a2bac481c622d4c3d65cc20588816e596.jpg)
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D1_TeamDegenerates1.JPG)
+![](https://i.ormos.uk/ef/11/ef1159db626775736a1b9be1f3d3108bc1c3012941fadd25f64cde8aca6220c2.jpg)
 
 "How many English-speaking teams are there this weekend? Do we even have five?"
 
@@ -68,9 +68,9 @@ Indeed, not too many North Americans are here this weekend, but Pascal Maynard, 
 
 # Team Not Degenerates
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D1_TeamNotDegeneratesBio.png)
+![](https://i.ormos.uk/8e/ec/8eecd9e296129c0b107e49ce657f3932788c8f4100c34630f75985e0c56b311c.png)
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D1_TeamNotDegenerates1.JPG)
+![](https://i.ormos.uk/d3/2a/d32a49c3fc39c2dc85df8033e4ecba4b274ce520a105fc95301a9f5c74aec9a0.jpg)
 
 Much like the existence of matter and antimatter, for every Team Degenerates exists a Team Not Degenerates.
 
@@ -84,9 +84,9 @@ Edel: "Oh, Berthoud? He's totally carrying us. All good."
 
 # Team Capybara
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D1_TeamCapybaraBio.jpg)
+![](https://i.ormos.uk/62/cf/62cfda29d1a338f5f733c45716520671c632e7b56af8dc8e35f7f43d8ecb2b4f.jpg)
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D1_TeamCapybara1.JPG)
+![](https://i.ormos.uk/ce/a2/cea20508f8fea87f5a45c9be0647d88efcc9af1c748d4ee2ab467dfddd761c85.jpg)
 
 Everybody knows that Saito will go the distance, regardless of the distance. The problem with Grand Prix São Paulo, however, is that you actually need to show up with two other people who knows how to play *Magic*. Since Shuhei Nakamura, Ryoichi Tamada, and Sato Rei have already teamed up (oh yes, they're a team to watch too!), Saito had his own puzzle to solve before even arriving here.
 
@@ -102,9 +102,9 @@ Saito: It's my favorite animal. Have you seen one? Go Google it. It's super cute
 
 # Team Pflugmeister
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D1_TeamPflugmeisterBio.png)
+![](https://i.ormos.uk/ef/67/ef67a7714559d411d21c2ab8eddc6f9067d2d3c81ca1315c64b8055355a7d41b.png)
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D1_TeamPflugmeister1.jpg)
+![](https://i.ormos.uk/0d/02/0d02826ec87e43efa34c6bad59f0e949786f1f434e0f50a8a920ecdc7bcb84b4.jpg)
 
 From across the Atlantic, we have an all-European team comprising Andreaz Ganz, Simon Görtzen, and Florian Koch. They were wise enough to book their tickets in advance to enable the far-flung journey, and even took the opportunity to visit the Iguazu Falls together. Aside from travel, what other business are they up to in this part of the world?
 

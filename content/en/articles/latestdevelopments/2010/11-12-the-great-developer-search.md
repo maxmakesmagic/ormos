@@ -89,7 +89,7 @@ render_recovery:
 ---
 In the wake of the [Great Designer Search 2](/en/articles/greatdesignersearch2/2010/11-03-the-great-designer-search-2-meet-the-finalists), both Mark Rosewater and I have received a number of curious emails. Why, they ask, are we running a second Great Designer Search before we run a first Great Developer Search?
 
-![](http://media.wizards.com/images/magic/daily/ld/ld116_notGDS.jpg) 
+![](https://i.ormos.uk/d9/10/d910f03fb360f03e93186006879daf827a807b36281ae67ca25b76555ab3590d.jpg)
 
   
 
@@ -103,7 +103,7 @@ Your task, should you choose to accept it, is to be that most awesome person we 
 
 ### The Pro Tour
 
-![](http://media.wizards.com/images/magic/daily/ld/ld116_pt.jpg)
+![](https://i.ormos.uk/ac/29/ac2929fb173f8017c5f6b95894c04967412f1aca1476b5e8622dd459c2e1baef.jpg)
 
 Mark Rosewater often jokes that the secret purpose of the **Magic** Pro Tour is to be the Great Developer Search. Although I don't think that's quite true now, it was for many years. If you Top 8 a Pro Tour, we know who you are. If you Top 8 three Pro Tours, or outright win one, then we *really* know who you are.
 
@@ -113,7 +113,7 @@ Not everyone can do this, nor does everyone need to do this. I didn't, for examp
 
 One of the biggest changes to **Magic** outside of the cards in the past few years is the explosion of secondary **Magic** sites. For years, there would be only one major **Magic** site at a time; now, when Mark Rosewater lists the major **Magic** sites during [Feedback Week](/en/articles/feature/2010/08-02-feedback-to-basics), he gets all the way to eight sites before stopping, and there are still more that he could have listed. The barriers to writing about **Magic** are lower than ever. You may not be able to write for one of the top sites immediately, but you should be able to find a site that will publish you. Alternatively, you can just start a blog and publish yourself.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld116_covMinds.jpg) 
+![](https://i.ormos.uk/6d/2d/6d2d47fa105eff8eeadccbf5a53665ade58fb4a7b7ba45de094516d6e94ac3b9.jpg)
 
   
 
@@ -121,7 +121,7 @@ You won't succeed as a writer unless you provide value to your audience. Assumin
 
 ### Industry Experience
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/ld/ld116_dave.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Dave Humpherys</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/82/34/8234a3988481221affb7aca8b44c48f0b096cfb09ec1e916b420d4393cb1fe9d.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Dave Humpherys</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Another way to catch our attention is to actually make published games. We pay close attention to other products that are close to **Magic**, and making something in the same space as **Magic** that sells well is a great way to tell us about who you are and what you can do. We'll learn about your aesthetic sensibilities from what you make, and we'll also be able to trust that you're already familiar with the realities of game publishing life. The most recent addition to the **Magic** development team is [Dave Humpherys](/en/articles/event-coverage/undated/dave-humpherys-magic-pro-tour-hall-of-fame), who is a good example of this path. He had extensive experience publishing trading card games before coming to **Magic**. Although he happens to be a member of the **Magic** Pro Tour Hall of Fame, that's not the reason that Wizards chose to approach him directly.
 
@@ -131,7 +131,7 @@ Getting us to know you is a good start, but that's not everything. You also need
 
 There are thousands upon thousands of **Magic** players out in the real world who work together through the Internet to solve the mysteries held within every **Magic** set. There are at most a few dozen people who do the same for each set internally. This means that we each have to be pretty good at **Magic** to do an effective job. If you don't have extensive experience playing **Magic** with an eye to improvement, you may not be able to help us much once you get inside Wizards.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld116_acculuatedKnowledge.jpg) 
+![](https://i.ormos.uk/40/f6/40f6c4370afcd00246a0e0e5e3e33436be607102d30ed5d4eddcbb09abcbd8c6.jpg)
 
   
 
@@ -145,7 +145,7 @@ Independent of being good at actually playing **Magic**, you need to be good at 
 
 To test this skill, as part of my interview process, then-Head Developer Devin Low sent me cards that I later discovered were Mirrorweave, Savor the Moment, Puca's Mischief, and Spawnwrithe, giving me three days to build the best decks I could with four copies of each of those cards and whatever else I wanted from *Time Spiral* block, *Lorwyn*, *Morningtide*, and *Tenth Edition*. We test new goofy cards like these on a regular basis, and it's important to be able to get close to maximum value out of them quickly.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld116_4Cards1.jpg) 
+![](https://i.ormos.uk/4b/58/4b5800515f35d3617d3748b7679cdfad644c878157d09c946dfaa3b14b3e63af.jpg)
 
   
 
@@ -161,7 +161,7 @@ This skill applies especially to detail tuning for top-level **Magic** players. 
 
 If you get to an interview with us, we'll probably ask you specific questions relating to this about **Magic**. How would you change *Scars of Mirrodin* to make it more fun to draft? What's the best Standard environment in history, and why? What single card in Standard would you delete from **Magic** forever if you had to pick one? You'll want good answers to these questions, as well as others. You might even make up some questions of your own to answer to practice.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld116_cube.jpg)
+![](https://i.ormos.uk/b1/dc/b1dce9e91a93718b5b41b55b349aa9247928c7546667fe34058f7ff9a7dc8ea2.jpg)
 
 Before I go, I'll tell you the story of how I got a job. In the summer of 2006, I built [a cube](/en/articles/latestdevelopments/2009/06-05-a-boy-and-his-cube) and began refining it endlessly. In the summer of 2007, I launched [playmagicwith.tomlapille.com](http://playmagicwith.tomlapille.com/). In November of 2007, I started writing for StarCityGames.com. In December of 2008, I interviewed Aaron Forsythe about the cube used at the **Magic** Invitational that year, then emailed him asking if there was an internship available. This sparked an interview process that culminated in a six-month contract position. This extended to nine months, then I was hired full-time at the beginning of April in 2009.
 

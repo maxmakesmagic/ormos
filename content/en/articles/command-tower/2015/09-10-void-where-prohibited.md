@@ -71,7 +71,7 @@ You cannot hide. You cannot run. They are coming, and you cannot hope to survive
 
 When the time comes, can you even stand against them?
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_WASdHb9ARs.jpg)
+![](https://i.ormos.uk/0f/5a/0f5a92f51a477bd5669bf5adca8def6f86b521ed744acad85ffa36c6c7e0b7c7.jpg)
 
 Art by [Chase Stone](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Chase+Stone%22%5D)
 
@@ -85,7 +85,7 @@ Now they're back, and they're just as impressive as before. This is Void Winnowe
 
 Void Winnower is just one of many obscene monstrosities in *Battle for Zendikar*, but it's also one that's going to cause severe fits for me. Setting aside its comfortably big 11/9 body, both of its abilities are natural foils when fighting other Commander decks.
 
-![](http://media.wizards.com/2015/images/daily/8CHVCgoNau2.png)
+![](https://i.ormos.uk/bf/e3/bfe3639825d7112f19582e057c90eca51bc8d59aa50205afc02a1ab748fb11f0.png)
 
 While it's hard to say whether shutting off spells with an even converted mana cost cuts out half the spells opponents cast, it's a blanket that covers powerful ones: [Day of Judgment](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment), [Supreme Verdict](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict), [Counterspell](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell), [Cryptic Command](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command), [Shatterstorm](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatterstorm), [Creeping Corrosion](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Corrosion), [Doom Blade](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade), and a list that can go on far longer. What Void Winnower's first ability does is increase your odds that it (and everything else you control) sticks around. There are plenty of odd-costing answers to use, of course, but forcing opponents into a narrower set will sometimes be enough.
 
@@ -93,7 +93,7 @@ Also note this effect isn't symmetrical. Unlike [Rule of Law](https://web.archiv
 
 Limiting the spells that can be cast is the first half of Void Winnower's power. The second ability is really where it hits harder.
 
-![](http://media.wizards.com/2015/images/daily/BbIP5Om2Dp2.png)
+![](https://i.ormos.uk/f5/9c/f59c1111c9e39d32f21c357380b65bf60fffc1baea4baacc338f9c9f5ca2cef3.png)
 
 The Eldrazi mean business. Think you can defend against an onslaught of powerful fatties with some tokens? If only it were that simple to hold the Eldrazi back.
 

@@ -116,7 +116,7 @@ Store Championships on September 10–16 are technically the *Core Set 2019* Sto
 
 ![Emmara, Soul of the Accord](https://media.wizards.com/2018/grn/en_70xPmdiy9m.png)
 
-![M19 Store Championship Playmat](https://media.wizards.com/2018/images/daily/6QyvGPZvRM.png)
+![M19 Store Championship Playmat](https://i.ormos.uk/58/4f/584fc9f313915be64b88d5d121bbb2815e628b450cf83431de87a9077f00536d.png)
 
 Finally, Friday Night *Magic* events running during the *Guilds of Ravnica* season (October 5–January 18) will have access to three different promos stores can distribute as they see fit. I know I'll be looking to pick up some Sinister Sabotages to torture my opponents with.
 
@@ -154,8 +154,8 @@ Here's the deal: we're trying something new. These seven cards (plus an eighth t
 
 Oh, hi! You're still there. Thanks for sticking with us. As a reward, we've got some packaging to show off!
 
-![](https://media.wizards.com/2018/images/daily/zpncHtkWIz.png)![](https://media.wizards.com/2018/images/daily/VvkzAhcrtA.png)![](https://media.wizards.com/2018/images/daily/fK1JwNmJk2.png)
+![](https://i.ormos.uk/7c/3c/7c3cd341f9a6f0eb5d7ab49d0c9898a38771e956d8901d396aa5838bd1408ca2.png)![](https://i.ormos.uk/c3/89/c389df0b32bbbef7a4eb4a4d59bc848ded5ee719aa4c194909b20f81f257279c.png)![](https://i.ormos.uk/2e/c8/2ec81c4efaa0036422b1c51f38dfad3d9e9511aee16f67a5e70384690c351e62.png)
 
-![](https://media.wizards.com/2018/images/daily/5InuC7ozKW.png)![](https://media.wizards.com/2018/images/daily/rShNrdJb9T.png)  
-![](https://media.wizards.com/2018/images/daily/tqOgQ5PL2D.png)![](https://media.wizards.com/2018/images/daily/oHAFRxdlL7.png)  
-![](https://media.wizards.com/2018/images/daily/KCstiPbGsU.png)
+![](https://i.ormos.uk/65/51/6551d20b0708fa671ece3542c6b09df09d6156cd9a3e39ac4cfd1f184719fecf.png)![](https://i.ormos.uk/46/1f/461fef454445bfa871d16939bdc209d6c9cc1502816937238466f782bbf65839.png)\
+![](https://i.ormos.uk/a6/dd/a6dda64503dd2f0a0c8aca5dc3328522d08d83341b743a507a205f26a2b725eb.png)![](https://i.ormos.uk/ab/23/ab2388180ede431cbfe2b14cdd0f296b738f5a2aa963fc16dd16153ccce9f071.png)\
+![](https://i.ormos.uk/85/4e/854e35b5461e124f5e99a12cf6987d1ce5cb45769ee537d354b3e7d980569e91.png)

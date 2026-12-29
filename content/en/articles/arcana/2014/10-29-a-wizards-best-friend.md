@@ -87,22 +87,22 @@ I have a feeling that's about to change.
 
 And while I enjoy the old *Mirage* art, I really love the new art from [Lindsey Look](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Lindsey%20Look%22%5D), which makes the Diamonds look almost Mox-esque, which is fitting in a format where these come down early and do a decent Mox impression. Let's take a look at these gorgeous pieces.
 
-![](http://media.wizards.com/2014/images/daily/1_xsijd6ufkh.jpg)
+![](https://i.ormos.uk/06/75/0675445ba920a697effd4cac6e549c7c85c3a04e2db8b09b6ab7ce92221c8374.jpg)
 
 [Charcoal Diamond](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Charcoal+Diamond) | Art by [Lindsey Look](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Lindsey%20Look%22%5D)
 
-![](http://media.wizards.com/2014/images/daily/2_b6n9ce0n1s.jpg)
+![](https://i.ormos.uk/fa/37/fa3703c3617d7c310effe978e49a7e3aabc89b23cc83604e83d7c0035259dc51.jpg)
 
 [Fire Diamond](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire+Diamond) | Art by [Lindsey Look](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Lindsey%20Look%22%5D)
 
-![](http://media.wizards.com/2014/images/daily/3_bjlmp19h66.jpg)
+![](https://i.ormos.uk/dd/61/dd61c1ff68bba1d060ccb9f78beaef521c19151c5f414363a3579f3352705d74.jpg)
 
 [Marble Diamond](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marble+Diamond) | Art by [Lindsey Look](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Lindsey%20Look%22%5D)
 
-![](http://media.wizards.com/2014/images/daily/4_dsiu3xydsb.jpg)
+![](https://i.ormos.uk/dd/f7/ddf7c7f2fd45ed91ac432866c698da0ec1151cd3b5b654767a953ac02dba0dc9.jpg)
 
 [Moss Diamond](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moss+Diamond) | Art by [Lindsey Look](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Lindsey%20Look%22%5D)
 
-![](http://media.wizards.com/2014/images/daily/5_xz80t1otia.jpg)
+![](https://i.ormos.uk/6e/c7/6ec79036aacf3a55a9210760166b9e01f0d26ce1fca0358a1b9db349496d49b2.jpg)
 
 [Sky Diamond](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky+Diamond) | Art by [Lindsey Look](https://web.archive.org/web/20141029000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Lindsey%20Look%22%5D)

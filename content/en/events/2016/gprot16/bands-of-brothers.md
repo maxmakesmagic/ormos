@@ -58,7 +58,7 @@ Exploring preexisting relationships between *Magic* players is always an interes
 
 **The Ecker Brothers**
 
-![](http://media.wizards.com/2016/events/gprot16/gpRDAM16_D1_EckerBrothers.JPG)  
+![](https://i.ormos.uk/8a/82/8a82fee3aade618c78e42a7a030451aafd50348e4fce96fb267a38d2039e211f.jpg)\
 *From left, Danny Ecker, Manuel Ecker and Niklas Ecker*
 
 The Ecker brothers are from Germany. The eldest of the three, Danny, 35, resides in Frankfurt while Manuel, 27, and Niklas, 25, live around Koblenz. Because of that, they don't get to see each other as often as they would like, making Grand Prix Rotterdam a perfect time for a road trip. With an age gap of almost ten years, Danny first to picked up *Magic* as a hobby in 1995.
@@ -85,7 +85,7 @@ Since Rotterdam was only a three-hour drive away from Germany, it made a lot of 
 
 The second trio of brothers we're highlighting are the Weiser Brothers. Can you also tell that two of them are twins? I quickly pointed out that there were definitely not identical which caused all three of them to burst into genial bouts of laughter.
 
-![](http://media.wizards.com/2016/events/gprot16/gpRDAM16_D1_WieserBrothers.JPG)  
+![](https://i.ormos.uk/10/f1/10f120b264ba1f72bbc701cdf0fa179246ffecbcdca1ca217c374e2faa563d95.jpg)\
 *From left, Lukas Wieser, Felix Wieser and Markus Wieser*
 
 I asked myself if I had said something silly, as looks of puzzlement filled my vacant face. Felix, 26, the eldest, quickly stepped in to quell my apprehension.
@@ -112,7 +112,7 @@ Last but definitely not the least, we arrive at the Cornelissen Brothers. The Co
 
 And then, one of them got much better than the other two. Stijn was quick to fill me in on the details.
 
-![](http://media.wizards.com/2016/events/gprot16/gpRDAM16_D1_CornelissenBrothers.JPG)  
+![](https://i.ormos.uk/e8/bb/e8bb7cc579d14dd954498107419f0fdd2d760bbc25c121b9792a3901ae86816d.jpg)\
 *From left, Jesse Cornelissen, Stijn Cornelissen and Kamiel Cornelissen*
 
 “Kamiel was doing very well on the circuit and he soon found better teammates and ran off without us. Haha! We weren't always qualified for the Pro Tour and he always was, so even if we wanted to play together we couldn't always do it.”
@@ -121,6 +121,6 @@ And then, in 2004, the headlines screamed... together with World Champion Tom va
 
 Naturally, Stijn and Jesse lorded their victory over their big brother for weeks. But their big brother had the last laugh, of course. Kamiel wasn't about the take that lying down and went on to win Pro Tour Seattle 2004 with Jeroen Remie and Jelger Wiegersma a mere three months later! This story was a great source of “entertainment” for at the dinner table conversations and family reunions and is a memory that will be etched within the *Magic* community for eternity. Most importantly, the remembrance has also kept the Cornelissens closer than ever.
 
-![](http://media.wizards.com/2016/events/gprot16/gpRDAM16_D1_CornelissenBrothers23.jpg)
+![](https://i.ormos.uk/3d/bb/3dbb840d73c75a69f1c8780b7303729e8af76d896ecdcded0eefa54dfcb595df.jpg)
 
 Nonetheless, Stijn and Jesse acknowledge that they'll never be the fantastic *Magic* player Kamiel is, and we both overjoyed to see him get inducted into the Hall of Fame in 2009. How does it feel to have a brother who is a Hall of Famer? I guess Stijn and Jesse will tell you that it's pretty awesome!

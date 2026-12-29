@@ -100,4 +100,4 @@ And if you're able to finish in the Top 8 of your Game Day, you'll receive this 
 
 Additionally, the winner of *Oath of the Gatewatch* Game Day at each store will receive an exclusive playmat that looks a little something like this:
 
-![](http://media.wizards.com/2015/ogw_239nCi30ks3/MEN3omQvLw.png)
+![](https://i.ormos.uk/da/56/da561691ebe9fa44cdb4e48c338370e0cb509fd284ee6cc881ac94e5e4db8c3c.png)

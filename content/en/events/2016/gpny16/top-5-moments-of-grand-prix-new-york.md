@@ -64,7 +64,7 @@ render_recovery: []
 
 ### 5\. Team East West Bowl Continues Their Path to World Domination
 
-![](http://media.wizards.com/2016/events/gpny16/SF---Scott-Lipp.jpg)
+![](https://i.ormos.uk/4f/71/4f71c586aeee8ffe5105bbc564187ac61234f9a1311d87a54a412e4d0d30298d.jpg)
 
 Once again, in a moment that seems to happen at practically every major event these days, Team East West Bowl had a huge presence in the Top 8, and another member of the squad, Scott Lipp, picked up his first Grand Prix Top 8 as a member of the team. Three of the four players in the feature match area in Round 15 were from Team East West Bowl, and Lipp’s conversion continues a string of successes that’s like nothing we’ve seen for quite some time. With each passing week, the team is stocking Top 8s with its members at an unprecedented rate.
 
@@ -80,7 +80,7 @@ Last weekend, Team East West Bowl introduced the world to a four-color [Collecte
 
 ### 3\. Mike Sigrist Goes 15-0
 
-**![](http://media.wizards.com/2016/events/gpny16/moments_T8---Sigrist.jpg)**
+**![](https://i.ormos.uk/03/25/0325b0bb2bd6ddfed33b7b9e4a8ebac754671a98279c26112dbe224e3b86c0d9.jpg)**
 
 Reigning Player of the Year (17) Mike Sigrist brought his family to Grand Prix New York and managed to battle through fifteen rounds of Swiss without a single blemish on his record. Managing an undefeated record through fifteen rounds is no easy feat, and the excitement of the achievement was augmented by the presence of his wife, Heather, and their nine-month-old twin girls.
 
@@ -96,6 +96,6 @@ Mad genius (13) Sam Black brought an exciting control deck that featured the oft
 
 ### 1\. World Champion (1) Seth Manfield Brews a Beast
 
-![](http://media.wizards.com/2016/events/gpny16/fiinals_manfield_trophy.jpg)
+![](https://i.ormos.uk/10/44/10444ea8b26f3a1a1f0ac10b3a060635f0f64e85730bfd0af7f5e76bb1410568.jpg)
 
 The top-ranked *Magic* player in the world was up at 1 a.m. on Saturday, going through binders of cards, trying to find the perfect combination for this weekend. Seth Manfield made an offbeat White-Black Control deck and submitted it without a single game of practice. After fifteen rounds of Swiss and a Top 8, Manfield emerged victorious from a field of over 2,000 players. He’s number one for a reason!

@@ -73,7 +73,7 @@ Dice Dojo is great. I registered my DCI there years ago for my very first Friday
 
 Four pods had already fired by the time we arrived, so we waited around for a bit before enough people showed up and fill our pod. We look so happy in this picture, you would never guess we're about to draft the spookiest set in all of Innistrad.
 
-![](http://media.wizards.com/2016/images/daily/WtP20160826_01.jpg)
+![](https://i.ormos.uk/e7/12/e71297883e82fd4f3c73d8179abf72b7acf0326adf7ba1f32206fc04949c314b.jpg)
 
 On the left in this picture we see Andrew Baeckstrom, aka BK. Five years ago or so, BK and I learned how to play *Magic* together. Technically speaking, BK learned to play *Magic* earlier than that. "I did day camp as a kid in fifth or sixth grade. We played *Magic* without rules, I'm sure our decks were all terrible, we had curves that started at four, but it stuck with me. When I got out of college, a friend of mine had *Magic* at our office and we all started playing again," he said. BK and I played kitchen-table *Magic* against each other, battling NoFun.deck (a mediocre control deck) versus Vampires.deck ([Sengir Vampire](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sengir+Vampire) for life). "A lot of things you try when you're a kid, and you come back to them ten years later, you're like, 'Oh wow, this isn't actually that awesome.' Well...*Magic* actually is that awesome." Today, BK is a Silver-level pro who tests with Team Ultra PRO and ChannelFireball.
 
@@ -83,11 +83,11 @@ I took it upon myself to whip Emerson into shape for Grand Prix Louisville in th
 
 Eventually our draft pod fired. My first pack was mediocre and I settled for a [Spirit of the Hunt](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+of+the+Hunt). BK was sitting directly to my left, and I figured he'd probably be happy I picked [Spirit of the Hunt](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+of+the+Hunt), since he loves drafting slow blue control decks. I carefully picked the next cards for my deck, and this is where I was at the end of pack one.
 
-![](http://media.wizards.com/2016/images/daily/WtP20160826_02.jpg)
+![](https://i.ormos.uk/56/3f/563f4f3c833e7b09be4e5acda1153c120681e034d8a48b3892ee0a0399f30cca.jpg)
 
 My goodness, what a mess. There were no strong signals in pack one, or anything that was really drawing me into a specific color. On the plus side, the deck was happy to play any good cards opened in pack two. Everyone slowly checked their picks and got ready to open pack two.
 
-![](http://media.wizards.com/2016/images/daily/WtP20160826_03.jpg)
+![](https://i.ormos.uk/13/2e/132e46d8a34e20fe767981f075e2869aee887ec8a2af87265f62995bbf169225.jpg)
 
 Now we're talking! My deck could definitely pivot into green-white. I have a [Spirit of the Hunt](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+of+the+Hunt), [Tangleclaw Werewolf](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangleclaw+Werewolf), [It of the Horrid Swarm](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=It+of+the+Horrid+Swarm), and [Faith Unbroken](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith+Unbroken), and both green and white were relatively open from the right. Pick by pick, I ended up with this deck:
 
@@ -153,7 +153,7 @@ This looks good considering where I was at the end of pack one. I stayed pretty 
 
 Finally, I sit down in front of my Round 1 opponent. Oh snap, it was my arch nemesis, BK. I won the die roll and drew my opening seven.
 
-![](http://media.wizards.com/2016/images/daily/WtP20160826_04.jpg)
+![](https://i.ormos.uk/45/36/4536fe0d4238102e9d8e7ad28fd615db9e1bc2038b7c717f5734599e19029a90.jpg)
 
 Yuck...the hand was good, but there was no white mana. The hand would become great if I could draw a white source, and if all else failed I had a [Spirit of the Hunt](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+of+the+Hunt) that might ambush one of BK's creatures. I was also assuming he was playing a slow control deck, and that'd buy me time to find a white source. I decided to keep it. I drew a Plains immediately and curved out beautifully.
 
@@ -163,7 +163,7 @@ No introductions were needed for Round 2 either—it was my hubs! If I wanted to
 
 Emerson drafted a green-red beatdown deck, which, as we established earlier, fits his playstyle perfectly. He had beefy creatures at the top of his curve, like [It of the Horrid Swarm](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=It+of+the+Horrid+Swarm) and [Ulvenwald Observer](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulvenwald+Observer). I know earlier I said that my deck wanted to slow the game until I could play my big flyers, but then this happened:
 
-![](http://media.wizards.com/2016/images/daily/WtP20160826_05.jpg)
+![](https://i.ormos.uk/fd/43/fd432f18182e324829edcffba55843720d542f947a64c56e2d6ffca5ab4f587d.jpg)
 
 Oops. I went very aggro. I curved [Noose Constrictor](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noose+Constrictor) into [Spirit of the Hunt](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+of+the+Hunt), then enchanted each of them with a [Faith Unbroken](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith+Unbroken). The first [Faith Unbroken](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith+Unbroken) exiled Emerson's [Insatiable Gorgers](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insatiable+Gorgers), and the next one exiled his [Ulvenwald Observer](https://web.archive.org/web/20160826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulvenwald+Observer). Without good removal, I would've had a tough time getting through his board, but I ran away with the game quickly.
 
@@ -177,11 +177,11 @@ David's deck was trying to reap incremental value from all his spells and creatu
 
 After starting out 0-1, I was pretty happy to rally back to a 2-1 finish. I went to pick up my prizes at the counter and was met with a lovely surprise. Not only did I win four booster packs, I also got to pick a promo out of the promo box!
 
-![](http://media.wizards.com/2016/images/daily/WtP20160826_06.jpg)
+![](https://i.ormos.uk/8c/a5/8ca54258e5f4f5e92065e38c7a48b0e519f213f64772684f68fde43213e189a0.jpg)
 
 The promo box is a fun invention at Dice Dojo. The promos span a large portion of *Magic*'s history, and you get to pull one out if you had a winning record but didn't win the regular FNM promo of the week. If you're very lucky, you might even get a promo box mini-game.
 
-![](http://media.wizards.com/2016/images/daily/WtP20160826_07.jpg)
+![](https://i.ormos.uk/77/00/77001b66f9fe7c31d83e7928ede89c378cae05e2e551a0b9d135690c0d84eebe.jpg)
 
 Take a look at these:
 

@@ -63,19 +63,19 @@ render_recovery: []
 ---
 *Photos by Christopher Mora.*
 
-![The trophy is staged by the play area with care, in hopes that some Champion soon would be there.](http://media.wizards.com/2017/images/daily/FEAT20170801_1.jpg)
+![The trophy is staged by the play area with care, in hopes that some Champion soon would be there.](https://i.ormos.uk/25/9e/259e732d3649d3c7936a30050fede171ab435b3d5857e4af02a00645163748b5.jpg)
 
 *The trophy is staged by the play area with care, in hopes that some Champion soon would be there.*
 
 We didn't just give out one trophy this weekend—we handed out a bunch of awards! Check out [this summary from Marc Calderaro](/en/events/2017/pthou/2016-17-player-and-rookie-of-the-year-champions), posted yesterday, for the full list.
 
-![The players have come, all snug in their chairs, in hopes that their 75 would get them there.](http://media.wizards.com/2017/images/daily/FEAT20170801_1B.jpg)
+![The players have come, all snug in their chairs, in hopes that their 75 would get them there.](https://i.ormos.uk/19/25/19250a9e0a25ebf60f82f13d083bf83742875bc41bdd3ebd774ffd5dd1e51df8.jpg)
 
 *The players have come, all snug in their chairs, in hopes that their 75 would get them there.*
 
 About 460 players in total came to Kyoto, Japan. About [one fourth of those were playing a deck we dubbed Ramunap Red](/en/events/2017/pthou/pthou-day-one-standard-metagame-breakdown)!
 
-![Coverage had come, cardigans aplenty, and Draft decks for birding. Boy it was sweaty!](http://media.wizards.com/2017/images/daily/FEAT20170801_2.jpg)
+![Coverage had come, cardigans aplenty, and Draft decks for birding. Boy it was sweaty!](https://i.ormos.uk/8f/41/8f411fae8e2b8bcbf148d0a317f0106b1d65cfd84d5b5dc2fe52f14b5c938f0d.jpg)
 
 *Coverage had come, cardigans aplenty, and Draft decks for birding. Boy it was sweaty!*
 
@@ -83,43 +83,43 @@ About 460 players in total came to Kyoto, Japan. About [one fourth of those were
 
 There are a ton of people who work behind the scenes, not just on coverage, but to make the tournament and the broadcast happen. Sometimes we pop up on camera, especially when recording drafts.
 
-![When early on, there arose such a clatter! There was Martin Jůza, now named the Draft Master!](http://media.wizards.com/2017/images/daily/FEAT20170801_3.jpg)
+![When early on, there arose such a clatter! There was Martin Jůza, now named the Draft Master!](https://i.ormos.uk/c3/8b/c38be2a4c55296a0a175d0e890f4081b02d461a66ed70b873e609092280a6876.jpg)
 
 *When early on, there arose such a clatter! There was Martin Jůza, now named the Draft Master!*
 
 [Voted into the Hall of Fame](/en/events/2017/pthou/introducing-the-2017-class-of-the-pro-tour-hall-of-fame), and secured [his invite to the World Championship thanks to his drafting prowess](/en/events/2017/pthou/draft-master-final-leg-and-winners-interview). I'd say Martin Jůza had a good weekend.
 
-![Coverage sprung to—um—the couch? And checked their phones, oh they did, in hopes that someone would tweet 'bout their threads.](http://media.wizards.com/2017/images/daily/FEAT20170801_4.jpg)
+![Coverage sprung to—um—the couch? And checked their phones, oh they did, in hopes that someone would tweet 'bout their threads.](https://i.ormos.uk/4d/d6/4dd609670c7e2ca17cb95acf7fe60add7f9c360b3b7d80eb8df646b41b4a7a67.jpg)
 
 *Coverage sprung to—um—the couch? And checked their phones, oh they did, in hopes that someone would tweet 'bout their threads.*
 
 Sometimes we need breaks too. Classy black and white breaks.
 
-![When out of the crowd there came a great roar, Top 8s had been clinched, but their teammates want more!](http://media.wizards.com/2017/images/daily/FEAT20170801_5.jpg)
+![When out of the crowd there came a great roar, Top 8s had been clinched, but their teammates want more!](https://i.ormos.uk/8c/2a/8c2a3cefad7da4643aa51c2647494ca5418c9800daf1efd1e287bf85a88e0c93.jpg)
 
 *When out of the crowd there came a great roar, Top 8s had been clinched, but their teammates want more!*
 
 The crowd went wild when Yam Wing Chun clinched his Top 8 berth. He provided plenty of drama on the way to his semifinals finish.
 
-![Focused were they, those who played in the Top 8. Their headphones let them focus—winning their mandate!](http://media.wizards.com/2017/images/daily/FEAT20170801_6.jpg)
+![Focused were they, those who played in the Top 8. Their headphones let them focus—winning their mandate!](https://i.ormos.uk/3e/f6/3ef62ec14c49485094a19bb4ce6fc5bf9d98f83d534d0b171fdfd8152b93aed2.jpg)
 
 *Focused were they, those who played in the Top 8. Their headphones on snuggly—winning their mandate!*
 
 Seth Manfield fell in the quarterfinals to Paulo Vitor Damo da Rosa in [one of the most amazing comebacks in Pro Tour history](https://www.twitch.tv/videos/162998435).
 
-![The crowd, they did cheer, as their friends moved on! Dash away, dash away, dash away, Yam!](http://media.wizards.com/2017/images/daily/FEAT20170801_7.jpg)
+![The crowd, they did cheer, as their friends moved on! Dash away, dash away, dash away, Yam!](https://i.ormos.uk/07/99/0799273e5c9d6356b2a0faa2855fe346b3ff484a840fe7a7e4930bedb08760d4.jpg)
 
 *The crowd they did cheer, as their friends moved on! Dash away, dash away, dash away, Yam!*
 
 Yam Wing Chun provided [one of the most heartbreaking moments at the Pro Tour](https://www.twitch.tv/videos/163055319), but up till then, he gave his friends plenty of reasons to cheer.
 
-![Twas Pardee who appeared to challenge the best; toward Worlds they will go, it is not a jest!](http://media.wizards.com/2017/images/daily/FEAT20170801_8.jpg)
+![Twas Pardee who appeared to challenge the best; toward Worlds they will go, it is not a jest!](https://i.ormos.uk/ac/2e/ac2e4675f6835fd412e06e591fa28024f2795465b85d7e8686a51493ba8e3ea4.jpg)
 
 *Twas Pardee who appeared to challenge the best; toward Worlds they will go, it is not a jest!*
 
 With their trips to the finals, Sam Pardee and Paulo Vitor Damo da Rosa further secured their spots at the World Championship in Boston!
 
-![But who to our wondering eyes should appear? Paulo Vitor Damo da Rosa, your Player of the Year!](http://media.wizards.com/2017/images/daily/FEAT20170801_9.jpg)
+![But who to our wondering eyes should appear? Paulo Vitor Damo da Rosa, your Player of the Year!](https://i.ormos.uk/98/4a/984ac55d37407618edc9750439612478d664c81302f04803a54c72f595368676.jpg)
 
 *But who to our wondering eyes should appear? Paulo Vitor Damo da Rosa, your Player of the Year!  
  And Pro Tour Champion!  

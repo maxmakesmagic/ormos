@@ -98,7 +98,7 @@ This Round 5 match-up between inaugural Hall of Famer Olle Råde and Team StarCi
 
 "I love when [Tidebinder Mage](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidebinder+Mage) has text," Black remarked after one game in this match. When Råde responded that it often does in this format, Black was forced to agree.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/r5_black_rade.jpg)
+![](https://i.ormos.uk/48/cb/48cb2fb71b6de28ca21054985609c2daba84cd3f6548e53511a5ba983cdd0ae5.jpg)
 
   
 *Renowned deck-builder Sam Black sends his army of sea creatures into the fray against Hall of Famer Olle Råde's Gruul Midrange deck.* 
@@ -111,7 +111,7 @@ The first of these cards to make an impact in this match was [Tidebinder Mage](h
 
 Råde punished Black for not having another answer to his threats, playing a [Stormbreath Dragon](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) and getting in there for 8 damage. As we learned over the past year or so of Standard, large, hasty fliers are very good. Fortunately, Black had another answer, dropping [Master of Waves](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) into play, giving him a massive army and a permanent defender against the [Ember Swallower](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Swallower). Even when Råde used Mortars to clear the board, the Master survived thanks to its protection, keeping Råde's damage to a minimum. While Black was low on health, he was able to clean things up with a second [Master of Waves](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) and a [Tidebinder Mage](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidebinder+Mage) to tie down the Dragon, refilling his board and giving him a great answer to the Dragon. Råde didn't have another [Mizzium Mortars](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mizzium+Mortars), and Thassa and her army of 3/2 Elementals were able to finish Råde off and send things to a second game.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/r5_black.jpg)
+![](https://i.ormos.uk/88/1f/881f91beffc9c77392ec035c5cd0ee8333d615137ab331c75f84f1073fadc8e4.jpg)
 
   
 *Black summons forth wave after wave of creatures.* 
@@ -124,7 +124,7 @@ Råde began his assault. He became a little leer when Black passed the turn with
 
 Råde had a chance to go for the kill, tapping out for the [Mistcutter Hydra](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistcutter+Hydra) and attacking. Black calmly tapped all of his lands and used [Cyclonic Rift](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cyclonic+Rift) to return Råde's entire board to his hand. With the path now clear for a bit of attacking of his own, Black dropped a [Bident of Thassa](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bident+of+Thassa) onto the table, activated his [Mutavault](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault), and attacked for two cards.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/r5_rade.jpg)
+![](https://i.ormos.uk/f0/ac/f0ac9d73b1fc5b6edf1848100fa3b6525a725fb2fd9965eab412b0ccc55b9051.jpg)
 
   
 *Råde unleashes some cards that are particularly good against Mono-Blue decks: [Mistcutter Hydra](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistcutter+Hydra).* 

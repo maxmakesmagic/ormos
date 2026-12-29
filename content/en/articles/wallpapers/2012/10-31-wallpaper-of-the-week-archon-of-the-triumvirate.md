@@ -100,4 +100,4 @@ Check out the [Azorius Fan Kit](https://web.archive.org/web/20130919162341/http:
 
 
 
-[![](http://media.wizards.com/images/magic/daily/wallpapers/halloween_page_turn_3.jpg)](/en/articles/wallpapers/2012/10-31-secret-wallpaper-of-the-week-halloween-2012)
+[![](https://i.ormos.uk/d2/b6/d2b6d2468a3911e43661085d493c4fbb44805bcc062ada84625cd12705d6f3c6.jpg)](/en/articles/wallpapers/2012/10-31-secret-wallpaper-of-the-week-halloween-2012)

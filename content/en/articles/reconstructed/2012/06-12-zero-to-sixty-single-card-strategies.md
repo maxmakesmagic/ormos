@@ -152,7 +152,7 @@ Let's take a look at Yeva, Nature's Herald.
 
 If you enjoy a good old-fashioned ambush, Yeva is right up your alley. (Well, hopefully not literally.) With Yeva around, attacking into a green mage becomes rather tricky. "*Does he have Yeva?"* is a thought that must run through your mind every time you could attack. And then once Yeva is in play, it becomes even more complicated. Any creature turns into an ambush!
 
-![](http://media.wizards.com/images/magic/daily/rc/rc199_e4blbmi27p.jpg) 
+![](https://i.ormos.uk/89/c8/89c86c733d93d91fab0ab5fcbfe3a52980ea4eb956c8d1e9fd462d5ee5434a0d.jpg)
 
 Yeva, Nature's Herald | Art by [Eric Deschamps](https://web.archive.org/web/20120612000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Eric+Deschamps%22])
 
@@ -162,7 +162,7 @@ Step one is to analyze each piece of the card, so let's do that for Yeva.
 
 ### Step #1: Analyze!
 
-![](http://media.wizards.com/images/magic/daily/rc/rc199_ehtjxcq9eo.jpg) 
+![](https://i.ormos.uk/0a/c1/0ac1d73ac4cf6834602999e73e2af9650dec1e50b0d475d5ce5ff822af9f0a6e.jpg)
 
   
 
@@ -172,7 +172,7 @@ The ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6
 
 Ooh, this will go perfectly in my herald deck! I've been waiting for this for years!
 
-![](http://media.wizards.com/images/magic/daily/rc/rc199_01jk4iq4v8.jpg) 
+![](https://i.ormos.uk/88/34/883476618160ce88dd98bdab0f9e874f95e68e67bb164ae3581c039c44957200.jpg)
 
   
 
@@ -182,13 +182,13 @@ In any case, legendary status generally pushes me away from wanting to put four 
 
 Also, note that relevant creature type! There's something to potentially be done there as well, and the kind of edge that would push her over similarly costed creatures.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc199_zvkg3er9sy.jpg) 
+![](https://i.ormos.uk/f9/0f/f90f9b3913b32de399dda43b24825110808261058fcadaaa4406e89e8697c08c.jpg)
 
   
 
 Yeva is a 4/4 (although in Duels she will actually be a 4/5 until the first patch) which are stats that are neither puny nor out-of-this-world. The 4-power green creature that probably sees the most play in Standard (excluding transformed Werewolves and Wolfir Silverheart) is Thrun, the Last Troll, and he has proved plenty playable.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc199_rzswglp3fk.jpg) 
+![](https://i.ormos.uk/1a/b7/1ab722f4adfe769d428b43f4bf4ed9c531f347f1b13b3e3515e22fac30c8c1e3.jpg)
 
   
 
@@ -282,7 +282,7 @@ There are also a couple other routes you could go with a deck like this. If soul
 
 Just like in ***Magic** 2011* and *2012* with the Planeswalker-referencing cards like Ajani's Pridemate and Liliana's Specter, in ***Magic** 2013* we're doing the same thing to the five legendary creatures! Each legendary creature has a card at common or uncommon that is good on its own, but even better with the legend on the battlefield.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc199_uem224i1uq.jpg) 
+![](https://i.ormos.uk/9c/d0/9cd0f60baf1bc363a9aac2064044825ed91ac375cdf352c5159ae5154b9e06b6.jpg)
 
 Yeva's Forcemage | Art by [Eric Deschamps](https://web.archive.org/web/20120612000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Eric+Deschamps%22])
 

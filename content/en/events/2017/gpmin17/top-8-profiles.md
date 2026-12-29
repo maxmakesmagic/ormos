@@ -76,7 +76,7 @@ The Top 8 is more than just a pile of cards. It's the players that piloted those
 * * *
 
   
- **![](http://media.wizards.com/2017/events/gpmin17/gpMinn17_BradNelson.jpg)Name:** Brad Nelson 
+ **![](https://i.ormos.uk/5e/fa/5efa6699a5514c349e7e4049217c4f60bf1873bbccbc53b796db824d8a5ac0c4.jpg)Name:** Brad Nelson
 
 **Age:** 31 
 

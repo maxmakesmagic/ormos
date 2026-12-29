@@ -84,7 +84,7 @@ The game took a while, but it was essentially over after the second [Courser of 
 
 Ulanov had a nice start with [Akroan Crusader](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Crusader), [Monastery Swiftspear](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear), and [Foundry Street Denizen](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foundry+Street+Denizen) over his first two turns. Scheid, in the meantime, was able to use his mana to efficiently trade for those threats, as [Elvish Mystic](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) blocked one creature and [Lightning Strike](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) took out another. 
 
-![](http://media.wizards.com/2014/events/gpla14/Daniel%20Scheid.JPG)
+![](https://i.ormos.uk/bf/55/bf55847093043eb7fac749a59c9d493545639991b409b9325d88a461afab9255.jpg)
 
   
 
@@ -106,7 +106,7 @@ Having his defense locked up, Scheid once again merely needed a way to win the g
 
 Daniel Scheid is your Grand Prix Los Angeles 2014 champion!
 
-![](http://media.wizards.com/2014/events/gpla14/Scheid%20-%20Group%20Shot.jpg)
+![](https://i.ormos.uk/54/73/5473532fdd1ea991fcb7b156b20ac25a162aff9a36257bc7672a1825a33662b6.jpg)
 
   
 

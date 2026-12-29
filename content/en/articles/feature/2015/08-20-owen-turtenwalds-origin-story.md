@@ -65,7 +65,7 @@ Starting off the 2014-15 Premier Play season with a win at a Team Limited Grand 
 
 Turtenwald has had a season that is best described as consistent. That consistently includes an 11th place finish at Pro Tour *Khans of Tarkir* which, when combined with his slew of 11-4 finishes at this season's Grand Prix alongside his win at Grand Prix Portland, ensured a steady stream of Pro Points on his way to locking up a World Championship seat as one of the at-large invitations.
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_turtenwald.jpg)  
+![](https://i.ormos.uk/39/35/39353f58c4930cbc781d5d9533c8cca71b0741608e888bd9442bb31c23a4a8ce.jpg)\
 *2015 World Championship Competitor Owen Turtenwald.*
 
 Turtenwald's roots with the game took place at a young age, of which he has only so much recollection of.

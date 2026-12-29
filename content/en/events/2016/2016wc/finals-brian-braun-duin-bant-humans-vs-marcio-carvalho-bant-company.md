@@ -64,7 +64,7 @@ As the crowd gathered and the chants began in the Paramount Theatre in Seattle, 
 
 But both Márcio Carvalho and Brian Braun-Duin were here. It was their names that blared over the loudspeaker as they strode onto the expansive stage in front of hundreds of cheering spectators.
 
-![](http://media.wizards.com/2016/events/2016wc/WC-20160901-479.jpg)  
+![](https://i.ormos.uk/2e/37/2e37d6defe45eb72eed52fdb635fe3e2df0b1c023bb3934c5d21e971e1d43348.jpg)\
 *These gorgeous trophies would soon have new owners—but who would claim the year's greatest honor?*
 
 For Carvalho, it was an experience he described as the culmination of a *Magic* career spanning nearly two decades. From his debut Grand Prix appearance sixteen years ago to his pair of career Pro Tour Top 8s, the Portuguese pro had seen the highs and lows of *Magic.* But no high could match the World Championship final.
@@ -85,7 +85,7 @@ With so much riding on this one match, neither player was about to make small ta
 
 And the first game was a race worthy of *Kaladesh,* the newest set revealed at the event. A [Sylvan Advocate](https://web.archive.org/web/20160905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate) from Carvalho ran headfirst into a pair of [Lambholt Pacifist](https://web.archive.org/web/20160905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lambholt+Pacifist)s from Braun-Duin, who had a pair of creatures but no third land. It was a precarious position, but one Braun-Duin could pull out of given a few turns behind his [Lambholt Butcher](https://web.archive.org/web/20160905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lambholt+Butcher)s.
 
-![](http://media.wizards.com/2016/events/2016wc/WC-20160904-689.jpg)  
+![](https://i.ormos.uk/d2/13/d213a9d6180c46d4e89feae5763a07b0d1e1d895945b4d76186ea313f7f41a18.jpg)\
 *Brian Braun-Duin hoped to stabilize behind his wall of Werewolves.*
 
 Carvalho didn't give him that opportunity. [Declaration in Stone](https://web.archive.org/web/20160905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Declaration+in+Stone) removed both Werewolves, giving Braun-Duin a pair of Clues that helped find a third land but left him far behind on board. When a [Spell Queller](https://web.archive.org/web/20160905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller) from Carvalho ate an attempted [Reflector Mage](https://web.archive.org/web/20160905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage) from Braun-Duin, the pair was quickly off to the second game.
@@ -102,7 +102,7 @@ An early [Dromoka's Command](https://web.archive.org/web/20160905000000/https://
 
 While neither player's life total would change for another hour, the board never stopped changing in between. Both players began to clutter the board with creatures, trying to establish control and never fully succeeding, with trades happening furiously as both players jockeyed for position to land a bomb.
 
-![](http://media.wizards.com/2016/events/2016wc/WC-20160904-775.jpg)  
+![](https://i.ormos.uk/38/90/3890aa81a4d2fef9fa3bdfddb83705ec103a87b780ae5b7c8038ff828846a517.jpg)\
 *Both players concentrated intently on the increasingly complicated board state as Game 3 drew on longer and longer.*
 
 It was Braun-Duin who found the first one, resolving [Tamiyo, Field Researcher](https://web.archive.org/web/20160905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tamiyo%2C+Field+Researcher) and ticking it up to discourage Carvalho from attacking. While the gamut held off some of the Portuguese pro's creatures, it didn't stop him from continually pressuring the Tamiyo thanks to a steady stream of creatures from his own [Nissa, Sage Animist](https://web.archive.org/web/20160905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Sage+Animist). While Carvalho succeeded in keeping Tamiyo off an ultimate and limiting Braun-Duin's creatures, he couldn't quite finish off the pesky planeswalker, thanks in large part to a first-striking [Knight of the White Orchid](https://web.archive.org/web/20160905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+White+Orchid) that had grown large due to [Thalia's Lieutenant](https://web.archive.org/web/20160905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%27s+Lieutenant)s and [Dromoka's Command](https://web.archive.org/web/20160905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command)s.
@@ -113,7 +113,7 @@ Braun-Duin went for [Dromoka's Command](https://web.archive.org/web/201609050000
 
 But in a World Championship–defining moment, Braun-Duin had a second [Dromoka's Command](https://web.archive.org/web/20160905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command), adding a counter to the [Reflector Mage](https://web.archive.org/web/20160905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage) and having a spare [Thalia's Lieutenant](https://web.archive.org/web/20160905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%27s+Lieutenant) fight with Carvalho's [Tireless Tracker](https://web.archive.org/web/20160905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker) and trade off. That meant that when the dust settled on the original [Dromoka's Command](https://web.archive.org/web/20160905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command), it was a 5/6 [Reflector Mage](https://web.archive.org/web/20160905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage) fighting with a 5/5 [Archangel Avacyn](https://web.archive.org/web/20160905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn)—an exchange that broke Braun-Duin's way and kept him in the match.
 
-![](http://media.wizards.com/2016/events/2016wc/WC-20160904-771.jpg)  
+![](https://i.ormos.uk/a7/4f/a74f6b0871513430b4cb2d2d2d719f0bf7fd56fa36e08a707b031001587a1876.jpg)\
 *Three [Dromoka's Command](https://web.archive.org/web/20160905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command)s later, Márcio Carvalho needed to find a way back into Game 3.*
 
 Yet the game was still far from over. Carvalho untapped and refilled his own board, and although Braun-Duin found [Nissa, Sage Animist](https://web.archive.org/web/20160905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Sage+Animist), a large attack step from Carvalho several turns later finally took down both planeswalkers. Despite everything, it was Carvalho who was back in control of the game.
@@ -134,7 +134,7 @@ Carvalho did his best to make sure that didn't happen, sacrificing Nissa to the 
 
 To close that window, Braun-Duin turned to the best card in his deck: [Collected Company](https://web.archive.org/web/20160905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company). He cast it on his main phase two turns in a row, finding just enough creatures to stave off a lethal attack from Carvalho.
 
-![](http://media.wizards.com/2016/events/2016wc/WC-20160904-762.jpg)  
+![](https://i.ormos.uk/16/d9/16d94d209a80220c0a129f52954358d1e40f3d744b3f207e9f8fc3251a0f7f37.jpg)\
 *Brian Braun-Duin stayed calm, refusing to let Carvalho slip the Noose around him.*
 
 With the immediate danger passed, the players settled into a stalled board state reminiscent of the previous game. Again it became of a game of which player would find their game-breaking card first. Braun-Duin hoped it would be a [Collected Company](https://web.archive.org/web/20160905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) he found on the top of his deck, but when the top six cards revealed zero creatures, his Company paled in comparison to the [Gideon, Ally of Zendikar](https://web.archive.org/web/20160905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) that hit the field for Carvalho. Gideon was not enough to win outright, but enough to hold off a [Thalia's Lieutenant](https://web.archive.org/web/20160905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%27s+Lieutenant) that had grown all the way to a 10/10.
@@ -155,6 +155,6 @@ Third draw. Nothing.
 
 And that was that. Carvalho extended his hand and congratulated Braun-Duin on becoming the 2016 *Magic* World Champion.
 
-![](http://media.wizards.com/2016/events/2016wc/WC-20160904-934.jpg)
+![](https://i.ormos.uk/ce/77/ce771ba4f97f40f67d7a10df026b2580f531e08409bfd591459668a649b41edc.jpg)
 
 **Congratulations to Brian Braun-Duin, the 2016 *Magic* World Champion!**

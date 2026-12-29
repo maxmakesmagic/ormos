@@ -60,7 +60,7 @@ Players earn the right to attend, and some have even qualified multiple times. O
 
 One method to qualify is to win the *Magic Online*Championship. That's how the third-ranked Reid Duke first arrived to the World Championship in 2012.
 
-![](http://media.wizards.com/2014/events/2014WC/duke_wc.jpg)
+![](https://i.ormos.uk/c7/c6/c7c6e61c3df40a4dcfb66d08d74ad7177ef6add78ff0bffbe2fcac9662a5c4e3.jpg)
 
 *Third-ranked Reid Duke has had very polarizing finishes in the last two World Championship events, as the pursuit of wins continues to motivate him each and every year.*
 
@@ -74,7 +74,7 @@ Seattle, Amsterdam, and now Nice: Where in the world has Duke enjoyed playing th
 
 The 2012 World Championship is notable for many reasons but two of the more salient points were that it was the first time the winner was qualified for the following year's championship, and its winner came into both the 2012 and 2013 events well over-qualified for his place in the biggest event of the year. The ninth-ranked Yuuya Watanabe is a legend not just in the Japanese *Magic* community but pros players at large, with multiple Player of the Year titles, Pro Tour Top 8s, national championships, Grand Prix wins, and a victory at the 2012 World Championship. Pithy understatement aside, Watanabe's consistency in the game is terrifying, unless he's your World *Magic* Cup captain three years running.
 
-![](http://media.wizards.com/2014/events/2014WC/watanabe_wc.jpg)
+![](https://i.ormos.uk/54/b5/54b52b42f008c8abbac4b25471043c830df2b4e9639af54cc3e6b305a8b2d59a.jpg)
 
 *Yuuya Watanabe's utterly insane consistency since he exploded onto the Pro Tour scene ensures little shock that he has qualified for the World Championship for a third year in a row.*
 
@@ -90,7 +90,7 @@ Consistency of the highest orders is one of the harder ways to qualify for the W
 
 It's through phenomenal consistency that twentieth-ranked Josh Utter-Leyton reached the 2012 and 2014 World Championships, earning a Player of the Year title himself for the 2013 in between.
 
-![](http://media.wizards.com/2014/events/2014WC/wrapter_wc.jpg)
+![](https://i.ormos.uk/80/b6/80b6d12760e8417f4e2c9551b674e057cba450d9cef291000b1f928de0e0fd64.jpg)
 
 *One of the most consistent players from the United States in the last three years is Josh Utter-Leyton, and it is through that consistency that has ensured his third qualification in a row for the World Championship.*
 

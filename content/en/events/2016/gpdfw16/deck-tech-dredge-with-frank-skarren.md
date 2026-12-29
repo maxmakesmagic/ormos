@@ -69,7 +69,7 @@ Just like that, Dredge is back.
 
 “Most of the time it feels like you're not even playing the same game,” explained Frank Skarren, who was off to a 5-0 start with the deck. “You're just cycling through your deck while your opponents sit their and flip through their cards. Even in games where they have graveyard hate you can still beat it.”
 
-**![](http://media.wizards.com/2016/events/gpdfw16/GP_DFW16_Dredge1.jpg)**
+**![](https://i.ormos.uk/49/72/4972a5f972e8a2a860d2e29daa7e94e65ac7729cc492ada514ad70ea25c8ddd5.jpg)**
 
 The former terror of both Legacy and Extended has now firmly lodged itself in Modern. Fueled by a litany of enablers like [Insolent Neonate](https://web.archive.org/web/20161105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insolent+Neonate), [Faithless Looting](https://web.archive.org/web/20161105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting) and newest addition [Cathartic Reunion](https://web.archive.org/web/20161105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathartic+Reunion) — “hugs” as it is commonly called — Dredge has the potential to move up to 30 cards from its library to the graveyard by the end of the second turn thanks to its namesake cards in [Golgari Grave-Troll](https://web.archive.org/web/20161105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Grave-Troll) and [Stinkweed Imp](https://web.archive.org/web/20161105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stinkweed+Imp).
 
@@ -79,7 +79,7 @@ That's when the fun begins. [Narcomoeba](https://web.archive.org/web/20161105000
 
 What the creatures start, the [Conflagrate](https://web.archive.org/web/20161105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conflagrate) engine finishes. The perfect card for the deck, [Conflagrate](https://web.archive.org/web/20161105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conflagrate) can take down dangerous creatures early or finish off opponents late with enough open mana. While the front half of the card is good, the back half is even better. It functions as an additional discard outlet for dredge cards, but also pairs perfectly with [Life from the Loam](https://web.archive.org/web/20161105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) to fill the hand and then cast [Conflagrate](https://web.archive.org/web/20161105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conflagrate) for huge totals. Just when opponents are finally getting set up to handle the parade of 2/1s and 3/3s, [Conflagrate](https://web.archive.org/web/20161105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conflagrate) comes over the top to finish them off.
 
-**![](http://media.wizards.com/2016/events/gpdfw16/GP_DFW16_Dredge2.jpg)**  
+**![](https://i.ormos.uk/ac/cc/accc4b573ead272724c1af21e433ccbdf93ede42678bdfe1474bb2348b81c9d2.jpg)**\
 *Two-time Grand Prix winner Frank Skarren was off to a hot 5-0 start with Dredge in Dallas-Fort Worth.*
 
 It's not possible to talk about a graveyard-focused deck like Dredge without also talking about the hate cards it must fight through. [Relic of Progenitus](https://web.archive.org/web/20161105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relic+of+Progenitus), [Rest in Peace](https://web.archive.org/web/20161105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rest+in+Peace), [Tormod's Crypt](https://web.archive.org/web/20161105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormod%27s+Crypt), [Grafdigger's Cage](https://web.archive.org/web/20161105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grafdigger%27s+Cage) and more are prevalent throughout the room, as players lean on the powerful cards to try and shut down the graveyard deck.
@@ -90,7 +90,7 @@ Only problem is, they don't always work.
 
 “I don't usually play the boogeyman deck of the format, but this weekend I went for it. I think a lot of the pros are aware of how good the deck is, but the general populace may not be yet. But Dredge is the real deal.”
 
-**![](http://media.wizards.com/2016/events/gpdfw16/GP_DFW16_Dredge3.jpg)**
+**![](https://i.ormos.uk/2e/d8/2ed8522cea7d1fe5e8e3c0f88de50e72c30494c0a46b8ff2439282def8a1a013.jpg)**
 
   
 

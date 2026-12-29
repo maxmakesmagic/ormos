@@ -62,7 +62,7 @@ render_recovery: []
 ---
 *The Lost Caverns of Ixalan* has been out since November 17, and on November 26–27 you'll have the opportunity to put your skills in the set's Limited formats to the test and possibly even win some prizes—up to $2,000 and an invitation to the December 9–10 Qualifier Weekend!
 
-![Arena Open The Lost Caverns of Ixalan, November 25–26, Battle to the Bone](https://media.wizards.com/2023/images/daily/splash_lci_arenaopen.jpg) 
+![Arena Open The Lost Caverns of Ixalan, November 25–26, Battle to the Bone](https://i.ormos.uk/60/a3/60a3e1cdecad81948e3279dcdd8a7e68b1681ce15ef0a143d843cc9d96f69ad2.jpg)
 
 Before we go spelunking for all the Arena Open event specifics, we need to light our lanterns and map out a few important details:
 
@@ -96,7 +96,7 @@ You may enter Day 1 events as many times as you like, but you can only claim one
 *   **Rewards**:
     *   Entry reward: Kellan, Daring Traveler avatar
 
-![Kellan, Daring Traveler art for the MTG Arena avatar entry reward](https://media.wizards.com/2023/images/daily/mi2owr1ylcr7.jpg) 
+![Kellan, Daring Traveler art for the MTG Arena avatar entry reward](https://i.ormos.uk/3a/97/3a97f1a469aaec413e6ab2cab408f1da699093110ed428539d4ef266c700ca92.jpg)
 
 Kellan, Daring Traveler (Avatar)
 

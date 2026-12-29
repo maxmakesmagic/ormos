@@ -261,8 +261,8 @@ If you want to simply put on a show, you can always try and built a deck that en
 
 However, what about all of those free enchantments? You know—the Leylines.
 
-![](http://media.wizards.com/2015/images/daily/RC20150623_qrc26iaanv.png)  
-![](http://media.wizards.com/2015/images/daily/RC20150623_0dpp0l2gye.png)
+![](https://i.ormos.uk/9f/98/9f983977f33990ba06f1e43e510c98800abd6e0e031249b5dea8c11a51fef597.png)\
+![](https://i.ormos.uk/cf/d3/cfd35683ce50001a9196f1e5cff47a3728f5d4381983c0d61705c6f65ad400d8.png)
 
 These are enchantments that enter the battlefield for free if you draw them in your opening hand. Surely that should do a pretty good job of stocking up the board so that Starfield can kill your opponent!
 

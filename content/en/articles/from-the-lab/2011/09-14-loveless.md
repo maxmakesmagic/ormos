@@ -85,7 +85,7 @@ Only Shallow
 
 There are a couple things I need to keep in mind about Heartless Summoning before I begin. First, it costs two mana. The ideal mana-curving play, then, would be to cast a five-drop creature of some sort of terrifying nature. It would roll out for only three mana! Of course, it'll be weakened by my heartlessness, so it should have a toughness greater than one.
 
-![](http://media.wizards.com/images/magic/daily/ftl/fygdfhgjkhnilujduyfjbgjsndthjgfhj.jpg)
+![](https://i.ormos.uk/f0/8c/f08c5c3b96110e3210897b1de76ce961140a7096b6e192e5e048d20656fa2f93.jpg)
 
 Heartless Summoning | Art by [Anthony Palumbo](https://web.archive.org/web/20110914000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=+[%22Anthony+Palumbo%22])
 
@@ -165,7 +165,7 @@ Mono Mania
 
 This fully black concoction jumbles together lots of the cool ![4 generic mana](/assets/mana/colorless4.svg)![Black mana](/assets/mana/black.svg) or ![3 generic mana](/assets/mana/colorless3.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg) cards. [Magus of the Coffers](https://web.archive.org/web/20110914000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Coffers) seems fun; [Drana, Kalastria Bloodchief](https://web.archive.org/web/20110914000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drana%2C+Kalastria+Bloodchief) seems extra fun... with extra mana! The deck really found its direction when I reread [Reaper of Sheoldred](https://web.archive.org/web/20110914000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+of+Sheoldred). The Reaper never really impressed me during its debut some four or five months ago. Due to the amount of quality black infect creatures to reduce with Heartless Summoning, however (I'm thinking full doses of [Skithiryx, the Blight Dragon](https://web.archive.org/web/20110914000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skithiryx%2C+the+Blight+Dragon) and [Hand of the Praetors](https://web.archive.org/web/20110914000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+the+Praetors)), I decided to go Phyrexian.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl160_sheoldred.jpg)  
+![](https://i.ormos.uk/92/d9/92d94550a8c3012d8a6627eb0bde208f19a8cb702c4bcf16237d38906a02b67b.jpg)
 
 There are some fun artifact creatures with infect as well. [Core Prowler](https://web.archive.org/web/20110914000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Core+Prowler) is nice, and if you have double Summonings, it acts as a free proliferate. [Necropede](https://web.archive.org/web/20110914000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropede) is a dependable two-drop that can be a free -1/-1 counter on something post-Heartlessness. But the best is, as always, [Corpse Cur](https://web.archive.org/web/20110914000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpse+Cur). Great freaking card. With two Summonings on the pitch, you can cast one, return one in your graveyard, and repeat ad infinitum. [Hand of the Praetors](https://web.archive.org/web/20110914000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+the+Praetors) turns your infinite heartlessness into cruel toxic victory.
 

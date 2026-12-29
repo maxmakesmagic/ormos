@@ -64,7 +64,7 @@ These were some of the first words the two-time Pro Tour Top 8 finisher, Grand P
 
 It's an open secret that Matej plans to retire from competitive play after this Pro Tour. The man whose face is synonymous with European *Magic* coverage, Cabin Crew from years ago, Team EUreka now, and countless European community engagements will be headed to greener pastures. He plans to remain on coverage, but the competitive realm is not for him anymore. As with any decision of this magnitude, Matej's emotions are mixed.
 
-![](http://media.wizards.com/2016/events/ptsoi/matej_bigz_1.jpg)  
+![](https://i.ormos.uk/9f/ab/9fabddeec69b029541305fc001f6d977b38ed9f12636a9cd7a88653a0bb789d6.jpg)\
 *Matej Zatlkaj has come full circle in a long, tenured career as a Magic pro. Now, it has come time for him to make a difficult decision.*
 
 "I've been going through a lot lately, and have been talking with a lot of people about this," he told me. But in many ways, Matej was being active analytically rather than competitively. It's not so much a change as it is a return and understanding of who he was all along.
@@ -129,4 +129,4 @@ Maybe he's gone. Maybe we'll only see him in front of the camera, talking about 
 
 Until that point, we'll just watch him in front of the camera. Next time you see him, go up and say hello. And congratulate him on a *Magic* career worth celebrating. He'll look you back in the eye, tell you, "Thank you. That means a lot," and mean it completely.
 
-![](http://media.wizards.com/2016/events/ptsoi/matej_bigz_2.jpg)
+![](https://i.ormos.uk/de/78/de7841a475b635acfc7321a23affe689abbb740e65427032002317da382a41e8.jpg)

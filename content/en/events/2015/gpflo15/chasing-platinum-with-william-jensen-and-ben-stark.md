@@ -62,7 +62,7 @@ I wanted to know how much their decision to make the trip to Florence was influe
 
 Jensen admitted that his main reason for making the trip was the chance to lock up Platinum, though. At the time of this writing, he was just two more wins away from accomplishing that goal. He couldn't have been much happier and thought that the odds were in his favor, considering he was playing with two of the best Limited players in the world.
 
-![](http://media.wizards.com/2015/events/gpflo15/GPFLO15_platinum.jpg)  
+![](https://i.ormos.uk/5f/ee/5feecdc3b687b98d3c662fd1718b89b4d9edbd97108d69bf09eb9c5e1e17ebd7.jpg)\
 *Left to right: (14) William "Huey" Jensen, Ben Stark*
 
 Unlike Jensen, Stark had already scored points in six Grand Prix. So he needed an even better finish for it to have a positive effect on his Pro Point total. Since two of his finishes were one-pointers, however, he felt rather good about his chances. Heading into the tournament, he considered the "expected value" and found it to be positive.

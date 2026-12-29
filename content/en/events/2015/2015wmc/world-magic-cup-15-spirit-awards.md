@@ -56,7 +56,7 @@ The spirit of the game is more than about winning. It's about being a positive p
 
 # Dominican Republic
 
-![](http://media.wizards.com/2015/events/2015wmc/2015wmc_dominican-republic.jpg)  
+![](https://i.ormos.uk/cc/7d/cc7d13b55f2f1b9afbe61087388fef5d46fd90824b8a337552ccdb33745341f9.jpg)\
 *Team Dominican Republic, captained by Pedro Pappaterra*
 
 Pedro Pappaterra, Josue Abreu, Juan Rafael Almanzer, and Ronald Rodriguez represent the Dominican Republic, which shares the island of Hispaniola with Haiti to its west. The team has chosen the traditional garb of the local coconut vendor to stand out from the World *Magic* Cup crowd.
@@ -65,7 +65,7 @@ Pedro Pappaterra, Josue Abreu, Juan Rafael Almanzer, and Ronald Rodriguez repres
 
 # Panama
 
-![](http://media.wizards.com/2015/events/2015wmc/2015wmc_panama.jpg)  
+![](https://i.ormos.uk/47/49/4749ffccef3ce3e9de5c3ed8c8f37dc20fe726e4936666f651ed3f804f204290.jpg)\
 *Team Panama, captained by Claro Renderos*
 
 Claro Renderos, Omar Sanjur, Joel Enrigue Arauz, and Ivan Oro Ortiz traveled to Spain from tiny Panama, which snakes from the south of Costa Rica to the north of Colombia, joining the two American landmasses together. The four brought with them amazing, multicolored Panamanian masks to strike fear into the heart of their opponents.
@@ -74,7 +74,7 @@ Claro Renderos, Omar Sanjur, Joel Enrigue Arauz, and Ivan Oro Ortiz traveled to 
 
 # Scotland
 
-![](http://media.wizards.com/2015/events/2015wmc/2015wmc_scotland.jpg)  
+![](https://i.ormos.uk/59/64/59648dafc3fd036796e6c474673b3b2addffa18a15f1e7b01f7e0ad33f68c5c8.jpg)\
 *Team Scotland, captained by Stephen Murray*
 
 Stephen Murray, Ray Doyle, Martin Clement, and Grant Hislop have donned the plaid this year as a team. Scotland has the proud record of making Day Two of every World *Magic* Cup to date, and though the team has less Pro Tour experience than their competitors, Scotland has continually proven to punch above its weight at this international event.

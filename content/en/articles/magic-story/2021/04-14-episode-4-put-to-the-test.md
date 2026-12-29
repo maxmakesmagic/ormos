@@ -98,7 +98,7 @@ Outside, Will stumbled into a scene of utter chaos. The crowd, joined by more an
 
 No—not shapes. Creatures.
 
-![Mage Hunters' Onslaught](https://media.wizards.com/2021/images/daily/c4rd4r7_Ydu23Dysdii.jpg)
+![Mage Hunters' Onslaught](https://i.ormos.uk/8b/5a/8b5a21c53481c32f0cc85e78d2aee189808223e288c6b9fec16e5779027b81e8.jpg)
 
 [Mage Hunters' Onslaught](https://web.archive.org/web/20210414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mage+Hunters%27+Onslaught) | Art by: [Lie Setiawan](https://web.archive.org/web/20210414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Lie%20Setiawan%22%5D)
 
@@ -154,7 +154,7 @@ Dean Kianne's face twisted in horror. "All of them? I've never seen magic like t
 
 "There's always a spell," muttered Liliana. She extended her hand and black threads of magic shot out from the tips of her fingers, but before they could make contact with him, one of the creatures threw itself in the way. The spell burrowed into its shell, making its chitin crack and crumble to dust.
 
-![Defend the Campus](https://media.wizards.com/2021/images/daily/c4rd4r7_sye27D6sdD.jpg)
+![Defend the Campus](https://i.ormos.uk/0f/c4/0fc4316a2ecb7171f144f3ee7de43f0e10404063e1f38181cdc87d0463409722.jpg)
 
 [Defend the Campus](https://web.archive.org/web/20210414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Defend+the+Campus) | Art by: [Izzy](https://web.archive.org/web/20210414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Izzy%22%5D)
 
@@ -174,7 +174,7 @@ Will ran. He ran as fast as he could, trying not to think about the horrifying c
 
 He bounced off the second creature's shell as it whipped one claw at him, nicking his uniform but missing anything important. Falling to the ground, he rolled to one side as another claw buried itself in the earth where his head had been a moment before. Will stuck out his arms blindly, making contact with its armor-plated midsection, and drew the heat from it so fast a crack split through the middle of the shell. The creature fell back, screeching, but by then the other one had gotten up and was scuttling toward him.
 
-![Mage Hunter](https://media.wizards.com/2021/images/daily/c4rd4r7_dY3762DseE.jpg)
+![Mage Hunter](https://i.ormos.uk/8d/2f/8d2f5fcfe8c7c644bacc61d3b41e0f2a0f2887b2042dd740f6f4bc9483c6b037.jpg)
 
 [Mage Hunter](https://web.archive.org/web/20210414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mage+Hunter) | Art by: [Mathias Kollros](https://web.archive.org/web/20210414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Mathias%20Kollros%22%5D)
 
@@ -312,7 +312,7 @@ Will only stared as she continued down the tunnel.
 
 Extus rested one hand on the smooth, cool wood of the double doors leading to the Hall of Oracles. They had been locked, but thankfully, the Oriq attack had happened too quickly for any wards to be activated and set in place. With a brief exertion of will, he blasted the doors off their hinges and stepped inside.
 
-![Hall of Oracles](https://media.wizards.com/2021/images/daily/c4rd4r7_D36D6sEpId.jpg)
+![Hall of Oracles](https://i.ormos.uk/ad/b9/adb9fca2f135e9141e2970e1737511f021e9bc0fdae9571761d59a92917e8d03.jpg)
 
 [Hall of Oracles](https://web.archive.org/web/20210414000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hall+of+Oracles) | Art by: [Piotr Dura](https://web.archive.org/web/20210414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Piotr%20Dura%22%5D)
 

@@ -89,7 +89,7 @@ Booster Draft (or just "Draft") is like [Sealed Deck](/en/articles/feature/2014/
 
 In Sealed Deck you open six packs and in Booster Draft you only open three. Nevertheless, the total number of cards that you *see* in a draft is much higher than in Sealed Deck. Since you have the flexibility of choosing which cards you think will be best for your deck, in a way, your total pool of cards is much larger in a draft than it is in Sealed Deck.
 
-![](http://media.wizards.com/2015/images/daily/LO20150803_Draft-Set.png)
+![](https://i.ormos.uk/83/f0/83f0085ddcebe39a02c33bc81c3c3e536ef1a51957ff58735c51d08b6a468326.png)
 
 This means that you can expect Draft decks to be slightly better, more powerful, faster, and (most importantly) more focused than in Sealed Deck. You can choose all of your cards to work toward one concerted strategy. Things will never be as extreme as Constructed, but your Draft decks might fit the mold of an aggro deck or a control deck depending on the choices you make.
 
@@ -101,7 +101,7 @@ This means that you can expect Draft decks to be slightly better, more powerful,
 
 Synergy can exist between two cards (sometimes called a *combo)*, like in the case where [Act of Treason](https://web.archive.org/web/20150803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Act+of+Treason) lets you sacrifice your opponent's creature to a [Nantuko Husk](https://web.archive.org/web/20150803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk). A single card can have synergy with the rest of your deck—say [Shaman of the Pack](https://web.archive.org/web/20150803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaman+of+the+Pack) in a deck with lots of Elves. Or, perhaps the best case of all is that synergy is built into your deck on the whole. Let's say your deck features a lot of cheap creatures with renown and a lot of combat tricks to help you keep attacking. In this case, your deck has a clear plan and all of your cards are working toward this plan. Your combat tricks will help you force through your renown creatures, and all of your cheap creatures will give you ample opportunities to use your combat tricks effectively.
 
-![](http://media.wizards.com/2015/images/daily/C-C-C-Combo.png)
+![](https://i.ormos.uk/1c/6d/1c6d5ed932144d561751a44f28798c7a10ffbbda28be78fb32c697b636a2b70a.png)
 
 *Photo courtesy Christian Calcano, Grand Prix Dallas/Fort Worth*
 
@@ -153,7 +153,7 @@ Staying open means looking for opportunities. For example, let's say you open [A
 
 Even more important is the ability to find an *open color.* Now let's say that *I'm* the one who opens the [Avaricious Dragon](https://web.archive.org/web/20150803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avaricious+Dragon) instead of you. I'd decided early in the draft that I was going to draft white-green, and so I pass the Dragon right along to you. If you're able to correctly identify that I'm not drafting red, then you have the ability to get that Dragon along with every other good red card that I'm going to pass you over the course of the draft.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Avaricious-Dragon.jpg)
+![](https://i.ormos.uk/a5/af/a5af4414f15329f3b73efcfec7dc8d358262b8706c73bd94f84f200e9b4aae63.jpg)
 
 [Avaricious Dragon](https://web.archive.org/web/20150803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avaricious+Dragon) | Art by [Chris Rahn](https://web.archive.org/web/20150803000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Chris+Rahn%22%5D)
 
@@ -191,7 +191,7 @@ I'm hesitant to mention *counterdrafting* in *Level One* because it's a relative
 
 To *counterdraft* means to spend a pick simply taking a card out of the draft, so no one else can have it. Return to the example where I'm drafting white-green and I open [Avaricious Dragon](https://web.archive.org/web/20150803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avaricious+Dragon). If I were to pick it, not with the intention of putting it in my deck, but simply so that you won't get it, then I'm counterdrafting.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Faerie-Miscreant.jpg)
+![](https://i.ormos.uk/e7/a6/e7a64884b3a16342dcbbd1202a38039a5be15e1c6f87db0db7cbf2eaf00442a0.jpg)
 
 [Faerie Miscreant](https://web.archive.org/web/20150803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faerie+Miscreant) | Art by [Steven Belledin](https://web.archive.org/web/20150803000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Steven+Belledin%22%5D)
 

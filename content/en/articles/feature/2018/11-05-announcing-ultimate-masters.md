@@ -65,7 +65,7 @@ We're not quite done with our 25th Anniversary yet! We've got one more trick up 
 
 Announcing *Ultimate Masters*. And it's coming soon. Very soon.
 
-![](https://media.wizards.com/2018/images/daily/QVzgfnO2CP.png)
+![](https://i.ormos.uk/46/14/46143d734e504a64c4f656634fc71a9f18eb063b3d32d95041f36aad45d3b29c.png)
 
 ***Ultimate Masters***
 
@@ -87,7 +87,7 @@ Now, on to that box topper. Or should I say, those box toppers. All 40 of them.
 
 Every box will come with a sealed pack containing a single box topper, sealed inside the box. The pack will look a little something like this:
 
-![Box topper pack](https://media.wizards.com/2018/images/daily/yYzOvwdR8g.png)
+![Box topper pack](https://i.ormos.uk/63/61/6361cf006ab31accfd0e576ef5da2bc94c7d6660f56a83dad4a10c3604fc4426.png)
 
 Open it up, and you'll get one of 40 different cards (you can check out the list below) with extended art, like this:
 
@@ -103,7 +103,7 @@ Note that the box toppers will be distributed by treasure chests on *Magic Onlin
 
 The packaging for *Ultimate Masters* will look a little something like this.
 
-![UMA Box](https://media.wizards.com/2018/images/daily/NMCPJnPzTy.png)
+![UMA Box](https://i.ormos.uk/1f/18/1f1808e77c695efed527b0ba6b0b194782bf0b90205b4e2b64194b0f37e984de.png)
 
 Finally, yes, we want to acknowledge that *Ultimate Masters* has an MSRP (US only) higher than previous *Masters* products. We're sending the *Masters* series off in the style it deserves: *Ultimate Masters* is a limited run, premium set that is unique and collectible. We understand that it might not be for everyone. And that's okay. If you're looking for a unique, cool product with a collectible twist, then *Ultimate Masters* might be up your alley.
 

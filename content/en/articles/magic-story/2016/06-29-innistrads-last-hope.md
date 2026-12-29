@@ -88,7 +88,7 @@ Two demons still needed to die. But she had to make sure she wouldn't die hersel
 
 "Are we ready?" Liliana asked.
 
-![](http://media.wizards.com/2016/images/daily/cardart_M15_The-Chain-Veil.jpg)
+![](https://i.ormos.uk/2b/b7/2bb797c7167d57f1e15bdc7a1a892dec2bc14e91958110788bdda1a9b3b899ba.jpg)
 
 [The Chain Veil](https://web.archive.org/web/20160629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Chain+Veil) | Art by [Volkan Baga](https://web.archive.org/web/20160629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Volkan+Baga%22%5d)
 
@@ -124,7 +124,7 @@ Dierk glanced at Gared and tapped his mouth with gloved fingertips. "That is the
 
 Gared grinned. His larger eye shuttered for a moment like a reptile's. Dierk nodded to him, and he slammed down the big lever.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_wd8WtoTz6G.jpg)
+![](https://i.ormos.uk/5f/6b/5f6bf947bd88d43e9509a4be25dddd27d9e18bb58757fb4b157fba8994a4d9dc.jpg)
 
 Art by [Adam Paquette](https://web.archive.org/web/20160629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Adam+Paquette%22%5d)
 
@@ -182,7 +182,7 @@ Liliana tossed her crimson-dotted handkerchief aside and spiraled down the stair
 
 She heard and smelled them before she saw them—their guttural snarls and their slobbering, hungry whines. The reek of damp fur over the reek of blood.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_XKZHzY7L7M.jpg)
+![](https://i.ormos.uk/e0/e9/e0e9e6f97cdcbd4fbb5ae536931f9ec74f0f6a30fe28a66af1c62fc3655d7fdd.jpg)
 
 Art by [Joseph Meehan](https://web.archive.org/web/20160629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Joseph+Meehan%22%5d)
 
@@ -222,7 +222,7 @@ The door opened, and an imposing woman in an ornate gown—or possibly an ornate
 
 "She is not receiving human visitors," said the woman, flashing her fangs as she spoke. Her irises were black pits that seemed to smolder.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_qnO3ZHHec2.jpg)
+![](https://i.ormos.uk/c8/e8/c8e8907072b1c0eb4dbef1804b7586da2de013ad61039cbb5a17c5ec6a457517.jpg)
 
 Bloodhall Priest | Art by [Mark Winters](https://web.archive.org/web/20160629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mark+Winters%22%5d)
 
@@ -250,7 +250,7 @@ Olivia took Liliana's arm, floating next to her and drawing her deeper into the 
 
 They entered a broad gallery where elegant vampires stood or hovered at every staircase, every landing. Hundreds of eyes watched Liliana and her attendants as Olivia led them through the lower halls of the fortress. Every vampire that had ever held the name Voldaren seemed to be in the building, glowering in unison.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Indulgent-Aristocrat.jpg)
+![](https://i.ormos.uk/5c/ba/5cbaf5d508f8079d2d60ffe320b3df20e53677c095bc436a5b5f4302cb47d919.jpg)
 
 [Indulgent Aristocrat](https://web.archive.org/web/20160629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Indulgent+Aristocrat) | Art by [Anna Steinbauer](https://web.archive.org/web/20160629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Anna+Steinbauer%22%5d)
 
@@ -268,7 +268,7 @@ Liliana raised her eyebrows a millimeter.
 
 Liliana kept up with Olivia. "And now you're raising an army."
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Call-the-Bloodline.jpg)
+![](https://i.ormos.uk/f7/da/f7da6958c1d5a60d8a12ca4c653f22b174a40cfc5913621d71d4bf2d367e6744.jpg)
 
 [Call the Bloodline](https://web.archive.org/web/20160629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+the+Bloodline) | Art by [Lake Hurwitz](https://web.archive.org/web/20160629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lake+Hurwitz%22%5d)
 
@@ -294,7 +294,7 @@ Liliana felt claws dig into her arm. "We know it was you," Olivia hissed, sudden
 
 Sorin Markov turned around to face them. He wore hatred like a flamboyant suit.
 
-![](http://media.wizards.com/2016/images/daily/cardart_Sorins-Thirst.jpg)
+![](https://i.ormos.uk/6a/46/6a46c4ebf3091016d1b3d8e69fa827fe76f4f239b2b41b10b8dfff51d80cb005.jpg)
 
 [Sorin's Thirst](https://web.archive.org/web/20160629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%27s+Thirst) | Art by [Karl Kopinski](https://web.archive.org/web/20160629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karl+Kopinski%22%5d)
 
@@ -372,7 +372,7 @@ But she found herself walking down the hill, on a different path from the vampir
 
 She found herself passing another cemetery, and another. A little roadside shrine, a cursed iron-fenced diregraf, a mausoleum of honored cathar dead. Each time, she reached out. Each time, the dead obeyed her, wriggling themselves free from their rest and lurching along behind her.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_5Hvc6uRj7B.jpg)
+![](https://i.ormos.uk/9e/78/9e7865abe8660d1f2f7f035518871551a06e551b7975f8187813e108fd678542.jpg)
 
 Art by [Joseph Meehan](https://web.archive.org/web/20160629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Joseph+Meehan%22%5d)
 
@@ -396,7 +396,7 @@ The corpses did not seem warped—at least, no more warped than their disheveled
 
 "...last hope."
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_Hsa8OHnoib.jpg)
+![](https://i.ormos.uk/c0/3b/c03b7f045dd2a663b042a599165a4d71c1a3dde9fc0dc8b9b2a583d37f83bda8.jpg)
 
 Art by [Anna Steinbauer](https://web.archive.org/web/20160629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Anna+Steinbauer%22%5d)
 

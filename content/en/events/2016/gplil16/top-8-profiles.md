@@ -268,4 +268,4 @@ I wouldn't make any changes.
 
 [Flickerwisp](https://web.archive.org/web/20160828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flickerwisp), the best card in Modern.
 
-![](http://media.wizards.com/2016/events/gplil16/t8_all.jpg)
+![](https://i.ormos.uk/18/b7/18b7e96d71a82487e2b1d6b8585e48f9cd215c2d562d803a9954fbce6c7b262e.jpg)

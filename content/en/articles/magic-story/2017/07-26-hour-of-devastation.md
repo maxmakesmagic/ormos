@@ -74,7 +74,7 @@ render_recovery: []
 
 * * *
 
-![Damnation](http://media.wizards.com/2017/images/daily/cardart_HOU_INV_Damnation.jpg)
+![Damnation](https://i.ormos.uk/f0/84/f084f2fca4b28cb7ffed7f397c627c2670218aa88befc75e814bfb693e0d35e8.jpg)
 
 [Damnation](https://web.archive.org/web/20170726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation) | Art by [Zack Stella](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Zack+Stella%22%5d)
 
@@ -86,7 +86,7 @@ He did not expect to have both. One could not have everything. Not even Nicol Bo
 
 Everything Nicol Bolas wanted was entirely deserved.
 
-![Imminent Doom](http://media.wizards.com/2017/images/daily/cardart_HOU_Imminent-Doom.jpg)
+![Imminent Doom](https://i.ormos.uk/cc/69/cc69de1724538eef58f217aaa584c81453053a5f51ec2af0bfa2c91d92a004ad.jpg)
 
 [Imminent Doom](https://web.archive.org/web/20170726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imminent+Doom) | Art by [Daniel Ljunggren](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Daniel+Ljunggren%22%5d)
 
@@ -130,7 +130,7 @@ But simple plans wielded as the desperate last resort of the simple? The consequ
 
 * * *
 
-![Hour of Devastation](http://media.wizards.com/2017/images/daily/cardart_HOU_Hour-of-Devastation.jpg)
+![Hour of Devastation](https://i.ormos.uk/cf/89/cf894d29c921c8bbdee9e4edb424aee3265e67723ac65ccb0c7402227a81e020.jpg)
 
 [Hour of Devastation](https://web.archive.org/web/20170726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hour+of+Devastation) | Art by [Simon Dominic](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bSimon%5d+%5bDominic%5d)
 
@@ -188,7 +188,7 @@ Synapses crumbled. Pain blossomed. Insanity beckoned. A towering wave of darknes
 
 He felt himself being pulled across the Blind Eternities as the wave of darkness struck, and then he knew nothing at all.
 
-![Jace's Defeat](http://media.wizards.com/2017/images/daily/cardart_HOU_Jaces-Defeat.jpg)
+![Jace's Defeat](https://i.ormos.uk/a0/35/a035397703a12958fe28428c5f3ec895e69931860cf359100931aaca08240fce.jpg)
 
 [Jace's Defeat](https://web.archive.org/web/20170726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Defeat) | Art by [Kieran Yanner](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bKieran%5d+%5bYanner%5d)
 
@@ -280,7 +280,7 @@ She looked at Chandra, wondering if she would have to strike her down to survive
 
 It was one of the few times she agreed with that damned voice. She surrounded herself in a glowing nimbus of dark energy and vanished into the void, her tears finally free to fall in the empty spaces between worlds.
 
-![Liliana's Defeat](http://media.wizards.com/2017/images/daily/cardart_HOU_Lilianas-Defeat.jpg)
+![Liliana's Defeat](https://i.ormos.uk/62/ff/62ff9fcf54bbf9bca0ff75051ef0ffbba5749198e98459ea5498df77cc8658a6.jpg)
 
 [Liliana's Defeat](https://web.archive.org/web/20170726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%27s+Defeat) | Art by [Kieran Yanner](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bKieran%5d+%5bYanner%5d)
 
@@ -350,7 +350,7 @@ Chandra couldn't find Gideon. She couldn't save Nissa. She couldn't beat the dra
 
 *If I stay here, I will die.* She didn't want to die. She planeswalked away in a fiery blaze, the only trace left of her presence the blood that stained the broken rocks as it, too, evaporated under the fiery heat.
 
-![Chandra's Defeat](http://media.wizards.com/2017/images/daily/cardart_HOU_Chandras-Defeat.jpg)
+![Chandra's Defeat](https://i.ormos.uk/91/28/9128ee02f5f2a4b895267144b963692c9d9f5052c10803c570387db24b50682e.jpg)
 
 [Chandra's Defeat](https://web.archive.org/web/20170726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Defeat) | Art by [Kieran Yanner](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bKieran%5d+%5bYanner%5d)
 
@@ -382,7 +382,7 @@ The dragon approached slowly, his smile wide. "The time of pretend is over. You 
 
 Something blasted into the dragon's side, low and hard, knocking him off balance. It was Gideon, but Nissa had no time to think of how to help him as her very breath was stolen by the constricting tendrils. She used Gideon's interruption to flee from this dead husk of a world.
 
-![Nissa's Defeat](http://media.wizards.com/2017/images/daily/cardart_HOU_Nissas-Defeat.jpg)
+![Nissa's Defeat](https://i.ormos.uk/21/05/210580e08c52300490ba9121755284359fd6aa046b5a41577c127e6b15f4e5bf.jpg)
 
 [Nissa's Defeat](https://web.archive.org/web/20170726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Defeat) | Art by [Kieran Yanner](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bKieran%5d+%5bYanner%5d)
 
@@ -418,7 +418,7 @@ He could stay and die . . . or he could leave and live. And learn, and fight.
 
 He willed his body through the Blind Eternities, the hole the dragon left in his shoulder only the most visible of his wounds.
 
-![Gideon's Defeat](http://media.wizards.com/2017/images/daily/cardart_HOU_Gideons-Defeat.jpg)
+![Gideon's Defeat](https://i.ormos.uk/90/20/902042803e603206c20d6469ffd9de0cdf63a35f4a80dab5fe7d52543b9e2047.jpg)
 
 [Gideon's Defeat](https://web.archive.org/web/20170726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%27s+Defeat) | Art by [Kieran Yanner](https://web.archive.org/web/20170726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bKieran%5d+%5bYanner%5d)
 

@@ -213,6 +213,6 @@ What we didn't touch on is the strength of these color-hate cards in Limited. I 
 
 Pick them in Booster Draft, consider them for your Constructed sideboard. The key, as always, is to be thoughtful and consider your options ahead of time. It's always better to look at the big picture instead of muddling through your decisions one question at a time.
 
-![](http://media.wizards.com/2015/dftyuvbd564776rvf/cardart_160166.jpg)
+![](https://i.ormos.uk/9d/70/9d70fad48f6592809662342b00cd8e66b7d56cbad2035b224c463379b0aa9e50.jpg)
 
 Self-Inflicted Wound | Art by [Mathias Kollros](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&&method=visual&&action=advanced&&artist=%5b%22Mathias%20Kollros%22%5d)

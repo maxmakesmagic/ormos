@@ -90,31 +90,31 @@ Welcome to the first week of *Zendikar Rising* previews. Today, I'll begin by te
 
 **Andrew Veen**
 
-![Andrew Veen](https://media.wizards.com/2020/images/daily/Veen_ZNR.png)
+![Andrew Veen](https://i.ormos.uk/d1/46/d146af1e8a87342386502e6f76a357ebfa04665e781f7c7f3b2db47eb226b903.png)
 
 Andrew had started in R&D as a designer for a different set of trading card games (*Kaijudo* and *Duel Masters*) but dabbled in *Magic* design until we made him a full-time hire. He had previously been on the design teams for *Shadows over Innistrad* and was my strong second on *Ikoria: Lair of Behemoths*. The thing I appreciate most about Andrew is that his designs do a good job of taking into account so many of the issues that are going to mean something to people downstream of vision design. Andrew is one of those designers that just has a good sense of *Magic* from beginning until end. For example, not a lot of vision designers spent time on the Play Design team. I was glad to have him on the team.
 
 **Erik Lauer**
 
-![Erik Lauer](https://media.wizards.com/2020/images/daily/Lauer_ZNR.png)
+![Erik Lauer](https://i.ormos.uk/8b/5c/8b5cf113bc95d0943f0fab2daf85ebeefdeaaf0377321ed73c8ebd647f8be06d.png)
 
 Erik was the set design lead for *Zendikar Rising*. The set design lead will often be on the vision design team to get a sense of how the vision for the set is being created. Erik is usually too busy to do this, though, so this was the first time that I'd ever had Erik on one of my design teams. I've handed off designs to him numerous times, but we'd seldom worked together before on the same team, especially on vision design. The thing I appreciate about Erik is his ability to dig down deep and understand whether something is going to actually work when exposed to the rigors of gameplay. Players will often not use cards or a mechanic the way you intend, and Erik is great at making you see that as you're crafting it.
 
 **Tom Ross**
 
-![Tom Ross](https://media.wizards.com/2020/images/daily/Ross_ZNR.png)
+![Tom Ross](https://i.ormos.uk/6f/37/6f37e392a8922006beddabcb656ae6cd679ee14285c8dd379bed8fe302297f01.png)
 
 One of the things the Play Design team likes to do is rotate in pro players for some duration of time to help bring their perspective to the play design process. During Tom's time at Wizards, I was glad to have him be the play design representative for *Zendikar Rising*. This position helps us ensure that all of our costing is close enough to not cause playtesting issues and that we're making things which can be balanced later during play design. The thing I appreciate most about Tom is the dedication he had to running all the possible scenarios to whatever problem he was examining. His thoroughness gave me a lot of confidence, and he was a good addition to the team.
 
 **George Fan**
 
-![George Fan](https://media.wizards.com/2020/images/daily/Fan_ZNR.png)
+![George Fan](https://i.ormos.uk/63/50/6350aaed4bb7adbe52e072f2f33650c298e7b9385cb0e6221e08c7b7a0760e6a.png)
 
 George is the designer of *Plants vs. Zombies*. I met him many years back when I gave him a tour of the office. During the *Great Designer Search 3*, George let me know he was trying out because he thought it would be fun to work in *Magic* R&D for six months. I let him know that if he was interested in doing it, he didn't need to go through a whole *GDS*. George was originally brought on for six months but ended up staying for a year. I loved working with George, and you will hear numerous stories over the coming months as we get to projects George and I worked on together. This was his first design team with me. Erik had to swap off the team due to another project, so George joined the team in his place. The thing I appreciate most about George is that he brings such a fun energy to any team he's working on. He's been a fan of *Magic* forever, and you could just tell how much he enjoyed designing cards. *Zendikar Rising* definitely benefited from having him on the team.
 
 **Mark Heggen**
 
-![Mark Heggen](https://media.wizards.com/2020/images/daily/Heggen_ZNR.png)
+![Mark Heggen](https://i.ormos.uk/e5/85/e585727b9eaa79c81ff500a2ec3f0611d644ae9c15f9b247de07e71acb9dc80e.png)
 
 Mark is one of our product architects. Their job is to oversee a product from beginning to end and make sure that all relevant parties in the whole company are aware of different decisions being made by various teams. They're usually the one person who is on the product its entire life (and for most products, that's over two years), and it's important they understand what each team that touches the product is doing. Because of that, Mark asked to join the team so that he could get a better sense of the vision design process. The thing I appreciated most about Mark is that his perspective allowed him to ask questions that I don't usually get to answer. He also is a great partner to work with, so I was glad to finally get him on one of my design teams.
 

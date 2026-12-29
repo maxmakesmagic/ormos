@@ -63,9 +63,9 @@ I have a confession to make: I like to take things apart.
 
 But I think I've found one product I'll never tear apart.
 
-![](http://media.wizards.com/2014/images/daily/logo_dd3.png)
+![](https://i.ormos.uk/d3/9d/d39d26fcb57b50e9c5d234951a4a747d09ef791ddc1c1ce6b44d8af48b4a2546.png)
 
-![](http://media.wizards.com/2014/images/daily/prodshotdda.png)
+![](https://i.ormos.uk/09/7c/097c0a2998678cc90c499f5118bf5457e00da07261d476e44161dc9682782920.png)
 
 *Duel Decks: Anthologies* doesn't release until December 5, but one of the many perks of working here is getting to try out these products ahead of time, and I've been having a blast battling across the four Duel Decks present in this fantastically cool package.
 
@@ -79,11 +79,11 @@ Sean, always ready to play out his cards, started with a sinister-sounding [Dark
 
 Unfortunately for him, [Wellwisher](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wellwisher) and [Llanowar Elves](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) showed up right away to help stem any early bleeding, followed by, well...
 
-![](http://media.wizards.com/2014/images/daily/Wellwisher.png)
+![](https://i.ormos.uk/bf/52/bf52bfe1ecc7c0df0fd0ed994a773ccb16e967dadceae4cfd040682ab3ccd7b1.png)
 
 Oh, and then...
 
-![](http://media.wizards.com/2014/images/daily/ElvishPromenade.png)
+![](https://i.ormos.uk/eb/51/eb51342bb313bfeacf9bf528eea29acd559895a3970b73a4c5f5f3465284fcaf.png)
 
 Between [Ambush Commander](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ambush+Commander) and [Elvish Promenade](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Promenade), I was gaining upwards of 18 life per turn with my [Wellwisher](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wellwisher), while also attacking for quite a bit.
 
@@ -91,7 +91,7 @@ And what was Sean doing this whole time? Surely he wasn't resting on his laurels
 
 Or, maybe he had more Imps.
 
-![](http://media.wizards.com/2014/images/daily/Sean.jpg)
+![](https://i.ormos.uk/44/a5/44a51da0fe0fb7f15fa067513100d686a4a398bc2bb34b3e8b81b5fa2697875d.jpg)
 
 "Mistakes were made," Sean mused, staring at a rather large [Kuro, Pitlord](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kuro%2C+Pitlord) in hand that he was, coincidentally, about one [Dark Ritual](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual) short of casting.
 
@@ -111,7 +111,7 @@ I assumed Sean, who appeared to be a bit flooded, was joking. But he wasn't. Tha
 
 Suddenly, I was down to just 6 life with a board that, from my perspective, looked like this:
 
-![](http://media.wizards.com/2014/images/daily/Garruk-Side.jpg)
+![](https://i.ormos.uk/6d/dc/6ddcdad8ab623229a1e6a16ccfdb559f07a7bd112b7ae351efd20146cf246bec.jpg)
 
 I had no choice. I *had* to attack. But few things I had could attack well. So I attacked with just my 7/7 [Albino Troll](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Albino+Troll). I had a plan, but it required a specific choice from Sean to work...
 
@@ -123,7 +123,7 @@ I had no choice. I *had* to attack. But few things I had could attack well. So I
 
 "No blocks!"
 
-![](http://media.wizards.com/2014/images/daily/1414.jpg)
+![](https://i.ormos.uk/dc/06/dc06b3ead8f7dfe62ad0b27ad6f947978b7ede9978c86ddb0a8ec9a737c58d27.jpg)
 
 Two pump spells later and my [Albino Troll](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Albino+Troll), the one who took an [Otherworldly Journey](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Otherworldly+Journey) and had an [Elephant Guide](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elephant+Guide), vigorously grew to 14/14—exactly enough to take down Sean.
 
@@ -135,7 +135,7 @@ Rolling first, Alison snapped up the Garruk deck, running back the Beasts I had 
 
 And the way the game went, cackling was definitely in order. I mean, look at this opening hand.
 
-![](http://media.wizards.com/2014/images/daily/Jace1.jpg)
+![](https://i.ormos.uk/67/5a/675aa499a298db7811f126c3ef7e666b8e356e3226d0fe96c448d60572d071a4.jpg)
 
 How could I lose?!
 
@@ -159,7 +159,7 @@ Right. That.
 
 "That was rude," Alison laughed. And, certainly, she had reason to feel that way since, by this time, my board looked like this:
 
-![](http://media.wizards.com/2014/images/daily/Jace2.jpg)
+![](https://i.ormos.uk/73/5b/735b345b6d8097081c9d021879e555d4076921e37e34d9a2ac9db2a21fdc4b6f.jpg)
 
 Yes, I won that one. Jace forever!
 
@@ -171,11 +171,11 @@ But we were having such fun mixing and matching decks that we caught the attenti
 
 For the first of our two bouts, I pulled Chandra, while Gavin gave it a go with Liliana. Interestingly enough, both of us started out with a slew of pumpers. [Flamekin Brawler](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamekin+Brawler) and [Furnace Whelp](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furnace+Whelp) on my side, and two very frightening [Vampire Bats](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Bats) for Gavin. So frightening, they inspired Gavin to, well, to do this:
 
-![](http://media.wizards.com/2014/images/daily/Gavin.jpg)
+![](https://i.ormos.uk/2d/cc/2dcc7a0be952857d07f5d269a2ac7daf2bfb2debab705bf84de35c905290287e.jpg)
 
 But, as it turned out, Chandra was even more hostile than a pair of [Vampire Bats](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Bats) (and Gavin) thanks to [Hostility](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostility) itself.
 
-![](http://media.wizards.com/2014/images/daily/Hostility.jpg)
+![](https://i.ormos.uk/33/9c/339c29eb8967c32cb7d99982bf555bb4c669072e27aee42b17dd0f1fe83f8485.jpg)
 
 Free to untap with [Hostility](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostility), I had been sandbagging a few burn spells that quickly turned into a gang of raging [Elemental](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elemental)s (I've decided that the name of a group of [Elemental](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elemental)s is "gang"). The fiery group quickly ganged up (see!) on Gavin and sent his Bats screaming back to Liliana.
 
@@ -189,11 +189,11 @@ Things started out pretty well for me, as [Rootwalla](https://web.archive.org/we
 
 Still, Gavin was down but not out. [Boggart Shenanigans](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boggart+Shenanigans) turned every dead Goblin into a point of damage, and I soon found myself fearful of actually killing too many Goblins. It was amplified when he played a *second* Shenanigans.
 
-![](http://media.wizards.com/2014/images/daily/BoggartShenanigans.png)
+![](https://i.ormos.uk/0e/97/0e9736c3b24a484fca7eddc0d479ec2f5a97657fdd7791eb1dbfc6f71e4f54c3.png)
 
 Fortunately, I was up to shenanigans of my own, in the form of a [Beast Attack](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beast+Attack)! (I think [Beast Attack](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beast+Attack) should always be listed with an exclamation point.) Two beasts, a bit of [Rancor](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor) later, and I had defeated Gavin's many Shenanigans.
 
-![](http://media.wizards.com/2014/images/daily/openbox.jpg)
+![](https://i.ormos.uk/18/87/188743a70c100fdc7b439ca1c173ee02ef7a4f0cc2e73a6ac18a89d766642c67.jpg)
 
 There are so many more combinations I want to play with these decks that there's no way I'm pulling mine apart when I pick up my copy. What about Jace versus Goblins? Chandra versus Demonic? Elves versus Divine?!
 

@@ -68,7 +68,7 @@ There may have been another reason Dam was watching the match closely: his quali
 
 Dezani entered the World Championship with an impressive resume of facts for the year: 2014 Player of the Year title, winner of Pro Tour *Born of the Gods*, and two Grand Prix titles among several Top 8s. His string of top finishes and high-level performance made him a strong contender for the event. When he plays the best in the world he's often been the victor.
 
-![](http://media.wizards.com/2014/events/2014WC/r2_dam_dezani.jpg)
+![](https://i.ormos.uk/19/80/19801cb051f5ecbe56017fba0d08a25ec31776da290fab31cefd5618a511aa5d.jpg)
 
 Magic Online*'s 2013 Limited Player of the Year battles against Premier Play's 2013-14 Player of the Year in the second round of this epic event.* 
 
@@ -86,7 +86,7 @@ Dam took a different path to building his deck: [Predator, Flagship](https://web
 
 Dezani opened with [Mana Vault](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Vault) but didn't follow through on a play until Dam attacked with [Phantom Nomad](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Nomad): [Frantic Search](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frantic+Search) into a madness [Obsessive Search](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obsessive+Search). Digging for action, [Roar of the Wurm](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar+of+the+Wurm) tokens were first met by [Expunge](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Expunge), then [Armageddon](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon) by Dam, ahead on board with creatures. Despite the big creature, [Misthollow Griffin](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misthollow+Griffin) and a tapped [Mana Vault](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Vault) quickly ate away the little life Dezeni had left.
 
-![](http://media.wizards.com/2014/events/2014WC/r2_dam.jpg)
+![](https://i.ormos.uk/fe/0c/fe0c70508147669962cfa412cb6967ce021fa53e8ed6915e168050632409ceb2.jpg)
 
 *Lars Dam relentlessly drops one big play after another.* 
 
@@ -96,7 +96,7 @@ Those were the only words exchanged between games, as Dezani went into the secon
 
 This time there were no words at all as both players looked to find their first match win in the tournament. [Stoic Champion](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoic+Champion) was Dam's start again, with [Chainer's Edict](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%27s+Edict) taking care of an early [Basking Rootwalla](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla) from Dezani. Though Dezani was stuck on Islands for several turns, Dam wasn't able to take advantage of the time by casting more creatures. [Saproling Burst](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saproling+Burst) changed the battlefield when Dezani hit his Forest on the fifth turn, but with six lands of his own Dam made [Predator, Flagship](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predator%2C+Flagship).
 
-![](http://media.wizards.com/2014/events/2014WC/r2_dezani.jpg)
+![](https://i.ormos.uk/77/2a/772a3354b1148c20719b0d32876490ab4871f60e90a8305834f8b54f6b4a2743.jpg)
 
 *Dezani, the reigning Player of the Year, is hoping to start out the tournament strong.* 
 

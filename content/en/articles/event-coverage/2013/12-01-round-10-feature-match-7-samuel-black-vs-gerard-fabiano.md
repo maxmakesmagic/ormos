@@ -52,7 +52,7 @@ Who would continue on with only a single loss?
 
 Black was first to act with [Leafcrown Dryad](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leafcrown+Dryad). "How have you not played anything yet?" he asked Fabiano, who sat with an untapped Plains and Mountain. Fabiano obliged him with a hasty [Minotaur Skullcleaver](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minotaur+Skullcleaver) on the third turn, which promptly traded with the Dryad when Black blocked. [Dissolve](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve) stopped [Purphoros's Emissary](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purphoros%27s+Emissary) in its tracks on the next turn, and Black fired back with [Vaporkin](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vaporkin) and [Ordeal of Nylea](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Nylea) on the flying creature.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/r10_black.jpg)
+![](https://i.ormos.uk/a0/cc/a0cc18e2b3c1761149edd5d208eafebe7a578866c1a1427fe2171f7649325220.jpg)
 
 *No. 7 Ranked Player Samuel Black*
 
@@ -64,7 +64,7 @@ Attacks dropped Fabiano to 6 after he blocked the [Nessian Asp](https://web.arch
 
 The second game started out a lot better for Fabiano, who had a second-turn [Akroan Crusader](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Crusader), and was met with no resistance when he cast [Ordeal of Purphoros](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Purphoros) on it during the next turn, dropping Black to 17 between the token and the now 2/2 red creature. [Nessian Courser](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Courser) came down and blocked the 1/1 token on the next turn, meeting its fate to [Lightning Strike](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) before Black fell to 14. This signaled [Griptide](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griptide) on the [Akroan Crusader](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Crusader) which Black immediately cast when he untapped, a play that stranded Fabiano on drawing any lands the next turn. He simply re-cast his one mana creature as he sputtered on a Mountain and Plains, and was met with a huge wall in the form of [Nessian Asp](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Asp).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/r10_fabiano.jpg)
+![](https://i.ormos.uk/f1/e8/f1e853efcce602be0d2d2e8b6ed27d3e2c01b3f4b56a16837d5c186b83925116.jpg)
 
 *Gerard Fabiano*
 

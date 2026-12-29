@@ -76,7 +76,7 @@ render_recovery:
 ---
 Building decks in Commander is tough. Assembling dozens of unique cards, fiddling with the right lands to cast spells of multiple colors, and massaging exactly how the deck is built is a process that never ends. There's always something to tweak.
 
-![](http://media.wizards.com/2014/images/daily/cardart_haplessresearcher.jpg)
+![](https://i.ormos.uk/d6/65/d6655ea3e8893c3916308a71b3ed96be611d3032fc7f69d52097b5d01620249f.jpg)
 
 [Hapless Researcher](https://web.archive.org/web/20141204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hapless+Researcher) | Art by [Ron Spears](https://web.archive.org/web/20141204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Ron%20Spears%22])
 
@@ -516,7 +516,7 @@ The blue preconstructed deck features Island art from *Time Spiral*, the most ne
 
 Let the storm whip the briny waters into a white frenzy. Then the [Breaching Leviathan](https://web.archive.org/web/20141204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breaching+Leviathan) will crash into view in a rising darkness that will freeze all creatures in terror. The sea monster's cavern maw will open, and waters will sluice inside along with the drowned dreams of my enemies.
 
-![](http://media.wizards.com/2014/images/daily/ct20141204_stitchergeralf.jpg)
+![](https://i.ormos.uk/79/b6/79b6f4fd1a3383c8877d5cfd7fc5d7435e7aadc0a8d93c69df0850e83349fd1d.jpg)
 
 *Photo submitted by A. E. Marling.*
 

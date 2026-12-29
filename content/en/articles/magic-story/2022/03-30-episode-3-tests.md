@@ -112,7 +112,7 @@ Elspeth wove through the dusty crates, burlap-wrapped sculptures, and muslin-cov
 
 "But the price of knowledge is oftentimes found in the veins of others." Xander's eyes shone like the gold that capped one of the horns that framed his brow like an ivory crown. The other vampires of the Maestros lacked the feature, so it was not some quirk of the local variety on New Capenna.
 
-![](https://media.wizards.com/2022/images/daily/iwzJ1ywFTk.jpg)
+![](https://i.ormos.uk/da/91/da918d89deb6b5b4fb8bbc8f52dd62037f2c95bb9230959c274c304184ae9df5.jpg)
 
 Art by: [Dominik Mayer](https://web.archive.org/web/20220330000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Dominik%20Mayer%22%5D)
 
@@ -142,7 +142,7 @@ She had been expecting there to be some resistance. But she moved effortlessly t
 
 It led her to an unassuming door, painted a deep navy, so dark it was nearly black in the dingy light of the alley. In place of a knocker or knob was a small sigil that looked like a palm, faintly outlined in charcoal that was only a shade darker than the door itself. The symbol was so subtle, it'd likely be missed every time if one didn't know what they were looking for.
 
-![](https://media.wizards.com/2022/images/daily/0fOIMITrni.jpg)
+![](https://i.ormos.uk/33/01/3301f03312f3f3dafb83937e5a8066726c8e463190a5758d915e18079cdd1d6a.jpg)
 
 Art by: [Muhammad Firdaus](https://web.archive.org/web/20220330000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Muhammad%20Firdaus%22%5D)
 
@@ -220,7 +220,7 @@ She wedged herself through gaps in the stonework. With a foot and hand on each w
 
 "We ain't no rats, let's show her, boys!" The raccoonfolk drew a dagger from his side. The alley was frustratingly narrow, making combat difficult. A feat that became even harder when three others like her first attacker launched themselves at her.
 
-![](https://media.wizards.com/2022/images/daily/Ffw3PHmFPA.jpg)
+![](https://i.ormos.uk/ad/fb/adfba61910797db7282f735e63f1df1b7fc65879fd4c7eb57677630b417c45f6.jpg)
 
 Art by: [Aaron Miller](https://web.archive.org/web/20220330000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Aaron%20Miller%22%5D)
 
@@ -264,7 +264,7 @@ He chuckled, sliding a pendant along the chain at his neck. "Must this always be
 
 Xander lifted a small bottle and two tiny flutes from one of the drawers at his desk. Within the bottle was a faintly glowing substance. At the top, it shimmered like sunlight. Golden. Brilliant. Then it swirled down through deep orange and into a purple as dark as midnight. The solution looked as if the cosmos had been distilled and pushed through a sieve, leaving only the base elements of existence behind in solution that was neither liquid, solid, nor gas—more like pure magic condensed.
 
-![](https://media.wizards.com/2022/images/daily/UtuQKpUerD.jpg)
+![](https://i.ormos.uk/6e/c4/6ec4923cf6fb5bc8cdc41191b991cbe51ae7dbbcac8207ac99d5a379897895ce.jpg)
 
 Art by: [Aleksi Briclot](https://web.archive.org/web/20220330000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Aleksi%20Briclot%22%5D)
 
@@ -292,7 +292,7 @@ Tonight's job was easy enough. The vial of Halo was warm in her breast pocket. E
 
 Compared to the other tasks Xander had given her, this was—quite literally—a walk in the park.
 
-![](https://media.wizards.com/2022/images/daily/xyXYuU40QG.jpg)
+![](https://i.ormos.uk/88/7b/887ba95f1b3b7b9a8291570ac1e372267e823d2cfd29feae7e1364da4897bba6.jpg)
 
 Art by: [Olga Tereshenko](https://web.archive.org/web/20220330000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Olga%20Tereshenko%22%5D)
 
@@ -380,7 +380,7 @@ She laughed softly with a shake of her head. She might never fully understand th
 
 "Everyone operates within everyone else's budgets, so to speak."
 
-![](https://media.wizards.com/2022/images/daily/Z3VzIqgaxe.jpg)
+![](https://i.ormos.uk/e0/ad/e0add1543694d393a88e830da5d3007c4e44ea3b78497e4581f4b24dada4346b.jpg)
 
 Art by: [Dominik Mayer](https://web.archive.org/web/20220330000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Dominik%20Mayer%22%5D)
 
@@ -442,7 +442,7 @@ Xander's face broadened into an amused smile. "You're not walking into any Cabar
 
 Elspeth adjusted the feathered side cape on her right shoulder. She had been wondering the entire way to the cabaret just when Xander had begun working on this outfit. It was impeccably tailored, and the plate fit her chest, shoulders, and hips immaculately while complementing the white silken layers beneath. But perhaps the most impressive element was the scale mail that hugged her legs, made to look like fishnet stockings. The diadem on her brow made her feel like a queen and gave her the confidence she needed to enter the cabaret Xander had directed her to, a location for new Cabaretti recruits.
 
-![](https://media.wizards.com/2022/images/daily/eAfM5cTxyR.jpg)
+![](https://i.ormos.uk/cc/81/cc81783d04820a5d1e1b2dee256be9b918d5d096af74b6f6a4054148e8131ffb.jpg)
 
 Art by: [Anna Steinbauer](https://web.archive.org/web/20220330000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Anna%20Steinbauer%22%5D)
 

@@ -80,7 +80,7 @@ render_recovery: []
 
 The street was crawling with kami tonight. The Lantern Festival was a favorite for many of Towashi's night-loving spirits. On any other day, Kaito might've appreciated the extra camouflage. Part of his job required the ability to move through the streets unseen—and hordes of kami were an ideal solution. But he was running out of time. If he didn't finish the job soon, he'd lose a payday to another Reckoner.
 
-![](https://media.wizards.com/2021/images/daily/27TY23ysd6.jpg)
+![](https://i.ormos.uk/50/19/5019cd666d187c0e189d3f5c637ce64abd92af3b2b18b60de0bf6b8029de38da.jpg)
 
 Art by: [Nils Hamm](https://web.archive.org/web/20211216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Nils%20Hamm%22%5D)
 
@@ -176,7 +176,7 @@ All Kaito could see was the dying gray color of her skin, and the way the black 
 
 "Satoru wishes to speak with you," she said in a hollow voice, sweeping a hand toward one of the back rooms.
 
-![](https://media.wizards.com/2021/images/daily/e26DTwee39.jpg)
+![](https://i.ormos.uk/96/ee/96ee4f5ffc9e56019262039dce5ced07d4a8d13280ba7e877f90d421939ee65e.jpg)
 
 Art by: [Anna Pavleeva](https://web.archive.org/web/20211216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Anna%20Pavleeva%22%5D)
 
@@ -310,7 +310,7 @@ Kaito had the good sense not to laugh, even when Eiko's eyes sparkled with humor
 
 Eiko stood in front of the Kodama of the West Tree. It towered over her by nearly thirty feet, wide limbs covered in bark and its mouth stretched with threads of golden sap. A dozen luminescent blossoms circled the kami's head, and cascades of smaller branches trailed down its shoulders like a crown of hair.
 
-![](https://media.wizards.com/2021/images/daily/E238De7Yed.jpg)
+![](https://i.ormos.uk/a0/c0/a0c079f6fa69822dd4bca4766eb67615d18eee8a6b6b618a85915cda59d144a1.jpg)
 
 Art by: [Daarken](https://web.archive.org/web/20211216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Daarken%22%5D)
 
@@ -368,7 +368,7 @@ Kaito's heart pounded. "Did you see the man? The one I chased?"
 
 She shook her head. "It wasn't a man—it was a light. It was glowing as bright as a star, and then it *exploded*. Everyone else was so busy looking toward the wall, but I was looking for you. And the light—it transformed into an animal and vanished. When I found out the emperor was missing, I knew they must've been connected somehow. That maybe the Futurists had found a way to *weaponize* *kami*."
 
-![](https://media.wizards.com/2021/images/daily/n27s6sdh26.jpg)
+![](https://i.ormos.uk/7b/51/7b518f8979d8a95dc7a7132b2e3a886ee191453607a17ad6219c96d015f4723e.jpg)
 
 Art by: [Dominik Mayer](https://web.archive.org/web/20211216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Dominik%20Mayer%22%5D)
 
@@ -498,7 +498,7 @@ Tameshi frowned. "I'm trying to *protect* kami."
 
 "Is that why you have one of them in a cage?" Eiko marched toward the display of equipment. There was no lock on the crate, but she yanked the door with such force that Kaito wondered if a lock would've stopped her at all.
 
-![](https://media.wizards.com/2021/images/daily/wiYwe37sdy.jpg)
+![](https://i.ormos.uk/d3/68/d3682df0f86feb056c2e1337c98609ac6320cfdfb686829461c07d79fff3e91a.jpg)
 
 Art by: [Campbell White](https://web.archive.org/web/20211216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Campbell%20White%22%5D)
 
@@ -580,7 +580,7 @@ Leaves fluttered behind him, and a dark object burst from the treeline, metal bo
 
 The robot beeped. The kami released a layered greeting.
 
-![](https://media.wizards.com/2021/images/daily/mFzNUsLg9U.jpg)
+![](https://i.ormos.uk/8d/5b/8d5b4448713f5ba922a6ec62d2c5333bbadc6a4479c601ee4cfb1d3cece96f36.jpg)
 
 Art by: [Rudy Siswanto](https://web.archive.org/web/20211216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Rudy%20Siswanto%22%5D)
 
@@ -636,7 +636,7 @@ The grass rustled nearby, and Kaito spun to find Satoru's spies. Five Hyozan Rec
 
 Nari—the Reckoner with an expertise in poisons, her hair scraped back into a high braid. And behind her was Satoru's channeler. Nari flashed her teeth. "Satoru sends his regards."
 
-![](https://media.wizards.com/2021/images/daily/jDMWI78h6e.jpg)
+![](https://i.ormos.uk/93/fa/93fa749c86c002b9a472b7ed51a65a4325b45fcd8a90b35c9724f60a5eb115b7.jpg)
 
 Art by: [Rovina Cai](https://web.archive.org/web/20211216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Rovina%20Cai%22%5D)
 
@@ -716,7 +716,7 @@ The Order of Jukai had arrived.
 
 A woman with yellow flames in her hands stood at the edge of the hill. Seven glowing stones floated beside her, and she wore a helmet made of bone. All around her were at least a dozen more kami channelers, clad in leather armor and ready for a fight.
 
-![](https://media.wizards.com/2021/images/daily/QUCB99JiyG.jpg)
+![](https://i.ormos.uk/da/ff/daff0304740a6f12d913d1bacb10194c878ea059436dae2d1977a6fa53904f5e.jpg)
 
 Art by: [Howard Lyon](https://web.archive.org/web/20211216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Howard%20Lyon%22%5D)
 
@@ -756,7 +756,7 @@ It moved in erratic bursts, long limbs stretched out like it was searching by to
 
 *Gravelighter, the Kami of Forgotten Clearings.*
 
-![](https://media.wizards.com/2021/images/daily/z5pXsYsQSG.jpg)
+![](https://i.ormos.uk/52/b0/52b0df18ee434b0a96b4ac5eb2fd605272644b0de49d7f072579ac306fbaf22a.jpg)
 
 Art by: [Miranda Meeks](https://web.archive.org/web/20211216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Miranda%20Meeks%22%5D)
 
@@ -1002,6 +1002,6 @@ And after that?
 
 There were many more planes to search.
 
-![](https://media.wizards.com/2021/images/daily/wWe3qXVtAD.jpg)
+![](https://i.ormos.uk/64/b4/64b4f88679f5334289cda8d162b0d3eb92fcf5172d3aa019845e517608a9baf9.jpg)
 
 Art by: [Yongjae Choi](https://web.archive.org/web/20211216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Yongjae%20Choi%22%5D)

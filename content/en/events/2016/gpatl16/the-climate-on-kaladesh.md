@@ -64,7 +64,7 @@ It all adds up to cards with a higher power level than normal, leading to a lot 
 
 Platinum pro Sam Black noticed both a lot of two-drop utility creatures on Kaladesh, as well as a lot of four-drops that handily outclass the cards that come down before them. This adds up to an environment hostile to mid-sized creatures, particularly three-drops.
 
-![](http://media.wizards.com/2016/events/gpatl16/Ben-Stark.jpg)
+![](https://i.ormos.uk/c2/c4/c2c46329cfc0ae5398b9fc0ce66362b7bebf30b5a90fef0d7c8f6263efba7deb.jpg)
 
 “The two-drops all have abilities that make them good, and then the three drops just have numbers, which makes them bad,” Black said. “So many of the two-drops are there for their text box rather than their size, and that also contributes to the games going longer, because the two-drops aren't good attackers.”
 
@@ -90,7 +90,7 @@ Manfield, on the other hand, named blue as the weakest card in the current Seale
 
 Black agrees that green is particularly strong, as it has few bad commons and a large number of very good commons, and that there are very few cards in red that he would want in his Sealed deck. Red, he's found, has few ways to break through Kaladesh's board stalls.
 
-![](http://media.wizards.com/2016/events/gpatl16/Seth-Manfield.jpg)
+![](https://i.ormos.uk/e8/6d/e86d3db6a8e92925df77604444b678bebd0efb6ad9064c1aa45d70858a220911.jpg)
 
 All three players agreed that while very good vehicles are worth putting in a deck, and many decks will have one or two vehicles, the bulk of them aren't worth going out of your way to include.
 
@@ -108,7 +108,7 @@ The format also has a few quirks the pros have noticed.
 
 “Card draw and removal is good,” Black said. “It sounds really obvious, but my first \[Kaladesh\] sealed I thought that I needed a reasonable creature count. I thought vehicles were good and that I needed enough creatures to use my vehicles, so I didn't play all of my [Live Fast](https://web.archive.org/web/20161009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Live+Fast) and [Die Young](https://web.archive.org/web/20161009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Die+Young)s, and that was a huge mistake. You don't need a super high creature count. If you have a lot of card draw and removal you can win the game with 8-10 large creatures.”
 
-![](http://media.wizards.com/2016/events/gpatl16/Sam-Black.jpg)
+![](https://i.ormos.uk/3d/2a/3d2a1ff831168e6aee1af02b9cbcc6c93dc5c96eae7ed338380574ccc190a726.jpg)
 
 Manfield noticed that more players than usual are branching out from traditional two-color Sealed decks, though he worries that those decks are too susceptible to fast draws.
 

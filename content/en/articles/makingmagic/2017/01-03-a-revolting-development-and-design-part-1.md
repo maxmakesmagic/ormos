@@ -78,7 +78,7 @@ render_recovery:
 ---
 It's time for *Aether Revolt* Preview Week! (Small sets get one week of previews.) I'm going to introduce you to the *Aether Revolt* design team and walk you through how the second set in the *Kaladesh* block came into being. I even have a pretty cool preview card to show you before we're done. Hopefully, that sounds like fun.
 
-![](http://media.wizards.com/2016/images/daily/MM20170102_DesDev_AERGottlieb.png)
+![](https://i.ormos.uk/78/66/78660d69a766dd02c1b277110de4653cfe616034ee0dea5147c56e6919d7b889.png)
 
 # Mark Gottlieb (lead)
 
@@ -90,7 +90,7 @@ I think all designers are influenced by the other things in their life. Mark's d
 
 With all his managing, Mark doesn't get to design as much stuff as he once did, but I'm always happy when I see he's able to be on a design team.
 
-![](http://media.wizards.com/2016/images/daily/MM20170102_AERDesDev_Levitch.png)
+![](https://i.ormos.uk/ad/9b/ad9ba0b3357556b96dd8bf5c850d51d622a7753888124486b5484b2a8606d71f.png)
 
 # Ari Levitch
 
@@ -100,7 +100,7 @@ Ari and I worked together for the first time on the *Battle for Zendikar* design
 
 The best design teams are the ones where each person adds their own distinctive contributions, and Ari always approaches designs trying to figure out how we can capture the essence of what the world and story want to be. Whenever we examine a new mechanic or a new card, I can always see the wheels turning in Ari's head trying to figure out how we'll concept it and how it will reinforce the creative elements of the set. *Aether Revolt* had an extra challenge in that the story took a strong turn and thus had a different feel than *Kaladesh*. As always, Ari was on top of it, and as I'll talk about this week and next, we navigated our way through a challenging design.
 
-![](http://media.wizards.com/2016/images/daily/MM20170102_AERDesDev_Nagle.png)
+![](https://i.ormos.uk/dd/98/dd983dfd16c01ad5020eac5cfd3a573627066de94b8a949a876645c0ed6597ec.png)
 
 # Ken Nagle
 
@@ -110,7 +110,7 @@ The way the test worked was that I sent it out and then gave everyone a deadline
 
 Ken went on to finish second in the *Great Designer Search*, which got him a six-month internship, which led him to getting a full-time job as a designer. Ken has been on more design teams than anyone in the building other than me (and maybe Gottlieb), and led *Worldwake*, *New Phyrexia*, *Commander (2011 Edition)*, *Return to Ravnica*, *Born of the Gods*, *Fate Reforged*, and *Eldritch Moon* and co-led the 2017 fall set (codenamed "Ham") with me. I've written so many bios and said so many nice things about Ken as both a person and a designer. It's all still true and as always, it was great having Ken on the design team.
 
-![](http://media.wizards.com/2016/images/daily/MM20170102_AERDesDev_Prosak.png)
+![](https://i.ormos.uk/0d/6e/0d6e0ccc131f1955c6faf712614fb60701391c446240516c300856368c37efde.png)
 
 # Adam Prosak
 
@@ -120,7 +120,7 @@ Adam's first design team, which he led, was *Tempest Remastered*. But of Standar
 
 Adam is very analytical and is good about trying to walk everyone on the team through his thought process. *Kaladesh* block mechanics have definitely kept Adam on his toes.
 
-![](http://media.wizards.com/2016/images/daily/MM20170102_AERDesDev_Verhey.png)
+![](https://i.ormos.uk/a9/31/a93170c7ffb9bcedc9ae999974755bc360901e83040c790b9af57c9da4602abf.png)
 
 # Gavin Verhey
 
@@ -128,13 +128,13 @@ The first time I met Gavin was spellslinging at a Prerelease when he was very yo
 
 The first interaction I had with Gavin inside Wizards was for an interview for a job he didn't get, working on our *Duel Masters* game. After he was hired later, my first interaction with him (other than a quick hello and introduction on his first day to gather first impressions) was the day I asked him to pose for a "Tales from the Pit" comic.
 
-![](http://media.wizards.com/2016/images/daily/MM20170102_TFP.jpg)
+![](https://i.ormos.uk/96/82/9682baf417358b8f0b35079bbc62bdf0856b4a542b16fd48173344dbdb249fde.jpg)
 
 Gavin is the one designer on the team who backed into design. He was originally hired as an intern for development, but Gavin tended to bounce around R&D and ended up doing a wide variety of different jobs. He came to design originally to do what we call "experience design" (designing events), but soon became a regular on design teams. Gavin was on the *Fate Reforged* and *Shadows over Innistrad* design teams as well as *Aether Revolt*. His first design lead was with *Archenemy: Nicol Bolas*, coming out next year.
 
 Gavin is very much a jack of all trades and brings a whole host of skills to any design team he's on. It has been very interesting to watch him grow as a designer and I think we're going to see great things from him as he continues leading his own designs.
 
-![](http://media.wizards.com/2016/images/daily/MM20170102_AERDesDev_Rosewater.png)
+![](https://i.ormos.uk/98/10/98105bd6706056cb0963367ae356d697f1e4b91b34257cefd802b61ff4e6092c.png)
 
 # Mark Rosewater
 

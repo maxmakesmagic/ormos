@@ -85,7 +85,7 @@ T raditionally, one of the biggest problems with Equipment is the fact that it r
 
 The other big problem with Equipment is that you have to spend two chunks of mana before you get any use out of it ... And if your opponent has a removal spell—or even just a bounce spell—he or she could easily undo two or three of your turns in one fell swoop (you would lose out on the turn you cast the creature, the turn you cast the Equipment, and the turn you physically equipped the Equipment to your creature). 
 
-![](http://media.wizards.com/images/magic/daily/li/li127_argentum.jpg)  
+![](https://i.ormos.uk/0a/6e/0a6ee286ddb83b2c656a13eaa9a7e779694cabe145bee3c353cd0a60815c62ac.jpg)
 
 But wait, there's more! You might not believe it, but it can get even worse than that!
 
@@ -125,7 +125,7 @@ With living weapon, no longer do you have to worry about drawing a piece of Equi
 
 When you play a living weapon, you impact the board immediately. Instead of spending multiple turns to (maybe) make a difference with your Equipment—you immediately get a creature that will be able to affect the board.
 
-![](http://media.wizards.com/images/magic/daily/li/li127_germ.jpg)  
+![](https://i.ormos.uk/92/fa/92fa498f5abceeb7a6b9244cb91c2bb9332e2e0a02ec110d57c4d60e393e1f23.jpg)
 
 Even if you just use your 0/0 germ token to chump block once, and then reequip your living weapon to something beefier, you will still save a significant amount of life.
 
@@ -145,7 +145,7 @@ That initial investment of four mana for a 2/2 flyer is fine—the only problem 
 
 Late in the game, Skinwing can break (almost) any stalemate. If you don't have any other relevant plays to make in a turn, or you need to try to finish your opponent off quickly, then you can slap that Skinwing on one of your creatures and start wailing on your opponent. 
 
-![](http://media.wizards.com/images/magic/daily/li/kjvfcetrtfyghfgfgfg.jpg)  
+![](https://i.ormos.uk/3b/10/3b101c6f133e02de26c7bc245ca6a7e8639f162ef02f2ea21dddbdd996f38e1a.jpg)
 
 Skinwing is going to be particularly good in Sealed—where stalemates are quite common. Giving a [Fangren Marauder](/en/articles/limitedinformation/2011/01-18-draftasaurus-wrecks), a [Contagious Nim](https://web.archive.org/web/20110125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagious+Nim) or a Spiraling Duelist +2/+2 and flying will be enough for you to take most games where your opponent doesn't have an answer.
 
@@ -159,7 +159,7 @@ Now [Argentum Armor](https://web.archive.org/web/20110125000000/https://gatherer
 
 An [Exsanguinate](https://web.archive.org/web/20110125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exsanguinate) for 10+ will be enough to win most games, yet [Exsanguinate](https://web.archive.org/web/20110125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exsanguinate) will frequently rot away in peoples' sideboards. 
 
-![](http://media.wizards.com/images/magic/daily/li/li127_cardOverCard.jpg)  
+![](https://i.ormos.uk/1c/8e/1c8e93d1e9f4968c86467a08ac849b1a0020ccac68ed9d823e2b591dabf80485.jpg)
 
 [Exsanguinate](https://web.archive.org/web/20110125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exsanguinate), like [Argentum Armor](https://web.archive.org/web/20110125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Argentum+Armor), is a finisher. That said, [Exsanguinate](https://web.archive.org/web/20110125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exsanguinate) actually has quite a few more uses than [Argentum Armor](https://web.archive.org/web/20110125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Argentum+Armor)—it can be used midway through the game to help buy you some much needed time while taking a nice chunk out of your opponent's life total. Later on, it won't matter if your opponent has a [Shatter](https://web.archive.org/web/20110125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter), a [Disperse](https://web.archive.org/web/20110125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disperse) or a Crush—as only countermagic will be able to stop it.
 
@@ -171,11 +171,11 @@ Meanwhile, Skinwing brings a lot to the table. It is a pretty good finisher, and
 
 "Arrrgh, I didn't have a way to deal with my opponent's 5/3 flying Accorder Paladin!" ...
 
-![](http://media.wizards.com/images/magic/daily/li/li127_attacking1.jpg)  
+![](https://i.ormos.uk/59/5d/595df755b47a76a5e54b7c3eff46b288555799e0311a93c218b38ba3719810b6.jpg)
 
 ... and "Arrrrgh, I didn't have a way to deal with my opponent's 9/7 vindicating Accorder Paladin!" ... 
 
-![](http://media.wizards.com/images/magic/daily/li/li127_attacking2.jpg)  
+![](https://i.ormos.uk/3a/b6/3ab61e1e6ef0e4cead46cb638a3f302051e3123bb1074c74e9a737cb5112977f.jpg)
 
 ... are the kinds of things that you would expect anyone who doesn't have a good answer to say. 
 

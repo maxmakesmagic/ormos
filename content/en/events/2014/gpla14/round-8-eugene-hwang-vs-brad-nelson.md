@@ -56,7 +56,7 @@ Eugene Hwang, having won Grand Prix Orlando two weeks ago, started the day as ou
 
 Neither of these two players has [Siege Rhino](https://web.archive.org/web/20141018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) or [Mantis Rider](https://web.archive.org/web/20141018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) in their deck. With the Top 8 of last weekend's Pro Tour being dominated by those two cards, it is easy to forget that *Khans of Tarkir* contains a lot of cards for the other clans as well. Yet, Nelson has a Mardu deck that showcases the power of [Butcher of the Horde](https://web.archive.org/web/20141018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+the+Horde), and Hwang has a Sultai deck based around [Sidisi, Brood Tyrant](https://web.archive.org/web/20141018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sidisi%2C+Brood+Tyrant). Let's see how they match up!
 
-![](http://media.wizards.com/2014/events/gpla14/Brad%20Nelson%20came%20to%20battle%20with%20Butcher%20of%20the%20Horde.JPG)
+![](https://i.ormos.uk/94/b6/94b6ef68957fc75041c3fcaa4483a5336ee910dd5233809b3c291c618564674c.jpg)
 
 *Brad Nelson came to battle with Butcher of the Horde.*
 

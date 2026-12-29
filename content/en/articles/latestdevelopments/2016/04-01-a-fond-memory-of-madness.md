@@ -71,7 +71,7 @@ render_recovery: []
 ---
 Most of the predesign for *Shadows over Innistrad* was focused on milling your opponent with the idea that it was driving them crazy, but another major thing arose from that planning, and it stuck through early design—madness. Admittedly, it was mostly for the name, but the mechanic also had a lot of fun things going for it. Most notably, it allowed for a lot of fun and powerful interactions that we knew we could pull off in both Standard and Limited, because we had done it before.
 
-![](http://media.wizards.com/2016/images/daily/LD20160401_Good-Uld-Madness.png)
+![](https://i.ormos.uk/32/bf/32bfe95713ab444056c54471b1d8b3568896b4710e688fa4a8e707adc98a36f9.png)
 
 For development, the first thing we thought about when we heard "madness" was the most prominent madness deck—Green-Blue Madness. Dave Humpherys might be [somewhat familiar with it](/en/articles/top-decks/2016/03-11-this-is-madness), but we also thought about how it played out in the Blue-Black [Psychatog](https://web.archive.org/web/20160401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) deck. Those two decks showed some of the versatility of madness for working in different shells, but also demonstrated that we could make top-tier Constructed cards with the mechanic, if we were willing to put the right amount of support into the format.
 
@@ -79,7 +79,7 @@ While development was skeptical for a long time that madness was safe, we also k
 
 # Madness in *Shadows* Limited
 
-![](http://media.wizards.com/2016/images/daily/LD20160401_New-Hotness-Madness.png)
+![](https://i.ormos.uk/60/3e/603eb79f8c79716a9d4fa7ad866407f89bd12e852ebf3d29a3d8c60a2378ca19.png)
 
 Getting madness to work in Limited isn't quite as easy as you might think. The problem is that madness very much an A-plus-B mechanic, and getting that right balance in your deck, let alone in the set, is not easy. What we found when working on the set was that having too many repeatable effects at common was making it too easy, and made it too much about whether you killed the enabler or not. We ended up leaving [Stern Constable](https://web.archive.org/web/20160401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stern+Constable) in because it wasn't in one of the main madness colors.
 
@@ -91,7 +91,7 @@ When it comes to Standard, we looked back at what we did originally in *Odyssey*
 
 # Madness in *Shadows* Standard—Aggressive
 
-![](http://media.wizards.com/2016/images/daily/LD20160401-Aggrr-Oh.png)
+![](https://i.ormos.uk/62/ba/62baa68f6d2bebf9477627edb97717c7e43d9159a34a1b160983bfb7c5c27820.png)
 
 Madness made the most sense for us to center on one of the tribes. Much how like in original *Innistrad* the Vampires had the mechanical identity of Sliths (they got +1/+1 counters when they dealt combat damage to a player), here we wanted them to be basically the "madness" tribe. With Grixis being the madness colors, it gave us a few options for different decks to push in Standard. We didn't have a ton of Vampires in Standard to play with, but we had enough cards we could rotate out for the black-red aggressive decks that it felt like a good way to push. Plus, it's always good to take a deck that can be very boring in most Standard formats and give it a mechanical identity that makes it feel new.
 
@@ -101,7 +101,7 @@ While aggressive madness decks have some disadvantages when compared to the more
 
 # Madness in *Shadows* Standard—Control
 
-![](http://media.wizards.com/2016/images/daily/LD20160401_Fun.png)
+![](https://i.ormos.uk/2f/a1/2fa1cd1e3a64265ca3362595a5f397b211b4b1bfe2751c566124ed2614645657.png)
 
 Control decks have a few more options when it comes to how they want to deploy madness, though it will also likely be a much lighter touch than the Vampire deck. Obviously, [Jace, Vryn's Prodigy](https://web.archive.org/web/20160401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy) takes the place of [Psychatog](https://web.archive.org/web/20160401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) from the old [Psychatog](https://web.archive.org/web/20160401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) builds, and you have options like [Call the Bloodline](https://web.archive.org/web/20160401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+the+Bloodline) to take the spot of [Zombie Infestation](https://web.archive.org/web/20160401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Infestation) if you plan on going really deep on a black deck. Or you can just rely on something like [Chandra, Flamecaller](https://web.archive.org/web/20160401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Flamecaller), [Geralf's Masterpiece](https://web.archive.org/web/20160401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geralf%27s+Masterpiece), or [Tormenting Voice](https://web.archive.org/web/20160401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormenting+Voice) if you want to go blue-red. During development, we frequently played Blue-Red Madness decks with [Thing in the Ice](https://web.archive.org/web/20160401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thing+in+the+Ice) as an eventual win condition. The idea was not to do what the Vampire deck does (cheat on mana), but instead to use madness along with looting effects to get card advantage in a way that was a bit more plentiful than a lot of regular card draw. [Tormenting Voice](https://web.archive.org/web/20160401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormenting+Voice) may not seem like much, but if you can cast it on turn three with a [Thing in the Ice](https://web.archive.org/web/20160401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thing+in+the+Ice) on the battlefield and then madness out a [Fiery Temper](https://web.archive.org/web/20160401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Temper) to kill a creature, you are threatening some serious damage very early in the game.
 

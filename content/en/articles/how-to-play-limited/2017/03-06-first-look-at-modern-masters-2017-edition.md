@@ -74,7 +74,7 @@ One of the other big question marks that surrounds a set like this are how many 
 
 Check this out:
 
-![](http://media.wizards.com/2017/images/daily/0IiE6a9DsZ.png)
+![](https://i.ormos.uk/a6/4c/a64cd00a786545d70a2c648c2a059c73860a6afaee700b5232603cc13852904d.png)
 
 Signets are here! Signets are incredibly powerful in formats like this because they serve two distinct roles:
 
@@ -95,7 +95,7 @@ What other clues do we have that this is a three or more–color format?
 
 How about these:
 
-![](http://media.wizards.com/2017/images/daily/0nmO0kPnxd.png)
+![](https://i.ormos.uk/9f/ad/9fad6b7edc82048d822e162626888e9284fef7dacdb8b461d4b6938ff99513fa.png)
 
 The Guildgates are back, too. These are very reasonable ways to fix your mana, and they are common, so you'll often be able to get the one(s) you want. They aren't nearly as valuable as Signets, but you'll see a lot more of these around, and they do a fine job of fixing your mana.
 
@@ -107,7 +107,7 @@ So if you have a deck that could use fixing and see a dual land of some sort, it
 
 But wait there's more!
 
-![](http://media.wizards.com/2017/images/daily/xlWf1xIPWU.png)
+![](https://i.ormos.uk/4f/6f/4f6fe7ef1fede533867600fa00e6565ff4087ab7b333f25973d0f6d6e0e8e865.png)
 
 These are uncommon as they were before, but the tri-lands are some of the best fixing ever printed. Entering the battlefield tapped is annoying, but it's an easy price to pay for all that mana fixing. If you are playing a deck with three or more colors, tri-lands are an absolute boon and should be taken quite highly.
 
@@ -129,7 +129,7 @@ Then they gave me this:
 
 Now, you'd think I would be happy there, but the gifts just kept on coming in.
 
-![](http://media.wizards.com/2017/images/daily/kx08i5aA0K.png)
+![](https://i.ormos.uk/26/68/266822501dd6cc76d187a0572853162c1eb8660ddeb9a3747ab3b471c517e438.png)
 
 You get the idea here; play a creature that has a valuable enters-the-battlefield effect, then either return it to your hand or "blink" it (the term we use for exiling a creature then having it come back into play) and garner value. By using this approach, you can rack up serious amounts of advantage. The only downside is if your opponent starts killing your creatures in response to them being blinked. You must be careful playing a deck like this.
 
@@ -150,7 +150,7 @@ Either way, you have two synergistic things going on here.
 
 Here are a couple of examples of cards that care about creatures going to your graveyard, for value:
 
-![](http://media.wizards.com/2017/images/daily/k0azexrH0P.png)
+![](https://i.ormos.uk/f5/01/f501bdcab544247b569b167de00b0d4f957cf78ab084361c7cf182f87aa04fc9.png)
 
 [Bone Splinters](https://web.archive.org/web/20170306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+Splinters) can kill creatures and [Scorched Rusalka](https://web.archive.org/web/20170306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scorched+Rusalka) can kill players, all while stocking your graveyard with creatures. [Delirium Skeins](https://web.archive.org/web/20170306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delirium+Skeins) is interesting because you can try to break the inherent parity of the card if you make your opponent discard a bunch of cards they can no longer get value from while you discard cards that you can get back from the graveyard.
 
@@ -160,7 +160,7 @@ With all this sacrificing and discarding, you'll end up with a bunch of creature
 
 How to profit? Looky here:
 
-![](http://media.wizards.com/2017/images/daily/MArktxhK0H_Zombies.png)
+![](https://i.ormos.uk/13/c9/13c9c90e8636cf94040d80267d40bd4a60765a5d1a2a890e9ec98eadd91982b7.png)
 
 As you can see, cards like [Dregscape Zombie](https://web.archive.org/web/20170306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dregscape+Zombie), [Scourge Devil](https://web.archive.org/web/20170306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scourge+Devil), and [Grixis Slavedriver](https://web.archive.org/web/20170306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grixis+Slavedriver) all have unearth. You only get the creature back for one turn, but if your opponent is getting their creatures killed or discarded in the process, you will come out ahead in the long game. Cards like [Recover](https://web.archive.org/web/20170306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recover) and [Pit Keeper](https://web.archive.org/web/20170306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pit+Keeper) reward this strategy as well.
 

@@ -56,32 +56,32 @@ render_recovery: []
 
 Sideboard slots are a precious resource. They are also an underappreciated one. They affect the majority of your games, and are often the highest impact cards. I asked some of Day 2’s best which sideboard cards aren’t getting the respect they deserve.
 
-![](http://media.wizards.com/2015/events/gptor15/gptor15_d2qq-lanthier.jpg)  
+![](https://i.ormos.uk/3b/c3/3bc3980dbf8a2f4bcf57bb93d47491f4fc43b9cb4d58a3c94d705a9f6aa01163.jpg)\
 **Dan Lanthier, GP Vancouver 2015 Champion** – It’s gotta be Ashiok. That card is insane against everything.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gptor15/gptor15_d2qq-costa.jpg)  
+![](https://i.ormos.uk/1a/ed/1aed59490976cc6aa4d98d10acf55b7a6c71bc0a4cb7fa41191c2bae90a145f2.jpg)\
 **Matt Costa, 4-Time GP Top 8’er** – [Arashin Cleric](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arashin+Cleric). It’s possibly the most efficient card against mono-red. When you play it, it becomes very difficult for mono-red to win.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gptor15/gptor15_d2qq-fournier.jpg)  
+![](https://i.ormos.uk/1e/74/1e74ae242e3ec98d47197a8329b47b13af59d1ac1fbae245f4d1c52e266fb4f9.jpg)\
 **Dan Fournier, Team Canada 2015** – [Nissa, Worldwaker](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Worldwaker). It’s a high impact card that gives you a fast clock. It’s very difficult for control to deal with.
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gptor15/gptor15_d2qq-rietzl.jpg)  
+**![](https://i.ormos.uk/b8/c8/b8c8709c357e2a36f5fc14b827003e0b82d5c4347b7ada9caf21d157fa09a856.jpg)\
  Paul Rietzl, Hall of Famer** – [Hunt the Hunter](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunt+the+Hunter). That’s easy. I always want that card. It’s a one-mana removal spell that also does extra damage. Being able to play two spells in a turn is huge.
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gptor15/gptor15_d2qq-stern.jpg)  
+**![](https://i.ormos.uk/3c/ae/3caea1696ece1757e76bd71075ce0f1487a3819e07274df80cad02b1793723ae.jpg)\
  Jon Stern, 2-Time GP Champ** – [Wingmate Roc](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc). Specifically I think it shouldn’t be in main because it’s so weak against control, but you want it against all flavors of Abzan.
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gptor15/gptor15_d2qq-nelson.jpg)  
+**![](https://i.ormos.uk/b7/e8/b7e8d36a832e3463bdd5873144f2a5b2a197467710e51bd206080a34b2b366fd.jpg)\
  Brad Nelson, Lord of Standard** – The thing is, Magic is cyclical. Up until this weekend I would’ve said [Glare of Heresy](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Heresy), but right now it’s [Self-Inflicted Wound](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Self-Inflicted+Wound). In a couple weeks it will be something else.
 
 * * *

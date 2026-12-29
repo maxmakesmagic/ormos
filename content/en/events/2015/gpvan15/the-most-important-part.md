@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Modern does not lend itself to 60 cards. Players need to use their full 75 to even come close to an optimal strategy, and some players have talked about wanting even more. When asked about the role sideboards play, the first response was, “they’re kinda gross.” As Grand Prix Orlando winner Eugene Hwang started, “It’s hard to stress just how important your sideboard is in Modern.” He continued that he was afraid of sounding trite about the idea, but the gains after sideboarding can be so drastic. “It can completely reverse a match-up.”
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan_sim_hwang-schmidt.jpg)  
+![](https://i.ormos.uk/c7/d1/c7d1443f7e6f0054bc6d140a6e55d65dbcfbeb082a6cb584a54a05b584de6b79.jpg)\
 *Eugene Hwang, as Robbie Schmidt mugs from behind*
 
 But those fifteen cards are often the hardest part to build. Modern holds tons of “whammy” cards that can just win the game on the spot when they resolve. Cards like [Stony Silence](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stony+Silence), [Blood Moon](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon), [Rule of Law](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rule+of+Law), [Leyline of Sanctity](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Sanctity), [Fracturing Gust](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fracturing+Gust) just straight-up end games. But there is never enough room for all the cards you want, and never in the amounts you need. Almost thirty distinct archetypes made it to the second day here in Vancouver—you can’t “whammy” them all. So what do you do?
@@ -67,7 +67,7 @@ But diversity comes at a steep cost. As Pro Tour *Gatecrash* Winner Tom Martell 
 
 “You want a bunch of 10/7s, not 7/4s.” This is why he said that Pro Tour Hall of Fame member Brian Kibler should play [Fracturing Gust](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fracturing+Gust) in his sideboard over [Creeping Corrosion](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Corrosion) against Affinity. “You can afford the extra mana, and it comes in against other decks too”—Hexproof being the big one.
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan_sim_kibler-martell.jpg)  
+![](https://i.ormos.uk/5f/63/5f639cf23b831ddc442ed6cb7b0acaf0c62bf8c035f1e78411ba2ac836d79d12.jpg)\
 *Brian Kibler and Tom Martell*
 
 This is all well and good, but as Brian Kibler pointed out, you can’t always find the 10/7s, and sometimes you just need the 10s. Kibler is on Wilt-Leaf Abzan, one of the format’s “fair” decks. And when you’re playing fair, to beat the unfair decks, sometimes you have to get down in the mud yourself.

@@ -72,7 +72,7 @@ It's a unique format that's fitting for a unique event in *Magic* history, and b
 
 "I've been in high-pressure situations before," Manfield said. "Playing against a competitor like Luis, that gets me even more excited. This is a special thing I'm going into it with the goal just have fun and not go crazy stressing out over it."
 
-![](https://media.wizards.com/2018/images/daily/CG20181030_Manfield.jpg)
+![](https://i.ormos.uk/c6/d9/c6d9041a2aa02aa45a2bf086c98adc9fb387dd2e724462012d7b3714f6ebf33f.jpg)
 
 *2017–18 Player of the Year Playoff Competitor Seth Manfield*
 
@@ -84,7 +84,7 @@ There's only one more title out there for Manfield. He's come close several time
 
 For Salvatto, the pressure has been there all along. From his win with Lantern Control at [Pro Tour *Rivals of Ixalan*](/en/articles/event-coverage/undated/pro-tour-rivals-of-ixalan) to the insane six-week stretch that saw him trot across the globe—stops included Richmond, Detroit, and Stockholm—it was a whirlwind of planes, hotels, taxis, and time changes. Salvatto confessed it was more stressful than fun, but it was all worth it to close the gap at the final possible tournament.
 
-![](https://media.wizards.com/2018/images/daily/CG20181030_Salvatto.jpg)
+![](https://i.ormos.uk/93/91/93915e26aa2e1cb2f69eba66d87fe05791ffd792f88f2d1d3f2abb94c2620d3a.jpg)
 
 *2017–18 Player of the Year Playoff Competitor Luis Salvatto*
 

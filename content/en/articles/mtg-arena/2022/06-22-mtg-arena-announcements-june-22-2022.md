@@ -94,15 +94,15 @@ You'll also find new mechanics that bring the flavor of *[Commander Legends: Bat
 
 *   **Specialize** – Pay mana and discard a color/land type of your choice to change your card to that new card with its effects (the change depends on which color you discarded).
 
-![](https://media.wizards.com/2022/images/daily/yjy4h9sm3uw.jpg)
+![](https://i.ormos.uk/bd/db/bddb98e428f2a83cff3e4a3d246040128e65daf376857da6095702dc3e9d5a85.jpg)
 
 *   **Double team** – When a creature with double team attacks, if it's not a token, conjure a duplicate of the original into your hand, and then both cards lose double team.
 
-![Screenshot showing double team in action with the card Gnoll Hunting Party](https://media.wizards.com/2022/images/daily/8gv8a25e7dd.jpg)
+![Screenshot showing double team in action with the card Gnoll Hunting Party](https://i.ormos.uk/3e/b2/3eb26503e7619400576bbdb276e28419fdf9307b28d65706abd1a0381a6ced20.jpg)
 
 *   **Boon** – A new-to-*MTG Arena* mechanic, not exclusive to the *Alchemy Horizons: Baldur's Gate* set, boon is a way to represent delayed triggers, similar to an emblem, but once they trigger, they disappear.
 
-![Screenshot showing boon with Arcane Archery](https://media.wizards.com/2022/images/daily/nphh9js9u5k.jpg)
+![Screenshot showing boon with Arcane Archery](https://i.ormos.uk/19/e8/19e8cb803e37d662ad0673b56580b4390d05ceb10b65f554fe2f11d8b570a893.jpg)
 
 ## Wyll Pack Bundle
 
@@ -112,7 +112,7 @@ $49.99/€49.99
 
 *   Wyll, Pact-Bound Duelist sleeve (available at purchase)
 
-    ![Wyll, Pact-Bound Duelist sleeve](https://media.wizards.com/2022/images/daily/5jdz9k4y2qz.png)
+    ![Wyll, Pact-Bound Duelist sleeve](https://i.ormos.uk/da/09/da095ac2ca18b58940318b6f23baecde752cc7570dfb6252df405eb82f949878.png)
 
 **Available at Set Release (July 7, 2022)**
 
@@ -129,11 +129,11 @@ $49.99/€49.99
 
 *   Lae'zel, Githyanki Warrior sleeve
 
-    ![Lae'zel, Githyanki Warrior sleeve](https://media.wizards.com/2022/images/daily/fjafr6t83bv.png)
+    ![Lae'zel, Githyanki Warrior sleeve](https://i.ormos.uk/7e/9e/7e9e9da2338c681f227cb4f4fb0711a682adb952b505df4a03ac8ddf8f446b6a.png)
 
 *   Chardalyn Dragon pet
 
-    ![Chardalyn Dragon pet](https://media.wizards.com/2022/images/daily/rd4t5p3qbn3.jpg)
+    ![Chardalyn Dragon pet](https://i.ormos.uk/0e/54/0e547d3ab0c07cd48f2d61e9a676591811a6fc1177b20f15c2d7c6f05be1ecef.jpg)
 
 **Available at Set Release (July 7, 2022)**
 

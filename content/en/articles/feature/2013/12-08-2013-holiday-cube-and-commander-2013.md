@@ -95,7 +95,7 @@ The "Cube" refers to the stack of cards selected for the format—in face-to-fac
 
 Paired with this year's Holiday Cube will be the Flashback Draft [*Mercadian Masques*](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/mercadianmasques/productinfo) until December 24 at 9:00 AM PST. Then, the Flashback Draft will change to a new format, *Urza's Saga* block, and then again on January 3. So check in throughout the holidays to see what's new.
 
-[![](http://media.wizards.com/images/magic/tcg/products/cmd13/c13expsym.jpg)](#c13)
+[![](https://i.ormos.uk/d0/d2/d0d2beb2adcd3b63adafafb7f46888f56ef75f0b27fa5f46579765c73fc9b9c6.jpg)](#c13)
 
 Also coming this week is [***Magic: The Gathering—**Commander* (2013 Edition)](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/commander13/productinfo), which goes on sale in **Magic Online** December 20, 2013. These five Commander decks offer great Commander-format gameplay, bringing together some amazing cards in each.
 
@@ -130,7 +130,7 @@ In this article:
 
 ***Magic: The Gathering—**Commander* (2013 Edition) will consist of five different 100-card singleton decks, and each deck includes three premium legendary commander cards. These five decks each follow a central color of mana plus its two allied colors, which we refer to as shards of the color pie.
 
-[![](http://media.wizards.com/images/magic/tcg/products/cmd13/Commander2013_ystklecezk.jpg)](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/commander13/productinfo)  
+[![](https://i.ormos.uk/99/a6/99a64bdffffa7dd32f138175405fe5723be23529e669174e3287e6dbf622d467.jpg)](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/commander13/productinfo)\
 [All Five Commander Decklists](/en/articles/feature/2013/10-18-all-five-commander-decklists)
 
 Full Magic Online Cube Card List

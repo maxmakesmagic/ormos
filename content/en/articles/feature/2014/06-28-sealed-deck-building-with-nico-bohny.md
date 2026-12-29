@@ -67,22 +67,22 @@ Hailing from Switzerland, the always affable Nico Bohny hasn't been to many even
 
 In fact, his own pool for this event had been tricky to build as well. "I usually start by laying out all the colors, then decide on the best," Bohny explained. "But this time all the colors were really close, and things were further complicated by some gold cards and especially by the necessity to include enough targeted effects for the heroic creatures."
 
-![](http://media.wizards.com/2014/events/gpmil14/bohny2.jpg)
+![](https://i.ormos.uk/23/4c/234cf831b23f285ebcd60f273a9ac7252f249cc83829104ec282a2f8b8c76744.jpg)
 
 Chosing white as his first main color was still easy enough, what with [Elspeth, Sun's Champion](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion) and a number of strong 2-drops, but finding the best fit proved difficult. "White-black would have been a deck to my taste," he mused wistfully. "But despite some splashy highlights the combination didn't really gel, especially since black added even more heroic creatures in [Bloodcrazed Hoplite](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodcrazed+Hoplite) but no support."
 
-![](http://media.wizards.com/2014/events/gpmil14/bohny3.jpg)
+![](https://i.ormos.uk/f4/81/f481a30fcecf0de8a5145d867bb13ce513b2286c712eff2be43010b6f4ca5745.jpg)
 
 He was also tempted by the gods, one God in particular. "Splashing [Keranos, God of Storms](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keranos%2C+God+of+Storms) via [Temple of Triumph](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Triumph) into a possible white-blue deck was another option I sadly had to rule out," Bohny sighed.
 
-![](http://media.wizards.com/2014/events/gpmil14/bohny4.jpg)
+![](https://i.ormos.uk/c1/3c/c13c080c4fe105fd737032ab15bc2723fd51f00a2322cb2c3a71921d45e7da89.jpg)
 
 "Blue had some solid if unspectacular cards," Bohny explained, "but again: [War-Wing Siren](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=War-Wing+Siren) and no targeted effects. And as I said, white was already a little short on these."
 
-![](http://media.wizards.com/2014/events/gpmil14/bohny5.jpg)
+![](https://i.ormos.uk/d9/06/d9066ebf63f6496e59988027b2451dffbcafabd0bdd5d12e4d621eac2298aca4.jpg)
 
 The rest of the red cards soon joined Keranos on the sidelines, and that left green which, according to Bohny, "offered the best synergies with white, enough material overall, and also some sweet standout cards. Look here!"
 
-![](http://media.wizards.com/2014/events/gpmil14/bohny6.jpg)
+![](https://i.ormos.uk/2f/16/2f160a0946adb5a8632b202086c1e0cd0cd1b188f957c086c3b1a6d8705c2dfd.jpg)
 
 He quickly added, "OK, to be honest, Karametra was more, like, the twenty-third card, a last minute inclusion I'm still not entirely sure about." But one thing Bohny knew for certain: "The deck is fine, clearly above average. I think I like my chances here."

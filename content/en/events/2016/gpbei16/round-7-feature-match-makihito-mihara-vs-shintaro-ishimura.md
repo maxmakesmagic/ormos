@@ -64,7 +64,7 @@ Ishimura's Humans deck came out of the gates quickly with a [Thraben Inspector](
 
 The Inspector pushed through some damage and when Mihara attacked with his werewolf on the next turn Ishimura used [Strength of Arms](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strength+of+Arms) to remove the newly transformed 4/2.
 
-![](http://media.wizards.com/2016/events/gpbei16/gpBeijing16_r7ishimura.jpg)  
+![](https://i.ormos.uk/be/5b/be5b7706129b2a167658a97b18275b93254eca0a490ca6d65d041b38579b32bd.jpg)\
 *Shintaro Ishimura*
 
 The players traded damage back and forth, eventually, Mihara assembled [Call the Bloodline](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+the+Bloodline) and [Sanitarium Skeleton](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanitarium+Skeleton) to power out an army of vampires. He topped it off with [Markov Dreadknight](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Markov+Dreadknight).
@@ -81,7 +81,7 @@ When Ishimura traded his creatures for the [Pack Guardian](https://web.archive.o
 
 From there Ishimura was unable to deal with Mihara's onslaught of creatures and fell a few turns later.
 
-![](http://media.wizards.com/2016/events/gpbei16/gpBeijing16_r7mihara.jpg)  
+![](https://i.ormos.uk/90/72/90726e919cfc406897e4bc223798d6ed9e1c3460d85289651e5edc47c7242354.jpg)\
 *Makihito Mihara*
 
 **Makihito Mihara defeats Shintaro Ishimura 2-0 to advance to 7-0.**

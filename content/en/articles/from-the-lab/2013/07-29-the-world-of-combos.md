@@ -598,7 +598,7 @@ Mystical Tutor and Peer Through Depths allow you to easily find Dragonstorm, See
 
 As many of you already know, this year celebrates **Magic**'s 20th anniversary. In honor of this occasion, next week will be a special edition of From the Lab, featuring cards from throughout the game's long history. Be sure to check back next Monday and, until then, keep trying to take over the world (of **Magic**). See ya! 
 
-![](http://media.wizards.com/images/magic/daily/footers/Worlds/M14_ArticleFooter_WW_Top.jpg) [![](http://media.wizards.com/images/magic/daily/footers/Worlds/M14_ArticleFooter_WW_Button01_Static.jpg)](/en/events/2013/2013/2013-magic-world-championship-event-information) [![](http://media.wizards.com/images/magic/daily/footers/Worlds/M14_ArticleFooter_WW_Button02_Static.jpg)](/en/articles/event-coverage/undated/2013-world-magic-cup) 
+![](https://i.ormos.uk/e6/b5/e6b5f8a65ddf59698e97f8158591ca737034b7dd54fcd613888f38b683c07a9d.jpg) [![](https://i.ormos.uk/2b/e9/2be9efb4c4292ad02bf95954eaea74d29f2dbb6f2c90ef297c427bbb50819784.jpg)](/en/events/2013/2013/2013-magic-world-championship-event-information) [![](https://i.ormos.uk/72/b6/72b6a50614471baa0760c2810dc97b6f0e4e18d84f48041704f4433527041a2f.jpg)](/en/articles/event-coverage/undated/2013-world-magic-cup)
 
   
   
@@ -606,7 +606,7 @@ As many of you already know, this year celebrates **Magic**'s 20th anniversary. 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

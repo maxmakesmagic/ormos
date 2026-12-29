@@ -58,30 +58,30 @@ Most of their answers were relevant for the black-white lifegain deck. Out of al
 
 * * *
 
-![](http://media.wizards.com/2015/events/gplyo15/qq_strasky.jpg)
+![](https://i.ormos.uk/52/c2/52c27fa78e2b464175884ac46571787997d9948ca5b6a64799f5817d11e07cf8.jpg)
 
 **No. 13 Ondřej Stráský:** "[Retreat to Hagra](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retreat+to+Hagra) and [Kalastria Nightwatch](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalastria+Nightwatch). Got crushed by that on *Magic Online* two times already."
 
 * * *
 
-![](http://media.wizards.com/2015/events/gplyo15/qq_larsson.jpg)
+![](https://i.ormos.uk/cf/88/cf88566769ad58db996b05c2abdeb857450a7df71750c842c31d1ad5e9cb7d2a.jpg)
 
 **Pro Tour *Magic Origins* champion Joel Larsson:"** "[Stone Haven Medic](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Haven+Medic) and [Kalastria Nightwatch](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalastria+Nightwatch). It's a pretty nice combo that you can pick up as 8th or 9th pick cards, but they are really good in the black-white deck."
 
 * * *
 
-![](http://media.wizards.com/2015/events/gplyo15/qq_vanRavenzwaaij.jpg)
+![](https://i.ormos.uk/76/fa/76fa17217a7559a1a34d1b0701b9257656857b62a198a5ee9b4a35eb0c635e54.jpg)
 
 **Pro Tour *Battle for Zendikar* 6-0 drafter Don van Ravenzwaaij:** "One draft I was able to get [Bane of Bala Ged](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bane+of+Bala+Ged) and [Adverse Conditions](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adverse+Conditions). It was pretty filthy to keep exiling my opponent's permanents unopposed."
 
 * * *
 
-![](http://media.wizards.com/2015/events/gplyo15/qq_levy.jpg)
+![](https://i.ormos.uk/59/7b/597b3b4b0782e8e8243aa7bf88e11dbe8881f6eb544514f437a9ed2696a18a6b.jpg)
 
 **Grand Prix Madison champion Raphaël Lévy:** "[Tajuru Warcaller](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tajuru+Warcaller) and [Unified Front](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unified+Front). It's good whether you play Unified Front first or last."
 
 * * *
 
-![](http://media.wizards.com/2015/events/gplyo15/qq_dolar.jpg)
+![](https://i.ormos.uk/9b/82/9b828b7457d7b9d6df3b3d96b5f328a264b4cd3420e1f4a04f9d3e74e1063160.jpg)
 
 **Gold-level pro Robin Dolar:"** "[Kalastria Healer](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalastria+Healer) and [Retreat to Emeria](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retreat+to+Emeria). It gives you a steady stream of drain triggers."

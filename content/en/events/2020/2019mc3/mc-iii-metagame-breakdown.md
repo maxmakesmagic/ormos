@@ -61,7 +61,7 @@ render_recovery:
 ---
 Mythic Championship III will start on Friday, June 21, and the tournament features 32 *Magic* Pro League members and 36 Challengers. They will test their mettle in the Traditional Standard format, and [all 68 decklists have been published here](https://web.archive.org/web/20210207100024/https://magic.wizards.com/en/events/coverage/2019MC3/all-mythic-championship-iii-standard-decklists).
 
-![](http://media.wizards.com/2019/events/2019MC3/MCIII_Metagame_Popular.jpg)
+![](https://i.ormos.uk/7d/99/7d99a7e268fc66d519cb2d25c597441e667579580422ca02dde263070e781f0e.jpg)
 
 Slightly over a third of the field is playing Esper, and it was the preferred color combination for the majority of MPL members.
 
@@ -336,7 +336,7 @@ As a result, he expected to face more creature-based decks than control decks in
 
 Thus far, I have only touched on deck archetypes that were registered by five or more players each. Below you can find the deck choices of the fourteen remaining players: ten challengers and four MPL members.
 
-![](http://media.wizards.com/2019/events/2019MC3/MCIII_Metagame_Rogue_Website.jpg)
+![](https://i.ormos.uk/d0/67/d06721905a1ffe71a619e25dec3a35c572e29480a6380273490a6d99caf639ed.jpg)
 
 This set of decks showcases Standard's diversity. Even within Simic decks, there are large differences. For clarity, Simic Nexus refers to traditional builds with [Wilderness Reclamation](https://web.archive.org/web/20190619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wilderness+Reclamation), [Search for Azcanta](https://web.archive.org/web/20190619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Azcanta), and [Root Snare](https://web.archive.org/web/20190619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Root+Snare). The Simic Ramp deck also uses [Tamiyo, Collector of Tales](https://web.archive.org/web/20190619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tamiyo%2C+Collector+of+Tales) and [Nexus of Fate](https://web.archive.org/web/20190619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nexus+of+Fate), but it combines those in a ramp shell with [Llanowar Elves](https://web.archive.org/web/20190619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves), Nissa, and [Hydroid Krasis](https://web.archive.org/web/20190619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hydroid+Krasis).
 

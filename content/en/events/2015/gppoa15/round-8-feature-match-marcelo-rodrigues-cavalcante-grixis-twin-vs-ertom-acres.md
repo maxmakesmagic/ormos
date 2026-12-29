@@ -73,7 +73,7 @@ Cavalcante cracked his pair of [Scalding Tarn](https://web.archive.org/web/20151
 
 When Teixeira pitched [Simian Spirit Guide](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simian+Spirit+Guide) the next turn to resolve [Primeval Titan](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan), [Terminate](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate) spelt its doom. [Summoner's Pact](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoner%27s+Pact) found a second copy, which Cavalcante wasted no time in killing with a second [Snapcaster Mage](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) (flashing back [Terminate](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate)).
 
-**![](http://media.wizards.com/2015/events/gppoa15/gppor15_d01_005Teixeira.jpg)**  
+**![](https://i.ormos.uk/01/f4/01f47bd1b09e9b15a82f46f3e911ee7a0c97181f6ec57ad8722db2465547b5f3.jpg)**\
 *Ertom Acres Teixeria masterfully attempts to exhaust his opponent of resources.*
 
 Clearly a very disciplined player, Teixeria was very careful to sandbag the [Hive Mind](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hive+Mind) in his hand, preferring to run Cavalcante out of resources before going for the combo kill.
@@ -94,7 +94,7 @@ A second copy of the dreaded artifact hit the board, and Cavalcante was in deep 
 
 Oops, I take that back.
 
-**![](http://media.wizards.com/2015/events/gppoa15/gppor15_d01_005Cavalcante.jpg)**  
+**![](https://i.ormos.uk/69/2f/692fc6d4de6dbd8800a0bd9c93a6ddc7ab1fa780bee961583073722f7b978776.jpg)**\
 *Marcelo Rodrigues Cavalcante cheats death.*
 
 Cavalcante was able to disrupt with [Terminate](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate), cheating death for a second time. However, that was only temporary respite, because all Teixeira had to do was use [Summoner's Pact](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoner%27s+Pact) to fetch up another copy of [Primeval Titan](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) to go bonkers.

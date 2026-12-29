@@ -70,7 +70,7 @@ render_recovery: []
 ---
 Immortality is an interesting idea in stories. Sometimes, it's a fool's errand to seek and serves to remind us how life's transience is precious. Other times it's a foil, a curse, that reveals itself only when it's too late to go back—a common trope for vampirism. And, rarely, it's strictly a beneficial boon to someone who can make the most of the resources granted by unlimited time.
 
-![Clockspinning](https://media.wizards.com/2018/images/daily/cardart_TSP_Clockspinning.jpg)
+![Clockspinning](https://i.ormos.uk/31/ba/31ba41d17fd22d5fd3a9f4feafa4509478154caaa785c8c70e0ffb1d190f4fdc.jpg)
 
 [Clockspinning](https://web.archive.org/web/20180405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clockspinning) | Art by [Zoltan Boros & Gabor Szikszai](https://web.archive.org/web/20180405000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%7c%5b%22Zoltan+Boros%22%5d%7c%5b%22Zoltan+Boros+%26+Gabor+Szikszai%22%5d%7c%5b%22Gabor+Szikszai%22%5d)
 
@@ -94,7 +94,7 @@ His résumé is beyond the scope of one article, but as an eternal archmage, he'
   
 Levitating around as a powerful ally is easy when you're trained in the arcane. It's his *other* trick that's intriguing.
 
-![](https://media.wizards.com/2018/images/daily/41putsIQMB.jpg)
+![](https://i.ormos.uk/f7/14/f71409d0fb0d5751af33381ed45f56b2e59dcb4f0cd559c30d1264aae05948d0.jpg)
 
 Alternate casting costs are almost always a powerful way to break the rules of *Magic*. Fortunately, while we're not immortal, we have been around long enough to see this ability before.
 

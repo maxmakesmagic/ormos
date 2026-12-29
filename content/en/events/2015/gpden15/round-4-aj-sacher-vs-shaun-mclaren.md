@@ -60,7 +60,7 @@ Anyway, McLaren shuffled up across from Two-time Grand Prix Top 8 finisher AJ Sa
 
 After shuffling up, AJ took out a couple cards from his deckbox and displayed them to McLaren. "Do you accept the conditions?" Sacher asked. The cards were three sleeved *Unglued* cards: [Rock Lobster](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rock+Lobster), [Paper Tiger](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paper+Tiger), and [Scissors Lizard](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scissors+Lizard). 
 
-![](http://media.wizards.com/2014/events/gpden15/R4%20Feature%20-%20AJ%20Sacher.jpg)
+![](https://i.ormos.uk/a9/47/a947ee03063e3911752a70dbf06a0259ffa23a3d811e9254f8152b4b7717a28f.jpg)
 
 *AJ Sacher* 
 

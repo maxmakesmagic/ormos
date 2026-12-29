@@ -62,7 +62,7 @@ render_recovery: []
 ---
 Keep the *Baldur's Gate* adventure going! Play with your favorite characters from *Baldur's Gate 3* and more this May 17–19 at your local [WPN game stores in the US and Canada](https://web.archive.org/web/20240508000000/https://locator.wizards.com/) in the special *Commander Legends: Battle for Baldur's Gate* Draft event!
 
-![Commander Legends: Battle for Baldur's Gate Set Logo](https://media.wizards.com/2024/images/daily/axi5CVPlcbUs_660_EN.png) 
+![Commander Legends: Battle for Baldur's Gate Set Logo](https://i.ormos.uk/48/ab/48abd0b77c3c7d2d40102d903d4879b96dfcab377d3dd0bc00020216628d6705.png)
 
  
 
@@ -72,6 +72,6 @@ Participating players receive one *Commander Legends: Battle for Baldur's Gate* 
 
 But here's a twist: As you play, you'll be venturing into the *Baldur's Gate* wilderness! Each table will have an oversized Baldur's Gate Wilderness dungeon play aid (it's not a dungeon you can use anywhere else) that you'll use when you venture into the dungeon.
 
-![Baldur's Gate Wilderness WPN Event Play Aid Dungeon](https://media.wizards.com/2024/images/daily/MTGCLB_EN_CmmndrPrty_4C_4susshlm62f4.png) 
+![Baldur's Gate Wilderness WPN Event Play Aid Dungeon](https://i.ormos.uk/ef/65/ef653c1bd5f84afe3209f0e5ca0a90b843224781cc8f670b00400b69ef83923c.png)
 
 This dungeon card is chock full of choices to make and benefits to claim that could turn the tide in your favor or seal the deal for your victory. Celebrate 50 years of *Dungeons & Dragons* with [Battle for *Baldur's Gate* – 50th Anniversary Edition events at a WPN game store near you](https://web.archive.org/web/20240508000000/https://locator.wizards.com/)!

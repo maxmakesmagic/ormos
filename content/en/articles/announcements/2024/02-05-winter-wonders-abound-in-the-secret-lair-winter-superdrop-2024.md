@@ -60,7 +60,7 @@ archive_source:
   sha256: 6c75e325532c465b7ab2ed3caf430d8bc97bd17db2d8f73e0add484be6927f33
 render_recovery: []
 ---
-![Secret Lair Winter Superdrop 2024](https://media.wizards.com/2024/sld/winter-superdrop-2024/qmfrh29f3lqm.jpg) 
+![Secret Lair Winter Superdrop 2024](https://i.ormos.uk/81/b9/81b968959736733034947ea85a14e789c180e18938c5486fddad682ff8bb2f74.jpg)
 
 Winter Superdrop 2024 is proud to offer our hand-picked, artisanal drops for a gourmet farm-to-game-table experience. From the dark to the delectable, and the mysterious to the monstrous, you'll find something to delight even the most discriminating palate. Dinner is served.
 

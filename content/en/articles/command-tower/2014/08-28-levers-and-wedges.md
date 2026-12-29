@@ -69,13 +69,13 @@ render_recovery:
 ---
 I'm a fan of "mechanical" *Magic* articles. After playing, and writing, as long as I have, it'd be easy for me to forget the basics about what decks need and leave out important details that help the newest players join in faster.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_mindlessautomaton.jpg)
+![](https://i.ormos.uk/67/3c/673cb7f0a5ba50b8d0159c6885c87801d5621bcddae5912a37b378977517d26e.jpg)
 
 [Mindless Automaton](https://web.archive.org/web/20140828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindless+Automaton) | Art by [Brian Snoddy](https://web.archive.org/web/20140828000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Brian%20Snoddy%22%5D)
 
 With this weekend's previews coming from PAX, a place I'm excited to visit once again, I'd be lying if I said I wasn't over-the-top excited about the next *Magic* set. One of the biggest reasons is the focus on the enemy "wedge" colors.
 
-![](http://media.wizards.com/images/magic/daily/ld/2014/ktkwedge.gif)
+![](https://i.ormos.uk/94/db/94db4cffa8d289e12bf024bdcd8ce7301c1ca1a18c62b37441692857f253314b.gif)
 
 While every color and combination thereof is special, some have received more attention over time than others. Allied color pairs were early hits, with enemy color pairs trailing not far behind. Allied "shard" colors were the prominent feature of *Shards of Alara* and its block, and the plane of Ravnica has twice put every pair of colors on equal display. Only now, with *Khans of Tarkir*, do the wedges get their full due.
 

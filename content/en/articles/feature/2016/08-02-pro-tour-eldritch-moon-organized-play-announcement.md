@@ -137,7 +137,7 @@ This new bracket for the Top 8 of Pro Tours is a modified single-elimination bra
 
  
 
-![](http://media.wizards.com/2016/images/daily/NEWS20160802_Bracket.png)
+![](https://i.ormos.uk/4b/0a/4b0a736ea5e20d435c39b39337c6a636f3bf4e4cc4d917027c96757f96351ef0.png)
 
 The new bracket awards first and second seeds at the end of the Swiss with an automatic advancement to the semifinals for their performance in the first two days of competition. Third and fourth seeds are guaranteed a similar spot on the bracket as the previous system, while fifth through eighth seeds must compete in the first part of the quarterfinals before advancing.
 

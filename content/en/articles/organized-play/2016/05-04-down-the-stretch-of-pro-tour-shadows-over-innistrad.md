@@ -76,7 +76,7 @@ render_recovery:
 
 As is always the case immediately after a Pro Tour, I am not here to talk about the Top 8. You can see all their decks [collected in one place](https://web.archive.org/web/20160808042204/http://magic.wizards.com/en/events/coverage/ptsoi/top-8-decklists-2016-04-23), read and watch their Sunday highs and lows, and look forward to their tournament reports on the various content sites they write for. Instead I want to look at the players who came within decimal places of where every *Magic* player hopes to be on Sunday. I am going to look at the players who finished 9th through 16th.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Kalitas-Traitor-of-Ghet.jpg)
+![](https://i.ormos.uk/e0/cd/e0cd418ee35419892465190d5c9b22eb982f0cfe9c99db7274819d1309587b89.jpg)
 
 [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160504000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalitas%2C+Traitor+of+Ghet) | Art by [Todd Lockwood](https://web.archive.org/web/20160504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Todd+Lockwood%22%5d)
 

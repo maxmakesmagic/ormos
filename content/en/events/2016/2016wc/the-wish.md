@@ -69,7 +69,7 @@ Martin Müller is competing in the biggest tournament he's ever seen. The 2016 *
 
 He's right. With a $250,000 prize pool and a boatload of Pro Points on the line in Seattle, Washington, every game the prodigy battles in this weekend holds enormous meaning for his blossoming professional career. But—even if he were to make the finals—Müller doesn't consider any match here the most important of his life.
 
-![](http://media.wizards.com/2016/events/2016wc/muller_thewish.jpg)  
+![](https://i.ormos.uk/a1/f4/a1f45e877db82cdf7340720b5de2592baa8ba684f4aff773d13ee181080588fb.jpg)\
 *Martin Müller will play a lot important matches this weekend—but none can compare to one he shared in an empty game store back in May.*
 
 * * *

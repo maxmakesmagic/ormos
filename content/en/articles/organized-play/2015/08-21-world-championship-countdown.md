@@ -92,7 +92,7 @@ Coverage of Day Two of the 2015 World Championship starts on Friday, August 28, 
 
 Coverage of the Top 4 of the 2015 World Championship will begin right after the *Battle for Zendikar* Preview Show rerun, which starts at 11 a.m. PT/2 p.m. ET/6 p.m. UTC.
 
-![](http://media.wizards.com/2015/images/daily/MTG_World-Champs-Orange.png)
+![](https://i.ormos.uk/5c/69/5c699b27c421b86a48fcc086bb6aea5cd86d18e1240eae784d7f0e5a5c8d5bf5.png)
 
 # Where Else Can I Experience the Coverage?
 
@@ -162,12 +162,12 @@ And on the subject of things you don't want to miss. . .
 
 You won't find Standard in any of the big events taking place this weekend. How about a little Legacy, Vintage, and Modern instead?
 
-![](http://media.wizards.com/2015/images/daily/EternalWeekend_Logo-Orange.png)
+![](https://i.ormos.uk/e3/ff/e3ffeccbc1dde1aab18118749b9d47e25d260bbbfc764d1b42bd5ffedf5411a4.png)
 
 CardTitan is proud to present Eternal Weekend—two days of Eternal format goodness with the Legacy Championship and the Vintage Championship. Saturday highlights the Legacy Championship, with the Top 8 being broadcast live on Sunday morning, right before the Vintage Championship gets started. If you're looking to see some of *Magic*'s most powerful cards in action, this is one tournament you should watch!
 
 Join Hall of Fame pros Randy Buehler and Bob Maher, along with a couple of unannounced special guests from the Vintage community, as they bring you two days of nothing but Eternal! It all starts Saturday on the [CardTitan Twitch Channel](http://www.twitch.tv/cardtitan) at 9 a.m. PT/12 p.m. ET/4 p.m. UTC. Coverage resumes Sunday at 5:30 a.m. PT/8:30 a.m. ET/12:30 p.m. UTC.
 
-![](http://media.wizards.com/2014/images/daily/openSeriesBanner.png)
+![](https://i.ormos.uk/25/d4/25d4a51630162631b3d35e763644679001aaf0e5d0e56c81d907952488c3900e.png)
 
 Modern maniacs, rejoice! The StarCityGames.com Open Series is making a stop in Charlotte, North Carolina, and it's two days of nothing but Modern as players battle for a $20,000 prize purse. Join Patrick Sullivan and Cedric Phillips as they bring you live video coverage on the [SCGLive Twitch Channel](http://www.twitch.tv/scglive), starting Saturday 7:30 a.m. PT/10:30 a.m. ET/2:30 p.m. UTC. Coverage resumes Sunday at 6 a.m. PT/9 a.m. ET/1 p.m. UTC.

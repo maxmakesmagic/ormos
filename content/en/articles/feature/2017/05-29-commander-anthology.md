@@ -70,7 +70,7 @@ render_recovery:
 ---
 It seems wild to me that just about six years have already passed since the original five *Commander* decks hit the shelves, but I double-checked. It's definitely true. Over the past six years, we've seen a lot of thought-provoking new commanders roll out through the *Commander* set series (my personal favorite is [Atraxa, Praetors' Voice](https://web.archive.org/web/20170529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atraxa%2C+Praetors%27+Voice) . . . I'm a sucker for proliferate), and *Commander Anthology* gathers four such commanders together along with their original decks into one all-inclusive package.
 
-![](http://media.wizards.com/2017/images/daily/iwt0sAu5vO.png)
+![](https://i.ormos.uk/b0/c1/b0c1626b15074945242ddb40d053131111ec41673e4117a498034306b165caf0.png)
 
 Inside the box, you'll find four 100-point spinning life counters and four classic *Commander* decks, one from each of the first four years we released them. Each deck comes packed with a foil commander card and all the tokens you'll be needing:
 

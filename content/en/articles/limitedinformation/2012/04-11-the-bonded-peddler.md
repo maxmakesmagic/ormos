@@ -119,7 +119,7 @@ When a creature with soulbond enters the battlefield, you may *pair* it with ano
 > *   Abilities—usually abilities on the creature with soulbond—will refer to paired creatures. There are no special rules about paired creatures beyond that. The two creatures still attack separately, block separately, get targeted by spells separately, etc.
 > *   A creature can only be paired with one creature at a time. (In other words, a pair of creatures is always two creatures.)
 
-![](http://media.wizards.com/images/magic/daily/li/li190_3jq9kwss0r.jpg) 
+![](https://i.ormos.uk/fe/96/fe963bc860316be0535d17c27da33ad95f078e8f3b4e044efb2eb67e75e53549.jpg)
 
 Nightshade Peddler | Art by [John Stanko](https://web.archive.org/web/20120411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22John+Stanko%22])
 
@@ -127,7 +127,7 @@ Nightshade Peddler | Art by [John Stanko](https://web.archive.org/web/2012041100
 
 One of the issues many cheap creatures have is that they're mostly ineffective during the late game. Nightshade Peddler does not suffer from that problem.
 
-![](http://media.wizards.com/images/magic/daily/li/li190_ash.jpg) 
+![](https://i.ormos.uk/61/1f/611fef11de6412f27d477e39d6d8c57b01ff24792437872c5b8e03cd00a4a9cb.jpg)
 
 Ashmouth Hound | Art by [Daarken](https://web.archive.org/web/20120411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Daarken%22])
 
@@ -157,7 +157,7 @@ However, just because you've cast your soulbond creature doesn't necessarily mea
 
 You never want to walk into your opponent's traps, but soulbond creatures will inevitably increase your vulnerability to opposing removal spells. If your opponent kills your creature with soulbond, or the creature you've paired it with, you might find yourself getting absolutely blown out in combat.
 
-![](http://media.wizards.com/images/magic/daily/li/li190_fir.jpg) 
+![](https://i.ormos.uk/35/cd/35cdeaf139ee0fdfadfb84daa5d0fdf2f2597480dd9f4a05c550e405d365190a.jpg)
 
 Fires of Undeath | Art by [Jason Chan](https://web.archive.org/web/20120411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Jason+Chan%22])
 
@@ -171,7 +171,7 @@ We'll have to wait and see exactly what tricks are in *Avacyn Restored*, but if 
 
 Soulbond creatures work well with hexproof creatures like Invisible Stalker or Thrun, the Last Troll because you don't need to worry about the creature you've paired it with succumbing to a targeted answer. But even if you pair your Nightshade Peddler with a hexproof creature, you can still end up getting blown out if your opponent uses an instant-speed removal spell to kill your Nightshade Peddler.
 
-![](http://media.wizards.com/images/magic/daily/li/li190_str.jpg) 
+![](https://i.ormos.uk/ac/b0/acb09326586278b0d8b6819d6d54fd263d0a18a218ba5bea4678ba7e4e7bba96.jpg)
 
 Strangleroot Geist | Art by [Jason Chan](https://web.archive.org/web/20120411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Jason+Chan%22])
 

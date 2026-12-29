@@ -102,7 +102,7 @@ render_recovery: []
 
 **Day One**
 
-![](http://media.wizards.com/2015/images/daily/GP_City_Chiba.png)
+![](https://i.ormos.uk/29/3d/293d18c802fd4727c5e88caa46cbc5e020c2ca5ccd1e486c597ef6b0d09f47a2.png)
 
 The live video coverage of *Modern Masters* Weekend begins with Day One, Round 1 of [Grand Prix Chiba](https://web.archive.org/web/20150529000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-chiba-2015)'s main event on the [Twitch *Magic* channel](http://www.twitch.tv/magic) at the following times, based on your time zone:
 
@@ -118,7 +118,7 @@ The live video coverage of *Modern Masters* Weekend begins with Day One, Round 1
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/GP_City_Utrecht.png)
+![](https://i.ormos.uk/92/5c/925c7fb10045c1dac8ad66342112d429a951c942e312bc795fb2b586954b0ba0.png)
 
 While Grand Prix Chiba is going on, [Grand Prix Utrecht](https://web.archive.org/web/20150529000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-utrecht-2015) coverage will be kicking off over on the [Twitch *Magic*2 channel](http://www.twitch.tv/magic2) at the following times, based on your time zone:
 
@@ -136,7 +136,7 @@ Grand Prix Chiba will still be streaming when GP Utrecht coverage begins, giving
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/GP_City_LasVegas.png)
+![](https://i.ormos.uk/05/93/0593cb3ce68f59fad49a25be52e52f6a6d00c035d3387bab167b525a1ce35146.png)
 
 Double the *Magic* is taken to a new level with Vegas. [Grand Prix Las Vegas](https://web.archive.org/web/20150529000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-las-vegas-2015) is of such an epic size that it will consist of *two* main events rather than one! You can catch all of the action from the first main event starting with Round 1 on the [Twitch *Magic* channel](http://www.twitch.tv/magic#_blank) at the following times:
 
@@ -158,7 +158,7 @@ Meanwhile, you can catch all of the action of the second GP Vegas main event fro
 
 Day Two of the *Modern Masters* Weekend main events will see a bit of a shift of where each event will air, so pay attention!
 
-![](http://media.wizards.com/2015/images/daily/GP_City_Chiba.png)
+![](https://i.ormos.uk/29/3d/293d18c802fd4727c5e88caa46cbc5e020c2ca5ccd1e486c597ef6b0d09f47a2.png)
 
 Day Two of Grand Prix Chiba will stream on the [Twitch *Magic*2 channel](http://www.twitch.tv/magic2) (NOTE: that is different from Day One) at the following times:
 
@@ -174,7 +174,7 @@ Day Two of Grand Prix Chiba will stream on the [Twitch *Magic*2 channel](http://
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/GP_City_Utrecht.png)
+![](https://i.ormos.uk/92/5c/925c7fb10045c1dac8ad66342112d429a951c942e312bc795fb2b586954b0ba0.png)
 
 Day Two of Grand Prix Utrecht will stream on the [Twitch *Magic* channel](http://www.twitch.tv/magic) after the end of Day One of Grand Prix Vegas. This is estimated to be around the following times:
 
@@ -190,7 +190,7 @@ Day Two of Grand Prix Utrecht will stream on the [Twitch *Magic* channel](http:/
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/GP_City_LasVegas.png)
+![](https://i.ormos.uk/05/93/0593cb3ce68f59fad49a25be52e52f6a6d00c035d3387bab167b525a1ce35146.png)
 
 Meanwhile, Day Two of Grand Prix Las Vegas will stream on the [Twitch *Magic*2 channel](http://www.twitch.tv/magic2#_blank) after the end of Grand Prix Chiba. This is expected to be around the following times:
 

@@ -83,7 +83,7 @@ It seemed like everyone else was avoiding Blue and Fennell was happy to take adv
 
 A small crowd gathered in awe as he laid out his deck.
 
-![](http://media.wizards.com/2016/events/gpalb16/Fennell-Deck.jpg)
+![](https://i.ormos.uk/c0/d5/c0d581804d24302fd762bcb5b4be1e3bd8dd0649d3ddd028eb79d81cd6554513.jpg)
 
 I watched his first match and saw a game where he ended up winning with a pair of [Elusive Tormentor](https://web.archive.org/web/20160417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elusive+Tormentor) still in his hand because he never had a chance to cast them.
 
@@ -91,7 +91,7 @@ I watched his first match and saw a game where he ended up winning with a pair o
 
 Will Chris Fennell’s seemingly unstoppable Blue-Black Spells deck live up to the hype? Stay tuned to continuing coverage of Grand Prix Albuquerque for all the action as it unfolds.
 
-![](http://media.wizards.com/2016/events/gpalb16/FennellPlaying.jpg)  
+![](https://i.ormos.uk/c1/e2/c1e2826da55ed421b6bfdf87912b9bb9d0b421826c203698adcab04caae32c9a.jpg)\
  Just a moment later, Chris Fennell’s opponent would pick up all his creatures thanks to [Engulf the Shore](https://web.archive.org/web/20160417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engulf+the+Shore).
 
 <section class="archive-deck" data-deck id="chris_fennell_-_blue-black_spells">

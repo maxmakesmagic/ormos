@@ -62,27 +62,27 @@ Picking a deck for the Pro Tour can be a make-or-break proposition. A deck poorl
 
 But past the Pro Tour, when secrets are laid bare, the choice of deck changes. Or does it? At Grand Prix San Diego we checked in with some of the best to see why they doubled down or opted out of their Vancouver votes.
 
-![](http://media.wizards.com/2015/events/gpsd15/gpsd15-jensen-qq3.jpg)  
+![](https://i.ormos.uk/d6/bb/d6bb6fa0c3de4fa5980f3dae0684220aa2f5b923cce602932a3c9254be42d19f.jpg)\
 *Hall of Fame player William Jensen jumped from his Pro Tour ship for San Diego.*
 
 **William Jensen**: “No. I’m playing Green-White. It seemed well-positioned for this weekend. Brian Kibler did really well with it at the Pro Tour.”
 
-![](http://media.wizards.com/2015/events/gpsd15/gpsd15-martell-qq3.jpg)  
+![](https://i.ormos.uk/01/cd/01cd1b77e797334ae0b0b48b8dc6f918fd603621946244c882a2322dbdf71dd0.jpg)\
 *Tom Martell had spend many rounds under the lights of the feature match stage throughout the weekend. He, too, bailed from before.*
 
 **Tom Martell**: “No. I’m on the Green-White deck that I should have played at the Pro Tour. I think it’s well position in the metagame. It has a surprising amount of play in it and lets you outplay people, which is rare for a creature deck with eight non-creature spells.”
 
-![](http://media.wizards.com/2015/events/gpsd15/gpsd15-stark-qq3.jpg)  
+![](https://i.ormos.uk/6a/b7/6ab73695b7d5b36cc4325eab6e17a98d5322ca2070c9738b44d77837e0398ad8.jpg)\
 *Hall of Fame player Ben Stark knew Green-White would be up this weekend, and planned accordingly.*
 
 **Ben Stark**: “No. I’m playing Esper Dragons. I think it’s very good against the Green-White creature decks. I wasn’t expecting the Blue-Red [Ensoul Artifact](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact) deck to get deep in the tournament. It’s really bad for Esper Dragons, which is good against the decks I’m trying to beat that.”
 
-![](http://media.wizards.com/2015/events/gpsd15/gpsd15_kibler-qq3.jpg)  
+![](https://i.ormos.uk/8c/7d/8c7d8c8a83f721d331dd5b23fb6cad06e767b05f0d556ede5dfd8dbee5e5580c.jpg)\
 *Brian Kibler, the Hall of Fame player that calls San Diego home, was pleased with his metagame choice the weekend before.*
 
 **Brian Kibler**: “Yes! I think it’s great! I think it’s particularly good if the metagame looks like it did at the Pro Tour last week. Red Aggro and Blue-Red [Ensoul Artifact](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact) are good matchups, and it has good sideboard plans against the other decks. It’s generally very powerful in the field.”
 
-![](http://media.wizards.com/2015/events/gpsd15/gpsd15-chapin-qq3.jpg)  
+![](https://i.ormos.uk/e2/80/e280f26432e40e6f70bdc2faf394c95dcfb9b6f1d5f41d1da87708e8232b7617.jpg)\
 *Hall of Fame player Patrick Chapin also stayed the course in Standard from last weekend to this.*
 
 **Patrick Chapin**: “Yes. A few cards are different but it’s mostly the same – the same thing as Matt Sperling. I think Abzan is the best and you can tune it to beat anything. In, particular I like it against Kibler’s Green-White deck: It’s the second biggest deck here and Abzan Control is one of that deck’s only weaknesses.”

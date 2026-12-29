@@ -63,7 +63,7 @@ render_recovery: []
 ---
 What's the best card in your deck?
 
-![](http://media.wizards.com/2014/events/gpmil14/QQMengucci.jpg)
+![](https://i.ormos.uk/d2/17/d217cd8d8d0bfc625037258d8fae18d2b58df0a538b91870b2622eccfffbc53a.jpg)
 
 ***Andrea Mengucci:** – [Doomwake Giant](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomwake+Giant). I'm playing a deck with 10 enchantments and [Kruphix's Insight](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kruphix%27s+Insight) in it!* 
 
@@ -77,7 +77,7 @@ What's the best card in your deck?
 
  
 
-![](http://media.wizards.com/2014/events/gpmil14/QQRutar.jpg)
+![](https://i.ormos.uk/d4/9a/d49a77bb1472025ec2c875d440c2f47afdf21564984a8ddacc46994f01e09d60.jpg)
 
 ***Andrej Rutar:** – [Hypnotic Siren](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypnotic+Siren). Stealing your opponent's creatures is so good.* 
 

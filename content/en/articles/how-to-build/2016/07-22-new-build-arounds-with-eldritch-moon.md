@@ -397,7 +397,7 @@ There are three cards key to this deck:
 
 All of these cards benefit from spells that target them. Mirrorwing and Zada create copies of the spells, and [Silverfur Partisan](https://web.archive.org/web/20160722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silverfur+Partisan) gives us Wolf tokens for our troubles. If we have three creatures in play and we target [Mirrorwing Dragon](https://web.archive.org/web/20160722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrorwing+Dragon) with [Expedite](https://web.archive.org/web/20160722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Expedite), we've built our own [Ancestral Recall](https://web.archive.org/web/20160722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall). [Confront the Unknown](https://web.archive.org/web/20160722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confront+the+Unknown) is also cute because each additional copy will pump your creature +1/+1 more than the previous copy. This can help your smallest creatures win in combat or deal lethal damage in an attack.
 
-![](http://media.wizards.com/2016/images/daily/HB20160722_Buffs.png)
+![](https://i.ormos.uk/69/14/69144ebfc246bbab3528118e0662995b06bc970c00fdb3ec73f902d181a2ad28.png)
 
 These are the spells we want to target our key creatures with. They all either draw us cards or pump the creatures.
 

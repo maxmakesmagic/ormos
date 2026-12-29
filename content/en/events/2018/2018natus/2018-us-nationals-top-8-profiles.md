@@ -54,13 +54,13 @@ render_recovery: []
 ---
 Congratulations to the Top 8 players from US Nationals 2018!
 
-![](http://media.wizards.com/2018/events/2018natus/natgroup.jpg)
+![](https://i.ormos.uk/36/1f/361f739c7e42fa4aac54ed8b3e1b6f410c4bebc0e7313d429e364629388c7cd6.jpg)
 
 * * *
 
 **Name:** Kevin Jones
 
-![](http://media.wizards.com/2018/events/2018natus/t8_jones.jpg)
+![](https://i.ormos.uk/fd/3d/fd3deb12178ad44eee440a926961484a83286418cb4fe53d9c3af070a175dc61.jpg)
 
 **Age:** 30
 
@@ -98,7 +98,7 @@ It would be fulfilling one of my Magic career goals!
 
 * * *
 
-![](http://media.wizards.com/2018/events/2018natus/t8_bernal.jpg)
+![](https://i.ormos.uk/28/7d/287db15598192cbfe65a6adca895d7880fd440aa59cb62dc2bdeadb74cee8d7c.jpg)
 
 **Name:** Joe Bernal
 
@@ -130,7 +130,7 @@ Everything
 
 * * *
 
-![](http://media.wizards.com/2018/events/2018natus/t8_andrus.jpg)
+![](https://i.ormos.uk/b4/10/b41079a21e725cfc3d012fe9dd0e89a93e2e46f29e82db0e1488d837939807bf.jpg)
 
 **Name:** Justin Andrus
 
@@ -162,7 +162,7 @@ I'd love to win with my brew. I've been brewing for years and this is my best de
 
 * * *
 
-![](http://media.wizards.com/2018/events/2018natus/t8_brown.jpg)
+![](https://i.ormos.uk/9f/8b/9f8bc698e5c5dad3ac6f4a5ec44ef5200dbefc748d30c2c8fc5a9acee73e74e5.jpg)
 
 **Name:** Dylan Brown
 
@@ -194,7 +194,7 @@ I've been chasing the big stage for a long time. It would be fantastic to repres
 
 * * *
 
-![](http://media.wizards.com/2018/events/2018natus/t8_andersen.jpg)
+![](https://i.ormos.uk/f4/e7/f4e70d27880c18fd48d5a5b5025399c2c140e75b358de61539ac7de3077a2f3e.jpg)
 
 **Name:** Chris Andersen
 
@@ -226,7 +226,7 @@ It would be an honor to represent my country, but my studies come first.
 
 * * *
 
-![](http://media.wizards.com/2018/events/2018natus/t8_turtenwald.jpg)
+![](https://i.ormos.uk/4e/4d/4e4df0a55b5e6804c07a02e677aa1491146dca7c9e723821116aabd06eb42c15.jpg)
 
 **Name:** Owen Turtenwald
 
@@ -258,7 +258,7 @@ I'd represent the US alongside Reid Duke.
 
 * * *
 
-![](http://media.wizards.com/2018/events/2018natus/t8_nickolai.jpg)
+![](https://i.ormos.uk/ab/30/ab30e1e9214bf1bc309e8a11b48a994ef392983f597324aa9a363668843ac8c4.jpg)
 
 **Name:** Matthew Nickolai
 
@@ -290,7 +290,7 @@ I would get to go to the World Magic Cup! An actual dream! Shoutouts to Team BC 
 
 * * *
 
-![](http://media.wizards.com/2018/events/2018natus/t8_clawson.jpg)
+![](https://i.ormos.uk/f6/fd/f6fd7512a41c4cad0dd3132da12aa3e214a68e7381816f3f1afed2f9fe3da8e9.jpg)
 
 **Name:** Brent Clawson
 

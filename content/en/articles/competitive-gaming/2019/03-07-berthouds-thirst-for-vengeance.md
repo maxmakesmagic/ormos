@@ -72,7 +72,7 @@ The self-projected chip on his shoulder is at the forefront of Berthoud's reflec
 
 "I had a very good last season, and then I found myself qualified for the *Magic* Pro League. Now, with the MPL, the mindset is the same but turned up to eleven—even more intense. It's a competition of the best of the best. If you're someone that likes to play great games, there's been nothing like that in the history of the game. If it makes your brain tick—and your heart pump—playing against other great players and trying to beat them, then there's nothing like the MPL."
 
-![](https://media.wizards.com/2019/images/daily/2019_mc_1_lucas-esper-berthoud_Bolas.jpg)
+![](https://i.ormos.uk/1b/9e/1b9e1589e0ad55a7af7b0ef6883db32d912ba9a3f818ad9a3bbe4ff2a235dfea.jpg)
 
 *Lucas Esper Berthoud wants to be the best—something some Planeswalkers will always embody.*
 

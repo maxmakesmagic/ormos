@@ -79,52 +79,52 @@ With that idea, Bonnie went off and did her graphical wizardry, coming back late
 
 Each of the below images is sized down; click on it to open the expanded version that you can save and upload to Facebook.
 
-[![](http://media.wizards.com/images/magic/daily/arcana/arc1229_small_azorius.jpg)](https://i.ormos.uk/cc/ec/ccec8d1c2e73d62f84b60d1846b224c25f032647be149c8a7ec7a40802f98587.jpg)
+[![](https://i.ormos.uk/8a/e4/8ae40c56850bf5580f41fa21cbfdde4a217a49862afe21853dcf7e42bd332bb8.jpg)](https://i.ormos.uk/cc/ec/ccec8d1c2e73d62f84b60d1846b224c25f032647be149c8a7ec7a40802f98587.jpg)
 
 Click to expand
 
   
- [![](http://media.wizards.com/images/magic/daily/arcana/arc1229_small_orzhov.jpg)](https://i.ormos.uk/f5/d2/f5d21c8d637ee9268854284f7f17c82756794c77198f3371215d45a4ba45f103.jpg)
+ [![](https://i.ormos.uk/41/de/41dec9727830aa56d9642777f991c4abad39c26bf82b4126199d911d7a10ec6f.jpg)](https://i.ormos.uk/f5/d2/f5d21c8d637ee9268854284f7f17c82756794c77198f3371215d45a4ba45f103.jpg)
 
 Click to expand
 
   
- [![](http://media.wizards.com/images/magic/daily/arcana/arc1229_small_dimir.jpg)](https://i.ormos.uk/9c/e3/9ce3828c7e4c852fe02554782171bfaea5f59ced5f7d535b582aa8536ffd4372.jpg)
+ [![](https://i.ormos.uk/86/22/86225c537d6d6ca4f1aa01a8b6cccb73e6cfc01daa96b7a270e5a3817bd0b506.jpg)](https://i.ormos.uk/9c/e3/9ce3828c7e4c852fe02554782171bfaea5f59ced5f7d535b582aa8536ffd4372.jpg)
 
 Click to expand
 
   
- [![](http://media.wizards.com/images/magic/daily/arcana/arc1229_small_izzet.jpg)](https://i.ormos.uk/99/3d/993de27ecf3a453489c54091d072a6a48f129d193cad5e7075448d63a86ae8c3.jpg)
+ [![](https://i.ormos.uk/f3/4e/f34ef4cf58b5b2942a9bf5ed71ee464d454c4bcf17ce5ea800afcc44033f0027.jpg)](https://i.ormos.uk/99/3d/993de27ecf3a453489c54091d072a6a48f129d193cad5e7075448d63a86ae8c3.jpg)
 
 Click to expand
 
   
- [![](http://media.wizards.com/images/magic/daily/arcana/arc1229_small_rakdos.jpg)](https://i.ormos.uk/f6/19/f619062c230a71a87a1465ee859aa8ccd40dc7f13b8fe709d18be7d394e9c838.jpg)
+ [![](https://i.ormos.uk/84/10/8410790a099c9e92884e6455a79031c614b8d30af8592c52f9a4e13d9f89b712.jpg)](https://i.ormos.uk/f6/19/f619062c230a71a87a1465ee859aa8ccd40dc7f13b8fe709d18be7d394e9c838.jpg)
 
 Click to expand
 
   
- [![](http://media.wizards.com/images/magic/daily/arcana/arc1229_small_golgari.jpg)](https://i.ormos.uk/6c/62/6c62c40d1b5346fc44629d9267e8613e539f8f122ff273873b49d21082d6e893.jpg)
+ [![](https://i.ormos.uk/8d/9a/8d9a549331508cb91ec7755c938ea5417871c9b6a206dd3872aef31a2f5c10d2.jpg)](https://i.ormos.uk/6c/62/6c62c40d1b5346fc44629d9267e8613e539f8f122ff273873b49d21082d6e893.jpg)
 
 Click to expand
 
   
- [![](http://media.wizards.com/images/magic/daily/arcana/arc1229_small_gruul.jpg)](https://i.ormos.uk/3b/70/3b70094a2d2875c93648ccf8cc0dfe70775d904a83a621b607a30ac1caeca429.jpg)
+ [![](https://i.ormos.uk/f3/83/f3830d782a787fd8fb44def60d7cc2d5f7c7d4363c0e95220bb14015c93c88cd.jpg)](https://i.ormos.uk/3b/70/3b70094a2d2875c93648ccf8cc0dfe70775d904a83a621b607a30ac1caeca429.jpg)
 
 Click to expand
 
   
- [![](http://media.wizards.com/images/magic/daily/arcana/arc1229_small_boros.jpg)](https://i.ormos.uk/b1/82/b1827893dcb97ccca356139ed6395cfb67031b211be5a0e1dc1f361c5ec12be1.jpg)
+ [![](https://i.ormos.uk/13/83/1383c8d849154e29173e09fa63725a4d8e04e06788f5c9980b4dc7766541afa0.jpg)](https://i.ormos.uk/b1/82/b1827893dcb97ccca356139ed6395cfb67031b211be5a0e1dc1f361c5ec12be1.jpg)
 
 Click to expand
 
   
- [![](http://media.wizards.com/images/magic/daily/arcana/arc1229_small_seles.jpg)](https://i.ormos.uk/ee/21/ee21eea0703ce7eee14355a7b008f8b84cb9224e1fa0c9e661aa50d46c5d62f4.jpg)
+ [![](https://i.ormos.uk/b3/9d/b39da4adef4d3a80d222cb43928a5f63468a9fad9b356ce9bb72cbb3526ffc0a.jpg)](https://i.ormos.uk/ee/21/ee21eea0703ce7eee14355a7b008f8b84cb9224e1fa0c9e661aa50d46c5d62f4.jpg)
 
 Click to expand
 
   
- [![](http://media.wizards.com/images/magic/daily/arcana/arc1229_small_simic.jpg)](https://i.ormos.uk/af/64/af64e0d91664f106c9cf7fa4cbfd89ccc9480ff0670b41c1198040d9f01508dc.jpg)
+ [![](https://i.ormos.uk/f9/df/f9dff6076c56f5870278425a1ed9c907c68e86a97d0621bfc1324f12b74a40f8.jpg)](https://i.ormos.uk/af/64/af64e0d91664f106c9cf7fa4cbfd89ccc9480ff0670b41c1198040d9f01508dc.jpg)
 
 Click to expand
 
@@ -134,7 +134,7 @@ Click to expand
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
 
  
 

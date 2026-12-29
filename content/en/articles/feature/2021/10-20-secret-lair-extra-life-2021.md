@@ -81,15 +81,15 @@ Formed in 2008, Extra Life is an annual fundraising event where people from all 
 
 We wrangled a group of extremely talented children and asked them to draw us their take on iconic *Magic* creatures, like [Mulldrifter](https://web.archive.org/web/20211020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) and [Craterhoof Behemoth](https://web.archive.org/web/20211020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Craterhoof+Behemoth). We took those young Picassos' masterpieces and handed them over to all-star artists Lars Grant-West, Chris Rahn, and Magali Villeneuve to bring those drawings further to life. You get two copies of each card in the drop—one with the kid's art, and the other with the professional artist's interpretation. We're not gonna lie, it's super cute. The flavor text comes from conversations with the kids, too! So, do some good and get multiple copies of some awesome cards. Support Extra Life today!
 
-![Kira](https://media.wizards.com/2021/images/daily/8gBf4r5CDs_Craterhoof.png)
+![Kira](https://i.ormos.uk/72/f8/72f8f1207763998d4f8d42bb1a46f1a192de8ef8d48f62d934a99626f5c34ec5.png)
 
 *Kira, illustrator of Craterhoof Behemoth*
 
-![Aliya](https://media.wizards.com/2021/images/daily/l97yTR2s1q_Mulldrifter.png)
+![Aliya](https://i.ormos.uk/09/0e/090e36152683853dc28e3112f446ccf9aa01264955ff67e61e9ae20e26b05bd1.png)
 
 *Aliya, illustrator of Mulldrifter*
 
-![Hyan Tran](https://media.wizards.com/2021/images/daily/7yg6RT45ds_Metalwork.png)
+![Hyan Tran](https://i.ormos.uk/58/01/5801fddec0986eb8af90d156ef4f5ffd7eab327e44e8229b407ae1e08160d864.png)
 
 *Hyan Tran, illustrator of Metalwork Colossus*
 

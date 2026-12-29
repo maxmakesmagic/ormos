@@ -76,7 +76,7 @@ render_recovery: []
 
 Samut ran.
 
-![Blur of Blades](http://media.wizards.com/2017/images/daily/cardart_HOU_Blur-of-Blades.jpg)
+![Blur of Blades](https://i.ormos.uk/5d/ae/5dae8111c559ab483e79b868e19af497b42a35650f0fcd83edfc196323ff70eb.jpg)
 
 [Blur of Blades](https://web.archive.org/web/20170719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blur+of+Blades) | Art by [Anna Steinbauer](https://web.archive.org/web/20170719000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Anna+Steinbauer%22%5d)
 
@@ -90,7 +90,7 @@ They had shrunk in number as god-fueled destruction crumbled the city around the
 
 *Get to the desert.*
 
-![Endless Sands](http://media.wizards.com/2017/images/daily/cardart_HOU_Endless-Sands.jpg)
+![Endless Sands](https://i.ormos.uk/09/d2/09d2493b175add05a38a6257c861d8a563156fd65d1b1fb0931f2e50e5840b87.jpg)
 
 [Endless Sands](https://web.archive.org/web/20170719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+Sands) | Art by [Noah Bradley](https://web.archive.org/web/20170719000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Noah+Bradley%22%5d)
 
@@ -108,7 +108,7 @@ The blood drained from Samut's face.
 
 *He has arrived.*
 
-![Nicol Bolas, the Deceiver](http://media.wizards.com/2017/images/daily/cardart_HOU_PW_Nicol-Bolas-the-Deceiver.jpg)
+![Nicol Bolas, the Deceiver](https://i.ormos.uk/51/aa/51aa340b7bfebcb90839016a3ce5fa719c8917c0aa55e7f39d99ae8f64f76522.jpg)
 
 [Nicol Bolas, the Deceiver](https://web.archive.org/web/20170719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+the+Deceiver) | Art by [Svetlin Velinov](https://web.archive.org/web/20170719000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Svetlin+Velinov%22%5d)
 
@@ -178,7 +178,7 @@ She turned to the others and raised a blade in the air. "The rest, to me! We wil
 
 Samut clenched her teeth. *They're unstoppable.*
 
-![Djeru's Renunciation](http://media.wizards.com/2017/images/daily/cardart_HOU_Djerus-Renunciation.jpg)
+![Djeru's Renunciation](https://i.ormos.uk/2c/9b/2c9bb23e150f36dd4dae5e59b5c839ebe17a2a1540749a0f85b70a2a953b092d.jpg)
 
 [Djeru's Renunciation](https://web.archive.org/web/20170719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Djeru%27s+Renunciation) | Art by [Kieran Yanner](https://web.archive.org/web/20170719000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kieran+Yanner%22%5d)
 
@@ -194,7 +194,7 @@ Djeru grinned. "Lucky us."
 
 "If these are our past champions, then this must be *him,*" Samut said. Djeru and Samut stepped back as the minotaur approached, his spear spinning in one hand behind him, creating a dizzying pattern of light. Djeru nodded. The brutal champion with a spear of flame: it could only be Neheb the Worthy, a legendary initiate skilled in magic and combat alike. He had passed the Trials when Samut and Djeru were mere children. "The greatest warrior of a generation," their trainers had told them. "Fight like Neheb," their sparring instructors had said.
 
-![Neheb, the Eternal](http://media.wizards.com/2017/images/daily/cardart_HOU_Neheb-the-Eternal.jpg)
+![Neheb, the Eternal](https://i.ormos.uk/a9/af/a9aff1a4de95d725a84c72e8959eb15f921b8ed9701c526864eb2d79c9abf141.jpg)
 
 [Neheb, the Eternal](https://web.archive.org/web/20170719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neheb%2C+the+Eternal) | Art by [Chris Rahn](https://web.archive.org/web/20170719000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 
@@ -216,7 +216,7 @@ Djeru stood and clapped a hand on Gideon's back. "That is the second time today 
 
 Gideon started to reply, but Jace cut him off. "We're wasting time and energy here, Gideon. Bolas remade this place in his image. He has the advantage here. We must approach carefully. But the longer we delay, the more time we give Bolas to prepare for us."
 
-![Strategic Planning](http://media.wizards.com/2017/images/daily/cardart_HOU_Strategic-Planning.jpg)
+![Strategic Planning](https://i.ormos.uk/5d/08/5d0866f5b88403755a0ec81a68022a5ec6419ace89d0c248d5757a4b8a067c68.jpg)
 
 [Strategic Planning](https://web.archive.org/web/20170719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strategic+Planning) | Art by [Matt Stewart](https://web.archive.org/web/20170719000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Matt+Stewart%22%5d)
 
@@ -270,7 +270,7 @@ Rhonas's body lay inert on the ground. Some of the survivors fell to their knees
 
 Anger again bubbled in Samut's gut, and she approached the fallen body of Rhonas. She climbed up his chest, drawing gasps from some of the others, and stood. "Brothers. Sisters. We mourn. But we will endure. If you believe the God-Pharaoh tests you, charge with me to prove yourself. If you believe he betrayed us all, join with me to fight for tomorrow. We will embody the strength Rhonas taught us and gifted us, through his teachings and his Trial!"
 
-![Life Goes On](http://media.wizards.com/2017/images/daily/cardart_HOU_Life-Goes-On.jpg)
+![Life Goes On](https://i.ormos.uk/a7/f9/a7f9494aaa8b2830213db08814199b8f65e7416b80f2147493e36f232e376d4f.jpg)
 
 [Life Goes On](https://web.archive.org/web/20170719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+Goes+On) | Art by [Daarken](https://web.archive.org/web/20170719000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daarken%22%5d)
 
@@ -326,7 +326,7 @@ And the scorpion god ran forward.
 
 The flash of a tail. The sickening sound of stinger piercing flesh.
 
-![A Reckoning Approaches](http://media.wizards.com/2017/images/daily/cardart_E01_A-Reckoning-Approaches.jpg)
+![A Reckoning Approaches](https://i.ormos.uk/42/6b/426b33878a83ac8b5f0baf9accc96e191621fdc58cbd2d552ee0f890eb9ab9f4.jpg)
 
 [A Reckoning Approaches](https://web.archive.org/web/20170719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=A+Reckoning+Approaches) | Art by [Yeong-Hao Han](https://web.archive.org/web/20170719000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Yeong-Hao+Han%22%5d)
 
@@ -362,7 +362,7 @@ A genuine grin flashed across Samut's face as she realized Djeru's plan. "To me!
 
 The mortals battled with the weakened god, battering it with blows and spells. An aven screeched as it was snatched out of the air, crushed in the god's grip. A warrior wielding twin axes disappeared underfoot, the god's step obliterating him where he stood. A spray of venom from the god's tail caught several mages by surprise and they collapsed in the acrid pools.
 
-![Torment of Venom](http://media.wizards.com/2017/images/daily/cardart_HOU_Torment-of-Venom.jpg)
+![Torment of Venom](https://i.ormos.uk/ee/b3/eeb3187b4c5599fa637b79be2f93f65eb60e07cf3d0e748b1cc8e378ae03072d.jpg)
 
 [Torment of Venom](https://web.archive.org/web/20170719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torment+of+Venom) | Art by [Johann Bodin](https://web.archive.org/web/20170719000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Johann+Bodin%22%5d)
 
@@ -376,7 +376,7 @@ From behind her, Samut heard a clear voice ring out.
 
 She turned, and the sight took Samut's breath away.
 
-![Gift of Strength](http://media.wizards.com/2017/images/daily/cardart_HOU_Gift-of-Strength.jpg)
+![Gift of Strength](https://i.ormos.uk/10/0e/100e441089b2908b42227a9e1605991f7077688745bdd223d68ad57e5e08d64b.jpg)
 
 [Gift of Strength](https://web.archive.org/web/20170719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gift+of+Strength) | Art by [Kieran Yanner](https://web.archive.org/web/20170719000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kieran+Yanner%22%5d)
 
@@ -390,7 +390,7 @@ But Samut could see the arc of the god's fall and the angle of the obelisks woul
 
 Without a word, she once again dashed forward and leaped, propelled by magical force, smashing into the falling god tipping him to the right, just the right amount, and an earth-shattering crunch echoed across the battlefield as the obelisk *pierced* the scorpion god's chest.
 
-![Puncturing Blow](http://media.wizards.com/2017/images/daily/cardart_HOU_Puncturing-Blow.jpg)
+![Puncturing Blow](https://i.ormos.uk/72/cf/72cfdb9bd8a3696b78a77ad236df42363329e58902620cc192272e48cedb02e1.jpg)
 
 [Puncturing Blow](https://web.archive.org/web/20170719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puncturing+Blow) | Art by [Eric Deschamps](https://web.archive.org/web/20170719000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 
@@ -428,7 +428,7 @@ A rush of energy poured out across Samut's body, and she felt her muscles contra
 
 Samut looked up, her eyes not quite comprehending what she saw. The sky held no suns—in fact, the world seemed covered in a strange darkness, punctuated by peculiar speckles of light that danced and twinkled like distant gems. Strange twisting patterns of color danced through the sky, and some of the glowing pinpoints seemed to shine brighter than others. Samut rubbed her eyes. If she stared long enough, they seemed to form a strange sort of pattern, a connected luminescence that almost seemed to take on an almost familiar form, like a thought lingering just outside the reach of memory, or the whispered fragments of a forgotten dream . . .
 
-![Art by Kieran Yanner](http://media.wizards.com/2017/images/daily/ciP5tcsS24.jpg)
+![Art by Kieran Yanner](https://i.ormos.uk/6e/b4/6eb45ce1f39c19be5ce06b6050a0a2ff39edae14b8d87e953b093e746208356b.jpg)
 
 Art by [James Ryman](https://web.archive.org/web/20170719000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22James+Ryman%22%5d)
 
@@ -480,7 +480,7 @@ Hazoret smiled a sad smile and gazed down at Samut. Her unexpected champion, the
 
 And she marched forward toward the distant sands, her people trailing behind her, as the dragon trespasser descended on his unseen foes among the ruins of Naktamun.
 
-![Leave](http://media.wizards.com/2017/images/daily/cardart_HOU_Leave.jpg)
+![Leave](https://i.ormos.uk/35/9f/359feb15e960089400cfd669793f676cd24bf485fd7fce638ef8c89a28955828.jpg)
 
 [Leave](https://web.archive.org/web/20170719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=430842) | Art by [Dan Scott](https://web.archive.org/web/20170719000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dan+Scott%22%5d)
 

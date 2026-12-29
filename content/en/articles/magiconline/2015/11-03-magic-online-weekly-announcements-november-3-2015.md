@@ -169,7 +169,7 @@ In each issue you'll find personalized stats, such as:
 
  
 
-![](http://media.wizards.com/2015/mtgo/newsletter_screenshot.png)
+![](https://i.ormos.uk/84/e8/84e81b5043badc47d5be274bf60d0ace5f16c3ffedf99374919857844091c5fb.png)
 
 And we're always looking for ways to improve this resource! Get directions on enrolling [here](/en/articles/feature/2013/10-14-magic-onlines-news-and-help-resources-2).
 

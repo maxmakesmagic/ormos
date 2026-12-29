@@ -190,7 +190,7 @@ I hope you enjoy *Dragon's Maze*. I'm eager to hear your stories, and I'm eager 
 
 Zac
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueBegin_Top.jpg) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueBegin_LeftOfButton_01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueBegin_Button_01_Static.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueBegin_RightOfButton_01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueBegin_Bottom_Static.jpg)](https://web.archive.org/web/20130710043245/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo) 
+![](https://i.ormos.uk/fe/62/fe625bd619d26ba17007768470c630c54cf439d1bac6b0afdca9a17bd2024ccf.jpg) ![](https://i.ormos.uk/07/63/0763af8f794f97a3c7b305c5a1c7827a35a3f7f8c37821c385f592d88e4c3afb.jpg) [![](https://i.ormos.uk/16/3e/163e75ea566f1de7ab73f25fe19e205e42a2623d9893e800aabe01a4e278b167.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](https://i.ormos.uk/9b/b5/9bb50346446fa77eae5aa0160934c2d7d4dc0ad5101e196c1bd99ceb73cae49a.jpg) [![](https://i.ormos.uk/c1/08/c1085121f359029653c96f6852bbd6de21d42eb3f6474a49ef7f561698e314cf.jpg)](https://web.archive.org/web/20130710043245/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo)
 
   
   
@@ -198,7 +198,7 @@ Zac
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/rakdos_02.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/de/fe/defe04bd8e7e7ef679f9c8ba5ee5a83dde5750363ead09f9d8232939746190d7.jpg)
 
  
 

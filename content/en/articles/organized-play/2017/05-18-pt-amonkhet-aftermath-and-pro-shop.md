@@ -76,7 +76,7 @@ The Top 8 competitors at each Game Day will receive this even spiffier full-art 
 
 And finally, the winner of each Game Day will receive a playmat commemorating their achievement as a worthy champion.
 
-![](http://media.wizards.com/2017/images/daily/WLs5YzuMLC.png)
+![](https://i.ormos.uk/ea/ae/eaae02b2aa5f172980760f7b76939c99d12141d122b40cfb9cf96c30c3ddec48.png)
 
 If you're seeking some inspiration on what to sleeve up this weekend, look no further than the Pro Tour *Amonkhet* decklists that saw some success in the Standard rounds last week! You can find those below:
 
@@ -92,8 +92,8 @@ If you're seeking some inspiration on what to sleeve up this weekend, look no fu
 
 For those that didn't catch it, the new items that were on sale at Pro Tour *Amonkhet*'s merch booth are now available online the [MTG Pro Shop](https://mtgproshop.com/) by Legion Supplies! This includes the brand-new Bolas horns t-shirts, the Suffer No Rival Gideon shirt, and some sweet new hoodies that embody two-color combinations in *Magic*.
 
-![](http://media.wizards.com/2017/images/daily/xa5Et8EZq3.png)
+![](https://i.ormos.uk/23/96/23965e436f8a674ea31c511fce69af9afc78d2f8c731c3fca334a394c0a6bf13.png)
 
-![](http://media.wizards.com/2017/images/daily/hWh9cw3j6q.png)
+![](https://i.ormos.uk/be/00/be0088c1e0e2db00f4c43123c376e0b6158d33dbffb4c39d3e45aa2beaa6b456.png)
 
 If you're interested in any of these new items, head on over to the MTG Pro Shop to place your order today!

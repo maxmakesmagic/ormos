@@ -78,7 +78,7 @@ But there is one benefit to being new: no pressure. Expectations from pundits we
 
 "Hey, I've already surpassed expectations," Darby laughed [when he picked up his third win of the tournament early in Day One](/en/events/2018/2018wc/road-to-the-world-championship-wyatt-darby). "My first time watching high-level *Magic* was watching Reid Duke in the finals of Worlds; I really respect him and what he does for the game, and this entire experience is just incredible. I'm loving it and I'm going to stay on the train for as long as I can. This is the dream I've been chasing since I started playing."
 
-![](http://media.wizards.com/2018/events/2018wc/2018wc-moments1.jpg)  
+![](https://i.ormos.uk/25/ec/25ec32ec7c6addce5a76de70af62d8f1893a001b900fe019855b52855a4b493a.jpg)\
 *Wyatt Darby (left) holding his own against Brad Nelson early in the tournament.*
 
 If Worlds 2018 is any indication, we'll be seeing plenty more of these newcomers in the months and years to come.
@@ -93,7 +93,7 @@ In his own words, Shenhar knew he needed to get back to what made him successful
 
 And when Shenhar is at the World Championship, you know what's going to follow. Wins. A lot of them. One of just two players piloting White-Blue [God-Pharaoh's Gift](https://web.archive.org/web/20180924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=God-Pharaoh%27s+Gift), Shenhar methodically worked his way through the field—while dressed impeccably, by the way—and by the time he sat down for his Top 4 match against Javier Dominguez, there was no doubt he had plenty more than luck on his side.
 
-![](http://media.wizards.com/2018/events/2018wc/2018wc-30-shenhar.jpg)
+![](https://i.ormos.uk/91/f8/91f85393be6379c25cc7257cc0e303444391a8e78ee783e4a011956a639c019d.jpg)
 
 He may have failed to get back to the finals, but the five-game set he played against Dominguez featured some of the best *Magic* of the weekend. With the head start on Pro Points for the 2018–19 season, the World Championship served notice to the rest of the *Magic* world that Shahar Shenhar is back.
 
@@ -103,14 +103,14 @@ After an amazing winding road to the Team Series Championship, Ultimate Guard Pr
 
 Ultimate Guard Pro Team led the way in the leaderboard after the second and third Pro Tours of the season, keeping a commanding lead above the rest of the field. They lost the top spot with disappointing finishes at Pro Tour 25th Anniversary—ironically the team tournament—and were leapfrogged by Hareruya Latin, who nabbed almost 100 points in one event, propelling all six of them near the top of the overall Pro Point standings.
 
-![](http://media.wizards.com/2018/events/2018wc/2018wc-moments2.jpg)  
+![](https://i.ormos.uk/be/89/be89fccf7f782b6684da2a8d2ccb54dbe17795a47740b65d8efd9a1a008690cc.jpg)\
 *Hareruya Latin faced off against Ultimate Guard Pro Team in the culmination of the 2017–18 Team Series.*
 
 But Ultimate Guard Pro Team's meticulous testing regimen paid off when playing with the all-new cards. They came to the battlefield with a level-up sideboarding strategy. The team realized that because *Guilds of Ravnica*'s guild structure created a more predictable archetype metagame than in other formats, divvying up the sideboard cards effectively was key to winning the second and third games of each match. This strategy paid off in spades when in the second set—with Peach Garden Oath down 0-3, then down one match—Jensen and Turtenwald took the next four games in a row to rip the match right out of Hareruya Latin's jaws.
 
 Culminating the Team Series year by showcasing an unreleased set—*Guilds of Ravnica*—is a perfect way to test all the aspects needed to make a great *Magic* team: coming together to evaluate new cards, working together to build and test strategies that do or don't work, improving on those strategies if necessary, then building six decks together on a pressure-heavy time constraint.
 
-![](http://media.wizards.com/2018/events/2018wc/2018-Team-Series-Champions.jpg)
+![](https://i.ormos.uk/39/5a/395a50be37966cd84ee04c57ddf292d7d9e23b6f130d6b6146c8a2e80553cd76.jpg)
 
 Ultimate Guard Pro Team's members have always been in the elite pantheon of the best players and best teammates in the world. This win is more than deserving and more than earned, but the Hareruya Latin team won't forget the loss, and will be looking to knock them down a peg or two next year on their way to the top.
 
@@ -122,4 +122,4 @@ Even making it back to Worlds was an incredible accomplishment, but that wasn't 
 
 It was the culmination of a journey that began a year ago, and it's hard to conceive just how stacked the odds were against Dominguez pulling off such an incredible moment. Congratulations to Javier Dominguez, the 2018 *Magic* World Champion!
 
-![](http://media.wizards.com/2018/events/2018wc/2018wc-moments3.jpg)
+![](https://i.ormos.uk/43/62/436265b913111d31a0e43d566295e9187e7b4fdc6d679242359589c31964790a.jpg)

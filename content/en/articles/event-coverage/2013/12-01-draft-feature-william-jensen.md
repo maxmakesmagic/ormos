@@ -59,7 +59,7 @@ Now, he was only a few wins away from locking up what would be his eleventh Gran
 
 Jensen started off the draft by taking a [Nessian Asp](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Asp), though he debated for a moment on taking [Heliod's Emissary](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heliod%27s+Emissary). "The white card was the best card in the pack," Jensen said after the draft, explaining the reason why the decision was not an easy one. Other notables in the very first pick included [Magma Jet](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet), though it was not quite on the same power level as the two cards that Jensen was really looking at. The second pick brought Jensen a [Griptide](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griptide), which he took over [Fanatic of Mogis](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fanatic+of+Mogis) and [Tymaret, the Murder King](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tymaret%2C+the+Murder+King).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/huey_draft.jpg)
+![](https://i.ormos.uk/05/a4/05a4fb8a700f9090cb580d00caba78e75c6e10579ed0abdc5c72c1bbbf64e85d.jpg)
 
 William Jensen
 

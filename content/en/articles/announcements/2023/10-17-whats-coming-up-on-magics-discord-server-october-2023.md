@@ -70,7 +70,7 @@ Each month, we host special events for Discord members, including our Q&A sessio
 
 If you want to play a match with the *Magic* Community team or members of the server, we also host SpellTable sessions. We currently offer Commander sessions, but let us know what formats you're looking to play next as we introduce even more in the coming months.
 
-![Discord SpellTable Play Graphic](https://media.wizards.com/2023/images/daily/dnwu238nDYWd.png)
+![Discord SpellTable Play Graphic](https://i.ormos.uk/73/1b/731ba2090d8192ca53b1b13606515fd674435fdb823be3f2ae661ff0c154a4c5.png)
 
 ## Join the Server
 

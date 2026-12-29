@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/MagicCorsairsCrew_Team.jpg)
+![](https://i.ormos.uk/87/a6/87a69275f431cf50c48db7b35c7843a9a75fd930d1e7924486998c116d3f1787.jpg)
 
 Magic Corsairs Crew returns for another season, once again captained by Eliott Boussaud, as they aim to show the Pro Tour what French *Magic* is all about.
 

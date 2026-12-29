@@ -63,7 +63,7 @@ Team Limited has always been a fan favorite. For one thing, constructing the opt
 
 Historically, team tournaments have also always allowed the best to rise to the top, are famous for it in fact. The coverage archives are full of photos featuring famous trios hoisting winner trophies. Byes might be earned via pro status at other GPs, but at team events are wholly unnecessary. If every single member of a team has positive odds of winning their match, then the team's chance of winning a round is compounded into something even greater, after all.
 
-![](http://media.wizards.com/2018/events/gpams18/d1highlights1.jpg)
+![](https://i.ormos.uk/1d/5c/1d5ce84966bf26cb5115f7c171426049e2771ee128761d440df4356353eb612a.jpg)
 
 A unique challenge. Bonding with friends. Quality carrying the day. With all of these features, it was no surprise to look at Grand Prix Amsterdam's player list and find a huge number of powerhouse teams in attendance:
 
@@ -163,21 +163,21 @@ The list could go on and on; I didn't even get to check all the van de Veens, va
 
 *Ixalan* Block had given us some memorial battles, including the most epic clash of them all: Pirates versus Dinosaurs. Alas, all things come to an end, and Grand Prix Amsterdam was the block's farewell party, the final premier event to feature it in Limited. I asked around what about *Ixalan* people would miss ...
 
-![](http://media.wizards.com/2018/events/gpams18/d1highlights2.jpg)  
+![](https://i.ormos.uk/74/63/7463c3b506a625e6304b87b57f0766b511446e29e92ba1d8442eab20486ffa0a.jpg)\
 *Antonino De Rosa*
 
 Antonino De Rosa, champion of four GPs and one U.S. Nationals, said he was a big fan of explore. "I just think it's a great Limited mechanic. It allows you to run a little fewer lands and improves game play in general. I always like abilities that let you fiddle with your draw."
 
 Two-time GP semifinalist Thoralf Severin said he was going to miss [Sailor of Means](https://web.archive.org/web/20180331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sailor+of+Means) and [Sun-Crested Pterodon](https://web.archive.org/web/20180331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun-Crested+Pterodon) most of all. "Especially with *Rivals*, there definitely were some tricky things to figure out. For example, it wasn't immediately apparent just how important [Sailor of Means](https://web.archive.org/web/20180331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sailor+of+Means) would be, and when I first said I liked the 2/5 flier, people laughed at me.
 
-![](http://media.wizards.com/2018/events/gpams18/d1highlights3.jpg)  
+![](https://i.ormos.uk/2a/e8/2ae8e983e64a3961971424f6635309c261760a04c7871199b116f1984d3bd338.jpg)\
 *Thoralf "Toffel" Severin*
 
 "I will also miss those crazy Treasure decks that feature all five mana symbols," Severin continued. "The moment when you realize that [Zacama, Primal Calamity](https://web.archive.org/web/20180331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zacama%2C+Primal+Calamity) can actually be a good card ... Discoveries like that are just awesome. For me that moment came a little too late, actually, and then I never got another chance to draft Zacama again. That would be my biggest miss—missing out on casting Zacama."
 
 2014 World *Magic* Cup winner Martin Müller, meanwhile, was only half serious when he said, "I'm so going to miss [Jade Guardian](https://web.archive.org/web/20180331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jade+Guardian) plus [One With the Wind](https://web.archive.org/web/20180331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=One+With+the+Wind). That was great—at least when I had it."
 
-![](http://media.wizards.com/2018/events/gpams18/d1highlights4.jpg)  
+![](https://i.ormos.uk/e5/05/e5051a797a987519c56068452865a32281855bf000d9828619b945fd0853da11.jpg)\
 *Teammates Martin Müller, Christoffer Larsen, and Lukas Blohon*
 
 At this point one of his teammates this weekend, eight-time GP Top 8er Christoffer Larsen, cut in with: "I will miss all the people whining about *Ixalan* Limited. I drafted the format more than most, and I don't think it was bad."
@@ -186,7 +186,7 @@ At this point one of his teammates this weekend, eight-time GP Top 8er Christoff
 
 Henry Guille added an all-too-rarely appreciated judge's perspective: "Ascend gave us an interesting problem to think about with regards to how we handle public information. The crux is: It's possible for a player to have the City's Blessing and not realize it, and then they might be 'lying' without actually lying."
 
-![](http://media.wizards.com/2018/events/gpams18/d1highlights5.jpg)  
+![](https://i.ormos.uk/c6/55/c6551f675bd1c8c4d48afefd8466a307329460ff4cffd5c5fec1ffd5f277821f.jpg)\
 *Henry Guille*
 
 (In fact, the exact thing that Guille mentioned did become the subject of a minor judge investigation later in the day, in Round 8, when Pro Tour *M15* champion Ivan Floch was fighting for a perfect record with France's Kevin Demange. Floch had overlooked a pair of [Luminous Bonds](https://web.archive.org/web/20180331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Luminous+Bonds) which were under his control but on Demange's side of the battlefield. "So I said I didn't have the City's Blessing when I thought I didn't but did in fact have it," Floch explained. Luckily, it was discovered early enough, and the judges were able to sort everything out with no relevant penalty.)
@@ -195,14 +195,14 @@ When I asked Immanuel Gerschenson, the two-time GP winner chuckled. "I'm kinda g
 
 "And it might not even be as unfair as people think it is. At Grand Prix London, I kept a record of it, and I would have won more of my games if I had drawn [Golden Demise](https://web.archive.org/web/20180331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golden+Demise) instead. Of course, my deck back then had [Golden Demise](https://web.archive.org/web/20180331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golden+Demise) as well," Gerschenson added wistfully, his eyes lightning up with the memory.
 
-![](http://media.wizards.com/2018/events/gpams18/d1highlights6.jpg)  
+![](https://i.ormos.uk/43/fa/43facecc5a1b0729377740720598465ad3e02c879eb3b096085604522ed4d2ed.jpg)\
 *Immanuel Gerschenson showing off his favorite sequence of plays*
 
 Gerschenson clearly had a thing for big Dinosaurs. "I hope I'm *not* going to miss my chance to cast a turn-three [Ghalta, Primal Hunger](https://web.archive.org/web/20180331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghalta%2C+Primal+Hunger) today." He tried to make me guess how that might even be possible, before he revealed his deck's [Kinjalli's Caller](https://web.archive.org/web/20180331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kinjalli%27s+Caller) and double [Wayward Swordtooth](https://web.archive.org/web/20180331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wayward+Swordtooth). "I had Ghalta out by turn four already, but I really want to get there on turn three. If you hear a big commotion later in the day, you'll know I succeeded."
 
 Jasper Grimmer, veteran of three Grand Prix Top 8s so far, admitted to being a big fan of Merfolk. "I'm one of those inveterate aggro drafters who actually loved to draft the degenerate tribal decks: Vampires and particularly Merfolk.
 
-![](http://media.wizards.com/2018/events/gpams18/d1highlights7.jpg)  
+![](https://i.ormos.uk/a4/aa/a4aa7840dea8cc9699f49598d4a5ea057d9d59289271ed4ba2ed2a1b32a387eb.jpg)\
 *Jasper Grimmer*
 
 "I miss the days of triple-*Ixalan* draft, when it was so much easier to get [River Heralds' Boon](https://web.archive.org/web/20180331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+Heralds%27+Boon). My Sealed Deck today is something like a Best-of-Merfolk, though," Grimmer said with the broadest of smiles and showed off not only [River Heralds' Boon](https://web.archive.org/web/20180331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+Heralds%27+Boon) but [Hadana's Climb](https://web.archive.org/web/20180331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hadana%27s+Climb) and [Herald of Secret Streams](https://web.archive.org/web/20180331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herald+of+Secret+Streams) too!
@@ -211,14 +211,14 @@ Jasper Grimmer, veteran of three Grand Prix Top 8s so far, admitted to being a b
 
 Team tournaments had always been famous for bringing out semi-retired old-school players, often from far-away places too, and Grand Prix Amsterdam was no different. For instance, I was surprised to find one Tom Martell from the United States on the player list. Martell had won three GPs and one Pro Tour between 2012 and 2015, but hadn't been very active for a while now.
 
-![](http://media.wizards.com/2018/events/gpams18/d1highlights8.jpg)  
+![](https://i.ormos.uk/2a/ff/2affc2bd41bd37c8ed7fc1652f9fedd59ae5df08f4de64c2da5f0b07b4899f28.jpg)\
 *Tom Martell flanked by teammates Peter Ward (on Martell's right) and Sam Rolph (on his left)*
 
 In the morning, Martell tweeted, "Let's see if I remember how to do this..." Evidently he did, at least well enough for his team to qualify for Day 2 early, winning six of their first seven rounds.
 
 Meanwhile, the Round 6 feature match had multiple members of the old guard on either side ...
 
-![](http://media.wizards.com/2018/events/gpams18/d1highlights9.jpg)  
+![](https://i.ormos.uk/19/18/191860c946099120b9eb177b47f0f489ed09e83094cdf77a52d2d84b58658188.jpg)\
 *Ryan Saxe, Zac Hill, and Gaudenis Vidugiris vs. Geoffrey Siron, Vincent Lemoine, and Davy Loeb*
 
 Zac Hill, for instance, could boast a Pro Tour Top 8 from 2009, while Gaudenis Vidugiris had reached Top 8s at the Pro Tour in 2011 and 2012. However, the team from the United States lost a close battle against Geoffrey Siron, a PT champion in 2005, and Vincent Lemoine, a PT semifinalist in 2011.
@@ -227,7 +227,7 @@ Zac Hill, for instance, could boast a Pro Tour Top 8 from 2009, while Gaudenis V
 
 After eight rounds, the original field of 522 was reduced to a mere 72. Leading the charge into the second day were two teams with a pristine records of 8-0. Learn more about them, their decks, and their day below!
 
-![](http://media.wizards.com/2018/events/gpams18/d1highlights10.jpg)  
+![](https://i.ormos.uk/e1/44/e144e844c599098adede2e17d44c3781a3699954e13be662f3d2c06dae70088e.jpg)\
 *Manu Dewulf, Bram Meulders, and Jérôme Bastogne (left to right)*
 
 * * *
@@ -477,7 +477,7 @@ Turn five [Zetalpa, Primal Dawn](https://web.archive.org/web/20180331000000/http
 </div>
 </section>
 
-![](http://media.wizards.com/2018/events/gpams18/d1highlights11.jpg)  
+![](https://i.ormos.uk/c2/28/c2284ab68b8d59db85f75e4d61def6b0448af0cc68a69425ef38b4ee4a24d37a.jpg)\
 *Ivan Floch, Thomas Hendriks, and Frank Karsten (left to right)*
 
 * * *

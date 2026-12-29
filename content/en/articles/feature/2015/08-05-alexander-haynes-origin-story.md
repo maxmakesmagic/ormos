@@ -73,7 +73,7 @@ Now a fixture on the Pro Tour, Hayne has chained together multiple seasons with 
 
  
 
-![](http://media.wizards.com/2015/events/ptori/2015wc_alex-hayne_article-b.jpg)  
+![](https://i.ormos.uk/1e/63/1e63d162ec3d08dd50f772a00a58c402bc3d42e4c0dfe4895938adfaa7698bbb.jpg)\
 *2015 World Championship Competitor Alexander Hayne*
 
  

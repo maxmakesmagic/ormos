@@ -62,14 +62,14 @@ The Super Sunday Series first began in December 2012 at Grand Prix Indianapolis,
 
 The winner of the Super Sunday Series event at a Grand Prix is invited to a special tournament—which takes place in January after the year finishes up—where they will compete against all other Super Sunday Series winners in a special championship tournament for their share of $20,000. The tournament takes place at Wizards of the Coast HQ, and the winner of each Super Sunday Series receives paid airfare and accommodations to attend and compete in the event.
 
-![](http://media.wizards.com/2015/events/2015SSSC/sss_trophy.jpg)  
+![](https://i.ormos.uk/87/0d/870d9c76cf2595bde82c9a494f9a8ae5a01f8e0f1bfda31f7c54f3b59eeeeb36.jpg)\
 *44 players from 18 countries not only get to enjoy a weekend of* Magic *at Wizards of the Coast, but they'll also competing for this trophy and the $6,000 first place prize.* 
 
 However, the championship isn't just about the tournament. The Super Sunday Series Championship gives players from all over the world the chance to enjoy a weekend playing *Magic* with fellow fans as well as a variety of employees from Wizards of the Coast, including some of *Magic*'s R&D team. The pre-tournament reception last night kicked this off, where many competitors drafted with each other as well as a few staff members as well. Today, they'll be getting a brief tour of the Wizards of the Coast office during lunch as an intermission for the day.
 
 And hey, they also get an extremely limited-edition playmat for competing in the event this weekend!
 
-![](http://media.wizards.com/2015/events/2015SSSC/sss_playmat.jpg)  
+![](https://i.ormos.uk/e6/f6/e6f63df4f5d24b2f696514d549f2670f749a5bcd7b7d123ecb5688a9b1fcf301.jpg)\
 *Given that there are only 44 competitors here this weekend, there are not going to be a lot of these playmats floating around in the world!*
 
 “The goal was to have a great feature event on Sunday, and I believe we created something that players have responded to positively,” said Hochman. It was quickly adopted internationally at every Grand Prix and has now become a mainstay at every Grand Prix on Sundays. In fact, it has only continued to grow each year. “Attendance in 2014 was nearly double what it was in 2013,” Hochman continued.

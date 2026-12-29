@@ -138,13 +138,13 @@ To celebrate the launch of Historic Anthology II, we're going beyond *MTG Arena*
 
 The March game update will also be bringing one of our most requested social features—the ability to message your friends in-game.
 
-![Chat](https://media.wizards.com/2020/images/daily/Decks.png)
+![Chat](https://i.ormos.uk/e2/aa/e2aa04faa6706c0ce6d48f22eba599071f2d3abbff41ffc51479e604ac23ab81.png)
 
 And to be clear—while you'll be able to chat during matches, you'll only be able to message players you're currently friends with! This feature will not allow you to message your opponent if they are not on your friends list.
 
 And for those times when you should *really* be focusing on the current game state, we're also adding the ability to flag yourself as "Busy" or "Offline":
 
-![Friends](https://media.wizards.com/2020/images/daily/Friends.png)
+![Friends](https://i.ormos.uk/64/7e/647e388d5b085506f87db906a1c126666cddad58f1f127de22a665828377c9b8.png)
 
 *   **Busy**: Notifications Off—you can still send and receive messages, but you will not receive any notifications when you do so.
 *   **Offline**: Sign out of social features (you will not be able to send or receive messages or see which of your friends is online).
@@ -163,7 +163,7 @@ We've once again gone back to the drawing board with our new player experience, 
 
 One of the neat things about these Color Challenges is that if you lose one of the matches, you'll see a post-game tip that highlights the spells and combat tricks you have at your disposal:
 
-![Combat Tricks](https://media.wizards.com/2020/images/daily/Tricks.png)
+![Combat Tricks](https://i.ormos.uk/fc/b3/fcb36d9ab29fdc337a905f27c1adc7de12351a8f02dc7c65a19f37780c9fbce0.png)
 
 Ultimately, we hope these Challenges provide a better opportunity for new players to get a "feel" for each color of *Magic* and the different ways they play, as well as providing a more robust onboarding experience to those new to both *MTG Arena* and *Magic* in general.
 
@@ -185,7 +185,7 @@ Okay, first off—yes, we know a lot of you want Cube Draft, and yes, we want it
 
 In the meantime, Cube Sealed!
 
-![Sealed Cube](https://media.wizards.com/2020/images/daily/Cube.png)
+![Sealed Cube](https://i.ormos.uk/5a/9b/5a9b18104eab8c80e182b3d667a8f419b5ffe84e2dd8a47693339026c1e6729f.png)
 
 We'll be introducing Cube Sealed to *MTG Arena* in early April with our cube built from the cards currently available in *MTG Arena*, including Historic Anthology II. This is also the first time that we'll be holding a "phantom" event, which means the cards *will not* be added to your collection.
 

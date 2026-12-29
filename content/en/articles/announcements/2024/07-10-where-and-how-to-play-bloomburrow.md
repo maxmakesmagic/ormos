@@ -62,7 +62,7 @@ render_recovery: []
 ---
 Looking for a cozy day (or days) playing with new and old friends at a local game store near you? What about a big adventure in competition among other friends with the aim of qualifying for the Pro Tour?
 
-![Bloomburrow key art featuring animalfolk heroes in a team in a fighting stance](https://media.wizards.com/2024/images/daily/28c0611a3f.jpg) 
+![Bloomburrow key art featuring animalfolk heroes in a team in a fighting stance](https://i.ormos.uk/c1/51/c1511b0a4b9949b1697e8434e88bca2db43b7ff98f798f3b640542218c9bf6b4.jpg)
 
 Art by: [Narendra Bintara Adi](https://web.archive.org/web/20240710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Narendra%20Bintara%20Adi%22]) 
 

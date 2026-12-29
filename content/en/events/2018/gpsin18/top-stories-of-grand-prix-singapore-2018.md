@@ -63,11 +63,11 @@ render_recovery:
 
 As part of our 25th Anniversary birthday celebrations, plenty of attractive prizes - and yummy cupcakes - were up for grabs. Not only was the *Unlimited Edition* Booster Draft (more on that later) the talk of the town, several players received some goodies to commemorate this joyous occasion.
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Day2_Opening.jpg)
+![](https://i.ormos.uk/3a/34/3a349a24254b9557a89cc6aac03ccd6ac875e962a8fc45d3e012031ade305a88.jpg)
 
 Nick Vodde and Bas Vodde, son and father respectively, both played in the main event. Bas was Dutch by birth but moved to Singapore years ago. We approached them to ask them how their weekend us and Nick was happy to share! "I'm playing Mardu Vehicles today. Wait, no. The deck doesn't have black cards. So, I'm playing White-Red Vehicles. I like the deck a lot, but I didn't win that many games. It's ok because I'm still young and I have lots of time to improve." To cheer him up, we surprised both father and son with a commemorative playmat and asked Nick if he knew what the artwork featured.
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Day2_Vodde.jpg)  
+![](https://i.ormos.uk/2f/ac/2fac23132d925dae8030c602c495c033eb9e31ba1c930e0fd2cd98c01aa73d96.jpg)\
 *Nick Vodde and Bas Vodde show off their new [Black Lotus](https://web.archive.org/web/20180624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) playmats!*
 
 "That's [Black Lotus](https://web.archive.org/web/20180624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus), isn't it?"
@@ -78,12 +78,12 @@ Next, we spotted Trisha Fernandez queuing up at the artist booths. She shuffled 
 
 Fernandez from the Philippines was a great fan of *Magic*, even though she's only been playing for a year! In fact, she's also one of the most important members of Team Bearwolves! "My four other teammates did not plan to visit Singapore. However, I encouraged them to come along, and I sorted out all the travel arrangements! We will be here for six days to enjoy the Grand Prix and to do some sightseeing!"
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Day2_Trisha1.jpg)  
+![](https://i.ormos.uk/7f/69/7f69a60d35b4c988d2b0fc9940b6124ae6c3674455ad88d7f9ff7f7decab6add.jpg)\
 *Trisha Fernandez from the Philippines was pleasantly surprised with her rare collectible!*
 
 She also loves *Magic* cosplay and requested for a photograph together with famous cosplayers Haley Du and Ashlen Rose. She said that the storyline and the lore were fascinating, and she would love to be part of it one day. To make her weekend even more memorable, we surprised her with a Legends Booster Pack, a product she had never seen in her life! Her friends chimed in, "that's from 1994, and it's really, really rare"! After a huge thanks and a group hug, Fernandez rushed off to share the good news with her other friends and joined in another side event.
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Day2_Trisha2.jpg)  
+![](https://i.ormos.uk/83/03/83039f1e1f25eddf45f30555f3e23278794eb2d6f961fd138f41249e126ce552.jpg)\
 *(from left to right) Haley Du, Trisha Fernandez, and Ashlen Rose. Girl power!*
 
 If I ever had the chance to open a *Legends* Booster Pack, I'd first like to know what 1994 smelled like!
@@ -94,14 +94,14 @@ His short-term goal was to make Day 2 of a Grand Prix, but he wanted to play in 
 
 His parents also showed up at the Singapore Expo to show their support. They said that other parents might be conservative, and they should keep an open mind. Wei added that his parents allowed him to play because they believe that he had the discipline to put his studies in first place. "I told my parents that I will always put school first. I hope to play more *Magic* when I grow up. For now, I need to go for my Pro Tour Qualifier, and then later I am going spellslinging!"
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Day2_Wei1.jpg)  
+![](https://i.ormos.uk/66/f1/66f1f22fa720fe9fdec554e34c0252e1a863c5813c195b2ba9cebb7d84ad9740.jpg)\
 *Spellslinging with popular Youtuber Jason Chan (Amaz) proved to be a joyful experience!*
 
 Before he left, Jim Jen, Asia Pacific's Community Manager, handed him a *Legends* Booster Pack as well. Carefully examining the packaging, he had only one conclusion. "Wow, this booster pack is older than I am!"
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Day2_Wei2.jpg)
+![](https://i.ormos.uk/94/47/94473313c6afe4d55b0fdcada07323f55f55cff1ee33d1bfd60ab1bede39e8cc.jpg)
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Day2_Wei3.jpg)
+![](https://i.ormos.uk/67/56/67563f09daea5c7376c3c69d5b1e1efc5335c9e81d6c2dfedd14ea5f90adc759.jpg)
 
 # Day 2 Metagame Breakdown
 
@@ -465,28 +465,28 @@ However, it is the [Treasure Map](https://web.archive.org/web/20180624000000/htt
 
 Over a hundred Japanese players made the seven-hour traverse to Singapore. Other than some first-timers, there were also Pro Tour Hall of Fame members, as well as a bunch of Platinum, Gold, Silver, and Bronze pros. For some players, this was their first visit to Singapore, for a few it was it even their first Grand Prix abroad. As for the seasoned veterans, it was their second trip to Singapore in six months. Among them, was Pro Tour *Battle for Zendikar* champion and Grand Prix *Dominaria* Quarterfinalist Kazuyuki Takimura. He also had five Grand Prix Top 8s under his belt including a champion title. Hitting Gold level once again with the newfound Pro Points, Takimura was no stranger to the professional circuit or high-level play. "I didn't think that I would come this far and I take it one step at a time, Takimura shared, "I just continue playing and practicing, whether on *Magic Online* or with my teammates."
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Day2_TeamKusemono.jpg)  
+![](https://i.ormos.uk/df/f2/dff279a960c6d05f2fd8e7761a3781d2468642b55403eac5ac5dee4e5f666573.jpg)\
 *Takimura practices with his teammates from Team Kusemono further hone his skills.*
 
 To put things in perspective, Takimura found himself in danger of falling off the train. He needed an 11-5 finish at Pro Tour *Dominaria* to get to the next Pro Tour. Now that he achieved his immediate goal, his dreams of staying on the Pro Tour was renewed. For the aspiring *Magic* pro player, what did Takimura have to say to them? "Once again, I take it one step at a time. I enjoy playing on the Pro Tour, and my primary goal is to have fun and enjoy the whole experience. I have to win to stay on the Pro Tour, but spending quality time with friends and enjoying *Magic* is the most important thing."
 
 For players who dream of playing on the Pro Tour one day, Takimura had some words of wisdom. "This might sound cliché, but the best way to get better is to keep playing. Once you're ready to step onto a bigger stage, consider traveling for some Regional Pro Tour Qualifiers and Grand Prix. If you continue doing that, there will come a day where you're ready. The most important thing is to try hard today for a better tomorrow!"
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Day2_Takimura2.jpg)  
+![](https://i.ormos.uk/0f/f9/0ff90bfe71f1b4959cb77c56abea778723b3353ad2a0cc188544a1ad7122129b.jpg)\
 *Falling to fellow countryman Yuuki Ichikawa in Round 13, Takimura was unable to secure the wins he needed to make the Top 8.*
 
 Lurking near the top of the tables all weekend, Takimura was well-poised for his sixth Grand Prix Top 8. However, he fell short when Yuuki Ichikawa defeated him in a crucial win-and-in match. Nonetheless, Takimura didn't let this affect his positive outlook! "I hope to be able to play *Magic* for another 25 years, the entire ride has been amazing, and I have enjoyed every moment of it."
 
 # Ryoichi Tamada's 13-0-2 Hot Streak
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Day2_Tamada.jpg)  
+![](https://i.ormos.uk/d8/7e/d87e76e8de2ee23db6bdd1e99855e746ed48b36c73f1611d044855227f03d06c.jpg)\
 *Ryoichi Tamada does wonders again!*
 
 Ryoichi Tamada's Jeskai Control deck was by far the most innovative deck in the format. Crushing the Swiss Rounds and cruising into the Top 8, his Jeskai Control deck had [Whirler Virtuoso](https://web.archive.org/web/20180624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Virtuoso), one of Tamada's favorite cards in Standard, as well as [Magma Spray](https://web.archive.org/web/20180624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Spray) and [Harnessed Lightning](https://web.archive.org/web/20180624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harnessed+Lightning). "This is my favorite color combination, and I am pleased that the deck performed well against the field," he shared. 13-0-2 was undoubtedly a streak that was hard to beat! This was not the first time he went undefeated in Day 1 so nobody was surprised when Tamada cracked the Top 8 in top seed once again.
 
 Even though his journey to the top was cut short in the quarterfinals, he still loved his deck very much, even going to the extent of doodling one of the key cards of his new control deck! Can you guess what this card is?
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Day2_Tamada2.jpg)  
+![](https://i.ormos.uk/2f/d0/2fd061aaff79e44e040d5b18d2e37649303e6304a5dda54a294c188d846d9ec4.jpg)\
 *An artist's (Tamada) impression of his favorite card.*
 
 <section class="archive-deck" data-deck id="ryoichi_tamadas_jeskai_control">
@@ -561,30 +561,30 @@ Even though his journey to the top was cut short in the quarterfinals, he still 
 
 If the [Beta Draft from Grand Prix Las Vegas](/en/articles/event-coverage/2018/06-18-top-stories-of-grand-prix-las-vegas-2018) was the "most anticipated draft possibly in the history of *Magic*", then today's *Unlimited Edition* Draft would be next. Eight players from eight qualifiers won the proverbial golden ticket to the most exciting event of the weekend. Considered to be the second edition of the core set, this white-bordered expansion consisted of the same 302 cards as the *Limited Edition Beta* print run. Which means that another [Time Walk](https://web.archive.org/web/20180624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Walk) or another [Mox Emerald](https://web.archive.org/web/20180624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Emerald) could just see the light of day momentarily!
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Day2_ULDraft1.jpg)  
+![](https://i.ormos.uk/08/a2/08a2fcf090c574aed915b961096205666ac47c994aa33bc46fbe83b1c3adcf84.jpg)\
 *(Clockwise from top left ) Chris Tiong, Lin Shih Feng, Jeffrey Chan, Hu Shaofan, Ken Hu, Link Lee, Zheng Peiyuan, and Lin Ruizi.*
 
 The qualified players eagerly took their seats and hoped for the best. After the Rochester Draft concluded, Lin Shih Feng from Taiwan found the best loot of them all, while Chris Tiong from Singapore was lucky enough to receive [Scrubland](https://web.archive.org/web/20180624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrubland) and [Mana Vault](https://web.archive.org/web/20180624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Vault)! Other gems include [Scrubland](https://web.archive.org/web/20180624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrubland), [Forcefield](https://web.archive.org/web/20180624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forcefield), [Mana Vault](https://web.archive.org/web/20180624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Vault), [Winter Orb](https://web.archive.org/web/20180624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winter+Orb), and the iconic [Shivan Dragon](https://web.archive.org/web/20180624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon)! When the dust settled, it was Link Lee from Singapore who took it all down! Here are some of the best moments of this once-in-a-lifetime Rochester Draft!
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Day2_ULDraft2.jpg)  
+![](https://i.ormos.uk/f8/94/f894506fa13b31406f061d442f69930ba11f77035a5641f444ae0c2376ffd93b.jpg)\
 *Twenty-four fresh *Unlimited Edition* booster packs in all their glory.*
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Day2_ULDraft3.jpg)  
+![](https://i.ormos.uk/fb/a4/fba4670a17ccb5d66cf4bae279f63a187c2b40b19156fdd9d04b6382dc1f1fde.jpg)\
 *The eight qualified players getting ready for the most exhilarating event ever!*
 
-![](http://media.wizards.com/2018/events/gpsin18/g4Singapore2018_Day2_ULDraft4.jpg)  
+![](https://i.ormos.uk/1e/5e/1e5e8f7e507c2800bd77b938a5d3d490166e6584e3b6e3c50980a51c893607cd.jpg)\
 *Players carefully reviewed their picks before they made their choices.*
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Day2_ULDraft5.jpg)  
+![](https://i.ormos.uk/ac/73/ac737806974166e9f7191528a73af6aabeac21172f388b183b96a830b3e65edd.jpg)\
 *Chris Tiong from Singapore was having a great day with his boosters, getting [Scrubland](https://web.archive.org/web/20180624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrubland) and [Mana Vault](https://web.archive.org/web/20180624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Vault) from two out of three of his boosters.*
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Day2_ULDraft6.jpg)  
+![](https://i.ormos.uk/9c/b3/9cb3ee7485d559a4041f027c8571bfaa1e9dc986ccc1b084a8bfdda934392803.jpg)\
 *Do you see what I see? Yes! That's a near mint [Mox Jet](https://web.archive.org/web/20180624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Jet)!*
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Day2_ULDraft7.jpg)  
+![](https://i.ormos.uk/62/8b/628b4f5327aeb9fdb9b0ccd28993f2623a9bf9236ccc30494c10117463ec323e.jpg)\
 *Lin Shih Feng from Chinese Taipei was thrilled to lay his hands on one of the Power 9!*
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Day2_ULDraft8.jpg)  
+![](https://i.ormos.uk/6a/45/6a45c8c20d5f119f179f8141d9e650cbd5440d76344512bedb522787718395ad.jpg)\
 *In the epic finals between Link Lee and Hu Shaofan, it was Lee's [Serra Angel](https://web.archive.org/web/20180624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel) and [Two-Headed Giant of Foriys](https://web.archive.org/web/20180624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Two-Headed+Giant+of+Foriys) who ruled the skies!*
 
 <section class="archive-deck" data-deck id="link_lees_jeskai_unlimited_draft">
@@ -665,7 +665,7 @@ The qualified players eagerly took their seats and hoped for the best. After the
 </div>
 </section>
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Day2_ULDraft9.jpg)  
+![](https://i.ormos.uk/e6/1d/e61d9cb6a8198cb5bab6b052a0ae23f19a3fab308af117b9ee93dd7f06b2fdc9.jpg)\
 *Congratulations to Link Lee from Singapore for winning the* Unlimited Edition *Rochester Draft! Epic win!*
 
 # Ichikawa Charts a Course to Victory
@@ -674,5 +674,5 @@ After fifteen rounds of Standard and the exciting playoffs, the field of 682 was
 
 Running four copies each of [God-Pharaoh's Gift](https://web.archive.org/web/20180624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=God-Pharaoh%27s+Gift) and [Refurbish](https://web.archive.org/web/20180624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Refurbish) - and no [Gate to the Afterlife](https://web.archive.org/web/20180624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gate+to+the+Afterlife) - Ishikawa's deck could morph into a White-Blue Control deck at will. This solid transformational sideboard plan helped him clinch victory and solidify himself as one of the top players in Japan and around the world.
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Day2_TrophyShot2.jpg)  
+![](https://i.ormos.uk/20/f8/20f842dce293ea8be8c70ad36c32c76bae43361f4f5a1fd464a94a333edfc453.jpg)\
 *Hearty congratulations to Yuuki Ichikawa for winning Grand Prix Singapore 2018!*

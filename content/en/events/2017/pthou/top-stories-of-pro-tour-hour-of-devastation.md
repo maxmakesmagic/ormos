@@ -68,7 +68,7 @@ The only permanence is change, and change is the nature of the *Magic* metagame,
 
 # MTG Bent Card's Relentless Chase
 
-![](http://media.wizards.com/2017/events/pthou/r16_yamwins.jpg)
+![](https://i.ormos.uk/19/4a/194ae7b32de3bfb813b42e59de708fddc64a566aa1fd7c766d52dd2fde3efb0a.jpg)
 
 Before this weekend, team MTG Bent Card entered the fray at 10th place on the Pro Tour Team Series leaderboard. An underdog in this race, they surprised everyone by propelling themselves into the Top 4 before the Sunday playoffs.
 
@@ -82,7 +82,7 @@ Regardless, this was one of the most interesting narratives that arose from the 
 
 # A Mental Misstep and its Butterfly Effect
 
-![](http://media.wizards.com/2017/events/pthou/m_topstories_misstep.jpg)
+![](https://i.ormos.uk/ea/5e/ea5ebd9ea3539531751eb7d4423fb4c7baa4127b546c935ff11ce1fc286374a1.jpg)
 
 One of the biggest incidents during the playoffs hugely determined the results of several outcomes. In fact, it shaped the entire conclusion of the 2016–17 season.
 
@@ -106,7 +106,7 @@ This is an example of how a single split second could impact the lives of so man
 
 # Jůza's Big Weekend
 
-![](http://media.wizards.com/2017/events/pthou/m_juza_studio.jpg)
+![](https://i.ormos.uk/a8/eb/a8ebc39cee2a7b4de0dfcea5449df0904c5e5544c28022ac185170125c9f8e47.jpg)
 
 While many awards and accolades were handed out, it was a big weekend for (10) Martin Jůza.
 
@@ -118,7 +118,7 @@ And it was not difficult to understand why!
 
 # Damo da Rosa Does It Again
 
-![](http://media.wizards.com/2017/events/pthou/pv_studio.jpg)
+![](https://i.ormos.uk/7a/e4/7ae46eb7cd6b698e182b018fca5bbd807724e8b27df201caf066a8b86839d187.jpg)
 
 Prior to Pro Tour *Hour of Devastation*, (1) Márcio Carvalho looked like he had an insurmountable lead. Thirteen Pro Points ahead of his nearest competitor, only twelve other players threatened this supreme lead. For example, (2) Shota Yasooka and (4) Yuuya Watanabe could have given chase if they made Top 8, but that possibility vanished when they crashed out. As the rounds progressed, the shortlist of potential Player of the Year candidates became shorter and shorter, leaving only Paulo Vitor Damo da Rosa.
 

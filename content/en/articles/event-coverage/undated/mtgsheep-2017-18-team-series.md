@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/MTGSheep_Team.jpg)
+![](https://i.ormos.uk/b5/a2/b5a298ba7396d4fe877e5f134df59e28719aab83740b2e0cbf7e6f3853ff692d.jpg)
 
 China has entered the Pro Tour Team Series fray! Headlined by Pro Tour *Aether Revolt* Top 8 competitor Liu Yuchen, MTGSheep seeks further Pro Tour invitations and a chance to show the world what China can do on the big stage.
 

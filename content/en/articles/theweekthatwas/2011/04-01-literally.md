@@ -91,7 +91,7 @@ render_recovery:
 ---
 Being on the Pro Tour coverage team means I get to have a hand in naming decks as they rise to the surface of the standings over the course of a tournament. Personally, I have always been of the school that prefers a more whimsical deck name, but of late there has been an increasing shift toward more literal ones. Just look at deck names from recent events and the trend is pretty evident. There is little question about what you are going to be looking at when you click on a link to a utilitarian name like Red-Green [Valakut](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut) in Standard, Blue-Black Faeries in Extended, and Merfolk in Legacy.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw136_silclaw.jpg)  
+![](https://i.ormos.uk/12/72/1272ab9fa588127326f4c54a1960f534c43a9d24e00830db6adfee31933c0ad8.jpg)
 
 The worst culprit when it comes to the crime of anti-whimsy is the most prevalent deck in the current Standard format. I am talking, of course, about Caw-Blade. This is a deck that is going to define this era of Standard. Ten years from now, when Bella Flores is holocasting the latest edition of Top Decks and educating her viewers about the history of Standard, people are going to wish this deck had a more clever name.
 
@@ -237,7 +237,7 @@ Sigh. I just wish the deck had a more clever name. Not that this is something ne
 
 With recent printings of [Everflowing Chalice](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Everflowing+Chalice) and [Elixir of Immortality](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elixir+of+Immortality), Legacy mixologists have been talking about shanghaiing an upcoming tournament with an updated version, but for the time being we will talk about the classic Boat Brew. There had been some controversy surrounding the deck at the time as several players captaining versions of it were debating the addition of cards like [Living Airship](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Airship); [Predator, Flagship](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predator%2C+Flagship); and the tournament staple [Skyship Weatherlight](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyship+Weatherlight). The thinking was that [Ghost Ship](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Ship) opened up deck building options to include flying ships, but purists insisted that any and all ships in the deck must be seaworthy.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw136_3Cards1.jpg)  
+![](https://i.ormos.uk/e7/d3/e7d35a0c1e3d73acb75cd4c3261c0443fc26090b21b548f546bc59a47123341c.jpg)
 
 Going back a little further into tournament history we find another deck-building genius at the helm—although "holding the leash" is probably more appropriate when discussing Billy Moreno's Dirty Kitty. If not for a misplayed [Mudhole](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mudhole) by Osyp Lebedowicz at Worlds in Paris, the deck would likely have carried at least one player into the Top 8 of that event.
 
@@ -298,7 +298,7 @@ Going back a little further into tournament history we find another deck-buildin
 
 Billy was living in New York City at the time and I got to watch him playtest and fine-tune this list in the weeks leading up to Worlds. Billy has always been highly regarded for his transformative sideboards and I still remember his "aha!" moment when the legendary Cats and Dogs Living Together plan occurred to him to deal with decks sporting protection from red in Games 2 and 3.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw136_firecat.jpg)  
+![](https://i.ormos.uk/2a/9d/2a9d762ba03a061db05d981e9f310a6a03c187fdf10f2354f958d25741aa0aaa.jpg)
 
 "Basically, I had the original idea for the deck while I was battling with Firecat Red Deck Wins while my friend's actual cat was all up in my business, rubbing on my legs like they do, and occasionally just walking across our game," said Billy Moreno of his original inspiration for the deck. "It just clicked that a deck built around cats could be so disruptive to people's game plans, especially if the cats were dirty, mangy, blistering, etc. From there the hairball was rolling downhill. The main deck just fell together. For the sideboard, I really wanted to switch it up, because some people are cat people and you don't want to play into their sick, creepy life style. For them I've got a transformational plan, because anyone whose deck can handle the annoying main-deck cats is unlikely to be prepared for the sideboard—no one does cats and dogs. And if they've figured that out, they deserve to win."
 
@@ -306,7 +306,7 @@ Billy was living in New York City at the time and I got to watch him playtest an
 
 Going back even further in **Magic** history to the very first of the so-called "net decks," we have perhaps the most literal of all the deck names. Just look at some of the cards that were played in it. What does the gruesome inevitability of [The Fallen](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Fallen), the irritating swarm of [The Hive](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Hive), the resulting synergy of [The Abyss](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Abyss), and the huge vanilla flavor of [The Lady of the Mountain](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Lady+of+the+Mountain) have in common?
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw136_fallen.jpg)  
+![](https://i.ormos.uk/fe/0d/fe0d3dbf73d52fa17e74fb369502ca2aeaa129d079061bb37ffc0fa7361877ac.jpg)
 
 If you are an aficionado of the golden age of **Magic** you know that I am referring to the word "the," which was the cornerstone of Brian Weissman's The Deck that was very much the definite article when it came to describing Vintage (a.k.a. Type 1) **Magic** back in the day.
 

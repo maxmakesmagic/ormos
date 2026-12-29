@@ -76,7 +76,7 @@ render_recovery:
 ---
 New cards are among the greatest things in *Magic*. Each set is packed with new ideas to try and themes to explore, and while Draft and Standard get the lion's share of attention I find it's Commander that gets to reach for the horizon next.
 
-![](http://media.wizards.com/2015/images/daily/cardart_MaptheWastes.jpg)
+![](https://i.ormos.uk/07/96/0796583bfefb3a1a34ca451bafda691f22d3f6dd6bbed221fc76c73b1465ea4e.jpg)
 
 [Map the Wastes](https://web.archive.org/web/20150129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Map+the+Wastes) | Art by [Volkan Baga](https://web.archive.org/web/20150129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&&method=visual&&action=advanced&&artist=%5B%22Volkan+Baga%22%5D)
 

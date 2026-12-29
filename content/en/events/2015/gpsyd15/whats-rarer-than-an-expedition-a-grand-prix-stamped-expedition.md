@@ -56,11 +56,11 @@ What's rarer than a *Battle for Zendikar* expedition? A Grand Prix stamped Exped
 
 When players draft on Day 2 of a Grand Prix, the packs have all been pre-opened and stamped by the judge staff to help preserve the integrity of the draft. For a long time, Grand Prix stamped cards have been desirable among a niche audience, but now they have an even sweeter collectable to search for.
 
-![](http://media.wizards.com/2015/events/gpsyd15/GPSydney_D2_Exp_Ball.jpg)  
+![](https://i.ormos.uk/f0/5e/f05e3ae0471f1662137539208d82946d0fd6c354bfc146c6be3b6a21d126108d.jpg)\
 *Alex Ball opened a [Hallowed Fountain](https://web.archive.org/web/20151011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Fountain) in his draft.*
 
-![](http://media.wizards.com/2015/events/gpsyd15/GPSydney_D2_Exp_Li.jpg)  
+![](https://i.ormos.uk/db/10/db106ae75fdb6b42704a478d92e850b011a081fc508845fa71ba0008a7b146ba.jpg)\
 *William Li got a [Windswept Heath](https://web.archive.org/web/20151011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windswept+Heath) in his, and he got it 5th pick!* 
 
-![](http://media.wizards.com/2015/events/gpsyd15/GPSydney_D2_Exp_Neagle.jpg)  
+![](https://i.ormos.uk/03/a5/03a5eb15890c2ea1c8a5ae713fcefe161b3f153a594fa162ee79a1c2b614639b.jpg)\
 *Justin Neagle was thrilled to open a [Bloodstained Mire](https://web.archive.org/web/20151011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodstained+Mire) for himself.*

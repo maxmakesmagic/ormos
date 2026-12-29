@@ -79,7 +79,7 @@ While Froehlich's ability to strip a control deck's hand would be powerful, it w
 
 While Froehlich simply played a Swamp and a [Mutavault](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) for his first two turns, Ward came out with immediate info on his deck archetype, casting [Sylvan Caryatid](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) off of a [Breeding Pool](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breeding+Pool) and [Hallowed Fountain](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Fountain). Froehlich was more than happy to put [Underworld Connections](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections) onto the table with his opponent lacking any way to respond. When Froehlich drew a card, he revealed his red splash with a tapped [Blood Crypt](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Crypt). An upkeep [Devour Flesh](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devour+Flesh) forced a [Syncopate](https://web.archive.org/web/20140406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate) from Ward, who chose to save his 0/3 creature. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/ward_r8.jpg)
+![](https://i.ormos.uk/c6/9f/c69ff82c8d1b1893d8b4b543e4580693bdec36e613122db97f088b6c803d76b0.jpg)
 
 *Daniel Ward* 
 

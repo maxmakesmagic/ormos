@@ -132,7 +132,7 @@ Mind Control is an excellent way to gain card advantage and put your opponent in
 
 Volition Reins is similarly powerful. It does the same thing, but with more versatility. Stealing an opposing Jace, the Mind Sculptor or Gideon Jura is probably going to break the back of whatever plan your opponent may have been engineering. Players have often cited this as the sideboard card they've gotten the most mileage out of.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab137_mindcontrol.jpg) 
+![](https://i.ormos.uk/5d/5f/5d5fc81c2a095b1a2397d4a2918bbc568706e11a7ec8abf42ab9dfcb5b767f9b.jpg)
 
   
 
@@ -234,13 +234,13 @@ Here's the sideboard I put together:
 
 I played a few matches with the deck to see if Volition Reins lived up to my hopes.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab137_match1Header.jpg) 
+![](https://i.ormos.uk/61/fd/61fd7e9cb9c1249a0865d8de51041b06dd7f85f80e62e837c89cac72f361a86e.jpg)
 
   
 
 I lost the roll and kept Island, Tectonic Edge, Mystifying Maze, Preordain, Everflowing Chalice, Contagion Clasp, and Consecrated Sphinx. My opponent led with a fetch land into an Island and cast a Preordain. I drew another Island, cast Preordain, left a Tumble Magnet on the top of my library, drew it, and passed the turn. My opponent played another fetch land and cast a Lotus Cobra before passing back. I drew another Preordain, cast Contagion Clasp, and passed the turn. My opponent cast an Explore, played a fourth land, and passed the turn again. I went for a Preordain and my opponent let it resolve. I left a Mind Control on the top of my library, drew it, and cast Everflowing Chalice for one. My opponent Mana Leaked the Everflowing Chalice.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab137_garruk.jpg)
+![](https://i.ormos.uk/d2/a2/d2a223998cd9a139d44262c8c206042253395849f8f7586758c33cc7288ba9f0.jpg)
 
 My opponent played a Halimar Depths, cast Garruk Wildspeaker, made a 3/3 Beast, and passed the turn. I drew an Island, played it, cast Everflowing Chalice for two, and passed the turn. My opponent attacked for 3, tapped five lands, used Garruk Wildspeaker to untap two lands, cast Inferno Titan to put me at 14, and passed the turn. I drew a Tumble Magnet, cast Mind Control on the Inferno Titan, cast Preordain, left another Mind Control on top, drew it, and passed the turn. My opponent tapped all five lands again, untapped two, and cast Avenger of Zendikar, then cast a Raging Ravine, pumped up all the Plant tokens, and passed the turn. I drew an Island, played it, cast Mind Control on the Avenger of Zendikar, and attacked with Inferno Titan, dealing all 3 damage to Garruk Wildspeaker, leaving him at 1 loyalty. (If I didn't shoot Garruk, my opponent could activate Raging Ravine and use Garruk's Overrun ability to kill me.) My opponent went to 12, and I cast my Tumble Magnet and passed the turn.
 
@@ -251,7 +251,7 @@ My opponent made a 3/3 with Garruk, cast Jace, the Mind Sculptor, gave it -2 to 
 ![](https://i.ormos.uk/17/e2/17e266914a199e757e0eb8bbef150c72fedb2464fad87b73df80357810eaa23e.jpg) 
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab137_jace.jpg)
+ ![](https://i.ormos.uk/30/ce/30cec6185e579a02f5885d4f410df4be4e76438397abd4c8a957bdd28b03ee57.jpg)
 
 My opponent mulliganed, and I kept 3 Island, Tectonic Edge, Sphere of the Suns, Mind Control, and Contagion Clasp. My opponent led with a Raging Ravine. I drew a Consecrated Sphinx, played an Island, and passed the turn. My opponent went for the turn-two Lotus Cobra. I drew another Tectonic Edge, played an Island, and cast Contagion Clasp to kill the Cobra. My opponent played a third land and passed the turn with no other play. I drew a Stoic Rebuttal, played a Tectonic Edge, and passed the turn. My opponent played a fourth land and cast Jace, the Mind Sculptor, but I cast Stoic Rebuttal to counter. On my turn, I drew an Everflowing Chalice and cast it for two. My opponent played a fifth land, cast Jace, the Mind Sculptor, used Jace's 0-loyalty ability, and passed the turn.
 
@@ -265,10 +265,10 @@ My opponent zeroed out Jace to bounce my Sphinx, and cast a third Jace, but I ha
 
 In this game we saw the power of Consecrated Sphinx. Even when your opponent is getting it off the table, it's still very difficult to deal with the massive stream of cards it provides. You'll be discarding down to seven before you know it.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab137_match2Header.jpg) 
+![](https://i.ormos.uk/b4/ce/b4ce47a2a3bd89b1bb03f42c929c0018a351edc10cf98a8ffd3f6ab60e9a7bd2.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab137_goblin.jpg)
+ ![](https://i.ormos.uk/bf/68/bf68f464852ab54f59ad3cbb120195b4f1b559e0ef64bfaba67d173dc26ee21c.jpg)
 
 I lost the roll and kept Island, Mystifying Maze, Guard Gomazoa, Tumble Magnet, Sphere of the Suns, Into the Roil, and Mind Control. My opponent cast a Goblin Guide and attacked, and I revealed an Everflowing Chalice and went to 18. I drew the Chalice, played my land, and passed the turn. My opponent attacked for 2 again, revealing a Volition Reins, then cast a Plated Geopede. I drew the Reins, cast Sphere of the Suns, and passed the turn. My opponent played a fetch land, cracked it, attacked for 7. I revealed another Volition Reins and went to 9. My opponent then cast Ember Hauler, cast Lightning Bolt on me, and passed the turn. I cast Guard Gomazoa and passed the turn, but my opponent played a land and cast Searing Blaze on the Guard Gomazoa, and that was it.
 
@@ -277,7 +277,7 @@ I lost the roll and kept Island, Mystifying Maze, Guard Gomazoa, Tumble Magnet, 
 ![](https://i.ormos.uk/17/e2/17e266914a199e757e0eb8bbef150c72fedb2464fad87b73df80357810eaa23e.jpg) 
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab137_hero.jpg)
+ ![](https://i.ormos.uk/b1/1b/b11bd08ac6b243db6975aafe544bc2469140527abb17723b13ad631246713222.jpg)
 
 I kept 2 Island, Mystifying Maze, Contagion Clasp, Trinket Mage, and Everflowing Chalice. I played my land and passed. My opponent cast Spikeshot Elder and passed the turn. I drew an Island, played it, cast Contagion Clasp, and passed the turn. My opponent cast a Plated Geopede and passed. I drew a Sphere of the Suns, played my land, cast Trinket Mage, found Elixir of Immortality, and passed the turn. My opponent played a fetch land and attacked, and I blocked. My opponent cast another Plated Geopede and passed without cracking the fetch. I drew a Consecrated Sphinx, played my land, cast Everflowing Chalice for two, cast Elixir of Immortality, popped the Elixir, went to 24, and passed the turn. My opponent played another Fetch land, cracked both fetches, cast Hero of Oxid Ridge, and attacked me for 20, putting me to 4. I drew another Consecrated Sphinx, cast the first one, and passed the turn. My opponent attacked with all his guys and I blocked the Hero, but then came a Burst Lightning to finish me off.
 

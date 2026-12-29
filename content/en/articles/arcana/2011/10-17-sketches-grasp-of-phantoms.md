@@ -98,7 +98,7 @@ The first step of the creation of a card's art is its art description. The art d
 
 Here's the first sketch that Izzy gave to the creative team:
 
-![](http://media.wizards.com/images/magic/daily/arcana/821_sketch.jpg) 
+![](https://i.ormos.uk/9a/fe/9afec8476ca43617fa375845f3a01b7f226a5ceeb78ba2a847304cf674d0603e.jpg)
 
 Grasp of Phantoms | Sketch by [Izzy](https://web.archive.org/web/20111017000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22izzy%22])
 

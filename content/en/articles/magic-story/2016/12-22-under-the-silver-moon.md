@@ -84,7 +84,7 @@ render_recovery: []
 
 "It's like a beetle is crawling up the back of your neck." Warin shuddered as he spoke. "Right up from the base of it and straight into your hair."
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_sGipe4TBjF.jpg)
+![](https://i.ormos.uk/a3/c0/a3c0152cfc232cc535ec0c8e6866f2e5c856a19d7a57116314c773110386c20e.jpg)
 
 Art by [Nils Hamm](https://web.archive.org/web/20161222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Nils+Hamm%22%5d)
 
@@ -128,7 +128,7 @@ Hal looked to Alena. Communication between them required no words. They both kne
 
 "There can be no doubt, the wards failed, and our cow was possessed." Farmer Warin seemed to have gathered courage to speak from the rallying of so many townsfolk to his cause. "We are the victims of Lady Evelin's neglect." He held tight to his own ward and beseeched both the townsfolk and the Elders. "We cannot afford to go one more night without a proper ward."
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_nJSF7KlCDN.jpg)
+![](https://i.ormos.uk/88/63/8863e47b002831e09f75bda9d7de3c547d4cbbed499d90053c8b46826124abd0.jpg)
 
 Art by [Kev Walker](https://web.archive.org/web/20161222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kev+Walker%22%5d)
 
@@ -162,7 +162,7 @@ Alena nodded in confirmation.
 
 It was obvious who the victim and accused were supposed to be: the Palters from Gavony. They were currently the only guests at the inn, the only guests the inn had seen in the last three months. Hal and Alena had found the cathar and his wife themselves no more than a week ago, wandering the deep paths of the Ulvenwald up near Bower Passage. Of course Hal and Alena had helped them, of course they had seen the two out of the twisted wood and to Gatstaf, fighting off no fewer than three wolves, one ghoul, and a possessed oak on the way.
 
-![](http://media.wizards.com/2016/images/daily/9c4rd4r7_nrKKL8ohyw.jpg)
+![](https://i.ormos.uk/6d/22/6d2276494b80bf11ffe203af8dc5162f0a0d077c92b7acd9e6830d4c1ddecac0.jpg)
 
 Art by [Jaime Jones](https://web.archive.org/web/20161222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jaime+Jones%22%5d)
 
@@ -206,7 +206,7 @@ As one, they changed course, running for the Shorans' inn.
 
 The tolling of the town bell continued, far past the point of being any useful sort of alarm.
 
-![](http://media.wizards.com/2016/images/daily/cardart_ISD_Village-Bell-Ringer.jpg)
+![](https://i.ormos.uk/52/97/52972d02ea31b14ad74fd927e79fcf8bfc8eb0c67ba01658c2f6da37631784b1.jpg)
 
 [Village Bell-Ringer](https://web.archive.org/web/20161222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Village+Bell-Ringer) | Art by [David Palumbo](https://web.archive.org/web/20161222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22David+Palumbo%22%5d)
 
@@ -250,7 +250,7 @@ They timed the opening of the window with the banging open of the outer door to 
 
 They hadn't much time. The sun was already kissing the horizon when they arrived back at their camp deep in the Ulvenwald. Each quickly but deliberately strapped on her silver. Of course they always carried one small blade of it—it would be foolish to be completely unprepared—but until recent events there had seemed no need to carry more. Now they found both the need and means to carry nearly all of it with them: silver-tipped arrows, swords, spears, and daggers. The metal gleamed with power.
 
-![](http://media.wizards.com/2016/images/daily/cardart_ISD_Silver-Inlaid-Dagger.jpg)
+![](https://i.ormos.uk/1f/a5/1fa57b79adce6554ad9c632acdc78710f8ad9dbc4d0b8a4a3d35626d71775cad.jpg)
 
 [Silver-Inlaid Dagger](https://web.archive.org/web/20161222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver-Inlaid+Dagger) | Art by [Austin Hsu](https://web.archive.org/web/20161222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Austin+Hsu%22%5d)
 
@@ -262,7 +262,7 @@ His tracks wound around the twisted trees, seeming to say either that he was los
 
 As though in response to Hal's shifting feelings toward the cathar, his tracks shifted too. It became clear when his transformation had taken place, for one moment Hal and Alena were following the boot prints of a man and the next they were tracking the paw prints of a beast. They moved along the lycanthrope's path until abruptly and unexpectedly they came to a crossroads. Hal and Alena eyed the split trail at their feet, visible thanks to the light of the silver moon.
 
-![](http://media.wizards.com/2016/images/daily/cardart_ISD_Paraselene.jpg)
+![](https://i.ormos.uk/9a/80/9a805cc1a9dc39dd6bea3342a54fda197bca390098aeb968dba857b83c9f29dd.jpg)
 
 [Paraselene](https://web.archive.org/web/20161222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paraselene) | Art by [Ryan Yee](https://web.archive.org/web/20161222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Ryan+Yee%22%5d)
 
@@ -298,7 +298,7 @@ As though in confirmation of Hal's conclusion, a howl sounded from the Ulvenwald
 
 Entering the wood through the Warins' farm, it was easy to pick up the large, lupine tracks again. They followed the trail past the point where it diverged, this time moving west, deeper into the forest. Hal realized where they were headed: the henge of old Avabruck, the lost capital. It was a place of geists and werewolf scavengers. Perhaps they would face more foes than just the one they were pursuing. As she ran, Hal touched the hilt of her favorite dagger, ready to defend her woods.
 
-![](http://media.wizards.com/2016/images/daily/cardart_ISD_Forest-262.jpg)
+![](https://i.ormos.uk/b3/4a/b34a9dda5d697dad25b163de3a02d5c3490362ee24ff6499241eb052820a93bf.jpg)
 
 Forest | Art by [James Paick](https://web.archive.org/web/20161222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22James+Paick%22%5d)
 
@@ -352,7 +352,7 @@ Alena stared at the ground as they ran, taking in the sight of the boot prints.
 
 "What if the lycanthrope is—" Mrs. Palter's name was caught on Hal's lips because in the moment she was about to speak it, they had crested a hill, from the top of which they were able to see a small clearing. And in that clearing there was what looked to be a makeshift altar made of twisted stone.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_GJoTe8KJtl.jpg)
+![](https://i.ormos.uk/40/d5/40d57d59a33c1320a891e2caf6441e347e9c0d9ac510150916ae7731dbf512b0.jpg)
 
 Art by [Andreas Rocha](https://web.archive.org/web/20161222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Andreas+Rocha%22%5d)
 
@@ -384,7 +384,7 @@ The cathar did not deny it.
 
 Hal doubted that very much. The demon's name, Ormendahl, she had heard it before. And from the stories she knew of it, it was not a demon that a single mausoleum guard, no matter how good-hearted and well-intentioned, could have stopped.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_TkYCOwPqrw.jpg)
+![](https://i.ormos.uk/76/fb/76fb09fbe42204f7be07bf00648d587b28da180101407b384df1a8dc27373843.jpg)
 
 Art by [Min Yum](https://web.archive.org/web/20161222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Min+Yum%22%5d)
 
@@ -412,7 +412,7 @@ As the demonic curse drained from the woman's lifeless limbs, her body deflated,
 
 Before they could act, before they could even communicate their intentions to each other, there was a snarl from the trees to their left. And then one from their right. One behind, two in front. Then all around them they saw glowing yellow eyes, reflecting and tarnishing the light of the silver moon. They were surrounded. How many were there? A dozen, perhaps two.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_h9XsKVPIrA.jpg)
+![](https://i.ormos.uk/00/e0/00e0842f38b40248fb10f4eba3d04292b705ccdc6827d9e2c15a6084887d3673.jpg)
 
 Art by [Scott Murphy](https://web.archive.org/web/20161222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Scott+Murphy%22%5d)
 
@@ -476,7 +476,7 @@ Alena looked to her, daring in her eyes, poised to run, but Hal was unsure of wh
 
 Arlinn Kord darted between the tangled trees. The foolish humans. How could they be so blind? She hoped she would not be forced to kill them one day. They were strong and wild. Characteristics she valued. In another life she might have befriended them. But this was not that life; in this life, Arlinn could not have friends.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_Domal7RecD.jpg)
+![](https://i.ormos.uk/3f/71/3f717f77c2b47e25edb253d56b781367f67ecb5bdc0513be3fc0ddd52f3f05c0.jpg)
 
 Art by [Winona Nelson](https://web.archive.org/web/20161222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Winona+Nelson%22%5d)
 

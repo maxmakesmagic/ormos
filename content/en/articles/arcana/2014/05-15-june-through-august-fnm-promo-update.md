@@ -140,4 +140,4 @@ And in August, black mages get another creepy-cool promo!
 
 
 
-[![](http://media.wizards.com/images/magic/daily/footers/JOU/EN_JOU_ArticleFooter_PTPre_Details_Static.png)](https://web.archive.org/web/20140515000000/https://accounts.onlinegaming.wizards.com/)
+[![](https://i.ormos.uk/e2/ee/e2eec093b84e2e7ae28e0f04dd5d4ee91dad5f9330f8787ce316fa65d0465623.png)](https://web.archive.org/web/20140515000000/https://accounts.onlinegaming.wizards.com/)

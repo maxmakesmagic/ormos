@@ -120,7 +120,7 @@ The current Standard format is more diverse than it has been in years. I've alwa
 
 There's something really special about poisoning opponents for me. I can't help but feel some sense of coy happiness every time I win a game with my opponent at some absurdly high life total.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab168_crusader.jpg) 
+![](https://i.ormos.uk/e1/85/e18538e7d6598ca032cfdd6fa5438965888d9e77d93bdfc54d47cf79c7f178e1.jpg)
 
   
 
@@ -140,7 +140,7 @@ In early testing with the deck, I quickly realized that Lashwrithe was the most 
 
 Lashwrithe was so powerful that I started looking into ways to make its effect more redundant. Trigon of Rage seemed like the most obvious inclusion. Trigon of Rage is especially strong with Inkmoth Nexus. Trigon forces your opponents to respect every attack. It's difficult for opponents to win the Inkmoth fight when you're packing a full playset of Virulent Wound. No opponent will have enough removal to weather the storm unless they've got a ridiculous package of six or seven spot removal spells and a playset of Snapcaster Mage. Even then, they're still in a very precarious position.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab168_3Cards1.jpg) 
+![](https://i.ormos.uk/53/10/53102899f351083dbd6fedffd1c8be2e293d0fc6c2edf4acd8c2c22b7dc2b2dd.jpg)
 
   
 
@@ -241,10 +241,10 @@ Here's the deck once I put it all together.
 
 I've played a lot of matches with this deck, but I'd like to share how it plays against Green-White tokens because that's the most commonly played deck on **Magic Online**.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab168_match1Headera.jpg) 
+![](https://i.ormos.uk/a3/fa/a3fa726c65200d27514036adc45786084ecb604db57ef7072f7b2e7bd8478747.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab168_mirran.jpg)
+ ![](https://i.ormos.uk/81/eb/81eb68b0ca487f683a878020140b3fa981174c5149b27ccd10725bf3208b2822.jpg)
 
 I won the roll, went to six cards, and kept Swamp, Inkmoth Nexus, Virulent Wound, Plague Stinger, Doom Blade, and Trigon of Rage. I played my Swamp and passed the turn. My opponent cast a Birds of Paradise and passed the turn. I cast Virulent Wound targeting the Birds of Paradise on my opponent's end step. I drew a Swamp, cast Plague Stinger, and passed the turn. My opponent played a Gavony Township and passed the turn. I drew another Swamp, activated Inkmoth Nexus, and attacked for two poison counters. My opponent cast a Mirran Crusader and passed the turn. I drew a Tribute to Hunger, cast Trigon of Rage, attacked for four poison counters, and passed the turn. My opponent attacked for 4, cast Oblivion Ring on my Trigon of Rage, and passed the turn. I drew a Swamp, played it, activated my Inkmoth Nexus, attacked for two poison, cast Tribute to Hunger targeting my opponent to get rid of the Mirran Crusader, and passed the turn. My opponent had no way to answer Inkmoth Nexus and Plague Stinger, and we were on to Game 2.
 
@@ -253,7 +253,7 @@ Games 2 and 3 with this match-up are basically countdowns to Curse of Death's Ho
 ![](https://i.ormos.uk/17/e2/17e266914a199e757e0eb8bbef150c72fedb2464fad87b73df80357810eaa23e.jpg) 
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab168_elspeth.jpg)
+ ![](https://i.ormos.uk/89/d4/89d47afe527e6401253b35802953c5257ff74dd711c370fa748b5d82cdd490ef.jpg)
 
 I kept 2 Inkmoth Nexus, 3 Swamp, Curse of Death's Hold, and Virulent Wound. My opponent started things off with an Avacyn's Pilgrim. I drew a Victim of Night, cast Virulent Wound on the Avacyn's Pilgrim, and passed the turn. My opponent played a land and cast Birds of Paradise. I drew another Curse of Death's Hold, played a Swamp, and passed the turn. This encouraged my opponent to cast a Hero of Bladehold instead of a Mirran Crusader; I also didn't want to spend a removal spell on a 1-toughness guy past the third turn because I had a pair of Curses to deal with those problems. My opponent bit and cast Hero of Bladehold, and I cast Victim of Night on the end step. I drew a Tezzeret's Gambit, played my third land, cast Tezzeret's Gambit, drew a Trigon of Rage and a Lashwrithe, and passed the turn. My opponent played a Gavony Township, cast Elspeth Tirel, made three tokens, and passed the turn. I drew a third Inkmoth Nexus, played my fourth land, activated an Inkmoth Nexus, attacked my opponent for one poison in the air, cast Trigon of Rage, and passed the turn. My opponent activated Elspeth again, zeroing her out, attacked for 3, cast another Elspeth, and made another three tokens. I untapped and cast Curse of Death's Hold, and my opponent conceded.
 
@@ -263,7 +263,7 @@ I kept 2 Inkmoth Nexus, 3 Swamp, Curse of Death's Hold, and Virulent Wound. My o
 
 It may seem crazy, but the format is REALLY soft to Curse of Death's Hold right now. It's certainly bad against some decks, but against the mirror or token-based decks it really is a haymaker.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab168_curse.jpg) 
+![](https://i.ormos.uk/0f/4e/0f4eb2558470742491b17f4223f9928b855b93cdc38fb0f312680f95d05e5130.jpg)
 
   
 

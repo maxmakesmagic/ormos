@@ -62,7 +62,7 @@ render_recovery:
 ---
 Even without wings and the ability to breathe fire, over 600 competitors clawed their way through the *Dragons of Tarkir* Championship Qualifiers to try to make it into the Finals. Demonstrating true [Battle Mastery](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+Mastery), the sixteen players listed below made it all the way to the Top 8 of their respective events.
 
-![](http://media.wizards.com/2015/mtgo/7-6-2015_battle_mastery.Jpg)
+![](https://i.ormos.uk/99/26/9926eb581a79cd94810c824a4ff64a4448b2fb1953f6bbfa33de245d3d8cffdc.jpg)
 
 [Battle Mastery](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+Mastery) | Art by [Viktor Titov](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B)
 
@@ -78,13 +78,13 @@ The final matches came down to SaucyPizza versus littledarwin (who also made Top
 
 **SaucyPizza**
 
-![](http://www.wizards.com/mtg/images/digital/magiconline/White_Mana.png)![](http://media.wizards.com/2015/mtgo/Green_Mana.png)
+![](http://www.wizards.com/mtg/images/digital/magiconline/White_Mana.png)![](https://i.ormos.uk/90/99/9099bfedcec160740b50e0c65b486c5d449389c327cab509666c1978da11f6f7.png)
 
 **versus**
 
 **littledarwin**
 
-![](http://www.wizards.com/mtg/images/digital/magiconline/Blue_Mana.png)![](http://media.wizards.com/2015/mtgo/Black_Mana.png)![](http://media.wizards.com/2015/mtgo/Red_Mana.png)
+![](http://www.wizards.com/mtg/images/digital/magiconline/Blue_Mana.png)![](https://i.ormos.uk/8b/34/8b34bf87d15c73991c17948e1da5a95e7003d2830154bc0a640894c93e2456b1.png)![](https://i.ormos.uk/81/92/8192e493ed328bcfa4fdde3189b1cbb0733ac7a03eda7eca7df2ae703cb4f07a.png)
 
 * * *
 
@@ -96,73 +96,73 @@ Did SaucyPizza bolster to victory? Did littledarwin's deck have enough removal t
 
 **Game One**
 
-![](http://media.wizards.com/2015/mtgo/Limited_Game-1_Turn-3.png)
+![](https://i.ormos.uk/75/32/7532edcd9bb4c577c25826e8924446e215f76320e55dbcfbb433c39fe1782de6.png)
 
 SaucyPizza got off to a nice start thanks to [Sandsteppe Outcast](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandsteppe+Outcast) and his Spirit sidekick. Luckily, littledarwin already had a key component of the combo machine on the field: [Shambling Goblin](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Goblin). By casting [Merciless Executioner](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merciless+Executioner) and sacrificing [Shambling Goblin](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Goblin), littledarwin was able to force SaucyPizza to sacrifice the Spirit token. Regardless of which creature was chosen, both of SaucyPizza's creatures only had one toughness, so the [Sandsteppe Outcast](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandsteppe+Outcast) also fell to littledarwin's [Shambling Goblin](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Goblin).
 
-![](http://media.wizards.com/2015/mtgo/Limited_Game-1_Turn-5.png)
+![](https://i.ormos.uk/cc/bf/ccbfba41cad9bea0bec599119c9fa5eb7f07ca2a6be4d2b8854f7d234efae606.png)
 
 Unfortunately for littledarwin, the lone [Merciless Executioner](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merciless+Executioner) looked less impressive two turns later once SaucyPizza was able to get two big threats onto the field: [Daghatar the Adamant](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daghatar+the+Adamant) and [Arashin Foremost](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arashin+Foremost). To make matters worse for littledarwin, [Arashin Foremost](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arashin+Foremost) entered the battlefield after [Daghatar the Adamant](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daghatar+the+Adamant), giving [Daghatar](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=391815) double strike. With [Merciless Executioner](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merciless+Executioner) tapped, littledarwin was able to get in 8 points of damage.
 
-![](http://media.wizards.com/2015/mtgo/Limited_Game-1_Turn-5-2.png)
+![](https://i.ormos.uk/1e/20/1e200b14ae6805ec5e7a342c1dbcdcc70d5d3709167c848dd0ce683c8e54d170.png)
 
 With the ability to move +1/+1 counters around at will, littledarwin decided [Daghatar](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=391815) was too dangerous and used [Sarkhan's Rage](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan%27s+Rage) to destroy it.
 
-![](http://media.wizards.com/2015/mtgo/Limited_Game-1_Turn-6.png)
+![](https://i.ormos.uk/5b/ae/5bae0ef65284dc58ce39f7dedbf449158ac9904f35b16aed60a72f902d6422f9.png)
 
 On turn six, SaucyPizza attacked with [Arashin Foremost](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arashin+Foremost) and a manifest creature. Littledarwin moved to trade with [Merciless Executioner](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merciless+Executioner). But wait. SaucyPizza starts tapping lands.
 
-![](http://media.wizards.com/2015/mtgo/Limited_Game-1_Turn-6-2.png)
+![](https://i.ormos.uk/1e/ab/1eaba59fcd754e08de53bbf38be18788dbac51eae7f11715de30f1e73f516cb5.png)
 
 Oh no! It was a cleverly disguised [Feral Krushok](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Krushok) all along.
 
-![](http://media.wizards.com/2015/mtgo/Limited_Game-1_Turn-7.png)
+![](https://i.ormos.uk/fa/7f/fa7f2c7ca47edaedd3f3c9c2b19fef75ae869cc47d23282304fd7af28fb24dc7.png)
 
 Once the huge green Beast was on the field, all it took was a [Silkwrap](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silkwrap) on littledarwin's sole defense to seal the win.
 
 **Game Two**
 
-![](http://media.wizards.com/2015/mtgo/Limited_Game-2_Turn-3.png)
+![](https://i.ormos.uk/b1/c1/b1c1a099719ca045a32beecc41ab08911e81a9781f1721580b587d0ba6092ec2.png)
 
 Game Two started out a bit slower than Game One. By turn three, more than half the creatures on the field were morphs, and not much damage had been done—SaucyPizza managed to deal 3 damage with the [Dromoka Warrior](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka+Warrior).
 
-![](http://media.wizards.com/2015/mtgo/Limited_Game-2_Turn-4-2.png)
+![](https://i.ormos.uk/b9/7f/b97f9adfdcdacd8a33d8a41131993609f177ceff1dac483fd71c5444d6b39b8e.png)
 
 Littledarwin attacked with a morph creature, which was then blocked by SaucyPizza's morph. Lands tapped and littledarwin's morph flipped to reveal itself as an [Atarka Efreet](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atarka+Efreet). It was a pretty slick maneuver, resulting in the creatures trading in combat and [Atarka Efreet](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atarka+Efreet) pinging the [Dromoka Warrior](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka+Warrior) for one damage, destroying it.
 
 Littledarwin's turn ended with a field devoid of creatures. Depending on what SaucyPizza had in-hand, the tide might have turned in Pizza's favor.
 
-![](http://media.wizards.com/2015/mtgo/Limited_Game-2_Turn-4-3.png)
+![](https://i.ormos.uk/0f/40/0f40a792675cfc91089d13f8cf67e836336acb4ac39fd7b2b4944516fff1adfd.png)
 
 [Ojutai Exemplars](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ojutai+Exemplars) was a pretty good card to have in-hand. After the [Exemplars](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=394638) landed on the scene, the turn passed to littledarwin. In an attempt to prepare for the bomb that had just landed on the field in the form of three exercising monks, littledarwin used [Tormenting Voice](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormenting+Voice), discarding [Dutiful Attendant](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dutiful+Attendant) and drawing two cards. To get some mana ramp and/or a creature in a pinch, littledarwin also played a [Kolaghan Monument](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kolaghan+Monument).
 
-![](http://media.wizards.com/2015/mtgo/Limited_Game-2_Turn-5.png)
+![](https://i.ormos.uk/a9/22/a922ab3d385be3f08246e2a189070689ae4e187439e0f77f88651707d5f2808f.png)
 
 The [Exemplars](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=394638) began to do what they do best: select great effects from a bulleted list every time SaucyPizza cast a spell. [Soul Summons](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Summons) allowed the [Exemplars](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=394638) to gain first strike and lifelink until end of turn. SaucyPizza attacked with the [Exemplars](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=394638), regaining 4 life.
 
-![](http://media.wizards.com/2015/mtgo/Limited_Game-2_Turn-6.png)
+![](https://i.ormos.uk/50/ec/50ecc99fdc0e9040011b0dfe2c9e811fc1ad2fc1916cd48ac06e3f3c5166ddae.png)
 
 Littledarwin cast [Sarkhan's Rage](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan%27s+Rage) to take out the [Ojutai Exemplars](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ojutai+Exemplars) and passed the turn. SaucyPizza responded by bolstering the [Lightwalker](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightwalker), giving it flying in the process. After that, Saucy attacked with everything for 7, bringing littledarwin's life total down to 5.
 
-![](http://media.wizards.com/2015/mtgo/Limited_Game-2_Turn-7.png)
+![](https://i.ormos.uk/46/db/46db1a9b85c81b46c07acaa9f3174707bcb80f4aebda6d112491b177671f6d75.png)
 
 At the beginning of turn seven, littledarwin's deck began to show off its combo potential. [Swift Warkite](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swift+Warkite)'s ability allowed littledarwin to return [Dutiful Attendant](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dutiful+Attendant) to the battlefield and attack with it.
 
-![](http://media.wizards.com/2015/mtgo/Limited_Game-2_Turn-8.png)
+![](https://i.ormos.uk/2b/bc/2bbc9461c8bdb573694df03019bf9c8e3c6e7ae7665f8ea4e9bd7302a90461cb.png)
 
 SaucyPizza attacked with [Lightwalker](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightwalker), forcing littledarwin to trade [Swift Warkite](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swift+Warkite) to stay in the game. SaucyPizza cast [Wildcall](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildcall) for two mana, to manifest and put two +1/+1 counters onto the new manifest creature.
 
-![](http://media.wizards.com/2015/mtgo/Limited_Game-2_Turn-9.png)
+![](https://i.ormos.uk/00/d4/00d4eca0ebe6fb39002c13ff337240c70c757965ffe6cf7231bad569be7ccd48.png)
 
 Littledarwin responded by using Draconic Roar to destroy the 2/2 Manifest, then cast [Dutiful Attendant](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dutiful+Attendant) and [Merciless Executioner](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merciless+Executioner), allowing littledarwin to sacrifice the [Attendant](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=394561) to retrieve [Swift Warkite](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swift+Warkite) from the graveyard.
 
 SaucyPizza cast a morph creature face down and passed the turn. Littledarwin continued to combo by playing the retrieved [Swift Warkite](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swift+Warkite), and returning [Dutiful Attendant](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dutiful+Attendant) to the battlefield.
 
-![](http://media.wizards.com/2015/mtgo/Limited_Game-2_Turn-9-2.png)
+![](https://i.ormos.uk/39/86/398619307185b005a9c6136120a65f8aaed9c552247152f7dae3b57cc2be0ad7.png)
 
 If littledarwin had gotten the combo machine going quicker, it may have won the game. SaucyPizza was just too far ahead and played the card needed to win the game: [Den Protector](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector). With [Den Protector](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) on the field, SaucyPizza was able to grab [Cached Defenses](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cached+Defenses) from the graveyard, bolster [Den Protector](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) for three, and attack.
 
-![](http://media.wizards.com/2015/mtgo/Limited_Game-2_Final-Board.png)
+![](https://i.ormos.uk/6a/83/6a83a7d3b367e2040ac72cf2d2b998bee16bfc024c2fedd6f5e0fb978cf1df9c.png)
 
 Since creatures with less power than [Den Protector](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) can't block it, nothing stood in the way of SaucyPizza winning the match.
 
@@ -269,7 +269,7 @@ Check out SaucyPizza's winning decklist below.
 
 **Fastfake**
 
-![](http://www.wizards.com/mtg/images/digital/magiconline/White_Mana.png)![](http://media.wizards.com/2015/mtgo/Black_Mana.png)![](http://media.wizards.com/2015/mtgo/Green_Mana.png)
+![](http://www.wizards.com/mtg/images/digital/magiconline/White_Mana.png)![](https://i.ormos.uk/8b/34/8b34bf87d15c73991c17948e1da5a95e7003d2830154bc0a640894c93e2456b1.png)![](https://i.ormos.uk/90/99/9099bfedcec160740b50e0c65b486c5d449389c327cab509666c1978da11f6f7.png)
 
 **versus**
 
@@ -287,93 +287,93 @@ Both competitors in the Standard Championship Finals aimed to win the game with 
 
 **Game One**
 
-![](http://media.wizards.com/2015/mtgo/Standard_Game-1_Turn-2.png)
+![](https://i.ormos.uk/8e/90/8e909c1a24a8a7084958d81b04a9bc86ec2f0f763e0886b0bef381c6b91e6b77.png)
 
 Fastfake ended turn two in pretty great shape, [Thoughtseizing](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=373632) a [Whisperwood Elemental](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental) from Matter\_Mixer and casting [Warden of The First Tree](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+The+First+Tree) to add insult to injury.
 
-![](http://media.wizards.com/2015/mtgo/Standard_Game-1_Turn-3.png)
+![](https://i.ormos.uk/db/01/db01b27bf4d74e76afb70b264fde190a019515d66d7bbaf1ffb290344e9691f3.png)
 
 Matter\_Mixer cast a [Sylvan Caryatid](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid), buying some time and mana ramp with the hexproof defender.
 
-![](http://media.wizards.com/2015/mtgo/Standard_Game-1_Turn-3-2.png)
+![](https://i.ormos.uk/93/86/93861dfcfa100dca41bf89be113538c6ff0495df0b7a24e3cd724806f918b3b5.png)
 
 With no real threats on the field yet, Fastfake attacked into Matter\_Mixer's two creatures with [Warden of the First Tree](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+First+Tree) (a 3/3 Human Warrior thanks to its first ability). Seemingly in need of the mana generation, Matter\_Mixer declared no blockers and took 3 damage, dropping to 17 life. Fastfake cast a second [Sylvan Caryatid](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) and fetched a Forest with [Wooded Foothills](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wooded+Foothills). Again, Fastfake attacked into the growing group of [Caryatids](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=373624), and Matter\_Mixer continued to hold back blockers. It would seem that Matter\_Mixer was biding time, waiting to use all of that mana for something big.
 
-![](http://media.wizards.com/2015/mtgo/Standard_Game-1_Turn-4.png)
+![](https://i.ormos.uk/17/ed/17ed71d723b9971cdbd1f201adf00e8be7b45307e316c1ae2a572edce954e24d.png)
 
 It began to look like Matter\_Mixer was experiencing quite the opposite, however. Despite scrying with multiple [Temple of Abandon](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Abandon)s, nothing dropped onto the field that threatened [Warden of the First Tree](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+First+Tree).
 
-![](http://media.wizards.com/2015/mtgo/Standard_Game-1_Turn-5.png)
+![](https://i.ormos.uk/a3/2f/a32f9bbf375979c89fac56947c62a9423e3228ad41f8f36c776bd5d02d861b49.png)
 
 Without a creature to pour green mana into, and with Fastfake pumping the [Warden](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=391954) with a combination of [Abzan Charm](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm)s and its own abilities, the match was over before it had much of a chance to begin.
 
 **Game Two**
 
-![](http://media.wizards.com/2015/mtgo/Standard_Game-2_Turn-2.png)
+![](https://i.ormos.uk/ff/aa/ffaa1d685835332878d43e96b9779405806eec6c66866a4469809ff40eea3c47.png)
 
 In Game Two, Matter\_Mixer played first and started the match out exactly the way Green-Red Devotion wants to: with an [\[autocard\]Elvish Mystic](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%5Bautocard%5DElvish+Mystic) on the field. With a match completed, Fastfake knew that Matter\_Mixer was bringing lots of green creatures and had sideboarded in some [\[autocard\]Self-Inflicted Wound](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%5Bautocard%5DSelf-Inflicted+Wound)s to deal with them.
 
-![](http://media.wizards.com/2015/mtgo/Standard_Game-2_Turn-23.png)
+![](https://i.ormos.uk/f4/7b/f47b705af6e42cd71056addf6b936e049ba6ff3c221efe9f218edbf37bbf0aaa.png)
 
 Matter\_Mixer didn't skip a beat after losing the [Elvish Mystic](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic). By unmorphing a [Rattleclaw Mystic](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rattleclaw+Mystic), Mixer was able to cast both a [Sylvan Caryatid](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) and another [Elvish Mystic](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) with only two Forests on the field. With a potential for six mana on turn three, Matter\_Mixer was in a promising place.
 
-![](http://media.wizards.com/2015/mtgo/Standard_Game-2_Turn-3-2.png)
+![](https://i.ormos.uk/c1/aa/c1aa35cdc96f427a1c4f2b170f367a196c9bf5e755a7399665b83bebe7104de6.png)
 
 Unfortunately, Fastfake was doing a good job of [Thoughtseizing](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=373632) anything away that Matter\_Mixer might use that mana for, like [Ugin, the Spirit Dragon](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon). [Fleecemane Lion](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) also made an appearance. Matter\_Mixer only had a few more turns before the [Lion](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=373562) would become monstrous and be much harder to deal with.
 
-![](http://media.wizards.com/2015/mtgo/Standard_Game-2_Turn-4.png)
+![](https://i.ormos.uk/ca/94/ca94cf79b876b59502accab4d4ac24c31b050509a53ebe3edccd25ed3496e952.png)
 
 Matter\_Mixer was finally able to wade through the sea of removal to cast [Polukranos, World Eater](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater). If [Polukranos](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=373549) could make it one more turn, it could become monstrous and clear the board, getting rid of the troublesome [Fleecemane Lion](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion), and setting up Matter\_Mixer for a devastating attack. . .
 
-![](http://media.wizards.com/2015/mtgo/Standard_Game-2_Turn-4-2.png)
+![](https://i.ormos.uk/fd/17/fd1748d1cb5bb4b3f0483e0d2377ad2bd953e55676f4e64b83f50805b8380dd2.png)
 
 . . .but Fastfake had an [Ultimate Price](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ultimate+Price).
 
-![](http://media.wizards.com/2015/mtgo/Standard_Game-2_Turn-5.png)
+![](https://i.ormos.uk/4e/72/4e724784036b1fd8f0690f02d10d8e5980a115e1941d36356a6702f2480f6320.png)
 
 While it wasn't a [Polukranos](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=373549), the newly cast [Arbor Colossus](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Colossus) would be able to do some damage if it managed to stay on the field for long.
 
-![](http://media.wizards.com/2015/mtgo/Standard_Game-2_Turn-6.png)
+![](https://i.ormos.uk/b5/94/b59477d3c640e69dd15a60acc44a139adf8eb6ee141ab648460a0eab0f54b449.png)
 
 The [Colossus](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=373740) became monstrous mid-attack, swinging in for 9 damage. Fastfake took the hit, dropping to 7 life. With Matter\_Mixer at 10 life (after taking a hit from [Warden of the First Tree](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+First+Tree)) and Fastfake at 7, it was looking like a close match.
 
-![](http://media.wizards.com/2015/mtgo/Standard_Game-2_Turn-7.png)
+![](https://i.ormos.uk/95/13/951345cae7388a6774b78154ccfd5eac17eda90b3509ef7be59492d0876ae723.png)
 
 Things were looking promising for Matter\_Mixer as a [Xenagos, the Reveler](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+the+Reveler) resolved.
 
-![](http://media.wizards.com/2015/mtgo/Standard_Game-2_Turn-7-2.png)
+![](https://i.ormos.uk/a2/7e/a27e62d3360beab88689080fb2202f0de9a9116d298d7ef1e263de3b306688db.png)
 
 Fastfake made the [Fleecemane Lion](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) monstrous in order to soak up an attack from [Arbor Colossus](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Colossus), but [Rattleclaw Mystic](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rattleclaw+Mystic) and a hasty Satyr were able to make it through for 4 damage, bringing Fastfake to 3 life.
 
-![](http://media.wizards.com/2015/mtgo/Standard_Game-2_Turn-7-3.png)
+![](https://i.ormos.uk/e4/08/e40878d78d20aaf9b3c6cf9afa14f4e5b03a2dbf65fc1e5ba259d6f933960135.png)
 
 Luckily, the [Warden](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=391954) has a lot of potential for life gain.
 
-![](http://media.wizards.com/2015/mtgo/Standard_Game-2_Turn-7-4.png)
+![](https://i.ormos.uk/69/a2/69a270fa67b47d0060b1cb0b731c9df7b98418c809cb70e81635db12eec003ef.png)
 
 With a well-timed [Dromoka's Command](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command), the [Rattleclaw Mystic](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rattleclaw+Mystic) was forced to fight [Warden of the First Tree](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+First+Tree). With the [Warden](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=391954) already in combat with [Sylvan Caryatid](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid), both creatures were destroyed, and Fastfake gained 8 life from the exchange.
 
-![](http://media.wizards.com/2015/mtgo/Standard_Game-2_Turn-9.png)
+![](https://i.ormos.uk/d9/6f/d96ffb6f6e8163092713f17655ff1f2eb82db84c548844b4b1d5e5dea4f37eb1.png)
 
 Fastfake would still have to get through for 10 damage for a win. With Matter\_Mixer's ever-growing army of Satyrs, it was getting to be a more difficult proposition by the turn.
 
-![](http://media.wizards.com/2015/mtgo/Standard_Game-2_Turn-10.png)
+![](https://i.ormos.uk/97/9a/979a8cf6a6905c6b3e540e16e8221555018fdd6fbf055cc9c5c668223771e099.png)
 
 The longer the match went, the bigger the [Warden](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=391954) was able to grow. With so much life gain potential, a finishing blow from Matter\_Mixer was looking less and less likely.
 
-![](http://media.wizards.com/2015/mtgo/Standard_Game-2_Turn-10-2.png)
+![](https://i.ormos.uk/45/99/459934c581f3dcb60a61351a63b451b193c3f070f13c6ec41cc57d2391333067.png)
 
 With this in mind, Matter\_Mixer moved to destroy the [Warden](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=391954), then rebuild the Satyr army with [Xenagos](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=373502).
 
-![](http://media.wizards.com/2015/mtgo/Standard_Game-2_Turn-10-3.png)
+![](https://i.ormos.uk/92/18/9218b742e7f347a2362716db9eeecbbddcc64351667437e8b6ea0a2aff2c66ce.png)
 
 But the [Warden](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=391954) grew bigger still!
 
-![](http://media.wizards.com/2015/mtgo/Standard_Game-2_Turn-11.png)
+![](https://i.ormos.uk/2d/a8/2da8ab8de381917bf512c40acb6aaae4082d5d5b7234032d8837ffc7fd713435.png)
 
 Matter\_Mixer cast [Whisperwood Elemental](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental), which was quickly destroyed by [Self-Inflicting Wound](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Self-Inflicting+Wound).
 
-![](http://media.wizards.com/2015/mtgo/Standard_Game-2_Final-Board.png)
+![](https://i.ormos.uk/db/02/db02cbb07b10dbbd246c18eea2ef631cb83a70b650ea45071aa892bdf33e5a41.png)
 
 With nothing but a morph and a manifest creature to block, [Warden of the First Tree](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+First+Tree) trampled across for the win!
 

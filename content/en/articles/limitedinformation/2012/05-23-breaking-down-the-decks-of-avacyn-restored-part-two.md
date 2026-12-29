@@ -89,13 +89,13 @@ Because of black's lack of depth in *Avacyn Restored*, a lot of players are simp
 
 What Kind of a Mono-Black Deck are You Drafting?
 
-![](http://media.wizards.com/images/magic/daily/li/li196_mcduffie.jpg)
+![](https://i.ormos.uk/42/9e/429ee344e3656b15bedf9e3f68e6ca2db066200ffb13a09ae78f328b16302eab.jpg)
 
 At [Pro Tour *Avacyn Restored*](/en/events/2012/ptavr12/angels-carry-hayne-to-miraculous-victory) in Barcelona, [Grand Prix Dallas Top 8](https://web.archive.org/web/20120523000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpdal11/welcome#2) competitor Korey McDuffie wound up drafting mono-black in both of his drafts. The result? A 2–1 finish with a strong, but very familiar-looking Mono-Black Control deck followed by a 3–0 with an aggressive Mono-Black Beatdown deck that was unlike anything I had seen up until that point.
 
 When [I interviewed Korey at the event](/en/events/2012/ptavr12/feature-drafting-mono-black-with-korey-mcduffie), he explained that "The most important thing to know (about drafting Mono-Black) is that there are two kinds of Mono-Black decks: aggro decks (featuring cards like [Soulcage Fiend](https://web.archive.org/web/20120523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulcage+Fiend)), and control."
 
-![](http://media.wizards.com/images/magic/daily/li/li196_sou.jpg)
+![](https://i.ormos.uk/6a/d7/6ad7b3ead8f57029934812c42467a2080d03be7cf373ababfc5232d784de6442.jpg)
 
 [Soulcage Fiend](https://web.archive.org/web/20120523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulcage+Fiend) | Art by [Jason A. Engle](https://web.archive.org/web/20120523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Jason+A.+Engle%22%5D)
 
@@ -107,7 +107,7 @@ Two-Drops Matter
 
 Because there are so few 2-casting-cost creatures in *Avacyn Restored*, you need to place a priority on drafting them. So while [Crypt Creeper](https://web.archive.org/web/20120523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crypt+Creeper) might not be the flashiest card in the set, it's one of only two common black 2-cost creatures in all of *Avacyn Restored,* and thus an important piece in most Mono-Black decks.
 
-![](http://media.wizards.com/images/magic/daily/li/li196_but.jpg)
+![](https://i.ormos.uk/f6/19/f619b3e8847f38112c9848c725aa2424f404da3d61b8f0b6352e17fa2df600d3.jpg)
 
 [Butcher Ghoul](https://web.archive.org/web/20120523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+Ghoul) | Art by [Christopher Moeller](https://web.archive.org/web/20120523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Christopher+Moeller%22%5D)
 
@@ -123,7 +123,7 @@ Removal
 
 There isn't very much good removal in *Avacyn Restored*. Because of this, decks like Blue-Green Soulbond, which require multiple creatures to live through every combat step, are able to thrive.
 
-![](http://media.wizards.com/images/magic/daily/li/li196_bar.jpg)
+![](https://i.ormos.uk/9b/19/9b19bde89e1e6ee2ab1a610f690ab54eb93e4a5121700f4986072992278471cf.jpg)
 
 [Barter in Blood](https://web.archive.org/web/20120523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barter+in+Blood) | Art by [Eric Deschamps](https://web.archive.org/web/20120523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Eric+Deschamps%22%5D)
 
@@ -143,7 +143,7 @@ Sacrificing Your Own Creatures For Fun and Profit; or, If He Dies, He Dies
 
 In addition to undying creatures like [Butcher Ghoul](https://web.archive.org/web/20120523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+Ghoul) and [Evernight Shade](https://web.archive.org/web/20120523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evernight+Shade), which serve as the backbone for most successful Mono-Black decks, there are also cards like [Undead Executioner](https://web.archive.org/web/20120523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undead+Executioner) and [Maalfeld Twins](https://web.archive.org/web/20120523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maalfeld+Twins) that have extremely strong effects when they die.
 
-![](http://media.wizards.com/images/magic/daily/li/li196_maa.jpg)
+![](https://i.ormos.uk/eb/b4/ebb43907cb56c9883a860f03f1a6dd82a6af3e4b58d1738a0174c98e28e66dd9.jpg)
 
 [Maalfeld Twins](https://web.archive.org/web/20120523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maalfeld+Twins) | Art by [Mike Sass](https://web.archive.org/web/20120523000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Mike+Sass%22%5D)
 

@@ -194,7 +194,7 @@ Of course, there are many other build-around cards just waiting for you to draft
 
 ## *Chromatic Cube* Card Lists
 
-![White mana symbol](https://media.wizards.com/2023/images/daily/w.png) 
+![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png)
 
 ## White
 
@@ -328,7 +328,7 @@ Werefox Bodyguard
 
 White Sun's Twilight
 
-![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png) 
+![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)
 
 ## Blue
 
@@ -456,7 +456,7 @@ One with the Multiverse
 
 Twining Twins
 
-![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png) 
+![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png)
 
 ## Black
 
@@ -582,7 +582,7 @@ Virtue of Persistence
 
 Invasion of Fiora
 
-![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png) 
+![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png)
 
 ## Red
 
@@ -716,7 +716,7 @@ Decadent Dragon
 
 Alchemist's Gambit
 
-![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png) 
+![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)
 
 ## Green
 
@@ -848,7 +848,7 @@ Virtue of Strength
 
 Mosswood Dreadknight
 
-![Multicolor mana symbol](https://media.wizards.com/2023/images/daily/m.png) 
+![Multicolor mana symbol](https://i.ormos.uk/2a/97/2a97defb489e4ff041a63dce36105cc33b49287e05fe8b2c730b3fcc64797a49.png)
 
 ## Multicolor
 
@@ -1070,7 +1070,7 @@ Omnath, Locus of All
 
 The Kami War
 
-![Colorless mana symbol](https://media.wizards.com/2023/images/daily/c.png) 
+![Colorless mana symbol](https://i.ormos.uk/fc/45/fc4507da4f96118212fc60b894ed6a5b047187a639dd06251c70fcc30216a4df.png)
 
 ## Colorless
 
@@ -1158,7 +1158,7 @@ Chromatic Orrery
 
 Portal to Phyrexia
 
-![Land mana symbol](https://media.wizards.com/2023/images/daily/l.png) 
+![Land mana symbol](https://i.ormos.uk/34/e1/34e1c1e6f70284fe8d98056a4725a5c1b8c40449a1e80027a03cc98769152553.png)
 
 ## Land
 

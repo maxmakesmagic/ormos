@@ -72,7 +72,7 @@ The *Magic* World Championship looms large, taking place in Seattle during PAX P
 
 All eyes will be on 21-year-old Shahar Shenhar as he attempts to win this tournament for the third year in a row. Since breaking through onto the Pro Tour five years ago, Shenhar has established himself as one of the bright young stars of the game with multiple Grand Prix victories, the two World Championship titles, and Platinum status in the Pro Player's Club year in and year out.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20150814_shehar_article.png)
+![](https://i.ormos.uk/b1/3f/b13f3cebf017630028da69f2a92b3e353b6fc5d6d6879196596b77b1035440ab.png)
 
 It does not seem that long ago that I was interviewing him after his Pro Tour debut at *Magic* Weekend in Paris during the 2011 season. Just seventeen years old at the time, Shenhar finished 38th at the Pro Tour and also finished 50th in the Grand Prix that took place that same weekend. He made what would turn out to be a portentous statement when I asked him about playing at that level for the first time.
 
@@ -126,7 +126,7 @@ Shenhar has had some success at the Pro Tour despite not having a Top 8 at that 
 
 In the finals, Shenhar was facing down Reid Duke, who was in the process of writing a dream ending to his own tournament. At the previous year's tournament, Duke had finished dead last and vowed to capitalize on that experience and turn things around the following World Championship. It looked like he was going to achieve that goal, as he tore through the Modern field with his Hexproof Auras deck that nobody seemed prepared for. Up two games to none against Shenhar in the finals, it looked like he was going to have his happy ending.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20150814_2013WCfinals.jpg)
+![](https://i.ormos.uk/17/66/17665cb9890cde6540b4c9531d8a80bb53cc5d9225c90050e7a4a5a0471f03f3.jpg)
 
 *Shahar Shenhar and Reid Duke, 2013 Magic World Championship Finals*
 
@@ -140,7 +140,7 @@ It wasn't long ago that Reid Duke was on that list of players without a Pro Tour
 
 The following season, Shahar repeated as World Champion and really opened the eyes of Hall of Famer-elect Willy Edel, who was one of the players with whom he prepared for the event.
 
-![](http://media.wizards.com/2015/images/daily/2015_edel_newinlineA.png)
+![](https://i.ormos.uk/77/d8/77d8b31419d7acdfffb2f59dccec96637120300512efd3c69a135ea2de8c8253.png)
 
 *Willy Edel*
 
@@ -148,7 +148,7 @@ The following season, Shahar repeated as World Champion and really opened the ey
 
 Shenhar played storybook-ruiner in the finals of that tournament as well. He was facing off against Hall of Famer Patrick Chapin, who had earned his invite to the exclusive tournament by winning Pro Tour *Journey into Nyx*. Chapin referred to the Pro Tour as his qualifier tournament, as his dream for the 20 years since he started following high-level *Magic* had been to be crowned the *Magic* World Champion.
 
-![](http://media.wizards.com/2015/images/daily/2015_chapin_newinlineA.png)
+![](https://i.ormos.uk/23/18/2318cfb700470433fe7f7bb6634497ab98796804fd78b89e8ee589c2a882dac6.png)
 
 *Patrick Chapin*
 
@@ -162,7 +162,7 @@ Even the two most successful players in the history of the game have been impres
 
 "I didn't interact at all with Shahar before the playtesting for the Pro Tour in Vancouver, and was very positively surprised, both by him and Jacob Wilson," said Hall of Famer and seven-time Pro Tour Champion Kai Budde. "I expected them to be very good *Magic* players, but both turned out to be more mature than I expected them to be—especially Shahar, who was very helpful for Constructed testing. He was the guy that figured out that Jeskai should be well positioned. There was one testing series with Jeskai against Green Devotion where the green deck was winning a bunch of games, Shahar stepped in and completely reversed the results by playing the Jeskai deck in a different, way more aggressive way. Overall, there isn't anything bad to say, really."
 
-![](http://media.wizards.com/2015/images/daily/cardart_KTK_Seeker-of-the-Way.jpg)
+![](https://i.ormos.uk/16/e9/16e90c6a13fbba3899a8dec6af0d87fb83b874a614805dfba78977f94cecdfc0.jpg)
 
 [Seeker of the Way](https://web.archive.org/web/20150814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way) | Art by [Craig J Spearing](https://web.archive.org/web/20150814000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Craig+J+Spearing%22%5D)
 

@@ -85,7 +85,7 @@ render_recovery:
 ---
 *Born of the Gods* is here. Sort of. We have previewed ten cards—two full cycles—here in this column over [the last](/en/articles/limitedinformation/2014/01-22-the-nyxborn-five)[two weeks](/en/articles/limitedinformation/2014/01-15-divine-inspiration). For us Limited aficionados (whenever I write "aficionados" I really mean "junkies"), it's that time of the year. It's cold outside here in Seattle, and in many areas of the northern hemisphere. We have drafted the heck out of *Theros* and our eye has begun that familiar wander toward the future. Well kids, the future is revealing itself, and it looks darn sunny. 
 
-![](http://media.wizards.com/images/magic/daily/li/2014/li_wk04_284_cardart_sunbond.jpg)
+![](https://i.ormos.uk/b0/e2/b0e2a753e89cde3441a5b3315aaea83d59baf1d792466cf3fb8e1f62cc7eba63.jpg)
 
 [Sunbond](https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunbond) | Art by [Noah Bradley](https://web.archive.org/web/20140129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Noah%20Bradley%22%5D)
 
@@ -127,7 +127,7 @@ I get as excited as anyone for new sets, cards and mechanics. But I feel a level
 
 It's time for me to don my pointed hat and badge. It's time for the Fun Police.
 
-![](http://media.wizards.com/images/magic/daily/li/2014/li_wk04_284_cardart_azoriusarrester.jpg)
+![](https://i.ormos.uk/99/86/99862842e16227b7f3e85105e5b9bdb77520728c61068fb215a13e36bdb34185.jpg)
 
 [Azorius Arrester](https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Arrester) | Art by [Wayne Reynolds](https://web.archive.org/web/20140129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Wayne%20Reynolds%22%5D)
 
@@ -143,7 +143,7 @@ Okay, Fun Police time is done. Some of these cards are so powerful that it's har
 
 Absolutely.
 
-![](http://media.wizards.com/images/magic/daily/li/2014/li_wk04_284_cardart_nessiandemolok.jpg)
+![](https://i.ormos.uk/34/1c/341c9bbf2b35c1fdec64ed14d85ef032406a1a2d7fc4cdb8276ca973a2efa73f.jpg)
 
 [Nessian Demolok](https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Demolok) | Art by [Daarken](https://web.archive.org/web/20140129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Daarken%22%5D)
 
@@ -197,12 +197,12 @@ Until next week,
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Prerelease_Details_Static.png)](https://web.archive.org/web/20140129000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Prerelease_Minisite_Static.png)](https://web.archive.org/web/20140129000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)
+[![](https://i.ormos.uk/d9/de/d9dee39340c1dc658c44fc61577d474844a91b5dde7e5c35b47ae251695e364d.png)](https://web.archive.org/web/20140129000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)[![](https://i.ormos.uk/c7/28/c728dcc2b8b938d3c2486c7d9fdfe8b3ad02f9f69fd4e61ab041f724a5ed8bac.png)](https://web.archive.org/web/20140129000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)
 
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Marshall Sutcliffe](https://i.ormos.uk/5d/fa/5dfa5364ee6ac174ecd91416d0779c2fe37ab231ff2173a809334c164e876cad.jpg)**Marshall Sutcliffe**  
 [@Marshall\_LR](https://twitter.com/marshall_lr)  

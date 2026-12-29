@@ -78,7 +78,7 @@ Previous Story: [Release](/en/articles/magic-story/2016/10-05-release)
 
 The carnarium was crowded, loud, and full of minds. Performers swung on long chains tethered to the ceiling, teeth and spikes gleaming. Jace sat in a middle row, out of range of the acrobats and fire-swallowers, but in the center of the laughter and noise.
 
-![Rakdos Ringleader](http://media.wizards.com/2016/images/daily/cardart_RTR_Rakdos-Ringleader.jpg)
+![Rakdos Ringleader](https://i.ormos.uk/45/4d/454d3a3c23dfc519969f31286dd97309e9be7516c2c79c1c87cb0de17beb8652.jpg)
 
 [Rakdos Ringleader](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Ringleader) | Art by [Jason Felix](https://web.archive.org/web/20161012000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Felix%22%5d)
 
@@ -132,7 +132,7 @@ Ral gave an impatient flick of his hand. "*The experiment performed perfectly. T
 
 Jace saw the electrostatic pattern in Ral's mind, the recorded planeswalk that faded into a distinct patch of nowhere. He felt how much this troubled Ral. No other finding in his experiment had shown this pattern.
 
-![Homing Lightning](http://media.wizards.com/2016/images/daily/cardart_GTC_Homing-Lightning.jpg)
+![Homing Lightning](https://i.ormos.uk/f6/69/f669edcd72c6835b189b17188b84b959d6bbaae70e59173cc31d8800db4f451c.jpg)
 
 [Homing Lightning](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Homing+Lightning) | Art by [Slawomir Maniak](https://web.archive.org/web/20161012000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Slawomir+Maniak%22%5d)
 
@@ -160,7 +160,7 @@ Ral crossed his arms and raised those judgment-brows as high as they would go.
 
 Jace gritted his teeth and said in a low grumble, "This isn't a good time."
 
-![Art by Dave Kendall](http://media.wizards.com/2016/images/daily/storyart_D12_rLBtSchQ08.jpg)
+![Art by Dave Kendall](https://i.ormos.uk/10/00/1000f7f65ad874475627f85a325ec5e811ac60a519cf3ad371edd9a0a6433807.jpg)
 
 Art by [Dave Kendall](https://web.archive.org/web/20161012000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dave+Kendall%22%5d)
 
@@ -306,7 +306,7 @@ Baral nudged at her back with a blade, and she stepped up to a chorus of jeers a
 
 The announcer's voice began as a hush, and built to a manic pitch. "Now, in this historic arena, we come to the final challenge. Now we decide who the greatest of these two famed inventors shall be. Keep your eyes on this match, citizens of Ghirapur, for it will truly define the future of our city and our world. Let the showdown...begin!"
 
-![Fateful Showdown](http://media.wizards.com/2016/images/daily/cardart_KLD_Fateful-Showdown.jpg)
+![Fateful Showdown](https://i.ormos.uk/96/7f/967ffefbe7debeadadf221939bbf034c20eee651669d123ab2af00d4ac69e1f4.jpg)
 
 [Fateful Showdown](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fateful+Showdown) | Art by [Chris Rallis](https://web.archive.org/web/20161012000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rallis%22%5d)
 
@@ -322,7 +322,7 @@ She punched the aether line into the pinion assembly and the thopter came to lif
 
 Tezzeret had already built some silvery crawler of some sort. It unfurled, rising taller than him, displaying an undercarriage of sharp pincers and legs. The crowd clapped furiously. *How did he make that from the provided parts? Is he even* trying *not to cheat?* The thopter orbited Tezzeret, slicing around his head with its stinger. He batted it away effortlessly as he sent the crawler toward her.
 
-![Art by Izzy](http://media.wizards.com/2016/images/daily/storyart_KLD_8nlUF7MXxH.jpg)
+![Art by Izzy](https://i.ormos.uk/e1/f7/e1f7f025f8ee764c8853f72a840bcd64e6a687ed33cde70376744873944c7c2c.jpg)
 
 Art by [Izzy](https://web.archive.org/web/20161012000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Izzy%22%5d)
 
@@ -334,7 +334,7 @@ She battled on, folding components together to create radical new designs. But n
 
 She turned to dash back to her container, but a pointed metal limb stabbed into the floor beside her, and she fell. She looked up, and saw a newly-created crablike automaton, her thopter skewered on its leg. The thopter fluttered its wings weakly, and went dead.
 
-![Art by Izzy](http://media.wizards.com/2016/images/daily/storyart_KLD_c8HSv9Umqy.jpg)
+![Art by Izzy](https://i.ormos.uk/66/1c/661c427b404e26c9298a26328e7559008b618dcad74435903e5c52a092978b6d.jpg)
 
 Art by [Izzy](https://web.archive.org/web/20161012000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Izzy%22%5d)
 
@@ -386,7 +386,7 @@ Chandra tore the ball of fire in two, and both her fists went ablaze. "Nobody sa
 
 A host of illusions dissolved behind Chandra, and one by one, a team of Planeswalkers emerged.
 
-![Dramatic Reversal](http://media.wizards.com/2016/images/daily/cardart_KLD_Dramatic-Reversal.jpg)
+![Dramatic Reversal](https://i.ormos.uk/f9/63/f963712f967e5bb59b7204e3aa5c4247eaf0269f4c93fcd91c5275ecd97343db.jpg)
 
 [Dramatic Reversal](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dramatic+Reversal) | Art by [Eric Deschamps](https://web.archive.org/web/20161012000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 
@@ -398,7 +398,7 @@ After a moment of silence, the crowd came to their feet with a cacophony of shou
 
 "*Blow up metal things*," Chandra thought. "*Got it*."
 
-![Art by Raymond Swanland](http://media.wizards.com/2016/images/daily/storyart_KLD_FOGqJ1evN7.jpg)
+![Art by Raymond Swanland](https://i.ormos.uk/04/50/0450535f6a6353693769e192d387d1c51698ee047eb02e5488504e5b1481956a.jpg)
 
 Art by [Raymond Swanland](https://web.archive.org/web/20161012000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raymond+Swanland%22%5d)
 
@@ -446,7 +446,7 @@ She opened her mouth, and her eyes blurred, and all that spilled out of her was,
 
 Her mother murmured something comforting into her hair, pulled her in, and squeezed her close.
 
-![Cathartic Reunion](http://media.wizards.com/2016/images/daily/cardart_KLD_Cathartic-Reunion.jpg)
+![Cathartic Reunion](https://i.ormos.uk/6b/e1/6be1b845ff4eb858da684873cb97fd675ed87eb1bc310b99a262f57290dae6da.jpg)
 
 [Cathartic Reunion](https://web.archive.org/web/20161012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathartic+Reunion) | Art by [Howard Lyon](https://web.archive.org/web/20161012000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Howard+Lyon%22%5d)
 

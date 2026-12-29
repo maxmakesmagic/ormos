@@ -64,7 +64,7 @@ With Saito still struggling to do anything big, Chung began to execute his game 
 
 "All that cube drafting paid off," Chung said.
 
-![](http://media.wizards.com/2017/events/2017sssc/f_chung.jpg)  
+![](https://i.ormos.uk/e4/27/e427cac7b5322a6d1f0a879381ddc1c95557c144459b69af5b61f0adcbc10cbc.jpg)\
 *Jason Chung* 
 
 Saito, after some deliberation and sideboard, opted to draw first for the second game. He opened the game with [Duress](https://web.archive.org/web/20170108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress), taking [Void](https://web.archive.org/web/20170108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Void) and leaving [Gravedigger](https://web.archive.org/web/20170108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger), [Eyeblight's Ending](https://web.archive.org/web/20170108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eyeblight%27s+Ending), [Torrent of Souls](https://web.archive.org/web/20170108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrent+of+Souls), a Mountain, and a Swamp. [Prismatic Lens](https://web.archive.org/web/20170108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prismatic+Lens) was next, providing some acceleration or—in the case of Saito's third turn—some fixing to cast [Hymn to Tourach](https://web.archive.org/web/20170108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hymn+to+Tourach). The discard spell robbed Chung of [Eyeblight's Ending](https://web.archive.org/web/20170108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eyeblight%27s+Ending) and a Swamp.
@@ -75,7 +75,7 @@ Saito, after some deliberation and sideboard, opted to draw first for the second
 
 [Animate Dead](https://web.archive.org/web/20170108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animate+Dead) brought the [Sengir Autocrat](https://web.archive.org/web/20170108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sengir+Autocrat) back for Saito, which gave him more [Carrion Feeder](https://web.archive.org/web/20170108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Feeder) fodder. [Tragic Slip](https://web.archive.org/web/20170108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tragic+Slip) cleared away one blocker, and after one turn of chump-blocking the 1-mana zombie, Chung picked up his cards in the face of a massive 1-mana titan.
 
-![](http://media.wizards.com/2017/events/2017sssc/f_saito.jpg)  
+![](https://i.ormos.uk/7d/a2/7da21c0f8580e844694646fdc9bfdc2385dda391be35a3d7f4ced4759129a6bf.jpg)\
 *Shin'ya Saito* 
 
 Chung chose to draw for the third and final game, and he showcased an excellent start, with [Night's Whisper](https://web.archive.org/web/20170108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night%27s+Whisper) to dig deeper, discarding [Wonder](https://web.archive.org/web/20170108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder) after his end step. Saito was slow to get on the board, with [Wakedancer](https://web.archive.org/web/20170108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wakedancer) being his first form of pressure, followed up with [Wake of Vultures](https://web.archive.org/web/20170108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wake+of+Vultures). [Gravedigger](https://web.archive.org/web/20170108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger) brought back Chung's discarded [Wonder](https://web.archive.org/web/20170108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder), then traded with the [Wakedancer](https://web.archive.org/web/20170108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wakedancer) on Saito's next attack.
@@ -90,5 +90,5 @@ Of course, while this has been going on, Saito's draw steps—lands—weren't wo
 
 With one more attack, Chung offered the handshake, giving Saito the match, the championship title, and the $6,000 prize that goes with it.
 
-![](http://media.wizards.com/2017/events/2017sssc/sssc_social.jpg)  
+![](https://i.ormos.uk/c4/f9/c4f9e276b019c676e566d02c020aeebb1f83bdd860ad6f9f50ecb9da18872fba.jpg)\
 *Congratulations to Shin'ya Saito, the Super Sunday Series champion!*

@@ -81,7 +81,7 @@ In Round 15, John Asbach was paired against wunderkind Nate Steuer for a win-and
 
 But this time eventual champion Asbach got the upperhand, in front of a crowd of onlookers.
 
-![](http://media.wizards.com/2017/events/gpsj17/Nate-Round-15.jpg)
+![](https://i.ormos.uk/07/20/0720e3f78d2e2a25394859ac40b86cd3ffcdb8094cf3c3e597aebb55dfb6a7c7.jpg)
 
 Asburn held onto the big Red rare [Release the Gremlins](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Release+the+Gremlins) for what felt like forever. He was worried that the card would just rot in his hand without good targets. But then the [Self-Assembler](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Self-Assembler) from Steuer made Asbach perk up in his chair. Maybe this card wouldn’t be so bad after all....
 
@@ -103,7 +103,7 @@ This was a small moment for some, but a big one for finalist Ari Hausman-Cohen. 
 
 You see, he was hoping to play the most mismatched lands on the Grand Prix stream, to make the land-aware crowd of the chat go crazy. His only flaw—video was at Grand Prix Prague this week.
 
-![](http://media.wizards.com/2017/events/gpsj17/Finals---Ari-Hausman-Cohen.jpg)
+![](https://i.ormos.uk/53/bc/53bcd7fb8c89d4254292f2a5990dc4768c6cda1109998759cebb59d8f1c4a1a2.jpg)
 
 But no matter, Hausman-Cohen delivered with some truly odd choices—even his full art lands weren’t the same painting, nor same expansion!
 
@@ -150,4 +150,4 @@ Here’s Asbach, in all his excited glory, talking about how the Top 8 went by d
 > 
 > — Magic Pro Tour (@magicprotour) [January 30, 2017](https://twitter.com/magicprotour/status/825957842695753728)
 
-![](http://media.wizards.com/2017/events/gpsj17/Asbach-Trophy.jpg)
+![](https://i.ormos.uk/d2/2a/d22af59fc6bdb9747b26654198fad8ccfd125e2ff469aa65b2e771d155400957.jpg)

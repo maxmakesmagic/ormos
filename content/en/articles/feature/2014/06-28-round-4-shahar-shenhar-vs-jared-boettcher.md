@@ -73,7 +73,7 @@ World Champion and 14th-ranked Shahar Shenhar is one the youngest yet most succe
 
 15th-ranked Jared Boettcher is similarly young, and he's well on his way to similar success. With four Grand Prix Top 8s this year and a narrow miss at Top 8 at Pro Tour *Journey into Nyx*, Boettcher is a few Pro Points away from mathematically locking up Rookie of the Year regardless of what happens at Pro Tour *Magic* 2015. His rising success through the past months has been nothing short of spectacular, leading him to ride into the feature match area as King of the Hill off his Top 8 at Grand Prix Chicago last weekend. 
 
-![](http://media.wizards.com/2014/events/gpdc14/r4_boettcher.jpg)
+![](https://i.ormos.uk/d4/08/d4087b9278e10a4c90035bd90552ffff7bf1e6a48c98818ec96be349fe11aea9.jpg)
 
 *No. 15 Ranked Player Jared Boettcher* 
 

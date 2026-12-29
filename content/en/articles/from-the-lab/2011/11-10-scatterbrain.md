@@ -152,7 +152,7 @@ My mind's hopping all over the place lately. I can't seem to aim its frenetic be
 
 This is what you get for tuning in every week, you know. I reserve the right to slobber forth my internal froth at times. The occasional moments where this whole façade slips, and the random takes over, fueled by stress and deadlines. As for those who might have stumbled into "my diabolical laboratory" from the blistering cold, well, apparently you have no idea what's going on. The skinny is that I usually build three-ish decks of potent combinations and gibber all the while. Usually I'm bound to the most recent release for material, and am occasionally shackled to a theme week.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl168_vedalkenshackles.jpg) 
+![](https://i.ormos.uk/02/cf/02cf6dd2b04d3fc2cb9e8bb0aae13f3d059a2c5334e5d32e4435dd57e1c105e2.jpg)
 
 Vedalken Shackles | Art by [Mark Zug](https://web.archive.org/web/20111110000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22mark+zug%22])
 
@@ -160,7 +160,7 @@ With no such cuffs winking from my wrists this week, I am faced with a barren wa
 
 What is this mythic sentence? Well, if I don't quit this insane narrative, you'll never find out, because you've clicked away in annoyance. I'll shut up now, and get on with my decks... the first of which comes at popular request, and stems from [last week's prompt](/en/articles/from-the-lab/2011/11-03-prehistoric). I wrote about a fun morph combo deck that I actually play in real life, but due to a self-imposed restriction (I do things like that) I couldn't reveal the true list. In addition, my list is linked thematically to a film. My hints were pretty bald, and many got it right: It's an *Inception* theme deck. (Although, a side of applesauce to the lone left-field guess of *Being John Malkovich*.)
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl168_inception.jpg) 
+![](https://i.ormos.uk/e4/86/e486ce0cfe7c942a56cfa33e044c9c5cc33c1d3fe213978e04cadb231f93f2c4.jpg)
 
   
 
@@ -222,7 +222,7 @@ The genesis of this combo gave off vivid waves, and I recalled pondering similar
 
 Some choices are obvious, like Sleep, Dream Fracture, and Think Twice. Lonely Sandbar is the beach from the opening scene. Sensei's Divining Top is certainly fun to spin once I've achieved infinite turns (*Will it topple?)*.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl168_senseisdiviningtop.jpg) 
+![](https://i.ormos.uk/0d/1b/0d1b61d7e7f648d475008dcbea8fe32c424c3c121720ea2e2174d93c62a3e77e.jpg)
 
 Sensei's Divining Top | Art by [Michael Sutfin](https://web.archive.org/web/20111110000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22michael+sutfin%22])
 
@@ -324,7 +324,7 @@ I've decided to run another contest, for a multitude of reasons. You all seem to
 
 Just like the last time I announced one, I will present a choice between two contest ideas, and if either of them strikes your fancy, you might vote in the poll below. The first contest contestant (...) is coming off two consecutive defeats: the Collector Number contest! As I have previously described it: "Pick two collector numbers. (The collector numbers can be found near the bottom of each **Magic** card.) Build a deck using only those two collector numbers. For special notice, use only one collector number."
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl101_number.jpg) 
+![](https://i.ormos.uk/4f/c6/4fc60ad34b94672bada583c7d9e949708fd9dad3ccf4542f5571d10893bd6c5d.jpg)
 
   
 

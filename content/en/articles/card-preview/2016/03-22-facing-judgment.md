@@ -73,7 +73,7 @@ Innistrad has gone mad in basically every sense possible. Flights of blood-tinge
 
 Simply put, it's a rough time to live on Innistrad.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_ofc6hlDKZb.jpg)
+![](https://i.ormos.uk/40/f7/40f73ae45acd352cd6bcb6a2689419701898086f35ba5819c17ddb273a536cb2.jpg)
 
 Art by [Tyler Jacobson](https://web.archive.org/web/20160322000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bTyler%5d+%5bJacobson%5d)
 

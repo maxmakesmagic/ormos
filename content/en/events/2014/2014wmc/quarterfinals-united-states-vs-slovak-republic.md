@@ -66,7 +66,7 @@ The United States team's stats don't look quite as good as the Slovak Republicâ€
 
 Intriguingly, these teams have already met once in the Swiss, a match the Slovak Republic would like to forget as Team USA used that victory to catapult onto the Sunday stage.
 
-![](http://media.wizards.com/2014/events/2014WMC/qf_slovkia_usa.jpg)
+![](https://i.ormos.uk/94/c9/94c9961804ccd83a29f70ef3e9d4c9c2f6ce282662513e8d6a6118772e13e722.jpg)
 
 *Team Slovak Republic and the United States squared off yesterday, and the Slovak Republic sought a second chance at a win in the quarterfinals.* 
 
@@ -88,7 +88,7 @@ A generally fast match-up, it wasn't much of a surprise when Baeckstrom and Tomc
 
 To start the first, both players took quick mulligans, and the game was just as quick with Baeckstrom finding an early [Aqueous Form](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aqueous+Form) and Tomcani unable to interact with an unblockable heroic creature in any meaningful fashion. A few spells, a few cantrips, and the first game was over in a flash.
 
-![](http://media.wizards.com/2014/events/2014WMC/qf_baeckstrom.jpg)
+![](https://i.ormos.uk/aa/17/aa17254f385dcf1f4fad35aefb63269c1c01b970c0fdd988a53e4952414eeeb0.jpg)
 
 *Baeckstrom and Tomcani's blistering fast match was expected to finish before the middle match even completed a game.* 
 
@@ -102,7 +102,7 @@ Turtenwald jumped to an early lead with a [Doomwake Giant](https://web.archive.o
 
 The board quickly became cluttered, as this match-up often does, since both players found [Whip of Erebos](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos) and Coursers. However, Guldan, with Matej Zadlkaj perched on his shoulder, was quickly gaining an advantage with the only [Pharika, God of Affliction](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pharika%2C+God+of+Affliction) in play. With Nykthos powering up his mana, Guldan's board position began to improve almost exponentially.
 
-![](http://media.wizards.com/2014/events/2014WMC/qf_guldan.jpg)
+![](https://i.ormos.uk/f9/e9/f9e90f4d471f722fd36be0d03dcd4fcbe854eac6c51df950a674c21c820c7dc4.jpg)
 
 *Guldan, along with coach Matej Zatlkaj, look for the best way to maintain their edge over Turtenwald of the USA.* 
 
@@ -138,7 +138,7 @@ Still, Floch was pretty good at sculpting his hand as well, as [Drown in Sorrow]
 
 This was when Oliver revealed his true plan, throwing a [Stoke the Flames](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames) at Floch to begin the burn trail, then following up the following turn with a [Treasure Cruise](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) to refill his grip. For a bad match-up, Oliver sure was navigating the pitfalls effectively. He had Floch down to 14 before the Slovak captain resolved his first [Dig Through Time](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time). Dig dug up another [Drown in Sorrow](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drown+in+Sorrow) and [Jace's Ingenuity](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Ingenuity), but the play that could have turned the match followed.
 
-![](http://media.wizards.com/2014/events/2014WMC/qf_floch.jpg)
+![](https://i.ormos.uk/91/c3/91c36f3ea99f96ca87d19704228eb7e5baa2ecffaf26fdf08da10e50b087e605.jpg)
 
 *Floch looks for the prime times to cast his spells, not wanting to sequence his plays out of order.* 
 

@@ -92,7 +92,7 @@ As we're walking back to the room, I'm thinking about what Rachel just did. Ther
 
 Getting a random stuffed animal that she would have forgotten about 2 hours later wasn't a good ending to her story. She wanted to do something that made this event end memorably. Thinking back, I now realize she took a selfie with all the licorice and posted it to her favorite social media account. Her prize for the day was the story, something that would have value both immediately on social media and later in life as she got to retell the story.
 
-![Tickets](https://media.wizards.com/2018/images/daily/MM20180709_tickets.png)
+![Tickets](https://i.ormos.uk/25/ab/25abc18ee11460eb649e3fb4ba4a6172a5dace50f11cc5e4347327c317a1a2b2.png)
 
 This incident made me think of a memory from my own life. In my youth, I played softball. (Softball is like baseball, but with a larger, softer ball. It's often played by kids in place of baseball.) I was an okay player, but I never particularly excelled at the game. As a hitter, I got to first base about half the time, most often because I got walked (the pitcher threw enough bad pitches that I automatically got to go to first base). I probably hit ten or so doubles during my entire softball career.
 

@@ -54,11 +54,11 @@ render_recovery: []
 ---
 **What Standard Card Has the most Unrealized Potential?**
 
-![](http://media.wizards.com/2014/events/gpla14/QH%20-%20Wily.jpg)
+![](https://i.ormos.uk/32/f0/32f094066267bf89b771546a9cc7cf482a74aecaa20400f5d476a68ecf0b8053.jpg)
 
 ***Willy Edel** – [Purphoros, God of the Forge](https://web.archive.org/web/20141018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purphoros%2C+God+of+the+Forge). Red has a new [Goblin Guide](https://web.archive.org/web/20141018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide) \[Monastery Swiftblade\], and we are seeing a new resurgence of control. Purphoros is positioned well to give red decks reach against control. And gives the midrange match-up inevitability.* 
 
-![](http://media.wizards.com/2014/events/gpla14/QH%20-%20Huey.jpg)
+![](https://i.ormos.uk/eb/f0/ebf0b63daae86fd716689e402eec547693fce8cb0d559eafa5dd9933db98c2fc.jpg)
 
 ***(9) William Jensen** – [Perilous Vault](https://web.archive.org/web/20141018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Vault). It's very powerful against Green. Nobody's playing it yet.* 
 
@@ -68,11 +68,11 @@ render_recovery: []
 
  
 
-![](http://media.wizards.com/2014/events/gpla14/QH%20-%20Stern.jpg)
+![](https://i.ormos.uk/eb/56/eb5678d9ba4c255cc86ac8b23789dd97fc8d3cd7d9c5793bb13ad42b41ebd4de.jpg)
 
 ***Jon Stern** – [Master of Waves](https://web.archive.org/web/20141018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves). It's just a great card, especially against things like [Siege Rhino](https://web.archive.org/web/20141018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino). All the pieces aren't quite there, but it could become very good in the meta.* 
 
-![](http://media.wizards.com/2014/events/gpla14/QH%20-%20Sperling.jpg)
+![](https://i.ormos.uk/5d/e5/5de51daa6d80e58d057523c418844990ef08245fe010583b0da21bbe76a1638f.jpg)
 
 ***Matt Sperling** – [Nessian Game Warden](https://web.archive.org/web/20141018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Game+Warden). Green decks need a threat that also develops your hand. There is a lot of removal going around now.* 
 
@@ -90,7 +90,7 @@ render_recovery: []
 
 ***(11) Eric Froehlich** – [Nullify](https://web.archive.org/web/20141018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nullify). Can I say that? People need to play more of that.* 
 
-![](http://media.wizards.com/2014/events/gpla14/QH%20-%20Comer.jpg)
+![](https://i.ormos.uk/af/5e/af5ec82d7661027faa47177cb17b69ec973425389dd69859ec035261bcf00a2d.jpg)
 
 ***Alan Comer** – [Howl of the Horde](https://web.archive.org/web/20141018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howl+of+the+Horde). I tried to make an [Ensoul Artifact](https://web.archive.org/web/20141018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact) deck with [Shrapnel Blast](https://web.archive.org/web/20141018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast) and [Howl of the Horde](https://web.archive.org/web/20141018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howl+of+the+Horde) for twenty damage all at once. It didn't work out, but something's there.* 
 
@@ -104,11 +104,11 @@ render_recovery: []
 
  
 
-![](http://media.wizards.com/2014/events/gpla14/QH%20-%20Wescoe.jpg)
+![](https://i.ormos.uk/61/1f/611fb380744f66cd2eb6dab03d79520f22e3b76984c80c1120dcd36cc7b23b1a.jpg)
 
 ***Craig Wescoe** – [Clever Impersonator](https://web.archive.org/web/20141018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clever+Impersonator). He can beat a [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20141018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan%2C+the+Dragonspeaker) by being a Sarkhan; he can negate [Siege Rhino](https://web.archive.org/web/20141018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino); and a whole horde of other uses people aren't using yet.* 
 
-![](http://media.wizards.com/2014/events/gpla14/QH%20-%20Wilson%20and%20Pardee.jpg)
+![](https://i.ormos.uk/14/b7/14b7d4374582fa390b59dd862b4770ee20c359d5502d28c7253417cd15afa6aa.jpg)
 
 ****(22) Jacob Wilson and Sam Pardee –**** 
 

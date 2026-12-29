@@ -58,7 +58,7 @@ Since then, Humans has oscillated in power, never quite dominating the format bu
 
 And, despite the perceived dominance of the other decks in the field, the humans are fighting back in the steel city.
 
-![](http://media.wizards.com/2016/events/gppit16/gppitt_16_humans_hand.jpg)
+![](https://i.ormos.uk/60/2d/602db97087374d80aabd18f1997914a186ee863c5334a594a6b4b46846aa79e8.jpg)
 
 *Mono-White and White-Red variants of human tribal decks have performed well this weekend.*
 

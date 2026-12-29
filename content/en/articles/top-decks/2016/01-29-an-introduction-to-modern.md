@@ -77,7 +77,7 @@ I'm giving each deck a rating based on the following characteristics:
 
 # Combo
 
-![](http://media.wizards.com/2016/images/daily/TD20160129_Combo.png)
+![](https://i.ormos.uk/02/10/021002895d2fc8ddfda53524ed7579725d99c7dbc02b34f71a3756d8f0f1f87a.png)
 
 One of the main differences between Modern and Standard is how prevalent Combo is. There are a *ton* of potential combinations in such a large card pool, and the best of these combinations lead to some of Modern's best decks.
 

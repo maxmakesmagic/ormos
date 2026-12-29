@@ -58,7 +58,7 @@ Widely regarded as a Limited master in his time, Hoaen had spent the weekend jok
 
 Day Two, however, was off to a slower start. A difficult draft and a pair of losses put Hoaen's back up against the wall as he sat down for Round 11 against twentieth-ranked Mike Sigrist, one of the hottest players of the past year. The American entered the weekend in range to make a run of the Player of the Year title, and a win in Round 11 would move him to 9-2 and well on his way to that goal.
 
-![](http://media.wizards.com/2015/events/ptori/r11_hoaen_sigrist.jpg)  
+![](https://i.ormos.uk/95/59/9559c79066f279cf79538f0026a120770e1ae648e33ad9a000becf67d308ef09.jpg)\
 *While Rich Hoaen is simply looking to salvage a rough start to Day Two, Sigrist is seeking to rebound from a 1-1 start to improve his shot at Player of the Year.*
 
 # The Games
@@ -69,14 +69,14 @@ The first game started with a [Shambling Ghoul](https://web.archive.org/web/2015
 
 [Prickleboar](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prickleboar) was the response from Hoaen, but a second [Wild Instincts](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Instincts) took it down and allowed the offense to continue for Sigrist. [Totem-Guide Hartebeest](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Totem-Guide+Hartebeest) fetched up [Knightly Valor](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knightly+Valor) the next turn, ensuring a quick end to the first game.
 
-![](http://media.wizards.com/2015/events/ptori/r11_hoaen.jpg)  
+![](https://i.ormos.uk/9d/f8/9df87ed1811457b7f5a24c9049a019db0387420075699956fcddd4b5f139ef73.jpg)\
 *Hoaen attempts to put up a fight, but to no avail in the first game.*
 
 For a format that's known to be aggressive, the second game started off just as inauspiciously, with a [Shadows of the Past](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadows+of+the+Past) for Hoaen followed by an [Akroan Sergeant](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Sergeant) and a [Nantuko Husk](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk) to trade with Sigrist's first creature.
 
 [Prickleboar](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prickleboar) followed, but once again it was taken down by [Wild Instincts](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Instincts). This time, Hoaen had a second, and with his defenses up thanks to the now-renowned Sergeant, it meant the vicious attacker was free to roam wild. But as vicious an attacker as [Prickleboar](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prickleboar) is, [Vastwood Gorger](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vastwood+Gorger) is an even more potent blocker, and that's exactly what Sigrist followed with.
 
-![](http://media.wizards.com/2015/events/ptori/r11_sigrist.jpg)  
+![](https://i.ormos.uk/f5/e1/f5e114cbba39e13023fc37f6c12ba84ba48953cd76fcdf82b4f02510229a4e51.jpg)\
 *Sigrist, sitting back happily with his board position.*
 
 Undeterred, Hoaen sent the [Prickleboar](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prickleboar) into the red zone, planning to use the [Fiery Impulse](https://web.archive.org/web/20150801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Impulse) in hand to upend the Gorger with first-strike damage. A smart double-block by Sigrist foiled that plan, and Hoaen was forced to use the Impulse just to force a trade.

@@ -107,7 +107,7 @@ Jhoira had only met Ajani once before, and briefly, when he had told her he was 
 Ajani let out a breath. "Venser gave up his spark to Karn, to rescue him. Venser did not survive."  
  
 
-![Distant Memories](https://media.wizards.com/2018/images/daily/cardart_MBS_Distant-Memories.jpg)
+![Distant Memories](https://i.ormos.uk/f7/a6/f7a67a3327724d7c888be64c211e9300789585c894c41976f9c35edec0cbdd2e.jpg)
 
 [Distant Memories](https://web.archive.org/web/20180411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distant+Memories) | Art by [Karl Kopinski](https://web.archive.org/web/20180411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Karl%20Kopinski%22%5D)
 
@@ -128,7 +128,7 @@ Ajani nodded, his expression gentle, obviously recognizing the hollowness of her
 The gates to Benalia City were impressive, constructed of the magical Benalish stained glass, gleaming in the bright morning sun. They were well over four stories high, set in soaring gray stone walls topped with narrow towers and arches. Gideon would have appreciated the sight more if the passage inside hadn't been blocked at the moment. A dozen battle angels had planted themselves across the roadway, stopping not only their party but all the market wagons and other travelers trying to get in around them.  
  
 
-![Art by Jonas De Ro](https://media.wizards.com/2018/images/daily/c4rd4r7_QiQvlne0aT.jpg)
+![Art by Jonas De Ro](https://i.ormos.uk/88/d0/88d04d40c3be2b560cac814831cf4124f4e95ba137dd5114d58537c20b17c3e7.jpg)
 
 Art by [Jonas De Ro](https://web.archive.org/web/20180411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jonas%20De%20Ro%22%5D)
 
@@ -175,7 +175,7 @@ Thiago said, "That, I can help with."
 White banners flew everywhere, and they passed through a plaza with statues of Benalish heroes in gold-plated armor. After the Morass, it was good to ride through a living city, bustling and energetic, with so many humans and aven in civilian clothing going about their business. There were still soldiers and knights, and even some of the giant winged horses being led through the streets, but while Benalia City was obviously well guarded, it wasn't under siege. *Not yet*, Gideon thought. He would hate to see this place, and the prosperous towns and countryside around it, in the same state as Caligo.  
  
 
-![Art by James Paick](https://media.wizards.com/2018/images/daily/c4rd4r7_A71RecSGb2.jpg)
+![Art by James Paick](https://i.ormos.uk/39/50/39505d39feab1c4687c06b3e5757400e967b4fc54e11e2a8129dbf62490acc45.jpg)
 
 Art by [James Paick](https://web.archive.org/web/20180411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22James%20Paick%22%5D)
 
@@ -194,7 +194,7 @@ They waited long enough for Liliana to drift off to sleep. Then Gideon spotted s
 "And so is that," Gideon said, as the giant skyship dropped down toward them.  
  
 
-![Art by Tyler Jacobson](https://media.wizards.com/2018/images/daily/c4rd4r7_NgkTCifll2.jpg)
+![Art by Tyler Jacobson](https://i.ormos.uk/46/71/4671d972db6b7d944cb2326d6560e6c8adb8052cb55141f47a7cd2ef3587582e.jpg)
 
 Art by [Tyler Jacobson](https://web.archive.org/web/20180411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Tyler%20Jacobson%22%5D)
 
@@ -227,7 +227,7 @@ Ajani persisted. "You need to listen to me, and not waste your time here."
 "You didn't see what he did to Caligo!" she burst out. "Everything I knew, destroyed, turned to mud and rot. We have to stop—we have to—" She realized abruptly she had said more than she meant to, that she had exposed herself terribly. The new people were staring at her sympathetically; Shanna in particular was nodding as if she understood perfectly, and it was all horrible. Liliana folded her arms and lifted her chin, determined to brazen it out. "I need to be free of my pact before I can fight your battles for you, Ajani, it's just that simple."  
  
 
-![Demonic Pact](https://media.wizards.com/2018/images/daily/cardart_ORI_Demonic-Pact.jpg)
+![Demonic Pact](https://i.ormos.uk/2e/ae/2eae3458e928b4ef1afe71ec72edb5fdbd234db248b490db432161002145d975.jpg)
 
 [Demonic Pact](https://web.archive.org/web/20180411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Pact) | Art by [Aleksi Briclot](https://web.archive.org/web/20180411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Aleksi%20Briclot%22%5D)
 
@@ -272,7 +272,7 @@ Wearily, Liliana told him, "Even if she's still on Dominaria, her power isn't en
 "We need information." Jhoira steepled her fingers. "I've been watching the Stronghold for years, and one thing I've learned is that its defenses are constantly changing, and the ways in and out are rebuilt on Belzenlok's whim."  
  
 
-![Art by Jonas De Ro](https://media.wizards.com/2018/images/daily/c4rd4r7_ndx8WPHRKh.jpg)
+![Art by Jonas De Ro](https://i.ormos.uk/df/70/df7069fd2e4b536da867471e402817b8767777ec8839387e225e37b63e13c051.jpg)
 
 Art by [Jonas De Ro](https://web.archive.org/web/20180411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jonas%20De%20Ro%22%5D)
 
@@ -299,7 +299,7 @@ Barely half the day later they were approaching Tolaria West, and Liliana went o
 They had been traveling over an astonishingly blue sea, and now they were coming up on a series of low wooded islands surrounded by reefs and sand bars. On the shore of the largest stood the Tolarian mage academy, a complex of white stone buildings and towers with steeply pitched red tile roofs. One high tower had a giant instrument built into it that looked very like an astrolabe but probably wasn't. It was obviously the same sort of magic that had produced the mechanical wonders of the *Weatherlight*, Jhoira's owl, and the artificer's devices Raff carried.  
  
 
-![Art by Jonas De Ro](https://media.wizards.com/2018/images/daily/c4rd4r7_2bc9toBLsJ.jpg)
+![Art by Jonas De Ro](https://i.ormos.uk/54/a3/54a3aeb435e3c76d80e17f0b6ac78d387ba5afad75b4365c27680edfca5f6b83.jpg)
 
 Art by [Jonas De Ro](https://web.archive.org/web/20180411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jonas%20De%20Ro%22%5D)
 
@@ -319,7 +319,7 @@ Gideon, who she hadn't realized was in earshot, said, "I'm sure that's not what 
 
 They left Tiana and Arvad on the deck to guard the *Weatherlight*, Tiana leaning on an enormous spear and Arvad's fangs gleaming in the fading sunlight. It was a precaution Gideon approved. Any Cabal agent who tried to steal aboard would find they had come to the wrong skyship. As Gideon climbed down the ladder, the others stood on the broad stone balcony. A group of blue-robed Tolarian academicians waited for them, the strong sea wind pulling at their robes. In the lead were an older man with hard features and a deceptively young-looking mage with a mane of brown hair. Gideon didn't have any trouble guessing which one was Jhoira's former lover.
 
-![Art by Jonas De Ro](https://media.wizards.com/2018/images/daily/c4rd4r7_qqejSJApun.jpg)
+![Art by Jonas De Ro](https://i.ormos.uk/97/94/9794c0bf37acbeea656b145ff22d9c6ac5ad14b729a04b5d92a8f7ae7b8b1ca2.jpg)
 
 Art by [Yongjae Choi](https://web.archive.org/web/20180411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Yongjae%20Choi%22%5D)
 
@@ -352,7 +352,7 @@ Gideon stood with his arms folded, watching as Liliana took a seat on the next p
 They were in one of the academy's risk laboratories, a place where dangerous magical experiments were performed and strange magical objects examined. It took up the whole top of one of the larger towers, but so far they had only seen this main room, a wide, high, barrel-vaulted space, with narrow windows barred with metal and warded by magic. The light from the windows had dimmed as sunset approached, and glowing crystal globes, floating on little platforms constructed by artificers, hovered in the air. Lying on the floor were nine corpses, students and staff of the academy. It made a grim sight; most of them were young, and from the expressions on their rigid features, they had died in torment.  
  
 
-![Art by Josu Hernaiz](https://media.wizards.com/2018/images/daily/c4rd4r7_N9H5E7kqB4.jpg)
+![Art by Josu Hernaiz](https://i.ormos.uk/d4/06/d406ac1fb198cd07ad8423e9e8d9d3d7115f15e74e81d66f0187cab04993226f.jpg)
 
 Art by [Josu Hernaiz](https://web.archive.org/web/20180411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Josu%20Hernaiz%22%5D)
 
@@ -403,7 +403,7 @@ Jhoira smiled. "Oh, that's clever. Raff, guard that door."
 Gideon drew his sword. "We need to search." It was a relief that their quarry might be nearby, trapped in this secure tower somewhere, but they had to be careful. This Cabal agent had nothing to lose now.  
  
 
-![Art by Seb McKinnon](https://media.wizards.com/2018/images/daily/c4rd4r7_v0qVxaPW9a.jpg)
+![Art by Seb McKinnon](https://i.ormos.uk/95/84/958471e855fd6b60fb09df25b54f25fb38d5562e10891030a998cffe06b3d15e.jpg)
 
 Art by [Seb McKinnon](https://web.archive.org/web/20180411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Seb%20McKinnon%22%5D)
 
@@ -454,7 +454,7 @@ The young man seemed so innocent that he made Raff looked like a jaded rake. Gid
 Jodah appeared unconvinced. Jhoira watched Thom like a hawk about to pounce. She said, "And what do you have in your hand, Thom? It's an artificer's device, isn't it?"  
  
 
-![Art by Matt Stewart](https://media.wizards.com/2018/images/daily/c4rd4r7_pDzJLpvRSC.jpg)
+![Art by Matt Stewart](https://i.ormos.uk/1d/e2/1de28bfb6c440ec56d5d9944dfcf8dead995244db59cfaa2ace061cecf8373ad.jpg)
 
 Art by [Matt Stewart](https://web.archive.org/web/20180411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Matt%20Stewart%22%5D)
 
@@ -499,7 +499,7 @@ As they stared each other down, Raff stepped up. "Captain Jhoira, I have a spell
 Naban strode across the room. "That spell is forbidden for good reason. It's dangerous, something only master mages should even know exists."  
  
 
-![Art by Ryan Alexander Lee](https://media.wizards.com/2018/images/daily/c4rd4r7_6PPPfynEHD.jpg)
+![Art by Ryan Alexander Lee](https://i.ormos.uk/bb/b2/bbb27e42244d7583d5d5ff705d820e20cffc1ac14210eed65cc0d74e43e91768.jpg)
 
 Art by [Ryan Alexander Lee](https://web.archive.org/web/20180411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ryan%20Alexander%20Lee%22%5D)
 
@@ -548,7 +548,7 @@ Shanna inclined her head. "Exactly."
 Liliana tugged the page away from him to read over it. "So this Blackblade would kill Belzenlok."  
  
 
-![Art by Chris Rahn](https://media.wizards.com/2018/images/daily/c4rd4r7_iRMjR0j14m.jpg)
+![Art by Chris Rahn](https://i.ormos.uk/01/85/01855e7348521bbb8083eb6d2b3b5a19630033f1857b9af1f4cb86e5758aee43.jpg)
 
 Art by [Chris Rahn](https://web.archive.org/web/20180411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rahn%22%5D)
 

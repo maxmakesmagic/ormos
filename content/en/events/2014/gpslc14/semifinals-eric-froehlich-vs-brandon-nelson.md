@@ -62,7 +62,7 @@ Froehlich started the match attacking, using [Frost Lynx](https://web.archive.or
 
 However, Nelson was missing both Mountains and a fifth land, stranding his powerful red cards and leaving room for Froehlich to run unimpeded. Attacking aggressively, Froehlich used one [Sanctified Charge](https://web.archive.org/web/20140908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanctified+Charge) to win a round of combat, then another to demolish what Nelson had left. 
 
-![](http://media.wizards.com/2014/events/gpslc14/nelson_sf.jpg)
+![](https://i.ormos.uk/48/0e/480e07995f4167cec85aa869cc26babaeb221928b8deab5d7a2d8c07f107ffa8.jpg)
 
  *Brandon Nelson fell in the first game, forcing him to aim at winning two back-to-back against his own combo.* 
 

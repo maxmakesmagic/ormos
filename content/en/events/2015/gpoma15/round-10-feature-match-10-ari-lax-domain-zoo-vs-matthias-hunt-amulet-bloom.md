@@ -74,7 +74,7 @@ This matchup exemplifies the two opposite ends of predictability spectrum of Mod
 
 On his first turn, Matthias Hunt scared Ari Lax but good.  He cast a first-turn [Summer Bloom](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summer+Bloom) off a [Simian Spirit Guide](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simian+Spirit+Guide).  This would allow him to potentially cast a very early [Primeval Titan](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) which would quickly get out of hand.  Hunt dropped a [Mana Confluence](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Confluence) and a [Simic Growth Chamber](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Growth+Chamber), then resolved a [Serum Visions](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions) before playing a [Golgari Rot Farm](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Rot+Farm).  Though without the [Amulet of Vigor](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amulet+of+Vigor) in play Hunt couldn’t use the two bouncelands to produce mana this turn, he’d set himself up well for the next.
 
-![](http://media.wizards.com/2015/events/gpoma15/R10_lax.jpg)
+![](https://i.ormos.uk/10/f1/10f1dd662d4a57220d4cba09edce3e907f0de3eb5482d4009df8885d46406456.jpg)
 
 Lax’s turn was a mite less crazy.  “18.  Meow,” he said as he dropped a [Wild Nacatl](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl) and lost two life with an untapped [Stomping Ground](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground).  “We can’t all be cool kids like you.”  Lax laughed.  He was bracing for the two-turn [Primeval Titan](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan).  Luckily for Lax, Hunt didn’t have a giant turn-two [Primeval Titan](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan).  He didn’t have a giant turn-three one either.
 
@@ -94,7 +94,7 @@ As they shuffled up for the second game, Lax was still a little surprised.  “
 
 Matthias Hunt was up a game.
 
-![](http://media.wizards.com/2015/events/gpoma15/R10_hunt.jpg)
+![](https://i.ormos.uk/34/07/3407715b76ea003871d9bf936d658932bf818f85ca9571ad42c95eb6131d61b2.jpg)
 
 “Uh, no,” Hunt said threw his first hand back for the second game.  “Simian Spirit Guides and bouncelands.”  Everyone in earshot chuckled.  After discussing awful opening hands, Hunt decided, “This deck has some of the worst starting hands in Modern.”
 
@@ -106,7 +106,7 @@ Ari Lax did as Zoo does.  He went [Noble Hierarch](https://web.archive.org/web/
 
 Hunt was *so* John McClane; because he Died Hard.
 
-![](http://media.wizards.com/2015/events/gpoma15/R10_hunt-bean-counting.jpg)
+![](https://i.ormos.uk/8f/cd/8fcd4cacdbc0cd56f97982736423711c9a36c2dee24d96f06f1bc4e23e3b3b6a.jpg)
 
 “I’ve gone to Game 3 every single match.”  Hunt mused.  More musing was to come.  While shuffling up, Matthias Hunt revealed had a problem with [Wild Nacatl](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl) and [Qasali Pridemage](https://web.archive.org/web/20150111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Qasali+Pridemage)’s ‘Cat’ creature types.  This started a whole “thing.”  Because in case you don’t know, Ari Lax is not one to back down.
 

@@ -63,13 +63,13 @@ render_recovery: []
 ---
 Welcome to *Magic Online*'s take on *Jumpstart*: Super Jump!
 
-![Super Jump! Logo](https://media.wizards.com/2022/images/daily/superjump-logo.png)
+![Super Jump! Logo](https://i.ormos.uk/56/37/5637cdea98ed2634049625bcb83ecc53d7f77ae78ecb31eafe49363672909a12.png)
 
-![Super Jump! Packet](https://media.wizards.com/2022/images/daily/superjumpbooster.png)
+![Super Jump! Packet](https://i.ormos.uk/b2/10/b21041a94eee170c200e7fe28c2fa521cfce940915f431dd1bef401ebee4c2bd.png)
 
 We've got 75 new 20-card packets exclusive to *Magic Online* ready for you to pick, put together, and play! From Kiki Copy and Stuffy Doll to Sacrifice VI, there is surely a combination of packets that'll tickle your fancy!
 
-![Super Jump! Example](https://media.wizards.com/2022/images/daily/J2nwyeer.jpg)
+![Super Jump! Example](https://i.ormos.uk/e8/c1/e8c18e6cf5a4c0388d64a519dc55ec5ba17fe89946478da2648d77edfb270bfc.jpg)
 
 Even though the packets are different in Super Jump!, the general *Jumpstart* experience remains the same. You are presented with three 20-card packets. After choosing one, you are presented with another three packets. After you pick another one, your two packets are combined, and you instantly see your 40-card deck, lands and all, and are ready to battle in up to three Best-of-One games with your Super Jump! deck.
 

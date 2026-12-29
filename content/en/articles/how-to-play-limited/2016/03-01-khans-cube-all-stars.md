@@ -142,7 +142,7 @@ Honorable mentions for delve decks: [Hooting Mandrills](https://web.archive.org/
 
 **Last but Not Least—The Fetch Lands**
 
-![](http://media.wizards.com/2016/images/daily/PL20160301_sofetch.png)
+![](https://i.ormos.uk/1b/36/1b3669e1bdbdcd916247e9888e99860ed59110044483c454c378112ba6e8b0fb.png)
 
 The five *Khans of Tarkir* fetch lands have been Cube staples ever since Cube Drafting has been around, although in the beginning they were known as the *Onslaught* fetch lands. Fetches are useful for a variety of things, the most common being fixing your mana. They have great synergy with dual lands such as [Underground Sea](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underground+Sea) and [Watery Grave](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watery+Grave), and help tremendously in allowing you to play more than two colors. They also fuel delve, thin your deck, and shuffle your library after a [Brainstorm](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) or a [Scroll Rack](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scroll+Rack) activation.
 

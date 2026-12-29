@@ -81,7 +81,7 @@ As it turns out, this is exactly what we did. Unfortunately though, much of the 
 
 Previewing a set is, as [Rosewater said in an article years ago](/en/articles/makingmagic/2002/09-30-the-leak-that-was), very much like a movie trailer. It's how we can best introduce you to what's going on, who the characters are, and what a new set is all about.
 
-![](http://media.wizards.com/2015/images/daily/cardart_M14_Feldon-of-the-Third-Path.jpg)
+![](https://i.ormos.uk/06/fe/06feccea7f36e5bc6ea2852d0d20bd02574b19ac272199959570e58c931652d6.jpg)
 
 [Feldon of the Third Path](https://web.archive.org/web/20151216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feldon+of+the+Third+Path) | Art by [Chase Stone](https://web.archive.org/web/20151216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Chase+Stone%22%5D)
 

@@ -58,7 +58,7 @@ Even in a tournament full of Hall of Famers, Pro Tour Champions, and highly-rank
 
 One of these two would advance to the finals and have a chance to become a repeat champion. Ninth-ranked Yuuya Watanabe was crowned the champion in 2012, while fourteenth-ranked Shahar Shenhar won the World Championship a year ago and was looking for a repeat in Nice.
 
-![](http://media.wizards.com/2014/events/2014WC/sf_shenhar_watanabe.jpg)
+![](https://i.ormos.uk/a6/d6/a6d6e6e3665cb2ce022caa47ac2769a383e867218aea15c06a58abb6198e34dc.jpg)
 
 *No matter whether fourteenth-ranked Shahar Shenhar or ninth-ranked Yuuya Watanabe win in the semifinals, it was a guarantee that someone would be playing in the finals for a second World Championship title.* 
 
@@ -80,7 +80,7 @@ Shenhar responded by casting his Wayfinder and finding a land amongst the reveal
 
 That bought Shenhar some time to set up, and a [Sylvan Caryatid](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) led to a [Whip of Erebos](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos) while a second [Murderous Cut](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut) removed another [Goblin Rabblemaster](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster). Watanabe fought back with a [Chandra, Pyromaster](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Pyromaster), but it would be an uphill fight against the now-online [Whip of Erebos](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos).
 
-![](http://media.wizards.com/2014/events/2014WC/sf_watanabe.jpg)
+![](https://i.ormos.uk/53/8c/538c311466fa07ebb14731ebb306ca0b39e1148812664bb2324c21239d06d08c.jpg)
 
 *Watanabe had a few different angles of attack outside of token beatdown.* 
 
@@ -94,7 +94,7 @@ Watanabe didn't invent the [Jeskai Ascendancy](https://web.archive.org/web/20141
 
 And Game 2 would display exactly why his list was so powerful. An early [Goblin Rabblemaster](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster) met a removal spell, but the [Jeskai Ascendancy](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy) Watanabe followed up with resolved. Another followed, and even though one was destroyed by a [Sultai Charm](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Charm), Watanabe was able to begin making use of the "loot" ability on the card.
 
-![](http://media.wizards.com/2014/events/2014WC/sf_shenhar.jpg)
+![](https://i.ormos.uk/c8/1d/c81d854891d2534d1f879793d7e0213aaed10a4e85c575f00f50705a8325198b.jpg)
 
 *Despite having an answer for one [Jeskai Ascendancy](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy), Shenhar still needed to fend off the other.* 
 
@@ -116,7 +116,7 @@ And it did. Watanabe was only able to attack for one damage a turn after that. T
 
 And note the emphasis on "try". Shenhar took damage from his lands to cast a Sidisi, only to have Watanabe counter it. That play cost Shenhar 2 more of his suddenly-precious life points, and a [Goblin Rabblemaster](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster) from Watanabe pressured it further.
 
-![](http://media.wizards.com/2014/events/2014WC/sf_watanabe2.jpg)
+![](https://i.ormos.uk/ff/62/ff623fafdfbbf3078633233b3d5776749b85d3bbcb6e618ce4593228256b6e44.jpg)
 
 *You can never count Watanabe out of a match.* 
 

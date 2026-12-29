@@ -68,7 +68,7 @@ Fujimura threatened to end the game really quickly, leading with [Ondu War Cleri
 
 A second Support spell, [Lead by Example](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lead+by+Example), further bolstered Fujimura's team and Hirami slid behind. After trading a 4/4 Eldrazi Summoner with [Tajuru Pathwarden](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tajuru+Pathwarden), Fujimura added a copy of his own. [Isolation Zone](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isolation+Zone) negated it, but Hirami was down to just 2 life. A couple of hits from the Eldrazi Scion eventually did him in.
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya16_SF_fujimura.jpg)  
+![](https://i.ormos.uk/ab/6d/ab6d84a5274d1d2b1a0325a40ce20f8d1f4062344fb9451526f56cfc2eb8ede7.jpg)\
 *Kazuaki Fujimura quickly claims Game 1.*
 
 **Tomonori Hirami 0 vs. Kazuaki Fujimura 1**
@@ -107,7 +107,7 @@ Since Fujimura lost the previous game, he was able to first deploy [Baloth Pup](
 
 Fujimura's [Oath of Nissa](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Nissa) failed to find him a third land, and Hirami was able to capitalize. Offering [Makindi Patrol](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Makindi+Patrol) to trade with [Baloth Pup](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baloth+Pup), he then proceeded to recruit [Broodhunter Wurm](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodhunter+Wurm) and [Expedition Raptor](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Expedition+Raptor).
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya16_SF_hirami.jpg)  
+![](https://i.ormos.uk/49/7e/497ee8ffe3b0b35872f70bee18bef921e3eb3558071dd3a4f8022048f04c6ed8.jpg)\
 *Tomonori Hirami counterattacks, and triumphs!*
 
 All this while, Fujimura was stuck on two lands, which was unfortunate because [Oath of Nissa](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Nissa) had made the hand very "keepable". A couple of hits later and Hirami was off to the finals!

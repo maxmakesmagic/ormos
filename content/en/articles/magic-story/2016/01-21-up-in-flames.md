@@ -100,7 +100,7 @@ Chandra narrowed her eyes at the oncoming swarm. They had too many knees and elb
 
 As she took her stance, her foot tapped something metal, and she glanced down. It was a large buckler shield, wedged in a depression of mud. She cast a glare at the line of Eldrazi, and deliberately bent down and picked up the shield without breaking eye contact. It was dented, but she recognized it.
 
-![](http://media.wizards.com/2016/images/daily/cardart_ORI_Gideons-PhalanxB.jpg)
+![](https://i.ormos.uk/40/35/40354b7be1b57ef534fe16e8469df4adb69a3e6a93d7d006577829417b3fff75.jpg)
 
 [Gideon's Phalanx](https://web.archive.org/web/20160121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%27s+Phalanx) | Art by [James Ryman](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22James+Ryman%22%5d)
 
@@ -116,7 +116,7 @@ She turned.
 
 "Is that the Commander-General's?" A tall, plate-armored woman crouched in the ditch of Kozilek's corruption. Pressed against the wall beside her were a small party of Zendikari—mostly scouts and foot soldiers, many of them wounded.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_General-Tazri.jpg)
+![](https://i.ormos.uk/d2/6c/d26ca033e7277f8a8801015b55c210262033c3db8b2f32b4fdb070553acf68e8.jpg)
 
 [General Tazri](https://web.archive.org/web/20160121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=General+Tazri) | Art by [Chris Rahn](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Chris+Rahn%22%5d)
 
@@ -168,7 +168,7 @@ She turned toward the bluffs. As she ran, the flame of her hair streaked behind 
 
 She vaulted over crags and hopped small fissures, checking behind her without stopping. From here she could see that Kozilek's spawn carried devastation along with their general unsettling grossness. A wake of ruin spread out behind the swarm, with abnormal quadrangular patterns where the living land of Zendikar used to be.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Warden-of-Geometries.jpg)
+![](https://i.ormos.uk/9e/12/9e122ce70396a2a6d46cccf69e629884a3e6010e43e24e386c272a1877fba246.jpg)
 
 [Warden of Geometries](https://web.archive.org/web/20160121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+Geometries) | Art by [Jason Felix](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jason+Felix%22%5d)
 
@@ -192,7 +192,7 @@ Chandra remembered the demon calling the titan Kozilek to rise, laughing coldly 
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Chandra-Flamecaller.jpg)
+![](https://i.ormos.uk/7b/b5/7bb574e2e12abaf8483c43d2aef8637eee295df8b040f439f5a9392aec18c61a.jpg)
 
 [Chandra, Flamecaller](https://web.archive.org/web/20160121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Flamecaller) | Art by [Jason Rainville](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jason+Rainville%22%5d)
 
@@ -202,7 +202,7 @@ She could hear a deep, unhurried voice intoning in the chamber ahead. "...lifeti
 
 When she emerged into the chamber, she saw the three of them hanging in midair, suspended by magic like limp marionettes: Gideon, his chin dropped onto his chest, with lines of agony creasing his forehead. Jace, his head lolled to one side, his hood shrouding his face. And an elf woman, her braid and arms hanging limp, her eyelids parted to reveal slitted, unseeing, green-on-green eyes, with a tear streaked down her cheek to her chin. Their bodies dangled there in air, surrounded by coils of enervating magic. Three or four Eldrazi drones of Kozilek's lineage chittered nearby, not even turning their bladelike projections to notice her.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Remorseless-Punishment.jpg)
+![](https://i.ormos.uk/5c/ff/5cfff099b7a250a95405bf57252dfbb8da087b2fef2f0fb9b5664936f8c5da9a.jpg)
 
 [Remorseless Punishment](https://web.archive.org/web/20160121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remorseless+Punishment) | Art by [Ryan Barger](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Ryan+Barger%22%5d)
 
@@ -314,7 +314,7 @@ The figure of the demon swam before her. She could see the amusement in the way 
 
 Chandra lurched forward with her fists. The demon merely tilted his head to avoid the assault. But her hail of fiery missiles arced toward their intended targets, slamming into the Eldrazi drones that lurked near her friends. The drones convulsed as they burned, their skin crackling as miniature suns consumed them.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Devour-in-Flames.jpg)
+![](https://i.ormos.uk/0f/01/0f010a9180961e90ab3450dc41fb9064fa8e228b4c58d4efa0f642a545ef2126.jpg)
 
 [Devour in Flames](https://web.archive.org/web/20160121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devour+in+Flames) | Art by [Svetlin Velinov](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Svetlin+Velinov%22%5d)
 
@@ -378,7 +378,7 @@ The demon emerged surrounded. Gideon now wielded his sural, Jace had a spell at 
 
 All four of them attacked the demon simultaneously. Flashing whip-blades and elemental vines and punishing mind magic coincided with Chandra's from-the-gut rush of fire.
 
-![](http://media.wizards.com/2016/images/daily/storyart_OGW_Nissas-Nemesis.jpg)
+![](https://i.ormos.uk/86/d8/86d885145b74c5c6ac248be0e762b808ca427e552e139fff2d6b685d41252495.jpg)
 
 Art by [Svetlin Velinov](https://web.archive.org/web/20160121000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Svetlin+Velinov%22%5d)
 

@@ -86,7 +86,7 @@ render_recovery: []
 ---
 The future is bright, and for *MTG Arena*, only a few days away. By now, you've [seen the cards](/en/articles/card-image-gallery/2022/02-04-kamigawa-neon-dynasty), you've [read the story](https://web.archive.org/web/20220208000000/https://magic.wizards.com/en/story), you've [learned the mechanics](/en/articles/feature/2022/01-27-kamigawa-neon-dynasty-mechanics), and soon, magic will truly meet technology as you'll be able to build, brew, and play with everything *Kamigawa: Neon Dynasty* has to offer—digitally, of course. Let's get you ready for your glow up, shall we?
 
-![Splash art of The Wandering Emperor wearing gold armor and a kasa with sword drawn, held horizontally before her](https://media.wizards.com/2022/images/daily/zw74nd66uubx.jpg)
+![Splash art of The Wandering Emperor wearing gold armor and a kasa with sword drawn, held horizontally before her](https://i.ormos.uk/79/0c/790cf4def38ede8c28eaa460a8119de8485ccef7b3e479f943c50fc094385d69.jpg)
 
 # Mechanics
 
@@ -94,7 +94,7 @@ While the ever-illustrious Matt Tabak has already shone a light on [the new abil
 
 ## Ninjutsu
 
-![Ninjutsu ability with the text Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and attacking.](https://media.wizards.com/2022/images/daily/gp753kz69p32.jpg)
+![Ninjutsu ability with the text Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and attacking.](https://i.ormos.uk/fe/26/fe26326572505c1c75a4958e43a1c075d3fbb8b2784de7632ec7b932af119a58.jpg)
 
 \*Note: The cost to activate ninjutsu varies from card to card. The above example shows the ninjutsu cost from Dokuchi Shadow-Walker.
 
@@ -110,21 +110,21 @@ Okay, now for the longer explanation. Previously when casting a card with an op
 
 Using Torgaar, Famine Incarnate as our example, when you went to cast the spell, you set a value for "X" that would be the number of additional creatures you wished to sacrifice, and when the card was cast, you selected which creatures when resolving the cost. Well, now we have cards like March of the Otherwordly that combine an X cost with an optional additional cost, and that flow was just. . .well, awkward.
 
-![Magic battlefield with the card March of Otherworldly Light displayed with the mana payment selector](https://media.wizards.com/2022/images/daily/87cpre85n7ty.jpg)
+![Magic battlefield with the card March of Otherworldly Light displayed with the mana payment selector](https://i.ormos.uk/8c/73/8c7351d24e328cd05962185d5567f1f6734739e2019a7d737d57257ea0d52343.jpg)
 
 So now, when casting a card with an optional additional cost, we've combined the number of cards and which cards into a single step. For a card with both a variable casting cost and an optional additional cost, the flow is: choose the value for "X," choose which cards for the optional additional cost (which also determines the *number* of additional cards), pay the casting cost which will automatically resolve the additional cost.
 
-![Magic battlefield with March of Otherwordly Light's card selection process displayed](https://media.wizards.com/2022/images/daily/3nc768upyufx.jpg)
+![Magic battlefield with March of Otherwordly Light's card selection process displayed](https://i.ormos.uk/b0/ae/b0ae55a21e55d9cbbf0ca26846660b2dd1b848e9c9795f032aa253cec9f0cf1e.jpg)
 
 . . .Trust us, it makes sense when you see it.
 
 # Collecting *Kamigawa: Neon Dynasty* on *MTG Arena*
 
-![Four card variants for Tamiyo, Compleated Sage](https://media.wizards.com/2022/images/daily/uu8sbmdv6q391.jpg)
+![Four card variants for Tamiyo, Compleated Sage](https://i.ormos.uk/b9/50/b950775d09ec1347305402e24985afd0d2eca99bb6acaeb55da26f7ab3f9ff3f.jpg)
 
 Now for the pretty stuff. Ukiyo-e lands? Check. Borderless treatment? Check. Phyrexian cards? CheckCompleat. If you've enjoyed looking at all the cool, colorful, and can't-resist collecting-ness of *Kamigawa: Neon Dynasty*, you'll be happy to hear that many of those amazing art treatments will be available on *MTG Arena*! While some of these card styles will be available directly for purchase either through the deck builder or by purchasing bundles in the store, others will be obtainable through in-game events, so be sure to keep an eye on [our weekly blog updates](https://web.archive.org/web/20220208000000/https://magic.wizards.com/mtga-announcements) for what will be available for when!
 
-![All of the ukyio-e lands displayed in two five-card fans](https://media.wizards.com/2022/images/daily/g4rqq8n8ww4r.jpg)
+![All of the ukyio-e lands displayed in two five-card fans](https://i.ormos.uk/32/8f/328f77d31802b9e06192aec5651947fa2fe74419c5d8cbcc80c28bcb60666c69.jpg)
 
 We do want to call out that the neon ink versions of Hidetsugu, Devouring Chaos can still only be found in *Kamigawa: Neon Dynasty* Collector Boosters or as a promotional card distributed by WPN Premium Stores. Similarly, since foil etching can only truly shine as a print technique, this treatment does not appear in *MTG Arena*. For more information on [collecting *Kamigawa: Neon Dynasty* for tabletop play](/en/articles/feature/2022/01-27-collecting-kamigawa-neon-dynasty), you can head over to the dedicated article.
 

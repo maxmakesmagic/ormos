@@ -68,7 +68,7 @@ render_recovery:
 ---
 Tonight we crown a Super League Champion!
 
-![](http://media.wizards.com/2015/mtgo/SSL_S2_Wk4_PlayoffBracket.jpg)
+![](https://i.ormos.uk/e6/ef/e6ef166338f4848780cf01bf7ce41426eefbbd70c7910e3ed865b0aa249a03a5.jpg)
 
 * * *
 
@@ -82,7 +82,7 @@ Last week’s show had a lot of great *Magic*, including four different “win-a
 
 Once all the dust settled, here were the final standings from the Group Stage:
 
-![](http://media.wizards.com/2015/mtgo/SSL_S2_Wk4_TiebreakerStandings.jpg)
+![](https://i.ormos.uk/d0/40/d040a41abae225bf6b71c44052e277fe19131e29e25743e45e2917a0132c64c5.jpg)
 
 Gaby Spartz secured one of the two playoff byes due to her being the only 3-0 player in the league. Paul Rietzl and Gerard Fabiano both won their groups at 2-1 with five game wins against just two game losses so the second bye went all the way down to the fifth tiebreaker: Lifetime Pro Points! Gerard has quite a few, but Paul is the one in the Hall of Fame so he’s now the one who is through to the Top 4 and has already clinched a spot in the Super League Championship, which will start in October.
 
@@ -90,10 +90,10 @@ All 6 players have now submitted new decklists for use in the playoffs, [and the
 
 All five playoff matches will be played tonight, and that means next week we turn our attention to the Modern format. As announced during last week’s show, here are the eight players who will make up the inaugural season of the Modern Super League:
 
-![](http://media.wizards.com/2015/mtgo/MSL_S1_Teaser.jpg)
+![](https://i.ormos.uk/3e/8b/3e8b0b4993576352dba43f61bef71595ea006c1a7d523cfaeaf1c764b071eaf7.jpg)
 
 And don’t forget that the Super League Championship is coming up after Pro Tour *Battle for Zendikar*. Once we see who wins those first round matchups tonight, we’ll know over half the field.
 
-![](http://media.wizards.com/2015/mtgo/SLC_Teaser_PostVSL.JPG)
+![](https://i.ormos.uk/d2/b6/d2b63522e9754fc6cb087d536c8b0712a36d93ab67b8f1c28f634e2b590447aa.jpg)
 
 See you tonight at 6:00 p.m. PT (UTC-7) on [twitch.tv/magic](http://www.twitch.tv/magic)! For more information about *Magic Online*, please visit [mtgo.com/signup](http://mtgo.com/signup).

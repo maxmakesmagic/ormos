@@ -65,7 +65,7 @@ Proper deck selection is key to success in any Constructed format, yet is consis
 
 After Round 7, I had a chance to sit down with three of the players we have been watching, each of whom is playing a different deck. First up was the top-rated player in the hosting Argentina, Andres Monsalve.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/cyw_Monsalve.jpg)
+![](https://i.ormos.uk/33/c9/33c9abf446adacf31fe936ea8598eaea28e34073a9bd7eb3dcfa3196f4838cc3.jpg)
 
 *Andres Monsalve's choice of Uw Devotion is particularly appropriate to represent Argentina.* 
 
@@ -77,7 +77,7 @@ We weren't quite sure what to expect when we came here because everything is via
 
 Second on my list was the Captain Rookie himself, Chile's Rookie of the Year Felipe Tapia Becerra.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/cyw_Becerra.jpg)
+![](https://i.ormos.uk/58/c4/58c40424e52c2b2a04939248df2e9727b65af810472007b558801c5f76f71d48.jpg)
 
 *Felipe Tapia Becerra has opted for a more aggressive version of Esper featuring El Rey.* 
 

@@ -195,7 +195,7 @@ Mark your calendar and check out the full event details [here](/en/articles/magi
 
 The Modern Super League begins tonight! Check out the list of competitors below.
 
-![](http://media.wizards.com/2015/mtgo/MSL_S1_Teaser.jpg)
+![](https://i.ormos.uk/3e/8b/3e8b0b4993576352dba43f61bef71595ea006c1a7d523cfaeaf1c764b071eaf7.jpg)
 
 Every Tuesday through September 29, at 6:00 p.m. Pacific (UTC-7), the newest episode of the Modern Super League's first season airs live on [twitch.tv/magic](http://www.twitch.tv/magic). Check out Randy Buehler's latest [article](https://web.archive.org/web/20150915000000/http://magic.wizards.com/en/MTGO/articles/archive/magic-online/modern-super-league-episode-1-2015-09-15) for a preview of tonight's matches!
 
@@ -321,7 +321,7 @@ In each issue you'll find personalized stats, such as:
 
  
 
-![](http://media.wizards.com/2015/mtgo/newsletter_screenshot.png)
+![](https://i.ormos.uk/84/e8/84e81b5043badc47d5be274bf60d0ace5f16c3ffedf99374919857844091c5fb.png)
 
 And we're always looking for ways to improve this resource! Get directions on enrolling [here](/en/articles/feature/2013/10-14-magic-onlines-news-and-help-resources-2).
 

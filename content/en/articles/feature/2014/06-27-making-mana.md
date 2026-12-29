@@ -68,7 +68,7 @@ DH 8/16: Question for the general population: Is this supposed to be "Pay 1 life
 
 Click to see the newest [cycle of reprint lands](https://web.archive.org/web/20220528150256/https://magic.wizards.com/en/articles/archive/no-matter) to hit Standard.
 
-![](http://media.wizards.com/images/magic/daily/ld/2014/en_pxpelyztqf_cards1.jpg)
+![](https://i.ormos.uk/1d/65/1d652924595e4b168fd5a09d82a0783e2da45c5061c832b6357068cf9c54d3bc.jpg)
 
 [Battlefield Forge](https://web.archive.org/web/20140627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlefield+Forge), [Caves of Koilos](https://web.archive.org/web/20140627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Caves+of+Koilos), [Llanowar Wastes](https://web.archive.org/web/20140627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Wastes), [Shivan Reef](https://web.archive.org/web/20140627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Reef), [Yavimaya Coast](https://web.archive.org/web/20140627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Coast)
 
@@ -94,7 +94,7 @@ The Right Tool For the Job
 
 One of the tools development likes to use to balance Standard is by which kind of dual lands we put in the format. We tend to have a combination of lands in it at any given time—some that are better in aggressive decks, some that are better in controlling decks. The scry lands are definitely better in midrange and control decks, while the Ravnica lands are actually pretty balanced between the two.
 
-![](http://media.wizards.com/images/magic/daily/ld/2014/Cardart_shivanreef.jpg)
+![](https://i.ormos.uk/cb/b3/cbb346bd8d56e24ddba49233f3ced50eefeb9b609758e1b2edcd8b23f910ec11.jpg)
 
 [Shivan Reef](https://web.archive.org/web/20140627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Reef) | Art by [Rob Alexander](https://web.archive.org/web/20140627000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Rob+Alexander%22%5D)
 

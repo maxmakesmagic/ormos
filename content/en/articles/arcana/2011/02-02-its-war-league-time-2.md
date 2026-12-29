@@ -67,7 +67,7 @@ The war between the Phyrexians and the Mirrans is [coming to your store](/en/eve
 
   
 
-![](http://media.wizards.com/images/magic/daily/arcana/638_closeup.jpg) 
+![](https://i.ormos.uk/d4/bd/d4bd0988eb7de833bb2977aa3e2ea2ab89dfabd2d8c2d270fc1e610401c81043.jpg)
 
   
 
@@ -77,4 +77,4 @@ The actual War League is a recommendation from Wizards of the Coast. Everyone st
 
   
 
-![](http://media.wizards.com/images/magic/daily/arcana/638_chart.jpg)
+![](https://i.ormos.uk/53/b3/53b3c3e83d2814c17a558b3f82a50bcf7d112b36dafed596819a40234414e06f.jpg)

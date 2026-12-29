@@ -71,7 +71,7 @@ Players won't be able to turn back time, mystically re-wrapping boosters to chan
 
 You studied, you planned ahead, and you followed your dream doggedly until an invitation was finally yours. You've proven once and for all that, while not as cool as time-travel (not even close to as cool), foresight and stick-to-it-ness can be just as effective. All that's left are the Championship Finals themselves. [*Fate Reforged* Limited Championship Finals](#ltdfinals) are up first on Saturday, March 7, 8:00 a.m. Pacific. The [*Fate Reforged* Standard Championship Finals](#strdfinals) follow closely behind on Sunday, March 15, 8:00 a.m. Pacific. Whatever leads you down your path to the Championships, good luck!
 
-![](http://media.wizards.com/2015/mtgo/MTGO_1-28-2015_img1.Jpg)
+![](https://i.ormos.uk/f4/f6/f4f697f977edb5272413aa28519be6c5533d0b131180220c4942c191c7aaa91b.jpg)
 
 [Crux of Fate](https://web.archive.org/web/20150128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crux+of+Fate) | Art by [Michael Komarck](https://web.archive.org/web/20150128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&&method=visual&&action=advanced&&artist=[%22Michael+Komarck%22])
 

@@ -73,7 +73,7 @@ Clash Packs are not replacing Event Decks, but instead will alternate with them 
 
 We've kept the lists secret while we went through previews, but now that the entire set is previewed, we can show you just what you'll get when you pick up these:
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc20140707_cp.jpg)
+![](https://i.ormos.uk/17/73/17738b695d4f3de2fca54dff48cfdab0aee120a1e8acd88aa2c35c821ea215cc.jpg)
 
 <section class="archive-deck" data-deck id="fate">
 <h2>Fate</h2>

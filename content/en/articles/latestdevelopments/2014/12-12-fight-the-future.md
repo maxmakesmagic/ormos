@@ -61,7 +61,7 @@ archive_source:
   sha256: 679a46b76e0125c1be324bab139b892e22d9d0b2934529989f6304a245709698
 render_recovery: []
 ---
-[![](http://media.wizards.com/2014/images/daily/topper_ld20141212.jpg)](https://web.archive.org/web/20141212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386700)
+[![](https://i.ormos.uk/00/96/009642927797625767ed03637970be4bafe4eb6b0df80f89682baa80e8e4c769.jpg)](https://web.archive.org/web/20141212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386700)
 
 As we continue to review the results of *Magic*'s World Championship, I want to look at how we, in development, take a crack at figuring out what may or may not be good in *Magic*'s future, and how we make sure that it's fun for all of you to play.
 

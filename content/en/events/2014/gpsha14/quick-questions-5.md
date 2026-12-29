@@ -54,12 +54,12 @@ render_recovery: []
 ---
 What are the best cards in both your Booster Drafts today? 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Gao-Tan.jpg)
+![](https://i.ormos.uk/0e/8a/0e8a737353e6eff4e67f96bab07aef06b5c981da9a009391903fece075bc743c.jpg)
 
  ***Gao Tan:** Pod 1: [Sagu Mauler](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sagu+Mauler)  
  Pod 2: [Savage Knuckleblade](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Knuckleblade)* 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Han-Bing2.jpg)
+![](https://i.ormos.uk/46/04/4604fb4dfacf86e02ab6208af843f162306dc556038c82d77a94349f2f4da032.jpg)
 
  ***Han Bing:** Pod 1: [Crater's Claws](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crater%27s+Claws)  
  Pod 2: [Utter End](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Utter+End)* 
@@ -69,7 +69,7 @@ What are the best cards in both your Booster Drafts today?
  ***Charles Lai:** Pod 1: [Winterflame](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winterflame). It won me a crucial game.  
  Pod 2: Either [Siege Rhino](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) or [High Sentinels of Arashin](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Sentinels+of+Arashin).* 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Yuuki-Ichikawa.jpg)
+![](https://i.ormos.uk/2b/c0/2bc00cd697ad23d314359a90f3eb1b63e4dfd3bed52a7ff07b76e565490144d4.jpg)
 
  ***Yuuki Ichikawa:** Pod 1: [Empty the Pits](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empty+the+Pits). That card is crazy.  
  Pod 2: Double [See the Unwritten](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=See+the+Unwritten)!* 
@@ -79,12 +79,12 @@ What are the best cards in both your Booster Drafts today?
  ***Zhang Mengqiu:** Pod 1: [Butcher of the Horde](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+the+Horde)  
  Pod 2: My deck is terrible, I think the best card is [Warden of the Eye](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+Eye).* 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Albertus-Law.jpg)
+![](https://i.ormos.uk/49/f6/49f68ebc4f82c57edffd66c8dce46a899d235787a58639b3b5845fbe87eb93f1.jpg)
 
  ***Albertus Law:** Pod 1: [Ashcloud Phoenix](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashcloud+Phoenix)  
  Pod 2: [Mantis Rider](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider)* 
 
-![](http://media.wizards.com/2014/events/gpsha14/QQ-Yuuya-Watanabe.jpg)
+![](https://i.ormos.uk/d3/eb/d3ebc42f80f0cd4c84b5e21f530911a2535833e754207c0eddabe8c5bc6503a5.jpg)
 
  ***Yuuya Watanabe:** Pod 1: [Incremental Growth](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incremental+Growth). I had two copies!  
  Pod 2: [Necropolis Fiend](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropolis+Fiend)* 

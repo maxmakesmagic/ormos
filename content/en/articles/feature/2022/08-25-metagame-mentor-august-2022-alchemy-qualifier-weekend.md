@@ -112,7 +112,7 @@ All these players earned an invitation to their Regional Championship, which wil
 
 # The *MTG Arena* Path to the Pro Tour
 
-![](https://media.wizards.com/2022/images/daily/pU38snweyD.jpg)
+![](https://i.ormos.uk/a6/d8/a6d8106b46231106b237b4e1650dfbcc94ad4af35b20bc04ab3cf8ea8b7e2fe1.jpg)
 
 Would you also like to qualify for the Pro Tour (and [by extension](https://magic.gg/news/return-of-the-pro-tour-details), for the corresponding Regional Championship in your region)? Then beginning in September, you'll be able to do so by reaching seven wins in Day Two of a Qualifier Weekend on *MTG Arena*!
 

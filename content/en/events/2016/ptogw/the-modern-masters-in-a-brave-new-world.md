@@ -62,7 +62,7 @@ All three are live for the Top 8 right now, adjusting to the changes with aplomb
 
 But that didn't mean the ban avoided shaking up his testing. "I expected all Hell to break loose," he said. Dickmann knew that the [Splinter Twin](https://web.archive.org/web/20160206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) deck played the role of "Fun Police" in Modern to some degree, and thought that the pro-active decks—Burn, Tron, Affinity, Infect—would run amok.
 
-![](http://media.wizards.com/2016/events/ptogw/dickmann_mm.jpg)  
+![](https://i.ormos.uk/e7/65/e765d4a399670dbf183207d4a27825569e0ce999071aacf7697a923232b4f9f3.jpg)\
 *Patrick Dickmann may be known for being a Twin player, but the Modern Master also has plenty of experience with Affinity.*
 
 Though the Jeskai Control deck, which still plays both [Splinter Twin](https://web.archive.org/web/20160206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) and [Deceiver Exarch](https://web.archive.org/web/20160206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch) analogues ([Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20160206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker) and [Restoration Angel](https://web.archive.org/web/20160206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel)), is still live in the format, Dickmann said, "It's just too slow." He continued, "I like to put on pressure and tempo, and \[Jeskai\] doesn't do that." The "Tarmotwin" tempo lover couldn't quite find his sweet spot. Though he tested Blue-Red Delver, he found it lacking.
@@ -81,7 +81,7 @@ Perhaps the same could be said of Grand Prix Detroit 2013 winner, Josh McClain. 
 
 Enter the ChannelFireball and Face-to-Face Games Eldrazi deck, the colorless beast everyone is scrambling to beat. "I thought the deck was okay; I thought it was mediocre," McClain said. "But once 16 out of 20 players were on the deck, I realized, 'I just must be wrong.'" And just like Dickmann, he joined them rather than beating them. Going into Day Two, he's 4-1 in Modern, with his sights on the Top 8.
 
-![](http://media.wizards.com/2016/events/ptogw/mcclain_mm.jpg)  
+![](https://i.ormos.uk/86/fd/86fd16b3d737b2f6d5fa37c2cd06e6eec90fe5683428d99f8af0738c3148ccd2.jpg)\
 *Josh McClain trusted his team's testing in the Eldrazi deck, opting to play it instead of a [Voice of Resurgence](https://web.archive.org/web/20160206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence) strategy, which underperformed for him in testing.*
 
 Two of the Modern Masters looked at the format, figured out the flow, and went with the tide. Dickmann went with his standby, and McClain went with his team. But there was one Modern Master who returned to his Modern mooring rock when the seas got rough.
@@ -94,7 +94,7 @@ Twentieth-ranked Lee Shi Tian, the Hong Kong native with *three* Modern Pro Tour
 
 With four main deck [Blood Moon](https://web.archive.org/web/20160206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon), and just enough early blue disruption, Blue Moon quiets early assaults, then just completely locks the game down. "And people still don't know how to beat the deck," Lee said. "Post-board they search out basic lands, but that doesn't *beat* the deck, he said. "They still lose to [Blood Moon](https://web.archive.org/web/20160206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)." They just don't know that they do.
 
-![](http://media.wizards.com/2016/events/ptogw/lee_mm.jpg)  
+![](https://i.ormos.uk/48/00/4800b2e82f28d02143032cadadd779c4902129bc0f11cff1fa4c039f330bdd5d.jpg)\
 *(20) Lee Shi Tian selected a deck he is more than a little familiar with for this Pro Tour: Blue Moon.*
 
 "I think it's the best deck here," Lee trumpeted, which isn't a crazy claim, seeing as how one of the four people playing the deck this weekend, Jason Chung, was undefeated after Day One. "And it can beat the Eldrazi too," he added.

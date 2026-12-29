@@ -98,7 +98,7 @@ You may enter Day 1 events as many times as you like, but winning multiple Day 2
 
 Everyone who enters will receive the Neon Samurai sleeve:
 
-![Neon Samurai card sleeve](https://media.wizards.com/2022/images/daily/sleeve_neon_samurai.png)
+![Neon Samurai card sleeve](https://i.ormos.uk/66/28/66281170583101e13e819d807b93504b086127bb412dbe6b0d622c35f7ce76fd.png)
 
 ## Event Details
 

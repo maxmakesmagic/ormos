@@ -64,7 +64,7 @@ It was an all-Japan final, and the first since Makihito Mihara defeated Ryo Ogur
 
 Either way, the match heralded the return of Japan to the top of the *Magic* world.
 
-![](http://media.wizards.com/2015/events/ptbfz/ptbfz_f_takimura_tamada.jpg)  
+![](https://i.ormos.uk/b5/a7/b5a7cd29a09b2f1e40030289c05bc4533df9e0a38e680b3e2dc9e3144d91b6ae.jpg)\
 *Regardless of the winner, Japan would have its first Pro Tour champion in nearly four years.*
 
 # The Decks
@@ -81,7 +81,7 @@ Things went according to plan for both decks in the first game, with an early [H
 
 But a second [Mantis Rider](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) hastened the clock significantly, and Takimura needed an answer as he fell to 10 life—the death zone if Tamada had [Jeskai Charm](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Charm) to go with his [Mantis Rider](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider)s—and drew for his turn. In fact, Tamada did have the Charm, but a timely [Dromoka's Command](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) from Takimura meant that the [Mantis Rider](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider)s wouldn't be around to cause him trouble. He had his Hangarback fight and die in battle to clear away one Mantis while creating blockers for the second. With [Siege Rhino](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) joined by a [Warden of the First Tree](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+First+Tree) across the table from his now-depleted board, Tamada conceded the opener.
 
-![](http://media.wizards.com/2015/events/ptbfz/ptbfz_f_takimura1.jpg)  
+![](https://i.ormos.uk/d7/3d/d73d5cb182f12855cad1609c6732594b9770416728a4cba3dd6e2b3d1458d063.jpg)\
 *Kazuyuki Takimura's fifth Pro Tour produced some big results. Would he be able to take home a Pro Tour title to his fiancé?*
 
 An aggressive start awaited Takimura in the second game, with double [Warden of the First Tree](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+First+Tree) getting aggressive on the ground. At least, they tried to, though Tamada's [Jace, Vryn's Prodigy](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy) and [Hangarback Walker](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) shut that down. As Takimura tried to gain the ground again with [Siege Rhino](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino), Tamada transformed his Jace and added [Gideon, Ally of Zendikar](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) alongside it. The duo helped Tamada as he started to take over, with [Fiery Impulse](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Impulse) picking off one Warden and then Jace bringing it back to finish off its pair, while Gideon began to provide a stream of tokens.
@@ -90,7 +90,7 @@ A second [Siege Rhino](https://web.archive.org/web/20151018000000/http://gathere
 
 The third game was a lesson in tempo, and in exactly why Tamada's card choices were so good on the weekend. The game progressed slowly, with a growing [Hangarback Walker](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) getting an assist from [Dromoka's Command](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) to take out [Seeker of the Way](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way), and [Gideon, Ally of Zendikar](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) making a chump blocker for the Hangarback when Takimura was forced to play a tapped land on the fourth turn rather than the [Siege Rhino](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) in his hand.
 
-![](http://media.wizards.com/2015/events/ptbfz/ptbfz_f_tamada1.jpg)  
+![](https://i.ormos.uk/66/24/662486874ed5665804930f57d4518c344ecc41444d4ce4148c086fdbead2c4d0.jpg)\
 *Ryoichi Tamada has long struggled to break through on one of* Magic*'s stages. This weekend, he succeeded, and now he was only one match away from a title.*
 
 Having survived the critical turn with Gideon, Tamada went to work. [Valorous Stance](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valorous+Stance) took down the Rhino, and [Jeskai Charm](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Charm) undid all the work Takimura had done on Hangarback by putting it on top of his library. That allowed Gideon's allies to begin attacking, while a second Charm again bounced the Hangarback that Takimura had been forced to replay.
@@ -99,7 +99,7 @@ With no better options, Takimura tapped out for the Hangarback a second time. Th
 
 *Magic* can be a game of calculated risks, and in need of just one more game win to be crowned the victor of Pro Tour *Battle for Zendikar,* Tamada took one of those in the fourth gaming. Looking at a six-card hand that contained [Fiery Impulse](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Impulse) as well as [Jace, Vryn's Prodigy](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy), Tamada decided that being on the draw with a scry trigger due to his mulligan was enough to keep the hand.
 
-![](http://media.wizards.com/2015/events/ptbfz/ptbfz_f_tamada2.jpg)  
+![](https://i.ormos.uk/14/ec/14ec2bfe8b10a74396634e1ba2d7e6c6a7a6f66b8f6c71921dc15cfbe82c829b.jpg)\
 *Tamada, surveying his hand to figure out what land to get out of his deck.*
 
 Unfortunately, that risk did not pay off, and Tamada found only one land in the next four turns, sheepishly picking up his cards and sending the match to a winner-take-all Game 5.
@@ -108,7 +108,7 @@ The final game start slowly for both players, as a second turn [Warden of the Fi
 
 That presented Tamada with a hugely critical turn. He could play the Gideon and make a token, hoping to block Anafenza, treading water but allowing him to untap with the Planeswalker in play. If Takimura had a trick or removal spell, Gideon would fall immediately and swing the game in his favor. Faced with no choice but to go for it, Tamada cast Gideon, made a token, and passed the turn.
 
-![](http://media.wizards.com/2015/events/ptbfz/ptbfz_f_takimura2.jpg)  
+![](https://i.ormos.uk/b7/82/b782f6bcefa20cd6d563bb012c9702dd943d35d3bf22f56929fe87ccdb94d355.jpg)\
 *Takimura's intensity shows when he starts seeing a path to victory.*
 
 When Takimura cast a [Hangarback Walker](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) on the next turn, it looked like Tamada's gamble may have paid off. But the Hangarback was followed by a [Dromoka's Command](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) that picked off the token and allowed Anafenza to take out Gideon. Down to just a [Wingmate Roc](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc) in hand, Tamada cast it and tried to block the now 3/3 Hangarback on the next turn when it rumbled in with Anafenza. When [Abzan Charm](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) followed to save the Hangarback and [Siege Rhino](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) came down after, Tamada had seen enough.
@@ -117,5 +117,5 @@ Takimura, ever cool, accepted Tamada's handshake and breathed a deep sigh as he 
 
 Go on, Kazuyuki Takimura. You've earned it, and more. You're the Pro Tour *Battle for Zendikar* champion.
 
-![](http://media.wizards.com/2015/events/ptbfz/ptbfz_f_champion.jpg)  
+![](https://i.ormos.uk/c0/17/c017a03ef1b6b29fdc86d302b2865ef6f2db55d33ac31620a88377dd4428dff2.jpg)\
 *Congratulations to Kazuyuki Takimura, the Pro Tour* Battle for Zendikar *champion!*

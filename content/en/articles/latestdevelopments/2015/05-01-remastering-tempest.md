@@ -65,7 +65,7 @@ render_recovery: []
 
 For today's article, I'm going to talk about just a few of the things we have learned since 1997, and what we did to give *Tempest* the "Remastered" update—to bring it up to the bar that we have for Limited formats today—and compare it to the original *Tempest* set.
 
-![](http://media.wizards.com/2015/images/daily/cardart_CursedScroll.jpg)
+![](https://i.ormos.uk/c0/8b/c08beb778339880986111fbc2211761375ddd859ba299376f911633146a9b3d7.jpg)
 
 [Cursed Scroll](https://web.archive.org/web/20150501000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll) | Art by [D. Alexander Gregory](https://web.archive.org/web/20150501000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22D.+Alexander+Gregory%22%5d)
 
@@ -157,7 +157,7 @@ I have no doubt that there will be plenty of games where color screw will choose
 
 # Common Hosers
 
-![](http://media.wizards.com/2015/images/daily/6circles_of_protection.png)
+![](https://i.ormos.uk/13/20/132001cbc2f99db0e2a307269aec3c9696db4d331395fc7baa70e2ec7efe31c9.png)
 
 Looking at white in *Tempest*, eleven of the 21 common slots are creatures. That alone is lower than in most sets now, but perhaps more surprising is that of the remaining 10 slots, a full 6 are circles of protection. Once considered to be a mainstay of white's color pie, we have come a long in the past eighteen years, and realized that playing a circle of protection or two and totally removing your opponent's way to win the game while you slowly ping away at them with an evasion creature just isn't fun.
 

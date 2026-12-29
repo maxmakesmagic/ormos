@@ -62,7 +62,7 @@ Bohny had built an Abzan deck with a slight Warrior theme, Bing was simply playi
 
 Bohny led with [Seeker of the Way](https://web.archive.org/web/20141129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way) and [Ainok Bond-Kin](https://web.archive.org/web/20141129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ainok+Bond-Kin) but didn't get very far before Bing caught up to him with [Sultai Flayer](https://web.archive.org/web/20141129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Flayer) and [Highspire Mantis](https://web.archive.org/web/20141129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Highspire+Mantis). Bohny's [Anafenza, the Foremost](https://web.archive.org/web/20141129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost) was matched perfectly by Bing [Suspension Field](https://web.archive.org/web/20141129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suspension+Field).
 
-![](http://media.wizards.com/2014/events/gpstr14/fm8_bohny.jpg)
+![](https://i.ormos.uk/93/ed/93ed55e40e531e18536610736c4e88ff8873272dbdbb1425d01df2595a3f8721.jpg)
 
 *Nico Bohny*
 

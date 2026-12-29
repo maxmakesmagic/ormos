@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Topping the Swiss standings yesterday, the Hareruya Pros couldn't have found themselves in a better position to make the Top 4. Clearly very happy and spirits high, Tomoharu Saito, Kenji Tsumura and Yuta Takahashi eagerly awaited their next Sealed Pool.
 
-![](http://media.wizards.com/2015/events/gpbej15/SaitoTsumuraTakahashi1.jpg)  
+![](https://i.ormos.uk/30/62/306241cef38d7d950c939bae01fb843579c28688ccc18b2119c78ffc9edb03b2.jpg)\
 *Yuta Takahashi, Tomoharu Saito and Kenji Tsumura carefully review their card pool.*
 
 Once received, Saito "did his thing" and proceeded to lay out his team's entire card pool in neat rows. It's a little creepy, how he manages to align all the cards with unparalleled perpendicularity. In his words, "it's my superpower".
@@ -75,7 +75,7 @@ Somehow, it didn't seem right. The Blue-Black Devoid deck wasn't powerful enough
 
 Toggling between his options, Saito decided it was better to pair Red with Black and quickly swapped out the Blue cards. The resulting product looked very brutal indeed. With double [Sludge Crawler](https://web.archive.org/web/20151025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sludge+Crawler), triple [Kozilek's Sentinel](https://web.archive.org/web/20151025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Sentinel), double [Nettle Drone](https://web.archive.org/web/20151025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettle+Drone), double [Dominator Drone](https://web.archive.org/web/20151025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dominator+Drone) and the supremely powerful pair of [Vile Aggregate](https://web.archive.org/web/20151025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vile+Aggregate)s, it looked like this was the second finalized deck.
 
-![](http://media.wizards.com/2015/events/gpbej15/SaitoTsumuraTakahashiRBDevoid.jpg)  
+![](https://i.ormos.uk/d7/b7/d7b72cd22521a43ecc9b7790650ca5824ecfb037e76a6df0bd470405ae114889.jpg)\
 *The diamond in the rough.*
 
 Takahashi fine-tuned his product, which led to the discussion of how to split the three copies of [Stonefury](https://web.archive.org/web/20151025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonefury) and who should get custody of the coveted [Rolling Thunder](https://web.archive.org/web/20151025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rolling+Thunder).
@@ -108,7 +108,7 @@ But Saito had other plans.
 
 Now that Saito was done with his "nearly-perfect", "bordering-insane" Black-Red Devoid deck, he motioned for Tsumura to switch seats as he tried to piece together the scraps. Takahashi added the final flourish to his Red-Green Landfall deck and all three players zoned in on the third deck.
 
-![](http://media.wizards.com/2015/events/gpbej15/SaitoTsumuraTakahashiCombine.jpg)  
+![](https://i.ormos.uk/77/08/77088e5e1a6422b8e508403b76c5bb61f3a6ea0556c78d3c0269ff728b0069dc.jpg)\
 *May our powers combine, to find the final deck!*
 
 "Ok, I think we should go with White-Blue fliers. I won't get greedy with the Black," Saito said while relegating [Fathom Feeder](https://web.archive.org/web/20151025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fathom+Feeder) and [Drana's Emissary](https://web.archive.org/web/20151025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drana%27s+Emissary) to the side." Clearly the weakest deck of the three, at least it was consistent and had a dedicated game plan with some bombs.

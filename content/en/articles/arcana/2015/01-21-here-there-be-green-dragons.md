@@ -77,7 +77,7 @@ The very first mono-green Dragon, however, was this all-star from *Mirage*.
 
 All three mono-green Dragons only saw print as part of a cycle of monocolored Dragons. The *Mirage* cycle was somewhat famous (or infamous, depending on your point of view) for quite a while. None of them saw much serious tournament play, but they earned a place in more than one young Planeswalker's heart for their uniqueness early in the game, even if [Crimson Hellkite](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crimson+Hellkite) was the *Mirage* Dragon that kept kids up at night.
 
-![](http://media.wizards.com/2015/images/daily/ARC20150121_miragedragons.png)
+![](https://i.ormos.uk/d6/ab/d6ab4a62ee2e81d7fbdafa82de1ccf40f9038f89cea38950b631b688797951dc.png)
 
 But [Canopy Dragon](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canopy+Dragon)'s lack of flying, and the general lack of green Dragons across *Magic*'s history, is meant to emphasize the fact that green is really, really not the color of flying. And Dragons, as we all know, tend to fly ([Canopy Dragon](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canopy+Dragon)'s difficulty lifting off notwithstanding).
 

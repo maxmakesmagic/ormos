@@ -90,7 +90,7 @@ Best of all, however, was the almost literal turn two kill Leo Lahonen was respo
 
 # 3\. Team Italy Nearly Repeats
 
-![](http://media.wizards.com/2016/events/2016wmc/m_team_italy.jpg)
+![](https://i.ormos.uk/3e/6b/3e6b03418322badfabf34e68c2f9f3a4cdf641c4d9a89f5b819734f2bfa14c14.jpg)
 
 Andrea Mengucci was the only player in the room on Sunday who was gunning for back-to-back World *Magic* Cup titles. However, it wasn't so much for himself than it was for Italy, and Mattia Rizzi, Alessandro Casamenti, and Alessandro Portaro shared similar passion and patriotism. If they had won out, they would have jointly created the first ever repeat country of the World *Magic* Cup together, and for it to happen one year after another would be beyond anyone's wildest dreams.
 
@@ -104,7 +104,7 @@ Nonetheless, it was a good run for the Italians, and even though they didn't run
 
 # 2\. Belgium's Jerome Bastogne Showing his Goryo's Vengeance Expertise
 
-![](http://media.wizards.com/2016/events/2016wmc/m_belgium_sf.jpg)  
+![](https://i.ormos.uk/43/bc/43bca61a3a2abf4d630768b02d47edba8e8ed4275085fb6dbaf95069f603e429.jpg)\
 *Belgium's Jerome Bastogne piloted an incredible game that was easily picked as the coverage team's favorite of the weekend.*
 
 The team from Belgium had dominated the tournament, as they didn't lose a match on Day One and had an almost unblemished record on Day Two. Three of their team members (Peter Vieren, Pascal Vieren, and Branco Neirynck) were all familiar names with multiple Grand Prix Top 8s to their name, but their hidden weapon was relative unknown Jerome Bastogne. Bastogne was one of the many Modern masters who had won a Modern World *Magic* Cup Qualifier with a deck that he had been playing for over a year. His weapon of choice, the [Goryo's Vengeance](https://web.archive.org/web/20161120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goryo%27s+Vengeance) deck also known as Grishoalbrand, was one that he knew inside out, as he showed with his detailed explanations during a [deck tech](https://www.twitch.tv/magic/v/102045765) and with his impressive wins in the Top 8.
@@ -121,7 +121,7 @@ Belgium came very close to the trophy, but in the finals, even Bastogne couldn't
 
 # 1\. Redemption for Greece
 
-![](http://media.wizards.com/2016/events/2016wmc/m_2016wmc_greecewinners.jpg)  
+![](https://i.ormos.uk/60/e6/60e6c7e386aaaf3300148818d126bcbf4d35b9c551c96e649061f30b6aafc4fd.jpg)\
  Team Greece
 
 Historically, Greece had always been a strong contender when it came to the World *Magic* Cup. Being one of two countries to boast a 100% Day Two rate (the other is Scotland), they also made it to the finals of the 2014 World *Magic* Cup. National Champion Bill Chronopoulos was on the lineup which fell to the Danes in the finals two years ago.

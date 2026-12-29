@@ -65,7 +65,7 @@ render_recovery:
 
 So all those superlative descriptions and nomenclature for Shenhar are great and all, but, his opponent, Jérémy Dezani needs only one—Number One. Right now, Jérémy Dezani is the top-ranked player in the world. It was at this new-format Pro Tour last year where Jérémy Dezani became a household name, and came like a screaming [Wingmate Roc](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc) across the sky to announce his rise into the top levels of *Magic*. He has yet to slow and has come with a creature-light, nary -absent, Mardu Planewalker deck that keeps the board clear while gaining incremental advantage with cards like Chandra Pyromaster, [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan%2C+the+Dragonspeaker), and even an Elspeth, Sun's Champion. 
 
-![](http://media.wizards.com/2014/events/ptktk/r6_dezani_shenhar.jpg)
+![](https://i.ormos.uk/ae/f7/aef74e388f5d406be458ba4afa954faf65e3823eed4c027705fbba57b95e47b1.jpg)
 
 *The two titanic Platinum-pro players, Jérémy Dezani and Shahar Shenhar, go head-to-head in Round 6.* 
 
@@ -81,7 +81,7 @@ Though the planeswalker went up to five loyalty, it soon became a little card ad
 
 Once Shenhar had four untapped lands, he started with the end-of-turn burn. Always sternly learn from the end-of-turn burn. [Magma Jet](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet), [Lightning Strike](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike), and [Stoke the Flames](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames) on successive turns emanated, came forth and singed Dezani over and over. And the relatively scoreless game quickly became 19-10 in Shenhar's favor. This first game can be hard for Mardu Planeswalkers, because all the creature removal in the world does nothing against multiple [Lightning Strike](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike)s. 
 
-![](http://media.wizards.com/2014/events/ptktk/r6_shenhar.jpg)
+![](https://i.ormos.uk/b1/8b/b18bb3cbd1a959a0aaec36fe97b9521c1f8551394737484c562bbb4a9d4b0324.jpg)
 
 *Given enough time and a lack of pressure, Shenhar's Jeskai deck can sculpt a lethal hand of burn spells.* 
 
@@ -99,7 +99,7 @@ This game, it was Shenhar who had some stranded cards. Dezani's deck is quite lo
 
 Dezani had two 1/1 Warriors, thanks to a [Mardu Charm](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Charm) (immune from [Suspension Field](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suspension+Field)), and they came marching forth after a [Lightning Strike](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) burned Shenhar's [Seeker of the Way](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way) to death. Dezani was off to a more proactive start this game, and passed the turn back to Shenhar with him at 13, due in part to a [Crackling Doom](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Doom) taking out a second [Seeker of the Way](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way). 
 
-![](http://media.wizards.com/2014/events/ptktk/r6_dezani.jpg)
+![](https://i.ormos.uk/c4/9e/c49e5aa5cfe8508358a0f7475667774f3816fecb42bc57f1a851cfec8102a939.jpg)
 
 *Dezani's Mardu deck is capable of supplying a lot of threats that are immune to creature removal.* 
 

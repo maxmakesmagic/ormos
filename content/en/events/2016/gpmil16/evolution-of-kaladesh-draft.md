@@ -76,7 +76,7 @@ Another highlight of the format is that is has produced extremely disparate opin
 
 "A lot of teams think the control decks are the way to go in this format, but other teams think you should be aggro at all costs," explained Joe Demestrio. "For instance, I'll take [Thriving Rhino](https://web.archive.org/web/20161211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thriving+Rhino) over [Welding Sparks](https://web.archive.org/web/20161211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Welding+Sparks), which I wouldn't have done at the beginning of the format. I think Sparks is a better card, but I really want to be the green aggro deck."
 
-**![](http://media.wizards.com/2016/events/gpmil16/GP-MIL16-Demestrio.jpg)**  
+**![](https://i.ormos.uk/bb/1c/bb1c236968fdb22441e7cc2771f3cbb2c2ec9e88382f009b92ddee1295712a04.jpg)**\
 *Joe Demestrio, like many others, holds very strong – and often conflicting – views on* Kaladesh *draft.*
 
 That type of evaluation comes with time in a format, and the fact it's an opinion that Demestrio strongly holds – but isn't universally shared – says a lot about the strength of the set.

@@ -52,7 +52,7 @@ In addition, (10) Alexander Hayne, (6) Shahar Shenhar, (13) Jacob Wilson, (25) K
 
 But what about the players in Asia Pacific? Let just take a quick peek at some of the top Asia Pacific countries ranked in order of their respective Point Leaders.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/lee_shi_tian.jpg)
+![](https://i.ormos.uk/e9/33/e933092de6baac6fa49a79a5e470cfd052e9943e53d1bdd511b4fbc28be86132.jpg)
 
 *1st Place: Hong Kong – (17) Lee Shi Tian*
 
@@ -62,7 +62,7 @@ After a stellar finish at Pro Tour Journey to Nyx, "Modern Master" (17) Lee Shi 
 
 Zheng Jingwei (24 Pro Points) received the bulk of his points from a Top 16 finish at Pro Tour *Theros* and a Top 8 at Grand Prix Melbourne on consecutive weeks and is on track to repeat the feat of New Zealand National Champion once again.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/raymond_tan.JPG)
+![](https://i.ormos.uk/7b/47/7b47684bcab11b1ee70a2e9baed3c0bf6437f9df36ca618747af7e93620dd634.jpg)
 
 *3rd Place: Malaysia - Raymond Tan*
 
@@ -72,7 +72,7 @@ Raymond Tan (20 Pro Points) surprised all of Asia when he came out of nowhere to
 
 This veteran superstar and four-time Grand Prix Top 8 competitor from Down Under has been silently racking up decent finishes, including 50th place at Pro Tour *Born of the Gods*. Justin Cheung (18 Pro Points) is a widely respected player around the continent and despite not being qualified for Pro Tour Journey to Nyx, we can expect to see him do great things in the next quarter, or die trying. Justin Robb (11 Pro Points), Patty Robertson (9 Pro Points) and Daniel Unwin (9 Pro Points) are also giving chase and it could be anyone's game.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/kelvin_chew.JPG)
+![](https://i.ormos.uk/32/ef/32efdec0ffb3d371c05a2898406097bb8cd7a839f0658af033ae2e5b778e8ed0.jpg)
 
 *5th Place: Singapore - Kelvin Chew*
 
@@ -84,7 +84,7 @@ Ever since his Top 8 appearance at Pro Tour *Return to Ravnica*, Kelvin Chew (16
 
 Two-time Grand Prix competitor Park Jun Young (15 Pro Points) finds himself in a neck-in-neck race with fellow countryman Nam Sung-Wook (14 Pro Points). Even though Park did break into the Top 8 of Grand Prix Kuala Lumpur, Nam closed up the gap considerably by winning Grand Prix Melbourne, while also becoming the first South Korean player to win a Grand Prix. As we speak, Nam is still undefeated with 10 wins and it won't be surprising to see him revisit the Top 8 stage again.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/kuo_huang.JPG)
+![](https://i.ormos.uk/7e/0d/7e0dade63f909ab2d2095009cc72dfc8101a4311c058609426939e576c87a827.jpg)
 
 *7th Place: Taiwan - Kuo Tzu-Ching*
 

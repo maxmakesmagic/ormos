@@ -77,7 +77,7 @@ It wasn't until the Saporito's ninth place finish, followed by no major action f
 
  
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_saporito.jpg)  
+![](https://i.ormos.uk/cc/ef/ccef15955e60bf1ff2cc5aecf35377917fab107fa15873876f59a4aaa645e6bd.jpg)\
 *2015 World Championship Competitor Thiago Saporito*
 
  

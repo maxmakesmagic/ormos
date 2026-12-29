@@ -89,7 +89,7 @@ The bad news is, the creator of one of the Top 8 rules text submissions violated
 
 So now we have our Top 4 designs! This round works the same as the last one, so vote for your favorite in each pair of cards. We should have the final vote THIS WEEK, on Wednesday, May 22. Don't wait until Monday to vote in the finals, because it will be TOO LATE by then!
 
-![](http://media.wizards.com/images/magic/daily/features/ymtc248_bracket.jpg) 
+![](https://i.ormos.uk/bb/d4/bbd4f7f19cd75e227899facfffcd48a6fbcd62db017c25fadde6a3222500aa8d.jpg)
 
   
 
@@ -112,7 +112,7 @@ Join me in two days when we make the final rules text selection!
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
 
  
 

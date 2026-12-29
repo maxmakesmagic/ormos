@@ -94,7 +94,7 @@ Vraska was intrigued. The whole business felt like a trap, so she put on her fla
 
 She concentrated on the location in her mind, her room fell into shadow, and she planeswalked through a dark slice in the air.
 
-![Pools of Becoming](http://media.wizards.com/2017/images/daily/v4kIREZLFG.jpg)
+![Pools of Becoming](https://i.ormos.uk/80/09/8009c0f367b24229dea0cd293aa115835b68f6a49d53d29a5ef203064ef20755.jpg)
 
 [Pools of Becoming](https://web.archive.org/web/20170920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pools+of+Becoming) | Art by [Jason Chan](https://web.archive.org/web/20170920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Chan%22%5d)
 
@@ -216,7 +216,7 @@ She held up an emerald hand. "Navigator!"
 
 The navigator, Malcolm, flew up to the quarterdeck and approached Captain Vraska. He was a siren, naturally gifted in the art of navigation, and a lifelong member of the Brazen Coalition. As a celestialist, he specialized in using charts, compasses, and astrolabes—combined with spells—to divine more information from the stars.
 
-![Siren Lookout](http://media.wizards.com/2017/images/daily/c4rd4r7_GSjCtamjmq.jpg)
+![Siren Lookout](https://i.ormos.uk/0d/11/0d11b9485a377ad8c77d92825c4271d50a37750220ba78f1b96a8d4b02e0321d.jpg)
 
 [Siren Lookout](https://web.archive.org/web/20170920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siren+Lookout) | Art by [Chris Rallis](https://web.archive.org/web/20170920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rallis%22%5d)
 
@@ -492,7 +492,7 @@ Vraska's heart caught in her chest; she shook her head, and Jace frowned.
 
 * * *
 
-![Sorcerous Spyglass](http://media.wizards.com/2017/images/daily/c4rd4r7_2gx4t2bG7S.jpg)
+![Sorcerous Spyglass](https://i.ormos.uk/0b/61/0b61458ba0b60e86dd2aa1e4c854401062645fa53e2ea2713053448bdc868756.jpg)
 
 [Sorcerous Spyglass](https://web.archive.org/web/20170920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorcerous+Spyglass) | Art by [Kieran Yanner](https://web.archive.org/web/20170920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kieran+Yanner%22%5d)
 
@@ -544,7 +544,7 @@ He whispered sharply. "Ship just over the horizon. She bears black sails."
 
 Vraska set her mouth in a firm line. *The Legion of Dusk.*
 
-![Dusk Legion Dreadnought](http://media.wizards.com/2017/images/daily/c4rd4r7_t3Iz1uuCUN.jpg)
+![Dusk Legion Dreadnought](https://i.ormos.uk/57/83/578311c57c4a31fa4d2c02c8bf7cdb9bfcb5c336673c8effc51d8a34cf997c09.jpg)
 
 [Dusk Legion Dreadnought](https://web.archive.org/web/20170920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dusk+Legion+Dreadnought) | Art by [Titus Lunter](https://web.archive.org/web/20170920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Titus+Lunter%22%5d)
 
@@ -554,7 +554,7 @@ Vraska had survived worse.
 
 She remembered the first run-in she had had with the vampires of the Legion of Dusk. It was within the first few weeks of her ownership of *The Belligerent*, and her crew was as unfamiliar with each other as she was with her foe. The vampire's approach turned noon into evening, and the ship had been enveloped with a dark cloud. Vraska was initially confused as to why a larger ship would overtake their own, but it was clear that her crew, not their loot, was the objective. The conquistadors did not need to use their weapons. They cried out to their saints and feasted with a fierceness Vraska had never seen before. She lost four crewmates that day, all drained in pious fervor before she could petrify their killers.
 
-![Skyblade of the Legion](http://media.wizards.com/2017/images/daily/c4rd4r7_5ZDad9f2qc.jpg)
+![Skyblade of the Legion](https://i.ormos.uk/1c/6a/1c6ad098d652fe3b26b50722f296fd0eb409f3ba521c073746c6467ddc1d4398.jpg)
 
 [Skyblade of the Legion](https://web.archive.org/web/20170920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyblade+of+the+Legion) | Art by [Daarken](https://web.archive.org/web/20170920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daarken%22%5d)
 
@@ -562,7 +562,7 @@ Malcolm was there that day. "They were breaking their Blood Fast," he said. The 
 
 She remembered, too, how Amelia had told her what the vampires were after. "They seek an end to their vampirism," she had said. "They crave eternal life without needing blood. The Immortal Sun was stolen from their monasteries, and so they ventured to the sea to reclaim it. They took our ancestral lands on Torrezon, and they take all homes in the end."
 
-![Duskborne Skymarcher](http://media.wizards.com/2017/images/daily/c4rd4r7_cjVhy9TSpN.jpg)
+![Duskborne Skymarcher](https://i.ormos.uk/60/9d/609d78000bc542cb466b572f14148dfe6396ce2985171822f30871c050ad1fb5.jpg)
 
 [Duskborne Skymarcher](https://web.archive.org/web/20170920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskborne+Skymarcher) | Art by [Seb McKinnon](https://web.archive.org/web/20170920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Seb+McKinnon%22%5d)
 
@@ -638,13 +638,13 @@ All at once, the spell of silence lifted, the ship became visible, and a third o
 
 The vampires were caught completely off guard.
 
-![Swashbuckling](http://media.wizards.com/2017/images/daily/c4rd4r7_K8BIxPS0PU.jpg)
+![Swashbuckling](https://i.ormos.uk/59/ab/59ab6664e7bba3d8a78ee5ff3cd3b5887c55752a997c6d619f526d4db3751b93.jpg)
 
 [Swashbuckling](https://web.archive.org/web/20170920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swashbuckling) | Art by [Josu Hernaiz](https://web.archive.org/web/20170920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Josu+Hernaiz%22%5d)
 
 The silence erupted into chaos and noise as *The Belligerent*'s crew swung onto the Legion of Dusk's ship. The crew of the vampire ship jolted in surprise at the onslaught. Most crewmates were easily subdued, their eyes wide and guards down as the pirates bore down on their ship. Some were smart enough to pull out their weapons, and they scrambled to maintain their composure as Vraska's crew attacked. The clang of steel-on-steel rang through the air, and the deck became a busy wash of panic and pirates.
 
-![Skulduggery](http://media.wizards.com/2017/images/daily/c4rd4r7_1W7jGxcMx7.jpg)
+![Skulduggery](https://i.ormos.uk/5d/55/5d55d04a677674754769644166939e981a395ff8fa9f44734bdbd39f616295e8.jpg)
 
 [Skulduggery](https://web.archive.org/web/20170920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skulduggery) | Art by [Deruchenko Alexander](https://web.archive.org/web/20170920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Deruchenko+Alexander%22%5d)
 
@@ -682,7 +682,7 @@ Jace's voice cried out in the air, and vampire grabbed hold of his physical neck
 
 The vampire's skin and clothes turned to stone in her grip.
 
-![Vraska's Contempt](http://media.wizards.com/2017/images/daily/c4rd4r7_8CLDZrz78P.jpg)
+![Vraska's Contempt](https://i.ormos.uk/14/38/14382fb5383a6a8544dfc57079f8d9606fe5a11716896255ce5500e2e1517a63.jpg)
 
 [Vraska's Contempt](https://web.archive.org/web/20170920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vraska%27s+Contempt) | Art by [Clint Cearley](https://web.archive.org/web/20170920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Clint+Cearley%22%5d)
 
@@ -724,7 +724,7 @@ And so, Vraska spoke with certainty. "I once thought we would make a good team, 
 
 Jace's smile reached his eyes, a grin emboldened with a voyager's curiosity. "I would love to."
 
-![Jace, Cunning Castaway](http://media.wizards.com/2017/images/daily/c4rd4r7_criTRoduP5.jpg)
+![Jace, Cunning Castaway](https://i.ormos.uk/43/03/4303a3f1136941155925e2d3dab1e735ef9f77d91b85b39bf050f620734f5c04.jpg)
 
 [Jace, Cunning Castaway](https://web.archive.org/web/20170920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Cunning+Castaway) | Art by [Kieran Yanner](https://web.archive.org/web/20170920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kieran+Yanner%22%5d)
 

@@ -60,7 +60,7 @@ archive_source:
   sha256: 51c8bf373ed4a4b45ed2c0daa6e17a05b0464ca42efc7f3d2eaa035cae7a4e13
 render_recovery: []
 ---
-![](http://media.wizards.com/images/magic/daily/arcana/arc20140708_mtgo.jpg)
+![](https://i.ormos.uk/41/fd/41fdaf2ddb0ebc791cbcda3fdb7acfed6a869859e33ae020969b35affd99c152.jpg)
 
 The *Magic 2015* *Core Set* is coming to *Magic Online*! Much like a new year, a new core set is cause for celebration. But what's the best way to ring in the new *Magic 2015* *Core Set*? Host a whole bunch of Prerelease and Release events? Sure, right, but what else? How about creating new events and holding the biggest giveaway *Magic Online* has ever seen?
 

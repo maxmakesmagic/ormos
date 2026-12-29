@@ -78,7 +78,7 @@ If this Pro Tour is any measure of the runners in the Implicit Maze, we should i
 
 Robert Jurkovic, already saddled with one loss and two draws, took a quick two game defeat from European teammate and Hall of Fame legend Kai Budde, fighting his way from the bottom of the leaders-chasing pack.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r12_budde_jurkovic.jpg)  
+![](https://i.ormos.uk/8f/3d/8f3dae15d612efebdee635221a84ae61ee3ed0a2462e2ea31048b04bbc94f811.jpg)\
 *Kai Budde and Rob Jurkovic, teammates for this event, have been playing for a long time. However, in the Esper mirror match, it was Hall of Famer Budde that emerged victorious.* 
 
  
@@ -89,7 +89,7 @@ Robert Jurkovic, already saddled with one loss and two draws, took a quick two g
 
 The second game played out similarly. "When I had to tap out to kill his [Precinct Captain](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Precinct+Captain) and his token, if he had anything good there I would have been really behind. But I knew that he didn't have [Obzedat, Ghost Council](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obzedat%2C+Ghost+Council)," Budde said, referring to another difference between their decks, "and he couldn't play an [Ætherling](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling) there because I'd just kill it, The worst thing he could do was [Sphinx's Revelation](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) for three, and that didn't seem that bad. He had nothing and just passed the turn, and my Jace was still on the table. I'm just winning from there I think."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r12_jurkovic.jpg)  
+![](https://i.ormos.uk/89/00/89009cc3cd1c4df9f75b6224ff6d034702e2957b574ad6b6cae1e8260aa35ea5.jpg)\
 *Jurkovic did his best to fight off his teammate, but the first to land Jace often wins the race, and Jurkovic was left in the dust.* 
 
  
@@ -108,7 +108,7 @@ Over the next three turns, both players cast their copies of the shapeshifter be
 
 With Jurkovic leading the turns in Game 2, it was Budde that made the first move with [Precinct Captain](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Precinct+Captain). [Far & Away](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Far+%26+Away) from Jurkovic sent the Soldier packing before he played his own, but it left a window for Budde to make the important first Jace of the game. Tapped low, Jurkovic used [Reap Intellect](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reap+Intellect) to rip away all three copies of Budde's [Obzedat, Ghost Council](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obzedat%2C+Ghost+Council) before getting in an attack.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r12_budde.jpg)  
+![](https://i.ormos.uk/fc/ce/fcce47b2bd85006a325b49b3ac73c26ef82125ba9f04470bf260c8ed97f09a2f.jpg)\
 *Budde's [Precinct Captain](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Precinct+Captain)s, one of the only differences between the two players' decks, forced Jurkovic's hand in this match.* 
 
  

@@ -95,7 +95,7 @@ While each new block reinvents the way we play Limited, core set play encourages
 
 Core set play isn't about getting a bunch of level up creatures and [Venerated Teacher](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venerated+Teacher)s, or finding ways to power out huge Eldrazi monsters, or beating your opponent on the fourth turn thanks to your double striker and a bunch of pump spells. It's about locking up the ground and winning in the air, or about besting your opponent with attrition like [Gravedigger](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger)s, Equipment, and that well timed two-for-one, or about holding on to your [Doom Blade](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) in case your opponent plays a Dragon that you absolutely have to deal with. 
 
-![](http://media.wizards.com/images/magic/daily/li/li98_2Cards1.jpg)  
+![](https://i.ormos.uk/36/ed/36edfdef10629013372fbd90596161888c94b1bbabb7749fa8a4de6ff649a7cf.jpg)
 
 You generally can't do things that are outrageously powerful in core set play, but must instead figure out ways to live long enough to fly over for victory, or how to attack through a cluttered board to get your opponent in [Lava Axe](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Axe) range, or how to lure enough removal out so that a [Prized Unicorn](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prized+Unicorn) can lead a charge to victory.
 
@@ -117,7 +117,7 @@ In fast formats you don't want to spend four mana to attach a piece of Equipment
 
 You still aren't going to want to cast a Warlord's Axe on turn three and then equip it on turn four if you have any other options. But late in the game, when your [Elite Vanguard](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elite+Vanguard)s, [Silvercoat Lion](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silvercoat+Lion)s, Sylvan Rangers, [Gravedigger](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger)s and Æther Adepts aren't doing much other than clog up the board a bit, a reusable +3/+1 boost can be huge.
 
-![](http://media.wizards.com/images/magic/daily/li/li98_3Cards1.jpg)  
+![](https://i.ormos.uk/d9/2e/d92ee2cfeef89df0b6f3764b001de0419a2e6bc49aaceeda3ed9814215d603c8.jpg)
 
 Sure, it's easy to imagine what happens when you put a Warlord's Axe on a little creature and it suddenly becomes something scary, but take a minute to think about what can happen if you put a Warlord's Axe on a creature that is already good at defense, but needs a bit of help on offense.
 
@@ -127,7 +127,7 @@ But What If ...?
 
 Yes there will be the occasional [Lightning Bolt](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) or [Doom Blade](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) that will make you feel kind of silly and set you way back after you've invested a bunch of mana into your creature and the equip cost of your Warlord's Axe. But if your opponent doesn't have that cheap removal spell handy, your [Elite Vanguard](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elite+Vanguard) will be able to trade with a Greater Basilisk, or pretty much any other creature that costs five or less.
 
-![](http://media.wizards.com/images/magic/daily/li/vc5ersydfghwbrerwer.jpg)
+![](https://i.ormos.uk/dd/cf/ddcfc0715185290ae6dbd3dfe8624996b2264a6e68d6ec97a6b7b6d2e0485596.jpg)
 
 Warlord's Axe | Art by [Franz Vohwinkel](https://web.archive.org/web/20100706000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Franz+Vohwinkel%22%5D)
 
@@ -155,19 +155,19 @@ Red has had access to good ways to deal with artifacts for years. But other than
 
 If your opponent spends seven mana to equip a Warlord's Axe and make a strong attacker, but you are ready with a Manic Vandal, your opponent is going to be hurting pretty bad.
 
-![](http://media.wizards.com/images/magic/daily/li/jhcdx345dfahjvsfsdfs.jpg)  
+![](https://i.ormos.uk/c5/ae/c5aeb78213870854061ee7710c76d21e370495200c78975ea63d128b37948227.jpg)
 
 [Juggernaut](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut) can be a pretty scary card, at least until you destroy it and get a 2/2 body for only three mana.
 
-![](http://media.wizards.com/images/magic/daily/li/oi6rrthsfuhbg8vc354e5dfgshdf.jpg)  
+![](https://i.ormos.uk/b3/6d/b36df85110dfb8ed355e6ede5bc040a22dd956c6584a0b641942ca136b665204.jpg)
 
 Over the course of just a couple of turns, Crystal Ball can help its controller take over the game by giving him or her incredible card selection capabilities. If you have a Crystal Ball you might never need to draw a land again! That is, at least until the Crystal Ball gets shattered by a Manic Vandal.
 
-![](http://media.wizards.com/images/magic/daily/li/nb64sdfvb89n8odofuwjpfiksmv.jpg)  
+![](https://i.ormos.uk/8c/2b/8c2b3ffb1cbbb0cd8f1e872b1f7f4da61853ccb9a2af30999be7907fdf0fb1c5.jpg)
 
 Manic Vandal is a card that has a lot of upside. If you are able to destroy one of your opponent's high-quality artifacts and get a creature to boot, you will have plenty to smile about.
 
-![](http://media.wizards.com/images/magic/daily/li/poivc53acsvugsuichnksfg.jpg)
+![](https://i.ormos.uk/3e/49/3e4914763b78db5fb1bac06c50fe7d6e570cfd0ec43f0008aa344c0911a83cf2.jpg)
 
 Manic Vandal | Art by [Christopher Moeller](https://web.archive.org/web/20100706000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Christopher+Moeller%22%5D)
 

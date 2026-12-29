@@ -98,7 +98,7 @@ Holiday attacked into the 4/4 with weenies, and when the Angel blocked, Holiday 
 
 Holiday had [Hunt the Weak](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunt+the+Weak) and [Solemn Offering](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Offering) in his hand, but Froehlich was disciplined enough to not cast it into untapped mana until he absolutely had to. The Santa Cruz player tried to figure out how to sneak in the damage, and settled on using the [Hunt the Weak](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunt+the+Weak) (but leaving up Offering mana) to take a flyer down. Again EFro had a trick, [Peel from Reality](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peel+from+Reality), saving his creature again from Holiday's removal. 
 
-![](http://media.wizards.com/2014/events/gpslc14/QF%20Holiday.jpg)
+![](https://i.ormos.uk/42/3c/423c0b51f8c1864b046fd9901c8f30b48d5dab7a18a2d1117f6064269abbc2ff.jpg)
 
   
 

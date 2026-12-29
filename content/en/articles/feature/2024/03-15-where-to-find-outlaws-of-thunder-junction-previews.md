@@ -72,11 +72,11 @@ On March 26, 2024, beginning at 9 a.m. PT (12 p.m. ET), debut for *Outlaws of Th
 
 For the most up-to-date list of preview outlets, bookmark this page and check back each day during *Outlaws of Thunder Junction* preview season! The set releases on April 19, 2024, and you can preorder *Outlaws of Thunder Junction* products now through your [local game store](https://web.archive.org/web/20240315000000/https://locator.wizards.com/), online retailers like [Amazon](https://gtly.to/Q0IT0FBOU), and elsewhere *Magic* is sold.
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20240315000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/Q0IT0FBOU) 
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20240315000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/Q0IT0FBOU)
 
 And if you want to see all the cards in one place, you can check out the [*Outlaws of Thunder Junction* Card Image Gallery](https://web.archive.org/web/20240315000000/https://magic.wizards.com/en/products/outlaws-of-thunder-junction/card-image-gallery)! We'll update the gallery every morning once previews begin, Monday through Friday, so it'll contain all the cards previewed the previous day (and earlier) but not the day of. We'll also be revealing some commons in the card image gallery throughout preview season, so keep an eye out!
 
-![Outlaws of Thunder Junction Key Art](https://media.wizards.com/2024/images/daily/e2Wn82hgjad2-1920x1080.jpg)
+![Outlaws of Thunder Junction Key Art](https://i.ormos.uk/47/e6/47e6d765ebbd9bcfd702dab3bcb34e35b49516e2914fc63a620c43c459b39177.jpg)
 
 ## *Outlaws of Thunder Junction* (OTJ)
 

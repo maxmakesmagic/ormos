@@ -83,7 +83,7 @@ It was also, unfortunately for Turtenwald, his sixth Grand Prix without a win en
 
 The second was the even split in the Top 8 between Caw Blade and the RUG decks. It was such an even split that it inspired us to take the following Top 8 photo, which you can't find on the interwebz anymore (until now):
 
-![](http://media.wizards.com/2014/images/daily/dallas-forthworth2011top8.jpg)
+![](https://i.ormos.uk/23/41/234112dfe67f4ec819b1ae867a8443f0fa2170a2b47f64b11f68f1d753ce36bd.jpg)
 
 *Left to right: Orrin Beasley, Alex Bertoncini, Owen Turtenwald, Michael Jacob,  
  Josh Utter-Leyton, Korey McDuffie, David Shiels, Austin Bursavich*

@@ -96,7 +96,7 @@ render_recovery: []
 
 Alrighty—who's ready to rise among the worthy once again? Next week heralds the return of *Amonkhet* and *Hour of Devastation* to *MTG Arena* in the aptly named *Amonkhet Remastered.*
 
-![](https://media.wizards.com/2020/images/daily/akr_logo.png)
+![](https://i.ormos.uk/8b/24/8b245bc94abd5a65d8ef11fb5e434c06255d6a47605805ab9869fecd8e815353.png)
 
 Let's look at some of the nitty-gritty, sun-blistering, sand-blasted details:
 
@@ -109,9 +109,9 @@ Let's look at some of the nitty-gritty, sun-blistering, sand-blasted details:
 
 It's been a few years since we've faced the trials of *Amonkhet*, and a lot has changed since then . . .
 
-![](https://media.wizards.com/2020/images/daily/pheonix_1_768.png)
+![](https://i.ormos.uk/0f/5d/0f5dfd11d1811edf488881ee0eedaea0f75bc958dbefcf910358cee01a68146f.png)
 
-![](https://media.wizards.com/2020/images/daily/pheonix_2_768.png)
+![](https://i.ormos.uk/3f/46/3f460e166f97925232e5e6a13d37e6ff09be0eb8aac0b2cb05ad5ec5073f60ec.png)
 
 While many of the mechanics from the original block will be familiar (cycling, counters, casting cards from your graveyard), others have been remastered to fit the updated look and feel of *MTG Arena*. For example, both **embalm** and **eternalize** cards will appear as "near-hand castables" once the respective card is in the graveyard and feature a themed enters-the-battlefield animation when using either ability.
 
@@ -136,7 +136,7 @@ For more info on where to find *Amonkhet Remastered* previews, head over to [our
 
 While Monday's banned and restricted announcement is certainly a taste of what's to come, it's somehow August already, which means rotation is right around the corner. Next month, Standard bids farewell to *Guilds of Ravnica*, *Ravnica Allegiance*, *War of the Spark*, and *Core Set 2020* as Zendikar rises once more.
 
-![](https://media.wizards.com/2020/images/daily/rotation_768.png)
+![](https://i.ormos.uk/ba/2f/ba2faf1569858534dcb18618a4a5727602d948ce0ff6dc5c750e26f79c410fef.png)
 
 While these older sets will continue to find a happy home in Historic, for those of you looking forward to the year ahead—why wait?
 
@@ -150,7 +150,7 @@ These queues will be available until September 17, at which point timelines conv
 
 The egg is back! Players who have logged in prior to September 17 will receive a special renewal gift for them once rotation happens to help them kickstart their new Standard collection. You'll find our green little vessel nesting on your profile page—more information on what's incubating inside will be announced early September, but you should expect some bonus in-game card rewards, *Zendikar Rising* boosters, and a special card sleeve to commemorate the occasion.
 
-![](https://media.wizards.com/2020/images/daily/profile_768.png)
+![](https://i.ormos.uk/d5/9a/d59a9dfe19eabb350c4a2251029b7aeecf56400dfa421c5740c25f302ab53680.png)
 
 ## Updated New Player Decks
 
@@ -164,7 +164,7 @@ We plan to continue updating the two-color decks each rotation.
 
 This is a friendly reminder that *Jumpstart* will be leaving our available events on August 16, so if you're looking to mix and match some ridiculous decklists (or grab those thematic basic lands), this is your final chance!
 
-![](https://media.wizards.com/2020/images/daily/jump_768.png)
+![](https://i.ormos.uk/2d/e0/2de0a847af1851f7efdcd1b8d25a3a3c2a1c886fd1b469b1308302e0c475e2f2.png)
 
 . . . At least for now. For those of you who love the format, don't panic. We love it, too, and it's a matter of "when, not if" we bring it back. In the meantime, we hope both *Amonkhet Remastered* and our Standard 2021 queues will provide new and exciting ways to play.
 
@@ -176,7 +176,7 @@ Second, we'll be adding [Runed Halo](https://web.archive.org/web/20200804000000/
 
 Last, but certainly not least—[Runed Halo](https://web.archive.org/web/20200804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runed+Halo) and [Gideon's Intervention](https://web.archive.org/web/20200804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%27s+Intervention) will be added to the Historic Brawl banned list. This will also go into effect on August 13, with our next planned Historic Brawl event planned for the FNM @ Home event on September 4. Since it bears repeating, we'll continue to offer Historic Brawl as one of our rotating events, and we won't be reevaluating this until after rotation happens. Nothing nefarious, no pass-or-fail criteria for if or when we change the frequency or amount of support—we're just curious. Brawl was originally designed as a Standard format, and we want to get a clear picture of what happens when it goes through rotation.
 
-![](https://media.wizards.com/2020/images/daily/fnm_768.png)
+![](https://i.ormos.uk/3d/28/3d28ee389b925c0630dc0107e6920272f6eb0eaaf47a100dd73d6d7cd4adb8d3.png)
 
 # Deck Builder Quality of Life
 

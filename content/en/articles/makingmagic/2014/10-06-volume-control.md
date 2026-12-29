@@ -90,7 +90,7 @@ I thought about writing an article on the topic, but I knew an open space where 
 
 During the podcast, I talk a bit about an important design concept—something known as volume. Discussing it on my podcast made me realize that it was a meaty topic I hadn't yet covered in my column. And the topic would be appropriate for this week, as it ties into an important point about *Khans of Tarkir*. So if you're in the mood for a meaty design article talking about one aspect of how design works, you're in for a treat. Today, we talk volume.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/hornedturtle_mm20141006.jpg)
+![](https://i.ormos.uk/29/5a/295a8ca4a138520d95094de0a5a3b1b5087cfcb6afe369a9f36e5ae986a111c5.jpg)
 
 # Pump up the Volume
 
@@ -104,7 +104,7 @@ In today's article, I'm going to walk you through the different decisions one ha
 
 A quick aside before I begin. When I was in high school, I had a math teacher who told us to listen up, because no matter what we did in life, math was going to be important. I scoffed at the time because I had plans of being a writer. I was going to be working with words; I didn't need to know numbers. As long as I could order my pages and count my salary, I figured I was good. And then I became a game designer. I bring this up because today's article is math heavy. An important part of Making Magic is to give an insight into *Magic* design, and there's quite a bit of math involved. Normally, I shield you from a lot of it but today's topic doesn't allow me that luxury. So be warned—math ahead. By the way, many years later, I revisited my high school while back in good old Pepper Pike. I ran into my old math teacher and the first thing I said to her was, "You were right. I need math."
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/calcitesnapper_mm20141006.jpg)
+![](https://i.ormos.uk/8e/fa/8efa900f10a185bd526731367dc00e48d994c0c47ecae7516af94a011562ba5f.jpg)
 
 # Now with Added Volume
 
@@ -152,7 +152,7 @@ This is important, because part of making a fun set is carving out different pla
 
 A number of years back, I used to run a weekly *Magic* design seminar in R&D where I would talk about various topics. My first seminar was about looking at the nuts and bolts of how a trading card game is put together, where I examined the basic building blocks of a TCG. I later turned this talk into an article (["*Magic* Design Seminar: Looking Within"](/en/articles/makingmagic/2009/03-02-magic-design-seminar-looking-within)). In it, I explain some of the fundamental truths about TCG design. One of them is about the role of rarity in the game
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/rarities_mm20141006.jpg)
+![](https://i.ormos.uk/60/5b/605bfd3126539b3f82489a25da7e857e6778fe1058218ebfed47aeac88c3b2c0.jpg)
 
 Combining a game and trading cards has a lot of upside. It allows exploration, it creates metagames, it makes opening up each new component of the game more exciting. But this comes at a cost for the game designer, and that cost is control. Not being able to dictate in what order the audience sees the various game components is problematic. It takes away one of the most powerful tools a game designer has. Rarity is one of the few things that helps give a little of it back. You might not control the order in which your audience sees what, exactly, but through rarity you have some assurance that certain aspects will (on average) been seen ahead of other things.
 
@@ -162,7 +162,7 @@ If you then added ten uncommons with the mechanic to your set, your as-fan becom
 
 Now let's say you add 10 rares. Your as-fan goes up to 1.540. Here's why. If you have 10 rares, that means you have a 10 in 53 (or 0.189) chance of getting one in your rare slot, as a large set has 53 rares. Here's where rares get tricky. Because you only get a rare in seven out of eight packs, on average, you count the rare slot as 7/8 (or 0.875) of a slot. This means you multiply 0.189 by 0.875 to get 0.165. When you add that to 1.375 (the as-fan with 10 commons and 10 uncommons) you get 1.540.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/mathishard_mm20141006.jpg)
+![](https://i.ormos.uk/02/ed/02edcfff5f76dea42f31f6bdc6e9c91768cf7affe8100810e24d9c83586e6435.jpg)
 
 *Math is hard.*
 
@@ -182,7 +182,7 @@ Now we get to the part where we start to see the interrelation between your comp
 
 *Khans of Tarkir* also has a factional component. This means you have to figure out not just how many multicolor cards there are, but how many cards exist in each faction. The factions are based on color, which means you are going to want them to be of equal size. But that isn't always the case with factions (*Lorwyn*, as an example, supported certain creature types more heavily than others). Then, within factions, you have to figure out the volume of not just multicolor cards but also monocolored cards. Each clan also has its own mechanic, and you'll need to figure out the volume of each of those. As you dig deeper into any design, what you'll find is that the volumes of your different mechanics do not live in a vacuum but are interdependent. This makes the math even trickier.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/meanderingtowershell_mm20141006.jpg)
+![](https://i.ormos.uk/85/c2/85c2d8c819116eb4ff1f94c8e456f466f78821fbd7a6a0e2bb0bbf7deb4a3196.jpg)
 
 # Volume of a Cube
 

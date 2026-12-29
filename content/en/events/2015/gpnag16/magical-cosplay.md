@@ -60,7 +60,7 @@ Regardless, here are some of the entrants for your viewing pleasure. If you were
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya_D2CosplayAvacyn.jpg)
+![](https://i.ormos.uk/db/94/db947a684562cac388873b093801ffd88601a005d5d1d620506f7b0cf3a7ca5e.jpg)
 
 ## Click to reveal
 
@@ -71,7 +71,7 @@ Regardless, here are some of the entrants for your viewing pleasure. If you were
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya_D2CosplayGarruk.jpg)
+![](https://i.ormos.uk/51/d8/51d8f63fc1a8f64885e46ac98df30a06afb5d4dbef31cd3704314980d6c73c43.jpg)
 
 ## Click to reveal
 
@@ -82,7 +82,7 @@ Regardless, here are some of the entrants for your viewing pleasure. If you were
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya_D2CosplayUlamog.jpg)
+![](https://i.ormos.uk/ca/26/ca26fadfc081d7d0eb1438137087395c4c9a434ed7eee020e7caab1081bcdf0a.jpg)
 
 ## Click to reveal
 
@@ -93,7 +93,7 @@ Regardless, here are some of the entrants for your viewing pleasure. If you were
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya_D2CosplayYoungPyromancer.jpg)
+![](https://i.ormos.uk/b5/cf/b5cfd026fbc00fa39cd42c1339bd5bf8e4e5650e4268a25593d8650ecbcb3dbf.jpg)
 
 ## Click to reveal
 
@@ -104,7 +104,7 @@ Regardless, here are some of the entrants for your viewing pleasure. If you were
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya_D2CosplayTwilightShepherd.jpg)
+![](https://i.ormos.uk/36/da/36dadfdf97a8186cfc8a2ac7b0b31d095026a4ac1b0a642662dd7c76ef91d06c.jpg)
 
 ## Click to reveal
 
@@ -117,7 +117,7 @@ Regardless, here are some of the entrants for your viewing pleasure. If you were
 
 However, the most hilarious cosplay to capture our hearts and laughter deserves an honorable mention. Does anyone want to guess which *Magic* character I took a photo with?
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya_D2HIYW_SideEventsCosplay.jpg)
+![](https://i.ormos.uk/9a/e0/9ae0145b17704c9a38d6f2916056524d3c91a3046b21ab07e8318872d8298c1e.jpg)
 
 ## Click to reveal
 

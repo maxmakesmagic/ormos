@@ -65,7 +65,7 @@ A player that hasn't gotten a lot of attention, but silently has been doing well
 
 "I've played the deck for as long as I've played Legacy. But before the printing of [Jace, the Mind Sculptor](https://web.archive.org/web/20160611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) and miracle cards like [Terminus](https://web.archive.org/web/20160611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminus) and [Entreat the Angels](https://web.archive.org/web/20160611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entreat+the+Angels), it was a completely different deck," said the Swedish Miracles expert.
 
-![](http://media.wizards.com/2016/events/gppra16/PRA_Miracles1.jpg)  
+![](https://i.ormos.uk/62/b3/62b3eb616564dbcb864eb06583bf3712138d219fc4473580c05af09808c463cf.jpg)\
 *Marcus Ewaldh* 
 
 According to Ewaldh, the archetype had always been one of the top decks in the format, although it struggled against decks based on [Survival of the Fittest](https://web.archive.org/web/20160611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Survival+of+the+Fittest), before that card was banned from play. He explained that the deck was probably at the top of its game right now, both based on it's own strength but also because of how the Legacy metagame evolved.
@@ -82,7 +82,7 @@ According to Marcus Ewaldh, most people who pilot the deck have decklists that a
 
 Even though he hadn't yet claimed a Grand Prix Top 8 with the deck, Ewaldh was well known in the Legacy community. Lately as one of the players who innovated the inclusion of [Predict](https://web.archive.org/web/20160611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predict) in the deck, as a way to battle decks that could otherwise match Miracles' strength in the long game. When asked about the deck's current good and bad matchups Ewaldh answered instantly, which proves his deep knowledge of his deck and the Legacy format.
 
-![](http://media.wizards.com/2016/events/gppra16/PRA_Miracles2.jpg)
+![](https://i.ormos.uk/7c/4c/7c4ce2192fd54a343de4a4e19271c62b90da5b686f98eb0249fb79dd015af992.jpg)
 
 "Good matchups are decks based on 1-drops, like strategies with [Delver of Secrets](https://web.archive.org/web/20160611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets). And bad matchups are decks that either run [Æther Vial](https://web.archive.org/web/20160611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial), like Merfolk or Death and Taxes, or go over the top with big threats, like the Eldrazi deck or Twelve Post."
 

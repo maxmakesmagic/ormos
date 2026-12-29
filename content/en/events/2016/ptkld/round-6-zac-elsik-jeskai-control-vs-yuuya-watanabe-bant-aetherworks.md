@@ -63,7 +63,7 @@ Zac Elsik is a deck brewer mostly known for popularizing the Modern Lantern Cont
 
 Yuuya Watanabe is a Japanese *Magic* player who has recently been inducted in the Pro Tour Hall of Fame. His accomplishments include three Pro Tour Top 8s, a World Championship title, and 24 Grand Prix Top 8s. Today he's piloting the format's newest combo deck, [Aetherworks Marvel](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel). Unlike most [Aetherworks Marvel](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) decks being played this weekend, Watanabe opted to play white in the deck instead of the more typical red for cards like [Spell Queller](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller), [Tamiyo, Field Researcher](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tamiyo%2C+Field+Researcher), and [Descend upon the Sinful](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Descend+upon+the+Sinful), giving him a Plan B in case he's unable to find his combo pieces.
 
-![](http://media.wizards.com/2016/events/ptkld/r6_elsik_watanabe.jpg)  
+![](https://i.ormos.uk/c4/44/c444f58768b8a9b6e5ecf893ea47c88154801aefe12da8e6f22c60fcdec46758.jpg)\
 *Zac Elsik, known for his controlling brews, brought one to this Pro Tour as he faces off against newly inducted Pro Tour Hall of Famer Yuuya Watanabe.*
 
 # The Games
@@ -74,7 +74,7 @@ Elsik led with a [Needle Spires](https://web.archive.org/web/20161014000000/http
 
 Watanabe played a [Glassblower's Puzzleknot](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glassblower%27s+Puzzleknot) on turn four and scryed his cards to the bottom, while Zac played an end-of-turn [Glimmer of Genius](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimmer+of+Genius). The players continued to cast draw and scry spells to set up their hands and libraries, but neither player was doing anything proactive.
 
-![](http://media.wizards.com/2016/events/ptkld/r6_elsik.jpg)  
+![](https://i.ormos.uk/1a/3a/1a3a365784b99d9850fbf12264017098e6c8982b17e745344ab4a0d8c1db52f1.jpg)\
 *Elsik settled in for the long game, which he was more than comfortable with given his deck choice.*
 
 Finally, Watanabe found and cast [Aetherworks Marvel](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel), but it was met with a [Negate](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate). A tapped-out Watanabe allowed Elsik to resolve a [Nahiri, the Harbinger](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nahiri%2C+the+Harbinger), which began ticking up to further improve Elsik's hand. Nahiri was doing some serious work, as redundant removal spells weren't doing much in a match-up devoid of creatures. After Elsik sculpted the perfect hand, he resolved a [Dynavolt Tower](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dynavolt+Tower) with plenty of counterspells to back it up. Zak finally found a win condition and had begun taking over the game.
@@ -97,7 +97,7 @@ Watanabe attacked with Cub and, with six energy in his pool, Elsik opted not to 
 
 Elsik attempted a Nahiri as an answer for the Cub, but it was met with a [Negate](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) from Watanabe. Elsik had no choice but to pass the turn. Watanabe attacked with a 4/4 Cub, and Elsik chumped with one of the [Spell Queller](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller)s.
 
-![](http://media.wizards.com/2016/events/ptkld/r6_watanabe.jpg)  
+![](https://i.ormos.uk/6d/25/6d254c20c02f77d11be9b6adcb10ddf2d4d3c8403f07aee8217383fdaccba85f.jpg)\
 *Watanabe, showcasing why he's in the Pro Tour Hall of Fame with a transformation sideboard strategy.*
 
 Watanabe began his next turn with a [Servant of the Conduit](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Servant+of+the+Conduit) and Elsik allowed it to resolve. Another Cub attack caused Elsik to fall to 5. Elsik cast an end-of-turn Glimmer, but all he could do on his turn was play a land and say go.

@@ -68,7 +68,7 @@ render_recovery:
 ---
 Modern Super League makes its debut tonight! You've seen the slate of players, now here is the bracket that will determine a champion over the course of the next three weeks:
 
-![](http://media.wizards.com/2015/mtgo/MSL_S1_Wk1_Bracket.jpg)
+![](https://i.ormos.uk/b7/4c/b74ce882e69048dfbad662adc8132c01f6de7d8a8e12aa8a093fa84043baee7c.jpg)
 
 All eight players have already submitted their decklists, and you can check those out [here](https://web.archive.org/web/20150915000000/http://magic.wizards.com/en/MTGO/articles/archive/magic-online/modern-super-league-decklists).
 
@@ -76,7 +76,7 @@ Several players are running their signature Modern decks; Willy is on Abzan, of 
 
 It's a double-elimination league format, so everyone gets to keep playing until they lose twice. Meanwhile, the last three players left standing will also join the top finishers from the Vintage Super League and the Standard Super League in the Super League Championship, starting in October.
 
-![](http://media.wizards.com/2015/mtgo/SLC_Teaser_PostSSL.jpg)
+![](https://i.ormos.uk/bf/47/bf4799aadfd43ef5fb795eba45c50ae9d0818fa3b930f337e565c6bdca1d17a4.jpg)
 
 Note that the last two spots in the SLC will be determined by a Last Chance Qualifier tournament, and the last few spots in that LCQ are actually going to be determined by a fan vote, so keep your eye on this space for instructions on how you can help choose those players in a few weeks.
 

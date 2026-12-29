@@ -63,7 +63,7 @@ Patrick Dickmann didn't bring his [Splinter Twin](https://web.archive.org/web/20
 
 "I prefer it in draft to be honest. In sealed deck it seems like it's hard to get one of the focused archetypes and you usually end up with half an Affinity deck in your sideboard and just play the best cards over all the colors you can find the mana fixing for," he explains.
 
-![](http://media.wizards.com/2015/events/gputr15/meet_patrick.jpg)  
+![](https://i.ormos.uk/08/a9/08a9f7bebdd5c6631a0163b75a3331a8be56ed78950dc5bd22bdf379b999bc94.jpg)\
 *Patrick Dickmann*
 
 If there is one thing he's excited with about the set though, it is that it will make Modern more available for both new players and old enthusiasts who has had a hard time to come by all the cards for their decks due to card availability.

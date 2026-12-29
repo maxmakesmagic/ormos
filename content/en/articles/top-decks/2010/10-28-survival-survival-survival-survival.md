@@ -169,7 +169,7 @@ render_recovery:
 ---
 A few months ago I got to [preview](/en/articles/top-decks/2010/07-01-survival) a little two-drop by the name of Fauna Shaman, a bang-up creature quite reminiscent of a little two-mana enchantment by the name of Survival of the Fittest; I called the preview article "Survival" for obvious reasons. Well this article is *four times* that article's, you know ... title.
 
-![](http://media.wizards.com/images/magic/daily/td/td114_survival.jpg) 
+![](https://i.ormos.uk/48/5e/485ee0b14f133814f2cf52169303443da4100b6ab25702021c2896b2c3188a32.jpg)
 
   
 
@@ -582,7 +582,7 @@ But the cool thing about Marmulstein's deck is that it would be, at least in par
 
 Necrotic Ooze has the superpower to copy the abilities of any kind of creature that is in your graveyard. What kinds of creatures of ill repute hang out in graveyards, anyway?
 
-![](http://media.wizards.com/images/magic/daily/td/td114_ooze.jpg) 
+![](https://i.ormos.uk/53/bf/53bfc453b53cd230baa9e268a8b154f7c7b7646c95ddb19f2548e0b4b405c51c.jpg)
 
   
 
@@ -627,13 +627,13 @@ What can I get and how can I get it?
 
 All Game Day participants will topdeck a full art Memnite, like so:
 
-![](http://media.wizards.com/images/magic/daily/td/td114_mem.jpg) 
+![](https://i.ormos.uk/d4/c8/d4c875c71e061fa5a847b1e2b1da8375165ee73964b4e68185a6284e30184320.jpg)
 
   
 
 And the Top 8 players will receive a full art Tempered Steel:
 
-![](http://media.wizards.com/images/magic/daily/td/td114_steel.jpg) 
+![](https://i.ormos.uk/9a/25/9a25780f1e9b123caae80095e7ba36b10db4c5c344a73028c5bf2c7971de3f4e.jpg)
 
   
 

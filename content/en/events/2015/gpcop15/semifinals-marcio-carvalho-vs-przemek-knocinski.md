@@ -64,7 +64,7 @@ Carvalho had some early disruption and was able to keep Knocinski's Merfolk at b
 
 But eventually, the Merfolk, led by two copies of [Lord of Atlantis](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis), rose from the depths of the sea (actually [Spreading Seas](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Seas)) and put Carvalho in a particularly painful pickle. Due to islandwalk, his Faeries were of no help whatsoever and the life he lost to [Bitterblossom](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) was just adding insult to injury.
 
-![](http://media.wizards.com/2015/events/gpcop15/cop15_sf1_konicinski.jpg)  
+![](https://i.ormos.uk/9f/61/9f6129235bcc4a287d7a04e80cdbbb185cfc523fd6b6cb5380547ce15a2d0674.jpg)\
 *Przemek Knocinski*
 
 The whole game took about five minutes …
@@ -77,7 +77,7 @@ In the second game, Knocinski opened on [Relic of Progenitus](https://web.archiv
 
 Beginning with [Merrow Reejerey](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merrow+Reejerey) in turn three, however, it was then almost raining fishes. Soon, Carvalho did some chumping and Knocinski correctly guessed what was coming next. "[Damnation](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation)? Sure."
 
-![](http://media.wizards.com/2015/events/gpcop15/cop15_sf1_carvalho.jpg)  
+![](https://i.ormos.uk/b2/f5/b2f5dbba3fa7a865cf0f9fe5d1b101835492d4b660926e67ce60cd843d7b047c.jpg)\
 *Marcio Carvalho*
 
 To replace his lost army, Knocinski's deck meekly offered up a single [Kira, Great Glass-Spinner](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kira%2C+Great+Glass-Spinner). Surely, that couldn't be all and Carvalho took a look at Knocinski's hand via [Thoughtseize](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) to see what was going on there … Knocinski just revealed further lands.

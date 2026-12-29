@@ -64,7 +64,7 @@ The first game started with both players playing out creatures: [Wicker Witch](h
 
 When Gao attacked with his [Cathar's Companion](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathar%27s+Companion), Mihara blocked; Gao was quick to use [Throttle](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Throttle) to two-for-one the former world champion.
 
-![](http://media.wizards.com/2016/events/gpbei16/gpBeijing16_R11FMGao.jpg)  
+![](https://i.ormos.uk/8a/d5/8ad557624830c2fff6c69df0ffec262d3b7def3c2017e4fad5db2a728f9e53d0.jpg)\
 *Gao Zhen Xing*
 
 Mihara cast [Apothecary Geist](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Apothecary+Geist) and used his [Dauntless Cathar](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dauntless+Cathar) to get a 1/1 spirit token. Armed with the flyers, he was finally able to force some damage through.
@@ -81,7 +81,7 @@ Mihara dropped Gao to 2 before Gao was able to remove the spirit with [Dead Weig
 
 As if a continuation from the previous game, Mihara started game two with a pair of [Topplegeist](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Topplegeist)s. Mihara followed the spirits up with an [Apothecary Geist](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Apothecary+Geist) and was able to drop Gao down to 13. Gao's first play was [Vessel of Ephemera](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vessel+of+Ephemera).
 
-![](http://media.wizards.com/2016/events/gpbei16/gpBeijing16_R11FMMihara.jpg)  
+![](https://i.ormos.uk/75/5e/755ee974e049a11b54c0bf614f1b6bc5f5c4c6fde7405810c8f1215a8782ecc6.jpg)\
 *Makihito Mihara*
 
 With Gao stuck on 3 lands, Mihara used [Tooth Collector](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+Collector) to deal with Gao's Spirit token. Without blockers, Mihara was able to continue beating Gao down in the air. Without access to a fourth land, Gao fell to Mihara a couple turns later.

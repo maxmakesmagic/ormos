@@ -76,7 +76,7 @@ render_recovery:
 ---
 Big ideas in *Magic* are hard to find. There are things like [New World Order](/en/articles/makingmagic/2011/12-01-new-world-order), the design and development philosophy meant to reduce complexity while maintaining strategic variety and depth. Then there's [Timmy, Johnny, and Spike](/en/articles/makingmagic/2013/12-03-timmy-johnny-and-spike): the "psychographic profiles" of *Magic* players. Ideas like these are pillars that shape the way we understand the game, as well as work on it for those few that do.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_longtermplans.jpg)
+![](https://i.ormos.uk/67/07/670748d80f484080f44bd4679320f8c5edf5883bc0691eeaf344a63f7f292630.jpg)
 
 [Long-Term Plans](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Long-Term+Plans) | Art by [Ben Thompson](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Ben+Thompson%22%5D)
 
@@ -90,7 +90,7 @@ That's the principle behind active mitigation: Choosing to use spells and resour
 
 When [we looked at speeding up Commander games earlier this year](https://web.archive.org/web/20140821000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ct/293), it focused more on easy ways to kill opponents and rules changes that made damage mean more. While that's helpful in some ways, it's based on an unstated assumption: even when they're actively winning, players are playing to not lose in Commander.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_thrillkillassassin.jpg)
+![](https://i.ormos.uk/20/49/20497f25908661347c2aef0f6845d7b3dcd90c651d8e9f7e9fdac125306d5998.jpg)
 
 [Thrill-Kill Assassin](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrill-Kill+Assassin) | Art by [Tyler Jacobson](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Tyler%20Jacobson%22%5D)
 

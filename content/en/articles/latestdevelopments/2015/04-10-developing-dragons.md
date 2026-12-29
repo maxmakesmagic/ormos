@@ -83,7 +83,7 @@ Pretty pathetic, right? If I didn't put the Dragon title and type line on there,
 
 In design, we created a number of creatures that got bonuses if you controlled Dragons, or creatures that had powerful triggers when you cast or attacked with Dragons. Deal 2 damage to an opponent, opponent discards a card, etc. The goal was to both put [the word "Dragon" on more cards](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&set=%5b%22Dragons+of+Tarkir%22%5d&name=+%5bdragon%5d) in the set and to make "Dragon tribal" feel like a thing for Limited. What we quickly found in development was that this cycle was just not realistic. It read cool, but by the time you were attacking with a Dragon, that was reward enough. It was rare that the creatures ever generated enough value. It led us to try and rethink what a tribal component of a set could look like.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DragonTempest.jpg)
+![](https://i.ormos.uk/d7/ec/d7ec8fac8914e4315a4eaa191eb113094685b1ec24c2e8c7337b96499d1f5948.jpg)
 
 [Dragon Tempest](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Tempest) | Art by [Willian Murai](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Willian+Murai%22%5d)
 

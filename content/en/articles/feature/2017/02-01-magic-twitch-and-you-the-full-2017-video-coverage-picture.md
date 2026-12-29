@@ -88,7 +88,7 @@ We're also excited to announce that effective this week, we are launching subscr
 
 Our community team spent countless hours over the holiday break testing these six emoticons across all our internal messaging tools. Higher levels of consciousness were reached as complicated strands of thought were encapsulated within 28-pixel-by-28-pixel images. (Frankly, I'm surprised that group still communicates with words at all anymore.)
 
-![](http://media.wizards.com/2017/images/daily/NEWS20170201_Emotes.png)
+![](https://i.ormos.uk/0d/a0/0da0f4bfdf6b1691f302bb3eff2c053ce89ee7b577ecb1ff970b80ae6f756173.png)
 
 Along with those sweet icons, subscribers will get special access to members of *Magic* R&D in the form of subscriber-mode Q&As in Twitch chat. We're still in the process of developing cool ways to give subscribers more benefits, but look for them to debut during *Amonkhet* preview season in a few months. We're also exploring ways to increase engagement during Pro Tour coverage, such as Q&As with pro players and casters and other interactive features during the stream.
 
@@ -96,7 +96,7 @@ And that's just the start. We have more to roll out already in the queue, but we
 
 Subscribers will also get a badge showing the Planeswalker symbol next to their name in chat. One-month subscribers will receive the common badge, three-month subscribers an uncommon badge, six-month a rare badge, and 12-month subscribers will receive the mythic badge, as below.
 
-![](http://media.wizards.com/2017/images/daily/NEWS20170201_Badges.png)
+![](https://i.ormos.uk/c4/ba/c4bac899e7e297632c7a8d4df8d47fb39ac4ceef9ecfc5284093fdcfa5f4345f.png)
 
 # Next Steps
 

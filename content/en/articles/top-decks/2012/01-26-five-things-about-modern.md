@@ -334,7 +334,7 @@ While the strategy will never yield one of the "oops I won *on the second turn*"
 > *   And the redundancy? You have not only [Deceiver Exarch](https://web.archive.org/web/20120126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch) and [Splinter Twin](https://web.archive.org/web/20120126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) but [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20120126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker) and [Pestermite](https://web.archive.org/web/20120126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite) (or [Splinter Twin](https://web.archive.org/web/20120126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) and [Pestermite](https://web.archive.org/web/20120126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite), or Kiki-Jiki and the 1/4, whatever you want). That makes it much more resilient when paired against stuff like [Memoricide](https://web.archive.org/web/20120126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memoricide), [Surgical Extraction](https://web.archive.org/web/20120126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surgical+Extraction), or even simple removal spells and disruption.
 > *   All that said, you still must attack. That is a little less sexy than some other combos that can't be stopped by, say, a [Ghostly Prison](https://web.archive.org/web/20120126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostly+Prison).
 
-![](http://media.wizards.com/images/magic/daily/td/td179_threedkp.jpg)  
+![](https://i.ormos.uk/17/b5/17b51d1d906504f0afa478a238d37092acc1565b7b9c6303f35659840b7f9448.jpg)
 
 That said...
 
@@ -530,7 +530,7 @@ For all its brutal speed (sometimes), Modern is diverse enough to support stuff 
 > *   "Flying (banned) [Wild Nacatl](https://web.archive.org/web/20120126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl)"—[Delver of Secrets](https://web.archive.org/web/20120126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets)
 > *   "Card everyone hates or hated for destroying the color pie but played anyway"—[Dismember](https://web.archive.org/web/20120126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember)
 
-![](http://media.wizards.com/images/magic/daily/td/td179_threelsm.jpg)  
+![](https://i.ormos.uk/c0/fb/c0fb18ace03232be2c974850ce965739fbe3e05f967a6d0088adc7aa0d9c6831.jpg)
 
 All that stuff!
 
@@ -719,7 +719,7 @@ Or you can go simple and straightforward (and still be effective):
 
 Just a simple, hasty, straightforward Boros beatdown. Great use of landfall lets [Steppe Lynx](https://web.archive.org/web/20120126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steppe+Lynx) and [Plated Geopede](https://web.archive.org/web/20120126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plated+Geopede) hit for tons of damage, backed up by versatile threats like [Figure of Destiny](https://web.archive.org/web/20120126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Figure+of+Destiny) and La Parka Diamond Cutters like [Goblin Guide](https://web.archive.org/web/20120126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide) and [Chandra's Phoenix](https://web.archive.org/web/20120126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Phoenix).
 
-![](http://media.wizards.com/images/magic/daily/td/td179_threespc.jpg)  
+![](https://i.ormos.uk/c5/d3/c5d3978d99f49c3082656031bef5fa0193d0ef44bbbb4c08875655ce24c6ee34.jpg)
 
 The coolest thing of all?
 

@@ -84,7 +84,7 @@ render_recovery: []
 
 # *Alchemy Horizons: Baldur's Gate* Mastery Pass
 
-![](https://media.wizards.com/2022/images/daily/024v460t65ijef_850.png)
+![](https://i.ormos.uk/01/ab/01ab04c23a5f75c67052932d3ec1c1a311aacb9a5f74ad6038f4859a9df4b01e.png)
 
 ## Avatars
 

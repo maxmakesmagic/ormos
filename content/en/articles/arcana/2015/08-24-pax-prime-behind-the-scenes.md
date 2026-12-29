@@ -65,7 +65,7 @@ PAX Prime is looming ever closer on the horizon, and there are a boatload of coo
 
 All times listed below are Pacific (UTC -7), West Coast time in the United States.
 
-![](http://media.wizards.com/2015/images/daily/ARC20150824_Toby-Maheras.jpg)
+![](https://i.ormos.uk/13/82/13829eb93f9d7e84461cfd1871e20f69a791b266272b34b5b21a1b691557aea2.jpg)
 
 *Toby Maheras, on the right, is often seen behind the scenes, but rarely puts himself front and center.*
 
@@ -95,7 +95,7 @@ We had two teams: a team focused on developing and maintaining a vision, and a t
 
 I think I am most excited to see the fan/attendee reaction to our approach to PAX Prime this year. I feel we have created a very immersive experience for the launch of *Battle for Zendikar*. There are things that are different this year (some things are *very* different), and I think we achieved a great balance of experience and content. Feedback and reaction over social media and one-on-one interaction is always what I look forward to—good or bad. The only way you can grow and change is to accept it all!
 
-![](http://media.wizards.com/2015/images/daily/cardart_DDP_Avenger-of-Zendikar.jpg)
+![](https://i.ormos.uk/18/ab/18ab8d88f4c26c720b6a193907414f789f55c283ce58888016b8ba0bdfa05624.jpg)
 
 [Avenger of Zendikar](https://web.archive.org/web/20150824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avenger+of+Zendikar) | Art by [Aleksi Briclot](https://web.archive.org/web/20150824000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Aleksi+Briclot%22%5D)
 

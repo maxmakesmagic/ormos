@@ -323,7 +323,7 @@ And finally, the fifth part of Jace's mind remembers that he knows a healer, and
 
 Carrying his beloved, he returns to the plane he had just left.
 
-![](https://media.wizards.com/2024/images/daily/mn49flp1gyll.png) 
+![](https://i.ormos.uk/36/b9/36b940833b920138d3ceb5088bb7c7566368a16897b0677ece2a4992eb55cbb8.png)
 
 Art by: [Fajareka Setiawan](https://web.archive.org/web/20240401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Fajareka]+[Setiawan]) 
 

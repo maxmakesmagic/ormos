@@ -120,19 +120,19 @@ render_recovery:
 ---
 You know, it's been awhile since we took a look at **Magic**'s earliest collectibles: the Alpha playtest cards. And there are still some fascinating tidbits in there. So let's get moving!
 
-![](http://media.wizards.com/images/magic/daily/arcana/527_1.jpg) 
+![](https://i.ormos.uk/f6/3f/f63f76218a8e0284f2739f328a5b6af84d8fa27737f29e3af041f506bf31c922.jpg)
 
   
 
 This, of course, is Mox Jet. And like some of the [other cards](/en/articles/arcana/2008/08-28-alpha-playtest-art), it had jokey clip art. The joke is enhanced in this case by including a dialogue balloon explicitly commenting on the joke itself!
 
-![](http://media.wizards.com/images/magic/daily/arcana/527_2.jpg) 
+![](https://i.ormos.uk/7c/41/7c41e6f9286474df67acd24a39973b839a9e1949d1c68ba5340edfeed12e0cb0.jpg)
 
   
 
 How would **Magic** be different if Ancestral Recall were called "Ancestral Memory"? Well, probably not much.
 
-![](http://media.wizards.com/images/magic/daily/arcana/527_3.jpg) 
+![](https://i.ormos.uk/f5/26/f52680b6919851b99b9a11e79401c520baba9c25ebe1f2d8732b0535d2e35628.jpg)
 
   
 

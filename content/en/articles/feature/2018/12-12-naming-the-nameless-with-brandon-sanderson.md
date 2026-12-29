@@ -75,7 +75,7 @@ It's here, *Magic* Story fans. Brandon Sanderson, creator of the Cosmere univers
 
 We spoke with Brandon Sanderson about his love of *Magic*, the process of designing a character together with the *Magic* Creative team, his recommendation for the best tea pairing for *Children of the Nameless*, and more.
 
-![alt text](https://media.wizards.com/2018/images/daily/FEAT20181212_Sanderson.jpg)
+![alt text](https://i.ormos.uk/f0/10/f010f45aa4a14b52fe65d4e9272e361db15e957555dd8699cea538477eabec13.jpg)
 
 New York Times *Bestselling Author Brandon Sanderson*
 

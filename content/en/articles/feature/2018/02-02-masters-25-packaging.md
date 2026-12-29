@@ -67,7 +67,7 @@ We got a little nostalgic. The [25th Anniversary timeline](https://web.archive.o
 
 So let's all get a little nostalgic together and show off the packaging for *Masters 25*:
 
-![](https://media.wizards.com/2018/images/daily/ZBw84xPNRV.png)
+![](https://i.ormos.uk/cc/48/cc4829589464021650c02bb338bf9d7e3419733d8676e3e37bdbeb5af6973350.png)
 
 That's new art with the spikey metal guy, but you might recognize the other two. There's no point in being coy—*Masters 25* will feature the return of [Jace, the Mind Sculptor](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) and [Azusa, Lost but Seeking](https://web.archive.org/web/20180202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azusa%2C+Lost+but+Seeking):
 

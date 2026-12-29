@@ -87,7 +87,7 @@ Nielsen untaps, and draws a [Siege Rhino](https://web.archive.org/web/2016110900
 
 This is remarkable, especially when you consider that the team's expectation was to simply make Day Two. They finished Day One with a record of 4-3 and squeaked in on tiebreakers. After winning back-to-back on Saturday, they clinched their spot in the Top 8 and eventually took down the whole tournament.
 
-![](http://media.wizards.com/2014/events/2014WMC/2014wc_winner.jpg)
+![](https://i.ormos.uk/62/ac/62ac68f73f0ea0e1860248dc8e63073cc51bf1deb09e16f58a720f4b8435a200.jpg)
 
 # 2012 World *Magic* Cup—USA vs. Chinese Taipei
 
@@ -129,23 +129,23 @@ Playing in the World *Magic* Cup is more than just competing in a high-level tou
 
 Every year, Wizards honors the teams that best exemplify this by giving out Spirit Awards. Below is a collection of some of the most memorable Spirit Award winners in 2015 and 2014.
 
-![Team Dominican Republic, captained by Pedro Pappaterra](http://media.wizards.com/2015/events/2015wmc/2015wmc_dominican-republic.jpg)
+![Team Dominican Republic, captained by Pedro Pappaterra](https://i.ormos.uk/cc/7d/cc7d13b55f2f1b9afbe61087388fef5d46fd90824b8a337552ccdb33745341f9.jpg)
 
 *Team Dominican Republic, captained by Pedro Pappaterra*
 
-![Team Panama, captained by Claro Renderos](http://media.wizards.com/2015/events/2015wmc/2015wmc_panama.jpg)
+![Team Panama, captained by Claro Renderos](https://i.ormos.uk/47/49/4749ffccef3ce3e9de5c3ed8c8f37dc20fe726e4936666f651ed3f804f204290.jpg)
 
 *Team Panama, captained by Claro Renderos*
 
-![Team Scotland, captained by Stephen Murray](http://media.wizards.com/2015/events/2015wmc/2015wmc_scotland.jpg)
+![Team Scotland, captained by Stephen Murray](https://i.ormos.uk/59/64/59648dafc3fd036796e6c474673b3b2addffa18a15f1e7b01f7e0ad33f68c5c8.jpg)
 
 *Team Scotland, captained by Stephen Murray*
 
-![Team Indonesia, captained by Kurniadi Patriawan](http://media.wizards.com/2014/events/2014WMC/WC-20141204-Indonesia-1489.jpg)
+![Team Indonesia, captained by Kurniadi Patriawan](https://i.ormos.uk/d6/4a/d64af93c2aac0ed861ecd4058d5667dcabe115bf20962d2d98137128a91f6861.jpg)
 
 *Team Indonesia, captained by Kurniadi Patriawan*
 
-![Team Philippines, captained by Jason Ascalon](http://media.wizards.com/2014/events/2014WMC/WC-20141204-Phillippines-1476.jpg)
+![Team Philippines, captained by Jason Ascalon](https://i.ormos.uk/60/35/6035fb168d2bb6c83430bfa99b7506ffcfa00d5fbe4e09abf663445aa9d5b16c.jpg)
 
 *Team Philippines, captained by Jason Ascalon*
 

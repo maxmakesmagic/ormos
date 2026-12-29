@@ -56,7 +56,7 @@ After 15 rounds of Swiss, 8 players had come out on top. I staked out the featur
 
 **Nicholas Merrien \[Abzan Midrange\] vs Alexandre Habert \[Sidisi-Whip\]**
 
-**![](http://media.wizards.com/2015/events/gpsev15/qf_habert-merrien.jpg)**
+**![](https://i.ormos.uk/44/41/444178bad3a10ca720ce30955d9714a21d9eaf1f9b756800903f47bbd26acd8a.jpg)**
 
 Game 1 started out with a lot of one-for-one trades as black removal spells flying left and right. Eventually, cards started to stick on board, with [Courser of Kruphix](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) and [Sorin, Solemn Visitor](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%2C+Solemn+Visitor) on Merrien's side and [Sidisi, Brood Tyrant](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sidisi%2C+Brood+Tyrant) on Habert's side. The game got long and grindy. If one of the players would draw [Whip of Erebos](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos), then that would probably give them enough of an advantage to pull ahead. Surprisingly enough, despite playing only a single copy as opposed to Habert's three, Merrien was the first one to find the legendary enchantment. Reanimating [Siege Rhino](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino)s trumped anything that Habert could do, and the first game went tot Merrien.
 
@@ -66,7 +66,7 @@ Nicholas Merrien 2 - Alexandre Habert 0
 
 **(19) Martin Juza \[Jeskai\] vs Pierre Sommen \[Abzan Aggro\]**
 
-**![](http://media.wizards.com/2015/events/gpsev15/qf_sommen-juza.jpg)**
+**![](https://i.ormos.uk/1d/24/1d2425c88c90be4a6e8d57c0442904e2268bab1076d2a6af09b3638ba9c36060.jpg)**
 
 In Game 1, Juza had a pair of mulligans and was on the back foot from the get-go. He tried his best, with [Valorous Stance](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valorous+Stance) trading for [Siege Rhino](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) at an efficient mana point and [Treasure Cruise](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) compensating for his mulligans, but at that point it was already too late. As it turned out, [Siege Rhino](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) came out ahead on [Mantis Rider](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider).
 
@@ -76,7 +76,7 @@ In Game 2, Sommen had [Thoughtseize](https://web.archive.org/web/20150215000000/
 
 **Marcos Cordero Valle \[Blue/White Heroic\] vs Carlos Ballester Garcia \[Green/red Devotion\]**
 
-**![](http://media.wizards.com/2015/events/gpsev15/qf_ballestergarcia-corderovalle.jpg)**
+**![](https://i.ormos.uk/44/0b/440b83249523a03a2635d5b94e15edb359a5acb0c3c63100d86a9d7aa529e51e.jpg)**
 
 Game 1 started with both players keeping relatively risky hands because both knew that their opponent was not playing [Hero's Downfall](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) or [Bile Blight](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight). Ballester Garcia kept a one-lander with [Elvish Mystic](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic), while Cordero Valle kept a creature-light draw with lots of heroic enablers. After setting up in the early turns, the game played out as a rather close damage race between [Stormbreath Dragon](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) and a huge, unblockable [Battlewise Hoplite](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlewise+Hoplite). Mainly thanks to Aqeous Form, the first game went to Cordero Valle.
 
@@ -88,7 +88,7 @@ Marcos Cordero Valle 1 - Carlos Ballester Garcia 2
 
 **Immanuel Gerschenson \[Blue/Black Control\] vs Marco Carvalho \[Green Devotion\]**
 
-**![](http://media.wizards.com/2015/events/gpsev15/qf_carvalho-gerschenson.jpg)**
+**![](https://i.ormos.uk/09/a1/09a1951d8cc83720604b35be67c6381956eaa0d8cbf075be52774964cc757a68.jpg)**
 
 In Game 1, Carvalho had to mulligan down to five cards: 4 lands and [Elvish Mystic](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic). He made a real game out of it with [Genesis Hydra](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Hydra), but Gerschenson had enough creature removal and counterspells to keep up. Eventually, Gerschenson chained [Dig Through Time](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) into [Perilous Vault](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Vault) and [Ugin, the Spirit Dragon](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon), and the game was over.
 

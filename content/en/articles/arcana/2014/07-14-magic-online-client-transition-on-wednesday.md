@@ -63,7 +63,7 @@ render_recovery: []
 ---
 We don't always do reminders in Arcana, but when we do, we drink...wait, wait, no, that's not right.
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc20140714_art.jpg)
+![](https://i.ormos.uk/ed/fc/edfc2879bfe0ac2160a1b78f01dca713216dcc8edcb3febc42acb1068897011f.jpg)
 
 Ahem, we don't always do reminders in Arcana, but when we do, it means we think it's important enough to tell you a second time. In this case, we want to make sure everyone gets the memo about The Big Change coming to *Magic Online*.
 

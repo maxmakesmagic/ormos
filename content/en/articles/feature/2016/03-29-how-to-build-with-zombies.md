@@ -69,7 +69,7 @@ Huh. Okay.
 
 When building with zombies, I tend to go to [Gisa](https://web.archive.org/web/20160329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=389535) for basic grunt-work zombies, and [Geralf](https://web.archive.org/web/20160329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=389694) when I need something more intricate or special order. Gisa's zombies are great for digging a road down, then laying the dirt and gravel. However, if you are looking for a zombie to pack all the materials down, [Stitcher Geralf](https://web.archive.org/web/20160329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stitcher+Geralf) can build a zombie with a massive round stone attached to its front hands that will excel at that particular job.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Press-for-Answers.jpg)
+![](https://i.ormos.uk/5d/5f/5d5f426774cf4ac0d628b40951fd3e5cef0c0dda22b0a4c24bac2e740df78b14.jpg)
 
 Press for Answers | Art by [Steve Prescott](https://web.archive.org/web/20160329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Steve%20Prescott%22%5d)
 
@@ -189,7 +189,7 @@ While the last deck we looked at tended to go wide then surprise an opponent wit
 
 Diregraf Colossus is the reason why this deck can do both. When the Colossus comes down early, it ups your Zombie count a little more for every Zombie spell you cast, emphasizing the "wide" stance. When the Colossus shows up late, it hoards +1/+1 counters for itself, giving you a very large Zombie with which to pound your opponent. Diregraf Colossus offers up this spectacular flexibility for only three mana; this lets you do everything you want and more. I can't wait to load him up in all sorts of decks!
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Diregraf_Colossus.jpg)
+![](https://i.ormos.uk/40/e9/40e98c873f8d657e1976254a5b3356dc77e24e1b3026394314de73d66ad12f9f.jpg)
 
 Diregraf Colossus | Art by [Vincent Proce](https://web.archive.org/web/20160329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Vincent%20Proce%22%5d)
 

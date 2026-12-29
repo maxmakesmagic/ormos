@@ -2222,7 +2222,7 @@ Vindictive Vampire
 
 * * *
 
-![Warrant // Warden](https://media.wizards.com/2018/rna/en_Yrmg5BcqkH_side.png)
+![Warrant // Warden](https://i.ormos.uk/bd/5f/bd5f5aaeaf55185c7dcebba4fd13bdddd4dcfb5f85da2bfbb0fc0c1b678b6eaf.png)
 
 Warrant  
  w/uw/u  

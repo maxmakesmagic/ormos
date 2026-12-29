@@ -65,13 +65,13 @@ The first day of year's final Grand Prix is in the books (and the final "Grand P
 
 Grand Prix Vancouver is one of only two Grand Prix events to feature this intriguing, amazing product. Featuring hits from *Magic*'s past, continues the *Modern Masters* tradition of challenging drafting, great collectability, and some sweet new art – including some amazing [Offalsnout](https://web.archive.org/web/20181230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Offalsnout) art. Why [Offalsnout](https://web.archive.org/web/20181230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Offalsnout)? You got me. But just look at this beauty!
 
-![](http://media.wizards.com/2018/events/gpvan18/offalcool.jpg)
+![](https://i.ormos.uk/91/a2/91a2efca7210f8b4ddcc75ac655991cf59860187aeeffbffa8d8188741048710.jpg)
 
 Consensus is this set is a whole lot of fun. "Great!" "Wonderful!" "Nice." was how Corey Burkhart, Martin Jůza and Hunter Cochran put it. Building is difficult *especially* in Sealed. As Cat-Pact Expert Chris Botelho summarized, you have tons of different directions to go, and are always just a few cards away from all of them. Often deck builders were coming down to the wire, and more than on just a few card choices. Burkhart's deck changed each time I passed by his build all the way until the final moments. This sort of adaptability and challenge attracts the pros like goblins to a cooling pie on a [windowsill](https://web.archive.org/web/20181230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=139710).
 
 Jůza put it that there are tons of different archetypes that are all playable, but nothing is pushed too much. You can draft anything, because there's no single card or strategy mucking up the works. Think, [Triplicate Spirits](https://web.archive.org/web/20181230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triplicate+Spirits) in *Magic 2015*. Jůza added that this is in part due to smart choices with rarities. "Travel Preparations at uncommon is perfect, and so is [Reckless Wurm](https://web.archive.org/web/20181230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Wurm) at common – to enable the aggressive Madness strategies."
 
-![](http://media.wizards.com/2018/events/gpvan18/juza_building.jpg)
+![](https://i.ormos.uk/90/a8/90a856d9c64bae99a7a3209c9e7ba82e2b0f7c76f10eb81314663d55223f427d.jpg)
 
 But the real victory from his perspective is this: "Also, it doesn't get old." And though the packs aren't easy to come by, Jůza suggested that *Ultimate Masters* is a fantastic way to make a Cube draft. "Just get maybe a box or two, then get four copies of the commons, two copies of the uncommons, and most of the rares, and you've got a great Cube."
 
@@ -85,11 +85,11 @@ Oh, and once you add in the power level of some of the best cards in *Magic*'s h
 
 I sat down with Pro Tour *Guilds of Ravnica* winner Andrew Elenbogen and Pro Tour­–winning deck brewer Max McVety (psst, it was Elenbogen's deck) to talk a bit about both Sealed and Draft with Ultimate Masters. They've gotten in a good amount of both formats, and usually practice Sealed is a rarity for Grand Prixers. When asked how they found the time to get in practice for this GP, McVety said, "Well, the holidays helped," and smirked.
 
-![](http://media.wizards.com/2018/events/gpvan18/mcvety_building.jpg)
+![](https://i.ormos.uk/ea/48/ea48f70a4a59ae905352f596d98b031b70e4cc4cc9b70a09798864eeac70c5e0.jpg)
 
 When it comes to Sealed, Elenbogen is in hog heaven, and McVety is left wanting. Elenbogen said, "I've gone some variation of Sultai most times," and to great effect. "Generating value, then casting Eldrazi Crusher is pretty successful." McVety was shaking his head in agreement sullenly. The aggressive color combinations—McVety's speciality (see e.g., Pro Tour *Guilds of Ravnica*), like Green-White Heroic, and Red-White are just not as good against the grindy control decks.
 
-![](http://media.wizards.com/2018/events/gpvan18/elenbogen_building.jpg)
+![](https://i.ormos.uk/f2/7e/f27ec84da26f52839c88bc4d752fa26bbe833311326f58804ea515a932ff3907.jpg)
 
 With cards like [Treasure Cruise](https://web.archive.org/web/20181230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise), and tons of enablers, the value is there for the taking. "Treasure Cruise is the best blue common," Elenbogen said. And a fact like that tends to skew Sealed. Add in cards like Kodama's Reach and [Dreamscape Artist](https://web.archive.org/web/20181230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamscape+Artist), and color becomes less of a requirement too, enabling the multicolor shenanigans we all love so much.
 
@@ -97,7 +97,7 @@ With cards like [Treasure Cruise](https://web.archive.org/web/20181230000000/htt
 
 There's surely a lot of *Magic* card talk to be had, but it might be a good time for a cosplay break. We got some great photos on Twitter, but Arielle Murphy's ([@airbubbles](https://twitter.com/AirBubbles)) smoke machine was really something to behold, and bears repeating.
 
-![](http://media.wizards.com/2018/events/gpvan18/nosmoking.jpg)
+![](https://i.ormos.uk/24/ae/24ae306d5125335b29c47c419a5a8b67068ee16eca75c45a0dbab0db7dd8ffc2.jpg)
 
 > PS - If you see her, can you please tell Chandra there's no smoking in the [#GPVancouver](https://twitter.com/hashtag/GPVancouver?src=hash&ref_src=twsrc%5Etfw) hall?! [pic.twitter.com/QBHnTyOzYy](https://t.co/QBHnTyOzYy)
 > 
@@ -105,15 +105,15 @@ There's surely a lot of *Magic* card talk to be had, but it might be a good time
 
 Though she also reenacted the [Cathartic Reunion](https://web.archive.org/web/20181230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathartic+Reunion) painting with her *actual* mother as well,
 
-![](http://media.wizards.com/2018/events/gpvan18/cathartic.jpg)
+![](https://i.ormos.uk/1b/3f/1b3fcc4ae6bbdf996448c7778412a2bd80380e7fa383b56d38bb064f7b28d406.jpg)
 
 I really like the one that was photobombed by [@teammtgcosplay](https://twitter.com/teamMtGcosplay)'s Broc Woodworth as well.
 
-![](http://media.wizards.com/2018/events/gpvan18/double.jpg)
+![](https://i.ormos.uk/6b/18/6b1841b48eeac4e7214395bdb72f98abd223e16accdb2f0d906d1fb1a721eab9.jpg)
 
 Speaking of, Team MTG Cosplay came to play as well, in addition to Broc as Chandra, Julia Woodworth as Nahiri, and Curtis Huey came correct as well as [Ral Zarek](https://web.archive.org/web/20181230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ral+Zarek).
 
-![](http://media.wizards.com/2018/events/gpvan18/cosplay.jpg)
+![](https://i.ormos.uk/57/71/577170d9f5c4996b3775e0bbb138a62cac3539a5c0d0f31b2db5618841c11e69.jpg)
 
 # 2018 Magic Memories
 
@@ -152,7 +152,7 @@ Looking at all these 2018 years in moments, there was one player in particular w
 
 This year was a banner year for Jason "Amaz" Chan. The gamer extraordinaire has always loved *Magic* but up through 2018 had built much of his success in other games. Though he still frequents games of all sorts, 2018 marked a coming-of-age time for Amaz in the community—it was an interesting road from the Pro Tour *Hour of Devastation* invite in Kyoto last year to now making Draft videos for ChannelFireball. And it was a year he looks back on fondly.
 
-![](http://media.wizards.com/2018/events/gpvan18/amaz_building.jpg)
+![](https://i.ormos.uk/58/a7/58a74cc1b921082b1558f48c21bda6a77a8182350e044fb4f88ae395b367f50a.jpg)
 
 "For \[*Hour of Devastation*\], I wasn't sure how it would go, then Lee Shi Tian \[from MTGMintCard\] reached out to me, and pulled me into their boot camp. It was the most fun I ever had." He continued, "Two weeks before the Pro Tour, we practiced all day, every day. The only time we stopped was for food." His eyes widened and he laughed. "There was a new 'best deck' every day until the event ... and that was when Yammy \[Yam Wing Chun\] was in the Top 8, so it was an emotional rollercoaster for the whole team."
 
@@ -166,7 +166,7 @@ But 2018 didn't stop there, because he also played in the Silver Showcase—the 
 
 The ties among all of these events was friends and a sense of belonging to the community. "Lots of people have been so nice to me, especially Mint Card," he said. "I mean, the game is *good* but it's a lot better with friends, right?" He continued, "I love going to real-life events. It's more enjoyable playing at a table and you can see your opponents' expressions ... and you can develop more personal relationships too." That's part of the reason why his largest to-date *Magic* accomplishment on paper, that came after—Top 8ing Grand Prix Mexico City—was more of an afterthought than an achievement.
 
-![](http://media.wizards.com/2018/events/gpvan18/amaz.jpg)  
+![](https://i.ormos.uk/52/6f/526f423521c32d1cc40e4a68385b0be43eff92235992b80263075fbd429ea967.jpg)\
 *Jason Chan showing off his Ultimate Masters Sealed pull of the day*
 
 "I felt like it was only a matter of time," he said of the Top 8. "Magic is a game of variance, and you gotta keep throwing the ball until you get one in the hole," he said smiling. "Really, it was mostly a sense of relief." He added, "And then at GP Denver we came in 9th! I really wanted to back-to-back Grand Prix, and with friends this time…I mean, I guess I did go back-to-back ninth?" He thought about that statement, shrugged his shoulders, and moved on.
@@ -179,11 +179,11 @@ Since then, he's Top 8'ed a *Magic Arena* streamer tournament, and just starting
 
 After the nine rounds of Saturday, three players stood atop the rankings, playing the role of ultimate masters for the day.
 
-![](http://media.wizards.com/2018/events/gpvan18/t8group.jpg)
+![](https://i.ormos.uk/95/69/9569d28a6d28df637253cc356cbaec397efc3f5ea7a55b4b1ecf47f2dc9fd9cb.jpg)
 
 # Charles Wong
 
-![](http://media.wizards.com/2018/events/gpvan18/wong.jpg)
+![](https://i.ormos.uk/fd/40/fd40b6f3cf8bd6ae549795a4436f4e10246c238fcf83afcd1021881f73c885c1.jpg)
 
 Hailing from Seattle, where he recently Top 8'd the Grand Prix, Charles Wong defeated Rax Dillon in Round 9 to net the perfect 9-0. He was surprised at his record, though he admits the deck was a bit above average.
 
@@ -191,7 +191,7 @@ He's been playing the game since 2000, and kept insisting that he's a pretty "av
 
 But he admitted after a little digging, that although he plays *Magic* because "sure, it's fun to play and fun to win," he really loves the corner-case awesome stories from games you get.
 
-![](http://media.wizards.com/2018/events/gpvan18/wong2.jpg)
+![](https://i.ormos.uk/f4/d0/f4d0ad861526d5385c64bd100b809460016eed32f834ac6d16811c763d6ae22f.jpg)
 
 He gave the example: "You remember when Jund was everywhere, and people were playing [Savage Lands](https://web.archive.org/web/20181230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Lands), so everyone had [Spreading Seas](https://web.archive.org/web/20181230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Seas) to turn them into Islands? ... One game, I was playing the [Polymorph](https://web.archive.org/web/20181230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polymorph) deck, I cast two [Spreading Seas](https://web.archive.org/web/20181230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Seas) on his first two [Savage Lands](https://web.archive.org/web/20181230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Lands), and then turn four he cast a main deck [Jace, the Mind Sculptor](https://web.archive.org/web/20181230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor). That's crazy, right?"
 
@@ -262,7 +262,7 @@ He gave the example: "You remember when Jund was everywhere, and people were pla
 
 # Vikram Kudva
 
-![](http://media.wizards.com/2018/events/gpvan18/kudva.jpg)
+![](https://i.ormos.uk/9d/e2/9de28b93ed9ef41d667342b14ab9a179dcb722459851e63e0f49ca052c50b49e.jpg)
 
 "I'm doing well," Vikram Kudva said. "This weekend has been amazing."
 
@@ -346,7 +346,7 @@ Kudva's already proven he can power through the draft pods of Day 2, so we shoul
 
 # Richard Liu
 
-![](http://media.wizards.com/2018/events/gpvan18/liu.jpg)
+![](https://i.ormos.uk/ab/1b/ab1ba3fc68533e697c3b0d332386f87186dc297a52756b449d906cc01d53f53b.jpg)
 
 Coming from the Bay Area in California, Richard Liu has a lot on his plate. In addition to grinding *Magic* (at which he's been successful, taking down Grand Prix Sacramento this year), and his full-time job, he's starting to teach a graduate class soon, and is a little nervous about how to make it all work.
 

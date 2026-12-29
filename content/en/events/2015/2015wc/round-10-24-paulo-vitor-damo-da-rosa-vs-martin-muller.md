@@ -70,7 +70,7 @@ If you didn't catch that, we're looking at a matchup between a 0-2 deck against 
 
 Müller was not pleased to be in his predicament. "Honestly, I think my deck's not bad and it's pretty unlikely for me to go 0-3. But somehow, everyone seems to have a better deck than me. I think the power level of the boosters were really high!"
 
-![](http://media.wizards.com/2015/events/2015wc/r11_pv_muller.jpg)  
+![](https://i.ormos.uk/19/1e/191ed2b8b3ac5d3e30646d50113fd694c53bb2dce71074910ddcbc9f7b25e96b.jpg)\
 *This matchup showcased a large disparacy of Pro Points between two competitors. Nonetheless, despite Paulo Vitor Damo da Rosa's spectacular resume, Martin Müller has continued to impress since his debut on the Pro Tour.*
 
 Despite the stacked odds, I wouldn't write him off yet. He did win the World *Magic* Cup after all!
@@ -83,7 +83,7 @@ When Müller's [Akroan Sergeant](https://web.archive.org/web/20150828000000/http
 
 When Damo da Rosa decided it was better to block, Müller took the two-for-one with [Ravaging Blaze](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravaging%C2%A0Blaze). [Akroan Sergeant](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Sergeant) became a 3/3 next turn, followed by [Undercity Troll](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undercity+Troll) who also become renowned.
 
-![](http://media.wizards.com/2015/events/2015wc/r11_muller.jpg)  
+![](https://i.ormos.uk/82/88/8288327eed19e9a69c47ae8957a4e8fd63c826f27bb3a6a01215e6fb568ae360.jpg)\
 *Müller may be young, but he's already earned incredible honors in the game with his contributions to Team Denmark in their win at the 2014 World Magic Cup.*
 
 Damo da Rosa ripped three Forests thereafter and tried to fend off both 3/3s with [Conclave Naturalists](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conclave+Naturalists). However, that was but a momentary respite.
@@ -92,7 +92,7 @@ Damo da Rosa ripped three Forests thereafter and tried to fend off both 3/3s wit
 
 Müller went down to six in the second game, unleashing [Timberpack Wolf](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timberpack+Wolf) to defend against Damo da Rosa's [Herald of the Pantheon](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herald+of+the+Pantheon). Both players declined to trade, and the board was soon gummed up with [Yoked Ox](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yoked+Ox) and [Hitchclaw Recluse](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hitchclaw+Recluse) on Damo da Rosa's side.
 
-![](http://media.wizards.com/2015/events/2015wc/r11_pv.jpg)  
+![](https://i.ormos.uk/ea/b6/eab617fe0e843eef417a8776b43e0455808a1121edb844490ae3674d4292eb2c.jpg)\
 *There are few who can claim to have the kind of resume that Brazil's Paulo Vitor Damo da Rosa has.*
 
 Taking advantage of the lack of pressure, Müller used [Nissa's Pilgrimage](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Pilgrimage) to alleviate his mana problems, using his newfound Forests to ramp out [Vastwood Gorger](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vastwood+Gorger) and [Zendikar Incarnate](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zendikar+Incarnate).

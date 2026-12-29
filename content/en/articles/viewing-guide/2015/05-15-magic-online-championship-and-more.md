@@ -122,7 +122,7 @@ Join Marshall Sutcliffe, Brian David-Marshall, Eric Froehlich, and Kenji Egashir
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Florence-Black%202.png)
+![](https://i.ormos.uk/41/3d/413d699f396ab31b7e94edff3cbe62a25d264a6585e9ac4298845d61216fa04d.png)
 
 The *Magic Online* Championship isn't the only official Magic event to watch this weekend. Grand Prix Florence highlights this season's Team Limited fun, a format that tends to bring out powerhouse teams, great *Magic* in action, and a few folks from outside the continent joining in the competition.
 
@@ -130,7 +130,7 @@ Join Matej Zatlkaj, Frank Karsten, Simon Görtzen, Steven Leeming, Tim Willoughb
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/ssl_week_4_bracket_2.jpg)
+![](https://i.ormos.uk/46/47/46474241ecf96ecffd7b49130051a93bdfe59123d2467f2043c1c8964a2bf10e.jpg)
 
 And on Tuesday, tune in for Week Four of the Standard Super League! While Josh Utter-Leyton claimed victory last week, it's Gerry Thompson who currently leads the competitors thanks to consistent finishes over the last few weeks, with Owen Turtenwald following closely behind in the second spot. However, anything could happen as players jockey for more points this week.
 
@@ -138,7 +138,7 @@ Will Gerry retain his lead, or will Owen…or will one of the players following 
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/openSeriesBanner.png)
+![](https://i.ormos.uk/25/d4/25d4a51630162631b3d35e763644679001aaf0e5d0e56c81d907952488c3900e.png)
 
 The [StarCityGames.com Open Series](http://www.starcitygames.com/pages/scgop/open_series) is back from its week off and is traveling to [Dallas](http://www.starcitygames.com/events/160515_dallas_fact_sheet.html) this weekend, where players will face off in two days of Standard action.
 
@@ -146,6 +146,6 @@ Join hosts Cedric Phillips and Matthias Hunt as they bring you two days of Stand
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/downtime_graphic.png)
+![](https://i.ormos.uk/8d/1b/8d1b1a5a8f9d100a7461c817448f140acc8969a3afb12a1b40671edea11d20d1.png)
 
 And of course, don't miss Downtime, the quizzes-and-jokes-and-much-much-more interactive show hosted by Rich Hagon! Downtime takes place every Wednesday on the [MTGRich Twitch Channel](http://www.twitch.tv/mtgrich) at 8 a.m. PT/11 a.m. ET/3 p.m. UTC.

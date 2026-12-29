@@ -66,7 +66,7 @@ Jensen, like many of his teammates, brought White-Black Midrange to bear this we
 
 Mondon's Jund Planeswalkers was a deck he picked up from *Magic Online*. After finding success in Daily Events, Mondon decided to take it to the Pro Tour. With a 9-1 Constructed record going into the Top 8, it was a choice that worked out well for him. By casting powerful spells, including Planeswalkers such as [Vraska the Unseen](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vraska+the+Unseen) and [Xenagos, the Reveler](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+the+Reveler) with removal and [Rakdos's Return](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos%27s+Return) to answer aggression and control, Mondon marched through decks of all types Friday and Saturday. 
 
-![](http://media.wizards.com/2014/events/ptm15/qf_jensen_mondon.jpg)
+![](https://i.ormos.uk/5f/35/5f359d9f8ede74e143f62f8a2b3f2c300ce51d31c185b24f6694104eff0a754b.jpg)
 
 *No. 20 Ranked Player William Jensen was looking for a win to cap off an incredible season with White-Black Midrange. Pierre Mondon, however, was playing for Platinum with Jund Planeswalkers.* 
 
@@ -78,7 +78,7 @@ An early [Thoughtseize](https://web.archive.org/web/20140803000000/https://gathe
 
 [Chandra, Pyromaster](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Pyromaster) began to tick up for Mondon as Jensen kept trading life for cards every turn with [Underworld Connections](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections). Unfortunately, [Rakdos's Return](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos%27s+Return) is exactly the kind of card that fights that: Return for three mana meant Jensen went down to one card and 5 life, then 4 when he again used [Underworld Connections](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections). After killing off the Satyr token, Jensen dropped to 3 life still looking for a way out. [Lifebane Zombie](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie) revealed [Golgari Charm](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Charm) and [Dreadbore](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreadbore) but it was too little too late: two turns later Chandra had burned Jensen to death. 
 
-![](http://media.wizards.com/2014/events/ptm15/qf_mondon.jpg)
+![](https://i.ormos.uk/69/a8/69a888494d804991921d32a4fe167027224b0ac45cdfbae94575b77028fffaae.jpg)
 
 *Mondon's Planeswalkers can do some serious damage over the course of the game.* 
 

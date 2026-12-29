@@ -105,7 +105,7 @@ Whenever one or more creatures you control deal combat damage to a player, a ran
 
 Examples of the Ninja showcase card styles:
 
-![Inkrise Infiltrator with Ninja card style](https://media.wizards.com/2022/images/daily/5zekwj9nr6h.png)![Moon-Circuit Hacker with Ninja card style](https://media.wizards.com/2022/images/daily/j69vhqubdr7.png)
+![Inkrise Infiltrator with Ninja card style](https://i.ormos.uk/ca/de/cade7489bbfa55dc61a6128a1decfdd3cabbb5b510a49bb8d1063e8df68de22b.png)![Moon-Circuit Hacker with Ninja card style](https://i.ormos.uk/ee/42/ee426f038dae708d638b1630e9f00d528f7f1d3369ef1f75dfe2f8a5539182f8.png)
 
 # Ninja Showcase Card Style Rewards
 

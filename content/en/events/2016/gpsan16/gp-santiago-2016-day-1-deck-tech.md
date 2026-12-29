@@ -63,7 +63,7 @@ While the majority of the field was battling out with the expected decks - BG De
 
 Barrozo had worked on the deck with Team “ABC” - A for Santo Andre, B for Sao Bernardo do Campo and C for Sao Caetano do Sul, each cities in São Paulo state in Brazil.
 
-![](http://media.wizards.com/2016/events/gpsan16/GPSantiago_TeamABC.jpg)  
+![](https://i.ormos.uk/d1/93/d1937f8f3ae2f733a62d8cf96c21e2085fbe62cbc57165de65684903370233db.jpg)\
 *Caio Ricci, Jose Peres, Renan Laviola & Andre Barrozo*
 
 “Although we worked together as a team, the other players had locked up their decks. I wasn't happy with any of the other options, so I went with Bant.” Barrazo explained. “Originally we had noticed the four-colour aggro deck that had made 10th at GP Providence.”

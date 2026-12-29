@@ -72,7 +72,7 @@ Mood: unimaginable catastrophe.
 
 Notes: this piece is all about mood and emotional impact. the end of the world happened, and this is what is left.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_armageddon_v14.jpg)
+![](https://i.ormos.uk/26/a3/26a37ff46d5220eb77006572f1112b77b0912225fd05bfe55df60fe3a05e4d14.jpg)
 
 Cataclysm | [Eric Deschamps](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 
@@ -82,7 +82,7 @@ Focus: the scene (we know the figure and horse will be small, this is about the 
 
 Mood: run for your life as the world explodes behind you.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_cataclysm_v14.jpg)
+![](https://i.ormos.uk/ca/7e/ca7ea0464b1f602ddafa7939824e3914d71f8f6b5f64b46aa93dc8db825cb47e.jpg)
 
 Firespout | [Raymond Swanland](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raymond+Swanland%22%5d)
 
@@ -94,7 +94,7 @@ Focus: The tornado of fire.
 
 Mood: Powerful magic.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_firespout_v14.jpg)
+![](https://i.ormos.uk/ca/27/ca27d975176bfbbcd3dea19dca4ed64a940eb9a284d4fd20b15ccacb59f7f6cd.jpg)
 
 Living Death | [Mark Winters](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mark+Winters%22%5d)
 
@@ -104,7 +104,7 @@ Focus: The scene
 
 Mood: Revenge of the dead. The really \*badass\* dead.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_livingdeath_v14.jpg)
+![](https://i.ormos.uk/1b/9e/1b9ea0152d746fdfb1dea778da3c73e2c7e43a82d2f2559d9c1852d7f14c2ada.jpg)
 
 Smokestack | [Daniel Ljunggren](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daniel+Ljunggren%22%5d)
 
@@ -118,7 +118,7 @@ Focus: The smokestacks
 
 Mood: Eco-nightmare.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_smokestack_v14.jpg)
+![](https://i.ormos.uk/6f/9b/6f9bdd0856caf3a415c1b4f1f2502e8df2306834aa88194d22e60dffc1ffebb8.jpg)
 
 Wrath of God | [Willian Murai](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Willian%20Murai%22%5D)
 
@@ -132,6 +132,6 @@ Mood: The wrath of a god.
 
 Notes: this is a wide, dramatic shot of utter destruction by the god of the sun. This spell kills all creatures.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_wrathofgod_v14.jpg)
+![](https://i.ormos.uk/4e/7f/4e7f1e8b02dc609c541d7e2f298ccb4ed5c73aab240a3fa50689b06bbd772f31.jpg)
 
 And there we have it! Six new pieces of art for your consideration!

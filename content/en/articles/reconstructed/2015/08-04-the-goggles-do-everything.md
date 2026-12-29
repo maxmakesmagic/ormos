@@ -159,7 +159,7 @@ What fits right on in and what should be burned to a crisp? Let's go on a card-b
 
 **[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hangarback+Walker)](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker)**
 
-![](http://media.wizards.com/2015/images/daily/RC20150804_Bringing-Hangarbackv2.jpg)
+![](https://i.ormos.uk/56/37/56378380631d2b382544bd6504f9d69ad0b3105eaaaa515b9a7798ddf800d4b0.jpg)
 
 I'm bringing Hangarback; those other Thopters don't know how to act.
 
@@ -195,7 +195,7 @@ Aside from having an incredible card name, the Doom Engine hits hard. Working wi
 
 However, this deck is full of less expensive ways to put threats onto the table. And while Doom Engine is good, every card you play comes at the cost of another, different card in your deck. Instead of building up until six mana, I'd rather have more inexpensive burn spells and rely on cards like Chandra and her parents to get the job done. Goodbye, Doom Engine!
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Smash-to-Smithereens.jpg)
+![](https://i.ormos.uk/d1/a7/d1a7f9a3e7d71053724fc13f38ea14454f53729e3183913ab3c7cf518135d99a.jpg)
 
 [Smash to Smithereens](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smash+to+Smithereens) | Art by [Pete Venters](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Pete+Venters%22%5D)
 
@@ -235,7 +235,7 @@ And finally, [Exquisite Firecraft](https://web.archive.org/web/20150804000000/ht
 
 One thing I would like to add in is something that specifically controls the board. While this deck does feature some cheap creatures, having access to a little bit extra in the way of sweepers is desirable. The card I'd like two copies of here is [Anger of the Gods](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger+of+the+Gods).
 
-![](http://media.wizards.com/2015/images/daily/cardart_THS_Anger-of-the-Gods.jpg)
+![](https://i.ormos.uk/b7/73/b7735e38ca34661ce1a19555060fd81eea3427328473f68ff5b2e3ab3465fadd.jpg)
 
 [Anger of the Gods](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger+of+the+Gods) | Art by [Noah Bradley](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Noah+Bradley%22%5D)
 

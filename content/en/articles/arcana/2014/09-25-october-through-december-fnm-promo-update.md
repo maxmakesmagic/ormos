@@ -71,7 +71,7 @@ Pay tribute to the [Fanatic of Xenagos](https://web.archive.org/web/201409250000
 
 ![](http://media.wizards.com/images/magic/daily/arcana/arc20140725_fnmprm.jpg)
 
-![](http://media.wizards.com/2014/images/cardart/cardart_fanaticofxenagos_prm.jpg)
+![](https://i.ormos.uk/43/ad/43adf024d4ec9ed707c27df090fcf21482c974981475807dd8ae23d7c19b3d6c.jpg)
 
 [Fanatic of Xenagos](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fanatic+of+Xenagos) | Art by [Zoltan Boros](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5BZoltan%5D+%5BBoros%5D)
 
@@ -81,7 +81,7 @@ Seriously, how gross is this [Brain Maggot](https://web.archive.org/web/20140925
 
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_sqh95x8zuu.png)
 
-![](http://media.wizards.com/2014/images/cardart/cardart_brainmaggot_prm.jpg)
+![](https://i.ormos.uk/6e/46/6e462e58a65282334de7ae62bac9281bbfcb3ddb0512df77f96b9f94e1a591f3.jpg)
 
 [Brain Maggot](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Maggot) | Art by [Dave Kendall](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5BDave%5D+%5BKendall%5D)
 
@@ -91,6 +91,6 @@ December might be winter for the northern hemisphere, but [Stoke the Flames](htt
 
 ![](http://media.wizards.com/2014/images/daily/en_o2krxq81x0.png)
 
-![](http://media.wizards.com/2014/images/daily/cardart_stoketheflames_promo.jpg)
+![](https://i.ormos.uk/9f/c9/9fc9cc135425588941e35f054803f07aa2dd8cb0e3705dfb0dec746a75e7532f.jpg)
 
 [Stoke The Flames](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+The+Flames) | Art by [Mathias Kollros](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Mathias+Kollros%22%5D)

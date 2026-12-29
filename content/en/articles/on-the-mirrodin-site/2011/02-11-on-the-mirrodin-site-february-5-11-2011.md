@@ -51,7 +51,7 @@ archive_source:
   sha256: fc4e2b66f7109ea4fba2a5e19eca2d9c2d647b0a48acadd00e345e2db303ed0f
 render_recovery: []
 ---
-![](http://media.wizards.com/images/magic/daily/activity/da645_image.jpg)
+![](https://i.ormos.uk/ee/72/ee72aaef827110f9a28ab93e40de30a1f6bf9f473badc8b90d999bc9b47a0f8e.jpg)
 
 Welcome back to "On the Mirrodin Site," where we show off some of the recent highlights from the [Mirrodin Site](https://web.archive.org/web/20110523045952/http://www.wizards.com/magic/mirrodin/).
 

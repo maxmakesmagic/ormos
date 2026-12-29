@@ -83,7 +83,7 @@ To employ a linear strategy means that you're entirely focused on one goal or th
 
 In my days as a more casual player, I built a deck that employed a linear strategy. I saw the card [Elvish Champion](https://web.archive.org/web/20141229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Champion) and thought, "Hmm, I like this card and I like elves." Nothing came of it until my interest was later piqued by [Imperious Perfect](https://web.archive.org/web/20141229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imperious+Perfect). When [Elvish Archdruid](https://web.archive.org/web/20141229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Archdruid) and [Joraga Warcaller](https://web.archive.org/web/20141229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Joraga+Warcaller) were printed, I knew exactly what I had to do.
 
-![](http://media.wizards.com/2014/images/daily/lo20141229_elves.png)
+![](https://i.ormos.uk/6e/3b/6e3ba769d1c020d0e4f6997d5b6080bcf95481b040b07c37b06790e66959b9d4.png)
 
 I built a deck with a lot of Elves and a lot of creatures that give bonuses to Elves. Genius, right!?
 
@@ -191,9 +191,9 @@ When everything is forced to contribute toward the linear strategy, the quality 
 
 One on one, [Kitchen Finks](https://web.archive.org/web/20141229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) beats [Elvish Champion](https://web.archive.org/web/20141229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Champion). Four on four, [Elvish Champion](https://web.archive.org/web/20141229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Champion)s beat [Kitchen Finks](https://web.archive.org/web/20141229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks). So it becomes the normal deck's goal to keep things as close to a one-on-one fight as possible. It becomes the linear deck's goal to expand things out to make sure its cards are at their most powerful. We call this achieving *critical mass.*
 
-![](http://media.wizards.com/2014/images/daily/lo20141229_kitchenvselvish.png)
+![](https://i.ormos.uk/c3/b4/c3b4bf1f4fa11fb787fe1cabec834b3f1caf7f7ce5072f5e800e23657cfe1f58.png)
 
-![](http://media.wizards.com/2014/images/daily/lo20141229_4kitchenvs4elvish.png)
+![](https://i.ormos.uk/ea/b0/eab08788c37df78bda0d9485532e1029eaacf789b67448047990d778e7d769af.png)
 
 One way to combat linear strategies is to keep them from achieving critical mass. I liked playing against [Kitchen Finks](https://web.archive.org/web/20141229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) with my Elf deck. You know what I didn't like playing against? [Lightning Bolt](https://web.archive.org/web/20141229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt). [Shock](https://web.archive.org/web/20141229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock). [Doom Blade](https://web.archive.org/web/20141229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade).
 
@@ -304,7 +304,7 @@ Valorous Stance takes out [Courser of Kruphix](https://web.archive.org/web/20141
 
 It's all possible because of the versatility of a card that can play two different roles. A removal spell alone would not make the cut, and [Feat of Resistance](https://web.archive.org/web/20141229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feat+of+Resistance) might be preferable to the indestructible effect. However, putting both abilities together makes for a card that will be tremendously valuable in a large number of games.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/ryb8zire78_cardart.jpg)Valorous Stance | Art by [Willian Murai](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Willian+Murai%22%5D)
+![](https://i.ormos.uk/4b/39/4b3932f76302c48350ca25bd03e25551d32745331f47be6e528a390d6d20be71.jpg)Valorous Stance | Art by [Willian Murai](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Willian+Murai%22%5D)
 
 Valorous Stance is an excellent card, and need not be restricted just to WU Heroic. It could be a great addition to any white-based creature deck.
 

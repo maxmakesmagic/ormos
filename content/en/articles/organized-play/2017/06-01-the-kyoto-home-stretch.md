@@ -76,7 +76,7 @@ Each participant in this round of Regional Pro Tour Qualifiers receives an [Emra
 
 The Top 16 finishers at each Regional Pro Tour Qualifier will also receive a playmat.
 
-![](http://media.wizards.com/2017/images/daily/OcyjWtuskC.png)
+![](https://i.ormos.uk/52/ae/52ae96e7c49c4d669709085be9b026fdd95f2f02c66edd4872898036dc20b3d9.png)
 
 We'll have a collection of Top 8 Draft decklists for you next weekend from the RPTQs being run, so check back next week for those!
 

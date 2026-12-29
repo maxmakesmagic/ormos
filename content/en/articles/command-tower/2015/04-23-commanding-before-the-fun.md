@@ -76,7 +76,7 @@ render_recovery:
 ---
 When you think of Commander I bet the first thing that comes to mind are the commanders.
 
-![](http://media.wizards.com/2015/images/daily/cardart_CrownofEmpires.jpg)
+![](https://i.ormos.uk/45/5b/455bc463ad0efbfbca3affb78dd6163e1bd6b7b938299e3c5bb6dba3bb9b645c.jpg)
 
 [Crown of Empires](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crown+of+Empires) | Art by [John Avon](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22John%20Avon%22%5d)
 
@@ -251,7 +251,7 @@ Another way of supporting your commander through building a deck comes in discov
 
 The day [Trostani, Selesnya's Voice](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trostani%2C+Selesnya%27s+Voice) was previewed, I knew I'd never love a commander as much as her. She's been my right-hand woman (women?) for every green-white commander deck and likely always will be. Her deck has gone through many phases, from tokens to Giants and back to tokens again. To bring something new to the table (people get tired of [Craterhoof Behemoth](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Craterhoof+Behemoth)) I decided to build a theme I've never done before, forgoing all my staples as well (except [Garruk's Packleader](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%27s+Packleader). I'd rather burn all my decks to the ground than bench him!)
 
-![](http://media.wizards.com/2015/images/daily/cardart_TrostaniSelesnyasVoice.jpg)
+![](https://i.ormos.uk/b3/c5/b3c5bb77b159d074446e237f0ffc08c6bbcffeda6aed2754519b43b64241b227.jpg)
 
 [Trostani, Selesnya's Voice](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trostani%2C+Selesnya%27s+Voice) | Art by [Chippy](https://web.archive.org/web/20150423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chippy%22%5d)
 

@@ -83,7 +83,7 @@ Paper covers rock.
 
 There are only three options: rock, paper, or scissors.
 
-![](http://media.wizards.com/images/magic/daily/lo/2014/cardart_ensoulartifact.jpg)
+![](https://i.ormos.uk/4a/08/4a08a3c85a98a250baad4e56d7a1de7c3246c79c26cd0be223457a3b7858e435.jpg)
 
 [Ensoul Artifact](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact) | Art by [Jasper Sandner](https://web.archive.org/web/20140714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jasper+Sandner%22%5D)
 

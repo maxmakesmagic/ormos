@@ -91,7 +91,7 @@ Continuing the series begun last week, today we're covering one of the two color
 
 But if you favor the wizardry of black cards and want to build a Standard deck around some of them, read on!
 
-![](http://media.wizards.com/2016/images/daily/HB20161206_Black.png)
+![](https://i.ormos.uk/aa/56/aa56ff1c267a70563d71d51ea6976011da1e1289deef27ea577f29d0aa5054de.png)
 
 To learn everything about black, I'd suggest checking out this great [piece](/en/articles/makingmagic/2015/07-27-in-the-black-revisited) by Mark Rosewater. In essence, black defines the world by how it affects black. To accomplish their goals, black-aligned mages seek power. Unlike all the other colors, the greed of black harbors no restrictions; black does whatever it wants to achieve its own selfish ends. Black believes that the other colors want to change the world into something it isn't. Black's ambitions are not for the world, but for black itself. Death and undeath are powerful magical forces that most other colors avoid because of taboos. Black doesn't care about social acceptability; it cares about results.
 
@@ -161,7 +161,7 @@ Let's talk about some deck concepts for Standard. We'll start by discussing a co
 
 **Zombies**
 
-![](http://media.wizards.com/2016/images/daily/HB20161206_Zombies.png)
+![](https://i.ormos.uk/82/9d/829d3a8971be9576d07ec23017fa9b20f726018abdae251ef837d2193e181500.png)
 
 There's definitely the potential for a powerful Zombies strategy in the current Standard. After filling the graveyard with cards like [Prized Amalgam](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prized+Amalgam), we can gain huge on-board advantages by simply activating the ability on a card like [Haunted Dead](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunted+Dead) or [Scrapheap Scrounger](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger). We could force through aggression with cards like [Key to the City](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Key+to+the+City) or even [Smuggler's Copter](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smuggler%27s+Copter) while simultaneously filling up the graveyard. The strategy seems very strong against midrange opponents that will have trouble finding the right defensive plan for every line of offense this deck can put forth. If the opponent ever dares to try a racing plan of attack, they might find themselves with no board against [Abolisher of Bloodlines](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abolisher+of+Bloodlines).
 
@@ -243,7 +243,7 @@ Here's an innovative take on Zombies that Fnoop used to go undefeated in a Compe
 
 **Delirium**
 
-![](http://media.wizards.com/2016/images/daily/HB20161206_Delerium.png)
+![](https://i.ormos.uk/49/0a/490a78ce97fafe19169dfaba0b93404857359a4c3f77215c3f2e91f6920d279e.png)
 
 Black-Green Delirium has been one of the top decks in Standard since the Pro Tour. The deck combines good removal with the format's best ways to establish control before finding the perfect nail for any coffin with [Traverse the Ulvenwald](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traverse+the+Ulvenwald). Black-Green Delirium players often take a beating in the early turns while they try to establish a graveyard, then they tighten their grip on the game around turn five. One of the most important strategic plans for the current Standard is staying ahead on the board. A lot of the decks in Standard right now are much better at playing from ahead than they are from behind. The nice thing about Black-Green Delirium is that cards like [Ishkanah, Grafwidow](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ishkanah%2C+Grafwidow) and [Kalitas, Traitor of Ghet](https://web.archive.org/web/20161206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalitas%2C+Traitor+of+Ghet) are often powerful enough to take seemingly unwinnable games and make them lopsided in the other direction.
 

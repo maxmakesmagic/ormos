@@ -56,24 +56,24 @@ render_recovery: []
 
 Properly building a Sealed pool is one of the trickiest skills to master. Subject entirely to the whims of whatever their six packs contain, players can have a tough time determining how exactly to balance the oft-times competing considerations of consistency, curve, and late-game clout. With that in mind, we asked some of the top pros in attendance at Grand Prix Atlantic City how much they value 2-drops at the moment. Are Grizzly Bears simply underpowered in this bomb-heavy Sealed format? Or are they a necessary evil to avoid falling too far behind your opponents?
 
-![](http://media.wizards.com/2015/events/gpatc15/gparc15_qq-lsv.jpg)  
+![](https://i.ormos.uk/91/2e/912e531e53b2353f7d9ca89e8f6e65020beca552a7801ca649cff99dc00ba1c8.jpg)\
 *Luis Scott-Vargas said he was happy to play no 2-drops at all in his Sealed decks.*
 
 “They're not incredibly important, and you can be fine with zero” said Hall of Famer Luis Scott-Vargas. “Ideally you'll have a couple cards that cost three mana or less, but they don't have to be creatures—a removal spell works too.”
 
 While 2-drops aren't a necessity, they are slightly more important than they were in the last Sealed format, before *Khans of Tarkir* vanished, he said. People are more likely to play two-color decks, and there are fewer comes-into-play-tapped lands now, so the value of a two-mana creature has gone up slightly, even if it is still not incredibly important, he said.
 
-![](http://media.wizards.com/2015/events/gpatc15/gparc15_qq-wescoe.jpg)  
+![](https://i.ormos.uk/7b/ac/7bac0cdece7cc5cecd4c248ec9df27b36e9bc6ca651b171d4f3537d5ad80b581.jpg)\
 *Two-mana creatures are too easily outclassed by larger creatures to be of great value, according to Craig Wescoe.*
 
 “They're not very important at all,” said No. 17 Craig Wescoe. “There's just so many cheap 4-toughness creatures that blank all of the 2-drops.” Consequently, it's very hard for a 2-drop to be good except for a few particular exceptions, such as [Atarka Beastbreaker](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atarka+Beastbreaker), or the exploit-enabling creatures such as [Palace Familiar](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palace+Familiar) or [Sultai Emissary](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Emissary).
 
-![](http://media.wizards.com/2015/events/gpatc15/gparc15_qq-sullivan.jpg)  
+![](https://i.ormos.uk/ac/7e/ac7ea351c961e2ec2003da2129d672b2a1d96b3e3a83436067619a44e5b842f6.jpg)\
 *Adrian Sullivan said 2-drops were only good when paired with a particular supporting cast.*
 
 “In the vast majority of decks they're not especially important,” said Pro Tour *Dragons of Tarkir* Semifinalist Adrian Sullivan. For instance, in a deck with quality 1-drops, 2-drops go up in value. Or if a pool contains support cards, such as [Coat With Venom](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coat+With+Venom), that are cheap and enable you to win a trade, 2-drops likewise begin to look more attractive, he said.
 
-![](http://media.wizards.com/2015/events/gpatc15/gparc15_qq-calcano.jpg)  
+![](https://i.ormos.uk/60/48/6048c8293318b1bcbc9be3ef1b3e0b5de0f7b0ed092a7fcf1e1ca5be5fce44f0.jpg)\
 *Christian Calcano though a few 2-drops could be necessary to keep up, but cautioned not to go overboard on them.*
 
 “They're important just because you don't want to fall behind, but you definitely don't want to overload on them,” said Christian Calcano, fresh off a Top 8 performance at the last Limited Grand Prix in Cleveland. “The games in this format tend to go later, so it's more important to secure your own high-end.”

@@ -79,7 +79,7 @@ render_recovery: []
 
 The wind screams across the barren dunes. Flecks of bone tear from the ancient, gigantic skeletons and whirl in the storm along with the ever-present sand. The horizon is indistinct, lost in the scouring grit.
 
-![](http://media.wizards.com/2014/images/daily/cardart_scouredbarrens.jpg)
+![](https://i.ormos.uk/c7/69/c769eb578d65d5161375503f1620aacaf18794d658c1cbf37228f6c40c254d92.jpg)
 
 [Scoured Barrens](https://web.archive.org/web/20141211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scoured+Barrens) | Art by [Eytan Zana](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Eytan+Zana%22%5d)
 
@@ -97,7 +97,7 @@ He is here now. Wild, unkempt hair, a ragged beard, eyes that shine with madness
 
 "Stay out of my mind, ghost!" he cries. He grabs his head as though in pain. "What would you have me do?"
 
-![](http://media.wizards.com/2014/images/daily/cardart_sarkhanthedragonspeaker.jpg)
+![](https://i.ormos.uk/ad/5f/ad5f14f410dc967114527ee1e4600e8951131169e0ed26dfc950ef75e535a343.jpg)
 
 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20141211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan%2C+the+Dragonspeaker) | Art by [Daarken](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Daarken%22%5d)
 
@@ -115,7 +115,7 @@ A less disciplined student would lash out in frustration, but Narset had trained
 
 That day was different. In her calm center she caught a flicker, the faintest scent of a word. *Heal*. She felt a psychic urge, like a push between her shoulder blades. Then she was out of the trance and gazing at the dawn's tinge on the mountaintop.
 
-![](http://media.wizards.com/2014/images/daily/cardart_alabasterkirin.jpg)
+![](https://i.ormos.uk/c9/66/c966d69ef088c17b1b7ffe1a2244be940ed78a161609a1e521be70ea53da0538.jpg)
 
 [Alabaster Kirin](https://web.archive.org/web/20141211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alabaster+Kirin) | Art by [Igor Kieryluk](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Igor+Kieryluk%22%5d)
 
@@ -137,7 +137,7 @@ A voice came from above. "Weary traveler, do you seek peace?"
 
 Sarkhan flung his head back and forth, as though shaking off water. Then he looked up, slowly. There stood a slender woman, clothed in saffron robes, poised atop a head-high boulder. A glowing sigil like an eye shone from her brow.
 
-![](http://media.wizards.com/2014/images/daily/cardart_narsetenlightenedmaster.jpg)
+![](https://i.ormos.uk/68/cf/68cf19f4f75761a93295bb4c1065331402027151ab660b33364e4536de3dcd39.jpg)
 
 [Narset, Enlightened Master](https://web.archive.org/web/20141211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narset%2C+Enlightened+Master) | Art by [Magali Villeneuve](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Magali+Villeneuve%22%5d)
 
@@ -169,7 +169,7 @@ Narset listened. Sometimes she asked a question, never interrupting, but waiting
 
 "I have seen something like these symbols before," she murmured. "They are ancient. Only the most hidden lore mentions them. Secrets that only dragonfire can reveal. How came this relic into your hands?"
 
-![](http://media.wizards.com/2014/images/daily/cardart_eyeofugin.jpg)
+![](https://i.ormos.uk/be/1c/be1c43dbd04d4a3a092f95e1c4f45f81f1f07803978a00fbe29558b3f522ed53.jpg)
 
 [Eye of Ugin](https://web.archive.org/web/20141211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin) | Art by [James Paick](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22James+Paick%22%5d)
 
@@ -245,7 +245,7 @@ It was Ugin's voice that disturbed the quiet.
 
 Narset pointed. Between the ragged peaks rose a contorted stone spire, bathed in a weird glow that outshone the cold light overhead. "That twisted rock marks the entrance to the canyon, the gateway to Ugin's grave."
 
-![](http://media.wizards.com/2014/images/daily/cardart_tombofthespiritdragon.jpg)
+![](https://i.ormos.uk/fb/91/fb916f2f05aa9dea49c28bc623a52cf327731ec127aa5637d5db5c8cb6c63e80.jpg)
 
 [Tomb of the Spirit Dragon](https://web.archive.org/web/20141211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tomb+of+the+Spirit+Dragon) | Art by [Sam Burley](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Sam+Burley%22%5d)
 
@@ -263,7 +263,7 @@ Then, with a bestial cry, a thuggish orc leapt from the crag behind them. "I hav
 
 Narset spun, faster than Sarkhan's eye could follow. She raised her staff, and the murderous blow slammed to a stop as though it had struck stone. Zurgo howled and threw a mighty punch that could have felled a loxodon. Narset held up a palm as though to hush a willful child. The orc's fist smashed against it, and he howled again as knuckles shattered.
 
-![](http://media.wizards.com/2014/images/daily/cardart_deflectingpalm.jpg)
+![](https://i.ormos.uk/9e/21/9e218f3da1c136c7b17c6d14787a8c0cc832764c42994bf2a81986ede075d374.jpg)
 
 [Deflecting Palm](https://web.archive.org/web/20141211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deflecting+Palm) | Art by [Eric Deschamps](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Eric+Deschamps%22%5d)
 

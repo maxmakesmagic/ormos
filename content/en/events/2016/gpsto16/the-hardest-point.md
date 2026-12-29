@@ -66,7 +66,7 @@ After all, it's not super-hard like winning a Grand Prix or Top 8ing a Pro Tour.
 
 How hard could it be?
 
-![](http://media.wizards.com/2016/events/gpsto16/Kayure-Patel.jpg)
+![](https://i.ormos.uk/f5/37/f537e70df5c3bb255f6dd3e58de32922671c85ffc3d370224021b58a58aa1265.jpg)
 
 Oh boy…
 

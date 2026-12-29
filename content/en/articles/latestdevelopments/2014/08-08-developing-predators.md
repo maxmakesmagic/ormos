@@ -54,7 +54,7 @@ render_recovery: []
 ---
 It's Predator Week on DailyMTG.com. I wanted to take a bit of time to talk about predators in the metagame; how and why they are important to your *Magic*-playing experience; and how they keep *Magic*, especially Standard, interesting.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_chasmskulker.jpg)
+![](https://i.ormos.uk/a9/52/a95210e77a0e4b67a2896ab404f508ed3a4e9071069446d9a4f5b4070a6af03f.jpg)
 
 [Chasm Skulker](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chasm+Skulker) | Art by [Jack Wang](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Jack%20Wang%22])
 
@@ -78,7 +78,7 @@ Color Pie and Mana Bases
 
 It's easy to understand why color pie matters for design—it gives the different colors different looks and feels, but it is equally important for balancing both Limited and Constructed. Because the different colors do different things, we can use these colors' flaws to generate interesting metagame changes. Blue, for instance, tends to be pretty weak to fast-creature strategies because it neither gets good cheap blockers, nor much in the way of creature removal. Green also doesn't have much in the way of creature removal, but it tends to dominate the creature strategies because its creatures are just much larger. Putting a green-blue deck together can let you get advantages from both colors, but you will also share whatever their weaknesses are.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_fleshtodust.jpg)
+![](https://i.ormos.uk/9b/50/9b507e85667b2a0e5e5f25acbac9e96f48c17a2dba103dd00e2d28993f915e84.jpg)
 
 [Flesh to Dust](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flesh+to+Dust) | Art by [Julie Dillon](https://web.archive.org/web/20140808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Julie%20Dillon%22])
 

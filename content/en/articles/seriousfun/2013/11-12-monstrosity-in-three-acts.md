@@ -108,7 +108,7 @@ I'm not a monstrosity fan.
 
 I am a fan of creating a monstrosity with a creature—adding Auras and Equipment, hexproofing or protectioning your little fellah from problematic colors until your cute little creature is a nasty, slavering monstrosity.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf273_beforeafter.jpg) 
+![](https://i.ormos.uk/15/f0/15f075b3be03ec115b76a1f84b6ec44d692d72ac2faf597eab2851d2d494422f.jpg)
 
 *Before* 
 
@@ -223,7 +223,7 @@ Once the mana count is up, the fun can begin. Gaze of Granite clears away all th
 
 As most of you know by now, I'm a little bit crazy. Combine that with All Hallow's Eve and I decided to try something a little different. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf273_uncleistvan.jpg) 
+![](https://i.ormos.uk/ed/62/ed625a4b2172b2436e56c2a49b897632a23cdcb5bb519174f88f37dba2dccab3.jpg)
 
 Uncle Istvan | Art by [Daniel Gelon](https://web.archive.org/web/20131112000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22daniel%20gelon%22])
 
@@ -231,7 +231,7 @@ For those of you who don't recognize this monstrous fellow, say hello to your Un
 
 Nowadays, Uncle Istvan is outclassed by many other creatures. Perhaps he'll work in a black devotion deck, but he generally prefers to spend most of his time alone as a park ranger. Istvan likes the quiet lifestyle that being a park ranger offers. It isn't like there are a lot of people requiring his services lately. Unless someone were to decide that Uncle Istvan would make a great costume for Halloween. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf273_bruce.jpg) 
+![](https://i.ormos.uk/72/43/724397696b2ebdc4eb6e20047190e26037803e68d996814af27a42623cf42e1a.jpg)
 
   
 
@@ -243,7 +243,7 @@ The particularly sharp-eyed among you likely noticed Garruk on the *Innistrad* p
 
 Unfortunately, we ended up with an unseasonably small group, as just four of us were available to draft.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf273_group.jpg) 
+![](https://i.ormos.uk/52/76/527670dec50a119c6e6841a46b6c5bd28f49e42b70ab74da0badf47fc081851f.jpg)
 
   
 
@@ -251,7 +251,7 @@ Kevin opted for the minimalist approach, coming as Mikaeus, the Lunarch. Josh wa
 
 We started the night with some candlelit **Magic**. Aaron Shi, **Magic** player by night and amazing photographer on the weekends, caught the feeling perfectly. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf273_candlelight.jpg) 
+![](https://i.ormos.uk/6d/c7/6dc79121825240fff2b8e4660692f9cecc3db5f6bde83d4be3cc53debad37db6.jpg)
 
   
 
@@ -261,7 +261,7 @@ We decided to do a four-booster draft to up the power level of our decks a bit. 
 
 My first opponent was Jesse. The cards came just as I hoped they would. One flier after another and eventually I took him down. I was a little concerned that I had played only one Mountain, but with all the white creatures I was drawing, it really didn't matter. The second game was more of the same. I followed up a second win on the table with an axe to the chest.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf273_jesse.jpg) 
+![](https://i.ormos.uk/7a/3f/7a3fdf92070ae55d8ccf5a45289117f6a07f03cb2b6f45b35fb91bdc3244da20.jpg)
 
   
 
@@ -271,7 +271,7 @@ My second match against Josh did not go nearly as well. It became clear that my 
 
 The third round was a blur, as Kevin's deck curved out beautifully in both games while mine did very little. I probably should have tried drafting more blue, but drafting a set twice won't make anyone an expert. After this crushing defeat to Kevin, I opted to exact my revenge against the Red Sox for his earlier misdeeds.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf273_josh.jpg) 
+![](https://i.ormos.uk/75/a0/75a05db8eecb55730bde1394b35fe2a383fca6095750653b09e0183f6fe89f95.jpg)
 
   
 
@@ -291,12 +291,12 @@ While the turnout wasn't as big as I had hoped, we all had a great time playing 
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Details_Static.png)](https://web.archive.org/web/20131028103820/https://www.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm) [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20131109014858/http://www.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros) [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20131112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=[%20Theros%20]) 
+[![](https://i.ormos.uk/02/ee/02ee7e0068e350463f2c7f92594837ea7cf5486b9f7000f6bad050a63be30af1.png)](https://web.archive.org/web/20131028103820/https://www.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm) [![](https://i.ormos.uk/c3/a7/c3a7e15fe1cbf59d1b9ab535960ab62210eb63a5633b739de0530c33739a9917.png)](https://web.archive.org/web/20131109014858/http://www.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros) [![](https://i.ormos.uk/35/00/350061253df6d4997cf732c2f0e8c558efc73e1e6d82ffbe696877dbc55d4198.png)](https://web.archive.org/web/20131112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=[%20Theros%20])
 
   
   
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

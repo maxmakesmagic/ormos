@@ -54,32 +54,32 @@ render_recovery: []
 ---
 # ***What are you playing today and what is your worst matchup?***
 
-![](http://media.wizards.com/2014/events/gpman15/QQ-Lee-Shi-Tian.jpg)  
+![](https://i.ormos.uk/42/5a/425a485538833167bf0a7a971bb620323e0791b2d1c89b6bd9a687ee3aa8a9cf.jpg)\
 **Lee Shi Tian (Jeskai Ascendancy):** My worst matchups are the [Lightning Strike](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) decks, such as Mono-Red and Jeskai Tempo.
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpman15/QQ-Christian-Calcano.jpg)  
+![](https://i.ormos.uk/82/aa/82aa1cf7bed98c5c61d1e4ea01f4d93a7421c2f2e4318b72257cfdfb6a709fba.jpg)\
 **Christian Calcano (Abzan Whip):** Abzan Aggro with four [Anafenza, the Foremost](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost). The card is as brutal against me as it is against my opponents.
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpman15/QQ-Andrew-Cantillana.jpg)  
+![](https://i.ormos.uk/f7/5f/f75f56c6ab7f7b28d3cdcbe4a341364f14df93921a4eff60be19ad562def2a32.jpg)\
 **Andrew Cantillana (White Blue Heroic):** Mardu. They have so much removal, especially [Crackling Doom](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Doom).
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpman15/QQ-Raymond-Tan.jpg)  
+![](https://i.ormos.uk/f7/e7/f7e750a5ade732be06e49ac51ba83eea07083e259a8c86678ea057f17478e4e3.jpg)\
 **Raymond Tan (Mardu Midrange):** I don't think I have a worst matchup but I don't like to face [Hornet Queen](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen).
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpman15/QQ-Kuo-Tzu-Ching.jpg)  
+![](https://i.ormos.uk/15/47/15473bd239ccb6e4780e1a8b11ffe0ef8bbe329339225946c5c51828ba90012f.jpg)\
 **Tzu Ching Kuo (Abzan Aggro):** I think I'm 55-45 or 45-55 against everything, except maybe Green Black Devotion.
 
 * * *
 
-![](http://media.wizards.com/2014/events/gpman15/QQ-Makhihito-Mihara.jpg)  
+![](https://i.ormos.uk/2e/3b/2e3b8b437f2825ea705091026f4fe9370b2a5deec5e2b69e118f283bc2293d64.jpg)\
 **Makihito Mihara (Green Black Devotion):** I don't want to face Mono Red.
 
 *   [Complete coverage of Grand Prix Manila](https://web.archive.org/web/20150104000000/https://magic.wizards.com/node/324921)

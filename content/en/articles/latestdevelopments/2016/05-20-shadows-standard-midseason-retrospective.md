@@ -79,7 +79,7 @@ An aside on combo: we did know about the [Brood Monitor](https://web.archive.org
 
 Note that diversity and balance are different, and they can exist independently. Rock-paper-scissors is a balanced metagame, but not diverse. Rock-paper-scissors-lizard-Spock is better, I guess, but our aims are a little higher when thinking about Standard. Ideally, there should be a top-tier deck in each of our five buckets (aggro, midrange, ramp/combo, control, and disruptive aggro).
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Ormendahl-Profane-Prince.jpg)
+![](https://i.ormos.uk/5d/16/5d16411dfde2fb1808827709aac2410df95c8a276b86eca7f1501131282486f8.jpg)
 
 [Ormendahl, Profane Prince](https://web.archive.org/web/20160520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ormendahl%2C+Profane+Prince) | Art by [Min Yum](https://web.archive.org/web/20160520000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Min+Yum%22%5d)
 

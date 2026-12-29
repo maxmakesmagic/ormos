@@ -69,7 +69,7 @@ Jean-Emmanuel Depraz of France was playing in his third Pro Tour, and he was als
 
 [Death's Shadow](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow) variants have been a dominant archetype in Modern in recent years, and Depraz's build included Green for [Traverse the Ulvenwald](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traverse+the+Ulvenwald) and [Tarmogoyf](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf). It also allowed him to play [Abrupt Decay](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay) and [Maelstrom Pulse](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Pulse). Since Salvatto's deck was predominantly artifact-based, [Traverse the Ulvenwald](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traverse+the+Ulvenwald) could also seek out [Hostage Taker](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostage+Taker) for additional artifact removal. These spells will play a crucial role should his offense get shut down by a backbreaking [Ensnaring Bridge](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge).
 
-![](http://media.wizards.com/2018/events/ptrix/qf_depraz_salvatto.jpg)  
+![](https://i.ormos.uk/72/7a/727afc8a5718109e887ba10879b1360bb6c0f5f36d779cfc14329ed70d7925fd.jpg)\
 *Jean-Emmanuel Depraz has made a good season even better with his first Top 8 at only his third Pro Tour. He is facing off against Hareruya Latin's Luis Salvatto, Argentinian Gold pro in his second Pro Tour Sunday appearance.*
 
 # The Games
@@ -80,7 +80,7 @@ On his second turn, Depraz summoned a 4/5 [Tarmogoyf](https://web.archive.org/we
 
 Suddenly, Salvatto was facing a two-turn clock, and he would need to find a solution fast. Taking 8 more damage (going to 8 life), he untapped and drew what could have been his final card of this game. Luckily, it was [Ancient Stirrings](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Stirrings), which netted Salvatto the [Ensnaring Bridge](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge) he sorely needed.
 
-![](http://media.wizards.com/2018/events/ptrix/qf_depraz.jpg)  
+![](https://i.ormos.uk/1d/09/1d099d436a7f10d5cbcc51c50ee434f52b0a621a823683b7d1c6d50ec918c0bf.jpg)\
 *Depraz brought a Traverse Shadow deck to this Pro Tour with some sweet targets for [Traverse the Ulvenwald](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traverse+the+Ulvenwald), including relative Modern newcomer [Hostage Taker](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostage+Taker).*
 
 Things began to look up after that.
@@ -105,7 +105,7 @@ And then, he drew his fourth [Thoughtseize](https://web.archive.org/web/20180204
 
 Not to say that they were totally useless, though. Along with some aggressive fetching, the [Thoughtseize](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)s helped Depraz lessen his life total down to 4. That made for a 9/9 [Death's Shadow](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow), and a timely [Temur Battle Rage](https://web.archive.org/web/20180204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Battle+Rage) killed Salvatto out of nowhere.
 
-![](http://media.wizards.com/2018/events/ptrix/qf_salvatto.jpg)  
+![](https://i.ormos.uk/20/a5/20a5f5f6fccb402ab4dbbe9b110ecb6eb824f8cd93be036b294ff315b3667b81.jpg)\
 *Salvatto seeks to assemble his impenetrable wall while managing exactly what his opponent can draw each turn.*
 
 "When I saw the Leyline, I was pretty worried, but I'm glad it worked out fine," Depraz smiled. Despite that "pseudo-quintuple-mulligan", Depraz managed to secure the win.

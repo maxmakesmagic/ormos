@@ -187,7 +187,7 @@ By the way, there are a few new cards that slot right into this deck. I have to 
 
 Of course, maybe you want to take advantage of some of Abzan's +1/+1 counter themes. In which case, let's take a look at something else.
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/cardart_brdk86987g.jpg)
+![](https://i.ormos.uk/33/12/3312e1b802fb11e179ac82ab45cec3934677e0bce096874bae082377fbfc974e.jpg)
 
 Abzan Ascendancy | Art by [Mark Winters](https://web.archive.org/web/20140902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+[%22Mark%20Winters%22])
 

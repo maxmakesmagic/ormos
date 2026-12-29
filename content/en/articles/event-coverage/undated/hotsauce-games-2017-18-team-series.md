@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/HotsauceGames_Team.jpg)
+![](https://i.ormos.uk/93/08/930890d06d168766a89269c8e9722421eb4ab2b06344737c53ca18691adb2bd1.jpg)
 
 Hotsauce Games is back for another season, with many familiar faces from the team alongside two-time Grand Prix Champion Adam Jansen.
 

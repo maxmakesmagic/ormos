@@ -67,7 +67,7 @@ Louis Deltour was too busy jamming out to music on his headphones while he shuff
 
 The first game went how games in this matchup often do. Both players quickly established a board presence that made attacking on the ground very difficult.
 
-![](http://media.wizards.com/2016/events/gpny16/Deltour1.jpg)
+![](https://i.ormos.uk/37/a7/37a72b2978fbe382ce8fc15845ece6cc52f50b06cd9a891abe79e7facd702ffc.jpg)
 
 Majors left four mana untapped, representing [Collected Company](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company), and, after some thought, Deltour sent his team in anyway. Majors didn't seem to have [Collected Company](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company), but he did have [Tragic Arrogance](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tragic+Arrogance) to clean up the board after Deltour unloaded a bit of his hand.
 
@@ -81,7 +81,7 @@ Majors got off to a nice start with [Sylvan Advocate](https://web.archive.org/we
 
 When Deltour tried to double block the [Sylvan Advocate](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate), it wildly backfired. Majors had [Dromoka's Command](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) for a huge play that grew his [Hangarback Walker](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) while also taking out Deltour's [Catacomb Sifter](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catacomb+Sifter).
 
-![](http://media.wizards.com/2016/events/gpny16/Majors1.jpg)
+![](https://i.ormos.uk/e5/a9/e5a96e39a3dbd50c85f25bee1d7b65a3e21946bdad4190fc76b2df38743ec042.jpg)
 
 [Collected Company](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) is a powerful card, though, and Deltour was able to get right back into the game with a single copy. It wasn't too long before Deltour had assembled the [Eldrazi Displacer](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Displacer) [Reflector Mage](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage) combination and Majors was suddenly having a very difficult time keeping any threat on the board.
 

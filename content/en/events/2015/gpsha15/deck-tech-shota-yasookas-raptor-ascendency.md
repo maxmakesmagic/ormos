@@ -63,7 +63,7 @@ Word on the street is that No. 17 Shota Yasooka's playing something interesting.
 
 What did surprise me though, was that he wasn't playing a Blue Black control variant. I mean, Blue Black is like his comfort zone. Why would Yasooka deviate away from those colors, especially when the color pair most recently catapulted him to a 2nd place finish at Pro Tour *Dragons of Tarkir*?
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_DeckTechShotaYasooka.jpg)  
+![](https://i.ormos.uk/98/4d/984d2682bf8bb5d7b1b615c98cd588d71b074aba8a4ff6a048c63f6c3db9796b.jpg)\
 *Pro Tour Charleston Champion & Pro Tour *Dragons of Tarkir* finalist, Shota Yasooka*
 
   

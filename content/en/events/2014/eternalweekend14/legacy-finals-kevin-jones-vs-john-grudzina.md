@@ -88,7 +88,7 @@ Jones perked up and broke the silence, "That was a good game, right?"
 
 Grudzina nodded, "Yeah, it was closer than it looked."
 
-![](http://media.wizards.com/2014/events/eternalweekend14/jonesfinal.JPG)
+![](https://i.ormos.uk/23/a8/23a8ed10e4994f1374c1069e3aad671556ccb31c2b1b0f4b9003a0e908890f2e.jpg)
 
 *Kevin Jones*
 
@@ -108,7 +108,7 @@ Another [Treasure Cruise](https://web.archive.org/web/20141026000000/http://gath
 
 Congratulations to Kevin Jones, your 2014 Legacy Championship Winner!
 
-![](http://media.wizards.com/2014/events/eternalweekend14/JonesTrophy.JPG)
+![](https://i.ormos.uk/57/26/5726a96bae87ae61475e9c52c5cf973655e43336d41135ba8e72a8f37af8c2b5.jpg)
 
  
 

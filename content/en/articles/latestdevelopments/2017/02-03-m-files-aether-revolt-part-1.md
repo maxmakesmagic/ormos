@@ -61,7 +61,7 @@ archive_source:
   sha256: 9383773735c09899b7c9b445931d95e4b4b976aa54b4440b8c295e31a9f1a1f3
 render_recovery: []
 ---
-![](http://media.wizards.com/2016/images/daily/Mfiles2016.jpg)
+![](https://i.ormos.uk/f3/01/f3018baa62f83fc23b4e59a6effc51f0b187d6cbb4a479da437621d08afa8e79.jpg)
 
 It's time once again to return to the M-Files! Frequent readers of this column will know that Drake (formerly called "Multiverse") is our internal database, used to track *Magic* cards already printed, early in design, and everything in between. One of the duties of being a designer or developer is making occasional passes on the cards in Drake and leaving comments. Looking back on the file a year later provides insights on the design and development processes, as well as a few laughs. You'll find both here.
 
@@ -71,7 +71,7 @@ If you'd like to have a face to put with each name, click below to review our ca
 
 ![](https://i.ormos.uk/83/86/8386d3a0352f0f9c64abd141f66759ae4107f3d1b9d039051babb58d6b05c5b3.jpg)**MAGO**—Mark Gottlieb, lead designer for *Aether Revolt*
 
-![](http://media.wizards.com/2017/images/daily/authorpic_benhayes.jpg)**BH**—Ben Hayes, lead developer for *Aether Revolt*
+![](https://i.ormos.uk/f9/17/f9175b9fde0455c82dd97a8f2b968a1fde3248c9f84da6717727682fccd992e0.jpg)**BH**—Ben Hayes, lead developer for *Aether Revolt*
 
 ![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg)**KEN**—Ken Nagle, designer
 
@@ -83,23 +83,23 @@ If you'd like to have a face to put with each name, click below to review our ca
 
 ![](https://i.ormos.uk/92/ce/92ceeab73eb3a7f33920535b070768559eb14c5b512cccee052bbb624575be15.jpg)**MJG**—Mark Globus, product architect
 
-![](http://media.wizards.com/2016/images/daily/Jules_Robbins.jpg)**JDR**—Jules Robins, designer
+![](https://i.ormos.uk/35/43/35438afe971b374c1becc398c36ffbc0f53d897202a99416ae4bdb18ebb4f244.jpg)**JDR**—Jules Robins, designer
 
 ![](https://i.ormos.uk/62/d7/62d7e2c9ff49bab730e0151784d179a3178e53289b8a9fd4e5f808c086ac4351.jpg)**EVL**—Erik Lauer, head developer
 
-![](http://media.wizards.com/2015/images/daily/authorpic_ethanfleisher.jpg)**EEF**—Ethan Fleischer, designer
+![](https://i.ormos.uk/39/49/3949c350f34b7a828d48a053045a7bc1cd1619c5e23b3276653cb8b0dea83f04.jpg)**EEF**—Ethan Fleischer, designer
 
 ![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg)**AP**—Adam Prosak, developer
 
-![](http://media.wizards.com/2016/images/daily/mfiles_melissa-detora.jpg)**MDT**—Melissa DeTora, playtester
+![](https://i.ormos.uk/19/49/1949645a01d310c86c6b0ac3edcf907cff356780740f155304fc31430b5cc543.jpg)**MDT**—Melissa DeTora, playtester
 
-![](http://media.wizards.com/2017/images/daily/authorpic_scottvanessen.jpg)**SVE**—Scott Van Essen, *Duel Masters* designer
+![](https://i.ormos.uk/d0/4d/d04dee0fbafc47ebf614a00416678b5f2d8a7fd9a59ba427a2001236f0babf0d.jpg)**SVE**—Scott Van Essen, *Duel Masters* designer
 
 ![](https://i.ormos.uk/82/2b/822b917034ff4543ec86ea9e0a479c80f7232f507471856a098422ca9b0c809b.jpg)**ID**—Ian Duke, developer
 
 ![](https://i.ormos.uk/2c/11/2c11e3c83c00b431c9ce63bd3fec77756dcb56c64267c66df8a0bdfce240983d.jpg)**TABAK**—Matt Tabak, editor
 
-![](http://media.wizards.com/2015/images/daily/Bryan_Hawley.jpg)**BRH**—Bryan Hawley, developer
+![](https://i.ormos.uk/8b/f8/8bf8b99d2d2a4ae192213f9c95a86e8da8d4ac6707a5b2e0affb9ff0d7f517a5.jpg)**BRH**—Bryan Hawley, developer
 
   
  With that out of the way, let's get to the cards!

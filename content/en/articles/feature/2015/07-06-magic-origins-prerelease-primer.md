@@ -240,13 +240,13 @@ The first is your Prerelease promo card. You can play with this in your deck—a
 
 You'll also end up with one of these nice Spindown life counters:
 
-![](http://media.wizards.com/2015/images/daily/ORI_PrimerDice.png)
+![](https://i.ormos.uk/fc/11/fc113e99a786c5f5cc2ff89eedf5f3826dd563a0f848816036cf2b3e91a06083.png)
 
 And last, but certainly not least, is one of my favorite pieces of the *Origins* Prerelease packs—the story booklets:
 
-![](http://media.wizards.com/2015/images/daily/EN-StoryBooklet1.jpg) ![](http://media.wizards.com/2015/images/daily/EN-StoryBooklet2.jpg)
+![](https://i.ormos.uk/80/7b/807b5d3d51f28a73c97e68f6329b9777b3c50937119b628a4a0a7320afeff008.jpg) ![](https://i.ormos.uk/45/44/45449e08cb6c67b6ef438dc2d9e282b6febe4e3ae909831786f0913cc9f6305a.jpg)
 
-![](http://media.wizards.com/2015/images/daily/EN-StoryBooklet3.jpg) ![](http://media.wizards.com/2015/images/daily/EN-StoryBooklet4.jpg)
+![](https://i.ormos.uk/bc/d0/bcd0d5757ba5a1b758d1068a2580ef62b9d97591e479b2314210d09c3aca33aa.jpg) ![](https://i.ormos.uk/b0/63/b0637933ada6b8f282e2018e2ebbc613a303df56cf96b557bf1b652d98b91186.jpg)
 
 Nissa’s story is out this Wednesday, so we’re holding back the story booklet for now.
 

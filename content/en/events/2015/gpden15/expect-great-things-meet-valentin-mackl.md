@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Valentin Mackl Top 8ed his first Grand Prix last Summer before going on a tear over the remaining course of the year that included three Grand Prix Top 8s and eleven Grand Prix Top 16s. Austrian, Mackl often finds himself a stranger in a strange land when he travels to North America for Grand Prix tournaments. Despite huge amounts of success this last year, most *Magic* players still don't recognize Mackl. I had the opportunity to sit down with the 2014 Austrian World *Magic* Cup Captain to talk about his experience with *Magic*. 
 
-![](http://media.wizards.com/2014/events/gpden15/mackl.jpg)
+![](https://i.ormos.uk/5a/be/5abecfd07daec3a59a1c07d66a194ab472689adb68023aa4a5d13a3019508426.jpg)
 
 *Valentin Mackl* 
 

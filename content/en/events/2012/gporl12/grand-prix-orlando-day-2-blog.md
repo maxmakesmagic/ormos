@@ -447,7 +447,7 @@ Quick Hits: Which *Dark Ascension* one-drop will have a greater impact on the fo
 
   
 
-![](http://media.wizards.com/images/magic/tcg/products/dka/n7kk8ewkoq_en.jpg) 
+![](https://i.ormos.uk/18/8a/188ad9a2a95f2951dd465360dda95b5cbb56c42e9b4df646cb61c45ffc955c11.jpg)
 
   
  

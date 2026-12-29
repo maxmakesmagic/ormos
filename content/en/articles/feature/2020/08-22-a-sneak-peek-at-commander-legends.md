@@ -131,7 +131,7 @@ In *Commander Legends*, you'll be drafting three 20-card booster packs. Yes, 20 
 
 They look like this, by the way:
 
-![CMR Booster](https://media.wizards.com/2020/images/daily/CyudXETDmw.png)
+![CMR Booster](https://i.ormos.uk/7c/33/7c3322620372ddfba02a843c402b9567bc24a622136f7e9d238f80fdd70194cd.png)
 
 So, you'll crack open your first pack, like a normal draft. But there's one big wrinkle to drafting here: for *every* pick of *Commander Legends*, you'll be taking two cards at a time! Like the Two-Headed Giant Draft in *Battlebond*, or the first pick of *Double Masters*, you will snag two cards at once for every pick.
 
@@ -233,7 +233,7 @@ It just wouldn't be Commander without some sweet-looking cards.
 
 *Commander Legends* has a few different styles you can find, and I want to go over two of them: one of them can only be found in *Commander Legends* Collector Boosters, and the other is *far* more common in *Commander Legends* Collector Boosters.
 
-![Commander Legends Collector Booster](https://media.wizards.com/2020/images/daily/oHt6dKkHVL.png)
+![Commander Legends Collector Booster](https://i.ormos.uk/ce/c3/cec372a7816d6def408dd35944567ac612f8a1abbc67c4209e0a13de6d0ef19d.png)
 
 The first are extended-art cards. These appear only in *Commander Legends* Collector boosters and are similar to what you find in other Collector Boosters.
 

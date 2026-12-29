@@ -62,7 +62,7 @@ render_recovery: []
 ---
 The Champion Challenge is a fixture at Pro Tours, and Worlds is no exception. Anyone is free to sign up and battle against Magic luminaries for fun and bragging rights. Here at Memphis players can duke it out with Magic creator Richard Garfield, R&D members Aaron Forsythe, Matt Place, and Mark Rosewater, and Hall of Famer Rob Dougherty. Some players come with the latest Standard tech, but the memorable losses are always to exciting homebrews.
 
-![](http://media.wizards.com/2015/events/wc08/place_rosewater.jpg)
+![](https://i.ormos.uk/64/23/642369701189cc554a1cab229e288773ce54667e73349146ceb3b5350a58b083.jpg)
 
 One player managed to sweep the entire gauntlet with an honest-to-goodness, no-changeling-cheats Goat Deck. His deck went crazy with [Springjack Shepherd](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springjack+Shepherd) and [Flicker](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flicker) effects, then a played Liege or two to attack for ludicrous damage.
 
@@ -80,8 +80,8 @@ Players showed up with all kinds of decks, and not just for themselves. One play
 
 As cool as that was, the Rosewater match that drew the most spectators was against Justin Hovdenes of South Dakota, a Level 2 Judge working side events here at Worlds. Justin had brought with him his real life Momir Vig Basic playset, consisting of a binder full of lookup tables, plastic-coated cards and sharpies to make tokens, and dice for random generators.
 
-![](http://media.wizards.com/2015/events/wc08/momir1.jpg)  
-![](http://media.wizards.com/2015/events/wc08/momir2.jpg)
+![](https://i.ormos.uk/b8/f9/b8f9700d2249f0646451d0974daca9002436ccf212175a6ef24ba9b8ec97575d.jpg)\
+![](https://i.ormos.uk/43/93/4393d598ddf5720491af495273c89cf0b2f7fd809ef83dd62a29f9933f326c25.jpg)
 
 Rosewater was in trouble as early as turn four, when Hovdenes rolled up a Lumbering Satyr. Naturally, Rosewater was the only player with a Forest. Hovdenes’s little creatures bashed him about the face and neck while the bigger ones held the fort, making racing impossible. Facing lethal damage, Rosewater needed a big score on his seven-cost creature. He rolled and consulted the list: Phage the Untouchable.
 

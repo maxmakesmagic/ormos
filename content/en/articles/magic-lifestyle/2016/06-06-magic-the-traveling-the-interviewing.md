@@ -92,7 +92,7 @@ I'll be honest—it was an accident; there was no grand scheme. I didn't want to
 
  
 
-![](http://media.wizards.com/2016/images/daily/ML20160606_1.png)
+![](https://i.ormos.uk/5d/1b/5d1b0f323a0a3abbc3445bde411f190a3f9755a56942da919f0826825f584039.png)
 
  
 
@@ -104,7 +104,7 @@ Bonneville [Salt Flats](https://web.archive.org/web/20160606000000/https://gathe
 
  
 
-![](http://media.wizards.com/2016/images/daily/ML20160606_2.png)
+![](https://i.ormos.uk/d4/96/d496b1c1896596a8b48b524f8a8285951ac062970c0f6c8073c115dcdafeeb86.png)
 
  
 
@@ -116,7 +116,7 @@ Zion National Park. Found a perch on a cliff side overlooking the entire valley.
 
  
 
-![](http://media.wizards.com/2016/images/daily/ML20160606_3.png)
+![](https://i.ormos.uk/0a/8e/0a8e5408a557f5316720ef8662444e1c48108451a56d878faa7b11bc537c3acd.png)
 
  
 
@@ -128,7 +128,7 @@ My good friend Emma learning to play. I've never been the type to just sit on th
 
  
 
-![](http://media.wizards.com/2016/images/daily/ML20160606_4.png)
+![](https://i.ormos.uk/01/41/01416c72f66a5ac5c6e44e487ca1c6c764efefcd056ff0e973798fd9f25cf779.png)
 
  
 
@@ -140,7 +140,7 @@ Me and my sister on a surfboard about 300 yards out from Waikiki Beach in Hawaii
 
  
 
-![](http://media.wizards.com/2016/images/daily/ML20160606_5.png)
+![](https://i.ormos.uk/7d/37/7d37278f1c0919fca9ded4a2917be1d670e6820741d682fe584631af435b9b94.png)
 
  
 
@@ -152,7 +152,7 @@ This is my effort at "leisure diving." Google it—there are some incredible sho
 
  
 
-![](http://media.wizards.com/2016/images/daily/ML20160606_6.png)
+![](https://i.ormos.uk/06/09/0609fd2d3873aa2633cf448e0a92c937879a8ea2e04b13c4a31f53a462eea776.png)
 
  
 
@@ -164,7 +164,7 @@ Hawaii again. *Magic* is a game that is so based in nature—something about pla
 
  
 
-![](http://media.wizards.com/2016/images/daily/ML20160606_7.png)
+![](https://i.ormos.uk/5f/7c/5f7cf29931f29302d8de3634195d1d98cca3b068808a1f63a143bfb3ff16854d.png)
 
  
 
@@ -176,7 +176,7 @@ My good friends Will and Lauren got married at the Brooklyn Botanic Garden last 
 
  
 
-![](http://media.wizards.com/2016/images/daily/ML20160606_8.png)
+![](https://i.ormos.uk/d4/10/d410bec2c91af32760921be1eae796ad7f4f8431ba493c1b84d719b76b21591d.png)
 
  
 
@@ -188,7 +188,7 @@ A fishmonger in Belize. I became friendly with some locals and they took me out 
 
  
 
-![](http://media.wizards.com/2016/images/daily/ML20160606_9.png)
+![](https://i.ormos.uk/5e/eb/5eeb6ad755fc9fbef53a96bcde097beb50e9db73ade338d396e1339d4c00e70f.png)
 
  
 
@@ -200,7 +200,7 @@ My sister and I playing on a wide river somewhere in the Pacific Northwest. We w
 
  
 
-![](http://media.wizards.com/2016/images/daily/ML20160606_10.png)
+![](https://i.ormos.uk/72/53/725375c7a2f34dc4ee62a44d94ffe63db7bc4bf9f4b9b115e4fde3f95882d94d.png)
 
  
 

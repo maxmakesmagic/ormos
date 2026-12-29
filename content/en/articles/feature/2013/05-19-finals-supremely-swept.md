@@ -72,7 +72,7 @@ When is a board sweeper not a board sweeper? When it's playing against Selesnya 
 
 Despite starting Game 1 of the Finals with a mulligan to five, Craig Wescoe managed to wade his way through multiple [Supreme Verdict](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict)s on his way to a 3-0 victory over Dustin Ochoa's Esper Control deck.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/finals_ochoa_vs_wescoe.jpg)  
+![](https://i.ormos.uk/d7/1f/d71ff19e23567a4fa39633c08d56459c55b389f5d35aab9057fe558fe889ae90.jpg)\
 *Despite a mulligan to five cards in the first game, Craig Wescoe's Selesnya Aggro deck powered through Dusty Ochoa's Esper Control deck 3-0.* 
 
  
@@ -85,7 +85,7 @@ With these words, Wescoe put Ochoa one turn away from death. He had blazed out o
 
 The next [Supreme Verdict](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) was even less effective. Ochoa had managed to use Jace to draw more creatures out of Wescoe's deck, forcing him to get a [Voice of Resurgence](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence), [Call of the Conclave](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Conclave) token, [Dryad Militant](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dryad+Militant), and an [Advent of the Wurm](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Advent+of+the+Wurm) token. The [Supreme Verdict](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) looked like it would be absolutely devastating. Instead, Wescoe simply put his [Elemental](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elemental) into play and flashed in an [Advent of the Wurm](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Advent+of+the+Wurm) token. After a [Supreme Verdict](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) cleared away his creatures, Wescoe untapped with 7 points of damage ready to attack. Without a second Verdict, Ochoa simply conceded a turn later.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/finals_ochoa.jpg)  
+![](https://i.ormos.uk/51/a7/51a76887b65d32daabdb75c48381bbd53526a11f9379f72deafbb358a806a60f.jpg)\
 *Ochoa's [Supreme Verdict](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict)s, despite seemingly being a good card in the matchup, were rendered virtually ineffective.* 
 
  
@@ -96,7 +96,7 @@ Once again, Wescoe shot out of the gates, adding [Experiment One](https://web.ar
 
 At this point, Wescoe simply attacked and passed the turn with four mana up, including a [Temple Garden](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+Garden) he had just taken 2 to put into play untapped. It looked like a Wurm was on the horizon. Ochoa decided to clear the board with a [Supreme Verdict](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict), but [Rootborn Defenses](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rootborn+Defenses) shielded Wescoe's creatures from death, putting another 3/3 into play as well. This also evolved his [Experiment One](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Experiment+One) a second time. After untapping, Wescoe attacked Ochoa down to 9 before adding a [Voice of Resurgence](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence) to his team.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/finals_wescoe.jpg)  
+![](https://i.ormos.uk/a0/77/a0778063b3d799307975109b138cc244a41b5020c4c3fc6ea5807659f243a8fd.jpg)\
 *Wescoe's Selesnya cards rendered board sweepers laughably worthless, as his opponent struggled to deal with the Conclave's offenses.* 
 
  

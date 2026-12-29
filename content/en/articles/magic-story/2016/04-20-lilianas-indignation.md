@@ -104,7 +104,7 @@ Her breath no longer steamed, even on cold nights like this one.
 
 But demons are harsh masters, and soon she found herself working to subvert her pacts, to kill her demons—to have immortality and freedom both. And so...the Chain Veil.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Swamp-289.jpg)
+![](https://i.ormos.uk/76/3c/763c3c8d055254a90e54a4b873a092c447979cfc5f78babed267bda57b0d49de.jpg)
 
 [Swamp](https://web.archive.org/web/20160420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=410058) | Art by [Jonas De Ro](https://web.archive.org/web/20160420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bJonas%5d+%5bDe%5d+%5bRo%5d)
 
@@ -134,7 +134,7 @@ She turned. There he was beside her, with his white hair, golden eyes, and elega
 
 He could rot in in the nearest available hell, as far as she was concerned.
 
-![](http://media.wizards.com/2016/images/daily/storyart_ORI_Raven-Man.jpg)
+![](https://i.ormos.uk/44/c4/44c41720e9019c893a874bc8bc223e095942c0e0a19fcf7ea71f1e7b1586cdef.jpg)
 
 Art by [Chris Rahn](https://web.archive.org/web/20160420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 
@@ -242,7 +242,7 @@ She let loose a bolt of magic at Jace, the real Jace, that left him doubled over
 
 She raked another blast of necromantic energy over him. He cried out, fell to the floor—and lifted his head, eyes glowing, face contorted.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Lilianas-Indignation.jpg)
+![](https://i.ormos.uk/86/57/86579d76471bcebc44e5483291966195d106ec7a891fbf5088577e8ec990cbae.jpg)
 
 [Liliana's Indignation](https://web.archive.org/web/20160420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%27s+Indignation) | Art by [Daarken](https://web.archive.org/web/20160420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bDaarken%5d)
 
@@ -318,7 +318,7 @@ Zombies grabbed his arms and legs. He didn't struggle.
 
 Lightning flashed, and Liliana saw the book on his belt. It was a large, ornate thing with an unusual binding. She wouldn't mind perusing it herself—unless it was the reason Jace was so out of sorts.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_f8L5R18SI7.jpg)
+![](https://i.ormos.uk/cc/43/cc432987b63aa7658b02ca33aac8f3a2c9ec20a9d997bd23a4cafddf3b57323f.jpg)
 
 [Tamiyo's Journal](https://web.archive.org/web/20160420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tamiyo%27s+Journal) | Art by [Chase Stone](https://web.archive.org/web/20160420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase+Stone%22%5d)
 
@@ -366,7 +366,7 @@ Jace was a very powerful telepath. If he went mad, he'd take her with him. Among
 
 "Tell me you won't experiment with the Veil."
 
-![](http://media.wizards.com/2016/images/daily/cardart_M15_The-Chain-Veil.jpg)
+![](https://i.ormos.uk/2b/b7/2bb797c7167d57f1e15bdc7a1a892dec2bc14e91958110788bdda1a9b3b899ba.jpg)
 
 [The Chain Veil](https://web.archive.org/web/20160420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Chain+Veil) | Art by [Volkan Baga](https://web.archive.org/web/20160420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Volkan+Baga%22%5d)
 
@@ -488,7 +488,7 @@ She watched him go, then peered out the rain-streaked window as his hooded shape
 
 "Mistress," said a rasping voice from the stairwell. Gared, his name was. With his hunched back and different-sized eyes, he did a fair impression of a homunculus.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Behind-the-Scenes.jpg)
+![](https://i.ormos.uk/a6/99/a6999997323c451ab305c91af9e394f51967ead60da3bb01493bf8e5c605a52e.jpg)
 
 [Behind the Scenes](https://web.archive.org/web/20160420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Behind+the+Scenes) | Art by [David Gaillet](https://web.archive.org/web/20160420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bDavid%5d+%5bGaillet%5d)
 
@@ -522,7 +522,7 @@ Liliana followed the lurching figure to the stairwell of the high tower. She pul
 
 On a branch, in silhouette, a raven croaked its reproach. Then lightning flashed, thunder boomed, and the raven was gone. Liliana walked upward, into darkness.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Crow-of-Dark-Tiding.jpg)
+![](https://i.ormos.uk/61/66/61669448e909a1084be63c34d2b2d00af16722af68ebe14b0fe62821a850b82a.jpg)
 
 [Crow of Dark Tidings](https://web.archive.org/web/20160420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crow+of+Dark+Tidings) | Art by [Tianhua X](https://web.archive.org/web/20160420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bTianhua%5d+%5bX%5d)
 

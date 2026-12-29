@@ -91,7 +91,7 @@ render_recovery:
 ---
 That's the question we're facing, folks. With Phyrexia blowing the doors of war off their rusty hinges, Mirrans everywhere (everywhere on Mirrodin, that is. Duh) have been forced to come together to fend off the alien foe and preserve their world. I guess if we were to make a nerdy parallel, this storyline seems to be the Secret Invasion of **Magic**. I'm sure that's already been pointed out somewhere, though. How about War of the Worlds? Its concept isn't so different: Out of nowhere, a calculated strike by alien forces leaves the human race confused and scattered. On second thought, that doesn't work so well, given that the Mirrans seem far from scattered. And I'm pretty sure the Phyrexians can, um, breathe okay.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl128_iWantYou.jpg)  
+![](https://i.ormos.uk/b2/e3/b2e34f4c1c70492aa0208d9c9598f85ec9217becde5542710b312f1dd2ab3a2d.jpg)
 
 Seriously, though, war is all about propaganda, and it seems the general **Magic** playing community has been tantalized by the forthcoming final expansion to this set in April. Will the Mirrans overcome the oily Phyrexians or will **Magic**'s most famous baddies find a new plane to begin Operation Dominate the multiverse 2.0? I'm sure the time will come for me to pick a side (can't stay neutral forever), but for now and as far as deck-building goes, I'm eager to pick the niftiest cards from both sides and do insane things with them.
 
@@ -101,7 +101,7 @@ Thrun the Shunned
 
 Speaking of [Thrun, the Last Troll](https://web.archive.org/web/20110203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrun%2C+the+Last+Troll), what a sweet guy this is, huh? I've gone on record as a huge fan of the slight homages that Wizards have made with this new set, harkening back to the first Mirrodin set (which was a huge set for me as a budding player.) Thrun is definitely his own character in the storyline, but mechanically he seems obviously inspired by [Troll Ascetic](https://web.archive.org/web/20110203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Troll+Ascetic), a historically important "don't touch me" creature. Another card from *Scars of Mirrodin* that is also thusly inspired is [Asceticism](https://web.archive.org/web/20110203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Asceticism). 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl128_thrun.jpg)  
+![](https://i.ormos.uk/0e/ef/0eefe92fc9ff6ce470469d5a799d8afc2b8c7385203057e3977e62a41a593778.jpg)
 
 Thrun can't be countered. Sweet, eat it, blue mages. He also can't be the target of spells or abilities you don't control, a little trait we in the biz lovingly (and fittingly) refer to as troll shroud. Finally, Thrun can regenerate, completing a trifecta of abilities henceforth unseen on one **Magic** card. Good luck destroying this guy. 
 
@@ -191,7 +191,7 @@ Glissa, We Missed Ya
 
 Or at least I did. Now it seems she's all evil and stuff. For those unaware, the former heroine of the plane of Mirrodin is now apparently tainted by the oil of Phyrexia. [Glissa 2.0](https://web.archive.org/web/20110203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glissa+2.0) retains her first strike from her previous incarnation, but has a new swath of abilities besides that, the first of which is deathtouch.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl128_glissa.jpg)  
+![](https://i.ormos.uk/0f/4b/0f4b573f9ebf24b95b1a4a3ee41cca7412658438cadb9ac5c90ec3f518939872.jpg)
 
 Say it with me now: All hail the deathtouching first striker. Trying to go toe-to-toe with Glissa in hand-to-hand combat ( ... whoa, that doesn't make sense! Cool!) is like a block of cheese fighting a cheese grater: No matter what, Glissa's got your number. There are some rare instances (like indestructible creatures) in which Glissa is merely terrifying in combat (not blood-chillingly petrifying). Sadly, the same can't be said for cheese. (Now I want indestructible cheese.)
 
@@ -269,7 +269,7 @@ Secret Agent Man
 
 So I've examined a legendary creature on the Mirran's side and a legendary creature on the Phyrexian's side. What's left but to go neutral? Fortunately, we have the perfect candidate in [the newest version of Tezzeret](https://web.archive.org/web/20110203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=the+newest+version+of+Tezzeret). Last seen as an inquisitive but rash etherium master in Esper, Tezzeret has reverse-blossomed into another pawn of Nicol Bolas, **Magic**'s *other* famous baddie. I think it's interesting that the last couple of blocks have set up a decent foundation, villain-wise. Bolas is out and about, the Phyrexians are rampaging, and the Eldrazi were recently set loose and are eating worlds as we speak. Will we see a super-insane crossover in 2018? I'm calling it now.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl128_tezupclose.jpg)  
+![](https://i.ormos.uk/5e/0c/5e0c9aa61c3f050c64fcc66d64ad10068b7d501958f88c17fde76bff64d641f0.jpg)
 
 Anyway, [Tezzeret, Agent of Bolas](https://web.archive.org/web/20110203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tezzeret%2C+Agent+of+Bolas) is a new bombtastic planeswalker. Let's see, if he's an agent of Bolas, then Bolas is his M to Tezz's 007. Except this organization, ironically would be the SPECTRE of the multiverse. (And no, not Quantum, damnit.)
 
@@ -335,7 +335,7 @@ So once you hit six mana, you can go off, casting [Thopter Assembly](https://web
 
 There's a [Treasure Mage](https://web.archive.org/web/20110203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Mage) toolbox, which features [Mycosynth Lattice](https://web.archive.org/web/20110203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Lattice) (imagine Tezz's ultimate with this!), [Dreamstone Hedron](https://web.archive.org/web/20110203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamstone+Hedron) (mana and card draw), and [Myr Battlesphere](https://web.archive.org/web/20110203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Battlesphere) (for kicks). By the way, I received a lot of responses for the nickname for [Treasure Mage](https://web.archive.org/web/20110203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Mage)'s fetchable artifacts. The most popular one (judging by my inbox) was "gears," a naturally larger "cog." I also liked "bombs" (although very common in **Magic** slang, it really does seem fitting here) and "sprockets." Do I have to explain "sprockets?"
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl128_3cards1.jpg)  
+![](https://i.ormos.uk/f2/c5/f2c5b93b8398c0ddeb80659da874e8ef4c8af2df6da0fb8cadd8a9caccf2c87e.jpg)
 
 I'll throw one of my own attempts into the pit: relics. I was thinking what a *Treasure* Mage might discover; perhaps some lost, powerful relic? I'll leave a poll for y'all to officially decide. Until next time!
 

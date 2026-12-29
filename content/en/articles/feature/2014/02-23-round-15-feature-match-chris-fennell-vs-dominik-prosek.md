@@ -120,7 +120,7 @@ As it turned out, Fennell did not have to. A third [Serum Visions](https://web.a
 
 A few [Sleight of Hand](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleight+of+Hand)s later, Fennell had found a lethal [Grapeshot](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grapeshot), sitting comfortably at 4 life. Prosek was forced to extend his hand in defeat, revealing the [Shard Volley](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shard+Volley) he had been holding.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/r15_storm.JPG)
+![](https://i.ormos.uk/2a/29/2a2930cf2cf4b4bbd193f72b3ea5cc4a691c2f4b6e906908ec2451ad446ab08e.jpg)
 
 *The final totals, with the fourth life point deciding whether Fennell would be burnt to a crisp or storming up a victory.*
 

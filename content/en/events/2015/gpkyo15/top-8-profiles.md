@@ -159,7 +159,7 @@ Day 2: 5-1
 
 * * *
 
-### ![](http://media.wizards.com/2015/events/gpkyo15/gpkyo15_t8_takahashi.jpg)Yūta Takahashi
+### ![](https://i.ormos.uk/41/5c/415cb0e4333a7e5281617c6af1a0fe13190dd468c04caada068ac28442d9579a.jpg)Yūta Takahashi
 
 **Age, Hometown, Occupation:** 29, Tōkyō, card shop employee (Hareru-ya)
 
@@ -213,7 +213,7 @@ Day 2: 4-1-1
 
 * * *
 
-### ![](http://media.wizards.com/2015/events/gpkyo15/gpkyo15_t8_moringa.jpg)Yōsuke Morinaga
+### ![](https://i.ormos.uk/5c/d8/5cd8c0849b60945f4543ac5bafab3b8a1dca384ae3c58475ece494fab30cf1ea.jpg)Yōsuke Morinaga
 
 **Previous Accomplishments:** none
 

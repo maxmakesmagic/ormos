@@ -72,7 +72,7 @@ The Arena Open is back this weekend, November 26–27, featuring *The Brothers' 
 
 Everyone who enters will receive *The Brothers' War* sleeve:
 
-![The Brothers' War sleeve Arena Open entry reward](https://media.wizards.com/2022/images/daily/wjan3wewk8z.png) 
+![The Brothers' War sleeve Arena Open entry reward](https://i.ormos.uk/92/65/92653e46e17af9bb971965c6552e89951e202d5c367a2ef104477c0d0f30e765.png)
 
 The structure of Day 2 will be a little different this time, so [visit the Arena Open: *The Brothers' War* article for complete details](/en/articles/mtg-arena/2022/11-09-arena-open-the-brothers-war-mixed-limited-november-2627)!
 

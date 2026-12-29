@@ -72,7 +72,7 @@ That's typically what I say in the days leading up to a Pro Tour. Thing is, "new
 
 While players have gotten a glimpse of the Draft and Standard formats in the last few weeks, the Pro Tour has the potential to highlight new angles for attack. After all, some of the world's very best will be competing for their share of $250,000, so tune in for three days of Pro Tour *Ixalan* to see what might emerge!
 
-![](https://media.wizards.com/2017/images/daily/OP20171102_PTXLN.png)
+![](https://i.ormos.uk/a2/3e/a23e964122cd85d64054f5d15b2a593fc7b3f7eaad6b7a2a1e10ee7ae4b994d0.png)
 
 # PRO TOUR IXALAN BASICS
 

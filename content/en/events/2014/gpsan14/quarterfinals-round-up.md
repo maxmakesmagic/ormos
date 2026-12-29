@@ -62,21 +62,21 @@ Here's a brief look at how the four quarterfinal matches of Grand Prix Santiago 
 
 This match was a slow-motion tragedy with very little action. I'm going to let Willy sum it up in his own words.
 
-![](http://media.wizards.com/2014/events/gpsan14/willy1.png)
+![](https://i.ormos.uk/09/fc/09fc2518223f735623992761d8712a5e39b132e458abac0c1a32dd449412d0be.png)
 
-![](http://media.wizards.com/2014/events/gpsan14/willy2.png)
+![](https://i.ormos.uk/a9/c5/a9c520e1658a94477c6f4c4a63abd378c91bb9930cffd7a57cb3ec8fcc77c22a.png)
 
 Big Z, one of the true good men of the game and always a class act.
 
 However, Edel takes these things in stride. He knows you can't win every time.
 
-![](http://media.wizards.com/2014/events/gpsan14/willy3.png)
+![](https://i.ormos.uk/a9/4f/a94f9b0173b5b9321911193a12b90f890d92febb903a30fcb41f62618bb40bfa.png)
 
 **Daniel Gaete Quezada defeats Willy Edel 2-0**
 
 # Rodrigo Soto (Abzan Aggro) vs Fernando Barros (Temur)
 
-![](http://media.wizards.com/2014/events/gpsan14/Soto-%28left%29-and-Barros-%28right%29.jpg)
+![](https://i.ormos.uk/16/f1/16f10ccb1080477f8cc2b4ac50d95f63f6ca7dc24ff00acfe901e848847a1f22.jpg)
 
 *Soto (left) and Barros (right)*
 
@@ -90,7 +90,7 @@ In the second game, Barros kept a hand heavy on mana creatures, and could only w
 
 # Eduardo dos Santos Vieira (Abzan Midrange) vs David Sologuren (Temur Monsters)
 
-![](http://media.wizards.com/2014/events/gpsan14/Vieira-%28left%29-and-Sologuren-%28right%29.jpg)
+![](https://i.ormos.uk/da/0b/da0bbdf30c5c19fe0737688b6a2cbea3fed13aeb0d5926ac5a23ad4f6be569c2.jpg)
 
 *Vieira (left) and Sologuren (right)*
 
@@ -112,7 +112,7 @@ Again they squared off with creatures. [Rattleclaw Mystic](https://web.archive.o
 
 # Nicolas de Nicola (Abzan Midrange) vs Pedro Carvalho (Temur Monsters)
 
-![](http://media.wizards.com/2014/events/gpsan14/Carvalho-%28left%29-and-De-Nicola-%28right%29.jpg)
+![](https://i.ormos.uk/ec/c1/ecc1f64b49d694f2b32780c7e1775c96bb16d5775cdc005657e806ac740d20af.jpg)
 
 *Carvalho (left) and De Nicola (right)*
 

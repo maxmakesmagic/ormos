@@ -114,7 +114,7 @@ Now you might see why adding artifacts was looking attractive. We can print comm
 
 When I talk about mechanics, there are different kinds. Some add splash. Some add flavor. Some add utility. Some mechanics, though, are what I call glue mechanics. They make the set work. They hold everything together. From a design standpoint, a glue mechanic is a load-bearing wall.
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_wjNvCCZ9nq.jpg)
+![](https://i.ormos.uk/d4/95/d49533acd7dbebb61a568bb968e75d899bab0e0e18e8c79f076f7165da7a3b38.jpg)
 
 Art by [Jason Felix](https://web.archive.org/web/20180409000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jason%20Felix%22%5D)
 
@@ -164,7 +164,7 @@ The obvious choice was to add planeswalkers. They're characters and they definit
 
 This is when I came up with the idea of listing Sagas. At the time, all Sagas were legendary enchantments, so there wasn't a mechanical reason to list them—but Dave and I had already talked about the possibility that the Sagas didn't want to be legendary for gameplay purposes. If we added Sagas to the list, Dave would be able to make the change and still have them interact with historic (being stories made them perfect flavor-wise). Dave and I talked about it and he made the change. However, while these small changes were having an incremental effect, they weren't overcoming the inherent problem with players glossing over the ability word.
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_8TS0kbuU0F.jpg)
+![](https://i.ormos.uk/a1/ee/a1eea331b873c11150e5db0791457bab575040c6dba7e114382f6820aac5ff73.jpg)
 
 Art by [Adam Paquette](https://web.archive.org/web/20180409000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Adam%20Paquette%22%5D)
 
@@ -192,7 +192,7 @@ I sat down with Bill and showed him the latest versions of the cards. I shared a
 
 Two days later I heard from Bill. He wanted to replace the mechanic.
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_5YeBUVW5RO.jpg)
+![](https://i.ormos.uk/38/ab/38abc6da1d85ecfdba49e0ee1f69a7399c4e8c408152e2376b8af81aa8c6ed20.jpg)
 
 Art by [Jesper Esjing](https://web.archive.org/web/20180409000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jesper%20Ejsing%22%5D)
 

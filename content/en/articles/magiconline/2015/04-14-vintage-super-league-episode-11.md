@@ -83,16 +83,16 @@ View Vintage Super League decklists [here](/en/articles/magiconline/2015/03-18-v
 
 Each playoff match is best three out of five and each player is allowed to bring up to three new decks to the table. There’s no obligation to bring three different decks, so Eric is allowed to bring three copies of Dredge and go for the 0-13 mark if he really wants to.
 
-![](http://media.wizards.com/2015/mtgo/vsl_ep11_img1.jpg)
+![](https://i.ormos.uk/cd/85/cd8563bb09b9d22cd6ce9588944395d3d3fb993e2dc02f6bd9a4fbcea2b2ab3a.jpg)
 
 Players will label their three decks ahead of time and the first match will be between the two players’ “A” decks, the second match is between their “B” decks, and the third match is between their “C” decks. If a fourth match is required for someone to get to three match wins then the players can choose whichever of their three decks they like for that match. If there is a fifth decision match, players can choose freely again.
 
 The semi-finals against Luis and the finals against Chris will use exactly this same format and whoever wins this quarter-final is free to bring three totally new decks again next week. Don’t forget that those finals are on a special Sunday afternoon edition of the Vintage Super League (Pacific Time, anyway) and also that we are just two weeks away from the debut of the Standard Super League.
 
-![](http://media.wizards.com/2015/mtgo/vsl_ep11_img3.jpg)
+![](https://i.ormos.uk/cd/9e/cd9e7c9db026cb59765bfaf0a77613ab01dccf062529eb739bcf3a053645c372.jpg)
 
-![](http://media.wizards.com/2015/mtgo/vsl_ep10_img3.jpg)
+![](https://i.ormos.uk/8a/41/8a4126842093dac890345159a437e32d8e11b7369abcf92b5c5604a5f6ea3b58.jpg)
 
-![](http://media.wizards.com/2015/mtgo/img4_VSL_3-10.jpg)
+![](https://i.ormos.uk/e5/92/e592ff45e4598e189bbcd8bd86515a60d4cd6692ad2fd9787cc22e4ff7cdd76a.jpg)
 
 Watch the Vintage Super League Tuesday nights at 6:00 p.m. Pacific (UTC-7) on [twitch.tv/magic](http://www.twitch.tv/magic)! The Standard Super League premiers at the same time and place on Tuesday, April 28.

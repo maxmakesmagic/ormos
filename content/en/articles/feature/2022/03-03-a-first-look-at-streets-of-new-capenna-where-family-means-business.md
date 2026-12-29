@@ -108,9 +108,9 @@ Some questions needed a good answer, but this one sped off like there was no tom
 
 # *Streets of New Capenna* Key Dates
 
-[![SNC Logo](https://media.wizards.com/2022/images/daily/en_OcqyP7ahOU.png)](https://web.archive.org/web/20220303000000/https://magic.wizards.com/en/products/streets-of-new-capenna)
+[![SNC Logo](https://i.ormos.uk/eb/3c/eb3cdc4289087f81521230415a0753809a169dfe1f9d49adfbd2af582bde49c5.png)](https://web.archive.org/web/20220303000000/https://magic.wizards.com/en/products/streets-of-new-capenna)
 
-![SNC Set Symbol](https://media.wizards.com/2022/images/daily/d723yTewed_SNC.png)![NCC Set Symbol](https://media.wizards.com/2022/images/daily/d723yTewed_NCC.png)
+![SNC Set Symbol](https://i.ormos.uk/38/95/3895edd99fecc63ba775480f89ef6dacddba1dc7c9a92bf4b80ceff435379f4d.png)![NCC Set Symbol](https://i.ormos.uk/f2/ac/f2acfae768b1cc0daa78a631c4236a2f2610864c8646dcbd72b5d3ae3e4463cc.png)
 
 Streets of New Capenna expansion symbol (left) and Streets of New Capenna Commander expansion symbol (right)
 
@@ -156,27 +156,27 @@ Too hard-boiled for the video version? You can take a first look at some of the 
 
 A city that looms as large as New Capenna exudes power and luxury, thanks to the five families you'll find here.
 
-![Obscura](https://media.wizards.com/2022/images/daily/K31bn8FEs9_obscura.png)
+![Obscura](https://i.ormos.uk/38/1d/381d18ecf838452a2df8d360296495b8e3933daacf96674fc731bbdd2b029092.png)
 
 Obscura  
 (White-Blue-Black)
 
-![Maestros](https://media.wizards.com/2022/images/daily/K31bn8FEs9_maestros.png)
+![Maestros](https://i.ormos.uk/e8/52/e852493d70848b2317087a4ab8035e22a93285d73da18d9e3d9b4e8653efa1b1.png)
 
 Maestros  
 (Blue-Black-Red)
 
-![Riveteers](https://media.wizards.com/2022/images/daily/K31bn8FEs9_riveteers.png)
+![Riveteers](https://i.ormos.uk/a0/3f/a03ff9442e4ba310b1af3a846982115ea63d4af34fc91a8df92db60318988257.png)
 
 Riveteers  
 (Black-Red-Green)
 
-![Cabaretti](https://media.wizards.com/2022/images/daily/K31bn8FEs9_cabaretti.png)
+![Cabaretti](https://i.ormos.uk/a8/07/a80766d7066f5c13b181234404c077319b683d7b3629c56efd6fa69987509be3.png)
 
 Cabaretti  
 (Red-Green-White)
 
-![](https://media.wizards.com/2022/images/daily/K31bn8FEs9_brokers.png)
+![](https://i.ormos.uk/6e/bf/6ebfe1d0f46b49c9ff00c2098987c51bdc73de551fe7e180713369600b484bac.png)
 
 Brokers  
 (Green-White-Blue)
@@ -213,27 +213,27 @@ Here's where you'll find these—and many more—cards coming with [*Streets of 
 *   *Streets of New Capenna* Prerelease Packs, one for each family that includes a spindown die and seeded Family Booster packed with family-focused cards
 *   Five *Streets of New Capenna* Commander decks, one for each family
 
-![SNC Draft Booster Display](https://media.wizards.com/2022/images/daily/en_Nj29Uy6Cx1_draft.png)
+![SNC Draft Booster Display](https://i.ormos.uk/52/28/522872e6f45376cc684c30878fca0e06be9bf8cbf7c25d1b63570a619177f953.png)
 
 Draft Booster Display
 
-![SNC Set Booster Display](https://media.wizards.com/2022/images/daily/en_Nj29Uy6Cx1_set.png)
+![SNC Set Booster Display](https://i.ormos.uk/eb/67/eb67fbb1b7f84c2ac8cd32d3031f24415962fe22f47c956c9d7e2b4e42997474.png)
 
 Set Booster Display
 
-![SNC Collector Booster Display](https://media.wizards.com/2022/images/daily/en_Nj29Uy6Cx1_collector.png)
+![SNC Collector Booster Display](https://i.ormos.uk/cf/80/cf80aef51cd3f000b8f1a995f3fd4abb2999f99704ff25cd94febccfacabb245.png)
 
 Collector Booster Display
 
-![SNC Bundle](https://media.wizards.com/2022/images/daily/en_Nj29Uy6Cx1_Bundle.png)
+![SNC Bundle](https://i.ormos.uk/96/44/96443a85aacfea16373fb0656c885e759f2d2b6fd94bcb0725aaa6506169cc25.png)
 
 Bundle
 
-![SNC Theme Boosters](https://media.wizards.com/2022/images/daily/en_Nj29Uy6Cx1_Theme_Boosters.png)
+![SNC Theme Boosters](https://i.ormos.uk/7f/d9/7fd9df584ce4cb2d8b0b861d07ad1a27ef58e064a1a67af2dcf3cee22396a073.png)
 
 Theme Boosters
 
-![SNC Prerelease Pack (Obscura)](https://media.wizards.com/2022/images/daily/en_Nj29Uy6Cx1_Prerelease.png)
+![SNC Prerelease Pack (Obscura)](https://i.ormos.uk/4a/bf/4abf7e85b0bc6ae48b019bb80a783e3cce3b3ad425b78db7ded590acb8c0a6f9.png)
 
 Prerelease Pack (Obscura)
 
@@ -255,7 +255,7 @@ You can show why your family means business with these decks at the in-store Com
 
 In North America, new-to-*Magic* players can join their friends in the Commander Launch Party action—and events beyond—where bringing a friend gets them a promotional Mind Stone to tap into too.
 
-![Ob Nixilis SNC Draft Booster Wrap artwork](https://media.wizards.com/2022/images/daily/27bsweyBTE.jpg)
+![Ob Nixilis SNC Draft Booster Wrap artwork](https://i.ormos.uk/73/8f/738fc0f321621b8f683330878531ac756bc977222f3b87e140c19ceb0e8a210b.jpg)
 
 Art by: [Caroline Gariba](https://web.archive.org/web/20220303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Caroline%20Gariba%22%5D)
 

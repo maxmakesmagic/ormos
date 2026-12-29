@@ -78,7 +78,7 @@ Fall of the Titans highlights the moment we've all been waiting for. With the ti
 
 And the best part? These two cards work together exactly the way you'd hope. If you cast them both with enough mana available, you can defeat both Ulamog and Kozilek in a single shot. Without Bonds of Mortality, Fall of the Titans cannot kill Ulamog. Without Fall of the Titans, Bonds of Mortality can't stop the Eldrazi. Killing a titan is actually possible, then—it just requires a little help from your friends.
 
-![](http://media.wizards.com/2015/ogw_239nCi30ks3/c4rd4rt_qYbTYrvCBM.jpg)
+![](https://i.ormos.uk/2e/20/2e20702def39dd94625f720e192a948ba5da9c0829a0b15a4d9ae49398c50dd4.jpg)
 
 Fall of the Titans | Art by [Chris Rallis](https://web.archive.org/web/20160105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Chris+Rallis%22%5D)
 

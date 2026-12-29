@@ -67,7 +67,7 @@ render_recovery: []
 
 ## *Bloomburrow* Mastery Pass
 
-![The badgerfolk Hugs and three micefolk armed with swords in a forest scene with two MTG Arena Set Mastery sleeve rewards, one with an otterfolk casting a spell and the other with the owl Calamity Beast, in the background](https://media.wizards.com/2024/images/daily/hero_blb_setmastery.webp) 
+![The badgerfolk Hugs and three micefolk armed with swords in a forest scene with two MTG Arena Set Mastery sleeve rewards, one with an otterfolk casting a spell and the other with the owl Calamity Beast, in the background](https://i.ormos.uk/66/05/66059e039defbe6ca6caa62c045dbd34564304e00332bef9564875f65488d6f3.webp)
 
 ### Avatars
 

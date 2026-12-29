@@ -81,7 +81,7 @@ render_recovery:
 
 Fountainport loomed over the largest pond in Valley. The graceful spire of water magically spouting from a carved lily above the throne room was visible long before Helga and the others reached the Tadpool Harbor District at the base. Each level was a work of art, three basins carved from soapstone and embellished with curved designs: flower petals, lapping waves, stylized frogfolk faces. Large portcullises beneath the city allowed animalfolk to stream into the docks, eager to join year-round celebrations encouraged or directly sponsored by King Glarb himself.
 
-![Bloomburrow art by Leon Tukker](https://media.wizards.com/2024/images/daily/17schzxxd1tc.webp) 
+![Bloomburrow art by Leon Tukker](https://i.ormos.uk/79/de/79dedbcc23e8ba9b4b0ecd4a0e0ae0a1a45cf2f3c02b5e11c7f77fd482062b2c.webp)
 
 Art by: [Leon Tukker](https://web.archive.org/web/20240708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Leon%20Tukker%22]) 
 
@@ -295,7 +295,7 @@ Ral sighed and sent a bolt of lightning arcing at a lizardfolk in mid-leap. She 
 
 King Glarb stood in front of the Calamity Beast egg as Cruelclaw advanced on Mabel, his gaze murderous.
 
-![Bloomburrow art by Christina Kraus](https://media.wizards.com/2024/images/daily/7u6u5do9bcsc.webp) 
+![Bloomburrow art by Christina Kraus](https://i.ormos.uk/69/c3/69c329029040f5fbc79d45d78e1eb86abcf90ed0ad7096b89530dbd9ea5db5f2.webp)
 
 Art by: [Christina Kraus](https://web.archive.org/web/20240708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Christina%20Kraus%22]) 
 
@@ -325,7 +325,7 @@ The runes on her blade flashed. She could end him. *But should she? Was this the
 
 Cruelclaw's retort was lost as a croaky shout drew their attention. King Glarb's hands formed complex patterns in the air, and before him Helga struggled vainly to free herself from a block of ice.
 
-![Bloomburrow art by Johan Grenier](https://media.wizards.com/2024/images/daily/rgas9bzloe65.webp) 
+![Bloomburrow art by Johan Grenier](https://i.ormos.uk/5e/a4/5ea4a1a8eb37ef0dac0908f5977dfec25683eef5306ee6561a6c5221149ec6c6.webp)
 
 Art by: [Johan Grenier](https://web.archive.org/web/20240708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Johan%20Grenier%22]) 
 
@@ -391,7 +391,7 @@ In that moment, Mabel felt as if she understood precisely what had occurred, and
 
 She scrambled down the water steps held in place by Helga's cantrip, racing toward the giant egg in its magic nest. Carrying it proved awkward; it was larger than her and surprisingly heavy. Cautiously, Mabel brought the precious cargo toward the unmoving, unblinking Night Owl.
 
-![Bloomburrow art by Justin Gerard](https://media.wizards.com/2024/images/daily/c6u60v6aw66s.webp) 
+![Bloomburrow art by Justin Gerard](https://i.ormos.uk/53/ec/53ec180b20c306951ec707b418443259c06f23f7c2cc424946f7866056368be2.webp)
 
 Art by: [Justin Gerard](https://web.archive.org/web/20240708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Justin%20Gerard%22]) 
 
@@ -489,7 +489,7 @@ Before he could retort, Helga gasped, her eyes glowing like a mirror reflecting 
 
 "The kings in the dark will return," she intoned. "The mage in blue will bring about the end."
 
-![Bloomburrow art by Sam Guay](https://media.wizards.com/2024/images/daily/uwcllki9vzju.webp) 
+![Bloomburrow art by Sam Guay](https://i.ormos.uk/90/d1/90d13d03b34269c8bef2d54b52d0ca70d054118f058f1a2e4a50f8aa6af6e3d7.webp)
 
 Art by: [Sam Guay](https://web.archive.org/web/20240708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Sam%20Guay%22]) 
 

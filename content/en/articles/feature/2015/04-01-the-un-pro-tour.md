@@ -65,7 +65,7 @@ Almost every day since the last Un-set was released, I've been asked when the ne
 
 With that idea in place, we set out to bring you...the Un-Pro Tour!
 
-![](http://media.wizards.com/2015/images/daily/unprotour.png)
+![](https://i.ormos.uk/01/af/01aff62967073d8908ee153772fc48e0d8740f24bbeddf43fdddb47da3ed0faf.png)
 
 That's right. Get your [Chaos Confetti](https://web.archive.org/web/20150401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chaos+Confetti) in order, consult the [Gleemax](https://web.archive.org/web/20150401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gleemax) for last minute deck tech, and get ready to unleash your inner [B.F.M. (Big Furry Monster)](https://web.archive.org/web/20150401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=B.F.M.+%28Big+Furry+Monster%29), because the Un-Pro Tour is the proving grounds for the world's best players. It'll be three days of *Unglued* block Booster Draft and Standard—with *Unglued* and *Unhinged* legal for tournament play—as the Pro Tour formats.
 
@@ -79,13 +79,13 @@ Speaking of [Ass Whuppin](https://web.archive.org/web/20150401000000/http://gath
 
 The prizes for this event will be just like every Pro Tour, with the winner receiving $40,000, Platinum status for the season, and a big trophy for their achievement. However, instead of a novelty check, they'll instead receive a giant copy of [Ass Whuppin'](https://web.archive.org/web/20150401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ass+Whuppin%27) with their likeness drawn into the art!
 
-![](http://media.wizards.com/2015/images/daily/ass_whoopin_giant.jpg)
+![](https://i.ormos.uk/8e/71/8e71771e9e185dc1a32b72685ebfa0ca3cfc93f4a7ac88266d7047cb6f22df29.jpg)
 
 The idea of an Un-Pro Tour is something that I've been wanting to do for years. It's been so hard to keep it secret that I actually haven't. I talked to a few of the game's most iconic players to get their thoughts on the upcoming Un-Pro Tour!
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/lsv_main.jpg)
+![](https://i.ormos.uk/b0/6b/b06bf867086d8a75de3f20d6ec2d5858fcf182c30b694748bb416024450c66e8.jpg)
 
 *Hall of Famer Luis Scott-Vargas: "I can't wait to [Mise](https://web.archive.org/web/20150401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mise) at this Pro Tour."*
 
@@ -97,7 +97,7 @@ The idea of an Un-Pro Tour is something that I've been wanting to do for years. 
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/Jon_Finkel.jpg)
+![](https://i.ormos.uk/cd/5d/cd5df6a65e61e41253456ac5c8f77b1c8bdd9e54b4004af9e23173a891b0e636.jpg)
 
 *Hall of Famer Jon Finkel: "…you're joking, right?"*
 

@@ -64,5 +64,5 @@ Quite possibly the youngest players at the event this weekend, Hamish and Kade h
 
 That's funny, I think most of us found *Magic* while *avoiding* class, not attending it. Oh to be young again. 
 
-![](http://media.wizards.com/2015/events/gpsyd15/GPSydney_D1_Kids.jpg)  
+![](https://i.ormos.uk/1a/47/1a47f6805786ee7a8ae74f0096a71e304bbd3a175061ad1a56f20ae68b85569d.jpg)\
 *Kade Silverthorne (11) and Hamish Seymour (12). Yes, I have that the right way around.*

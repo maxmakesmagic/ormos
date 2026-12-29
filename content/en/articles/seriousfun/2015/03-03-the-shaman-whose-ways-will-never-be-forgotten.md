@@ -79,7 +79,7 @@ Anyone who's been playing *Magic* for more than a couple years knows the power o
 
 [Utopia Tree](https://web.archive.org/web/20150303000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Utopia+Tree) did the same thing, but it didn't fly and it cost one more mana. It was never as good, but as the Poor Man's [Birds of Paradise](https://web.archive.org/web/20150303000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) (I only owned two Birds for the longest time), it did the essential job pretty well.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BirdsofParadise.jpg)
+![](https://i.ormos.uk/45/e3/45e3c72e6c1439fe4d88a7108043f573362aab9f7492b3271f6b0b39bc7e68a3.jpg)
 
 [Birds of Paradise](https://web.archive.org/web/20150303000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) | Art by [Marcelo Vignali](https://web.archive.org/web/20150303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&&method=visual&&action=advanced&&artist=+[%22Marcelo%20Vignali%22])
 

@@ -67,7 +67,7 @@ Tiu made what he called a "strong metagame call" playing Grixis Control—basica
 
 But now it's time to pay the metagame piper. The nightmare match was Esper Dragons. And he sure didn't want it piloted by Shota Yasooka. The Hall of Famer and Pro Tour Charleston 2006 winner is a master of consistency, play, work ethics, and doing what needs to be done. Even if it requires engineering an [Eternal Witness](https://web.archive.org/web/20160423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness), [Cryptic Command](https://web.archive.org/web/20160423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command), [Æther Vial](https://web.archive.org/web/20160423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial) recursion deck to own much of the Players Championship.
 
-![](http://media.wizards.com/2016/events/ptsoi/r15_tiu_yasooka.jpg)  
+![](https://i.ormos.uk/39/13/391367838892c68417af9edf8468ff2b1c0d956c172b3827e46692ff9299d5dd.jpg)\
 *Young upcoming* Magic Online *Championship competitor Oliver Tiu faces off against one of the game's greats—Hall of Famer Shota Yasooka—in a match-up that would prove to be rough.*
 
 This match-up is a dream for Yasooka. Tiu's deck is basically Yasooka's, but without any counterspells. "It's a bye Game 1 for him. I just have to hope to draw a lot of discard spells in the next two," Tiu said pessimistically about his chances.
@@ -84,7 +84,7 @@ Spells went will-nilly in the game until—while resolving a [Dragonlord Ojutai]
 
 When Tiu got the turn back, he was at a crux. He had [Ruinous Path](https://web.archive.org/web/20160423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruinous+Path) in his hand, facing off against the two Dragonlords and his own Jace. This was Tiu's biggest choice in the game.
 
-![](http://media.wizards.com/2016/events/ptsoi/r15_tiu.jpg)  
+![](https://i.ormos.uk/ac/ee/aceeeaf78d4d156468188233dfdda434c2efe8ca3dc258c85f232b6cf0083ab2.jpg)\
 *Tiu navigates murky waters in an attempt to find a crack in the window before it shuts.*
 
 He could kill the Silumgar, getting his Jace back, but that would leave him open to another Ojutai hit, and another card for Yasooka. If he killed the Ojutai, he had no action left and he was still behind on the board. And Yasooka would *still* see an extra card. He was already down to 10 life. He might have been damned either way.
@@ -97,7 +97,7 @@ In the second game, the two played mostly "draw-cast-discard-spell-go," but Tiu 
 
 Tiu saw little way out. Meanwhile, Yasooka was sitting on a handful of removal and counters. He was relaxed. Why shouldn't he be? [Sorin, Grim Nemesis](https://web.archive.org/web/20160423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%2C+Grim+Nemesis) could win the game all by himself. The only threat he'd seen was a [Wandering Fumarole](https://web.archive.org/web/20160423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wandering+Fumarole), and Yasooka was confident he could deal with that. He rested his elbow on the table, his head on his hand, and slowly drew more and more cards.
 
-![](http://media.wizards.com/2016/events/ptsoi/r15_yasooka.jpg)  
+![](https://i.ormos.uk/d8/75/d875fb6d771ed037fc5818840dc3659c5325e20e71ae55f84961ae3fd8f73985.jpg)\
 *Yasooka brings down the weight of his control prowess.*
 
 But Tiu had a plan. If he could strip the counterspells from Yasooka's hand, and resolve that [Dragonlord Silumgar](https://web.archive.org/web/20160423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Silumgar), he could ultimate Sorin, killing it, and making many, many vampires in the process.

@@ -65,7 +65,7 @@ Jon Finkel.
 
 Finkel arrived on Monday with members of Team Pantheon, one of the premier teams flying in to contest GP Sydney.
 
-![](http://media.wizards.com/2016/events/gpsyd16/Finke-Playing.jpg)  
+![](https://i.ormos.uk/6a/f0/6af05710b84a6ee2231e3decf0aba895f2177bcf09941639977969d25a95365f.jpg)\
 *Jon Finkel* 
 
 "I've been to Australia a few times. We \[Team Pantheon\] are staying over in Bondi Beach, which is kinda far, but we need to find a house that could fit enough people. We've got eleven or twelve people, our twelfth just arrived. It's a really nice area. Very convenient for what we're doing, where we're a block of away from a bunch of places to eat, coffee shops. I mean, the beach is less relevant, but it's still pretty nice you know, we walked over there the other day. I wish the winters in New York were like this.
@@ -144,7 +144,7 @@ The first deck Finkel pulled together was Black/Red:
 
 "But I think there may be a better red/white deck."
 
-![](http://media.wizards.com/2016/events/gpsyd16/Finkel-Deckbuilding.jpg)
+![](https://i.ormos.uk/90/22/9022dcc2e4911691b020b21c244043bb09547eea7d62931ed5d479a3cfcd6df9.jpg)
 
 With that, he pulled together the following White/Red deck.
 

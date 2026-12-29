@@ -130,7 +130,7 @@ Jace's moonlit gallop ate up the road, faster than was safe. He saw the lights o
 
 There were at least three of them bounding after him, hideous amalgamations of human and wolf. They weren't like the krasis experiments of the Simic Combine, whose parts always seemed to show that they had come from separate species. Human-like hands with sharp claws, muscular arms covered in fur, lupine faces that nonetheless held a spark of intelligence—these were almost fully human, and almost fully wolf, all at once.
 
-![](http://media.wizards.com/2016/images/daily/s70ry4r7_XHpoPNLBC7.jpg)
+![](https://i.ormos.uk/bf/d7/bfd7f52c56e88ef00b0e4df638790d2f9282b3b5dfa1e040f62096a04e5baa57.jpg)
 
 Art by [Mathias Kollros](https://web.archive.org/web/20160316000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mathias+Kollros%22%5d)
 
@@ -146,7 +146,7 @@ He could work with that.
 
 He summoned another illusion, this one with substance and form. A hulking bear made of shining blue light took form behind him, a being of pure magic rather than a trick of the light—but still with no scent.
 
-![](http://media.wizards.com/2016/images/daily/cardart_M12_Phantasmal-Bear.jpg)
+![](https://i.ormos.uk/2e/81/2e8131bd8459b01219b355c697bc1505304c0431e19526c6d4f608a4359819b1.jpg)
 
 [Phantasmal Bear](https://web.archive.org/web/20160316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmal+Bear) | Art by [Ryan Yee](https://web.archive.org/web/20160316000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Ryan+Yee%22%5d)
 
@@ -196,7 +196,7 @@ Jace lowered his hood and followed this new guide, surprised to find that the sm
 
 And there, sitting easily on a chair—more a throne—was Liliana Vess. She shut a large, leather-bound tome she'd been reading and handed it to one of her undead servants.
 
-![](http://media.wizards.com/2016/images/daily/s70ry4r7_NAd3BlhN7Z.jpg)
+![](https://i.ormos.uk/9b/98/9b980d818949dd01dac517eea61518153cfe39369befba10e97a8e3a288c743a.jpg)
 
 Art by [Mathias Kollros](https://web.archive.org/web/20160316000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mathias+Kollros%22%5d)
 
@@ -314,7 +314,7 @@ Liliana's face betrayed genuine surprise. Jace let himself take a little pleasur
 
 "I know he's a vampire, the so-called Lord of Innistrad," said Jace. "I know he's ancient and more than a little untrustworthy, and I know right now he's either in trouble or causing trouble. Either way, I need to find him."
 
-![](http://media.wizards.com/2016/images/daily/cardart_AVR_Barter_In-Blood.jpg)
+![](https://i.ormos.uk/52/6e/526e096f9ee27959b1ecca93ea91b51098308b3e35551395bc2ae80782112c62.jpg)
 
 [Barter in Blood](https://web.archive.org/web/20160316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barter+in+Blood) | Art by [Eric Deschamps](https://web.archive.org/web/20160316000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Eric+Deschamps%22%5d)
 
@@ -420,7 +420,7 @@ The zombie mob stopped, holding him in place.
 
 She stood over him, the zombies parting so she could glare down at him.
 
-![](http://media.wizards.com/2016/images/daily/cardart_M15_Endless-Obedience.jpg)
+![](https://i.ormos.uk/de/e6/dee6c2616fc9111d7bb9146880d02ba20a299b855e9dabc137cb053901f615f8.jpg)
 
 [Endless Obedience](https://web.archive.org/web/20160316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+Obedience) | Art by [Karl Kopinski](https://web.archive.org/web/20160316000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Karl+Kopinski%22%5d)
 

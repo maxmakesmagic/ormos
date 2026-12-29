@@ -58,9 +58,9 @@ More than 500 teams entered the fray at Grand Prix San Antonio, but just four ro
 
 # Greg Orange/Adam Jansen/Andrejs Prost
 
-![](http://media.wizards.com/2017/events/gpsa17/GP_SA17_Jansenteam.jpg)
+![](https://i.ormos.uk/5a/09/5a09c90658a1086c69a86e76ce5f57467a2c24fe5d54da9057ba4abc5de82979.jpg)
 
-![](http://media.wizards.com/2017/events/gpsa17/t8_prost.jpg)
+![](https://i.ormos.uk/9d/f6/9df649bb7b37175728521e1785acbb35080439d8086c1bc977bd24b02b1ecc21.jpg)
 
 **Name:** Andrejs Prost
 
@@ -82,7 +82,7 @@ More than 500 teams entered the fray at Grand Prix San Antonio, but just four ro
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpsa17/t8_jansen.jpg)
+![](https://i.ormos.uk/9d/82/9d8224d29758c6b9c719ea0474c61cb30f2344516520e83ed2b29a561d078577.jpg)
 
 **Name:** Adam Jansen
 
@@ -104,7 +104,7 @@ More than 500 teams entered the fray at Grand Prix San Antonio, but just four ro
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpsa17/t8_orange.jpg)
+![](https://i.ormos.uk/32/90/32900566aa51da78591265012150123b4d7780b05ba2bc8921eadbb8ba9d1b80.jpg)
 
 **Name:** Greg Orange
 
@@ -128,9 +128,9 @@ More than 500 teams entered the fray at Grand Prix San Antonio, but just four ro
 
 # David Ochoa/Matt Severa/Andrew Baeckstrom
 
-![](http://media.wizards.com/2017/events/gpsa17/GP_SA17_OchoaTeam.jpg)
+![](https://i.ormos.uk/9f/cd/9fcd007af94c41b58b758090f38bebf696e6010b9b0972651f6fa6006a915a8b.jpg)
 
-![](http://media.wizards.com/2017/events/gpsa17/t8_ochoa.jpg)
+![](https://i.ormos.uk/4c/d1/4cd1be1b87e7a2c3aa5a279ca48e595290b3e0e341c5fad61086207787d239b7.jpg)
 
 **Name:** David Ochoa
 
@@ -152,7 +152,7 @@ More than 500 teams entered the fray at Grand Prix San Antonio, but just four ro
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpsa17/t8_severa.jpg)
+![](https://i.ormos.uk/b6/1b/b61ba55092bd069007958b8b366c3813383e2c82a990d02316cd2264ecd2ee9f.jpg)
 
 **Name:** Matt Severa
 
@@ -174,7 +174,7 @@ More than 500 teams entered the fray at Grand Prix San Antonio, but just four ro
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpsa17/t8_baeckstrom.jpg)
+![](https://i.ormos.uk/b6/29/b629f88915e68b7978c2b8cd8aaa1f4cfec464946d439ff6bab8eca4d236d10e.jpg)
 
 **Name:** Andrew Baeckstrom
 
@@ -198,9 +198,9 @@ More than 500 teams entered the fray at Grand Prix San Antonio, but just four ro
 
 # Gerald Fabiano/Eli Kassis/Ben Lundquist
 
-![](http://media.wizards.com/2017/events/gpsa17/GP_SA17_FabianoTeam.jpg)
+![](https://i.ormos.uk/c1/19/c1199bde97170b93875dd48392c0e5f4d022c4a2a7385d2bb25b182a5226899e.jpg)
 
-![](http://media.wizards.com/2017/events/gpsa17/t8_kassis.jpg)
+![](https://i.ormos.uk/49/d0/49d0bffab395a0842859c68d3a928e3c3485b70df3658393c3af1b15653ce83a.jpg)
 
 **Name:** Eli Kassis
 
@@ -222,7 +222,7 @@ More than 500 teams entered the fray at Grand Prix San Antonio, but just four ro
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpsa17/t8_fabiano.jpg)
+![](https://i.ormos.uk/1d/17/1d17c7e2114eb30cf45283f7a2f47ce6bb509cd8cd7e8bf802e8caf60a32b0c2.jpg)
 
 **Name:** Gerald Fabiano
 
@@ -244,7 +244,7 @@ More than 500 teams entered the fray at Grand Prix San Antonio, but just four ro
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpsa17/t8_lundquist.jpg)
+![](https://i.ormos.uk/25/61/2561784b77d1305d7ef006832765a3e84929646dddeefb6545ac3c39d679bc16.jpg)
 
 **Name:** Benjamin Lundquist
 
@@ -268,9 +268,9 @@ More than 500 teams entered the fray at Grand Prix San Antonio, but just four ro
 
 # Reid Duke/William “Huey” Jensen/Owen Turtenwald (Peach Garden Oath)
 
-![](http://media.wizards.com/2017/events/gpsa17/GP_SA17_PeachGardenOath.jpg)
+![](https://i.ormos.uk/4f/b0/4fb0856870df54872db7de1e3ec595278a0b603f08a5df18c8f39078ff0b16dd.jpg)
 
-![](http://media.wizards.com/2017/events/gpsa17/t8_duke.jpg)
+![](https://i.ormos.uk/1c/a2/1ca231dfd6b463e6f3bd4e44c442c93ba1e1d79c43ed29154d23430b83d66c1d.jpg)
 
 **Name:** Reid Duke
 
@@ -292,7 +292,7 @@ More than 500 teams entered the fray at Grand Prix San Antonio, but just four ro
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpsa17/t8_turtenwald.jpg)
+![](https://i.ormos.uk/09/c5/09c5e0dc9004b96ba1d3f3a87fa9282d51b8c310f6d2230f78428cba1dae35c8.jpg)
 
 **Name:** Owen Turtenwald
 
@@ -314,7 +314,7 @@ More than 500 teams entered the fray at Grand Prix San Antonio, but just four ro
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpsa17/t8_jensen.jpg)
+![](https://i.ormos.uk/5d/fd/5dfd46405b98b7dd803b78d52317f02a2bd6bed85f3fe7240172ac58af874e57.jpg)
 
 **Name:** William “Huey” Jensen
 

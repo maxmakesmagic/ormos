@@ -98,7 +98,7 @@ Self-Flagellating For Fun (and Profit)
 
 There is a cycle of artifacts from *Tempest* I'm rather fond of: [the medallions](https://web.archive.org/web/20110920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;name=+%5BMedallion%5Damp;set=+%5B%22Tempest%22%5D).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf161_5Cards1.jpg)  
+![](https://i.ormos.uk/a2/7b/a27bf2ebcc09ced8d1770d69e073c6600c6dee75dd2427a17838625fafd08953.jpg)
 
 Each one reduces the cost of the appropriate color of spells for you, and they work in tandem to make multicolored spells even easier. There have been many subsequent takes on mana reduction, but the most recent one appears in *Innistrad*: Heartless Summoning. All your creatures cost a whopping ![2 generic mana](/assets/mana/colorless2.svg) less to cast with the "detriment" of making all your creatures weaker by -1/-1. Flavorfully, you're ripping creatures through the Æther faster, but damaging them in the process.
 
@@ -324,7 +324,7 @@ On Death and Doggies
 
 You might be expecting a Zombie or Werewolf deck here. It's certainly a reasonable suspicion to hold, and I will grant that you're correct in that I want to share a deck for each of those tribes. However, you're wrong if you think I'm going to come up with it.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf161_cross1.jpg)  
+![](https://i.ormos.uk/7e/97/7e978022a905b4084a041f81256f26188629f5ed886c0368f45f370a75fb1512.jpg)
 
 Instead of being the sole provider of wanton tribal adventures, I'm tapping your deckbuilding chops this week! After the Prerelease has passed and the Launch Parties fire off, it will be time to get down on (or up out of) the ground. I'm looking for decks of the lupine or unliving varieties, and the choice doesn't matter much to me, as I like them both. It's up to you to dish up the deck you want to see most.
 

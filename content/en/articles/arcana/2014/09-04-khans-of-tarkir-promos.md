@@ -79,15 +79,15 @@ Yup, alternative art. Check these things out.
 
 And here's what they look like in their packages, coming soon to a shelf near you.
 
-![](http://media.wizards.com/images/magic/daily/arcana/p1_en_arc20140904.jpg)
+![](https://i.ormos.uk/a1/30/a130d2ca3035cbec13fcc1ab181267dca89aca166f42e848c40ac39dcd6a8b39.jpg)
 
-![](http://media.wizards.com/images/magic/daily/arcana/p2_en_arc20140904.jpg)
+![](https://i.ormos.uk/df/9b/df9bbf33bcbd46054a73a63f454c74feda7ca7df9db93f5a3bab343c53b84993.jpg)
 
-![](http://media.wizards.com/images/magic/daily/arcana/p3_en_arc20140904.jpg)
+![](https://i.ormos.uk/96/6e/966ebeacefd79286cfe477fe73e4bf5c97347508f25fdc913b211548b93accbf.jpg)
 
-![](http://media.wizards.com/images/magic/daily/arcana/p4_en_arc20140904.jpg)
+![](https://i.ormos.uk/59/46/594678c4213263788d1c431533336716a05961620c87ca671f730f33681fb245.jpg)
 
-![](http://media.wizards.com/images/magic/daily/arcana/p5_en_arc20140904.jpg)
+![](https://i.ormos.uk/b4/5f/b45fae3d11b87265c0e42857676708bfe1d660a4ffed21b72c78ad70fb4243a6.jpg)
 
 # Launch
 
@@ -107,7 +107,7 @@ And if you defeat all comers in the name of your clan? Well, the Top 8 will get 
 
 In addition, the winner of *Khans of Tarkir* Game Day will receive an exclusive playmat.
 
-![](http://media.wizards.com/images/magic/daily/arcana/gdm_arc20140904.jpg)
+![](https://i.ormos.uk/e8/50/e850e7dcfa3f3b4e84ca39f1086aeeee20e40cacc012aede9f275c919988a2ef.jpg)
 
 # Buy-a-Box
 

@@ -166,7 +166,7 @@ What more could the Abzan player ask for other than [Siege Rhino](https://web.ar
 </div>
 </section>
 
-![](http://media.wizards.com/2014/events/gpsha14/Shuhei-with-Cards.jpg)
+![](https://i.ormos.uk/1a/f3/1af315ccd8832cfe7260ea9c3c0327f832b0573425b08c627aae7786e6910e48.jpg)
 
  *Naughty Nakamura pretends to be camera-shy...* 
 

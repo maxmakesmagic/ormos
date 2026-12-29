@@ -104,7 +104,7 @@ We tried various combinations of creature and/or land threshold mechanics that m
 
 If we were just counting lands, we had to keep the threshold number somewhat low in order to make it something players actually got to experience—but having that lower number took away people's feeling of accomplishment. Furthermore, we don't really give players many ways in *Magic* to remove each other's lands these days, so there wasn't really much counter play if you happened to be losing to this strategy except trying to win before your opponent could do it—which wasn't a terribly satisfying answer. Finally, the gameplay wasn't very dynamic and exciting, because unless your opponent had access to green mana, you could kind of just look over and roughly estimate how many turns they were from getting there and know that there likely wasn't much either of you could do to change that (short of them missing land drops).
 
-![Daring Buccaneer](https://media.wizards.com/2017/images/daily/c4rd4r7_4eMzwqxj99.jpg)
+![Daring Buccaneer](https://i.ormos.uk/f3/64/f3642911ac0efef067c7edc5d2bb15ad1b91a56833378ac8efe4c79579378466.jpg)
 
 Daring Buccaneer | Art by [Jason Rainville](https://web.archive.org/web/20180102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Rainville%22%5d)
 

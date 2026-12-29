@@ -85,7 +85,7 @@ Sclauzero's next card [Hordeling Outburst](https://web.archive.org/web/201501040
 
 Sclauzero revealed [Temple of Silence](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Silence) from the top of his deck, turning Kuo's question into a rhetoric.
 
-![](http://media.wizards.com/2014/events/gpman15/F-Kuo-Tzu-Ching.jpg)  
+![](https://i.ormos.uk/d1/a6/d1a61c0c478761080021810d41c38f79e5146577cec2705ae3ce0823cfe352fc.jpg)\
 *Tzu Ching Kuo manages to stay alive and turn the tables.*
 
 **Tzu Ching Kuo 1 – Joseph Sclauzero 0**
@@ -102,7 +102,7 @@ Now that Sorin was getting out of hand, Kuo used [Liliana Vess](https://web.arch
 
 The grindy attrition war eventually boiled down to who could topdeck better, apparently. Despite having [Read the Bones](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Read+the+Bones), Kuo's opponent was the one with the more relevant card. I've heard that [Elspeth, Sun's Champion](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion) can end games quickly on her own.
 
-![](http://media.wizards.com/2014/events/gpman15/F-Joseph-Sclauzero.jpg)  
+![](https://i.ormos.uk/54/13/5413b1519aa76dd0a8722389435494a536f3e0d87e6b9144de32d58e3b425395.jpg)\
 *Joseph Sclauzero forces the rubber game with a timely Elspeth.*
 
 **Tzu Ching Kuo 1 – Joseph Sclauzero 1**

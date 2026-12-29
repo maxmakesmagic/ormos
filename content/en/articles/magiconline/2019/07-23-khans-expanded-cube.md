@@ -89,7 +89,7 @@ Let's get into some specifics. What makes this cube like *Khans of Tarkir*? What
 
 For a deeper look at the clans and world of *Khans of Tarkir*, check out the Planeswalker Guide [Part 1](/en/articles/feature/2014/09-03-planeswalkers-guide-to-khans-of-tarkir-part-1) and [Part 2](/en/articles/feature/2014/09-10-planeswalkers-guide-to-khans-of-tarkir-part-2).
 
-![](http://media.wizards.com/images/magic/daily/ur/en_5askjdfhie_wedges.jpg)
+![](https://i.ormos.uk/df/ea/dfea5b8d28d60990052c8ea996941f857c3a9a27897a6aaef34d0e338b6251b2.jpg)
 
 Let's review. The original clans of Tarkir and their primary mechanics and themes are:
 
@@ -99,31 +99,31 @@ Let's review. The original clans of Tarkir and their primary mechanics and theme
 *   Mardu (RWB): Raid and, well, attacking
 *   Temur (GUR): Ferocious and tempo/stompy
 
-![](http://media.wizards.com/images/magic/daily/ur/m25r9r3whp_ab.jpg)
+![](https://i.ormos.uk/f8/57/f857675a93def9917ef4c6a2326f31cee53826167a38c8f6fa77a2c61e1c3f72.jpg)
 
 **Abzan**
 
 The Abzan synergies in this cube primarily deal with +1/+1 counters. Bolster (the Dromoka mechanic from *Dragons of Tarkir*) is featured here also, and the counters theme is supported by build-arounds like [Hardened Scales](https://web.archive.org/web/20190723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hardened+Scales) and [Armorcraft Judge](https://web.archive.org/web/20190723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armorcraft+Judge). The Abzan clan is very flexible; it can win games by gradual advantage while growing its creatures out of control, or it can play more of a dynamic game backed by aggressively costed creatures.
 
-![](http://media.wizards.com/images/magic/daily/ur/m25r9r3whp_js.jpg)
+![](https://i.ormos.uk/51/ea/51ea135b4071304ee1e7fd273b54197cff68466a43c84edc0dd2a8ead661f7d0.jpg)
 
 **Jeskai**
 
 Prowess is the name of the game for the Jeskai. This clan cares about noncreature spells and has been strengthened by other cards from throughout the Multiverse that want you to cast a lot of them. Look for [Jeskai Ascendancy](https://web.archive.org/web/20190723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy), [Soulblade Djinn](https://web.archive.org/web/20190723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulblade+Djinn), and [Monastery Mentor](https://web.archive.org/web/20190723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Mentor) to power you to victory. There are plenty of ways to get your creatures through for damage.
 
-![](http://media.wizards.com/images/magic/daily/ur/m25r9r3whp_st.jpg)
+![](https://i.ormos.uk/6f/60/6f602a76569a402805e370e4303a2da26e48a1859e1d61440eb139c17fefbdb2.jpg)
 
 **Sultai**
 
 Do you like using your graveyard to your advantage? The Sultai would like to have a word with you. Delve is joined by several other graveyard-centric mechanics to create interesting and dynamic decisions about how best to use every part of the beast and its fetid, rotting corpse. The Sultai also have some of the most powerful card advantage, from [Dig Through Time](https://web.archive.org/web/20190723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) to [Tasigur, the Golden Fang](https://web.archive.org/web/20190723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang). Fill your graveyard and scavenge to your heart's content.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/m25r9r3whp_md.jpg)
+![](https://i.ormos.uk/4f/80/4f80d1131af0347525e9af9eefe3355cb7fbaf2d04cf43d47b50efee977fdf17.jpg)
 
 **Mardu**
 
 The Mardu love to battle. No, seriously, even more than you think. Attack with aplomb with the original raiders (sorry, pirates of Ixalan, these folks were here first). The raid mechanic joins with combat tricks, effects that pump up your board and swarm your opponent on your way to victory. [Goblin Heelcutter](https://web.archive.org/web/20190723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Heelcutter), [Honored Crop-Captain](https://web.archive.org/web/20190723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honored+Crop-Captain), and [Mardu Strike Leader](https://web.archive.org/web/20190723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Strike+Leader) are all cards to look for. Oh, and of course, the best card in original *Khans* Limited, [Wingmate Roc](https://web.archive.org/web/20190723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc).
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/m25r9r3whp_tm.jpg)
+![](https://i.ormos.uk/d3/80/d3800107e12a18f7b4fb94558c4d46e90c340ebb80274981586e978d964e06d6.jpg)
 
 **Temur**
 

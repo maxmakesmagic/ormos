@@ -60,7 +60,7 @@ Perth newcomer Paul Jackson sat down to face the Sydney *Magic* veteran James Zh
 
 With the higher finish in the Swiss rounds Jackson elected to play. Jackson raced out of the gate with a quick [Research Assistant](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Research+Assistant) and [Kinsbaile Skirmisher](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kinsbaile+Skirmisher), while Zhang's first play was a Guardian [Sentinel](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sentinel). Jackson continued pressing his advantage with a [Frost Lynx](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Lynx) targeting the Guardian [Sentinel](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sentinel) to push through his creatures. 
 
-![](http://media.wizards.com/2014/events/gpsyd14/Finals_Jackson.jpg)
+![](https://i.ormos.uk/52/d0/52d08b17b6f6932cd150b8d8b516f8806e216eec2ceb2d85be8a213926e887ec.jpg)
 
  *Paul Jackson presses his advantage.* 
 
@@ -88,7 +88,7 @@ Zhang continued to play out lands, used his life to jump the vampire, attacked a
 
 Zhang realised how far ahead his opponent was progressing and, despite the unfavourable board, called [Garruk, Apex Predator](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%2C+Apex+Predator) to his side. He used Garruk to put a 3/3 Beast into play then passed the turn back, ready to defend the huge planeswalker. 
 
-![](http://media.wizards.com/2014/events/gpsyd14/Finals_Zhang.jpg)
+![](https://i.ormos.uk/88/26/8826a3cfd51806a402174a1f0ea033c78b58a8faa1d60dc6b5a5b6d0d9a72ad6.jpg)
 
  *James Zhang calls on the help of [Garruk, Apex Predator](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%2C+Apex+Predator).* 
 

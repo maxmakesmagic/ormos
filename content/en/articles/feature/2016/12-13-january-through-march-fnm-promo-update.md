@@ -69,7 +69,7 @@ We're pretty close to January, at least so far as DailyMTG will have new content
 
 ![](http://media.wizards.com/2016/images/daily/TDe8fyYeNw.png)
 
-![Noose Constrictor](http://media.wizards.com/2016/images/daily/c4rd4r7_TDe8fyYeNw.jpg)
+![Noose Constrictor](https://i.ormos.uk/b1/62/b16268ac16c1f057c25118282f7333c07c1aa627f9ffd61e858e3e595739afd5.jpg)
 
 [Noose Constrictor](https://web.archive.org/web/20161213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noose+Constrictor) Promo | Art by [Kev Walker](https://web.archive.org/web/20161213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Kev%20Walker%22%5d)
 
@@ -79,7 +79,7 @@ In February, attend an FNM and then pick a hand, any hand—no, not that hand. T
 
 ![](http://media.wizards.com/2016/images/daily/nZF5JfGo0K.png)
 
-![Fortune's Favor](http://media.wizards.com/2016/images/daily/c4rd4r7_nZF5JfGo0K.jpg)
+![Fortune's Favor](https://i.ormos.uk/27/38/2738b43a9e7856865cd8fa1ec30f1574d5c529fd1116d2dd1a3f03101701edf5.jpg)
 
 [Fortune's Favor](https://web.archive.org/web/20161213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fortune%27s+Favor) Promo | Art by Grzegorz Rutkowski
 
@@ -89,6 +89,6 @@ Things start to warm up in March, in more ways than one, as long as you're in th
 
 ![](http://media.wizards.com/2016/images/daily/cnicBPBKus.png)
 
-![Incendiary Flow](http://media.wizards.com/2016/images/daily/c4rd4r7_cnicBPBKus.jpg)
+![Incendiary Flow](https://i.ormos.uk/0d/35/0d35263e79a2a4a8b819b9656241de1452d883c9e9d9dd40e16d77249d277d73.jpg)
 
 [Incendiary Flow](https://web.archive.org/web/20161213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incendiary+Flow) Promo | Art by [Slawomir Maniak](https://web.archive.org/web/20161213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Slawomir%20Maniak%22%5d)

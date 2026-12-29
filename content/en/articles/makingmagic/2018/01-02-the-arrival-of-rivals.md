@@ -86,7 +86,7 @@ You see, small sets require less time for design, so *Dominaria* vision design s
 
 Most *Magic* sets get reviewed by two groups of eyes. The *Rivals of Ixalan* team wasn't going to have that luxury, so they had to work hard to make sure they were being vigilant about what they were doing. One of the ways they did this was by having a bit of rotation on the team to make sure there were fresh eyes looking at things along the way. This resulted in the design team being a bit bigger than normal.
 
-![](https://media.wizards.com/2017/images/daily/MM20170101_Hayes.png)
+![](https://i.ormos.uk/ec/b5/ecb5c97d74a88955cd1d063c827efbeca62e5e366358ca3eec703116acf1836c.png)
 
 **Ben Hayes (lead)**
 
@@ -94,49 +94,49 @@ We chose Ben Hayes to lead this nontraditional team, since he has both design an
 
 One of the things I most enjoy about working with Ben is that he has a great mix of design and development sensibilities. He's willing to explore new spaces while also having a good grasp on where those spaces might lead when you start trying to make competitive cards. Small sets are particularly good for this combination of skills because the small set is working off of a lot of groundwork already laid down by the large set. As you will see, a lot of what defined *Rivals of Ixalan* was making a set that complemented *Ixalan*.
 
-![](https://media.wizards.com/2017/images/daily/MM20170101_DeTora.png)
+![](https://i.ormos.uk/e4/75/e4753d68aab2f081f8a1b48d6363cb5d9a2d231de1b96549a3037e519cb016a5.png)
 
 **Melissa DeTora**
 
 Melissa first came to our attention through her performance on the Pro Tour. She clearly had a good grasp on the game and has become an excellent addition to the Play Design team. What is a little less obvious until you work with her is how much of a good understanding she has of lower-level players. Melissa has spent a lot of time teaching new people to play and has gained great instincts about what confuses less experienced players. This proved to be important for *Rivals of Ixalan*, as the team spent a lot of time trying to get a better sense of the right level of complexity for a *Magic* set. We'd been erring on the high side for the last few years, and *Ixalan* block was pushing back a bit.
 
-![](https://media.wizards.com/2017/images/daily/MM20170101_Gottlieb.png)
+![](https://i.ormos.uk/59/b9/59b9cc83f17c5a27553d56107aa4cf88809d782a49fd25fd758bad10991f7f4a.png)
 
 **Mark Gottlieb**
 
 Mark has held many jobs in R&D. He was an editor. He was a technical writer. He was the rules manager. He was a developer. Currently, he's a manager, one who oversees much of the Set Design team. What Mark gets less credit for is that he's a really good designer. He's led or co-led the designs for numerous sets (*Mirrodin Besieged*, *Gatecrash*, *Commander (2013 Edition)*, *Dragons of Tarkir*, *Shadows over Innistrad*, and *Aether Revolt*). Because Ben had never led a design team before, Mark was on the team as resource to help him.
 
-![](https://media.wizards.com/2017/images/daily/MM20170101_Janson.png)
+![](https://i.ormos.uk/3a/04/3a04d13a023d5cb1be117846c7bab7a3f5a5561c4be0314f8fafbddf16ccf166.png)
 
 **Alexis Janson**
 
 Outside of Wizards, Alexis is best known as the winner of the first *Great Designer Search*. (By the way, we're starting up *Great Designer Search 3*. If you're interested in participating, [click here](/en/articles/greatdesignersearch3/2017/12-04-great-designer-search-3).) Inside the building, she's known for being an awesome programmer. She's had her hand in many of the various digital *Magic* projects and is currently working on *Magic: The Gathering Arena*. Due to all her projects, Alexis hasn't been able to be on a design team for a while, but it was great to get her back. It only took one meeting to see why she was victorious ten years ago. Alexis was on the design teams for *Eventide*, *Shards of Alara*, *Scars of Mirrodin*, and *Return to Ravnica*, and led the design for *Dragon's Maze*.
 
-![](https://media.wizards.com/2017/images/daily/MM20170101_Jones.png)
+![](https://i.ormos.uk/b7/ff/b7ff3f9accff790b3db9b7cea0ba8f207bcd3222b5a1391897c93eed80abdbc3.png)
 
 **Glenn Jones**
 
 Glenn is one of *Magic*'s editors. He also happens to be a very good *Magic* player, a skill R&D takes advantage of whenever we can. Glenn was on the design teams for the 2016 and 2017 *Commander* editions, but *Rivals of Ixalan* was his first non-supplemental design team. One of the things I love about R&D is how everyone has their own unique mix of skills, and Glenn is no exception. I worked closely with Glenn on *Unstable* (he was the editor), but I'm looking forward to the day I get to design with him.
 
-![](https://media.wizards.com/2017/images/daily/MM20170101_Main.png)
+![](https://i.ormos.uk/30/dc/30dc7095dae073697eb33842663ac11f2ede215baefe17239536d262cea63f4f.png)
 
 **Shawn Main**
 
 I believe this was Shawn's last *Magic* design. He has since moved on to design games elsewhere. Shawn will be missed. I first got to see Shawn's design in the second *Great Designer Search*, and I was always amazed at his ability to find creative solutions to the problems presented. He and I co-led *Kaladesh* design, and I was very happy with what we were able to make. Shawn also led *Magic Origins* and *Hour of Devastation* as well as creating and leading the designs for both *Conspiracy* sets. I wish Shawn the best of luck in his future endeavors.
 
-![](https://media.wizards.com/2017/images/daily/MM20170101_Sheppard.png)
+![](https://i.ormos.uk/8b/a8/8ba8eab9ba727597d0f8726c463cacffbe79d394a043db5920fa4e19c539f302.png)
 
 **Cynthia Sheppard**
 
 Cynthia was the creative liaison to the *Rivals of Ixalan* team. I've had the pleasure to work alongside Cynthia on a few sets you all haven't seen yet, and she is truly a delight to work with. A former *Magic* illustrator, Cynthia joined R&D as an art director and has been doing amazing work. I can't wait for you to see what she and her stable of artists were able to do visually with *Rivals of Ixalan*.
 
-![](https://media.wizards.com/2017/images/daily/MM20170101_Shiffrin.png)
+![](https://i.ormos.uk/a7/bb/a7bb881d324bddb1d661cf1c5a6a113bd5d136935b8fee847e9364849e25347a.png)
 
 **Eli Shiffrin**
 
 Eli is the current rules manager. He and I have been interacting a lot lately, as he's been helping me with my *Un*-rules manager duties. Eli has a great head for details, as any rules manager must, and is able to apply those skills well to design. He loves to look at how things are created, dissect them, and find other cool ways to put them back together. His knowledge of the rules also lets him go down paths that other designers are afraid to travel.
 
-![](https://media.wizards.com/2017/images/daily/MM20170101_Skolnik.png)
+![](https://i.ormos.uk/8a/74/8a74550542e8b949d8441882b9ccf3590b3ad72e1e18d0c5cb134d588305c60f.png)
 
 **Yoni Skolnik**
 

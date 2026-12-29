@@ -65,7 +65,7 @@ To get there, he'd have to put a stop to the breakthrough run of Ryoichi Tamada.
 
 For Tamada, transforming his first Pro Tour Top 8 into a win would finally bring him the global recognition of skill that his home country already knew.
 
-![](http://media.wizards.com/2015/events/ptbfz/sf_finkel_tamada.jpg)  
+![](https://i.ormos.uk/18/1d/181d80cada9362e7e1c7ce5dd111aa63e4a3cc0725656a4ce7db9992eb0e0ac5.jpg)\
 *It was the game's legend against a nation's veteran who was making his grand stand on the global stage. Would Ryoichi Tamada improve on his growing resume going into the World *Magic* Cup, or would Finkel get one step closer to adding another win to his career?* 
 
 # The Deck
@@ -84,7 +84,7 @@ Finkel led the way in Game 1, landing a second turn [Jace, Vryn's Prodigy](https
 
 Jace transformed on Finkel's next turn before he brought [Tasigur, the Golden Fang](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang) down. Tamada replied with his second [Mantis Rider](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider), taking Jace down to just three loyalty before Finkel could act. [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan%2C+the+Dragonspeaker) joined the fray for him, dropping Tamada to 9 life.
 
-![](http://media.wizards.com/2015/events/ptbfz/sf_finkel.jpg)  
+![](https://i.ormos.uk/49/d2/49d2f3a2fd2a1735b6ef8e75b4cb54464c14e0e61da0f093b32cd0732c9c9a00.jpg)\
 *Finkel is one of the best for a reason, and even today he is still one of the Pro Tour's top competitors.*
 
 [Mantis Rider](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) into a redirected [Jeskai Charm](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Charm) sent Sarkhan away before Tamada tried for a Jace of his own. Finkel attacked with Tasigur and flashed [Crackling Doom](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Doom) back to put Tamada down to just 2 life. [Soulfire Grand Master](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulfire+Grand+Master) looked to lock up the next attack as lethal.
@@ -105,7 +105,7 @@ On cue, another [Mantis Rider](https://web.archive.org/web/20151018000000/http:/
 
 The second game again featured a second turn [Jace, Vryn's Prodigy](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy) for Finkel, which led into a third turn [Duress](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) to take away [Jeskai Charm](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Charm). [Fiery Impulse](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Impulse) kept Tamada's [Mantis Rider](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) for getting any damage in before Finkel could untap into transforming Jace and flashing [Duress](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) back, this time knocking [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan%2C+the+Dragonspeaker) down.
 
-![](http://media.wizards.com/2015/events/ptbfz/sf_tamada.jpg)  
+![](https://i.ormos.uk/ce/20/ce20ddef29b45f437dfdfcbcb0cf0e4f4c78da6e9ae35a505cc5445c484afafb.jpg)\
 *Tamada has quickly gained fans this weekend through some of the day's greatest play.*
 
 [Mastery of the Unseen](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen) was a sideboard card for Tamada, and the ability to both create creatures and even gain life would add up. Finkel just passed back to Tamada, who indeed made a manfiest creature. Tamada went wide, making another on the following turn and attacked repeatedly, manifest creatures keeping Jace off his critical three loyalty.
@@ -124,7 +124,7 @@ The third game didn't have a second turn [Jace, Vryn's Prodigy](https://web.arch
 
 [Valorous Stance](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valorous+Stance) destroyed the powerful Shaman but Finkel just replaced him with a second copy. Tamada repeated the Stance play with a second copy as well before adding [Mastery of the Unseen](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen) to his side. [Utter End](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Utter+End) prevented any manifest shenanigans this time, but [Wingmate Roc](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc) was just as potent.
 
-![](http://media.wizards.com/2015/events/ptbfz/sf_tamada2.jpg)  
+![](https://i.ormos.uk/d7/96/d7960e22c8b2b440465d86d68068a8df1b8e78778416efdf190eb64f3cfdea42.jpg)\
 *Tamada, turning away as he shuffles.*
 
 The haymakers had finally run out. [Dragonmaster Outcast](https://web.archive.org/web/20151018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonmaster+Outcast) was Finkel's play as he shook his head. Tamada began to play faster as the crowd murmured when he drew for his turn.

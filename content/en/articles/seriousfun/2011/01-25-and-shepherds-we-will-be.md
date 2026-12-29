@@ -138,31 +138,31 @@ render_recovery:
 
   
 
-![](http://media.wizards.com/images/magic/daily/sf/sf127_splash1.jpg) 
+![](https://i.ormos.uk/11/10/111048294c6c37b2ca42f7a2792144d59019ff99fe91de311bdfd3761b15b76c.jpg)
 
   
 
 *Now they're staring at six Phyrexians with claws bared. It was an ambush.* 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf127_splash2.jpg) 
+![](https://i.ormos.uk/06/91/069198b43e43be9478c5199fa53c318e57e6271843944077bc82a14a58913296.jpg)
 
   
 
 *For a few seconds, this place was Armageddon.* 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf127_splash3.jpg) 
+![](https://i.ormos.uk/96/a1/96a1a32d8edd88990a697f31fe819f8dba8788932146e9453250807844e14932.jpg)
 
   
 
 *There was a fight for life here!* 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf127_splash4.jpg) 
+![](https://i.ormos.uk/e9/a0/e9a05a4aede742109b46abbd2987dfa3fd6bbc66fe2adf81b1cb53c790f088f6.jpg)
 
   
 
 Wait. What if it was just one Phyrexian with six claws?
 
-![](http://media.wizards.com/images/magic/daily/sf/uydrytuygiuhjsdf.jpg) 
+![](https://i.ormos.uk/69/d0/69d0b945cfc9e7be078a70af69c901629c9bec3a1e441b9f46102bed844aa8fd.jpg)
 
   
 
@@ -188,7 +188,7 @@ So they will march on endlessly, crushing low the life we know along the way. Wh
 
 Similarly to last week I'm going to mercilessly slow roll you, as there is no mercy to be had when all you're getting is a massacre.
 
-![](http://media.wizards.com/images/magic/daily/sf/nbvcrerdfghiksdfd1.jpg) 
+![](https://i.ormos.uk/8a/b1/8ab1b8252268abf068c937af2853044ba5e8e360be72f48586ab4fd3dd614d10.jpg)
 
   
 
@@ -202,25 +202,25 @@ The first time I encountered this card (as well as many times thereafter) was wh
 
 *Pow!* Right to the jaw (and all of my army). Getting wiped clean for free was never an expected experience: it's always the sound of the ichor hitting the ventilator. But what about our big boy *du jour*?
 
-![](http://media.wizards.com/images/magic/daily/sf/nbvcrerdfghiksdfd22.jpg) 
+![](https://i.ormos.uk/23/9c/239cf15a49962fc4c3d1a9492c07561cab62c25b187aa5f341d1e4603dc3123d.jpg)
 
   
 
 Well, it's big all right. Like Helldozer and Avatar of Woe, among others, it carries the aggressive side heavier, clearly looking to dish out some pain. But just being big and meaty isn't what Phyrexia is all about. There's a reason it's got "massacre" in its title:
 
-![](http://media.wizards.com/images/magic/daily/sf/nbvcrerdfghiksdfd3.jpg) 
+![](https://i.ormos.uk/57/9d/579d5e9e3d622e5841313528cf418295ee908f295be64fd7d3c6992f7b945eed.jpg)
 
   
 
 It hammers almost the entire board, making this take even stronger than the original Massacre's effect. But this isn't truly Phyrexian just yet. Check out that one word: opponents.
 
-![](http://media.wizards.com/images/magic/daily/sf/nbvcrerdfghiksdfd4.jpg) 
+![](https://i.ormos.uk/16/2e/162e23a354cc24f940595e44cdd524772ccbe008b2d515273696c7211d812bff.jpg)
 
   
 
 This wasn't arbitrary or an accident. In fact, laying the Great Work down on your opponents is for one specific reason:
 
-![](http://media.wizards.com/images/magic/daily/sf/nbvcrerdfghiksdfd5.jpg) 
+![](https://i.ormos.uk/8e/30/8e30d2744d6b155b0ccb0a8c0358085d7b91380c46934eb8610fa2641d64ba06.jpg)
 
   
 
@@ -294,7 +294,7 @@ Hide your creatures. Hide your lands. Hide your life 'cause they killin' *everyt
 
 The plan here is three staged: the first is to ramp up some mana. As you'll see in the next steps, we want to use permanents, preferably creatures, to generate black or green mana. A trio of Elf mana-makers (Llanowar Elves, Llanowar Dead, and Elves of Deep Shadow) works but you can substitute to flavor.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf127_3Cards1.jpg) 
+![](https://i.ormos.uk/6a/97/6a971bb2df54d54b87f43629694a4e3763ace4c5fbc8bf81db167e4dce3d8ea8.jpg)
 
   
 
@@ -384,7 +384,7 @@ Whether it's Massacre Wurm, Mogg Infestation, or even a lowly Marsh Casualties c
 
 While decks that are looking to make the most of Massacre Wurm can be built, one of the less sexy but still awesome features of our Phyrexian friend is that Massacre Wurm is a handy tool in a wide variety of decks. *Any* deck that will be looking to put opponents creatures into a graveyard stands to win out with the Wurm.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf127_card01.jpg) 
+![](https://i.ormos.uk/f9/c4/f9c43dcb9d7e86244ac75b8d4a232c96ab0f88905e41c159fe0ce8cc1f1f8b24.jpg)
 
   
 
@@ -392,7 +392,7 @@ One of my personal favorite decks to play is my Rhys the Redeemed [Commander de
 
 Fighting through waves of board sweeping—Day of Judgment, Wrath of God, Planar Cleansing, and another dozen or two spells—can be a tricky proposition. If you find the opportunity to play against me (or anyone else packing the token-producing heat) bringing Massacre Wurm to the fight is certainly one solid suggestion.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf127_card02.jpg) 
+![](https://i.ormos.uk/f3/14/f314467d0f213363a364e1778b559f57ff3e283c65b2bd84ae01b61d96280b81.jpg)
 
   
 
@@ -406,25 +406,25 @@ If you have your own Vampire brew you like to play, Massacre Wurm may be the per
 
 Butcher of Malakir and Nirkana Revenant also help in similar ways; you have choices about your choices!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf127_card03.jpg) 
+![](https://i.ormos.uk/48/6a/486a6c2836320c66f3bb7e35dd875f81d478a9db1b92cda738974876066fb395.jpg)
 
   
 
 One of the features (or drawbacks—not everyone loves the same things!) of [*Planechase*](https://web.archive.org/web/20130704094451/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/planechase/productinfo) is how often creatures end up bouncing in and out of play. Goldmeadow is a pretty interesting place that almost always leaves everyone up a few Goat tokens, and Sanctum of Serra *always* seems to come up whether it's wanted or not.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf127_card04.jpg) 
+![](https://i.ormos.uk/61/08/610829e7490bc1f67d88f3fdc59371d459b4ef34d6bd65f523e1def8af4b9890.jpg)
 
   
 
 Massacre Wurm fits right into the chaotic world of planes shifting; if you like running around the mall of the multiverse, dragging this piece of Phyrexia around with you may be just what you want!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf127_card05.jpg) 
+![](https://i.ormos.uk/6e/b1/6eb1b991a0fdb43142ea47414c528ddf272ed8ad7c4439fe47f0ef1553631130.jpg)
 
   
 
 While I suggested that earlier deck for use in *Archenemy*, many of you already have personal plans to be scheming already and that's *totally sweet*. Massacre Wurm can be a brutal deployment against a variety of decks (which, in sum, seems to be decks that I like to play) and is most definitely laid along the line of being villainous.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf127_card06.jpg) 
+![](https://i.ormos.uk/93/0f/930f8323c84f45cb03279fe34bb39f5a496668016c85ece46b48c74343311462.jpg)
 
   
 

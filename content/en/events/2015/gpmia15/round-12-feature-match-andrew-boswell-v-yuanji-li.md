@@ -65,7 +65,7 @@ Both Andrew Boswell and Yuanji Li came into Round 12 with a single loss. With a 
 
 On the play, Li started with a mulligan to six and cast a [Satyr Wayfinder](https://web.archive.org/web/20150308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder) on his second turn, followed by [Courser of Kruphix](https://web.archive.org/web/20150308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) numbers one and two, while Boswell was able to return fire with the quick and frightening curve of [Fleecemane Lion](https://web.archive.org/web/20150308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) into Anafenza the Foremost.
 
-![](http://media.wizards.com/2015/events/gpmia15/gpmia15_r12-2.jpg)  
+![](https://i.ormos.uk/da/72/da724319186f7ec2031defe54a7279f34e87533ec83b55c9799e4b08068eeb91.jpg)\
 *Li tries to make the best of an unfavorable board.*
 
 On his fourth turn, Boswell attacked both creatures into Li's board, putting a counter on the Lion and making two threats capable of beating through Li's board of enchantment creatures. “My blocks are so bad,” Li groaned. He put Wayfinder on chump-blocking duty in front of the Lion and both Coursers in front of the Abzan legend. Li winced as Boswell tapped two lands to cast [Valorous Stance](https://web.archive.org/web/20150308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valorous+Stance) and destroy  both Coursers.
@@ -80,7 +80,7 @@ Boswell pulled out a notebook with detailed sideboarding notes between rounds. �
 
 Li once again started with a mulligan in Game 2, while Boswell went deep in the tank as he reviewed a hand with four lands, [Hero's Downfall](https://web.archive.org/web/20150308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall), Anafenza, and a sideboard [Back to Nature](https://web.archive.org/web/20150308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Back+to+Nature). “I have certain rules about what I'll keep and what I won't, and I'm trying to decide how those apply,” he said. In the end he kept and they were off.
 
-![](http://media.wizards.com/2015/events/gpmia15/gpmia15_r12-3.jpg)  
+![](https://i.ormos.uk/11/31/113127ec0cc82db66cd6259c40018569abe438543cf95181260119acafe17d6c.jpg)\
 *Boswell's hand grew clogged with narrow sideboard cards early in Game 2.*
 
 An early [Thoughtseize](https://web.archive.org/web/20150308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) from Li took Boswell's lone threat in Anafenza and soon the Abzan Aggro player's hand became glutted with sideboard cards like [Murderous Cut](https://web.archive.org/web/20150308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut), [Drown in Sorrow](https://web.archive.org/web/20150308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drown+in+Sorrow) and [Back to Nature](https://web.archive.org/web/20150308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Back+to+Nature). Fortunately for him, Li's Sultai deck was slow to apply pressure.
@@ -89,7 +89,7 @@ After drawing another sideboard card in [Nissa, Worldwaker](https://web.archive.
 
 On his turn Li drew and played a [Rakshasa Deathdealer](https://web.archive.org/web/20150308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakshasa+Deathdealer), which began munching 2- and 4-point chunks out of Boswell's life total. Boswell had potential answers in hand with his Cut and Drown, but with Li carefully leaving open both pump and regeneration mana, he couldn't find an opening to deploy them.
 
-![](http://media.wizards.com/2015/events/gpmia15/gpmia15_r12-1.jpg)  
+![](https://i.ormos.uk/42/77/42777f0e20b5ac7b082514707166f2a286f18ac8d022d2aea118a9de0c67a77e.jpg)\
 *Boswell looked to swing the race with in his favor with his two copies of [Warden of the First Tree](https://web.archive.org/web/20150308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+First+Tree).*
 
 A pair of [Warden of the First Tree](https://web.archive.org/web/20150308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+First+Tree)s for Boswell allowed him to provide pressure of his own and Li, facing the prospect of the 1-drop Humans becoming race-swinging, lifelinking Spirit Warriors was forced to make a decision. With Boswell at 8, he tapped six mana, made his Deathdealer an 8/8 and swung for lethal damage.  But Boswell calmly pulled the [Murderous Cut](https://web.archive.org/web/20150308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut) he had been sitting on to the front of his hand and sent the enormous Cat Demon to the graveyard.

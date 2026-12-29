@@ -147,7 +147,7 @@ It's Liliana who notices Chandra walking in. "It isn't good news."
 
 "They're using it to invade the other planes." Kaya can't stand sitting anymore—she's up and pacing. "Moving whole armies. Weapons like we've never seen before. There's almost no one left on New Phyrexia but those machine nightmares. Soon they're going to be everywhere."
 
-![](https://media.wizards.com/2023/images/daily/JgzCw0mVsGcJ.jpg)
+![](https://i.ormos.uk/ae/8f/ae8f4ddef4ee7a48d693b690e960a1a4f15ec56d0735ea14db11a0f35fb90395.jpg)
 
 Art by: [Liiga Smilshkalne](https://web.archive.org/web/20230316000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Liiga%20Smilshkalne%22])
 
@@ -233,7 +233,7 @@ Kaya presses the heel of her palm against her eyes. She takes a breath. "I can't
 
 The others exchange looks. At least they're thinking about it. Liliana, for all her earlier protestation, hasn't left yet—she remains halfway between Chandra and the door. She understands, doesn't she? She must understand better than anyone here what this feels like. It's Kaya who speaks up next. "Chandra, I understand where you're coming from. Truly, I do. But you can't begin to understand what happened in New Phyrexia. This isn't something you can just blow in and solve without planning. We planned for it, and we barely made it out. I've been an assassin for years, and I almost lost my head in there. Nahiri dealt with Eldrazi; we lost her, too. If you go there, you aren't just going to die—you're going to have your flesh stripped off, your bones shaped into metal, and your mind warped to their sick worldview. Next time we see you you'll be telling us about the joys of being one with Phyrexia. Vivien's right—the best thing we can do is try to avoid losing anyone else. Once we're done here, you must return home to Kaladesh and tell people how to prepare. That's the best we can do for them."
 
-![](https://media.wizards.com/2023/images/daily/NUgjaeiPZIBs.jpg)
+![](https://i.ormos.uk/69/13/691344b9d2aa33333b31aa7e52c7267d9c6496dfe29404b6104e2479a4bac9b9.jpg)
 
 Art by: [Jorge Jacinto](https://web.archive.org/web/20230316000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Jorge%20Jacinto%22])
 
@@ -369,7 +369,7 @@ She'd tried to help Wrenn figure things out the way Nissa had helped her, but te
 
 "I am," she says. "The others were wrong—that tree *is* alive. I can hear his song from here. It's . . . distant, but pained. A howl without melody. He needs help, just as Teferi and the others do. If I were to ignore it, what sort of hero would I be? My own fright has little to do with it."
 
-![](https://media.wizards.com/2023/images/daily/1hBogNXyWJ4I.jpg)
+![](https://i.ormos.uk/0a/4a/0a4a75d5757fc2fe0b08876661d61cf5aae6a5347faeebcb1a5a53df46720591.jpg)
 
 Art by: [Kekai Kotaki](https://web.archive.org/web/20230316000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Kekai%20Kotaki%22])
 

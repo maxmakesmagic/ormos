@@ -91,7 +91,7 @@ render_recovery: []
 
 **Frank Kusumoto**: At the same time, in the military I was doing some stuff where they were having the same kind of problems. They would have tons of different messages coming in through message traffic and they were trying to figure out how to sort all these different messages and to give them to the different people who needed to do something with them. One message center might take in 5,000 messages a day. There was one guy sitting on the India desk and there were 40 messages that he might need to read, but the rest of them he didn't. Each different analyst at that time had to go through all 5,000 messages to find out which one he needed. That's really inefficient. And that's the same kind of thing I was looking at on Usenet—how do I get all the stuff in one place where I can look at it?
 
-![](http://media.wizards.com/2016/images/daily/cardart_EMA_Diminishing-Returns.jpg)
+![](https://i.ormos.uk/05/40/0540e5f4a9441f76deb4b46bcea6da97fec33c669bd173d4cd24ca26750842c2.jpg)
 
 [Diminishing Returns](https://web.archive.org/web/20160607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diminishing+Returns) | Art by [Greg Opalinski](https://web.archive.org/web/20160607000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Greg+Opalinski%22%5d)
 
@@ -127,7 +127,7 @@ In order to do that, he needed some kind of way to get people to come to his web
 
 **Frank Kusumoto**: My website started getting 3,000 or 4,000 hits a day. That might not sound like much, but that kind of traffic at the time—personal web spaces were not supposed to be getting several thousand hits a day. I got the bill one month and it was for $500. It was because I had used up some ungodly amount of traffic. I used up like one gigabyte of traffic or something like that. I looked into it, and opening my own domain and getting my own web address was gonna cost me like $150. So that's what I did.
 
-![](http://media.wizards.com/2016/images/daily/cardart_EMA_Enlightened-Tutor.jpg)
+![](https://i.ormos.uk/5f/89/5f89776d236c7f9ac6f60c2ccf54c9970b610fd88b82a4be4a3cd54da732e17e.jpg)
 
 [Enlightened Tutor](https://web.archive.org/web/20160607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlightened+Tutor) | Art by [Howard Lyon](https://web.archive.org/web/20160607000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Howard+Lyon%22%5d)
 
@@ -173,7 +173,7 @@ If I'm being truthful, I was mildly disappointed that it didn't generate much bu
 
 A lot of it was me just trying to prove that I was legit and that I didn't fluke into this. I felt like we had the right deck for the weekend and that I played it really well and earned it. So I wrote it all up for the Dojo, partially because that's what you did—that's what everyone did—and partially because I wanted the community to see me as a reasonably worthy PT champ. Probably in the back of my mind I was trying to talk myself into the idea that I was worthy too.
 
-![](http://media.wizards.com/2016/images/daily/cardart_EMA_Seal-of-Strength.jpg)
+![](https://i.ormos.uk/cc/ab/ccab85628a2219c5a8c9569ae5628f0ebbb4bb3203acde2eeb7532f79509299d.jpg)
 
 [Seal of Strength](https://web.archive.org/web/20160607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Strength) | Art by [Noah Bradley](https://web.archive.org/web/20160607000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Noah+Bradley%22%5d)
 
@@ -223,7 +223,7 @@ The idea was that you get [Dream Halls](https://web.archive.org/web/201606070000
 
 I had a sticky that was on top of my monitor, and it said something like "How can I make a link say everything that it needs to say?" There was another question under it, "How can I make it say more?"
 
-![](http://media.wizards.com/2016/images/daily/cardart_EMA_Deep-Analysis.jpg)
+![](https://i.ormos.uk/60/ab/60abcb0dac411d58ed6b53035f161334cb3e8b977d41917c62d220c16f768519.jpg)
 
 [Deep Analysis](https://web.archive.org/web/20160607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis) | Art by [Jesper Esjing](https://web.archive.org/web/20160607000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jesper+Esjing%22%5d)
 
@@ -263,7 +263,7 @@ The other deck I sent in involved the original printing of Tron lands, as they w
 
 **Zvi Mowshowitz**: People came along and said we can pay you more than this if you jump ship to our website. The idea of people getting paid to write was pretty new. If someone offers you $100 for a column instead of $50, that's a huge jump for someone in college. I wasn't earning a living and I could use some *Magic* card money. This is how we survive. I already knew this is what I wanted to do with my life—at least for a while. Wizards wasn't hiring, because Wizards is never hiring (until it is), and I knew it was gonna be a while and I needed money. It was hard to say no to that.
 
-![](http://media.wizards.com/2016/images/daily/cardart_EMA_Wall-of-Omens.jpg)
+![](https://i.ormos.uk/69/d4/69d436b020be52f09d6096b761aa3b706b7242602fe57051ef5440fe9858ed26.jpg)
 
 [Wall of Omens](https://web.archive.org/web/20160607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Omens) | Art by [James Paick](https://web.archive.org/web/20160607000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Felix%22%5d)
 

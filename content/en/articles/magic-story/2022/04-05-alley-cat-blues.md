@@ -78,7 +78,7 @@ render_recovery: []
 ---
 Kitt shouldered the leather bag, felt the vials of Halo shifting under her jacket, and asked herself how she'd gotten into this mess in the first place—her, just a small-time subway busker crooning for spare change.
 
-![](https://media.wizards.com/2022/images/daily/1AaDmB8dVs.jpg)
+![](https://i.ormos.uk/71/64/716426c6c58c88aa4389f5988272995adc48797a4fe75e9abe61fb64e739aecc.jpg)
 
 Art by: [Thomas Stoop](https://web.archive.org/web/20220405000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Thomas%20Stoop%22%5D)
 
@@ -104,7 +104,7 @@ She accepted the card with a polite purr, wishing it were cold hard cash instead
 
 "Boss Jetmir!" Kitt exclaimed, shocked into losing her cool.
 
-![](https://media.wizards.com/2022/images/daily/28Zn6afa4z.jpg)
+![](https://i.ormos.uk/62/fe/62febc0f9e9ab4278b61881e1deabfb4ca47fef2c5b09ef3362d6cbc485c0397.jpg)
 
 Art by: [Ryan Pancoast](https://web.archive.org/web/20220405000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ryan%20Pancoast%22%5D)
 
@@ -174,7 +174,7 @@ A big, muscle-bound viashino wearing the coal cap of the Riveteers ducked throug
 
 "That's a boiler!" the devil muttered. One of his maids hushed him before the Riveteer heard the rude nickname and took offense.
 
-![](https://media.wizards.com/2022/images/daily/bs63CW0GVt.jpg)
+![](https://i.ormos.uk/d7/70/d770df1f383b91eaf590417befe7be5f012844edbbc798b3fcf488cb6a740513.jpg)
 
 Art by: [Andreas Zafiratos](https://web.archive.org/web/20220405000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Andreas%20Zafiratos%22%5D)
 
@@ -274,7 +274,7 @@ The stained-glass and beetle-shell sugar candy shop sat two blocks away from the
 
 She sashayed in to find a customer browsing a rack of taffy. A short devil was seated behind a counter, a peppermint whip of a man. He had slicked-back pomaded hair to match his horns, a nose that had been broken once too often, and a jeweler's glass in place of his right eye.
 
-![](https://media.wizards.com/2022/images/daily/6WcZUVtSeG.jpg)
+![](https://i.ormos.uk/5f/f5/5ff5e086c61738ededc0e7d37a8e4ff7e164417c624dd50ed8990abdcd3d372f.jpg)
 
 Art by: [Johannes Voss](https://web.archive.org/web/20220405000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Johannes%20Voss%22%5D)
 
@@ -302,7 +302,7 @@ The gown was gone, sure. But she still had her voice and her performance to make
 
 Jacket flapping, Kitt raced from Mezzio Station, slipping and sliding and elbowing her way through the crowds on the after-work streets. Rich scents spilled from restaurants welcoming folk in for evening appetizers. Clerks and barristers laughed too obviously over drinks at fashionable bars. She had no watch, no way to know the time and no time to detour to one of the clock pillars set in the squares. She just ran and panted up to the backstage door of the Vantoleone just as it opened and a stolid doorman in Cabaretti colors stepped out.
 
-![](https://media.wizards.com/2022/images/daily/c5l125KvmW.jpg)
+![](https://i.ormos.uk/f3/70/f3709fa7176d331c86715d00f35fbe927480e975c730db6bce6d5fd27b383c07.jpg)
 
 Art by: [Bud Cook](https://web.archive.org/web/20220405000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Bud%20Cook%22%5D)
 
@@ -374,6 +374,6 @@ Cabaretti, here we come. She was in. No longer a street cat, Miss Kitt Kanto was
 
 From the rafters above, the pigeons cooed.
 
-![](https://media.wizards.com/2022/images/daily/Lrex9RchVy.jpg)
+![](https://i.ormos.uk/92/91/92917c488f99dba087e2b09b616dd670985593e7dfaf5ba621d54b85b1cff11f.jpg)
 
 Art by: [Fariba Kamseh](https://web.archive.org/web/20220405000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Fariba%20Kamseh%22%5D)

@@ -69,7 +69,7 @@ archive_source:
   sha256: 53ab1e2b8835735afa7b0998a9f3386d499da07eafa8f65ed38206eb5723bd7b
 render_recovery: []
 ---
-![](http://media.wizards.com/2015/images/daily/KeyArt_vQqf7vOH8J.jpg)
+![](https://i.ormos.uk/9e/d8/9ed83b2d4dd655d4221a84b0476c50063633cf53219d16a12a71ae9a52497176.jpg)
 
 Art by [Chase Stone](https://web.archive.org/web/20150701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase+Stone%22%5d)
 
@@ -83,7 +83,7 @@ Kytheon must have made a face when presented with this detail. “Try to underst
 
 “You’re in here because you make a poor thief, who was caught for stealing rotten vegetables and a handful of coins. I’m in here for brawling. We’re not killers. So just watch out is all I’m saying.” Drasus had shrugged as though nothing could be done.
 
-![](http://media.wizards.com/2015/images/daily/cardart_N108LBch1A.jpg)
+![](https://i.ormos.uk/3c/36/3c3616962b4f28533d0db529b45c911e763b2356b18e6fc545b69a3ec88bfb58.jpg)
 
 Art by [Zack Stella](https://web.archive.org/web/20150701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zack+Stella%22%5d)
 
@@ -107,7 +107,7 @@ The other guards corralled Kytheon and the new prisoners to an enormous six-spok
 
 Kytheon felt a shove at his back, and he took his position at the crank beside the other new prisoners. The wooden beam felt smooth beneath his hands, where countless hands had pushed against the constant resistance of endless barrels of water being hoisted from the river in the valley below to the polis of Akros perched on the cliff above. This was what prison meant. Labor and captivity. He was to be a beast of burden. It was not unlike Akroan hoplite training, Kytheon reflected, smiling to himself. *Making the body like marble,* they called it—a daily regimen of running and hauling heavy objects. But that was when he was to be a soldier. When he was a kid. That was before he was expelled from the army, before he was an Irregular, before he was a thief, and before he was a prisoner.
 
-![](http://media.wizards.com/2015/images/daily/cardart_4J2DTeUFUH.jpg)
+![](https://i.ormos.uk/fd/8b/fd8bf60fa974e738112bf7c174e47b3412138693499bccf6826a2841f636f50a.jpg)
 
 Art by [Willian Murai](https://web.archive.org/web/20150701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Willian%20Murai%22%5d)
 
@@ -147,7 +147,7 @@ There was a roar of agony as the thug reeled back. In an instant, Kytheon was on
 
 Kytheon smiled. A surge of energy welled in him, and he forgot about his sore muscles and grumbling belly. This was his element—the fight.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ttvJUR24kw.jpg)
+![](https://i.ormos.uk/1b/2d/1b2dd5a9c86efb8f8a82c2369a9858a088dae62c8f9d2b22478771729f5bccf3.jpg)
 
 Art by [Eric Deschamps](https://web.archive.org/web/20150701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 
@@ -189,7 +189,7 @@ When the thirteen-year-old kid saw the guards descending on him, he slumped to t
 
 Kytheon stood before the warden, bound in iron at the wrists, a pleased smile stretched across his face. Hixus waved his hand, and the two guards who had escorted the young prisoner turned and left Kytheon and the warden alone.
 
-![](http://media.wizards.com/2015/images/daily/cardart_aKs5KXcNkw.jpg)
+![](https://i.ormos.uk/e2/f9/e2f9c6a250462c7d701139e7d7cbc4a17673174b2713fcd63e5909f89404f0be.jpg)
 
 Art by [Chris Rallis](https://web.archive.org/web/20150701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rallis%22%5d)
 
@@ -211,7 +211,7 @@ Kytheon didn’t answer.
 
 It was the warden’s turn to smile. “Ah, the Irregulars. Protectors of the Quarter. *Kytheon’s* Irregulars.”
 
-![](http://media.wizards.com/2015/images/daily/cardart_OzZNDjqR41.jpg)
+![](https://i.ormos.uk/31/d4/31d42cb9c014a2b39ff588db4a282cbb52a35a75ff440d41c184fbc407b136b5.jpg)
 
 Art by [Mark Winters](https://web.archive.org/web/20150701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mark+Winters%22%5d)
 
@@ -285,7 +285,7 @@ Kytheon charged.
 
 Hours later, Kytheon lamented, he had gained no ground. Each of his charges were abbreviated by chains of brilliant white energy that erupted from the ground to shackle his limbs, or by lashes of luminescent magic that pushed his limbs just enough to interrupt his gait and send him tumbling to the dirt. There could be no progress. The keys were infinitely far from his grasp, and with each fruitless exertion, they edged even farther away.
 
-![](http://media.wizards.com/2015/images/daily/cardart_CG3pPyDwHt.jpg)
+![](https://i.ormos.uk/95/07/95075e787c4adf8a3f4e67ba4234c1bf9da4bb69f941de35871bf6dca24c170d.jpg)
 
 Art by [Chris Rallis](https://web.archive.org/web/20150701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rallis%22%5d)
 
@@ -317,7 +317,7 @@ Half a dozen escape attempts later, Kytheon took to his training. It complimente
 
 Every morning, Kytheon the student was awakened before dawn to join Hixus in the gymnasium, and every afternoon, the irons that bound his wrists were replaced and Kytheon the prisoner rejoined the others at the Waterfall of Akros. He benefited from both activities. Hieromancy strengthened his mind, and turning the great crank strengthened his body.
 
-![](http://media.wizards.com/2015/images/daily/cardart_IvbadqCHQNL.jpg)
+![](https://i.ormos.uk/76/9f/769f9df9a707d5d3f32335c93c9eaab7c4b3caeade95c5c92fb35b8d0c2bb9e7.jpg)
 
 Art by [Chris Rallis](https://web.archive.org/web/20150701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rallis%22%5d)
 
@@ -379,7 +379,7 @@ Kytheon yelled out in pain, but the yell turned into a roar. He wrapped both arm
 
 Before the harpy could find its feet, Kytheon summoned forth from the ground a set of brilliant white chains to bind the monster.
 
-![](http://media.wizards.com/2015/images/daily/cardart_WZz5IjisiK.jpg)
+![](https://i.ormos.uk/e0/a6/e0a6711659f0edea3e3747638ef4cd9ad3e556f49594b4e8233fd7e70e41f985.png)
 
 Art by [Igor Kieryluk](https://web.archive.org/web/20150701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Igor+Kieryluk%22%5d)
 
@@ -453,7 +453,7 @@ The great wooden gates moaned as their hinges gave to the power of the cranks th
 
 The first cyclops came charging down the causeway as the gates began to creak closed. It was a thing of raw anger and unrelenting hunger, its single eye fixed on the gate behind the Irregulars. It had a disproportionately large mouth that frothed as it ran, sending globules of foamy saliva in all directions. This was a mouth that could swallow a person whole.
 
-![](http://media.wizards.com/2015/images/daily/cardart_cdNAnEMm1.jpg)
+![](https://i.ormos.uk/a5/95/a59526e7f621a7b61ba1df413cfa90af9786097581d15258bbd20e7071af62b0.jpg)
 
 Art by [Raymond Swanland](https://web.archive.org/web/20150701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raymond+Swanland%22%5d)
 
@@ -471,7 +471,7 @@ Kytheon dragged his sword across its throat.
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_dc4BSfWW07.jpg)
+![](https://i.ormos.uk/67/21/6721d16a515030145cb20cbcdd34f8b53d6bbc0e5dffadb363d6373b5677defd.jpg)
 
 Art by [Adam Paquette](https://web.archive.org/web/20150701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Adam+Paquette%22%5d)
 
@@ -505,7 +505,7 @@ To his surprise, a man greeted him on the other side. The man had a powerful fra
 
 The man lowered the tip of his spear to the ground and the shift in light brought out the detail of the statue, which Kytheon recognized as a marble replica of the man.
 
-![](http://media.wizards.com/2015/images/daily/cardart_2I2ympNB3W.jpg)
+![](https://i.ormos.uk/e6/ef/e6eff649cd2156b793857f8c444acd1bef44936e8a7a309a92b18fe9de1baa00.jpg)
 
 Art by [Raymond Swanland](https://web.archive.org/web/20150701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raymond+Swanland%22%5d)
 
@@ -533,7 +533,7 @@ Kytheon was sprinting. Beneath his feet, the cracked, barren earth flew past. Hi
 
 Heavy footfalls, one for every half-dozen of his, shook the ground behind him, kicking up clouds of dust. Killing a titan was no easy task, but Kytheon had clearly made an impression on Erebos’s servant. Kytheon glanced at the sticky, black blood that clung to the tip of his sun-touched spear, and risked a look over his shoulder. His vision was filled by the titan’s frame.
 
-![](http://media.wizards.com/2015/images/daily/cardart_TZj78Idk1V.jpg)
+![](https://i.ormos.uk/c4/17/c4177563fdc0002708b8cc833e6d494d80f99960aa93609e3503a61fbe2eb14d.jpg)
 
 Art by [Peter Mohrbacher](https://web.archive.org/web/20150701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Peter+Mohrbacher%22%5d)
 
@@ -557,7 +557,7 @@ Three Irregulars emerged from hiding to join Drasus. They had ropes that ended i
 
 Olexo, the youngest among them, cast his rope over the titan’s thick forearm, and the hook sank into pallid flesh. The others followed his lead, and when the titan broke free of Kytheon’s hold, the Irregulars yanked on their ropes. The titan wobbled off balance. Enraged, it whirled its flail around its head, clearly eager to be rid of such annoyances.
 
-![](http://media.wizards.com/2015/images/daily/cardart_6SUOVi7qNx.jpg)
+![](https://i.ormos.uk/f6/e7/f6e72ee42d94440462b2dc38c99440ab072fd228d4c47cbede90dc0cbf3b883e.jpg)
 
 Art by [Karl Kopinski](https://web.archive.org/web/20150701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karl+Kopinski%22%5d)
 
@@ -585,7 +585,7 @@ The light lingered for a while, and when it died down, it took a moment for Kyth
 
 Color slowly seeped back into his surroundings. He looked down, inspecting where the spear made contact. No damage, but he noticed flecks of red. He moved a hand to wipe them, and saw that the back of it was splattered red too—both hands were. But if it wasn’t his blood….
 
-![](http://media.wizards.com/2015/images/daily/cardart_fFvacbJZF2.jpg)
+![](https://i.ormos.uk/4c/a8/4ca88a46b95b05948fdea0ae70a84c1e68acaec0a883e739b6c2b864634e0d88.jpg)
 
 Art by [Winona Nelson](https://web.archive.org/web/20150701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Winona+Nelson%22%5d)
 
@@ -629,7 +629,7 @@ A lion’s face.
 
 Kytheon stumbled backward at the revelation, throwing his arms up defensively. The lion made no movement, and after a moment, Kytheon lowered his arms. He saw that the lion was barded like a warhorse, and atop a saddle sat a rider encased in armor like none Kytheon had ever seen. It covered the rider from head to toe, and where it caught the sun it gave off a brilliant gleam.
 
-![](http://media.wizards.com/2015/images/daily/cardart_TmiKeLNWv9.jpg)
+![](https://i.ormos.uk/dc/59/dc5902f530ffa23622ab7667cff98ee649a17d746e0ef846c82a7f976aaf9794.jpg)
 
 Art by [Anastasia Ovchinnikova](https://web.archive.org/web/20150701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Anastasia+Ovchinnikova%22%5d)
 
@@ -647,6 +647,6 @@ Beyond the knights he saw a woman descending from the air, held aloft on two win
 
 In that moment, Kytheon knew that he had left Theros, his home, behind. His Irregulars were gone—a pain he brought with him. His ordeal had only begun.
 
-![](http://media.wizards.com/2015/images/daily/cardart_bEB11vu5wT.png)
+![](https://i.ormos.uk/ac/61/ac61c19ae4c878917acd0d4ca042c63ecf1352e87435b18af939cf14733df1a8.png)
 
 Art by [Willian Murai](https://web.archive.org/web/20150701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Willian%20Murai%22%5d)

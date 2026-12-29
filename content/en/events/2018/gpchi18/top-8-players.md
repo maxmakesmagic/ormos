@@ -54,11 +54,11 @@ render_recovery: []
 ---
 After fifteen rounds of Swiss, who were the eight players who rose to the top?
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_Top8.jpg)
+![](https://i.ormos.uk/43/fc/43fc1543c193ce068caa932c40e74a0601d861ccc4d029e2e6793142a42f24d0.jpg)
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_01nanba_big.png)
+![](https://i.ormos.uk/03/74/03748271575a342681b68bf3b43ad969be7aa9fec4a1ac271ee318ae009e819a.png)
 
 **Name:** Naoya Nanba
 
@@ -90,7 +90,7 @@ Sleep! It is such a great finisher!
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_02yang_big.png)
+![](https://i.ormos.uk/ea/e0/eae01e13238e4278b70e87b4f6a6c6c32d5da9e47db1b4510390288a4979bd56.png)
 
 **Name:** Chen Yang
 
@@ -122,7 +122,7 @@ Topdecking [Lightning Strike](https://web.archive.org/web/20180722000000/https:/
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_03yashiro_big.png)
+![](https://i.ormos.uk/32/85/328514a62f8f4af32b91fc93d2f57753a264964471641c3260295ad2fb8e9eba.png)
 
 **Name:** Kazuki Yashiro
 
@@ -150,7 +150,7 @@ Today! This is my best result I have ever achieved.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_04zhi_big.png)
+![](https://i.ormos.uk/4d/e1/4de17bdadc748312a947f7f0d36af992a48eff227c499b84551187bc29481bf9.png)
 
 **Name:** Zhi Yimin
 
@@ -182,7 +182,7 @@ Finding my wife! She wholeheartedly supports my decision to play *Magic* profess
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_05kawasaki_big.png)
+![](https://i.ormos.uk/5b/38/5b38492ad7367bab117f29f2d85fd6075596fe3e39e79933d1d7528544b83fe6.png)
 
 **Name:** Keita Kawasaki
 
@@ -214,7 +214,7 @@ In the past, I used to work for a company with a bunch of old *Magic* friends. T
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_06kobayashi_big.png)
+![](https://i.ormos.uk/37/eb/37eb5169d2aa786e2f45b9d1d245ddb178a08cd33e748de08979ae92f274c661.png)
 
 **Name:** Ryohei Kobayashi
 
@@ -246,7 +246,7 @@ It's all about Chiba! Grand Prix Chiba 2016 was the first time I made Day 2 at a
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_07Salvador_big.png)
+![](https://i.ormos.uk/6d/a0/6da0b59d6f15389daae979f7d48aec5b19f17c9c9ff9028d43f03ef07e1f4489.png)
 
 **Name:** Guillem Salvador Arnal
 
@@ -278,7 +278,7 @@ All those trips with great friends from our *Magic* world.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpchi18/gpChiba2018_Day2_08hagiwara_big.png)
+![](https://i.ormos.uk/91/d1/91d19e8a2a2699fd397e536981558a6d734203039950b81db0734004e153d351.png)
 
 **Name:** Genta Hagiwara
 

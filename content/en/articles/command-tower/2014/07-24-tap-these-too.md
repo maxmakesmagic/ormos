@@ -67,7 +67,7 @@ render_recovery:
 ---
 Themes and mechanics are a mixed bag in Commander. On one hand, following a theme or mechanic through to its natural conclusion expedites an already complex deck-building process. Finding 60, 70, or more unique cards for a Commander deck can be tough, so looking down the lines of cards with [Elf as a subtype](https://web.archive.org/web/20140724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&subtype=+[%22Elf%22]) or ["token"](https://web.archive.org/web/20140724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&text=+[%22token%22]) in its text box narrows the field considerably.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_chiefengineer.jpg)
+![](https://i.ormos.uk/06/42/0642883882304c71ec29c1c3dcbdbdb6ef431df13e843b74a4660a1e41b078e4.jpg)
 
 [Chief Engineer](https://web.archive.org/web/20140724000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chief+Engineer) | Art by [Steve Belledin](https://web.archive.org/web/20140724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Steven+Belledin%22])
 

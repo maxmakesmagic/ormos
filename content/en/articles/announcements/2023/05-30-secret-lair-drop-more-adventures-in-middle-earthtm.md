@@ -62,7 +62,7 @@ render_recovery: []
 ---
 *Secret Lair* has partnered with Middle-earth Entertainment on a new drop based on the 1978 animated fantasy film *The Lord of the Rings*. The *More Adventures in Middle-earth*™ drop revisits the classic movie directed by Ralph Bakshi from the screenplay by Chris Conkling and Peter S. Beagle based on the J.R.R. Tolkien novel *The Lord of the Rings*.
 
-![Art From The Lord of the Rings](https://media.wizards.com/2023/images/daily/2nsdyw947sWE.png)
+![Art From The Lord of the Rings](https://i.ormos.uk/e5/0d/e50d7e9a63a9d0c87ef85f34b09dfdee78e133318204a2da604a6c0280e82bde.png)
 
 **Contents**:
 

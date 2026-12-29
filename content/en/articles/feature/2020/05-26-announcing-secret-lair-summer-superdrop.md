@@ -107,7 +107,7 @@ Ahh, summer has finally come to the Northern Hemisphere. The sun is shining, bir
 
 That's right, the time has come to unveil the *Secret Lair*: Summer Superdrop!
 
-![Summer Superdrop family shot](https://media.wizards.com/2020/images/daily/SummerSuperdrop_Lineup.jpg)
+![Summer Superdrop family shot](https://i.ormos.uk/f4/9f/f49f7ae148744399b704a98071bd713af552f6467b4c2906b00431932105fc01.jpg)
 
 Now, you may be wondering what a "superdrop" is. If you've been with us since way back in December 2019, I'm sure you remember the very first group of *Secret Lair* drops we released back-to-back-to-back in rapid-fire succession. That's a superdrop! The *Secret Lair Drop Series* is built around 24-hour flash releases, and superdrops are our marquee moments—our let's-blow-the-roof-off extravaganzas where we bring a whole bunch of different drops together and really showcase the wide range of exciting *Secret Lair* weirdness.
 
@@ -117,7 +117,7 @@ So, what's in these drops? Scroll down to see!
 
 # *FULL SLEEVES: THE TATTOO PACK*
 
-![Tattoos product shot](https://media.wizards.com/2020/images/daily/SummerSuperdrop_FullSleeves.jpg)
+![Tattoos product shot](https://i.ormos.uk/7f/6b/7f6b249665ce544b52542141ec97f7e7b875c38246a7389cde2251c5d1c5eaa4.jpg)
 
 **On sale**: June 1, 9 a.m. PT – June 2, 9 a.m. PT
 
@@ -138,7 +138,7 @@ We sat some classic cards down in the chair, and they emerged with some rad new 
 
 # *CAN YOU FEEL WITH A HEART OF STEEL?*
 
-![CYFWAHOS product shot](https://media.wizards.com/2020/images/daily/SummerSuperdrop_CYFWAHOS.jpg)
+![CYFWAHOS product shot](https://i.ormos.uk/69/fc/69fc3c7ee5119734ebd2636a0f48f9b3e2503cf3fad4812e37a7d77e0b3b0a01.jpg)
 
 **On sale**: June 2, 9 a.m. PT – June 3, 9 a.m. PT
 
@@ -163,7 +163,7 @@ We were. . .we were able to unplug them in time. But we couldn't stop them from 
 
 # *THE PATH NOT TRAVELED*
 
-![The Path Not Traveled product shot](https://media.wizards.com/2020/images/daily/SummerSuperdrop_PathNotTraveled.jpg)
+![The Path Not Traveled product shot](https://i.ormos.uk/29/a6/29a6ea4574608ffc2e6a94daa559ea66e1ed34f20c64e1ae060c6e32ddb2eb7e.jpg)
 
 **On sale**: June 3, 9 a.m. PT – June 4, 9 a.m. PT
 
@@ -183,7 +183,7 @@ Being a Planeswalker comes with heavy responsibilities. What would happe
 
 # *MOUNTAIN, GO*
 
-![Mountain, Go product shot](https://media.wizards.com/2020/images/daily/SummerSuperdrop_MountainGo.jpg)
+![Mountain, Go product shot](https://i.ormos.uk/9c/fe/9cfe513470a84f8a1bfff491877057a7e562b375d9b1d9ff3ac5a5f231a4b37a.jpg)
 
 **On sale**: June 4, 9 a.m. PT – June 5, 9 a.m. PT
 
@@ -200,7 +200,7 @@ This drop celebrates the quintessential red spell: the humble and efficient [Lig
 
 # *ORNITHOLOGICAL STUDIES*
 
-![Ornithological Studies product shot](https://media.wizards.com/2020/images/daily/SummerSuperdrop_OrnithologicalStudies.jpg)
+![Ornithological Studies product shot](https://i.ormos.uk/8e/40/8e40a1765aa0fdfdc0999ce4ce23d41e2caaf47527f9fed2d9c3e1b4b11e480f.jpg)
 
 **On sale**: June 5, 9 a.m. PT – June 6, 9 a.m. PT
 
@@ -223,7 +223,7 @@ Of all of *Magic*'s fictional creatures, Birds are far and away the most popular
 
 What's cooler than getting your hands on all five drops in one easy package? Getting all five drops *and* a special bonus—a non-foil enemy fetch land! That's right, we've gone and made the Summer Superdrop even more fetching. (Thank you, thank you, we'll be here all. . .until June 15.)
 
-![Fetch land image](https://media.wizards.com/2020/images/daily/SummerSuperdrop_Bundle.jpg)
+![Fetch land image](https://i.ormos.uk/a2/69/a269173c987cbf8a99f696af6f94191ab990fa609c1211f495081976c8f276bf.jpg)
 
 The bundle will be available June 1–15, sticking around for a bit after the individual drop days end in case you miss a drop or can't make up your mind quite fast enough for those 24-hour timers. But don't wait too long! Once the bundle is gone, the sun will have truly set on the Summer Superdrop.
 

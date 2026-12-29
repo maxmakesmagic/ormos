@@ -61,7 +61,7 @@ render_recovery:
 ---
 Nearly 1,500 players showed up in Madrid to test their mettle in Standard at the last Constructed Grand Prix of 2016. As always, the first prize of $10,000, 8 pro points, and a glorious trophy were up for grabs, along with cash prizes for the Top 64 and Pro Tour invitations for the Top 8.
 
-![](http://media.wizards.com/2016/events/gpmad16/Day-1-Opening-Header.jpg)
+![](https://i.ormos.uk/f3/8b/f38b73948ed29705eab431e91eccecff254e28717606572f71ee22d3862bd1a4.jpg)
 
 Let's take a look at what to expect from Standard this weekend.
 

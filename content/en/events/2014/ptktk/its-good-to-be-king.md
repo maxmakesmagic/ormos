@@ -62,7 +62,7 @@ Dezani was the inaugural King of the Hill at Pro Tour *Born of the Gods*, but by
 
 That brought Floch back to Pro Tour *Khans of Tarkir* as the reigning king, and he opened the tournament at the King of the Hill table.
 
-![](http://media.wizards.com/2014/events/ptktk/floch_koth.jpg)
+![](https://i.ormos.uk/88/58/88584ee9fbc6d180e1bf76b71c67774b421f7cbb04acd3b3881c05f0ce355de3.jpg)
 
 *Floch started off the weekend as the King of the Hill, courtesy of his win at Pro Tour *Magic 2015*.* 
 

@@ -96,7 +96,7 @@ Sweden's Joel Larsson has been making a name for himself ever since he burst ont
 
 However, he was going up against a deck and a person from which it would be hard to steal anything. Bram Snepvangers and his Orzhov Midrange deck were Larsson's proverbial monsters. A Hall of Famer with the same amount of Pro Tour top finishes as Larsson has Grand Prix top finishes. Certainly Larsson had played imposing figures like Snepvangers before, still early in his *Magic* career, Larsson can't be too used to beating Hall of Famers quite yet. Snepvangers is playing an emerging white-black archetype that uses [Underworld Connections](https://web.archive.org/web/20131010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections) and early disruption to power into a strong mid- to late-game with [Desecration Demon](https://web.archive.org/web/20131010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon), [Alms Beast](https://web.archive.org/web/20131010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alms+Beast), and [Obzedat, Ghost Council](https://web.archive.org/web/20131010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obzedat%2C+Ghost+Council).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/r4_larssen_snep.jpg)
+![](https://i.ormos.uk/63/08/630819ea73e415180c7adee8f0a7a7bb568ee210df5fe0f687a37cf6db6c6405.jpg)
 
   
 *Joel Larssen's unconventional choice of deck for the weekend, Dark Skies, caught Hall of Famer Bram Snepvangers off-guard within the first few turns.* 
@@ -115,7 +115,7 @@ Though the decks are divergent, the first game started similarly with tap scry l
 
 The game continued, and Snepvangers' early plays were [Underworld Connections](https://web.archive.org/web/20131010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections) and drawing off [Underworld Connections](https://web.archive.org/web/20131010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections). Larsson tried to build up devotion for the [Master of Waves](https://web.archive.org/web/20131010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) in his hand. He kept up [Syncopate](https://web.archive.org/web/20131010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate) with X as 1 every turn he could. When Snepvangers cast [Tithe Drinker](https://web.archive.org/web/20131010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tithe+Drinker), Larsson recalled the earlier remark: "I didn't expect that either." Snepvangers smiled.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/r4_snep.jpg)
+![](https://i.ormos.uk/36/a9/36a9f2d9ea6c20be34aff765ef9a10c19098cfe032596b9f069b2a0dc624a1ec.jpg)
 
   
 *Snepvangers' deck also had some unexpected surprises for his opponent.* 
@@ -136,7 +136,7 @@ Larsson anticipated [Thoughtseize](https://web.archive.org/web/20131010000000/ht
 
 "Hmm." That was Snepvangers when a second Thassa was ripped from the top. He cast [Sin Collector](https://web.archive.org/web/20131010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sin+Collector) to take [Syncopate](https://web.archive.org/web/20131010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Syncopate), and Larsson was left with Bident and the top of his deck. Luckily for the Swede, Snepvangers had only [Underworld Connections](https://web.archive.org/web/20131010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections) to find gas, and no actual gas yet.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/r4_larssen.jpg)
+![](https://i.ormos.uk/91/80/9180f4afdf32fb1b1a96265634b739879907514cbc9994aea17f4c82addfc5f2.jpg)
 
   
 *Larssen hopes to recover from multiple forms of hand disruption with a powerful blue artifact.* 

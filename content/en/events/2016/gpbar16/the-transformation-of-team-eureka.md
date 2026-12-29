@@ -76,7 +76,7 @@ The precise cast changed around based on who was qualified, but the core players
 
 This connection between Scandinavian players and the German-Austrian-Hungarian group remained in place for Pro Tour *Dragons of Tarkir* in Brussels. There, the motley crew of Nico Bohny, Lars Dam, Martin Dang, Immanuel Gerschenson, Nicolai Herzog, Bernhard Lehner, Martin Müller, Tamas Nagy, David Reitbauer, Christian Seibold, and Lukas Tajak banded together, and their efforts led Martin Dang to the first-place trophy. 
 
-![](http://media.wizards.com/2016/events/gpbar16/gpbar16_eureka_dang.jpg)
+![](https://i.ormos.uk/28/8c/288c8f16cda6bec74b493d2742ce55a5f1c8cb61677b992033c64c6a851eb097.jpg)
 
 The team at that point was called Thommo Thommo Thommo, which was a reference to Tamas Nagy's nickname. As Martin Müller explained to me, it was on Thommo’s Magic Online account that they discovered the power of the Atarka Red deck, and everyone kept yelling "Thommo Thommo Thommo, we got three Thommo tokens!" when a [Hordeling Outburst](https://web.archive.org/web/20160417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst) was cast. They surely had a lot of fun, but the testing process was not all that serious, and the tournament seemed like more of an afterthought.
 
@@ -88,7 +88,7 @@ For Pro Tour *Magic Origins* in Vancouver, things got a bit more organized, and 
 
 Martin Müller told me something that indicated how the testing process had become more structured and focused: "Rather than just play a bunch of random games, we started from the realization that [Jace, Vryn's Prodigy](https://web.archive.org/web/20160417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy) was a really strong card, so all of our testing revolved around how to beat it." They found Mono-Red with [Searing Blood](https://web.archive.org/web/20160417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blood), held a lengthy meeting on the day before the tournament to figure out the last couple of slots in the deck, and it worked out like a charm, with Joel Larsson claiming another trophy for the team.
 
-![](http://media.wizards.com/2016/events/gpbar16/gpbar16_eureka_larsson.jpg)
+![](https://i.ormos.uk/9b/cf/9bcf431c95d7a70a33d9fad4293587170ad2dabba93f492046a80e91ff011e7f.jpg)
 
 **Team EUreka** 
 

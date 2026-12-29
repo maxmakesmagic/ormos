@@ -69,7 +69,7 @@ render_recovery:
 ---
 There is one challenge in Commander that stands above all others: Building a new deck from scratch.
 
-![](http://media.wizards.com/2014/images/daily/cardart_zombiefanboy.jpg)
+![](https://i.ormos.uk/41/f1/41f116f9a88a5a5068b872d5e28ee14a10c6dc511a960507ae033f07256df639.jpg)
 
 [Zombie Fanboy](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Fanboy) | Art by [Matt "I'm your Boy" Cavotta](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Matt+Cavotta%22%5D)
 

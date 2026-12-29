@@ -217,6 +217,6 @@ While there isn't a specific story spotlight card from the *The Lost Caverns of 
 
 Thanks to the Omenpaths, they can continue to travel the Multiverse—together.
 
-![](https://media.wizards.com/2023/images/daily/ot271aojz6px.png)
+![](https://i.ormos.uk/16/8a/168ab4209a1479f86482a5881c5d3c7a627f78a01d2ac9d8df6745d9c050b745.png)
 
 Art by: [Kieran Yanner](https://web.archive.org/web/20231102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Kieran%20Yanner%22])

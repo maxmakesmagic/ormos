@@ -65,7 +65,7 @@ When I asked players what has affected the Legacy metagame the most in the last 
 
 When the deck does what it's supposed to, like putting [Griselbrand](https://web.archive.org/web/20160611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand) or [Emrakul, the Aeons Torn](https://web.archive.org/web/20160611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn) onto the battlefield as early as turn one, it's hard to argue against that statement. As I approached Anghelescu in the fourth round, he just wrapped up casting a second turn [Show and Tell](https://web.archive.org/web/20160611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell), put [Omniscience](https://web.archive.org/web/20160611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omniscience) into play, and cast Emrakul with it. A simple task it may seem, but what Anghelescu had done was to update and improve the classic Sneak and Show deck.
 
-![](http://media.wizards.com/2016/events/gppra16/PRA_sneak1.jpg)  
+![](https://i.ormos.uk/9e/e6/9ee6c5684524df57977bd7487abd398e4633df186c030a0e29f3c91a155df820.jpg)\
 *Jonathan Anghelescu* 
 
 "I tested Sneak and Show, and it felt weak against Eldrazi. They have Endbringer and Karakas, which are both tough to beat. I also felt like the deck had problems with [Containment Priest](https://web.archive.org/web/20160611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Containment+Priest), and in the end the new version is much harder to hate out, which is one of the reasons why I like it more," he said.
@@ -80,7 +80,7 @@ Whether it's surprising an Infect opponent with [Sudden Shock](https://web.archi
 
 "Although I'm not considering to play it myself, I like what a player on *Magic Online* has been doing, which is splashing white for [Monastary Mentor](https://web.archive.org/web/20160611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastary+Mentor) and a copy of [Nahiri, the Harbinger](https://web.archive.org/web/20160611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nahiri%2C+the+Harbinger) in the sideboard. I also think more people will move from Sneak and Show to the version that I am playing, because they will realize that it's better."
 
-![](http://media.wizards.com/2016/events/gppra16/PRA_sneak2.jpg)
+![](https://i.ormos.uk/18/b2/18b26e2d6766f951ea520df3bf841d4905919c5bf8e8376e0d115843b082cf33.jpg)
 
 No deck is perfect though, and after careful consideration Anghelescu almost reluctantly gave away what he considers to be the deck's biggest weakness.
 

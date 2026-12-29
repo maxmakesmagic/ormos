@@ -70,7 +70,7 @@ Yam failed to draw his second land over the next two turns, and could only suspe
 
 Counting at least 9 more incoming damage from the cards he already saw, Duke decided he could not afford to play the waiting game and decided to go on the offensive by killing [Monastery Swiftspear](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) with [Lightning Bolt](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) and swinging with a 4/5 [Tarmogoyf](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf).
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_R11_Yam.jpg)  
+![](https://i.ormos.uk/c7/71/c771608118ec75aee83917da40e58e989c9d20ff0b002c337bf78811fe46b242.jpg)\
 *Yam Wing Chun*
 
 Yam counterattacked with [Goblin Guide](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide), forcing Duke to keep [Tarmogoyf](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) home. When it did block it the next turn, Searing [Blaze](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blaze) finished it off, reducing Duke down to 5 life.
@@ -95,7 +95,7 @@ Yam led with [Goblin Guide](https://web.archive.org/web/20150627000000/http://ga
 
 However, Yam had a speedier start than that, adding an additional [Goblin Guide](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide) and [Monastery Swiftspear](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) to the board. Duke could only fetch [Stomping Ground](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground)s and kill one, going down to 15.
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_R11_Duke.jpg)  
+![](https://i.ormos.uk/b7/af/b7af0c16869f490f61bd4c9397842c3aaa99529db36b89ab3130411ea6306a3a.jpg)\
 *Reid Duke*
 
 A second [Lightning Bolt](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) dealt with the other [Goblin Guide](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide), and a third [Lightning Bolt](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) offed [Grim Lavamancer](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer).

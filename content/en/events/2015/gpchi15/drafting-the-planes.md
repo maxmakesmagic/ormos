@@ -62,34 +62,34 @@ On a more-light hearted note, a very unique event already happened yesterday and
 
 Lots of readers have been clamoring us for some coverage, we took the liberty of capturing these eight players in all their glory! Who do you think did the best job? The next time you attend a Grand Prix, maybe you should dress up too!
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba15_CosplayDraftGroup.jpg)
+![](https://i.ormos.uk/87/e5/87e5c14be29b6099a3676dab68d9a8d040b614043bb8e24d85308a651f74e563.jpg)
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba15_CosplayDraftVraska.png)
+![](https://i.ormos.uk/36/d8/36d8177faca9dcb625c0a55dc6710d42e65f5c221040bbbf542c3f4b40b47935.png)
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba15_CosplayDraftNissaWorldwaker.png)  
+![](https://i.ormos.uk/b2/1f/b21fff9d55ba00eed6674bcadaaaea7cdfe9061835395119cfe8edb1a204e49e.png)\
 *[Vraska the Unseen](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vraska+the+Unseen) was able to defeat [Nissa, Worldwaker](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Worldwaker) 2-1 in three narrow games. Clearly, being tainted by the Undercity of Ravnica gave her a slight edge.* 
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba15_CosplayDraftToshiroUmezawa.png)
+![](https://i.ormos.uk/05/11/051152c3801d0c5ba1e7764bae8fb55ea4bb1a114afe73cd7b0ad9094ca9e6d9.png)
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba15_CosplayDraftRestorationAngel.png)  
+![](https://i.ormos.uk/2d/1b/2d1b02636b503fb7b7f1d544b1e7bf516079a417274b5168350fb6a3a8148f5a.png)\
 *[Restoration Angel](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) might be mighty in the skies but she was no match for [Toshiro Umezawa](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toshiro+Umezawa) and his trusty [Umezawa's Jitte](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte). The ronin samurai butchered his foe is two quick games!* 
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba15_CosplayDraftGarrukApexPredator.png)
+![](https://i.ormos.uk/77/29/772962b2cc4ec4a2d205dc7a2d6ed612802d630386915d7d45a78b9c55e3cca5.png)
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba15_CosplayDraftLilianaVess.png)  
+![](https://i.ormos.uk/5c/61/5c61bb86852e4be99a24a8034a21815bc186d31c5d181eadb44b7f1d94f2852c.png)\
  *The battle between Garruk and Liliana has taken place [**before**](https://web.archive.org/web/20150530000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/garrukvsliliana/productinfo), but it was unclear who was the victor then. This time, at Grand Prix Chiba, it was Garruk who overcame the dark forces to emerge triumphant.* 
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba15_CosplayDraftTeysa.png)
+![](https://i.ormos.uk/0b/0d/0b0da68d074d749cd62be6d9a76aab28c89e2b8a8558563655ebc31081b2efc1.png)
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba15_CosplayDraftMotherOfRunes.png)  
+![](https://i.ormos.uk/02/f1/02f12eb127c8fb6fbf6f3cd8bd3e25048b520379f7626228a7fa8a42e6ef0b57.png)\
 *[Mother of Runes](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mother+of+Runes) is powerful and good enough to be a Legacy staple, but unfortunately she couldn't protect herself from being defeated by Teysa, one of the highest ranking members of the Orzhov Syndicate!* 
 
 *   [Complete coverage of Grand Prix Chiba](https://web.archive.org/web/20150530000000/http://magic.wizards.com/node/390451)

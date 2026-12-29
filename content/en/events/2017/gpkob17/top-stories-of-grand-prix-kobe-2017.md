@@ -65,7 +65,7 @@ Grand Prix Kobe was memorable for many reasons and here are just a few of the hi
 
 Jeremy Dezani was a former Player of the Year as well as the Pro Tour Theros Champion. Currently residing in Tokyo, it was unsurprising to see him frequent Japanese Grand Prix. Today, he had brought Black-Green Traverse along, a deck he personally modified from Abzan Midrange, by removing cards like [Siege Rhino](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino).
 
-![](http://media.wizards.com/2017/events/gpkob17/gpKobe2017_TopStories_Dezani.jpg)  
+![](https://i.ormos.uk/24/5d/245d16ce15540c34b3dbfe6f9c628a74eec95be62787e9e7f7458937e555bcab.jpg)\
 *Jeremy Dezani showed off his favorite cards from his deck.*
 
 "This is a 19 land deck because I'm running [Mishra's Bauble](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Bauble) and [Traverse the Ulvenwald](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traverse+the+Ulvenwald). I am also playing with [Dark Confidant](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) over [Grim Flayer](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Flayer)."
@@ -188,7 +188,7 @@ Chew said that [Vizier of Remedies](https://web.archive.org/web/20170528000000/h
 
 Perhaps the most well-positioned card of all was [Reflector Mage](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage), which Chew describes as "gas”! It offers some disruption for the Vizier combo mirrors, keeping opposing [Devoted Druid](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid)s at bay, while also meddling with [Death's Shadow](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow), [Tasigur, the Golden Fang](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang) and [Tarmogoyf](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf). The time [Reflector Mage](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage) buys is incredible in a fast-paced environment such as Modern.
 
-![](http://media.wizards.com/2017/events/gpkob17/gpKobe2017_TopStories_Chew.jpg)  
+![](https://i.ormos.uk/77/65/77657bbcb35018d0fd576fa84cb61e4762b34728e451bf8eb130b44e91986df1.jpg)\
 *Kelvin Chew, piloting his product "Chew Knightfall*
 
 The Singaporeans who heard about the deck nicknamed it "Chew Knightfall”, because his decklist was made known locally and it was immensely revered. As a matter of fact, when he shared his decklist with Team MTG Mint Card, it impressed Tzu Ching Kuo so much that he decided to pick it up card for card. Most impressively, the duo both ended up at 12-3, which was an excellent showing considering that the field was over 2800 players!
@@ -272,22 +272,22 @@ A recent announcement within the Japanese community had garnered a lot of attent
 
 Open to all Japanese teens aged 10 – 15, anyone could register for a chance to be shortlisted. You did not even need to know how to play Magic. Four registrants would eventually be granted a trip of a lifetime, not unlike finding a Golden Ticket to enter Willy Wonka's Chocolate Factory. The four selected ambassadors will get the opportunity to visit the Wizards of the Coast headquarters in Seattle, to meet and greet key personnel and fellow Magic players, and they might even get the chance to play a few games of Magic with Chris Cocks, the President and CEO of Wizards of the Coast!
 
-![](http://media.wizards.com/2017/events/gpkob17/gpKobe2017_TopStories_YAP1.jpg)
+![](https://i.ormos.uk/e2/3f/e23f7b613ca54ee3963aad3209877709f3f7cb4630418b3eb58f825ee2e36ce8.jpg)
 
 Jon Finkel, aside from being one of the most decorated players in the history of Magic, is a huge advocate of the program and he summarizes the spirit of the initiative.
 
 "Magic is a way for people of all ages to learn critical thinking skills, develop teamwork, and make lifelong friends across borders. 'Play the game, Meet the world' provides a unique opportunity for exceptional Japanese youth to travel to America, learn more about their favorite game, and meet everyone from successful business people to game designers to other children like themselves."
 
-![](http://media.wizards.com/2017/events/gpkob17/gpKobe2017_TopStories_YAP2.jpg)
+![](https://i.ormos.uk/9b/03/9b031128ed74765264c46cee97c11fb410b05688fcbd5de482dc1d73118b1bbd.jpg)
 
 In addition, the Japanese office had organized trips to Microsoft, Boeing and Amazon as part of the program. This is an unprecedented privilege and certainly something that should appeal to anyone who was interested to learn more about our world!
 
-![](http://media.wizards.com/2017/events/gpkob17/gpKobe2017_TopStories_YAP3.jpg)  
+![](https://i.ormos.uk/6b/5c/6b5cc2087778856746f6deed9c243d105be6c43c344bf946386db539ba1c6b6f.jpg)\
 *Tomohiro Kaji invites you to learn more about the YAP!*
 
 Pro Tour Charleston 2006 Champion and Japanese coverage coordinator and commentator, Tomohiro Kaji, was one of the many advocates of the program. "If you think this is interesting to you, that makes me very happy. Even if you don't know how to play Magic, there is no problem. as long as you're a kid who lives in Japan aged 10 – 15, you can apply for this program. It may feel a little frightening at first, but I highly recommend you to join us and discover the wonders of Magic and how it can show you the world."
 
-![](http://media.wizards.com/2017/events/gpkob17/gpKobe2017_TopStories_YAP4.jpg)  
+![](https://i.ormos.uk/37/07/3707b9a664280926a905563b3db37b04b963ed3617ee8e36b7f1d6c2c4bccd0d.jpg)\
 *Rintaro Funabiki had already applied to join the YAP!*
 
 Rintaro Funabiki is a Magic player who is currently in 7th Grade. Not only was he a participant in the main event of Grand Prix Kobe, he also registered to be considered for the program. The story of how he got involved in Magic was a rather interesting one as well.
@@ -296,14 +296,14 @@ His father doesn't play Magic, but he noticed that his son was a huge fan of oth
 
 "I really enjoy meeting people from all walks of life and Magic offers me that possibility of expanding my horizons. My dream is to participate in a Pro Tour by the time I finish middle school, so I have two years to try and accomplish that goal. Of course, I also wish to be selected for the Youth Ambassador Program. Everything about it sounds so amazing!"
 
-![](http://media.wizards.com/2017/events/gpkob17/gpKobe2017_TopStories_YAP5.jpg)  
+![](https://i.ormos.uk/35/a1/35a1bb0356a4eb9453e35c8d84301814032a28f14f84edc5e0ad033a16a9e151.jpg)\
 *A potential Pro Tour Champion in the making!*
 
 It is rare that we meet a boy who is so motivated and passionate about his future and we certainly hope that his dreams will come true, through Magic.
 
 ### Joe Soh Improved Upon His Previous Performance in Kobe!
 
-![](http://media.wizards.com/2017/events/gpkob17/gpKobe2017_TopStories_JoeSoh1.jpg)  
+![](https://i.ormos.uk/12/10/12106d86be9941159f663fe6ce3fe040be8bef718e33e84db9f8e3794ef78520.jpg)\
 *Grand Prix Kobe 2015 - Joe Soh (left) and Takuma Morofuji (right)*
 
 The previous Grand Prix Kobe two years ago, Joe Soh made the Top 8 where he fell to eventual Champion Takuma Morofuji in the finals. While the Standard metagame at that time was predominantly Esper Dragons and Abzan (do you remember the [Siege Rhino](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) days?), Soh brewed up White-Black Warriors deck which completely slipped under the radar.
@@ -466,11 +466,11 @@ Sneaking into his third lifetime Grand Prix Top 8 in 8th seed, he was disadvanta
 
 In the finals against Terumasa Kojima, Soh faced early pressure in the form of double [Bloodghast](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodghast), but a timely [Tidehollow Sculler](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidehollow+Sculler) robbed Kojima of a very crucial [Cathartic Reunion](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathartic+Reunion). Double [Reality Smasher](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Smasher) mopped things up quickly, before both players reached for the sideboard.
 
-![](http://media.wizards.com/2017/events/gpkob17/gpKobe2017_TopStories_JoeSoh2.jpg)  
+![](https://i.ormos.uk/45/23/4523053d340fdbff63c0ee73cb2f111a301518f4bc48227d2ded1850c42bf1ac.jpg)\
 *Soh was ahead all the way throughout the finals.*
 
 Already favored in the first game due to 4 copies of [Relic of Progenitus](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relic+of+Progenitus) in the maindeck, Soh supplemented his graveyard hate with a pair of [Surgical Extraction](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surgical+Extraction) as well as double [Kalitas, Traitor of Ghet](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalitas%2C+Traitor+of+Ghet). When Kojima mulliganed to four in Game 2, observers of the match knew that things were soon coming to an end. When Kojima discarded [Bloodghast](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodghast) to [Faithless Looting](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting), they were all exiled with [Surgical Extraction](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surgical+Extraction). Soh proceeded to put six Spirit tokens onto the battlefield with double [Lingering Souls](https://web.archive.org/web/20170528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls), forcing Kojima to extend his hand.
 
 Improving upon his previous performance by one place, that was sufficient for us to award him a prize that he truly deserved, the Grand Prix Kobe 2017 Champion trophy! Congratulations to Joh Soh for this long-awaited victory!
 
-![](http://media.wizards.com/2017/events/gpkob17/gpKobe2017_TopStories_JoeSoh3.jpg)
+![](https://i.ormos.uk/b6/ec/b6ecb679ea3ae6a75964af9a7d5a4e7f049831c09afffd5a807e8497829dd5d9.jpg)

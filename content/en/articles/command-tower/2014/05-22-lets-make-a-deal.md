@@ -353,7 +353,7 @@ The now-cliché advice given to Peter Parker—better known as Marvel's Spider-M
 
 At least that's how I consider it.
 
-![](http://media.wizards.com/images/magic/daily/ct/2014/ct_wk20_300_cardart_darksteelforge.jpg) 
+![](https://i.ormos.uk/7b/62/7b628f71c09ae0774665b59ee2d51a0471ec971cb26ca4e2e3034735f4e341c9.jpg)
 
 Darksteel Forge | Art by [Martina Pilcerova](https://web.archive.org/web/20140522000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22martina%20pilcerova%22])
 
@@ -389,7 +389,7 @@ Let's be clear: Arcum Dagsson is more powerful since he's a pure tutor—he will
 
 Muzzio, Visionary Architect is something a little different. He's not a combo, but a *value*, engine. With the right deck construction, it's easy to see that Muzzio will find *something* you can put into play almost every time you activate him. What it is will probably be random (scry and other deck-setting effects aside) and may not be exactly what you want in any situation. Compared to an effect like Treasure Trove, paying four mana to "draw" an artifact of your choice directly onto the battlefield is a great deal. 
 
-![](http://media.wizards.com/images/magic/daily/ct/2014/ct_wk20_300_cardart_mm.jpg) 
+![](https://i.ormos.uk/8e/e7/8ee70448c2d6a84f8daad8ee1d9d63bed8ebbc148ad02792a773b8a35e408d6b.jpg)
 
 Muzzio, Visionary Architect| Art by [Volkan Baga](https://web.archive.org/web/20140522000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22volkan%20baga%22])
 
@@ -920,7 +920,7 @@ Join us next week when we get off to a great start. See you then!
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

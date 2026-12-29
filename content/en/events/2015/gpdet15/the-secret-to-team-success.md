@@ -66,7 +66,7 @@ A checkmark appeared next to [War Horn](https://web.archive.org/web/201508160000
 
 “You don't want your opinion used; you want the right opinion used,” he explained simply.
 
-**![](http://media.wizards.com/2015/events/gpdet15/GPDetroit_LSVBuild1.jpg)**
+**![](https://i.ormos.uk/3c/25/3c259b8f374df7729eb5a0900d7e4ea0afeaa61a12cc2aa419c5a41d6d2a808c.jpg)**
 
 **“It's about trust”**
 
@@ -80,7 +80,7 @@ While the three friends and hall of famers were talkative and at times argumenta
 
 “You have to trust your teammates, and we trust each other to play so we don't need to say much,” Scott-Vargas said. “Part of the reason we team like this is because we trust each other. We'll speak up if we see something worth considering, but it's usually just better to focus on your own match.”
 
-**![](http://media.wizards.com/2015/events/gpdet15/gpdet15_pork-ben-oath.jpg)**  
+**![](https://i.ormos.uk/29/11/2911c083641c3fa3bb036e3bd5750de405b893558058284dec4d8beaae0686ff.jpg)**\
 *Stark, Scott-Vargas and Froehlich may all be in the Magic Hall of Fame, but they're not afraid to admit when they're wrong. It's an approach that led the team to an undefeated Day One at Grand Prix Detroit.*
 
 Clearly their approach has proven successful for the three hall of famers, who early on Sunday sat atop of a crowded field of pros. While that advice may seem easy to follow for the teams with the best players in the world, for the other teams looking to make that ascent Stark had some practical advice as well.

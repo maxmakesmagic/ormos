@@ -71,7 +71,7 @@ archive_source:
   sha256: 75a7e315529e60f0db94981829a259dcbe92c81c5d454efefb0d0ff5f3c6a749
 render_recovery: []
 ---
-![](http://media.wizards.com/images/magic/daily/features/GDS2_danielWilliamsSmall.jpg)
+![](https://i.ormos.uk/e2/07/e20737f13cbe1fc9d38193aa95f69907e22329bc23caecb077ffd8233270a133.jpg)
 
 ### Daniel Williams
 

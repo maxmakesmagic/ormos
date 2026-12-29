@@ -70,7 +70,7 @@ render_recovery:
 ---
 Hi folks! I thought for 2015's end-of-year wrap-up article, I would split it into two parts: this article looking back at both the progress and the challenges we faced throughout the year, and another article a few months from now that looks forward to what the future holds for *Magic Online*.
 
-[![](http://media.wizards.com/2015/images/daily/Download_MTGO-Button_WOL.png)](https://web.archive.org/web/20151109000000/https://magic.wizards.com/node/823031)
+[![](https://i.ormos.uk/c0/07/c00718764ccc496204d22807328295b1d1600fb2b07494fba507269b2a99d425.png)](https://web.archive.org/web/20151109000000/https://magic.wizards.com/node/823031)
 
 In my [executive summary](/en/articles/magiconline/2015/07-28-magic-online-announcements-july-28-2015#item1) from earlier this year, I told you all we'd be focused on a few key things in 2015: launching Leagues, fixing things faster, better transparency, and generally making *Magic Online* a more fun place to be. Here are some details about what we did this year (and how) to achieve those goals.
 
@@ -82,7 +82,7 @@ In 2015 we significantly ramped up the speed with which we can fix card issues t
 
 We've continued to up our development transparency through the process of maintaining the [Bug Blog](https://web.archive.org/web/20151109000000/http://magic.wizards.com/en/MTGOKnownIssues) and updating [MTGO.com](http://www.mtgo.com/) with weekly articles, as well as staying reachable through social media. It's easier than ever to provide feedback to us through [Reddit](https://www.reddit.com/r/mtgo), [Twitter](https://twitter.com/MagicOnline), email, and the new [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/). For those of you who've submitted feedback through any of these channels, we appreciate it and want you to know it all gets read, even if we can't personally reply to all of it!
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Thopter-Engineer.jpg)  
+![](https://i.ormos.uk/04/51/0451ae592cc004860fb3a96b9ca9dfa111cf03ec97fff74e675a190b6e822d39.jpg)\
 [Thopter Engineer](https://web.archive.org/web/20151109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thopter+Engineer) | Art by [Steve Prescott](https://web.archive.org/web/20151109000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Steve+Prescott%22%5d)
 
 On the content side, we have performed bigger and more frequent updates to our cubes (and I am looking forward to playing the new *Legendary Cube* that's coming on November 18!). We experimented by releasing *Tempest Remastered* earlier this year, which did not perform as well as we'd hoped. It is pretty clear to us that this type of "remastering" of older sets isn't the way most of our customers would like to experience *Magic Online*, so we're putting our efforts elsewhere in the future. That said, we're aware of the need to increase the quantity of certain cards in circulation and will continue to look for the best ways to do this going forward. Look for a few more details in my next article, when I'll talk about what's to come.

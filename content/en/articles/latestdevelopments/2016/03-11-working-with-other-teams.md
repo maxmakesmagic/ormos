@@ -89,7 +89,7 @@ In the past few years, design and development have gotten much better at communi
 
 Interesting story: During the time when *Born of the Gods* went to typesetting and localization, and started getting printed, the *Magic Online* cardset team came to us with a small problem—Whims of the Fates. The card was the "random weird red rare" that shows up in many sets. It turned out *Magic Online* didn't have a good way to do separate cards into three piles—as we had previously only ever put cards into two piles. That meant that the majority of the work that needed to go into the set for *Magic Online* went to redoing how cards were separated into piles to accommodate that one card. What was so unfortunate is that the card didn't mean a lot to us—it was something we thought was cool, but it wasn't load-bearing for the set. If we'd had a better line of communication with digital, we could've made a slight tweak to the card to help them decrease the time needed to program *Born of the Gods* and let the excess resources go toward something else.
 
-![](http://media.wizards.com/2016/images/daily/cardart_BNG_Whims-of-the-Fates.jpg)
+![](https://i.ormos.uk/31/2c/312ceee7240b2a9c796c299ab8e39643139098d7eb5e66792864e4523ac20a80.jpg)
 
 [Whims of the Fates](https://web.archive.org/web/20160311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whims+of+the+Fates) | Art by [Seb McKinnon](https://web.archive.org/web/20160311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Seb+McKinnon%22%5d)
 

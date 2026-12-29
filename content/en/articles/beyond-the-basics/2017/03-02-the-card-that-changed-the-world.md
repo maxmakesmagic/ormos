@@ -97,7 +97,7 @@ To be fair, *Future Sight* was a set full of many unusual cardboard squares, all
 
 I remember people trading [Tarmogoyf](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397682)s away like "bonus throw-in rares" for the first few weeks. Crazy to think of now, but really, most people were not onto this card at all. I picked up my playset early because, of all things, I was playtesting Dredge at the time and speculatively thought there was a chance [Tarmogoyf](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397682) might get along well with [Golgari Grave-Troll](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=88960).
 
-![](http://media.wizards.com/2017/images/daily/BB20170302_TrollnGoyf.png)
+![](https://i.ormos.uk/9c/c1/9cc1295b9dd183128c61d2b5df58d4da6e7615936e3a7322d98158e4b7c02ccc.png)
 
 A big Standard tournament called Regionals came and went. (At the time, Regionals was a way to qualify for your country's National Championship.) Despite the tournament featuring Standard, very few [Tarmogoyf](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397682)s showed up at all. While a few wise players had cracked the [Tarmogoyf](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397682) code, some of the decks featuring them had fewer than four copies, or had them in the sideboard. (If you're up for strolling through memory lane, you can view all the reported 2007 Regionals decklists [here](/en/articles/event-coverage/undated/2007-regionals).)
 

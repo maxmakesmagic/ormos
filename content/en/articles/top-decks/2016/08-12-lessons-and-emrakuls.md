@@ -161,7 +161,7 @@ By boarding in [Infinite Obliteration](https://web.archive.org/web/2016081200000
 
 **Rating**: I give this deck three tentacles out of five (look, I don't know how many tentacles Emrakul has). It's certainly a solid deck, but even with the extensive sideboard plan, I wouldn't want to play this in a field of Eldrazi. Only play white-black if you expect a lot more fair decks.
 
-![](http://media.wizards.com/2016/images/daily/TD20160812_3-5-Rating.png)
+![](https://i.ormos.uk/dd/e9/dde91b695100ea10128a7bdbca62f653b5b43e8a0ab3e5e014ac0fc7b880dd31.png)
 
 The next deck is what Lukas faced in the finals (and what defeated me in the Top 4):
 
@@ -253,7 +253,7 @@ The next deck is what Lukas faced in the finals (and what defeated me in the Top
 
 **Rating**: Five tentacles out of five. This is the deck best-suited to find and cast Emrakul in the format. It gets to Emrakul faster and more consistently than anyone else. That doesn't mean it's just the best deck, because it makes sacrifices to be so streamlined, but it is built to be broken. The interactions between [Kozilek's Return](https://web.archive.org/web/20160812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Return) and emerge help too, and overall, this is the deck I'd look at playing going forward.
 
-![](http://media.wizards.com/2016/images/daily/TD20160812_5-5-Rating.png)
+![](https://i.ormos.uk/22/e0/22e09d37e885827133d0dfd856048e99155a85b019de81b93fcd65c75ce9e20c.png)
 
 One of the decks Owen defeated on his way to the finals was piloted by yours truly, and despite my loss to Owen, I would definitely still recommend the deck. That deck is Bant Company, the deck everyone loves to hate.
 
@@ -323,7 +323,7 @@ One of the decks Owen defeated on his way to the finals was piloted by yours tru
 
 **Rating**: Four tentacles out of five. Bant Company is still a great deck, and still plays a lot of powerful and consistent cards. [Reflector Mage](https://web.archive.org/web/20160812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage), [Spell Queller](https://web.archive.org/web/20160812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller), and [Collected Company](https://web.archive.org/web/20160812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) pack quite the punch, and I wouldn't count this deck out yet.
 
-![](http://media.wizards.com/2016/images/daily/TD20160812_4-5-Rating.png)
+![](https://i.ormos.uk/a9/88/a98852f064113655317f2a4d008e91381a2e5351e6fb177ce4598f71221c7975.png)
 
 It may seem odd to see Liliana and Emrakul fighting side by side, but Sam Pardee's deck features that pairing as a centerpiece.
 
@@ -406,7 +406,7 @@ It may seem odd to see Liliana and Emrakul fighting side by side, but Sam Pardee
 
 **Rating**: Four tentacles out of five. Black-Green Delirium is the most midrange-y deck in the Top 8, and as a result can struggle with the bigger Emrakul decks. [Languish](https://web.archive.org/web/20160812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish) isn't the card you want in those matchups, and this deck is a little heavy on removal. I'd look to play this if I expected more Bant, as having all the removal spells does help there.
 
-![](http://media.wizards.com/2016/images/daily/TD20160812_4-5-Rating.png)
+![](https://i.ormos.uk/a9/88/a98852f064113655317f2a4d008e91381a2e5351e6fb177ce4598f71221c7975.png)
 
 The last deck I want to talk about is the one Andrew Brown played, which is a different take on Temur Emerge.
 
@@ -482,7 +482,7 @@ The last deck I want to talk about is the one Andrew Brown played, which is a di
 
 **Rating**: Three tentacles out of five. This deck is optimized for a solid emerge plan, which isn't quite as powerful as the Emrakul plan. I do like the [Primal Druid](https://web.archive.org/web/20160812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Druid)-[Matter Reshaper](https://web.archive.org/web/20160812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Matter+Reshaper) synergy, and Grapple plus Jace is awesome, but if you are going to go big, Owen's deck is slightly better-suited.
 
-![](http://media.wizards.com/2016/images/daily/TD20160812_3-5-Rating.png)
+![](https://i.ormos.uk/dd/e9/dde91b695100ea10128a7bdbca62f653b5b43e8a0ab3e5e014ac0fc7b880dd31.png)
 
 # Where to Next?
 

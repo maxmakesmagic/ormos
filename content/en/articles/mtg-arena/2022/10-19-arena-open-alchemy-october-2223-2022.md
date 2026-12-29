@@ -78,7 +78,7 @@ render_recovery: []
 ---
 October has been intense with Premier Play competitions, seeing *two* Arena Open events! The second is coming up this weekend, October 22–23, and is an Alchemy proving ground! Show your prowess in the digital-only format to take home prizes up to $2,500 and an invitation to the [Qualifier Weekend](https://magic.gg/events/qualifier-weekend) event!
 
-![Arena Open: Alchemy event October 22–23](https://media.wizards.com/2022/images/daily/850x478_ArenaOpen_Oct22-23.jpg)
+![Arena Open: Alchemy event October 22–23](https://i.ormos.uk/7d/b3/7db351fa406c80f8e4492fe830eba637c476c858dbe8b7d7601d562b7e8c116d.jpg)
 
 Before we get into the details:
 
@@ -99,7 +99,7 @@ You may enter Day 1 events as many times as you like, but multiple Day 2 invitat
 
 Everyone who enters will receive the Zur, Eternal Schemer stained-glass art sleeve:
 
-![Zur, Eternal Schemer stained-glass art sleeve](https://media.wizards.com/2022/images/daily/sleeve_zur_stained_glass.png)
+![Zur, Eternal Schemer stained-glass art sleeve](https://i.ormos.uk/e3/50/e3509d22482c9b91b905ff9724d061f955b14908fb63bb925c0df842dadda99a.png)
 
 ## Day 1 Event Details
 

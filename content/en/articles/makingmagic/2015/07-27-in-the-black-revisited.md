@@ -98,7 +98,7 @@ Let's get to it.
 
 Black wants power.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_CruelRevival.jpg)
+![](https://i.ormos.uk/6e/f5/6ef595a54209d0a4480bcebf13556a77fc888298c6305a9ff567d1aace2733ae.jpg)
 
 [Cruel Revival](https://web.archive.org/web/20150727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Revival) | Art by [Miles Johnston](https://web.archive.org/web/20150727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Miles+Johnston%22%5d)
 
@@ -118,7 +118,7 @@ Black believes the key to success is its ability to take advantage of any opport
 
 Black watches as others create reasons why something is off limits. Black can have no such weakness. Life is hard. Individuals don't have the luxury of passing by opportunities. One must take advantage of every opportunity, no matter the cost. These choices often come at a steep price, but that's the key to success—accepting that things you need will come with a cost that you will have to pay.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Dark-Petition.jpg)
+![](https://i.ormos.uk/2f/71/2f71023f37a28abe92ea36efe90ae5530bda3bf51f347123ea4173a5bbf33831.jpg)
 
 [Dark Petition](https://web.archive.org/web/20150727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Petition) | Art by [Igor Kieryluk](https://web.archive.org/web/20150727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Igor+Kieryluk%22%5d)
 
@@ -136,7 +136,7 @@ Here are a number of things black cares about, and why:
 
 **Undead**—Death is not an end but often a beginning. Black makes use of not just death but dead things. Others have issues with making use of the dead, but black knows they make great servants.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_UndeadServant.jpg)
+![](https://i.ormos.uk/db/f9/dbf9e9b79dc4198b6740ea19f4d469a83d469868528684d31ea3a3beb4ad1fae.jpg)
 
 [Undead Servant](https://web.archive.org/web/20150727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undead+Servant) | Art by [James Zapata](https://web.archive.org/web/20150727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22James+Zapata%22%5d)
 
@@ -162,7 +162,7 @@ Here are a number of things black cares about, and why:
 
 **Vermin**—They're scary and carry disease. Win-win.
 
-![](http://media.wizards.com/2015/images/daily/cardart_RTR_DrainpipeVermin.jpg)
+![](https://i.ormos.uk/19/83/1983b6647e84635299434ddb02176df0fdfe41011c65dfa3b710681a00d0acd0.jpg)
 
 [Drainpipe Vermin](https://web.archive.org/web/20150727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drainpipe+Vermin) | Art by [Trevor Claxton](https://web.archive.org/web/20150727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Trevor+Claxton%22%5d)
 
@@ -184,7 +184,7 @@ Here are a number of things black cares about, and why:
 
 **Sacrifice of Others**—Sometimes it takes sacrifice to get things done. Always starts with those that aren't yourself.
 
-![](http://media.wizards.com/2015/images/daily/cardart_M15_Ulcerate.jpg)
+![](https://i.ormos.uk/99/a2/99a21ae601a25b0909ee16a5747b2642ead6a12390c07ad1073d79e168ec5758.jpg)
 
 [Ulcerate](https://web.archive.org/web/20150727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulcerate) | Art by [Johann Bodin](https://web.archive.org/web/20150727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Johann+Bodin%22%5d)
 
@@ -198,7 +198,7 @@ Here are a number of things black cares about, and why:
 
 Black can't stand when others seem to reject the basic truths of life. For example, there are those who are willing to do things not for the good of themselves but rather for the good of others at the expense of themselves. Black considers these individuals to be idiots; dangerous idiots, because they take away black's ability to motivate them. Fear, pain, threat of death—what do you do when individuals would rather suffer than do what you want them to do?
 
-![](http://media.wizards.com/2015/images/daily/cardart_ROE_Angelheart-Vial.jpg)
+![](https://i.ormos.uk/f2/d3/f2d32a1b867ea1f2c58b7a6e52668659dcf73bde9599880e380f7c4f27d9fc81.jpg)
 
 [Angelheart Vial](https://web.archive.org/web/20150727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelheart+Vial) | Art by [Chippy](https://web.archive.org/web/20150727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chippy%22%5d)
 
@@ -224,7 +224,7 @@ Black realizes that green is also dangerous, but in a more subtle way. Green mak
 
 Black's greatest strength is its willingness to do whatever is needed to get what black wants. Nothing is off limits to black, and that makes fighting against it tricky. Black is willing to do things that other colors cannot bring themselves to do. On the downside, black's willingness to do whatever it takes can often get black into trouble. Black will make calculated risks that will at times end up hurting black. In some ways, black's greatest enemy is not the other colors but itself; the color most likely to be responsible for black's downfall is black.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_LilianaDefiantNecromancer.jpg)
+![](https://i.ormos.uk/53/25/5325df083a146a3bd62fa641384135f6e3341155a4c982eeccae8f4eec3118d8.jpg)
 
 [Liliana, Defiant Necromancer](https://web.archive.org/web/20150727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%2C+Defiant+Necromancer) | Art by [Karla Ortiz](https://web.archive.org/web/20150727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karla+Ortiz%22%5d)
 

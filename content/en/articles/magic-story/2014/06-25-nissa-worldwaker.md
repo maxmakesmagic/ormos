@@ -94,7 +94,7 @@ Then it all rushed back into her mind in a sickening flood. Her tribe was under 
 
 As her vision cleared, Nissa could see the twisted bodies of elves amid the broken trees. Misshapen Eldrazi corpses were scattered about, the steaming remains of Ulamog's freakish spawn.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_disasterradius.jpg)
+![](https://i.ormos.uk/98/70/9870f1c47dcaba042addbdcd118cdf216d2ac4e8319e78338b7ba1dab7bac261.jpg)
 
 [Disaster Radius](https://web.archive.org/web/20140625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disaster+Radius) | Art by [James Paick](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22James+Paick%22%5D)
 
@@ -104,7 +104,7 @@ She moved to get up and was jerked back to the ground—her legs were trapped. A
 
 She tried to pull forth mana to summon some form of aid, but she was drained. Planeswalking was out of the question. All Nissa could muster was a small glow of healing energy to ease the pain, but that was enough to sap her last reserves. She fell back exhausted against ground that had turned to mud from her own blood. In desperation, she called out a few times to shapes that fled the Eldrazi swarm, some humanoid, some animal, but no one answered. The taste of dirt and ash filled her mouth as she labored for breath, and she could feel her life as it left her with each heartbeat. Then she saw the massive silhouette of Ulamog grow like a dark cloud over the shattered trees, until it blocked out the hazy light of Zendikar's sun. As its shadow passed over her she heard the crystalline chewing sound it made as it devoured the life from Zendikar, leaving its signature path of destruction. She could smell the acrid stench of it and felt her stomach convulse.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_ulamogtheinfinitegyre.jpg)
+![](https://i.ormos.uk/d8/b6/d8b6fb2ebe1f3abea020c00751bddecce403879b73e6b21dbd613e52db3f30a4.jpg)
 
 [Ulamog, the Infinite Gyre](https://web.archive.org/web/20140625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Infinite+Gyre) | Art by [Aleksi Briclot](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Aleksi+Briclot%22%5D)
 
@@ -174,7 +174,7 @@ They sat on the ledge overlooking the forest below and ate nuts, dried fruit, an
 
 Hamadi smiled, then paused for a moment and looked at a piece of dried fruit as he turned it in his fingers. "I was from Graypelt, just outside the great forest of Turntimber." Hamadi popped the fruit in his mouth.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_graypeltrefuge.jpg)
+![](https://i.ormos.uk/86/78/8678d90de59409069aaa35e8a494503129721a8a86a41b53547419475a72cd2a.jpg)
 
 [Graypelt Refuge](https://web.archive.org/web/20140625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Graypelt+Refuge) | Art by [Philip Straub](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Philip+Straub%22%5D)
 
@@ -204,7 +204,7 @@ Nissa, followed Hamadi, Bahkut, Alira, and a pair of kor twins along a mountain 
 
 Khali and Sha'heel removed their packs. Sha'heel pulled out ropes, hooks and straps, handing them to his sister as she outfitted Hamadi, Bahkut, Alira, and Nissa.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_korhookmaster.jpg)
+![](https://i.ormos.uk/9e/e0/9ee077d571af2227155bc25f78d73c668802bf3617093f95e8bb7fd627cd5ec3.jpg)
 
 [Kor Hookmaster](https://web.archive.org/web/20140625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Hookmaster) | Art by [Wayne Reynolds](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Wayne+Reynolds%22%5D)
 
@@ -220,7 +220,7 @@ Khali led them through the maze of floating boulders. Nissa watched the brother 
 
 As the sun reached its zenith, they paused, suspended on ropes between three boulders that floated over a canyon. Alira mentioned how silent and peaceful it was a moment before a scream echoed around them. Nissa swiveled her head to find its location but the sound reflected off of the rock; she couldn't get a bearing until Khali whisteled and pointed down. Far below, Nissa could see a Pathrazer—a spawn of the titan Ulamog—emerging from under the earth before a scattered group of adventurers. Nissa couldn't tell whether they were humans, elves, or kor, but it didn't matter. Her eyes were on the Eldrazi and she wanted it dead.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_pathrazerofulamog.jpg)
+![](https://i.ormos.uk/6c/70/6c7067ddf9ad221ace89fe706399b67e3c7a3b83fd57d2226bbed2f965446e5f.jpg)
 
 [Pathrazer of Ulamog](https://web.archive.org/web/20140625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pathrazer+of+Ulamog) | Art by [Austin Hsu](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Austin+Hsu%22%5D)
 
@@ -238,7 +238,7 @@ Sha'heel swooped low and set an anchor hook into the Pathrazer's rubbery flesh. 
 
 Nissa hit the ground running. She felt the power well up within her and a savage smile broke across her face. She was going to destroy that freak of nature. It was going to pay for everything. Twice.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/qubrwwxfcy_cardart_.jpg)
+![](https://i.ormos.uk/dc/b6/dcb6ce09d5d11fc2b78cb02064e2d236b47f435b864c6c907738bdbf7ed743d4.jpg)
 
 Nissa, Worldwaker | Art by [Peter Mohrbacher](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Peter+Mohrbacher%22%5D)
 
@@ -246,7 +246,7 @@ The Kor's ropes popped as the Eldrazi freed itself, but all sounds were overwhel
 
 Nissa pushed every ounce of energy into the elemental and, as it squeezed the Eldrazi, she crushed the pain of her past along with it. Nissa gritted her teeth. No more would she allow such monsters to exist. No more would she be a bystander on this plane—on any plane. Zendikar flowed into her being and its power focused her will. The Eldrazi struggled and clawed at the earthen colossus but the elemental only tightened its grip. Nissa willed two other elementals to emerge in a thunder of earth. The towering behemoths closed in on the writhing Eldrazi as it emitted a burst of staccato sounds that tore through the air, but its sounds were soon cut off as the other two hulks bludgeoned the Pathrazer into a wriggling mass of unrecognizable flesh.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_stirringwildwood.jpg)
+![](https://i.ormos.uk/33/08/33087d55f4c9b4f26222f7375b6aa9088fd3cdd02578c3a435733d2acfc8d2eb.jpg)
 
 [Stirring Wildwood](https://web.archive.org/web/20140625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stirring+Wildwood) | Art by [Eric Deschamps](https://web.archive.org/web/20140625000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Eric+Deschamps%22%5D)
 

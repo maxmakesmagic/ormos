@@ -69,7 +69,7 @@ Jackson Cunningham was one of those players. Attending Pro Tour *Magic* 2015 fro
 
 "No, I don't." Patrick Cox shared a definitive answer, looking to not just find his second Pro Tour Top 8 but to secure top seeding within it. Passing his previous goal or earning point for the Pro Players Club, Cox had set his sights on one of the most elusive achievements in *Magic*: winning a Pro Tour. 
 
-![](http://media.wizards.com/2014/events/ptm15/r16_cox_cunningham.jpg)
+![](https://i.ormos.uk/2e/27/2e279db6cdb3865b03003fedc8c5e6c2bc3c29b320f8248a4a6890b70ff52a30.jpg)
 
 *Patrick Cox's Top 8 slot may have been locked up, but he was intent to win the whole thing. That meant giving himself the best edge possible on Sunday. He needed the ability to choose to play with his deck.* 
 
@@ -103,7 +103,7 @@ Cunningham led the second game with [Fleecemane Lion](https://web.archive.org/we
 
 An [Experiment One](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Experiment+One) evolved from a second [Fleecemane Lion](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) put Cox at a further disadvantage. [Ajani, Caller of the Pride](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%2C+Caller+of+the+Pride) helped boost the size of the Knight, but joined by just [Soldier of the Pantheon](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+of+the+Pantheon) meant Cunningham could use [Gather Courage](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gather+Courage) to overpower Cox's blockers. With just Ajani left in play, [Boros Reckoner](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner) would become his last hope as a pumped up 4/4. 
 
-![](http://media.wizards.com/2014/events/ptm15/r16_cunningham.jpg)
+![](https://i.ormos.uk/f7/c9/f7c9fe6a5e694894d367404806468dbcd574fc4921c100d2ad070f4921ff5977.jpg)
 
 *While it may have been Cunningham's first Pro Tour, it was sure to be a memorable one.* 
 

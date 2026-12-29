@@ -86,7 +86,7 @@ render_recovery: []
 ---
 # *Magic* 30 Virtual Experience
 
-![](https://media.wizards.com/2022/images/daily/3v9gp8lksu6.jpg)
+![](https://i.ormos.uk/0c/f6/0cf6a1246c5248c26de92da320417144085caaf703f558be5b22cbc642f5fd71.jpg)
 
 The *Magic* 30 celebration kicks off October 28, and *MTG Arena* has ways you can virtually join the festivities—including the Mixed-Up Premier Draft! Stay tuned—more details are coming soon.
 
@@ -96,13 +96,13 @@ This weekend, you can fast-track into *Magic* competitive play through two event
 
 ## First Stop: Best-of Three Qualifier Play-In
 
-![Qualifier Play-In October 14–15](https://media.wizards.com/2022/images/daily/48lt0iicq3i.jpg)
+![Qualifier Play-In October 14–15](https://i.ormos.uk/3c/2a/3c2a4b556a660c2aca2b540b4a0a156c0ca466f8650f1efd6718426bf26af0ff.jpg)
 
 The Best-of-Three [Qualifier Play-In](https://www.magic.gg/events/qualifier-play-in) event starts this Friday, October 14, at 6 a.m. PT (13:00 UTC). Face off against players in Standard until Saturday, October 15, at 3 a.m. PT (10:00 UTC) to earn a place in the Qualifier Weekend.
 
 ## Next Stop: Qualifier Weekend
 
-![Qualifier Weekend October 15–16](https://media.wizards.com/2022/images/daily/o09wqvfuc92.jpg)
+![Qualifier Weekend October 15–16](https://i.ormos.uk/a1/bd/a1bdecf7a4d18fcbd57c211dade151a49a46778b3d08a4d0b170aa36db798164.jpg)
 
 The [Qualifier Weekend](https://magic.gg/events/qualifier-weekend) event is two days of Standard Best-of-Three competition against some of the best *MTG Arena* players. Day One begins Saturday, October 15, at 6 a.m. PT (13:00 UTC)—right on the heels of the Qualifier Play-In. Seven wins gets you into the Day Two event that starts on Sunday, October 16, at 6 a.m. PT (13:00 UTC).
 
@@ -116,7 +116,7 @@ The entry window for both Day One (Saturday) and Day Two (Sunday) events in the 
 
 Have you seen the new collection progress tracker? Now you can track how many cards from each *MTG Arena* set you've collected!
 
-![Collection tracker screen showing partial completion of Innistrad: Crimson Vow set in MTG Arena](https://media.wizards.com/2022/images/daily/collection_tracker.jpg)
+![Collection tracker screen showing partial completion of Innistrad: Crimson Vow set in MTG Arena](https://i.ormos.uk/54/95/5495c51a889580bd92c4670ac03143de1c9dc72c7caf294ee8b45c927459f89c.jpg)
 
 You can find the tracker by selecting the **Profile** tab and looking under the Progression section. Select **Set Collection** to see your progress as you collect cards from each *MTG Arena* set.
 

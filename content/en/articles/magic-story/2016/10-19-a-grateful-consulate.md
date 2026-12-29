@@ -94,7 +94,7 @@ Nearby, an inventor cradled an elegant thopter device in her arms as if it were 
 
 But apparently that was too much to ask. Before he could make his way there, the scene played out exactly as Dovin had known it would, and the automaton had to hold the inventor at bay until she pulled away and stormed off in the other direction, clearly prepared to take action.
 
-![Confiscation Coup](http://media.wizards.com/2016/images/daily/cardart_KLD_Confiscation-Coup.jpg)
+![Confiscation Coup](https://i.ormos.uk/47/89/47893dbf832a7c3af098b4c258f9058dcc6e46b199cc99156c42298054dc8c9c.jpg)
 
 [Confiscation Coup](https://web.archive.org/web/20161019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confiscation+Coup) | Art by [Joseph Meehan](https://web.archive.org/web/20161019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Joseph+Meehan%22%5d)
 
@@ -124,7 +124,7 @@ With a trumpet, the elephant reared up and lashed out with both front feet, send
 
 "Look there," he said, pointing at its belly. "The quality of the work is shoddy, typical for renegade construction. A cable near the hips is exposed whenever it rears up in that fashion. All that is required is to sever the cable, and the entire automaton will collapse."
 
-![Bastion Mastodon](http://media.wizards.com/2016/images/daily/cardart_KLD_Bastion-Mastodon.jpg)
+![Bastion Mastodon](https://i.ormos.uk/cf/f4/cff4f957ad4bba0007a90baa823fecab9161a1367e68beab35d56765115a0507.jpg)
 
 [Bastion Mastodon](https://web.archive.org/web/20161019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bastion+Mastodon) | Art by [Victor Adame Minguez](https://web.archive.org/web/20161019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Victor+Adame+Minguez%22%5d)
 
@@ -160,7 +160,7 @@ Tezzeret pointed over Dovin's shoulder with his metal hand. "I take it you didn'
 
 Dovin counted on his fingers—there was the younger Nalaar, of course, who had been complicating the range of potential outcomes since her arrival on the plane. The telepath, the elf, the warrior, the necromancer...he held his smallest finger. Who was the sixth?
 
-![Dramatic Reversal](http://media.wizards.com/2016/images/daily/cardart_KLD_Dramatic-Reversal.jpg)
+![Dramatic Reversal](https://i.ormos.uk/f9/63/f963712f967e5bb59b7204e3aa5c4247eaf0269f4c93fcd91c5275ecd97343db.jpg)
 
 [Dramatic Reversal](https://web.archive.org/web/20161019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dramatic+Reversal) | Art by [Eric Deschamps](https://web.archive.org/web/20161019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 
@@ -204,7 +204,7 @@ A mistake? Dovin bristled. "In fact, my decision was optimal, given the informat
 
 "You need an inquirium?" Dovin asked. "What for?"
 
-![Rashmi, Eternities Crafter](http://media.wizards.com/2016/images/daily/c4rd4r7_70LrsPLsDh.jpg)
+![Rashmi, Eternities Crafter](https://i.ormos.uk/fc/3c/fc3cddfd31185bce4be9b5397ed615b99ce312eae6e6c5d2f7400eab4da7816e.jpg)
 
 [Rashmi, Eternities Crafter](https://web.archive.org/web/20161019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rashmi%2C+Eternities+Crafter) | Art by [Magali Villeneuve](https://web.archive.org/web/20161019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Magali+Villeneuve%22%5d)
 
@@ -242,7 +242,7 @@ The inventor's scowl softened, and his shoulders straightened with pride. "Thank
 
 "Of course you are familiar with the process of submitting inventions to the Consulate for safety review and careful inspection. And surely you recognize that under such extraordinary circumstances as these"—he made a vague but sweeping gesture that could be taken to mean anything from the Inventors' Fair itself to this moment of Consulate confiscation—"the process must be altered somewhat. But the result will be the same. And your work might very well be the foundation for the next breakthrough in fabrication technology. The Consulate is grateful."
 
-![Whirlermaker](http://media.wizards.com/2016/images/daily/cardart_KLD_Whirlermaker.jpg)
+![Whirlermaker](https://i.ormos.uk/7e/18/7e18c568fc63f5401f0bbe23ee8f69ca6110fb6a1b37870664464671e5da9cbf.jpg)
 
 [Whirlermaker](https://web.archive.org/web/20161019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirlermaker) | Art by [Victor Adame Minguez](https://web.archive.org/web/20161019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Victor+Adame+Minguez%22%5d)
 
@@ -264,7 +264,7 @@ Increased Bastion presence. Curfews, perhaps. If necessary, a constraining of th
 
 And then all this would be his to explore.
 
-![Dovin Baan](http://media.wizards.com/2016/images/daily/cardart_KLD_Dovin_Baan.jpg)
+![Dovin Baan](https://i.ormos.uk/47/2c/472ce66e29331589cef156b88f7a03fa6da808bd3e78040ef97e96f4fc5b3584.jpg)
 
 [Dovin Baan](https://web.archive.org/web/20161019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dovin+Baan) | Art by [Tyler Jacobson](https://web.archive.org/web/20161019000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler+Jacobson%22%5d)
 

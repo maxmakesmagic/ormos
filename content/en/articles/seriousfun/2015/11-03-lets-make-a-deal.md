@@ -115,7 +115,7 @@ This step should be relatively straightforward. Either you have worked out which
 
 This is the emergency escape hatch. If you can't find anyone to give you a favorable deal, you will choose not to return the cards, and nothing happens. You'll just have to live with your 5/5 flying Angel and work to force an opponent to give you a great deal on your next end step. This also works if your opponent tries to change the deal. If I agree to give my opponent five cards in a [Fact or Fiction](https://web.archive.org/web/20151103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) split, I have no recourse if they choose to renege on our deal and take me out on the next turn.[\[1\]](#_ftn1 "") With Dawnbreak Reclaimer, I get to ensure that the deal is exactly as we agreed.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_82GNq2n08q.jpg)
+![](https://i.ormos.uk/fb/ad/fbade2d64796f511496146bbf0086cfba5be96198b450eee82fa2bbcdda4d44e.jpg)
 
 Dawnbreak Reclaimer | Art by [Tyler Jacobson](https://web.archive.org/web/20151103000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Tyler+Jacobson%22%5D)
 

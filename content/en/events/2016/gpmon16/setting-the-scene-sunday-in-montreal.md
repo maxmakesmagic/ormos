@@ -58,14 +58,14 @@ Here in Montreal things are still unfolding. Four players — Felix Tse, Philipp
 
 The moon may have risen on Sydney, but things are stilling lighting up on this side of the pond. Hall of Fame hopeful and Limited master Rich Hoaen enters Day 2 and 8-1, and is seeking just one more Pro Point to reach Silver this season. Renowned for his drafting skill, a strong Sunday could see him advance even further, though he won't be attending the Pro Tour next week thanks to it overlapping with his own wedding.
 
-**![](http://media.wizards.com/2016/events/gpmon16/GP_mont16_Hoaen.jpg)**  
+**![](https://i.ormos.uk/43/af/43afb40c2492d978a17ce80d69080221807112ce70d2007dded14d53b0e4025b.jpg)**\
 *Rich Hoaen entered Day 2 at 8-1, looking for just one pro point to lock up Silver.*
 
 Other players also had plenty on the line. Alex Majlation entered the tournament eight points short of reaching Gold. Andrew Tenjum was two points short of Silver, while Paul Dean was eight points short of Platinum, a level he could reach this weekend with a title — though realistically he would need five points to guarantee he reach Platinum at next week's Pro Tour. The field of pros may be smaller in Montreal, but it's no less dramatic than anywhere else this weekend.
 
 All the player races are set against the backdrop of *Eldritch Moon, Magic's* newest set making its premier play debut this weekend.
 
-**![](http://media.wizards.com/2016/events/gpmon16/GP_Mont16_Open2.jpg)**
+**![](https://i.ormos.uk/fa/9c/fa9cb5a283f677b9f2f1b5b0a67b9014b875240e6f86d002a428a7ef2d0655f0.jpg)**
 
 While *Shadows Over Innistrad* brought us mechanics like Investigate, double-faced cards and more, *Eldritch Moon* adds its own spin with Emerge and Meld cards. Meld in particular has been a joy to see in practice, as it breaks one of *Magic's* longest-held rules. No longer is a creature just *one* creature, and the power of [Brisela, Voice of Nightmare](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brisela%2C+Voice+of+Nightmare)s has been spotted in the room today. The threat of a meld pair adds a new twist on today's booster drafts, and it remains to be seen just how players utilize the new format.
 

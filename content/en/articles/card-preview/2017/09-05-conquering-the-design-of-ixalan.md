@@ -91,7 +91,7 @@ Somehow, that must translate to a large and small expansion of *Magic* cards alo
 
 Here is one of the first pieces of concept art for *Ixalan* drawn by Senior Concept Illustrator [Sam Burley](https://web.archive.org/web/20170905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Sam%20Burley%22%5D):
 
-![](http://media.wizards.com/2017/images/daily/gEJGU9t4GY.jpg)
+![](https://i.ormos.uk/0f/d9/0fd97ee6c5e83d7fce90bd58760b5d9c819133affacba4ae91e536394d391e67.jpg)
 
 You can see many *Ixalan* themes already talking hold—explorers, a sense of distance and scale, bright sun rays illuminating like a spotlight where you want to go, a lost city, and a visible path ahead. The explorers themselves are deliberately ambiguous because at this stage we still didn't know the inhabitants. Using images like this and the "Vampire conquistadors" narrative as a jumping-off point, we explored many different mechanic iterations that could end up in the set.
 
@@ -112,7 +112,7 @@ Here's what we drew on the whiteboard during an early *Ixalan* meeting:
 
 From there, each faction got their own deep dive. Here's the whiteboard from the Pirate meeting:
 
-![](http://media.wizards.com/2017/images/daily/Ez6T4Uymku.jpg)
+![](https://i.ormos.uk/67/3f/673f1ca8cdf8ca164d6ee1a80694a94e3b8117b76465653b469ee67cd5ea4ea0.jpg)
 
 I'll let you zoom in, but it's pretty self-explanatory. We did similar focused expressions of the Vampires and the Mesoamerican-inspired culture.
 
@@ -128,7 +128,7 @@ Separate from the factions, we also iterated on a "location" mechanic that gave 
 
 Here's an overview of a hypothetical location mechanic during early *Ixalan* design:
 
-![](http://media.wizards.com/2017/images/daily/pyKEOceEQ6.jpg)
+![](https://i.ormos.uk/ac/af/acafd718858aebf9ecc07716226b882018dc530ca62ae8711cb53d6348bf080e.jpg)
 
 A promising "traveling" mechanic we tried was called "conquer." Here's an example:
 
@@ -200,7 +200,7 @@ Brave New Isle
  Land – Island  
  T: Add U to your mana pool.
 
-![](http://media.wizards.com/2017/images/daily/L3FX5a5D8P.png)
+![](https://i.ormos.uk/7f/8c/7f8c6e0bc49524df38ef3421014b8e1c166083f9abac4d8a82114158b1ed58ab.png)
 
 The story is you found a treasure map, it points to a secret island in the ocean, but you must fly to get there. I showed this to Jenna, then others in creative, and everyone liked it. Jeremy Jarvis expressed concern over making ten to 20 different map illustrations ("We could burn the corners of one of them, I guess"), so we expanded the front sides to be anything that could "point the way" (a map, compass, or astrolabe\[nbsp\] . . .\[/nbsp\]). Now everyone was on board that this would be *Ixalan*'s expression of "finding new or lost places." Cynthia Sheppard, lead art director for *Ixalan*, committed to this and began searching for a frame treatment that clued the player into not simply playing the backside of the card as a normal land drop. The art budget increased accordingly.
 

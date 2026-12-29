@@ -52,10 +52,10 @@ archive_source:
   sha256: d825cd54936effedc25468cf6293bcc72f63dcf5e5a5122f921c2cfe5844aa0f
 render_recovery: []
 ---
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D2_Team3.jpg)  
+![](https://i.ormos.uk/e7/9b/e79befcd66736194b894b4eddb1d4e7dd311ae7e9800ceef6c33f681433d2f81.jpg)\
 *Team Inside Games (Jonathan Melamed – Mateus Martins – Paulo Martinello)* 
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D2_Team4.jpg)  
+![](https://i.ormos.uk/2c/8d/2c8d33a6f8ac691341f20c0495a3970e5cf7a404820a122dd11227c9882d8637.jpg)\
 *Team Barciella Romao Pattaro (Francisco Barciella – Carlos Romao – Eloi Pattaro)* 
 
 Hundreds of teams had gathered, but only two teams remained. The good news for Brazil is that this was an all-Brazilian finals. Team Inside Games were locals and would love to win it all, not just for themselves but also for the city of São Paulo. Team Barciella Romao Pattaro are from Brasília, and would attempt to wrest the title from them.
@@ -70,7 +70,7 @@ So...[Archangel Avacyn](https://web.archive.org/web/20160704000000/https://gathe
 
 ### Game 1
 
-![](http://media.wizards.com/2016/events/gpsao16/Finals-Pattaro.jpg)  
+![](https://i.ormos.uk/5a/2b/5a2b1ff16cd90d177a849c2f33cc421c3b38022a14491611bf1c606ce3fa7d0f.jpg)\
 *Eloi Pattaro delivers a swift beating, thanks to his opponent's mana troubles.* 
 
 Pattaro was quick to mount an assault, opening with [Town Gossipmonger](https://web.archive.org/web/20160704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Town+Gossipmonger), [Devilthorn Fox](https://web.archive.org/web/20160704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devilthorn+Fox), and [Daring Sleuth](https://web.archive.org/web/20160704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daring+Sleuth). [Hanweir Militia Captain](https://web.archive.org/web/20160704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hanweir+Militia+Captain) was the crucial fourth creature, transforming itself, and the [Inspiring Captain](https://web.archive.org/web/20160704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inspiring+Captain) on turn five signaled a lethal blow.
@@ -101,7 +101,7 @@ However, [Aberrant Researcher](https://web.archive.org/web/20160704000000/https:
 
 No matter, [Compelling Deterrence](https://web.archive.org/web/20160704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compelling+Deterrence) was the game-winner for Martinello.
 
-![](http://media.wizards.com/2016/events/gpsao16/Finals-Martinello.jpg)  
+![](https://i.ormos.uk/40/e5/40e539043b7eb07d544c134d9c0f78db388f8af0acb2639a500348616a6119ef.jpg)\
 *Paulo Martinello tries very hard to fight back, and succeeds!* 
 
 Now that he was the first to win his match, only one of his two teammates needed to win.
@@ -120,7 +120,7 @@ As expected, a flurry of exchanges and removal spells reduced the board to what 
 
 In the end all Melamed had to do was to swing with his entire team, comprising [Stromkirk Mentor](https://web.archive.org/web/20160704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stromkirk+Mentor), [Crow of Dark Tidings](https://web.archive.org/web/20160704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crow+of+Dark+Tidings), and a pair of Zombie tokens granted by [Gisa's Bidding](https://web.archive.org/web/20160704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gisa%27s+Bidding). Sometimes, strength in numbers does work!
 
-![](http://media.wizards.com/2016/events/gpsao16/Finals-Melamed2.jpg)  
+![](https://i.ormos.uk/dc/8e/dc8e90aa642faade2650e7d6443c3f05f48fe1e8d1e5136fbf54e8189901d446.jpg)\
 *Jonathan Melamed clinches Game 1. If he wins the next game, the entire match is over!* 
 
 **Melamed 1 – Barciella 0** 
@@ -153,7 +153,7 @@ Barciella was in trouble because his creatures were much smaller. Eventually, he
 
 Eventually, Barciella's [Stallion of Ashmouth](https://web.archive.org/web/20160704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stallion+of+Ashmouth), enhanced with [Spiteful Motives](https://web.archive.org/web/20160704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiteful+Motives), evened up the match for the team, and [Burn from Within](https://web.archive.org/web/20160704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burn+from+Within) directly to Melamed's dome sped up the process.
 
-![](http://media.wizards.com/2016/events/gpsao16/Finals-Barciella.jpg)  
+![](https://i.ormos.uk/5e/e7/5ee797a3af9c4c401f596f3ca9d7a25346ee1306eba8a0007095eb765bc98a11.jpg)\
 *Francisco Barciella evens up the score for both teams!* 
 
 **Melamed 1 – Barciella 2** 
@@ -168,14 +168,14 @@ You'll see in a moment.
 
 ### Game 1
 
-![](http://media.wizards.com/2016/events/gpsao16/Finals-Romao.jpg)  
+![](https://i.ormos.uk/1c/bf/1cbf8b2f3d3cfd6f6aa1dfb30beda711bfc26c49406c2cadea71b41a59948a71.jpg)\
 *Carlos Romao quickly assembles a synergistic board state.* 
 
 Romao started with double [Erdwal Illuminator](https://web.archive.org/web/20160704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erdwal+Illuminator), making any form of investigations very scary for his opponent. Ongoing Investigate was insane, as was the [Graf Mole](https://web.archive.org/web/20160704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Graf+Mole) that showed up later. This combination of cards not only gave Romao an endless stream of cards, but also a lot of life! Now you see what I mean about the game taking so long!
 
 However, Martins put up a very good fight, producing [Wicker Witch](https://web.archive.org/web/20160704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wicker+Witch), [Soul Swallower](https://web.archive.org/web/20160704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Swallower), and [Epitaph Golem](https://web.archive.org/web/20160704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Epitaph+Golem). After encountering a [Fork in the Road](https://web.archive.org/web/20160704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fork+in+the+Road), Martins was one card type away from Delirium, but he had to deal with a transformed [Solitary Hunter](https://web.archive.org/web/20160704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solitary+Hunter) from Romao.
 
-![](http://media.wizards.com/2016/events/gpsao16/Finals-Martins.jpg)  
+![](https://i.ormos.uk/7a/ee/7aee708b9695a1f4fdde46bc69c822a4c3629c8c2870d26bba5054c5d03011ba.jpg)\
 *Mateus Martins puts up strong defenses, but can't quite seal the game.* 
 
 But the beatdown wasn't quite fast enough, because Martins was able to amass a huge board of Insect tokens thanks to [Crawling Sensation](https://web.archive.org/web/20160704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crawling+Sensation). [The Gitrog Monster](https://web.archive.org/web/20160704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Gitrog+Monster) showed up a while later, and both players were drawing so many cards that neither had a way to break through.

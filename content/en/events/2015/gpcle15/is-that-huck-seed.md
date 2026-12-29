@@ -60,7 +60,7 @@ I had the opportunity to get to the bottom of things when Seed was called for a 
 
 I sat down with Seed after the match to ask why we’re seeing him at a Magic Grand Prix.
 
-![](http://media.wizards.com/2015/events/gpcle15/clevelandseedicon.jpg)
+![](https://i.ormos.uk/22/95/229579638332005e0e39778a1d621b2c68950447338e411e2c0fb2eb6ff4398e.jpg)
 
 Four months ago, Seed’s 11 year old son started getting into Magic after seeing some friends play. Seed learned the basic rules and played a half-dozen games with his son. At that point, he was just playing to spend some quality time with his son. They went to a local Friday Night Magic and started to gain a more solid understanding of the rules.
 

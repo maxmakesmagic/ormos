@@ -67,7 +67,7 @@ render_recovery:
 ---
 *Wilds of Eldraine* is now available on *MTG Arena*, and with it comes a fresh new set of packets to choose from in *Jump In! m*atches.
 
-![](https://media.wizards.com/2023/images/daily/jumpin_woe_splash.jpg) 
+![](https://i.ormos.uk/12/96/1296fed6c2b41fd06b444f5b5d94271d04d35f143d8bdd2fa7e4948c83cdac1b.jpg)
 
 There are ten new packets featuring [cards from *Wilds of Eldraine*.](https://web.archive.org/web/20230905000000/https://magic.wizards.com/en/products/wilds-of-eldraine/card-image-gallery) Each packet has a some variability in the cards you’ll find in each to keep things interesting game after game (you can see these in the tables below each decklist below).
 

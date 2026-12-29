@@ -100,7 +100,7 @@ It seemed like he all the answers he needed to control the game. Li's [Savage Kn
 
 At this point, he had more creatures and cards in hand than Li had. [Overwhelm](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overwhelm)ed by Nakamura's immense card advantage and card selection shenanigans, Li eventually succumbed to [Snowhorn Rider](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snowhorn+Rider) and [Woolly Loxodon](https://web.archive.org/web/20141004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woolly+Loxodon). 
 
-![](http://media.wizards.com/2014/events/gpsha14/FM6-Fabien-Li.jpg)
+![](https://i.ormos.uk/1a/c2/1ac2a3c444e21dd90ec528f5fa8e84d81fa48eaf680b4770f0c873947071ab4f.jpg)
 
  *Fabien Li was unable to keep up with the card advantage.* 
 

@@ -76,7 +76,7 @@ render_recovery:
 ---
 Giving something a name is a powerful way to create discussion. Words like "love" and "schadenfreude" give emotions and feelings a singular point of reference. Abstract notions can be distilled into words like "liberty" and "tyranny." Having a name for something allows it to be conveyed easier and, therefore, talked about in more meaningful ways.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Brainstorm.jpg)
+![](https://i.ormos.uk/10/51/10512573b8979206ec2c64b52586ce47e43cf69cc1c1fa4d0d05855fa41893da.jpg)
 
 [Brainstorm](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) | Art by [Willian Murai](https://web.archive.org/web/20150219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Willian+Murai%22%5D)
 

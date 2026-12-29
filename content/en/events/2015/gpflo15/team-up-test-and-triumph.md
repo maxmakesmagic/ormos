@@ -70,7 +70,7 @@ Seibold admitted that very often this only happens after a lot of games in a giv
 
 This also seems to be the only way to convince one's teammates of the utility of specific cards. You need to show them that a card is as good as you say. According to the Gräfensteiners, it's very rare that one can convince someone with words only.
 
-![](http://media.wizards.com/2015/events/gpflo15/GPFLO15_seiboldgrafensteiners.jpg)  
+![](https://i.ormos.uk/99/8a/998a984cba369dfd1966d8b948e20f370d8aaa4fbb451e18478f1013f9c6d406.jpg)\
 *Left to right: Daniel Gräfensteiner, Christian Seibold, Tobias Gräfensteiner* 
 
 Today marked only the second occasion that the Germans have opened a Team Sealed pool in the current format. They said it wasn't much of a disadvantage, though. "The only difference it makes is that it's harder for us to tell whether the pool is really strong or not." Tobias added (with a smirk) that the main advantage of being familiar with a format's typical Team Sealed pool was that one could complain more easily about one's own pool being too weak.

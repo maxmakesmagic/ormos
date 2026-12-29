@@ -72,7 +72,7 @@ Though Saito had plenty of mana, not to mention access to colorless should he ne
 
 The Japanese pro couldn't find a second Swamp, but he did land an [Essence Depleter](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Depleter), which alongside [Kozilek's Translator](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Translator) began draining Anteri for one every turn. The cycle continued for the next several turns as Anteri sought an answer to the “combo.” He finally found it in [Outnumber](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outnumber), but when a timely [Unnatural Endurance](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unnatural+Endurance) from Saito saved his Depleter the pair were off into the second game with Saito in the lead.
 
-**![](http://media.wizards.com/2016/events/gpmex16/GPMexicoCity_16_FinalsSaito.jpg)**  
+**![](https://i.ormos.uk/6d/66/6d66c909d5eb64f2c4fa482dcecd36777f60baea9b8c205138a90fa2daf74b66.jpg)**\
 *Tomoharu Saito's three-color deck was high on power level, provided he could find the right colors*
 
 The second game saw Saito again have all three color of mana on the third turn, though his hand was fairly pedestrian. It was a slow start for both players, as Saito curved managed both [Maw of Kozilek](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maw+of+Kozilek) and Translator while Anteri's first foray onto the board was a [Cinder Hellion](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cinder+Hellion) on the fifth turn.
@@ -85,7 +85,7 @@ That meant an eighth land to begin activating Invoker, but three straight turns 
 
 As the players shuffled up for the third and final game, Anteri let out a long and audible sigh, keenly aware of exactly how close he was to losing control — and the tournament — in the second game. Saito calmly picked up his cards and began to sideboard, though his patented “Saito slaps” betrayed his nerves.
 
-**![](http://media.wizards.com/2016/events/gpmex16/GPMexicoCity_16_FinalsAnteri.jpg)**  
+**![](https://i.ormos.uk/be/af/beaf940f97e4d178b5040c69dd67cfcf91481fe6f1778de9366b45fd9f2cd1f6.jpg)**\
 *No. 17 Fabrizio Anteri squeaked out a narrow victory in the second game, barely keeping his title hopes alive.*
 
 The pair traded removal spells early in the third game, but it was Anteri who drew first blood, using the power of the Surge mechanic to chain [Expedite](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Expedite) into [Jwar Isle Avenger](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jwar+Isle+Avenger) on the fourth turn. The flier began to chip away at Saito's life total for the second game in a row.

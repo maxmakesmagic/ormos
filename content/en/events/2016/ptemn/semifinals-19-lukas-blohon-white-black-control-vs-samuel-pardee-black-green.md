@@ -76,7 +76,7 @@ Well, I heard that card was pretty good.
 
 In the meantime, Blohon's turn-three [Liliana, the Last Hope](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%2C+the+Last+Hope) had ticked up all the way to 7 loyalty, and he used [Languish](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish) to clear away an opposing [Den Protector](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) that would endanger the ultimate. Not having found [Ruinous Path](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruinous+Path), Pardee could only sit and watch Blohon reach for the feared emblem—as well as two accompanying Zombie tokens.
 
-![](http://media.wizards.com/2016/events/ptemn/sf_PTEMN-20160806-629.jpg)  
+![](https://i.ormos.uk/c8/59/c8590d902279f3b064b82c201d7da83e343d099b3bc795aeba592b203fbe0d89.jpg)\
 *Sam Pardee looked to get off to a quick start to avoid being run over by Zombies.*
 
 [Ob Nixilis Reignited](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis+Reignited) was the follow-up, then Blohon reached for four more Zombie tokens.
@@ -95,7 +95,7 @@ Facing [Ob Nixilis Reignited](https://web.archive.org/web/20160807000000/http://
 
 "Yes, I think I am slightly unfavored here, but if you don't get any action and I keep having planeswalkers, then things get really bad for you." Hopefully, some additional discard spells will help against the "superfriends." Then again, Blohon was bringing in all four [Gideon, Ally of Zendikar](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar)s.
 
-![](http://media.wizards.com/2016/events/ptemn/sf_PTEMN-20160807-675.jpg)  
+![](https://i.ormos.uk/90/77/9077906ea3f893111781dbd34e0d6203bfbc5243d9dfaaf74c6cc0dffac8ddf2.jpg)\
 *Lukas Blohon was not content to play just a few superfriends—he needed them all.*
 
 As logic would dictate, Pardee's first [Duress](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) went for Gideon, while [Transgress the Mind](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transgress+the+Mind) took out [Ob Nixilis Reignited](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis+Reignited). Blohon returned the favor with [Transgress the Mind](https://web.archive.org/web/20160807000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transgress+the+Mind), only to have it miss.

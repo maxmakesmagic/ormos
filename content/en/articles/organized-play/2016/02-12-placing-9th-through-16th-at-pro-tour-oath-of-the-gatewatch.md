@@ -68,7 +68,7 @@ For this tournament, it could have easily been a clean cut to the Top 8 had top 
 
 # 9th Place—William Jensen
 
-![](http://media.wizards.com/2016/images/daily/OP20160212_Huey.jpg)
+![](https://i.ormos.uk/1d/2b/1d2bdb2dbf607978b53fd8cb7ae6694cfda9c3d5363ad397939e82f64c167983.jpg)
 
 Hall of Famer William "Huey" Jensen was the highest-finishing player from the Pantheon. It could have easily been his teammate Owen Turtenwald in this spot, but the two close friends had to play each other in the last round on Saturday in an Infect mirror match. Over the course of the tournament, Jensen went 5-1 in Limited and 7-3 in Modern. You can play the Pantheon Infect deck in the [Pro Tour Gauntlet](/en/articles/magiconline/2016/02-03-pro-tour-gauntlet-comes-to-magic-online) on *Magic Online*, but you may have troubles if you run up against the Colorless Eldrazi deck from the ChannelFireball/Face to Face Games contingent.
 
@@ -78,7 +78,7 @@ Hall of Famer William "Huey" Jensen was the highest-finishing player from the Pa
 
 # 10th Place—Jason Chung
 
-![](http://media.wizards.com/2016/images/daily/OP20160212_Jason.jpg)
+![](https://i.ormos.uk/a7/ec/a7ecd7222f126188a59a1528ddd8f81f9f190b0cd62d86eab1fdc8c6ab719e5e.jpg)
 
 Platinum Pro Jason Chung finished Round 15 and, while players know anything can happen and there are no guarantees of a draw, thought he was headed for the second Top 8 of his young career. Instead he found himself facing off against one of the most formidable players in the game, playing the scariest deck in the tournament. Pro Tour Champion Ivan Floch defeated the Blue Moon player with the Colorless Eldrazi deck, and when the standings were announced, Chung was two spots away from an opportunity to play on Sunday.
 
@@ -96,7 +96,7 @@ Chung's Blue Moon deck may not have reached the Sunday stage, but it is a part o
 
 # 11th Place—Paul Cheon
 
-![](http://media.wizards.com/2016/images/daily/OP20160212_Cheon.jpg)
+![](https://i.ormos.uk/83/e5/83e5380ccd41897943024d122d8d19ab845e8a66c465b11b138ff5a626ade29e.jpg)
 
 This was another great finish for the ChannelFireball/Face to Face Games collaboration. Between the 20 players across both teams, they ended up with ten players finishing in the Top 25. Cheon was one of the few members of the team to not play the Colorless Eldrazi deck, opting instead to play Affinity. On Day One he was able to exploit that to his advantage during one of the Modern rounds.
 
@@ -108,13 +108,13 @@ The finish puts Cheon in an excellent position to clinch Gold. He only needs to 
 
 # 12th Place—Josh McClain
 
-![](http://media.wizards.com/2016/images/daily/OP20160212_McClain.jpg)
+![](https://i.ormos.uk/dc/c7/dcc7b5b14b5edaa025235eb28a24aabc96c3e12a98f906662c640522fbe134b4.jpg)
 
 Josh McClain actually finished better than anyone else from Team Face to Face Games—and Team ChannelFireball, for that matter—with the Colorless Eldrazi deck that his team built for the Pro Tour. He finished 9-1 in Modern and was tripped up from making the Top 8 by a 3-3 Draft record.
 
 # 13th Place—Oliver Tiu
 
-![](http://media.wizards.com/2016/images/daily/OP20160212_Tiu.jpg)
+![](https://i.ormos.uk/ae/b2/aeb26bd0131c77802c2cfa37bbaeb9f865674e2179bbf440456344754ed6f5f1.jpg)
 
 The eighteen-year-old Massachusetts player was only playing in the second Pro Tour of his young career, but he has already earned the admiration of the likes of Hall of Famer William Jensen and Player of the Year Mike Sigrist. Both are familiar with Oliver Tiu—the highest-finishing player on Team Hotsauce Games—from the New England *Magic* scene, and made a point to call him out as a player to keep an eye on at the Pro Tour.
 
@@ -138,7 +138,7 @@ When I caught up with Tiu, he was sitting in the audience Sunday absorbing every
 
 # 14th Place—Kentaro Yamamoto
 
-![](http://media.wizards.com/2016/images/daily/OP20160212_Yamamoto.jpg)
+![](https://i.ormos.uk/0b/a5/0ba5089272c78ae48beab0b5ab7a18580eb3bd9024f4e70759d32ea6e4758659.jpg)
 
 Japan's Kentaro Yamamoto already has three Pro Tour Top 8 finishes in his career and came within percentage points of adding a fourth. He was the highest finisher for Japan's Team Cygames and played one of the scarier decks in the tournament: a [Through the Breach](https://web.archive.org/web/20160212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Through+the+Breach) deck that was also piloted by Kenji Tsumura, Yuuya Watanabe, and Yuuki Ichikawa.
 
@@ -146,7 +146,7 @@ Yamamoto split his four losses evenly across both formats and is in 11th place f
 
 # 15th Place—Oliver Polak-Rottmann
 
-![](http://media.wizards.com/2016/images/daily/OP20160212_Polak-Rottman.jpg)
+![](https://i.ormos.uk/99/68/99689ce321675a14e9f5d709149ff317a52b66317f66e2dd78e1ed21cf928665.jpg)
 
 Austrian player Polak-Rottmann was the highest-placing member of Team EUreka, but he was also one of the few team members not playing their Death's Shadow Zoo deck. Instead the veteran player was piloting an Infect deck that he felt very comfortable playing. He went 7-3 in Modern and posted a hearty 5-1 record in Draft. That mirrored his Day Two record at the Grand Prix, where he also finished in the Top 16.
 
@@ -168,7 +168,7 @@ Polak-Rottmann was looking forward to tackling a new Standard format at the next
 
 # 16th Place—Alexander Hayne
 
-![](http://media.wizards.com/2016/images/daily/OP20160212_Hayne.jpg)
+![](https://i.ormos.uk/ad/7c/ad7c5bf7fd9b971232a6ad5e7167cd8cf6340d975597957f1401e1f53811f9ea.jpg)
 
 In the alternate universe where the Pro Tour still cut to a Top 16, a goateed Alexander Hayne would have been a clean cut just below the 12-4 at 11-4-1. He was the fifth member of the ChannelFireball/Face to Face Games collaboration to make the Top 16, which gives you an idea of just how dominant that team's performance was over the weekend.
 

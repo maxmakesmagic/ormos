@@ -100,7 +100,7 @@ Another tendril slammed into his ribs before he could angle out of its path. He 
 
 Littering the tall grass all around him were rough chunks of a fallen, shattered hedron—one of the countless eight-faced monolithic stones that Gideon had seen while on the plane. There was something about them that the Eldrazi reacted to. Nobody could quite explain it to him, but many of the Zendikari carried small hedrons as wards, or replaced spearheads and arrowheads with them. The kor even painted their bodies with designs that matched the hedrons' intricate carvings. To Gideon, at that moment, what mattered was that the hedron chunks were heavy and jagged.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Plains123755.jpg)
+![](https://i.ormos.uk/bc/cc/bccc0340cd8f1eabba79d1fc4b9bc3abd3b4d3c81497a56053be0cc4541b22bd.jpg)
 
 Plains | Art by [Vincent Proce](https://web.archive.org/web/20150715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Vincent%20Proce%22%5d)
 
@@ -166,7 +166,7 @@ Gideon didn't know for sure. The pleasure of closing his eyes and drifting out o
 
 The light drizzle that had been falling on Ravnica for more than a month did little to keep Tin Street from burning. Nor Foundry Street, when it went up the night before.
 
-![](http://media.wizards.com/2015/images/daily/cardart_FiveAlarmFire.jpg)
+![](https://i.ormos.uk/65/e7/65e77ebcb0fb1429a50e93f79e1dfc46ed16678aa786c1b5a0a4c922e72f234f.jpg)
 
 [Five-Alarm Fire](https://web.archive.org/web/20150715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Five-Alarm+Fire) | Art by [Karl Kopinski](https://web.archive.org/web/20150715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karl%20Kopinski%22%5d)
 
@@ -178,7 +178,7 @@ The whole thing started with a murder—Dargig, a black market weapons runner wh
 
 The way Dars explained it to Gideon, Dargig had been found in an alley off of Tin Street in a pool of blood, stabbed in the throat. Word spread that the goblin criminal kingpin, Krenko, did the deed himself when a weapons drop went bad.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ShattergangBrothers.jpg)
+![](https://i.ormos.uk/13/63/1363c0dba149287330db116f23de0b728051d6684dba754f4c78cb03674f1055.jpg)
 
 [Shattergang Brothers](https://web.archive.org/web/20150715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shattergang+Brothers) | Art by [Kev Walker](https://web.archive.org/web/20150715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kev%20Walker%22%5d)
 
@@ -196,7 +196,7 @@ As long as the fighting continued, the unguilded population—the gateless—was
 
 Unacceptable.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BorosPrecinct.jpg)
+![](https://i.ormos.uk/b8/83/b883b4ecf9cd0de97ad8f4c967db346d5cb845a8ab039f175f1f764e0b6f4bdb.jpg)
 
 Art by [Richard Wright](https://web.archive.org/web/20150715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Richard%20Wright%22%5d)
 
@@ -266,7 +266,7 @@ But then, Gideon probably would too.
 
 Shield scuffed, and sural unfurled, Gideon planted himself in the narrow path that twisted its way between the chalk cliffs rising up from the shore.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Plains123770.jpg)
+![](https://i.ormos.uk/12/5f/125fb0eb2524803b3cb3521410caf618b2edb5d3c54725b0a657d94b2a057c48.jpg)
 
 Plains | Art by [Véronique Meignaud](https://web.archive.org/web/20150715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22V%C3%A9ronique%20Meignaud%22%5d)
 
@@ -308,7 +308,7 @@ Above the carnage, Gideon saw a woman step off the edge of the canyon wall that 
 
 "I'm afraid this is where I leave you, vermin," Gideon said, spinning out of a spawn's grasp.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Staggershock.jpg)
+![](https://i.ormos.uk/6b/d3/6bd318054c753f872204b8603e4b28c05b7f861827d385db21832f33d8adbbae.jpg)
 
 [Staggershock](https://web.archive.org/web/20150715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Staggershock) | Art by [Raymond Swanland](https://web.archive.org/web/20150715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raymond%20Swanland%22%5d)
 
@@ -338,7 +338,7 @@ However, when Gideon saw a grimness in Munda's face that was exceptional even fo
 
 Rain had saturated the bandage on his cheek and it sagged soggily, exposing the deep cut beneath. He'd have to take care of it later. There were prisoners down here somewhere. First things first.
 
-![](http://media.wizards.com/2015/images/daily/cardart_D11LoadScreen.jpg)
+![](https://i.ormos.uk/9f/84/9f8410477dea2ecc493cc563acdb0ad50cf6ac25ae67f898665512f711736f26.jpg)
 
 Art by [Michael Komarck](https://web.archive.org/web/20150715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Michael%20Komarck%22%5d)
 
@@ -436,7 +436,7 @@ Gideon knelt. "What was her name?"
 
 The merfolk shook her head. "We were just there. There's nothing left inside. We were attacked trying to get out. Besides, Kendrin was the expert, not me. I was her escort on her expeditions…and I failed." She slammed her fist against the stone wall, and a moment later, the whole wall seemed to explode outward over empty space. The merfolk would have tumbled backward with it over the side of the sea wall had Gideon not grabbed hold of her hand. Enormous tendrils appeared, yanking away the remaining masonry so that their source came into view—an Eldrazi monster, faceless and terrible, at the end of its ascent up the vertical expanse. Tendrils continued their devastating course, threshing stonework until only powder remained.
 
-![](http://media.wizards.com/2015/images/daily/cardart_AncientStirrings.jpg)
+![](https://i.ormos.uk/1b/1a/1b1a83417b0a3173d49f3dc377ead89887ca500a7dc2daf64f262a11342a59dc.jpg)
 
 [Ancient Stirrings](https://web.archive.org/web/20150715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Stirrings) | Art by [Vincent Proce](https://web.archive.org/web/20150715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Vincent%20Proce%22%5d)
 
@@ -444,7 +444,7 @@ Gideon and the merfolk scrambled up a pile of rubble that had once been a second
 
 The Zendikari were a resilient lot, and even now, he saw that many continued to fight in defensive pockets. They had been destroying Eldrazi all day, but it wasn't enough. The truth of it was Sea Gate was lost. This approach was not enough.
 
-![](http://media.wizards.com/2015/images/daily/cardart_PathrazerofUlamogPromo.jpg)
+![](https://i.ormos.uk/a6/2c/a62cc78054c5086b9c7e3ca2dd1191211b3c2f1291ad30d955838cb953d91f4b.jpg)
 
 [Pathrazer of Ulamog](https://web.archive.org/web/20150715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pathrazer+of+Ulamog) | Art by [Goran Josic](https://web.archive.org/web/20150715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Goran%20Josic%22%5d)
 

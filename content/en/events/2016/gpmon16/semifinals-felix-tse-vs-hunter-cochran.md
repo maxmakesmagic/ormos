@@ -62,7 +62,7 @@ Hunter Cochran of Arkansas had just come off a hard-fought match against first s
 
 ### The Games
 
-![](http://media.wizards.com/2016/events/gpmon16/sf_GP_Mont16_Cochransemis.jpg)
+![](https://i.ormos.uk/17/3c/173c4d26a4f0ae5634527dd88ac557d16343f59531c0713e4211a34869a5b88c.jpg)
 
 Cochran chose to play, and answered a [Ravenous Bloodseeker](https://web.archive.org/web/20160801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Bloodseeker) from Tse with a [Shrill Howler](https://web.archive.org/web/20160801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrill+Howler). Tse kept his vampire home and brought out [Skirsdag Supplicant](https://web.archive.org/web/20160801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirsdag+Supplicant). Cochran swung in. Tse pitched a land and went for the block. Bad news awaited in the form of [Waxing Moon](https://web.archive.org/web/20160801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waxing+Moon). Tse's situation was suddenly quite unpleasant. He had nothing that could deal with the [Howling Chorus](https://web.archive.org/web/20160801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Chorus). He played [Succumb to Temptation](https://web.archive.org/web/20160801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Succumb+to+Temptation) and passed. Cochran hit for three, got himself a free horror, and played [Tangleclaw Werewolf](https://web.archive.org/web/20160801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangleclaw+Werewolf).
 
@@ -71,7 +71,7 @@ Tse fought on. He found [Murder](https://web.archive.org/web/20160801000000/http
 
 Time was running out for Cochran. He turned his whole force sideways. Tse blocked as best he could, but Woodcutter's Gift on [Timber Shredder](https://web.archive.org/web/20160801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timber+Shredder) meant that not even transforming his [Pariah](https://web.archive.org/web/20160801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pariah) would save him. There was simply too much unblocked damage.
 
-![](http://media.wizards.com/2016/events/gpmon16/sf_GP_Mont16_Tse.jpg)
+![](https://i.ormos.uk/e5/a4/e5a4f3403d9b2392767dfe6ed59b6bc5a9924f804bee9dae9bf01610c3b3302c.jpg)
 
 **Cochran 1 – Tse 0**
 
@@ -81,6 +81,6 @@ Cochran didn't want to give Tse any extra time. He flashed in [Drownyard Behemot
 
 Tse scratched and clawed as best he could. He tried to trade his Dragoon for the Herald after madnessing out [Weirded Vampire](https://web.archive.org/web/20160801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weirded+Vampire), but Cochran was ready with [Spontaneous Mutation](https://web.archive.org/web/20160801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spontaneous+Mutation). Tse was running out of blockers. Cochran added [Quilled Wolf](https://web.archive.org/web/20160801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quilled+Wolf) and passed. Tse watched his board dwindle as Cochran poured on the pressure. [Ulvenwald Mysteries](https://web.archive.org/web/20160801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulvenwald+Mysteries) again provided insurance, and soon Tse was facing an army with only an empty board and two life.
 
-![](http://media.wizards.com/2016/events/gpmon16/sf_GP_mont16_Cochransemis2.jpg)
+![](https://i.ormos.uk/ce/6d/ce6d2c9aa1b6cdc2e6dd23582134e451c760a8c391fcc62381db64bccff08b9b.jpg)
 
 **Hunter Cochran defeats Felix Tse 2-0**

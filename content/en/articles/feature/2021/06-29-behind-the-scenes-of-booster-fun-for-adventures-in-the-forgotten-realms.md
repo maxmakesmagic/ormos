@@ -123,7 +123,7 @@ Newer artists, too, were tapped to create art in the classic style. "I brought o
 
 The work on the rulebook card treatments didn't stop there. "We couldn't just do black-and-white cards to match the old monster manuals," said Tom, "so what could we do that seemed authentic and still be like a *Magic* card?"
 
-![Art progression of Drizzt Do'Urden rulebook art card](https://media.wizards.com/2021/images/daily/ysdyyfdfjy.png)
+![Art progression of Drizzt Do'Urden rulebook art card](https://i.ormos.uk/f6/50/f65009106e11bf2d4d1cd3bf7c3d23bf539c7a24b5d23caaa1c08b02f971d0b9.png)
 
 "We quickly landed on a parchment, toyed with the font, and the crop," continued Tom. "This treatment required a lot from our in-house team since the artists were sending in bitmap black-and-white drawings."
 

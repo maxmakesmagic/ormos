@@ -67,7 +67,7 @@ On the surface, it looked rather similar to what Pierre Dagen had played to a To
 
 Two [Dynavolt Tower](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dynavolt+Tower)s were literally the only spells in Vieren's main deck that couldn't be cast at instant speed. Dagen's Top 8 deck had had four and was using the artifact differently too. Said Vieren, "You would almost always slam [Dynavolt Tower](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dynavolt+Tower) as early as possible with Dagen's deck. This is not a Tower deck, it's pure control. You only use the Tower for some additional staying power in the late game. And you certainly don't just cast it on turn three."
 
-![](http://media.wizards.com/2016/events/gpmad16/MAD_decktech_vieren.jpg)  
+![](https://i.ormos.uk/2b/37/2b372b1aa3956a65498f6d4391cfde7b445ccd0bc18c30911d5fdf49ff477450.jpg)\
 *Peter Vieren* 
 
 Vieren pointed out the many counterspells in the deck and suggested that if you ever let your guard down, you would live to regret it. Or, worse yet, not live but regret it all the same. "For example, against White-Blue Control on the draw you don't want [Dynavolt Tower](https://web.archive.org/web/20161204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dynavolt+Tower) at all. If they Gideon you, you're dead."

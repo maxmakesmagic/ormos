@@ -60,7 +60,7 @@ The first was the twenty fourth-ranked Josh Utter-Leyton.
 
 “The big defining quality of *Fate Reforged* is how much better some of the cards are,” Utter-Leyton said, referring to the commons in Limited. “*Khans of Tarkir* had a flat power level across a lot of the commons – the cards are all fairly comparable. In *Fate Reforged* the good commons are just as good but they drop off right after that, and the rares are even better.”
 
-![](http://media.wizards.com/2015/events/gpcle15/gpcleveland-2015-d1-utter-leyton.jpg)  
+![](https://i.ormos.uk/f8/1c/f81c1305a258318b34a25d24cce3f9593411ad2847f5d2a967297039f26f9222.jpg)\
 *Josh Utter-Leyton looked to the context for evaluating many cards in Fate Reforged to change with the introduction of Dragons of Tarkir.*
 
 Does that perception of power affect how players should approach hitting *Fate* Reforged as the third pack? “That’s not different with the new set, but it has this quality to it,” Utter-Leyton said. However, he continued with an example of how perception of some cards will change rapidly. “One thing I’m expecting to move is Return to the Earth, to go from almost unplayable to one you actively want in your deck. In the new set there are lots of good enchantments and, obviously, lots of Dragons to kill.”
@@ -73,7 +73,7 @@ Another player taking a hard look at how the *Dragons of Tarkir*/*Fate Reforged*
 
 “I think it’s going to be closer to regular Limited – a two color deck every time,” Wilson said, comparing the many allied cycles of cards of *Dragons of Tarkir* to the enemy and wedge-colored options in *Khans of Tarkir*. “You’re only going to get one nonbasic land, from *Fate Reforged*.”
 
-![](http://media.wizards.com/2015/events/gpcle15/gpcleveland-2015-d1-wilson.jpg)  
+![](https://i.ormos.uk/c4/b5/c4b5c944111f83e7322e2310612b4481cbb9d170b051663336608e80fb721a07.jpg)\
 *Jacob Wilson felt some mechanics present in just Fate Reforged would feel different coming in the last pack rather than first.*
 
 While Utter-Leyton keyed in on a specific card that will change with context of the new set coming in, Wilson looked at how some mechanics will shift. “Any card with delve on it, when you’re picking them in the first pack you don’t know how many you can support,” Wilson explained. “When it comes at the end you’ll be able to tell if you have any synergies that fill up your graveyard, and how many delve cards you can afford to take.”

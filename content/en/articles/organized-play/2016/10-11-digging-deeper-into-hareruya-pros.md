@@ -66,7 +66,7 @@ Some teams are a legacy: [a consistent core surrounded dozens of different membe
 
 Tomoharu Saito is now almost synonymous with Hareruya, a *Magic: The Gathering* store in Japan. While the longtime pro has an impressive resume of *Magic* results, he's turned his attention in recent years to celebrating a passion for the game rivaled by few.
 
-![Tomoharu Saito](http://media.wizards.com/2016/images/daily/OP20161011_Saito.jpg)
+![Tomoharu Saito](https://i.ormos.uk/39/97/3997c5bbf51a9b6ff4e71e0e76a07c55ecf5cb3b599b034f271b671315c2323e.jpg)
 
 *Tomoharu Saito*
 
@@ -78,7 +78,7 @@ Tomoharu Saito is now almost synonymous with Hareruya, a *Magic: The Gathering* 
 
 "The only time we practice as a team is \[at\] the Draft camps we hold when a new set comes out," said Shuhei Nakamura, one of *Magic*'s most distinguished competitors. Even then, this collaboration is exclusively by the Japanese team members, with the rest finding their own way through Constructed.
 
-![Shuhei Nakamura](http://media.wizards.com/2016/images/daily/OP20161011_Nakamura.jpg)
+![Shuhei Nakamura](https://i.ormos.uk/92/24/9224e96048e1c4ead0becc420769c53b43fd74debb8882d0e09602e04be18d32.jpg)
 
 *Shuhei Nakamura*
 
@@ -88,7 +88,7 @@ Tomoharu Saito is now almost synonymous with Hareruya, a *Magic: The Gathering* 
 
 "Our team is wonderful because it consists of grinders who want to become pros and are always looking for a new challenge," added Yuta Takahashi, another mainstay of Japan's *Magic* pro scene. "I wasn't in a position where I was challenging myself to become a pro-level player. Because I had a pro player's mentality of 'I must win' and 'I must be a gentleman,' and because I want to push myself, I decided to join when Tomoharu Saito asked me to."
 
-![Yuta Takahashi](http://media.wizards.com/2016/images/daily/OP20161011_Takahashi.jpg)
+![Yuta Takahashi](https://i.ormos.uk/1c/47/1c47a98571c2eedee1c0f729434053cc2f1ea62bef413c3a0740b705065b86e3.jpg)
 
 *Yuta Takahashi*
 
@@ -102,7 +102,7 @@ Pierre Dagen was one of the first to consider what Saito was trying to achieve w
 
 Saito's vision for *Magic* means a number of things, and Dagen takes it seriously. "I can only speak for myself, but to me, we actually share this idea that our first responsibility as 'pro players' is to make *Magic* better, not only for ourselves but for pretty much everyone. And yes, that includes my opponents," said Dagen. "This translates not only in how we represent the brand, but also in what our actions bring for the game in general: we want to represent the game well, even when we are not winning."
 
-![Prophetic Prism](http://media.wizards.com/2016/images/daily/cardart_KLD_Prophetic-Prism.jpg)
+![Prophetic Prism](https://i.ormos.uk/ae/05/ae056bbe3bc79be837718cb3ba66eec104be14a04d50fd503f5c08f2432a4870.jpg)
 
 [Prophetic Prism](https://web.archive.org/web/20161011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Prism) | Art by [Noah Bradley](https://web.archive.org/web/20161011000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Noah+Bradley%22%5d)
 

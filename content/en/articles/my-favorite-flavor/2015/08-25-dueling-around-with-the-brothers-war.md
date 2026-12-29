@@ -74,7 +74,7 @@ render_recovery:
   - candres@gmail.com
   occurrences: 1
 ---
-![](http://media.wizards.com/2015/images/daily/cardart_Retaliate.jpg)
+![](https://i.ormos.uk/07/5d/075dddcb71c3a987af1046d686ca1d7a1b106b1d2270fabb913813fac0ae0f20.jpg)
 
 [Retaliation](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retaliation) | Art by [Tom Fleming](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Tom+Fleming%22%5D)
 

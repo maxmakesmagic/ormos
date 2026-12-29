@@ -87,7 +87,7 @@ render_recovery: []
 
 **David**: It was a super exciting time. It was a big-stakes event, and we were seeing the cards for the first time and trying to make sense of what was going on. It was exciting in terms of seeing a bunch of new cards and not knowing what to expect. Today a lot of your preparation for a Prerelease event might be learning all the combat tricks or learning all the things to play around—this tournament itself was such a blast because you legitimately had no idea what was going to happen next. I didn't know people in Toronto and wasn't able to network super easily to find out about cards. Every round was a big surprise, as you didn't know what was gonna happen.
 
-![](http://media.wizards.com/2016/images/daily/cardart_IA_Brainstorm.jpg)
+![](https://i.ormos.uk/3a/d2/3ad23172ab29b47696756ad2fa9a7d207084c4eb7291f4240e909cac8f95431e.jpg)
 
 [Brainstorm](https://web.archive.org/web/20161229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) | Art by [Christopher Rush](https://web.archive.org/web/20161229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Christopher+Rush%22%5d)
 
@@ -117,7 +117,7 @@ render_recovery: []
 
 Unfortunately, he beat me.
 
-![](http://media.wizards.com/2016/images/daily/cardart_4E_Balance.jpg)
+![](https://i.ormos.uk/45/12/451250141043dff1405161e62bffb007ce05cb901ba903d6307904153db424ee.jpg)
 
 [Balance](https://web.archive.org/web/20161229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balance) | Art by [Mark Poole](https://web.archive.org/web/20161229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mark+Poole%22%5d)
 
@@ -143,7 +143,7 @@ Unfortunately, he beat me.
 
 **Steve**: Oh god, I remember those rules! Back when you got lands in your starter deck you were pretty much forced to play three colors, you didn't have a choice. You couldn't get more than five \[of any given basic land type\].
 
-![](http://media.wizards.com/2016/images/daily/cardart_4ED_Mountain.jpg)
+![](https://i.ormos.uk/09/07/090799cb9917fd81fe0b42c5c47baf329ab11b79de13d8b8de823042cd71fb89.jpg)
 
 [Mountain](https://web.archive.org/web/20161229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=2383) | Art by [Douglas Shuler](https://web.archive.org/web/20161229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Douglas+Shuler%22%5d)
 
@@ -169,7 +169,7 @@ I quickly picked up on what Truc was doing. I think he figured it out because he
 
 **Brian**: When we went to the *Queen Mary*, I remember the first day we would get in drafts where cards that we thought would go first or second in our drafts at home—like Undo—would go around the table. I said that I would take [Undo](https://web.archive.org/web/20161229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undo) over [Kaervek's Torch](https://web.archive.org/web/20161229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaervek%27s+Torch). That was because I noticed my winning percentage playing with [Undo](https://web.archive.org/web/20161229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undo) was way higher than it was when playing Torch. Mark Justice thought I was crazy, but then I remember the first day we were just destroying everybody. John Yoo had this four-[Undo](https://web.archive.org/web/20161229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undo) deck—and he said he could've gotten six but he didn't know what to do with that many. That wouldn't be possible back home. We were all completely crushing the first day—everybody who played with us in Southern California did—and we ran into Mark and he said we were totally right. We educated the field in this weird way on the first day.
 
-![](http://media.wizards.com/2016/images/daily/cardart_VIS_Undo.jpg)
+![](https://i.ormos.uk/cc/9a/cc9a9ad68191891361d5fbf9f422b6443b8c9f085e1d6f59e9da4b7713f8fad3.jpg)
 
 [Undo](https://web.archive.org/web/20161229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undo) | Art by [Terese Nielsen](https://web.archive.org/web/20161229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Terese+Nielsen%22%5d)
 
@@ -195,7 +195,7 @@ The most important part of Limited's growth was non-tournament play. People woul
 
 **Steve**: I was exhausted and had had enough and went to sleep. My brother and Williams stayed up and drafted all night. They lost so much. I had to go get them the next morning. They just kept playing. We had lost like two drafts and they lost like four more overnight. And it wasn't just Gary Wise they were losing to; they were losing to other people too.
 
-![](http://media.wizards.com/2016/images/daily/cardart_VIS_Impulse.jpg)
+![](https://i.ormos.uk/6d/50/6d509fb3ad4c11a07f7551adf777b59f5b54121e0e6d1499df16db164f738646.jpg)
 
 [Impulse](https://web.archive.org/web/20161229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impulse) | Art by [Bryan Talbot](https://web.archive.org/web/20161229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Bryan+Talbot%22%5d)
 
@@ -225,7 +225,7 @@ And that's when he just started cursing under his breath. He leaned across the t
 
 **Brian**: By that time, Truc and John were moving out of the game, but this was the event we had always wanted—a Team Pro Tour! So we played in it, and the thing is, our Draft chops for that tournament were really, *really* good but we made the mistake of only practicing Sealed Deck a few times. So that was probably kind of the end. I was still in it for New York, but it was with my second team, Gab Tsang and Igor Frayman.
 
-![](http://media.wizards.com/2016/images/daily/cardart_USG_Befowl.jpg)
+![](https://i.ormos.uk/8f/be/8fbef3c3f51e2f09f76b80ffefa9c7c8a9e1b3eb4a5b5607206e2343337de840.jpg)
 
 [Befoul](https://web.archive.org/web/20161229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Befoul) | Art by [Pete Venters](https://web.archive.org/web/20161229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Pete+Venters%22%5d)
 

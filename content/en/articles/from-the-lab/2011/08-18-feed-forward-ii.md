@@ -144,7 +144,7 @@ Hello and welcome back to the Lab. As advertised, this week marks the return of 
 
 I was pondering the notion of feedback for this column, and it came to me that you all might want some from my own person. Although technically, since I'm doing the original feeding, I can't feed back. Call it feeding forward. Either way, I'd just like to take some quick (or not so quick) paragraphs to bare my soul for a bit.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl_cast.jpg) 
+![](https://i.ormos.uk/19/19/191944b5a968ab9ff54974e2a8e3b92c4757bdfe839dd5c29e77f1e960190286.jpg)
 
   
 
@@ -156,7 +156,7 @@ For three years, I've...
 
 Sorry, y'all. I had to take some shaky breaths during those ellipses. What I mean to say is: This experience has basically been three parts insane, two parts dream fulfilling, and one part spiritually transcendent. (In other words, all the parts are the same.) To go from typing innocent emails to Mark Gottlieb and Chris Millar, to having the universe offer me a writing opportunity out of thin air, to grappling with following those excellent **Magic**al writers, to typing these columns in mortal disbelief every single week, to seeing my name appear in association with those who create the game I love dearly, to receiving actual fan mail from readers and seeing everything come full circle... it's pretty astounding.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl_holistic.jpg) 
+![](https://i.ormos.uk/df/9c/df9cc5f1375a8a7119b96a39ecb5f3155a23d46c133dccfbcd7de610c85cc476.jpg)
 
   
 
@@ -168,7 +168,7 @@ This experience has been oddly spiritual in ways. If you follow your passion bli
 
 When I was setting up the nitty-gritty of the column, I was asked what card art I wanted in the background of my author pic. Oddly, it was at that moment that I realized what an opportunity I had in front of me. I was going to carry on my real life like nothing had changed, when all the while I suddenly had my own Batcave in a corner of cyberspace. I chose Dolmen Gate based on these reasons—based on everything I've been talking about. Dolmen Gate isn't necessarily a favorite mechanical card of mine, but that *art.* Looking at that photo now, it's a snapshot of myself three years ago, just before I was about to enter into this world. I snapped the photo, took a deep breath, and plunged through the gate into this experience, trusting that any external downers would be vanquished along the way. I think that's where the "prevent all combat damage part" comes in. These things make sense.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl_dolmen.jpg) 
+![](https://i.ormos.uk/8c/43/8c4395f37b8eaf3489c5cac8d4c0c3062b6e964b7ee8d7838f291d794e295bb1.jpg)
 
   
 
@@ -374,7 +374,7 @@ Here's DP:
 
 Pick-a-Word wins! As more of a word guy than a numbers guy, I was rooting for this one to win. Perhaps in the future I'll hold the Collector Number contest.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl101_water2.jpg) 
+![](https://i.ormos.uk/6b/8d/6b8d1c3e0ba5ce384bd42e945ec1c4ab1ee1d324cfafac0ef697e4db1b849aa1.jpg)
 
   
 

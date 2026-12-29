@@ -94,7 +94,7 @@ But if you'd rather go big, look no further than Ulvenwald Hydra.
 
 No muss, no fuss, just make your own giant, unblockable creature. Ulvenwald Hydra can search for *any* land, including this passage for Rogues. I'm not sure how a giant Hydra fits in there, but your opponent will be the one feeling the squeeze.
 
-![](http://media.wizards.com/2016/images/daily/TWsmDPXr3F.png)
+![](https://i.ormos.uk/cc/8a/cc8a23ec613c306b67f127d735c8c6fac30669b2621dbfdc63e86d84d59af05c.png)
 
 *Surprise!* 
 
@@ -122,7 +122,7 @@ Right, Equipment!
 
 Here's an all *Shadows over Innistrad* synergy that might cause opponents to feel trapped. When the Missionaries pick up a piece of Equipment, they transform into Lunarch Inquisitors and take a creature with them. That, in turn, triggers the Neglected Heirloom, which becomes Ashmouth Blade and turns the Inquisitors into a 7/7!
 
-![](http://media.wizards.com/2016/images/daily/eO4t12Sfgy.png)
+![](https://i.ormos.uk/b3/2a/b32ac056a1d281ccbdec1dae89bc7f4b7249cfe689e64a6730761764906465c9.png)
 
 *That’s one fancy knife.* 
 
@@ -149,7 +149,7 @@ But I saved my favorite for last.
 
 Really, any combination of two of these four cards does wonders, but as I looked around, I just kept going deeper. The Gitrog Monster plus [Molten Vortex](https://web.archive.org/web/20160325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Vortex) was the one pitched to me, and that one sounds great, since you draw a card for every land you pitch to [Molten Vortex](https://web.archive.org/web/20160325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Vortex). But going that direction could run you out of lands pretty quickly—unless you have a [Groundskeeper](https://web.archive.org/web/20160325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Groundskeeper) taking care of things for you. Even just [Groundskeeper](https://web.archive.org/web/20160325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Groundskeeper) and [Molten Vortex](https://web.archive.org/web/20160325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Vortex) lets you pay 1RG to deal 2 damage to anything. Alternatively, mix in Drownyard Temple, which comes back on its own, ready to either feed The Gitrog Monster or jump into play after being pitched to [Molten Vortex](https://web.archive.org/web/20160325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Vortex).
 
-![](http://media.wizards.com/2016/images/daily/4JIxI0iVJr.png)
+![](https://i.ormos.uk/19/db/19db241103bc7ff79148634f01aa7dfade148dfab7d29f57e99da3853925f8dd.png)
 
 *“We can’t fit all of that on one card, Blake.” —Graphics Department* 
 

@@ -67,7 +67,7 @@ R/W – Ball
 
 Ideally, the players drafting similar colours near each other were at least looking for differing strategies, but based on the mood of the players during deck construction, I suspect many of them suffered at the hands of their neighbours. Let's see how the Quarterfinals turned out!
 
-![](http://media.wizards.com/2015/events/gpsyd15/GPSydney_T8_Draft.jpg)  
+![](https://i.ormos.uk/6f/bf/6fbf1638a32b5a4a2e2d1863cd04dfd739cc7bf0c24f11a18da564f20c4eb077.jpg)\
 *The Grand Prix Sydney Quarterfinals underway.*
 
 Kelvin Chew took the first match from Zen Takahashi 2-0, his Eldrazi Scions providing enough of a road bump to allow his [Bane of Bala Ged](https://web.archive.org/web/20151011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bane+of+Bala+Ged) to devour Takahashi's board. John Seaton took the next match from Sugaya Hironobu 2-1, each player trying to out-value each other with incremental advantages, but Sugaya failing to find his [Quarantine Field](https://web.archive.org/web/20151011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quarantine+Field) to overpower Seaton. Alex Ball took the third match from Paul Costentin 2-1, and the last match went to Prads Pathirana, who defeated Chester Swords 2-1 on the back of his [Guardian of Tazeem](https://web.archive.org/web/20151011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guardian+of+Tazeem).

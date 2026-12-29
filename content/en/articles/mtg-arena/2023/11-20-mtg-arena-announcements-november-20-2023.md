@@ -76,7 +76,7 @@ render_recovery:
 
 ## Play with *The Lost Caverns of Ixalan* Now!
 
-![Three The Lost Caverns of Ixalan Limited packs with a dinosaur on each, and the text The Only Way Out is Through, Limited, Live Now](https://media.wizards.com/2023/images/daily/splash_lci_limited.jpg) 
+![Three The Lost Caverns of Ixalan Limited packs with a dinosaur on each, and the text The Only Way Out is Through, Limited, Live Now](https://i.ormos.uk/06/8c/068c6f27d99995dda4c6fc63c5049fb36180592c96268cee6f6c63e1e98d8a3a.jpg)
 
 *The Lost Caverns of Ixalan* is out now, and we have lots of ways to play, collect, and have fun with the new set!
 
@@ -91,13 +91,13 @@ Be sure to stop by the *MTG Arena* Store to pick up new cosmetics, too, like sti
 
 ## Arena Open: *The Lost Caverns of Ixalan* Limited, November 25–26
 
-[![Arena Open The Lost Caverns of Ixalan, November 25–26, Battle to the Bone](https://media.wizards.com/2023/images/daily/splash_lci_arenaopen.jpg)](https://web.archive.org/web/20231120000000/https://magic.wizards.com/news/mtg-arena/arena-open-the-lost-caverns-of-ixalan-limited-november-25-26) 
+[![Arena Open The Lost Caverns of Ixalan, November 25–26, Battle to the Bone](https://i.ormos.uk/60/a3/60a3e1cdecad81948e3279dcdd8a7e68b1681ce15ef0a143d843cc9d96f69ad2.jpg)](https://web.archive.org/web/20231120000000/https://magic.wizards.com/news/mtg-arena/arena-open-the-lost-caverns-of-ixalan-limited-november-25-26)
 
 This coming weekend is the first Arena Open since the release of the new set, and it's all about *The Lost Caverns of Ixalan*! Over two days, play in Sealed and Draft matches using the new set. Prove your quick grasp of the new mechanics and card interactions to reach the top and claim as much as $2,000, plus an invitation to the December Qualifier Weekend!
 
 Everyone who enters the [Arena Open: *The Lost Caverns of Ixalan* Limited event](https://web.archive.org/web/20231120000000/https://magic.wizards.com/news/mtg-arena/arena-open-the-lost-caverns-of-ixalan-limited-november-25-26) will receive the Kellan, Daring Traveler avatar:
 
-![Kellan, Daring Traveler art for the MTG Arena avatar entry reward](https://media.wizards.com/2023/images/daily/mi2owr1ylcr7.jpg) 
+![Kellan, Daring Traveler art for the MTG Arena avatar entry reward](https://i.ormos.uk/3a/97/3a97f1a469aaec413e6ab2cab408f1da699093110ed428539d4ef266c700ca92.jpg)
 
 Kellan, Daring Traveler (Avatar)
 
@@ -105,7 +105,7 @@ Kellan, Daring Traveler (Avatar)
 
 ## *The Lost Caverns of Ixalan* Story Decks and Festival, November 23–29
 
-[![Colorful, stylized card art of Huatli, Poet of Unity with the text, Journey Beyond Your Imagination, Story Decks, Nov 23–29](https://media.wizards.com/2023/images/daily/splash_lci_storydecks.jpg)](https://web.archive.org/web/20231120000000/https://magic.wizards.com/news/mtg-arena/the-lost-caverns-of-ixalan-story-decks-and-festival-event) 
+[![Colorful, stylized card art of Huatli, Poet of Unity with the text, Journey Beyond Your Imagination, Story Decks, Nov 23–29](https://i.ormos.uk/85/6e/856e0ae0855986fabbfe88ff868c124e36099082a44d5cdab98825b25f69390f.jpg)](https://web.archive.org/web/20231120000000/https://magic.wizards.com/news/mtg-arena/the-lost-caverns-of-ixalan-story-decks-and-festival-event)
 
 Play out pivoltal plot points from [*The Lost Caverns of Ixalan* story](https://web.archive.org/web/20231120000000/https://magic.wizards.com/en/story) with preconstructed story decks! [Check out the seven story decks](https://web.archive.org/web/20231120000000/https://magic.wizards.com/news/mtg-arena/the-lost-caverns-of-ixalan-story-decks-and-festival-event) that you can build and enjoy.
 
@@ -113,25 +113,25 @@ Plus, beginning this Thursday, November 23, and running through the Thanksgiving
 
 Here are the five card styles you can earn in *The Lost Caverns of Ixalan* story decks event:
 
-![Earthshaker Dreadmaw borderless card style](https://media.wizards.com/2023/images/daily/lci_storydecks_earthshaker_dreadmaw.png)
+![Earthshaker Dreadmaw borderless card style](https://i.ormos.uk/6b/75/6b75cf08b3503b450a5d3a66ce0d4211498cc2d4e3fb3c14602229f7c666d198.png)
 
 **Earthshaker Dreadmaw** 
 
-![Roaming Throne borderless card style](https://media.wizards.com/2023/images/daily/lci_storydecks_roamingthrone.png)
+![Roaming Throne borderless card style](https://i.ormos.uk/25/8a/258a9c3830e83dd86fe79602f3921b67c65ad3551805dcebcf2d76eae68d8e48.png)
 
 **Roaming Throne** 
 
-![Bringer of the Last Gift borderless card style](https://media.wizards.com/2023/images/daily/lci_storydecks_bringerofthelastgift.png)
+![Bringer of the Last Gift borderless card style](https://i.ormos.uk/08/c0/08c0cdb0fec7470a7b3a3b16786a16cef6a2ec14d593179d0dbd7467405d8ccf.png)
 
 **Bringer of the Last Gift** 
 
-![Kellan, Daring Traveler borderless card style](https://media.wizards.com/2023/images/daily/lci_storydecks_kellandaringtraveler.png) 
+![Kellan, Daring Traveler borderless card style](https://i.ormos.uk/94/d5/94d506240a7b9aea463c937444640fde67b0c5d21314d044984961368adc157d.png)
 
 Kellan, Daring Traveler
 
-![Huatli, Poet of Unity borderless card style](https://media.wizards.com/2023/images/daily/lci_storydecks_huatli_poetofunity.png) 
+![Huatli, Poet of Unity borderless card style](https://i.ormos.uk/2c/a0/2ca028019e4eaf05e1df431ec2cbac627073af39739ffd2699d1809c6f04b2a3.png)
 
-![Roar of the Fifth People borderless card style](https://media.wizards.com/2023/images/daily/lci_storydecks_roarofthefifthpeople.png) 
+![Roar of the Fifth People borderless card style](https://i.ormos.uk/36/49/36497d207493890df338bd92b5fd2f97658a293ad7c20ecd16ee1a60796dd619.png)
 
 Huatli, Poet of Unity // Roar of the Fifth People
 
@@ -214,9 +214,9 @@ The November 2023 Ranked Season begins October 31 at 12:05 p.m. PT and ends Nove
 *   Diamond Reward: 4 *The Lost Caverns of Ixalan* packs + 1,000 gold + Deep-Cavern Bat card style + Sanguine Evangelist card style
 *   Mythic Reward: 5 *The Lost Caverns of Ixalan* packs + 1,000 gold + Deep-Cavern Bat card style + Sanguine Evangelist card style
 
-![Deep-Cavern Bat card style](https://media.wizards.com/2023/images/daily/cardstyle_lci_deep-cavern_bat.png) 
+![Deep-Cavern Bat card style](https://i.ormos.uk/92/0c/920c6cf0bbd89f4fa7299435bae2c62c6ba213e42033232f5e1b4792166f7ec4.png)
 
-![Sanguine Evangelist card style](https://media.wizards.com/2023/images/daily/cardstyle_lci_sanguine_evangelist.png) 
+![Sanguine Evangelist card style](https://i.ormos.uk/67/49/6749bbd09940a9aef2b9c499a392e885f404e1c62e96b22003ad4134a3c760fd.png)
 
 * * *
 

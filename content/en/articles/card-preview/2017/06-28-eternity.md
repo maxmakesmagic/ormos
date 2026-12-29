@@ -128,7 +128,7 @@ Could Hour of Eternity make Blue-Black Zombies a thing? Not only do Zombies gain
 
 I haven't really addressed the cost of Hour of Eternity yet, but it must be discussed.
 
-![](http://media.wizards.com/2017/images/daily/1VgjPQkbGX_table01.png)
+![](https://i.ormos.uk/b5/6f/b56fc9a31ae0e73aeb8f7416ac80a6f7c07215e25018464eef2a6d11edd591e6.png)
 
 Nine mana to get three creatures back isn't bad, but since their power and toughness will be capped at 4, we must introduce a new element to our deck building to make sure we are getting the best value from the card. We need to reduce the cost; improve efficiency; or find a unique, game-winning combination that turns our mana investment into an instant payout.
 
@@ -150,11 +150,11 @@ In looking for game-winning combos with Hour of Eternity, one card kept coming u
 
 Double strike, vigilance, and haste are good, but granting other creatures haste is the hallmark of a game-winning card. Combine this with the upgrade from Hour of Eternity and you get, well, let me show you.
 
-![](http://media.wizards.com/2017/images/daily/OVqdHNNg5t.png)
+![](https://i.ormos.uk/32/77/32774c2378253f1194166221c7f6111d0c207746e0206167cf33920a9b798a2e.png)
 
-![](http://media.wizards.com/2017/images/daily/otIlEGWOFF.png)
+![](https://i.ormos.uk/5b/b8/5bb825e824db161d87fa6836f923a53d00ad97ed008f019a08d90596439692d5.png)
 
-![](http://media.wizards.com/2017/images/daily/izFNYqdduX.png)
+![](https://i.ormos.uk/82/72/82721281ca7737be663f0fc19d691f6ee20ae58ab0671bc21e2a63da3730a0d4.png)
 
 I'm sure this isn't the only big combination we're going to get, but it does illustrate the potential synergies Hour of Eternity can create.
 

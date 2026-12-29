@@ -92,7 +92,7 @@ Take, for example, **Magic**. It's a game driven by numbers, order, logic, and p
 
 *Boring!*
 
-![](http://media.wizards.com/images/magic/daily/sf/sf206_sleep.jpg)
+![](https://i.ormos.uk/76/8a/768aae3aa5700614a6b0c3e9d2bda272372e1de3873a613b1f80f77f7d990672.jpg)
 
 [Sleep](https://web.archive.org/web/20120731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleep) | Art by [Chris Rahn](https://web.archive.org/web/20120731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Chris+Rahn%22%5D)
 
@@ -393,13 +393,13 @@ A card's class isn't based on its type line or other characteristics. Classes ar
 
 To give an example, [Evolving Wilds](https://web.archive.org/web/20120731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds) is a great card for Commander. Searching up a basic land of your choice helps us cast spells. This type of effect is what I shorthand as the "Fetch" class. If you take the relevant text "search your library for a land" and search [Gatherer](https://web.archive.org/web/20120731000000/http://gatherer.wizards.com/) you can find many similar cards. Within my spreadsheet I can find all of them by just filtering the column for Fetch.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf206_redbull.jpg)
+![](https://i.ormos.uk/aa/0b/aa0b8b6f1722aee9d8406e776a82fab51e110970f435c65f0c96aae2daa9e335.jpg)
 
 I'm not reinventing the wheel, and what I call cards might vary from how you'd choose to. The point is that I create a very quick way to find the types of things I want. Building a Commander deck is daunting, but using a class system makes it much faster for me. And since I've added the classes for every card, we can create some much more peculiar decks. (**ProTip:** Adding classes to more than 800 unique cards is tedious. Bring caffeine if you plan to try it.)
 
 So what kind of deck would I want? I'm a fan of tokens, recursion, and [Glorious Anthem](https://web.archive.org/web/20120731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorious+Anthem)-type effects. The classes Tokens, Recursion, and Anthem can give us exactly that. I also want to ensure I have plenty of mana, so adding in the aptly named Card Draw and Fetch classes, as well as several nonbasic lands, should round out a typical deck.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf206_krenkoscommand.jpg)
+![](https://i.ormos.uk/3b/d3/3bd3b564d4f60dd0de4396de893392d98f2ee5578371e04e85a86c9e56cebbc1.jpg)
 
 [Krenko's Command](https://web.archive.org/web/20120731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krenko%27s+Command) | Art by [Karl Kopinski](https://web.archive.org/web/20120731000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Karl+Kopinski%22%5D)
 

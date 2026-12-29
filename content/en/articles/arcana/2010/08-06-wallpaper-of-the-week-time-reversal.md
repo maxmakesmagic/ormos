@@ -74,7 +74,7 @@ This week's wallpaper features Howard Lyon's Time Reversal artwork from *[**Magi
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/4c/69/4c69bd204782d04fd875bd77bfc66d6453067a326e7450f972a331a5fd915222.jpg"><img alt="Time Reversal" src="http://media.wizards.com/images/magic/daily/arcana/510_thumb.jpg" title="Time Reversal"></a>
+    <a href="https://i.ormos.uk/4c/69/4c69bd204782d04fd875bd77bfc66d6453067a326e7450f972a331a5fd915222.jpg"><img alt="Time Reversal" src="https://i.ormos.uk/32/ba/32ba0fb42347fc5312e47419b155771ddc294af9f36b3fdea824b115d25aeeae.jpg" title="Time Reversal"></a>
     <ul>
       <li><a href="https://i.ormos.uk/e1/74/e1742f302c1af466d6693990d6f948eaefe31c6a6f1be049ba105cc26d0678ee.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/4c/69/4c69bd204782d04fd875bd77bfc66d6453067a326e7450f972a331a5fd915222.jpg">1280x960 pixels</a></li>

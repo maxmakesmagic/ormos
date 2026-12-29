@@ -104,9 +104,9 @@ International Women's Day 2020 is being published in English.
 
 These amazing updates to some powerful legends look a little something like this:
 
-![](https://media.wizards.com/2020/images/daily/3q9AEnGsHD.jpg)
+![](https://i.ormos.uk/0f/40/0f40561b8283a565f075c191bdd62324c1f3afb68884df3c6fff9d8f6efe3f2c.jpg)
 
-![](https://media.wizards.com/2020/images/daily/Q4UQ6uuhml.jpg)
+![](https://i.ormos.uk/a0/ec/a0ec6bdeec748261ef35d06703f88b6814cb2b9916ea3bc93981e05bdac8e11b.jpg)
 
 When you purchase the International Women's Day drop, you'll get a follow-up email that will confirm your purchase. Your code will be made available once your item is on hand and ready to begin its shipping process.
 

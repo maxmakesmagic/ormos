@@ -62,7 +62,7 @@ A trend which obviously continued when *Kaladesh* Standard hit the Grand Prix ci
 
 "One way to look at it is that in Kuala Lumpur players chose white-blue to beat the deck which had been most popular at the Pro Tour: [Aetherworks Marvel](https://web.archive.org/web/20161029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel)," said Hall of Famer and professional metagame analyst Frank Karsten when I talked to him during Friday's gunslinging session. "Whereas in Providence, players went to the next level and chose Black-Green Delirium to beat white-blue with [Ishkanah, Grafwidow](https://web.archive.org/web/20161029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ishkanah%2C+Grafwidow)."
 
-![](http://media.wizards.com/2016/events/gpwar16/WAR_settingthescene1.jpg)  
+![](https://i.ormos.uk/54/ad/54adaf264d06715b05d2eac853d484e2c6ff874036cb4910679ce3bb10a75426.jpg)\
 *Martin Jůza and Frank Karsten gunslinging on Friday* 
 
 At this point, 24-time Grand Prix Top 8er Martin Jůza chimed in and put it in less delicate terminology: "In Providence, people used their brains. In Kuala Lumpur, people looked at the previous weekend and reacted to that. But what you should do is to look at the current weekend and respond to that. To be one step ahead."
@@ -98,4 +98,4 @@ So would Black-Green Delirium claim yet another trophy, just a week after it had
 
 Stay tuned to find out ...
 
-![](http://media.wizards.com/2016/events/gpwar16/WAR_settingthescene2.jpg)
+![](https://i.ormos.uk/6d/3f/6d3f005d43f1a0b542c20cd584351c04d45732ee4bcfe482897a35d5eeef1d50.jpg)

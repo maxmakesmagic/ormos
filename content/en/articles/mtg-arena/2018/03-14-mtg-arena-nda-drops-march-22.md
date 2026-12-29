@@ -90,7 +90,7 @@ Getting started can be a daunting task, and we want to do our best to help make 
 
 These creator kits are public and free to download (though our [Fan Content Policy](https://web.archive.org/web/20180314000000/http://company.wizards.com/fancontentpolicy) does apply). And you can do so right now.
 
-![](https://media.wizards.com/2018/images/daily/L26MRmRRMc_Button.png)
+![](https://i.ormos.uk/f5/7c/f57c67cca02d3f4f4ff01e8580b5ae031dc999d4b8258489ea6f539e389f0951.png)
 
 The kits include visuals, stream overlays, and a detailed best-practices guide with advice straight from well-known creators in the community. Each of these creators freely gave their words of wisdom so that any prospective creators out there could learn some of the lessons that they themselves learned the hard way. As The Professor says in the guide, "One person's success is everyone's success."
 

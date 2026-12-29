@@ -125,11 +125,11 @@ I've led the design of *Magic* sets for the last decade. I'm also a huge fan of 
 
 Years after the beginning of my professional *Magic* design career, I found out that I was going to lead the design of the *Warhammer 40,000* Commander decks. You can imagine my excitement! As an obsessed *Warhammer* fan, I already knew a lot about the background. However, more research was clearly needed! I hit the books, starting at the game's earliest foundational texts.
 
-![Ethan reading older Warhammer 40,000 books](https://media.wizards.com/2022/images/daily/QfZJMDExKi.jpg)
+![Ethan reading older Warhammer 40,000 books](https://i.ormos.uk/09/9d/099d74554f320dc34044bdc2bbf7f0eaa13ddd7fc1212f518bb5fb5b569151ab.jpg)
 
 Of course, I reasoned, if *Warhammer 40,000*'s creative direction had evolved as much as *Magic*'s had in a similar timeframe, I might need to modernize my reference library. I hit some more books—books that had been published in this millennium.
 
-![Ethan reading newer Warhammer 40,000 books](https://media.wizards.com/2022/images/daily/qxAdBk50TD.jpg)
+![Ethan reading newer Warhammer 40,000 books](https://i.ormos.uk/e3/08/e3083a7f43ae71b542f5fc672ebe7404820a37ed0d309d223ca500a047e9d4a1.jpg)
 
 # The Factions
 
@@ -236,19 +236,19 @@ When selecting which factions to turn into decks, we established some criteria:
 
 When it all shook out, these were the factions we chose:
 
-![Forces of Imperium Commander deck](https://media.wizards.com/2022/images/daily/en_txds8wj9anw.png)![Forces of Imperium Collector's Edition](https://media.wizards.com/2022/images/daily/en_U9ojTgTEKs.png)
+![Forces of Imperium Commander deck](https://i.ormos.uk/d9/4b/d94b0f93f1afd3dfc29be1bcea11220769d362622a2ddbe3a2f0b51bef7d372a.png)![Forces of Imperium Collector's Edition](https://i.ormos.uk/a0/77/a0773827c3e81fd3977ea61d0093e0d5f565b7163324bd9b06dbe751136ee0e6.png)
 
 Imperium (white-blue-black): As the largest, most popular, and most identifiable faction, we had to use the Imperium. We could incorporate a variety of cards that built up big armies of soldiers and rewarded you for having a large army.
 
-![Necron Dynasties Commander deck](https://media.wizards.com/2022/images/daily/en_e9b6jnwxp4a.png)![Necron Dynasties Collector's Edition](https://media.wizards.com/2022/images/daily/en_IDPfvRg2yl.png)
+![Necron Dynasties Commander deck](https://i.ormos.uk/2a/24/2a24f707cc6f5fb975ef46ed782fda6f6f7d989a08215f70f2e918c7d9effdaa.png)![Necron Dynasties Collector's Edition](https://i.ormos.uk/e6/3d/e63d2bf41a156b91a0cb76511566d3aaa1a305c5ae20d869c6846a96b55f498f.png)
 
 Necrons (mono-black): We didn't want to make two decks that were the same three colors, or even one that was a two-color subset of another's color identity, so we decided not to make the Necrons a multicolor deck. We thought that, with a strong artifact theme coupled with reanimator elements, there was a novel and compelling mono-black deck to be built. Plus, we liked the idea of putting a bunch of skull-shaped mana symbols all over the cards representing robotic skeletons.
 
-![Tyranid Swarm Commander deck](https://media.wizards.com/2022/images/daily/en_rme4p288ych.png)![Tyranid Swarm Collector's Edition](https://media.wizards.com/2022/images/daily/en_5iJ7LoIZGJ.png)
+![Tyranid Swarm Commander deck](https://i.ormos.uk/d8/aa/d8aa02ad2a07add2b279913934cc507d79fa543881c710ec64db9a0982fd387c.png)![Tyranid Swarm Collector's Edition](https://i.ormos.uk/11/ef/11ef075d7939297d178601d8279c81ba881dc4bdc30b4f53d16805c012979129.png)
 
 Tyranids (green-blue-red): Ramping into huge creatures is classic Commander gameplay at its best. Despite a codex count of only two, the clear alignment between the Tyranids' creative identity and a proven play style made them a good choice.
 
-![The Ruinous Powers Commander deck](https://media.wizards.com/2022/images/daily/en_35ah77jt27p.png)![The Ruinous Powers Collector's Edition](https://media.wizards.com/2022/images/daily/en_0lCaCSTUkY.png)
+![The Ruinous Powers Commander deck](https://i.ormos.uk/32/56/3256a848b735d587d5881c1884683ad6417894639f3220811e0019fa3a073ab0.png)![The Ruinous Powers Collector's Edition](https://i.ormos.uk/c0/76/c0767bf910622b1f261ee5393bb1767cd046bc8535cb1c45a89c57343bea1554.png)
 
 Chaos (blue-black-red): We'd made a deck with the theme of "chaos" before, in the *Commander (2016 Edition)* UBRG deck commanded by Yidris, Maelstrom Wielder, so I knew it was possible to implement a deck with chaotic, high-variance effects that would disrupt the rest of the table's plans. Plus, I just love the concept of the four Chaos Gods, the corruption of the Warp, and all the different daemons.
 

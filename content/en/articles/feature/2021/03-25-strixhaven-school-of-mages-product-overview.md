@@ -141,7 +141,7 @@ You're unlikely to find one of these species among the students of Silverquill:
 
 Collector Boosters are the best way to obtain many of the most thrilling cards in *Strixhaven*. Their contents are as follows:
 
-[![Collector Booster Trade Team Graphic](https://media.wizards.com/2021/images/daily/en_7Dsu8sdDUd.jpg)](/en/articles/feature/2021/03-25-collecting-strixhaven-school-of-mages)
+[![Collector Booster Trade Team Graphic](https://i.ormos.uk/e6/fd/e6fd1225c5fc5f181739798e0133dfde6fe57f72802bb29203319e89f96382f3.jpg)](/en/articles/feature/2021/03-25-collecting-strixhaven-school-of-mages)
 
 The wealth of knowledge within each Collector Booster is unparalleled. Please note that of your two foil-etched Mystical Archive cards, one will always be global and the other will always be the Japanese alternate-art variant. Collector Boosters are available individually or in displays of 12, which may be eligible for a foil Buy-a-Box promo card.
 
@@ -156,7 +156,7 @@ Lorehold mages gather for large lectures in Kollema Hall. Who was Kollema?
 
 # THEME BOOSTERS
 
-![Theme Boosters](https://media.wizards.com/2021/images/daily/en_ayJXhoRop5.png)
+![Theme Boosters](https://i.ormos.uk/71/a1/71a14e88530df0831a47a57c5ac26e9fc1df3233ee5ba6234e8c60ad1efdd834.png)
 
 Theme Boosters are perfect as an intro-level product or for more casual players looking to obtain a bunch of cards that match their college of choice. That's right, each of the five different Theme Boosters are based on the five illustrious colleges of Strixhaven. Show your school spirit with a combination of 1–2 rares and/or mythic rares and 33–34 commons and uncommons. Please note that Theme Boosters do not contain cards from the Mystical Archive—those are for advanced students only.
 

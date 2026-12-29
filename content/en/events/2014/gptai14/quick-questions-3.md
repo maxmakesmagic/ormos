@@ -54,27 +54,27 @@ render_recovery: []
 ---
 What’s the best color combination in *Magic 2015* sealed?
 
-![](http://media.wizards.com/2014/events/gptai14/QQ_Nakamura.jpg)
+![](https://i.ormos.uk/e7/5a/e75acd989d32fff2735a2672c167075e3ff2f3372c90d3873c7da7c669024470.jpg)
 
 ***Shuhei Nakamura:** – White-Blue or White-Red.* 
 
-![](http://media.wizards.com/2014/events/gptai14/QQ_Yukuhiro.jpg)
+![](https://i.ormos.uk/d4/18/d418282640a9262345c5ae7aa9e5db8cc628dd13d936e036366dddab6f4ab4e6.jpg)
 
 ***Ken Yukuhiro:** – Red Green. [Kird Chieftain](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Chieftain) is more powerful than a lot of rares.* 
 
  
 
-![](http://media.wizards.com/2014/events/gptai14/QQ_Park.jpg)
+![](https://i.ormos.uk/af/49/af49098ad48ac2ade2f36e0be51a2f79d4ff8f3ac393d63da0206a70e78db8cb.jpg)
 
 ***Jun Young Park:** – White / X. White is really good.* 
 
-![](http://media.wizards.com/2014/events/gptai14/QQ_Young.jpg)
+![](https://i.ormos.uk/4e/5b/4e5b1499e3ae2a35945f92617ad9ed1890a2cc2de1c2a42d5c4a674217387dae.jpg)
 
 ***Ryan Young:** – Black-Red.* 
 
  
 
-![](http://media.wizards.com/2014/events/gptai14/QQ_Nam.jpg)
+![](https://i.ormos.uk/8f/a0/8fa006559ab26754cd7969f41df797cedb8e7522e40ee2563a0230a96b0e97f5.jpg)
 
 ***Nam Sung Wook:** – White-Red.* 
 

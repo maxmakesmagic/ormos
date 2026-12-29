@@ -97,35 +97,35 @@ Guest players only need to provide a first and last name to participate, but aft
 
 The *Magic: The Gathering* *Companion* app is our new experience for participating in *Magic* events where you live. It allows you to register for an event, view your round, pairings, and standings information, get text notifications for when the next round is beginning, submit match results, track life totals, and even organize your *own* tournaments at home! Plus, it's free.
 
-![Companion Key Art](https://media.wizards.com/2021/images/daily/sFprptgTuv.jpg)
+![Companion Key Art](https://i.ormos.uk/e3/5a/e35a6ad3d42176748983e56e43fb2daee5b980493de8ffed841bb46fae98cdea.jpg)
 
 You can download *Companion* on both [iOS](https://apps.apple.com/us/app/magic-the-gathering-companion/id1455161962?src=dailymtg) and [Android](https://play.google.com/store/apps/details?id=com.wizards.winter_orb&src=dailymtg).
 
 To join an event, click the "Join" icon:
 
-![Join](https://media.wizards.com/2021/images/daily/Article_Join.jpg)
+![Join](https://i.ormos.uk/ae/4f/ae4f12b55356e6aab6e32f55416a6d1f0d0420c1fa8df64b05f1617f8bd797bf.jpg)
 
 You'll be prompted to enter the event code. That's a six-digit alphanumeric code you'll receive from your tournament organizer. It may be displayed on a screen, posted on a sign, or in a pinch, you can simply ask your friendly store staff for the code. It looks like this:
 
-![Event Code](https://media.wizards.com/2021/images/daily/Article_Event%20Code.jpg)
+![Event Code](https://i.ormos.uk/90/f8/90f8c79673d53888df7df71ab7a6c67adc2aece24cecc821b5d9a1a81403605b.jpg)
 
 Enter the code, and you'll soon be off to the races! While you wait for everyone to get registered, you can use the life tracker feature to play a game against a friend. Life tracker allows you to track life totals for up to four players as well as important game stats like the storm count, mana, and poison. Here's what a two-player game looks like:
 
-![Life tracker](https://media.wizards.com/2021/images/daily/Article_Life%20Tracker.jpg)
+![Life tracker](https://i.ormos.uk/fb/e0/fbe0ec82b1641af08fb1ab540864571f6a76e97036f94a03373aa2987d5774ba.jpg)
 
 Once your event is underway, your seating for the first round, deck registration, or drafting will automatically update in the app. If you have push messaging turned on, we'll even ping you directly in case you had to step away for a moment. Here's what a first-round pairing looks like:
 
-![First-round pairing](https://media.wizards.com/2021/images/daily/Article_First%20Round%20Pairing.jpg)
+![First-round pairing](https://i.ormos.uk/70/c5/70c55d414805ed1f475d7ee68170b6bbdb87d6895291b89856fef85d99f48c6d.jpg)
 
 No more scanning a piece of paper to figure out where to sit or listening to shouted messages to determine who your opponent is! You have all the information you need right in the palm of your hands. You can even submit your match results right from *Companion*. Here's how that works:
 
-![Match Slip](https://media.wizards.com/2021/images/daily/Article_Match%20Slip.jpg)
+![Match Slip](https://i.ormos.uk/4c/28/4c28f2af5a8b647ae4bb97b15db31e3de56999e06dfc2e0f563a7e915e5883ba.jpg)
 
 Remember: both you and your opponent will be able to see the results you submit, so make sure to submit them accurately! If you do make a mistake, tournament staff can correct it for you. In this new world, you can verify the results of a round at any time in the *Companion* app, empowering you to catch any errors and notify tournament staff. This was much more difficult before, but the *Companion* app improves tournament integrity in addition to helping things run more smoothly.
 
 After the round is complete, you'll be able to see how you're doing right from the app:
 
-![Standings](https://media.wizards.com/2021/images/daily/Article_Standings.jpg)
+![Standings](https://i.ormos.uk/9f/57/9f57e933ff7c9abe9f1f6ab8b951632f0a26ac980cc56ebddd86be769fa85038.jpg)
 
 Finally, you can always organize your own events using the "Host" feature in *Companion*. Run your own event with up to sixteen players (make sure you're logged in to your Wizards Account to host all sixteen!) and handle pairings, standings, and reporting. Your friends with *Companion* can also use your event code to join your event and follow along on their own app.
 

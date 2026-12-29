@@ -69,7 +69,7 @@ We're far from done with Dragons, and this sturdy Bird Monk, [Orator of Ojutai](
 
 ![](http://media.wizards.com/2015/images/daily/en_uwqrt40izi.png)
 
-![](http://media.wizards.com/2015/images/daily/cardart_s6idki155h.jpg)
+![](https://i.ormos.uk/b1/5c/b15cd342bff2800251964690b47c7b25c7d5a26affb812eb93ddc70c7ff3157c.jpg)
 
 [Orator of Ojutai](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orator+of+Ojutai) Promo | Art by [David Gaillet](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22David%20Gaillet%22%5d)
 
@@ -81,7 +81,7 @@ The spookiest month gets a spooky upgrade to [Ultimate Price](https://web.archiv
 
 ![](http://media.wizards.com/2015/images/daily/EN_td6tixlmi4.png)
 
-![](http://media.wizards.com/2015/images/daily/cardart_i436uu3dc2.jpg)
+![](https://i.ormos.uk/86/3a/863a0b964495a8bb74f648c080253640f30bc69ce735686d710dc42a47317584.jpg)
 
 [Ultimate Price](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ultimate+Price) Promo | Art by [Scott Murphy](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Scott%20Murphy%22%5d)
 
@@ -91,6 +91,6 @@ It might be cold outside, but your opponents will be feeling the heat at FNM wit
 
 ![](http://media.wizards.com/2015/images/daily/c4rd_09b1vGHdZs.png)
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_pAtmwPHvaG.jpg)
+![](https://i.ormos.uk/74/1e/741efc2c43d3773517ebdb13871ea95a5b502de1bd7fa5d46c67a31733bbf793.jpg)
 
 [Roast](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roast) Promo | Art by [Zoltan Boros](https://web.archive.org/web/20150827000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zoltan+Boros%22%5d)

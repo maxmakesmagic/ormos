@@ -73,25 +73,25 @@ Let's start with some packaging.
 
 We'll begin with the first packaging you'll likely come into contact with: the Prerelease Pack, still with a look similar to that of the *Kaladesh* packaging, but with way more angry Chandra.
 
-![](http://media.wizards.com/2016/images/daily/vODbx7R6J2.png)
+![](https://i.ormos.uk/c2/f4/c2f4956d9f4017fd89a73d6b462bcdb02c1fa5b878afc60fcd333c2227c9398d.png)
 
 That art is going to be seen in a lot of places, including on the *Aether Revolt* Bundle and the Booster Box.
 
-![](http://media.wizards.com/2016/images/daily/SEmdlHgqYw.png)
+![](https://i.ormos.uk/7f/fc/7ffc093ae72167f3183f0d4e013336dea5230b6b5da4a47bbea642ec31974fb1.png)
 
-![](http://media.wizards.com/2016/images/daily/gfV6ErP1Ar.png)
+![](https://i.ormos.uk/78/2e/782e981b5e88459829aa8600d089ec895b68d6ffb5348f8c2125b4e76a15c26e.png)
 
 Inside both the Bundle and the Booster Box (and the Prerelease Pack for that matter), you'll find three different designs for the booster packs, featuring our friend Ajani, Tezzeret, and a mysterious denizen of Kaladesh we'll certainly meet soon enough.
 
-![](http://media.wizards.com/2016/images/daily/pIFZeAMYk1.png)
+![](https://i.ormos.uk/d4/5e/d45e131ad83a2f91755f2269b1083f70d9da8d041f85ed31b21c5aba38af0eff.png)
 
-![](http://media.wizards.com/2016/images/daily/aUQRoBKJIc.png)
+![](https://i.ormos.uk/d9/26/d92609538440d08db5f14d7cc7a21c9b87a574a4879ca23050ed6f453390904a.png)
 
-![](http://media.wizards.com/2016/images/daily/hxdj3Ajs1E.png)
+![](https://i.ormos.uk/c8/9b/c89bed92610903f0a8888e3df2eb1ca744aa3b92f56543a465b651b5887ad414.png)
 
 Finally, we'll also have Planeswalker Decks again, and they'll look a little something like this:
 
-![](http://media.wizards.com/2016/images/daily/H3HS9cnbTP.png)![](http://media.wizards.com/2016/images/daily/jNcYNQ5nxC.png)
+![](https://i.ormos.uk/d4/41/d4419a4575f221f6bb298c95cb491aa2186dcedbf8e41622e0f2540bda0e0375.png)![](https://i.ormos.uk/36/d2/36d212b94487fdd46bde85e9c0e981bb64258e37ea0b63dce550cf95c800e70c.png)
 
 We'll share the decklists at a later date (after previews are finished), but let's take a closer look at those two face cards of the Planeswalker Decks. Reminder: while these cards are Standard legal, they're different from the Ajani and Tezzeret cards you'll be seeing in *Aether Revolt* booster packs.
 
@@ -115,4 +115,4 @@ Finally, participate in a Game Day event, and you could get this fantastic Troph
 
 And if you win the whole thing? Well, you'll get this:
 
-![](http://media.wizards.com/2016/images/daily/gWnvJjSCcp.png)
+![](https://i.ormos.uk/a5/fa/a5facca67450c6060c29bdcd3a24303ae1a381ad1bd0e69fbb92afeda0c577c3.png)

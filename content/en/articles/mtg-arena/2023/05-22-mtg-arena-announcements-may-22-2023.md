@@ -170,7 +170,7 @@ The May 2023 Ranked Season begins April 30 at 12:05 p.m. PT and ends on May 31 a
 *   Diamond Reward: 4 *March of the Machine* packs + 1,000 gold + Change the Equation card style card style + Nahiri's Warcrafting card style
 *   Mythic Reward: 5 *March of the Machine* packs + 1,000 gold + Change the Equation card style + Nahiri's Warcrafting card style
 
-![Change the Equation card style](https://media.wizards.com/2023/images/daily/cardstyle_change_equation.png) ![Nahiri's Warcrafting card style](https://media.wizards.com/2023/images/daily/cardstyle_nahiris_warcrafting.png) 
+![Change the Equation card style](https://i.ormos.uk/89/65/8965ccc082e797b23d5653ac73da894ce69d4b4ae38ba8696fa0ab2e0406e689.png) ![Nahiri's Warcrafting card style](https://i.ormos.uk/28/d7/28d76f145086d88dbf533dcc234a906bc738c8e2465de0ac288a3e016bc2c577.png)
 
 * * *
 

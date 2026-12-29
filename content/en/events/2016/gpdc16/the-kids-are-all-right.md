@@ -62,7 +62,7 @@ Thirteen-year-old Jack Kiefer just smiled as he thanked Pikula for the games. Tw
 
 As the match ended, 10-year-old Quinn congratulated his brothers on their accomplishment. He was more than an interested observer — his own team with Roger Bodee and Star City Games Invitational winner Caleb Scherer stood just one victory away from sending their trio into Day 2.
 
-**![](http://media.wizards.com/2016/events/gpdc16/GP_DC16_Kiefers1.jpg)**
+**![](https://i.ormos.uk/f8/ee/f8ee8aaa2dc9b00b6e9b740cbda48e68f4da044183c22d2b9d7ecc6c58af7d52.jpg)**
 
 …
 
@@ -88,7 +88,7 @@ Safe to say, he’s been impressed by what he’s seen.
 
 Praise like that is as rare as the players who earned it. Jack’s first breakthrough came a month ago at Grand Prix Vancouver, where he finished in 25th place on his first-ever Day 2.
 
-**![](http://media.wizards.com/2016/events/gpdc16/GP_DC16_Kiefers2.jpg)**  
+**![](https://i.ormos.uk/f0/df/f0df2b3196b7b54718de1d96a483a7608f570e8a4f172838ee6cf412e7ebcaaf.jpg)**\
 *13-year old Jack and 15-year-old Lucas teamed up with Chris Andersen in Washington D.C., advancing to Day 2 with a strong Saturday performance.*
 
 While his success in Vancouver is the headline, it’s far from the whole story. All three brothers made the Top 64 at the Star City Games Open in Dallas earlier this year, and while opponents are impressed by Jack and Lucas’ play, they are downright astonished by 10-year-old Quinn.
@@ -99,7 +99,7 @@ It wouldn’t be fair to say the success the Kiefers have found is totally unpre
 
 The road ahead of the brothers is uncertain, but there’s no question that their first steps have been extraordinary.
 
-**![](http://media.wizards.com/2016/events/gpdc16/GP_DC16_Kiefers3.jpg)**  
+**![](https://i.ormos.uk/4d/f4/4df48325a5ba6ffd34e6070fdb195efcea00d6bb5d72de3da4cf006fcc6d537c.jpg)**\
 *Chris Andersen teamed up with Jack and Lucas Kiefer at Grand Prix Washington D.C., and the team entered the final round on Saturday with a chance to finish the day 8-1.*
 
 …
@@ -110,7 +110,7 @@ The Kiefers’ *Magic* story is great. Their family story is better.
 
 Where they are today is something most families can only hope of. *Magic* isn’t just a pastime for the kids, it’s become a family journey every time there’s a tournament. All five members of the family flew from their home in Boulder, Colorado to be at Grand Prix Washington D.C., and while neither Jason nor Jennifer play much — “the kids try to teach me but then they get bored of waiting on me,” Jason said with a laugh — they’ve loved being with their kids every step of the way.
 
-**![](http://media.wizards.com/2016/events/gpdc16/GP_DC16_Kiefers4.jpg)**  
+**![](https://i.ormos.uk/a8/dc/a8dc3eee8f0d45b0d228c027c99bc7884051ff8af2f73c5ce3030311dce48c17.jpg)**\
 *Parents Jason and Jennifer have made their sons’ journey possible.*
 
 “It’s been great watching them,” said Jennifer, who is happy to provide some of the more essential duties for attending *Magic* tournaments, such as those pesky things like flights and hotels. “Quinn learned to read by playing *Magic.* It has been a great influence on our lives.”
@@ -125,5 +125,5 @@ After all, that’s what it all comes back.
 
 “The most fun I’ve had is when we all made Day 2 of the same tournament,” Jack said. “We have a goal as a family – to all make the Pro Tour together.”
 
-**![](http://media.wizards.com/2016/events/gpdc16/GP_DC16_Kiefers5.jpg)**  
+**![](https://i.ormos.uk/6f/af/6faf3398068f5b6845209fa5301cdc18b2b105612dd41b7ba0865a5ae959106f.jpg)**\
 *Quinn, Jack and Lucas Kiefer.*

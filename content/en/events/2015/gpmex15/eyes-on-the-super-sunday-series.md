@@ -56,7 +56,7 @@ Last weekend, the Wizards of the Coast offices were host to the 2nd Annual Super
 
 Two of this year’s competitors are in attendance this weekend. Three-time GP Champion Seth Manfield made a detour on his way to Pro Tour Fate Reforged to compete. Marco Aurelio Hernandez Cabañas is a homegrown talent, and actually qualified at the *last* Grand Prix Mexico City. I sat down with them to talk about their experiences at the tournament. I caught Manfield as he was testing his sealed deck against Canada’s Jon “True North” Stern.
 
-![](http://media.wizards.com/2015/events/gpmex15/SSSplayers.jpg)  
+![](https://i.ormos.uk/65/45/65450a62f18b11d1477f727cf604fae250eba91665600d579a023d9649f3c12a.jpg)\
 *Seth Manfield (left) and Marco Aurelio Hernandez Cabañas (right)*
 
 “It’s an incredible tournament. We had a great mix of players. Some big name pros, plenty of other names you’d recognize, and then a bunch of strong players that you’d never have heard of, and from all over the world. Everyone was really friendly so there was just a great atmosphere. We got to tour the Wizards offices, which was cool. Of course, I didn’t do as well as I’d like, but it was still awesome.”

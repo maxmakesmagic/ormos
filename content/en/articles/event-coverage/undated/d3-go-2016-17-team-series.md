@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/teamlogos/d3_go.jpg)
+![](https://i.ormos.uk/84/1d/841d00316a7764ebbb3bfea5531e3acdc2c3908bfaa3a6ae1a55165d2111ec73.jpg)
 
 One-half of the Pantheon, D3 Go! is comprised of Pro Tour Hall of Famers, Pro Tour Champions, and the sole back-to-back World Champion in the game's history.
 

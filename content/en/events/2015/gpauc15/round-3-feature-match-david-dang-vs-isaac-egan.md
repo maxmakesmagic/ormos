@@ -56,7 +56,7 @@ Isaac Egan, pillar of the Melbourne *Magic* community, with a Top 8 from GP Sydn
 
 David won the roll and came out fighting with [Mardu Hateblade](https://web.archive.org/web/20150313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Hateblade) into a pair of red Efreets, one Smouldering and one Bloodfire. Isaac attempted to stem the tide with a [Soul Summons](https://web.archive.org/web/20150313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Summons), but [Honor's Reward](https://web.archive.org/web/20150313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honor%27s+Reward) on the [Mardu Hateblade](https://web.archive.org/web/20150313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Hateblade) knocked the blocker out of contention.
 
-![](http://media.wizards.com/2015/events/gpauc15/R3-Dang-v-Egan.jpg)  
+![](https://i.ormos.uk/d1/9f/d19f89f679d99f767d86ec62c1d5cf16a4cc715a13d289b514e824bb71360856.jpg)\
 *Isaac Egan and David Dang* 
 
 Isaac recovered a little life with a main phased [Douse in Gloom](https://web.archive.org/web/20150313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Douse+in+Gloom) on the Bloodfire Efreet, but a dashed [Goblin Heelcutter](https://web.archive.org/web/20150313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Heelcutter) on the following turn dropped Isaac perilously low.

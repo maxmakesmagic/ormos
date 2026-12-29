@@ -93,7 +93,7 @@ It's been a particularly challenging year for "the Gathering" part of our game. 
 
 Presenting, the *Time Spiral Remastered* Launch Party!
 
-![Gaea's Anthem](https://media.wizards.com/2021/images/daily/c4rd4r7_gaeas-anthem.png)
+![Gaea's Anthem](https://i.ormos.uk/0c/ed/0ced1056cf0a974a85188ec5a44a8405d8e985e06a13bff08a6ddfcc38fa4fde.png)
 
 [Gaea's Anthem](https://web.archive.org/web/20210305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Anthem) | Art by: [Greg Staples](https://web.archive.org/web/20210305000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Greg%20Staples%22%5D)
 
@@ -177,7 +177,7 @@ SpellTable beta has some great features that help identify cards in play in real
 
 If you have a cardboard box on hand, here's a quick DIY setup you can try yourself:
 
-![Phone stand/box](https://media.wizards.com/2021/images/daily/Ehs6sEsDse.png)
+![Phone stand/box](https://i.ormos.uk/70/b6/70b6b3e10caaac85cce2882fe00c217994412fb897f8609d1f8069f1ab564df5.png)
 
 1.  Use a box with a height + length of one top flap equaling 15 inches or more.
 2.  Flatten box.

@@ -106,7 +106,7 @@ So, we had filled up most of the set and had room for one more keyword. Mechanic
 
 Flavor-wise, we had a different problem. The design team had focused all its energies in capturing a sense of a world going mad. As the story came together, though, it started to take on the properties of a mystery. Jace is our protagonist and he comes to Innistrad and learns that something is going horribly amiss, and he has to figure out why. The madness played an important role, as that was what Jace was trying to understand and stop, but it became clear that the set needed some way to mechanically tie into this sense of mystery. Well, we had one mechanic left. Could we use it to capture both the mechanical and the flavorful needs?
 
-![](http://media.wizards.com/2016/images/daily/4Ml3ESzMKk.jpg)
+![](https://i.ormos.uk/83/63/83634c318413a95e37b214033591a552202dae5657751a551b3df4eaf9b2089b.jpg)
 
 Art by [Chase Stone](https://web.archive.org/web/20160321000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase+Stone%22%5d)
 
@@ -120,7 +120,7 @@ Once development got their hands on the file, they started playing the set and p
 
 Dave Humpherys, the lead developer for *Shadows over Innistrad*, put together a mini design team to see if they could find a replacement. The parameters were similar to design. It wanted to be called "investigate" (to play up the sense of mystery) and it needed to provide card flow, but Dave decided that he could solve the late-game mana sink issue with other cards. The mini-team chose to look to the story for inspiration. One of the little details that had come out in world building was there were a lot of these quirky little bent stone items known as cluestones.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_ulAcZQ03KY.jpg)
+![](https://i.ormos.uk/16/7b/167b126d3deb9ce767d235ea10fac430c67e95b86775ceedbed3020860b25bb6.jpg)
 
 Art by [Noah Bradley](https://web.archive.org/web/20160321000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Noah+Bradley%22%5d)
 
@@ -166,7 +166,7 @@ The reason linked synergy is harder is because it requires more infrastructure t
 
 Part of designing *Shadows over Innistrad* was figuring out what the linking components were and then making sure that we not only included them but documented everything so that development would keep the necessary pieces. This is a theme I can revisit once you all know more of the set. I bring it up now because it was another key element of making the design work.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_mLUwar4HRT.jpg)
+![](https://i.ormos.uk/2e/78/2e78e4d67e9919a086ff906f5dc7802ecf2b40e30c2f14abb011450463b81204.jpg)
 
 Art by [Eric Deschamps](https://web.archive.org/web/20160321000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 

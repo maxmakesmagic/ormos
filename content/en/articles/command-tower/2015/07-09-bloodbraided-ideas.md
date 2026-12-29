@@ -76,7 +76,7 @@ render_recovery:
 ---
 The first Commander deck I ever built was focused around the brand new place called Jund, on Alara. After seeing a world of goblin-eating dragons and playing my first games of the format on borrowed decks (likewise lead by enigmatic Dragons) I came to the only sensible decision: Make them meet on my own terms.
 
-![](http://media.wizards.com/2015/images/daily/cardart_KreshtheBloodBraided.jpg)
+![](https://i.ormos.uk/11/05/1105098c450baaa9e1907788b7965b13438376819d0d93628ed2b938f2ae1c34.jpg)
 
 [Kresh the Bloodbraided](https://web.archive.org/web/20150709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=174876) | Art by [Raymond Swanland](https://web.archive.org/web/20150709000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Raymond+Swanland%22])
 

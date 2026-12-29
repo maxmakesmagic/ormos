@@ -77,7 +77,7 @@ Unfortunately, being at the back meant she was the last to see what awaited them
 
 Ahead, a hulking figure loomed, easily twice her height. She might have mistaken it for part of the fungus growing from the walls, until it moved. Its head was a huge, layered mushroom, like those that grew from jungle trees, while its shoulders and chest were clusters of smaller round-topped morels. Jagged, chitinous spikes jutted from the backs of its massive hands and up its forearms.
 
-![](https://media.wizards.com/2023/images/daily/6yemvj12ess7.png)
+![](https://i.ormos.uk/78/9d/789dd4d0a9c30f9e3a9f323fe628f3b1095e78251c6932f323cd023a582c04dc.png)
 
 Art by: [Domenico Cava](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Domenico%20Cava%22])
 
@@ -121,7 +121,7 @@ One of the Heralds noticed them and grabbed her free hand. They murmured an inca
 
 "Swift travels, little sister," the merfolk said, and shoved her into the river.
 
-![](https://media.wizards.com/2023/images/daily/0p8l1ccdvgo6.png)
+![](https://i.ormos.uk/ee/0b/ee0baec249a7a84df5b26fa9d0e5a9fb2059b40dad19412d574072b1708766db.png)
 
 Art by: [David Astruga](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22David%20Astruga%22])
 
@@ -151,7 +151,7 @@ Where she had stood, a cloud of glittering green spores rose in the still air, t
 
 As if in response, those pirates lunged at two of the uninjured ones and shoved them into the glowing spore cloud. Cries of surprise turned into wet coughs, then gagging and retching, black fluid splattering against the floor.
 
-![](https://media.wizards.com/2023/images/daily/m66bi6g93amp.png)
+![](https://i.ormos.uk/3b/32/3b321847f401a775c7a49fe65c990fa60e601410fa05aea9b22a9505b5482d5b.png)
 
 Art by: [Izzy](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Izzy%22])
 
@@ -197,7 +197,7 @@ The Legion entered a larger, flatter plateau overlooking a pair of lava falls. F
 
 Two dozen warriors surrounded them, taller than the vampires, broader, with faces like great cats and spotted fur to match. They wore elaborately decorated helmets and armor and wielded bows and vicious-looking serrated obsidian blades and polearms. Bared fangs promised violence, and Bartolomé wasn't eager to test their skills at arms. They had sheer numbers on their side, unless one counted the Legion's porters and prisoners.
 
-![](https://media.wizards.com/2023/images/daily/cv6z4r3ty4a5.png)
+![](https://i.ormos.uk/c8/09/c809a492816d8cd02a5c80ff43cc47b7687b920773fda7560598a931538dd134.png)
 
 Art by: [Marie Magny](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Marie%20Magny%22])
 
@@ -231,7 +231,7 @@ Perhaps unsealing the doors as they had would lead to something fruitful. Or, gi
 
 Kutzil halted the company. "Behold," she said. "You are the first strangers to see Ban Koj since the time of the Oltec."
 
-![](https://media.wizards.com/2023/images/daily/v7syoouc03r8.png)
+![](https://i.ormos.uk/ff/56/ff568cbaeadb20f4d97a82435282b8e0e24c98cb21a9566cfb64f18532384136.png)
 
 Art by: [Steven Belledin](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Steven%20Belledin%22])
 
@@ -285,7 +285,7 @@ Glowing glyphs seared the air, mimicking the spots on the Malamets' fur. The mag
 
 Sovereign Okinec Ahau bared his fangs. "The fire does not concern itself with fairness. It simply burns."
 
-![](https://media.wizards.com/2023/images/daily/dt4mjrqyjqt5.png)
+![](https://i.ormos.uk/77/9a/779a2755da267ec8892b7eab903c2cc4ee6c69d8260317669dd2c2cdda580c90.png)
 
 Art by: [Adame Minguez](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Adame%20Minguez%22])
 
@@ -299,7 +299,7 @@ Just before Amalia vanished, she told Kellan, "Hold your breath."
 
 Had she been granted a vision? Bartolomé hoped so, because otherwise their mission was at an end, and he was to blame. He followed her lead and let the Malamet lift him in their large coarse-furred arms, fighting his own fear as he was unceremoniously tossed into the fountain's basin. His only consolation as the sands claimed him was that Vito wouldn't have the chance to do more mischief in Torrezon. He only wished that goal hadn't come at so high a cost.
 
-![](https://media.wizards.com/2023/images/daily/whoiiwnpxhuo.png)
+![](https://i.ormos.uk/f5/66/f566f43250f919848e5a9c1445d857d7f24bf9c3bbb940306713172ebd178124.png)
 
 Art by: [L.A draws](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22L.A%20draws%22])
 
@@ -321,7 +321,7 @@ Huatli wrung out her clothes, surveying the area. "There must be thousands of He
 
 The young merfolk scout flared her gills. "My mother says it's the greatest assembly of merfolk bands Ixalan has ever known." She held out a hand to Wayta, who accepted it and stood. "I am Nicanzil," she said. "Be welcome."
 
-![](https://media.wizards.com/2023/images/daily/14lgtu1dwtwm.png)
+![](https://i.ormos.uk/71/5a/715a3a45e3ea56b46368964604871b80b27d206165dd1b8e528b2832f61d4d47.png)
 
 Art by: [Fariba Khamseh](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Fariba%20Khamseh%22])
 
@@ -410,7 +410,7 @@ Was this a truce, or a trap? Malcolm couldn't be sure. But now he knew that what
 
 Hope was the most dangerous weapon of all, and Malcolm felt it slide between his ribs to his heart, sharp as a blade.
 
-![](https://media.wizards.com/2023/images/daily/vw4e3x42oz4c.png)
+![](https://i.ormos.uk/b8/ae/b8ae3e5cf76d18b9a2185dbb9eb317971dd01db4bac9c51abad360442470c8f9.png)
 
 Art by: [Daarken](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Daarken%22])
 

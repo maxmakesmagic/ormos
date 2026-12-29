@@ -134,7 +134,7 @@ And there's me. Hopefully, you know who I am. If not, hello. As this was a set t
 
 # Time for School
 
-![Strixhaven campus map](https://media.wizards.com/2021/images/daily/GnrHtHofZ7.jpg)
+![Strixhaven campus map](https://i.ormos.uk/0f/e4/0fe4aa6a3feb11aad6391c6c7b82ca87d8ad62d63c86e4532808b47e5a0f819d.jpg)
 
 The *Strixhaven* story begins during the design of original *Innistrad*. We needed to find a way to capture Werewolves, and design team member Tom LaPille suggested we borrow some card technology from our other trading card game, *Duel Masters*. That was the introduction of double-faced cards. At first, we used them for transformation. You play side A and then you can turn it to side B. Maybe some of the time, you can turn it back to side A. But it didn't take long once we had double-faced cards to realize that transforming wasn't the only design possible. We figured out modal technology (casting either side like a split card) pretty quickly. We didn't want to do both in *Innistrad* as we felt that would cause confusion, so I shelved MDFCs for a future time.
 

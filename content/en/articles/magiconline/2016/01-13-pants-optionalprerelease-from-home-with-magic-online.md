@@ -72,19 +72,19 @@ Whether you wish you'd strategized differently, want a different card pool, or j
 
 Plus, you'll get this sweet Kozilek, the Great Distortion avatar just for participating in any *Magic Online* Prerelease or Release Event!
 
-![](http://media.wizards.com/2016/images/daily/JGbZb2O7vE.png)
+![](https://i.ormos.uk/bf/38/bf38b2af9cc8364e4593f80f5c6a4262b924ef0124b78c16b35718c3cdfe6cf1.png)
 
 If you're interested in jumping in, you can download *Magic Online* using the link below.
 
-[![](http://media.wizards.com/2016/images/daily/Download_MTGO-Button_WOL.png)](https://web.archive.org/web/20160113000000/http://magic.wizards.com/content/download)
+[![](https://i.ormos.uk/c0/07/c00718764ccc496204d22807328295b1d1600fb2b07494fba507269b2a99d425.png)](https://web.archive.org/web/20160113000000/http://magic.wizards.com/content/download)
 
 Just in case you've never played in a *Magic Online* Prerelease or Release Event before, you'll be able to find the on-demand events by navigating to "Play Lobby"...
 
-![](http://media.wizards.com/2016/images/daily/MSmnpsV9n8.png)
+![](https://i.ormos.uk/98/3e/983eff322c63d178bad38282fa2621aaf500114a87ec8f180e5f6fee2b739712.png)
 
 ...then selecting "Limited Tournaments" and "Queues."
 
-![](http://media.wizards.com/2016/images/daily/CLSB4QQIyG.png)
+![](https://i.ormos.uk/9e/97/9e97acdb54cb337a1b64d8bafe8bc17b8329285ab6788125f193eb5af5ea7b52.png)
 
 Then find your desired event in the "Results" section, double-click it, select your entry option, and get ready to play!
 

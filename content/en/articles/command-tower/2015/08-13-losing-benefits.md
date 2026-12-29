@@ -76,7 +76,7 @@ render_recovery:
 ---
 We build decks and play games of *Magic* to, well, win. It doesn't matter the format we play or players we face. We sit down to battle with a game plan, and make decisions along the way that we think will propel us to victory.
 
-![](http://media.wizards.com/2015/images/daily/CT20150813_Gleam-of-Authority.png)
+![](https://i.ormos.uk/1f/55/1f550736432c07449a99df32e436a19c6316ff74c83455bcbe22f907627d7fb6.png)
 
 [Gleam of Authority](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gleam+of+Authority) | Art by [Jakub Kasper](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jakub+Kasper%22%5D)
 

@@ -78,7 +78,7 @@ Daniel Wong is committed to his brand. It's an admirable trait for any prolific 
 
 While Wong only showed up with three layers in L.A. – he apologized on stream for not having all four – he still managed to take as many turns as possible. He took [Nexus of Fate](https://web.archive.org/web/20180820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nexus+of+Fate) and built from there, turning an [Hour of Promise](https://web.archive.org/web/20180820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hour+of+Promise) ramp deck into a turn-taking machine.
 
-![](http://media.wizards.com/2018/events/gpla18/GP_LA18_DanielWong.JPG)
+![](https://i.ormos.uk/38/04/38042e59e31f106a7d6447f942bed4a2b43ad32075f0113efefe43825236c217.jpg)
 
 “I'm a really big fan of taking extra turns," he explained. “Nexus of Fate really speaks to me."
 
@@ -166,7 +166,7 @@ Cat. Tribal.
 
 It's a work of beauty, and served Wong very well this weekend.
 
-![](http://media.wizards.com/2018/events/gpla18/GP_LA18_Cats.JPG)
+![](https://i.ormos.uk/0e/5c/0e5c24139b9137e0abc6904234817a2badee523aff8979f3ccceedb53b2f94a9.jpg)
 
 # Ferber Finds Refurbish
 
@@ -194,4 +194,4 @@ None of that was enough to stop Nettles, who met Ben Friedman's Blue-Black Midra
 
 Nettles plans to play more paper *Magic* over the next year, and you can consider notice served to the rest of the *Magic* world.
 
-![](http://media.wizards.com/2018/events/gpla18/GP_LA18_winner.JPG)
+![](https://i.ormos.uk/66/d9/66d9949699f9b09836ce8139ce4317112b0e863ebb6c14ee1e6c290c396d51d0.jpg)

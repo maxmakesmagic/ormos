@@ -80,7 +80,7 @@ They're finally here: Four. Color. Commanders.
 
 Let's celebrate!
 
-![Reyhan, Last of the Abzan](http://media.wizards.com/2016/images/daily/c4rd4r7_xBbvEJ33n3.jpg)
+![Reyhan, Last of the Abzan](https://i.ormos.uk/42/c2/42c281a97cca40d004826b2b220899495bee0038b29df438af8fdd088b5fe184.jpg)
 
 Reyhan, Last of the Abzan | Art by [Chris Rallis](https://web.archive.org/web/20161027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rallis%22%5d)
 
@@ -138,7 +138,7 @@ While I certainly love my Merieke deck, I'd say many people's favorite Commander
 
 Oftentimes, your commander is a directional tool. After all, there are a lot of cards in *Magic*. When given equal choices, why not pick ones that play well with your Commander? That's where this category comes from.
 
-![Saskia, the Unyielding](http://media.wizards.com/2016/images/daily/c4rd4r7_sRiXFurkpR.jpg)
+![Saskia, the Unyielding](https://i.ormos.uk/e6/d5/e6d56a8e048624eaec5cf28f2c1a9a082d4ba5c49ab8edb77a96280e87e72edb.jpg)
 
 Saskia, the Unyielding | Art by [Greg Opalinski](https://web.archive.org/web/20161027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Greg+Opalinski%22%5d)
 

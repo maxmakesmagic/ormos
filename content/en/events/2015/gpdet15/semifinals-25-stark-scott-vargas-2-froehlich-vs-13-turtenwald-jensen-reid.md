@@ -64,7 +64,7 @@ That was exactly what happened when Scott-Vargas opened [Chandra, Fire of Kalade
 
 If one planeswalker rattled the rails, the second one took the draft off them. Stark revealed [Kytheon, Hero of Akros](https://web.archive.org/web/20150816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kytheon%2C+Hero+of+Akros) to the table, and suddenly the decisions Turtenwald, Jensen and Reid had to make became much more difficult. In the end, all six players ended up with solid decks, but there was no doubt that the higher power level rested on the side of the team colloquially named “Peach Ben Oath.”
 
-**![](http://media.wizards.com/2015/events/gpdet15/GPDetroit_Semis1.jpg)**
+**![](https://i.ormos.uk/9c/cc/9cccef532a5a7de6ce4611fd53bd9780f2d4f94657512b21b135cda9542b355a.jpg)**
 
 **The Games**
 
@@ -82,7 +82,7 @@ Down the table, Scott-Vargas and Froehlich also took the first game, and the hal
 
 But it wouldn’t come easy. Duke fell under pressure from Froehlich’s army of elves and [Sigil of Valor](https://web.archive.org/web/20150816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigil+of+Valor), but fought back himself by withering down the elvish army and playing his trump card in Kytheon’s Irregulars. Tapping down Froehlich’s most relevant threats, Duke took the game and sent the pair into the decider. Likewise, Jensen hid behind a pair of [Returned Centaur](https://web.archive.org/web/20150816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Returned+Centaur)s long enough to find [Conclave Naturalists](https://web.archive.org/web/20150816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conclave+Naturalists) to remove Scott-Vargas’s desperation [Call of the Full Moon](https://web.archive.org/web/20150816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Full+Moon). With [Mage-Ring Bully](https://web.archive.org/web/20150816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mage-Ring+Bully) now forced to attack into its own demise, they too moved to the third game.
 
-**![](http://media.wizards.com/2015/events/gpdet15/GPDetroit_semis2.jpg)**
+**![](https://i.ormos.uk/63/14/63140ae0587fd24b371c756f4f8f617a0291179500b3154a652a9cbccd2782e7.jpg)**
 
 Again [Sigil of Valor](https://web.archive.org/web/20150816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigil+of+Valor) made an appearance for Froehlich, but Reid wasn’t interested in fighting on the ground. After turning his [Stalwart Aven](https://web.archive.org/web/20150816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stalwart+Aven) renowned, he followed up with [Patron of the Valiant](https://web.archive.org/web/20150816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patron+of+the+Valiant) to grow it even larger.
 

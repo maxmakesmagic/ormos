@@ -134,14 +134,14 @@ I asked color commentator Matej Zatlkaj for his favorite games of the day, and h
 
 Doing well at the main event is obviously great, but there are plenty of ways to make a Grand Prix weekend a success. For example, a play group from Uden, the Netherlands and around spiced up their Grand Prix trip by renting a house boat.
 
-![](http://media.wizards.com/2017/events/gputr17/h_House-boat.jpg)  
+![](https://i.ormos.uk/d2/ad/d2ad308759e516208f51067c13e68e7795a7efa34cae7b66d65f336b449a4d3d.jpg)\
 *From left to right, Jan van Rooij, Teun Verstraten, Bram Kok, Rob Lamers, Niels van der Sande, Brent Vos, and Thijs van der Meer.* 
 
 Since Utrecht, like Amsterdam, is filled with canals, they could literally row to the Grand Prix venue!
 
 Since I had never stayed at a house boat before and it seemed like quite the experience, I asked them if any of them got seasick. "No we didn't, but we were kept all night by the geese. Quack quack," they told me. "And if you laugh too hard, then the whole boat wiggles."
 
-![](http://media.wizards.com/2017/events/gputr17/h_Laughs.jpg)
+![](https://i.ormos.uk/76/75/76754bebb55614e73d36f2b1fc2dceab7544b1dbabe9f059e9f1c5aada8062a3.jpg)
 
 Laughing too hard is a good problem to have. And many laughs were had, for instance when they were discussing if they should name their accommodation the [Treasure Cruise](https://web.archive.org/web/20170225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) or the [Consulate Dreadnought](https://web.archive.org/web/20170225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consulate+Dreadnought). Their group even posted reasonable success on Day 1, with Brent Vos at 8-1 having the best record of them all.
 
@@ -149,7 +149,7 @@ Laughing too hard is a good problem to have. And many laughs were had, for insta
 
 Five players reached the end of Day One with undefeated, pristine 9-0 records.
 
-![](http://media.wizards.com/2017/events/gputr17/h_Day-1-undefeated.jpg)  
+![](https://i.ormos.uk/9c/f8/9cf87e92c0cfdc9c5c82071a457266f3e6034d0f72a271fc90343ab1900b4898.jpg)\
 *Left to right: Yu Pan Jacky Chan, Ondřej Stráský, Danny de Rooij, Samuel Vuillot, Fabrizio Campanino.* 
 
 Up first on the list is Fabrizio Campanino, a 27-year-old player from Perugia, Italy who works as sales manager at game retailer Dal Tenda. He found his success with a Mardu Vehicles variant featuring [Walking Ballista](https://web.archive.org/web/20170225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Ballista) and [Scrap Trawler](https://web.archive.org/web/20170225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrap+Trawler) instead of [Inventor's Apprentice](https://web.archive.org/web/20170225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inventor%27s+Apprentice) and [Veteran Motorist](https://web.archive.org/web/20170225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Motorist). "It makes the mana base more solid, and [Walking Ballista](https://web.archive.org/web/20170225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Ballista) gives me an edge in the mirror match." Notably, Campanino made the Top 8 at the last European Grand Prix, held in Prague, so he's fighting to go back-to-back.
@@ -168,7 +168,7 @@ Congratulations to all five 9-0 players! They have a head start going into tomor
 
 **Spotlight #1: Paradoxical Colossus with Jan van der Vegt​** 
 
-![](http://media.wizards.com/2017/events/gputr17/h_Jan-van-der-Vegt.jpg)
+![](https://i.ormos.uk/5b/33/5b33235671487c9aaf0b452f9f2fcd84ce49f684790d8041f6e12b2dc234b7ba.jpg)
 
 One of the highlights in the early rounds was seeing popular streamer Jan van der Vegt's concoction in action. He showed up with a deck that was half Storm combo (with [Paradox Engine](https://web.archive.org/web/20170225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paradox+Engine) and eventually [Aetherflux Reservoir](https://web.archive.org/web/20170225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherflux+Reservoir)) and half [Metalwork Colossus](https://web.archive.org/web/20170225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalwork+Colossus) (with Inventor's Fair and [Sanctum of Ugin](https://web.archive.org/web/20170225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanctum+of+Ugin) to find more 10/10s).
 
@@ -246,7 +246,7 @@ Van der Vegt was originally inspired by a deck shown on Neal Oliver's stream. Ou
 
 **Spotlight #2: Paradox Engine Storm with a group of German players** 
 
-![](http://media.wizards.com/2017/events/gputr17/h_The-Germans.jpg)  
+![](https://i.ormos.uk/d7/24/d7244217e2619765975672b0799aa12ca29d3bbe4dbccfb25c3987c8387f83ad.jpg)\
 *From left to right, Carsten Linden, Nicolas Labahn, Florian Koch, Julian Plagge, Dominik Görtzen* 
 
 Although van der Vegt's original brew failed, his [stream](http://twitch.tv/dzyl) did inspire a group of German players (several of whom are pictured above) to pick up his deck, improve on it, and bring it to the Grand Prix as well. 
@@ -323,7 +323,7 @@ Not all of them played the exact same list—Florian Koch has an "extra greedy b
 
 **Spotlight #3: Temur Dynavolt Tower with (19) Ondřej Stráský** 
 
-![](http://media.wizards.com/2017/events/gputr17/h_Ondrej-Strasky.jpg)
+![](https://i.ormos.uk/64/18/6418ec7dbc7a10253e266a27256e102eb1101ea11b3a6b0fda8e9bf097231b2d.jpg)
 
 Another breakout deck was Temur [Dynavolt Tower](https://web.archive.org/web/20170225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dynavolt+Tower), the choice of several Platinum pros this weekend. "It should enter the Big 3; it should be the Big 4 now," No. 19 Ondřej Stráský told me.
 
@@ -406,7 +406,7 @@ He went 9-0, so the deck is absolutely for real.
 
 **Spotlight #4: 4-color Dynavolt Tower with Raphaël Lévy and Jérémy Dezani** 
 
-![](http://media.wizards.com/2017/events/gputr17/h_Raph-and-Jeremy.jpg)
+![](https://i.ormos.uk/ac/4e/ac4e3fc237693b7f4dbd1ed52b0e174dae1ebc691162e7e971d15380e2f164c3.jpg)
 
 Raphaël Lévy and Jérémy Dezani took things even further by adding white to the Temur deck.
 
@@ -498,7 +498,7 @@ At the end of the day, Dezani was 8-1 and Lévy finished 7-1-1, both of which ar
 
 **Spotlight #5: TurboFog with Roy van den Oever** 
 
-![](http://media.wizards.com/2017/events/gputr17/h_Roy-van-den-Oever.jpg)
+![](https://i.ormos.uk/14/a1/14a1f697f6d319f93e6f11997e66dea38b4de620acf2d96556b18ba327d20125.jpg)
 
 "I play [Martyr of Sands](https://web.archive.org/web/20170225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyr+of+Sands) in Modern, and this is the Martyr deck of Standard," Roy van den Oever told me with a smile after he won his Round 6 match to move to 6-0. "Turbo Fog decks need a combination of card draw spells, Fogs, and a win condition. In this deck, [Fevered Visions](https://web.archive.org/web/20170225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fevered+Visions) is both the card draw engine and the win condition—that's ideal, and the card is super important in the deck."
 
@@ -576,7 +576,7 @@ His teammate Andy Cooman brewed up the deck, and they worked in a group of 6-8 p
 
 **Spotlight #6: Blue-Black Metalwork Colossus with Aleksa Telarov** 
 
-![](http://media.wizards.com/2017/events/gputr17/h_Aleksa-Telarov.jpg)
+![](https://i.ormos.uk/de/2f/de2fd65f84283ad62875ab8fc61cfb3bd365d211a93f7b62dd276430afe22da5.jpg)
 
 Gold level pro Aleksa Telarov didn't bother with [Paradox Engine](https://web.archive.org/web/20170225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paradox+Engine), but he did try to win with "huge monsters of metal." His deck is trying to play [Metalwork Colossus](https://web.archive.org/web/20170225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalwork+Colossus), preferably as many copies as possible on the same turn thanks to [Sanctum of Ugin](https://web.archive.org/web/20170225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanctum+of+Ugin). "Turn 5 is the most common turn to play them, but sometimes on turn 4." To survive up to that point, he relies on [Fatal Push](https://web.archive.org/web/20170225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatal+Push) and [Metallic Rebuke](https://web.archive.org/web/20170225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metallic+Rebuke).
 
@@ -648,7 +648,7 @@ Why did he choose the deck? First up, he claimed it was very fun to play. But be
 
 **Spotlight #7: Blue-Red Emerge with Thomas Hendriks** 
 
-![](http://media.wizards.com/2017/events/gputr17/h_Thomas-Hendriks.jpg)
+![](https://i.ormos.uk/92/e1/92e1dce5208e1ac53ab1c9d6f9376dc99d8c7999a7afa9504a42a65c1a3492d7.jpg)
 
 Dutch Gold level pro Thomas Hendriks tested a bunch of league on Magic Online and eventually settled on Blue-Red Emerge. "Many of my friends are playing Temur [Dynavolt Tower](https://web.archive.org/web/20170225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dynavolt+Tower) today, but I couldn't do better than 3-2 with it in any league. With this Blue-Red Emerge deck, I never went worse than 4-1 over the course of nine leagues."
 
@@ -726,7 +726,7 @@ Hendriks felt the deck had decent matchups against the field. "It's very good ag
 
 **Spotlight #8: Abzan Stockpile with Lars Rosengren** 
 
-![](http://media.wizards.com/2017/events/gputr17/h_Lars-Rosengren.jpg)
+![](https://i.ormos.uk/d2/bf/d2bf5e8c0c1c175e539641cfb6a7800489c1f5cf9aeff8842933ed9cb2210aa7.jpg)
 
 Lars Rosengren finished second at the previous Grand Prix in Utrecht (the Modern Master 2015 one) and this weekend he's trying to make another run for it. He ended the day at 7-2, so he's still in the running, and he did so with one of the sweetest decks in the room.
 
@@ -822,7 +822,7 @@ Lars Rosengren finished second at the previous Grand Prix in Utrecht (the Modern
 
 **Spotlight #9: Marvel Invention with Stefan Günter** 
 
-![](http://media.wizards.com/2017/events/gputr17/h_Stefan-Gunter.jpg)
+![](https://i.ormos.uk/d8/05/d80523536faa6bfa65e9332550d15e417ff8233006d535352290264bdf10d4fb.jpg)
 
 The final deck I wanted to put a spotlight on is Stefan Günter's [Aetherworks Marvel](https://web.archive.org/web/20170225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) deck. His deck, like most [Aetherworks Marvel](https://web.archive.org/web/20170225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) decks, is capable of casting [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20170225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger) on turn four, but what stands out are the four copies of [Whir of Invention](https://web.archive.org/web/20170225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whir+of+Invention).
 

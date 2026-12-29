@@ -160,7 +160,7 @@ Wayta looked respectfully past his shoulder. "Are you sure war is coming?"
 
 Wayta thought again of the bodies they had passed in the caves, and the ones that filled her dreams, wondering what the price of that strength might be.
 
-![](https://media.wizards.com/2023/images/daily/pznwup9bsca8.png)
+![](https://i.ormos.uk/9f/28/9f2820e5059e5f76a3086914e39e31416fa797cef0fcde4b27ce56394e221a1e.png)
 
 Art by: [Donato Giancola](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Donato%20Giancola%22])
 
@@ -212,7 +212,7 @@ A roar answered, like a dinosaur's but wrong, wet, the way a sailor breathed whe
 
 A horror emerged from the passage beside them. The living corpse of a raptor, half its snout rotted away, the rest bristling with teeth and fungal tentacles that rippled like anemones. More revolting than Lank had been, because at least he was dead; nothing so decayed should be skulking around. It moved stiffly, awkwardly, broken claws alternately tapping and scraping the stone ground. Mushroom-like gills fluttered in its neck, hissing soft, pale clouds of dust.
 
-![](https://media.wizards.com/2023/images/daily/edtilcb8mq7y.png)
+![](https://i.ormos.uk/cb/fd/cbfd606d8d558f9d796917420e8e75d0d659b9512815722d746f1e412bce6a17.png)
 
 Art by: [Dibujante Nocturno](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Dibujante%20Nocturno%22])
 
@@ -248,7 +248,7 @@ Clavileño and another soldier held the servant down as Vito cut his throat, blo
 
 Where before he had found narrow tunnels leading deeper into the earth, now instead Vito faced a massive underground desert, unearthly light filtering in from tunnels in the ceiling. Rough stone pillars and sinkholes like whirlpools disrupted the smooth surface of the ocean of sand. A collapsed monument to something other than Aclazotz had been toppled and partly swallowed by the distant edge of the cavern, as if even the earth scorned its blasphemy. Huge passageways on the other side of the sandy sea, smoothly bored like mine shafts, led upward and to the right.
 
-![](https://media.wizards.com/2023/images/daily/0gs67ava9trj.png)
+![](https://i.ormos.uk/73/a7/73a7c9bdad46bfb671fa2be0a5457bfeb9747662255326c43ec39b857d34c1fd.png)
 
 Art by: [Josu Solano](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Josu%20Solano%22])
 
@@ -350,7 +350,7 @@ Without another word, the ghost raced off into the fungus-infested city.
 
 Oteclan? Mycoid? Door? Quint recognized one of those words, and it was an important one given their destination. He didn't hesitate; despite his unsettled stomach, he launched himself into a run to see where the ghost would lead.
 
-![](https://media.wizards.com/2023/images/daily/ux0os7y2lj4j.png)
+![](https://i.ormos.uk/d1/8a/d18ae82a4fcdca50fe167644fecf9c38e9f73b10b1b7a4dcfad11c6312bb082c.png)
 
 Art by: [Eelis Kyttanen](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Eelis%20Kyttanen%22])
 
@@ -430,7 +430,7 @@ Even if he did, she wouldn't. Amalia retrieved her enchanted quill and unfurled 
 
 With a delicate scratch of her quill, Amalia changed the map, and changed the world.
 
-![](https://media.wizards.com/2023/images/daily/3zzc47cpcju3.png)
+![](https://i.ormos.uk/43/f2/43f2960185ab2474d67b862858d46fbf3fc7a469c19f9bf7c9b88c0dc1cf73e9.png)
 
 Art by: [Alix Branwyn](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Alix%20Branwyn%22])
 

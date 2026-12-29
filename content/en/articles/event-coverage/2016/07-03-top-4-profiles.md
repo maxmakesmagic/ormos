@@ -48,7 +48,7 @@ Learn more about Grand Prix São Paulo's Top 4 team's—including who they are, 
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpsao16/t8_gpSaoPaulo16_D2_Team1.JPG)  
+![](https://i.ormos.uk/c1/88/c1882cc6a8bd86fed5a6164548394bd047ded2dff67934b9911a9debfce76d82.jpg)
  
 
 ### Team Name: The Degenerates
@@ -67,7 +67,7 @@ Learn more about Grand Prix São Paulo's Top 4 team's—including who they are, 
 * * *
 
 **Player A**  
-![](http://media.wizards.com/2016/events/gpsao16/t8_gpSaoPaulo16_D2_Team1A_PascalMaynard.JPG)  
+![](https://i.ormos.uk/21/07/21078438a206a3bde561d854914d81841e4659ac0ddcdf018ec0158754cb919f.jpg)\
 **Name:** Pascal Maynard  
 **Age:** 23  
 **Occupation:** Pro Player  
@@ -86,7 +86,7 @@ Learn more about Grand Prix São Paulo's Top 4 team's—including who they are, 
 
 **Player B**  
   
- **![](http://media.wizards.com/2016/events/gpsao16/t8_gpSaoPaulo16_D2_Team1B_BrianBraunDuin.jpg)****Name:** Brian Braun-Duin  
+ **![](https://i.ormos.uk/8e/f1/8ef1f49cb932b62e8c5db9feae346d22d068bbe978aa2c186611d7f55fce2516.jpg)****Name:** Brian Braun-Duin\
 **Age:** 30  
 **Occupation:** Writer at ChannelFireball.com  
 **Hometown:** Roanoke, Virginia, USA 
@@ -104,7 +104,7 @@ Learn more about Grand Prix São Paulo's Top 4 team's—including who they are, 
 
 **Player C**  
   
- **![](http://media.wizards.com/2016/events/gpsao16/t8_gpSaoPaulo16_D2_Team1C_ShaheenSoorani.JPG)Name:** Shaheen Soorani  
+ **![](https://i.ormos.uk/dd/3c/dd3c963caf8c1167511da1a85c9550315147fb9991470dfbaa746db206c62e30.jpg)Name:** Shaheen Soorani\
 **Age:** 32  
 **Occupation:** Teacher & StarCityGames Writer  
 **Hometown:** Norfolk, Virginia, USA 
@@ -120,7 +120,7 @@ Learn more about Grand Prix São Paulo's Top 4 team's—including who they are, 
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpsao16/t8_gpSaoPaulo16_D2_Team2.JPG)
+![](https://i.ormos.uk/8e/e1/8ee1add7353f37446203944487570e464a3548dda26c2b5f533371b6888a2467.jpg)
 
 ### Team Name: Hawaiian Dreams
 
@@ -138,7 +138,7 @@ Learn more about Grand Prix São Paulo's Top 4 team's—including who they are, 
 * * *
 
 **Player A**  
-![](http://media.wizards.com/2016/events/gpsao16/t8_gpSaoPaulo16_D2_Team2A_RenatoPinto.JPG)  
+![](https://i.ormos.uk/e7/be/e7bede5390e412f959b40fd95fb34fafc8e2033326e77942392e68ceac1901e3.jpg)\
 **Name:** Renato Pinto  
 **Age:** 29  
 **Occupation:** Lawyer  
@@ -157,7 +157,7 @@ Learn more about Grand Prix São Paulo's Top 4 team's—including who they are, 
 
 **Player B**  
   
- **![](http://media.wizards.com/2016/events/gpsao16/t8_gpSaoPaulo16_D2_Team2B_LeonardoLabruna.JPG)Name:** Leonardo Labruna  
+ **![](https://i.ormos.uk/89/62/896288593ac61208f0741e3e7e126edd9c22461feec8d519b3c3849919d8999e.jpg)Name:** Leonardo Labruna\
 **Age:** 27  
 **Occupation:** Businessman  
 **Hometown:** São Paulo, Brazil 
@@ -175,7 +175,7 @@ Learn more about Grand Prix São Paulo's Top 4 team's—including who they are, 
 
 **Player C**  
   
- **![](http://media.wizards.com/2016/events/gpsao16/t8_gpSaoPaulo16_D2_Team2C_DiegoCoelho.JPG)Name:** Diego Coelho  
+ **![](https://i.ormos.uk/9f/91/9f91fd4ad514c2a734fe2434571556ed525dca6002e4d71d77864e354e7f6b9a.jpg)Name:** Diego Coelho\
 **Age:** 29  
 **Occupation:** Lawyer  
 **Hometown:** São Paulo, Brazil 
@@ -191,7 +191,7 @@ Learn more about Grand Prix São Paulo's Top 4 team's—including who they are, 
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D2_Team3.jpg)  
+![](https://i.ormos.uk/e7/9b/e79befcd66736194b894b4eddb1d4e7dd311ae7e9800ceef6c33f681433d2f81.jpg)
  
 
 ### Team Name: Inside Games
@@ -210,7 +210,7 @@ Learn more about Grand Prix São Paulo's Top 4 team's—including who they are, 
 * * *
 
 **Player A**  
-![](http://media.wizards.com/2016/events/gpsao16/t8_melamed.jpg)  
+![](https://i.ormos.uk/c7/7f/c77fb879276dff18aa6a0f36bae72b35ca3afd7539ee2cbce1f182a057b9b601.jpg)\
 **Name:** Jonathan Melamed  
 **Age:** 30  
 **Occupation:** Co-owner of Inside Games  
@@ -229,7 +229,7 @@ Learn more about Grand Prix São Paulo's Top 4 team's—including who they are, 
 
 **Player B**  
   
- **![](http://media.wizards.com/2016/events/gpsao16/t8_martins.jpg)Name:** Mateus Martins  
+ **![](https://i.ormos.uk/df/31/df31c7b07fa5e3c2a6f23c019117d58ce1e5de9a292bad232a9a754516d26a9a.jpg)Name:** Mateus Martins\
 **Age:** 25  
 **Occupation:** Student  
 **Hometown:** Brasília, Brazil 
@@ -247,7 +247,7 @@ Learn more about Grand Prix São Paulo's Top 4 team's—including who they are, 
 
 **Player C**  
   
- **![](http://media.wizards.com/2016/events/gpsao16/t8_paulo.jpg)Name:** Paulo Martinello  
+ **![](https://i.ormos.uk/6e/cd/6ecd068f60169d905814d25e68f7eddbe37371bcd640dc25b75888d62caa35ef.jpg)Name:** Paulo Martinello\
 **Age:** 27  
 **Occupation:** Co-owner of Inside Games  
 **Hometown:** Brasília, Brazil 
@@ -263,7 +263,7 @@ Learn more about Grand Prix São Paulo's Top 4 team's—including who they are, 
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D2_Team4.jpg)  
+![](https://i.ormos.uk/2c/8d/2c8d33a6f8ac691341f20c0495a3970e5cf7a404820a122dd11227c9882d8637.jpg)
  
 
 ### Team Name: Barciella Romao Pattaro
@@ -282,7 +282,7 @@ Learn more about Grand Prix São Paulo's Top 4 team's—including who they are, 
 * * *
 
 **Player A**  
-![](http://media.wizards.com/2016/events/gpsao16/t8_barciella.jpg)  
+![](https://i.ormos.uk/fe/fe/fefe425fa5106c412bff5bdb97621360fd62ed7e6a1e2fed397bbe2f7966943a.jpg)\
 **Name:** Francisco Barciella  
 **Age:** 32  
 **Occupation:** System Administration  
@@ -301,7 +301,7 @@ Learn more about Grand Prix São Paulo's Top 4 team's—including who they are, 
 
 **Player B**  
   
- **![](http://media.wizards.com/2016/events/gpsao16/t8_romao.jpg)Name:** Carlos Romao  
+ **![](https://i.ormos.uk/24/35/24354b971763e0fa3739356ec7667af796bb95ef3be98709dc1ec9e00ed0dc67.jpg)Name:** Carlos Romao\
 **Age:** 34  
 **Occupation:** Store Owner  
 **Hometown:** São Paulo, Brazil 
@@ -319,7 +319,7 @@ Learn more about Grand Prix São Paulo's Top 4 team's—including who they are, 
 
 **Player C**  
   
- **![](http://media.wizards.com/2016/events/gpsao16/t8_pattoro.jpg)Name:** Eloi Pattaro  
+ **![](https://i.ormos.uk/f3/a7/f3a76843da2953b0c190d4faf44f42380dc9368c06735ccd7c2204f75b78715b.jpg)Name:** Eloi Pattaro\
 **Age:** 27  
 **Occupation:** Business Analyst  
 **Hometown:** São Paulo, Brazil 

@@ -109,7 +109,7 @@ render_recovery: []
 
 "Intimidate? You're correct Intimidate did pick up a lot of Fear's work after Fear left, but I'm sad to say that Intimidate has also left the agency."
 
-![Bellowing Tanglewurm](http://media.wizards.com/2016/images/daily/cardart_SOM_Bellowing-Tanglewurm.jpg)
+![Bellowing Tanglewurm](https://i.ormos.uk/03/71/03710e94ccca06700d04ab86acc116882891e4c00ee0ff4cb43d8b163f66a075.jpg)
 
 [Bellowing Tanglewurm](https://web.archive.org/web/20161212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bellowing+Tanglewurm) | Art by [jD](https://web.archive.org/web/20161212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22jD%22%5d)
 
@@ -171,7 +171,7 @@ render_recovery: []
 
 "There are other options. Flying has done plenty of work in this space. Booking Flying can be a bit difficult though as Flying is working so much."
 
-![Cliffhaven Vampire](http://media.wizards.com/2016/images/daily/cardart_OGW_Cliffhaven-Vampire.jpg)
+![Cliffhaven Vampire](https://i.ormos.uk/a8/70/a87060a315eb4e1e111b914d1ea21c05cff325387c9095d9d2c2fc1f158df371.jpg)
 
 [Cliffhaven Vampire](https://web.archive.org/web/20161212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cliffhaven+Vampire) | Art by [David Gaillet](https://web.archive.org/web/20161212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22David+Gaillet%22%5d)
 
@@ -233,7 +233,7 @@ render_recovery: []
 
 "It's just something you learn when working here. Are you interested in any of our other keywords?"
 
-![Odric, Lunarch Marshal](http://media.wizards.com/2016/images/daily/cardart_SOI_Odric-Lunar-Marshal.jpg)
+![Odric, Lunarch Marshal](https://i.ormos.uk/34/14/3414ffef1b5bcdc3fa0e9a27bda9c1952db08e8a923929a79169e0d324067baf.jpg)
 
 [Odric, Lunarch Marshal](https://web.archive.org/web/20161212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Odric%2C+Lunarch+Marshal) | Art by [Chase Stone](https://web.archive.org/web/20161212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Chase+Stone%22%5d)
 
@@ -299,7 +299,7 @@ render_recovery: []
 
 "How are they to work with? Both of them actually go all the way back to the beginning, although Vigilance took a number of years to get the keyword. First strike is a consummate professional, always a step ahead of everyone. First Strike will work with just about any of the other keywords. Okay, one big exception. First Strike refuses to work with Double Strike. First Strike says that it's a just a matter of Double Strike being unprofessional, but honestly, I think it rubs First Strike the wrong way that Double Strike's career is mostly about copying First Strike. You didn't hear it from me though."
 
-![Kazandu Blademaster](http://media.wizards.com/2016/images/daily/cardart_ZEN_Kazandu-Blademaster.jpg)
+![Kazandu Blademaster](https://i.ormos.uk/03/14/0314dc04f863607fbb65e012ca41b50464b928ccb8a91d964ad99f914c9762c4.jpg)
 
 [Kazandu Blademaster](https://web.archive.org/web/20161212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kazandu+Blademaster) | Art by [Michael Komarck](https://web.archive.org/web/20161212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Michael+Komarck%22%5d)
 

@@ -69,7 +69,7 @@ Day Two of the Pro Tour is always the hardest draft for players. A 3-0 start can
 
 Five players notched the coveted 6-0 Pro Tour Draft record over two days: Shuihei Nakamura, Mike Chen, Michael Bernat, Adriano Moscato, and Mike Sigrist from team ChannelFireball.
 
-![](http://media.wizards.com/2018/events/ptgrn/ptgrn-Mike-Sigrist.jpg)  
+![](https://i.ormos.uk/bb/f8/bbf84b53c2c0b4ad9b868a59b820444484aeebcf52ad0ea4e3bfc200fff22cf7.jpg)\
 *Mike Sigrist*
 
 "I drafted as much as I could on *Magic Online* for the first two weeks," Sigrist said. "I was playing in the team Grand Prix in Denver with Eric Froehlich and Ben Stark and I didn't want to let them down. I did a little on *MTG Arena* too."

@@ -96,7 +96,7 @@ This week, you can catch live video coverage of two GPs taking place on two diff
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Paris-Black%202.png)
+![](https://i.ormos.uk/a2/48/a2487f0bc07a7ccf8557f8749f63350910593227d52d63822ad702354ef8d846.png)
 
 First up is Grand Prix Paris! This event highlights Standard Constructed once again and, as the previous weeks have demonstrated, the metagame shifts little by little with each week it is featured. Will this weekend match the [Den Protector](https://web.archive.org/web/20150508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) metagame of Grand Prix Toronto, or we'll see a full circle back to Esper Dragons and the control decks of the Pro Tour?
 
@@ -104,7 +104,7 @@ Join Riley Knight, Marijn Lybaert, Simon Görtzen, Steven Leeming, Neil Rigby, a
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-AtlanticCity-Black%202.png)
+![](https://i.ormos.uk/21/9f/219f558943020a5996ba1e363941ed835e85007399051f6944807835a2f98528.png)
 
 Also taking place this weekend is Grand Prix Atlantic City, which will highlight *Dragons of Tarkir* for the first time at the Grand Prix level of tournament play! Some of these players have gotten a chance to showcase their Limited knowledge already at the Pro Tour last month, but how have those evaluations changed? What makes a good Sealed Deck? What are the influential Draft archetypes?
 
@@ -124,6 +124,6 @@ Will Utter-Leyton turn things around this week? Will Owen Turtenwald take top sp
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/downtime_graphic.png)
+![](https://i.ormos.uk/8d/1b/8d1b1a5a8f9d100a7461c817448f140acc8969a3afb12a1b40671edea11d20d1.png)
 
 And of course, don't miss Downtime, the lovable interactive *Magic* show featuring quizzes, bad jokes, and more starring Rich Hagon! You can catch Downtime on the [MTGRich Twitch Channel](http://www.twitch.tv/mtgrich) every Wednesday at 8 a.m. PT/11 a.m. ET/3 p.m. UTC.

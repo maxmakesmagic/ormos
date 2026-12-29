@@ -743,13 +743,13 @@ sources:
 <tr id="b27-201"><td>Vraska, Golgari Queen</td><td>GRN</td><td>+12</td></tr></tbody></table></div><p><small><a href="#chest-page">Back to top</a></small></p>
 <h2 id="b28">Treasure Chest Avatars</h2>
 <p id="b29">The following Treasure Chest avatars can currently be found in Slot 4. Each has a Relative Drop Rate of 1, with a 4% chance for either to appear, meaning that each has an absolute 1% chance to appear and they will never appear together in the same Treasure Chest.</p>
-<img src="https://media.wizards.com/2019/images/daily/MTGO20190419_Frog.png" alt="Kasmina&#x27;s Lazotep Frog" width="256" height="210">
+<img src="https://i.ormos.uk/c2/a3/c2a31d5f62f3edbdab00856dc5e50db208b5ffb34ab46f67a418372fab250b70.png" alt="Kasmina&#x27;s Lazotep Frog" width="256" height="210">
 <p id="b31">Kasmina&#x27;s Lazotep Frog</p>
-<img src="https://media.wizards.com/2019/images/daily/MTGO20190419_Mowu.png" alt="Mowu, Loyal Companion" width="256" height="210">
+<img src="https://i.ormos.uk/88/8a/888a1c4ef3a4cbf0cfded0ad20f66913abe726418a914e40dc1d5e9ed5d1dd36.png" alt="Mowu, Loyal Companion" width="256" height="210">
 <p id="b33">Mowu, Loyal Companion</p>
-<img src="https://media.wizards.com/2019/images/daily/MTGO20190605_Eyekite.png" alt="Eyekite" width="256" height="210">
+<img src="https://i.ormos.uk/7b/70/7b70aa379d08d8bcae0f1a8f611109e37664e8511c87ea06d70a7bcb8868392e.png" alt="Eyekite" width="256" height="210">
 <p id="b35">Eyekite</p>
-<img src="https://media.wizards.com/2019/images/daily/MTGO20190605_Gift.png" alt="Generous Gift" width="256" height="210">
+<img src="https://i.ormos.uk/a4/87/a487dbec1708c59a87e90c54c6dd8be6c5e146529b375a2db56ed832a0a6afec.png" alt="Generous Gift" width="256" height="210">
 <p id="b37">Generous Gift</p>
 </div>
 <p><a href="/en/articles/treasure-chests/2019/04-24-card-list">← Earlier</a> · <a href="/en/articles/treasure-chests#year-2019">All 2019 lists</a> · <a href="/en/articles/treasure-chests/2019/07-02-card-list">Later →</a></p>

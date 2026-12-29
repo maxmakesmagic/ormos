@@ -105,7 +105,7 @@ Team Hotsauce Games member Ray Perez chose Temur Control, a variation of Blue-Re
 
 # Day One Undefeated Players
 
-![](http://media.wizards.com/2017/events/gpmon17/gpmtl17_D1-Undefeated.jpg)  
+![](https://i.ormos.uk/b0/85/b085dc34b1fcd3f865870612d6b111ff1cc528d6975e30fe9c6da7b0597d1e4f.jpg)\
 *Maxime Auger, Shaun McLaren, Bradley Robinson, Paul Dean*
 
 Team Massdrop West player Paul Dean, from Toronto, played Zombies at *Pro Tour Amonkhet* last weekend. Going into the Pro Tour, Dean felt that Zombies could win against [Aetherworks Marvel](https://web.archive.org/web/20170520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) decks. He and his friends, however, thought the results of that tournament were fairly decisive. They hadn’t considered including [Chandra, Flamecaller](https://web.archive.org/web/20170520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Flamecaller) in Temur [Aetherworks Marvel](https://web.archive.org/web/20170520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel), but after Dean suffered a brutal defeat at the hands of a Team Genesis player and the six-mana Planeswalker, he quickly realized her value. It was enough to lead Dean to shuffle up [Aetherworks Marvel](https://web.archive.org/web/20170520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) for the first time this weekend.
@@ -126,7 +126,7 @@ Robinson’s undefeated streak almost ended in Round 8, when he had a particular
 
 The Esper Professor was once again playing two of his three preferred colors in Montreal this weekend, bringing a Blue-Black Control deck that he called “a Team Liliana deck."
 
-![](http://media.wizards.com/2017/events/gpmon17/Shaheen-Soorani.jpg)
+![](https://i.ormos.uk/79/1e/791e9f2647c74fde9bec9d766e6172fce7e48004c46bb4432368cedcdf6f4a4b.jpg)
 
 “Liliana, the Last Hope is the best reason to play Black control," Soorani said.
 
@@ -152,7 +152,7 @@ Donald Smith, of Team Lingering Souls, made the Top 4 of Pro Tour Aether Revolt 
 
 Smith’s White-Blue Vehicles deck draws from the recent heyday of White-Blue, when Smuggler’s Copter was still in the format. Smith realized that the original White-Blue deck, which existed to fight a metagame of aggressive vehicles decks and combo-like Aetherworks decks, could be largely transplanted into the post-*Pro Tour Amonkhet* metagame, which also centers on an aggro deck and an Aetherworks deck.
 
-![](http://media.wizards.com/2017/events/gpmon17/Donald-Smith.jpg)
+![](https://i.ormos.uk/57/5e/575eb7e8dc11b30e247561343cdca1da7af68f36076c834fe8b4d1f986839258.jpg)
 
 “It’s a complete metagame decision," Smith said. “Spell Queller is good against Marvel, and a lot of people aren’t expecting it right now."
 
@@ -176,7 +176,7 @@ Our final deck spotlight of the day harnesses the power of a suite of cards from
 
 Sebastian Tremblay, from Quebec, originally wanted to play a White-Black version of the Planeswalkers deck, until a friend pointed him toward a Mardu version of the list. “I built the deck, and I played it against some of my friends, and especially against Temur [Aetherworks Marvel](https://web.archive.org/web/20170520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel)," Tremblay said. “I saw that the deck has a good win percentage against Temur Marvel, so I chose to play it."
 
-![](http://media.wizards.com/2017/events/gpmon17/Sebastian-Tremblay.jpg)
+![](https://i.ormos.uk/c7/8e/c78ebe06b335a832ad4578ca5007898720c66a48e2c19abd3c1b1f0170fae349.jpg)
 
 Tremblay’s two key cards are [Nahiri, the Harbinger](https://web.archive.org/web/20170520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nahiri%2C+the+Harbinger), and [Gideon of the Trials](https://web.archive.org/web/20170520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon+of+the+Trials). Nahiri can exile artifacts, creatures, and enchantments, an ability that comes into play against both [Aetherworks Marvel](https://web.archive.org/web/20170520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) and Zombies. Nahiri’s +1 ability also lets Tremblay churn through his deck for the key cards in a given match-up, because, as he noted, “the most played decks in the format are Zombies and Aetherworks, and they need different removal, and I have to pack both in the same deck."
 

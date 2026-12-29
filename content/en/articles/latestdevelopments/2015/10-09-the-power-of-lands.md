@@ -81,7 +81,7 @@ As a whole, development tries to plan dual land cycles years in advance because 
 
 That is just a glimpse of the level of planning that goes into the dual lands for Standard, before we even get close to designing the actual lands. Once we know the parameters, then we can start making the right lands for the set. There are two basic varieties of dual lands that we make in Standard-legal sets: lands that enter the battlefield untapped but have a drawback, or lands that enter the battlefield tapped and have some advantage. If possible, we would like to use a set mechanic on those lands to maintain variety (like the scry lands), but it is rarely the case that those line up.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_6TOB6TuQWl.jpg)
+![](https://i.ormos.uk/b1/0c/b10c399caf2aaa867c3ffe724e22dd7e93f704ac9c44892fb23a59d535dabaf3.jpg)
 
 [Sunken Hollow](https://web.archive.org/web/20151009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=402051) | Art by[Adam Paquette](https://web.archive.org/web/20151009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Adam+Paquette%22%5d)
 
@@ -93,7 +93,7 @@ Of course, dual lands are not the only lands that we print in our sets; we also 
 
 We make these lands to help mitigate another aspect of *Magic*'s resource system that people get frustrated with: mana flood. One of the advantages of *Magic*'s system, which randomizes how many lands people draw over the course of the game, is that it creates interesting decisions on how to make your mana curve. Run more lands and cards higher up, or end your curve at three or four mana and play fewer lands? Even if you make reasonable choices here, you can end up getting draws that do not suit your deck—and utility lands trade some of the reliability of basic or even dual lands for, well, utility. Most commonly, these lands are there to push people toward playing more lands, or at least giving people who flood out some extra utility. Occasionally, we print cards like Ally Encampment that act kind of like a dual land, but also work toward pushing one particular type of deck.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_NlqBS1Kf87.jpg)
+![](https://i.ormos.uk/ee/96/ee96a2c73db67264808170c41b4dcb916fd899864dd28796be4c3e4b2ca456d5.jpg)
 
 [Ally Encampment](https://web.archive.org/web/20151009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ally+Encampment) | Art by [Jonas De Ro](https://web.archive.org/web/20151009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jonas+De+Ro%22%5d)
 

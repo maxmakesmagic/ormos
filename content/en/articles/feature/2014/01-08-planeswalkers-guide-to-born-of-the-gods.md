@@ -153,7 +153,7 @@ Kiora has come to Theros in search of the immense sea creatures that dwell here.
 
 Some tritons believe that Kiora is an avatar or herald of Thassa, god of the sea. Kiora does not disabuse them of this notion—in fact, she rather enjoys the attention. Thassa, however, might take offense if Kiora continues to appropriate her proper worship.
 
-![](http://media.wizards.com/images/magic/daily/features/feat261c_repeat_end.png)
+![](https://i.ormos.uk/02/04/02046cb5ee9f2933b2ce9de53757ed035e14e2e6d9054138f02494b7cec33018.png)
 
  
 
@@ -167,4 +167,4 @@ Learn more about the plane in the "Planeswalker's Guide to *Theros*," [Part 1](/
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Details_Static.png)](https://web.archive.org/web/20140108000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20140108000000/http://archive.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20140108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=%5B%20Theros%20%5D)
+[![](https://i.ormos.uk/02/ee/02ee7e0068e350463f2c7f92594837ea7cf5486b9f7000f6bad050a63be30af1.png)](https://web.archive.org/web/20140108000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm)[![](https://i.ormos.uk/c3/a7/c3a7e15fe1cbf59d1b9ab535960ab62210eb63a5633b739de0530c33739a9917.png)](https://web.archive.org/web/20140108000000/http://archive.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros)[![](https://i.ormos.uk/35/00/350061253df6d4997cf732c2f0e8c558efc73e1e6d82ffbe696877dbc55d4198.png)](https://web.archive.org/web/20140108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=%5B%20Theros%20%5D)

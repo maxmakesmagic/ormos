@@ -108,9 +108,9 @@ The biggest difference with *Modern Masters 2017* is that it's a heavily multico
 
 There are also three-color cards in the "shards" (green-white-blue, white-blue-black, blue-black-red, black-red-green, and red-green-white), as well as two-color enemy cards. When drafting the set, the focus will be on multicolor cards. To help you cast these multicolor cards, there is a healthy amount of mana fixing, including two sets of color-fixing lands:
 
-![](http://media.wizards.com/2017/images/daily/KHEFcTW8tF.png)
+![](https://i.ormos.uk/23/50/2350fba28a1a9cf8fb983488b89d42a23c026cb2d530e85197e9cc79101edb30.png)
 
-![](http://media.wizards.com/2017/images/daily/E46GFuVY68.png)
+![](https://i.ormos.uk/54/c2/54c234271e02269f845ab667f2a735b643ae3f4875fe14225b673efc687c846d.png)
 
 # Developing *Modern Masters 2017*
 

@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Among those that have played the games for years, sometimes *decades*, it’s easy to forget the stories and beginning players share. When longtime Floridia competitors Antonino De Rosa and number 22-ranked Hall of Fame member Ben Stark sat near each other in the feature match area, their friendship and fireworks lit up.
 
-![](http://media.wizards.com/2015/events/gpmem15/gpmem15-day1stark.jpg)  
+![](https://i.ormos.uk/f8/d4/f8d4724272ee4633adb26b99bfed9dcb91d5685ee10fa035fc86a4501888b7d0.jpg)\
 *Ben Stark was a member of the Pro Tour Hall of Fame, but even he had to find his first start on the Pro Tour.*
 
 Midway through Stark’s match, he and his opponent discussed a critical play and what was motivating it. Stark, after hearing more about his opponent’s hand, conceded his idea. “I was wrong about that,” he said.
@@ -73,7 +73,7 @@ It was a story we couldn’t turn down.
 
 “After that we decided to go to Grand Prix together,” Stark continued. “I probably wouldn’t have been a professional player if it wasn’t for him.”
 
-![](http://media.wizards.com/2015/events/gpmem15/gpmem15-day1derosa.jpg)  
+![](https://i.ormos.uk/4f/9b/4f9b8718b1691a3d32ee62aa44fc5828d1725d1a3f695275dad038f6ffca5608.jpg)\
 *Antonino De Rosa got his Pro Tour start with the same trip to London, though his story was a little different.*
 
 DeRosa, however, had a story of his own that explained just how deep their friendship goes. “On that trip out for the Pro Tour, Ben tried to sell me out to customs!” If that sounds like an exaggeration, De Rose was deadly serious: “We were in line and one of the dogs barked at us so they pulled us into an interview room. They said ‘If you just tell us upfront what you have we’ll be more lenient on you.’ Without waiting, Stark just said ‘Give it up, Ant.’”

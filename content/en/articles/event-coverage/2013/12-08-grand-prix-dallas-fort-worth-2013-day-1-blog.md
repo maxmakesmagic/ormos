@@ -44,7 +44,7 @@ archive_source:
   sha256: 60032887ce8798584928b574880eae68542f864b9940d21c7f088bfee5c7919c
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/closing.jpg)
+![](https://i.ormos.uk/ea/cf/eacf6ac5b43e0ce9bcd587916f47d4d9ba7e34cb76ef753579c5e327cf4ae2c6.jpg)
 
 After Braving the Elements, along with nine rounds of Standard Constructed, Day One of Grand Prix Dallas/Fort Worth has come to a close. Many players made treks through hazardous roads and fickle flights to arrive, but only 128 players advanced into Sunday's six remaining rounds of swiss before the cut to Top 8.
 
@@ -128,27 +128,27 @@ The last decks to mention are some of the other would-be top players in the form
 
     *by Mike Rosenberg*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/melissa_qh.jpg)
+![](https://i.ormos.uk/e4/37/e43770233dbd9e25b25dcc4e3c3c5b743dff712e6a78fb1ebf45626c8a3e8e9e.jpg)
 
 ***Pro Tour *Gatecrash* Quarterfinalist Melissa DeTora**: I actually got in on Thursday, so I had no issues at all.* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/owen_qh.jpg)
+![](https://i.ormos.uk/f8/4a/f84ad6efa391ea73fd91b19940bd2c59be37f8130f38021b3a26d7c6039e7a56.jpg)
 
 ***No. 12 Ranked Player Owen Turtenwald**: Not that bad. Getting to the site from the airport was much harder than getting to Dallas Fort Worth Airport. I had to take a bus to another bus to a light rail, and from there I had to walk six blocks, but after that it wasn't so bad.* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/stern_qh.jpg)
+![](https://i.ormos.uk/4c/8f/4c8f21e159aece911a15a3d1cb72fbe2847a2a49a656b454544694c7bc27857f.jpg)
 
 ***Grand Prix Atlantic City 2013 Champion Jon Stern**: It was interesting, I guess. I drove to Vermont because the flights were cheap, then I flew to New York. Then I flew until I was a few hundred miles from Dallas before the airport closed, so I flew back to New York. I got onto a flight to Houston and then drove all night from there. The drive was supposed to be about three and a half hours but it was about double that. I was pushing pick-up trucks out of ditches, or people would get stuck on bridges and we'd have to wait or push them out.* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/fennell_qh.jpg)
+![](https://i.ormos.uk/d2/88/d288ce83a3ba643e5f9e81f7631312b6f75025f5e6c74e6ccc260bf82e0cd86e.jpg)
 
 ***Grand Prix Indianapolis 2012 Finalist Chris Fennell**: The trip was very long. I woke up at 4:30am and drove three hours to Tampa. They delayed the flight because of maintenance, but once that was done, Dallas delayed the flight because the flights got pushed back. I got here about an hour and a half late. We got in at 3:15pm but didn't get to the hotel until 8:15pm. It was a very long day, but I can't complain really because some people weren't able to get here.* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/shahar_qh.jpg)
+![](https://i.ormos.uk/e8/f3/e8f36a1e823c0ca5c1cf84f7ebadd5db104fd16e27404a90a351fe85e5f9b92c.jpg)
 
 ***No. 4 Ranked Player Shahar Shenhar**: It was pretty simple. Nate Price and I were on the same flight. We were one of the lucky ones!* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/huey_qh.jpg)
+![](https://i.ormos.uk/eb/5e/eb5e80624335fbd6bf1b36c2971a643f17db7eb6d1f153fae97625f513e2b172.jpg)
 
 ***Hall of Famer William “Huey” Jensen**: It was a bit of an adventure. I flew from Providence, to Atlanta, to Houston, and then drove to Dallas. The first few miles \[driving\] were fine but the last twenty miles took about an hour.* 
 
@@ -163,27 +163,27 @@ The last decks to mention are some of the other would-be top players in the form
 
     *by Mike Rosenberg*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/melissa_qh.jpg)
+![](https://i.ormos.uk/e4/37/e43770233dbd9e25b25dcc4e3c3c5b743dff712e6a78fb1ebf45626c8a3e8e9e.jpg)
 
 ***Pro Tour *Gatecrash* Quarterfinalist Melissa DeTora**: I think it's [Last Breath](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Breath). Everything you want to kill is two power or less.* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/owen_qh.jpg)
+![](https://i.ormos.uk/f8/4a/f84ad6efa391ea73fd91b19940bd2c59be37f8130f38021b3a26d7c6039e7a56.jpg)
 
 ***No. 12 Ranked Player Owen Turtenwald**: Probably [Supreme Verdict](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict). That counts as removal!* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/stern_qh.jpg)
+![](https://i.ormos.uk/4c/8f/4c8f21e159aece911a15a3d1cb72fbe2847a2a49a656b454544694c7bc27857f.jpg)
 
 ***Grand Prix Atlantic City 2013 Champion Jon Stern**: [Hero's Downfall](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall). You have to be able to kill planeswalkers and [Nightveil Specter](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter). It does a lot of work in a lot of matchups.* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/fennell_qh.jpg)
+![](https://i.ormos.uk/d2/88/d288ce83a3ba643e5f9e81f7631312b6f75025f5e6c74e6ccc260bf82e0cd86e.jpg)
 
 ***Grand Prix Indianapolis 2012 Finalist Chris Fennell**: Ironically, [Last Breath](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Breath). There's no other card that kills everything you want to kill early. The only card being played that [Last Breath](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Breath) doesn't kill early is [Fleecemane Lion](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion), and that creature's able to be targeted by every other card.* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/shahar_qh.jpg)
+![](https://i.ormos.uk/e8/f3/e8f36a1e823c0ca5c1cf84f7ebadd5db104fd16e27404a90a351fe85e5f9b92c.jpg)
 
 ***No. 4 Ranked Player Shahar Shenhar**: [Supreme Verdict](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict)*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/huey_qh.jpg)
+![](https://i.ormos.uk/eb/5e/eb5e80624335fbd6bf1b36c2971a643f17db7eb6d1f153fae97625f513e2b172.jpg)
 
 ***Hall of Famer William “Huey” Jensen**: Probably [Devour Flesh](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devour+Flesh). It's able to kill [Nightveil Specter](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter).* 
 
@@ -202,7 +202,7 @@ Grand Prix Dallas/Fort Worth marks the final Grand Prix that is taking place in 
 
 I got a chance to talk to a few players on the tournament floor early in the event. For many, where 2013 represented a big year in their *Magic* careers, the answer was easy. For others, the answer proved a little more challenging. Regardless, it a was a momentous year for the players that managed to arrive in time for the event.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/shahar_qh.jpg)
+![](https://i.ormos.uk/e8/f3/e8f36a1e823c0ca5c1cf84f7ebadd5db104fd16e27404a90a351fe85e5f9b92c.jpg)
 
   
 *No. 4 Ranked Player Shahar Shenhar* 
@@ -215,7 +215,7 @@ Indeed, the 2013 *Magic* World Championship was a big moment for Shenhar. While 
 
 Perhaps the cherry on top of the whole week for Shenhar was being able to win the title of *Magic* World Champion with his family in the audience.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/melissa_qh.jpg)
+![](https://i.ormos.uk/e4/37/e43770233dbd9e25b25dcc4e3c3c5b743dff712e6a78fb1ebf45626c8a3e8e9e.jpg)
 
   
 *Pro Tour *Gatecrash* Quarterfinalist Melissa DeTora* 
@@ -232,7 +232,7 @@ DeTora's team that she prepared with, Team Revolution (consisting of Hall of Fam
 
 DeTora's biggest moment in 2013, her Top 8 in Pro Tour *Gatecrash*, was not only a huge point in her *Magic* career. It was one of *Magic*'s biggest moments overall in 2013.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/owen_qh.jpg)
+![](https://i.ormos.uk/f8/4a/f84ad6efa391ea73fd91b19940bd2c59be37f8130f38021b3a26d7c6039e7a56.jpg)
 
   
 *No. 12 Ranked Player Owen Turtenwald* 
@@ -276,7 +276,7 @@ Cox led with a first-turn [Soldier of the Pantheon](https://web.archive.org/web/
 
 Attacks dropped Chapin to 12, and Cox passed with two open, complicating matters for Chapin, as his opponent had an instant creature in the form of [Orzhov Charm](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Charm) bringing back [Soldier of the Pantheon](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+of+the+Pantheon). He cast another [Divination](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divination) and passed, while Cox brought back his Soldier with the Charm. Attacks dropped Chapin to 6, and Chapin drew, played a land, and passed with four open.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/r8_chapin.jpg)
+![](https://i.ormos.uk/3f/99/3f992fe68562ba100def01b68dd5bb037ef341c4112d510ea105887177b7ff8a.jpg)
 
   
 *Patrick Chapin* 
@@ -287,7 +287,7 @@ However, when Cox had [Spear of Heliod](https://web.archive.org/web/201312080000
 
 Cox again led with [Soldier of the Pantheon](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+of+the+Pantheon) in the second game. However, Cox had no second land until the third turn. He used it to cast [Daring Skyjek](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daring+Skyjek), and then used it to scoop of his other creatures to deposit into the graveyard when [Supreme Verdict](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) swept the board clean on the fourth turn. [Imposing Sovereign](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imposing+Sovereign) ensured that Chapin's fifth-turn [Blood Baron of Vizkopa](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Baron+of+Vizkopa) would come in tapped, but it was cold comfort. Cox cast [Ajani, Caller of the Pride](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%2C+Caller+of+the+Pride) to pump up his [Imposing Sovereign](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imposing+Sovereign), and [Boros Elite](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Elite) followed, but Chapin's powerful start proved too difficult to claw over.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/r8_cox.jpg)
+![](https://i.ormos.uk/83/89/83895c57d990581e53ab2a84d7915611c5fa0d3ad41ec56ccec90821aa4a513f.jpg)
 
   
 *Patrick Cox* 
@@ -314,27 +314,27 @@ Xanthrid Necromancer and [Boros Elite](https://web.archive.org/web/2013120800000
 
     *by Mike Rosenberg*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/melissa_qh.jpg)
+![](https://i.ormos.uk/e4/37/e43770233dbd9e25b25dcc4e3c3c5b743dff712e6a78fb1ebf45626c8a3e8e9e.jpg)
 
 ***Pro Tour *Gatecrash* Quarterfinalist Melissa DeTora** : I would probably say Mono-Blue.* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/owen_qh.jpg)
+![](https://i.ormos.uk/f8/4a/f84ad6efa391ea73fd91b19940bd2c59be37f8130f38021b3a26d7c6039e7a56.jpg)
 
 ***No. 12 Ranked Player Owen Turtenwald**: Mono-Black for sure.* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/stern_qh.jpg)
+![](https://i.ormos.uk/4c/8f/4c8f21e159aece911a15a3d1cb72fbe2847a2a49a656b454544694c7bc27857f.jpg)
 
 ***Grand Prix Atlantic City 2013 Champion Jon Stern**: I think the best deck in Standard is Mono-Black. But it's close with Mono-Blue.* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/fennell_qh.jpg)
+![](https://i.ormos.uk/d2/88/d288ce83a3ba643e5f9e81f7631312b6f75025f5e6c74e6ccc260bf82e0cd86e.jpg)
 
 ***Grand Prix Indianapolis 2012 Finalist Chris Fennell**: I consider Mono-Black Devotion to be the best right now. I think it's the most consistent.* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/shahar_qh.jpg)
+![](https://i.ormos.uk/e8/f3/e8f36a1e823c0ca5c1cf84f7ebadd5db104fd16e27404a90a351fe85e5f9b92c.jpg)
 
 ***No. 4 Ranked Player Shahar Shenhar**: That's a close one. I think it's between Mono-Blue and Mono-Black and I can't honestly tell you which one. It matters so much what you're playing against in the actual tournament.* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/huey_qh.jpg)
+![](https://i.ormos.uk/eb/5e/eb5e80624335fbd6bf1b36c2971a643f17db7eb6d1f153fae97625f513e2b172.jpg)
 
 ***Hall of Famer William “Huey” Jensen**: Mono-Black Devotion.* 
 
@@ -355,7 +355,7 @@ The ninth and final round of Day One here at Grand Prix Dallas/Fort Worth featur
 
 No. 24 Ranked Player Christian Calcano managed to make it to the venue before the sixth round began, with his travel delays almost causing him to miss the event. However, with a 3-2 record thanks to his byes, he managed to reach the site of the Grand Prix just in time, and he found himself in a video feature in the ninth round against Mono-Blue Devotion player Terry Stoute.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/r9_calcano.jpg)
+![](https://i.ormos.uk/1f/ba/1fbaea9b8ad37d57c258378881093779d44dc138001fbd943de4c9a7d53a0e39.jpg)
 
   
 *No. 24 Ranked Player Christian Calcano* 
@@ -386,7 +386,7 @@ And in similar fashion to the previously discussed match, Mono-Green Devotion en
 
 No. 1 Ranked Player Ben Stark went with ChannelFireball's deck of choice for the weekend, Orzhov. The name is used loosely used since the deck bares much more resemblance to the White Weenie archetype. His opponent, Evan Longpre, was playing Selesnya Aggro.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpdfw13/r9_stark.jpg)
+![](https://i.ormos.uk/ea/65/ea6580968dbd37d71f9a49aad1b2590034bdc4c1ba225150c8046f142c70a38e.jpg)
 
   
 *No. 1 Ranked Player Ben Stark* 

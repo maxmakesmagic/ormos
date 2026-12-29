@@ -54,7 +54,7 @@ render_recovery: []
 ---
 The *Modern Masters* Grands Prix might be held in only three cities, but it is far from being an event for just the United States of America, the Netherlands, and Japan. As a matter of fact, almost 30 Nationalities are represented here in Chiba this weekend, a testament of the globality of the game.
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba15-Seatings.jpg)
+![](https://i.ormos.uk/3a/c7/3ac7c0e842c27334416877523b798d852b30190a4a40e912a664304bc76db5c6.jpg)
 
 Almost 95% of the participants in Chiba are Japanese, but here is very brief rundown of the Top 5 groups of foreign attendees and how they're doing so far!
 
@@ -62,7 +62,7 @@ Almost 95% of the participants in Chiba are Japanese, but here is very brief run
 
 Almost forty players have flown in from Chinese Taipei. Naturally, World *Magic* Cup Champion Tzu Ching Kuo is here but the one who is performing the best would be Huang Hao-Shan who just won his Round 7 match to go undefeated.
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba-HuangHaoShan.jpg)  
+![](https://i.ormos.uk/30/b3/30b3b4357220fb2e73b27b03aee4a156b152f5b80a59544dd533f60a2e518600.jpg)\
 *Huang Hao-Shan*
 
 "I managed to survive my opponent's deck containing [Elesh Norn, Grand Cenobite](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elesh+Norn%2C+Grand+Cenobite). I got crushed by it in the first game but in the next two, he didn't draw it at all! Lucky me!"
@@ -79,7 +79,7 @@ Similarly, there are also around thirty players from Hong Kong.
 
 Leading the pack are No. 3 Lee Shi Tian, who made Top 8 at Pro Tour *Fate Reforged* and his close friend Yam Wing Chun, who made Top 16 at the very same Pro Tour. Lee needs just one more win out of the final two matches if he wished to hit the Draft tables tomorrow, while Yam would need to win out.
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba-HongKong.jpg)
+![](https://i.ormos.uk/f5/bf/f5bf8dff23ec5985aef041195c0023785b3fc01b79864020eac3fa3ac747f058.jpg)
 
 Regardless, they seem to be having a lot of fun as they try to figure out what was the best way to construct a good deck from Yam's terrible sealed pools. Nam Sung Wook watches on with equal amusement.
 
@@ -89,21 +89,21 @@ More than twenty players have flown nearly seven hours to arrive in Chiba from S
 
 Heng Chye Hwee, who will be attending Pro Tour *Magic Origins* in Vancouver, is currently outperforming the rest of his comrades and is still undefeated at the moment!
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba-HengChyeHwee.jpg)  
+![](https://i.ormos.uk/2d/9b/2d9b00c8e1edb733e49a9d28ab005a691dbfb4b2027d493e318a64f526c9b5c0.jpg)\
 *Heng Chye Hwee*
 
 # Malaysia
 
 There were also more than twenty competitors from Malaysia. Two-time National Champion Joe Soh is the most notable player but he is not doing as well as he wishes. Currently at 5-2, he would need to rattle off two wins in a row before he could advance.
 
-![](http://media.wizards.com/2015/events/gpchi15/gpChiba15-JoeSoh.jpg)  
+![](https://i.ormos.uk/31/2a/312ad68673c5c593527923a2734a384d382064eb10be7d7c805ba461d209f0d4.jpg)\
 *Joe Soh*
 
 # Local Defense
 
 But of course, the Japanese are all about defending their turf. No 5. Yuuya Watanabe, along with Hall-of-Famers Makihito Mihara and Kenji Tsumura are all at 7-0 at the moment, and three of them are all playing in separate brackets!
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba15_Yuya_Watanabe.jpg)  
+![](https://i.ormos.uk/72/40/724032a57416b96e3e2ad76d3f697afa426d2614d15315c2a65df657f2f01882.jpg)\
 *No. 5 Yuuya Watanabe has already booked his seat for tomorrow's draft tables!*
 
 Quick report complete! Over and out!

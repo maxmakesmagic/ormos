@@ -56,7 +56,7 @@ Not all teams have auspicious beginnings.  But often they provide insight to th
 
 In fact, two of them have at least finals finishes in Team Limited Grand Prix (Ari was in the finals of Grand Prix Providence, and Fennell won in Grand Prix Washington, DC in 2004).  “And the other is Wescoe,” Ari quipped. Everyone there exchanged a joking smile at that one.  It’s likely easy for them to smile as they’re about to play for Top 4 contention.  But for this monster team, how did it all begin?
 
-![](http://media.wizards.com/2015/events/gpsj15/powerteam_onemore.jpg)
+![](https://i.ormos.uk/d1/41/d1412158cfc9bbe14e279c21fe47d802044260ebcda21a8264ce4bd403fa09c5.jpg)
 
 Lax said, “Well, Craig and I had started talking about teaming because, well, because, . . .” He searched his brain for the original reason; it couldn’t be as simple as he thought.
 
@@ -80,7 +80,7 @@ As other players have mentioned, this type of group dynamic requires a high leve
 
 Wescoe expounded on that idea.  “The plan going in was: If there’s no agreement, default to Chris.”  The plan is working so far.  This team dynamic certainly seems like the type that can vault themselves into the Top 4, even though this is their first event together.
 
-![](http://media.wizards.com/2015/events/gpsj15/powerteam_fennell-wescoe-lax.jpg)
+![](https://i.ormos.uk/f8/3a/f83a27ec66367051040b8ec58a2bae297c45c3a211debd1df1d5513885b5b546.jpg)
 
 Even the little things during matches have lined up well.  Chris said, “I don’t like be to interrupt during the games . . . but I will often miss life total changes, and Craig will be like, ‘Uh, Chris, two damage.’  I’ll be like, ‘Oh yeah.’  He’s done that like thirty times so far.”
 

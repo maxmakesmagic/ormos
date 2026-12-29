@@ -98,7 +98,7 @@ If you've got constructive feedback, I'm all ears. If you've got a problem that 
 
 Back to what's really important: the game! What's in it for you? Well, prestige avatars, for one. For the *Core Set 2019* season, here's what you can earn:
 
-![Palladia-Mors Avatar](https://media.wizards.com/2018/images/daily/smRuLqHGqg.png)
+![Palladia-Mors Avatar](https://i.ormos.uk/40/7f/407f63a48a33ab00a74c8bd2e778fe5031ae823f663d5a83a586f74be949a1dd.png)
 
 **Palladia-Mors, the Ruiner**  
  Uncommon Prestige Avatar
@@ -108,7 +108,7 @@ Back to what's really important: the game! What's in it for you? Well, prestige 
 *   5 trophies in the Intermediate *Core Set 2019* Draft League
 *   2 trophies in any single Friendly Constructed League
 
-![Vivien Avatar](https://media.wizards.com/2018/images/daily/ZwISUbwAbu.png)
+![Vivien Avatar](https://i.ormos.uk/9d/98/9d98a57d8865d4d2ab0a5df36925b635e5a0485fa46f0951f2237b3bd16aea3d.png)
 
 **Vivien Reid**  
  Rare Prestige Avatar
@@ -117,7 +117,7 @@ Back to what's really important: the game! What's in it for you? Well, prestige 
 *   4 trophies in the Competitive *Core Set 2019* Sealed League
 *   4 trophies in any single Competitive Constructed League
 
-![Nicol Bolas Avatar](https://media.wizards.com/2018/images/daily/N3brqSQL0M.png)
+![Nicol Bolas Avatar](https://i.ormos.uk/7e/e7/7ee7bf8b2094ed9a317523d644c3eac37d05a5d1f5628cac43b59e8f973dbd16.png)
 
 **Nicol Bolas, the Ravager**  
  Mythic Rare Prestige Avatar
@@ -129,7 +129,7 @@ Back to what's really important: the game! What's in it for you? Well, prestige 
 
 You'll be able to get the Schemes of Nicol Bolas avatar in the Deck Builder's Essentials, and it'll also be included with new accounts:
 
-![Schemes of Nicol Bolas](https://media.wizards.com/2018/images/daily/KOPV2mHe7I.jpg)
+![Schemes of Nicol Bolas](https://i.ormos.uk/8c/ee/8cee1fad772da637911e90bcdeb2cfc209a00f09537d84ca2cb356dced7c24c1.jpg)
 
 # Core Events
 
@@ -276,7 +276,7 @@ July is all about the core set. But in August? In August, we have some other eve
 
 As is custom, there are a good number of changes in this Treasure Chest update. For starters, [Squee, the Immortal](https://web.archive.org/web/20180628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squee%2C+the+Immortal) is gone. In its place is . . . well, let's just say it was *charged* with being funny.
 
-![Ox Transmogrified Avatar](https://media.wizards.com/2018/images/daily/ayWXDzvkIQ.png)
+![Ox Transmogrified Avatar](https://i.ormos.uk/ff/35/ff3514d4696382d35852f5a38762f648004ffbab22afc327b6f42ecaf5c27536.png)
 
 Witness Ox, the Transmogrified, appearing in Treasure Chests for the duration of the *Core Set 2019* season. Don't recognize him? Maybe you're more familiar with the source, then?
 

@@ -50,7 +50,7 @@ As the festivities start very soon (the first day of the World Championship is o
 
 Freeman is the captain of the Mexican national team, and despite the tournament being a few short days away, Freeman took a stop over in San Antonio, Texas to compete here this weekend.
 
-![](http://media.wizards.com/2014/events/gpsna14/Marcelino%20Freeman.jpg)
+![](https://i.ormos.uk/8b/a2/8ba215d6137dd75044d371bae4e36efab6e51f6262ec1183454d844a4e6696e0.jpg)
 
  
 
@@ -68,7 +68,7 @@ But he's hopeful of his chances of re-qualifying. "I have this, and the World *M
 
 Both Mascareñas and Luna haven't competed outside of the country much, so this is their first time on the World stage. They are excited about the competition, but Freeman, knowing what that excitement is like, is there to make sure his team has the best possible chances to win next week. "We've been talking about new crazy decks or big surprises, but it's not always about trying to break the format. You can't eat the world in one bite."
 
-![](http://media.wizards.com/2014/events/gpsna14/Freeman%202.jpg)
+![](https://i.ormos.uk/02/59/025958bb36e9342080d9bfd01d7d4e9684d28860b0e54b28834b47f7d57d6e06.jpg)
 
  
 

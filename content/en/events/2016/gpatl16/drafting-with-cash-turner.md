@@ -68,7 +68,7 @@ By taking a card like [Prophetic Prism](https://web.archive.org/web/201610090000
 
 “I should have gone with being myself,” he said.
 
-![](http://media.wizards.com/2016/events/gpatl16/Cash-Turner.jpg)
+![](https://i.ormos.uk/31/ba/31baa8ee1aabbf34b206276d7a150914c85b0c1bce31c2be12db17bce7d77b08.jpg)
 
 Pick 2 Turner selected an [Armorcraft Judge](https://web.archive.org/web/20161009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armorcraft+Judge), a solid green uncommon with the potential to be excellent in any fabricate or other counters-based deck. Pick 3 he had the opportunity to be himself and he seized it, taking an [Aether Hub](https://web.archive.org/web/20161009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Hub) out of a weak pack.
 

@@ -93,7 +93,7 @@ render_recovery:
 ---
 Welcome to the *Dungeons & Dragons: Adventures in the Forgotten Realms* Class Challenge! From July 14 through July 21, this new type of *Magic Online* event offers you a choice from twelve different preconstructed decks built around each Class enchantment and compete against other players in a League!
 
-![](https://media.wizards.com/2021/images/daily/tgxLN6WTIw.jpg)
+![](https://i.ormos.uk/a5/a2/a5a245278b900f770ba15c66c52e7f52cb8fb75fa3deb9deb1e34c36693f6f29.jpg)
 
 Read on for event details, philosophy, and decklists.
 

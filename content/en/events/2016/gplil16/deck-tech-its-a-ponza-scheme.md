@@ -65,7 +65,7 @@ However, Heinrich was quick to point out that he hadn't come up with the deck hi
 
 "I did some research and found a series of articles by the deck's original creator Matt Mendoza. Those were super interesting; if you like the archetype you should really check them out," he recommended.
 
-![](http://media.wizards.com/2016/events/gplil16/gplille_ponza_1.jpg)
+![](https://i.ormos.uk/05/9b/059b5c437d392e091d4e1619d7488692f2332705a149e7913af109db763894ad.jpg)
 
 "I myself immediately fell in love with the deck. Land Destruction had been one of the first decks I've ever played, back in 2000. I've also always been a big fan of [Blood Moon](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon). I think that card's extremely strong in the current metagame," Heinrich suggested. "I've seen some French pros in the feature match area with [Blood Moon](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) as well."
 

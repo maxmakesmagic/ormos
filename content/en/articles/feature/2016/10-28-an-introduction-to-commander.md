@@ -75,13 +75,13 @@ render_recovery: []
 
 "Whenever a creature enters the battlefield for me, I put a +1/+1 counter on all my creatures."
 
-![](http://media.wizards.com/2016/images/daily/WtP20161028_die.png)
+![](https://i.ormos.uk/4d/3d/4d3defea57395c537a1374fa5eed35794a18b90e69a2d4326dbb181dc531745d.png)
 
 "Just that creature?"
 
 "No, all of them."
 
-![](http://media.wizards.com/2016/images/daily/WtP20161028_dice.jpg)
+![](https://i.ormos.uk/0d/cb/0dcb87ab408bb7fb24caa91c0a6fde4c29c0bd2f7945b0755a3d1396473d2181.jpg)
 
 "Each time?"
 

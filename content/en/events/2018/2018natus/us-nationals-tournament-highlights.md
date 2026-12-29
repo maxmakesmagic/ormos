@@ -79,17 +79,17 @@ On Saturday the tournament began with five rounds of Standard, followed by a *Do
 
 After thirteen rounds of Swiss, including two drafts and seven rounds of Standard, eight players moved on to the Top 8 of US Nationals. They were Matthew Nickolai, Chris Andersen, Kevin Jones, Joe Bernal, Dylan Brown, Owen Turtenwald, Justin Andrus, and Brent Clawson.
 
-![](http://media.wizards.com/2018/events/2018natus/natgroup.jpg)
+![](https://i.ormos.uk/36/1f/361f739c7e42fa4aac54ed8b3e1b6f410c4bebc0e7313d429e364629388c7cd6.jpg)
 
 In the quarterfinals, Kevin Jones, on Jeskai Control, narrowly defeated Owen Turtewald, on Black-Red Aggro, in three games, [Glimmer of Genius](https://web.archive.org/web/20180702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimmer+of+Genius) digging Jones out of hole and turning around game three. Matthew Nickolai, on Blue-Black Midrange, also took down his aggro opponent, in this case Brent Clawson on Mono-Red. In a Blue-Black Midrange mirror, Dylan Brown defeated Joe Bernal.
 
-![](http://media.wizards.com/2018/events/2018natus/andersen.jpg)
+![](https://i.ormos.uk/74/36/74363e8452f1e6b8540a1506c3f16f2e81986343d0d1ff98e66817bd86b9516f.jpg)
 
 Also in the quarterfinals, Justin Andrus, on Esper Control, defeated Chris Andersen, on White-Blue [God-Pharaoh's Gift](https://web.archive.org/web/20180702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=God-Pharaoh%27s+Gift). Andersen, a perennial player who has recently stepped away from competitive Magic to go to school, picked up the deck on a recommendation from Jack Kiefer, who made the semifinals of GP Pittsburgh last weekend. With tips from Quinn Kiefer on how to draft Dominaria, Andersen made it all the way to the Top 8 despite his fairly last-minute prep.
 
 In the semifinals, Justin Andrus defeated Kevin Jones, his Esper Control deck prevailing over Jones's Jeskai. In the other semifinal match, the advantage in game three sung back and forth between the two players as they cast [Torrential Gearhulk](https://web.archive.org/web/20180702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk)s and eternalized Champions of Wits. Finally, a Scarab God for Dylan Brown locked up the game, bringing Brown back from one life.
 
-![](http://media.wizards.com/2018/events/2018natus/finals.jpg)
+![](https://i.ormos.uk/69/d7/69d778cafef275873bdd611f2435bb99e0ea9f025760d5fb71530e507bf9bb54.jpg)
 
 The finals came down to Justin Andrus, a 29-year-old financial analyst from Saint Louis, and Dylan Brown, a 25-year-old server from Port Huron, Michigan. Both locked up spots on the World Magic Cup team this December, but the US National Champion title was still on the line. Both had called upon [The Scarab God](https://web.archive.org/web/20180702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God) many times throughout the course of the weekend, and would again in the finals. Brown was piloting Blue-Black Midrange, while Andrus brought his own take on Esper Control that included deviations like three copies of [Yahenni's Expertise](https://web.archive.org/web/20180702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yahenni%27s+Expertise) and a full four copies of [Doomfall](https://web.archive.org/web/20180702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomfall).
 
@@ -99,7 +99,7 @@ It was another grueling game three, as players landed threat after threat, only 
 
 Congratulations to Dylan Brown, the US National Champion!
 
-![](http://media.wizards.com/2018/events/2018natus/trophy.jpg)
+![](https://i.ormos.uk/85/a5/85a59e272fdcbee04d3410b1cdd0ad5c43ef1d176f54b42bcd96e8ae29e7f1ab.jpg)
 
 # Top Standard Decks
 
@@ -107,7 +107,7 @@ Day 1 of US Nationals included five rounds of Standard. After those five rounds,
 
 <table><tbody><tr><td>Day 1 5-0 Standard Decks</td>&#10;			<td> </td>&#10;		</tr></tbody><tbody><tr><td>Black-Red Aggro</td>&#10;			<td>6</td>&#10;		</tr><tr><td>White-Blue God-Pharaoh's Gift</td>&#10;			<td>5</td>&#10;		</tr><tr><td>Mono-Red Aggro</td>&#10;			<td>4</td>&#10;		</tr><tr><td>Blue-Black Midrange</td>&#10;			<td>4</td>&#10;		</tr><tr><td>White-Blue Control</td>&#10;			<td>2</td>&#10;		</tr><tr><td>Esper Control</td>&#10;			<td>1</td>&#10;		</tr><tr><td>Jeskai Dynavolt</td>&#10;			<td>1</td>&#10;		</tr><tr><td>White-Black Approach</td>&#10;			<td>1</td>&#10;		</tr></tbody></table>
 
-![](http://media.wizards.com/2018/events/2018natus/black.jpg)
+![](https://i.ormos.uk/49/85/4985e3d16f7886c4ee79b9f9de8266962b529f4a3aef96e4ff0a750258287848.jpg)
 
 The Swiss portion of the tournament concluded with another two rounds of Standard. Of these starting 5-0 decks, 10 ended up undefeated in all seven Standard rounds. Their pilots were Sam Black, Chad Sarquiz, Dylan Brown, Wyatt Darby, Joshua Hull, Chris Andersen, Matthew Nickolai, Jeromy Myers, Billy Smith, and Brent Clawson. The deck archetypes included three Blue-Black Midrange, three White-Blue [God-Pharaoh's Gift](https://web.archive.org/web/20180702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=God-Pharaoh%27s+Gift), two Black-Red Aggro, and two Mono-Red Aggro.
 
@@ -117,7 +117,7 @@ While we're in the final weekends of this Standard season, with *Magic 2019* wee
 
 Below are two such decks, which also happened to start out Day 1 5-0. First, there's Riley Curran's Jeskai Dynavolt, a return to a style of control periodically popular since the release of *Kaladesh* and the deck's namesake card, [Dynavolt Tower](https://web.archive.org/web/20180702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dynavolt+Tower).
 
-![](http://media.wizards.com/2018/events/2018natus/curran.jpg)
+![](https://i.ormos.uk/9c/e1/9ce1cec30de30ee1214ee824d167c4a763fc7bff61ca3724e1ee1e1f62d59c98.jpg)
 
 [Dynavolt Tower](https://web.archive.org/web/20180702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dynavolt+Tower) takes the instants and sorceries that control decks want to cast anyway, and harnesses them for free [Lightning Bolt](https://web.archive.org/web/20180702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)s later. Currants deck also gets a boost from cards printed after the original [Dynavolt Tower](https://web.archive.org/web/20180702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dynavolt+Tower) decks were popular, like the powerful sweeper [Hour of Devastation](https://web.archive.org/web/20180702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hour+of+Devastation) and the planes walker of the moment, [Teferi, Hero of Dominaria](https://web.archive.org/web/20180702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Hero+of+Dominaria).
 
@@ -350,7 +350,7 @@ The dinos are the only permanents in the deck that [Indomitable Creativity](http
 
 It wasn't just the United States that was hosting its national championship this weekend – Canada was as well. More than 400 turned up to the event, and it's safe to say the Canadians were enjoying the event.
 
-![](http://media.wizards.com/2018/events/2018natus/2018-goof_preview.jpg)
+![](https://i.ormos.uk/aa/40/aa40b5895dff269d91fcdb508037a5105139ac30d146592d2d7f274c7d566366.jpg)
 
 In the end, it was a [Goblin Chainwhirler](https://web.archive.org/web/20180702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chainwhirler)-filled Top 8 – and all four players in the final four were playing the ubiquitous card. It was Micah Hewer and Adam Ragsdale who met in the finals and will represent Team Canada in the World Magic Cup alongside the team captain later this year, and it was Hewer who defeated Ragsdale in a tightly contested finals to be crowned the Canadian National Champion!
 

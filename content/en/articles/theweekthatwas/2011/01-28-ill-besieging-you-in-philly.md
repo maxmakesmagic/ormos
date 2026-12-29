@@ -249,7 +249,7 @@ And before you ask—Phyrexian.
 
 I am going to be expecting to see a lot of turn-one Ardent Recruits in people's sealed decks. What percentage of them will manage to get fully 'crafted? That is the big question about this card and I suspect that it will not be too often. With Auriok Sunchaser—its closest comparison from *Scars of Mirrodin*—you find yourself using your first turn on a Spellbomb or a piece of Equipment so you can get your 'craft on ASAP. You will get a fully grown Recruit on turn two once in a Memnite's birthday. Even on turn three it is going to be tough to do since it will require playing two artifacts in one turn on one of those turns. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw127_metalcraft.jpg) 
+![](https://i.ormos.uk/3f/a4/3fa409ce22a4aecca36fc36096f27d7679ca728bce4bd23c77f689684e6b8b9c.jpg)
 
   
 
@@ -283,7 +283,7 @@ Imagine for a moment that you have a Blightsteel Colossus in play and I have no 
 
 Mind's Eye is already a Commander staple card and I can't imagine that blue mages won't be scrambling this weekend to get their hands on a shiny copy of Consecrated Sphinx for their decks. In a four-player game—assuming it is not insta-killed—you can draw at least six cards by the time the turn comes back around to you once you play the Sphinx. I can even see this guy getting played in sixty-card decks with Jace Beleren. "We'll both draw" will become a much more commonly uttered phrase in the wake of this card. You will draw three cards to one with the plus ability of Jace and then another two cards on their turn. Who cares if they kill it at that point when you have just drawn five cards to two?
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw127_sphinx.jpg) 
+![](https://i.ormos.uk/ce/95/ce95a23ff7d70ccd6adaa950b5b062db4062bd67f69d7fd1479cd524a07e7642.jpg)
 
   
 
@@ -330,7 +330,7 @@ I am sure just mentioning this is going to cost me at least one match during spe
 
 I cannot figure out how good Into the Core is for Limited. I mean it is obviously quite good but is it insane, first pick-run-around-the-room-and-get-an-unsportsmanlike-conduct-warning good? Probably somewhere in between and it is for sure something you need to plan for on both sides of the spell. Metalcraft decks will have little choice but to get wrecked by this but other decks will have to think about this much the same way they do Turn to Slag. The difference with this card is that there is no way to protect your artifacts other than to only give them one target. Since the card needs to have two targets to be cast that is your only way to steer your opponent. And not even indestructible artifacts are safe! 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw127_vig.jpg) 
+![](https://i.ormos.uk/d5/79/d5797d8a89a1ec80ca4f8c6161dc9f0d587b6d697a45d1f493e0757ae2754a24.jpg)
 
   
 
@@ -364,7 +364,7 @@ If you happen to find yourself in Philly on Saturday be sure to come by and say 
 
 ### Five Cards from Atlanta
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw127_card01.jpg) 
+![](https://i.ormos.uk/b7/1e/b71eca03a6b5dc29c989a95c9f03b46f17326d94e014221eb4a8a7cb3890f445.jpg)
 
   
 
@@ -498,7 +498,7 @@ And the Knight of the Reliquary-fueled version that was played by Jonathan Smith
  
 
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw127_card02a.jpg) ![](http://media.wizards.com/images/magic/daily/twtw/twtw127_card02b.jpg)
+ ![](https://i.ormos.uk/bb/ee/bbeedc28675e4f13a76c4383d1c763ddcb0740be6a2fe2947e94d5db3fbed44c.jpg) ![](https://i.ormos.uk/4e/8e/4e8e0bf087c1e34394dccd4a6e1e795bd8a1a0f1f29642e2a5b7f83fabe029f6.jpg)
 
 Vampire Nighthawk was a card that was not on a lot of players' radars coming into the weekend—and certainly not as part of the Faeries deck. Luis Scott-Vargas and company have completely changed what the terrifying optimal draw is for the Faeries deck. Thoughtseize into Bitterblossom into Vampire Nighthawk may not have been giving anyone a fitful night's sleep on Friday but for the 150+ players coming back for more **Magic** on Sunday had a different experience in the land of nod on Saturday. And that is just out of the sideboard! Don't be surprised if you see the Vampire make its way into a hybridized Faeries main deck. 
 
@@ -569,7 +569,7 @@ Vampire Nighthawk was a card that was not on a lot of players' radars coming int
  
 
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw127_card03a.jpg) ![](http://media.wizards.com/images/magic/daily/twtw/twtw127_card03b.jpg)
+ ![](https://i.ormos.uk/52/50/5250b166bf3c27a7f4288fe1c7077a54f7c2b81931fefd761d480692b8d6be0d.jpg) ![](https://i.ormos.uk/9e/49/9e49b223d76deb3dd61966a0bd7dbbcd9a3caf04956460f4f30219d2f523e365.jpg)
 
 It may not have made it all the way through to the top tables but there were more than a few decks playing four copies of Ezuri, Renegade Leader this weekend, including Matt Boccio, who was featured in a deck tech earlier. It is rare that you see a player sporting the full set of a legendary creature but once he hits the table his threat to overrun the board on the following turn makes him a must-kill creature for the opposition
 
@@ -623,7 +623,7 @@ It may not have made it all the way through to the top tables but there were mor
  
 
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw127_card04a.jpg) ![](http://media.wizards.com/images/magic/daily/twtw/twtw127_card04b.jpg)
+ ![](https://i.ormos.uk/6b/a7/6ba748b54deb3cac6ac0f8a1111d8f35bd2ad2b30f25d7ee4451160ff4b07a1d.jpg) ![](https://i.ormos.uk/d8/cf/d8cf4aa548acc863e6446605f9ad593361c8cbdf135bf995a5649c221130e6e5.jpg)
 
 The all-star rookie from the ***Magic** 2010* season was a pleasant surprise from Guillaume Wafo-Tapa's Top 16 take on Five-Color Control. While Wurmcoil Engine has become all the rage among the life-gain set GWT went to an old favorite to not only put a lock down on the air and ground but to be able to do so at five mana. The angel also smiled on Jody Keith who got as far as third place with a White-Blue Control deck that was sporting the flying powerhouse as his main finisher.
 

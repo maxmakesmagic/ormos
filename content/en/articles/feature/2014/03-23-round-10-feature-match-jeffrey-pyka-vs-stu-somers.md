@@ -99,7 +99,7 @@ Then, [Desecration Demon](https://web.archive.org/web/20140323000000/https://gat
 
 That's how it went for about six turns. Pyka would play some kind of threat, Somers would have removal, and they'd do the dance again the following turn. Eventually, however, Somers got in a large enough hit to put Pyka in range of a Gray Merchant. With no maindeck counterspells and no way to interact at instant speed, Pyka could simply pick up his cards—many of which were already conveniently stacked in the graveyard.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpcin14/Rd%2010%20Pyka.JPG)  
+![](https://i.ormos.uk/a4/bf/a4bf363060043626fb5320e3b32bc478aadea177736cab35fd45425c0bb6808f.jpg)\
 *Despite his grumpy demeanor here—blame the photographer—Jeffrey Pyka was in good spirits with good reason.*
 
  
@@ -120,7 +120,7 @@ For the second game, things got a little weird. [Lifebane Zombie](https://web.ar
 
 He missed the first turn, but started hitting after that. [Detention Sphere](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere) kept him in the game, and Thassa pushed him into the lead.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpcin14/Rd%2010%20Somers.JPG)  
+![](https://i.ormos.uk/89/8e/898eb382379a0d2f2a1799fe6847ffb981c5ad47334fcad159b8a09b9a084292.jpg)\
 *Jeffrey Pika could only watch as his mana failed to cooperate in the final game.*
 
  

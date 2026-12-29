@@ -61,7 +61,7 @@ render_recovery:
 ---
 After three rounds, 47 players had managed to escape from the first Draft portion with pristine 3-0 records.
 
-![](http://media.wizards.com/2017/events/ptakh/PTAKH-20170512-0881.jpg)  
+![](https://i.ormos.uk/64/60/646059895d3c3306014d989b8e6048d737e1347aec83f7cc1d31547b81a73724.jpg)\
 *Among the 3-0 drafters were (from left) Christian Calcano, Travis Woo, Shota Yasooka, and Owen Turtenwald, all of whom were near the top of the Draft Master standings going into this Pro Tour.*
 
 Naturally, we were interested in all the 3-0 decks, their color combinations, and their card choices. I ran the numbers and turned it into an analysis extravaganza.

@@ -66,7 +66,7 @@ Finally, the players settled into their seats and took a preliminary look at one
 
 A minute later they set the lists aside and prepared to face what they'd seen on paper in person.
 
-![](http://media.wizards.com/2016/events/gppor16/Finals---Santana-behind.jpg)  
+![](https://i.ormos.uk/45/71/45713debaf19da56cf72d93851ce11a1637386e19409ec3ec2248f10a45d4cc7.jpg)\
 *Robert Santana* 
 
 ### The Games
@@ -91,7 +91,7 @@ A turn later Santana began the ominous count of card types in his graveyard. It'
 
 "Do I really want to slow down to kill a [Pilgrim's Eye](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pilgrim%27s+Eye)?" Woo asked again, mulling over his earlier plays.
 
-![](http://media.wizards.com/2016/events/gppor16/Finals---Woo2.jpg)  
+![](https://i.ormos.uk/80/9e/809e4cf1425e34557d2537f6f4efcc109fb167338049a10ac106785d18671d6f.jpg)\
 *Travis Woo* 
 
 "That's the question everyone's been asking themselves today," Santana replied.
@@ -138,7 +138,7 @@ His first draw saw a land. A draw with Ob Nixilis found him a [Read the Bones](h
 
 Woo scried two cards to the bottom. His next card was a land.
 
-![](http://media.wizards.com/2016/events/gppor16/Finals---Santana-Winning2.jpg)
+![](https://i.ormos.uk/f2/52/f252484456abe26df1b210fff6a59f0b355320e5b6884ce4c5eff4b0f21cc08f.jpg)
 
 "This needs to be a [Planar Outburst](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Outburst)," Woo said, his hand on his final draw.
 

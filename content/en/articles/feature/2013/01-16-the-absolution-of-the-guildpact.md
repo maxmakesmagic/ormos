@@ -91,7 +91,7 @@ render_recovery:
 ---
 Gorev Hadszak leaned back in his chair and rubbed the white stubble of his chin while he watched the crowd file in and the people take their places in front of the stage. Gorev was grizzled in every sense of the word—his face, his clothing, his demeanor. He had been a Wojek, and even though he was many years into his retirement, he would tell you he was *still* a Wojek. No one knew exactly how old Gorev was, as Boros magic could sustain a Wojek's life far beyond the average person. In spite of his age, gray hair, and weathered features, Gorev still looked like he could wrestle a drunken ogre out of a bar or knock out a Rakdos spiker. His wrists were as thick as most men's calves and his arms were covered in scars. He had a face that looked like you could hit it with a wooden plank and not leave a mark... well, at least not a new mark. Besides, Gorev's face had been hit by things *much* harder than a plank.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur230_1_xawxdmvoqj.jpg)
+![](https://i.ormos.uk/a4/d5/a4d51ec7bc46ccbf8ce943ccf323d69ff9d55330abc735e0e9e5ec81504a00cd.jpg)
 
 Art by [Tyler Jacobson](https://web.archive.org/web/20130116000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Tyler%20Jacobson%22%5D)
 
@@ -99,7 +99,7 @@ Next to Gorev sat his nephew, Pel Javya, a newly minted Wojek fresh from the aca
 
 It was the anniversary of the end of the *Guildpact*, the magical contract between the ten guilds of Ravnica that held for over 10,000 years. The play presented a condensed version of the events that led to the end of the *Guildpact*. Gorev remembered those days well. The play started with a scene showing the hero, Agrus Kos, striding across the stage to a roar of cheers and applause. Then the scenery shifted, using a bit of magic and some good set design, simulating rooftops and scenes of murders for Agrus to investigate. The audience was drawn in to how Agrus Kos began to solve the mystery that led to such tumultuous events.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur230_2_m4oab3bogo.jpg)
+![](https://i.ormos.uk/67/5e/675e2318703ceee3f7b72caf6045a593a48282ad1a3d858ed95810fcae2f7365.jpg)
 
 Art by [John Avon](https://web.archive.org/web/20130116000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22John%20Avon%22%5D)
 
@@ -109,7 +109,7 @@ After a while, Pel leaned over to his uncle. "How did the guilds operate back th
 
 Gorev leaned back. His physical eyes watched the play, but inwardly Gorev relived a memory of the Boros of old, the days of Razia and the angels of Sunhome. Legions of Wojeks, swiftblades, and skyknights assembled within the massive hall, gleaming steel reflecting the sun, presenting their undying loyalty to their angelic leader—their parun. Gorev was one of them, beholding his angelic commander, bathing in her fierce, sublime gaze.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur230_3_jbahcorc9d.jpg)
+![](https://i.ormos.uk/d7/d5/d7d547f217d447f94cf561ae676e7b3656bd1847c1b3974c748f889637a0c0f4.jpg)
 
 [Razia, Boros Archangel](https://web.archive.org/web/20130116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razia%2C+Boros+Archangel) | Art by [Donato Giancola](https://web.archive.org/web/20130116000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Donato%20Giancola%22%5D)
 
@@ -123,7 +123,7 @@ On the stage, Agrus Kos faced Szadek, the former guildmaster of the Dimir. The a
 
 Gorev leaned over to Pel again. "That's why the Boros are more important now than ever before. Now there is no *Guildpact* to uphold the law and stop creatures like him from gaining power. I don't care what the face of the Dimir is now, they are always going to be causing trouble. You have to follow the subtle leads, you have to think differently and make sure you study magic that is off the books and manuals. That's where the deeper layers of the Dimir are—off the books."
 
-![](http://media.wizards.com/images/magic/daily/ur/ur230_4_5i14rgrdmm.jpg)
+![](https://i.ormos.uk/bf/3f/bf3fd31c8d99b980febf8ded7479201367af5e980db927d0fc1231a6df7c2197.jpg)
 
 Art by [David Palumbo](https://web.archive.org/web/20130116000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22David%20Palumbo%22%5D)
 

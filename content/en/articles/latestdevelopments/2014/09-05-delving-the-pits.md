@@ -71,7 +71,7 @@ In the end, development highly recommended to design to kill Gold, and it did. I
 
 In any case, this left us in need of a mechanic for Sultai. Erik Lauer, who would be the lead developer for the set, realized that black-green-blue was perfect for a graveyard mechanic, since that is the natural overlap for those three colors, and the set didn't have one set up yet. The first thought he had was to look at delve, a mechanic that players had expressed interest in, and one we knew we could create exciting Constructed cards out of. Fortunately, creative had already imagined the Sultai would use legions of undead as servants, so the creative fit of delve being their resource mechanic made perfect sense.
 
-![](http://media.wizards.com/images/magic/daily/ld/2014/cardart_cg9861cdt7.jpg)
+![](https://i.ormos.uk/40/40/4040762151c2c4892fdb6dccde918294954f00b143d7232b8830d949918ee5dc.jpg)
 
  Art by [Ryan Alexander Lee](https://web.archive.org/web/20140905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Ryan+Alexander+Lee%22%5D)
 
@@ -93,7 +93,7 @@ In a long control-on-control game, it is very easy for graveyards to fill up, an
 
 Of course, what is a pit without something to throw in it? Much like the decadent leaders of the Sultai clan, it's important to have enough bodies to step on in order to make your power. Well, metaphorical bodies. We don't actually need to eat bodies out of the pits—anything will do. That means that Empty the Pits will work great with spells that let you draw and discard cards, or even just cards like [Commune with the Gods](https://web.archive.org/web/20140905000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commune+with+the+Gods) that will end up putting more cards in your graveyard. Commune itself puts two-and-a-half Zombies into the 'yard if you find a creature and three if you don't. If you don't want to go too out of your way to fill up your graveyard, you can always get incidental graveyard filling by just playing your standard game plan as a control deck, starting turn one with a card I expect to be pretty popular.
 
-![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_gxump3gx5a.png%20)
+![](https://i.ormos.uk/c5/0c/c50cb6eb5e1ee6b753d790e7da5edcb2ad1c066e35c817f63696ce794ef559ee.png)
 
 That's an easy one. Much like how [Grim Lavamancer](https://web.archive.org/web/20140905000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer) used [fetch lands](https://web.archive.org/web/20140905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&type=+%5B%22Land%22%5D&text=+%5Bsearch%5D+%5Byour%5D+%5Blibrary%5D&set=%7C%5B%22Onslaught%22%5D%7C%5B%22Mirage%22%5D%7C%5B%22Zendikar%22%5D) to power up his abilities, the fetch lands in Khans help power up delve by giving you fast and easy cards to delve away.
 

@@ -67,19 +67,19 @@ And now that we're back, it's time for previews to start in earnest, including t
 
 First up are the booster packs, featuring some familiar-looking Planeswalkers doing something that looks like the Pledge of Allegiance (for our non-American audience out there, imagine Gideon in grade school chanting at the American flag). They look a little like this:
 
-![](http://media.wizards.com/2015/ogw_239nCi30ks3/LUIxTNSa9k.png)
+![](https://i.ormos.uk/8d/c6/8dc62ea4a11fb780265b505a14534b89bdb2facdc5583f7c975f0e33386c5fed.png)
 
 Those boosters can all be picked up in booster boxes that look a little like this. It's Nissa's home plane, so it makes sense she gets top billing.
 
-![](http://media.wizards.com/2015/ogw_239nCi30ks3/mqmMhi2RSg.png)
+![](https://i.ormos.uk/c2/53/c2537ac140ad3fc64f433e212de5a5867348ba3cd667fccc9fb942c9dc908d5a.png)
 
 And, of course, we have the Fat Pack as well, with more Nissa in the foreground and our Planeswalker troupe in the background.
 
-![](http://media.wizards.com/2015/ogw_239nCi30ks3/CZZQtipSrr.png)
+![](https://i.ormos.uk/02/56/0256b2d821699d2ec57b9fd9257b1e6ab97a14b472c94656d2597431e2045774.png)
 
 Next up are the Intro Packs. Three of the cards can be seen in Matt Tabak's [mechanics article](/en/articles/feature/2015/12-28-oath-of-the-gatewatch-mechanics) today, and the rest you can see below!
 
-![](http://media.wizards.com/2015/ogw_239nCi30ks3/xWVj2OkguE.png)
+![](https://i.ormos.uk/f9/5c/f95cbc1e6e5ba08376ac21ce643640c0a891e6799514bca75114b4afd9f5875e.png)
 
 Here's a closer look at the other two.
 
@@ -89,4 +89,4 @@ Here's a closer look at the other two.
 
 You can get all of these together when *Oath of the Gatewatch* releases on January 22 at a store near you!
 
-![](http://media.wizards.com/2015/ogw_239nCi30ks3/py9ch0QpBN.png)
+![](https://i.ormos.uk/14/f1/14f1003104a77176ea6f55020c25c5a7a014739e1eaa7e505964dfb767cfbbfb.png)

@@ -62,7 +62,7 @@ While Shenhar has traveled the world throughout the year, he found time to meet 
 
 With world caliber experience already under his belt, including last year's World *Magic* Cup, it seemed like his teammates were leaning on him hard. "Oh yeah," he said. "I've been 'triple queuing' as you say. The reason I say that is because when someone asks you a question \[in a game\]. To answer it you have to be paying attention to their match so you don't have to reassess during the game. If I don't have an answer I'll tell them they need to make the decision: they're the pilot. But I've been trying to pay attention to all the games so I can answer them. It's exhausting, different from the World Championship, more running around. I wouldn't say it's harder, just different. It's a different kind of environment as well." 
 
-![](http://media.wizards.com/2014/events/2014WMC/r6_israel_southafrica.jpg)
+![](https://i.ormos.uk/e1/87/e187409dde0a769400a40f900e37050f478008752b0012ec9b2bd19749970a1d.jpg)
 
  *While Team Israel and captain Shahar Shenhar sought a potentially memorable Sunday, Team South Africa's goal was looking to earn the field world title for the African continent.* 
 
@@ -92,7 +92,7 @@ The first Bassan-Effendi battle ended next, as Bassan's aggressive deck finally 
 
 The Brener-Schlechter game, and match, was the slowest affair. Brener was using his Blue-Black Control deck to fight the power of Abzan Whip in Schlechter's hand. While [Pharika, God of Affliction](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pharika%2C+God+of+Affliction) was online many enchantment creature Snake tokens were made, inching away at the control player's life. 
 
-![](http://media.wizards.com/2014/events/2014WMC/r6_southafrica.jpg)
+![](https://i.ormos.uk/fa/cf/facfb6c6f71fe2b84ea40e951e41d5bb9277858c1d5180e82f26f02ca0ee4385.jpg)
 
  *Team South Africa shoots for an early match lead.* 
 
@@ -106,7 +106,7 @@ Bassan-Effendi's second game fired next, with Bassan clearing away the powerful 
 
 Shenhar and Chetty started their third game next after the South African took a game loss due to a sideboard issue. With Israel up a game, Shenhar could clinch the round for his team with a win. He worked hard stymieing Chetty, clearing away the likes of [Goblin Rabblemaster](https://web.archive.org/web/20141205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster) and friends and playing as many blockers as his mana allowed. 
 
-![](http://media.wizards.com/2014/events/2014WMC/r6_israel.jpg)
+![](https://i.ormos.uk/46/3d/463dccb85efa75d77893efba8eb71dc669dd56ae3a900f58016c00d60ff16223.jpg)
 
  *Backed by last year's World Champion, Israel sought to surpass last year's result.* 
 

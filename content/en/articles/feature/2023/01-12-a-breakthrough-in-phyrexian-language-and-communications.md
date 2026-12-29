@@ -86,7 +86,7 @@ Naban
 
 For more information about Valko Indorian's journal, visit [Beadle & Grimm's "Behold New Phyrexia."](https://beadleandgrimms.com/behold-new-phyrexia?utm_source=mtg&utm_medium=web&utm_campaign=dailymtg-phyrexian)
 
-![Art by Illustranesia](https://media.wizards.com/2023/images/daily/aYEJyRGKk0.jpg)
+![Art by Illustranesia](https://i.ormos.uk/ca/98/ca98ec5fa9672774be940fc469b6dec01db76b25feeaafaa6ff4e30b9b8e4ccd.jpg)
 
 Art by: Illustranesia
 
@@ -94,7 +94,7 @@ Art by: Illustranesia
 
 ## Phyrexian Alphabet
 
-![Vertical Phyrexian alphabet](https://media.wizards.com/2023/images/daily/ESqgaRDlqd0S.png) 
+![Vertical Phyrexian alphabet](https://i.ormos.uk/15/ac/15acd7dbf14974e4d221cb2681495cccf5f3b478aa66e48201aaa0ed27dd1f35.png)
 
 ## Pronunciation Guide
 
@@ -102,7 +102,7 @@ Whether for interrogation or intercepting their communications, understanding sp
 
 ### Consonants
 
-![Consanant pronunciation table for Phyrexian language](https://media.wizards.com/2023/images/daily/table_consonant_jxdphkh7mqhg.png) 
+![Consanant pronunciation table for Phyrexian language](https://i.ormos.uk/29/84/29844382fe3d264edb816d98619719a46aeb30d519cd0c88f8b0403fc56c1b79.png)
 
 Metallic consonants:
 
@@ -124,13 +124,13 @@ Other consonant examples:
 
 ### Vowels
 
-![Vowel pronunciation table for Phyrexian language](https://media.wizards.com/2023/images/daily/table_vowel_mcz6428cdn3n.png) 
+![Vowel pronunciation table for Phyrexian language](https://i.ormos.uk/41/e0/41e07559c5ea7f337cb5c6d183660db68b4354dc3592084fe4e1d5d45f72f18b.png)
 
 Phyrexian vowel sounds can be long or short in length with long vowels written double.
 
 *   Examples: ii, yy, aa, etc.
 
-![Art by Chris Cold](https://media.wizards.com/2023/images/daily/oqtwePVjhp.jpg)
+![Art by Chris Cold](https://i.ormos.uk/a1/f6/a1f6477b49197b78f68489fffdb4d18865ee4f6a18279654390b791b66e235f1.jpg)
 
 Art by: [Chris Cold](https://web.archive.org/web/20230112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Chris%20Cold%22])
 
@@ -144,25 +144,25 @@ Here are two examples:
 
 A mixed organic and non-organic sentient being, or a fully nonorganic sentient being
 
-![](https://media.wizards.com/2023/images/daily/nwJufJE9bIxC.png)
+![](https://i.ormos.uk/de/7f/de7f605260457962a53b884171b91dfc0e063e6d27f20c636b485663df351d59.png)
 
 **təmn**
 
 A fully organic sentient being
 
-![](https://media.wizards.com/2023/images/daily/qfVa4SraiwWA.png)
+![](https://i.ormos.uk/8b/17/8b1770dbe8d65980d8940be2767d3dcad6cf0772fd0d6dea3cfb2463e615ae98.png)
 
 ## Language Samples: Names and Titles
 
 ### Yawgmoth
 
 *   **jɒ’gmo’θ**
-     ![](https://media.wizards.com/2023/images/daily/daOkrKRiv5Se.png)
+     ![](https://i.ormos.uk/87/27/872723e5a0f69c2c508c5634364d1de1607e262c77b7f0a26725a389f5390e5a.png)
 
 ### Father of Machines
 
 *   **jɒɒ’g mo’yθ**
-     ![](https://media.wizards.com/2023/images/daily/UgD0y2YOmXdk.png)
+     ![](https://i.ormos.uk/e0/77/e077173873e36a12270eedbf3a514f2dde8824c39820b7244212d90d0049a29a.png)
 
 Note the differences between Father of Machines and Yawgmoth. Notice the double ɒɒ: this indicates this word "machine" is plural. The y in the word for "father" indicates it's possessive of the word "machines."
 
@@ -171,7 +171,7 @@ When making the phrase "Father of Machines" his name, Yawgmoth made the two word
 ### Mother of Machines (the title for Elesh Norn)
 
 *   **Jɒ’gžɒðʁ**
-     ![](https://media.wizards.com/2023/images/daily/TSnb92n3gJTI.png)
+     ![](https://i.ormos.uk/f4/b1/f4b15cf5f7aca4cce2728a2807d1f2ae62c23cd5648ac161dd2d0a006148cc70.png)
 
 Here we see that Elesh Norn *hasn't* translated the title "Mother of Machines" literally—that would be **jɒɒ’g žɒðyʁ** —instead she has styled it after Yawgmoth's own name as one word, meaning more literally "The Machine Mother."
 
@@ -182,18 +182,18 @@ You might notice some additional characters here! The "^" and "." indicate the s
 "Fall to your knees and welcome our embrace."
 
 *   **^ǩaπa hπŋotux ķoɮǩum ǩaπaxə ɢţrɒsad šdeχud.**
-     ![](https://media.wizards.com/2023/images/daily/9DMuU2KLR5jn.png)
+     ![](https://i.ormos.uk/b6/6b/b66bd1314a9595c40b79f4bf12c6018bd3bf8d23abe91b4d3bb4d32c1b6169dc.png)
 
 "Greatness, at any cost."
 
 *   **^k̆aπa dlikχanuj šχa’yθ.**
-     ![](https://media.wizards.com/2023/images/daily/xYsGWlcsglC8.png)
+     ![](https://i.ormos.uk/88/7a/887a8e7cc0b8318cc3e1aac322e219a82f5cf116ed6babaf1772f8bc6099bea0.png)
 
 "All will be one."
 
 *   **^ǩaπa š’iimashaǩ.**
-     ![](https://media.wizards.com/2023/images/daily/ItiFTNYzpMtD.png)
+     ![](https://i.ormos.uk/3a/74/3a7427f08a85aa6eb5a03b4e8cd56b80e408516d11097214465c745689aa2a68.png)
 
-![Art by Marta Nael](https://media.wizards.com/2023/images/daily/ghJ7yQTpPkhc.jpg)
+![Art by Marta Nael](https://i.ormos.uk/17/9a/179af56f8802b2707dfd498b7570b2e0ac25513b3f567f0b831954b41685126b.jpg)
 
 Art by: [Marta Nael](https://web.archive.org/web/20230112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Marta%20Nael%22])

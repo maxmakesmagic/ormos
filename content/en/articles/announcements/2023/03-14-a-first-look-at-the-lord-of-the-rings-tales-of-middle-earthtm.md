@@ -72,7 +72,7 @@ archive_source:
   sha256: f52a7a5bfca253782f8d861c4b84aa68a09d8437161e3950413c2dea698cd332
 render_recovery: []
 ---
-![The Lord of the Rings: Tales of Middle-earth Key Art](https://media.wizards.com/2023/images/daily/zUmzIA6JI3A3.jpg)
+![The Lord of the Rings: Tales of Middle-earth Key Art](https://i.ormos.uk/6a/e9/6ae93694008509516d8903cada844d070913d552268aeb72551d91ffacd90fd0.jpg)
 
 [*The Lord of the Rings: Tales of Middle-earth™*](https://web.archive.org/web/20230314000000/https://magic.wizards.com/en/products/the-lord-of-the-rings-tales-of-middle-earth) brings to life the iconic world of J.R.R. Tolkien and lets you follow the paths of beloved characters in the way only *Magic: The Gathering Universes Beyond* can. Play your favorite moments of the Third Age or turn Middle-earth on its head and surrender to the temptation of the One Ring. It's all in your hands, so prepare to step onto the road—there's no knowing where you'll be swept off to or who you'll meet!
 
@@ -136,7 +136,7 @@ And so, as part of an extraordinarily rare and exciting promotion only for *The 
 
 Serialized as the only one of one, this "Precious" is a traditional foil card printed in the Black Speech of Sauron using Tengwar letterforms and can only be found in a single English-language *The Lord of the Rings: Tales of Middle-earth* Collector Booster.
 
-![The One Ring: Where can I find it?](https://media.wizards.com/2023/images/daily/en_FD0O34pp7Aka.jpg)
+![The One Ring: Where can I find it?](https://i.ormos.uk/ea/29/ea2974f880b6226843a101f7f3e65368671e1893f26f71d34f1bc75387cc6e11.jpg)
 
 But what about those Rings of Power?
 
@@ -161,24 +161,24 @@ Available in all languages of *The Lord of the Rings: Tales of Middle-earth* Col
 *   7,000 Non-foil Sol Ring (Dwarven)
 *   9,000 Non-foil Sol Ring (Human)
 
-![Themed Sol Rings: Where can I find them?](https://media.wizards.com/2023/images/daily/en_zPawm0ALNR27.jpg)
+![Themed Sol Rings: Where can I find them?](https://i.ormos.uk/0a/49/0a49f12c13d224fa18d922d46a13f1b80a0e3bf3bb265cf5e64cadcb7b9c0b1f.jpg)
 
 The One Ring one-of-one promotional card will only be found in an English-language Collector Booster, while the Rings of Power–themed Sol Rings can be found in all languages of Collector Boosters.
 
 ## *The Lord of the Rings: Tales of Middle-earth* Details
 
-![The Lord of the Rings: Tales of Middle-earth set logo](https://media.wizards.com/2023/images/daily/en_9nc4gzBUN6um.png) 
+![The Lord of the Rings: Tales of Middle-earth set logo](https://i.ormos.uk/72/fd/72fdc7e39e7b8566ae674388d9f0ac61ec9f5838dfb177fcf7f8cafca6d8dc33.png)
 
-![The Lord of the Rings: Tales of Middle-earth set symbol](https://media.wizards.com/2023/images/daily/en_ccuuGgbcweoL.png)
+![The Lord of the Rings: Tales of Middle-earth set symbol](https://i.ormos.uk/68/33/683373778f715604bf2ec581aee5e12497d4031bcf91879bd60bd0e7eae69f2f.png)
 
 *The Lord of the Rings: Tales of Middle-earth* 
 
-![The Lord of the Rings: Tales of Middle-earth Commander set symbol](https://media.wizards.com/2023/images/daily/en_vMhpHHXm4BTc.png)  
+![The Lord of the Rings: Tales of Middle-earth Commander set symbol](https://i.ormos.uk/12/aa/12aa66f68fa9ac29acc47fa59e71d2059cdc117c0c97853a1bd96d21a1d0e787.png)\
 *The Lord of the Rings: Tales of Middle-earth* Commander 
 
 ## Preorder Now
 
-[![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/qAVeR4fOV) [![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20230314000000/https://locator.wizards.com/) 
+[![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/qAVeR4fOV) [![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20230314000000/https://locator.wizards.com/)
 
 ***The Lord of the Rings: Tales of Middle-earth* Set Code**: LTR
 
@@ -266,7 +266,7 @@ Plus, there's one more bonus artifact to show off today: the Buy-a-Box promo for
 
 ## Starter Kit
 
-![The Lord of the Rings: Tales of Middle-earth Starter Kit](https://media.wizards.com/2023/images/daily/en_rk3n3KLh2IRC.png)
+![The Lord of the Rings: Tales of Middle-earth Starter Kit](https://i.ormos.uk/f2/cd/f2cd1e1fd3c3d6d32bbcd9dc167a0ff8566c5d35af22b82937b985cf28cabd92.png)
 
 Featuring two 60-card decks with everything you need to learn and play *Magic: The Gathering*, the Starter Kit also includes ten more new-to-*Magic* cards (five in each deck) headlined by a traditional foil mythic rare card for each deck—perfect for anyone starting a *Magic* journey with *The Lord of the Rings: Tales of Middle-earth*. The new-to-*Magic* cards in the Starter Kit are Modern legal, and each card in both decks features artwork celebrating *The Lord of the Rings*.
 
@@ -280,7 +280,7 @@ Featuring two 60-card decks with everything you need to learn and play *Magic: T
 
 ## Bundle
 
-![The Lord of the Rings: Tales of Middle-earth Bundle](https://media.wizards.com/2023/images/daily/en_2VtsxqDWbmDN.png)
+![The Lord of the Rings: Tales of Middle-earth Bundle](https://i.ormos.uk/03/a5/03a5b8268ed974102c68a8e1cc4a6da15752f1921359d6340154aa436f0db7c8.png)
 
 With eight Set Boosters, a themed storage box, 40 basic lands (20 traditional foil and 20 non-foil), and an oversized spindown life counter, *The Lord of the Rings: Tales of Middle-earth* Bundle makes a great gift for any fan of *Magic* or *The Lord of the Rings*. And these Bundles include an exclusive set of variants that show off one of the beautiful features of the set: borderless scene cards.
 
@@ -306,7 +306,7 @@ There are several more scenes in the set you can assemble with cards found in Dr
 
 ## Prerelease Pack
 
-![The Lord of the Rings: Tales of Middle-earth Prerelease Pack](https://media.wizards.com/2023/images/daily/en_D5iUcWIEbL9f.png)
+![The Lord of the Rings: Tales of Middle-earth Prerelease Pack](https://i.ormos.uk/f1/52/f152ab0ed31d38ebe2c82c480e18c7a58c2823cfe3887d83d0a531e90093053b.png)
 
 Your local game store has everything you need from *The Lord of the Rings: Tales of Middle-earth*. Be among the first to experience the adventure and gameplay at a Prerelease event, taking place June 16–22. Build your sealed deck with six Draft Boosters and two foil-stamped promo cards: a rare or mythic rare from the set plus a beautiful borderless scene card to assemble a scene available only through Prerelease Packs and Collector Boosters! Prerelease Packs also include a spindown life counter (sometimes as a special version we'll show you later). It's just what you need to form your Fellowship and challenge fast friends locally.
 
@@ -328,25 +328,25 @@ The four Commander Decks for *The Lord of the Rings: Tales of Middle-earth* add 
 
 These decks celebrate the factions within *The Lord of the Rings* in their own ways.
 
-![Riders of Rohan (Blue-Red-White) Commander Deck](https://media.wizards.com/2023/images/daily/en_BjzAh1eXFvXF.png)
+![Riders of Rohan (Blue-Red-White) Commander Deck](https://i.ormos.uk/cb/6e/cb6e65218e8515475c9f0d0fb1537461fb717cc045cbf7467abb0f30bf9f185c.png)
 
 Riders of Rohan (Blue-Red-White)
 
-![Food and Fellowship (White-Black-Green) Commander Deck](https://media.wizards.com/2023/images/daily/en_OdahDw6XOh3U.png)
+![Food and Fellowship (White-Black-Green) Commander Deck](https://i.ormos.uk/bd/48/bd4858617be10eea6ca2218f5c29cddc52eef071ab9f90b2724d2bb9c621603b.png)
 
 Food and Fellowship (White-Black-Green)
 
-![Elven Council (Green-Blue) Commander Deck](https://media.wizards.com/2023/images/daily/en_scILR5uHfvG9.png)
+![Elven Council (Green-Blue) Commander Deck](https://i.ormos.uk/a4/05/a40507f3fab579acd335b55fc73c4cab504deadf864a5dbccb5b188f42f1fa67.png)
 
 Elven Council (Green-Blue)
 
-![The Hosts of Mordor (Blue-Black-Red) Commander Deck](https://media.wizards.com/2023/images/daily/en_M6KHjkWjfIMn.png)
+![The Hosts of Mordor (Blue-Black-Red) Commander Deck](https://i.ormos.uk/0b/68/0b68617ef1d555ddf21ea2d500e8ff0486105e293cc0ae555153a391d46da76e.png)
 
 The Hosts of Mordor (Blue-Black-Red)
 
 ## Collector Booster Display
 
-![The Lord of the Rings: Tales of Middle-earth Collector Booster Display](https://media.wizards.com/2023/images/daily/en_bDwmHxDoZBBB.png)
+![The Lord of the Rings: Tales of Middle-earth Collector Booster Display](https://i.ormos.uk/94/6f/946f95c8dd18a3a239b5c50fb62be146c8a095347433fa0dfe3ff9df801e2433.png)
 
 For fans who want it all, Collector Boosters are the easiest way to add the coolest cards to your decks and collection. These boosters include multiple rare or mythic rare cards and feature beautiful Booster Fun treatments (learn more about those below!) and foil cards, plus your opportunity to find amazing collectible cards found only in Collector Boosters. And to top it off, each Collector Booster display also includes a realms and relic Box Topper card!
 
@@ -462,7 +462,7 @@ And, of course, there's another kind of treatment that offers an art experience 
 
 These borderless scenes cards feature artwork that stretches across multiple cards seamlessly, showing a crucial moment from *The Lord of the Rings*.
 
-![Battle of the Pelennor Fields Scene with Card Frame Overlay](https://media.wizards.com/2023/images/daily/en_ezw4cKUJBSTU.png)
+![Battle of the Pelennor Fields Scene with Card Frame Overlay](https://i.ormos.uk/98/9d/989dee4cf1e3da8d3cd2c6a59950412481f18617d6ed58a641555b461bb5477e.png)
 
 Scenes range from two by two cards, as seen above, up to six by three cards—an epic 18 cards to show an epic scene at that scale—and there are seven total scenes available in June, five of which appear in *The Lord of the Rings: Tales of Middle-earth* Draft and Set Boosters, with all seven appearing in Collector Boosters. (The scene above is available in Bundle and Bundle: Gift Edition as well as Collector Boosters and gives you a taste of what to expect.)
 
@@ -470,25 +470,25 @@ Then in November, four additional scenes (each three by two cards) arrive to add
 
 ## Jumpstart Booster Display
 
-![The Lord of the Rings: Tales of Middle-earth Jumpstart Booster Display](https://media.wizards.com/2023/images/daily/en_4hu6qXmgj7ve.png)
+![The Lord of the Rings: Tales of Middle-earth Jumpstart Booster Display](https://i.ormos.uk/93/ac/93acec6c71522bbd6787b47b8514dcf1de7cc8975ed22018fae90faddd586973.png)
 
 Already know how to play *Magic*? Jumpstart Boosters with five unique themes allow players to hop into *The Lord of the Rings: Tales of Middle-earth* for quick, fun, and easy-to-start games. Like recent Jumpstart Booster releases, each of the five themes also includes a rare card designed for *The Lord of the Rings: Tales of Middle-earth* *Jumpstart*. (These five rare *Jumpstart* cards can also be found in Collector Boosters.)
 
 ## Set Booster Display
 
-![The Lord of the Rings: Tales of Middle-earth Set Booster Display](https://media.wizards.com/2023/images/daily/en_1sZDzTl46Sgb.png)
+![The Lord of the Rings: Tales of Middle-earth Set Booster Display](https://i.ormos.uk/50/53/5053403aa4e8525f897c54aaaa918a56788c52abb2fb70b9e01bce7d7b08c2eb.png)
 
 See more of what *The Lord of the Rings: Tales of Middle-earth* offers and expand your *Magic* collection with Set Boosters: a fun-to-open booster featuring an opportunity to open multiple rare or mythic rare cards, a chance at flavorful reprints of *Magic*'s past with cards from *The List*, and an art card in every booster. Plus, each Set Booster display comes with a realms and relic Box Topper card!
 
 ## Draft Booster Display
 
-![The Lord of the Rings: Tales of Middle-earth Draft Booster Display](https://media.wizards.com/2023/images/daily/en_Zwfg7jACuSjG.png)
+![The Lord of the Rings: Tales of Middle-earth Draft Booster Display](https://i.ormos.uk/06/d5/06d5a361c92c3c2792e48ddab891781ca8701e1c25a93e1bc4fa1a7ab769d9cd.png)
 
 Ready to draft with friends? Need more sealed-deck pools to play with? Draft Boosters are the tried-and-true way to play *Magic* just by opening new cards. Even better, each Draft Booster display comes with a realms and relic Box Topper card!
 
 ## Bundle: Gift Edition
 
-![The Lord of the Rings: Tales of Middle-earth Gift Bundle](https://media.wizards.com/2023/images/daily/en_RJza5EXIpCyj.png)
+![The Lord of the Rings: Tales of Middle-earth Gift Bundle](https://i.ormos.uk/d5/29/d52928af9c0890ca9baba180d0c53f475486cd662ebe1ab523a09353f39bd1c4.png)
 
 Arriving July 7, *The Lord of the Rings: Tales of Middle-earth* Bundle: Gift Edition includes everything you'd find in the regular Bundle with some fantastic twists: a themed storage box featuring different (equally epic) artwork, a variant color of the oversized spindown life counter, and a Collector Booster for even more cards to discover. It's the supercharged version of an amazing gift for yourself or friends!
 
@@ -510,7 +510,7 @@ For fans new and old across *Magic* and *The Lord of the Rings*, this is a chanc
 
 ## *Secret Lair* Joins the Fellowship
 
-![Secret Lair Logo](https://media.wizards.com/2019/images/daily/V28pO3oDii.png)
+![Secret Lair Logo](https://i.ormos.uk/b2/45/b24598b4413c9e218becb4f4b446e5b92754c2ce10a463498e669bbbc403afcb.png)
 
 Not all who wander are lost, like the awesome cards celebrating *The Lord of the Rings: Tales of Middle-earth* that have found their way into a *Secret Lair* drop releasing later this year. Stay tuned for when and what to expect from this incredible collaboration soon.
 

@@ -121,7 +121,7 @@ Most games at their core are all about numbers. Although coated in layers of art
 
 Fifteen is three-quarters of your life total. Being at 15 life is generally a pretty comfortable position. Taking 15 damage puts you in extremely uncomfortable position. Fortunately, not many things in this game hit that hard.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl238_15.jpg) 
+![](https://i.ormos.uk/06/cf/06cf33d23d80a6b57f6fd5b6ad3693083ca120860904c6651a2252a20e46798c.jpg)
 
   
 
@@ -339,7 +339,7 @@ See ya!
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
 
  
 

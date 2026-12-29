@@ -69,7 +69,7 @@ archive_source:
   sha256: 9a390e713cb5cf500cd8954cab68e9d32c8a14fbc8e547c032a28d2473ceddf5
 render_recovery: []
 ---
-![Magic Online 20th Anniversary](https://media.wizards.com/2022/images/daily/MTGO-20thAnniversaryLogo_01.png)
+![Magic Online 20th Anniversary](https://i.ormos.uk/f4/ef/f4ef1d835e57dc12b479e5414311ebf4e8bd8440e08416fa2cd2326c4f28f5df.png)
 
 While many online games would consider it a success to see their twentieth month, *Magic: The Gathering Online* wraps up its twentieth year on June 24! We want to celebrate this milestone with our players this June, including awarding one of the coolest—and biggest—single prizes in *Magic Online* history!
 
@@ -83,9 +83,9 @@ You don't need great *Magic* talent or a Mythic Event Token to come away with so
 *   Up to fifteen years: Veteran Adventurer
 *   Up to twenty years: Transcendent Master
 
-![Bear Cub Avatar](https://media.wizards.com/2022/images/daily/Bear%20Cub%20Avatar.png)![Young Pyromancer Avatar](https://media.wizards.com/2022/images/daily/Young%20Pyromancer%20Avatar.png)![Eager Cadet Avatar](https://media.wizards.com/2022/images/daily/Eager%20Cadet%20Avatar.png)
+![Bear Cub Avatar](https://i.ormos.uk/c8/d3/c8d347eda1d235f8de904ea1da6570103723cb368389edafd6313989f3bc1fa4.png)![Young Pyromancer Avatar](https://i.ormos.uk/0d/02/0d0206f9796018b46d4e46496df5bac7cc7808fe553c71471b1484f6dcd25800.png)![Eager Cadet Avatar](https://i.ormos.uk/fe/5b/fe5b0ff00cc35ee80e12dc726fba92467ec861cf94b5e70168a4b315f3ee9b2c.png)
 
-![Veteran Adventurer Avatar](https://media.wizards.com/2022/images/daily/Veteran%20Adventurer%20Avatar.png)![Transcendent Master Avatar](https://media.wizards.com/2022/images/daily/Transcendant%20Master%20Avatar.png)
+![Veteran Adventurer Avatar](https://i.ormos.uk/ce/91/ce912e951245e122d89bc6a5bcf3cdcedfc6d7696c4a5aa2be3f57e9227bf5f0.png)![Transcendent Master Avatar](https://i.ormos.uk/c1/a3/c1a3a8ec00332fa9fce120d1af35ff2aaf5189907fa66e26a1fa151f0af89d10.png)
 
 From the Bear Cubs to the Transcendent Masters, we thank you for playing *Magic Online* and hope you'll join us for the festivities!
 
@@ -101,7 +101,7 @@ Full event details can be found [below](#details)!
 
 What if you wanted to play in each of the 20th Anniversary Series events, but your collection is a Mox or five short of your dream Vintage deck? Perhaps you've been eyeing the four Showcase Challenges in June that lead to the Champions Showcase, but you're only happy with your Pauper deck. Maybe you just want to try out some quirky Commander brews, but you don't have a deep collection. Good news, All-Access Weeks are back! From June 8–25, the Mythic Event Token will be available in the *Magic Online* Store, allowing players to use almost every card on *Magic Online* during the 20th Anniversary Series.
 
-![Mythic 20th Anniversary All-Access Event Token](https://media.wizards.com/2022/images/daily/20th%20Anniversary%20All-Access%20Event%20Token%20-%20Drop%20Shadow.png)
+![Mythic 20th Anniversary All-Access Event Token](https://i.ormos.uk/74/2b/742be5de602c1970c9a7dc8e1d5884cf86be5a187158eedd109d7db01e46294a.png)
 
 To use the Mythic Event Token, simply purchase it in the *Magic Online* store and enter a game or event. No cards will be added to your collection, but you'll be able to play with any legal deck in the format, even if you don't have all the cards in your collection. In fact, you don't need any!
 
@@ -123,7 +123,7 @@ Want to play in a future Champions Showcase yourself? There are four Showcase Ch
 
 Finally, what better way to celebrate this storied digital game than by drafting and playing with some of the most powerful cards of all time in *Magic Online*'s *Vintage Cube*?
 
-![Vintage Cube Booster Pack](https://media.wizards.com/2022/images/daily/Vintage%20Cube%20Booster%20Pack.png)
+![Vintage Cube Booster Pack](https://i.ormos.uk/85/ff/85ff95ee8126955b2aafb5950465d1ec3dd7c0d8261e788312243d2093c2c17e.png)
 
 # Time Warp
 
@@ -187,7 +187,7 @@ To celebrate *Magic Online*'s 20th Anniversary, we have some on-theme avatars to
 *   Earning four Finals Entry Tokens also gets you an Inferno of the Star Mounts avatar *(20 damage)*.
 *   Earning six Finals Entry Tokens also gets you a Dark Depths avatar *(Marit Lage—*Magic*'s only 20/20!)*.
 
-![Heroes Remembered Avatar](https://media.wizards.com/2022/images/daily/Heroes%20Remembered%20Avatar.png)![Inferno of the Star Mounts Avatar](https://media.wizards.com/2022/images/daily/Inferno%20of%20the%20Star%20Mounts%20Avatar.png)![Marit Lage Avatar](https://media.wizards.com/2022/images/daily/Marit%20Lage%20Avatar.png)
+![Heroes Remembered Avatar](https://i.ormos.uk/1e/d1/1ed112b7f9877f34785825616ad95d8cbaba325d18b4f0881eef90c9950dab4f.png)![Inferno of the Star Mounts Avatar](https://i.ormos.uk/69/ea/69ea52c08154f64c91d70bad5462fad05c086dd202360d094e99e1779f701755.png)![Marit Lage Avatar](https://i.ormos.uk/89/c0/89c0fd08ac1e285ded381ea5b4d8bb33208289e2cba3f31a58228b6a8ac222c3.png)
 
 # 20th Anniversary Series Finals
 

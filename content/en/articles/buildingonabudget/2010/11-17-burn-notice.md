@@ -125,7 +125,7 @@ render_recovery:
 ---
 Welcome to Burn Week here on **Magicthegathering.com**. The latest Premium Deck, [*Fire & Lightning*](https://web.archive.org/web/20120520232049/http://www.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/pdsfirelightning/productinfo) is ready to hit the shelves this Friday. *Fire & Lightning* looks pretty awesome from a game play perspective and exceptionally exciting from a collector's perspective. A play set of foil Lightning Bolts is already well worth the purchase of *Fire & Lightning*. The foil copy of Fireblast can be traded for stacks of cardboard. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab117_fireblast.jpg) 
+![](https://i.ormos.uk/e6/f0/e6f02362e9db334f9098e9a486f9536a89a1c4a6d103fc152a31ed614ae08e54.jpg)
 
   
 
@@ -135,7 +135,7 @@ I set out to build a burn deck and did a quick [Gatherer](https://web.archive.or
 
 The idea didn't thrill me. This is Burn Week. What kind of author would I be if I tried to pass a random creature deck off as a true burn deck? I want to be aiming burn spells at my opponent's face when they're at 18. I decided that Extended might be a better world to explore. Extended is the format of the next Constructed Pro Tour Qualifiers (starting in January), and a lot of my readers have asked if I could write about it more often. Extended also offers up enough tools to make a dedicated burn deck quite exciting. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/boab/boab117_petr.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Petr Brozek</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/86/ba/86ba2356a75cadbc15122d596c93bdc90dd6cbde06c9a28165bb2e2639d96aaf.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Petr Brozek</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 I wanted my burn deck to be exciting, though. It might be dull if I simply mashed all the best burn spells in Extended together and played a few games. It's hard to find innovation in the world of burn, but there's one fire mage that never fails to disappoint. Petr Brozek, a pro from the Czech Republic has done an excellent job riding lightning onto the gravy train. 
 
@@ -245,10 +245,10 @@ This is exactly what I want my Burn Week deck to look like. The deck devotes eve
 
 I played a few games on **Magic Online** to get a feel for the deck.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab117_match1Header.jpg) 
+![](https://i.ormos.uk/cb/02/cb028921d6a19f87b27f7c3ef2a3ba2cc752e1a556fc2e69dae3a4ab11f30ffc.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab117_doran.jpg)
+ ![](https://i.ormos.uk/d3/1b/d31b7b6996c9793cb0fee21db7c6c91c589383674c49e66610828f3ccb67657f.jpg)
 
 I lost the roll, shipped back a hand without land, and kept Mountain, Mountain, Quest for Pure Flame, Lightning Bolt, Mogg Fanatic, Shard Volley. My opponent played a fetch land, popped it, and searched up a Murmuring Bosk. After revealing Doran, the Siege Tower (for the Murmuring Bosk), my opponent cast Loam Lion, and passed the turn. I drew another Shard Volley, played my land, cast Mogg Fanatic, and passed the turn. My opponent played a Treetop Village, attacked for 2, and passed the turn. 
 
@@ -262,10 +262,10 @@ The deck did precisely what it was designed to do that game. My opponent took 4 
 
   
 
-![](http://media.wizards.com/images/magic/daily/boab/boab117_match2Header.jpg) 
+![](https://i.ormos.uk/d2/a3/d2a381fee7698e87fd20cdab628b403562466b3aa9267dbfa6ccec9e7b3a1bc6.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab117_lynx.jpg)
+ ![](https://i.ormos.uk/53/91/5391ad86acfabd1991825cfba9183e1be95145b96238e1614f2b71f1314fe82e.jpg)
 
 I won the roll and kept Mountain, Goblin Guide, Burst Lightning, Lightning Bolt, Lightning Bolt, Shard Volley, Flame Javelin. I played my Mountain, cast Goblin Guide, and attacked for 2. My opponent revealed a Spectral Procession, and then I passed the turn. My opponent played a fetch land, popped it, cast Steppe Lynx, and passed the turn back. I drew a third Lightning Bolt, attacked for another 2, cast Burst Lightning on the Steppe Lynx, and passed the turn. My opponent cast a Knight of Meadowgrain and passed the turn back. I drew a Mountain, played it, cast Lightning Bolt on the Knight of Meadowgrain, and attacked for another 2. My opponent revealed a Figure of Destiny. 
 
@@ -277,10 +277,10 @@ This win was a little harder, but the deck continued to do exactly what it was d
 
   
 
-![](http://media.wizards.com/images/magic/daily/boab/boab117_match3Header.jpg) 
+![](https://i.ormos.uk/a9/a7/a9a70d449a5028ab90f168d6cca04efb4596eac65513cdd727ff126c438632a7.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab117_manaLeak.jpg)
+ ![](https://i.ormos.uk/e1/24/e124486b20140940768c3b35007dc5fafdfac386204e1ab3345d3bf11592f504.jpg)
 
 I won the roll and kept Mountain, Mountain, Quest for Pure Flame, Mogg Fanatic, Burst Lightning, Hellspark Elemental, Hellspark Elemental. I played my land, cast Mogg Fanatic, and passed the turn. My opponent played a Creeping Tar Pit and passed the turn. I drew another Mogg Fanatic, cast Quest for Pure Flame and attacked for 1. I put a counter on the Quest, cast my other Mogg Fanatic, and passed the turn. My opponent played a second land, thought for a bit, and passed the turn. I drew a mountain, played it, attempted to cast a Hellspark Elemental, which met a Mana Leak, attacked for 2. I put a pair of counters on the Quest, and passed the turn. My opponent played a third land and passed the turn again. 
 
@@ -292,16 +292,16 @@ Faeries is an incredibly easy match-up for a deck like this. Long gone are the d
 
   
 
-![](http://media.wizards.com/images/magic/daily/boab/boab117_match1Header.jpg) 
+![](https://i.ormos.uk/cb/02/cb028921d6a19f87b27f7c3ef2a3ba2cc752e1a556fc2e69dae3a4ab11f30ffc.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab117_pyromancer.jpg)
+ ![](https://i.ormos.uk/28/57/28571b53230e2ced2a877d22e85d0d12b9b839a96d8a0403932867e556546b6e.jpg)
 
 I lost the roll and kept Mountain, Mountain, Mountain, Goblin Guide, Quest for Pure Flame, Mogg Fanatic, Flame Javelin. My opponent played a land and passed the turn. I drew Lightning Bolt, cast Mogg Fanatic, and passed the turn. My opponent cast Pyromancer Ascension and passed the turn. I drew a Shard Volley, cast Quest for Pure Flame and Goblin Guide, attacked for 3, put two counters on my Quest for Pure Flame, and passed the turn. My opponent played a third land and passed the turn. I drew Ember Hauler, and attacked with both my creatures. My opponent revealed a land and put it in hand before casting a pair of Manamorphose—adding a counter to Pyromancer Ascension. Then after casting a Lightning Bolt on my Goblin Guide, the Quest went to three counters. I cast Ember Hauler, and passed the turn. 
 
 My opponent cast a Ponder, followed by a second Ponder, and Ascension went active. Another Manamorphose and was able to make some extra mana and draw two cards. My opponent continued to cast more card draw spells and eventually fired a Bolt (and copy) at my Mogg Fanatic and Ember Hauler. I sacrificed both, targeting face, and my Quest came online. I drew Burst Lightning, sacrificed my Quest, and fired all three one-mana burn spells at my opponent's face—for lethal. 
 
-![](http://media.wizards.com/images/magic/daily/boab/4_0.jpg) 
+![](https://i.ormos.uk/8d/e2/8de20b98d9aedf43494a22ae48390699c18dc1e2714605a161a5cce6323022aa.jpg)
 
   
 
@@ -319,4 +319,4 @@ Happy Brewing!
 
   
 
-[![](http://media.wizards.com/images/magic/daily/features/FireAndLightning-Article-Banner_left.jpg)](https://web.archive.org/web/20120520232049/http://www.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/pdsfirelightning/productinfo) [![](http://media.wizards.com/images/magic/daily/features/FireAndLightning-Article-Banner_right.jpg)](/en/articles/arcana/2010/11-08-fire-lightning-and-a-deck-list)
+[![](https://i.ormos.uk/4d/42/4d42c62e98b687daf7d2b09d094dc9e7becc6741d88f6b018642e20c06ea724d.jpg)](https://web.archive.org/web/20120520232049/http://www.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/pdsfirelightning/productinfo) [![](https://i.ormos.uk/af/fa/affae849dbcaae34f9c347dc2986b25f4b52a5f29b2ca76aa831a100be51823c.jpg)](/en/articles/arcana/2010/11-08-fire-lightning-and-a-deck-list)

@@ -65,7 +65,7 @@ Felix Leong is one of the most experienced veterans in Singapore and has played 
 
 Despite the close call, Leong wasn't too upset by his performance and since then, he's mostly known for piloting aggro decks and having a keen sense on what makes one tick. Naturally, he has his unique take on Black-Red Aggro in the brand new Standard format.
 
-![](http://media.wizards.com/2016/events/gpkl16/gpKL16_D2_Felix_Leong.jpg)  
+![](https://i.ormos.uk/58/fc/58fcf57adf9874b0ff488007d1fa242f17838fee1c059d24115280f8ad5185c6.jpg)\
 *Felix Leong, showing off his favorite cards in his Red-Black Aggro deck.*
 
 "I had expected the most dominant decks to be White-Blue Flash and Vehicles. Judging from the metagame breakdown, more than half the field are on these two decks."

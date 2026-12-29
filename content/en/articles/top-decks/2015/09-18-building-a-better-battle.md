@@ -73,7 +73,7 @@ Here are some tips to keep in mind when building decks for *Battle* Standard (an
 
 # The Mana Is Going to Be Great
 
-![](http://media.wizards.com/2015/images/daily/Canop-ills.png)
+![](https://i.ormos.uk/3e/8b/3e8b55d5018f469392854f4b04f05e27506d6e2b2835fb7556c62b8006968542.png)
 
 The combination of the *Khans* fetch lands and the new battle lands is going to mean that we get six months of incredible mana in Standard. As we've seen in Modern, using fetch lands with lands that count as basic land types enables all sorts of four- and five-color decks off lands alone, and we aren't going to be far from that in Standard.
 
@@ -141,7 +141,7 @@ Speaking of spell lands:
 
 Of all the sets I can remember, *Battle for Zendikar* is going to be one of the ones with the most lands, and with that comes a ton of lands that do things other than just tap for mana.
 
-![](http://media.wizards.com/2015/images/daily/The-Big-One.png)
+![](https://i.ormos.uk/06/74/067404ff1a1049152cf776a21c5174aec68a8d7fbd409b29d6f2a51b152c399e.png)
 
 Between lands that animate into creatures (and we may even get more than the two we have now), lands that sacrifice for effects, and lands that have effects when played, there are a ton of options for lands that provide value.
 
@@ -163,19 +163,19 @@ Moving on from lands, here are some other early considerations:
 
 # Thoughtseize Is Gone!
 
-![](http://media.wizards.com/2015/images/daily/BYE-Thoughseize.png)
+![](https://i.ormos.uk/84/d2/84d207caaa99ba6df4677ac1c05bbd7536701f292ca0f7b0e84d35b42c47c125.png)
 
 [Thoughtseize](https://web.archive.org/web/20150918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) may be just one card, but the effect it had on Standard was huge. Black decks are losing their best one-drop, their best disruption card, and, in a lot of ways, their best safety blanket. No longer can black mages be confident that they can stop their opponents from playing a sweet five-drop, and the plan of just jamming in four [Thoughtseize](https://web.archive.org/web/20150918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)s and feeling good against any slow deck is now gone. I, for one, will not mourn the departure of [Thoughtseize](https://web.archive.org/web/20150918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), and look forward to playing decks with expensive cards that actually get to cast them.
 
 # Enchantment Is Still a Very Relevant Card Type
 
-![](http://media.wizards.com/2015/images/daily/Quar-Sta-yond.png)
+![](https://i.ormos.uk/da/db/dadbe8bfca52a5b3459238500b2b6ad8c30ec1c3716a972d29545531586b6114.png)
 
 We are already seeing some very powerful enchantments, and cards like [Jeskai Ascendancy](https://web.archive.org/web/20150918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy) and [Outpost Siege](https://web.archive.org/web/20150918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outpost+Siege) aren't going anywhere. Even though *Theros* block is departing, I still think you want some answers to enchantments in your 75. We aren't quite at the point where I'm confident you want to main-deck removal, but enchantments are still a card type you want to be able to interact with.
 
 # The High End Is Going to Be REALLY High
 
-![](http://media.wizards.com/2015/images/daily/Ula-nath.png)
+![](https://i.ormos.uk/31/ef/31ef9fdd2fd15a8e8007fe740badc226be424a678c32da0ca319967a190a49c6.png)
 
 Cards like Ulamog, the Ceaseless Hunger (which is my favorite name from the new set, given how much it speaks to me) indicate that decks are going to go BIG. The higher land counts, good ramp, and high-end pay-offs mean that titans will battle in this upcoming format. How frequently isn't clear yet, but anything you build should keep this in mind.
 

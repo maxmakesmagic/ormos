@@ -95,7 +95,7 @@ Lee fired back with [Banishing Light](https://web.archive.org/web/20140516000000
 
 Thanks to a few attacks and a pair of [Mana Confluence](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Confluence)s, Lee was already down to just 12 life, and let out a sigh as he contemplated his turn. [Eidolon of Blossoms](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+Blossoms) and Strength of the Fallen made appearances, but at the cost of another 2 life. They also didn't block particularly well, which was really what Lee needed. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r8_prost.jpg)
+![](https://i.ormos.uk/4f/12/4f12c9fad4fceb1faf1715cce095faf87ac0555acd347a420cee123f2225676e.jpg)
 
 *Prost's deck was hardly a rogue strategy, but sometimes the known quantity is what will work best for you.* 
 
@@ -111,7 +111,7 @@ Prost's start was more pedestrian, starting on the [Courser of Kruphix](https://
 
 Strength of the Fallen came into play and gave +2/+2 to...Prost's Courser. It took a second to realize just what was going on, but Lee apparently had a [Reprisal](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reprisal) plotted and planned, using his own pump to turn on his removal. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r8_lee.jpg)
+![](https://i.ormos.uk/df/bf/dfbf8395572b63dba36a3fabf4a82cfff619ab17345e7c4a03ec2d2310eabe07.jpg)
 
 *Lee has been showing off just how awesome Strength of the Fallen is all day.* 
 

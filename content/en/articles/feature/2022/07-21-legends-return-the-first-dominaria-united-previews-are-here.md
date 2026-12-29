@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Where it all began.
 
-![Dominaria United Plains](https://media.wizards.com/2022/images/daily/XOX5qbqRop.jpg)
+![Dominaria United Plains](https://i.ormos.uk/29/fc/29fcf5f2f3e978b1b86b368c78a4b26e621999ec5dd2b0a23fc9ce01f7fcff65.jpg)
 
 Art by: [Lorenzo Lanfranconi](https://web.archive.org/web/20220721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Lorenzo%20Lanfranconi%22%5D)
 
@@ -71,19 +71,19 @@ Art by: [Lorenzo Lanfranconi](https://web.archive.org/web/20220721000000/https:/
 
 Dominaria, after all, is the legendary setting for the first *Magic* release nearly 30 years ago.
 
-![Dominaria United Mountain](https://media.wizards.com/2022/images/daily/CkOWtc0qDv.jpg)
+![Dominaria United Mountain](https://i.ormos.uk/78/b8/78b83b713fd30fe3e2e6dff1c62b77858b5b8544235295e917cdf213b141effa.jpg)
 
 Art by: [Johannes Voss](https://web.archive.org/web/20220721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Johannes%20Voss%22%5D)
 
 Today, *Magic* has shared dozens of planes—far-flung locations across the Multiverse, each a fantastical setting in its own right—but its *home* has always been Dominaria. For our 30th anniversary, and the start of our latest arc of story, *Magic* returns here with *Dominaria United* releasing September 9, 2022.
 
-![Dominaria United Key Art](https://media.wizards.com/2022/images/daily/rnMzpZhFpm.jpg)
+![Dominaria United Key Art](https://i.ormos.uk/34/f3/34f32be11818027d6c3021098801f97e47d8cc7420980571dc93d112ee910c3f.jpg)
 
 Art by: [Justyna Dura](https://web.archive.org/web/20220721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%7c%5b%22Justyna+Dura%22%5d%7c%5b%22Justyna+Gil%22%5d)
 
-![Dominaria United set logo](https://media.wizards.com/2022/images/daily/en_pzcHKlH4uh.png)
+![Dominaria United set logo](https://i.ormos.uk/c3/14/c314deec8dc0fe777e27ac545717a4d0007f1c49bfaa382e51a44b03dcb6d8a5.png)
 
-![Dominaria United expansion symbol](https://media.wizards.com/2022/images/daily/dcIY2rRR0U.png)![Dominaria United Commander expansion symbol](https://media.wizards.com/2022/images/daily/tMYqUEF8WA.png)
+![Dominaria United expansion symbol](https://i.ormos.uk/6c/82/6c82a9c9fb3eda06a22490db48af2a21b64e9a58ed580eb9e534da6d3360a5e0.png)![Dominaria United Commander expansion symbol](https://i.ormos.uk/d9/85/d9857afde1d959a953e3545cb930c3c2c096dab87e5328878af038ed17617695.png)
 
 *Dominaria United* expansion symbol (left) and *Dominaria United* Commander expansion symbol (right)
 
@@ -113,13 +113,13 @@ Art by: [Justyna Dura](https://web.archive.org/web/20220721000000/https://gather
 *   **Commander Party Events**: September 30–October 2
 *   **Store Championships**: October 15–22
 
-![Dominaria United Collector Booster display](https://media.wizards.com/2022/images/daily/en_9eBcyFZbQ5.png)
+![Dominaria United Collector Booster display](https://i.ormos.uk/ae/d0/aed037b3d5b6f042c62e482f6591cd6cc4e44be48bb7f0dc3a8b208afe1d4d37.png)
 
-![Dominaria United Draft Booster display](https://media.wizards.com/2022/images/daily/en_vJ5TMWneKk.png)
+![Dominaria United Draft Booster display](https://i.ormos.uk/0e/55/0e55db67219151b61f365d1433be582749c8bb9399988078fc73a3757db93def.png)
 
-![Dominaria United Set Booster display](https://media.wizards.com/2022/images/daily/en_yYfBt6paRl.png)
+![Dominaria United Set Booster display](https://i.ormos.uk/40/cd/40cd1d2d138883485e01aa48d41dc742be6bd03d932d0155f876f828b27bb8ee.png)
 
-![Dominaria United Jumpstart Booster display](https://media.wizards.com/2022/images/daily/en_i1RAR8g5zW.png)
+![Dominaria United Jumpstart Booster display](https://i.ormos.uk/6e/59/6e59771dd8660d0515fa241191cbff41547cd5744bf6c2ff8027540df63e8d53.png)
 
 Picking up *Dominaria United* at your local game store? You can receive the Buy-a-Box promo card (while supplies last). Get the Buy-a-Box Llanowar Loamspeaker promo card for picking up a Set, Draft, Jumpstart, or Collector Booster display from your local game store:
 
@@ -149,15 +149,15 @@ Finally, if you live in Europe, the Middle East, or Africa (EMEA), we're doing s
 
 On August 10, with the final beat publishing when the Wizards Presents broadcast arrives on August 18, the *Dominaria United* story begins following Karn as he looks back on Dominaria's past to prepare for its future. This sets the stage for the story unfolding over four sets—starting here with *Dominaria United*—and returns with familiar faces from our last visit.
 
-![Dominaria United Karn artwork](https://media.wizards.com/2022/images/daily/M9E0lOVCLy.jpg)
+![Dominaria United Karn artwork](https://i.ormos.uk/01/73/01738b91c75db74c5228757bd94d30d859252970241ece997dbe4739124d5e4a.jpg)
 
 Art by: [Chris Rahn](https://web.archive.org/web/20220721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rahn%22%5D)
 
-![Dominaria United Jaya artwork](https://media.wizards.com/2022/images/daily/wKtjGyXCv7.jpg)
+![Dominaria United Jaya artwork](https://i.ormos.uk/03/5c/035c1d443f308ef200681a5272a012c09fcba69e1f4a347ea882b4094417716e.jpg)
 
 Art by: [Marta Nael](https://web.archive.org/web/20220721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Marta%20Nael%22%5D)
 
-![Dominaria United Ajani artwork](https://media.wizards.com/2022/images/daily/KiZY1Iy7TU.jpg)
+![Dominaria United Ajani artwork](https://i.ormos.uk/6c/e0/6ce0af5be2c7cca9eb4e133d9025183fb4538ca7b1dd06ddb3e0bbae0b22d2b4.jpg)
 
 Art by: [Adam Rex](https://web.archive.org/web/20220721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Adam%20Rex%22%5D)
 
@@ -199,7 +199,7 @@ Collector Boosters aren't the only boosters we're ensuring have exciting things 
 
 In *Dominaria United*, the "legends in every pack" we featured with the *Dominaria* release is back: this time Set, Draft, and Collector Boosters will contain a legendary card in each booster, showing off a cast of beloved legends and characters that longtime fans will recognize. There are more than 40 legendary creatures across the set, with surprising appearances for new and longtime fans to discover.
 
-![Braids Dominaria United artwork](https://media.wizards.com/2022/images/daily/X2WP2bSLN8.jpg)
+![Braids Dominaria United artwork](https://i.ormos.uk/15/74/1574aa1e103873f28a01df6b64c8d45fbefe71cad3da9fd744de946bf1ef31ed.jpg)
 
 And we're not done yet.
 
@@ -242,11 +242,11 @@ Legendary characters as legendary creatures continue with *Dominaria United* Com
 *   **Legends' Legacy**, a red-white-black deck with Dihada
 *   **Painbow**, a five-color deck with Jared Carthalion
 
-![Legends' Legacy Commander deck](https://media.wizards.com/2022/images/daily/en_R7yhiMpsOS.png)![Painbow Commander deck](https://media.wizards.com/2022/images/daily/en_P3TJVdcaLc.png)
+![Legends' Legacy Commander deck](https://i.ormos.uk/8f/b2/8fb276c27be585d0abc131059071e50beff63eb94e0c8f98a0781ac85e87d7b0.png)![Painbow Commander deck](https://i.ormos.uk/ef/a2/efa24938132e7108ab3a127c854ec9e17edf46bd50859ea3b11866e76b554a51.png)
 
-![Dihada, Binder of Wills artwork](https://media.wizards.com/2022/images/daily/DpGYBSfDqo.jpg)
+![Dihada, Binder of Wills artwork](https://i.ormos.uk/ce/88/ce889496785ce91d1b1524e76d675b74e299d35e1b2665a8f469cca48bac4b6e.jpg)
 
-![Jared Carthalion artwork](https://media.wizards.com/2022/images/daily/orhr1rroIl.jpg)
+![Jared Carthalion artwork](https://i.ormos.uk/28/0d/280deb0601b4345fba18aaa78f37efe872f88fdfac081c11e2d6c2f91fa279a5.jpg)
 
 *Dominaria United* Commander decks are 100-card, ready-to-play decks, each featuring two foil cards and several new *Magic* cards to expand your collection. Additionally, each Commander deck includes a Collector Booster Sample Pack: a two-card pack containing a taste of what you can find in *Dominaria United* Collector Boosters, including a card in the beautiful stained-glass treatment as well as a rare or mythic rare (either in traditional foil or non-foil) from the set.
 
@@ -256,13 +256,13 @@ We'll show off the new Dihada and Jared cards when *Dominaria United* previews b
 
 While we have plenty of *Dominaria United* left to show you, the August 18 broadcast of Wizards Presents is so much more. It's our biggest day of announcements yet, showing off upcoming releases for *Magic: The Gathering* and *Dungeons & Dragons* with exclusive looks into what's to come for the next year from us here at Wizards of the Coast.
 
-![Wizards Presents logo](https://media.wizards.com/2022/images/daily/dzploocUP8.png)
+![Wizards Presents logo](https://i.ormos.uk/ef/f3/eff38c4592d5bfeeaac6d2dfb31996adcec42bb49dc4036be81f53b54f694499.png)
 
-![Wizards Presents Key Artwork](https://media.wizards.com/2022/images/daily/6c1IzV1ViO.jpg)
+![Wizards Presents Key Artwork](https://i.ormos.uk/06/77/06773c9421dfec64458d5b5e3454314e7c89937c5de441477470f4b4d4857452.jpg)
 
 For *Magic*, that means a first look at the rest of 2022 and through 2023 as we reveal our biggest upcoming releases—including releases for *Secret Lair* and *Universes Beyond*.
 
-![Upcoming Magic Releases Timeline](https://media.wizards.com/2022/images/daily/n5cHBFeJ5d.jpg)
+![Upcoming Magic Releases Timeline](https://i.ormos.uk/26/bf/26bf368cf2f16c299f97c89e0cf644d596d7df48ed52da2764c3f4f88bc0df50.jpg)
 
 Watch as we open the curtain and reveal what's behind these codenames with Wizards Presents—followed by the first day of previews for *Dominaria United*—on August 18!
 

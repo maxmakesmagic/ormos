@@ -61,7 +61,7 @@ render_recovery:
 ---
 Takuya Osawa might not have been the hottest player in recent memory, but a decade ago, he was. At Pro Tour Prague 2006, he defeated Joe Crosby, Shuhei Nakamura and Aaron Brackman enroute to the Champion trophy.
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya_D2TakuyaOsawaPTPrague2006.jpg)  
+![](https://i.ormos.uk/78/cb/78cb37b29e9f76b6c96a1b16a71ef039cd48c332dc705bdd28a8116066430fb9.jpg)\
 *Takuya Osawa, Pro Tour Prague 2006 Champion*
 
 A year later, he made it to the Sunday stage once more, this time at Pro Tour Geneva 2007. Making it through to the finals yet again, he was unable to repeat the feat and lost to eventual Champion Mike Hron. who recently won Team Limited events Grand Prix Kyoto and Grand Prix Beijing.
@@ -70,7 +70,7 @@ Active for three seasons around 2004 to 2007, that era saw Osawa play at the hig
 
 Despite having no Byes, he managed to go undefeated with his Black-Red featuring [Thought-Knot Seer](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer), [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalitas%2C+Traitor+of+Ghet), [Tyrant of Valakut](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tyrant+of+Valakut), [Oblivion Sower](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Sower) and [Reality Smasher](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Smasher)! That's a lot of insane cards, and in the hands of a great player, a 9-0 record is unsurprising!
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya_D2TakuyaOsawaDrafting.jpg)  
+![](https://i.ormos.uk/28/a5/28a5be199c69ebd58602c1133d54a2de13d6d2d5df0cad47084701cdd79b0078.jpg)\
 *Let's Draft with Takura Osawa!*
 
 # Pack 1: *Oath of the Gatewatch*
@@ -103,7 +103,7 @@ It's time for the final booster, this time returning to *Battle for Zendikar*! [
 
 The Booster passed to him was unimpressive, offering only [Grove Rumbler](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grove+Rumbler), [Outnumber](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outnumber) and [Tajuru Stalwart](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tajuru+Stalwart) as options. Since he would unlikely be splashing Red, he went with the Converge Ally. [Desolation Twin](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desolation+Twin) reared both their ugly heads, but [Makindi Patrol](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Makindi+Patrol) was the more sensible choice, perfect with a pair of [Spawnbinder Mage](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawnbinder+Mage)s. A second [Snapping Gnarlid](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapping+Gnarlid) was received, shipping [Kozilek's Channeler](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Channeler), and he also nabbed a 6th pick [Angelic Gift](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Gift).
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya_D2TakuyaOsawaDeckbuilding.jpg)
+![](https://i.ormos.uk/46/19/46198577a3551e6b4da11fab56f209260a94efc531fd4188998e802e2845348c.jpg)
 
 # Looking Back
 

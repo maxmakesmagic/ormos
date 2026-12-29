@@ -130,7 +130,7 @@ Now, let's check out the avatars you'll be able to find in *Innistrad: Crimson V
 
 This time of year gives us the opportunity to reflect on things we're thankful for and the people that have come into our lives. So, for *Innistrad: Crimson Vow*, I wanted to communicate that by giving *everybody* the chance to showcase the bond of [Halana and Alena, Partners](https://web.archive.org/web/20211110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Halana+and+Alena%2C+Partners).
 
-![](https://media.wizards.com/2021/images/daily/Partners.png)
+![](https://i.ormos.uk/58/21/5821d5d76a307656c3d9cdbf697237fbd2ce7dc2ef30d4bb35604b5b32a630c4.png)
 
 So, all you need to do is visit the Store, and use "PARTNERS" as a promo code, and you'll get this duo as an avatar of your own! They'll also be available on *MTG Arena* as part of "[The Gathering](/en/articles/mtg-arena/2021/11-04-mtg-arena-state-of-the-game-innistrad-crimson-vow)" event. After all, love knows no bounds, and friends are just family you choose.
 
@@ -140,7 +140,7 @@ Now, to see what Prestige avatars are up for stake! As a reminder, you get five 
 *   Earning at least 20 points nabs you the rare Chandra, Dressed to Kill. Her fashion sense is on fire!
 *   Earning 40 points rewards you with the mythic Kaya, Geist Hunter. Crashing through windows and vampire weddings? That's just Kaya's game.
 
-![](https://media.wizards.com/2021/images/daily/Prestige.png)
+![](https://i.ormos.uk/dd/94/dd948d8926f132735df4cfb0f42bfb0e3528ec4f44f88fb44835923ed36e4a29.png)
 
 And finally, here are the guests who have signed the guestlist at Olivia's wedding to be avatars. They can be found in Treasure Chests and are always tradeable.
 
@@ -157,7 +157,7 @@ The Treasure Chest avatars for *Innistrad: Crimson Vow* are:
 *   Mischievous Catgeist
 *   Blood Petal Celebrant
 
-![](https://media.wizards.com/2021/images/daily/Avatars.png)
+![](https://i.ormos.uk/1b/2e/1b2e74fad1c58483c73ada2b0a6e4431a13b2b4e2c2b6e14f1713b53bc3cbaea.png)
 
 # Vampires Will Never Hurt You
 

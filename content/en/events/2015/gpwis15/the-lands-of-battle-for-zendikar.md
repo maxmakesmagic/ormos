@@ -62,7 +62,7 @@ Welcome to Zendikar.
 
 “You have games where both players have no cards in hand, and either a land or a spell can help them, and both have very disparate effects on the board,” the Pro Tour *Khans of Tarkir* champion explained. “It’s much more diverse than it would be in a different set.”
 
-**![](http://media.wizards.com/2015/events/gpwis15/GP_Madison_15_Lax.jpg)**
+**![](https://i.ormos.uk/ee/c7/eec7dd75747dfd72124b7347cbfa5246f75f9bfda2e629710a9e0ea260d5b0a6.jpg)**
 
 The Landfall mechanic is just one of the things that makes *Battle for Zendikar* different than a trip to *Magic’s* other planes. Here, lands play a more integral part of the gameplay than ever before. From Landfall to Converge to Awaken to creature lands to spell lands like [Mortuary](https://web.archive.org/web/20151010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortuary) Mire, players care more about their lands than ever before. The impact of that has been clear across the room today, as more than 1,700 players work to get the most of their lands in this unique Limited format.
 

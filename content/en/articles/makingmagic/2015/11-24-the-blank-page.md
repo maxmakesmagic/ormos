@@ -92,7 +92,7 @@ The most import part of this step is getting the process rolling, and to do that
 
 As this is a *Magic* design column, for each step, I will include how the step would be applied to designing a *Magic* set. I'm going to focus on making the first set in a block, because the later sets have the first set to work off of. To start any block, I have some jumping-off point. It could be a top-down idea (like Gothic horror for *Innistrad* or Greek mythology for *Theros*). It could be a mechanical idea (like land mechanics for *Zendikar* or "artifacts matter" for *Mirrodin*). It could be based on a larger structure (like Booster Draft for *Khans of Tarkir* block). I just need to start with a focus on something. As you will later see, where I start and where I end up are not always the same place.
 
-![](http://media.wizards.com/2015/images/daily/cardart_M14_Path-of-Bravery.jpg)
+![](https://i.ormos.uk/2b/e3/2be305d579843839e22afdcb9d982bf5ca260bb2846cc4dc81b436c12124c890.jpg)
 
 [Path of Bravery](https://web.archive.org/web/20151124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+of+Bravery) | Art by [Chris Rahn](https://web.archive.org/web/20151124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 
@@ -116,7 +116,7 @@ After you do this, you then check the third box to see if anything in it falls i
 
 In *Magic* design, this is the part where we playtest what the design team has come up with. The one thing we're trying to evaluate is whether or not the cards or mechanics or themes or whatever play well. This is the part where we determine whether the design elements are things we want to keep looking at or dispose of. It also helps me, as the lead designer, consider what we want to do with our next generation push. For example, in *Zendikar*, I started by asking the team for any kind of land mechanics that they could come up with. We then playtested them and started to figure out which design veins looked fruitful and which ones appeared to be dead ends.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ZEN_Kabira-Crossroads.jpg)
+![](https://i.ormos.uk/04/a8/04a8625ca7d74b5ff2da9550d3a345f467e177dfec4b5ee5982eb66aa5daf7d1.jpg)
 
 [Kabira Crossroads](https://web.archive.org/web/20151124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabira+Crossroads) | Art by [James Paick](https://web.archive.org/web/20151124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22James+Paick%22%5d)
 
@@ -136,7 +136,7 @@ My *Magic* example for this step is going to be *Khans of Tarkir*. We started wi
 
 In *Magic* design, this iteration loop overlaps with the part of design we call the vision phase, where the design team is trying to figure out the basics of what the set is about. It's where we create the simple structure and do the first pass on the mechanics.
 
-![](http://media.wizards.com/2015/images/daily/cardart_KTK_Incremental-Growth.jpg)
+![](https://i.ormos.uk/7b/dc/7bdc630710fcba541229eb36f94cc7e59b20c8f1c1218b018513e6634b514726.jpg)
 
 [Incremental Growth](https://web.archive.org/web/20151124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incremental+Growth) | Art by [Clint Cearley](https://web.archive.org/web/20151124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Clint+Cearley%22%5d)
 
@@ -150,7 +150,7 @@ The important point of this cycle of generation is that you are trying to fill i
 
 My example here from *Magic* design will be original *Ravnica*. We had settled on the guild structure. We had come to grips with what each guild represented. We had made guild mechanics we liked. This batch of work was about figuring out what mechanical pieces we were missing to make each guild play the way we wanted it to. We made cycles both to show the similarities of the guilds and to also highlight their differences. We designed cool individual cards that captured the guild essences we were trying to convey. We knew clearly what we wanted, but there was a lot of work to find the best way to execute it. The "gaps" in a *Magic* set are cards, which means you want to walk out of this step with at least one card choice for each slot.
 
-![](http://media.wizards.com/2015/images/daily/cardart_RAV_Compulsive-Research.jpg)
+![](https://i.ormos.uk/d8/e7/d8e7bddfcee30ca3ec6c91c4158730ba3c89182b2ccdd62bab78eeb51aa2f66f.jpg)
 
 [Compulsive Research](https://web.archive.org/web/20151124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsive+Research) | Art by [Michael Sutfin](https://web.archive.org/web/20151124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Michael+Sutfin%22%5d)
 
@@ -172,7 +172,7 @@ The one other big change is that this cycle of iterations should be shorter than
 
 In *Magic* design, we call this the integration phase. This is where we ask all the other teams to kick the tires and make sure that we are not making choices in our design that are going to cause them trouble. Usually, we refer to these as passes, and it is quite common that each pass has a specific goal—looking at a particular mechanic or a certain draft archetype, for instance. We then do playtests to see how our new changes are working, generating new feedback to evaluate. Big changes can happen during this phase. For example, it was during this time in *Scars of Mirrodin* that we decided to back things up and make the first set about Mirrodin before the war with the Phyrexians. (We had started with the idea that the first set was already *New Phyrexia*.)
 
-![](http://media.wizards.com/2015/images/daily/cardart_SOM_Precursor-Golem.jpg)
+![](https://i.ormos.uk/bf/4e/bf4ecc52faad4c617ebebb9b6054ad35cdea198f40c8fd15cadf129d55647dea.jpg)
 
 [Precursor Golem](https://web.archive.org/web/20151124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Precursor+Golem) | Art by [Chippy](https://web.archive.org/web/20151124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chippy%22%5d)
 
@@ -192,7 +192,7 @@ A big difference between generating the changes and evaluating the changes goes 
 
 In *Magic* design, these are the late playtests where most of the notes are card-by-card notes. Usually the lead designer has a pad of paper on hand, and whenever an issue with a card comes up, it's written down. Also, you want to read over the notes of the playtesters to see if there are comments from multiple players that dictate a larger issue at hand that needs to be looked at.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Talent-of-the-Telepath.jpg)
+![](https://i.ormos.uk/fd/48/fd48d82a9f194a94be2aea1c300c5c6f82833b9f5cf3e1bbbe8e237c119b01f1.jpg)
 
 [Talent of the Telepath](https://web.archive.org/web/20151124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talent+of+the+Telepath) | Art by [Peter Mohrbacher](https://web.archive.org/web/20151124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Peter+Mohrbacher%22%5d)
 

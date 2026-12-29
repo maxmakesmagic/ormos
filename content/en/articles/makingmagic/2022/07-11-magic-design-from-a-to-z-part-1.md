@@ -129,11 +129,11 @@ One day, many years ago, Bill Rose pulled me into his office. He said he had a f
 
 Anyway, cut to numerous months later, and I found myself in a room looking at all the art from the set. At the time (it's not something we do now), we'd do a pass where we would look at the art to see if we wanted to do any swaps. For some reason, with *Odyssey*, we made a whole bunch of swaps. For example, this art (from Flame Burst):
 
-![Flame Burst art from Odyssey](https://media.wizards.com/2022/images/daily/c4rd4r7_flameburst.jpg)
+![Flame Burst art from Odyssey](https://i.ormos.uk/07/2e/072e1d473fbf366f6e576c196562753f2704183e15d30412f6e331cbd3026e5e.jpg)
 
 Was actually turned in as this art:
 
-![Upside down Flame Burst art](https://media.wizards.com/2022/images/daily/c4rd4r7_flameburst_upsidedown.jpg)
+![Upside down Flame Burst art](https://i.ormos.uk/f0/44/f0443b093debec779ce58164c44c0a3ea48b9359b0852d60397f864ae5a2bfb5.jpg)
 
 This was for the card Mystic Crusader.
 
@@ -143,7 +143,7 @@ The flame was hitting the Aven to demonstrate that it was immune to it (as it ha
 
 A lot of art swaps happened until we ended up with one spell and one piece of art. Here was the art:
 
-![Cease-Fire art](https://media.wizards.com/2022/images/daily/c4rd4r7_ceasefire.jpg)
+![Cease-Fire art](https://i.ormos.uk/d6/fc/d6fc6d7f8523680428ffe395a102fbf6be5a10bcbe7061176beac4dd59a20ce8.jpg)
 
 And here was the card: "Target player can't cast creature spells this turn. Draw a card."
 
@@ -236,7 +236,7 @@ So, Unyaro Bee Sting got printed. Over the years, we would make other green beeâ
 
 Anyway, *Magic 2011* comes out, and I bemoan its existence online because color-pie breaks hurt my soul. A couple years later, I get a package in the mail. It turns out some fans had collected twenty foil Hornet Stings (twenty because that's how much damage it takes to kill a player), framed them, and sent it to me. It's one of my favorite fan gifts, and I still have it. For good and bad, Hornet Sting will always hold a place in my heart.
 
-![Framed Hornet Stings](https://media.wizards.com/2022/images/daily/hornetstings.jpg)
+![Framed Hornet Stings](https://i.ormos.uk/55/61/5561ee62edf201909b2eb6accce606ea464115621bf796e9f40e2cdb3c3d1aee.jpg)
 
 **Isamaru, Hound of Konda**
 

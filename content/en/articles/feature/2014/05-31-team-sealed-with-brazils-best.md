@@ -65,7 +65,7 @@ When your team has the two best players in your country on it, one of them a Hal
 
 The first order of business for our trio was cutting the unplayables from their pool while giving it a once-over. Edel flashed his teammates some good news - a [Prognostic Sphinx](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prognostic+Sphinx) next to a [Bident of Thassa](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bident+of+Thassa). Soon they were laying out the individual colors, trying to get a sense of the strenghts and weaknesses of each. Black had a standout [King Macar, the Gold-Cursed](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=King+Macar%2C+the+Gold-Cursed), but overall seemed to lack focus. Blue had a host of powerful cards but an uneven curve. Green was deep with plenty of aggressive creatures. Red had an aggressive bent but its casting costs would demand a heavy commitment to mountains. White had a thin heroic skeleton but was short on tricks.
 
-![](http://media.wizards.com/events/2014/gpsao14/Build2.jpg)
+![](https://i.ormos.uk/6a/ce/6acebd3e60113309a775fc722ac237a7841534e2fc5d585dc870e6268bdd6248.jpg)
 
 *Paulo Vitor Damo da Rosa, Allison Abe, and Willy Edel*
 

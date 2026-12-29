@@ -71,7 +71,7 @@ The sixteen 2015 *Magic Online* Championship finalists will be comprised of:
 *   The MOCS Player-of-the-Year Championship winner
 *   Two MOCS Last Chance Qualifier winners
 
-![](http://media.wizards.com/2015/mtgo/2015_MOCS_Promo_Spread.png)
+![](https://i.ormos.uk/6a/63/6a63a5f1f7e375d281bf87a5f79a32e184ff8e2e0046c7d597babd26448d5b35.png)
 
 There are some differences to how players can earn MOCS promos this time around! In previous years, we have granted a MOCS promo card to every player with 15 or more QPs. For the 2015 MOCS, we are expanding this. Now each player gets a MOCS Season promo card for every 15 Qualifier Points during a MOCS regular season. If you have 30 or more, you’ll get two. If you have 45 or more, you’ll get three, and so on. You also can still earn additional promo cards, as well as premium promo cards, by placing highly in Preliminaries and Finals.
 

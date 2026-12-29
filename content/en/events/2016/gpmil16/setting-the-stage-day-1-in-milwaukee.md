@@ -56,7 +56,7 @@ Welcome to Packer country! We're in Milwaukee for the first day of the Grand Pri
 
 Here are a few of the storylines we'll be following this weekend.
 
-![](http://media.wizards.com/2016/events/gpmil16/gp_mil16_d1.jpg)
+![](https://i.ormos.uk/d5/b4/d5b4f29d4efbe18ef3cd5766d6e50735206909b34838b9ea4ecb9e4177b659e0.jpg)
 
 # Kaladesh's Swan Song
 
@@ -70,7 +70,7 @@ In the months since *Kaladesh* released, we've seen cards go from great to medio
 
 *Magic* fans will recognize Mashi Scanlan, a *Magic* TV regular for ChannelFireball. Scanlan, the company's director of community engagement, is most often seen behind the booth at Grand Prix, but he – along with ChannelFireball CEO Jon Saso – are in Milwaukee for a different reason: to play *Magic*.
 
-![](http://media.wizards.com/2016/events/gpmil16/GP_MIL16_CFB2.jpg)  
+![](https://i.ormos.uk/ea/64/ea64eed6156a76af9b4dc3b07eb046aab0849b7999e2026f30557430d2ad55b9.jpg)\
 *This crew of *Magic* personalities and judges ae far from the only notable community members playing this weekend at Grand Prix Milwaukee.* 
 
 They're not the only ones. Jason Lemahieu ("Lems" as he's known in the judging community) is more often seen at Grand Prix as the head judge, not just another player in the field. And Noah Bradley is more often signing cards than slinging them. But this weekend he's among the trenches enjoying some *Magic*. I wonder how many [Self-Assembler](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Self-Assembler)s he'll cast?
@@ -79,6 +79,6 @@ They're not the only ones. Jason Lemahieu ("Lems" as he's known in the judging c
 
 You may not know it, but Wisconsin is home to many of the world's best *Magic* players. Recently inducted Hall of Famer Owen Turtenwald hails from Wisconsin, as does three-time 2016 Grand Prix winner Matt Severa.
 
-![](http://media.wizards.com/2016/events/gpmil16/gpden16-trophy.jpg)
+![](https://i.ormos.uk/f8/62/f862ca0ca33cbfeac1e01211e4d7fdbb2d68c340766c99b797532e814dc85ff4.jpg)
 
 Madison is a hotspring of *Magic* knowledge and skill, and it always seems like the next "up-and-coming" *Magic* player hails from Madison. With a Grand Prix so close, you can be sure there's a large contingent of Madisonians here today. Will one of them rise to the top in their home state? Will they pack the Top 8? We'll find out by the end of Grand Prix Milwaukee.

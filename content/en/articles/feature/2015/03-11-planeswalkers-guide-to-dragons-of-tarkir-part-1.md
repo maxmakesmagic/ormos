@@ -75,7 +75,7 @@ This is the first of two Planeswalker's Guide that describe Tarkir as it exists 
 
 If this were a different present, Tarkir would be in the clutches of five powerful khans. The deserts and the forests would be rife with bloodshed and plagued by war. The clans would be locked in battle for control of immense fortunes and vast kingdoms. But this is not that present. This present was never the khans' to rule. This present belongs to the dragons.
 
-![](http://media.wizards.com/2015/images/daily/cardart_hlfypJIyZd.jpg)
+![](https://i.ormos.uk/c5/6e/c56e1c859c0a172194899e615f5d8659b8c4ef4924da2eed954c8096ee8ad760.jpg)
 
 Art by [James Ryman](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22James%20Ryman%22%5D)
 
@@ -89,7 +89,7 @@ For many years, the clans fought a war against the dragons for their own surviva
 
 **The Khanfall**. The khan-led clans fought the dragons as best they could. But one by one, each of the ancient humanoid khans fell, and their clans fell with them—an event more than a thousand years ago that is now known as [the Khanfall](/en/articles/magic-story/2015/02-19-khanfall). In place of the old humanoid clans rose the five dragon clans, named after their dragonlords: the elder dragons Dromoka, Ojutai, Silumgar, Kolaghan, and Atarka.
 
-![](http://media.wizards.com/2015/images/daily/cardart_FQkh5FlMOT.jpg)
+![](https://i.ormos.uk/af/33/af333dda32eb7c25980860cbcf33dd9b354abb16842a39154b58a972e1243f29.jpg)
 
 Art by [Aaron Miller](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Aaron%20Miller%22%5D)
 
@@ -103,7 +103,7 @@ In this present, the defeated clans are ruled by five legendary dragonlords. Ove
 
 **The Draconic Language.** The dragons speak a language unique to their kind. Although many dragons can speak the common tongue, they choose not to except in very rare circumstances.
 
-![](http://media.wizards.com/2015/images/daily/DTK_PlayerChart.jpg)
+![](https://i.ormos.uk/98/2f/982f0e8a7b0d1abb046bb2e96f8eb6ce14593e393f901ac27ec284525cfe5385.jpg)
 
 # The Ojutai Clan
 
@@ -111,7 +111,7 @@ In this present, the defeated clans are ruled by five legendary dragonlords. Ove
 
 While most on Tarkir bow to their overlords out of fear or awe, the monks and mystics of the Ojutai clan submit out of respect and a desire for knowledge. The clan seeks to learn how to truly embody the draconic aspect of cunning and has taken the dragon's eye as a symbol to represent this quest for enlightenment.
 
-![](http://media.wizards.com/2015/images/daily/cardart_kksmOMJdzm.jpg)
+![](https://i.ormos.uk/a9/ed/a9edc9072e375bfb6b037e1256bd31b49384fc57ce2c832f9d707416b431ce41.jpg)
 
 Art by [Jason A. Engle](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jason%20A.%20Engle%22%5D)
 
@@ -123,7 +123,7 @@ Ojutai orthodoxy holds that the dragons do not rule the clan, but rather guide t
 
 The dragonlord known as Ojutai is ancient, insightful, and wise. The truth of how he came to dominate the clan that bears his name has been lost in the mists of history. His own teachings dictate that the other dragons in the brood voluntarily bowed to him, submitting to his age and wisdom. None in the clan dare dispute that claim, despite what some might privately believe.
 
-![](http://media.wizards.com/2015/images/daily/cardart_q0eypOqIlF.jpg)
+![](https://i.ormos.uk/07/49/074975be1c3f5326082faa543e7bbf6a36a1164cac881390d3a1ee632196b324.jpg)
 
 Art by [Chase Stone](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Chase%20Stone%22%5D)
 
@@ -145,7 +145,7 @@ The dragonlord Ojutai is considered to exist outside the Great Wheel. Dogma stat
 
 The Ojutai are as much a monastic order as a clan; leadership is earned by martial prowess and spiritual teaching rather than by heredity. Each humanoid member of the Ojutai holds both a martial rank and an academic rank. Any given individual may pursue either or both, and the two exist in parallel. The highest-ranked martial artist in a sanctuary commands that sanctuary's fighters, and the highest-ranked scholar teaches and leads the sanctuary in peacetime. On rare occasions and in smaller sanctuaries, the same person may hold both positions.
 
-![](http://media.wizards.com/2015/images/daily/cardart_pMuUYJRDsl.jpg)
+![](https://i.ormos.uk/ef/ef/efef0427eb9bfb61a706c4aee371388697e947facd47321a3301791e4e1cc203.jpg)
 
 Art by [Anastasia Ovchinnikova](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Anastasia+Ovchinnikova%22%5D)
 
@@ -167,7 +167,7 @@ For the Ojutai, magic and martial arts are deeply intertwined. Ojutai mages some
 
 **Skywise.** The dragons of the clan are aloof, solitary, and graceful. They have their own hierarchy, but it is largely inscrutable to humanoid members of the clan. What is clear is that the dragons are above the humanoids, and Ojutai is above all other dragons. Ojutai dragons seldom eat sapient beings—and almost never members of the clan—more out of distaste than anything else. Humanoid lives aren't held in high esteem; a particularly displeased dragon may simply kill a humanoid and is unlikely to face any consequences for doing so, although such behavior is considered somewhat unseemly.
 
-![](http://media.wizards.com/2015/images/daily/cardart_hEX07x8C1w.jpg)
+![](https://i.ormos.uk/6c/bd/6cbdf184966573a8ed7792fda0f2512223d651eb9178e743079be100d10e16db.jpg)
 
 Art by [Adam Paquette](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Adam+Paquette%22%5D)
 
@@ -185,7 +185,7 @@ Every sanctuary, even those with no permanent dragon presence, includes open-air
 
 Floating bells, used long ago to warn of dragon attacks, now serve as heralds of the skywise. Their pealing tells the humanoid inhabitants of a sanctuary to prepare for a visit from the honored ones.
 
-![](http://media.wizards.com/2015/images/daily/cardart_jlSfJT9tjW.jpg)
+![](https://i.ormos.uk/c2/33/c2338fe51640b43d2e2e835f0842f2b8e4c9279e37bf3813b1af5104fc01dbbe.jpg)
 
 Art by [Howard Lyon](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Howard%20Lyon%22%5D)
 
@@ -205,7 +205,7 @@ The Ojutai have many sanctuaries, but four loom larger than the rest in clan lif
 
 At a young age, Narset gained the personal notice of Ojutai's himself. She attracted the dragon's attention as she would often mimic the exercises performed by both the dragons and her elders, mastering them after no more than a casual glance. Ojutai recognized hers as a mind with the potential for nearly limitless growth, so she was taken on as a student. Narset quickly mastered not only the exercises but the draconic language itself. But as Narset grew, she began to feel restless. She harbored a longing, although she was unable to identify what for, and she started to question whether or not Ojutai truly knew all the answers to the questions of life.
 
-![](http://media.wizards.com/2015/images/daily/cardart_JSfzmFI8qo.jpg)
+![](https://i.ormos.uk/5a/c9/5ac939ddbb26b3e1b507bccdb2c920d6605356d20fac3f4e5075220d6824418c.jpg)
 
 Art by [Magali Villeneuve](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Magali+Villeneuve%22%5D)
 
@@ -229,7 +229,7 @@ She discovered the truth of the past of Tarkir—it was not always a world ruled
 
 Of the five dragonlords on Tarkir, Silumgar has the fewest followers—living followers, that is. When the undead are taken into account, his clan's numbers are unrivaled. Destructive, cruel, and murderous, Silumgar's underlings emulate their dragonlord in all that they do. The clan unapologetically embodies the draconic aspect of ruthlessness, as represented by their symbol: the fang of the dragon.
 
-![](http://media.wizards.com/2015/images/daily/cardart_y4dGM6oFU6.jpg)
+![](https://i.ormos.uk/e5/81/e5811c431dd0fce68a1b8586215582004be7473391455c439c218ac5faa8a753.jpg)
 
 Art by [Nils Hamm](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Nils+Hamm%22%5D)
 
@@ -239,7 +239,7 @@ Aware that their worth is measured at the whim of their capricious dragonlord, S
 
 The dragonlord Silumgar dwells in an opulent temple-fortress surrounded by an army of dragons, mages, and undead. He enjoys provoking fights among his servants, as he derives pleasure from both the battles themselves and the resulting zombie servants, which he can then add to his horde. His ever-growing undead army gives him supreme confidence in battle, as does the fact that his underlings are nearly as infamous as he for their ruthless aggression.
 
-![](http://media.wizards.com/2015/images/daily/cardart_CrPRLk43ga.jpg)
+![](https://i.ormos.uk/6b/4d/6b4ddfe1b92a71c9defe8073580bc9dbac48c3bcbdebd8aa6b6ac6450be9423e.jpg)
 
 Art by [Steven Belledin](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Steven+Belledin%22%5D)
 
@@ -263,7 +263,7 @@ The clan of ruthlessness is a top-down hierarchy with Silumgar at the top and hi
 
 **Naga, the Slitherer Class.** Behind closed doors, the naga claim to be related to the dragons, but in practice they hold minimal power in the clan. With her unmatched necromantic powers, the undead naga Sidisi is the only thing keeping the rest in any position of influence. Her ability to threaten, sway, and remove other politicians keeps Sidisi at Silumgar's side, whispering tales to the dragon—some to lull and some to disturb.
 
-![](http://media.wizards.com/2015/images/daily/cardart_woXwIS8Urg.jpg)
+![](https://i.ormos.uk/8f/31/8f31c8251a89f769c081f3006ad44f8037dec4cabdbf4c2b0d6b35e2ac1e84a9.jpg)
 
 Art by [Lius Lasahido](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Lius+Lasahido%22%5D)
 
@@ -287,7 +287,7 @@ Silumgar's clan still relies on the magic of necromancy and other offshoots of t
 
 **Marang River Fortress.** The seat of Silumgar's power is the Marang River Fortress, where the jungle meets the mountains. Only a small, steep pass separates his domain from the lands of the dragonlord Kolaghan. Here, snowmelt from the mountains creates the great Marang River. Silumgar's dragons and restless dead patrol this place day and night. The dragonlord sleeps here, but his slumber is rarely sound.
 
-![](http://media.wizards.com/2015/images/daily/cardart_11EjfAs338.jpg)
+![](https://i.ormos.uk/e7/a6/e7a60bba4aac478a77de2ddeeb49c40b4cdde6c60b13b653d7c47e63f9191f65.jpg)
 
 Art by [Jack Wang](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jack%20Wang%22%5D)
 
@@ -309,6 +309,6 @@ Art by [Jack Wang](https://web.archive.org/web/20150311000000/http://gatherer.wi
 
 But dead is not gone in the Silumgar clan. The dragonlord recognized Sidisi's ruthlessness as a potent weapon, so he had her raised as an intelligent undead servant, one he could more closely control. In her life after death, Sidisi has been able to rally the naga and gain the allegiance of a large number of sibsig zombies. For now, she sits on the leverage she has attained; for now, she remains loyal to Silumgar.
 
-![](http://media.wizards.com/2015/images/daily/cardart_iqoLrArZRP.jpg)
+![](https://i.ormos.uk/df/95/df95f66cde75d76ac0be0802d52ef97382b9dc637f35bf2a29aa50bb2d3ac783.jpg)
 
 Art by [Min Yum](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Min%20Yum%22%5D)

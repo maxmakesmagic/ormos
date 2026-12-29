@@ -60,7 +60,7 @@ While a large number of teams took the easy way out and decided to run some vers
 
 The Danes found a way to avoid Eldrazi Ramp too. They brought White-Black Tokens, and paired it with Atarka Red. This allowed them the luxury of running one of the greediest decks in the format: 4-color Rally had recently brought three Scandinavians into the Top 8 at Grand Prix Brussels, including Martin Müller who was happy to be again playing it here.
 
-![](http://media.wizards.com/2015/events/2015wmc/r4_brazil_denmark.jpg)  
+![](https://i.ormos.uk/6e/cc/6ecc8bbf59d1f26f892aa6245ea1260a742cbc4a5a55be982a60340a4abe2106.jpg)\
 *The behemoth Brazil matched up against the defending champion team Denmark in the first round of Team Unified Standard.*
 
 Because of the unique structure of the World *Magic* Cup, the teams' 3-0 records meant that a win in this round would almost guarantee advancement to the second day of competition.
@@ -71,7 +71,7 @@ Dang kept a hand with [Duress](https://web.archive.org/web/20151211000000/https:
 
 Esper Berthoud's progress was hardly impaired by the [Duress](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress). After two Abbots, one [Titan's Strength](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titan%27s+Strength), and a [Dragon Fodder](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Fodder), Dang was already in deep trouble. His [Secure the Wastes](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Secure+the+Wastes) provided insufficient protection against Esper Berthoud's onslaught and his own deck failed to cooperate, stubbornly refusing to give Dang much needed business spells.
 
-![](http://media.wizards.com/2015/events/2015wmc/r4_dang.jpg)  
+![](https://i.ormos.uk/d9/67/d96785488baf19fd1e429b21b8f942ff2acb02b08ec618cd77297ef790119254.jpg)\
 *Pro Tour Dragons of Tarkir champion Martin Dang was on the back foot all match against Lucas Esper Berthoud*
 
 In the second game, Dang was first into the fray with a [Knight of the White Orchid](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+White+Orchid) on turn two, while Esper Berthoud was taking it more slowly. Still, a couple of turns later, Dang and his token deck were actually being "out-tokened" by [Dragon Fodder](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Fodder) and [Hordeling Outburst](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst).
@@ -104,7 +104,7 @@ Curiously repeating the beginning of the match between Dang and Esper Berthoud, 
 
 Abbot of Kreal Keep remained Larsen's only creature for too long—and simultaneously didn't stick around long enough. After [Foul-Tongue Invocation](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foul-Tongue+Invocation), Damo da Rosa was still at a healthy 15 when the [Dragonlord Ojutai](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) he had revealed earlier began attacking. Larsen died with two copies of [Become Immense](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Become+Immense) still in hand.
 
-![](http://media.wizards.com/2015/events/2015wmc/r4_larsen.jpg)  
+![](https://i.ormos.uk/07/18/0718d397528cd7f743d9def79814271bf3546f7f609ba35b967c409604bfed39.jpg)\
 *Larsen puts up a fight against one of the world's very best.*
 
 The revenge was swift. [Monastery Swiftspear](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) came down on turn one, [Chandra, Fire of Kaladesh](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Fire+of+Kaladesh)'s spark ignited on turn four. There also was an [Atarka's Command](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atarka%27s+Command) involved at some point, but this was a blink-and-you-miss-it affair and there were two other games still going on at the time.

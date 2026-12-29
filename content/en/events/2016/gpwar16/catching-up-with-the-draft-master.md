@@ -58,7 +58,7 @@ A few weeks ago Márcio Carvalho took his second Grand Prix titles by winning Gr
 
 "To be honest, I don't play that much Standard. I should play more and I think my deck choices at Pro Tours have been a bit off because of it," he said.
 
-![](http://media.wizards.com/2016/events/gpwar16/gpwar16-Carvalho2.jpg)  
+![](https://i.ormos.uk/7d/10/7d103fdb983ed17efef670e21cb2f280b82862e892ad98b8065332cbe1ffd243.jpg)\
 *Márcio Carvalho* 
 
 At Pro Tour *Kaladesh* he chose to play a combo deck based on [Aetherworks Marvel](https://web.archive.org/web/20161029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel). A deck that seemed powerful at the time, but in hindsight Carvalho said he'd rather have played another deck. 
@@ -71,7 +71,7 @@ Márcio Carvalho has been a staple at the European Grand Prix Scene in what seem
 
 When talking to Márcio Carvalho about his previous accomplishment it's quite clear that one of them stands out above the other – making the finals at this years World Championship.
 
-![](http://media.wizards.com/2016/events/gpwar16/gpwar16-Carvalho-WMC.jpg)
+![](https://i.ormos.uk/73/6f/736fc6cbd0e4bc02d448e23ab22633e329db817c8e3147c4e60ca2c6fcd9506b.jpg)
 
 "When I was a kid I always wanted to win the World Championships. And when I made Top 8 in Yokohama in 2005 and lost in the quarter-finals I was devastated. The year after that I lost the last round playing for another chance in the Top 8. After that they took away Worlds and I thought I would never have a chance again to play for a chance to be the World Champion," said Carvalho.
 
@@ -93,7 +93,7 @@ After being disqualified at World *Magic* Cup in 2014 for presenting an illegal 
 
 Regardless of what people might think of his past, one thing that can't be argued is his present. When Carvalho won Grand Prix London two weeks ago it was his first title since Grand Prix Lisbon in 2005 and a 11 years wait was finally over.
 
-![](http://media.wizards.com/2016/events/gpwar16/gpwar-London-Top-5-Moments1.jpg)
+![](https://i.ormos.uk/44/94/44948529f204189bbdaab99c330361342219e314ccc3555ba89ede96e299b05e.jpg)
 
 "I was tired of not winning my Top 8's. I could have won four or five Grand Prix by now, but I was always losing in the semis or the quarters. This time I really wanted a win, since the last one was such a long time ago. So it was a special win, and it was Limited. And going 9-0 in draft on Day Two was a sweet cherry on top". 
 
@@ -105,7 +105,7 @@ With his success the last year Carvalho is getting acknowledgment as one of the 
 
 "I think I'm a really intuitive player. I do a lot of out of the box-play and I play different against every opponent. I read my opponents and play accordingly, which is something that I don't think a lot of players do. Most people think that the same play is the best against everyone, which I don't think is true, especially in draft. Against some players you can bluff more and against some players you get a feeling for how they play around tricks in the format and you have to constantly adjust."
 
-![](http://media.wizards.com/2016/events/gpwar16/gpwar16-Carvalho3.jpg)
+![](https://i.ormos.uk/95/82/95823295469199414960a259384f6973da85ae2953afc9b8281e2d161be994d9.jpg)
 
 No player is without weaknesses though, and Márcio Carvalho said he has a pretty major one. 
 

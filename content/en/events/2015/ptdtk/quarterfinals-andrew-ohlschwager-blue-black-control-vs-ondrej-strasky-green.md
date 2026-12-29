@@ -66,7 +66,7 @@ As the players were preparing for the match, they discussed how their tournament
 
 The decks squaring off here couldn't have been more different, but they had one thing in common, as both featured a small splash for one of the new set's signature Dragons. Ondrej Strasky was playing a Green Devotion deck with four copies of Dragonlord Atarka. Ohlschwager had brought Blue-Black Control with two copies of [Dragonlord Ojutai](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai).
 
-![](http://media.wizards.com/2015/events/ptdtk/qf_ohlschwager_strasky.jpg)  
+![](https://i.ormos.uk/77/37/7737a384e75d3af987e994452fdd0c5eea5403ae03857d3de8697b7beee2db6c.jpg)\
 *Andrew Ohlschwager's Dragon-centric strategy had permission and some power, but Strasky's Devotion deck was capable of some real scary stuff.*
 
 # The Games
@@ -79,7 +79,7 @@ A pair of Mystics followed; one a replacement [Elvish Mystic](https://web.archiv
 
 Ohlschwager had [Hero's Downfall](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) for Surrak. However, [Rattleclaw Mystic](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rattleclaw+Mystic) was bestowed a [Boon Satyr](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Satyr) and put Ohlschwager at 3 anyway. When the 6/2 [Rattleclaw Mystic](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rattleclaw+Mystic) next attacked, it was blocked by [Dragonlord Ojutai](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai), leaving Strasky with one [Boon Satyr](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Satyr) and one [Elvish Mystic](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) soon to be joined by [Polukranos, World Eater](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater).
 
-![](http://media.wizards.com/2015/events/ptdtk/qf_strasky.png)  
+![](https://i.ormos.uk/5f/e5/5fe5f0cd2a064cb429460ebcfaac61b9617f4ea003b21fc2499a201271cb4871.png)\
 *Strasky deck can be a real boon for his win record, and a real bane for his opponents.*
 
 Desperate for answers, Ohlschwager cast [Anticipate](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anticipate), looking for something, [Crux of Fate](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crux+of+Fate) preferably. He didn't have it and conceded the game.
@@ -92,7 +92,7 @@ In the second game, Strasky once again had the turn one [Elvish Mystic](https://
 
 [Surrak, the Hunt Caller](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surrak%2C+the+Hunt+Caller) entered the fray to put Ohlschwager at 9. Sacrificing a [Polluted Delta](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polluted+Delta) brought him to 8, but also allowed him to activate [Perilous Vault](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Vault). With the battlefield wiped clean, the game now entered a stretch where Strasky would cast some threat and Ohlschwager always immediately removed it.
 
-![](http://media.wizards.com/2015/events/ptdtk/qf_ohlschwager2.png)  
+![](https://i.ormos.uk/64/10/641014df5933e46ef88f798d5cd8a4c1a76a639c97da1195e8a227b304ca9dcd.png)\
 *Ohlschwager's deck of choice are like walking on a tight-rope. One mis-step with sequencing spells, and it's game over.*
 
 It looked as if Strasky was out of threats when he finally passed his turn without play, but sure enough, Strasky had [Boon Satyr](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Satyr) to cast at the end of Ohlschwager's turn, and followed it up with [Surrak, the Hunt Caller](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surrak%2C+the+Hunt+Caller). Ohlschwagger had [Hero's Downfall](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) for the latter. Nevertheless, he fell to 4.

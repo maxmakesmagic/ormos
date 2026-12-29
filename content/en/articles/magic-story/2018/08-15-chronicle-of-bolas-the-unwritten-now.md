@@ -152,7 +152,7 @@ Her head began to ache. When she squeezed her eyes shut, pale ghostly shapes flo
 
 She raised an eyebrow. "He taught the skill to the shamans among our ancestors."
 
-![](https://media.wizards.com/2018/images/daily/cardart_DTK-Shaman-of-Forgotten-Ways.jpg)
+![](https://i.ormos.uk/78/aa/78aaacd6693191904c3caf99c3ece6510c0e601eda776e4603c63f8aa641cb77.jpg)
 
 [Shaman of Forgotten Ways](https://web.archive.org/web/20180815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaman+of+Forgotten+Ways) | Art by: [Tyler Jacobson](https://web.archive.org/web/20180815000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BTyler%5D+%5BJacobson%5D)
 
@@ -192,7 +192,7 @@ Naiva scrubbed tears from her cheeks, hating how they made her feel. "You were h
 
 "I do not believe Bolas can destroy the hedrons. Even if he can, if he destroys the hedrons, then the essence of Ugin will be obliterated. If his essence is destroyed, then even if the rock of Tarkir remains, it will no longer have a soul. That will be the death of our people and all of Tarkir. Even the dragons. As much as I hate the dragons, I love my people more. I do not want them to perish, even if it means saving the dragons."
 
-![](https://media.wizards.com/2018/images/daily/cardart_FRF_Crucible-of-the-Spirit-Dragon.jpg)
+![](https://i.ormos.uk/83/3c/833c06183bee85d6c1dfb3bbc488ecf6c07526e7e151806ff4b64297283cd340.jpg)
 
 [Crucible of the Spirit Dragon](https://web.archive.org/web/20180815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+the+Spirit+Dragon) | Art by: [Jung Park](https://web.archive.org/web/20180815000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BJung%5D+%5BPark%5D)
 
@@ -222,7 +222,7 @@ Although this realm is perfectly created for meditation, although he has rested 
 
 He should never have left the birth mountain, yet he hadn't fled Dominaria on purpose. The spark had taken him unawares. It had flung him outward like a fish hooked and hauled out of the water, the only home it had ever known, to be thrown onto unfamiliar shores. He hadn't understood what happened until he'd landed on Tarkir, and then the sense of belonging and connection he'd felt for Tarkir had kept him preoccupied for far too long.
 
-![](https://media.wizards.com/2018/images/daily/cardart_KTK_Seek-the-Horizon.jpg)
+![](https://i.ormos.uk/16/51/16514dd394fa1d4dd75487b7a6109147ef9eb66fa787177ad75982d1f2f0ecaa.jpg)
 
 [Seek the Horizon](https://web.archive.org/web/20180815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seek+the+Horizon) | Art by: [Min Yum](https://web.archive.org/web/20180815000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BMin%5D+%5BYum%5D)
 
@@ -256,7 +256,7 @@ Nicol plunges toward the water, claws out. As Ugin dodges, he raises a dense fog
 
 Wingbeats carry Nicol aloft again. He begins to circle as the haze slowly dissipates. "Ugin! Don't be too much of a coward to admit your treachery. I'll have my revenge either way."
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_mJWc6aRUNF.jpg)
+![](https://i.ormos.uk/5e/cc/5ecc055df4ae73e2c55907210efcd32b7fc665246c22b3b4dd9ebb8e65a0db06.jpg)
 
 [Nicol Bolas, the Ravager](https://web.archive.org/web/20180815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+the+Ravager) | Art by: [Svetlin Velinov](https://web.archive.org/web/20180815000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BSvetlin%5D+%5BVelinov%5D)
 
@@ -294,7 +294,7 @@ He knows what he must do. Nicol will never stop pursuing him, not unless he thin
 
 He planeswalks back to the Meditation Realm, where he waits, floating above the still waters, or perhaps his reflection floats, looking down on himself. He is exhausted yet buoyed up by new strength, by a surety that he will reject what Nicol has become.
 
-![](http://media.wizards.com/2017/images/daily/v4kIREZLFG.jpg)
+![](https://i.ormos.uk/80/09/8009c0f367b24229dea0cd293aa115835b68f6a49d53d29a5ef203064ef20755.jpg)
 
 [Pools of Becoming](https://web.archive.org/web/20180815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pools+of+Becoming) | Art by: [Jason Chan](https://web.archive.org/web/20180815000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BJason%5D+%5BChan%5D)
 
@@ -326,7 +326,7 @@ The dragon floats above the dry seabed beneath the luminous sky.
 
 He sweeps his gaze across the fractured realm and its barren, broken landscape. This manner of destruction is the promise Bolas has made; it is what Bolas wants for anything or anyone who defies him. Someone must stand against him, someone who knows him well enough to defeat him. And Bolas is not the only threat against the Multiverse.
 
-![](https://media.wizards.com/2018/images/daily/cardart_M19_Apex-of-Power.jpg)
+![](https://i.ormos.uk/50/d2/50d2bd298f59906326ead456bf01ff6aae1bbb10e73162d9087455dd0745dd80.jpg)
 
 [Apex of Power](https://web.archive.org/web/20180815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Apex+of+Power) | Art by: [Svetlin Velinov](https://web.archive.org/web/20180815000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BSvetlin%5D+%5BVelinov%5D)
 
@@ -364,7 +364,7 @@ In a great city of glass and stone, a winged creature with the bearded face of a
 
 "Ugin, my friend, welcome to my newest home. What brings you to this plane?"
 
-![](https://media.wizards.com/2017/images/daily/cardart_RIX_Azor-the-Lawbringer.jpg)
+![](https://i.ormos.uk/a5/89/a5899da877671212257d4b0523d0fa437d2e24204615a789dc52e3a673725e9c.jpg)
 
 [Azor, the Lawbringer](https://web.archive.org/web/20180815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azor%2C+the+Lawbringer) | Art by: [Ryan Pancoast](https://web.archive.org/web/20180815000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BRyan%5D+%5BPancoast%5D)
 
@@ -426,7 +426,7 @@ Speaking in a rush, one picking up when the other paused to catch her breath, th
 
 "The Spirit Dragon has not forgotten Tarkir. We have a chance to deflect Bolas. One desperate chance. I will take it."
 
-![](https://media.wizards.com/2018/images/daily/cardart_FRF_Ugin-the-Spirit-Dragon.jpg)
+![](https://i.ormos.uk/b4/31/b43108902fd069050ddd439b99b553c5acd7992b566c13d882353a13505407c2.jpg)
 
 [Ugin, the Spirit Dragon](https://web.archive.org/web/20180815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon) | Art by: [Raymond Swanland](https://web.archive.org/web/20180815000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BRaymond%5D+%5BSwanland%5D)
 
@@ -486,7 +486,7 @@ Sparks flashed along the ground in a warning cast of deadly rain. "Of course he 
 
 "Why do you lie?" the dragon cried. "I saw him fall! I saw his body hit the ground. Your own granddaughter confirmed it. Little Naiva, is it not true? Ugin is dead!"
 
-![](https://media.wizards.com/2018/images/daily/cardart_KTK_Tomb-of-the-Spirit-Dragon_Crop.jpg)
+![](https://i.ormos.uk/dd/68/dd68d2b3816682ce0de31c3212dcc07575e55c9a99502a1bd1f4c1e9dc3df5c3.jpg)
 
 [Tomb of the Spirit Dragon](https://web.archive.org/web/20180815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tomb+of+the+Spirit+Dragon) | Art by: [Sam Burley](https://web.archive.org/web/20180815000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BSam%5D+%5BBurley%5D)
 
@@ -522,7 +522,7 @@ Her fingers touched the grainy rock shield, ready to shove it aside.
 
 Baishya's voice slapped her like a chilling wind. "Maybe I don't want to hunt. Maybe nothing you offer tempts me, because from everything I've heard, you're stuck in the past, circling around and around your rivalry with Ugin—"
 
-![](https://media.wizards.com/2018/images/daily/cardart_M19_Nicol-Bolas-the-Arisen.jpg)
+![](https://i.ormos.uk/d3/c4/d3c49fbfc350fc0def0c2523c6b11b6da5fe5a468b1879d7602481d70dc1a1fd.jpg)
 
 [Nicol Bolas, the Arisen](https://web.archive.org/web/20180815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+the+Arisen) | Art by: [Svetlin Velinov](https://web.archive.org/web/20180815000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BSvetlin%5D+%5BVelinov%5D)
 
@@ -572,7 +572,7 @@ Scarcely able to breathe for the dust in her lungs and the hope choking her hear
 
 "You used your magic to hold off the rocks!" she cried, because it was the only thing she could think of to say. Tears cut trails down her dust-smeared, blood-streaked face.
 
-![](https://media.wizards.com/2018/images/daily/cardart_FRF_Temur-Runemark.jpg)
+![](https://i.ormos.uk/0c/d3/0cd3fd255062473f137b0f487ae19fd24f0a75a09f581e1de39a244ccecb6bda.jpg)
 
 [Temur Runemark](https://web.archive.org/web/20180815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Runemark) | Art by: [Chris Rallis](https://web.archive.org/web/20180815000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BChris%5D+%5BRallis%5D)
 
@@ -644,7 +644,7 @@ Just as Naiva started to ask what the organs would be used for, Baishya interrup
 
 "Not only for dragons, since I met a Planeswalker before you were born. He seemed in most ways as human as you or me, and was especially disrespectful and a bit tedious when he whined and begged," said Grandmother with a cough of displeasure.
 
-![](https://media.wizards.com/2018/images/daily/cardart_M19_Sarkhan-Fireblood.jpg)
+![](https://i.ormos.uk/f9/52/f952aaf9e755f31bc20de6da35ec647607a60f7ade7b1f70bdd9c0b4cbcae5b9.jpg)
 
 [Sarkhan, Fireblood](https://web.archive.org/web/20180815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan%2C+Fireblood) | Art by: [Grzegorz Rutkowski](https://web.archive.org/web/20180815000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BGrzegorz%5D+%5BRutkowski%5D)
 
@@ -682,7 +682,7 @@ Baishya nudged Naiva and whispered, "I told you Grandmother took him into the tr
 
 "With care, it can be dug free. Baishya, you must see if Ugin will continue to communicate with you through the ocean of memories. Fec will record whatever you see. All that he carves will be stored here with the rest of our hidden stories. Naiva will hunt for you, and keep you safe."
 
-![](https://media.wizards.com/2018/images/daily/cardart_M19_Highland-Game.jpg)
+![](https://i.ormos.uk/ad/45/ad4592d55ebdc1e539a08468b53665d618f02a96e013d0e0cbf53c094f1b2d41.jpg)
 
 [Highland Game](https://web.archive.org/web/20180815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Highland+Game) | Art by: [John Severin Brassell](https://web.archive.org/web/20180815000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BJohn%5D+%5BSeverin%5D+%5BBrassell%5D)
 

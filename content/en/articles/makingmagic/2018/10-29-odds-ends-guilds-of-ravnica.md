@@ -95,7 +95,7 @@ With that out of the way, let's get to the questions.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/W5raPp3xbS.jpg)
+![](https://i.ormos.uk/79/21/792125c6a6db36c03aadc9603b6c25a09eea80d569b2fcabfef185e41063ee9d.jpg)
 
 The third trip to Ravnica was basically planned as soon as *Return of Ravnica* block came out to a huge positive fan reaction. Our job is to put out sets you all want to play. Ravnica is a fan favorite and is, statistically speaking, the most popular world we've ever made. The mix of guilds, multicolor cards and hybrid mana, the city tropes and the characters, and all the rest combine to make something players are happy with every time we visit it.
 
@@ -105,7 +105,7 @@ If or when we make a fourth visit will be heavily influenced by what happens to 
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/wVFKYs10Px.jpg)
+![](https://i.ormos.uk/55/42/55428f2896b06b9733bd03148c2896f0c47f6de25f3506c88942f5490d69d2b1.jpg)
 
 We're conscious when we make any design what impact it will have on our digital products (*Magic: The Gathering Arena* and *Magic: The Gathering Online*). Nothing is strictly off limits, but certain choices come with ramifications that we take seriously. I'll put these concerns into three categories. Category One is what I'll call "The Little Stuff." For example, we think about how many clicks a card will take when used. If we can have a similar effect with fewer clicks, we'll often consider changing the card to that. We also think about the opportunities for misclicks and decide how often we expect a card to be used in another fashion. If we feel its alternate-use case is small enough and the misclicks we'll be damaging enough, we'll consider restricting what the card can affect.
 
@@ -117,7 +117,7 @@ Category Three is what I'll call "Best-of-One Issues," and it applies mainly to 
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/WtohwetIQd.jpg)
+![](https://i.ormos.uk/29/f5/29f5cb0022647e10a26d5f08bcfa77bb1bb67380efe9b424c8ee3c98c264239f.jpg)
 
 My best guess is that the normal mail is handled by the Azorius, but if you have a special delivery that you don't want anyone knowing about, Dimir's your guild.
 
@@ -127,7 +127,7 @@ Package mysteriously shows up in your house? Dimir.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/eM49FkE2gi.jpg)
+![](https://i.ormos.uk/cb/ea/cbea11c7cfbfe836fce5a5df5720d9dd3927aa5c2142389f9df7565742f1f94e.jpg)
 
 Set Design had two choices. They could put in green self-milling (something green doesn't do often, but we tend to put into graveyard-focused sets) and then cost the undergrowth cards around those cards, or they could let players get their creatures to the graveyard through combat, sacrifice, and discard, and cost accordingly. The former ended up making the Golgari strategy only work efficiently if you got access to the self-milling cards, as the undergrowth cards were costed assuming you had. The latter allowed Play Design to be more aggressive when costing undergrowth and made for better gameplay. It also meant that surveil was able to play a more integral role in the Golgari decks and helped encourage the splashing of blue.
 
@@ -135,7 +135,7 @@ It's important to note that one of the ways of balancing themes in a set is bein
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/isaAlYFMfB.jpg)
+![](https://i.ormos.uk/24/7b/247b8a4235236556e74e2424dc5f16d6bd0f56185fac1438e249fdf7738ec1d9.jpg)
 
 Players have always related to color more so than any other component in *Magic*. My best guess is because color means something on a deeper level. Colors represent philosophies, ideals, ways of looking at life. They speak on a subconscious level that rings true. *Ravnica: City of Guilds* was the first time we took color combinations and gave them faction identities. Two colors seem to be the right mix where there's enough differentiation to be distinct but not too much that it muddies what the faction stands for.
 
@@ -151,7 +151,7 @@ Factions have proven a potent design component (especially color-based factions)
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/tbiIE9uqX1.jpg)
+![](https://i.ormos.uk/6f/ac/6fac31ce215c3ead1270e87f7ca6853c4de67419f35640409de2d7a36717f9a7.jpg)
 
 The Izzet mechanic we handed off from Vision Design to Set Design was called "jewel." It went on any instant or sorcery. After the card resolved, it got exiled. Then, whenever you cast another instant or sorcery, you could play the first card for free from exile. The idea behind it was that we built smaller effects that comboed together to do cool things. We wanted the mechanic to capture the sense of creativity that is such a strong part of the Izzet philosophically but has never really shown up on its mechanics.
 
@@ -159,55 +159,55 @@ Set Design found the free second cast a problem, so they changed it to have a co
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/mWdg1ZjkEc.jpg)
+![](https://i.ormos.uk/9c/28/9c280567e40ab4aef0686bb45fa8cca9b1488a9f366665d7ea36fffacd06e764.jpg)
 
 I believe the creative team is experimenting with how much humor to have in the game, through names, flavor text and card concepting. The general consensus is *Magic* can be a bit higher than it has been, but I'm not sure what exactly the right level is going to end up at. Ravnica is definitely a world that's ripe for humor, so don't necessarily expect that every future world will be at this level.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/cTBXGBrhDs.jpg)
+![](https://i.ormos.uk/be/eb/beeb6beb48b949cfb1a39ff01e96f17ba630b807aa7ce74520bfc8fd7c0b59dc.jpg)
 
 That was never considered because one of our rules is that in Standard-legal sets, we don't reference components that won't work within Standard. We've learned through the years that players are bad at ignoring components on a card, so we try not to include rules text that players are supposed to ignore. That doesn't mean we can't have things that don't work better in a certain format. They just have to work in Standard. This allows us to make cards that play better in multiplayer, for instance, yet still include them in booster packs. Things specifically for other formats (using rules text that doesn't make sense in Standard) are reserved for supplemental products dedicated to that format. For example, if we want to reference something being able to be a commander, we put that in a *Commander* product.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/3d39K8QBxq.jpg)
+![](https://i.ormos.uk/3e/80/3e8054b569e6394f7805ad45a7a9c18771500839038f0bb74c4c6a9f68840f4b.jpg)
 
 Because it's an effect that can be done at uncommon. Uncommon can have both repeatable draw and repeatable discard. Also, by making it uncommon, it becomes a draft-around card that can encourage players to draft a surveil deck.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/KDrFE9e74F.jpg)
+![](https://i.ormos.uk/7d/91/7d91fe7157585da69fcf958b5b8c461243a238986c12e57564db58637530fd37.jpg)
 
 We've already seen it outside of green and white. Convoke was in *Magic 2015* and showed up in all five colors. Will we see it in the future in other colors? Most likely. The mechanic is popular and has a deep design space, making it likely to return outside of Ravnica.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/TlCXTjsi80.jpg)
+![](https://i.ormos.uk/1f/17/1f175f7abb8d7d8bcbe441391bf8bd4bf01d0fb2258a468353ea98e3b222b34c.jpg)
 
 Nicol Bolas's color identity is blue-black-red, and we already know that Selsenya is not one of the guilds under his thumb (possibly metaphorically as I'm not sure if Dragons have thumbs). This means that, by definition, every guild under his influence will have at least one color in common as the other nine guilds all do.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/iAAPVJTM4j.jpg)
+![](https://i.ormos.uk/d4/a9/d4a9ee1c94ed62903c73683a3118fbcecef5e0a1e443426572f6c82a6cc6bb87.jpg)
 
 The biggest difference has to be the tone. Making this part of the larger story adds Bolas to the mix, and his influence is felt throughout all ten guilds as each struggles with whether they're going to ally with him. Although five fall under his influence, the other five still struggle internally with pro-Bolas elements. This tone was matched in the art direction—it's fall and rainy and dark, and the overall mood is one of suspicion and distrust. The mechanics definitely try to match that tone, but the flavor carries the burden of it.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/IVzGewweqd.jpg)
+![](https://i.ormos.uk/21/25/2125d8d88e8205254a8427f541ade75eb3bcfe22dca9f0acddb11a8f1269a48e.jpg)
 
 *Magic* just turned 25 years old. Every year, we put out four Standard-legal sets and numerous supplemental products. It's very important that we make sets feel different from one another. This means whenever possible, we lean into doing things that can only be done in the set you're making. Ally-color sets and enemy-color sets are something we can do outside of Ravnica (see *Invasion*, *Planeshift*, *Apocalypse*, *Shadowmoor*, *Eventide*, *Dragons of Tarkir*, and *Unstable*). A set that mixes and matches various two-color combinations is much harder to do, so we purposefully avoid dividing Ravnica sets by ally and enemy, and allow other divisions the chance to get their time in the sun.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/yC64cYbr1G.jpg)
+![](https://i.ormos.uk/8f/bc/8fbc5f04f7e3c4eade754a489bf2b002ef8574d68046425b8d25aaeb8079f884.jpg)
 
 It wasn't anything nefarious, and Weirds still exist on Ravnica. It was just a case of the numbers not working out. Izzet, being the two spell colors, had the fewest number of creatures to begin with, and there just wasn't a creature that seemed like a perfect fit for a Weird at the time. (Yes, with 20/20 hindsight, maybe Runaway Steam-Kin could have been a Weird.)
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/hCChnp6zyX.jpg)
+![](https://i.ormos.uk/a6/86/a686444a4a609dbe11d088f57d2d7ba91468345878b90aebb2fef4f1cad649ba.jpg)
 
 We looked at splice for Izzet (using splice onto instants and sorceries instead of splice onto arcane). We considered unearth for Golgari. We talked about battlecry for Boros. We handed over a tweaked ninjutsu for Dimir. Ironically, Selesnya was the one guild we didn't think about a repeat mechanic for in Vision Design.
 

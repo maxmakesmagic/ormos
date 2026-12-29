@@ -76,7 +76,7 @@ Though the deck's namesakes were the cards [Cartel Aristocrat](https://web.archi
 
 "I have no idea," Scott-Vargas said. "We *did* build that deck, but it did not make it out of the 'Sharpie stage', let's just say that." He clarified, "I'm not saying the deck's bad, we were just never in a spot that we thought to work on it more."
 
-![](http://media.wizards.com/2016/events/ptsoi/r6_finkel_lsv.jpg)  
+![](https://i.ormos.uk/7c/cc/7cccda21fe3dbfc8ad9e04edc08c2e7e1c868770826196d933fdfc202af03a74.jpg)\
 *Two Hall of Famers are also two of the most comfortable players under the feature match lights.*
 
 Though at first glance, it might look like the [Languish](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish) deck would obliterate the 1/1-creature deck, [Zulaport Cutthroat](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zulaport+Cutthroat), instant-speed [Collected Company](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company), and other built-in resilience could allow Scott-Vargas to have the edge.
@@ -89,7 +89,7 @@ On successive turns, Finkel took a [Nantuko Husk](https://web.archive.org/web/20
 
 Though those plays slowed Scott-Vargas considerably, Finkel had drawn nothing but land. Now the little 1/1s that weren't important enough to take—three [Elvish Visionary](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Visionary)—had been cast and were all attacking. The straight Visionary beats took Finkel to 14 life. Once Scott-Vargas added [Catacomb Sifter](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catacomb+Sifter), [Duskwatch Recruiter](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskwatch+Recruiter), and [Zulaport Cutthroat](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zulaport+Cutthroat) (thanks in part to [Collected Company](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company)), he became basically [Languish](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish) proof.
 
-![](http://media.wizards.com/2016/events/ptsoi/r6_finkel.jpg)  
+![](https://i.ormos.uk/8c/0c/8c0cfcaafbe5cf92b481294afd68301aca7afee190ac21570adc9a8b9211b175.jpg)\
 *Finkel's Black-Green deck goes long with [Dark Petition](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Petition) and [Seasons Past](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seasons+Past).*
 
 Even when the Cutthroat was killed and the board subsequently wiped by [Languish](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish), Scott-Vargas reloaded with ease. He had been refilling his hand with the Visionaries already, and his [Blisterpod](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blisterpod) left behind a Scion. Finkel was at 7 life with had nothing but land left in his hand. He was hobbling along on [Hissing Quagmire](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hissing+Quagmire)s, that were taking out a 1/1 each attack step.
@@ -100,7 +100,7 @@ Unlike before the match began, during sideboarding, the two were silent. They we
 
 Sadly, the second game was very similar to the first. Opposite in nature, but similar in result. This game Finkel kept a two-land hand. He was on the draw, and the hand was chock full of goodness, but all his spells started at three. Things like [Read the Bones](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Read+the+Bones), [Ruinous Path](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruinous+Path), [Languish](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish) were all staring at back at Finkel with dispassionate, cardboard glares.
 
-![](http://media.wizards.com/2016/events/ptsoi/r6_lsv.jpg)  
+![](https://i.ormos.uk/8a/37/8a37895151b320e9c10cfb2019f7e466e4a96908419cdb1387ede2fd3af5b7b6.jpg)\
 *Scott-Vargas's Black-Green deck goes wide and hits hard with lots of small creatures and [Nantuko Husk](https://web.archive.org/web/20160422000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk).*
 
 Scott-Vargas did exactly as his deck usually does, casting a bunch of little dudes. Finkel did something different than his deck usually did. He not play lands, then discarded on his end step.

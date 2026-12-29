@@ -58,32 +58,32 @@ As I'm sure you're all aware now, *Battle for Zendikar* boosters very occasional
 
 While some players were reluctant to appear in the coverage, hunkering over their "preciouses" and glaring at me (not really, they were mostly quiet and reserved) others were thrilled to have the opportunity to share their good fortune with you all.
 
-![](http://media.wizards.com/2015/events/gpsyd15/GPSydney_D1_Exp_Wilson.jpg)  
+![](https://i.ormos.uk/38/c3/38c3060e432d826c37b735eacce195af33d8cd38565ed04ef275b1bdfde614ba.jpg)\
 *Stephen Wilson*
 
 Brisbane's Stephen Wilson was the first to raise his hand, opening a [Polluted Delta](https://web.archive.org/web/20151010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polluted+Delta). Stephen's been playing *Magic* since Legends, which is over 20 years. There are players in this tournament who haven't even been alive that long.
 
-![](http://media.wizards.com/2015/events/gpsyd15/GPSydney_D1_Exp_Seaton.jpg)  
+![](https://i.ormos.uk/8b/23/8b23655a51e4d2cbea67b1e89001190d2d1441cd289db9ab47cea237938c5bcb.jpg)\
 *Traci Seaton*
 
 Traci Seaton from Christchurch was next, with a [Canopy Vista](https://web.archive.org/web/20151010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canopy+Vista) Expedition, as well as a regular *Battle for Zendikar* [Canopy Vista](https://web.archive.org/web/20151010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canopy+Vista). Traci and I used to Judge events together when I lived in New Zealand 7 years ago, and somehow always manages to end up in my coverage. I don't know how she pulled off this time, though.
 
-![](http://media.wizards.com/2015/events/gpsyd15/GPSydney_D1_Exp_Franklin.jpg)  
+![](https://i.ormos.uk/7a/8e/7a8ef847684f6c6b0f0cd6c0b6cb4a8f071a188c841431b897878ad874c1168d.jpg)\
 *David Franklin*
 
 David Franklin from Canberra was next, with an [Overgrown Tomb](https://web.archive.org/web/20151010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Tomb). David has recently returned to the game, and keeps mistaking me for a friend of his from Queensland called Kieran. Seriously David, I'm not Kieran.
 
-![](http://media.wizards.com/2015/events/gpsyd15/GPSydney_D1_Exp_Hanna.jpg)  
+![](https://i.ormos.uk/b9/64/b96438836bc05516f2cb489495b4c6727fd742de749e84c5c55a0ec77d33b0a2.jpg)\
 *Clinton Hanna*
 
 Sydney's Clinton Hanna had the biggest grin on his face when I found him, and was mostly chuffed with this [Stomping Ground](https://web.archive.org/web/20151010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground)s. Clinton started playing with *Onslaught*, so maybe he was hoping for a [Wooded Foothills](https://web.archive.org/web/20151010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wooded+Foothills) instead.
 
-![](http://media.wizards.com/2015/events/gpsyd15/GPSydney_D1_Exp_Grimmer.jpg)  
+![](https://i.ormos.uk/e9/e8/e9e8279c88446b652d7eaf82a0903f768e34c09b7434fad1054f39e52e954408.jpg)\
 *Jasper Grimmer*
 
 Jasper Grimmer has travelled all the way from Germany, and opened a [Breeding Pool](https://web.archive.org/web/20151010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breeding+Pool) for his efforts. Jasper was seated when I found him, but this photo doesn't do justice to just how tall he was once he stood up. I mean, he's probably still that tall. He was like, six foot eleventy or something.
 
-![](http://media.wizards.com/2015/events/gpsyd15/GPSydney_D1_Exp_Krause-Heuer.jpg)  
+![](https://i.ormos.uk/b5/09/b509a4e6c0e62a3a42955200f6cf2ec6fe9a07262e348f4582f4c6c79fae9b4b.jpg)\
 *Chris Krause-Heuer*
 
 Lastly, Chris Krause-Heuer from Bathurst approached me after round 1, after opened a [Godless Shrine](https://web.archive.org/web/20151010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godless+Shrine) and (I guess) just not being loud enough in a room with over a thousand people.

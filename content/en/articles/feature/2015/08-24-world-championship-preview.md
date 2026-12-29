@@ -104,7 +104,7 @@ Martin Dang—Dang the Dane claimed the title at Pro Tour *Dragons of Tarkir*, a
 
 Joel Larsson—The immaculately presented Larsson turned second into first by going one better than his finish at Pro Tour *Gatecrash* in 2013, taking the trophy at Pro Tour *Magic Origins* in Vancouver. Close to the scene of that wondrous triumph, can the Swede keep on winning against the best?
 
-![](http://media.wizards.com/2015/images/daily/FEAT_HAGON20150824_first.png)
+![](https://i.ormos.uk/97/5d/975da8eb5550f233c5053ee5113051564f4f22550a4b4a4182c265235bc10384.png)
 
 *From left to right: Mike Sigrist, Ari Lax, and Joel Larrson*
 
@@ -140,7 +140,7 @@ Paul Rietzl—Four Pro Tour Top 8s? In the past. Champion of PT Amsterdam 2010? 
 
 Owen Turtenwald—Seven Grand Prix Top 8s in a single season propelled him to the Player of the Year title in 2011, but the path to greatness has not always been smooth. He comes here looking to find the devastating edge to his game that leaves most others in the dust.
 
-![](http://media.wizards.com/2015/images/daily/FEAT_HAGON20150824_second.png)
+![](https://i.ormos.uk/40/52/4052a06a91ee468085715579cc7acf8ce6fb2f9ef4106d11cc0657598c473eab.png)
 
 *From left to right: Paulo Vitor Damo da Rosa, Paul Rietzl, and Owen Turtenwald*
 
@@ -162,7 +162,7 @@ Brad Nelson—Nelson might be one of those few. Like Black, he's a purveyor of o
 
 Yuuya Watanabe—To know what he once was is to see the flowering of genius. To know what he is now is to recognize the proverbial Hall of Fame "mortal lock." To know that he is only 26 and see that his best years may still be far ahead of him? To the neutral, a thrill down the spine. To opponents, a shiver. Come crunch time, nobody wants Watanabe—the only player to participate in this tournament the past four years—to be in the way.
 
-![](http://media.wizards.com/2015/images/daily/FEAT_HAGON20150824_third.png)
+![](https://i.ormos.uk/34/7c/347c146a5be324ccd25cc0d0a02397df390aee6258fa732895d7464fb9f41922.png)
 
 *From left to right: Sam Black, Brad Nelson, and Yuuya Watanabe*
 
@@ -204,7 +204,7 @@ Unlike Thursday's draft, where the players are seated randomly, Friday will see 
 
 That's one possibility, but seven others at table one will be looking to rewrite that script. Last time we checked, seven is rather more than one, so simple math says that the overnight leader won't be the one to sweep the table. And if that holds up, the top of the leaderboard is likely to contract massively as the leading contenders beat each other in a dog-eat-dog Limited dustup. For the second-ranked Draft table, it's a chance to stealthily move into contention, or potentially quietly slide downwards into the night. For the final Draft table, things are much more stark. Only one player can walk away with the perfect 3-0 record. For everyone else at the table, only perfection in the final format of the weekend is likely to be enough to see them into Sunday. Even that might not be enough. Want your swords keen as a razor's edge? The bottom table is where many big names will see their challenge cut to ribbons in the Friday Draft rounds.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI-Weight-of-the-Underworld.jpg)
+![](https://i.ormos.uk/16/e7/16e7c6d11cc5b908dccf1f94ba9d1303321991d0a87a3256f779cddfa9e3e88d.jpg)
 
 [Weight of the Underworld](https://web.archive.org/web/20150824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weight+of+the+Underworld) | Art by [Wesley Burt](https://web.archive.org/web/20150824000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Wesley+Burt%22%5D)
 
@@ -218,7 +218,7 @@ That you'll see Abzan in action seems a given. That [Hangarback Walker](https://
 
 Here's the thing, though: Most of the players are not working alone. Instead, they're busy testing with small groups, and that may make Standard appear a little less diverse on Friday afternoon than it is out in the "real world" at, say, your local Friday Night *Magic*. If it's true that each of the playtest groups arrives on some form of consensus Best Deck, this raises the tantalising prospect of one of those groups finding The Answer. That answer may not be viable come Monday, or indeed at the afore-mentioned FNM, but finding The Answer to the World Championship Standard Metagame? That's the stuff that Titles are made of.
 
-![](http://media.wizards.com/2015/images/daily/cardart_M15_Ensoul-Artifact.jpg)
+![](https://i.ormos.uk/ba/f3/baf37d4e031d68cc9604a4b5e742fcfb0c1ab981bdbd21ea6145f8b13b0b643f.jpg)
 
 [Ensoul Artifact](https://web.archive.org/web/20150824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact) | Art by [Jasper Sandner](https://web.archive.org/web/20150824000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Jasper+Sandner%22%5D)
 

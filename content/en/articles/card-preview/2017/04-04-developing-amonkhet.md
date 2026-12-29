@@ -62,19 +62,19 @@ render_recovery: []
 ---
 *Amonkhet* had a large final design and development team. A few people rotated off and onto the team at various points, but all the following people played important roles on the team: Bryan Hawley, Ian Duke, Eric Lauer, Jackie Lee, Ari Levitch, Kimberley Kreines, Tim Aten, and Mons Johnson.
 
-![Bryan Hawley](http://media.wizards.com/2017/images/daily/MM20170403_DES_Hawley.png)![Ian Duke](http://media.wizards.com/2017/images/daily/MM20170403_DES_Duke.png)
+![Bryan Hawley](https://i.ormos.uk/82/dd/82ddc736c4cc3f7b17ec9a9ff137de14254783fe7b41efa0ab6be0a3e5c843a4.png)![Ian Duke](https://i.ormos.uk/fa/f5/faf5854103f75a142f77878c1da808d1ce46e528dc3ad29e9c19ee0e707a5d20.png)
 
 *Bryan Hawley and Ian Duke*
 
-![Eric Lauer](http://media.wizards.com/2017/images/daily/MM20170403_DES_Lauer.png)![Jackie Lee](http://media.wizards.com/2017/images/daily/MM20170403_DES_Lee.png)
+![Eric Lauer](https://i.ormos.uk/c0/6c/c06c922cde0fa9fc98ffe1f6b43506a983004a35bc14f5a77f62388649cf7fa1.png)![Jackie Lee](https://i.ormos.uk/c5/92/c5922db84727dcbf8358ed5150ab491fbc4b89c95584b384e74654a297d69c32.png)
 
 *Eric Lauer and Jackie Lee*
 
-![Ari Levitch](http://media.wizards.com/2017/images/daily/MM20170403_DES_Levitch.png)![Kimberley Kreines](http://media.wizards.com/2017/images/daily/MM20170403_DES_Kreines.png)
+![Ari Levitch](https://i.ormos.uk/a9/15/a9150c4012cb2342ede76dbb434be1693b38df92a1a60c6e8bd407da7cba3640.png)![Kimberley Kreines](https://i.ormos.uk/51/ec/51ecf3b79a11ffb171e134c1cbb5d55514e693cfd66efa4d7e957e530300e164.png)
 
 *Ari Levitch and Kimberley Kreines*
 
-![Tim Aten](http://media.wizards.com/2017/images/daily/MM20170403_DES_Aten.png)![Mons Johnson](http://media.wizards.com/2017/images/daily/MM20170403_DES_Johnson.png)
+![Tim Aten](https://i.ormos.uk/1a/32/1a326a64b182192e5da1f09a47026ccb33f713597f3fdc5dd1dd6ad0dc942359.png)![Mons Johnson](https://i.ormos.uk/95/08/95083a83bb340c9e582b90505d6cdeaef4e526bb9510eff3079afc296f97ffe9.png)
 
 *Tim Aten and Mons Johnson*
 

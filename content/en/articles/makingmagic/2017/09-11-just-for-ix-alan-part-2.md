@@ -98,7 +98,7 @@ As I explained last week, we started exploratory design early to see if the "edg
 
 Exploratory design spent a lot of time focused on the concept of exploration. As I explained last week, the working title for the plane was "Age of Exploration World," and it was clear as the story started to come into focus that there was a lot of exploring being done.
 
-![Art by Florian de Gesincourt](https://media.wizards.com/2017/images/daily/c4rd4r7_1nwESxovqU.jpg)
+![Art by Florian de Gesincourt](https://i.ormos.uk/32/44/32443ac288404e6e3b7c1d862fda9606d8a0feedc827b262f547d35d5d5da87d.jpg)
 
 Art by [Florian de Gesincourt](https://web.archive.org/web/20170911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Florian+de+Gesincourt%22%5d)
 
@@ -153,7 +153,7 @@ For the Warriors and beast masters who represented the natives, we chose a mecha
 
 Next, we separated the four factions on the other axis. For each mechanic, one would show up exclusively on creatures as an [enters-the-battlefield effect](/en/articles/play-design/2017/07-14-the-m-files-hour-of-devastation-part-1#enters-the-battlefield-effects) and the other would show up exclusively on instants and sorceries. This was yet another way we could help distinguish mechanics between tribes that shared them. It also allowed us to make some cards that linked the two factions together that cared about the same type of cards.
 
-![Arcane Adaptation](https://media.wizards.com/2017/images/daily/W3C8nkXrVT.jpg)
+![Arcane Adaptation](https://i.ormos.uk/5e/30/5e306816e6e7c5381f2ec031809fe73f0626a8059d7f1cf15e6ec04df7417a2f.jpg)
 
 Arcane Adaptation | Art by [Mark Behm](https://web.archive.org/web/20170911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mark+Behm%22%5d)
 

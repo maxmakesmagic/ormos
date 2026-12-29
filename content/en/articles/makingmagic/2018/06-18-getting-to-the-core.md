@@ -100,21 +100,21 @@ To understand this change, let me first walk you through the beginner product pa
 
 Welcome Deck -> Planeswalker Deck -> Deck Builder's Toolkit -> Cores Set
 
-![](https://media.wizards.com/2018/images/daily/NBrbWhz3PX.png)
+![](https://i.ormos.uk/5f/c1/5fc1e60911780ac711287ea55e1ef35c79c7dbc36b8b430324aa13ac98bec051.png)
 
 The Welcome Decks are the free 30-card decks we give stores for them to let new players sample the product. Welcome Decks are traditionally one color and tend to reduce the number of concepts to learn within any one deck. Each Welcome Deck has one rare, almost always a creature, which is meant for players to see a bigger, flavorful, and more powerful card. Welcome Decks are designed to be a good "first thing players see."
 
-![](https://media.wizards.com/2018/images/daily/rWwt1BxXvK.png)
+![](https://i.ormos.uk/19/66/19661972f16d9d53831bd552ec5a6b3f5009bdc55cdbff53dd3d7722acd049e7.png)
 
 The Planeswalker Decks come out for sale with each product. They are themed to a particular Planeswalker and are preconstructed decks that tend to make use of mechanical elements found within the related set. They are designed to be a bit more complex than the Welcome Decks but still a little on the simpler side than a normal Standard deck. The Planeswalker Decks tied to the core set are meant to be even easier for a first-time player. The idea is after players see Welcome Decks, their first purchase is a Planeswalker Deck (or two if they need someone to play against), which is a preconstructed, play-ready deck.
 
-![](https://media.wizards.com/2018/images/daily/EGtTl38iqS.png)
+![](https://i.ormos.uk/d5/e3/d5e32dddf7d46bd08e5a23f0911da14152f12309739f99dfb0ca9aef1ba6f5b0.png)
 
 The Deck Builder's Toolkit is designed to let a new player get a lot of cards for not a lot of money. The box is filled mostly with commons and uncommons built around various themes that encourage players to build their first deck. Once they are comfortable playing preconstructed Planeswalker Decks, this allows them an easy way to build their first deck.
 
-![](https://media.wizards.com/2018/images/daily/Z5vsdh3gmE.png)![](https://media.wizards.com/2018/images/daily/4ZS3Vaq7DG.png)![](https://media.wizards.com/2018/images/daily/KKLwpujQY3.png)
+![](https://i.ormos.uk/5b/45/5b45d0ecc93d1b1563a789f70dba5023547e37320b2a29e5e531e24cda2441f9.png)![](https://i.ormos.uk/6f/26/6f26ab599fa8bed0168e6eb7998252ad3bdd19e248015d5f203df8463008f25b.png)![](https://i.ormos.uk/f1/f6/f1f6404d02f0da3d2a69ecc5c43495c1d1f8a39f04373c08617d5f4f98c7d8c9.png)
 
-![](https://media.wizards.com/2018/images/daily/bRVtJ7EM36.png)![](https://media.wizards.com/2018/images/daily/sN8AzGhSiO.png)
+![](https://i.ormos.uk/30/9b/309bb2be836bf617f245a1f820b759fcf7cab73e4caf3f104625f6088a1bb9af.png)![](https://i.ormos.uk/36/85/3685cc370b3703c7a7289bf7ef3ce242e46183b6e1738c938398d3fe1357b5fa.png)
 
 Which then brings us to the core set. This is meant to be the first booster product for the new player. Core sets tend to have overall simpler themes and provide things like reminder text for evergreen effects, which make them a bit easier to understand than our normal expansions.
 

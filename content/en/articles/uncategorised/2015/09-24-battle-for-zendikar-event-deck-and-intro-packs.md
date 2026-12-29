@@ -71,7 +71,7 @@ Combining the ready-made-to-sacrifice Eldrazi Scions with several powerful cards
 
 Built as a ready-to-play deck for your local Standard tournament, or something you can customize to your liking, the Ultimate Sacrifice deck is ready to play right out of the box—and ready to run over anyone who dares to challenge the Eldrazi horde.
 
-![](http://media.wizards.com/2015/images/daily/g0SbtVDaBQ.png)
+![](https://i.ormos.uk/3c/38/3c38884f045905800860f7a9fbdc324c03355d5f35273cb227bef3b677a810a7.png)
 
 <section class="archive-deck" data-deck id="ultimate_sacrifice">
 <h2>Ultimate Sacrifice</h2>
@@ -148,7 +148,7 @@ Built as a ready-to-play deck for your local Standard tournament, or something y
 
 Intro Packs will also be available soon, and here's what you can expect in each one!
 
-![](http://media.wizards.com/2015/images/daily/ARC20150924_W.png)
+![](https://i.ormos.uk/33/33/33339387b0216a85b7ab37b9a7967736e834ef67f275026a056879347bf8dcf1.png)
 
 <section class="archive-deck" data-deck id="rallying_cry">
 <h2>Rallying Cry</h2>
@@ -206,7 +206,7 @@ Intro Packs will also be available soon, and here's what you can expect in each 
 </div>
 </section>
 
-![](http://media.wizards.com/2015/images/daily/ARC20150924_U.png)
+![](https://i.ormos.uk/45/dc/45dcd5149f5d20b06e53cc60245bc4e608610549ce40d240d4d0007f0f0881dd.png)
 
 <section class="archive-deck" data-deck id="swarming_instinct">
 <h2>Swarming Instinct</h2>
@@ -268,7 +268,7 @@ Intro Packs will also be available soon, and here's what you can expect in each 
 </div>
 </section>
 
-![](http://media.wizards.com/2015/images/daily/ARC20150924_B.png)
+![](https://i.ormos.uk/f7/7b/f77b08177ebea662cbca60e71c2f0ee2a7c421d91c7b3bb21cad34740d7fb468.png)
 
 <section class="archive-deck" data-deck id="call_of_blood">
 <h2>Call of Blood</h2>
@@ -325,7 +325,7 @@ Intro Packs will also be available soon, and here's what you can expect in each 
 </div>
 </section>
 
-![](http://media.wizards.com/2015/images/daily/ARC20150924_R.png)
+![](https://i.ormos.uk/b0/c5/b0c517005285748687140e2c9ff4b61a7b79db0cf03cfb83fae22b1e09bc1a31.png)
 
 <section class="archive-deck" data-deck id="eldrazi_assault">
 <h2>Eldrazi Assault</h2>
@@ -387,7 +387,7 @@ Intro Packs will also be available soon, and here's what you can expect in each 
 </div>
 </section>
 
-![](http://media.wizards.com/2015/images/daily/ARC20150924_G.png)
+![](https://i.ormos.uk/2c/63/2c634b03a1eccdb66c2c85f6e5888bed48198927952651b9e3f38712d44d21bd.png)
 
 <section class="archive-deck" data-deck id="zendikars_rage">
 <h2>Zendikar's Rage</h2>

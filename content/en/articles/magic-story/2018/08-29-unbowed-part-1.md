@@ -96,7 +96,7 @@ One of the eels rose to interrogate her with a look, agate eye bisected by a rec
 
 "You do, however, speak to dinosaurs?" A lascivious waggling of his brows. Behind him, Frederic's crew swarmed and seethed and shouted in a sublimely acrobatic creole; Vivien could only pick out one word in eight, the others too slang-tangled in lurid flourishes. But their excitement required no translation. Home was but a horizon away.
 
-![Shadowed Caravel](https://media.wizards.com/2018/images/daily/cardart_XLN_Shadowed-Caravel.jpg)
+![Shadowed Caravel](https://i.ormos.uk/1b/63/1b631ce03aeac754b671fa482bb4c8ed84a074be89eec8c5a41a851d6bbb3ea3.jpg)
 
 [Shadowed Caravel](https://web.archive.org/web/20180829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowed+Caravel) | Art by: [Jason Felix](https://web.archive.org/web/20180829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BJason%5D+%5BFelix%5D)
 
@@ -200,7 +200,7 @@ Vivien peeled herself from his grip. "Your idea of how to demonstrate reverence 
 
 Vivien swallowed around her rage. "Show me more of Luneau."
 
-![Charging Monstrosaur](https://media.wizards.com/2018/images/daily/cardart_XLN_Charging-Monstrosaur.jpg)
+![Charging Monstrosaur](https://i.ormos.uk/f0/52/f052eb15b3406fa8c293016136d103a3290d8495ef0bbba2fa2977c1582293bb.jpg)
 
 [Charging Monstrosaur](https://web.archive.org/web/20180829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Charging+Monstrosaur) | Art by: [Zack Stella](https://web.archive.org/web/20180829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BZack%5D+%5BStella%5D)
 
@@ -236,7 +236,7 @@ It held, in Vivien's opinion, all the tenderness and compassion absent from cert
 
 To her surprise, Frederic laughed, gauzy and unperturbed by the warning grooved in her tone. "Mademoiselle, if we turned ourselves inside out to keep everything alive, where would we put them all? The Royal Menagerie is the largest of its kind in Ixalan, but it is not *magic*. Besides, how would the baron pursue his science if there were no bodies to use in an autopsy?"
 
-![Pride of Conquerors](https://media.wizards.com/2018/images/daily/cardart_RIX_Pride-of-Conquerers.jpg)
+![Pride of Conquerors](https://i.ormos.uk/b2/cb/b2cb77bc982810df7e1d5c4938aca500142723462b25f3d5ffbc5428823974ab.jpg)
 
 [Pride of Conquerors](https://web.archive.org/web/20180829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pride+of+Conquerors) | Art by: [Tomasz Jedruszek](https://web.archive.org/web/20180829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BTomasz%5D+%5BJedruszek%5D)
 
@@ -286,7 +286,7 @@ The show only grew worse thereon.
 
 The performers brought forward bears in ill-fitting frocks and absurd panniers, raptors dressed as marquises, viscountesses incarnated as knock-kneed cranes, waltzing across hot coals in halting leaps. Each was tortured, tormented, teased in turn, while the audience howled song titles to a brass cabaret in the pit, and the monarchs of Luneau conversed with their ministers.
 
-![Anointed Deacon](https://media.wizards.com/2018/images/daily/cardart_XLN_Annointed-Deacon.jpg)
+![Anointed Deacon](https://i.ormos.uk/45/5b/455b42e60ca40c2d17e2562cc0108a5aa57af41bf9f88a6411277d19b8530772.jpg)
 
 [Anointed Deacon](https://web.archive.org/web/20180829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anointed+Deacon) | Art by: [Winona Nelson](https://web.archive.org/web/20180829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BWinona%5D+%5BNelson%5D)
 
@@ -326,7 +326,7 @@ Luneau did not know how to contend with hydras.
 
 It had, over the years, learned to accommodate dinosaurs and megafauna of comparable size, but these were separate taxonomies of dangers. The wildlife of Ixalan, while ferocious, responded to decapacitation in the traditional fashion: they laid down and died. The hydra, however, did not.
 
-![Hungering Hydra](https://media.wizards.com/2018/images/daily/cardart_M19_Hungering-Hydra.jpg)
+![Hungering Hydra](https://i.ormos.uk/73/e4/73e48655efc8bd5d18dc2219e3573401b022010996748e4045a258e56e1cde2f.jpg)
 
 [Hungering Hydra](https://web.archive.org/web/20180829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hungering+Hydra) | Art by: [Daarken](https://web.archive.org/web/20180829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BDaarken%5D)
 
@@ -342,7 +342,7 @@ The dinosaur swung its head; teeth found flesh, the hollow of a poorly armored h
 
 Vivien swiveled, fell to a knee, took aim, and let fly an arrow. The Pelakka wurm launched itself forward, all mouth and sinuous body, glowing green. The guards paused, dumbstruck by the sight. Vivien did not wait for the aftermath. She stood instead and renewed her sprint toward the stage, even as screaming rose up at her back, the sound quickly muffled by the *snap* of the wurm's jaws. She didn't have to look. She knew what'd follow. As was often the case with the wurm's victims, they likely died with astonishment on their faces. No one ever expects to be perfectly bite-sized.
 
-![](https://media.wizards.com/2018/images/daily/cardart_M19_Pelakka-Wurm.jpg)
+![](https://i.ormos.uk/fd/c4/fdc432e193af7415c08593f442e858656a0b273099bf7a78826c1a9f54e35286.jpg)
 
 [Pelakka Wurm](https://web.archive.org/web/20180829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pelakka+Wurm) | Art by: [Daniel Ljunggren](https://web.archive.org/web/20180829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BDaniel%5D+%5BLjunggren%5D)
 
@@ -364,7 +364,7 @@ Something flared in the baron's gaze, a look not unlike recognition, half-smile 
 
 "You rurals are always the same, always so sure of the shape of the world." The words spilled like oil, slick. "Always so *frightened* of the idea of change. Do you have any idea as to how many of you I have seen? How many of you I have dealt with?"
 
-![Vivien of the Arkbow](https://media.wizards.com/2018/images/daily/cardart_M19_Vivien-of-the-Arkbow.jpg)
+![Vivien of the Arkbow](https://i.ormos.uk/4b/9f/4b9f2d9bd728def483dd0a0296a4a62973b7eeae597c37b49022949736ba9b8f.jpg)
 
 [Vivien of the Arkbow](https://web.archive.org/web/20180829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vivien+of+the+Arkbow) | Art by: [Magali Villeneuve](https://web.archive.org/web/20180829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BMagali%5D+%5BVilleneuve%5D)
 

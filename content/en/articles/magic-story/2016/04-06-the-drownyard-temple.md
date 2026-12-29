@@ -94,7 +94,7 @@ He cast a longing thought back to the marches under the capable guidance of his 
 
 As he pulled his cloak tighter around himself, his hands caught the weight of the journal in his pocket. A neat, compact folio bound in dark leather, held shut by a delicate wrought metal clasp. The pale face of the moonfolk whose face he had seen at the Manor flashed into his mind. My paper companion, he thought wryly.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Tamiyos-Journal.jpg)
+![](https://i.ormos.uk/cc/43/cc432987b63aa7658b02ca33aac8f3a2c9ec20a9d997bd23a4cafddf3b57323f.jpg)
 
 [Tamiyo's Journal](https://web.archive.org/web/20160406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tamiyo%27s+Journal) | Art by [Chase Stone](https://web.archive.org/web/20160406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bChase%5d+%5bStone%5d)
 
@@ -148,7 +148,7 @@ Pen lines had attempted to scratch out the three paragraphs above, though the de
 
 Jace looked up from his reading with an involuntary grimace. Absorbed in the entry, he hadn't noticed that the mist had cleared ahead of him. The moon illuminated his path, reflecting off the shallow marsh, silhouetting a twisting monolith.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Weirding-Wood.jpg)
+![](https://i.ormos.uk/08/78/08782671ea2a675b5e50ac4bc58a121363b4a34598f3458a2121bc50bc67dd58.jpg)
 
 [Weirding Wood](https://web.archive.org/web/20160406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weirding+Wood) | Art by [Jung Park](https://web.archive.org/web/20160406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jung+Park%22%5d)
 
@@ -246,7 +246,7 @@ Jace had heard enough—he wasn't going to get too far with conversation, but he
 
 The first he caught dissolved on contact into a cloud of blue vapor. The second was just a collage of images—twisted stones and something dark and roiling...the sea? Each thought seemed oddly hollow, formless. He frowned—this would require more intensive measures. Opening his own thoughts, he bridged their two minds...
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Jaces-Scrutiny.jpg)
+![](https://i.ormos.uk/b0/0b/b00baab8c978070bad6d90bb4e2cd9acec20a3dfef354b2702b091cb4db8acfb.jpg)
 
 [Jace's Scrutiny](https://web.archive.org/web/20160406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Scrutiny) | Art by [Slawomir Maniak](https://web.archive.org/web/20160406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Slawomir+Maniak%22%5d)
 
@@ -330,7 +330,7 @@ Jace flipped forward, but found no more written on the topic. "You can't stop no
 
 Flashes of movement caught his eye. Dense clouds roiled overhead, and a long procession of shambling humanoids waded through the frigid, shoulder-deep ocean water below. Zombies. More specifically, the waterlogged corpses of long-dead sailors left within Nephalia's reef.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Epiphany-at-the-Drownyard.jpg)
+![](https://i.ormos.uk/de/5c/de5c91937af6a52848365ce6bc9d2545c89a565dd72ee8b3938257b80f07333d.jpg)
 
 [Epiphany at the Drownyard](https://web.archive.org/web/20160406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Epiphany+at+the+Drownyard) | Art by [Titus Lunter](https://web.archive.org/web/20160406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bTitus%5d+%5bLunter%5d)
 
@@ -428,7 +428,7 @@ He played the images over and over again in his mind—unable to erase the image
 
 The hunter's moon hung alone in the sky expectantly, its silvery light seeming to cleanse the land and sea it illuminated. Jace knew what he had to do.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Drownyard-Temple.jpg)
+![](https://i.ormos.uk/38/6b/386b1e922d134bad8d458565c715242956cc090a8e8a30a08a5118652ac84551.jpg)
 
 [Drownyard Temple](https://web.archive.org/web/20160406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drownyard+Temple) | Art by [John Avon](https://web.archive.org/web/20160406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bJohn%5d+%5bAvon%5d)
 

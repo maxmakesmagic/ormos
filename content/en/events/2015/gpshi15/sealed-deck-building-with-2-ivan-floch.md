@@ -63,7 +63,7 @@ Ivan Floch, currently ranked 2nd in the Top 25, had come all the way from the Sl
 
 Floch started by removing his unplayables and subsequently laid out all of his cards according to color. He then pondered for several minutes while studying all that his pool had to offer.
 
-![](http://media.wizards.com/2015/events/gpshi15/Ivan-Floch-deep-in-thought.jpg)  
+![](https://i.ormos.uk/87/b8/87b85509a9b9eab135fbea7929736341ee4a3dde94dbce6e8ec5793465d58df4.jpg)\
 *Ivan Floch, deep in thought.* 
 
 His best cards in each of the five colors were:
@@ -90,7 +90,7 @@ Floch laid out the red-white deck and was happy with what he saw. To avoid havin
 
 The final product looked like this:
 
-![](http://media.wizards.com/2015/events/gpshi15/Ivan-Flochs-final-RWb-deck.jpg)  
+![](https://i.ormos.uk/ff/17/ff175184382d2f7a623130a371132b6181f4042a41b69036b745fa573f6fcdf0.jpg)\
 *Ivan Floch’s final R/W/b deck.* 
 
 <section class="archive-deck" data-deck id="ivan_floch__rwb_sealed_deck_grand_prix_shizuoka_">

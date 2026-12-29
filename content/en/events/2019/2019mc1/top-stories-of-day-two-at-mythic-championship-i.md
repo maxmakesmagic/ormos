@@ -70,7 +70,7 @@ Three rounds of Draft, five rounds of Standard, and finally we have our Top 8 he
 
 Talk about a star-studded Top 8. *Magic* Pro League members Reid Duke and Márcio Carvalho. A Hall of Famer in Luis Scott-Vargas. The English National Champion in Autumn Burchett. Grand Prix Top 8 regulars Michael Bonde, Yoshihiko Ikawa, and Alex Majlaton. And up-and-comer Julien Berteaux, who made the Top 8 of Grand Prix Warsaw in a breakout performance and personal best that he's now eclipsed.
 
-![](http://media.wizards.com/2019/events/2019MC1/Top-Stories-of-Day-Two-Top-8.jpg)
+![](https://i.ormos.uk/cc/51/cc514d71060d1eb43cd2fbf6015eacba2c84d86b5c5640da91e2f89da51c1e59.jpg)
 
 The Day Two metagame was remarkably balanced—you can find [full details here](/en/events/2019/2019mc1/mythic-championship-i-day-two-metagame-breakdown)—and the Top 8 didn't disappoint.
 
@@ -93,7 +93,7 @@ Consider that challenge conquered.
 
 There's no doubt Duke has much higher aspirations for Sunday than just the Top 8 appearance, but his joy at finally earning that fourth finish was infectious as his friends and supporters from across the *Magic* world watched one of the game's greatest ambassadors secure his spot.
 
-![](http://media.wizards.com/2019/events/2019MC1/Top-Stories-of-Day-Two-Reid-Duke.jpg)
+![](https://i.ormos.uk/4e/59/4e59a963e70b87f82bafa48b35b5df34ed96d89bfcd5d73857b5bea903b89a7b.jpg)
 
 # LSV Extends Streak
 
@@ -181,7 +181,7 @@ Lévy finished with an overall record of 11-5, but his fish deck went 8-2 in Sta
 </div>
 </section>
 
-![](http://media.wizards.com/2019/events/2019MC1/RaphLevy.jpg)
+![](https://i.ormos.uk/83/5c/835cd2ddf52b35499f582e4d303ad71569e85cd6e42d8401c1fcf68e9298c7f5.jpg)
 
 # Bolas Makes a Cameo
 

@@ -58,7 +58,7 @@ Chris Pikula sat down to draft this morning at GP Atlanta with a strong preferen
 
 Pikula's first pack included the rare [Dynavolt Tower](https://web.archive.org/web/20161009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dynavolt+Tower), the white uncommon [Fairgrounds Warden](https://web.archive.org/web/20161009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fairgrounds+Warden), and the green common [Peema Outrider](https://web.archive.org/web/20161009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peema+Outrider). Pikula debated the pick but eventually chose the Outrider.
 
-![](http://media.wizards.com/2016/events/gpatl16/gpatl16_build_pikula1.jpg)
+![](https://i.ormos.uk/e4/d4/e4d4268d1b1cc092059e5e75da763136c6f74d208b66a646c596cd805a7c0592.jpg)
 
 “It's a somewhat questionable pick, but it worked out because I got passed no white and a lot of green,” Pikula said.
 
@@ -104,7 +104,7 @@ Of course, at the end of drafting Pikula still had a handful of critical decisio
 
 “I decided to play eighteen land, that was probably my biggest decision,” Pikula said. “I feel like I'm going to have a hard time winning if I don't curve into my four-drops, so I don't want to miss land drops. I also decided to play [Live Fast](https://web.archive.org/web/20161009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Live+Fast) because playing 18 lands makes it a little better, and to play an extra five-drop.”
 
-![](http://media.wizards.com/2016/events/gpatl16/gpatl16_build_pikula2.jpg)
+![](https://i.ormos.uk/73/74/7374a30b3979bd6de189d40ed23246a05964b6ef45beb218ee2e567f8012e098.jpg)
 
 Overall, Pikula was satisfied with his draft, though he realized that cards like [Make Obsolete](https://web.archive.org/web/20161009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Make+Obsolete) and [Hazardous Conditions](https://web.archive.org/web/20161009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazardous+Conditions), both of which made the final cut, would improve his odds some match-ups and detract from them in others.
 

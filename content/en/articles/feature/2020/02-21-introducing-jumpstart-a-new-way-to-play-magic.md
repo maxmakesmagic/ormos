@@ -79,7 +79,7 @@ Goblins and Walls. Cats and Phyrexians. Pirates and Unicorns. All together at la
 
 Let's dive in.
 
-![Jumpstart Boosterbox & Boosters](https://media.wizards.com/2020/images/daily/T0olWfLB9E.png)
+![Jumpstart Boosterbox & Boosters](https://i.ormos.uk/11/02/1102a3746abb18f8bf680697e7ee813c50a80180ee05bf8218e9f0971665fab0.png)
 
 ## *Jumpstart*: a new kind of play experience inside a new kind of booster
 

@@ -160,7 +160,7 @@ Time to set a new goal.
 
 ### Liam Kane Meilleur
 
-![](http://media.wizards.com/2017/events/gpmon17/T8-Meilleur.jpg)
+![](https://i.ormos.uk/73/8a/738a070920af739992596e26c8578d12728eb6f0068e4e52dd6f6e1380a106f9.jpg)
 
 **Hometown:** Toronto
 

@@ -54,7 +54,7 @@ render_recovery: []
 ---
 After 9 rounds, the field of 793 was boiled down to 266. That's still a healthy representation of the mature Standard metagame and we're here to share the Top 12 Archetypes with you.
 
-![](http://media.wizards.com/2016/events/gptai16/Day-2-Metagame-Breakdown.jpg)
+![](https://i.ormos.uk/16/de/16de6ec0e68e24c5b849f6ddb3b87ef0418791b6e51bc3e57048925b1469819f.jpg)
 
 Most of the numbers here correspond to the [numbers from yesterday](/en/events/2016/gptai16/day-1-metagame-breakdown), but what we'd like to delve into a little more is the conversion rate.
 
@@ -78,7 +78,7 @@ Of note are also the Sultai Control decks, which have been serving their pilots 
 
 Black typically gives the control access to quality spot removal ([Ultimate Price](https://web.archive.org/web/20160626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ultimate+Price), [Grasp of Darkness](https://web.archive.org/web/20160626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+Darkness) and [Dead Weight](https://web.archive.org/web/20160626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dead+Weight)) and mass removal ([Languish](https://web.archive.org/web/20160626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish)), but one crucial part of the puzzle is the ability to run [Dark Petition](https://web.archive.org/web/20160626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Petition). This enables the control deck to play silver bullets and a toolbox sideboard, opening up the doors to usually narrow options such as [Virulent Plague](https://web.archive.org/web/20160626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Virulent+Plague) for instance. You'll also be able to find [Seasons Past](https://web.archive.org/web/20160626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seasons+Past) to regrow your entire graveyard, or grab the best card you need if you find yourself in a fix.
 
-![](http://media.wizards.com/2016/events/gptai16/gpTokyo2016_Day2_Mihara.jpg)  
+![](https://i.ormos.uk/62/fd/62fdd7511fc4edc389c4a37f46c140da7e855ae05d9cfc7f32ecf9ef747224e5.jpg)\
 *Makihito Mihara is on Sultai Control this weekend.*
 
 As we step into Round 12, the Top 8 is starting to shape up.

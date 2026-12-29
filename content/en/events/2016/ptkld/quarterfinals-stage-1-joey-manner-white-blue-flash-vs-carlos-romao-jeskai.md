@@ -70,7 +70,7 @@ In a world of aggression and Vehicles, both of these players brought different d
 
 Manner brought a different style of deck to Pro Tour Kaladesh. White-Blue Flash was not a deck that was expected this weekend. While tempo creatures like [Spell Queller](https://web.archive.org/web/20161016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller) and [Reflector Mage](https://web.archive.org/web/20161016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage) dominated last season, it was not clear if they would make an impact in this hyper-aggressive world. [Smuggler's Copter](https://web.archive.org/web/20161016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smuggler%27s+Copter) was the breakout card for Manner, giving the deck a way to end games quickly.
 
-![](http://media.wizards.com/2016/events/ptkld/qf1_manner_romao.jpg)  
+![](https://i.ormos.uk/32/29/32298e55c3184e96eee2731e433052d4fb83509b3fc0908f6c6cf9a64decf675.jpg)\
 *Representing a new era of TOGIT, one of Magic's dominant east coast forces from the early 2000s, Joey Manner faced off against Carlos Romao, the 2002 World Champion, in a match that almost feels like a trip back in time.*
 
 # The Games
@@ -85,7 +85,7 @@ Manner cast two more 2/1 aerial creatures at Romao's end step, and he was clearl
 
 The players traded creatures for removal, while Manner continued to beat down with his [Rattlechains](https://web.archive.org/web/20161016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rattlechains), plucking away at Romao's life. Romao finally found a [Dovin Baan](https://web.archive.org/web/20161016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dovin+Baan), which nullified the [Rattlechains](https://web.archive.org/web/20161016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rattlechains) and allowed him to stabilize.
 
-![](http://media.wizards.com/2016/events/ptkld/qf1_romao.jpg)  
+![](https://i.ormos.uk/17/1c/171cb196f7252b10f2f6ad195e9b443c99925bc86c11df89af0337016cbec9a4.jpg)\
 *Romao remains sharp with his understanding of control decks.*
 
 Gideon came down on Manner's side and made a token, but a [Radiant Flames](https://web.archive.org/web/20161016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radiant+Flames) for three cleared the board. A second Gearhulk prompted a concession out of Manner.
@@ -102,7 +102,7 @@ Romao found a [Torrential Gearhulk](https://web.archive.org/web/20161016000000/h
 
 Romao's next play was [Dovin Baan](https://web.archive.org/web/20161016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dovin+Baan). “The name is Baan, [Dovin Baan](https://web.archive.org/web/20161016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dovin+Baan),” said Manner lightheartedly.
 
-![](http://media.wizards.com/2016/events/ptkld/qf1_manner.jpg)  
+![](https://i.ormos.uk/b6/97/b697a34c4424093b67b8b97b4906957b4d3ac5e23719a839e5ec16fe3ad2e880.jpg)\
  The 21-year-old store owner made a memorable weekend out of this trip to Hawaii with his first Pro Tour Top 8.
 
 [Dovin Baan](https://web.archive.org/web/20161016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dovin+Baan) began to gain Romao life and draw cards, and all Manner could do was activate [Westvale Abbey](https://web.archive.org/web/20161016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Westvale+Abbey) to make Clerics. Romao was now in control of the game and cast a second [Torrential Gearhulk](https://web.archive.org/web/20161016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk), casting a removal spell on [Spell Queller](https://web.archive.org/web/20161016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller), Manner's last flying creature.

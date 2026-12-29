@@ -133,7 +133,7 @@ She snorted at herself. *Not like you're ever going to retire!*
 
 "Jaya!" Ajani strode from the trees' deep shadows, his white fur glinting in the light and his cloak rippling behind him. "Danitha told me you arrived. I have been seeking deer to feed the camp. There is good hunting here."
 
-![](https://media.wizards.com/2022/images/daily/7xccxja2pmj.jpg)
+![](https://i.ormos.uk/b7/22/b72203714f2dc194512c325889f1818611e3ac2eb4731f05689ae319659d20ee.jpg)
 
 Art by: [Matt Stewart](https://web.archive.org/web/20220815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Matt%20Stewart%22])
 
@@ -177,7 +177,7 @@ He did not recognize the voice. A cerulean butterfly lit upon his shoulder. He m
 
 An elf stared at him, her light skin dappled with gold around her bright, intelligent eyes. Even though Jodah could not have said why, she seemed young. She wore a warrior's leather armor; scarlet, ochre, and orange, yet unlike the armor he'd seen on other Yavimayan elves, she'd integrated repurposed Thran technology.
 
-![](https://media.wizards.com/2022/images/daily/my3kscdmc3b.jpg)
+![](https://i.ormos.uk/ad/c3/adc3435bc7183ad28b5100783c72ceede0beeb8ec118815fee8daecfe4b5e06d.jpg)
 
 Art by: [Aurore Folny](https://web.archive.org/web/20220815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Aurore%20Folny%22])
 
@@ -237,7 +237,7 @@ The Benalish were being overwhelmed.
 
 Ajani led his Llanowar scouts into the fray, cleaving the Phyrexian monstrosities with his double-headed axe. The Phyrexian advance halted, stymied.
 
-![](https://media.wizards.com/2022/images/daily/p5de6rnnj7m.jpg)
+![](https://i.ormos.uk/30/59/305993b5316af9eb76cc33571231f403af2d9df0e89a2032e793ed6e9ef7df80.jpg)
 
 Art by: [Manuel Castañón](https://web.archive.org/web/20220815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Manuel%20Casta%C3%B1%C3%B3n%22])
 
@@ -451,7 +451,7 @@ A sweet breeze cleared the battlefield's stink. It brought with it the clean sce
 
 An immense but sleek golden ship tore through the mountains' rubble, rocks kicking up in the wake behind it. The shimmering vessel swooped in a circle around the Phyrexian dreadnought. Hundreds of Keldon warriors leapt from the ship, landing on the dreadnought's wide scaley back, and they drove their blades and cleated boots into the creature's hide to secure themselves.
 
-![](https://media.wizards.com/2022/images/daily/hyv2u4dq38n.jpg)
+![](https://i.ormos.uk/63/77/63774f593527bd41e6a9b954217b0edd52df9c06566afc810e36e55f41bad008.jpg)
 
 Art by: [Daniel Ljunggren](https://web.archive.org/web/20220815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Daniel%20Ljunggren%22])
 
@@ -475,7 +475,7 @@ Ertai bellowed, "Sheoldred will hear of this!"
 
 The creature crumpled, one joint at a time relaxing into death. The Keldons on its back let out a cheer and then flattened themselves, bracing to ride out its fall. The Benalish knights who'd been fighting underneath the dreadnought scattered. Jaya and Ajani both stared up at the nearing bulk of the dreadnought's underbelly, how it blotted the sky. Jaya scrambled out from underneath the dreadnought, squeaking past its final crash into the earth. The sound resounded in the mountains. Then, after that, the roar of avalanches and tumbling stone, until that, too, trickled into silence.
 
-![](https://media.wizards.com/2022/images/daily/9hdng3bf2us.jpg)
+![](https://i.ormos.uk/26/38/2638265c7e530cedd6bd1f75d41f317c6fa341d811191d2ae4d42cac69f74dda.jpg)
 
 Art by: [Aurore Folny](https://web.archive.org/web/20220815000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Aurore%20Folny%22])
 

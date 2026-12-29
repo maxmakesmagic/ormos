@@ -100,7 +100,7 @@ As designers, that means it's our job to make sure that we're constantly challen
 
 This constant evolution is more than just a means to entertain the players. It's the key to *Magic*'s identity. The constant churn of new cards and new ideas is the most defining trait of the game. To continue my slew of metaphors, *Magic* is a shark that must keep swimming or die. *Magic* doesn't want change, it *needs* change.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Aberrant-Researcher.jpg)
+![](https://i.ormos.uk/77/5a/775adc776e86d28f1f4ede3554831a412d510c9e6433d0164b1d769879abd223.jpg)
 
 [Aberrant Researcher](https://web.archive.org/web/20160425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aberrant+Researcher) | Art by [Nils Hamm](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Nils+Hamm%22%5d)
 
@@ -130,7 +130,7 @@ Let's explore different ways this tension plays out in game design.
 
 When I first pitched the idea of split cards, the rules manager told me we could do them by writing the cards out as modal cards. We didn't need the crazy two-card layout. When I first suggested we do double-faced cards, the rules manager said we could do them as flip cards (the cards from *Champions of Kamigawa* block that flipped their orientation). Whenever I come up with a new idea, the rules manager is there to figure out how we can use existing technology to make it work.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Furtive-Humonculous.jpg)
+![](https://i.ormos.uk/ea/91/ea91e96e4080d5e07d51a334d574534d87a8b7ac9a6f454d7b0b22113c4892b0.jpg)
 
 [Furtive Homunculus](https://web.archive.org/web/20160425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furtive+Homunculus) | Art by [Wayne Reynolds](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wayne+Reynolds%22%5d)
 
@@ -160,7 +160,7 @@ An expression I like is "Tension is what holds up a tepee." You start building a
 
 The first solution to the problem is seeing the tension as something productive. Each force helps keep the other in check. For example, with *Shadows over Innistrad*, we wanted to make sure that the set felt like a return to a beloved plane but also had its own identity. The solution was to start with Gothic horror but find some new way to approach it. Once we stumbled upon the idea of mystery and madness being our themes, we realized that we could deliver on Gothic horror without just repeating what we had done the last time we visited Innistrad.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Clue-3.jpg)
+![](https://i.ormos.uk/5d/f2/5df28697d14f878116cbd744c553f924f6154ad75fb1c5a032da9bb41335a718.jpg)
 
 Clue Token | Art by [Zezhou Chen](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zezhou+Chen%22%5d)
 
@@ -182,7 +182,7 @@ This lesson is a corollary to the last one. If each force has its own strength, 
 
 I talk all the time about how I like to start each design from a different vantage point. I also like to make sure that each design is taking advantage of different aspects of the game. Sometimes the force of change is guiding me, while other times it's more the force of stability. The key is mixing it up so that I'm not always using the forces in the same capacity.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Inner-Struggle.jpg)
+![](https://i.ormos.uk/e7/32/e7321f8ac4a9a732dce5e6cccecd07e87f7d01b8d508aa98593170e387ae3c91.jpg)
 
 [Inner Struggle](https://web.archive.org/web/20160425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inner+Struggle) | Art by [Mathias Kollros](https://web.archive.org/web/20160425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mathias+Kollros%22%5d)
 

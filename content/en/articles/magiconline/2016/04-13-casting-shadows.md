@@ -76,19 +76,19 @@ One of the constant constraints that *Magic Online* operates under is the need t
 
 One of the challenges we've dealt with—and many of you have dealt with too—is what I think of as the "[Fling](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling) problem." Allow me to illustrate by walking through the steps to cast [Fling](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling):
 
-![](http://media.wizards.com/2016/images/daily/MD20160413_Fling-in-Hand.png)
+![](https://i.ormos.uk/5f/62/5f62af26ee826e5e9273fed6eff8bc11305b76397ce369cda0478fac208b6146.png)
 
 *Step 1: Right-click on [Fling](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling) in your hand.* 
 
-![](http://media.wizards.com/2016/images/daily/MD20160413_Targeting.png)
+![](https://i.ormos.uk/cb/33/cb33bef5b9998ec663bf691861c51c03503ab516200684c28ebd82a19df34a37.png)
 
 *Step 2: Choose a target for [Fling](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling)'s effect.* 
 
-![](http://media.wizards.com/2016/images/daily/MD20160413_Payment.png)
+![](https://i.ormos.uk/df/4a/df4ad19e3acead575e069ced5126beb353c2c73f4146a25337f141c5544d406b.png)
 
 *Step 3: Pay the mana cost to cast [Fling](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling).* 
 
-![](http://media.wizards.com/2016/images/daily/MD20160413_Sacrifice.png)
+![](https://i.ormos.uk/4a/a5/4aa5526f0184db14458eb2d595b666895e02877c0611243f7650a8916c9e1946.png)
 
 *Step 4: Choose a creature to sacrifice as an additional cost.* 
 
@@ -106,7 +106,7 @@ So you understand the problem now. One of the most common issues players experie
 
 What we're trying with the latest entry into the [Fling](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling) family, [Angelic Purge](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Purge), is some extra reminder text. This is text not present on [Fling](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling) itself, and I suspect that's one of the reasons people get confused: "Choose target creature or player" just isn't descriptive enough.
 
-![](http://media.wizards.com/2016/images/daily/MD20160413_Angelic-Purge-Targeting.png)
+![](https://i.ormos.uk/a7/6a/a76aeca9cec4619bcab876e9d25755cd443acb7123070502c2ff940f1ce095f8.png)
 
 This text is pretty clear as to what you're doing when you're clicking. I'll be honest with you all, I don't know that this will solve the [Fling](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling) problem completely, but I do know that reminder text is often helpful, so I'm all for expanding its use whenever prudent.
 
@@ -116,7 +116,7 @@ Appropriately enough, as I write this article, I almost forgot the creation of s
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forgotten+Creation)](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Creation)
 
-![](http://media.wizards.com/2016/images/daily/MD20160413_Trigger-Prompt-Box.png)
+![](https://i.ormos.uk/a2/c4/a2c4de9a156901f14b0117a84fb3084ae305f6699b3fede86c71d8d51410b1b3.png)
 
 We put "Use \[CARDNAME\]'s ability?" on a lot of things pretty regularly, but this seemed worth creating a special case for. It's possible that nobody would make the mistake of accidentally discarding their hand with that default text in place, but with these extra words, it's just that much less likely.
 
@@ -126,7 +126,7 @@ Stop me if you've heard this one: "What the Jace? I thought I had my stop set, w
 
 For those of you who don't know what I'm talking about, stops are how you indicate to the game that you'd like to get priority during a specific step or phase, letting you cast a spell or activate an ability. There's a stop setting for almost every step and phase, but most of them start the game set to "off."
 
-![](http://media.wizards.com/2016/images/daily/MD20160413_Phase-Ladder.jpg)
+![](https://i.ormos.uk/b6/86/b6861f27e0dd1079fe5c43b89485afd927b376bb9609264ae4d08ae4cf59b04f.jpg)
 
 The white triangles indicate where the game will ask you to do something, and you'll skip through the steps and phases with black triangles. The top row of stops is for your opponent's turns, and the bottom row of stops is for your own turns. Until the release of *Shadows over Innistrad*, clicking any of the triangles toggled them between the two states.
 
@@ -134,17 +134,17 @@ The problem is that it's really easy to accidentally click on one of them when y
 
 Here's how that works. We start with the phase ladder as it exists with the lock.
 
-![](http://media.wizards.com/2016/images/daily/MD20160413_Locked-Phase-Ladder.png)
+![](https://i.ormos.uk/1c/31/1c31dd136bf3a1ff92a867416de6a9286b1334ad4f1a21cb5b48b8d292d73385.png)
 
 All the way on the right, you can see the padlock icon, indicating that left-clicking the phase ladder won't do anything. If you try, the lock will softly flash at you, enough to draw the eye but not so much as to be obtrusive. Now, left-clicking the padlock icon itself...
 
-![](http://media.wizards.com/2016/images/daily/MD20160413_Unlocked-Phase-Ladder.png)
+![](https://i.ormos.uk/4f/7e/4f7edc482461fa10e71f2fcc538d057d426334e2b974f067f519dc7bd8ec777c.png)
 
 ...opens the lock, letting you click your stops freely again. The lock will remember whether you had it open or closed, with the setting saved to your computer. It starts off locked, but if you don't like it, you can click the lock to open it and leave it opened. It'll stay open on that computer until you reinstall *Magic Online*.
 
 Even when the phase ladder is locked, you'll be able to right-click a stop to set or remove it. That menu hasn't changed. You'll still see this:
 
-![](http://media.wizards.com/2016/images/daily/MD20160413_Phase%20Ladder%20Context%20Menu.png)
+![](https://i.ormos.uk/e4/46/e446fa2bb6e8cf3a79c8a51322632e93a2f32eec9fd362457c523834bb7a8981.png)
 
 You're never cut off from making the changes to your stops, but our goal with this feature was to make sure that every change to your stop settings is deliberate.
 
@@ -180,11 +180,11 @@ And then along came delirium, and it practically begged for the same thing. You'
 
 When you start the game with one or more cards that have a delirium ability in your deck, you are treated to this sight:
 
-![](http://media.wizards.com/2016/images/daily/MD20160413_Delirium-Indicator-0.png)
+![](https://i.ormos.uk/79/e5/79e5ad36a2bf3441bb7af97ef7dfceb47421c0fd10c433983c506ea2ac34406d.png)
 
 As card types fill your graveyard, the number will automatically update. But it's not just the number that's important. You also need to know *which* card types are present. Right-click those words, and a tooltip appears, telling you in plain English which card types are present.
 
-![](http://media.wizards.com/2016/images/daily/MD20160413_Delirium-Indicator-4.png)
+![](https://i.ormos.uk/f3/44/f344081c4258619ca34b856cf6a96ad681a133965039fc9ebf9d91fe1cbb41d9.png)
 
 This indicator only appears on your graveyard at the start of the game. Your opponent won't see it. Once one of your delirium cards becomes visible, though, it'll be visible to them for the rest of the game, too.
 

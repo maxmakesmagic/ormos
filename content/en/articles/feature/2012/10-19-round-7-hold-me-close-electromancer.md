@@ -64,7 +64,7 @@ While Finkel's run in 2012 has been pretty amazing, Rachid has had a similarly i
 
 Rachid was on the play, but had a mulligan which would hamper him slightly. A [Rakdos Shred-Freak](https://web.archive.org/web/20121019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Shred-Freak) got to hit once before trading with Duke's [Goblin Electromancer](https://web.archive.org/web/20121019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Electromancer). From there, things went south for Rachid, who could not get past two lands. The same could not be said of Duke, who got up to five lands without incident, casting [Runewing](https://web.archive.org/web/20121019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runewing) along the way, and a [Thoughtflare](https://web.archive.org/web/20121019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtflare) at the end of Rachid's turn before he had to discard.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r7_rachid.jpg)
+![](https://i.ormos.uk/db/a3/dba37fc56c2f9a803d739f6221d067f4f6e3ab8ed5354d51f7029fd478e62b6e.jpg)
 
 *Denniz Rachid, taking his mana starvation well.*  
   

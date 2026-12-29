@@ -246,7 +246,7 @@ render_recovery:
 ---
 By the time you are reading this, the 2011 World Championships will be mere hours away. Some of the best players in the world—joined by some of the greatest players of all time—will battle it out across four days and multiple formats. For singles competitors, Worlds is a three-format tournament, combining Modern, *Innistrad* draft, and of course the Standard format over a three-day period. At the end of the three Swiss formats, we will cut to a Top 8, who will determine the 2011 World Champion via single-elimination Standard play.
 
-[![](http://media.wizards.com/images/magic/daily/td/td169_worlds.jpg)](https://web.archive.org/web/20111117000000/http://staging.wizards.com/Magic/TCG/Events.aspx?x=events/magic/worlds) 
+[![](https://i.ormos.uk/37/ca/37cabd8bfe4bdfd9a58845f9fe073ff45f6ee2ba46cd26b3136a6fe4a02a140f.jpg)](https://web.archive.org/web/20111117000000/http://staging.wizards.com/Magic/TCG/Events.aspx?x=events/magic/worlds)
 
   
 
@@ -254,7 +254,7 @@ Today in Top Decks we will focus on the myriad of different Standard decks that 
 
 Let's check out what each different color is offering in Standard.
 
-![](http://media.wizards.com/images/magic/daily/td/td169_r.jpg) 
+![](https://i.ormos.uk/89/22/892249ffa50448c2d1b247e8024449c73a472077bd3fd1edbfd8339e77bda6c6.jpg)
 
   
 
@@ -360,7 +360,7 @@ The Blue-Red Tempo deck even incorporates Vapor Snag to help Snapcaster Mage "bu
 
 That said, much of red's contribution in this format seems to be going hand-in-hand with longtime color ally...
 
-![](http://media.wizards.com/images/magic/daily/td/td169_g.jpg) 
+![](https://i.ormos.uk/f9/1b/f91ba292c94dba604b072f2e34f8c7014b4569c43fb330ccfaa6584f6b09dce4.jpg)
 
   
 
@@ -562,7 +562,7 @@ This kind of a deck, with so many colorless-mana-producing lands, has to resort 
 
 The difference here is the versatility of the mana base. Wolf Run Robots plays four copies of Glimmerpost to defend against beatdown (with Primeval Titan setting up 6 to 14 life). Additionally the deck plays not only all four copies of Inkmoth Nexus but four copies of Kessig Wolf Run! The justification of the latter is that sometimes you are counter-locked by Blue-Black Control, and being able to naturally draw a Kessig Wolf Run makes every dorky mana creature into a legitimate threat.
 
-![](http://media.wizards.com/images/magic/daily/td/td169_w.jpg) 
+![](https://i.ormos.uk/69/84/698489adada135a19dce92698fe193de3ccc5d6e8b3951620e77878f52e26268.jpg)
 
   
 
@@ -701,7 +701,7 @@ However, the one card that makes white-blue decks go is Moorland Haunt. Moorland
 
   
 
-![](http://media.wizards.com/images/magic/daily/td/td169_u.jpg) 
+![](https://i.ormos.uk/25/c2/25c2af74ec569892daa37d5b15e0efe63782af86d65b50367497768d0c7c2bdd.jpg)
 
   
 
@@ -876,7 +876,7 @@ Medina's deck includes a reanimator sub-theme, with Liliana of the Veil and Forb
 
 It is not hard to imagine why some players love a Solar Flare.
 
-![](http://media.wizards.com/images/magic/daily/td/td169_b.jpg) 
+![](https://i.ormos.uk/e5/90/e5907524fd35914d4d37b337986b651ddfac8bbb703c4d5387f979816edea5e9.jpg)
 
   
 
@@ -953,7 +953,7 @@ Infect is... Infect. Straightforward, double damage; an inheritor of Phyrexian *
 
 Better than it might look: Virulent Wound.
 
-![](http://media.wizards.com/images/magic/daily/td/td169_virulent.jpg) 
+![](https://i.ormos.uk/b5/94/b594089976afc1f6adfcf1569b7d6cd887ef99a5ee3875ecacef65daa238080b.jpg)
 
   
 

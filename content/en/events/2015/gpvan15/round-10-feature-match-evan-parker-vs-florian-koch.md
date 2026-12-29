@@ -66,7 +66,7 @@ Koch opened with a [Thoughtseize](https://web.archive.org/web/20150222000000/htt
 
 Parker untapped and hit for three. He Bolted away the Ooze when Koch sent his creatures, falling to 11 life. Koch played his [Lingering Souls](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls). He was tight on mana and had no disruption, opening the door for a quick combo victory. Parker gave him a brief sweat with an end-of-turn [Deceiver Exarch](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch), but didn’t have the Twin to go with it. He just hit with it for one, unwilling to lose his Clique to a Souls token. Koch hit back for five and cleared out the Exarch with [Maelstrom Pulse](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Pulse). Parker needed action, and quick.
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan_r10parker.jpg)
+![](https://i.ormos.uk/16/8b/168bf3018b92e6598c688a73b084d0c063f6ec7f38e1a861e561cfb1551f960d.jpg)
 
 He found [Serum Visions](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions) and cast it immediately, but had no follow-up. Again Koch’s creatures crashed into the Red Zone. Parker flashed in [Snapcaster Mage](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) and readied the Bolt in his graveyard as he blocked [Tarmogoyf](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf). However, a fourth land for Koch forced a change of plans as [Siege Rhino](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) hit play and drained Parker down to just one life. He Bolted one of the Souls and prayed for a miracle. None was forthcoming, and he was trampled.
 
@@ -80,7 +80,7 @@ He brought out his Ooze and passed with three open including one green. Koch con
 
 Florian Koch defeats Evan Parker 2-0
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan_r10koch.jpg)
+![](https://i.ormos.uk/ee/eb/eeeba794fd8ffc637543f3512e0c337587d0b8253477a31182eb9549cd5e9b49.jpg)
 
 **The Aftermath**
 

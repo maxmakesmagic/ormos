@@ -86,11 +86,11 @@ Looking at her through these etherium-colored lenses, we have:
 
 **Tribal Support**—While she doesn't have many direct mechanical bonuses for any one tribe, Breya is really exciting thematically. As an artifact Human who sacrifices other artifacts for power, Breya plugs into many different themes. The first obvious theme is Thopters:
 
-![Thopters](http://media.wizards.com/2016/images/daily/4spgrTGkKL_thopters.png)
+![Thopters](https://i.ormos.uk/94/89/9489effafd2113da937d3ad2f358738bdd54d6ea74e6b67d45c4a260a2a1de1b.png)
 
 More specifically though, I like Breya with a group of "makers"—Artificers and Rogues who bring their own Thopter minions with them when they arrive on the field:
 
-![Makers](http://media.wizards.com/2016/images/daily/biPMfXPlxR_makers.png)
+![Makers](https://i.ormos.uk/e4/2a/e42af6924d2a85238e761398f458da7878f0ab01d5dcdba88467e5d303fad786.png)
 
 While there is nothing that directly speaks to a bonus for Thopters and Thopter creators, it's clear that Thopters are what Breya most expects to remake at her whim.
 
@@ -98,13 +98,13 @@ It doesn't end there, though! Breya's colors and abilities push her to play heav
 
 **Attack Power**—While Breya doesn't have the abilities to make you want to swing into the red zone for commander damage, she does have one ability that lets her repeatedly do 3 damage to a player. It seems worth the effort to focus there if we want Breya to take out rival commanders quickly.
 
-**Synergies**—Breya really shines here. She requires you to create a steady stream of artifacts while also making a quite a bit of mana. You don't have access to green for mana ramp, but thankfully, artifacts are pretty good at making mana.![](http://media.wizards.com/2016/images/daily/hlRhrAOuN4_mana.png)
+**Synergies**—Breya really shines here. She requires you to create a steady stream of artifacts while also making a quite a bit of mana. You don't have access to green for mana ramp, but thankfully, artifacts are pretty good at making mana.![](https://i.ormos.uk/ff/ab/ffaba8484598275d926c63d953232c9221c7cde77de682443d4481ac34884f05.png)
 
 Creating lots of artifacts with plentiful mana then creates a stage for Breya to take over the stage. She can heal you, kill your opponents, kill your opponent's creatures... she is well worth the payout of running a heavy artifact theme!
 
 But how do we get all those artifacts? We can look for generators of all sorts to help us out:
 
-![](http://media.wizards.com/2016/images/daily/BHMx9wI3Fe_generator.png)
+![](https://i.ormos.uk/db/cf/dbcf67698cf227cd4e2d9a934673e88465ac10a2e60fba763c7df8e6703fdfc8.png)
 
 If you want to use more instants and sorceries, [Metallurgic Summonings](https://web.archive.org/web/20161024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metallurgic+Summonings) and [Trail of Evidence](https://web.archive.org/web/20161024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trail+of+Evidence) let you turn your spells into artifacts as well.
 

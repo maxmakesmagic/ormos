@@ -61,7 +61,7 @@ render_recovery:
 ---
 Pedro Carvalho is a 27-year-old part-time lawyer and part-time Magic player from Rio de Janeiro, Brazil, and he showed up with an interesting tweak on Abzan Aggro this weekend. Carvalho has a Top 8 finish at Pro Tour *Return to Ravnica* and two Grand Prix Top 8s to his name, and I always respect his opinion on aggro decks. 
 
-![](http://media.wizards.com/2015/events/gpsao15/Pedro-Carvalho.jpg)  
+![](https://i.ormos.uk/e3/d2/e3d2596310c36741c79d962059c11fa558c86108897d215ab705ba343445aceb.jpg)\
 *Pedro Carvalho is playing maindeck [Den Protector](https://web.archive.org/web/20150503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector).* 
 
 For this event in particular, he had a good reason to test a lot: two Pro Tour money finishes left him with only 17 pro points on the season, and a good performance here could give him the 3 points he needs to qualify for Pro Tour Magic *Origins* in Vancouver. At an 8-2 record so far, he's still in the running. 

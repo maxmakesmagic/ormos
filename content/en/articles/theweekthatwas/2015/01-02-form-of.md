@@ -68,7 +68,7 @@ I'm going to guess you want to take a look at what I'm talking about before I st
 
 Let's take a quick look at what this card does, and then we can start looking through our stacks of Commander cards and seeing what decks it will fit into. It's pretty unique among clone effects in that it actually replaces the creature in play—bouncing it and putting a token copy of it into play. Very flavorful, and a little bit surprising that this flavor space for clones hasn't been explored before. Just on the basis of flavor, it's going right into my [Lazav, Dimir Mastermind](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lazav%2C+Dimir+Mastermind) deck; which is built around a hard-boiled crime novels theme. The idea of removing the target from play and replacing it, albeit under your control, is straight out of any number of paperback original novels.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/pn4d3m50fg_cardart.jpg)
+![](https://i.ormos.uk/e0/6a/e06a0981521667d6025fbb9f8ce30ff28fa2c1084fe612801a279e56af5889ce.jpg)
 
 Supplant Form | Art by: [Adam Paquette](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Adam%20Paquette%22%5D)
 

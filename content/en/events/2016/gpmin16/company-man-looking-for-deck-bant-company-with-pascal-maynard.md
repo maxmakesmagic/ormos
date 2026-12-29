@@ -67,7 +67,7 @@ What was Maynard looking to play this weekend? Why did he ended up playing Bant 
 
 Maynard explained why Bant Company is better than Four-Color Rites in the current Standard.
 
-![](http://media.wizards.com/2016/events/gpmin16/GPMINN_16Maynard1.jpg)
+![](https://i.ormos.uk/3c/2e/3c2e7d08d19f35903cbf6918cf4b67ea1ebcf3ab2b521312d8e5b52d0d5b27c2.jpg)
 
 “Eldrazi Skyspawner helps against the Humans decks by simply blocking a pair of 2/1s. [Eldrazi Displacer](https://web.archive.org/web/20160528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Displacer) is the best card I can have against Green-White Tokens. The combination of [Eldrazi Displacer](https://web.archive.org/web/20160528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Displacer) and [Reflector Mage](https://web.archive.org/web/20160528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage) can often lock Four-Color Rites players out of the game. By accruing card advantage and playing the game at instant speed, Bant Company can fight against anyone, even the most controlling opponents. Four-Color Rites is very soft to board sweepers and White-Black Control is especially rough. Bant Company has winnable matchups against everything by applying good fast pressure and being able to produce a lot of card advantage in the late game while also getting to play creature lands like [Lumbering Falls](https://web.archive.org/web/20160528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lumbering+Falls). Bant Company was very weak to the Four-Color Rites deck, but that deck seems like it would be less popular now that (1) Seth \[Manfield\] has won GP New York with White-Black. ”
 

@@ -104,7 +104,7 @@ Jaya laughed. "Oh, don't look like that." She sighed and her expression turned s
 
 Chandra let her breath out. She was still mad, but this was starting to sound almost reasonable. She wasn't sure what she would have done in Jaya's place. *I wouldn't have lied about who I was for years*, she thought sourly. She was pretty sure she wouldn't. Though being worshipped like a god was sure to get old fast, considering how long Chandra had lasted just as abbot.
 
-![Art by Deruchenko Alexander](https://media.wizards.com/2018/images/daily/cardart_ORI_Abbot-of-Keral-Keep.jpg)
+![Art by Deruchenko Alexander](https://i.ormos.uk/4b/f0/4bf080fae284b289edce0380f62a23db21cc489de2f04440661834b8a90742e3.jpg)
 
 [Abbot of Keral Keep](https://web.archive.org/web/20180509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abbot+of+Keral+Keep) | Art by [Deruchenko Alexander](https://web.archive.org/web/20180509000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bDeruchenko%5d+%5bAlexander%5d)
 
@@ -142,7 +142,7 @@ Chandra looked toward where Jaya stood on the mound of dirt, keeping watch. "And
 
 "Yes, to help protect the excavation from Multani's attacks. In his semiconscious state, he senses that the Sylex is being uncovered, brought closer to the surface, and he fears it. For good reason; it caused great damage to him." Karn looked off toward the forest, where the morning wind stirred the tree canopies. "He does not want Dominaria harmed again. When he wakes, he'll understand that I'm taking it away to end the Phyrexian threat."
 
-![Art by Florian de Gesincourt](https://media.wizards.com/2018/images/daily/cardart_DAR_Natures-Sprial.jpg)
+![Art by Florian de Gesincourt](https://i.ormos.uk/ea/5c/ea5cfa7e9319452db8f66854f880a9abca01b91c81d10fdf617a1f6a6dc6d954.jpg)
 
 [Nature's Spiral](https://web.archive.org/web/20180509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nature%27s+Spiral) | Art by [Florian de Gesincourt](https://web.archive.org/web/20180509000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bFlorian%5d+%5bde%5d+%5bGesincourt%5d)
 
@@ -194,7 +194,7 @@ She blasted the first line of trees, then flung fireballs over their burning can
 
 Except more trees came, and more, and more. They were desperate to get to Karn and the Sylex. If they reached him, they'd tear him apart. Chandra kept up the fire streams, digging deep for her power and yelling until her throat was dry and hoarse. The valley filled with smoke and fire.
 
-![Art by Yongjae Choi](https://media.wizards.com/2018/images/daily/cardart_DAR_Chandras-Outburst.jpg)
+![Art by Yongjae Choi](https://i.ormos.uk/59/c8/59c850259c101a4d10bb078b7267b49b332e4c5ff8aeb031576ae49e64172379.jpg)
 
 [Chandra's Outburst](https://web.archive.org/web/20180509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Outburst) | Art by [Yongjae Choi](https://web.archive.org/web/20180509000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bYongjae%5d+%5bChoi%5d)
 
@@ -214,7 +214,7 @@ A pile of smoldering wood near the crater tumbled over as Karn pushed his way fr
 
 Multani pushed forward out of the forest and stepped onto the bare scorched earth. He kicked the mounds of broken and burning trees aside as he strode toward them. All around the valley, more animate trees burst out of the forest to gather for a charge. Chandra braced herself. "We can hold them off!"
 
-![Art by Titus Lunter](https://media.wizards.com/2018/images/daily/cardart_DAR_Ancient-Animus.jpg)
+![Art by Titus Lunter](https://i.ormos.uk/7c/be/7cbe7821eb16d33c01bdd9ea65f91bb7ad52f379f371d8c6f9ccfbb10094b40e.jpg)
 
 [Ancient Animus](https://web.archive.org/web/20180509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Animus) | Art by [Titus Lunter](https://web.archive.org/web/20180509000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bTitus%5d+%5bLunter%5d)
 
@@ -254,7 +254,7 @@ Time seemed to slow, and Chandra drifted on it like a light herself. After argui
 
 The ashy bark of his skin turned darker and richer, and green plants sprouted along the tops of his hands and arms, running up to his back, up to soften the wooden crown of his head. Flowers in a whole riot of colors appeared in the green, their petals unfurling. The angry gold light from his eyes and mouth faded to a deep blue, and she was sure she saw awareness there. All around him, the roots of the animate trees sank into the disturbed earth.
 
-![Art by Ryan Yee](https://media.wizards.com/2018/images/daily/cardart_DAR_Multani-Yavimayas-Avatar.jpg)
+![Art by Ryan Yee](https://i.ormos.uk/f1/2d/f12d454101907e62c929dec1ef180f7f5d5600c8db4b9a335145a0a0489ebbfc.jpg)
 
 [Multani, Yavimaya's Avatar](https://web.archive.org/web/20180509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Multani%2C+Yavimaya%27s+Avatar) | Art by [Ryan Yee](https://web.archive.org/web/20180509000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bRyan%5d+%5bYee%5d)
 
@@ -288,7 +288,7 @@ Chandra turned toward her. "Really? You mean—"
 
 Jaya clapped her on the shoulder. "Yes, really. You're not there yet, but what you did with Multani shows me you have potential. Now come on, let's get out of here."
 
-![Art by Titus Lunter](https://media.wizards.com/2018/images/daily/cardart_DAR_Forest-2.jpg)
+![Art by Titus Lunter](https://i.ormos.uk/ed/36/ed36d8410dac85adff64e9884019acb08450b2169637b4f7ed19d6713f7289e7.jpg)
 
 [Forest](https://web.archive.org/web/20180509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) | Art by [Titus Lunter](https://web.archive.org/web/20180509000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bTitus%5d+%5bLunter%5d)
 
@@ -316,7 +316,7 @@ Karn regarded her in silence. "I regret . . . I would not have chosen for him
 
 Karn looked from Jhoira to Teferi, hesitating. "So we are back aboard the *Weatherlight*. What is our purpose here?"
 
-![Art by Eric Deschamps](https://media.wizards.com/2018/images/daily/cardart_DAR_Weight-of-Memory.jpg)
+![Art by Eric Deschamps](https://i.ormos.uk/43/60/4360c4e9be7e64cecc9c92764d81391faca3e7839de356719699cfcaeaa90b90.jpg)
 
 [Weight of Memory](https://web.archive.org/web/20180509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weight+of+Memory) | Art by [Eric Deschamps](https://web.archive.org/web/20180509000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bEric%5d+%5bDeschamps%5d)
 
@@ -354,7 +354,7 @@ As the *Weatherlight* sailed over Yavimaya, Gideon told Chandra about their plan
 
 Chandra looked at Gideon, who said pointedly, "It's also a soul-drinker."
 
-![Art by Chris Rahn](https://media.wizards.com/2018/images/daily/c4rd4r7_iRMjR0j14m.jpg)
+![Art by Chris Rahn](https://i.ormos.uk/01/85/01855e7348521bbb8083eb6d2b3b5a19630033f1857b9af1f4cb86e5758aee43.jpg)
 
 [Blackblade Reforged](https://web.archive.org/web/20180509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blackblade+Reforged) | Art by [Chris Rahn](https://web.archive.org/web/20180509000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bChris%5d+%5bRahn%5d)
 
@@ -410,7 +410,7 @@ Jace said, "I agree Belzenlok has to be killed, but there's no time. You can com
 
 "Jace, that won't work," Liliana said wearily. "With my powers weakened, I can't help you. Not fully. We'll end up routed again, or worse. Just like on Amonkhet, at Bolas's mercy."
 
-![Art by Kieran Yanner](https://media.wizards.com/2018/images/daily/cardart_HOU_Lilianas-Defeat.jpg)
+![Art by Kieran Yanner](https://i.ormos.uk/62/ff/62ff9fcf54bbf9bca0ff75051ef0ffbba5749198e98459ea5498df77cc8658a6.jpg)
 
 [Liliana's Defeat](https://web.archive.org/web/20180509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%27s+Defeat) | Art by [Kieran Yanner](https://web.archive.org/web/20180509000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bKieran%5d+%5bYanner%5d)
 
@@ -454,7 +454,7 @@ He looked at the sinking sun, where the distant sea was turning golden in the li
 
 Jhoira smiled faintly. "I don't know what the future holds, and this might be a moment we both regret later. But this is a weapon you should have." She pulled the pendant off her neck and dropped it into Teferi's waiting palm. "Welcome back."
 
-![Art by Tyler Jacobson](https://media.wizards.com/2018/images/daily/cardart_DAR_Opt.jpg)
+![Art by Tyler Jacobson](https://i.ormos.uk/be/a1/bea142ff6d747dae5ec3a8113a3b6601b72be7f5d44ab1b8e05f067b51617216.jpg)
 
 [Opt](https://web.archive.org/web/20180509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opt) | Art by [Tyler Jacobson](https://web.archive.org/web/20180509000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bTyler%5d+%5bJacobson%5d)
 

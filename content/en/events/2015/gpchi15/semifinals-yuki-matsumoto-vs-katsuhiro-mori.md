@@ -74,7 +74,7 @@ When Katsuhiro Mori tried to tap down the flying [Mirran Crusader](https://web.a
 
 All Katsuhiro Mori had were artifact creatures. A happy coincidence for Yuki Matsumoto!
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba_Sun_Semifinals_Yuki_Matsumoto.jpg)  
+![](https://i.ormos.uk/5f/2c/5f2c983b1e270b2cf06988c7e7cdb2f196bbfbe3cb58ef405e89a814288fe289.jpg)\
 *A timely [Apostle's Blessing](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Apostle%27s+Blessing) wins Yuki Matsumoto the first game.* 
 
 # Game Two
@@ -83,7 +83,7 @@ All Katsuhiro Mori had were artifact creatures. A happy coincidence for Yuki Mat
 
 Yuki Matsumoto bolstered his army with [Runed Servitor](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runed+Servitor) and [Blinding Souleater](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Souleater), while all Katsuhiro Mori could do was add [Sphere of the Suns](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphere+of+the+Suns) to his side.
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba_Sun_Semi_Mori_Katsuhiro.jpg)  
+![](https://i.ormos.uk/2a/4b/2a4bcc4e852d88d2c3259c878c8d50a07f21b63c0070dd4e1076939adc11ceea.jpg)\
 *Katsuhiro Mori stumbles on mana, and couldn't stay afloat.* 
 
 The writing was on the wall and Katsuhiro Mori saw little way out of the fix he was in but tried [Terashi's Grasp](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terashi%27s+Grasp) on the opposing tapper anyway. Yuki Matsumoto was ready with [Apostle's Blessing](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Apostle%27s+Blessing) once more.

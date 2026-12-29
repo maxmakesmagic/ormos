@@ -69,9 +69,9 @@ For the most up-to-date list of preview outlets, bookmark this page and check ba
 
 And if you want to see all the cards in one place, you can check out the [*Magic: The Gathering® – Assassin's Creed®* Card Image Gallery](https://web.archive.org/web/20240614000000/https://magic.wizards.com/en/products/assassins-creed/card-image-gallery)! We'll update the gallery every morning once previews begin, Monday through Friday, so it'll contain all the cards previewed the previous day (and earlier) but not the day of.
 
-![Magic: The Gathering® – Assassin's Creed® Key Art](https://media.wizards.com/2024/images/daily/qel72DGbDNgL.jpg)
+![Magic: The Gathering® – Assassin's Creed® Key Art](https://i.ormos.uk/91/51/91512e3fbcf5d2bff034045cdc90a39465f37b2e0583b71865b1ffbe25a13679.jpg)
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20240614000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/ij6DQ-0Zb) 
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20240614000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/ij6DQ-0Zb)
 
 * * *
 

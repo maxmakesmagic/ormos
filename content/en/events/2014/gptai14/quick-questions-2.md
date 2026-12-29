@@ -54,17 +54,17 @@ render_recovery: []
 ---
 What bomb rare do you most want to open in *Magic 2015* sealed?
 
-![](http://media.wizards.com/2014/events/gptai14/QQ_Nakamura.jpg)
+![](https://i.ormos.uk/e7/5a/e75acd989d32fff2735a2672c167075e3ff2f3372c90d3873c7da7c669024470.jpg)
 
 ***Shuhei Nakamura:** – [Soul of Theros](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Theros) or [Soul of Shandalar](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Shandalar).* 
 
-![](http://media.wizards.com/2014/events/gptai14/QQ_Huang.jpg)
+![](https://i.ormos.uk/13/68/136875939050174524612d1f07471ff0193e1e273d141f1a82c910a28a6b50c6.jpg)
 
 ***Hao-Shan Huang:** – [Hornet Queen](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen).* 
 
  
 
-![](http://media.wizards.com/2014/events/gptai14/QQ_Li.jpg)
+![](https://i.ormos.uk/8c/42/8c42507b207b07a64b2b9db919db64e31b5f8ce654d416e1f8578ec06b631dd1.jpg)
 
 ***Fabian Li:** – [Nissa, Worldwaker](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Worldwaker).* 
 
@@ -78,7 +78,7 @@ What bomb rare do you most want to open in *Magic 2015* sealed?
 
 ***Yuta Takahashi:** – [Soul of Theros](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Theros).* 
 
-![](http://media.wizards.com/2014/events/gptai14/QQ_Lee.jpg)
+![](https://i.ormos.uk/60/98/6098d36783da569962cb46b3ef36325d55416a04083c0abf506f00e738d93ec9.jpg)
 
 ***Lee Shi Tian:** – [Scuttling Doom Engine](https://web.archive.org/web/20140726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scuttling+Doom+Engine). I can put it in to my deck no matter what color I am.* 
 

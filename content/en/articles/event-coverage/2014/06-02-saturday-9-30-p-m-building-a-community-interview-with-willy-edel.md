@@ -48,7 +48,7 @@ hen you think of Brazilian *Magic*, the first name that leaps to mind in most ca
 
 Past PV, I'm hoping that the next name that popped into your head was Willy Edel's. Edel is a bit of an enigma on the Pro Tour. He has been around seemingly forever, but he unfortunately often goes recognized as the Brazilian player who isn't PV. This belies his incredibly strong and steady performances, including six Grand Prix and four Pro Tour Top 8s and a number of other very near misses. It also fails to fully grasp just how important Edel has been to Brazilian *Magic*, and how different things would be if he had taken a different path.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpsao14/Edel.jpg)  
+![](https://i.ormos.uk/01/a7/01a7962e6b416206374fe78cc7062794427768e8283b2c62047a94feed797387.jpg)\
 *Willy Edel: A pillar of Brazilian* Magic *.* 
 
 "I used to play RPGs when I was like fifteen or sixteen," Edel told me, "but I always disliked that you didn't have a winner. You play for fun and everything, and I've always been a very competitive guy. One day at my RPG store, I saw some guys playing this new competitive card game, so I asked them to learn, they taught me, and here we are. It was like 19 years ago."
@@ -76,7 +76,7 @@ Still, I think that things are moving in the right direction. They're getting be
 
 And those big finishes really do help. Players that have big finishes at major events are highly celebrated in the Latin American community, much as Edel is in Brazil. Brazil has been fortunate to have a number of very celebrated professional players over the years, from Edel and da Rosa to former World Champion Carlos Romão. This has done wonders for their community down here, and is one of the major reasons that they are leaders in the region. But Edel wants that influence and celebration to spread outside the borders of Brazil. By incorporating players from other Latin American countries, Edel hopes to create beacons for all of the other countries in the region, to see their communities grow the way his own has.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpsao14/Edel_Kibler.jpg)  
+![](https://i.ormos.uk/a6/74/a6747bbacc55405329d80edb83a750950703e22d81fa3535e2864f03b6a211c8.jpg)\
 *Willy Edel: Kiblering before it was cool...* 
 
 "I really want to have a Mexican player or an Argentinean make it to at least Silver, maybe Gold," he told me. "Then, they can go back and inspire their communities to play more and harder. I think it's important that when a player has achieved a certain level of success, they come back and give back to their local community. I've gotten a lot from *Magic*. A lot of friends say that I am sacrificing myself working with the Latin Americans instead of a big team. I get several invites every Pro Tour to work with one of the big teams, and I always decline them. Maybe that's dumb. Maybe I could have better personal results if I would work with them, but I really enjoy what I am doing. For Pro Tour *Born of the Gods*, we only had about three Brazilians qualified, so I worked with some of the Europeans and only one of the Brazilians. I felt a little bad that I couldn't share my deck with the other two. I'm not sure what I'm doing for Portland yet, but if enough people qualify for it from Latin America, of course I will test with them. I have been told that I should focus on myself more, but I just can't.
@@ -89,12 +89,12 @@ Keep doing well was the appropriate thing to say, as Edel has had a very good ye
 
 "The World Championship last year was amazing," Edel gushed. "I played in the last Invitational in 2007, and it was the best tournament ever. The World Championship feels really close to that. They make you feel so important. They do a lot of advertising and publicity. And the other fifteen players were all really good! If I play here and leave 6-6, I would be really disappointed. You can't be disappointed with a 6-6 performance against the actual top players in the world. I really want to go back, this time prepare a little bit better. This year, there are two Latin American spots, so I would love for the two delegates to be myself and Paulo. He always works so hard and he's such a good player, I know that if we went and prepared together that we could do well."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpsao14/Edel1.jpg)  
+![](https://i.ormos.uk/6a/ed/6aed4bc5f432b8ad48919e638c7409cca5ed6c2ff1a69fff6ed64765fb3713aa.jpg)\
 *Edel played against da Rosa at the 2008 World Championships. This year, he hopes that they're on the same side.* 
 
 "For me, though, the best tournament in the world is the World *Magic* Cup. If it were between that and the World Championship, I would take the chance to represent my country in a heartbeat. I always wanted to be a soccer player, but I am so bad...there's just no way. I just love the thought of being on my national team, people cheering and singing the national anthem... I really like the thought of this. There's just such pride at the World *Magic* Cup, not just for the individual player, but for the country as a whole. I have never gotten as much support as I got when I was on the World *Magic* Cup team. And I can do exactly what I have been practicing for all of these years for the Pro Tour. I get to take my teammates, get everyone together, and work together with the other Brazilians. The last World *Magic* Cup was such a good experience! We had a very good team. We came just short, losing a very close match to miss out the Top 8. And I've never felt so sad for being unable to qualify my friends for the Pro Tour. I was really sad. I really want to go and really want to try again."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpsao14/Edel_team2.jpg)  
+![](https://i.ormos.uk/cb/1a/cb1a814ee25f439773760694b615d3ba01923544383faab80b5509b0f36c1314.jpg)\
 *Willy Edel and the 2013 Brazilian World **Magic** Cup team.* 
 
 Regardless of what it may mean to him, Edel always seems to be putting the thoughts and successes of his friends and the rest of the Latin American community over his own. He has been through the lean times, has succeeded only to fail time and again before finding his feet and making it to the top. He knows what it takes to succeed and has spent an enormous amount of time and effort trying to help convey that to his fellow players so that they don't have to go through the same trials and tribulations that he did.

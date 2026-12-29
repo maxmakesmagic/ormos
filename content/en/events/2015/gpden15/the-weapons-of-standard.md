@@ -60,7 +60,7 @@ I talked to representatives from a couple archetypes around the Day 2 field to s
 
 **Abzan Aggro – (13) Eric Froehlich**
 
-![](http://media.wizards.com/2014/events/gpden15/Eric%20Froehlich.jpg)
+![](https://i.ormos.uk/25/ce/25ce49e6bf9168c382c0bb2970cbe70c012a2c5a434f54c19b507f4be62d78a7.jpg)
 
  
 
@@ -78,7 +78,7 @@ This "under" strategy has been going well this weekend. Not only were all these 
 
 **Abzan Midrange – Paul Cheon**
 
-![](http://media.wizards.com/2014/events/gpden15/Paul%20Cheon.jpg)
+![](https://i.ormos.uk/34/f9/34f94024797b75d2db08608f220888c7bc47a08209a832bc780b0c8fa706dbee.jpg)
 
  
 
@@ -94,7 +94,7 @@ Though it's still a tougher game against hyper-aggressive strategies, those are 
 
 **Jeskai Ascendancy Tokens – David Ochoa**
 
-![](http://media.wizards.com/2014/events/gpden15/David%20Ochoa.jpg)
+![](https://i.ormos.uk/cd/03/cd03b519e76a849c3441d522b82eb1e45b321ac69e2b5134eb5f9b172f7f8ed6.jpg)
 
  
 
@@ -112,7 +112,7 @@ Despite Ochoa's reservations, a large percentage of the field is performing very
 
 **Abzan Whip – AJ Sacher**
 
-![](http://media.wizards.com/2014/events/gpden15/AJ%20Sacher.jpg)
+![](https://i.ormos.uk/0c/35/0c35e6d40f5331caac6f8df93d098e53000e40c76e5e84e648f0f196e3248a83.jpg)
 
  
 
@@ -128,7 +128,7 @@ Abzan Whip, like Cheon's "Big Abzan" is a way to still play to traditional stron
 
 **White-Red Tokens – (11) Sam Black**
 
-![](http://media.wizards.com/2014/events/gpden15/Sam%20Black.jpg)
+![](https://i.ormos.uk/b2/ec/b2ecd357b5edc115abeb0a87d108fd25980397b3bdec55bd4e65a0ad9e97665c.jpg)
 
  
 

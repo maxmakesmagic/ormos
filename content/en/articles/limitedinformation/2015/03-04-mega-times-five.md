@@ -97,7 +97,7 @@ Even the most basic pump spells help hammer home big chunks of damage. And the b
 
 I suspect that this will be played face down most of the time.
 
-![](http://media.wizards.com/2015/images/daily/cardart_OSPHMGF5MB.jpg)
+![](https://i.ormos.uk/36/1e/361eee055cfb191829adfa18a1d56db281b3fdba8508d826e2db3d7d06860ef7.jpg)
 
 Art by [John Severin Brassell](https://web.archive.org/web/20150304000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22John%20Severin%20Brassell%22%5D)
 
@@ -115,7 +115,7 @@ The megamorph cost on Marang River Skeleton is pretty reasonable as well, at jus
 
 I like this card. It's difficult to kill and should shore up the ground game nicely. The addition of megamorph only makes it better.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BwWwhBs5Yo.jpg)
+![](https://i.ormos.uk/e5/b1/e5b1bea99f37dcd497738ba0302904646fcf942f44e852270a09738fd2304b97.jpg)
 
 Art by [Jack Wang](https://web.archive.org/web/20150304000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jack%20Wang%22%5D)
 
@@ -133,7 +133,7 @@ So if this were just a 1/1 unblockable for one mana, I wouldn't play it unless i
 
 While it may be tempting to just run this card out there on turn one, you are likely better off waiting to megamorph Gudul Lurker. You'll make up the missed damage quickly, and although it's more mana, you'll have a solid creature: a 2/2 unblockable that can block if needed.
 
-![](http://media.wizards.com/2015/images/daily/cardart_TU3B3Z0ahY.jpg%20)
+![](https://i.ormos.uk/d2/b2/d2b2ded2ddf8f8b112255b0fa5c08567fc61ed1de8ed3131b9c22035cea03bfc.jpg)
 
 Art by [Christopher Burdett](https://web.archive.org/web/20150304000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Christopher%20Burdett%22%5D)
 
@@ -151,7 +151,7 @@ Stormcrag Elemental fully encourages chump blocks. Trample on a creature this bi
 
 The cost to cast and megamorph Stormcrag Elemental is high, which keeps it from being super exciting. But the power is there, and a morph that wins most combats and can act as a finisher is a fine playable to be sure.
 
-![](http://media.wizards.com/2015/images/daily/cardart_TPsQTQXil7.jpg)
+![](https://i.ormos.uk/3f/2d/3f2dc61666dbfb9e985cbc8496e559af893307510dcb700da11648ae21a16043.jpg)
 
 Art by [Ralph Horsley](https://web.archive.org/web/20150304000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Ralph%20Horsley%22%5D)
 
@@ -175,7 +175,7 @@ I have to wonder if it even matters, though. What is your opponent going to do? 
 
 The real question is if it's worth it to play the relatively mediocre body that is Salt Road Ambushers for that benefit. My guess is that it probably will be. It's not like the Ambushers are bad on their own. They just aren't *good* on their own. I'm sure it will come down to how many other ways you have to turn creatures face up. If you have a bunch, this card will shine.
 
-![](http://media.wizards.com/2015/images/daily/cardart_vIYr0noVfQ.jpg)
+![](https://i.ormos.uk/0f/ab/0fabe24f716d5699eb0004f17524dae00b4911db371d94d6aebe1f25e6c773bb.jpg)
 
 Art by Joseph Meehan
 

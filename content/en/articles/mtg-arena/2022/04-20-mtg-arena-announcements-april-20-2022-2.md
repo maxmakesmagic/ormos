@@ -90,7 +90,7 @@ If you want to get an early tabletop taste of the set, head down to [your local 
 
 # Grab *Streets of New Capenna* Preorder Bundles Now!
 
-![](https://media.wizards.com/2022/images/daily/en_58dbbn2kfet.jpg)
+![](https://i.ormos.uk/97/20/97207a11c33132191150142230236cd23c3710d459e7d2e92b04e5cb2957e078.jpg)
 
 Whether you're a competitive or casual player, don't miss your opportunity to get a head start on collecting the new set by grabbing one—or both!—of these preorder bundles for *Streets of New Capenna* before they disappear on April 28:
 
@@ -100,7 +100,7 @@ $49.99/€49.99
 
 *   Elspeth Resplendent sleeve (available at purchase)
 
-    ![Elspeth Resplendent sleeve](https://media.wizards.com/2022/images/daily/gu7a6bvd5rc_elspeth_resplendent_sleeve.png)
+    ![Elspeth Resplendent sleeve](https://i.ormos.uk/71/46/7146523b8d84978bf9ddc08f77fd634aa9b47f1dc438b17f43eb039a8803a83f.png)
 
 *   50x *Streets of New Capenna* packs (granted upon set release)
 *   1x Elspeth Resplendent card (granted upon set release)
@@ -112,7 +112,7 @@ $49.99/€49.99
 
 *   Ob Nixilis, the Adversary sleeve (available at purchase)
 
-    ![Ob Nixilis standing proudly over his defeated enemy, Xander](https://media.wizards.com/2022/images/daily/3xudr4w4snx_ob_nixilis_sleeve.png)
+    ![Ob Nixilis standing proudly over his defeated enemy, Xander](https://i.ormos.uk/f8/b9/f8b97c24c822e509460204940987678b46104a68dd05a901b061ae74ffea5ffb.png)
 
 *   Construct pet (available at purchase)
 *   Set Mastery Pass (granted upon set release)

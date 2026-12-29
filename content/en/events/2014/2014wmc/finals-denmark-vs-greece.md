@@ -74,7 +74,7 @@ A Seat: Socrates Rozakeas (Mardu Midrange)
 
 They were already a Cinderella story simply for making the Top 8. Even if they could get the better of Nam Sung Wook's Team South Korea, they would face either Team Slovak Republic or Team United States. A finals appearance seemed impossible. Showing the same grit that brought them to Sunday, they bested Owen Turtenwald and the Americans, and now stand just one match away from being World *Magic* Cup Champions. They came to the table brimming with energy and confidence.
 
-![](http://media.wizards.com/2014/events/2014WMC/f_denmark_greece.jpg)
+![](https://i.ormos.uk/fc/04/fc049fa39d08bdfa29a089d2f8a63a7dba49d3a2416954e28bafa29514875cec.jpg)
 
 *The two underdog teams squared off, with the winning team achieving* Magic *history for their country.* 
 
@@ -84,7 +84,7 @@ In the early turns it looked like the first game of the Whip-on-Whip match in th
 
 Next door in the B Seat, Thomas Enevoldsen was on the back foot against Bill Chronopoulos. He'd managed to resolve an early [Ashiok, Nightmare Weaver](https://web.archive.org/web/20141207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashiok%2C+Nightmare+Weaver) and sacrificed it to animate the [Savage Knuckleblade](https://web.archive.org/web/20141207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Knuckleblade) it exiled. Chronopoulos went overhead with [Stormbreath Dragon](https://web.archive.org/web/20141207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon). Enevoldsen's [Hero's Downfall](https://web.archive.org/web/20141207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) was a turn slow, and [Crater's Claws](https://web.archive.org/web/20141207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crater%27s+Claws) dispatched the Knuckleblade to clear a path for [Rattleclaw Mystic](https://web.archive.org/web/20141207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rattleclaw+Mystic) and [Elvish Mystic](https://web.archive.org/web/20141207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic). Enevoldsen had no immediate answer, and as he struggled to find his footing, Chronopolous shut the door with a bestowed [Boon Satyr](https://web.archive.org/web/20141207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Satyr).
 
-![](http://media.wizards.com/2014/events/2014WMC/f_greece1.jpg)
+![](https://i.ormos.uk/df/80/df806db3b14ede746b38754327c49803b97af1c3ebd8e9fe61899fe3dee71c3b.jpg)
 
 *Team Greece's Chronopoulos clears away stolen creatures with [Crater's Claws](https://web.archive.org/web/20141207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crater%27s+Claws).* 
 
@@ -98,7 +98,7 @@ Back in C, the board was getting very cluttered. Savvidis had a stocked graveyar
 
 Game 2 for Chronopoulos saw him stumble briefly on three lands with a hand full of reactive spells. Enevoldsen could hardly punish him with Blue-Black, and simply played out his lands. When he hit six, he tried Ashiok, but Chronopoulos spent [Temur Charm](https://web.archive.org/web/20141207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Charm) and [Stubborn Denial](https://web.archive.org/web/20141207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stubborn+Denial) to keep it off the board. Then he started casting [Stormbreath Dragon](https://web.archive.org/web/20141207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon)s.
 
-![](http://media.wizards.com/2014/events/2014WMC/f_nielsen_savvidis.jpg)
+![](https://i.ormos.uk/95/71/95719aa6badba68092642f4ded0bae43fccdffca6af113a9a30b7166391f1c25.jpg)
 
 *The two teams both had to defeat multiple Goliath-sized countries to get to here. Now, only one team match remained.* 
 
@@ -112,7 +112,7 @@ Enevoldsen had to spend his last two cards, a pair of [Hero's Downfall](https://
 
 So it would be Savvidis vs Nielsen for all the marbles. While all that was going on, Nielsen had found a window to swing in with his Rocs, backed by a recently-milled [Soul of Theros](https://web.archive.org/web/20141207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Theros). Which led to him saying "So I gain...26, go to 50."
 
-![](http://media.wizards.com/2014/events/2014WMC/f_savvidis.jpg)
+![](https://i.ormos.uk/6d/ed/6ded0fa040429d6fd42fed5e9092a410668d42dcbdb56740e27ddc048948cd92.jpg)
 
 *The Whip or Erebos match-ups can create some unruly battlefields. Savvidis, however, had the more unruly one.* 
 
@@ -128,7 +128,7 @@ Here, a moment of forgetfulness for Savvidis became a staggering blunder. With a
 
 **Savvidis 1 - Nielsen 1**
 
-![](http://media.wizards.com/2014/events/2014WMC/f_lastgame.jpg)
+![](https://i.ormos.uk/71/49/7149c9734b9b16a126ed19d18e427acc5359e8d57551c15fc43c8e74e713d969.jpg)
 
 *Teammates have gathered around Davvidis and Nielsen, the tournament to be decided by the result of their final game.* 
 
@@ -152,7 +152,7 @@ It was [Wingmate Roc](https://web.archive.org/web/20141207000000/http://gatherer
 
 A turn later, Team Denmark became World *Magic* Cup Champions.
 
-![](http://media.wizards.com/2014/events/2014WMC/2014wc_winner.jpg)
+![](https://i.ormos.uk/62/ac/62ac68f73f0ea0e1860248dc8e63073cc51bf1deb09e16f58a720f4b8435a200.jpg)
 
 *Congratulations to Team Denmark, 2014 World* Magic *Cup Champions!* 
 

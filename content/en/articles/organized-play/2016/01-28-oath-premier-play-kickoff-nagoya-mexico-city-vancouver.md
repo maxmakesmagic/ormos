@@ -78,7 +78,7 @@ Nagoya is the first to get started, as time zones ensure that this event will be
 
 Teamwork is something we will see at work at each of the three Grand Prix, and Nagoya will feature representatives from Japan's finest. Team Cygames—featuring Yuuki Ichikawa, Kentaro Yamamoto, and Teruya Kakumae—represents one of Japan's newest player groups, with Ichikawa being one of the flagship members.
 
-![](http://media.wizards.com/2016/images/daily/OP20160128_Ichikawa.jpg)  
+![](https://i.ormos.uk/e2/03/e20388a8d8f0abe3586b1f193b6356d3d379bf83ecef7edf60025cb08fdca177.jpg)\
 *Yuuki Ichikawa, of Team Cygames.*
 
 Ichikawa has come a long way from humble beginnings on NicoNico—the Japanese video streaming and content service similar to Twitch—as a *Magic Online* player. He eventually advanced to the ranks of the Pro Tour elite in 2014 with back-to-back Top 8s at [Pro Tour *Journey into Nyx*](/en/articles/event-coverage/undated/pro-tour-journey-into-nyx-coverage-events) and [Pro Tour *Magic 2015*](/en/articles/event-coverage/undated/pro-tour-magic-2015-coverage-events). His methodical and calculated play has earned the respect of professional *Magic* players worldwide, with No. 1–ranked player Owen Turtenwald even going so far as to say that Ichikawa is [one of the best players on the planet](http://www.channelfireball.com/articles/study-the-tape/) in one of his recent articles. If you're wondering what that is in reference to, I highly recommend taking a look at [his quarterfinal match in Pro Tour *Magic 2015*](https://www.youtube.com/watch?v=O1ueErB8bms) to get why Turtenwald regards him so highly.
@@ -87,14 +87,14 @@ Kentaro Yamamoto is no slouch either, with three Pro Tour Top 8s and Platinum st
 
 The other big team to expect out of Grand Prix Nagoya is Hareruya Pros, the team featuring Hall of Famers all under the recognizable cartoon sun banner of Tomoharu Saito's mega *Magic* store in Chiba.
 
-![](http://media.wizards.com/2016/images/daily/OP20160128_Yasooka.jpg)  
+![](https://i.ormos.uk/16/2c/162c351f8d04676767e0a8c67b1e43b072bd538cab3b970ca253ee666630cf8e.png)\
 *Pro Tour Hall of Famer Shota Yasooka, of Hareruya Pros.*
 
 Perhaps one of the most notable recent names is that of 2015 Hall of Famer Shota Yasooka, who was [inducted into the Pro Tour Hall of Fame](/en/articles/theweekthatwas/2015/07-31-introducing-the-2015-class-of-the-pro-tour-hall-of-fame) back in October. Having recently made the move to Hareruya Pros, the renowned designer of blue decks is now representing Hareruya on the Pro Tour. Will he continue to showcase his blue creations at the Modern Pro Tour?
 
 Also part of Hareruya is Hall of Famer Kenji Tsumura, who recently represented Team Japan at the [World *Magic* Cup](/en/articles/event-coverage/undated/2015-world-magic-cup). Tsumura has a storied history in the game, and is a symbol of Japan's biggest era in professional *Magic*. Joining Yasooka and Tsumura on the team is three-time Grand Prix Champion Yuta Takahashi along with Yoshihiko Ikawa.
 
-![](http://media.wizards.com/2016/images/daily/OP20160128_Watanabe.jpg)  
+![](https://i.ormos.uk/2e/02/2e0212684585cc2007b28efd258b151e75c30fc6985e3e1a19243f45c35619c8.png)\
 *Yuuya Watanabe, of Team...wait...which team?*
 
 The jury's still out on Yuuya Watanabe, [as it was announced](http://www.team-mint.jp/?mode=f4) that Grand Prix Nagoya will be his final tournament under the banner of Team Mint. Where will he go next? We'll just have to wait and see what the two-time Player of the Year does next.
@@ -107,14 +107,14 @@ Turns out, one familiar team will be heading to a different Grand Prix this week
 
 Team MTG Mint Card is getting a head start on beating jet lag by traveling to Grand Prix Mexico City as a stop in North America before the whole team continues their trek to Atlanta for the Pro Tour. They're not the only team with this plan, as Mexico City will be overflowing with some of *Magic*'s biggest teams from all over the world.
 
-![](http://media.wizards.com/2016/images/daily/OP20160128_T-C-J.png)  
+![](https://i.ormos.uk/0a/78/0a7871e0cce946154bcd87ba4e9c1229f4966e9c959150871c219cd9b9bd3e15.png)\
 *Lee Shi Tian, Jason Chung, and Paul Jackson, all part of MTG Mint Card.*
 
 Headlined by Lee Shi Tian, Team MTG Mint Card has some new additions as two continents converge in an effort to get an edge over what is expected to be a thoroughly difficult field to navigate.
 
 New Zealand's Platinum Pro, Jason Chung, and Australian Gold-level pro Paul Jackson, along with Zen Takahashi, Matt Rogers, and Chester Swords, have formed the New Zealand–Australia collective that will be joining the Asian pro lineup of Hong Kong Platinum Pro Lee Shi Tian, Taipei Gold-level Pro Huang Hao-Shan, Yam Wing Chung, and Chan Sze Hang. Tomoharu Saito is also preparing with this group for the Pro Tour, making this a joining of some of the Asia-Pacific's very best.
 
-![](http://media.wizards.com/2016/images/daily/OP20160128_Dex.jpg)  
+![](https://i.ormos.uk/b3/b2/b3b2c987bc84ff3c81a36a2beb0139208a90f261bc7866159a9af50ab39acfeb.jpg)\
 *The DEX Army from Pro Tour* Magic Origins*, along with a few Brazilian friends of the team.*
 
 Also coming to Grand Prix Mexico City is the DEX Army, the Iberican–Latin American alliance that brings together Spain, Portugal, and South America's best players. Captained by Pro Tour Hall of Famer Willy Del and featuring the best of Latin America's finest along with aspiring Pro Tour hopefuls, the DEX Army will be in Mexico City in full force.
@@ -129,12 +129,12 @@ And finally, Grand Prix Vancouver will feature some prominent North American tea
 
 One of the teams to watch during this weekend in Vancouver will be Team Ultra PRO. Friend and former coverage stalwart Adam Styborski did a [phenomenal write-up on the team of Hall of Famers and Pro Tour legends](/en/articles/magic-lifestyle/2016/01-25-digging-deeper-into-team-ultra-pro), and Vancouver will feature a few in their ranks test the new set.
 
-![](http://media.wizards.com/2016/events/2016sssc/2016sssc_pe-11.jpg)  
+![](https://i.ormos.uk/ac/76/ac768e3d550e1d0e77f6a1380cf577e709d872977ecc7e2a7d566ad2a9ce6f86.jpg)\
 *Samuel Black, member of Team Ultra PRO.*
 
 Samuel Black, coming off his win at the [2016 Super Sunday Series Championship](/en/articles/event-coverage/undated/2016-super-sunday-series-championship), has been staying in the Pacific Northwest this week and will be making the trek up to Vancouver with friend and teammate Matt Severa. They will be joined by Matthew Sperling and Tom Martell as Ultra PRO's representatives at Grand Prix Vancouver.
 
-![](http://media.wizards.com/2016/images/daily/OP20160128_CF-F2F.png)  
+![](https://i.ormos.uk/e7/f7/e7f7a07adbf6c5f2009885d31b3103a4ac350886bbca999616bec5026a7490de.png)\
 *Left to right: Paul Cheon, Alexander Hayne, Thiago Saporito, and Ondřej Stráský, all part of Team ChannelFireball/Face to Face Games for this Pro Tour.*
 
 The other big team we'll see in action in Vancouver is the team-up of Team ChannelFireball and Team Face to Face Games, as some of the best players from all over the world put their heads together to prepare for the upcoming Pro Tour.

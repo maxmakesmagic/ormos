@@ -71,7 +71,7 @@ So what can the Sultai clan do for you? I guess the question is how much do you 
 
 And we can't fault Black for ending up away from the Sultai, having finished 6-2 on Day One, including going 2-1 in draft with Sultai. "I opened a couple of good green-blue rares and only lost to a strong Mardu tokens combo draft deck, so that was pretty good."
 
-![](http://media.wizards.com/2014/events/ptktk/samblack_sultai.jpg)
+![](https://i.ormos.uk/ac/3a/ac3ac49d5ccaf44a06a25307feab9f14252aa07cc4419e5a792666150cfe3ab4.jpg)
 
 *I like that the Sultai reuses their graveyard. They use every piece of the buffalo.*
 

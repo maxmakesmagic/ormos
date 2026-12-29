@@ -214,7 +214,7 @@ It's sitting on my kitchen table."
 
 Sometimes you realize things when there's time to fix them. You lost track of a favorite shirt only to have it dawn on you right before doing laundry. You couldn't remember the name of that place where you ordered that thing that one time, until it all rushed back as you see it coming up ahead on the road.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf198_gisela.jpg) 
+![](https://i.ormos.uk/2b/b6/2bb6da936912f4430929fd320f9c4d8088629c5cdc88ec3c8b8c0ba0c6e67a1a.jpg)
 
 Gisela, Blade of Goldnight | Art by [Jason Chan](https://web.archive.org/web/20120605000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Jason+Chan%22])
 
@@ -353,7 +353,7 @@ But simply forgetting to bring the deck to Anaheim wasn't the only issue I ran i
 
 I played a few games using the deck because, as a righteous mathematician, I would never suggest that one game is a sufficient measure for performance. However, sharing just one game is more than sufficient for telling a story.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf198_transcendent.jpg) 
+![](https://i.ormos.uk/59/50/5950774d7c9ee9e4819687c425898a346da0d7b0eff858dacc3bab11ea0089ff.jpg)
 
 Transcendent Master | Art by [Steven Belledin](https://web.archive.org/web/20120605000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Steven+Belledin%22])
 
@@ -424,7 +424,7 @@ Thanks again for the game, everyone!
 
 So what happened? Based on the other games I played, and some helpful deck dueling to confirm how several different hands would play out, both my deck and the players I ran into created some bad mojo:
 
-![](http://media.wizards.com/images/magic/daily/sf/sf198_elspeth.jpg) 
+![](https://i.ormos.uk/d7/93/d793012c5bbbef109c099fcfca887ec2e4b2c4e9daf69d1ebf91d5aa64a02552.jpg)
 
 Elspeth, Knight-Errant | Art by [Volkan Baga](https://web.archive.org/web/20120605000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Volkan+Baga%22])
 

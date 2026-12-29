@@ -90,7 +90,7 @@ But even more impressive are a quartet who were in the Top 8 and are still at th
 
 Meanwhile, Paul Rietzl lost to Mitamura in the 2009 semifinals, but he returns to Hawaii not just as a player—but as one of the newest inductees into the *Magic* Pro Tour Hall of Fame. Rietzl will be inducted Wednesday night just before the tournament gets underway.
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/noig8werj23jAScr/akjsdhfy32_b.jpg)
+![](https://i.ormos.uk/95/dd/95dda71ad15d86ed29c8d945b81c223ee6c6a457c7ed4d8a1c833a48d49e8438.jpg)
 
 *Paul Rietzl*
 

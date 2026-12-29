@@ -92,7 +92,7 @@ The four card changes to the cube are as follows:
 You can read the complete Magic Online Cube list on the [Magic Online news blog](/en/articles/feature/2013/07-09-the-cube-is-back). And use the hashtag: [#mtgocube](https://twitter.com/search?q=%23mtgocube) to discuss on Twitter!
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
 
  
 

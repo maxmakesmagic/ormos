@@ -84,7 +84,7 @@ The match started inauspiciously for Lanthier, who went down to five cards and m
 
 A fourth land for Lanthier let him summon the mighty [High Sentinels of Arashin](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Sentinels+of+Arashin) to go with his unexciting [Gurmag Swiftwing](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gurmag+Swiftwing). He had to take still more damage rather than risk it in combat when Black swung in with his Priest and a very suspicious morph. Lanthier untapped and prepared to meet Black's attack with mana untapped. Black sent the same two creatures. Lanthier pushed his High [Sentinel](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sentinel)s in front of the morph. Black flipped up [Ruthless Ripper](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruthless+Ripper), revealing [Bitter Revelation](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitter+Revelation). Lanthier took it down with a [Murderous Cut](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut). Still, he was low in the single digits.
 
-![](http://media.wizards.com/2014/events/gpott14/r4Black.JPG)
+![](https://i.ormos.uk/bf/77/bf77ff5138fa3bdfc3917c54176a2cd25cebe9610a9f9fd0fc5218e8e16451e1.jpg)
 
 *Sam Black*
 

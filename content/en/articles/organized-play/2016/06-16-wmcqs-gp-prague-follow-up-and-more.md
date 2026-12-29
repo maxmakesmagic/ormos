@@ -80,7 +80,7 @@ As a recap, players who compete in a World *Magic* Cup Qualifier receive a promo
 
 The Top 8 competitors of a World *Magic* Cup Qualifier will also receive this playmat, featuring artwork from *Eldritch Moon*.
 
-![](http://media.wizards.com/2016/images/daily/OP20160519_DZRj5C8mk3.png)
+![](https://i.ormos.uk/91/6e/916ecc81c670d310e4e3d8eda0d92aa15ec74d2a9101ce9a82c29178a4af719f.png)
 
 We'll be hosting the Top 8 Standard decklists of some select countries in next week's column, along with the beginnings of the World *Magic* Cup team list following this weekend's results. Be sure to check back for both!
 
@@ -114,7 +114,7 @@ Here's a hint, though: things are unlikely to stay the same.
 
 Both players are hitting up multiple GPs in the coming weeks, and Reid Duke is only 1 point behind both of the leaders, so this race is likely to come down to the last GP weekend of the season.
 
-![](http://media.wizards.com/2016/images/daily/OP20160616_Saito_BBD_Duke.png)
+![](https://i.ormos.uk/fd/77/fd77bfc70df1d6426fbd158c5cb50b9bb0a6df47f494484b98ba5cc3c8ab76a1.png)
 
 *From left: Tomoharu Saito, Brian Braun-Duin, and Reid Duke* 
 
@@ -141,7 +141,7 @@ First up is Seth Manfield, the reigning World Champion, who kicked off the month
 
 The thing is, while Seth spent the month of May winning his fourth piece of Grand Prix hardware, Pro Tour Hall of Famer Raphaël Lévy closed out the month with his sixth Grand Prix trophy in his whopping 21st Top 8 appearance. While he didn't exactly win this title with a deck built the night before, Lévy's Green-White Tokens build featured some unusual tech: two copies of [Chandra, Flamecaller](https://web.archive.org/web/20160616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Flamecaller), and [Oath of Nissa](https://web.archive.org/web/20160616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Nissa) as the only feasible means of casting them.
 
-![](http://media.wizards.com/2016/images/daily/OP20160616_Mansfield-Levy.png)
+![](https://i.ormos.uk/7b/93/7b93a60c2c44e0bc43267abc9ba25c41984c34058dfce8dd6150ed8c22222c25.png)
 
 *Seth Manfield (left) and Raphaël Lévy* 
 

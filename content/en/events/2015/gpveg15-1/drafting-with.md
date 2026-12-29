@@ -70,7 +70,7 @@ Graham Stark, he of LoadingReadyRun and the Friday Nights video series, just mad
 
 “I was too tired to be excited yesterday. I’ve never played all nine rounds before! Usually I’d drop after my third loss or maybe play another round,” the Canadian funnyman said. “But now that I’ve slept and I’ve drafted a deck I like, I’m very much excited.”
 
-![](http://media.wizards.com/2015/events/gpveg15-1/draftgstark.jpg)  
+![](https://i.ormos.uk/f7/8d/f78d0efdcdf40ace12f64a29b6adee896a7d0afa3377a9b4885fbd6a268e399f.jpg)\
 *Graham Stark of LoadingReadyRun gets ready to battle on his first Grand Prix Day 2.*
 
 That deck is a blue-white deck that just so happens to bear a passing resemblance to the Sealed deck Stark used yesterday to great effect, down to the [Battlegrace Angel](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlegrace+Angel) that pushed his deck over the top.
@@ -95,7 +95,7 @@ Sometimes, being good can be a drawback, as is the case of Pascal Maynard, [The 
 
 “I need to finish 1st or 2nd to get back in the race for the World Championships,” Maynard said. “And if I do that, then I can also get Platinum at the Pro Tour by going X-5 or X-4.”
 
-![](http://media.wizards.com/2015/events/gpveg15-1/draftmaynard.jpg)
+![](https://i.ormos.uk/91/f5/91f5b4134df9622577d78528c966cb0ce505b80947713945ca8255fac1be87aa.jpg)
 
 The problem for Maynard is that he did well at a Grand Prix recently. If that seems odd, it’s only because Maynard has done so well lately that he’s virtually capped for Grand Prix points to add to his pro point total. Where the cap doesn’t matter, however, is the top Grand Prix point standings, an honor that comes with an invite to the World Championship. Maynard currently sits in third place behind Alexander Hayne and Teruya Kakumae. And with Kakumae not making Day 2 at Grand Prix Chiba, the door is open a crack for Maynard to make a run at a slot at the World Championship. A second place finish would likely push him into first.
 
@@ -117,7 +117,7 @@ Why does Maynard really, really need to finish first? Because coming into the we
 
 In fact, Hayne said he’d rather make the World Championships than make Platinum, and after finishing 7-2 on Day 1, he gave himself a good shot to build on his point total lead.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/drafthayne.jpg)
+![](https://i.ormos.uk/96/29/9629785b33e20ee7e4d9d38c1601dc92dd07718517b9dbcafa06710db52fc1ad.jpg)
 
 “Playing in worlds is more important than anything else. I don’t want to miss it again,” Hayne said. “The mind games at the top level are what I play for, and I want to play against the best and challenge myself.”
 

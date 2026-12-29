@@ -54,7 +54,7 @@ render_recovery: []
 ---
 On the desert plane of Amonkhet, the second sun may have set for the first time in decades, heralding the return of the deceiver, the trespasser, usurper, the self-styled God-Pharaoh Nicol Bolas. But while that world was plunged into unfamiliar gloom and chaos, our setting this weekend remained quite sunny indeed. And what better way to take a break from the scorching temperatures of the French summer than to stay indoors and sling some cards?
 
-![](http://media.wizards.com/2017/events/gpmet17/METZ_d1highlights1.jpg)
+![](https://i.ormos.uk/dc/5b/dc5b4bb110178a5a0ddcdea440bbba4868a7ce5ba9ac50b53ae7fb068d6757d9.jpg)
 
 Players from near and far, from all over Europe and beyond, decided to do just that and descended upon the small town of Metz in droves. All in all, 1,485 competitors signed up for the event, including three of the world's 29 Platinum pros: 2015–16 Draft Master (2) Márcio Carvalho, 2016–17 Draft Master (8) Martin Jůza, and (15) Javier Dominguez.
 
@@ -74,7 +74,7 @@ But the Czech Platinum pro was quick to point out that it wasn't all about openi
 
 Jůza himself was playing in a Sealed Deck tournament on Friday, along with several colleagues of his, and his pool then did include a God and a [Manalith](https://web.archive.org/web/20170826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manalith). Yet Jůza had built straight red and white beatdown without either, a fine example of an aggressive deck which could well compete over the long haul too. "It's not just about tempo. It's the fact that there's good removal. It's that I have four creatures with eternalize and some reach with [Fervent Paincaster](https://web.archive.org/web/20170826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fervent+Paincaster)," he said. "If you're aggro it's important for your deck to have some form of reach, some plan for the late game."
 
-![](http://media.wizards.com/2017/events/gpmet17/METZ_d1highlights2.jpg)  
+![](https://i.ormos.uk/1e/7c/1e7cb69912b3db3a93d2b65a86c39a9155ec63c79a9354518674a9f6bb16ea9d.jpg)\
 *Pro Tour champion Joel Larsson and 2016–17 Draft Master (8) Martin Jůza*
 
 Joel Larsson, champion of Pro Tour *Magic Origins* and finalist of Pro Tour *Gatecrash*, chimed in: "It was so hard to block in triple *Amonkhet*. Now that's become a real possibility."
@@ -97,7 +97,7 @@ Playing Limited in a familiar environment did have its advantages. Knowing what 
 
 So the current Draft Master warned against underestimating the speed of the format. The 2015–16 Draft Master and fellow competitor at the upcoming World Championship (2) Márcio Carvalho, on the other hand, cautioned against overestimating the same ...
 
-![](http://media.wizards.com/2017/events/gpmet17/METZ_d1highlights3.jpg)  
+![](https://i.ormos.uk/57/9c/579c6cf020fd5bc2e72bcfda14a3e70fb2e97cb2f7a1cec9d88f790d3209607a.jpg)\
 *2015–16 Draft Master (2) Márcio Carvalho*
 
 "The biggest mistake people make is to think that the format is more aggressive than it is," said Carvalho. "It used to be aggressive. In *Amonkhet* it was super hard to block. Now there are a lot of good blockers—and less exert."
@@ -106,7 +106,7 @@ Fitting in nicely with this assessment was his pick for a card he found to be co
 
 Finally, I talked to the third Worlds competitor who was in attendance at Grand Prix Metz. When I asked (15) Javier Dominguez what players still got wrong about the format, he requested a little time to think about it—"It's a hard question," he said—but when he got back to me, his answer definitely didn't disappoint ...
 
-![](http://media.wizards.com/2017/events/gpmet17/METZ_d1highlights4.jpg)  
+![](https://i.ormos.uk/f2/8f/f28f47ab9384c77fc09c99e41d2660458716d5208eb2a4bf9735168bdfef0af7.jpg)\
 *2017 World Championship competitor (15) Javier Dominguez*
 
 "The most common mistake I see is that players evaluate cards purely on their abstract value. But in this format it's often not about stats or power level," said Dominguez, "it's more about what your deck needs. Take [Rhonas's Stalwart](https://web.archive.org/web/20170826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhonas%27s+Stalwart) and [Feral Prowler](https://web.archive.org/web/20170826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Prowler) for example. In a vacuum, the Stalwart is the stronger card, but not necessarily in context; some decks could benefit greatly from the addition of Prowler instead. I saw this first-hand with some of my friends this weekend. Sometimes they play better cards when a worse card would have been better suited for the deck."
@@ -143,7 +143,7 @@ After nine rounds, only five of the original 1,485 competitors still sported an 
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpmet17/METZ_d1highlights_juza.jpg)
+![](https://i.ormos.uk/10/5f/105f519293979ecedbeaf090f41d29ab5a0d239598e296a05a6c35aa2096f6a8.jpg)
 
 **Name:** Martin Jůza
 
@@ -175,7 +175,7 @@ All the matches were cool. Because I won!
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpmet17/METZ_d1highlights_hugony.jpg)
+![](https://i.ormos.uk/7f/51/7f514c0a8043580888cc10ba076d4e92c1cae4037fe53cfabc32150a9f90e544.jpg)
 
 **Name:** Francesco Fritto Hugony
 
@@ -207,7 +207,7 @@ I was at 5 life with just one creature on the battlefield and one card in hand, 
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpmet17/METZ_d1highlights_klocker.jpg)
+![](https://i.ormos.uk/12/d7/12d78c68b3f60e3498499763d93099d78bf55bfe862e12c4bd4ef5973c7992e2.jpg)
 
 **Name:** Elias Klocker
 
@@ -239,7 +239,7 @@ I killed a [Liliana, Death's Majesty](https://web.archive.org/web/20170826000000
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpmet17/METZ_d1highlights_manders.jpg)
+![](https://i.ormos.uk/f1/96/f1966ddcdb0a197002a1aaa76139277c1c7af74d85c247878793fc3c503f55ff.jpg)
 
 **Name:** Mitchell Manders
 
@@ -271,7 +271,7 @@ My opponent played the aftermath half of [Commit // Memory](https://web.archive.
 
 * * *
 
-![](http://media.wizards.com/2017/events/gpmet17/METZ_d1highlights_achim.jpg)
+![](https://i.ormos.uk/33/fb/33fbba0c51ae7589afb76b4d935891873430d3379b257357e3bd8a679ca4bc56.jpg)
 
 **Name:** Cosmin Achim
 

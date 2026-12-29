@@ -115,7 +115,7 @@ render_recovery: []
 
 Wizards of the Coast is proud to celebrate Black History Month with the *Secret Lair: Black Is Magic* drop, which celebrates and supports different expressions of Black identity. This special collection will be available for preorder **February 22 through March 31** with the proceeds benefiting the game design, digital art, and game development programs of Black Girls CODE, an organization that empowers girls of color in game design and other coding programs.
 
-![Black Is Magic Kaya banner](https://media.wizards.com/2020/images/daily/Dywj82DssE_TopBanner_MOBILE_768x500.jpg)
+![Black Is Magic Kaya banner](https://i.ormos.uk/30/9e/309e9cfbe68cf16a5b90f6d9e185598d3b68e006a1731d705c01fe36368cb1dc.jpg)
 
 # *BLACK IS MAGIC*
 
@@ -137,7 +137,7 @@ Each card was illustrated by a Black artist who brought their unique art style t
 
 ## PHILANTHROPIC PARTNER
 
-![Black Girls CODE logo](https://media.wizards.com/2020/images/daily/BlackGirlsCode_1x1.png)
+![Black Girls CODE logo](https://i.ormos.uk/39/0e/390e091094b7e1df639a647fc84e3202c6801e1b3ad4d851552a8e7a742e3d53.png)
 
 **Black Girls CODE** aims to increase the number of women of color in the digital space by empowering girls of color between ages seven and seventeen to become innovators in STEM fields, leaders in their communities, and builders of their own futures through exposure to computer science and technology.
 

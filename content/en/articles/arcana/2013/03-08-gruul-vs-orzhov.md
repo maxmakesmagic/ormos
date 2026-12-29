@@ -82,7 +82,7 @@ Did you know the Gruul Clans have a secret war going on with the Orhov Syndicate
 
 ### Fighting in the Pit
 
-![](http://media.wizards.com/images/magic/daily/arcana/1185_pitfight.jpg) 
+![](https://i.ormos.uk/df/39/df39670a365184a5808b4505928ba036668eb9de4f915e7990fc6b06d2384ced.jpg)
 
 Pit Fight | Art by [Matt Stewart](https://web.archive.org/web/20130308000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22matt%20stewart%22])
 
@@ -90,7 +90,7 @@ In Pit Fight, we have a Gruul bruiser (possibly Narbulg Nine Fingers, if the fla
 
 ### Busting Up the Temple
 
-![](http://media.wizards.com/images/magic/daily/arcana/1185_gruulragebeast.jpg) 
+![](https://i.ormos.uk/a0/78/a078be2bead7ec22b11e9843ffe904a014b371076c4cb5c1a4f3f073f5c9dbf7.jpg)
 
 Gruul Ragebeast | Art by [Dave Kendall](https://web.archive.org/web/20130308000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22dave%20kendall%22])
 
@@ -98,7 +98,7 @@ Sure, Gruul Ragebeast could be smashing up any random building. But see the Orzh
 
 ### Busting Up More Temples
 
-![](http://media.wizards.com/images/magic/daily/arcana/1185_wreckingogre.jpg) 
+![](https://i.ormos.uk/fd/40/fd4009e529197b01ce6d95a235314aa6d13b13fd07714f8576f8f31c37ccdae1.jpg)
 
 Wrecking Ogre | Art by [Nils Hamm](https://web.archive.org/web/20130308000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22nils%20hamm%22])
 
@@ -109,7 +109,7 @@ In fact, wrecking buildings is practically Wrecking Ogre's whole job. It might s
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/ab/40/ab400592d278d807794078b05168bc55bfeff9fe74a080eb8e83d33e2e0a6bc5.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/ab/40/ab400592d278d807794078b05168bc55bfeff9fe74a080eb8e83d33e2e0a6bc5.jpg)
 
  
 

@@ -88,7 +88,7 @@ The 2014 *Magic Online* Championship will also feature two relatively new faces 
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/GP-City-Only-Chiba-Black%202.png)
+![](https://i.ormos.uk/0e/67/0e672cd56a6b4f19752f6bc16f3f462a74fac732867b10665b7ad757e690172d.png)
 
 Hareruya Inc., the tournament organizers for Grand Prix Chiba, recently published their [GP website](http://www.happymtg.com/gpchiba2015_en/) with the latest updates on one of the three GPs to make up [Modern Masters Weekend](https://web.archive.org/web/20150327000000/http://magic.wizards.com/modernmastersweekend) during the end of May.
 
@@ -98,7 +98,7 @@ Grand Prix Chiba takes place May 29–31, and is just one part of the global cel
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/GP-City-Only-Copenhagen-Black%202.png)
+![](https://i.ormos.uk/9a/f5/9af5692bb3c2652b5b9ffa1765a7105b199d764096f8ecdea90c2ad2d111609c.png)
 
 # Grand Prix Copenhagen Venue Change
 
@@ -114,11 +114,11 @@ Folks who got a chance to check out the *Magic* merchandise available at Pro Tou
 
 That wasn't a one-shot opportunity to pick up the event-exclusive swag. You'll see it for sale at all of this year's Pro Tours. Aside from a collection of Pro Tour-exclusive t-shirts, the Funko POP! Nicol Bolas will also be available at all of this year's Pro Tours, and oh boy is this little elder dragon/terror of the Multiverse ADORABLE!
 
-![](http://media.wizards.com/2015/images/daily/EN_ProTourExclusives_Bolas.png)
+![](https://i.ormos.uk/dd/df/dddfca3c362bd89b5758f99b1969ed9f0c82fc8c419c928823065a995737d192.png)
 
 What isn't going to be found at every Pro Tour, however, is the event-exclusive playmat that will be for sale at Pro Tour *Dragons of Tarkir*. Brussels is your one and only chance to pick up one of these:
 
-![](http://media.wizards.com/2015/images/daily/EN_ProTourExclusives_Playmat.png)
+![](https://i.ormos.uk/15/ff/15ffee060e0357145b5fabc25dd120f541c65b63b7906f9eeb02295357c0d387.png)
 
 If you're looking to commemorate competing in the Pro Tour in Brussels in a few weeks, or if you're just looking to pick up a special souvenir after a visit to see all the action, stop by the merchandise booth and see what suits you!
 

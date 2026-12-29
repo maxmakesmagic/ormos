@@ -91,7 +91,7 @@ Several months ago, [I talked about](/en/articles/seriousfun/2014/02-18-saturday
 
 To say that Judson Gruber, aka [@GUDoug](https://twitter.com/@GUDoug) on Twitter, builds theme decks is a massive understatement.[1](https://web.archive.org/web/20140527000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/301#1) He lives theme decks. Jud started as a Standard player in Lenexa, Kansas, playing FNM and other events at [Win More Games](https://www.facebook.com/pages/Win-More-Games/113535055347333). He started playing Commander when *Morningtide* was released, and, soon after, Commander was his exclusive format. In an effort to add to the fun, he challenged himself by trying to win with restrictive win conditions and decks that had to follow a theme. The themes and restrictions made Commander an even more interesting format for Jud, and the decks and restrictions became more and more involved.
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk21_301_judgriffin.jpg)
+![](https://i.ormos.uk/4d/d6/4dd666f6347deabf2f75e42c722e90aba64b99cd2e798065d72df7b035517005.jpg)
 
 Jud has a plethora of theme decks, so I asked him to pick one. After going through the options, Jud chose his Dinosaur theme deck. Jud's four year old son, Griffin, is the inspiration for the theme, and an essential part of the deck. Griffin is obsessed with dinosaurs. Books and DVDs are all dinosaur-related. Dinosaur movies are the best! Not surprisingly, he showed an interest in cards such as [Alpha Tyrranax](https://web.archive.org/web/20140527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpha+Tyrranax), [Leonin Skyhunter](https://web.archive.org/web/20140527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Skyhunter), and [Spined Wurm](https://web.archive.org/web/20140527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spined+Wurm). This interest in dinosaurs, and [an article by Imshan Poolar where he tries to build a dinosaur deck to pique his daughter's interest in **Magic**](http://www.commandercast.com/generally-speaking-37-of-daughters-and-dinosaurs) were how things got started.
 
@@ -99,7 +99,7 @@ Jud has a plethora of theme decks, so I asked him to pick one. After going throu
 
 So how do you go about building a dinosaur-themed deck? Well you start just like you would any other Commander deck: pick your Commander. With a dinosaur deck, there really isn't much effort here: [The Mimeoplasm](https://web.archive.org/web/20140527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Mimeoplasm) has to be the choice. This was quickly confirmed as soon as Griffin saw the art. "Oh it's an [Ankylosaurus](http://en.wikipedia.org/wiki/Ankylosaurus) with a T-Rex arm. Co-o-o-ol!"
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk21_301_cardart_mimeoplasm.jpg)
+![](https://i.ormos.uk/11/01/1101dc8fe4d0b72e3655e63b37875358b338fc138e519a978d933b68c0da2bd4.jpg)
 
 [The Mimeoplasm](https://web.archive.org/web/20140527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Mimeoplasm) | Art by [Svetlin Velinov](https://web.archive.org/web/20140527000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22svetlin%20velinov%22%5D)
 
@@ -268,7 +268,7 @@ After some further testing, Jud was happy and ready to bring the list to cardboa
 
 *\[Some of the specific cards in the deck are promos and don't appear in Gatherer. That list: 1 [Mulldrifter](https://web.archive.org/web/20140527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) (FNM Promo), 1 [Scavenging Ooze](https://web.archive.org/web/20140527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze) (*Duels of the Planeswalkers* Promo), 1 [Skarrg Goliath](https://web.archive.org/web/20140527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skarrg+Goliath) (Prerelease Promo), 1 [Steel Hellkite](https://web.archive.org/web/20140527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Hellkite) ([Launch](https://web.archive.org/web/20140527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Launch) Day Promo), 1 [Doom Blade](https://web.archive.org/web/20140527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) (Textless Player Rewards). —ed.\]* 
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk21_301_specialcards.jpg)
+![](https://i.ormos.uk/b7/e8/b7e881163fe3199168d4cd26d8f7ae3f26a0a9c130e416efbe7fda5035797df2.jpg)
 
 ### Playability
 

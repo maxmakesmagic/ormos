@@ -87,6 +87,6 @@ Finally, we come to one of the most powerful tokens in quite a while, the simple
 
 But why stop there? It's a Wednesday, which is often the day we like to show off some of *Magic*'s best art. And, as much as you'll be seeing the manifest overlay over the next few months, you might as well get a good look at the Raymond Swanland art unbound by the card frame.
 
-![](http://media.wizards.com/2015/images/daily/cardart_1us10xaixk.jpg)
+![](https://i.ormos.uk/e4/07/e4076477fe57a679151d3445679432096a01be8e85badc6b8b0911270775783a.jpg)
 
 Manifest Overlay | Art by [Raymond Swanland](https://web.archive.org/web/20150107000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Raymond+Swanland%22%5D)

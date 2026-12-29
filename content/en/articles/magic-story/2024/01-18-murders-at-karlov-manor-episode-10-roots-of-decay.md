@@ -112,7 +112,7 @@ This tree, once part of Vitu-Ghazi and controlled by the furiously enraged Oba, 
 
 A series of roots ripped through what was left of the floor and wrapped around her ankles. When she tried to step through them, she once again hit the resistance of the Ravnican Worldsoul, refusing to allow her to phase, refusing to let her go. *So much for stepping between the raindrops*, she thought.
 
-![](https://media.wizards.com/2024/images/daily/SstbxQT82u9j.png)
+![](https://i.ormos.uk/b8/58/b8582c3061100146342246f951a9b2ed761b78cccc3a3cfe955bab88f5065e2c.png)
 
 Art by: [Jeremy Wilson](https://web.archive.org/web/20240118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Jeremy%20Wilson%22])
 
@@ -152,7 +152,7 @@ The bindings were still stretched taut, like two people had hold of them. Once a
 
 They pulled until Oba's struggles stopped, until she was wound up in the barrier ward and the ghost Kaya had stolen from Vitu-Ghazi, as captive as a fly in the center of a spider's web.
 
-![](https://media.wizards.com/2024/images/daily/PqVkoTilhYw0.png)
+![](https://i.ormos.uk/a8/ad/a8ad65e8f82f7b60b2da8a83fce8363766b13065f6c0785e9f4468f40222fef7.png)
 
 Art by: [Matt Stewart](https://web.archive.org/web/20240118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Matt%20Stewart%22])
 
@@ -292,7 +292,7 @@ Teysa was next to her, only the faint transparency of her form betraying the fac
 
 "Consider it repaid in full, if it ever existed," said Teysa. "Honestly, it's better this way. No more hunger, no more distracting bodily needs, just me and the ledgers and the assets of the guild, the way it's meant to be. Why would a little thing like death stop me from running the Syndicate? I'm going to be here for a long, long time."
 
-![](https://media.wizards.com/2024/images/daily/jkNtYf4Mb09B.png)
+![](https://i.ormos.uk/83/dc/83dc0efa3490143a82095b9f80dba09bbae4f0d938491341c840d09c32f6e950.png)
 
 Art by: [Julia Metzger](https://web.archive.org/web/20240118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Julia%20Metzger%22])
 

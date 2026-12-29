@@ -70,7 +70,7 @@ One player that's started growing up in *Magic* who has embraced the spirit of i
 
 So how does his family fit into the *Magic* mix for Shenhar? "It's hard to explain. They're separate form my *Magic* career: they don't really have anything to do with *Magic*. We have a very large family in Israel all living near each other. Every Friday we have a family dinner—12 people—at my grandmother's house. In the beginning they were supportive but weren't as into it," Shenhar said. "When I started showing results, they started watching coverage. My family actually saw me in my first finals. They were watching in my grandmother's house. They didn't know what was going on but they listened to the commentators to see if I was winning. Now my brother and dad have played a little bit. My dad knows what's going on now."
 
-![](http://media.wizards.com/2015/events/2015wc/family_shenhar_family.jpg)  
+![](https://i.ormos.uk/5d/3d/5d3d26f350b65a7c2e4f9132f2e15cdec0a2f8bd2dd45bb56290be7c49a3884e.jpg)\
 *Two-time World Champion Shahar Shenhar's family has been very supportive of his path, even coming to all of his World Championship showings to be with him during these events.*
 
 Shenhar isn't the only one that's had a family grow into *Magic* in support. Pro Tour Hall of Fame elect and first-ranked Eric Froehlich's family played a large role in his long, successful career.
@@ -85,7 +85,7 @@ Family isn't just the parents, sibling, and friends that share the game with us.
 
 "My first Pro Tour was when I was fifteen. I'm thirty-two now," Pro Tour *Magic Origins* finalist, Player of the Year and second-ranked Mike Sigrist said. With half a lifetime of *Magic* behind him, the journey ahead now included his wife and twins. "The dad thing is very new. They were born two weeks ago. They've been in the hospital since they're premature twins—but they're healthy. I haven't gotten to experience taking care of them yet but my mom texts me with an update after every round. She was disappointed she had to work today because she wanted to watch \[me play\]."
 
-![](http://media.wizards.com/2015/events/2015wc/family_sigrist_family.jpg)  
+![](https://i.ormos.uk/c9/03/c903d7c8f0fdd519b8dbf71ada1ba29525d1289e744d5adcc8cdc65466e02f9b.jpg)\
 *Sigrist is getting updates from his family on how his newborn twins are doing between every round.*
 
 Like many others that have started as a teenage competing at tournaments, there was some concern before Sigrist's career took off. "My dad was always stern about 'You should go get a job.' but now he's on board. It makes sense to him now. My wife doesn't watch; it gives her anxiety to see if I'm going to lose but she asks me every round or two how I am doing."

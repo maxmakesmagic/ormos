@@ -62,7 +62,7 @@ By any metric, one of the most accomplished players in the tournament this weeke
 
 The other members of Team Brazil didn't quite match those stats and, really, how could they? Lucas Esper Berthoud, Leonardo De Castro, and Bruno Müller had a Grand Prix Top 8 and some Pro Tour experience between them, and they earned their invites at the Brazilian World *Magic* Cup Qualifiers, but clearly Damo da Rosa was heading this team, not just as the nominal captain but as the undisputed leader.
 
-![](http://media.wizards.com/2015/events/2015wmc/2015wmc_o-captain_brazil.jpg)  
+![](https://i.ormos.uk/98/d0/98d0fd9c7096fe61ed6f9cebd6d2b44d3febb946c132f7c356d1cbe3a2b14bb8.jpg)\
 *Team Brazil, captained by Hall of Famer Paulo Vitor Damo da Rosa.*
 
 Damo da Rosa had even been captain of Team Brazil once before, in 2012, whereas this was the first trip to the World *Magic* Cup for his three teammates. It's another point to add to the long list of differences in experience between the captain and his team.
@@ -81,7 +81,7 @@ For the Japanese, on the other hand, things had already been going very well dur
 
 Meanwhile, the national champion was no surprise at all. Current No. 16 Yuuya Watanabe had been Japan's Pro Point leader every year since 2012. While the Japanese didn't do well at any of the previous World *Magic* Cups, one could hardly blame Watanabe. With seven GP wins out of a whopping 23 Top 8s and three Sunday appearances at the Pro Tour as well as a win at the 2012 *Magic* Players Championship, Watanabe was definitely one of the very best, even by Japanese standards. He also was Player of the Year in 2009. Or as Kenji Tsumura put it: "Yuuya is Yuuya. We are very proud of our captain."
 
-![](http://media.wizards.com/2015/events/2015wmc/2015wmc_o-captain_japan.jpg)  
+![](https://i.ormos.uk/4d/0c/4d0c46e7f3725dc602451859d9e67bb86d4010ee91c597faa0a97072998bd63d.jpg)\
 *Team Japan, captained by No. 16 Yuuya Watanabe.*
 
 So the contrast between Brazil and Japan couldn't be more pronounced. The equality of the four already showed when I asked Watanabe how he liked being the leader of such a strong group of players. He first consulted with his teammates and they shared a private joke in Japanese. "We just lost round two," Watanabe explained, then added, "But the team is good, yes."

@@ -185,7 +185,7 @@ This is why I'm showing you the decks I'm using to share **Magic**. Most players
 
 With that out of the way, let's get started!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf154_w.jpg) 
+![](https://i.ormos.uk/57/cc/57cc59c459d13ca4d4bc9c4686b4fa18b7f4efdfda5eacf87cff6852d4652c13.jpg)
 
   
 
@@ -250,7 +250,7 @@ The concept of "protection from" is often challenging, but the limited doses her
 
   
 
-![](http://media.wizards.com/images/magic/daily/sf/sf154_u.jpg) 
+![](https://i.ormos.uk/cb/1b/cb1b031d49c8de39d2f0401da8784568b3fd7fef22450b2971a5f4de34fee719.jpg)
 
   
 
@@ -310,7 +310,7 @@ While the total creature count is lower than you may want, and many of the creat
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Frost Breath" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Frost%20Breath&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Mana Leak" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Mana%20Leak&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
-![](http://media.wizards.com/images/magic/daily/sf/sf154_r.jpg) 
+![](https://i.ormos.uk/7e/a1/7ea15475fadeb8e99a3dd601d8c3b94fee075151c3772548b3a9aca8a199e730.jpg)
 
   
 
@@ -372,7 +372,7 @@ Creatures like Blood Ogre and Gorehorn Minotaurs aren't terrible when played wit
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Blood Ogre" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Blood%20Ogre&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Gorehorn Minotaurs" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Gorehorn%20Minotaurs&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
-![](http://media.wizards.com/images/magic/daily/sf/sf154_g.jpg) 
+![](https://i.ormos.uk/66/29/662954c730f6374469ccd451d71377c369a083af2d449b86bf606f37ee305cd6.jpg)
 
   
 
@@ -439,19 +439,19 @@ Or, in other words, watch out for Spiders!
 
 Having these decks doesn't mean much if I don't actually have anyone to share **Magic** with. Fortunately, I ran into a very new player at the local game store who was both eager to play and at the right experience level to enjoy these decks.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf154_03.jpg) 
+![](https://i.ormos.uk/81/e8/81e8d7f0ebba2f725191a8df6f7b7dc66135b8c23b0552df21f1f2eeeb235429.jpg)
 
   
 
 James had recently started played **Magic**, and a glance at the decks he brought showed that what I had was spot on for him. He had a black deck ready to go, and I jumped on my white deck. Our first game was fairly exciting. While he plinked away at me with a Blood Seeker, I tried to assemble my own personal hero through Benalish Veteran and Spirit Mantle.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf154_01.jpg) 
+![](https://i.ormos.uk/a5/98/a598991f790f3f67b48ba89e2cab9988a9e5ffade79f17cd78f2b2041e633771.jpg)
 
   
 
 *Plop!* He splashed right into a Hideous End as James brought Child of Night online to join in the fun. I had drawn lots of spicy spells but didn't have another creature until Auramancer showed up a turn later. With the Spirit Mantle back in hand I decided to suit up the Auramancer as another hero.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf154_02.jpg) 
+![](https://i.ormos.uk/fe/5a/fe5aee37854a8c181a95862a0b7eb4b66d25e587f594f97eabdf1298e110c801.jpg)
 
   
 
@@ -463,7 +463,7 @@ They were fair question that I didn't have the best answer for at the time. I'd 
 
 Moving to Game 2, James switched things up for his green deck. We had a different start. He led off with Llanowar Elves for an early Blightwidow (Yikes!). I had a Stormfront Pegasus and Pacifism for his Spider.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf154_04.jpg) 
+![](https://i.ormos.uk/ab/3f/ab3fcf71f5d0d4c749b08923e34297695cedf48b86cff54642a2a7c5b9628101.jpg)
 
   
 
@@ -479,7 +479,7 @@ Sacred Wolf is exactly what went wrong.
 
 Everything I could do required targeting, none of which can affect our holy dog. That was a swift beating. Our follow-up game didn't have a Wolf immediately, but did have a multiple-Llanowar Elves lead-up to an Overrun (after Sacred Wolf showed up, of course).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf154_05.jpg) 
+![](https://i.ormos.uk/29/e9/29e928208a8b425f0f9e5fff3648ad747a67e24b12e5d6b7f11ef1f9ba7aa0bf.jpg)
 
   
 

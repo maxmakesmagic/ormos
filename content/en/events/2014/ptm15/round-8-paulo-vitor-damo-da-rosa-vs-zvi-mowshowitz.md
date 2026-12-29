@@ -58,7 +58,7 @@ His opponent is no slouch either. New Yorker Zvi Mowshowitz is a member of the 2
 
 Damo da Rosa won the roll and both players kept their hands at the start of Game 1.
 
-![](http://media.wizards.com/2014/events/ptm15/r8_pv_zvi.jpg)
+![](https://i.ormos.uk/a9/06/a90648a53a6fbf9803e2a2c982bf3bf86fd757e9a4521e6f94b46dda75ab467b.jpg)
 
 *Hall of Famers battle it out in the final round of Day 1.*
 
@@ -72,7 +72,7 @@ Mowshowitz's [Precinct Captain](https://web.archive.org/web/20140802000000/https
 
 Mowshowitz laughed, "five turns to draw an out!"
 
-![](http://media.wizards.com/2014/events/ptm15/r8_zvi.jpg)
+![](https://i.ormos.uk/5f/8c/5f8c62cb65ec1b7a9a0735e26ae9006f243c171c4e37e515d44f927b9cf803f6.jpg)
 
 *Zvi Mowshowitz's aggressive white-black deck had the ability to disrupt his opponent's game plan, but it wasn't going to be easy.*
 

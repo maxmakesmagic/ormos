@@ -69,7 +69,7 @@ render_recovery:
 ---
 This was a big year for our favorite format: 10 multicolor Gods; 5 Planeswalkers; 23 more new legendary creatures. In just one year we were faced with 38 new choices for building a new deck. It was a bigger gift than I could have ever expected.
 
-![](http://media.wizards.com/2014/images/daily/cardart_infernalspawnofinfernalspawnofevil.jpg)
+![](https://i.ormos.uk/39/1d/391d141165e5a39019071dd26e63c6a709f73ef8c1eafb9f8b0cf1b88bddb6e2.jpg)
 
 [Infernal Spawn of Infernal Spawn of Evil](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infernal+Spawn+of+Infernal+Spawn+of+Evil) | Art by [Ron Spencer](https://web.archive.org/web/20141211000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=[%22Ron+Spencer%22])
 

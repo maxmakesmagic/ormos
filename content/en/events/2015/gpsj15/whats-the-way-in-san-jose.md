@@ -56,21 +56,21 @@ This weekend will be wonky fun for many reasons, but for two main ones. First, i
 
 Getting together into three-player teams is easy, but actually acting as a cohesive unit is much more difficult. Do all three players deck build the same? Can they communicate effectively to help each other? Does one player “go on tilt” after a loss and bring down the demeanor of the whole team? These are all relevant questions, and end up being reasons why teams shift members from tournament to tournament. Many teams here are 2/3s of a top-finishing team, with some fresh blood thrown in. (11) Sam Black and Matt Severa are now with Justin Cohen rather than Gaudenis Vidugiris; (4) Shahar Shenhar and (22) Tom Martell have replaced a now-behind-the-camera Paulo Vitor Damo da Rosa with (23) Alex Hayne; and (14) Jacob Wilson and Matt Nass have swapped Jesse Hampton with Sam Pardee.
 
-![](http://media.wizards.com/2015/events/gpsj15/LSV-EF-PC.jpg)  
+![](https://i.ormos.uk/b8/dd/b8ddfff794040d0908bec0c50943c6997dc19b0eff15777b93fd0848ab4e21c7.jpg)\
 *Luis Scott-Vargas, (12)Eric Froehlich, Paul Cheon*
 
 The teams sit down with twelve packs (six *Fate Reforged*, six *Khans of Tarkir*), then have precious little time to be three cogent, coherent, good decks. Often decks are built to suit the playstyle of the players (the aggro guy gets the aggro deck, etc.), but that’s only if the cards allow it.
 
 After building, they play three best-two-of-three matches, side by side, with the first team to two match wins netting the win for the round. So, often you put the best communicator in the middle to efficiently offer help. But this has a down side. With too much communication from the middle seat (called Seat B), it can be distracting for the communicator’s actual match. So a balance must be struck not only in deck building and playing, but even the logistics of where the players sit. It’s tough. And that’s only one portion of the craziness in San Jose.
 
-![](http://media.wizards.com/2015/events/gpsj15/DW-MS-PR.jpg)  
+![](https://i.ormos.uk/c8/83/c8839da83ab73a4ef0444fa4ba891b5c3d1ef572573d4ddad259562aab874f1b.jpg)\
 *Dave Williams, Matt Sperling, (21)Paul Rietzl*
 
 Ok, so now *Fate Reforged*. Sometimes the second set doesn’t add too much to the format that wasn’t already there—there are much fewer cards than the first expansion, after all. But with the *Khans of Tarkir* block, that couldn’t be further from the truth. *Fate Reforged* is a powerhouse, in more ways than one. On the outset, each pack contains a different dual land (this can include the sought-after “fetchlands,” like [Polluted Delta](https://web.archive.org/web/20150131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polluted+Delta)). This means that mana fixing for the often-three-color decks can be much easier. Mana was one of the biggest limiting factors in *Khans*–only Team Sealed, and though it’s still a concern, it’s not as difficult to calculate what colors you can play, giving more freedom to play what you want.
 
 *Fate Reforged* is also very powerful. With marquee rares and mythic rares like [Torrent Elemental](https://web.archive.org/web/20150131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrent+Elemental), and high-quality uncommons like [Pyrotechnics](https://web.archive.org/web/20150131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrotechnics) and [Dragonscale General](https://web.archive.org/web/20150131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonscale+General), these aren’t just cards that you slide into a *Khans* deck. They are good enough to shape decks around themselves, adding even more strategic depth to an already-depth-laden format.
 
-![](http://media.wizards.com/2015/events/gpsj15/JC-JUL-DO.jpg)  
+![](https://i.ormos.uk/51/e9/51e9ddcdb24d8313b65889d95ecc09f7c15fa345746f861439966ce506ce3a9f.jpg)\
 *Josh Cho, (18)Josh Utter-Leyton, David Ochoa*
 
 The combination of these factors coalesce in another changed element—allied color pairs. In *Khans of Tarkir* Team Sealed (and really any *Khans* format), though decks were often two colors, the colors were almost always enemy pairs (White-Black, or Blue-Green, for example). And the powerful three-color rares only pushed further toward that direction. But *Fate Reforged* provides the single-color cards necessary to support allied-color decks. Players were already talking about the power of White-Blue prowess (Mistfire Adept is some good), and Black-Red dash-based strategies (I’m sure [Goblin Heelcutter](https://web.archive.org/web/20150131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Heelcutter) will be front and center in those strategies). Providing even more options than *Khans of Tarkir* allowed alone.

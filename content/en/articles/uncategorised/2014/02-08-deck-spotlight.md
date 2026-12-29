@@ -73,7 +73,7 @@ render_recovery:
 
 There are those decks that just looked like you jammed into it every good card within your reach. There might not be amazing synergy among the cards, but you make up for that in raw, independent card power. Josh Fleisch's tri-color deck reeks of that raw-power stench. Before *Born of the Gods*, playing three colors in anything other than a control deck was very difficult. But with the addition of Temple of Plenty, Temple of Enlightenment and Temple of Malice (2/3s of which are in Fleisch's deck) allows midrange decks to get a bite of the three-flavored apple.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/sss14/dt_fleisch.jpg)
+![](https://i.ormos.uk/28/9c/289c92d4ede8175a98bc979072f68fe7a7ca3e97a008bd2d921ed7e9c96b703d.jpg)
 
   
 *Josh Fleisch* 

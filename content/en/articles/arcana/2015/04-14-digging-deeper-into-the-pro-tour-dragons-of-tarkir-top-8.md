@@ -109,7 +109,7 @@ Another PTQ winner with previous Top 8 experience at the Grand Prix level was An
 
 * * *
 
-![](http://media.wizards.com/2015/events/ptdtk/chung_ptdtk.jpg)
+![](https://i.ormos.uk/a9/88/a988ee4cf73d8565991944547b91049f2a37c283df20bea1cbe66a95a1b6f43b.jpg)
 
 *Jason Chung*
 

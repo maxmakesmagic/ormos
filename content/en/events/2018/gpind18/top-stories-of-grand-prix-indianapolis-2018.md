@@ -59,7 +59,7 @@ render_recovery:
 ---
 It had been a full weekend of *Magic* here at Grand Prix Indianapolis, and team events are always fun to attend. 1542 players turned up to compete in the all-new *Ixalan* / *Rivals of Ixalan* Team Limited and here are the highlights that stood out to us this weekend!
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_Day2_Header.jpg)
+![](https://i.ormos.uk/8f/59/8f59431cca1107d70797ed6131ec8ecd009fcc09b5818ecc290d58974edefd8c.jpg)
 
 # Oh, Lords!
 
@@ -79,18 +79,18 @@ In the *Magic* world, a "lord" is an informal term which refers to a creature th
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merfolk+Mistbinder)](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Mistbinder)
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_Day2_Merfolk.jpg)
+![](https://i.ormos.uk/69/9e/699e28e95aefcc345b59c398b8a5a88c5b92c1d7558458a407e626db0a25649f.jpg)
 
 [Merfolk Mistbinder](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Mistbinder) is excellent, and you'll want [Forerunner of the Heralds](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forerunner+of+the+Heralds) too. [Jade Bearer](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jade+Bearer) is a toned down version of [Vineshaper Mystic](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vineshaper+Mystic), but it's still cool since you're getting two power for one mana, or if you have [Merfolk Mistbinder](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Mistbinder), the 1/1 body becomes much more relevant. [Silvergill Adept](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silvergill+Adept) and [Mist-Cloaked Herald](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mist-Cloaked+Herald) also rise in "threat value" with [Merfolk Mistbinder](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Mistbinder) on the table.
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_Day2_Vampires.jpg)
+![](https://i.ormos.uk/69/69/6969dec5af27422923442ac0757d6b5d239c7b6bf0940820d8e7788c9d229ff7.jpg)
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_Day2_ShenharAustinTiu.jpg)  
+![](https://i.ormos.uk/a1/a7/a1a74cd01ab5e4fcd7083d313d770fd9d66ee2e1843c2df1dec14c1a3b6df7d9.jpg)\
 *(Left to right) Shenhar-Austin-Tiu*
 
 This White-Black Vampires deck, in the hands of two-time World Champion Shahar Shenhar, was enough to put him in the Top 4. Not only did he have two copies of [Legion Lieutenant](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Legion+Lieutenant), but he was also glad to see double [Anointed Deacon](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anointed+Deacon). The Vampire Lord is also extraordinarily powerful when White-Black Vampires is an archetype that creates tokens. [Mavren Fein, Dusk Apostle](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mavren+Fein%2C+Dusk+Apostle) and [Call to the Feast](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+to+the+Feast) looked very intimidating especially when enhanced by a pair of lords.
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_Day2_Pirates.jpg)
+![](https://i.ormos.uk/8f/72/8f72c9a79f56d839ccc7e53420464dff8ca11f0880c2a157e1449d32c734660c.jpg)
 
 The Pirates of *Ixalan* got a slightly different "captain." Instead of +1/+1, [Dire Fleet Neckbreaker](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dire+Fleet+Neckbreaker) gives +2/+0 to all attacking Pirates. That's like tossing a basket of [Bonesplitter](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter)s at your henchmen as they charge fanatically into the red zone. Imagine a sequence starting with [Fanatical Firebrand](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fanatical+Firebrand), [Kitesail Freebooter](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitesail+Freebooter) and [Forerunner of the Coalition](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forerunner+of+the+Coalition). Summoning the [Dire Fleet Neckbreaker](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dire+Fleet+Neckbreaker) after that will knock ten life off your opponent's life total by turn four! By the way, this deck also had [Rekindling Phoenix](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rekindling+Phoenix), [Charging Monstrosaur](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Charging+Monstrosaur), AND [Angrath, the Flame-Chained](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angrath%2C+the+Flame-Chained) too!
 
@@ -100,7 +100,7 @@ No love? No lord?
 
 Well, you'll have to look back at *Ixalan*'s [Thundering Spineback](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundering+Spineback) - and maybe [Gishath, Sun's Avatar](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gishath%2C+Sun%27s+Avatar)!
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_Day2_Dinosaurs.jpg)
+![](https://i.ormos.uk/15/cb/15cbec0654fdd0de6f6941d416072f0f14332e50461373461dbf3fff6aac69a6.jpg)
 
 # The Professor
 
@@ -108,7 +108,7 @@ Have you ever watched a *Magic*-related video or stream? If so, there is a good 
 
 What's the life of the professor like?
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_Day2_Professor1.jpg)
+![](https://i.ormos.uk/68/cc/68ccb5f846f0e9ef057c5a366585d63f58d9bb76106d997b74455fa5a4e051f1.jpg)
 
 "I work seven days a week, and I produce around three videos each week, and they're all about *Magic*. I love talking about cards and providing reviews for *Magic*-related products. I enjoy interacting with my viewers and fans, and I also play casual formats such as Commander and Pauper. Everyone has been supportive, and I hope to surpass the Official *Magic: The Gathering* Youtube channel regarding numbers of subscribers!"
 
@@ -118,7 +118,7 @@ The Official *[Magic: The Gathering](http://www.youtube.com/channel/UC8ZGymAvfP9
 
 According to Lewis, "some of the best cards in the game are commons. For example, Lighting Bolt and [Counterspell](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) are commons. [Gush](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gush) is a common. A card being common doesn't mean it lacks power." Since you utilize the best commons from throughout *Magic*'s history, the power level is quite high. In fact, some of these commons are so powerful that we even have a small [Pauper Ban List](https://web.archive.org/web/20180122000000/https://magic.wizards.com/en/game-info/gameplay/formats/pauper). The metagame is diverse, and Lewis said that there were at least 15 - 20 Tier 1 Pauper decks during any given era.
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_Day2_Professor2.jpg)
+![](https://i.ormos.uk/12/2a/122a24e343764f716daf28aa1dc09d74a7dec790472aa0ce7720b0554daaf64b.jpg)
 
 Best of all, Pauper allows you to select a deck that suits your play style. If you like Legacy Elves, most of the cards are legal in Pauper. There are also other very competitive decks such as Tron, Faeries, Blue Control, Mono-Red Aggro, Affinity, or even Delver and Bogles! There's even a [Tireless Tribe](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tribe) + [Inside Out](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inside+Out) combo which kills on turn two! The possibilities are endless!
 
@@ -166,7 +166,7 @@ Something similar happened to Eric Severson this weekend.
 
 Expecting Day 2 to end at around 4 pm, he booked a 6.30 pm flight home. After receiving news that he and his teammates were secured for the Top 4, Severson wasted no time calling his airline. If he had failed to get a flight change, he could lose the entire booking if he was unable to reschedule. Since it was approximately 4.30pm when he received the news and the Top 4 Draft was about to begin, he was literally scrambling with time - so much so that he didn't even have time to tuck his cell phone away! In fact, he was still on the phone with a customer service representative while his Top 4 Profile photos were being taken!
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_Day2_SeversonWeitzOliver.jpg)
+![](https://i.ormos.uk/6c/14/6c143f464ef34e3e48c38a7b0f9913189cbf14999a59b3a69d780e6a47b0bfd3.jpg)
 
 Thankfully, Severson was able to get his travel plans fixed, and joined up with Benjamin Weitz and Neal Oliver for the semifinals draft, just in the nick of time! Oh, by the way, don't worry about where Severson would be crashing tonight. He's got a bunch of friends to help out and had even received an offer to stay at the Hilton! Worst come to worst, he earned $1250 today, and that is more than enough to pay for a luxurious suite in any part of this town!
 
@@ -180,7 +180,7 @@ Whether or not you're here to have fun, spend quality time with friends and fami
 
 At [Grand Prix Detroit 2015](/en/articles/event-coverage/undated/grand-prix-detroit-2015), Jacob Wilson "went down in history" by going 1 - 13 and still winning the team Grand Prix. "Matt Nass and Sam Pardee won every match they needed to," Wilson professed.
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_Day1_DamoDaRosaFroehlichStark.jpg)
+![](https://i.ormos.uk/0a/07/0a070813a1f0e28c37cfa5964a87a2c09a4d0e8c481164b9c2a5ffad7fe127fa.jpg)
 
 When Eric Froehlich and his team won Round 12, they became the first team to lock up a spot in the Top 4. Despite not winning Round 11 or Round 12, Froehlich was glad that his teammates had reached the finish line.
 
@@ -190,7 +190,7 @@ When Eric Froehlich and his team won Round 12, they became the first team to loc
 
 Before the tournament even began, we identified the trio of Damo Da Rosa-Froehlich-Stark as the hot favorites so much so that they were the first names mentioned in the [Day 1 Highlights](/en/events/2018/gpind18/day-1-highlights-of-grand-prix-indianapolis-2018) of Grand Prix Indianapolis 2018! It was hardly surprising to witness them steamroll through the competition, highlighted by [one particularly exciting game](https://clips.twitch.tv/OptimisticMistyPrariedogBCWarrior) where Damo da Rosa managed to create a total of eight [Polyraptor](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polyraptor)s (one original, seven copies) with the assistance of a helpful [Forerunner of the Empire](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forerunner+of+the+Empire)!
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_Day2_DamoDaRosaPolyraptor.jpg)
+![](https://i.ormos.uk/b5/cd/b5cdf1b04eaee2fb920ead6191ba77713ca1560930657110bfe8e38f91fb65ec.jpg)
 
 Dinosaurs aside, what is the moral of the story?
 
@@ -200,7 +200,7 @@ Sometimes you win, and sometimes you lose. But in team events, you can win even 
 
 Although three star-studded teams make the Top 4, it was the first-timers who took it all down. Despite never making the Top 4 or Top 8 at a Grand Prix before, the Chinese trio had little achievements of their own - including a Top 8 at the MOCS, winning Pro Tour Qualifiers, and also cashing in numerous Grand Prix. Combined, they had 21 years of *Magic* experience.
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_Day2_FeiYehZhou.jpg)
+![](https://i.ormos.uk/b9/f6/b9f66fa4caa26c6b5149266722c6323567fc6a633acf9a931439fe33f86f05cc.jpg)
 
 Fei Xinyu, Yeh Chih-Cheng, and Zhou Ziruiwere international students and took advantage of their shared native language.
 
@@ -212,6 +212,6 @@ Enroute to the finals, they had to dispatch Severson-Weitz-Oliver. After the har
 
 "In the finals, we were up against the Hall of Famers. I thought that being hyper-aggressive was the best bet," Zhou shared. He ended up with six [Grasping Scoundrel](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasping+Scoundrel)s in his deck and dispatched Ben Stark in a blink of an eye, all three games having a turn-three [Ruin Raider](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruin+Raider). He even played [Hijack](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hijack) in his main deck, and that told us a lot about the team's strategy.
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_TrophyShot.jpg)
+![](https://i.ormos.uk/2e/ee/2eee27e6b46827f9bdb8a89afba7ede9718a3e82705f4793e524c2cf6d1d03b6.jpg)
 
 **Congratulations once again to Fei Xinyu, Yeh Chih-Cheng, and Zhou Zirui for winning Grand Prix Indianapolis!**

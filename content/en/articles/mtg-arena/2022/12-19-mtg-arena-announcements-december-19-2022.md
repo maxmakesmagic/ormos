@@ -64,7 +64,7 @@ This is our last edition of Arena Announcements for 2022! We won't have announce
 
 ## Arena Decathlon Returns January 1–21!
 
-![Thrilling Encore art by Alex Konstad; Arena Decathlon January 1–16 with finals on January 21](https://media.wizards.com/2022/images/daily/decathlon_hero.jpg)
+![Thrilling Encore art by Alex Konstad; Arena Decathlon January 1–16 with finals on January 21](https://i.ormos.uk/49/f6/49f661cf613eb66fceccd41dd5a85e3c5de0be1bff0575285fddda2f2ff02049.jpg)
 
 Thrilling Encore | Art by: [Alex Konstad](https://web.archive.org/web/20221219000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Alex%20Konstad%22]) 
 
@@ -74,7 +74,7 @@ Check out all the details on [the Arena Decathlon page](/en/articles/mtg-arena/2
 
 ## January 7, 2023: Best-of-One Qualifier Play-In
 
-[![Qualifier Play-In Best-of-One January 7, 2023](https://media.wizards.com/2022/images/daily/logo_play-in_blue_850.jpg)](https://magic.gg/events/qualifier-play-in) 
+[![Qualifier Play-In Best-of-One January 7, 2023](https://i.ormos.uk/5e/66/5e66ba6682cb77805d42837d4b53325549fde6f6f80d46cbdbd6903d007790de.jpg)](https://magic.gg/events/qualifier-play-in)
 
 The first [Best-of-One Qualifier Play-In](https://magic.gg/events/qualifier-play-in) of 2023 happens on January 7! Sharpen your Alchemy skills over the holiday break and start your Premier Play journey fresh in the new year!
 
@@ -84,13 +84,13 @@ The first [Best-of-One Qualifier Play-In](https://magic.gg/events/qualifier-play
 
 ## Play *Arena Cube* until January 1
 
-[![The Arena Cube Draft, December 13, 2022–January 1, 2023](https://media.wizards.com/2022/images/daily/h2d9de8kk7g.jpg)](/en/articles/mtg-arena/2022/11-28-the-arena-cube-draft-december-13january-1) 
+[![The Arena Cube Draft, December 13, 2022–January 1, 2023](https://i.ormos.uk/29/e7/29e78ada64ecbdc9f9cfa60f66e61f5869402de0cf81b9cf0e8e296cc233554a.jpg)](/en/articles/mtg-arena/2022/11-28-the-arena-cube-draft-december-13january-1)
 
 The latest *Arena Cube* is under way! In *Arena Cube*, you open and pass around packs just like a draft, except the card pool isn't from a single *Magic* set but rather a curated selection of some of the best cards available in *MTG Arena*. [See the cards and play in *Arena Cube*](/en/articles/mtg-arena/2022/11-28-the-arena-cube-draft-december-13january-1) before it's gone on January 1.
 
 ## See Who's Qualified for Arena Championship 2
 
-[![Arena Championship logo](https://media.wizards.com/2022/images/daily/logo_arenachampionship.png)](https://magic.gg/events/arena-championship-2) 
+[![Arena Championship logo](https://i.ormos.uk/3c/2f/3c2f047672c69a8b398e4565d7e6adff0f803f8f2df9f6b763114bf13c0a79e9.png)](https://magic.gg/events/arena-championship-2)
 
 The December Qualifier Weekend has concluded, marking the end of qualifiers for the [Arena Championship 2](https://magic.gg/events/arena-championship-2) that will be held this coming March. [See who qualified in the latest standings](https://magic.gg/standings/arena-championship-2)!
 
@@ -104,7 +104,7 @@ If you start missing us over the holidays, stop in and visit our socials! We'll 
 
 Plus, have you ever wondered what your *Magic* color *really* is? Check out [*MTG Arena*'s color quiz on you mobile device](https://www.instagram.com/ar/847598749821117/) to find out the truth (and brag to your friends). Scan the QR code—or tap it if you're on your mobile device!
 
-[![Magic Color Quiz QR code](https://media.wizards.com/2022/images/daily/magic_color_quiz.png)](https://www.instagram.com/ar/847598749821117/) 
+[![Magic Color Quiz QR code](https://i.ormos.uk/c7/02/c702d82b14bdbc8c7ceb12de0a7fff3368c8ad53ecdcab088660e4f12556baa4.jpg)](https://www.instagram.com/ar/847598749821117/)
 
 ## Event Schedule
 
@@ -169,7 +169,7 @@ The Arena Open Day 1 entry window begins at 6 a.m. PT and closes to new entries 
 *   **Arena Open January 21–22** 
     *   Day 1, January 21: *Kaldheim* Sealed Best-of-One and Best-of-Three
          All participants will receive the Memory Lapse sleeve:
-         ![Memory Lapse sleeve](https://media.wizards.com/2022/images/daily/sleeve_memorylapse.png)
+         ![Memory Lapse sleeve](https://i.ormos.uk/10/07/1007b2447c2556a8abdf3341e4db940095e27b9e3a69f2d3df5c8866d394d03d.png)
     *   Day 2, January 22: *Kaldheim* Player Draft 
          There are two Player Draft events on Day 2.
 
@@ -193,7 +193,7 @@ The December 2022 Ranked Season begins November 30 at 12:05 p.m. PT and ends on 
 *   **Diamond Reward**: 4 *The Brothers' War* packs + 1,000 gold Monastery Swiftspear card style + Simian Simulacrum card style
 *   **Mythic Reward**: 5 *The Brothers' War* packs + 1,000 gold Monastery Swiftspear card style + Simian Simulacrum card style
 
-![Monastery Swiftspear card style](https://media.wizards.com/2022/images/daily/cardstyle_monastery_swiftspear.png) ![Simian Simulacrum card style](https://media.wizards.com/2022/images/daily/cardstyle_simian_simulacrum.png) 
+![Monastery Swiftspear card style](https://i.ormos.uk/94/08/9408f8c1b30c1c35e529a41f6febe0b60b9e9a75b0724a94a95b16b43caa2847.png) ![Simian Simulacrum card style](https://i.ormos.uk/f1/47/f1475b7d524d93514f1b8553f755f69ae79537d84dbf5fd9edefb69f4e6aa112.png)
 
 ### January 2023 Ranked Season
 
@@ -206,7 +206,7 @@ The January 2023 Ranked Season begins December 31 at 12:05 p.m. PT and ends on J
 *   **Diamond Reward**: 4 *The Brothers' War* Packs + 1,000 Gold + Recruitment Officer card style + Brotherhood's End card style
 *   **Mythic Reward**: 5 *The Brothers' War* Packs + 1,000 Gold + Recruitment Officer card style + Brotherhood's End card style
 
-![Recruitment Officer card style](https://media.wizards.com/2022/images/daily/cardstyle_recruitment_officer.png) ![Brotherhood's End card style](https://media.wizards.com/2022/images/daily/cardstyle_brotherhoods_end.png) 
+![Recruitment Officer card style](https://i.ormos.uk/47/d9/47d93a2d0e4afd28df1b2fdaf5d6238a6013a571f39dc73098abef18c14f296c.png) ![Brotherhood's End card style](https://i.ormos.uk/5e/20/5e20d6c71f6564a90694aa8e332e1ab454f6d73d67b745d1cd12225f2a391c6b.png)
 
 * * *
 

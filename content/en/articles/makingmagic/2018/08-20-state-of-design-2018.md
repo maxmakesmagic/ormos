@@ -130,7 +130,7 @@ While some of this is a marketing issue, a good part of it is a design issue, be
 
 # *Ixalan* Block (*Ixalan* and *Rivals of Ixalan*)
 
-![](https://media.wizards.com/2018/images/daily/bookart_XLN_Jacobson.jpg)
+![](https://i.ormos.uk/83/4c/834c99306e6cf7d12a79bebe9c76b86922b2386c63dd44caaf08716aaa35976f.jpg)
 
 Art by: [Tyler Jacobson](https://web.archive.org/web/20180820000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BTyler%5D+%5BJacobson%5D)
 
@@ -162,7 +162,7 @@ The reasons behind the 3/3/2/2 color breakdown made a lot of sense. We wanted to
 
 # *Unstable*
 
-![](https://media.wizards.com/2018/images/daily/keyart_UST_Dominic.jpg)
+![](https://i.ormos.uk/de/19/de190d88331b950aec9d4ebdb3eaab86817851372db183336e27c9d20867f55e.jpg)
 
 Art by: [Simon Dominic](https://web.archive.org/web/20180820000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BSimon%5D+%5BDominic%5D)
 
@@ -192,7 +192,7 @@ Having variant versions of cards was a cool idea. Not telling all of you until r
 
 # *Dominaria*
 
-![](https://media.wizards.com/2018/images/daily/bookart_DAR_Jacobson.jpg)
+![](https://i.ormos.uk/f2/31/f2312c8820d68fbe72ce6aab7c8063020cdd18f622649b1f14cedbe11022595e.jpg)
 
 Art by: [Tyler Jacobson](https://web.archive.org/web/20180820000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BTyler%5D+%5BJacobson%5D)
 
@@ -226,7 +226,7 @@ One of the ways you can tell this design is pretty good is that I'm stretching a
 
 # *Battlebond*
 
-![](https://media.wizards.com/2018/images/daily/keyart_BBD_Paquette.jpg)
+![](https://i.ormos.uk/ad/3a/ad3a6e9c559720edae36b5fb365d981289aba84d60a844d1ddd4580ca81024be.jpg)
 
 Art by: [Adam Paquette](https://web.archive.org/web/20180820000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BAdam%5D+%5BPaquette%5D)
 
@@ -248,7 +248,7 @@ I suggest this for two reasons. One, the idea of partners being allied creatures
 
 # *Core Set 2019*
 
-![](https://media.wizards.com/2018/images/daily/keyart_M19_Villeneuve.jpg)
+![](https://i.ormos.uk/d5/d1/d5d121f075e2c0d3829187a429f78a2a21c899daaf8f92126454a8e0664310f6.jpg)
 
 Art by: [Magali Villeneuve](https://web.archive.org/web/20180820000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BMagali%5D+%5BVilleneuve%5D)
 

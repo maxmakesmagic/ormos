@@ -56,7 +56,7 @@ At these events, we're always trying to find smart and talented *Magic* players 
 
 Chapman Sim however, my right hand man this weekend, is still well and truly in the thick of it, and will be competing at Pro Tour *Magic 2015* in Portland next weekend. He's done more *Magic 2015* drafts than most of the players who made Day 2 this weekend, and I thought, you know what? I should ask HIM about this format.
 
-![](http://media.wizards.com/2014/events/gptai14/02_R10_Coverage.jpg)
+![](https://i.ormos.uk/9b/dd/9bdd5dbd2088147139a81c87d2de5973b4702c8f0f37e6d3171a8fb9311cf175.jpg)
 
 *Old man blisterguy (left) asks Chapman Sim (right) for advice on *Magic 2015* draft, while Garruk (center) keeps an eye on their laptops.* 
 

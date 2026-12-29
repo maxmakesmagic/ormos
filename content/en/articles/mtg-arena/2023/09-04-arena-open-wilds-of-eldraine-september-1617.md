@@ -64,7 +64,7 @@ The Wicked Slumber is spreading through Eldraine, but you'll want to stay awake 
 
 The new set arrives on *MTG Arena* September 5, so you'll have a couple weeks to [acquaint yourself with the *Wilds of Eldraine* cards](https://web.archive.org/web/20230904000000/https://magic.wizards.com/en/products/wilds-of-eldraine/card-image-gallery), [learn the set's mechanics](/en/articles/feature/2023/08-15-wilds-of-eldraine-mechanics), and prepare for games of Sealed and Draft spanning two days in Arena Open that could lead to $2,000 and an invitation to the October Qualifier Weekend if you can face down the competition.
 
-![Necropotence artwork by Abigail Larson](http://media.wizards.com/2023/images/daily/1200x628_arenaopen_woe.jpg) 
+![Necropotence artwork by Abigail Larson](https://i.ormos.uk/9b/6d/9b6d171ac4aa0925552d0f2f5028ae60c6cbef61e70133e1b4c8210c6c155ac5.jpg)
 
 First, there are few important details about the Arena Open we need to cover, so don't snooze through these:
 
@@ -85,7 +85,7 @@ You may enter Day 1 events as many times as you like, but you can only claim one
 
 Everyone who enters will receive the Talion, the Kindly Lord sleeve:
 
-![Talion, the Kindly Lord sleeve](https://media.wizards.com/2023/images/daily/sleeve_woe_talion-kindly-lord.png) 
+![Talion, the Kindly Lord sleeve](https://i.ormos.uk/c5/d5/c5d530fcf47b1af4d2e0639bf17e921e860f95cde8a6c72c4bf1f7d0fd5272ae.png)
 
 ### Day 1 Event Details
 

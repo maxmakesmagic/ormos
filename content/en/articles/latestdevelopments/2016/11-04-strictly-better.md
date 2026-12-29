@@ -93,7 +93,7 @@ Boy, that second black mana does a lot of work here. Two basically identical car
 
 The thing about making *Magic* sets is that we aren't looking to make every individual card the best it can be; we are looking to make the game as a whole as fun as possible. That means modulating what the powerful things to do in Standard and Limited are. If the same things were strong year after year, it would get boring. We could spend a ton of time and words trying to get each new card to be unique and not strictly better than other cards. But then, when a new player comes in, there may not be the straightforward and simple cards running around new *Magic* sets that much, because we need to have all the cards have wonky text for the illusion of power balance over 25 years. It's important that we have the ability to make cards that have straightforward or useful text in one set and not worry about what that means for every set for the rest of time.
 
-![Make Obsolete](http://media.wizards.com/2016/images/daily/cardart_KLD_Make-Obsolete.jpg)
+![Make Obsolete](https://i.ormos.uk/95/e1/95e11502392c51e39712508249e2f47f12f97e89c067dbb664079dc45fb8dc2c.jpg)
 
 [Make Obsolete](https://web.archive.org/web/20161104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Make+Obsolete) | Art by [Darek Zabrocki](https://web.archive.org/web/20161104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Darek+Zabrocki%22%5d)
 

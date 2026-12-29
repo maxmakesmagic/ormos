@@ -61,7 +61,7 @@ render_recovery:
 ---
 (15) Brad Nelson is known as one of the best Standard players in the world. However, when it comes to Modern, Nelson hasn't found success as himself. Instead, Nelson channels Bard “Jund Guy” Narson, an alternate personality that Nelson taps into for Modern events.
 
-![](http://media.wizards.com/2016/events/gpcha16/gpcha16_jund-guy_nelson.jpg)  
+![](https://i.ormos.uk/61/47/61476b9ac789936af438ea2252bceb84dd02186d828c897e4dd90150c0fdc2cd.jpg)\
 *Brad Nelson*
 
 Brad Nelson is calm, methodical, and honest with himself. Bard Narson is none of these things. Narson knows that Jund is the best deck in Modern and he's on a quest to prove it to the rest of the world.

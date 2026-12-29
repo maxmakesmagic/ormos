@@ -88,7 +88,7 @@ render_recovery: []
 
 The spotlight for this week shines on Charlotte, North Carolina, for some Modern Constructed goodness, followed by some weekday regulars!
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Charlotte-Black%202.png)
+![](https://i.ormos.uk/7c/8d/7c8d7ceb47e4db7fd2c0343bb52ecfe3cb3b37ebd6a56838d2c64ec53a844356.png)
 
 StarCityGames.com is hosting Grand Prix Charlotte this weekend, featuring a two-day Modern main event that will showcase the Modern format at a Grand Prix for the first time since the release of *Dragons of Tarkir*. As *Magic Online* and a few other marquee events have shown, the new set has had an impact on Modern, and we'll be seeing that play out across fifteen rounds of Swiss and a Top 8 featuring North America's Modern all-stars.
 
@@ -96,7 +96,7 @@ Join Cedric Phillips, Patrick Sullivan, and the rest of the SCGLive crew as they
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/Week8_Bracket.jpg)
+![](https://i.ormos.uk/8f/56/8f56c5317e0d0cd196ebd051c51f2f3e98c3d820c53ef686f47711361835f9fe.jpg)
 
 Following the Grand Prix, the Standard Super league returns on Tuesday with more Standard action, with its final week of bracket action before a cut to the Top 4. Leading the race, and a sure lock for first seed in the Top 4, is Owen Turtenwald. Following behind at a distance is a much closer race in the jockeying for second seed. Tom Ross is currently leading that charge, followed by Paul Cheon (who earned some extra points last week thanks to his guest alternate Kenji Egashira), and then Gerry Thompson.
 
@@ -104,6 +104,6 @@ Join hosts Randy Buehler and Luis Scott-Vargas as they bring you the final week 
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/downtime_graphic.png)
+![](https://i.ormos.uk/8d/1b/8d1b1a5a8f9d100a7461c817448f140acc8969a3afb12a1b40671edea11d20d1.png)
 
 And don't forget to watch Downtime, hosted by Pro Tour host Rich Hagon, every Wednesday at 8 a.m. PT/11 a.m. ET/3 p.m. UTC on the [MTGRich Twitch Channel](http://www.twitch.tv/mtgrich).

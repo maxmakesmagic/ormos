@@ -83,7 +83,7 @@ At *Secret Lair*, we harbor a deep affinity for anyone making drops, so we reach
 
 # *SECRET LAIR X MSCHF*
 
-![SECRET LAIR X MSCHF](https://media.wizards.com/2021/images/daily/nrjmykmv9q4r.jpg)
+![SECRET LAIR X MSCHF](https://i.ormos.uk/db/2e/db2e07b7a9a0ae03e80a3afb0817527eab08c59615ea71ee4396258725cef11c.jpg)
 
 ![Swords to Plowshares (gold foil etched)](https://media.wizards.com/2021/images/daily/vxgsvn3mzvs6.png)![Grim Tutor (traditional foil with silver laminate)](https://media.wizards.com/2021/images/daily/sjce667rp7nm.png)![Blood Moon (gold foil etched)](https://media.wizards.com/2021/images/daily/356eqckt59x5.png)
 

@@ -57,7 +57,7 @@ The number of points needed for Gold level is 35, so with 24 under his belt with
 
 Of course, this makes the Pro Tour all the more important. "A Top 16, I believe, would lock me in for Platinum, but my minimum goal for Pro Tour Born of the Gods is to place in the Top 75. That way I'd be on schedule for Gold," said Mackl. He then spotted fellow Silver-level pro Wenzel Krautmann and added: "Actually, I don't care too much, just as long as I finish the season with more points than Wenzel!"
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/blog_count_krautmann.jpg)
+![](https://i.ormos.uk/61/da/61da121190ef974513218b55597ec00eda944360a9fc858ed4ebf177e40f81f0.jpg)
 
   
 *Wenzel Krautmann* 

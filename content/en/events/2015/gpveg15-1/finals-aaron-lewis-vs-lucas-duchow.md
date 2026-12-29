@@ -70,7 +70,7 @@ But Lucas Duchow had been developing a board of his own. He had two [Smokebraide
 
 Lewis seemed to have all the answers to Duchow's questions. An [Arrest](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest), then another [Arrest](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest) kept the assault manageable, all the while his [Gust-Skimmer](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gust-Skimmer) flew above the fray, plinking away Duchow's life total. Lewis's deck was putting on just enough pressure on to keep Duchow off kilter.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/finalsduchow.jpg)  
+![](https://i.ormos.uk/4a/a2/4aa264e3570e9265962ee805222cda224b9b2106590fcb148569cc104b491cd6.jpg)\
 *Lucas Duchow*
 
 Duchow was falling farther behind, and after Lewis equipped the [Sickleslicer](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sickleslicer) onto his [Gust-Skimmer](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gust-Skimmer) with a satisfying snap, the little artifact that could calmly flew overhead for the last points.
@@ -81,7 +81,7 @@ Again, these players each burst into action. Duchow had a [Soulbright Flamekin](
 
 Lewis had quick creatures of his own. He went [Sunspear Shikari](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunspear+Shikari), [Cloud Elemental](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloud+Elemental), [Arrest](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest) on the [Ghostly Changeling](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostly+Changeling), and [Water Servant](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Water+Servant). Both decks' mana curves seemed smooth like butter. Lewis cast his [Æthersnipe](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86thersnipe), and bounced the Minotaur to Duchow's hand.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/zfinalslewis.jpg)  
+![](https://i.ormos.uk/ad/96/ad963adf02f77b72e1457c8bc6988133c480dc104dfa73f413d97e743f00a2ae.jpg)\
 *Aaron Lewis*
 
 As the board was stabilized, Lewis thought it was the right move to bounce the most expensive thing, but a [Gut Shot](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gut+Shot) to Lewis's stomach region meant that the formerly 3/3 turned into a 5/5, and became much more imposing. It eventually traded with the [Water Servant](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Water+Servant), something it's previous Hill-Giant incarnation could not have done.
@@ -94,7 +94,7 @@ He didn't. Some pesky flyers took away the final points with ease, and Duchow ex
 
 **Aaron Lewis 2 – 0 Lucas Duchow**
 
-![](http://media.wizards.com/2015/events/gpveg15-1/finalslewis.jpg)
+![](https://i.ormos.uk/01/fc/01fcbab4d9a60c943bd16418bd030b46513a0f205c5b592ff30bd33dd32ba097.jpg)
 
 Congratulations to Aaron Lewis—The winner of the Grand Prix Vegas 1!
 

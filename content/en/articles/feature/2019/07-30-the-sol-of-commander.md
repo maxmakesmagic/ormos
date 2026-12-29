@@ -100,19 +100,19 @@ To quote the godfather of Commander, Sheldon Menery, from an article titled, "[I
 
 So when I was working with our Events team to select a convention promo for Commander, of course [Sol Ring](https://web.archive.org/web/20190730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring) came up! We have only ever reworked it a few times recently. There's the original Mark Tedin artwork:
 
-![Original](https://media.wizards.com/2019/images/daily/cardart_original_Sol-Ring-2.jpg)
+![Original](https://i.ormos.uk/02/18/0218c5a3448f909e3421696d52e8bbfb4b51fe38c4a0ca248d157445acb9266b.jpg)
 
 [Sol Ring](https://web.archive.org/web/20190730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=40) | Art by: [Mark Tedin](https://web.archive.org/web/20190730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Mark+Tedin%22%5d)
 
 There's the much-used original *Magic: The Gathering—Commander* artwork:
 
-![C11](https://media.wizards.com/2019/images/daily/cardart_C11_Sol-Ring-2.jpg)
+![C11](https://i.ormos.uk/3f/ff/3fffbe4452722bdbc5295c4a33da61299a21e25a1985578ef791914372a81934.jpg)
 
 [Sol Ring](https://web.archive.org/web/20190730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=247533) | Art by: [Mike Bierek](https://web.archive.org/web/20190730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Mike+Bierek%22%5d)
 
 And there's the *Kaladesh Masterpiece* artwork:
 
-![Kaladesh](https://media.wizards.com/2019/images/daily/cardart_kaladesh_Sol-Ring-2.jpg)
+![Kaladesh](https://i.ormos.uk/32/10/3210a94b7ba83ac58652adcb610b2856ec860506ea0534cb1d2cebb687aa9089.jpg)
 
 [Sol Ring](https://web.archive.org/web/20190730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=420611) | Art by: [Volkan Baga](https://web.archive.org/web/20190730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Volkan+Baga%22%5d)
 
@@ -132,11 +132,11 @@ Color: None (artifact)
 
 We were all eagerly awaiting his first sketch to come back. *What was it going to look like?* And when it finally arrived . . . I knew he nailed it.
 
-![](https://media.wizards.com/2019/images/daily/5fvAO2GNiw-2.jpg)
+![](https://i.ormos.uk/53/ca/53cab325f261d4d30b4519749156a97875850a9ce94129022c60b2497c3391e2.jpg)
 
 Just gorgeous, with all those traditional Tedin trappings. This, of course, evolved into the final:
 
-![](https://media.wizards.com/2019/images/daily/elJYWKUtqI-2.jpg)
+![](https://i.ormos.uk/78/56/78568f0cc301115b81aaa78f18c47bb17377bd668c9af8b6e1f7a3cab29df445.jpg)
 
 Sol Ring | Art by: [Mark Tedin](https://web.archive.org/web/20190730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Mark+Tedin%22%5d)
 

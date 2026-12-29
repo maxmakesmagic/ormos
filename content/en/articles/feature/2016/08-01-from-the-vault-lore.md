@@ -201,6 +201,6 @@ The saga of the ship *Weatherlight* and its crew, and their multi-planar series 
 
 Now that you know the backstories, look for *From The Vault: Lore* at your [local game store](https://web.archive.org/web/20160801000000/http://locator.wizards.com/) on August 19! Until then, I'll leave you with a better look at Kieran Yanner's new painting for [Cabal Ritual](https://web.archive.org/web/20160801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Ritual).
 
-![Dark Salvation](http://media.wizards.com/2016/images/daily/c4rd4r7_suEtx2BGnw.jpg)
+![Dark Salvation](https://i.ormos.uk/2b/06/2b06d2a77b7cdcf0cac62caac340c6d4863751b2acbd683ba4f4db5e840a5ffe.jpg)
 
 [Cabal Ritual](https://web.archive.org/web/20160801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Ritual) | Art by [Kieran Yanner](https://web.archive.org/web/20160801000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kieran+Yanner%22%5d)

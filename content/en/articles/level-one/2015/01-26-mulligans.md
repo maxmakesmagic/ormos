@@ -83,7 +83,7 @@ In other words, mulligans are not an exact science. Someone might tell you that 
 
 Even world-class players can have different opinions on a close mulligan question. Whether you mulligan slightly more or slightly less, so long as you're consistently falling in the "reasonable" part of the spectrum, you can feel like you're doing pretty well.
 
-![](http://media.wizards.com/2015/images/daily/LO20150126_Mulligan.jpg)
+![](https://i.ormos.uk/12/06/1206149e39ee534465593edac3d7b79bde690896b81940982802427cafb2a463.jpg)
 
 To mulligan means to shuffle your hand back into your library at the start of the game and draw a new hand with one less card. Some people use house rules that allow one or more "free" mulligans, but this is never the case in tournaments. If you're playing for fun and free mulligans make things more enjoyable for you and your opponent, then feel free to play that way. However, if you have aspirations of playing in tournaments, I recommend playing with tournament mulligan rules, even when you're just practicing. Mulligans are an important part of the game.
 
@@ -209,7 +209,7 @@ WU Heroic doesn't exactly play like a normal *Magic* deck. Instead of trying to 
 
 White-Blue Heroic is excellent at employing this one game plan, but not great at very much else. If your opening hand is not conducive to the game plan, you should mulligan.
 
-![](http://media.wizards.com/2015/images/daily/LO20150126_CardSpreadMulligan.png)
+![](https://i.ormos.uk/04/f3/04f3ec7abee20e25d977031edbe730d73ebb7156d01e1f22020088fa6883fefe.png)
 
 This hand has both colors of mana and a good mix of lands and spells, but it's not what you're looking for as a WU Heroic player. You already can't achieve your first goal, which is to put a heroic creature into play! Moreover, you don't have a protection spell, so even if you're fortunate enough to draw a creature, you can be shut down by a single removal spell. Your goal is to be fast; you're good at pressing an early advantage but not great at clawing back from behind. This means that you don't have time to wait around and draw out of an awkward hand. You have a much better chance of winning with a six-card hand than with this one, and you should mulligan.
 
@@ -293,7 +293,7 @@ Trying to damage-race against WU Heroic is a hopeless cause, as is trying to def
 
 Imagine you look at this opening hand. You're on the draw and you already know that your opponent is playing WU Heroic.
 
-![](http://media.wizards.com/2015/images/daily/LO20150126_WUHeroic.png)
+![](https://i.ormos.uk/51/13/51139ac227dae76b568e567698f945f526de83147e7752dae1e2917a57b9b1aa.png)
 
 This hand doesn't have any of your best cards! If your opponent has a good hand, you're likely to be in big trouble by the time you're even casting Read the Bones. You could use it to find a removal spell, but it's very unlikely that you'll be able to beat a single Gods Willing with this hand, let alone more than one. You should mulligan, looking for something better with six cards.
 

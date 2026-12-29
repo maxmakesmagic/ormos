@@ -88,7 +88,7 @@ With the release of [Historic Anthology IV](/en/articles/uncategorised/2021/03-0
 
 Historic Anthology IV adds 25 cards to *MTG Arena* Historic formats. All cards will be ready to play upon release. You can use Wildcards to unlock them individually or purchase the bundle via the in-game store. Learn more about the Historic Anthology IV and view the [full card list here](/en/articles/uncategorised/2021/03-05-get-ready-for-historic-anthology-iv). New card cosmetics and bundles will also be available.
 
-![Amon-cat](https://media.wizards.com/2021/images/daily/amon-cat%20cropped.png)
+![Amon-cat](https://i.ormos.uk/5d/5d/5d5dab57b50f6d2d6eff376c4b8cb6cfc1312bf5a8ea3edae67ff74284253656.png)
 
 Oh, and did we mention a new friend? The Amon-cat pet will be available this Thursday in the in-game store. How cute! The Puppet Jace pet will also be leaving the in-game store before you know it, so grab him before he disappears.
 
@@ -98,7 +98,7 @@ Various quality-of-life updates and bug fixes, particularly around matchmaking, 
 
 *   Use the search term "*o:energy*" to find any card with an energy symbol in the deck builder.
 
-![o:energy](https://media.wizards.com/2021/images/daily/energy%20search%20term.png)
+![o:energy](https://i.ormos.uk/fd/72/fd728e55ff26f7dbd2d241f7fed51e688a29a1ed7ef9807a594038ffeebc7ab0.png)
 
 *   When matchmaking, the Cancel button is now hidden when a match is found and will reappear if the match fails to start.
 *   Several improvements have been made around connecting to matches and handling disconnections.

@@ -94,4 +94,4 @@ Along with Carvalho we identified another nine players to keep an eye on (which 
 
 Now you might notice there are no Brits in that list. One of the other stories of GP London concerns my own home nation. The UK has long been an underachiever on the world stage when it comes to *Magic*. We've never had a Pro Tour or World Champion and when it comes to the Limited format our reputation is... not good, to say the least. But here in London we have home turf and numerical advantage. Will we see a rising British star lift aloft the trophy come the end of Sunday?
 
-![](http://media.wizards.com/2016/events/gplon16/Setting-the-Stage.jpg)
+![](https://i.ormos.uk/67/d8/67d80049da751c5cd318bdf537d33f028fd1070968cfa751a163f71a9685aad0.jpg)

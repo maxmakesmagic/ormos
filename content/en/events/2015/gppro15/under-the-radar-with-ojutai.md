@@ -61,7 +61,7 @@ render_recovery:
 ---
 Many of the well-established pillars of *Dragons of Tarkir* Standard are out in force in Providence this weekend, with popular archetypes such as Abzan Megamorph, Esper Dragons, Abzan Aggro and Red-Green Devotion each putting double-digits worth of pilots into Day 2. But lurking hidden among the top tables are a number of lesser known variants, stealthily propelling their pilots ever closer to the Top 8. I spoke with three of these players about their under-the-radar deck choices, and about the one thing their varying decks all have in common—[Dragonlord Ojutai](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai).
 
-![](http://media.wizards.com/2015/events/gppro15/gpprov15_tiu.jpg)  
+![](https://i.ormos.uk/70/14/70140993b9e4114a81775b43071612ea159a57d5875dc9f9a41d627ada155ccd.jpg)\
 *Oliver Tiu had a single loss through 13 rounds with his five-color Dragon deck.*
 
 Olivia Tiu, a 17-year-old from nearby Massachusetts, had a lone loss to blemish his 12-1 record after the first 13 rounds of play in Providence. His deck of choice? A base Black-Green deck running five colors worth of Dragons. Tiu chose the deck because of its strong match-up against Green Devotion strategies and the various flavors of Abzan he—correctly—expected to make up a larger chunk of the metagame.
@@ -74,7 +74,7 @@ With two more rounds left play Tiu, whose previous best Grand Prix finish was a 
 
 Also sporting [Dragonlord Ojutai](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) and hovering near the top tables was Eric Severson. He was playing a Bant Megamorph with three copies of the blue-and-white Dragon. He'd worked on the deck with Benjamin Weitz and Mark Jacobson, who both made the Top 8 at Grand Prix Toronto with the deck a few weeks back.
 
-![](http://media.wizards.com/2015/events/gppro15/gpprov15_severson.jpg)  
+![](https://i.ormos.uk/bb/e2/bbe274beaca1d6952f2c5db133bd87217409e545fc60b67540b61949246d93c5.jpg)\
 *Eric Severson was hoping his Bant Megamorph deck would carry him to the first-place finish he needed to clinch Silver.*
 
 “In Toronto, I felt like we clearly had the best deck in the room,” he said. Severson is still high on the archetype, though he has made a few tweaks in reaction to changes in the metagame, he said. For instance, he trimmed one copy of Ajani, Steadfast and found room for an additional copy of [Disdainful Stroke](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disdainful+Stroke) in his main deck to help against Esper Dragons. He is still running one copy of the 4-mana Planeswalker, however, as using it to make a vigilant [Dragonlord Ojutai](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) is “one of the best feelings there is,” he said.
@@ -83,7 +83,7 @@ How do matches with Bant Megamorph tend to play out against the field? “In mos
 
 At 11-2, Severson is hoping for a Top 8 here. After making the finals of the Team Grand Prix in Portland earlier in the season, he's been traveling to as many tournaments as possible in hopes of reaching Silver status. But thanks to a ton of 11-4 finishes, he needs to put up an exceptional showing to reach that status here in Portland—nothing short of taking home the trophy will get him there.
 
-![](http://media.wizards.com/2015/events/gppro15/gpprov15_champagne.jpg)  
+![](https://i.ormos.uk/76/e1/76e13afd948dcf263fdc1ba76144b3b8c720229a9a7a9fbab46abac825e64ad5.jpg)\
 *Jack Champagne made his first Grand Prix Day 2 with an Abzan deck splashing [Dragonlord Ojutai](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai).*
 
 Jack Champagne, a player from Concord, New Hampshire, had two losses heading into Round 13, and was playing an Abzan deck that had also managed to squeeze in three copies of [Dragonlord Ojutai](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai). He had based his original deck on a design by Caleb Durward, but made some of his own changes, such as swapping out [Fleecemane Lion](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) for [Satyr Wayfinder](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder).

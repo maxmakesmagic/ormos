@@ -100,7 +100,7 @@ During the first punch-up, to throw Brandon Nelson off his game, Pro Tour *Avacy
 
 Hayne's Temur build featured standouts like [Savage Knuckleblade](https://web.archive.org/web/20141101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Knuckleblade), and many, many copies of [Awaken the Bear](https://web.archive.org/web/20141101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awaken+the+Bear). But Nelson had some quick Mardu beats backed up by removal like [Suspension Field](https://web.archive.org/web/20141101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suspension+Field) and [Mardu Charm](https://web.archive.org/web/20141101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Charm). Nelson was hoping to overwhelm his opponent with some tokens and friends. "Need more tokens?" was a common question out of Hayne this round. 
 
-![](http://media.wizards.com/2014/events/gpnas14/wescoe-skarren-hayne.jpg)
+![](https://i.ormos.uk/77/41/774191d41cf983f3b293c8f730db8d52e1a2a0e02266d149cd9bb2d311724bf6.jpg)
 
   
 

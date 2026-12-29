@@ -64,7 +64,7 @@ We return to Ixalan, a plane of treasures and mysteries, with the release of [*T
 
 Cards from *The List* appear in Set Boosters in the final card slot about 25% of the time. You'll find a variety of rarities represented among the cards in *The List*, from common to mythic rare, and you can recognize them by the Planeswalker symbol that appears in the lower-left corner of each.
 
-![Example of the Planeswalker symbol in the lower left corner of cards from The List](https://media.wizards.com/2023/images/daily/list_symbol.png) 
+![Example of the Planeswalker symbol in the lower left corner of cards from The List](https://i.ormos.uk/c2/4d/c24d387c194f18ec73b74c0938ca803642afdf83ad93270a46ee01e0a39f3456.png)
 
 Cards from *The List* are legal in those formats in which they are normally legal; for example, you may find Ixalan's Binding from the original *Ixalan* set in *The List* slot, but it is not legal in Standard; however, it is legal in formats like Modern and Commander.
 

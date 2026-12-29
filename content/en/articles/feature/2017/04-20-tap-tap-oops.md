@@ -80,7 +80,7 @@ You do it in every game you play. You do it most turns of the game (hopefully), 
 
 What is it? Tapping your lands!
 
-![](http://media.wizards.com/2017/images/daily/BB20170420_Tapping.png)
+![](https://i.ormos.uk/af/74/af7478b92672d590eca8d7d00f9e8fe389d26f85556689eb4770ba5a594d5298.png)
 
 One of the first things that any player learns about *Magic* is that you tap your lands to cast your spells.
 
@@ -150,7 +150,7 @@ Which card would you rather have them be more afraid of? Which one leads them to
 
 And then, of course, there's a level deeper.
 
-![Essence Scatter](http://media.wizards.com/2017/images/daily/c4rd4r7_dcc1jU39rx.jpg)
+![Essence Scatter](https://i.ormos.uk/57/3a/573a024767987caa839e275a91d8ce985cbf5d189508a7ad55e34c1c29f2b2f4.jpg)
 
 [Essence Scatter](https://web.archive.org/web/20170420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter) | Art by [Josh Hass](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Josh+Hass%22%5d)
 

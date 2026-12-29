@@ -60,18 +60,18 @@ Vintage Super League unites ten high-profile *Magic* players in a weekly *Magic 
 
 Rich Shay, David Williams, Steve Menendian, and Bob Maher will all be battling in today's event. I sat down with each of them to talk about Vintage Super League and The Vintage Championship.
 
-![](http://media.wizards.com/2014/events/eternalweekend14/VLSMenendian1.JPG)
+![](https://i.ormos.uk/98/a0/98a0d6102732b08b67dcbf91ef112e883bc4840be9769032067480f33a3e81bb.jpg)
 
  *Steve Menendian* 
 
-![](http://media.wizards.com/2014/events/eternalweekend14/VSLWilliams1.JPG)
+![](https://i.ormos.uk/2f/de/2fdebb640bd4c79fbea8c191d9279c849ce61af33185ca3516520c898b7367ad.jpg)
 
  *David Williams* 
 
   
   
 
-![](http://media.wizards.com/2014/events/eternalweekend14/VLSShay1.JPG)
+![](https://i.ormos.uk/d4/6c/d46c24670c50e5c3584cfadec8296142f0631bb31041745bcd9f05f8eb4c96b2.jpg)
 
  *Rich Shay* 
 

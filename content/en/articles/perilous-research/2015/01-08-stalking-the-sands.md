@@ -62,7 +62,7 @@ render_recovery: []
 ---
 Welcome back to the second week of [*Fate Reforged*](https://web.archive.org/web/20150108000000/http://magic.wizards.com/node/320531) previews here on DailyMTG.com. Today's preview card teaches us about aggression. Generally, each player takes on one of two roles in a given game of *Magic*. One player wants to win the game by outpacing the opponent. The other player seeks to control the opponent's aggression and win a long game with superior card quality or numbers. Today, we'll be discussing the implications and strategy of a powerful new card for aggressive strategies.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ouhnwe63.jpg)
+![](https://i.ormos.uk/f9/69/f9691c8f81657ecd6c3f7ab535a01d7480d6fccad6a47ffad986e10f858302fe.jpg)
 
 Art by [Zoltan Boros](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Zoltan+Boros%22%5d)
 

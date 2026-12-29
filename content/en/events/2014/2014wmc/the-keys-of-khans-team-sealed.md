@@ -60,7 +60,7 @@ Team Slovak Republic has high expectations to live up to this weekend. Helmed by
 
 Floch was quick to elaborate on his behalf. "You have more cards to choose from, so you have more chances for strong interactions. Even your less powerful cards, you may play them over stronger ones because of your strategy."
 
-![](http://media.wizards.com/2014/events/2014WMC/teamslovakia.jpg)
+![](https://i.ormos.uk/c6/9d/c69d0df836f5ad099ea9bb894ff332fc121d2c9ba79e75650502030eec9e0b02.jpg)
 
 *Team Slovakia's biggest key when it comes to this Team Sealed format: synergy.* 
 

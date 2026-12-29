@@ -64,7 +64,7 @@ Carlo Falcis stumbled out of the gates in the first game. Though both players mu
 
 Falcis went on the aggressive, with a [Siege Rhino](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino), but he could only say, "Oh my God," when a [Genesis Hydra](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Hydra) for seven mana came down what seemed way too early to be doing anything of the sort. This is how Scheid would punish Falcis' draw. 
 
-![](http://media.wizards.com/2014/events/gpla14/SF%20-%20Carlos%20Falcis.jpg)
+![](https://i.ormos.uk/1a/d2/1ad2bb27fc10d51beed452287b4f15df5b5d12de05761b5e00b26057e8cb2c82.jpg)
 
 *Carlo Falcis* 
 

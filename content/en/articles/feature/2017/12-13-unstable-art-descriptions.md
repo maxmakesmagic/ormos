@@ -67,7 +67,7 @@ So let's take a closer look at some of that art in larger-than-card size, along 
 
 **Amateur Auteur**
 
-![Amateur Auteur](https://media.wizards.com/2017/images/daily/jhVcVUMSbX.jpg)
+![Amateur Auteur](https://i.ormos.uk/08/a8/08a8f716ed8bfb9f07bfb7290ff8d3c75f59aa8352111874e940778b5e40db4a.jpg)
 
 [Amateur Auteur](https://web.archive.org/web/20171213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amateur+Auteur) | Art by [McLean Kendree](https://web.archive.org/web/20171213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22McLean+Kendree%22%5d)
 
@@ -83,7 +83,7 @@ ART VARIANT
 
 **Oddly Uneven**
 
-![Oddly Uneven](https://media.wizards.com/2017/images/daily/vRM2mA6Ea2.jpg)
+![Oddly Uneven](https://i.ormos.uk/98/51/98512a31a275557c4b0ed46648e06b263fe75db116b6a80ff51c1dfebd92eac4.jpg)
 
 [Oddly Uneven](https://web.archive.org/web/20171213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oddly+Uneven) | Art by [Ben Wootten](https://web.archive.org/web/20171213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Ben+Wootten%22%5d)
 
@@ -97,7 +97,7 @@ ART VARIANT
 
 **Very Cryptic Command**
 
-![Very Cryptic Command](https://media.wizards.com/2017/images/daily/bKuMMPxSXe.jpg)
+![Very Cryptic Command](https://i.ormos.uk/e4/05/e405a77398cae16c5d6f61b6246449f3b276084e006b18c22a6de2c22ca10cb0.jpg)
 
 [Very Cryptic Command](https://web.archive.org/web/20171213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Very+Cryptic+Command) | Art by [Wayne England](https://web.archive.org/web/20171213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Wayne+England%22%5d)
 
@@ -116,7 +116,7 @@ ART VARIANT
 
 **Earl of Squirrel**
 
-![Earl of Squirrel](https://media.wizards.com/2017/images/daily/hgefq3iLwP.jpg)
+![Earl of Squirrel](https://i.ormos.uk/25/02/25024057387fee08b871a6fe8333fe250dabf6bb959e33d4ebbb6ae0d47be2d2.jpg)
 
 [Earl of Squirrel](https://web.archive.org/web/20171213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earl+of+Squirrel) | Art by [Milivoj Ćeran](https://web.archive.org/web/20171213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Milivoj+%u0106eran%22%5d)
 
@@ -131,7 +131,7 @@ ART VARIANT
 
 **Baron Von Count**
 
-![Baron Von Count](https://media.wizards.com/2017/images/daily/df8oD0BM6J.jpg)
+![Baron Von Count](https://i.ormos.uk/47/e6/47e6bd8869446d154a23322d111d57467bd950ee3ab1038883b86b46071944bf.jpg)
 
 [Baron Von Count](https://web.archive.org/web/20171213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baron+Von+Count) | Art by [Jesper Ejsing](https://web.archive.org/web/20171213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jesper+Ejsing%22%5d)
 

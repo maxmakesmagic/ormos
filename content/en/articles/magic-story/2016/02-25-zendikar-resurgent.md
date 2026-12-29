@@ -67,7 +67,7 @@ Previous story: [Zendikar's Last Stand](/en/articles/magic-story/2016/02-17-zend
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Oath-of-Gideon.jpg)
+![](https://i.ormos.uk/9f/41/9f417335e40a9881121349fab365ead826bbe09935e26a63311f8464829b1da0.jpg)
 
 [Oath of Gideon](https://web.archive.org/web/20160225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Gideon) | Art by [Wesley Burt](https://web.archive.org/web/20160225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Wesley+Burt%22%5d)
 
@@ -83,7 +83,7 @@ This was his ritual, if it could be called that after only three days—waking u
 
 Gideon's path took him around the perimeter of what was left of the great Zendikari encampment. The site was a collection of floating islands surrounding an enormous derelict hedron that leaned to one side. They had all been lashed together by ropes and bridges.
 
-![](http://media.wizards.com/2016/images/daily/cardart_BFZ_Island-257.jpg)
+![](https://i.ormos.uk/5c/d6/5cd605ad36c79b1f8696896bae4c66bfb64f7ee84873d2d155cb33b606b9b160.jpg)
 
 [Island](https://web.archive.org/web/20160225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=401920) | Art by [Adam Paquette](https://web.archive.org/web/20160225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Adam+Paquette%22%5d)
 
@@ -91,7 +91,7 @@ It was here, at what had come to be known as Sky Rock, that the people of Zendik
 
 Above him, clouds, turned orange by the dawn, stretched out across the dim sky. He followed their course with his eyes toward the horizon, where the sun threatened to breach the surface of the sea. Between him and the horizon, Gideon's gaze found the ruins of Sea Gate. Even in the low light of early morning, Gideon could see what had once been a wall of brilliant white stone, topped with a mighty lighthouse, now reduced to a crumbling stump of its former self—a rotted tooth in the mouth of the bay.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Sea-Gate-Wreckage.jpg)
+![](https://i.ormos.uk/13/b9/13b9418cf96c1900132f569be34c6a9b9fe1ce4774083c0fe80279869ae273c2.jpg)
 
 [Sea Gate Wreckage](https://web.archive.org/web/20160225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sea+Gate+Wreckage) | Art by [Zack Stella](https://web.archive.org/web/20160225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Zack+Stella%22%5d)
 
@@ -135,7 +135,7 @@ Two rough, callused hands reached out and came to rest around iron. The hands we
 
 The broth slowly warmed, and eventually it bubbled, drumming the lid and allowing comforting aromas to escape. Smells of herbs and hearty tubers and sweet ripe alliums—they were a recipe of convenience, the ingredients amassed on a midmorning sortie by a few of Tazri's soldiers. It was prepared on-site, in the same place where titans had risen and titans had fallen—the field of battle that was now just a field.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Oath-of-Chandra.jpg)
+![](https://i.ormos.uk/ef/1c/ef1c895d7c6e7679ae59ea1bac5f57ceaf7d90ba4e9e9cffa5b11152d2a9744f.jpg)
 
 [Oath of Chandra](https://web.archive.org/web/20160225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Chandra) | Art by [Wesley Burt](https://web.archive.org/web/20160225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Wesley+Burt%22%5d)
 
@@ -195,7 +195,7 @@ Gideon just stood straight, trying to find something on the horizon to look at.
 
 Chandra used her hands to pull on her thighs and cross her own legs. She leaned back against the "chair," which looked a lot like fire-charred bone but, up close, didn't really feel like bone. She wondered what part of Ulamog's skull this had been—maybe it was from the back, where the titan's spinal musculature had exploded into shards of nothingness. She hoped it was from the front, between its jaw-structures, the faceplate that had turned toward her as it was consumed in fire. She leaned back against it and put her rough, callused hands behind her head.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Oath-of-Jace.jpg)
+![](https://i.ormos.uk/9f/7f/9f7f1f1e01f9ec20d79035a441b4d21ba8ebb280d5162a42ffb969a85b7eab2d.jpg)
 
 [Oath of Jace](https://web.archive.org/web/20160225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Jace) | Art by [Wesley Burt](https://web.archive.org/web/20160225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Wesley+Burt%22%5d)
 
@@ -225,7 +225,7 @@ Others took up Jace's cry. Crossbows were lowered and nascent fireballs allowed 
 
 Gideon, Chandra, and Nissa understood. Gideon arrived at a dead run, Nissa seemed to melt out of the underbrush, and Chandra unsteadily pulled herself to her feet, nearly collapsed, and hobbled over using a long length of charred bone as a cane. All three of them were standing with him by the time Ugin's forty-foot-long body slammed into the jagged ground in front of Jace, his claws tossing up shards of distorted stone.
 
-![](http://media.wizards.com/2016/images/daily/cardart_FRF_Ugin-the-Spirit-DragonA.jpg)
+![](https://i.ormos.uk/25/50/255035688d3f718c1026bf6f0600c372dcba22fd292c945a3b8bd0a80f0051b0.jpg)
 
 [Ugin, the Spirit Dragon](https://web.archive.org/web/20160225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=391948) | Art by [Raymond Swanland](https://web.archive.org/web/20160225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Raymond+Swanland%22%5d)
 
@@ -365,7 +365,7 @@ He stood up, without the slap on the shoulder that he usually administered after
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Oath-of-Nissa.jpg)
+![](https://i.ormos.uk/19/74/1974fe7896b5532a8617cf6fe8c3e0a2fe50355667ee17c1891c76a524fa700e.jpg)
 
 [Oath of Nissa](https://web.archive.org/web/20160225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Nissa) | Art by [Wesley Burt](https://web.archive.org/web/20160225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Wesley+Burt%22%5d)
 
@@ -445,7 +445,7 @@ She unfolded the topmost layer of the silk pouch, revealing the four small seeds
 
 With a final breath, Nissa pressed her palm to the ground and reached into the land; there was one more thing to do. She brushed against the soul of Zendikar. She told it to take care of the seeds. But before it could respond, before it could pull her in, encircle her and hold her close, she lifted her hand, and with it her soul. "I will see you again," she said. "I promise." Then she stood up, moving away from the world she had known and toward the one that was waiting.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Zendikar-Resurgent.jpg)
+![](https://i.ormos.uk/3d/dc/3ddc17a46014fb421368a12c9edf5354803c22b37f0382ceb8e877879408de20.jpg)
 
 [Zendikar Resurgent](https://web.archive.org/web/20160225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zendikar+Resurgent) | Art by [Chris Rallis](https://web.archive.org/web/20160225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Chris+Rallis%22%5d)
 

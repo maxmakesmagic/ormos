@@ -92,7 +92,7 @@ render_recovery:
 I hope all the Greek food isn't giving your Commander decks indigestion.
 
   
-![](http://media.wizards.com/images/magic/daily/ct/ct267_oink.jpg)
+![](https://i.ormos.uk/95/b6/95b6f6a5d1e1b86f47e8a5fd013ddb69825c425e6f646baf2f1de26167e91250.jpg)
 
 [Curse of the Swine](https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+the+Swine) | Art by [James Ryman](https://web.archive.org/web/20131003000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22James%20Ryman%22%5D)
 
@@ -110,7 +110,7 @@ In fact, I could spend an entire article just pointing out the new cards I love 
 
 Listing sweet cards isn't as exciting as playing **Magic**, however, particularly in Commander. 
 
-![](http://media.wizards.com/images/magic/daily/ct/ct267_wits.jpg)
+![](https://i.ormos.uk/bc/1e/bc1eff5e8c768167ad72706ccd43e23d4141e7585ecdc289173e49b87d558258.jpg)
 
 [Battle of Wits](https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=83133) | Art by [Edward P. Beard, Jr.](https://web.archive.org/web/20131003000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Edward%20P.%20Beard,%20Jr.%22%5D)
 
@@ -641,10 +641,10 @@ Do you suit up your champion in the finest Equipment and Auras available? Do you
 
 Join us next week when I share what you shared so we learn what you've learned. See you then!
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_Launch_Details_Static.png)](https://web.archive.org/web/20131003000000/http://archive.wizards.com/Magic/tcg/events.aspx?x=events/magic/fnm)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_Launch_BottomButton_Static.png)](https://web.archive.org/web/20131003000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros)
+[![](https://i.ormos.uk/82/4f/824f5312efdbb2f3045f8eb8a8a843639dbe9b74b4d1f1c2f1e06b22e47527bd.png)](https://web.archive.org/web/20131003000000/http://archive.wizards.com/Magic/tcg/events.aspx?x=events/magic/fnm)[![](https://i.ormos.uk/d2/58/d25868cfcdf49f837f0afec4a125a594793c26567ecc9eb683910d2a2540a7db.png)](https://web.archive.org/web/20131003000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros)
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Adam Styborski](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_adamstyborski.jpg)**Adam Styborski**  
 [@the\_stybs](https://twitter.com/the_stybs)  

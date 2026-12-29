@@ -71,7 +71,7 @@ render_recovery: []
 
 ## Play *Khans of Tarkir* Now
 
-![Treasure Cruise card art by Cynthia Sheppard](https://media.wizards.com/2023/images/daily/treasure_cruise_mtgarena_blog.jpg) 
+![Treasure Cruise card art by Cynthia Sheppard](https://i.ormos.uk/1f/5e/1f5e1a455909d1af8b13ac30c059f72984fb730056bab3b49ad656ae477b7df4.jpg)
 
 The long-awaited set release of *Khans of Tarkir* on *MTG Arena* happened last week, and now you can play in one of the most popular draft environments *Magic* has ever had! Check out all the cards in the [*Khans of Tarkir* Card Image Gallery](/en/articles/mtg-arena/2023/12-11-khans-of-tarkir-mtg-arena-card-image-gallery). You can also put those fetch lands into action—along with any other card available on *MTG Arena*—in [the new Timeless format](/en/articles/mtg-arena/2023/12-04-introducing-timeless-a-new-mtg-arena-format).
 
@@ -81,7 +81,7 @@ And don't miss *Khans of Tarkir* Quick Draft, December 22–January 2, and *Khan
 
 ## Festival in a Box Chaos Sealed Event Returns!
 
-[![Festival in a Box: Las Vegas 2023 image with contents](https://media.wizards.com/2023/images/daily/fiab_2023_1200.jpg)](https://web.archive.org/web/20231218000000/https://magic.wizards.com/news/mtg-arena/mtg-arena-festival-in-a-box-chaos-sealed-event) 
+[![Festival in a Box: Las Vegas 2023 image with contents](https://i.ormos.uk/86/52/865294b765dee168a23779a27a594ddbc92d4f59abcdef32e71776fbc791cadd.jpg)](https://web.archive.org/web/20231218000000/https://magic.wizards.com/news/mtg-arena/mtg-arena-festival-in-a-box-chaos-sealed-event)
 
 Players in the United States have more opportunities to win a physical Festival in a Box: Las Vegas 2023 bundle coming up! This weekend, December 22–24, and the following weekend, December 29–31, play in [the Festival in a Box Chaos Sealed event](/en/articles/mtg-arena/2023/12-18-mtg-arena-festival-in-a-box-chaos-sealed-event-returns), reach six wins, and you can receive the Festival in a Box shipped to you (while supplies last; see [the important notes below](#notes)). Enter as many times as you like to try to win!
 
@@ -99,7 +99,7 @@ Due to the holidays, communications to winners of a Festival in a Box will begin
 
 ## Our Last Arena Announcements for the Year
 
-![Seasonal Sequels card art by Adrián Rodríguez Pérez](https://media.wizards.com/2023/images/daily/seasonal_sequels_mtgarena_blog.jpg) 
+![Seasonal Sequels card art by Adrián Rodríguez Pérez](https://i.ormos.uk/d3/16/d31613a44277af029627f7e5846808bdfa74310e1e78a644f50153a4148105b6.jpg)
 
 We've come to the end of the year, and this is our last edition of Arena Announcements for 2023! The team will be taking a holiday break, but we'll return on Monday, January 8, 2024. We won't be too far away—you can always follow us on our socials to stay in touch!
 
@@ -203,9 +203,9 @@ The December 2023 Ranked Season begins November 30 at 12:05 p.m. PT and ends Dec
 *   Diamond Reward: 4 *The Lost Caverns of Ixalan* packs + 1,000 gold + Volatile Fault card style + Sentinel of the Nameless City card style
 *   Mythic Reward: 5 *The Lost Caverns of Ixalan* packs + 1,000 gold + Volatile Fault card style + Sentinel of the Nameless City card style
 
-![Volatile Fault card style](https://media.wizards.com/2023/images/daily/cardstyle_lci_volatile_fault.png) 
+![Volatile Fault card style](https://i.ormos.uk/96/a9/96a9a006763df85210fc7ea581ac992439a4403abd354283a095cda65e5f206e.png)
 
-![Sentinel of the Nameless City card style](https://media.wizards.com/2023/images/daily/cardstyle_lci_sentinel_nameless_city.png) 
+![Sentinel of the Nameless City card style](https://i.ormos.uk/92/48/92481cda4e69ebcde105bd0de2af0269491fac8384beb4436dad2838be4fbb79.png)
 
 ## January 2024 Ranked Season
 
@@ -218,9 +218,9 @@ The January 2024 Ranked Season begins December 31 at 12:05 p.m. PT and ends Janu
 *   Diamond Reward: 4 *The Lost Caverns of Ixalan* packs + 1,000 gold + Cenote Scout card style + Dire Flail card style
 *   Mythic Reward: 5 *The Lost Caverns of Ixalan* packs + 1,000 gold + Cenote Scout card style + Dire Flail card style
 
-![Cenote Scout card style](https://media.wizards.com/2023/images/daily/cardstyle_lci_cenote_scout.png) 
+![Cenote Scout card style](https://i.ormos.uk/26/b3/26b333342eb0d208d8d57fe25af388225408d808a5e4dc2f1499a4b906d54333.png)
 
-![Dire Flail card style](https://media.wizards.com/2023/images/daily/cardstyle_lci_dire_flail.png) 
+![Dire Flail card style](https://i.ormos.uk/4b/12/4b1223d41879ace20fd80c4844169a9b863cecc0b72f7bc3cdbb8e43602e10d8.png)
 
 * * *
 

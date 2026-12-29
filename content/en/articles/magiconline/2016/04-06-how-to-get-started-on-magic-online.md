@@ -85,7 +85,7 @@ Enjoy!
 
  
 
-[![](http://media.wizards.com/2016/images/daily/Download_MTGO-Button_WOL.png)](https://web.archive.org/web/20160406000000/http://magic.wizards.com/content/download)
+[![](https://i.ormos.uk/c0/07/c00718764ccc496204d22807328295b1d1600fb2b07494fba507269b2a99d425.png)](https://web.archive.org/web/20160406000000/http://magic.wizards.com/content/download)
 
 **You can reach me on:**
 

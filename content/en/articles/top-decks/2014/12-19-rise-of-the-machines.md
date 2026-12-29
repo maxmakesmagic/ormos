@@ -189,7 +189,7 @@ By playing seven Signet/Talismans and two Opals, Shouta can afford to play all t
 
 It may seem like I'm making a big deal about the mana base and the artifacts that tap for mana, but understanding how all of these cards fit together is actually incredibly important for deck building. This is a classic synergy deck, where all of the different marginal pieces fit together to create something much stronger than the sum of its parts. Normal decks can't afford to play this many colorless lands or this many artifact mana sources, and can't take advantage of powerful cards like Thirst or Tezzeret. By playing the combination of artifact mana (Darksteel Citadel and Blinkmoth Nexus, Thirst, and Tezzeret... plus a bunch of other situational artifacts that normal decks aren't able to main deck), Shouta has created a machine that depends on all the different parts. A machine that, by all accounts, operates very smoothly.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_darksteelcitadel.jpg)
+![](https://i.ormos.uk/ba/d2/bad2fec0296a192154c48f856f42a0f16b5174cac4f07ddabdf6e3867eb6b020.jpg)
 
 Darksteel Citadel | Art by [John Avon](https://web.archive.org/web/20141219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22John%20Avon%22%5D)
 

@@ -73,7 +73,7 @@ The power of testing in teams is a time-honored Pro Tour tradition. Over the pas
 
 Nearing the end of Day One, players began to stratify and fall off the twelve point line for Day Two. With seven rounds in the books, and the eighth almost completed, we took a look down several teams to see how they looked going into the end.
 
-<table><tbody><tr><td><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/team_turtenwald.jpg"></td>&#10;			<td><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/team_williams.jpg"></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/db/42/db42385c25226040e1500984651a36c21a281b15712294c8565c86e8558ef5e1.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/e0/e3/e0e37a44a53ff3d263a100aef226ace4479ea08954d6a89a086a97fb5dd346ef.jpg"></td>&#10;		</tr></tbody></table>
 
  
 
@@ -85,13 +85,13 @@ Looking to the joint forces together in team Mana [Deprive](https://web.archive.
 
 Another team that was reaching for another day was team Wilson Gone Wild. Seven of the twelve members apparent had locked things in. Ricky Sidher. Sam Pardee and Vidianto Wijaya were among those looking to increase their team percentage well above 60%, but it was only the fourth nine point player that earned the last three needed: Adam Snook. 66% would have to do.
 
-<table><tbody><tr><td><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/team_levy.jpg"></td>&#10;			<td><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/team_detora.jpg"></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/36/83/368333fd794ad5b12a40eee01c3e6f046c444afc298e3b24f5eb61cf419d55a8.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/c3/ed/c3ed17ccef8922a9f1a3aeef64527047f9f423813b0441b575a4e3d709bdb045.jpg"></td>&#10;		</tr></tbody></table>
 
  
 
 Team TCGplayer.com was also split, with just Raphael Levy and newcomer Jeremy Dezani clearing the hurdle before Round 8. Pro Tour *Gatecrash* Top 8 player Melissa DeTora needed her first three points in Constructed after going 3-0 through her Draft rounds, which she finally picked up just in time. Her teammates --- and Timothee Simonot also earned the right to play Saturday. The team that was perilously close to just a 30% Day Two rate inched to almost 50% closing Day One out.
 
-<table><tbody><tr><td><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/team_ochoa.jpg"></td>&#10;			<td><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/team_shenhar.jpg"></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/81/fd/81fd7fd7bb05fefd510eb54311a79344f5b0f3f6b10a49b4c9d15a0de741a95d.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/8c/99/8c99d0f40e5269e3db4ce360ff655ce1b5241bb4f5a29d59dda032bce3cca8ee.jpg"></td>&#10;		</tr></tbody></table>
 
  
 

@@ -88,7 +88,7 @@ If this were a different present, Tarkir would be in the clutches of five powerf
 
 Reckless and unpredictable like their dragonlord, the Kolaghan take what they want when they want it, including power and dominance within the clan. There is no internal structure to this motley crew of fearsome combatants; they fight among themselves as often as against others. No matter what their target, the Kolaghan strike with the brutality of lightning. Their speed and volatility are represented by their symbol: the dragon's wing.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Q6TbRMCfDc.jpg)
+![](https://i.ormos.uk/33/52/3352cea27992061725473ccd9d8df53b876e49ff77acf9274702f301ec5f962a.jpg)
 
 [Kolaghan's Command](https://web.archive.org/web/20150318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kolaghan%27s+Command) | Art by [Daarken](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daarken%22%5d)
 
@@ -98,7 +98,7 @@ Kolaghan clan members talk of "the crave"—a kind of reckless warrior spirit th
 
 Wherever the dragonlord Kolaghan goes, she carries with her the harsh unpredictability of death. Feral and brutal, she enjoys the hunt and the kill more than the resulting meal. The same applies to the territory she seizes from her rivals. Once the assault is over and the land is hers, Kolaghan loses interest. Often she will claim territory only to decimate it with her lightning breath attack, rendering it useless but for the pleasure of watching it burn.
 
-![](http://media.wizards.com/2015/images/daily/cardart_TZzNDDIYaX.jpg)
+![](https://i.ormos.uk/04/a8/04a8810c41544a5f7ce8cf88a2fc77488fce551a00a9db9a1b73bb50ebc64245.jpg)
 
 [Dragonlord Kolaghan](https://web.archive.org/web/20150318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Kolaghan) | Art by [Jaime Jones](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jaime+Jones%22%5d)
 
@@ -114,7 +114,7 @@ Unlike the other dragonlords, Kolaghan doesn't speak, even in draconic. There is
 
 The Kolaghan clan has little internal structure beyond the basic principle of dragons at the helm, and whatever temporary power can be seized in petty struggles for dominance. The dragonlord is a fearsome leader, using violence, cruelty, and her trademark unpredictability to keep the clan in line. Other dragons of Kolaghan's brood bolt across the landscape of Tarkir, taking prey as needed. Humanoid warriors follow individual dragons but do not have official offices or rank.
 
-![](http://media.wizards.com/2015/images/daily/cardart_INfRHFUs7m.jpg)
+![](https://i.ormos.uk/da/fe/dafe53c8bae3dc0dcc2a22a56e6e4d95208b628f051c550731b1e493f6648dcb.jpg)
 
 [Duress](https://web.archive.org/web/20150318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) | Art by [Jason Rainville](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Rainville%22%5d)
 
@@ -130,7 +130,7 @@ The Kolaghan clan has little internal structure beyond the basic principle of dr
 
 **Warkites.** These aggressive dragons are huge, strong, and battle-scarred. They sometimes attack in spiraling formations, building up howling winds between them, then lay waste to an enemy's position with a wave of scouring debris.
 
-![](http://media.wizards.com/2015/images/daily/cardart_9amouNzrgX.jpg)
+![](https://i.ormos.uk/7e/1d/7e1d22aa4a02dd64bd9949ebbc2087d1d305f90e569f0aef339dd8a17670f302.jpg)
 
 [Swift Warkite](https://web.archive.org/web/20150318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swift+Warkite) | Art by [Izzy](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Izzy%22%5d)
 
@@ -142,7 +142,7 @@ The Kolaghan clan has little internal structure beyond the basic principle of dr
 
 **Shamans of the Foul Tongue.** Most of the clan's true spellcraft is practiced by shamans. Kolaghan shamans ride solo for long stretches, sometimes following dragons for miles and only joining other warriors at odd intervals. They weave magic in a strange occult tongue, thought to be rooted in Ugin's Draconic language but twisted with centuries of dark intent.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BraZRGYAJe.jpg)
+![](https://i.ormos.uk/ff/10/ff10fc18f1b27228f37b12e09cbef738943e500dac6795dd0a8d7f34ae7f4f98.jpg)
 
 [Foul-Tongue Invocation](https://web.archive.org/web/20150318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foul-Tongue+Invocation) | Art by [Daarken](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daarken%22%5d)
 
@@ -156,13 +156,13 @@ The Kolaghan claim no territory, although there are regions of Tarkir generally 
 
 **Zurgo Bellstriker.** This new timeline has been unkind to Zurgo, Sarkhan's former rival and the other-time khan of the Mardu clan. A huge orc with a short temper, Zurgo has been reduced to serving as an attendant to the dragonlord Kolaghan. Zurgo sleeps shallowly, camping out at Kolaghan's side, always alert for the slightest movement of the dragon. For when Kolaghan stirs to battle, it is Zurgo's job to sound the alarm. He strikes the clan's dragonbell with his greatsword, rousing the warriors to fight. Although his duty is to attend and herald Kolaghan, Zurgo is still an adept warrior. He has his own personal retinue of followers; they would be greater in number if he would cease killing hangers-on or leading his faithful into bloody battles with no purpose other than ensure their loyalty.
 
-![](http://media.wizards.com/2015/images/daily/cardart_n4F3wqungn.jpg)
+![](https://i.ormos.uk/65/2c/652cadc04b05575a82c52c7043828c73e3628ba9cb0b7abb03b15ac7aeba32e7.jpg)
 
 [Zurgo Bellstriker](https://web.archive.org/web/20150318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zurgo+Bellstriker) | Art by [Jason Rainville](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Rainville%22%5d)
 
 **Vial Smasher.** Known in the original timeline as Ankleshank or Ankle Shanker, the Kolaghan goblin called Vial Smasher is a reckless wielder of bottled dragonfire. She keeps a vial of dragonfire on her person at all times, and doesn't hesitate to smash it open and unleash burning death on any who threaten her. So far, she's always managed to escape the ensuing conflagration.
 
-![](http://media.wizards.com/2015/images/daily/cardart_bgdPNH06Ha.jpg)
+![](https://i.ormos.uk/d2/9b/d29b781666a9a849309d228869ae5754128f76c5c3c5765c556c7171fb27c604.jpg)
 
 [Vial of Dragonfire](https://web.archive.org/web/20150318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vial+of+Dragonfire) | Art by [Franz Vohwinkel](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Franz+Vohwinkel%22%5d)
 
@@ -174,7 +174,7 @@ The Kolaghan claim no territory, although there are regions of Tarkir generally 
 
 Provide or become the provisions. This is the way of the clan serving the eternally hungry dragonlord Atarka. As a result, those left alive are among the most brutal and ferocious hunters Tarkir has ever known. They have proven they are worth more to their dragonlord alive than dead—at least for now. The Atarka's unmatched savagery is represented by their symbol: the razor-edged claw of the dragon.
 
-![](http://media.wizards.com/2015/images/daily/cardart_JQEUxykZal.jpg)
+![](https://i.ormos.uk/6d/83/6d83f67f6e45db2ee027ee93f0fe9717fbcfdb1410aba1ec1b1048b21735ca48.jpg)
 
 [Atarka's Command](https://web.archive.org/web/20150318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atarka%27s+Command) | Art by [Chris Rahn](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 
@@ -186,7 +186,7 @@ Unprompted, the clan would most likely drift apart, as they feel no innate need 
 
 The ultimate predator, Atarka spends her days, and most of her nights, hunting and feasting. To her, life is an eternal banquet and she the lord at the head of the table. Gluttonous and greedy, Atarka hunts whatever and whenever she pleases, and she is not above picking at the leavings others in her brood have overlooked. When she is not eating, she is either considering her next meal or stalking it. There is nothing she will not devour, including those in her own clan.
 
-![](http://media.wizards.com/2015/images/daily/cardart_1kxYAPextX.jpg)
+![](https://i.ormos.uk/24/6b/246b3e3dcb573b4c311585eae1e145c7fb5d817b014249d0b4b64ad255a6735e.jpg)
 
 [Dragonlord Atarka](https://web.archive.org/web/20150318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka) | Art by [Karl Kopinski](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karl+Kopinski%22%5d)
 
@@ -198,7 +198,7 @@ Atarka has no patience for diplomacy or compromise; she considers talking to be 
 
 **Survival at All Costs.** These humans are much diminished from the proudly independent survivors of the onetime Temur clan. Now, the Atarka warriors live at the pleasure of the dragon. A situation like this would leave most people beaten down and fatalistic, but the descendants of the Temur are made of tougher stuff than most. They did what their folk have always done: adapted for survival. They take steps to ensure they are less desirable as potential food sources. Each human is alive because he or she is worth more thus to Atarka than if dead, usually by providing his or her weight or more in food over the course of a year. Only the finest hunters and warriors remain alive.
 
-![](http://media.wizards.com/2015/images/daily/cardart_vMA5OQmQrf.jpg)
+![](https://i.ormos.uk/09/0c/090c9fb5ad716eaac2e871170c581481923e94a1de7300931d03a087703c9d87.jpg)
 
 [Pinion Feast](https://web.archive.org/web/20150318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pinion+Feast) | Art by [Ryan Barger](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Ryan%20Barger%22%5D)
 
@@ -216,7 +216,7 @@ The dragon does not generally approve of the clan using any sort of concealment.
 
 **Dragons.** None of Atarka's brood are intellectual giants, but some of them are cleverer than others. They spend most of their time hunting or fighting among themselves.
 
-![](http://media.wizards.com/2015/images/daily/cardart_XZVpFGNjBv.jpg)
+![](https://i.ormos.uk/c9/8d/c98d5d6619a2e0ad69768a74de587fbbc772d855f04430e213f4d0a91aa4c740.jpg)
 
 [Harbinger of the Hunt](https://web.archive.org/web/20150318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harbinger+of+the+Hunt) | Art by [Aaron Miller](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Aaron+Miller%22%5d)
 
@@ -230,7 +230,7 @@ The dragon does not generally approve of the clan using any sort of concealment.
 
 **Ainok.** The frontier ainok are scarce now, being almost as favored by the dragon for food as bears are. Thinner, wolflike ainok still roam the mountains, and they sometimes hunt alongside the humans. They quickly grab a share of the meat and scatter to their dens before the dragon can notice and catch them.
 
-![](http://media.wizards.com/2015/images/daily/cardart_VzQg7CczDQ.jpg)
+![](https://i.ormos.uk/b7/9e/b79efe1b0a76be69ad382971f61d07081c14a10c8ba9c7b3ebd2bd881699d33b.jpg)
 
 [Ainok Survivalist](https://web.archive.org/web/20150318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ainok+Survivalist) | Art by [Craig J Spearing](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Craig+J+Spearing%22%5d)
 
@@ -244,7 +244,7 @@ The dragon does not generally approve of the clan using any sort of concealment.
 
 **Surrak, the Hunt Caller.** Surrak holds the position of Hunt Caller in this new timeline. He is a leader, but he is not the Dragonclaw he once was—that title no longer exists. Atarka was horrified by the honorific, as it was awarded for the killing of dragons; the dragonlord outlawed the use of the title centuries ago. Now, a hunter of all but dragons, Surrak knows that he is expected to kill and deliver any target his dragonlord selects. The more challenging the target, the more pleasure Surrak takes in the hunt. While others in the Atarka clan hunt as a means for survival, Surrak hunts for glory, for honor, and—most of all—for fun.
 
-![](http://media.wizards.com/2015/images/daily/cardart_zo4d94Ejl3.jpg)
+![](https://i.ormos.uk/90/9e/909e9fd3f15b4437f0c902603df4116a98b46c66f23326bb229058a5da1fac7a.jpg)
 
 [Surrak, the Hunt Caller](https://web.archive.org/web/20150318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surrak%2C+the+Hunt+Caller) | Art by [Wesley Burt](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wesley+Burt%22%5d)
 
@@ -258,7 +258,7 @@ The dragon does not generally approve of the clan using any sort of concealment.
 
 The Dromoka are a true community, dragons and desert survivors bound together by their common allegiance to their devoted dragonlord. The clan embodies the draconic aspect of endurance, and their symbol, fittingly, is the dragon's scale. The same scale is woven into the armor they wear to battle, granting them protection. They march in close ranks and fight with the support and cooperation of the dragons in Dromoka's brood.
 
-![](http://media.wizards.com/2015/images/daily/cardart_81t0OZbMjG.jpg)
+![](https://i.ormos.uk/39/67/3967663975d675c344a2033c5d7e7cb0fe9aff552ff3dd8acf6d948bd1b4247f.jpg)
 
 [Dromoka's Command](https://web.archive.org/web/20150318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) | Art by [James Ryman](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22James+Ryman%22%5d)
 
@@ -268,7 +268,7 @@ The interdependent and familial relationship between Dromoka's dragons and the o
 
 The dragonlord Dromoka is, in equal measure, a merciful and imperious leader. An ancient and powerful dragon, she has earned every inch of the territory she commands. In battle, she does not hesitate to unleash her breath weapon, a beam of scouring light, to obliterate those who dare stand against her. Thanks to her many years spent enduring the harsh desert climate, she has learned the patience of a survivalist. She believes that the other, lesser clans will wither and fall eventually, and that only those under her protection will be strong enough to endure.
 
-![](http://media.wizards.com/2015/images/daily/cardart_RDMheBquDC.jpg)
+![](https://i.ormos.uk/95/7e/957ee96a2dfa8c04371b20b05cf93ceae49bfd7ea130de029a6b46497f57bcb3.jpg)
 
 [Dragonlord Dromoka](https://web.archive.org/web/20150318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Dromoka) | Art by [Eric Deschamps](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 
@@ -284,7 +284,7 @@ Dromoka is closely involved in the affairs of her clan. She frequently roams her
 
 Within each draconic family, humanoid children—ainok, aven, and human—are raised communally. Young children are often traded among families, moving to another aerie away from their birth parents. To outside eyes, the Dromoka seem like a clan of orphans, but members would say that among them there are no orphans. The clan is the only parentage they know, and to them, the clan can never die. This system of exchange removes the notion of inheritance by blood. Thus, every humanoid starts out on equal footing, and advancement in the clan is strictly meritocratic. Promising students rise through the ranks, so every Dromoka battle formation is commanded by a soldier who earned the position through stamina, bravery, and leadership.
 
-![](http://media.wizards.com/2015/images/daily/cardart_HWm91N5rng.jpg)
+![](https://i.ormos.uk/9b/f9/9bf9439a46da7b400597f3fa442f2bd1293d6a492df22ed773c93a83db0226a2.jpg)
 
 [Dromoka's Gift](https://web.archive.org/web/20150318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Gift) | Art by [Winona Nelson](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Winona+Nelson%22%5d)
 
@@ -296,7 +296,7 @@ Within each draconic family, humanoid children—ainok, aven, and human—are ra
 
 **Survival Magic.** Dromoka magic focuses on fortifying and protecting members of the clan—hardening their armor, sharpening and guiding their weapons, and bolstering their morale. Dromoka clan clerics are among the most accomplished healers in the world. Their small but potent arsenal of offensive magic often mimics the blinding-light breath weapon of the clan's dragons. Dromoka soldiers have reputations for being undefeatable warriors in combat.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ZgI1sbH0zE.jpg)
+![](https://i.ormos.uk/a7/c6/a7c6ff99399b0396e81e024a7d61ab512aa3e6e4a2d24d5b7026eef07d1737b8.jpg)
 
 [Sunbringer's Touch](https://web.archive.org/web/20150318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunbringer%27s+Touch) | Art by [Lucas Graciano](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lucas+Graciano%22%5d)
 
@@ -308,7 +308,7 @@ Within each draconic family, humanoid children—ainok, aven, and human—are ra
 
 **Scaleguard.** The Scaleguard are the rank-and-file infantry of the clan, a heavily armored fighting force that can lock shields and stand firm to create a solid defensive formation on a moment's notice. Elite units incorporate dragon scales into their armor, while the gear of less favored fighters mimics the shapes of the scales in ordinary metal.
 
-![](http://media.wizards.com/2015/images/daily/cardart_AZVaGY5FCG.jpg)
+![](https://i.ormos.uk/88/be/88be2f07f29b3acccacd3a8e07d585db905f02755f67d5f091ea684f2aa8521a.jpg)
 
 [Dromoka Warrior](https://web.archive.org/web/20150318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka+Warrior) | Art by [Zack Stella](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zack+Stella%22%5d)
 
@@ -320,7 +320,7 @@ Within each draconic family, humanoid children—ainok, aven, and human—are ra
 
 **Aeries.** The sand-blasted landscape of Dromoka territory is punctuated by inverted pyramids made of stone. These structures, called aeries, serve as artificial oases and homes for all members of the clan, dragon and humanoid. The aeries are open at the top for easy access by dragons, while at ground level the heavy doors open only when troops march to war. The thick walls and harsh desert keep the Dromoka humanoids in as much as their enemies out—not that most have any interest in leaving.
 
-![](http://media.wizards.com/2015/images/daily/cardart_1KzvotOzlT.jpg)
+![](https://i.ormos.uk/be/fb/befb19542aeef71b7e0e27104d8857d5782ad801810094aedeb6a720c658f8b1.jpg)
 
 [Plains](https://web.archive.org/web/20150318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) | Art by [Sam Burley](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Sam+Burley%22%5d)
 
@@ -338,7 +338,7 @@ Within each draconic family, humanoid children—ainok, aven, and human—are ra
 
 **Anafenza.** In another timeline, Anafenza would have been khan, but in this reality Dragonlord Dromoka took her place. Although not an official ruler here, Anafenza was a capable warrior and talented leader. However, she practiced ancient kin-tree worship, and for that she was executed. That should have been the end of it, but Dromoka's armies report seeing a ghostly figure that looks much like Anafenza fighting alongside them and spurring them on in battle. Spirit speakers say that Anafenza must have stored her soul within a kin-tree, so that even after death she could continue to aid her clan. Dromoka disavows the existence of Anafenza's spirit, but remains always alert for kin-trees.
 
-![](http://media.wizards.com/2015/images/daily/cardart_7EsRoIZz0x.jpg)
+![](https://i.ormos.uk/14/53/1453e95a50cb8cd045e81154a92a9078455a93839d17d0c078f57cdc64ceffc0.jpg)
 
 [Anafenza, Kin-Tree Spirit](https://web.archive.org/web/20150318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+Kin-Tree+Spirit) | Art by [Ryan Yee](https://web.archive.org/web/20150318000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Ryan+Yee%22%5d)
 

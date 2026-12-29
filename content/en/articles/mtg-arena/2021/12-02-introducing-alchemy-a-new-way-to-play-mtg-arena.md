@@ -78,7 +78,7 @@ render_recovery: []
 ---
 # Introducing Alchemy
 
-![Alchemy logo](https://media.wizards.com/2021/images/daily/urj5kf9j5pz5.jpg) Alchemy is our new *MTG Arena* play mode based on the Standard format that incorporates new-to-digital *Magic* alongside rebalanced Standard cards to create a fast, ever-evolving experience for our players.
+![Alchemy logo](https://i.ormos.uk/e9/b2/e9b2209ed99fbc2ef9588a7ea5eb87d5f285fd60c0eeaf12bad2623511f71e64.jpg) Alchemy is our new *MTG Arena* play mode based on the Standard format that incorporates new-to-digital *Magic* alongside rebalanced Standard cards to create a fast, ever-evolving experience for our players.
 
 *   **An Ever-Evolving Play Mode**
      Build decks with Standard cards, new-to-digital cards, and rebalanced cards in a new *MTG Arena* play mode that evolves as fast as our players.
@@ -107,7 +107,7 @@ Once Alchemy launches, login to *MTG Arena* to receive automatically, and at no 
 
 #### **How do I tell if a card is the rebalanced Alchemy version or the Standard version?**
 
-Alchemy versions of rebalanced Standard cards will contain the *MTG Arena* "A" in-line with the card name. They will also have the *MTG Arena* "A" as a "foil stamp" at the bottom of the card. ![Wizard Class enchantment card plus annotated rebalanced Alchemy version showing changes and foil stamp](https://media.wizards.com/2021/images/daily/5c67u37ny4ac.jpg) **What if I've already collected cards that have been rebalanced for play in Alchemy?** Players who have already collected cards that will have an Alchemy version should automatically see both in their collection when Alchemy releases; you will not need to "re-collect" these cards. This will also apply to future Alchemy balance changes. **How does duplicate protection work with Alchemy boosters?** Alchemy boosters will use a modified version of duplicate protection.
+Alchemy versions of rebalanced Standard cards will contain the *MTG Arena* "A" in-line with the card name. They will also have the *MTG Arena* "A" as a "foil stamp" at the bottom of the card. ![Wizard Class enchantment card plus annotated rebalanced Alchemy version showing changes and foil stamp](https://i.ormos.uk/1d/82/1d82dbfd368ef16dbc501e02ad2c9fe85d670125748396c25a2b8bac0a244e07.jpg) **What if I've already collected cards that have been rebalanced for play in Alchemy?** Players who have already collected cards that will have an Alchemy version should automatically see both in their collection when Alchemy releases; you will not need to "re-collect" these cards. This will also apply to future Alchemy balance changes. **How does duplicate protection work with Alchemy boosters?** Alchemy boosters will use a modified version of duplicate protection.
 
 *   When opening an Alchemy booster, it will prioritize the new-to-digital *Magic* cards created for the current Alchemy set.
 *   If you've collected playsets of all the new Alchemy cards from the current set, you will instead receive cards of the same rarity from the adjacent Standard set (i.e., *Innistrad: Crimson Vow*).

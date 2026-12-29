@@ -71,7 +71,7 @@ Uri Peleg of Israel has defeated Italy's Samuele Estratti 2-0 in a very one-side
 
 Peleg, the 2007 *Magic: the Gathering* World Champion, opted for an unconventional variation of the control decks available in *Return to Ravnica* Block Constructed. Eschewing the powerful options offered by black and red, Peleg chose to run the simple and straightforward Azorius Control, and his decision was certainly paying off. His victory over 2011 Pro Tour Philadelphia-winner Estratti's more popular UWR Control deck was his third consecutive in the Constructed portion of the tournament, bumping him up to a perfect 6-0.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r6_estratti_paleg.jpg)  
+![](https://i.ormos.uk/ab/6d/ab6da293d96a8bbde401f64db53addd175cfbbd6582f0f14e4817dddbf9ce5c4.jpg)\
 *Samuele Estratti may be sporting one of the most popular three-color control combinations of the tournament, but Uri Peleg's Azorius Control sported three copies that were a nightmare for control decks: the very difficult to deal with [Ætherling](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling).* 
 
  
@@ -82,7 +82,7 @@ While other control on control matchups that we've seen this weekend have been a
 
 "I have no answer for that card once it hits play," Estratti solemnly told me after the match.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r6_estratti.jpg)  
+![](https://i.ormos.uk/bf/e0/bfe0a6137fd43122c0773ea88cdee133e941e1ef673e26f993469fd22abd9b8d.jpg)\
 *"There is no answer to that card." -- Estratti, discussing the difficulty of dealing with a resolved [Ætherling](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling).* 
 
  
@@ -93,7 +93,7 @@ Peleg's variation on control was running a trio of [Ætherling](https://web.arch
 
 While [Ætherling](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling) may have been the star of the first game, the second came down to his other threat of choice: [Precinct Captain](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Precinct+Captain). A stud against both control and another major threat of *Return to Ravnica* Block Constructed, Mono-Red Aggro, Peleg's Captain came down fast and hit hard. Estratti's deck has enough ways to deal with an early [Precinct Captain](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Precinct+Captain) that he should have been reasonably alright, but his deck was not kind to him. After stalling on lands for a turn, he proceeded to draw land after land after a pair of [Precinct Captain](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Precinct+Captain)s set about filling up Peleg's side of the table. Estratti's one saving grace, [Supreme Verdict](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict), was sitting impotently in the sideboard. Since Peleg's creatures were only the Captains and [Ætherling](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling)s, the latter of which can't easily be killed by Verdict, benching the powerful sorcery was certainly the right call. Unfortunately, it left him unable to do anything but watch as his lands provided him no way of getting himself out of his dire situation, and he succumbed to Peleg's tide of 1/1s.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r6_paleg.jpg)  
+![](https://i.ormos.uk/b3/b0/b3b00b23c61a24925645caa3416ff14fb67b76d7a9637bb3ee55e1ef4c1f639e.jpg)\
 *Paleg's [Precinct Captain](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Precinct+Captain)s took over the second game, with Estratti's [Supreme Verdict](https://web.archive.org/web/20130517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict)s sitting helplessly in the sideboard.* 
 
  

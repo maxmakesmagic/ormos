@@ -154,7 +154,7 @@ And that doesn't even factor in returning any Trials on the battlefield to your 
 
 These kind of immediate spell effects give you a bit of oomph that make playing Auras a lot more attractive. But they're far from the only way to do it.
 
-![Cartouche of Strength](http://media.wizards.com/2017/images/daily/cardart_AKH_Cartouch-of-Strength.jpg)
+![Cartouche of Strength](https://i.ormos.uk/dc/c6/dcc6954f0acc2ddf1e250068f33d8b9474a40f9783eae4736a15cf7d715c129b.jpg)
 
 [Cartouche of Strength](https://web.archive.org/web/20170524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cartouche+of+Strength) | Art by [Kieran Yanner](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kieran+Yanner%22%5d)
 

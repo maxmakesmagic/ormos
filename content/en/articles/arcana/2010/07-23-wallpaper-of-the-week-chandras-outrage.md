@@ -74,7 +74,7 @@ This week's wallpaper features Christopher Moeller's Chandra's Outrage artwork f
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/9d/2e/9d2e67b132ac25ae10a23e34cbd9a86cdfbaa5f24fcf3114a3a8d826caed82fa.jpg"><img alt="Chandra's Outrage" src="http://media.wizards.com/images/magic/daily/arcana/500_thumb.jpg" title="Chandra's Outrage"></a>
+    <a href="https://i.ormos.uk/9d/2e/9d2e67b132ac25ae10a23e34cbd9a86cdfbaa5f24fcf3114a3a8d826caed82fa.jpg"><img alt="Chandra's Outrage" src="https://i.ormos.uk/f2/15/f2150cde61871b3e82b7d13bca5ddcf7c2d0c2ad3f0f18cb24f0300fd2e39d64.jpg" title="Chandra's Outrage"></a>
     <ul>
       <li><a href="https://i.ormos.uk/9d/2e/9d2e67b132ac25ae10a23e34cbd9a86cdfbaa5f24fcf3114a3a8d826caed82fa.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/9d/2e/9d2e67b132ac25ae10a23e34cbd9a86cdfbaa5f24fcf3114a3a8d826caed82fa.jpg">1280x960 pixels</a></li>

@@ -67,7 +67,7 @@ Bohny had drafted a somwhat clunky blue-green deck with a tiny splash of red. Fl
 
 Game 1 
 
-![](http://media.wizards.com/2014/events/gpmil14/sf2_floch.jpg)
+![](https://i.ormos.uk/12/90/1290dd5758e206aef71fe224f92cc57e3f976e1705381aa208562467d45f2c57.jpg)
 
   
 

@@ -73,14 +73,14 @@ Finally, two artifact decks met when Colombia's Diego Alejandro Celeita's Affini
 
 This was the first match to finish. Larsson won the die roll and kept a hand of two lands, two [Blighted Agent](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Agent)s, and three pump spells. Pineda cañas only cast his first creature on turn three and always kept at least one land untapped to represent a removal spell. But he didn't actually have a removal spell, and when Larsson learned this with the help of [Gitaxian Probe](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe), that was the end of Game 1.
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC_111816_8328.jpg)  
+![](https://i.ormos.uk/03/e3/03e3e2d9088443302e0a36a9c61db897065f63392eced2d92b4edc1bc1eec44c.jpg)\
 *Camilo Pineda cañas (left) and coach Jhonatan Restrepo (right) consider how to come back in Game 2.*
 
 The second game began with Larsson casting [Twisted Image](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twisted+Image) on Pineda cañas's [Birds of Paradise](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise). The Colombian didn't have a play on turn two, whereas Larsson summoned [Glistener Elf](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glistener+Elf) and [Noble Hierarch](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch).
 
 On his turn, Pineda cañas played his third land (a second [Eldrazi Temple](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Temple)), tapped it, and put [Engineered Explosives](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Explosives) onto the table. The Colombian coach Jhonatan Restrepo was the first to realize the mistake and tried to reverse the play, but a mistake it was and a mistake it remained. After a lengthy appeal process, the head judge gave a final ruling which boiled down to "no backsies." [Engineered Explosives](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Explosives) entered the battlefield with zero counters.
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC_111816_8356.jpg)  
+![](https://i.ormos.uk/92/44/92449b699b188fde4c572d3d76cec73a3c652c4eb354a5a29443a4c1133d939e.jpg)\
 *Joel Larsson (right) looks on as Jhonatan Restrepo makes his case to two judges.*
 
 Said Larsson: "I don't think I would have lost this game anyway. I knew he had the Explosives and I wanted him to play it. Obviously, when he effectively didn't even do that, things went much faster."
@@ -91,7 +91,7 @@ Said Larsson: "I don't think I would have lost this game anyway. I knew he had t
 
 Nyström won the die roll and opened on [Inventors' Fair](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inventors%27+Fair), [Codex Shredder](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Codex+Shredder), and [Mox Opal](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Opal). The Shredder luckily hit [Cranial Plating](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating), allowing Nyström to rid himself of all Platings via [Surgical Extraction](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surgical+Extraction). Celeita, meanwhile, didn't have the most spectacular opening, with [Ornithopter](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter) and [Springleaf Drum](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum) on turn one, and [Master of Etherium](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Etherium) on turn two. He managed to get Nyström down to 10 life before the latter found [Ensnaring Bridge](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge), but that's as far as Nyström's life total fell.
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC_111816_8366.jpg)  
+![](https://i.ormos.uk/f8/64/f864ef67f1d4abc57503a1e32bacd8128cd1aec6c1cdcd85fc6ca877c5b453c7.jpg)\
 *Diego Alejandro Celeita (left) and Jhonatan Restrepo (right) discuss ways to bring their opponent's life total ever lower.*
 
 In fact, it went up quite a bit again due to [Inventors' Fair](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inventors%27+Fair). For a while Celeita still had a chance to win if he were to draw a lot of [Galvanic Blast](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast)s. Then he still had a theoretical shot at winning via [Arcbound Ravager](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager). But [Lantern of Insight](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lantern+of+Insight) gave away what he would be drawing, and multiple [Codex Shredder](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Codex+Shredder)s and multiple [Ghoulcaller's Bell](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghoulcaller%27s+Bell)s made sure that nothing dangerous would slip through.
@@ -110,7 +110,7 @@ While the players shuffled for Game 2, my attention was drawn to and captured by
 
 Alas, even the Dredge deck, famous for its ability to operate on little to no hand, would have needed to at least hit the right cards when dredging to come back from such a disadvantage. Wahlquist didn't and the players, now joined by Larsson and Pineda cañas and the others, went to Game 3.
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC_111816_8387.jpg)  
+![](https://i.ormos.uk/d7/02/d702f90e5e2703024227da99f327d37b5e8f862a1130a8884df1abfa36520873.jpg)\
 *Fredy Castro shuffles his opponent's deck while planning his next move.*
 
 After another mulligan, Wahlquist led with [Insolent Neonate](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insolent+Neonate), which he used on Castro's second main phase to discard and dredge [Golgari Grave-Troll](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Grave-Troll). The six cards included [Gnaw to the Bone](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gnaw+to+the+Bone), [Faithless Looting](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting), and two [Narcomoeba](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)s, but no second dredge card. Castro, meanwhile, began to beat down with a pair of [Wild Nacatl](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl)s and a [Goblin Guide](https://web.archive.org/web/20161119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide).
@@ -127,7 +127,7 @@ Afterward, Castro confirmed Wahlquist's earlier suspicion: their team's [Rest in
 
 **Team Sweden defeated Team Colombia 2-0 to stay alive!**
 
-![](http://media.wizards.com/2016/events/2016wmc/WMC_111816_8395.jpg)  
+![](https://i.ormos.uk/46/62/46627a00ec2d5153f6bf3d365bbc8ef5ac3b1b31131e796f394adf52eb59a42b.jpg)\
 *Team Sweden celebrates their victory!*
 
  

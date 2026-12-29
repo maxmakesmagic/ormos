@@ -125,7 +125,7 @@ Warning: Health Low
 
 Fateful hour landed on my brain along with undying as part of a one-two punch of mechanical flavor, which was one of the factors that led to my affection for *Dark Ascension*. Both abilities feel completely synched up, with a distinct link between the rules of the game and the imaginary context of the battle. Undying was straightforward enough: It comes back stronger. But fateful hour has a whole different vibe. At 5 or less life, things on your side of the battlefield are usually a bit dicey. You're reeling! On the brink of defeat! One knockout punch is all it will take... which is why you grit your teeth and punch back harder. The extra boost from fateful hour feels very satisfying.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl185_doom.jpg)
+![](https://i.ormos.uk/49/83/4983d3617e510755d51205f4f0cf1838c22fd8bfbd6f4565fb5ce49b9462fc00.jpg)
 
 [Thraben Doomsayer](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thraben+Doomsayer) | Art by [John Stanko](https://web.archive.org/web/20120308000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22John+Stanko%22%5D)
 
@@ -211,7 +211,7 @@ Fateful Seal
 
 Fateful hour isn't the only mechanic that deals with destiny. Remember fateseal? This mindwashing ability made its first appearance in, appropriately, *Future Sight*, which was a set from the future. [For reals.](https://web.archive.org/web/20120308000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;set=+%5B%27Future+Sight%27%5D)
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl185_sliver.jpg)
+![](https://i.ormos.uk/0c/b3/0cb378bf16cae9a2777e4f039810c2f5ac67f7e18e004569204201b5790926d1.jpg)
 
 [Mesmeric Sliver](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Sliver) | Art by [Michael Bruinsma](https://web.archive.org/web/20120308000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Michael+Bruinsma%22%5D)
 
@@ -293,7 +293,7 @@ Fate in Time
 
 With one deck to go, I cast my "stay-on-theme" net in a wide arc, considering various fate-related cards to build around. In the end, I decided to revisit the [suspend mechanic](https://web.archive.org/web/20120308000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;text=+%5Bsuspend%5D). These cards are unique (okay, [Ertai's Meddling](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ertai%27s+Meddling) was an ancestral hint) in that they cost not just mana but time. A set amount of turns pass while the spell gambols around in the Æther or something, waiting to resolve into the present timestream. These cards remind me of fate because they prophesize exactly when they will resolve. In other words, their fate seems solid.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl185_curse.jpg)
+![](https://i.ormos.uk/b0/fa/b0fa882032064301d724a1c08528d61029f3f76ec952a6a06cb748c20b6416e3.jpg)
 
 [Curse of the Cabal](https://web.archive.org/web/20120308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+the+Cabal) | Art by [John Avon](https://web.archive.org/web/20120308000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22John+Avon%22%5D)
 

@@ -77,18 +77,18 @@ Let's take a look at one of the promos revealed yesterday, Pain Seer. Here's a l
 
 I love both versions of this art but let's take another look at the promo version of the card. First off, here's the initial sketch that Mark Winters turned in.
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1409_sketch.jpg) 
+![](https://i.ormos.uk/93/58/935825755024a18b33b88cd7dee1a4818d94872807783d2fec62150f0db49911.jpg)
 
 Pain Seer (Game Day Promo sketch) | Art by [Mark Winters](https://web.archive.org/web/20140116000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22mark%20winters%22])
 
 What immediately popped out at me is that there are legs hanging in the art, something that was subtle enough that I didn't realize it when I looked at it. I also love seeing what the tools of the trade are for a pain seer. When it comes to the final piece it's largely the same concept with just a few things changed to clean up and simplify the piece.
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1409_full.jpg) 
+![](https://i.ormos.uk/74/48/744838716cbca659f298853210c367e549726b4197b4850fafe88bf8537f5a62.jpg)
 
 Pain Seer (Game Day Promo) | Art by [Mark Winters](https://web.archive.org/web/20140116000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22mark%20winters%22])
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

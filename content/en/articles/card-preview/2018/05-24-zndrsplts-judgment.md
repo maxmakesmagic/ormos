@@ -124,7 +124,7 @@ One thing that distinguishes Bonus Round is the fact that it works for all playe
 
 Now we know why the crowd is on their feet!
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_mONNHgJIhZ.jpg)
+![](https://i.ormos.uk/1c/be/1cbedbf88609596c518a0e228460826df223b576d47a65f90088a649629de7f8.jpg)
 
 Art by: [Lake Hurwitz](https://web.archive.org/web/20180524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BLake%5D+%5BHurwitz%5D)
 

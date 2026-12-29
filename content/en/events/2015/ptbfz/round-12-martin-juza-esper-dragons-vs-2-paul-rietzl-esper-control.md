@@ -79,7 +79,7 @@ The other difference between their decks was Rietzl's plan in the main deck." I 
 
 "I've got the anti-Dragons tech." Rietzl meant the copies of [Duress](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) and [Despise](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Despise) he had hanging around. He wouldn't waste time putting them to good use.
 
-![](http://media.wizards.com/2015/events/ptbfz/ptbfz_r12_juza_rietzl.jpg)  
+![](https://i.ormos.uk/da/91/da914cbc25f3a4508e08de7256f22f9501c4b597c1b37a564d1e8a071c6d9944.jpg)\
 *Martin Jůza brought a deck that was exactly what Paul Rietzl was hoping to see: Esper Dragons.*
 
 # The Games
@@ -98,7 +98,7 @@ Rietzl unloaded the other copy of [Languish](https://web.archive.org/web/2015101
 
 [Complete Disregard](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Complete+Disregard) answered Jace for Jůza. When Rietzl tried another Command to counter [Dragonlord Ojutai](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai), Jůza used [Silumgar's Scorn](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%27s+Scorn) revealing another [Silumgar, the Drifting Death](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%2C+the+Drifting+Death). [Clash of Wills](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clash+of+Wills) finally won that battle for Rietzl.
 
-![](http://media.wizards.com/2015/events/ptbfz/ptbfz_r12_juza.jpg)  
+![](https://i.ormos.uk/1c/c0/1cc0dbcc986d05f3330113c48bbe0d4f4f962960c51112d76d15d049bc57b715.jpg)\
 *Jůza fights back regardless of what sort of tricks his opponent had for him.*
 
 Jůza looked through what Rietzl had exiled so far. "You really were serious about the anti-Dragons tech."
@@ -129,7 +129,7 @@ Rietzl and Jůza had matching second turn [Jace, Vryn's Prodigy](https://web.arc
 
 [Despise](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Despise) came next from Rietzl, and Jůza responded with [Complete Disregard](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Complete+Disregard) for Rietzl's Jace. [Clash of Wills](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clash+of+Wills) for one—that Jůza paid for—hit the graveyard before Jace's activation resolved. It let Rietzl's Jace transform, but it still left Jůza with both a Jace of his own and Tasigur.
 
-![](http://media.wizards.com/2015/events/ptbfz/ptbfz_r12_rietzl.jpg)  
+![](https://i.ormos.uk/85/5e/855e337b2558d41a972f2439b620a8df73f47d91378210aa6cd0d711a957711f.jpg)\
 *Rietzl, fanning the fuel for his Dig Through Time.*
 
 Jůza tapped out to [Dig Through Time](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time), but [Dispel](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel) was waiting from Rietzl. Jace let Rietzl flash back his [Dig Through Time](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) before Jůza's Tasigur finished the Jace. Jůza made one of his own by looting after sacrificing [Tasigur, the Golden Fang](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang) to [Blighted Fen](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Fen). [Ruinous Path](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruinous+Path) and [Dig Through Time](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) were taken from Rietzl's hand by back-to-back [Duress](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) from Jůza, but [Shambling Vent](https://web.archive.org/web/20151017000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Vent) took care of Jace right back.

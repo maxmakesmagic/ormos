@@ -55,7 +55,7 @@ Welcome back to Perilous Research, DailyMTG.com's exclusive [*Magic Online*](htt
 
 Today, however, we'll be discussing an exciting new event that's been made possible by *Vintage Masters* and the subsequent introduction of Vintage as a Constructed format on *Magic Online*, Vintage Super League.
 
-![](http://media.wizards.com/2014/images/daily/cardart_timewalk.jpg)
+![](https://i.ormos.uk/7e/6f/7e6f619c945f519f85a842af14ee9630b981c940d0a0371f0cd5fecc98e49739.jpg)
 
 *Vintage Masters* [Time Walk](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Walk) | Art by [Chris Rahn](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Chris%20Rahn%22])
 
@@ -93,7 +93,7 @@ Luis Scott-Vargas has quietly become the face of *Magic* over the last eight yea
 
 Randy Buehler created the Vintage Super League. Buehler is also the mastermind behind the *Magic* Hall of Fame, into which he was inducted as part of the 2007 class. In addition to having been a developer for Wizards of the Coast, Buehler has been a commentator at Pro Tour and Grand Prix events on and off for more than a decade. Buehler also has some very serious chops as a player: Buehler won his first Pro Tour, Pro Tour Chicago '97, and has seven Grand Prix Top 8 finishes under his belt.
 
-![](http://media.wizards.com/2014/images/daily/pr_20140925_buhler.jpg)
+![](https://i.ormos.uk/21/8b/218b50341212f6db6971ac2b3bcc65bb32043c4b89e16562dadedee2af868651.jpg)
 
 *Hall of Famer Randy Buehler*
 

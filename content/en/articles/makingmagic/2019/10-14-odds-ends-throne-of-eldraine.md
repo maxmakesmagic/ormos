@@ -93,13 +93,13 @@ As always, I'll try to answer as many questions as I can, but here's why I might
 
 As has become tradition, I'm going to start with the most asked question:
 
-![@charlielapin](https://media.wizards.com/2019/images/daily/56SkR983tQ.jpg)
+![@charlielapin](https://i.ormos.uk/40/39/40398a2e795c8ca878e07e577c372667d056fa65440d75ea1c89e32877628e06.jpg)
 
-![@AdamWestendorf](https://media.wizards.com/2019/images/daily/fxH52vt8RM.jpg)
+![@AdamWestendorf](https://i.ormos.uk/53/2c/532c4060d816a0837bfb90f6d28ed080a74be05aa8a7e3a82b71d218b4a426af.jpg)
 
-![@MattBretner](https://media.wizards.com/2019/images/daily/rbTmx9PVUp.jpg)
+![@MattBretner](https://i.ormos.uk/4b/be/4bbe5749524b6c04fffab24a7525719cb8046595999fa4a74e972e21c2988540.jpg)
 
-![@liam_mtg](https://media.wizards.com/2019/images/daily/iDbCx0FPQ4.jpg)
+![@liam_mtg](https://i.ormos.uk/57/c1/57c1cb25376c44ce855259607fb56aa16323542ac6d6d63a1809c10071f364a4.jpg)
 
 A lot of people seemed very interested in how we chose which fairy-tale/Arthurian tropes we wanted to make cards out of and whether there were ones left on the cutting-room floor. Here's how we did it. We made a document of every fairy-tale/Arthurian component we thought could make it as a card. Numerous team members went through each individual story and wrote down everything we might be able to use. And there was a lot.
 
@@ -144,7 +144,7 @@ But really, if you have an obvious card we didn't print, odds are we designed it
 
 * * *
 
-![@RyanSainio](https://media.wizards.com/2019/images/daily/72Dzhtp8KR.jpg)
+![@RyanSainio](https://i.ormos.uk/c1/6a/c16a9aef94299b166194a4b608d9f0281b4242155f22a8124fda486638bb3d09.jpg)
 
 Two things:
 
@@ -154,7 +154,7 @@ Two, as I explained above, we had so many well-known, resonant story elements to
 
 * * *
 
-![@Sazorak](https://media.wizards.com/2019/images/daily/D1fb3dJT2W.jpg)
+![@Sazorak](https://i.ormos.uk/37/d7/37d745015a5d75f0d8801fd98cfdc158a6041b400c3b0672458d5b4403137f60.jpg)
 
 Much of the world's larger mechanical structural was built into the Arthurian side of the set. The courts allowed us to play up a monocolor theme, create Knight and non-Human tribal components, and care about artifacts and enchantments. What we found when we played with the fairy-tale side was that it had a very modular aspect to it. Fairy tales frequently make use of the same elements (a spinning wheel, a big bad wolf, a handsome prince, etc.) such that we could design components which the players could then mix and match, either by recreating the stories they knew (my [True Love's Kiss](https://web.archive.org/web/20191014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=True+Love%27s+Kiss) wakes my [Beloved Princess](https://web.archive.org/web/20191014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beloved+Princess) from her [Charmed Sleep](https://web.archive.org/web/20191014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Charmed+Sleep)) or by creating humorous new combinations (my [Gingerbrute](https://web.archive.org/web/20191014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gingerbrute) and my [Flaxen Intruder](https://web.archive.org/web/20191014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flaxen+Intruder) crew my [Enchanted Carriage](https://web.archive.org/web/20191014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enchanted+Carriage)).
 
@@ -162,13 +162,13 @@ This ability for the player to use familiar components to create their own stori
 
 * * *
 
-![@Ixothial](https://media.wizards.com/2019/images/daily/UkV1evhXV4.jpg)
+![@Ixothial](https://i.ormos.uk/ef/83/ef83a03dafd45c072b5d74001abb0a3cfecdc7beecb4299169b1238db0c99ad6.jpg)
 
 The very grim ones (and, also, Grimm ones) were much lesser known. The more famous fairy tales have been ones that have been able to be adapted for all ages over the years and thus gave us plenty of room to play with them tonally. Note that there's some dark stuff in *Throne of Eldraine*, but nothing that goes beyond *Magic*'s normal tone. I should also point out that fairy tales are so woven into Western storytelling that we had a wide range of ways to represent the different stories. The audience is used to seeing fairy tales presented through a spectrum of tones, so we had everything from very light to quite dark to work with.
 
 * * *
 
-![@Jansjobakken](https://media.wizards.com/2019/images/daily/VCC6aiaII3.jpg)
+![@Jansjobakken](https://i.ormos.uk/be/e4/bee4f7069347d589ad1786d1920d304d0fcc994176ee8cdc01e22d6b163a9a4c.jpg)
 
 One of the truisms from doing top-down designs is that the audience is never quite as informed on the material as you think they'll be. In order to do top-down design, you do a lot of research, which means you dig far deeper into the source material than most of the audience ever has. As a result, you often make cards that you think are going to hit well but go over the heads of most of your players, either because the reference isn't obvious enough or it's pointing at something they just don't know.
 
@@ -178,7 +178,7 @@ The one exception is that from time to time, people doing fairy tales in pop cul
 
 * * *
 
-![@SpiffyNeoStar](https://media.wizards.com/2019/images/daily/0d2FMmux4T.jpg)
+![@SpiffyNeoStar](https://i.ormos.uk/c7/08/c708c99c3a71557daa1e28b9612c4439f7493ca94b9c70ca6655895e5d53e65c.jpg)
 
 Let me tell you the story of Puss in Boots. We were doing a high-fantasy/fairy-tale mashup, so a Cat swashbuckler felt like a perfect fit. We designed a card for him early in vision design. When the Creative team saw the card, they were a bit skeptical. Here's the dialogue we had (with my normal dramatic license):
 
@@ -202,19 +202,19 @@ There are many important skills in doing vision design. One I don't talk about o
 
 * * *
 
-![@hienisms](https://media.wizards.com/2019/images/daily/TMR9vRvKTf.jpg)
+![@hienisms](https://i.ormos.uk/ed/e7/ede7f3b4223f66d38ec049fe01523fae9d459fa9ef8aa564052b24ab5c5360d3.jpg)
 
 The very early plans originally had us considering staying on Eldraine for two sets, but we'd just done three sets in a row on the same plane and were kind of itching to get back to Theros, so we decided to just stay on Eldraine for one set. If players enjoy the plane of Eldraine (and the data backs it up), trust me, I'll push hard for us to return.
 
 * * *
 
-![@Jackie63061255](https://media.wizards.com/2019/images/daily/9MotcVlbKM.jpg)
+![@Jackie63061255](https://i.ormos.uk/c6/c6/c6c69d148804748c38a914b215110f0f9b82002634d425913294ec3ae97e929e.jpg)
 
 After a very connected three-year story, we're shifting gears a little and telling a few smaller stories. That said, there is a connected tissue that always runs through the *Magic* story. You will be seeing the Planeswalkers of *Throne of Eldraine* again, and some of the incidents of this story will have ramification on stories in the future.
 
 * * *
 
-![@BoazGlassberg](https://media.wizards.com/2019/images/daily/AEI7achPqF.jpg)
+![@BoazGlassberg](https://i.ormos.uk/70/0e/700eccb204e2a0ce998a78aff2518b17049eaf2ef9ee4214d87157e17be175f0.jpg)
 
 I firmly believe that Lorwyn/Shadowmoor and Eldraine are two very different Planes. The only reason I think people connect them is that Lorwyn, when it came out, was the closest thing *Magic* had ever done to a "fairy-tale" Plane. The combination of a few familiar elements (Faeries, Giants, Elves, etc.) with a lighter tone hinted at something *Magic* could do. Lorwyn was, in fact, the thing that made me realize I wanted to do a fairy-tale set, but a big part of that was because Lorwyn *wasn't* that. It hinted at something else while not actually being that thing. It wasn't a top-down set, it wasn't designing cards to match trope space, and it lacked two big things that a fairy-tale Plane needed to have: 1) Humans; there's just no hitting fairy-tale tropes without Humans playing a central role, and 2) no structured society; fairy tales needed to have kingdoms, castles, kings and queens, princes and princesses—the medieval underpinning is key to making fairy tales click together.
 
@@ -224,7 +224,7 @@ So no, in no way do I consider Eldraine a soft reboot of Lorwyn/Shadowmoor. Yes,
 
 * * *
 
-![@element_n82o](https://media.wizards.com/2019/images/daily/Z1lnYGGSC1.jpg)
+![@element_n82o](https://i.ormos.uk/07/26/072696647337b90dc0ab5935f2b6e8b0c543d69779a739130b17aa5bd996d2a9.jpg)
 
 Interestingly, I think the Gingerbread Man was the character I was most rooting for making it to print, perhaps because it represented a willingness to let *Throne of Eldraine* be a little sillier. That said, I am not a fan of gingerbread cookies. When I went to shoot the [*Throne of Eldraine* stream](https://www.youtube.com/watch?v=WZxTihBkkpQ), Cynthia Sheppard (the set's art director and lead world designer) was eager to eat the gingerbread cookies we were using as props. I, though, was much more interested in eating one of the sugar cookies we made to show off the 2020 sets' expansion symbols. After shooting was wrapped, I ate the *Theros Beyond Death* cookie, and it was delicious.
 

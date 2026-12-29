@@ -56,7 +56,7 @@ It's tough being a mage when you live a million miles from everything. Now, by f
 
 "It's a twelve-hour drive just to get off the island."
 
-![](http://media.wizards.com/2015/events/gpmon15/gpmontreal2015_Newfoundlanders.jpg)  
+![](https://i.ormos.uk/87/35/87355ad42bcecac21bcdc099ed5dcd6b5c47886a37958a5083a58b4da36e9ca9.jpg)\
 *(Left-to-Right) Matthew Burke, Stephen Whelan, and Matthew "Smurf" Murphy.* 
 
 Matthew Burke, Stephen Whelan, David Bishop, and Matthew "Smurf" Murphy have been gaming together for years. They've made a yearly tradition out of hitting Canada's eastern Grand Prix. This year, Burke's trip to the Toronto RPTQ last weekend dovetailed nicely with a Grand Prix Montreal follow-up. "The PPTQ I won awarded airfare to Toronto so I was pretty excited to play in that. Came thirteenth... not too bad."

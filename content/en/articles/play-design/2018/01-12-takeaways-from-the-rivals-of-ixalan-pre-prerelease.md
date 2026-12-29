@@ -62,7 +62,7 @@ render_recovery: []
 ---
 Hello everyone! Last weekend I was fortunate enough to attend the *Rivals of Ixalan* Pre-Prerelease, an event hosted by our friends at [LoadingReadyRun](http://loadingreadyrun.com/) in Victoria, British Columbia. The Pre-Prerelease is exactly what it sounds like—a Prerelease that happens before the actual Prerelease. The participants were myself, Chris VanMeter (a streamer who is most well known for his content at StarCityGames.com), Evan Erwin and Reuben Bresler (hosts of the Magic Mics podcast), and Kathleen, Graham, Adam, and Cameron from LoadingReadyRun. A recording of the event can be found [here](https://www.twitch.tv/videos/215696181), but for today's article I'm going to talk about some *Rivals* cards and mechanics that brought up some interesting discussion among the players at the Pre-Prerelease.
 
-![We arrive at the \"Moonbase,\" LoadingReadyRun's recording studio. From left: Evan Erwin, Melissa DeTora, Reuben Bresler, and Chris VanMeter.](https://media.wizards.com/2018/images/daily/PD20180112_Group.jpg)
+![We arrive at the \"Moonbase,\" LoadingReadyRun's recording studio. From left: Evan Erwin, Melissa DeTora, Reuben Bresler, and Chris VanMeter.](https://i.ormos.uk/57/17/57172fb78651e62daded43d4be20ddf9eb44a17f8a8a83bf3721753c28e588ff.jpg)
 
 *We arrive at the "Moonbase," LoadingReadyRun's recording studio. From left: Evan Erwin, Melissa DeTora, Reuben Bresler, and Chris VanMeter.*
 
@@ -86,7 +86,7 @@ I was the "table friend" for the first match of the day. In this role, I was to 
 
 You can't ascend if you have ten permanents and no ascend card, which caused the most confusion. The chat comments of "Kathleen has the city's blessing" kept rolling in while she had nothing with ascend in play—and since everyone in chat assumed chat was correct, that caused even more confusion among everyone watching.
 
-![Melissa, as table friend, sitting with Graham as they waited for Kathleen to join them.](https://media.wizards.com/2018/images/daily/PD20180112_Table-Friends.jpg)
+![Melissa, as table friend, sitting with Graham as they waited for Kathleen to join them.](https://i.ormos.uk/30/be/30beac60c16b779b4ba78af77c00943bda672f4220626a6a81b99dc05ca2f59b.jpg)
 
 *Melissa, as table friend, sitting with Graham as they waited for Kathleen to join them.*
 
@@ -106,7 +106,7 @@ Another mechanic that we wanted to power up in *Rivals* was enrage. In *Ixalan*,
 
 The Pre-Prerelease was a fun event for everyone involved. I was the only player there who was not seeing the set for the first time, and it was great to see everyone's reactions and learn about what cards made people excited, happy, angry, or confused. While this weekend was supposed to be "fun" for me, there were also some valuable takeaways that I will bring back to the Play Design team and help us make *Magic* better. Thanks for reading!
 
-![](https://media.wizards.com/2018/images/daily/PD20180112_Dinner-Selfie.jpg)
+![](https://i.ormos.uk/61/fa/61fa57f732898ee6587b65994b05aad16ef2ba1cdeb327b862d083a77a2ee166.jpg)
 
 Until next time,
 

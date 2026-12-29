@@ -78,7 +78,7 @@ As usual, for the purposes of this quiz, let's pretend changelings and [Mistform
   
   
 
-![](http://media.wizards.com/2015/images/daily/cardart_SliverQueen.png)
+![](https://i.ormos.uk/9f/b1/9fb1e2673dd3d094ff2994e5650c868e3729ebc84b8b63e164315ec72fd251da.png)
 
 [Sliver Queen](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen) | Art by [Ron Spencer](https://web.archive.org/web/20150429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Ron%20Spencer%22%5d)
 

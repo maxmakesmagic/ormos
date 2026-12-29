@@ -138,7 +138,7 @@ Today, after dinner, I presented my father with the money I'd skimmed from the t
 
 A few years ago, a string of bad investments had obliterated much of Father's inheritance. He went to our ancestor spirits in hopes of obtaining a loan from the massive fortunes they'd clung to after death. Admitting failure wrecked him, and we would all have to suffer through our ancestors' contemptuous stares whenever they visited us for Absolutions Day or the Eve of Reckoning. But what Father came back home with was worse than being saddled with debt. He'd returned home with the truth: there was no family fortune. Our ancestors' wealth had been heavily tied into the coffers of the Ghost Council, and when the Ghost Council bit the dust, their money went, too. Our ancestor spirits had been keeping up pretenses of their affluence this whole time, when in reality, they *only* had a few million zinos to their names and couldn't bear to part with any of it.
 
-![](https://media.wizards.com/2019/images/daily/cardart_RNA_Ministrant-of-Obligation.jpg)
+![](https://i.ormos.uk/9e/10/9e10da2e1fb40df257cbd58f02c4947235d7e1698afd277baaf27126e54ebc43.jpg)
 
 [Ministrant of Obligation](https://web.archive.org/web/20190221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ministrant+of+Obligation) | Art by: [Bastien L. Deharme](https://web.archive.org/web/20190221000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Bastien%20L.%20Deharme%22%5D)
 
@@ -196,7 +196,7 @@ When he called for me, I counted to five, then ran in like I hadn't been snoopin
 
 But as I started to draw my outlines on the body with a charcoal stick, my eyes kept flicking over to the Selesnyan robes folded nicely in the middle of the floor.
 
-![](https://media.wizards.com/2019/images/daily/cardart_GRN_Camaraderie.jpg)
+![](https://i.ormos.uk/4c/88/4c88d7c00c7a5a7348b5cfffb379aff3bfcf58ca74fbe86cde6aedede98d803a.jpg)
 
 [Camaraderie](https://web.archive.org/web/20190221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Camaraderie) | Art by: [Sidharth Chaturvedi](https://web.archive.org/web/20190221000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Sidharth%20Chaturvedi%22%5D)
 
@@ -272,7 +272,7 @@ I'm *here*! Selesnyan orientation.
 
 And I've got a proper journal now, made of twice-blessed palm leaf paper with little yellow flowers pressed into the pulp. The pages are brittle and too thick to turn properly, and in some spots, it seems like it's actively repelling my ink. . .but it's beautiful, and it's mine, and I no longer have to hide it. In fact, the elders actively encourage the journaling of our feelings whenever the need strikes.
 
-![](https://media.wizards.com/2019/images/daily/cardart_GRN_Plains-Selesnya.jpg)
+![](https://i.ormos.uk/4f/1e/4f1e3248c0bdc04ecc656d4a277294f3906ee788a8c130dc9a6bd3209baa0536.jpg)
 
 [Plains](https://web.archive.org/web/20190221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=456384) | Art by: [James Paick](https://web.archive.org/web/20190221000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22James%20Paick%22%5D)
 
@@ -360,7 +360,7 @@ When I got to the part about Vitu-Ghazi, something unexpected came out. I didn't
 
 "The Crown of Convergence? Miri, this is worth thousands!" my father bellowed, and as he pulled me in for a hug, my mother and I shared a conspiratorial grin.
 
-![](https://media.wizards.com/2019/images/daily/cardart_RAV_Crown-of-Convegence.jpg)
+![](https://i.ormos.uk/d7/21/d7219d779d610936452f22915fd096a6e70752cdd396dfa239a63ca514bc3dfe.jpg)
 
 [Crown of Convergence](https://web.archive.org/web/20190221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crown+of+Convergence) | Art by: [Jen Page](https://web.archive.org/web/20190221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=83903)
 

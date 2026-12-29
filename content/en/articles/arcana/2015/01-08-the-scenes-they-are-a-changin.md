@@ -75,11 +75,11 @@ For example, [Tranquil Cove](https://web.archive.org/web/20150108000000/http://g
 
 But let's look closer. *Enhance*.
 
-![](http://media.wizards.com/2015/images/daily/cardart_3xln1m5mbb.jpg)
+![](https://i.ormos.uk/6d/e6/6de6c643f03d5af713c1ab0645ddf7df6692974f31ec0b31a6b3790b5361ab69.jpg)
 
 [Tranquil Cove](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tranquil+Cove)  Art by [John Avon](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22John+Avon%22%5d)
 
-![](http://media.wizards.com/2015/images/daily/cardart_TranquilCoveKTK.jpg)
+![](https://i.ormos.uk/d6/2a/d62a6869d45dcfc18c8c4fd0333c2d2cdc6c3552349360a8119c562010c3ef9a.jpg)
 
 [Tranquil Cove](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tranquil+Cove)  Art by [John Avon](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22John+Avon%22%5d)
 
@@ -87,21 +87,21 @@ As you can see, the cove used to be lush and green but, over the years, the gras
 
 One of the most dramatic differences is on [Scoured Barrens](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scoured+Barrens). In *Khans of Tarkir* it was certainly barren. But in the past of *Fate Reforged*, you can see that an Abzan stronghold once stood where only bones and sand stand thousands of years later.
 
-![](http://media.wizards.com/2015/images/daily/cardart_cp528l4dn6.jpg)
+![](https://i.ormos.uk/76/6a/766aca5e378e844c38a6ddb5a4ed53c42873c9aa07b716dbe2e21d6e730b3beb.jpg)
 
 [Scoured Barrens](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scoured+Barrens) | Art by [Eytan Zana](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Eytan+Zana%22%5d)
 
-![](http://media.wizards.com/2015/images/daily/cardart_ScouredBarrensKTK.jpg)
+![](https://i.ormos.uk/4b/58/4b586928a346b51c6ba173134533512987262b20a2402039e508f8762b2cc834.jpg)
 
 [Scoured Barrens](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scoured+Barrens) | Art by [Eytan Zana](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Eytan+Zana%22%5d)
 
 Not all time-related shifts are shown on reprints. Some changes tell an even more focused story. For instance, Crucible of the Spirit Dragon is the same physical location as [Ugin's Nexus](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%27s+Nexus) and [Tomb of the Spirit Dragon](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tomb+of+the+Spirit+Dragon). Only now, the tomb has become a crucible. That seems pretty important…
 
-![](http://media.wizards.com/2015/images/daily/cardart_tombofthespiritdragon.jpg)
+![](https://i.ormos.uk/fb/91/fb916f2f05aa9dea49c28bc623a52cf327731ec127aa5637d5db5c8cb6c63e80.jpg)
 
 [Tomb of the Spirit Dragon](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tomb+of+the+Spirit+Dragon) | Art by [Sam Burley](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Sam+Burley%22%5d)
 
-![](http://media.wizards.com/2015/images/daily/cardart_70jh0fcb51.jpg)
+![](https://i.ormos.uk/04/45/04455270749689bf1137d714930df5a721ade40a184c2bbc1c7e9a1d7fa5f4ec.jpg)
 
 Crucible of the Spirit Dragon | Art by [Jung Park](https://web.archive.org/web/20150108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jung+Park%22%5d)
 

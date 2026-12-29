@@ -110,7 +110,7 @@ We can talk about how amazing this card is in a minute. Let's get back to tribut
 
 You are playing a one-on-one game against me. You decide it is time and cast the Flame-Wreathed Phoenix. At this point you are essentially handing me two creature cards and saying, "pick one."
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/gxsscwhzxq_sf_wk02_chicken_A.jpg)
+![](https://i.ormos.uk/c9/c0/c9c03bc130340da060848dfb1be6bb49c469ca32b80094cee98940fa5c6d0907.jpg)
 
 Just to make things easier, I'll refer to the options as Giant Phoenix for the 5/5 flying version of Flame-Wreathed Phoenix, and Hasty Phoenix for the 3/3 flying, haste version with the ability to come back to your hand when it dies.
 
@@ -120,7 +120,7 @@ However, let's look at this in a multiplayer scenario.
 
 You decide it is time and cast the Flame-Wreathed Phoenix. Tribute says that an opponent "of your choice" can decide whether to pay the tribute or not. You are playing against me, Carl, and Dwight. I am at 43 life and have the ground creatures locked up with several big creatures. I have a 4/4 flier that is causing problems for you and Carl. Dwight also has a 4/4 flier, but he is playing defense with it and doesn't see me as a threat.[1](https://web.archive.org/web/20140114000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/282#1) Given all of this, you look at Carl and tell him that if he gives you Giant Phoenix, you'll start to put the boots to me. Carl doesn't like the idea of giving you Giant Phoenix, since it will probably be something he has to deal with down the road, but for right now, you just tossed him a life jacket. He is going to give you what you want.
 
-![](http://media.wizards.com/images/magic/daily/sf/2014/gxsscwhzxq_sf_wk02_cardart_fwp.jpg)
+![](https://i.ormos.uk/e7/38/e7389fa69eb56480e5343a4d3a88ed291e53d37e1b0d9724883247e5eb69989b.jpg)
 
 Flame-Wreathed Phoenix | Art by [James Ryman](https://web.archive.org/web/20140114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22James+Ryman%22%5D)
 

@@ -172,7 +172,7 @@ render_recovery:
 ---
 It was the perfect confluence of events. [Steve Sadin](https://web.archive.org/web/20130520112843/http://www.wizards.com/magic/magazine/archive.aspx?author=steve%20sadin) and I have been talking with Nate Holt and Shawn Kornhauser (of [Walking the Planes](/en/articles/feature/2013/01-25-walking-the-planes-greed) fame) about seeing a basketball game together, ever since we bonded over our mutual love of the sport shortly after the pair became a regular part of the coverage team. There is a steady stream of posts across all of our Facebook and Twitter accounts of basketball stories and videos, and it came up that the Knicks (obviously a fave of the NY end of this story) were playing the 76ers in Philly (the hometown of the Walking the Planes end). A quick consultation of the calendar revealed it was an evening game on the same weekend as the *Gatecrash* Prerelease.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw232_tdg.jpg)
+![](https://i.ormos.uk/50/fc/50fc26c473f1a9d00135628d3817260e116eb6d79e03ae16900bb78b17d53669.jpg)
 
 I have always wanted to visit Nick Coss's [Top Deck Games](http://www.facebook.com/pages/top-deck-games/205335206178582). He was a fixture on the Gray Matter tournament scene as a dealer, judge, and staffer, and I had heard nothing but awesome things about his events in his New Jersey store, which is just a few minutes over the bridge from Philadelphia proper. Nate and Shawn looped in their friend Julian Goresko—who had played a long time ago and had recently come back to the game—while Sadin and I looped in former sideline reporter and Philly denizen [Jon Becker](https://web.archive.org/web/20130520115317/http://www.wizards.com/magic/magazine/archive.aspx?author=jon%20becker). 
 
@@ -180,7 +180,7 @@ Sadin and I left NYC pretty early on Saturday on NJ transit. Perhaps we had not 
 
 I don't know if you have ever been in the Secaucus train station, but it could easily be a sound stage for *The Walking Dead*—stripped of any amenities and without another person in sight. Sadin and I joked nervously about getting stranded there with a bland PA announcement: "The Trenton train will not be making a stop at this station as there is a murderer on the loose." We did manage to make the next train without interference from ax-wielding maniacs or flesh-eating undead and made our remaining connections without incident. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw232_armoredskaab.jpg) 
+![](https://i.ormos.uk/78/29/78293251f9fd3918e9819eac70becc346d8b04d33af9f1423ea7ce8e97d1a5f5.jpg)
 
 Armored Skaab | Art by [Volkan Baga](https://web.archive.org/web/20130201000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22volkan%20baga%22])
 
@@ -340,7 +340,7 @@ In the end, we all posted pretty middling results with our decks... except for S
 
 One of the great things about Nick's shop is that he is located in a nice town with plenty of restaurants in close proximity, and after our rounds we grabbed a late lunch/early dinner before heading to the game. We got a real sense of the local community as other players from the store joined our ever-growing band for some delicious food and post-game analysis.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw232_goodeats.jpg) 
+![](https://i.ormos.uk/e5/3d/e53d9471e30bb2ed707fa6778bdb3e07ab33058e35687dc91acbf33be7b04b0e.jpg)
 
   
 
@@ -348,6 +348,6 @@ The six of us divided up into cars and drove into Philadelphia for the basketbal
 
 Despite a mediocre finish and a terrible Knicks game, I was in tremendously good spirits going home. How could I not be? I spent the day playing **Magic** with great friends, both old and new. That is why more than nineteen years after cracking my first **Magic** packs I still get up at dawn on a cold Saturday to play the game. 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_LeagueBegin_Top.jpg) 
+![](https://i.ormos.uk/58/47/58470080f4f37628a62654426ee84f80fffd13d9710c895a9f80c1b4b33bc6e4.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_LeagueBegin_LeftOfButton_01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_LeagueBegin_Button_01_Static.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_LeagueBegin_RightOfButton_01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_LeagueBegin_Bottom_Static.jpg)](https://web.archive.org/web/20130712110942/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/gatecrash)
+![](https://i.ormos.uk/04/72/0472ff157b8c2b2d04afd68aad7ac929ab095b3a19afd3a9def12ab9ec332fc6.jpg) [![](https://i.ormos.uk/80/57/8057cf7826dcaebfedfc424d0ca1d97583af6336bf73b419bb37b79b7ed91407.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](https://i.ormos.uk/c9/34/c93401220a1d1d8c9fa965bd9b6cc8e03a229789ca11e8f56b6a8fb130404d5d.jpg) [![](https://i.ormos.uk/a2/52/a252156a2a8660c3600551aa26fd405a6d8c876d5f3005b267dcdefdbbeb37f3.jpg)](https://web.archive.org/web/20130712110942/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/gatecrash)

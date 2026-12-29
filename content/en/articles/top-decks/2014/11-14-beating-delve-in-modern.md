@@ -69,7 +69,7 @@ render_recovery:
 ---
 I've been doing some digging in Modern, and I've found a deck that I really like. It probably isn't a huge surprise that it features a delve card, but I do think that's where you want to be right now. Given the advent of [Treasure Cruise](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) and [Dig Through Time](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time), there are only a couple ways I think it's good to approach Modern. I'll take a look at what I think the viable paths to victory are, which covers the deck I like best on the way.
 
-![](http://media.wizards.com/2014/images/daily/cardart_digthroughtime.jpg)
+![](https://i.ormos.uk/46/56/46568dd390cb12201a9b9067788ce91a07c66a0de91fd1de6dbcacf47eee4c77.jpg)
 
 [Dig Through Time](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) | Art by [Ryan Yee](https://web.archive.org/web/20141114000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Ryan%20Yee%22])
 

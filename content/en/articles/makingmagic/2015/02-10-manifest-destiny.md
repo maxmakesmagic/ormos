@@ -142,7 +142,7 @@ This zone mostly has surprise and doesn't allow the player too much control (alt
 
 Note this doesn't mean we couldn't explore some of these zones in the future if manifest ever returns, but as the first time out of the gate, we felt mostly manifesting from the library was the easiest and best-playing way to go.
 
-![](http://media.wizards.com/2015/images/daily/cardart_GhastlyConscription.jpg)
+![](https://i.ormos.uk/aa/54/aa54ce4b309341182e8d0bbf7fbee9411f707b3cdcbd01ac46197cc6a1ae41a8.jpg)
 
 [Ghastly Conscription](https://web.archive.org/web/20150210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghastly+Conscription) | Art by [YW Tang](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22YW+Tang%22%5D)
 
@@ -204,7 +204,7 @@ In order for morph to be this mechanic, we knew we had to do something fundament
 
 I think some of manifest's complication comes from its newness. If morph and manifest had been introduced in the reverse order, I do believe that morph would feel more like an offshoot of manifest than manifest would feel like an offshoot of morph. The fact that we experienced them chronologically in the opposite direction is what I believe creates the effect you're asking about.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ManifestOverlay_FRF.jpg)
+![](https://i.ormos.uk/71/9b/719bb050a0a80e426499c5e227c64602b6c5712473fad2fe5e839a37c539e4f7.jpg)
 
 Manifest Overlay | Art by [Raymond Swanland](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Raymond+Swanland%22%5D)
 
@@ -224,7 +224,7 @@ The major reason is there are just a lot more cards that allow you the ability t
 
 The time-travel block structure predated the individual choices of what the world was going to be or how it was going to change, so manifest (originally called recruit) was created long before Ugin was even in the set. Once we settled upon a warlord world that had killed off its dragons, that led us to this being Sarkhan's home world, and that led to the idea of having Ugin involved, as he's been a major player in the Sarkhan story.
 
-![](http://media.wizards.com/2015/images/daily/cardart_SoulSummonsUGINFRF.jpg)
+![](https://i.ormos.uk/72/2b/722b37296cbbcc9e17c8e992bf92eca3c22a3e53179a92e15e07343a5af1a629.jpg)
 
 Ugin Booster Alternative Art [Soul Summons](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Summons) | Art by [Johann Bodin](https://web.archive.org/web/20150210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Johann+Bodin%22%5D)
 

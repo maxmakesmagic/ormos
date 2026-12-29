@@ -71,7 +71,7 @@ Many of the people who start working in R&D are used to being the smartest perso
 
 What becomes obvious over time is that simply being in a room full of intelligent people doesn't automatically mean that everything we do is going to work. It doesn't mean that we can eyeball things and suddenly come up with solutions. It's humbling at times, but there are a lot of problems that creating *Magic* sets introduce, and the solutions aren't easy. You don't generally solve these with raw brainpower. You also need good process.
 
-![](http://media.wizards.com/2014/images/daily/cardart_intellectualoffering.jpg)
+![](https://i.ormos.uk/89/13/89134aaddb510234514705e4d8c225d1c1b029f3da118997919f729a1a75651a.jpg)
 
 Intellectual Offering | Art by [Mark Winters](https://web.archive.org/web/20141205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Mark%20Winters%22%5D)
 
@@ -97,7 +97,7 @@ As I mentioned in the previous lesson, a lot of this comes down to standing on t
 
 We have a schedule for how long it takes to develop a set. We tend to do about one to two playtests a week of each set in development, and we have around twenty total weeks to get everything done. That's not a lot of time, but it's more than enough to pace yourself and experiment. Perhaps most importantly, that time is there so there's enough time to try things that aren't right and get to the correct answers. The important thing is that playtests, especially early ones, are there to try out solutions for problems, not to present a finalized set.
 
-![](http://media.wizards.com/2014/images/daily/cardart_fellthemighty.jpg)
+![](https://i.ormos.uk/48/09/480972e23dc95b6c231fa619795a480b7066deca2255cf1b9e9d6fc30f0bd968.jpg)
 
 Fell the Mighty | Art by [Raymond Swanland](https://web.archive.org/web/20141205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Raymond%20Swanland%22%5D)
 
@@ -125,7 +125,7 @@ Ultimately, it's our goal to produce high-quality sets that people will enjoy pl
 
 This was one of the hardest lessons for me to learn. Things can get pretty rocky early on in a set's development until all of the iteration I mentioned earlier starts to really reap rewards. Once things start working, it can be easy to listen to the people who are telling you they had a good time, and to not listen to someone who didn't. Because it's more immediately satisfying to hear that what you've done is good than to keep being critical.
 
-![](http://media.wizards.com/2014/images/daily/cardart_tormentingvoice.jpg)
+![](https://i.ormos.uk/b2/3d/b23d5bcb831ac6040a841abb0b0de65d90db13ba55c5968092b353ef8d06f5ba.jpg)
 
 Tormenting Voice | Art by [Volkan Baga](https://web.archive.org/web/20141205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Volkan%20Baga%22%5D)
 

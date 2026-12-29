@@ -53,11 +53,11 @@ render_recovery: []
 ---
 Brace yourself. *Khans of Tarkir* previews are right around the corner and competitive *Magic* is getting set for its biggest overhaul of the tournament year. That means that this is the best opportunity we will have to talk about the upcoming Community Cup, which takes place the second weekend of September. Each year, a team of *Magic Online*–centric community members is selected to do battle against a team of employees from Wizards of the Coast for the Erik "Hamtastic" Friborg Memorial Trophy.
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/trophy_portrait.jpg)
+![](https://i.ormos.uk/d9/ea/d9ea3b93bec83fc4bf744d146113fe7b8b6f2a0da1c55bb916aec0ecb15351eb.jpg)
 
 It is a fun tournament with crazy formats reminiscent of those long-ago Invitationals. At the same time, neither team wants to come out of it without a trophy to hoist and the good-natured competition at the start of Day One often evolves into straight-up competition by the last leg of the event. I will be part of the coverage team bringing all three days of the action (yes, three days—more on that in a bit!) and I will be working with Marshall Sutcliffe, who was a member of a victorious Community Team just a few seasons ago.
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/2011_communitycup.jpg)
+![](https://i.ormos.uk/c4/62/c46276283210f8c43c4fdc317108ab17ab39615989c59c7e0f6468aeb63ac33d.jpg)
 
 *The victorious Community Team from 2011.* 
 
@@ -77,7 +77,7 @@ Formats for the weekend include the cooking-competition-inspired Ironroot Chef, 
 
 The year after Sutcliffe and the rest of the Community Team won for the third straight Cup, the unthinkable happened. Wizards of the Coast emerged victorious in 2012, and it was a devastating blow to everyone on the team that year—none of whom were willing to comment. The only response to interview requests from the 2012 team was an all-caps, expletive laden text from Conley Woods that is not suitable for publication.
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/2012_communitycup.jpg)
+![](https://i.ormos.uk/d2/88/d288ef5c47ed9ef71f5f0924a3835b651b8779e3cc25b9e5caa3ac320f133b3c.jpg)
 
 *The first Wizards of the Coast team to win, in 2012!*
 
@@ -85,7 +85,7 @@ The Community managed to right the ship last season with a team that included [P
 
 "Playing in the Community Cup was one of the best experiences in my *Magic* career," said the longtime professional player. "I got to visit Wizards of the Coast and get treated like a celebrity for a week. Getting to meet the members of R&D was awesome and the event itself was super laid back and fun. There was also much less pressure on me to win than at a competitive event like a Pro Tour. Our team was so talented that there was no way we could possibly lose!"
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/detora_portrait.jpg)
+![](https://i.ormos.uk/85/c0/85c0432080d42a9d99675e79cf35240a6ffb65ba9ec6e9769ebc62a9b23de588.jpg)
 
 *Melissa DeTora* 
 
@@ -109,7 +109,7 @@ While she is not competing, DeTora has an extra rooting interest in the 2014 Com
 
 Playing for the Wizards of the Coast team this year will be none other than Hélène Bergeot, the director of global organized play at Wizards of the Coast. While Bergeot is ubiquitous on social media communicating with players about the game, she rarely has sat across from them and rolled to see who will go first.
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/helene_portrait.jpg)
+![](https://i.ormos.uk/fc/54/fc54dbd59047f2133caf57878c89e85c0742f4bb8ae1815b2e5db27d37528fd0.jpg)
 
 *Hélène Bergeot* 
 

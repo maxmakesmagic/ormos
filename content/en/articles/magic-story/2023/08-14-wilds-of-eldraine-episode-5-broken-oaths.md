@@ -209,6 +209,6 @@ Rowan focuses on the sparks in her blood, lets them grow, lets them build. All o
 
 "They won't get in our way," Rowan promises. As she steps to the raised dais, she spots her brother, and knows that—one way or another—all of this is going to end today.
 
-![](https://media.wizards.com/2023/images/daily/PiCatGsace.jpg)
+![](https://i.ormos.uk/5f/f9/5ff9413417ea7f332a8204c09a5eabaef7096955e27a11dfe4dc3ea3b4e641a4.jpg)
 
 Art by: [Ryan Pancoast](https://web.archive.org/web/20230814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Ryan%20Pancoast%22])

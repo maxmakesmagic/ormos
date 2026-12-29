@@ -56,7 +56,7 @@ A few years ago, you'd be forgiven if you thought Neal Oliver was just a flash i
 
 But now, almost three years on, Neal Oliver has become a fixture in the *Magic* community, and an extremely positive one at that. He's worked with some of the biggest teams around; he writes Limited-focused articles for ChannelFireball.com aimed at helping people understand the Limited format; and he streams often on Twitch with a show that interacts with its audience in ways that strive to help everyone improve. Yeah he's Top 8'ed since those first two, but to Neal and to the community, that's secondary to the other value he adds.
 
-![](http://media.wizards.com/2016/events/gpalb16/Oliver-1.jpg)  
+![](https://i.ormos.uk/6a/91/6a913da27b831c7ae756d8cf5abbf8e1a96bc748d876d15b9b8276469b012197.jpg)\
 *Neal Oliver*
 
 A lot has changed for him in the last three years, and he's moved from a weekend-working SAT tutor who played non-online *Magic* when he could fit it in, to a man who's devoted his career to try having an outward impact on the community, while also growing himself. Oliver chuckled at this, "I was always a teacher; now I just teach *Magic*."
@@ -71,9 +71,9 @@ However, all this new-age-y positivity is easy to spout, but it doesn't come eas
 
 He saw this change in him reflected from the community as well. "We've all been becoming more inclusive and welcoming as a whole, especially in the last few years."
 
-![](http://media.wizards.com/2016/events/gpalb16/Oliver-Transform-1.jpg "")
+![](https://i.ormos.uk/7f/6b/7f6b987ea3541354d3650ece1b7cfa1d78775d62ce128973ae98fcdf0d92b070.jpg "")
 
-![](http://media.wizards.com/2016/events/gpalb16/Oliver-Transform-2.jpg "")
+![](https://i.ormos.uk/61/cf/61cf52a3242c1842d54caf46c1be4c11ce50c3cb7b93e020472ddcb35a354973.jpg "")
 
 It's like because Oliver's patiently waiting before casting his spells, he transforming. He's moving away from the inward focus on his own results and engagement with the game, to the outward effects on the community. "I've always been outwardly focused, but *Magic* can be such a self-focused endeavor. Because you're playing to win *this* game \[in front of you\]. It's hard to break that."
 

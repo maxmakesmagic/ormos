@@ -119,7 +119,7 @@ I wanted to include [Coralhelm Guide](https://web.archive.org/web/20151124000000
 
 Nissa doesn't have a planeswalker card in *Battle for Zendikar*, but she does arrive at the Liberation of Sea Gate with an army of Elementals ready to fight. There are several different Nissa cards for us to choose from here, but I'm going to use [Nissa, Worldwaker](https://web.archive.org/web/20151124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Worldwaker) from *Magic 2015*. Unlike the others, [Nissa, Worldwaker](https://web.archive.org/web/20151124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Worldwaker) can immediately turn one of your lands into a 4/4 Elemental that's ready to rumble. She feels like the version of Nissa most ready for battle.
 
-![](http://media.wizards.com/2015/images/daily/cardart_M15_Nissa-Worldwaker.jpg)
+![](https://i.ormos.uk/00/96/00963a95d6b9aa05bf1d0bbd9a779bdb2bef74e1f93f28ebd44555f8ccbc014d.jpg)
 
 [Nissa, Worldwaker](https://web.archive.org/web/20151124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Worldwaker) | Art by [Peter Mohrbacher](https://web.archive.org/web/20151124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Peter+Mohrbacher%22%5D)
 

@@ -65,23 +65,23 @@ Earlier this year, we launched our official *Magic* merchandise range with Zavvi
 
 This includes guild logo sweatshirts and T-shirts in both men's and women's fits:
 
-![Selesnya Tee](https://media.wizards.com/2018/images/daily/OBq6UnQp4K.png)
+![Selesnya Tee](https://i.ormos.uk/49/4b/494bfa15d174504993bafdc1490ae26583f60758790ae43c8829c962eab0b710.png)
 
 An alternate T-shirt with front and back print, inspired by the world of sports:
 
-![Dimir Sports Tee](https://media.wizards.com/2018/images/daily/f9elisdgSJ.png)
+![Dimir Sports Tee](https://i.ormos.uk/16/34/1634c026daa6ea930031270128fd685d65a7e43c4b62764b5ff3424a4b7e0d45.png)
 
 Guild phone cases:
 
-![Izzet Phone Case](https://media.wizards.com/2018/images/daily/oBkJ6TmGGP.png)
+![Izzet Phone Case](https://i.ormos.uk/28/1b/281b03b195a4e629b783d97789f865fdc96c93410c56d0cb482e2261bfff426c.png)
 
 And guild mugs for your hot drink of choice:
 
-![Boros Mug](https://media.wizards.com/2018/images/daily/1Pi95SsP3G.png)
+![Boros Mug](https://i.ormos.uk/ff/6a/ff6a8ca05336f43bddd8098e5f81e6e95980387380493125f740b33e24993ded.png)
 
 Listening to your feedback, we've also worked with Zavvi to add an increased size range (up to 5XL in certain colors) and a new non-clothing item, guild tote bags—perfect for carrying a playmat and snacks!
 
-![Golgari Tote Bag](https://media.wizards.com/2018/images/daily/RKsCs5oj4u.png)
+![Golgari Tote Bag](https://i.ormos.uk/17/8f/178fe483614b44377de3b7b4e5a2f60775e7cb5cf4d150dc5214617218c16d54.png)
 
 [Shop the full range of official *Guilds of Ravnica* *Magic* merchandise at Zavvi](https://www.zavvi.com/franchises/magic-the-gathering.list?utm_source=DailyMTG&utm_medium=organic_social&utm_campaign=UK%20%7C%7C%20EN%20%7C%7C%20DMTG%20%7C%7C%20Magic%3A%20The%20Gathering)
 

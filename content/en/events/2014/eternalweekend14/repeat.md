@@ -66,7 +66,7 @@ Last year, Joel Lim shocked the world by proving that Merfolk, or Fish, was "the
 
 Roland Chang won The Vintage Championship way back in 2005. Today, he's sitting at six wins and zero losses with a Mishra's Workship deck that features exciting cards like [Steel Hellkite](https://web.archive.org/web/20141026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Hellkite). The Top 8 is well within Chang's reach, and his deck seems extremely well-prepared for the [Treasure Cruise](https://web.archive.org/web/20141026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) decks that are so popular today. 
 
-![](http://media.wizards.com/2014/events/eternalweekend14/repeatchang.JPG)
+![](https://i.ormos.uk/12/3c/123c587d0582653e5d27a37d33700c78d3c471f409bafcad279dd87669e42b6e.jpg)
 
 *Roland Chang* 
 
@@ -74,7 +74,7 @@ Roland Chang won The Vintage Championship way back in 2005. Today, he's sitting 
 
 Steve Menendian was the 2007 Vintage Champion, and he's been an outspoken voice on Vintage for the last decade. Currently, Menendian only has a single loss. Menendian seems driven to become the first player to repeat victory in this event. Will this be his year? 
 
-![](http://media.wizards.com/2014/events/eternalweekend14/repeatmenendian.JPG)
+![](https://i.ormos.uk/cb/a4/cba4e62f6a98c054f2d783dea18c97749b651e32c4f345b1790875bc6cf3ec35.jpg)
 
 *Steve Menendian* 
 

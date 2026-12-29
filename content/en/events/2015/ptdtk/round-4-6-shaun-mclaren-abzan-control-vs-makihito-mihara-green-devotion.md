@@ -63,7 +63,7 @@ No.6 Shaun McLaren has been on a tear for the last year or so with a win at Pro 
 
 His opponent is Hall of Famer Makihito Mihara. Mihara burst onto the scene thanks to a World Championship win in 2006 with a [Dragonstorm](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonstorm) deck. Surprisingly, there were no dragons this time for Mihara however, as he's back to running green spells with [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx) to power out even more powerful green spells.
 
-![](http://media.wizards.com/2015/events/ptdtk/r4_mclaren1_mihara.jpg)  
+![](https://i.ormos.uk/2e/b3/2eb3b3f2c3f90f19d938879810134057a51eef3552b58bb81054315cb75779db.jpg)\
 *No. 6 Ranked Player Shaun McLaren squared off with his fair deck against Hall of Famer Makihito Mihara, who aimed to do unfair things with [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx).* 
 
 # The Games
@@ -80,7 +80,7 @@ McLaren had a lonely [Siege Rhino](https://web.archive.org/web/20150410000000/ht
 
 Mihara wasn't even done. He had [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx) and enough green devotion to ramp out first a [Doomwake Giant](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomwake+Giant), and then a [See the Unwritten](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=See+the+Unwritten) with ferocious turned on to put both a Polukranos and [Voyaging Satyr](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyaging+Satyr) into play.
 
-![](http://media.wizards.com/2015/events/ptdtk/r4_mihara1.jpg)   
+![](https://i.ormos.uk/dc/93/dc933ce801c6195d7f35bfbcf78de5fea983a419de846590a44ab3e4a9a246c6.jpg) \
 *The things Mihara's deck could do were anything but charming.* 
 
 That was enough for McLaren, and it was time to go to the sideboards.
@@ -101,7 +101,7 @@ Mihara found a [Courser of Kruphix](https://web.archive.org/web/20150410000000/h
 
 Mihara could only laugh as a second Courser found another slow "land" on top of his library, this time a [Sylvan Caryatid](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid). At this point he'd fallen too far behind as [Elspeth, Sun's Champion](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion) had appeared for McLaren and was growing an army of soldiers.
 
-![](http://media.wizards.com/2015/events/ptdtk/r4_mclaren1.jpg)  
+![](https://i.ormos.uk/b2/13/b213b258932b8e262228b7a5d1e5f50e19ef6688667dbdd12eca4d2ce7647b17.jpg)\
 *McLaren, having earned two Pro Tour Top 8s in the last two years, knows a thing or two about locking down an opponent in tournament Magic.* 
 
 A second [End Hostilities](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=End+Hostilities) kept Mihara pegged back and then Elspeth's ultimate ability was enough to end the game.

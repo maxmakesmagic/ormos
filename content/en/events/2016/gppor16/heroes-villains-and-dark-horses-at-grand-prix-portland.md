@@ -62,7 +62,7 @@ With Innistrad's unlikely hero Liliana pitted against the dual nemeses of new th
 
 Some players more than others are keeping a closer eye than others on this weekend's results, as they'll be meeting in Seattle in a few short weeks to play in the 2016 *Magic* World Championship. For these twenty-four exceptional competitors, successfully dissecting the new metagame could convert to priceless wins on *Magic*'s ultimate stage.
 
-![](http://media.wizards.com/2016/events/gppor16/gppor_heroes_cosplay.jpg)
+![](https://i.ormos.uk/f6/eb/f6eb1ed0699323fe2810707feafd7bd1a96dd7fae53306e74c10d92d61b4d590.jpg)
 
 This weekend also marks the first-ever Planeswalker Summit, a collection of cosplayers representing each and every existing Planeswalker. The multiverse's most powerful mages are converging on Portland to play in the main event, circle the hall, and, of course, take some amazing photos.
 

@@ -70,7 +70,7 @@ Not bad for a freshman at Boston College undecided about what to major in.
 
 Then came Providence, and everything changed. The rest, as they say, is *Magic* history.
 
-**![](http://media.wizards.com/2016/events/ptkld/r4_tiu.jpg)**  
+**![](https://i.ormos.uk/42/ea/42eab2beb855308facbcf823b561f19c162a63419478deb885906c5f0cb409a0.jpg)**\
 *Tiu got off to a hot 4-1 start at Pro Tour Kaladesh.*
 
 That was then. Now, the fairytale rookie year is over, and Tiu is no longer the whiz kid 17-year-old taking the *Magic* world by storm. He's an adult balancing classes with *Magic* and travel across the world. He won't take anyone by surprise and will always get his opponent's best game. It's the difference between being the prodigy and being the pro.

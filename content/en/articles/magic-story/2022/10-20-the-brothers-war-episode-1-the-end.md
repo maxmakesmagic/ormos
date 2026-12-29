@@ -81,7 +81,7 @@ Five years after the war that ended the world concluded, the survivors found tha
 
 Everyone who witnessed the cataclysm—that is, everyone in Terisiare—knew the world had ended on that day. Then they woke up the next morning and found that life went on, only it never really seemed to change for the better. The best that people could hope for was that things did not continue to get worse.
 
-![](https://media.wizards.com/2022/images/daily/XeMhB9aIte.jpg)
+![](https://i.ormos.uk/a9/2e/a92e86df91a4e6f62ac8dc621d4aa5653cd5015d01abff769c30fd7c43836e43.jpg)
 
 Art by: [Lucas Staniec](https://web.archive.org/web/20221020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Lucas%20Staniec%22])
 
@@ -241,7 +241,7 @@ Kayla paced along the top of Penregon's new inland wall with Tawnos at her side,
 
 A detachment of long-range scouts had returned to the city in the early hours of the morning. Kayla, expecting their arrival, met them at the wall to hear their report. Tawnos had been closing out the late shift at his factory and had hurried to answer her summons. The small group atop the earthworks were a motley collection: Kayla in trousers and a padded coat against the cold, Tawnos in his foundry apron, and Scout Captain Myrel in their muddy uniform under a dark poncho. Myrel had returned from the field this morning and still wore a cloth-wrapped cuirass and sword.
 
-![](https://media.wizards.com/2022/images/daily/hfGEMDFhqn.jpg)
+![](https://i.ormos.uk/d4/0f/d40fbff6dfdcf60556cc0f974e6b34bd5821dea0ce33af0a1de1a1076976f298.jpg)
 
 Art by: [Nicholas Elias](https://web.archive.org/web/20221020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Nicholas%20Elias%22])
 
@@ -359,7 +359,7 @@ Raddic grinned, understanding her diplomatic language well. He clicked his tongu
 
 Kayla, escorted by her own retinue, walked back through the gates into the safety of Penregon. The crowds on the wall talked a rainfall chorus of excitement, curiosity, bravado, and fear. It was the sound following a decision before its outcome was decided. Kayla only hoped that she had made the correct one, and that the days to come would not prove her charity wrong.
 
-![](https://media.wizards.com/2022/images/daily/N3Jlq2BBr6.jpg)
+![](https://i.ormos.uk/bf/1e/bf1ed22c5065b946daccfed6844ab7845f30fb96e1d9f9911c5dbfca845a2b98.jpg)
 
 Art by: [Dominik Mayer](https://web.archive.org/web/20221020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Dominik%20Mayer%22])
 
@@ -455,7 +455,7 @@ Tawnos looked up from his journal. He was jotting notes on the steps necessary t
 
 It took a moment, but Tawnos realized that Kayla was joking with him. He smiled, and Kayla laughed. Short and sharp. Nervous, but genuine. With a parting nod, Tawnos hurried to work.
 
-![](https://media.wizards.com/2022/images/daily/w3TuhKyTmT.jpg)
+![](https://i.ormos.uk/15/bc/15bcaff4afea6fe7fd6a112c1ca4840a4ea169e7abea27dc62d669d5c4a85c7d.jpg)
 
 Art by: [Francisco Miyara](https://web.archive.org/web/20221020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Francisco%20Miyara%22])
 

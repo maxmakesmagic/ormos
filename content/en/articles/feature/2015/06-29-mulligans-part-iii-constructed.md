@@ -87,7 +87,7 @@ In Modern, the Bogles deck tries to put a bunch of auras—like [Rancor](https:/
 
 The Bogles deck plays eight 1-drop hexproof creatures, and badly needs one of them to be in the opening hand. When playing Bogles against an unknown opponent, you should mulligan every seven- and six-card hand that doesn't have a [Slippery Bogle](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slippery+Bogle) or [Gladecover Scout](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gladecover+Scout).
 
-![](http://media.wizards.com/2015/images/daily/LO20150629_Spread1.png)
+![](https://i.ormos.uk/a4/da/a4da3a42e4e37f64b2008835cd4723a09aa5971297e542b10e055e9f5841aeb8.png)
 
 *[Razorverge Thicket](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razorverge+Thicket), [Windswept Heath](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windswept+Heath), [Rancor](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor), [Ethereal Armor](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethereal+Armor), [Daybreak Coronet](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daybreak+Coronet), [Unflinching Courage](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unflinching+Courage), [Path to Exile](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile)*
 
@@ -95,11 +95,11 @@ This hand has a good mix of lands and spells, but is lacking a key card, so you 
 
 The other side of the coin is that, when the key card is present, you'll need to loosen your standards a little. You don't want to mulligan a functional hand with a [Slippery Bogle](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slippery+Bogle) only to see a six-card hand that doesn't have one.
 
-![](http://media.wizards.com/2015/images/daily/LO20150629_Spread2.png)
+![](https://i.ormos.uk/65/53/65530f50993170229757c286ebfa90ec4f9139463095bc051ddaec2676351dc2.png)
 
 *[Forest](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), [Plains](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains), [Horizon Canopy](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horizon+Canopy), [Gladecover Scout](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gladecover+Scout), [Gladecover Scout](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gladecover+Scout), [Gladecover Scout](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gladecover+Scout), [Rancor](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor)*
 
-![](http://media.wizards.com/2015/images/daily/LO20150629_Spread3.png)
+![](https://i.ormos.uk/a7/d0/a7d0c3f0cfa8d44c01f136dfbb378dd078d4f68f615c9c6edca2650c64756576.png)
 
 *[Razorverge Thicket](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razorverge+Thicket), [Slippery Bogle](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slippery+Bogle), [Rancor](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor), [Ethereal Armor](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethereal+Armor), [Daybreak Coronet](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daybreak+Coronet), [Daybreak Coronet](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daybreak+Coronet), [Unflinching Courage](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unflinching+Courage)*
 
@@ -107,7 +107,7 @@ Neither of these are perfect hands; each one will probably need a little bit of 
 
 Let's look at an example that's similar, but a little less extreme. In Standard, Green Devotion is a ramp deck that looks to generate lots of mana and cast ultra-powerful spells starting around turn four. With Green Devotion, you're really looking for a mana-producing creature like [Elvish Mystic](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) or [Sylvan Caryatid](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) to give you a jump start. You don't have to "automatically" mulligan a hand without these cards, but their presence or absence is a very important factor. If you get a borderline hand without one, you can feel fairly comfortable throwing it back.
 
-![](http://media.wizards.com/2015/images/daily/LO20150629_Spread4.png)
+![](https://i.ormos.uk/a6/c1/a6c1f5149889c97601d0f0c2a1fdeab2f3b38d34838383c9c4f317f7be6092c0.png)
 
 *[Forest](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), [Forest](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), [Forest](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), [Forest](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), [Polukranos, World Eater](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater), [Genesis Hydra](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Hydra), [Hornet Queen](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen)*
 
@@ -115,7 +115,7 @@ Again, you see a hand with a good mix of lands and spells, but it has no mana ac
 
 Let's say that you follow my advice, mulligan, and look at:
 
-![](http://media.wizards.com/2015/images/daily/LO20150629_Spread5.png)
+![](https://i.ormos.uk/1e/c3/1ec3c6e67cddb398326eeb3d315f3fa599b537cfea70ea5fdef3ee2a73c137a1.png)
 
 *[Forest](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), [Forest](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), [Forest](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx), [Elvish Mystic](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic), [Sylvan Caryatid](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid)*
 
@@ -131,11 +131,11 @@ Constructed *Magic* is fast and unforgiving. Coming out too slowly is an easy wa
 
 There's an important difference between decks that try to win the game quickly and decks that play for longer games. If you want to win the game by turn five, then your opening seven cards must be able to do most of the work. After all, you only get a small handful of draw steps! On the other hand, a deck that's content to drag things out until turn ten or twelve can be patient and wait for the right tools to show themselves. Consider these two hands:
 
-![](http://media.wizards.com/2015/images/daily/LO20150629_Spread6.png)
+![](https://i.ormos.uk/ec/8d/ec8d8ea027a467e503dfa91feb7bcf61a6d56fc5b29cba7eaff3cc054f2718ce.png)
 
 *[Mountain](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain), [Mountain](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain), [Mana Confluence](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Confluence), [Wild Slash](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Slash), [Atarka's Command](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atarka%27s+Command), [Lightning Strike](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike), [Lightning Strike](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike)*
 
-![](http://media.wizards.com/2015/images/daily/LO20150629_Spread7.png)
+![](https://i.ormos.uk/4f/bc/4fbc4e4344a3c7ae59e96384dd423b03d7f62812ec53136d465eb929b6d9276c.png)
 
 [Sandsteppe Citadel](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandsteppe+Citadel), [Sandsteppe Citadel](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandsteppe+Citadel), [Windswept Heath](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windswept+Heath), [Thoughtseize](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), [Bile Blight](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight), [Hero's Downfall](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall), [Hero's Downfall](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall)
 
@@ -165,7 +165,7 @@ In other matchups, you can feel confident that the game won't be ended by an ear
 
 Imagine you're playing Esper Control and you look at this opening hand:
 
-![](http://media.wizards.com/2015/images/daily/LO20150629_Spread8.png)
+![](https://i.ormos.uk/d2/de/d2de4c1926d9c0f597121abea529c71dd371c875217243e1d48ba549a4738f16.png)
 
 *[Temple of Enlightenment](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Enlightenment), [Temple of Deceit](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Deceit), [Polluted Delta](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polluted+Delta), [Swamp](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp), [Island](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island), [Negate](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate), [Dig Through Time](https://web.archive.org/web/20150629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time)*
 

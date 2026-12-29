@@ -54,14 +54,14 @@ render_recovery: []
 ---
 In this semifinal, first-time Top 8 competitor Kayure Patel met Italy's own Giuseppe Reale, who had once before made it to the Top 8 of a Grand Prix, ages ago when Rochester Draft was still a format. What's Rochester Draft? Exactly.
 
-![](http://media.wizards.com/2016/events/gpbol16/gpbol16_sf2_patel.jpg)  
+![](https://i.ormos.uk/84/88/84886b8298ed99bfc4a05714725ccb5361112682ebc486d7378f7cc52635a3c1.jpg)\
 *Kayure Patel*
 
 Patel was playing White-Blue Eldrazi, the same deck which already put two copies into the finals of Grand Prix Melbourne earlier in the day. Meanwhile, Reale had brought [Living End](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End), one of the supposed foils to the Eldrazi strategy.
 
 And in the first game, Reale's deck really showcased its strength in the matchup. He cycled some creatures, destroyed a land with [Fulminator Mage](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fulminator+Mage), then cascaded into [Living End](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End). End result: Reale was left with a serious offense, while Patel's board was reduced to but one land.
 
-![](http://media.wizards.com/2016/events/gpbol16/gpbol16_sf2_reale.jpg)  
+![](https://i.ormos.uk/53/2d/532d406397e93d92508b18f9c4c22510efbf2dc6e3c3268e6c702bee220881ec.jpg)\
 *Giuseppe Reale*
 
 However, now the sideboards became involved. Meaning: Patel now had access to [Rest in Peace](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rest+in+Peace) and [Stubborn Denial](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stubborn+Denial), which both counter [Living End](https://web.archive.org/web/20160306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End) in their own way.

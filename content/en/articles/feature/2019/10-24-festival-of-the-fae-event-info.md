@@ -90,7 +90,7 @@ render_recovery: []
 *   4 Wins: Giant Killer Showcase card style
 *   5 Wins: Brazen Borrower Showcase card style
 
-![](https://media.wizards.com/2019/images/magic/arena/festival_Fae/events/en_y4ejKTMTVX.png)
+![](https://i.ormos.uk/6a/a3/6aa35242aa1f0c495a85ec3789a164db58e51caf7c36bcedcca42f73eeb0b94f.png)
 
 # Oko’s Madness
 
@@ -131,7 +131,7 @@ render_recovery: []
 *   4 Wins: Bonecrusher Giant Showcase card style
 *   5 Wins: Murderous Rider Showcase card style
 
-![](https://media.wizards.com/2019/images/magic/arena/festival_Fae/events/en_o8gsLFMdDU.png)
+![](https://i.ormos.uk/63/00/6300e92244cfac30b00ced51a6a466059d6fc189732f366df9c44bab5def64b6.png)
 
 # Cascade
 
@@ -169,4 +169,4 @@ render_recovery: []
 *   4 Wins: Lovestruck Beast Showcase card style
 *   5 Wins: Realm-Cloaked Giant Showcase card style
 
-![](https://media.wizards.com/2019/images/magic/arena/festival_Fae/events/en_1yxDFJYmsB.png)
+![](https://i.ormos.uk/db/1d/db1dfbf4ac75741dc23a6beda66a4acdfe8b7f960894d6b62a7aff6e491c8211.png)

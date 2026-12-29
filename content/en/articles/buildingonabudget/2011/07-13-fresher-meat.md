@@ -114,7 +114,7 @@ render_recovery:
 ---
 Prerelease weekend for ***Magic** 2012* has come and gone. The latest core set has a number of new cards worth getting excited about. Today, I'd like to revisit my Fresh Meat deck. My [original Fresh Meat list](/en/articles/buildingonabudget/2011/05-18-fresh-meat) was tuned to deal with the overwhelming amount of Equipment in Standard as a result of Stoneforge Mystic. The deck has an opportunity to make itself much more dedicated now that everyone's (least) favorite two-drop has exited the format.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab151_overrun.jpg) 
+![](https://i.ormos.uk/19/c0/19c07c64dba223fbc14a1341706e2f44b42ca6aa750bbac691baba59f554f47d.jpg)
 
   
 
@@ -271,10 +271,10 @@ Here's the final sideboard:
 
 I played a few games against some people's decks for the post-M12 metagame that I'd like to share here.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab151_match1Header.jpg) 
+![](https://i.ormos.uk/df/d9/dfd9cad272e14a2c6fe2d9163c7874e045274a893791258aa59f295c7cd1668b.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab151_garden.jpg)
+ ![](https://i.ormos.uk/b1/4f/b14fd53ac24d040738af3d35f746e731888c789099a52a2bef3d7e6f33136d29.jpg)
 
 I won the play and kept Joraga Treespeaker, Nest Invader, Emrakul's Hatcher, Copperline Gorge, Forest, Raging Ravine, and Khalni Garden. I played my Copperline Gorge, cast Joraga Treespeaker, and passed the turn. My opponent played a Khalni Garden and passed the turn back to me. I drew a Forest, played it, leveled my Joraga Treespeaker, tapped it for two mana, and cast Nest Invader. My opponent played an Eldrazi Temple, cast Rampant Growth, and passed the turn.
 
@@ -286,10 +286,10 @@ I drew an Overrun, played a Forest, attacked for 2 with Nest Invader, cast Emrak
 
 This isn't too unusual for this type of deck. Overrun lets us play a very aggressive game where we can kill our opponents as early as the fourth turn (as demonstrated).
 
-![](http://media.wizards.com/images/magic/daily/boab/boab151_match2Header.jpg) 
+![](https://i.ormos.uk/de/e5/dee5a46f5be30ecadc19ba5146d7d1b77dbd799944f99c89bcb35bd3eacd5b04.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab151_goblinGuide.jpg)
+ ![](https://i.ormos.uk/76/1d/761db06d9214b8b12824a38d37dad6a327be37610b4902d5891c1641a3e16d87.jpg)
 
 I won the play and kept Llanowar Elves, Awakening Zone, Fresh Meat, Eldrazi Monument, 2 Forest, and Raging Ravine. I cast my Llanowar Elves and passed the turn. My opponent played a fetch land, sacrificed it, cast a Grim Lavamancer, and passed the turn. I drew an Arbor Elf, played my Forest, cast Awakening Zone, and passed the turn. My opponent played another fetch land, sacrificed it, cast a Goblin Guide, and attacked for 2. I went to eighteen and revealed an Emrakul's Hatcher, and he paid one red mana and activated Grim Lavamancer, exiling the two fetch lands, to kill my Llanowar Elves. I made a Spawn, drew a Lightning Bolt, cast Arbor Elf, played Raging Ravine, and passed the turn.
 

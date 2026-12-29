@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/teamlogos/eureka.jpg)
+![](https://i.ormos.uk/c6/d2/c6d2f9283d58596ec186847603331ef1cda8e69a190f53b162a58fbd946e7c29.jpg)
 
 The super-team of 2015 lives on, as EUreka features two representatives from Austria, two from Germany, and one each from Luxembourg and Serbia.
 

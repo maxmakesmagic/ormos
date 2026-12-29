@@ -74,7 +74,7 @@ Incredible, right? I especially love how each land's ability can be read as insp
 
 Let's take a card-by-card look, shall we?
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_tu9OTOgVEt.jpg)
+![](https://i.ormos.uk/53/6b/536b1a19b9d3854bcfa247d50dd4d2ca0882f7fd4eeedc9a0da18a763e9d2722.jpg)
 
 Memorial to Glory | Art by [James Paick](https://web.archive.org/web/20180404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22James%20Paick%22%5d)
 
@@ -82,7 +82,7 @@ It comes as no surprise that Memorial to Glory depicts the great [Gerrard Capash
 
 Artist [James Paick](https://web.archive.org/web/20180404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22James%20Paick%22%5d) does an excellent job of showing us how much the Benalish admire Gerrard. The statue's gleaming gold armor paints Gerard in a regal, idealized light, and the memorial's placement at the center of a well-kept chapel courtyard speaks to its importance. Dappled sunlight pulls our focus toward Gerrard's proud posture, and the slight low angle gives us a sense of the importance that Gerrard holds, even today.
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_VYKN52Hyvd.jpg)
+![](https://i.ormos.uk/64/6c/646cd9769d88412ca38a4f8eb01aa3d578ee4a76c3b33111a0161a844af85d11.jpg)
 
 Memorial to Genius | Art by [James Paick](https://web.archive.org/web/20180404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22James%20Paick%22%5d)
 
@@ -90,7 +90,7 @@ I'd recognize those round, red-roofed spires anywhere. If this isn't the Academy
 
 While the Benalish seem to see Gerrard as an aspirational figure, Urza is depicted here more like a titan or a distant god. His likeness towers over the campus, as powerful and imposing as his intellect was during life. Urza is a complex man; the Phyrexian invasion could not have been stopped without him, but he was also responsible for one of the greatest calamities in Dominarian history when he unleashed the [Golgothian Sylex](https://web.archive.org/web/20180404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgothian+Sylex). It makes sense that he looms over the academy as a massive figure, even in death.
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_FijD4eb03r.jpg)
+![](https://i.ormos.uk/6c/1c/6c1c49ed6698e886b7eeeb0c4a9076063b03dd23b0bdc0bd6716eb24be2d7cdb.jpg)
 
 Memorial to Folly | Art by [Sung Choi](https://web.archive.org/web/20180404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Sung%20Choi%22%5D)
 
@@ -98,7 +98,7 @@ Here we see Urza and Gerrard again, but the context is quite different. We're at
 
 Memorial to Folly depicts the [Martyrs' Tomb](https://web.archive.org/web/20180404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyrs%27+Tomb) as a broken place. The spires have been shattered and the statues of Urza and Gerrard have been defaced. Unlike in Benalia and Tolaria, the Cabal in Urborg seems to have no interest in honoring the heroes of the past. The sky is full of ash, and this once-storied monument is covered in mud and moss. Hmm—I wonder if the Cabal's dismissal of history will come back to bite them at some point in the future?
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_HsOn3ABhZ2.jpg)
+![](https://i.ormos.uk/92/38/923833ff9dbd8bf8eca37775dc45fcc786b6ff37392d01533c9e34373f8f40e7.jpg)
 
 Richard Wright | Art by [Richard Wright](https://web.archive.org/web/20180404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Richard%20Wright%22%5D)
 
@@ -106,7 +106,7 @@ Whoa, it's Karona! In case you weren't paying close attention to the storyline b
 
 Artist [Richard Wright](https://web.archive.org/web/20180404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Richard%20Wright%22%5d) does a good job letting the volatility of the landscape remind us of the chaos caused by Karona's war. The land underneath the statue is barren, volcanic, and in constant flux. You can't even see Karona's face; instead, her unmistakable figure is depicted in silhouette, as if she is still presiding over the destruction the continues to erupt at her feet. The result is an ominous memorial to a dark chapter of Dominarian history.
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_EErj4TdG3N.jpg)
+![](https://i.ormos.uk/d4/e5/d4e57661b9fdc0d3d4b56096e1ecf13ff038c4316ff5594302724bdfe9727022.jpg)
 
 Memorial to Unity | Art by [Cliff Childs](https://web.archive.org/web/20180404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Cliff%20Childs%22%5D)
 

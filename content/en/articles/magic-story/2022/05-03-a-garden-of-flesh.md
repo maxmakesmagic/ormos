@@ -84,7 +84,7 @@ When she looked out over the gathering of Phyrexians from her dais, her armor gl
 
 The Phyrexian faithful, their mechanically altered faces upturned toward her, their consciousness woven through her own, were eager for her to speak. They were her people, grown in birthing pods. They were her adopted children, captured from opposing armies, those once poor, pitiable creatures who had lived so long covered in vile, unaltered skin, now idealized with mechanical parts. The air smelled of their new bodies. Metallic. Sharp. Clean. The distant chanting of Phyrexian prayers, hundreds of voices synchronized, flowed around it all.
 
-![Due Respect](https://media.wizards.com/2022/images/daily/9SUXp69SB2.jpg)
+![Due Respect](https://i.ormos.uk/3d/59/3d59820b7d5f573b3f4fcb2cb623d57fdd43880a7a9dee30e692dac8e8f4a31b.jpg)
 
 Due Respect | Art by: [James Ryman](https://web.archive.org/web/20220503000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22James%20Ryman%22])
 
@@ -168,7 +168,7 @@ Was this a result of the Mirran's contaminated blood flowing onto the flagstones
 
 It made no sense.
 
-![Elesh Norn, Grand Cenobite](https://media.wizards.com/2022/images/daily/vztgCSaNyH.jpg)
+![Elesh Norn, Grand Cenobite](https://i.ormos.uk/d5/66/d566db7f23dee8efb0c285a2fbda70af9322615ecd68ca1050d381167dd03b00.jpg)
 
 Elesh Norn, Grand Cenobite | Art by: [Igor Kieryluk](https://web.archive.org/web/20220503000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Igor%20Kieryluk%22])
 
@@ -254,7 +254,7 @@ Slowly, Elesh Norn looked upward toward the sky where the darkness had seemed to
 
 The rumbling sound that had been rolling beneath everything deepened and then, across the Basilica's courtyard, a slender, androgynous form appeared. They floated up and over the delicate bridges and carefully sculpted towers as if gravity had no hold on them, gossamer robes trailing beneath their bare feet, the narrow angle of their face spiraling upward into a pair of horns where their eyes should have been. Black smoke curled, wraith-like and sinuous from the sharp tips of their horns, that same darkening of the air that Norn had seen when she first cut the Mirran.
 
-![Ashiok, Nightmare Weaver](https://media.wizards.com/2022/images/daily/zl5iRpjhGH.jpg)
+![Ashiok, Nightmare Weaver](https://i.ormos.uk/d2/2f/d22f4a0cb5e540b3ef77610a1797ecaa38eccb4564401c2ea7f0190f6e11106a.jpg)
 
 Ashiok, Nightmare Weaver | Art by: [Karla Ortiz](https://web.archive.org/web/20220503000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Karla%20Ortiz%22])
 

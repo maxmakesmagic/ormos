@@ -54,9 +54,9 @@ render_recovery: []
 ---
 Spain is a country that continually transforms itself by building on its past. It is a mix of old and new, traditional and modern, past and present, in unexpected ways, with passionate, sophisticated, and earnest people. The nation of Spain has a rich history of producing world-class players who have reached the highest pinnacle of competitive *Magic*. The very mention of Spanish *Magic* might bring to your mind two of the most celebrated players to have walked the peninsula, Javier Dominguez and Antonio Del Moral León.
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-spanishmagic-dominguez.jpg)
+![](https://i.ormos.uk/dd/84/dd845dc3deb1301d04df5453de2c674e13c68e8d629a34eb54c5ac934ac970fb.jpg)
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-spanishmagic-delmoralleon.jpg)  
+![](https://i.ormos.uk/bd/51/bd5174f67a5e3fb2e41612cfb48b747ae09a09096290e6febff9aa26162b3080.jpg)\
 *Javier Dominguez and Antonio Del Moral León represent Spain's mark on the international *Magic* scene, with Dominguez sporting a World Championship finals finish and for Del Moral León, a Pro Tour title.*
 
 As the all-time Spanish Pro Point leader, Dominguez was among the most experienced players in the land. Not only does he have six Grand Prix Top 8—including two wins—he was also crowned the National Champion on two occasions. Despite excellent showings at the Pro Tour, a breakthrough performance eluded him. Twice, he finished a heartbreaking ninth place, and on one other time, eleventh.

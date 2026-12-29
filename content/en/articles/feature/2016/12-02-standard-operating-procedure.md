@@ -118,7 +118,7 @@ For example, right now Standard is *Battle for Zendikar*, *Oath of the Gatewatch
 
 It's a constant cycle of out with the old, in with the new!
 
-![](http://media.wizards.com/2016/images/daily/BB20161201_T2.png)
+![](https://i.ormos.uk/f0/9c/f09cd1fc9ef4fa92ac3854052f2545d800db2ae99c051a560c704141698dc372.png)
 
 If you've heard conflicting things at all, it's worth noting that this is a recent change from what you may have been taught. Now your cards stay legal for even longer!
 
@@ -136,7 +136,7 @@ With far fewer sets to compete with and a far more manageable environment, Stand
 
 For example, let's take *Kaladesh*.
 
-![](http://media.wizards.com/2016/images/daily/BB20161201_KLD.png)
+![](https://i.ormos.uk/21/d8/21d8f0b8023bdfb4e267e742781893d291cc282943c2ded461591c5b5573619d.png)
 
 *Kaladesh* features some exciting new mechanics—like energy. Energy is something you'll see everywhere in *Kaladesh* packs, but because there aren't any other energy cards in *Magic*, Standard is where energy is going to show up the most.
 
@@ -178,7 +178,7 @@ Is your first deck built this way going to win a Pro Tour? Well, probably not—
 
 *Magic* is a long and storied game with a complex deck-building history. With that said, a lot of fundamentally similar decks have shown up over the course of many years, time and time again. Blue Control. Green Ramp. White Aggro. Standard is a likely place for your favorite archetype to show up! (And to learn what they are!)
 
-![](http://media.wizards.com/2016/images/daily/BB20161201_Wheel.png)
+![](https://i.ormos.uk/cb/5c/cb5cc89f2867c405070825580f75bb608ee64ee7c38c17588869a44b61958586.png)
 
 While not every archetype is necessarily the strongest at every point in time, if you have a deck type you like to play—or even one you want to learn—Standard is an environment where you can easily put together what you need and give it a try.
 

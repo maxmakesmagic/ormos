@@ -71,7 +71,7 @@ render_recovery: []
 
 ## *Outlaws of Thunder Junction* Launches This Week!
 
-![Outlaws of Thunder Junction logo](https://media.wizards.com/2024/images/daily/en_logo_otj_ub26hik88xxb.png) 
+![Outlaws of Thunder Junction logo](https://i.ormos.uk/d7/33/d733746eebef85f56721c5adb238cbcb8cc9e0aa2056c03b193e5874bc0c8843.png)
 
 There's less than a day left to [get your *Outlaws of Thunder Junction* preorders in](https://pex8.adj.st/store/?adj_t=nr03woc&adj_deep_link=mtga%3A%2F%2Fplay.mtgarena.com%2Fstore%2F%3Fmtg_campaign%3DArena_MTGArena_OTJ_Daily%26mtg_adgroup%3Dwizards-web-otj&mtg_campaign=Arena_MTGArena_OTJ_Daily&mtg_adgroup=wizards-web-otj&adj_fallback=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dweb%26utm_campaign%3Dmtgarena-otj-preorder&adj_redirect_macos=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dweb%26utm_campaign%3Dmtgarena-otj-preorder&adj_redirect=https%3A%2F%2Fmagic.wizards.com%2Fen%2Fmtgarena%2Fpreorder%3Futm_source%3Dwizards%26utm_medium%3Dweb%26utm_campaign%3Dmtgarena-otj-preorder), because the new set arrives tomorrow, April 16!
 
@@ -85,7 +85,7 @@ Finally, get your fingers limbered up, because the *Outlaws of Thunder Junction*
 
 ## *Jump In!* Update for *Outlaws of Thunder Junction*
 
-[![Quick Draw card art featuring cool and smiling woman firing a thunder pistol](https://media.wizards.com/2024/images/daily/hero_quick_draw.webp)](https://web.archive.org/web/20240415000000/https://magic.wizards.com/news/mtg-arena/jump-in-packets-update-for-outlaws-of-thunder-junction) 
+[![Quick Draw card art featuring cool and smiling woman firing a thunder pistol](https://i.ormos.uk/03/ac/03ac70287de962f178c9817f14571bac734a9185e7f22e10ab1fa133fd634a52.webp)](https://web.archive.org/web/20240415000000/https://magic.wizards.com/news/mtg-arena/jump-in-packets-update-for-outlaws-of-thunder-junction)
 
 *Jump In!* gets ten new packets with the release of *Outlaws of Thunder Junction*:
 
@@ -112,7 +112,7 @@ The first is a batch of new phrases! As [part of the *Outlaws of Thunder Junctio
 
 We're also adding helpful visual feedback when creatures with reach are on the battlefield. Say goodbye to mistakenly flying into sneaky archers, spiders, and others with reach!
 
-![Battlefield with translucent blue bow and nocked arrow image over the card Freestrider Lookout with the reach ability](https://media.wizards.com/2024/images/daily/screenshot_reach_alert.webp) 
+![Battlefield with translucent blue bow and nocked arrow image over the card Freestrider Lookout with the reach ability](https://i.ormos.uk/cb/31/cb313a634a4a8792eda0c514d0c0ee17677d0809edc90ffad513a47cbf94b5bf.webp)
 
 * * *
 
@@ -193,9 +193,9 @@ The April 2024 Ranked Season begins March 31 at 12:05 p.m. PT (UTC-08:00) and en
 *   Diamond Reward: 4 *Outlaws of Thunder Junction* packs + 1,000 gold + Binding Negotiation card style + Aven Interrupter card style
 *   Mythic Reward: 5 *Outlaws of Thunder Junction* packs + 1,000 gold + Binding Negotiation card style + Aven Interrupter card style
 
-![Binding Negotiation card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_binding_negotiation_prbspc7wf0rz.webp) 
+![Binding Negotiation card style](https://i.ormos.uk/69/b3/69b37dbe114028619d7e2438726da86614800d21d70450993d56ed4a42189baf.webp)
 
-![Aven Interrupter card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_aven_interrupter_bdxrf2mgv6wu.webp) 
+![Aven Interrupter card style](https://i.ormos.uk/74/80/7480bea081bb4374fbdb6b5a7df9a5be7bd1d4eec9434404dca37f7d22c721cb.webp)
 
 * * *
 

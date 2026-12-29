@@ -61,7 +61,7 @@ archive_source:
   sha256: 406f1ce0ebcd08a2946c17ccde64e329ca448c913c3c7172faf6f9942d9de31c
 render_recovery: []
 ---
-![Practice Match](https://media.wizards.com/2019/images/daily/1UwWpm7teC.jpg)
+![Practice Match](https://i.ormos.uk/00/c9/00c92fba463cc5417fe5438a08b81758b953f06d6c176b1612b1af7b40d59c52.jpg)
 
 In our current version of the new-player experience, Sparky walks you through a few tutorial matches, rewards you with some decks, and then. . .kicks you into the deep end of the mana pool. Since*Magic: The Gathering*can be a pretty complex game, rewarding new players with a bunch of decks and then telling them to have fun against other players isn't always the easiest way to learn.
 

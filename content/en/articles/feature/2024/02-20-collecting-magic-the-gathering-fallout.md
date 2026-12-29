@@ -63,19 +63,19 @@ render_recovery: []
 ---
 Unlike war, *Magic* is always changing. This time, we enter the wasteland—stretching from New California and the Mojave to the Capital, Commonwealth, and Appalachia—and explore the expansive post-apocalyptic stories of *Fallout®*.
 
-![Magic: The Gathering® – Fallout® Power Armor Art](https://media.wizards.com/2023/images/daily/en_ahIIzrTM37kZ.jpg)
+![Magic: The Gathering® – Fallout® Power Armor Art](https://i.ormos.uk/1a/04/1a04844f11b62364aa54359c17ac455b94c1f589af34afbf75a3a88eccdc5b73.jpg)
 
 This is *Magic: The Gathering*® – *Fallout*®, and it's definitely S.P.E.C.I.A.L.
 
 ## *Magic: The Gathering® – Fallout®* Details
 
-![Magic: The Gathering® – Fallout® Logo](https://media.wizards.com/2023/images/daily/en_ctz8pFYGkJEO.png)
+![Magic: The Gathering® – Fallout® Logo](https://i.ormos.uk/dd/5a/dd5ac199727edae39377cf6775eb6f0bc3ea666b5d355c944f1c468d00e0222a.png)
 
 ***Magic: The Gathering® – Fallout®*** **Set Code**: PIP
 
 **Website**: [*Magic: The Gathering® – Fallout®*](https://web.archive.org/web/20240220000000/https://magic.wizards.com/products/fallout)
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20240220000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/J9HZDuT4X)
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20240220000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/J9HZDuT4X)
 
 *Magic: The Gathering® – Fallout®* is available to preorder at your [local game store](https://web.archive.org/web/20240220000000/https://locator.wizards.com/), online retailers like [Amazon](https://gtly.to/J9HZDuT4X), and elsewhere *Magic* products are sold.
 
@@ -92,7 +92,7 @@ There are four Commander decks, each based around a different theme.
 
 **Scrappy Survivors (Red-Green-White)**: Featuring the goodest of boys, Dogmeat, as your commander, this deck focuses on scavenging for tools, Equipment, and allies. It also introduces Junk tokens, which can be sacrificed to draw cards. If you enjoy tokens and suiting up your creatures with Auras and Equipment, then this is the deck for you.
 
-![Scrappy Survivors (Red-Green-White)](https://media.wizards.com/2023/images/daily/en_YSWRQGMENbeO.png)
+![Scrappy Survivors (Red-Green-White)](https://i.ormos.uk/4b/96/4b960e72a7a16d33f81481c882def81c50ed9bdcf1141bd5b46f039ac11b556d.png)
 
 Scrappy Survivors (Red-Green-White)
 
@@ -110,7 +110,7 @@ Scrappy Survivors (Red-Green-White)
 
 **Mutant Menace (Black-Green-Blue)**: If you're looking for something a little "different," then try your hand at the Mutant Menace deck, which incorporates *Fallout*'s dangerous and strange mutated creatures, such as this deck's commander, The Wise Mothman. Play creatures, then buff them with counters and proliferate. Irradiate yourself and your opponents using the new rad counters (player counters that mill and damage you).
 
-![Mutant Menace (Black-Green-Blue)](https://media.wizards.com/2023/images/daily/en_BFwDPokFbkxB.png)
+![Mutant Menace (Black-Green-Blue)](https://i.ormos.uk/52/26/522639334ad9828879bde17e177b6a215c24c876b1c097d2c19d157e0285f7cb.png)
 
 Mutant Menace (Black-Green-Blue)
 
@@ -132,7 +132,7 @@ Mutant Menace (Black-Green-Blue)
 
 **Hail, Caesar (Red-White-Black)**: There's also the Hail, Caesar deck, featuring the franchise's infamous Caesar as your commander. This deck's themes revolve around leaders of militant factions and their soldiers, as well as wasteland raiders. Be aggressive with an army of creature tokens with the help of the squad mechanic, which lets you create extra token copies of creatures.
 
-![Hail, Caesar (Red-White-Black)](https://media.wizards.com/2023/images/daily/en_WTBuGgmFS1tp.png)
+![Hail, Caesar (Red-White-Black)](https://i.ormos.uk/76/30/7630444e8b1f2763fa8d0e5e2546777df8fd6f577491880cd542de2c60cd8a8f.png)
 
 Hail, Caesar (Red-White-Black)
 
@@ -150,7 +150,7 @@ Hail, Caesar (Red-White-Black)
 
 **Science! (Blue-White-Red)**: Finally, we have our Science! deck, which focuses on high-tech energy weapons, scientists, synths, and pre-war robots. With Dr. Madison Li as your commander, you will play artifacts to generate energy, a returning mechanic fit for *Fallout*.
 
-![Science! (Blue-White-Red)](https://media.wizards.com/2023/images/daily/en_sppKQTenvNUD.png)
+![Science! (Blue-White-Red)](https://i.ormos.uk/ea/6d/ea6dd94acb59600f55675597449fab871eb7066225af5bf1e4930341753b0837.png)
 
 Science! (Blue-White-Red)
 
@@ -306,22 +306,22 @@ Serialized Bobblehead cards are localized in English only and are available in *
 
 ### *Magic: The Gathering® – Fallout®* Commander Decks
 
-![Hail, Caesar (Red-White-Black)](https://media.wizards.com/2023/images/daily/en_WTBuGgmFS1tp.png)
+![Hail, Caesar (Red-White-Black)](https://i.ormos.uk/76/30/7630444e8b1f2763fa8d0e5e2546777df8fd6f577491880cd542de2c60cd8a8f.png)
 
 Hail, Caesar (Red-White-Black) 
 
  
 
-![Scrappy Survivors (Red-Green-White)](https://media.wizards.com/2023/images/daily/en_YSWRQGMENbeO.png)  
+![Scrappy Survivors (Red-Green-White)](https://i.ormos.uk/4b/96/4b960e72a7a16d33f81481c882def81c50ed9bdcf1141bd5b46f039ac11b556d.png)\
 Scrappy Survivors (Red-Green-White) 
 
-![Science! (Blue-White-Red)](https://media.wizards.com/2023/images/daily/en_sppKQTenvNUD.png)
+![Science! (Blue-White-Red)](https://i.ormos.uk/ea/6d/ea6dd94acb59600f55675597449fab871eb7066225af5bf1e4930341753b0837.png)
 
 Science! (Blue-White-Red) 
 
  
 
-![Mutant Menace (Black-Green-Blue)](https://media.wizards.com/2023/images/daily/en_BFwDPokFbkxB.png)  
+![Mutant Menace (Black-Green-Blue)](https://i.ormos.uk/52/26/522639334ad9828879bde17e177b6a215c24c876b1c097d2c19d157e0285f7cb.png)\
 Mutant Menace (Black-Green-Blue) 
 
 There are four 100-card Commander decks themed around the *Fallout* franchise*.* These decks each contain the following:
@@ -341,7 +341,7 @@ There are four 100-card Commander decks themed around the *Fallout* franchise*.*
 
 ### *Magic: The Gathering® – Fallout®* Collector Boosters
 
-![Magic: The Gathering® – Fallout® Collector Booster Display](https://media.wizards.com/2023/images/daily/en_w7kDNHTAjNDr.png)
+![Magic: The Gathering® – Fallout® Collector Booster Display](https://i.ormos.uk/ba/9b/ba9b5b12f4e0e9faed039a0cca83e713025ae52e0055c55d9e8c4b04169fd452.png)
 
 *Magic: The Gathering® – Fallout®* Collector Booster Display
 
@@ -375,7 +375,7 @@ There are four 100-card Commander decks themed around the *Fallout* franchise*.*
 
 ### *Magic: The Gathering® – Fallout® x Secret Lair*
 
-![Secret Lair Logo](https://media.wizards.com/2019/images/daily/V28pO3oDii.png)
+![Secret Lair Logo](https://i.ormos.uk/b2/45/b24598b4413c9e218becb4f4b446e5b92754c2ce10a463498e669bbbc403afcb.png)
 
 We're excited to announce that *Secret Lair* is also joining in on the fun! Three *Secret Lair* drops are scheduled to arrive shortly. They're currently making their way across the wasteland, but they're not quite here yet … so stay tuned to [the *Secret Lair* website](https://web.archive.org/web/20240220000000/https://secretlair.wizards.com/us) for more information.
 

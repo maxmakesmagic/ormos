@@ -61,7 +61,7 @@ archive_source:
   sha256: 53d913efec0a0324dea7ad54a408e37c5798fa993b40098817da59f0ee558fff
 render_recovery: []
 ---
-![](https://media.wizards.com/2018/images/daily/GDS3_Werner.png)
+![](https://i.ormos.uk/9b/8e/9b8e446c23c78cbe49710d5c792c239364792add4f28c99cfec08204e54992e1.png)
 
 ## Trial 2
 
@@ -71,23 +71,23 @@ Scored 73/75
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800515_Fleischer.png)
+![](https://i.ormos.uk/b9/2f/b92f00e2f5d2db62f538db49c9064a6fa261bdb439f416b219c13cc3ba5197bf.png)
 
 Guest judge Ethan Fleischer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 
@@ -271,23 +271,23 @@ You have a lot of creativity and you clearly have a good understanding of the co
 
 **Judges**
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Shiffrin.png)
+![](https://i.ormos.uk/2e/2d/2e2dbc32ecb28d90107b57ab38c908e32724acbc3d004366229ce50764e4eba0.png)
 
 Eli Shiffrin
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Lauer.png)
+![](https://i.ormos.uk/bb/1a/bb1a305405aa7b23634897e7845ad8659327e64be3afecf2f22df02b7f8a4681.png)
 
 Erik Lauer
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_DeTora.png)
+![](https://i.ormos.uk/73/ea/73ea83867932975ce35ce1eeb77412d1131fd61c075ece22528b412d5468ac81.png)
 
 Melissa DeTora
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800517_Janson.png)
+![](https://i.ormos.uk/8a/50/8a50e56d4f041b8157244a457b9f2a0d95728c72f796020cefa51c5760f78164.png)
 
 Guest judge Alexis Janson
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180309_Rosewater.png)
+![](https://i.ormos.uk/95/34/95340d36e08e69fbc4f7d4a7567e97465bd22c71dc868e6cd2c519af4e6334ef.png)
 
 Mark Rosewater
 

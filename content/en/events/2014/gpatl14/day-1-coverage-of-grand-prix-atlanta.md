@@ -322,7 +322,7 @@ render_recovery:
   - Titan's Strength
   occurrences: 574
 ---
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/saturday_closing.jpg) 
+![](https://i.ormos.uk/16/3f/163f1d1c0def77bbe48a1db985884a247d73b6c080161f1b335b1ca5aff7ba19.jpg)
 
   
 
@@ -923,7 +923,7 @@ This was not the solution Taylor was fine with, and it was not the one he was go
 
 Taylor and his friend got a ride to a bus stop, chartering that into Atlanta and abandoning his car for the week in a state he does live in so that he could attend and enjoy this weekend's Grand Prix. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/davin_taylor.jpg)  
+![](https://i.ormos.uk/21/dd/21dd2fc08a17fd0a1e05914c549cb3a791c833d096359b87ba285f4e492c0f4b.jpg)\
  *Davin Taylor was intent on attending his third Grand Prix, so much that he was unwilling to let a silly little thing like a shot car engine stop him from making the journey.* 
 
   
@@ -954,7 +954,7 @@ Players (column 1) and their picks for most surprising (column 2) and most disap
   
  
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/mackl.jpg)  
+![](https://i.ormos.uk/fe/19/fe198d06d57b3cc22ae84fd2e127f62b5f040eb64d510deb02cbed0e9fb52e4d.jpg)\
  *Valentin Mackl* 
 
   
@@ -965,7 +965,7 @@ Several players were also impressed by how good Red has turned out to be in *Jou
 
 When it comes to the disappointing performers from *Journey into Nyx* the consensus seems to be that creatures with Heroic has gotten a lot worse with one pack less of common bestow creatures and only one pack of the sought-after ordeals. The Black removal spell Feast of Dreams was ranked high last weekend, but the lesson from the Pro Tour seems to be that it's not as strong as one might think. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/dezani.jpg)  
+![](https://i.ormos.uk/1c/35/1c352624ceb399214c5c703d901fde49f3c819191d56d9232902e7b7dafa9c79.jpg)\
  *Jeremy Dezani* 
 
   
@@ -1006,7 +1006,7 @@ With some powerful White cards – including the devastatingly fast Fabled Hero 
 
 Swedish powerhouse Denniz Rachid might be known for making the top 8 at both Pro Tour *Dark Ascension* and *Avacyn Restored* a few years back. But what few people know is that his combined limited record at those events was 11–1, certainly making him a limited specialist. Although he admits not getting in as much draft and sealed deck practice as he used to, it was with familiar moves he took on our exercise pool to build a deck of it. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/rachid_4.jpg)  
+![](https://i.ormos.uk/ca/86/ca86efd0f4bd9c662216f62d6c3d3d60da0cb833261da7313a161f57e51768e2.jpg)\
  *Denniz Rachid* 
 
   
@@ -1017,7 +1017,7 @@ When he got a closer look at the colors however, it was clear that Green was the
 
 After acknowledging Green to be as good as it was, Rachid's set his eyes on Blue. He explained how he's always looks to build Green/Blue if Green is good enough, as the colors complement each other nicely. "Good curve, along with good creatures and hopefully some bounce is what I think is the strongest archetype in sealed deck," he explained.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/rachid_1.jpg) 
+![](https://i.ormos.uk/1f/c0/1fc0fded8cd3f8bfb9b0386a062eaed6ba6d183094984b232334d5485ad1132a.jpg)
 
   
 
@@ -1094,19 +1094,19 @@ Finally, after tinkering with the Green/Blue build, Denniz took a final glance a
     *by Mike Rosenberg*
   
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/duke_qh.jpg)
+![](https://i.ormos.uk/8c/5d/8c5d1f0a7f6baf9cc837ee0cac846b0e596197cca170c728793f7f80847d3d25.jpg)
 
  ***No. 1 Ranked Player Reid Duke**: I think the format's a little more balanced, a little slower, and a little weaker since *Theros* was the strongest booster. Whenever you add another set, it makes the gameplay more challenging since there's a higher number of tricks and possibilities.* 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/dezani.jpg)
+![](https://i.ormos.uk/1c/35/1c352624ceb399214c5c703d901fde49f3c819191d56d9232902e7b7dafa9c79.jpg)
 
  ***No. 2 Ranked Player Jeremy Dezani**: I think White is worse now. White was the best color when you had a lot of *Theros*. With *Journey into Nyx*, it's not the best color. Now I think it's Green.* 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/cifka_qh.jpg)
+![](https://i.ormos.uk/28/19/28194ccceb69d2782295b4e6b4770e41fe34c39367ca4f5830fb0fd22ad253f2.jpg)
 
  ***No. 3 Ranked Player Stanislav Cifka**: It's changed a lot of things. There is much less bestow so all the heroic creatures become slightly worse. *Journey into Nyx* has slowed things down.* 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/skarren_qh.jpg)
+![](https://i.ormos.uk/93/e6/93e620df770ba1f79aea2380313add980b89ee361a4eeb64cb9fe8ff5c0f8ef1.jpg)
 
  ***Two-time Limited Grand Prix Champion Frank Skarren**: Pretty significantly. I think when it was all *Theros*, the format was extremely powerful. Now I think the decks are a little slower and a little clunkier, and the cheap heroic aggro decks got a lot worse.* 
 
@@ -1127,7 +1127,7 @@ While different pro players might have the same view of how a sealed deck pool s
 
 Fresh off from Pro Tour *Journey into Nyx* last weekend, Frank Karsten had focused mainly on drafting, but also had a good sealed deck practice at Grand Prix Warsaw the weekend before where he ended up in 38th place, adding to a resume of multiple Pro Tour and Grand Prix top 8's. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/karsten_3.jpg)  
+![](https://i.ormos.uk/22/d4/22d40650952f208ae931278ecf54ff16da4d8a1c3bb73d27a6dfceefd6acacca.jpg)\
  *Frank Karsten* 
 
   
@@ -1146,7 +1146,7 @@ After carefully pondering his decision the Dutchman also fell for Green/Blue.
 
 "At a first glance i like Green/Blue the best. It has the deepest colors, a decent curve and good tempo spells, although it might not have enough good creatures," said Karsten. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/karsten_4.jpg) 
+![](https://i.ormos.uk/b5/f9/b5f974850ccc067015edac4903c8a913d2cd431f0ff434ef5b4dc5413e01b8ac.jpg)
 
   
 
@@ -1233,7 +1233,7 @@ The players barely had time to enjoy their three byes as action started here in 
 
 "Tom and I had this thing where if one of us made top 8 the other would too, but then Tom stopped playing, and I started doing worse, but for a while we had a good thing going," Woods explained as the two shook hands before the match.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/ross_r5.jpg)  
+![](https://i.ormos.uk/24/e8/24e80eb42a1ea6ff7dc417d581afc8e700f6c3dd9feb00e26d609ea4ec77fb44.jpg)\
  *Aggro deck aficionado Tom "the Boss" Ross* 
 
   
@@ -1254,7 +1254,7 @@ Ross did have a Sudden Storm to lock down Woods offense for a turn, while summon
 
 Woods added a Baleful Eidolon, beefed it up with the all too familiar Spirespine and not even a second Sudden Storm from Ross could keep him alive for a turn when Woods finished the job with an Aspect of Hydra. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/woods_r5.jpg)  
+![](https://i.ormos.uk/66/73/6673b51b20790678ae66d9267942d625d71ec2d91e8e425141cd4a9f1c0e3441.jpg)\
  *Brewmaster Conley Woods* 
 
   
@@ -1281,7 +1281,7 @@ In the end, it turned out that Woods mana accelerant Sylvan Caryatid allowed him
     *by Mike Rosenberg*
   
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/duke_qh2.jpg)
+![](https://i.ormos.uk/68/4b/684b11ba6045f23f57b2cf55f8c56cc852cf609d6630a62056ebcad73dafbaa5.jpg)
 
  ***No. 1 Ranked Player Reid Duke**: I would say Black, with my second choice being White. White is probably the best color in Draft, but Sealed Deck is a little slower, so having access to the Black and removal and card advantage is definitely my preference.* 
 
@@ -1289,11 +1289,11 @@ In the end, it turned out that Woods mana accelerant Sylvan Caryatid allowed him
 
  ***No. 2 Ranked Player Jeremy Dezani**: In Sealed for sure it's Green. It's deep and has a lot of good cards.* 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/cifka_qh2.jpg)
+![](https://i.ormos.uk/35/ae/35aee3f6f2f9d9ed8e7c19fdfcd28c6cc05ea06f26c273618f0f0e73ef0cfb15.jpg)
 
  ***No. 3 Ranked Player Stanislav Cifka**: I think Green is the best color in general. It was before as well.* 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/bruno_qh2.jpg)
+![](https://i.ormos.uk/29/86/2986bd9e00a070cbe65a8315a4ca6060bf2478c67afa9c6e509382e3a3482b94.jpg)
 
  ***2013 **Magic Online** Championship Competitor Bruno Dias** : I really enjoy Blue. Blue is the best color since it has a lot of tricks and other things you can do.* 
 
@@ -1322,7 +1322,7 @@ However, the game quickly turned into Stern's control with a fourth-turn Courser
 
 The Iconoclast was particularly troublesome, and a bestowed Nyxborn Triton allowed Rachid to dispose Stern of the enchantment creatures that soon followed. With Stern at 6 and his opponent at 18, racing was hardly an option. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/stern_r7.jpg)  
+![](https://i.ormos.uk/ae/06/ae062a044cbbe78d5a1ac7a11e8ef1190808dca3e304936b69f29a665c5d0cfa.jpg)\
  *Jon Stern* 
 
   
@@ -1335,7 +1335,7 @@ Before the third game got underway, the two were moved under the camera as a bac
 
 ...which ended up playing a factor, as the enchantment creature hit play on the second turn from Rachid. It earned a Pin to the Earth from Stern, and each player had different three-power flying creatures on the fourth turn: Rachid with Cloaked Siren and Stern with Chorus of the Rides. The two creatures traded, with Rachid deploying Leonin Iconoclast and Loyal Pegasus on the next turn. The Swedish pro used Launch the Fleet on the next turn, giving him three attacking tokens and dropping Stern to 15. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/r7_rachid.jpg)  
+![](https://i.ormos.uk/d9/07/d9076c451dc6729f3f7be2a87fca3c78945798a3892c0048ef3bde65c912766a.jpg)\
  *Denniz Rachid* 
 
   
@@ -1428,7 +1428,7 @@ Earlier today, we posted the Sealed pool of a mystery player who is playing in t
 
 Oh right! You may be curious who the player was that had the Sealed pool we posted from earlier. See for yourself!
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/duke_mystery.jpg)  
+![](https://i.ormos.uk/a7/33/a733b8f09c90f31269e799dbdd13bc092b812be8dcc00038655b00550f5e63ed.jpg)\
  *Why it was No. 1 Player Reid Duke, of course!* 
 
   
@@ -1466,7 +1466,7 @@ Going into the ninth and final round of the day, Duke sits at 6-2, having just d
 
 Although the Grand Prix is running late, most players were still hungry for victory. Especially those who has to win their last match to end the day with a 7-2 record and make it to Day Two. As it turned out a lot of big names had their back against the wall as they shuffled their decks for the last time of today and battled it out. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/r9_duke.jpg)  
+![](https://i.ormos.uk/2d/cb/2dcba916f47db37e77be7606d2adca622f406d403135773db72502535f480cb8.jpg)\
  *Reid Duke* 
 
   
@@ -1481,7 +1481,7 @@ In game two, Butakov matched Duke's flying forces and was able to out tempo Duke
 
 **Dimitriy Butakov 2 - 0 Reid Duke** 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/r9_turtenwald.jpg)  
+![](https://i.ormos.uk/de/7e/de7e67c9c720b30c5aa96eb39a6bfc597854d150639dc97712b6430af81ddb16.jpg)\
  *Owen Turtenwald* 
 
   
@@ -1492,7 +1492,7 @@ Things were looking grim for Owen Turtenwald as his opponent won the first game,
 
 **Owen Turtenwald 2 - 1 Minh Diep** 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/r9_stark.jpg)  
+![](https://i.ormos.uk/4f/ed/4fed0cc63d8d2796aea517661e582d09c83a78949a2f60a0b02bc13942cf7846.jpg)\
  *Ben Stark* 
 
   

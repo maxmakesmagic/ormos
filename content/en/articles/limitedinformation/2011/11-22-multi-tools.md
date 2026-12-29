@@ -97,7 +97,7 @@ Want to know what multipurpose cards stood out to me the most this past weekend?
 
 Then read on!
 
-![](http://media.wizards.com/images/magic/daily/li/li170_card01a.jpg)![](http://media.wizards.com/images/magic/daily/li/li170_card01b.jpg)
+![](https://i.ormos.uk/4b/44/4b440deabfbc1e915a21cb098a4938601545c7925e4ed224f4ca48b4fd24684c.jpg)![](https://i.ormos.uk/6c/89/6c8994f0a2b83c835c242afcab706f6240ed8c6772c145ecfb3193523ba03b66.jpg)
 
 At first glance, [Dream Twist](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Twist) can look pretty underwhelming... and with good reason.
 
@@ -137,7 +137,7 @@ You should look to supplement your [Ghoulcaller's Bell](https://web.archive.org/
 
 When you're playing the mill deck, be sure to keep a close count on just how many turns it's going to take you to deck your opponent. If it's late in the game and the only recurrent mill source under your control is a single [Curse of the Bloody Tome](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+the+Bloody+Tome), then a [Dream Twist](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Twist) is going to be worth an entire turn for you and should be valued appropriately when you're trying to figure out whether or not you should take it with a [Forbidden Alchemy](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forbidden+Alchemy) or discard it to a [Civilized Scholar](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Civilized+Scholar).
 
-![](http://media.wizards.com/images/magic/daily/li/li170_card02.jpg)  
+![](https://i.ormos.uk/d3/fc/d3fc699c828acfa7eb4a67a4b5a39ed4d4723c6968323c21a18c4009a9224d03.jpg)
 
 [Hanweir Watchkeep](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hanweir+Watchkeep) is an easy inclusion in mid-range decks. It provides you with defense when you need it, and it can give you a very powerful attacker if your opponent ever misses a beat. But does [Hanweir Watchkeep](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hanweir+Watchkeep) fit in both aggressive decks and controlling decks?
 
@@ -155,11 +155,11 @@ If you have a lot of instant-speed removal spells, then [Hanweir Watchkeep](http
 
 While you can transform [Hanweir Watchkeep](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hanweir+Watchkeep) in your aggressive decks by casting a removal spell on your opponent's turn, you will typically have access to a much larger range of instants in your control decks. Everything from [Desperate Ravings](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desperate+Ravings) to [Brimstone Volley](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brimstone+Volley) to [Lost in the Mist](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lost+in+the+Mist) will allow you to comfortably pass your turn without playing a spell. This will allow you to transform your [Hanweir Watchkeep](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hanweir+Watchkeep) (along with any other Werewolves you may have) very early on.
 
-![](http://media.wizards.com/images/magic/daily/li/li170_3Cards1.jpg)  
+![](https://i.ormos.uk/6e/91/6e91ec2595bc1e6f211e4a9ead5fde584bdde0c2438edeec8118b7a78e0bf618.jpg)
 
 Even if you're playing a "control deck," you should keep an eye open for opportunities to be aggressive with your [Hanweir Watchkeep](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hanweir+Watchkeep)s. If you have a couple of removal spells and a [Silent Departure](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silent+Departure), then it won't take you very long at all to lock up a victory with your 5/5 Werewolf.
 
-![](http://media.wizards.com/images/magic/daily/li/li170_card03a.jpg)![](http://media.wizards.com/images/magic/daily/li/li170_card03b.jpg)
+![](https://i.ormos.uk/f2/e9/f2e981a5bfff202d68863ab8c3a5ae21d5a934f03b3fd977db6080d9ca57f0fc.jpg)![](https://i.ormos.uk/c1/0e/c10e909de161e040fe574283757a308582ce81471e49075d3969e24985b1341e.jpg)
 
 If you're playing an attrition deck that looks to win by having one final threat that your opponent can't deal with, then [Feeling of Dread](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feeling+of+Dread) isn't the card for you. But there are a whole host of other decks where [Feeling of Dread](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feeling+of+Dread) can play a key role for you – either by allowing you to push through those final points of damage, or buying you the time that you need to win through other means...
 
@@ -179,7 +179,7 @@ In mill-yourself decks that look to win by decking, with [Burning Vengeance](htt
 
 Now just tapping a couple of creatures (even if you can do it twice) usually wouldn't be worth a full card in these types of decks, but the fact that you can easily put [Feeling of Dread](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feeling+of+Dread) into your graveyard with cards like [Armored Skaab](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armored+Skaab), [Ghoulcaller's Bell](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghoulcaller%27s+Bell), or [Dream Twist](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Twist) makes [Feeling of Dread](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feeling+of+Dread) an excellent piece to have in what can be a somewhat puzzling deck.
 
-![](http://media.wizards.com/images/magic/daily/li/li170_card04a.jpg)![](http://media.wizards.com/images/magic/daily/li/li170_card04b.jpg)
+![](https://i.ormos.uk/79/21/792144aaf24181b393d447ec7248eb0beac6a94f72da11272f7a1c41906625be.jpg)![](https://i.ormos.uk/26/c0/26c0a1794f43a03a23793865a1c9435d668f13b1d41c4b73a7a24a33d1badb79.jpg)
 
 [Spider Spawning](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spider+Spawning) is a very reasonable inclusion in an aggressive Green-White deck that needs a way to win if the game goes long.
 
@@ -197,7 +197,7 @@ If you can reliably fill your graveyard with [Forbidden Alchemy](https://web.arc
 
 [Spider Spawning](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spider+Spawning) also has one clear advantage over most traditional victory conditions: You don't need to draw it. If you have [Spider Spawning](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spider+Spawning) in your deck, then you can either draw it or mill it into your graveyard, and you'll be able to assemble a gigantic army of Spiders that can just as easily lock up the board for you while you deck your opponent with your [Curse of the Bloody Tome](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+the+Bloody+Tome) as they can swarm your opponent to death.
 
-![](http://media.wizards.com/images/magic/daily/li/li170_card05a.jpg)![](http://media.wizards.com/images/magic/daily/li/li170_card05b.jpg)
+![](https://i.ormos.uk/dc/3f/dc3f93884963795b066fb39d4b14e4cc6ee788421e953ed55f85295b2a39909c.jpg)![](https://i.ormos.uk/ff/68/ff685cfa79f282ef55c4884a77b459c233e8865298c203d1ae1245a4cbacd8b4.jpg)
 
 I'm going to conclude today's article by drawing attention to a card that players tend to underutilize, even when they're including it in decks that it's perfect for: [Bonds of Faith](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonds+of+Faith).
 

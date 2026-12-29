@@ -125,9 +125,9 @@ Featuring the original art that inspired a generation of *Magic* fans, *30th Ann
 
 We expect that orders in North America will be received this year. If you live in other regions this product is shipped to, it will likely arrive sometime in early 2023. We'll be sharing more details on how the sale will work as we move closer to the sale date of November 28.
 
-![30th Anniversary Edition Display](https://media.wizards.com/2022/images/daily/en_5aw2ZTTSdv.png)
+![30th Anniversary Edition Display](https://i.ormos.uk/45/2c/452cc8f25c1bb4a8b388db297d0445c3495196e316cc9410b156f914b99c77fd.png)
 
-![30th Anniversary Edition Pack](https://media.wizards.com/2022/images/daily/en_LgrDq2dbZu.png)
+![30th Anniversary Edition Pack](https://i.ormos.uk/17/a1/17a15985222f7d5467493f838e0d8d1ebb92782ea0999c6be2c22615fd5addc5.png)
 
 Each display of *30th Anniversary Edition* will contain four packs of pure nostalgia reimagined in a modern context. Each pack contains 15 cards, 13 cards in the modern frame—1 rare, 3 uncommons, 7 commons, and 2 basic lands—plus one basic land in the retro frame, one additional retro frame card, and a token.
 

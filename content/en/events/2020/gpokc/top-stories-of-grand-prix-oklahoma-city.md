@@ -171,7 +171,7 @@ If Lantern made a return, Tron made a resurgence. Eldrazi Tron, Mono-Green Tron,
 
 Zac Elsik did it again. For the second Grand Prix Oklahoma City in a row, the Lantern Control mastermind took on all comers and walked away unbeaten on Day One. The return of Lantern Control came at a perfect time for the first man to find success with it on the tournament scene, debuting it to a Top 16 finish at Grand Prix Charlotte in 2016 before winning Grand Prix Oklahoma City two years ago.
 
-**![](https://media.wizards.com/2017/events/gpokc17/GP_OKC17_Elsik1.jpg)**
+**![](https://i.ormos.uk/11/e7/11e75d29104980dd92a2617e27cd45f98325aebebaea82d0da2f4b74a967d556.jpg)**
 
 Day Two wasn’t kind to Elsik, as he and many other Lantern players fell victim to the slew of Tron decks populating the field. Still, it was a reminder to everyone in the room exactly who the original Lantern end boss was, and Elsik put up a strong defense of his Grand Prix Oklahoma City title.
 
@@ -187,4 +187,4 @@ It was a fitting end to a tournament defined by big mana – and it was equally 
 
 Congrats again to Larry Li, the champion of Grand Prix Oklahoma City!
 
-**![](https://media.wizards.com/2017/events/gpokc17/GP_OKC17_Winner2.jpg)**
+**![](https://i.ormos.uk/41/60/41609208f45a1b1a836964bf65f48c5c6a448576cb62b0969ca539f8e1c6e341.jpg)**

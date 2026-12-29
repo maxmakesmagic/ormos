@@ -953,9 +953,9 @@ sources:
 <tr id="b27-291"><td>Yawgmoth&#x27;s Will</td><td>VMA</td><td>-6</td></tr></tbody></table></div><p><small><a href="#chest-page">Back to top</a></small></p>
 <h2 id="b28">Treasure Chest Avatars</h2>
 <p id="b29">The following Treasure Chest avatars can currently be found in Slot 4. Each has a Relative Drop Rate of 1, with a 2% chance for either to appear, meaning that each has an absolute 1% chance to appear and they will never appear together in the same Treasure Chest.</p>
-<img src="https://media.wizards.com/2018/images/daily/S8B7SNlP0E.png" alt="Sharktocrab Avatar" width="256" height="210">
+<img src="https://i.ormos.uk/14/bf/14bf1e0c2976c6c12469041470ed79aeed910da17dee8ee44ab10744ee3026fe.png" alt="Sharktocrab Avatar" width="256" height="210">
 <p id="b31">Sharktocrab</p>
-<img src="https://media.wizards.com/2018/images/daily/HXgNeI7Qlj.png" alt="Bitey Avatar" width="256" height="210">
+<img src="https://i.ormos.uk/3a/8b/3a8b2285b1a5d0c4baa64e256fa92a9f6d970f2637e095ba400545b4f34c1106.png" alt="Bitey Avatar" width="256" height="210">
 <p id="b33">Bitey the Carrion Imp</p>
 </div>
 <p><a href="/en/articles/treasure-chests/2018/12-05-card-list">← Earlier</a> · <a href="/en/articles/treasure-chests#year-2019">All 2019 lists</a> · <a href="/en/articles/treasure-chests/2019/04-24-card-list">Later →</a></p>

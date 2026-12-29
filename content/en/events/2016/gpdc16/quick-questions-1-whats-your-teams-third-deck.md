@@ -58,22 +58,22 @@ There's scuttlebutt among the players at Grand Prix about how *Oath of the Gatew
 
 But that doesn't always work. Sometimes the pull of the third deck can mess with the stability of the first two. I talked to some teams to find out what they ended up in for that often-elusive “third” deck.
 
-![](http://media.wizards.com/2016/events/gpdc16/gpdc16_qq-1_bbd-nelson-soorani.jpg)  
+![](https://i.ormos.uk/42/a9/42a94fc5136d45e3e44b80f4bca789bd1a7cb67f51f407d3e149b7936d79fffd.jpg)\
 *Brian Braun-Duin, Brandon Nelson, and Shaheen Soorani*
 
 **Brian Braun-Duin, Brandon Nelson, Shaheen Soorani** – “It's a Red/Green Landfall/Aggro/Get-Cha deck.”
 
-![](http://media.wizards.com/2016/events/gpdc16/gpdc16_qq-1_rietzl-williams-sperling.jpg)  
+![](https://i.ormos.uk/25/39/253967c0a8325861b1c3a64f1de15a2133be93ff941178f40ec1d7830c98b71f.jpg)\
 *Paul Rietzl, Dave Williams, and Matt Sperling*
 
 **(4) Paul Rietzl, Dave Williams, Matt Sperling** – “Well, it's ... it's ... look, it's Boros Control, ok?!”
 
-![](http://media.wizards.com/2016/events/gpdc16/gpdc16_qq-1_baeckstrom-spartz-parnell.jpg)  
+![](https://i.ormos.uk/a4/54/a454e1009c5e3846277aa59c2ddea1999b20576d43b5c3004c1cec99e9d3ba6f.jpg)\
 *Andrew Baeckstrom, Gaby Spartz, and Andrew Parnell*
 
 **Andrew Baeckstrom, Gaby Spartz, Andrew Parnell** – “It's a Red ‘Good-stuff' deck. There are a couple good rares; it can get there. I think. I hope.”
 
-![](http://media.wizards.com/2016/events/gpdc16/gpdc16_qq-1_rubin-hayne-sigrist.jpg)  
+![](https://i.ormos.uk/62/2e/622ee534e197030bbd4a10252ecdbfd9d339696719c7e69281b740dcd10dd6bf.jpg)\
 *Steve Rubin, Alexander Hayne, and Mike Sigrist*
 
 **Steve Rubin, (6) Alexander Hayne, and (11) Mike Sigrist** – “*'Third* deck?' Well, one deck has two [Bone Saw](https://web.archive.org/web/20160312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+Saw)s ... It just beat a deck with two [Nissa, Voice of Zendikar](https://web.archive.org/web/20160312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Voice+of+Zendikar); two [Mina and Denn, Wildborn](https://web.archive.org/web/20160312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mina+and+Denn%2C+Wildborn); one [Omnath, Locus of Rage](https://web.archive.org/web/20160312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omnath%2C+Locus+of+Rage). It's really the ‘first' deck.”

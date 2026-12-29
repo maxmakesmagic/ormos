@@ -58,7 +58,7 @@ But for these players, they wouldn't have it any other way. In fact, five of tho
 
 Second-ranked Seth Manfield, fifth-ranked Steve Rubin, twelfth-ranked Andrea Mengucci, and two fourteenth-ranked players, Mike Sigrist and Paulo Vitor Damo da Rosa all took a vacation from testing to play at the Grand Prix. I caught up with all of them to talk Worlds—lessons learned and lessons yet to be learned—and to find out what the heck they are doing here! Shouldn't they be testing or something?
 
-![](http://media.wizards.com/2016/events/gpind16/wc_Worlds---Mike-Sigrist.jpg)  
+![](https://i.ormos.uk/bd/c2/bdc264b6d25a0d8f525d1e6bc5cdd73ba33556e8bca1fded9e720960c4db8724.jpg)\
 *(14) Mike Sigrist: “Wizards flew me here on the way to Seattle.” #WhatAreYouDoingHere?*
 
 Mike Sigrist's car pulled up last to the Worlds station. It wasn't until during the latter half of the Pro Tour *Eldritch Moon* Top 8 that he even knew he was going. But that doesn't mean he wasn't prepared for the eventuality. In short order, he already had a four-man testing team: Hall of Famers Luis Scott-Vargas and Damo da Rosa, and Pro Tour *Eldritch Moon* Top 8 finisher Sam Pardee.
@@ -69,7 +69,7 @@ Talking about why he liked Pardee so much, Sigrist said, “He's just so logical
 
 Though the team is fantastic, there's an irony in the fact that Sigrist's he's not even following the one lesson he learned last time. “The only thing I learned, I didn't do again this year—have a smaller team.”
 
-![](http://media.wizards.com/2016/events/gpind16/wc_Worlds---Steve-Rubin.jpg)  
+![](https://i.ormos.uk/af/30/af3025056d6aa6fe466afb99252e0da99b4f2f4ff0e5ef2e9e344ef01206edd4.jpg)\
 *(5) Steve Rubin: “A little practice never hurt anyone.” #WhatAreYouDoingHere?*
 
 Pro Tour *Shadows over Innistrad* winner Steve Rubin actually took Sigrist's advice that he himself couldn't take. Rubin said, “I did the big-team thing, but I don't think you need it for Worlds.” For this time around, he's just playing a bit with Andrea Mengucci, rather than a regimented team structure. And even much of that is them palling around as friends. “There's a lot of legwork \[without a team\], but you'd end up playing against a lot of your team anyway.”
@@ -86,7 +86,7 @@ Rubin's been practicing hard for Worlds, and for him, this Grand Prix almost see
 
 Unlike last year, all the formats are pretty rehearsed, so Rubin felt much comfortable iterating with just himself and Mengucci.
 
-![](http://media.wizards.com/2016/events/gpind16/wc_Worlds---Andrea-Mengucci.jpg)  
+![](https://i.ormos.uk/75/4d/754de7d1f0690c5f7998162537c8e787c25cc0b1e7cb43aaa6a9d33992e5cb28.jpg)\
 *(12) Andrea Mengucci: “I had nothing to do at home.” #WhatAreYouDoingHere?*
 
 Mengucci however, was not feeling quite as confident with his situation. “Everything I've ever practiced in my life,” he said, “it's going to be so different.” And the players, he said, “They are not only the best, they are the most experienced.” He was worried.
@@ -101,7 +101,7 @@ Trying to sum up how he felt about the whole thing, he tried to translate an Ita
 
 Even describing his time with Rubin playing and testing, he said, “Really we're more buddies. We have fun together, talk about girls and life, you know.” Mengucci is having the time of his life, even though he's nervous as all get-out.
 
-![](http://media.wizards.com/2016/events/gpind16/wc_Worlds--%282%29-Seth-Manfield.jpg)  
+![](https://i.ormos.uk/ce/e8/cee8da3fba1839a96b4ffae703e9a303821a3c96b09e2368f5b8c806def74f5c.jpg)\
 *(2) Seth Manfield: “I just like to play in Magic tournaments.”* *#WhatAreYouDoingHere?*
 
 “Just because Worlds is important to me, doesn't mean that GPs aren't important to me too.” Manfield said to me when I asked him about testing for next week versus competing in this event. The man has had fantastic success on the Grand Prix circuit, so you can't really blame him. This is his home.
@@ -118,7 +118,7 @@ Perhaps this uncertainty came from his anti-climatic performance at the last Pro
 
 “In a way, the last Pro Tour keeps me fighting.”
 
-![](http://media.wizards.com/2016/events/gpind16/wc_gpindianapolis16_%2814%29-Paulo-Vitor-Damo-da-Rosa.jpg)  
+![](https://i.ormos.uk/68/42/68421a8ad85e77bacf6d2765c5342738f2394aaeea7de06159a30a0133f9b8ab.jpg)\
 *(14) Paulo Vitor Damo da Rosa: I'm practicing right now! #WhatAreYouDoingHere?*
 
 “Worlds is great,” were the first words from ten-time Pro Tour Top 8-ing Paulo Damo da Rosa on the subject. “It's super-competitive, but it's also super casual because you personally know everyone.” He was jovial and ready.

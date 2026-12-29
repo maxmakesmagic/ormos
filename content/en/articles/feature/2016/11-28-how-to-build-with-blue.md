@@ -61,7 +61,7 @@ render_recovery:
 ---
 Over the next two weeks, we'll be talking about how to build Standard decks that focus on or draw from each of the five colors. Today, because Editor-in-Chief Blake Rasmussen gets to make these kinds of decisions, we'll be starting with blue. If blue isn't your favorite color or you'd rather start building with white, black, red, or green, stay tuned. We'll have the red and green primers tomorrow, and the black and white ones next Tuesday.
 
-![](http://media.wizards.com/2016/images/daily/HB20161128_Blue.png)
+![](https://i.ormos.uk/28/21/2821c3c42e3c3058cf185b1a5f37379294818609262d04fe2411d9a7a65448fe.png)
 
 # Intro to Blue
 
@@ -123,7 +123,7 @@ Standard has a lot of countermagic. As a rule, it ranges from cheap and narrow e
 
 **Grixis Control**
 
-![](http://media.wizards.com/2016/images/daily/HB20161128_Grixis.png)
+![](https://i.ormos.uk/40/50/40500d365d6b8f436e0ee4bc751baf74ee800ba3f4381a411f99ea1908de7028.png)
 
 Shota Yasooka [used a deck with red, black, and blue to win Pro Tour *Kaladesh*](https://web.archive.org/web/20220926025228/https://magic.wizards.com/en/events/coverage/ptkld/top-8-decklists-2016-10-15). Using the removal and discard provided by red with blue's card draw and countermagic, this deck could wear the opponent down, finishing them off with [Torrential Gearhulk](https://web.archive.org/web/20161128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk) or [Thing in the Ice](https://web.archive.org/web/20161128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thing+in+the+Ice). The current Standard environment has moved on from where it was when Yasooka attained victory. Recent variations of the deck, such as the one below from Shaheen Soorani, utilize the recursion between [Torrential Gearhulk](https://web.archive.org/web/20161128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk), [Goblin Dark-Dwellers](https://web.archive.org/web/20161128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Dark-Dwellers), and [Liliana, the Last Hope](https://web.archive.org/web/20161128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%2C+the+Last+Hope) to add even more staying power in the late game.
 
@@ -203,7 +203,7 @@ Shota Yasooka [used a deck with red, black, and blue to win Pro Tour *Kaladesh*]
 
 **Mono-Blue Summonings**
 
-![](http://media.wizards.com/2016/images/daily/HB20161128_MonoU.png)
+![](https://i.ormos.uk/fa/94/fa9493a242627fea3e8231ceb5963a2cc7e1f450dd1d02c7f710f41e13deb057.png)
 
 Cards like [Engulf the Shore](https://web.archive.org/web/20161128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engulf+the+Shore) reward us for packing as many Islands into our deck as we can. Combine that with many spells that tap and bounce our opponent's permanents, and we are able to delay our opponent for long enough to cast [Metallurgic Summonings](https://web.archive.org/web/20161128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metallurgic+Summonings). Once we untap, we can do things like take an extra turn with [Part the Waterveil](https://web.archive.org/web/20161128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Part+the+Waterveil), netting an extra turn and a 6/6 at the same time! Decks like the one below from Ikuta Masaya prove that even without "hard" removal, blue can delay opponents long enough to do the powerful things it wishes to do.
 

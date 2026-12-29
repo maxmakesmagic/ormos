@@ -91,7 +91,7 @@ While the effect of [Enthralling Victor](https://web.archive.org/web/20170912000
 
 This is what Winona delivered:
 
-![Captivating Crew](https://media.wizards.com/2017/images/daily/c4rd4r7_azwUgQjqxQ.jpg)
+![Captivating Crew](https://i.ormos.uk/7a/aa/7aaa0001936d3642f855367b1259740cc24add698c3294a35ebb5e33875260d5.jpg)
 
 Captivating Crew | Art by [Winona Nelson](https://web.archive.org/web/20170912000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Winona+Nelson%22%5d)
 

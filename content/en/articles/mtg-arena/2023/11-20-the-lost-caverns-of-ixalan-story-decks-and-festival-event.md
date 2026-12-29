@@ -67,7 +67,7 @@ render_recovery:
 ---
 Are you ready to descend into the ancient caves and inner world of Ixalan? Then take these decks to keep you safe! Here are seven 60-card decks themed around the story of *The Lost Caverns of Ixalan*! Make sure to check out these story decks on *MTG Arena* starting on November 23 and try out five of the decks in a head-to-head preconstructed event.
 
-![Huatli, Poet of Unity borderless card art with a stylized Huatli in bright colors with Chimil behind her](https://media.wizards.com/2023/images/daily/splash_lci_huatli_poetofunity.jpg)
+![Huatli, Poet of Unity borderless card art with a stylized Huatli in bright colors with Chimil behind her](https://i.ormos.uk/26/d9/26d9b7565fc02184e8f74b0f5822e6406a85c633ae32b99f81a734d285ce8110.jpg)
 
 Huatli, Poet of Unity | Art by: [Ledania](https://web.archive.org/web/20231120000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+[%22Ledania%22])
 
@@ -81,25 +81,25 @@ Huatli, Poet of Unity | Art by: [Ledania](https://web.archive.org/web/2023112000
 
 <table>&#10;    <tbody><tr>&#10;      <td><strong>Wins</strong></td>&#10;      <td><strong>Rewards</strong></td>&#10;    </tr>&#10;    <tr>&#10;        <td>5</td>&#10;        <td>Huatli, Poet of Unity card style</td>&#10;      </tr>&#10;    <tr>&#10;      <td>4</td>&#10;      <td>Kellan, Daring Traveler card style</td>&#10;    </tr>&#10;          <tr>&#10;      <td>3</td>&#10;      <td>Bringer of the Last Gift card style</td>&#10;    </tr>&#10;          <tr>&#10;      <td>2</td>&#10;      <td>Roaming Throne card style</td>&#10;    </tr>&#10;          <tr>&#10;      <td>1</td>&#10;      <td>Earthshaker Dreadmaw card style</td>&#10;    </tr>&#10;  </tbody></table>
 
-![Earthshaker Dreadmaw borderless card style](https://media.wizards.com/2023/images/daily/lci_storydecks_earthshaker_dreadmaw.png)
+![Earthshaker Dreadmaw borderless card style](https://i.ormos.uk/6b/75/6b75cf08b3503b450a5d3a66ce0d4211498cc2d4e3fb3c14602229f7c666d198.png)
 
 **Earthshaker Dreadmaw** 
 
-![Roaming Throne borderless card style](https://media.wizards.com/2023/images/daily/lci_storydecks_roamingthrone.png)
+![Roaming Throne borderless card style](https://i.ormos.uk/25/8a/258a9c3830e83dd86fe79602f3921b67c65ad3551805dcebcf2d76eae68d8e48.png)
 
 **Roaming Throne** 
 
-![Bringer of the Last Gift borderless card style](https://media.wizards.com/2023/images/daily/lci_storydecks_bringerofthelastgift.png)
+![Bringer of the Last Gift borderless card style](https://i.ormos.uk/08/c0/08c0cdb0fec7470a7b3a3b16786a16cef6a2ec14d593179d0dbd7467405d8ccf.png)
 
 **Bringer of the Last Gift** 
 
-![Kellan, Daring Traveler borderless card style](https://media.wizards.com/2023/images/daily/lci_storydecks_kellandaringtraveler.png) 
+![Kellan, Daring Traveler borderless card style](https://i.ormos.uk/94/d5/94d506240a7b9aea463c937444640fde67b0c5d21314d044984961368adc157d.png)
 
 Kellan, Daring Traveler
 
-![Huatli, Poet of Unity borderless card style](https://media.wizards.com/2023/images/daily/lci_storydecks_huatli_poetofunity.png) 
+![Huatli, Poet of Unity borderless card style](https://i.ormos.uk/2c/a0/2ca028019e4eaf05e1df431ec2cbac627073af39739ffd2699d1809c6f04b2a3.png)
 
-![Roar of the Fifth People borderless card style](https://media.wizards.com/2023/images/daily/lci_storydecks_roarofthefifthpeople.png) 
+![Roar of the Fifth People borderless card style](https://i.ormos.uk/36/49/36497d207493890df338bd92b5fd2f97658a293ad7c20ecd16ee1a60796dd619.png)
 
 Huatli, Poet of Unity // Roar of the Fifth People
 
@@ -109,7 +109,7 @@ Huatli, Poet of Unity // Roar of the Fifth People
 
 ## My Love Language Is Dinos
 
-![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png) ![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)
+![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png) ![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)
 
 (Gruul)
 
@@ -154,7 +154,7 @@ This deck is focused on the new-found connection between Huatli and Saheeli afte
 
 ## One Sun for a Thousand Moons
 
-![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png) ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png)
+![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png) ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png)
 
 (Boros)
 
@@ -200,7 +200,7 @@ Huatli's dear cousin and noble warrior Inti has been lost in the carnage wrought
 
 ## New World, New Friends
 
-![White mana symbol](https://media.wizards.com/2023/images/daily/w.png) ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png) ![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)
+![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png) ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png) ![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)
 
 (Abzan)
 
@@ -249,7 +249,7 @@ Is that Kellan? Yes, it is. The adventuring half-fae has found himself on Ixalan
 
 ## Bad Shrooms
 
-![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png) ![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)
+![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png) ![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)
 
 (Golgari)
 
@@ -296,7 +296,7 @@ The Mycotyrant has awoken, and it is ready to feed! Become one with the fungus a
 
 ## Brazen Buddies
 
-![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png) ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png)
+![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png) ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png)
 
 (Izzet)
 
@@ -348,7 +348,7 @@ What does a pirate live for except for a bountiful pile of treasure? Well, for M
 
 ## Does It Belong in a Museum?
 
-![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png) ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png) ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png)
+![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png) ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png) ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png)
 
 (Jeskai)
 
@@ -396,7 +396,7 @@ At the request of Saheeli, Quintorius Kand has come to Ixalan, testing out his n
 
 ## Fall of the Fanatic
 
-![White mana symbol](https://media.wizards.com/2023/images/daily/w.png) ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png)
+![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png) ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png)
 
 (Orzhov)
 

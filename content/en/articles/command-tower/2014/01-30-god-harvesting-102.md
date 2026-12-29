@@ -350,7 +350,7 @@ render_recovery:
 ---
 We're just over a week away from the *Born of the Gods* release (with [Prereleases happening worldwide this weekend](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments)!) and I couldn't be more tickled. Sweet new Gods, inspired new cards, new tributes to one of my favorite multiplayer mechanics, and even some new ways to bestow action for my [pauper cube](http://thepaupercube.wordpress.com/) are all there. 
 
-![](http://media.wizards.com/images/magic/daily/ct/2014/ct_wk04_284_cardart_spirefulreturned.jpg) 
+![](https://i.ormos.uk/92/b0/92b0564cc5a8f9d48f84f838f802b2d2f20ab223b9d1f8f9dc52168e1a40b2ba.jpg)
 
 Spiteful Returned | Art by [Raymond Swanland](https://web.archive.org/web/20140130000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22raymond%20swanland%22])
 
@@ -497,7 +497,7 @@ While playing plenty of staples is something some of you don't enjoy, I find it'
 
 For me, it's why I find Trostani, Selesnya's Voice so different from Rhys the Redeemed in a dedicated token deck: Rhys punches way above his 1/1 stature. 
 
-![](http://media.wizards.com/images/magic/daily/ct/2014/ct_wk04_284_rhyspunchingtrostani.jpg) 
+![](https://i.ormos.uk/1b/7b/1b7b8f8afe4ca78fc83b3c92cef832342ccceabbb17a547ae011fc0975eaeb58.jpg)
 
   
 
@@ -633,7 +633,7 @@ There's plenty of staples to be had in Archie's deck, but the angle here is clos
 
 Landfall makes its case loud and clear here, too, as chaining creatures into lands into bonus effects is what can be best described as a "value train" for us, although "bountiful harvest" would be an acceptable on-flavor alternative.
 
-![](http://media.wizards.com/images/magic/daily/ct/2014/ctwk04_284_cardart_bountifulharvest.jpg) 
+![](https://i.ormos.uk/fe/c2/fec2e10911d65eeb35404ad4c3a7f14a76e83acd6e3fb6ec1d52f1bd437dbc73.jpg)
 
 Bountiful Harvest | Art by [Jason Chan](https://web.archive.org/web/20140130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Jason+Chan%22])
 
@@ -918,14 +918,14 @@ Join us next week when we look at some things that just didn't pan out. See you 
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Prerelease_Details_Static.png)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) [![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Prerelease_Minisite_Static.png)](https://web.archive.org/web/20140226043751/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods) 
+[![](https://i.ormos.uk/d9/de/d9dee39340c1dc658c44fc61577d474844a91b5dde7e5c35b47ae251695e364d.png)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) [![](https://i.ormos.uk/c7/28/c728dcc2b8b938d3c2486c7d9fdfe8b3ad02f9f69fd4e61ab041f724a5ed8bac.png)](https://web.archive.org/web/20140226043751/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)
 
   
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

@@ -56,7 +56,7 @@ Yesterday, 47 players went undefeated in their first draft. Today, six of them w
 
 # Raymond Perez, Jr.
 
-![](http://media.wizards.com/2017/events/ptakh/Raymond-Perez-Jr.jpg)
+![](https://i.ormos.uk/fc/d4/fcd408c8150450822fd76dc961972c86d913545e57c79e02218e89bd3c5e490b.jpg)
 
 2013–14 Rookie of the Year Raymond Perez, Jr., currently a Silver pro on team Hotsauce Games, believed in getting as many Limited reps as possible, and he had taken advantage of the early release on *Magic Online* by doing close to 50 drafts before the Pro Tour. But a 3-0 draft was unusual for him: "On *Magic Online*, I 3-0'd only three times!"
 
@@ -70,7 +70,7 @@ After Round 11, with five Standard rounds to go, Perez was 9-2.
 
 # Josh McClain
 
-![](http://media.wizards.com/2017/events/ptakh/Josh-McClain.jpg)
+![](https://i.ormos.uk/71/91/7191cbe0368dd4f2f80c62b1ac0b3ed859897d46d0011b2d1d8a8b57cc834fe8.jpg)
 
 Like Perez, Gold-level pro Josh McClain had done a lot of drafts on *Magic Online*. "I think I did about 35. I did way more than normal because of the early \[*Magic Online*\] release. The early release was very significant in why I did so well. Way more reps than I usually do."
 
@@ -86,7 +86,7 @@ After Round 11, with five Standard rounds to go, McClain was 7-3-1.
 
 # Eric Froehlich
 
-![](http://media.wizards.com/2017/events/ptakh/Eric-Froehlich.jpg)
+![](https://i.ormos.uk/7a/e0/7ae051905ab51b8471970250124df816165e9f23b154458c85cc5876f4f306ee.jpg)
 
 Pro Tour Hall of Famer Eric Froehlich, a member of team Channel Fireball Ice, didn't do as many drafts as others did in preparation for the Pro Tour, but he still got close to 20 total.
 
@@ -100,7 +100,7 @@ After Round 11, with five Standard rounds to go, Froehlich was 10-1, in prime po
 
 # Marc Tobiasch
 
-![](http://media.wizards.com/2017/events/ptakh/Marc-Tobiasch.jpg)
+![](https://i.ormos.uk/09/11/091169a0dd7fe50e26e7fb22c90fc8f2b33fe604734fafee912aead69acb4335.jpg)
 
 The next 6-0 drafter was Germany's Marc Tobiasch, a Silver-level pro on team EUreka who is well-respected on the European Grand Prix circuit.
 
@@ -116,7 +116,7 @@ After Round 11, with five Standard rounds to go, Tobiasch was 9-2.
 
 # Ken Yukuhiro
 
-![](http://media.wizards.com/2017/events/ptakh/Ken-Yukuhiro.jpg)
+![](https://i.ormos.uk/f6/5d/f65df9a453b9f281d6e8d2f82060b8d0479a143dec1a206a9e7a03194728cfa0.jpg)
 
 Team Musashi's Ken Yukuhiro, a Gold-level pro with two Pro Tour Top 8s to his name, preferred to draft with paper cards. He had done about 20 *Amonkhet* drafts before the Pro Tour, but none of those had been on *Magic Online*.
 
@@ -130,7 +130,7 @@ After Round 11, with five Standard rounds to go, Yukuhiro was 9-2.
 
 # Daniel Gräfensteiner
 
-![](http://media.wizards.com/2017/events/ptakh/Daniel-Grafensteiner.jpg)
+![](https://i.ormos.uk/67/ca/67cae702ab2b9f64630526cf3b0673a44bd958fe6468b9ec9e50f35fdaddb76c.jpg)
 
 The last 6-0 drafter was Germany's Daniel Gräfensteiner, a Silver-level pro who had won the 2014 Team Grand Prix in Barcelona alongside his brother, Tobias Gräfensteiner, and Christian Seibold.
 

@@ -185,7 +185,7 @@ Hello and welcome to the latest installment of Perilous Research, DailyMTG.com's
 
 Let's start by talking about the changes to Pauper. Pauper is a Constructed format played primarily on **Magic Online**. Players can use any common cards available on **Magic Online** to construct their decks. The Pauper format has, at times, been one of the most interesting Constructed formats available. Oftentimes, it feels like one is playing some crazy Limited/Vintage hybrid format. The format has grown with the **Magic Online** community, but the interactivity of the games suffered over the last couple years. The Storm decks that finished with Empty the Warrens and Grapeshot were becoming oppressive and Infect decks with access to Invigorate were ending games of Pauper before there was any game to be played. Empty the Warrens, Grapeshot, and Invigorate were all removed from the format via bannings that took place on January 28. This is huge for the Pauper community. Pauper is a great format to begin playing **Magic Online** Constructed; the events have real prize support and the decks are usually easy to acquire for newer **Magic Online** players. A lot of people are beginning to wonder what decks are viable after the latest round of bannings. Let's take a look at some of the decks without Grapeshot, Empty the Warrens, or Invigorate that have performed well in the most recent Pauper events. 
 
-![](http://media.wizards.com/images/magic/daily/pr/pr232_pauperbanned.jpg) 
+![](https://i.ormos.uk/fb/dd/fbddba4edcebe385ee19987b6761aa64b8c0d415d472e581d8634c470bf79954.jpg)
 
  *Empty the Warrens, Grapeshot, Invigorate* 
 
@@ -517,6 +517,6 @@ Next week, we'll take a look at the latest Modern results and see what kind of d
 
 Knowledge is Power!
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_LeagueBegin_Top.jpg) 
+![](https://i.ormos.uk/58/47/58470080f4f37628a62654426ee84f80fffd13d9710c895a9f80c1b4b33bc6e4.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_LeagueBegin_LeftOfButton_01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_LeagueBegin_Button_01_Static.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_LeagueBegin_RightOfButton_01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_LeagueBegin_Bottom_Static.jpg)](https://web.archive.org/web/20140218213728/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/gatecrash)
+![](https://i.ormos.uk/04/72/0472ff157b8c2b2d04afd68aad7ac929ab095b3a19afd3a9def12ab9ec332fc6.jpg) [![](https://i.ormos.uk/80/57/8057cf7826dcaebfedfc424d0ca1d97583af6336bf73b419bb37b79b7ed91407.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](https://i.ormos.uk/c9/34/c93401220a1d1d8c9fa965bd9b6cc8e03a229789ca11e8f56b6a8fb130404d5d.jpg) [![](https://i.ormos.uk/a2/52/a252156a2a8660c3600551aa26fd405a6d8c876d5f3005b267dcdefdbbeb37f3.jpg)](https://web.archive.org/web/20140218213728/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/gatecrash)

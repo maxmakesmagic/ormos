@@ -75,7 +75,7 @@ Damo da Rosa's first Pro Tour came in 2006, and it marked the beginning of a car
 
 Together, Rubin and Damo da Rosa have nine Pro Tour Top 8s and 25 Grand Prix Top 8s. To these impressive stats they were presented the opportunity to add one more Top 8 if the matches—and the tiebreakers—are in their favor.
 
-![](http://media.wizards.com/2017/events/ptaer/r16_damodarosa_rubin.jpg)  
+![](https://i.ormos.uk/84/f9/84f9ab5935bb913fd90ee2e9a7847480b777cbf4bec1ae24b76d79cc00065b01.jpg)\
 *The two titans of professional Magic had slight chances at a Top 8 with a win, as they clashed in the final round of swiss.*
 
 # The Games
@@ -86,7 +86,7 @@ An untapped [Concealed Courtyard](https://web.archive.org/web/20170204000000/htt
 
 On his third turn, Rubin began to apply pressure to Damo da Rosa's life total, casting a [Rishkar, Peema Renegade](https://web.archive.org/web/20170204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rishkar%2C+Peema+Renegade), putting a counter on the Scrounger, and attacking for 4. Damo da Rosa answered by casting a [Thraben Inspector](https://web.archive.org/web/20170204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thraben+Inspector) and a [Scrapheap Scrounger](https://web.archive.org/web/20170204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger), which let him crew the [Heart of Kiran](https://web.archive.org/web/20170204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran) and attack for his own 4 points of damage.
 
-![](http://media.wizards.com/2017/events/ptaer/r16_damodarosa.jpg)  
+![](https://i.ormos.uk/10/d0/10d096bf7114d3d5eccd41f1be1673b43247894f4dc89358e813a26fdc8c6e04.jpg)\
 *Damo da Rosa stands above many as one of the game's very best players, only rivalled by Jon Finkel and Kai Budde in that debate.*
 
 Both players contemplated their turn four plays, searching for how to best develop their board in what was becoming a quick race with the chance to turn in either of their favors.
@@ -105,7 +105,7 @@ On turn five, at 1 life, Damo da Rosa cast another [Thraben Inspector](https://w
 
 Players' eyebrows furrowed as they rifled through their sideboards and selected the cards they need to make a final leap for the Top 8. Teammates, finished with matches, began to pace along the perimeter of the feature match area.
 
-![](http://media.wizards.com/2017/events/ptaer/r16_rubin.jpg)  
+![](https://i.ormos.uk/c5/9e/c59e596cceafb6f4e874102e649c150c8eb5cd8fac8b302d3a363e19f65e0a15.jpg)\
 *The long-time competitor Ben Rubin fought as he strived to stave off elimination in the final round of swiss.*
 
 Rubin again took the play, and again took a mulligan to six. His scry moved a card from top to bottom.

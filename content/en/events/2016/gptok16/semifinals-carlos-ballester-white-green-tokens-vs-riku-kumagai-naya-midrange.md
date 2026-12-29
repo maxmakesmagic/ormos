@@ -80,7 +80,7 @@ While it would seem like Kumagai's in trouble, he actually wasn't. A timely (mai
 
 That was an excellent, excellent comeback, and from that point onward it was all downhill for Ballester. Kumagai summoned [Nissa, Vastwood Seer](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Vastwood+Seer), which promptly transformed into [Nissa, Sage Animist](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Sage+Animist) to create Ashaya, the Awoken World.
 
-![](http://media.wizards.com/2016/events/gptok16/gpNagoya16_TOP8_SFCarlos.jpg)  
+![](https://i.ormos.uk/73/49/734947aec936c12fc3bbdade1bd56ea03f95db1d9415b0cfec9cdfc11bc2206a.jpg)\
 *Ballester attempts to wrestle his way to a win.*
 
 However, Ballester could still win if Kumagai made a mistake. Using [Secure the Wastes](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Secure+the+Wastes) for 6 Soldier tokens, Ballester attacked with his entire team. However, Kumagai wasn't about to throw the game away. Blocking very carefully and ensuring that as little damage slipped through as possible, he was able to simply counterattack for the win.
@@ -93,7 +93,7 @@ Despite being on the draw, Kumagai led with [Sylvan Advocate](https://web.archiv
 
 Things promised to change once Ballester passed his fifth turn with all his mana untapped. Kumagai could smell the Avacyn from a mile away and was ready with [Stasis Snare](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis+Snare) when it appeared.
 
-![](http://media.wizards.com/2016/events/gptok16/gpNagoya16_TOP8_SFKumagai.jpg)  
+![](https://i.ormos.uk/75/18/7518d26f0e525a3d88f85fd70d7081f884c3297b93cbba51790811880f6edd7b.jpg)\
 *Kumagai presses the advantage and pressures the Planeswalkers.*
 
 Unfortunately, things went horribly awry for Ballester, since he started to become land-flooded. As I peeked over his shoulder, he still had three lands in his hand to go with the seven on the board, in addition to an irrelevant [Clip Wings](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clip+Wings).

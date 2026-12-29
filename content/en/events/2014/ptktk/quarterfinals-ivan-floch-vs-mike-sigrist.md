@@ -73,7 +73,7 @@ It was enough to give Sigrist's deck an edge against much of the field, and Floc
 
 "We practiced the match last night. I was winning 30 percent of the games," Floch admitted sheepishly before the match.
 
-![](http://media.wizards.com/2014/events/ptktk/qf_floch_sigrist.jpg)
+![](https://i.ormos.uk/18/a4/18a4092038b8b072c10362e7194b3a7e51149fac9b812d1f5a61bd83cf6eb6ab.jpg)
 
 *5th-ranked Ivan Floch knew his Quarterfinals match against Mike Sigrist was going to be tough to win his way out of. But the Pro Tour winner was ready to put up a fight.* 
 
@@ -85,7 +85,7 @@ Floch knew he needed to catch some breaks to take the match, and that's exactly 
 
 Just like that, Floch had stripped Sigrist's hand of threats, and the way looked clear for him to hold on with counterspells and eventually take over with the [Prognostic Sphinx](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prognostic+Sphinx) in his hand. 
 
-![](http://media.wizards.com/2014/events/ptktk/qf_floch.jpg)
+![](https://i.ormos.uk/3c/d1/3cd11ac2e8f75fea1102f93cadf275ca9e97ecab3573ff3cd63c4d24083b51b2.jpg)
 
 *Floch looks to navigate his way through the uphill battle.* 
 
@@ -99,7 +99,7 @@ A second [Prognostic Sphinx](https://web.archive.org/web/20141013000000/http://g
 
 Things got off to a faster start in the second game, with [Rakshasa Deathdealer](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakshasa+Deathdealer) appearing on turn 2 for Sigrist. While it met a [Hero's Downfall](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) on Floch's turn, that meant the defending champion was unable to counter the follow-up [Herald of Torment](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herald+of+Torment) from the American. 
 
-![](http://media.wizards.com/2014/events/ptktk/qf_sigrist.jpg)
+![](https://i.ormos.uk/ab/fb/abfb5287dd56243eb11d7631d1878d653b10fcfb6fc1dd4477a670aa3f542fd8.jpg)
 
 *Sigrist comes out of the gates early, backed by some of Abzan's solid mid-game threats should his early options be answered.* 
 

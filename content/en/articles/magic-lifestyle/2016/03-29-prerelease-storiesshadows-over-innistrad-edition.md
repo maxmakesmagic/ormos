@@ -92,11 +92,11 @@ At [Grinning Goblin Comics and Games](https://www.facebook.com/GrinningGoblinCom
 
 Camaraderie and friendship are central to Grinning Goblin's events. "We like to build friendships and relationships with our customers and players," Jessica said. "We're kinda like *Cheers*!"
 
-![](http://media.wizards.com/2016/images/daily/ML201603_GG2.jpg)
+![](https://i.ormos.uk/2d/d2/2dd2a5cd09fd1442fae286b5e8ed8bfc3060e20aaea89ac52fbc088621acbbb8.jpg)
 
 This focus on community and creating great player experiences is apparent in one of Grinning Goblin's more unique Prerelease traditions: a potluck. In keeping with *Oath of the Gatewatch*'s Two-Headed Giant theme, "The Goblin supplied Planeswalker Punches and our super-awesome players supplied their favorite food pairings and combinations," Jessica said. "We had all kinds of items, from homemade french fries and salt to peanut butter and jelly–stuffed biscuits topped with chocolate covered bacon and powdered sugar, to chicken teriyaki to Butterfinger cheesecake!"
 
-![](http://media.wizards.com/2016/images/daily/ML201603_GG1.jpg)
+![](https://i.ormos.uk/77/09/770956d38edc023377bc5511b5b80512bd652128deb2fe019a26a9441850ebfc.jpg)
 
 In the spirit of *Magic* competition, there was also a prize—a one-of-a-kind Goblin potluck apron—awarded to the potluck champion.
 
@@ -110,11 +110,11 @@ At the Prerelease, "All players—experienced and newcomers—are in high spirit
 
 Atanas worked hard to make the store's *Oath of the Gatewatch* Prerelease appropriately ominous. "I worked with fluorescent lamps and other such materials to create a handmade model of a hedron," Atanas said. "Production took me three days of work, and I managed to keep it a secret until the day of Prerelease. On the day, each participant took a Prerelease pack from those available. Then, accompanied with appropriate music in apocalyptic style we "activated" the hedron, which glowed white and blue over the 'field of battle.'"
 
-![](http://media.wizards.com/2016/images/daily/ML201603_Pulsar-Hedron.jpg)
+![](https://i.ormos.uk/09/a9/09a9046ceb099eae1b7c6959c0877d225c3aaa12c263464b6e26b9fcf94f2931.jpg)
 
 [Tabletop Game Shop](http://www.tabletopgameshop.co.uk/) turned their store in Burnley, Lancashire, England into Zendikar for the *Oath of the Gatewatch* Prerelease, including walls and floors turned into iridescent bismuth by Kozilek and his brood. Transforming the store was so much fun that all three of their locations—Burnley, Chester, and Colne—are taking their *Shadows over Innistrad* decoration inspiration from three iconic Innistrad locations: Thraben Cathedral, Stitcher's Lab, and Markov Manor. (You might recognize those as the three locations from [Wizards' *SOI* kickoff event](/en/articles/feature/2016/03-08-shadows-over-innistrad-weekend-experience-recap) a few weeks ago.)
 
-![](http://media.wizards.com/2016/images/daily/ML201603_TTGS1.jpg)
+![](https://i.ormos.uk/5b/7f/5b7f2c38d18fe904d4693d06cf9a5360d0c1281863fcb6d99cf4b53fa94ef2f1.jpg)
 
 "Everyone is getting very excited for the Prerelease," said Kathryn Adams of Tabletop Game Shop. "Older players are excited to be going back to Innistrad, whereas newer players are excited by the Vampires, Werewolves, and of course the mysterious storyline."
 
@@ -122,7 +122,7 @@ As with Grinning Goblin and Pulsar Games, creating a memorable and enjoyable exp
 
 The same is true at [Adventure Games & Hobby](https://www.facebook.com/Adventure-Games-Hobby-447565291962307/) in Oshkosh, Wisconsin. "Our store is special because we put a lot of emphasis on our gaming space," said Charlene Alecos, one of the store's co-owners. "We really wanted to make sure that our store had an open and inviting atmosphere where gamers of all skill levels would feel welcome."
 
-![](http://media.wizards.com/2016/images/daily/ML201603_AG2.jpg)
+![](https://i.ormos.uk/b0/1f/b01f59426ac2ca58df5844db0cbc972835e53c35a8a9442aea2a58e81c52695a.jpg)
 
 Players at Adventure Games aren't immune to this season's particularly flavorful approaching Prerelease. "During the Prerelease weekend, the store is bursting with excitement and energy," said Charlene. "We see the community really come together and forget everything else, as they immerse themselves into an entirely different world, even if only for a few hours. Vampires and Werewolves have captured people's imaginations for over a century, and that doesn't look like it's going to change anytime soon."
 

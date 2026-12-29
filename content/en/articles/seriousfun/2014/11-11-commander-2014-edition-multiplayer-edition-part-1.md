@@ -74,7 +74,7 @@ Not surprisingly, there are quite a few in a *Commander* product, so this is goi
 
 # The Offering Cycle
 
-![](http://media.wizards.com/2014/images/daily/cardcycle_C14offerings.jpg)
+![](https://i.ormos.uk/f8/2e/f82e3eca6ca8413e31920c93380958a05b6fe55e18796b7d2647e962d4f49a1a.jpg)
 
 *[Benevolent Offering](https://web.archive.org/web/20141111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Benevolent+Offering), [Intellectual Offering](https://web.archive.org/web/20141111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intellectual+Offering), [Infernal Offering](https://web.archive.org/web/20141111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infernal+Offering), [Volcanic Offering](https://web.archive.org/web/20141111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Offering), and [Sylvan Offering](https://web.archive.org/web/20141111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Offering)* 
 

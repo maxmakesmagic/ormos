@@ -96,7 +96,7 @@ render_recovery: []
 
  
 
-![](http://media.wizards.com/2014/images/daily/cardart_sandsteppecitadel.jpg)
+![](https://i.ormos.uk/7a/27/7a27975a4903684f9dab6e88b1bd82c99066ea001718fe15d84c1e0496acf27e.jpg)
 
 Sandsteppe Citadel | Art by [Sam Burley](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Sam+Burley%22%5d)
 
@@ -120,7 +120,7 @@ The patrol marched on, more quietly now as they slowly approached the distant sm
 
  
 
-![](http://media.wizards.com/2014/images/daily/cardart_plains_bradley.jpg)
+![](https://i.ormos.uk/05/38/05384432622f2a29359d7a353b30c93f900121af0c0cdba6ec930a44b297b0bd.jpg)
 
 Plains | Art by [Noah Bradley](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Noah+Bradley%22%5d)
 
@@ -148,7 +148,7 @@ The hordechief dropped the goat bone he had just stripped of its meat and chugge
 
  
 
-![](http://media.wizards.com/2014/images/daily/cardart_raidersspoils.jpg)
+![](https://i.ormos.uk/3b/55/3b55e2c000041ef93487ab5b5dfafc7d7dd406ca5133dff3b4120ff79c9af926.jpg)
 
 Raiders' Spoils | Art by [Wayne Reynolds](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Wayne+Reynolds%22%5d)
 
@@ -206,7 +206,7 @@ His men murmured consent. *I am afraid*, he thought, *but I must remain steadfas
 
  
 
-![](http://media.wizards.com/2014/images/daily/cardart_watcheroftheroost.jpg)
+![](https://i.ormos.uk/12/d3/12d360a67afe0e0c36f912fab9d355c7b34722832cabe74060cd249939712052.jpg)
 
 Watcher of the Roost | Art by [Jack Wang](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jack+Wang%22%5d)
 
@@ -228,7 +228,7 @@ The hordechief stood up and brushed crumbs and gristle from his belly.
 
  
 
-![](http://media.wizards.com/2014/images/daily/cardart_marduwarshrieker.jpg)
+![](https://i.ormos.uk/55/29/55290d6a0e163ce03b6fb04827ea7691ddcc893b9424d4e310be486c960f260f.jpg)
 
 Mardu Warshrieker | Art by [Yefim Kligerman](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Yefim+Kligerman%22%5d)
 
@@ -262,7 +262,7 @@ The quartermaster tentatively reached her hand toward the leader, who quickly sn
 
  
 
-![](http://media.wizards.com/2014/images/daily/cardart_valleydasher.jpg)
+![](https://i.ormos.uk/27/b1/27b10443a98ec0e43328f3915f2d581d97312f75886f21c1d7a7955211305f7d.jpg)
 
 Valley Dasher | Art by [Matt Stewart](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Matt+Stewart%22%5d)
 
@@ -294,7 +294,7 @@ The first lieutenant looked at the other men, pleased.
 
  
 
-![](http://media.wizards.com/2014/images/daily/cardart_chiefofthescale.jpg)
+![](https://i.ormos.uk/51/f8/51f86ba96778653f41464e0fde537372f8eb5f3ffea954237d3f872d8f9c7180.jpg)
 
 Chief of the Scale | Art by [David Palumbo](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22David+Palumbo%22%5d)
 
@@ -328,7 +328,7 @@ But this was the way of the Mardu. The strong survive. And the clan was strong. 
 
  
 
-![](http://media.wizards.com/2014/images/daily/cardart_marduascendancy.jpg)
+![](https://i.ormos.uk/54/26/542607b1439699add3c1d20cc6b44fa5fb8f7c2eb0b4e22350058fa3b5110e17.jpg)
 
 Mardu Ascendancy | Art by [Jason Chan](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jason+Chan%22%5d)
 
@@ -354,7 +354,7 @@ The krumar hurried to fulfill the captain's orders.
 
  
 
-![](http://media.wizards.com/2014/images/daily/cardart_takeuparms.jpg)
+![](https://i.ormos.uk/8d/84/8d84e6594bfcb3eec4c4833bcddac6fd9dd82bf05cf4187a0b057c459e846e7c.jpg)
 
 Take Up Arms | Art by [Craig J Spearing](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Craig+J+Spearing%22%5d)
 
@@ -382,7 +382,7 @@ The Mardu horde picked up speed as the oasis came into view. Only a few miles of
 
  
 
-![](http://media.wizards.com/2014/images/daily/cardart_rushofbattle.jpg)
+![](https://i.ormos.uk/06/50/06500d26950ad422ecc2a3a13048cd6bd48b027392586421a1380837e394fd53.jpg)
 
 Rush of Battle | Art by [Dan Scott](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Dan+Scott%22%5d)
 
@@ -414,7 +414,7 @@ He rose in his saddle just in time to see the tower of the Abzan siege elephant 
 
  
 
-![](http://media.wizards.com/2014/images/daily/cardart_ivorytuskfortress.jpg)
+![](https://i.ormos.uk/69/dd/69ddacdcf23290f4df1cb6233cfa94d162ae69b4d9d3c72dd34d91d496406a76.jpg)
 
 Ivorytusk Fortress | Art by [Jasper Sandner](https://web.archive.org/web/20141112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jasper+Sandner%22%5d)
 

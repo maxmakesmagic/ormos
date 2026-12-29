@@ -89,7 +89,7 @@ The tournament hall opens to spectators on Friday and Saturday at 8 a.m., and re
 
 On Sunday, the feature match area may be closed off, but you can watch the Top 8 battle it out on the official Pro Tour *Magic 2015* stream on the big screen, as a projector and seating will allow you to watch *Magic* at its biggest and best. The hall is open Sunday, from 8:30 a.m. until 7 p.m. Stop by, watch some *Magic*, and you may just have the chance to cheer for the game-changing plays alongside game's greatest!
 
-![](http://media.wizards.com/images/magic/daily/features/2014/feat20140715_spectator_sunday.jpg)
+![](https://i.ormos.uk/6f/c2/6fc2307ae3d4a3c36cde63cf94fabb4739d1c0b9626610685a48e3b53e2b2787.jpg)
 
 Come watch the Top 8 of Pro Tour *Magic 2015* as it unfolds, and you may even have a chance to cheer on the big plays of the game with some of the game's greatest.
 
@@ -114,13 +114,13 @@ Looking to commemorate your visit to Pro Tour *Magic 2015*? Our merchandise boot
 
 It's also the place to go if you'd like to pick up this event-exclusive playmat.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/feat20140715_mat.png)
+![](https://i.ormos.uk/df/80/df80784661e639715fc21cf39c658188a25ba0d5c6eca5089a159246eab8c875.png)
 
 This limited-edition exclusive playmat is only available at Pro Tour *Magic 2015*!
 
 The merchandise booth is also where you can pick up this cute little limited-edition fella: a limited-edition Pop! Garruk vinyl figure.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/feat20140715_garruk.jpg)
+![](https://i.ormos.uk/83/b3/83b38763ed4d8ceaf4f5321441daa69ff9a66e1fb181579d9bd14cac59e59a71.jpg)
 
 Awww. He's all veiny and corrupted by The Chain Veil. Isn't that adorable?
 

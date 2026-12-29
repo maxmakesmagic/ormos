@@ -120,7 +120,7 @@ I gain priority, and elect to not respond to my own spell. I pass priority. If m
 
 However, in this case, my opponent casts [Anticipate](https://web.archive.org/web/20171201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anticipate) in response.
 
-![](https://media.wizards.com/2017/images/daily/BB20171130_Stack01.png)
+![](https://i.ormos.uk/29/2a/292aeb08f1dcb24b182348d3a62fa63daf813d5f96b22f7a5753144b8a1633ef.png)
 
 I pass priority. My opponent passes priority. [Anticipate](https://web.archive.org/web/20171201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anticipate) happens.
 
@@ -158,7 +158,7 @@ My Bear becomes a 6/6, [Lightning Bolt](https://web.archive.org/web/201712010000
 
 That is a pretty tremendous difference!
 
-![](https://media.wizards.com/2017/images/daily/BB20171130_Bear.png)
+![](https://i.ormos.uk/2a/6d/2a6df0a7134926d92c63dc83faaf65149ce5adea6778011976d30c44404d7939.png)
 
 Sometimes in situations like this, neither player will cast either spell for fear of the unfavorable situation happening. Remember, the last player to do something generally has the power.
 
@@ -170,7 +170,7 @@ Here's a pretty common question: Which kinds of cards and abilities use the stac
 
 Pretty much any spell you cast, non-mana activated ability you use, or triggered ability you play is going to use the stack in exactly the same way as described above. Whether you're casting [Walking Corpse](https://web.archive.org/web/20171201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Corpse), activating [Captivating Crew](https://web.archive.org/web/20171201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captivating+Crew), or triggering [God-Pharaoh's Gift](https://web.archive.org/web/20171201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=God-Pharaoh%27s+Gift), they all use the stack.
 
-![](https://media.wizards.com/2017/images/daily/BB20171130_Triggers.png)
+![](https://i.ormos.uk/14/d4/14d4c40a18497e9733d21217238e212f507240ccc442cefd943858bed40c0885.png)
 
 For reference, an activated ability uses the template COST: Effect. Look for the colon. A triggered ability generally starts with "At," "When," or "Whenever."
 

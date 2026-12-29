@@ -72,7 +72,7 @@ Standard Alternates: Woo Cho Jeong for South Korea, and captain Marios Angelopou
 
 The Sidisi Whip and Black-Green Constellation decks were graveyard value decks that leveraged [Whip of Erebos](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos) to great effect. Mardu Midrange relied on token production, [Butcher of the Horde](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+the+Horde), and Planeswalkers like [Sorin, Solemn Visitor](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%2C+Solemn+Visitor) to overtake opponents. Temur Midrange used mana creatures like [Elvish Mystic](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) to power out early Polukranos, Word Eaters and more, while Mono-Red Aggro got the job done quickly, but efficiently.
 
-![](http://media.wizards.com/2014/events/2014WMC/qf_greece_korea.jpg)
+![](https://i.ormos.uk/7f/aa/7faaa709791df4d1b6dcf41458be62967b37f19eedcd02f90e9d7787ceeee813.jpg)
 
 *While Greece sought glory in their first team world event Top 8 since 2008, South Korea was looking to make their first Top 8 representation a memorable one.* 
 
@@ -86,7 +86,7 @@ The battle in Seat B was wrapped next, and the Mardu deck for South Korea fared 
 
 In the second game, and early [Hornet Nest](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Nest) for Chronopoulos was a pest for Nam. With [End Hostilities](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=End+Hostilities) and too many lands in hand, Nam was content to let Chronopoulos build up his battlefield first. Eventually pulling the trigger when [Savage Knuckleblade](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Knuckleblade) appeared, Nam played Chandra, Pyromancer to begin playing cards from his library: [Chained to the Rocks](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chained+to+the+Rocks), [Battlefield Forge](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlefield+Forge), and more appeared. Joined by [Sorin, Solemn Visitor](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%2C+Solemn+Visitor), Nam's cards provided all the work he needed, and the flying vampires from Sorin were the threats that earned Nam South Korea's tying point.
 
-![](http://media.wizards.com/2014/events/2014WMC/qf_greece.jpg)
+![](https://i.ormos.uk/e8/bd/e8bd7805c49394536d638b2060a1c07ee66daab6fef59083135d6c6310d0b9af.jpg)
 
 *Team Greece was oft underestimated this weekend, but not anymore.* 
 
@@ -102,7 +102,7 @@ The entirety of team South Korea huddled around Joo, while most of Greece remain
 
 Five lands was an awkward spot for Rozakeas, holding [Elspeth, Sun's Champion](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion). [Butcher of the Horde](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+the+Horde) was the play instead and South Korea had to pause again. [Courser of Kruphix](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) came down, netting life from the land on top of the library and showing another [Doomwake Giant](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomwake+Giant) on the way. The one in Joo's graveyard was Whipped into action, pulling him up to 11 life.
 
-![](http://media.wizards.com/2014/events/2014WMC/qf_korea.jpg)
+![](https://i.ormos.uk/45/35/45353c59df70e1e07257df078ecc4e7a288e481244f55cc2dadb0e15e1c2b34d.jpg)
 
 *The quarterfinals now done to just one match, Team South Korea crowded around their teammate to provide support.* 
 
@@ -116,7 +116,7 @@ Joo had defeated Elspeth but was still hovering at just 11 life. [Goblin Rabblem
 
 In Rozakeas's hand waiting [Chained to the Rocks](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chained+to+the+Rocks) and [Anger of the Gods](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger+of+the+Gods). Rozakeas Chained Polukranos up, gave lifelink to the Butcher by sacrificing Gobble Rabblemaster, and brought forth the [Anger of the Gods](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger+of+the+Gods) to put Joo back down to 1 life. [See the Unwritten](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=See+the+Unwritten) for Oh saw nothing, and [Butcher of the Horde](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+the+Horde) sent everyone to the decisive final game, now moved under the feature match stage lights.
 
-![](http://media.wizards.com/2014/events/2014WMC/qf_stage.jpg)
+![](https://i.ormos.uk/65/8b/658b588efb0f14ceac06016c619f50f747780ebc8e1f0b72ae8fb66115e4edda.jpg)
 
 *As the definitive last game of the quarterfinals, the match between Greece and South Korea was moved under the cameras and lights.* 
 
@@ -130,7 +130,7 @@ After attacking Nissa to the graveyard, Rozakeas cast [End Hostilities](https://
 
 After casting [Liliana Vess](https://web.archive.org/web/20141207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess) and considering which ability to use, he set the die down instead extended his hand. Rozakeas shook it and Greece, now clustered together, erupted in a cheer around him.
 
-![](http://media.wizards.com/2014/events/2014WMC/qf_greece_korea_handshake.jpg)
+![](https://i.ormos.uk/9d/cc/9dcc3788290818664e5264152e978c926e5be3cc8f0a2cb7b5c335d63573dbf6.jpg)
 
 *After an intense match, the handshakes from Team South Korea were offered, and Greece was on to the semifinals.* 
 

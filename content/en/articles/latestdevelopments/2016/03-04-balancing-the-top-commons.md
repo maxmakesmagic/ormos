@@ -113,7 +113,7 @@ There are things this system gets right—it makes sure that if one color has a 
 
 I believe the biggest issue with this scale, though, is that most commons ended up in the 0.5 to 2.5 range, while the practical difference between, say, a 0.0 (totally unplayable) and a 1.0 (basically never play) was small on a card-by-card basis but large when looking at the set as a whole. Imagine two colors. One color's top-level commons were in the 3.0 range, but its worse commons were in the 0.0 range. The other color's total was very similar, but its top commons were in the 2.0 range and their bottoms were more like 1.0. It's pretty easy to get enough cards that you won't need to play the 1.0s, so the first color ends up just being stronger.
 
-![](http://media.wizards.com/2016/images/daily/cardart_ORI_Separatist-Voidmage.jpg)
+![](https://i.ormos.uk/b3/d9/b3d9e8b2136478faad9d7a5836434864b935ccffbaecc451d545a2e4b7c74068.jpg)
 
 [Separatist Voidmage](https://web.archive.org/web/20160304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Separatist+Voidmage) | Art by [Jason Rainville](https://web.archive.org/web/20160304000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Rainville%22%5d)
 

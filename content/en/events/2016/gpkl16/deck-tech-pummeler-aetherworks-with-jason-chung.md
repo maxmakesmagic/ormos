@@ -154,7 +154,7 @@ Chung was quickly sold on the concept for Pro Tour *Kaladesh* and eventually end
 
 Chung soon found out that the deck was susceptible to decks with a lot of removal. Some decks in the format were certainly built that way, such as Grixis Control, Jeskai Control and Black-Green Delirium. If the Red-Green Energy deck was unable to stick a meaningful creature on the board, the whole bunch of pump spells stranded in hand would mean nothing.
 
-![](http://media.wizards.com/2016/events/gpkl16/gpKL16_D1_Jason_Chung.jpg)  
+![](https://i.ormos.uk/0a/20/0a2080e3325b2329db538a9a163fd9c184a957adef3ab7353d6c8426864b2052.jpg)\
 *Jason Chung*
 
 This was when Chung recalled Christian Calcano's suggestions back in Hawaii.

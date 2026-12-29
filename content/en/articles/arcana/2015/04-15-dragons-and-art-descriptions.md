@@ -65,7 +65,7 @@ Today, let's take a look at a handful of Dragons from *Dragons of Tarkir*. Take 
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_SavageVentmaw.jpg)
+![](https://i.ormos.uk/fd/97/fd975f9cef40e575b523686ef16cdb6e4ef33e4c79241b7174ca00d713636f64.jpg)
 
 [Savage Ventmaw](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Ventmaw) | Art by [Slawomir Maniak](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Slawomir%20Maniak%22%5d)
 
@@ -79,7 +79,7 @@ Mood: The soul of the volcano.
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_RuthlessDeathfang.jpg)
+![](https://i.ormos.uk/be/03/be039b487718d217435c2d500b6709d4e4de6a9c91ddddf0e502d785823226b7.jpg)
 
 [Ruthless Deathfang](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruthless+Deathfang) | Art by [Filip Burburan](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Filip%20Burburan%22%5d)
 
@@ -93,7 +93,7 @@ Mood: The soul of the charnel house.
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_DragonlordOjutai.jpg)
+![](https://i.ormos.uk/67/39/67393add27cd2f216157b10ef540c41a9efa91404db6285ab48428daabc2e875.jpg)
 
 [Dragonlord Ojutai](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) | Art by [Chase Stone](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase%20Stone%22%5d)
 
@@ -109,7 +109,7 @@ Mood: A proud, intellectual master.
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_ShieldhideDragon.jpg)
+![](https://i.ormos.uk/8e/81/8e81d26acf349594016a99f65b8ca93570f2329e61afc78d0810f524c818fed4.jpg)
 
 [Shieldhide Dragon](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shieldhide+Dragon) | Art by [Chris Rallis](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris%20Rallis%22%5d)
 
@@ -123,7 +123,7 @@ Mood: A living wrecking ball.
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_BoltwingMarauder.jpg)
+![](https://i.ormos.uk/51/69/516917560130d7810ffcd379119b80ca69ce6d7edafb5817326e8bed9def9056.jpg)
 
 [Boltwing Marauder](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boltwing+Marauder) | Art by [Raymond Swanland](https://web.archive.org/web/20150415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raymond%20Swanland%22%5d)
 

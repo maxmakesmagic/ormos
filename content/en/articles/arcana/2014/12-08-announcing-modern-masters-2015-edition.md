@@ -61,9 +61,9 @@ archive_source:
   sha256: 39fd1ef3a6431b75e1f8759c3fabc7bdec6704e8c3f5f1e7b66067e19ee8ced0
 render_recovery: []
 ---
-![](http://media.wizards.com/2014/ujehvsbfrf153/EN_c4fk16.jpg)
+![](https://i.ormos.uk/9a/8b/9a8b996516c41725c180ac7bcd9d93fa96b85424cdbf2ab9594eac0489af2c31.jpg)
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/arc20141208_stt85l.jpg)
+![](https://i.ormos.uk/d4/d8/d4d886d96b16db4fda71e45dba3ec83c6d99fc81daaa76098d7cec24acbc689c.jpg)
 
 Draft Like A Master
 
@@ -113,4 +113,4 @@ Additionally, to celebrate the second *Modern Masters* set, we're running a *tri
 
 All three Grand Prix will run *Modern Masters* Limited, with Sealed on Day One and Draft on Day Two.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/cardart_o1bshm.jpg)
+![](https://i.ormos.uk/84/18/841801d00f3a24c45c288a4e57d69d77d6bad969d05e6a07abc9f0116133bd8b.jpg)

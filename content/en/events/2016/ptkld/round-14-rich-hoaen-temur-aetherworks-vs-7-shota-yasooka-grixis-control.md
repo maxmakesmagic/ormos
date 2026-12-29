@@ -67,7 +67,7 @@ Yasooka was piloting a Grixis Control deck featuring four [Thing in the Ice](htt
 
 Hoaen was on Temur Aetherworks, the breakout combo deck of the Pro Tour. His plan against Yasooka was to get an [Aetherworks Marvel](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) onto the battlefield as quickly as possible before Yasooka had access to a counterspell. Once the Marvel was on the battlefield, Yasooka had no way of removing it, but resolving it would be a problem as Yasooka was running six ways to counter the artifact.
 
-![](http://media.wizards.com/2016/events/ptkld/r14_hoaen_yasooka.jpg)  
+![](https://i.ormos.uk/cd/16/cd1677f4808673ef6f5b4021daa7203a13a5394d2d397590fc0dabfc12fe34ce.jpg)\
 *While Shota Yasooka was firmly on his way to another Pro Tour Top 8, Rich Hoaen was battling to maintain a shot at Sunday.* 
 
 # The Games
@@ -84,7 +84,7 @@ Hoaen began playing various Puzzleknots and [Vessel of Nascency](https://web.arc
 
 Yasooka used [Galvanic Bombardment](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Bombardment) on the Crane, which was not enough damage to destroy it, but it did remove the final counter from [Thing in the Ice](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thing+in+the+Ice). The Thing became [Awoken Horror](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awoken+Horror) and Yasooka now had a clock on his opponent.
 
-![](http://media.wizards.com/2016/events/ptkld/r14_hoaen.jpg)  
+![](https://i.ormos.uk/eb/05/eb05be0d0cc382a732820cbe5294f056d1f8681299786d4cc4917e6309d87b26.jpg)\
 *Hoaen did what he could to fuel his [Aetherworks Marvel](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel).* 
 
 A few [Awoken Horror](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awoken+Horror) attacks found Hoaen at 5 life and he had to draw another [Aetherworks Marvel](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) quickly. He cracked his Vessel, finding [Woodweaver's Puzzleknot](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodweaver%27s+Puzzleknot). The Puzzleknot got him to 8 life, which was enough to survive for another turn. Hoaen drew his card, saw that it was not an [Aetherworks Marvel](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) or a way to stop [Awoken Horror](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awoken+Horror), and the players were on to Game 2.
@@ -101,7 +101,7 @@ Hoaen took advantage of his tapped-out control opponent to resolve [Aetherworks 
 
 Ulamog exiled Yasooka's [Thing in the Ice](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thing+in+the+Ice) and his only black source, dropping Yasooka to only three lands. After an attack exiled twenty cards from his opponent's library, Hoaen was looking pretty favored to win this game. Besides Ulamog, he didn't have much else going on. He was out of energy and low on cards.
 
-![](http://media.wizards.com/2016/events/ptkld/r14_yasooka.jpg)  
+![](https://i.ormos.uk/5c/b7/5cb7d0702b3614801fb52bcd9dc61525d9892f500790374e645ecab594b32edc.jpg)\
 *Yasooka fights through multiple Eldrazi in an attempt to stabilize.* 
 
 Yasooka untapped, played a Swamp and cast [To the Slaughter](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=To+the+Slaughter), forcing Hoaen to sacrifice his Ulamog. The battlefield was only lands for both players and they are each down to only a few cards in hand.

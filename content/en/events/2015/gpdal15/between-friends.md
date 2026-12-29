@@ -103,7 +103,7 @@ What they may not know is that the pair are also best friends.
 
 "Pascal was the first reasonable player I played against in *Magic,*" Hayne said. *"*The *Magic* Scholarship series nine years ago, that was the first time I met him. After that we started playing together. In fact, the second GP I ever played in was on a road trip with Pascal. Everyone else went out and we were the only two left in the hotel room. We hung out, and that's when we really started to bond."
 
-![](http://media.wizards.com/2015/events/gpdal15/GPDFW_15_HaynevMaynard.jpg)  
+![](https://i.ormos.uk/3d/00/3d00080c17e062d2c88432120caf1d0cb72a07c08b3496dc75eb595bb547fb74.jpg)\
 *The pair of longtime friends joke around in between matches, even while they compete for a coveted World Championship berth.*
 
 Both players have strangers walk up to them and comment on the race, all the while not knowing that inside the friends are laughing along even as they play up the drama of the race.

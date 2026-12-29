@@ -78,7 +78,7 @@ When we set out to plan *Modern Horizons* art direction, we wanted to "write a l
 
 With that vision in mind, we went about fleshing out a whole bunch of new Slivers for *Modern Horizons*—a few of which I'd like to reveal for the very first time alongside the art descriptions we used to commission art for each card, written by Kelly Digges and Alison Luhrs.
 
-![The First Sliver](https://media.wizards.com/2019/images/daily/aj74YYdg.jpg)
+![The First Sliver](https://i.ormos.uk/65/cc/65ccdbe216d99c56ed838a69c707624b0156934c48b5a1579e7d91d6d02ac41e.jpg)
 
 **Color**: All five colors  
 **Location**: Inside the large main chamber of an underground Sliver hive  
@@ -90,7 +90,7 @@ This was one of artist [Svetlin Velinov](https://web.archive.org/web/20190522000
 
 * * *
 
-![Dregscape Sliver](https://media.wizards.com/2019/images/daily/dyT43Iod.jpg)
+![Dregscape Sliver](https://i.ormos.uk/b3/37/b3377e3ab5240cddf6704a1ef0f4d1caf9d5298500e161a66e6db48050694238.jpg)
 
 **Color**: Black creature  
 **Location**: Any swampy or earthy outdoor  
@@ -102,7 +102,7 @@ This was one of artist [Svetlin Velinov](https://web.archive.org/web/20190522000
 
 * * *
 
-![Lavabelly Sliver](https://media.wizards.com/2019/images/daily/lTt459It.jpg)
+![Lavabelly Sliver](https://i.ormos.uk/0f/3f/0f3f24ed934ab46382f009496fdbdee3b21eba4a2fe2757dbe7a4b92ca5d03c3.jpg)
 
 **Color**: Red creature  
 **Location**: Grassland  
@@ -114,7 +114,7 @@ This was one of artist [Svetlin Velinov](https://web.archive.org/web/20190522000
 
 * * *
 
-![Tempered Sliver](https://media.wizards.com/2019/images/daily/tE9oILdD.jpg)
+![Tempered Sliver](https://i.ormos.uk/be/5c/be5cb9d6631f56a100d89ebbef878e1bac444960f2fec4fb4c0c756282848028.jpg)
 
 **Color**: Green creature  
 **Location**: Forest  

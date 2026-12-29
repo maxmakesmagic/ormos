@@ -69,7 +69,7 @@ render_recovery:
 ---
 Greetings, Labbies! With the release of *Dragons of Tarkir* coming up this Friday, it's time to dig in and see what Johnny goodness this set has in store. While Dragons are obviously the main feature of the new Tarkir timeline, there are also some interesting new developments brought about by Sarkhan's temporal meddling. One in particular that caught my eye was [Living Lore](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Lore). This odd bundle of animated scrolls has a trio of unique abilities that combine to create one of the more memorable cards of this set.
 
-![](http://media.wizards.com/2015/images/daily/cardart_LivingLore.jpg)
+![](https://i.ormos.uk/bb/0e/bb0e4fc08fa61c89865a7b889ed5015f5fc886cde5e30f869a1cb3d6b7cf7562.jpg)
 
 [Living Lore](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Lore) | Art by [Jason Felix](https://web.archive.org/web/20150323000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason%20Felix%22%5d)
 

@@ -80,7 +80,7 @@ Teacher. Student. Traveler. Father. Time mage. Planeswalker. From attending clas
 
 # THE TOLARIAN ACADEMY
 
-![](https://media.wizards.com/2020/images/daily/Tolarian-Academy_cardart.jpg)
+![](https://i.ormos.uk/01/40/014044a5168e7f9a2e02dde4d5fb22ea4a1533bed71b1f07067fa71a63f09f77.jpg)
 
 [Tolarian Academy](https://web.archive.org/web/20200612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Academy) | Art by: [Stephen Daniele](https://web.archive.org/web/20200612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Stephen%20Daniele%22%5D)
 
@@ -88,7 +88,7 @@ To call Teferi a gifted child would be like calling Karn a talented paperweight.
 
 We sat down with Barrin, one of the co-founders of the Tolarian Academy.
 
-![](https://media.wizards.com/2020/images/daily/Barrin-Master-Wizard_cardart.jpg)
+![](https://i.ormos.uk/e6/29/e629ea2c9fcfc28eb5ee60cb20cd9c3c4625832849b113154dfcb05482b75e30.jpg)
 
 [Barrin, Master Wizard](https://web.archive.org/web/20200612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barrin%2C+Master+Wizard) | Art by: [Michael Sutfin](https://web.archive.org/web/20200612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Michael%20Sutfin%22%5D)
 
@@ -124,7 +124,7 @@ Although he left the Academy, Teferi had learned (and taught himself) enough to 
 
 # THE MIRAGE WAR
 
-![](https://media.wizards.com/2020/images/daily/Dominaria-Map-Jamurra.jpg)
+![](https://i.ormos.uk/87/75/8775c9134e41cca991a9a9c14702773a14f60cb25ed14259c061915eaa17caf7.jpg)
 
 Art by: [Ethan Fleischer](https://web.archive.org/web/20200612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ethan%20Fleischer%22%5D)
 
@@ -132,7 +132,7 @@ Teferi was elated about his newfound power. He could escalate his experiments ev
 
 This was the inciting event for one of the longest and bloodiest wars in the history of Jamuraa. The magic of Teferi's spell attracted three powerful individuals: Mangara of Corondor, Kaervek of the Burning Isles, and Jolrael of the Mwonvuli Jungle. We talked to Mangara about what happened next.
 
-![](https://media.wizards.com/2020/images/daily/Mangara-the-Diplomat_cardart.jpg)
+![](https://i.ormos.uk/75/68/756895a90b9b227853d6a2b3533d2b58b10d84c17e653307184a4fe439cf24d1.jpg)
 
 Mangara, the Diplomat | Art by: [Howard Lyon](https://web.archive.org/web/20200612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Howard%20Lyon%22%5D)
 
@@ -156,7 +156,7 @@ Mangara, the Diplomat | Art by: [Howard Lyon](https://web.archive.org/web/202006
 
 **MANGARA**: Every last one. Of course, Kaervek took offense. *He* was planning on conquering them, the sly dog, so my peace was rather inconvenient. He convinced Jolrael—who was unused to the deceptions of man, what with living in the jungle alone and all. He convinced Jolrael that I was a conqueror, not a peacemaker, and together they sealed me away in a prison of amber.
 
-![](https://media.wizards.com/2020/images/daily/Kaervek-the-Spiteful%20_cardart.jpg)
+![](https://i.ormos.uk/e3/18/e3186238866ecbb740e8803983433e8fa4e7a8955d0e0c3ef355749a5ef48927.jpg)
 
 Kaervek, the Spiteful | Art by: [Daarken](https://web.archive.org/web/20200612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Daarken%22%5D)
 
@@ -164,7 +164,7 @@ Kaervek, the Spiteful | Art by: [Daarken](https://web.archive.org/web/2020061200
 
 **MANGARA**: I was rather shocked, myself. But this isn't about me, this is about Teferi. Let's skip forward a bit. War wages for some time, and then *poof*, Teferi and all the living creatures of his island reappear as if they never left. I'm still in amber, but Jolrael, who has realized she was being tricked, goes to the returned Teferi to ask for help.
 
-![](https://media.wizards.com/2020/images/daily/Jolrael-Mwonvuli-Recluse%20_cardart.jpg.jpg)
+![](https://i.ormos.uk/96/4a/964af51fcac120b4dd3b2bd75cc6c705d23fac693127e3b1458338ea0e4785b7.jpg)
 
 Jolrael, Mwonvuli Recluse | Art by: [Izzy](https://web.archive.org/web/20200612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Izzy%22%5D)
 
@@ -180,7 +180,7 @@ Jolrael, Mwonvuli Recluse | Art by: [Izzy](https://web.archive.org/web/202006120
 
 Time marched inexorably onwards, as it is wont to do, and Dominaria's greatest fear came to pass: the Phyrexians were preparing to invade. The Planeswalker Urza had long prepared for this moment, and Teferi had a part to play. Let's hear it from the man himself.
 
-![](https://media.wizards.com/2020/images/daily/Teferi%E2%80%99s-Tutelage%20_cardart.jpg)
+![](https://i.ormos.uk/7a/3f/7a3f5ea8f7c338f2b03ddba97a23c3f9cbfc7490c2f6307504a9526c11fc112e.jpg)
 
 Teferi's Tutelage | Art by: [Ilse Gort](https://web.archive.org/web/20200612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ilse%20Gort%22%5D)
 
@@ -230,7 +230,7 @@ Teferi's Tutelage | Art by: [Ilse Gort](https://web.archive.org/web/202006120000
 
 Then I went over to Shiv, and I did the same thing. Phased it out of existence. To protect them.
 
-![](https://media.wizards.com/2020/images/daily/Teferi-Protection_cardart.jpg)
+![](https://i.ormos.uk/65/db/65db822dc4080685fb1742f74aef538e7b114b7c3ccc6e2ce9f97cd350a8df44.jpg)
 
 [Teferi's Protection](https://web.archive.org/web/20200612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%27s+Protection) | Art by: [Chase Stone](https://web.archive.org/web/20200612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chase%20Stone%22%5D)
 
@@ -266,7 +266,7 @@ Then I went over to Shiv, and I did the same thing. Phased it out of existence. 
 
 **TEFERI**: Like so many others before me, I found solid ground in the arms of a loved one. In my travels, I met a woman named Subira. She was a caravan leader, head of the oldest caravan in Jamuraa—it's existed in some form since before even I was born. Subira's wit was as sharp as Talruum crystal, and twice as lethal if she chose to turn it on you. Although when I met her, she *did* think I was a murderer, but once I convinced her I didn't casually kill people, we got along great.
 
-![](https://media.wizards.com/2020/images/daily/Subira-Tulzidi-Caravaneer_cardart.jpg)
+![](https://i.ormos.uk/53/93/539398ba657ce2aa60cbc0a799c6f3a6d52743c43a7e65f6604b4b90f03539a8.jpg)
 
 Subira, Tulzidi Caravanner | Art by: [Leesha Hannigan](https://web.archive.org/web/20200612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Leesha%20Hannigan%22%5D)
 
@@ -304,7 +304,7 @@ Some fifty years after the birth of his daughter, Teferi's past caught up to him
 
 We wanted to sit down with Chandra to ask her some questions about her new colleague, but her schedule was jam-packed. Thankfully, we were able to speak to her for a few minutes while she was at work.
 
-![](https://media.wizards.com/2020/images/daily/Flames-of-the-Firebrand%20_cardart.jpg)
+![](https://i.ormos.uk/71/93/7193d89b1fc695a1bd73bcba3acc9c63f35a837859a1947cde1844e3190e890d.jpg)
 
 [Flames of the Firebrand](https://web.archive.org/web/20200612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flames+of+the+Firebrand) | Art by: [Steve Argyle](https://web.archive.org/web/20200612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Steve%20Argyle%22%5D)
 

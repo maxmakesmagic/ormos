@@ -81,7 +81,7 @@ render_recovery: []
 ---
 Healing after The Kami War was not an easy task. Years of war and strife had taken their toll upon the land and its inhabitants. The root cause of The Kami War was still largely a mystery to the citizens of Kamigawa, and mistrust and animosity ran deep. To undo the damage her father had caused, Michiko Konda took on the task of restoring peace and harmony to the land, partnering with the great kami Kyodai to do so.
 
-![Michiko's Reign of Truth](https://media.wizards.com/2022/images/daily/Jnb237dnwe.jpg)
+![Michiko's Reign of Truth](https://i.ormos.uk/84/e9/84e93872ec1d377d5084f67b26980cf23940aa3a6586268b09d87de5cb3c8f32.jpg)
 
 Michiko's Reign of Truth | Art by: [Volkan Baga](https://web.archive.org/web/20220113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Volkan+Baga%22%5d)
 

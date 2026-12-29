@@ -72,7 +72,7 @@ Standard, if you haven't been following at home, is wide open. This is the break
 
 Summarized by archetype:
 
-![](http://media.wizards.com/2014/events/2014WC/standard_metagame.png)
+![](https://i.ormos.uk/83/24/8324af063e7c82adb6a01a1f107a1f3cc5d12610f60ec131d58ac74944910d80.png)
 
 <table><tbody><tr><td>Archetype</td>&#10;      <td>Percentage</td>&#10;      <td>Count</td>&#10;    </tr><tr><td>Sidisi Whip</td>&#10;      <td>25%</td>&#10;      <td>6</td>&#10;    </tr><tr><td>Abzan Midrange</td>&#10;      <td>21%</td>&#10;      <td>5</td>&#10;    </tr><tr><td>Black-Green Constellation</td>&#10;      <td>13%</td>&#10;      <td>3</td>&#10;    </tr><tr><td>Blue-Black Control</td>&#10;      <td>8%</td>&#10;      <td>2</td>&#10;    </tr><tr><td>Mono-Red Aggro</td>&#10;      <td>8%</td>&#10;      <td>2</td>&#10;    </tr><tr><td>Abzan Whip</td>&#10;      <td>4%</td>&#10;      <td>1</td>&#10;    </tr><tr><td>Jeskai Ascendancy</td>&#10;      <td>4%</td>&#10;      <td>1</td>&#10;    </tr><tr><td>Jeskai Control</td>&#10;      <td>4%</td>&#10;      <td>1</td>&#10;    </tr><tr><td>Jeskai Tokens</td>&#10;      <td>4%</td>&#10;      <td>1</td>&#10;    </tr><tr><td>Mardu Tokens</td>&#10;      <td>4%</td>&#10;      <td>1</td>&#10;    </tr><tr><td>Red-White Tokens</td>&#10;      <td>4%</td>&#10;      <td>1</td>&#10;    </tr></tbody></table>
 

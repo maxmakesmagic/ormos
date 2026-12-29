@@ -66,7 +66,7 @@ It took me a few years of simply collecting the cards and playing casually befor
 
 As the years have gone by, some of my fondest memories and best friends have been cultivated from playing *Magic*, something that wouldn't be possible for a game without such creativity and passion. The best part? The more you're willing to engage, the more you're going to get out of it.
 
-![Kenji and Jeremy](http://media.wizards.com/2017/images/daily/WP20170221_01.jpg)
+![Kenji and Jeremy](https://i.ormos.uk/ee/e1/eee1f051119b62ea7874d221879fbb984ec11dd15883cd7c09f3898ae4ff6cb0.jpg)
 
 *Your innocent author with friend Jeremy (right) at a* Darksteel *Prerelease in Seattle, 2004.*
 
@@ -82,7 +82,7 @@ If you're more of an in-person type of *Magic* player, lucky you! There are lite
 
 Back to my point on tournaments, though, these are experiences you get to share. Every time you sit across from someone to play *Magic*, you're creating two separate memories from just a single game. While winning or losing can leave different feelings, remember that *Magic* is not easy—you simply are not going to win every time. If you lose, instead of blaming luck, try to share your thought processes with your opponent. Was there a pivotal turn where you had multiple options that ultimately didn't end up in your favor? More often than not, that person is going to engage with you, and you might learn something or make a new friend. Give it a shot.
 
-![Kenji hanging out with a viewer.](http://media.wizards.com/2017/images/daily/WP20170221_02.jpg)
+![Kenji hanging out with a viewer.](https://i.ormos.uk/f3/a4/f3a443caf639deaf1e3769f39aff0bcc5712bcfcd4e88d650aeed49d2837f8f6.jpg)
 
 *Hanging out with a viewer of my stream at Grand Prix San Jose 2017!*
 

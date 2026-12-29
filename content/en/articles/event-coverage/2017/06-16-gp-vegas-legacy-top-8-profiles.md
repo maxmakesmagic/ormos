@@ -243,7 +243,7 @@ Everything.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gplv17/t8_leg_semeyn.jpg)Name:** Jonathan Semeyn
+**![](https://i.ormos.uk/3d/30/3d3016de3b77550d63c1d9e9a88125a727c01724a2807890170b947ed5dca04e.jpg)Name:** Jonathan Semeyn
 
 **Twitter Handle:** @jdsemeyn2013
 
@@ -274,7 +274,7 @@ Don’t know. Making Top 8 is already my best Magic achievement.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gplv17/t8_leg_tierney.jpg)Name:** Patrick Tierney
+**![](https://i.ormos.uk/b3/82/b382f574ece8e44f1be009831042c5cb15f70739f0027a0ea7b8240176840818.jpg)Name:** Patrick Tierney
 
 **Hometown:** Seattle
 

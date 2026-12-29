@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/Revelation_Team.jpg)
+![](https://i.ormos.uk/65/fe/65fe394a7448d6b63546af32dad85ce85861a7cec6ee4a474833cca9a0cbb7dc.jpg)
 
 Revelation represents the other half of the Genesis testing squad. Five out of these six players are from Europe, and the whole team has plenty of Pro Tour experience and many years at the top end of Pro Club status.
 

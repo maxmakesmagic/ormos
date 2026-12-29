@@ -121,7 +121,7 @@ Chinese Taipei, France, Denmark, Italy, Greece. Five countries have won the Worl
 
 First up is this doozy.
 
-![The World Magic Cup Playmat](https://media.wizards.com/2017/images/daily/tKXVE9HhGA.png)
+![The World Magic Cup Playmat](https://i.ormos.uk/b2/eb/b2ebfa5703097b399e544d10b54e8d685c4e208b5e674162a2e14e0ad0caefde.png)
 
 This playmat will be for sale at the venue for the World *Magic* Cup in Nice, France, and is an event exclusive featuring sad Jace on . . . uh, a beautiful Mediterranean beach. While Jace might be sad, competitors looking for a cool memento of their weekend won't be, as they can pick one up at the merch booth at the World *Magic* Cup tournament venue, and they might just snag a look at the beautiful beach sunset in Nice if they're fortunate.
 

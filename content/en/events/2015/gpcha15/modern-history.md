@@ -67,7 +67,7 @@ One of the players that has been there throughout it all is Josh Utter-Leyton. T
 
 "It's definitely changed a lot from that first Pro Tour," Utter-Leyton said. "That Pro Tour was all about combo decks, and most have gone that way where everybody tries to find the forgotten about combo deck. After the Pro Tours when the format settles out and the best decks become clearer, decks move towards midrange."
 
-![](http://media.wizards.com/2015/events/gpcha15/gpcharlotte15_utter-leyton-Day1.jpg)  
+![](https://i.ormos.uk/6b/a2/6ba2236dad9d11f35a6fa2cabb55b877b96f61e0b651fb76bf8db57f1a7c9d15.jpg)\
 *Josh Utter-Leyton* 
 
 "Twin has always been the best Pro Tour deck since it beats all the other combos. It's not the fastest but it has the most disruption packed into the deck. Blue counterspells match up well against the other combo decks; It's well suited for playing the control role."

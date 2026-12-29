@@ -149,7 +149,7 @@ This deck kills turn one a good amount of the time and has to mulligan pretty ag
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Luis Scott-Vargas](https://i.ormos.uk/d1/ee/d1eef54981c8c7080b1847ba9b8326a41540131916b71901c1ab48d455f40043.jpg)**Luis Scott-Vargas**  
 [@lsv](https://twitter.com/lsv)  

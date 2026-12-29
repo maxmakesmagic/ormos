@@ -130,7 +130,7 @@ That said, on with the judging.
 
 Our guest judge today is Jules Robins. I'll let him introduce himself.
 
-![](https://media.wizards.com/2018/images/daily/FEAT201800523_Robins.png)
+![](https://i.ormos.uk/9b/a7/9ba7e5fa1a8ce50065d59a8ad01ded844159f887df1fb0d2045d042ea7314ef2.png)
 
 Hi everyone! I'm Jules Robins: longtime competitive player, writer, and Commander aficionado turned *Magic* designer. I've been at Wizards since just before the release of *Magic Origins*, but we work so far ahead on the Vision Design side that much of the work I've been most involved in has yet to see the light of day. That said, I did serve on the initial design team for *Hour of Devastation*, exploratory design for *Dominaria*, and both the initial and final design teams for *Commander (2017 Edition)* and the upcoming *Commander (2018 Edition)*, *Battlebond*, and *Guilds of Ravnica* (the fall 2018 set). Oh, and I work on the *Magic Online* cubes. My feedback here is going to take a pretty critical bent. Pretty much every *Magic* card has imperfect elements, so noting a problem with a card doesn't even necessarily mean there's a better version to make, but I hope that thinking about these issues will help inform your future designs.
 
@@ -189,7 +189,7 @@ Here are the criteria for your ten cards:
 
 And here are your art choices:
 
-![](https://media.wizards.com/2018/images/daily/kSVaIyEDdy.jpg)
+![](https://i.ormos.uk/e6/f6/e6f685f22d1357d24b018bc4aec3cacee009ac5e1fcacf6667014ffd64d13780.jpg)
 
 Your cards will be judged on the following criteria:
 

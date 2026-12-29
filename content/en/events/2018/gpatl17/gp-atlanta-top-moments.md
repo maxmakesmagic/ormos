@@ -64,14 +64,14 @@ Stationed in King’s Bay, Georgia a group of friends who usually play together 
 
 “We mostly play Commander—it’s hard to keep up with Standard," he admitted. “I mean, “I mean, we *kinda* get emails—but it’s super filtered, super-encrypted, so it’s hard to keep up."
 
-![](https://media.wizards.com/2017/events/gpatl17/Navy-Group.jpg)  
+![](https://i.ormos.uk/ce/f3/cef31108fb6b05561d19933ce49020043e8076210475c955932302b0e458fc19.jpg)\
 *Local King’s Bay playgroup: Jesse Gandy, Ranson Gandy, Todd Bransford, Matthew Davis, Jake Adame, Gene Young, Tyler Lawton, and Kirk Withers (both Gandys, Davis, and Young all serve in the military)*
 
 But when they surfaced, and caught up on *Ixalan* Standard, it turns out they can sling some mean cardboard too. Though Davis, lost his win-and-in for Top 8 in the last round, he was proud of his finish. And he wasn’t just proud of that, after I thanked him for his and his Navy compatriots for there service, he mentioned something else he was proud of.
 
 “Yes, I love \[being in the armed services\]," he said. “I’m proud of it. It’s given me the opportunity to provide for my family the way I needed it too. And I’m thankful for that." He did admit to a few perks as well “Also, I did buy a hot rod. I bought stupid things too." He chuckled.
 
-![](https://media.wizards.com/2017/events/gpatl17/Matthew-Davis.jpg)
+![](https://i.ormos.uk/33/ba/33bafb10c008ea462e63737d9745f6c84b5736469b2342f950b779eaab9a9e4b.jpg)
 
 So even though he didn’t make the Top 8, he had quite the weekend. And on note, he wanted to add: “Thanks to my wife for letting me come and thanks to Cody for helping me out."
 
@@ -81,7 +81,7 @@ It was a slightly sad sight during the Top 8, even though it would for many be a
 
 This was important for them, as it would have continued an *absurd* stat they already reign supreme over. The brothers have already Top 8’ed two Grand Prix *together*, and *this year*!
 
-![](https://media.wizards.com/2017/events/gpatl17/The-Bash-Brothers.jpg)  
+![](https://i.ormos.uk/e4/df/e4df196efee61e2ec3617b6c88b6ca269cc54e903778fcf7f445de2edce501c8.jpg)\
 *Even though (10) Brad Nelson is happy to be with his brother (20) Corey Baumeister, you can tell the smile is a bit forced.*
 
 But despite the two being unable to one-up themselves, Baumeister added to his own crazy streak—he’s now Top 8’ed four—*four*—Constructed Grand Prix in a row. And that makes five for the year. It’s pretty insane. For years Nelson has insisted that his brother is better at the game than he is—maybe the young buck is starting to show the rest of the world.
@@ -92,7 +92,7 @@ They both played an updated version of Temur Energy which they loved. Playing th
 
 You heard him, all. Have at it.
 
-![](https://media.wizards.com/2017/events/gpatl17/Corey-Cheers-Brad-up.jpg)  
+![](https://i.ormos.uk/c0/5b/c05bd97024743ce8ecc4c870d3a0749b5881c51b797de26a62b65b65bc7314a1.jpg)\
 *Even though Nelson was in poor spirits at the end of the day, he just needed a little love from his brother and he was right as rain.*
 
 # **Ben Stark & The Search for a Deck Name**
@@ -115,7 +115,7 @@ A week ago, New Hampshire judge Alex Lloyd was on White-Blue Approach—the go-t
 
 Better enough to take down Ben Stark’s red deck in the finals to capture the top prize. In the final game, after Stark mulliganed once, the red-laded player when burn face, burn face, and tried to race. Though Stark ran out of gas, he was just clawing himself back into a victory when Lloyd laid [Regal Caracal](https://web.archive.org/web/20171112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Regal+Caracal) out of the sideboard and wrecked Stark’s accent.
 
-![](https://media.wizards.com/2017/events/gpatl17/SF---Lloyd.jpg)
+![](https://i.ormos.uk/1d/97/1d9703f5acd4f0734e90900b8d3164c98b414026875a399e9264593d30abddb4.jpg)
 
 That wasn’t the only great moment he made in the Top 8. With his back against the wall in the quarterfinals, Lloyd hit a series of topdecks that were simply unreal.
 
@@ -125,4 +125,4 @@ Though he caught some flack about *how* good the draw was, commentator Jake Van 
 
 Additionally, Lloyd said that if he won the Grand Prix, he would buy a case of *Unstable*, the upcoming non-tournament-legal sequel to *Unglued* and *Unhinged*—and take a whole week to draft it with friends. He called it “Unstable Boot Camp." And when he beat Stark in the Finals, the first thing Lloyd did was stand up, clap, and yell “Unstable Boot Camp!" It was an amazingly satisfying moment, and a great way to cap off the weekend.
 
-![](https://media.wizards.com/2017/events/gpatl17/Lloyd-Crossed-Arms,-Smiling.jpg)
+![](https://i.ormos.uk/a0/e6/a0e60be464f3c11396c75902582af4216bd7675059cd38b88e4e028c91b40e38.jpg)

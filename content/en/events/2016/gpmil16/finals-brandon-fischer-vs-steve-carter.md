@@ -66,7 +66,7 @@ The matchup looked to favor Carter—*if* Fischer's deck didn't just blow Carter
 
 The Fischer's Copter had been the whispers echoing throughout the Top 8. It could play a big role in this last match too.
 
-![](http://media.wizards.com/2016/events/gpmil16/f-DSC-0005.jpg)
+![](https://i.ormos.uk/dd/3b/dd3b650eec615471efcfef0343c64013b89302bb74b5f687d50375e34f47fa56.jpg)
 
 # The Games
 
@@ -86,7 +86,7 @@ Now Fischer couldn't attack without fear of an alpha strike awaiting the other e
 
 When Carter attacked the next turn with his two green beaters, Fischer knew it was over.
 
-![](http://media.wizards.com/2016/events/gpmil16/f-DSC-0012.jpg)
+![](https://i.ormos.uk/8f/2a/8f2a686ff2b1b877dd69ab61b760bce1a8147db48fba14d4c5d9663fa5f8506e.jpg)
 
 The second game was even faster than the first. Fischer went [Inventor's Goggles](https://web.archive.org/web/20161211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inventor%27s+Goggles), [Sky Skiff](https://web.archive.org/web/20161211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky+Skiff) and [Spireside Infiltrator](https://web.archive.org/web/20161211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spireside+Infiltrator), getting Carter to 17. He followed with a [Foundry Inspector](https://web.archive.org/web/20161211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foundry+Inspector) and brought the hurt to Carter quickly.
 
@@ -106,7 +106,7 @@ In the rubber game, Carter was back on the play—good news against Fischer's ea
 
 He staved off the aggression thanks to [Peema Outrider](https://web.archive.org/web/20161211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peema+Outrider) with accompanying Servo, and by having an [Appetite for the Unnatural](https://web.archive.org/web/20161211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Appetite+for+the+Unnatural) and [Inventor's Goggles](https://web.archive.org/web/20161211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inventor%27s+Goggles). The next turn he had to play an empty 2/2 [Armorcraft Judge](https://web.archive.org/web/20161211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armorcraft+Judge) to make sure he could maintain control.
 
-![](http://media.wizards.com/2016/events/gpmil16/f-DSC-0006.jpg)  
+![](https://i.ormos.uk/e6/0a/e60a766698de7e9626e8c90f6a9d70fc608c306f1f392e0dcb8b29b341d50594.jpg)\
 *Fischer uses his friend and former roommate Andrew Brown's Pro Player card as his energy counter. He can always count on Brown's energy.*
 
 However Fischer was making moves too. He had been drawing lots of land, but was trying to fight himself out. A [Rush of Vitality](https://web.archive.org/web/20161211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rush+of+Vitality) took out the 2/2, and kept his own paltry creature from dying—keep some semblance of board presence.

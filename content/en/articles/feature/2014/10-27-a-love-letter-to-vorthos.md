@@ -70,7 +70,7 @@ Hi everyone! I'm a core developer in *Magic* R&D, which means I focus on game ba
 
 **Ethan:** *Commander* (2014 Edition) is the latest release in our annual *Commander* series. If you're interested in playing Commander, you can buy one of these five decks and start playing right out of the box. For experienced Commander players, we've included new cards, new commanders, exciting reprints, and other goodies. In this article, Ian and I will talk about how this year's product was designed and developed.
 
-![](http://media.wizards.com/2014/images/daily/logo_c14.jpg)
+![](https://i.ormos.uk/3b/fa/3bfaa83baaf465ce1128c18c4f4951115415b639a4d0130002217016f9ed23aa.jpg)
 
 # Nostalgia for Nostalgia's Sake
 
@@ -88,41 +88,41 @@ I wasn't sure, though. Monocolored decks would be facing an uphill battle. Multi
 
 **Ethan:** I couldn't go on alone. I needed help to make this thing happen. Fortunately, it was time to start designing, and I was leading a great team:
 
-![](http://media.wizards.com/2014/images/daily/c14devign_emmons.png)
+![](https://i.ormos.uk/21/a8/21a88b67c502b649f0a92134bb897547028c7f405085cb3b447c82dbabf01f3d.jpg)
 
 Dan Emmons—Dan recently quit working for Wizards of the Coast so he could become a famous online media star, but when we worked on *Commander* (2014 Edition) he was one of the core *Magic* designers. Dan is a prolific designer, and we had a good rapport going as we had just finished working together on *Journey into Nyx*. Dan was in charge of the blue deck.
 
-![](http://media.wizards.com/2014/images/daily/c14devign_forsythe.png)
+![](https://i.ormos.uk/d1/cd/d1cded74c14840637632ae6a6fa4575b979dae1452866663e1689d831941d638.jpg)
 
 Aaron Forsythe—Aaron is the director of *Magic* R&D. He's generally responsible for making the tough calls and steering the ship, philosophically speaking. I'd never had a chance to work with Aaron on a design team prior to C14, and I was in for a treat. Aaron was bursting with exciting and innovative card ideas. Some of them, such as Bat Box, were too weird to print, but we made plenty of them work. Aaron was in charge of the green deck.
 
-![](http://media.wizards.com/2014/images/daily/c14devign_hata.png)
+![](https://i.ormos.uk/a6/19/a619a2ff8e443868465a0761a4b26cdd60368563cdadf958f0c53649d64fd95e.jpg)
 
 James Hata—James is a designer for *Duel Masters*, our other trading card game. Most of the members of *Duel Masters* R&D play Commander, and I knew I wanted to get one of them onto my team. I basically requested each of them by name, and James was the one with time in his schedule. James proved to be absolutely dependable; he nailed everything on the first try. James was in charge of the black deck.
 
-![](http://media.wizards.com/2014/images/daily/c14devign_rapkin.png)
+![](https://i.ormos.uk/93/4c/934c9f2daf58419571a481c061e5a76671233d3c8ee518437bc0d307d8c0bc85.jpg)
 
 Charles Rapkin—Charles works in our organized play department and is an avid Commander player. Charles has a great understanding of what makes the format fun and really sunk his teeth into the project. He was in charge of the white deck. He loves Cat tribal.
 
-![](http://media.wizards.com/2014/images/daily/c14devign_fleischer.png)
+![](https://i.ormos.uk/3d/51/3d513a6e41dd5d51606939e04ed2f79ed556fa1a60c106d774fdf0aa85a6c286.jpg)
 
 Ethan Fleischer—I'm a full-time *Magic* designer. I took a week vacation after I finished leading *Journey into Nyx* design and then immediately launched into *Commander* (2014 Edition) design. I felt pretty confident and really enjoyed the process; leading a *Commander* set is a lot easier than leading an expansion release, so I could stop to smell the roses along the way.
 
 **Ian:** While design is responsible for creating the overall vision of the set, the second half of the R&D process (development) focuses on realizing those goals by balancing the cards and the decks and making the set really fun to play. Here's the team that developed the set:
 
-![](http://media.wizards.com/2014/images/daily/c14devign_globus.png)
+![](https://i.ormos.uk/a5/7a/a57a943119a07024a03d1d135c091c8577d41fb2a6ad64611bf382f9f9e21453.jpg)
 
 Mark Globus—Mark is a principal game designer in *Magic* R&D. One of his many roles is to think about the entire suite of *Magic* products we make—from Intro Packs to the *Magic Online* Cube—and make sure they're serving the *Magic* audience as well as possible. He led the development of the original *Commander* release, and his experience and expertise were invaluable to the team.
 
-![](http://media.wizards.com/2014/images/daily/c14devign_lee.png)
+![](https://i.ormos.uk/38/d3/38d381f5d377e78dc48edbf009398c4b65878d11c9606e2da74f1efdd1276081.jpg)
 
 Peter Lee—Peter is a game designer who has been with Wizards for many years and worked on a variety of games, including *Dungeons & Dragons*. Among Peter's many strengths is the emphasis he places on simple and elegant design. He was instrumental in keeping us on track when complexity was getting in the way of fun.
 
-![](http://media.wizards.com/2014/images/daily/c14devign_mccall.png)
+![](https://i.ormos.uk/9d/4f/9d4f0fab4c2836b5370d2e61b20459403e4d9aac15a0b7aa4161ee1e2606fdf3.jpg)
 
 Max McCall—Max has since moved on from Wizards, but his role at the time was as a liaison between *Magic* R&D and our digital offerings, like *Magic Online* and *Duels of the Planeswalkers*. Max is an avid competitive Commander player. He did a great job tuning the decks and getting their various themes to work. He also helped us design and develop cards to be powerful, but healthy, for both casual and competitive Commander play.
 
-![](http://media.wizards.com/2014/images/daily/c14devign_emmons.png)
+![](https://i.ormos.uk/21/a8/21a88b67c502b649f0a92134bb897547028c7f405085cb3b447c82dbabf01f3d.jpg)
 
 Dan Emmons—Dan was also on the development team. We typically have one person carry over from design to development in order to make sure that development stays on course with design's vision for the set. Dan was great at helping us design new cards to replace ones that weren't working during the development process.
 
@@ -142,7 +142,7 @@ Little did we anticipate the massive upheaval that was in store for our Planeswa
 
 Early in development we invited the *Magic* creative team into the conversation to discuss just who our Planeswalker characters should be. Design had turned over versions of Ajani, Liliana, and Nissa, along with designs for red and blue Planeswalkers that didn't fit existing characters. Ultimately, we determined that reusing characters would impede our ability to tell coherent stories about where those characters are and what they're doing in the current *Magic* storyline (*Commander* (2014 Edition) itself is sort of "out of place in time," in that it combines snapshots of characters from various times throughout *Magic*'s history).
 
-![](http://media.wizards.com/2014/images/daily/art_pantheon.jpg)
+![](https://i.ormos.uk/48/e9/48e9c0b5bd2da6519eb109641a75f94d5d0ac2f7d2179ac8fdfa9b78aa0b0360.jpg)
 
 Once we knew we'd be avoiding characters who are already busy elsewhere in the *Magic* storyline, Ethan and I saw an opportunity to play into the set's theme of nostalgia and create Planeswalker cards for characters who have never had them before. The creative team loved the idea. We settled in on five Planeswalker characters that played well with the deck themes design had already handed off. Three are characters you'll recognize from *Magic*'s past, one is a character you know but maybe not by name, and one is a brand-new character but from a plane you've seen before.
 
@@ -184,7 +184,7 @@ I admit that I babied the heck out of this card. I clucked over it like a protec
 
 **Ethan:** By this, the third *Commander* release, it was clear that we should continue the tradition of making a Commander-relevant mechanic for the set. I was really hung up on the idea of sidekicks for your commander. We started with creatures that started the game in the command zone along with your commander, but we quickly realized that unless the cards were extremely weak or narrow in application they would practically become mandatory inclusions in any deck that ran their color. We tried creatures that improved your commander, but those didn't work with our new Planeswalker commanders. Finally, we hit upon the idea of creatures that improved if your commander was on the battlefield. Great! Nice and simple. We designed some cards, and they weren't working very well. But it was too late! Time to hand the set off to development! Good luck, suckers! Hah hah hah hah hah! We ran away like thieves with our pants on fire.
 
-![](http://media.wizards.com/2014/images/daily/cardart_goblindiplomats.jpg)
+![](https://i.ormos.uk/91/a5/91a54d702f3d537f88a0e2d90b9bacd15890fdcf2405205a6315bd7a3f490a24.jpg)
 
 *Good luck, suckers!*
 

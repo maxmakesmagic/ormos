@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Teams manifest in many ways.  Sometimes it’s a majestic coming together that just works; sometimes it’s longtime friends bonding over a mutual love of *Magic*; sometimes it’s just because someone missed a plane.  How did the make-up of this event happen for some players?
 
-![](http://media.wizards.com/2015/events/gpsj15/qq1-pardee-nass-wilson.jpg)  
+![](https://i.ormos.uk/57/d2/57d2abb637a0484e49f7efbf2c91fdb1e04779dd490c77ac294fbbd6c3a847cd.jpg)\
 **Sam Pardee, (14) Jacob Wilson, Matt Nass**
 
 Nass: We’ve been friends for a long time. We all used to live in this area.
@@ -75,14 +75,14 @@ Nass: Well, if all were right in the world, we’d be 5-0 right now.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsj15/qq1-sperling-williams-rietzl.jpg)  
+![](https://i.ormos.uk/a2/87/a2877f447103aa49ac5e40eb71ed7b6fdbe329122f7c5e70a01ac208d116d6d2.jpg)\
 **Matt Sperling, Dave Williams, (21) Paul Rietzl**
 
 Williams:  Well, we won the last time, so we figured we’d do it again.  We’ve won all the Grand Prix we’ve played in San Jose. \[Williams smiles\]
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsj15/qq1-hwang-brown-tau.jpg)  
+![](https://i.ormos.uk/ce/da/ceda57e25c8e3541473e9fe24bc0fef7c4066e7cb7c4cc60f1c815d1ce2548d0.jpg)\
 **Eugene Hwang, Andrew Brown, Jiachen Tao**
 
 Brown: Back when we really sucked at *Magic*, we bought plane tickets to Grand Prix Providence together for some reason.
@@ -99,7 +99,7 @@ Brown: On the second day we built character.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsj15/shenhar-hayne-martell-team.jpg)  
+![](https://i.ormos.uk/48/47/48479091240c54027f1b3014bc7e8723a25707139586695e6c6f06b152152594.jpg)\
 **(4) Shahar Shenhar, (23) Alex Hayne, (22) Tom Martell**
 
 Alex: I got a Facebook message from Tom asking if I was interested.  I was.

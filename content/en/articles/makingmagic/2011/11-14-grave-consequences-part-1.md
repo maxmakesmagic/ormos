@@ -85,7 +85,7 @@ Welcome to Graveyard Week. This week we'll be talking about one of my all-time f
 
 I wasn't sure what order to go with, so I decided to go chronologically. (Also note that I'm not hitting every graveyard card I did, just the ones that were most defining.)
 
-![](https://i.ormos.uk/86/4e/864ecb5a979a25a9fb6d3f2765f62347ed23745b59f4b9dea2d870d453882a13.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm169_card01ba.jpg)
+![](https://i.ormos.uk/86/4e/864ecb5a979a25a9fb6d3f2765f62347ed23745b59f4b9dea2d870d453882a13.jpg)![](https://i.ormos.uk/a3/d1/a3d10a0eb6602fa2acd6f3eeff8f8cdf785f1c85f32caf02f557ab3026067581.jpg)
 
 One only needs go back to the very first set I designed to discover that my love of the graveyard started early. This card's design would seem like a pretty straightforward story. We wanted an "enters the battlefield" effect (what Ramp;D calls an ETB effect) on a creature, so we used the effect of a common black card from *Alpha*, [Raise Dead](https://web.archive.org/web/20111114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raise+Dead). The road to a simple design, though, is never that simple.
 
@@ -95,27 +95,27 @@ For starters, ETB effects on creatures weren't a thing back then. When we (Richa
 
 Yes, that card was broken. Yes, we never were able to make draw triggers work. But it did force me to rejigger the card when the draw triggers got removed from the file. My simple solution was to just have the card have its effect happen when it entered the battlefield rather than when it was drawn. And in that roundabout fashion I designed my very first ETB creature.
 
-![](https://i.ormos.uk/a2/aa/a2aa62bde391882f44b15385dea80c56e9f75434a921c55bc15c0f7713384072.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm169_card02b.jpg)
+![](https://i.ormos.uk/a2/aa/a2aa62bde391882f44b15385dea80c56e9f75434a921c55bc15c0f7713384072.jpg)![](https://i.ormos.uk/0c/bc/0cbc98e7e2e8d318813667fa236801a4e6972d4a19bbbc665297e94bd0b3bfd2.jpg)
 
 [Intuition](https://web.archive.org/web/20111114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition) is proof that it wasn't my intent to make so many graveyard cards. I didn't even think I was making a graveyard-enabling card when I made it. I just liked the idea of a cheap instant tutor that you couldn't control what you got. But wait, couldn't you just get three of the same card? Yeah, interesting story: I didn't think of that when I made it. Once I saw how the other Ramp;D members were playing it, I explained to them that my intent was for it to be three different cards. They liked how it played as was so they didn't change it. Years later I would fix this problem by making the same card again except the way I intended (much the way that John Hughes remade *[Pretty in Pink](http://www.imdb.com/title/tt0091790/)* with the movie *[Some Kind of Wonderful](http://www.imdb.com/title/tt0094006/)*, with swapped genders, ending it the way he wanted and not what the studios made him do—poor Duckie.) This revamped card also turned out to be pretty good. I'll get to it next week.
 
-![](https://i.ormos.uk/c1/97/c197b9bbad9a08b2bab9734bb5cf19ef929a9675096926f7b6ac4f8e1ce64b72.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm169_card03b.jpg)
+![](https://i.ormos.uk/c1/97/c197b9bbad9a08b2bab9734bb5cf19ef929a9675096926f7b6ac4f8e1ce64b72.jpg)![](https://i.ormos.uk/cc/36/cc362fd96908d575414c7054b8dee35b3472635249c4adc378c33ec8094c3b08.jpg)
 
 My love for [Old Man of the Sea](https://web.archive.org/web/20111114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Old+Man+of+the+Sea) + My love for reanimation = [Coffin Queen](https://web.archive.org/web/20111114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coffin+Queen)
 
   
-![](https://i.ormos.uk/bb/b8/bbb834cb8c9ea60ca2768933cef4ff6164631f2747e84fd83d0eb3dc8735ebb3.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm169_card04b.jpg)
+![](https://i.ormos.uk/bb/b8/bbb834cb8c9ea60ca2768933cef4ff6164631f2747e84fd83d0eb3dc8735ebb3.jpg)![](https://i.ormos.uk/e7/da/e7da0837c42469f94b78445ebaecdd3ed70bf1fdda05827778e740aa45a7c1f8.jpg)
 
 I believe the original name for this card was Plague Bolt. If you can interpret the playtest name you can deduce its mechanical origin. Yes, this card was designed because I was trying to make a [Plague Rats](https://web.archive.org/web/20111114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Rats) for spells. Since spells don't end up on the battlefield, the only way to track them was to count the number in the graveyard. The "[Kindle](https://web.archive.org/web/20111114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kindle) mechanic," as we call it, proved popular and has been tapped in numerous designs since *Tempest* (often by me).
 
   
-![](https://i.ormos.uk/bf/2c/bf2c7fbb08510470e86897092f2568f4d2d665b93c81a702a1ab198bb4bd5f98.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm169_card05b.jpg)
+![](https://i.ormos.uk/bf/2c/bf2c7fbb08510470e86897092f2568f4d2d665b93c81a702a1ab198bb4bd5f98.jpg)![](https://i.ormos.uk/21/1f/211f42ed944f34484445a09371e5536e973a695469cf9bbc97124487a68abe7e.jpg)
 
 Besides graveyard cards, another long history I have in design is making broken cards where I take some old design I loved and attempt to fix it. So, I was a huge fan of [Animate Dead](https://web.archive.org/web/20111114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animate+Dead) and its *Ice Age* imitator [Dance of the Dead](https://web.archive.org/web/20111114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dance+of+the+Dead). The problem, I felt, was that it was very clunky as an Aura—not conceptually, as everyone got [Animate Dead](https://web.archive.org/web/20111114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animate+Dead), but more due to the requirements for the text. Why not turn it into a sorcery?
 
 I wanted to keep it cheap, because at the time I felt like one of the defining qualities of these cards was that they were inexpensive (ah, youth). I came up with a way to make it harder to play bigger creatures: I would add a life loss tied into the creature's converted mana cost. This was one of many cards to teach me that "mana restrictions do a much better job limiting access than life restrictions." If paying a lot of life will help you win the game, then players will spend the life. It's not so restrictive.
 
-![](https://i.ormos.uk/ee/a2/eea22845b569438ac019ca071951e587c93948465a9532bd424f1f0719620f44.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm169_card06b.jpg)
+![](https://i.ormos.uk/ee/a2/eea22845b569438ac019ca071951e587c93948465a9532bd424f1f0719620f44.jpg)![](https://i.ormos.uk/0b/cc/0bcc4c614f7ed2b3a86bc4a0ec7124ebaef28eecb82e9eac56fb59a89e5337c3.jpg)
 
 I loved [Lhurgoyf](https://web.archive.org/web/20111114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lhurgoyf). I felt at the time that it was supposed to be in black as black was more graveyard focused (I've since come to believe that both black and green are allowed a graveyard focus, each for different thematic reasons), so I moved it to black. I added flying to make it feel a little different. If you're unsure how to tell how much I loved [Lhurgoyf](https://web.archive.org/web/20111114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lhurgoyf), read the flavor text of [Revenant](https://web.archive.org/web/20111114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revenant). I wrote it as a tribute to [Lhurgoyf](https://web.archive.org/web/20111114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lhurgoyf)'s flavor text. (One of my all time favorite pieces of flavor text.)
 
@@ -126,12 +126,12 @@ These four cards are the answer to an offbeat trivia question: What is the five-
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20111114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrivener"><img alt="" src="https://i.ormos.uk/7b/a0/7ba04294b603161ddeb85d64233296ebc8f66127f42a5ef707ec92a73b376eef.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20111114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Hunter"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Treasure+Hunter"></a></div></div></td></tr></tbody></table>
 
-![](https://i.ormos.uk/fc/1b/fc1b02430da74b661bf6f388b62af683b2a6e17dbaa934d4ba4a3b8a4edee5e0.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm169_card08b.jpg)
+![](https://i.ormos.uk/fc/1b/fc1b02430da74b661bf6f388b62af683b2a6e17dbaa934d4ba4a3b8a4edee5e0.jpg)![](https://i.ormos.uk/c2/4d/c24da4f641962b669cd1ca766b29a32a83836c778a4328c2a56286dc717973f2.jpg)
 
 Here's another example where I tried to fix an older beloved card. The card in question was [Hell's Caretaker](https://web.archive.org/web/20111114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hell%27s+Caretaker) from *Legends*. I changed it from a creature to an enchantment (I'm not sure why, at the time, I thought that would weaken the card), added a cost of returning it to your hand, and made the activation happen only when you could cast a sorcery. What I ended up with was a card far more broken than [Hell's Caretaker](https://web.archive.org/web/20111114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hell%27s+Caretaker). (Perhaps you can see why I shifted from being a developer to being a designer.)
 
   
-![](https://i.ormos.uk/41/2e/412e0a41817c7af5316674df05c7ebcb8d13239781022083dda148d9c916b87e.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm169_card09b.jpg)
+![](https://i.ormos.uk/41/2e/412e0a41817c7af5316674df05c7ebcb8d13239781022083dda148d9c916b87e.jpg)![](https://i.ormos.uk/d8/db/d8dbe54e0044b56a0f678ac669fb835182430e546ae9e1e9b624e9895cb7fc00.jpg)
 
 The key bit of trivia about *Urza's Destiny*'s design was it was the one design team I've led in which I was the entire design team. One of the things I was very interested in was creating a bunch of cards that you could build new deck archetypes around. I'm very much a die-hard Johnny, so I saw my one-man team as a chance to make a super Johnny-friendly set. (Since that time I've gotten a lot more respect for balancing each set to have interests to all the various types of players rather than skewing heavily to one type.)
 
@@ -139,7 +139,7 @@ Although the books based on the block were called the *Artifacts Cycle*, it actu
 
 Interestingly, I thought [Replenish](https://web.archive.org/web/20111114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Replenish) was very powerful, so much so that I built my Future Future League deck around it. (Back then, I played in the FFL; I even built my own decks.) My deck was a mono-white deck that used [Replenish](https://web.archive.org/web/20111114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Replenish) and [Academy Rector](https://web.archive.org/web/20111114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Academy+Rector) to get [Yawgmoth's Bargain](https://web.archive.org/web/20111114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Bargain) onto the battlefield. It then used [Scent of Jasmine](https://web.archive.org/web/20111114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scent+of+Jasmine) to gain huge amounts of life, allowing me to draw my deck with the [Yawgmoth's Bargain](https://web.archive.org/web/20111114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Bargain). While this deck might sound odd, it won me a lot of FFL matches, which is saying something as I was, and am still, on the lower end of Ramp;D play skill. Despite all this, [Replenish](https://web.archive.org/web/20111114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Replenish) was printed at the cost that I turned it in at. I joke that if I realized development wasn't going to change it, I might have priced it higher.
 
-![](https://i.ormos.uk/79/f4/79f4bc0b22f3bf3742a7ebaeb89e113b107056eeb920c9fcf355e3e1f7d93489.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm169_card10b.jpg)
+![](https://i.ormos.uk/79/f4/79f4bc0b22f3bf3742a7ebaeb89e113b107056eeb920c9fcf355e3e1f7d93489.jpg)![](https://i.ormos.uk/e0/a3/e0a3d369f4a7a38559bb94f0c8f2197a561c0459eee67cd14958d4c4cbaafebd.jpg)
 
 When Michael Ryan and I [first came up with the idea](https://web.archive.org/web/20111114000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mr308) for the *Weatherlight* Saga, we decided that we wanted to make up a crew of characters that would represent all five colors and as many basic character archetypes as we could. One of the obvious archetypes was the comic relief, a character that could generate laughs. **Magic** made our choice very easy, because the game already had an iconic race dedicated to comic relief: the goblins.
 
@@ -169,12 +169,12 @@ Flash forward to the feature match arena at the Pro Tour. Once upon a time, I us
 
 One day, the special power I gave the losing player was the ability to cast spells out of the graveyard. As I was examining all the possibilities it allowed, it dawned on me that I had just come up with a pretty cool mechanic. I kept the idea locked away and then put it into the first set that it made sense in: *Odyssey*, a graveyard set.
 
-![](https://i.ormos.uk/8a/01/8a01dee0bae7d9c02e4f02a0c6157095db35c6a77851de2888ac17fac5b64ddf.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm169_card13b.jpg)
+![](https://i.ormos.uk/8a/01/8a01dee0bae7d9c02e4f02a0c6157095db35c6a77851de2888ac17fac5b64ddf.jpg)![](https://i.ormos.uk/6d/0d/6d0d28cd4aa74082f5f43262d60e9d78b67315cac2fef8ef9648bace7464c21c.jpg)
 
 I was always a fan of [Buried Alive](https://web.archive.org/web/20111114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Alive) from *Weatherlight*. *Odyssey* was a graveyard set with many cards that had extra value in the graveyard. I thought it would be neat to have a [Buried Alive](https://web.archive.org/web/20111114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Alive) variant. My tweak was to make it cheaper and an instant but limit it to only one card. This is another card that I thought of as a Johnny card with lots of flexibility. What I hadn't realized was how much *Odyssey* would change the value of having specific cards in the graveyard. [Entomb](https://web.archive.org/web/20111114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomb) went on to be a tournament staple that finally had to get banned in some formats.
 
   
-![](https://i.ormos.uk/95/b9/95b9a7f16b2974ec1b6fa3bdb2cb9d374985488e814ceeb558a1cae84e4dfa02.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm169_card14b.jpg)
+![](https://i.ormos.uk/95/b9/95b9a7f16b2974ec1b6fa3bdb2cb9d374985488e814ceeb558a1cae84e4dfa02.jpg)![](https://i.ormos.uk/c5/3a/c53ab149531dfe56c385a1d0950c6c165efd8f77b993e6e28a359e5a178b6d20.jpg)
 
 Shortly after I handed the file over to Randy Buehler, the lead developer for *Odyssey*, he told me that he thought it might be fun to add a cycle of gold Atogs to the set. He was looking for ways to help players fill up their graveyard, and he thought Atogs might be a fun way to do this. So I was given the design challenge of creating a cycle of allied-color gold Atogs.
 

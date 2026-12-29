@@ -213,7 +213,7 @@ So this week we are going to look at how the new set has impacted Extended, the 
 
 The most impressive card for Extended so far—and maybe the most impressive card from *Mirrodin Besieged* over all—is Sword of Feast and Famine. Before we get into specific decks, I thought it might be interesting to think about just how good Sword of Feast and Famine is.
 
-![](http://media.wizards.com/images/magic/daily/td/td131_sword.jpg) 
+![](https://i.ormos.uk/cf/20/cf2071571304170b1cdf36a60ea58725de8991e4042257bdcb4ade74954a6a90.jpg)
 
   
 
@@ -308,7 +308,7 @@ While, as an artifact, Sword of Feast and Famine can go into a good number of di
 
 This deck, played to the win by \_\_SipItHolla, is very reminiscent of the Standard CawBlade that so dominated Pro Tour Paris.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab130_stoneforge.jpg) 
+![](https://i.ormos.uk/3f/af/3faf6ef1aac58e7e1c5cadebe08ba5253f85f57399706ca185faf5e76d8be76c.jpg)
 
   
 
@@ -459,7 +459,7 @@ You can tell how important Tanahashi's change was because so many other Faeries 
 
 Sword of Feast and Famine, here, is taking the place vacated by Umezawa's Jitte. The Sword only costs one more mana than Jitte did, and is arguably more synergistic in Faeries. You see, Faeries is a deck that is mostly interested in playing spells on the opponent's turn: Mistbind Clique during the upkeep, Spellstutter Sprite in response to a threat, or Vendilion Clique at the end of turn (or whenever seems the best opportunity).
 
-![](http://media.wizards.com/images/magic/daily/td/td131_3Cards1.jpg) 
+![](https://i.ormos.uk/71/18/711852cff0505440862de616e15b94c8ac17ed2493ca3d9ae6a7ee5afce5e48a.jpg)
 
   
 
@@ -471,7 +471,7 @@ Yes, you have to invest three on your own turn (once), and then any time you wan
 
 Do you know what is a total disaster (at least for the opponent)? This:
 
-![](http://media.wizards.com/images/magic/daily/td/td131_vampireEquipped.jpg) 
+![](https://i.ormos.uk/a8/10/a81083f2d3469484466d000aca22cf0822adc93d7f446fc4dcf57139b38b0201.jpg)
 
   
 
@@ -549,19 +549,19 @@ Do you know what is a total disaster (at least for the opponent)? This:
 
 Another existing deck that has benefited from new options in *Mirrodin Besieged* is Steel Artifact.
 
-![](http://media.wizards.com/images/magic/daily/td/td131_signal.jpg) 
+![](https://i.ormos.uk/bb/92/bb92b464d5a62b1491e11a0492d5d9e5a14e0b94ce175df3670ae42ce1d3f90a.jpg)
 
   
 
 Signal Pest fits right into this deck, which was already focused on playing multiple artifact creatures and attacking in a gang with big ups from Master of Etherium and Tempered Steel. Not only does Signal Pest also get the same bonuses, but shares the love—or in this case the hateful, hateful, violence—with its fellow attackers.
 
-![](http://media.wizards.com/images/magic/daily/td/td131_3Cards2.jpg) 
+![](https://i.ormos.uk/a6/4d/a64d0163018ef827bfb2e078cecdff04b73a91b4c3c94962e9c0f72815718ee0.jpg)
 
   
 
 But what really classes up the joint is Tezzeret, Agent of Bolas.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl128_tezupclose.jpg) 
+![](https://i.ormos.uk/5e/0c/5e0c9aa61c3f050c64fcc66d64ad10068b7d501958f88c17fde76bff64d641f0.jpg)
 
   
 
@@ -743,7 +743,7 @@ On the subject of little guys and Battle Cry, reiderrabbit added the showcase ba
 
 The addition of battle cry makes for an interesting tension. On the one hand, you have a strategy traditionally based on creatures attacking alone. Noble Hierarch and Qasali Pridemage showcase the Bant signature mechanic early, then Finest Hour, the ultimate in exalted, tops things off as a finisher.
 
-![](http://media.wizards.com/images/magic/daily/td/td131_hero.jpg) 
+![](https://i.ormos.uk/76/d4/76d41296747b14a438a6a255bcf645af3343bf0aca1f9607ab5c7054ca6ea11e.jpg)
 
   
 
@@ -851,7 +851,7 @@ Here's another look:
 
 Azulah finished just out of the Top 8 of the recent **Magic Online** PTQ. I just wanted to highlight the same potential combinations in Naya.
 
-![](http://media.wizards.com/images/magic/daily/td/td131_mirranCrusader.jpg) 
+![](https://i.ormos.uk/6d/99/6d9965dc5963116d073f8e30636d84953100d7b0e725fcb97e494eafe4248c7b.jpg)
 
   
 

@@ -69,4 +69,4 @@ Need help?
 
 **If you do not see the Mythic Qualifier badge on your profile page and/or the Mythic Qualifier Event in-game, you need to** [**contact Wizards of the Coast customer support*immediately***](https://web.archive.org/web/20190101000000/https://mtgarena-support.wizards.com/hc/en-us/requests/new?ticket_form_id=360000419612). There are cut off times for contacting customer support, which could affect your ability to participate due to the time needed to troubleshoot your account.
 
-![](https://media.wizards.com/2019/images/daily/gsswEpB8Bw.jpg)
+![](https://i.ormos.uk/71/1c/711cbc313014ec2190425ec060fa52642426b5d790af04455cfa048c1163c88f.jpg)

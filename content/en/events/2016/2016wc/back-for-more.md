@@ -64,7 +64,7 @@ All of which might explain the frankness with which the world's No. 6-ranked pla
 
 "The goal is first place, that's really the only thing I'm going for," he said. "I'm not going to be satisfied with a winning record or even a Top 4 appearance—I'm here to win. This tournament has huge emotion weight for me, and I want to leave knowing I showed up as well-prepared as I could possibly be."
 
-![](http://media.wizards.com/2016/events/2016wc/WC-20160901-623.jpg)  
+![](https://i.ormos.uk/a9/6e/a96e08cb9dd367d62fa51cf6747daabfe3a7beeb831abc8647aa41aa68a2a321.jpg)\
 *No. 6-ranked Reid Duke has his eyes set on only one thing this weekend: a first-place finish.*
 
 Duke isn't the only returning competitor to feel that way. Fourteen of the 24 players here are making a repeat showing. Some—like defending World Champion Seth Manfield—have nothing left to prove and are here this weekend to reaffirm that they are still the best. But others like Thiago Saporito enter the weekend feeling they have something to prove. The Brazilian is representing Latin America for the second straight year, and narrowly missed the Top 4 in his last appearance, but was still ranked toward the bottom of the field by some prognosticators.
@@ -92,7 +92,7 @@ In all, more than half the field is made up of returning players. The veterans a
 
 With so much experience in the tournament, the field is more competitive than ever. And while some players may be happy to just be here, you can be sure most of them feel similarly to the world's top-ranked player.
 
-![](http://media.wizards.com/2016/events/2016wc/WC-20160901-259.jpg)  
+![](https://i.ormos.uk/5f/e4/5fe4368703e18ffb02c2fe501fac62d4ada088e4820428f15318238fb9da0ad8.jpg)\
 *No. 1-ranked Owen Turtenwald came to play.*
 
 "You don't come to the World Championship to get second," No. 1-ranked Owen Turtenwald explained. "You go to win."

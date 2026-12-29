@@ -168,7 +168,7 @@ Back on Earth? Ready to keep assimilating my text? I wouldn't be surprised if yo
 
 Havengul Lich unleashes the following devastating ability into the channel of possible **Magic** play: "Cast a target creature card from any graveyard." For a mere one colorless mana, this lich opens up all graveyards and dumps them on my spellcasting palette for a turn. Creatures you've axed from the other side of the board can become your unwilling slaves. Creatures within your original ranks can return after they've fallen.
 
-![](http://media.wizards.com/images/magic/daily/ftl/wretyfughjadsfiuygduydj.jpg) 
+![](https://i.ormos.uk/76/71/767136c5a640c7672d8f38b150fe5ad5511124510cd3466a2f76b90814317e95.jpg)
 
 Havengul Lich | Art by [James Ryman](https://web.archive.org/web/20120112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22James+Ryman%22])
 
@@ -249,7 +249,7 @@ There's a lot of swirling parts. The deck's creatures all like to be reduced by 
 
 But the real key is Jace's Archivist. I've spoken this card's praises before, and this deck allows this Windfall machine to really shine. The Archivist allows for mass draw and discard, hopefully loading the graveyard with swaths of creatures. Plus, Liching it back is like the cure to its summoning sickness (in a sense). And it doesn't die to Heartless Summoning!
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl177_jace.jpg) 
+![](https://i.ormos.uk/7c/8d/7c8db2bec4f814de4237d7b0cbd665d6871be58e87aa30355d976a8c2b476df5.jpg)
 
   
 

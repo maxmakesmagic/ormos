@@ -93,15 +93,15 @@ As always, I'll try to answer as many questions as I can, but here's why I might
 
 With that out of the way, on with the questions. I'll start with the one I got the most.
 
-![](https://media.wizards.com/2019/images/daily/tv2ZxK2W9R.jpg)
+![](https://i.ormos.uk/21/50/2150e69952ed0b61325fdb62fd18a7a306b335f89d23920e696856fff8bdaf63.jpg)
 
-![](https://media.wizards.com/2019/images/daily/6kJAvn6VVF.jpg)
+![](https://i.ormos.uk/36/e5/36e511294cd4896e4858727df007192f3b3e9bd921e88a9fe042b872f35f0777.jpg)
 
-![](https://media.wizards.com/2019/images/daily/VDZ7VvclCs.jpg)
+![](https://i.ormos.uk/97/41/97413dfe5af3710b714d23525e10aeff14f3ed13550fd88e13b47dfe6070c755.jpg)
 
-![](https://media.wizards.com/2019/images/daily/uESk4AtwKj.jpg)
+![](https://i.ormos.uk/3a/15/3a1567678d9bbf0fa996e2a6780eef524a240486b5fe584608635472b2947dbf.jpg)
 
-![](https://media.wizards.com/2019/images/daily/ZwsiCOr59R.jpg)
+![](https://i.ormos.uk/8a/48/8a486884f68a0c39b6690d323c04e1f20f4190e1844e0513c6e80ee36be9f765.jpg)
 
 The Creative team had total control over which of the guilds sided with Bolas and which didn't, within the following constraints:
 
@@ -117,7 +117,7 @@ Other than that, the Creative team was free to pick and choose whichever guilds 
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/caJ8VyznRP.jpg)
+![](https://i.ormos.uk/38/37/38370df3830bbe91c86c86f2cb000a285543c428d6606130e489447196be8ff6.jpg)
 
 There were a number of reasons.
 
@@ -128,13 +128,13 @@ There were a number of reasons.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/D72UUxysLX.jpg)
+![](https://i.ormos.uk/ff/b5/ffb54c771635441e29718435e1f25df7cb07ea97947edcd99e5196037b6dcb63.jpg)
 
 Not really. The Bolas influence had more to do with the Planeswalkers and legendary characters, but the essence of the guilds hadn't really changed, and the guild mechanics are more about the nuts and bolts of the guilds, which we wanted to keep constant.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/vn7mqB0iQP.jpg)
+![](https://i.ormos.uk/aa/ed/aaed400de16370ee9669fc050aa5e43da4818e80f7cc0151b1ec4ac8db135dfb.jpg)
 
 In some ways, *Ravnica Allegiance* has two new Planeswalkers. Let me explain. When the Creative team was figuring out which guilds would be Bolas aligned, they realized that two of the guilds, Azorius and Orzhov, didn't have a Planeswalker from Ravnica. So, they figured out what they needed and then went earlier in the Bolas Arc (one of the perks of planning ahead) and stuck them in. Dovin was a good fit for *Kaladesh* because they knew that the Consulate was going to be the "bad guy," which needed a face, and he was white-blue. Kaya wasn't a clean fit for any of the Standard-legal sets, so they found a way to work her into *Conspiracy: Take the Crown*.
 
@@ -142,7 +142,7 @@ The reason for seeding them ahead of time is that it would add to the feel of Bo
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/xn95AmXl5N.jpg)
+![](https://i.ormos.uk/ba/87/ba8717c60b71dd74bfcf2cf7dbeb266e7f8b79a6a77b4869601b1c8046023c7c.jpg)
 
 That was mostly story driven, but obviously influenced by our understanding of which characters are more popular. One of the fun things about a return is we get to revisit characters and make new cards for them. That usually influences us to have a decent amount of repeated legendary characters.
 
@@ -150,7 +150,7 @@ From a vision design standpoint, *Ravnica Allegiance* worked like any other set.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/tMhlXr56Kk.jpg)
+![](https://i.ormos.uk/ce/9e/ce9eeec51b28c91ac7a926a57ed162e3577278f41bb28967ddcc402d6bd3ca98.jpg)
 
 Vision Design and Creative have a pretty good flow established. There's a lot of back and forth so that each group is able to make sure that their best ideas are getting incorporated. With an established world like Ravnica, things are a little easier because more of the elements of the world are known.
 
@@ -158,13 +158,13 @@ Vision Design and Creative have a pretty good flow established. There's a lot of
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/X2b1Qx3iWc.jpg)
+![](https://i.ormos.uk/6b/ed/6bedf51f4ba43bf28769b4152f635e3b5d79f148ebfc7011fad8937af00a5f10.jpg)
 
 Both the second and third trips to Ravnica used the first trip as the basic model for how the sets were built. One of the byproducts of this is that the sets have a bit of a throwback design feel. In exploratory design, I had some ideas about how we could restructure the guild sets to make them a bit more modern in their design, but as *War of the Spark* (the May expansion also set on Ravnica) was doing a lot of innovative things, we decided that it would be best to start our return to Ravnica with a more tried-and-true guild model.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/C62lKBmpn4.jpg)
+![](https://i.ormos.uk/21/66/216681cfebc1b1edfcc9447e004eb3de244d8e10f984e2bde64513624e23b85a.jpg)
 
 When the sets were drafted together in original *Ravnica* block, we did spend some time making sure there was a certain amount of overlap. Once we separated them in *Return to Ravnica* block, we spent less time on it. Not zero, it is something we thought about usually on a card-by-card basis, especially when designing monocolor cards.
 
@@ -172,7 +172,7 @@ What we find is that guild mechanics tend to be a bit simpler and more open-ende
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/fX9Dg4rmr1.jpg)
+![](https://i.ormos.uk/4c/aa/4caac1059428262cb00ebb9c2220696dd277ff684acd5c66a5481789305cd17f.jpg)
 
 I think you have a little bit of a misunderstanding of how set math works. The way we come up with a number for set size has to do with how many cards we can print on the various sheets we have. For example, the reason a large set has 53 rares and fifteen mythic rares is because we print (mostly) on eleven-by-eleven sheets. Printing each rare twice and each mythic rare once gets us 121 cards, which is exactly the number of card slots on eleven-by-eleven sheets.
 
@@ -184,7 +184,7 @@ All of this is a long-winded way of saying that removing the extra piece of art 
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/ZVyIvoVHGL.jpg)
+![](https://i.ormos.uk/a6/05/a605183785bcffe9e48bfbe6c54cce4d4dcd491defa9906bfe4de2d7b54df610.jpg)
 
 The lead concepter for each set helps figure out what each card represents flavorfully and helps write the art descriptions. Much of what the Simic creatures are labeled as depends on the card concepting. Doug Beyer then helped with the creature types. It's Doug's job to always do a pass on the creature types and make sure they're internally consistent. Here's a blurb that Doug wrote about the Simic and their creature types for a little behind-the-scenes glimpse of the making of Simic:
 
@@ -192,19 +192,19 @@ I'm taking "Mutant" to mean "a creature of a single race type that has been gene
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/1EzyR4JUbz.jpg)
+![](https://i.ormos.uk/5a/52/5a523fb72e72c9ac3c80685ef7bf4c3a8c77bfd219929dc5c5aa3546c89977bd.jpg)
 
 It's highly unlikely, as we have a rule that we only reference the Commander format in cards made specifically for a *Commander* product. We've learned over the years that having text that doesn't matter most of the time tends to both cause confusion and warp how players evaluate cards. For example, if you made a 2G 5/5 that gains trample if you have four or more artifacts, many players won't play it in a deck without a lot of artifacts even though a 5/5 for 2G would be very good. Players are not great at ignoring extra text. The only exception we've found is very flavorful trinket text where it makes the card holistically feel cooler even if it isn't adding a lot of mechanical advantage (things like "protection from Dragons"). Unfortunately, "can be your commander" doesn't fit that requirement.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/70SbkhOgcN.jpg)
+![](https://i.ormos.uk/c5/dd/c5dde6f9f5a7050c6dda48bbab00224b8cd121f48bbda67fbf5aa16a7c6068dd.jpg)
 
 The events of *Ravnica Allegiance* happen slightly after the events of *Guilds of Ravnica*. For instance, the last story spotlight in *Guilds of Ravnica* occurs before the first story spotlight of *Ravnica Allegiance*.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/OppxSrMcwF.jpg)
+![](https://i.ormos.uk/8b/8c/8b8ca88881599e14b38c703594b41af91a508f55fb692e7cee94043ebe704868.jpg)
 
 A couple reasons:
 
@@ -222,19 +222,19 @@ Many years ago, I went to an interesting talk at the Great Developers Conference
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/WKMWN1mKUP.jpg)
+![](https://i.ormos.uk/42/af/42af1fd08575ffab5f1a1c56ac37a29aa61019cc9fd62c26a21d1ad1b0829240.jpg)
 
 Interestingly, R&D thinks about this backward from you. If we could come up with a solid mechanical underpinning for each of the ten guilds, we would. The ones that tend to work the best are the ones where there is a strong mechanical theme that we can keep coming back to. Having Simic able to connect to +1/+1 counters is a feature of the guild, not a bug. We'll make other sets that have green-blue archetypes (such as *Ixalan*'s Merfolk), and those sets can do different things. We want Simic to feel Simic-y, and a big part of that is having all the Simic cards from various sets play well with one another. The strong mechanical foundation is a big tool in helping us do that.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/oMiPP17f0g.jpg)
+![](https://i.ormos.uk/85/f8/85f83fa8d7dc3cc4b1f37b1a8f7615397b27f10fe99337cbb8728c2656aeb99a.jpg)
 
 Evergreen mechanics can ebb and flow in their usage. Sometimes, they tie in perfectly with what sets are doing and get ramped up. Other times, they conflict and get ramped down. For example, fight is a red and green mechanic. Gruul is a guild all about fighting. The overlap between those two things just pushes us to up the number of fight cards we make. As always, the pendulum swings, and things will change, so if you're a fight fan, enjoy the current environment. If not, don't worry, it won't last forever.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/ty4fQ2xMBl.jpg)
+![](https://i.ormos.uk/20/d9/20d92b4fa6491ed0d381d949828edd18649417b0d12138cf850d16654c106f09.jpg)
 
 Ravnica sets always make us have to choose between creating ten-card cycles and creating five-card cycles. The former helps worldbuilding, while the latter is more about giving the individual set some definition. Usually, we err toward the former over the latter, as players tend to expect ten-card cycles on Ravnica. The lockets are the kind of cycle we always finish because it's part of the mana fixing. The goal is to make sure that all ten guilds have equal access to the same mana sources, so this isn't the kind of cycle we'd limit to just five cards.
 

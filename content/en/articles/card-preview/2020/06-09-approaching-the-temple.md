@@ -84,7 +84,7 @@ First, walk cautiously as we journey to the Izzet Temple of Epiphany, depicted h
 
 Be sure to watch yourself as we make our way toward the entrance. One false step, and there's no telling for how long you might fall.
 
-![Temple of Epiphany](https://media.wizards.com/2020/images/daily/Temple-of-Epiphany_cardart.jpg)
+![Temple of Epiphany](https://i.ormos.uk/39/63/3963006de501c774d949c67d7cf8b3e339b2f27b73248c266ebf01e13a99c043.jpg)
 
 Temple of Epiphany | Art by: [Adam Paquette](https://web.archive.org/web/20200609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Adam+Paquette%22%5d)
 
@@ -92,7 +92,7 @@ Temple of Epiphany | Art by: [Adam Paquette](https://web.archive.org/web/2020060
 
 Next, the Golgari Temple of Malady deserves only our closest and most careful attention. [Titus Lunter's](https://web.archive.org/web/20200609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Titus+Lunter%22%5d) grim M21 depiction takes us to a dark setting where mostly shadow resides. Intricately carved serpents hold in place a vessel of pale light, the only source for the nearby vines which crawl up the surrounding columns searching for daybreak. But the clouds rarely part here.
 
-![Temple of Malady](https://media.wizards.com/2020/images/daily/Temple-of-Malady_cardart.jpg)
+![Temple of Malady](https://i.ormos.uk/44/46/44467e0db1d48c30deaa7555dfa65c68d5b30773adf7c48f53b181a9e0bb1230.jpg)
 
 Temple of Malady | Art by: [Titus Lunter](https://web.archive.org/web/20200609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Titus+Lunter%22%5d)
 
@@ -100,7 +100,7 @@ Temple of Malady | Art by: [Titus Lunter](https://web.archive.org/web/2020060900
 
 Even more mysterious than the Simic Temple of Mystery is the location of its entrance. [Piotr Dura](https://web.archive.org/web/20200609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Piotr+Dura%22%5d) shows us a mystical place encircled by pristine waterfalls, two megalithic hands sprouting from the center like the giant trunks of ancient trees. If there weren't almost certainly forces of magic at play in the creation of this temple, it would seem a natural beauty of its own making.
 
-![Temple of Mystery](https://media.wizards.com/2020/images/daily/Temple-of-Mystery_cardart.jpg)
+![Temple of Mystery](https://i.ormos.uk/5e/3e/5e3ed618bf66214cdd82675d505f402054a49b656af53a2cf7e528688ea009e9.jpg)
 
 Temple of Mystery | Art by: [Piotr Dura](https://web.archive.org/web/20200609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Piotr+Dura%22%5d)
 
@@ -108,7 +108,7 @@ Temple of Mystery | Art by: [Piotr Dura](https://web.archive.org/web/20200609000
 
 Step quietly, for not a sound can escape the gothic chambers of the Orzhov Temple of Silence. [Adam Paquette](https://web.archive.org/web/20200609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Adam+Paquette%22%5d) imagines for us a place of desolation, bereft of pleasantries, reached only via a misty black waterway. Here, the truest path to righteousness is one devoted also to darkness.
 
-![Temple of Silence](https://media.wizards.com/2020/images/daily/Temple-of-Silence_cardart.jpg)
+![Temple of Silence](https://i.ormos.uk/d8/34/d83440a05d2b9d876be0363d6253e92892e0bd084ff8891238865c903d7e36e2.jpg)
 
 Temple of Silence | Art by: [Adam Paquette](https://web.archive.org/web/20200609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Adam+Paquette%22%5d)
 
@@ -116,6 +116,6 @@ Temple of Silence | Art by: [Adam Paquette](https://web.archive.org/web/20200609
 
 And now we end our tour at the Boros Temple of Triumph, a colosseum-like structure known to warriors and champions far and wide. [Piotr Dura](https://web.archive.org/web/20200609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Piotr+Dura%22%5d) depicts a cliffside view surrounded by the statues of honored fighters. This temple inspires to victory all those who come in search of strength and guidance.
 
-![Temple of Triumph](https://media.wizards.com/2020/images/daily/Temple-of-Triumph_cardart.jpg)
+![Temple of Triumph](https://i.ormos.uk/12/b6/12b67da0602d7c2b6aacfaf80a3b790ab3b236b95841e0d73b8058f06f13a8a4.jpg)
 
 Temple of Triumph | Art by: [Piotr Dura](https://web.archive.org/web/20200609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Piotr+Dura%22%5d)

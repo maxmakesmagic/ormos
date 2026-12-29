@@ -72,7 +72,7 @@ You know what? It's been a long couple of weeks. I think we've all earned oursel
 
 # Plane-Cation Chronicles
 
-![](https://media.wizards.com/2019/images/daily/UOhQqi7C0u.png)
+![](https://i.ormos.uk/fa/9f/fa9f8e0940a366359d5ca1cd9fd7aac31df294315edba5a412a725b4e2e747d9.png)
 
 Pack your [bags](https://web.archive.org/web/20190718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bag+of+Holding), wear comfortable shoes, and hold onto your Spark at all times—it's time to hit the Multiverse in our new Chronicles event series, Plane-cation!
 
@@ -89,17 +89,17 @@ As for the rewards themselves, we decided to keep it pretty basic.
 
 # Taking the Scenic Route
 
-![](https://media.wizards.com/2019/images/daily/ZsfO6UYOeQ.png)
+![](https://i.ormos.uk/1a/67/1a673dfb4cb73ccb8423860ee76a3e4ab9f269d640330ab8347ccfd4551afc03.png)
 
 As you play, you'll be able to pick up the perfect souvenirs from your sojourn across the Blind Eternities: each Plane-cation event will reward one of each of the five basic land types, using artwork based on the location. For our first stop, Ravnica, you'll be able to earn six new basic lands to add your collection: [Plains](https://web.archive.org/web/20190718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=289310), [Island](https://web.archive.org/web/20190718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=289316), [Swamp](https://web.archive.org/web/20190718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=289317), [Mountain](https://web.archive.org/web/20190718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=289321), [Forest](https://web.archive.org/web/20190718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=289325), and [Forest](https://web.archive.org/web/20190718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=461001). Wait, *more* Forest? On Ravnica? That seems . . . unlikely.
 
-![](https://media.wizards.com/2019/images/daily/MD20190718_Ravnica.jpg)
+![](https://i.ormos.uk/ee/80/ee8003e902d42709518363f63ce988d5b2033ea62125095071f9f76c6ac6bf0d.jpg)
 
 Well, while we try to find a map (and maybe a [different tour guide](https://web.archive.org/web/20190718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=460977)), we also want to call out that your first win will also reward 1,000 XP. It's important to note that each reward can only be earned once, but for basic lands, that's all you'll need: once the basic land is added to your collection, you'll be able to add any number of copies to any number of decks.
 
 In addition to the event rewards, you'll also be able to use gems to purchase additional basic lands and basic land card styles in the Store. And for those of you who get a little homesick, the event rewards will be purchasable for gold at a later date.
 
-![](https://media.wizards.com/2019/images/daily/MD20190718_Bradley.jpg)
+![](https://i.ormos.uk/89/7d/897d258a84ddcc7d25cdaf168bbab006ba62d336f7996ab3625cea9b4f4a1ba0.jpg)
 
 # Basic Land Filter
 
@@ -119,7 +119,7 @@ In addition to Pauper and Treasure Constructed, we're going to be trying out thr
 
 What, you thought the inter-dimensional threat of an Elder Dragon set on godhood would mean everyone on Ravnica would finally decide to just . . . get a long for a bit? *Nah*. With this event, you'll pick from one of ten preconstructed decks to play with, each representing one of the ten guilds of Ravnica. You'll be able to preview the decks before selecting which one to begin with, and if you decide to swap allegiances, you'll be able to pick a different deck between matches. Also, please note that what happens on Ravnica stays on Ravnica—the decks and the cards you use for this event will not be added to your collection.
 
-![](https://media.wizards.com/2019/images/daily/MD20190718_Guild.jpg)
+![](https://i.ormos.uk/25/86/25869db05bcff022012cb657878748be6a4e35f99c9246cab5736256bd8c3796.jpg)
 
 This is the new technology for the game, and the first time we're holding an event where you pick a preconstructed deck that uses cards that won't be added to your collection, so any feedback on the process is greatly encouraged!
 

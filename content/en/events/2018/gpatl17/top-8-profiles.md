@@ -57,7 +57,7 @@ Learn more about Grand Prix Atlanta's Top 8 competitors—including who they are
 * * *
 
   
-**![](https://media.wizards.com/2017/events/gpatl17/t8-stark.jpg)Name:** Ben Stark
+**![](https://i.ormos.uk/96/3f/963f6b59f6b0d6d13c4e07798c812ca2264bf2a137b77bfacc2999d1344c89e5.jpg)Name:** Ben Stark
 
 **Age:** 34
 
@@ -102,7 +102,7 @@ Pro Points and money.
 * * *
 
   
-**![](https://media.wizards.com/2017/events/gpatl17/t8-vess.jpg)Name:** Lawrence (Andy) Vess
+**![](https://i.ormos.uk/ec/4f/ec4f113b53bf4c43bca75081a378a2a31aa65a4bfa99064b5aadf96c089e92a8.jpg)Name:** Lawrence (Andy) Vess
 
 **Age:** 28
 
@@ -141,7 +141,7 @@ A chance to go to Spain and play on the Pro Tour.
 * * *
 
   
-**![](https://media.wizards.com/2017/events/gpatl17/t8-baumeister.jpg)Name:** Corey Baumeister
+**![](https://i.ormos.uk/ff/b5/ffb5ac89acf0da79589ba50e2d1988e91d77bdb19b07680505dc47e4a16ca1d3.jpg)Name:** Corey Baumeister
 
 **Age:** 27
 
@@ -180,7 +180,7 @@ It means I am the only one to do four in a row. Very happy.
 * * *
 
   
-**![](https://media.wizards.com/2017/events/gpatl17/t8-zakrzewski.jpg)Name:** Sam Zakrzewski
+**![](https://i.ormos.uk/90/29/9029315dc13697a324931a9c8e3717bb62093e2c011168db8f8afe3c2c86153c.jpg)Name:** Sam Zakrzewski
 
 **Age:** 25
 
@@ -217,7 +217,7 @@ Finally broke through and am very excited for a Pro Tour. Also that when my brot
 * * *
 
   
-**![](https://media.wizards.com/2017/events/gpatl17/t8-lloyd.jpg)Name:** Alex Lloyd
+**![](https://i.ormos.uk/0e/d5/0ed58d15910bee9d2b32aaf8ae0055e9ced802959c5eae6f740a6cbe7d510c2f.jpg)Name:** Alex Lloyd
 
 **Age:** 28
 
@@ -258,7 +258,7 @@ It means I'm not living in my *Magic* past anymore. Nice to have recent results!
 * * *
 
   
-**![](https://media.wizards.com/2017/events/gpatl17/t8-garcia.jpg)Name:** Sergio Garcia
+**![](https://i.ormos.uk/a6/3e/a63eccfa57ddc7a3405ad75b64ab4f137bda245952579bce9d0b3308b4d29bd0.jpg)Name:** Sergio Garcia
 
 **Age:** 27
 
@@ -299,7 +299,7 @@ Everything. I have been playing and dedicating my life to the game, judging and 
 * * *
 
   
-**![](https://media.wizards.com/2017/events/gpatl17/t8-sochurek.jpg)Name:** Petr Sochůrek
+**![](https://i.ormos.uk/be/10/be10ef8f9c952022824f47ce82e7033df978548e2a32bd1e30fb86047da2aadd.jpg)Name:** Petr Sochůrek
 
 **Age:** 23
 
@@ -344,7 +344,7 @@ Makes me feel better after a bad Pro Tour.
 * * *
 
   
-**![](https://media.wizards.com/2017/events/gpatl17/t8-cleave.jpg)Name:** Trey Van Cleave
+**![](https://i.ormos.uk/a1/78/a17890df43b8ec6e91be64362b0cd9cb468dab24895ba8989374300faff08a7d.jpg)Name:** Trey Van Cleave
 
 **Age:** 42
 

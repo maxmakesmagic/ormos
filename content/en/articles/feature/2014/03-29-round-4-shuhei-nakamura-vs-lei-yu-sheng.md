@@ -73,7 +73,7 @@ Nakamura denied him two mana and "demonic sacrificial fodder" by pointing [Bile 
 
 Turn 5 [Pack Rat](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat) with 3 mana open was the final nail in the coffin though. When Lei passed the turn dropping a relatively-underwhelming [Courser of Kruphix](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix), Nakamura simply made a copy of [Pack Rat](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat)s, before untapping and casting another from his hand. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/r4_nakamura.JPG)
+![](https://i.ormos.uk/c9/44/c944cf588573d6f1c3b5296871d1badfd29437d3a66a0f050617aafda1fb7c68.jpg)
 
 *A flurry of hand disruption from Nakamura quickly destroy's Lei's chances.* 
 
@@ -91,7 +91,7 @@ Ripping a 4th land off the top and tapping [Sylvan Caryatid](https://web.archive
 
 Despite Nakamura's attempts to block, Lei was able to cough up enough creatures to keep [Desecration Demon](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon) tapped, until he finally finished it off with [Dreadbore](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreadbore) and clinching the match with the [Reaper of the Wilds](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+of+the+Wilds) that had proved problematic to remove. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/r4_lei.JPG)
+![](https://i.ormos.uk/92/14/92143d3405ee2be27c31c2f5ee668e1f415cf8be29265db69ee8effe695d251c.jpg)
 
 *Lei Yu Sheng equalizes the score against Hall of Famer Shuhei Nakamura.* 
 

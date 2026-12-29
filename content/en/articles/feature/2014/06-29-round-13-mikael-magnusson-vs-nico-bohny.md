@@ -71,7 +71,7 @@ Magnusson's draft surely could have gone better, especially in *Theros*, where a
 
 "I'm super happy with my deck," Magnusson replied with Swedish sarcasm.
 
-![](http://media.wizards.com/2014/events/gpmil14/FM13_Magnusson.jpg)
+![](https://i.ormos.uk/3a/41/3a41e6f7918d09df05d689c914a8e6374ffed4b346cb11e528f87d20219bd527.jpg)
 
 *Magnusson had his back against the wall against his Swiss nemesis.*
 

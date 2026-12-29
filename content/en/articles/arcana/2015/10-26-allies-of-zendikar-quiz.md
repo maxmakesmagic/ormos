@@ -70,7 +70,7 @@ The *Battle for Zendikar* rages on. How well do you know the Allies fighting to 
 5.  Which Ally was once a lullmage but now works to rouse the land's fury?
 6.  Three creature types of Allies are able to fly. One of them is Angel, as mentioned in the first question. Name the other two.
 
-![](http://media.wizards.com/2015/images/daily/qrt85lbzzf.jpg)
+![](https://i.ormos.uk/fb/83/fb83e36e88cf9fd325e981063319ec9cc9e2c1dc408ab16bea58ca689f3a2e09.jpg)
 
 [Gideon, Ally of Zendikar](https://web.archive.org/web/20151026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) | Art by [Eric Deschamps](https://web.archive.org/web/20151026000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Eric+Deschamps%22%5D)
 

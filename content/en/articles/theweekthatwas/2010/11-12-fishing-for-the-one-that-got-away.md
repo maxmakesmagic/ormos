@@ -83,13 +83,13 @@ render_recovery:
 ---
 The 2010 Pro Tour season is coming to its close. Only Grand Prix–Nashville, Grand Prix–Florence, and The World Championships are all that remain on the schedule before the Player of the Year standings are written in permanent ink. With a 15-point lead, and Level 8 benefits wrapped up for next season, there will be plenty of attention paid to Brad Nelson at every event between now and the moment the Player of the Year hardware gets handed out in Chiba. For now let us look at some of the players hoping to level up over the next three weekends of action.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw116_brad1.jpg)  
+![](https://i.ormos.uk/7b/42/7b42f64e5beb5c9dcb3b6eca809a6104b15aa404bd1418fd37e101ff16582a48.jpg)
 
 Last season saw eight players lock up Level 8 Players Club benefits complete with appearance fees, free airfare, and accommodations. Heading into Nashville only Brad has assured that status for 2011. Paulo Vitor Damo da Rosa has all but locked it up, needing only the minimum two points for playing in World Championships to cross the 50 point threshold and it would be hard to imagine the Hall of Fame inductee not finding 4 points between now and the last round of Worlds. 
 
 The next closest player is Luis Scott-Vargas, sitting at 42 points in the Level 7 lounge and hoping to get the 8 points needed for an upgrade with only two events on his itinerary. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw116_luis1.jpg)
+![](https://i.ormos.uk/b4/67/b4678570d77fa8f08d175ddca4f1408718da0787e26f517433b5ea1122c9c6c3.jpg)
 
 "I'll be hitting up Nashville and Worlds, but skipping Florence. Unfortunately, Florence is on Thanksgiving weekend, which kind of rules it out," said Luis of the remaining schedule. "I don't usually have any sort of expectation when I play in tournaments, but my goal is certainly to hit 50 points for the year. Every point I get in Nashville is basically one less round I have to win at Worlds, so hopefully I'll go into Worlds needing a Top 200 instead of a Top 16!"
 
@@ -97,7 +97,7 @@ Luis has accrued the bulk of his points by playing the type of Pro Tour **Magic*
 
 With teammates Paulo Vitor Damo da Rosa, Josh Utter-Leyton, and Brad Nelson making the Top 8 and David Ochoa one win off from the final table, Luis looked back at San Juan as a missed opportunity despite a solid showing. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw116_luis2.jpg)  
+![](https://i.ormos.uk/47/c2/47c282f536c94fa7982e8ffd2f8b29f149d0075332a9196d8d79a04a6b9cf193.jpg)
 
 "We had the best deck and the best draft strategy, and put 3 in the Top 8 and one in the Top 12," said Luis, referring to the Blue-Red-Green Burn deck his team played for the Block Constructed portion of the event. "My Top 50 finish is actually pretty disappointing, and I feel like I had the potential to do much better in the tournament. Losing the finals of both my drafts certainly didn't help."
 
@@ -109,13 +109,13 @@ Once Nashville is in the books LSV's full attention will turn to the Constructed
 
 "I'm doing a fair amount of testing both on and off **Magic Online** for Worlds, with a whole cast of characters," he explained. "Besides the usual crew—Josh Utter-Leyton, PV, David Ochoa, Brad, Ben Stark—we are meeting up with such notables as Pat Chapin, Paul Rietzl, Owen Turtenwald, Brian Kibler, Conley Woods, and probably more. I don't usually test with such a big group, but people are just kinda coming to California and gaming before Worlds."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw116_luis4.jpg)  
+![](https://i.ormos.uk/d1/dd/d1ddbff3272d71c113ef0c76d6b1deede952eabf624f3fb1922415d59a1833e8.jpg)
 
 After a long Pro Tour season Luis is going to reward himself with some extra time in the country that is playing host to the World Championships. 
 
 "I'm actually going to be in Japan for a while, both going early and staying later as a vacation. Japan is pretty awesome!" said Luis of his plans for the break between the end of the season and the start of the next. "The break is definitely appreciated. These past two months have been very busy, and having a few off is something I look forward to, at least now. Ask me in January and I'll probably be chomping at the bit to go battle! Besides, there is always more work to do on ChannelFireball, and hopefully the time off will let me improve the site even more."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw116_juza1.jpg)
+![](https://i.ormos.uk/8c/ed/8ceded8370a2b998ad2c5ba678521cebb4f4040af9292e57619b5bc0a94a3bf1.jpg)
 
 Right behind Luis is Martin Juza who vaulted into Level 7 membership with his win at Grand Prix–Bochum. Before that event he was not sure if he would make it across the 40-point threshold this season but now finds himself looking to pick up nine points over three events. He will be attending the Grand Prix in Nashville and Florence before heading to Japan for Worlds. 
 
@@ -129,13 +129,13 @@ Martin will be preparing for Worlds on **Magic Online** with his countryman Luca
 
 "We'll probably meet with the Japanese and the ChannelFireball crew and see what we all came up with," said Juza. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw116_juza2.jpg)  
+![](https://i.ormos.uk/d1/ad/d1ad39ec399db0362c9dc1a30926bfbb61c49ce7ff689b3d1e4743c2f65b04b5.jpg)
 
 Level 7 is going to be crowded during Worlds player registration as Brian Kibler, Yuuya Watanabe, Guillaume Matignon, Paul Rietzl, Shuhei Nakamura, and Simon Görtzen merely need to sign up for Worlds to cross into 40-point territory. Marijn Lybaert—who is apparently retired after his Amsterdam Top 8—and Kyle Boggemes need to find an extra point somewhere along the way to hit that next level. 
 
 The second-place finisher from Pro Tour–San Diego picked up more than half of his 2010 points from that first event. With only Nashville and Worlds on his docket, Kyle was confident he could find that one point. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw116_boggemes1.jpg)  
+![](https://i.ormos.uk/8c/fb/8cfbf0097179ceac80b9cefde5dbbe404c5b238f44c047f5d0233b9f01df5d4f.jpg)
 
 "I expect to do well at Grand Prix–Nashville because I am confident with this Limited format," said Boggemes. "I am shooting for a minimum of Top 200 at Worlds because I can lock up Level 7."
 
@@ -147,7 +147,7 @@ While most players focus on Standard and Limited for Worlds, Boggemes was thinki
 
 "I am playing a lot of local events and doing **Magic Online** drafts to get prepared for Standard and Draft," said Boggemes. "I am going to look into Extended after the Winter King tournament since it will shape the format."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw116_gd1.jpg)
+![](https://i.ormos.uk/90/dd/90dd7bcfd35b9124a5eb88085ebe5fd6eca82ab0a13f5b2b787cf50dfa4a41f5.jpg)
 
 Hasbro doesn't underwrite **Magic** trips until Level 6 benefits kick in and there is a clump of players looking to get from merely being qualified to play to getting paid to play in every 2011 Pro Tour. Gaudenis Vidugiris was a Level 7 member throughout this season even though he has not been able to fully enjoy the benefits due to a full-time job that began this year. Still, he has made the most of his chances and needs only a couple of extra points for Level 6 next year. 
 
@@ -159,7 +159,7 @@ Given how much more limited his free time has become, Vidugiris was excited to b
 
 "Given that I've started a full-time law job in January I knew that I wasn't going to be able to prep as much or attend as many events as I did last year," he explained. "So, I'm pretty thrilled with having Level 6 nearly locked."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw116_gd2.jpg)  
+![](https://i.ormos.uk/37/dd/37ddc2ff7919f6c9f696cc744c0da01ebac7d377be12298cf2a2332ffeeafd17.jpg)
 
 A Top 16 finish at Grand Prix–D.C. was his best finish on that circuit but Vidugiris could not help but look at that event as the one that got away if he somehow missed out on Level 6 membership. 
 
@@ -169,7 +169,7 @@ Vidugiris, who will be playtesting for Worlds with his good friends Sam Black an
 
 "I wish events were a bit more spread out," said the Grand Prix–Tampa winner. "Conveniently located back-to-back-to-back events are awesome, especially when traveling like I was last year. But three or four events in a row gets to be too much, especially when they are on different continents."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw116_woods1.jpg)
+![](https://i.ormos.uk/60/af/60afa49085c9c49508207c87fc7ecd6419205f2d0120ffe1d81939f989398054.jpg)
 
 Conley Woods is another player who needs to find two more points beyond registering for Worlds in order to lock up Level 6. Woods has definitive plans to attend Nashville and Worlds but has not discounted the possibility of a trip to Italy. 
 
@@ -179,7 +179,7 @@ Conley has had a solid season of Top 16 and Top 32 finishes after getting things
 
 "This season has definitely been an 'off' year, if you will," admitted Woods. "I haven't capitalized on a lot of close chances and as a result don't have many insane finishes or anything. That said, these types of years are bound to happen to everyone and you just need to make the most of it. Securing a Level 6 spot despite the somewhat lackluster year is a nice feeling, but the year has granted me much more than Pro Points. I feel I have learned more about myself and **Magic** this year than any other in my past, so I have no regrets. I am looking forward to having a big year next year though!"
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw116_woods2.jpg)  
+![](https://i.ormos.uk/ea/62/ea62292d4601cb14c0ddf940508f6bdb4a41ff52dd6b2a8786b94ce28ce21b53.jpg)
 
 There is no one event that Woods felt was "the one that got away." 
 

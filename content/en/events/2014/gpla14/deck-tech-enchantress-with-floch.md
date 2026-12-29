@@ -61,7 +61,7 @@ render_recovery:
 ---
 No. 5 Ivan Floch from the Slovak Republic piloted a U/B Control deck to the Top 8 of Pro Tour *Khans of Tarkir* last weekend, but he switched to a different deck for this GP: he's playing a green-black deck that combines [Nykthos, Shrine to Nyx](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx), [Eidolon of Blossoms](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+Blossoms), and [Satyr Wayfinder](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder). 
 
-![](http://media.wizards.com/2014/events/gpla14/Ivan%20Floch.JPG)
+![](https://i.ormos.uk/19/74/1974fac626761f4c2948e200d6d0c997c867bfb46ef1d09a3347fd5dc815c508.jpg)
 
 *No. 5 Ranked Player Ivan Floch* 
 

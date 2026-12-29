@@ -125,7 +125,7 @@ One of the decks of the tournament for me as a coverage writer is Nicholas Damia
 
 Damian is a 34-year old medical doctor from Uberlandia, Minas Gerais. He started playing *Magic* about 10 years ago, finishing second at the 2007 Brazilian Nationals, but more recently he has been lacking the time for competitive *Magic*. "Two years ago, I stopped playing *Magic* except for Commander. I only attended the Grand Prix this weekend because I was already in Sao Paulo for a radiology conference, but I'm happy I did!"
 
-![](http://media.wizards.com/2015/events/gpsao15/Nicholas-Damian.jpg)  
+![](https://i.ormos.uk/7e/01/7e01e34c61f18c2e5c8a56b56cdc6de0d9c5f563b121c5e2ecb5d8e6dc7fc5a0.jpg)\
 *Nicholas Damian*
 
 So where did the deck come from? "I don't know the Standard metagame very well," Damian explained. "I looked up all the tier 1 decks, but I didn't feel prepared and I felt I needed something different. I found this blue deck on a discussion forum online, although without any sideboard cards, and I liked it at lot."

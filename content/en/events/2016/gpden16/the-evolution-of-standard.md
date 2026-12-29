@@ -63,7 +63,7 @@ Nearly 1,600 players came to Denver this weekend to show off their skills in Sta
 
 However, many of the pros in attendance at Grand Prix Denver believe that we're in for a Standard shake-up. We spoke to Christian Calcano and sixth-ranked player Steve Rubin, both of whom believe there's room for innovation in the format and that some forgotten decks are poised to make comebacks. Let's review the past two months of *Kaladesh* Standard – they may offer some clues about where we're headed.
 
-![](http://media.wizards.com/2016/events/gpden16/gpDenver16_ChristianCalcano.jpg)
+![](https://i.ormos.uk/ac/44/ac44212c154496aa11a93ffbc799e9dc485fd95e8db8e0b51921e26b532b4cfc.jpg)
 
 <section class="archive-deck" data-deck id="chris_vanmeters_rw_vehicles__st_place_starcitygames_standard_open_indianapolis">
 <h2>Chris VanMeter's R/W Vehicles – 1st Place, StarCityGames Standard Open, Indianapolis</h2>
@@ -213,7 +213,7 @@ While many Vehicles decks appeared in the Top 8 of Pro Tour *Kaladesh*, the fina
 
 Calcano's a big fan of [Torrential Gearhulk](https://web.archive.org/web/20161203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk), which he called “the most powerful card that isn't being played right now.” He thinks the powerful artifact is best suited for U/R Energy decks, which have been making some small waves on Magic Online. Calcano didn't feel confident enough to bring U/R Energy to Denver, but he believes the deck is on the rise and has potential. “It's doing a lot of powerful things,” he says. “Dynavolt Tower is a hard card for a lot of decks to deal with.”
 
-![](http://media.wizards.com/2016/events/gpden16/gpDenver16_SteveRubin.jpg)
+![](https://i.ormos.uk/7c/ad/7cad751faa9585e5e343784d09634ea0f71bf405ba39d1a8229dd366e3aef5a3.jpg)
 
 <section class="archive-deck" data-deck id="matthew_nasss_temur_aetherworks__top__pro_tour_kaladesh">
 <h2>Matthew Nass's Temur Aetherworks – Top 8, Pro Tour Kaladesh</h2>

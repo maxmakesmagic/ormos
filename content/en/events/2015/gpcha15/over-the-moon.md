@@ -63,7 +63,7 @@ When Justin Cohen made the Top 8 of Pro Tour *Fate Reforged* playing Amulet Bloo
 
 Cohen was that pilot, and he took the deck as far as it could go, to the finals of the Pro Tour before losing to Antonia Del Moral León in four games. The run kickstarted Cohen's professional career and decisively put Amulet Bloom on the map.
 
- **![](http://media.wizards.com/2015/events/ptfrf/f_cohen2.jpg)**  
+ **![](https://i.ormos.uk/a5/f6/a5f69625d043cb90587ada892be3257052b8dfb13af52b360f6f7f52e31cd8b6.jpg)**\
 *Cohen's exciting run to the finals of Pro Tour Fate Reforged put Amulet Bloom on the map.* 
 
 Cohen's run — along with the recent resurgence of Tron decks —has players more concerned with their opponent's lands than ever before, and the number of [Blood Moon](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)s, [Fulminator Mage](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fulminator+Mage)s and [Spreading Seas](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Seas) is at an all-time high.
@@ -106,7 +106,7 @@ The deck's versatility is also the reason it's always had a place in the metagam
 
 "It's definitely one of the best decks," Manfield said. "I like the flexibility it gives you. There's more slots that are up for grabs because you have your four [Splinter Twin](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin)s and six Exarchs \[four [Deceiver Exarch](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch) and two [Pestermite](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite)\], but beyond that you're still playing 50 other cards plus your sideboard. It's not just a straight combo deck, where a deck like Amulet has a bunch of slots you can't touch."
 
- **![](http://media.wizards.com/2015/events/gpcha15/Seth-Manfield-EDITED.jpg)**  
+ **![](https://i.ormos.uk/31/00/3100df86c435073a083d6f4ad38ea6f2ce630cc2284c6b5b15dad359c9350f06.jpg)**\
 *Seth Manfield chose to splash black in his [Splinter Twin](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) deck this weekend to take advantage of proactive answers like [Thoughtseize](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) and [Inquisition of Kozilek](https://web.archive.org/web/20150613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek).* 
 
 It's two different approaches to the common problem that is solving the Modern format, at least for a weekend. Both have their merits, and despite the struggles both have against dedicated hate cards, both continue to have success in Modern.

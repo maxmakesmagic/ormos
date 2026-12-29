@@ -106,7 +106,7 @@ It was a very special moment for the South Koreans, I imagine. Since the beginni
 
  
 
-![](http://media.wizards.com/2014/events/gptai14/Nam_and_Park.JPG)
+![](https://i.ormos.uk/07/6f/076f3748d39d2ca8f8d7aea6ff22b7a34327242d8c0168098aacd06ba379f243.jpg)
 
 *Park Jun Young (left) and Nam Sung Wook (right), two South Korean Grand Prix Champions.* 
 
@@ -128,7 +128,7 @@ After a lackluster 5-3 record in Day 1, the road to the Top 8 was definitely not
 
 After defeating Hall of Famer Paulo Vitor Damo da Rosa in Round 7, he was paired against THREE MORE Hall of Famers in Day 2. Fortunately for him, he was able to defeat Gabriel Nassif, Darwin Kastle and Patrick Chapin to keep his Day 2 record pristine. Seth Manfield and Yuuya Watanabe served as major road bumps as well, but he managed to reach the Top 8 after taking an intentional draw with Reid Duke. He might have beaten Patrick Chapin during the swiss rounds but vengeance was exacted in the finals match and Nam ended up placing second.
 
-![](http://media.wizards.com/2014/events/gptai14/Trademark_Finger1.jpg)
+![](https://i.ormos.uk/7e/5a/7e5ac020754c2d0c8b32be6b912f5a1ecbf34881e36975a2a380dbc1894ba3c1.jpg)
 
 *The trademark finger shot from the Pro Tour* Journey into Nyx *finalist!* 
 
@@ -138,7 +138,7 @@ Moving forward, Nam's immediate plan is to prepare for Pro Tour *Magic 2015* wit
 
  
 
-![](http://media.wizards.com/2014/events/gptai14/Screen_Shot%202014-07-27_at%203.06.04%20pm.png)
+![](https://i.ormos.uk/3f/e3/3fe35081a9322be9bcd1103de723386bda81dfc1471613aaba0229717d0de6e3.png)
 
 *nsw1074 is really Nam Sung Wook's online persona.* 
 

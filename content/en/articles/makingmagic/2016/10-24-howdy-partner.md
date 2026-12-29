@@ -80,31 +80,31 @@ Welcome to *Commander (2016 Edition)* Preview Week. This week we'll be talking a
 
 **Ethan Fleischer (lead)**
 
-![](http://media.wizards.com/2016/images/daily/Des-Dev_C16_Fleischer.png)
+![](https://i.ormos.uk/82/35/82359ddba5f03281ae79bcb808a8ab4b239f64aac88792a62982826666b89ae3.png)
 
 This is the fourth time for Ethan on a *Commander* product and the second time as the lead. (Ethan led *Commander (2014 Edition)* and *Commander 2016*—I guess he likes even years.) Ethan originally got his job by winning the second Great Designer Search. He's been in R&D for four years now. In that time, Ethan was the design lead on *Journey into Nyx* and *Oath of the Gatewatch* as well as co-lead for *Amonkhet* (the large set that comes out early next year) with me. Ethan is a very inventive designer and I'm always impressed by the work he and his team do. *Commander 2016* was no exception.
 
 **Sam Burley**
 
-![](http://media.wizards.com/2016/images/daily/Des-Dev_C16_Burley.png)
+![](https://i.ormos.uk/4d/fb/4dfb8cd240e59ad5bc75b18204599b3d3d3433d315c70516c5f0b4deca705c51.png)
 
 One of the cool things about working in R&D is that you have the chance to contribute to design even if that's not the focus of your job. Sam is a concept artist working on the creative team. It's his job to visually flesh out new sets/worlds to help turn concepts into more concrete ideas. The creative team then uses those ideas to begin to craft the world and communicate future sets/worlds to the rest of the company. We work hard to bring different viewpoints to design teams, and part of that is getting people with an alternate perspective from the normal designers and developers. Sam is very enthusiastic and full of ideas, and was an excellent addition to the design team.
 
 **Alli Medwin**
 
-![](http://media.wizards.com/2016/images/daily/Des-Dev_C16_Medwin.png)
+![](https://i.ormos.uk/eb/d0/ebd072397f5d66588182b95937a48a6e19ea949863a3311f04510c3c4fbb7fda.png)
 
 Alli was in a situation similar to Sam's. She sits in the Pit, but her day job is not designing *Magic* but rather editing *Magic Online*. She loves to design *Magic* cards in her spare time though, and had been eager to land a spot on a design team. *Commander 2016* was that opportunity. Alli did not disappoint, jumping into the project whole-heartedly and delivering many memorable card designs (and the template for the main mechanic in the set).
 
 **Ken Nagle**
 
-![](http://media.wizards.com/2016/images/daily/Des-Dev_C16_Nagle.png)
+![](https://i.ormos.uk/c5/eb/c5ebd110d3c53c791ea33351ef31efda6476bf760a3a28f90ae9c36c90547470.png)
 
 Ken is one of the biggest advocates of the Commander format in R&D and led the design of *Magic: The Gathering—Commander* (our first *Commander* release back in 2011). The runner-up in the first Great Designer Search, Ken has become a veteran designer having led numerous design teams (*Worldwake*, *New Phyrexia*, *Return to Ravnica*, *Born of the Gods*, *Fate Reforged* and *Eldritch Moon*; Ken is also co-lead on "Ham", the fall set of 2017, with me). Ken is a fire hose of ideas and is always invaluable on a design team. As you will see, he proved integral to solving the major challenge of the *Commander 2016* design.
 
 **Robert Schuster**
 
-![](http://media.wizards.com/2016/images/daily/Des-Dev_C16_Schuster.png)
+![](https://i.ormos.uk/08/97/08978041728d80404aea32b2a9754098e7392e721992b9c3e8d211849f3e6dcd.png)
 
 Like Alli, Robert also works on *Magic Online*. If you've ever visited the [*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/), you've seen his handiwork. (He also does the graphics for my Head-to-Head online matches when cards face off against one another.) Robert is both fun and insightful, and provided a unique vantage point for the *Commander 2016* design team.
 
@@ -112,7 +112,7 @@ Like Alli, Robert also works on *Magic Online*. If you've ever visited the [*Mag
 
 There are gaps in the Commander format, but no gap is more high-profile than four-color commanders. *Magic* has many choices for one-, two-, three-, and five-color commanders, but currently zero four-color commanders. In fact, in all of *Magic*, there is only one cycle of four-color creatures, [the Nephilim](https://web.archive.org/web/20161024000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&name=+%5bNephilim%5d&set=+%5b%22Guildpact%22%5d) from *Guildpact*. (And yes, with 20/20 hindsight, we should have made them legendary.)
 
-![](http://media.wizards.com/2016/images/daily/MM20161024_Nephilim.png)
+![](https://i.ormos.uk/07/3d/073d13aa36ce6c5442ecd4a5531a1cb329e10f9c3da4c472290da5d232ea47f0.png)
 
 When we were choosing the themes for the very first *Commander* products (back when it was just part of our summer innovation product line and not yet its own thing), four-color decks were high on the list. In the end, the team went with a three-color theme for the same reason that in over 16,000 cards, we've only ever made each four-color combination once: it's just very hard to design four-color cards. The lack of any color focus means they tend to end up very soup-y and without a clear definition.
 
@@ -144,7 +144,7 @@ The story of the solution starts during *Return to Ravnica* design. One of the r
 
 Original *Ravnica* block had used split cards, so Ken (as the design lead of the set) was trying to figure out whether or not we wanted to bring them back. Ken came up with a tweak where the player had the ability to cast either part of the split card (like normal) or both. Ken had always wanted this option when playing the original split cards. This ability, called fuse, ended up being saved for *Dragon's Maze*, but it got Ken thinking. One cycle of the mechanic had one two-color card on one half and then a different two-color card that overlapped with the first two-color combination on the other half. Ken felt like the cards had a flavor of two guilds working together. (Interestingly, when we first made the Nephilim for the original *Ravnica* block, I suggested they be flavored as two guilds working together—but as the cycle was made as a means to give players who might not be into the guild structure something to enjoy, I was discouraged from connecting the four-color Nephilim to guilds.)
 
-![Dune-Brood Nephilim](http://media.wizards.com/2016/images/daily/cardart_GPT_Dune-Brood-Nephilim.jpg)
+![Dune-Brood Nephilim](https://i.ormos.uk/ef/60/ef608349d463a4e2288a14d55f24edf6697fd5faefb826481d72626854b045fb.jpg)
 
 [Dune-Brood Nephilim](https://web.archive.org/web/20161024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dune-Brood+Nephilim) | Art by [Jim Murray](https://web.archive.org/web/20161024000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jim+Murray%22%5d)
 

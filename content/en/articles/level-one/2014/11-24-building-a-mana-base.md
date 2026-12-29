@@ -121,7 +121,7 @@ Lands like [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20141124000000
 
 This is where a deck is entirely or almost entirely centered around a single color. You cannot operate at all if you don't draw this color of mana. A deck like this might have a color distribution that looks like this, where the full circle represents the entire deck (this is a tool you can look at for any deck on DailyMTG.com under the Stats header). You can see how this one is mostly green.
 
-![](http://media.wizards.com/2014/images/daily/yummypie_2.jpg)
+![](https://i.ormos.uk/22/72/2272b3074cba2285dc8dc6a86d2c4b21b4bcd026827be054f443d67d8b8823e0.jpg)
 
 <section class="archive-deck" data-deck id="gaudenis_vidugiris_at_pro_tour_khans_of_tarkir">
 <h2>Gaudenis Vidugiris, at Pro Tour Khans of Tarkir</h2>
@@ -188,7 +188,7 @@ Note that if you want to see *two* sources of this color in your opening hand, y
 
 A main color is one that you're counting on seeing in every game. You hope to see it in your opening hand, but you're not necessarily compelled to mulligan if you don't. The color distribution might look something like this, as it did for Shaun McLaren's Pro *Tour Khans of Tarkir* deck.
 
-![](http://media.wizards.com/2014/images/daily/yummypie_3.jpg)
+![](https://i.ormos.uk/72/7a/727a7187b7b219d9171ee0dcc45cc2e758458519c47e0be2764fcb8759a52913.jpg)
 
 <section class="archive-deck" data-deck id="shaun_mclaren_top__at_pro_tour_khans_of_tarkir">
 <h2>Shaun McLaren, Top 8 at Pro Tour Khans of Tarkir</h2>
@@ -276,7 +276,7 @@ When you're dealing with multiple colors that you really want to draw every game
 
 A secondary color is one that you're planning on seeing, but it doesn't necessarily need to be right away. It's within the realm of possibility to win a game without ever drawing this color of mana. It might look a little something like this.
 
-![](http://media.wizards.com/2014/images/daily/yummypie_4.jpg)
+![](https://i.ormos.uk/57/49/57496d81641a34f4f1b7f7198f9ac747177bf2ecfda232ff9357907770a7115f.jpg)
 
 <section class="archive-deck" data-deck id="pedro_carvalho_top__at_grand_prix_santiago_">
 <h2>Pedro Carvalho, Top 8 at Grand Prix Santiago 2014</h2>
@@ -362,7 +362,7 @@ Splash colors come up often in Limited, but very rarely in Constructed. In Const
 
 Some special cases where you might want to splash in Constructed include: an activated ability (such as one of [Deathrite Shaman](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman)'s two activated abilities); a sideboard card for a slow matchup; or a card that you've put in your deck with the intention to search for it (say with [Chord of Calling](https://web.archive.org/web/20141124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling)), but would like the option to cast it in case you draw it. Let's use an example from Grand Prix Orlando.
 
-![](http://media.wizards.com/2014/images/daily/yummypie_5.jpg)
+![](https://i.ormos.uk/15/05/150590a4a3687ac6d0d7fcd314346b60253b8ac7babe07dd3e554ff0dec1c997.jpg)
 
 <section class="archive-deck" data-deck id="sol_malka_top__at_grand_prix_orlando_">
 <h2>Sol Malka, Top 8 at Grand Prix Orlando 2014</h2>

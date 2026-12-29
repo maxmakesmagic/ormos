@@ -56,7 +56,7 @@ render_recovery: []
 
 Day 2 of Team Limited Grand Prix is a bustle of movement. The best teams have a tight radius to turn for the Top 4 slots, and after a full day of Saturday Sealed the opposition is just as warmed up to the challenge. Complicating matters is the relative strength of teams continues to rise.
 
-![](http://media.wizards.com/2014/events/gpnas14/rd11_laugh1.jpg)
+![](https://i.ormos.uk/d8/f1/d8f1581e3cebeeae5a3198259bb26b7e3862d7ba941f6b0578d9bd005b4a5641.jpg)
 
  *Spirits were high on both sides of the table. From left to right: Craig Wescoe, (17) Alexander Hayne, Frank Skarren, (14) Josh Utter-Leyton, Josh Cho, Gerry Thompson.* 
 
@@ -94,7 +94,7 @@ Cho! Cho! Cho!
 
 Whether it was serious advice or not, Utter-Leyton chose to follow his instincts and try again. That led to an impressive race between his three copies of [Mardu Hordechief](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Hordechief) and [Armament Corps](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armament+Corps) to amplify things, and Wescoe's Ashcloud Pheonix flying over as [Jeskai Student](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Student), [Seeker of the Way](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way), and others held the fort on the ground. 
 
-![](http://media.wizards.com/2014/events/gpnas14/rd11_hordechief1.jpg)
+![](https://i.ormos.uk/57/1f/571fdd35922ccaf7b7a78f490b5e7337fb791d7d2a610b8beaef825ee35285c4.jpg)
 
  *Not even three copies of [Mardu Hordechief](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Hordechief) were enough for Utter-Leyton to hold on against Wescoe.* 
 
@@ -110,7 +110,7 @@ The second game was an even longer affair despite Hayne's slow start: While Cho 
 
 At over 20 life, Hayne began to active his Parapet. "I'm winning this race!" 
 
-![](http://media.wizards.com/2014/events/gpnas14/rd11_leyton_help1.jpg)
+![](https://i.ormos.uk/55/39/5539a64b5aa2867fe3b39a29635458ec1658511f2829833f45ddea2329af3f8c.jpg)
 
  *Utter-Leyton, defeated, turned his attention to helping teammate Cho in is battle against Hayne.* 
 
@@ -122,7 +122,7 @@ But the third seats settled their match first. Skarren and Thompson had differen
 
 The first game featured an early [Ghostfire Blade](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire+Blade) for Thompson, who was able to pressure Skarren with a steady stream of morphs. Beginning to turn them over as needed, [Icefeather Aven](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icefeather+Aven) cleared the way for Thompson to take first game for his side of the table. 
 
-![](http://media.wizards.com/2014/events/gpnas14/rd11_thompson_morphs1.jpg)
+![](https://i.ormos.uk/cd/d0/cdd0fdb1f50984be4375edb3f85a5dceb29e5e35e3d370478a5384833cd8eb0f.jpg)
 
  *Thompson's army of morphs, each able to carry [Ghostfire Blade](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire+Blade), overwhelmed the Temur Skarren commanded on the other side.* 
 
@@ -130,7 +130,7 @@ The first game featured an early [Ghostfire Blade](https://web.archive.org/web/2
 
 The second game was a stumble for Thompson. Despite landing [Trail of Mystery](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trail+of+Mystery) and having the morph to follow, Skarren's focused deck didn't leave room for Thompson to set up and it was on to a decisive third game. This time, Thompson had [Ghostfire Blade](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire+Blade) to pressure early on and Skarren was quickly facing a tough decision: Cast a face-down [Kheru Spellsnatcher](https://web.archive.org/web/20141102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kheru+Spellsnatcher) then leave up the mana on the following turn to be ready to unmorph it, or cast more blockers to prevent complete disaster against a Blade-wielding morph from Thompson. 
 
-![](http://media.wizards.com/2014/events/gpnas14/rd11_up_game1.jpg)
+![](https://i.ormos.uk/d3/07/d307c4b4b9ef9b84f69931fabd7050e3175eae563455e446a0cad3c48b136787.jpg)
 
 *Wescoe, like his counterpart Utter-Leyton, looked to assist his teammates in finding victory.* 
 

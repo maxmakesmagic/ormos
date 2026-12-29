@@ -66,7 +66,7 @@ Don't try this at home, but *do* watch his [Round 1 camera match versus No. 5–
 
 Though the top finisher for team ChannelFireball, Mike Sigrist, exited the Top 8 quickly in the quarterfinals, it was an incredible weekend for ChannelFireball as almost all members finished well. They had a combined Day One record of 38-10, and all six members made the second day. This was headlined by No. 2–ranked Paulo Vitor Damo da Rosa in 46th place, Luis Scott-Vargas in 42nd, and Ben stark finishing 23rd. Even recent Pro Tour Hall of Fame inductees Josh Utter-Leyton and No. 4–ranked Martin Jůza both went 3-0 in the first draft (along with Scott-Vargas and Damo da Rosa). Add that to Mike Sigrist's Top 8 finish, and you have quite a consistent first outing for ChannelFireball!
 
-![](https://media.wizards.com/2017/events/ptxln/ChannelFireball_MJ_JUL_LSV_BS_PVDDR_MS.jpg)  
+![](https://i.ormos.uk/9f/63/9f6362ca6da99ef7f3747f922d91a8a1d0cdea4c130ed71aaa8c13f9fa766548.jpg)\
 *ChannelFireball, from left: Martin Juza, Josh Utter-Leyton, Luis Scott-Vargas, Ben Stark, Paulo Vitor Damo da Rosa, and Mike Sigrist*
 
 # Team Standings – Spotlight on Genesis
@@ -81,7 +81,7 @@ But now, they have started the sequel in the lead—and don't think they aren't 
 
 Though it looks like they might have to battle ChannelFireball at the moment, Genesis's sights have not left Musashi
 
-![](https://media.wizards.com/2017/events/ptxln/Genesis_BN_CB_MM_BBD_LB_SM.jpg)  
+![](https://i.ormos.uk/c6/0c/c60cf60acd7ad4c006751f3225af032e022ea75bf9721eef947c03215ae4019b.jpg)\
 *Genesis, from left: Brad Nelson, Corey Baumeister, Martin Müller, Brian Braun-Duin, Lukas Blohon, and Seth Manfield*
 
 # Yam Wing Chun Spells Redemption with "RED"

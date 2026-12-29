@@ -73,15 +73,15 @@ But before we dive into the round timer, first we’d like to answer the questio
 
 We chose to develop a timer option for our next feature in the open beta based on feedback we heard loudly and clearly from players. I tasked the UX team with designing a lightweight timer we can roll out now and build on for the future. To access the timer simply open the advanced options from the “hamburger” menu in the upper right-hand corner of the app. Remember: to access advanced options you’ll need to log in using your Wizards Account, the same type of account you use to log in to things like Magic Arena. Here’s what it looks like:
 
-![](https://media.wizards.com/2019/images/magic/companion/dev_blog_10012019/HTO_01.png)
+![](https://i.ormos.uk/77/22/7722393bf8b4d3911d84d6fe0a5f995ab349899a82117b72863493c2fdb8c7c2.png)
 
 For now, the timer is pretty simple and offers an on/off solution. If you want to time your rounds to last 50 minutes you simply check that option and you’re all set! In later builds the timer will expand to allow users to choose the length of time for rounds they want to run for their home tournaments instead of limiting you to 50 minutes. Here’s what the timer looks like in action:
 
-![](https://media.wizards.com/2019/images/magic/companion/dev_blog_10012019/HTO_02.png)
+![](https://i.ormos.uk/bf/8c/bf8caec0a4e126990ed16a3aae349efda09d30d562dbb50cbe7e78a78151ab42.png)
 
 Once the timer runs down it will count upwards in negative time flashing red to indicate the round has ended and that you’re ready to move on. Here’s that view in action:
 
-![](https://media.wizards.com/2019/images/magic/companion/dev_blog_10012019/HTO_03.png)
+![](https://i.ormos.uk/20/8f/208f70a392ef3403f9134c7d5d42685b5c493b3f47dbeb88ff3179783b6e52d8.png)
 
 As always thanks for taking the time to help make Magic: The Gathering Companion the best it can be. The devs are continuing to work on one of the key features for Companion: enabling all of your friends at your home tournaments to participate in the same event each from their own version of Companion. That feature is pretty complex and won’t be ready for several more sprints, but I’m hoping to update on how the feature is shaping up soon.
 

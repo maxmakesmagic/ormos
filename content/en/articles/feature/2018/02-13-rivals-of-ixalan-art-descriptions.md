@@ -67,7 +67,7 @@ So let's take a closer look at some of that art in larger-than-card size, along 
 
 **Dire Fleet Daredevil**
 
-![Dire Fleet Daredevil](https://media.wizards.com/2018/images/daily/cardart_RIX_Dire_Fleet_Daredevil_LG.jpg)
+![Dire Fleet Daredevil](https://i.ormos.uk/ba/ea/baea65af1a1de1ee17dce54699df1b290cd08e58632a74992ce95dc5733d4ef1.jpg)
 
 [Dire Fleet Daredevil](https://web.archive.org/web/20180213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dire+Fleet+Daredevil) | Art by [Zoltan Boros](https://web.archive.org/web/20180213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Zoltan+Boros%22%5d)
 
@@ -82,7 +82,7 @@ So let's take a closer look at some of that art in larger-than-card size, along 
 
 **Hunt the Weak**
 
-![Hunt the Weak](https://media.wizards.com/2018/images/daily/cardart_RIX_Hunt-the-Weak_LG.jpg)
+![Hunt the Weak](https://i.ormos.uk/8a/f6/8af6f525d21374b49308e1bdd5811338164552613fd1078cb12f8a272b21365d.jpg)
 
 [Hunt the Weak](https://web.archive.org/web/20180213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunt+the+Weak) | Art by [Mathias Kollros](https://web.archive.org/web/20180213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Mathias+Kollros%22%5d)
 
@@ -97,7 +97,7 @@ So let's take a closer look at some of that art in larger-than-card size, along 
 
 **See Red**
 
-![See Red](https://media.wizards.com/2018/images/daily/cardart_RIX_See-Red_LG.jpg)
+![See Red](https://i.ormos.uk/3b/b7/3bb7ccb8f486099e49a03ff7ca584e4668fd526a6ccf02f29822d3657b002e95.jpg)
 
 [See Red](https://web.archive.org/web/20180213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=See+Red) | Art by [Steve Prescott](https://web.archive.org/web/20180213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Steve+Prescott%22%5d)
 

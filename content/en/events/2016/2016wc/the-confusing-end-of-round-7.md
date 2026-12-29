@@ -91,7 +91,7 @@ Small mistakes like these happen all the time, even to the best players at the h
 
 These players had been up all day playing close matches against the best players in the world for 10 hours straight. Tiu and Rubin's final game in particular—[go watch it again](https://youtu.be/xVzMBJXXqMo?t=1945)—had already been a 40-minute marathon with two decks that required planning several turns ahead to set up [Part the Waterveil](https://web.archive.org/web/20160903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Part+the+Waterveil) and [Elder Deep-Fiend](https://web.archive.org/web/20160903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Deep-Fiend) wins while guarding themselves against an opposing [Emrakul, the Promised End](https://web.archive.org/web/20160903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End). It was not easy. And from my own experience, I can say that when you go that deep into the rabbit hole, you sometimes miss the most basic things.
 
-![](http://media.wizards.com/2016/events/2016wc/WC-20160901-188.jpg)  
+![](https://i.ormos.uk/a3/6e/a36e3071608061ded51488b110b710a464883dfb1308224f2bb9fdd3488de581.jpg)\
 *As Oliver Tiu can attest, there is a real risk in delving too deep into possibilities—you can't overlook reality.*
 
 As Tiu said, "I was playing around way too much the entire game, and I think I actually should have won a while ago. Normally, I make mistakes because I don't think enough, but this time I made mistakes because I overthought the entire game."
@@ -104,7 +104,7 @@ Rubin also mentioned how he felt upset and how that may have affected his mental
 
 "The most important thing is to relax and enjoy yourself while playing," Rubin humbly said when I asked how he deals with these things.
 
-![](http://media.wizards.com/2016/events/2016wc/WC-20160902-799.jpg)  
+![](https://i.ormos.uk/50/80/50802e7d6c85ac8af84b76767345c89ce76b1154738280fcd6ece0108387349f.jpg)\
 *Steve Rubin and his [Elder Deep-Fiend](https://web.archive.org/web/20160903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Deep-Fiend) agree: mistakes are okay if you learn from them.*
 
 This mindset extended to the World Championship as well: "It's an intense tournament, but at the same time it's also very friendly. It's a bit more relaxed than you would imagine, and everyone has a lot of respect for each other." This is also why the World Championship competitors weren't berating each other for their mishaps—they all realize that *Magic* is too deep and complicated to play flawlessly every game, and instead they focus on actively trying to improve on any mistakes.

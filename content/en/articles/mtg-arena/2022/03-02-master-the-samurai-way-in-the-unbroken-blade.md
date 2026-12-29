@@ -105,7 +105,7 @@ Whenever a creature you control attacks alone, you may pay 1 life. If you do, pu
 
 Examples of the Samurai showcase card styles:
 
-![Raiyuu, Storm's Edge with Samurai card style](https://media.wizards.com/2022/images/daily/feghv895vvq1.png)![Guardians of Oboro with Samurai card style](https://media.wizards.com/2022/images/daily/dr9tj8h9tu61.png)
+![Raiyuu, Storm's Edge with Samurai card style](https://i.ormos.uk/17/5f/175f28d6f09eab3d573596d3d1b4028af4a638df3c4f6877bb94667c998d2d4a.png)![Guardians of Oboro with Samurai card style](https://i.ormos.uk/f5/3b/f53b93b28b5291dcc2c8c536b4424a5605fb1ed3e58cecce2183e12662438c04.png)
 
 # Samurai Showcase Card Style Rewards
 

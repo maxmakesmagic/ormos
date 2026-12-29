@@ -62,7 +62,7 @@ First, however, let's check in on the aggro-on-aggro pairing under the camera. H
 
 Despite Kim being on the play, it was Heineman who hit the board first, curving [Gust-Skimmer](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gust-Skimmer) into [Ethercast Knight](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethercast+Knight) and taking an early lead. [Sunlance](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunlance) put him further ahead as Kim tried to keep up with a trio of [Inner-Flame Igniter](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inner-Flame+Igniter)s. But stuck on three lands and unable to muster much more than a few Grey Ogres, Kim simply couldn't keep up with the onslaught…even though that was totally his deck's job!
 
-![](http://media.wizards.com/2015/events/gpveg15-2/sforkim.jpg)  
+![](https://i.ormos.uk/35/00/3500d1275a3cb1751f87b10a84077c39008c9372bb640549def82c1d8de24077.jpg)\
 *Simon Kim*
 
 [Spectral Procession](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Procession) all but sealed the deal and gave Heineman an efficient game one win.
@@ -73,7 +73,7 @@ However, he kept another slow hand, and his multitude of three drops tripped ove
 
 But eventually he started drawing his efficient cards. [Smash to Smithereens](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smash+to+Smithereens) let him turn the corner on a Glasdusk Hulk.
 
-![](http://media.wizards.com/2015/events/gpveg15-2/sforheineman.jpg)  
+![](https://i.ormos.uk/0e/a6/0ea694af5faa998a12b0d8c69891251df5a0f5c1b4b4c2f935e3284a5161eeb2.jpg)\
 *David Heineman*
 
 But, once again, he was facing down [Spectral Procession](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Procession), this time without the [Wrap in Flames](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrap+in+Flames) to negate it. Combined with a [Darksteel Axe](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Axe), [Blinkmoth Nexus](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus) and a [Glint Hawk Idol](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint+Hawk+Idol), Kim could only shake his head as Heineman flew over for the win.
@@ -84,7 +84,7 @@ Markeson, as his deck had proved capable in the quarterfinals, came out with a o
 
 “No fast start for me,” he quipped as he was forced to discard due to playing a [Dimir Aqueduct](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Aqueduct) on the draw. He was down to 16 life before he ever cast a spell. And even that was a miniscule [Sickle Ripper](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sickle+Ripper). Forced to play a pair of bouncelands to do much of anything, Goldstein was at 10 life seemingly before the game had gotten underway.
 
-![](http://media.wizards.com/2015/events/gpveg15-2/sforgoldstein.jpg)  
+![](https://i.ormos.uk/20/90/2090e61613e76ed04d285c251c91192209b68b8ca25da17dae4c4358abdd8cbb.jpg)\
 *Danny Goldstein*
 
 He did manage a [Kozilek's Predator](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Predator), but Markeson was humming on all cylinders by that point, dropping artifacts, making Myr with [Myrsmith](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myrsmith), and battling in through the air.
@@ -101,7 +101,7 @@ That breathing room—made roomier by a Bone Splinters—let Goldstein cast his 
 
 Things were looking gold for Goldstein, but even his Charger was halted by a [Somber Hoverguard](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somber+Hoverguard) equipped with a [Sickleslicer](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sickleslicer). The two fliers traded, leaving the board at just a [Runed Servitor](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runed+Servitor) versus a few Eldrazi Spawn. That forced Goldstein to use his [Banefire](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banefire) on the servitor to try and not die.
 
-![](http://media.wizards.com/2015/events/gpveg15-2/sformarkeson.jpg)  
+![](https://i.ormos.uk/63/e7/63e7619ff61d6b6aa6fa10f843efc8ca812305ece2c7a180c0fb423e3a1699af.jpg)\
 *Scott Markeson*
 
 As a result, the board stalled briefly while both players plucked lands (mostly) and spells (some) from the tops of their decks. But it was Markeson who plucked better, finding a [Gust-Skimmer](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gust-Skimmer) to throw equipment on, flying over for the 2-0 victory.

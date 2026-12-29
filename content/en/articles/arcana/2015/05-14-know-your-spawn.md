@@ -87,7 +87,7 @@ Of the two, only [Nest Invader](https://web.archive.org/web/20150514000000/http:
 
 The [Ulamog](https://web.archive.org/web/20150514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Infinite+Gyre) lineage—with their fleshy tentacles and featureless, skull-like heads—appear not only on the eponymous [Pawn of Ulamog](https://web.archive.org/web/20150514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pawn+of+Ulamog) and [Spawnsire of Ulamog](https://web.archive.org/web/20150514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawnsire+of+Ulamog), but also on [Brood Birthing](https://web.archive.org/web/20150514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brood+Birthing) and [Growth Spasm](https://web.archive.org/web/20150514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Growth+Spasm). The spawn in the art of [Awakening Zone](https://web.archive.org/web/20150514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awakening+Zone) also look a lot like Ulamog-lineage spawn—note the tentacles and featureless heads—although the art description doesn't specify.
 
-![](http://media.wizards.com/2015/images/daily/cardart_AwakeningZone.jpg)
+![](https://i.ormos.uk/d6/5c/d65cd192ff1227711c411fc62d93790c809bef08557b3a875d60e17bc46533be.jpg)
 
 [Awakening Zone](https://web.archive.org/web/20150514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awakening+Zone) | Art by [Johann Bodin](https://web.archive.org/web/20150514000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22johann+bodin%22%5d)
 
@@ -105,7 +105,7 @@ Of these, [Dread Drone](https://web.archive.org/web/20150514000000/http://gather
 
 That leaves one more card that makes Eldrazi Spawn, which at first we weren't sure how to classify: [Skittering Invasion](https://web.archive.org/web/20150514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skittering+Invasion). The art description doesn't specify the lineage, and the spawn in the art don't look like they belong to particular lineages at first glance. But then we took a closer look:
 
-![](http://media.wizards.com/2015/images/daily/cardart_SkitteringInvasion.jpg)
+![](https://i.ormos.uk/0d/2d/0d2d0e850da8bc65b3ff49f91ba2f1753be5d12a7c040533ce11e4d4d5047a7c.jpg)
 
 [Skittering Invasion](https://web.archive.org/web/20150514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skittering+Invasion) | Art by [Eric Deschamps](https://web.archive.org/web/20150514000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric%20Deschamps%22%5d)
 

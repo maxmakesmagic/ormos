@@ -67,7 +67,7 @@ render_recovery: []
 
 ## The LOST CAVERNS OF IXALAN MASTERY PASS
 
-![Earn packs, sleeves, and more as you explore The Lost Caverns of Ixalan Set Mastery](https://media.wizards.com/2023/images/daily/lci_set_mastery.jpg) 
+![Earn packs, sleeves, and more as you explore The Lost Caverns of Ixalan Set Mastery](https://i.ormos.uk/f7/ac/f7acc157cbe4ba1c7ff1d1ada4e5ba2ff4f78d86f98fe70fc431ade5ae04aca1.jpg)
 
 ## AVATARS
 

@@ -66,7 +66,7 @@ render_recovery: []
 ---
 The [Pro Tour Qualifier (PTQ) page](/en/articles/magiconline/undated/pro-tour-qualifiers) has been updated with a schedule of *Magic Online* PTQs that could net you an invitation to Pro Tour *Dragons of Tarkir*!
 
-![](http://media.wizards.com/2014/images/daily/hdsysd7e3j_KEYART.jpg)
+![](https://i.ormos.uk/ce/19/ce1980e7e4e61aa40f2581ad23a846a78ce4f225e8144bbe10c80283d3ee3b00.jpg)
 
 Art by [Jason Chan](https://web.archive.org/web/20141201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+[%22Jason%20Chan%22])
 

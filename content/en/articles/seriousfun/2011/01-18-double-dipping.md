@@ -139,7 +139,7 @@ T*he pounding on the door grew insatiable. From a few staccato knocks it began; 
 
 *And it was time.* 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf126_famenkls.jpg) 
+![](https://i.ormos.uk/64/70/647015406e70861e99375b382b2f8f3b9ca292736ba52425e05ed6e84b9ad07f.jpg)
 
   
 
@@ -153,7 +153,7 @@ About the only time I think about blue is when I'm piecing together a deck for L
 
 It doesn't surprise me at all that for the previous two sets, ***Magic** 2011* and *Scars of Mirrodin*, that I'd had a blue card passed to me to show off. While I'm sure there was more voodoo put into "Which cards show awesome things?" than "Which blue card can we pass down to the guy who 'hates' blue?" I can't help but wonder when I see things like this roll into my inbox:
 
-![](http://media.wizards.com/images/magic/daily/sf/sf126_cutcard1.jpg) 
+![](https://i.ormos.uk/b6/b8/b6b8e2a802befff5a64200a480e73fadf533e6671f9db000fc7eb670d58b3fba.jpg)
 
   
 
@@ -161,15 +161,15 @@ I can vividly recall my completely fabricated reaction to seeing the cards I wou
 
 "I bet it has flying and isn't too shabby for size either."
 
-![](http://media.wizards.com/images/magic/daily/sf/sf126_cutcard2.jpg) 
+![](https://i.ormos.uk/14/36/1436b05ee99bca2e4a3028aa75950f93214285344cd602196269ed81e1ab082f.jpg)
 
   
 
-![](http://media.wizards.com/images/magic/daily/sf/sf126_cutcard3.jpg) 
+![](https://i.ormos.uk/56/48/564800a8f8d412157f26ce6e6615a882ee2828ae91a14d46ad7c24b061f82de1.jpg)
 
   
 
-![](http://media.wizards.com/images/magic/daily/sf/sf126_cutcard4.jpg) 
+![](https://i.ormos.uk/54/1d/541de8cc188af56a1eade04d753c2091fa9c759403b44efd91a67ce8462ce0d3.jpg)
 
   
 
@@ -177,7 +177,7 @@ Indeed. A cursory glance told me what I already knew: it's another flying body i
 
 The question then became: "What does *this* do that the other Sphinx cards don't? What makes this one so special?"
 
-![](http://media.wizards.com/images/magic/daily/sf/sf126_cutcard5.jpg) 
+![](https://i.ormos.uk/5c/17/5c176e85ebd8ed1b1197b8be19ee576171152114b2eadedee25a607b40c74f88.jpg)
 
   
 

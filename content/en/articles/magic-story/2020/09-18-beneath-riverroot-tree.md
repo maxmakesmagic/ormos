@@ -74,7 +74,7 @@ Bala Ged Skyclave hung in the air above the sprawling canopy of the Guum Wilds, 
 
 "Why should I give them anything?" Obuun swatted irritably at a moth fluttering around his long ears. "I should be down there with them, fighting surrakar. The surrakar took my parents from me, and now the brakeguards are taking my chance to fight back."
 
-![Surrakar Marauder](https://media.wizards.com/2020/images/daily/Surrakar-Marauder_cardart.jpg)
+![Surrakar Marauder](https://i.ormos.uk/59/e2/59e2b6da62f0c07dfd85737fb5d2cefc9181188bddeddda3540404534c68ff93.jpg)
 
 Surrakar Marauder | Art by: [Kev Walker](https://web.archive.org/web/20200918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Kev%20Walker%22%5D)
 
@@ -196,7 +196,7 @@ When he regained his breath, Obuun peered over the edge of the waterfall, the br
 
 Obuun had to push past hanging roots and vines to emerge into the open air, where night had fallen. The moon hovered above, casting a pale silver light that mirrored the glow of the algae below. To his back, Obuun could feel the Riverroot tree, his home, watching and waiting. Exhausted, wanting nothing more than to return to his parents' dilapidated old house, he began the long trudge home.
 
-![Obuun, Mul Daya Ancestor](https://media.wizards.com/2020/images/daily/Obuun-Mul-Daya-Ancestor%20_cardart.jpg)
+![Obuun, Mul Daya Ancestor](https://i.ormos.uk/f5/cb/f5cbd24cc5e8d8b47e469e1b7853fd5ca097c7586deec9e84cd92347da4864d3.png)
 
 Obuun, Mul Daya Ancestor | Art by: [Chris Rallis](https://web.archive.org/web/20200918000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rallis%22%5D)
 

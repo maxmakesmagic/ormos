@@ -83,7 +83,7 @@ render_recovery:
 
 Ten years later and this intro paragraph is still one of the most memorable pieces of **Magic** writing ever to me. I love Kowal's idea of a little ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg) creature—here [Quirion Dryad](https://web.archive.org/web/20130108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quirion+Dryad)—and its unexpected journey, graduating from the dollar-rares box to headlining some of the most powerful and popular decks in the history of competitive tournaments, Miracle Grow and then SickestEver.dec, to a Green-Blue [Delver](https://web.archive.org/web/20130108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver) revival in the summer of 2012. 
 
-![](http://media.wizards.com/images/magic/daily/td/td229_wjinu3mskr.jpg)
+![](https://i.ormos.uk/8c/3c/8c3cdb42595b191de34127fc58051d9dab00689b59808da50ed5871c989e1242.jpg)
 
 [Quirion Dryad](https://web.archive.org/web/20130108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quirion+Dryad) | Art by [Todd Lockwood](https://web.archive.org/web/20130108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Todd%20Lockwood%22%5D)
 
@@ -214,7 +214,7 @@ A recent innovation in midrange Standard green decks is splashing [Sphinx's Reve
 
 Lastly, Gyre Sage's very keyword is a challenge: Evolve.
 
-![](http://media.wizards.com/images/magic/daily/td/td229_t2moumph35.jpg)
+![](https://i.ormos.uk/ae/54/ae54fe015648f79ba056ffc882d10abc8e7035371745e23d7e0c3667b2b2b735.jpg)
 
 Gyre Sage | Art by [Tyler Jacobson](https://web.archive.org/web/20130108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Tyler%20Jacobson%22%5D)
 
@@ -226,6 +226,6 @@ Don't worry. Gyre Sage is going to give us at least two years to think these que
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Top_2.jpg)
+![](https://i.ormos.uk/b3/20/b320728ce5b2bf1ce50035992dc7e7ec92cb2268383ad4f0575ba624481122d7.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_LeftOfButton01.jpg)[![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Button01_Static.jpg)](https://web.archive.org/web/20130108000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo)![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_RightOfButton01.jpg)![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Middle.jpg)![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_LeftOfButton02.jpg)[![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Button02_Static.jpg)](https://web.archive.org/web/20130108000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/gatecrash)
+![](https://i.ormos.uk/8d/f7/8df7bf2c6a0ce2a34b619e2222c594aae462c4d74979f68806b06e9442b9e755.jpg)[![](https://i.ormos.uk/df/6d/df6d579ed9cc8070310153887c3b3933f20758ef0cfdb43991f91ed21139db0b.jpg)](https://web.archive.org/web/20130108000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo)![](https://i.ormos.uk/e6/61/e661a8b85a843742bf309f225c20ea17d58e092255121a28fa81b18862119515.jpg)![](https://i.ormos.uk/68/d3/68d3577281f39cc284d3b1e96a8ef520433aa74512b32b65092fdabc2aa9cbc7.jpg)![](https://i.ormos.uk/2a/89/2a8924ab7e337afb75dd2d881653e54eaacc3560e5654ae806c76e8d9dce7c11.jpg)[![](https://i.ormos.uk/d0/a8/d0a8067de72fab0996f8f369775686841fde596ba2120693f3a1dbadb8648fb8.jpg)](https://web.archive.org/web/20130108000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/gatecrash)

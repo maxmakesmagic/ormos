@@ -79,7 +79,7 @@ What's even more impressive about the deck is its consistency. Once the combo be
 
 “Mannequin isn't necessarily better than Breach, but it's important that it makes the mana better and lets you avoid artifact hate,” Elsik explained. “It's really good because of how consistent it is, plus the games where you just win on the third turn.”
 
-**![](http://media.wizards.com/2015/events/gppit15/gppit15_elsik-01.jpg)**  
+**![](https://i.ormos.uk/42/11/4211ca6384e4dc56ba52a2acf58b11da3f3adc70d79692999bf4c272e7096d93.jpg)**\
 *Elsik's deck makes great use the seldom-used Taigam's Scheming, filling its graveyard to combo. Hulk Combo is extremely difficult for opponents to stop, and can happen as early as the third turn.*
 
 As powerful as the deck is, it has a few weaknesses, some of which can be addressed on some camp. [Leyline of Sanctity](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Sanctity), for instance, prevents [Mogg Fanatic](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic) from finishing the job. That's why [Thopter Engineer](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thopter+Engineer) makes an appearance in the sideboard, providing the ability to make as many hasty thopters as necessary to end the game in an attack step.

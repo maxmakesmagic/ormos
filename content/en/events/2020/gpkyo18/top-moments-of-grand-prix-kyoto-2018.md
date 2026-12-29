@@ -56,7 +56,7 @@ After sixteen rounds of Team Trios Constructed, the field of 757 teams was now d
 
 What were the other exciting stories which took place at Kyoto?
 
-![](http://media.wizards.com/2018/events/gpkyo18/gpKyoto2018_Day2Highlights_Welcome.jpg)
+![](https://i.ormos.uk/2d/fd/2dfdbded8398e7d650120ea2fc61320f7cfd6338f7fbc60429060eb3a808edb8.jpg)
 
 # Day 2 Metagame Breakdown
 
@@ -64,7 +64,7 @@ Team Trios Constructed tournaments are a great way to get an overview of three f
 
 With the help of Yuichi Horikawa from Japanese coverage team (I need to brush up on my Japanese skills), we've broken down all the Day 2 decks by format for your perusal!
 
-![](http://media.wizards.com/2018/events/gpkyo18/gpKyoto2018_Day2Highlights_Metagame1.jpg)
+![](https://i.ormos.uk/20/90/209061742b42ad75cf64dbe8d58904b6f1f9f9f1fa49ae1e68fb57236d5cf354.jpg)
 
 ### Standard
 
@@ -116,7 +116,7 @@ The Japanese believe in Omotenashi, local term encapsulating the right way to tr
 
 That's why you'll always feel like a treasured visitor because this traditional ethic is what guides the service and hospitality industry in Japan.
 
-![](http://media.wizards.com/2018/events/gpkyo18/gpKyoto2018_Day2Highlights_Omotenashi1.jpg)  
+![](https://i.ormos.uk/fa/14/fa14efa022f11bca120815a83bf7a8a7a1efe085f435dfdfbedcd40f7c1ed8a0.jpg)\
 *Service with a smile, always!*
 
 Some examples of Omotenashi includes a taxi driver automatically opening and closing the door for his or her passengers. Or, you'd have witnessed train conductors bowing at each car and thanking everyone for their business. You'll almost always get a glass of tea as quickly as you sit down in a restaurant and occasionally you might even get a hot towel.
@@ -125,10 +125,10 @@ You'll almost never run into poor service standards in Japan, which is also why 
 
 As such, omotenashi is also the cornerstone behind every well-run Japanese Grand Prix. Extra touches here and there provide a holistic and comfortable tournament experience, and it can be confirmed that the Japanese do go the extra mile. Most importantly, omotenashi is given without the expectation of being given anything in reward.
 
-![](http://media.wizards.com/2018/events/gpkyo18/gpKyoto2018_Day2Highlights_Omotenashi2.jpg)  
+![](https://i.ormos.uk/20/09/2009fb01cbe05e6994eee1461a99ac7e7fb5693a8240078b738dc56d5c3ed470.jpg)\
 *Artistry and dedication brought to the extreme level! Get your cards autographed at the next Grand Prix!*
 
-![](http://media.wizards.com/2018/events/gpkyo18/gpKyoto2018_Day2Highlights_Omotenashi3.jpg)  
+![](https://i.ormos.uk/1e/40/1e40ab8aef041c2cfc89d9693c894f0bc5d2b64b9abb4be2a0f536c76dcd93c4.jpg)\
 *Food trucks with delicious bento sets, traditional Japanese street snacks, as well as beverages and dessert!*
 
 It's not surprising that I truly feel at home whenever I return to Japan for a Premier Event. Previously, we've witnessed an unlimited food and drink snack station, as well as massage services.
@@ -137,7 +137,7 @@ Today, we've got free charging stations for your dying phone, a dedicated coat c
 
 So, when are you coming to Japan? There's Grand Prix Chiba (July 20-22, 2018), Eternal Weekend (August 18-19, 2018), Grand Prix Nagoya (October 12-14, 2018), as well as Grand Prix Shizuoka (November 29 - December 2, 2018) on our calendar! Mark down those dates and come experience the "Omotenashi" all throughout Japan!
 
-![](http://media.wizards.com/2018/events/gpkyo18/gpKyoto2018_Day2Highlights_Omotenashi4.jpg)
+![](https://i.ormos.uk/b2/76/b276e8d2828bdb3a5c637a8687bbefdebf472a7081a794ff89501bd6a6533463.jpg)
 
 # A Photo Essay of Grand Prix Kyoto 2018
 
@@ -145,52 +145,52 @@ A picture is worth a thousand words. So, here's ten thousand!
 
 If you weren't in attendance at Grand Prix Kyoto, here's what you missed out on! With the assistance of the Japanese coverage team, we've gathered the top sights of the weekend!
 
-![](http://media.wizards.com/2018/events/gpkyo18/gpKyoto2018_Day2Highlights_PhotoEssay1.jpg)  
+![](https://i.ormos.uk/f6/1a/f61a951a05fffeacffeefc55d8c47faec92b27013a1601e5a87bf629fe81b061.jpg)\
 *Entering the main hall of Pulse Plaza, the shiny trophy reminds all attendees of their ultimate prize.*
 
-![](http://media.wizards.com/2018/events/gpkyo18/gpKyoto2018_Day2Highlights_PhotoEssay2.jpg)  
+![](https://i.ormos.uk/bf/04/bf04768ee3360caff945fa67612c78a34d3a5524ca47fec48746d2fe74108769.jpg)\
 *Team events are great for the whole family! Father and son sighted in Day 1 of the main event.*
 
-![](http://media.wizards.com/2018/events/gpkyo18/gpKyoto2018_Day2Highlights_PhotoEssay3.jpg)  
+![](https://i.ormos.uk/cf/03/cf034fc580b67666a6f060df8c1a3639ebd7129e3b13ff8109e1a906c29a975a.jpg)\
 *8-0 team Sakuta/Matsumoto/Kawabata (front row), surrounded by friends and teammates cheering them on for Day 2!*
 
-![](http://media.wizards.com/2018/events/gpkyo18/gpKyoto2018_Day2Highlights_PhotoEssay4.jpg)  
+![](https://i.ormos.uk/ab/2a/ab2a6f4a9f617d52f506070cd385969546ff72540fc6eb8b33a5d5584a6873ce.jpg)\
 *At 757 teams or 2262 players gathered in Kyoto for the first Team Trios Constructed Grand Prix in Japan, making it a moment to remember.*
 
-![](http://media.wizards.com/2018/events/gpkyo18/gpKyoto2018_Day2Highlights_PhotoEssay5.jpg)  
+![](https://i.ormos.uk/ed/b0/edb0e3cfeec40d4c6fa3c8c8c3dd3cbfab791d0c9a45670a8b2d23040b14e521.jpg)\
 *Dezani - Lee - Saito were one of many multi-national teams at Kyoto, joining forces against the local populace.*
 
-![](http://media.wizards.com/2018/events/gpkyo18/gpKyoto2018_Day2Highlights_PhotoEssay6.jpg)  
+![](https://i.ormos.uk/53/a4/53a4958b9d397b7d7517c18b9ebf619406c18f52871e72926473a2106e148087.jpg)\
 *And even if you're not in the main event, there are plenty of public events as well, such as this quiz session and game show!*
 
-![](http://media.wizards.com/2018/events/gpkyo18/gpKyoto2018_Day2Highlights_PhotoEssay7.jpg)  
+![](https://i.ormos.uk/85/d8/85d89c8ef4b6ea0c148149b2d4a80414bb8a753b4036586c0930e8e039530c0f.jpg)\
 *Which angel is Hall of Famer Tsuyoshi Fujita trying to illustrate? Hint: Anchor = Ikari in Japanese = Anger! Oh, spoiler alert! The answer is also lurking somewhere in the picture.*
 
-![](http://media.wizards.com/2018/events/gpkyo18/gpKyoto2018_Day2Highlights_PhotoEssay8.jpg)  
+![](https://i.ormos.uk/8c/41/8c418fa832ae9ce1a1e1f30f20a45b89c298bf9390e4989de57860ae07718d6a.jpg)\
 *Pro Tour Champion Masashi Kuroda and his team under the bright lights of the Feature Match area.*
 
-![](http://media.wizards.com/2018/events/gpkyo18/gpKyoto2018_Day2Highlights_PhotoEssay9.jpg)  
+![](https://i.ormos.uk/89/fd/89fd5b901bcf45939225e53dd0fe06db160350583b3762047c735061101c8807.jpg)\
 *Pit yourself against rk Post, one of the most tenured artists in our world. Can you draw better than him?*
 
-![](http://media.wizards.com/2018/events/gpkyo18/gpKyoto2018_Day2Highlights_PhotoEssay10.jpg)  
+![](https://i.ormos.uk/e3/8a/e38a7d3c891ae496e96afa5af71f148ed00522011deb28bad03ace89cc2bf481.jpg)\
 *A raised platform surrounding the Feature Match area for viewing the matches you care about the most!*
 
 # Amateurs Seize The Day!
 
 As the most influential teams fell by the wayside, relative-amateurs charge ahead. For example, the trios of Watanabe - Kakumae - Yasooka and Dezani - Lee - Saito (among other prolific teams) failed to advance, despite their star-studded roster. Then, when the superstar team of Kentaro Yamamoto, Ken Yukuhiro, and Yuuki Ishikawa ended Round 12 as the lone 11-1, they found themselves losing two in a row to get knocked out.
 
-![](http://media.wizards.com/2018/events/gpkyo18/gpKyoto2018_Day2Highlights_Final1.jpg)  
+![](https://i.ormos.uk/6b/d7/6bd770089854da2055dbbafde8560724fc5a45897802720a27d129f736613735.jpg)\
 *"It's ok, buddy! We'll get there the next time!"*
 
 As a result, four teams with little Pro Tour experience rose to the top, proving that they could perform even at the such high levels of premier *Magic*! Since there were no qualified players (such as Gold, Platinum, and Hall of Fame players) in the Top 4, we were met with a rare situation where we handed out twelve Pro Tour invites at a single go!
 
 That was great news for these aspirants, and a couple of them even shared with us that it was "their ultimate dream to play in the Pro Tour."
 
-![](http://media.wizards.com/2018/events/gpkyo18/gpKyoto2018_Day2Highlights_Final2.jpg)  
+![](https://i.ormos.uk/f6/ef/f6ef3563fed278d89da6f5b5db0fcba830766f7fd1e2e7f99e090b4d9915b0e2.jpg)\
 *12 players in the Top 4, 12 Pro Tour invitations awarded!*
 
 After sixteen rounds of intense competition, we were down just three esteemed individuals, Ryouichi Yamamoto - Yuusuke Matsubara - Kazuki Takamura! With that victory, they each claimed a Grand Prix title for themselves.
 
 Before we say sayonara to everyone, we'd like to congratulate Ryouichi Yamamoto, Yuusuke Matsubara, and Kazuki Takamura once again, for winning Grand Prix Kyoto 2018! What a fantastic run! Sugoooooii!
 
-![](http://media.wizards.com/2018/events/gpkyo18/gpKyoto2018_Day2Highlights_TrophyShot.jpg)
+![](https://i.ormos.uk/ef/21/ef21b1b03e11bf32e958d9df1a308d37a0e77a9a9f17ea510c4ead94fd7c5482.jpg)

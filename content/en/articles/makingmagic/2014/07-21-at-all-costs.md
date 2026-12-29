@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Welcome to Convoke Week. This week, we'll be talking about the *Ravnica* mechanic making a return showing in *Magic 2015*. As I have already explained convoke's origin a couple times ([here](/en/articles/makingmagic/2012/10-01-designing-for-selesnya) and [here](/en/articles/makingmagic/2014/06-23-days-of-core-part-1)), I thought I would try something a little different today. From time to time, I explain that part of my job as head designer is to gauge how much design space is left in any particular design vein. People often ask me how I do that, so today I am going to walk you through the process using an area convoke fits into—cost-reduction mechanics.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_overwhelm.jpg)
+![](https://i.ormos.uk/50/82/50826a713c148d32d04918f935ea96c4a37f329d94ebe0dda80754289e812696.jpg)
 
 [Overwhelm](https://web.archive.org/web/20140721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overwhelm) | Art by [Wayne Reynolds](https://web.archive.org/web/20140721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Wayne%20Reynolds%22%5D)
 

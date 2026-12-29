@@ -793,7 +793,7 @@ When CARDNAME enters the battlefield, return target creature card from any grave
 4.  Instant
 5.  Sorcery
 
-![Millstone](https://media.wizards.com/2018/images/daily/cardart_M14_Millstone.jpg)
+![Millstone](https://i.ormos.uk/88/cd/88cd87ec0b0ce48ba47a19e410cfbeab2aa08399367fdf9d9322a0e8f345dd4b.jpg)
 
 [Millstone](https://web.archive.org/web/20180213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Millstone) | Art by [Yeong-Hao Han](https://web.archive.org/web/20180213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Yeong-Hao+Han%22%5d)
 
@@ -986,7 +986,7 @@ Blue believes in nurture over nature, making E the correct answer. Answer A is o
 4.  **"Sometimes you have to put others ahead of yourself."**
 5.  "The weak serve a purpose; they are a resource of the strong."
 
-![Victimize](https://media.wizards.com/2018/images/daily/cardart_EMA_Victimize.jpg)
+![Victimize](https://i.ormos.uk/84/71/84717cb5bbd067d2f17ab62faf735f9cde476e98d9c6e5d9623bd35d6abf19cd.jpg)
 
 [Victimize](https://web.archive.org/web/20180213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Victimize) | Art by [Craig J Spearing](https://web.archive.org/web/20180213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Craig+J+Spearing%22%5d)
 
@@ -1073,7 +1073,7 @@ CARDNAME's power and toughness are each equal to the number of cards in your han
 4.  Blue-red
 5.  **Green-blue**
 
-![Simic Growth Chamber](https://media.wizards.com/2018/images/daily/cardart_IMA_Simic-Growth-Chamber.jpg)
+![Simic Growth Chamber](https://i.ormos.uk/16/7a/167a53b309848320fda469a98bccca43eab7d1e9392fa0182b310cf32e629f34.jpg)
 
 [Simic Growth Chamber](https://web.archive.org/web/20180213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Growth+Chamber) | Art by [John Avon](https://web.archive.org/web/20180213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22John+Avon%22%5d)
 
@@ -1144,7 +1144,7 @@ When we talk about something being "too slow for tournament play," we're thinkin
 4.  Designing new cards for Legacy and Vintage.
 5.  The decks are based on popular Commander decks.
 
-![Command Tower](https://media.wizards.com/2018/images/daily/cardart_C17_Command-Tower.jpg)
+![Command Tower](https://i.ormos.uk/af/1b/af1bd85353b44966dc75a58afada23a334e22adb8b4eba0395238f04bc4a7f36.jpg)
 
 [Command Tower](https://web.archive.org/web/20180213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Command+Tower) | Art by [Ryan Yee](https://web.archive.org/web/20180213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Ryan+Yee%22%5d)
 
@@ -1230,7 +1230,7 @@ This makes red the color with the second fewest.
 
 Hexproof is the most problematic of the five listed keywords, and thus is used the most sparingly.
 
-![Carnage Tyrant](https://media.wizards.com/2018/images/daily/cardart_XLN_Carnage-Tyrant.jpg)
+![Carnage Tyrant](https://i.ormos.uk/f8/d6/f8d6e7414c0a2fe89c47e17c97b176a06d223c4d8a29967fdfc8f1da046b9f4c.jpg)
 
 [Carnage Tyrant](https://web.archive.org/web/20180213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnage+Tyrant) | Art by [Yeong-Hao Han](https://web.archive.org/web/20180213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Yeong-Hao+Han%22%5d)
 
@@ -1330,7 +1330,7 @@ The biggest problem with control decks can be that they take too long and lead t
 
 Green is allowed to have card draw provided it's connected to creatures. If the card is a creature that can draw multiple cards, we prefer to have it involve itself in combat to allow the opponent more opportunities to deal with it. The other four responses are all things we're willing to do.
 
-![Hunter's Insight](https://media.wizards.com/2018/images/daily/cardart_M12_Hunters-Insight.jpg)
+![Hunter's Insight](https://i.ormos.uk/54/5d/545df7e6b38bf8ca5349faa2c7bb7f8ef8281d1ab76a5512f9100ef7cddfbd8c.jpg)
 
 [Hunter's Insight](https://web.archive.org/web/20180213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunter%27s+Insight) | Art by [Terese Nielsen](https://web.archive.org/web/20180213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Terese+Nielsen%22%5d)
 

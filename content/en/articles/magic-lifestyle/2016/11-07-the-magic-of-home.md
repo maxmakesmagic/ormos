@@ -68,7 +68,7 @@ It has so much more.
 
 "For me, the feeling of playing in the World *Magic* Cup is miles better than playing in the Pro Tour," said Greek captain Bill Chronopoulos, who led his team to a memorable second-place finish in 2014 and will be making his third straight appearance at the event. "In my country, playing in the World *Magic* Cup is a big deal; it's by far the biggest tournament here. Everyone wants to be part of the team, especially after watching us live on camera playing for the trophy two years ago."
 
-![Team Greece](http://media.wizards.com/2014/events/2014WMC/WC-20141206-3117.jpg)
+![Team Greece](https://i.ormos.uk/24/de/24de0a3fc754f28e74051252b6c5491d01fbcbc7d539fa783e8272bcd410d001.jpg)
 
 *Bill Chronopoulos and the rest of the Greek team electrified the country with a finals run in 2014.*
 
@@ -78,7 +78,7 @@ Great moments in coverage and *Magic* history, indeed. But unlike some of the mo
 
 More than anything, you can see it in the players. They drive long distances to try to qualify. They arrive at the event decked out in proud displays of their culture. They gather in droves in local gaming stores, college dorms, or even at home to watch their countrymen represent their *Magic* community to the world.
 
-![Team Scotland](http://media.wizards.com/2015/events/2015wmc/2015wmc_scotland.jpg)
+![Team Scotland](https://i.ormos.uk/59/64/59648dafc3fd036796e6c474673b3b2addffa18a15f1e7b01f7e0ad33f68c5c8.jpg)
 
 *Captain Stephen Murray and the rest of Team Scotland were proud to represent their country during a Top 8 run last year.*
 
@@ -90,7 +90,7 @@ The World *Magic* Cup is the perfect event for those players, and the effects of
 
 "At casual Friday Night *Magic* at home, some players don't follow the Pro Tour or the best players in the world, but everyone still knew about the World *Magic* Cup and watched it," Murray said. "People like underdog stories in general, and the rest of the world is always happy to root for the smaller countries like Scotland, Guatemala, or Malta to do well. The United States is, by default, the bad guys, because everyone knows how good they are and wants to beat them."
 
-![Isn't celebrating with friends just better?](http://media.wizards.com/2015/events/2015wmc/22.jpg)
+![Isn't celebrating with friends just better?](https://i.ormos.uk/1a/fc/1afc19ce49f9b5374d27575b92a2f9534b009d2d140c9f0d15ad996056981892.jpg)
 
 *The World* Magic *Cup brings out passion not seen outside of team events. After all, isn't celebrating with friends just better?*
 
@@ -104,4 +104,4 @@ For most of the players who will take the stage in the Netherlands next week, th
 
 When Chronopoulos, Murray, and Ming Wee sit down for Round 1 of the World *Magic* Cup just a handful of days from now, representing their countries against some of the best *Magic* players in the world, they'll be an inspiration to us all.
 
-![](http://media.wizards.com/2015/events/2015wmc/3.jpg)
+![](https://i.ormos.uk/98/56/9856cd77f29e1046676d6632a29680460d35ed53df4e6bf7faf728071205a139.jpg)

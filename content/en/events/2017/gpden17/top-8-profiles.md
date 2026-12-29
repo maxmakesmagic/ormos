@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Learn more about Grand Prix Denver's Top 8 competitors—including who they are, what they've done in the game, and more—by taking a look through their profiles!
 
-![](http://media.wizards.com/2017/events/gpden17/T8-rolf.jpg)**Name:** John Rolf
+![](https://i.ormos.uk/00/97/0097158927563341b95defff323d40172d5a36b4aa002f3df90c13df329b36de.jpg)**Name:** John Rolf
 
 **Age:** 28
 
@@ -89,7 +89,7 @@ A lot! Shoutout to my brother David, Brandon Ayers, and Nathan Smith for always 
 * * *
 
   
-![](http://media.wizards.com/2017/events/gpden17/t8-pardee.jpg)**Name:** Sam Pardee
+![](https://i.ormos.uk/bc/7b/bc7ba93261e78d60b3986d1dfe62aa261f0985d0058d16b7a99ca13e3e2075aa.jpg)**Name:** Sam Pardee
 
 **Age:** 28
 
@@ -124,7 +124,7 @@ Hopefully not another second place.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpden17/t8-kiihne.jpg)Name:** Zachary Kiihne
+**![](https://i.ormos.uk/f7/df/f7dff45530916b357004d1e17fea3a16843ffa07369552db692d6d071bd565f9.jpg)Name:** Zachary Kiihne
 
 **Age:** 20
 
@@ -159,7 +159,7 @@ Getting back on the Pro Tour and the first step towards Silver.
 * * *
 
   
-![](http://media.wizards.com/2017/events/gpden17/t8-bbd.jpg)**Name:** Brian Braun-Duin
+![](https://i.ormos.uk/9a/e3/9ae32969c1eab257cf4b3b3e3266341f3ec352a1b9e0675e8e6c12a6bab1a2c1.jpg)**Name:** Brian Braun-Duin
 
 **Age:** 31
 
@@ -200,7 +200,7 @@ Means I am out of my rut!
 * * *
 
   
-![](http://media.wizards.com/2017/events/gpden17/t8-michel.jpg)**Name:** Gregory Michel
+![](https://i.ormos.uk/e8/fc/e8fc306ecc4e9046a4f6ad212d2541725212b70a0c42034e2032fe0d65e6cb95.jpg)**Name:** Gregory Michel
 
 **Age:** 24
 
@@ -233,7 +233,7 @@ A ton! Both my teammates just qualified for the Pro Tour and I'm thrilled to be 
 * * *
 
   
-![](http://media.wizards.com/2017/events/gpden17/t8-baumeister.jpg)**Name:** Corey Baumeister
+![](https://i.ormos.uk/ec/bf/ecbf2f3b3af1199edea073ec047b117339d6709e248a691e06f1c2b8836621aa.jpg)**Name:** Corey Baumeister
 
 **Age:** 26
 
@@ -266,7 +266,7 @@ Everything. History in the making. Time fore the Kiefer bros to step up to the p
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpden17/t8-nelson.jpg)Name:** Brad Nelson
+**![](https://i.ormos.uk/63/2f/632f5a24d998a2caa4a01639f479c6ef68fe1be06ba848c6d9a3d9d3fcdd9ef9.jpg)Name:** Brad Nelson
 
 **Age:** 31
 
@@ -307,7 +307,7 @@ The answers are all here.
 * * *
 
   
-![](http://media.wizards.com/2017/events/gpden17/t8-rountree.jpg)**Name:** Collin Rountree
+![](https://i.ormos.uk/9e/e4/9ee49af87e15957bd7c514acc43b80344a2d563793ed982b1fe885a4e172d4f1.jpg)**Name:** Collin Rountree
 
 **Age:** 21
 

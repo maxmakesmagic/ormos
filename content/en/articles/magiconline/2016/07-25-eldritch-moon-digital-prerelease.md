@@ -103,11 +103,11 @@ The *Magic Online* *Eldritch Moon* Prerelease is this weekend, and maybe it's th
 
 Never played in a Prerelease before? Gavin Verhey's [*Eldritch Moon* Prerelease Primer](/en/articles/feature/2016/07-11-eldritch-moon-prerelease-primer) is a great place to learn about these awesome events. If you've already tried a Prerelease or two and want to experience them on *Magic Online* as well, read on!
 
-[![](http://media.wizards.com/2016/images/daily/Download_MTGO-Button_WOL.png)](https://web.archive.org/web/20160725000000/http://magic.wizards.com/en/content/download)
+[![](https://i.ormos.uk/c0/07/c00718764ccc496204d22807328295b1d1600fb2b07494fba507269b2a99d425.png)](https://web.archive.org/web/20160725000000/http://magic.wizards.com/en/content/download)
 
 If you don't have a *Magic Online* account yet, head [here](https://web.archive.org/web/20160725000000/https://accounts.onlinegaming.wizards.com/accountsignup.aspx) to register for a new account. At the end of the sign-up process, you'll be prompted to download the client. Already have an account but haven't played in a while? Download the latest version of the client [here](https://web.archive.org/web/20160725000000/http://magic.wizards.com/en/content/download)!
 
-![Coax from the Blind Eternities](http://media.wizards.com/2016/images/daily/c4rd4r7_wUabhf69Ep.jpg)
+![Coax from the Blind Eternities](https://i.ormos.uk/d9/0c/d90c916f9d10225d35ccd2acb8658326998139fc0cff27ea02dfe57472ad1248.jpg)
 
 Coax from the Blind Eternities | Art by [Jaime Jones](https://web.archive.org/web/20160725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jaime+Jones%22%5d)
 
@@ -117,7 +117,7 @@ Once you've coaxed *Magic Online* from the Blind Eternities, next up is familiar
 
 After your first few games on *Magic Online*, you might want to learn some of the hotkeys to speed up your matches and avoid mistakes. Check out the list below, and update any of them in-game by navigating from the *Magic Online* Home Scene -> Account -> Input Settings:
 
-![](http://media.wizards.com/2016/images/daily/MD20160713_keybindings.jpg)
+![](https://i.ormos.uk/02/73/0273857668b46ea63026d5bd4984228996d724cef3d647010a8476e37399dad4.jpg)
 
 They all have their uses, but a few of my favorites are F2 to pass priority to your opponent, F4 to pass until you can respond, and F8, which toggles bluffing. When bluffing is deactivated with F8, *Magic Online* will pause for your response only in situations where you have something you can play, plus the mana to play it. For example, if you have three untapped islands and one Cancel in your hand, and your opponent has just cast a Fireball, you'll have a chance to respond. If you only have two Islands untapped, the Fireball will resolve without giving you a chance to respond since you don't have enough mana to cast your spell.
 
@@ -127,11 +127,11 @@ In-Store Prereleases come in the Sealed format, but there are a variety of addit
 
 If you enjoy the way Prereleases run at your local game store, you might want to try joining a Prerelease Sealed League. *Magic Online* Prerelease Leagues consist of five matches that you can play whenever you want, using a deck you build out of your six-booster Sealed pool. Play two matches and take a nap, then finish up the last three; it's on your schedule! Once you finish your five matches, you'll get your prizes—just make sure to finish your League games by August 3 at 7 a.m. PT, the last day of the League! Starting July 29 at 10 a.m. PT, you'll be able to join an *Eldritch Moon* Prerelease Sealed League by navigating from the Home Scene to the Play Lobby, then filtering to "Limited Tournaments" and "Leagues."
 
-![](http://media.wizards.com/2016/images/daily/MD20160713_sealed.jpg)
+![](https://i.ormos.uk/9e/be/9ebe771ee50fc861c429c653b0102a56697f0de1e1daface65125a8f66c8859e.jpg)
 
 We'll also be running drafts all Prerelease Weekend long, running July 29 at 10 a.m. PT until August 1 at 10 a.m. Prerelease Drafts are Swiss structure, so no need to worry about being eliminated before getting a few matches in. Prerelease Drafts can be found by filtering to "Limited Tournaments" and "Queues" in the Play Lobby section of *Magic Online*.
 
-![](http://media.wizards.com/2016/images/daily/MD20160713_queue.jpg)
+![](https://i.ormos.uk/63/0b/630b3acd7119852071f7ad814bcf54231eb3c26dca4ff3c8e31666536cc4b1ba.jpg)
 
 # HAPPY PRERELEASE
 

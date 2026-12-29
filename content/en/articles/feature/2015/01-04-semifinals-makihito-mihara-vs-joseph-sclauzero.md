@@ -73,7 +73,7 @@ Sclauzero was forced to mulligan and could only recruit six Goblin tokens. That 
 
 Not wanting to waste more time delaying the inevitable, Sclauzero scooped up his cards and reached for his sideboard.
 
-![](http://media.wizards.com/2014/events/gpman15/SF-Makihito-Mihara.jpg)  
+![](https://i.ormos.uk/f3/a2/f3a2eae0493bd5a924272671550f80556f5eaaaeccccb52ab3c1f0a12d455b7a.jpg)\
 *Makihito Mihara quickly takes Game 1 with the aid of [Polukranos, World Eater](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater).*
 
 **Makihito Mihara 1 – Joseph Sclauzero 0**
@@ -88,7 +88,7 @@ This decision came back to haunt him, because Mihara's next draw turned out to b
 
 Things went downhill for Mihara after that, because Sclauzero topdecked [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan%2C+the+Dragonspeaker) and [Crackling Doom](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Doom) in succession, quickly wrapping things up before Mihara could draw anything relevant, especially [Polukranos, World Eater](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater).
 
-![](http://media.wizards.com/2014/events/gpman15/SF-Joseph-Sclauzero.jpg)  
+![](https://i.ormos.uk/1b/eb/1beb5a0ebb3ba52852f7757931c4fe526a64c0488d258ae76f0aed49f017830a.jpg)\
 *[Hushwing Gryff](https://web.archive.org/web/20150104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hushwing+Gryff) turns out to the lifesaver!*
 
 **Makihito Mihara 1 – Joseph Sclauzero 1**

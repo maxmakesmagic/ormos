@@ -63,9 +63,9 @@ render_recovery: []
 ---
 Modern Week was a lot of fun and a great way to get warmed up for the historic Modern Masters Weekend that followed. Owen Turtenwald won the week with a red-green Tron deck that seemed to catch multiple opponents completely unprepared. His semifinal was close, but it was also a mirror match as Tom Ross also brought a Tron deck to the tables last week. In the finals, Gerry Thompson could only manage to take a game, and he needed a timely top-deck of his one copy of [Ghost Quarter](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter) to pull that off. Owen has now won three of the five weeks we’ve had so far, and has taken a commanding lead in the standings:
 
-![](http://media.wizards.com/2015/mtgo/6-2-2015_SSL_img1.jpg)
+![](https://i.ormos.uk/e9/b0/e9b0601c9944208b9fb4c83f5e86773776734af365a3357e486d609532a3c7b6.jpg)
 
-![](http://media.wizards.com/2015/mtgo/6-2-2015_SSL_img2.jpg)
+![](https://i.ormos.uk/03/aa/03aa7fdcd22943327e81cc8cfb4b47681edfb0978798c600e9f2bbc6b8bdd71e.jpg)
 
 * * *
 
@@ -83,6 +83,6 @@ We now have three weeks to go, all of which will be Standard. After the end of W
 
 With just three chances left to accumulate points, the guys at the bottom of the standings are really running out of time. Winning a week is worth 35 points, so they aren’t quite out of it yet, but with 1-5 records so far, Brad, Andrew, or Brian would probably need to make the finals in at least two of the last three weeks if they want to make the playoffs. Meanwhile Owen seems to have things pretty much locked up and it’s probably going to come down to a tight race between our other four players for those last two playoff spots.
 
-![](http://media.wizards.com/2015/mtgo/6-2-2015_SSL_img3.jpg)
+![](https://i.ormos.uk/eb/00/eb00ed7150c9bfe51c87e03e75468bc4775bf04de9d9a53bea9a60ffd39ac426.jpg)
 
 Tune in Tuesday at 6:00 p.m. Pacific Time (UTC-7) on [twitch.tv/magic](http://www.twitch.tv/magic) for the next episode of the Standard Super League! Check [MTGO.com](https://web.archive.org/web/20150602000000/http://magic.wizards.com/en/game-info/products/magic-online) at the same time to see the [decklists](/en/articles/magiconline/2015/07-01-standard-super-league-decklists) that players will be using in the upcoming episode.

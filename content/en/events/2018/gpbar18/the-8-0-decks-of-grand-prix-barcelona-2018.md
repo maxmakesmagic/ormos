@@ -61,7 +61,7 @@ render_recovery:
 ---
 Out of 1,547, only ten players managed to escape the first day's eight rounds with their pristine records still intact: Abel Molto, Nick Waugh, Pedro Soler, (9) Javier Dominguez, Mattia Rizzi, Pierluigi Calvanese, Raul Vallejo, Juan Mi Sierra, Louis Deltour, and Jarcque Henning (pictured below, left to right).
 
-![](http://media.wizards.com/2018/events/gpbar18/BAR_d1highlights9.jpg)
+![](https://i.ormos.uk/66/6f/666f86d9c4b98aed5fd35f82d4c9200c8388b5f36daa842db269625139d4adf4.jpg)
 
 Their decks? White-Blue Control, Jeskai Control, Krark-Clan Ironworks, and Dredge as well as three copies of Humans and three copies of Burn. Check out the full lists below!
 

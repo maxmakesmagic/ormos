@@ -75,7 +75,7 @@ Hello and welcome! My name's David Lyford-Smith, although most know me as simply
 
 If you've ever attended a tournament, you will probably have encountered some judges. They might have looked something like this:
 
-![](http://media.wizards.com/2015/events/ptori/PTOrigins-PhotoEssay04.jpg)
+![](https://i.ormos.uk/aa/41/aa416edf5d56ef9cca91ef0f1689dfba3d67509354d8844882c8ce8117c148c5.jpg)
 
 But, more likely, they looked just like any other player in regular clothes there to play *Magic*.
 
@@ -115,7 +115,7 @@ Part of our goal is to bring the judge community closer together with the rest o
 
 This group will be producing training materials to help teach judges how to support diverse and welcoming environments in their local stores. If you want to share your experiences or your ideas for how we can best make *Magic* environments that are welcoming to all, please do get in touch.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Brawlers-Plate.jpg)
+![](https://i.ormos.uk/c1/b3/c1b3b38a431fab92ccd02667b2e600ea27e64da918a8f2aab0845c7dabee99ac.jpg)
 
 [Brawler's Plate](https://web.archive.org/web/20150826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brawler%27s+Plate) | Art by [Jung Park](https://web.archive.org/web/20150826000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jung+Park%22%5D)
 

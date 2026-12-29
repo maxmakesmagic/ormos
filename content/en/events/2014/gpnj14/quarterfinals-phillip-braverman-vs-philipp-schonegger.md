@@ -66,7 +66,7 @@ Braverman's plan to take control and force through damage from Stoneforge Mystic
 
 After a battle over [Brainstorm](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm), Braverman countered the spell making the creature token before slipping [Batterskull](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull) onto the battlefield. [Terminus](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminus) from Schönegger ensured Braverman would have no attack either. Throughout all this, Schönegger used his [Jace, the Mind Sculptor](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) to reshape his hand as favorably as he could. When Braverman tried for a [Counterbalance](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance) of his own, Schönegger was ready with [Force of Will](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will). 
 
-![](http://media.wizards.com/2014/events/gpnj14/gpnj_qaurter-braverman.jpg)
+![](https://i.ormos.uk/c3/86/c38672d079ea3beb82cab387a518e76505b4647ebf739c0f52047c25a31c34c2.jpg)
 
 *Phillip Braverman* 
 
@@ -80,7 +80,7 @@ The second game had Braverman lead [Stoneforge Mystic](https://web.archive.org/w
 
 "It's still in the deck!" Schönegger said, admitting his sideboard plan was a little different from what Braverman had speculated between games.
 
-![](http://media.wizards.com/2014/events/gpnj14/gpnj_quarter_Scho%CC%88negger.jpg)
+![](https://i.ormos.uk/30/e0/30e0adef37f9450a648a5de8ba4453483b108d21a27bb997c2e4a6bab8037814.jpg)
 
 *Philipp Schonegger* 
 

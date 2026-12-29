@@ -99,7 +99,7 @@ There are two kinds of borderless cards in *Innistrad: Midnight Hunt*, planeswal
 
 # Draft Boosters
 
-![Draft Booster contents](https://media.wizards.com/2021/images/daily/en_d7Getwe63D.jpg)
+![Draft Booster contents](https://i.ormos.uk/ae/63/ae63b93eb08cd3592d2de5c4f35e28f8b43223fd43e9358357dfe2b2d4792e39.jpg)
 
 In the *Innistrad: Midnight Hunt* Draft Booster, you can find all the Booster Fun treatments listed above in either non-foil or traditional foil. Of the 15 cards you get in a Draft Booster, there will be 1 rare or mythic rare, 3 uncommons, 10 commons, and a basic land. In a third of Draft Boosters, you will get a traditional foil basic, common, uncommon, rare, or mythic rare instead of the tenth common card.
 
@@ -111,7 +111,7 @@ For the other showcase treatments in the Draft Booster, you will get a standard 
 
 # Set Boosters
 
-![Set Booster contents](https://media.wizards.com/2021/images/daily/en_7hYwehy23F.jpg)
+![Set Booster contents](https://i.ormos.uk/84/4c/844cf94039003ebd3a52cd2cd43bb3691566e8205216de781a01bd71f2aa0af9.jpg)
 
 Set Boosters have a guaranteed showcase eternal night basic land, which is in traditional foil 15% of the time. They feature an art card (95%) or a signature art card (5%), which are full art and highlight some of the many striking pieces that were done by our artists for *Innistrad: Midnight Hunt*.
 
@@ -131,7 +131,7 @@ As we want to make sure the Set Booster continues to be an amazing opening exper
 
 Let's take a look at the full breakout of the Collector Booster, and then I will dig into specifics.
 
-![Collector Booster contents](https://media.wizards.com/2021/images/daily/ueow238faf.jpg)
+![Collector Booster contents](https://i.ormos.uk/fd/be/fdbe37f250ba1c806d7d84e72c50794fb7acfa620f6fecc4e63c73166ae07741.jpg)
 
 Going into detail about some of the slots:
 

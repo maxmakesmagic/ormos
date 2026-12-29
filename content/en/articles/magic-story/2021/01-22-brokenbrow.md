@@ -93,7 +93,7 @@ There would be a battle today. Not a grand clash of armies, nothing that would m
 
 "There," said Alajn. Gesturing with one long and thin finger at the Tuskeri farthest out in front. "That's their new leader. Arni Brokenbrow, they call him. Great warrior, great gambler, great drinker by all accounts."
 
-![Arni Brokenbrow](https://media.wizards.com/2020/images/daily/c4rd4rt_Arni-Brokenbrow.jpg)
+![Arni Brokenbrow](https://i.ormos.uk/2f/4c/2f4cb55a110d224aa3dbab794f7cf6da19a592c2ec888ede140644ade6ecd2b7.jpg)
 
 Arni Brokenbrow | Art by: [Dmitry Burmak](https://web.archive.org/web/20210122000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Dmitry%20Burmak%22])
 
@@ -257,7 +257,7 @@ Giants-Blood had lifted him fully into the air, now, all the better to leverage 
 
 *It was time. Both Arni and the troll set their feet and craned their heads back for a savage blow. But just as Arni swung forward, the troll angled his tusks up, toward the Tuskeri's brow. It was, of course, a terrible mistake. There were many as strong, or stronger, than Arni Goatleaper, and many as cunning, or more cunning. But few who matched his strength or his cunning could also match the thickness of his skull.*
 
-![Arni Slays the Troll](https://media.wizards.com/2020/images/daily/c4rd4rt_Arni-Slays-Troll.jpg)
+![Arni Slays the Troll](https://i.ormos.uk/d4/16/d416dfeed998d7cc8504049a96541b72217604eb2a17fa3d2e9c12c942289157.jpg)
 
 Arni Slays the Troll | Art by: [Simon Dominic](https://web.archive.org/web/20210122000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Simon%20Dominic%22])
 

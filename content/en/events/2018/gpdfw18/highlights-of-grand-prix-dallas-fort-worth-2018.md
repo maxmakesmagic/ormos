@@ -79,7 +79,7 @@ With the exception of GP Beijing, happening a half-day ahead of GP DFW, players 
 
 Hall of Famer and UltraPro team member Paul Rietzl went undefeated in his first draft on Sunday, so we took the opportunity to watch his second draft of the day and pick up a few early thoughts about the format.
 
-![](http://media.wizards.com/2018/events/gpdfw18/gpdfw18_tm_paul2.jpg)
+![](https://i.ormos.uk/3c/15/3c15df31137fde9d770daf615d17ffd6929431d62222edaf7aec60a12d95de81.jpg)
 
 “I love it because I don't have any color preferences," Rietzl said. “I feel like I can draft any of the two-color combinations and have a playable deck. I'm probably drafting my least favorite color combination and I was happy to move into it."
 
@@ -95,7 +95,7 @@ After that, however, Rietzl began to face tougher draft decisions and contemplat
 
 “Black cards were kind of flowing on my right, but I want to try to stay open, and so third pick I ended up taking [Firefist Adept](https://web.archive.org/web/20180507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firefist+Adept) over a strong black removal spell. Sometimes you can play that five-mana 3/3 even if you're not red-blue, and if you're in red-blue it's obscenely good. I probably could've moved into black earlier, but then I passed the person on my left too much black, and then I moved into black, and then the blue started flowing."
 
-![](http://media.wizards.com/2018/events/gpdfw18/gpdfw18_tm_paul3.jpg)
+![](https://i.ormos.uk/64/ca/64ca69b0f1c8df8d0f26e58d15e23c725495068fab6ab33afb3164757f9f069b.jpg)
 
 Though he faced back-to-back-to-back critical decisions, for Rietzl, sticking with his chosen color pair was key to keeping his draft in line.
 
@@ -157,12 +157,12 @@ The finals of GP Dallas-Fort Worth came down to Robert Brown, an assistant profe
 
 Brown's deck, which splashed red for a handful of combat tricks, only had sixteen lands in it. It also had a copy of the mythic [History of Benalia](https://web.archive.org/web/20180507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=History+of+Benalia), a pair of [Call the Cavalry](https://web.archive.org/web/20180507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+the+Cavalry), and three [Knight of New Benalia](https://web.archive.org/web/20180507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+New+Benalia) to make the most of the saga's third chapter. Craddock's deck relied on fliers and a pair of [D'Avenant Trapper](https://web.archive.org/web/20180507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=D%27Avenant+Trapper)s to push through damage, and had a few cards like [In Bolas's Clutches](https://web.archive.org/web/20180507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=In+Bolas%27s+Clutches) to win the late game.
 
-![](http://media.wizards.com/2018/events/gpdfw18/gpdfw18_tm_finalmatch.jpg)
+![](https://i.ormos.uk/73/75/7375e5823fac80a31c3f9e540e479d1ca01eac6678fb543178897771cc2a842d.jpg)
 
 In game one, the race was on. As Brown's cavalry charged again and again, with the help of a [Cavalry Pegasus](https://web.archive.org/web/20180507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavalry+Pegasus), it looked like Craddock might still take the game thanks to his superior fliers and a pair of [D'Avenant Trapper](https://web.archive.org/web/20180507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=D%27Avenant+Trapper)s that made blocking nearly impossible. But thanks to a [Radiating Lightning](https://web.archive.org/web/20180507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radiating+Lightning) to clear some of Craddock's creatures post-combat and a set of fliers of his own, Brown was able to take the game.
 
 The second game went much the same way, with Craddock's fliers trying to push through damage before Brown's larger army crushed him. A well-timed [Aven Sentry](https://web.archive.org/web/20180507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Sentry) from Brown was able to block one of Craddock's fliers that were attacking for lethal, and thanks to an [Adamant Will](https://web.archive.org/web/20180507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adamant+Will), Brown had lethal on the return attack. Brown took the match, 2-0.
 
-![](http://media.wizards.com/2018/events/gpdfw18/gpdfw18_tm_winner.jpg)
+![](https://i.ormos.uk/6b/1c/6b1c591115d9b24d2b56cbe163ee971bcf4cee6a60e1fd454644dedf78e7e7b8.jpg)
 
 Congratulations to Robert Brown, winner of GP Dallas-Fort Worth!

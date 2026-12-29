@@ -78,7 +78,7 @@ Clearly, it's time for a quiz to test your knowledge on all things evergreen (or
 9.   What *Alpha* keyword was so unpopular that it was initially made optional, then removed from the game entirely?
 10.  With what Core Set was banding finally removed from the game?
 
-![](http://media.wizards.com/2015/images/daily/cardart_aDLn37sxvQ.jpg)
+![](https://i.ormos.uk/90/b2/90b29395c2ee85bed8bb9e2928196caa23d198b90300a4e17dcca38db67c58ff.jpg)
 
 Art by Miles Johnston
 

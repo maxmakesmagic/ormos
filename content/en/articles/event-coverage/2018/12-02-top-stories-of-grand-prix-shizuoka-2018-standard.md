@@ -46,7 +46,7 @@ render_recovery: []
 ---
 The second of two Grand Prix this weekend is in the books! What were the top stories of the Standard Grand Prix? Let's find out in a matter of minutes.
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_L_Day2_Delver.jpg)
+![](https://i.ormos.uk/ab/36/ab3605656eec58e4bad2e3a49431a5f5779ed3c5a6fbdf34aacacfa4b835e800.jpg)
 
 # The Grandest (And Most Chaotic) Melee
 
@@ -78,7 +78,7 @@ To ensure that the tournament’s smooth progress, the “Head Santa” and his 
 > 
 > — Magic Judges (@MagicJudges) [December 2, 2018](https://twitter.com/MagicJudges/status/1069067876844232704?ref_src=twsrc%5Etfw)
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_S_Day2_Grand_Melee.jpg)  
+![](https://i.ormos.uk/4d/2b/4d2b398ebfbe2d762da68bf5a361d6c00688aeaeb663912d07427c42a30d355b.jpg)\
 *Congratulations to all winners and best of luck with your Ultimate Masters box toppers!*
 
 The next time you have a party or an event, consider trying this fun-filled format out? It’s great for large groups and perfect for any *Magic* enthusiast!
@@ -97,18 +97,18 @@ In the end, Petr Sochurek was the top finishing non-Japanese player, who narrowl
 
 Meanwhile, Gregory Orange and Yuuya Watanabe finished 15th and 16th respectively. Liu Yuchen and Shuhei Nakamura were the most notable players to make the Top 32.
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_S_Day2_Yuuya_Watanabe.jpg)  
+![](https://i.ormos.uk/f9/df/f9dfcf04b2d2da8c20e55da8bccf4105ce79db6affe936fd2c05c9644aa29d0f.jpg)\
 *Despite Yuuya Watanabe’s best efforts, he was one match short of making the Top 8.*
 
 # Rookies Overrun The Competition
 
 As the seasoned professional players fell by the wayside, the rookies soared to the top. This was an excellent opportunity for these rising talents to make their mark!
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_S_Top8_Top8_Small.jpg)
+![](https://i.ormos.uk/16/4c/164c316430241b9001dfcd4e91549ffd173740cd94654fbc129039e84a0889aa.jpg)
 
 The Top 8 consisted of seven first-timers, namely Atsushi Nakashima, Toshihiro Saida, Takuya Natsume, Hiroaki Nuruki, Ryota Shimazaki, Kazuya Yokota, Masayasu Tanahashi, and Yoshitsugu Aoki!
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_S_Top8_7Tanahashi2.jpg)  
+![](https://i.ormos.uk/a2/f4/a2f444a1d2d34a012ef73959c75470f2aa91d246cbf3c25cdaf4e09d30a4058d.jpg)\
 *Pro Tour Kyoto 2009 Top 8 competitor, Masayasu Tanahashi*
 
 This meant that Masayasu Tanahashi was had an edge since he was the most experienced player in the Top 8. Having played *Magic* for over ten years, Tanahashi also had a swath of experience playing under the bright lights, having made the Top 8 at Grand Prix Kobe 2008, Grand Prix Sydney 2010, and Grand Prix Shizuoka 2017! Tanahashi also made the Top 8 at Pro Tour Kyoto 2009!
@@ -125,6 +125,6 @@ However, due to a lackluster draw, he exited the Top 8 without winning a single 
 
 Piloting Golgari Midrange to perfection, Nakashima used [Doom Whisperer](https://web.archive.org/web/20181202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Whisperer) to find [Find // Finality](https://web.archive.org/web/20181202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Find+%2F%2F+Finality) in the very final game of the weekend. His finals opponent Takuya Natsume was playing Selesnya Tokens and had an overwhelming board position. However, the army was entirely wiped out with Finality. All Nakashima had to do was to seal the deal with an 8/8 flying, trampling monstrosity which Natsume had no answer to.
 
-![](http://media.wizards.com/2018/events/gpshi18/gpShizuoka2018_S_TrophyShot2.jpg)
+![](https://i.ormos.uk/14/0c/140cecfeba5eb9bbda999c1480bf24bae4583baf5c6c4e3355fad6edb3537a42.jpg)
 
 Once again, congratulations to Atsushi Nakashima once again for winning Grand Prix Shizuoka (Standard) 2018!

@@ -81,7 +81,7 @@ render_recovery: []
 
 The histories of the Sun Empire and the River Heralds are closely intertwined. The merfolk are a truly ancient people, whose legends hold that they were here when humans first came to this place (though they do not claim to know where the humans came from). And for a long, long time, the merfolk and the humans lived together in relative peace. The sacred forest of Itlimoc, called the Cradle of Sun's Abundance, is a legacy of this time, when merfolk and human priests worked together to invoke a blessing of fertility upon the land.
 
-![Growing Rites of Itlimoc](https://media.wizards.com/2017/images/daily/cardart_XLN_Growing-Rites-of-Itlimoc.jpg)
+![Growing Rites of Itlimoc](https://i.ormos.uk/ee/b3/eeb3d60f57deb4ae0600d9e57cc68da3120d1475ef50a45bae0c9dd055c814da.jpg)
 
 [Growing Rites of Itlimoc](https://web.archive.org/web/20171101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Growing+Rites+of+Itlimoc) | Art by [Grzegorz Rutkowski](https://web.archive.org/web/20171101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Grzegorz+Rutkowski%22%5d)
 
@@ -103,7 +103,7 @@ In recent years, a new ruler has taken the throne of Pachatupa. After years of r
 
 Pressing into the inland reaches and pushing back the encroaching jungle, the forces of the Sun Empire seek to reclaim their lost ancestral heritage—the golden city of Orazca and its Immortal Sun.
 
-![Spires of Orazca](https://media.wizards.com/2017/images/daily/cardart_XLN_Spires-of-Orazca.jpg)
+![Spires of Orazca](https://i.ormos.uk/ed/63/ed63e7f412d0df7d5d013ac8ad5840d66bdb32d1853267fd3c121fb53aa84b2e.jpg)
 
 [Spires of Orazca](https://web.archive.org/web/20171101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spires+of+Orazca) | Art by [Yeong-Hao Han](https://web.archive.org/web/20171101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Yeong-Hao+Han%22%5d)
 
@@ -143,7 +143,7 @@ Dinosaurs are the dominant animal life of Ixalan, including apex predators and e
 
 Dinosaurs are important to the Sun Empire's sense of national identity. The empire's people use dinosaur feathers as decorations and as inspiration for design motifs in everything from jewelry to architecture. They believe that the Immortal Sun first gave their priests the ability to call and command the dinosaurs, so maintaining this command is a way of clinging to their ancient heritage.
 
-![Emperor's Vanguard](https://media.wizards.com/2017/images/daily/cardart_XLN_Emperors-Vanguard.jpg)
+![Emperor's Vanguard](https://i.ormos.uk/77/24/77240415d0d42f81aea5f0258c983a185def266bd1af8a9a1d72868f31450282.jpg)
 
 [Emperor's Vanguard](https://web.archive.org/web/20171101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emperor%27s+Vanguard) | Art by [Victor Adame Minguez](https://web.archive.org/web/20171101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Victor+Adame+Minguez%22%5d)
 
@@ -161,7 +161,7 @@ The River Heralds have lived in peace and harmony with the natural world for as 
 
 The magic of the River Heralds' shamans is focused on controlling wind, water, and their jungle environment. They strive to maintain a peaceful coexistence with nature, not to conquer it or defy it. They are called Shapers for the way they alter nature around them—changing the currents of wind and water, calling up storms and floods, and bending branches and vines. As they move through the jungle, they adapt it to fit their needs—and then return it to the way it was, leaving no trace of their passing, just as a pebble dropped in water leaves the surface unchanged once the ripples have passed.
 
-![Shapers of Nature](https://media.wizards.com/2017/images/daily/cardart_XLN_Shapers-of-Nature.jpg)
+![Shapers of Nature](https://i.ormos.uk/a5/87/a587e1557957574a864b1f85d6b70389241eedd37da7d37e3e109b23bdfc0591.jpg)
 
 [Shapers of Nature](https://web.archive.org/web/20171101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shapers+of+Nature) | Art by [Chris Seaman](https://web.archive.org/web/20171101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Chris+Seaman%22%5d)
 
@@ -177,7 +177,7 @@ By merfolk reckoning, there are nine tributaries to the Great River that dominat
 
 River Herald bands use carved pillars of jade to mark and protect their territory. From a distance, these totems seem like squat blocks with a hint of humanoid features in the ornamental carvings. When intruders trespass on the lands they are set to guard, though, blue or green light begins to shine from inside the totem, spilling out from cracks formed where separate pieces of jade begin to move apart. Soon the totem fully opens, releasing the elemental energy stored inside. An elemental guardian—a living creature formed of swirling wind, streaming water, or viny growth—takes shape around the totem core. These are powerful guardians, but creating them takes a great deal of work for both the crafting of the jade and the working of magic to bind the elemental spirit to the totem. Thus, they are too few in number to serve as an effective barrier to the armies of invaders now making their way into the River Heralds' territory.
 
-![Gilded Sentinel](https://media.wizards.com/2017/images/daily/cardart_XLN_Gilded-Sentinel.jpg)
+![Gilded Sentinel](https://i.ormos.uk/50/ae/50aea5638151ebdb2dae66a725ff93e3bce61f81018a825af19dcc5300d85ea1.jpg)
 
 [Gilded Sentinel](https://web.archive.org/web/20171101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilded+Sentinel) | Art by [Izzy](https://web.archive.org/web/20171101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Izzy%22%5d)
 

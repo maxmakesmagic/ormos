@@ -86,7 +86,7 @@ As is tradition, I want to start by introducing you to the design team.
 
 **Erik Lauer (lead designer)**
 
-![](http://media.wizards.com/2015/images/daily/MM20150504_devigner_lauer.png)
+![](https://i.ormos.uk/cc/a4/cca4e35e8ac2617da42797ce4b645f2a3f261dafab9a84858b82195a5e44e371.png)
 
 I first heard Erik Lauer's name when I interviewed Randy Buehler after he won his very first Pro Tour. Randy referred to him as the Mad Doctor and explained that Erik created the Necropdeck Randy had just won with. I would later get to know Erik Lauer from interacting with him at Pro Tours. Years later, when Randy was the Director of *Magic* R&D (the position currently held by Aaron Forsythe) he hired Erik as a developer. Erik proved very useful and has since worked his way up to head developer, the equivalent to my job in development.
 
@@ -96,13 +96,13 @@ All that said, I think Erik did a great job (more of which I'll talk about below
 
 **Ken Nagle**
 
-![](http://media.wizards.com/2015/images/daily/MM20150504_devigner_nagle.png)
+![](https://i.ormos.uk/04/9a/049a6733c9ce81877aa01b12e2cfef423b8ad35194227bb80e8ac873ac9cdb8c.png)
 
 As Erik knew he was leading his first design, he wanted to make sure he had an experienced designer on the team. Ken has been with Wizards for eight years now and has matured into one of my team's top designers. Ken is a huge fan of looking back at old *Magic* sets and digging around in them to see what cool things he can rediscover. Ken's expertise (he was on many of the design teams of new sets being added) was put to good use.
 
 **Ben Hayes**
 
-![](http://media.wizards.com/2015/images/daily/MM20150504_devigner_hayes.png)
+![](https://i.ormos.uk/a9/1a/a91a1c60a42cfdc19e6f21cbfb7ab5656c4c8e33de07df1c8a1bb7cd8fb6f192.png)
 
 Every design team normally has a development representative on it and Ben played that role on this team. Ben has a very critical eye and has proven valuable on the numerous design teams I have worked with him on. Ben, like many of the developers, has a background playing competitive *Magic* but also did game design before coming to Wizards. That gives him a unique mix of skills. Ben, like Ken, was a valuable addition to the team.
 
@@ -114,7 +114,7 @@ At the very first meeting, Erik explained that they were making a "previous worl
 
 The design team started by listing all the cards they wanted for Constructed reasons. Many of the cards were unanimous choices, including the preview card I will be showing you later in the article. There was discussion of whether or not to reprint powerful cards from the original *Modern Masters*. Erik felt strongly that if the card was in need of reprinting, they should include it in the set. There was no better place to put [Tarmogoyf](https://web.archive.org/web/20150504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), for example, than in *Modern Masters 2015 Edition*.
 
-![](http://media.wizards.com/2015/images/daily/en_zZAEqwgRAp.png)
+![](https://i.ormos.uk/07/41/07410161d76055db7828693792a97676e896accfc8e4dd573c421258649ef5f4.jpg)
 
 [Tarmogoyf](https://web.archive.org/web/20150504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) | Art by [Ryan Berger](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Ryan%20Barger%22%5d)
 
@@ -124,7 +124,7 @@ The first playtest went horribly. Deck building was too complex. There were so m
 
 Erik and his team started iterating, to figure out which mechanics were worth their complexity and which ones were leading to games feeling cumbersome. In addition, Erik wanted his team to figure out the typical deck strength they were aiming for. It was important to figure out because some mechanics would not reach the bar if set too high.
 
-![](http://media.wizards.com/2015/images/daily/cardart_epicstruggle.jpg)
+![](https://i.ormos.uk/77/57/7757067a6e7c755c1e94cf3e9e01274628d3121bb2216957d50c0495b01d4d2f.jpg)
 
 [Epic Struggle](https://web.archive.org/web/20150504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Epic+Struggle) | Art by [Greg & Tim Hildebrandt](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Greg+%26+Tim+Hildebrandt%22%5d)
 
@@ -166,7 +166,7 @@ Duplicate Sealed is a sealed format with the one twist that all the participants
 
 Solomon Draft is a draft format where each player comes with the equivalent of three booster packs. All the cards get shuffled together (without being looked at). Then one player reveals the Top 8 cards of the pile and divides them into two piles. The other player then chooses one of the piles to take, leaving the divider the other pile. Players go back and forth, taking turns dividing the cards until everything has been drafted. Solomon Draft can be done with normal booster packs, but for the Invitational I chose the cards being drafted and then made sure all the players got the same pile of cards in the exact same order. The identical nature of the Solomon Draft was done more for spectator novelty than game-play impact, as players would do a different draft with each new opponent.
 
-![](http://media.wizards.com/2015/images/daily/cardart_eviltwin.jpg)
+![](https://i.ormos.uk/5b/f1/5bf1a8860f7a7a6a75b77a2ea75a6c508326601f9b08a6bca2bbd7f5b518b990.jpg)
 
 [Evil Twin](https://web.archive.org/web/20150504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evil+Twin) | Art by [Greg Staples](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Greg+Staples%22%5d)
 
@@ -184,7 +184,7 @@ Also, think about not just what the volume is as a whole but what the volume is 
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_BrilliantPlan.jpg)
+![](https://i.ormos.uk/59/2d/592dea2787123a776e00003e15d81d1b9d484fa90510d81079a55cd43dc7768e.jpg)
 
 [Brilliant Plan](https://web.archive.org/web/20150504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brilliant+Plan) | Art by [Song Shikai](https://web.archive.org/web/20150504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Song+Shikai%22%5d)
 

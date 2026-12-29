@@ -67,7 +67,7 @@ Rubin will be shooting for the bull's-eye with Green-White Tokens, and the match
 
 Boggemes still thinks his deck has some good play, though. "I think it's 40/60," he said. "I really have to hit [Reflector Mage](https://web.archive.org/web/20160423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage) to bounce his early [Plant](https://web.archive.org/web/20160423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plant) tokens."
 
-![](http://media.wizards.com/2016/events/ptsoi/r12_boggemes_rubin.jpg)  
+![](https://i.ormos.uk/fa/42/fa4209c538954956d3d7f286f87a13ec19f05e031d9ddcbdf573ea1f80aaf331.jpg)\
 *Two players from two close but different eras of the Pro Tour faced off in the first round of Standard for Day 2.*
 
 As the two were shuffling in the feature match area, Steve Rubin looked up, and squinted a bit in the lights. "I've never had a Pro Tour feature match before," he said. "It's definitely bright."
@@ -88,7 +88,7 @@ On what looked to be the turn of the game, Rubin cast an [Archangel Avacyn](http
 
 But this was all part of Rubin's plan. He now possessed the 6/5 Avacyn, and had air superiority. It was [Avacyn, the Purifier](https://web.archive.org/web/20160423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%2C+the+Purifier) versus [Archangel Avacyn](https://web.archive.org/web/20160423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn). We know how it goes. If all other things are equal, bet on the crazy one. And Rubin was able to peck away a lot of life thanks to that red Avacyn. With his opponent at 12 life, Rubin made the play to change his match in his favor. He used [Dromoka's Command](https://web.archive.org/web/20160423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) to make the Avacyns literally fight, and I was proven correct about the crazy version winning.
 
-![](http://media.wizards.com/2016/events/ptsoi/r12_rubin.jpg)  
+![](https://i.ormos.uk/a0/c4/a0c424b4ffc44497863deba1a22a9ca0d0334918696891f6c5d33cb4906aafb9.jpg)\
 *While unaccustomed to the Pro Tour feature match's lights, Steve Rubin has proven to be an excellent player.*
 
 It was like the whole shoulder-angel-fighting-shoulder-devil. Except with fewer shoulders. And more humans. The 6/5 ate the 4/4, then swung Boggemes down to 6 life.
@@ -103,7 +103,7 @@ Boggemes attacked Gideon with two [Reflector Mage](https://web.archive.org/web/2
 
 Boggemes was running away with the game. He cast post-combat [Deathmist Raptor](https://web.archive.org/web/20160423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor) and [Tireless Tracker](https://web.archive.org/web/20160423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker). He was ready to continue the assault on the next turn. It was just that. Boggemes and killed Gideon and sunk Rubin even lower.
 
-![](http://media.wizards.com/2016/events/ptsoi/r12_boggemes.jpg)  
+![](https://i.ormos.uk/c4/4d/c44d978133e38688bccb39b2ef4e10d4a69fdbbc8b72b76fd32c09f2cda68548.jpg)\
 *Boggemes was well accustomed to the Pro Tour, and he had no qualms playing the expected deck of the tournament.*
 
 Rubin loaded the board with tokens and cheap creatures hoping to make it unprofitable to attack. But Boggemes had other ideas. He cast [Sylvan Advocate](https://web.archive.org/web/20160423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate)—with six land in play—then activated [Lumbering Falls](https://web.archive.org/web/20160423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lumbering+Falls), now a 5/5, and swung for the fences. Rubin didn't even declare blocks. He just scooped them up and went for the rubber match.

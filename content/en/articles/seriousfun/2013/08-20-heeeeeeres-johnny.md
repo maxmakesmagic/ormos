@@ -114,7 +114,7 @@ If you already know about Timmy, Johnny, and Spike, just jump down to the next s
 
 To give you a very rough sketch, Timmy represents the players who tend to be excited about bigger creatures and big effects. Spike represents the players who are excited about tournaments and the chance to master **Magic** and use their skill to win tournaments. Johnny represents the players who want to put together decks that showcase unusual card interactions. While this should be enough information for this article, I do recommend reading Mark Rosewater's articles. So many people in the **Magic** community refer to Timmy, Johnny, and Spike that you would do yourself a disservice to not check out the articles. 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf261_johnny.jpg) 
+![](https://i.ormos.uk/b2/f2/b2f240f37f958e586e4c640ef5ce5479940dca146b2a463f9988415afd4c3c71.jpg)
 
 Johnny, Combo Player | Art by [Kensuke Okabayashi](https://web.archive.org/web/20130820000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22kensuke%20okabayashi%22])
 
@@ -140,7 +140,7 @@ Another negative that overlaps the last one is that Johnnies' new and different 
 
 Remember what I said about how some playgroups attack Johnny because his or her unknown decks can jeopardize their paths to victory? Other playgroups are less cutthroat and want to see what Johnny is going to try to pull off. These groups make being a Johnny a little easier. My group lands somewhere in the middle, but we lean toward wanting to see what will happen. I mean, do you want to see fireworks or do you want to cut the fuse?
 
-![](http://media.wizards.com/images/magic/daily/sf/sf261_lookattheprettyfireworks.jpg) 
+![](https://i.ormos.uk/eb/5d/eb5d0bb00ccda08a6d228536c93382ff9854cf19eda868b74a94c44a193ea0a1.jpg)
 
 *Look at the pretty fireworks!* 
 
@@ -170,7 +170,7 @@ For me, the best part about having Johnnies in your group is seeing what's next.
 
 One of the Johnnies in my playgroup is George.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf261_beershampoo.jpg) 
+![](https://i.ormos.uk/5c/ad/5cad370ff6b2ced191cbf5e80faebe939f52253c51ba25f60bedef4d44afe455.jpg)
 
  *[George loves a good time!](http://www.gatheringmagic.com/brucerichard-070312-location-location-location/)* 
 
@@ -244,9 +244,9 @@ Unfortunately, George has a new job in California. By the time you read this, Ge
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_FNM_Top.jpg) 
+![](https://i.ormos.uk/70/ea/70ea3d75c030bf5b29df0f455a7487787bebdc4b624b8ae4fe97f8f148b3c98c.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20140219062636/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/magic2014/productinfo) [![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20140217002906/http://www.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/magic2014/cig) 
+[![](https://i.ormos.uk/90/ac/90acbd831dca9ae93200f6947517e6ced268a5f8cf59bdf14f6b29fe75c972cb.jpg)](https://web.archive.org/web/20140219062636/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/magic2014/productinfo) [![](https://i.ormos.uk/ba/d3/bad380815ab426ca02cfaae5d1d450d582eda21b89c07ac3170658a8e13fa644.jpg)](https://web.archive.org/web/20140217002906/http://www.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/magic2014/cig)
 
   
   
@@ -254,7 +254,7 @@ Unfortunately, George has a new job in California. By the time you read this, Ge
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

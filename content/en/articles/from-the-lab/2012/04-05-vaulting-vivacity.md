@@ -161,7 +161,7 @@ render_recovery:
 ---
 Welcome back to the Lab. With one theme week to go before the unveiling of *Avacyn Restored*'s previews, all the columnists have a giant shiny rock of mysteries on their minds. I of course speak of the Helvault, the touted legendary prison that plays a pivotal role in the saga of Innistrad.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl89_un.jpg) 
+![](https://i.ormos.uk/8e/a3/8ea31ec2e9b5c748a3da8c158094bbb875d3e277972f6ca3ddb088dbf2c1a4e7.jpg)
 
 Unwilling Recruit | Art by [Dave Allsop](https://web.archive.org/web/20120405000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Dave+Allsop%22])
 
@@ -173,7 +173,7 @@ As for the rest, I decided to run with a quasi-theme of legendary artifacts that
 
 Last time, as I mentioned, I went with a mono-blue supporting cast for Helvault. This time, I think I'll switch it up and go with a mono-red skeleton. Red offers some interesting tricks with the silver stone of storage. Primarily I wanted to work with Act of Treason effects. Steal your opponent's creature, attack with it, and then store it in the Helvault for a measly one mana! Unwilling Recruit stepped up as a great variant of this effect for mono-red decks.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl189_sne.jpg) 
+![](https://i.ormos.uk/b3/73/b373b34df3c4ca8297e0852a8e10afa856a001a5ef1cff1975d21b6d2f38600e.jpg)
 
 Sneak Attack | Art by [Jerry Tiritilli](https://web.archive.org/web/20120405000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Jerry+Tiritilli%22])
 
@@ -239,7 +239,7 @@ The last additions were Pyroclasm, to keep faster decks off my back early on, an
 
 While I was researching the above deck, I kept stumbling upon a thematic line of cards that fit with my aims. These were the Spirit/Arcane spells of Kamigawa, and so many showed up in various searches that I decided to try to build the deck with that slant. Cunning Bandit was particularly intriguing, as with enough ki counters, he can flip into Azamuki, Treachery Incarnate, who can repeatedly nab opposing creatures. Blind with Anger is an Arcane version of Act of Treason, so it goes. And I was thrilled to use Skyfire Kirin. With Spirit and Arcane spells hitting the bell curve up to six mana, the Kirin could come in handy.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl189_thr.jpg) 
+![](https://i.ormos.uk/f9/51/f95128206f6805561dfa2e19793523fc5447b829e842b835d37d939f72170424.jpg)
 
 Through the Breach | Art by [Hugh Jamieson](https://web.archive.org/web/20120405000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Hugh+Jamieson%22])
 
@@ -308,7 +308,7 @@ Here's where I wound up on this idea trail. I added Bloodghast as a recurring Sp
 
 That’s enough fun with Helvault decks. Now I can settle into a sprawling look at some intriguing legendary artifacts of **Magic**'s past.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl189_kra.jpg) 
+![](https://i.ormos.uk/14/bf/14bf2f0eab5b38b442a194b2134426f4f72a3912ee660cad2f397eeb4bd551ca.jpg)
 
 Krark's Thumb | Art by [Ron Spencer](https://web.archive.org/web/20120405000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Ron+Spencer%22])
 
@@ -383,7 +383,7 @@ I wouldn't feel right without mentioning that years ago (the golden era of *Ravn
 
 Today's final legendary artifact is the Skyship Weatherlight itself. As the titular airborne vehicle of the massive *Weatherlight* saga (which spanned a good four blocks), the Skyship is a significant artifact of **Magic**'s canon much like the Helvault. (Although I don't recall an armada of Skyships descending upon the *Planechase* Prereleases.)
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl189_sky.jpg) 
+![](https://i.ormos.uk/4e/b3/4eb35278a05d3bab55b849c8c0303c29acabe32128b36051bf09829cdd77986f.jpg)
 
 Skyship Weatherlight | Art by [Mark Tedin](https://web.archive.org/web/20120405000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Mark+Tedin%22])
 

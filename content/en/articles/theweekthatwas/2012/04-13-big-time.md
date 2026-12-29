@@ -98,7 +98,7 @@ If any of those Spiders, Humans, Spirits, Wolves, or Vampires are looking to get
 
 While the casting cost of this card gives me serious pause for Constructed **Magic**—sixty card Constructed **Magic**, I mean—I can't help but think about the possibilities for it. As my token preamble indicates, I am thinking about what happens when you put a handful of creatures into play at the same time. If you played three creatures one at a time with this card in play, you would have one creature with three counters, one creature with two, and the last one would get a counter when it came into play as well. If those three creatures came into play at the same time—say off of a small [Spider Spawning](https://web.archive.org/web/20120413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spider+Spawning)—they would all see each other as they entered the battlefield and each token would get a hefty +3/+3 bonus. Good luck getting through my team of 4/5 Spiders.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw190_era8hfz2cx.jpg)
+![](https://i.ormos.uk/44/98/4498ac79c5a61025d1138ef75cc363a8e9d76881b7d3de6bb22a58ad430997c9.jpg)
 
 Cathars' Crusade | Art by [Karl Kopinski](https://web.archive.org/web/20120413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Karl+Kopinski%22%5D)
 
@@ -112,7 +112,7 @@ Anytime you are talking about a creature deck you worry about getting blown out 
 
 White-black tokens is always a deck people are eager to see come back and there are abundant tools to use with your Crusade, from the previously mentioned [Lingering Souls](https://web.archive.org/web/20120413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls), planeswalker, and Monk to cards like [Sorin, Lord of Innistrad](https://web.archive.org/web/20120413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%2C+Lord+of+Innistrad) and [Grave Titan](https://web.archive.org/web/20120413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan). You don't get the ability to ramp in that deck, though, so I like the green-white idea a lot better. But in either deck, how do you feel about attacking with a [Hero of Bladehold](https://web.archive.org/web/20120413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Bladehold) under Cathars' Crusade?
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw190_kes.jpg)
+![](https://i.ormos.uk/70/e3/70e300593ed20259f4d6ce55d3eb0f2b4d52899da525e180231ad11ba1245ca1.jpg)
 
 [Kessig Cagebreakers](https://web.archive.org/web/20120413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kessig+Cagebreakers) | Art by [Wayne England](https://web.archive.org/web/20120413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Wayne+England%22%5D)
 

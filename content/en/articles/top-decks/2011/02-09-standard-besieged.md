@@ -237,7 +237,7 @@ We've only seen whispers of the Tezzeret decks so far, but it would be surprisin
 
 Tezzeret basically has everything going for him that you could want—he is a four mana planeswalker, he is blue, and he can defend himself—so it's just a matter of time.
 
-![](http://media.wizards.com/images/magic/daily/td/td129_teza.jpg) 
+![](https://i.ormos.uk/af/54/af5454ab981b84fc6dba26820ee7423df1b5bbd1d1414120aaaee32c4e5df8c6.jpg)
 
   
 
@@ -245,7 +245,7 @@ Tezzeret does a fine Jace, the Mind Sculptor impression. Unlike Jace, who has a 
 
 The cool thing about Tezzeret here is that he also *plays well* with Jace; Tezzeret doesn't actually need to play a long game, but with Jace in play, he plays a fine one. Tezzeret gives Jace fresh looks, and Jace can Brainstorm artifacts in hand back down for Tezzeret to pick up, increasing the new planeswalker's batting average.
 
-![](http://media.wizards.com/images/magic/daily/td/td129_tezb.jpg) 
+![](https://i.ormos.uk/ed/11/ed11f7222e21fb6e3be66da7f84bdb59c912eae7dc4fff6ce539cfe8d8998167.jpg)
 
   
 
@@ -556,7 +556,7 @@ That's 15 damage on the second turn!
 
 "That's a nice (tapped) Celestial Colonnade you've got there."
 
-![](http://media.wizards.com/images/magic/daily/td/td129_tapped.jpg) 
+![](https://i.ormos.uk/65/06/65068594fc72140b94a29ba3664d05bd88b2391fc4554dfb059e75951ed9e4bb.jpg)
 
   
 
@@ -683,7 +683,7 @@ Slagstorm is surprisingly versatile. You don't have Have HAVE to kill creatures.
 
 Speaking of redundancy ... Green Sun's Zenith.
 
-![](http://media.wizards.com/images/magic/daily/td/td129_green.jpg) 
+![](https://i.ormos.uk/c9/f0/c9f007a85203ad6773f97caee178ddade93e9bca0c7b9fc710d34388b026c44e.jpg)
 
   
 

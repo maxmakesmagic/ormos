@@ -79,9 +79,9 @@ render_recovery: []
 ---
 More monsters! More horror! More drafts! More of everything you love about Innistrad arrives January 28, 2022, with *Innistrad: Double Feature.*
 
-![DBL logo](https://media.wizards.com/2021/images/daily/m8LkRSekdQ.png)
+![DBL logo](https://i.ormos.uk/40/d6/40d6e4be8204531b0c1eab126df4f53e8e866ae6af7e5f17794966a83633215c.png)
 
-![DBL Draft Booster display](https://media.wizards.com/2021/images/daily/ncQdwhWMa0.png)
+![DBL Draft Booster display](https://i.ormos.uk/20/f3/20f3ee661a9c3e080bcff4be4a7b456dfb0fe7c1c9da7797d07fbb69e4e7bae8.png)
 
 Available at [your local WPN game store](https://web.archive.org/web/20211115000000/https://locator.wizards.com/), *Innistrad: Double Feature* combines cards across both [*Innistrad: Midnight Hunt*](https://web.archive.org/web/20211115000000/https://magic.wizards.com/en/products/midnight-hunt) and [*Innistrad: Crimson Vow*](https://web.archive.org/web/20211115000000/https://magic.wizards.com/en/products/innistrad-crimson-vow) into a beautiful draft-ready booster to play and collect! *Innistrad: Double Feature* is available in displays of 24 Draft Boosters in English only, and each booster contains the following 15 cards:
 
@@ -109,7 +109,7 @@ Don't forget that, unlike our recent Innistrad releases, *Innistrad: Double Feat
 
 For fans who play at WPN Premium stores, there's even more to look forward to: a Preview Event one week in advance on January 21, 2022!
 
-![WPN Premium logo](https://media.wizards.com/2021/images/daily/WPN_Premium_Logo.png)
+![WPN Premium logo](https://i.ormos.uk/65/0d/650d24e784ea99e304da44ab23c842d783335736c5b37571f6b03dc4f9622148.png)
 
 This event will let you draft or build sealed decks to battle, and participants will receive an exclusive Endless Ranks of the Undead promo card.
 

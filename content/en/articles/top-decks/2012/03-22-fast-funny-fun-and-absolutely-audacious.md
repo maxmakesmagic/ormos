@@ -193,7 +193,7 @@ His deck was *SIXTY-FOUR* cards, with only twenty-one lands.
 
 It was four colors, yet audaciously played eighteen color-producing lands. It included a kaleidoscope of casting costs from ![Blue mana](/assets/mana/blue.svg) to ![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg) to ![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)... and splashed blue (and cost itself four [Adarkar Wastes](https://web.archive.org/web/20120322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adarkar+Wastes)) for essentially two main-deck [Deflection](https://web.archive.org/web/20120322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deflection)s! Rob ran [An-Zerrin Ruins](https://web.archive.org/web/20120322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=An-Zerrin+Ruins) (go ahead and look at that) *because he couldn't find another appropriate or legal card with five minutes before tournament time!* (If memory serves, it actually came up relevant at some point.) Rob even beat a future Pro Tour winner at some point in the Swiss!
 
-![](http://media.wizards.com/images/magic/daily/td/td187_an.jpg)
+![](https://i.ormos.uk/ae/3d/ae3d1d08436e74276b2fac4fcacbf8534824076ca33082628c07c478e7c70ef2.jpg)
 
 [An-Zerrin Ruins](https://web.archive.org/web/20120322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=An-Zerrin+Ruins) | Art by [Dennis Detwiller](https://web.archive.org/web/20120322000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Dennis+Detwiller%22%5D)
 
@@ -289,7 +289,7 @@ We don't spend a lot of time on Top Decks talking about Legacy, as we focus prim
 
 I don't have much to say about lords in current formats. Last week, we talked about Tom Martell in Legacy with his [Lingering Souls](https://web.archive.org/web/20120322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls), and a few weeks ago at Pro Tour *Dark Ascension* Hall of Famers Jelger Wiegersma and Jon Finkel put on a show pairing "Lord" [Drogskol Captain](https://web.archive.org/web/20120322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drogskol+Captain) with that same card to great effect and superb finishes.
 
-![](http://media.wizards.com/images/magic/daily/td/td187_lord.jpg)
+![](https://i.ormos.uk/bc/54/bc54f2635307a18f5bb1e7538e21564a4f2f11fe273eb3eed641ebd3bfbdf04b.jpg)
 
 [Lord of Atlantis](https://web.archive.org/web/20120322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis) | Art by [Melissa A. Benson](https://web.archive.org/web/20120322000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Melissa+A.+Benson%22%5D)
 
@@ -307,7 +307,7 @@ The best of the lords have been good on their own ([Goblin Chieftain](https://we
 
 But if Phillip wanted to slap an [Unstable Mutation](https://web.archive.org/web/20120322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unstable+Mutation) on a creature, he could have his pick!
 
-![](http://media.wizards.com/images/magic/daily/td/td187_un.jpg)
+![](https://i.ormos.uk/97/00/9700988ed0a3fb79f9cad2a2cd4f701d5fc0cbf86f642772901598bd8a09835d.jpg)
 
 [Unstable Mutation](https://web.archive.org/web/20120322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unstable+Mutation) | Art by [Douglas Schuler](https://web.archive.org/web/20120322000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Douglas+Schuler%22%5D)
 
@@ -327,7 +327,7 @@ Phillip Contreras successfully broke a good number of unspoken rules on the way 
 
 One day earlier, in taking down the **Magic Online** PTQ on St. Patrick's Day, thekid completely redefined the notion of audacity in a competitive Constructed environment, winning with this:
 
-![](http://media.wizards.com/images/magic/daily/td/td187_karn.jpg)
+![](https://i.ormos.uk/14/22/14221fec5c3d1954123e8ad201b94330d83624cddad7f03eaf0846d5b283f0ea.jpg)
 
 [Karn Liberated](https://web.archive.org/web/20120322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn+Liberated) | Art by [Jason Chan](https://web.archive.org/web/20120322000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Jason+Chan%22%5D)
 

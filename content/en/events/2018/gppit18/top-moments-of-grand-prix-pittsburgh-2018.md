@@ -84,21 +84,21 @@ Still other players went for the entirely, or almost entirely, unknown in their 
 
 At the end of Round 15 of GP Pittsburgh, only eight players could carry on. Entering the Top 8 were Braham Thomas, Morgan McLaughlin, Scott Matthews, Jack Kiefer, Zach Allen, Oliver Tiu, Mike Sigrist, and Paul Dean. Their decks included two Black-Red Aggro, Mono-Red Aggro, Blue-Black Midrange, White-Blue [God-Pharaoh's Gift](https://web.archive.org/web/20180625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=God-Pharaoh%27s+Gift), and Esper, white-blue, and blue-black flavors of control.
 
-![](http://media.wizards.com/2018/events/gppit18/gp-pitt-top8-all.jpg)
+![](https://i.ormos.uk/18/b5/18b5dbf460ff95bbf22e763de9bd4b45c7d7e5e29d03c4c1e5584dc4701a5d89.jpg)
 
 In the quarterfinals Thomas, McLaughlin, Kiefer, and Tiu prevailed over Dean, Sigrist, Matthews, and Allen. In the semifinals, a [Sorcerous Spyglass](https://web.archive.org/web/20180625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorcerous+Spyglass) to stop Chandra, followed by a timely Scarab God, closed a tight game three for Oliver Tiu, who defeated Morgan McLaughlin and his Black-Red Aggro deck with Blue-Black Midrange. A table over, Braham Thomas, on Mono-Red Aggro, won another very close game three, his over Jack Kiefer, a member of Team Cardhoarder playing in his first GP Top 8.
 
-![](http://media.wizards.com/2018/events/gppit18/tiufinals.jpg)
+![](https://i.ormos.uk/52/86/5286d429cd46bd7a6c060673d6fafd0e13c0065f6d419f49e2be5f4a832e87fd.jpg)
 
 With that, the finals came down to Braham Thomas, from Saint Charles, Illinois, on Mono-Red Aggro, versus Oliver Tiu, the 2015-2016 Rookie of the Year and Constructed Master, on Blue-Black Midrange.
 
 In game one of the finals, it looked as though Tiu might stabilize when he exiled Thomas's Hazoret with a [Vraska's Contempt](https://web.archive.org/web/20180625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vraska%27s+Contempt) that left him at three life. A few turns later, however, Thomas had the lands he needed to eternalize an [Earthshaker Khenra](https://web.archive.org/web/20180625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthshaker+Khenra), and Tiu, without an answer, conceded.
 
-![](http://media.wizards.com/2018/events/gppit18/finals.jpg)
+![](https://i.ormos.uk/51/60/5160190c560ea20126b5c43319346a40bf32baacc34c52a81b947a0e77c331c2.jpg)
 
 In game two, Tiu couldn't seem to get off the back foot, despite Thomas's fairly slow start. While a [Yahenni's Expertise](https://web.archive.org/web/20180625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yahenni%27s+Expertise) from Tiu kept the board clean, a Chandra for Thomas provided card advantage and a lingering threat. Catch the last moments of the game here:
 
-![](http://media.wizards.com/2018/events/gppit18/winner.jpg)
+![](https://i.ormos.uk/95/4a/954a3482b2623cba3ed4bddd396f5b711aa95e0397675e339f3798c60f683bc1.jpg)
 
 # Standard Metagame Breakdown
 
@@ -106,7 +106,7 @@ It's been just three weeks since Pro Tour Dominaria in Richmond, where [Goblin C
 
 Three weeks is a long time, however, in an evolving Standard metagame. Half a world away, Yuuki Ichikawa took down Grand Prix Singapore with White-Blue [God-Pharaoh's Gift](https://web.archive.org/web/20180625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=God-Pharaoh%27s+Gift). In Round 11 of GP Pittsburgh, Jack Kiefer was the lone remaining undefeated player, piloting that same deck.
 
-![](http://media.wizards.com/2018/events/gppit18/kiefer.jpg)
+![](https://i.ormos.uk/f5/a9/f5a9b4219494a26d7ebcb4d99a9ec11c3d5284fd0f347f15d96e26e5c6089b14.jpg)
 
 <table><tbody><tr><th><strong>Day 2 Standard Metagame Breakdown</strong></th>&#10;			<th> </th>&#10;		</tr><tr><td>Black-Red</td>&#10;			<td>46</td>&#10;		</tr><tr><td>- Aggro</td>&#10;			<td>39</td>&#10;		</tr><tr><td>- Midrange</td>&#10;			<td>7</td>&#10;		</tr><tr><td>Mono-Red Aggro</td>&#10;			<td>31</td>&#10;		</tr><tr><td>Blue-Black</td>&#10;			<td>22</td>&#10;		</tr><tr><td>- Midrange</td>&#10;			<td>20</td>&#10;		</tr><tr><td>- Control</td>&#10;			<td>2</td>&#10;		</tr><tr><td>Esper Control</td>&#10;			<td>22</td>&#10;		</tr><tr><td>White-Blue Control</td>&#10;			<td>18</td>&#10;		</tr><tr><td>- Approach of the Second Sun</td>&#10;			<td>7</td>&#10;		</tr><tr><td>Benalia</td>&#10;			<td>15</td>&#10;		</tr><tr><td>- White-Black</td>&#10;			<td>11</td>&#10;		</tr><tr><td>- Esper</td>&#10;			<td>4</td>&#10;		</tr><tr><td>Black-Green</td>&#10;			<td>13</td>&#10;		</tr><tr><td>- Constrictor</td>&#10;			<td>7</td>&#10;		</tr><tr><td>- Midrange</td>&#10;			<td>6</td>&#10;		</tr><tr><td>Steel Leaf Stompy</td>&#10;			<td>7</td>&#10;		</tr><tr><td>White-Blue God-Pharaoh's Gift</td>&#10;			<td>6</td>&#10;		</tr><tr><td>Green-White</td>&#10;			<td>5</td>&#10;		</tr><tr><td>Miscellaneous</td>&#10;			<td>11</td>&#10;		</tr></tbody></table>
 
@@ -188,7 +188,7 @@ Esper Control has over taken White-Blue as the most popular control deck among D
 
 Notable, too, is the resurgence of Blue-Black Midrange and White-Blue [God-Pharaoh's Gift](https://web.archive.org/web/20180625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=God-Pharaoh%27s+Gift). Popular in the spring, the decks faltered with the release of Dominaria, but are now again on the rise. With access to cards like [Gifted Aetherborn](https://web.archive.org/web/20180625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifted+Aetherborn) and [Sunscourge Champion](https://web.archive.org/web/20180625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunscourge+Champion), they're looking to gain enough life to buy time, run their aggro opponents out of cards, and eventually take over the game with their powerful creatures and synergies.
 
-![](http://media.wizards.com/2018/events/gppit18/klomparens.jpg)
+![](https://i.ormos.uk/02/24/02247b36ccad4ef5f62b1e664f01c35d60d7ee06eaa7bb9d19339479e286943f.jpg)
 
 <section class="archive-deck" data-deck id="jadine_klomparens_blue-black_midrange_-_gp_pittsburgh">
 <h2>Jadine Klomparens' Blue-Black Midrange - GP Pittsburgh</h2>
@@ -277,7 +277,7 @@ Though the release of Magic 2019 is only a few weeks away, some players still to
 
 In Round 9, Darren Poltorak stunned us all with his Blue-Black Antiquities War deck that transformed a pile of artifacts into a destructive set of attacking 5/5s. Even if he didn't have the Dominaria saga in play, a [Herald of Anguish](https://web.archive.org/web/20180625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herald+of+Anguish) could always hit the table early enough to cause problems for the opponent, or the -2 ability on [Karn, Scion of Urza](https://web.archive.org/web/20180625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn%2C+Scion+of+Urza) could make sizable constructs. With so many artifacts in the deck, [Merchant's Dockhand](https://web.archive.org/web/20180625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merchant%27s+Dockhand) is a particularly exciting inclusion, since activating it can find a whole swath of cards.
 
-![](http://media.wizards.com/2018/events/gppit18/poltorak.jpg)
+![](https://i.ormos.uk/c1/c7/c1c77b9a28f2f125a13ea640775625f91a9ab3d1c6073cb7bc5a197ac1067564.jpg)
 
 Every artifact in Poltorak's deck was essentially able to do one of any four jobs at any given moment. For example, [Sorcerous Spyglass](https://web.archive.org/web/20180625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorcerous+Spyglass), a common inclusion in sideboards this weekend, can negate a threat in an opponent's deck, eventually attack as a 5/5, help dig deeper with [Merchant's Dockhand](https://web.archive.org/web/20180625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merchant%27s+Dockhand), or power out a [Herald of Anguish](https://web.archive.org/web/20180625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herald+of+Anguish) ahead of schedule.
 
@@ -366,7 +366,7 @@ Every artifact in Poltorak's deck was essentially able to do one of any four job
 
 Stephan Laikin took [Slither Blade](https://web.archive.org/web/20180625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slither+Blade), an Amonkhet draft favorite, and piloted it all the way to a win in Round 9. While a mono-blue fliers deck has been floating around online for a few months, it hasn't been out and about at tournaments much. Laikin's Mono-Blue Aggro deck was a variation on those fliers decks, using the unblockable [Slither Blade](https://web.archive.org/web/20180625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slither+Blade) in place of other early creatures.
 
-![](http://media.wizards.com/2018/events/gppit18/laikin.jpg)
+![](https://i.ormos.uk/97/4e/974e168a6eeb0cf2a2785dd3040ad9b1747b9a08a2fafd018f51ea4b6a28180c.jpg)
 
 With a [Slither Blade](https://web.archive.org/web/20180625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slither+Blade) in play and a [Curious Obsession](https://web.archive.org/web/20180625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curious+Obsession) on it drawing Laikin cards, it came down to other creatures like [Siren Stormtamer](https://web.archive.org/web/20180625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siren+Stormtamer) or spells like [Spell Pierce](https://web.archive.org/web/20180625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Pierce) to keep it safe.
 
@@ -532,7 +532,7 @@ It was a tense and competitive match, because while they're family, they're also
 
 While Quinn was able to take a swift game one, his aggro deck running wild over Jack's life total, in game two an early [Angel of Invention](https://web.archive.org/web/20180625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Invention), eternalized by [God-Pharaoh's Gift](https://web.archive.org/web/20180625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=God-Pharaoh%27s+Gift), took Quinn's Chandra off the board and bumped Jack's life total above 20, essentially sealing up a win.
 
-![](http://media.wizards.com/2018/events/gppit18/kvs2.jpg)
+![](https://i.ormos.uk/3c/13/3c137606f0009dfd0d2396826c11515b6449036c55cd4c3f822dbb42410b1e00.jpg)
 
 Jack ultimately took the match, but it seemed meant to be, since it was one of many wins for the sixteen-year-old player on his way to his first GP Top 8.
 
@@ -540,28 +540,28 @@ Jack ultimately took the match, but it seemed meant to be, since it was one of m
 
 On Day 1 we explored some of the amazing cosplay in the hall at GP Pittsburgh. You can read all about, and see more detailed photos of, Adam Barnello's Garruk cosplay in yesterday's highlights [here](/en/events/2018/gppit18/grand-prix-pittsburgh-2018-day-one-highlights). 
 
-![](http://media.wizards.com/2018/events/gppit18/danitha1.jpg)
+![](https://i.ormos.uk/16/e0/16e0082333f3fd1a0a70c2a6e3314f9c4a6194ff2d5b416d08f24320aa06eb08.jpg)
 
 Today, this Danitha cosplay from [@jackalcostuming](https://twitter.com/jackalcostuming?lang=en) captured everything I love about Danitha. The awesome hair, the fierce look, and, of course, the amazing stained glass details. Danitha's signature armor look was achieved using hand-painted plastic with rings of LEDs beneath it for the glow.
 
-![](http://media.wizards.com/2018/events/gppit18/danitha2.jpg)
+![](https://i.ormos.uk/7f/ef/7fef9d3c527f0deb42efd789468aaf20c118488a59fa94e6df1fb8f76d788f02.jpg)
 
 Later in the day, Ajani joined the team (another incredible endeavor from Jackal), giving Pittsburgh its own impressive set of friends: Garruk, Danitha, Ajani, and of course, [Fireball](https://web.archive.org/web/20180625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=197).
 
-![](http://media.wizards.com/2018/events/gppit18/superfriends.jpg)
+![](https://i.ormos.uk/d0/99/d0992ef826e6035b99b950bd80e0b3aad042fb617e3afff4e4b72dbd5fc31aac.jpg)
 
 # Having a Ruff Day
 
 I'm not sorry for that pun, and I'm not sorry that this section is mostly going to be photos of dogs. This is my one opportunity to post multiple photos of dogs and have it be related to the Grand Prix, so here are photos of some Very Good Dogs who were at the convention center for service dog training (from [@GoTeamDogs](https://twitter.com/GoTeamDogs?lang=en)) on how to ride escalators, and then came to visit players at the GP.
 
-![](http://media.wizards.com/2018/events/gppit18/dog1.jpg)
+![](https://i.ormos.uk/49/52/49527a783bc282582f292bc553cc0fb58f4db8c7eb1afaa59791b3bbc2c902b6.jpg)
 
-![](http://media.wizards.com/2018/events/gppit18/dog2.jpg)
+![](https://i.ormos.uk/0d/8f/0d8fce6ad200b7ffe277a10726a04fbe0f9e9438cbf0758a0de7dc519df12b1a.jpg)
 
-![](http://media.wizards.com/2018/events/gppit18/dog3.jpg)
+![](https://i.ormos.uk/40/fa/40fabbfcc2e4c441afe28fadca7b7d30336551d0b5e110ad69c4e448bd3d36f0.jpg)
 
-![](http://media.wizards.com/2018/events/gppit18/dog4.jpg)
+![](https://i.ormos.uk/c5/05/c5057181cbf8d2b85fa4d0e20467ebf3f54529f77670ce34bd2e9e2d21ff5775.jpg)
 
-![](http://media.wizards.com/2018/events/gppit18/dog5.jpg)
+![](https://i.ormos.uk/48/b1/48b17754f082d2d39d8fef34fc4f3bb250d4c4fdce1e9d1ce94a9f2a82e2236d.jpg)
 
 Wow. Dogs are great. GP Pittsburgh was, likewise, great. Congratulations to all competitors, and, once again, to winner Braham Thomas!

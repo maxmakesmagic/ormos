@@ -129,7 +129,7 @@ There must be thousands. Tens of thousands, maybe, each with their own complemen
 
 The odds, he knows, are not good.
 
-![](https://media.wizards.com/2023/images/daily/wGdVmTan5gXX.jpg)
+![](https://i.ormos.uk/7a/7e/7a7e4f340e8ef60f9fb1f142ca7677de84b351c0e0b53356f3abd9e46f179d0b.jpg)
 
 Art by: [Bryan Sola](https://web.archive.org/web/20230317000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Bryan%20Sola%22])
 
@@ -227,7 +227,7 @@ Pia ducks as Saheeli takes them between the legs of a massive Phyrexianized liza
 
 "We think the Phyrexians might understand its importance, or else feel a pull toward the aether stored there," Saheeli answers. "If you'll notice, they're all heading straight for it."
 
-![](https://media.wizards.com/2023/images/daily/GMpsY1Ky5N2u.jpg)
+![](https://i.ormos.uk/13/cc/13ccd5581d597bc3a079e23b692893853ca5f02b623e42bc8c9c541354b21ee6.jpg)
 
 Art by: [Leon Tukker](https://web.archive.org/web/20230317000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Leon%20Tukker%22])
 
@@ -325,7 +325,7 @@ Within them, Atraxa finds something curious.
 
 *Beautiful.*
 
-![](https://media.wizards.com/2023/images/daily/GBMUXPen7fyc.jpg)
+![](https://i.ormos.uk/bf/c3/bfc3519b1e9ec3df37da09cf29c7a9930b8a63e03da3bcb1c105f93df87401c1.jpg)
 
 Art by: [Chris Seaman](https://web.archive.org/web/20230317000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Chris%20Seaman%22])
 

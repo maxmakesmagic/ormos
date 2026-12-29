@@ -64,7 +64,7 @@ In the second game, Wescoe sought advice from Hoaen whether he should mulligan a
 
 The tables were turned momentarily when Ishimura coughed up [Courier Griffin](https://web.archive.org/web/20151025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courier+Griffin), not only gaining him some life, but also offering a blocker for [Cloud Manta](https://web.archive.org/web/20151025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloud+Manta). Despite having [Mire's Malice](https://web.archive.org/web/20151025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mire%27s+Malice) to clean our Wescoe's grip, Ishimura fell to the overwhelming forces spearheaded by a 5/5 [Woodland Wanderer](https://web.archive.org/web/20151025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodland+Wanderer), coupled with the tempo and body provided by [Clutch of Currents](https://web.archive.org/web/20151025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clutch+of+Currents).
 
-![](http://media.wizards.com/2015/events/gpbej15/HronHoaenWescoe.jpg)  
+![](https://i.ormos.uk/44/58/4458292695ea9c23dd163138bb94ba0bdc34789b1f1a65e077969b3cb9324f37.jpg)\
 *Craig Wescoe smiles for the camera after winning his match while his teammates Mike Hron and Rich Hoaen try to win another.*
 
 **Craig Wescoe 2—Shintaro Ishimura 0**
@@ -103,7 +103,7 @@ On to Game 3! Deflecting early threats with [Horribly Awry](https://web.archive.
 
 They decided to block, forcing out the trick as expected. That prevented his life totals from plummeting, granting Takimura breathing room to deploy Ruin's Processor to further cushion his life total. Reviving [Kozilek's Channeler](https://web.archive.org/web/20151025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Channeler) with [Mortuary Mire](https://web.archive.org/web/20151025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortuary+Mire), that created sufficient speed bumps to stop Hron's land forces. By the time Hron deployed [Akoum Hellkite](https://web.archive.org/web/20151025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akoum+Hellkite), it was too late.
 
-![](http://media.wizards.com/2015/events/gpbej15/IshimuraIkawaTakimura.jpg)  
+![](https://i.ormos.uk/41/de/41dea0c0d311dd07945d8196505cf689329a4b84cad87bf76f791a58df935013.jpg)\
 *Shintaro Ishimura, Yoshihiko Ikawa and Kazuyuki Takimura pick up their second loss this weekend.*
 
 **Mike Hron 0—Kazuyuki Takimura 2**

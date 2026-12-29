@@ -66,7 +66,7 @@ A [Phyrexian Unlife](https://web.archive.org/web/20150614000000/http://gatherer.
 
 But with his defenses down, Malone used the opportunity to resolve the trump card he’d been holding all along: [Reclamation Sage](https://web.archive.org/web/20150614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reclamation+Sage). It destroyed the [Phyrexian Unlife](https://web.archive.org/web/20150614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Unlife) and Elderfield’s chances at the same time.
 
-**![](http://media.wizards.com/2015/events/gpcha15/Semis-EDITED.jpg)**  
+**![](https://i.ormos.uk/76/cc/76cc0495e4265c6fc40bbbcdfe243fce412a9658c0afe1cf67a0de1e6259efb7.jpg)**\
 *Malone (right) stares down his combo opponent’s board, planning out how to best prevent Elderfield from assembling the pieces he needed.*
 
 **Malone 1, Elderfield 0**

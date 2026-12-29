@@ -69,7 +69,7 @@ Check out their answers to many incredibly deep, poignant, and important questio
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150917CommCup_Maria.jpg)
+![](https://i.ormos.uk/18/37/1837f4054dad055deec20e10881d39fd358ba884672c1ee7bd1b9d381ba4f2fd.jpg)
 
 **Name:** Maria Bartholdi 
 
@@ -103,7 +103,7 @@ Check out their answers to many incredibly deep, poignant, and important questio
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150812CommCup_Anthony.jpg)
+![](https://i.ormos.uk/77/ed/77edbf988a15f5d27b7274f8f45c0a13db491d9b9fce9942698c6068a85f06da.jpg)
 
 **Name:** Anthony "Wedge" D'Aconto 
 
@@ -137,7 +137,7 @@ Check out their answers to many incredibly deep, poignant, and important questio
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150812CommCup_Kenji.jpg)
+![](https://i.ormos.uk/be/8c/be8cf7d277a5da56948682d93b309a1f08af6806a250857a2e33811efab4b509.jpg)
 
 **Name:** Kenji "NumotTheNummy" Egashira 
 
@@ -171,7 +171,7 @@ Check out their answers to many incredibly deep, poignant, and important questio
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150812CommCup_Joel.jpg)
+![](https://i.ormos.uk/6d/36/6d3689188d5d97665dd103143079918b9aff2814dd2034ec822c6ea4775da022.jpg)
 
 **Name:** Joel Isak Love Larsson 
 
@@ -205,7 +205,7 @@ Check out their answers to many incredibly deep, poignant, and important questio
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150812CommCup_Gabe.jpg)
+![](https://i.ormos.uk/f5/ce/f5ce1be2ea4d8a98fb73f73220dc853a826f14e598ecdb44134e9ff012e0cbe1.jpg)
 
 **Name:** Gabe Reale 
 
@@ -239,7 +239,7 @@ Check out their answers to many incredibly deep, poignant, and important questio
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150812CommCup_Adam.jpg)
+![](https://i.ormos.uk/cb/0e/cb0efffb35cfb0c6143ca1d53f150aa4cde3d084201ea2698fb965c9c747f1ff.jpg)
 
 **Name:** Stybs (Adam Styborski) 
 
@@ -280,7 +280,7 @@ Check out their answers to many incredibly deep, poignant, and important questio
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/FEAT2015917CommCup_Meghan.jpg)
+![](https://i.ormos.uk/74/2a/742aa739e122ca16bb14d731ebdc76d0e97fa0b7d7aa8372f464af1064015d76.jpg)
 
 **Name:** Meghan Wolff 
 
@@ -316,7 +316,7 @@ Check out their answers to many incredibly deep, poignant, and important questio
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/FEAT20150812CommCup_Jimmy.jpg)
+![](https://i.ormos.uk/0e/e5/0ee598813500d51f3cb277fa30124ad503e39c536169f8248177b12583a0eb73.jpg)
 
 **Name:** Jimmy Wong 
 

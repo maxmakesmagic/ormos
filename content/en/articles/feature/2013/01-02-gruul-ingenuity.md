@@ -111,7 +111,7 @@ Just because Kal was born to the Gruul didn't mean he couldn't appreciate ingeni
 
 But Kal would not be deterred. He knew there was a method to their madness.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur228_wjswepld27.jpg)
+![](https://i.ormos.uk/28/94/289472fc0611e5a0e11aeea346a2a5fb454fd031124b608f7acbbe722ae55977.jpg)
 
 [Inspiration](https://web.archive.org/web/20130102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inspiration) | Art by [Izzy](https://web.archive.org/web/20130102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Izzy%22%5D)
 
@@ -140,7 +140,7 @@ Durri wiped her nose with the back of her tattooed hand, then scratched her dark
 
 "Yeah, me too." Kal imagined hurling a ball of fire into the middle of some Rakdos thugs, which only made Kal want to practice magic more. He wanted to prove himself. All Gruul wanted to prove themselves.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur228_ugo1gx4ooh.jpg)
+![](https://i.ormos.uk/11/b6/11b607bedcb04e610891aeb11c1b75a29dd2a833c2ca767d9b05ecbea486928c.jpg)
 
 Art by [Chippy](https://web.archive.org/web/20130102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Chippy%22%5D)
 
@@ -162,7 +162,7 @@ Zhur-Taa cheered, raising their weapons and holding them in the air, awaiting th
 
 "Ready yourselves, Zhur-Taa," Nikya commanded. "We go now, on foot. Let's hunt some Rakdos!"
 
-![](http://media.wizards.com/images/magic/daily/ur/ur228_b5pska7vgi.jpg)
+![](https://i.ormos.uk/af/aa/afaafe62db8a1a01dbe9855c6315be01007f6078af996fb5b7ee9d4d3bb31a58.jpg)
 
 Art by [Dave Kendall](https://web.archive.org/web/20130102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Dave%20Kendall%22%5D)
 
@@ -180,7 +180,7 @@ A shout rang out, followed by the roar of Gruul warriors. Janik swore and let Ka
 
 "Deal with you later," Janik said. He shoved Kal to the ground and sprinted off toward the fight. The bellows of Rakdos ogres filled the air along with Gruul war cries and howls of pain.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur228_n00svn50yy.jpg)
+![](https://i.ormos.uk/f2/34/f23431d47197d82b54e85374e5d81997f0cf0def9e13e165454152a0a4799d0d.jpg)
 
 Art by [Aleksi Briclot](https://web.archive.org/web/20130102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Aleksi%20Briclot%22%5D)
 
@@ -214,7 +214,7 @@ They were both raw and chaotic.
 
 What if...
 
-![](http://media.wizards.com/images/magic/daily/ur/ur228_lkuzezlcay.jpg)
+![](https://i.ormos.uk/bb/12/bb12cd5a338571e833bcad3fffdcdd07928d4cb2b64f926f2aa801455f7b4192.jpg)
 
 Art by [Daarken](https://web.archive.org/web/20130102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Daarken%22%5D)
 

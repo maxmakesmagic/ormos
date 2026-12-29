@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Here in Round 4, things are beginning to stratify a bit. With the lack of byes at Team Grand Prix, there isn't a massive influx of new players with perfect records to really mess around with a midday glimpse around the top tables.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpsao14/Table1.jpg)  
+![](https://i.ormos.uk/16/26/16264f9deef7b74c7e64e7efbef9078ba3136aeaf69238b6e3c19890b22538d9.jpg)\
 *Sebastian Pozzo, Javier Luna, and Nicolas De Nicola of Argentina are leading the way here in São Paulo.*
 
 At Team Grand Prix, the card pools are so much larger than in individual Sealed Deck Grand Prix that the decks can begin to look wildly different. The good decks are good, and the bad decks are, well, still good, but not good. While each individual card pool is obviously going to be different, there are still some fairly apparent general strategies to Team Sealed Deck work with the full *Theros* block.
@@ -57,7 +57,7 @@ As for the other colors, there seems to be a fairly clear split between Blue, Wh
 
 One of the reasons for this is the nature of the beasts. Moreso than any other color, Green has two faces. First is the heroic, "build your own monster" Green cards like [Setessan Oathsworn](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Setessan+Oathsworn), [Staunch-Hearted Warrior](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Staunch-Hearted+Warrior)s, and the plethora of great Green tricks to enhance them. Next comes the actual monsters, the beefy Green beaters that can be so hard to deal with in this format. Finally, there are all of the mana producers and ramp cards that Green has to offer, such as [Font of Fertility](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Font+of+Fertility), [Voyaging Satyr](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyaging+Satyr), and [Golden Hind](https://web.archive.org/web/20140531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golden+Hind). The heroic deck and the mana deck tend to represent opposing strategies, while the beasts are ideal complements to the initial heroic aggro as well as end-game threats for the ramp decks.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpsao14/3cards.jpg)
+![](https://i.ormos.uk/6a/08/6a08b40dbf532ca955b3700f46c9fe88ec9ee0989a8bcc3f565b9aac7166f69b.jpg)
 
 That brings up another good point: because of the size of the card pools in Team tournaments, decks are incredibly focused. You don't often see a Black/Red deck with a Minotaur subtheme the way you would in solo Sealed Deck or Booster Draft. You see a Black/Red Minotaur deck. When you see heroic decks, they are the most streamlined, linear versions of the deck you can imagine. The ramp decks are consistently throwing down fatties on turn four. These decks are legit. Because of this fact, decks need to be as streamlined as possible. Cards that don't help the deck's theme, like mana ramp cards in a heroic deck, need to find another home.
 

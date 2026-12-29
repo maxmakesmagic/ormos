@@ -56,27 +56,27 @@ render_recovery: []
 
 With [Mantis Rider](https://web.archive.org/web/20141018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) as one of the breakout cards at the Pro Tour last weekend, the question of how to beat Jeskai Wins has been on many player’s minds.
 
-![](http://media.wizards.com/2014/events/gpla14/QQ2%20Ivan%20Floch.JPG)
+![](https://i.ormos.uk/7a/79/7a79feee5e7118f3760c0d5840c2994095613c70d3c8aea0765fc3911058cda2.jpg)
 
  ***(5) Ivan Floch** - [Prognostic Sphinx](https://web.archive.org/web/20141018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prognostic+Sphinx) and a lot of removal and countermagic. So either my U/B Control deck from the Pro Tour or Jeskai Wins with [Prognostic Sphinx](https://web.archive.org/web/20141018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prognostic+Sphinx).* 
 
-![](http://media.wizards.com/2014/events/gpla14/QQ2%20Alexander%20Hayne.JPG)
+![](https://i.ormos.uk/c1/85/c185db49ea340e1c6df59925ebe9062288332f9d3d52f371c6dadc873f18e1b9.jpg)
 
  ***Alexander Hayne** - The best way to beat them is to join them. The deck is so customizable that you can build a Jeskai deck that is tuned for the mirror match.* 
 
-![](http://media.wizards.com/2014/events/gpla14/QQ2%20Brad%20Nelson.JPG)
+![](https://i.ormos.uk/30/2e/302e3c6892458f2ea2f2c70ad008d51a569cc446aee2bd5922f43e291942f41c.jpg)
 
  ***Brad Nelson** - [Hordeling Outburst](https://web.archive.org/web/20141018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst), not even close. During testing, I found that Jeskai has a really hard time to get rid of the tokens because all of their burn spells go one-for-one. Combining [Hordeling Outburst](https://web.archive.org/web/20141018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst) with removal spells for their first four threats is a great path to victory.* 
 
-![](http://media.wizards.com/2014/events/gpla14/QQ2%20Matt%20Sperling.JPG)
+![](https://i.ormos.uk/8a/a2/8aa224bcee510671b3517c9bd2df863a75f9220a2bd743d398279c9fdb7116e7.jpg)
 
  ***Matt Sperling** - [Sorin, Solemn Visitor](https://web.archive.org/web/20141018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%2C+Solemn+Visitor) may be even more important than [Siege Rhino](https://web.archive.org/web/20141018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) because people are moving towards [Nullify](https://web.archive.org/web/20141018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nullify) and [Hushwing Gryff](https://web.archive.org/web/20141018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hushwing+Gryff). Sorin, especially in combination with cheap creature like [Fleecemane Lion](https://web.archive.org/web/20141018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion), will make sure you won't be burned out.* 
 
-![](http://media.wizards.com/2014/events/gpla14/QQ2%20Martin%20Juza.JPG)
+![](https://i.ormos.uk/17/98/1798b06aac9cca48fa89953ee62c2c99078e76a70af847a32539352173043a5c.jpg)
 
  ***Martin Juza** - Curve out with turn-two [Bile Blight](https://web.archive.org/web/20141018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight), turn-three [Courser of Kruphix](https://web.archive.org/web/20141018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix), turn-four [Siege Rhino](https://web.archive.org/web/20141018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino), and turn-five [Wingmate Roc](https://web.archive.org/web/20141018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc). That's what you have to do. Expensive Planeswalkers like Elspeth, Ajani, or Nissa are not the answer.* 
 
-![](http://media.wizards.com/2014/events/gpla14/QQ2%20Josh%20Mcclain.JPG)
+![](https://i.ormos.uk/5f/5b/5f5bc68c165720abe733e7f3d9d30d82bece54b45b3785115b39c4f20d6c73e1.jpg)
 
  ***Josh Mcclain** - There is no deck that just wrecks Jeskai because it's a pro-active strategy that is hard to disrupt, but [Siege Rhino](https://web.archive.org/web/20141018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) is very good against them. The fact that people have to play [Hushwing Gryff](https://web.archive.org/web/20141018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hushwing+Gryff) is a clear indication that Rhino is the best.* 
 

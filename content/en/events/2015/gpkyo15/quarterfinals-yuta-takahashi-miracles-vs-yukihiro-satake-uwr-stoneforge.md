@@ -64,7 +64,7 @@ Satake cast a Jitte to see if the coast was clear. When Takahashi decided to to 
 
 On Satake's following draw step, Takahashi cast [Vendilion Clique](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique). Satake countered it with [Force of Will](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will). He then cast [True-Name Nemesis](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=True-Name+Nemesis). Knowing that the 3/1 would be deadly when matched with Jitte, Takahashi countered it with [Force of Will](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will).
 
-![](http://media.wizards.com/2015/events/gpkyo15/QF-Yuuta-Takahashi.jpg)
+![](https://i.ormos.uk/95/6b/956bfdb5b53a860304449660fd0d4653fbb3dfbf042f77b2e59f7c7d14550497.jpg)
 
 Without another threat Satake was forced to pass his next turn back. This gave Takahashi the opportunity to resolve a [Jace, the Mind Sculptor](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor). When Takashi chose to use Jace's 0 ability, Satake revealed his last card, [Lightning Bolt](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), removing the planeswalker from the battlefield.
 
@@ -76,7 +76,7 @@ Satake came out of the gates quickly in game 2 with a second turn [Stoneforge My
 
 The [Stoneforge Mystic](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) found a [Batterskull](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull), but Takahashi seemed unphased. He quickly reassembled his [Counterbalance](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance)-[Sensei's Divining Top](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) combo on his third turn. When Satake put [Batterskull](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull) into play and attacked, Takahashi cast a Venser to try to bounce the 4/4 lifelinker. Satake had a [Mana Leak](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak), however, and, when the top of Takahashi's deck revealed a [Scalding Tarn](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scalding+Tarn), the attack was good.
 
-![](http://media.wizards.com/2015/events/gpkyo15/QF-Yukihiro-Satake.jpg)
+![](https://i.ormos.uk/88/09/880906d59b19a04160662431467cba829e7ad6236569e09361d70d99f6e5f18b.jpg)
 
 Takahashi was okay with that result. He untapped and cast [Jace, the Mind Sculptor](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor). When it resolved, he used its -1 ability to remove the token. All Satake could accomplish was attacking Jace down to a single loyalty.
 

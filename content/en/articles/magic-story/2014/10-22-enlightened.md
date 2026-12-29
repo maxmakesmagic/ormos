@@ -86,7 +86,7 @@ My legs were asleep. I haven't had this problem while meditating since I was a s
 
  
 
-![](http://media.wizards.com/2014/images/daily/cardart_quietcontemplation.jpg)
+![](https://i.ormos.uk/96/cc/96cc15415075a9a0d5cb1222514529a627a0f62d1c22f780cd96d65f2385cb48.jpg)
 
 Quiet Contemplation | Art by [Magali Villeneuve](https://web.archive.org/web/20141022000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Magali+Villeneuve%22%5d)
 
@@ -120,7 +120,7 @@ I hate these sayings. They were part of the tradition, but they don't really mea
 
  
 
-![](http://media.wizards.com/2014/images/daily/cardart_mysticmonastery.jpg)
+![](https://i.ormos.uk/1c/3f/1c3f6032212c2d9eaa36182dc4c5bb3041848471b30470ef959a46f17fd2ec2e.jpg)
 
 Mystic Monastery | Art by [Florian de Gesincourt](https://web.archive.org/web/20141022000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22florian+de+gesincourt%22%5d)
 
@@ -154,7 +154,7 @@ I ran quickly along the sharp rocks, keeping off the path, as I sprinted back to
 
  
 
-![](http://media.wizards.com/2014/images/daily/cardart_mereknightblade.jpg)
+![](https://i.ormos.uk/d9/60/d9608584fa4746e41c1b1fcf3f5a6c7e8f2cdfee530348d6cf565cd711e01fc2.jpg)
 
 Mer-Ek Nightblade | Art by [Lucas Graciano](https://web.archive.org/web/20141022000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Lucas+Graciano%22%5d)
 
@@ -176,7 +176,7 @@ The other orcs barely had time to react. Shintan took the chaos as a chance to r
 
  
 
-![](http://media.wizards.com/2014/images/daily/cardart_swiftkick.jpg)
+![](https://i.ormos.uk/50/3f/503fd0e50cc41fc6839227af96d3e0eb02b3d748f951b9c634279d0f771bc602.jpg)
 
 Swift Kick | Art by [Mathias Kollros](https://web.archive.org/web/20141022000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Mathias+Kollros%22%5d)
 
@@ -234,7 +234,7 @@ I'm not sleeping, but I dream. The worlds from my youth rush toward me.
 
  
 
-![](http://media.wizards.com/2014/images/daily/cardart_narsetenlightenedmaster.jpg)
+![](https://i.ormos.uk/68/cf/68cf19f4f75761a93295bb4c1065331402027151ab660b33364e4536de3dcd39.jpg)
 
 Narset, Enlightened Master | Art by [Magali Villeneuve](https://web.archive.org/web/20141022000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Magali+Villeneuve%22%5d)
 

@@ -54,22 +54,22 @@ render_recovery: []
 ---
 ### Which deck are you playing this weekend and why?
 
-![](http://media.wizards.com/2015/events/gpkra15/gpkra_qq_anteri.jpg)  
+![](https://i.ormos.uk/f5/32/f53293966dd206d9ed3a6dc4a0b5cb7e4754f5ffb1f83ad65a8a039723657e55.jpg)\
 **Fabrizio Anteri:** "Abzan Control. I need to make Top 8 to reach Gold status, so I can't afford to play a deck that has bad match-ups. My other options were Esper or Green/Red devotion, but they both have some tough match-ups, so I went with the deck that has around 50/50 against everything."
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpkra15/gpkra_qq_dickmann.jpg)  
+![](https://i.ormos.uk/07/fc/07fc85eb45141826ec081a951c1eb8adb3ca046872be3ec948e5255d0e5cb5cc.jpg)\
 **Patrick Dickmann:** "Bant midrange, like the one Craig Wescoe played at Pro Tour Dragons of Tarkir. It has the tools to beat all the decks I expect in the field."
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpkra15/gpkra_qq_manfield.jpg)  
+![](https://i.ormos.uk/46/c1/46c1f3ed4685ef91eef59f935c16e369f1dad9ecfe58fbbe5d10d65f0e4ca437.jpg)\
 **Seth Manfield:** "Esper control. It's a really good deck and is especially strong against the Green midrange decks in the format."
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpkra15/gpkra_qq_muller.jpg)  
+![](https://i.ormos.uk/87/3c/873c4f00bd5c43ad9e0de43d9d07bc2f586bb28ff3bcfd29c9f412601d5f3c6b.jpg)\
 **Martin Müller:** "Blue/Black dragons with a splash of White for [Dragonlord Ojutai](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai). I think it was the best deck at the Pro Tour last weekend."
 
 *   [Complete coverage of Grand Prix Kraków](https://web.archive.org/web/20150418000000/http://magic.wizards.com/node/378316)

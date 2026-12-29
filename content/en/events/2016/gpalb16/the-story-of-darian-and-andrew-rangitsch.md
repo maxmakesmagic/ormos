@@ -62,7 +62,7 @@ The two became quick friends. Andrew taught Darian how to play Magic and they st
 
 Months later, the two went on a date to The Omniplex, a science museum, together and made their feelings and relationship something more official.
 
-![](http://media.wizards.com/2016/events/gpalb16/Rangitsch.jpg)
+![](https://i.ormos.uk/5d/5d/5d5d17513671b7673329ecc774f4a938989a0817d4e76f3950c4677cef90ca05.jpg)
 
 Darian called Andrew [Silverblade Paladin](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silverblade+Paladin) and Andrew called Darian [Wolfir Silverheart](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wolfir+Silverheart); On their own, they felt vanilla, but together they became something incredible.
 

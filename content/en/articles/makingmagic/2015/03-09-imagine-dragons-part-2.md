@@ -84,7 +84,7 @@ Last week, I explained how we started setting up the structure for the block. We
 
 We started by figuring out what the time-travel story needed. We wanted two distinctively different worlds that came from the same focal point in history. The creative team kindly gave us Sarkhan's home world, where we would shift from a warlord world to a dragon world. Part of making this work, though, was that we had to create a parallel structure. The two large sets had to be similar yet distinctive.
 
-![](http://media.wizards.com/2015/images/daily/cardart_cleverimpersonator.jpg)
+![](https://i.ormos.uk/ce/9e/ce9ec5faae197abc83bcb0da153da4727d825f0f4f09c90f8f34ef32dd02630a.jpg)
 
 [Clever Impersonator](https://web.archive.org/web/20150309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clever+Impersonator) | Art by [Slawomir Maniak](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Slawomir%20Maniak%22%5D)
 
@@ -98,7 +98,7 @@ Originally, by the way, we were planning to keep the five clan names throughout 
 
 I explained last week how we set up the face-down mechanical through line in the block (morph then manifest then megamorph). The next step was to figure out how to represent each of the factions. We knew the following: To help define the factions, we wanted each one to have its own mechanic in each large set. That meant that in *Khans of Tarkir*, each faction would have its own mechanic and then, in *Dragons of Tarkir*, each faction would have its own mechanic, but a different one from Khans. This parallel structure would play up the differences while also highlighting the similarities.
 
-![](http://media.wizards.com/2015/dftyuvbd564776rvf/cardart_ic8q5974rl.jpg)
+![](https://i.ormos.uk/2c/b9/2cb998a84c3f501b078fa7f00c9fcff6636ce874c13d4b75dab1c1e08d184eb8.jpg)
 
 Art by [Ryan Yee](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Ryan%20Yee%22%5D)
 
@@ -128,7 +128,7 @@ I should note, by the way, that we didn't yet know which mechanics were going to
 
 The next transition we solved was blue-red-white into blue-white. In *Khans of Tarkir*, this was the Jeskai clan and its mechanic was prowess. Prowess cared about noncreature spells getting cast, so the obvious first place to go was a mechanic that went on noncreature spells. Well, it turned out any noncreature spell worked with prowess, but we wanted something even more synergistic. What if we had a mechanic that allowed you to cast the same spell twice?
 
-![](http://media.wizards.com/2015/images/daily/cardart_Cloudform.jpg)
+![](https://i.ormos.uk/41/f5/41f53e6a7ab5333b11bb11f45ffc7af140aae223ba1b54a52bbe8e13c8054ac5.jpg)
 
 [Cloudform](https://web.archive.org/web/20150309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudform) | Art by [Noah Bradley](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Noah+Bradley%22%5D)
 
@@ -140,7 +140,7 @@ Buyback was tried during *Journey into Nyx* and failed, so that seemed out. Flas
 
 This transition was black-green-blue to black-blue. The Sultai mechanic was delve, so we were looking for a mechanic that interacted with something that encouraged getting a lot of cards in your graveyard. The most obvious choice was to find a mechanic that got cards into your graveyard. We toyed around with self-milling, but while it proved to be synergistic, it didn't create fun gameplay by itself. While we did want the two mechanics to work together, it was important that each mechanic was fun played independently.
 
-![](http://media.wizards.com/2015/images/daily/cardart_tasigurthegoldenfang.jpg)
+![](https://i.ormos.uk/45/f6/45f6f090d0e677c68937c99f4353883048c9b31f17fee20744db64a003277ede.jpg)
 
 [Tasigur, the Golden Fang](https://web.archive.org/web/20150309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang) | Art by [Chris Rahn](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Chris+Rahn%22%5D)
 
@@ -152,7 +152,7 @@ This got us to mess around with a mechanic we had first tried during *Onslaught*
 
 This transition started with green-blue-red and changed into green-red. The Temur mechanic was ferocious, which meant we wanted a mechanic that interacted with having bigger creatures on the battlefield. We first toyed around with a mechanic that made 4/4 creature tokens. That ended up proving a little too unwieldy so we looked for mechanics that also liked having big creatures.
 
-![](http://media.wizards.com/2015/images/daily/cardart_FeralKrushok.jpg)
+![](https://i.ormos.uk/23/16/2316cb6d13fd7d741e51efec78ac6dad3d0d204632a2d9e0bb104cbd2c4aaaa0.jpg)
 
 [Feral Krushok](https://web.archive.org/web/20150309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Krushok) | Art by [Kev Walker](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Kev+Walker%22%5D)
 

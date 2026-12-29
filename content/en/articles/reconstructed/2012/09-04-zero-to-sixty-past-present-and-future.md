@@ -200,7 +200,7 @@ To make things more confusing, the cards are always in flux.
 
 The largest adjustment to working here is knowing that cards can and will change. When you see a card out in the real world, it's done and printed. It's as though it fell down from the sky. Here, things are changing all the time. No, really, all the time—I have literally had spells change what they do while they're on the stack. (Usually followed by me saying, "Seriously?")
 
-![](http://media.wizards.com/images/magic/daily/rc/rc211_n7rzqj4qil.jpg) 
+![](https://i.ormos.uk/dd/e5/dde522e8d161336bc610e65b07bbd63bd44b92860001a3dde9d2696469924538.jpg)
 
 Havoc Festival | Art by [Johannes Voss](https://web.archive.org/web/20120904000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22johannes%20voss%22])
 
@@ -212,7 +212,7 @@ Our cards, like time, are always moving. But because of the weird symbiotic rela
 
 If this is more confusing to you that the movie *Primer*, that's okay—you're not far off. (And if you haven't seen *Primer*, you should definitely give it a watch.) Fortunately, it seems like all of these confusing timestreams seem to work out for the better.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc211_qf3o6zc6ni.jpg) 
+![](https://i.ormos.uk/8c/0e/8c0e8c2dfca963d776d9e6f0715ce231e443c43aa425e5f72d4a7d49d9607401.jpg)
 
 Art by [Chase Stone](https://web.archive.org/web/20120904000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22chase%20stone%22])
 
@@ -418,7 +418,7 @@ These are the hallmark traits of a new intern in R&D.
 
 I sat at my desk, poring over set lists. It was as though I was a food critic at a buffet—I wanted to savor each morsel of information, but at the same time I needed to memorize and devour it all. It was only my second day, but there was already plenty to look at. Everyone was eager for my initial impressions. I was just hoping to analyze everything enough to not say anything ridiculous. I was already in shock that miracles were real after writing on my design test that they were "completely unprintable"—oops.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc211_660yjm9z21.jpg) 
+![](https://i.ormos.uk/8d/53/8d5367bb3cea803896770d558630e7dbc707373ebe9faf8a5483f48d2802f8ce.jpg)
 
 Rakdos's Return | Art by [Daarken](https://web.archive.org/web/20120904000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22daarken%22])
 
@@ -438,7 +438,7 @@ I walked over to the desk of Erik Lauer, the lead developer for *Return to Ravni
 
 Erik put on a wide smile. It was the kind of grin a mad genius gets before pushing the big red button. Well, either that or the kind an assassin gets right before closing in on his target—but I prefer to think it was the former. "Sure thing!"
 
-![](http://media.wizards.com/images/magic/daily/rc/rc211_7kybk569tg.jpg) 
+![](https://i.ormos.uk/47/5f/475f57922bd031f578a8eab3dbcf11c43cacc4d9aa6b04d11630c19022806655.jpg)
 
 Art by [Izzy](https://web.archive.org/web/20120904000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22izzy%22])
 
@@ -612,7 +612,7 @@ My little heart slightly sunk. How I was I *ever* going to get one of those? Tha
 
 My heart climbed back up from its cliff. I didn't know about this whole "college degree" thing. But a pro player? Yeah, I could do that. How hard could it possibly be?
 
-![](http://media.wizards.com/images/magic/daily/rc/rc211_i8hrjhi1es.jpg) 
+![](https://i.ormos.uk/37/c8/37c87e3eab56da745df15dcbf2c7bfd521ac9fab8844490f6c1aacecfc018ae0.jpg)
 
 Art by [Clint Cearley](https://web.archive.org/web/20120904000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22clint%20cearley%22])
 
@@ -622,7 +622,7 @@ One of the best places for the rogue deck builder's head to be is in the future.
 
 Maybe the format isn't right for a card right *now*, but simply knowing what certain cards can be used for helps you rig up alarm bells to go off in your head when you encounter a situation that card would be useful in. It trains you to keep track of cards like tools in a toolbelt, ensuring you can grab whichever ones you need when necessary.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc211_9u3ctxmi6s.jpg) 
+![](https://i.ormos.uk/ca/52/ca52081ac8c81d76fcdb4b9325151371abc9da8ffb956d917d05ffe617359529.jpg)
 
 Dreadbore | Art by [Wayne Reynolds](https://web.archive.org/web/20120904000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22wayne%20reynolds%22])
 
@@ -636,7 +636,7 @@ Additionally, knowing what future cards you would want to break this card in hal
 
 Easy answers might be burn or ramp. Others might thought of cheating it onto the battlefield somehow, waiting for a card that referenced playing enchantments or multicolored cards for free.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc211_m8ri2c61m1.jpg) 
+![](https://i.ormos.uk/18/cb/18cbfbe310e5e595982e2b95d9bd26bb6c455c8132588ff0b28dbb0c7126edd1.jpg)
 
 Auger Spree | Art by [Raymond Swanland](https://web.archive.org/web/20120904000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22raymond%20swanland%22])
 
@@ -705,7 +705,7 @@ Lay Wound Reflection on one turn. Untap, lay Havoc Festival, and watch the carna
 
 If you wanted to unbudgetize this I would recommend *Ravnica* dual lands, Thoughtseize, and Damnation to start with. You could also try a green version with a bunch of ramp spells and Tarmogoyfs to hold the fort. (Or just attack for a ton with Wound Reflection.) It's not exactly going to tear up the competitive Modern scene, but it's a fun casual deck to try out!
 
-![](http://media.wizards.com/images/magic/daily/rc/rc211_story_break.jpg) 
+![](https://i.ormos.uk/bb/fc/bbfc21ead3d69c9e61100dcd6f269736fbf16c3cdac97e51bf72a275a6bd9160.jpg)
 
   
 
@@ -734,4 +734,4 @@ Gavin Verhey
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_Celebration_ArticleFooterBanner_Top.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_Celebration_ArticleFooterBanner_leftOfButton.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_Celebration_ArticleFooterBanner_Button_Static.jpg)](/en/articles/event-coverage/undated/celebrate-magic-the-gathering-with-us) ![](http://media.wizards.com/images/magic/daily/footers/EN_Celebration_ArticleFooterBanner_rightOfButton.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_Celebration_ArticleFooterBanner_Bottom.jpg)
+![](https://i.ormos.uk/f9/77/f977e1ddb122588e5504c46159f75ad501c19edbb7375751b569aed31dffbf85.jpg) ![](https://i.ormos.uk/de/c0/dec08f4852663f7ebe1cd4d14348176f447644abc7aaf97eb11c3b772f996933.jpg) [![](https://i.ormos.uk/39/a4/39a47e7da414fc065c683c60a910160f4ae991166884aaabf28875dc5cfa237c.jpg)](/en/articles/event-coverage/undated/celebrate-magic-the-gathering-with-us) ![](https://i.ormos.uk/63/2f/632ff1b8ec4da21f76193aea326d255bebc25eab19b357e35e1380da809572f0.jpg) ![](https://i.ormos.uk/63/c1/63c1097764d586bdf1ff7e7702bd86011f2e353f6329a0ab98795fdbd28d66b2.jpg)

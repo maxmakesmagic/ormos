@@ -88,7 +88,7 @@ Here's all the dates to mark on your calendars as we wrap up an incredible 2021 
 
 ![VOW Set logo](https://i.ormos.uk/94/6f/946fb8133affefa6d9b51250091d47c788db9551c6ba769b56803ff2e9796172.png)
 
-![Vow teaser artwork](https://media.wizards.com/2021/images/daily/kokKXZC5j1.jpg)
+![Vow teaser artwork](https://i.ormos.uk/44/5e/445e29692e8ea32af9d35a53f7d1fffa8ac97907167ade329cb3f3765b2d82de.jpg)
 
 **Hashtags**: #MTGCrimson and #MTGInnistrad
 
@@ -102,9 +102,9 @@ Here's all the dates to mark on your calendars as we wrap up an incredible 2021 
 
 You can see [where to find *Innistrad: Crimson Vow* previews now](/en/articles/feature/2021/10-25-where-to-find-innistrad-crimson-vow-previews), then [check out the latest cards in the *Innistrad: Crimson Vow* Card Image Gallery today](/en/articles/card-image-gallery/2021/11-05-innistrad-crimson-vow). Plus, keep an eye out for another *Innistrad: Crimson Vow* treat as we approach its release on *MTG Arena* and *Magic Online* November 11.
 
-![Innistrad: Double Feature booster display](https://media.wizards.com/2021/images/daily/ncQdwhWMa0.png)
+![Innistrad: Double Feature booster display](https://i.ormos.uk/20/f3/20f3ee661a9c3e080bcff4be4a7b456dfb0fe7c1c9da7797d07fbb69e4e7bae8.png)
 
-![Commander Collection Black packaging](https://media.wizards.com/2021/images/daily/88SJbUIk3y.png)
+![Commander Collection Black packaging](https://i.ormos.uk/55/30/5530d4ae5813e43fff067ad399ec71a12d6b744e32c831879e53ea6f55b462d7.png)
 
 **Commander Party Details**: November 16, 2021
 
@@ -116,9 +116,9 @@ You can see [where to find *Innistrad: Crimson Vow* previews now](/en/articles/f
 
 [*Commander Collection: Black*](/en/articles/announcements/2021/08-24-commander-collection-black-packaging-and-contents) and *Innistrad: Double Feature* arrive just in time for Commander Party events! Stay tuned for our Commander Party explainer on November 16 to learn more about this new way to play with your favorite Commander deck at your local game store.
 
-![NEO Set Logo](https://media.wizards.com/2021/images/daily/DvfP0kSxSs.png)
+![NEO Set Logo](https://i.ormos.uk/fc/d7/fcd75bf013824ff42c9f8f99a92609ba525ebfddbaf447e036d15fae50037d8b.png)
 
-![NEO teaser artwork](https://media.wizards.com/2021/images/daily/VxaIUG2u0X.png)
+![NEO teaser artwork](https://i.ormos.uk/f2/50/f250d650ce8087153a7132be6cc0a119be74cc2bdff03c9220912352853c12ef.png)
 
 **Hashtag**: #MTGNeon
 

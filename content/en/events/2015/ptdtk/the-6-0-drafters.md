@@ -58,21 +58,21 @@ Three players managed to come out of the Draft portion of Pro Tour *Dragons of T
 
 Steve Rubin, a Top 32 finisher from Pro Tour *Khans of Tarkir*, drafted green both times: the first time with red, and the second time with white. He identified aggression as the key. He said it was a format where he liked to put people on the back foot, and then keep up the pressure until they were eventually overpowered. He mentioned it was hard to pick up the more obvious spells, but had found cards like [Dromoka's Gift](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Gift) and [Pinion Feast](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pinion+Feast) to be useful. [Dromoka's Gift](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Gift) often surprised him at how late it came in the draft.
 
-![](http://media.wizards.com/2015/events/ptdtk/ptdtk_rubin.jpg)  
+![](https://i.ormos.uk/1c/a6/1ca67f3c755ac5c09ee237e3526012b6c8b4e6dfc8b589c029269c6981d74a3a.jpg)\
 *Steve Rubin has made a name for himself this season, and he approached the current Draft format with a set plan.*
 
 His preparation for this Pro Tour was six or seven drafts with his team. From those drafts, he decided he didn't like blue. He said it had strong cards in *Fate Reforged*, but the commons in *Dragons of Tarkir* are weak. For previous draft formats, he normally liked to stay open. For this format, he changed this and tried to actively avoid blue if he could.
 
 In contrast, Kyle Boggemes went 6-0, and his deck was blue-back both times. He credits his success to drafting decks that always remain pro-active. In the first draft, he had a lot of dash cards, and in the second, a lot of fliers. That way, he could punish players that forced him to go first. He also drafts a lot of countermagic. I saw him use cards like [Contradict](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contradict) to good effect in his Round 11 match.
 
-![](http://media.wizards.com/2015/events/ptdtk/ptdtk_boggemes.jpg)  
+![](https://i.ormos.uk/ca/87/ca8722cde36fe0122f883f727aadd71d447c7fec22539de151b4b7420bf614d4.jpg)\
 *Kyle Boggemes found his 6-0 success in Booster Draft with blue-black strategies.*
 
 Boggemes did around ten drafts in preparation for this tournament. From this, he decided blue-black was the best archetype. While he wouldn't necessarily force it (white-blue aggression with rebound is another archetype he doesn't mind playing), he was fortunate enough to open a [Necromaster Dragon](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necromaster+Dragon) in the second draft to make it an easy decision.
 
 Another 6-0 player is Adrian Sullivan, who likes red. He couldn't get it in the first draft, as he opened [Sunscorch Regent](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunscorch+Regent) and fell into white-black with a splash of blue. However, his second deck was what he described as the "platonic ideal" of the red-white archetype.
 
-![](http://media.wizards.com/2015/events/ptdtk/qq_sullivan.jpg)  
+![](https://i.ormos.uk/31/1d/311deb47846d582748c6563c1805d7be6e27c2d4ae36b18a64737531ef87aec6.jpg)\
 *Adrian Sullivan bucked the common perception that blue-black was best, and instead found consistent success with red, thanks to powerful creatures like [Sabertooth Outrider](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sabertooth+Outrider).*
 
 Sullivan is here as part of team Ultra PRO, and he did some extensive preparation for the tournament. He mentioned that his home area of Madison, Wisconsin runs intensive "boot camps" for drafting the moment a new set comes out. He managed to get 20 live drafts under his belt before the tournament. For the draft weekends, they had around 30 players show up, with twelve or thirteen of them qualified for this Pro Tour and plenty of players with Pro Tour experience. He described the standard of play as being high. "It was almost like a top table at a Pro Tour," he commented.

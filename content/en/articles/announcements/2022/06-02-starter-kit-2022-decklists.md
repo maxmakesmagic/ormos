@@ -79,7 +79,7 @@ Here's everything included in each Starter Kit:
 *   Codes for two people to unlock both decks to play online in *MTG Arena*
 *   5 Rare cards—including 1 rare foil card—in each deck
 
-![Magic: The Gathering 2022 Red-Green Starter Kit](https://media.wizards.com/2022/images/daily/en_mruj8zv85wn.png)
+![Magic: The Gathering 2022 Red-Green Starter Kit](https://i.ormos.uk/96/53/965341a70f4b1a8ea795d354c8a9a94a9b14596e9b10d52760abdbcda8fd0de5.png)
 
 # Choose Your Deck
 

@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Team Limited is an immensely popular format which offers an experience unlike any other. Instead of going head-to-head, your two teammates and yourself are up against three other players! More importantly, it is a great opportunity for family and friends to engage in well-natured competition hand in hand, making any Team Limited Grand Prix such a joyous occasion!
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D1_OpeningBlurb.jpg)
+![](https://i.ormos.uk/25/c9/25c97ac17c1169e0735321b8ff9e8a8e8224b5711a410045ca1d4c1ca72962b9.jpg)
 
 What are the great stories that we're expecting to come out of this weekend? Here are some of the most compelling storylines that I'm hoping to deliver to you!
 
@@ -75,7 +75,7 @@ Each trio will receive 12 *Shadows over Innistrad* boosters and will do their be
 *   Which player receives the best deck and who receives the least powerful one? Who gets the aggro deck and who gets the control deck? Is deck allocation and seating relevant? Competitors will need to decide upon the optimum configuration in order to play to their strengths.
 *   Communication is also an important element. How do you express your ideas across to your teammates without spilling the beans to your opponents? Can you also gang up to create a convincing bluff to throw your opponents off-track?
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D1_ShadowsOverInnistrad.jpg)
+![](https://i.ormos.uk/1e/6d/1e6dc7ea4428b135e7975c4895cc72459b91ef5870b578bc20d75516a5a77357.jpg)
 
 Wow, that's a lot of things you'll never need to think about if you're playing solo *Magic*, which makes this weekend extraordinarily exciting! These are only a handful of conundrums off the top of my head, and I'm certainly looking forward to solving these mysteries of the deep! 
 
@@ -89,7 +89,7 @@ For example, who are Hall-of-Famers Paulo Vitor Damo da Rosa and Willy Edel team
 
 There are also many, many esteemed players in the room, and we'll need to wait for main event to kick off before shedding some light on the killer line-ups!
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D1_SalvattoTeam.jpg)  
+![](https://i.ormos.uk/ee/06/ee06e587d24af965c34a3853d6cea237bab97de8e79b33cde0a0031c03d60165.jpg)\
 *Pro Tour* Shadows over Innistrad *Top 8 competitor, Luis Salvatto (center) with buddies Ignacio Barbero and Nicolas De Nicola.* 
 
 However, that's not to say that the three best players in the world teaming up will produce the best results so nobody should ever feel like the underdogs. From what I gather, there are several lesser-known trios that have put in so much preparation that their efforts might trump a single Limited specialist who hasn't done any homework.
@@ -104,7 +104,7 @@ Not only does this honor come with bragging rights, the achievement is accompani
 
 There is just one final chance to attend Grand Prix after São Paulo, and players can choose between Montreal, Stockholm or Sydney which takes place on the same weekend. This means that time is running short for our aspirants, putting the world on the edge of their seats. To spice things up even more, the top contenders are all within a few Pro Points from each other! Despite the race being in its final throes, it's still rather difficult to determine who is victorious until the very end!
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D1_GrandPrixMasterStandings.jpg)
+![](https://i.ormos.uk/55/32/5532d1340cef230b7540f913f3883b4535bb9729c527cf99dcc7ab345e78acbd.jpg)
 
 Naturally, the frontrunners of the race Tomoharu Saito and Brian Braun-Duin are both present in São Paulo. A good finish here will give them some breathing space, while a lackluster one will present a lot of tension.
 
@@ -114,7 +114,7 @@ Naturally, the frontrunners of the race Tomoharu Saito and Brian Braun-Duin are 
 
 Also, this might be one of the last few opportunities for a couple of Brazilians to shoot for national glory. The player who has accumulated the most Pro Points in their country within a season will not only be crowned the National Champion, but also secure himself or herself at spot at the World *Magic* Cup. 
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D1_BrazilNationalChampion.jpg)
+![](https://i.ormos.uk/41/c7/41c7340ec6359565d6587472a3da0444505c28e926e34396f9bd77a59dad65c9.jpg)
 
 At the moment, Paulo Vitor Damo da Rosa is in the lead, with Thiago Saporito 6 Pro Points behind.
 
@@ -126,10 +126,10 @@ Despite the long shot, the dream is not entirely dead. Here's why!
 
 Since Merjam is at 29 Pro Points, a Top 4 finish this weekend will bump him up to Gold, qualifying him for at least the next five Pro Tours, including Pro Tour *Eldritch Moon*. Even with all the stars lining up, Merjam is not very close to threatening the upset unless he wins the Pro Tour! Aside from the noble quest of locking Gold, he is also looking to repeat a certain feat! 
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D1_GPSP2014Champion.jpg)
+![](https://i.ormos.uk/ec/5d/ec5d9c1343e4ea55a49fddd2c0b53c0b26fb48d10c89d4db2a2d153cf06a4d36.jpg)
 
 Coincidentally, Merjam also happens to be the defending Champion of the previous Brazilian Team Limited Grand Prix, taking down Grand Prix São Paulo 2014 with Tulio Jaudy and Carlos dos Santos Esteves. Did they stick to the same configuration this weekend? You'll have to stick around to find out!
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D1_GPSP2015Champion.jpg)
+![](https://i.ormos.uk/9a/67/9a67aae9e952b0d7aa5bea0973650ed4631319653151b9581011afee24fc4b1d.jpg)
 
 And finally, let's also not forget who won Grand Prix São Paulo 2015! With so much to watch out for, what an exciting weekend this is going to be!

@@ -108,7 +108,7 @@ Pia stepped forward. "With *Skysovereign* defeated, the blockade has thinned. Wi
 
 She pulled back the tarp. Suspended from the ceiling was a gleaming, sleek, sharp-nosed flying device, as long as Gideon was tall, with a sizable propeller at the rear.
 
-![Art by Lius Lasahido](http://media.wizards.com/2017/images/daily/c4rd4r7_HANiQGZNNl.jpg)
+![Art by Lius Lasahido](https://i.ormos.uk/7d/91/7d9112a21e31d1450b99bdfea8b85c13a62be897c041cc50ab45e245acf383de.jpg)
 
 [Hope of Ghirapur](https://web.archive.org/web/20170118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hope+of+Ghirapur) | Art by [Lius Lasahido](https://web.archive.org/web/20170118000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lius+Lasahido%22%5d)
 
@@ -156,7 +156,7 @@ Chandra's pouty moue became a quick, fierce hug around Ajani's waist, and then s
 
 Gideon nodded firmly. "Then there's the issue of Tezzeret himself."
 
-![Art by Jaime Jones](http://media.wizards.com/2017/images/daily/c4rd4r7_xhkUnvkevP.jpg)
+![Art by Jaime Jones](https://i.ormos.uk/aa/58/aa5832ac6c83d196251cbd6be1a08296ad5bfd912466ed25919c6be118a6cedf.jpg)
 
 [Heart of Kiran](https://web.archive.org/web/20170118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran) | Art by [Jaime Jones](https://web.archive.org/web/20170118000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jaime+Jones%22%5d)
 
@@ -218,7 +218,7 @@ It had been almost two hours since *Heart of Kiran* dropped them on the surface.
 
 In the distance, a beam of energy lanced into the sky, sizzling a renegade whirler. They couldn't see the turret from their vantage point, but they had seen how its beams disintegrated everything it targeted. It left renegade pilots to bail out of their broken airships and turned thopters into dissipating stains of aether and smoke.
 
-![Art by Eric Deschamps](http://media.wizards.com/2017/images/daily/c4rd4r7_rJG4M9kTLK.jpg)
+![Art by Eric Deschamps](https://i.ormos.uk/b5/07/b507804512f39cbe1bdd568bb1e53b8fe6cf18418628e00b1b3603e65250b19c.jpg)
 
 [Consulate Turret](https://web.archive.org/web/20170118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consulate+Turret) | Art by [Eric Deschamps](https://web.archive.org/web/20170118000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 
@@ -238,7 +238,7 @@ Ajani sniffed at the door, once and then a second time to be sure, and then visi
 
 Pia knocked, and Oviya Pashiri opened the door. She beamed at the three of them.
 
-![Oviya Pashiri, Sage Lifecrafter](http://media.wizards.com/2017/images/daily/cardart_KLD_Oviya-Pashiri.jpg)
+![Oviya Pashiri, Sage Lifecrafter](https://i.ormos.uk/20/e9/20e9f0cf6dff4f934ede6581b37593ebc33a4165aafcc4cfa234c35d60c0a364.jpg)
 
 [Oviya Pashiri, Sage Lifecrafter](https://web.archive.org/web/20170118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oviya+Pashiri%2C+Sage+Lifecrafter) | Art by [Magali Villeneuve](https://web.archive.org/web/20170118000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Magali+Villeneuve%22%5d)
 
@@ -324,7 +324,7 @@ The turret was surrounded. Wheel-footed guardian automata. Weapon-armed peacewal
 
 Pia shouted orders. Nissa set the huge metal container down on the street, and Pia set up a defense around it. Ajani rushed forward with his double axe, knocking aside one automaton and slicing another in two pieces. Nissa raised her staff, and the street buckled as the earth unfolded from underneath, blooming into a web of snaring vines. As one automaton was pulled down, renegade inventors clambered onto it, deploying malfunction hammers and binding traps.
 
-![Art by John Stanko](http://media.wizards.com/2017/images/daily/story4r7_wXzNAAddWl.jpg)
+![Art by John Stanko](https://i.ormos.uk/46/2c/462ce5cfa626caec81bdf63dd58f245d90eb5d60f796f227c97547bb6680d154.jpg)
 
 Art by [John Stanko](https://web.archive.org/web/20170118000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22John+Stanko%22%5d)
 
@@ -386,7 +386,7 @@ The locks disengaged and the container's sides fell open. Gremlins poured out by
 
 They instantly flooded into the street, pointing their snouts toward the turret.
 
-![Art by Craig J Spearing](http://media.wizards.com/2017/images/daily/c4rd4r7_qSUfrw3sQG.jpg)
+![Art by Craig J Spearing](https://i.ormos.uk/f5/72/f57217b6a94235e11503d1f3de1d8c74756f11bbf2ecbf21b9da67323a3acde3.jpg)
 
 [Invigorated Rampage](https://web.archive.org/web/20170118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invigorated+Rampage) | Art by [Craig J Spearing](https://web.archive.org/web/20170118000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Craig+J+Spearing%22%5d)
 
@@ -396,7 +396,7 @@ But it was too late. Gremlins swarmed up the struts, sizzling its metal with the
 
 Soldiers tried to fend them off with dart-throwers and unsheathed weapons, but their strategy quickly turned to locating all available exits.
 
-![Art by Izzy](http://media.wizards.com/2017/images/daily/c4rd4r7_QnPJGmFt6p.jpg)
+![Art by Izzy](https://i.ormos.uk/6f/77/6f77ea33cf973a95de6095dd653608a559cc0bd2b6e879c5a01fad6f03e2d880.jpg)
 
 [Release the Gremlins](https://web.archive.org/web/20170118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Release+the+Gremlins) | Art by [Izzy](https://web.archive.org/web/20170118000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Izzy%22%5d)
 
@@ -412,7 +412,7 @@ It was hopeless. The outer shell of the modified thopter was intact, but it didn
 
 Chandra hurled blasts of fire past *Hope*, trying to push the interloper Dovin to retreat further back into the hold, but she could barely see in the misty chamber. She blasted wildly, briefly lighting her advance on Dovin, but she had only succeeded in setting bits of *Heart of Kiran* on fire. Dovin had evaded her every spell.
 
-![Art by Izzy](http://media.wizards.com/2017/images/daily/c4rd4r7_u4pqXPpQOu.jpg)
+![Art by Izzy](https://i.ormos.uk/84/52/8452a74b1fe442b4ffc3ce40aeccabe3506fce8302c23d79611af354be8a443c.jpg)
 
 [Hungry Flames](https://web.archive.org/web/20170118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hungry+Flames) | Art by [Izzy](https://web.archive.org/web/20170118000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Izzy%22%5d)
 

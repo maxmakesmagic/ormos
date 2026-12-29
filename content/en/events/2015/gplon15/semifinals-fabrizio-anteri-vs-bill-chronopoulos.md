@@ -58,7 +58,7 @@ Said opponent was none other than Fabrizio Anteri, the English team captain for 
 
 Fabrizio had brought Hangarback Abzan, one of the breakout decks of this tournament, while Chronopoulos was playing Jeskai.
 
-![](http://media.wizards.com/2015/events/gplon15/gp_lon_sf1_anteri.jpg)  
+![](https://i.ormos.uk/a3/b9/a3b9c9566a8dc17b23cb06b1286a8c178d96a6f260a946ebfe9a5c76f40edeb2.jpg)\
 *Fabrizio Anteri*
 
 **The Games**
@@ -73,7 +73,7 @@ However, Anteri wasn't looking to run out of threats anytime soon. A third [Flee
 
 This gave Anteri a massive offense, while [Den Protector](https://web.archive.org/web/20150816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) gave him yet more staying power. The Thopters soon took the lead.
 
-![](http://media.wizards.com/2015/events/gplon15/gp_lon_sf1_chronopoulos.jpg)  
+![](https://i.ormos.uk/66/b2/66b2550a77f6f39f11f340dc5cb64f89b0811ba14bf485d0a4b4bf8a703842f2.jpg)\
 *Bill Chronopoulos*
 
 *Fabrizio Anteri 1-0 Bill Chronopoulos*

@@ -54,7 +54,7 @@ render_recovery: []
 ---
 When perusing the American team members for the 2014 World *Magic* Cup, you'd be forgiven if you passed over Isaac Sears. Alongside names like Grand Prix Las Vegas Champion Neal Oliver and No. 1–ranked Owen Turtenwald, Sears' name lacks some pedigree. But he's got a plan to change that real quick. And sitting at 10-0 right now at Grand Prix Los Angeles, after scalping Pro Tour Hall of Famer Brian Kibler to become the new King of the Hill, his plan is working pretty well.
 
-![](http://media.wizards.com/2014/events/gpla14/Sears%20on%20His%20Way%20to%20Beating%20Brian%20Kibler%20to%20Become%20King%20of%20the%20Hill.jpg)
+![](https://i.ormos.uk/1c/8a/1c8aa1006a9ebab8d276df8ab457b61a9d6ea04b3265dfc990c50b3cdc8c44d4.jpg)
 
 *Sears on His Way to Beating Brian Kibler to Become King of the Hill.*
 
@@ -68,7 +68,7 @@ About his work at Grand Prix Los Angeles, Isaac says "this is only the second Gr
 
 Now, sporting his "I Played a Pro Tour Hall of Fame Member" pin as a trophy for defeating Brian Kibler (who was also undefeated), Sears is in a great position to Top 8 his first Grand Prix. With over 1,700 players, he won't be able to explain away his great results as easily as he did his last Day 2. Even if he's playing with an Abzan Aggro list that he'd also never played with before.
 
-![](http://media.wizards.com/2014/events/gpla14/Sears,%20with%20Hall%20of%20Fame%20pin%20in%20tow.jpg)
+![](https://i.ormos.uk/db/6c/db6cce1009dbae0a163f85d81b5a1fa9e088b34485c214d63ba1c63de436b687.jpg)
 
 *Sears, with Hall of Fame pin in tow.*
 

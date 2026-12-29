@@ -87,7 +87,7 @@ When my wife introduced me to the game and pushed me to follow my dreams. Also p
 
   
   
-**![](http://media.wizards.com/2015/events/gputr15/t8_seibold.jpg)Name:** Christian Seibold
+**![](https://i.ormos.uk/1b/dd/1bdd2921726faf9a85aabf566b8d66c021b3df5384da963f1f94ea1dc39e069e.jpg)Name:** Christian Seibold
 
 **Age:** 26
 
@@ -120,7 +120,7 @@ Making Top 8 at Pro Tour Born of the Gods in Valencia.
 
   
 
-**![](http://media.wizards.com/2015/events/gputr15/t8_smit.jpg)Name:** Iwan Smit
+**![](https://i.ormos.uk/17/e4/17e47cae35260ff16122260d4b056dda495927f47d4b3c210f78be74950b5db1.jpg)Name:** Iwan Smit
 
 **Age:** 26
 
@@ -153,7 +153,7 @@ Hanging out at *Magic* United and playing at home with De Tovenaars van de Binne
 
   
 
-**![](http://media.wizards.com/2015/events/gputr15/t8_neirynck.jpg)Name:** Branco Neirynck
+**![](https://i.ormos.uk/69/fd/69fd2a591d7b006458608dc09d3436aff848960ce753cac6753196b36bb1c5ea.jpg)Name:** Branco Neirynck
 
 **Age:** 24
 
@@ -186,7 +186,7 @@ Winning the Belgian National Championships 6 years ago.
 
   
 
-**![](http://media.wizards.com/2015/events/gputr15/t8_dickmann.jpg)Name:** Fabian Dickmann
+**![](https://i.ormos.uk/2d/aa/2daacb15194a68ce10993394c8fd28ecfebfa84e764e516181bab8e82f51d6fd.jpg)Name:** Fabian Dickmann
 
 **Age:** 25
 
@@ -219,7 +219,7 @@ Making my first GP Top 8 in my hometown and the German/Austrian testing group fo
 
   
 
-**![](http://media.wizards.com/2015/events/gputr15/t8_joachim.jpg)Name:** David Joachim
+**![](https://i.ormos.uk/77/4c/774c3780437e0736094fd222e19c3265d91c2b3b6a132370f4a1cf93b2eb78e5.jpg)Name:** David Joachim
 
 **Age:** 23
 
@@ -252,7 +252,7 @@ Playing *Magic* with my uncle on a vacation in Italy. I could never beat him, bu
 
   
 
-**![](http://media.wizards.com/2015/events/gputr15/t8_vergoni.jpg)Name:** Davide Vergoni
+**![](https://i.ormos.uk/f8/3b/f83b25f62044b5b407316c1333dd36d84035a8069afbecf468b81dcf7c1e18da.jpg)Name:** Davide Vergoni
 
 **Age:** 30
 

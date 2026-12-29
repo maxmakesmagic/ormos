@@ -52,7 +52,7 @@ Saito summoned a [Heliod's Emissary](https://web.archive.org/web/20140126000000/
 
 In between rounds, Saito and Rahman chuckled about the incongruously flamenco-style guitar music being piped over the speakers at the venue. "The music is good, but not good for thinking", Saito laughed. "I cannot do combat math to music."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/r4_saito.jpg)
+![](https://i.ormos.uk/a0/75/a0753d8385aee580450092e381e8650e6cf7bd38a093a7b6d2fca2a960adc1fd.jpg)
 
 *Tomoharu Saito, with a song in his heart and combat math on his mind.*
 
@@ -62,7 +62,7 @@ The second game started off less aggressively, with Saito summoning a [Nessian C
 
 Rahman summoned a [Baleful Eidolon](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baleful+Eidolon), while Saito had a [Fabled Hero](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fabled+Hero) and a [Chosen by Heliod](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chosen+by+Heliod) to swing the game in his favour. When he attacked, Rahman had a [Boon of Erebos](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+of+Erebos) to block and kill the Courier, while the [Fabled Hero](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fabled+Hero) punched on in for a healthy chunk of her life total. A [Sip of Hemlock](https://web.archive.org/web/20140126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sip+of+Hemlock) finished off the Hero, allowing Rahman to attack unopposed for the first time in the match.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/r4_rahman.jpg)
+![](https://i.ormos.uk/e0/7d/e07daaedb42d59b7861f9289cc0f7029c2876a0dcf78f27f0f2c0f1e6f3d00ee.jpg)
 
 *Rahman ruminates her next assault.*
 
@@ -74,6 +74,6 @@ Post-match, Saito and Rahman chatted briefly about their mutual love of excellen
 
 A few pointers from the master, and Rahman moved on to the rest of the day's rounds with bolstered confidence (and a mean-looking deck!), having survived her first feature match against one of *Magic*'s true gentlemen.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/r4_both.jpg)
+![](https://i.ormos.uk/99/37/99377999c4c9b2e767370fb2a4c63be72d580506046d18407bad5346da768a27.jpg)
 
 *Post-game analysis forms a big part of improving at Magic, and there are few better teachers than Saito.*

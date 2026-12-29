@@ -66,7 +66,7 @@ For all the talk of avoiding green in Draft, Martell wasn’t afraid to get crea
 
 While Martell’s deck presented as many colors as possible, Witnitzer’s deck aimed to present none — his Blue-Black Devoid deck hoped to control Martell’s early creatures and then rely on the power of his Eldrazi to take over the late game.
 
-**![](http://media.wizards.com/2015/events/gpatl15/SF-BIG---Wiznitzer.jpg)**
+**![](https://i.ormos.uk/97/01/970110b2db3a54056268cfe4726098e30f19462e28c7edefba03609e321eae84.jpg)**
 
 **The Games**
 
@@ -76,7 +76,7 @@ And those defenses were coming up quickly. [Cloud Manta](https://web.archive.org
 
 Manta returned to the battlefield on the next turn, along with a [Dominator Drone](https://web.archive.org/web/20151116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dominator+Drone). Sitting just short of a lethal alpha strike, Martell opted to send in just [Snapping Gnarlid](https://web.archive.org/web/20151116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapping+Gnarlid). Witnitzer blocked with the Drone in hopes of a trade, but an instant-speed [Natural Connection](https://web.archive.org/web/20151116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Natural+Connection) triggered landfall and put an end to those hopes. Now down another creature on the board, Witnitzer was open to Martell’s next alpha strike.
 
-**![](http://media.wizards.com/2015/events/gpatl15/SF-BIG---Martell.jpg)**
+**![](https://i.ormos.uk/48/a4/48a4dc86d79cddc3fecae5d226da56ef1656a1bb63519f6599dcc78db0ecd0ea.jpg)**
 
 Beastmaster Savant isn’t usually used to attack, but that’s exactly what Martell did with it on the second turn to draw first blood. A full-strength [Tajuru Stalwart](https://web.archive.org/web/20151116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tajuru+Stalwart) followed, and all Witnitzer could muster was a [Mind Raker](https://web.archive.org/web/20151116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Raker) with nothing to process. The Stalwart beatdown followed, and in a few quick turns Witnitzer found himself down to 10 life as Martell used running removal spells to clear the way.
 

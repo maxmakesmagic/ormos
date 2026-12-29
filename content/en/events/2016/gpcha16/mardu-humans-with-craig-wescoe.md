@@ -71,7 +71,7 @@ At the deck's heart is the potent combination of [Champion of the Parish](https:
 
 “It's definitely a Human Tribal deck, and it's certainly an aggressive deck,” Wescoe said. “If you go turn one [Champion of the Parish](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+the+Parish), turn two [Thalia's Lieutenant](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%27s+Lieutenant), and then start Gathering the Townsfolk, you can really kill the opponent pretty quickly.”
 
-![](http://media.wizards.com/2016/events/gpla16/Craig-Wescoe.jpg)  
+![](https://i.ormos.uk/c0/3a/c03a68be04c7c30a3999d7b1862dfee3d8a2471b5272993e08d7adf7137cb673.jpg)\
 *Craig Wescoe*
 
 One of the stand-out cards for Wescoe has been [Gather the Townsfolk](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gather+the+Townsfolk). It triggers [Champion of the Parish](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+the+Parish) and [Thalia's Lieutenant](https://web.archive.org/web/20160522000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%27s+Lieutenant) twice each, and if you're at five life or less it nets you five 1/1s, five life, and +5/+5 on any Champions or Lieutenants you have in play.

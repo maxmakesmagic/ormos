@@ -56,22 +56,22 @@ Fate Reforged preview season is in full swing. A lot of people are excited about
 
 I found a few familiar faces and asked them, "Based on what you've seen thus far from Fate Reforged, what card currently in Standard are you most excited about playing alongside the new cards?"
 
-![](http://media.wizards.com/2014/events/gpden15/seck.JPG)
+![](https://i.ormos.uk/13/cd/13cd741db3370baf269ab5442cb4131c6f652aa2139956a071ddef7fab06478b.jpg)
 
  ***The Ben Seck:** "[Eidolon of Blossoms](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+Blossoms), Kruphix, and [Prophet of Kruphix](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophet+of+Kruphix) all seem very fun with the Frontier Siege."* 
 
-![](http://media.wizards.com/2014/events/gpden15/kibler.JPG)
+![](https://i.ormos.uk/66/9f/669fdd475036df2f0f73c3e837479611fba1641718146aa752899523aa6d8820.jpg)
 
  ***Brian Kibler:** "[Savage Knuckleblade](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Knuckleblade) and [Boon Satyr](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Satyr) seem like great partners for Flamewake Phoenix."* 
 
   
   
 
-![](http://media.wizards.com/2014/events/gpden15/martell.JPG)
+![](https://i.ormos.uk/69/76/6976901cf7719b28e836963f983a00e6abf00ff98ad1e63be89ca76fba7ede3a.jpg)
 
  ***Tom Martell:** "[Jeskai Ascendancy](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy) and [Mantis Rider](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) will be a lot better with all the new Jeskai cards."* 
 
-![](http://media.wizards.com/2014/events/gpden15/black.JPG)
+![](https://i.ormos.uk/00/4d/004d86d61b9e8634104bb69beee5d9925e22c3740fea1d715a76682dd91641b4.jpg)
 
  ***Sam Black:** "[Stoke the Flames](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames) plays well with all the Jeskai cards we've seen thus far. Those seem like the best cards besides Ugin, the Spirit Dragon."* 
 

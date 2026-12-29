@@ -99,7 +99,7 @@ Two common pairs of double-faced cards for meld would have worked, but they are 
 
 # Graf Rats / Midnight Scavengers
 
-![](http://media.wizards.com/2016/images/daily/MDU3AYlLFj.png)![](http://media.wizards.com/2016/images/daily/1xqPEeDITo.png)
+![](https://i.ormos.uk/72/3a/723ae09928a11f14c86888c8a74b02a59e607bda82a6a3c23ec28ad54aece5ca.png)![](https://i.ormos.uk/22/3e/223eef5d151b851233e9e3997564d3efff501f4fba7580940ad34f808525810a.png)
 
 This is what was handed off from the design team. The idea was there, and many of the designers were enamored with the idea that two low-pick commons could combine into something bigger, but in my mind it had larger problems. First of all, placing it in blue was rough because blue has the lowest percentage of creatures by color, so taking two out of it that would really only work together was a stretch. We already had the white pair at rare and mythic rare, and we didn't want to double-up colors. Both green and red were going to be using Werewolves, so that left black. What I wanted to do from there was figure out the right story to tell with the meld cards.
 

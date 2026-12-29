@@ -136,7 +136,7 @@ I got *problems*, man.
 
 Like every **Magic** player ever, I think I'm pretty clever and intelligent. When I think about how I experience **Magic** I believe I have a strong handle on how I approach things. Since I'm constantly writing about these awesome cards, and the things we can do with them, some self-reflection naturally weaves itself in.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf193_clo.jpg) 
+![](https://i.ormos.uk/ae/4c/ae4c9bebefb7b91d60d3a84d846830620e4467cc6e8284023209fc87a3a649a8.jpg)
 
 Cloudshift | Art by [Howard Lyon](https://web.archive.org/web/20120501000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Howard+Lyon%22])
 
@@ -356,7 +356,7 @@ Unlike the Allies above, there isn't anything I feel bad about here. It drops a 
 
 Another card from *Dark Ascension* is a doozy: Geralf's Mindcrusher. It's arguably easier to cast than Nemesis of Reason, but provides it's milling action right up front along with a slightly more power-based body. While Nemesis of Reason can block very well, Geralf's Mindcrusher can help discourage an attack altogether. While our opponent will have more control over whether Mindcrusher gets to go through undying or not, the longer he or she waits to battle through it the more time we'll have to dig up the cards we want.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf193_dev.jpg) 
+![](https://i.ormos.uk/88/61/88612e98af46d774a69c10440dc463a3e705b5684c6123306566854b9d81c6f0.jpg)
 
 Devastation Tide | Art by [Raymond Swanland](https://web.archive.org/web/20120501000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Raymond+Swanland%22])
 

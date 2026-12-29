@@ -67,7 +67,7 @@ Matt is currently sitting on 7-2 to start the day and finds himself in a very to
 
 “This was my first draft in this format and I was a little overwhelmed,” says Matt. “I kinda wanted to go green-black. The black looked deeper than the other cards, but I moved into red. I think it worked out. The only pick I really missed was a [Grasp of Darkness](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+Darkness) in Pack 2.” Matt ended up with a R/G/u deck with plenty of creatures and bombs. He's splashing blue for a [Coastal Discovery](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coastal+Discovery) and a [Wandering Fumarole](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wandering+Fumarole).
 
-![](http://media.wizards.com/2016/events/gpvan16/gpvan16_drafting_costa-1.jpg)
+![](https://i.ormos.uk/e7/af/e7af5f49d9e6b36bc4b41061d2b3f59684e78df0367106ce38b63be641b1eef6.jpg)
 
 Matt likes green in this format because it can go in many directions. Green has an aggro deck and a ramp deck with bombs at the top end, but what makes it so promising is the hope for strong converge cards in Pack 3. “When you're green, you can always keep converge in mind. There's so much mana fixing like [Unknown Shores](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unknown+Shores) and [Holdout Settlement](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Holdout+Settlement), so the splashes are free.” Matt only received one converge card in his *Battle for Zendikar* pack, an [Infuse with the Elements](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infuse+with+the+Elements). It wasn't exactly what he was looking for but he was really happy about his blue splash.
 
@@ -81,7 +81,7 @@ Colorless mana is another prominent theme in the green deck. [Stalking Drone](ht
 
 Matt looked pretty happy with his deck and when asked what his best cards were, he pointed to [Omnath, Locus of Rage](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omnath%2C+Locus+of+Rage) and Island. “This is my sample hand,” he joked as he held up the cards.
 
-![](http://media.wizards.com/2016/events/gpvan16/gpvan16_drafting_costa-2.jpg)
+![](https://i.ormos.uk/47/4e/474e60dabc78c451951b23653b01364f8664443662913ccd931caf87e972d3d4.jpg)
 
 Matt went 2-1 with his draft deck. While a 3-0 would have been ideal, his 2-1 put him at a 9-3 record and still in the running for his Pro Tour invite. Matt needs a 3-0 in Draft 2 and feels he can get there after playing these three rounds and learning the format a bit more. “The deck was good, pilot was bad,” he joked. “I'll do better in the next draft.”
 

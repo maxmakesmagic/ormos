@@ -94,7 +94,7 @@ Building decks can be tricky business. Some of you are incredibly creative playe
 
 [The other week](/en/articles/seriousfun/2011/03-01-bands-with-other-gamers) I suggested trying other player's deck as a way to break up aggression or monotony within a play group. What I didn't do a very good job in conveying is exactly how much fun it is to give someone else's deck a try.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf136_culturalExchange.jpg)  
+![](https://i.ormos.uk/fd/04/fd04f8474e71b754358cccc0259c9cd22136965d7ae6be32551ea2607ebe0b05.jpg)
 
 It's part of the journey into the unknown, the exciting thrill of peeking at each draw, unsure of what's coming next that makes someone else's deck an interesting adventure. Beyond seeing **Magic** through someone else's shoes, borrowing a deck gives you an opportunity to actually live out someone else's experience.
 
@@ -106,7 +106,7 @@ On some of the occasions that I've jumped into games with my local troupe, I man
 
 So that's exactly what I did.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf136_vortex.jpg)  
+![](https://i.ormos.uk/a6/04/a604156206f7414a3c176d84893fe76c37333c176477dfd3745f05e6aeaefe27.jpg)
 
 Since I'm a little overly fond of it, I brought an updated [Quest for Ula's Temple](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quest+for+Ula%27s+Temple) deck, the one we put together [last year for US Nationals](/en/events/2010/usnat10/utter-leyton-crowned-u-s-champ). It's still a scream for me to throw down powerful undersea denizens at the end of turns. But, oddly enough, I've never actually faced my own fate.
 
@@ -188,7 +188,7 @@ Yitzy
 
 Yitzy is a regular around the shop and often finds wonderful treasures in packs that he gladly trades off to me (like the foil [Green Sun's Zenith](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Green+Sun%27s+Zenith) I've been digging at for a Commander deck). The deck he traded me this time, however, looked a little like this.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf136_yHand.jpg)  
+![](https://i.ormos.uk/d6/94/d6947bee3cbb8482677c1b30cf6b561ef86e1ae4d00634b25127558b7a9330bd.jpg)
 
 At a glance it's clear: let the beatdown with Soldiers commence!
 
@@ -206,7 +206,7 @@ And there it was on the first turn: [Island](https://web.archive.org/web/2011032
 
 And over the next three upkeeps, it revealed [Mulldrifter](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter), [Deep-Sea Kraken](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep-Sea+Kraken), and [Stormtide Leviathan](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormtide+Leviathan), in that order. Then, another [Stormtide Leviathan](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormtide+Leviathan). And, after plopping those two big fish into play, he still had yet a third in hand to join them.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf136_yStomp.jpg)  
+![](https://i.ormos.uk/71/eb/71eb52b7571b229e738ba70b31941643e644b2ba5cea5ce17f6ad417d626e413.jpg)
 
 By my fifth turn the writing was on the wall, and nothing remotely useful came off Yitzy's deck. It was a little odd: knowing what a savage run my deck could do was a little different from actually seeing it happen across the table.
 
@@ -220,7 +220,7 @@ Don is always up for playing some **Magic**. Whether it's something a little mor
 
 This time the deck I was handed was something not uniquely Don, but certainly a usual suspect in Don's bag of tricks.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf136_dHand.jpg)  
+![](https://i.ormos.uk/2a/bd/2abdde119ce5dd8c7f3f43fc7b378bbaf12d7650ee5a899ac80b7fe2a13f16e6.jpg)
 
 It was like a hopping to a time machine; when our [Quest for Ula's Temple](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quest+for+Ula%27s+Temple) deck was just getting started, [Pyromancer Ascension](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension) decks were having some of their own spotlight in the competitive world. I wasn't familiar with trying to power up the red Ascension, but I knew the general premise of the deck was to cast many spells, specifically those already cast at least once before, then blow up some life or library.
 
@@ -234,7 +234,7 @@ On a hunch I decided to play like it was just such a deck and was rewarded with 
 
 It took all four copies of [Into the Roil](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Roil) across ten turns, and more than a few [Preordain](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain)s as well, to get to a second active Ascension, letting me convert two [Lightning Bolt](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)s into Don's doom. It was close, though.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf136_dFish.jpg)  
+![](https://i.ormos.uk/24/c2/24c226095d51ca75fe2473e909c5ed634b33ec958fda9298057961a50341049a.jpg)
 
 Don was able to slip some fish onto the battlefield in the first game. The second game featured some unintended consequences as I used [Tome Scour](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tome+Scour) to great effect, getting an early active [Pyromancer Ascension](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension) and drilling his library down to just 27 cards. But Don dropped in both copies of [Oversold Cemetery](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oversold+Cemetery) and was able to get back both [Mulldrifter](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) and [Æthersnipe](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86thersnipe) every upkeep.
 
@@ -256,7 +256,7 @@ Adam
 
 As a fellow Adam of the world, I was excited to hear that Adam had "some Goblins" for me to try out. They aren't my usual cup of tea despite how frequently I ponder decks built around them.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf136_aHand.jpg)  
+![](https://i.ormos.uk/68/60/6860ac313f5d0ddc64012e0f9839970298f6ea1a7b361909cf868935ccb6f173.jpg)
 
 Red and black Goblins promised both a steady stream of angry dudes and a specific deficit in ways for me to attack the [Quest for Ula's Temple](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quest+for+Ula%27s+Temple) directly. And after a brief moment of "Uh oh!" I started to get excited.
 
@@ -270,7 +270,7 @@ The next game started much more promising since despite his first turn Quest aga
 
 Thanks to that Quest on turn one, however, things were pretty complicated after that.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf136_aFish.jpg)  
+![](https://i.ormos.uk/7e/19/7e19bb02bb934a2f77186b1e8226fec0ac9ca2f231d9f8b5174385d0981974e5.jpg)
 
 It was a strange situation: [Stormtide Leviathan](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormtide+Leviathan) held back my entire angry crew, but also restrained [Deep-Sea Kraken](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep-Sea+Kraken). While I ended up just one more draw away from a finishing blow via [Lightning Bolt](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), what bothered me more was the "This is not awesome" moment of the [Deep-Sea Kraken](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep-Sea+Kraken)s with [Stormtide Leviathan](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormtide+Leviathan).
 
@@ -278,7 +278,7 @@ Adam didn't seem to mind as much, since Stormtide did exactly what it's meant to
 
 Experiment Results
 
-![](http://media.wizards.com/images/magic/daily/sf/sf136_thoughts.jpg)  
+![](https://i.ormos.uk/ca/7b/ca7ba158687ba63aad8a7506b2853d2a293fb37e020412b43418fb6185dfb126.jpg)
 
 While these little demos of switching up decks with opponents seemed a little silly at the start, they definitely helped point out some clear trends with my deck that are most visible looking in from the outside:
 

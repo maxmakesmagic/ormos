@@ -79,7 +79,7 @@ Apply some control in white with September's [Banishing Light](https://web.archi
 
 [![](http://media.wizards.com/images/magic/daily/arcana/kjsdhfucn0_arc20140627_p.jpg)](https://web.archive.org/web/20140725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banishing%20Light)
 
-![](http://media.wizards.com/2014/images/cardart/cardart_banishinglight_prm.jpg)
+![](https://i.ormos.uk/ec/32/ec3285a563fdbbb5f1c1db3832815aaa32927afe611102adf86acf6ae4161048.jpg)
 
 [Banishing Light](https://web.archive.org/web/20140725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banishing+Light) | Art by [Wesley Burt](https://web.archive.org/web/20140725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Wesley%20Burt%22%5D)
 
@@ -89,6 +89,6 @@ Demand tribute with October's promo, [Fanatic of Xenagos](https://web.archive.or
 
 [![](http://media.wizards.com/images/magic/daily/arcana/arc20140725_fnmprm.jpg)](https://web.archive.org/web/20140725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fanatic%20of%20Xenagos)
 
-![](http://media.wizards.com/2014/images/cardart/cardart_fanaticofxenagos_prm.jpg)
+![](https://i.ormos.uk/43/ad/43adf024d4ec9ed707c27df090fcf21482c974981475807dd8ae23d7c19b3d6c.jpg)
 
 [Fanatic of Xenagos](https://web.archive.org/web/20140725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fanatic+of+Xenagos) | Art by [Zoltan Boros](https://web.archive.org/web/20140725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Zoltan%20Boros%22%5D)

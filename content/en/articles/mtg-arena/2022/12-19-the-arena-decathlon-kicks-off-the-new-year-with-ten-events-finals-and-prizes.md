@@ -70,7 +70,7 @@ render_recovery: []
 ---
 It's *MTG Arena* Decathlon season, beginning January 1, 2023! This huge event is made up of ten preliminary events spread out across fifteen full days, from January 1–16, plus a finals event for top-performing players held on January 21. Preliminaries cover lots of game modes, including Draft, Explorer, Standard, *Jump In!*, and more, so whatever your favorite, you'll find fun in this year's Arena Decathlon.
 
-![](https://media.wizards.com/2022/images/daily/decathlon_hero.jpg)
+![](https://i.ormos.uk/49/f6/49f661cf613eb66fceccd41dd5a85e3c5de0be1bff0575285fddda2f2ff02049.jpg)
 
 Thrilling Encore | Art by: [Alex Konstad](https://web.archive.org/web/20221219000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Alex%20Konstad%22]) 
 
@@ -82,7 +82,7 @@ Preliminary events are scheduled as pairs, each open for three days and featurin
 
 Everyone who enters an Arena Decathlon event will receive a special Bronze Sundering Titan sleeve!
 
-![Bronze Sundering Titan sleeve with 2023 in Roman numerals, artwork by Irina Nordsol](https://media.wizards.com/2022/images/daily/bronze_cmq4qsv3ca5t.png) 
+![Bronze Sundering Titan sleeve with 2023 in Roman numerals, artwork by Irina Nordsol](https://i.ormos.uk/29/15/2915edaae77a465c10b95574a9cde5b2c85888e90d2e1451853a93e369bc59d2.png)
 
 ### Arena Decathlon Preliminary Events Details
 
@@ -172,7 +172,7 @@ The Arena Decathlon's pack prizes are drawn from across *MTG* Arena and include 
 
 \*Note: These are Phantom events, and cards are not added to your collection.
 
-![Arena Decathlon preliminary event token](https://media.wizards.com/2022/images/daily/token_decathlon.png) 
+![Arena Decathlon preliminary event token](https://i.ormos.uk/c1/4b/c14bad9c15503df6b985ff0ccda756fd8c400a7ee423a0597a78928ccfd94543.png)
 
 You can compete as often as you like in preliminary events, and each offers prizes, with maximum wins earning you that particular event's coveted Arena Decathlon token—seven wins for Best-of-One events, and five wins for traditional Best-of-Three events. Collect tokens for more goodies, and if you earn at least three tokens from events, you'll score an invitation to the Arena Decathlon Finals!
 
@@ -184,15 +184,15 @@ Each Decathlon token earned toward an Arena Decathlon Finals entry must be uniqu
 
 You can track which Decathlon tokens you've earned in *MTG Arena* by hovering over the token icon in the desktop client or by tapping it on mobile.
 
-![Arena Decathlon token icon in MTG Arena that is selected to display the events the player has earned tokens for](https://media.wizards.com/2022/images/daily/decathlon_tracker.jpg) 
+![Arena Decathlon token icon in MTG Arena that is selected to display the events the player has earned tokens for](https://i.ormos.uk/e8/52/e852ed416519302b2f21d9847c3771ac2f1c4b3145f62f83a59c91554d755b5b.jpg)
 
 Earning an entry to the Arena Decathlon Finals also gets you the Silver Sundering Titan sleeve when you enter the event:
 
-![Arena Decathlon Silver Sundering Titan sleeve with artwork by Jim Murray](https://media.wizards.com/2022/images/daily/silver_f5x8vg8tzhqx.png) 
+![Arena Decathlon Silver Sundering Titan sleeve with artwork by Jim Murray](https://i.ormos.uk/81/4a/814a9931fa3584f3764c88953c09d2757d261158c609d04269f4237b536918c7.png)
 
 Finally, collect tokens from all ten Arena Decathlon preliminary events, and you'll score the Gold Sundering Titan sleeve when entering the Arena Decathlon Finals that proclaims your mastery of MTG Arena game modes whenever you display it in battle!
 
-![Arena Decathlon Gold Sundering Titan sleeve with artwork by Luis Lasahido](https://media.wizards.com/2022/images/daily/gold_7vzk3qbzz9yt.png) 
+![Arena Decathlon Gold Sundering Titan sleeve with artwork by Luis Lasahido](https://i.ormos.uk/f5/51/f551a21a9a8889b49f1fdee2d86f89d8e7ccfa1b50421e58b0c15dcf55c195cc.png)
 
 The Gold Sundering Titan sleeve and Arena Decathlon Finals tokens will be granted by Wednesday, January 18, following the conclusion of the preliminary events. The Silver Sundering Titan sleeve will be granted upon entering the Arena Decathlon Finals event.
 
@@ -226,7 +226,7 @@ All that stands in your way are the other top players in *MTG Arena* who also wa
 
 #### Phage the Untouchable Avatar
 
-![Phage the Untouchable avatar](https://media.wizards.com/2022/images/daily/avatar_phage.png) 
+![Phage the Untouchable avatar](https://i.ormos.uk/81/c9/81c99a9e893459ef1dfcf48552bbc0cd2c5556b17a866f0e0aa8c55a8695e5c8.png)
 
 #### *Core Set 2021* Showcase Basic Lands
 

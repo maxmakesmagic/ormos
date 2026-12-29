@@ -108,7 +108,7 @@ As Jhoira tumbled across the deck, Liliana made a wild grab and caught her jacke
 
 Liliana ordered her undead to break off, just before a blue light flashed and Yargle's enraged shriek deafened her. The *Weatherlight* shook like a child's toy, rattling her teeth. Her eyes were dazzled and she blinked hard, unable to make anything out. Then her vision cleared.
 
-![Art by Deruchenko Alexander](https://media.wizards.com/2018/images/daily/cardart_DAR_Yargle-Glutton-of-Urborg.jpg)
+![Art by Deruchenko Alexander](https://i.ormos.uk/cb/e1/cbe14b540b679164e8ac6d0c6f7adc654e87a58ad17589096a674e4568de3fdb.jpg)
 
 [Yargle, Glutton of Urborg](https://web.archive.org/web/20180530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yargle%2C+Glutton+of+Urborg) | Art by [Jehan Choo](https://web.archive.org/web/20180530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jehan%20Choo%22%5D)
 
@@ -124,7 +124,7 @@ That was all he had time for as he was rushed by a swarm of desperate fighters. 
 
 Wary his eternal aegis shield spell would give him away, he blocked wild sword thrusts and dodged a blow from a broken mace. He shouted, "Why are you fighting for the Cabal's amusement? Just stop!"
 
-![Gideon's Reproach](https://media.wizards.com/2018/images/daily/cardart_DAR_Gideons-Reproach.jpg)
+![Gideon's Reproach](https://i.ormos.uk/95/67/956767fdf96c2a7fa4af3cca1ad25bbca8e2241af6ad649e61b281b2496c3874.jpg)
 
 [Gideon's Reproach](https://web.archive.org/web/20180530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%27s+Reproach) | Art by [Izzy](https://web.archive.org/web/20180530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Izzy%22%5D)
 
@@ -142,7 +142,7 @@ The leader was a tall, muscular warrior with dark hair and blue-gray skin, dress
 
 She drove back another attacker with a flurry of sword strokes. "No, my companions were killed. We all met in the cells."
 
-![Run Amok](https://media.wizards.com/2018/images/daily/cardart_DAR_Run-Amok.jpg)
+![Run Amok](https://i.ormos.uk/22/44/2244c394f155aec1173838f75d2358c3cedadcf3e9bee7579fa2ef6d17d47588.jpg)
 
 [Run Amok](https://web.archive.org/web/20180530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Run+Amok) | Art by [Svetlin Velinov](https://web.archive.org/web/20180530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Svetlin%20Velinov%22%5D)
 
@@ -186,7 +186,7 @@ A shape rose up behind Yargle. It was larger, suffused with green light and wrap
 
 The *Weatherlight* slewed sideways in Yargle's grip and Jhoira slammed into the railing again. Jaya slid across the deck on her back and shouted, "It's Muldrotha, a corrupted elemental!"
 
-![Muldrotha, the Gravetide](https://media.wizards.com/2018/images/daily/cardart_DAR_Muldrotha-the-Gravetide.jpg)
+![Muldrotha, the Gravetide](https://i.ormos.uk/5c/a0/5ca0a78c722a073279ff23a753c5bbe0ff7ebdb69ee7e23ee5af8467c6df57e0.jpg)
 
 [Muldrotha, the Gravetide](https://web.archive.org/web/20180530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muldrotha%2C+the+Gravetide) | Art by [Jason Rainville](https://web.archive.org/web/20180530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jason%20Rainville%22%5D)
 
@@ -198,7 +198,7 @@ Liliana slid down the rail to the deck and Jhoira staggered forward to see the b
 
 It waved at her.
 
-![Slimefoot, the Stowaway](https://media.wizards.com/2018/images/daily/cardart_DAR_Slimefoot-the-Stowaway.jpg)
+![Slimefoot, the Stowaway](https://i.ormos.uk/ae/3f/ae3fc9e796b78524dafbaf213d5bc67b05f98ee70bfb63c9791ac4b3503f4acb.jpg)
 
 [Slimefoot, the Stowaway](https://web.archive.org/web/20180530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slimefoot%2C+the+Stowaway) | Art by [Alex Konstad](https://web.archive.org/web/20180530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Alex%20Konstad%22%5D)
 
@@ -238,7 +238,7 @@ Chandra didn't need to brace herself or draw in a breath. She shot a dozen fireb
 
 The cultists she set on fire ran, rammed into each other, fell over the side of the pit. Whisper leapt down from the block to duck behind the grimnants. Chandra raked the whole group with fire. It immolated most of them and sent the survivors fleeing for the doorways. Chandra shoved to her feet and fought the urge to just blast the whole arena; she knew she needed to conserve her strength if they were going to get through this alive. But all that effort keeping multiple fireballs afloat and contained while having emotional conversations with Jaya had come in handy.
 
-![Exquisite Firecraft](https://media.wizards.com/2016/images/daily/cardart_ORI_Exquisite-Firecraft.jpg)
+![Exquisite Firecraft](https://i.ormos.uk/b5/de/b5defef70b8e19d60aa025bd209c5e6ea2ac00f7bb72cf01454b286d36bd3537.jpg)
 
 [Exquisite Firecraft](https://web.archive.org/web/20180530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exquisite+Firecraft) | Art by [Chase Stone](https://web.archive.org/web/20180530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chase%20Stone%22%5D)
 
@@ -260,7 +260,7 @@ The woman slung herself up. "It doesn't bode well that it took three of us to ta
 
 More fighters climbed out of the pit. "Radha, you'll lead us out?" one asked.
 
-![](https://media.wizards.com/2018/images/daily/cardart_DAR_Grand-Warlord_Radha-Crop.jpg)
+![](https://i.ormos.uk/09/33/0933983f4f7ebd720bfb48ae78a621ac360afaf13518942cbdbeba0f614d1c06.jpg)
 
 Art by [Anna Steinbauer](https://web.archive.org/web/20180530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Anna%20Steinbauer%22%5D)
 
@@ -312,7 +312,7 @@ Gideon led the way out of the arena through the nearest archway. The shadowy cor
 
 "It should be down here." Gideon spotted the opening just beyond the next archway. From the flickering light of the nearest torch, it was a tunnel of Phyrexian construction, a curving gullet that led down into darkness. "Probably." Raff had extracted the information at Tolaria West from the Cabal agent's fractured thoughts, and they just had to hope he had interpreted it correctly.
 
-![Memorial to Genius](https://media.wizards.com/2018/images/daily/cardart_DAR_Memorial-to-Genius.jpg)
+![Memorial to Genius](https://i.ormos.uk/d6/e3/d6e3ffe08b42097b11231ad36d22bc9c32e81d130c4486bafccf816edb19c98d.jpg)
 
 [Memorial to Genius](https://web.archive.org/web/20180530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memorial+to+Genius) | Art by [James Paick](https://web.archive.org/web/20180530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22James%20Paick%22%5D)
 
@@ -354,7 +354,7 @@ Urgoros and its beast slammed into the deck through a haze of blue spell light a
 
 Shanna walked forward and her resistance to magic deflected Urgoros's spells in flares of gold light. Karn crouched behind her, using Shanna's immunity to get close enough to attack. Liliana cast her own spell, hoping all the distraction would let her kill Urgoros before it could shield itself.
 
-![Urgoros, the Empty One](https://media.wizards.com/2018/images/daily/cardart_DAR_Urgoros-the-Empty-One.jpg)
+![Urgoros, the Empty One](https://i.ormos.uk/6f/c3/6fc34f0dae3f6d46f555af12373f674991b16786fe8138b0dff8e24b4492233c.jpg)
 
 [Urgoros, the Empty One](https://web.archive.org/web/20180530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urgoros%2C+the+Empty+One) | Art by [Daarken](https://web.archive.org/web/20180530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Daarken%22%5D)
 
@@ -390,7 +390,7 @@ Gideon ran across the shadowy chaos of the Stronghold's hall with Chandra and Ra
 
 "Stay focused," Gideon told her. He carried the Blackblade, still in its scabbard. They had found the weapon inside the fourth treasury vault, mounted on a stone plinth like a trophy. He could feel the dark power of it burning through the leather into his hand, and he didn't want to use it on anyone except Belzenlok.
 
-![Blackblade Reforged](https://media.wizards.com/2018/images/daily/c4rd4r7_iRMjR0j14m.jpg)
+![Blackblade Reforged](https://i.ormos.uk/01/85/01855e7348521bbb8083eb6d2b3b5a19630033f1857b9af1f4cb86e5758aee43.jpg)
 
 [Blackblade Reforged](https://web.archive.org/web/20180530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blackblade+Reforged) | Art by [Chris Rahn](https://web.archive.org/web/20180530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rahn%22%5D)
 
@@ -414,7 +414,7 @@ Gideon hesitated, but he knew the grimnants would break when he killed Belzenlok
 
 Belzenlok swung around at Gideon's approach, then tilted his horned head in recognition at the sight of the Blackblade. "That sword is mine! I forged it to kill an elder dragon." Belzenlok sneered, his teeth sharp against his pale lips. "You think you can wield my own sword against me? Your death will be excruciating."
 
-![Demonlord Belzenlok](https://media.wizards.com/2018/images/daily/cardart_DAR_Demonlord-Belzenlok.jpg)
+![Demonlord Belzenlok](https://i.ormos.uk/96/88/968847827b25e48266f7eac25e8a3dea8fd0dd8d5db71d4cd365f800a426229f.jpg)
 
 [Demonlord Belzenlok](https://web.archive.org/web/20180530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonlord+Belzenlok) | Art by [Tyler Jacobson](https://web.archive.org/web/20180530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Tyler%20Jacobson%22%5D)
 
@@ -462,7 +462,7 @@ Oblivious with victory, his mouth split with glee, Belzenlok lifted his sword to
 
 She gasped as the dark energy jolted through her, using her body to pull the demon's life force into the blade. Belzenlok froze, trapped by the Blade's power, held immobile, his fanged mouth open in a rictal grin.
 
-![Settle the Score](https://media.wizards.com/2018/images/daily/cardart_DAR_Settle-the-Score.jpg)
+![Settle the Score](https://i.ormos.uk/96/a6/96a6d994ed163cac272dcef6a5f5ccac243651e08d864a3eaf356aba528eda64.jpg)
 
 [Settle the Score](https://web.archive.org/web/20180530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Settle+the+Score) | Art by [Yongjae Choi](https://web.archive.org/web/20180530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Yongjae%20Choi%22%5D)
 
@@ -484,7 +484,7 @@ Urgoros had vanished when Belzenlok died, and Jhoira had no idea if it had been 
 
 All day, more spirits and the human resistance fighters had continued to appear out of the surrounding countryside, drawn by the news of the Stronghold's defeat. Gideon, Shanna, and Radha had organized a group to search the prison, releasing any captives still trapped within and helping the injured. The grimnants, cultists, and clerics were all dead or had fled into the swamps.
 
-![Grand Warlord Radha](https://media.wizards.com/2018/images/daily/cardart_DAR_Grand-Warlord-Radha.jpg)
+![Grand Warlord Radha](https://i.ormos.uk/6b/05/6b05d2c6ddf01bca2160c754d2dc88a6e6a248243f6f14f8fccc289a3ddef26b.jpg)
 
 [Grand Warlord Radha](https://web.archive.org/web/20180530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Warlord+Radha) | Art by [Anna Steinbauer](https://web.archive.org/web/20180530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Anna%20Steinbauer%22%5D)
 
@@ -508,7 +508,7 @@ It was late in the day when Jhoira stood on the court with Liliana. The spirits 
 
 In front of the Stronghold's broken doors, Gideon was giving Teferi the Gatewatch oath while Chandra stood by. Karn and Jaya had agreed to join the fight against Bolas, but hadn't agreed to take the oath. Karn because he meant to leave soon to continue his effort to destroy New Phyrexia, and Jaya because, as she had said, "I'm not a joiner."
 
-![Oath of Teferi](https://media.wizards.com/2018/images/daily/cardart_DAR_Oath-of-Teferi.jpg)
+![Oath of Teferi](https://i.ormos.uk/46/99/469941786a5c2caf09204227fcffc778f77190c6f5d24a0a7ef93f7a3193e991.jpg)
 
 [Oath of Teferi](https://web.archive.org/web/20180530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Teferi) | Art by [Wesley Burt](https://web.archive.org/web/20180530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Wesley%20Burt%22%5D)
 
@@ -548,7 +548,7 @@ Gideon left first, vanishing in a storm of gold light. Chandra and Jaya went nex
 
 And Liliana still stood on the pavement in the deserted court, the smoke-tinged breeze stirring her hair. She stared down at herself, baffled. She had meant to follow Gideon.
 
-![Swamp](https://media.wizards.com/2018/images/daily/cardart_DAR_Swamp-2.jpg)
+![Swamp](https://i.ormos.uk/88/10/88108fee6cb8ad790a32b1f9a2af6c254e131e7134a2bab8d743a89a6cabbaaa.jpg)
 
 [Swamp](https://web.archive.org/web/20180530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=443147) | Art by [Titus Lunter](https://web.archive.org/web/20180530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Titus%20Lunter%22%5D)
 
@@ -574,7 +574,7 @@ Bolas watched her with complacent satisfaction, confident his trap had made her 
 
 Sick at heart, bound like a prisoner to a new incarnation of a fate she had schemed so long to cheat, Liliana followed in his wake.
 
-![In Bolas's Clutches](https://media.wizards.com/2018/images/daily/cardart_DAR_In-Bolass-Clutches.jpg)
+![In Bolas's Clutches](https://i.ormos.uk/5f/cf/5fcfb0541e35b37fb4efb31eac0698a0e6d2f436cf27055916dd22ce72a59598.jpg)
 
 [In Bolas's Clutches](https://web.archive.org/web/20180530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=In+Bolas%27s+Clutches) | Art by [Zack Stella](https://web.archive.org/web/20180530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Zack%20Stella%22%5D)
 

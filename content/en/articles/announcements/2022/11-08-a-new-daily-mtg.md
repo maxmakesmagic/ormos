@@ -68,7 +68,7 @@ On November 10, we'll be fully transitioning our back-end to share the same back
 
 I've mentioned "look" twice, but I mean it: it's a refreshing change that's as modern as it feels.
 
-![DailyMTG Landing Page](https://media.wizards.com/2022/images/daily/u62bDBwetG.jpg)
+![DailyMTG Landing Page](https://i.ormos.uk/17/a7/17a7eb65de57cde58a6af7627a9d5e11bee0feb16807d1cb23a804ae97221f20.jpg)
 
 In fact, you've already seen articles and content powered by our new back-end for weeks—including [*The Brothers' War* story](https://web.archive.org/web/20221108000000/https://magic.wizards.com/en/story)—as we quietly rolled out new articles for testing and working on adjustments before we flip the big switch.
 

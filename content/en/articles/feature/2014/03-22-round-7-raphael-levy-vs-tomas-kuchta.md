@@ -65,13 +65,13 @@ We invited two powerhouses to our Feature Match table and both of them are sport
 
 Lévy won the die roll and he opted to go first. His early offense with an [Oreskos Sun Guide](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oreskos+Sun+Guide) was temporarily stopped by a [Deepwater Hypnotist](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deepwater+Hypnotist). Both players went on and added more creatures, with Lévy finding [Borderland Minotaur](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borderland+Minotaur) and Kuchta adding [Thassa's Emissary](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%27s+Emissary).
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/01-minotaur.jpg)
+![](https://i.ormos.uk/a1/f1/a1f18c6af616cab08b8dd9304f1e05117382c02250058fc5dd8b6efc45afa360.jpg)
 
 *Lévy found some heavy hitters with his red creatures!*
 
 A [Chained to the Rocks](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chained+to+the+Rocks) took out Kuchta's [Thassa's Emissary](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%27s+Emissary), basically forcing Kuchta to block the [Oreskos Sun Guide](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oreskos+Sun+Guide) with his [Deepwater Hypnotist](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deepwater+Hypnotist) to not take too much damage. Lévy then added [Cyclops of One-Eyed Pass](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cyclops+of+One-Eyed+Pass) to pull even further ahead.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/02-oread.jpg)
+![](https://i.ormos.uk/82/dc/82dc506ec872e8a8fa94dea73a49a46020cc5613eef217e8dfa87dfaa895a997.jpg)
 
 *The red army was about to wrap things up in lightning fashion!*
 
@@ -93,7 +93,7 @@ He tried it with [Floodtide Serpent](https://web.archive.org/web/20140322000000/
 
 Kuchta had a [Coastline Chimera](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coastline+Chimera) and [Hunter's Prowess](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunter%27s+Prowess) to fight back and that cost Lévy his [Wingsteed Rider](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingsteed+Rider); Kuchta drew two cards regardless. but he was already down to 12.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/03-elspeth.jpg)
+![](https://i.ormos.uk/57/14/5714a1af3586532a51b775564dbb3d779c6f0dc56c0b100fec4c89df8c324b8e.jpg)
 
 *Lévy found his Planeswalker when he needed it the most!*
 
@@ -103,7 +103,7 @@ Kuchta was eventually able to deal with her thanks to a [Feral Invocation](https
 
 That changed again when Lévy added yet another big attacker...
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/04-dragon.jpg)
+![](https://i.ormos.uk/bc/9f/bc9fd2ffb5d8071eb34ef79932dd2551962e2f409ab28b5686059d493f2d735c.jpg)
 
 *Yet another threat from Raphael Lévy: [Forgestoker Dragon](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgestoker+Dragon).*
 
@@ -111,7 +111,7 @@ A [Voyage's End](https://web.archive.org/web/20140322000000/https://gatherer.wiz
 
 [Sudden Storm](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Storm) bought Kuchta more time, but Lévy kept inviting more threats, this time a [Pharagax Giant](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pharagax+Giant), announcing: "Five you!"
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpvie14/05-giant.JPG)
+![](https://i.ormos.uk/02/cd/02cdb21c5e7f537c81201f90c0a06459f95b890fccf9df4c0303ea882a87b811.jpg)
 
 *[Pharagax Giant](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pharagax+Giant) applied even more pressure to Kuchta.*
 

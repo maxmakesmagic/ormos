@@ -82,7 +82,7 @@ The fragrant smell of ramen broth, pork dumplings, and katsu curry wafted throug
 
 Not that the emperor's advisor would approve of Kaito's extracurricular activities.
 
-![](https://media.wizards.com/2022/images/daily/Djsnw7ubdy.jpg)
+![](https://i.ormos.uk/4f/ca/4fca4301bb2c4c5ac7f5608ca868c2f1810c52b518f696530583153fd6f42cd5.jpg)
 
 Art by: [Julian Kok Joon Wen](https://web.archive.org/web/20220124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Julian%20Kok%20Joon%20Wen%22%5D)
 
@@ -148,7 +148,7 @@ Dressed in her decorative kimono, Light-Paws strode across the room with the bal
 
 Kaito and Eiko both bowed respectfully. Light-Paws was their teacher, but she was also the closest thing they had to a guardian.
 
-![](https://media.wizards.com/2022/images/daily/Nuw723tdew.jpg)
+![](https://i.ormos.uk/23/d2/23d237ede2ac1ae8535e1c71239f730f76cd392f7d6119cff1b28e6b3e0e4d52.jpg)
 
 Art by: [Randy Vargas](https://web.archive.org/web/20220124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Randy%20Vargas%22%5D)
 
@@ -258,7 +258,7 @@ She was more than a shadow. She was someone Kaito cared about.
 
 He remembered to bow. "Thank you for the opportunity, Your Emperorness—er, *Highness*."
 
-![](https://media.wizards.com/2022/images/daily/su7237sdby.jpg)
+![](https://i.ormos.uk/5f/c9/5fc9665ebc6da02de4fd3906b4714f00deb0e80169b9a26f183b28b3376fb025.jpg)
 
 Art by: [Eric Deschamps](https://web.archive.org/web/20220124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Eric%20Deschamps%22%5D)
 
@@ -318,7 +318,7 @@ Blue lights blazed across the Futurist's chest in uneven patterns, making the ne
 
 In his hand, the triangular shape expanded before folding over itself again and again, shifting into an origami crane-shaped drone. It took off quickly, disappearing into the clouds like it was carrying a secret on its wings.
 
-![](https://media.wizards.com/2022/images/daily/Unu27hwdYw.jpg)
+![](https://i.ormos.uk/e7/9e/e79e09f34ff424d3f5b12b3ca694dccb7d70ae7cf9abbe1981aadc84b198f8a6.jpg)
 
 Art by: [Cristi Balanescu](https://web.archive.org/web/20220124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Cristi%20Balanescu%22%5D)
 
@@ -468,7 +468,7 @@ Kaito had never laid eyes on Kyodai before. The guardian spirit of Kamigawa only
 
 The kami was enormous, with hundreds of golden, human-sized arms forming her belly and limbs. Gold spheres trailed along the fans at her back, with a large black one embedded in her forehead. With a pointed mouth like a dragon, three masks lined Kyodai's face. They represented Michiko Konda—the first emperor to channel with Kyodai.
 
-![Kyodai, Soul of Kamigawa](https://media.wizards.com/2022/images/daily/anw7wbsd66.jpg)
+![Kyodai, Soul of Kamigawa](https://i.ormos.uk/dd/90/dd9010f3f3c4e634b4bd81761c3ebe71023e7e8efaf1a0432f273a6c413fa5ee.jpg)
 
 Kyodai, Soul of Kamigawa | Art by: [Daniel Zrom](https://web.archive.org/web/20220124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Daniel%20Zrom%22%5D)
 

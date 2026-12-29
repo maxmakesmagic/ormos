@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/teamlogos/dex_army.jpg)
+![](https://i.ormos.uk/ee/dd/eedda675093e0673f97cca9f60dc0c9eb0e05436f84f2d6ae62492ab6da2bf27.jpg)
 
 DEX Army features Latin America's headline competitors, and spans four different countries, with three players from Brazil and one player each from Argentina, Portugal, and Spain.
 

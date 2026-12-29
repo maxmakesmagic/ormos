@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/teamlogos/conflagreece.jpg)
+![](https://i.ormos.uk/e4/2c/e42cbdc758e41f48e57a7a6923bcd009de5f95005c4240468dcac0c2253ea831.jpg)
 
 Greece's recent Pro Tour Top 8 competitor and the winning 2016 World Magic Cup team have joined together with a face new to the Pro Tour to throw their hat in the Team Series ring.
 

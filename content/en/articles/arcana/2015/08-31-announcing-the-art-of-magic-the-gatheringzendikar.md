@@ -69,7 +69,7 @@ Danger and adventure await in these pages, lavishly illustrated with the award-w
 
 The secrets of Zendikar—its peoples, continents, and creatures—are ready for you to discover in this 244-page book featuring the art of *Magic: The Gathering.*
 
-![](http://media.wizards.com/2015/images/daily/MTG-3DCover-Front.png)
+![](https://i.ormos.uk/61/80/6180c5bc6a124990a7cfd2518043996830e43f6684e9e93dd4797bbd7a64411f.png)
 
 **Title**: *The Art of Magic: The Gathering—Zendikar*
 
@@ -91,4 +91,4 @@ The secrets of Zendikar—its peoples, continents, and creatures—are ready for
 
 **Language**: English Only
 
-![](http://media.wizards.com/2015/images/daily/VIZMEDIA_LOGO.png)
+![](https://i.ormos.uk/e6/41/e641cfe30aa550a648a2a9b144f10652750eebe10d6884f63d008d4779957a14.png)

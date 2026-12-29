@@ -71,7 +71,7 @@ There's something attractive about world-destroying power. Maybe it's the fantas
 
 Of course, calling upon the incomprehensible power of alien invaders for our own purposes is a story trope as old as fiction.
 
-![](http://media.wizards.com/2016/images/daily/cardart_BFZ_Conduit-of-Ruin.jpg)
+![](https://i.ormos.uk/55/8f/558ff0f59e908d17785b5499ac088f451b7302aee6eaa3df3b02944088aabaa4.jpg)
 
 [Conduit of Ruin](https://web.archive.org/web/20160112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conduit+of+Ruin) | Art by [Slawomir Maniak](https://web.archive.org/web/20160112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Slawomir+Maniak%22%5D)
 

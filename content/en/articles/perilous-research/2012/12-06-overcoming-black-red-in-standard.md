@@ -176,7 +176,7 @@ render_recovery:
 ---
 Welcome back to Perilous Research, DailyMTG.com's exclusive **Magic Online** column. Today, we're going to discuss the ubiquitous Black-Red deck in an attempt to find its weaknesses. When *Return to Ravnica* first entered the fray of Standard, we saw a flurry of aggressive Zombie decks gain footing as the deck to beat. Midrange Jund decks quickly put those decks in their place. Out of those ashes rose three-, four-, and five-color Unburial Rites decks that abused Angel of Serenity. These reanimation strategies quickly found themselves outmatched by Bant Control and four- and five-color control brews with many Planeswalkers. These hard control decks remained top dog for a few weeks until Adam Prosak and Gerry Thompson introduced the world to White-Blue Flash, a deck that performed exceptionally well against Bant Control in its original state. And so began the era of Black-Red Midrange. Almost identical versions of Black-Red won both [Grand Prix Charleston](/en/events/2012/gpcha12/bolding-thunders-to-victory-in-charleston) and [Grand Prix San Antonio](/en/events/2012/gpsan12/lytles-zombies-big-in-texas). 
 
-![](http://media.wizards.com/images/magic/daily/pr/pr224_knight_of_infamy.jpg) 
+![](https://i.ormos.uk/7e/15/7e157b706a6bcaf4e150f3bfa8bd57ddbcab87295189afe4b66570eed7cf45da.jpg)
 
 Knight of Infamy | Art by [Peter Mohrbacher](https://web.archive.org/web/20121206000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22peter%20mohrbacher%22])
 
@@ -250,7 +250,7 @@ Why is this deck so menacing? The deck operates optimally at virtually every sta
 *   Then we have Knight of Infamy, a creature that can attack into a telegraphed Azorius Charm free of care. Knight of Infamy allows the Black-Red pilot to change gears if necessary. Many of the more aggressive decks in the format are Human-centric green-white decks that play a lot of white creatures. A single Knight of Infamy on the table can often hold back an entire squad while the green-white player is forced to find one of the Garruk Relentless he or she sideboarded in.
 *   As we work our way up the curve, we get to Geralf's Messenger, Falkenrath Aristocrat, Hellrider, and Thundermaw Hellkite. All of these creatures either have an "enters the battlefield" trigger, haste, or both. This severely hinders any type of strategy that plans on being reactive. Normally, you can simply outlast these kinds of decks by stocking up on removal and playing for a long game. However, players who want to play sorcery-speed removal like Supreme Verdict are quickly discovering that they usually die to the constant bombardment of damage from haste creatures, Hellrider triggers, and Geralf's Messenger triggers.
 
-![](http://media.wizards.com/images/magic/daily/pr/pr224_triggerhaste.jpg) 
+![](https://i.ormos.uk/73/ea/73ea220b2cbb6c196afdc3898f36163c44627bd3cdfbcd7ad416ad3007a298c8.jpg)
 
  *Geralf's Messenger, Falkenrath Aristocrat, Hellrider, Thundermaw Hellkite* 
 
@@ -328,7 +328,7 @@ It seems like yesterday that decks with Centaur Healer and Thragtusk were runnin
 
 Red is surprisingly resilient given the current Standard environment, but the deck still struggles against cards like Thragtusk and Centaur Healer. Red is currently the biggest gamble in Standard. The deck performs very well against some of the most top-end control decks, Green-White and Black-Red. Unfortunately, there are a lot of archetypes in between that play Centaur Healer, Restoration Angel, Thragtusk, and Huntmaster of the Fells. Decks that feature these cards are going to give the Red deck huge problems and there isn't much the Red deck can do about them unless it wants to go over the top by playing four copies of Thundermaw Hellkite, which isn't even an option unless you want to sideboard in additional lands. 
 
-![](http://media.wizards.com/images/magic/daily/pr/pr224_problems.jpg) 
+![](https://i.ormos.uk/0b/1c/0b1c732b0db672898d1235e007a7292d17a00d293a7fc7f94a1977a8ee13794b.jpg)
 
  *Centaur Healer, Restoration Angel, Thragtusk, Huntmaster of the Fells* 
 
@@ -496,7 +496,7 @@ The tools are available to a player who wants to beat creatures, and some player
 
 This deck leans heavily on Nightshade Peddler and its absurdly strong interaction with Olivia Voldaren and Izzet Staticaster. The deck plays enough cheap spot removal to survive the early onslaught from Gravecrawler, Diregraf Ghoul, and Knight of Infamy. Once the midgame rolls around, the deck should have created some menacing presence with Nightshade Peddler that threatens to take over the game. Black-Red opponents will be forced to pick apart this combo before they start playing their top-end threats. Meanwhile, this deck is advancing its board state and gaining life with Huntmaster of the Fells and Thragtusk. 
 
-![](http://media.wizards.com/images/magic/daily/pr/pr224_takeover.jpg) 
+![](https://i.ormos.uk/85/41/8541a97f18f3884497a4d72fa3163ff343fbe1eb75661454ebc42b08c8933b66.jpg)
 
   
 
@@ -596,7 +596,7 @@ The Five-Color Control deck may seem like it's a disaster against Black-Red Aggr
 
 Ramping into Huntmaster of the Fells and Thragtusk gives this deck the strength it needs against early aggression. Once this deck makes its way into the midgame, it continues to develop its mana while controlling the board with sweeping effects like Terminus and Supreme Verdict while it establishes dominance via Curse of Death's Hold, Lingering Souls, and Planeswalkers. The top end is the deck's strongest asset against Black-Red. Gisela, Blade of Goldnight or Griselbrand are both enough to punish opponents for trying to squeak in a few points and can usually win the game on their own. 
 
-![](http://media.wizards.com/images/magic/daily/pr/pr224_midgame.jpg) 
+![](https://i.ormos.uk/be/41/be4131670458d5086ed3afe89acc7305815871ecf90ca1e7ea99704a0b1d3f05.jpg)
 
   
 
@@ -612,6 +612,6 @@ Knowledge is Power!
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Top.jpg) 
+![](https://i.ormos.uk/7b/a8/7ba8e27def8e622359160b196a7eb150b7c0445ebac192b4297895936d4745e8.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20140217130302/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/returntoravnica/productinfo) [![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20121206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&set=[%22Return%20to%20Ravnica%22])
+[![](https://i.ormos.uk/4e/db/4edb5adbc1813e89efc1723d254f487220c70b1d0556c71934deebcbd51a7bab.jpg)](https://web.archive.org/web/20140217130302/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/returntoravnica/productinfo) [![](https://i.ormos.uk/c0/e4/c0e43759660621d7f8ee70ca40d6e96a07ffd5dfc2b12dff3c8b14ed7a33bb77.jpg)](https://web.archive.org/web/20121206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&set=[%22Return%20to%20Ravnica%22])

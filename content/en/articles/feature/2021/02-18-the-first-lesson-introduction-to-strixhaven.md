@@ -101,7 +101,7 @@ Take careful consideration of each college and start giving thought to which one
 
 # Lorehold
 
-![Lorehold art](https://media.wizards.com/2021/images/daily/c4rd4r7_cXVFoNSem2.jpg)
+![Lorehold art](https://i.ormos.uk/f7/bb/f7bb3b2f43e59a406b624f09bde4ef016c7709dea3c9e89119e8cf7b4ebedb55.jpg)
 
 Loreholds are diligent researchers and daring adventurers. Passionate scholars obsessed with history, they explore the past by pouring over archaeological artifacts and summoning long-dead spirits. For some students, the past is a rich tapestry worthy of disciplined study. While others wear that tapestry like a cape as they jump down into a forgotten tomb. Their motto is "Leave no stone unturned."
 
@@ -111,7 +111,7 @@ Here's an example of powerful Lorehold magic!
 
 # Prismari
 
-![Prismari art](https://media.wizards.com/2021/images/daily/c4rd4r7_v0od35xmuY.jpg)
+![Prismari art](https://i.ormos.uk/30/2f/302fa85c76f97c786a82210c419840c9e8cc1c56087977fd5feb1ed47058d645.jpg)
 
 Prismari are the theatre kids of Strixhaven, and magic is how they express themselves. Their spells can be spectacles of raw creativity or meticulous artistic expressions. All the world's a stage, and whether their art is informed by mind or emotion, Prismari always leave a lasting impression. Their motto is "Express yourself with the elements."
 
@@ -121,7 +121,7 @@ Here's an example of powerful Prismari magic!
 
 # Quandrix
 
-![Quandrix art](https://media.wizards.com/2021/images/daily/c4rd4r7_nmO78QLFyg.jpg)
+![Quandrix art](https://i.ormos.uk/7a/be/7abe0a5b810d22eed2f52aa69c0ccb2d4dcc67ebcc7ac9c0fe44b6a2ba9e133b.jpg)
 
 Quandrix mages are ingenious math magicians. They study patterns, fractals, and symmetries to command power over the fundamental forces of nature. They'll solve a Rubik's Cube while contemplating the metaphysical properties of the universe and can recite every number of Pi backwards. Their motto is "Math is magic."
 
@@ -131,7 +131,7 @@ Here's an example of powerful Quandrix magic!
 
 # Silverquill
 
-![Silverquill art](https://media.wizards.com/2021/images/daily/c4rd4r7_VvAhrHBPLl.jpg)
+![Silverquill art](https://i.ormos.uk/bb/c2/bbc2fcb68342fd1342f8f8caabfa87593a558dde764b383beea9e7a4b1c2e399.jpg)
 
 Silverquills wield the magic of words, from inspiring battle poetry to biting arcane insults. Stylish, intimidating, and tirelessly competitive, these mages are born leaders with a razor-sharp wit and natural charisma that can be used for good or for ill. Their motto is "Sharp style. Sharper wit."
 
@@ -141,7 +141,7 @@ Here's an example of powerful Silverquill magic!
 
 # Witherbloom
 
-![Witherbloom art](https://media.wizards.com/2021/images/daily/c4rd4r7_CyPLoGwpNT.jpg)
+![Witherbloom art](https://i.ormos.uk/b8/76/b8766f500f3cb45b8609ca8223b5247cec00666ee36c30c58831c5c59a1e7b6a.jpg)
 
 Witherblooms are goth bio majors. They draw power from the essence of living beings, whether that means enhancing nature or exploiting it. Witherbloom mages are most at home riding zombie crocs, picking herbs for potions, and hanging out in their swamp making grim jokes. Their motto is "Get your hands dirty."
 
@@ -165,7 +165,7 @@ I'm sure you have many questions about the Mystical Archive and how you can acce
 
 And with that, our tour of Strixhaven has ended. I'm including a map of the campus to help you get your bearings straight, and I'm also including a pamphlet, which you'll find below, with some of the more mundane—but important—details of your time with us. We so look forward to your orientation in just a few short weeks and are excited to begin exploring the Multiverse of *Magic* here at Strixhaven!
 
-![Strixhaven campus map](https://media.wizards.com/2021/images/daily/GnrHtHofZ7.jpg)
+![Strixhaven campus map](https://i.ormos.uk/0f/e4/0fe4aa6a3feb11aad6391c6c7b82ca87d8ad62d63c86e4532808b47e5a0f819d.jpg)
 
 # Details on *Strixhaven*
 
@@ -193,13 +193,13 @@ There are many ways to visit Strixhaven! From Draft Boosters and Set Boosters to
 
 ![STX Draft Booster Display](https://i.ormos.uk/35/d7/35d796c25cae4997c46d5c4c6b6ca6994fdd2cc474a3d27722964befff36255a.png)
 
-![STX Draft Boosters](https://media.wizards.com/2021/images/daily/en_YlYuPXIleU.png)
+![STX Draft Boosters](https://i.ormos.uk/ac/a5/aca554b465422d7eb44b251302b597e79f62251dcaa65e64069e1f28117adfdb.png)
 
 ![STX Set Booster Display](https://i.ormos.uk/13/a9/13a988bd1b616d044c509e368af2e748de325b381dd398641651b0e588666a02.png)
 
-![STX Set Boosters](https://media.wizards.com/2021/images/daily/en_8MwCq4F1OA.png)
+![STX Set Boosters](https://i.ormos.uk/25/71/257102b046ef4cc61d45d98436f4c519aff9d1d8b5b0bb1ec654c15da1237476.png)
 
-![STX Theme Boosters](https://media.wizards.com/2021/images/daily/en_ayJXhoRop5.png)
+![STX Theme Boosters](https://i.ormos.uk/71/a1/71a14e88530df0831a47a57c5ac26e9fc1df3233ee5ba6234e8c60ad1efdd834.png)
 
 ![STX Bundle](https://i.ormos.uk/74/0c/740c75855e627a90f416e7a72708f8a25a3dddb82684a40abfe0a01a5690546f.png)
 

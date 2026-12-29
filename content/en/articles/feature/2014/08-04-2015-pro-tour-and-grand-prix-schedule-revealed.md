@@ -85,7 +85,7 @@ In 2014, there were 46 Grand Prix. In 2015, there will be 54. More Grand Prix me
 
 [![](http://media.wizards.com/images/magic/daily/news/sjdhfuhsdgf_001prmen.jpg)](https://web.archive.org/web/20140804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand)
 
-![](http://media.wizards.com/images/magic/daily/news/sjdhfuhsdgf_001art.jpg)
+![](https://i.ormos.uk/cc/fb/ccfb6e10e2885ee2b2f1ee874902dec12615837722ed844ec2a3395971921e9d.jpg)
 
 The 2015 Grand Prix schedule starts in December with Baltimore and Milan; then moves into January with Denver, Manila, Omaha, Shizuoka, San Jose, and Mexico City. After the first Pro Tour of 2015, February finishes up with Seville, Vancouver, and Memphis. Players who finish in one of these Grand Prix with 39 match points or a Top 8 finish will earn an invitation to the Pro Tour in April 2015.
 

@@ -86,7 +86,7 @@ It has been a crazy couple of weeks in the aftermath of [Pro Tour *Gatecrash*](/
 
 Before we dive into the stretch run of the season, let's pause for a breath and acknowledge three players who crossed some pretty big items of their **Magic**al to-do lists at Pro Tour *Gatecrash*. Just before the event started I wrote an article called "[Next Man Up](/en/articles/theweekthatwas/2013/02-15-next-man-up)" about the eight players in that weekend's Pro Tour with the most Pro Points without a Pro Tour Top 8. At the top of that list, with close to 200 lifetime points, was Gerry Thompson, who had grown accustomed to the idea that he was going to come up short. Even after a strong finish to the first leg of the Pro Tour he was wary about his chances of finally playing on Sunday. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw237_thompson.jpg)  
+![](https://i.ormos.uk/98/58/985856a15921c0d370a1e9b8baa9d0e825c371d53330408dacb39dd460c7f679.jpg)
 
 "I had to come to mostly expect failure. I had some money finishes but nothing noteworthy—it wasn't even like I had some near misses," admitted Thompson. "At the end of Day One, I was 7–1 but still needed to go 5–2–1 to make Top 8. As anyone who plays in those tournaments regularly can tell you, they're pretty long and anything could happen."
 
@@ -120,7 +120,7 @@ The Top 8 leaves Thompson with 33 Pro Points on the season. Platinum status is w
 
 "I really, REALLY want to hit Platinum, not just for the money, but to prove to myself that I can do it," said Thompson of his jam-packed travel itinerary. "If I make Platinum but barely miss out on Worlds, I'll certainly be disappointed. If you could guarantee me Platinum right now with the caveat that I couldn't play in Worlds even if I qualified, I would take it, though. So, hopefully, I won't feel too bad at the end of the season. I think the only other event that I'm definitely attending is the StarCityGames Invitational in Atlanta. I would never miss one of those tournaments."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw237_turtenwald.jpg)  
+![](https://i.ormos.uk/fa/44/fa44b0079741a60314dbc344fe1f25da6f4468bebc7b3b8e8c7ac4fa0ba81ba9.jpg)
 
 The player who Thompson ultimately shook hands with in that last round was in a similar historical predicament. Despite winning the [Player of the Year](/en/events/2011/worlds11/player-of-the-year-owen-turtenwald) title in 2011, Owen Turtenwald came into Pro Tour *Gatecrash* with the second-most Pro Points in the room among players without a Pro Tour Top 8. He came close a couple of times—most notably a Top 16 finish to start off his Player of the Year campaign at [Pro Tour Paris](/en/events/2011/ptpar11/stark-flies-high-with-planeswalkers-in-paris)—but the absence of a Sunday appearance on his resume was something that loomed over his career. 
 
@@ -144,7 +144,7 @@ Turtenwald will lock up Platinum status with the 3 points awarded for attending 
 
 "I am going to go to the US GPs to try and get points to hopefully make the Player's Championship," said Turtenwald. "Also I want to Top 8 the next PT very badly—almost as bad as I wanted to Top 8 the last one—to show that it was not a fluke. People know me as a good player and I would like it if they remembered me as a great player."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw237_detora.jpg)  
+![](https://i.ormos.uk/fe/48/fe4838f309b8d15f5321c6ef3f08cf0656907de0f0df4503c38c48c2a757662d.jpg)
 
 Melissa DeTora may not have had as many lifetime Pro Points as the first two players featured today, but her Top 8 at Pro Tour *Gatecrash* was as long in coming as any in the history of the Pro Tour, as the only female player to accomplish that feat. DeTora has been playing **Magic** since 1997, starting casually but moving from the kitchen table to the top tables almost as soon as she discovered tournaments two years later, when a new kid at school showed her that aspect of the game. 
 
@@ -195,7 +195,7 @@ DeTora is also one the co-authors of Ten Packs, a *Gatecrash* Drafting strategy 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
 
  
 

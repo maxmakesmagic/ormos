@@ -80,7 +80,7 @@ As our dragons age, they start to need more support. Sometimes it is just anothe
 
 Rather than look at the dragons themselves during Dragon Week, I thought we could look at some of the cards that allow dragons to be all they can be, no matter how elderly or downtrodden they are.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DragonlordSilumgar.jpg)
+![](https://i.ormos.uk/5b/bd/5bbd831ae1a39fcd23ff1389cfd41d77a19be69cbc6aaad4727b19385deaf716.jpg)
 
 [Dragonlord Silumgar](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Silumgar) | Art by [Steven Belledin](https://web.archive.org/web/20150406000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Steven%20Belledin%22%5d)
 

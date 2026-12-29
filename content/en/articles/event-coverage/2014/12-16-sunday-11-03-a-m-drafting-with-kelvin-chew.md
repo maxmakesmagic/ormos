@@ -165,7 +165,7 @@ The draft's done and dusted, however, and Kelvin was left with solid green, some
 
 He chose to build his deck around a UG evasion core enhanced by a pair of powerful white creatures. He runs [Temple of Abandon](https://web.archive.org/web/20141216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Abandon) simply for the scry ability and cut [Thassa's Bounty](https://web.archive.org/web/20141216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%27s+Bounty) as he already has sufficient late game spells.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/dr_kelvin.jpg)
+![](https://i.ormos.uk/58/cf/58cf33e7d8bcc1462f6da4d5328c78ab10634e6c40a3d01bc6b99dca14f2fecb.jpg)
 
 For this strategy to work, his opponents need to be unable to close the game quickly so Kelvin's large evasion creatures can take chucks out of their life totals. He is possibly able to race with the help of [Hopeful Eidolon](https://web.archive.org/web/20141216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hopeful+Eidolon).
 

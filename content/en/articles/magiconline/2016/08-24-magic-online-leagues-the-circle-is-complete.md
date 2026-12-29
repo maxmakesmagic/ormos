@@ -65,7 +65,7 @@ render_recovery: []
 ---
 I've written a lot about Leagues over the past couple of years, but today I'm excited to announce that in two weeks we're delivering the last major piece of Leagues functionality: Draft Leagues. When Draft Leagues arrive on September 7, players won't need to reserve several hours of their day to draft, build decks, and play matches, but instead will be able to participate in drafts over the course of several days in smaller, more manageable blocks of time. Let's take a look at what we're delivering.
 
-[![](http://media.wizards.com/2016/images/daily/Download_MTGO-Button_WOL.png)](https://web.archive.org/web/20160824000000/https://accounts.onlinegaming.wizards.com/accountsignup.aspx)
+[![](https://i.ormos.uk/c0/07/c00718764ccc496204d22807328295b1d1600fb2b07494fba507269b2a99d425.png)](https://web.archive.org/web/20160824000000/https://accounts.onlinegaming.wizards.com/accountsignup.aspx)
 
 # What Is a Draft League?
 
@@ -85,11 +85,11 @@ First we're replacing the current standings feature with a League Champions boar
 
 Players who accumulate the most Undefeated Trophies will be at the top of the Champions standings, with most recent achievement date serving as the final tiebreaker for players with the same number of trophies. We're keeping the filter options, so you can see how you compare to your buddies or clan mates.
 
-![](http://media.wizards.com/2016/images/daily/MD20160824_Standings.jpg)
+![](https://i.ormos.uk/ef/5d/ef5deac902886626def6cdca0999472764eda6d1416ddb029d8951b6b82914e2.jpg)
 
 Next, we've made it easier to know when a League ends so you know how long you have to complete your League matches—a change that lets us reduce the amount of dead time near the end of a League. We've added a note above the join button that shows exactly how much time is left so players can decide if they have enough time to complete the League before they join. We've also added some alert messaging to notify players when their active Leagues are wrapping up (along with how many matches remain) to make sure the end of the League doesn't sneak up on anyone.
 
-![](http://media.wizards.com/2016/images/daily/MD20160824_League-Button.jpg)
+![](https://i.ormos.uk/d1/fa/d1fa89d4d7b90390e340269f91ca8482e37d626484286d214a597adb3a3eb0f8.jpg)
 
 Additionally, we've streamlined the join process by eliminating the locked cards confirmation dialog and added the information to the Entry Requirements dialog. Players are familiar enough with Leagues at this point that the extra dialogs were more annoying that useful.
 

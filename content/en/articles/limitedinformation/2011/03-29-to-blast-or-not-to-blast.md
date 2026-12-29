@@ -105,7 +105,7 @@ The most concise question that you can ask yourself in this spot is:
 
 This might seem like a simple question, and in a sense it is, but it is nonetheless a crucial question for you to ask yourself. It is easy to go on autopilot and to choose to either kill any decent threat that your opponent plays, or to hold onto your removal spell without any clear idea as to why you are holding it simply because you don't want to "waste it on something that doesn't matter."
 
-![](http://media.wizards.com/images/magic/daily/li/li136_Galvanic_Blast.jpg)  
+![](https://i.ormos.uk/4d/fb/4dfbc65e6b66cbb96ec7fbef384ce01ad79f5274b248c7639385b1d92d2c8ed2.jpg)
 
 I'm usually pretty good about remembering to ask myself this type of question, but I can still recall countless games where I just didn't take the time to really think about this, and it wound up costing me dearly.
 
@@ -113,7 +113,7 @@ If your deck doesn't have many (or any) creatures with reach or fliers of its ow
 
 If, instead, you know that your opponent's deck isn't all that aggressive and you have a [Blightwidow](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightwidow) or a flier of your own coming down in a couple of turns, then you might be willing to take a couple of hits so you can hold onto your removal spell to deal with a scary late-game threat like a [Vedalken Anatomist](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Anatomist). If you are in a position to make the game go long, you want to do everything within your power to make sure you have the tools necessary to win that long game.
 
-![](http://media.wizards.com/images/magic/daily/li/li136_Vedalken_Anatomist.jpg)  
+![](https://i.ormos.uk/f0/46/f0464082ddea5c1c54d0bb070110dbe34e8b3eb911ec3c6ff7066ef3082a8995.jpg)
 
 If you are on the fence, and you can make reasonable plays that will allow you to delay your decision, then by all means do that. If you have the choice between using your [Galvanic Blast](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast) or casting a [Goblin Wardriver](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Wardriver) on your second or third turn, then you should usually cast the 2/2. It's more mana efficient (you don't want to get your [Goblin Wardriver](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Wardriver) stranded in your hand for a bunch of turns while you are busy casting other things, only to be able to finally cast it on your seventh turn when it no longer matters).
 
@@ -141,7 +141,7 @@ Why is it so important to hold your removal spells against infect decks? Because
 
 But when your opponent only needs to connect for ten poison counters instead of for 20 damage, even just a single unenhanced [Mirran Mettle](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirran+Mettle) can be enough to put you away, even when you've gone out of your way to play conservatively. As soon as you've accumulated four to six poison counters (which can happen in the blink of an eye), you are in the danger zone.
 
-![](http://media.wizards.com/images/magic/daily/li/li136_Mirran_Mettle.jpg)  
+![](https://i.ormos.uk/c5/6d/c56d4189c282feefab94e70fb18067282aa87801271992961ea9fcacd1ab1488.jpg)
 
 So, if you ask yourself this:
 

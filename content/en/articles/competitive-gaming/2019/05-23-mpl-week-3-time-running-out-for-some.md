@@ -76,7 +76,7 @@ Time may be linear, but it doesn't always move at the same pace, depending on wh
 *   Pearl is most advanced. By the end of Week 3, both double-match weeks will have been completed, and all eight players will have played five of their seven matches within the split. After Saturday's broadcast, we'll have an excellent idea who is looking to lock up the division and claim the free pass to Day Two of Mythic Championship III in Las Vegas next month.
 *   Sapphire has a little catching up to do now that Paulo Vitor Damo da Rosa is back from vacation around Italy, as he plays a make-up match from last week against Mike Sigrist. Then there's a regular set of four Week 3 matches across the division. Damo da Rosa, incidentally, is the only undefeated player in Sapphire, but even with a win over Sigrist, he'll find getting to 4-0 a tough prospect—Piotr Glogowski, Mythic Invitational Finalist, lies in wait for his second match of the week.
 
-![PVDDR](https://media.wizards.com/2019/images/daily/0pFfxC0tsa.jpg)
+![PVDDR](https://i.ormos.uk/84/fe/84fef69ccbc8d8abf41364f8bb810a0bab72943cc3525cf56e15a075429b77b6.jpg)
 
 *Paulo Vitor Damo da Rosa faces off against Mike Sigrist and Piotr Glogowski in a big Week 3.*
 

@@ -102,7 +102,7 @@ The other addition is [Thoughtseize](https://web.archive.org/web/20140322000000/
 
 Brian Kibler, who is not playing any kind of control deck, pointed out that the removal was the strongest aspect of the Black splash. He noted that, even before *Born of the Gods*, players were playing black Temples and using them just to play [Dark Betrayal](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Betrayal) and [Doom Blade](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) out of the sideboard. Now, with access to all three Temples, the splash feels pretty much free.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpcin14/espervsbant.JPG)  
+![](https://i.ormos.uk/2d/7c/2d7cbb296fe7f91ee985b955220518898464e4e24f2516e68a06bb3569cc4565.jpg)\
 *Don't' be surprised to see different flavors of WUx Control decks fighting it out all weekend.* 
 
  

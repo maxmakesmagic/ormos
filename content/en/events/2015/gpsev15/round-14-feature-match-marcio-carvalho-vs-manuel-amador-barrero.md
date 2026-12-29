@@ -58,7 +58,7 @@ Carvalho may have done better in the past, but in this particular tournament it 
 
 The matchup was another mirror match, again between two mono-green devotion decks. Only seven of those even made it to Day 2, but the things we've seen in the feature match area this weekend included a surprsingly large amount of [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx) and friends.
 
-![](http://media.wizards.com/2015/events/gpsev15/fm14_amadorbarrero.jpg)  
+![](https://i.ormos.uk/74/3e/743e31335de5ed01b58c903c3c5764ded2969d87cb7f57ba28d02cec435eefc1.jpg)\
 *Manuel Amador Barrero*
 
 # Game 1
@@ -73,7 +73,7 @@ A couple of turns of not drawing a land (or rather finding one on top of his lib
 
 Things began at a much more sedate pace this time around. Neither player had a play on his first turn, both had mana creatures on their respective second turns. Amador Barrero was the first to deploy an actual threat—[Polukranos, World Eater](https://web.archive.org/web/20150215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater)—but Carvalho quickly summoned his own.
 
-![](http://media.wizards.com/2015/events/gpsev15/fm14_carvalho.jpg)  
+![](https://i.ormos.uk/70/ea/70ea7daf0d1272cec96e1ed02de0a57da8787b4fc3e2c48645912279c85ee5aa.jpg)\
 *Marcio Carvalho*
 
 Nothing moved for short while, also helped by Amador Barrero's [Hornet Nest](https://web.archive.org/web/20150215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Nest), but then things escalated quickly. Thanks to [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx) and [Voyaging Satyr](https://web.archive.org/web/20150215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyaging+Satyr), Carvalho emptied his hand which included, among other things, [Hornet Queen](https://web.archive.org/web/20150215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen). The following turn, he already generated a whopping 23 mana with the combination of Satyr and Nykthos and dumped all of that mana into [Polukranos, World Eater](https://web.archive.org/web/20150215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater), killing almost all of Amador Barrero's creatures.

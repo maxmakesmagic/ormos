@@ -69,7 +69,7 @@ Before I go into too much more detail, please let me introduce my fantastic team
 
 # The Team
 
-![](http://media.wizards.com/2016/images/daily/CP20170103_AERDesDev_Hayes.png)
+![](https://i.ormos.uk/35/8d/358d6a36ccab169839006704c9104f8e2a7ccee1dcacc4002dc8c469c9dd6f2d.png)
 
 **Ben Hayes** (lead)
 
@@ -77,7 +77,7 @@ As I mentioned up there, I was the lead of this team. Before being given this op
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/CP20170103_AERDesDev_Stoddard.png)
+![](https://i.ormos.uk/02/2f/022f526a768f6103f7f8b7824357eec9494016358e85c1efe1af6df5e3ccccb2.png)
 
 **Sam Stoddard**
 
@@ -85,7 +85,7 @@ Sam is a senior game designer in *Magic* R&D on the development team, and he was
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/CP20170103_AERDesDev_Fleischer.png)
+![](https://i.ormos.uk/5e/b2/5eb21008194b3d50c52b96203c6d84f02850341cd5c9adf8d83d76d31b06b44d.png)
 
 **Ethan Fleischer**
 
@@ -93,7 +93,7 @@ Ethan is a senior game designer in *Magic* R&D on the design team and was that t
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/MM20170102_AERDesDev_Prosak.png)
+![](https://i.ormos.uk/0d/6e/0d6e0ccc131f1955c6faf712614fb60701391c446240516c300856368c37efde.png)
 
 **Adam Prosak**
 
@@ -101,7 +101,7 @@ Adam is a game designer in *Magic* R&D on the development team. He was also on t
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/CP20170103_AERDesDev_Skolnik.png)
+![](https://i.ormos.uk/4d/70/4d70b727cfb4c46dd67f62c9e7e5f7c0ef78db06c4f0cfd6b51e59caf358375b.png)
 
 **Yoni Skolnik**
 
@@ -109,7 +109,7 @@ Yoni is a game designer in *Magic* R&D on the development team. He was also with
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/CP20170103_AERDesDev_Aten.png)
+![](https://i.ormos.uk/29/e1/29e123af6bf3c83bf56f08ee9afb59c46fb1d75acdbf883cdb9a1857665097d3.png)
 
 **Tim Aten**
 

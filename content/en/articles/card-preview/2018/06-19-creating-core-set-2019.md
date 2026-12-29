@@ -72,43 +72,43 @@ Before I delve deeper into core set design, I'd like to introduce the teams who 
 
 **Doug Beyer**
 
-![](https://media.wizards.com/2018/images/daily/CP20180619_Beyer.png)
+![](https://i.ormos.uk/81/2f/812f9b2e2111938f4aabdbb3c615eff2f729783637a53ad11cd06dd2422755fd.png)
 
 Doug is a principle designer for *Magic* creative. As longtime fans probably know, Doug is a veteran worldbuilder. What is perhaps less well known is that Doug is quite a good game designer as well; he was the lead designer of *Magic 2013*. Doug was a great help as we hammered out what story connections should appear in the form of cards in *Core Set 2019*.
 
 **Bryan Hawley**
 
-![](https://media.wizards.com/2018/images/daily/CP20180619_Hawley.png)
+![](https://i.ormos.uk/cb/a2/cba2cb40e2e2f0465f4a324e765da400f07b5a17d86a9da8e707a3c5129c4c25.png)
 
 Bryan is the manager of the Play Design team, the group responsible for game balance and for ensuring that our formats are fun and healthy. Bryan lead the development teams for *Archenemy: Nicol Bolas*, *Commander (2017 Edition)*, and *Iconic Masters*. Bryan has a good grasp of competitive *Magic*, game balance, and even card collation.
 
 **Jackie Lee**
 
-![](https://media.wizards.com/2018/images/daily/CP20180619_Lee.png)
+![](https://i.ormos.uk/39/50/3950be2165c6482e947edd2e8ee3fe97307f1aad0402298aae79c861ed07fc49.png)
 
 Jackie no longer works at Wizards, but she was an associate game designer during M19 vision design. Jackie worked on several design and development teams, and I'd worked with her on *Amonkhet* recently before we started work on M19. Jackie's focus on accessibility made her a great addition to the team, as one of our main goals for the core set is to bring new players to *Magic*.
 
 **Dave Marsee**
 
-![](https://media.wizards.com/2018/images/daily/CP20180619_Marsee.png)
+![](https://i.ormos.uk/be/27/be278a5bf622710d8c5c8c9ee0de202f190bb8c7f4da267407b014e52da39e8f.png)
 
 Dave also no longer works at Wizards. His main job during M19 vision design was as a senior UX designer for *Magic: The Gathering Arena*. Dave had worked in R&D for years prior to that, and he ran learn-to-play-*Magic* sessions for Wizards employees for most of those years. Dave's experience teaching hundreds of people to play *Magic* made him a tremendous asset to the team, as we could focus on things that work and avoid common pitfalls.
 
 **Ken Nagle**
 
-![](https://media.wizards.com/2018/images/daily/CP20180619_Nagle.png)
+![](https://i.ormos.uk/96/f1/96f1770f8adda4e336498c0360c710cfa30df167872899fe554d1a312f8bca99.png)
 
 Ken is a senior game designer in R&D, one who I'm always happy to have on a team. Ken lead the design of numerous sets, including *Return to Ravnica*, *Ixalan*, and the original *Magic: The Gathering* *Commander* product. Ken is a powerhouse when it comes to designing cool, novel cards, and is great at solving higher-level problems that crop up.
 
 **Yoni Skolnik**
 
-![](https://media.wizards.com/2018/images/daily/CP20180619_Skolnik.png)
+![](https://i.ormos.uk/24/54/245443d907b9c0f7d530ee28b7cdc6fafe191f024ca0261f685b2b52c383d78c.png)
 
 Yoni is also a senior game designer. Yoni lead the development teams for *Explorers of Ixalan* and *Masters 25*. He has a good grasp of competitive *Magic* (he's practically a Play Design team member!) but also has a great design sensibility.
 
 **Ethan Fleischer (lead)**
 
-![](https://media.wizards.com/2018/images/daily/CP20180619_Fleischer.png)
+![](https://i.ormos.uk/73/61/73618ef8cd08d1e263b33d786bd3886cd4572df96974724a9f3e21363a27d3c2.png)
 
 I am also also a senior game designer. I have lead several projects, mostly focusing on the exploratory design and vision design ends of the process.
 
@@ -116,43 +116,43 @@ I am also also a senior game designer. I have lead several projects, mostly focu
 
 **Corey Bowen**
 
-![](https://media.wizards.com/2018/images/daily/CP20180619_Bowen.png)
+![](https://i.ormos.uk/2f/06/2f0689c1adcd3e8d40e66fd63ae67213376e95dd26fa70d886601d6f36f6935d.png)
 
 Corey is a designer working on *Magic*, but during M19 set design he was one of our R&D interns. Corey was a great help to us. He designed the Deck Builder's Toolkit and designed and implemented some special playtests with inexperienced *Magic* players.
 
 **Aaron Forsythe**
 
-![](https://media.wizards.com/2018/images/daily/CP20180619_Forsythe.png)
+![](https://i.ormos.uk/f5/69/f5698090c4afa4fc14276cf570ebe2696c275e5bd6eff879d6e88a076d5a17af.png)
 
 Aaron is the senior director of *Magic* R&D, and as such is my boss's boss's boss. Aaron has a great ability to cut through to the essence of problems. He also has a really off-the-wall design sensibility and a predilection for Bat tokens. Aaron was keeping an eye on big-picture design issues for M19, and we had lots of discussions about set size, complexity, and the audiences we could serve.
 
 **Ben Hayes**
 
-![](https://media.wizards.com/2018/images/daily/CP20180619_Hayes.png)
+![](https://i.ormos.uk/a4/68/a4682944a8fb2366333145b86b01f1e709b343892ab3ed92225938db2dd95e22.png)
 
 Ben is a principle designer working on *secret projects* in R&D. Ben has lots of experience leading Set Design teams, including those for *Aether Revolt*, *Rivals of Ixalan*, and *Conspiracy: Take the Crown*, so I relied on him to help me learn the ropes in my first set design lead. Ben had to leave the team partway through because of his commitments to said *secret projects*, but he was a great mentor to me while he was on my team.
 
 **Mark Heggen**
 
-![](https://media.wizards.com/2018/images/daily/CP20180619_Heggen.png)
+![](https://i.ormos.uk/2c/51/2c513d9bc3ed7059441d2a841340f9ce4c8259511daf03df9980f8005b55192b.png)
 
 Mark is one of our product architects, who keep an eye on the big picture of how our various products relate to each other and interface with various teams that are involved in the process. They particularly work with the Brand team a lot. Mark was mostly on the team to learn about the design process to enhance his ability to do his job, but he submitted plenty of good card designs and contributed in various ways according to his strengths.
 
 **Adam Prosak**
 
-![](https://media.wizards.com/2018/images/daily/CP20180619_Prosak.png)
+![](https://i.ormos.uk/d5/7c/d57c8582ffb49ba273e0563d6e3ff2b29eda192bb0332fdc0b22d2b488667094.png)
 
 Adam is a game designer on the Play Design team. He joined the team as M19 entered the [Future Future League](/en/articles/play-design/2017/07-07-designing-hour-of-devastation-cards-to-meet-ffl-goals) (FFL), when we test the cards in our version of the future's Standard format. Adam has lead several product teams, including those for *Eternal Masters*, *Modern Masters 2017 Edition*, and *Masters 25*. Adam and I have been on each other's teams many times over the years, and we have a great rapport. I worked with Adam constantly to integrate M19 into Standard.
 
 **Yoni Skolnik**
 
-![](https://media.wizards.com/2018/images/daily/CP20180619_Skolnik.png)
+![](https://i.ormos.uk/24/54/245443d907b9c0f7d530ee28b7cdc6fafe191f024ca0261f685b2b52c383d78c.png)
 
 (Also on the Vision Design team) Yoni was nearly my partner on this project. His desk was right next to mine, so I was constantly discussing anything and everything about the set with him.
 
 **Ethan Fleischer (lead)**
 
-![](https://media.wizards.com/2018/images/daily/CP20180619_Fleischer.png)
+![](https://i.ormos.uk/73/61/73618ef8cd08d1e263b33d786bd3886cd4572df96974724a9f3e21363a27d3c2.png)
 
 (Also also on the Vision Design team) I lead both the vision and set designs, which I believe was unprecedented. This was my first time as a Set Design team lead, so I learned a lot!
 
@@ -192,7 +192,7 @@ We ran out of room in the *Dominaria* set, but I eagerly took the designs for *C
 
 Now, I don't mind telling you that the art on this card was a bit controversial. Some said it pushed too far from *Magic*'s typical style. Others loved it because it pushed the boundaries. But both sides agreed that it was the *Magic* art most likely to have appeared on a Trapper Keeper in 1988. Personally, I love it! Let's take a closer look!
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_4PCkocjXKP.jpg)
+![](https://i.ormos.uk/c5/69/c5690ed78c45dbbd291a4b5fd620deffc4844da5de00c546c33c981e8ec16666.jpg)
 
 Art by: [Alayna Danner](https://web.archive.org/web/20180619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BAlayna%5D+%5BDanner%5D)
 

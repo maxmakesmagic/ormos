@@ -71,7 +71,7 @@ Müller's on the Abzan plan today, and has been running his Rhinos up against th
 
 The Infect deck has a pretty favorable matchup against Abzan, but it's very draw- and build-dependent. A well-timed [Abrupt Decay](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay) can ruin Finkel's day. Additionally, Müller is playing additional [Lingering Souls](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) and [Path to Exile](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile), which can only increase the answer density.
 
-![](http://media.wizards.com/2015/events/ptfrf/r8_finkel_muller.jpg)  
+![](https://i.ormos.uk/4f/2e/4f2e08c72b7bb696bb1f1e6d03a7099d61aed2c0bd19df89907a5e671bcd2bf1.jpg)\
 *While Hall of Famer was an intimidating opponent, Denmark's Martin Müller was coming off of a victory from the 2014 World *Magic* Cup, and he wasn't about to let anything stand in his way of remaining on the Pro Tour.*
 
 The two held their game, waiting for the go sign from the judges. And during that time was absolute silence. They was no words from either side, and not so much as a nervous twitch.
@@ -84,7 +84,7 @@ Müller opened the game, and on his second turn murdered Finkel's [Glistener Elf
 
 This was all well and good, but Müller top-decked a [Thoughtseize](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) right away. Jon splayed his hand on the table, revealing [Distortion Strike](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distortion+Strike), [Become Immense](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Become+Immense), [Noble Hierarch](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch), [Glistener Elf](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glistener+Elf), and [Mutagenic Growth](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutagenic+Growth). Müller immediately took the only infect target left, the Elf, and stranded Finkel with very little gas. Answer #2.
 
-![](http://media.wizards.com/2015/events/ptfrf/r8_finkel.jpg)  
+![](https://i.ormos.uk/25/88/2588824560e74743b20a10ada292dfa67630f7b7376a79261c9ff9135b73b88c.jpg)\
 *While Finkel's deck in this match-up was all about questions...*
 
 Soon enough, Müller had the graveyard count for a [Tasigur, the Golden Fang](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang), and started to really pressure Finkel. That's when Finkel instituted Plan B: Attack with [Noble Hierarch](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch). The scores were 12-8 in Müller's favor, and on the face of things, the race didn't seem favorable, but if I trust in one thing, I trust in Finkel's ability to maximize the winning angle.
@@ -99,7 +99,7 @@ Haven't thwarted Finkel's attacks on each angle, Müller was easily able to take
 
 In the second game, both players had to mulligan, but both kept on six cards. Müller, wisely not keeping a hand without first-turn removal, took six damage to play [Overgrown Tomb](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Tomb) and [Dismember](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember) on Finkel's first-turn [Glistener Elf](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glistener+Elf). Answer #1. Finkel also had an [Inkmoth Nexus](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) as back-up, but right on time Müller drew [Lingering Souls](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls). Answer #2.
 
-![](http://media.wizards.com/2015/events/ptfrf/r8_muller.jpg)  
+![](https://i.ormos.uk/82/ac/82ac2b044871efa4251e0438ecbcf639714f93a5b399088cdf94107a896348a5.jpg)\
 *...Müller's deck in this match-up was all about the right answers.*
 
 Many have called that card the bane of Infect. But Finkel had the [Distortion Strike](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distortion+Strike) to sail right past any blockers, even flying ones, but again Müller had the answer with a [Tectonic Edge](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tectonic+Edge). Answer #3.

@@ -94,7 +94,7 @@ Commitment to the *gang*.
 
 Like, check out this gang:
 
-![](http://media.wizards.com/images/magic/daily/td/td255_1_cards.jpg)  
+![](https://i.ormos.uk/76/29/762908a4f4102ee1a20f2cfa335b7176e4dad5a2487038754117065e634692f5.jpg)
 
 Two of those cards were banned in multiple formats. All three of those cards, separately, at one time or another in a highly competitive game of **Magic: The Gathering**, would signal the death knell. 
 
@@ -118,7 +118,7 @@ For an Affinity deck, commitment was almost everything. At the height of the str
 
 I would like to move this discussion to a newer set of cards that perhaps beg some commitment and entertain a mite of discussion as to how Spikes like ourselves might approach them:
 
-![](http://media.wizards.com/images/magic/daily/td/td255_2_cards.jpg)  
+![](https://i.ormos.uk/4a/50/4a5019a696919fedcb1efd3568a227cc79d8b8ec0fab305e9b494cc3a2e5df45.jpg)
 
 Admit it.
 
@@ -180,7 +180,7 @@ I don't think so.
 
 Certainly you want four copies of [Festering Newt](https://web.archive.org/web/20130711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+Newt). [Festering Newt](https://web.archive.org/web/20130711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+Newt) is cheap; you can play it on turn one and sneak a couple of points in before the opponent can react. Most importantly for our engine, you need every [Festering Newt](https://web.archive.org/web/20130711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+Newt) in order to get the most out of your Cauldrons and Witches. 
 
-![](http://media.wizards.com/images/magic/daily/td/td255_newts.jpg)  
+![](https://i.ormos.uk/f2/c8/f2c8cd5604f2a4f503a260ad5c1ebc129ed53acae61c8ac7ca2f96748442b03a.jpg)
 
 How about four [Bubbling Cauldron](https://web.archive.org/web/20130711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bubbling+Cauldron)s? 
 
@@ -204,7 +204,7 @@ You've probably already guessed that this article is not—at least not wholly�
 
 I nevertheless feel that this three-card sequence is one of the more interesting Easter Eggs embedded in ***Magic** 2014*, and although many Spikes will approach the trio incredulous... stranger cards have proven big tournament winners. 
 
-![](http://media.wizards.com/images/magic/daily/td/td255_3_cards.jpg)  
+![](https://i.ormos.uk/d3/6e/d36efd47835fee57034bd59e7f82459694d23aa1b69cca4a60dc7c9f673a762e.jpg)
 
 I wanted to do a broad-idea article about fitting in—and implicitly taking out—cards, with the idea that some cards only work, or provide particular value when you *commit* to some others. [Nissa Revane](https://web.archive.org/web/20130711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa+Revane) is a good example. You'll not likely see a deck playing *any number* of [Nissa Revane](https://web.archive.org/web/20130711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa+Revane) without three or four [Nissa's Chosen](https://web.archive.org/web/20130711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Chosen). Playing any number of [Nissa](https://web.archive.org/web/20130711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa) is a five to eight card commitment, no negotiations. 
 
@@ -216,7 +216,7 @@ And as for fitting in versus popping out... you've probably noticed by now that 
 
 Disappearing entirely! 
 
-![](http://media.wizards.com/images/magic/daily/td/td255_disappearing.jpg)  
+![](https://i.ormos.uk/96/b5/96b5be7ebed93ddefde34ddbab71f2dc2c37ce6cfd7361a5aa7e5be1c430818e.jpg)
 
 Some *commitment*, I know.
 
@@ -236,16 +236,16 @@ Next Week: The Last Top Decks
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Top.jpg)
+![](https://i.ormos.uk/63/32/63329f40b4ec9bc443762265e8ab19a9a9a3f334663ee7949b9d47d704fc8085.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_LeftOfButton01.jpg)[![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Button01_Static.jpg)](https://web.archive.org/web/20130711000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_RightOfButton01.jpg)![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Middle.jpg)![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_LeftOfButton02.jpg)[![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Button02_Static.jpg)](https://web.archive.org/web/20130711000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/magic2014coreset)
-
-  
-  
-  
+![](https://i.ormos.uk/e2/67/e267cb4309b67523d26136c040a9c84772ddbc7efc2bcccaef163f5263a76ac5.jpg)[![](https://i.ormos.uk/af/74/af742e3e2559ac24cfd5c31a4919e2dd979d4529b9eedfba7ef28cdeac761d25.jpg)](https://web.archive.org/web/20130711000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)![](https://i.ormos.uk/0e/60/0e600f68496088b48ff98cee8bbe8823927afca66d04f7614342c80d3a1781d4.jpg)![](https://i.ormos.uk/bb/40/bb40de021b6748aabcd277f4ac997bb999e81525fe569cde1abceeef2ea11960.jpg)![](https://i.ormos.uk/1c/ba/1cbab1691336e5bc3382524715316a5963c77b920940cc0475783b9c1c16afc3.jpg)[![](https://i.ormos.uk/08/f6/08f6e62c26c24d5bf4a78c0d7e8f7c8bdab40137bde5f836905ebc6d85345ecc.jpg)](https://web.archive.org/web/20130711000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/magic2014coreset)
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
+  
+  
+
+  
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
 
 ![Mike Flores](https://i.ormos.uk/16/05/16053b7b64b9e7e5aa81d46a9f7443e364df99c959f8bc26ce8f2d50e0a65053.jpg)**Mike Flores**  
 [@FiveWithFlores](https://twitter.com/FiveWithFlores)  

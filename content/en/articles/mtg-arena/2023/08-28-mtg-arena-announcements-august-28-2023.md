@@ -70,13 +70,13 @@ render_recovery: []
 *   [Play with All the Cards and None of the Banned List!](#historicnoban)
 *   [Event Schedule](#schedule)
 
-[![](https://media.wizards.com/2023/images/daily/goosemother_rest_3.gif)](#goosemother) 
+[![](https://i.ormos.uk/0d/2b/0d2b6dc18af11d3cd1853683f43607b4debb28f52fb0c632a43395c18906b734.gif)](#goosemother)
 
 * * *
 
 ## Wilds of Eldraine Preorders End September 5!
 
-![Wilds of Eldraine logo](https://media.wizards.com/2023/images/daily/en_rN2rFy3zNX13.png) 
+![Wilds of Eldraine logo](https://i.ormos.uk/43/94/439499144b5b3cee8f2877a13ab45ab8b8c8edc48bfee19d8423249717f39796.png)
 
 HONK HONK! This is the last week to get in your preorders for *Wilds of Eldraine*, which launches on September 5. If you want to have your own Honk Mama (aka The Goose Mother companion included in the Hylda Play Bundle), grab the Mastery Pass plus Eriette extras, or get a fifty-pack head start on launch day, be sure to pick up these preorder bundles soon!
 
@@ -88,7 +88,7 @@ $49.99/€53.99
 
 *   Agatha's Soul Cauldron sleeve
 
-![Agatha sleeve](https://media.wizards.com/2023/images/daily/sleeve_agatha_weste4rathet.png) 
+![Agatha sleeve](https://i.ormos.uk/e4/2e/e42eaef04eda259a1a67b40dbde802b5429571badee2a7132a06663539ace8c0.png)
 
 ***Available at release (September 5)**:* 
 
@@ -108,7 +108,7 @@ $24.99/€26.99
 *   The Goose Mother companion
 *   Hylda of the Icy Crown sleeve
 
-![Hylda sleeve in MTG Arena](https://media.wizards.com/2023/images/daily/sleeve_hylda_tebrothlcr5b.png) 
+![Hylda sleeve in MTG Arena](https://i.ormos.uk/27/06/270684a88afdebe206918b21b8835e6cf82424539fd28c1d32f25a196d3c9206.png)
 
 ***Available at release (September 5)**:* 
 
@@ -128,7 +128,7 @@ $14.99/€16.49
 
 *   Eriette's Tempting Apple sleeve
 
-![Eriette sleeve in MTG Arena](https://media.wizards.com/2023/images/daily/sleeve_eriette_3lphlnuthefr.png) 
+![Eriette sleeve in MTG Arena](https://i.ormos.uk/b9/73/b9736ae2a7c0778f85447ecfc90697c1c2e56d435ec0728f8785b60c62f9cb60.png)
 
 ***Available at release (September 5)**:* 
 
@@ -140,7 +140,7 @@ $14.99/€16.49
 
 ## *Wilds of Eldraine* Streamer Event: Aug 31–Sept 1 
 
-![Streamer Event August 31–September 1](https://media.wizards.com/2023/images/daily/woe_streamer_event_drikesaq1sob.jpg) 
+![Streamer Event August 31–September 1](https://i.ormos.uk/d8/45/d845297af1d771a693e2f594b667f266375bbdfb6ec44265fb9f9620576e0210.jpg)
 
 Get your first look at gameplay from *Wilds of Eldraine* this Thursday, August 31, beginning at 10 a.m. PT (17:00 UTC) by joining some of your favorite *Magic* streamers on Twitch and YouTube!
 
@@ -152,7 +152,7 @@ After you've watched the streamer event and seen *Wilds of Eldraine* in action, 
 
 Prerelease events are super fun with goodies and *Magic* player camaraderie. The atmosphere is relaxed because no one's a *Wilds of Eldraine* expert. Everyone gets their Prerelease Pack that includes a spindown life counter and six Draft Boosters to build their deck.
 
-![](https://media.wizards.com/2023/images/daily/prerelease_pack_woe.jpg)
+![](https://i.ormos.uk/53/e6/53e637f4f37d6b41ac467f306e947f64f3e0af0640d7b1a18f8171d675ed2fe5.jpg)
 
 And then you play!
 
@@ -160,7 +160,7 @@ For a great overview of Prerelease, what to expect at the event, and deck buildi
 
 ## Earn XP for Playing *Magic* at WPN Stores in September 
 
-[![September XP WPN and MTG Arena promotion](https://media.wizards.com/2023/images/daily/wpn_september_xp_2.jpg)](/en/articles/mtg-arena/2023/08-21-earn-mtg-arena-xp-when-you-play-wpn-in-store-events-in-september) 
+[![September XP WPN and MTG Arena promotion](https://i.ormos.uk/41/76/41762bf378f17b3cade390bf4a88c94e0fe488c931e2043006bece6f14c34f11.jpg)](/en/articles/mtg-arena/2023/08-21-earn-mtg-arena-xp-when-you-play-wpn-in-store-events-in-september)
 
 You can earn up to 4,000 XP this September by playing in *Magic* events at Wizards Play Network (WPN) game stores using your Wizards Account to register! Play in events like the *Wilds of Eldraine* Prerelease, Open House, Friday Night *Magic* events, and others!
 
@@ -178,7 +178,7 @@ You can get all the details on what Renewal and rotation mean in the article [Re
 
 ## Play with All the Cards and None of the Banned List!
 
-![Historic No Banned List event in MTG Arean now until September 5](https://media.wizards.com/2023/images/daily/event_historic_nobannedlist_variant.jpg)
+![Historic No Banned List event in MTG Arean now until September 5](https://i.ormos.uk/96/13/96139774e39d3676c6ad5c7454b38bc182e24ccb9648774579375c275c5b304e.jpg)
 
 Have you ever dreamed of playing in *MTG Arena* with decks built using any cards in *MTG Arena* you want—all for no cost?
 
@@ -276,9 +276,9 @@ The August 2023 Ranked Season begins July 31 at 12:05 p.m. PT and ends on August
 *   Diamond Reward: 4 *The Lord of the Rings: Tales of Middle-earth* packs + 1,000 gold + Reprieve card style + Display of Power card style
 *   Mythic Reward: 5 *The Lord of the Rings: Tales of Middle-earth* packs + 1,000 gold + Reprieve card style + Display of Power card style
 
-![Reprieve card style](https://media.wizards.com/2023/images/daily/cardstyle_84718_reprieve.png) 
+![Reprieve card style](https://i.ormos.uk/d2/f7/d2f73ef2f1ceba083e946508bcf9bea1bc211dac2b2a0b8dee4881cf544175fb.png)
 
-![Display of Power card style](https://media.wizards.com/2023/images/daily/cardstyle_84811_displayofpower.png) 
+![Display of Power card style](https://i.ormos.uk/5d/b8/5db8e32fed1de374a934aa8bafd24d8aa38dd8b595249d742d94fd0b0862e1f2.png)
 
 ## September 2023 Ranked Season
 
@@ -291,9 +291,9 @@ The September 2023 Ranked Season begins August 31 at 12:05 p.m. PT and ends Sept
 *   Diamond Reward: 4 *Wilds of Eldraine* packs + 1,000 gold + Ego Drain card style + Regal Bunnicorn card style
 *   Mythic Reward: 5 *Wilds of Eldraine* packs + 1,000 gold + Ego Drain card style + Regal Bunnicorn card style
 
-![Ego Drain card style](https://media.wizards.com/2023/images/daily/cardstyle_woe_ego_drain.png) 
+![Ego Drain card style](https://i.ormos.uk/17/97/17971114f5b38dfc43a9b0a5583bd265d99dceda6b668ea3383f47deeb41689b.png)
 
-![Regal Bunnicorn card style](https://media.wizards.com/2023/images/daily/cardstyle_woe_regal_bunnicorn.png) 
+![Regal Bunnicorn card style](https://i.ormos.uk/79/97/79976dc29d68eb0868bb94569a32a378b7ffbf0f95d862f9041004f77e6111a7.png)
 
 * * *
 

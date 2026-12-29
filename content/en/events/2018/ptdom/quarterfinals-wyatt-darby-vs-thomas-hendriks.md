@@ -85,7 +85,7 @@ But even that didn't matter as an attack and a [Lightning Strike](https://web.ar
 
 "That was like the worst thing you could have for a bunch of turns in a row and I was still pretty close," Darby said.
 
-![](http://media.wizards.com/2018/events/ptdom/hendriksdarby.jpg)  
+![](https://i.ormos.uk/27/d3/27d37932b2745ab5512fee9b64c6c73dd89454b58ae7f60c94c6dddc6c95851c.jpg)\
 *Thomas Hendriks (left) and Wyatt Darby (right) are looking for a place in the semifinals.*
 
 # Game 2
@@ -104,7 +104,7 @@ When his turn came around, Darby sent out more burn, unlocked Hazoret, and piece
 
 "I'm that red guy," Darby said. "'Oh, how'd he get to the Top 8? Oh, I guess his list was just insane.' That's who I want to be."
 
-![](http://media.wizards.com/2018/events/ptdom/darby_qf.jpg)  
+![](https://i.ormos.uk/1d/f1/1df1ab4c86764f4a0ae6d3fc6197544bc7c6fcad2b4251d9da2298f6c431b374.jpg)\
 *Don't let the calm demeanor fool you. Darby is ready for action.*
 
 # Game 3
@@ -123,7 +123,7 @@ But it wasn't enough. Thanks to [Aethersphere Harvester](https://web.archive.org
 
 The [Glorybringer](https://web.archive.org/web/20180603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorybringer) cut down Darby's only creature, but the [Aethersphere Harvester](https://web.archive.org/web/20180603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethersphere+Harvester) wouldn't stay uncrewed for long. Darby found a willing crew and removed the [Rekindling Phoenix](https://web.archive.org/web/20180603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rekindling+Phoenix) long enough to attack for the final 3 damage.
 
-![](http://media.wizards.com/2018/events/ptdom/hendriksstare.jpg)  
+![](https://i.ormos.uk/55/aa/55aadc150f2163a4418b8b2af0dcf3bbe2d7e99ec2d4c4de739a7ef8e7eb3fb6.jpg)\
 *Hendriks had his back against the wall and hoped his draws would improve.*
 
 # Game 4
@@ -170,7 +170,7 @@ Sometimes, being "that red guy" isn't so bad.
 
 Wyatt Darby defeats Thomas Hendriks, three games to one.
 
-![](http://media.wizards.com/2018/events/ptdom/hendriksdarbyhandshake.jpg)  
+![](https://i.ormos.uk/94/a0/94a02c1c1631360135247dff7902d36b586e44a7d57cfb0366ad70edcaaae05e.jpg)\
 *Hendriks extends the hand to end his impressive Pro Tour* Dominaria *run.* 
 
 <section class="archive-deck" data-deck id="wyatt_darbymono-red_aggro">

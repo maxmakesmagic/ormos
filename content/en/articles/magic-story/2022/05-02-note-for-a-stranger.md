@@ -458,6 +458,6 @@ They share one of the coffees on the table, Saheeli saying they'll need it for t
 
 One pulls the other toward the door, leaving coins on the table behind them, entwining their hands as they do. The warrior-poet's fingertips explore an artisan's calluses as their lips gently and tentatively meet under the indigo reach of Ravnica's sky, and the two women depart the moonlight of one plane to emerge under the brilliant stars of another.
 
-![Heartbeat of Spring artwork](https://media.wizards.com/2022/images/daily/K1x1tCrdkxU1.jpg)
+![Heartbeat of Spring artwork](https://i.ormos.uk/17/8b/178b71bf1016b6b0686dee96049c175cc065fdb4397795959fbed65f9efed3d6.jpg)
 
 Heartbeat of Spring | Art by: [Peo Michie](https://web.archive.org/web/20220502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Peo%20Michie%22])

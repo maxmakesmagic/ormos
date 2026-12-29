@@ -122,7 +122,7 @@ render_recovery:
 ---
 I wrote about an exciting new combo deck built around Pyromancer Ascension [last week](/en/articles/buildingonabudget/2010/07-21-pyromancer-ascension). I knew the deck was very powerful and I played a version of it at a 296-player Pro Tour Qualifier in Edison, New Jersey. I made a few play errors in round one and lost to a Mono-Red player. I rallied and won my next seven matches in a row. I drew into Top 8 and won my quarter and semi-final matches without dropping a game. I made some play mistakes in the finals and my opponent played exceptionally well. I was a bit upset with myself over the play mistakes, but it was exciting to do so well with a deck that was originally designed for my column. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab101_caress.jpg) 
+![](https://i.ormos.uk/d8/75/d875ef1e63d0acd0223bbd65e5ffaf1be32a69125f8617eae43039db20085653.jpg)
 
   
 
@@ -144,7 +144,7 @@ Sign in Blood is one of the most underplayed cards available in today's Standard
 
 Lightning Bolt is obvious. There isn't anything quite as good. I've been shoving this in just about everything since it was reprinted last year. As it turns out, there isn't a deck that wouldn't be helped by playing a set of Lightning Bolts. It does everything you want a card to do. It kills creatures and opponents with a startling level of efficiency. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab101_3Cards1.jpg) 
+![](https://i.ormos.uk/b1/c6/b1c614ab9b55eb2807cc95a180d4a748db8dbee30b4b66992701485d2b907522.jpg)
 
   
 
@@ -198,10 +198,10 @@ If you've been lucky enough to open any Dragonskull Summits or Lavaclaw Reaches 
 
 I played a few games with the deck to see how it fared against the new Standard metagame. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab101_match1Header.jpg) 
+![](https://i.ormos.uk/0a/fd/0afdf56b64b60cca7cb1d616e79305ee8047256efb266b0fa72ae15f7e8a83dd.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab101_elspeth.jpg)
+ ![](https://i.ormos.uk/29/b4/29b42190280f2db24f1791d2ba315be7649655c58f449ab08b2af4f4723c0151.jpg)
 
 I lose the roll and keep Liliana's Caress, Megrim, Mind Rot, Akoum Refuge, and three Swamps. My opponent plays a Celestial Colonnade and passes the turn. I draw a Terminate, play my Refuge, go to 21, and pass the turn. My opponent plays an Island and passes the turn back. I draw a Blightning, cast a Liliana's Caress that gets countered by Mana Leak, then I pass the turn. My opponent plays another Celestial Colonnade and passes the turn. I draw Dark Tutelage, cast Megrim, and it resolves. I pass the turn. My opponent plays a Tectonic Edge, casts Elspeth, Knight-Errant, makes a Soldier, and passes the turn. I draw another Mind Rot, cast Mind Rot (I choose not to redirect to Elspeth from Megrim), my opponent discards two cards and goes to 16. My opponent plays a land, gives his token +3/+3 and flying and comes in for 4, casts Oblivion Ring targeting my Megrim, and passes the turn. I draw a Mountain and decided to empty my opponent's hand with the second Mind Rot, I cast Dark Tutelage and pass the turn. My opponent gives his token a pump again and attacks for another 4, putting me at 13. He passes the turn. I reveal a Lightning Bolt and draw a Liliana's Caress. I cast the Caress, and pass the turn. 
 
@@ -211,10 +211,10 @@ My opponent attacks with the single token and makes another one. I reveal Lilian
 
   
 
-![](http://media.wizards.com/images/magic/daily/boab/boab101_match2Header.jpg) 
+![](https://i.ormos.uk/f1/53/f153d1b450ccc0b83a099aa76bc5e184f975e506c1bb8c3f5b7b0e23996760a1.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab101_fauna.jpg)
+ ![](https://i.ormos.uk/1b/ff/1bff82cd2886603cce8f6f7982fbd596e79563042d346af42c07f67c5f377c47.jpg)
 
 I win the roll and keep Swamp, Mountain, Terramorphic Expanse, Mind Rot, Megrim, Terminate, Lightning Bolt. I play the Terramorphic Expanse and pass the turn. My opponent plays a Raging Ravine and passes the turn back. I pop my Expanse for a Swamp on his end step. I draw Blightning, play my Mountain, and pass the turn. My opponent plays a land and casts Fauna Shaman, I Terminate it at end of turn. I draw a Liliana's Caress, cast Megrim, and pass the turn. My opponent plays a Knight of the Reliquary and passes the turn back. I draw a Swamp, cast Liliana's Caress, cast Terminate on the Knight, and pass the turn. My opponent casts another Knight of the Reliquary and passes the turn. 
 
@@ -224,10 +224,10 @@ I draw a Lightning Bolt then cast Mind Rot—dealing my opponent 8. I Lightning 
 
   
 
-![](http://media.wizards.com/images/magic/daily/boab/boab101_match3Header.jpg) 
+![](https://i.ormos.uk/98/27/9827f458cd1275f9557ad5a656acaaf6acaf14b9e9d65a57b49ed04fcaa7e36d.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab101_pyro.jpg)
+ ![](https://i.ormos.uk/08/a0/08a066eed9c6c04a3668deb8f494fcf6cf320a99903568d4ff4d9b88b1fb1af8.jpg)
 
 I lose the roll and keep Swamp, Swamp, Mountain, Mountain, Mountain, Blightning, Blightning. My opponent casts a Ponder, shuffles his library, and passes the turn. I draw a Dark Tutelage, play a Swamp, and pass the turn. My opponent casts a See Beyond and passes the turn again. I draw a Liliana's Caress, cast it, and pass the turn. My opponent casts a Pyromancer Ascension and a Ponder to put a counter on the Ascension. I draw a Mind Rot, cast Blightning—dealing my opponent 7 damage—and pass the turn. My opponent casts a Call to Mind returning Ponder and casts Ponder getting a second counter on the Ascension before he passes the turn. I draw a Terminate, cast another Blightning, my opponent goes down to 6, and I pass the turn. My opponent plays his fifth land, casts Time Warp, takes two extra turns, and starts his next turn. He casts a Preordain and copies it. He then casts another Preordain and copies that. Then he casts a See Beyond and copies it. He begins his next turn and casts another Time Warp for two extra turns. During his next turn he casts Foresee and copies it. He then casts a Call to Mind and I concede to his infinite turns. 
 

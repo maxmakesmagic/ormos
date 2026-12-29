@@ -151,7 +151,7 @@ Taufik Indrakesuma, Grand Prix Manila 2010 finalist, is employing the same princ
 
 "At the eleventh hour, I was seriously contemplating cutting the fourth [Snapcaster Mage](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) for the third [Spreading Seas](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Seas)—that's how much I value that card. But in the end, I figured if my secondary plan was to beat down with 2/1s, I probably shouldn't cut the best 2/1 from the deck, and I feel you need the two [Pestermite](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite)s to reliably threaten the combo."
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_D2_Indrakesuma.jpg)  
+![](https://i.ormos.uk/e9/47/e94776cc2bb8311fc3d2ea8e9b3ccd0cf61efd6a6d4db9d6da4c3a4094d5232d.jpg)\
 *Taufik Indrakesuma* 
 
 But adding a card means something must be removed. "[Electrolyze](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrolyze) was an easy cut since it is *terrible* in this current metagame." Elaborating further, "it's not even good against [Collected Company](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) decks—you [Electrolyze](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrolyze), they cast [Collected Company](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) in response, and you lose." 

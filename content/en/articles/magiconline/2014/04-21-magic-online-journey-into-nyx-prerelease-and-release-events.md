@@ -65,7 +65,7 @@ render_recovery: []
 
 ![](https://i.ormos.uk/a5/2d/a52dc76d3b9ef3dbca633292dcce6f245b9037a7876de2d2361f6e556e4ac160.jpg) 
 
-![](http://media.wizards.com/images/magic/tcg/products/jou/jou_expsym.jpg) 
+![](https://i.ormos.uk/99/be/99be1de355502312486e3716fef1f41b714aa5a6040477d54d984b52020260cd.jpg)
 
 Magic Online *Journey into Nyx*  
 Prerelease and Release Key Dates 

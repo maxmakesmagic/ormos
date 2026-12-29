@@ -99,7 +99,7 @@ Last week's poll makes one thing clear:
 
 Giving the gift of **Magic** is a generous thing. It had been some time since I sat down with a totally fresh player, one who hadn't yet played trading card games or their derivatives. Meet Bill.
 
-![](http://media.wizards.com/images/magic/daily/sf/stf173_01_Bill-1.jpg)  
+![](https://i.ormos.uk/07/fa/07faa4337625e8b831c3e390c0b56d3b6259d713a37c36fa5b2442a4ff023504.jpg)
 
 Bill is a great guy, not because of anything **Magic**-related (well, not yet anyway), but because he's a friendly face I work with. While I work closely with him, it's mostly remote; he lives a few hundred miles away from Washington DC in the hinterlands of Connecticut. As a back-in-the-day **Dungeons amp; Dragons** player and former comic book aficionado, Bill and I share similar interests. Fantasy novels and comic book movies, general gaming and its associated culture, and always honest hockey discussions are the things we usually fill our mutual free time with.
 
@@ -136,11 +136,11 @@ They quickly became:
 
 Playing with hands revealed let me explain the concept of taking a mulligan to draw a new hand with one less card, and why you would do that (if you can't play anything, for example). Our games were fortunate in that they moved in ways that were exciting. Bill had first-turn [Llanowar Elves](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) followed by a second-turn [Rampant Growth](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth), leading to a third-turn [Stampeding Rhino](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stampeding+Rhino).
 
-![](http://media.wizards.com/images/magic/daily/sf/stf173_02_Turn-4.jpg)  
+![](https://i.ormos.uk/86/f6/86f6d12b148b78b49fbac0449bf9b8c401154a476c60c16abf0f4a56d723fb8a.jpg)
 
 My turns were a sluggish [Island](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island), [Island](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island), [Azure Mage](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azure+Mage) as I drew nothing that looked like a land. Bill's deck also let him appreciate the power of the words "destroy" on cards.
 
-![](http://media.wizards.com/images/magic/daily/sf/stf173_03_Slimed.jpg)  
+![](https://i.ormos.uk/41/4f/414f6bd09763f17ff3e419a3823087cecac2f148caa5953f2928821c45e4a431.jpg)
 
 When Bill drew [Acidic Slime](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime) for the turn he paused, but didn't need to be told that destroying my [Island](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) was the sharp decision.
 
@@ -150,7 +150,7 @@ When Bill drew [Acidic Slime](https://web.archive.org/web/20111213000000/https:/
 
 And so I did just that by attacking into his [Acidic Slime](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime) with my [Azure Mage](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azure+Mage)s. He didn't block as he had [Overrun](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun), something that under normal circumstances I wouldn't know he had. The [Swamp](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) I drew that turn let me introduce how "combat tricks" work, with [Stampeding Rhino](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stampeding+Rhino) taking the fall.
 
-![](http://media.wizards.com/images/magic/daily/sf/stf173_04_Defense.jpg)  
+![](https://i.ormos.uk/24/22/242241d0b8986b90a791bd67e3c06501f9d3f260ab7d539ad64e0f390f2d3d1e.jpg)
 
 Bill used a second [Rampant Growth](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth) to grab a third [Forest](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), turning on his [Overrun](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun). With a second [Doom Blade](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) already in hand, I cast [Ponder](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder) to see yet a third copy of the removal spell, another [Swamp](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp), and a [Devouring Swarm](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devouring+Swarm). I chose to draw the land and keep a [Doom Blade](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) on top before crashing in again. At this point we were tied at 12 life each.
 
@@ -160,7 +160,7 @@ He liked that plan, especially because my plan was not going to turn out very we
 
 Bill's [Lightning Elemental](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Elemental) forced the second [Doom Blade](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) out, and a [Garruk's Companion](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%27s+Companion) drew the third, but Bill still had plenty of creatures coming. By the time I could muster a third creature ([Warpath Ghoul](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warpath+Ghoul)), Bill's [Overrun](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun) for 14 points of trample-enhanced attacking were more than enough to take me out.
 
-![](http://media.wizards.com/images/magic/daily/sf/stf173_05_Overrun.jpg)  
+![](https://i.ormos.uk/ff/f2/fff2e4587ae7ad2b04a6587be19c30878a719905f6e4e7fe98c36ffb9dcdd82d.jpg)
 
 To recap, a fairly straightforward game walked Bill through some very complicated things:
 
@@ -179,21 +179,21 @@ Bill was standing alone.
 
 I chose to go first this time, and moved quickly to assemble [Crown of Empires](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crown+of+Empires), [Scepter of Empires](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scepter+of+Empires), and [Azure Mage](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azure+Mage). Bill started quick—another first turn [Llanowar Elves](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves)—but didn't have another play right away after casting [Rampant Growth](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth) for a [Forest](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest).
 
-![](http://media.wizards.com/images/magic/daily/sf/stf173_06_The-Lead.jpg)  
+![](https://i.ormos.uk/da/85/da858387cab781300a8cb28e42d828732dadaa8b3e015db10b903108a10106af.jpg)
 
 Of course, as soon as I think I'm in the clear, Bill rips [Stampeding Rhino](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stampeding+Rhino), [Vastwood Gorger](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vastwood+Gorger), and [Arachnus Spinner](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arachnus+Spinner) in back-to-back-to-back turns.
 
-![](http://media.wizards.com/images/magic/daily/sf/stf173_07_Spinner.jpg)  
+![](https://i.ormos.uk/f3/c0/f3c0d9bd7f98f0157789d02a78c25d9e295422276a36a52c7d16aba838b3bf0d.jpg)
 
 It's funny how just a card or two can make someone smile. This idea goes both ways, too. While Bill was facing me down with a fierce array of all things huge, I had a plan at hand. Drawing an extra card through [Azure Mage](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azure+Mage) set up things for me.
 
-![](http://media.wizards.com/images/magic/daily/sf/stf173_08_Control.jpg)  
+![](https://i.ormos.uk/47/a1/47a19b3184e163043fe97c7276896eec0c91aa40fd2504d8892e9f75fc6d3ad2.jpg)
 
 I began to introduce some of the metagame aspects of **Magic**. I described his deck as a "ramp" deck, named after [Rampant Growth](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth)–type cards. He made extra mana, extra early, and dropped the biggest guys in town. My deck is characterized as a "control" deck, where I find your weakness and take control of the game.
 
 [Frost Breath](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Breath) and [Doom Blade](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) took care of Bill's combat step for the moment, and he could only follow up with an [Arachnus Web](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arachnus+Web) on my [Azure Mage](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azure+Mage). I untapped and cast my own haymaker: [Rune-Scarred Demon](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rune-Scarred+Demon).
 
-![](http://media.wizards.com/images/magic/daily/sf/stf173_09_Demon.jpg)  
+![](https://i.ormos.uk/ed/2a/ed2a88952a04459f363cbc5fb2739a00b9973a98bfeb14aee4244b594f4588a7.jpg)
 
 I didn't tell him what I went and found, but after he checked my duo of [Scepter of Empires](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scepter+of+Empires) and [Crown of Empires](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crown+of+Empires), he took a wild guess that I had added [Throne of Empires](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Throne+of+Empires) to my hand. Fortunately for him, an [Acidic Slime](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime) was the reply, taking the Crown to the graveyard.
 
@@ -201,7 +201,7 @@ I congratulated him on the good play as I cast the matching Throne. It was time 
 
 He was bluffing! My Demon slayed the [Vastwood Gorger](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vastwood+Gorger), and I dropped to a still-kicking 7 life. Thanks to some hard work by [Scepter of Empires](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scepter+of+Empires), I dropped him to 12, attacked with my Demon, and cast [Doom Blade](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) on his Rhino.
 
-![](http://media.wizards.com/images/magic/daily/sf/stf173_10_Token.jpg)  
+![](https://i.ormos.uk/9c/b7/9cb79b1a87ed6d9064c699d4f90d19f01c031adb1d91be198483297038b76de4.jpg)
 
 With the [Throne of Empires](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Throne+of+Empires) producing a token to stop his Great Sword-wielding [Llanowar Elves](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves), my Demon sailed through for the final 6 points.
 
@@ -209,7 +209,7 @@ Bill seemed to fall instinctively into the pattern so many of us do: peek at wha
 
 It was a [Mountain](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain). With the [Fireball](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) in his hand, he would have been able to reach for the critical 7 life I had left.
 
-![](http://media.wizards.com/images/magic/daily/sf/stf173_11_One-More.jpg)  
+![](https://i.ormos.uk/00/15/001582f0c5bc6e446f5d0b00497101d1c1a55aa70279d60c97974577e6fb51ad.jpg)
 
 Bill missed his chance to grab a [Mountain](https://web.archive.org/web/20111213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain). If he had, I would have been toast. Despite taking a loss, Bill was quote positive about the whole experience. In his own words:
 

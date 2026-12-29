@@ -71,7 +71,7 @@ Standard has gone through quite the rollercoaster lately, and not just because o
 
 # A Cat-astrophe Strikes
 
-![](http://media.wizards.com/2017/images/daily/TD20170503_Guardian.png)
+![](https://i.ormos.uk/b1/4f/b14fbf1961b34cc746963a100dedd37f7dfa1ba8cc26886b5d856fd4cf5c4b4c.png)
 
 We do have to talk about the elephant (Cat) in the room. The de-facto best deck in the format, Copy Cat, just got hit hard. The banning of [Felidar Guardian](https://web.archive.org/web/20170503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Felidar+Guardian) means that this deck certainly lost ground, and in some senses, ceases to exist altogether. While I do think that the combo element leaving means the deck needs to be rebuilt, that's not the end of the story for some parts of it. Here's what a Saheeli deck looked like pre-ban:
 

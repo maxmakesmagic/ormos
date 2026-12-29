@@ -67,6 +67,6 @@ It's time for the second part [Dark Discoveries](https://web.archive.org/web/201
 
 [](https://web.archive.org/web/20110916054039/http://www.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/142a)
 
-[![](http://media.wizards.com/images/magic/daily/features/feature142w_thumb.jpg)](https://web.archive.org/web/20110916054039/http://www.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/142a) 
+[![](https://i.ormos.uk/86/5c/865c67e2dd6cf9b34e12f054a467ef57a38180062f2d22fadeab240ff9fdacaa.jpg)](https://web.archive.org/web/20110916054039/http://www.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/142a)
 
 [](https://web.archive.org/web/20110916054039/http://www.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/142a)

@@ -146,4 +146,4 @@ Stark is currently 2-0 in his first draft of the day, bringing his total record 
 </div>
 </section>
 
-![](http://media.wizards.com/2018/events/gpsac18/2018_GPSAC_BenStarkMonoUMill.jpg)
+![](https://i.ormos.uk/ad/f6/adf6f9b1df32258e336d79e485d7aa8c281326f9311d15015b1666407b076b63.jpg)

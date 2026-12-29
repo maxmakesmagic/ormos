@@ -78,7 +78,7 @@ But Legacy is a format with too many powerful cards to be locked out by one deck
 
 # Masters at Work
 
-![](http://media.wizards.com/2017/events/gplou17/GP_LOU17_Lossett.jpg)  
+![](https://i.ormos.uk/1b/65/1b65ae3506cc910b572cc78fd37997ae45ddde3a4795c76461ff18ae80e10f7d.jpg)\
 *Joe Lossett is widely viewed as the authority on Miracles – can he repeat his Top 8 performance from Grand Prix Columbus?*
 
 Legacy is a format unlike any other. Players competing this weekend will routinely be seen casting the same cards they casted 15 or 20 years ago. The format is truly a display of *Magic's* history, and – while new cards like Leovold or [Recruiter of the Guard](https://web.archive.org/web/20170107000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recruiter+of+the+Guard) can certainly make an impact — players can play the same deck for a long time.

@@ -57,7 +57,7 @@ It was a battle of the multi-colored decks when Lars Rosengren of Germany took o
   
  In a format where the discussion so far has been which two colored streamlined archetype is the strongest, the finalists were running four- (Vergoni) or even five-colored (Rosengren) green based decks. It would be interesting to see wether Rosengren's five copies of [Tribal Flames](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribal+Flames) could beat Vergoni's three [Arrest](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest), two [Helium Squirter](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helium+Squirter), [Mirran Crusader](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirran+Crusader) and [Pelakka Wurm](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pelakka+Wurm).
 
-![](http://media.wizards.com/2015/events/gputr15/finals_vergoni.jpg)  
+![](https://i.ormos.uk/f6/16/f616043dd0e96dbb298abcd554ecc477fef14647f0a89c37a430d17cd56c8bab.jpg)\
 *Davide Vergoni*
 
 ”Gewinnst du?,” Lars German friends asked him as he shuffled up for the first game.
@@ -70,7 +70,7 @@ Rosengren followed in true five-colored fashion, and cast [Matca Rioters](https:
 
 Rosengren was suddenly left without any threats, but he did have a hand full of removal spells in [Tribal Flames](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribal+Flames), [Fiery Fall](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Fall), and even a [Vengeful Rebirth](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengeful+Rebirth) to get one of them back eventually.
 
-![](http://media.wizards.com/2015/events/gputr15/finals_rosengren.jpg)  
+![](https://i.ormos.uk/36/f7/36f7a0eefd49cf5112d994cdd3d3e662d427cd6c885dc82fcda409f102b7763f.jpg)\
 *Lars Rosengren*
 
 [Helium Squirter](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helium+Squirter) was Vergoni's first lamb to the slaughter of red removal. A [Blinding Souleater](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Souleater) his second. And it wasn't until he hit seven mana to cast his third threat that Lars Rosengren looked to be anything but in control with his red removal plan. The creature? [Pelakka Wurm](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pelakka+Wurm). Not only did it gain the Italian seven lives, but it was also out of reach for both [Fiery Fall](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Fall) and [Tribal Flames](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribal+Flames). And should Rosengren kill it, Vergoni would get to draw a card in the process.
@@ -79,7 +79,7 @@ Rosengren chose to take seven damage from the Wurm before feeling forced to use 
 
 A third [Tribal Flames](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribal+Flames) took out the [Scute Mob](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scute+Mob), and Rosengren had found another Marca Rioters to try and get back on the offense. But Vergoni calmly untapped, cast his third [Arrest](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest) on the Rioters and summoned a 5/5 [Skyreach Manta](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyreach+Manta).
 
-![](http://media.wizards.com/2015/events/gputr15/finals_rosengren_vergoni.jpg)*Lars Rosengren and Davide Vergoni*
+![](https://i.ormos.uk/1b/ac/1bac46eb129ca3bf1731ac06fe1e904e402093f5874b062ba813057871d132fa.jpg)*Lars Rosengren and Davide Vergoni*
 
 [Fiery Fall](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Fall) took out the Mantra, and Rosengren surely hoped that he had now removed the last of the Italians threat, if only for a turn or two.
 
@@ -91,7 +91,7 @@ Vergoni again untapped stone-faced, not giving away any hints on whether he was 
   
  Roseberg's first seven cards had nothing but Mountains for mana, which prompted an instant mulligan. Verdani, still looking cool as a cucumber kept his seven.
 
-![](http://media.wizards.com/2015/events/gputr15/finals_vergoni_trophy.jpg)  
+![](https://i.ormos.uk/ee/8e/ee8e02b0673d2c9d62ba01c707aaa02f4f689d95d745c57eedf81ec23b14585d.jpg)\
 *Davide Vergoni Celebreates his Grand Prix Utrecht Championship*
 
 Six cards looked better for Rosenberg, and they were off.  

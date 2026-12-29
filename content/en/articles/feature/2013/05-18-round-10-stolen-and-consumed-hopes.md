@@ -75,7 +75,7 @@ After a difficult draft, Duke ended up with a rare-laden deck which he used to d
 
 "Yeah," confirmed Duke, a Grand Prix winner himself. "I've watched you for a long time, though. I'm a big fan."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r10_duke_saito.jpg)  
+![](https://i.ormos.uk/fd/ab/fdabf79e92d898a7cee6832c5da0671752dbbdcf9617a64f59b9751e22209c58.jpg)\
 *Reid Duke and Tomoharo Saito got a chance to play against each other for the first time, with Duke leaving the match ahead 2-1.* 
 
  
@@ -84,7 +84,7 @@ Duke rode his rares to victory over the course of the match, but it wasn't alway
 
 The first of Duke's rares to make an appearance came into play early in the first game where one of his two [Abrupt Decay](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay)s teamed up with [Treasured Find](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasured+Find) to hold off Saito's early aggression. Saito's Rakdos deck had provided him creatures on turns two and three, but they never got to attack once. The delay afforded by the Arupt Decays was enough to allow Duke to land [Consuming Aberration](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consuming+Aberration), [Desecration Demon](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon), and [Stolen Identity](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stolen+Identity) on consecutive turns. Any one of those would not have been enough to stave off Saito, who had managed to deal 9 damage to Duke over the course of the game with his [Lobber Crew](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lobber+Crew), putting him preilously low. The combination of them, however, took away all of Saito's outs.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r10_duke.jpg)  
+![](https://i.ormos.uk/2c/8f/2c8f919660c7803541e437001a1f939ec07e5c16b49838d9dacbb45af4fada26.jpg)\
 *Duke's deck has a plethora of powerful rares, including some monstrous Dimir cards.* 
 
  
@@ -95,7 +95,7 @@ The third game featured yet another bomb rare that swung the game early for Duke
 
 Saito did manage to steal a game from Duke using a [Civic Saber](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Civic+Saber) on a [Rakdos Ragemutt](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Ragemutt) to act as an effective Abyss every turn, but Duke was still almost able to pull it out thanks to the power of his rares.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r10_saito.jpg)  
+![](https://i.ormos.uk/90/94/90945d90babcb40e4ba2f5f0afee8893666fdf696d2d4161f73c7f7e8fcd12b3.jpg)\
 *While Saito was able to steal one game with his aggressive Draft deck, it was not enough to take the match.* 
 
  

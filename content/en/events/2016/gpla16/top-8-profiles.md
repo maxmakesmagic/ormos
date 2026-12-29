@@ -79,7 +79,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 
 * * *
 
-### ![](http://media.wizards.com/2016/events/gpla16/t8_brown2.jpg)Ethan Brown
+### ![](https://i.ormos.uk/e4/fd/e4fdd0ac8f0aaf11eac93e19f585cd2b2b7d4750668ef43dffe4c008b628522a.jpg)Ethan Brown
 
 **Age:** 13
 

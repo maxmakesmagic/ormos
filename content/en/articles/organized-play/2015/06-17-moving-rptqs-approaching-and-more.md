@@ -78,7 +78,7 @@ In addition to that, my weekly Viewing Guide—which has run on Fridays—will b
 
 # Regionals Approaching!
 
-![](http://media.wizards.com/2015/images/daily/Logo_RPTQ.png)
+![](https://i.ormos.uk/4c/29/4c2990aa06ae21f230876dff98ab58282385a4ce0ceae6c4b66330b3e01b47a0.png)
 
 [Regional Pro Tour Qualifiers](https://web.archive.org/web/20150617000000/http://magic.wizards.com/en/protour/rptqmil15) for Pro Tour *Battle for Zendikar* are fast approaching. The format for next weekend's RPTQs is *Dragons of Tarkir* Sealed Deck. So if you're going, brush up on your Limited skills and get ready! The Top 4 finishers of any RPTQ with 128 or fewer players gets a [travel award](https://web.archive.org/web/20150617000000/http://magic.wizards.com/en/content/travel-award-faq) and an invitation to compete at [Pro Tour *Battle for Zendikar*](https://web.archive.org/web/20150617000000/http://magic.wizards.com/en/protour/bfz), which takes place October 16–18.
 
@@ -92,13 +92,13 @@ That said, you *can* see the art for these exclusive items next Friday! And if y
 
 # Grand Prix Approaching!
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Copenhagen-Black%202.png)
+![](https://i.ormos.uk/9a/f5/9af5692bb3c2652b5b9ffa1765a7105b199d764096f8ecdea90c2ad2d111609c.png)
 
 While North America got its taste of Modern fun last weekend at Grand Prix Charlotte, Europe gets its chance with [Grand Prix Copenhagen](https://web.archive.org/web/20150617000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-copenhagen-2015) this weekend. As of four days ago, there were only 600 seats remaining in this Grand Prix main event, so if you want your seat in the two-day Modern bonanza—as well as your [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20150617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker) playmat—sign up now!
 
 > * * *
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Providence-Black%202.png)
+![](https://i.ormos.uk/9a/90/9a908b8c730ea91006ccfe6988e7d0dd901f15f6b526f1ddaff84a3fed1528ad.png)
 
 Meanwhile, North America gets some Standard goodness with the main event at [Grand Prix Providence](https://web.archive.org/web/20150617000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-providence-2015) this weekend. As diverse as Standard is right now, you certainly don't want to miss this one if you're looking for a weekend of *Magic*, right? So sign up now and maybe we'll see you in Providence this weekend!
 

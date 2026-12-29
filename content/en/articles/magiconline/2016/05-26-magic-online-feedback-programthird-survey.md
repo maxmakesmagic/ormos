@@ -78,9 +78,9 @@ We ran two surveys last year, one for Prerelease Events and one for Leagues, and
 
 Only three Leagues were available when we ran the Leagues survey: Standard, Modern, and Pauper. In that survey, we asked how well these Leagues met your needs. Here were a couple results:
 
-![](http://media.wizards.com/2016/mtgo/survey_article_img_1.png)
+![](https://i.ormos.uk/2d/f7/2df718f115c198db7a7f184f4111b89362c71d07dea2d02022002637a6e4015a.png)
 
-![](http://media.wizards.com/2016/mtgo/survey_article_img_2.png)
+![](https://i.ormos.uk/df/bc/dfbc8c955295460f346916fae318ef7a2923ffb1a3bd279563718c16cbe56bbe.png)
 
 We have expanded our league offerings to additional formats with Sealed Deck Leagues. There are now competitive and friendly Leagues for both Standard and Modern. We've also added a Legacy League.
 

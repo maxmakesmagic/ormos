@@ -90,7 +90,7 @@ Meanwhile, today I'm going to focus on some things that are just a tiny bit less
 
 You know, the actual nuts and bolts of what we're all going to be living and breathing for three days as a tumultuous season comes to a close. And for those of you who want to know all about Silver pros, World *Magic* Cup races, and why Joel Larsson will likely earn a slot at the World Championship even if it isn't a Top European slot...I'll see *you* tomorrow.
 
-![Abandon Reason](http://media.wizards.com/2016/images/daily/cardart_EMN_Abandon-Reason.jpg)
+![Abandon Reason](https://i.ormos.uk/2a/a1/2aa1353edad734e9ecde30a415394846dc116afa7d4233baa794ba8e1d863d38.jpg)
 
 [Abandon Reason](https://web.archive.org/web/20160801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abandon+Reason) | Art by [Josh Hass](https://web.archive.org/web/20160801000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bJosh%5d+%5bHass%5d)
 
@@ -132,7 +132,7 @@ Whoever wins the final becomes the Pro Tour *Eldritch Moon* Champion. Simple!
 
 *Eldritch Moon* is a small set following on from *Shadows over Innistrad*. In the past, that would have meant we could, with reasonable reliability, predict that the Draft format wouldn't change hugely. However, not only are we drafting *Eldritch Moon* first, we're drafting two packs of *Eldritch Moon* before we get to that solitary *SOI* booster. So what is Draft going to look like? It's hard to say, but there are a few things that are already apparent. First of all, the fundamental plans of the color pairs have not shifted with the addition of *Eldritch Moon*. Red-green, for example, is still going to feature Werewolves, although the likes of [Ulvenwald Abomination](https://web.archive.org/web/20160801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulvenwald+Abomination), [Conduit of Emrakul](https://web.archive.org/web/20160801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conduit+of+Emrakul), and [Erupting Dreadwolf](https://web.archive.org/web/20160801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erupting+Dreadwolf) all have more than a whiff of Eldrazi about them. If white-blue is your thing, you're going to hope to open [Selfless Spirit](https://web.archive.org/web/20160801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selfless+Spirit) and then find lots more Spirits to go with it. As for Humans, they continue to be the basis of the green-white deck, with a smattering of whatever Equipment is on hand in order to combat the increasingly horrific forces arrayed against them.
 
-![Stitcher's Graft](http://media.wizards.com/2016/images/daily/cardart_EMN_Stitchers-Graft.jpg)
+![Stitcher's Graft](https://i.ormos.uk/21/2f/212f26c8c083b4a09d20cc6e7e659628b3da79536ec47c40847e1089dd1a0de3.jpg)
 
 [Stitcher's Graft](https://web.archive.org/web/20160801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stitcher%27s+Graft) | Art by [Josh Hass](https://web.archive.org/web/20160801000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bJosh%5d+%5bHass%5d)
 
@@ -163,7 +163,7 @@ So who has your back when it comes to keeping you on top of all the action in Sy
 
 Over on the text side of the operation, a trio of seasoned writers will keep you up to speed. Marc Calderaro, Ray Walkinshaw, and Chapman Sim have a ton of experience between them, and their insights are always worth reading. Blake Rasmussen, Mike Rosenberg, and Chris Gleeson are your content managers and editors, while Trick Jarrett and Nate Price take care of our social media output.
 
-![Press for Answers](http://media.wizards.com/2016/images/daily/cardart_SOI_Press-for-Answers.jpg)
+![Press for Answers](https://i.ormos.uk/5d/5f/5d5f426774cf4ac0d628b40951fd3e5cef0c0dda22b0a4c24bac2e740df78b14.jpg)
 
 [Press for Answers](https://web.archive.org/web/20160801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Press+for+Answers) | Art by [Steve Prescott](https://web.archive.org/web/20160801000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bSteve%5d+%5bPrescott%5d)
 

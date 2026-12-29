@@ -144,7 +144,7 @@ My favorite thing about this card is how the backside sets up future copies of t
 
 * * *
 
-![Torrent Sculptor](https://media.wizards.com/2021/images/daily/c4rd4r7_Torrent-Sculptor.jpg)
+![Torrent Sculptor](https://i.ormos.uk/a5/aa/a5aa00bdbf351f1ebaa1bf2fe6330a579769ec812d1e2384bdeb05311da142c7.jpg)
 
 Torrent Sculptor | Art by: [Slawomir Maniak](https://web.archive.org/web/20210325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Slawomir%20Maniak%22%5D)
 

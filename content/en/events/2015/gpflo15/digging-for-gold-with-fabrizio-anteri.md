@@ -64,7 +64,7 @@ Although he began putting in many more hours this year and was testing together 
 
 I wanted to know whether it was hard for him to stay motivated when he's attending the Grand Prix these days. "It's not affecting me too much. Last year was just unreal. I did well in eight out of ten Grand Prix. I had a win rate of 70% at GP, which means I was among the five most successful players in the world," said Anteri. "But I'm still doing well enough this year, so I'm not upset about it."
 
-![](http://media.wizards.com/2015/events/gpflo15/GPFLO15_anteri.jpg)
+![](https://i.ormos.uk/64/be/64bed242751e62e8c988508f7f5223e5b04cec1d48f74535ba4a2d88781f6e0a.jpg)
 
 # Goals at the Beginning of the Season
 

@@ -93,7 +93,7 @@ The problem for those of us who love some multiplayer is that the ability is onl
 
 Now things get tricky. You have attacked and the Jeskai Infiltrator has dealt combat damage to a player. You exile the Jeskai Infiltrator and the top card of your library, face-down. Now shuffle them and put them face-down, untapped, into play under your control.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/cardart_byl5mxc9m3.jpg)
+![](https://i.ormos.uk/ba/ad/baad770a85a55438aee40e1291380c407dfda89e8d05c31f17655ef29fc76ee8.jpg)
 
 Art by [Cynthia Sheppard](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Cynthia%20Sheppard%22%5d)
 

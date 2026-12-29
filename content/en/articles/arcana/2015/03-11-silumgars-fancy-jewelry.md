@@ -75,17 +75,17 @@ If you don't know what I'm referring to, then this Arcana is for you. And if you
 
 You see, Silumgar is a cruel master, and a bit proud as well. And one of his most prized possessions is one you might recognize.
 
-![](http://media.wizards.com/2015/images/daily/cardart_CrPRLk43ga.jpg)
+![](https://i.ormos.uk/6b/4d/6b4ddfe1b92a71c9defe8073580bc9dbac48c3bcbdebd8aa6b6ac6450be9423e.jpg)
 
 Dragonlord Silumgar | Art by [Steven Belledin](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&&method=visual&&action=advanced&&artist=%5B%22Steven+Belledin%22%5D)
 
 Do you see it? Let's look a little closer…
 
-![](http://media.wizards.com/2015/images/daily/Zoomed_912UAJho6r.jpg)
+![](https://i.ormos.uk/6e/22/6e223bc1feeb104fd663146f5e601112abad0500211236ce404927c5662d1aba.jpg)
 
 Let me give you a hint. Look familiar?
 
-![](http://media.wizards.com/2015/images/daily/cardart_tasigurthegoldenfang.jpg)
+![](https://i.ormos.uk/45/f6/45f6f090d0e677c68937c99f4353883048c9b31f17fee20744db64a003277ede.jpg)
 
 [Tasigur, the Golden Fang](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang) | Art by [Chris Rahn](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&&method=visual&&action=advanced&&artist=%5B%22Chris+Rahn%22%5D)
 

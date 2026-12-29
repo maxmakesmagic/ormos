@@ -62,31 +62,31 @@ The largest group of travelers were those staying at Costa Rican Miguel Gatica�
 
 However, there were some other travelers who had adventures more than fit to print. The most interesting was the journey of Hall of Famer Frank Karsten teaming with mtgMintCard members Chapman Sim, Huang Hao-Shan, Yam Wing Chun, others like Minh Nguygen, Tanner Lear, and a few more to be named later for the sake of storytelling.
 
-![](http://media.wizards.com/2016/events/gpcos16/Frank-Karsten-and-Chapman-Sim,-travel-buddies.jpg)  
+![](https://i.ormos.uk/ea/05/ea0573f52712530d2a26839807b0174f2fe427bba81971f843c7ff573acf0a7e.jpg)\
 *Frank Karsten and Chapman Sim, travel buddies*
 
 Karsten, planner extraordinaire, got some friends on board and planned a classic Costa Rican itinerary—volcanoes, rainforests, waterfalls, toucans landing on you, the works. But the companions hit a speed bump when they realized none of them could drive. This was a problem for their plan next Monday to drive out to Monteverde Cloud Forest and see some volcanoes along the way.
 
 After a few days of hemming and hawing, Sim got a text while at lunch with Yam. Sim turned to Yam and said, “We found a driver.” Yam was happy and asked who it was. Sim replied, “Oh no one you know. He just won seven Pro Tours, no big deal.” And it hit Yam.
 
-![](http://media.wizards.com/2016/events/gpcos16/German-Juggernaut,-chauffeur.jpg)  
+![](https://i.ormos.uk/0f/89/0f89578eb6e048a0bf1fab97066b799e474e0e87863d8884925cec452469c4d1.jpg)\
 *German Juggernaut, chauffeur*
 
 “Wait, Kai Budde is driving us around?!” So in with the group came Kai, and Hall of Famer Ben Rubin joined shortly after. So this rag-tag group has been gallivanting across Costa Rica together. Though this did make the Round 4 match between Huang and Kai a bit sad, it’s been wonderful.
 
-![](http://media.wizards.com/2016/events/gpcos16/Frank-Karsten-is-testing-the-waters.jpg)  
+![](https://i.ormos.uk/ed/da/edda317c197aa679125ab33bb71b6877694551f7d2469fdde71a784952fe9774.jpg)\
 *Frank Karsten testing the water.*
 
 (And “water-full,” as Sim insists the photo below is Frank Karsten nearly falling in a river right near a waterfall. Karsten denies it fully.)
 
-![](http://media.wizards.com/2016/events/gpcos16/Frank-Karsten---is-that-about-to-be-a-fall.jpg)  
+![](https://i.ormos.uk/8e/ff/8effa2c48c4cff0aee22434dd8537bfd2236759f03cf555a426682b656abce2d.jpg)\
 *Frank Karsten – is that a fall?*
 
 Craig Wescoe used this as an opportunity to do the things he couldn’t fit in last time around in 2012. He made a beeline for Manuel Antonio National Park. He’s filling in the gaps from four years ago, and doing the things he fell in love with all over again.
 
 For many of the big names here, this trip is barely about the Grand Prix at all. Karsten, tenth-ranked Sam Black, and many others have said to me, “If I scrub out, that means one more day in Costa Rica!” Almost everyone has back-up plans in place for that potential extra day. This is the same logic East West Bowl’s Eric Severson used. Even though a paid flight to the Pro Tour in Sydney is on the line for him, he’s here vacationing with his significant other. And she’s been hoping that Severson doesn’t make the second day, even though they have a good week here afterwards.
 
-![](http://media.wizards.com/2016/events/gpcos16/Jillian-Leigh-and-Eric-Severson-already-in-vacation-mode.jpg)  
+![](https://i.ormos.uk/15/40/154015c42b1101698f943ea2a5686fd27b31baea2e9c5bd75bdd3738b8ec8d6c.jpg)\
 *Jillian Leigh and Eric Severson already in vacation mode*
 
 There’s so much you can do with an extra day in Costa Rica, and plenty of pros have considered the possibility. However, honestly, I don’t think I want to know what the Gatica crew would do with more time. I’ll leave it to y’alls imagination.
@@ -95,7 +95,7 @@ But that “basically vacation” sentiment is not universally true. Chapman Sim
 
 Because though the competition is fierce, it’s more play than work here. I mean, did you see Tyler Barnett and Grand Prix Detroit winner Ralph Betesh in swim trunks? They were both actually doing pretty well, but were taking dips in the pool between rounds. Oh, you didn’t? Here’s a quick shot, grabbed on the fly.
 
-![](http://media.wizards.com/2016/events/gpcos16/Tyler-Burnett-and-Ralph-Betesh-on-the-way-to-the-pool.jpg)  
+![](https://i.ormos.uk/51/a7/51a70e4197bc5176b449a75b44b5a686827361ca9d80f013deca664a82dd89a1.jpg)\
 *Just caught Tyler Barnett and Ralph Betesh on the way to the pool*
 
 It’s easy to call this “Pro Tour Costa Rica,” but that’s really a misnomer. How the Pros treat Pro Tours, and how they are treating this Grand Prix are miles apart. And Pascal Maynard’s [viscous sunburned skin](/en/events/2016/gpcos16/the-dream-grand-prix-locale) is living proof.

@@ -74,7 +74,7 @@ Now, let's jump ahead to something taking place a little later in the spring.
 
 It's hard to believe we're less than two months away from [*Modern Masters* Weekend](https://web.archive.org/web/20150408000000/http://magic.wizards.com/modernmastersweekend), a global celebration of modern *Magic* featuring three very special Grand Prix at the end of May. Featuring *Modern Masters 2015 Edition* Limited, some iconic artist line-ups, and a *lot* to do across three or four days, these events are expected to have some incredible turn-outs, and we've got a couple of big updates surrounding these three events.
 
-![](http://media.wizards.com/2015/images/daily/GP_City_LasVegas.png)
+![](https://i.ormos.uk/05/93/0593cb3ce68f59fad49a25be52e52f6a6d00c035d3387bab167b525a1ce35146.png)
 
 First up is [Grand Prix Las Vegas](https://web.archive.org/web/20150408000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-las-vegas-2015), an event with some history with *Modern Masters* already thanks to 2013's earth-shattering turnout of 4,492 players. Given that the number of players pre-registered for the next GP in Vegas is at 3,900 as I write this, it's starting to look like the last Grand Prix Vegas may get lapped by the time festivities begin.
 
@@ -84,13 +84,13 @@ In addition to a robust schedule of side events, Grand Prix Las Vegas has a hist
 
 Oh, and if you're still on the fence about coming to this event, remember that [ChannelFireball's Registration Rewards](http://www.grandprixvegas.com/registration_rewards) offer a good reason to reserve your spot early. And if that's not enough, every person who plays in Grand Prix Las Vegas will receive a copy of one of these bad-boys.
 
-![](http://media.wizards.com/2015/images/daily/LSV_Token.png)
+![](https://i.ormos.uk/ae/d0/aed0124e2430dcc5c93f5a88a96a1ade70a334182622eb999afb24162d96b22a.png)
 
 Yes, everyone, that *is* the likeness of Hall of Famer Luis Scott-Vargas, sporting a look that [many who tuned in to the 2012 World Magic Cup coverage may recall](https://youtu.be/Kc6s9aUjqqY). He'll also be signing each token that goes out to main event participants. I wish him best of luck on avoiding any hand cramps while doing that.
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/GP_City_Utrecht.png)
+![](https://i.ormos.uk/92/5c/925c7fb10045c1dac8ad66342112d429a951c942e312bc795fb2b586954b0ba0.png)
 
 However, *Modern Masters* Weekend is a GLOBAL celebration of modern *Magic*, and Europe will be part of that with [Grand Prix Utrecht](https://web.archive.org/web/20150408000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-utrecht-2015). As of April 3, over 1,900 players have pre-registered for this momentous Grand Prix, meaning this Grand Prix main event is nearly 40% sold out!
 
@@ -100,7 +100,7 @@ The Grand Prix Utrecht [side event schedule](http://tournamentcenter.eu/sides) i
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/GP_City_Chiba.png)
+![](https://i.ormos.uk/29/3d/293d18c802fd4727c5e88caa46cbc5e020c2ca5ccd1e486c597ef6b0d09f47a2.png)
 
 Completing this global tour of *Modern Masters* Weekend GPs is Grand Prix Chiba, taking place May 29–31. With a maximum main event player capacity of 4,000, this event is sure to fill up with registrations fast.
 
@@ -114,15 +114,15 @@ However, there may still be a chance that a few seats open up due to cancellatio
 
 Looking for even more reasons to attend one of the three Grand Prix taking place during *Modern Masters* Weekend? Then check out one of the three event-exclusive playmats you can get simply be being a part of *Magic* history and competing in the main event of one of these GPs!
 
-![](http://media.wizards.com/2015/images/daily/Mat_MTG_GP_LasVegas.png)
+![](https://i.ormos.uk/c1/2a/c12a974a95b661733e090a5ff61177f987e57adf138717eeff507e131cd99adc.png)
 
 *Grand Prix Las Vegas 2015 Playmat*
 
-![](http://media.wizards.com/2015/images/daily/Mat_MTG_GP_Utrecht.png)
+![](https://i.ormos.uk/fd/d4/fdd4d1eb20e51a4555b6940d261223278c030a872a66fb2d5bf86db40dde06a8.png)
 
 *Grand Prix Utrecht 2015 Playmat*
 
-![](http://media.wizards.com/2015/images/daily/2_Mat_MTG_GP_Chiba.png)
+![](https://i.ormos.uk/d5/29/d52916ed4e86e0dcb7ff9dc1fe0f8f6e7fda2657a23ac5e0945667fc2a0d8517.png)
 
 *Grand Prix Chiba 2015 Playmat*
 

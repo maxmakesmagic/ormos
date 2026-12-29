@@ -98,7 +98,7 @@ The idea behind skirmish was that we wanted there to be a battle between you and
 
 The Skirmish token had a tiny "game board" on it showing a field of combat. When you performed one of the stated conditions, you advanced on the field toward the opponent's side. If you advanced enough, you won the skirmish. You would do this because there was a payout for winning, a generated effect. Skirmish went through a lot of variations with a lot of different advancement conditions and a lot of different payouts.
 
-![Dreadhorde Invasion](https://media.wizards.com/2019/images/daily/cardart_WAR_Dreadhorde-Invasion.jpg)
+![Dreadhorde Invasion](https://i.ormos.uk/2d/42/2d42bc83764c81bbed95313047be443193450a438b7b0da4c93bf0a37ef2d607.jpg)
 
 Dreadhorde Invasion | Art by: [Stanton Feng](https://web.archive.org/web/20190415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Stanton%20Feng%22%5D)
 
@@ -128,7 +128,7 @@ The idea I was very obsessed with was capturing the sense of the Eternals being 
 
 This feedback led to the earliest version of the amass mechanic, Army creature tokens. Here's how they worked. Amass (originally called "conscript" in design) was a keyword action that could generate Army creature tokens. The mechanic had a number with it to tell you how many tokens it generated. The Army creature tokens were 1/1 with the ability "you can't attack or block unless all Army creature tokens you control that are able to attack or block do so." The idea was that these creature tokens were an army and had to work together. If one of them attacked, they all had to attack (save any with summoning sickness, as they couldn't attack). If one of them blocked, they all had to block (although they could choose to block whatever creature they liked if the opponent attacked with more than one creature).
 
-![Invade the City](https://media.wizards.com/2019/images/daily/cardart_WAR_Invade-the-City.jpg)
+![Invade the City](https://i.ormos.uk/d9/06/d906aef215010bac9ad2c4e5aae194b06fa046d43c3d33bda37240c78a6b86d9.jpg)
 
 Invade the City | Art by: [Sung Choi](https://web.archive.org/web/20190415000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Sung%20Choi%22%5D)
 

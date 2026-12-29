@@ -158,7 +158,7 @@ Yukuhiro might not have won the Pro Tour today, but he certainly won all our hea
 
 # The Ballad of Salvatto
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-ffeat-champion.jpg)  
+![](https://i.ormos.uk/a9/5b/a95b6320271fabbf94fc24b25cab961303e83995ad9607570e10cc5aad909fb6.jpg)\
 *Luis Salvatto, Pro Tour *Rivals of Ixalan* Champion* 
 
 The story of team Hareruya Latin member Luis Salvatto didn't start anywhere close to the Top 8. In many ways that story parallels the rise of the Lantern Control deck he piloted to the championship title.

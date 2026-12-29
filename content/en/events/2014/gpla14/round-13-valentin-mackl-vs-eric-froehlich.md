@@ -76,7 +76,7 @@ Even if Froehlich could remove one, there would still be a giant beater right ne
 
 Mackl's sideboard doesn't change as drastically against Jeskai as in some other match-ups, but it adds some more cards that hope to outlast the opponent (that strategy seems a little more like Abzan to me). However, Froehlich's plan, once the [Mantis Rider](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider)s hit play, is to nug the opponent little by little. Two Riders from Froehlich were removed with a [Banishing Light](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banishing+Light) and [Chained to the Rocks](https://web.archive.org/web/20141019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chained+to+the+Rocks), but not after hitting Mackl down to 10. This was well within burn range—if only he could live that long. 
 
-![](http://media.wizards.com/2014/events/gpla14/R13%20Mackl.jpg)
+![](https://i.ormos.uk/69/69/696907ecf8589be7ec79c90fb0fe1548afd6f23b8718729e191fc6cfae417f4e.jpg)
 
 *Valentin Mackl* 
 

@@ -85,7 +85,7 @@ Here is what artist Jason Felix was sent to create this piece:
 
 This is the completed work that Jason created:
 
-![Shadowed Caravel](https://media.wizards.com/2017/images/daily/c4rd4r7_e2Gr730b5s.jpg)
+![Shadowed Caravel](https://i.ormos.uk/ec/b7/ecb70937ea069d3224673d09678113d1c4ab73565376eae5ef352408696db1b0.jpg)
 
 Shadowed Caravel | Art by [Jason Felix](https://web.archive.org/web/20170914000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Felix%22%5d)
 

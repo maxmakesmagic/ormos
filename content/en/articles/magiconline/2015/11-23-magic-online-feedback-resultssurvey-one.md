@@ -74,31 +74,31 @@ Hello! Brandon here, reporting the results from the first survey in the [new Fee
 
 The first question asked players to rate how the *Battle for Zendikar* Prerelease went for them. This is an important baseline question; before we start considering changes, we want to know how players feel about the current state of affairs.
 
-![How would you rate the Battle for Zendikar Prerelease on Magic Online overall?](http://media.wizards.com/2015/mtgo/BFZOverall.jpg)
+![How would you rate the Battle for Zendikar Prerelease on Magic Online overall?](https://i.ormos.uk/73/5e/735e9ec2100fc208ea078396e733ac5733ece55499599f6d8db1d80146a214fd.jpg)
 
 While I want those orange and pink sections to be even larger, it's very useful to know that almost 60% of you are happy with Prerelease events. Now we can dig into the nitty-gritty of Prerelease events to investigate where we can make more specific changes.
 
 The *Battle for Zendikar* Prerelease was different from those of the last several years, in that players were not required to purchase a special Prerelease item. Instead, players could directly enter into events with either tickets or Play Points. Though this was done to mirror paper Prerelease events, we definitely wanted to know if this change was a positive one for players.
 
-![For this prerelease, you were not required to purchase a special prerelease item. how did this affect your experience?](http://media.wizards.com/2015/mtgo/SpecialPrerelease.jpg)
+![For this prerelease, you were not required to purchase a special prerelease item. how did this affect your experience?](https://i.ormos.uk/15/4d/154d31e1e7a3d041c48803e9f9433f16be1a0c89c34cbe239085a9d8fd9422b5.jpg)
 
 Awesome! Glad to know that for almost 80% of you, this change made Prereleases better. Let's move on to the next two questions, which asked about preferred deck building times for Prerelease events.
 
-![What is the optimal deck building time for Prerelease Sealed events?](http://media.wizards.com/2015/mtgo/OptimalSealed.jpg)
+![What is the optimal deck building time for Prerelease Sealed events?](https://i.ormos.uk/75/74/7574f02558c8c8c95498c749caadca6d512c13e80097148b6570655963dc9392.jpg)
 
-![What is the optimal deck building time for Prerelease Draft events?](http://media.wizards.com/2015/mtgo/OptimalDraft.jpg)
+![What is the optimal deck building time for Prerelease Draft events?](https://i.ormos.uk/3f/7a/3f7aa7b762d1b52d1c4f51e772bd39c4c8b4f032da248b2649a91bcfde906aa9.jpg)
 
 No strong consensus on these questions, but your answers give us some areas to explore further. Prior to this survey, I suspected that more experienced players would prefer shorter build times and newer players would prefer longer build times. However, this theory was proved to be wrong! We saw no correlation between these answers and how long players said they had been playing *Magic Online*. More investigation is needed on our end. In a similar vein, the next question asked for preferred round lengths for Prerelease events.
 
-![What is the optimal round length for Prerelease events?](http://media.wizards.com/2015/mtgo/optimalPrerelease.jpg)
+![What is the optimal round length for Prerelease events?](https://i.ormos.uk/bb/fe/bbfe98709e61c4567f74acb0033ab698875d744e7743856c8d2a81b2e07e7e40.jpg)
 
 Here we have a clearer winner in what players prefer. Before the survey, this was a change we suspected we would not make, but we wanted to be able to let players weigh in. We'll keep this option in mind, but we're glad to see that the majority of players prefer the way events are currently set up.
 
 The last two questions looked more in depth at different aspects of Prerelease events. These are critical questions that let us judge how to set up events based on what players most enjoy about Prerelease events.
 
-![How important are the following to you in a Magic Online Prerelease?](http://media.wizards.com/2015/mtgo/How%20Important.jpg)
+![How important are the following to you in a Magic Online Prerelease?](https://i.ormos.uk/09/a7/09a723dca0211cadcc85a6b8f4c8f1ee1650c5f7a63090846b096ce1a0cbf6bd.jpg)
 
-![Please rate Magic Online Prerelease events on the following:](http://media.wizards.com/2015/mtgo/Please%20Rate.jpg)
+![Please rate Magic Online Prerelease events on the following:](https://i.ormos.uk/84/cc/84cc70bbd6c5bce7517c56eb6ccb5344ccdb4fd1399d28e50ea84dc7cb27bc2c.jpg)
 
 The first thing that strikes me here is the feedback on avatars—it's clear these are missing the mark for many of you. I see a real opportunity to find alternative incentives for participation in Prerelease events that more players would find rewarding.
 

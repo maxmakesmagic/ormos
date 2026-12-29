@@ -61,7 +61,7 @@ render_recovery:
 ---
 After fourteen rounds of intense competition, the field of 24 has boiled down to just four. After watching Brian Braun-Duin demolish Shota Yasooka in the first semifinals, all the attention has shifted to this match, a showdown between the Draft Master and the Constructed Master. The victor will advance to the finals and battle against Braun-Duin for the immortal title of 2016 *Magic* World Champion.
 
-![](http://media.wizards.com/2016/events/2016wc/WC-20160904-396.jpg)  
+![](https://i.ormos.uk/08/9b/089b5a463d621b5d2c11f918a8cfc6db514d849365ddddbc1b1d4af3e1f15939.jpg)\
 *Márcio Carvalho (left) and Oliver Tiu had fought long and hard to advance to the Top 4 from a field of the best 24 players in the world.*
 
 Now that the Draft rounds were over, it would seem like Tiu had the upper hand—being the Constructed Master and all. The matchup leaned in his favor, not only because of his staggering statistics but also because Turbo Emrakul could go over the top against Bant Company.
@@ -104,7 +104,7 @@ The lack of blockers was a golden window of opportunity for Carvalho to fully ta
 
 Things were certainly looking good for Carvalho, and it looked like things were spiraling out of control for Tiu. With Tiu down to 9 life and facing a 4/3 [Tireless Tracker](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker), 3/3 [Duskwatch Recruiter](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskwatch+Recruiter), and 2/3 [Reflector Mage](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage), all Carvalho had to do was tap down [Primal Druid](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Druid) with Tamiyo's -2 ability and clinch the first pre-sideboarded game.
 
-![](http://media.wizards.com/2016/events/2016wc/WC-20160904-449.jpg)  
+![](https://i.ormos.uk/67/30/673043305711f92349ff1cb19e5fbc809713ec5fd04f63d8385275193c42bcc9.jpg)\
 *Carvalho held off Oliver's Tiu to claim victory in Game 1.*
 
 Things did not work out very well for Tiu in Game 1, but the outlook seemed a little better now that he was on the play. Kicking off with [Jace, Vryn's Prodigy](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy) and [Nissa's Pilgrimage](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Pilgrimage), he found himself under pressure from [Noose Constrictor](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noose+Constrictor) and [Tireless Tracker](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker). Carvalho did not have white mana, so it appeared he was behind, but he also didn't know that Tiu's hand contained only lands and two awkward Emrakuls he couldn't cast.
@@ -117,7 +117,7 @@ Thereafter, Tiu popped [Vessel of Nascency](https://web.archive.org/web/20160904
 
 Topdecking another [Traverse the Ulvenwald](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traverse+the+Ulvenwald) thereafter, Tiu searched up his final copy of [Emrakul, the Promised End](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End) and whittled Carvalho's board down with a suicidal attack. Carvalho now had two creatures against Tiu's nine. After confirming that no card in his deck could save him, Carvalho scooped up his cards and reached for the sideboard.
 
-![](http://media.wizards.com/2016/events/2016wc/WC-20160904-428.jpg)  
+![](https://i.ormos.uk/7f/2a/7f2a25bf4e536dbaddf2a94dab48cc4c470272dd7db326c3cb13a5b76476924c.jpg)\
 *Tiu equalized the match with a Game 2 win.*
 
 Being land-light at the start of Game 3, Tiu popped [Traverse the Ulvenwald](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traverse+the+Ulvenwald) for an Island. He soon faced [Krallenhorde Howler](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krallenhorde+Howler) because Carvalho passed his third turn, representing [Spell Queller](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller). Tiu played around it, declining to cast [Pilgrim's Eye](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pilgrim%27s+Eye). To keep up the pressure, Carvalho flashed in [Spell Queller](https://web.archive.org/web/20160904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller) anyway and the attacks brought Tiu down to 13.
@@ -134,7 +134,7 @@ Three combat steps later, Carvalho put himself through to face Brian Braun-Duin 
 
 **Márcio Carvalho defeated Oliver Tiu 3–1 to advance to the finals!**
 
-![](http://media.wizards.com/2016/events/2016wc/WC-20160904-610.jpg)  
+![](https://i.ormos.uk/5a/da/5ada6331523d9fbfba479654e1d8dea40f0397252ef4ee7f5971dea89cc48318.jpg)\
 *Márcio Carvalho basks in euphoria, having survived past Oliver Tiu to reach the final match.*
 
 <section class="archive-deck" data-deck id="mrcio_carvalhos_bant_company">

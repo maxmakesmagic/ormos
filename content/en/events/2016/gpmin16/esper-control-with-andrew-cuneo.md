@@ -63,7 +63,7 @@ Andrew Cuneo, who is widely regarded amongst his peers as one of the best in-gam
 
 As I canvassed the field in round four, I was excited to see him demolishing Sam Black in the feature match area with an interesting Esper Control deck. I decided to chat with Cuneo about his deck, why he played it, and what he feels the good and bad matchups are.
 
-![](http://media.wizards.com/2016/events/gpmin16/gpmin16_wub-control_cuneo.jpg)  
+![](https://i.ormos.uk/4b/02/4b02d63e8c859aa8dc7628688aedd306d44837d2d5fee92c1bab14443de95bd5.jpg)\
 *Andrew Cuneo*
 
 I asked why Cuneo chose to play Esper control.

@@ -68,7 +68,7 @@ A Focus on Playing
 
 Leagues have two primary goals: reduce the amount of time it takes for players to participate in competitive *Magic Online* and let players play on their own schedules. To this end, Leagues do not follow the round structure of other tournaments. Instead, when you are ready to battle in your League, you'll just click the Play Next Game button and we'll match you with your next opponent right away. For this paradigm to work, however, we need to make sure we're finding player matches quickly, so we're leveraging the size of our player population to facilitate faster matchmaking. Let's look more closely at what we are doing.
 
-![](http://media.wizards.com/2015/mtgo/11-19-2014_img_1.Jpg)
+![](https://i.ormos.uk/6d/24/6d249423e8e98137551d8e729e580b58d2ddb5f302e86467ec1b05fa95f95350.jpg)
 
 [Roar of Challenge](https://web.archive.org/web/20141119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar+of+Challenge) | Art by [Viktor Titov](https://web.archive.org/web/20141119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Viktor%20Titov%22%5D)
 

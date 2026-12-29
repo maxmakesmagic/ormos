@@ -50,7 +50,7 @@ Chapman Sim is constantly traveling for *Magic*. A native of Singapore, Sim work
 
 Botis completely ran over Sim in the first game. There was virtually no chance of recovery as an army of evasive creatures backed up by strong removal spells sealed the deal.
 
-![](http://media.wizards.com/2015/events/gpmex15/qf-botis.jpg)
+![](https://i.ormos.uk/93/e4/93e4e59278d09c3402f4a35a820b8d3e2c584ac467feefdcb1f473d09d1ffba1.jpg)
 
 The second game was more interesting. Sim and Botis traded blows in the early turns. Sim was attacking on the ground with Morphs and [Highland Game](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Highland+Game) while Botis took to the skies with [Lotus Path Djinn](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Path+Djinn) and [Shockmaw Dragon](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shockmaw+Dragon). The game was tight race.
 
@@ -66,7 +66,7 @@ Botis’s side of the table was much more impressive.
 
 Botis set himself up to attack for lethal with a dashing [Goblin Heelcutter](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Heelcutter), but Sim had other plans. Sim’s second [Dragonscale Boon](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonscale+Boon) untapped [Kin-Tree Warden](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kin-Tree+Warden) and gobbled up the Heelcutter, giving Sim enough power on the table to steal the game.
 
-![](http://media.wizards.com/2015/events/gpmex15/qf-sim.jpg)
+![](https://i.ormos.uk/09/56/0956197792137dd6fd37be0e9f1ae018054d2f2eb0b802be7485f1c4f85fb6ef.jpg)
 
 **Chapman Sim defeats Juan Carlos Botis in three games to advance to the semifinals!**
 

@@ -76,7 +76,7 @@ The Top 8 competitors at Game Day receive the incredibly cool [Yahenni's Experti
 
 And finally, the winner of each Game Day will receive a champion's playmat featuring the artwork from [Ajani Unyielding](https://web.archive.org/web/20170209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Unyielding).
 
-![](http://media.wizards.com/2016/images/daily/gWnvJjSCcp.png)
+![](https://i.ormos.uk/a5/fa/a5facca67450c6060c29bdcd3a24303ae1a381ad1bd0e69fbb92afeda0c577c3.png)
 
 Looking for a few resources on what to play this weekend? Pro Tour *Aether Revolt* has some options for you. Take a look through last weekend's decklists and build your favorite deck to bring to battle!
 
@@ -94,6 +94,6 @@ Well, that's no longer true. I'm happy to say that Legion Supplies, the crew tha
 
 The [MTG Pro Shop](http://mtgproshop.com/) lets you order the cool non-playmat stuff you see at the Pro Tour's merch booth, such as the Torch of Defiance line of gear.
 
-![](http://media.wizards.com/2016/images/daily/OP20160920_Chandra_Defiance.png)
+![](https://i.ormos.uk/04/95/04950c1543671a4e9d177cf1ca4cee7119d71b717b53d4c91003240d210066d5.png)
 
 There is, of course, a whole lot more there than that. I recommend checking out the Pro Shop and seeing what tickles your interests. More items will be coming as they debut at upcoming Pro Tours, so keep your eyes peeled on this column usually two weeks before Pro Tours to get a preview of what will be at the Pro Tour merch booth and what you'll eventually find in the Pro Shop during the big Pro Tour weekend!

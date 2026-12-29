@@ -96,7 +96,7 @@ In the first game Wilson had [Mardu Hateblade](https://web.archive.org/web/20141
 
 Paulo started on the aggressive path himself, while Wilson was playing catch-up. But Wilson's playdate was cut short by a sad tourist, [Sorin, Solemn Visitor](https://web.archive.org/web/20141103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%2C+Solemn+Visitor). It came down and pumped the team and stopped Wilson's plans in their tracks.
 
-![](http://media.wizards.com/2014/events/gpnas14/gpnash_finals_nass-wilson.jpg)
+![](https://i.ormos.uk/0d/66/0d6606c0891b6ce2dc92a47db391568db6995beeae582b98b3228e74efaef75f.jpg)
 
 The second game was a knock-down, drag-out, crazy-town slug fest. Wilson played more for the long game here with two [Abzan Battle Priest](https://web.archive.org/web/20141103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Battle+Priest), and started pumping them up. Paulo had big blockers, and Wilson needed a way to break through.
 
@@ -108,7 +108,7 @@ Wilson got on a plan of "Load up on Flyers and Skip the Ground." He cast [Sultai
 
 Wilson had successfully gummed up the ground, and was hitting for four damage each turn (after killing off the Sorin). But the ground game was tenuous at best. Maybe if he had a red mana to unmorph his Ponyback Rider, and maybe if he had just a touch more life he could feel more secure, but that wasn't happening. And when Paulo cast a [Dutiful Return](https://web.archive.org/web/20141103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dutiful+Return) to return some flyers, Wilson wasn't dealing damage quickly enough.
 
-![](http://media.wizards.com/2014/events/gpnas14/gpnash_finals_wilson_team_talk.jpg)
+![](https://i.ormos.uk/7e/68/7e6865136c733ae3e1bc702c784ebb88cbdab40bcd2124a08f8a979d4e99697a.jpg)
 
 Jesse Hampton, who had been watching the other match, looked at the board and said, "This is crazy." Even Matt Nass, who was deep in a complex game of his own (more on that later), chimed in, "This is still Game 2, right?" The best keeper of time was the [Swarm of Bloodflies](https://web.archive.org/web/20141103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swarm+of+Bloodflies) that from various deaths was now around a 13/13; it was still held back to block.
 
@@ -140,7 +140,7 @@ When Matt Nass looked at his hand for the final game, he must have thought he ha
 
 But early on Nass made a fatal mistake that could've cost him everything.
 
-![](http://media.wizards.com/2014/events/gpnas14/gpnash_finals_martell_team_talk.jpg)
+![](https://i.ormos.uk/3a/40/3a40beda91ef048e2133a39764c3283f3dad03577790f2e0ef7cd5f7025c1a19.jpg)
 
 Martell attacked with a [Mer-Ek Nightblade](https://web.archive.org/web/20141103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mer-Ek+Nightblade) and a 3/3 morph into the two face-down Flocks. Nass basically snap-double-blocked the Nightblade as Jesse Hampton yelled: "Matt! He has Dragonscale!" The [Dragonscale Boon](https://web.archive.org/web/20141103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonscale+Boon) made the Nightblade a 4/5 and untapped it. Not only did it eat both morphs, but after combat Martell used his last mana to outlast the orc assassin, making it a permanent 5/6. Nass sunk into his chair.
 
@@ -156,7 +156,7 @@ A [Sultai Scavenger](https://web.archive.org/web/20141103000000/https://gatherer
 
 And as Santa always said: Ask and you shall receive. Off the top of library, like magic, came the [Icy Blast](https://web.archive.org/web/20141103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Blast). Hampton basically went ballistic and starting saying, "Do it; Kill him; Kill him." That's exactly what Matt Nass did.
 
-![](http://media.wizards.com/2014/events/gpnas14/gpnash_finals_icy-blast.jpg)
+![](https://i.ormos.uk/f3/24/f3240dcceadc49bd6ae7a5986d106c28510b9a4d3fe7d3e89af5784d7fde4555.jpg)
 
 From the throes of sure victory, from the clutches of sure defeat, Matt Nass ran the gamut emotions in the final game of his match. He had not only won his match, but the match for his entire team!
 

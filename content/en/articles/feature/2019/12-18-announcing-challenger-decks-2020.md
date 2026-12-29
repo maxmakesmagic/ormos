@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Forged out of proven, powerful strategies in Standard, Challenger Decks are perfect starting points for anyone wanting to jump into events at their [local game store](https://web.archive.org/web/20191218000000/https://locator.wizards.com/)—and we're releasing another set of four in 2020!
 
-![Challenger Deck 2020 logo](https://media.wizards.com/2019/images/daily/1DOWNpBBVv.png)
+![Challenger Deck 2020 logo](https://i.ormos.uk/fe/57/fe57aa233d2c2c2931abf9fd37ec2f42d8eeeb361fd1834241cd097142aa63df.png)
 
 For the uninitiated, Challenger Decks are individual, 75-card decks geared toward Standard play for the Friday Night *Magic* player. Each deck comes with a 60-card main deck and 15-card sideboard and is intended to be playable and competitive at a local level right out of the box. All cards will have been previously printed in Standard and are Standard-legal.
 

@@ -91,13 +91,13 @@ But what comes as a much bigger surprise are the cards he played alongside the �
 
 “I didn’t like my pool much, so I just went for it – and I only lost two games all day," he said, unable to hold back a grin.
 
-![](http://media.wizards.com/2018/events/gpmin18/GP_Minn18_QuinnFun.JPG)
+![](https://i.ormos.uk/f8/95/f8952b61685b2cf2ca2ad9b0a53349327251294d7d756dbff9132535fae4d5e7.jpg)
 
 # Sights and Sounds of the Grand Prix
 
 It’s said often, but Grand Prix are something unique to everyone who attends – and for many it’s about more than just the main event. And there was little this weekend to top this.
 
-![](http://media.wizards.com/2018/events/gpmin18/GP_Minn18_Cosplay1.JPG)
+![](https://i.ormos.uk/e7/40/e74047327fbe93691250aa2106e84f307955da5d83009171a085c6c74f2d3826.jpg)
 
 The incredible [Shalai, Voice of Plenty](https://web.archive.org/web/20180729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shalai%2C+Voice+of+Plenty) cosplay by [@Nissacosplay](https://twitter.com/nissacosplay?lang=en) lit up the room, with fully extendable and retractable winds controlled by her blade.
 
@@ -107,7 +107,7 @@ The incredible [Shalai, Voice of Plenty](https://web.archive.org/web/20180729000
 
 Of course, some attendees just really wanted to play Commander.
 
-![](http://media.wizards.com/2018/events/gpmin18/GP_Minn18_LFGEDH.JPG)
+![](https://i.ormos.uk/22/3f/223fa8664fc2e7d0bda205437e0f93fa50d7be1caa6785188c7450136aba7639.jpg)
 
 # What Makes an Undefeated Deck?
 

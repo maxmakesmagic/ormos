@@ -213,7 +213,7 @@ Make it to Gold, and you're invited to every Pro Tour for the following season. 
 
 That's a lot of big names at risk of falling off the Pro Tour circuit. Good luck to them all.
 
-![Aven of Enduring Hope](http://media.wizards.com/2017/images/daily/cardart_HOU_Aven-of-Enduring-Hope.jpg)
+![Aven of Enduring Hope](https://i.ormos.uk/12/f9/12f93c1eead5967dc7a32e8f9062431f1d4f81b3245a9f46f2f346536183b53e.jpg)
 
 [Aven of Enduring Hope](https://web.archive.org/web/20170724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+of+Enduring+Hope) | Art by [James Ryman](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22James+Ryman%22%5d)
 

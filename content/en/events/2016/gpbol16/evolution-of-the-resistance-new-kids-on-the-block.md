@@ -141,7 +141,7 @@ We already explored how some players were trying to beat the Eldrazi [yesterday]
 </div>
 </section>
 
-![](http://media.wizards.com/2016/events/gpbol16/Leszek-Luty.jpg)  
+![](https://i.ormos.uk/9e/21/9e213a6a5ede8ea81d284a90d6696c832d51c2422f4124be8f21ac251f4091c5.jpg)\
 *Leszek Luty*
 
 It has become common knowledge that [Ensnaring Bridge](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge) is a pretty good foil to the lumbering Eldrazi. The artifact is commonly seen in Lantern Control or in the sideboard of Affinity, but Leszek Luty exploited it in another strategy: 8-Rack, the deck that overloads on discard spells and ultimately wins with [The Rack](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Rack) or [Shrieking Affliction](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrieking+Affliction).
@@ -222,7 +222,7 @@ When asked about his record against Eldrazi decks, he answered that he had playe
 </div>
 </section>
 
-![](http://media.wizards.com/2016/events/gpbol16/Nils-Gutierrez-Von-Porat.jpg)  
+![](https://i.ormos.uk/2e/60/2e607f1b92f0b22c30af8e6733587a61c8b70cd067bddd87aba94f241657f700.jpg)\
 *Nils Gutierrez Von Porat*
 
 Enchantments are a weak point of the Eldrazi decks, as they typically have no way to remove them. Creatures are not that big of an issue thanks to [Path to Exile](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile), [Kozilek's Return](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Return), and/or [Dismember](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember), but enchantments are a more problematic card type. Nils Gutierrez Von Porat capitalized on that with a combo deck featuring not only [Pyromancer Ascension](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension) but also [Jeskai Ascendancy](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy). Cards like [Path to Exile](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) and [Gitaxian Probe](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe) fuel the enchantments, and the deck eventually wins by attacking with a huge [Fatestitcher](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatestitcher).
@@ -307,7 +307,7 @@ Enchantments are a weak point of the Eldrazi decks, as they typically have no wa
 </div>
 </section>
 
-![](http://media.wizards.com/2016/events/gpbol16/Jacob-Sorensen.jpg)  
+![](https://i.ormos.uk/22/ac/22ac6654ff738c1eae82e63b41830ca4a2c636f66e72010f90256efdd6231cb0.jpg)\
 *Jacob Sorensen*
 
 [Living End](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End) is a good way to sweep a board infested by a bunch of Eldrazi creatures, no matter how big they are. While Jacob Sorensen isn't the only player on [Living End](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End) today, he has the relatively unique addition of [Blood Moon](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) to his main deck. Especially with [Simian Spirit Guide](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simian+Spirit+Guide), he can shut down [Eldrazi Temple](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Temple) and [Eye of Ugin](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin) before they enable a discounted [Thought-Knot Seer](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer) or [Reality Smasher](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Smasher).

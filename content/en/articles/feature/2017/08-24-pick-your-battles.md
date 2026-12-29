@@ -102,7 +102,7 @@ And finally, there is the "life" combat arena, a scoreboard where you can see ho
 
 These are the three fields of battle, and your goal is to win them. These are each based on different kinds of advantages—cards, board, and life advantages—you might use to win a normal game of *Magic*. If you are winning all three battles, then chances are you are going to win the game. If you are losing all three, then you are probably going to lose the game.
 
-![Fraying Sanity](http://media.wizards.com/2017/images/daily/cardart_AKH_Fraying-Sanity.jpg)
+![Fraying Sanity](https://i.ormos.uk/8f/c6/8fc69ceb6c6a14f88e7ec8731ea7277e8d636736edf9a7917d5b44e8fd98349a.jpg)
 
 [Fraying Sanity](https://web.archive.org/web/20170824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fraying+Sanity) | Art by [Ryan Alexander Lee](https://web.archive.org/web/20170824000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Ryan+Alexander+Lee%22%5d)
 
@@ -154,7 +154,7 @@ This is perhaps the most important part of this entire discussion. If you take n
 
 Knowing which arenas to fight in—and which to leave behind—is crucial.
 
-![Consuming Fervor](http://media.wizards.com/2017/images/daily/cardart_AKH_Consuming-Ferver.jpg)
+![Consuming Fervor](https://i.ormos.uk/17/a0/17a0d37808fb527e667c54c2615a0fc3555fb8372f6123a729f923003ff84688.jpg)
 
 [Consuming Fervor](https://web.archive.org/web/20170824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consuming+Fervor) | Art by [Svetlin Velinov](https://web.archive.org/web/20170824000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Svetlin+Velinov%22%5d)
 

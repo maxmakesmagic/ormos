@@ -79,7 +79,7 @@ A lot of players will be looking for analogs that support their current Abzan li
 
 Pouring over the *Battle for Zendikar* [Card Image Gallery](/en/articles/card-image-gallery/2015/09-18-battle-for-zendikar), we'll notice a lot of very powerful cards. Two of the absolute best cards are [Gideon, Ally of Zendikar](https://web.archive.org/web/20150924000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar), and [Ob Nixilis Reignited](https://web.archive.org/web/20150924000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis+Reignited). Conveniently, both of these cards fit our Abzan shell quite nicely. We can play both of these tremendously powerful planeswalkers alongside [Nissa, Vastwood Seer](https://web.archive.org/web/20150924000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Vastwood+Seer), [Ugin, the Spirit Dragon](https://web.archive.org/web/20150924000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon), and [Sorin, Solemn Visitor](https://web.archive.org/web/20150924000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%2C+Solemn+Visitor) to dominate board positions with our planeswalking army.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_-VxY1TFS7My.jpg)
+![](https://i.ormos.uk/3b/e7/3be772fa8a5f8908ffa0ab3e4b2bb6330432abd45e1a333a46f9741e674582f7.jpg)
 
 [Ob Nixilis Reignited](https://web.archive.org/web/20150924000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis+Reignited) | Art by [Chris Rahn](https://web.archive.org/web/20150924000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Chris+Rahn%22%5D)
 

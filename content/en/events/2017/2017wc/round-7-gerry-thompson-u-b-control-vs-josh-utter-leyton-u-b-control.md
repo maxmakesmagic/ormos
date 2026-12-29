@@ -81,7 +81,7 @@ A few turns later, Thompson resolved a [Torrential Gearhulk](https://web.archive
 
 With no creatures on the battlefield, it was time for the players to count the cards left in their libraries. Thompson had fifteen, and Utter-Leyton had twenty-three.
 
-![](https://media.wizards.com/2017/events/2017WC/r7_thompson.jpg)  
+![](https://i.ormos.uk/16/7f/167ffd5d6928cae923396295af2136458013b093b1b37eabc0665e88ea31b3ad.jpg)\
 *Gerry Thompson, and his no-nonsense stare in a game that featured…well, no nonsense resolving for the first dozen turns or so.*
 
 Thompson paused. "I'm going to draw some more cards," he said. Over the next few turns, he seemed to employ a strategy that followed Frost's advice that "the only way out is through," casting draw spell after draw spell despite his quickly thinning deck.
@@ -132,7 +132,7 @@ When Utter-Leyton went to cast his first [Hieroglyphic Illumination](https://web
 
 Maybe he meant it, or maybe he noticed that Utter-Leyton had started missing land drops and was hoping to short his opponent on a valuable resource when it came down to a counterspell battle. Several turns later, Utter-Leyton casts [Arguel's Blood Fast](https://web.archive.org/web/20171006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arguel%27s+Blood+Fast), and, true to his word, Thompson let it resolve.
 
-![](https://media.wizards.com/2017/events/2017WC/r7_wrapter.jpg)  
+![](https://i.ormos.uk/3a/a2/3aa213c3d5fd18d11f53da0a61ee0860ffa6c9bd87f7f7cc1f27369baf195345.jpg)\
 *Josh Utter-Leyton, in one of many circumstances where he is tapping mana for spells at the end of his opponent's turns.*
 
 The game drew to a crawl, with Utter-Leyton running [Torrential Gearhulk](https://web.archive.org/web/20171006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk)s one after another into Thompson's countermagic, all while the Blood Fast kept Utter-Leyton's hand stocked.

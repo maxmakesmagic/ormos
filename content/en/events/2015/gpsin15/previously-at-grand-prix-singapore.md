@@ -58,7 +58,7 @@ The first Grand Prix Singapore was held in December 2000 and was won by Sam Lau.
 
 In 2011, attendance almost doubled to 621 players, and Paulo Vitor Damo da Rosa came out on top, helping solidify his spot in the Hall of Fame with his trusty Caw-Blade deck.
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_D1_Singapore.jpg)  
+![](https://i.ormos.uk/4c/29/4c299527e6e6b92cc7455b32eb5640d6a647c5a629c9470857fa4be46f81986d.jpg)\
 *Previous Grand Prix Singapore winners: Tomoharu Saito, Paulo Vitor Damo da Rosa, and Ken Yukuhiro.*
 
 In the most recent Grand Prix Singapore in 2013, which boasted 891 players, *Magic* coverage powerhouse Chapman Sim drafted all the way to the finals before falling to Japan's Ken Yukuhiro, the first of four Grand Prix top 8's Yukuhiro would add to his resume that year.

@@ -145,7 +145,7 @@ Oy, there are some embarrassing flavor choices here. [Ertai, Wizard Adept](https
 
 Go Fish wasn't without its gems, though. [Equilibrium](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Equilibrium) was nothing short of stellar, and the *Seventh Edition* art with the giant wheel o' fish led to some pretty flavorful table talk. Getting to bounce the biggest creature on the table by playing a [Wall of Kelp](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Kelp) never failed to amuse me. All creatures are equal in the eyes of the mighty wheel!
 
-![](http://media.wizards.com/2015/images/daily/cardart_Equilibrium.jpg)  
+![](https://i.ormos.uk/f7/a5/f7a5a907c200082102820350e80e9bf97e166c048bedb967397eb0fcf3c712dc.jpg)\
 [Equilibrium](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Equilibrium) | Art by [Don Hazeltine](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Don+Hazeltine%22%5D)
 
 [King Crab](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=King+Crab) is another card I still play with today. It's underpowered by current standards, but its ability is surprisingly useful. Against a green deck without much card draw, [King Crab](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=King+Crab) can lock down the entire game.
@@ -440,7 +440,7 @@ If you find the deck too slow for your playgroup, I suggest taking out some of t
 
 As far as basic lands go, I've filled this deck with 26 copies of the [bowl island](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=195170) from *Zendikar*. Lorthos is from Zendikar, after all, and that bowl looks like a great place for the Octopus to lie in wait as it plans its next ambush.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Island-195170.jpg)
+![](https://i.ormos.uk/04/81/0481efa226907ca103d39783d8431870ed436be7f9bfdf045f0c7096bf764c42.jpg)
 
 [Island](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=195170) | Art by [Vincent Proce](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Vincent+Proce%22%5D)
 

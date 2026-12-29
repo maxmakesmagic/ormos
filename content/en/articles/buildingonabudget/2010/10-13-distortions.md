@@ -115,7 +115,7 @@ Unfortunately, I couldn't play in [States](http://www.the2009s.com/) last Saturd
 
 I'd like to keep pushing the limits of decks that take advantage of just how removal light the format currently is. I've had a lot of requests for Kiln Fiend decks since the release of *Rise of the Eldrazi* and I'd like to make good on promises I made to a few readers. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab112_kiln.jpg) 
+![](https://i.ormos.uk/a9/25/a92545a3bfe69c78693e1ec03e97e6d846f28e478c01c402aba6e809e9cd4bdc.jpg)
 
   
 
@@ -137,7 +137,7 @@ Chimeric Mass is one of the best Trinket Mage targets ever printed. Putting an X
 
 Brittle Effigy is a nice removal spell. It hits card like Emrakul, the Aeons Torn and any of the [Titans](https://web.archive.org/web/20101013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&name=+[titan]&set=[%22Magic+2011%22]). I watched a bunch of games played by people that had chosen to include Trinket Mage in their decks. One of the most common ways a game was lost by these decks was their inability to find a second copy of Brittle Effigy. I decided it was worth the slot to include a second copy of this spell.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab112_trinket.jpg) 
+![](https://i.ormos.uk/80/e8/80e8549cf5c8df2bbadaa529c26ae07403830434c83a8a2497f95becc3ac1dd2.jpg)
 
   
 

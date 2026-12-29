@@ -62,7 +62,7 @@ As we're opening the curtains on Day Two here in Sydney, we'd like to provide a 
 
 No. 2-ranked Owen Turtenwald has been having a rather awesome weekend, hasn't he?
 
-![](http://media.wizards.com/2016/events/ptemn/Update-Owen.jpg)  
+![](https://i.ormos.uk/0d/13/0d1343054f9dd488bb83631556a7810463f5875527c53205cd16fdded4eccd3f.jpg)\
 *Owen stands triumphant as the only undefeated player from Day One in Sydney.*
 
 Aside from receiving news that he would soon be enshrined in the Hall of Fame along with No. 12 Yuuya Watanabe, he also ended Day One with a pristine 8-0 record and the top seed! This puts Turtenwald in an excellent position to make the Top 8, offering him a chance to give chase to the 13-point gap separating himself and No. 1 Seth Manfield, who went 5-3.

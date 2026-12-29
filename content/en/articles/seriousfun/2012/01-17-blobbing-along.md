@@ -176,19 +176,19 @@ Predator Ooze eats. As it eats it grows. As it grows it eats bigger things. As i
 
 And it's actually a clever little bugger. Let's look at its first ability.
 
-![](http://media.wizards.com/images/magic/daily/sf/drfghjnmfsudhfjkfndflkds.jpg) 
+![](https://i.ormos.uk/a0/b7/a0b79f090188234d02d2c0f3e38824124fcff294a95c5232b3e44d960acef22a.jpg)
 
   
 
 You can't kill it, at least normally. Even jumping is useless. (I guess flying would help a little.) While *Innistrad* packs a few ways to stop the predation—through Fiend Hunter, Claustrophobia, and other friends—the vacuum of **Magic** is far wider. Venerable mainstays like Doom Blade and Day of Judgment just tickle our gelatinous gorger. The wider you go, the odds of indestructible becoming more terrifying get way better.
 
-![](http://media.wizards.com/images/magic/daily/sf/yqewrghjkdlklsjdfgabsdjhksjnfmdsfd.jpg) 
+![](https://i.ormos.uk/85/97/85971e223657836bbfcaa1283b74ae64057b435cdfb981961f9a475fdcf000b3.jpg)
 
   
 
 The biggest backstops can only buy time. Normal combat damage won't strike it down, but when the Ooze slinks over it picks up girth along the way. Every time it slides along, it absorbs from the surroundings. Thanks to being indestructible, you can count on it making those attacks at every opportunity.
 
-![](http://media.wizards.com/images/magic/daily/sf/t4werghjfnhjdjysahgdnsjkdsds.jpg) 
+![](https://i.ormos.uk/7e/0b/7e0b6b38080d759b47c8ba7c744948539db3e08750063f5ed049656f170337a0.jpg)
 
   
 
@@ -351,7 +351,7 @@ Here's a sample.
 > 
 > *Opposite, heading down the street towards the Ooze was Novablast Wurm. It, too, looked sullen, gloomy, and completely ignorant of its direction.*
 
-![](http://media.wizards.com/images/magic/daily/sf/sf178_cross2.jpg) 
+![](https://i.ormos.uk/23/09/2309b57d49b9e9aa8442ff912a0c2244fabc414a02b2a6933d5557914f0332dc.jpg)
 
   
 
@@ -444,7 +444,7 @@ Scorched Earth is not a particularly diplomatic policy to strive for. Of all the
 > *   Pairing the Wurm up with things that can't be destroyed—like Predator Ooze and Stuffy Doll—ensures that it will have friends that don't waver. Especially...
 > *   Through repeat applications of Wrath of God-type effects, the battlefield will be clear sailing for our humble Ooze to go to town.
 
-![](http://media.wizards.com/images/magic/daily/sf/esdfghcvbnsdfuyasgbdfnklsdlfd.jpg) 
+![](https://i.ormos.uk/b4/67/b467afd1a99e2eaf7931741fd21ccdb50a1b4110a0029c9fcbafdd601d89442b.jpg)
 
 Predator Ooze | Art by [Ryan Yee](https://web.archive.org/web/20120117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Ryan+Yee%22])
 

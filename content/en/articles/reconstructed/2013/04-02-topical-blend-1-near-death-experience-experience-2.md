@@ -118,7 +118,7 @@ In most parking lots this wouldn't be a problem. Here, it was deadly.
 
 You see, to get to this school, you had to drive up a long, winding hill. It was a nice school; the rooftop was trimmed with white and the rooms with little windows that made it look like a homely cottage. It had a gorgeous view the students could take in as they took classes. The downside of all this, however, is that the school was positioned right on the edge of a cliff.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc241_cliffs.jpg)  
+![](https://i.ormos.uk/16/ca/16ca8ff01a4ea805c0577bf368772a801c4fb34517a5f1bdb6b8b2209d513d02.jpg)
 
 A cliff we were headed straight for at several miles per hour.
 
@@ -146,7 +146,7 @@ It's a great dream to go straight from apprentice to master. All of the steps in
 
 Most of the time, though, it's just incredibly dangerous.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc241_apprentice.jpg)  
+![](https://i.ormos.uk/c4/8b/c48befd310d3ea2d7d5b0c732dcaf040e82ca3fce757bca16722749cfebb4604.jpg)
 
 We all like to think we know what we're doing, that we habitually make the right decisions and that the neurons that fire off in our brain that tell us we're right aren't just making things up. However, when it comes to something brand new, the reality is we just aren't equipped with enough information to make informed decisions.
 
@@ -168,7 +168,7 @@ Near-Death Experience #2
 
 As a young boy in Seattle in the 90s, I couldn't help but be a huge sports fan. It didn't hurt that my father shared my sports-loving enthusiasm. He had shared season tickets to the Seattle Mariners for years—and after years of suffering through poor finishes, the Mariners were finally about to hit their prime.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc241_skygames.jpg)  
+![](https://i.ormos.uk/e8/c6/e8c62e51e8f8acee13b9dbbed981dc557724e40a55f8670745882fe12a6236bd.jpg)
 
 It was a miraculous season. The team played to their outs, rattling off game after game like a PTQ player in the X–2 bracket who still believed he or she had an outside shot. Nobody else thought they could make it... but they did.
 
@@ -192,7 +192,7 @@ We were walking back after the game. It was far past my bedtime, and the air was
 
 One of the highlights of Seattle Center is the International Fountain, built back along with the Space Needle for the World's Fair. They basically dug a huge hole in the ground and put a gigantic, thirty-foot-wide metal fountain inside. It fires water around at all 360 degrees and can reach heights of up to 120 feet. In the summer, fall, and spring, it's turned on, and the water spurts dances to the tunes of Beethoven while kids in the steep basin next to it run betwixt the water.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc241_fountain.jpg)  
+![](https://i.ormos.uk/5d/d6/5dd679e1574c53228fef105e5b609a523bb8180c1861790db9deb992d619a24b.jpg)
 
 But in the winter, it's dormant. It doesn't turn on, except for a few routine checks here and there.
 
@@ -226,7 +226,7 @@ Shortcuts are Dangerous
 
 There is a lot out there written about **Magic**. There are a lot of ideas to absorb that aim to help you with your deck building. In moderation, using a couple can even be useful. However, when your entire deck building process starts to become one big shortcut, you're going to run into problems. 
 
-![](http://media.wizards.com/images/magic/daily/rc/rc241_shortcut.jpg)  
+![](https://i.ormos.uk/a6/45/a645a945ec7771e54c5b11a48e76d52a575afe94ba8b4f32055d57e0681f6472.jpg)
 
 One clear example that happens all of the time is in Limited deck building. (Which is, in many ways, the root of most core Constructed deck-building skills.) A wide range of **Magic** players finish drafting, then look at their card pool, pick twenty-three playables, and then figure out what ratio of seventeen basic lands they want. It's just an automated process: twenty-three lands, seventeen spells. You can go along doing this and will probably be right somewhere around 75% of the time. 
 
@@ -275,7 +275,7 @@ As I moved my way around, my dad's conversation got more and more intense. He wa
 
 It was a very "[Imp of the Perverse](http://en.wikipedia.org/wiki/The_Imp_of_the_Perverse_%28short_story%29)" moment. Maybe it was my sense of adventure. Maybe I wanted my dad's attention. Or maybe, just maybe, I was just a dumb child. I told my mom afterward, "I wanted to see what would happen." 
 
-![](http://media.wizards.com/images/magic/daily/rc/rc241_imp.jpg)  
+![](https://i.ormos.uk/55/29/5529ac08d84d008f228168c8b30426de7c25be87c064562be1279f803939928f.jpg)
 
 More than anything, I had never been able to swim in the deep end and I desperately wanted to try. So, I ignored everything else and let my single driving thought take over.
 
@@ -301,7 +301,7 @@ Don't Get too Focused on One Thing
 
 Tunnel vision is bad. (Unless it's *Ravnica* Block Limited, in which case [it can be okay](https://web.archive.org/web/20130402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=it+can+be+okay).) If you get too focused on one thing, you risk losing sight of everything else around it. I wanted to swim in the deep end of the pool so badly that I risked my life. 
 
-![](http://media.wizards.com/images/magic/daily/rc/rc241_tunnelvision.jpg)  
+![](https://i.ormos.uk/6f/6e/6f6e623756d7c8936d08b48279eee12870da1df4253e3472a428684e5d3d6da4.jpg)
 
 I look through a ton of decklists each week. One of the most common mistakes I see week in and week out is looking at one thing so close that everything else is excluded.
 
@@ -317,7 +317,7 @@ Near-Death Experience #4
 
 I hadn't seen another human being since I got off the train two miles back. My cell phone had absolutely no reception. All I had packed to eat and drink were three bottles of water, a sandwich, and some fudge I bought in Juneau the day before.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc241_rations.jpg)
+![](https://i.ormos.uk/1c/41/1c41093c364887dadf4f910eb5bce3e4652fbfab077bea3986f28470e99e3ce2.jpg)
 
 And I was about to climb a glacier.
 
@@ -341,7 +341,7 @@ So, what did I do? I moved onward. I usually try and keep as far away from anyth
 
 And you know what? It was worth it.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc241_glacier_2.jpg)  
+![](https://i.ormos.uk/c4/d4/c4d414ca0a89221934a6a53b7aba3a738b22ad8d5d4e718739c5f1fc1fd35119.jpg)
 
 How does this relate to **Magic**? Click here to find out.
 
@@ -351,7 +351,7 @@ People are naturally risk adverse. After all, why take a risk when you can take 
 
 Well, a lot of the greatest innovations have been risks. The key is making sure they are calculated risks instead of wild ones.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc241_risks.jpg)  
+![](https://i.ormos.uk/6d/fe/6dfe7af843a73cf28bf9b222cb8ada102da9ffa5734e4c472f107f51d287f217.jpg)
 
 In this case, I knew there was a chance I could get injured or die—a chance far higher than I normally like to keep it. But I thought about it and decided having the experience for the rest of my life would be worth the risk. And indeed, it is definitely one of the most remarkable, breathtaking experiences I've ever had. Looking back at the photos and videos I posted on Facebook even today still gives me a sense of wonder.
 
@@ -400,16 +400,16 @@ Gavin
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_FNM_Top.jpg)
+![](https://i.ormos.uk/34/73/347328f66bffbdde1fe683201f4a65da6e30303a4b7bf473827e196b3f6d296e.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20130402000000/http://staging.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo)[![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20130402000000/http://staging.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/gatecrash/cig)
-
-  
-  
-  
+[![](https://i.ormos.uk/64/40/6440694adb8ea0012bb1ec3193d43d43dfaafee8d41ea0b7a14f2563c4638912.jpg)](https://web.archive.org/web/20130402000000/http://staging.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo)[![](https://i.ormos.uk/ca/3a/ca3a38cfcd067c0c81d2c94852517ce6ef6b833d1fe0abe32a41e9e5e08eb14f.jpg)](https://web.archive.org/web/20130402000000/http://staging.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/gatecrash/cig)
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/dimir_02.jpg)
+  
+  
+
+  
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/62/c9/62c9af2ba581b4594537f09aff8562993e9cbef1017b282e20d1f630e7ee2399.jpg)
 
 ![Gavin Verhey](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg)**Gavin Verhey**  
 [@GavinVerhey](https://twitter.com/gavinverhey)  

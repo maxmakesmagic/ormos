@@ -115,27 +115,27 @@ Getting Started
     Have a problem? Select a category and let us help you out.
 
 *   Contacting Customer Service
-    [![](https://media.wizards.com/2018/mtgo/images/gettinghelp_icon.png)](https://web.archive.org/web/20200114175716/https://support.wizards.com/hc/en-us)
+    [![](https://i.ormos.uk/04/f6/04f6f59ed56efa9ef11308f148c61df16df29ae379e521829fe390df89a728a2.png)](https://web.archive.org/web/20200114175716/https://support.wizards.com/hc/en-us)
 
     *
 
 *   Troubleshooting
-    [![](https://media.wizards.com/2018/mtgo/images/gettinghelp_icon.png)](https://web.archive.org/web/20200114175716/https://mtgo-support.wizards.com/hc/en-us/sections/360000185406-Troubleshooting-Support)
+    [![](https://i.ormos.uk/04/f6/04f6f59ed56efa9ef11308f148c61df16df29ae379e521829fe390df89a728a2.png)](https://web.archive.org/web/20200114175716/https://mtgo-support.wizards.com/hc/en-us/sections/360000185406-Troubleshooting-Support)
 
     *
 
 *   Reimbursement
-    [![](https://media.wizards.com/2018/mtgo/images/gettinghelp_icon.png)](/en/articles/magiconline/undated/reimbursement)
+    [![](https://i.ormos.uk/04/f6/04f6f59ed56efa9ef11308f148c61df16df29ae379e521829fe390df89a728a2.png)](/en/articles/magiconline/undated/reimbursement)
 
     *
 
 *   Bug Blog
-    [![](https://media.wizards.com/2018/mtgo/images/gettinghelp_icon.png)](/en/articles/magiconline/2019/01-07-magic-online-bug-blog-january-7-2019)
+    [![](https://i.ormos.uk/04/f6/04f6f59ed56efa9ef11308f148c61df16df29ae379e521829fe390df89a728a2.png)](/en/articles/magiconline/2019/01-07-magic-online-bug-blog-january-7-2019)
 
     *
 
 *   Premier Event Support
-    [![](https://media.wizards.com/2018/mtgo/images/gettinghelp_icon.png)](/en/articles/magiconline/undated/premier-event-support)
+    [![](https://i.ormos.uk/04/f6/04f6f59ed56efa9ef11308f148c61df16df29ae379e521829fe390df89a728a2.png)](/en/articles/magiconline/undated/premier-event-support)
 
     *
 

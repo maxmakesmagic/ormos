@@ -58,7 +58,7 @@ Noorlander, who has been playing *Magic* since he was 12-years-old, has been eve
 
 Noorlander traveled to Seattle, Washington with fellow competitor and friend Mitchell Manders, aligning on decks for the Standard and Legacy portion of the tournament. However, the first three rounds—all Legacy with Sneak and Show—were not the start he was looking for. Noorlander picked up two losses early, and he needed his 4-Color Rite deck to do some heavy lifting in the four Standard rounds that followed.
 
-![](http://media.wizards.com/2016/events/mtgochamp15/f_winnerwithmitch.jpg)  
+![](https://i.ormos.uk/80/fd/80fdd11440ed9301c73212ced1000bcf7e6a2b211e2a5f896b2c7764acc181bf.jpg)\
 **Magic Online* Champion Niels Noorlander, alongside friend and fellow competitor Mitchell Manders* 
 
 It did, and Noorlander was able to get out of Day One with a 4-3 record. However, when his draft ended up at 1-2 in the first three rounds on Saturday, Noorlander found himself at 5-5. At the time, he was hoping to simply 3-1 Modern to finish in the 5th through 8th slot for $6,000.

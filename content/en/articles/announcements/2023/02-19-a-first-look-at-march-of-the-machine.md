@@ -69,7 +69,7 @@ The epic conclusion of *Magic*'s greatest battle is upon us! Elesh Norn and her 
 
 It's time to join the rest of the Multiverse in this climactic battle touching every plane you've ever known and loved. Your first look at [*March of the Machine*](https://web.archive.org/web/20230219000000/https://magic.wizards.com/products/march-of-the-machine) is here.
 
-![](https://media.wizards.com/2023/images/daily/xpQZfUOp00jw.jpg)
+![](https://i.ormos.uk/01/1b/011b897b1b02b7f3d4b57b3bcf7540c9e271b040b23df07f9e7626514f7c9424.jpg)
 
 Art by: [Billy Christian](https://web.archive.org/web/20230219000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Billy%20Christian%22])
 
@@ -83,15 +83,15 @@ Art by: [Billy Christian](https://web.archive.org/web/20230219000000/https://gat
 
 The fates of countless planes hang in the balance, but there is hope—those planes aren't planning to go down without a fight.
 
-![](https://media.wizards.com/2023/images/daily/en_MuyoVVxf10bb.png)
+![](https://i.ormos.uk/8f/ae/8fae2c5ab5d644f2a4e71bffe95aac350738cc59b02cf99d42e12d21c24d42a0.png)
 
 Invasion of Alara | Art by: [Mathias Kollros](https://web.archive.org/web/20230219000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Mathias%20Kollros%22])
 
-![](https://media.wizards.com/2023/images/daily/en_Nsz1j68f9G6n.png)
+![](https://i.ormos.uk/44/2c/442c1e45fb6ee5d8c93c293825bc10e6a0250c3161b0518ef2194224ed4427fa.png)
 
 Invasion of Tarkir | Art by: [Darren Tan](https://web.archive.org/web/20230219000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Darren%20Tan%22])
 
-![](https://media.wizards.com/2023/images/daily/en_SQYcM0nFIQ9q.png)
+![](https://i.ormos.uk/0c/79/0c793235f776bd6cbe1ca1c14a726a66db582cc46258aa25a87ae33c6cdc65f6.png)
 
 Invasion of Shandalar | Art by: [Adam Paquette](https://web.archive.org/web/20230219000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Adam%20Paquette%22])
 
@@ -129,13 +129,13 @@ This is *March of the Machine*.
 
 ## *March of the Machine* Details
 
-![March of the Machine Set Logo](https://media.wizards.com/2022/images/daily/en_XgPR556ttyOM.png)
+![March of the Machine Set Logo](https://i.ormos.uk/54/90/5490b7d9481b081e251d8ff99abacfc66cd0d7ef1936f82797bcf9dbd36b54d2.png)
 
-![March of the Machine set symbol](https://media.wizards.com/2022/images/daily/unybybq2a8vg.png)
+![March of the Machine set symbol](https://i.ormos.uk/22/f5/22f51d81d041cddec820255f5bbc5768d741494b079e8079c4e453366175ddcd.png)
 
 *March of the Machine*
 
-![March of the Machine Commander set symbol](https://media.wizards.com/2022/images/daily/bsaw3469pg8k.png)
+![March of the Machine Commander set symbol](https://i.ormos.uk/f2/92/f292fc4110aedc2adb21086b181a46492bfac2b9b30d325fe23e1d2ad4c94f67.png)
 
 *March of the Machine* Commander
 
@@ -168,49 +168,49 @@ You can compleat your *March of the Machine* collection with:
 *   Jumpstart Boosters
 *   Five Commander decks
 
-![March of the Machine Draft Booster Display](https://media.wizards.com/2022/images/daily/en_kcwuw79dkj6m.png)
+![March of the Machine Draft Booster Display](https://i.ormos.uk/66/52/6652bbc27ae6bdb74e14c7cdeec80b4be9f152e2dc0ffd68da77e13f16cfc157.png)
 
 Draft Booster Display
 
-![March of the Machine Set Booster Display](https://media.wizards.com/2022/images/daily/en_bks5d4k9prjm.png)
+![March of the Machine Set Booster Display](https://i.ormos.uk/e6/b1/e6b1cdf5009ae9b8f9d11d3ec5f9541e627d2b9ba48e5c3c9821761175e2fa40.png)
 
 Set Booster Display
 
-![March of the Machine Collector Booster Display](https://media.wizards.com/2023/images/daily/en_jfHlPWfUmtHv.png)
+![March of the Machine Collector Booster Display](https://i.ormos.uk/fa/0a/fa0aacfbd12a396b232e517cda3219a701fff693246088f15d60284279525309.png)
 
 Collector Booster Display
 
-![March of the Machine Bundle](https://media.wizards.com/2022/images/daily/en_xakz2x5e9xaq.png)
+![March of the Machine Bundle](https://i.ormos.uk/15/13/151380a14ed7706aedce4958be6fcc2a905ff613185ddad053bbc9fe409f31fd.png)
 
 Bundle
 
-![March of the Machine Jumpstart Booster Display](https://media.wizards.com/2022/images/daily/en_w8yww2uw3cbq.png)
+![March of the Machine Jumpstart Booster Display](https://i.ormos.uk/61/16/61165e7f565507c3ce62a512d98450fffecc1c6245b7f7aeab452fee7a5c7913.png)
 
 Jumpstart Booster Display
 
-![March of the Machine Prerelease Pack](https://media.wizards.com/2022/images/daily/en_m4y3ffxzy43j.png)
+![March of the Machine Prerelease Pack](https://i.ormos.uk/1d/05/1d0558f693897babd2c504467d78494a8493dc9d1db31ef08ddbb46f8fe4d1b9.png)
 
 Prerelease Pack
 
 *March of the Machine* will have five Commander decks. What's the red text at the top of that differently shaped box? Hmm, it's [probably nothing](https://web.archive.org/web/20230219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397805). (It's definitely something—check below for more.)
 
-![March of the Machine Growing Threat Commander deck](https://media.wizards.com/2023/images/daily/en_v6Va3ItRZrVR.png)
+![March of the Machine Growing Threat Commander deck](https://i.ormos.uk/0f/a1/0fa1713fcf53ea80822a302bd49876a90e1455b5317b5f9de167dee7a154e57e.png)
 
 Growing Threat (White-Black)
 
-![March of the Machine Cavalry Charge Commander deck](https://media.wizards.com/2023/images/daily/en_cVHIstMARQ2q.png)
+![March of the Machine Cavalry Charge Commander deck](https://i.ormos.uk/ad/9a/ad9a933a9be900322227de9e94f64024e9a23e349b0d50e17dea24ea5357837f.png)
 
 Cavalry Charge (White-Blue-Black)
 
-![March of the Machine Divine Convocation Commander deck](https://media.wizards.com/2023/images/daily/en_9l6QdgiCjq2O.png)
+![March of the Machine Divine Convocation Commander deck](https://i.ormos.uk/cc/7e/cc7e2df489235274be777cfb9b9b060c4bda9ab903c7cc50800a69fbf246b457.png)
 
 Divine Convocation (Blue-Red-White)
 
-![March of the Machine Call for Backup Commander deck](https://media.wizards.com/2023/images/daily/en_4pLPPKMX9IRB.png)
+![March of the Machine Call for Backup Commander deck](https://i.ormos.uk/0b/55/0b55632af4b55f241b69b6872770a0e9cf30e6e77d8fb3fd6df21ad3ef6c2ea1.png)
 
 Call for Backup (Red-Green-White)
 
-![March of the Machine Tinker Time Commander deck](https://media.wizards.com/2023/images/daily/en_YrtTPSJ2P0a.png)
+![March of the Machine Tinker Time Commander deck](https://i.ormos.uk/00/0c/000cad2f1497004d090560e7394a685b268b3c292a60b25133315b295719186a.png)
 
 Tinker Time (Green-Blue-Red)
 
@@ -292,7 +292,7 @@ These cards are part of the *March of the Machine* Commander set and cannot be u
 
 ## *SECRET LAIR*
 
-![SECRET LAIR LOGO](https://media.wizards.com/2019/images/daily/V28pO3oDii.png)
+![SECRET LAIR LOGO](https://i.ormos.uk/b2/45/b24598b4413c9e218becb4f4b446e5b92754c2ce10a463498e669bbbc403afcb.png)
 
 Even the *Secret Lair* hasn't been spared from the Phyrexian invasion and is getting in on the action. There will be three drops tied to *March of the Machine*, but we're just going to show you one today. Here is a look at some of the exciting cards you can expect in an upcoming *Secret Lair* drop:
 
@@ -306,7 +306,7 @@ Eager to know how it all ends and what *March of the Machine: The Aftermath* has
 
 ![The Kenriths' Royal Funeral](https://media.wizards.com/2023/images/daily/en_nZQaVYvN2F98.png)
 
-![](https://media.wizards.com/2023/images/daily/5yMQZZnrvPzG.jpg)
+![](https://i.ormos.uk/a9/4f/a94f3b7c66e608a37e77b52897eaad5a70710d2ae49e09f3b8adf632db21aec9.jpg)
 
 The Kenriths' Royal Funeral | Art by: [Manuel Castañón](https://web.archive.org/web/20230219000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Manuel%20Casta%C3%B1%C3%B3n%22])
 

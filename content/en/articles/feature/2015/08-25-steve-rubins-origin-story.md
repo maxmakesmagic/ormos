@@ -65,7 +65,7 @@ Definitively this year's dark horse competitor at the 2015 World Championship, S
 
 Rubin has been a longtime player of the game who has made a name for himself through the independent tournament circuits as well as in the east coast *Magic* scene. In the 2014-15 Premier Play season, Steve Rubin was quietly crushing at each Pro Tour. While he has yet to earn his first Pro Tour Top 8, a series of solid finishes allowed Rubin to chain together qualifications until he found himself at Platinum status in the Pro Tour Players Club.
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_rubin.jpg)  
+![](https://i.ormos.uk/35/3d/353d4b87f92481bbc980f01ec9f62c6a707397a0a63bff30cb417dca725622e4.jpg)\
 *2015 World Championship Competitor Steve Rubin*
 
 It was the season Rubin needed to fortify his place on the Pro Tour, and a long time coming for someone who first picked up the game with his family when he was in elementary school.

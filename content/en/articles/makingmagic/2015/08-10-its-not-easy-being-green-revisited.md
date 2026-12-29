@@ -100,7 +100,7 @@ Green wants acceptance.
 
 The other colors are all focused on how they'd change the world to make it better. Green is the one color that doesn't want to change the world, because green is convinced that the world already got everything right. The natural order is a thing of beauty and has all the answers to life's problems. The key is learning to sit back and recognize what is right in front of you.
 
-![](http://media.wizards.com/2015/images/daily/cardart_VMA_Fastbond.jpg)
+![](https://i.ormos.uk/bd/eb/bdeb415efa5dfe5b4d435ff6a7ccd2022c62b6653f39d7dce38cb0f1f2773aa8.jpg)
 
 [Fastbond](https://web.archive.org/web/20150810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fastbond) | Art by [Nils Hamm](https://web.archive.org/web/20150810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Nils+Hamm%22%5d)
 
@@ -118,7 +118,7 @@ Green's greatest tool in its quest to help others appreciate what it already see
 
 Green has a special bond with creatures, especially the ones living in the wild that are tapped into the ecosystem. This means that green is more of a creature color than the others (although white tends to have lots and lots of small creatures that band together for strength). It means green has access to larger and more vicious creatures. Green puts this arsenal of wild animals to good use.
 
-![](http://media.wizards.com/2015/images/daily/cardart_AVR_Craterhoof-Behemoth.jpg)
+![](https://i.ormos.uk/a8/d1/a8d1b448b7d71f18b238a5a20bfcd7b16e80daf69cffaa800557db8041e5f3f6.jpg)
 
 [Craterhoof Behemoth](https://web.archive.org/web/20150810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Craterhoof+Behemoth) | Art by [Chris Rahn](https://web.archive.org/web/20150810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 
@@ -138,7 +138,7 @@ Here are a bunch of core things important to green:
 
 **Nature (and natural things)**—Green makes a big distinction between things that are naturally made and things that are artificially made. The first is a great gift from the world, and the second is an abomination. The world is creating amazing things. Green admires them and is always on the lookout for ways to make use of them to aid in green's quest.
 
-![](http://media.wizards.com/2015/images/daily/cardart_M13_Boundless-Realms.jpg)
+![](https://i.ormos.uk/93/2d/932d3a2b19471492ccc399b3ea688bd02fe2d82eeb579c2fbdde95f256033307.jpg)
 
 [Boundless Realms](https://web.archive.org/web/20150810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boundless+Realms) | Art by [Cliff Childs](https://web.archive.org/web/20150810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Cliff+Childs%22%5d)
 
@@ -154,7 +154,7 @@ Here are a bunch of core things important to green:
 
 **Wisdom**—Blue looks to the future and seeks knowledge, green looks to the past and seeks wisdom. Green believes that the secret to success today is understanding the successes and failures of those who came before you.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ODY_Cartographer.jpg)
+![](https://i.ormos.uk/ff/07/ff07ec076f44f742567efcfde1ca38fe46ad8313d2c355fa14f32cf2743ec2be.jpg)
 
 [Cartographer](https://web.archive.org/web/20150810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cartographer) | Art by [Donato Giancola](https://web.archive.org/web/20150810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Donato+Giancola%22%5d)
 
@@ -172,7 +172,7 @@ Here are a bunch of core things important to green:
 
 Green accepts that change is a part of the natural process. What green can't stand is unnatural change, where an outside force alters something that was not meant to be changed. This comes out in two different ways. The first is when someone creates something that was never supposed to exist. This dislike of man-made things is a big reason that green hates artifacts (and to a lesser extent, enchantments). There is no greater slap to the face than someone trying to usurp the natural process of creation.
 
-![](http://media.wizards.com/2015/images/daily/cardart_M12_Autumns-Veil.jpg)
+![](https://i.ormos.uk/e0/17/e0175f69b217519467b1863d6029e98408c513b6754ce925a1dad6ac05964f87.jpg)
 
 [Autumn's Veil](https://web.archive.org/web/20150810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Autumn%27s+Veil) | Art by [Kekai Kotaki](https://web.archive.org/web/20150810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kekai+Kotaki%22%5d)
 
@@ -188,7 +188,7 @@ Green looks at white and sees a fellow color that understands the importance of 
 
 In contrast, green sees red as a color that does embrace its wild side. Green is a little more instinctual while red is more impulsive, but both colors understand the internal draw to do things you feel compelled you must. Red is also a color, like green, with access to lots of mana and a larger stable of giant creatures. Finally, green can connect with red's destructive side, as green recognizes that quality of nature. Green's biggest issue with red is that red is too focused on what it wants and never thinks about the consequences of its actions to those around it.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ARB_Bloodbraid-Elf.jpg)
+![](https://i.ormos.uk/90/76/907639b7f4a2cd37461673b28ee0c9ed5d219032f073440a86a2f9db985d899e.jpg)
 
 [Bloodbraid Elf](https://web.archive.org/web/20150810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) | Art by [Dominick Domingo](https://web.archive.org/web/20150810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dominick+Domingo%22%5d)
 
@@ -204,7 +204,7 @@ Green looks at black and sees a color intent on destroying everything green hold
 
 Green's greatest strength is its absolute, unwavering belief in the natural system. Green embraces nature and is able to connect with it through that bond and use it in ways that are primal and very powerful. This connection also allows green access to many giant creatures that serve as muscle to help green push forward its agenda.
 
-![](http://media.wizards.com/2015/images/daily/cardart_MM2_Overwhelming-Stampede.jpg)
+![](https://i.ormos.uk/b8/64/b864e06ff02260feaeb05d0389440beabace6c727d38f76a54f941dff2b85dd5.jpg)
 
 [Overwhelming Stampede](https://web.archive.org/web/20150810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overwhelming+Stampede) | Art by [Steven Belledin](https://web.archive.org/web/20150810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Steven+Belledin%22%5d)
 

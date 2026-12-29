@@ -94,7 +94,7 @@ All right. So you're feeling ready to play competitively. You've spotted a deck 
 
 What do you do? What are your options?
 
-![](http://media.wizards.com/2016/images/daily/BB20160609_Options.jpg)
+![](https://i.ormos.uk/a9/68/a96814395979e94d11b4f3e48ceb4cd70c8a76be5c32eaffa5ded85ea229d63b.jpg)
 
 In my ten-plus years of writing about *Magic*, one of the most popular questions I'm asked is this: "How can I win on a budget?"
 
@@ -187,7 +187,7 @@ Some decks have integral pieces that there aren't good substitutes for, and, in 
 
 As an example, let's look at the three nonland main-deck rares and mythic rares in the aforementioned Black-Green Aristocrats deck from earlier. (I'll talk about lands and sideboards in a little bit.)
 
-![](http://media.wizards.com/2016/images/daily/BB20160609_Core.png)
+![](https://i.ormos.uk/5b/ed/5bedf47cd8e7ac2d32c3c7b7a03715b8ae1cc4106a8bb4d01df2d6f70c2fee60.png)
 
 Okay, let's go through each. For each, you should be asking yourself two questions: Is this crucial to the deck, and is there a possible replacement?
 
@@ -197,7 +197,7 @@ Okay, let's go through each. For each, you should be asking yourself two questio
 
 [Liliana, Heretical Healer](https://web.archive.org/web/20160609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%2C+Heretical+Healer) is not crucial to the deck, and you could play a different three-drop in its place. While you should certainly use them if you have them, if you substitute a different three-drop card like [Fleshbag Marauder](https://web.archive.org/web/20160609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleshbag+Marauder) or [Tireless Tracker](https://web.archive.org/web/20160609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker), you'd still be in fine shape. It's maybe not 100% optimal, but it's more of a sideways move than a downgrade.
 
-![](http://media.wizards.com/2016/images/daily/BB20160609_Cuts.png)
+![](https://i.ormos.uk/ef/99/ef9997dad5a94db91ef597ce996d1f2fa5738c06418148a8c659d3042955daa1.png)
 
 The best way to identify how important a card might be is definitely to think about how the deck plays and watch it be played. However, if you're looking for a quick way to identify a card's importance, a good rule of thumb is to check how many copies are in the deck. That's a good indicator of how important the deck's designer thought it was to draw.
 
@@ -211,7 +211,7 @@ Your lands help make sure that all of your spells do their thing effectively and
 
 It's for this reason that I always recommend trying to pick up the dual lands for each set as they come out over most everything else, because you're going to get more use out of them than practically anything else. If you're building a blue-white deck, and it's anytime during the eighteen-month period that *Shadows over Innistrad* is legal, you're almost certainly going to be putting [Port Town](https://web.archive.org/web/20160609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Port+Town) in your deck.
 
-![](http://media.wizards.com/2016/images/daily/OP20160609_Lands.png)
+![](https://i.ormos.uk/bc/11/bc11d15c29c65a8ee21bf62af93b61d989cd202d0a52200121431ceae2494e45.png)
 
 With that said, sometimes you just don't have what you fully need to make your deck work. Maybe, for example, you have some of the dual lands you need but not all of them.
 

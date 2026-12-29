@@ -63,7 +63,7 @@ render_recovery:
 
 Sorry, fourth-ranked player in the world and hall of famer Paul Rietzl, that's not quite how it works here on Day 2 of Grand Prix Madison.
 
-**![](http://media.wizards.com/2015/events/gpwis15/gpwis15_rietzl-01.jpg)**  
+**![](https://i.ormos.uk/1b/af/1baf154cd7e1cb97e40c8552561c375953cb9d1c632d4dae1982f0fd6391d414.jpg)**\
 *Hall of famer Paul Rietzl's first Battle for Zendikar draft would come in the opening round of Day 2 here at Grand Prix Madison.*
 
 Grand Prix Madison has been our first foray into the *Battle for Zendikar,* and it's safe to say there's been a few surprises along the way. From wild four or five-color decks to the fastest Ingest decks, we've seen a ton of diversity across the format already, even if Rietzl hasn't had a chance to experience much of it yet.
@@ -166,7 +166,7 @@ Only time and games will answer Rietzl's question and tell us if the [Molten Nur
 
 With one Nursery in play, Rietzl was facing down a flying army from Froehlich with just a lonely [Barrage Tyrant](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barrage+Tyrant) on his side. As he untapped for his turn at 2 life and only five mana to work with, things looked dire for Rietzl. That is, until he began the turn with [Complete Disregard](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Complete+Disregard), taking out one creature and pinging another with [Molten Nursery](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Nursery). With one of Froehlich's cards now in exile, Rietzl unlocked the [Processor Assault](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Processor+Assault) in his hand to take down the [Windrider Patrol](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windrider+Patrol) and use the [Molten Nursery](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Nursery) trigger to finish off Froehlich's last creature. In the blink of an eye and the flash of the Nursery, Rietzl turned a losing game into one he easily finished off a turn later.
 
-**![](http://media.wizards.com/2015/events/gpwis15/gpwis15_rietzl-02.jpg)**  
+**![](https://i.ormos.uk/42/8e/428ef88e45a7c595f352d079265d99c5cbdb03dfb756fe626121bb20022af8bb.jpg)**\
 *Battling with a deck containing two [Molten Nursery](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Nursery) and 19 other colorless cards, Rietzl's draft deck was a study in focus.*
 
 With just one draft down and the Pro Tour on tap next weekend, [Molten Nursery](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Nursery) won't be the only card to see its stock rise since the set's release. The only question is, what will we learn next about *Battle for Zendikar?*

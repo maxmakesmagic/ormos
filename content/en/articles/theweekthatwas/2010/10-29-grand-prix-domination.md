@@ -166,7 +166,7 @@ render_recovery:
 ---
 Having spent a fair amount of time playtesting with updated versions of Chris Cannon's winning deck list and getting my face smashed by various incarnations of Weenie Quest decks in the Tournament Practice room on **Magic Online**, I know that I want to get my hands on a play set of extended art Memnites by rk post. I am going to try and get a quarter of the way there by playing in Game Day this weekend. Everybody gets one just for signing up and if you make it to the Top 8 you also get a pretty dynamic looking extended art Tempered Steel.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw114_memnite.jpg) 
+![](https://i.ormos.uk/78/e8/78e86c2071a809595db7c8c7111906d634256f72d96ddcc8709ddcf95b3433d0.jpg)
 
   
 
@@ -184,7 +184,7 @@ What does it mean for a deck to be Mirran-affiliated? By now you have probably n
 
 I know that I am not the deck-building guy in the column rotation but I could not help but tweak a couple of decks I have been working on in order to meet the deck-building guidelines to qualify as factionized. Building a Mirran deck is pretty wide open. You get to use most of the marquee cards from the new set and with access to all the new "dual" lands your mana is going to be good. There are not as many options to work with for the Phyrexians—with only one-third of the cards on the other side of the aisle—pretty much anything you build is going to be based on infect. I am not constrained by the same concerns as [Jake Van Lunen](https://web.archive.org/web/20130630091730/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Jacob%20Van%20Lunen) but the core of my deck is going to be the same as his.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw114_hedron.jpg) 
+![](https://i.ormos.uk/28/3a/283a267e4d3a99065348810a2443819fc507752b3ff3b5532cf3baecfc69a81d.jpg)
 
   
 
@@ -255,19 +255,19 @@ You may recall my love of Hedron Crab from the deck I played at Nationals, which
 
 Darkslick Shores, Molten-Tail Masticore, and Necrotic Ooze are watermarked as the good guys, but the star of this deck is the oft overlooked—and traditionally too expensive to play in Constructed—Gigantomancer. With this guy in your graveyard and Necrotic Ooze in play you can win with any three unblocked Elves, Birds, or Crabs and three untapped mana. I have had multiple turn-four and turn-five wins in exactly that fashion. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw114_ooze1.jpg) 
+![](https://i.ormos.uk/28/ad/28ad7dd1fcfaf641237ec6e4bac2273553682f616521add6c08e07b179bca84d.jpg)
 
   
 
 A binned Molten-Tail Masticore is also pretty much exceptional with an Ooze on the battlefield. The Ooze gets all of the regenerating and 4-damage-dealing upside of the Molten-Tail Masticore with none of the discarding a card downside—although the downside can be useful for getting a Vengevine or Gigantomancer from your hand to your 'yard. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw114_ooze2.jpg) 
+![](https://i.ormos.uk/3c/62/3c62b2356538f43053f0f3781ce1b8c426863267d72f4fe13fb499e7e08d8fd5.jpg)
 
   
 
 I am somewhat attached to the Vengevines, but if you wanted to cut them you could probably swap them out for something like Enclave Cryptologist. I have also played around with a couple of different card packages for creatures you want to have in your graveyard: Kalitas, Bloodchief of Ghet, Bloodshot Trainee, but the one I have not tested out at all—and I suspect is more fun than good—is the tandem of Triskelion and Sphinx of Magosi. With your Ooze on the battlefield and them in the graveyard you get to pay ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif) to draw a card and deal a point of damage to target creature or player. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw114_ooze3.jpg) 
+![](https://i.ormos.uk/35/15/3515df6c1c7b42ec233f0212a41a49ae4a4dcc6d06c690fa0694d17c51fae48d.jpg)
 
   
 
@@ -398,7 +398,7 @@ This is one of those "playtest in my head" kind of lists. I have been spending m
 
 This past weekend saw [Grand Prix–Toronto](/en/events/2010/gptor10/hometown-hero-seizes-the-initiative) take place and one more tumbler fall in the process of unlocking the identity of the 2010 Player of the year. It is a testament to the domination that Brad Nelson has asserted on the Pro Tour when amongst 1362 players all building Sealed Decks you have someone who is as close to a lock of making Day Two as it gets in this game. How often do you see the obligatory "Building with ... " piece on Day One of a Limited Grand Prix make it to the Top 8 of the event? How about the Finals?
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw114_opal.jpg) 
+![](https://i.ormos.uk/6c/80/6c80fcf5f8d2786012d82867eb9e463d607692860bb98acf03a5057603b311e2.jpg)
 
   
 
@@ -406,13 +406,13 @@ In the piece, I teased Brad about "complaining" that he opened a Mox Opal in his
 
 "If I was in my local store and opened an Opal I would jump for joy, but I did not travel 1000 miles to open an Opal," said the pragmatic Nelson—a line that people on Facebook and Twitter seemed to really enjoy. It is interesting to note that Brad reported on Day Two that he sided in the Mox Opal for virtually every Game 2. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw114_jonathan.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Jonathan Smithers</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/f4/b6/f4b6cf9c74f2e2082ed37dbc5ff9eba07e2c6c10652dbc9685cd1da647a016ee.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Jonathan Smithers</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Congratulations to Jonathan Smithers on winning the whole thing. Coming into the event the Canadian Pro Tour Qualifier veteran had never accumulated even a single Pro Point. I know that if I was playing in the event I would have fantasized a scenario where I got to come back from a one-game deficit against the current best player in the game. He did a great job of staying within himself, not being intimidated by the situation, and made for a fine hometown hero. It is Brad's results that I want to talk about though ...
 
 Coming into the event there was a cluster of players within roughly 10 points of each other in the Player of the Year race. This made some room for players to catch up with front-runner Nelson. This is especially true since it is unlikely that Brad will play in Bochum or Florence. The only problem with that is Brad being on a Yuuya-like tear that has him in the Top 8 of seemingly every event he plays in. In the coverage for the Top 8 Brad even joked about not knowing what to do while people were getting ready for the Top 8 at [GP–Portland](/en/events/2010/gppor10/juza-reigns-in-northwest), one of the few recent GP Top 8s that did not include him. Rumor has it they had to restrain him from filling out a Top 8 questionnaire and may or may not have had to take a Top 8 picture of him just so they could get the event moving along. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw114_brad.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Brad Nelson</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/49/8e/498e09f6bdd0a5d691e2813d1e0f79038ff726cd1f7db41e68123183ae901460.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Brad Nelson</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -430,7 +430,7 @@ For those of you who followed the Toronto coverage, one blog entry slipped throu
 
 Rich Hagon is best known as the ginger Costello to Brian David-Marshall's Abbot in the Pro Tour Coverage booth. This weekend, though, he's indulging in a rare treat: Actually playing competitive **Magic**!
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw114_hagonNEW.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Rich Hagon, pontificating ... probably about some meat-related product.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/c1/ba/c1ba0e0080ceb851ef3a3124de90d51aae210d524b03ebbe01715b3b36ef5f26.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Rich Hagon, pontificating ... probably about some meat-related product.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Wanting to make the most of the opportunity, he and his two friends Neil Rigby and David Sutcliffe poured all their efforts into practicing *Scars of Mirrodin* Sealed Deck, playing hundreds of games with dozens of sealed pools. They never actually got around to practicing draft, however, which turned out to be a serious handicap when all three made Day 2 with only a single bye between them.
 

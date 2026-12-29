@@ -60,7 +60,7 @@ Keita Kawasaki's Jund deck was laden with removal. [Terminate](https://web.archi
 
 Yang sculpted his hand with a pair of [Serum Visions](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions) before dropping a pair of [Delver of Secrets](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets). Kawasaki tried to kill it with [Lightning Bolt](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), but Yang countered it with [Disrupting Shoal](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disrupting+Shoal) (exiling [Thought Scour](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Scour)) for the tempo play. 
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_T8_Yang.jpg)  
+![](https://i.ormos.uk/44/7b/447b9223d395dd7e9ffe24d9b23c2858f3d47dd0379499bc63e73b89d1371dc8.jpg)\
 *Joshua Yang tries to beat the attrition.* 
 
 However, that did not amount to any advantage, because Kawasaki was able to stabilize with [Abrupt Decay](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay), before adding beatsticks [Tarmogoyf](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) and [Tasigur, the Golden Fang](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang) to the board.
@@ -73,7 +73,7 @@ Yang was out of gas prety quick. Within two turns, Yang was forced with chump wi
 
 Kawasaki forced Yang to lose [Mana Leak](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) using [Inquisition of Kozilek](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek), but quickly faced pressure from [Delver of Secrets](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) and [Tarmogoyf](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf). [Thought Scour](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Scour) grew it into a 5/6, thanks to it milling [Blood Moon](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) in the process.
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_T8_Kawasaki.jpg)  
+![](https://i.ormos.uk/85/e3/85e3452ea9ed6debda2e5c1f65b46378ed1516e5729ca60c52bc3fc7ba33f3d8.jpg)\
 *Keita Kawasaki attempts to kill everything in sight.* 
 
 This meant that Kawasaki's [Tasigur, the Golden Fang](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang) was not good enough to keep [Tarmogoyf](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) at bay, so he added [Scavenging Ooze](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze) to hold the fort and munch away at Yang's graveyard.

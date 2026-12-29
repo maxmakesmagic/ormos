@@ -64,11 +64,11 @@ Oath of Liliana
 
 Deploy the Gatewatch
 
-![](http://media.wizards.com/2016/images/magic/ewhjdgw/jqghxjuhq_backcard_hxsx.png) 
+![](https://i.ormos.uk/5e/76/5e768eb5304444f7acd560dfb2fc28af279364b1d89ffa805a388dae9d1a6b89.png)
 
-![](http://media.wizards.com/2016/images/magic/ewhjdgw/jqghxjuhq_backcard_hxsx.png) 
+![](https://i.ormos.uk/5e/76/5e768eb5304444f7acd560dfb2fc28af279364b1d89ffa805a388dae9d1a6b89.png)
 
-![](http://media.wizards.com/2016/images/magic/ewhjdgw/jqghxjuhq_backcard_hxsx.png) 
+![](https://i.ormos.uk/5e/76/5e768eb5304444f7acd560dfb2fc28af279364b1d89ffa805a388dae9d1a6b89.png)
 
 ## Twisted Visions
 

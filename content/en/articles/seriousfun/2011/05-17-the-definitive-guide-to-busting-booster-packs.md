@@ -83,7 +83,7 @@ No, I'm not talking about the *New Phyrexia* Prerelease Events and Launch Partie
 
 And there are [so many ways](http://www.youtube.com/user/wizardsmtg#p/u/0/JQPMwHnpai4) to do the job.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf143_blowingUpPack.jpg) 
+![](https://i.ormos.uk/e6/98/e698f8082cb6c787dc1fee261a4ebed5f4cd08cfce06ac9251a9cec1f01b1439.jpg)
 
   
 
@@ -97,7 +97,7 @@ That transitory flicker of fleeting fun is certainly appealing, but there's so m
 
 I have a humbling admission to make: I *like* just opening packs. Really. I'm not sure if it's the combination of anticipation crossed with the reassuring and methodical sorting I'll need to do thereafter, but busting a booster pack is probably right next to Chinese delivery on my list of "Things I want to have infinite of."
 
-![](http://media.wizards.com/images/magic/daily/sf/sf143_takeOutPack.jpg) 
+![](https://i.ormos.uk/ae/d3/aed34e5d72d4f6fcd8edad3827534b42a78a6c0c8cd5ceadb33f14cea435b0b9.jpg)
 
   
 
@@ -111,7 +111,7 @@ This is the definitive guide to busting booster packs. Get ready.
 
 If you've never tried [Pack Wars](/en/articles/seriousfun/2008/08-26-that-new-card-smell), sometimes also referred to as Mini-Master or similar, then you're missing out on the easiest way to open booster packs with a friend.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf143_fightingPacks.jpg) 
+![](https://i.ormos.uk/4f/4d/4f4ddf68ef613612a2f92c17168d9f1d9f1bd30639886e29831844c969b27860.jpg)
 
   
 
@@ -127,7 +127,7 @@ If you've never tried [Pack Wars](/en/articles/seriousfun/2008/08-26-that-new-ca
 
 Type 5 is something that was shown to me fairly recently, and that I shared with you [at the end of an article](/en/articles/seriousfun/2011/05-03-hungry-eyes) a few weeks back. It's different from Pack Wars but just as fast and furious.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf143_hexPacks.jpg) 
+![](https://i.ormos.uk/46/e5/46e53586eef5d378d611c627c4515e5b7efc88bdd88f1efd8c778b8bb5657164.jpg)
 
   
 
@@ -168,7 +168,7 @@ Bridging the gaps between experienced and new players, whether it's in a specifi
 
 [Sealed](/en/articles/seriousfun/2009/12-08-sealed-for-full-flavor) is the format of choice for Prerelease Events and Launch Parties for at least one reason: you're opening the latest set, specifically to use it. Like Pack Wars, you don't have many choices about the cards you get, but like Draft, you have a lot of say in which cards you'll use in your deck.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf143_sealedPack.jpg) 
+![](https://i.ormos.uk/89/80/89809cada8ab262a7aa33d2e52c44f32c4ee7671d966685255eb6730c3cc45b9.jpg)
 
   
 

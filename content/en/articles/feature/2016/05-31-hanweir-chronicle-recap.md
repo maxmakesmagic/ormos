@@ -111,11 +111,11 @@ When approached for comment Councilwoman Larssen refused to speak to the Hanweir
 
 # March 2:
 
-![](http://media.wizards.com/2016/images/daily/FEAT20160531_box.jpg)
+![](https://i.ormos.uk/f9/4a/f94a6f59320c14c338028f60778f2f35f35d235198802f37e15981a88251f338.jpg)
 
-![](http://media.wizards.com/2016/images/daily/FEAT20160531_vase.jpg) ![](http://media.wizards.com/2016/images/daily/FEAT20160531_platter.jpg)
+![](https://i.ormos.uk/05/3c/053ca9c6fd9252ab8b6a539f73d92f55a10980241893643617b6f047959fbedd.jpg) ![](https://i.ormos.uk/b4/6e/b46e035f86833faeb615a9c9a0870c92c37f397d9a7431c7c2eadbbef97cb33a.jpg)
 
-![](http://media.wizards.com/2016/images/daily/FEAT20160531_watch.jpg) ![](http://media.wizards.com/2016/images/daily/FEAT20160531_candlestick.jpg)
+![](https://i.ormos.uk/15/65/156577855e6ecddb7b11412fc3d67a3847230ba1bd55e74e36b7bcfad2d3815f.jpg) ![](https://i.ormos.uk/12/83/1283a4e9c3ecfbac66a59251c117677344ca3d1ebec42d32b4df012a10ea40fc.jpg)
 
 [Note attached](/hanweir-chronicle#post-140334857281) reads "For the smith —Oliver Hayfield"
 
@@ -123,7 +123,7 @@ Decree attached reads "By order of the town of Hanweir, all silver munitions mus
 
 # March 3:
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_ulAcZQ03KY.jpg)
+![](https://i.ormos.uk/16/7b/167b126d3deb9ce767d235ea10fac430c67e95b86775ceedbed3020860b25bb6.jpg)
 
 Clue Token | Art by [Noah Bradley](https://web.archive.org/web/20160531000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Noah%20Bradley%22)
 
@@ -224,7 +224,7 @@ Councilwoman Blackwell, alarmed with broken concentration, absconded and was rep
 
 # March 24:
 
-![](http://media.wizards.com/2016/images/daily/FEAT20160531_pears.jpg)
+![](https://i.ormos.uk/c5/a4/c5a415c57fa2c2a58a7de76ba5964574b6c14db7b0ba94ad23765ebffc3c9db9.jpg)
 
 I write [this entry](https://chandra-nalaar.tumblr.com/post/141608948661) from atop the Hanweir wall. I find it amusing and self-congratulatory that not only did my village secede from Videns Parish and Gavony, but we felt arrogant enough to name our (one-town) province Hanweir. I reside now in Hanweir, within the province of Hanweir. If we used a currency, would it be called the Hanweir? Are our individual streets to be renamed Hanweir? Am **I** Hanweir??
 

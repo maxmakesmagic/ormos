@@ -60,7 +60,7 @@ Our second Quick Questions of the weekend comes from another one of our communit
 
 **Which of the cards that have been previewed from *Dragons of Tarkir* do you think will be the strongest in Standard?**
 
-![](http://media.wizards.com/2015/events/gpmia15/gpmiami-qq-hayne.jpg)  
+![](https://i.ormos.uk/fc/81/fc812d9e739b0cad0101ceca7850b165dd40327afa94dca441841afd5f1402fe.jpg)\
 *Alexander Hayne*
 
 Alexander Hayne (22) is high on Lightning Berserker.
@@ -69,7 +69,7 @@ Alexander Hayne (22) is high on Lightning Berserker.
 
 It's a one-mana creature and that is both “good early and good late,” since its Firebreathing ability can make use of extra mana in later turns, he said. Since it can be dashed out it also has the potential to be a “Fireball every turn” if its controller wants it to be, giving red aggressive decks something to do when they flood out, he said.
 
-![](http://media.wizards.com/2015/events/gpmia15/gpmiami-qq-wilson.jpg)  
+![](https://i.ormos.uk/77/75/77757998142d399928c93047baf5a2a34160be58a46124dc28bb8ace59c89ed8.jpg)\
 *Jacob Wilson*
 
 No. 9 Jacob Wilson named Sidisi, Undead Vizier as the card he thought had the most potential.
@@ -78,7 +78,7 @@ No. 9 Jacob Wilson named Sidisi, Undead Vizier as the card he thought had the mo
 
 “A lot of decks already play a lot of frivolous creatures, such as [Satyr Wayfinder](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder),” offering plenty of fodder for the Zombie Naga to exploit, he said. Sidisi's ability to tutor is especially useful in this particular Standard format because “there are a lot of situationally powerful cards like [Disdainful Stroke](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disdainful+Stroke) or [Ugin, the Spirit Dragon](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon) that you might want access to, but which you don't want multiple copies of,” he said.
 
-![](http://media.wizards.com/2015/events/gpmia15/gpmiami-qq-edel.jpg)  
+![](https://i.ormos.uk/68/a6/68a638c89dbd4abd2ed072ae183f355f166f34f1210946e6298d1ceb15f139c1.jpg)\
 *Willy Edel*
 
 “I think Narset Transcendent is very, very good,” said No. 16 Willy Edel. In fact, most of the White-Blue cards that have been previewed have looked strong, he said, with Dragonlord Ojutai and his accompanying Command as other standouts.
@@ -87,7 +87,7 @@ No. 9 Jacob Wilson named Sidisi, Undead Vizier as the card he thought had the mo
 
 “I've been saying for months how good [Dismiss](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismiss) would be in this Standard,” and Ojutai's Command does a pretty good impression, with its ability to both counter a creature and draw a card all wrapped up in one package, he said.
 
-![](http://media.wizards.com/2015/events/gpmia15/gpmiami-qq-stern.jpg)  
+![](https://i.ormos.uk/ea/67/ea67cfac55591b575af9309e8b77f39fae9afe5f91ce6529f2a6fdc23defe0c2.jpg)\
 *Jon Stern*
 
 Jon Stern also had his eye on Narset Transcendent, which he thinks will be a potent “card advantage engine for prowess- and spell-based decks.
@@ -96,7 +96,7 @@ Jon Stern also had his eye on Narset Transcendent, which he thinks will be a pot
 
 For instance, Stern is playing Jeskai Tokens here in Miami, where Narset would be right at home, he said. In that archetype, the Planeswalker can both trigger prowess and consistently draw cards, since so many of the deck's creatures are tokens generated with noncreature spells, such as [Hordeling Outburst](https://web.archive.org/web/20150307000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst), he said.
 
-![](http://media.wizards.com/2015/events/gpmia15/gpmiami-qq-calcano.jpg)  
+![](https://i.ormos.uk/6c/65/6c657dcd43f81878ece4df051f41ed4e9aef69dabb76ee9caf7db6f3c811c897.jpg)\
 *Christian Calcano*
 
 Christian Calcano was most excited by the new White-Blue and Blue-Black commands.

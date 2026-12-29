@@ -226,7 +226,7 @@ Also note that not every card from *Fate Reforged* has been previewed just yet. 
 
 # Power and Profit
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/2qkd2ac4pc_en_clshpk.png)
+![](https://i.ormos.uk/f7/0f/f70f816c3669de4e7d1fb0a0000569111951b3bcee899cbbb931440474158f53.png)
 
 <section class="archive-deck" data-deck id="power_and_profit">
 <h2>Power and Profit</h2>

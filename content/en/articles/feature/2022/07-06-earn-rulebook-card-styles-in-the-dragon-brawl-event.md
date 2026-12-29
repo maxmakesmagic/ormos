@@ -73,7 +73,7 @@ render_recovery: []
 
 *To her I can only say: "It's time for a Dragon Brawl, Zi!"*
 
-![Rulebook treatment art of a copper dragon](https://media.wizards.com/2022/images/daily/s5hyq2jcz9e.jpg)
+![Rulebook treatment art of a copper dragon](https://i.ormos.uk/6e/7b/6e7b3f226b2a5eb3d9735d833db0c15fb12cce4e78b7836668adfd0374f3d1fc.jpg)
 
 # Dragon Brawl Event Details
 
@@ -110,10 +110,10 @@ The following showcase card styles can be earned in this event. Each is equally 
 *   Thrakkus the Butcher
 *   Alaundo the Seer
 
-![Ancient Gold Dragon](https://media.wizards.com/2022/images/daily/2safztc4ktu.png)![Ancient Silver Dragon](https://media.wizards.com/2022/images/daily/u4m3yfyg89m.png)![Ancient Brass Dragon](https://media.wizards.com/2022/images/daily/mpzse56r533.png)
+![Ancient Gold Dragon](https://i.ormos.uk/46/4e/464e6f42bdebdee64ea82ac72dce22c431a0d7bae90d0430e4e3f3b90a348f96.png)![Ancient Silver Dragon](https://media.wizards.com/2022/images/daily/u4m3yfyg89m.png)![Ancient Brass Dragon](https://i.ormos.uk/f4/f6/f4f61ccd1dea0dd7e13e008979236c4a9e5ed2ed5094dd8a86221252a7c29bd6.png)
 
-![Ancient Bronze Dragon](https://media.wizards.com/2022/images/daily/rksdg267q26.png)![Ancient Copper Dragon](https://media.wizards.com/2022/images/daily/j7fmvdj7pdq.png)![Korlessa, Scale Singer](https://media.wizards.com/2022/images/daily/4av3n9bwh25.png)
+![Ancient Bronze Dragon](https://i.ormos.uk/73/45/73453ec46527055a9d250eb849db570d7fccb1ebf2bf3c565809534f40e22736.png)![Ancient Copper Dragon](https://media.wizards.com/2022/images/daily/j7fmvdj7pdq.png)![Korlessa, Scale Singer](https://media.wizards.com/2022/images/daily/4av3n9bwh25.png)
 
-![Lozhan, Dragons' Legacy](https://media.wizards.com/2022/images/daily/mvg5v7n7787.png)![Miirym, Sentinel Wyrm](https://media.wizards.com/2022/images/daily/ed5t8db7rdh.png)
+![Lozhan, Dragons' Legacy](https://i.ormos.uk/6b/e1/6be191a2593e65cd063840902abb1d8d81fee9483d923cada8edda97ec6094af.png)![Miirym, Sentinel Wyrm](https://i.ormos.uk/e8/3a/e83a911756010193d00173d396e99039c985acc92fd8b1dec15e804b2c4349b6.png)
 
 ![Thrakkus the Butcher](https://media.wizards.com/2022/images/daily/hrdpv5kzrbs.png)![Alaundo the Seer](https://media.wizards.com/2022/images/daily/j5bxsf76ccn.png)

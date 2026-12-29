@@ -64,7 +64,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-![](http://media.wizards.com/images/magic/daily/arcana/arc1403_wotclogo.jpg)
+![](https://i.ormos.uk/3c/3b/3c3b7d49cdf3c73f20f193cd6ee5b4a7278b9722e28f793cef10e9c92a9ca020.jpg)
 
 Welcome to 2014! Today's Arcana is a reminder that we are always looking to hire people. I do not know of a single day where we did not have open positions listed on our website.
 
@@ -88,7 +88,7 @@ Here's a listing of positions available to work on **Magic** (note, positions ma
 *   **[Technical Producer, MTGO Live](https://web.archive.org/web/20140108000000/http://company.wizards.com/about/careers/technical-producer-mtgo-live-job-renton-wa-us?careers-view=1)** - Work on **Magic Online** development setting clear production and technology direction, leading cross-functional teams to deliver an excellent customer experience on the **Magic Online** Game Service.
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Trick Jarrett](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_trickjarrett.jpg)**Trick Jarrett**  
 [@TrickMTG](https://twitter.com/TrickMTG)  

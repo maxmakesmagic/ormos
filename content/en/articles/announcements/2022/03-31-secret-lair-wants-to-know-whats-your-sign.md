@@ -60,7 +60,7 @@ archive_source:
   sha256: f0a2d2e4571b4d391d6a8c6aa3bed0d826b9a00ed6e5c6ebde9731e106e946c6
 render_recovery: []
 ---
-![The Astrology Lands title on a red-to-dark red gradient backdrop with stylized astrological symbols such as a crescent moon, a comet, a sun, a ringed planet, a hand, and a stylized eye](https://media.wizards.com/2022/images/daily/7peewbbjk5g.jpg)
+![The Astrology Lands title on a red-to-dark red gradient backdrop with stylized astrological symbols such as a crescent moon, a comet, a sun, a ringed planet, a hand, and a stylized eye](https://i.ormos.uk/a9/64/a96483b065b48de2d936d05159a4ae6f9338e9df7f1dddef19ca76d898a89a36.jpg)
 
 # Introducing *The Astrology Lands*
 
@@ -72,7 +72,7 @@ Check your star chart and get ready for a year full of astounding basic lands in
 
 # *THE ASTROLOGY LANDS: ARIES*
 
-![Five The Astrology Lands: Aries Mountain basic lands](https://media.wizards.com/2022/images/daily/m0n72sizm47.jpg)
+![Five The Astrology Lands: Aries Mountain basic lands](https://i.ormos.uk/a3/66/a3665f578bf40672a7ab1df845e011896f4675a94cdced6cdda891497b45d3cf.jpg)
 
 ![The Astrology Lands: Aries Mountain basic land](https://media.wizards.com/2022/images/daily/en_e7jaz4xv8dz.png)![The Astrology Lands: Aries Mountain basic land](https://media.wizards.com/2022/images/daily/en_e7jaz4xv8dz.png)![The Astrology Lands: Aries Mountain basic land](https://media.wizards.com/2022/images/daily/en_e7jaz4xv8dz.png)
 
@@ -101,7 +101,7 @@ Show your fiery side with these five-set bundles in either non-foil or tradition
 
 ## *NON-FOIL ARIES BUNDLE*
 
-![The Astrology Lands: Aries non-foil bundle with 25 cards in five piles](https://media.wizards.com/2022/images/daily/e4t23pqa878.jpg)
+![The Astrology Lands: Aries non-foil bundle with 25 cards in five piles](https://i.ormos.uk/07/c4/07c4c60b0e818074da9c4f93cc084dbd764f0e3c25e909c68e8558092e2000c0.jpg)
 
 **Contents**:
 
@@ -114,7 +114,7 @@ Show your fiery side with these five-set bundles in either non-foil or tradition
 
 ## *FOIL ARIES BUNDLE*
 
-![The Astrology Lands: Aries traditional foil bundle with 25 cards in five piles](https://media.wizards.com/2022/images/daily/t6mpuxt9e6q.jpg)
+![The Astrology Lands: Aries traditional foil bundle with 25 cards in five piles](https://i.ormos.uk/95/c6/95c6eb233988ecf3d4b439c9fd0fae1389e7257150dce3956c5b88929d793543.jpg)
 
 **Contents**:
 
@@ -129,7 +129,7 @@ Show your fiery side with these five-set bundles in either non-foil or tradition
 
 # *The Astrology Lands: Pisces*
 
-![The Astrology Lands: Pisces set showing five Island basic land cards](https://media.wizards.com/2022/images/daily/d3va9feag8d.jpg)
+![The Astrology Lands: Pisces set showing five Island basic land cards](https://i.ormos.uk/37/23/372318446160a3f4eb1fb1d2afb79e490a9b709b6a84d785ded0581f7a8ed881.jpg)
 
 ![The Astrology Lands: Pisces Island land card showing two blue fish swimming beneath a verdant island under a red sun and green hued sky](https://media.wizards.com/2022/images/daily/en_gjkcsy7fu9k.png)![The Astrology Lands: Pisces Island land card showing two blue fish swimming beneath a verdant island under a red sun and green hued sky](https://media.wizards.com/2022/images/daily/en_gjkcsy7fu9k.png)![The Astrology Lands: Pisces Island land card showing two blue fish swimming beneath a verdant island under a red sun and green hued sky](https://media.wizards.com/2022/images/daily/en_gjkcsy7fu9k.png)
 
@@ -158,7 +158,7 @@ Have your decks perform swimmingly with bundles that include five sets of either
 
 ## *NON-FOIL PISCES BUNDLE*
 
-![The Astrology Lands: Pisces non-foil bundle showing five sets of five Island basic land cards](https://media.wizards.com/2022/images/daily/5vjhy3wxut8e.jpg)
+![The Astrology Lands: Pisces non-foil bundle showing five sets of five Island basic land cards](https://i.ormos.uk/a8/c0/a8c0d61fcf7c41d855668bd54849f78b6af01b9bce6dd466bbd294ab1fb5ca8e.jpg)
 
 **Contents**:
 
@@ -171,7 +171,7 @@ Have your decks perform swimmingly with bundles that include five sets of either
 
 ## *FOIL PISCES BUNDLE*
 
-![The Astrology Lands: Pisces foil bundle with foil badge, showing five sets of five Island basic land cards](https://media.wizards.com/2022/images/daily/zcbsjbvvm4nv.jpg)
+![The Astrology Lands: Pisces foil bundle with foil badge, showing five sets of five Island basic land cards](https://i.ormos.uk/55/a5/55a5f369466f1e2e60a341c627110a1db63252222befe24be597f4d72d3cf668.jpg)
 
 **Contents**:
 
@@ -186,7 +186,7 @@ Have your decks perform swimmingly with bundles that include five sets of either
 
 # *THE ASTROLOGY LANDS: AQUARIUS*
 
-![The Astrology Lands: Aquarius set showing five Island basic land cards](https://media.wizards.com/2021/images/daily/b9c6s3udg5k4.jpg)
+![The Astrology Lands: Aquarius set showing five Island basic land cards](https://i.ormos.uk/e6/51/e65141d4463481445e84ec25ab1d840381c6a5cb171b1282da877f18b1e285fc.jpg)
 
 ![The Astrology Lands: Aquarius Island card image](https://media.wizards.com/2021/images/daily/en_8643qv6ejfb8.png)![The Astrology Lands: Aquarius Island card image](https://media.wizards.com/2021/images/daily/en_8643qv6ejfb8.png)![The Astrology Lands: Aquarius Island card image](https://media.wizards.com/2021/images/daily/en_8643qv6ejfb8.png)
 
@@ -214,7 +214,7 @@ With these bundles, true Aquarians will bring uncompromising individuality to th
 
 ## *NON-FOIL AQUARIUS BUNDLE*
 
-![The Astrology Lands: Aquarius non-foil bundle showing five sets of five Island basic lands](https://media.wizards.com/2021/images/daily/6n9fz3cdgvb5.jpg)
+![The Astrology Lands: Aquarius non-foil bundle showing five sets of five Island basic lands](https://i.ormos.uk/9c/70/9c705ab5ce7cb8e0bb77e691722c09e77c1517a5a66040557961626a6d2add55.jpg)
 
 **Contents**:
 
@@ -227,7 +227,7 @@ With these bundles, true Aquarians will bring uncompromising individuality to th
 
 ## *FOIL AQUARIUS BUNDLE*
 
-![The Astrology Lands: Aquarius foil bundle with foil badge, showing five sets of five Island basic lands](https://media.wizards.com/2021/images/daily/84nxzw27zqy3.jpg)
+![The Astrology Lands: Aquarius foil bundle with foil badge, showing five sets of five Island basic lands](https://i.ormos.uk/75/a5/75a5c4cae3764ffc9a620949cc97f9789c634857deb485e34877519a36c4fa3c.jpg)
 
 **Contents**:
 
@@ -242,7 +242,7 @@ With these bundles, true Aquarians will bring uncompromising individuality to th
 
 # *The Astrology Lands: Capricorn*
 
-![The Astrology Lands: Capricorn set showing five Swamp basic land cards](https://media.wizards.com/2021/images/daily/nwyebdy237.jpg)
+![The Astrology Lands: Capricorn set showing five Swamp basic land cards](https://i.ormos.uk/45/16/4516e34cb20ad8f7005c8aabc04b6f8b3bb527741c191954ad17b76a66c95277.jpg)
 
 ![](https://media.wizards.com/2021/images/daily/en_Un27sdbtwe.png)![](https://media.wizards.com/2021/images/daily/en_Un27sdbtwe.png)![](https://media.wizards.com/2021/images/daily/en_Un27sdbtwe.png)
 
@@ -271,7 +271,7 @@ Make Capricorn ascendant in your decks with these bundles. Each bundle includes 
 
 ## *NON-FOIL CAPRICORN BUNDLE*
 
-![The Astrology Lands foil bundle showing five sets of five Swamp basic lands](https://media.wizards.com/2021/images/daily/Ju27sdbtwe.jpg)
+![The Astrology Lands foil bundle showing five sets of five Swamp basic lands](https://i.ormos.uk/5c/05/5c05e3e7f75ccff1619b0648f21d5ec1dc4fe2743d797b4e4630097ca27a15eb.jpg)
 
 **Contents**:
 
@@ -285,7 +285,7 @@ Make Capricorn ascendant in your decks with these bundles. Each bundle includes 
 
 ## *FOIL CAPRICORN BUNDLE*
 
-![The Astrology Lands foil bundle with foil badge, showing five sets of five Swamp basic lands](https://media.wizards.com/2021/images/daily/N2y26sdbte.jpg)
+![The Astrology Lands foil bundle with foil badge, showing five sets of five Swamp basic lands](https://i.ormos.uk/37/8b/378bf63a1e0cb72056bd5a93c54f861ff1562714f079cd57ad7cc7875c5d7ea1.jpg)
 
 **Contents**:
 

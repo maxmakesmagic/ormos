@@ -155,7 +155,7 @@ Wizards wants to make Modern less of a combo-oriented format. This allows creatu
 
 I'm a Johnny/Spike, though. I want to dome my opponent for huge amounts of damage on the third turn. It's gotten pretty difficult to do so with the new set of bannings. Today, I'm going to offer up another round of Pyromancer strategies. This time, we'll be arming ourselves with an often overlooked enchantment from *Future Sight*, Pyromancer's Swath.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab167_swath.jpg) 
+![](https://i.ormos.uk/21/19/2119673b4d9e1f0437824be6c8570011d5f61ad2ff67086f991aeaff37c737b1.jpg)
 
 Pyromancer's Swath | Art by [Hideaki Takamura](https://web.archive.org/web/20111102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Hideaki+Takamura%22])
 
@@ -300,10 +300,10 @@ Here's the final list:
 
 I played a few matches with the deck on **Magic Online** to see how it fared against players' latest Modern creations.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab167_match1header.jpg) 
+![](https://i.ormos.uk/6e/69/6e69415fb716a210598910f143ef33969eb68ebaa938524618f01fb1eec34dd5.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab167_noble.jpg)
+ ![](https://i.ormos.uk/aa/02/aa02856df0997c8a30c50f667c18fac2ad2c7e6d68b940a4f995f804ae4a25b0.jpg)
 
 I lost the roll and kept Shivan Reef, Serum Visions, Peer Through Depths, Pyretic Ritual, Seething Song, Pyromancer's Swath, and Manamorphose. My opponent cracked a fetch land, grabbed an Overgrown Tomb untapped, cast a Noble Hierarch, and passed the turn at 17 life. I drew a Breeding Pool, played it untapped, cast Serum Visions, drew a Pyretic Ritual, and used scry to leave a Grapeshot on the top of my library. My opponent cast a Dark Confidant, played Misty Rainforest, and passed the turn.
 
@@ -316,7 +316,7 @@ Green decks are sure to have enchantment removal like Krosan Grip after sideboar
 ![](https://i.ormos.uk/17/e2/17e266914a199e757e0eb8bbef150c72fedb2464fad87b73df80357810eaa23e.jpg) 
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab167_dark.jpg)
+ ![](https://i.ormos.uk/7b/b9/7bb9ca96f920dc08e5817ac3fdabb2e99339761173fd89046d037ebf5ca23ca5.jpg)
 
 I kept Mountain, Steam Vents, 2 Manamorphose, Empty the Warrens, Seething Song, and Gitaxian Probe. My opponent played a fetch land and cracked it for a basic Swamp. Thoughtseize targeted me, and my Empty the Warrens hit the bin. I drew a Goblin Bushwhacker, played my Steam Vents tapped, and passed the turn. My opponent played a Breeding Pool untapped and cast Dark Confidant. I drew a Magma Jet and cast it targeting the Dark Confidant, putting two lands on the bottom of my library. My opponent cast another Dark Confidant and passed the turn.
 
@@ -328,10 +328,10 @@ I drew a Pyretic Ritual and decided that I needed to go for my combo. I cast Pyr
 
   
 
-![](http://media.wizards.com/images/magic/daily/boab/boab167_match2header.jpg) 
+![](https://i.ormos.uk/b4/ce/b4ce47a2a3bd89b1bb03f42c929c0018a351edc10cf98a8ffd3f6ab60e9a7bd2.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab167_guide.jpg)
+ ![](https://i.ormos.uk/f4/08/f408117ed99bed8e6e947b3e901072503e50c5bdcb742428ebd031c1057f8c81.jpg)
 
 I won the roll and kept Island, Scalding Tarn, Halimar Depths, Pyretic Ritual, Seething Song, Desperate Ritual, and Sleight of Hand. I played my Halimar Depths and left a Grapeshot on top of two lands. My opponent cast a Goblin Guide and attacked. I revealed a Grapeshot, so my opponent knew it was vital to kill me as fast as possible. I drew the Grapeshot, played Scalding Tarn, sacrificed it for a basic Mountain to shuffle away the lackluster top of my library, and cast Sleight of Hand, finding another Grapeshot.
 
@@ -342,7 +342,7 @@ My opponent attacked for another 2; I revealed a Steam Vents, which went to my h
 ![](https://i.ormos.uk/17/e2/17e266914a199e757e0eb8bbef150c72fedb2464fad87b73df80357810eaa23e.jpg) 
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab167_strom.jpg)
+ ![](https://i.ormos.uk/3f/7a/3f7a5e6487b1e5226e366b7a638f06cbf95bfde620b37d4943f0eeb19ea27253.jpg)
 
 I mulliganed and kept Island, Shivan Reef, 2 Seething Song, Grapeshot, Serum Visions. My opponent led things off with a Stromkirk Noble, a card I was surprised to see in Modern. I drew a Shivan Reef, played my Island, cast Serum Visions, drew Serum Visions, and scryed a Magma Jet to the top of my deck. My opponent attacked for 1 and cast Keldon Marauders. On my turn, I drew Magma Jet, cast it targeting the Stromkirk Noble, and left a Manamorphose on the top of my library. My opponent cast a Boggart Ram-Gang and attacked me for 6.
 

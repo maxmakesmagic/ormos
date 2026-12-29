@@ -106,7 +106,7 @@ On the other hand, "non-Spirits?" Yep, that's ultra hackable, or least vulnerabl
 
 Let's recap with this calm sentence, which perhaps feels like a cool, restoring breeze: So far, the combo involves [Requiem Angel](https://web.archive.org/web/20120329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Requiem+Angel) and an [Amoeboid Changeling](https://web.archive.org/web/20120329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amoeboid+Changeling) with a Staff. The last ingredients are any other creature (a spare [Merfolk Looter](https://web.archive.org/web/20120329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter), perhaps) and the killer [Blasting Station](https://web.archive.org/web/20120329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blasting+Station). Here we go. Sac the Looter to the Station to ping your opponent. The Angel will make a Spirit and untap the Station. Take away the Spirit's creature types with the Changeling, so it's a Nothing. Sac the Nothing to the Station, and the Changeling untaps, allowing the whole process to spin around a tipped-over eight. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl188_inf.jpg)  
+![](https://i.ormos.uk/cd/cb/cdcb23267c06575d654f31384ab4dfd3abfd4bd82ec370e42bd13366c1194344.jpg)
 
 Other than [Fabricate](https://web.archive.org/web/20120329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fabricate) to find my artifacts, I used the aforementioned [Merfolk Looter](https://web.archive.org/web/20120329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter) as a supplier of fresh cards. This selection eventually ushers in a Merfolk tribal cushion, often a nice supporting shell for complex combination aims. Merfolk are a flexible tribe, and I chose some of their more defensive denizens. [Silvergill Douser](https://web.archive.org/web/20120329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silvergill+Douser) and [Harpoon Sniper](https://web.archive.org/web/20120329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harpoon+Sniper) can tangle up your opponent's combat plans. [Summon the School](https://web.archive.org/web/20120329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summon+the+School) keeps the fish flow functional, and if a [Judge of Currents](https://web.archive.org/web/20120329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Judge+of+Currents) is around, it can pad your life total. And as a bit of trickery, I added [Ovinize](https://web.archive.org/web/20120329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ovinize). There's nothing quite like Sheepifying non-Sheep (especially when a Sniper or Staff can then pick them off).
 
@@ -173,7 +173,7 @@ Ouija
 
 Did you know, if a bunch of **Magic** players hold hands and form an energy bond around a [Séance](https://web.archive.org/web/20120329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=S%C3%A9ance), and someone happens to have a miniscule magnifying glass and the ability to read it, the glass will pass over a sequence of letters in the card text (pausing for precisely seven seconds in between letters) that spells out "YOU ARE ALREADY BORED OF THIS STUPID JOKE?"
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl188_sea.jpg)
+![](https://i.ormos.uk/0c/cf/0ccf3e5090f0f9adb6edac660830191fc18c53fa0b3bc3a309cbef3c93179f3c.jpg)
 
 [Séance](https://web.archive.org/web/20120329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=S%C3%A9ance) | Art by [David Rapoza](https://web.archive.org/web/20120329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22David+Rapoza%22%5D)
 
@@ -246,7 +246,7 @@ Fatigue
 
 For roughly four years now, I've been on this Lab roller-coaster, and at times it feels like someone's slapped me with a [Curse of Exhaustion](https://web.archive.org/web/20120329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+Exhaustion). After building my [four-color Curse deck](/en/articles/from-the-lab/2012/02-16-sardonic-sneakings) earlier this year, I figured that would be my final acquaintance with the one-sided [Rule of Law](https://web.archive.org/web/20120329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rule+of+Law). A recent email from Travis NoLastName brought an interesting Standard combo with the white Curse to light, however. I was hooked from the outset, namely because of [Knowledge Pool](https://web.archive.org/web/20120329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knowledge+Pool). That card is a decent way to excite me.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl188_kno.jpg)
+![](https://i.ormos.uk/f5/29/f5290bd85530488b1aad5074bf6451271e887dd59403baf6f065592a0e8bd745.jpg)
 
 [Knowledge Pool](https://web.archive.org/web/20120329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knowledge+Pool) | Art by [Mike Bierek](https://web.archive.org/web/20120329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Mike+Bierek%22%5D)
 

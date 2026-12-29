@@ -98,7 +98,7 @@ Oliver chose to draw first yet again in Game 2, and after he mulliganed down to 
 
 Soorani got quickly on the board with a turn-two [Temur Charger](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Charger), followed by a [Jeskai Windscout](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Windscout). After Oliver's morph traded with the Charger, Soorani followed up with a morphed [Abomination of Gudul](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abomination+of+Gudul). Oliver countered with a morph of his own, flipping it up to reveal—what else—a [Monastery Flock](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Flock), which held off the Windscout.
 
-![](http://media.wizards.com/2014/events/gpbal15/round-5-feature-oliver.jpg)
+![](https://i.ormos.uk/72/06/7206103d88332ad0757443bc2702854c9a5f598372c924bca5f5bd087a5e7cd9.jpg)
 
 *Oliver puts up a gate around "Flock City."* 
 

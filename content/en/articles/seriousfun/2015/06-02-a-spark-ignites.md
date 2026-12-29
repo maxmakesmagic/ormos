@@ -72,23 +72,23 @@ When I hear about origin stories, I think about superheroes. Characters like Spi
 
 Enjoy!
 
-![](http://media.wizards.com/2015/images/daily/OS_Pic_1.jpg)
+![](https://i.ormos.uk/08/45/08453252e7e27a547dc7aa93c207ef94ae51a005daf80b170cd53cfbf893f7fe.jpg)
 
-![](http://media.wizards.com/2015/images/daily/OS_Pic_2.jpg)
+![](https://i.ormos.uk/49/62/49624e0d8b95530c315599c53e3daf8c21b4d9d2c3ad8bee4b4e97c825f52f5b.jpg)
 
-![](http://media.wizards.com/2015/images/daily/OS_Pic_3.jpg)
+![](https://i.ormos.uk/bb/40/bb406ffa0fd13173c08bb80803df93aece4604e6abd6acf85fef8c80cb40c50c.jpg)
 
-![](http://media.wizards.com/2015/images/daily/OS_Pic_4.jpg)
+![](https://i.ormos.uk/43/35/433546bf0e7928c64e5d6d63055fb494fbb3ee5d5e4afcaccc69f8faaafe1b39.jpg)
 
-![](http://media.wizards.com/2015/images/daily/OS_Pic_5.jpg)
+![](https://i.ormos.uk/8f/1c/8f1c179a8f97efe98342cbbce3326581279d75880bad10b70630c9a318f757b0.jpg)
 
-![](http://media.wizards.com/2015/images/daily/OS_Pic_6.jpg)
+![](https://i.ormos.uk/a2/ab/a2ab3207caa176b2c96e0a60dc921f762831bd6e7cdb112981eccdb0c8bbaddb.jpg)
 
-![](http://media.wizards.com/2015/images/daily/OS_Pic_7.jpg)
+![](https://i.ormos.uk/db/8a/db8a0997b59f583d51a325984946568e605820dbfa2263a98c695c413ecb6edd.jpg)
 
-![](http://media.wizards.com/2015/images/daily/OS_Pic_8.jpg)
+![](https://i.ormos.uk/59/46/594685f9d984e1e9af14300d674e18e8e6eeb01381c3293290f68f9c832e9f96.jpg)
 
-![](http://media.wizards.com/2015/images/daily/OS_Pic_9.jpg)
+![](https://i.ormos.uk/99/7d/997d1633da294af633571442eb4b4a45ea352c12ce79b42a353ce2cd7230e0a0.jpg)
 
 Bruce Richard
 

@@ -65,7 +65,7 @@ And the *Battle for Zendikar* Sealed format is complex and unforgiving. When hal
 
 Below is a sample Sealed pool that various pros will be looking at later in the day. For ease, after the full pool is each color broken out individually. Think how you would build the pool, then see how it matches up with the pros' builds later on.
 
-![](http://media.wizards.com/2015/events/gpatl15/gpatl15_sealed-1.jpg)
+![](https://i.ormos.uk/5f/1c/5f1c6c6cde1ad9dde47c5a143468cf5842cc11e8e0cde1aaaae297890744c7f4.jpg)
 
 The clock is ticking; your White is good, but where do you go from there?
 

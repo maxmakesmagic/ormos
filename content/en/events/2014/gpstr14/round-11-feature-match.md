@@ -66,7 +66,7 @@ Winter was first on the board in game one with two Heir of the Wild. Flochäs op
 
 Winter put down Trial of Mystery, but with no creatures other than Archer's [Parapet](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Parapet), it looked like Floch might turn the race around with a second copy of [Summit Prowler](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summit+Prowler).
 
-![](http://media.wizards.com/2014/events/gpstr14/fm11_winter.jpg)
+![](https://i.ormos.uk/92/3a/923ae4d7e92aa1ac9a7f0096ec3761ccb5babcae3a54aff3b2ac927af338a4bf.jpg)
 
 *Morten Winter*
 

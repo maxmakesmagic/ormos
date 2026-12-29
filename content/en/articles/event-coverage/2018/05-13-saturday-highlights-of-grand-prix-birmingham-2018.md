@@ -75,7 +75,7 @@ Are you dedicated enough to fly 28 hours from the other side of the world...?
 
 These guys did, coming all the way to Grand Prix Birmingham from Sydney, Australia. Okay, that is some keenness for the Legacy format.
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/bs_01.jpg)  
+![](https://i.ormos.uk/8d/53/8d53ac38461fcc692d379aa5b55fd6ddf2a0aedec88054c8e672b048bdaef382.jpg)\
 *Matthew Spinks, Damien Berry and Thomas Koch* 
 
 They are Damien Berry, Thomas Koch and Matthew Spinks.
@@ -124,7 +124,7 @@ Never mind. It sounded like they'd had a fun weekend, which was the most importa
 
 Also travelling a long way to be here at the weekend was Zan Syed of the United States. Syed is from Atlanta, Georgia and was currently trying to grind up from Bronze to Silver and add a second Pro Tour invite to his resume.
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/bs_02.jpg)
+![](https://i.ormos.uk/72/f2/72f27dbd85a6ddebe9f0de58acc1f8370624d6cc41f76ae5fb24741a7a79aa63.jpg)
 
 Syed had suffered the heartache of missing out on a couple of win-and-ins at recent US Grand Prix and was here on a quest to accumulate enough precious Pro Points to bump up to Silver level and a Pro Tour invite.
 
@@ -162,7 +162,7 @@ While I wasn't able to confirm it, at 52 I think Campbell might be the oldest pl
 
 This was that one tournament where the fairytale script was being followed, so it was inevitable that Campbell would successfully navigate two tricky matches against first Mertin's Dredge deck and then De Gruyter's Steel Stompy to make it all the way to the final. All the way he was cheered on by an exemplary Scottish crowd.
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/bs_03.jpg)
+![](https://i.ormos.uk/52/cb/52cbab07539c4c89983f1529970a0fe373accfc749b88be7c1b0c86e5dd34f4e.jpg)
 
 Guys, I cannot express how awesome you were for that Top 8. I've never seen or felt anything like that. It was a credit to Scottish *Magic* and I heartily recommend checking out the video coverage of the Top 8. 
 
@@ -174,11 +174,11 @@ For me this was a more personal game than most as I've known Gary for years. Obv
 
 There was a pause, then Campbell tapped his Chalice to counter the Lighting Bolt. The Scottish contingent behind the commentary team of Riley Knight and Raph Levy erupted in jubilation. The old man, the beating heart, of Scottish *Magic* had earned a Grand Prix title after 25 years of playing the game. 
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/bs_04.jpg)
+![](https://i.ormos.uk/63/95/6395b8c263cb869fc067dcd2d3f62d405252f3891918f47f3ec19a1abb72530f.jpg)
 
 They say that nice guys come last, that nice guys don't win, and—taking nothing away from Grzegorz Kowalski, who is an excellent player in excellent form—today one of the nicest players in the game won a Grand Prix title.
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/bs_05.jpg)
+![](https://i.ormos.uk/9b/61/9b61c7aee07ed0f082741b647949de2263601ef9336aa11d3233f07e26184491.jpg)
 
 And I don't care how sappy that sounds, sometimes some stories feel right and it's a true pleasure to tell them.
 
@@ -200,7 +200,7 @@ Now, we're obviously not in the business of ever downplaying the success of a re
 
 Simon Nielsen, for instance, said, "*Dominaria* is quite an impressive set! Not only does it bring a lush and interesting Limited environment into our hands, but you can already start to feel the impact of the Play Design team. Standard is amazing currently, and *Dominaria* seems to have shaken things up completely. You can barely use information from two months ago anymore." 
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/bs_nielsen.jpg)  
+![](https://i.ormos.uk/a1/86/a1861fa3a477b35bf796978a9d7b0cf5dfc78fb534ce1e45341405acabbfc6b1.jpg)\
 *Simon Nielsen, four-time GP Top 8er and World* Magic *Cup champion* 
 
 "Testing *Dominaria* Standard has been a ton of fun!" Gerry Thompson mentioned, while (7) Javier Dominguez went on the record saying: "I love the design! There are many cards that seem powerful enough to affect Standard, but none of them is like obviously too powerful. The set just redefined the format, since now the best creatures have to face better answers." 
@@ -215,7 +215,7 @@ If one wanted to sing the praises of *Dominaria*, there hardly could be a better
 
 "One, since the format is new and relatively undefined, I want to play something proactive, even if it doesn't fit my preferences. For that reason, White-Blue Control and other [Torrential Gearhulk](https://web.archive.org/web/20180513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk) shells were discarded pretty easily.
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/bs_depraz.jpg)  
+![](https://i.ormos.uk/f0/93/f0932414375ed2f53f168090b6426a2d93296935802105ccb2922076a0de5ac2.jpg)\
 *Jean-Emmanuel Depraz, champion of GP Warsaw 2017 and quarterfinalist at Pro Tour* Rivals of Ixalan 
 
 "Two, toughness 1 is more of a downside than it has ever been in Standard before. [Walking Ballista](https://web.archive.org/web/20180513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Ballista) and [Goblin Chainwhirler](https://web.archive.org/web/20180513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chainwhirler) are among the most impressive cards I've seen, and there are lists that run both. This affects the performances of some other potentially format-defining cards, like [Bomat Courier](https://web.archive.org/web/20180513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomat+Courier), [Llanowar Elves](https://web.archive.org/web/20180513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves), and [Glint-Sleeve Siphoner](https://web.archive.org/web/20180513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint-Sleeve+Siphoner).
@@ -228,7 +228,7 @@ Gerry Thompson was another person who had a lot to say about how he expected *Do
 
 "There are old favorites like Mono-Red Aggro, Black-Green Constrictor, and White-Blue Control, but some tier-two archetypes like Green-White Tokens and Mono-Green Aggro also received enough toys to make them competitive," said Thompson.
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/bs_thompson.jpg)  
+![](https://i.ormos.uk/4d/6d/4d6d84ba31222255ca34db3bf20db7cb0c7371f8776cba70be1050fff93e0261.jpg)\
 *Gerry Thompson, twelve-time GP Top 8er and champion of Pro Tour* Amonkhet 
 
 "White is by far the biggest winner in *Dominaria*, which leads to a dramatic shift in color balance. Black has largely been supplanted as the midrange/control color, so you can expect to see fewer [Vraska's Contempt](https://web.archive.org/web/20180513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vraska%27s+Contempt)s overall. 
@@ -249,14 +249,14 @@ Simon Nielsen chimed in with his take on the format too: "Obviously Karn, Teferi
 
 Louis Deltour focused on the fall of the old gods: "*Rivals of Ixalan* Standard was basically all about [The Scarab God](https://web.archive.org/web/20180513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God)—either you tried to go really under it with Mono-Red or you had to go above and beyond to overpower it by playing a weird linear strategy that would fade out as soon as the blue-black midrange decks adapted to you. 
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/bs_deltour.jpg)  
+![](https://i.ormos.uk/ad/ca/adca82e5f74df10d8bbd447e4100fbef6ccc6352b17f453e9a238728273e5207.jpg)\
 *Louis Deltour, four-time GP semifinalist, two-time finalist* 
 
 "*Dominaria* added a lot of impactful mid-game threats that can leave you too far behind when [The Scarab God](https://web.archive.org/web/20180513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God) comes online, so it doesn't see nearly as much play. I expect [The Scarab God](https://web.archive.org/web/20180513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God) domination to end, but blue-black based midrange is going to have its moment in the future when the meta is more defined." 
 
 Over and over again, people brought up [Heart of Kiran](https://web.archive.org/web/20180513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran). "A card that got resurrected is [Heart of Kiran](https://web.archive.org/web/20180513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran)," said Thoralf Severin. "The interaction between it and [Karn, Scion of Urza](https://web.archive.org/web/20180513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn%2C+Scion+of+Urza) is very agressive and offers lots of protection at the same time."
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/bs_severin.jpg)  
+![](https://i.ormos.uk/66/1f/661fac05ac6290d38deb0c3df0aecffa2be571f5642fe67d55a93a50d612fa3c.jpg)\
 *Thoralf Severin, three-time GP semifinalist* 
 
 Severin had been undecided between playing White-Blue Control and Black-Red Vehicles at this event, and admitted that both were somewhat obvious choices. If anything could be considered established archetypes at this point at all, it probably were these two. But he hinted at experiments with some considerably spicier stuff for the upcoming Pro Tour.
@@ -283,7 +283,7 @@ First the mono-black mage in question kicked [Josu Vess, Lich Knight](https://we
 
 The game ended soon after, in aptly amazing fashion, with yet another escalation:
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/bs_escalation.jpg)
+![](https://i.ormos.uk/db/00/db0044c319af94c099cece309cb6032a6af16a5662cd34917543ad6fc3c56eea.jpg)
 
 Karn's +1 ability found [Gonti, Lord of Luxury](https://web.archive.org/web/20180513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gonti%2C+Lord+of+Luxury) as well as [Torment of Hailfire](https://web.archive.org/web/20180513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torment+of+Hailfire). The latter was of course exiled, but Gonti was cast and found yet another Karn on top of the unlucky pro player's library. This Karn in turn—in fact during the very same turn still—led to [Torment of Hailfire](https://web.archive.org/web/20180513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torment+of+Hailfire) with X=17.
 
@@ -293,7 +293,7 @@ I, as well as the crowd that had gathered by this point, was suitably impressed.
 
 Following up on the previous segment, I was even more impressed when the mono-black mage then showed up for the 8-0 group photo!
 
-![](http://media.wizards.com/2018/events/gpbir18-legacy/bs_8-0.jpg)
+![](https://i.ormos.uk/d0/18/d0187eb87d198dc3444b8f97c3a50485dc74892342613b88d2188a0bc5a183ad.jpg)
 
 Congratulations for remaining undefeated in Standard so far to: Mario Rodenas Lopez, Ashley Baden, Klaas Gruber, Sean Lynch, Alexander Hugill, Marco Del Pivo, Mark McGovern (pictured above, left to right) as well as Davide Cappiello and Goncalo Pinto (not pictured).
 

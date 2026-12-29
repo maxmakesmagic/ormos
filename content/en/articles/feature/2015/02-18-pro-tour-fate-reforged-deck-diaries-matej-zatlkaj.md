@@ -72,7 +72,7 @@ render_recovery:
 
 *Below are the three drafts prior to the final deck he registered. Enjoy!*
 
-![](http://media.wizards.com/2015/images/daily/ptfrf_zatlkaj.png)
+![](https://i.ormos.uk/6c/20/6c20fb6181c1678b3951bc0d8ea7dc4518ee3215ed988e14b4b052b41512db36.png)
 
 *Matej Zatlkaj*
 

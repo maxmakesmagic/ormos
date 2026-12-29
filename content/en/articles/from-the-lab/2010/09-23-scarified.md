@@ -152,7 +152,7 @@ render_recovery:
 ---
 Hello all, and welcome back to the Lab! These past couple of weeks, Wizards has been honoring its quarterly tradition of a previewing a new set, card by card. It's like a lamp is slowly lighting up a dark room: The enlightening knowledge trickles in, bit by bit, and builds up to a giant crescendo of light where the whole lamp suddenly turns on. For those still in the dark (get it?) I'd recommend heading over to the newly dropped [Visual Spoiler](https://web.archive.org/web/20130701161434/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/scarsofmirrodin/spoiler), for that moment has arrived. All of *Scars of Mirrodin* is finally viewable!
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl109_lurkingSom.jpg) 
+![](https://i.ormos.uk/f3/1c/f31c0a3829ff8b150399776120ff5222a58f207002f9f55a73a0acb67d12ab90.jpg)
 
   
 
@@ -160,7 +160,7 @@ Now, I don't know about you all, but *Scars of Mirrodin* has me amped more than 
 
 Secondly, I happened to be a big fan of *Mirrodin* block back in 2003. I think I may have opened more overall booster packs from all three sets (*Mirrodin*, *Darksteel*, and *Fifth Dawn*) than from any other block. Equipment, imprint, and the lovable robo-roaches themselves, the Myr, are among my favorite themes returning in *Scars*.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl109_demon.jpg) 
+![](https://i.ormos.uk/07/bb/07bbf85913c4bf2c29d72ffe0d5546d47c05982a6aebd2fde3e264523a5f163b.jpg)
 
   
 
@@ -172,7 +172,7 @@ So, consider me completely re-converted to all things Mirrodin—or Scarified, a
 
 Since the Visual Spoiler went up yesterday, I was originally going to dive headfirst into some exciting *Scars* cards to see what insanity I could create with them. A couple things stopped me from doing that. First off all, it's just strategic: I'm sure certain theme weeks are on the horizon, and I don't want to use up any potential material. Secondly, I don't want to delve into the set without playing with it at a Prerelease, so I'm going to hold off until next week.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl109_oozeRedux.jpg) 
+![](https://i.ormos.uk/53/2e/532e68a8af9bc3ef5b58ce9a277d2389b6927d888aa5d4580b69fb11e5e70d15.jpg)
 
   
 
@@ -247,7 +247,7 @@ If you do get Necrotic Ooze + Myr Propagator up and running, try to make a ton o
 
 As I previously mentioned, I received a lot of mail regarding Necrotic Ooze's true potential. Many people wrote something to the effect of, "How about Gigantomancer?" Many more people took cynical slants with a version of, "How did you miss Fauna Shaman?" It's true those two green creatures offer two other Standard ideas with Necrotic Ooze, to go along with the two I created from last week.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl109_buriedAlive.jpg) 
+![](https://i.ormos.uk/4a/b0/4ab0dce0e9cbda7e3c6797046d6eb3b7db166304a1e7a43f374443ce94b350e4.jpg)
 
   
 
@@ -333,7 +333,7 @@ How about that? Christian used the graveyard as a workshop for the always-mallea
 
 I decided to take a look at the original *Mirrodin*'s rares on a whim, hoping for some inspiration. Besides, looking at *Mirrodin*'s rares is fun anyway. The list reads like a future stockpile of what would become mythic rares (Mindslaver and Platinum Angel, anyone?). One card, Timesifter, reads just as broken for me as it did seven years ago.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl109_timesifter.jpg) 
+![](https://i.ormos.uk/f1/16/f116936d91ffbfb0aa06f9bc881d1baa54e000c5b429bb005fcc980c45b2e734.jpg)
 
   
 
@@ -345,7 +345,7 @@ How best to use Timesifter? It's tricky to get a complete cycle of infinite turn
 
 Two split cards and all five colors? Looks like we'll need some super land fixing! We'll need to suck the lands out of the deck quickly anyway. One of my favorite parts about playing a control deck with Research is that I can eventually find any win condition that I want. In a five-color deck, that's especially true! I couldn't resist adding Draco, which is absolutely tailor-made for this deck in a hilarious way (the highest converted mana cost, and the most secret domain ability ever!) 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl109_septer.jpg) 
+![](https://i.ormos.uk/27/0c/270c1969529ce8fa268560f20071b735a26eac975ab1580f8c2ca25468c592d0.jpg)
 
   
 

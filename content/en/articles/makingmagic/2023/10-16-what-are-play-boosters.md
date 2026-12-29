@@ -145,7 +145,7 @@ How we design sets is heavily influenced by the means we package it in boosters.
 
 Now that I've walked through what we changed, I want to get into the specifics of what the new Play Booster will include. (Below, I'm going to list some details about the make-up of Play Boosters. Things like the percentage of time you'll see certain cards or rarities, or whether certain types of cards show up in certain slots. These will be correct for *Murders at Karlov Manor*, the first place you'll see Play Boosters, but some may change from set to set. In other words, Play Boosters will follow this general pattern for slots, but the details may vary from set to set. We'll continue publishing details for the contents of products and boosters of new releases, typically titled "Collecting \[Set Name\].")
 
-![Play Booster Overview](https://media.wizards.com/2023/images/daily/en_d892nBYbweb2.jpg)
+![Play Booster Overview](https://i.ormos.uk/ba/7b/ba7b66b05baa24f011700d3d3c189edf45b6b753da2715e03240401f2005afaf.jpg)
 
 **Slots #1–6: Commons**
 

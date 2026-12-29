@@ -66,7 +66,7 @@ Cracking [Polluted Delta](https://web.archive.org/web/20150418000000/http://gath
 
 The [Bayou](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bayou) turned out to be a costly liability. Tsumura wasted no time stripping it away with [Wasteland](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland), before pointing [Disfigure](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disfigure) at [Deathrite Shaman](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman).
 
- *![](http://media.wizards.com/2015/events/gpkyo15/r5_tsumura.jpg)  
+ *![](https://i.ormos.uk/5b/7b/5b7b06ce5043913f43daaae388db6aa31892a1e8be3b4fa74b0b7b191d22cde8.jpg)\
  Kenji Tsumura paralyzes Oliver Ruel with a timely [Wasteland](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland) and [Disfigure](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disfigure).* 
 
 "Oh dear, I did not see the double whammy coming!"
@@ -85,7 +85,7 @@ Turning [Wirewood Symbiote](https://web.archive.org/web/20150418000000/http://ga
 
 When Tsumura's next attack wasn't lethal he passed the turn with only one card in his hand, a [Force of Will](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) that he couldn't cast. This was the perfect window for Ruel to attempt the combo. Drawing a second [Glimpse of Nature](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimpse+of+Nature) from his first, that allowed Ruel to recover from practically nothing to turn the tables and steal the game. A couple of [Nettle Sentinel](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettle+Sentinel)s, ten other elves and twenty over cards later, Tsumura was convinced that he was a turn too late.
 
- *![](http://media.wizards.com/2015/events/gpkyo15/OlivierRuelBoard.jpg)  
+ *![](https://i.ormos.uk/b3/4d/b34de6f1b9849757400690ac3189f665958ed253efd2d50234b7e4d5ac562ce9.jpg)\
  "I'll play an Elf, untap my [Nettle Sentinel](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettle+Sentinel)s and draw a card. Rinse, wash, repeat."* 
 
 **Olivier Ruel 1 – Kenji Tsumura 0** 
@@ -98,7 +98,7 @@ Using [Thoughtseize](https://web.archive.org/web/20150418000000/http://gatherer.
 
 Ruel dropped [Deathrite Shaman](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) and [Gaea's Cradle](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Cradle), and used [Abrupt Decay](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay) to relieve him of the aerial pressure. He then passed the turn while staring at his awkward grip of cards. 
 
- *![](http://media.wizards.com/2015/events/gpkyo15/KenjiTsumuraThoughtseize.jpg)  
+ *![](https://i.ormos.uk/04/16/04163d387cd874fbdbab5a369a6377ebf5051557ac90c1fb4cf3cb3688c65ab3.jpg)\
  Ruel loses [Wirewood Symbiote](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Symbiote) from Tsumura's [Thoughtseize](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize).* 
 
 After holding it out for a couple of turns, Ruel tried to combo off with [Glimpse of Nature](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimpse+of+Nature) and Tsumura wiped away [Llanowar Elves](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) and [Wirewood Symbiote](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Symbiote) with [Golgari Charm](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Charm) with [Nettle Sentinel](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettle+Sentinel)s on the stack. The Glimpse was not 'wasted' though, since it gained him [Reclamation Sage](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reclamation+Sage) to kill the opposing [Grafdigger's Cage](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grafdigger%27s+Cage).
@@ -109,12 +109,12 @@ However, his fortune was short-lived since Ruel topdecked [Wirewood Symbiote](ht
 
 Ruel flipped it over. It was [Natural Order](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Natural+Order).
 
- *![](http://media.wizards.com/2015/events/gpkyo15/R5_ruel.jpg)  
+ *![](https://i.ormos.uk/77/41/7741de1022e48b6cfeb12ef85fec58a51d13b6ad6cb84938bb0d84112cf07eaf.jpg)\
  Ruel joked about putting a [Quirion Ranger](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quirion+Ranger) onto the battlefield, but eventually decided on the game-ending [Craterhoof Behemoth](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Craterhoof+Behemoth).* 
 
 **Olivier Ruel 2 – Kenji Tsumura 0** 
 
-![](http://media.wizards.com/2015/events/gpkyo15/HOFBadges.jpg)  
+![](https://i.ormos.uk/ea/e1/eae151349f8de9508d003ea122ff943aa393d497ceca5c5528303441ac6c323f.jpg)\
  *Good friends autograph “I Played A Hall of Famer Badge” for each other, for old times sake.* 
 
 *   [Complete coverage of Grand Prix Kyōto](https://web.archive.org/web/20150418000000/http://magic.wizards.com/node/378321)

@@ -74,7 +74,7 @@ They'll take any card of yours that's not strapped down. If it *is* strapped dow
 
 It doesn't stop there!
 
-![](http://media.wizards.com/2016/images/daily/FP20160318_Blue-Shenanigans.png)
+![](https://i.ormos.uk/0e/53/0e538a521f78d3dc942b79b26679bdf6d10c5e15ac6f9dd46fb2aabbeee77469.png)
 
 Corruption. Intimidation. Kidnapping. Betrayal. Is there any low a blue mage won't descend to in their pursuit of taking cards you paid hard-earned mana for?
 
@@ -100,7 +100,7 @@ So where does Welcome to the Fold fit within the realm of "control magic" effect
 
 For four mana, you can steal a creature with toughness 2 or less. That is a healthy range of creatures, including most of *Magic* *Origin*'s Planeswalkers (though note that, if they flip, they go back to their owner):
 
-![](http://media.wizards.com/2016/images/daily/FP20160318_ORI-Walkers.png)
+![](https://i.ormos.uk/b1/2f/b12f71667417a6fb939a7ecaaebe4337ff18152504663fa41a9007586cba7576.png)
 
 Early game, Welcome to the Fold can either nab one of these high-value targets or help slow early aggression. A four-cost [Control Magic](https://web.archive.org/web/20160318000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Control+Magic) that takes smaller aggro creatures is not bad, but not overwhelming.
 

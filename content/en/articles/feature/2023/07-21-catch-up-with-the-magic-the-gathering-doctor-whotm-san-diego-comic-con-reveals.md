@@ -85,29 +85,29 @@ Gavin showcased some of the cards and art from each *Magic: The Gathering® – 
 
 The first deck Gavin highlighted was "Blast from the Past," a green-white-blue deck featuring the first eight main incarnations of the Doctor. Several *Magic* artists have lent their skills to *Doctor Who™*, giving us a look at several characters, even the First Doctor.
 
-![](https://media.wizards.com/2023/images/daily/ubeRdPNYtQ.png)
+![](https://i.ormos.uk/fc/75/fc756cab85bd747e68c565ea18da53a4bca465779288c91b9bbd76830b774f19.png)
 
 Art by: [Billy Christian](https://web.archive.org/web/20230721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Billy%20Christian%22])
 
-![](https://media.wizards.com/2023/images/daily/JfuNxkDVTa.png)
+![](https://i.ormos.uk/d8/fa/d8fa63cc744b2a07798c4056794999caa54c93a660c42951ab4f9c53c0514a23.png)
 
 Art by: [Nerendra Bintara Adi](https://web.archive.org/web/20230721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Narendra%20Bintara%20Adi%22])
 
-![](https://media.wizards.com/2023/images/daily/iCWgdzXvTk.png)
+![](https://i.ormos.uk/1a/2b/1a2b622de51f59699800266ae7d97b9ac8543f8d41605d2191d9dca7dde0f02c.png)
 
 Art by: [Randy Gallegos](https://web.archive.org/web/20230721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Randy%20Gallegos%22])
 
-![](https://media.wizards.com/2023/images/daily/sYqJHshKWH.png)
+![](https://i.ormos.uk/45/88/4588c0dec68462f0480e438a3f45fa96def5e161b42817553876fa705f666c62.png)
 
 Art by: [Elizabeth Peiró](https://web.archive.org/web/20230721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Elizabeth%20Peir%c3%b3%22])
 
-![](https://media.wizards.com/2023/images/daily/xzPBKELpQF.png)
+![](https://i.ormos.uk/8f/16/8f162d6cb07a74c1a613ddd7df0c85c2683598aa406b290e0e7156228d1561c2.png)
 
 Art by: [Kiernan Yanner](https://web.archive.org/web/20230721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Kieran%20Yanner%22])
 
 Each deck also highlights specific episodes of *Doctor Who* as Sagas. We saw art from the famous Fourth Doctor episode "City of Death."
 
-![](https://media.wizards.com/2023/images/daily/jmkGnwhoxy.png)
+![](https://i.ormos.uk/df/17/df17576d1893f81d8f3e0121564ce70fd7c94b62b06053a2bf6a2e5f8e9ea6ef.png)
 
 Art by: [Miklós Ligeti](https://web.archive.org/web/20230721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Mikl%c3%b3s%20Ligeti%22])
 
@@ -141,27 +141,27 @@ The Ninth, Tenth, and Eleventh Doctors' adventures come to *Magic* in this Comma
 
 These stories were brought to life with stunning artowork, with many fan-favorite characters making an appearance. There was also artwork for a Saga of the iconic episode "The Eleventh Hour."
 
-![](https://media.wizards.com/2023/images/daily/LHlyVYyKXQ.png)
+![](https://i.ormos.uk/ce/3d/ce3d71502ba77b8a7c370bb8f41cf0bec71c3d49e214b6f7c49877475687e8c3.png)
 
 Art by: [Luisa J. Preissler](https://web.archive.org/web/20230721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+[Luisa]+[J.]+[Preissler])
 
-![](https://media.wizards.com/2023/images/daily/PjcSaijihZ.png)
+![](https://i.ormos.uk/dd/5e/dd5e1d3ea3fcb58885cad81575045af6560573d4e5905884e0ed4bf79abdbdaf.png)
 
 Art by: [Darren Tan](https://web.archive.org/web/20230721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Darren+Tan%22%5d)
 
-![](https://media.wizards.com/2023/images/daily/LuspovPYym.png)
+![](https://i.ormos.uk/a5/b6/a5b62a2413dd8ada92ebdb712d3636f5e2bf35df3f75163152bcff690a380c99.png)
 
 Art by: [Alice Xia Zhang](https://web.archive.org/web/20230721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+[Alice]+[Xia]+[Zhang])
 
-![](https://media.wizards.com/2023/images/daily/bZpLynnoGj.png)
+![](https://i.ormos.uk/7c/e5/7ce5f0fad607850d02ece640089a1ac10b35904908b245a27913ae42db16dfea.png)
 
 Art by: [Lixin Yin](https://web.archive.org/web/20230721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lixin+Yin%22%5d)
 
-![](https://media.wizards.com/2023/images/daily/DsRJPLAfZE.png)
+![](https://i.ormos.uk/50/23/502306429f2c9016810c417ff30bc1e85cfb41078ef984fc0fa5d4f9ecf48818.png)
 
 Art by: [Greg Staples](https://web.archive.org/web/20230721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Greg%20Staples%22])
 
-![](https://media.wizards.com/2023/images/daily/brMuHciyxA.png)
+![](https://i.ormos.uk/54/58/5458e1bea36efba364780063d7bf36a21e8cf04ec3ac5cc9afda2268285c576e.png)
 
 Art by: [Matt Stewart](https://web.archive.org/web/20230721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Matt%20Stewart%22])
 
@@ -179,27 +179,27 @@ Bad Wolf Bay appeared as a plane card, and Gavin also revealed a Food token that
 
 The Twelfth and Thirteenth Doctors take the reins of "Paradox Power," a green-blue-red deck. Check out some of the amazing artwork of the *Doctor Who™* characters from the deck and a Saga featuring the Thirteenth Doctor: The Flux.
 
-![](https://media.wizards.com/2023/images/daily/AskflasNBV.png)
+![](https://i.ormos.uk/35/6e/356ea77caeface7cde3176dc05db24018dd27e3cc921b15f6c63917018daa8d5.png)
 
 Art by: [Andrey Kuzinskiy](https://web.archive.org/web/20230721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Andrey%20Kuzinskiy%22])
 
-![](https://media.wizards.com/2023/images/daily/ORWipFPHMv.png)
+![](https://i.ormos.uk/54/76/5476ed1a20fae5b3403079aefa561e61566f857bc46bf55913950901ab89eee2.png)
 
 Art by: [Fajareka Setiawan](https://web.archive.org/web/20230721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Fajareka%20Setiawan%22])
 
-![](https://media.wizards.com/2023/images/daily/kxHZRYawIj.png)
+![](https://i.ormos.uk/0a/2f/0a2f7be667ac8599a080b626233f958c24d764ed6b8e3619fdb7fb22e9cfc833.png)
 
 Art by: [Yuliya Litvinova](https://web.archive.org/web/20230721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Yuliya]+[Litvinova])
 
-![](https://media.wizards.com/2023/images/daily/FjwjdFaNiy.png)
+![](https://i.ormos.uk/06/c0/06c0ad7bada709c63f68115c753c2bf9741a3154a30c90141987d04e757aea0f.png)
 
 Art by: [Alexander Mokhov](https://web.archive.org/web/20230721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Alexander%20Mokhov%22])
 
-![](https://media.wizards.com/2023/images/daily/gjndTspdRN.png)
+![](https://i.ormos.uk/b6/ac/b6aca5c64a8d2f95b38c1bc048eb3ca2c0c25e478b7699fe9488a8718ffc3a0e.png)
 
 Art by: [Alexander Gering](https://web.archive.org/web/20230721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Alexander%20Gering%22])
 
-![](https://media.wizards.com/2023/images/daily/lDpFghwKzF.png)
+![](https://i.ormos.uk/0f/81/0f81c0dbbf6d222b387a1381b72a5fe0819a9d4eac36d85894d77baddc9be9a8.png)
 
 Art by: [Alexander Gering](https://web.archive.org/web/20230721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Alexander%20Gering%22])
 
@@ -223,27 +223,27 @@ Not all decks are about the Doctor doing good across time and space, however. Th
 
 Artists have brought several of these foes to life with their work, ranging from the Weeping Angels to the Valeyard, and even Missy herself. One of Missy's most famous episodes, "Death in Heaven," receives its own Saga card.
 
-![](https://media.wizards.com/2023/images/daily/aSFavnjkwq.png)
+![](https://i.ormos.uk/15/3e/153e1da7e6f4d0089740bbfa66bcfaf833a83bdf44b638fc5a6fd98959e87d66.png)
 
 Art by: [fang.xinyu](https://web.archive.org/web/20230721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[fang.xinyu])
 
-![](https://media.wizards.com/2023/images/daily/aLHkfhqzJS.png)
+![](https://i.ormos.uk/2e/6b/2e6b849584150a1aca5f2ef5059cf3027695020b1cfe1bc4a5297cc5eaf5f6cc.png)
 
 Art by: [Tyukina Tatiana](https://web.archive.org/web/20230721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=[%22Tyukina%20Tatiana%22])
 
-![](https://media.wizards.com/2023/images/daily/TviprRZylk.png)
+![](https://i.ormos.uk/2c/c6/2cc6c63db7389c224c54cf0f5cb66653c1823e0084ff749cf1ab8d8e0e9d6f63.png)
 
 Art by: [Anato Finnstark](https://web.archive.org/web/20230721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Anato%20Finnstark%22])
 
-![](https://media.wizards.com/2023/images/daily/gCKkeCKZqL.png)
+![](https://i.ormos.uk/f0/02/f002b0cb9aaa2a4ed59f57434c01118089beae109c8d327fbf6f409332aab893.png)
 
 Art by: [Lie Setiawan](https://web.archive.org/web/20230721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Lie%20Setiawan%22]])
 
-![](https://media.wizards.com/2023/images/daily/ISNmeRrIKl.png)
+![](https://i.ormos.uk/b2/9c/b29cd12a570ad4278774ebb1ddf388f9ade9aa1074685c17d67937f463a246ff.png)
 
 Art by: [Ekaterina Burmak](https://web.archive.org/web/20230721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Ekaterina%20Burmak%22])
 
-![](https://media.wizards.com/2023/images/daily/YXbWbmqAKR.png)
+![](https://i.ormos.uk/ac/ab/acab909210af00a52073aa8ce2105d7a65032e403a586acde4efd031ddbf7f0e.png)
 
 Art by: [Justyna Dura](https://web.archive.org/web/20230721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Justyna%20Dura%22])
 

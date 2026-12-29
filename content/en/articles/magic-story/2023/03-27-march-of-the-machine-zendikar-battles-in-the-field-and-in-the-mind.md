@@ -78,7 +78,7 @@ Yes, the Skyclave in Emeria will be the perfect access point to connect the enti
 
 She looks down at her own arms, freshly covered by the glowing, shining symbols of Phyrexia and where her hands once were, there are now two burning stone blades.
 
-![](https://media.wizards.com/2023/images/daily/nrpwqKOPqmjJ.png)
+![](https://i.ormos.uk/cb/7e/cb7eaa2f9a11540a8571b7a3d3e93f8923282495d651b27b55fedf88fc1664aa.png)
 
 Art by: [Zara Alfonso](https://web.archive.org/web/20230327000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Zara%20Alfonso%22])
 
@@ -242,7 +242,7 @@ Orah and Kaza spot them as well, and with Akiri, the three adventurers stand to 
 
 "No, but this is!" snaps Akiri and points at the Skyclave looming before them, it's thrumming hedrons and dripping oil. Then to the dead landscape below. "A few days ago, the land was green. It was full of life. The more hedrons connected, the quicker the enemy arrives. Nahiri is going to destroy our home if we do nothing."
 
-![](https://media.wizards.com/2023/images/daily/gZrM2erU7URh.png)
+![](https://i.ormos.uk/ee/7e/ee7e7bb5233249e56d755df9d770cac0f7e3e56d09041c766df31d78129399e0.png)
 
 Art by: [Thomas Stoop](https://web.archive.org/web/20230327000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Thomas%20Stoop%22])
 
@@ -462,7 +462,7 @@ One last time, she charges the Phyrexian Planeswalker.
 
 Her allies—no, her friends—run alongside her: Kaza throwing spells to distract Nahiri as Akiri launches her grappling hook, tangling the lithomancer's arms. Tazri spots her opening but knows her sword will be useless against the metal and stone encasing the Planeswalker.
 
-![](https://media.wizards.com/2023/images/daily/4uPgqQXHklB1.jpg)
+![](https://i.ormos.uk/79/a5/79a5882bd87d39166746be57eb8ca4035eef45542466ac6f2eb79751fa9ced32.jpg)
 
 Art by: [Artur Nakhodkin](https://web.archive.org/web/20230327000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Artur%20Nakhodkin%22])
 

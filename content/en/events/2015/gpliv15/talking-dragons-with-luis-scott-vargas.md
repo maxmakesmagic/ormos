@@ -54,7 +54,7 @@ render_recovery: []
 ---
 "Mr. SV, as a long-time proponent of fatty-riddled draft decks, tell me: just how excited are you for *Dragons of Tarkir* Limited?" That seemed like a reasonable start to a conversation, and it was.
 
-![](http://media.wizards.com/2015/events/gpliv15/dragons_lsv.jpg)  
+![](https://i.ormos.uk/91/f2/91f2da6d8cba595639d5b47cf5934c78681590a83bcfd90ec964f6b933b68c8b.jpg)\
 *Luis Scott-Vargas*
 
 Luis Scott-Vargas, Hall of Famer, five-time Grand Prix winner, Pro Tour champion, ChannelFireball superpro, and all-around good guy, certainly didn't disappoint. "*Dragons of Tarkir* is looking really good. I mean, so far we've mostly seen the splashy cards, all the rares and mythics and not too many commons and uncommons. Without them—the bread and butter of Limited—it's difficult to speculate about the format."

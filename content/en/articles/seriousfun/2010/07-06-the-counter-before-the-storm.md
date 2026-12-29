@@ -104,11 +104,11 @@ Losing lands is a tough pill to swallow—I do like having access to mana and al
 
 [Leviathan](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leviathan) was the true biggest fatty for a while and he received the "tweaked and printed" treatment as well: [Marjhan](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marjhan), [Polar Kraken](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polar+Kraken), [Thing from the Deep](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thing+from+the+Deep), and [Denizen of the Deep](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Denizen+of+the+Deep) all pay homage to the original big blue baddie of the depths.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf98_cross1.jpg)  
+![](https://i.ormos.uk/db/ce/dbce3e07a7e0a9512c7c101eab709c3ee0a43a4d0061303a513abb5a81c944f7.jpg)
 
 But it wasn't to stay this way—blue was about to see its biggest creatures morphed in a decidedly different direction. [Broodstar](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodstar) played a brief role in competitive decks before [Arcbound Ravager](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) came along. [Grozoth](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grozoth) and [Sky Swallower](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky+Swallower) didn't come with price tags and costs as steep as their predecessors. [Supreme Exemplar](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Exemplar) only asked to borrow an Elemental for a while. And most recently, our easy-to-Mentos-parody [Lorthos, the Tidemaker](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lorthos%2C+the+Tidemaker) comes as a completely awesome sea king—without any real negative to running him out.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf98_cross2.jpg)  
+![](https://i.ormos.uk/c0/7f/c07fad1378c1cbbd4094b73fda9ea25cc5ebf8fd26a208ba1e5fb4e68d450e52.jpg)
 
 It isn't that blue's creature "have gotten better" per se—I've used nearly every one mentioned today and been pleased to do so—but that there are less and less reasons to ignore blue when it comes to the fatty department: green's staple theme. ***Magic** 2011* gives us, in my humblest of opinions, something that will give you even less of a reason to look away:
 
@@ -131,7 +131,7 @@ But there's a special little treat in store for anyone who loves rules intricaci
 
 > If Stormtide Leviathan loses its abilities, all lands on the battlefield (including those that enter the battlefield later on) will still be [Island](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s in addition to their other types and will still be able to tap to produce ![Blue mana](/assets/mana/blue.svg). The way continuous effects work, Stormtide Leviathan's type-changing ability is applied before the effect that removes that ability is applied.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf98_2Cards1.jpg)  
+![](https://i.ormos.uk/ce/7e/ce7ee36e9d7adf98a3a2c12b9de081dfd1e5329d9691f281b1fc624082bf066b.jpg)
 
 That means fellow ***Magic** 2011* newcomer Diminish and classics like [Humble](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Humble) don't stop everything from getting wet. Which got me thinking about all the smaller Island-loving critters out there too:
 
@@ -195,7 +195,7 @@ Between these two solid sources of islandwalk goodness it's only a matter of tim
 
 Merfolk were my first flavorful grab for Stormtide Leviathan. [Pelakka Wurm](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pelakka+Wurm) is my next. Wait, "*What?*"
 
-![](http://media.wizards.com/images/magic/daily/sf/sf98_wurmArt.jpg)  
+![](https://i.ormos.uk/8b/88/8b889662d050eba0720e2bd37a9b08252e5b9962b0d74fec0312f867fdbf6c4f.jpg)
 
 Green is the obvious king of fatties and aside from particular cycles and exceptions (I'm looking at YOU [***Magic** 2011* Titans](/en/articles/arcana/2010/06-30-the-titans-of-m11)!) to skip out bundling up our new friend with some fellow beef would be a mistake.
 
@@ -257,7 +257,7 @@ But mana dudes are pretty tame compared to the big baddies lurking behind. Prime
 
 The final piece of the puzzle is the oft-left-languishing [Levitation](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Levitation). Giving all your beef flying is usually awesome enough but in conjunction with Stormtide Leviathan you can continue to swing even after the world is all wet! Even better, if things get hairy Stormtide can buckle attacks down until you recover—and drop [Levitation](https://web.archive.org/web/20100706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Levitation) to go back on the offense.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf98_flyingCards.jpg)  
+![](https://i.ormos.uk/01/7d/017dd886582c87ef5da702dbc231abf58679c534d7d990e326627cb4e74b1dcb.jpg)
 
 And really, what would you do if you saw a pair of flying, mythically rare giants swinging over to you?
 
@@ -281,11 +281,11 @@ Taking a trip back in time, [Mystic Decree](https://web.archive.org/web/20100706
 
 Maddening Imp is a mean little guy, poking a player's dorks into taking a swing and perishing if they can't. Once Stormtide is on the battlefield your Imp can make combat a very tricky place for opponents. Note: this Imp also works well with [last week's Angelic Arbiter](/en/articles/seriousfun/2010/06-29-freedom-for-all).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf98_3Cards1.jpg)  
+![](https://i.ormos.uk/a9/f1/a9f13b815aed904d699d512448189af66537b1cb9bb6cf4f42a61283e689639f.jpg)
 
 Most of the varied and diverse species of Serpents *really* want lots of islands. Like the Merfolk who can pick up islandwalk, these serpents will gladly slither over your opponents as soon as Stormtide sets the world a-flood.
 
-![](http://media.wizards.com/images/magic/daily/sf/u3q4w5esvrbdfgholbisrynhso.jpg)
+![](https://i.ormos.uk/34/b5/34b5a9bbc2d2b04a8024b4af83d49e3d8144fc1d6d56652c5f7cbe3da1640715.jpg)
 
 Stormtide Leviathan | Art by [Karl Kopinski](https://web.archive.org/web/20100706000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Karl+Kopinski%22%5D)
 

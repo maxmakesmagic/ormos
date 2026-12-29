@@ -62,7 +62,7 @@ Turner’s father succumbed to cancer in the fall, around the time Cash was begi
 
 Turner, like many who’ve had to grapple with great loss, struggled to understand his place and find his footing. Things haven’t been great since his father’s passing, but the most positive way to cope with loss is through understanding and growth. Cash has been putting the pieces back together as he can, and the planning of this tournament—his father’s words echoing in his mind—became a mooring. It became something concrete he could understand.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/cashturner1.jpg)
+![](https://i.ormos.uk/a4/95/a495f0b548bd4c440b5e1c6113118164507e2fe09ccad307f2c99f2191d46b38.jpg)
 
 Cash views his tournaments in a holistic way that has proven helpful this weekend. “Each day, I ask a question before the tournament. And each game helps provide a part of the answer.” He continued, “Each game has so many ups and downs and so many emotions, I’ll always end up with an answer at the end of the day.”
 
@@ -78,7 +78,7 @@ Cash said he knows the question today, but is unsure of the answer: “What make
 
 His question is an important one, only answerable on a personal level. Planeswalking is about finding that spark inside yourself and igniting it—whatever that spark may be. No one can answer that question for anyone else.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/cashturner2.jpg)
+![](https://i.ormos.uk/1e/93/1e93bc6a58f670fdff8f50076ac82c2b2b9dd92fde80da21048139c3fe1d5eea.jpg)
 
 Cash Turner will find his own answer, as he must. Can any son ever feel that he can live up to and surpass his father? How can you know you’ve made the people in your lives proud of you? The task seems impossible. And yet, we do it every single day, every time we understand what they mean to us, and try to be the best we can be using their memories to guide us.
 

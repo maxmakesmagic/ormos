@@ -89,7 +89,7 @@ This round saw the battle between two giants of the game, the No. 2-ranked playe
 
 Last but not least, it was a fight between the elements, as Stark was piloting his team's mostly red devotion deck, while Duke brought his team's Mono-Blue Devotion deck.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/r12_duke_stark.jpg)
+![](https://i.ormos.uk/f2/55/f25569e145230b80c999e58e9d200548f3d59ff07a152f21a17723945b62b109.jpg)
 
   
 *Reid Duke and Ben Stark show down in a match-up that pitted superteam versus superteam, and water versus fire.*
@@ -102,7 +102,7 @@ For the first game, Duke started with a couple of mulligans...and then continued
 
 As it turned out, for a long time it wasn't entirely clear whether Stark could. Duke had [Thassa, God of the Sea](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%2C+God+of+the+Sea), God of the Sea on turn three, Master of the Waves on turn four, and Bident of [Thassa, God of the Sea](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%2C+God+of+the+Sea) and [Nightveil Specter](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter) on turns five and six. However, by that point Stark had already cast [Burning-Tree Emissary](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning-Tree+Emissary), [Hammer of Purphoros](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hammer+of+Purphoros), [Domri Rade](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domri+Rade), [Boros Reckoner](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner), and [Ash Zealot](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ash+Zealot). He was stuck on three lands which made things a little difficult, but in the end he managed to overwhelm Duke. [Boros Reckoner](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner) did most of the work and another [Burning-Tree Emissary](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning-Tree+Emissary) plus an activation of [Hammer of Purphoros](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hammer+of+Purphoros) sealed the deal.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/r12_stark.jpg)
+![](https://i.ormos.uk/10/a6/10a67773d86e24d80a0220e5209d1afe8bca526320a28232065583637a0f6194.jpg)
 
   
 *Stark capitalizes on a punishing number of mulligans from his opponent.*
@@ -113,7 +113,7 @@ As it turned out, for a long time it wasn't entirely clear whether Stark could. 
 
 Early Game 2 saw a stand-off between a pair of [Burning-Tree Emissary](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning-Tree+Emissary) on Stark's side and [Judge's Familiar](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Judge%27s+Familiar) plus [Omen](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omen)speaker on Duke's. Stark cast [Ratchet Bomb](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ratchet+Bomb) and [Frostburn Weird](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostburn+Weird) made him put a first charge counter on it, a move he possibly regretted when Duke cast [Master of Waves](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) and put five tokens onto the battlefield. His bomb started to accumulate more counters, going for the four needed to kill [Master of Waves](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) itself, but on the next turn Duke summoned a second Master of the Waves, creating yet more tokens and also boosting all of them. Two attacks later, with [Ratchet Bomb](https://web.archive.org/web/20131011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ratchet+Bomb) still at three counters, Duke had evened the score.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/r12_duke.jpg)
+![](https://i.ormos.uk/92/32/9232ca59417ffa1f6ab67a30aa8bb6c85942cab77281b8b7874305f98c3ff27e.jpg)
 
   
 *Duke's draws improved in quality in the next games, giving Stark a much more difficult fight.*

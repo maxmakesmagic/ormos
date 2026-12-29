@@ -42,7 +42,7 @@ render_recovery:
 
 At the bottom of the Collection Scene you will find the Decks & Binders section.
 
-![](https://media.wizards.com/2018/mtgo/trading/TradeBinders.jpg)
+![](https://i.ormos.uk/6c/a6/6ca64520720b0bcd014044cba806022c643e498a79e595fc76c073517e66f2ef.jpg)
 
 Open the *Trade Binders* tab. By default, you will have 2 trade binders: Full Trade List and Wish List.
 
@@ -52,7 +52,7 @@ Tip: Should you wish to make some items unavailable for a trade, create a new bi
 
 The **Wish List** is an easy way to create a binder filled with specific versions of cards or products you are looking to help you during a trade. Simply look for a copy of a card in your collection you need and drag it to the Wish List Binder. Looking for a card you don’t yet own? You can change the Quantity Filter to “0” and it will display all cards with the other filters you describe - usually just by inputting the name into the Search bar.
 
-![](https://media.wizards.com/2018/mtgo/trading/zeroquantity.jpg)
+![](https://i.ormos.uk/78/d2/78d2728f6a1bb2da744659989605dec57fac8691ac2932519f18bde7fdc6fcf4.jpg)
 
 If you want to find cards you need to complete a specific deck, right-click on either the deck box image or anywhere within the window displaying the deck itself, then choose *Add Missing Cards to Wish List*.
 
@@ -66,7 +66,7 @@ Important: Cards, Event Tickets and other objects cannot be added to a binder wh
 
 ## Trade Scene
 
-![](https://media.wizards.com/2018/mtgo/trading/TradeScene.jpg)
+![](https://i.ormos.uk/35/07/35076add74786ad81e9542b84e1074dc5c5c75a5e95a3abb9a53902f7b6f71bf.jpg)
 
 Here you can both post trades you would like to make, as well as search for cards you would like.
 
@@ -76,7 +76,7 @@ Most of the time, you will be searching for cards you need from other users. To 
 
 Here, you can select the binder that you would like to present to your trade partner. The default binder is the Full Trade List, but you can select another binder you’ve created in your collection. Only one binder can be presented in each trade session.
 
-![](https://media.wizards.com/2018/mtgo/trading/TradeLists.png)
+![](https://i.ormos.uk/fc/7f/fc7f4d004e9036d3e38ed60cfbf59f6c425ed72b39132b059749bc8370455337.png)
 
 If you want to trade with someone on your Buddies list who is currently online, on the Home Scene right-click their avatar, then left-click on *Trade*.
 
@@ -86,7 +86,7 @@ A window will appear showing the cards available in your partner’s binder, as 
 
 You can filter the trade binder in the same manner as your collection to find a specific item. When you find what you seek, drag the item from the binder section to the *You Will Receive* portion of the screen – that selects 1 copy of the chosen item. To select multiple copies of that item at once, right-click it and choose *Add 4 of these, Add 10 of these*, *Add more of these,* or *Add all of these* as appropriate.
 
-![](https://media.wizards.com/2018/mtgo/trading/AddtoTrade.jpg)
+![](https://i.ormos.uk/02/56/0256b5708a071cb6d8388e67b78db5592ddfbd411f6bdbf9c3f34119984d4685.jpg)
 
 Tip: To find items your trade partner has from your Wish List, click the *Quantity* button and then check on the *Compare to Wishlist* box.
 

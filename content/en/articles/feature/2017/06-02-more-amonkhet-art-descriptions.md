@@ -67,11 +67,11 @@ So let's take a closer look at more of that art in larger-than-card size, along 
 
 **Spring // Mind**
 
-![Spring](http://media.wizards.com/2017/images/daily/NLf68otlJM.jpg)
+![Spring](https://i.ormos.uk/ab/9b/ab9b8017979ed0b775f595d8b18be90e2eddde179ff4d2e2cda9a2b0c37ba560.jpg)
 
 [Spring](https://web.archive.org/web/20170602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=426921) | Art by [Josu Hernaiz](https://web.archive.org/web/20170602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Josu+Hernaiz%22%5d)
 
-![Mind](http://media.wizards.com/2017/images/daily/1rUs9jyEvj.jpg)
+![Mind](https://i.ormos.uk/6c/32/6c32df01954cfe8571e027fcf9315629c1065cf7d98e610536bdff3397c0181f.jpg)
 
 [Mind](https://web.archive.org/web/20170602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=426921) | Art by [Josu Hernaiz](https://web.archive.org/web/20170602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Josu+Hernaiz%22%5d)
 
@@ -97,7 +97,7 @@ Aftermath frame: second half
 
 **River Serpent**
 
-![River Serpent](http://media.wizards.com/2017/images/daily/8SjlrznLQn.jpg)
+![River Serpent](https://i.ormos.uk/4f/34/4f3439852d7971c4af9d7fd9c11d922cc1e92b663282752de591cb30aaafd850.jpg)
 
 [River Serpent](https://web.archive.org/web/20170602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+Serpent) | Art by [Christopher Moeller](https://web.archive.org/web/20170602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Christopher+Moeller%22%5d)
 
@@ -113,7 +113,7 @@ Aftermath frame: second half
 
 **Shadow of the Grave**
 
-![Shadow of the Grave](http://media.wizards.com/2017/images/daily/JII1H8Dvok.jpg)
+![Shadow of the Grave](https://i.ormos.uk/d4/27/d42782ac58ed61226c52f3b19f58d3385cbdd49742707985c6bf5a335b1b99d3.jpg)
 
 [Shadow of the Grave](https://web.archive.org/web/20170602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadow+of+the+Grave) | Art by [Darek Zabrocki](https://web.archive.org/web/20170602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Darek+Zabrocki%22%5d)
 
@@ -128,7 +128,7 @@ Aftermath frame: second half
 
 **Cursed Minotaur**
 
-![Cursed Minotaur](http://media.wizards.com/2017/images/daily/MogXh2fRKL.jpg)
+![Cursed Minotaur](https://i.ormos.uk/a0/dc/a0dcb551381534332772bc752b1264810ad4f739cf6c6cf78cce338ec6cf9bd6.jpg)
 
 [Cursed Minotaur](https://web.archive.org/web/20170602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Minotaur) | Art by [David Palumbo](https://web.archive.org/web/20170602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22David+Palumbo%22%5d)
 
@@ -143,7 +143,7 @@ Aftermath frame: second half
 
 **Daze**
 
-![Daze](http://media.wizards.com/2017/images/daily/lkTlAuzgTi.jpg)
+![Daze](https://i.ormos.uk/17/33/1733bead5b00082b8e9ce64bdeaafd690d87b0ab9962f9b20ac439f207f76d1c.jpg)
 
 [Daze](https://web.archive.org/web/20170602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daze) | Art by [Richard Wright](https://web.archive.org/web/20170602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Richard+Wright%22%5d)
 

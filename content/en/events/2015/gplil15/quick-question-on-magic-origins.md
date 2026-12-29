@@ -54,7 +54,7 @@ render_recovery: []
 ---
 We talked to some of the bigger names in the venue today, and asked them about their thoughts on Magic Origins, the upcoming set the full contents of which had officially been [revealed yesterday](/en/articles/card-image-gallery/2015/07-03-magic-origins). Specifically, we wanted to know: What card in *Magic Origins* do you think will have the most impact? 
 
-![](http://media.wizards.com/2015/events/gplil15/lil15_hof_snepvangers.jpg)
+![](https://i.ormos.uk/e0/b4/e0b43e0ada352a418b1b5108a086075e86a7c6c8e25f782c55fe23d45e128d67.jpg)
 
 **Hall of Fame member Bram Snepvangers:** "The new [Timetwister](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timetwister) ([Day's Undoing](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day%27s+Undoing)) looks interesting, but more so for Modern than Standard." 
 
@@ -63,7 +63,7 @@ We talked to some of the bigger names in the venue today, and asked them about t
 
 * * *
 
-![](http://media.wizards.com/2015/events/gplil15/lil15_qq_levy.jpg)
+![](https://i.ormos.uk/c2/1e/c21e8b82c6f86c877dde5df72d59370738e771f2b409019b6a240f6849636eff.jpg)
 
 **Hall of Fame member Raphaël Lévy:** "[Molten Vortex](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Vortex)." 
 
@@ -72,7 +72,7 @@ We talked to some of the bigger names in the venue today, and asked them about t
 
 * * *
 
-![](http://media.wizards.com/2015/events/gplil15/lil15_qq_juza.jpg)
+![](https://i.ormos.uk/e6/04/e604c318d776aa76463b506a8179a8b464b1eac59813367dbbea2b9dbc6244d2.jpg)
 
 **Platinum pro Martin Jůza:** "I haven't seen the full spoiler yet. But the spell for 1G that looks at the top five cards and puts a creature into hand, or two with spell mastery \[[Gather the Pack](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gather+the+Pack)\]—I saw that one and thought it might go into [Den Protector](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) decks." 
 
@@ -81,7 +81,7 @@ We talked to some of the bigger names in the venue today, and asked them about t
 
 * * *
 
-![](http://media.wizards.com/2015/events/gplil15/lil15_qq_strasky.jpg)
+![](https://i.ormos.uk/ba/81/ba81765d22d83fe29d2b66021058233054faeded371ca4324ccef657247989d1.jpg)
 
 **Two-time Pro Tour Top 8 competitor Ondřej Stráský:** "The new Nissa." \[[Nissa, Vastwood Seer](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Vastwood+Seer)/[Nissa, Sage Animist](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Sage+Animist)\] 
 
@@ -90,7 +90,7 @@ We talked to some of the bigger names in the venue today, and asked them about t
 
 * * *
 
-![](http://media.wizards.com/2015/events/gplil15/lil15_qq_mueller.jpg)
+![](https://i.ormos.uk/c4/24/c42456fdd0649d8a2a8c10f1c67efd3d5832e9d3214a2c7cdd50ccc329b0d601.jpg)
 
 **Two-time Pro Tour Top 8 competitor Andre Müller:** "In Constructed or in Limited? In any case, [Molten Vortex](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Vortex) looks impressive. At least the first one you draw …" 
 

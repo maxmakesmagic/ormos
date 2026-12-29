@@ -180,7 +180,7 @@ What's that?
 
 That PTQ winner is *not*, in fact, thekid, but rather MOCS standout, rizer?
 
-![](http://media.wizards.com/images/magic/daily/td/td188_syl.jpg)
+![](https://i.ormos.uk/bf/3c/bf3cc6e8811ed2084041619e883970f933e01467aff2e4c1ebdbd2db537bf035.jpg)
 
 [Sylvan Scrying](https://web.archive.org/web/20120329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Scrying) | Art by [Scott M. Fischer](https://web.archive.org/web/20120329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Scott+M.+Fischer%22%5D)
 
@@ -328,7 +328,7 @@ Doug Potter aced a Canadian PTQ last weekend with a proudly *not* teched-out ver
 
 Jund rocked the Alberta and Edmonton qualifier landscapes, so, despite his roguish roots (Potter was once upon a time the Goblins-making mastermind who inspired [Dirty Kitty](https://web.archive.org/web/20120329000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/dtkitty)), Doug thought it was an easy pick because of cards like [Jund Charm](https://web.archive.org/web/20120329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jund+Charm), [Night of Souls' Betrayal](https://web.archive.org/web/20120329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night+of+Souls%27+Betrayal), and [Dead // Gone](https://web.archive.org/web/20120329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dead+%2F%2F+Gone).
 
-![](http://media.wizards.com/images/magic/daily/td/td188_jun.jpg)
+![](https://i.ormos.uk/d6/fe/d6feb9ea52b8610df0e827c313b2ae201a666351661733f1af1e5b9edb9b433c.jpg)
 
 [Jund Charm](https://web.archive.org/web/20120329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jund+Charm) | Art by [Brandon Kitkouski](https://web.archive.org/web/20120329000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Brandon+Kitkouski%22%5D)
 

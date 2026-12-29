@@ -88,7 +88,7 @@ render_recovery: []
 
 I startle and knock my knee against the desk. My legs are too long for everything in Strixhaven, and Uvilda's office chairs are no exception. The Dean of Perfection sits with her hands folded delicately, perfectly matching the cool, controlled magic she wields. And, just in case anyone needs reminding, her office is the same. Cobalt walls, cerulean rugs, and gauzy azure curtains that tremble in the chilly breeze. The only discordant note in the decor is the candelabra. And me, I guess.
 
-![](https://media.wizards.com/2021/images/daily/c4rd4r7_uw2S8Ds9De.jpg)
+![](https://i.ormos.uk/ad/86/ad865dd5c691a390fb54311f75ac44009c0cfbc07c73367ccc60e2f678c45790.jpg)
 
 Art by: [Chris Rahn](https://web.archive.org/web/20210326000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rahn%22%5D)
 
@@ -156,7 +156,7 @@ The candles flame higher. *Calm down, calm down.* I knew something like this was
 
 I'm unsurprised when, as soon as I clear the threshold of Uvilda's office, there is a whoosh and a flare of red light, followed by a squawk of annoyance.
 
-![Nassari, Dean of Expression](https://media.wizards.com/2021/images/daily/c4rd4r7_H3Ys98sSdy.jpg)
+![Nassari, Dean of Expression](https://i.ormos.uk/35/26/3526cfda43c8402da99c53d0286e812ad6af43b47265f1ad089d6aa6a3b2a8bc.jpg)
 
 Nassari, Dean of Expression | Art by: [Jason Rainville](https://web.archive.org/web/20210326000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jason%20Rainville%22%5D)
 
@@ -280,7 +280,7 @@ I'm shaking. I feel the little tremors in my arms and legs. I splash more amaran
 
 When my hand reaches toward my project, it's like it belongs to someone else. My claws glint and my bangles clang together. My sculpture chimes out like a thousand tiny bells as I smash it to pieces on the studio floor.
 
-![](https://media.wizards.com/2021/images/daily/c4rd4r7_Hdy85Sa6AD.jpg)
+![](https://i.ormos.uk/ee/8c/ee8cf86036eeeb776efe5468cffe3c784666694f2a20f0d6119074759031dbca.jpg)
 
 Art by: [Bayard Wu](https://web.archive.org/web/20210326000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Bayard%20Wu%22%5D)
 
@@ -404,7 +404,7 @@ They are goading me. I haven't let anyone do that in over fifteen years, but I c
 
 It makes me angry. It makes me *burn*.
 
-![](https://media.wizards.com/2021/images/daily/c4rd4r7_Ue87Ssuhwh.jpg)
+![](https://i.ormos.uk/03/85/0385353845cc36adaee295868978c2589977dbf7d6ccecd71def41f00f10318e.jpg)
 
 Art by: [Colin Boyer](https://web.archive.org/web/20210326000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Colin%20Boyer%22%5D)
 

@@ -92,11 +92,11 @@ And now, without further ado, here's a breakdown of each of the three options co
 
 # Card Styles
 
-![Sulfur Falls](https://media.wizards.com/2019/images/daily/57unWuZHsw.gif)
+![Sulfur Falls](https://i.ormos.uk/05/67/0567afbb9cdc1b2f55f415f45d4be13e42031d185533aa813da3a45f3d3ebe53.gif)
 
 Card styles allow you to change how the front of your card looks. For this update we're adding a style unique to *MTG Arena* that combines a parallax effect with extended artwork, showcased above with [Sulfur Falls](https://web.archive.org/web/20190320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfur+Falls). We'll be previewing a few more of these cards leading up to next week's update. You'll also be able to see which cards have card styles in-game through the deck builder, which now has a new filter option specifically for card styles. Selecting a card will provide more information on how the card style can be obtained: through bundles, seasonal rewards, play, or purchase through the deck builder. And take note of the single pip! Once the card style is acquired, it unlocks for *every* copy of that card illustration in your collection!
 
-![Card Style Sort](https://media.wizards.com/2019/images/daily/O5J57Rk0hu.jpg)
+![Card Style Sort](https://i.ormos.uk/d5/75/d575c1f0de50066bc4149b661a81f3cd6a6b611ddfaf93ddaa9910a0934626a9.jpg)
 
 **Additional Notes**:
 
@@ -108,7 +108,7 @@ Card styles allow you to change how the front of your card looks. For this updat
 
 # Card Sleeves
 
-![Sleeves](https://media.wizards.com/2019/images/daily/b7qj5clJHW.gif)
+![Sleeves](https://i.ormos.uk/4c/3b/4c3b4791b513e2b03734ddd9351df5384fcae80d0247600e54abe8c4d27db8a5.gif)
 
 On the "flip" side, card sleeves allow you to change the way the back of the card looks. Like card styles, you'll be able to select your card sleeve from the deck builder page by clicking on the deck box and then selecting which card back you'd like to use from the ones you have available.
 
@@ -124,7 +124,7 @@ Last, but not least—more avatars! They'll work just like avatars currently do,
 
 # Practice Makes Perfect
 
-![Practice Match](https://media.wizards.com/2019/images/daily/1UwWpm7teC.jpg)
+![Practice Match](https://i.ormos.uk/00/c9/00c92fba463cc5417fe5438a08b81758b953f06d6c176b1612b1af7b40d59c52.jpg)
 
 In our current version of the new-player experience, Sparky walks you through a few tutorial matches, rewards you with some decks, and then. . .kicks you into the deep end of the mana pool. Since *Magic: The Gathering* can be a pretty complex game, rewarding new players with a bunch of decks and then telling them to have fun against other players isn't always the easiest way to learn.
 
@@ -134,11 +134,11 @@ Starting next week, you'll be able to queue up for Practice Matches in *MTG Aren
 
 # Mastering *Magic*
 
-![Mastery](https://media.wizards.com/2019/images/daily/0k9WgwJuQS.gif)
+![Mastery](https://i.ormos.uk/ab/5e/ab5e93fe0928f270a2c5ef127b555e741ff6f62e361740119f75f0e546cc718f.gif)
 
 . . .And that's not hyperbole. Another change we're making with the March update is an update to our progression system for players new to the game. Players starting off in *MTG Arena* will now earn experience when they play, and each level will unlock new rewards—including gold, deck upgrades, and more! Part of this new progression system includes a mastery tree, allowing players to gradually learn more about the five colors of mana and how each type of deck plays:
 
-![Mastery](https://media.wizards.com/2019/images/daily/MZ3cGzU8KS.jpg)
+![Mastery](https://i.ormos.uk/0b/50/0b50040ed18bd675301b69fa1d0c1da3e60b91ede76076153cfbc55683debaa2.jpg)
 
 Players can "skip the tour" if they wish to unlock all the different play queues, but you'll still need to play in order to earn your rewards. For our existing players, the good news is that if you've already completed the new player quest chain and unlocked all the deck rewards, we're not going to make you go through and do it all again. Even better news, you'll still receive any of the **new** rewards players can earn as a part of this updated system. (Hint: Check your email once the update is live!)
 
@@ -154,6 +154,6 @@ No entry fee. Card style rewards. Event starts March 29!
 
 While this covers the major new features coming in March, you should also expect some bug fixes, gameplay improvements, and other quality-of-life changes as part of this update. The update is currently scheduled to go live on Wednesday, March 27, with maintenance beginning at 5 a.m. PT (noon UTC). As always, be sure to keep an eye on our [status page](https://magicthegatheringarena.statuspage.io/) for the latest information or any changes to our maintenance schedule. Why Wednesday, you may ask? Well, isn't that the $1,000,000 question. . .
 
-![Mythic Invitational Promo](https://media.wizards.com/2019/images/daily/X269FHeQKB.jpg)
+![Mythic Invitational Promo](https://i.ormos.uk/08/f6/08f6789fb6f973fd1b00df1893de20e9ac48babea65f91665778e27230ecc51e.png)
 
 Next week, the historic Mythic Invitational will take place at PAX East! We'll be streaming on [twitch.tv/magic](http://twitch.tv/magic) beginning at 10 a.m. ET on Thursday, so be sure to tune in to watch some of your favorite streamers and eight Challengers from *MTG Arena*—and the entire *Magic* Pro League—compete for their share of the $1 million prize pool!

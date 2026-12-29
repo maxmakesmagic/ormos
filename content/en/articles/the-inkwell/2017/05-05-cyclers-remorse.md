@@ -60,4 +60,4 @@ archive_source:
   sha256: c6816c77262ef6c1378341f9c1a4e826d817cae83c268300d43f22ba5dcd8b0a
 render_recovery: []
 ---
-![](http://media.wizards.com/2017/images/daily/20170505_Inkwell.png)
+![](https://i.ormos.uk/32/c0/32c0db5f1603e407d16e8fa127a0547d46156d61cf851767a3ec2b82af4dff53.png)

@@ -88,7 +88,7 @@ render_recovery:
 ---
 Welcome back to the Lab. The second week of *Avacyn Restored* previews are officially upon us, and the themes and mechanics of the new set have been truly unleashed on the public. To be fair, I've only seen a mere glimmer of the set thus far, but I can already tell this set is going to make waves, in both tournament play and real play (er... casual play). Every time I've loaded up the [Card Image Gallery](https://web.archive.org/web/20120419000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/avacynrestored/cig) (on a daily basis these days) I've had to take some deep breaths to prevent an overexcited and slightly psychotic fit. (Griselbrand sent me over the top, though. Sorry about the yelling, nearby residents.)
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl191_71bg4cclwl.jpg)
+![](https://i.ormos.uk/ea/f7/eaf7a44a4c3993937f037b3dfa226df73a61d2f0a8fdfb2ee4e0a410a77b5e28.jpg)
 
 Bonfire of the Damned | Art by [James Paick](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22James+Paick%22%5D)
 
@@ -141,7 +141,7 @@ Let's begin by examining every aspect of Infinite Reflection. First off, the car
 
 Next, it's an enchant creature Aura. Notably, Infinite Reflection can enchant your opponent's creatures as well as your own. That tidbit can come in handy, considering its next two abilities.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl191_ak9mdjon78.jpg)
+![](https://i.ormos.uk/c5/53/c5533a3592c54715fcdaf52696c71ddc84b978ca129afc6f9cc42ed431d91634.jpg)
 
 Infinite Reflection | Art by [Igor Kieryluk](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Igor+Kieryluk%22%5D)
 
@@ -272,7 +272,7 @@ Giant decks can be very slow, so I opted for a defensive shell. [Æther Tradewin
 
 For my next riff on Infinite Reflection, I tried to avoid relying on tribal synergies. Instead, I focused on an idea that was gnawing on a distant brain stem: suspend. Not bah-roken by any means, but the timely mechanic allows me to throw creatures into the Æther for a bit. Ideally, by the time they tick down to manifestation, I have an Infinite Reflection on something cool. And even if that doesn't pan out, a team of [Errant Ephemeron](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Errant+Ephemeron)s can swing in the air for the win. A fun find was [Veiling Oddity](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veiling+Oddity), which finds its perfect deck (always a great moment). Even though it'll enter the battlefield as something else, its time counter trigger occurs while it's still an exiled version of itself and will be unblockable!
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl191_civ.jpg)![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png)![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
+![](https://i.ormos.uk/c4/b8/c4b8fddd25ce4a14410d2e7f217aa6cacb84c5c9e43383fedd6a91e7519a809a.jpg)![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png)![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
 
 [Civilized Scholar](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Civilized+Scholar) and [Homicidal Brute](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Homicidal+Brute) | Art by [Michael C. Hayes](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Michael+C.+Hayes%22%5D)
 

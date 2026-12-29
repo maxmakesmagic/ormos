@@ -67,7 +67,7 @@ McLaren brought with him to the table a Jeskai Wins deck with less [Seeker of th
 
 Lee's plan is relatively straight forward, given how complicated it is, he's looking to assemble his combo and kill McLaren in a single turn. McLaren either has to provide a lot of pressure on Lee to perhaps force him to try and combo off prematurely, or to disrupt him sufficiently by keeping his mana creatures off the table.
 
-![](http://media.wizards.com/2014/events/ptktk/r12_lee_mclaren.jpg)
+![](https://i.ormos.uk/33/45/3345e478b5909a2609cb7699f1ac1b1fa603d479641fdbbf169219c74f41053b.jpg)
 
  *While Shaun McLaren went for the more traditional approach to Jeskai in Standard, Lee Shi Tian has access to some green, with the focal point of his Jeskai cards revolving around [Jeskai Ascendancy](https://web.archive.org/web/20141012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy).* 
 
@@ -89,7 +89,7 @@ McLaren nodded politely, and picked up his cards.
 
 **Lee 1 – McLaren 0** 
 
-![](http://media.wizards.com/2014/events/ptktk/r12_lee.jpg)
+![](https://i.ormos.uk/bc/ab/bcab85d247b26a23632b79b6da69308a781ac89ccd3ffdf27d5089fdd74cd5d3.jpg)
 
  *Lee Shi Tian has two [Dragon Mantle](https://web.archive.org/web/20141012000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Mantle) in play. In Standard. And he won that game.* 
 
@@ -109,7 +109,7 @@ Now that McLaren had access to cards like [Anger of the Gods](https://web.archiv
 
 McLaren had little of substance in Game 3, instead steadily toasting each and every creature Lee tried to summon with a variety of burn spells.
 
-![](http://media.wizards.com/2014/events/ptktk/r12_mclaren.jpg)
+![](https://i.ormos.uk/49/2d/492d58b19563d0be8105a72a960872a495b05b2a502de40aef25cc8f0527de1a.jpg)
 
 *Shaun McLaren is hunting for well, pretty much anything Lee puts out there.* 
 

@@ -60,7 +60,7 @@ His opponent, No. 24 Alexander Hayne, is going for his second Grand Prix title i
 
 Wilson's mana development sputtered in the first game. Stuck on two lands, he found himself with a lone [Sidisi's Faithful](https://web.archive.org/web/20150511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sidisi%27s+Faithful) to hold off Hayne's early [Dromoka Warrior](https://web.archive.org/web/20150511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka+Warrior) and Summit Prowler. An [Encase in Ice](https://web.archive.org/web/20150511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Encase+in+Ice) was able to slow Hayne's aggression, but it wouldn't be enough if Wilson couldn't draw a third source of mana.
 
-![](http://media.wizards.com/2015/events/gpatc15/sf_wilsonvhayne.jpg)  
+![](https://i.ormos.uk/27/c3/27c3f330bff64cbd3969dfd0c8fb18c760da1ed700dd35448c3dd8f128f6fdbc.jpg)\
 *Hayne sought to pounce on Wilson's mana troubles in Game 1.*
 
 Hayne was determined not to allow his opponent the time to find it, adding first an [Abzan Skycaptain](https://web.archive.org/web/20150511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Skycaptain) to the board, then a Shockmaw Dragon, while Wilson was forced to discard first once, then twice. With Hayne soaring over with fliers and—still—no third land anywhere to be found, Wilson scooped them up.

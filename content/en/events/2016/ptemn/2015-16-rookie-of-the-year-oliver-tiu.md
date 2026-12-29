@@ -82,7 +82,7 @@ Platinum pro and two-time Pro Tour Top 8 competitor Ondřej Stráský also had n
 
 "He's lit," Strasky put it plain and simply.
 
-![](http://media.wizards.com/2016/events/ptemn/tiu_201516roty.jpg)  
+![](https://i.ormos.uk/64/c4/64c45629448795a47b357c88d5a501c9580c080f0828fa58a22e648f590bacb4.jpg)\
 *Oliver Tiu, 2015-16 Rookie of the Year*
 
 Indeed, Tiu's combined Constructed record of 30-9-1 across all four Pro Tours this season was a testament to the community's belief in him. This fall, he will be headed to the World Championship as the inaugural [Constructed Master](/en/events/2016/ptemn/the-pro-tour-masters).

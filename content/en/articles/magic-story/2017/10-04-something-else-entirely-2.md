@@ -66,7 +66,7 @@ Jace passed the next few days in a happy haze. Pleasantly busy and active, but c
 
 Even when his ears couldn't hear anything, Jace could still hear endless talking.
 
-![Rowdy Crew](http://media.wizards.com/2017/images/daily/cardart_XLN_Rowdy-Crew.jpg)
+![Rowdy Crew](https://i.ormos.uk/7e/58/7e589f117240aea0ed138d7cbe92b6614a7c59ea70920adc7ef7ac90b7f643b5.jpg)
 
 [Rowdy Crew](https://web.archive.org/web/20171004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rowdy+Crew) | Art by [Steve Prescott](https://web.archive.org/web/20171004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Steve+Prescott%22%5d)
 
@@ -74,7 +74,7 @@ It was irritating, and Jace ultimately decided the best solution was to drown th
 
 He set about making a place for himself among the crew and relished learning new tasks and techniques. Amelia, quartermaster and one of the two helmsmages, was more than happy to demonstrate. She would adjust the mainsails and ropes with magical ease then briefly change direction with bursts of wind to challenge Jace to adjust the course.
 
-![Deadeye Quartermaster](http://media.wizards.com/2017/images/daily/cardart_XLN_Deadeye-Quartermaster.jpg)
+![Deadeye Quartermaster](https://i.ormos.uk/0a/e8/0ae89616df8734756c408d953e88801df21914a23d8e391e91f97efac7be6f20.jpg)
 
 [Deadeye Quartermaster](https://web.archive.org/web/20171004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadeye+Quartermaster) | Art by [Josh Hass](https://web.archive.org/web/20171004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Josh+Hass%22%5d)
 
@@ -130,7 +130,7 @@ Vraska and Jace followed him in and found a table. Jace looked around and was ov
 
 The walls were coated in smoke stains, and sad little oil lamps illuminated a sadder series of crowded tables and half-broken chairs, each stuffed with the most degenerate villains one could imagine. The goblin bartender looked up at the newcomers with one lone remaining eye and spat forcefully into an upturned hat.
 
-![Wanted Scoundrels](http://media.wizards.com/2017/images/daily/cardart_XLN_Wanted-Scoundrels.jpg)
+![Wanted Scoundrels](https://i.ormos.uk/35/f4/35f4df3a0c5bffa01a3c57185185cdfe1186d3dc45b3349f2252c5caf422b345.jpg)
 
 [Wanted Scoundrels](https://web.archive.org/web/20171004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wanted+Scoundrels) | Art by [Volkan Baga](https://web.archive.org/web/20171004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Volkan+Baga%22%5d)
 
@@ -284,7 +284,7 @@ The ships grew taller, coated themselves in dark stone, and their masts and post
 
 Fluffy, gentle flakes began to drift down from a sky as gray as wool.
 
-![Plains](http://media.wizards.com/2017/images/daily/cardart_PRM_DGM-Plains.jpg)
+![Plains](https://i.ormos.uk/6e/af/6eaf1ff765594bdd08d5ada795516ff37c0397cb2bce3c13f7c2e01474260917.jpg)
 
 Plains | Art by [Eric Deschamps](https://web.archive.org/web/20171004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Eric+Deschamps%22%5d)
 
@@ -438,7 +438,7 @@ Jace did his best not to ask six questions at once. He landed on the most pressi
 
 "The city runs like cities do, and different guilds are in charge of different functions. The Orzhov run the bank, the Azorius make the laws, et cetera. There are ten guilds total. The Golgari technically run refuse and rot farms, but it's really a catch-all for those who fall through the cracks. Outcasts and scoundrels and what-not.
 
-![Golgari Guildgate](http://media.wizards.com/2017/images/daily/cardart_DGM_Golgari-Guildgate.jpg)
+![Golgari Guildgate](https://i.ormos.uk/b5/78/b578acf3748891dbb5a0f62ddeccdae40574494a4b51fe6703d6d60862171430.jpg)
 
 [Golgari Guildgate](https://web.archive.org/web/20171004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Guildgate) | Art by [Eyatan Zana](https://web.archive.org/web/20171004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Eytan+Zana%22%5d)
 
@@ -520,7 +520,7 @@ The ship began rocking to and fro. He thought the sea must have turned stormy si
 
 The thaumatic compass was turning out to be more involving than initially expected. It was such a complicated thing, with several lights pointing in several different directions.
 
-![Thaumatic Compass](http://media.wizards.com/2017/images/daily/cardart_XLN_Thaumatic-Compass.jpg)
+![Thaumatic Compass](https://i.ormos.uk/e0/7e/e07e5e2527d04ef62e5631396d1692ac06c8b6a4763cea2584fbd916d7366189.jpg)
 
 [Thaumatic Compass](https://web.archive.org/web/20171004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thaumatic+Compass) | Art by [Yeong-Hao Han](https://web.archive.org/web/20171004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Yeong-Hao+Han%22%5d)
 
@@ -596,7 +596,7 @@ They reached for one another as the water began to sweep them off the deck.
 
 And *The Belligerent* rammed into the rocks.
 
-![River's Rebuke](http://media.wizards.com/2017/images/daily/cardart_XLN_Rivers-Rebuke.jpg)
+![River's Rebuke](https://i.ormos.uk/e7/86/e7863b72f8003092f9b4a7ed5d6973e8c6063b6c60ec6ee52bb0fbb262d4840f.jpg)
 
 [River's Rebuke](https://web.archive.org/web/20171004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=River%27s+Rebuke) | Art by [Raymond Swanland](https://web.archive.org/web/20171004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raymond+Swanland%22%5d)
 

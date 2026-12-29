@@ -76,7 +76,7 @@ render_recovery:
 ---
 Commander is unlike any other constructed format out there, and I don't mean the sky-high decks or compelling conundrums around colors and creatures.
 
-![](http://media.wizards.com/2015/images/daily/cardart_TormentingVoice_750by350.jpg)
+![](https://i.ormos.uk/03/81/03810fd81e4a865996dcfb0e1d845c077647699617c7eb56f37dd1c19928e1ae.jpg)
 
 [Tormenting Voice](https://web.archive.org/web/20150528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386701) | Art by [Volkan Baga](https://web.archive.org/web/20150528000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Volkan%20Baga%22%5d)
 
@@ -279,7 +279,7 @@ Imagine you are sitting at a table with two Prophets. You have to wait through f
 
 I've never seen a deck do tame, unassuming things with quadrupled mana (Or more!) left unchecked.
 
-![](http://media.wizards.com/2015/images/daily/cardart_SorinMarkov_750by350.jpg)
+![](https://i.ormos.uk/cb/99/cb9969c49ad65dbcb84998d2ad4b3d28b2c9c98f198a294cf89efa3a54f7450e.jpg)
 
 [Sorin Markov](https://web.archive.org/web/20150528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin+Markov) | Art by [Michael Komarck](https://web.archive.org/web/20150528000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Michael%20Komarck%22%5d)
 
@@ -309,7 +309,7 @@ Of course, every deck is different. In a deck filled with ways to take extra tur
 
 What I found most interesting about your answers to this question wasn't that most of us have cards we'd like to see go, but that virtually no one wanted to see any cards came back. Fond mana-filled memories of [Primeval Titan](https://web.archive.org/web/20150528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) and [Sylvan Primordial](https://web.archive.org/web/20150528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Primordial) cropped up, but the universal push was in a direction of fewer cards in the format to, ideally, create fewer issues in games.
 
-![](http://media.wizards.com/2015/images/daily/cardart_PrimevalTitan_750by350.jpg)
+![](https://i.ormos.uk/28/22/2822d1abfcab8a58386586bd5bced76c8722ecf56a82fb137fca1e0d54363fe2.jpg)
 
 [Primeval Titan](https://web.archive.org/web/20150528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) | Art by [Aleksi Briclot](https://web.archive.org/web/20150528000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Aleksi%20Briclot%22%5d)
 

@@ -67,7 +67,7 @@ render_recovery:
 ---
 Kaito couldn't have answered if someone had asked him what he was expecting to find in New Phyrexia. The information they had going in was too scant in some places, and no one still living had ever witnessed a fully compleated plane. They had their intel and their recon and everything they could have to prepare them for the incursion, but he still didn't know what he'd been expecting—only, roughly, what he hadn't been.
 
-![](https://media.wizards.com/2022/images/daily/HWhdVee3E9.jpg)
+![](https://i.ormos.uk/eb/ca/ebcab49a59ec605cce220c1c655e7f6554d6b4b09eb51d4ad3a341543e8ee93a.jpg)
 
 Art by: [Igor Kieryluk](https://web.archive.org/web/20230113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Igor%20Kieryluk%22]) 
 
@@ -95,7 +95,7 @@ He grabbed instinctively for his sword, body suddenly flooded with the adrenalin
 
 Kaito turned, loath as he was to take his eyes off the Wanderer when she was so close to vanishing, and beheld Nahiri, sword in hand and cheeks faintly flushed with exertion, the heat of her blood showing through the slatey tone of her skin. She was dancing—no, *fighting* with a figure that looked to have been shaped from liquid metal spliced with panels of wiry cabling, like a fever dream of mechanical poetry escaped from the inventor's bench and turned against the world. It seemed impossible that anyone, even the lithomancer, could fight this construction and win.
 
-![](https://media.wizards.com/2022/images/daily/oqtwePVjhp.jpg)
+![](https://i.ormos.uk/a1/f6/a1f6477b49197b78f68489fffdb4d18865ee4f6a18279654390b791b66e235f1.jpg)
 
 Art by: [Chris Cold](https://web.archive.org/web/20230113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Chris%20Cold%22]) 
 
@@ -217,7 +217,7 @@ As a group, the four of them resumed their trek through the blasted wastes of Ne
 
 The Wanderer continued to flicker and did not speak again. She stayed close to Kaito, looking around them with evident worry. Something was clearly bothering her—he wished he had some way to help her, but they couldn't afford to stop long enough for him to try.
 
-![](https://media.wizards.com/2022/images/daily/olh5pq3jzx.jpg)
+![](https://i.ormos.uk/13/bd/13bd3b55858f04e730121afd2ea0145988b575886a63296790d908751f086ef8.jpg)
 
 Art by: [Campbell White](https://web.archive.org/web/20230113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Campbell%20White%22]) 
 
@@ -235,7 +235,7 @@ He turned to the Wanderer, intending to say something to boost her spirits and b
 
 A wiry human woman with short-cropped red hair and fair skin devoid of metal ornamentation came out to meet them, a staff topped with a gleaming light held low by her side, posing no immediate threat, but ready to become one.
 
-![](https://media.wizards.com/2022/images/daily/T2yb4DPH9g.jpg)
+![](https://i.ormos.uk/1b/40/1b40e48743234faab6f51fb600b393a383bbd78a7e3189d78c05433281fe95a1.jpg)
 
 Art by: [Miranda Meeks](https://web.archive.org/web/20230113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Miranda%20Meeks%22]) 
 
@@ -323,7 +323,7 @@ She was infected.
 
 She was already lost.
 
-![](https://media.wizards.com/2022/images/daily/kHfrtjIaPl.jpg)
+![](https://i.ormos.uk/8c/77/8c77ac618c5505aa18afd6e2290dfc5084a97f7fc3f62305672afc5553512bbc.jpg)
 
 Art by: [PINDURSKI](https://web.archive.org/web/20230113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22PINDURSKI%22]) 
 

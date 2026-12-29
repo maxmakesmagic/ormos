@@ -72,7 +72,7 @@ For match-by-match updates, be sure to follow [@MagicEsports](https://twitter.co
 
 # Who will I see on stream?
 
-![](https://media.wizards.com/2019/images/daily/MCII_Talent_1024.jpg)
+![](https://i.ormos.uk/e1/ee/e1ee45f8ebbc9fe45202d1f51db513993dfd27b28e04557fd287e29311ac3e19.jpg)
 
 *   [Rich Hagon](https://twitter.com/mtgrich)
 *   [Maria Bartholdi](https://twitter.com/MissMariapants)

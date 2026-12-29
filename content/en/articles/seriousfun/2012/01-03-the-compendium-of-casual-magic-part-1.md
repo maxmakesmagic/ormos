@@ -96,7 +96,7 @@ While I shared some personal changes during Transformation Week, and hinted at o
 
 Where did we come from?
 
-![](http://media.wizards.com/images/magic/daily/sf/sf176_time.jpg) 
+![](https://i.ormos.uk/85/4d/854d153cf9f13a5e27631c1af8670c07378fc08d3c3cf61a0c7dea5fa29ea7ff.jpg)
 
   
 

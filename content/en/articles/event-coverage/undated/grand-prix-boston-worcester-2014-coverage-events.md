@@ -1121,7 +1121,7 @@ WHITE DAY ONE   [1](https://web.archive.org/web/20220120075557/https://magic.w
 
 DAY TWO    [10](https://web.archive.org/web/20220120075557/https://magic.wizards.com/node/254866) [11](https://web.archive.org/web/20220120075557/https://magic.wizards.com/node/254896) [12](https://web.archive.org/web/20220120075557/https://magic.wizards.com/node/254911) [13](https://web.archive.org/web/20220120075557/https://magic.wizards.com/node/254936) [14](https://web.archive.org/web/20220120075557/https://magic.wizards.com/node/254946) [15](https://web.archive.org/web/20220120075557/https://magic.wizards.com/node/255081) 
 
-[![](http://media.wizards.com/2014/events/gpbos14/gpbos14_twitter.png)](https://twitter.com/search?q=%23gpboston)
+[![](https://i.ormos.uk/0e/dc/0edcb4e0a3e371718f5db1caf41e1eb8635ecce04105a9156b56981159554e1e.png)](https://twitter.com/search?q=%23gpboston)
 
 ## FULL COVERAGE ARCHIVE
 

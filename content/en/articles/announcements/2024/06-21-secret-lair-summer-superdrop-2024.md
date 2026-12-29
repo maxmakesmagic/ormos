@@ -67,7 +67,7 @@ render_recovery:
   - YouTube video player
   occurrences: 1
 ---
-![Secret Lair Summer Superdrop 2024](https://media.wizards.com/2024/images/daily/sld_banner_2024_summer_superdrop_x5cj0m98k80y.webp) 
+![Secret Lair Summer Superdrop 2024](https://i.ormos.uk/e4/d3/e4d3184caa2a5805d6b5f712767f16320182e66b5d32e2bb99e31b98f7904758.webp)
 
 It's the Summer Superdrop 2024, the hottest card festival of the season, and it's scorching with an incredible line-up of indie darling cards, up-and-coming cards, surprise guest cards, and of course, awesome superstar cards!
 

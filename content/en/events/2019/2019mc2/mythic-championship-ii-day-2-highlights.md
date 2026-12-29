@@ -75,7 +75,7 @@ That wasn't the only surprise to come out of the weekend. Just how does [Pyroman
 
 # There's Something Peculiar About the Cats Today
 
-![](http://media.wizards.com/2019/events/2019MC2/Depraz-Draft-2-Deck.jpg)
+![](https://i.ormos.uk/f1/85/f185d0987cddb05fd56b9c8c1db14af2691da215bf7d33ca9a7a234aa8ea85a7.jpg)
 
 In Draft Pod 1, easily the sweetest deck was assembled by MPL member Jean-Emmanuel Depraz.
 
@@ -120,4 +120,4 @@ It's been six years in the making, but BBD finally did it. As someone who hasn't
 
 For the 2016 World Champion, it's another huge milestone in his career. He's truly ascended to the top of the game, and now the Sunday Mythic Championship stage awaits him.
 
-![](http://media.wizards.com/2019/events/2019MC2/BBDMC2Top8.jpg)
+![](https://i.ormos.uk/77/de/77de9c70c9982c96771e06fafe5d0f908ef431e4e71f6c8c9437a4fe9c7b7e7a.jpg)

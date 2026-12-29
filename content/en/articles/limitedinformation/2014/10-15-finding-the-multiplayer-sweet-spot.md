@@ -55,7 +55,7 @@ I hope you enjoyed [Pro Tour *Khans of Tarkir*](/en/articles/event-coverage/unda
 
 Now that we have crowned a champion there (congratulations to Ari Lax) it's time we turned our focus back to getting you better at Limited. After all, that is the main goal of this column. It's my belief that *Magic* is more fun when you are winning. Some people prioritize it over almost everything else (myself included), but even if winning isn't at the top of your list, it's bound to be close to it.
 
-![](http://media.wizards.com/2014/images/daily/cardart_iroasgodofvictory.jpg)
+![](https://i.ormos.uk/65/ac/65acbde3ec827be82ae82d1881243379b6619f7920e728e267e406c988b197ce.jpg)
 
 [Iroas, God of Victory](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iroas%2C+God+of+Victory) | Art by [Slawomir Maniak](https://web.archive.org/web/20141015000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Slawomir%20Maniak%22])
 

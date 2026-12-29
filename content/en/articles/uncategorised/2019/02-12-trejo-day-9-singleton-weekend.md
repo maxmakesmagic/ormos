@@ -79,7 +79,7 @@ Have you ever thought to yourself . . .
 
 *MTG Arena* will make all those dreams into a reality this weekend. Below are the event details. We'll see you in game!
 
-![VS_Valentines](https://media.wizards.com/2019/images/daily/PgnOAYETiD.jpg)
+![VS_Valentines](https://i.ormos.uk/8b/ad/8bad0009ef135b99dc7444df4dc0cb9cca8ac33b4c2486570b0d2d02801d551c.jpg)
 
 # Trejo & Day\[9\] Singleton Weekend
 

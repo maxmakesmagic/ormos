@@ -54,7 +54,7 @@ Görtzen saw [Thunderclap Wyvern](https://web.archive.org/web/20150913000000/htt
 
 The second pack delivered another copy of [Reave Soul](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reave+Soul), [Akroan Sergeant](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Sergeant), [Rhox Maulers](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhox+Maulers), [Weight of the Underworld](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weight+of+the+Underworld), and [Sigil of Valor](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigil+of+Valor). He added a second copy of [Reave Soul](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reave+Soul).
 
-![](http://media.wizards.com/2015/events/gpmad15/GPMAD15_d_gortzen1.jpg)  
+![](https://i.ormos.uk/0e/97/0e97e809208d3f247c22a134583409e91c02f6a25d97f6efe4325233aca55378.jpg)\
 *Simon Görtzen*
 
 The third pick provided [Deadbridge Shaman](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadbridge+Shaman), [Guardians of Meletis](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guardians+of+Meletis), [Thunderclap Wyvern](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderclap+Wyvern) and Görtzen was thinking about the Wyvern very long. In the end, he instead went with the Shaman and stuck to his black plan.
@@ -99,7 +99,7 @@ Eleven cards remained in the next booster. A [Reave Soul](https://web.archive.or
 
 [Nightsnare](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightsnare), [Fleshbag Marauder](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleshbag+Marauder), [Firefiend Elemental](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firefiend+Elemental), and [Dragon Fodder](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Fodder) all got passed to Görtzen. The German went with [Fleshbag Marauder](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleshbag+Marauder), who he had used the day before already.
 
-![](http://media.wizards.com/2015/events/gpmad15/GPMAD15_d_gortzen2.jpg)
+![](https://i.ormos.uk/5d/9a/5d9a5064f84e4d3620a97876b7dbda8c152409e434164cbf3ff77429f3fd6063.jpg)
 
 20 seconds to decide between [Cobblebrute](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cobblebrute), [Infectious Bloodlust](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infectious+Bloodlust), [Evolutionary Leap](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolutionary+Leap), and [Aerial Volley](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aerial+Volley). Görtzen wasn't too happy and he went with [Infectious Bloodlust](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infectious+Bloodlust).
 

@@ -95,7 +95,7 @@ We should take a look at some daily event results to get an accurate snapshot of
 
 Standard Premier Event results November 3 to November 4:
 
-![](http://media.wizards.com/images/magic/daily/pr/pr220_chart_2.jpg)  
+![](https://i.ormos.uk/bd/ac/bdac5a3f27ef6ddae809e4d14e6e9d45819da83b5fa91865e9817d491ab98724.jpg)
 
 The new wave of control decks are performing well against the green-white decks that seemed to be taking over when we surveyed things last week. The format's beautiful diversity is obvious. The only archetype to repeat in the Top 4 of last weekend's Premier events was Esper Control. In both instances, the Esper Control deck was piloted by the same player. I'd like to start today by taking a look at MR\_Thompson's Esper Control.
 
@@ -625,6 +625,6 @@ Knowledge is power!
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Top.jpg)
+![](https://i.ormos.uk/7b/a8/7ba8e27def8e622359160b196a7eb150b7c0445ebac192b4297895936d4745e8.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20121108000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/returntoravnica/productinfo)[![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20121108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;set=%5B%22Return%20to%20Ravnica%22%5D)
+[![](https://i.ormos.uk/4e/db/4edb5adbc1813e89efc1723d254f487220c70b1d0556c71934deebcbd51a7bab.jpg)](https://web.archive.org/web/20121108000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/returntoravnica/productinfo)[![](https://i.ormos.uk/c0/e4/c0e43759660621d7f8ee70ca40d6e96a07ffd5dfc2b12dff3c8b14ed7a33bb77.jpg)](https://web.archive.org/web/20121108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;set=%5B%22Return%20to%20Ravnica%22%5D)

@@ -71,7 +71,7 @@ The two sat down and started chatting. "So, I guess this is the battle of the un
 
 "You didn't lose either?" Dickmann asked. "Nope," Floch replied. Dickmann raised his eyebrows. "Well, that doesn't happen very often," he said.
 
-![](http://media.wizards.com/2016/events/ptogw/sf_dickmann_floch.jpg)  
+![](https://i.ormos.uk/78/2a/782afee1a66cf5b924d2758321b72d84d2edda377208ef95f742799a022e4acb.jpg)\
 *Patrick Dickmann returned to Sunday of the Pro Tour calm and composed. Ivan Floch returned to Sunday's stage the same, as both veterans sought two more wins.*
 
 And he was right. It's rare that even a single person goes undefeated through the Constructed portion of a Pro Tour. Two separate individuals achieving the feat and squaring off in the semifinals is even more impressive.
@@ -88,7 +88,7 @@ Ratchet bomb was threatening, but Dickmann did his best to play around the card 
 
 Floch was deep in thought when Dickmann made an attack, and he eventually decided to chump block [Master of Etherium](https://web.archive.org/web/20160207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Etherium) with his [Matter Reshaper](https://web.archive.org/web/20160207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Matter+Reshaper), which flipped a [Blinkmoth Nexus](https://web.archive.org/web/20160207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus) onto the battlefield.
 
-![](http://media.wizards.com/2016/events/ptogw/sf_dickmann.jpg)  
+![](https://i.ormos.uk/13/ec/13ec0b279c90cb43183fe102b1de6d381055adae8cf0ab9c99d4d99d48ecc7aa.jpg)\
 *Dickmann remains sharp and on-point each game.*
 
 Floch had no board and was facing down a significant amount of power from the German. Ratchet bomb provided some semblance of defense, and was popped for two, but Dickmann was able to sacrifice his 2-mana artifacts to [Arcbound Ravager](https://web.archive.org/web/20160207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) before moving the +1/+1 counters over to his Memnite.
@@ -113,7 +113,7 @@ Floch kept his opening hand, but Dickmann couldn't find a good seven, or six…
 
 Affinity's draws are largely dependent on card interaction, and the deck mulligans very poorly as a result. It was certainly possible for Dickmann to achieve victory with just five cards, but it wouldn't be easy.
 
-![](http://media.wizards.com/2016/events/ptogw/sf_floch.jpg)  
+![](https://i.ormos.uk/4d/b0/4db0247e99866089d5a7339060a2e479e565ed66302900d7a58626f3f4cca580.jpg)\
 *Floch is one of the steadiest and most impressive players of the current generation of Magic professionals.*
 
 Patrick Dickmann led things off with [Vault Skirge](https://web.archive.org/web/20160207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge), but it ate a [Gut Shot](https://web.archive.org/web/20160207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gut+Shot) in response to the [Springleaf Drum](https://web.archive.org/web/20160207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum) that he tried to play on the following turn.

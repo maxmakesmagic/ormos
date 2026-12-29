@@ -173,7 +173,7 @@ Alright, enough babble.
 
 ### Time for Slime
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl176_gutter.jpg) 
+![](https://i.ormos.uk/d9/86/d9867d3461acdfec1b172cbf135adc1b0610971dad1cbe41d25db32c28d5a786.jpg)
 
 Gutter Grime | Art by [Erica Yang](https://web.archive.org/web/20120105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Erica+Yang%22])
 
@@ -249,7 +249,7 @@ I dipped into a bit of white's specific brand of removal. Oblivion Ring solves m
 
 ### Deathtricity
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl176_gal.jpg) 
+![](https://i.ormos.uk/0a/4c/0a4c39cdc660adf3ff69dc02df454d32ec2873e0e91a0129bfe0bac9917b0027.jpg)
 
 Galvanic Juggernaut | Art by [Lucas Graciano](https://web.archive.org/web/20120105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Lucas+Graciano%22])
 
@@ -319,13 +319,13 @@ A great effect to attach to things that like to frequently untap is Elemental Ma
 
 Seemingly to vamp the eerie vibe of misfortune that sweeps through *Innistrad*, a smattering of cards in **Magic** the most legendary of unlucky numbers: thirteen. It shows up in the combat stats of Ludevic's Abomination and Tree of Redemption, as a zombie horde in Army of the Damned, and in pure damage form through Into the Maw of Hell and Blasphemous Act. (In the past, Archive Trap, Shivan Meteor, Death's Shadow, and Krosan Cloudscraper were the lone 13 Club members.)
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl176_5Cards1.jpg) 
+![](https://i.ormos.uk/1d/7d/1d7d26962e78f244e17552fa0b65d61fb3a071c675b7a3a12ba5b8750bac6e08.jpg)
 
   
 
 Of these, Blasphemous Act intrigues me the most. The raw amount of damage this card can deal is staggering. If thirteen creatures are on the battlefield, the Act has the aesthetically pleasing effect of dealing 13 damage to each of them! Weird board sweepers are interesting to build around, because in a pinch, they're still board sweepers. If eight creatures are on the battlefield, Blasphemous Act costs one measly red mana. I've actually witnessed a fully reduced Act, during a four-player free-for-all game using *Innistrad* Booster Draft decks. In that game, there was a Rage Thrower on the board, which led to a load of damage.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl176_act.jpg) 
+![](https://i.ormos.uk/75/b1/75b1439650e17f66fd1d7cef35235f2b935014240a1800f0186a5bfde6283a6f.jpg)
 
 Blasphemous Act | Art by [Daarken](https://web.archive.org/web/20120105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Daarken%22])
 

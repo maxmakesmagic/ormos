@@ -62,7 +62,7 @@ In addition to, you know, winning a Pro Tour, which had been a goal of Cox's for
 
 Turtenwald, however, had carved an incredible season throughout the year leading to this Top 8. Winning back-to-back Grand Prix months earlier, today added another Sunday notch to go with his Pro Tour *Gatecrash* Top 8 last year. Already maintaining his Platinum benefits in the Pro Players Club, the former Player of the Year was looking for his own space at the World Championship. As one of two of the famed "Peach Garden Oath" members chasing it, including 20th-ranked William Jensen battling likewise in this Top 8, Turtenwald was working to fill out his career stats nicely. If the Hall of Fame was in his future, he would be well on his way with a victory today.
 
-![](http://media.wizards.com/2014/events/ptm15/qf_cox_turtenwald.jpg)
+![](https://i.ormos.uk/d7/0d/d70d4c40a9eff446f6e8beb9092c7c6b2a15db7cf1394f672d618ead9ac1d0cf.jpg)
 
 *While Patrick Cox had his sights set on a win, No. 5 Ranked Player Owen Turtenwald was playing for position in the World Championship race. Oh, and a Pro Tour trophy wouldn't be too shabby either.* 
 
@@ -86,7 +86,7 @@ Turtenwald's choice for the weekend was White-Black Midrange, a deck most of his
 
 If either player was nervous it was apparent once the wheels were in motion. The creatures began early for Cox in the first game, with [Voice of Resurgence](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence) and two copies of [Fleecemane Lion](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion), but Turtenwald played [Pack Rat](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat) to begin assembling a force of his own. [Bile Blight](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight) cleared the Lions and Turtenwald slipped a large attack in back thanks to [Mutavault](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault).
 
-![](http://media.wizards.com/2014/events/ptm15/qf_cox.jpg)
+![](https://i.ormos.uk/38/e6/38e6b59481cb6f5c8b0efc31fd80f820fdab6826f491abef21d89c35c7d5499b.jpg)
 
 *Cox's creatures give him a fast and versatile start, especially when backed up by [Ajani, Caller of the Pride](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%2C+Caller+of+the+Pride).* 
 
@@ -102,7 +102,7 @@ Turtenwald appreciated the bit of humor, sharing a laugh with Cox.
 
 However, untrue to his word, Cox played [Dryad Militant](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dryad+Militant) without a two-drop to follow. This time when Turtenwald had a second turn [Pack Rat](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat), Cox had [Mizzium Mortars](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mizzium+Mortars) to clear the way. Turtenwald traded a second copy of the token generator the turn after with [Dryad Militant](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dryad+Militant), leaving just [Voice of Resurgence](https://web.archive.org/web/20140803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence) for Cox.
 
-![](http://media.wizards.com/2014/events/ptm15/qf_turtenwald.jpg)
+![](https://i.ormos.uk/2b/78/2b78edd7d0e30f974d527ad5b0755ef04532f2358963a0f5888b61076923899d.jpg)
 
 *Turtenwald has had an incredible season, and a Pro Tour victory would be a fine note for his season to end on.*
 

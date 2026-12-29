@@ -67,7 +67,7 @@ We want each Standard environment to feel different from every other, and for ne
 
 The most basic tool we have in our toolbox is to take many of these staple effects and add the set mechanic. Let's say, for example, that cycling is the mechanic in a new set. It's pretty easy for us to make a [Cancel](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel), [Shock](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock), [Leaf Gilder](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaf+Gilder), [Inspiration](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inspiration), and [Murder](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murder) with "cycling: 2" and have a reasonable suite of cards that will change how Standard plays.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Cancel.jpg)
+![](https://i.ormos.uk/2d/dc/2ddc7a509931481ca49a7e2a2b912c87f9cdb996f2b8cc9613161c459623cd0d.jpg)
 
 [Cancel](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel) | Art by [Slawomir Maniak](https://web.archive.org/web/20150529000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Slawomir+Maniak%22%5d)
 

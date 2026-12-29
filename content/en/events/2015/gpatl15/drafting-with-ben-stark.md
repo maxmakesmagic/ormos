@@ -164,7 +164,7 @@ The final deck is a lesson in attacking, not to mention laser focus in drafting.
 </div>
 </section>
 
-*![](http://media.wizards.com/2015/events/gpatl15/gpatl15_draft-stark.jpg)  
+*![](https://i.ormos.uk/f0/19/f019984059e36fddf756ac69486f4cb6fe22e1f2208706338c036b0fa404b4f8.jpg)\
  Ben Stark’s aggressive Red-White Allies deck had the hall of famer off to a 10-1 start, and helped him set his eyes on a possible Top 8 appearance.*
 
 “I just picked all the small guys and the removal spells,” he explained. “My guys are good early, and I have removal spells to make the game go long, so sometimes I’ll just end up with a ton of tokens from [Retreat to Emeria](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retreat+to+Emeria).”

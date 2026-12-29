@@ -56,7 +56,7 @@ After fourteen rounds of Team Sealed and two Team Drafts, we have crowned a trio
 
 Ready? Let's go!
 
-![](http://media.wizards.com/2018/events/gpnag18/gpNagoya2018_D2_Opening.jpg)
+![](https://i.ormos.uk/8b/47/8b4791518cd7794f149fbca68e23dfd534942fb4bf74c7241319fc49390c35b6.jpg)
 
 # Exploring the *Guilds of Ravnica*!
 
@@ -64,7 +64,7 @@ After eight merciless rounds of Swiss, 664 teams was reduced to just 83. In Day 
 
 Join me as we explore the *Guilds of Ravnica* with five of the most esteemed players in the room!
 
-![](http://media.wizards.com/2018/events/gpnag18/gpNagoya2018_D2_Decks.jpg)
+![](https://i.ormos.uk/9e/33/9e3383f384b9da8065cbc4804931b2891b95f31f91313cffccd63916b3f71fa8.jpg)
 
 #### Boros
 
@@ -83,7 +83,7 @@ Anyway, the pair of Healer's Hawks will curve out beautifully with [Boros Challe
 
 If you're looking to build a Boros deck in Limited, Miyabe's deck serves as an excellent point of reference.
 
-![](http://media.wizards.com/2018/events/gpnag18/gpNagoya2018_D2_DeckKoichiMiyabe.jpg)
+![](https://i.ormos.uk/d9/76/d976723b5d218ce19371feba7791ee4a0faed663e752c8b1e1edabb71722d87b.jpg)
 
 #### Golgari
 
@@ -99,7 +99,7 @@ Morofuji commented, "these five rares are very powerful, and I have most of the 
 
 Golgari might not be the strongest guild in a vacuum, but as the guild draws power from life and death, they can have a pretty dominant late game.
 
-![](http://media.wizards.com/2018/events/gpnag18/gpNagoya2018_D2_DeckTakumaMorofuji.jpg)
+![](https://i.ormos.uk/af/1d/af1d885ae3ecf9ea78136f1b5a52ece985cc63aba0709fea45d9a4703422a6dd.jpg)
 
 #### Selesnya
 
@@ -113,7 +113,7 @@ The White-Green guild features the only returning mechanic in *Guilds of Ravnic
 
 [Emmara, Soul of the Accord](https://web.archive.org/web/20181014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emmara%2C+Soul+of+the+Accord) is remarkably powerful when used alongside Convoke creatures as well as [Ledev Champion](https://web.archive.org/web/20181014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ledev+Champion) and Mihara kept up with the tokens theme with [Sworn Companions](https://web.archive.org/web/20181014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sworn+Companions) and the game-breaking [March of the Multitudes](https://web.archive.org/web/20181014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+of+the+Multitudes). [Venerated Loxodon](https://web.archive.org/web/20181014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venerated+Loxodon) is one of the most potent bombs this archetype can ask for - think of it as a zero-mana 4/4 creature which distributes five +1/+1 counters - while Mihara also has [Light of the Legion](https://web.archive.org/web/20181014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Light+of+the+Legion) and [Bounty of Might](https://web.archive.org/web/20181014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bounty+of+Might) to boost his team!
 
-![](http://media.wizards.com/2018/events/gpnag18/gpNagoya2018_D2_DeckMakihitoMihara.jpg)
+![](https://i.ormos.uk/e5/4f/e54f51e7850a93ca51277914ecb420f763fe5fa4cc2c3ea9a9bc8602ff627fa3.jpg)
 
 #### Dimir
 
@@ -131,7 +131,7 @@ The most important card in any Dimir deck is usually [Nightveil Predator](https:
 
 Known for his love of five-mana creatures with huge-toughnesses - you know Nakamura loves his [Pheres-Band Centaurs](https://web.archive.org/web/20181014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pheres-Band+Centaurs) - he had no problem running [Douser of Lights](https://web.archive.org/web/20181014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Douser+of+Lights) as an additional win condition. All in all, this was a great deck which could potentially help Nakamura crack his 30th Grand Prix Top 8 this weekend.
 
-![](http://media.wizards.com/2018/events/gpnag18/gpNagoya2018_D2_DeckShuheiNakamura.jpg)
+![](https://i.ormos.uk/10/d3/10d38d002047773a0437e32958c07e7d21f2d05325a86f95d158fd6651a10b4c.jpg)
 
 #### Izzet
 
@@ -147,7 +147,7 @@ Last but not least, we zone in upon Toru Inoue's Izzet deck. The two-time Grand 
 
 "Hypothesizzle is one of the best commons in the format, and every Izzet deck wants a copy or two. [Piston-Fist Cyclops](https://web.archive.org/web/20181014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Piston-Fist+Cyclops) is also perfect, doing double duty as a good blocker as well as an attacker when you need it to be. Jump-start is a great mechanic, and it keeps your spells flowing. Oh yes, [Niv-Mizzet, Parun](https://web.archive.org/web/20181014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Niv-Mizzet%2C+Parun) is crazy too!"
 
-![](http://media.wizards.com/2018/events/gpnag18/gpNagoya2018_D2_DeckToriInoue.jpg)
+![](https://i.ormos.uk/74/3e/743e1d4ee3d337388c491396204320e72737ac03055469da0c11a91722fb0a82.jpg)
 
 We hope you enjoyed this overview of the format. Perhaps these exemplary decks will give you an idea on how to tackle your next Sealed Deck or Booster Draft!
 
@@ -155,12 +155,12 @@ We hope you enjoyed this overview of the format. Perhaps these exemplary decks w
 
 Each of our 664 teams has a story, a story of how they first met, how they became friends, how they became teammates, and how they traveled to Nagoya together. Naturally, Hiroshi Itani, Kazumasa Wada, and Ken Sawada had their very own story too!
 
-![](http://media.wizards.com/2018/events/gpnag18/gpNagoya2018_D2_SawadaWadaItani1.jpg)  
+![](https://i.ormos.uk/80/5f/805f36c7ceaf9e9a0b98c85904928d218d58ca27db41c57361f251fc51d37d43.jpg)\
 *(From left to right) Hiroshi Itani, Kazumasa Wada, and Ken Sawada belong to one of the most unique teams at Grand Prix Nagoya!*
 
 Living in Hokkaido, Miyazaki, and Aichi respectively, they are the team in the room with the most significant geographical distance between them; for they resided in different corners of Japan.
 
-![](http://media.wizards.com/2018/events/gpnag18/gpNagoya2018_D2_SawadaWadaItani_Map.jpg)
+![](https://i.ormos.uk/16/7f/167fa6a61d4ea6645dc7ae12233890ba093c0138bb1999c3d7e3e81059d5498e.jpg)
 
 The distance from Sapporo to Aichi was nearly 1000 miles, and if you continue from Aichi to Miyazaki, it was an additional 500 miles more.
 
@@ -168,7 +168,7 @@ The trio explained that they got to know each other through the Judge Program an
 
 Since Grand Prix Nagoya was a Team Limited event - and also since they rarely get to compete - they jumped on the opportunity to compete alongside each other.
 
-![](http://media.wizards.com/2018/events/gpnag18/gpNagoya2018_D2_SawadaWadaItani2.jpg)
+![](https://i.ormos.uk/5e/e2/5ee257f1fccabe13dddf099b76484732ad84801ac87551e47d0e0fb0f1094527.jpg)
 
 "We're really glad our paths crossed. We share a common interest and a common love for *Magic*. Without *Magic*, we would never have known each other," the three shared in unison.
 
@@ -184,12 +184,12 @@ This weekend, a record of 11-2-1 was sufficient to make it through to the Top 4.
 
 Guillem Salvador, Toshiya Kanegawa, and Shin Tomizawa had a blistering run all weekend and looked like they were well-poised. After finishing Day 1 as the only 8-0 team, they steamrolled through the first three rounds of Day 2 as well.
 
-![](http://media.wizards.com/2018/events/gpnag18/gpNagoya2018_D2_Salvador_Kanegawa_Tomizawa.jpg)  
+![](https://i.ormos.uk/ef/52/ef52854e01edbe98f427053107b4d8953858fab9ddb10fd7d921090a20bfb6ef.jpg)\
 *Guillem Salvador, Toshiya Kanegawa, and Shin Tomizawa were the only 11-0 team at one point.*
 
 Going 11-0, they would have been the first team to lock up their Top 4 berth, if not for the fact that they were too far ahead of the pack. Because they were the only undefeated team left, they found themselves in the unfortunate position of being paired against three opponents who could not afford to take an intentional draw.
 
-![](http://media.wizards.com/2018/events/gpnag18/gpNagoya2018_D2_Salvador_Kanegawa_Tomizawa2.jpg)  
+![](https://i.ormos.uk/72/b1/72b17a4ef21d522f200875e14408befb3fa2a28b2bb0aa3e4ba95de34f0bb930.jpg)\
 *After their 11-0 streak, they failed to secure the one match point they needed.*
 
 Salvador, who won Grand Prix Chiba three months ago, was shooting for his second title in three months, while Kanegawa had hoped for a fifth trip to the elimination rounds. If they had secured that elusive match point, Tomizawa would also have made his first Grand Prix Top 8, and qualified - together with his teammates - for Pro Tour *Ravnica Allegiance* in Cleveland.
@@ -200,12 +200,12 @@ Unfortunately, the trio lost not one, not two, but three matches in a row after 
 
 At Grand Prix Las Vegas a few months ago, Martin Jůza made history by becoming the first player to make 30 lifetime Grand Prix Top 8. This weekend, Shuhei Nakamura did the same, becoming the second player to cross over to "Number 30". To make this moment even more precious, he had old friends Yuki Matsumoto and Yoshihiko Ikawa by his side.
 
-![](http://media.wizards.com/2018/events/gpnag18/gpNagoya2018_D2_Matsumoto_Nakamura_Ikawa.jpg)  
+![](https://i.ormos.uk/a1/59/a159980fe1418d7e232d6767c30bd69b13960cba0ae389bfb088f8520503536f.jpg)\
 *Yuki Matsumoto, Shuhei Nakamura, and Yoshihiko Ikawa were all smiles all weekend.*
 
 He was also the also the most prolific player on the Grand Prix circuit, with seven Grand Prix titles to his name - currently tied with Yuuya Watanabe. If Nakamura were to win out this weekend, he would become the first player to win eight Grand Prix titles, not that he needed to do that to prove that he was one of the game's greatest players of all time.
 
-![](http://media.wizards.com/2018/events/gpnag18/gpNagoya2018_D2_ShuheiNakamura.jpg)  
+![](https://i.ormos.uk/12/d6/12d68d0bc3d2f438a50a22998a36cb1a61765d70a20cbe93f987a3e4568d97f2.jpg)\
 *Congratulations to Shuhei Nakamura for this historic feat!*
 
 # #SUPERSTACKED
@@ -222,6 +222,6 @@ After fourteen rounds of Team Sealed and two exciting Team Drafts, only one team
 
 Calling themselves "Japanese Peach Garden Oath", Ken Yukuhiro, Rei Sato, and Kentaro Yamamoto clinched the top spot and each added a second Grand Prix title to their already impressive résumés! 11th-ranked Yukuhiro previously won Grand Prix Singapore 2013, while Sato and Yamamoto took down Grand Prix Hong Kong 2017 and Grand Prix Chiba 2016 respectively!
 
-![](http://media.wizards.com/2018/events/gpnag18/gpNagoya2018_T4_TrophyShot.jpg)
+![](https://i.ormos.uk/a0/80/a080370da56f4f6c538aaf5cc05e7fede3fc7511514ef33f3c05ef70fb2e3b80.jpg)
 
 Congratulations to you three for winning Grand Prix Nagoya 2018!

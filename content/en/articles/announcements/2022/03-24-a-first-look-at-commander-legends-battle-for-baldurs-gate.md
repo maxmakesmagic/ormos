@@ -88,45 +88,45 @@ render_recovery:
 ---
 [*Commander Legends: Battle for Baldur's Gate*](https://web.archive.org/web/20220324000000/https://magic.wizards.com/en/products/commander-legends-battle-baldurs-gate) takes the flair and flavor of *Dungeons & Dragons: Adventures in the Forgotten Realms* and picks up where 2020's *Commander Legends* release left off: a fun-first set packed with legendary creatures, epic additions to your favorite Commander decks, and the return of Commander Draft to bring the battle to your own party of friends.
 
-![CLB key artwork](https://media.wizards.com/2022/images/daily/XF6PFkzt4G.jpg)
+![CLB key artwork](https://i.ormos.uk/2f/14/2f14f2a9c2c5dfe688684b86f269ef02973c22cf59d7d23ac8623dcee0063d22.jpg)
 
 Art by: [John Stanko](https://web.archive.org/web/20220324000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22John%20Stanko%22%5D)
 
 It matches the social gameplay fun of *Magic: The Gathering* Commander with the flavor and excitement of being a powerful, high-level character in *Dungeons & Dragons*. Whether you're a *Dungeons & Dragons* fan ready to explore a new multiplayer game or a *Magic* multiplayer master ready to draft and play with friends again, *Commander Legends: Battle for Baldur's Gate* combines these experiences into unique gameplay for every fan.
 
-![CLB Logo](https://media.wizards.com/2022/images/daily/en_KCZ0HSIi42_v3.png)
+![CLB Logo](https://i.ormos.uk/59/ea/59ead6ae1eb910ab8c4996e5a93ee05c90545a04f91fe0051ad51eaf5874dd28.png)
 
-![CLB set symbol](https://media.wizards.com/2022/images/daily/cbl_8OlZuUVD9K.png)
+![CLB set symbol](https://i.ormos.uk/0a/26/0a268836204179c96780168fa0a1ecce8aaf1c4c335db224792757a5a1a20163.png)
 
-![CLB Set Booster Display](https://media.wizards.com/2022/images/daily/en_JJO62BYV5h_set_display.png)
+![CLB Set Booster Display](https://i.ormos.uk/0f/55/0f55edac26be9ef8e0b886ee49481dfc97335b277281cf6570c7b1cabd471b02.png)
 
 Set Booster Display
 
-![CLB Set Booster](https://media.wizards.com/2022/images/daily/en_JJO62BYV5h_set_pack.png)
+![CLB Set Booster](https://i.ormos.uk/d0/bf/d0bf6c4c30b8ad839cae55d5a5939a8b24a15c22b8ea3cedbdd55fafdd303ce7.png)
 
 Set Booster
 
-![CLB Draft Booster Display](https://media.wizards.com/2022/images/daily/en_JJO62BYV5h_draft_display.png)
+![CLB Draft Booster Display](https://i.ormos.uk/2b/36/2b367e8627abfc4c844feb8277ab620d017e4adf65e811e30994dd41cdd26a84.png)
 
 Draft Booster Display
 
-![CLB Draft Booster](https://media.wizards.com/2022/images/daily/en_JJO62BYV5h_draft_pack.png)
+![CLB Draft Booster](https://i.ormos.uk/93/f9/93f9220de065173c0c64cd9d5f7d76e301f283b1ffac3ca3ede0fd9dbc9e740a.png)
 
 Draft Booster
 
-![CLB Collector Booster Display](https://media.wizards.com/2022/images/daily/en_JJO62BYV5h_collector_display.png)
+![CLB Collector Booster Display](https://i.ormos.uk/34/3b/343b473d2bb2e66c207f02bf4991de73bd327c59d9a5390ee646edb045a487e9.png)
 
 Collector Booster Display
 
-![CLB Collector Booster](https://media.wizards.com/2022/images/daily/en_JJO62BYV5h_collector_pack.png)
+![CLB Collector Booster](https://i.ormos.uk/f0/5f/f05f5929205267ab435746c026debbab11837d1fe497755946a789ff3a06a8d5.png)
 
 Collector Booster
 
-![CLB Bundle](https://media.wizards.com/2022/images/daily/en_JJO62BYV5h_bundle.png)
+![CLB Bundle](https://i.ormos.uk/d3/5d/d35da52e06c211c2eaa3451d55025bd9a684d53086fe645a9a2d3d1370f322b7.png)
 
 Bundle
 
-![CLB Prerelease Pack](https://media.wizards.com/2022/images/daily/en_JJO62BYV5h_prerelease_pack.png)
+![CLB Prerelease Pack](https://i.ormos.uk/8b/b5/8bb5dc63c4666111144aa6ffeef00f039f7a69252327ea28795fb55c7e81a102.png)
 
 Prerelease Pack
 
@@ -169,7 +169,7 @@ If you missed out on 2020's *Commander Legends* release showing off the Commande
 
 Prefer to play on your PC or mobile device? Fancy one-on-one showdowns over the adventure of multiplayer? Ready to level up with the latest Alchemy and Historic cards only available on *MTG Arena*?
 
-![MTG Arena general logo](https://media.wizards.com/2022/images/daily/hDvllTWnh8.png)
+![MTG Arena general logo](https://i.ormos.uk/21/d3/21d374d1e59a23edeb5fc9a46c76aec19fa5072be6b24c48595ad57649c29aed.png)
 
 *Alchemy Horizons: Baldur's Gate* releases this July, bringing hundreds of new cards to *MTG Arena* and launching with everything you've come to expect from full set releases—including a Set Mastery, Draft gameplay modes, and more.
 

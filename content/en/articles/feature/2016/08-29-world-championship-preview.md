@@ -85,7 +85,7 @@ You're thrilled to be at a table with Rookie of the Year and Constructed Master 
 
 After a 2-1 draft, you manage 2-2 in Standard. That doesn't sound too impressive, until you remember that you lost to Hall of Famer Luis Scott-Vargas and [Pro Tour *Shadows over Innistrad* Champion](/en/articles/event-coverage/undated/pro-tour-shadows-over-innistrad) Steve Rubin, and scraped wins against former owners of the Player of the Year title, Brad Nelson and Mike Sigrist. You go to bed at 4-3, which is only one win off the lead, because nobody can escape the utter carnage of a field this strong.
 
-![Elder Deep-Fiend](http://media.wizards.com/2016/images/daily/cardart_EMN_Elder-Deep-Fiend.jpg)
+![Elder Deep-Fiend](https://i.ormos.uk/10/e3/10e3540ec6706df8a0b76aaa134a67f7dedce21c26fb42212e2d740efe4318ff.jpg)
 
 [Elder Deep-Fiend](https://web.archive.org/web/20160829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Deep-Fiend) | Art by [Jason Felix](https://web.archive.org/web/20160829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Felix%22%5d)
 
@@ -124,7 +124,7 @@ We'll talk a little more about the players in this year's field in a bit, but fi
 
 At the World Championship, that space for the pros to do their work is conspicuously missing. We begin with Draft, and any of our competitors with either A) a computer, or B) friends has by now had plenty of opportunity to attempt dozens and dozens of drafts, encompassing every color pair and niche strategy. For these players, Draft does not hold surprises. What it *does* offer, however, is the opportunity to evaluate how each individual expectation of the format matches what everyone else is planning. In other words, this is classic Patrick Chapin "next level" territory. I know that you know that I know that XY is the best color pair, and that I value commons S, T, and U as the top three picks. But since I know that you know that I know that, I can leave S and T in the booster, secure in the knowledge that you know that I know that you know that I know that XY is the best color pair, and that you will therefore assume I'm not in XY, but XZ, and then...
 
-![Distended Mindbender](http://media.wizards.com/2016/images/daily/cardart_EMN_Distended-Mindbender.jpg)
+![Distended Mindbender](https://i.ormos.uk/0f/a5/0fa5dd6529e0db99c7032c0d6f7457abc5a76d234298cdb332a2ed1db8024b56.jpg)
 
 [Distended Mindbender](https://web.archive.org/web/20160829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distended+Mindbender) | Art by [Yohann Schepacz](https://web.archive.org/web/20160829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Yohann+Schepacz%22%5d)
 

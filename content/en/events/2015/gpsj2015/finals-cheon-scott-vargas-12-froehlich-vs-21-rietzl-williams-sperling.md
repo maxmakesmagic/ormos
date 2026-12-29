@@ -88,7 +88,7 @@ Sperling took the first game on the attack back.
 
 With his win, Sperling evened the score for his side.
 
-![](http://media.wizards.com/2015/events/gpsj15/finals-rietzl-team.jpg)  
+![](https://i.ormos.uk/3b/f7/3bf7a44990ce8581ef8dba7ad085cc3ad1f287c3539949523c55fc855c1a4a49.jpg)\
 *Paul Rietzl (left) found support, and disagreement, from his teammates David Williams (center) and Matt Sperling (right) throughout the tense final match.*
 
 It was the first seat where the intensity hit its peak. [Tuskguard Captain](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tuskguard+Captain) began to outlast in the first game for Cheon, playing against Rietzl. Rietzl’s board developed slowly, with [Sultai Emissary](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Emissary), [Smoke Teller](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smoke+Teller), and others to slow down the game. It took some time for [Tuskguard Captain](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tuskguard+Captain) to gain six +1/+1 counters, but its that bludgeon that Cheon kept hammering in with.
@@ -97,7 +97,7 @@ It put Rietzl down to 4 life, despite and active [Temur Sabertooth](https://web.
 
 By the time this first game ended, the other *matches* had mostly wrapped. The pressure was on Cheon to find another win and claim what we wanted most: Flying to the Pro Tour happening in six days.
 
-![](http://media.wizards.com/2015/events/gpsj15/finals-cheon-team.jpg)  
+![](https://i.ormos.uk/0d/40/0d40b1e76b5b26494aad0874fbdd46cd218de77dcf8ed6d894885dd851352a6b.jpg)\
 *Eric Froehlich (left) and Luis Scott-Vargas (center) were supportive of Paul Cheon (right) in his fight to win their match.*
 
 The second game was a back-and-forth battle, with Rietzl struggling early to keep up as he was stuck on just Swamps in play. Cheon used [Sultai Soothsayer](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Soothsayer) and [Tuskguard Captain](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tuskguard+Captain) to begin building his force. Plains and [Necropolis Fiend](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropolis+Fiend) unlocked potential for Rietzl, but Cheon’s forces were growing wider and bigger simultaneously. Without a graveyard to feed his Demon, Rietzl’s rare was “just” a flyer.

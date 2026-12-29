@@ -54,7 +54,7 @@ render_recovery: []
 ---
 When I'm usually writing these things, it's at the Grand Prix level, and you often have to dig a little to build a resume for the players you're tasked to write about. It's a little easier at the Pro Tour. The last two Pro Tours? Bam. Yuuki Ichikawa Top 8'd both of them. Pro Tour *Avacyn Restored*? Bam. Alexander Hayne won that.
 
-![](http://media.wizards.com/2014/events/ptktk/r1_hayne_ichikawa.jpg)
+![](https://i.ormos.uk/f1/49/f149de2a7eb9cb4857f07fe46f321005ed224707ab49fb803ba86d6185726052.jpg)
 
 *Both Alexander Hayne and Yuuki Ichikawa have some powerful recent finishes to their name: Hayne with a Pro Tour win in 2012, and Ichikawa with back-to-back Top 8s at the last two Pro Tours.*
 

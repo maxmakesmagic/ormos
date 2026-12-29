@@ -80,7 +80,7 @@ You can read the full announcement on the [**Magic Online** blog.](https://web.a
     <table><tbody><tr><th>Match Wins</th><th>Prizes</th><th>QPs</th></tr><tr><td>3</td><td>24 Phantom Points</td><td>1</td></tr><tr><td>2</td><td>16 Phantom Points</td><td>0</td></tr><tr><td>1</td><td>6 Phantom Points</td><td>0</td></tr><tr><td>0</td><td>2 Phantom Points</td><td>0</td></tr></tbody></table>
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Trick Jarrett](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_trickjarrett.jpg)**Trick Jarrett**  
 [@TrickMTG](https://twitter.com/TrickMTG)  

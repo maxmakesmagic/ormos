@@ -62,7 +62,7 @@ So how did they do it, besides "very easily"? The players I caught up with all h
 
 "It's very speedy," Yasooka continued. As a result, he likes the consistent speed of two colors. "There are many great two-color combinations: Green-white, red-white, white-black. They are all good." Yasooka played red-white in both drafts.
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_draft_yasooka.jpg)  
+![](https://i.ormos.uk/7e/22/7e220179195d9204427b4059c307b5928f31c5a29a254568283b765c2f7fb1d7.jpg)\
 *Hall of Famer Shota Yasooka was far from the only 6-0 drafter to praise the power of aggressive white decks in the current Booster Draft format.*
 
 This draft combination was the same for Team EUreka's strong-arm, Slovakia's Matej Zatlkaj. He was team red-white all the way. Since "Big Z" wasn't in Mexico City with the rest of his team, he missed out on most of their drafting practice. "I only drafted like fifteen times before this, not enough at all, so \[my team\] told me to force red-white, or at least look to white." He heeded their advice.
@@ -73,7 +73,7 @@ Zatlkaj added about red-white the importance of not splitting the archetype. "Wi
 
 One of the game's greatest players, Shuhei Nakamura, also 6-0, agreed with that for everyone but himself. "Control is not very good," he told me. However, when I asked what archetypes he played in the drafts he said: "White-Black Control and White-Blue Control." I looked at him. "Yeah, but no one else should do that!" he retorted.
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_draft_nakamura.jpg)  
+![](https://i.ormos.uk/9c/99/9c99f9bc9359991324d19aa7507a3797c78ad2d154686ab15de53f150d79170b.jpg)\
 *Shuhei Nakamura: Good at the game, and also very good at being successful despite not taking his own advice.*
 
 He said he went against his own advice because both drafts he opened [Eldrazi Displacer](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Displacer), and thought it best to make as much use of the extremely powerful card as he could. He also had a sound strategy for this type of build, which he only learned from lots of practice.
@@ -84,7 +84,7 @@ So far, the players are saying "Aggro Aggro Aggro"—even the one who played con
 
 "I like to attack," Karsten said. "This is much different than *Battle for Zendikar*, which often came down to big Eldrazi. Now there are many early creatures that matter."
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_draft_karsten.jpg)  
+![](https://i.ormos.uk/1d/46/1d465e0e92a9b05aada8000af101fc63f766b08f32f9f8812cd79af9a6e19394.jpg)\
 *Frank Karsten ran the numbers, and that let him run the tables in this weekend's Booster Draft rounds.*
 
 All these players saying "two-color" and "aggro" means implicitly that they are eschewing colorless if they can. Yasooka said he just flat-out avoids those cards because it just dilutes his two-color speed and consistency. Zatlkaj said similar things. "Colorless plays like a third color in the deck, plus you're spending valuable picks to the get the lands."
@@ -101,7 +101,7 @@ All this is well and good, but there's one man who's cutting against the curve. 
 
 For Sigrist, he said this set is "all about power." And he has a draft strategy to match.
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_draft_sigrist.jpg)  
+![](https://i.ormos.uk/64/d0/64d08254be5c49fcd46c9326fb2ad14e6b299e8e275657c72f0fe8cceb8bea7b.jpg)\
 *(10) Mike Sigrist bucked the advice of teammates and many other 6-0 drafters, crafting his own successful strategies to get six wins in the Pro Tour draft rounds.*
 
 "For the first two picks, I value the premium removal above everything else—[Oblivion Strike](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Strike), [Isolation Zone](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isolation+Zone), [Grasp of Darkness](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+Darkness). Then in, like, picks three through five, if there's nothing that's a real standout, I'll take [Holdout Settlement](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Holdout+Settlement) or [Unknown Shores](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unknown+Shores)."

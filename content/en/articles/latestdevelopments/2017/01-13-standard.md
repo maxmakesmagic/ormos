@@ -77,7 +77,7 @@ When we looked at the *Magic Online* metagame data from Competitive Leagues, it 
 
 Let's take a moment to discuss the last time we banned cards in Standard: the Caw Blade era, when [Jace, the Mind Sculptor](https://web.archive.org/web/20170113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) and [Stoneforge Mystic](https://web.archive.org/web/20170113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) were banned.
 
-![Jace, the Mind Sculptor](http://media.wizards.com/2017/images/daily/cardart_EMA_Jace-the-Mind-Sculptor.jpg)
+![Jace, the Mind Sculptor](https://i.ormos.uk/0b/51/0b51a732e9a3362a22f254b2e6dacb500846d415c54d6a2363de3d7b32a97ded.jpg)
 
 [Jace, the Mind Sculptor](https://web.archive.org/web/20170113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) | Art by [Jason Chan](https://web.archive.org/web/20170113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Chan%22%5d)
 
@@ -101,7 +101,7 @@ In this case, we did something similar with Standard and [Reflector Mage](https:
 
 It's important to realize that despite the changes we are making to the banned list in terms of the frequency at which we can ban, we are not planning on using more frequent banning windows to take undue risks in the future. *Magic* is very much about thinking for the long term, and that can be a delicate balancing act. If we don't print cards in Standard sets that push the envelope, then we probably aren't making cards powerful or interesting enough. To perfectly balance a format, we need to solve it first. If we could solve the format with the number of people we have playing in the FFL, and the time we are given, then the format would be very dull for people who want to explore in deck building.
 
-![Call for Unity](http://media.wizards.com/2017/images/daily/cardart_AER_Call-for-Unity.jpg)
+![Call for Unity](https://i.ormos.uk/40/66/406637fb6c5901f56285c1001bb96a5d8486bbb750db2466d05bd52af33b396a.jpg)
 
 [Call for Unity](https://web.archive.org/web/20170113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+for+Unity) | Art by [John Severin Brassell](https://web.archive.org/web/20170113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22John+Severin+Brassell%22%5d)
 

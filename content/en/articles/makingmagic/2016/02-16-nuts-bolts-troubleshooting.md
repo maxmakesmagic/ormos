@@ -108,7 +108,7 @@ Design is all about iteration—that is, going through a loop that you do again 
 
 It's very easy to think of design as being one long, singular process. This seventh article explains that there are actually three distinct stages and walks you through what the focus of each one is.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Hedron-Alignment.jpg)
+![](https://i.ormos.uk/67/64/6764d1fa9909889c8cf5018d2f1a8e17b00133ad7207ade580b1f2e695b3480c.jpg)
 
 [Hedron Alignment](https://web.archive.org/web/20160216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Alignment) | Art by [Craig J Spearing](https://web.archive.org/web/20160216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Craig+J+Spearing%22%5d)
 
@@ -132,7 +132,7 @@ There's a saying one of my writing teachers used to tell us: "Writing is about a
 
 To quote a different teacher, this time a screenwriting professor: "No scene is worth a movie; no line is worth a scene." What she was saying was that no matter how good a scene you've written is, if it doesn't serve the movie it has to be cut. Likewise, no matter how good a line is, if it doesn't serve the scene it has to be cut. In other words, the whole is worth more than the individual parts. If a card is a brilliant, wonderful card but doesn't serve the set it's in, it has to go. (A good card will eventually find a home because, as I like to say, *Magic* is a hungry monster.)
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_CXAtiVtVvz.jpg)
+![](https://i.ormos.uk/97/df/97dfc8eb11683511c2250c422124560353dbb8b60503b8c4752a565faf09f28f.jpg)
 
 [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20160216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger) | Art by [Michael Komarck](https://web.archive.org/web/20160216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Michael+Komarck%22%5d)
 
@@ -172,7 +172,7 @@ While I don't like you talking to playtesters while they're figuring things out 
 
 The reason I bring this up first is that there are many reasons why players might get things wrong. To understand why it's happening in your particular case, ask them directly. It's important to understand that they might not always know why, but they will at least give you some clues if not just outright giving the reason.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Comparative-Analysis.jpg)
+![](https://i.ormos.uk/f7/3f/f73ff4f1621efc13ed4b48be69c7f19824c5669653e44978c501b5f350675cce.jpg)
 
 [Comparative Analysis](https://web.archive.org/web/20160216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Comparative+Analysis) | Art by [Willian Murai](https://web.archive.org/web/20160216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Willian+Murai%22%5d)
 
@@ -196,7 +196,7 @@ Second, there was a lot of waiting with suspend. Each turn, you had to remove a 
 
 So what was the solution? We added haste to all the suspend creatures. Players wanted to attack with their creature the turn they entered the battlefield, so we let them. We made that action the correct play.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Expedite.jpg)
+![](https://i.ormos.uk/ba/70/ba70346daf40ea3a3cfacd82895dc1c384a5dd1d7d7058131bb28704dca03d0c.jpg)
 
 [Expedite](https://web.archive.org/web/20160216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Expedite) | Art by [Kieran Yanner](https://web.archive.org/web/20160216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kieran+Yanner%22%5d)
 

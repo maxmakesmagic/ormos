@@ -65,7 +65,7 @@ render_recovery:
 ---
 If I had to give myself **Magic** creature types, I'd almost certainly be a Human Advisor Rogue. I'm a human—no doubts there—who writes and otherwise actively advocates to others... which sounds an awful lot like every advisor I've ever met.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf192_gho.jpg)
+![](https://i.ormos.uk/a6/53/a653d3d065ba5e58b76efab671b9886906149150b0356f1bdd78c359494de219.jpg)
 
 Ghostly Flicker | Art by [Raymond Swanland](https://web.archive.org/web/20120423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=+[%22Raymond+Swanland%22])
 
@@ -250,7 +250,7 @@ I'd like to add both updated versions of [Flicker](https://web.archive.org/web/2
 
 The other flicker cards need to be checked as well.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf192_res3.jpg)  
+![](https://i.ormos.uk/ab/1f/ab1fe251ab37195c54dab18b227f8ccb71450bb4c8e93a2ffdb8548c2f34f83d.jpg)
 
 One of these things is not like the other: Nephalia Smuggler. While repeated flickering is great, waiting around to be tapped a turn later can be an issue for our deck. We want to do our thing *right now*, which the Angel provides. Even better is Conjurer's Closet, which lets us flicker something at the end of every turn.
 
@@ -262,7 +262,7 @@ But for flicker effects in *Avacyn Restored*, there's one card that's an engine 
 
 It has soulbond, so bonus points for showing off another new mechanic. But *what* it does is exactly everything we want:
 
-![](http://media.wizards.com/images/magic/daily/sf/sf192_eye.jpg)  
+![](https://i.ormos.uk/55/12/55128056fadc0c229419e101073b98905fad44d3c186eaa9a64460b4e4108c86.jpg)
 
 I can count the ways I love this guy, so I will:
 
@@ -274,7 +274,7 @@ It's story time!
 
 In one of the test games I played, another player played [Primeval Titan](https://web.archive.org/web/20120423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan). In true Commander fashion the race was on for everyone to make the most of the land-fetching Giant. I cast a [Phyrexian Metamorph](https://web.archive.org/web/20120423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Metamorph), paying 2 life, to copy it. I then proceeded to flicker the Metamorph twice, netting a total of six lands into play tapped. I was behind in lands, having missed dropping one for several turns after just five in play, so no one disrupted me over the two turns I did this.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf192_dea.jpg)
+![](https://i.ormos.uk/dd/63/dd63cf959a84801dfd3203584f301a148b39a06fc18baa5cde543eaa8dbb0a57.jpg)
 
 Deadeye Navigator | Art by [Tomasz Jedruszek](https://web.archive.org/web/20120423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=+[%22Tomasz+Jedruszek%22])
 
@@ -291,7 +291,7 @@ Miracles and More
 
 Temporal Mastery is, for lack of a more efficient term, *awesome*. Randomly draw into a "[Time Walk](https://web.archive.org/web/20120423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Walk)" or cast an expensive, self-exiling—and therefore appearing fairer to a multiplayer troupe—extra turn maker. Nice stuff.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf192_dev.jpg)
+![](https://i.ormos.uk/ae/34/ae343257f9e3fdec7f55dde7de1b685dfac4b0219dc0b0d3f7d4d8f29b68c951.jpg)
 
 Devastation Tide | Art by [Raymond Swanland](https://web.archive.org/web/20120423000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=+[%22Raymond+Swanland%22])
 

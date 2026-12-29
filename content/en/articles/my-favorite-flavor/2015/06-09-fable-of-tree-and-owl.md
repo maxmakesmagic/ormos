@@ -112,7 +112,7 @@ I may have lost that game of *Magic*, but I'd call the experience a win. I'll ne
 
 Welcome to week one of My Favorite Flavor! My name is Chas Andres, and this is my new column. Every Tuesday, we're going to explore the flavorful side of deck building and game play. I've you've ever tried to build the ultimate Octopus deck, agonized over whether or not [Silkwing Scout](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silkwing+Scout) should make the cut in your Ravnica Cube, wondered what picks Garruk would make in a draft, or spent hours debating which basic lands are the best, this is the column for you.
 
-![](http://media.wizards.com/2015/images/daily/cardart_SilkwingScout.jpg)
+![](https://i.ormos.uk/f0/6e/f06e11a541b806eedc808edb57b055c6a7f4e0f01c76fbc3f9ad1f5e93c4c53a.jpg)
 
 [Silkwing Scout](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silkwing+Scout) | Art by [Rebecca Guay](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Rebecca%20Guay%22%5D)
 
@@ -132,7 +132,7 @@ What kind of deck might you come across in My Favorite Flavor? Well, in honor of
 
 Unlike most Tribal Bird decks, I'm going to declare bird-like people to be off-limits. As much as I love [Aven Brigadier](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Brigadier) and [Lieutenant Kirtar](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lieutenant+Kirtar), they don't belong in the same deck as actual birds like [Thieving Magpie](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thieving+Magpie) and community favorite, [Storm Crow](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Storm+Crow). How would they even communicate?
 
-![](http://media.wizards.com/2015/images/daily/cardart_AvenBrigadier.jpg)
+![](https://i.ormos.uk/7c/85/7c85dd8e7f2ffb594ea716180b6b93bf7d1c6875821793a961a47f2eee0da066.jpg)
 
 [Aven Brigadier](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Brigadier) | Art by [Greg Staples](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Greg%20Staples%22%5D)
 

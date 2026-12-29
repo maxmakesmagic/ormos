@@ -81,7 +81,7 @@ And if you defeat all comers in the name of your clan? Then the Top 8 will give 
 
 In addition, the winner of *Fate Reforged* Game Day will receive an exclusive playmat.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/playmat_vmuqqr49cu.png)
+![](https://i.ormos.uk/7b/fb/7bfb8a6cbee0539dbc3bfa36d302c4e83d65c8a80d39203ef9dc6f98653b4c6d.png)
 
 # Buy-a-Box
 

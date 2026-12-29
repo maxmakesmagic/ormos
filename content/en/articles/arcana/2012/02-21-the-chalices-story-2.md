@@ -86,6 +86,6 @@ Flip cards offer some fun possibilities for art and art interplay to be seen, le
 
 If you look at both pieces of art you'll see the chalices share a story. The Chalice of Life shows an angel apparently in that moment before it slays a demon. In the Chalice of Death a demon is about to feast on that same angel!
 
-![](http://media.wizards.com/images/magic/daily/arcana/912_chaliceA.jpg) ![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png) ![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
+![](https://i.ormos.uk/59/87/5987ca96460dd7e8b39b06ef8369f9c6657d05fa37ab60263fd2aa6d1e10b479.jpg) ![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png) ![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
 
 Chalice of Life and Chalice of Death | Art by [Ryan Yee](https://web.archive.org/web/20120221000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Ryan+Yee%22])

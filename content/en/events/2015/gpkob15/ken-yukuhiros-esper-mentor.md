@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Starting off 7-0 and locking up a spot in day 2, Ken Yukuhiro decided to bring an Esper deck to Grand Prix Kobe 2015. Compared to the many Esper players who made day 2, Ken took a different approach with his deck
 
-![](http://media.wizards.com/2015/events/gpkob15/R10_yukuhiro.jpg)  
+![](https://i.ormos.uk/8c/95/8c95adc5d5bee305da00fd2bd4fcdc376e889012ceba356f4c39243d0f5e27bd.jpg)\
 *Ken Yukuhiro*
 
 #### This time you picked Esper colors, why did you decide on this deck?

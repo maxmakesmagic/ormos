@@ -78,7 +78,7 @@ render_recovery: []
 ---
 The *Dungeons & Dragons: Adventures in the Forgotten Realms* Prerelease is almost upon us! To celebrate this historic *Magic* and D&D crossover set, a new *Companion* app feature will be released alongside it. Did you forget your d20? No worries, our new dice rolling feature has you covered.
 
-![Magic Companion app screen showing the Track option](https://media.wizards.com/2021/images/daily/js81JS2kOA.gif)
+![Magic Companion app screen showing the Track option](https://i.ormos.uk/e8/79/e879c477fc4ca7abc22771b74858cc29842e89a391e0965f5915e5a0534716de.gif)
 
 I'm excited to tell you about how to access our dice roller and use it in your next game of *Magic*, but before we dive in, here is where you can get [the *Magic: The Gathering Companion* app](https://web.archive.org/web/20210715000000/https://magic.wizards.com/en/products/companion-app):
 
@@ -100,29 +100,29 @@ This feature is a digital dice roller accessed through the life tracker in the *
 
 Once you have downloaded *Companion*, you'll open the app and select the **Track** option in the bottom right corner. Here, you will select which *Magic* format you wish to play, the number of players, and the starting life total for everyone.
 
-![Magic Companion app screen showing the Track option](https://media.wizards.com/2021/images/daily/c5nd5UPIVP.png)
+![Magic Companion app screen showing the Track option](https://i.ormos.uk/0b/7b/0b7ba7de06f287862bd53da63bcfea52ead4c67c62a8ad1d888063af4c073f79.png)
 
 This brings you to our life tracker screen where you can track the life totals for up to four players, as well as other game stats like the storm count, mana, and poison. Here's what a two-player game looks like:
 
-![Magic Companion app screen showing the the life tracker](https://media.wizards.com/2021/images/daily/IUhSQsg4n9.png)
+![Magic Companion app screen showing the the life tracker](https://i.ormos.uk/b5/99/b599d38ee0f2f1486fe5d47af7b871bec4d8312e5d27fd5fde914752de4b6121.png)
 
 From here you will press the Planeswalker symbol in the center of the screen and a menu will slide up. Select the **ROLL DICE** option.
 
-![Magic Companion app animation showing the Roll Dice button and the Select Dice screen](https://media.wizards.com/2021/images/daily/hOYcPZ9zaQ.png)
+![Magic Companion app animation showing the Roll Dice button and the Select Dice screen](https://i.ormos.uk/ee/11/ee11cd57939e6fbf9bb4f0c9885f9522b1e028474d15f505380ed50e072f840a.png)
 
 Now you're in the dice roller! From here you have d4, d6, d8, d10, d12, and d20s at your disposal. Again, you can select multiples of each die type to roll. The number in orange at the top right of each die indicates how many of that die you have selected; change that number by pressing the addition or subtraction symbols.
 
-![Magic Companion app animation showing plus and minus symbols for adding and subtracting the number of times a die is to be rolled](https://media.wizards.com/2021/images/daily/LmKSV2pG9C.png)
+![Magic Companion app animation showing plus and minus symbols for adding and subtracting the number of times a die is to be rolled](https://i.ormos.uk/44/9b/449b88b62b9e452ae42cdc066bce355c47d8e952c37080d64fa49513d95e5e41.png)
 
 Once you have selected your dice, select **ROLL** to see your total. You will also see each die's individual rolled value. If you rolled more dice than can fit on the screen at one time, you can scroll through them to see all of the individual die numbers.
 
-![Magic Companion app animation showing dice roll results](https://media.wizards.com/2021/images/daily/jFVIV1LMPb.png)![Magic Companion app animation showing dice roll results](https://media.wizards.com/2021/images/daily/CbyCiOWn59.png)
+![Magic Companion app animation showing dice roll results](https://i.ormos.uk/35/77/3577a9af680dd93052a4795c429196b856a4a9f483578014cedc3e2a5ca7a738.png)![Magic Companion app animation showing dice roll results](https://i.ormos.uk/19/13/1913a1a3d128edd30ffef35d7a6c8afc3e5a9cc324b5b4fda94fbb5c904b1870.png)
 
 The arrow in the top left will bring you back to the dice roller so you can begin rolling again, while the **X** in the top right will bring you back to the life tracker.
 
 You can also access the life tracker and dice roller directly from a match slip. After entering your event code and joining successfully, you can select the **Track Life** button beneath your match pairing.
 
-![Magic Companion app screen showing event code entry field](https://media.wizards.com/2021/images/daily/psPuqhRUON.png)![Magic Companion app screen showing the Track Life button during a match pairing](https://media.wizards.com/2021/images/daily/NwtABC0kBP.png)
+![Magic Companion app screen showing event code entry field](https://i.ormos.uk/c2/7b/c27be939b346f2861f98d5c469c4704039d143281a9f23fcea402dde8fbfc8eb.png)![Magic Companion app screen showing the Track Life button during a match pairing](https://i.ormos.uk/17/87/1787a85087359ab790ceddc536ae8afb22953e53d1cb6d8bc01a89519a91c7d1.png)
 
 Now you're ready to get rolling! The dice roller goes live on July 16 along with the *Adventures in the Forgotten Realms* Prerelease.
 

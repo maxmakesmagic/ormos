@@ -137,7 +137,7 @@ With that out of the way, let's talk about each of the realms. (Note: A lot of t
 
 **Axgard**
 
-![Axgard Realm Art](https://media.wizards.com/2020/images/daily/realmart_axgard_28Ysd2UdSs.jpg)
+![Axgard Realm Art](https://i.ormos.uk/e3/69/e369b18fbbd0dcb7a0fe8d7df0fc5c3ff80051b542ca12177edefde915414af6.jpg)
 
 Art by: [Cliff Childs](https://web.archive.org/web/20210112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Cliff%20Childs%22%5D)
 
@@ -151,7 +151,7 @@ This is a world of rugged peaks and rocky flatlands where the dwarves live in th
 
 **Bretagard**
 
-![Bretagard Realm Art](https://media.wizards.com/2020/images/daily/realmart_bretagard_AYshdu227S.jpg)
+![Bretagard Realm Art](https://i.ormos.uk/99/1d/991d276c973af87b88c103000bfaab08cf2891901c28a2f2230885968380fc89.jpg)
 
 Art by: [Jung Park](https://web.archive.org/web/20210112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jung%20Park%22%5D)
 
@@ -165,7 +165,7 @@ This is a world of sprawling grasslands and a vast ancient forest surrounded by 
 
 **Gnottvold**
 
-![Gnottvold Realm Art](https://media.wizards.com/2020/images/daily/realmart_gnottvold_JuwYd82IdW.jpg)
+![Gnottvold Realm Art](https://i.ormos.uk/8b/2d/8b2dcfda933dad69b898ad209c8299c303902ebcb63e6499721fa4e947de7881.jpg)
 
 Art by: [Simon Dominic](https://web.archive.org/web/20210112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Simon%20Dominic%22%5D)
 
@@ -179,7 +179,7 @@ This world has rolling hills and ancient mountains blanketed by thick forests. I
 
 **Immersturm**
 
-![Immersturm Realm Art](https://media.wizards.com/2020/images/daily/realmart_immersturm_82Yd09sDsE.jpg)
+![Immersturm Realm Art](https://i.ormos.uk/4d/13/4d13ee72df3b7fe0afc3b34415d75076a346f5b6d61d433bdd320a5119594247.jpg)
 
 Art by: [Cliff Childs](https://web.archive.org/web/20210112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Cliff%20Childs%22%5D)
 
@@ -193,7 +193,7 @@ This is a land of fire, demons, and constant warfare. The world is bound in powe
 
 **Istfell**
 
-![Istfell Realm Art](https://media.wizards.com/2020/images/daily/realmart_istfell_UsjOp38TeW.jpg)
+![Istfell Realm Art](https://i.ormos.uk/0f/11/0f118b0e5010d2a5d3aaea09338c2c42adf2d92534f018d3cffc01ed3009985c.jpg)
 
 Art by: [Anastasia Ovchinnikova](https://web.archive.org/web/20210112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Anastasia%20Ovchinnikova%22%5D)
 
@@ -207,7 +207,7 @@ This mist-shrouded realm at the base of the World Tree is where most people go a
 
 **Karfell**
 
-![Karfell Realm Art](https://media.wizards.com/2020/images/daily/realmart_karfell_sjIsl29SWa.jpg)
+![Karfell Realm Art](https://i.ormos.uk/7e/19/7e1958d9acdf99fdf59a48add31e899ecfeefac9873f4f2ea3d2caae67a674c6.jpg)
 
 Art by: [Mauricio Calle](https://web.archive.org/web/20210112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Mauricio%20Calle%22%5D)
 
@@ -221,7 +221,7 @@ The undead draugr (zombies) are the only remnant of an ancient and prosperous ci
 
 **Littjara**
 
-![Littjara Realm Art](https://media.wizards.com/2020/images/daily/realmart_littjara_aJSd2Uw90o.jpg)
+![Littjara Realm Art](https://i.ormos.uk/b8/aa/b8aa3e95ae63046485c0d8f1846255aad973a808aa2f4546ac4485c9f3373792.jpg)
 
 Art by: [Jokubas Uogintas](https://web.archive.org/web/20210112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jokubas%20Uogintas%22%5D)
 
@@ -235,7 +235,7 @@ A mysterious realm of lakes and pine forests is home to an equally enigmatic rac
 
 **Skemfar**
 
-![Skemfar Realm Art](https://media.wizards.com/2020/images/daily/realmart_skemfar_FjUwiD02Ud.jpg)
+![Skemfar Realm Art](https://i.ormos.uk/46/0a/460a638213ed4b7e414f311007769db76ebac786273734d2669e4a7342707021.jpg)
 
 Art by: [Johannes Voss](https://web.archive.org/web/20210112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Johannes%20Voss%22%5D)
 
@@ -249,7 +249,7 @@ The shadowed forests of this realm are home to a race of elves descended from an
 
 **Starnheim**
 
-![Starnheim Realm Art](https://media.wizards.com/2020/images/daily/realmart_starnheim_UywiD82Ud0.jpg)
+![Starnheim Realm Art](https://i.ormos.uk/98/47/9847084d7466408ccf87d744c36e5ed43f5f25ba249b327f398fe7e5a40fe01f.jpg)
 
 Art by: [Jonas de Ro](https://web.archive.org/web/20210112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jonas%22%5D+%5B%22De%22%5D+%5B%22Ro%22%5D)
 
@@ -263,7 +263,7 @@ Winged battle angels called Valkyries select the worthy dead to spend eternity w
 
 **Surtland**
 
-![Surtland Realm Art](https://media.wizards.com/2020/images/daily/realmart_surtland_UDjx3U8Mzu.jpg)
+![Surtland Realm Art](https://i.ormos.uk/db/69/db69d2006d127db92eeb9086cbd1720ff7575cbff80b7980c3c0e9b342b1f2b1.jpg)
 
 Art by: [Piotr Dura](https://web.archive.org/web/20210112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Piotr%20Dura%22%5D)
 

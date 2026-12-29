@@ -67,7 +67,7 @@ One of those prizes, of course, was an invitation to compete in this year's Worl
 
 However, the second prize was perhaps a bigger win. Lantto's victory at the *Magic Online* Championship granted him Gold status in the Pro Tour Players Club, which ensured that he would be able to attend Pro Tours through the one in Sydney next year. His desire to enjoy his travels, and the foods and cultures of new places that he has visited, can continue for another twelve months.
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_lantto.jpg)  
+![](https://i.ormos.uk/fe/53/fe53e58556769a0f77e03300b8ac61edc59da39dde13041b1fe5f17ebe61c354.jpg)\
 *2015 World Championship Competitor Magnus Lantto*
 
 Lantto's having one of the best years *Magic* wise in his life, which has included a storied history with the game.

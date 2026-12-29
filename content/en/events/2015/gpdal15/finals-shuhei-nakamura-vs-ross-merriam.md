@@ -60,7 +60,7 @@ Maybe nothing but to etch his name further into the history books. Nakamura's To
 
 Standing in his way was Ross Merriam, an up-and-coming American making his second Grand Prix Top 8 of the season. His synergistic black-green Elves deck had pulled him through a difficult semifinal match against Dan Jordan, and brought Merriam just one match away from his first career Grand Prix victory.
 
-![](http://media.wizards.com/2015/events/gpdal15/gpdal15_finals-wide.jpg)
+![](https://i.ormos.uk/05/40/054024e6d3e03605b04d436c5cd330411c5824e2193b1212c5721d1cd6cb7c91.jpg)
 
 **The Games**
 
@@ -70,7 +70,7 @@ Like clockwork, Nakamura had [Suppression Bonds](https://web.archive.org/web/201
 
 Merriam broke serve first, deploying a [Veteran's Sidearm](https://web.archive.org/web/20150726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran%27s+Sidearm) to give his creatures the leg up in battle, though Nakamura tried to fight back with a [Rhox Maulers](https://web.archive.org/web/20150726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhox+Maulers). Still, there was nothing the Japanese pro could do about the [Shaman of the Pack](https://web.archive.org/web/20150726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaman+of+the+Pack) that drained him for 3 life.
 
-![](http://media.wizards.com/2015/events/gpdal15/gpdal15_finals-merriam.jpg)  
+![](https://i.ormos.uk/49/42/4942213a3cd01fc0c3aa180f2a105f78c551c791945ef78a1bc777fe11759bee.jpg)\
 *Ross Merriam*
 
 But there was something Nakamura could do about the defenses Merriam had put up, and when he untapped he unleashed one of the most-feared combinations of the format: [Tragic Arrogance](https://web.archive.org/web/20150726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tragic+Arrogance), choosing to leave Merriam only the [Managorger Hydra](https://web.archive.org/web/20150726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Managorger+Hydra) suffering under [Suppression Bonds](https://web.archive.org/web/20150726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suppression+Bonds), of course. That allowed [Rhox Maulers](https://web.archive.org/web/20150726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhox+Maulers) to attacked unchecked, and a follow-up [Gaea's Revenge](https://web.archive.org/web/20150726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Revenge) slammed the door on Merriam and opened it up to history.
@@ -87,7 +87,7 @@ Facing a declining situation, Nakamura made his move, turning his entire team si
 
 But if 26 Grand Prix Top 8 appearances have taught us anything, it's that Nakamura *always* has it when he needs it. A [Titanic Growth](https://web.archive.org/web/20150726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titanic+Growth) pumped his unblocked Cleric and, combined with the trample damage from Maulers, dealt exactly lethal damage to Merriam.
 
-![](http://media.wizards.com/2015/events/gpdal15/gpdal15_finals-nakamura.jpg)  
+![](https://i.ormos.uk/b4/35/b43545476e933e1c44ec6f3c13e7961b8583c175f2acd8b66f7dc00400024ec5.jpg)\
 *Shuhei Nakamura*
 
 Game. Match. History.

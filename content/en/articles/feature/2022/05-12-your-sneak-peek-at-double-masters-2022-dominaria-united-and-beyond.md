@@ -89,7 +89,7 @@ On August 12, universes will collide with the *Magic: The Gathering*'s Universes
 
 And, like before, *Double Masters 2022* offers a unique, premium draft experience for *Magic* fans ready for a refreshing twist on play.
 
-![Kozilek, Butcher of Truth artwork](https://media.wizards.com/2022/images/daily/72YewbyseE.jpg)
+![Kozilek, Butcher of Truth artwork](https://i.ormos.uk/7a/95/7a95393739a0e0e24c668179da72589ce57511344941b8421ad4fdb7e6656c54.jpg)
 
 But that's not all to expect with *Double Masters 2022*!
 
@@ -100,21 +100,21 @@ But that's not all to expect with *Double Masters 2022*!
 *   **WPN Premium Preview Events**: July 1–7
 *   **Worldwide Release**: July 8
 
-![2X2 Logo](https://media.wizards.com/2022/images/daily/en_1ZVOMvSnWA.png)
+![2X2 Logo](https://i.ormos.uk/99/e4/99e403371d94daf6cdfe23a52732bf60092bf970afe6f2ef2841befe7a70d04c.png)
 
-![2X2 Set Symbol](https://media.wizards.com/2022/images/daily/OJI5gqeuoK.png)
+![2X2 Set Symbol](https://i.ormos.uk/ba/41/ba4137ac7f8f7187d2741a844b669201de295cd976a5c193ffa9716db44b7b60.png)
 
 *Double Masters 2022* Set Code: 2X2
 
-![2X2 Draft Booster](https://media.wizards.com/2022/images/daily/en_AUTkNkBSkT.png)
+![2X2 Draft Booster](https://i.ormos.uk/60/ed/60ed0484e43dbbcf23d54e7a2d1a3a06c852de7255253fe2ba1b2ba2712fdc12.png)
 
-![2X2 Draft Booster Display](https://media.wizards.com/2022/images/daily/en_EYVqZzUuhu.png)
+![2X2 Draft Booster Display](https://i.ormos.uk/73/db/73dbe344dcabaeb831e22de74af161778e33362a6d8c98d9ef85a30da8f2dbfa.png)
 
 This time, there are even more ways to collect and enjoy these fantastic cards with Collector Boosters, filled to the brim with beautiful versions of iconic and incredible cards. Plus, every rare and mythic rare in the set will have a foil-etched version—similar to the foil-etched look we'll share soon for *Commander Legends: Battle for Baldur's Gate*—available in Collector Boosters as well!
 
-![2X2 Collector Booster](https://media.wizards.com/2022/images/daily/en_nTlXuPqw8N.png)
+![2X2 Collector Booster](https://i.ormos.uk/5f/38/5f381762fa659e08fafc576207330b49692f4fdf75dedca176698c5b4f5bf9a2.png)
 
-![2X2 Collector Booster Display](https://media.wizards.com/2022/images/daily/en_yvfZZcx6f2.png)
+![2X2 Collector Booster Display](https://i.ormos.uk/9d/a2/9da218936040816023a511b0a8c659283b3c0f75589412eaf80ae6da2c130936.png)
 
 ![Kozilek, Butcher of Truth](https://media.wizards.com/2022/images/daily/en_IHChpwwcfC.png)![Liliana, the Last Hope](https://media.wizards.com/2022/images/daily/en_hJksNIFQDq.png)![Wrenn and Six](https://media.wizards.com/2022/images/daily/en_28dnweuerE.png)
 
@@ -128,19 +128,19 @@ Beginning July 1 at [WPN Premium stores](https://web.archive.org/web/20220512000
 
 *Magic* heads into its 30th anniversary celebration with a return to its original setting: Dominaria!
 
-![Dominaria United artwork 1](https://media.wizards.com/2022/images/daily/en_PMIBSfHz15nZ2Mw.jpg)
+![Dominaria United artwork 1](https://i.ormos.uk/6c/ae/6cae6c084ac31ab796abe837e92d46b7bdef2112b56986aab5e5170d622a6fcd.jpg)
 
 Rich in *Magic* history and full of beautiful lands, mighty creatures, and renown heroes, *Dominaria United* is a triumphant return to *Magic*'s home, celebrating its 30 years of releases.
 
-![Dominaria United logo](https://media.wizards.com/2022/images/daily/en_pzcHKlH4uh.png)
+![Dominaria United logo](https://i.ormos.uk/c3/14/c314deec8dc0fe777e27ac545717a4d0007f1c49bfaa382e51a44b03dcb6d8a5.png)
 
-![Dominaria United expansion symbol](https://media.wizards.com/2022/images/daily/dcIY2rRR0U.png)
+![Dominaria United expansion symbol](https://i.ormos.uk/6c/82/6c82a9c9fb3eda06a22490db48af2a21b64e9a58ed580eb9e534da6d3360a5e0.png)
 
 *Dominaria United* expansion symbol
 
  
 
-![Dominaria United Commander expansion symbol](https://media.wizards.com/2022/images/daily/tMYqUEF8WA.png)
+![Dominaria United Commander expansion symbol](https://i.ormos.uk/d9/85/d9857afde1d959a953e3545cb930c3c2c096dab87e5328878af038ed17617695.png)
 
 *Dominaria United* Commander expansion symbol
 
@@ -155,21 +155,21 @@ Rich in *Magic* history and full of beautiful lands, mighty creatures, and renow
 
 This time, our return kicks off an epic story arc spanning four sets where the fate of Dominaria—and the Multiverse—is set to unravel. You can look forward to the story later this year when we dive into *Dominaria United*.
 
-![Dominaria United Draft Booster Display](https://media.wizards.com/2022/images/daily/en_vJ5TMWneKk.png)
+![Dominaria United Draft Booster Display](https://i.ormos.uk/0e/55/0e55db67219151b61f365d1433be582749c8bb9399988078fc73a3757db93def.png)
 
-![Dominaria United Set Booster Display](https://media.wizards.com/2022/images/daily/en_yYfBt6paRl.png)
+![Dominaria United Set Booster Display](https://i.ormos.uk/40/cd/40cd1d2d138883485e01aa48d41dc742be6bd03d932d0155f876f828b27bb8ee.png)
 
-![Dominaria United Collector Booster Display](https://media.wizards.com/2022/images/daily/en_9eBcyFZbQ5.png)
+![Dominaria United Collector Booster Display](https://i.ormos.uk/ae/d0/aed037b3d5b6f042c62e482f6591cd6cc4e44be48bb7f0dc3a8b208afe1d4d37.png)
 
 But there is more to share with you today! Collectors and fans that enjoy Box Topper boosters and Collector Boosters can look forward to something special coming with *Dominaria United*—and we'll share more later this August.
 
-![Dominaria United artwork 2](https://media.wizards.com/2022/images/daily/M9E0lOVCLy.jpg)
+![Dominaria United artwork 2](https://i.ormos.uk/01/73/01738b91c75db74c5228757bd94d30d859252970241ece997dbe4739124d5e4a.jpg)
 
 ## *Jumpstart* Jumps into Each Premier Set
 
 Let's double down on the *Dominaria United* update: In addition to the Draft, Set, and Collector Boosters you already know, we're adding a fan favorite to the mix as well. Beginning with *Dominaria United,* each Standard set release also includes themed *Jumpstart* packs!
 
-![Dominaria United Jumpstart Pack](https://media.wizards.com/2022/images/daily/en_TzNITdWD3V.png)
+![Dominaria United Jumpstart Pack](https://i.ormos.uk/19/2b/192b3a27f73cce9645f8c31c62b60076a69171e5fc960d1cc4d3028bed0df11a.png)
 
 Replacing Theme Boosters, fan-favorite *Jumpstart* packs let players new and returning alike mix, match, and enjoy the mayhem of unique themes with each latest release. *Jumpstart* packs in *Dominaria United* and beyond follow the original *Jumpstart* release where each pack is a hidden theme to discover when you open, and shuffling any two packs together is all you need to be ready to play.
 
@@ -181,7 +181,7 @@ Each set will include several themes, each feeling right at home with what the s
 
 One of the best ways to learn about and play *Magic* is at your local game store. We love stores. You love stores. Together, we'll celebrate them in style: the Love Your Local Game Store promotion returns!
 
-![Love Your Local Game Store card image](https://media.wizards.com/2022/images/daily/en_j6McaZDEhC.jpg)
+![Love Your Local Game Store card image](https://i.ormos.uk/b8/a6/b8a63c966d7705fda2a86e754ce002282adf9b2c6a644dc6409486ae67e85466.jpg)
 
 Starting July 1 at WPN game stores around the world, *Magic: The Gathering* product purchases of $50 USD or more can net you an incredible promo card: a traditional foil retro frame Sol Ring.
 
@@ -203,7 +203,7 @@ Check with your local game store and compete in Store Championships, taking plac
 
 In the prosperous and influential city of Baldur's Gate, *Magic* and *Dungeons & Dragons* cross over once more in *Alchemy Horizons: Baldur's Gate*—arriving July 7 to *MTG Arena*!
 
-![Alchemy Horizons: Baldur's Gate artwork](https://media.wizards.com/2022/images/daily/kFuWeijtX0.jpg)
+![Alchemy Horizons: Baldur's Gate artwork](https://i.ormos.uk/27/4c/274cf775e1873e8cc93ec10cf6e2ba3cedeb97c1874ae19d05c89e14d969a254.jpg)
 
 *Alchemy Horizons: Baldur's Gate* throws open the city gates to new adventures on July 7 for Alchemy and Historic players in *MTG Arena.* The set aligns with the themes of the *Commander Legends: Battle for Baldur's Gate* tabletop release and introduces over 250 new cards to *MTG Arena*! New mechanics, new legends, and powerful new spells can push your favorite *MTG Arena* decks to powerful heights and lay the foundations for entirely new deck possibilities!
 
@@ -244,6 +244,6 @@ Today's announcements doubled up on things to share, but we're not done yet. On 
 
 Wizards Presents is loaded with first looks for the upcoming year of *Magic set*s—*Dominaria United*, *The Brothers' War*, and more—plus a look beyond at upcoming *Dungeons & Dragons* releases and a few surprises you'll want to be there to see.
 
-![Upcoming Magic Releases teaser graphic](https://media.wizards.com/2022/images/daily/n5cHBFeJ5d.jpg)
+![Upcoming Magic Releases teaser graphic](https://i.ormos.uk/26/bf/26bf368cf2f16c299f97c89e0cf644d596d7df48ed52da2764c3f4f88bc0df50.jpg)
 
 You can watch an unforgettable reveal later this year on August 18. We'll see you there!

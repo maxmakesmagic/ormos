@@ -69,7 +69,7 @@ render_recovery:
 ---
 It's time to take a tour of the [Mystic Monastery](https://web.archive.org/web/20150515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Monastery). It's a hard location to get to, and more people seem to prefer visiting the [Sandsteppe Citadel](https://web.archive.org/web/20150515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandsteppe+Citadel) these days, but there are great rewards contained within. Let's see what it offers us.
 
-![](http://media.wizards.com/2015/images/daily/cardart_MysticMonastery.png)
+![](https://i.ormos.uk/ee/a7/eea73d2f6b8d6a88b01500aa408cf99b674f69525167f56512dfd1e50bd26013.png)
 
 [Mystic Monastery](https://web.archive.org/web/20150515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Monastery) | Art by [Florian de Gesincourt](https://web.archive.org/web/20150515000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Florian%20de%20Gesincourt%22%5d)
 

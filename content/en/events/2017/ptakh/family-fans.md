@@ -119,5 +119,5 @@ A father's faith, a grandmother's devotion, and two resilient kids who grew into
 
 How's that for living life with passion?
 
-![](http://media.wizards.com/2017/events/ptakh/PTAKH-20170512-0990.jpg)  
+![](https://i.ormos.uk/51/42/51429d18ce74e4e720765faff3ce57849ab699b44d2be56af88ed7c9d5c1f0d7.jpg)\
 *Jess and Delila made the trip to cheer on Brad (left) and Corey (right) in person at Pro Tour* Amonkhet*.*

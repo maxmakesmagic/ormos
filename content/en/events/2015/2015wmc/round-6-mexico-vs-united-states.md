@@ -56,7 +56,7 @@ In Round 6, Mexico and the United States squared off. With both at three wins an
 
 The Mexican team fielded Eldrazi Ramp (Migel Martinez), Atarka Red (Marcelino Freeman) and Abzan Aggro (Ramon Vazquez), with Jose Menchaca as coach. The United States was on Esper Dragons (Tom Martell), Temur Company (Mike Sigrist) and Atarka Red (Joel Sadowsky), with Neal Oliver as Coach.
 
-![](http://media.wizards.com/2015/events/2015wmc/r6_mexico.jpg)  
+![](https://i.ormos.uk/b6/4b/b64b2bbf4d1f961bb37178870fe089d73df9e22ce33da7e6d46b16ead16cbb36.jpg)\
 *Mexico, with spirit on display, as they face off against their North American neighbors in Round 6.*
 
 # Seat A: Migel Martinez (Eldrazi Ramp) vs. Tom Martell (Esper Dragons)
@@ -83,7 +83,7 @@ Game 2 began again with a mulligan for Sadowsky. Although he started fast with a
 
 **Mexico 2—United States 1**
 
-![](http://media.wizards.com/2015/events/2015wmc/r6_mexicowin.jpg)  
+![](https://i.ormos.uk/3b/7b/3b7b289222a8b07f09f1cd94838e8fe2931c9178fa0635e9dfb4279c6d4da3bc.jpg)\
 *Team Mexico, celebrating their victory and guarantee into Day Two.*
 
 "Our Standard decks are generally a 66% chance to have a good matchup against the Mexican decks," Martell said afterwards. "But this round, it happened to break the other way. Even then we should generally have been favorites; my deck is heavily favored against Eldrazi Ramp, and Mike should have been a slight favorite. The format feels very 'rock-paper-scissors.' Unfortunately, we suffered a lot of mulligans, and the Mexican Abzan build meant they had a very good mana base. Oh well. We'll just win the next round."

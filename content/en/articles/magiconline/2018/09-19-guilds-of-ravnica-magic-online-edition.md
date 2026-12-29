@@ -278,7 +278,7 @@ Course prizes are earned after completing all three stages.
 
 Winning in those Leagues isn't just good for prizes. Going undefeated in League play earns you a trophy, and if you win enough trophies, then at the end of the season (after the next Standard-legal set releases) you'll earn special prestige avatars. They can't be traded, so they're perfect for showing off your skill to your opponent.
 
-![Vraska avatar](https://media.wizards.com/2018/images/daily/REkAvuUu6Q.png)
+![Vraska avatar](https://i.ormos.uk/b2/d1/b2d128941471c7f73c1287aed864148a2a46e784bae0293cb1b980dc823ebedb.png)
 
 **Vraska, Golgari Queen**  
  Uncommon Prestige Avatar
@@ -290,7 +290,7 @@ Winning in those Leagues isn't just good for prizes. Going undefeated in League 
 
 * * *
 
-![Niv-MIzzet avatar](https://media.wizards.com/2018/images/daily/tDJRpBeAi5.png)
+![Niv-MIzzet avatar](https://i.ormos.uk/02/59/0259ed3a1136b9f9adbf1800149cadba981599c23ea1dca77dc94981f7dd2b59.png)
 
 **Niv-Mizzet, Parun**  
  Rare Prestige Avatar
@@ -301,7 +301,7 @@ Winning in those Leagues isn't just good for prizes. Going undefeated in League 
 
 * * *
 
-![Ral avatar](https://media.wizards.com/2018/images/daily/elKKequmus.png)
+![Ral avatar](https://i.ormos.uk/e0/29/e02922ba57f8f5e542ae5f64b33115a07aa384dd2a9ca6c9ffee4354502f0141.png)
 
 **Ral, Izzet Viceroy**  
  Mythic Rare Prestige Avatar
@@ -348,9 +348,9 @@ Last, but not least, a new set comes with a new Treasure Chest update.
 
 The Ox, the Transmogrified avatar poofs away, of course, being replaced by *two* new Treasure Chest avatars: Indrik's Affection and [Yargle, Glutton of Urborg](https://web.archive.org/web/20180919000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yargle%2C+Glutton+of+Urborg). As a reminder, all changes to Treasure Chests apply to all Treasure Chests, so if you want to open our Ox friend, you'll need to open them *before* the *Guilds* release.
 
-![Indrik's Affection avatar](https://media.wizards.com/2018/images/daily/sqdLCtKedU.png)
+![Indrik's Affection avatar](https://i.ormos.uk/3a/24/3a241066055d1160148c477cf10df3494102d9fdb6bf7b3e6e9849ca03ef1bd5.png)
 
-![Yargle, Glutton of Urborg avatar](https://media.wizards.com/2018/images/daily/PdBxxQw1Ks.png)
+![Yargle, Glutton of Urborg avatar](https://i.ormos.uk/ad/92/ad928831e4dd10356df9cc7f664403fa916dd44545680554d91a2d0e6e533f40.png)
 
 As with all Treasure Chest avatars, these two can't be traded, and the only source of them is by opening a Treasure Chest while they're around. After *Ravnica Allegiance* comes around, they'll be much harder to get.
 

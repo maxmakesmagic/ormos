@@ -67,7 +67,7 @@ Ben Stark is a giant in terms of the game's success. Stark has four Pro Tour Top
 
 The two discussed their testing situations. Karsten understood Ben's affinity for testing online, but made it clear that he actively enjoys the company and camaraderie of playing with a team of friends.
 
-![](http://media.wizards.com/2016/events/ptogw/r7_karsten_stark.jpg)  
+![](https://i.ormos.uk/f0/3f/f03fa741f41b4959663ecb1a2018db58836a877865706f9e379d0ae800789ef0.jpg)\
 *Frank Karsten and Ben Stark are Hall of Famers with decorated histories face off in Round 7.*
 
 Ben agreed and disagreed at the same time. "Yeah, I would much rather have a good time with people than try to calculate their value in testing," he said.
@@ -86,7 +86,7 @@ Stark had another pair of removal spells, but Karsten continued attacking with h
 
 Dark Confident seemed like the perfect card to come off the top of Stark's deck. [Lingering Souls](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) came next, and Stark looked to have found the necessary defense to overcome the Dutchman's virulent plans.
 
-![](http://media.wizards.com/2016/events/ptogw/r7_karsten.jpg)  
+![](https://i.ormos.uk/36/c5/36c52c6de9112150332ab5e5afb85fd81740a3086236f86be633ed5fc6bb3f19.jpg)\
 *Karsten, shockingly, chose Affinity for this Pro Tour.*
 
 Karsten jumped through some hoops to make blue mana with [Springleaf Drum](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum) by tapping a creature land to use [Ensoul Artifact](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensoul+Artifact) on his [Springleaf Drum](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum), but it didn't seem to stand up to Stark's growing resources. Another [Dark Confidant](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) came down for Stark, and [Lingering Souls](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) flooded the board with flying tokens. [Fulminator Mage](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fulminator+Mage) provided Stark with some play against Karsten's creature lands, and it was quickly used to dispatch of an animated [Inkmoth Nexus](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus).
@@ -107,7 +107,7 @@ Karsten's next turn was a bit better. [Ornithopter](https://web.archive.org/web/
 
 Karsten started poisoning Stark again, but [Lingering Souls](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) came next and the land plan was, once again, thwarted by the powerful flashback sorcery. Stark assembled his army of four spirits, while Karsten continued to draw lands.
 
-![](http://media.wizards.com/2016/events/ptogw/r7_karsten_stark.jpg)  
+![](https://i.ormos.uk/f0/3f/f03fa741f41b4959663ecb1a2018db58836a877865706f9e379d0ae800789ef0.jpg)\
 *Stark made sure he was able to linger around in his games against Affinity.*
 
 Karsten tried to line up an attack, but Stark's [Lightning Bolt](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) and lone defensive spirit left Karsten without any power on the board. Karsten failed to find any action, but Stark was only getting in for 1 damage a turn because of a pair of defensive [Ornithopter](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter)s.

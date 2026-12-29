@@ -65,7 +65,7 @@ Today, we're here with three players from three continents who are piloting this
 
 # The American Miracle Master
 
-![](http://media.wizards.com/2016/events/gpchi16/gpRDAM16_D1_JoeLossett.jpg)  
+![](https://i.ormos.uk/81/1a/811a52a585fd7430db10ac46a5971e905469521559073917f921411c38bde8d4.jpg)\
 *Joe Lossett, the American Miracle master*
 
 Two-time Grand Prix Top 8 competitor Joe Lossett has a [reputation](/en/events/2015/gpsea15/the-vastness-and-draw-of-legacy) for being one of the best players in North America to have ever piloted Miracles. He has at least 20 documented Top 8 performances across various StarCityGames.com Open Series events and over 20 performances within the Top 64. Most recently, he also came in second place at Grand Prix Columbus 2016—narrowly losing out in the finals—solidifying his supremacy when it comes to the leading White-Blue control deck in Legacy.
@@ -104,7 +104,7 @@ So, is [Blood Moon](https://web.archive.org/web/20161126000000/http://gatherer.w
 
 "Well, let's just assume you have 2 Islands and 1 [Volcanic Island](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Island) and then you cast [Blood Moon](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon). You have no white mana and you cannot fetch for Plains even if you draw [Flooded Strand](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flooded+Strand) later. This is why I prefer [Back to Basics](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Back+to+Basics). Also, against Eldrazi, they can still tap all their lands to cast nasty things like [Endless One](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+One) but if they try that against [Back to Basics](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Back+to+Basics) they never get their mana back."
 
-![](http://media.wizards.com/2016/events/gpchi16/gpRDAM16_D1_Tournament.jpg)  
+![](https://i.ormos.uk/8b/89/8b89602583345f1265c08a63e84daf46b2d68225c2f1280846af64e2ddb1421d.jpg)\
 *Grand Prix Chiba is Joe Lossett's first taste of a Japanese Grand Prix.*
 
 We've always known that Lossett is a huge fan of Legacy but for him to cross the Pacific to attend this Grand Prix is further evidence that he believes in his deck choice and his ability to play it well. In addition, this is also Lossett's first time in Japan, a country which he has always wanted to visit.
@@ -200,7 +200,7 @@ Hopefully, Lossett will be delivering them good news over a well-deserved sushi 
 
 Nobody would dare to put themselves in the same league as Lossett unless they're really in the same league. What I say is true because nobody is as famous as Nobuo Saito within the Japanese Legacy community. As the best Miracles player in Japan, he has won numerous tournaments all over the nation.
 
-![](http://media.wizards.com/2016/events/gpchi16/gpRDAM16_D1_NobuoSaitau.jpg)  
+![](https://i.ormos.uk/4a/04/4a04ccc6a1f5a69fe40689beedd11c5d9e51d91d59ffe543da40ecf36b2d3a65.jpg)\
 *Nobuo Saito, the Japanese Miracles master*
 
 "Miracles is absolutely the best deck in Legacy ever. It's not close. I played it on the release weekend at a Legacy tournament and I won. And then the next week, I went to another Legacy tournament and I won that one too. Both of them were about 80 – 100 players."
@@ -320,7 +320,7 @@ Also, Saito is agreeing with Lossett on the [Back to Basics](https://web.archive
 
 Because this is a Japanese Grand Prix, there aren't that many European players in the room. However, those who are present are pretty good and include international superstars such as Jeremy Dezani, Oliver Polak-Rottman, and Valentin Mackl. As a former Austria National Champion and a Gold pro with six Grand Prix Top 8s, we wanted to hear what he had to say about Miracles as well!
 
-![](http://media.wizards.com/2016/events/gpchi16/gpRDAM16_D1_ValentinMackl.jpg)  
+![](https://i.ormos.uk/f3/5e/f35e49baba817b0f55b099aa205820d488c8f8cd07cbe589bc388d3615512297.jpg)\
 *Valentin Mackl, the European "Miracle master"???*
 
 "No, no, no. I'm not a Miracle master. I don't even play Legacy that much," Mackl confesses.
@@ -337,7 +337,7 @@ Jokes aside, Mackl quickly points out that the biggest problem with Miracles is 
 
 "You often find yourself in a position where you cannot win fast enough. If we're playing untimed matches, I would play zero [Monastery Mentor](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Mentor). Since our tournaments are timed, I am playing two copies of it in the maindeck and zero [Entreat the Angels](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entreat+the+Angels). [Entreat the Angels](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entreat+the+Angels) is only good when you already won game and bad in every other situation. However, [Monastery Mentor](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Mentor) can help you to crawl back into the game if you're behind."
 
-![](http://media.wizards.com/2016/events/gpchi16/gpRDAM16_D1_ValentinMackl2.jpg)  
+![](https://i.ormos.uk/f2/f1/f2f198f054f8a23f793abf94ce23143413e3df22b9c068e65cb7b45c4fe37328.jpg)\
 *Mackl looking majestic at the Feature Match area.*
 
 Mackl says that you only want the Entreat against decks which are grindy, without counterspells and don't play [Wasteland](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland), which is why he has kept in a copy in his sideboard. He's also playing three [Pyroblast](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroblast) instead of the split between [Red Elemental Blast](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Red+Elemental+Blast) and cites that [Pyroblast](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroblast) is simply the better card.

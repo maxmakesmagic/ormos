@@ -78,7 +78,7 @@ Maynard had a [Mana Leak](https://web.archive.org/web/20150110000000/http://gath
 
 Pascal Maynard was up 1-0.
 
-![](http://media.wizards.com/2015/events/gpoma15/R6-josh-utter-leyton.jpg)
+![](https://i.ormos.uk/d0/17/d01706a7ff5f8b76545e20e18a95bbb71388a396c5be6fddc39b8a90a59c11e6.jpg)
 
 In the second game, Utter-Leyton started short-cutting his [Flooded Strand](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flooded+Strand) during Maynard’s turn, asking “What’s your play so I can sacrifice my fetchland?”  The fetch was almost in the graveyard when Maynard responded, “Goblin Guide.”
 
@@ -102,7 +102,7 @@ After about five more spell resolutions, he found a second [Fatestitcher](https:
 
 Maynard watched the spells for a while, hoping that Utter-Leyton would see a glut of land or something, but the sure-handed pilot never dipped below five cards in his hand, and around the second or third [Treasure Cruise](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise), with each [Fatestitcher](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatestitcher) ever-climbing in power, Maynard had seen enough. 
 
-![](http://media.wizards.com/2015/events/gpoma15/R6-please-dont-kill-me.jpg)
+![](https://i.ormos.uk/2b/2c/2b2ca0b1e6b8e5f6520a9b0ac0396c6c4231c379e19915d2824419a6b6bb3324.jpg)
 
 THEN Utter-Leyton flashed the three [Lightning Bolt](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)s in his hands and we were on to the last game. 
 
@@ -122,7 +122,7 @@ The Quebecois attacked Utter-Leyton down to one, but didn’t have the last poin
 
 Utter-Leyton tried to get things going, but Maynard immediately shut it down the [Spell Pierce](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Pierce).
 
-![](http://media.wizards.com/2015/events/gpoma15/R6-pascal-maynard.jpg)
+![](https://i.ormos.uk/a5/7b/a57bd9e9936d59256962d6acd8dd412e23a765290c5b7e84ba7f8d62606e8ebc.jpg)
 
 Josh Utter-Leyton extended his hand and smiled.  “I had a real easy turn-four kill if you didn’t kill me turn four.”  The two laughed.  Maynard one the last game on one land, and a pair of 2/2s that just got there.
 

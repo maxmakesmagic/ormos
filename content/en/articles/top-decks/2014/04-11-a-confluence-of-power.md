@@ -90,7 +90,7 @@ A confluence of factors make up a successful Constructed deck. Is the deck doing
 
 The two decks in the finals of [Grand Prix Phoenix](/en/events/2014/gpphx14/bernis-devotion-pays-off-in-phoenix) played seventeen and twenty basic lands, respectively, and neither deck opted to play a second color of any kind. That's the scorched-earth approach, where the only possible way to have color problems is to draw a ton of [Mutavault](https://web.archive.org/web/20140411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault)s, and it's one way to have a great mana base.
 
-![](http://media.wizards.com/images/magic/daily/td/2014/9819w9cpx3_td01.jpg)
+![](https://i.ormos.uk/34/87/3487436f01f6e3393a35b09b1373fa71292e7f3cdbd1b4133aac372e2ad18e38.jpg)
 
 Another is the Esper approach, where you play twelve [Temples](https://web.archive.org/web/20140411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&format=+%5B%22Theros+Block%22%5D&type=+%5B%22Land%22%5D&name=+%5BTemple%5D) and six Ravnica [dual lands](https://web.archive.org/web/20140411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&format=+%5B%22Return+to+Ravnica+Block%22%5D&type=+%5B%22Land%22%5D&text=+%5Bpay%5D+%5B2%5D), along with a fair amount of card draw and twenty-seven lands total. You still risk having the wrong colors available, but playing so many lands and getting so many scrys fights that.
 
@@ -151,7 +151,7 @@ Luckily for fans of Dredge (and more), Mana Confluence gives us access to all so
 
 As I mentioned before, you don't get a land that taps for any color of mana and enters the battlefield untapped for free, and the 1 life tax that Mana Confluence demands will impact which decks end up being interested in this. Using blue and white as the example, let's look at all the types of lands running around Standard:
 
-![](http://media.wizards.com/images/magic/daily/td/2014/ge19w9cpx3_td02.jpg)
+![](https://i.ormos.uk/5a/c3/5ac371eb7a71c349afab2bbcf60bfdc9c1064ade06464211e95d11cb532557b6.jpg)
 
 With *Journey into Nyx*, we do finally have all ten Temples, so each color pair has the same number of options. As you can see, decks that don't mind taplands get to play as many as they want, and that's indeed how most three-color mana bases end up looking. Mono-Black Devotion even plays some number of Temples, and it's often not looking for any of the fixing, but that's more appropriate in a controlling deck with few low drops.
 

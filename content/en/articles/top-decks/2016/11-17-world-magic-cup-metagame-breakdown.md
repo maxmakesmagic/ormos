@@ -535,7 +535,7 @@ Another important aspect to consider is sideboarding. Almost all the decks I've 
 
 The coverage team's very own Frank Karsten took a very detailed two-part look at what you can expect in terms of deck composition ([Part 1](http://www.channelfireball.com/articles/team-unified-modern-primer-part-1-overlap/) and [Part 2](http://www.channelfireball.com/articles/team-unified-modern-primer-part-2-the-metagame/)). He offers percentages of each trio—which goes very deep—and talks about why each trio makes sense.
 
-![Wizard Mentor](http://media.wizards.com/2016/images/daily/cardart_US_Wizard-Mentor.jpg)
+![Wizard Mentor](https://i.ormos.uk/ba/86/ba863cdccdf78bf51a3f04afaf3fdd69c2d04c99006425bc84cd8e2953aafa7d.jpg)
 
 [Wizard Mentor](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wizard+Mentor) | Art by [Jeff Miracola](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jeff+Miracola%22%5d)
 

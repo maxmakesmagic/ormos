@@ -67,7 +67,7 @@ The two drew their cards for the turn and they were off.
 
 **The Games**
 
-![](http://media.wizards.com/2016/events/gpalb16/SF---Craddock.jpg)  
+![](https://i.ormos.uk/62/af/62afe789f516d892e6b4842f929c711b51672189eeec2860c83495f7c4724b24.jpg)\
 *William Craddock*
 
 After Thiessen answered Craddock's [Insolent Neonate](https://web.archive.org/web/20160418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insolent+Neonate) with an [Ember-Eye Wolf](https://web.archive.org/web/20160418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember-Eye+Wolf), Craddock chuckled.
@@ -94,7 +94,7 @@ As Thiessen spilled creatures to the board one by one, Craddock drew a few too m
 
 “Yeah. It happens.”
 
-![](http://media.wizards.com/2016/events/gpalb16/SF---Thiessen.jpg)  
+![](https://i.ormos.uk/a1/a2/a1a2ecf78866c7fba9eeea150a8ae8ce1513bed729cc5c75575db24c5b59f83e.jpg)\
 *Jacob Thiessen*
 
 Going into the last game, both players started six-card hands, so it was evenly matched, at least on the surface.

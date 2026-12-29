@@ -75,7 +75,7 @@ Welcome to the first week of *Shadows over Innistrad* previews. We're about to d
 
 I always like to start my preview column by introducing you to the people who designed the set.
 
-![](http://media.wizards.com/2016/images/daily/Design_SOI_MG.png)
+![](https://i.ormos.uk/eb/65/eb6549b2849f39492cba0169359780b791129219e4e6c7f4aacda004c2f95b55.png)
 
 **Mark Gottlieb (lead)**
 
@@ -83,7 +83,7 @@ Mark has held many jobs in his numerous years in *Magic* R&D. He's been an edito
 
 As his past jobs might indicate, Mark is a stickler for details, and *Shadows over Innistrad* had a lot of different facets to juggle. It was the first large spring set in the two-block paradigm. It was a return to one of the most popular worlds in *Magic* history (on my Head-to-Head: Planes competition on Twitter, it even beat out Ravnica in the finals by 30 votes out of 4,710 cast). It was the first set to pick up after the creation of the Gatewatch, and was a continuation in our ratcheting up of the story. As you will see, there was a lot to juggle, and Mark did a wonderful job of keeping all the balls in the air.
 
-![](http://media.wizards.com/2016/images/daily/Design_SOI_AL.png)
+![](https://i.ormos.uk/3c/db/3cdb4f8fbe8e72d5f116cb1951ba01bb3de4be49a70ea3025c0e1dee85dcffc1.png)
 
 **Adam Lee**
 
@@ -91,37 +91,37 @@ Every other year, R&D does an off-site meeting where we get away to a local hote
 
 Adam served as the representative of the creative team on the design team. As he was the one who had done all the research and work on the new take on Innistrad, there was really no other choice for who was supposed to fill the role. Adam was a wonderful addition, and the set is all the richer for his involvement.
 
-![](http://media.wizards.com/2016/images/daily/Design_SOI_JW.png)
+![](https://i.ormos.uk/bf/af/bfaf70ac7be19b2cee785306b2a494e1b86ef3b8bd64a849ae7fdeefa1ea0480.png)
 
 **James Wyatt**
 
 Part way through design, Adam Lee ended up moving to the *Dungeons & Dragons* team and left the *Shadows over Innistrad* design team. Interestingly, his replacement was James who had previously worked on *Dungeons & Dragons* and had just moved to the *Magic* creative team. While *Magic* and *Dungeons & Dragons* are both fantasy properties, they're quite different from one another. James was a fast study though and quickly absorbed the world of Innistrad as the creative lead for the set. *Shadows over Innistrad* was carefully interwoven with the world and story, so James proved to be an invaluable member of the team.
 
-![](http://media.wizards.com/2016/images/daily/Design_SOI_KN.png)
+![](https://i.ormos.uk/1d/c3/1dc36e3910d02eb730f8b77f04d172dcbd0f33c39bfa8759dc5cb9e71fc0fdff.png)
 
 **Ken Nagle**
 
 Ken was given the task of being the lead designer on *Eldritch Moon*, the small set to follow *Shadows over Innistrad*. As is normal practice, we always like the lead of the small set to be on the team for the large set so that they are very familiar with the world and mechanics of the block, as most of it will carry over to the small set. I've written so many bios about Ken that there isn't much else left to say. He's a card-making machine and a huge asset to any design team he's on. That trend continued with *Shadows over Innistrad*.
 
-![](http://media.wizards.com/2016/images/daily/Design_SOI_SS.png)
+![](https://i.ormos.uk/1f/e6/1fe6f361ea4ef6808c477e3cd2fbffc12f2f3d1654eefbca13806ef38e0dba87.png)
 
 **Sam Stoddard**
 
 Sam was the development representative. Like Ken, he was going to be leading *Eldritch Moon* (development, though, instead of design). You all hopefully know Sam from his [Latest Developments](/en/articles/columns/undated/latest-developments) column here on DailyMTG. Sam did a great job of both being the voice of development on the set (helping cost cards and keeping a good curve, as well as making sure everything we did could be developed) and designing a lot of cards. Sam has strong opinions and makes a great sounding board for any design team he's on.
 
-![](http://media.wizards.com/2016/images/daily/Design_SOI_AV.png)
+![](https://i.ormos.uk/88/f8/88f893073bdccfbbc5e005664beab19a5552b064dbf323b687a9a9ec987c01fb.png)
 
 **Andrew Veen**
 
 So it turns out we actually make games other than *Magic*. Andrew is in *Duel Masters* R&D, doing design on the popular trading card game we sell directly in Japan. We like to have cross-pollination in R&D (and throughout Wizards as a whole), so from time to time we have *Duel Masters* designers work on *Magic*. Andrew has worked on other *Magic* products, but I believe this is the first time he's worked on the design team of a Standard-legal expansion. Andrew was a total pleasure to work with and was delivering Ken Nagle-levels of card design, in both quantity and quality. I hope we'll be seeing more of him on *Magic* design.
 
-![](http://media.wizards.com/2016/images/daily/Design_SOI_GV.png)
+![](https://i.ormos.uk/d2/fc/d2fc29cc923abca32a3fe7eabf655235fcadf0d5e4db5f24b7d77d38c0c2b858.png)
 
 **Gavin Verhey**
 
 I keep wanting to say that Gavin is the newest member of the design team, and must remind myself that we have two newer members (Jackie Lee and Jules Robins). Of all the people in R&D, Gavin is one of the most well-rounded, with skills not just in design but also in development. He spent six months serving on the *Magic* brand team. He spent time overseeing *Magic*'s branded play. He does cosplay at events (often dressed as Jace). He travels more than any human being I've ever met. He also has the ability to get involved in the most outlandish of stories (maybe one day I'll tell you the tale of when he fell down a volcano). Gavin is also one of the most enthusiastic people I've ever met, and it was a joy having him on the *Shadows over Innistrad* design team.
 
-![](http://media.wizards.com/2016/images/daily/Design_SOI_MR.png)
+![](https://i.ormos.uk/23/6f/236fd1a8766da80d19f56512b8a6c0f29db8ebdf105184244dbef3450146a894.png)
 
 **Mark Rosewater**
 
@@ -223,7 +223,7 @@ After looking everything over, we decided that we probably had enough in our "De
 
 When you start a design, you want something to focus on, and we chose to focus on the theme of Innistrad's growing madness. We liked that theme for two reasons. First, it helped us push Innistrad in a new direction. When revisiting a world, you want to return to things players enjoyed, but you also want to find a way to give the block a new perspective and not just make it a copy of the first visit. Second, we felt madness was a theme we could latch onto mechanically.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_sEKjnaVVyp.jpg)
+![](https://i.ormos.uk/91/bf/91bfa586833e7e32d4c2ccccf9a65d424de957443e87717288b61ed1989919df.jpg)
 
 Art by Sean Sevestre
 
@@ -245,7 +245,7 @@ The solution we found was insanity counters. Certain cards, either when cast or 
 
 Because insanity counters cared about how many things damaged you, not how big those things were, small, evasive creatures proved very good in the environment. (In the past, when we've tied milling one-to-one with damage, we found that players died before getting milled out.) We came up with an evasive mechanic called skulk (in design we called it sneak), which prevented a creature with power greater than the power of the creature with skulk from blocking it. The mechanic came about when we were brainstorming how to stop the combo of evasion with power pumping. [Invisible Stalker](https://web.archive.org/web/20160314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invisible+Stalker) in original *Innistrad* had proven very frustrating, because you could put Equipment or Auras on it and make the unblockable creature quite big, ending the game in just a few turns. Skulk has a built-in answer to this problem, because as the creature gets bigger, it starts to lose its evasion. Skulk stuck around all the way to print.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_6O1DrwWat4.jpg)
+![](https://i.ormos.uk/5c/f2/5cf2b865b21a753036c05539222f716f71755d91be9d9188c0fe7dffa143a0cb.jpg)
 
 Art by Sean Sevestre
 

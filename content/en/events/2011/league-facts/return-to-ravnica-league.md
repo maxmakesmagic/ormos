@@ -45,7 +45,7 @@ archive_source:
   sha256: 5bc121a43e2eb2322037545c510b5f13d31106b96fbc3683df230839e3ab8161
 render_recovery: []
 ---
-Activity ID: 1046509 Activity Name: TCG League Facts Activity Group Name: Magic 2012 ![](http://media.wizards.com/images/magic/tcg/products/gtc/r6pye55dfn/EN_GTC_InsideHeader_LEAGUEBEGINS.jpg)
+Activity ID: 1046509 Activity Name: TCG League Facts Activity Group Name: Magic 2012 ![](https://i.ormos.uk/2f/c6/2fc6384cdbf1314f1e10dccbde849dc8df9c1d5c2eec478534588909e72ec03f.jpg)
 
 ![](https://i.ormos.uk/3c/d5/3cd5da3a541a5154e5073b45f4f8460281b64a7f95fdd4182169161b78f50ae5.png)
 

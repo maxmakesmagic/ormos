@@ -97,7 +97,7 @@ At the time we were testing this, the creative team had some qualms with it—no
 
 What excited me about this, especially when going with converted mana cost rather than power, was that we could easily make the mechanic feel very "Johnny-ish" by letting players sacrifice creatures with powerful enters-the-battlefield effects and weak stats. In *Shadows*, that meant things like [Drunau Corpse Trawler](https://web.archive.org/web/20160715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drunau+Corpse+Trawler). Still, I knew I would need to make more creatures that could do this, and created [Enlightened Maniac](https://web.archive.org/web/20160715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlightened+Maniac), [Exultant Cultist](https://web.archive.org/web/20160715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exultant+Cultist), and [Primal Druid](https://web.archive.org/web/20160715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Druid) at common to help reward those kinds of strategies.
 
-![Enlightened Maniac](http://media.wizards.com/2016/images/daily/cardart_EMN_Enlightened-Maniac.jpg)
+![Enlightened Maniac](https://i.ormos.uk/c7/cc/c7cc384470786725280329523aac1599253d982f0c5917e70d75483b56e73026.jpg)
 
 [Enlightened Maniac](https://web.archive.org/web/20160715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlightened+Maniac) | Art by [Jaime Jones](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jaime+Jones%22%5d)
 

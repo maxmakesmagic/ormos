@@ -62,7 +62,7 @@ While Ichikawa begrudgingly kept 5 cards, he was happy to see that Gotou did not
 
 Gotou pried into Ichikawa's hand on the third turn with a [Thoughtseize](https://web.archive.org/web/20140824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) revealing that Ichikawa had only lands.
 
-![](http://media.wizards.com/2014/events/gpkob14/QF_ichikawa.jpg)
+![](https://i.ormos.uk/bd/5d/bd5dcdeae003ed1828330edf655866ef17c96747f883cfcdd9cff24d28fa26b6.jpg)
 
 *Yuuki Ichikawa*
 

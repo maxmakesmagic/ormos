@@ -61,7 +61,7 @@ render_recovery:
 ---
 1,109 players started into the tournament with clean records and high hopes. After the first day's eight rounds, however, 1,101 of them had a loss to their name or a draw or several. Only eight stood tall above the rest, sporting a perfect 8-0 record: Craig Barnes, Pascal Vieren, Socrates Rozakeas, Oliver Suters, Thijs van Maaren, Thomas Mechin, Marios Angelopoulos, and Alexander Gordon-Brown (pictured below, left to right)
 
-![](http://media.wizards.com/2018/events/gpbru18/8-0-players.jpg)
+![](https://i.ormos.uk/ac/e4/ace47ec80b15879a0408d4704e7d0d05885407706a5a33f43ce6b3a8d3170ade.jpg)
 
 Their decks included an interesting burn-heavy Mono-Red, a Sultai Midrange, a Turbo Fog, and ... five variations of the familiar theme of [Goblin Chainwhirler](https://web.archive.org/web/20180812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chainwhirler) with more or fewer black cards splashed into the mix.
 

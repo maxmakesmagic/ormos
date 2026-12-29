@@ -68,7 +68,7 @@ Throughout design and development, the team wanted to capture the feeling of hor
 
 Here's a progression chart showing the "stages of corruption" from "Tears" to "Fears" (the internal code names for *Shadows over Innistrad* and *Eldritch Moon* before they had final names):
 
-![](http://media.wizards.com/2016/images/daily/CP20160628_Horse.jpg)
+![](https://i.ormos.uk/28/05/2805f8fb0f4f6568e19a4bb007045e06fcc68c3227d0e6388fe987656eb28618.jpg)
 
 What starts as a normal horse in *Shadows over Innistrad* morphs into a full-blown Eldrazi Horror by the end of *Eldritch Moon*. The artwork uses Emrakul's thematic purple-magenta coloring, her lattice-patchwork texture, and excessive tentacle limbs that break up the normal horse silhouette after it's become part of the titan's mutated brood lineage.
 
@@ -78,7 +78,7 @@ The two preview cards I have for you today are great examples of design and crea
 
 A traditional fantasy concept that *Magic* has done in droves (and will continue to) is a Knight riding on a noble steed. White—the color of duty, protection, and honor—fittingly has the most Knights. Many flavorful Knight cards already exist:
 
-![](http://media.wizards.com/2016/images/daily/CP20160628_Knights.png)
+![](https://i.ormos.uk/01/c4/01c4384b9fe40b8f7cebdd7c8749f93f02020aa7777776bfe16a1287ca0701c4.png)
 
 (Incidentally, if you've been wondering why none of the above creatures have the Horse subtype, it's because for Knights we focus on the rider, not the mount.)
 
@@ -92,13 +92,13 @@ Original *Innistrad* had a Knight, the flavorfully intimidating [Spectral Rider]
 
 While a [Headless Horseman](https://web.archive.org/web/20160628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Headless+Horseman) seems perfectly fitting on the plane of Innistrad (it was actually in *Innistrad* as a reprint at one time, but was cut for being too weak), let's try to push it further. I've dug up a sketch by Vincent Proce for an *Eldritch Moon* Knight. Something is grossly wrong with this display of equestrianism:
 
-![](http://media.wizards.com/2016/images/daily/CP20160628_Equestria.jpg)
+![](https://i.ormos.uk/ad/69/ad691f8462c2a555cdd3d668e8acc705828828ead89c3b6dff6af154ad49e6b2.png)
 
 Instead of simply missing one's head, what if the horse and rider shared their heads, fused together into an Eldrazi-fied version of a Knight? This sketch is from the world guide—a document we produce that describes the world of *Shadows over Innistrad* in illustrative detail along with how it changes during *Eldritch Moon*.
 
 The design team took this sketch and ran with it; we felt it was one level of horror deeper than a mere [Headless Horseman](https://web.archive.org/web/20160628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Headless+Horseman).
 
-![](http://media.wizards.com/2016/images/daily/MX10Ns5pyO.png)
+![](https://i.ormos.uk/e4/96/e496fe0904fed5cbd3d7ef73b6c5a4c4e8a4b68d7b49e94753d64c2190d4e68e.png)
 
 Playtest card: Noble Knight!
 
@@ -106,7 +106,7 @@ In Knightly fashion, Noble Knight is a 2/2 white creature with some keyword abil
 
 Here's the back side of the Noble Knight: Fused Horseknight!
 
-![](http://media.wizards.com/2016/images/daily/sw7668NMRD.png)
+![](https://i.ormos.uk/b9/44/b94494f250d32e60efee6d7cc7fe1c0d9664e78b7c3f1fa21ef4381af7925119.png)
 
 As for most every double-faced card on Innistrad, there's a size upgrade. We added another keyword as well. The typeline of "Eldrazi Human Knight" was just a placeholder—there's only so much room here, and eventually Kelly Digges pushed for "Eldrazi Horror" as the default for Emrakul's transformed denizens. Another noteworthy part of this playtest card is the \[colorless\] color indicator—early on, we knew we wanted the Eldrazi to be colorless no matter what, and double-faced card technology lets us make white cards that become colorless cards.
 
@@ -130,7 +130,7 @@ My second and final preview card today began its life as a top-down flavor execu
 
 I presented my vision for the meld mechanic in December of 2014 at a product review meeting with the most senior members of R&D, including Vice President Bill Rose. I used three existing *Magic* cards at the time to illustrate the flavor and mechanics of fusing two transform cards into one giant card:
 
-![](http://media.wizards.com/2016/images/daily/CP20160628_Minotaurs.png)
+![](https://i.ormos.uk/78/4a/784a79c435a5df7bc67071274482332203f79ca3b6bc66abc8825b2d803394f3.png)
 
 "If you control both [Felhide Minotaur](https://web.archive.org/web/20160628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Felhide+Minotaur) and [Minotaur Skullcleaver](https://web.archive.org/web/20160628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minotaur+Skullcleaver) at the same time, they simultaneously transform into an oversize [Minotaur Abomination](https://web.archive.org/web/20160628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minotaur+Abomination)! But imagine it's a gross colorless Eldrazi," I said aloud to everyone. Most people were happy to try this—except the digital card coders (sorry!). I had tried something similar for *New Phyrexia* that didn't stay through development, but that was ultimately replaced by Phyrexian mana.
 
@@ -148,9 +148,9 @@ We made a blue meld pair and a black meld pair—and all four cards were common.
 
 Here are the playtest versions:
 
-![](http://media.wizards.com/2016/images/daily/MDU3AYlLFj.png)![](http://media.wizards.com/2016/images/daily/1xqPEeDITo.png)
+![](https://i.ormos.uk/72/3a/723ae09928a11f14c86888c8a74b02a59e607bda82a6a3c23ec28ad54aece5ca.png)![](https://i.ormos.uk/22/3e/223eef5d151b851233e9e3997564d3efff501f4fba7580940ad34f808525810a.png)
 
-![](http://media.wizards.com/2016/images/daily/KTLTqo7ODd.png)
+![](https://i.ormos.uk/94/cf/94cf185a3daf1598fe93e73479bb2086a36e0636eac28d5bb5863e285cc1eef0.png)
 
 As goofy as a vanilla 3U 0/8 is (it's a common Octopus—but not a 3/3 [Giant Octopus](https://web.archive.org/web/20160628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Octopus)), the huge toughness did the trick of staying on the battlefield while also keeping you alive long enough to find the Unlucky Angler. The resulting Calamari Horror was a little underwhelming—we discovered that losing two creatures to get one creature is a huge cost in itself, never mind the difficulty of assembling the puzzle. This is where we also established that melded creatures should always add their power and toughness together, lest there be tons of complaining out loud, in the database comments, and from polls. Players were happy with the story of a fisherman catching an octopus then turning into an Eldrazi.
 

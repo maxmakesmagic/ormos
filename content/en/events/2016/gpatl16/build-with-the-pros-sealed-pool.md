@@ -65,7 +65,7 @@ We've cracked open a Sealed pool and laid out the contents below. Try your hand 
 
 First, a snapshot of our rares.
 
-![](http://media.wizards.com/2016/events/gpatl16/gpatl16-build_rares.jpg)
+![](https://i.ormos.uk/5d/c7/5dc7dd79f2f8e05265bcc719b716a99ed5121a13e53a7a0549f53c58a507b2f6.jpg)
 
 Our pair of green creatures sticks out, as both are potent threats and make good use of *Kaladesh*'s unique resource, energy. Cataclysmic Gearhulk can clear a stalled board and leave you with a 4/5 and another creature or artifact in play. Insidious Will can redirect your opponent's best piece of removal, Scrapheap Scrounger is a threat with staying power, and Botanical Sanctum gives us some flexibility if we choose to splash a third color in our final deck.
 

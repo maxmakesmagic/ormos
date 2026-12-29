@@ -69,7 +69,7 @@ I've been waiting a long time for this—getting to preview a card for a set tha
 
 When working with reprints, we are reminded just how contextual power level can be. [Call of the Herd](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Herd) and [Nantuko Shade](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Shade) where remembered as two of the strongest cards in their respective sets, but when we reprinted one in *Time Spiral* and the other in M11, they came back to a very different world, and were just not able to compete on the same level. A lot of the support structure for those cards didn't exist, and they rotated out without making as much as a peep.
 
-![](http://media.wizards.com/2015/images/daily/cardart_NantukoShade.jpg)
+![](https://i.ormos.uk/be/fa/befa01b53645ebad663acb8d990c8d200ae66c0bfd29f52d627099a7662c3919.jpg)
 
 [Nantuko Shade](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Shade) | Art by [Brian Snoddy](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Brian+Snoddy%22%5d)
 
@@ -105,7 +105,7 @@ An interesting fact—[Goblin Piledriver](https://web.archive.org/web/2015062600
 
 Although the number of reprints in our core sets had been rapidly dropping over the past few years, the core set going means there will be even fewer spots for planar-specific reprints in the future. There is always some wiggle room, but we do need to match the requirements of the world, and there are limits. Even if [Darksteel Reactor](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Reactor) is the perfect card to put into a set, we can't just put it anywhere—it has to go someplace where Darksteel exists, which is (as of now) only Mirrodin/New Phyrexia. We can make a card that is functionally identical, but that name has to go. Similarly, if a world doesn't have Goblins or Elves, we can't just use a creature that is a Goblin or Elf on that world, we need to go with a functional reprint.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DarksteelReactor.jpg)
+![](https://i.ormos.uk/6c/ef/6cefd41a044b7b555f81b93620bfb4fe3b2f159a7c36fec9b9e919bde4c6a485.jpg)
 
 [Darksteel Reactor](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Reactor) | Art by [Kev Walker](https://web.archive.org/web/20150626000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kev+Walker%22%5d)
 

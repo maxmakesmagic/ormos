@@ -74,7 +74,7 @@ render_recovery: []
 
 ## Don't Miss the May WPN Promo Happening Now
 
-[![](https://media.wizards.com/2024/images/daily/otj_wpn_arena_cross_promo_social_1920x1080_en_yemgw38xg3h1.webp)](https://web.archive.org/web/20240513000000/https://magic.wizards.com/news/announcements/draft-at-a-wpn-store-in-may-get-rewarded-in-june-on-mtg-arena) 
+[![](https://i.ormos.uk/b3/27/b3274bfb0bc2e4fbf3c85dfd45691a49c462194027d2d2ac95bccf1486d70921.webp)](https://web.archive.org/web/20240513000000/https://magic.wizards.com/news/announcements/draft-at-a-wpn-store-in-may-get-rewarded-in-june-on-mtg-arena)
 
 We're about halfway through May—have you joined a draft at your local game store yet to earn *MTG Arena* rewards? There are three rewards you can get, one for each time you [play in a Draft event at your local WPN store](https://web.archive.org/web/20240513000000/https://magic.wizards.com/news/announcements/draft-at-a-wpn-store-in-may-get-rewarded-in-june-on-mtg-arena), up to three times: draft once for a High Noon card style, draft twice for a Goblin card sleeve, and draft three times for a Draft token!
 
@@ -84,13 +84,13 @@ This promo only lasts until June 2, so don't miss it!
 
 ## Arena Open: *Outlaws of Thunder Junction*, May 25–26
 
-[![Ornery Tumblewagg card art](https://media.wizards.com/2024/images/daily/hero_event_arena_open_otj_may_25.webp)](https://web.archive.org/web/20240513000000/https://magic.wizards.com/news/mtg-arena/arena-open-outlaws-of-thunder-junction-may-25-26) 
+[![Ornery Tumblewagg card art](https://i.ormos.uk/64/a6/64a6a7e5b396dd2df28f09378efd2a338070cea21a4fd30006a1b52186561b68.webp)](https://web.archive.org/web/20240513000000/https://magic.wizards.com/news/mtg-arena/arena-open-outlaws-of-thunder-junction-may-25-26)
 
 You've tussled with the lawless frontier of *Outlaws of Thunder Junction*, and now it's time to test your skills against other outlaws vying for the big winnings in the [Arena Open, May 25–26](https://web.archive.org/web/20240513000000/https://magic.wizards.com/news/mtg-arena/arena-open-outlaws-of-thunder-junction-may-25-26)! There are up to $2,000 in prizes and June Qualifier Weekend invitations up for grabs!
 
 Plus, everyone who enters will receive the delightfully disoriented Fblthp, Lost on the Range avatar!
 
-![Fblthp, Lost on the Range avatar](https://media.wizards.com/2024/images/daily/avatar_fblthp_lost_range.webp)
+![Fblthp, Lost on the Range avatar](https://i.ormos.uk/7c/e9/7ce97b88e46bb4e3a4d78253aee8ec5e561fb51804053e38fcf009f69a26dbc5.webp)
 
 Avatar: Fblthp, Lost on the Range
 
@@ -100,7 +100,7 @@ Get all the [*Outlaws of Thunder Junction* Arena Open details](https://web.archi
 
 ## Play the Brawl Builder Challenge This Week
 
-[![Fully armored humanoid reaching toward the camera with a clawed hand, wearing a metal mask with glowing blue eyes, a red-trimmed cowboy hat, and is surrounded by black trailing smoke while his red, tattered cape floats raggedly behind him like smoke](https://media.wizards.com/2024/images/daily/hero_mwm_brawl_builder_may_2024.webp)](https://web.archive.org/web/20240513000000/https://magic.wizards.com/news/announcements/midweek-magic) 
+[![Fully armored humanoid reaching toward the camera with a clawed hand, wearing a metal mask with glowing blue eyes, a red-trimmed cowboy hat, and is surrounded by black trailing smoke while his red, tattered cape floats raggedly behind him like smoke](https://i.ormos.uk/75/09/7509ed48f969b23bca1a058f51bd085530184d69d8930de65ff4b38825a4a481.webp)](https://web.archive.org/web/20240513000000/https://magic.wizards.com/news/announcements/midweek-magic)
 
 Bring your wildest [Brawl deck](https://web.archive.org/web/20240513000000/https://magic.wizards.com/formats/brawl) dreams to the [Midweek *Magic* Brawl Builder Challenge](https://web.archive.org/web/20240513000000/https://magic.wizards.com/news/announcements/midweek-magic) and play to your heart's content this week, from Tuesday, May 14, starting at 2 p.m. PT, until Thursday, May 16, ending at 2 p.m. PT.
 
@@ -173,7 +173,7 @@ Choose a commander from the list below and build a 100-card Brawl deck using any
 
 ## Historic Metagame Challenge, May 17–20
 
-![A kneeling older samurai ratfolk with the text, Historic Metagame Challenge, May 17–19](https://media.wizards.com/2024/images/daily/hero_historic_metagame_may_2024.webp) 
+![A kneeling older samurai ratfolk with the text, Historic Metagame Challenge, May 17–19](https://i.ormos.uk/fd/33/fd33ed12592b6468e0f6411a5377bb93d4b61a30aa7ab129b87894fd1087a567.webp)
 
 [*Modern Horizons 3*](https://web.archive.org/web/20240513000000/https://magic.wizards.com/products/modern-horizons-3) is coming, and it promises to shake up the [Historic](https://web.archive.org/web/20240513000000/https://magic.wizards.com/formats/historic) metagame. But before it does, here's an opportunity to enjoy the current metagame and flex with those finely tuned Historic decks in Best-of-Three matches for packs and prizes!
 
@@ -263,9 +263,9 @@ The May 2024 Ranked Season begins April 30 at 12:05 p.m. PT (UTC-08:00) and ends
 *   Diamond Reward: 4 *Outlaws of Thunder Junction* packs + 1,000 gold + Beastbond Outcaster card style + Stoic Sphinx card style
 *   Mythic Reward: 5 *Outlaws of Thunder Junction* packs + 1,000 gold + Beastbond Outcaster card style + Stoic Sphinx card style
 
-![Beastbond Outcaster card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_beastbond_outcaster.webp) 
+![Beastbond Outcaster card style](https://i.ormos.uk/c2/e4/c2e42e441a8b5f498d3985a236952385bf769ede729cf19f2b558b05f3a45940.webp)
 
-![Stoic Sphinx card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_stoic_sphinx.webp) 
+![Stoic Sphinx card style](https://i.ormos.uk/fc/c9/fcc97f9ca6b579f93ad4c667d6ed0a4bc061db21a0fc900be952565eec3febc8.webp)
 
 * * *
 

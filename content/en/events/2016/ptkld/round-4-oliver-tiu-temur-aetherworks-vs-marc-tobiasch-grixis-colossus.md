@@ -65,7 +65,7 @@ Oliver Tiu is the embodiment of that dream. The 18-year-old Massachusetts native
 
 And that's exactly what Tiu, the 15th-ranked player in the world, had found so far at Pro Tour *Kaladesh,* starting the tournament with a 3-0 run in his first draft pod, the same as Tabiasch. Only one would leave Round 4 unscathed.
 
-![](http://media.wizards.com/2016/events/ptkld/r4_tiu_tobiasch.jpg)  
+![](https://i.ormos.uk/a3/c4/a3c4b1ca179edd678295cce146cf95729e313bd85083333541461ff66487cedb.jpg)\
 *Rookie of the Year and Constructed Master Oliver Tiu sat down for the first round of Standard at the Pro Tour to face off against Germany's Marc Tobiasch.*
 
 # The Decks
@@ -84,7 +84,7 @@ With neither player looking to interact much in the first game, it became a race
 
 Tobiasch started things off with a [Glint-Nest Crane](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint-Nest+Crane), while Tiu responded in turn with a [Woodweaver's Puzzleknot](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodweaver%27s+Puzzleknot) that he cracked on his next turn to generate six energy. Tobiasch played the first creature of the match in [Matter Reshaper](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Matter+Reshaper), a resilient threat to begin attacking.
 
-![](http://media.wizards.com/2016/events/ptkld/r4_tiu.jpg)  
+![](https://i.ormos.uk/42/ea/42eab2beb855308facbcf823b561f19c162a63419478deb885906c5f0cb409a0.jpg)\
 *Tiu's deck was a contraption that was completely ballistic when operating on all cylinders.*
 
 A good creature, to be sure, but nothing like the biggest Eldrazi of them all: [Emrakul, the Promised End](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End). Like clockwork, Tiu cast the tentacled monster on the fourth turn after playing and activating [Aetherworks Marvel](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel). Two short attack steps later and the first game was over.
@@ -95,7 +95,7 @@ A good creature, to be sure, but nothing like the biggest Eldrazi of them all: [
 
 Tiu may have lived the dream in the first game, but the second game didn't go quite as easily. [Transgress the Mind](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transgress+the+Mind) for Tobiasch revealed three Marvels for Tiu but no way to produce the requisite energy. Meanwhile, [Cultivator's Caravan](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cultivator%27s+Caravan) for Tobiasch pushed him toward the Colossus in hand, and [Sanctum of Ugin](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanctum+of+Ugin) on the battlefield meant the pressure would continue if he reached that point.
 
-![](http://media.wizards.com/2016/events/ptkld/r4_tobiasch.jpg)  
+![](https://i.ormos.uk/24/92/24925a8e1a45736bf021d466df78d9cb9eb44f3bc23eed93484e50863f53f75c.jpg)\
 *While Tobiasch wasn't casting any turn-four Emrakuls, his [Metalwork Colossus](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalwork+Colossus) deck was capable of some very, very frightening turns.*
 
 Fortunately for Tiu, he was able to spend his next turn casting [Attune with Aether](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Attune+with+Aether) and then [Woodweaver's Puzzleknot](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodweaver%27s+Puzzleknot). That meant when he untapped on his fifth turn it was time to tap the [Aetherworks Marvel](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) and go searching.

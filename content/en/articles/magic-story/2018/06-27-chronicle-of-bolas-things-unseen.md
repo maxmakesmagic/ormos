@@ -106,7 +106,7 @@ An arrow flashed overhead to cut through one of the wings of the aven. As the av
 
 The dragon roared, neck whipping from side to side as it raged. Tae Jin dodged between the boulders. A second stream of its icy breath blasted into the open ground where he'd just been standing.
 
-![](https://media.wizards.com/2018/images/daily/cardart_DTK_Icefall-Regent.jpg)
+![](https://i.ormos.uk/fe/65/fe65acd52be74397b046a38e07a5b84d7acf9da3488d1f5d3a3fdeb084a1f7fa.jpg)
 
 [Icefall Regent](https://web.archive.org/web/20180627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=430563) | Art by: [David Gaillet](https://web.archive.org/web/20180627000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BDavid%5D+%5BGaillet%5D)
 
@@ -188,7 +188,7 @@ As she spoke the name *Bolas*, her mouth settled into a grim line. She gave him 
 
 The young man nodded obediently. By the pressure of his lips and the tightening of his eyes, Naiva could tell he was re-ordering his thoughts, retreating from the ordinary conversation he'd just had with her into his rote memorization of an ancient story.
 
-![](https://media.wizards.com/2018/images/daily/cardart_DTK_Student-of-Ojutai.jpg)
+![](https://i.ormos.uk/5a/1d/5a1db003005092c3ced9d3bf913a66f6c7602166cc8e777c9c5a734c7149abd7.jpg)
 
 [Student of Ojutai](https://web.archive.org/web/20180627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=438599) | Art by: [Jason A. Engle](https://web.archive.org/web/20180627000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BJason%5D+%5BA.%5D+%5BEngle%5D)
 
@@ -228,7 +228,7 @@ Whatever happened to me, I could not allow him to die.
 
 So, I reached into my tiny arsenal of magical tricks and spun a pair of transparent, feather-light globes out of the nexus of colors and into the air. With a huff, I blew them in the direction of Vaevictis. The shining orbs startled him so deeply that he tumbled, tail over head, trying to come to a halt. Frantically he called for his siblings, who were heedlessly burning up and down the valley as humans screamed and ran.
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_1kEiq4QqC3.jpg)
+![](https://i.ormos.uk/22/7b/227b0ffb71b1b2e27e64c671688a3a7a3d7d234b51495a8b75d837a40195aa81.jpg)
 
 Art by: [Chris Rahn](https://web.archive.org/web/20180627000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BChris%5D+%5BRahn%5D)
 
@@ -282,7 +282,7 @@ A flash of ire lit in his eyes that I hadn't been amazed by his revelation.
 
 I had my pride, too. Maybe I hadn't been following around Arcades all this time, as he had, studying behavior and customs and laws and weapons, but everything that existed intrigued me. Thus, when I was not meditating and studying magic with Te Ju Ki, I observed all the details of life around the central town and the nearby settlements that had fallen under its sway, including two seaside ports.
 
-![](https://media.wizards.com/2018/images/daily/cardart_DAR_Hinterland-Harbor.jpg)
+![](https://i.ormos.uk/05/0f/050f2e76dad329f0ca7395675fe00c17dc5b5c0dececb947dbf5993055c0f5fa.jpg)
 
 [Hinterland Harbor](https://web.archive.org/web/20180627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=443128) | Art by: [Daniel Ljunggren](https://web.archive.org/web/20180627000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BDaniel%5D+%5BLjunggren%5D)
 
@@ -336,7 +336,7 @@ But when the mountain appeared in the distance with its long smooth slopes and s
 
 Nicol kept an eye on her as she retreated, but I could not keep my gaze off the mountain. A thrill of sentiment agitated me. We had no parents as humans measured family. We had only a progenitor, unseen, never spoken to, from whose wing beats we had fallen like chaff shaken out of a sheaf of wheat. The mountain was just the unforeseen place where we had woken, a chance, a coincidence. Nevertheless, the peak called to me as if it had a voice made of invisible threads that drew me ever closer to its secret, molten heart.
 
-![](https://media.wizards.com/2018/images/daily/cardart_C17_Mountain1.jpg)
+![](https://i.ormos.uk/f3/71/f37190740e5598c9532190188f77fe393b72a93e282d81a13e8a697d87209cfc.jpg)
 
 [Mountain](https://web.archive.org/web/20180627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=433236) | Art by: [Rebecca Guay](https://web.archive.org/web/20180627000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BRebecca%5D+%5BGuay%5D)
 
@@ -408,7 +408,7 @@ Of course, the lack of a fire was no hardship for hunters. Their gear protected 
 
 Assigned to sentry duty, Naiva took a strip of dried meat and made her way to the edge of the trees, still brooding over the revelation about worlds. But really it was more about Baishya receiving secret training. Of course whisperers lived in constant danger from Atarka. Of course it made sense that shamans shared their knowledge only with others like themselves. But that sense of being left behind still rankled.
 
-![](https://media.wizards.com/2018/images/daily/cardard_FRF_Whisperer-of-the-Wilds.jpg)
+![](https://i.ormos.uk/4d/6e/4d6e62d59d7d2ae4785c92ec83df2ac4dab786615afe7e30e83357a143c6fd38.jpg)
 
 [Whisperer of the Wilds](https://web.archive.org/web/20180627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperer+of+the+Wilds) | Art by: [David Gaillet](https://web.archive.org/web/20180627000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BDavid%5D+%5BGaillet%5D)
 
@@ -466,7 +466,7 @@ Naiva jumped out into the open and shouted gibberish to draw its gaze. As the dr
 
 The creature crashed forward, hissing as its head slapped down onto the earth. Tae Jin spun backward to avoid being crushed, stumbled, and fell hard. Yet the dragon still had life in it. It lurched forward, snapping at him. Both Grandmother and Fec shouted at it, charging in from either side to stab at its neck, trying to draw it off. Baishya called up her magic again, sliding a huge rock sideways until it wedged up against the broodling's shoulder, trapping it. Uninjured, it could have shaken off the burden, but its struggles were weakening.
 
-![](https://media.wizards.com/2018/images/daily/cardart_DTK_Herdchaser-Dragon.jpg)
+![](https://i.ormos.uk/56/48/5648bfcba7084f761438f63f1d24b33e951cf809505c77a96d0ea3dcdb21b63b.jpg)
 
 [Herdchaser Dragon](https://web.archive.org/web/20180627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herdchaser+Dragon) | Art by: [Seb McKinnon](https://web.archive.org/web/20180627000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BSeb%5D+%5BMcKinnon%5D)
 

@@ -56,9 +56,9 @@ Pro Tour *Oath of the Gatewatch* features a new and exciting Modern format. With
 
 Two hardened Modern staples, Affinity and Burn, were far and away the most popular archetypes. These aggressive decks were proactive enough for an unknown metagame while offering up the speed necessary to compete with new combo strategies. These two strategies still top the field in terms of presence, but their conversion rate to the second day of competition leaves something to be desired.
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw-mmb.jpg)
+![](https://i.ormos.uk/ee/f3/eef3b440d12bfcfc9f11961ec032f46efe7165ac5d54345f5bbfd4d5285335e6.jpg)
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_day2_breakdown.jpg)
+![](https://i.ormos.uk/d1/8f/d18f82fb6eecb0984996eee09b6fab347fb72f347633ed3cf6839f4a8db1bb99.jpg)
 
 The biggest story to come out of Modern is the success of the Eldrazi deck. This deck aims to power out cards like [Thought-Knot Seer](https://web.archive.org/web/20160206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer) and [Reality Smasher](https://web.archive.org/web/20160206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Smasher) unreasonably fast with the help of [Eye of Ugin](https://web.archive.org/web/20160206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin) and [Eldrazi Temple](https://web.archive.org/web/20160206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Temple). At large, Eldrazi decks had a staggering 81.3% chance of making it to Day Two here at Pro Tour *Oath of the Gatewatch*. When we start to look deeper, we'll notice different versions like the colorless deck played by Face to Face and ChannelFireball and the Blue-Red version played by East West Bowl. Eldrazi strategies, when combined, approach an insane 90% Day Two conversion rate.
 

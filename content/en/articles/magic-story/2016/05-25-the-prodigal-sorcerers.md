@@ -78,7 +78,7 @@ Through the chaos and directly ahead of him, two corsairs were bearing down fast
 
 He held the sextant outward as a focus, its curves and angles framing the corsairs like sights on a crossbow.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_Y65y7aUIHH.jpg)
+![](https://i.ormos.uk/b4/ca/b4ca74aa4897b94874d558ef7285a73a8dd6110712c4dd9c1b86c6d950dd4ca3.jpg)
 
 [Prodigal Sorcerer](https://web.archive.org/web/20160525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prodigal+Sorcerer) | Art by [Eric Deschamps](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 
@@ -110,7 +110,7 @@ All was quiet, muffled like his family's courtyard after a heavy snow.
 
 From below deck and through the smoke, an old man emerged, a silver beard partially hiding the scar along his jaw. Boldt had seen him before. He'd noticed his gold and black tunic, once regal, since grown threadbare and muted—and now torn from battle.
 
-![](http://media.wizards.com/2016/images/daily/cardart_6E_Prodigal-Sorcerer.jpg)
+![](https://i.ormos.uk/53/dc/53dc85c780f80aacf0e0efd02da0674a327ccae5a87c86b48e3ad0549335c229.jpg)
 
 [Prodigal Sorcerer](https://web.archive.org/web/20160525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=221111) | Art by [Douglas Schuler](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Douglas+Schuler%22%5d)
 
@@ -180,7 +180,7 @@ Boldt narrowed his eyes. "How did you know?"
 
 "You booked passage for the Spice Isles, and vastly overpaid. Doubtless the pride of a noble family, with no reason to tread these waters unless you're bound for Tolaria West, to the institute there. Very prestigious. Congratulations."
 
-![](http://media.wizards.com/2016/images/daily/planeart_PLC_Academy-at-Tolaria-West.jpg)
+![](https://i.ormos.uk/01/51/0151da13aeaa6397b042e20c7c899e6e731abaa9a3062256b2c561593af2deb9.jpg)
 
 [Academy at Tolaria West](https://web.archive.org/web/20160525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Academy+at+Tolaria+West) | Art by [James Paick](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22James+Paick%22%5d)
 
@@ -328,7 +328,7 @@ Past it, the character of the sea changed dramatically. Much darker, with cresti
 
 No answer. Enthril regarded the approaching barrier silently, the color rapidly draining from his face.
 
-![](http://media.wizards.com/2016/images/daily/cardart_ISD_Island.jpg)
+![](https://i.ormos.uk/ff/0e/ff0e7272360fe2fb45f32c5c93318a2373bc9d4b7917717f05b7951c63efdd3d.jpg)
 
 [Island](https://web.archive.org/web/20160525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=410056) | Art by [Adam Paquette](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Adam+Paquette%22%5d)
 
@@ -394,7 +394,7 @@ Then something rose to meet their feet. Something large. And they too began to r
 
 This was no reef. Beneath them, the barnacled surface of an immense shell, the back of a creature whose scale seemed to have no end, materialized around them as a deluge of brine and sludge downrushed against it like a torrential cauldron.
 
-![](http://media.wizards.com/2016/images/daily/cardart_JOU_Scourge-of-Fleets.jpg)
+![](https://i.ormos.uk/3e/08/3e083b1783cd5e5e8c7354f713cdd80608cc8623da858b301670e34d45a607c1.jpg)
 
 [Scourge of Fleets](https://web.archive.org/web/20160525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scourge+of+Fleets) | Art by [Steven Belledin](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Steven+Belledin%22%5d)
 
@@ -440,7 +440,7 @@ From the center of the forming tornado, Enthril opened his eyes, suddenly aglow 
 
 The light exploded forth—engulfing the mages, the floating scraps of ship, the creature, the sea, the world. All in an instant, and then all was nothing.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOK_Eternal-Dominion.jpg)
+![](https://i.ormos.uk/46/67/46674eb1b675691a8429282e963c770d42f884da7712f17ff7c8e14fdd12107e.jpg)
 
 [Eternal Dominion](https://web.archive.org/web/20160525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Dominion) | Art by [Shishizaru](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Shishizaru%22%5d)
 
@@ -472,6 +472,6 @@ Far below and away, the Tolarian Academy and the Spice Isles receded into the ba
 
 And Kellan Boldt, former apprentice and aspirant seeker, once son and heir to the Duchy of Kelsh, humbled in the art by wind and wave, now flew uncontested through the skies. To face new purpose, to find new adventure, and to know the heart of the world.
 
-![](http://media.wizards.com/2016/images/daily/cardart_UNH_Island.jpg)
+![](https://i.ormos.uk/7a/15/7a1540e63d4300919e9709b1331ec203603b0d53c64497a7deb7cf968e93cde7.jpg)
 
 [Island](https://web.archive.org/web/20160525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=73951) | Art by [John Avon](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22John+Avon%22%5d)

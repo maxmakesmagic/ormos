@@ -330,7 +330,7 @@ Getting your favorite card signed by the artist is always great, but it's even m
 
 # The Race for Player of the Year Ends In A Tie
 
-![](http://media.wizards.com/2018/events/gpsto18/gpsto18-poy.jpg)
+![](https://i.ormos.uk/c1/39/c13925a2f84ab4cf1f66ef53c5851da7a85c8156209dca3f21f4f1273eb253ef.jpg)
 
 There will be a playoff between Luis Salvatto (left) and Seth Manfield (right).
 
@@ -354,7 +354,7 @@ As a result, the race for 2017-2018 has ended in a tie between Luis Salvatto and
 
 Besides the Player of the Year race, the 2018 World *Magic* Cup (WMC) captaincies and the Pro Club levels for the next quarter were also decided at the conclusion of Grand Prix Stockholm.
 
-![](http://media.wizards.com/2018/events/gpsto18/gpsto18-nielsen.jpg)
+![](https://i.ormos.uk/5a/8c/5a8c398e48668e329e6a091ffaf312e81a02fe8f2c536fa7cfe5f7c6de000346.jpg)
 
 Simon Nielsen celebrates his Danish WMC captaincy. 
 
@@ -378,7 +378,7 @@ In Game 1 of the finals, Stráský had turn-2 Geist of Saint Traft on the play, 
 
 Stráský didn't stop winning after he made the Top 8. His first victim was Luis Salvatto in the pivotal match for Player of the Year. He then defeated Oliver Moon in a mirror match by consistently hitting multiple Spirit lords with [Collected Company](https://web.archive.org/web/20180916000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) on turn 3, dodged Terminus for two turns, and took the trophy!
 
-![](http://media.wizards.com/2018/events/gpsto18/gpsto18-straskywin.jpg)
+![](https://i.ormos.uk/fd/dc/fddcb58f8779a858ec10eaec30c9bded321a73059b75448934a5e37dfc634cb3.jpg)
 
 If this is what retirement looks like, then that's one hell of a "retirement."
 

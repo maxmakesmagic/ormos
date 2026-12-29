@@ -135,7 +135,7 @@ Improvise reduces costs based on the artifacts you play. What if you had an ench
 
 **Dimir Improvised Control**
 
-![](http://media.wizards.com/2017/images/daily/HB20170130_UB.png)
+![](https://i.ormos.uk/3e/01/3e0130703183df2df7369513fd76520a6272979e748519471cdc9c0e469fea08.png)
 
 There are many ways to build control decks with blue and black, but one of the most powerful builds uses cheap early artifacts with improvise spells to get threats and answers at cheaper rates. This allows a control deck to do more per turn than it normally can. Being able to cast [Reverse Engineer](https://web.archive.org/web/20170131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reverse+Engineer) for UU or [Herald of Anguish](https://web.archive.org/web/20170131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herald+of+Anguish) for 2BB strengthens a control deck's middle and late game, making it harder for other decks to keep up.
 
@@ -145,7 +145,7 @@ Eventually we want to cast [Herald of Anguish](https://web.archive.org/web/20170
 
 **Mono-Blue Control**
 
-![](http://media.wizards.com/2017/images/daily/HB20170130_Mono-U.png)
+![](https://i.ormos.uk/ba/86/ba869ba369eb503dd7be4a4512fbb858c32d5ee91f32ebeb1dfd573cb12189ee.png)
 
 Blue doesn't have the hard removal of the other colors, but it has cards that bounce and delay along with countermagic to disrupt an opponent's tempo long enough to win games. Blue can block with cards like [Shielded Aether Thief](https://web.archive.org/web/20170131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shielded+Aether+Thief) and [Aether Theorist](https://web.archive.org/web/20170131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Theorist), gaining energy and card advantage along the way. The energy can be used to control the board with [Confiscation Coup](https://web.archive.org/web/20170131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confiscation+Coup) and [Dynavolt Tower](https://web.archive.org/web/20170131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dynavolt+Tower). [Crush of Tentacles](https://web.archive.org/web/20170131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crush+of+Tentacles), [Baral's Expertise](https://web.archive.org/web/20170131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baral%27s+Expertise), and [Engulf the Shore](https://web.archive.org/web/20170131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engulf+the+Shore)s can deal with flooded boards long enough to start taking extra turns with [Gonti's Aether Heart](https://web.archive.org/web/20170131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gonti%27s+Aether+Heart) and [Part the Waterveil](https://web.archive.org/web/20170131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Part+the+Waterveil). You finish games out with awakened lands, stolen creatures, or [Aethertide Whale](https://web.archive.org/web/20170131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethertide+Whale).
 

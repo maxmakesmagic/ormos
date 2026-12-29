@@ -156,7 +156,7 @@ While I like the idea of mishka0817's list, I'd rather go a different direction 
 
 After that, I'm a fan of [Fumigate](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fumigate). It doesn't seem like having a sweeper would be the best in a tokens deck, but you're not a traditional tokens deck—you're a control deck with tokens. You don't care about destroying your own board, because it's so easily rebuilt with [Hidden Stockpile](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hidden+Stockpile) (often in the very same turn), and you can actually use the life you gain from it.
 
-![Hidden Stockpile](https://media.wizards.com/2018/images/daily/cardart_AER_Hidden-Stockpile.jpg)
+![Hidden Stockpile](https://i.ormos.uk/be/40/be409f8404a915e0dbdad7ac089f5f7bc90691e3718d5ff307dfe2d46d86e60e.jpg)
 
 [Hidden Stockpile](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hidden+Stockpile) | Art by [Darek Zabrocki](https://web.archive.org/web/20180309000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Darek+Zabrocki%22%5d)
 

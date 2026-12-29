@@ -59,7 +59,7 @@ render_recovery:
 ---
 With three days of tournament action, intense plays, big swings, and momentous celebrations, Pro Tours create a number of thrilling moments that etch out a place in our memories. This weekend, we've compiled our top five moments that made Pro Tour *Oath of the Gatewatch* a show to remember. 
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_moment5.jpg)
+![](https://i.ormos.uk/26/a8/26a8527d7eadcd2bc1c65551082efb6b999649c7d3f7e88a68b9edf32bd9066c.jpg)
 
 # 5\. "You come here often?" "All the time."
 
@@ -77,7 +77,7 @@ At the end of the day, however, it was Lepore who went 3-0 in the draft and made
 
 * * *
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_moment4.jpg)
+![](https://i.ormos.uk/95/67/95677123c15093fac790c006d891d2f75ff0656227ff154cf7bd9e6cb2f83e19.jpg)
 
 # 4\. Owen locks up Mid-season Master
 
@@ -89,7 +89,7 @@ In the end, it was Owen Turtenwald that claimed the prize. It's no surprise that
 
 * * *
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_moment3.jpg)
+![](https://i.ormos.uk/06/c2/06c25044d4b1e089ff52ee14be3727b69590abbaee29cfba0c8a461f97ced21b.jpg)
 
 # 3\. Gut Shot
 
@@ -117,7 +117,7 @@ The whole game, by the way, is one of the highlights of Day Two. You can find th
 
 * * *
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_moment2.png)
+![](https://i.ormos.uk/46/1c/461cf79ed835847ecb5d21485332be04a5a703c485d3db3dbd07bacde152dc2a.png)
 
 # 2\. Nakamura and Floch decide to play in Round 16
 
@@ -137,7 +137,7 @@ But who was the other person who snuck in thanks to Nakamura and Floch playing i
 
 * * *
 
-![](http://media.wizards.com/2016/events/ptogw/ptogw_f_eastwestbowlwin.jpg)
+![](https://i.ormos.uk/30/79/30795598c69a0b55232bae6e3d4a6214f11da1f9d63d1e98bf4a6c711a6547b3.jpg)
 
 # 1. Tao and the East West Bowl Take it Down
 

@@ -79,7 +79,7 @@ Welcome to Strixhaven University, a magical school unlike any other on the plane
 
 # Strixhaven University
 
-![view of Strixhaven campus](https://media.wizards.com/2021/images/daily/4rt_27DwedyweE.jpg)
+![view of Strixhaven campus](https://i.ormos.uk/33/65/3365c84f606f1e718b0dcefe6c80c6c001a0a3decca9475a992ff164ac8b0ffd.jpg)
 
 Founded some 700 years ago by five spellcasting dragons, Strixhaven University is Arcavios's premier institution of magical learning, drawing promising young mages from all around the plane to study in its halls. Strixhaven is divided into five colleges, each with its own campus, faculty, and magical specialties. Each of the five colleges focuses on the clashing of two opposing mana colors: Silverquill in white and black, Prismari in blue and red, Witherbloom in black and green, Lorehold in red and white, and Quandrix in green and blue.
 
@@ -91,7 +91,7 @@ Five lines of beacon-towers radiate out from the center of Strixhaven like enorm
 
 ## The Biblioplex
 
-![Biblioplex](https://media.wizards.com/2021/images/daily/4rt_Hse37DseDs.jpg)
+![Biblioplex](https://i.ormos.uk/de/f0/def0a35c0eab3d397705463825f81f7ca715c332cf2e8f917aba60bae55ae74d.jpg)
 
 Art by: [Piotr Dura](https://web.archive.org/web/20210401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Piotr%20Dura%22%5D)
 
@@ -119,7 +119,7 @@ Mage Tower is a competitive team sport played by mage-students at Strixhaven. Ea
 
 ## Mage-Students
 
-![first-years in uniform](https://media.wizards.com/2021/images/daily/4rt_NsheuDyysd.jpg)
+![first-years in uniform](https://i.ormos.uk/ef/e6/efe62d8ba415ce1193e6183d53b20c950b053f8f7bbb49fc8fe6cd145cfbe6df.jpg)
 
 The attendees of Strixhaven are known generally as mage-students. New students are called first-years until they choose one of Strixhaven's five colleges of study. All first-years wear a standardized university uniform that is distinct from the look of any of the colleges.
 
@@ -151,7 +151,7 @@ Graduates from Strixhaven travel many different paths after leaving the universi
 
 # Silverquill College
 
-![Silverquill campus](https://media.wizards.com/2021/images/daily/4rt_Hhwhehb727.jpg)
+![Silverquill campus](https://i.ormos.uk/c2/d9/c2d93834b72192ca1d25e6776d419333849445f86f05bfeac3e438710a5e4709.jpg)
 
 *"We agree that language is civilization's most powerful weapon. We argue over whether to use it to inspire our allies or shatter our enemies."*
 
@@ -163,7 +163,7 @@ Stylish, intimidating, and driven, Silverquill mages are masters of the magic of
 
 ## The Dichotomy of Silverquill
 
-![Silverquill students](https://media.wizards.com/2021/images/daily/4rt_shw626DSes.jpg)
+![Silverquill students](https://i.ormos.uk/04/a0/04a07196c392b68d9e64707da21bfb232d8eb5e75ab295c09e60ecaa0ae5447e.jpg)
 
 This section explores the opposing beliefs and magics that make up Silverquill. For any college, a mage can also embody both colors of magic, combining aspects and spells into a unique identity.
 
@@ -191,13 +191,13 @@ A facility where Silverquill students train in physical fitness, dance, martial 
 
 ## College Mascot: Inklings
 
-![Inklings](https://media.wizards.com/2021/images/daily/4rt_Hshebsdye3.jpg)
+![Inklings](https://i.ormos.uk/50/ab/50ab5f295bbfab0b9ebe3edb5307cb2f2903058896fb03ae641e7e68a5386376.jpg)
 
 Black-aligned mages in Silverquill sometimes craft shadow magic into flying creatures called inklings. These living, inky voids can serve as helpers and pets, but their physical attacks can also be devastating, tearing at an opponent's life force. Their fluid, changeable forms alter to reflect their creator's thoughts and intentions.
 
 # Prismari College
 
-![Prismari campus](https://media.wizards.com/2021/images/daily/4rt_snd388sd7D.jpg)
+![Prismari campus](https://i.ormos.uk/ac/6f/ac6fc922bb2ae03020981f4c0490437efc3e1ea2801879cbbf648887b0853590.jpg)
 
 *"We agree that art is the truest form of spellcraft, that expressing oneself beautifully is the true purpose of magic. But we disagree on method. Some of us hone our technique over years of practice; others of us scream out a pent-up emotion."*
 
@@ -209,7 +209,7 @@ The art students of Strixhaven, Prismari mages see no difference between magic a
 
 ## The Dichotomy of Prismari
 
-![Prismari students](https://media.wizards.com/2021/images/daily/4rt_Nndjerr8FdD.jpg)
+![Prismari students](https://i.ormos.uk/54/1d/541dd2e1a0cac7cee4f2174b79c0895823e47d266b61d3d5e6bef18edf428e54.jpg)
 
 **Blue**
 
@@ -235,13 +235,13 @@ A notorious region of the Prismari campus where the abandoned creations of thous
 
 ## College Mascot: Elementals
 
-![Elementals](https://media.wizards.com/2021/images/daily/4rt_NshhenDuus.jpg)
+![Elementals](https://i.ormos.uk/69/b5/69b580caa526f1578941113dd651ac0959f567e688e8071bde72f2705b52a028.jpg)
 
 To the mages of Prismari, elemental creatures are a form of living art. Mages sculpt artistic shells from a fusion of raw elements, then conjure living elemental energy to inhabit the shells. The result is a powerful creature capable of expressing sublime emotions . . . and wreaking wanton destruction. The inner core of a Prismari elemental might be a churning force of fire, wind, ice, water, lava, or solid rock.
 
 # Witherbloom College
 
-![Witherbloom campus](https://media.wizards.com/2021/images/daily/4rt_828fHFhuer.jpg)
+![Witherbloom campus](https://i.ormos.uk/08/0c/080c636aa029d5a7dafdaa22cc10726564ecc6ef80254f7975d711cf1a366fc7.jpg)
 
 *"Within all life dwells a living essence, and this essence is the key to the most powerful magic imaginable. Do we use that essence to preserve the natural world, or devote life's power to our own mighty ends?"*
 
@@ -253,7 +253,7 @@ Witherbloom mages draw power from the opposing forces of life and death. They br
 
 ## The Dichotomy of Witherbloom
 
-![Witherbloom students](https://media.wizards.com/2021/images/daily/4rt_Nsh34sdhdD.jpg)
+![Witherbloom students](https://i.ormos.uk/bd/36/bd3618694b5eeb56bb7fd767b6cc1228e240349f22bf69b44fc3312e79879e9c.jpg)
 
 **Black**
 
@@ -279,13 +279,13 @@ A stinking, thoroughly unpleasant marshland adjacent to the Sedgemoor, plagued b
 
 ## College Mascot: Pests
 
-![Pests](https://media.wizards.com/2021/images/daily/4rt_sdhwe7sd7Fs.jpg)
+![Pests](https://i.ormos.uk/c4/b0/c4b0312169e33198e2f8381602e25f29b0fb48ba44d7b2ed3f8329fc4c0547d7.jpg)
 
 Witherbloom mages need life essence in order to channel their magic, and the creatures that most frequently do the job are simply called pests. Pests are salamander-like, generally irritating creatures that dissolve readily into magical power for Witherbloom spells. Most mages outside of Witherbloom think of pests as awful creatures: they are disagreeable, hissing, spiky, untrainable monsters that bite without hesitation. But Witherbloom mages often carry pests around, doting on them as pets—pets that also serve as convenient sources of life essence.
 
 # Lorehold College
 
-![Lorehold campus](https://media.wizards.com/2021/images/daily/4rt_sdf7hgfsd7.jpg)
+![Lorehold campus](https://i.ormos.uk/f1/26/f126207d16cb6b12b4e7c8d9a287eab32682ddeb5efa474995cb66ab16473b89.jpg)
 
 *"We differ on what history teaches us. Is time a chaotic dance of coincidences and conflicts, or does civilization gradually progress toward an ordered ideal? But we agree that the past holds the answer to every question, so we must revive it and discover its truths."*
 
@@ -297,7 +297,7 @@ Lorehold mages are passionate scholars obsessed with history. They explore the p
 
 ## The Dichotomy of Lorehold
 
-![Lorehold students](https://media.wizards.com/2021/images/daily/4rt_sdFhds73Dsds.jpg)
+![Lorehold students](https://i.ormos.uk/8e/6d/8e6d50fa965c33810e1b581bfe3fd1605db97fca5954ea84546796196ce261eb.jpg)
 
 **Red**
 
@@ -323,13 +323,13 @@ A grand, multi-tiered gallery where Lorehold mages gather for large lectures and
 
 ## College Mascot: Spirit Statues
 
-![Spirit statues](https://media.wizards.com/2021/images/daily/4rt_HHsdywe7sd.jpg)
+![Spirit statues](https://i.ormos.uk/51/bf/51bf759f911ec66b24fe2984e9a010576d67a96ef2194176b690603d85d5497b.jpg)
 
 Lorehold mages supplement their study of history by calling on the spirits of the ancient dead. While dustspeakers and pastraisers conjure spirits and interview them for knowledge of the past, battle mediums and other Lorehold mages sometimes draw on the magical power of those spirits . . . or turn them into hardy soldiers by housing the spirits in statues depicting their living selves.
 
 # Quandrix College
 
-![Quandrix campus](https://media.wizards.com/2021/images/daily/4rt_djsad8FsdE.jpg)
+![Quandrix campus](https://i.ormos.uk/26/5e/265e7649c1f172a82a7d366372bfb5263e219629b8a38e37a5333530e1b0fa09.jpg)
 
 *"We disagree whether numbers exist out in the world, or whether mathematics is a purely logical exercise that exists only in our minds. But we agree that we're the only ones who study the truly fundamental forces of reality."*
 
@@ -341,7 +341,7 @@ Quandrix mages are ingenious nature mathematicians. They study patterns, fractal
 
 ## The Dichotomy of Quandrix
 
-![Quandrix students](https://media.wizards.com/2021/images/daily/4rt_sdnweuuFYds.jpg)
+![Quandrix students](https://i.ormos.uk/18/b7/18b722b171fea3c1959cf1adb110dcfdc834ec5dc3de005c33a7f09178f5f52a.jpg)
 
 **Green**
 
@@ -367,7 +367,7 @@ An eye-popping, sun-drenched garden of spiraling, cyclical plants and fractalize
 
 ## College Mascot: Fractals
 
-![Fractals](https://media.wizards.com/2021/images/daily/4rt_sdfjYywehF.jpg)
+![Fractals](https://i.ormos.uk/a9/9d/a99d9015ad014c8956ef7699710144c5f16b121540a5e49e06da70f0296fa07e.jpg)
 
 Quandrix magic can abstract and replicate the patterns of nature into artificial life forms called fractals. Because they are essentially formulaic representations of creatures brought to life, they can be mathematically scaled in size from tiny to enormous, making them effective companions for mages who use them as playthings, pets, helpers, and allies in combat.
 
@@ -375,13 +375,13 @@ Quandrix magic can abstract and replicate the patterns of nature into artificial
 
 **The Vastlands**
 
-![Map of Arcavios](https://media.wizards.com/2021/images/daily/4rt_sdfeyEYdsd.jpg)
+![Map of Arcavios](https://i.ormos.uk/1e/83/1e8340497c6c47c5b5e8b6fbd369286c7129f27b4e22c887bdd7d7c70dd022d0.jpg)
 
 Most of the known plane is broken across two huge continents—the northern continent of Orrithia, commonly known as the Vastlands, and a mysterious southern continent, called Galathul. The two are linked by a land bridge called the Isthmus of Omens. Strixhaven University is situated in the northeast of Orrithia.
 
 **The Founder Dragons**
 
-![A founder dragon](https://media.wizards.com/2021/images/daily/4rt_FehhweDYYf.jpg)
+![A founder dragon](https://i.ormos.uk/23/b6/23b6253abce173b37aac6d8bbcd4bc59af4b6f3965c5473c0327ecc7be1781c3.jpg)
 
 At the birth of the plane, as the mana of two planes overlapped in conflicting ways, many forms of life adapted to the new structure and many new forms of life were spawned. Five particularly powerful vortices of overlapping mana became luminous spheres, from which were hatched five dragons. These dragons have become emblems of the magic of the plane, living symbols of the clashing forces of the five dichotomies.
 
@@ -391,7 +391,7 @@ To this day, the Founder Dragons roam the plane, the five deadly sages of the sk
 
 **The Oriq**
 
-![A masked Oriq](https://media.wizards.com/2021/images/daily/4rt_sdfsyyDFY3.jpg)
+![A masked Oriq](https://i.ormos.uk/b4/68/b468c53843b723c9077b2bafbaf731a8b05461681247bdd746f81398e49f457c.jpg)
 
 The Oriq are a secret society of mages who wield forbidden forms of magic. They reside far from Strixhaven but often infiltrate the university looking for spells and recruits for their dark schemes. Oriq agents use deception, stealth, and their darkly powerful brand of magic in pursuit of their sinister goals.
 
@@ -399,13 +399,13 @@ Duels to the death, stealthy assassinations, infiltrating institutions full of m
 
 **The Archaics**
 
-![an Archaic](https://media.wizards.com/2021/images/daily/4rt_sdfnFYe7723.jpg)
+![an Archaic](https://i.ormos.uk/d4/bf/d4bf8f1d39c9f3e9da7c98189af94e7a765d1dd8f097056ee70a03bf407ed2c0.jpg)
 
 The Archaics are a race of wise, giant, long-lived beings with an innate talent for magic. They can be seen striding through the Vastlands, exploring sources of magic with their many arms or contemplating existence through their "eye," which is a magical focus of some kind. Archaics can live for thousands of years; many are thought to have been alive since the Dawning Age. Mages seek out Archaics for their vast knowledge of history and magic, but Archaics tend to communicate in obscure allusions and cryptic metaphors.
 
 **Star Arches**
 
-![a Star Arch](https://media.wizards.com/2021/images/daily/4rt_sdfsjFUey77.jpg)
+![a Star Arch](https://i.ormos.uk/eb/bc/ebbc24cc13d307ca3f528f4fc66e410c64a80088244eef20016fe7666ddf0a28.jpg)
 
 Gravity-defying arch shapes crop up all over this plane, looking like mystical shrines or monuments. They're made from spokes of natural materials that float in an arch shape, with a precise inner curve and a rough and irregular outer arch. They can stand straight or lie at an angle; they can be small or enormous, whole or broken, grown over or mysteriously clean. Their irregular spokes evoke the radiating lines of a shining celestial star.
 
@@ -413,7 +413,7 @@ The star arches are a mystery left over from the Dawning Age, when the plane was
 
 **Snarls**
 
-![a Snarl](https://media.wizards.com/2021/images/daily/4rt_sdfdjFeuud3.jpg)
+![a Snarl](https://i.ormos.uk/4f/da/4fda93bf2c6ece83c64a1ab172410d12beb7cc3ecaefa426bf6748b0382906c7.jpg)
 
 Mana flows through all the plane of Arcavios. But in certain sites, the mana becomes knotted and tangled. At these places, magic and spells can be at their most powerful—and at their most dangerous. These places are known as Snarls. According to the Archaics, the Snarls are places where two conflicting sources of antagonistic mana overlapped together at the birth of the plane.
 

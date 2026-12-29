@@ -54,7 +54,7 @@ render_recovery: []
 ---
 After 15 rounds of Standard, only eight players remained in the running for the trophy. Learn more about Grand Prix Shizuoka's Top 8 competitors—including who they are, why they chose their Standard deck, and more—by taking a look through the Top 8 profiles! The players are ordered according to their final standing.
 
-![](http://media.wizards.com/2017/events/gpshi17/TOP8-Group.jpg)
+![](https://i.ormos.uk/6e/dc/6edc76ecc248d232632bbf2884d781e228c6dc627efbe01e560fa9f77de69f0a.jpg)
 
 * * *
 

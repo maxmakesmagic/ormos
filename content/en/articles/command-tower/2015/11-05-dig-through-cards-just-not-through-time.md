@@ -71,7 +71,7 @@ Commander, as a format, means many things. It means individualism, and the abili
 
 It also means randomness, the least ignored and often most contentious aspect.
 
-![](http://media.wizards.com/2015/images/daily/cardart_7TH_Teferis-Puzzle-Box.jpg)
+![](https://i.ormos.uk/10/36/1036abd1287d31a0a540b884107f78fdc6e13a08b14f364c1dc8539963529fac.jpg)
 
 [Teferi's Puzzle Box](https://web.archive.org/web/20151105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%27s+Puzzle+Box) | Art by [Donato Giancola](https://web.archive.org/web/20151105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Donato+Giancola%22%5d)
 
@@ -119,7 +119,7 @@ On the flip side, rebound and flashback count as casting the spell, too, keeping
 
 And as the biggest effect for your investments, [Cast Through Time](https://web.archive.org/web/20151105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cast+Through+Time) will turn your [Mindmoil](https://web.archive.org/web/20151105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindmoil) engine into overdrive, as all of your card-drawing instants and sorceries get the rebound treatment.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ROE_Cast-Through-Time.jpg)
+![](https://i.ormos.uk/ac/d9/acd9434c048fd8e5dbfea618acbf52350598d90199c89612ecfaa55af753a320.jpg)
 
 [Cast Through Time](https://web.archive.org/web/20151105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cast+Through+Time) | Art by [Zoltan Boros & Gabor Szikszai](https://web.archive.org/web/20151105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zoltan+Boros+%26+Gabor+Szikszai%22%5d)
 

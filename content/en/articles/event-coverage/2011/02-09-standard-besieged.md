@@ -75,13 +75,13 @@ We've only seen whispers of the Tezzeret decks so far, but it would be surprisin
 
 Tezzeret basically has everything going for him that you could want—he is a four mana planeswalker, he is blue, and he can defend himself—so it's just a matter of time.
 
-![](http://media.wizards.com/images/magic/daily/td/td129_teza.jpg)
+![](https://i.ormos.uk/af/54/af5454ab981b84fc6dba26820ee7423df1b5bbd1d1414120aaaee32c4e5df8c6.jpg)
 
 Tezzeret does a fine [Jace, the Mind Sculptor](https://web.archive.org/web/20110209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) impression. Unlike Jace, who has a loyalty-neutral "[Brainstorm](https://web.archive.org/web/20110209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)" ability, Tezzeret's card drawing actually increases loyalty! The trade-off is that you have to play a certain number of artifacts in order to consistently "hit" with Tezzeret (probably north of twelve, all other things held equal). 
 
 The cool thing about Tezzeret here is that he also *plays well* with Jace; Tezzeret doesn't actually need to play a long game, but with Jace in play, he plays a fine one. Tezzeret gives Jace fresh looks, and Jace can [Brainstorm](https://web.archive.org/web/20110209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) artifacts in hand back down for Tezzeret to pick up, increasing the new planeswalker's batting average. 
 
-![](http://media.wizards.com/images/magic/daily/td/td129_tezb.jpg)
+![](https://i.ormos.uk/ed/11/ed11f7222e21fb6e3be66da7f84bdb59c912eae7dc4fff6ce539cfe8d8998167.jpg)
 
 Tezzeret also does a fine [Koth of the Hammer](https://web.archive.org/web/20110209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Koth+of+the+Hammer) impression! 
 
@@ -384,7 +384,7 @@ That's 15 damage on the second turn!
 
 "That's a nice (tapped) [Celestial Colonnade](https://web.archive.org/web/20110209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Colonnade) you've got there." 
 
-![](http://media.wizards.com/images/magic/daily/td/td129_tapped.jpg)
+![](https://i.ormos.uk/65/06/65068594fc72140b94a29ba3664d05bd88b2391fc4554dfb059e75951ed9e4bb.jpg)
 
 That's not even the best draw you can get.
 
@@ -512,7 +512,7 @@ The Star City Games Open in Indianapolis this past weekend packed a whopping twe
 
 Speaking of redundancy ... [Green Sun's Zenith](https://web.archive.org/web/20110209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Green+Sun%27s+Zenith). 
 
-![](http://media.wizards.com/images/magic/daily/td/td129_green.jpg)
+![](https://i.ormos.uk/c9/f0/c9f007a85203ad6773f97caee178ddade93e9bca0c7b9fc710d34388b026c44e.jpg)
 
 This card, which has largely supplanted [Summoning Trap](https://web.archive.org/web/20110209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoning+Trap), at least in Levin's main deck, lets you play eight [Primeval Titan](https://web.archive.org/web/20110209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan)s. Didn't draw a [Primeval Titan](https://web.archive.org/web/20110209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan)? For one more mana, [Green Sun's Zenith](https://web.archive.org/web/20110209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Green+Sun%27s+Zenith) will get you one! When you have a ton of mana, eight for an [Avenger of Zendikar](https://web.archive.org/web/20110209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avenger+of+Zendikar) might be more likely to ensure the win ... so go crazy. 
 

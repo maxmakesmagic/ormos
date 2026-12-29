@@ -62,7 +62,7 @@ Ross tried to find [Inkmoth Nexus](https://web.archive.org/web/20141116000000/ht
 
 Braun-Duin played enough cantrips and fetch lands to cast [Treasure Cruise](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) for two mana relatively early in the game. Ross responded with [Brainstorm](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm), but couldn't find an answer and was forced to allow his friend to draw three cards. 
 
-![](http://media.wizards.com/2014/events/gpnj14/gpnj_finals_bruan-duin.jpg)
+![](https://i.ormos.uk/7b/fc/7bfcc29c64c2a82061ffe3be750f006b6330990962d38823d60475ed69ce3e2d.jpg)
 
 *Brian Braun-Duin* 
 
@@ -84,7 +84,7 @@ Ross led things off in the second game with [Blighted Agent](https://web.archive
 
 [Blighted Agent](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Agent) started ticking up the poison count and Braun-Duin continued sculpting his hand with [Brainstorm](https://web.archive.org/web/20141116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) and fetch lands. 
 
-![](http://media.wizards.com/2014/events/gpnj14/gpnj_finals_ross.jpg)
+![](https://i.ormos.uk/72/6e/726ed60f43a1235ddfad80ad19fd68a75a775f5fa342c7bd79c0dbcd5cff58d4.jpg)
 
 *Tom Ross* 
 

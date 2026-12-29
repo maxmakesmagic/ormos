@@ -106,7 +106,7 @@ You may enter Day 1 events as many times as you'd like, but winning multiple Day
 
 Everyone who enters will receive the Undead Butler sleeve:
 
-![Undead Butler sleeve](https://media.wizards.com/2022/images/daily/a2u34ku9wkf7.png)
+![Undead Butler sleeve](https://i.ormos.uk/31/f0/31f0d8a4ac9063880099da984bdc550b4ba97097a585d0babf4baf8e17c32fe2.png)
 
 ## Day 1 Event Details
 

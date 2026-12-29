@@ -80,7 +80,7 @@ Baguette features fresh faces from France joined alongside some of the country's
 
 # Belgic Magic by Hareruya
 
-![](https://media.wizards.com/2018/images/daily/CG20181024_Bel.png)
+![](https://i.ormos.uk/bb/98/bb9810cbcfc665bcd2ec2d514218362ae58c37a025a9303ca2a9b0fd97ecd88e.png)
 
 *Christophe Gregoir, Branco Neirynck, Leon Van Der Linden, Thomas Van Der Paelt, Peter Vieren, and Pascal Vieren*
 
@@ -106,7 +106,7 @@ Cardhoarder has brought on a squad of up-and-coming Pro Tour competitors, and th
 
 # ChannelFireball
 
-![](https://media.wizards.com/2018/images/daily/CG20181024_CFB.png)
+![](https://i.ormos.uk/c2/47/c24717db07b8dcae7b05f7ced77753c006ed6c75b89971918ebe0107a0e08b85.png)
 
 *Paulo Vitor Damo da Rosa, Martin Jůza, Luis Scott-Vargas, Mike Sigrist, Ben Stark, and Josh Utter-Leyton*
 
@@ -120,7 +120,7 @@ EUreka returns in similar shape to last season, but with a few new members, incl
 
 # FacetoFaceGames.com
 
-![](https://media.wizards.com/2018/images/daily/CG20181024_F2F.png)
+![](https://i.ormos.uk/b2/f7/b2f7efc0cb6d961b6cb793b640f848aea6a63bd4590f558e0c5f5a567acfa64f.png)
 
 *Peter Ingram, Eli Kassis, Edgar Magalhaes, Morgan McLaughlin, Gabriel Nassif, and Shaheen Soorani*
 
@@ -134,7 +134,7 @@ Final Last Samurai was not so final after all, as many of its team members from 
 
 # GeekGear
 
-![](https://media.wizards.com/2018/images/daily/CG20181024_GG.png)
+![](https://i.ormos.uk/63/e4/63e4322b2ad9918698d3911faf5aef154077e7cbce8f761a46a6b7f518a34b23.png)
 
 *Dani Anderson, Gary Campbell, Kyle Cooper, Lauge De-place, Alexander Gordon-Brown, and Luke Southworth*
 
@@ -148,7 +148,7 @@ GOAT features Pro Tour regulars spanning multiple continents as they seek to mak
 
 # Good Luck High Five
 
-![](https://media.wizards.com/2018/images/daily/CG20181024_GLHF.png)
+![](https://i.ormos.uk/ab/de/abde397490e99a6f0ac8590b2717ebfc8a17019652765e8064a9d4e68098a510.png)
 
 *Dirk Baberowski, Kai Budde, Patrick Cox, Gerard Fabiano, Craig Wescoe, and Jelger Wiegersma*
 
@@ -156,7 +156,7 @@ Good Luck High Five features Pro Tour veterans and legends alike, including Germ
 
 # Greater Good
 
-![](https://media.wizards.com/2018/images/daily/CG20181024_GRG.png)
+![](https://i.ormos.uk/11/51/11519a0d01a3efcd57e4831fb92447d7e984681a28487bcad477d781014d0e7f.png)
 
 *Samuel Black, Eric Froehlich, Quinn Kiefer, Steve Rubin, Ben Yu, and David Williams*
 
@@ -176,7 +176,7 @@ Featuring many of the global testing teams of previous seasons, Hareruya Axe rep
 
 # Hareuya Latin
 
-![](https://media.wizards.com/2018/images/daily/CG20181024_H-Lat.png)
+![](https://i.ormos.uk/a3/7e/a37e292b0588cb3e288d1b2cc8dfea3114a709e0108c0db2b00e4f7e3173d2eb.png)
 
 *Lucas Esper Berthoud, Márcio Carvalho, Sebastian Pozzo, Carlos Romão, Luis Salvatto, and Thiago Saporito*
 
@@ -196,7 +196,7 @@ Hareruya Sword is headlined by the 2018 *Magic* World Champion and many from a t
 
 # KMC-Genesis
 
-![](https://media.wizards.com/2018/images/daily/CG20181024_KMCG.png)
+![](https://i.ormos.uk/bc/f6/bcf66a6507f28f299f9eac829a114796f74ff30a115f18ae0836b62ce3cc1e9a.png)
 
 *Corey Baumeister, Brian Braun-Duin, Seth Manfield, Brad Nelson, Logan Nettles, and Shahar Shenhar*
 
@@ -240,7 +240,7 @@ MTGSheep is back in similar form to last year, represent some of China's best pl
 
 # Musashi
 
-![](https://media.wizards.com/2018/images/daily/CG20181024_Mus.png)
+![](https://i.ormos.uk/3e/1d/3e1d28f96057cdf75117e83c5a5be33330e0220ae287bf2f741aa9f9c22fd859.png)
 
 *Yuuki Ichikawa, Teruya Kakumae, Yuuya Watanabe, Kentaro Yamamoto, Shota Yasooka, and Ken Yukuhiro*
 
@@ -272,7 +272,7 @@ Phoenix: 404 has been reborn as Phoenix: New Dawn, headlined by Pro Tour *Ixalan
 
 # Snapcardster x MTGMintCard
 
-![](https://media.wizards.com/2018/images/daily/CG20181024_MTGMC_Snap.png)
+![](https://i.ormos.uk/0c/ad/0cad7c5650955823ea2b44409caf37dc4f21fb7acd7ba714eab5d92ffaf1e7f4.png)
 
 *Michael Bonde, Martin Dang, Thomas Enevoldsen, Christoffer Larsen, Martin Müller, and Simon Nielsen*
 
@@ -304,7 +304,7 @@ Headlined by 2017–18 Rookie of the Year Samuel Ihlenfeldt, Tower Games brings 
 
 # Ultimate Guard Pro Team
 
-![](https://media.wizards.com/2018/images/daily/CG20181024_UG.png)
+![](https://i.ormos.uk/c2/86/c286bb8891e3c877abc5ed347e9d2fdedadfd1d5052fc96b3ad4aa0a8e9e7ac1.png)
 
 *Andrew Cuneo, Reid Duke, Jon Finkel, William Jensen, Paul Rietzl, and Owen Turtenwald*
 
@@ -312,7 +312,7 @@ The 2017–18 Pro Tour Team Series Champions won't be changing a thing in the ne
 
 # Ultra PRO
 
-![](https://media.wizards.com/2018/images/daily/CG20181024_UP.png)
+![](https://i.ormos.uk/c6/44/c6443bc7e534658dda27a8a9122f6e0c8b45e8e3ce59cdc266fd6f8a529f9399.png)
 
 *Andrew Baeckstrom, Ivan Floch, Thomas Hendriks, Matthew Nass, Samuel Pardee, and Matthew Severa*
 

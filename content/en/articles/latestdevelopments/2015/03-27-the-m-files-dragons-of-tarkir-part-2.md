@@ -71,7 +71,7 @@ But first, our cast of characters.
 
 **![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg)AP:** Adam Prosak—*Magic* developer
 
-**![](http://media.wizards.com/2015/images/daily/Bryan_Hawley.jpg)BrH:** Bryan Hawley—*Magic* developer
+**![](https://i.ormos.uk/8b/f8/8bf8b99d2d2a4ae192213f9c95a86e8da8d4ac6707a5b2e0affb9ff0d7f517a5.jpg)BrH:** Bryan Hawley—*Magic* developer
 
 **![](https://i.ormos.uk/fe/34/fe34bda5f19bc3c257197e6e13ef131ad3249ccc12e6e4a5d8ec4733970954fe.jpg)DE:** Dan Emmons—former *Magic* designer and member of the *Dragons of Tarkir* design team
 

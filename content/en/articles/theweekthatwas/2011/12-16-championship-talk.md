@@ -269,7 +269,7 @@ Duke was chomping at the bit to keep improving his game in 2012.
 
 While Reid Duke and Florian Pils were determining the ownership of the MOCS trophy, another two of the dozen players who had competed in the **Magic Online** event were waiting on the sidelines to see if they could hoist the World Championship trophy, as David Caplan and Jun'ya Iyanaga were both vying for the title of **Magic: The Gathering** World Champion. The two players were even in opposite brackets, allowing for the possibility of an all-MOCS finals before Caplan fell to Richard Bland in the semifinals.
 
-![](http://media.wizards.com/images/magic/daily/td/td171_junya.jpg)  
+![](https://i.ormos.uk/4f/93/4f93d314e8c2658a9e6636ca1ffc27728d6c0c706206c031485b6df6a4eb00c6.jpg)
 
 Everyone was talking about ChannelFireball.com and their [Tempered Steel](https://web.archive.org/web/20111216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel) deck coming into the Top 8 of Worlds, but when the dust settled the tiny robots were trampled beneath the barrage of Titans from World Champion Jun'ya Iyanaga: he defeated Josh Utter-Leyton and Conley Woods before sweeping Bland in the finals. (The unassuming player from Japan only lost one game throughout the entire Top 8.) With the aid of Japan Organized Play liaison Ron Foster I was able to sit down with the World Champion and find out some more about him and his approach to **Magic**.
 

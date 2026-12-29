@@ -126,13 +126,13 @@ Paul!
 
 The merch booth at Pro Tour *Aether Revolt* will feature many favorites, including the Torch of Defiance gear and the Kaladeshi Planeswalker logo shirt from [Pro Tour *Kaladesh*](/en/articles/event-coverage/undated/pro-tour-kaladesh).
 
-![](http://media.wizards.com/2016/images/daily/OP20160920_Chandra_Defiance.png)
+![](https://i.ormos.uk/04/95/04950c1543671a4e9d177cf1ca4cee7119d71b717b53d4c91003240d210066d5.png)
 
-![](http://media.wizards.com/2016/images/daily/OP20160920_KLD.png)
+![](https://i.ormos.uk/45/8e/458e7a00f7bc85cabf35dc41128dfde0eb77c35bbe4e7004d16ec2038e9ab506.png)
 
 In addition to that, the Pro Tour will also have an event-exclusive playmat. This one features the combo of real world and fantasy with the Dublin, Ireland, skyline and Tezzeret.
 
-![](http://media.wizards.com/2017/images/daily/OP20170119_PTAER.png)
+![](https://i.ormos.uk/4c/b1/4cb1c4177515866391633baab0e4a82ec1e517bfd808d4397f95e24dc62e17bf.png)
 
 These are available in limited quantities on a first-come, first-serve basis for anyone who is at the Pro Tour venue. These tend to be very popular, and the merch booth runs out of them early in the weekend, so if you *really* want this playmat, I'd strongly advise picking yours up on Thursday, February 2, during the registration hours of the Pro Tour.
 

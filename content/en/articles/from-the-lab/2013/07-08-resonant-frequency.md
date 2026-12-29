@@ -87,7 +87,7 @@ Tokens, Tokens Everywhere
 
 The first thing that came to mind when looking for ways to take advantage of this card was triggers that grow larger with each iteration. [Mirror-Sigil Sergeant](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror-Sigil+Sergeant) is a classic way to abuse [Paradox Haze](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paradox+Haze), but since each creature has its own individual trigger, it doesn't work quite as well with Strionic Resonator. [Assemble the Legion](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assemble+the+Legion), on the other hand, only has one trigger, and with Strionic Resonator copying that trigger every turn, things can get out of hand very quickly. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl254_1_xh4grkfeid.jpg)
+![](https://i.ormos.uk/52/0a/520ad966ca546c7df12483551bdf84a08a2a6a722af112b8728b4c53f9997652.jpg)
 
 Strionic Resonator | Art by [Noah Bradley](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Noah+Bradley%22%5D)
 
@@ -276,16 +276,16 @@ I hope you've marked your calendar for the ***Magic** 2014* Prerelease, because 
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Top.jpg)
+![](https://i.ormos.uk/63/32/63329f40b4ec9bc443762265e8ab19a9a9a3f334663ee7949b9d47d704fc8085.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_LeftOfButton01.jpg)[![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Button01_Static.jpg)](https://web.archive.org/web/20130708000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/magic2014/productinfo)![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_RightOfButton01.jpg)![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Middle.jpg)![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_LeftOfButton02.jpg)[![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Button02_Static.jpg)](https://web.archive.org/web/20130708000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/magic2014)
-
-  
-  
-  
+![](https://i.ormos.uk/e2/67/e267cb4309b67523d26136c040a9c84772ddbc7efc2bcccaef163f5263a76ac5.jpg)[![](https://i.ormos.uk/af/74/af742e3e2559ac24cfd5c31a4919e2dd979d4529b9eedfba7ef28cdeac761d25.jpg)](https://web.archive.org/web/20130708000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/magic2014/productinfo)![](https://i.ormos.uk/0e/60/0e600f68496088b48ff98cee8bbe8823927afca66d04f7614342c80d3a1781d4.jpg)![](https://i.ormos.uk/bb/40/bb40de021b6748aabcd277f4ac997bb999e81525fe569cde1abceeef2ea11960.jpg)![](https://i.ormos.uk/1c/ba/1cbab1691336e5bc3382524715316a5963c77b920940cc0475783b9c1c16afc3.jpg)[![](https://i.ormos.uk/08/f6/08f6e62c26c24d5bf4a78c0d7e8f7c8bdab40137bde5f836905ebc6d85345ecc.jpg)](https://web.archive.org/web/20130708000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/magic2014)
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
+  
+  
+
+  
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
 
 ![Mike Cannon](https://i.ormos.uk/ce/8a/ce8a700add8da987aef1b9803600770bb042b7f1e074e7444159aea1108732c1.jpg)**Mike Cannon**  
 [@MTGCannon](https://twitter.com/MTGCannon)  

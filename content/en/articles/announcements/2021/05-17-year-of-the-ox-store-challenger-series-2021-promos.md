@@ -79,7 +79,7 @@ render_recovery: []
 ---
 For players across Asia-Pacific, the Year of the Ox began with an in-store play and purchase promotion for WPN stores: promotional versions of [Sethron, Hurloon General](https://web.archive.org/web/20210517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sethron%2C+Hurloon+General) and a Minotaur token. If you haven't seen it yet, here's what that looked like:
 
-![](https://media.wizards.com/2021/wpn/w3/ntq6mvevpk.jpg)
+![](https://i.ormos.uk/5a/1a/5a1a965faf2a97bb016d349a37e3960819d144f9ce93d2aebf2a23b0159e4e7a.jpg)
 
 [We shared additional rewards for in-store play coming in 2021](/en/articles/feature/2021/05-06-welcome-to-the-summer-of-legend), and Asia-Pacific leads the way with the Store Challenger Series. Players in the Asia-Pacific region can battle in events exclusively at their local WPN store to earn promotional cards thematic for the Year of the Ox.
 
@@ -114,7 +114,7 @@ Given the variety of formats and dates reaching all the way through the lunar ye
 
 *   Promo: [Angrath, the Flame-Chained](https://web.archive.org/web/20210517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angrath%2C+the+Flame-Chained)
 
-![Angrath, the Flame-Chained](https://media.wizards.com/2021/images/daily/c4rd4r7_5vcmJRSRKl.jpg)
+![Angrath, the Flame-Chained](https://i.ormos.uk/90/81/9081669fd5d2582a3a82bb608a648a462018124bc32812b8161911c406dd2aad.jpg)
 
 Art by: Song Qijin
 
@@ -122,7 +122,7 @@ Art by: Song Qijin
 
 *   Promo: [Tahngarth, First Mate](https://web.archive.org/web/20210517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tahngarth%2C+First+Mate)
 
-![Tahngarth, First Mate](https://media.wizards.com/2021/images/daily/c4rd4r7_DhK1gFJajR.jpg)
+![Tahngarth, First Mate](https://i.ormos.uk/35/5e/355e78595a1d73ca5d008d5d1078b61a0c501f88c01c42504aed653b2d40631c.jpg)
 
 Art by: Song Qijin
 

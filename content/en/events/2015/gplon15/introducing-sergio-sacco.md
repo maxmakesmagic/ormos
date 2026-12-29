@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Back at Grand Prix Copenhagen, Frank Karsten brought you [the story of Thomas Pedersen](/en/events/2015/gpcop15/introducing-thomas-pedersen), the twelve-year-old that went 8-1 on Day 1 of his first Grand Prix. Now here in London we have an example from the other end of the age spectrum that proves *Magic* really is a game for all ages.
 
-![](http://media.wizards.com/2015/events/gplon15/GPLON15_sacco1.jpg)  
+![](https://i.ormos.uk/37/da/37da6ba6019602224019d787997815be82edae7d4bb1d120504c2576cd680d37.jpg)\
 *Sergio Sacco*
 
 In the feature match area for Round 8, still undefeated then, we had Sergio Sacco. Sacco, from Italy, is 66 years old, retired and a pensioner. I spoke to him after his match—another victory—to get his story.
@@ -63,7 +63,7 @@ Sacco was here this weekend with his wife. I mistakenly assumed that he might be
 
 Both of them haven't stopped playing since (his wife was also competing here this weekend). While he mostly plays at home with his wife, they do travel to play in more competitive events. Their home city, Turin, has about twenty stores and they try to play an event once a week. On top of that they play PPTQs and Grand Prix (but only the European ones).
 
-![](http://media.wizards.com/2015/events/gplon15/GPLON15_sacco2.jpg)
+![](https://i.ormos.uk/9e/19/9e19b18f00e2128ccb8f854210e2aac2a2c36097ee96cd855e9388953d36a293.jpg)
 
 I asked him if this was his best Grand Prix performance.
 

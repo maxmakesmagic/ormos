@@ -131,7 +131,7 @@ One of the wackier decks that made it to the second day here in Copenhagen was G
 </div>
 </section>
 
-![](http://media.wizards.com/2015/events/gpcop15/COP15_anteri.jpg)  
+![](https://i.ormos.uk/8b/d9/8bd97b9bd761640cb3163766aba166aa364fadc03e8d50632995030b8d0eab77.jpg)\
 *Fabrizio Anteri*
 
 **What is the game plan?**

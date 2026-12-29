@@ -111,7 +111,7 @@ render_recovery:
 ---
 Last week, I explored some of the possibilities in [Standard with *Avacyn Restored*](/en/articles/buildingonabudget/2012/04-25-standard-with-avacyn-restored). I made two decks: A green stompy deck and a mostly white Venser control deck. I included a poll at the end of the column asking which of the decks you would like to see me continue working on.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab193_res.jpg) 
+![](https://i.ormos.uk/0c/27/0c27dadb9030471f59eb63cd95f491a3e4588d5e152e798d15cc2874c68d1d48.jpg)
 
 Restoration Angel Promo Card | Art by [Wesley Burt](https://web.archive.org/web/20120502000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Wesley+Burt%22])
 
@@ -172,7 +172,7 @@ Here's the list we have from last week:
 
 Some readers on the forums were worried about this deck's availability, but I assure you that (despite the high number of rares and mythic rares) this deck is surprisingly easy to get a hold of. Venser, the Sojourner can be acquired in the new [*Duel Decks Venser vs. Koth*](https://web.archive.org/web/20130705182912/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/venservskoth/productinfo). Restoration Angel is going to be the release promo, so all you have to do is show up at a release event and you'll likely get one (unless they run out, of course). With everyone in the room getting their promo Restoration Angel it probably won't be difficult to find a few people to trade with, so you can complete your play set.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab193_card.jpg) 
+![](https://i.ormos.uk/14/e7/14e7e11c43cfda7d813c4bf683580df7b2685ec400cfb4075a8688d5625c92e1.jpg)
 
 *Friday Night Magic Promo, May 4th* 
 
@@ -182,7 +182,7 @@ The deck is very well positioned against non-blue creature decks. In a world whe
 
 There are a few problems with the original deck that I'd like to work on this week in hopes of making it tournament ready for next week's FNM.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab193_rig.jpg) 
+![](https://i.ormos.uk/8c/e5/8ce59634d6538bfa3a091cf4e1664833925e0491c3644395c253ac8ffda482c3.jpg)
 
 Righteous Blow | Art by [Clint Clearly](https://web.archive.org/web/20120502000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Clint+Clearly%22])
 

@@ -287,7 +287,7 @@ At the time, recruit didn't allow you to play creatures face-down. Instead we ha
 
 In several meetings, we were talking about all the design space of face-down cards. The board on the left is listing different uses.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Morph.jpg)
+![](https://i.ormos.uk/1e/18/1e18d2e149c92295940829a1fc2f57771c74714d911caecb27e454435e44bd46.jpg)
 
 Art by [Raymond Swanland](https://web.archive.org/web/20150615000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Raymond%20Swanland%22%5d)
 

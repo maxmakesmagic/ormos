@@ -83,7 +83,7 @@ R&D has been experimenting lately with more and weirder red "impulse draws." The
 
 This duration isn't based on time, unlike those that came before. This duration is based on the next time that trigger exiles something, which isn't quite the same. If the trigger is countered, or if you don't have a card in your library to exile, or (more likely) you don't have a ferocious-enough creature to cause the ability to trigger, you're not going to exile another card with Furious Rise. And that means the permission to play the card in exile doesn't go away.
 
-![Furious Rise with blue text](https://media.wizards.com/2019/images/daily/furious%20rise%20with%20blue%20text.png)
+![Furious Rise with blue text](https://i.ormos.uk/cf/b9/cfb9c54ee3515ac747434f925dc0f0fcd209d0b8c61c883ee68e452b11f9d54b.png)
 
 So we did two things here: First, cards exiled by Furious Rise have blue italic text specifying their novel duration. Second, there's an association (that's the blue arrows that appear on mouseover) between the cards, so just in case you have multiple Furious Rises, it'll be clear which card is associated with which Furious Rise.
 
@@ -93,15 +93,15 @@ There are five avatars introduced with *Theros Beyond Death*.
 
 For new accounts and the Deck Builder's Essentials, there's the Planeswalking to Theros avatar:
 
-![Planeswalking to Theros avatar](https://media.wizards.com/2019/images/daily/planeswalking%20to%20theros%20avatar.png)
+![Planeswalking to Theros avatar](https://i.ormos.uk/b6/38/b638b538ebf1435a5b505bfecaf1d1a276f67f6ff9d4c5ed04b821535708b234.png)
 
 In a departure from most recent sets, there's only one new avatar for Treasure Chests. But he's such a good boy, I don't think anyone's going to mind much.
 
-![Sleepy Puppy avatar](https://media.wizards.com/2019/images/daily/sleepy%20puppy%20avatar.png)
+![Sleepy Puppy avatar](https://i.ormos.uk/63/e4/63e4af95460b8d6f89dda0933ffa1d18cdf811beb98bc5d6ba03a8be4ec6ae50.png)
 
 The new Prestige Avatar system based on trophies has been working well, and it will continue through THB season. If you accumulate 5 points of trophies (one Competitive or five Friendly), at the end of the season you'll be granted this Calix Beyond Death avatar, the uncommon prestige avatar for the set. 20 points, and you'll get the rare Ashiok Beyond Death prestige avatar. And if you can accumulate 40 points, you'll get Elspeth Beyond Death, the *Theros Beyond Death* mythic prestige avatar.
 
-![Calix Beyond Death avatar](https://media.wizards.com/2019/images/daily/calix%20beyond%20death.png)![Ashiok Beyond Death avatar](https://media.wizards.com/2019/images/daily/ashiok%20beyond%20death.png)![Elspeth Beyond Death avatar](https://media.wizards.com/2019/images/daily/elspeth%20beyond%20death.png)
+![Calix Beyond Death avatar](https://i.ormos.uk/c6/d0/c6d04fdcaed942867d827dd2c5cadb2605304a7c1b31cc8a17155dc606ea67bb.png)![Ashiok Beyond Death avatar](https://i.ormos.uk/64/b3/64b36b647c5ef5612c1fe92ac685982ae31ca1058911325756874acfe11542e8.png)![Elspeth Beyond Death avatar](https://i.ormos.uk/25/5f/255f22209649451bea7590cd89b02a0361087929b7cfebf888d046047c043cb6.png)
 
 # Alternative Play Calendar
 

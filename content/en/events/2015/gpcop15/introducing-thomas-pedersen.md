@@ -63,7 +63,7 @@ When Eighth Edition, the oldest set legal in Modern, was released on July 29, 20
 
 "I got into *Magic* around the release of *Theros* when some of my friends began playing. We then played at the local shop. My friends stopped because I kept beating them, but I kept playing and even won a junior tournament," Pedersen said. "I then started testing Modern, about two months ago for the Grand Prix."
 
-![](http://media.wizards.com/2015/events/gpcop15/COP15_pedersen2.jpg)  
+![](https://i.ormos.uk/60/ee/60ee91c0d08a45a50c640b258c2206920453b8bee162a07e9511016c48ea219c.jpg)\
 *Thomas Pedersen*
 
 About his Grand Prix experience so far, he said, "This is my first Grand Prix. It was easy to attend because I live half an hour from here. The event has been fun. When I get older, I think I'll go to more tournaments."
@@ -141,7 +141,7 @@ Affinity is a tricky deck to play as it involves a lot of sequencing decisions a
 
 On Sunday morning, when I asked him about his goals for the Grand Prix, he had said: "At first I was just hoping to make Day 2. Now I'm hoping to make Top 8, although I don't think I'm that good of a player yet." Unfortunately, he took his third loss in the meantime, which put him out of Top 8 contention.
 
-![](http://media.wizards.com/2015/events/gpcop15/COP15_pedersen1.jpg)  
+![](https://i.ormos.uk/20/ba/20ba763cfcf23017a975133007c35fcfb15e5060af06fed4141e5113ec60674d.jpg)\
 *Thomas Pedersen with Frank Karsten*
 
 Nevertheless, Danish national champion Martin Müller was impressed with the performance of his young compatriot. "It's pretty impressive. If he's twelve now and already crushing, then in a couple of years he could be really good. I don't know him that well because I play in Roskilde and he's from Copenhagen, but both cities have a Fanatic game shop which offers regular tournaments for people under 18. I also started playing at those events, so we have that in common."

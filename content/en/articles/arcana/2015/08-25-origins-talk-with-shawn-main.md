@@ -93,7 +93,7 @@ There are always going to be little things about a Draft environment that become
 
 [Firefiend Elemental](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firefiend+Elemental) had the playtest name "Man of Impeccable Timing." Besides being fun to say, I loved the way a hasty renown creature could take advantage of an opponent's shields-down moment.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI-Firefiend-Elemental.jpg)
+![](https://i.ormos.uk/f0/59/f059a6b16a42913bf2ad7e3f8efc384b9a9eb5a2af356839c1c7354a7b008ea3.jpg)
 
 [Firefiend Elemental](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firefiend+Elemental) | Art by [Torstein Nordstrand](https://web.archive.org/web/20150825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Torstein%20Nordstrand%22%5D)
 
@@ -127,4 +127,4 @@ I was on the *Battle for Zendikar* development team, and I led two sets that wil
 
 There's a correct answer to this question.
 
-![](http://media.wizards.com/2015/images/daily/ARC20150825_Shawn.jpg)
+![](https://i.ormos.uk/48/d8/48d812507feffb69c987a62dddd4739c793386a5086220df9cf1d0957dcac698.jpg)

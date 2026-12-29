@@ -69,7 +69,7 @@ archive_source:
   sha256: 058e2529f61ac94b52f4d0c56d8cbd32bbbe4e695dd88a20978f8c37787ffd11
 render_recovery: []
 ---
-# [![](https://media.wizards.com/2019/images/daily/Arena_Launch-Celebration.png)](https://web.archive.org/web/20190920000000/https://mtgarena.downloads.wizards.com/Live/Windows32/MTGAInstaller.exe)
+# [![](https://i.ormos.uk/a1/c0/a1c0a667e84756c183459b271aa0ba2297dcd42ac471aec57b16384234ba5d17.png)](https://web.archive.org/web/20190920000000/https://mtgarena.downloads.wizards.com/Live/Windows32/MTGAInstaller.exe)
 
 You know what else is happening on September 26? The official launch of *Magic: The Gathering Arena*. First and foremost, we wanted to extend a big thank you to all our Beta players who've helped us reach this point, and we look forward to playing more *Magic* with you in the years to come.
 

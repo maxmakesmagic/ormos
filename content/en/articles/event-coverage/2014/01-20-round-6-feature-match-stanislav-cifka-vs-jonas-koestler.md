@@ -50,7 +50,7 @@ With both players at undefeated 5-0 records, the winner of this match will almos
 
 If the reigning champion of Modern format is the latest Pro Tour winner of the format, it is Stanislav Cifka. He won Pro Tour Return to Ravnica in 2012 with a deck so powerful that one of it's key cards, [Second Sunrise](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Sunrise), ended up being banned. His opponent, german Jonas Koestler, once famous for wearing a guy Fawkes-mask to tournaments, but admits that he stopped doing so when he started traveling to the US, where it has been adopted by the Occupy-movement.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/koestlercifka.jpg)
+![](https://i.ormos.uk/4a/59/4a59f53d845951473172eb57d9dbbbbc738045a54b432b0db17751f31eaf9d35.jpg)
 
   
 *Stanislav Cifka vs. Jonas Koestler* 
@@ -61,7 +61,7 @@ Stanislav Cifka, is running the artifact deck notoriously known as Affinity. Aft
 
 Jonas Koestler on the other hand is running a [Birthing Pod](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) based deck that wins with Kiki-Jiki, the Mirror Breaker, copying either [Restoration Angel](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) or [Pestermite](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite), and then blinking or untapping the Kiki-Jiki, to be able to do it as many times as he pleases, creating an infinite number of creatures, winning in a single attack.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/board_state.jpg)
+![](https://i.ormos.uk/6f/de/6fde86e1d47c0ad7f202b637ff16bb79d4ca2c601e88a4b95e454c1af12bb490.jpg)
 
   
 *Cifka's increasing board state.*
@@ -76,7 +76,7 @@ In a game between two silent players, it was clear that the important round had 
 
 "Thinking," Cifka exclaimed, realizing he might be facing the lethal combo again if Koestler held a [Birthing Pod](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod). He took a few minutes thinking before laying out his plan. The plan? Turned out to be an [Arcbound Ravager](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) and activating his [Steel Overseer](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Overseer) to pump his team crossing his fingers that Koestler didn't have the [Birthing Pod](https://web.archive.org/web/20140120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod). He did however, but seemed to have sideboarded out one of his combo pieces, so Cifka got another turn to try and find something.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppra14/pod_chain.jpg)
+![](https://i.ormos.uk/32/63/3263570d33dbbba3d0cc3495a54e669318f0473ef4b4c5e8a6cc7d739b95b00e.jpg)
 
   
 *The Pod combo*

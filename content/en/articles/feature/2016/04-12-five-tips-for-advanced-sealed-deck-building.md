@@ -99,7 +99,7 @@ It's okay. No, really. Go check it out.
 
 Okay?
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Invasive-Surgery.jpg)
+![](https://i.ormos.uk/65/e0/65e01561ed16342dd1c6192954000b17d1fb54afb4b84b3d8eae44cbe9176d52.jpg)
 
 [Invasive Surgery](https://web.archive.org/web/20160412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invasive+Surgery) | Art by [Steven Belledin](https://web.archive.org/web/20160412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Steven+Belledin%22%5d)
 
@@ -133,7 +133,7 @@ Let's look at *Shadows over Innistrad* as an example. Tribal cards are a great w
 
 Then, because you want to play all of your Vampire cards, you find you have a more aggressive deck. As a result, you cut some of the cards on the top of your curve for some cheaper cards to make sure you can curve out early in the game and beat your opponent down. You now have a deck with a coherent plan: "Use your cheap creatures and tribal synergies to beat your opponent as quickly as possible."
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_ExRPnMojKR.jpg)
+![](https://i.ormos.uk/51/14/51145bd12866082f206ae3314d4e92543762980bbef22ed2d2eab7a8dfcc9d9a.jpg)
 
 [Fiery Temper](https://web.archive.org/web/20160412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Temper) | Art by [Johannes Voss](https://web.archive.org/web/20160412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Johannes+Voss%22%5d)
 
@@ -178,7 +178,7 @@ First up, number one—the idea that if your card quality is very strong, you do
 
 The thinking goes like this. If your deck is really strong, and likely going to be stronger than your opponent's, then you want to mitigate the ways you can lose. You want to build favoring consistency, playing a firm two colors, a safe curve, and maybe even eighteen lands to ensure you don't run into mana problems. This is generally a pretty "safe" Sealed deck.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Goldnight-Castigator.jpg)
+![](https://i.ormos.uk/b7/1f/b71f232ea3acb80e21b2b8f8ae71adf8ad4a85b969a2f220f4a4893cb39620f2.jpg)
 
 [Goldnight Castigator](https://web.archive.org/web/20160412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goldnight+Castigator) | Art by [Zack Stella](https://web.archive.org/web/20160412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zack+Stella%22%5d)
 
@@ -216,7 +216,7 @@ Sideboarding is something that can separate a good Sealed player from a great on
 
 **The second level is bringing in cards to fight your opponent's specific cards.** If your opponent has a really strong card that you're going to have an incredibly difficult time beating, you'd definitely spend one slot in your deck to have a chance against it...wouldn't you? Even if your answer is a little clunky, it's better than losing the game to a single card.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Explosive-Apparatus.jpg)
+![](https://i.ormos.uk/28/82/2882043f6f13daa23323d2be9c2763e738d12d7961b8e2fee2646246a6da4438.jpg)
 
 [Explosive Apparatus](https://web.archive.org/web/20160412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explosive+Apparatus) | Art by [Lindsey Look](https://web.archive.org/web/20160412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lindsey+Look%22%5d)
 
@@ -248,7 +248,7 @@ Another common reason to switch decks? Well, it ties directly into my last major
 
 Let's say that you build a deck that you think is going to be, on average, full of higher card quality than your opponents' decks. But maybe you sit down and find your opponent has a much better deck than you! Well, then you might want to transform after Game 1 into your riskier deck to have a better chance of taking your opponent's strong deck down.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Geistblast.jpg)
+![](https://i.ormos.uk/d7/bd/d7bd294e3902d867da7fd906ad9736db8ed1745d49a3b127008cbb68d16cb2ee.jpg)
 
 [Geistblast](https://web.archive.org/web/20160412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geistblast) | Art by [Raymond Swanland](https://web.archive.org/web/20160412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raymond+Swanland%22%5d)
 

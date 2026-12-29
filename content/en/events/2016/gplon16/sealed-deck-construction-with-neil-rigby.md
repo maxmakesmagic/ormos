@@ -124,7 +124,7 @@ He mentioned the importance of killing artifacts and one artifact in particular.
 
 "Renegade Freighter just ends games. You need to be able to deal with it."
 
-![](http://media.wizards.com/2016/events/gplon16/Neil-Rigby-with-shiny-Cataclysmic-Gearhulk.jpg)  
+![](https://i.ormos.uk/74/60/7460d0ed4faa29e51ad95327b58ac117326357fab92f2324165ea362a22aae90.jpg)\
 *Neil Rigby with shiny [Cataclysmic Gearhulk](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cataclysmic+Gearhulk)*
 
 As for the other colors, White offered [Cataclysmic Gearhulk](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cataclysmic+Gearhulk) ("Not that good"), [Captured by the Consulate](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captured+by+the+Consulate) and the excellent [Skywhaler's Shot](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skywhaler%27s+Shot). Blue had the [Aethersquall Ancient](https://web.archive.org/web/20161008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethersquall+Ancient) with the potential of locking the opponent out with the perfect draw of other energy creating creatures.

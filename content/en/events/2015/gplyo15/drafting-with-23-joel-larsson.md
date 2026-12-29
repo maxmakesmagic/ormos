@@ -61,7 +61,7 @@ render_recovery:
 ---
 Pro Tour *Magic Origins* Champion Joel Larsson, currently ranked 23rd in the Top 25 Rankings, is one of the best Swedish players of all time. Yesterday, he went 8-1 in the Sealed portion, and he gave me an interesting answer to a [quick question](/en/events/2015/gplyo15/quick-question-1-your-favorite-archetype-or-color-combination) on color preferences: "In draft, \[…\] I like green more than others. It's heavily underdrafted, and if you are the only green player at the table, you will get a great deck." Let's get to his draft and see if his stance on this much-maligned color would work out for him. 
 
-![](http://media.wizards.com/2015/events/gplyo15/LYO_draft_larsson1.jpg)  
+![](https://i.ormos.uk/08/67/086763e596947b8a6b8c008e658ee1c7238275061a3de896228fda229c68ea21.jpg)\
 *Joel Larsson* 
 
 # Pack 1
@@ -74,7 +74,7 @@ I asked him about his fourth pick of [Tide Drifter](https://web.archive.org/web/
 
 After the first pack, Larsson had a collection of green, white, and blue cards. I peeked at his neighbors and saw that, to his right, Tomoharu Saito was drafting a white-black life-gain deck and Leo Carbonell was drafting green-white to his left. This may not have come as a surprise as the best cards in many of the boosters that Joel passed were green and white. However, it would mean that Larsson could not expect to receive any premium green or white cards in the second pack.
 
-![](http://media.wizards.com/2015/events/gplyo15/LYO_draft_larsson2.jpg)
+![](https://i.ormos.uk/86/6a/866aa2a4fe4e961e1dacfe7588f6d9cf94625ce51d6d89714fc4a70e0bd8b3bd.jpg)
 
 # Pack 2
 

@@ -67,20 +67,20 @@ So, let's get you prepared for Thunder Junction. New cards, new abilities, and p
 
 ## Set Contents
 
-![Outlaws of Thunder Junction expansion symbol](https://media.wizards.com/2024/images/daily/expsymb_otj_jvhoktpueano.png)
+![Outlaws of Thunder Junction expansion symbol](https://i.ormos.uk/03/10/03109e33ce122d068b62baa4c5c57fd72b120984302fba46cb32349801a9f183.png)
 
 OTJ Expansion Symbol
 
-![Outlaws of Thunder Junction Commander expansion symbol](https://media.wizards.com/2024/images/daily/expsymb_otc_5hnuda8pvqus.png)  
+![Outlaws of Thunder Junction Commander expansion symbol](https://i.ormos.uk/33/88/33887ad2deae70cc3d1201720b65ec24b643d8cd821865b5ec2ddb5e3e92e4e8.png)\
  OTC Expansion Symbol
 
-![Outlaws of Thunder Junction Breaking News expansion symbol](https://media.wizards.com/2024/images/daily/expsymb_otp_xwm0dbdca3yd.png)  
+![Outlaws of Thunder Junction Breaking News expansion symbol](https://i.ormos.uk/79/72/797299a0c953843ec46fe77ea1e37143500fe052c125c8c552bbef626a8acb73.png)\
  OTP Expansion Symbol
 
-![Outlaws of Thunder Junction The Big Score expansion symbol](https://media.wizards.com/2024/images/daily/expsymb_big_em8rssuuuv8d.png)  
+![Outlaws of Thunder Junction The Big Score expansion symbol](https://i.ormos.uk/54/83/5483ef5dfea8651541a3a314aef5dd3a167986c439365488cc9b4b9101c99ec3.png)\
  BIG Expansion Symbol
 
-![Special Guests expansion symbol](https://media.wizards.com/2023/images/daily/mfXfUbpcYYQ.png)  
+![Special Guests expansion symbol](https://i.ormos.uk/f6/50/f65068babc2abaf06607a95f0b4e082b0bd0eebd0fb2488e3973543297348899.png)\
  SPG Expansion Symbol
 
 Before we dive into the new mechanics, let's talk Limited. As is usually the case, any card you open in Sealed Deck and Draft events is part of your card pool and can be played. It doesn't matter if it's OTJ, BIG, OTP, SPG, or OTC. It belongs to *you*, and it's yours to include in your deck if you want. What do those expansion codes mean? I'm glad you asked.

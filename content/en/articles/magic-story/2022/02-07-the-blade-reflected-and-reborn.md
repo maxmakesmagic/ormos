@@ -88,7 +88,7 @@ Ayari, a young local woman who crouched beside Chishiro, saw the tension in his 
 
 When he'd arrived in Far Corner, Chishiro had thought the worshippers foolish. The locals had hired him for his grim reputation; they knew the worst stories about him, the ones that sickened softer folk because they were true, and therefore gruesome. They thought his cunning and willingness to kill for any promise of coin would keep their heads attached to their necks. So, he thought, surely they would obey his orders, if only he glowered and laid a hand on his sharp silver blade. He had told them never to travel alone; to remain indoors, whenever possible; and to fastidiously observe their daily routines, lest their scheme be uncovered.
 
-![Chishiro, the Shattered Blade](https://media.wizards.com/2022/images/daily/82nsdywesd.jpg)
+![Chishiro, the Shattered Blade](https://i.ormos.uk/3a/5c/3a5c4084e4c54c6a2a662a36a907cd9e69118cf190a8e5ed54d9e78024eaa175.jpg)
 
 Chishiro, the Shattered Blade | Art by: [Lius Lasahido](https://web.archive.org/web/20220207000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Lius+Lasahido%22%5d)
 
@@ -112,7 +112,7 @@ Nearly all plants within the black-paved boundaries of Far Corner had been inten
 
 The only other vegetation was the shrine. It had split and burst through the stone pavement at the Jukai end of the main street like the heaving curve of a massive back, all dark searching wood. Distinctly paler, thinner roots whorled around it in intricate twists. The shrine itself, though small, was natural. An odd knot in the great black root formed a hollow about as large as Chishiro's fist. Within it, the paler root had clustered and tangled upon itself like a gnarled heart that seemed, when studied, to beat.
 
-![Go-Shintai of Boundless Vigor](https://media.wizards.com/2022/images/daily/m2usnd273w.jpg)
+![Go-Shintai of Boundless Vigor](https://i.ormos.uk/10/54/10542baf15a1eed9fa936ad787a84083c63579498720597aa2751357fd7dd93f.jpg)
 
 Go-Shintai of Boundless Vigor | Art by: [Johannes Voss](https://web.archive.org/web/20220207000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Johannes%20Voss%22%5D)
 
@@ -158,7 +158,7 @@ Perhaps that had been the problem—a fundamental flaw writ into their being. Th
 
 Far Corner's trouble was the Mukotai, a Reckoner gang that had chosen to plague this otherwise quiet neighborhood. Every Reckoner family nursed its own brand of violence—poison, blade, or curse. The Mukotai prized the clever and sneak thieves, and only rarely did they decide to throw their weight around with the kind of threat that they had delivered to Far Corner.
 
-![Mukotai Ambusher](https://media.wizards.com/2022/images/daily/JJwuAS2379.jpg)
+![Mukotai Ambusher](https://i.ormos.uk/07/72/0772ad0f9c031ff16edbf4c2ae3c4f25afcecb8c4efac75298bc89a7a5428f1b.jpg)
 
 Mukotai Ambusher | Art by: [Raymond Swanland](https://web.archive.org/web/20220207000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Raymond%20Swanland%22%5D)
 
@@ -212,7 +212,7 @@ And at their fore, a lumbering beast that moved with sudden speed and terrible i
 
 "Far Corner—we know you didn't run," the toad-rider called. His voice, though lazy, cut the night with its sneer. "We know you're hiding. But the Mukotai aren't monsters. This is your last chance. Get out, or you'll wish you had."
 
-![Tatsunari, Toad Rider](https://media.wizards.com/2022/images/daily/Mm22iusdnn.jpg)
+![Tatsunari, Toad Rider](https://i.ormos.uk/6c/c6/6cc66d1035b7aaf1f6ed97bdf6f0437aa3d7376d8affadc8df20be6f5bfc8d50.jpg)
 
 Tatsunari, Toad Rider | Art by: [Justine Cruz](https://web.archive.org/web/20220207000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Justine%20Cruz%22%5D)
 
@@ -484,7 +484,7 @@ There in the center of the street rose great Kaima, betrayal and hate coalesced 
 
 One look was all they needed to know: He was the kami who had come to them so suddenly through the earth, who they had tried to nurture with their love and attention—but this had not been enough to calm his brewing rage. He meant to kill them all.
 
-![Kaima, the Fractured Calm](https://media.wizards.com/2022/images/daily/wen2sdfWEs.jpg)
+![Kaima, the Fractured Calm](https://i.ormos.uk/30/d7/30d7da23cc870f9fdfad62b1f9f34c1f643af66bd7e7f065a9b2e5e32463592d.jpg)
 
 Kaima, the Fractured Calm | Art by: [Filip Burburan](https://web.archive.org/web/20220207000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Filip%20Burburan%22%5D)
 

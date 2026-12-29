@@ -61,7 +61,7 @@ render_recovery:
 ---
 Ken Yukuhiro is someone who is known to play with interesting combo decks. He has a penchant for running around with small creatures that generate value when they die, accompanying sacrifice outlets, some form of recursion and preferably an infinite (or at least a largely finite) loop, such as the product that brought him to the Top 4 at Pro Tour Avacyn Restored.
 
-![](http://media.wizards.com/2016/events/gptok16/gpTokyo2016_Day1_DeckTechPTAVRYukuhiro.jpg)  
+![](https://i.ormos.uk/35/c7/35c724cfd2d7e94fbbad7151799e54702321ebdaeb388a1edde96df7e3681252.jpg)\
 *Ken Yukuhiro, Top 8 at Pro Tour Avacyn Restored in Barcelona.*
 
 <section class="archive-deck" data-deck id="ken_yukuhiros_frites_reanimator">
@@ -213,7 +213,7 @@ Sorry about the rambling, I'm about to cut to the chase very soon.
 
 Based on Yukuhiro's track record, who seems to love playing "Aristocrats-styled" decks across any format, it was hard to believe that he wouldn't instantly fall in love with the Black-Green version popularized by Luis Scott-Vargas at Pro Tour *Shadows over Innistrad*.
 
-![](http://media.wizards.com/2016/events/gptok16/gpTokyo2016_Day1_DeckTechYukuhiro.jpg)  
+![](https://i.ormos.uk/13/ee/13ee6ddd5f1f62737f13fa4ad6ceda3f71d47fa61440628b559f62ceef563931.jpg)\
 *Yukuhiro modifies the Black-Green Aristocrats deck to combat the metagame.*
 
 "When I saw the list, I built the deck immediately and goldfished it for a bit. I found that it is probably the most powerful deck right now. It has a lot of explosive starts, powerful end game and also a combo kill element. The only problem I have is against the dreaded [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalitas%2C+Traitor+of+Ghet)."
@@ -232,7 +232,7 @@ However, Yukuhiro makes up for said shortcoming with the full set of [Ultimate P
 
 [![](https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg)](https://web.archive.org/web/20160507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
 
-![](http://media.wizards.com/2016/events/gptok16/gpTokyo2016_Day1_Yasooka.jpg)  
+![](https://i.ormos.uk/c5/1d/c51d2cd0ce77e8e5c4ee76833c783804099e443d2f4996ef6a4b7b765c175cdf.jpg)\
 *Shota Yasooka*
 
 Addressing the Blue splash, he credits Shota Yasooka for suggesting the pair of [Dragonlord Silumgar](https://web.archive.org/web/20160507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Silumgar), which he thinks are great in the current climate. But of course, Yasooka cannot resist playing with Blue and Black cards, so it could be a biased conjecture. Also, unexpectedly he is on Esper Control, which he insists that we call it "Dromar Control". Not gonna happen, Yasooka-san. Anyway, having the third color provides access to a pair of [Negate](https://web.archive.org/web/20160507000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)s in the sideboard, protection against sweepers that are becoming prevalent.

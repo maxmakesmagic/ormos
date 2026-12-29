@@ -185,7 +185,7 @@ As Petr sent this one in, I'll let him share what he had to say about it:
 
 > I have had an obsession with Lhurgoyf since the dawn of the Ice Age, and have built many different Lhurgoyf decks over the years: Natural Order decks, Jokulhaups Decks, Groundbreaker/Yavimaya Ants decks, Skullmulcher decks - you name it, I've probably done it.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf134_lhurgoyf.jpg) 
+![](https://i.ormos.uk/65/2a/652a73968549bf9920bbbc6c617999bee6dcae751b65cd546952d9e0c7e41d1e.jpg)
 
   
 
@@ -213,7 +213,7 @@ But not everything you share are deck lists and doodads. Sometimes, it's little 
 > 
 > Just last night, I was playing an Echo Mage deck in multi\[player\] against J's Ula's Temple deck, B's White Knight deck, and D's Merfolk deck. When my Lighthouse Chronologist hit the table, D forgot about multiple Honor of the Pure, multiple Knight Exemplar and a Sun Titan... the Chronologist was simply too loud. D spent all of his resources for three turns to keep my Chronologist from becoming active, while B's knights attacked him to death.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf134_canYouHearMe.jpg) 
+![](https://i.ormos.uk/c1/94/c1941c45389466995452056ff50a212f17002b8017f3061609a80a1b67e315f9.jpg)
 
   
 
@@ -229,7 +229,7 @@ Sometimes, messages and communication gets a little mixed up. However, this is a
 
 Let's start with the easy stuff: awesome stuff is *awesome*. The pizazz of Jace, the Mind Sculptor or Sword of Feast and Famine is nigh untouchable. They're one-of-a-kind cards that do one-of-a-kind things. Let's look at another, Sundering Titan.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf134_titan.jpg) 
+![](https://i.ormos.uk/c8/da/c8da2ca376fa8d013372f7c5f6e2c71a286112aeeba82b32b37bfbf26b83b04f.jpg)
 
   
 
@@ -257,7 +257,7 @@ They get blown up too.
 
 While you may be quite thrilled with using a Tinker to slip a Blightsteel Colossus onto the battlefield some of your fellow players will probably be more than disapproving. Path to Exile, Fleshbag Marauder, Final Judgment, Into the Core, and other spells that neatly tuck the Phyrexian weapon away are bound to show up. Perhaps these won't appear every time, but they certainly will at some point.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf134_blight.jpg) 
+![](https://i.ormos.uk/f4/d8/f4d8ffeecfc347ae44fb1a881105ecb9fc1d3aae89dd53fddbe739ed855d39b3.jpg)
 
   
 
@@ -275,7 +275,7 @@ And what if we're on the other side of this coin, grappling with the echoing bla
 
 For starters, grab your towel and *don't panic*.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf134_panic.jpg) 
+![](https://i.ormos.uk/0d/fb/0dfb15db650ed6af951c08270009937b1c1ca43e987b3fc2fdfd2a2931db472f.jpg)
 
   
 
@@ -299,13 +299,13 @@ Being honestly unafraid, and accepting that disappointment will pop up as much a
 
 It isn't that being an emotionless android is the only way to play **Magic**, but separating the excitement of what you want to play from the reality that not everything goes to plan is important. When I play Gaea's Cradle or Sword of Feast and Famine I get a little pulse boost from the thrill of sweet stuff. Those cards are a total blast to play with!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf134_2Cards1.jpg) 
+![](https://i.ormos.uk/dc/82/dc829ffb98896ac8d7a7b8ce468f7e29deb57919256cc7ac8d4c762761f21d2c.jpg)
 
   
 
 But I also don't fault the next player who rips out a Strip Mine and sends the Cradle packing, or the Naturalize in the middle of combat on my favorite new Equipment. I plan to use my best stuff and get a kick out of while I'm doing so, but accept the idea of an end to the shenanigans.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf134_2Cards2.jpg) 
+![](https://i.ormos.uk/bd/9f/bd9fc911eb2ed8a359ffdd5b6bf971424e917c2db1c8810db1bb240503c0af38.jpg)
 
   
 

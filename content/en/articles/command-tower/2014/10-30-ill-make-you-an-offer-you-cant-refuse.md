@@ -62,7 +62,7 @@ I love using creatures in Commander. Give me [Reclamation Sage](https://web.arch
 
 But that doesn't mean I don't find a few kinks in my creature plans either.
 
-![](http://media.wizards.com/2014/images/daily/1dslk;fjue3_ct20141030.jpg)
+![](https://i.ormos.uk/57/d5/57d5030bafaba1fdea00ae1eb2806599a0c676f2be28f0baef55b93bb51e6dfc.jpg)
 
 [Swiftfoot Boots](https://web.archive.org/web/20141030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swiftfoot+Boots) | Art by [Svetlin Velinov](https://web.archive.org/web/20141030000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Svetlin%20Velinov%22])
 

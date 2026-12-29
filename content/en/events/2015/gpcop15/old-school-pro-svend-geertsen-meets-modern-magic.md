@@ -63,7 +63,7 @@ Modern is comprised of approximately the last twelve years of *Magic*, so it's a
 
 Roughly fifteen years ago, he was a well-known Danish *Magic* pro. He gained fame by finishing in the Top 4 of the 1997 World Championships with his Mono-Green Stompy deck, and over the course of five years of high-level *Magic*, he racked up four Pro Tour Top 8 appearances.
 
-![](http://media.wizards.com/2015/events/gpcop15/COP15_geertsen1.jpg)  
+![](https://i.ormos.uk/71/44/714406824a1ab754df83b87ce92ee6bb3344cfbb7caf7403a2a4c79913a864b3.jpg)\
 *Svend Geertsen* 
 
 # What Happened Since Then?
@@ -213,7 +213,7 @@ Did you have to read some of the cards? Unless you were already playing eighteen
 
 So if you caught Geertsen's on-camera feature match when he picked up [Tarmogoyf](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) to read it: He wasn't trying to troll the viewers. It was literally the first time he had ever seen the card. Fortunately, many of Geertsen's opponents were happy to tell him what their cards did. And in case you're wondering: it's always perfectly okay to read what an opponent's card does if you are not familiar with it, provided you do so in a timely fashion.
 
-![](http://media.wizards.com/2015/events/gpcop15/COP15_geertsen2.jpg)  
+![](https://i.ormos.uk/66/d5/66d50080f3e0de46212f64fcb932782f5f63430523828d28c38b6c0b18284e67.jpg)\
 *Geertsen also had to read [Scavenging Ooze](https://web.archive.org/web/20150621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze). It turned out to be very effective against his Burn deck ...* 
 
 # How Did His Tournament Go?

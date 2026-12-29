@@ -106,7 +106,7 @@ Yeah, ten mana is not going to be a problem. I have already seen some Twitter-ch
 
 In Commander, players are looking to do big things and often find themselves tapping out during their turn to play giant monsters or kill giant monsters other players have tapped out to play on previous turns. It is not going to be difficult to find a window where everyone is tapped low having expended their resources in flurry of big plays, and then have Jin-Gitaxias come crashing through the wall next to that window.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw140_jin.jpg)
+![](https://i.ormos.uk/d4/a0/d4a00dc319ba470373b48cc44c20062c359aef758af8a28dbf668140271409c6.jpg)
 
 [Jin-Gitaxias, Core Augur](https://web.archive.org/web/20110429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jin-Gitaxias%2C+Core+Augur) | Illustration by [Eric Deschamps](https://web.archive.org/web/20110429000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Eric+Deschamps%22%5D)
 

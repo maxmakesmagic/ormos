@@ -63,32 +63,32 @@ render_recovery: []
 ---
 # ***What *Fate Reforged* Card Are You Most Excited About?***
 
-![](http://media.wizards.com/2015/events/gpshi15/qqFloch.jpg)  
+![](https://i.ormos.uk/71/2d/712dc315765a117c741463fb04f7386fdc0dfa31913ecb8d337f37156c115063.jpg)\
 **Ivan Floch:** Obviously Crux of Fate, it goes right into the deck I want to play!
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpshi15/qqLee.jpg)  
+![](https://i.ormos.uk/1b/70/1b709ebf270f1474db383c68fdc2401dcd93fd3c0840e3f0ae3a7f21c4e9fec7.jpg)\
 **Lee Shi Tian:** Monastery Mentor. That card is going to do a lot of damage.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpshi15/qqIchikawa.jpg)  
+![](https://i.ormos.uk/9c/09/9c09e6bbeaa16c18bbcbff217b506fae5058a7ad9b842d9575f7f961d9cf05a2.jpg)\
 **Yuuki Ichikawa:** Whisperwood Elemental. I love green fatties.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpshi15/qqYasooka.jpg)  
+![](https://i.ormos.uk/65/59/6559810900cffe764a5fdd0b617c32c23dddf5f0de208ad39e26748c56f3ee72.jpg)\
 **Shota Yasooka:** I haven’t had a chance to look at it much, but I like Palace Siege a lot.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpshi15/qqNam.jpg)  
+![](https://i.ormos.uk/29/77/2977e504b980d03fa38f7e7835202a92b2832ac13c9a06e57c3f7b0431271d55.jpg)\
 **Nam Sung Wook:** Temporal Trespass, the new Time Walk. I think it will be good in a lot of formats.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpshi15/qqWatanabe.jpg)  
+![](https://i.ormos.uk/ac/27/ac27e1317d81a17c4d4f69280f677b4042b0bdad61ad50cc15b4af4cf99e800d.jpg)\
 **Yuuya Watanabe:** Naturally, Monsastery Mentor, since it goes right in my deck! I’ve been calling this card “Overpowered,” and I think people will build lots of decks with it.
 
 *   [Complete coverage of Grand Prix Shizuoka](https://web.archive.org/web/20150110000000/https://magic.wizards.com/node/326306)

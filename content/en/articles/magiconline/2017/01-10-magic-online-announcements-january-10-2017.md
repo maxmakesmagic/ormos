@@ -164,11 +164,11 @@ Account | Windows 10 users can now change the save location for draft logs.
 
 In addition to these changes, during Wednesday's update, *Magic Online* is adding a new option to the Collection scene to improve adding items with large quantities to your trade binders: "Add More to Active Trade Binder."
 
-![](http://media.wizards.com/2016/images/daily/MTGO20170110_Binder01.jpg)
+![](https://i.ormos.uk/22/d3/22d30e334fe2d054bec8530fbfbeffc56feebc7dcfd3ca506633af245bd8f202.jpg)
 
 This option, found in the right-click context menu on items in your Collection, lets you select the number of items you want to your active trade binder, rather than being limited to one item at a time or all items. After you select the Add More option, a dialog will open defaulted to all of that item, but you can edit the quantity you want to add, either by using the up and down arrows or typing in a number in the quantity field. This feature will be most useful for managing those high quantity items, like Event Tickets or common cards accumulated through drafting.
 
-![](http://media.wizards.com/2016/images/daily/MTGO20170110_Binder02.jpg)
+![](https://i.ormos.uk/7d/4a/7d4a3bcfb9e70c026653980d89354e4c639624cdf2d66025b6636b14026cead7.jpg)
 
 [Top](#top)
 

@@ -60,7 +60,7 @@ archive_source:
   sha256: 1e394de9101fd1d766a0ff5337676c427ff8f9f789cb562fe0b8545bc67eceb0
 render_recovery: []
 ---
-![Apples carved to look like skulls with the text, Artifacts across the Multiverse, Remix Draft, April 2–15](https://media.wizards.com/2024/images/daily/Remix%20Draft_1920x1080_Static_EN.webp) 
+![Apples carved to look like skulls with the text, Artifacts across the Multiverse, Remix Draft, April 2–15](https://i.ormos.uk/6b/b5/6bb524793d2b185d766394d76f7e8b5ae0b66e9a82c4f1e1b4b5138dbc133915.webp)
 
 Hello! My name is Zach Barash, a digital events product manager on the *MTG Arena* team. I am thrilled to be back on the internet writing about *Magic: The Gathering* and absolutely stoked to announce a brand-new Limited event coming soon to a *MTG Arena* client near you, Remix Draft: Artifacts!
 
@@ -127,7 +127,7 @@ Renegade Map
 
 Every color pair in Remix Draft: Artifacts utilizes some element of artifacts. Some are more linear than others, some are better at splashing than others (remember, there's an artifact dual land in every pack), and some are less all-in on artifacts.
 
-### ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png) ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)
+### ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png) ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)
 
 All-in Artifacts
 
@@ -135,7 +135,7 @@ Chrome CourierGearseeker Serpent
 
 Play as many artifacts as you can, then use creatures like Gearseeker Serpent, Eye of Malcator, and Myr Enforcer to win on the ground. Or, play lots of colors, slow the game down on the ground, and win in the air with flying creatures.
 
-### ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png) ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png)
+### ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png) ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png)
 
 Go Big Control
 
@@ -143,7 +143,7 @@ Reverse EngineerTezzeret's Touch
 
 Combine removal and card draw to disrupt your opponent's plays. Once you've stabilized, win by landing a devastating play, like Tezzeret's Touch on Mistvault Bridge.
 
-### ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png) ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png)
+### ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png) ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png)
 
 Artifact Sacrifice
 
@@ -151,7 +151,7 @@ Junkyard GeniusIchor Wellspring
 
 Black and red both love artifacts, particularly putting them in the graveyard! Sacrifice your Ichor Wellspring to Voltage Surge or Candy Grapple, or even better, "borrow" your opponents' permanents and sacrifice them. Win the game by blowing up everything on the battlefield.
 
-### ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png) ![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)
+### ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png) ![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)
 
 Modified Midrange
 
@@ -159,7 +159,7 @@ Invigorating Hot SpringWalking Skyscraper
 
 To put it simply, *SMASH*. Your creatures are bigger than everyone else's, more resilient to artifact destruction, and many of them come with attached equipment and +1/+1 counters. Use those Modifications to keep your opponent off balance and use your removal to stop anyone and anything that gets in your way.
 
-### ![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png) ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png)
+### ![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png) ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png)
 
 +1/+1 Counters
 
@@ -167,7 +167,7 @@ Arcbound MouserCourage in Crisis
 
 Go wide, go tall, or better yet, do both! Fill your board with creatures, and then let them naturally grow in size thanks to modular or proliferate to build armies fast.
 
-### ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png) ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png)
+### ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png) ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png)
 
 Attrition Sacrifice
 
@@ -175,7 +175,7 @@ Bartolomé del PresidioBlood Fountain
 
 White has modular creatures that help your team even when they go to the graveyard, and black is great at putting creatures in the graveyard and pulling them out again. Combine them to accumulate value over time and win the long game.
 
-### ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png) ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png)
+### ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png) ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png)
 
 Pirate Artifact Aggro
 
@@ -183,7 +183,7 @@ Goblin Tomb RaiderWaylaying Pirates
 
 Play cheap artifacts, cheap pirates, and win the game before your opponent can set up their defenses.
 
-### ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png) ![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)
+### ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png) ![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)
 
 Food Midrange
 
@@ -191,7 +191,7 @@ Greta, Sweettooth ScourgeFierce Witchstalker
 
 Artifact tokens have oodles of synergy: as a token for Woodland Champion, as sacrifice fodder for Deadly Dispute, as fuel for Trail of Crumbs, when discounting Fen Hauler, or just when gaining you life.
 
-### ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png) ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png)
+### ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png) ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png)
 
 Modified Aggro
 
@@ -199,7 +199,7 @@ Arcbound ShikariBladehold War-Whip
 
 Most of your creatures naturally come with modular +1/+1 counters or attached equipment. You can go wide with On the Job and Ambitious Assault, or grind value by moving around +1/+1 counters and equipment.
 
-### ![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png) ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)
+### ![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png) ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)
 
 Clue Control
 

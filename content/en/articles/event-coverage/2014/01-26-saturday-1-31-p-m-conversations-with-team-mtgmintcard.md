@@ -54,7 +54,7 @@ Chapman and Hao-Shan: It started informally really. There are a few of us from A
 
 Outside of the core team, we also test with and exchange ideas with other Pros like Ari Lax, Ken Yukuhiro, Kelvin Chew, etc.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/mtgmint1.jpg)
+![](https://i.ormos.uk/3d/e7/3de7a194d6d3d94c7c51b249da7bc6e10ffff9e2d3b2e0d44def5976dda35641.jpg)
 
 **The team spans a number of countries. How do you coordinate the testing across the geographic distance?**
 
@@ -66,7 +66,7 @@ To be honest, we do less testing for Grand Prix. Testing for Pro Tours is a lot 
 
 Shi Tian: The Heroic archetype seems to have received a boost with more Heroic creatures and Auras. WR should become more viable as a result and the format would become a little faster.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/mtgmint2.jpg)
+![](https://i.ormos.uk/1f/99/1f9915fb7a48cd2781c0a247ce2fa2740eef07dbc66cdacba908a7e6d7f77a03.jpg)
 
 **Any particular commons and uncommons catch your eye?**
 

@@ -104,7 +104,7 @@ Welcome to the *Innistrad* Rules Quiz, where players like you get to show off yo
 
 **You control three Walking Corpses and a Gutter Grime with no slime counters on it. Your opponent casts Blasphemous Act. What happens?** 
 
-![](http://media.wizards.com/images/magic/daily/arcana/arcana_gameState.jpg) 
+![](https://i.ormos.uk/56/77/5677aee169fdaa13cabe320fc49dba6dc795c5966036ecb1037d3d74bedb508f.jpg)
 
   
 

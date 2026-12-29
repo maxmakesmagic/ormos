@@ -56,7 +56,7 @@ It was a special scene during Saturday morning's seat all players, as three gene
 
 “It was actually Malcolm that got us all started. He used to play Pokemon with his friends at school, but they weren't really playing the game so much as collecting the cards. Then he found out about this game called Magic and he wanted to learn how to play it. I went out and bought a 2-Player starter, and it was pretty complicated so I called up my dad who's been playing games his whole life, from boardgames to chess to help me out. Took us a few days and a lot of phone calls to the store to figure out what we were doing, but by the time we did we were hooked.”
 
-![](http://media.wizards.com/2015/events/gpqc15/gpqc15_three-generations.jpg)  
+![](https://i.ormos.uk/22/e1/22e18a075425f24d0690c2bc95e7bbdec93172daddbeee15ab9156eef089cf63.jpg)\
 *Thomas, Malcolm, and Robert Wagenhoffer*
 
 They succeeded as instructors. Malcolm picked up the game quickly, and soon all three were attending Friday Night Magic at their local shop.

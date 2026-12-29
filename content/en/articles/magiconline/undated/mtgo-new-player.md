@@ -76,7 +76,7 @@ You can find a link to this page in the *Magic Online* client by selecting the H
 
 ## Home Scene
 
-![](https://media.wizards.com/2019/images/daily/Sample%20Home.png)
+![](https://i.ormos.uk/c1/a4/c1a4f66c2955fe90fbb436c02f1a5fe80055674eb5cdec17c03cf9365031d311.png)
 
 The Home Scene is your landing page and provides current at-a-glance information.
 
@@ -93,17 +93,17 @@ The Home Scene is your landing page and provides current at-a-glance information
 
 You build decks in *Magic Online* in the **Collection** tab. The Collection tab shows you the number of cards in your collection. Those cards are displayed in the top of the screen. Your deck will display in the bottom of your view.
 
-![](https://media.wizards.com/2018/mtgo/new/Collection.png)
+![](https://i.ormos.uk/5a/0f/5a0faba61df577e5a5ff2c71ade758b888f75344baee0f0de3113a9160e64f7a.png)
 
 To get started, click the **Add Deck** icon in the bottom left of the screen.
 
-![](https://media.wizards.com/2018/mtgo/new/AddDeck.png)
+![](https://i.ormos.uk/61/29/6129d5c56828f2649643b4149e3afef1f7977324ac575109c7d943e957f074a1.png)
 
 A new window will open and ask you to choose a name for the deck and select the [format](https://web.archive.org/web/20220901124918/https://magic.wizards.com/en/game-info/gameplay/rules-and-formats/formats) you want to build your deck for. Once you've done that, click OK.
 
 A large set of filters are on the left of the view and will help you find subsets of cards in your collection to add to your deck. Usually, the first filter you want to choose is the Format filter – this will automatically hide cards that are not legal in the format you want to build your deck.
 
-![](https://media.wizards.com/2018/mtgo/new/Standard.png)
+![](https://i.ormos.uk/7b/34/7b3497d672a5cd2f5c7a5009d42a31b8a1c60773d6d9fc097c42996a846ba208.png)
 
 After that – the choice is up to you! You can filter by Set, Color, Type, Subtype, Converted Mana Cost, Power, Toughness, or Rarity. You can select multiple filters at a time. Maybe you want to build a mono-blue deck filled with 2-mana Wizards? The filters will help you do that.
 
@@ -111,11 +111,11 @@ After that – the choice is up to you! You can filter by Set, Color, Type, Subt
 
 To add a card in your collection to your deck, just double click on that card. Or if you want to add multiple copies of a card at once, you can right-click on that card and select “Add 4 to deck.” (if you have less than 4 copies of that card, this option will display accordingly).
 
-![](https://media.wizards.com/2018/mtgo/new/TidebinderMage.png)
+![](https://i.ormos.uk/f1/bc/f1bc64179711488336210a885dd7675667b7dd757d53e9d71c64f9cadf828456.png)
 
 You can also sort your deck as you are building it to make it easier to see. Select the Sort option in the title bar of the deck that separates the cards in your collection from the card in your deck, then choose the sort you want to use – typically, “Sort by Converted Mana Cost” is best.
 
-![](https://media.wizards.com/2018/mtgo/new/CMC.png)
+![](https://i.ormos.uk/e5/f6/e5f651d88860faa4041f43335aec186638dc9f1ca53b94cddd39e57ecd259c75.png)
 
 *Magic Online* automatically saves your deck when you leave the Collection scene. So as soon as you're done building your deck – head to the Play Lobby and start battling!
 
@@ -125,7 +125,7 @@ You can also sort your deck as you are building it to make it easier to see. Sel
 
 After you've built your deck, click the Constructed button at the top of the screen, then the Format that matches your deck (if you're just using the cards that came with your account, select Standard), then Standard Open Play. Available games will be displayed in the center of the scene. Either select a match to join or click the Join button to get matched with another player.
 
-![](https://media.wizards.com/2019/images/daily/Finding%20A%20Game.png)
+![](https://i.ormos.uk/0a/ba/0abaf59eaa7b9a02868d05294c2f45aa4abab257273344f0088a0e4bd2dce520.png)
 
 Open Play matches are single-game matches. If you're ready to step up the competition, the Tournament Practice area features Best-of-Three matches.
 
@@ -133,7 +133,7 @@ Open Play matches are single-game matches. If you're ready to step up the compet
 
 The Duel Scene is where the games of *Magic Online* take place. Player information can be found on the left side of the screen. The battlefield is in the center of the screen and your hand is be found below the battlefield.
 
-![](https://media.wizards.com/2018/mtgo/new/DuelScene.png)
+![](https://i.ormos.uk/ec/c0/ecc0615d5f6ee62dea9e9e88b7e33c58baef68a650ec4556d07f64fa21804ebf.png)
 
 Hovering over cards or right-clicking on them will display a more thorough description, and right-clicking will also often open context menus to allow further interaction. As you need them, various game zones will open to allow you to take actions. You can find more about playing matches in the Basic Client section.
 

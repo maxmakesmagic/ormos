@@ -67,7 +67,7 @@ Creative has created a world and a number of characters they want to show off, a
 
 Because legendaries and planeswalkers have art that shows off the character as more than just their exact power, toughness, and abilities, they allow the most flexibility for late design changes and usually aren't the most important part of the design handoff to development. Design does what it can to try and show who the characters are and come up with new and unique suites of abilities, but it is on development to make sure that the gameplay of these cards lives up to their promise.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DTK_Dragonlord-Atarka.jpg)
+![](https://i.ormos.uk/71/c6/71c64eac606b3d826715cb57b379f104961067fbb3099d081973e8a9bb244b33.jpg)
 
 [Dragonlord Atarka](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka) | Art by [Karl Kopinski](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karl+Kopinski%22%5d)
 
@@ -87,7 +87,7 @@ Now, that isn't totally fair. There were some cards in *Legends* that were inter
 
 When *Magic* wanted to try and move story more into the forefront, we began with the multi-year arc of the *Weatherlight* Saga and had some pretty good legendary successes with [Squee](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370461), [Ertai](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=5146), and [Hanna](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=25977). At the same time, we failed the most egregiously with the main character, [Gerrard Capashen](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gerrard+Capashen)—a creature who should have lived up to his epic status, but instead was relegated to junk binders forever. And this is the challenge of making a legendary. We have found that time and time again, players have a very hard time separating characters from the cards. It turns out that a powerful and fun legendary will help player really care about the character, while giving them a boring and weak card turns them away. We hope to do better justice to [Gerrard Capashen](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gerrard+Capashen)s and [Emmara Tandris](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=368944)es in the future.
 
-![](http://media.wizards.com/2015/images/daily/cardart_JUDGE_Hanna-Ships-Navigator.jpg)
+![](https://i.ormos.uk/9b/49/9b49f65042e8755e0ec7df592c767fab18fa254538d8cdb5e786c8447d475164.jpg)
 
 [Hanna, Ship's Navigator](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hanna%2C+Ship%27s+Navigator) | Art by [Terese Nielsen](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Terese+Nielsen%22%5d)
 
@@ -103,7 +103,7 @@ I guarantee you that if we had released [Gerrard Capashen](https://web.archive.o
 
 As we move into a new era of storytelling in *Magic*, we want to show not just the characters on our cards, but also the moments that matter. We'd like players who look through a set to get an idea of what the storyline is, and at least catch the big takeaways. One of the funny stories I heard about when I started at Wizards was that Mike Turian was surprised to learn *Invasion* was about an invasion. He wasn't someone who was invested in the story, and the images of Dominarians fighting Phyrexians didn't mean anything to him. I think that if in *Battle for Zendikar* we don't let even the least story-interested players know that there is a battle being fought for Zendikar between the Zendikari and the Eldrazi, then we have failed. I think if we don't let them know what our Planeswalkers are doing on the plane, we have also failed. And that's where capturing the pivotal moments in card form is important.
 
-![](http://media.wizards.com/2015/images/daily/cardart_EX_Mind-Over_Matter.jpg)
+![](https://i.ormos.uk/25/4c/254c979e3cd9dd0615f1fc4a866867113da607663957991550c0bdd51384b497.jpg)
 
 [Mind Over Matter](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Over+Matter) | Art by [Keith Parkinson](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Keith+Parkinson%22%5d)
 
@@ -123,7 +123,7 @@ In my mind, one of the most successful cards to do this in the pre-Modern era wa
 
 One of the challenges of a card set versus a traditional method of storytelling is that players can see the cards in any order. It's hard for us to make sure that players know that [Nissa's Revelation](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Revelation) was the moment she got her spark. That she travelled to Llorwyn afterwards, met up with Dwynen, saw an Eyeblight hunt, became horrified, and then left as [The Great Aurora](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Great+Aurora) began to change the plane. What we can do is make the cards showing off these moments individually succeed at melding story moments to mechanics, and try to leave players wanting to do more. At the same time, a player who started with the story would be very excited to see these cards upon opening up the set, because the actions they saw or read about were portrayed in a clear and accurate way.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_The-Great-Aurora.jpg)
+![](https://i.ormos.uk/dc/e5/dce5e3fa7b78311e5d3d2fee96693a52112b667ad440d41bad9b3b6bda356e64.jpg)
 
 [The Great Aurora](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Great+Aurora) | Art by [Sam Burly](https://web.archive.org/web/20150821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Sam+Burley%22%5d)
 

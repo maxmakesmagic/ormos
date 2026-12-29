@@ -58,7 +58,7 @@ Though the PTQ system has changed, and there is travel less often (only for larg
 
 The story could start with Chris Andres Virula, from Guatemala. If the name is familiar, it’s because as Team Captain of the Guatemalan National Team, Virula led his squad to a Top 8 finish—extremely impressive for a relatively Magic-unknown nation. But that moment wasn’t the beginning.
 
-![](http://media.wizards.com/2016/events/gpcos16/Virula-getting-in-there.jpg)  
+![](https://i.ormos.uk/dd/54/dd54839662a34a498c86be9f03f18df80236f65472900b45d661ff034a4b3e33.jpg)\
 *Virula-getting-in-there*
 
 “Guatemalan players have been dreaming to play at the competitive levels for a long time,” Virula said. “Way before we got our first PTQs or Nationals.” Though at that time there were only a handful of competitive players, their drive was extraordinary from the outset.
@@ -71,7 +71,7 @@ After winning Nationals again in 2012, Virula played his first World Magic Cup. 
 
 “The whole tournament, the entire community it was behind us!” Virula made the “rah-rah!” sounds loudly. After that finish, the floodgates opened. Anyone who follows tournament Magic isn’t surprised to see a player from a smaller country every now and then on the Pro Tour, but now the Guatemalans had four!
 
-![](http://media.wizards.com/2016/events/gpcos16/Bojorquez,-Virula,-Oro,-and-Molina.jpg)  
+![](https://i.ormos.uk/1f/bf/1fbfa5227618164ba7fe3475396b66b75397003befc6435f54798950768f1a55.jpg)\
 *Bojorquez,-Virula,-Oro,-and-Molina*
 
 At Virula’s first Pro Tour, Dragons of Tarkir, he finished 17th. “The whole time, the whole community it was cheering, ‘rah-rah,’ you know. It was great.” The Guatemalan community has just been getting better and better, and for them, all they see is up.
@@ -82,7 +82,7 @@ The multi-national Magic friendship goes back to those old PTQ days and before. 
 
 Though these four live in different countries (none of which are Costa Rica!), their Magic together—traveling, playing, the whole nine yards—truly typifies the Central American Connection. Playing together in Costa Rica, are Guatemalans, Hondurans, and Panamanians.
 
-![](http://media.wizards.com/2016/events/gpcos16/Saul-Alvarado.jpg)  
+![](https://i.ormos.uk/b9/45/b9456f1cdc65bea88defe4b5419e4244c728c2462ec52c45724c05571e415218.jpg)\
 *Saul-Alvarado*
 
 Speaking of Panamanians, Saul Alvarado is also here. Also a big Nationals competitor, Alvarado finished in the Top 8 of Grand Prix Los Angeles in 2009. He is one of the most skilled Panamanian players and has used that to help bring the community up. Even though some of the current best players are off the school in Europe, Alvarado has rallied his team to travel to Costa Rica this weekend, calling it a “trial by fire” for some of them.
@@ -97,7 +97,7 @@ Alvarado reminisced about those days, as many of the players do. “We used to t
 
 But sadly, the connections only run so deep. Just look at these old friends, Manny Donato and Carlos Pal, truly at odds, thanks to a tight race to captain the Costa Rican national team—which will be settled this weekend. This is what happens when friends are one point apart!
 
-![](http://media.wizards.com/2016/events/gpcos16/Donato-and-Pal-aren%27t-Palling-around-anymore.jpg)   
+![](https://i.ormos.uk/cb/0c/cb0c05ca4747f1080465737e5b344f2c4380d5dc9cd40d4d06c5d1c04c49d3a9.jpg) \
 *Donato-and-Pal-aren't-Palling-around-anymore*
 
 This is a reunion for some, but for Central Americans, the friendship hadn’t ended in the first place. They all are looking forward to more Grand Prix in the area, to get an excuse to see each other in person again.

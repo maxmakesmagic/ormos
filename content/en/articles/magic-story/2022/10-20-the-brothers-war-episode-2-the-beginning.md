@@ -85,7 +85,7 @@ Without any other way to keep the lights on, with winter coming, war would rage 
 
 Tawnos sank further in his chair, staring at the mound of papers and texts on his desk. The sole library collecting the knowledge of a world long gone. He looked over the old folios, rolled blueprints, notebooks, and bound sheafs; anything he could grab before the end, anything of his master's works. Against this archive of brilliance, Tawnos was a diviner. An augur, not an engineer. Worse, a weapons-maker. Tawnos clenched his fists and a deep, sinking feeling tugged at him. In his youth, his ambition drove him to soaring heights. His ego would not let him stay content as a toymaker. Now, with a dull ache he recognized that if all he had ever done was refine the work of others, he might have been less culpable for the death of the world. If he had spent his life reading the steaming organs of slaughtered bulls for gullible kings and queens, he would have done less harm.
 
-![](https://media.wizards.com/2022/images/daily/INFHJCNLTe.jpg)
+![](https://i.ormos.uk/dc/6e/dc6ec428c4dfca93e469cdcffc5cdc45a8cf978ead4b0e40fd3b3b26dc4bee53.jpg)
 
 Art by: [Matt Stewart](https://web.archive.org/web/20221020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Matt%20Stewart%22])
 
@@ -109,7 +109,7 @@ No one on the factory floor saw the fire until it was too late. It consumed Tawn
 
 The Siege of Penregon lasted a single day and by nightfall had devolved into two smaller fights: The first was the expected contest, the bloody aftermath of the Tal crusaders' failed attempt to take the city from the outside. As the sun slipped below a gray horizon, Penregon's defenders stalked out from the lone, gore-choked breach in the city walls to route the Talite infantry. The crusaders had failed to exploit their only opening; now the survivors staggered away into the night, leaving the dead behind and the wounded moaning and crawling after them. In the distance, between the large body of the march now decamping and Penregon's victorious defenders, grim horsemen in heavy armor waited with clean weapons and dark gazes turned toward the city. Rearmed civils picked their way across the tumbled stone blocks of the breach, their weapons and cores glowing with the waste heat cast by their old powerstones. Outnumbered by the machines and their human counterparts, the Talite cavalry could only watch as Penregon's defenders took prisoners and collected the dead.
 
-![](https://media.wizards.com/2022/images/daily/9RwcH1U21C.jpg)
+![](https://i.ormos.uk/31/4d/314dc7f10cb22c030bff9403a1b89893dc78f0ad24f7a71749be8443d947f766.jpg)
 
 Art by: [Ryan Pancoast](https://web.archive.org/web/20221020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Ryan%20Pancoast%22])
 
@@ -165,7 +165,7 @@ Ominous signs accumulated. One winter only a handful of years after the siege, P
 
 Inland, Penregon's scouts kept up their expeditions. Early in the wake of the Talites, they scouted for distant dangers. As the winters began to linger, scouts hunted for warmer lands. Kayla championed the scouts' task, and the people of Penregon looked to their adventures with hope. Against the cruelties of the winter, to the landlords of Penregon harbor, the granary chiefs of spring, and the shipmasters of summer, the scouts were heroes.
 
-![](https://media.wizards.com/2022/images/daily/r33EKR4Top.jpg)
+![](https://i.ormos.uk/dd/11/dd114080957842caf5b51585db3952f40dec932914dc6b1fa8c096a6e1282d12.jpg)
 
 Art by: [Sam Burley](https://web.archive.org/web/20221020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Sam%20Burley%22])
 

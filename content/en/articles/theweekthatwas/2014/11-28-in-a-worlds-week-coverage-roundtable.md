@@ -62,7 +62,7 @@ render_recovery:
 
 I just realized that 20 years ago this month I organized my first ever *Magic* tournament. There had been a couple of small tournaments around NYC but this was the first one with a big prize, judging staff, and "internet email" that you could use to register. We had several hundred people show up and learned pretty quickly about everything we did not know about running events. Just take a look at the prizes for our single-elimination event that went all the way down to third place.
 
-![](http://media.wizards.com/2014/images/daily/inline_twtw20141121.jpg)
+![](https://i.ormos.uk/d0/e8/d0e8b152f75969aa845a2139f5c8818130ce3133ce40193ede58a71cf002fce1.jpg)
 
 When you compare that long-ago event to today's tournaments, it's like comparing an old silent film to today's blockbuster IMAX extravaganzas. We didn't know if we'd even get enough turnout to run another event, much less that there was something called a [World Championship](/en/articles/feature/2004/08-23-magics-first-world-championships) that had already taken place for the game. Higher production values than what we put together in New York, but still a far cry from what Worlds looks like 20 years later.
 
@@ -70,14 +70,14 @@ As we teeter on the brink of the release of this 20th tournament anniversary blo
 
 I sat down with a small sampling of the vast army that will be bringing you the wall-to-wall coverage of this amazing event to get into what we can expect to see in terms of formats, players, and who we expect to playing on Sunday. Joining me at the table to discuss streaming the best players in the world playing *Magic* on a Tuesday (!!!) were Organized Play columnist Mike Rosenberg, Limited Information columnist Marshall Sutcliffe, primer of Prereleases Tim Willoughby, my Sunday wingman Rich Hagon; and Pro Tour Champion Simon Goertzen, who will be making his Worlds coverage debut (and carrying all our bags as is the fate of all rookie team members).
 
-![](http://media.wizards.com/2014/images/daily/coverageteam_twtw20141121.png)
+![](https://i.ormos.uk/43/82/4382e4abd9f70918662a053386c0fa58da3d508db46f6b296d5d928b356ebc9b.png)
 
 *BDM, Sutcliffe, Willoughby  
  Hagon, Goertzen, Rosenberg, Styborski* 
 
 **BDM: I know Simon will only be with us through the Swiss rounds of the World Championship, but if the rest of you got to choose only one of the two events to cover, which would it be? Personally, as much as I adore the World Championship I would opt for the excitement and fanfare that surrounds the World *Magic* Cup. Thankfully I do not have to choose.** 
 
-![](http://media.wizards.com/2014/images/daily/graphic_MTG-Worlds.png)
+![](https://i.ormos.uk/65/9d/659daade373ebec9bcb24f5be7e8ecc50adb0a0646c75f1ae095115f6d828df3.png)
 
 **Sutcliffe:** World Championship! While I love the unique aspects of the World *Magic* Cup, nothing can replace the electricity of the very best players in the world competing for the title of World Champion. So few players get to hold that title, and all of them want it.
 
@@ -111,7 +111,7 @@ I sat down with a small sampling of the vast army that will be bringing you the 
 
 **BDM: Which format (VMA, Modern, KTK, or Standard) are you most excited to see these guys play in? I remember being shocked by Reid Duke's take on the Modern format last year and I think there is room for us to be surprised in that format again this year.**
 
-![](http://media.wizards.com/2014/images/daily/cardart_militaryintelligence.jpg)
+![](https://i.ormos.uk/c1/a8/c1a83e3317f4f2b10ee90c9611b714c53f3c0ff2175b55d8e93ac4164021f4bc.jpg)
 
 [Military Intelligence](https://web.archive.org/web/20141128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Military+Intelligence) | Art by [Craig J Spearing](https://web.archive.org/web/20141128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Craig%20J%20Spearing%22])
 
@@ -159,7 +159,7 @@ I sat down with a small sampling of the vast army that will be bringing you the 
 
 **BDM: Is it just me or is there an insane level of energy at the World *Magic* Cup? It has quickly become my favorite event of the year. I love meeting the teams and seeing players like Tzu-Ching Kuo make a name for themselves.** 
 
-![](http://media.wizards.com/2014/images/daily/graphic_WorldMagicCup.png)
+![](https://i.ormos.uk/0d/a4/0da4bed9786fc0a2f5ab4c979218e941afd1ba5173e30bc6ee27e7b18d8dd5db.png)
 
 **Rosenberg:** It is, hands down, the most exciting format to watch, and also the format with the most emotion in the room. If you aren't excited to see the World *Magic* Cup in action, you're a Grinch.
 
@@ -173,7 +173,7 @@ I sat down with a small sampling of the vast army that will be bringing you the 
 
 **BDM: Team Canada seems absurd to me with a pair of PT Champions and what seems like the wind at their country's back of late on the competitive *Magic* scene. Which team are you expecting to see playing on Sunday? If you pick your home country I am going to ask for another team that you expect them to trounce in the finals. (Obviously I think Canada is going to get mauled by the US in the finals.)** 
 
-![](http://media.wizards.com/2014/images/daily/inline_teams.jpg)
+![](https://i.ormos.uk/b5/22/b5224462449c747a6fb36002259a1684fb2a26925c9b8236eac88dbfe719d05d.jpg)
 
 **Hagon:** I'd be really surprised if USA didn't make it to Sunday. Once there, I see potential threats in last year's beaten finalists Hungary, a very strong Sweden team, North American rivals Canada, and possibly Spain (whose team is full of "nearly-stars" rather than Headline Acts). For winners, though, I fancy a repeat of 2007—Nico Bohny is back for Switzerland, and their team looks rock solid.
 
@@ -191,7 +191,7 @@ Of course, the headline duo on the United States team—top ranked Owen Turtenwa
 
 **BDM: We saw some weird decks pop up last year because of the way the colors got spread out across three decks. What the heck happens in Team Unified Standard? Any guesses to how that gets split up across a team?**
 
-![](http://media.wizards.com/2014/images/daily/cardart_hordelingoutburst.jpg)
+![](https://i.ormos.uk/f4/bc/f4bc95c9829634d964f30368e6f1a0daf8dca570a6b0db53483c13a102d7b6ec.jpg)
 
 [Hordeling Outburst](https://web.archive.org/web/20141128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst) | Art by [Zoltan Boros](https://web.archive.org/web/20141128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Zoltan%20Boros%22])
 
@@ -221,7 +221,7 @@ Of course, the headline duo on the United States team—top ranked Owen Turtenwa
 
 **BDM: Give me a sleeper team.**
 
-![](http://media.wizards.com/2014/images/daily/cardart_sleep.jpg)
+![](https://i.ormos.uk/fd/0f/fd0fb6a128c46d3f1eedb1d6da86f22eef46b420ce10d16f352dec7c528466e3.jpg)
 
 [Sleep](https://web.archive.org/web/20141128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleep) | Art by [Chris Rahn](https://web.archive.org/web/20141128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Chris%20Rahn%22])
 

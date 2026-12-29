@@ -156,7 +156,7 @@ Baral's unmasked gaze snapped upward and their eyes met. Beneath the mask a mass
 
 "Your...what happened to you?"
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_h3y1ykHL3c.jpg)
+![](https://i.ormos.uk/05/3a/053a64212c8150185bf9f9c429d7757fc4622dc08cfb6c4902f73cdf15ab6625.jpg)
 
 Art by [Anthony Palumbo](https://web.archive.org/web/20160914000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Anthony%20Palumbo%22%5D)
 
@@ -178,7 +178,7 @@ Baral slammed the grating shut with a force that sent Pia reeling backward. Cold
 
 * * *
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_ZTDJyldtW5.jpg)
+![](https://i.ormos.uk/c8/61/c8611833be162ec37165dc8fbc79bd615163a1a9c551b018339a875a2a82d603.jpg)
 
 Art by [Tyler Jacobson](https://web.archive.org/web/20160914000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Tyler%20Jacobson%22%5D)
 
@@ -204,7 +204,7 @@ Pia stared blankly at her.
 
 "I'm sure I can! I mean, I was sure?" Tamni shuffled her feet, embarrassed. "I might've...exaggerated my experience to get here."
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_1RcS9iYvmv.jpg)
+![](https://i.ormos.uk/49/21/4921faa6f765f335ca63b5642e860a57e8df5412dcfb4066d28ed9223ecf4839.jpg)
 
 Art by [Ryan Pancoast](https://web.archive.org/web/20160914000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ryan%20Pancoast%22%5D)
 
@@ -248,7 +248,7 @@ Her deft hands flew over its surface with gentle pressure as the aether slowly r
 
 Pia's mind raced, her designs changing and adjusting by the second to the wild motions of the aether. Soon she had formed a center cavity, encasing a vial of aether that would power multiple rotors, then diaphanous filigree wings and fins for navigation, and finally appendages that could clutch its payload. As she completed her construction, it began to inflate and solidify from within like the wings of an insect after emerging from its chrysalis. Soon the air vibrated with the furious hum of a new thopter's wingbeats.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_1Acv1JLSZv.jpg)
+![](https://i.ormos.uk/47/54/4754d39eafb817e54a31b7adb50d64cfb15490fd1576dae966ff75ca1bf3b08a.jpg)
 
 Art by [Svetlin Velinov](https://web.archive.org/web/20160914000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Svetlin%20Velinov%22%5D)
 
@@ -310,7 +310,7 @@ Pia nodded at her rooftop companions.
 
 The others grinned and nodded back at her, exchanging embraces and congratulations as they departed. They scampered down the sides of the tower, though not before leaving their mark.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_jpeWqyH5FY.jpg)
+![](https://i.ormos.uk/4f/3f/4f3f17584e5e0f5849f719e12d8324babacd2b611b7b1b4296444e37eb045692.jpg)
 
 Art by [Viktor Titov](https://web.archive.org/web/20160914000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Viktor%20Titov%22%5D)
 
@@ -390,7 +390,7 @@ Unfazed, Tezzeret gestured the Consulate soldiers forward, his face lit with a f
 
 "Whatever you see fit," Tezzeret said impatiently. "Now, as for the others..."
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_w3IlKxF7vV.jpg)
+![](https://i.ormos.uk/92/37/923721c9930ec17e9a65c7d39068c05024658aa81bad728513c41ae94fcb6253.jpg)
 
 Art by [Tyler Jacobson](https://web.archive.org/web/20160914000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Tyler%20Jacobson%22%5D)
 
@@ -406,7 +406,7 @@ Through the wall of soldiers, Pia heard the pale woman shout to Chandra: "They h
 
 Pia let herself go limp as she watched the spires of the Weldfast, the renegades that had become her new family, and the daughter she had thought she'd lost all disappear from view.
 
-![](http://media.wizards.com/2016/images/daily/story4r7_ELufmIUhS0.jpg)
+![](https://i.ormos.uk/1d/e1/1de17236a7e9467d3d394b9d19bf1245b499d658b2dc003c2cc8b50efee66827.jpg)
 
 Art by [Tyler Jacobson](https://web.archive.org/web/20160914000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Tyler%20Jacobson%22%5D)
 
@@ -472,7 +472,7 @@ The robed woman pulled an elaborately embroidered handkerchief from around her p
 
 Chandra looked up into a face that she now recognized. "Mrs. Pashiri?"
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_DoHwfVnZKL.jpg)
+![](https://i.ormos.uk/20/e9/20e9f0cf6dff4f934ede6581b37593ebc33a4165aafcc4cfa234c35d60c0a364.jpg)
 
 Art by [Magali Villeneuve](https://web.archive.org/web/20160914000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Magali%20Villeneuve%22%5D)
 

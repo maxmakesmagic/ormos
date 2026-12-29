@@ -58,13 +58,13 @@ Hometown hero and former Rookie of the Year Felipe Tapia Becerra is probably the
 
 This is your classic Speed vs Inevitability match. Becerra's deck revolves around [Whip of Erebos](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos), and if he manages to get that online, the lifegain will be almost impossible for Castillejo's deck to overcome. It also features a lot of cumulative advantage from cards like Satyr wayfinder, [Courser of Kruphix](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) and [Eidolon of Blossoms](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+Blossoms), giving it a stranglehold on the long game. Fortunately for Castillejo, the Boss Red deck is geared towards winning within the first five turns. Packed with one-drops and cards to disable blockers, it hopes to overwhelm the opponent early and finish things with burn.
 
-![](http://media.wizards.com/2014/events/gpsan14/Feature-Match-Area.jpg)
+![](https://i.ormos.uk/71/a3/71a3a1bb9b0aeb11e357449bef06ab19cd6f231c6db99663d02df2f547d3bfc9.jpg)
 
 # The Games
 
 Castillejo won the roll, and after a mulligan kicked off with [Foundry Street Denizen](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foundry+Street+Denizen). Next came [Monastery Swiftspear](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) and a [Dragon Mantle](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Mantle) for the Denizen, putting Becerra to 17. Becerra had a [Satyr Wayfinder](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder) to put in the way of the Denizen, and took another three from the Swiftspear who got her own Mantle. [Frenzied Goblin](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frenzied+Goblin) made sure that blocking would be difficult.
 
-![](http://media.wizards.com/2014/events/gpsan14/Luis-Castillejo.jpg)
+![](https://i.ormos.uk/08/90/089046b5fc14150826d053dcad31e5041306e2a62de8156260d9172c90bb7e16.jpg)
 
 *Luis Castillejo*
 
@@ -76,7 +76,7 @@ That relief soon turned to confidence as [Doomwake Giant](https://web.archive.or
 
 Castillejo got to play with seven cards this game, and again came out like gangbusters. First [Foundry Street Denizen](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foundry+Street+Denizen), then Swiftspear and [Frenzied Goblin](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frenzied+Goblin). Becerra had [Satyr Wayfinder](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder) but still couldn't block. Luckily for him, Castillejo only hit for three and passed with two mana open. He summoned a second Wayfinder and scryed with [Temple of Malady](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Malady).
 
-![](http://media.wizards.com/2014/events/gpsan14/Becerra-opening-hand.jpg)
+![](https://i.ormos.uk/96/e3/96e3c99b31296965c39a1ddc68c08c2ee277182cc4f1816ed5160cf5bedb6cf1.jpg)
 
 *Felipe Tapia Becerra*
 

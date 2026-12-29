@@ -74,7 +74,7 @@ Utter-Leyton and his aggressive red creatures raced ahead in the first two games
 
 Utter-Leyton lost the third game, where the destruction of his creatures from multiple copies was too much to recover from. "It's all about mitigating how much damage it's going to do to you," Utter-Leyton explained. "But if you play around it too much they'll punish you with their long game. [Jace, Architect of Thought](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought) in particular will punish you the most."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/qf_shrout_leyton.jpg)  
+![](https://i.ormos.uk/73/16/7316b4bb936ab05692855bc1ae798cc9e8b08a96b17475623753ca06144b3bb0.jpg)\
 *Andrew Shrout was rushed out by Josh Utter-Leyton's brutal Boros Blitz deck in the Quarterfinals.* 
 
  
@@ -87,7 +87,7 @@ Shrout was playing in his first Pro Tour Top 8. In fact, this was his first Pro 
 
 Utter-Leyton had locked up 2013 Player of the Year with his Top 8 appearance, overtaking season Professional Points leader Yuuya Watanabe. Piloting one of the two aggressive decks of the day, Utter-Leyton felt that "It's a favorable matchup. Not extremely favorable, but definitely in my favor."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/qf_leyton.jpg)  
+![](https://i.ormos.uk/72/d8/72d8f87a1a2a9798351405ebd127874854448811e4591655a7aa1f8e3ef79815.jpg)\
 *[Boros Charm](https://web.archive.org/web/20130519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Charm) works on multiple levels for Utter-Leyton in this matchup.* 
 
  

@@ -56,34 +56,34 @@ render_recovery: []
 
 With a metagame as diverse as Modern, the simple question, “What Are You Playing & Why?” can yield deceptively complex answers.  I talked to many different players and got completely different responses.  Even with format pillars like [Treasure Cruise](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise), [Dig Through Time](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time), and [Siege Rhino](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino), there is still tons of play within this crazy-deep format.
 
-![](http://media.wizards.com/2015/events/gpoma15/QQ2-reid-duke.jpg)  
+![](https://i.ormos.uk/86/d1/86d1d6b7da1e57c0bd621a1818e5d68ef243482dbe67d5deafd4f211891804b6.jpg)\
 **(4) Reid Duke** – “Blue-Red Delver.  It’s got a good match-up against [Birthing Pod](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod), and [Treasure Cruise](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) is too powerful not to play with.”
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpoma15/QQ2-ari-lax-and-craig-wescoe.jpg)  
+![](https://i.ormos.uk/9d/2a/9d2a5bfa87b3786478a411db7260290af8e8babda9b1490a14cbb51f17cfc408.jpg)\
 **(10) Ari Lax** – “Domain Zoo.  It plays all the best cards, and the attrition-based decks don’t exist anymore thanks to Delver.” 
 
 **Craig Wescoe** – “Domain Zoo.  It plays [Wild Nacatl](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl)s, and that’s kinda my thing.”
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpoma15/QQ2-pat-cox.jpg)  
+![](https://i.ormos.uk/7c/5c/7c5ce7f653ab813bdd6a0982928479606717eae76cc8f1df5ba1c21ec16c0bab.jpg)\
 **Pat Cox** – “Scapeshift.  Ben S. \[Stark\] tested a lot with it.  He said it’s good against Blue-Red.”
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpoma15/QQ2-josh-utter-leyton.jpg)  
+![](https://i.ormos.uk/3e/b9/3eb9e23f86a6cc7ad57f39c0bc7205a46c6baef86545ed91309ccdbc38b120cc.jpg)\
 **(16) Josh Utter-Leyton** – “Jeskai Ascendancy with [Pyromancer Ascension](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension).  It’s really powerful and really resilient, and I think it’s the right build against Delvers.”
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpoma15/QQ2-matthias-hunt.jpg)  
+![](https://i.ormos.uk/f9/34/f93430e6c46d149113c89c8ed6169580aa906a94a2b6d0e58d7e78399f8068a6.jpg)\
 **Matthias Hunt** – “Amulet Bloom Combo.  One year later, I still love the deck.  And [Chalice of the Void](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) is real good.”
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpoma15/QQ2-nathan-holiday.jpg)  
+![](https://i.ormos.uk/83/8f/838fa99a8c0e07dc93aab4c52b2a822575ae8335d08efa02e3a9806157ee8dbe.jpg)\
 **Nathan Holiday** – “Melira Pod.  [Birthing Pod](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) is still broken and [Siege Rhino](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) is great.”
 
 *   [Complete coverage of Grand Prix Omaha](https://web.archive.org/web/20150110000000/http://magic.wizards.com/node/326341)

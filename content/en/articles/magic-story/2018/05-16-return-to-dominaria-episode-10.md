@@ -90,7 +90,7 @@ Slimefoot didn't think a whack would be good at all. Then the roar of fire came 
 
 The sound and scent of fire was alarming enough to boost Slimefoot right into the next stage of its development. It popped its partially grown stalks out of their casing and then hesitated. It wasn't developed enough to see for more than a short distance around and it couldn't tell where the fire and shouting was coming from. But this warm hull had been Slimefoot's whole life and it was afraid to leave. Instead, it started the laborious climb upward.
 
-![](https://media.wizards.com/2018/images/daily/cardart_DAR_Saproling_B.jpg)
+![](https://i.ormos.uk/03/55/0355f76d72c1cc4614c038e85c53846e11b87f0f1d5b6b0c48ac6ede7ca393b0.jpg)
 
 Saproling | Art by [Steve Prescott](https://web.archive.org/web/20180516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Steve%20Prescott%22%5D)
 
@@ -132,7 +132,7 @@ Then a voice said, "The *Weatherlight* is so much the same, and so different."
 
 *Karn*, the white star whispered. Slimefoot felt the Thran structure hum in response.
 
-![](https://media.wizards.com/2018/images/daily/cardart_DAR_Karn-Scion-of-Urza.jpg)
+![](https://i.ormos.uk/ba/26/ba26dc5f0af6b7838562ffcd4c328f6f40c05b880894abe173c9f4e5c28c611f.jpg)
 
 [Karn, Scion of Urza](https://web.archive.org/web/20180516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn%2C+Scion+of+Urza) | Art by [Chase Stone](https://web.archive.org/web/20180516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chase%20Stone%22%5D)
 
@@ -170,7 +170,7 @@ Slimefoot heard Gideon murmur, "Her capacity to lie to herself is *almost* infin
 
 Slimefoot began to seriously consider whether it should leave its safe haven. The sprouts had reached their incipient stalk phase and Slimefoot had sent the chemical signal telling them it was time to complete their transition. They uprooted their stalks and practiced walking around the chamber and climbing its walls. Slimefoot needed to use its own stalks before it slid back into a dormant phase. It was considering the problem when the door opened.
 
-![Slimefoot, the Stowaway](https://media.wizards.com/2018/images/daily/cardart_DAR_Slimefoot-the-Stowaway.jpg)
+![Slimefoot, the Stowaway](https://i.ormos.uk/ae/3f/ae3fc9e796b78524dafbaf213d5bc67b05f98ee70bfb63c9791ac4b3503f4acb.jpg)
 
 [Slimefoot, the Stowaway](https://web.archive.org/web/20180516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slimefoot%2C+the+Stowaway) | Art by [Alex Konstad](https://web.archive.org/web/20180516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Alex%20Konstad%22%5D)
 
@@ -244,7 +244,7 @@ Arvad said, "It's followed us. With the babies."
 
 "I see that." Tiana stared at Slimefoot and Slimefoot stared back.
 
-![Slimefoot, the Stowaway](https://media.wizards.com/2018/images/daily/cardart_DAR_Slimefoot-the-Stowaway.jpg)
+![Slimefoot, the Stowaway](https://i.ormos.uk/ae/3f/ae3fc9e796b78524dafbaf213d5bc67b05f98ee70bfb63c9791ac4b3503f4acb.jpg)
 
 [Slimefoot, the Stowaway](https://web.archive.org/web/20180516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slimefoot%2C+the+Stowaway) | Art by [Alex Konstad](https://web.archive.org/web/20180516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Alex%20Konstad%22%5D)
 
@@ -296,7 +296,7 @@ Slimefoot explored for a while. The winding paths of the corridors and rounded s
 
 It found an opening to a chamber and looked inside. Teferi sat on one side of the room reading a book, and on the other Gideon was sharpening a weapon. Gideon looked up at Slimefoot. Slimefoot waved a greeting. Gideon said, "Teferi."
 
-![Slimefoot, the Stowaway](https://media.wizards.com/2018/images/daily/cardart_DAR_Slimefoot-the-Stowaway.jpg)
+![Slimefoot, the Stowaway](https://i.ormos.uk/ae/3f/ae3fc9e796b78524dafbaf213d5bc67b05f98ee70bfb63c9791ac4b3503f4acb.jpg)
 
 [Slimefoot, the Stowaway](https://web.archive.org/web/20180516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slimefoot%2C+the+Stowaway) | Art by [Alex Konstad](https://web.archive.org/web/20180516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Alex%20Konstad%22%5D)
 
@@ -362,7 +362,7 @@ Slimefoot thought it was a terrible idea.
 
 Arvad seemed resigned. "No, not really, but they both say Chandra needs to find her true self, and that seems to involve a lot of fire."
 
-![Fight With Fire](https://media.wizards.com/2018/images/daily/cardart_DAR_Fight-With-Fire.jpg)
+![Fight With Fire](https://i.ormos.uk/0b/d3/0bd353e08e6c99a2bd4edcb86c688d7d219e06947627bf565c63af1139a0e682.jpg)
 
 [Fight with Fire](https://web.archive.org/web/20180516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fight+with+Fire) | Art by [Yongjae Choi](https://web.archive.org/web/20180516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Yongjae%20Choi%22%5D)
 
@@ -418,7 +418,7 @@ Chandra grinned. "Is that why you didn't give up on me?"
 
 Jaya sighed. "Let's say I don't like unfinished business." She shrugged a little. "You don't know yourself yet, so you don't think things through. The way you helped Multani showed me that you just might have some idea of how to get in touch with your true self." She looked down at Chandra again, her face serious. "If you know what you really want, you don't make mistakes."
 
-![Deadlock Trap](https://media.wizards.com/2016/images/daily/cardart_KLD_Deadlock-Trap.jpg)
+![Deadlock Trap](https://i.ormos.uk/db/19/db1950e56a6e8716eaf4e3c7d8651ae7add64bdc147a358636c9231266cfa8c8.jpg)
 
 [Deadlock Trap](https://web.archive.org/web/20180516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadlock+Trap) | Art by [Jason Rainville](https://web.archive.org/web/20180516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jason%20Rainville%22%5D)
 

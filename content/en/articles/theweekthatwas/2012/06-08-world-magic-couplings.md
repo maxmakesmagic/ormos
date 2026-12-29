@@ -89,7 +89,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](http://media.wizards.com/images/magic/daily/twtw/twtw198_wmc.jpg)
+![](https://i.ormos.uk/b5/0b/b50ba34516754cfc80b5dd7ef31dd39d448067c8d65d4e9659ee6865b3975e16.jpg)
 
 Two more pieces of the World **Magic** Cup puzzle snapped into place this past weekend as the first member of Brian Kibler's United States team and the second member of the Alexander Hayne-led Canadian squad were determined at World **Magic** Cup Qualifier events. Before we find out more about those two events I wanted to respond to some emails I have received from players all around the world asking about what it takes to be eligible to play in their local WMCQ events. You can see if you are qualified by looking at [this list](https://web.archive.org/web/20120608000000/http://archive.wizards.com/WPN/News/Article.aspx?x=2012_04_12_WMCQ).
 
@@ -105,7 +105,7 @@ The threshold of seasonal Planeswalker Points needed for eligibility in a WMCQ v
 
 There was much Twitter buzz this weekend as former Team World Champion Sam Black marched his way through the 130-person field at the WMCQ in St. Louis. As he reached the Top 8, and eventually the finals, various National Champions began comparing rosters. In the end, it was not to be and the relatively anonymous 23-year old recent graduate of University of Illinois Urbana-Champaign by the name of Alex Binek was tweeting:
 
-> ![](http://media.wizards.com/images/magic/daily/twtw/twtw198_twitter.jpg)
+> ![](https://i.ormos.uk/94/78/94784306a735b0b376faf19802d02447fc9e759d505b5dcd66a05bd555205b1d.jpg)
 > 
 > [PTQChamp](http://www.twitter.com/PTQChamp) Pumped and honored to be a member of the US National Team for the World Magic Cup! @bmkibler@Top8Games
 
@@ -113,7 +113,7 @@ There was much Twitter buzz this weekend as former Team World Champion Sam Black
 
 He had defeated Sam Black and became the latest in a long line of relatively anonymous members of the US National team. Now, plenty of those aforementioned team members have gone on to be the likes of Justin Gary, Bob Maher, Michael Jacobs, Luis Scott-Vargas, and Paul Cheon, so I figured I had better find out a little more about Mr. Binek and why he is known as [@PTQChamp](https://twitter.com/#!/PTQChamp) on Twitter.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw198_pillar.jpg)
+![](https://i.ormos.uk/d2/b2/d2b23378689f533575782a4e6a46436fe797336e4d51b4cb35206d103f78303f.jpg)
 
 [Pillarfield Ox](https://web.archive.org/web/20120608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillarfield+Ox) | Art by [Andrew Robinson](https://web.archive.org/web/20120608000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Andrew+Robinson%22%5D)
 
@@ -217,7 +217,7 @@ While Twitter was going crazy at the prospect of Sam Black joining the National 
 
 I asked Binek if he had anything to say to the US fans who find themselves putting their support behind an unproven commodity in him.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw198_cavern.jpg)
+![](https://i.ormos.uk/50/b9/50b93dbff90242c8dfedc53273617ed3316c9ca435e2738a124fadbdccce2846.jpg)
 
 [Cavern of Souls](https://web.archive.org/web/20120608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+of+Souls) | Art by [Cliff Childs](https://web.archive.org/web/20120608000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Cliff+Childs%22%5D)
 
@@ -225,7 +225,7 @@ I asked Binek if he had anything to say to the US fans who find themselves putti
 
 One of the players standing in the path of the success of the Kibler-led US team will be from their neighbors to the North—[Pro Tour *Avacyn Restored*](/en/events/2012/ptavr12/angels-carry-hayne-to-miraculous-victory) winner Alexander Hayne. The most recent edition to Hayne's team was Lucas Siow, a player who has had a decent amount of success after qualifying for his first Pro Tour during his senior year of college.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw198_siow2.jpg)
+![](https://i.ormos.uk/6b/3f/6b3f4b50b1747c3eed7297a4c75a18f23ae628ce03f0289ee354db82024c290f.jpg)
 
 "I spent pretty much the whole year traveling around the country playing **Magic**," recalled Siow. "I ended up being qualified for everything. However, after that I started attending a Ph.D. program. Trying to be competitive on the Tour and complete a Ph.D. at a top program ended up being a poor choice. My performance at both suffered. I made a few PTs—notably playing Thopter/Depths at PT Austin—but couldn't sustain success at either. So I ended up getting a Master's and moving back to Canada for my current job."
 
@@ -233,7 +233,7 @@ Once in Canada, Siow was not able to travel as much as he had in the States and 
 
 "I was very happy with my deck and thought I had an edge on the field," said Siow of his expectations for the event. "Gerry Thompson has made a career out of taking the best deck and changing ten cards to completely break a Constructed format. I have made a career out of taking Gerry's decks and tweaking five sideboard cards to win PTQs the week after. There was a PTQ the next day and I was hoping that at least the WMCQ would give me a better read on the local meta in case I guessed wrong. Turns out I had it right the first time."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw198_day.jpg)
+![](https://i.ormos.uk/fe/ad/fead21018bc3f9816d912ebabe0bd2976073ecc0f87fec87e597a2dbae297e70.jpg)
 
 [Day of Judgment](https://web.archive.org/web/20120608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment) | Art by [Vincent Proce](https://web.archive.org/web/20120608000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Vincent+Proce22%5D)
 
@@ -326,7 +326,7 @@ Siow was understandably excited to play on the National team and to play alongsi
 
 While the country's big names are leading to a resurgence in Canada, Siow reminded me that it takes a local playgroup—echoing the experience of Binek—to make sure you get to each event and stay motivated once you get there: "Recently, I also experienced a renewed hunger when I was able to find a group of guys who make tournament **Magic** and traveling awesome again. Without them I wouldn't know what decks not to play. A shoutout to Jamie, Paul, Maksym, Daniel, Omar, and Halley."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw198_floch.jpg)
+![](https://i.ormos.uk/80/ea/80ea68fe7ebd3e89de4348a15caaad4577f45b10dc6112298792830cf03c8f3d.jpg)
 
 Last week, I got to interview [Pro Tour Berlin](/en/events/2008/ptber08/lsv-elves-equals-champion) Top 8 competitor Matej Zatlkaj about the Slovakian WMCQs—this past weekend's being the one of the three he could not attend. It turns out he was visiting NYC with his lovely girlfriend and I had a chance to grab some dim sum in Chinatown with the two of them and Limited Information columnist [Steve Sadin](/en/articles/limitedinformation/2012/06-06-combat-instants-in-avacyn-restored). Zatlkaj informed me that none other than former Team World Champion Ivan Floch had secured the third seat on a team that already included Robert Jurkovic and Filip Valis to create a formidable squad he hopes to join with the one remaining WMCQ.
 

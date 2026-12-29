@@ -77,7 +77,7 @@ With that attack, [Rhox Maulers](https://web.archive.org/web/20150808000000/http
 
 Mihara went step further to secure his win, dropping [Sentinel of the Eternal Watch](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sentinel+of+the+Eternal+Watch). Takahashi decided he's seen enough, and scooped up his cards.
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D1_FM4_Makihito_Mihara.jpg)  
+![](https://i.ormos.uk/8e/84/8e849ac9178399baa4decec2a0205422932f690b47618cf947e199d5f8d5a99a.jpg)\
 *Makihito Mihara quickly locks up Game 1 with the help of a bunch of fatties.* 
 
 **Yuuta Takahashi 0 – Makihito Mihara 1** 
@@ -94,7 +94,7 @@ Tapping down [Scrapskin Drake](https://web.archive.org/web/20150808000000/http:/
 
 Mihara found his seventh mana source to summon [Gaea's Revenge](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Revenge), putting Takahashi on a quick clock. [Alhammarret, High Arbiter](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alhammarret%2C+High+Arbiter) made a timely appearance to deter [Gaea's Revenge](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Revenge).
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D1_FM4_Yuuta_Takahashi.jpg)  
+![](https://i.ormos.uk/23/d0/23d0fccbe783c61338c647a2974ff328b53858b5b284321a14bf8d030bb3b6f5.jpg)\
 *Yuuta Takahashi turns the table with a [Sentinel of the Eternal Watch](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sentinel+of+the+Eternal+Watch) of his own.* 
 
 When it looked like all was lost, Takahashi trumped with his own copy of [Sentinel of the Eternal Watch](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sentinel+of+the+Eternal+Watch). With Mihara down to just 4 life, Takahashi as able to even up the score with two attacks from [Scrapskin Drake](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapskin+Drake), coupled with some appropriate chump-blocking.

@@ -64,7 +64,7 @@ After coming in second place at Poland Nationals—and securing his spot for the
 
 Despite these achievements, Glogowski was a Silver Pro yesterday. Sitting at 33 Pro Points before this weekend, he would lock Gold with the conclusion of Pro Tour *Rivals of Ixalan*, qualifying him for at least the next three Pro Tours. Slowly and steadily, Glogowski rose from the ranks to international stardom.
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-stardom-glogowski.jpg)  
+![](https://i.ormos.uk/e1/89/e18933c5c7ce5bf94b6eb257739fc17894f692e8696003ce5d66c491f72849ac.jpg)\
 *Piotr Glogowski's breakout season has finally come, with a stellar last three months of 2017 giving him momentum into the next year.*
 
 "I'm basically going to every single Grand Prix in Europe, so my next stop is Lyon, where I will be playing Modern again. It's my favorite format, I think it is vibrant, and I enjoy the complexity. In particular, I enjoy exploring the cool decks in Modern, trying them out, and figuring out how best to break the format. Standard and Limited are deep in other ways, but Modern really challenges me to think in a broader perspective. Sometimes, I feel like these decks are like pieces of art. Lantern Control is a masterpiece brew, in my eyes."
@@ -75,7 +75,7 @@ What were Ihlenfeldt's plans for the upcoming year now that good things were awa
 
 "I recently put together my Grand Prix schedule for the next four months," he said. "I'm traveling twice a month to Grand Prix, and my next stop should be Memphis. I'm also putting in more time to learn new formats and new decks. I want to do well at *Magic*, so it's important for me to keep improving and learning." True to his word, he routinely asked his opponents if he had committed any mistakes or if he had sideboarded incorrectly, just like he did all throughout today. By seeking—or blundering—we learn.
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-stardom-ihlenfeldt.jpg)  
+![](https://i.ormos.uk/d5/ae/d5ae76cc054a5c90eec4675b1bb9206feda43ea971504af749adca22509987fb.jpg)\
 *Samuel Ihlenfeldt found unexpected success at Pro Tour *Ixalan*, and he's committed to learn as much as he can to maintain his early lead in the season.*
 
 "I personally find that the best way to improve is to play with more people. I've cranked up my hours on *Magic Online*, and I also try to meet up with my friends and teammates whenever I can. I'm also really close friends with Meghan \[Wolff\], and sometimes we meet up just to practice Modern the entire day. I'm also a grad student now, so trying to balance schoolwork and *Magic* is difficult."
@@ -90,7 +90,7 @@ So, having said all that, after calculating all the minimum points he would gain
 
 Last but not least, we arrive at Spain's very own Sergio Ferrer Rozalen. He had just about the most fantastic start any amateur could ask for. Qualifying for Pro Tour *Hour of Devastation*, he finished eleventh place with a stellar 12-4 record and was also one of seven players to go 6-0 at the Booster Draft portion. To make things even more impressive, he repeated that performance at Pro Tour *Ixalan*, finishing twelfth. With these newfound Pro Points and upcoming qualifications, Ferrer Rozalen was now a Silver pro shooting for greater heights.
 
-![](http://media.wizards.com/2018/events/ptrix/ptrix-stardom-ferrerozalen.jpg)  
+![](https://i.ormos.uk/e0/bf/e0bf0652c0e0f3054ba05c966411ff79768299509ac655baf483ff29d134e0c9.jpg)\
 *Sergio Ferrer Rozalen has had two back-to-back Pro Tour Top 16s in his first two times playing on the big stage. As one of Spain's up and coming competitors, he's looking to make Bilbao's Pro Tour the one that cements him among the top of the leaderboard.*
 
 According to Javier Dominguez, "Sergio has been doing really well lately, and I believe that he is one of the strongest players in Spain at the moment." To gain affirmation from a fellow countryman and grizzled veteran was only a testament to Ferrer Rozalen's mastery.

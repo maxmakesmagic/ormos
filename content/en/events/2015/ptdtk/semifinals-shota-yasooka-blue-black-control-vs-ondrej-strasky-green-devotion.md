@@ -63,7 +63,7 @@ It was the second Pro Tour Top 8 for both of these players, although their caree
 
 The matchup here was Blue-Black Control, played by Yasooka, versus Strasky's mostly Green Devotion deck. Traditionally, the ramp strategy was considered to be at a severe disadvantage when playing against a control deck. However, Strasky had proved before that he was well able to overcome it, most recently when he defeated Andrew Ohlschwager in the quarterfinals.
 
-![](http://media.wizards.com/2015/events/ptdtk/sf_strasky_yasooka.jpg)  
+![](https://i.ormos.uk/c2/63/c263f0a8c0e5c33bbd3dfcb1f96535d5546d25ab27a30286f408d6f9f2330d7b.jpg)\
 *Ondrej Strasky and Shota Yasooka were the lone Sunday stage veterans, with both playing in their second Pro Tour Top 8.*
 
 **The Games**
@@ -80,7 +80,7 @@ But Yasooka was not to be outdone. He cast a second [Dragonlord Silumgar](https:
 
 Strasky conceded, and as he was picking up his cards commented, "That's quite some Dragons!" Yasooka nodded and gave a little chuckle.
 
-![](http://media.wizards.com/2015/events/ptdtk/sf_yasooka.png)  
+![](https://i.ormos.uk/9c/12/9c127511b9847617a299705025c97b869d99c3b57b6593b6cb63cd911905aea8.png)\
 *Yasooka may very well earn the nickname of Dragonlord after this Pro Tour.*
 
 The second game started out at a much more sedate pace, with neither player casting any spells on their first two turns. And even on turn three, Strasky just summoned [Sylvan Caryatid](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid), followed by its longtime buddy [Courser of Kruphix](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) on turn four.
@@ -91,7 +91,7 @@ His next play, [Polukranos, World Eater](https://web.archive.org/web/20150412000
 
 The reason why Strasky had so recklessly played into [Crux of Fate](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crux+of+Fate) turned out to be one [Nissa, Worldwaker](https://web.archive.org/web/20150412000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Worldwaker) sitting at the ready in Strasky's hand. Nissa soon made her way onto the battlefield and sent a land into combat. Yasooka fell to 7.
 
-![](http://media.wizards.com/2015/events/ptdtk/sf_strasky.png)  
+![](https://i.ormos.uk/80/98/80986f70448fc1ee253a23faea1f288d51da7c08c93e1a1dde66fdcdad177215.png)\
 *Strasky may be young, but he is among one of the world's best, as his second Pro Tour Top 8 of the season proves.*
 
 On his turn, Yasooka spent a long time—well, by his standards, as the he usually plays blisteringly fast—looking at the cards in his hand and at the cards on the battlefield. When he was done thinking everything through, Yasooka nodded and made his move.

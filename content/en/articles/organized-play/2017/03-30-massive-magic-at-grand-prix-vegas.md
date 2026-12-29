@@ -70,9 +70,9 @@ We're going to kick off this week with something . . . well, massive.
 
 A couple of years ago, a very special side event gave spectators and tournament goers of the Pro Tour an experience that was uh, living life large.
 
-![](http://media.wizards.com/2017/images/daily/OP20170330_Nighthawk.jpg)
+![](https://i.ormos.uk/63/bf/63bf910b155bc90546c1ee644d492506ca7f829c95760117fcfbe87a786fb4f5.jpg)
 
-![](http://media.wizards.com/2017/images/daily/OP20170330_Baloth.jpg)
+![](https://i.ormos.uk/51/bd/51bd0e5ce38bc47ca9b5758637566df9005c9edeef9ac1ee13a472263509088a.jpg)
 
 Massive *Magic* was an oversized experience where people played a game of *Magic*. Except, of course, the cards were massive, and because of the literal size of the game, it required the assistance of many spectators to necessitate the basic mechanics of a game of *Magic*.
 

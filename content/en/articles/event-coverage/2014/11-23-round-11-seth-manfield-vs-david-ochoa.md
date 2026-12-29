@@ -70,7 +70,7 @@ The game started at a sedate pace. They traded off their first morphs, and [Debi
 
 Ochoa summoned [Jeskai Student](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Student), then played [Crippling Chill](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crippling+Chill) on the Priest during Manfield's upkeep, clearly short on action. Manfield played a morph and passed. Ochoa could do little to capitalize on the time he'd bought himself, just summoning [Mardu Warshrieker](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Warshrieker). Manfield took to the skies with [Sultai Scavenger](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Scavenger), and when Ochoa swung in with the Warshrieker, Manfield flipped up his morph, the [Ruthless Ripper](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruthless+Ripper).
 
-![](http://media.wizards.com/2014/events/gpott14/Rd11Manfield.JPG)
+![](https://i.ormos.uk/ce/82/ce8235d6e48803230ff2e3676e1ad2abf4025ead184fb707ae6010ef407f4254.jpg)
 
 *Seth Manfield*
 

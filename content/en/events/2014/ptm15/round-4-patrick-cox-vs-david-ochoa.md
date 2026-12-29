@@ -64,7 +64,7 @@ David Ochoa had been a Platinum player more multiple years. He made his first Pr
 
 It was too early to tell, but after starting 3-0 through the first Draft rounds they were both well on their way.
 
-![](http://media.wizards.com/2014/events/ptm15/r4_cox_ochoa.jpg)
+![](https://i.ormos.uk/5e/66/5e66ae0442f60fdddfb465d97005a9fe61852761c0bb2c1ad845c1efb592d19f.jpg)
 
 *Both David Ochoa and Patrick Cox were in dire need of a big finish this weekend to retain their targeted Pro Players Club statuses.* 
 
@@ -98,7 +98,7 @@ Cox had a blistering start for the second game – [Soldier of the Pantheon](htt
 
 After that, Ochoa kept trading removal for everything Cox could offer. [Banishing Light](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banishing+Light) cleared the Soldier and a [Boros Reckoner](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner), [Hero's Downfall](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) killed Xenagos the Reveler, but when Ochoa ran out Cox finished the job with [Voice of Resurgence](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence) and [Dryad Militant](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dryad+Militant). 
 
-![](http://media.wizards.com/2014/events/ptm15/r4_cox.jpg)
+![](https://i.ormos.uk/b5/b0/b5b0277e588d7a80ab0fcf1c03ac595207dca745ee2343c46346d96f8f7d0f76.jpg)
 
 *On the flip side of that, Cox's loyalty to white mana has been equally strong.* 
 

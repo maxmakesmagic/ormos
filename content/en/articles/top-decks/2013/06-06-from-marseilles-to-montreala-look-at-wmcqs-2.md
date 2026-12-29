@@ -225,7 +225,7 @@ World **Magic** Cup Qualifiers various have been raging in cities around the glo
 
 Today's Top Decks will examine recent WMCQ Top 8 decklists from Montreal, Canada, and Marseilles, France.
 
-![](http://media.wizards.com/images/magic/daily/td/td250_chart.jpg) 
+![](https://i.ormos.uk/27/64/2764fcf24a1f62d8d8d74ee3a66db769c02d81935543d4d44436c6246ea569b7.jpg)
 
   
 
@@ -1592,13 +1592,13 @@ This deck is a combination of sacrifice effects (Cartel Aristocrat, Bloodthrone 
 
 Firestarter: Seeing as how you can have it all... What are you going to play at [FNM](/en/articles/event-coverage/undated/friday-night-magic-6)? There is a wealth of possible strategies in Standard, and in the cases of decks like Four-Color Reanimator or Immortal Servitude... more than one strategy in just the one deck! 
 
-![](http://media.wizards.com/images/magic/daily/footers/MMA/MMA_Footer_Top_01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/MMA/MMA_Footer_Left_Button_02_Static.jpg)](https://web.archive.org/web/20140409204727/http://www.wizards.com/Magic/tcg/productarticle.aspx?x=mtg/tcg/modernmasters/productinfo) [![](http://media.wizards.com/images/magic/daily/footers/MMA/MMA_Footer_Right_Button_03_Static.jpg)](https://web.archive.org/web/20140218021313/http://www.wizards.com/Magic/tcg/article.aspx?x=mtg/tcg/modernmasters/cig)  
+![](https://i.ormos.uk/07/13/07132f8d9ea691fde05e8fa3086df1a0249f6d72ccc05bbed41a6ea557e9117b.jpg) [![](https://i.ormos.uk/0a/4e/0a4e62213e24c5563cfb36f845cf4d5b0738c7460b18312ca92cc8de66b2fdd7.jpg)](https://web.archive.org/web/20140409204727/http://www.wizards.com/Magic/tcg/productarticle.aspx?x=mtg/tcg/modernmasters/productinfo) [![](https://i.ormos.uk/ec/cd/eccdde9a97eacb1c17f844e2505b51517d54e05ce8525c96accc375059021fb1.jpg)](https://web.archive.org/web/20140218021313/http://www.wizards.com/Magic/tcg/article.aspx?x=mtg/tcg/modernmasters/cig)
   
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
 
  
 

@@ -56,7 +56,7 @@ It was an all-Canada showdown in the semifinals, two first-time Top 8'ers who ma
 
 ### The Players
 
-![](http://media.wizards.com/2016/events/gptor16/Lombardi-semis.jpg)
+![](https://i.ormos.uk/a5/42/a54278b46e5f19ff4a397abf8966024e793519e9ef4fe5c652f623639ab3b57f.jpg)
 
 Edmonton's Doug Potter is running hot this weekend. On Friday he won a seat in the Top 8 of the Sunday Super Series. Now he's earned himself a qualification for Pro Tour Sydney and is within striking distance of a championship title. He could leave the hall today a double champion.
 
@@ -68,7 +68,7 @@ His opponent is Hamilton's own Robert Lombardi, who has been tearing up the tabl
 
 ### The Games
 
-![](http://media.wizards.com/2016/events/gptor16/Potter-semis.jpg)
+![](https://i.ormos.uk/02/e8/02e80ad8176a11c99d74b67c1ebe2a3cd9b625f4d1f121a572e408897fe74432.jpg)
 
 While Lombardi rolled out his lands, Potter built a board with [Hangarback Walker](https://web.archive.org/web/20160502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) and [Sylvan Advocate](https://web.archive.org/web/20160502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate). On his fourth turn, Lombardi put up a big stop sign named [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalitas%2C+Traitor+of+Ghet). Potter took the opportunity to resolve [Gideon, Ally of Zendikar](https://web.archive.org/web/20160502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar). He brought along a 2/2 token, who was happy to dive in front of Kalitas to protect his master. Lombardi played his fifth land and dispatched the Walker with [Grasp of Darkness](https://web.archive.org/web/20160502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+Darkness), getting a zombie off Kalitas. Worse, after Potter cashed in his Gideon and added a morph to his board, Lombardi spent the rest of his mana to feed Kalitas the Zombie, growing it to a convenient 5/5 and letting it survive the [Languish](https://web.archive.org/web/20160502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish) that hit the next turn. Potter summoned another Advocate and Gideon duo, but Lombardi was long on removal. [Ultimate Price](https://web.archive.org/web/20160502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ultimate+Price) killed the Advocate, and with only a 2/2 token remaining, Potter was unable to defend Gideon.
 

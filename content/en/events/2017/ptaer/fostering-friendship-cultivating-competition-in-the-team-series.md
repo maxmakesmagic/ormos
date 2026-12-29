@@ -58,7 +58,7 @@ In the inaugural season of the Team Series, 32 teams, representing old friendshi
 
 Teams range from regional playtest teams supporting first-time Pro Tour competitors to super-powered conglomerates of the best players from multiple countries and continents. No matter their composition, the teams share a sense of dedication and participation in something bigger, whether that's aiming for a top spot at the end of the Team Series, or having a great set of friends to experience the Pro Tour with.
 
-![](http://media.wizards.com/2017/events/ptaer/teamtapas.jpg)  
+![](https://i.ormos.uk/2a/87/2a878c9f69251cfca089a3f96a94e32c6464a95c180dade5a9c20a9e7eff4224.jpg)\
 *Team Tapas (Left to Right): David Mines, Garry Lau, James Wilks, Matthew Anderson, Ryan Cubit, Riccardo Bragato*
 
 Team Tapas is "the biggest Australian contingent we've had in a while," said captain Ryan Cubit. It's made up of Australia's four World *Magic* Cup representatives, plus two more players qualified for the Pro Tour. Many of them are looking to qualify for Pro Tour *Amonkhet*, whether by reaching Gold or Silver in the Pro Tour Players Club, or by finishing in the top spots of this event. Some goals are more modest.
@@ -69,7 +69,7 @@ The members of Tapas tested with a handful of other qualified players from Austr
 
 "It's been so good to have a bunch of great friends from Australia to play with," said team member David Mines.
 
-![](http://media.wizards.com/2017/events/ptaer/teamgenesis.jpg)  
+![](https://i.ormos.uk/55/7f/557fcec69e78ad501639f8dfa7046b41d0345cfac023f15f9b08b16f41f6cb34.jpg)\
 *Team Genesis (Left to Right): Martin Dang, Martin Müller, Michael Majors, Brad Nelson, Seth Manfield, Lukas Blohon*
 
 While Tapas shaped their team according to geography, the American members of Team Genesis went out of their way to nab some of the best European players on the Pro Tour.
@@ -92,7 +92,7 @@ Craig Wescoe, captain of Team Top Level, noticed a similar shift in attitude.
 
 The thrill of watching teammates succeed isn't the only way the Team Series has changed player dynamics in Dublin, as the new team structure encourages friendly rivalries and fosters additional competition.
 
-![](http://media.wizards.com/2017/events/ptaer/teamspuzzlequestd3go.jpg)  
+![](https://i.ormos.uk/b0/ac/b0ac73773812f08c43d490f61877e0292fabb513ec41ba95f911c113c0819f11.jpg)\
 *The combined Team D3 Go! and Team Puzzle Quest (Left to Right, Top to Bottom): Paul Rietzl, Andrew Cuneo, Jelger Wiegersma, Brock Parker, William Jensen, Reid Duke, Shahar Shenhar, Ben Rubin, Jon Finkel, Owen Turtenwald, Tom Martell, Matthew Costa*
 
 "For me personally, and for us as a team, we're very excited," said Hall of Famer William Jensen. He's a member of Team Puzzle Quest, one of two teams sponsored by D3 Go!
@@ -101,7 +101,7 @@ The thrill of watching teammates succeed isn't the only way the Team Series has 
 
 In the spirit of friendly rivalry, "I think we're going to win," he added.
 
-![](http://media.wizards.com/2017/events/ptaer/teamchannelfireballice.jpg)  
+![](https://i.ormos.uk/ba/50/ba50b777cad3d01a74e3f58ed7e62bcfe2e8b4d94630642caa5161d5184b82f4.jpg)\
 *Team Channel Fireball Ice (Left to Right): Eric Froehlich, Ben Stark, Ondřej Stráský, Joel Larsson, Paulo Vitor Damo da Rosa, Mike Sigrist*
 
 For members of Team Channel Fireball Ice, the Team Series made concrete what had often existed in spirit.

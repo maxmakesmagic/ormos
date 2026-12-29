@@ -58,7 +58,7 @@ render_recovery: []
 
 Welcome to beautiful Nagoya, Japan. *Magic 2012* all-stars Sorin, Jace, Gideon, Garruk and Chandra are watching over you!
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/d1photo_02.jpg)
+![](https://i.ormos.uk/34/74/347487a76b98d740170a8acd1a41ea4b96fc18c7591a7ea19922c4b8848c29bd.jpg)
 
  
 
@@ -76,7 +76,7 @@ Last minute memorization of important phrases, such as "All glory to the Father 
 
 The countryside is steeped in beauty, history, and stairs.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/d1photo_05.jpg)
+![](https://i.ormos.uk/6f/eb/6feb31f6a647e85b94b196be01def055822a73f95fc5be588439ac93faeab4ba.jpg)
 
  
 
@@ -106,7 +106,7 @@ Spellslinging this weekend: R&D's Ken Nagle, Tom LaPille, and Dave Guskin, as we
 
 This guy locked Tom LaPille up good with the retro combo of [Sands of Time](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sands+of+Time) and [Equipoise](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Equipoise).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/d1photo_10.jpg)
+![](https://i.ormos.uk/ea/d1/ead1fe2fe4880cc24cc4eb3aebf1c505b5ce22dac8df7da6256955a961b5f8f1.jpg)
 
  
 
@@ -130,7 +130,7 @@ The great Ookubo, master of three-dimensional card art.
 
 Just a few of his many masterpieces.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/d1photo_14.jpg)
+![](https://i.ormos.uk/2c/dc/2cdc4f5fb5564c45cd55089bc96010551bc618c3b4d5c6edc1edc299646a26bc.jpg)
 
  
 

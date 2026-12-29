@@ -74,7 +74,7 @@ And there have been fewer times than today where that consistency really needed 
 
 And when Fennell began his draft with [Hubris](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hubris) (over [Akroan Mastiff](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Mastiff)) into [Daring Thief](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daring+Thief) into [Sigiled Starfish](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigiled+Starfish) (over [Fleetfeather Cockatrice](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleetfeather+Cockatrice)), it became clear that he had a plan. [Pin to the Earth](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pin+to+the+Earth) and [Hubris](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hubris) followed, and then [Golden Hind](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golden+Hind) and [Dictate of Karametra](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dictate+of+Karametra). Blue was his strong point, and it appeared green was open. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/fennell.jpg)
+![](https://i.ormos.uk/63/3a/633aa0f56d7084086def2d9a638f07ad2403c66b8e96a40d0067bc6ac3c289c2.jpg)
 
 *No. 18 Ranked Player Chris Fennell* 
 

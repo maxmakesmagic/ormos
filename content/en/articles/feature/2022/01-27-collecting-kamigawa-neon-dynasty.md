@@ -97,7 +97,7 @@ You'll find a new style of full-art land in *Kamigawa: Neon Dynasty*—the ukiyo
 
 ![Ukiyo-e Forest](https://media.wizards.com/2021/neo/en_E6IpLbwHs9.png)![Ukiyo-e Forest](https://media.wizards.com/2021/neo/en_fB45s3KYIU.png)
 
-![Foil](https://media.wizards.com/2022/images/daily/0j3VvP4zrW.png)
+![Foil](https://i.ormos.uk/4d/f4/4df4340936594381cec13365884565612e7ddf2d781f6cd142709962a4e73b53.png)
 
 Every ukiyo-e land card is in Japanese, but **you can open ukiyo-e lands in packs of any language**. You can find the full-art ukiyo-e basic lands in Set, Draft, and Collector Boosters. One-third of all Set and Draft Boosters contain a non-foil ukiyo-e land in the land slot. In Set Boosters, the land slot contains a traditional foil in 20% of packs, and a third of those foil lands are ukiyo-e lands. You can open foil ukiyo-e lands in Draft Boosters as well. Each Collector Booster contains a foil ukiyo-e land.
 
@@ -167,7 +167,7 @@ Foil etching is returning to *Magic* in *Kamigawa: Neon Dynasty*. Foil etching i
 
 In *Kamigawa: Neon Dynasty*, we're using foil etching to emphasize *Kamigawa: Neon Dynasty*'s other showcase frames. Twelve cards were carefully curated to receive the foil-etched treatment. There are one rare and four mythic rare foil-etched cards in the soft glow frame, one rare and two mythic rare foil-etched cards in the Ninja frame, one rare and one mythic rare foil-etched cards in the Samurai frame, and two foil-etched mythic rares in the Phyrexian frame. You'll be able to open them exclusively in Collector Boosters.
 
-![Foil](https://media.wizards.com/2022/images/daily/O8LtGH6fS5.png)
+![Foil](https://i.ormos.uk/9f/42/9f42ff01708eec600e3f2f1f95b93bd79db5ec8a885e0869cb6262fac54a9824.png)
 
 # Extended Art
 
@@ -191,17 +191,17 @@ Neon ink yellow Hidetsugu is a promotional card distributed by WPN Premium Store
 
 ![Blue Hidetsugu](https://media.wizards.com/2021/neo/en_nmXyVTevoI.png)![Yellow Hidetsugu](https://media.wizards.com/2021/neo/en_AVwXXRpYrV.png)
 
-![Neon Ink Foil](https://media.wizards.com/2022/images/daily/TnJmPWUB5n.png)
+![Neon Ink Foil](https://i.ormos.uk/eb/50/eb506dcd5f710469cbf328cfe213c72a83bb31b301b2a4a97e21bccb23e52faa.png)
 
 There are no cards in *Kamigawa: Neon Dynasty* that are exclusive to Japanese product. Aside from neon ink Hidetsugu—which is English only—you can open every *Kamigawa: Neon Dynasty* card in boosters of every language.
 
 You can find all of the cards in the soft glow, Ninja, Samurai, Phyrexian, and borderless treatments in Set, Draft, and Collector Boosters, in both non-foil and traditional foil. Many cards appear with multiple treatments—for such cards, each treatment appears proportionally less often to the number of treatments. The ukiyo-e lands can also be found in Set and Draft Boosters in non-foil and traditional foil. Each Collector Booster contains one foil ukiyo-e land.
 
-![Borderless, extended art, and ukiyo-e](https://media.wizards.com/2022/images/daily/borderlessext_n23sdnuwe.jpg)
+![Borderless, extended art, and ukiyo-e](https://i.ormos.uk/0d/85/0d85e1d9509597fc5d65f167fc22f5fcee36e885e578810c7b1799986e1dfafa.jpg)
 
-![Neon ink and foil etched](https://media.wizards.com/2022/images/daily/foiletchedandneon_23sdhWyw.jpg)
+![Neon ink and foil etched](https://i.ormos.uk/81/d5/81d575e8343e0d214cc076c543d61a96e942ff0c1b94a0b5c18d915db95664b7.jpg)
 
-![Ninja/Samurai and soft glow](https://media.wizards.com/2022/images/daily/samuraininja_n238sdnyw.jpg)
+![Ninja/Samurai and soft glow](https://i.ormos.uk/57/04/57049a4083508589472299fa90bb61a485c96d4e40e2dcb22fafb782a1d07d2a.jpg)
 
 Set Boosters are the most fun *Kamigawa: Neon Dynasty* packs to open: the commons and uncommons tell little stories, there's a guaranteed foil and art card in every pack, and 30% of Set Boosters contain at least two rares or mythic rares. About 13% of Set Boosters contain a non-foil rare or mythic rare with an alternate treatment.
 
@@ -209,6 +209,6 @@ If you're drafting, then you'll want Draft Boosters. About 10% of *Kamigawa: Neo
 
 Collector Boosters are the best way to collect variant rares and mythic rares, as well as foil cards, and they're the only place to collect foil-etched, extended-art, and neon ink cards.
 
-![Collector Booster contents](https://media.wizards.com/2022/images/daily/en_2wdbtwerR4.jpg)
+![Collector Booster contents](https://i.ormos.uk/5e/c9/5ec967e4ab1c303dcb70ea6359fd56d04c1f2d1c485a1471beca9c7741edc572.jpg)
 
 For a full rundown of the contents in each booster type from *Kamigawa: Neon Dynasty*, you'll want to check out the *[Kamigawa: Neon Dynasty](/en/articles/feature/2022/01-27-kamigawa-neon-dynasty-product-overview)*[Product Overview](/en/articles/feature/2022/01-27-kamigawa-neon-dynasty-product-overview). Whichever your *Kamigawa: Neon Dynasty* booster of choice, you'll love what you find inside. The future of Kamigawa is now.

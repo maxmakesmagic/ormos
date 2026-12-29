@@ -176,7 +176,7 @@ He had his attention pulled in another direction for the Modern Pro Tour, howeve
 
 He had been playing the deck extensively for more than a month before his first Grand Prix with it—both against a gauntlet of format staples piloted by friends and on the PPTQ circuit. Playing in the qualifier tournaments, he would find himself getting close to success but stumbling due to his own mistakes with the deck.
 
-![](http://media.wizards.com/2015/images/daily/cardart_RTR_Abrupt-Decay.jpg)
+![](https://i.ormos.uk/d4/a1/d4a19be158bb5f16cbb560c35508473f6324c2de32003c348d972a3b88cb304d.jpg)
 
 [Abrupt Decay](https://web.archive.org/web/20150918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay) | Art by [Svetlin Velinov](https://web.archive.org/web/20150918000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Svetlin%20Velinov%22%5D)
 
@@ -283,7 +283,7 @@ Elsik is looking forward to sitting back with steepled fingers and seeing what h
 
 "Many people claim the deck loses to artifact hate, which is somewhat true. The problem is this deck runs discard and gets to choose what cards you draw most of the time," said Elsik of the deck's ability to illuminate the top of each deck with [Lantern of Insight](https://web.archive.org/web/20150918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lantern+of+Insight) and mill trouble cards with [Ghoulcaller's Bell](https://web.archive.org/web/20150918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghoulcaller%27s+Bell). "This really makes it hard to have a good sideboard plan against the Lantern Control deck *and* all the other potential decks you could face. The best sideboard plan to beat Lantern Control is to dedicate as many cards as you can to beating it. The more cards you have, the more likely you will see them before you are denied drawing them."
 
-![](http://media.wizards.com/2015/images/daily/cardart_RTR_Codex-Shredder.jpg)
+![](https://i.ormos.uk/b3/64/b3641ef098357adcd26548209066a5e21d5010df93cd7589422612e862bb34bc.jpg)
 
 [Codex Shredder](https://web.archive.org/web/20150918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Codex+Shredder) | Art by [Jason Felix](https://web.archive.org/web/20150918000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jason%20Felix%22%5D)
 
@@ -297,7 +297,7 @@ Of course, there will be two more sets released between now and Pro Tour Atlanta
 
 # August *Magic* Player of the Month: Seth Manfield
 
-![](http://media.wizards.com/2015/images/daily/TWTW20150904_Manfield.jpg)
+![](https://i.ormos.uk/9d/15/9d15d9a350d7269dc443dc4c75f177f7ec68e976576aaabf02a6f8682a73a5ec.jpg)
 
 There's a little unfinished business from two weeks ago to cover here. With preview articles turned in a couple of weeks earlier than our normal deadlines, I was not able to report that our Player of the Month for August was World Champion Seth Manfield. He had the tournament of his life at the World Championship, with a 15-1 weekend that included two wins over the first person to win the tournament, Yuuya Watanabe, and three wins over former Player of the Year Owen Turtenwald.
 

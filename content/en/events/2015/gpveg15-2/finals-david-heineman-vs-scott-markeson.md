@@ -88,7 +88,7 @@ There's that word is again.
 
 Indeed it is, as the Minnesota-Wisconsin rivalry runs deep. So deep, it wasn't even clear that Markeson was joking.
 
-![](http://media.wizards.com/2015/events/gpveg15-2/finalsmarkeson.jpg)  
+![](https://i.ormos.uk/68/c4/68c41843b352da3df4566dd5aef348d647a30639d13f830f3fdfdfd532aec368.jpg)\
 *Scott Markeson, Minnesota's great hope.*
 
 He certainly wasn't joking with his start. [Court Homunculus](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Court+Homunculus) into [Myrsmith](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myrsmith) into [Gust-Skimmer](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gust-Skimmer), make a token can make anyone cringe.
@@ -105,7 +105,7 @@ But Heineman had the tempo advantage, having drawn first blood. And since his cr
 
 The match was swinging back and forth on every decision, and the championship seemed to hang on every little move. The crowd gathered around seemed to hold their breath as both players' life totals swung wildly, but ever downward. Fourteen became 8, 13 became seven.
 
-![](http://media.wizards.com/2015/events/gpveg15-2/finalsheineman.jpg)  
+![](https://i.ormos.uk/29/bf/29bfbda2d7c46bdc8f9921305ea26280af87602675d4a81973171d5e308f1cc5.jpg)\
 *In a tense back and forth match, David Heineman made every move count.*
 
 But then, 8 became just 7. Markeson had clearly taken the initiative. He just needed to break through once more before Heineman could finish him off, before Heineman could…
@@ -126,6 +126,6 @@ And what came shortly thereafter as [Lodestone Myr](https://web.archive.org/web/
 
 Scott Markeson has made *Magic* history as the champion of Grand Prix Las Vegas #2.
 
-![](http://media.wizards.com/2015/events/gpveg15-2/vegaswinner2markeson.jpg)
+![](https://i.ormos.uk/87/09/87095a6195d1e0b46899ad73d64587db60288cfc4386f0b6bde4362c1a001d15.jpg)
 
 *   [Complete coverage of Grand Prix Las Vegas 2015 (Main Event #2)](https://web.archive.org/web/20150531000000/http://magic.wizards.com/node/390441)

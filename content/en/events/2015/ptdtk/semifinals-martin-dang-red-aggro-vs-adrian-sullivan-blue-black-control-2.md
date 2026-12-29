@@ -65,7 +65,7 @@ Team Ultra PRO had been hard at work in the intervening hours, preparing Sulliva
 
 Dang and his teammates from Thomme Thomme Thomme had done as much testing as they felt necessary. They relaxed and waited for the call to the feature match area.
 
-![](http://media.wizards.com/2015/events/ptdtk/sf_dang_sullivan.jpg)  
+![](https://i.ormos.uk/1a/2e/1a2e99ebf52cecbfdabe7a0ad50ca251f626fae920e3e5e63d49cb42d43770ea.jpg)\
 *Plenty of eyes were on the semifinals, and both teams were in the back, cheering their respective friends on.*
 
 **The Games**
@@ -76,7 +76,7 @@ After some quick mental calculation, he went for a tapped [Opulent Palace](https
 
 He untapped, drew, and passed back without a fourth land. Dang sent in Zurgo, holding four cards. Sullivan thought about his next move. "Four cards is *so* many cards." He chose to [Bile Blight](https://web.archive.org/web/20150412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight) away Zurgo. Dang took the opportunity to resolve a [Stoke the Flames](https://web.archive.org/web/20150412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames) that put Sullivan to a precarious 7 life. He missed again on land and fetched out an island to give himself a second blue source, down to 6.
 
-![](http://media.wizards.com/2015/events/ptdtk/sf_dang1.png)  
+![](https://i.ormos.uk/5f/f2/5ff281ce48bca36c72fe7993a1d00a0230970f6414ed064300e158b3a727a96a.png)\
 *Dang's Red Aggro deck could drop an opponent quickly out of nowhere if given enough of a lead.*
 
 They played a round of "draw, go." Sullivan found his fourth land. Dang's next draw prompted him to action. He spent 2 of his 6 mana on [Dragon Fodder](https://web.archive.org/web/20150412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Fodder). Sullivan went into the tank and decided it was worth the Dissolve. Dang flipped over a pair Lightning Strikes to take the game.
@@ -91,7 +91,7 @@ Dang wasn't out of pressure yet. He resolved a [Dragon Fodder](https://web.archi
 
 Still, it was better than nothing. For two turns, Dang did nothing but hit for 1, while Sullivan drew and played [Radiant Fountain](https://web.archive.org/web/20150412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radiant+Fountain) and [Dismal Backwater](https://web.archive.org/web/20150412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismal+Backwater). [Goblin Rabblemaster](https://web.archive.org/web/20150412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster) forced out the [Ultimate Price](https://web.archive.org/web/20150412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ultimate+Price). A turn later, Sullivan decided to spend [Bile Blight](https://web.archive.org/web/20150412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight) on the Denizen. Dang tried [Become Immense](https://web.archive.org/web/20150412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Become+Immense) for the save, but Negate foiled that plan.
 
-![](http://media.wizards.com/2015/events/ptdtk/sf_sullivan1.png)  
+![](https://i.ormos.uk/ed/57/ed572b4a1fecbd704d720c0f7c57dc9de292b06c4a2b6d4fcfd3393b3c56f31e.png)\
 *Sullivan came in with a plan, and he was confident his team's preparation and his deck would get him through.*
 
 Now they were both playing off the top of their decks. Sullivan drew and passed. Dang drew Rabblemaster and got 1 damage in with the token. Sullivan took care of the problem with [Drown in Sorrow](https://web.archive.org/web/20150412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drown+in+Sorrow) and sent another blank to the bottom of his deck. Dang plucked a Zurgo and dashed it in for 2 damage. Sullivan was down to 6. He drew and passed. Dang dashed again. He still had no answer, down to 4, another empty turn for Sullivan. Another dash from Dang, and Sullivan fell to 2. Sullivan needed to draw an answer immediately.

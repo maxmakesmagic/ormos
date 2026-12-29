@@ -65,7 +65,7 @@ I had spoken with Poland's Przemek Knocinski just last week at a big tournament 
 
 When I first talked to him this weekend, Knocinski was all smiles ... and 4-0. "I found my deck: White Weenie!"
 
-![](http://media.wizards.com/2016/events/gpmad16/MAD_decktech_knocinski.jpg)
+![](https://i.ormos.uk/c3/02/c3026a310d61692c8d4536112ea68d4e202ce992c2d258f425962274b261c212.jpg)
 
 Thanks go to the master of white beatdown decks, Craig Wescoe, who had published an article two weeks ago about "The Fastest Deck in Standard." With twenty 1-drops this was indeed the perfect deck for Knocinski, and possibly a generally good choice for today's metagame at that.
 

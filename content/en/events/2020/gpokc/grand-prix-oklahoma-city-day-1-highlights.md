@@ -76,24 +76,24 @@ Just last week Lantern Control – a breakout deck a few years ago – surged ba
 
 He was running it back with the deck in Oklahoma City, and you better believe that the player to first [light the Lantern](/en/events/2015/gpcha15/going-rogue-in-charlotte) all the way back at Grand Prix Charlotte in 2015 is back on the deck he won Grand Prix Oklahoma City with two years ago.
 
-**![](https://media.wizards.com/2017/events/gpokc17/GP_OKC17_Elsik1.jpg)**  
+**![](https://i.ormos.uk/11/e7/11e75d29104980dd92a2617e27cd45f98325aebebaea82d0da2f4b74a967d556.jpg)**\
 *Zac Elsik is back on Lantern Control in Oklahoma City, the deck he rode all the way to victory here two years ago.*
 
 “Whir of Invention completely changes the deck," he explained. “Now you have access to whatever you need out of your deck when you need it."
 
 But that’s the not the only deck making new waves in Modern.
 
-**![](https://media.wizards.com/2017/events/gpokc17/GP_OKC17_Humans.jpg)**
+**![](https://i.ormos.uk/b3/4e/b34e5150f6dec719dd04aa574711bd99cc33d036c196e75fb4efc8976e8ccc07.jpg)**
 
 The Five-Color Human deck has jumped into the scene recently thanks to the addition of [Kitesail Freebooter](https://web.archive.org/web/20171210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitesail+Freebooter) in *Ixalan* along with the critical mass of Humans now in Modern. With huge starts fueled by [Champion of the Parish](https://web.archive.org/web/20171210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+the+Parish) and Thalia’s Lieutenant, the deck can get out of the gates fast while still disrupting opponents with Freebooter, [Thalia, Guardian of Thraben](https://web.archive.org/web/20171210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Guardian+of+Thraben) and [Meddling Mage](https://web.archive.org/web/20171210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage).
 
 The list goes on and on – and sometimes it even includes [Ruric Thar, the Unbowed](https://web.archive.org/web/20171210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruric+Thar%2C+the+Unbowed).
 
-**![](https://media.wizards.com/2017/events/gpokc17/GP_OKC17_RuricThar.jpg)**
+**![](https://i.ormos.uk/20/73/2073f0e88745a91aa333dd0edf37eae41f8c6514787da35b932279d16650315c.jpg)**
 
 New decks make up a large part of the Modern format. Constant changes and new additions keep the format fresh, interesting and rarely stale. But on the other end of the spectrum is the other beloved part about Modern – decks are viable almost indefinitely. That leads many players to put plenty of love into their 75, from finding just the right basic to tinkering with the ideal configurations – and playing with the best parts of the *Masterpiece Series.*
 
-**![](https://media.wizards.com/2017/events/gpokc17/GP_OKC17_Foils1-2.jpg)![](https://media.wizards.com/2017/events/gpokc17/GP_OKC17_Foils2-2.jpg)**
+**![](https://i.ormos.uk/51/6c/516caaa84225cc585b44626c3de31e22b2f5add1cd49acd23c716e879b8e361b.jpg)![](https://i.ormos.uk/13/0b/130b460f37cd40e20039bce3188b32e071396cb3916db843e7ec2d38d6693580.jpg)**
 
 # **Dana Makes a Run**
 
@@ -194,4 +194,4 @@ We asked the five undefeated players some questions, and here’s what the leade
 
 **Congrats to the five undefeated players at Grand Prix Oklahoma City!**
 
-****![](https://media.wizards.com/2017/events/gpokc17/GP_OKC17_Undefeated1.jpg)****
+****![](https://i.ormos.uk/7e/02/7e029201ec6b5e684c6bfb06cacfea18c56d7774870bde6533b91679f1f31140.jpg)****

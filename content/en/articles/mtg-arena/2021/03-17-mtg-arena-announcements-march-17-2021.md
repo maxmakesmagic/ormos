@@ -109,12 +109,12 @@ Here's a rundown of some extra ways to play coming up, in addition to the Ranked
 *   March 20–23: On the Edge
     *   The Reaper Shrug emote will be available.
 
-![Reaper Shrug emote](https://media.wizards.com/2021/images/daily/KHM_Sticker_Reaper%20Shrug.gif)
+![Reaper Shrug emote](https://i.ormos.uk/3f/c7/3fc7d28595d522540323fd7b4f98897bc35082a36e158db98700edacaaddb887.gif)
 
 *   March 27–April 1: Historic Brawl
     *   The Shephard Glee emote will be available.
 
-![Shephard Glee emote](https://media.wizards.com/2021/images/daily/KHM_Sticker_Shepherd%20Glee.gif)
+![Shephard Glee emote](https://i.ormos.uk/c3/12/c31297313e8589a162b4b8fe993e8a696726225d686ea8715871a7cb4ab604fa.gif)
 
 ## **Historic Shakeup**
 

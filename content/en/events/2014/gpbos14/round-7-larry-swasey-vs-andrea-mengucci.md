@@ -84,7 +84,7 @@ Mengucci went one further and resolved a [Dark Confidant](https://web.archive.or
 
 Mengucci smiled and nodded. "Too much greed."
 
-![](http://media.wizards.com/2014/events/gpbos14/Swasey.jpg)
+![](https://i.ormos.uk/fe/92/fe924ed0425831f685ed553afcd943f4b5c80673b5766905072cda32a1afb181.jpg)
 
 *Larry Swasey*
 

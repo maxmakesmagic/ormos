@@ -70,7 +70,7 @@ render_recovery:
 ---
 While different pro players might have the same view of how a sealed deck pool should be built, they certainly have different methods of getting there. If anyone is a thorough sealed deck builder it is Dutch Hall of Famer, and recent PhD graduate Frank Karsten, who was next up to dissect the pool in our sealed deck build exercise.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/karsten_4.jpg)
+![](https://i.ormos.uk/b5/f9/b5f974850ccc067015edac4903c8a913d2cd431f0ff434ef5b4dc5413e01b8ac.jpg)
 
 Fresh off from Pro Tour *Journey into Nyx* last weekend, Frank Karsten had focused mainly on drafting, but also had a good sealed deck practice at Grand Prix Warsaw the weekend before where he ended up in 38th place, adding to a resume of multiple Pro Tour and Grand Prix top 8's.
 
@@ -84,7 +84,7 @@ Blue: [Sudden Storm](https://web.archive.org/web/20140524000000/https://gatherer
 
 "Black has the strongest card in the pool in [Silence the Believers](https://web.archive.org/web/20140524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silence+the+Believers), but other than that it is not very deep. While Green is the deepest color of the pool and has several strong cards like [Arbor Colossus](https://web.archive.org/web/20140524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Colossus)," he summed up the sorting.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/karsten_3.jpg)
+![](https://i.ormos.uk/22/d4/22d40650952f208ae931278ecf54ff16da4d8a1c3bb73d27a6dfceefd6acacca.jpg)
 
 After carefully pondering his decision the Dutchman also fell for Green/Blue. "At a first glance i like Green/Blue the best. It has the deepest colors, a decent curve and good tempo spells, although it might not have enough good creatures," said Karsten.
 
@@ -92,7 +92,7 @@ It turned out the colors had as many as 12 spells that Frank considered playable
 
 "[Guardians of Meletis](https://web.archive.org/web/20140524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guardians+of+Meletis) for example, goes very nice with [Scourge of Skola Vale](https://web.archive.org/web/20140524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scourge+of+Skola+Vale), to sac it and give +6/+6. But in the end it might be better to run the [Opaline Unicorn](https://web.archive.org/web/20140524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opaline+Unicorn) to be able to ramp into the 5-drops," he said.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/karsten_1.jpg)
+![](https://i.ormos.uk/1e/cd/1ecd308f095f38f0c06288b5875c7629ac4c4a16b361590146fc08aec9cb7a71.jpg)
 
 Being the analyst he is, Frank took a good look at other color combinations, even laying out a Green and Black build before making his final decision. He ruled out Green/White due to lack of interactive spells, Blue/Black due to lack of creatures and Black/White because of not enough playable cards. In the end his final decision was the Green/Blue he had initially dubbed the best build, and his deck ended up close to Denniz Rachid's build. Although Frank wasn't as enthusiastic about the decks strength.
 

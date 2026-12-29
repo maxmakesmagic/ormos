@@ -97,7 +97,7 @@ Between *Scars of Mirrodin*, *Return to Ravnica*, *Battle for Zendikar*, and *Sh
 *   **Alara**—We've recently seen the wedges. Let's go back and revisit the shards.
 *   **Ulgothra**—This is the setting for *Homelands*. Requests for this world usually come with a challenge to prove we can do it right this time.
 
-![](http://media.wizards.com/2016/images/daily/cardart_ORI_Mage-Ring-Network.jpg)
+![](https://i.ormos.uk/e5/4a/e54a22d2b981dda14661dde4c33a8f3bde2034590e567e210b6517953b14fb43.jpg)
 
 [Mage-Ring Network](https://web.archive.org/web/20160308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mage-Ring+Network) | Art by [Jung Park](https://web.archive.org/web/20160308000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jung+Park%22%5d)
 
@@ -129,7 +129,7 @@ Players are fans of the old, but they also like the new. Here are the worlds I'm
 *   **Wild West World**—Players are very interested to see what *Magic* would do with a world inspired by the western genre.
 *   **Prehistoric World**—Dinosaurs, cave people, ancient flora and fauna, dinosaurs. Players have expressed interest in seeing *Magic* look toward the ancient past.
 
-![](http://media.wizards.com/2016/images/daily/cardart_DTK_Deathmist-Raptor.jpg)
+![](https://i.ormos.uk/cd/07/cd07b92d5d5b9884a0c58c7a9ba76eec2ecfef688de899f559ab194a38697696.jpg)
 
 [Deathmist Raptor](https://web.archive.org/web/20160308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor) | Art by [Filip Burburan](https://web.archive.org/web/20160308000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Filip+Burburan%22%5d)
 
@@ -163,7 +163,7 @@ I get asked about a lot of mechanics, but here are the ones I get asked about mo
 *   **Grandeur**—I think this request ties into the popularity of legendary creatures (due mostly to the Commander format). Many players want lots of legendary creatures, so they like a mechanic that we could use specifically on them.
 *   **All of the other future-shifted mechanics (absorb, Aura swap, fateseal, fortify, frenzy, gravestorm, poisonous, and transfigure) save delve**—*Future* *Sight*'s future-shifted mechanics are catnip because they hint at mechanics that we've done but not completely. As such, players ask about them constantly. Delve gets a reprieve only because we finally put it into sets (*Khans of Tarkir* and *Fate Reforged*).
 
-![](http://media.wizards.com/2016/images/daily/MM20160307_Dig.jpg)
+![](https://i.ormos.uk/f8/93/f893bcef5c07cb9b9cf9ee46ced546f9168a3bb78252874f6e61aa0cc8d845eb.jpg)
 
 **...A particular card**
 
@@ -205,7 +205,7 @@ Another popular request is players wanting us to touch upon a theme that either 
 *   **A -1/-1 counter block**—*Magic* normally uses +1/+1 counters, but *Scars of Mirrodin* block and *Shadowmoor* block showed that +1/+1 counters can be swapped for -1/-1 counters. Knowing that's an option, I get a lot of requests for another -1/-1 counter block.
 *   **An instant- and sorcery-heavy block**—The shift toward a more creature-centric game has many fans, but there are some older players who liked the era where creatures mattered far less and the game was more about spells. I often get requests for a return to a more spell-heavy game.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW-Smarkmages-Gambit.jpg)
+![](https://i.ormos.uk/b7/6a/b76a807bb4e7f7b5f0629dd47c8858440a79dbe002b4bf9f3d0065b526c3d05c.jpg)
 
 [Sparkmage's Gambit](https://web.archive.org/web/20160308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparkmage%27s+Gambit) | Art by [Mathias Kollros](https://web.archive.org/web/20160308000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mathias+Kollros%22%5d)
 

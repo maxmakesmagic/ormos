@@ -93,7 +93,7 @@ What's not to love?
 
 In the days before I became a Wizard, back on the competitive scene, I became known for playing more lands in my decks than other people. I would write about how I would always just add a land to every deck. There was even a meme made about me telling people to play more lands!
 
-![alt text](https://media.wizards.com/2019/images/daily/CP20190416_lands.jpg)
+![alt text](https://i.ormos.uk/36/eb/36eb4739a0405016e15549743f609a5d7e926938f79c44e10ff47118426edfd2.jpg)
 
 Gavin explaining the finer details of deck building to Vidianto Wijaya
 

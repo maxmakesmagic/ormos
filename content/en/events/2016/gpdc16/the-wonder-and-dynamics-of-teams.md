@@ -64,17 +64,17 @@ Because this is team *limited*, before the start of Round 1 the players get a po
 
 That hour is one of the most intense hours in *Magic*. There's a lot of chatter and noise in the event hall, but it's not idle gossip. It's intense deck talk.
 
-![](http://media.wizards.com/2016/events/gpdc16/gpdc16_team-dynamics_hayne-rubin-sigrist.jpg)  
+![](https://i.ormos.uk/76/22/762294e9f9535eaa330d7161e733f84da98d19a91fbceba8316f833d873e4a89.jpg)\
 *(7) Alexander Hayne, Steve Rubin, and (11) Mike Sigrist figuring things out*
 
 Players are often sorting how who should get what, and many times teams will build five or six different decks before being able to build all the best *three* decks. It's easy to put the most powerful cards into one deck, but getting the other two can be tricky. The most you can ever get during that hour from teams is a friendly wave.
 
-![](http://media.wizards.com/2016/events/gpdc16/gpdc16_team-dynamics_da-rosa-strasky-saporito.jpg)  
+![](https://i.ormos.uk/ea/51/ea51b87fef12bed0d38cce7d3e499ee88df2ede858f50b74d850d6b4ee310aee.jpg)\
 *(2) Paul Vitor Damo da Rosa, (13) Ondřej Stráský, (14) Thiago Saporito acknowledging the camera – for a moment*
 
 After all the decks are in (and all the lands are obtained) *then* it's time to play.
 
-![](http://media.wizards.com/2016/events/gpdc16/gpdc16_team-dynamics_turtenwald-jensen-duke.jpg)  
+![](https://i.ormos.uk/a2/44/a244f971cf3ee56fd5041e252c076be1b7e1bc64494057762713a671657e8ce0.jpg)\
 *(1) Owen Turtenwald, (23) William Jensen, and (6) Reid Duke grab their team's basic land*
 
 **How do you play as a team?**
@@ -87,7 +87,7 @@ So you have to manage among trusting your teammates to do the right thing for th
 
 *Magic* lovers travel from all over to play teams; there are even many former pros that show up to every team Grand Prix event and no others each year. Because it's the perfect time to hang out with your *Magic* friends. Win or lose, you do it together.
 
-![](http://media.wizards.com/2016/events/gpdc16/gpdc16_team-dynamics_nass-wilson-pardee.jpg)  
+![](https://i.ormos.uk/88/6d/886d430ea0d454a9efc55f3d6393641b704444d8acb5155c211a222959746e85.jpg)\
 *Jacob Wilson, Matt Nass, and Sam Pardee*
 
 Just ask 18th-ranked Jacob Wilson. He won a Grand Prix with the worst-ever personal record of 1-17. But with teams, the individual matters less than the group. Because Sam Pardee and Matt Nass were impeccable all weekend, they carried Wilson into the finals, and helped him take a trophy.

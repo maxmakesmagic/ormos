@@ -79,7 +79,7 @@ render_recovery:
 
 **Goose Mother Companion Feeding Tip**
 
-![](https://media.wizards.com/2023/images/daily/goosemother_salad_350_loop.gif) 
+![](https://i.ormos.uk/0f/b9/0fb9cb070633b3547bc2959d07d4c2f05fe3700572eb18e9602f15f9a32b6c14.gif)
 
 Carb-heavy bread causes The Goose Mother to skip nutritious foods, leading to malnourishment. Feed only healthy food like dandelion salad (no dressing) for the happy aeroelastic flutter of tail feathers.
 
@@ -90,7 +90,7 @@ Get The Goose Mother companion in
 
 ## *Wilds of Eldraine* Preorders Available Now
 
-![Wilds of Eldraine logo](https://media.wizards.com/2023/images/daily/en_rN2rFy3zNX13.png) 
+![Wilds of Eldraine logo](https://i.ormos.uk/43/94/439499144b5b3cee8f2877a13ab45ab8b8c8edc48bfee19d8423249717f39796.png)
 
 *Wilds of Eldraine* preorders are up and you can get yours now! No matter how you play *MTG Arena*, there's a bundle for you. But time is ticking away—these disappear forever on September 5.
 
@@ -102,7 +102,7 @@ $49.99/€53.99
 
 *   Agatha's Soul Cauldron sleeve
 
-![Agatha sleeve](https://media.wizards.com/2023/images/daily/sleeve_agatha_weste4rathet.png) 
+![Agatha sleeve](https://i.ormos.uk/e4/2e/e42eaef04eda259a1a67b40dbde802b5429571badee2a7132a06663539ace8c0.png)
 
 ***Available at release (September 5)**:* 
 
@@ -122,7 +122,7 @@ $24.99/€26.99
 *   The Goose Mother companion
 *   Hylda of the Icy Crown sleeve
 
-![Hylda sleeve in MTG Arena](https://media.wizards.com/2023/images/daily/sleeve_hylda_tebrothlcr5b.png) 
+![Hylda sleeve in MTG Arena](https://i.ormos.uk/27/06/270684a88afdebe206918b21b8835e6cf82424539fd28c1d32f25a196d3c9206.png)
 
 ***Available at release (September 5)**:* 
 
@@ -142,7 +142,7 @@ $14.99/€16.49
 
 *   Eriette's Tempting Apple sleeve
 
-![Eriette sleeve in MTG Arena](https://media.wizards.com/2023/images/daily/sleeve_eriette_3lphlnuthefr.png) 
+![Eriette sleeve in MTG Arena](https://i.ormos.uk/b9/73/b9736ae2a7c0778f85447ecfc90697c1c2e56d435ec0728f8785b60c62f9cb60.png)
 
 ***Available at release (September 5)**:* 
 
@@ -154,7 +154,7 @@ $14.99/€16.49
 
 ## *Wilds of Eldraine* Streamer Event: Aug 31–Sept 1
 
-![Streamer Event August 31–September 1](https://media.wizards.com/2023/images/daily/woe_streamer_event_2.jpg) 
+![Streamer Event August 31–September 1](https://i.ormos.uk/47/72/4772d5228c92966f40d9751890de9a9423aa2563c255af850a21539c3d244f3a.jpg)
 
 From Thursday, August 31 at 10 a.m. PT (17:00 UTC) until Friday, September 1 at 10 a.m., your favorite Twitch and YouTube streamers will be giving you the first look at *Wilds of Eldraine* in action. They'll be talking about new cards and mechanics, and of course playing matches!
 
@@ -184,7 +184,7 @@ Get complete details on [how to earn XP playing *Magic* at a WPN store](/en/arti
 
 ## Renewal Is Just Two Weeks Away
 
-![Renewal coming September 5](https://media.wizards.com/2023/images/daily/67ljephudutr.jpg)
+![Renewal coming September 5](https://i.ormos.uk/71/bf/71bf06100128ca7c60c2344ee86bff0094223ce85719146bfd13ff29ac16c99e.jpg)
 
 We're counting down to the turning of the *Magic* year, when the Alchemy format rotates, the Standard format rotates—but now only every three years instead of two (so not this year!)—and your Renewal Egg opens with a cascade of bonus goodies to give you a head start.
 
@@ -192,7 +192,7 @@ Visit the [Renewal for *MTG Arena*'s 2023 Standard Rotation](/en/articles/mtg-ar
 
 ## Historic Event: All Access, No Entry Fee, and No Banned List!
 
-![Historic event All Access, no entry, no banned list](https://media.wizards.com/2023/images/daily/event_historic_nobannedlist.jpg)
+![Historic event All Access, no entry, no banned list](https://i.ormos.uk/ef/0c/ef0c29ddd15624819db8bee98379af8bb8093db1e6115718822262282722ba22.jpg)
 
 We lay it all on the table today through September 5 as we kick off an Historic event featuring *no banned list!*
 
@@ -206,7 +206,7 @@ This Historic no-banned-list, no-entry-fee, All-Access event begins at 8 a.m. PT
 
 ## Arena Open: *Arena Cube* This Weekend—Start Practicing!
 
-[![Arena Open: Arena Cube August 26–27](https://media.wizards.com/2023/images/daily/event_arenaopen_arenacube.jpg)](/en/articles/mtg-arena/2023/08-14-arena-open-arena-cube-draft-august-2627) 
+[![Arena Open: Arena Cube August 26–27](https://i.ormos.uk/9b/0d/9b0ded265c7ca49675f749c750c50e21f155edcd5d400c526429e0b35e2b44c2.jpg)](/en/articles/mtg-arena/2023/08-14-arena-open-arena-cube-draft-august-2627)
 
 [The next Arena Open is happening this weekend](/en/articles/mtg-arena/2023/08-14-arena-open-arena-cube-draft-august-2627), August 26­–27, and the format is *Arena Cube*. This is one of *MTG Arena*'s most powerful cubes, but you don't have to go into the Arena Open blind—you can practice all this week leading up to it by playing in [the *Arena Cube* event](/en/articles/mtg-arena/2023/08-14-the-arena-cube-draft-august-21september-5)! Check out event details and all the cards in the cube, and then get ready for a weekend of competition that could lead to winning $2,000 and an invitation to the September Qualifier Weekend!
 
@@ -302,9 +302,9 @@ The August 2023 Ranked Season begins July 31 at 12:05 p.m. PT and ends on August
 *   Diamond Reward: 4 *The Lord of the Rings: Tales of Middle-earth* packs + 1,000 gold + Reprieve card style + Display of Power card style
 *   Mythic Reward: 5 *The Lord of the Rings: Tales of Middle-earth* packs + 1,000 gold + Reprieve card style + Display of Power card style
 
-![Reprieve card style](https://media.wizards.com/2023/images/daily/cardstyle_84718_reprieve.png) 
+![Reprieve card style](https://i.ormos.uk/d2/f7/d2f73ef2f1ceba083e946508bcf9bea1bc211dac2b2a0b8dee4881cf544175fb.png)
 
-![Display of Power card style](https://media.wizards.com/2023/images/daily/cardstyle_84811_displayofpower.png) 
+![Display of Power card style](https://i.ormos.uk/5d/b8/5db8e32fed1de374a934aa8bafd24d8aa38dd8b595249d742d94fd0b0862e1f2.png)
 
 * * *
 

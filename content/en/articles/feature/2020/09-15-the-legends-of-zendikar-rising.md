@@ -77,7 +77,7 @@ Whether you're running one as your commander or windmill slamming it pack 1, pic
 
 **Akiri, Fearless Voyager**
 
-![Akiri, Fearless Voyager](https://media.wizards.com/2020/images/daily/27Ymf6GSDD.jpg)
+![Akiri, Fearless Voyager](https://i.ormos.uk/55/64/5564621d69647f3c17bb89d3ef9e1c0e7c1c1909da8d59ebbb598d1ba206f4ef.png)
 
 Akiri, Fearless Voyager | Art by: [Ekaterina Burmak](https://web.archive.org/web/20200915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ekaterina%20Burmak%22%5D)
 
@@ -92,7 +92,7 @@ Read more about Akiri:
 
 **Zareth San, the Trickster**
 
-![Zareth San, the Trickster](https://media.wizards.com/2020/images/daily/tc3nnhbB2c.png)
+![Zareth San, the Trickster](https://i.ormos.uk/55/e1/55e17a4ca0d8ebd75967e7422473a9b9c10331bca0039b34d24bf32de561f616.png)
 
 Zareth San, the Trickster | Art by: [Zack Stella](https://web.archive.org/web/20200915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Zack%20Stella%22%5D)
 
@@ -107,7 +107,7 @@ Read more about Zareth:
 
 **Kaza, Roil Chaser**
 
-![Kaza, Roil Chaser](https://media.wizards.com/2020/images/daily/xpBq4zUMVB.jpg)
+![Kaza, Roil Chaser](https://i.ormos.uk/63/c0/63c0265166a5962593308d8c0a58943aaa8e59deb31e6b754011fb9ff0c18c6c.png)
 
 Kaza, Roil Chaser | Art by: [Ekaterina Burmak](https://web.archive.org/web/20200915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ekaterina%20Burmak%22%5D)
 
@@ -121,7 +121,7 @@ Read more about Kaza:
 
 **Orah, Skyclave Hierophant**
 
-![Orah, Skyclave Hierophant](https://media.wizards.com/2020/images/daily/dDewLe9EoF.png)
+![Orah, Skyclave Hierophant](https://i.ormos.uk/dc/9c/dc9c5da9a93565809cab4157975bbc6575b5353dad1dcf0ccc38706147faa44a.png)
 
 Orah, Skyclave Hierophant | Art by: [Heonhwa Choe](https://web.archive.org/web/20200915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Heonhwa%20Choe%22%5D)
 
@@ -135,7 +135,7 @@ Read more about Orah:
 
 **Anowon, the Ruin Thief**
 
-![Anowon, the Ruin Thief](https://media.wizards.com/2020/images/daily/7wEJsMcZjC.jpg)
+![Anowon, the Ruin Thief](https://i.ormos.uk/d6/62/d662ceade54fdfac1410f7cababb42e9151cac4f2f37981415adc48e2a162b8f.png)
 
 Anowon, the Ruin Thief | Art by: [Magali Villeneuve](https://web.archive.org/web/20200915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Magali%20Villeneuve%22%5D)
 
@@ -154,7 +154,7 @@ Read more about Anowon:
 
 **Obuun, Mul Daya Ancestor**
 
-![Obuun, Mul Daya Ancestor](https://media.wizards.com/2020/images/daily/ex8iV8PezC.jpg)
+![Obuun, Mul Daya Ancestor](https://i.ormos.uk/f5/cb/f5cbd24cc5e8d8b47e469e1b7853fd5ca097c7586deec9e84cd92347da4864d3.png)
 
 Obuun, Mul Daya Ancestor | Art by: [Chris Rallis](https://web.archive.org/web/20200915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rallis%22%5D)
 
@@ -168,7 +168,7 @@ Read more about Obuun:
 
 **Tazri, Beacon of Unity**
 
-![Tazri, Beacon of Unity](https://media.wizards.com/2020/images/daily/1t3xnDtFTI.jpg)
+![Tazri, Beacon of Unity](https://i.ormos.uk/65/3f/653fb4958f80ae602d5d4ada8163ef9a2c7861c65862216bc04950d90c9a9274.png)
 
 Tazri, Beacon of Unity | Art by: [Chris Rallis](https://web.archive.org/web/20200915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rallis%22%5D)
 
@@ -187,7 +187,7 @@ Read more about Tazri:
 
 **Linvala, Shield of Sea Gate**
 
-![Linvala, Shield of Sea Gate](https://media.wizards.com/2020/images/daily/2X8wubJQzI.jpg)
+![Linvala, Shield of Sea Gate](https://i.ormos.uk/57/06/570693c2a90510643ee85c8cff5f3abeec7b463a34e6446a4fb71e7eb0ebdb72.jpg)
 
 Linvala, Shield of Sea Gate | Art by: [Wayne Reynolds](https://web.archive.org/web/20200915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Wayne%20Reynolds%22%5D)
 
@@ -199,7 +199,7 @@ Linvala believes that the halos blind the angels from the day-to-day problems of
 
 **Drana, the Last Bloodchief**
 
-![Drana, the Last Bloodchief](https://media.wizards.com/2020/images/daily/PMG9Un19jR.jpg)
+![Drana, the Last Bloodchief](https://i.ormos.uk/32/97/3297904c838cd3cdc9c2375c0919e64c983a5c0b41495a883601a4cc38a73986.png)
 
 Drana, the Last Bloodchief | Art by: [Tyler Jacobson](https://web.archive.org/web/20200915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Tyler%20Jacobson%22%5D)
 
@@ -213,7 +213,7 @@ Read more about Drana:
 
 **Zagras, Thief of Heartbeats**
 
-![Zagras, Thief of Heartbeats](https://media.wizards.com/2020/images/daily/bPB6BokNGQ.jpg)
+![Zagras, Thief of Heartbeats](https://i.ormos.uk/31/33/3133dd6687a60fef1a46c8be306bd21403061546ddfc4d23d6fc49fd3b93ed55.jpg)
 
 Zagras, Thief of Heartbeats | Art by: [Anna Steinbauer](https://web.archive.org/web/20200915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Anna%20Steinbauer%22%5D)
 
@@ -223,7 +223,7 @@ His abilities as a rogue are not to be underestimated. He navigates the dangerou
 
 **Taborax, Hope's Demise**
 
-![Taborax, Hope's Demise](https://media.wizards.com/2020/images/daily/p4lRh1SwJs.jpg)
+![Taborax, Hope's Demise](https://i.ormos.uk/59/a2/59a279d98e026346199180d46f6da8ee138bf5a0d2d4b1b9853fbeeb4ab4cfce.jpg)
 
 Taborax, Hope's Demise | Art by: [G-host Lee](https://web.archive.org/web/20200915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22G-host%20Lee%22%5D)
 
@@ -231,7 +231,7 @@ In the wake of the Eldrazi's rise, many people of Zendikar feel that their gods 
 
 **Moraug, Fury of Akoum**
 
-![Moraug, Fury of Akoum](https://media.wizards.com/2020/images/daily/ArBDLkdjRc.jpg)
+![Moraug, Fury of Akoum](https://i.ormos.uk/82/aa/82aa9b1b29b790ed6cc58bb38f8275d73206da96962c2afb4ce8679e2c36d765.jpg)
 
 Moraug, Fury of Akoum | Art by: [Rudy Siswanto](https://web.archive.org/web/20200915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Rudy%20Siswanto%22%5D)
 
@@ -243,7 +243,7 @@ His horns have grown wild and cruel—perhaps larger than any minotaur in histor
 
 **Omnath, Locus of Creation**
 
-![Omnath, Locus of Creation](https://media.wizards.com/2020/images/daily/E2uCUkyj15.jpg)
+![Omnath, Locus of Creation](https://i.ormos.uk/b8/ac/b8aca1d2197419a3d7b61643b3eae442fb16979dbe44d64279d06235f632cba7.jpg)
 
 Omnath, Locus of Creation | Art by: [Chris Rahn](https://web.archive.org/web/20200915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rahn%22%5D)
 
@@ -253,7 +253,7 @@ The Eldrazi are gone now, but Omnath is still growing. What is its goal? If it i
 
 **Ashaya, Soul of the Wild**
 
-![Ashaya, Soul of the Wild](https://media.wizards.com/2020/images/daily/WMHuNOmpLO.jpg)
+![Ashaya, Soul of the Wild](https://i.ormos.uk/58/54/585420862f1bc5c60632645a860b2ac0e45ee6e7ac5c7880f0e777e83febfdd1.jpg)
 
 Ashaya, Soul of the Wild | Art by: [Chase Stone](https://web.archive.org/web/20200915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chase%20Stone%22%5D)
 
@@ -261,7 +261,7 @@ Ashaya was summoned by Nissa to fight the Eldrazi. Nissa named the elemental Ash
 
 **Phylath, World Sculptor**
 
-![Phylath, World Sculptor](https://media.wizards.com/2020/images/daily/Ng6BOyEK9N.jpg)
+![Phylath, World Sculptor](https://i.ormos.uk/62/8f/628f54c900d03d74cba4f01c27598ec5b16ab6055571451f4deec7dfc724bd49.jpg)
 
 Phylath, World Sculptor | Art by: [Victor Adame Minguez](https://web.archive.org/web/20200915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Victor%20Adame%20Minguez%22%5D)
 
@@ -271,7 +271,7 @@ Phylath is the exception. From the moment of its "birth," Phylath has only creat
 
 **Yasharn, Implacable Earth**
 
-![Yasharn, Implacable Earth](https://media.wizards.com/2020/images/daily/xZ0u1R6jMY.jpg)
+![Yasharn, Implacable Earth](https://i.ormos.uk/cd/1f/cd1f111d975f4dad3e87e20141df844ea4c6426d2a17783d003d39f6d048a99a.jpg)
 
 Yasharn, Implacable Earth | Art by: [G-host Lee](https://web.archive.org/web/20200915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22G-host%20Lee%22%5D)
 
@@ -283,7 +283,7 @@ As Yasharn tramples across the land, new growths spring up from its footprints, 
 
 **Verazol, the Split Current**
 
-![Verazol, the Split Current](https://media.wizards.com/2020/images/daily/wxNo4otCQ8.jpg)
+![Verazol, the Split Current](https://i.ormos.uk/4c/cd/4ccdb0178f35fcb07cb30dad691d5c3c2fbef209d8f979750c9e5095cc0bf04b.jpg)
 
 Verazol, the Split Current | Art by: [Daarken](https://web.archive.org/web/20200915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Daarken%22%5D)
 
@@ -297,7 +297,7 @@ Read more about Verazol:
 
 **Grakmaw, Skyclave Ravager**
 
-![Grakmaw, Skyclave Ravager](https://media.wizards.com/2020/images/daily/Hix9VL3zPL.jpg)
+![Grakmaw, Skyclave Ravager](https://i.ormos.uk/fa/c8/fac8373f4c4fd1ac16a749634599a9f3170871fff66a09a2e3a540b5f0459501.jpg)
 
 Grakmaw, Skyclave Ravager | Art by: [Filip Burburan](https://web.archive.org/web/20200915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Filip%20Burburan%22%5D)
 
@@ -311,7 +311,7 @@ Read more about Grakmaw:
 
 **Charix, the Raging Isle**
 
-![Charix, the Raging Isle](https://media.wizards.com/2020/images/daily/jKcmrtCrfy.jpg)
+![Charix, the Raging Isle](https://i.ormos.uk/e3/94/e394740494d1405b78900636a864349211b86143a4980ccd12fa4045fbecf688.jpg)
 
 Charix, the Raging Isle | Art by: [Viktor Titov](https://web.archive.org/web/20200915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Viktor%20Titov%22%5D)
 

@@ -60,7 +60,7 @@ In the first game, Braun-Duin got on the board with [Stoneforge Mystic](https://
 
 [Kuldotha Forgemaster](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kuldotha+Forgemaster) looked like it could turn things around for Santomassino, but Braun-Duin had [True-Name Nemesis](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=True-Name+Nemesis) and the race was on!
 
-![](http://media.wizards.com/2015/events/gpnj14/qf_braun-duin.jpg)
+![](https://i.ormos.uk/44/fc/44fc6e5c8df304e535059250f9fbfc0723eea8c6bfd4af33b1e4e6e0376844f1.jpg)
 
 [Kuldotha Forgemaster](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kuldotha+Forgemaster) started chaining out powerful artifacts like [Spine of Ish Sah](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spine+of+Ish+Sah) to destroy [Batterskull](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull) and [Wurmcoil Engine](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine) for some impressive pressure of his own.
 
@@ -74,7 +74,7 @@ Braun-Duin tried to apply pressure with [Young Pyromancer](https://web.archive.o
 
 Braun-Duin 1 - 1 Santomassino
 
-![](http://media.wizards.com/2015/events/gpnj14/qf_santomassino.jpg)
+![](https://i.ormos.uk/55/1c/551c11ff81285ace55a8ed583501da33e45753c659059f9b8794d6d7192ba70c.jpg)
 
 Santomassino was hoping that the third game would be all about [Chalice of the Void](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) too. Braun-Duin had different plans, though. [Force of Will](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) stopped the first [Chalice of the Void](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) and [Spell Pierce](https://web.archive.org/web/20141116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Pierce) stopped the second.
 

@@ -151,7 +151,7 @@ Part of the strength of a card like [Snapcaster Mage](https://web.archive.org/we
 
 Well, surveil is virtual card advantage. If you put a card you didn't want to draw into your graveyard—like, say, a land late in the game—that's nearly as good as drawing a card. And if you bin two cards that you didn't want. . .well, that's not that far behind drawing two cards; you're two cards deeper into your deck. It's virtual card advantage. Even though you didn't actually draw any cards, the end result is similar.
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_QaEcbo2Irf.jpg)
+![](https://i.ormos.uk/17/b0/17b096cdee6f0ebfd06763de1bda8abeb9aa5c067511910fbed168b2f2b261c2.jpg)
 
 Art by: [Mathias Kollros](https://web.archive.org/web/20180913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Mathias%20Kollros%22%5D+%5BMathias%5D+%5BKollros%5D)
 

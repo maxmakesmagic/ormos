@@ -96,7 +96,7 @@ Naiva supposed the ghostfire blade Tae Jin could call up using forbidden Jeskai 
 
 "My mother was a scribe who served Shu Yun before the fall. She survived Ojutai's purge and dedicated herself to saving what she could of the history and knowledge of the Jeskai Way. A few wanderers and scouts managed to escape and hide in the mountains. These people carry all that remains of the old way. My mother sent me into the wilderness to study with the man who became my master. He is the one who sent me to you. He taught me the way of the ghostfire blade so it would not be lost."
 
-![](https://media.wizards.com/2018/images/daily/cardart_UF_Ghostfire-Blade.jpg)
+![](https://i.ormos.uk/0e/44/0e4441c5ae6f871d255be68972e232634a28fb06184998def52e14b7411bf6ea.jpg)
 
 [Ghostfire Blade](https://web.archive.org/web/20180711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=394074) | Art by: [Cyril Van Der Haegen](https://web.archive.org/web/20180711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BCyril%5D+%5BVan%5D+%5BDer%5D+%5BHaegen%5D)
 
@@ -132,7 +132,7 @@ The old orc had climbed atop a flat rock, his form visible as a darker shadow as
 
 The clouds to the north had piled up in a portentous way over the rugged borderlands that Atarka considered the edge of her hunting territory. Flashes of lightning spanned the higher reaches, streaks of light that flashed and died. They were too far away to hear thunder.
 
-![](https://media.wizards.com/2018/images/daily/cardart_DTK_Island3.jpg)
+![](https://i.ormos.uk/db/e4/dbe4d49fe40818b62b359a32b1945b1673e055f96d4a6b8c1618767cfae3d919.jpg)
 
 [Island](https://web.archive.org/web/20180711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=405266) | Art by: [Florian de Gesincourt](https://web.archive.org/web/20180711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BFlorian%5D+%5Bde%5D+%5BGesincourt%5D)
 
@@ -196,7 +196,7 @@ His grave expression made her wish she had asked him a question that got him to 
 
 "She means a shaman, like your people have." Baishya wedged an elbow into Naiva's ribs as a reminder that only Temur shamans knew the secret of whispering, speaking mind to mind with other shamans. Naiva knew this skill existed because the two girls shared everything, part of the bond of being twins. But evidently that was no longer true.
 
-![](https://media.wizards.com/2018/images/daily/cardart_FRF_Whisperer-of-the-Wilds.jpg)
+![](https://i.ormos.uk/70/e5/70e5eded8e896c64085107c3b23f70d86f15c0faee3209fd7f74795ab34c51bb.jpg)
 
 [Whisperer of the Wilds](https://web.archive.org/web/20180711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperer+of+the+Wilds) | Art by: [David Gaillet](https://web.archive.org/web/20180711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BDavid%5D+%5BGaillet%5D)
 
@@ -250,7 +250,7 @@ It was warm by the fire; her cheeks felt scalded.
 
 "No, a different sort of goat. A smaller, domesticated goat that lives alongside humanoids. They're hardy creatures who thrive in the mountains where I come from."
 
-![](https://media.wizards.com/2018/images/daily/cardart_FRF_Mountain2.jpg)
+![](https://i.ormos.uk/f5/75/f5758ff19d64d8fe741cb139d4ed8f88fa68918f6693ce03a65cb30898de8d36.jpg)
 
 [Mountain](https://web.archive.org/web/20180711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=430877) | Art by: [Florian de Gesincourt](https://web.archive.org/web/20180711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BFlorian%5D+%5Bde%5D+%5BGesincourt%5D)
 
@@ -286,7 +286,7 @@ Watchfires had blazed all night far below. We had heard a distant buzz of activi
 
 "They will soon learn to be afraid." He craned his neck, shifting to get a better look down the mountain. A hiss of fire steamed from his nostrils. "How odd. A lone traveler climbs toward us. What frail human would dare?"
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_DvIB6H9FFp.jpg)
+![](https://i.ormos.uk/e2/db/e2db91ccabaecc8f32089bf18bef8ea809e5be5edcd10194b39dbe6ea321bdfa.jpg)
 
 Art by: [Yongjae Choi](https://web.archive.org/web/20180711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BYongjae%5D+%5BChoi%5D)
 
@@ -330,7 +330,7 @@ I would have asked what he meant by saying it was "convenient," but Chromium Rhu
 
 "That's not all. The chief claims that divine favor elevated him above his lowly subjects. Those who are touched by dragon's blood, or who drink or eat it, are considered holy and may live a life of ease and plenty while the less fortunate serve them as slaves."
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_irrvDGiWOh.jpg)
+![](https://i.ormos.uk/4e/cc/4ecc5f0ae596e1425f9bc28cbf3cbd89ff246f86edab37aabdb924750c6a4276.jpg)
 
 Art by: [Slawomir Maniak](https://web.archive.org/web/20180711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BSlawomir%5D+%5BManiak%5D)
 
@@ -374,7 +374,7 @@ The human eyes flashed with a pulse of annoyance, a glimpse into Chromium Rhuell
 
 But our elder brother's rage flared in a flash of staggeringly bright blue light. The air around us swirled. A strong gust shoved me backward like a blow. When the blinding-white haze faded, Chromium Rhuell in all his draconic magnificence loomed over us, shining like a mirror ablaze with light. His wings were spread wide and the flat crest of his face reflected the sun in my eyes so I could barely see.
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_BEwwayTuZd.jpg)
+![](https://i.ormos.uk/af/92/af9222457415e27cf82c71ec1d7c074342e945494a354fe8a4185831f654261c.jpg)
 
 Art by: [Chase Stone](https://web.archive.org/web/20180711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BChase%5D+%5BStone%5D)
 
@@ -404,7 +404,7 @@ My bones hummed. Whispers chased through my head as the wind moaned over the pea
 
 *He doesn't trust you and never has. He considers you an upstart, unworthy, fickle, and he'll have one of his spies stab you in the back the moment he sees an opportunity.*
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_vXAWs7n0Cc.jpg)
+![](https://i.ormos.uk/db/1b/db1bfa1ff933873ed16ec8b9ced938da2adc86bf15ce926ca26552d056aa3774.jpg)
 
 Art by: [Bastien L. Deharme](https://web.archive.org/web/20180711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BBastien%5D+%5BL.%5D+%5BDeharme%5D)
 
@@ -452,7 +452,7 @@ Built along a lakeside, the most distant settlement boasted its own miniature ve
 
 The palisade was so new, the scars of its building still tore through the earth, revealing fragile roots and plump pale worms. This heir had a single ballista placed by the settlement's gate, facing the road as if he were more concerned with human enemies than dragon flights. I flew out over the lake, not wanting to get too close to the weapon's venom-tipped bolts. Nicol swept a wide circle around the settlement and its fields, making sure everyone knew he was there.
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_mJWc6aRUNF.jpg)
+![](https://i.ormos.uk/5e/cc/5ecc055df4ae73e2c55907210efcd32b7fc665246c22b3b4dd9ebb8e65a0db06.jpg)
 
 Art by: [Svetlin Velinov](https://web.archive.org/web/20180711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BSvetlin%5D+%5BVelinov%5D)
 
@@ -484,7 +484,7 @@ Nicol flew out to me where I had remained hanging back, over the lake.
 
 The chief's son marched to the central settlement, now without its garrison of fearsome warriors, and he killed the chief's supporters and installed himself on the throne. Meanwhile Nicol roosted atop the birth mountain and with his presence there lured the two heirs each with their band of warriors higher and higher up the slopes, round and around until the two factions came face to face upon a rugged field of ancient lava. There they fought bitterly amid the sharp stones, the middle-aged man against the young woman. While the two armies struggled, Nicol flew down to the unguarded temple and burned it and its acolytes to the ground.
 
-![](https://media.wizards.com/2018/images/daily/cardart_FRF_Bathe-in-Dragonfire_Crop.jpg)
+![](https://i.ormos.uk/6c/21/6c21ba65819457d74a1dc5089fcbfb0ab0b7b045275728d3bb58060c8a76cb99.jpg)
 
 Art by: [Chris Rallis](https://web.archive.org/web/20180711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BChris%5D+%5BRallis%5D)
 
@@ -542,7 +542,7 @@ A vast and fearful sigh passed through the assembly. People sank to their knees,
 
 Deep in his coruscating gaze I caught a glimpse of the brothers with the wagon, back in Arcades's orderly realm, working in amity. That peace had been shattered by the abrupt upwelling of a long-buried grudge because Nicol had stuck a claw of doubt and envy into a vulnerable heart. The man, so stricken, had succumbed to a whisper that roused the worst in him.
 
-![](https://media.wizards.com/2018/images/daily/cardart_EMN_Murder.jpg)
+![](https://i.ormos.uk/06/d3/06d37fdb2b851746f89a954eb98e235734e089bc34033ad228844bc789268a2e.jpg)
 
 [Murder](https://web.archive.org/web/20180711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=414393) | Art by: [Tyler Jacobson](https://web.archive.org/web/20180711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BTyler%5D+%5BJacobson%5D)
 
@@ -594,7 +594,7 @@ Grandmother raised a hand to remind her that Fec, Rakhan, and Sorya were sleepin
 
 He shook his head. "That's all I know. The scroll I memorized ends there."
 
-![](https://media.wizards.com/2018/images/daily/cardart_FRF_Scroll-of0the-Masters.jpg)
+![](https://i.ormos.uk/0e/6f/0e6fbde2fbde6591bb52ab88de30bf42afb6ecf5b62081e500582617bf9c51c8.jpg)
 
 [Scroll of the Masters](https://web.archive.org/web/20180711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scroll+of+the+Masters) | Art by: [Lake Hurwitz](https://web.archive.org/web/20180711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BLake%5D+%5BHurwitz%5D)
 
@@ -610,7 +610,7 @@ Grandmother nodded with her usual calm, firelight flickering on her face so she 
 
 "This was no tempest-born dragon. This dragon vanished in a flash of golden light, like a second sun. It did not fly away. It was simply there, and then not there."
 
-![](https://media.wizards.com/2017/images/daily/cardart_FRF_Crux-of-Fate.jpg)
+![](https://i.ormos.uk/60/aa/60aa98d0bd57e5c34c5aa624a537f08ef55cfe17e4f5c10f36c928d0c48c50fd.jpg)
 
 [Crux of Fate](https://web.archive.org/web/20180711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crux+of+Fate) | Art by: [Michael Komarck](https://web.archive.org/web/20180711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BMichael%5D+%5BKomarck%5D)
 

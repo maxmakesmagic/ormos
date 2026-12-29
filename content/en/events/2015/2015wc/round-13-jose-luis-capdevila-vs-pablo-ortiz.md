@@ -62,7 +62,7 @@ Ortiz used Nissa’s Pilgrimage to ramp up to six lands. Capdevila, however, was
 
 Capdevila 0 - Ortiz 1
 
-![](http://media.wizards.com/2015/events/gpsan15/rd8_fm.jpg)  
+![](https://i.ormos.uk/3c/37/3c377da4f0943c479a2db9209c0b532d7994ed63f0af7439c060286377b39a1e.jpg)\
 *Jose Luis Capdevila hits a string of bad luck during Round 13.*
 
 **Game 2**

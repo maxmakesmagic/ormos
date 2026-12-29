@@ -63,7 +63,7 @@ The Top 8 of Pro Tour *Battle for Zendikar* ran the full gamut of experience on 
 
 On the other end of spectrum sat Ryoichi Tamada and Ricky Chin, both making their first appearance in a Pro Tour Top 8, both riding an incredible run through the first sixteen rounds of the tournament to advance to their first Pro Tour Sunday. Both were visibly nervous as they prepared for the first clash of the Top 8, as they prepared to play a match that would send one of them a critical step closer to the Pro Tour *Battle for Zendikar* title. 
 
-![](http://media.wizards.com/2015/events/ptbfz/qf_chin_tamada.jpg)  
+![](https://i.ormos.uk/db/e2/dbe228a76c77e92430a5cf99ec58c18da4e7d2df027ed5285a884fcc2894a449.jpg)\
 *The two Pro Tour Top 8 first-timers quickly got underway in the first match of the day.* 
 
 # The Decks
@@ -78,7 +78,7 @@ Tamada started the match with a mulligan to six, and he found himself under earl
 
 He fought back with [Seeker of the Way](https://web.archive.org/web/20151018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way), and when Chin failed to find his third land to morph a [Den Protector](https://web.archive.org/web/20151018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector)—he chose to cast it face-up instead—Tamada found his opening. He used [Jeskai Charm](https://web.archive.org/web/20151018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Charm) to put the Warden back on top of Chin's deck, both whittling the Canadian's board presence and, crucially, denying him a land on his next draw step.
 
-![](http://media.wizards.com/2015/events/ptbfz/qf_tamada1.jpg)  
+![](https://i.ormos.uk/16/de/16de83bbe19e265587784de0c6d9cec84a7b7ca5ad34f459e76314f3b94e77e0.jpg)\
 *Ryoichi Tamada may have been a stranger on the global stage, but he has made a name for himself in Japan through his Grand Prix finishes and his national-level tournament finishes.* 
 
 While Chin was forced to simply recast the Warden, Tamada began to pull ahead on board with [Gideon, Ally of Zendikar](https://web.archive.org/web/20151018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar). A third land allowed Chin [Deathmist Raptor](https://web.archive.org/web/20151018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor), but Tamada got aggressive with Gideon and began to attack with his team. While Chin had a maybe-Planeswalker of his own in [Nissa, Vastwood Seer](https://web.archive.org/web/20151018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Vastwood+Seer) to find a fourth land, the next attack step from Tamada left Chin with few options to survive. Faced with the inevitable when [Hangarback Walker](https://web.archive.org/web/20151018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) joined the team, Chin picked up his cards to move to the next game.
@@ -89,7 +89,7 @@ But Chin curved out perfectly on the play, chaining together [Warden of the Firs
 
 But Tamada wouldn't go down easily. He used [Silkwrap](https://web.archive.org/web/20151018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silkwrap) to remove the Raptor, and then tapped his chest lightly, accepting the hit as he fell to 6 life from Chin's attacks. Needing something big to stay in the game, the Japanese pro did exactly the opposite: attacking with a zero-power Jace into Chin's larger blockers. Puzzled at the play, Chin declined to block the Jace.
 
-![](http://media.wizards.com/2015/events/ptbfz/qf_chin1.jpg)  
+![](https://i.ormos.uk/cc/e5/cce567dca1d5cfd86b64ca672478451817fb350c2d4e5f9fc7d7a504d28723d9.jpg)\
 *Ricky Chin has demonstrated incredible discipline and skill for his first Pro Tour.* 
 
 Tamada's motives were soon made clear, as [Wingmate Roc](https://web.archive.org/web/20151018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc) joined the bird with a raid buddy thanks to the Jace attack. And as the birds gummed up the sky, Chin began to pay for his decision to let Jace squeak by. Using a second [Silkwrap](https://web.archive.org/web/20151018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silkwrap) to remove a [Warden of the First Tree](https://web.archive.org/web/20151018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+First+Tree), Tamada then transformed Jace. A timely [Dispel](https://web.archive.org/web/20151018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel) on Chin's [Dromoka's Command](https://web.archive.org/web/20151018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) cemented Tamada's status as back in the game, and both players dug in for a chaotic final few turns.
@@ -98,7 +98,7 @@ Tamada's motives were soon made clear, as [Wingmate Roc](https://web.archive.org
 
 Jace's Planeswalker version fell on the attack step, and the [Dromoka's Command](https://web.archive.org/web/20151018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) in hand meant that Tamada couldn't activate [Jace, Vryn's Prodigy](https://web.archive.org/web/20151018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy) without risking it falling before transforming. That meant he needed the top of his deck to provide an answer. With Chin at 9 life and no blockers for Tamada's two 3/4 fliers, he was drawing live to a [Jeskai Charm](https://web.archive.org/web/20151018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Charm) to close out the game.
 
-![](http://media.wizards.com/2015/events/ptbfz/qf_chin2.jpg)  
+![](https://i.ormos.uk/a8/09/a809b482f77877a2fbc96aa5a2126159f56929f246c2e32f45ff2bb3fade27ff.jpg)\
 *Chin was not about to let his tournament life end in two games.* 
 
 Tamada untapped, drew his card, and found… nothing. He picked up his cards and sent the pair into the decider.
@@ -115,7 +115,7 @@ Corner turned.
 
 But turning the corner is far from the same as closing out the game, and when Tamada tapped out to cast [Wingmate Roc](https://web.archive.org/web/20151018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc)—choosing not to transform his Jace—Chin had a window to make a big play.
 
-![](http://media.wizards.com/2015/events/ptbfz/qf_tamada2.jpg)  
+![](https://i.ormos.uk/9f/65/9f655ad817644fae3bcae9242ee3a0658692d7791d46e725670d018fd1883e0b.jpg)\
 *Tamada's navigation of the final game has made this quarterfinals a Pro Tour classic.* 
 
 Instead, his draw step yielded only a land, though that was enough to allow him to get in on the Planeswalker game, transforming [Nissa, Sage Animist](https://web.archive.org/web/20151018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Sage+Animist) and activating it to draw a card. That card was arguably the best in his deck: [Dromoka's Command](https://web.archive.org/web/20151018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command).

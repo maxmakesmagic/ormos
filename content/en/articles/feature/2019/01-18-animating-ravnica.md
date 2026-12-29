@@ -69,31 +69,31 @@ You may have already seen these animations during the *MTG Arena* Early Access S
 
 [Angel of Grace](https://web.archive.org/web/20190118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Grace) swoops into action to protect you in the direst situations.
 
-![Angel of Grace](https://media.wizards.com/2019/images/daily/uDyuqWiKHI.gif)
+![Angel of Grace](https://i.ormos.uk/4a/6e/4a6e6ae58752fb4435a3b3fa27535afd1f94eea4985f5b65d6bb6d40239f75e4.gif)
 
 * * *
 
 [Rakdos, the Showstopper](https://web.archive.org/web/20190118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos%2C+the+Showstopper) lives to be entertained—and what's more entertaining than random death?
 
-![Rakdos, the Showstopper](https://media.wizards.com/2019/images/daily/9LLFoaGAcn.gif)
+![Rakdos, the Showstopper](https://i.ormos.uk/33/62/33629bbe7188f7a5a412980db6a3b9b27b46274a05e36e6513f0ed120916f7b7.gif)
 
 * * *
 
 [Ravager Wurm](https://web.archive.org/web/20190118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravager+Wurm) erupts from underground, eating a tasty creature or maybe just leaving a crater in the earth.
 
-![Ravager Wurm](https://media.wizards.com/2019/images/daily/gPW9hs5GKc.gif)
+![Ravager Wurm](https://i.ormos.uk/a1/14/a114d9c1fb5cecdd0d29b7d604ed19eaf2467e249350ce0da99b89a8e290a33c.gif)
 
 * * *
 
 [Skarrgan Hellkite](https://web.archive.org/web/20190118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skarrgan+Hellkite) looms over the battlefield, rushing headlong into battle or patiently keeping your opponents at bay.
 
-![Skarrgan Hellkite](https://media.wizards.com/2019/images/daily/cqMi21b3kQ.gif)
+![Skarrgan Hellkite](https://i.ormos.uk/80/be/80bef28bb6f4f4148588c502ea0f1afcb0ad159d26cd100648468525cdd7557b.gif)
 
 * * *
 
 And if you're looking to keep the damage party going long term, it doesn't get much better than a turn-three [Spawn of Mayhem](https://web.archive.org/web/20190118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawn+of+Mayhem)!
 
-![Spawn of Mayhem](https://media.wizards.com/2019/images/daily/g391TYmVme.gif)
+![Spawn of Mayhem](https://i.ormos.uk/87/97/8797cf5daf13998e9709fd91c8503094a2355eac6ca865c900af47ad442cc736.gif)
 
 * * *
 

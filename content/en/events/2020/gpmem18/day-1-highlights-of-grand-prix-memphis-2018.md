@@ -69,7 +69,7 @@ Today, 1082 explorers have brought their new Standard decks to the Memphis Cook 
 
 These decisions were not taken lightly. All we wanted was to create a better world, a more balanced world. With the weakening of overly-dominant archetypes which were previously suppressing all others, we witnessed a surge in diversity today.
 
-![](http://media.wizards.com/2018/events/gpmem18/gpmem18_d1highlights_01.jpg)
+![](https://i.ormos.uk/de/47/de47dc9f21dcfaab46c63188a89a614196ea1a8a7b729db51038bb5fb5cdcc55.jpg)
 
 There were 15 distinct archetypes from among the 25 decks which won [Grand Prix Trials](https://web.archive.org/web/20220813084054/https://magic.wizards.com/en/events/coverage/gpmem18/trial-winning-decklists-grand-prix-memphis-2018-2018-02-24) yesterday, all of which were competitive enough to beat four opponents in a row. You still had to be sure that you could take down the big boys such as Mono-Red Aggro and Blue-Black Control, but the beauty was that you could now compete on the same level with at least ten other deck choices!
 
@@ -83,7 +83,7 @@ While we do not know what decks will make the Top 8 tomorrow, we are seeing a lo
 
 During the early rounds, it was difficult to determine how to metagame felt like. To gain a little perspective, we decided to handpick twenty players from the floor. From a select pool of Pro Tour Hall of Famers, Platinum pros, Gold pros, and the most distinguished players, we took a look at what they were playing – collectively.
 
-![](http://media.wizards.com/2018/events/gpmem18/gpmem18_d1highlights_02.jpg)
+![](https://i.ormos.uk/04/5e/045ebd4dddc2a4dc12ecb252e908775c0bc96ccd114ff7cfc7b8aca3c62e05e3.jpg)
 
 *   (1) Seth Manfield
 *   (14) Marcio Carvalho
@@ -114,7 +114,7 @@ Mono-Red remained a strong contender even with the lack of [Rampaging Ferocidon]
 
 Many of these pros will return tomorrow, and we will be able to shed more light on their deck choices.
 
-![](http://media.wizards.com/2018/events/gpmem18/gpmem18_d1highlights_03.jpg)
+![](https://i.ormos.uk/32/06/3206bcb40f34a2c48f53882d0a7a7b933dc994252578b2eaec86c53895166fb0.jpg)
 
 # Showcasing the Iconic Lands of Ixalan
 
@@ -605,7 +605,7 @@ When the dust had settled, a total of seven 8-0 players were born from among 108
   
  With the knowledge that their path to the Top 8 was slightly more comfortable than the rest of the field, these players headed back for a well-deserved rest, for their battles would continue tomorrow.
 
-![](http://media.wizards.com/2018/events/gpmem18/gpmem18_d1highlights_names.jpg)*(from left to right) Matthew Kling, Matt Severa, Corey Baumeister, Aaron Barich, Ethan Dasher, Peter Ingram, Charles Porges*
+![](https://i.ormos.uk/0e/a5/0ea5129a1fbd8e74dd8175972b771b01f66079b04e7ca88891ae1b8320a20ff0.jpg)*(from left to right) Matthew Kling, Matt Severa, Corey Baumeister, Aaron Barich, Ethan Dasher, Peter Ingram, Charles Porges*
 
 <section class="archive-deck" data-deck id="matthew_klings_grixis_energy">
 <h2>Matthew Kling's Grixis Energy</h2>

@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/Blitz_Team.jpg)
+![](https://i.ormos.uk/61/f0/61f09cafc4287f5b1d75d2db2724fc42e9fd18ee58e9b80fd3ea7917bec8cbd2.jpg)
 
 Jarron Puszet and Joe Soh headline a team featuring three first-time Pro Tour competitors under the banner of Blitz for the 2017–18 season!
 

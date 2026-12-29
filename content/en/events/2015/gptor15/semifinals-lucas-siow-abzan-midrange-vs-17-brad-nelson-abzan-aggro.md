@@ -72,7 +72,7 @@ Siow started with a [Thoughtseize](https://web.archive.org/web/20150504000000/ht
 
 “Ballsy from you too,” Nelson retorted. The two smiled.
 
-![](http://media.wizards.com/2015/events/gpsao15/SF---Brad-Nelson.jpg)
+![](https://i.ormos.uk/f3/90/f390caa8f83062de3fe121ae34daf3f7333e87a791152fbbdd6e910beafe142e.jpg)
 
 This [Thoughtseize](https://web.archive.org/web/20150504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) battle continued, as did the banter. But one thing stopped coming—Lucas Siow’s lands.
 
@@ -84,7 +84,7 @@ Nelson had anything.
 
 **(17) Brad Nelson 1 – 0 Lucas Siow**
 
-![](http://media.wizards.com/2015/events/gptor15/SF---Lucas-Siow.jpg)
+![](https://i.ormos.uk/91/54/9154042082d95a2fd15618318ff0d846d58683abfcc5cb2cf78aa0cf21671d79.jpg)
 
 In the second game, both players kept less-suspect opening hands, but Siow still played out a turn-two [Den Protector](https://web.archive.org/web/20150504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector), because he knew the Abzan Aggro deck was fast, and a 2/1 would be better than no turn-two play.
 

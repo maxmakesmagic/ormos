@@ -73,7 +73,7 @@ The biggest challenge to this was taking the first step and actually doing it. I
 
 The more we get into developing two-block worlds, the more we realize that we have to reevaluate how we do all of our processes, and that we need to update many of them. The increased rate of rotation adds in some really interesting possibilities for two-card combo overlaps or mechanical overlaps in Standard, when pushed for the right period of time. We would have never allowed battle lands and fetch lands to overlap in the old model, where it would've been for a full year. Now, that experiment seems to have turned out less well than I, at least, would've hoped for Standard, but I believe that we have learned some things from it and it will lead to better Standard environments in the future. I think it's important to realize that we are looking at how to make sure that *Magic* will be as good as possible in 20 years from now, and that means running experiments like this from time to time. Data is important.
 
-![Comparative Analysis art](http://media.wizards.com/2016/images/daily/cardart_OGW_Comparative-Analysis.jpg)
+![Comparative Analysis art](https://i.ormos.uk/f7/3f/f73ff4f1621efc13ed4b48be69c7f19824c5669653e44978c501b5f350675cce.jpg)
 
 [Comparative Analysis](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Comparative+Analysis) | Art by [Willian Murai](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Willian+Murai%22%5d)
 

@@ -124,7 +124,7 @@ Have you ever wondered what *Magic: The Gathering* cards would look like if the 
 
 It's time to let you in on the secret. *Secret Lair*.
 
-![Secret Lair packaging](https://media.wizards.com/2019/images/daily/BgNr6kxq7b.jpg)
+![Secret Lair packaging](https://i.ormos.uk/1e/08/1e08b53e858988b5b20e50526fed44996f10352d60fffd714c4925f589f0f499.jpg)
 
 *Secret Lair* is a *Magic: The Gathering* brand unlike anything in the history of the game. It's a love letter for *Magic* fans, with eye-popping designs and never-before-seen art styles. We're kicking off *Secret Lair* with unique "drops" in the form of timeboxed-to-demand (we'll explain what that means later) collectible card drops made with care for the community by the fans inside Wizards of the Coast, starting on December 2 timed to each day of the week—and if you miss one drop, it's gone forever!
 
@@ -142,7 +142,7 @@ All times are PST.
 
 # Bitterblossom Dreams
 
-![Bitterblossom card images](https://media.wizards.com/2019/images/daily/RJRGhW5GxL.jpg)
+![Bitterblossom card images](https://i.ormos.uk/c6/9a/c69a0ad0225922f1e86c33bf2f0e4ba03a3cb013c1430ca7c8821367f75f8954.jpg)
 
 **On sale:** December 3, 9 a.m. – December 4, 9 a.m.
 
@@ -164,7 +164,7 @@ Check out an unboxing of Bitterblossom Dreams from Kenji Egashira here:
 
 # Eldraine Wonderland
 
-![Eldraine Wonderland card images](https://media.wizards.com/2019/images/daily/plw8Xfys2G.jpg)
+![Eldraine Wonderland card images](https://i.ormos.uk/67/dd/67dde74cfd44010b5ae972831c25798eda6a3d7d19149246f3612d898b093f61.jpg)
 
 **On sale:** December 4, 9 a.m. – December 5, 9 a.m.
 
@@ -188,7 +188,7 @@ Check out an unboxing of Eldraine Wonderland from Amy the Amazonian here:
 
 # Restless in Peace
 
-![Restless in Peace card images](https://media.wizards.com/2019/images/daily/DJM4JZaywT.jpg)
+![Restless in Peace card images](https://i.ormos.uk/4a/be/4abeee3c97168584fb610fed237e0749342782644cb2bc313d2d1c9f2ffa3d38.jpg)
 
 **On sale:** December 5, 9 a.m. – December 6, 9 a.m.
 
@@ -212,7 +212,7 @@ Check out an unboxing of Restless in Peace from Noxious here:
 
 # Seeing Visions
 
-![Secret Lair Serum Visions image](https://media.wizards.com/2019/images/daily/i8OEfuWHY2.jpg)
+![Secret Lair Serum Visions image](https://i.ormos.uk/6c/95/6c95978e0b6956379c119db3b7ba43036bd48a6a70b2829bf5342f70066bb4a9.jpg)
 
 **On sale:** December 6, 9 a.m. – December 7, 9 a.m.
 
@@ -236,7 +236,7 @@ Check out an unboxing of Seeing Visions from The Asian Avenger here:
 
 # \<explosion sounds>
 
-![<explosion sounds> images](https://media.wizards.com/2019/images/daily/M7YTelcDPp.jpg)
+![<explosion sounds> images](https://i.ormos.uk/a6/e5/a6e56e67a4d42895dd7b49bff2e6e930cdadd8d4499f802fc6111b84602504b2.jpg)
 
 **On sale:** December 7, 9 a.m. – December 8, 9 a.m.
 
@@ -262,7 +262,7 @@ Check out an unboxing of \<explosion sounds> from PleasantKenobi here:
 
 # Kaleidoscope Killers
 
-![Kaleidoscope Killers card images](https://media.wizards.com/2019/images/daily/HkPJJnt8kh.jpg)
+![Kaleidoscope Killers card images](https://i.ormos.uk/0c/f8/0cf864ee48bed50e232cf911f78773bdf09578b364be24db30787fe47eed6b6c.jpg)
 
 **On sale:** December 8, 9 a.m. – December 9, 9 a.m.
 
@@ -282,7 +282,7 @@ Check out an unboxing of Kaleidoscope Killers from The Command Zone here:
 
 # OMG KITTIES!
 
-![OMG Kitties! card images](https://media.wizards.com/2019/images/daily/RTKZLZisJe.jpg)
+![OMG Kitties! card images](https://i.ormos.uk/0f/c8/0fc8c764edfb568f5de24ef0eb9feb11b48221280bcd55a1ce326e137d78512f.jpg)
 
 **On sale:** December 9, 9 a.m. – December 10, 9 a.m.
 
@@ -346,7 +346,7 @@ First of all, each drop will be timeboxed-to-demand collectible card drops for e
 
 In addition to the 24-hour drop window, we also have a bundle of all seven drops available for 24 hours starting December 2 at 9 a.m. PST. You can order all seven drops at once for $199.99 (they would be $229.93 if ordered separately). Here's a handy chart:
 
-![Sale Chart](https://media.wizards.com/2019/images/daily/PDxPaDu4C1.jpg)
+![Sale Chart](https://i.ormos.uk/63/b3/63b35b687401c255e41048aed1e57dc8a0b07411981bbf4ce716d989d2bba73e.jpg)
 
 This is an English-only product that can be shipped to many countries around the world. Here's a list of countries we currently ship to:
 

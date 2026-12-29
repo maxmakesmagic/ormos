@@ -54,13 +54,13 @@ render_recovery: []
 ---
 Don't you just open a dozen boosters and hope that three decks magically fall into place? Building three great Team Limited decks isn't always a walk in a park, not even for seasoned veterans Pascal Maynard (A), Brain Braun-Duin (B) and Shaheen Soorani (C).
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D1_TeamDegeneratesBio.jpg)
+![](https://i.ormos.uk/6e/78/6e78c0e6cff0f337c669041261597d6a2bac481c622d4c3d65cc20588816e596.jpg)
 
 For some reason, they've decided to name themselves "Team Degenerates", which raises some eyebrows. As a fellow world traveler and *Magic* player, I don't see anything degenerate about flying upwards of 12 hours to play in a *Magic* tournament. 
 
 That's living the life!
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D1_TwitterTeamDegenerates.jpg)
+![](https://i.ormos.uk/6d/59/6d592e17aef25b4ea57597d201b2b21e1107b37a13a59692242d3028f5e467b7.jpg)
 
 Here's how the story went. Braun-Duin and Soorani were looking for a third on the Twitterverse, and Maynard shares that he had won the "Twitter Lottery" and "earned" the honor of joining the duo.
 
@@ -68,7 +68,7 @@ Here's how the story went. Braun-Duin and Soorani were looking for a third on th
 
 By "reasonable", Maynard was referring to a hefty $1,700 but it was an investment that he was willing to make for this quest for glory.
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D1_TeamDegenerates.jpg)
+![](https://i.ormos.uk/f1/8a/f18ae4a21a034745a51e85e095e9e7637afbeeed6d45b3befdb9d8d562c6e05e.jpg)
 
 To put things in perspective, Team Degenerates is hoping for at least a 11-3 finish. That will give Soorani enough points for Silver, and lock Maynard for Platinum. And of course, since Braun-Duin is in the thick of the race for Grand Prix Master, he will be happy to pick up as many Pro Points as he can.
 
@@ -76,7 +76,7 @@ To put things in perspective, Team Degenerates is hoping for at least a 11-3 fin
 
 After receiving their pool, they started by customarily sifting out the unplayables and untouchables. "Is that the trash pile?" Braun-Duin murmured as he quickly threw a bunch of Blue cards onto the growing stack. "Oh jeez, I think all the Blue cards are trash."
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D1_TrashPile.jpg)  
+![](https://i.ormos.uk/86/4e/864ee9cec629364855e7efbb943e6560d11ea16e0b0bd8ca6cceb7c028f0baaa.jpg)\
 *The "Trash Pile" of unloved cards.* 
 
 Indeed, Blue was by far the weakest color in their pool, while Black was glaringly strong. [The Gitrog Monster](https://web.archive.org/web/20160702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Gitrog+Monster) was one of their many standout bombs, and the team quickly worked on determining if Black and Green were match-made in heaven.
@@ -87,7 +87,7 @@ The answer was yes, and Soorani began working on the core of his Black-Green Del
 
 "I mean, this deck is almost guaranteed Delirium if we build it right," Soorani shared. "The issue is whether we want to build this deck in a way where it is easier to hit Delirium by playing slightly worse cards (such as [Explosive Apparatus](https://web.archive.org/web/20160702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explosive+Apparatus)), or to make our deck more powerful by sacrificing the ease of hitting Delirium. We need to strike a balance between the two factors."
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D1_BGDeck.jpg)  
+![](https://i.ormos.uk/ed/0f/ed0f585f8000e2f4d5ebcbb48c78b08028bf8b5289ff502f39f09ed1d411d1fd.jpg)\
 *Soorani will be polishing this diamond in the rough, en-route to figuring out what the other two decks are.* 
 
 With the easiest deck almost ready to go, they still needed to figure out what the other two decks looked like.
@@ -118,7 +118,7 @@ Funnily, the transforming Werewolves seemed to be an oddly good fit too.
 
 Soorani rebuttal against Braun-Duin was that he also had [Silent Observer](https://web.archive.org/web/20160702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silent+Observer), [Mad Prophet](https://web.archive.org/web/20160702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mad+Prophet), [Nahiri, the Harbinger](https://web.archive.org/web/20160702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nahiri%2C+the+Harbinger) and double [Drownyard Explorers](https://web.archive.org/web/20160702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drownyard+Explorers). Do they really want to be saying "go" on turn 4?
 
-![](http://media.wizards.com/2016/events/gpsao16/gpSaoPaulo16_D1_BBDMaynard.jpg)
+![](https://i.ormos.uk/f7/a2/f7a2e2fb081d5c4bdf2436ee9256eaaf239c92f711c46ccffefcc1ea2e21bddc.jpg)
 
 For a brief moment, they experimented with the combination of a Blue-Green deck and a White-Red deck, but all players had their reservations and quickly undid it.
 

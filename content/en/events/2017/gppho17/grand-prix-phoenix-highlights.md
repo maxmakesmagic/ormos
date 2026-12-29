@@ -71,7 +71,7 @@ That seems wrong to anyone who follows Grand Prix, because for a long time Calca
 
 But alas it was ... Until this weekend.
 
-![](https://media.wizards.com/2017/events/gppho17/Darth-Calculator.jpg)
+![](https://i.ormos.uk/11/36/1136df0c87b7449cd59483add025f250363b07b3d05701cf1e00e67d6ca1aeb1.jpg)
 
 The Darth Calculator drafted the decks that made him famous—those low-to-the-ground, hyper aggressive ones—and 3-0'ed the final pod just like he needed to, netting his eighth Grand Prix Top 8.
 
@@ -85,7 +85,7 @@ Though his evening was cut short by an unexpected Swedish Hall of Famer, Anton J
 
 Speaking of Anton Jonsson, he was making the highlight reel *well* before he snuck into 8th place on tiebreakers.
 
-![](https://media.wizards.com/2017/events/gppho17/QF---Jonsson.jpg)
+![](https://i.ormos.uk/1c/b8/1cb83bb034865ec1b5bebb5ac8590ea53ab19476cdf6f220ead5eacb86b7c02d.jpg)
 
 For much longer than Calcano, Jonsson's been in a dry spell. It's been a full seven years since Jonsson has seen the Grand Prix final rounds. But that's mostly because he's been in a hyperbaric chamber, having his Limited knowledge stored for future generations.
 
@@ -107,7 +107,7 @@ Pro Tour Top 8er Andrea Mengucci failed to recognize the Pro, and it became a bi
 
 It's not crazy that the young Mengucci wouldn't know Jonsson—but he sure does now! Jonsson was always a Limited specialist—4 out of 5 of Jonsson's Pro Tour Top 8s (including his finals appearance) were in 40-card formats—and he showed that he hasn't missed a step.
 
-![](https://media.wizards.com/2017/events/gppho17/gpphx17_Anton-Close.jpg)
+![](https://i.ormos.uk/2d/59/2d5908883241047bb4d611220f5992461e5e21a54d8257714c2e66b6591b93bd.jpg)
 
 Though he lost to eventual winner Sean Miller in the semifinals, many more eyes will be on Jonsson next week at the Pro Tour—and no one would be foolish enough not to recognize him.
 
@@ -115,7 +115,7 @@ Though he lost to eventual winner Sean Miller in the semifinals, many more eyes 
 
 A bit further from the Top 8, but not much, was the stellar weekend two-time World Champion Shahar Shenhar had. After a 9-0 Day 1, Shenhar had his game face on, and he was ready to play.
 
-![](https://media.wizards.com/2017/events/gppho17/Shenhar-close-up.jpg)
+![](https://i.ormos.uk/43/5b/435b057700b55df6ecbe407faa7dfe6f09c48c47a83182e39c7f2526196dc404.jpg)
 
 That might sound silly—a World Champion amping for a Grand Prix—but Shenhar has been out of the limelight for a while, and had not played *Magic* at all in the last few months. Instead he's been traveling around Israel with his family. One could jovially say “enjoying a retirement."
 
@@ -131,7 +131,7 @@ It was touch-and-go for a while in Day 2, but he finished with 36 points, and wa
 
 All right, this is a small one, but it's a victory none the less, and worth celebration. Consummate mensche Dave Williams has been attending more Grand Prix and Pro Tours in the last few years, and has been feeling the bug like the old days.
 
-![](https://media.wizards.com/2017/events/gppho17/gpphx17_R2-David-Williams.jpg)
+![](https://i.ormos.uk/92/87/9287e0338e8d1d17915df2f948cb7aa797462996abe3ab820f4fb1fe47b237c3.jpg)
 
 But there are problems with getting that bug back—sometimes you start overthinking and obsessing, and thinking about the wrong things. In this instance, Williams had realized that at his last *four* Grand Prix, he'd gone 10-2, then 0-3. He was literally 0-X after Round 12—and was in Top 8 contention every time.
 
@@ -139,7 +139,7 @@ This weekend, he was again 10-2 after the first twelve rounds. And again he lost
 
 There was exactly one thing that could work—winning Round 15. That's exactly what Williams did. He won his last round and ended the streak. He was so satisfied after the round, you'd think he'd made the Top 8.
 
-![](https://media.wizards.com/2017/events/gppho17/gpphx17_Dave-Willams.jpg)
+![](https://i.ormos.uk/d2/d4/d2d4ad6f997751782c09fbcb2b8694601ff8f5919a764172df3cc69dd94583fc.jpg)
 
 Not all moments happen in front of the cameras, but are still worth shining a little light on.
 
@@ -147,11 +147,11 @@ Not all moments happen in front of the cameras, but are still worth shining a li
 
 Sean Miller might not yet be a household name, in fact, he just started in earnest to try and improve his game online, but it's real clear it's working. He barreled through the first day undefeated, then despite losing the last round of Swiss to Paul Dean, made it to the Top 8.
 
-![](https://media.wizards.com/2017/events/gppho17/gpphx17_D1-Sean-Miller-undefeated.jpg)
+![](https://i.ormos.uk/ec/6c/ec6c1e6aa71b58cf2ed3c33fb0a2ccb961b2f45bf447d077a0d33a62357ade7f.jpg)
 
 And once there, he drafted a consistent, if unexciting Red-White deck, and just rocked it all the way through the finals. He beat both Hall of Famer Anton Jonsson and the benevolent duke of men, Reid Duke on his way to the trophy.
 
-![](https://media.wizards.com/2017/events/gppho17/Finals.jpg)
+![](https://i.ormos.uk/6d/c9/6dc9dfd92f413e02eb4f2c20bf1c8b691617420c7b97b9386e8bf17e3bb68aa1.jpg)
 
 There was plenty to single out about Miller that made his win worthwhile—his eight years of Naval service, his earnest attempt to get better and better at the Classic Tetris World Championships, or his emphasis and pride he takes in his college degree he's working on in graphic design. But something that stood out the most was just how nice he was.
 
@@ -161,7 +161,7 @@ In a solid three games, where Miller only fell victim to [Wakening Sun's Avatar]
 
 It was a great story, and many of us are excited to see Miller on the Pro Tour.
 
-![](https://media.wizards.com/2017/events/gppho17/gpphx17_Sean-Trophy-2.jpg)
+![](https://i.ormos.uk/79/1d/791dafef4129578f4353ab76f9116665a6cf919db73df0bda21c420bc6332a21.jpg)
 
 ### **PTQ Top 8 Decks**
 

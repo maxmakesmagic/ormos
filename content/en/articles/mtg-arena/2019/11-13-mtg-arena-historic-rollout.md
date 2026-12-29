@@ -116,7 +116,7 @@ Ultimately, with only a handful of slots to fill, we needed to narrow things dow
 *   It was important to demonstrate the range of cards that live in Historic, and so we even looked at cards that are popular for Cubes and in Commander, a format with a very long reach.
 *   We considered limiting ourselves to cards that are legal in Modern or Pioneer, but at the end of the day, Historic isn't intended to be either of those. A smattering of legal cards doesn't suddenly make a full format, and we'd rather let Historic stand on its own terms, not as an incomplete version of something else.
 
-We'll learn more about what Historic wants as all of you dig into it, and future Anthologies may lean more in one direction or another as a result. But today, we want to provide cards for a variety of approaches, from casual brews to cutthroat competition. We think that there's something here for everyone. But enough standing around—let's take a look!![Historic Cards](https://media.wizards.com/2019/images/daily/bigimage.png)
+We'll learn more about what Historic wants as all of you dig into it, and future Anthologies may lean more in one direction or another as a result. But today, we want to provide cards for a variety of approaches, from casual brews to cutthroat competition. We think that there's something here for everyone. But enough standing around—let's take a look!![Historic Cards](https://i.ormos.uk/fb/9a/fb9a27364d8ae336b7e1cf7a115b0567118a1480485fea08058dc8eee8844a75.png)
 
 To dive deeper into the possibilities these cards offer, we have decks to share from some of the first folks to tinker with them: our friends upstairs at the Tabletop Studio. Here's Ian Duke to tell you more.
 

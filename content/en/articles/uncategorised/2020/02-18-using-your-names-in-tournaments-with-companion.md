@@ -68,7 +68,7 @@ Previously when you joined or hosted an event using *Companion*, you weren't pro
 
 Now when you join or host an event and don't have a first or last name saved, you'll be prompted with this screen:
 
-![Companion First Last Name](https://media.wizards.com/2020/images/daily/Companion%20-%20First%20Last%20Name.png)
+![Companion First Last Name](https://i.ormos.uk/21/a9/21a917e2c8029ea23e6117149749df78d7d65b7a57979b5c52d4f5e0d4c58b73.png)
 
 Simply add a first and last name, submit, and you'll be ready to join or host your event!
 
@@ -76,11 +76,11 @@ Simply add a first and last name, submit, and you'll be ready to join or host yo
 
 If you need to change the name on your account because of a name change, or even if you simply made a mistake during registration, you can do that at any time through your MyAccounts profile online *or* directly in *Companion*. When you join or host events, you'll see a screen that looks like this:
 
-![Companion Joining As](https://media.wizards.com/2020/images/daily/Companion%20-%20Joining%20As.png)
+![Companion Joining As](https://i.ormos.uk/f1/95/f195f6943ecbceb5dbe583aee90aeefbc2508aa670997568109b0e17b484208d.png)
 
 If you'd like to change your name, simply click on the pencil icon or anywhere in the name display ribbon and you'll be free to edit:
 
-![Companion Update Account](https://media.wizards.com/2020/images/daily/Companion%20Update%20Account.png)
+![Companion Update Account](https://i.ormos.uk/fc/17/fc179f216e8e36e40421ffc659d32dc20dde6a92b6ccbf746b9711bbcf7fd492.png)
 
 There are no extra steps to update your name information as there were in years past on older Wizards account systems. Simply update directly through the [myaccounts.wizards.com](https://web.archive.org/web/20200218000000/https://myaccounts.wizards.com/) website or directly through *Companion*, and you're all set!
 

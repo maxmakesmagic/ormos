@@ -69,7 +69,7 @@ Building a sealed deck from can be a difficult task. I walked through the proces
 
 Winning a match at the Grand Prix level is an accomplishment in its own rite. Starting off the first day with an undefeated record is another. These five players (Richard Liu, and John Walski at 8-0-1) have ended the day of *Core Set 2019* undefeated! I caught up with each of these players to discuss some of the keys to their success and what you can do to improve your *Core Set 2019* sealed deck game.
 
-![](http://media.wizards.com/2018/events/gpsac18/2018_GPSAC-ThiagoSaporito_EOD.jpg)
+![](https://i.ormos.uk/59/5e/595e21abbd6689fb12e454d833972f2b2446cec5ace1406c8970e8695e715c8a.jpg)
 
 *Thiago Saporito*
 
@@ -133,7 +133,7 @@ Most Important Thing for Sealed Deck of *Core Set 2019*: Focus on a good curve i
 </div>
 </section>
 
-![](http://media.wizards.com/2018/events/gpsac18/2018_GPSAC-MaxMick_EOD.jpg)
+![](https://i.ormos.uk/9f/46/9f462ba1e5748bee08c4edfffa982eaa71c83391b72ec5a1ec95497e9d9303c9.jpg)
 
 *Max Mick*
 
@@ -211,7 +211,7 @@ Most Important Thing for Sealed Deck of *Core Set 2019*: Don't be afraid to spla
 </div>
 </section>
 
-![](http://media.wizards.com/2018/events/gpsac18/2018_GPSAC-HunterCochran_EOD.jpg)
+![](https://i.ormos.uk/ba/a1/baa1020f0d5374b27dcea3c3109a6488a1be4ad158aeeaeb3bdf0224cfccb99e.jpg)
 
 *Hunter Cochran*
 
@@ -279,7 +279,7 @@ Most Important Thing for Sealed Deck of *Core Set 2019*: The power of flying can
 </div>
 </section>
 
-![](http://media.wizards.com/2018/events/gpsac18/2018_GPSAC-RichardLiu_EOD.jpg)
+![](https://i.ormos.uk/44/33/4433b5c5eceddddcbcbcb1f72a5575b35f5e91cce74232c1a1691a946b5d316f.jpg)
 
 *Richard Liu*
 
@@ -353,7 +353,7 @@ Most Important Thing for Sealed Deck of *Core Set 2019*: I don't know! I've only
 </div>
 </section>
 
-![](http://media.wizards.com/2018/events/gpsac18/2018_GPSAC-JohnWalski_EOD.jpg)
+![](https://i.ormos.uk/30/29/3029bf0379a5485cd1a08d310b684b634abfb04dfd7d867647c05a4efcb9dc3c.jpg)
 
 *John Walski*
 
@@ -365,32 +365,32 @@ Most Important Thing for Sealed Deck of *Core Set 2019*: Most of the two mana cr
 
 Before the day ended I caught up with some of the pros in attendance and asked them the important question on everyone's mind as you go to sleep tonight. If you can open any card in *Core Set 2019*, what card do you want to open. The answers may surprise you.
 
-![](http://media.wizards.com/2018/events/gpsac18/2018_GPSAC-SteveRubin.jpg)
+![](https://i.ormos.uk/7a/4b/7a4b7d0f98c6ea405f0597ea0909b0b1640b7223c03f29b6aa0d1c0d77441b8d.jpg)
 
 Steve Rubin – [Ajani, Adversary of Tyrants](https://web.archive.org/web/20180722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%2C+Adversary+of+Tyrants)  
  "I haven't drafted (*Core Set 2019*) yet, but Ajani was really good for me in sealed deck."
 
-![](http://media.wizards.com/2018/events/gpsac18/2018_GPSAC-MikeSigrist.jpg)
+![](https://i.ormos.uk/f3/9f/f39f68a8fb39e1ebd1e77ce5c82aaa47d2a4f016e25ce5a00f3a15c141b57ed4.jpg)
 
 Mike Sigrist – Drayad [Greenseeker](https://web.archive.org/web/20180722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greenseeker)  
  "It's my favorite card in the set, otherwise I'd choose [Patient Rebuilding](https://web.archive.org/web/20180722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patient+Rebuilding)"
 
-![](http://media.wizards.com/2018/events/gpsac18/2018_GPSAC-AlexanderHayne.jpg)
+![](https://i.ormos.uk/23/0f/230ff2f2b517507ab90d93f86fb67325758f9334f16bba6f64ad7ca19466ff96.jpg)
 
 Alexander Hayne – [Vivien Reid](https://web.archive.org/web/20180722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vivien+Reid)  
  "I think Ajani and Vivien are really good, but I'd take [Vivien Reid](https://web.archive.org/web/20180722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vivien+Reid) over Ajani."
 
-![](http://media.wizards.com/2018/events/gpsac18/2018_GPSAC-NealOliver.jpg)
+![](https://i.ormos.uk/e7/ae/e7aea7c70e9b6b455f990fc76dca63b50b8bfc27e67c4bc6e7122537d5a398e3.jpg)
 
 Neal Oliver – [Banefire](https://web.archive.org/web/20180722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banefire)  
  "It's splashable, and it's just incredibly powerful."
 
-![](http://media.wizards.com/2018/events/gpsac18/2018_GPSAC-JonStern.jpg)
+![](https://i.ormos.uk/cf/c0/cfc01f3a956bd30279affb0d0680fe18c54c6ff18cf71029407d82374872ce36.jpg)
 
 Jon Stern – [Ajani, Adversary of Tyrants](https://web.archive.org/web/20180722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%2C+Adversary+of+Tyrants)  
  "I could choose Nicol Bolas or Tezzeret because they're in my sealed deck, but I really want to open Ajani."
 
-![](http://media.wizards.com/2018/events/gpsac18/2018_GPSAC-BenStark.jpg)
+![](https://i.ormos.uk/18/14/1814843ce953356b2243d3ec4499c0832b9f0585ceadb4ee0fbab9d892bcd3cd.jpg)
 
 Ben Stark – [Banefire](https://web.archive.org/web/20180722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banefire)  
  "[Banefire](https://web.archive.org/web/20180722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banefire) is flexible, it costs a single red, so it's splashable, it's not the most powerful card like one of the mythic rare dragons, but it's a card I'm confident when I first pick it, it will be in my deck."

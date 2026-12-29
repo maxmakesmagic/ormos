@@ -106,7 +106,7 @@ Ready to draft the new set on *Magic Online*? We'll be offering two different op
 
 In the past, we have offered Sealed events as well, but given the low attendance at *Modern Masters* sealed events in the past, as well as that *Magic* R&D designed the set explicitly for a drafting experience, we are focusing our *Modern Masters 2017 Edition* Limited offerings on Draft. We hope you have fun drafting the new set!
 
-![Basilisk Collar](http://media.wizards.com/2017/images/daily/cardart_MM3_Basilisk-Collar.jpg)
+![Basilisk Collar](https://i.ormos.uk/4e/8e/4e8e043e7dc92e68027a39e50327dc3b4829f4f270a34e24f7b1d294ad67cadd.jpg)
 
 [Basilisk Collar](https://web.archive.org/web/20170315000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basilisk+Collar) | Art by [Howard Lyon](https://web.archive.org/web/20170315000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Howard+Lyon%22%5d)
 

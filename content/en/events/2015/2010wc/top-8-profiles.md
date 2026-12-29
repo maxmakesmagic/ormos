@@ -52,7 +52,7 @@ archive_source:
   sha256: dcc6e738a9938aad547235b69b719180cbb958794c895c5236eca11bb7748374
 render_recovery: []
 ---
-![](http://media.wizards.com/images/magic/daily/events/worlds2010/top8_paulo.jpg)
+![](https://i.ormos.uk/49/98/4998b624d88c38c8e298147f12884500e84bc34dfaace5ec7c4bb0ab254c48ce.jpg)
 
 ### Paulo Vitor Damo da Rosa
 
@@ -91,7 +91,7 @@ render_recovery: []
 
 \*I'd like to dedicate this Top 8 to my biggest fan, Brad Nelson
 
-![](http://media.wizards.com/images/magic/daily/events/worlds2010/top8_janse.jpg)
+![](https://i.ormos.uk/b6/0b/b60b519819defb842047a8a576cb4adc5ac01acb60678b4a31ad65618a3fc5b9.jpg)
 
 ### Love Janse
 
@@ -128,7 +128,7 @@ render_recovery: []
 **Pick a side: Mirran, or Phyrexian?**   
  Mirran
 
-![](http://media.wizards.com/images/magic/daily/events/worlds2010/top8_wafotapa.jpg)
+![](https://i.ormos.uk/07/71/0771133ee043f88a58fd70d4baffc556c63d52cad24e9c2ee9bdb48ee296f79b.jpg)
 
 ### Guillaume Wafo-Tapa
 
@@ -277,7 +277,7 @@ render_recovery: []
 **Pick a side: Mirran, or Phyrexian?**   
  No Idea
 
-![](http://media.wizards.com/images/magic/daily/events/worlds2010/top8_wolf.jpg)
+![](https://i.ormos.uk/4c/a0/4ca0f08f4c279f0f70a126a2363f6f470a742d91f1db401d9ef72ec62f7573d8.jpg)
 
 ### Christopher Wolf
 
@@ -314,7 +314,7 @@ render_recovery: []
 **Pick a side: Mirran, or Phyrexian?**   
  \[no answer\]
 
-![](http://media.wizards.com/images/magic/daily/events/worlds2010/top8_randle.jpg)
+![](https://i.ormos.uk/3e/34/3e3462289be8d12e957a16b555b4596b8f29a044f4fdc644b2fdc89994f6d1dc.jpg)
 
 ### Jonathan Randle
 

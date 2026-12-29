@@ -149,7 +149,7 @@ I've looked at black devotion lists many times in this column, but the deck chan
 
 Let's take a look at the GP Beijing Top 8, which has the most streamlined Black Devotion deck, two copies of which made Top 8:
 
-![](http://media.wizards.com/images/magic/daily/td/2014/td_wk13_293_chart.jpg) 
+![](https://i.ormos.uk/99/fc/99fcdeaadef2db6abf6ab8b91784965b4a1f1dddc007c228d6b49133bb816010.jpg)
 
   
 
@@ -230,7 +230,7 @@ As Mono as Mono-Black looks like, it turns out that you can successfully splash 
 
 **White-Black** 
 
-![](http://media.wizards.com/images/magic/daily/td/2014/td_wk13_293_3cards.jpg) 
+![](https://i.ormos.uk/64/94/6494f9cc2875ec12ee598ef78b02822ddcdd3f95fb9fdc7d219c931dedb99f6e.jpg)
 
   
 
@@ -320,7 +320,7 @@ I'd look at playing white if you want an extra edge in the Black Devotion mirror
 
 **Black-Red** 
 
-![](http://media.wizards.com/images/magic/daily/td/2014/td_wk13_293_4cards.jpg) 
+![](https://i.ormos.uk/41/78/41786db87094e785bed326462edb88c5ad7997ad1547fa1b6981b2dcb0956bff.jpg)
 
   
 
@@ -427,14 +427,14 @@ LSV
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_FNM_Details_Static.png)](/en/articles/event-coverage/undated/friday-night-magic-6) [![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20140424103615/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods) [![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20140404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=[%22Born%20of%20the%20Gods%22]) 
+[![](https://i.ormos.uk/ba/1e/ba1ee738a878628ea5e6e199ece97024b69053baae204a07e18949c77551a441.png)](/en/articles/event-coverage/undated/friday-night-magic-6) [![](https://i.ormos.uk/03/24/0324ecda118b1364fa6035d049830efd07a6d4b2e54d65f3a1c65c57e8602af7.png)](https://web.archive.org/web/20140424103615/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods) [![](https://i.ormos.uk/20/96/20965d6cf588e4a5fca465d7439dacbb36bca117650fb9c04f700cf3bba00b58.png)](https://web.archive.org/web/20140404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=[%22Born%20of%20the%20Gods%22])
 
   
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

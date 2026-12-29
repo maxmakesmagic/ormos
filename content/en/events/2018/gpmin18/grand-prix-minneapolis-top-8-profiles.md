@@ -56,7 +56,7 @@ More than 1,300 players began at Grand Prix Minneapolis, and the field has been 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmin18/gp_minn_top8_ken_yukuhiro.jpg)
+![](https://i.ormos.uk/a2/b9/a2b9172768062838986209d1c9fbe379a450acf50460e3aebadb2f765c6b8234.jpg)
 
 **Name:** Ken Yukuhiro
 
@@ -76,7 +76,7 @@ More than 1,300 players began at Grand Prix Minneapolis, and the field has been 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmin18/gp_minn_top8_kentaro_yamamoto.jpg)
+![](https://i.ormos.uk/ea/55/ea55021d803e609811416632e7d4d3bd59cc9dea900e8cf777b60a9e51a061fc.jpg)
 
 **Name:** Kentaro Yamamoto
 
@@ -98,7 +98,7 @@ More than 1,300 players began at Grand Prix Minneapolis, and the field has been 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmin18/gp_minn_top8_dan_troha.jpg)
+![](https://i.ormos.uk/7f/5c/7f5cece42e9c49078090e1ae071723018a4baf174d12793bac18303853496131.jpg)
 
 **Name:** Dan Troha
 
@@ -118,7 +118,7 @@ More than 1,300 players began at Grand Prix Minneapolis, and the field has been 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmin18/gp_minn_top8_ashwin_ugale.jpg)
+![](https://i.ormos.uk/80/1c/801c4cc30232ccc1fe28e3b72c111fb2f4a04bae033aff50a5f38045f9f351ec.jpg)
 
 **Name:** Ashwin Ugale
 
@@ -140,7 +140,7 @@ More than 1,300 players began at Grand Prix Minneapolis, and the field has been 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmin18/gp_minn_top8_chih-cheng_yeh_peter.jpg)
+![](https://i.ormos.uk/55/4e/554ec90f6f6a4443930c040b3bdaecbfec2a53f3de53707544bd8b3201c10fa6.jpg)
 
 **Name:** Chih-Cheng Yeh (Peter)
 
@@ -162,7 +162,7 @@ More than 1,300 players began at Grand Prix Minneapolis, and the field has been 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmin18/gp_minn_top8_david_lam.jpg)
+![](https://i.ormos.uk/47/5b/475bbf477b73dbc6fb82d87e34dd715eb0cfa039a2fa749ea791c0af2856515c.jpg)
 
 **Name:** David Lam
 
@@ -184,7 +184,7 @@ More than 1,300 players began at Grand Prix Minneapolis, and the field has been 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmin18/gp_minn_top8_magnus_lantto.jpg)
+![](https://i.ormos.uk/41/aa/41aa0f393728e6a36ea552c0af5d3287b3e7313267e976b7d7c74f93401eac61.jpg)
 
 **Name:** Magnus Lantto
 
@@ -206,7 +206,7 @@ More than 1,300 players began at Grand Prix Minneapolis, and the field has been 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmin18/gp_minn_top8_nathaniel_knox.jpg)
+![](https://i.ormos.uk/fe/0e/fe0eb861b281d1f5977c9e0a08cbabd49be99f9285de0a59f5a9192b24ddfbf1.jpg)
 
 **Name:** Nathaniel Knox
 

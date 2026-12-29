@@ -104,19 +104,19 @@ For the individual title, the assembled field features 24 of the best players in
 
 Usually, I would now write 3–4,000 words about the players. This time, I'll simply share this little nugget of statistical wisdom: We asked the players who the best four players in the tournament are. Four names came up over and over and over again:
 
-![Seth Manfield](https://media.wizards.com/2017/images/daily/OP20171003_Manfield.jpg)
+![Seth Manfield](https://i.ormos.uk/63/ad/63ad2d87898e7bb20fc8745fc73c83a2f9da527901439ab3dcc1fa6b1847b162.jpg)
 
 Seth Manfield
 
-![Reid Duke](https://media.wizards.com/2017/images/daily/OP20171003_Duke.jpg)
+![Reid Duke](https://i.ormos.uk/7c/58/7c58cdbcbacf722d4cdc894e455b1bc298c17562ef86e120e40661b1358adbcb.jpg)
 
 Reid Duke
 
-![Owen Turtenwald](https://media.wizards.com/2017/images/daily/OP20171003_Turtenwald.jpg)
+![Owen Turtenwald](https://i.ormos.uk/e0/45/e0454adb222a10d907da6978c3bd22542428e45428dd7cb93d4aae7bc8db840f.jpg)
 
 Owen Turtenwald
 
-![Márcio Carvalho](https://media.wizards.com/2017/images/daily/OP20171003_Carvalho.jpg)
+![Márcio Carvalho](https://i.ormos.uk/de/b4/deb4ec55d9d4d2386aeaec88c5091ebe598df67d188ebf4cf38e568e5223dc7d.jpg)
 
 Márcio Carvalho
 

@@ -71,7 +71,7 @@ For everyone but Dickmann, that is. A member of the "Affinity Aficionados" group
 
 Scott-Vargas was piloting the colorless Eldrazi deck that most of Team ChannelFireball and Face-to-Face Games had brought to the tournament and subsequently found mass success with. The combination of [Eldrazi Mimic](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Mimic), [Thought-Knot Seer](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer), [Reality Smasher](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Smasher), and a host of powerful lands including [Eldrazi Temple](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Temple) and [Eye of Ugin](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin) made the deck a monster at Pro Tour *Oath of the Gatewatch.*
 
-![](http://media.wizards.com/2016/events/ptogw/rd15_dickmann_lsv.jpg)  
+![](https://i.ormos.uk/61/28/612849cf88069c580bd1aff383bbb4498f401e2fe83fc9695652d06ba7c7799d.jpg)\
 *Hall of Famer Luis Scott-Vargas had virtually locked his spot in the Top 8, but Patrick Dickmann, who was paired up, had a clean shot with a win.*
 
 # The Games
@@ -80,7 +80,7 @@ Aware that Dickmann was playing Affinity, Scott-Vargas confidently played [Chali
 
 Dickmann had [Steel Overseer](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Overseer), and though the first one was met with a [Dismember](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember), the second one survived. While the [Steel Overseer](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Overseer) was a dangerous threat, Scott-Vargas shut off even more of Dickmann's deck when he deployed a second [Chalice of the Void](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void), this time for two mana. With a [Matter Reshaper](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Matter+Reshaper) attacking and more live top-decks than his opponent, Scott-Vargas looked to be in control of the game.
 
-![](http://media.wizards.com/2016/events/ptogw/rd15_lsv.jpg)  
+![](https://i.ormos.uk/d0/fc/d0fca51e8b77772bee97c1400dd8b4cd39cc13ade70480e0f38a8fbdfe76a7ee.jpg)\
 *Scott-Vargas has been doing far more than simply smashing realities all weekend.*
 
 That is, until Dickmann played [Master of Etherium](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Etherium) and then [Signal Pest](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest), cleanly dodging the Chalices. With the [Steel Overseer](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Overseer) to grow his team and Scott-Vargas drawing blanks, Dickmann was able to steal away a game he looked to be locked out of.
@@ -89,7 +89,7 @@ That is, until Dickmann played [Master of Etherium](https://web.archive.org/web/
 
 While the first game represented a slow start for Dickmann's Affinity deck, the second one made up for it. Double [Vault Skirge](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge) plus [Ornithopter](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter) arrived on the first turn, while [Master of Etherium](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Etherium) hit the board on the second, while all Scott-Vargas could muster was [Matter Reshaper](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Matter+Reshaper).
 
-![](http://media.wizards.com/2016/events/ptogw/rd15_dickmann.jpg)  
+![](https://i.ormos.uk/49/9c/499c7f65d2c856e2e095d986e7751b847ce696e4d5106b952f3d0f7a78e8744c.jpg)\
 *Dickmann was more than a little familiar with Affinity.*
 
 The flying assault began, putting Scott-Vargas on the back foot quickly. He tried to fight back with [Thought-Knot Seer](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer) and removing [Cranial Plating](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating), but that meant leaving [Arcbound Ravager](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) to Dickmann. When the Ravager arrived with a third [Vault Skirge](https://web.archive.org/web/20160206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge) on the next turn, Scott-Vargas saw the writing on the wall and extended his hand, welcoming Dickmann to the Top 8.

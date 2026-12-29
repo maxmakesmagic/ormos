@@ -206,7 +206,7 @@ Coming into the event as the de-facto team to beat, No. 5-ranked player, Shuhei 
 
 Tomoharu Saito/ Katsuhiro Mori/ Shouta Yasooka
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/team_yaso.jpg)
+![](https://i.ormos.uk/af/5d/af5d57803a356d1754809d9b56fa4cf00fbbc6d0c609a8a649bb442a8c00b8fa.jpg)
 
  
 
@@ -214,7 +214,7 @@ Out of former Japanese super teams, another team has been formed. From dominatin
 
 Alexander Hayne/ Mike Hron/ Rich Hoaen
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/team_hoaen.jpg)
+![](https://i.ormos.uk/49/30/4930feea1a742cb06a23d48342471a51bc2085e62dc0f726ea398d4cf0c0195e.jpg)
 
  
 
@@ -222,7 +222,7 @@ Hidden within the sea of Japanese talent here in Kyoto, Pro Tour *Avacyn Restore
 
 Rei Satou/ Jun'ya Iyanaga/ Shintaro Ishimura
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/team_iyanaga.jpg)
+![](https://i.ormos.uk/44/23/4423cc8d046df2846cb9b15b3491f8e0614527183e59215d360e01e571952178.jpg)
 
  
 
@@ -531,7 +531,7 @@ As the weekend continues, and more Sealed Deck rounds are in the books, this pic
 
 When we last caught up with Martin Juza, Shuhei Nakamura, and Yuuya Watanabe, they were just constructing their sealed decks. After rattling off three quick wins, they found themselves against three formidable Japanese opponents: Grand Prix Kitakyushu 2009 Top Eight Competitor Takeshi Takagi, Former Japanese National Team member Takuma Morofuji, and Hitoshi Tomomura.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/r4_all.jpg)
+![](https://i.ormos.uk/1b/ec/1bec630841bd5b69b07fac7483a14ccc364bcb335e558ad263fb749938e91680.jpg)
 
   
 *Takuma Morofuji, Takeshi Takagi, Hitoshi Tomomura, Yuuya Watanabe, Shuhei Nakamura, and Martin Juza* 
@@ -562,7 +562,7 @@ After turning away for a moment, Takagi quickly dispatched Nakamura in what must
 
 **Nakamura 0 – 1 Takagi**
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/r4_team_morofuji.jpg)
+![](https://i.ormos.uk/88/0f/880fc6d0d262507017d05791973b41b784b3e96eca8efda962370fb003b8cfb5.jpg)
 
  
 
@@ -584,7 +584,7 @@ Right next door, Nakamura was beginning to control his third game; he used a pai
 
 **Nakamura 2-1 Takagi**
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/r4_team_nakasyu.jpg)
+![](https://i.ormos.uk/21/bf/21bfef09b941295b6c25161dde5ea93b33dc53fa8a4b47f68e7d4a0085997619.jpg)
 
  
 
@@ -614,74 +614,74 @@ Luckily for Juza he didn't need to finish his third and final game as Nakamura a
 
 Hanging over the Grand Prix is the energy of Kyoto--the ancient capital. With 578 teams, and thus 1734 players, joining us close to where the emperor once lived, this event will surely be a historic one.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/d1_kaizyou01.jpg)
+![](https://i.ormos.uk/cd/da/cdda7e84e6729d120189fcdf1fcab8db025ff2c383b116b6f0005250e9c13a8d.jpg)
 
   
 *The blue sky reflects over the tournament site, Pulse Plaza.* 
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/d1_kaizyou03.jpg)
+![](https://i.ormos.uk/66/65/66657a9b7d227c462ed64c3308b357bfb9d3f4022ac85187af557de3413c99fe.jpg)
 
   
 *Let's enter the tournament site.* 
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/d1_kaizyou04.jpg)
+![](https://i.ormos.uk/06/b2/06b2cb6928cd9cd4692916a0bfca439c5e2202b437d2074326153680eead3d6a.jpg)
 
   
 *Inside, we can look over the over 1734 players that have joined us in Kyoto.* 
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/d1_kaizyou05.jpg)
+![](https://i.ormos.uk/c5/40/c5403f5b4331fbafa5e568dd8426eabbeff6db729631c52ebce9d41f12c1abf8.jpg)
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/d1_kaizyou06.jpg)
+![](https://i.ormos.uk/12/08/1208c014fcddef5c3b2a40acf3cb17d9eed026a7670c3b8d7f541eee2422e806.jpg)
 
   
 *Here are the row of card shops that have joined us. Since players are constructing their decks, the space is a little less crowded than it was shortly before.* 
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/d1_kaizyou07.jpg)
+![](https://i.ormos.uk/21/a7/21a7e75cccd94e2f613ad3fe3b1e0e49a5d4bc9c1c3c01f39602aa788f361003.jpg)
 
   
 *With packs cracked, the players begin registration.* 
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/d1_kaizyou08.jpg)
+![](https://i.ormos.uk/0f/32/0f3254c1500a1c3ba18a54983d250a246f6eec9de4ac13edc5a681c417ece662.jpg)
 
   
 *Each team attempts to construct three decks.* 
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/d1_kaizyou09.jpg)
+![](https://i.ormos.uk/c8/05/c805bc5db4a14de5ae172bbe01527d8db7e892bb6bd07d688dc2fda86bde380b.jpg)
 
   
 *Three artists have joined us in Kyoto. One customer commemorates her visit by wearing a traditional kimono.* 
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/d1_kaizyou10.jpg)
+![](https://i.ormos.uk/69/b8/69b8a69b735bfe210ba32cddde5cb7ebfd6bf8bdd9084e1774a66761d3f08d29.jpg)
 
   
 *At this tournament there is live streaming. Inside the stage is the commentary booth.* 
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/d1_kaizyou11.jpg)
+![](https://i.ormos.uk/ef/01/ef01df0ceb5e1477716cbe47e5c7140544276607bf6fa607e4c887fc23273180.jpg)
 
   
 *Inside the tournament hall, monitors are posted where one can watch the broadcast.* 
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/d1_kaizyou12.jpg)
+![](https://i.ormos.uk/e4/7a/e47ae5d4030dc180550121d96b864608df0ff401ade7f62128d42f38b31ccd79.jpg)
 
   
 *Splendidly, the first round feature match that match that is being broadcast live is one of the most well known teams: Yuuya Watanabe, Shuhei Nakamura, and Martin Juza.* 
@@ -701,7 +701,7 @@ There are quite a few stacked teams here at Grand Prix Kyoto. From the Juza/Naka
 
 Standing between them and another victory are the trio of Hayato Ishii, Yuusuke Sasaki, and Soo Han Yoon. While the trio may not have quite the level of experience as their powerful opponents, they have tasted some higher-level success, with a trio of Grand Prix Top 8s for Sasaki to headline. Aiding them in their quest for victory are three incredibly powerful decks, including one archetype that has been surprisingly efficient this weekend: mono-green devotion. Interestingly, both of these teams devoted a spot for this powerful monocolored strategy, each relying on a different set of cards to get the job done. Komuro's deck relied on a pair of [Reverent Hunter](https://web.archive.org/web/20131123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reverent+Hunter)s and a [Nykthos, Shrine to Nyx](https://web.archive.org/web/20131123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx), to power them out. Sasaki's version of the deck used [Karametra's Acolyte](https://web.archive.org/web/20131123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karametra%27s+Acolyte) as its mana generator, ramping into a bevy of fatties, including the powerful [Arbor Colossus](https://web.archive.org/web/20131123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Colossus). Neither deck was entirely mono-green (Sasaki dipped into red while Komuro touched blue), but devotion was so central to each of the decks that it's hard to classify either as anything else.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/r7_all.jpg)
+![](https://i.ormos.uk/a4/bb/a4bbacc6c5be740cade4b1c95a694f84a2c55edb85c7d548f2c0b92d4629beed.jpg)
 
  
 
@@ -711,7 +711,7 @@ This was an unfortunate opening for Kitayama and crew, as he failed to find a th
 
 The second game looked like it might be closer, with Kitayama bursting out of the gates with [Vaporkin](https://web.archive.org/web/20131123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vaporkin) and [Ordeal of Thassa](https://web.archive.org/web/20131123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Thassa). Unfortunately for him, that start was far too slow to compete with Sasaki's draw. Between [Voyaging Satyr](https://web.archive.org/web/20131123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyaging+Satyr) and [Karametra's Acolyte](https://web.archive.org/web/20131123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karametra%27s+Acolyte), Sasaki found himself flush with green mana. This allowed him an early [Arbor Colossus](https://web.archive.org/web/20131123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Colossus) to stop Kitayama's assault. In addition to that, the Colossus's mana cost gave Sasaki even more mana to work with. Kitayama tried to slow him down with a [Disciple of Phenax](https://web.archive.org/web/20131123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+Phenax) to force Sasaki to discard one of his three cards, however he soon realized how much trouble he was in upon looking at Sasaki's hand. Sasaki held [Nessian Asp](https://web.archive.org/web/20131123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Asp), [Nemesis of Mortals](https://web.archive.org/web/20131123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nemesis+of+Mortals), and a [Vulpine Goliath](https://web.archive.org/web/20131123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulpine+Goliath), any combination of which he would be able to cast on the following turn. Kitayama took the Asp for good measure, but he was ultimately unable to do anything about the deluge of fat coming from Sasaki's hand, and his team found themselves quickly down a match.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/r7_team_yun.jpg)
+![](https://i.ormos.uk/bf/f1/bff1b369e64eb0c4a084fab54269acab9d5eb8f75add499fd3f21118ee4f2cdf.jpg)
 
   
 *Team Ishii/Yoon/Sasaki*
@@ -728,7 +728,7 @@ Game 2 looked like it might go the same way only faster, as an [Opaline Unicorn]
 
 The final game of this match was another incredibly close affair, but it didn't initially look like it would be at all. Neither player had a particularly impressive start, with Ishii stumbling on lands early and Asahara not making a play until a fourth-turn [Ill-Tempered Cyclops](https://web.archive.org/web/20131123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ill-Tempered+Cyclops). Ishii was able to take advantage of this early, despite his mana troubles, by getting in for quite a large amount of damage with a [Vaporkin](https://web.archive.org/web/20131123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vaporkin).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/r7_team_asahara.jpg)
+![](https://i.ormos.uk/14/f1/14f18f0af7e0e96e186dbc4a3ff967bbec0000790aeb8db02570d00ec9412237.jpg)
 
   
 *Team Asahara/Komuro/Kitayama*
@@ -756,7 +756,7 @@ In this second game, Yoon showed the raw power his deck possessed. Using early r
 
 At the end of the first day at Grand Prix Kyoto, only one team stood with a perfect 9-0 record: Mike Hron, Rich Hoaen, and Alexander Hayne.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/r9_team_hoaen_A.jpg)
+![](https://i.ormos.uk/81/09/8109747e9714b9906d574706379cf3d88d75ab3b9ef3aba94cb694534d716a5a.jpg)
 
  
 
@@ -969,7 +969,7 @@ And the final decklist:
 
 Three teams out of 578 managed to go through eight rounds of play without picking up a loss, but only one went 8-0. While they may be admittedly a little out of practice, Mike Hron and Rich Hoaen are well-respected as two of the best Limited players *Magic* has ever seen. Teaming up with Canadian Pro Tour Champion Alex Hayne, the trio stormed their way to the best record of the tournament, largely in part thanks to their incredibly absurd Sealed Deck pool.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/r9_team_hoaen_a.jpg)
+![](https://i.ormos.uk/81/09/8109747e9714b9906d574706379cf3d88d75ab3b9ef3aba94cb694534d716a5a.jpg)
 
  
 

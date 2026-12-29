@@ -62,7 +62,7 @@ Team Face-to-Face Games’s Jon Stern has already cleared the weekend’s major 
 
 ### The Games
 
-![](http://media.wizards.com/2016/events/gptor16/GP_TOR16_Robert-Lombardi-finals.jpg)
+![](https://i.ormos.uk/50/39/50393429b5c8064a64451d4bc5ede44f6c38d36f424c9a2d35cd0c598d38e2a8.jpg)
 
 Stern was first on the board with a [Lambholt Pacifist](https://web.archive.org/web/20160502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lambholt+Pacifist), hoping to catch Lombardi with snarled mana for the flip into a quick 4/4 attacker. He had no such luck, however. Lombardi fired off a turn-two [Transgress the Mind](https://web.archive.org/web/20160502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transgress+the+Mind), taking away [Gideon, Ally of Zendikar](https://web.archive.org/web/20160502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) and seeing a pair of [Sylvan Advocate](https://web.archive.org/web/20160502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate)s and a Plains.
 
@@ -72,7 +72,7 @@ Lombardi stocked his hand with [Painful Truths](https://web.archive.org/web/2016
 
 **Lombardi 1 – Stern 0**
 
-![](http://media.wizards.com/2016/events/gptor16/Stern-finals.jpg)
+![](https://i.ormos.uk/a4/8f/a48f6aaae2c2e2683b388c74231c384d7fd0859dcbaec37cf47281e141dc2ed4.jpg)
 
 Stern opened with a 1/1 [Hangarback Walker](https://web.archive.org/web/20160502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) and tried a second one, but was stopped by an un-augmented [Silumgar's Scorn](https://web.archive.org/web/20160502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%27s+Scorn). [Canopy Vista](https://web.archive.org/web/20160502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canopy+Vista) meant he didn’t have the one mana to spare. Lombardi had no immediate answer to Nissa. He played a land and passed. Stern summoned [Thraben Inspector](https://web.archive.org/web/20160502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thraben+Inspector) and distributed counters with Nissa. In response, Lombardi removed the [Hangarback Walker](https://web.archive.org/web/20160502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) with [Grasp of Darkness](https://web.archive.org/web/20160502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+Darkness), giving Stern a pair of Thopters that inherited the counters. It didn’t matter to Lombardi, who was sitting on [Languish](https://web.archive.org/web/20160502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish) and wiped Stern’s board.
 

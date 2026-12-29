@@ -60,7 +60,7 @@ We noted that the team of Stephen Murray, Ioannis Kyriazis, and Simon Marshall h
 
 They had been playing together before, way back in the good old days of *Gatecrash* Limited. Even back then, something had occurred to them: "Very often, we came across teams where one player was significantly better than the other two. They would often play the most aggressive deck so they would have more time to help the other players in their decision making." 
 
-![](http://media.wizards.com/2015/events/gpflo15/GPFLO15_metagaming.jpg)  
+![](https://i.ormos.uk/b2/4f/b24fb92c86859c4797cc64dd26422bc08045aacebcf64ad76d284d6c179ad746.jpg)\
 *Left to right: Ioannis Kyriazis, Stephen Murray, and Simon Marshall* 
 
 This strategy makes perfect sense; you don't want to see your most experienced player losing his train of thought whether to counter a spell or not when one of the other players is asking for his advice. Instead, you want him to be able to focus as much as possible on the other two matches. Naturally, this can be accomplished by handing him a deck that attempts to finish games sooner rather than later, like Red-Black Dash or, back in the *Gatecrash* days, aggressive Boros decks. And it would make sense to seat this player in the center spot where he could best look in on the other two matches. 

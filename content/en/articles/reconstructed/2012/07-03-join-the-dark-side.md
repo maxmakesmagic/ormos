@@ -275,7 +275,7 @@ Usually, they fall short. The deck usually just isn't able to come together like
 
 A reprint from the original era of this deck's success coupled with a new powerhouse Planeswalker positions this deck better than it has ever been in the last several years. Could it be...? Could Mono-Black Control be back!?
 
-![](http://media.wizards.com/images/magic/daily/rc/rc202_liliana.jpg) 
+![](https://i.ormos.uk/78/69/78694ec1aec39de3b82f2b2d14c643e057b261743cf92c84bc44378f37a8163c.jpg)
 
 Liliana of the Dark Realms | Art by [D. Alexander Gregory](https://web.archive.org/web/20120703000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22D.%20Alexander%20Gregory%22])
 
@@ -339,7 +339,7 @@ Let's take a look at the deck sent to me by Jan Beetz:
 
 ### The Battle Plan
 
-![](http://media.wizards.com/images/magic/daily/rc/rc202_yoda.jpg)
+![](https://i.ormos.uk/c0/94/c094a10334fcce27694ca74a798f1fad326acbe54fff62433dfa6541ea828687.jpg)
 
 Mono-Black Control has always been a tricky balancing act. To quote a famous Dagobah philosopher, "When you look at the dark side, careful you must be."
 
@@ -351,7 +351,7 @@ Additionally, you need a compelling reason to not play another color. Why play m
 
  ***Magic** 2013*'s additions help solve some of these gaps.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc202_mutilate.jpg) 
+![](https://i.ormos.uk/e1/8d/e18d23666b0e476aaf6917ac1be6a511586e9773f30b95e78e49dba0e866513f.jpg)
 
 Mutilate | Art by [Tyler Jacobson](https://web.archive.org/web/20120703000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Tyler+Jacobson%22])
 
@@ -405,7 +405,7 @@ I thought about playing a singleton Diabolic Revelation to go over the top with 
 
 This deck packs plenty of removal spells. What mix is right?
 
-![](http://media.wizards.com/images/magic/daily/rc/rc202_fan.jpg) 
+![](https://i.ormos.uk/b1/43/b1430ace9f4e08f7e34a396243adc024bc3b99e91ce3e03d82505b8c9967b712.jpg)
 
   
 

@@ -56,7 +56,7 @@ These eight players stood a head above the rest here in Montreal, as they proved
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmon18/gp-montreal-2018-Top8-Isaak-Krut.jpg)
+![](https://i.ormos.uk/ae/93/ae93f1fb1a5c989e876e01d8ec2eab40279da6c43c1d013cd73d1edce2558b0c.jpg)
 
 **Name:** Isaak Krut  
 **Hometown:** Kazan, Russia  
@@ -73,7 +73,7 @@ These eight players stood a head above the rest here in Montreal, as they proved
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmon18/gp-montreal-2018-Top8-Christopher-Leonard-Huu-Nguyen.jpg)
+![](https://i.ormos.uk/54/54/54547efa52499ae84f75ab5f2f5874c9c8649a0550e942244f85370b1f6f2281.jpg)
 
 **Name:** Christopher Leonard Huu Nguyen  
 **Hometown:** Montreal  
@@ -91,7 +91,7 @@ These eight players stood a head above the rest here in Montreal, as they proved
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmon18/gp-montreal-2018-Top8-Andrew-Reesor.jpg)
+![](https://i.ormos.uk/21/03/21039e37552541b7c60ae856b9ee1e69f56f9042ff2f035bb57b0a5c7c8cba5b.jpg)
 
 **Name:** Andrew Reesor  
 **Hometown:** Boston, MA  
@@ -109,7 +109,7 @@ These eight players stood a head above the rest here in Montreal, as they proved
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmon18/gp-montreal-2018-Top8-Chris-Ha.jpg)
+![](https://i.ormos.uk/b3/13/b313eaef38a464e6c585cb4dcb85c931225d9d9bd1183d31592c2575dd47770c.jpg)
 
 **Name:** Chris Ha  
 **Hometown:** Toronto  
@@ -127,7 +127,7 @@ These eight players stood a head above the rest here in Montreal, as they proved
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmon18/gp-montreal-2018-Top8-Alex-Watt.jpg)
+![](https://i.ormos.uk/5d/ff/5dfff4bfbdf1a0c8acf372ef7ee1e2236a7a04f2ca60809eb422d63d55514cf6.jpg)
 
 **Name:** Alex Watt  
 **Hometown:** Brantford, Ontario  
@@ -145,7 +145,7 @@ These eight players stood a head above the rest here in Montreal, as they proved
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmon18/gp-montreal-2018-Top8-Martin-Eric%20Gauthier.jpg)
+![](https://i.ormos.uk/82/3a/823acdb419de3f22b99dc1e9c6228c51f92f393359e80d05a1ad126c96651e76.jpg)
 
 **Name:** Martin Eric Gauthier  
 **Hometown:** Longueuil, Quebec  
@@ -163,7 +163,7 @@ These eight players stood a head above the rest here in Montreal, as they proved
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmon18/gp-montreal-2018-Top8-Michael-Van-Vaals.jpg)
+![](https://i.ormos.uk/6d/ee/6dee99056cba60adf8eda2f0977bad9b82d22b89bb32d2b045a459157ae23132.jpg)
 
 **Name:** Michael Von Vaals  
 **Hometown:** Oshawa, Ontarioa  
@@ -181,7 +181,7 @@ These eight players stood a head above the rest here in Montreal, as they proved
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmon18/gp-montreal-2018-Top8-Andrew-Abela.jpg)
+![](https://i.ormos.uk/7e/af/7eaf6812a627460be7fd6517fbe858a06df97528c4fe579b942ae7e79b2f0ba5.jpg)
 
 **Name:** Andrew Abela  
 **Hometown:** Toronto, Ontario  

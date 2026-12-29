@@ -62,21 +62,21 @@ render_recovery: []
 ---
 What's better than drafting at your local WPN retailer? Getting rewards for doing so on your *MTG Arena* account, that's what!
 
-![Draft 3x in WPN Stores, get 1 Draft token on MTG Arena the entire month of May, plus score a bonus card style + sleeve](https://media.wizards.com/2024/images/daily/otj_wpn_arena_cross_promo_social_1920x1080_en_yemgw38xg3h1.webp) 
+![Draft 3x in WPN Stores, get 1 Draft token on MTG Arena the entire month of May, plus score a bonus card style + sleeve](https://i.ormos.uk/b3/27/b3274bfb0bc2e4fbf3c85dfd45691a49c462194027d2d2ac95bccf1486d70921.webp)
 
 For the month of May, we'll be running a special promotion that lets you get your own big score in the form of sweet rewards on *MTG Arena* for drafting at a WPN retailer. All you have to do is use your Wizards Account that is connected to *MTG Arena* to enter and play in a Booster Draft event at your local WPN store.
 
 Players will receive rewards for up to three Booster Drafts at a WPN retailer during this promotional window. Draft once, and you'll get a card style for High Noon, one of the new cards from *Outlaws of Thunder Junction*!
 
-![High Noon card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_wpn_high_noon_m894wzikfxm1.png) 
+![High Noon card style](https://i.ormos.uk/b6/c8/b6c85402704333a5182370f9f1bb6d7dd73798b073dd38d6dd7665e34d34269d.png)
 
 Draft twice during the promotional period at a WPN store and snag a sweet Goblin card sleeve!
 
-![Goblin card sleeve](https://media.wizards.com/2024/images/daily/sleeve_otj_wpn_promo_goblin_8v3gs4s99l0c.png) 
+![Goblin card sleeve](https://i.ormos.uk/0d/d0/0dd0b5fffc90bfd36e062b987bf5100a8def06d423255bee4a1e26efd80fb773.png)
 
 Finally, draft three times during the promotional period, and you'll score a Draft token!
 
-![Draft token](https://media.wizards.com/2024/images/daily/token_draft.webp) 
+![Draft token](https://i.ormos.uk/7d/f4/7df4edf5b252223d8e96e592fde9b17eb27e88faf773c9a167fa5ced56ce730c.webp)
 
 To find a WPN retailer near you that's running Booster Draft events in May, check the [Wizards Locator](https://web.archive.org/web/20240429000000/https://locator.wizards.com/) and see what events are coming up in your area!
 

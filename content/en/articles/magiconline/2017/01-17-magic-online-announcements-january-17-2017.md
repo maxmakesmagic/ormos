@@ -130,7 +130,7 @@ We're heading into the third week of Season 6 of Vintage Super League tonight! T
 
 Starting with *Kaladesh*, we introduced Prestige Avatars as a new reward players could claim for performing well in *Magic Online* leagues. These *Kaladesh* avatars will be distributed to qualifying players next week during the downtime. But now, we are excited to announce the next round of Prestige Avatars for the *Aether Revolt* season! Here are the three Prestige Avatars that will be available at the end of this season:
 
-![](http://media.wizards.com/2017/mtgo/400323_typ_van_sty_040.jpg)![](http://media.wizards.com/2017/mtgo/162200_typ_van_sty_040.jpg)![](http://media.wizards.com/2017/mtgo/400367_typ_van_sty_040.jpg)
+![](https://i.ormos.uk/be/a5/bea55449f6dd1280bd4341284b594c287e960ba9e93bef2116d330b74c1868f5.jpg)![](https://i.ormos.uk/dc/30/dc302b6c2cfe55b4920ea30883fd8302adb9f87c554ac94542ea51599c72e11c.jpg)![](https://i.ormos.uk/a2/c2/a2c23f00d23de730e8b709fa39200da7d5147e2fe1f005f9fb1a2c2fa6c13975.jpg)
 
 To earn these Prestige Avatars, complete any one of the qualifying tasks below during the *Aether Revolt* season:
 
@@ -167,7 +167,7 @@ These avatars will be distributed to qualifying players during the downtime wher
 
 The January MOPR period runs from December 28, 2016, through January 25, 2017, and cards earned will be delivered on February 15, 2017. The February MOPR period runs from January 25, 2017, through February 22, 2017, and cards earned will be delivered by March 8, 2017. Here are the promo cards:
 
-![January and February MOPR Promo Cards](http://media.wizards.com/2017/mtgo/MOPR_Promos_1-17-2017.png)
+![January and February MOPR Promo Cards](https://i.ormos.uk/e4/66/e466ce5ce625f188cde6d58830c857b89f24a1a5933d54239bd46f33b83565b0.png)
 
 Mind Stone: February Event Promo; Fortune's Favor: February Store Promo; Noose Constrictor: January Store Promo; Erratic Portal: January Event Promo
 

@@ -56,7 +56,7 @@ There was once a time when 2,000 players at a Grand Prix was record shattering. 
 
 "I'm 0-and-2 already."
 
-![](http://media.wizards.com/2014/events/gpnj14/gpnj_coval.jpg)
+![](https://i.ormos.uk/3a/2d/3a2da90daf0c5d868c0f6cdea33ca626b75839df31a91321ec28a371569d2ba1.jpg)
 
 *Brian Coval was off to a slow start at the Grand Prix of his favorite format.* 
 
@@ -72,7 +72,7 @@ Unlike formats like Standard that revolve around the addition of new cards and s
 
 Passion for Legacy, and excitement about *Magic*'s past, pulled in the thick crowd but it was far from the only draw. 
 
-![](http://media.wizards.com/2014/events/gpnj14/gpnj_cmdr.jpg)
+![](https://i.ormos.uk/5c/81/5c8194006a3b2f510fad7b69b5322617ec69c17e7655503582798c12163562d8.jpg)
 
 *Alex, Leslie, Carlos, and Andrew battled Commander, with Becca looking on.* 
 
@@ -82,7 +82,7 @@ A quintet of players were found in the few open tables available, and they had w
 
 It was a glorious mess of things, as most Commander games are want to do. (Carlos went on make the full recovery on the back of [Steel Hellkite](https://web.archive.org/web/20141115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Hellkite) clearing the way for his gregarious graveyard.) Becca had just returned from visiting rk post where she picked up an owl token, her favorite creature, and had a new sketch added to playmat – a coming holiday gift for a friend. 
 
-![](http://media.wizards.com/2014/events/gpnj14/gpnj_sketch.jpg)
+![](https://i.ormos.uk/60/01/6001a7457fceabfaeb1ad2b1c597d8c24634bd5e6ae2742a014c02477f2dfed2.jpg)
 
 *Artist rk post puts his distinctive look into everything he works on.* 
 
@@ -106,7 +106,7 @@ Like many of the players, Stewart was a "local" based out Philadelphia, on the N
 
 So what does a Grand Prix feel like for an artist? "They're like marathons with drawing and signing," Stewart said, "but I like how supportive and interested the players are in the art itself You don't get that feedback a lot from other games." Was New Jersey any different? "It's been a pretty normal Grand Prix: Lots of requests for strange stuff and sketches."
 
-![](http://media.wizards.com/2014/events/gpnj14/gpnj_stewart2.jpg)
+![](https://i.ormos.uk/6b/fd/6bfdf3ffd023e592056e57d17277e3c48c584f19dbc3c6c9762d03719b066910.jpg)
 
 *Matt Stewart was tireless in his endeavor to personalize cards players brought before him.* 
 

@@ -226,7 +226,7 @@ Nashi threw his hands over his head and crouched low, biting down the cry in the
 
 He looked past his outstretched fingers, and the room was no longer made up of a trillion broken pieces. It was whole, and still—but where the bottle once sat, there was an ogre with blue-gray skin and a ferocious glare. One side of her head was shaved nearly to the skin, while the other boasted wild red waves that seemed to grow in every direction. A pair of fanged animal teeth pierced her pointed ears, and a sleeveless maroon cloak exposed the muscular curves of a well-trained fighter. But it was the hourglass lantern hanging from her waistcoat that made Nashi flinch.
 
-![](https://media.wizards.com/2024/images/daily/mmq5r0gv07ty.png) 
+![](https://i.ormos.uk/eb/fa/ebfa657f3ad694eac52c25d30d04f16c05c291166dc3cb26d81b54ac987d5e9c.png)
 
 Art by: [Ryan Pancoast](https://web.archive.org/web/20240319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Ryan]+[Pancoast]) 
 

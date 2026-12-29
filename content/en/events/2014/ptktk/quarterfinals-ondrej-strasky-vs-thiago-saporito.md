@@ -67,7 +67,7 @@ Thiago Saporito on the other hand, has been getting more and more recognition la
 
 One of these players will be catapulted to the next rung on the Top 8 ladder—getting ever-closer to that giant golden cup.
 
-![](http://media.wizards.com/2014/events/ptktk/qf_saporito_strasky.jpg)
+![](https://i.ormos.uk/52/50/5250eae4392cd201af1d8161ef7daa6f21b1dfd5ee0ec66d7dd795939b6a0883.jpg)
 
 *Thiago Saporito squares off against Ondrej Strasky in the Quarterfinals, the two MTGO-regulars looking for their first big win on the main stage.* 
 
@@ -85,7 +85,7 @@ By simply casting the second Rhino the scores became 12-21 in Saporito's favor. 
 
 Oh? A third one, you say? All Strasky could do was smile. Three Rhinos? Really?
 
-![](http://media.wizards.com/2014/events/ptktk/qf_saporito.jpg)
+![](https://i.ormos.uk/fc/2a/fc2af609bacf6c82b3bf2e26740e6e38f693060def69fff1266cdd9ef6ec0e2c.jpg)
 
 *Saporito's Abzan deck is all about efficiency.* 
 
@@ -115,7 +115,7 @@ This match-up is highly dependent on who gets to go first.
 
 To get the win here, Strasky would have to break serve.
 
-![](http://media.wizards.com/2014/events/ptktk/qf_strasky.jpg)
+![](https://i.ormos.uk/69/00/690071752bfa1325f6c49007ba57a05063537ce3e42ee09fac3470e02207b609.jpg)
 
 *Strasky looks to break serve in the third and final game.* 
 

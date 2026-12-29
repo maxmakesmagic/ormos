@@ -63,7 +63,7 @@ render_recovery: []
 ---
 We'll get to the Round 9 feature match between new guy Jared Boettcher and long-time Pro and 8th-ranked Yuuya Watanabe in a moment. First, a picture of Watanabe with mustache sleeves. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/yuuyastache.jpg)
+![](https://i.ormos.uk/53/0c/530c1f94c145c7cc0beccd71c64dd3976bbc1d9e73b91e233562ce2c8f74e180.jpg)
 
 *No. 8 Ranked Player Yuuya Watanabee, always looking good in the feature match area.* 
 
@@ -123,7 +123,7 @@ Truth be told, Boettcher actually made a game of it, despite his mulligan to fiv
 
 In fact, Boettcher was even able to effectively attack – roughly a dozen turns in – thanks to [Lightning Diadem](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Diadem) and [Aspect of Hydra](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aspect+of+Hydra). He effectively killed two of Watanabe's creatures, which was exactly as many as [March of the Returned](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+of+the+Returned) brings back. Boettcher could only chuckle as Watanabe brought back a pair of creatures, including [Disciple of Deceit](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+Deceit) and [Black Oak of Odunos](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Oak+of+Odunos). A [Divination](https://web.archive.org/web/20140517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divination) off the top provided yet more card advantage against an opponent who was already treading water. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r9_watanabe.jpg)
+![](https://i.ormos.uk/ca/49/ca491b53936fe56942b11f32bdfd48fb81daf5834ff0a0723b3e7f4196bb0769.jpg)
 
 *Watanabe's deck punishes his already card-starved opponent.* 
 
@@ -143,6 +143,6 @@ Just as pressing in the short term is the fact that Watanabe is still chasing a 
 
 But, then again, it's Yuuya Watanabe. How could you ever doubt this face?
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/yuuyastache.jpg)
+![](https://i.ormos.uk/53/0c/530c1f94c145c7cc0beccd71c64dd3976bbc1d9e73b91e233562ce2c8f74e180.jpg)
 
 *Once more for good measure.*

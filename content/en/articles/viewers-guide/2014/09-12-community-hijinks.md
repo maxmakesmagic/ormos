@@ -87,7 +87,7 @@ render_recovery:
 
 For a week that contains no Grand Prix or Pro Tour, there sure is a lot of *Magic* you can watch over the next few days! Let's dive right in.
 
-![](http://media.wizards.com/images/magic/daily/op/2014/op20140910_MTGOCCa.jpg)
+![](https://i.ormos.uk/7b/c0/7bc06fda57177858c630342f1b60f15fdb439012e295f067dcb185c0f057e49a.jpg)
 
 The 2014 [Community Team](/en/articles/magiconline/2014/08-18-2014-community-cup-player-profiles) is in the building, and they're here to ensure that [Team Wizards](/en/articles/magiconline/2014/08-18-2014-community-cup-player-profiles) has some fresh victims does not succeed in their pursuit of the Community Cup trophy. The next three days will feature plenty of excitement and wacky moments, plenty of flavor judging courtesy of today's Ironroot Chef competition, and a whole lot more.
 
@@ -119,7 +119,7 @@ The third and final round of the 2014 World *Magic* Cup Qualifiers takes place t
 
 You can catch all the action at [Card Titan's Twitch.TV](http://www.twitch.tv/cardtitan) page. Start-time for coverage is around noon ET/4 p.m. GMT on both days.
 
-![](http://media.wizards.com/images/magic/daily/vg/2014/banner_vg20140905.jpg)
+![](https://i.ormos.uk/fa/a1/faa1e0ef81f1e40e9112c34b2dc9ad91adc2205e4fe4e9629c757b8c11e553ca.jpg)
 
 The [StarCityGames.com](http://www.starcitygames.com/) Open Series makes one last stop before a one-week break for the *Khans of Tarkir* Prerelease. Catch all the latest action from Atlanta's Standard tournament on Saturday and Legacy tournament on Sunday.
 

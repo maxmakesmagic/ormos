@@ -204,7 +204,7 @@ With the [full *Avacyn Restored* Card Image Gallery up](https://web.archive.org/
 
 The new set brings plenty to the table, while posing several new questions: How strong are miracles? Can a Primal Surge deck work? Where does Tibalt, the Fiend Blooded fit best? And will we ever be able to stop the urge to say "soulbound" instead of "soulbond?"
 
-![](http://media.wizards.com/images/magic/daily/rc/rc192_tib.jpg) 
+![](https://i.ormos.uk/e3/ab/e3ab82ecfb4f7335eb34b4d44cd53993abe64c08c6ff2a405b0c0556522ee776.jpg)
 
 Tibalt, the Fiend Blooded | Art by [Peter Mohrbacher](https://web.archive.org/web/20120424000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Peter+Mohrbacher%22])
 
@@ -302,7 +302,7 @@ This was his decklist:
 
 Part counterburn, part aggro-control, Ryan's deck has a lot of strong elements that lead to a variety of play. This deck's draws can take it down a couple different avenues.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc192_cha.jpg) 
+![](https://i.ormos.uk/87/3a/873aaf38de2ba07ef777f9bf0aea27a34ed324bf8ad834c2498d83db616d5b6a.jpg)
 
 Chandra's Phoenix | Art by [Aleksi Bricolt](https://web.archive.org/web/20120424000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Aleksi+Bricolt%22])
 
@@ -332,7 +332,7 @@ With that noted, let's take a look at the kinds of yeast in this brew.
 
 **The titan triumvirate** make for the finishers of choice here. The three titans are—err, yes. Three titans. Two colors. No, I don't see the problem.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc192_wurm3.jpg) 
+![](https://i.ormos.uk/11/c3/11c3551cca68dd563a553dd95b5b74a302121109d6ba828d10f33c58065289c4.jpg)
 
   
 
@@ -372,7 +372,7 @@ And now we get into the singletons. While I am a fan of cohesive singletons or s
 
 ### The Dating Game: Magic Card Edition!
 
-![](http://media.wizards.com/images/magic/daily/rc/rc192_fan.jpg) 
+![](https://i.ormos.uk/2b/91/2b91c9174d0893c0863fc788fb1366f99c643716f10f6b5ca44db49bf404be1f.jpg)
 
   
 

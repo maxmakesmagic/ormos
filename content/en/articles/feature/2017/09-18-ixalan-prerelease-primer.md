@@ -93,7 +93,7 @@ Avast, matey! Hold on tight, because a world of Dinosaurs, Pirates, Merfolk, and
 
 Take a look for yourself:
 
-![](http://media.wizards.com/2017/images/daily/Dj3B2o9Pjz.jpg)
+![](https://i.ormos.uk/8f/fe/8ffe2ee8693f40d2815eed08418e899fd825a4fff13cdfe56d89ec2a34365b3d.jpg)
 
 Four tribes. A quest for a mysterious Golden City. Endless opportunities for adventure. And, of course, what's an adventure without some sweet loot to earn along the way?
 
@@ -137,17 +137,17 @@ You're all set! Now it's time to actually go and open up some of those cards!
 
 When you head into the Prerelease and sit down to play, you'll be handed this wonderful item! Check out the sweet deck box this time around:
 
-![](http://media.wizards.com/2017/images/daily/PQmrpg2bwp.png)
+![](https://i.ormos.uk/6e/68/6e68b173c85907eb7c508602b7c828602693e8b3596b60ee7f5d6a04322faec6.png)
 
 A fine treasure chest full of *Ixalan* goodies, indeed!
 
 You'll find a couple things inside. For example, this lovely spindown D20:
 
-![](http://media.wizards.com/2017/images/daily/qS0r3zIB0T.png)
+![](https://i.ormos.uk/02/ba/02ba44eeaddda3da288a90b627c6f1993035088d0b10603e6068b92b1c02541a.png)
 
 You can expect an insert telling you a little about the world of Ixalan.
 
-![](http://media.wizards.com/2017/images/daily/nppeZg4aRB.png)
+![](https://i.ormos.uk/12/4b/124b3f1a9d9e4e995ba135d4e59757c98d785e7d49b4d2224814d1f0400a3afc.png)
 
 But most importantly of everything inside your Prerelease pack are the six booster packs that will give you the cards you need to build your Sealed deck, plus your shiny bonus Prerelease card. (Which could be any rare or mythic rare in the set!)
 
@@ -177,9 +177,9 @@ One key aspect of *Ixalan* is that it's a "tribal" set. Tribal means that the cr
 *   Pirates (appearing in blue, black, and red); and
 *   Vampires (appearing in white and black).
 
-![](http://media.wizards.com/2017/images/daily/PX9njJZPUZ.png)![](http://media.wizards.com/2017/images/daily/CMK6gaWGqj.png)
+![](https://i.ormos.uk/a2/79/a2790689e4de0aef3134761db9acf04191d5bb84ea7d8c734f9d652c0942699d.png)![](https://i.ormos.uk/e7/bc/e7bc157b3d688baa0a02ec4f8c6120846eea648b2edcf0d71128bc41fd5c297e.png)
 
-![](http://media.wizards.com/2017/images/daily/MhluWh5KkR.png)![](http://media.wizards.com/2017/images/daily/mMSi2WsdEz.png)
+![](https://i.ormos.uk/e3/f4/e3f4c1e7606b8097f5d63ae4ea64a8cfd2d4d3faa3d7d3cbf73971f0e9c81fde.png)![](https://i.ormos.uk/cc/70/cc70e775cb83069a379b285976e3cafbf924feba0929f81cfa87298e562f1484.png)
 
 If in doubt, you will probably be just fine picking a tribe to help narrow down your choices! If you pick one of the tribes that span three colors, I'd recommend narrowing down to two of those three colors unless you have cards that help you fix your mana colors.
 
@@ -202,7 +202,7 @@ A good "mana curve" of creatures is crucial to a successful Sealed deck. You don
 *   5 mana 1–3
 *   6+ mana: 0–2
 
-![](http://media.wizards.com/2017/images/daily/BB20170525_New-curve.png)
+![](https://i.ormos.uk/42/6d/426d9986c000ac3415657002bbf89e06a3ab4963545d9f7417e1dc219c756cea.png)
 
 That's far from hard and fast, but it's a good place to start. Cull your creatures down to these numbers by choosing your favorites.
 

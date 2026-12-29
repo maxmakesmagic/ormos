@@ -119,7 +119,7 @@ Stone springs from the ground, encasing the three imperfect Planeswalkers. Only 
 
 "Is that so?" Norn repeats. She slams on the arm of her throne. "Elesh Norn's cares are Phyrexia's cares. The Argent Etchings demand we spread the glory of New Phyrexia, Sheoldred. Long have you tried to rot away our holy teaching from within—but the time for that is since past. Our future is gleaming and perfect, free from your stain. Phyrexia no longer has a place for those who crave power over unity. Ajani—execute her."
 
-![](https://media.wizards.com/2023/images/daily/XJ6mpY4PnJbK.jpg)
+![](https://i.ormos.uk/7b/3f/7b3f034feb0c41b7a87743df6fd4d3b45df9f4d6fca8324a14de2c31c327ee92.jpg)
 
 Art by: [Joseph Weston](https://web.archive.org/web/20230316000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Joseph%20Weston%22])
 
@@ -195,7 +195,7 @@ Norn does not. "Indeed. Tamiyo—was it Kamigawa you called home?"
 
 "Nissa," Norn commands. The single word is all it takes. Once more the portals ripple and shift. The plane that greets them shines beneath a night sky. Artificial lights illuminate a glittering city. The view swings closer, as if on the end of an arrow, and soon they are within the city itself, tiered structures looming near the shore, reaching for the dark above. The people walking the streets are soft and pliable.
 
-![](https://media.wizards.com/2023/images/daily/iBJYb43Cj4oL.jpg)
+![](https://i.ormos.uk/ab/5a/ab5a0a43694142f82d92b3ae233c6be537c4a5b27129b3a0298bf2adf7ef3709.jpg)
 
 Art by: [Raymond Bonilla](https://web.archive.org/web/20230316000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Raymond%20Bonilla%22])
 
@@ -279,7 +279,7 @@ Elesh Norn will have to remind him of this. Possibly with new modifications.
 
 As if to help deter further questions, the battle on the other side of the portal escalates. Nissa's shifted the view to that of someone standing on the shore. Partially submerged in the water is a temple. Atop that temple is a hand swathed in the shifting black of the night sky, dripping rivers onto its steps. Only when their unseen observer looks up does the full picture become clear: there is *something* guarding the place. Part woman and part something else. Strangest—and most tantalizing—is the way parts of her fade in and out of existence.
 
-![](https://media.wizards.com/2023/images/daily/11d80NhizqqJ.jpg)
+![](https://i.ormos.uk/6b/bf/6bbf437d42ab84499fad2406977af2ed333aaa75a2914f0d9643927e99292041.jpg)
 
 Art by: [Johan Grenier](https://web.archive.org/web/20230316000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Johan%20Grenier%22])
 

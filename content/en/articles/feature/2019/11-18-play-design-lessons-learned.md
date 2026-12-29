@@ -85,7 +85,7 @@ For the period starting in *Battle for Zendikar* and going through *Core Set 201
 
 We succeeded in those goals, but there were costs that outweighed the benefits. Our main booster sets should be for everyone, and at that lower power level, if you didn't play Standard, we weren't really making cards for you. On top of that, within Standard, the lower power level meant the format was more sensitive to cards that missed on power level; a lot of those Standard formats were badly warped by that fact. Cards like [Smuggler's Copter](https://web.archive.org/web/20191118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smuggler%27s+Copter) and [Gideon, Ally of Zendikar](https://web.archive.org/web/20191118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) were dominant in ways they wouldn't be if the rest of the format met a higher bar.
 
-![](https://media.wizards.com/2019/images/daily/cardart_ChandraAwakenedInferno.jpg)
+![](https://i.ormos.uk/80/66/80665c8ce420892d9c337b61cd10bf5129d6c5988ce32a894805b5c79aec8f0d.jpg)
 
 [Chandra, Awakened Inferno](https://web.archive.org/web/20191118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Awakened+Inferno) | Art by: [Chris Rahn](https://web.archive.org/web/20191118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rahn%22%5D)
 
@@ -125,7 +125,7 @@ Ultimately, we did not properly respect his ability to invalidate essentially al
 
 ELD's general power level is indicative of our aim for the new normal, but [Oko, Thief of Crowns](https://web.archive.org/web/20191118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oko%2C+Thief+of+Crowns) is not.
 
-![](https://media.wizards.com/2019/images/daily/cardart_KenrithTransformation.jpg)
+![](https://i.ormos.uk/65/93/65934d3dcccf13b1556c1fccdf20a4866e3dff54e9b85f00a0e3c8843afc12ef.jpg)
 
 [Kenrith's Transformation](https://web.archive.org/web/20191118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kenrith%27s+Transformation) | Art by: [Kimonas Theodossiou](https://web.archive.org/web/20191118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Kimonas%20Theodossiou%22%5D)
 

@@ -85,14 +85,14 @@ Color: White creature
  Mood: They had no idea a storm was coming . . .  
  Notes: The giant should look deadly and intelligent, not dumb or oaf-like. He is a powerful Titan, physically impressive and capable of wielding magic.
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1256_art.jpg) 
+![](https://i.ormos.uk/a8/6e/a86e4dd0f15d8db16326f34e7d736f98d2331652233aedb0222c8187fd887758.jpg)
 
 Ivory Giant | Art by [Zack Stella](https://web.archive.org/web/20130617000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22zack%20stella%22])
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/42/a3/42a32596c7b8f218af0d81beae02cb92d1e9ddc9c9584840efeb33753c371399.jpg)
 
  
 

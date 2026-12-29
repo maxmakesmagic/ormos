@@ -68,7 +68,7 @@ The games will be pretty fast! Don't blink!
 
 Casatti started out with double [Goblin Guide](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide) and [Monastery Swiftspear](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear), quickly applying pressure on Amaral. Even the least imaginative players should comprehend how scary this opening really is.
 
-**![](http://media.wizards.com/2015/events/gppoa15/gppoa15_sf_casatti.jpg)**  
+**![](https://i.ormos.uk/59/2a/592af881f235c4114f0ce816174e7333986f38e80455150afc9530eff4f676e4.jpg)**\
 *Vagner Wiliam Casatti is loving his [Goblin Guide](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide)s!*
 
 [Geist of Saint Traft](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft) wasn't the best blocker in the format, but [Knight of the Reliquary](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary) “could” hold back the fort. Regardless, the suicidal all-out attack from Casatti put Amaral at a low enough life total for [Eidolon of the Great Revel](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+the+Great+Revel) to force him into a corner.
@@ -85,7 +85,7 @@ Casatti was forced to go on the defensive this time, because he was most unfortu
 
 Casatti used [Rift Bolt](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Bolt) to kill [Wild Nacatl](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl), and pointed [Lightning Bolt](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) at [Noble Hierarch](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch). [Thalia, Guardian of Thraben](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Guardian+of+Thraben) shut him out totally, until another suspended [Rift Bolt](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Bolt) killed it.
 
-**![](http://media.wizards.com/2015/events/gppoa15/gppoa15_sf_amaral.jpg)**  
+**![](https://i.ormos.uk/ba/60/ba6011d22ac3073b63d660a9f8cad3d1fe5045f2b8a4886cfd1f892ecc723f52.jpg)**\
 *Caio Amaral returns the favor with a pair of [Tarmogoyf](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)s.*
 
 A pair of [Tarmogoyf](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)s convinced Casatti to move on to the third game.

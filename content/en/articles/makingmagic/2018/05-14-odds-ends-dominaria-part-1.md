@@ -93,7 +93,7 @@ As always, I'll try to answer as many questions as I can, but here's why I might
 
 * * *
 
-![Q: How did you decide which characters would return in #MTGDOM?](https://media.wizards.com/2018/images/daily/JCciAHF19O.jpg)
+![Q: How did you decide which characters would return in #MTGDOM?](https://i.ormos.uk/ac/81/ac815ff5d216713e9ff0c2463c3821f52388daf46ec6de3c9037f16d47eba628.jpg)
 
 There were a few factors:
 
@@ -121,17 +121,17 @@ What all this means is there were a lot of factors that determined who we did an
 
 * * *
 
-![Q: Are there any aspects of Dominaria that you personally wanted to include in the set, but couldn't?](https://media.wizards.com/2018/images/daily/BVxW9in9HI.jpg)
+![Q: Are there any aspects of Dominaria that you personally wanted to include in the set, but couldn't?](https://i.ormos.uk/48/e7/48e7be38984c4981f6622e0e5458f57c71bdccc2b83453441d01c9188068a86c.jpg)
 
 Lots and lots of things. In vision design, I leaned toward more of a smorgasbord approach to the set, where we had a little of everything. But as we built up themes, for both Limited and various Constructed formats, it became clear we had to spend some of the set focusing on themes, which meant that we lost a little space to do the one-ofs. The set still has a lot of that, but there are definitely things missing (Treefolk, Viashino, etc.) that I would have loved to see get at least one card. Remember, originally *Dominaria* was going to have a small set that went with it, and the plan was to use that to get more of the one-ofs into the block.
 
 * * *
 
-![Q: Why is the common symbol nearly indistinguishable from the uncommon?](https://media.wizards.com/2018/images/daily/f7wTaP4yyY.jpg)
+![Q: Why is the common symbol nearly indistinguishable from the uncommon?](https://i.ormos.uk/e2/e6/e2e6b8cd4c6974efb36bd62316d9214bea846c03a97cd85b305767129b5569f7.jpg)
 
 This is the classic case of trying to solve one problem and backing into a new problem. One of the constraints for our expansion symbols is that they have to be distinct from one another. If a player finds a card and wants to identify what set it's from, it's important that there's only one answer. *Dominaria*'s expansion symbol is a Benalish shield. *Magic* once before used a shield as an expansion symbol: for the set *Darksteel* from the original *Mirrodin* block.
 
-![](https://media.wizards.com/2018/images/daily/ognwkDfJD5.png)
+![](https://i.ormos.uk/23/b5/23b59b8af89901407d6827685868f88ea95350eb6aee3144545e1ebf1e897454.png)
 
 Darksteel *expansion symbol on left,* Dominaria *expansion symbol on right*
 
@@ -139,13 +139,13 @@ The two shields were pretty distinct except when they both appeared in all black
 
 * * *
 
-![Q: How did you decide which cards to reprint?](https://media.wizards.com/2018/images/daily/HotQ4ym885.jpg)
+![Q: How did you decide which cards to reprint?](https://i.ormos.uk/0c/33/0c33ac184c705a3f594822c78aa1c6352746f049c45562881f281815f4de2f3d.jpg)
 
 Vision Design established that *Dominaria* was going to have more reprints than a normal set and have them at a higher power level, but the individual choices we made were more for setting the pattern than anything else. Did we try some unexpected reprints? We did. Did Set Design change many of them and try other unexpected reprints? They did. At one point or another we tried a whole host of bold reprints, some of which made it through the process, many of which did not. I'm going to refrain from telling you what we tried because I've learned over the years that telling you something a lot of you would have wanted didn't make the cut leads more to frustration than anything else. Suffice to say, we were pretty bold in the things we tried.
 
 * * *
 
-![Q: How long after a set release do you know if a mechanic should be revisited?](https://media.wizards.com/2018/images/daily/G0UzAkFuL5.jpg)
+![Q: How long after a set release do you know if a mechanic should be revisited?](https://i.ormos.uk/d9/52/d952522f705741dc4f599c21bbbf2739512a9032e3b86ac4edcfdde8a2237554.jpg)
 
 I'm interpreting this to mean how long before we know whether something like Sagas or historic can return (to make it a *Dominaria*-themed question). The answer is pretty quickly. Within a month of the set release, we'll have a pretty good understanding of what was and wasn't received well.
 
@@ -157,7 +157,7 @@ Sagas and historic are each different from a normal mechanic, though. Sagas are 
 
 * * *
 
-![Q: Gotta ask the classic question. Why no Storm Crow?](https://media.wizards.com/2018/images/daily/MgrVHIdhrS.jpg)
+![Q: Gotta ask the classic question. Why no Storm Crow?](https://i.ormos.uk/de/8a/de8ac84acd5c1420e55e9fc25d09bc5b41b4e631bce01e38f2140e4f4a38ce5d.jpg)
 
 Not-serious answer: Shh, don't let it know we're aware of it.
 
@@ -165,7 +165,7 @@ Serious answer: It's a very low-powered card. It's a C according to the way we g
 
 * * *
 
-![Q: Why legendary sorceries, but no legendary instants?](https://media.wizards.com/2018/images/daily/1V3N3yJfKm.jpg)
+![Q: Why legendary sorceries, but no legendary instants?](https://i.ormos.uk/17/ed/17ed4c2eb9b958f746732a991f3178e82d5bdb84ea9d0e5d1eb521fa95190af1.jpg)
 
 The plan was always to do just one cycle of them (they were made in early set design, and a sixth multicolor one got added later), and they leaned toward wanting to be big, expensive, splashy spells, which tends to be more of a sorcery thing than an instant thing. The reason they tend to be bigger is not just for splash but also to increase the chance that you'll have a legendary creature or planeswalker on the battlefield by the time you want to cast it.
 
@@ -173,19 +173,19 @@ Also, when we do cycles like this, we tend to make them functionally similar so 
 
 * * *
 
-![Q: Did you ever get star-struck working with Richard Garfield? Is it hard to tell him no if one of his designs isn't working?](https://media.wizards.com/2018/images/daily/c532RRLOXg.jpg)
+![Q: Did you ever get star-struck working with Richard Garfield? Is it hard to tell him no if one of his designs isn't working?](https://i.ormos.uk/8f/16/8f1643cd21ebd35666713edcfde517c9cf12e74c95bf1ef912ef016e4441b642.jpg)
 
 I've now known Richard for almost 25 years, so I've gotten a bit past the "star-struck" phase. I did go through it when I first met him, though. Interestingly, most of the other members of the design team (everyone but Aaron) had either never met Richard before or had very little interaction with him, so many of them were a bit star-struck at first. But design requires us to spend a lot of time together and talk a lot, so they all quickly got to the point where Richard was just another member of the team. I have no problem telling Richard "no" when I need to.
 
 * * *
 
-![Q: Why doesn't Jaya have any fire?](https://media.wizards.com/2018/images/daily/jR8u9yv5Mi.jpg)
+![Q: Why doesn't Jaya have any fire?](https://i.ormos.uk/ba/4b/ba4bff3ed6f481a261dd3d3143382f8b0f6bacf3a4648c8764f6ec8802b8806e.jpg)
 
 This was mostly us trying to make Jaya's planeswalker card feel distinct from Chandra's many planeswalker cards. Chandra has kind of cornered damage-dealing as her signature thing, so we looked for different ways to make a pyromancer planeswalker. The idea with Jaya is that all the instants and sorceries you're casting are direct-damage spells, so she is helping you shoot fire—just a little differently than Chandra does.
 
 * * *
 
-![Q: When Dominaria has a history plane as its hook, what are the implications for the depth of other planes' pasts?](https://media.wizards.com/2018/images/daily/WMQ5Dvqtkp.jpg)
+![Q: When Dominaria has a history plane as its hook, what are the implications for the depth of other planes' pasts?](https://i.ormos.uk/a8/13/a813b00949098251b824f232aec2fe63c5c7cb1d6b73826777fef0e47255ec51.jpg)
 
 The biggest limitation we have with giving planes depth is that we only have so much time to create each one. The way we give planes extensive depth is mostly by revisiting them, because with each trip we get to layer new material onto them. Dominaria made perfect sense as the "history plane" because it's the plane we've revisited more than every other plane by a huge factor. Counting Rath, which has been overlaid onto Dominaria, there are over 30 sets that took place on Dominaria. I believe Ravnica and Mirrodin, at six apiece, are tied for second place (and Mirrodin has essentially become a different plane).
 
@@ -193,7 +193,7 @@ What this means is making Dominaria the "history plane" isn't really giving anyt
 
 * * *
 
-![Q: How much did Dr. Garfield's original vision for MtG and his involvement in this set affect the mechanics (choices and changes) found in Do[minaria]](https://media.wizards.com/2018/images/daily/NzxpzaCfdq.jpg)
+![Q: How much did Dr. Garfield's original vision for MtG and his involvement in this set affect the mechanics (choices and changes) found in Do[minaria]](https://i.ormos.uk/cc/ff/ccff64e39f9d94c23681aa0fc961acf1c284c10ccff459c0877559c1158e8069.jpg)
 
 Our goal with *Dominaria* was to capture the cool elements of the plane and the early years of *Magic*, but through the lens of modern design. We didn't want the set playing like early *Magic*, but rather capturing the visceral sense of early *Magic*. Having Richard on the design team did a lot to help us figure out which components worked in that regard and which didn't.
 
@@ -205,19 +205,19 @@ One of the things every designer does is look back at their early work and think
 
 * * *
 
-![Q: Were there any pieces of Dominarian history that you were really hoping to see in the set that just didn't make the final cut?](https://media.wizards.com/2018/images/daily/fL1uJYsxbJ.jpg)
+![Q: Were there any pieces of Dominarian history that you were really hoping to see in the set that just didn't make the final cut?](https://i.ormos.uk/89/6b/896b79b569a7a768a518e6124a67803495eb6031440de7aa862a1c6ebe0b55ea.jpg)
 
 Lots and lots of it. In fact, when the set code named "Salad" turned into a core set, a large piece of the story, hinging on one of the many narrative threads of the plane, had to get removed. Dominaria has so much history baked into it that there was simply no way for us to hit it all in one set, and much of the stuff we do reference we just tease. When (not if—I'm confident *Dominaria* is going to be a success) we return to Dominaria (and I'm optimistic it will be many times), we have a treasure trove of stories and historical material to play with.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/GPNlvYHc3y.jpg)
+![](https://i.ormos.uk/7d/c1/7dc18dc546a591688d6e77f7327528b5e4f7c8064d45649261e6bb46704774fe.jpg)
 
 *Dominaria* being the first set in the three-and-one world (three large sets and a core set each year) is coincidence and not the cause of the change. Dominaria is a world I feel very confident could have worked under the old system, as either a three-set block or a two-set block. The change was the result of many things that occurred over the last few years. *Dominaria* was the first set to go through vision design solely because it was the next set in the lineup.
 
 * * *
 
-![Q: How much did Kamigawa's interpretation of legendary matters inform this set?](https://media.wizards.com/2018/images/daily/f9fspw0fEC.jpg)
+![Q: How much did Kamigawa's interpretation of legendary matters inform this set?](https://i.ormos.uk/6d/3f/6d3fcd153560fd8808e7c1c725d5daf2e0b93cc240102aa03290e9304082747f.jpg)
 
 *Champions of Kamigawa* block's take on the legendary theme was invaluable, mostly because it showed us a lot of things *not* to do. Among them:
 
@@ -230,7 +230,7 @@ I often talk about how failure is a good teacher. In this case, it was an excell
 
 * * *
 
-![Q: Were you and R&D worried at all about Dominaria being a flop like Kamigawa with the idea to do legends matter a second time?](https://media.wizards.com/2018/images/daily/7rzmeeJrA2.jpg)
+![Q: Were you and R&D worried at all about Dominaria being a flop like Kamigawa with the idea to do legends matter a second time?](https://i.ormos.uk/c4/d3/c4d367bf6c9b861a79bb41e30b90c03c76385848fe4cbe67c02bcaa4cacf5cc9.jpg)
 
 Not everything in a successful set is good and not everything in an unsuccessful set is bad. The trick, as I mentioned above, is figuring out how to take a theme that we know has the potential to be popular (and remember, when *Champions of Kamigawa* came out, Commander was just in its infancy as a format) and using a modern design sensibility to make it work. A big part of that for *Dominaria* was expanding the theme to include more than just legendary things by using historic, which allowed us to bring in other components to make the theme work.
 

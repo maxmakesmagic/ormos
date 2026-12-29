@@ -65,7 +65,7 @@ Nine rounds of Sealed Deck elapsed and the field of 575 was boiled down to just 
 
 They finally did it.
 
-![](http://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Day1_TeamJapan1.jpg)  
+![](https://i.ormos.uk/c4/84/c484ddf4638fd84e65b4fa9b83b10a11eec59f86f0ec14e9d510f81321e402de.jpg)\
 *Team Japan, the World* Magic *Cup Champions* 
 
 Before, the Japanese were considered one of the worst performers at the World *Magic* Cup. This year, they proved everyone wrong and claimed the title with a blazing vengeance. No. 6-ranked Shota Yasooka, No. 9-ranked Yuuya Watanabe, and reigning Japan National Champion Kenta Harane were among the top teams at Nice, France. Sure enough, they rose to the top to everyone's expectations.
@@ -78,7 +78,7 @@ According to Watanabe, he only had one thought all weekend. "Yaso is amazing. I 
 
 Harane: "That's because it's true!"
 
-![](http://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Day1_TeamJapan2.jpg)
+![](https://i.ormos.uk/3e/00/3e002f98d853d0501049e459405488ddd73cd31f002d4270af2eb396311a61e6.jpg)
 
 Yasooka: When I participated in the World *Magic* Cup in 2016 as the Team Captain, we were the fastest teams to go 0-4 and drop out of the tournament. I'm happy we won this time.
 
@@ -96,7 +96,7 @@ Two months had come and gone. As Ixalan Limited reached maturity, as did our per
 
 He cited [Jace, Cunning Castaway](https://web.archive.org/web/20171216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Cunning+Castaway) as the most overrated card of the quarter. "I thought, as a Planeswalker, it would be great. But now, I think it's barely playable. It always felt disappointing and three mana for a 2/2 which didn't stack up against other two-drops or three-drops. At Grand Prix Lyon a few weeks ago, my teammate Jason Chung even 'ultimated' Jace and lost the game."
 
-![](http://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Day1_KelvinChew1.jpg)  
+![](https://i.ormos.uk/ad/07/ad07aa1b2f23fc79e5885870374cf9450412dd92033cb90f2c2b8da53c7bc52f.jpg)\
 *Kelvin Chew, Singapore's winningest player.*
 
 As for Chew's approach towards Sealed Deck, it was pretty much the same as before. He would typically filter out the unplayables, sort the remaining cards by color, and explore all possible combinations by mana curve or tribe. He also tries to play the most powerful cards in his pool and splash them with Treasure tokens if need be. For these reasons, he cited [Contract Killing](https://web.archive.org/web/20171216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contract+Killing) as his favorite common in Sealed Deck, because it allowed him to play his most potent cards even if they were off-color. [Charging Monstrosaur](https://web.archive.org/web/20171216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Charging+Monstrosaur) was his favorite uncommon, while [Vraska, Relic Seeker](https://web.archive.org/web/20171216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vraska%2C+Relic+Seeker) was named by him as "an unbeatable card in this slower format," two cards which many players were glad to splash.
@@ -117,7 +117,7 @@ In today's case, Chew mentioned that there was a high chance that he would be pl
 
 Chew also provided some notes about a few cards. [Treasure Map](https://web.archive.org/web/20171216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Map) is excellent in Sealed. You can expect to filter one or two cards you don't need from three scry activations. In addition to the three clues received, Chew still had [Contract Killing](https://web.archive.org/web/20171216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contract+Killing), [Captain Lannery Storm](https://web.archive.org/web/20171216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captain+Lannery+Storm), and [Dire Fleet Hoarder](https://web.archive.org/web/20171216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dire+Fleet+Hoarder). In addition to Treasure generators, he also had a fair number of explore creatures - three, to be exact - and it helped mitigate against mana problems. [Swashbuckling](https://web.archive.org/web/20171216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swashbuckling) was another card Chew felt was unplayable during Ixalan's infancy, but after watching Christian Calcano 3-0 his booster draft at the World Championship, he was pretty impressed with it.
 
-![](http://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Day1_KelvinChew2.jpg)  
+![](https://i.ormos.uk/f3/89/f389c7caa4aac386e2b04ff975379caf3f0a7f8ccbfca0291645d8c6118c5b5d.jpg)\
 *Chew advanced to Day Two with a 7-2 record.*
 
 "I'm missing a few important cards such as Pirate Cutlass and [Lightning Strike](https://web.archive.org/web/20171216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike). And also [Charging Monstrosaur](https://web.archive.org/web/20171216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Charging+Monstrosaur). Haha! But, I would give this deck a 7/10. Not great, but above average."
@@ -258,7 +258,7 @@ Because the majority of Singapore's *Magic* players convened at the Singapore Ex
 
 Team Grey Ogre Games, supported by a local store of the same name, comprised Felix Leong, Fabien Li, Lim Zhong Yi, Tay Jun Hao, Ernest Lim, and Joshua Yang.
 
-![](http://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Day1_TeamGreyOgreGames1.jpg)  
+![](https://i.ormos.uk/87/52/87525aeb77b04aaaa060d81204c2f758639bacdbf0faec40548d962df04d7b79.jpg)\
 *From left to right: Joshua Yang, Tay Jun Hao, Ernest Lim, Felix Leong, Lim Zhong Yi. Unpictured: Fabien Li, currently studying in Europe.*
 
 Combined, the six Singaporean players boast over a century of gaming experience. They have a total of 315 lifetime Pro Points which put their average at a rather impressive 52.5 Pro Points each. All six of them were qualified for at least two Pro Tours in the current 2017 - 18 season, with two of them qualified for a third. The remaining players had four or five more chances to qualify, through upcoming Regional Pro Tour Qualifiers, Grand Prix, or by hitting Silver.
@@ -267,7 +267,7 @@ Leong, a Top 8 competitor from [Pro Tour *Hour of Devastation*](/en/articles/eve
 
 Also, reigning Singapore National Champion Lim Zhong Yi was a member of Hareruya Hopes but elected to join up with his local comrades. In Round 9, he was paired against Kelvin Chew, his team captain at the recent World *Magic* Cup. He won that match, pumping himself up to 8-1, putting him in a great position to make his second Grand Prix Top 8.
 
-![](http://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Day1_TeamGreyOgreGames2.jpg)  
+![](https://i.ormos.uk/72/55/7255861eb7a5e105bcc23ca636fab91f0d057bf249263689e73424b59a0662c6.jpg)\
 *Tay Jun Hao playing against Yam Wing Chun (playing Burn in every format possible) at the X-1 bracket. Tay was most unfortunately burnt to a crisp with [Unfriendly Fire](https://web.archive.org/web/20171216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unfriendly+Fire) and [Repeating Barrage](https://web.archive.org/web/20171216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repeating+Barrage) directly to the face.*
 
 Since all six had a lot of experience, everyone could contribute to the team in one way or another. Tay (pictured above) has two Grand Prix Top 8s under his belt, and Yang has one. Last but not least, Ernest Lim was currently a Silver Pro. He shared that his goal was to aim for Gold in the upcoming season, but at least maintain Silver such that he could continue to attend RPTQs.
@@ -309,7 +309,7 @@ Also, players tend to splash more often so we will see more [Pious Interdiction]
 
 Case in point, he splashed [Vraska, Relic Seeker](https://web.archive.org/web/20171216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vraska%2C+Relic+Seeker) in his White-Black deck yesterday at the Grand Prix Trials. Today, Kaji is playing a White-Black deck splashing for [Hostage Taker](https://web.archive.org/web/20171216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostage+Taker) and [Charging Monstrosaur](https://web.archive.org/web/20171216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Charging+Monstrosaur).
 
-![](http://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Day1_TomohiroKaji1.jpg)
+![](https://i.ormos.uk/3b/35/3b35a90ec74215882c93c6aed6a8c8b823e3258565c342975c1d9e50c5d77804.jpg)
 
 <section class="archive-deck" data-deck id="tomohiro_kajis_-color">
 <h2>Tomohiro Kaji’s 4-Color</h2>
@@ -439,7 +439,7 @@ With Ixalan sharings out of the way, Kaji proceeded to partake how happy he was 
 
 "It has been twelve years since the last time I came here. The weather is a little warm but at least everyone is nice, and the environment is safe and clean. In the last few days, I went to Chinatown for the most delicious chicken rice ever and had a seafood buffet at the Sheraton. I also had Chilli Crab by Clarke Quay. However, my favorite dish is Sambal Chilli Fried Rice. I could eat it every day!"
 
-![](http://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Day1_TomohiroKaji2.jpg)
+![](https://i.ormos.uk/c3/a0/c3a05c80e31c04ac778e8789d09bf75c3e9595a1f0adafda8f2d5f279c68b7fb.jpg)
 
 He also spent a full day in Sentosa, a famous island resort visited by twenty million people annually. There, he toured the S.E.A. Aquarium - the world's second largest - and also ascended to the top of the majestic Merlion - a well-known icon of Singapore depicted as a mythical creature with a lion's head and the body of a fish. After that, he spent the evening at Gardens by the Bay enjoying a Christmas market.
 
@@ -449,7 +449,7 @@ He also spent a full day in Sentosa, a famous island resort visited by twenty mi
 
 From the among the field of 575, only two achieved the desired 9-0 run. Upon their victories in Round 9, Takaya Kensuke and Tomoharu Saito had a considerable head start tomorrow, and they were well-poised to make their first and twenty-sixth (!) Grand Prix Top 8 respectively.
 
-![](http://media.wizards.com/2017/events/gpsin17/gpSingapore2017_Day1_Closing1.jpg)  
+![](https://i.ormos.uk/d5/e9/d5e99c8b1f72edc65f87e59c087d7884ba5b84b9bc0cd51047cb30f4eb71a239.jpg)\
 *Takaya Kensuke and Tomoharu Saito celebrate their victorious day!*
 
  

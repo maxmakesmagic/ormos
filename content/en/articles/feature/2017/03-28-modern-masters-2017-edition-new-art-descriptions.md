@@ -79,7 +79,7 @@ One note: If you like any of the art below, click on the name of the artist just
 **Mood**: Like a super villain grinning when he thinks of a brand-new evil scheme  
 **Notes**: Reference [Jin-Gitaxias, Core Augur](https://web.archive.org/web/20170328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jin-Gitaxias%2C+Core+Augur), Art ID #134204
 
-![Serum Visions](http://media.wizards.com/2017/images/daily/Y2TE7dE4Mq.jpg)
+![Serum Visions](https://i.ormos.uk/ca/1a/ca1a45aa75f1bda0e9b752564a1636e5f308f5d716bbb78432892946149f0378.jpg)
 
 [Serum Visions](https://web.archive.org/web/20170328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions) | Art by [Izzy](https://web.archive.org/web/20170328000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Izzy%22%5d)
 
@@ -95,7 +95,7 @@ One note: If you like any of the art below, click on the name of the artist just
 **Mood**: Sudden doom. Even the mighty and the glorious can be toppled by death magic.  
 **Notes**: Reference [Sun Titan](https://web.archive.org/web/20170328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Titan), Art ID #129119
 
-![Terminate](http://media.wizards.com/2017/images/daily/mXnnlGwKC7.jpg)
+![Terminate](https://i.ormos.uk/0a/f2/0af2d66dc3a8a071186245fe75e02045c1d8ec0d908dacb218c372b418ae471e.jpg)
 
 [Terminate](https://web.archive.org/web/20170328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate) | Art by [Lucas Graciano](https://web.archive.org/web/20170328000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Lucas+Graciano%22%5d)
 
@@ -110,7 +110,7 @@ One note: If you like any of the art below, click on the name of the artist just
 **Focus**: The Goblin Scout  
 **Mood**: "Come! Snerk will guide you! Do not worry!"
 
-![Goblin Guide](http://media.wizards.com/2017/images/daily/Q6bd94DM25.jpg)
+![Goblin Guide](https://i.ormos.uk/97/3e/973ee486db35af147abe496922e0123a50a15ce124a5ed063d9ac1d959c63cb0.jpg)
 
 [Goblin Guide](https://web.archive.org/web/20170328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide) | Art by [Filip Burburan](https://web.archive.org/web/20170328000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Filip+Burburan%22%5d)
 
@@ -125,7 +125,7 @@ One note: If you like any of the art below, click on the name of the artist just
 **Focus**: The cavern  
 **Mood**: Mystical, quiet, haunting
 
-![Cavern of Souls](http://media.wizards.com/2017/images/daily/G0gxFZuKWb.jpg)
+![Cavern of Souls](https://i.ormos.uk/3b/bd/3bbdbc0d82717e5cc62f8a6e98b4680509098add0f89e15816c6cdba4a6dd9f3.jpg)
 
 [Cavern of Souls](https://web.archive.org/web/20170328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+of+Souls) | Art by [Richard Wright](https://web.archive.org/web/20170328000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Richard+Wright%22%5d)
 
@@ -140,7 +140,7 @@ One note: If you like any of the art below, click on the name of the artist just
 **Focus**: The defunct Golem  
 **Mood**: A mighty monster now rendered harmless and part of the landscape
 
-![Stony Silence](http://media.wizards.com/2017/images/daily/hUi2kDjsFx.jpg)
+![Stony Silence](https://i.ormos.uk/a7/da/a7da463b7a44590ab129b98a9919100081219eee1d6d792354b248b57e6a33cd.jpg)
 
 [Stony Silence](https://web.archive.org/web/20170328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stony+Silence) | Art by [Mark Poole](https://web.archive.org/web/20170328000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Mark+Poole%22%5d)
 
@@ -157,6 +157,6 @@ Okay, so this isn't in *Modern Masters 2017 Edition* (It's in *Duel Decks: Mind 
 **Focus**: The gorilla's bellowing roar and the resulting shattering ice  
 **Mood**: Powerful and primal
 
-![Guttural Response](http://media.wizards.com/2017/images/daily/7SFqmAGY1m.jpg)
+![Guttural Response](https://i.ormos.uk/30/39/3039ade71442c0226d92dd081b612993991d0faec8cd8fd681973d9f8587a10f.jpg)
 
 [Guttural Response](https://web.archive.org/web/20170328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=426628) | Art by [Ben Wootten](https://web.archive.org/web/20170328000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Ben+Wootten%22%5d)

@@ -78,7 +78,7 @@ render_recovery:
 ---
 He's baaaaaack!
 
-![Art by Svetlin Velinov](http://media.wizards.com/2016/images/daily/c4rd4r7_isAkKsNueF.jpg)
+![Art by Svetlin Velinov](https://i.ormos.uk/bd/33/bd339c714389c6c038f094fa5f8e6a52ba4e0a840d55952fe693a9e8042718b6.jpg)
 
 Art by [Svetlin Velinov](https://web.archive.org/web/20160818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Svetlin+Velinov%22%5d)
 
@@ -124,7 +124,7 @@ Now, we all need creatures. (Okay, except for you storm combo players.) They're 
 
 Let's look at Grenzo's ability again.
 
-![](http://media.wizards.com/2016/images/daily/I1uwGndzY8.jpg)
+![](https://i.ormos.uk/82/b7/82b752628541158765be75fdf70918bb5cc0b950ce0abf0a99978ddf9783e1fa.jpg)
 
 An important distinction, and a huge chunk of Grenzo's power, is that the ability doesn't require *specifically Grenzo* dealing combat damage. Any creature can do Grenzo's dirty work. And that means you can cast Grenzo before attacking, attack, and then reap the rewards of Grenzo if any of your creatures get through. (And the more creatures the better!)
 

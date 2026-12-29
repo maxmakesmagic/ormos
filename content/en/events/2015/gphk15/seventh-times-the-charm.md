@@ -56,7 +56,7 @@ The very first Grand Prix dates back to March 1997 and over 250 such large-scale
 
 Today, the Grand Prix Circuit continues to dazzle and capture the hearts of millions of players all over the world as it continues to remain the pillar of *Magic: The Gathering*'s superb Organized Play programs. 
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D1_Grand_Prix.png)
+![](https://i.ormos.uk/82/3e/823e942301aae31c92da864a6ff623a89272c220425629a893ae6dabc889d4da.png)
 
 Three players in the multiverse hold a three-way tie for most number of Grand Prix victories, with seven wins each. If you're an avid fan, I'm sure it is not difficult for you to rattle off their names.
 
@@ -70,7 +70,7 @@ While everyone else is still building their Sealed decks, let's take a moment to
 
 # #1 Grand Prix Master: Shuhei Nakamura
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D1_Shuhei_Nakamura.jpg)  
+![](https://i.ormos.uk/99/dd/99dd0c71bdd43105506099bdbc8a7934848c5f94a21e901f82c09d13c60205b6.jpg)\
 *Shuhei Nakamura, the defending champion of Grand Prix Hong Kong who has opted to compete at San Diego this weekend.* 
 
 When Shuhei Nakamura dispatched Ross Merriam in the finals of Grand Prix Dallas, he "gave us one better and tied the record for Grand Prix wins". With 26 Grand Prix Top 8s and 7 wins, he now ranks higher than both above-mentioned titans in terms of Grand Prix excellence.
@@ -99,12 +99,12 @@ There is no longer any doubt that Nakamura is one of the best players to have ev
 *   Over 600 Lifetime Pro Points (30 Points shy of overtaking Raphaël Lévy for 1st place.)
 *   #1 Planeswalker Points in the World (Over 90000)
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D1_2Players.jpg)  
+![](https://i.ormos.uk/b0/80/b08006665228d550e4514bdab10fca86594de232b83798d38c907674ddc38406.jpg)\
 *A trip down memory lane: 2008 Player of the Year Shuhei Nakamura yields to his friend, 2009 Player of the Year Yuuya Watanabe.* 
 
 # #2 Grand Prix Master: Yuuya Watanabe
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D1_Yuuya_Watanabe.jpg)  
+![](https://i.ormos.uk/1e/c6/1ec68321af04a064f1b09633b3e4e5614708fa9080c00c9af47825af3e08de98.jpg)\
 *Yuuya Watanabe, here at Grand Prix Hong Kong 2015!* 
 
 (4) Yuuya Watanabe was considered the most prolific Grand Prix masters of all time. At least, that statement was true until Grand Prix Dallas a fortnight ago, for reasons you already know.
@@ -115,7 +115,7 @@ Regardless, it is no surprise at all that he is present in Hong Kong in his neve
 
 Watanabe was first put in the international spotlight at Grand Prix Kyoto in 2007, when he was singled out by Kenji Tsumura prior to the event as the one person he expected to win the entire event. Tsumura's prophecy was transformed into reality, when Watanabe did in fact take down his first Grand Prix.
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D1_Yuuya_Watanabe_Kyoto.jpg)  
+![](https://i.ormos.uk/f1/31/f13103afd8d5a685e66b21167dde653541cf5eb42afe82de8b29ea4f65c8b1f7.jpg)\
 *The headlines read: "Amateur Wins in Kyoto 2007". Funny how things turned out.* 
 
 This qualified him for his very first Pro Tour in Yokohama and his strong finishes that season netted him the Rookie of the Year title.
@@ -134,7 +134,7 @@ Despite not being eligible for the Hall of Fame Ballot until 2017, Watanabe's re
 
 # #3 Grand Prix Master: Kai Budde
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D1_Kai_Budde.jpg)  
+![](https://i.ormos.uk/9e/06/9e06632543cb46ee6c6f251973b2adf14e019623cac0869e27905b0cee6ff5c4.jpg)\
 *Kai Budde, the greatest* Magic *player to have ever lived.* 
 
 And of course, we're not about to forget Kai Budde, who also has 7 Grand Prix wins under his belt and is more than worthy of a mention. 
@@ -149,7 +149,7 @@ However, it was not until a few years later that he began to startle the world w
 
 Later on, he proceeded to capture five Pro Tour titles in an alarming two years and everyone else on the Pro Tour was starting to think that they were "playing for 2nd place at best". The phrase "Kai doesn't lose on Sundays" began to take on and it was hardly an over-exaggeration. 
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D1_Kai_Budde_2.jpg)  
+![](https://i.ormos.uk/b0/78/b078f0f9b02f1d8cd16e57f67aacd467af0c290ef678fe59d51a05fe73fdae6f.jpg)\
 *Budde, with "yet" another Pro Tour Champion Trophy.* 
 
 ### The Power of Kai Budde
@@ -173,4 +173,4 @@ Everyone has a story to tell and everyone's spark is just waiting to be ignited.
 
 Yuuya Watanabe had to be a red Planeswalker in his previous life for there was fire in his eyes as I bade him goodbye.
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D1_Chandra.jpg)
+![](https://i.ormos.uk/b0/57/b05706aa05a3809957f12c23e610bc12346292fef6fe5a574755de2dd4eb096f.jpg)

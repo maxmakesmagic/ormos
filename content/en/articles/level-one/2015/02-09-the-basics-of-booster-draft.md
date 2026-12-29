@@ -72,7 +72,7 @@ Booster Draft (or just "Draft") is like [Sealed Deck](/en/articles/feature/2014/
 
 In Sealed Deck you open six packs and in Booster Draft you only open three. Nevertheless, the total number of cards that you *see* in a draft is much higher than in Sealed Deck. Since you have the flexibility of choosing which cards you think will be best for your deck, in a way, your total pool of cards is much larger in a draft than it is in Sealed Deck.
 
-![](http://media.wizards.com/2014/images/daily/ktkboosters_lo20141103.jpg)
+![](https://i.ormos.uk/23/4a/234a540f3a56ec906ca32a84bb326f96bb8291c12cf81304e63306bbeae8783e.jpg)
 
 This means that you can expect draft decks to be slightly better, more powerful, faster, and (most importantly) more focused than in Sealed Deck. You can choose all of your cards to work toward one concerted strategy. Things will never be as extreme as Constructed, but your draft decks might fit the mold of an aggro deck or a control deck depending on the choices you make.
 

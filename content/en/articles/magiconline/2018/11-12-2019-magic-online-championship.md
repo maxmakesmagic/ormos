@@ -87,9 +87,9 @@ Even better, no prizes are being removed to make room for these Format Focus eve
 
 Yes, this means that *Magic Online* players will get to qualify for the Pro Tour playing Pauper. Or Vintage. Or Legacy, or Modern. Choose your format, succeed in it, and you can ride it all the way to the top. The paths to the *Magic Online* Championship can be seen in the charts below.
 
-![](https://media.wizards.com/2018/images/daily/dOMwF3io8v_01.png)
+![](https://i.ormos.uk/c1/97/c1978ed2e5cdc7970fbf4ea33dde77597a006de00aaed3b8cc870368b1524d80.png)
 
-![](https://media.wizards.com/2018/images/daily/kwDp2O8AxF_02.png)
+![](https://i.ormos.uk/c1/0b/c10bb9910fd68366caa6cb22f4cb853b8fc10d2faffd874c02013acd4b64cb79.png)
 
 ## Format Points
 

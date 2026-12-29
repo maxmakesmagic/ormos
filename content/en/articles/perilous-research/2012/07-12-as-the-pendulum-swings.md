@@ -96,7 +96,7 @@ render_recovery:
 ---
 Hello and welcome back to Perilous Research, a metagame analysis of **Magic Online**. I received a lot of great feedback last week and it seems that most readers would appreciate more subjective commentary on the undefeated decks from last weekend's daily events. This week, I'm going to offer another in-depth analysis of all **Magic Online** formats' metagames, but I'm also going to take a closer look at some of the 4–0 decks that are particularly exciting. I have also decided to be more forthcoming about the decks that I would play in the coming week's events and include sample decklists I would be interested in playing.
 
-![](http://media.wizards.com/images/magic/daily/pr/pr203_rune.jpg)
+![](https://i.ormos.uk/bb/12/bb12662dd219c01c6b750f146b8573b4e3f48b33918b6a0bd139991e30777d53.jpg)
 
 [Runechanter's Pike](https://web.archive.org/web/20120712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runechanter%27s+Pike) | Art by [John Avon](https://web.archive.org/web/20120712000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22John%20Avon%22%5D)
 
@@ -106,7 +106,7 @@ Standard
 
 Last week, the Standard metagame was oscillating toward the aggressive end of the spectrum. Various [Delver](https://web.archive.org/web/20120712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) strategies made more 4–0s than any other strategy, but aggressive black-red and red-green strategies were nipping at Delver's heels. This week, the pendulum has swung in the other direction. More controlling strategies enjoyed huge success last Saturday, no doubt preying on the most aggressive strategies in Standard. Let's take a look at the decks that went 4–0 in last Saturday's Daily events.
 
-![](http://media.wizards.com/images/magic/daily/pr/pr203_chart1.jpg)  
+![](https://i.ormos.uk/90/3a/903a7d2f15ab1f227ed3f94b0b63e7846da4ba6068148fc80087e5e984eb7334.jpg)
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20120712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runechanter%27s+Pike"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Runechanter%27s+Pike"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20120712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Scour"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Thought+Scour"></a></div></div></td></tr></tbody></table>
 
@@ -490,7 +490,7 @@ Remember, ***Magic** 2013* won't be released on **Magic Online** until July 30. 
 
 Innistrad Block Constructed remains dominated by the Black-Red-Green deck:
 
-![](http://media.wizards.com/images/magic/daily/pr/pr203_chart2.jpg)  
+![](https://i.ormos.uk/c9/60/c96089a8c679e733dcd67f5a66efe65e8aed3b1adcdcbce1d85c8f37a5eb47a7.jpg)
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20120712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Falkenrath+Aristocrat"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Falkenrath+Aristocrat"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20120712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Olivia+Voldaren"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Olivia+Voldaren"></a></div></div></td></tr></tbody></table>
 
@@ -653,7 +653,7 @@ Modern
 
 Modern remains diverse and exciting. Again, we have five different decks that went undefeated in last Saturday's Daily Events:
 
-![](http://media.wizards.com/images/magic/daily/pr/pr203_chart3.jpg)  
+![](https://i.ormos.uk/bd/2c/bd2c4b5b129d04d755a3a891404890311affdce3466054ba4adedb5b1a67f169.jpg)
 
 I recommend playing the deck you're most comfortable with in this week's Modern events. The wide-open format gives you an opportunity to experiment with new decks too. I was excited to see [Sam Black's Goblin Bombardment deck](https://web.archive.org/web/20120712000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpatl12/welcome#0) in the Top 8 of the recent Legacy Grand Prix. His Legacy deck inspired me to work on a new Modern archetype. I'd like to try something like the following in this week's Modern events:
 
@@ -714,7 +714,7 @@ Pauper
 
 A more in-depth look at Pauper has given me a better understanding of the format in its current form. Storm strategies are still a force to be reckoned with, but the format is regaining its diversity. This week, again, we have no Storm decks with undefeated records:
 
-![](http://media.wizards.com/images/magic/daily/pr/pr203_chart4.jpg)  
+![](https://i.ormos.uk/eb/23/eb234e5fa4caeff884d61c47ae3295f82da72aef5b92a14904ddbe490ef08c14.jpg)
 
 <table><tbody><tr><td><div><div><div><a href="https://web.archive.org/web/20120712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadow+Rift"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Shadow+Rift"></a></div></div></div></td><td></td></tr></tbody></table>
 

@@ -90,7 +90,7 @@ One of the biggest reasons for the success of last year's Challenger Decks is th
 
 * * *
 
-![United Assault](https://media.wizards.com/2019/images/daily/8Qh1z48Die.png)
+![United Assault](https://i.ormos.uk/88/1c/881c18f8f5e513120a03160673f6ff2f0778948d30e554bc039313d43dbe84db.png)
 
 <section class="archive-deck" data-deck id="united_assault">
 <h2>United Assault</h2>
@@ -160,7 +160,7 @@ If you're looking to modify the deck, [Tithe Taker](https://web.archive.org/web/
 
 * * *
 
-![Lightning Aggro](https://media.wizards.com/2019/images/daily/TnWBrUPq72.png)
+![Lightning Aggro](https://i.ormos.uk/a8/f3/a8f3154222dcefa2688a60a0db3513bae56d49ee7f8427f26da3db4cf3666211.png)
 
 <section class="archive-deck" data-deck id="lightning_aggro">
 <h2>Lightning Aggro</h2>
@@ -230,7 +230,7 @@ If you're looking to try out different cards for this burn deck, I recommend Lig
 
 * * *
 
-![Deadly Discovery](https://media.wizards.com/2019/images/daily/nXi6m5WmMl.png)
+![Deadly Discovery](https://i.ormos.uk/2a/11/2a11ea5c5b565425946d74428434214ccda158ef7fc15fdc7b7f71231fbee091.png)
 
 <section class="archive-deck" data-deck id="deadly_discovery">
 <h2>Deadly Discovery</h2>
@@ -313,7 +313,7 @@ This is the most open-ended deck in terms of how you can modify it. Some of thes
 
 * * *
 
-![Arcane Tempo](https://media.wizards.com/2019/images/daily/ZfQgPSGpZX.png)
+![Arcane Tempo](https://i.ormos.uk/8b/c8/8bc8c26d35ff615febdc9d9b6baa11a32c6615b6afb11e4e2ce92e6d3bf52936.png)
 
 <section class="archive-deck" data-deck id="arcane_tempo">
 <h2>Arcane Tempo</h2>

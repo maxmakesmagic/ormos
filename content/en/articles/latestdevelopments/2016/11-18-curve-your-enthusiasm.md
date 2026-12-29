@@ -95,7 +95,7 @@ For that reason, we rely a lot on spreadsheets to make sure we are making the co
 
 A good tool for this for us is to create casual Constructed decks. Often, these look a lot like Planeswalker Decks or the old Intro Packs we used to make. The goal here isn't to make them perfectly balanced against each other, but to make sure that we can assemble reasonable-looking decks using a color pair's strategy with a limited number of commons, uncommons, and rares. As we are building them, if we find that the deck is flowing over at four-drops but is lacking in three-drops, we will try to move something to compensate. If we find that it needs a stronger two-drop, we will try and compensate there too. It's all about spreading these out enough that when you are drafting or played Sealed, you will have the opportunity to let cards in your strategy shine and fill out the missing spots in the curve with more generic cards.
 
-![Aviary Mechanic](http://media.wizards.com/2016/images/daily/cardart_KLD_Aviary-Mechanic.jpg)
+![Aviary Mechanic](https://i.ormos.uk/95/92/95924187dd70563ce18f1d0a4a32caa29161b3a0df2d2cbc8e09dbc2fc64520e.jpg)
 
 [Aviary Mechanic](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aviary+Mechanic) | Art by [Mark Zug](https://web.archive.org/web/20161118000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?page=0&output=spoiler&method=visual&action=advanced&artist=+%5b%22Mark+Zug%22%5d)
 

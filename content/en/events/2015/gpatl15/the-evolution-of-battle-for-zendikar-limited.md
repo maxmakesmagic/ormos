@@ -58,7 +58,7 @@ Draft formats always evolve, but synergy-based drafts change all the more. Befor
 
 This is something each player has been doing on their own since the set's release. I sat down with a few pros to get the skinny on how their own feelings have changed towards the format, and why. Gerry Thompson, Tom Martell, Nathan Holiday, Neal Oliver, and Scott-Vargas all had some great things to say on the evolution of *Battle for Zendikar*.
 
-![](http://media.wizards.com/2015/events/gpatl15/gpatl15_evo_lsv-sperling-martell.jpg)  
+![](https://i.ormos.uk/39/b5/39b5a9a21063954bd54cfe7c1c586e4ad4a5485de650a07ed614dc54c350b428.jpg)\
 *Louis Scott-Vargas, Matt Sperling, and Tom Martell*
 
 “Devoid was much, much better,” was how Scott-Vargas opened. “And obviously, Green strategies have gotten much, much worse.” He continued, “This is a synergy-based format. It's not that everyone got it *wrong*, but after everything's shaken out, you can see which strategies get there and which don't.” He continued, “Everyone saw that there were ‘plants' for various decks, but we couldn't know if they panned out.” For example, he said, “White-Black Lifegain was really good, but Black-Green Sacrifice was not.” This is despite both [Blisterpod](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blisterpod) and [Bone Splinters](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+Splinters) together.
@@ -67,7 +67,7 @@ This combo-laden, intricately connected drafting format is exactly the type that
 
 “I was a big fan of \[*Rise of the Eldrazi*\] so when I first saw the 1/1s, I thought they were too easy.” But as the format wore on, Holiday realized they are the grease of the format. “Scions are what make the games interesting; combat can get *real* interesting.” He said that the Scions can help whichever of the three strategies you want to do. They can be chump blockers; they can help you ramp; and they can be the go-wide attackers (echoing his [Quick Questions pick of Swarm Surge](/en/events/2015/gpatl15/quick-questions-2-what-bfz-draft-card-evaluation-has-changed-the-most-for-you) as his card that's changed the most).
 
-![](http://media.wizards.com/2015/events/gpatl15/gpatl15_evo_holiday-oliver-2.jpg)  
+![](https://i.ormos.uk/f1/e9/f1e902840b6e6ac1a9f716b695a9744c6e2ff5151d53ed74fa540a5391cc51ba.jpg)\
 *Nathan Holiday and Neal Oliver*
 
 Gerry Thompson added that this is one of the reasons [Eldrazi Skyspawner](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Skyspawner) is probably the best common in the format. It helps you with any of those strategies, while providing a flyer at the same time. “Without the Scion, that card goes *way* down. [Wind Drake](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Drake)s aren't that good, and he'd be worse than that.”
@@ -80,7 +80,7 @@ Oliver was also ready for *Oath of the Gatewatch*, but more so because he wants 
 
 Oh yeah, then there's Green. Talked about often at the Pro Tour and beyond, you can't discuss *Battle for Zendikar* draft without talking about the pro hatred for Green. It's well-documented, and at any premier drafting table, people will routinely get late green picks for this reason. But even that assessment has been shifting. The self-correcting nature of draft (if no one's taking Green, you'll get the best Green deck possible) has been sliding the color back up the scale—at least, for some players.
 
-![](http://media.wizards.com/2015/events/gpatl15/gpatl15_evo_holiday-oliver-1.jpg)  
+![](https://i.ormos.uk/3b/56/3b5626d91da7bc98bffdf5e1fbbd6b02c098843d0115f9a439d894a28df3a3c9.jpg)\
 *Nathan Holiday and Neal Oliver*
 
 Nathan Holiday, Gerry Thompson, and Pro Tour Top 8 competitor Tom Martell are all on the pro-green side. Martell said, “Everyone now thinks that Green is undraftable, but if you can get them, the Black-Green deck is a *good* deck; and the Green Allies deck can be very good too.” He continued, “When you're getting [Brood Monitor](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brood+Monitor) fifth or sixth, you'll get a good deck.” However, as an aside, (21) Ari Lax just went 1-2 with a deck where he got [Oran-Rief Hydra](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oran-Rief+Hydra) sixth, and said he should have cut [Brood Monitor](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brood+Monitor).

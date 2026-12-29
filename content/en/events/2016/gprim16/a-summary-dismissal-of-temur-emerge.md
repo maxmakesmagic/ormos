@@ -69,7 +69,7 @@ Now sixteen players did qualify for the second day with Temur Emerge. Not a terr
 
 "That said, in all of my games and the games I watched, I noticed certain trends. Some problems appear to be symptomatic which makes me worry for the future of the archetype."
 
-![](http://media.wizards.com/2016/events/gprim16/rim_emerge_goertzen.jpg)  
+![](https://i.ormos.uk/d8/5e/d85e3b6ac810ec9028ea2589475447201c1de5eb43f63456e974174be1e266e0.jpg)\
 *Simon Görtzen*
 
 By its very nature, coverage tends to focus on the succesful players and on the reasons behind their decks' success. But since Temur Emerge's weak showing was one of the biggest stories of the weekend, we felt the need to investigate. So what exactly are the problems of Temur Emerge?

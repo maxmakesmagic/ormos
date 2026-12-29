@@ -54,7 +54,7 @@ render_recovery: []
 ---
 It's likely that most people who read coverage know the name Matthew Sperling. He's finished in the Top 8 of three Grand Prix, including a win with his team of Pro Tour Hall of Fame member Paul Rietzl and perennial *Magic* celebrity Dave Williams; he finished in the Top 8 of Pro Tour *Magic 2015*; he's a outspoken member of the community—battling for what he sees as fairness and equity in the game and the community as a whole; he writes sometimes polarizing articles and statements on social media; and the cause célèbre at Grand Prix Albuquerque, where he drew himself out of the Top 8 from an almost-sure win—which put his good friend, and team partner, Paul Rietzl, into the elimination bracket.
 
-![](http://media.wizards.com/2014/events/gpden15/Matt%20Sperling.jpg)
+![](https://i.ormos.uk/af/ad/afad718d5b02c01db613ba4d4b349458ca31909f593d26184f3104ccf3e1d751.jpg)
 
 No matter how you feel about Sperling, there are some incontrovertible statements: 1) He's a force in the community; 2) He consistently finishes well, despite not traveling the globe to events like many other top names; and 3) He's currently 13-0 and a virtual lock for Grand Prix Denver Top 8. So what's deal?
 
@@ -66,7 +66,7 @@ Matt has what he feels is a well-rounded life, which helps his *Magic* playing t
 
 "\[Being\] a Gold Pro puts me at about top sixty of the Pros, maybe sixtieth. I think that's probably appropriate." And Matt doesn't believe even that achievement level is mostly his. "Something's gotta give," when you're trying to maintain a healthy balance, Sperling said. "And for me, that thing is practice. I really don't get to play that many games before a tournament." So he has to rely on his friends to help him get where he is.
 
-![](http://media.wizards.com/2014/events/gpden15/Sperling%20battling%20Andrew%20Cuneo.jpg)
+![](https://i.ormos.uk/b6/86/b686f6de0511e5642e381494fe9cb2c28e9b35f0790bdf53d1ca4f20a8c30a4c.jpg)
 
 "I can't really say enough how much Paul helps me. This weekend I didn't play a game of Abzan Aggro until the first round I played." Which is pretty insane, given that he was the only undefeated player for the last two rounds now. He stands alone at the top of the heap. On how he makes this whole "no-practice" thing work for him, he said, "I talk to Paul every day, and a lot of times that is my stand in for practicing. I'll talk with him about strategies and match-ups. 'Oh, this card's good against this thing,' that kind of stuff." Though that method may not work for everyone, Sperling knows himself well enough, or has figured out well enough what parts of his life can be bent—a push-and-pull relationship. And if he's doing this well using this method, who are we to question his methods?
 
@@ -77,7 +77,7 @@ Matt views a lot of what he achieves through a lens like that. Doing the best wi
 
 This push-and-pull balance seems at odds with his sometimes-vitriolic persona online, but that fits in there too. Matt figures out how to work with the parameters that he can. Self-admittedly it's hard for him to not speak out, so he tries to apply a system that can work.
 
-![](http://media.wizards.com/2014/events/gpden15/Things%20are%20looking%20grim,%20but%20Sperling%20prevailed.jpg)
+![](https://i.ormos.uk/5e/e3/5ee3a53050ecf47a3bda82413c745765d36247d7cc8d655dea361387b58233d4.jpg)
 
 His method is pretty simple: "When you're loud, try to avoid a personal attack." Sometimes that works out, and sometimes it doesn't. But on the whole, Sperling hits more than he misses. I think Sam Black, who is quite a different person than Sperling, summed it up pretty well when he said: "I respectfully disagree with him, most of the time I disagree with him." And that's what Sperling is trying to accomplish. He doesn't like it when a certain type of person is being excluded from a conversation, and will work doggedly to make sure that voice is heard but in a way that doesn't exclude someone else. That's how he's earned his spot as one of *Magic*'s most vocal members.
 

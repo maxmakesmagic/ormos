@@ -56,7 +56,7 @@ There are two bespectacled combatants sitting across from one another, and they�
 
 Madisonian Matt Severa, running Mardu Vehicles, has had a fruitful 2016. He had three Grand Prix Top 8s already, and this fourth, in the waning weeks of the year, brings his lifetime total to six. It’s definitely his best year on record. If he wins this match, he will tie Pro Tour Hall of Fame member Olivier Ruel’s record of three Grand Prix wins in a year!
 
-![](http://media.wizards.com/2016/events/gpden16/gpden16_finals_severa.jpg)
+![](https://i.ormos.uk/36/42/36425ddd98028437ef050b3cbd74066f8e19e7b9d5171188044cf955ba5b9047.jpg)
 
 Sitting across from him was a man many used to call the “quiet Platinum.” Sixth-ranked Steve Rubin achieved the highest Pro Player status with just consistent finishes at Grand Prix and Pro Tours and no high-profile, attention grabbing headlines. But that all seems like ancient history now. Between the end of 2014 and now Steve Rubin has racked up six Grand Prix Top 8s, and, oh yeah, has become the Pro Tour *Shadows over Innistrad* champion. His bona fides are well documented.
 
@@ -86,7 +86,7 @@ Rubin was toast.
 
 In the second game however, Rubin was on the play. This was pivotal in setting up the necessary defenses. He had an early [Harnessed Lightning](https://web.archive.org/web/20161204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harnessed+Lightning), powered up thanks to [Whirler Virtuoso](https://web.archive.org/web/20161204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Virtuoso)—and it took down a Cultivator’s Caravan quite earlier than expected.
 
-![](http://media.wizards.com/2016/events/gpden16/gpden16_finals_rubin.jpg)
+![](https://i.ormos.uk/b3/19/b31998f67dc51ac0784595f7f4a3292b084babe54c2419db146174e29088ca87.jpg)
 
 “I usually can’t do that,” Rubin said as he watched the vehicle hit the bin. When talking about the Temur Aetherworks deck yesterday, Rubin had said that often the most integral part of Virtuoso is just the energy boost. Here, thanks to the blue-red creature, Rubin was up a creature and Severa was down a 5/5.
 
@@ -112,4 +112,4 @@ Matt Severa has earned the Grand Prix Denver trophy—his first individual troph
 
 Congratulations, Matt!
 
-![](http://media.wizards.com/2016/events/gpden16/gpden16_finals_trophy.jpg)
+![](https://i.ormos.uk/86/6a/866ad9aaa9a64664b03c204dfc5450945a7aa880d040ca8a053aeb7c1800d883.jpg)

@@ -76,7 +76,7 @@ render_recovery:
 ---
 How many Dragons will you play during your *Dragons of Tarkir* Prerelease?
 
-![](http://media.wizards.com/2015/images/daily/cardart_DragonTempest.jpg)
+![](https://i.ormos.uk/d7/ec/d7ec8fac8914e4315a4eaa191eb113094685b1ec24c2e8c7337b96499d1f5948.jpg)
 
 [Dragon Tempest](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Tempest) | Art by [Willian Murai](https://web.archive.org/web/20150319000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Wilian%20Murai%22])
 

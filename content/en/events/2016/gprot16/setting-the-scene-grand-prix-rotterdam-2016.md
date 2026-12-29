@@ -64,7 +64,7 @@ Then there were the many teams who used this as training grounds for next week's
 
 All in all, the list of registered players made for one very huge and very literal wall of text. The following photo almost looks like a reenactment of the art for [Words of Wisdom](https://web.archive.org/web/20161112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Words+of+Wisdom), doesn't it?
 
-![](http://media.wizards.com/2016/events/gprot16/ROT_setting1.jpg)
+![](https://i.ormos.uk/fa/97/fa9771beefa370d5c30c63b80868779125fe8959455d921019de2faea5486b22.jpg)
 
 In any case Grand Prix Rotterdam was already shaping up to have some magnificent storylines. And this was just the "Who?"
 
@@ -72,4 +72,4 @@ The "What?" was an entirely different question and one which was no less interes
 
 In the end, of course, we circle back to the question of: "Who?" Who would defeat all others and hoist the trophies? Stay tuned to find out …
 
-![](http://media.wizards.com/2016/events/gprot16/ROT_setting2.jpg)
+![](https://i.ormos.uk/3c/1c/3c1c59e261bc3937e758ae65806c8d3dfb1be3de91f7a71f2d6760c280cb4161.jpg)

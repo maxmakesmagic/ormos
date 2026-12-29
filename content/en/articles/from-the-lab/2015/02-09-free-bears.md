@@ -69,7 +69,7 @@ render_recovery:
 ---
 What's up, labbies? It's time for Manifest Week, so today we're going to be jamming face-down creatures onto the battlefield until there's no more room on the table. I already explored manifest a little in a previous [article](/en/articles/from-the-lab/2015/01-12-the-future-past), but that was only the beginning. Now it's time to really dig in and start figuring out how to make entire armies out of 2/2s.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Wildcall.jpg)
+![](https://i.ormos.uk/cc/d7/ccd74d6f29f1375087a4b15fe9dc07403fad5fec81fb057d0f01652d70125fcd.jpg)
 
 [Wildcall](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildcall) | Art by [Adam Paquette](https://web.archive.org/web/20150209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&&method=visual&&action=advanced&&artist=+[%22Adam%20Paquette%22])
 

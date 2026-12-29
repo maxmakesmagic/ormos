@@ -78,12 +78,12 @@ Today, as part of [Netflix's Geeked Week](https://about.netflix.com/en/news/ever
 
 Yes, that's the *Secret Lair* Universes Beyond drop hinted at in Monday's feature on changes coming to these kinds of drops. [Check it out](/en/articles/feature/2021/06-07-secret-lair-universes-beyond-update) if you haven't already.
 
-![](https://media.wizards.com/2021/images/daily/c4rd4r7_9Vbtn9KaKi.jpg)
+![](https://i.ormos.uk/cf/61/cf61a024efe9b787bae24e145934cfb572b5d22c477643815771da310dbf5c23.jpg)
 
 Art by: [Jenn Ravenna Tran](https://web.archive.org/web/20210609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5BJenn%5D+%5BRavenna%5D+%5BTran%5D)
 
 If you're hungry for more information, check out today's episode of Good Morning *Magic* with Gavin Verhey for a bit more on what's coming and the changes we've made to *Secret Lair* Universes Beyond.
 
-![](https://media.wizards.com/2021/images/daily/c4rd4r7_1HsvnFlm09.jpg)
+![](https://i.ormos.uk/37/53/3753ee557e485e795f99d2d831795f4244edab1100b705511e7681196a3ddc49.jpg)
 
 Art by: [Pauline Voss](https://web.archive.org/web/20210609000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5BPauline%5D+%5BVoss%5D)

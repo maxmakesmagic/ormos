@@ -60,7 +60,7 @@ archive_source:
   sha256: eb1e9d0e5fd8825771892447973fd2da93dfbcd421919d54fc6b89bc008c0bd7
 render_recovery: []
 ---
-![Alchemy: Thunder Junction logo](https://media.wizards.com/2024/y24-otj_ubemyda56naa/logo_y24-otj.webp) 
+![Alchemy: Thunder Junction logo](https://i.ormos.uk/03/3e/033e789c0b7292acef26f607bb1c2a519847ac92c7264ef1c8e3f063cbd2112e.webp)
 
 *Alchemy: Thunder Junction* arrives May 7, 2024, bringing 30 new cards to *MTG Arena* that are legal in Alchemy, Historic, Timeless, and Brawl formats. View all the cards in the set below.
 

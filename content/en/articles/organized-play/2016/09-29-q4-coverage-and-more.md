@@ -72,19 +72,19 @@ There were a couple of Grand Prix–specific items that did not make it into las
 
 First up is not a playmat, but rather this awesome t-shirt.
 
-![](http://media.wizards.com/2016/images/daily/OP20160920_ChandraT.png)
+![](https://i.ormos.uk/eb/45/eb457d28410c428c1dc4a30073649aa658f52fb01c62d1985446ed1162e3f923.jpg)
 
 The Grand Prix t-shirt that you'll find at GP prize walls features some very, very sweet Chandra artwork. The back of the shirt will display all Grand Prix that are part of the current GP season where you can get this shirt, in keeping with an artwork and general shirt style that pays tribute to band tour shirts. Rock on!
 
 In addition to that, here are December's Grand Prix playmats, starting off with Denver and Madrid, featuring the art from Ghirapur Orrery.
 
-![](http://media.wizards.com/2016/images/daily/OP20160920_DEN_Playmat.png)
+![](https://i.ormos.uk/25/fc/25fcdd134c287c94768f29227bcb9b8098139e4046a0bdcd3b436b4e28521195.png)
 
-![](http://media.wizards.com/2016/images/daily/OP20160920_MAD_Playmat.png)
+![](https://i.ormos.uk/ce/65/ce65f0a761f6ffe2e898f13121fb25308a17b0dbf894fa15ffb1df5273699699.png)
 
 And finally, Grand Prix Milwaukee will feature a playmat with artwork from Skyship Stalker.
 
-![](http://media.wizards.com/2016/images/daily/OP20160920_MIL_Playmat.png)
+![](https://i.ormos.uk/5c/33/5c33c5fdb865c7b021ddad0e87f3b9e5d1452ab513133a5d7dcb013b5f4d164d.png)
 
 These playmats are available for players who participate in the main event of that weekend (while supplies last). For more info on how to get a playmat at a Grand Prix you're going to, visit the organizer's website for more information.
 
@@ -92,19 +92,19 @@ The Grand Prix isn't the only event with some cool swag, though. [Pro Tour *Kala
 
 First up is the Torch of Defiance t-shirt, along with a messenger bag. Both feature badass custom Chandra artwork and some fantastic work from our team.
 
-![](http://media.wizards.com/2016/images/daily/OP20160920_Chandra_Defiance.png)
+![](https://i.ormos.uk/04/95/04950c1543671a4e9d177cf1ca4cee7119d71b717b53d4c91003240d210066d5.png)
 
 The very Kaladeshian Planeswalker logo will also be at the Pro Tour.
 
-![](http://media.wizards.com/2016/images/daily/OP20160920_KLD.png)
+![](https://i.ormos.uk/45/8e/458e7a00f7bc85cabf35dc41128dfde0eb77c35bbe4e7004d16ec2038e9ab506.png)
 
 Along with this cool water bottle featuring, well, who else but Chandra.
 
-![](http://media.wizards.com/2016/images/daily/OP20160920_Bottle.png)
+![](https://i.ormos.uk/92/3a/923a721008b50f5ee1fa751260a0f631e8cc83320d75466a53804cb5efc422eb.png)
 
 And finally, this event-exclusive playmat will only be available at Pro Tour *Kaladesh*. If you're qualified and going, get it quickly, because these always tend to disappear quickly into the weekend!
 
-![](http://media.wizards.com/2016/images/daily/OP20160920_PT_Playmat.png)
+![](https://i.ormos.uk/32/8d/328d807ea0a9643bbdc603cc6e30098ceda074cbe378e019b78f2d41c74a9184.png)
 
 The merch booth will also have the usual items, such as mana t-shirts, notebooks, hats, and a new Pro Tour shirt for the 2016-17 season. Remember that the Pro Tour is open to the public (though there aren't any side events), so if you're a local or a competitor or just traveling with friends to enjoy the Hawaiian Islands, stop by to pick up some awesome and hard-to-get stuff!
 

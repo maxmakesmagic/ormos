@@ -85,7 +85,7 @@ render_recovery:
 ---
 Releasing October 14, 2022, *Game Night: Free-for-All* contains everything you need to challenge friends and family to epic magical battles.
 
-![Game Night: Free-for-All 2022](https://media.wizards.com/2022/images/daily/en_Nwy3Hwdw2y.png)
+![Game Night: Free-for-All 2022](https://i.ormos.uk/1a/86/1a862d996e6d30c9423621244f69d64d6fe6a3c80a137b9f6db4af2ec4dc20db.png)
 
 *Game Night* takes all the thrills of a magical, no-holds-barred slugfest and jams them into a single box. Pick one of five different decks, each with its own personality, then battle your friends and family in one-on-one bouts or multiplayer melees. When the dust settles, will you be the last one standing?
 

@@ -58,16 +58,16 @@ Nonetheless, he has proven that he also knows a thing or two about Legacy and pi
 
 This was Kentaro Yamamoto's 9th visit to the Top 8 but the win had always eluded him. Three months ago, he made the Top 8 at Grand Prix Guangzhou with [Goryo's Vengeance](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goryo%27s+Vengeance) and was well-equipped with know-how on cheating [Griselbrand](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand) and [Emrakul, the Aeons Torn](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn) onto the battlefield. Instead of [Goryo's Vengeance](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goryo%27s+Vengeance) and [Through the Breach](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Through+the+Breach), he—wisely—swapped them out for [Show and Tell](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell) and [Sneak Attack](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack) instead. Essentially the same style of deck, Yamamoto was intent on using his experience to pull through the last match of Grand Prix Chiba.
 
-![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_T8_Finals.jpg)  
+![](https://i.ormos.uk/65/73/657360184385f5540bf68d35776bd7b1d7f4a55379d01e27e4a08105d8431a76.jpg)\
 *Kentaro Yamamoto and Atsuki Kihara*
 
 Game 1 ended before even Kihara could put a permanent onto the battlefield. And when he did, it was because Yamamoto had resolved [Show and Tell](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell). There is no long version of the story, because Yamamoto was on the play in Game 1 and was dealt the following hand.
 
-![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_T8_Moment1b.png)
+![](https://i.ormos.uk/64/fc/64fc2e91a087c5debb1c0187de35e91802f40daafbbbfb583abc08db15806f44.png)
 
 Playing [City of Traitors](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Traitors) and [Lotus Petal](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Petal), that enabled [Show and Tell](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell). Even if Kihara had [Force of Will](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)—which he didn't, Yamamoto could simply "force" back. The only chance Kihara had was to drop a white source through [Show and Tell](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell) and pray to flip over [Terminus](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminus) but to no avail.
 
-![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_T8_FinalsYamamoto.jpg)  
+![](https://i.ormos.uk/04/05/0405783fbf993b3040cb581e23c8fefeb3c48a351931532de35a4d65b2524971.jpg)\
 *Yamamoto claims Game 1 with a "god draw".*
 
 **Atsuki Kihara 0 – Kentaro Yamamoto 1**
@@ -82,7 +82,7 @@ The act of not sacrificing a fetch land was an indication that he wanted the car
 
 Yamamoto calmly played his third land and passed the turn back. Kihara attacked for two more damage with his [Snapcaster Mage](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) and resolved [Sensei's Divining Top](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top). When Kihara ended his fourth turn, Yamamoto decided to check if the coast was clear with [Vendilion Clique](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique). Kihara was left with little choice other than to counter it with [Pyroblast](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroblast) to preserve his hand.
 
-![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_T8_FinalsKihara.jpg)  
+![](https://i.ormos.uk/23/01/2301043ddd0710e7b5405d4ad4f3e85818f2f4baac7bd81158160ca3ffb0c57f.jpg)\
 *Kihara tries to win the counterwar.*
 
 On his fourth turn, Yamamoto laid [City of Traitors](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Traitors) to go up to five mana and tapped four of it to cast [Sneak Attack](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack), leaving up a spare mana for [Pyroblast](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroblast). Kihara pitched a blue card to cast Force of Blue but Yamamoto let it slide, because he had a second copy of [Sneak Attack](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack) anyway. Kihara had a second [Force of Will](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) but was down to a single card in his hand. This was when Yamamoto decided to use [Pyroblast](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroblast).
@@ -103,5 +103,5 @@ Kihara extended his hand and congratulated Yamamoto for his well-deserved, long-
 
 But today, we did.
 
-![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_T8_Moment1a.jpg)  
+![](https://i.ormos.uk/22/4c/224ccc56d453618b385bffa3acc3faf6f168573c6ae92b253d1067fd0b3bf159.jpg)\
 ***Congratulations to Kentaro Yamamoto for winning Grand Prix Chiba 2016!***

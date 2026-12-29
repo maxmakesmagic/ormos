@@ -61,7 +61,7 @@ render_recovery:
 ---
 Grand Prix Turin 2018 marked the first time players this side of the Atlantic and this side of the Urals got the chance to play *Core Set 2019* Limited at the GP level. Many made use of the opportunity. In total, 1,032 flocked to Italy to enjoy the sun, the food, and the new Sealed Deck format ...
 
-![](http://media.wizards.com/2018/events/gptur18/TUR_d1highlights1.jpg)
+![](https://i.ormos.uk/c4/ba/c4bab0075ecd320881ba1ca3e22e9f5edb24ce3ea36d604c3543afa7fcbf6667.jpg)
 
 I wanted to find out more about the ins and outs of *M19* Limited. So the first thing I did was take another look at ...
 
@@ -69,7 +69,7 @@ I wanted to find out more about the ins and outs of *M19* Limited. So the first 
 
 It simply was the biggest pile of data available to me in the morning, and analysis yielded at least some interesting results: Most everyone ran 17 lands, 23 spells. Only three of 25 players who had successfully navigated the Trial rounds went with 16, only two used 18. One player splashed [Chromium, the Mutable](https://web.archive.org/web/20180728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromium%2C+the+Mutable) into his base blue-red deck. Other than that, decks were split evenly between straight two colors and two main colors plus a splash of a third.
 
-![](http://media.wizards.com/2018/events/gptur18/TUR_d1highlights2.jpg)
+![](https://i.ormos.uk/2c/fd/2cfd737c50b4550135bb793cf7e0f09b2f544d08b39bd5dcaf49c3220aaaf0c7.jpg)
 
 Another notable data point was that, among the twelve two-color decks, a full eight featured white. This might suggest that white was a very deep color in *M19*, or it might suggest that white was doing better within the framework of a more aggressive, less splash-happy deck. Weirdly though, white also proved by far the most common splash color, followed by black and red, while no one splashed blue and only one player splashed [Hungering Hydra](https://web.archive.org/web/20180728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hungering+Hydra)
 
@@ -83,7 +83,7 @@ The obvious next step was to ...
 
 Not entirely unexpected, many of Europe's greatest players couldn't be found at all but had already left the continent. They had long departed for Minneapolis, where there was another GP this weekend and Pro Tour 25th Anniversary the week after.
 
-![](http://media.wizards.com/2018/events/gptur18/TUR_d1highlights3.jpg)  
+![](https://i.ormos.uk/11/32/1132763fa8f025fb777ecc0529b131235e740e0255b1a7fcd3cea7311e041c7a.jpg)\
 *I found/put some in the feature match area. Pictured here, left to right: Matteo Moure and (8) Andrea Mengucci*
 
 Nevertheless a bunch of Gold and Platinum pros remained, including stars of the game such as (6) Javier Dominguez and (8) Andrea Mengucci. Especially the Italians were out in full force: In addition to Mengucci, Gold pros Federico del Basso, Matteo Moure, and Mattia Rizzi all wanted to make use of the home turf advantage.
@@ -92,21 +92,21 @@ Nevertheless a bunch of Gold and Platinum pros remained, including stars of the 
 
 Of course, the real star of the tournament was *M19*. Some voiced their unhappiness with playing a somewhat simpler base set at a Grand Prix. But the overarching theme when I talked to people was that things weren't as bad, or rather not bad at all. Recent GP finalist Louis Deltour wasn't the only one who rated the set above average.
 
-![](http://media.wizards.com/2018/events/gptur18/TUR_d1highlights4.jpg)  
+![](https://i.ormos.uk/52/d6/52d683b334a3165aceeef17dfc9187cc52bca155e89db910a9cd7df625b74276.jpg)\
 *Gold pro Simon Nielsen*
 
 GP champ Simon Nielsen said, "The best thing about the format is that it's simple! In *Dominaria*, at the last Pro Tour, I went 2-4 and I believe I was lucky to do so. I feel much better about my chances here, especially since I started to follow the advice of Lee Shi Tian to always play blue. The thing is, card quality in *M19* isn't high, so a lot of games come down to screw or flood. Blue is best at avoiding either, thanks to scry and card draw. Case in point: I just won a game where I drew 15 lands."
 
 "It's fine. Definitely better than what I remember from other core sets!" said 6th-ranked Javier Dominguez. Though he admitted that this was his first time playing *M19*, what with being busy testing three Constructed formats for the upcoming Pro Tour. "But I spent some time reading articles and listening to people, which I think is underrated. You can learn a lot that way."
 
-![](http://media.wizards.com/2018/events/gptur18/TUR_d1highlights5.jpg)  
+![](https://i.ormos.uk/73/81/73811440b0cfa78700f409d8e162fb836cc1fa55e44c41a7edb0dcbe7551d1b8.jpg)\
 *Andreas Reling*
 
 No one, however, was quite as fond of the Limited environment, or as vocal about it, as Andreas Reling. Reling, who had made the Top 8 at the most recent GP Stockholm, also compared the set favorably to previous core sets. "And I for one have always liked core set Limited, even in the past! *M19*'s not be as complex as regular sets maybe, but still plenty challenging. I kind of think of it as *Dominaria lite*."
 
 He said, "I've played some of my favorite games in this format, and this weekend in particular. So many games where I draw my entire deck. For example, the feature match just now \[in Round 3\]. Seven turns before the game ended, I stopped drawing cards with [Arcane Encyclopedia](https://web.archive.org/web/20180728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcane+Encyclopedia), and if I hadn't I would have lost. That's something you don't see in a lot of formats, a skill which isn't relevant often."
 
-![](http://media.wizards.com/2018/events/gptur18/TUR_d1highlights6.jpg)  
+![](https://i.ormos.uk/5c/81/5c81ebc10215f94703e31ac4558c4fec056ab5c206de67320809ad6b865f7fb8.jpg)\
 *The game in question*
 
 Reling admitted to a certain preference for long games and colorful decks. "I'm happy whenever aggro decks are bad. Then I don't have to play crappy 2-drops. My experience in yesterday's Trials was similar and similarly great too. In my first Trial, I opened three Elder Dragons, all in the first three packs. I had [Nicol Bolas, the Ravager](https://web.archive.org/web/20180728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+the+Ravager); [Chromium, the Mutable](https://web.archive.org/web/20180728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromium%2C+the+Mutable); and [Palladia-Mors, the Ruiner](https://web.archive.org/web/20180728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palladia-Mors%2C+the+Ruiner). I knew then that I'd be playing Five-Color Dragons, no matter what else I'd open. Thankfully, I got a [Manalith](https://web.archive.org/web/20180728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manalith) and a [Gift of Paradise](https://web.archive.org/web/20180728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gift+of+Paradise) from the other boosters."
@@ -117,23 +117,23 @@ Despite all this talk of splashy bombs, Reling was quick to point out that M19 L
 
 No one knew why, or even how, but especially not why. In one of the most Monty Python-esque GP moments ever, someone brought a huge inflatable rubber duck and sneakily left it sitting next to the feature match area. At least as sneakily as possible when carrying a horse-sized duck, that is. (It later moved closer to the bathrooms. Despite no actual bathtub, one wonders, a more natural habitat?)
 
-![](http://media.wizards.com/2018/events/gptur18/TUR_d1highlights7.jpg)
+![](https://i.ormos.uk/1d/49/1d497e1fc8cc3284232a89feecda9e0cbf18eba08e068f47d31b0375573f70b4.jpg)
 
 Maybe it was to make a point regarding that meme? You know, the one that asks: Would you rather fight a hundred duck-sized horses or, indeed, one horse-sized duck? Maybe it was supposed to be some kind of cosplay inspired by the card [Inflation Station](https://web.archive.org/web/20180728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inflation+Station). Alternatively, [I'm Rubber, You're Glue](https://web.archive.org/web/20180728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=I%27m+Rubber%2C+You%27re+Glue).
 
 Whatever the reason for its being, and its being here, the big duck quickly became a big topic of discussion, the ultimate conversation piece. Well, it's officially one of the highlights of the tournament now. And it even joined a team, apparently, or was claimed as a member, although it was hard to argue with such color affiliation.
 
-![](http://media.wizards.com/2018/events/gptur18/TUR_d1highlights8.jpg)  
+![](https://i.ormos.uk/0d/f9/0df99ca077ded46bddf2c1a07ad3d761ab2f0c2e0bd7e8ceb1db0a1a8dac451c.jpg)\
 *Axion, with its newest teammate. Sadly, none of the humans followed my suggestion of ... "Duck face?"*
 
 Later on, the duck also passed its judge test ...
 
-![](http://media.wizards.com/2018/events/gptur18/TUR_d1highlights9.jpg)  
+![](https://i.ormos.uk/20/80/2080605b33f5f893db62cfb38907970851499cdf1f3eb30f4fdbdf97015e260b.jpg)\
 *At least one duck face here! Two, I mean.*
 
 It was a busy day for duck. At the end, the poor thing felt somewhat ... deflated, one could say. (Although there was heavy debate (and pained groans) over whether or not one should say so.)
 
-![](http://media.wizards.com/2018/events/gptur18/TUR_d1highlights10.jpg)
+![](https://i.ormos.uk/9b/56/9b56d04562a908d5fe3da073cfea746e99a871aaebdd20704645c029b7d36b38.jpg)
 
 # The 9-0 Players
 
@@ -141,7 +141,7 @@ What had begun with 1,032 in the morning ended with 221 players still in the run
 
 All matches yielded a winner, and so four were left to stand tall, above all others, leading the charge into Day 2: Michael Kundegraber, Henry Channing, Sebastien Gerardin, as well as two-time PT Top 8er and champion of GP Athens Sebastian Thaler (pictured below, left to right).
 
-![](http://media.wizards.com/2018/events/gptur18/TUR_d1highlights11.jpg)
+![](https://i.ormos.uk/e6/25/e6257f8fccef2d34eec26782402b5d561b280dfbcadfb89e3acc5db0060e8e9c.jpg)
 
 Congratulations, see you tomorrow, good night!
 

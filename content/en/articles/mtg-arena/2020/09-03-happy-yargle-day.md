@@ -102,4 +102,4 @@ Happy Yargle Day, everyone!
 
 It seems a single card in Dominaria was not enough to appease this beautiful, cruel spirit, so we have printed several popular cards with new art celebrating his glorious visage. This drop is only available for a limited time, so head over to SecretLair.Wizards.com to learn more!
 
-[![](https://media.wizards.com/2020/images/magic/SLD/YRGL/et8XLrhthj_1.jpg)](https://web.archive.org/web/20200903000000/https://secretlair.wizards.com/us/happyyargleday)
+[![](https://i.ormos.uk/f9/d7/f9d76390b5012261562817f94f9dfbfb2677d6d9f1bdb3d5311a5090dbdb2c17.jpg)](https://web.archive.org/web/20200903000000/https://secretlair.wizards.com/us/happyyargleday)

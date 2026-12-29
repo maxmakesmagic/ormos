@@ -68,7 +68,7 @@ His opponent, Marco Cammilluzzi, has posted some solid Day Two finishes over the
 
 Both are playing Abzan Control. Cammilluzzi is running the traditional version of the list that remained largely unchanged with *Dragons of Tarkir*. Manfield is running an updated version that splashes red for [Dragonlord Atarka](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka). In the Abzan Control mirrors, Atarka is good for eating Planeswalkers and [Siege Rhino](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino)s while leaving a massive monster that will end the game quickly. 
 
-![](http://media.wizards.com/2015/events/ptdtk/r13_cammilluzzi_manfield.jpg)  
+![](https://i.ormos.uk/3c/69/3c6985d25e9b0486a7a1e9f7571e3a12a3c8f74d60e046b697f05570cbb30ae6.jpg)\
 *Both Marco Cammilluzzi and No. 13 Seth Manfield would need to win out in order to keep Top 8 hopes alive. Unfortunately for the two, only one would emerge from this round with that chance.* 
 
 # The Games
@@ -81,7 +81,7 @@ Cammilluzzi dealt with that Rhino, and the key moment occurred in the Italian's 
 
 There wasn't an opportunity to drop Elspeth right away, as Cammilluzzi first had to take care of the [Whip of Erebos](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos) (with [Utter End](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Utter+End)) and [Courser of Kruphix](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) (with [Ultimate Price](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ultimate+Price)) Manfield drew off the top. Then, Elspeth came out and started mustering an army.
 
-![](http://media.wizards.com/2015/events/ptdtk/r13_cammilluzzi.jpg)  
+![](https://i.ormos.uk/ad/3f/ad3ff9fb249de644b996db44e727a10aaf0c141071cbfda4c2733be35b0f1724.jpg)\
 *Cammillulzzi's ol' faithful choice of Abzan served him well, but he still needed a few more wins to keep the dream of a breakout finish afloat.* 
 
 At 8 mana, Manfield was able to sacrifice his [Haven of the Spirit Dragon](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haven+of+the+Spirit+Dragon) and fetch back Atarka. Unfortunately for him, Elspeth was at six loyalty and able to survive, and Cammilluzzi had [Abzan Charm](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) to ensure the massive dragonlord wouldn't take a second bite out of her.
@@ -98,7 +98,7 @@ With time bought, Manfield started to gain the edge. He made [Whip of Erebos](ht
 
 Cammilluzzi come back over the top with an [Ugin, the Spirit Dragon](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon), which wiped the board while staying around at one loyalty. It didn't stay around for long, as Manfield took it down with [Hero's Downfall](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall).
 
-![](http://media.wizards.com/2015/events/ptdtk/r13_manfield.jpg)  
+![](https://i.ormos.uk/78/80/7880f7b6d3e01750009c84ffdc571e28052d4fad7cc41f3dd5277c08c9358f07.jpg)\
 *Manfield is aiming for back-to-back Sunday appearances.* 
 
 The game swayed back and forth. Cammilluzzi rebuilt first with [Courser of Kruphix](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) and [Elspeth, Sun's Champion](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion), only for Manfield to come back with [Dragonlord Atarka](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka). The Elder Dragon didn't stay around for long, but the pendulum started to swing back to Manfield. He had a [Siege Rhino](https://web.archive.org/web/20150411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) and Elspeth of his own shortly after.

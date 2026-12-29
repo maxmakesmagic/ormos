@@ -161,7 +161,7 @@ But for today, and across a couple of different formats, I am tickled and I supp
 
 "It's probably just wrong to not play Stoneforge Mystic."
 
-![](http://media.wizards.com/images/magic/daily/td/td137_sfm.jpg) 
+![](https://i.ormos.uk/ea/43/ea433e2b15cae6146269dd3f3bbb3707bf68796c8fb95d6a6c129d842c8c6007.jpg)
 
   
 
@@ -418,7 +418,7 @@ Gindy's White-Blue-Black Caw-Blade is a bit less black than some of the others w
 
 It is probably fair to say that the black-splashing white-blue decks are more focused on beating other control, whereas straight white-blue is more of a "take on all comers" strategy. To wit, Gindy's black splash dips into a fifth Jace (Jace Beleren) and adds discard (which is arguably worthwhile for other areas). Meanwhile, the cut cards are the ones we identify the most with anti-beatdown: Day of Judgment and what have you. Gindy's deck played only one copy of Day of Judgment, versus three in Edgar's.
 
-![](http://media.wizards.com/images/magic/daily/td/td137_doj.jpg) 
+![](https://i.ormos.uk/82/30/82304c36de7bcbc05c118bfba33bf3a4d206a37bf23a810bb0a4d411a0a83ee4.jpg)
 
   
 

@@ -82,7 +82,7 @@ Here's everything included in each *The Lord of the Rings: Tales of Middle-earth
 *   1 Traditional foil mythic rare card
 *   4 Non-foil rare cards
 
-![The Lord of the Rings: Tales of Middle-earth Starter Kit](https://media.wizards.com/2023/images/daily/en_rk3n3KLh2IRC.png)
+![The Lord of the Rings: Tales of Middle-earth Starter Kit](https://i.ormos.uk/f2/cd/f2cd1e1fd3c3d6d32bbcd9dc167a0ff8566c5d35af22b82937b985cf28cabd92.png)
 
 *The Lord of the Rings: Tales of Middle-earth* Starter Kit
 
@@ -100,7 +100,7 @@ Plus, the new-to-*Magic* cards from the Start Kit are Modern legal, so you can b
 
 ## Preorder Now!
 
-[![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/qAVeR4fOV) [![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20230609000000/https://locator.wizards.com/) 
+[![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/qAVeR4fOV) [![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20230609000000/https://locator.wizards.com/)
 
 ***(Editor's Note: The decklists below pull the newest printing of each card automatically from our card database, including printings which are not in this product. These decklists are not card-for-card product displays but rather interactive lists of the cards included in each deck.)***
 

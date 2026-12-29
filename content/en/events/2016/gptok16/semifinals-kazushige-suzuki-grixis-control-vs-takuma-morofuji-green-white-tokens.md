@@ -79,7 +79,7 @@ However, the reason that Morofuji wasn't budging was apparent. With only 5 lands
 
 When Morofuji finally found his sixth land, it would seem that it was too late, facing a board against [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalitas%2C+Traitor+of+Ghet), double [Goblin Dark-Dwellers](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Dark-Dwellers) and [Jace, Vryn's Prodigy](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy) which was about to transform very soon. To make matters worse, [Virulent Plague](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Virulent+Plague) shut out any [Westvale Abbey](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Westvale+Abbey) shenanigans.
 
-![](http://media.wizards.com/2016/events/gptok16/gpNagoya16_TOP8_SFMorofuji.jpg)  
+![](https://i.ormos.uk/dc/7f/dc7f8d4d5a31a77fa141cb461a86e1d52c617bbf288b2160acdfd7b0baae5c24.jpg)\
 *Morofuji nearly gets to the finish line.*
 
 However, Suzuki did encounter a near-death experience. Since he was only at 9 life, he could lose the game if Morofuji chumped with a creature and then flashed in [Archangel Avacyn](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn) at the end of the turn. Since a creature died, she'd transform, dealing Suzuki 3 damage, and then 6 with the attack.
@@ -94,7 +94,7 @@ Escaping death, he untapped and cleared the path with [Ruinous Path](https://web
 
 Suzuki could have very easily lost the second game, if not for the Turn 1 [Duress](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) to prevent Morofuji from landing a Turn 2 [Evolutionary Leap](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolutionary+Leap). This is the best card Morofuji can ask for in this matchup, since he be able to replace every creature which dies and eventually run the Grixis player out of removal spells and bury him with card advantage.
 
-![](http://media.wizards.com/2016/events/gptok16/gpNagoya16_TOP8_SFSuzuki.jpg)  
+![](https://i.ormos.uk/12/3c/123c35abcb9b4d1b637ca8559f7a939a81a8170f61bd4b80036a6ac78da8514f.jpg)\
 *Suzuki pilots his Grixis deck masterfully.*
 
 After using [Ruinous Path](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruinous+Path) to kill [Sylvan Advocate](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate) and [Goblin Dark-Dwellers](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Dark-Dwellers) to kill another, Suzuki made [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalitas%2C+Traitor+of+Ghet). It was ensnared by [Stasis Snare](https://web.archive.org/web/20160508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis+Snare), but a second copy arrived.

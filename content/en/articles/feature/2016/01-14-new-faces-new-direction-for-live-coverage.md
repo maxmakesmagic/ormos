@@ -90,7 +90,7 @@ The bulk of that weekend's team will then regroup in Atlanta for the Pro Tour Fe
 
 # Pro Tour *Oath of the Gatewatch*
 
-![](http://media.wizards.com/2016/images/daily/NEWS20160114_PTOGW.png)
+![](https://i.ormos.uk/af/af/afaf5b0f95f39d9791c24144a70116628c5c43a9c63bf8c0693ed5fa88a2a166.png)
 
 **Match Commentators**: Marshall Sutcliffe, Randy Buehler, Ian Duke, Tim Willoughby (with possible Sunday cameo by Luis Scott-Vargas)
 

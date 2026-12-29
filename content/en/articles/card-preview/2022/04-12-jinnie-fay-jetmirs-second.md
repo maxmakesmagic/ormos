@@ -82,7 +82,7 @@ There's danger down every alley in [*Streets of New Capenna*](https://web.archiv
 
 If you can do more than survive but *thrive*—taking on the challenges and smashing through them each time—you'll ascend the ranks of a family in short order. Jinnie Fay did just that.
 
-![Jinnie Fay, Jetmir's Second](https://media.wizards.com/2022/images/daily/GfO0p54APc.jpg)
+![Jinnie Fay, Jetmir's Second](https://i.ormos.uk/6b/be/6bbe8b8b34492cf26e0ac1b188468f45584ea45f68739edce94a16e68663e183.jpg)
 
 Jinnie Fay, Jetmir's Second | Art by: [David Gaillet](https://web.archive.org/web/20220412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22David%20Gaillet%22%5D)
 

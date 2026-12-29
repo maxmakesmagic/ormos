@@ -99,7 +99,7 @@ The breakdown of decks entering Round 8 undefeated illustrates the metagame dive
 
 ## Day 1’s 9-0 Players
 
-![](http://media.wizards.com/2017/events/gplv17/Legacy-D1-9-0s.jpg)
+![](https://i.ormos.uk/2a/ac/2aac364fd73cf05105badd724c6d4dc1aa983f1458deadf305523f3b92d3dbe6.jpg)
 
 Seven players reached the end of Day 1 with undefeated records, an impressive feat in such a large and varied field.
 
@@ -135,7 +135,7 @@ A wide variety of decks were represented on Day One of Legacy, and echoed in the
 
 Sneak and Show’s name refers to two of the deck’s key cards – namely, [Sneak Attack](https://web.archive.org/web/20170615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack) and [Show and Tell](https://web.archive.org/web/20170615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell) – which the deck’s pilot uses to put creatures like [Emrakul, the Aeons Torn](https://web.archive.org/web/20170615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn) and [Griselbrand](https://web.archive.org/web/20170615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand) into play much earlier than they ought to be.
 
-![](http://media.wizards.com/2017/events/gplv17/Nathan-Smith.jpg)
+![](https://i.ormos.uk/00/61/006115ad17d6005bc046d183925645261855bc70a4e719b8a600f8d9cb898ef8.jpg)
 
 “You use those creatures to create an insurmountable advantage over your opponent by drawing cards and annihilating permanents, or just outright winning the game with damage," Smith said. In a perfect world, the deck can put an Emrakul or [Griselbrand](https://web.archive.org/web/20170615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand) into play as early as turn one or two. “There is really no plan b," Smith added. “If plan a doesn’t work, there’s really no recourse. You’re not hard casting your [Griselbrand](https://web.archive.org/web/20170615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand)s or Emrakuls. You’re not really good at coming back from behind without using those combo cards, so, there’s really no plan b. It’s not for the faint of heart."
 
@@ -149,7 +149,7 @@ It’s said that nothing is certain except death and taxes. However, it’s near
 
 According to Wescoe, players should consider picking up Death and Taxes “because it has multiple game plans that are good against so many different decks."
 
-![](http://media.wizards.com/2017/events/gplv17/Craig-Wescoe.jpg)
+![](https://i.ormos.uk/40/3c/403c2ef87fb163504741c2799907b08130672d2b039897fce1c867b1f58f9a32.jpg)
 
 These strategies include using cards like [Wasteland](https://web.archive.org/web/20170615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland) and [Rishadan Port](https://web.archive.org/web/20170615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rishadan+Port) to lock players low on mana out of casting their spells by effectively killing their mana base, killing creatures with cheap and effective spells like [Swords to Plowshares](https://web.archive.org/web/20170615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares), and making non-creature spells more expensive with creatures like [Thalia, Guardian of Thraben](https://web.archive.org/web/20170615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Guardian+of+Thraben) and [Vryn Wingmare](https://web.archive.org/web/20170615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vryn+Wingmare).
 
@@ -163,7 +163,7 @@ The deck’s plan is reactive, and depends on what a given opponent is playing. 
 
 Legacy Storm, like other decks mentioned here, has the potential to kill an opponent on turn one, though it’s also able to play a longer, slower game.
 
-![](http://media.wizards.com/2017/events/gplv17/Matt-Nass.jpg)
+![](https://i.ormos.uk/5e/8e/5e8e73db6605633f61f4c4fb72012ec98bf37d4b9f0c0e5ff970927e486946d9.jpg)
 
 “You can buy time with discard spells, and set up a perfect hand with card draw spells, and then kill later on” Nass said of Legacy Storm. “It’s a very versatile deck, even though it might not seem like it at first glance."
 
@@ -177,7 +177,7 @@ In a perfect world, on turn two Storm might cast a discard spell like [Thoughtse
 
 Like Sneak and Show, the game plan of Black-Red Reanimator is, in theory, straightforward. Giant, powerful creatures get sent to the graveyard by a variety of discard spells. Reanimator spells then fetch them out of the graveyard and put them on the battlefield, sometimes as soon as turn one.
 
-![](http://media.wizards.com/2017/events/gplv17/Eric-Froehlich.jpg)
+![](https://i.ormos.uk/75/61/7561a70d70c1131ecbce8897bab9f32f252a0dfc6a4eb0e9079fa70b0f1c1e0c.jpg)
 
 Rather than the reanimation spells or the impressive creatures, however, the cards that create “fast mana” are the keys to the deck.
 

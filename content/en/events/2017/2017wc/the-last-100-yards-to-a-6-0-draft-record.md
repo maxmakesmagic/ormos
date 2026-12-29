@@ -81,7 +81,7 @@ Then, Pick 2 of Pack 2, Josh Utter-Leyton, who was drafting Red-White Dinosaurs,
 
 Speaking of those two-drop Vampires, Jensen's prioritization of a good curve led to some disciplined decisions in Pack 3.
 
-![](https://media.wizards.com/2017/events/2017WC/jensen_draft.jpg)  
+![](https://i.ormos.uk/4c/53/4c5360028f8db9ca258b80285c33347424ebd1d2dd552074b081d7556bd34198.jpg)\
 *William Jensen's draft deck featured a solid curve and one of the best rare cards in the set.*
 
 "I had to first-pick a [Queen's Bay Soldier](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Queen%27s+Bay+Soldier) out of one of the packs, just for curve reasons, over a [Deathless Ancient](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathless+Ancient)," Jensen said. "I ended up wheeling it and then not playing it, so I guess that pick worked out."
@@ -168,7 +168,7 @@ Jensen brought in his [Marauding Looter](https://web.archive.org/web/20171007000
 
 On the play in Game 2, Black had more time to develop his board, and this time he was able to effectively dissuade Jensen from attacking a few turns into the game. When Black played a Bellowing Aegiosaur on a field where each player had seven or eight creatures apiece, Jensen's positioning on-board began to look dire.
 
-![](https://media.wizards.com/2017/events/2017WC/r10_black_jensen-%28002%29.jpg)  
+![](https://i.ormos.uk/07/dd/07dd612f55b4d0307a9810e63d1eff3f6641e755181814794c11ead87ed07167.jpg)\
 *Jensen's back was against the wall in Game 2 of his Round 10 match against Samuel Black.*
 
 An [Atzocan Archer](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atzocan+Archer) poked the dinosaur and put a counter on all of Black's creatures. A [Pounce](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pounce) repeated the process, and took care of one of Jensen's creatures as well. Black was able to attack and put Jensen to four, though he lost a portion of his board in the process. The lost creatures meant he couldn't find another successful attack over the course of his next few turns.
@@ -177,7 +177,7 @@ Then, Jensen drew his [Hostage Taker](https://web.archive.org/web/20171007000000
 
 Two [Fiery Cannonade](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Cannonade)s enraged Jensen's Dinosaurs. [Sun-Crowned Hunters](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun-Crowned+Hunters) dealt Black 6 damage, and Bellowing Aegiosaur put two counters on all of Jensen's creatures. Jensen mercilessly finished off the Aegiosaur with a [Lightning Strike](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) to put a third counter on everything and reduce Black's life total to 4.
 
-![](https://media.wizards.com/2017/events/2017WC/r10_enrage-%28002%29.jpg)  
+![](https://i.ormos.uk/10/5b/105b7dd50795d3c10ce6f470ae4d8a0bd452e894a26556e539ff04b52751a9ac.jpg)\
 *The resulting series of plays from Jensen left with a board filled with super-sized creatures.*
 
 Facing more than lethal damage on the same turn that Jensen would draw his last card, Black scooped up what remained of his dinos.

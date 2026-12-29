@@ -66,7 +66,7 @@ Sierra spoke about her father, “People always tell me how kind my father was a
 
 He knew that he was a big part of Magic history, but I don’t know if he would have expected the outpouring of sympathy that came after his death. Wizards of the Coast and all of his fans have been unbelievably supportive through this whole process. Without their help, I’m not sure what I would’ve done.”
 
-![](http://media.wizards.com/2016/events/gpalb16/RUSH.jpg)  
+![](https://i.ormos.uk/5c/da/5cda990861fab77c66a5cf4eedf2a2dab1718defba9984d602ae8d76b0dc468e.jpg)\
 *Christopher Rush’s Daughters - Sierra and Madeline*
 
 A Sealed Deck tournament is an interesting kind of memorial, but one that Rush probably would’ve been happy with. Instead of mourning, players celebrate his life by playing the cards that he’ll forever be immortalized on.

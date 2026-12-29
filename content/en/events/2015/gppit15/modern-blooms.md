@@ -63,10 +63,10 @@ While [Amulet of Vigor](https://web.archive.org/web/20151121000000/http://gather
 
 From that spotlight moment followed a cascade of top players picking it up for a go. Among them included both Tom Martell, United States World Magic Cup team member and multiple Grand Prix winner (included the previous weekend in Atlanta) and tenth-ranked World Magic Cup team captain for Canada Alexander Hayne.
 
-![](http://media.wizards.com/2015/events/gppit15/gppitt15_Day1Martell_sm.jpg)  
+![](https://i.ormos.uk/bb/d2/bbd2f700c46804a3d7b5664b1817ef0dc73aa58ae919fba6e40f7ac35eef4eaf.jpg)\
 *Tom Martell was coming off another Grand Prix victory with one last weekend of high level play before the World Magic Cup.*
 
-![](http://media.wizards.com/2015/events/gppit15/gppitt15_Day1Hayne_sm.jpg)  
+![](https://i.ormos.uk/99/c8/99c838056f708f5d46d511e77775563ff04f804931d7ef51fa7ed569fc428649.jpg)\
 *Alexander Hayne, en route to becoming team captain for Canada at the World Magic Cup, has taken Amulet Bloom to great Grand Prix success.*
 
 "When you watch the deck play out it feels very complicated. It's relatively simple but it's all about the interaction between [Summer Bloom](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summer+Bloom) and a bounce land to get its mana over and over with [Amulet of Vigor](https://web.archive.org/web/20151121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amulet+of+Vigor)," Hayne said.

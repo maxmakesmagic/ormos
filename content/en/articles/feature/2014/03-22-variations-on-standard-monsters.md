@@ -73,7 +73,7 @@ In terms of genealogy, the Gruul version came first and the black splash didn't 
 
 "There are a lot of good mana fixing tools, especially in midrange decks that are focused on 3-6 mana spells," Kibler said. "The Temples offer fixing and a lot of fixing and consistency. You even see mono colored decks playing Temples."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpcin14/jundmonsters.JPG)  
+![](https://i.ormos.uk/8c/6a/8c6a2b19e849fd91d850eb629a3b7ed5f8fce778d230c4934b5930bfd8962180.jpg)\
 *Looks a lot like RG Monsters, doesn't it?* 
 
  
@@ -90,7 +90,7 @@ Black also gives access to a bevy of sideboard cards, including [Rakdos's Return
 
 The black splash does slow down the deck a touch, as [Reaper of the Wilds](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+of+the+Wilds) typically steps in for [Ghor-Clan Rampager](https://web.archive.org/web/20140322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghor-Clan+Rampager), giving the deck more resilience but less reach, a tradeoff Kibler seems happy to make. Flesh & Blood is another powerful tool, one Brad Nelson was splashing in original versions of the deck, even though he was often happy enough just getting the Gruul half.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpcin14/rgmonsters.JPG)  
+![](https://i.ormos.uk/0b/b5/0bb5e4f5fd4ed3f66e1af19d50e849f6024e6a007a5f35a8b0487f03e19df7b8.jpg)\
 *Actually is RG Monsters.* 
 
  

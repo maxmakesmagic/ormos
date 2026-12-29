@@ -66,6 +66,6 @@ For *Khans of Tarkir*, one of the key concepts to create was the style of morph 
 
 Click through below to see each image of the progression, or view it in .GIF format.
 
-![](http://media.wizards.com/2014/images/daily/morpharc_1.jpg)
+![](https://i.ormos.uk/bd/ed/bded595f05f35b771ddd8788d34b195fb17586db738c98b3bd6418410a6c1b5b.jpg)
 
-![](http://media.wizards.com/2014/images/daily/morph-progression_2.gif)
+![](https://i.ormos.uk/05/16/0516e0a0f946eaf4d856aecc41b006cd59ed8e8f86cb88cfae6b84b1bf0eab0f.gif)

@@ -58,7 +58,7 @@ Yasooka's stature as a radical deck builder is one of the biggest factors that c
 
 Despite critical acclaim from peers and the general public, his 62% win rate at Constructed this season was dwarfed by his opponent's 70%.
 
-![](http://media.wizards.com/2016/events/2016wc/WC-20160901-200.jpg)  
+![](https://i.ormos.uk/ac/7b/ac7bd9661ec713486097977b8700170d4960f76b28caca72948b60cc34d66768.jpg)\
 *Both Oliver Tiu and Shota Yasooka hope to improve their win rate with a strong result here.*
 
 In just four lifetime Pro Tour appearances, reigning Rookie of the Year Oliver Tiu has expeditiously earned a reputation for excelling at 60-card formats as well. Constructed Master is not an accolade awarded casually; Tiu earned it by doing better in Constructed than anyone else this year.
@@ -81,7 +81,7 @@ Tiu pulled the trigger on [Kozilek's Return](https://web.archive.org/web/2016090
 
 Now that [Sylvan Advocate](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate) had grown into a 4/5, it prompted Tiu to send [Primal Druid](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Druid) in as sacrificial fodder. Breaking [Vessel of Nascency](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vessel+of+Nascency) for [Elder Deep-Fiend](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Deep-Fiend) and using [Traverse the Ulvenwald](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traverse+the+Ulvenwald) to tutor up another copy, the plan become glaringly apparent: tie up all of Yasooka's mana with the first Deep-Fiend (forcing Yasooka sacrifice [Selfless Spirit](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selfless+Spirit)) and after indestructibility had worn away, sacrifice the first Eldrazi Octopus to enable the second one. If this plan was successful, Yasooka's board would be completely erased.
 
-![](http://media.wizards.com/2016/events/2016wc/WC-20160901-188.jpg)  
+![](https://i.ormos.uk/a3/6e/a36e3071608061ded51488b110b710a464883dfb1308224f2bb9fdd3488de581.jpg)\
 *Oliver Tiu sets his scheme in motion.*
 
 Tiu succeeded in his elaborate scheme, reducing Yasooka's board to nothing. Yasooka tried to rebuild with [Tireless Tracker](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker) and [Reflector Mage](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage), but this futile attempt to recover did nothing other than send back [Elder Deep-Fiend](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Deep-Fiend) for another appearance.
@@ -94,7 +94,7 @@ When [Ishkanah, Grafwidow](https://web.archive.org/web/20160901000000/https://ga
 
 Yasooka did have the land, and dealt exactly 10 with the pair of 4/5 [Sylvan Advocate](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate)s and a 2/3 [Reflector Mage](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage). Yasooka's answers had lined up perfectly with the hurdles he faced, quickly equalizing the score.
 
-![](http://media.wizards.com/2016/events/2016wc/WC-20160901-192.jpg)  
+![](https://i.ormos.uk/8e/bd/8ebd3f9ff26846b1f88301edf98a227a6b530b01b61cd3440092bd54dfab68a9.jpg)\
 *Shota Yasooka had Game 2 firmly in hand.*
 
 Mulliganing to six in Game 3, Tiu used [Gather the Pack](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gather+the+Pack) to find [Pilgrim's Eye](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pilgrim%27s+Eye). However, he did not have a third land and quickly faced pressure from [Selfless Spirit](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selfless+Spirit). When Tiu draw [Traverse the Ulvenwald](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traverse+the+Ulvenwald) to try and fetch a third land, [Spell Queller](https://web.archive.org/web/20160901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller) ate it up.

@@ -72,7 +72,7 @@ render_recovery: []
 
   
 
-![](http://media.wizards.com/images/magic/daily/ct/ct263_xmztnyilad.jpg) 
+![](https://i.ormos.uk/d1/cb/d1cbca498a6ba26d88529a98de088b4285b78e94f4ffe0f3d0b50cc18e1f906a.jpg)
 
   
 

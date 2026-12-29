@@ -141,7 +141,7 @@ Fortunately, there are plenty of great players in attendance here in Brussels wh
 
 Oliver Polak-Rottmann made the Top 8 of Grand Prix Quebec City a few weeks ago with Dark Jeskai, so he certainly had a good grasp on the deck. "I have played the deck a lot," he told me. " Mana sequencing and playing fast is important, but sideboarding is important as well. I think how I do it is the right way."
 
-![](http://media.wizards.com/2015/events/gpbru15/BRU_sideboard_polak-rottmann.jpg)  
+![](https://i.ormos.uk/e3/82/e382585161bee8c225b6fc00ac77621944732e59a6916960abd359052f6b65b7.jpg)\
 *Oliver Polak-Rottmann* 
 
 # Sideboarding in the Mirror Match
@@ -278,7 +278,7 @@ It was quite a surprise to see Hall of Famer Kenji Tsumura show up for this Euro
 
 Tsumura's list was similar to the Pro Tour winning one from Kazuyiku Takimura except for the inclusion of [Heir of the Wilds](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heir+of+the+Wilds) over [Hangarback Walker](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker), a choice that was also made by Andrea Mengucci and several other players here in Brussels. The deathtouch creature is great in the mirror when you're on the draw because it trades for [Anafenza, the Foremost](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost) or [Siege Rhino](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) at an efficient mana point. Moreover, neither [Dromoka's Command](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) nor [Abzan Charm](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) can take it out in a one-for-one trade. "You need [Heir of the Wilds](https://web.archive.org/web/20151115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heir+of+the+Wilds) to win the mirror when you lose the die roll," Tsumura told me.
 
-![](http://media.wizards.com/2015/events/gpbru15/BRU_sideboard_tsumura.jpg)  
+![](https://i.ormos.uk/6e/57/6e5798306203327b495328774e83a4e01230db03c48c8fcd02b5e35ddd4aa9ec.jpg)\
 *Kenji Tsumura* 
 
 # Sideboarding in the Mirror Match

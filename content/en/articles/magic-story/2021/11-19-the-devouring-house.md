@@ -80,7 +80,7 @@ Strefan Maurer had been lucky in his fall: any one of the wooden stakes lining t
 
 Panting and groaning, he forced his way up and off the stakes. He pushed at the stakes closest to him until they broke or bent to the side and he had a safe place to stand. Up above, he could hear Brandt scurrying about, setting angelic symbols at each corner of the pit. These were clumsily repaired, the stone cemented back together, but they had been blessed: Strefan could feel that. Despite the angel's absence from this Plane, they still made him feel a hint of the old paralyzing fear. But Brandt should have known enough to realize no angel would lend him succor. Not anymore.
 
-![Strefan, Maurer Progenitor](https://media.wizards.com/2021/images/daily/J27sYdwe7D.jpg)
+![Strefan, Maurer Progenitor](https://i.ormos.uk/a2/81/a28153b1883774588f6887b00f41d0eb8aa7114a3fe8b41c175ca13d6b3b0f4c.jpg)
 
 [Strefan, Maurer Progenitor](https://web.archive.org/web/20211119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strefan%2C+Maurer+Progenitor) | Art by: [Chris Rallis](https://web.archive.org/web/20211119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rallis%22%5D)
 
@@ -120,7 +120,7 @@ He expected Brandt to press his advantage, but instead, the hunter did something
 
 Brandt collapsed to the ground, blood gushing from his neck, leaving Strefan appalled. He felt that something had been stolen from him: this should have been *his* kill. He shook his head, uneasy. It was incomprehensible for Brandt to do this. Why had he?
 
-![Depraved Harvester](https://media.wizards.com/2021/images/daily/Yw237SowpI.jpg)
+![Depraved Harvester](https://i.ormos.uk/93/f3/93f3b21e9a8bad4d521ff35831aa27204df15c45ebbce118d4495820d851e64a.jpg)
 
 [Depraved Harvester](https://web.archive.org/web/20211119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Depraved+Harvester) | Art by: [Valera Lutfullina](https://web.archive.org/web/20211119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Valera%20Lutfullina%22%5D)
 
@@ -154,7 +154,7 @@ It was probably a trap, Strefan knew. It did not pay to underestimate the man. B
 
 Feeling the thrill of the hunt, Strefan had set off in pursuit.
 
-![Path of Peril](https://media.wizards.com/2021/images/daily/Msy36EsuEt.jpg)
+![Path of Peril](https://i.ormos.uk/35/a0/35a082e61ad0613026213f08d9c3cee8cdd785dbb8b261a0fef1bf8a66723171.jpg)
 
 [Path of Peril](https://web.archive.org/web/20211119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+of+Peril) | Art by: [Kasia 'Kafis' Zielińska](https://web.archive.org/web/20211119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Kasia+%u2018Kafis%27+Zieli%u0144ska%22%5d)
 
@@ -230,7 +230,7 @@ He was in a parlor now, and again, he felt like there was something he should re
 
 He heard a warbling sound and saw that the wallpaper on the far wall of the room had begun to move and swirl and clump together, puckering and rising to form a lump.
 
-![](https://media.wizards.com/2021/images/daily/Ms7236sweD.jpg)
+![](https://i.ormos.uk/6b/a5/6ba543c73e71b07dfd00decc9875681e978fc861c7aef92cb38d8bbd81066698.jpg)
 
 [Dread Fugue](https://web.archive.org/web/20211119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dread+Fugue) | Art by: [Rovina Cai](https://web.archive.org/web/20211119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Rovina%20Cai%22%5D)
 
@@ -306,7 +306,7 @@ He was ensorcelled, he could glimpse that now. *Cling to the wrongness*, he told
 
 *Strefan*, his father said, his voice little more than a whisper. *Be my good boy and come here.*
 
-![Ghastly Mimicry](https://media.wizards.com/2021/images/daily/I38sdD623s.jpg)
+![Ghastly Mimicry](https://i.ormos.uk/92/1f/921f8c532e6e90e55205efa4eacc1f71942f7619f3c1c244bec3ddd17a3b74e5.jpg)
 
 [Ghastly Mimicry](https://web.archive.org/web/20211119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghastly+Mimicry) | Art by: [Justine Cruz](https://web.archive.org/web/20211119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Justine%20Cruz%22%5D)
 

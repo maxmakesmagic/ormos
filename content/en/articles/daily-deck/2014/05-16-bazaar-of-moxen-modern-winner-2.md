@@ -179,12 +179,12 @@ The core of this deck uses Leonin Arbiter and Thalia, Guardian of Thraben to res
 
   
 
-[![](http://media.wizards.com/images/magic/daily/footers/JOU/EN_JOU_ArticleFooter_PTPre_Details_Static.png)](https://web.archive.org/web/20140516000000/https://accounts.onlinegaming.wizards.com/) 
+[![](https://i.ormos.uk/e2/ee/e2eec093b84e2e7ae28e0f04dd5d4ee91dad5f9330f8787ce316fa65d0465623.png)](https://web.archive.org/web/20140516000000/https://accounts.onlinegaming.wizards.com/)
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

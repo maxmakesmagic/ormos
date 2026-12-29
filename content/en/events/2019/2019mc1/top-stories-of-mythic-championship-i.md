@@ -129,7 +129,7 @@ Then, in early 2019, the deck's popularity skyrocketed. Alexander Hayne piloted 
 
 Mono-Blue Tempo ruling the Top 8 metagame didn't come as much surprise to players who tested the deck in the weeks leading up to the Mythic Championship. Members of the MPL who settled on the deck were certain it would fare well in a field of Sultai Midrange. Focusing on the magic of [Curious Obsession](https://web.archive.org/web/20190225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curious+Obsession), cheap creatures, and ways to protect them, Mono-Blue Tempo doesn't mind players trying to cast expensive sorceries that easily fall prey to [Spell Pierce](https://web.archive.org/web/20190225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Pierce), or removal spells casually thwarted by a [Dive Down](https://web.archive.org/web/20190225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dive+Down).
 
-![](http://media.wizards.com/2019/events/2019MC1/2019MC1-Burchett-Duke.jpg)  
+![](https://i.ormos.uk/15/8d/158da21c6fc1929a4f63b13ed87ce9b58ee016a191620e4133d50522d0f9d2f6.jpg)\
 *Autumn Burchett and Reid Duke face off in a thrilling mirror match to decide a seat in the finals.*
 
 Players who believed in the power of Mono-Blue Tempo proved prophetic, as the deck only lost to itself in the Top 8. Autumn Burchett first defeated Julien Berteaux, and then Reid Duke, who were the other two players relying so heavily on basic Islands on Sunday.

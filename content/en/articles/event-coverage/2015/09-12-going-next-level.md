@@ -57,7 +57,7 @@ Some players arrived in Oklahoma City determined to change that.
 
 Take Corey Burkhart, for example. While on the surface his deck — Grixis Control — is a known quantity, the actual 75 cards he sleeved up are anything but. [Jace, Vryn's Prodigy](https://web.archive.org/web/20150912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy) leads the way, making its presence felt in Modern after appearances all over Standard and even some spot showing in Legacy, while another *Magic Origins* creature in [Abbot of Keral Keep](https://web.archive.org/web/20150912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abbot+of+Keral+Keep) joins the team.
 
-**![](http://media.wizards.com/2015/events/gpokc15/gnl_GP_OKC_BURKHART.jpg)**  
+**![](https://i.ormos.uk/0e/f1/0ef17a9e0abae8cd894153c1f17f3d6da930aa5208e2f5624bd73b3d7be3fcde.jpg)**\
 *Burkhart has brought a tricked-out Grixis list to Oklahoma City, and his unorthodox choices have served him well on Day One.*
 
 But the development doesn’t stop there. [Rise // Fall](https://web.archive.org/web/20150912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+%2F%2F+Fall) — a Gerry Thompson suggestion — shows up in Burkhart’s main deck, while the full four copies of [Molten Rain](https://web.archive.org/web/20150912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Rain) appear in the sideboard.
@@ -72,12 +72,12 @@ Of course, while tweaking an established deck to regain some element of surprise
 
 “I like attacking on an angle opponents are prepared for,” he explained. “Lots of decks have ways to protect their win conditions, but they don’t have mana ways to protect their mana. Control decks in this format that play one-for-ones have a hard time keeping up, but this is the control deck that works because you keep your opponents from doing anything.”
 
-**![](http://media.wizards.com/2015/events/gpokc15/gnl_GP_OKC_BALLEW.jpg)**  
+**![](https://i.ormos.uk/32/31/3231384517acd5f8191721739ae45f5ae3050c51b093b8aa48ace26adf210258.jpg)**\
 *Ballew has been busting opponents all day, jumping out to a hot start in Oklahoma City.*
 
 While renowned deckbuilder Patrick Chapin isn’t going so far as that, he did arrive in Oklahoma City with something Modern has never seen before. His goal entering the weekend? Show just how strong [Abbot of Keral Keep](https://web.archive.org/web/20150912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abbot+of+Keral+Keep) can be. The hall of famer champions the card’s use in almost any deck that can play it, but he was especially excited by its potential with paired with [Tarmogoyf](https://web.archive.org/web/20150912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf). That seed manifested itself as a Temur Tempo deck complete with [Vapor Snag](https://web.archive.org/web/20150912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vapor+Snag), [Rancor](https://web.archive.org/web/20150912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor) and even [Mishra's Bauble](https://web.archive.org/web/20150912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Bauble) to provide more cards to cast with Abbot.
 
-**![](http://media.wizards.com/2015/events/gpokc15/gnl_GP_OKC_CHAPIN.jpg)**
+**![](https://i.ormos.uk/28/a6/28a6bdeb0b7f164654ca4b1c009e1e57881e8a735b053600e2f712369aae1647.jpg)**
 
 “It’s possible that playing Grixis with Abbot is better, but I really liked pairing it with the green cards this weekend,” he said. “People have been slow to adopt it, but I think Abbot will be ubiquitous before long. It’s better than [Snapcaster Mage](https://web.archive.org/web/20150912000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) in my deck this weekend.”
 

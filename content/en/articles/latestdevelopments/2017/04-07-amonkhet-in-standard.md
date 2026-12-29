@@ -65,7 +65,7 @@ Hello and welcome to another week of Latest Developments! We are thick into the 
 
 Amonkhet is a really cool world, and I personally really enjoy all the Egypt-themed stuff. I was on the early design team, and it was fun to delve into all the different mythologies and cultures of ancient Egypt, which were frequently different than what I thought I knew—being that most of my knowledge came from pop culture and some elementary school books. It's always great to see what our worldbuilding team manages to do with these kinds of remnants and how they can manage to make a world that is both new and familiar. That and all the Cats.
 
-![Sacred Cat](http://media.wizards.com/2017/images/daily/cardart_AKH_Sacred-Cat.jpg)
+![Sacred Cat](https://i.ormos.uk/18/d5/18d517d7804895f942c7fb7e179f05d6c2f1a30321e394a8e82ae09ca7bd4f5e.jpg)
 
 Sacred Cat | Art by [Zezhou Chen](https://web.archive.org/web/20170407000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zezhou+Chen%22%5d)
 
@@ -95,7 +95,7 @@ In my opinion, the best four mechanics in *Magic*'s arsenal are flashback, kicke
 
 *Urza's Saga* didn't explore cycling nearly as well as it could have, only having one cost and no cycling triggers, but it did know what kinds of cards to put cycling on for interesting deck-building decisions.
 
-![](http://media.wizards.com/2017/images/daily/QS1mXGzKTB_Cycling.png)
+![](https://i.ormos.uk/9f/89/9f8993452a2eb0f4cba9f3c93c31d151d516841d752910265e13844eb0b096c6.png)
 
 Okay, not all of these were the most fun cards, but they had the right idea. Sideboard cards tend to make things better for *Magic* tournaments, but we don't like the gameplay where they are so strong that games come down to "I drew it" versus "I didn't draw it." The risk to not having strong enough sideboard cards is that people who are looking to hate on a specific strategy have nothing even worth playing. We hit a bit of that over the last six months with graveyard hate because we were overly cautious about hating out *Amonkhet* before the set was even released. Putting cycling on these kinds of cards is a really good way of making hate cards that are pretty weak but can still see play in decklists. It's not the only way, however. We are definitely looking at different ways of improving the quality of sideboard cards in Standard, and *Amonkhet* has a few cards that should help with that.
 

@@ -94,7 +94,7 @@ Guess I’m better/luckier than I thought.
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpsj17/t8_khare.jpg)Name:** Anand Khare
+**![](https://i.ormos.uk/94/23/942323cb8d9242d8f89fdf0ff0222abb27f12fe36bd83170a6155a7f6527c85e.jpg)Name:** Anand Khare
 
 **Age:**
 
@@ -172,7 +172,7 @@ Also, I haven’t been back to the Pro Tour since taking a year off, so we can m
 * * *
 
   
-**![](http://media.wizards.com/2017/events/gpsj17/t8_pernankil.jpg)Name:** Avenash Pernankil
+**![](https://i.ormos.uk/6d/79/6d799a69d5f884a8954eba1adfcd9ad87fedb1e881a300b3013b3286d28a7035.jpg)Name:** Avenash Pernankil
 
 **Age:** 24
 

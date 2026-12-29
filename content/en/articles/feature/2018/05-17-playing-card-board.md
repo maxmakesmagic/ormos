@@ -67,17 +67,17 @@ Of course, *Magic* paper is no ordinary paper. It is *playing card board*. We us
 
 How is this possible? Because most *Magic* paper is actually two sheets of special paper of a specific thickness and weight that have been laminated together. This construction is what gives the board it's "snap," a term we use collectively to describe the paper's pliability, rigidity, and strength. In the center is a special glue, and in the case of our proprietary *Magic* stock, that glue center is blue. The primary purpose of this dark colored center is another of those specific playing card requirements—*opacity*. Even reasonably thick normal papers are somewhat transparent when held to the light, and you certainly don't want to be able to see through your cards during gameplay!
 
-![](https://media.wizards.com/2018/images/daily/18RLVMcEJm.jpg)
+![](https://i.ormos.uk/f0/93/f09386d03aab3825a690b688c9c484e4599713f1c87d325fce2fc6388d6f7c58.jpg)
 
 Playing card board on the left versus unlined stock of the same thickness on the right.
 
 Another often-overlooked element of a good playing card board is the surface coating. Paper coating is different from print coating in that it is applied in layers and calendered (polished) at the mill during manufacturing to achieve a desired surface. The properties we are most interested in this coating are whiteness, gloss, and smoothness.
 
-![](https://media.wizards.com/2018/images/daily/FEAT20180517_Profile.jpg)
+![](https://i.ormos.uk/77/11/7711eba6a8a0dbb95680571c7c9b95c01ce5102935f39c3a2ad805c4b6de333b.jpg)
 
 For *Magic*, our papers are matte (as we do not want excessive glare) and have an even, smooth surface for printing. This surface works in tandem with our print coatings to achieve a specific look and feel.
 
-![](https://media.wizards.com/2018/images/daily/7KGbmkMzgi.png)
+![](https://i.ormos.uk/99/68/9968507eb13643018eec6231cd017d8d1d000c5d25bea90dae4988cd374aaa67.png)
 
 Different levels of gloss on a *Masterpiece Series* card.
 

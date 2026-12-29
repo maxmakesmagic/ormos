@@ -94,7 +94,7 @@ One of the areas of overlap between white and black is reanimation. Both colors 
 
 # Atarka, World Render; Dromoka, the Eternal; Kolaghan, the Storm's Fury; Ojutai, Soul of Winter; Silumgar, the Drifting Death
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/EN_b8geus80v.png)
+![](https://i.ormos.uk/df/6a/df6aeaf9f93d01b341333fc72a918c83c783a68cd22ee9fa6189abe17dedfde5.png)
 
 If you're traveling to the past of a world where all dragons are extinct, it's a pretty safe bet that the audience has one big expectation—dragons. The big question was what role would our cycle of rare Dragons take? The answer came from looking at *Khans of Tarkir*. Even though the dragons are all dead in modern-day Tarkir, the presence of the dragons was still felt through the clans, each of which idolized one aspect of the dragon. What if these five Dragons were the personification (or should I say dragonification) of each attribute? The Dragons were made allied colors such that each one clearly only fit into one clan. Which Dragon, for example, represented the endurance of the dragon? The green-white dragon, because that color combination only shows up in the Abzan. Two-color enemy pairs show up in two different clans.
 
@@ -102,7 +102,7 @@ Other than being in an ally color pair (with only one colored mana from each col
 
 # Cloudform, Lightform, Rageform
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/EN_pvgap6ht4.png)
+![](https://i.ormos.uk/b1/49/b14984632af1da658d3dabc3c8dc768db38fb5f4d29c7a53c421a94eedacd543.png)
 
 Manifest is proto-morph, meaning it's the morph of the past. That meant we got one set to play around with it and see what we could do. One idea the design team came up with was a series of Auras that manifested as you played them and then entered the battlefield attached to the manifest creature. Just one problem: the rules didn't allow it. Auras target when cast and that was too early for the manifest to have already happen. The answer was to turn these into enchantments that have a triggered ability to turn into Auras when they enter the battlefield. That way, they would become Auras at the same time the manifest creatures were formed, and thus could attach to them. The cards ended up reading a bit quirky but we liked the gameplay, so the development team chose to let them stay.
 

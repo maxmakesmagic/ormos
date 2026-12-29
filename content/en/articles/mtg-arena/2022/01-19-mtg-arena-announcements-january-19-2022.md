@@ -100,7 +100,7 @@ Mad Science begins this Friday, January 21 at 8 a.m. PT and runs until February 
 
 From January 28 through February 10, join in a monster mash of a draft event, featuring a special blend of both *Innistrad: Midnight Hunt* and *Innistrad: Crimson Vow*! Plus, score a Dracula card style you don't already own for each entry!
 
-![Jonathan Harker (Jacob Hauken, Inspector) Dracula card art](https://media.wizards.com/2022/images/daily/nbafsaqhr2fa_500.jpg)
+![Jonathan Harker (Jacob Hauken, Inspector) Dracula card art](https://i.ormos.uk/be/98/be98426b8b7e69e398a086e9c609fe1760887ad64d5a335d147e5b2dcb59fd6a.jpg)
 
 [Jonathan Harker (Jacob Hauken, Inspector)](https://web.archive.org/web/20220119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=544466) | Art by Slawomir Maniak
 

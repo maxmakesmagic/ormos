@@ -110,13 +110,13 @@ If you're a fan of Constructed, then the *Magic* content on Twitch for the next 
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/GP-City-Only-Memphis-Black%202.png)
+![](https://i.ormos.uk/c6/df/c6df832a5df9f6d64d837bb80b381da362041044310158fc19e1f07389db1d18.png)
 
 First up is Grand Prix Memphis, the first of two North American Grand Prix to take place this weekend. The format for this one is Standard, a follow-up from last weekend's Seville, and it's sure to showcase an exciting evolution of the diverse format.
 
 Joining us from across the pond are Rich Hagon and Simon Görtzen, and they will be teaming up with Brian David-Marshall, Jacob Van Lunen, Rusty Kubis, and Rich Castle to bring you live video coverage both days. It all starts Saturday on the [*Magic* Twitch channel](http://www.twitch.tv/magic) at 1 p.m. local time (CT)/11 a.m. PT/2 p.m. ET/7 p.m. GMT. Coverage of Day Two will begin on Sunday at 9 a.m. local time (CT)/7 a.m. PT/10 a.m. ET/3 p.m. GMT.
 
-![](http://media.wizards.com/2015/images/daily/GP-City-Only-VancouverBC-Black%202.png)
+![](https://i.ormos.uk/7e/15/7e1500b3b3d02e063f4156ade12c0a310a2c46353458dc962c38145ba0749872.png)
 
 Meanwhile, two hours after GP Memphis goes live, Vancouver's video coverage of all things Modern will begin. While Memphis focuses on the evolution of Standard, Vancouver will highlight the evolution of Modern from Pro Tour *Fate Reforged*. Will Abzan remain one of the top decks to beat? Will Burn incinerate the competition? Will Twin take home another trophy? Will Amulet finally get past the final match of a premier event to claim a title? Or will one of the format's many, many other decks win instead?
 
@@ -124,7 +124,7 @@ Join Marshall Sutcliffe, Hall of Famer Randy Buehler, Gabe Carleton-Barnes, Rash
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/MatchupsSlide_week4.jpg)
+![](https://i.ormos.uk/4d/30/4d30d8c60c27cbaa5ee321cba6d47ee5be82974bffa75d83575322559f95e78a.jpg)
 
 The Vintage Super League gets shaken up for Week 4, as the ten competitors have an opportunity to switch up what they're playing for the next three weeks. What kinds of decks will the competitors bring to the digital table? Will any of the new cards from *Fate Reforged* make their way in?
 
@@ -134,7 +134,7 @@ Join host Randy Buehler and the other VSL competitors Tuesday, February 24 on th
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/openSeriesBanner.png)
+![](https://i.ormos.uk/25/d4/25d4a51630162631b3d35e763644679001aaf0e5d0e56c81d907952488c3900e.png)
 
 Catch even more Standard Constructed action live from Los Angeles at this weekend's [StarCityGames.com Open Series in Los Angeles](http://www.starcitygames.com/events/210215_losangeles_fact_sheet.html). The Standard format right now has shown multiple directions that players can go, so what will the Southwest *Magic* community bring to battle?
 
@@ -142,7 +142,7 @@ Join hosts Patrick Sullivan and Cedric Phillips as they bring you live coverage 
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/scandinavian_open.png)
+![](https://i.ormos.uk/93/09/930953df912c7881879d6db8027c8099d30cef1c53b862d62ef3f06b9f5a40e0.png)
 
 Meanwhile, across the Atlantic, the Scandinavian *Magic* scene has its own series of tournaments to look forward to, with the first of four open series of events kicking off this weekend in Stockholm, Sweden.
 

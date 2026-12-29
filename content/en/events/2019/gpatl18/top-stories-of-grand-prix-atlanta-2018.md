@@ -220,7 +220,7 @@ Continuing the theme of *Guilds of Ravnica* additions...
 
 # The Rock Returns To Modern
 
-![](http://media.wizards.com/2018/events/gpatl18/GPAtlanta18_SolMalka.JPG)
+![](https://i.ormos.uk/f4/66/f4668ff1125d5ddf28a9ad027b86d63e9f2aa6af6f5c381bc7f3531d43ae3703.jpg)
 
 <section class="archive-deck" data-deck id="sol_malkas_the_rock__--_th_at_grand_prix_atlanta_">
 <h2>Sol Malka's The Rock – 11-3-1 (36th) at Grand Prix Atlanta 2018</h2>
@@ -386,7 +386,7 @@ The sweet new Modern brews don't stop at [Creeping Chill](https://web.archive.or
 </div>
 </section>
 
-![](http://media.wizards.com/2018/events/gpatl18/GPAtlanta18_ThoralfSeverin.JPG)
+![](https://i.ormos.uk/c6/4e/c64e63bea54cf9c49aeb3786eef9f55f48dd1a5eadec1d64625a621e4efee116.jpg)
 
 The main game plan of this deck, like a regular Devoted Company deck, is to assemble the infinite mana combo of [Vizier of Remedies](https://web.archive.org/web/20181105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vizier+of+Remedies) plus [Devoted Druid](https://web.archive.org/web/20181105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid), followed by [Duskwatch Recruiter](https://web.archive.org/web/20181105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskwatch+Recruiter) and [Walking Ballista](https://web.archive.org/web/20181105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Ballista) for the win.
 
@@ -462,7 +462,7 @@ But the unique elements are the inclusion of [Eldritch Evolution](https://web.ar
 </div>
 </section>
 
-![](http://media.wizards.com/2018/events/gpatl18/GPAtlanta18_StevenPeets.jpg)
+![](https://i.ormos.uk/1b/54/1b5434fd830a2ac8d2c0b23f2daffffdebf55e8d959406c94f5f6b6e802739b2.jpg)
 
 Steven Peets, playing in his first Grand Prix, had been playing Naya quite a while. "I wanted to play a midrange deck, so I was looking through the format in the moment they unbanned [Wild Nacatl](https://web.archive.org/web/20181105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl) in Modern, and I was like 'I'm in'. And I've been in since then. There are some games where you stick two [Wild Nacatl](https://web.archive.org/web/20181105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl)s and turn them sideways and you just win."
 
@@ -571,7 +571,7 @@ He felt that [Knight of Autumn](https://web.archive.org/web/20181105000000/http:
 </div>
 </section>
 
-![](http://media.wizards.com/2018/events/gpatl18/GPAtlanta18_DavidHauser.JPG)
+![](https://i.ormos.uk/a3/7a/a37a54d22b4a0f609e2a3ef0840df3b409c488e90011c20894a88d90c1641c15.jpg)
 
 The main game plan of this deck is to stick [Possibility Storm](https://web.archive.org/web/20181105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Possibility+Storm), cast [Endless One](https://web.archive.org/web/20181105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+One), and turn it into an [Emrakul, the Aeons Torn](https://web.archive.org/web/20181105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn).
 
@@ -671,7 +671,7 @@ His sideboard is filled with ways to beat otherwise difficult matchups: [Leyline
 </div>
 </section>
 
-![](http://media.wizards.com/2018/events/gpatl18/GPAtlanta18_MarcTobiasch.JPG)
+![](https://i.ormos.uk/6e/b9/6eb9b49d1e7f5b291ed8ecb6d3bf728d4f8882f7bf515ad1bfc3355621322a37.jpg)
 
 "It's kinda like a combo-control deck, a little bit like [Splinter Twin](https://web.archive.org/web/20181105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin)," Pro Tour Amonkhet Top 8 competitor Marc Tobiasch told me. "You have [Remand](https://web.archive.org/web/20181105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand), [Lightning Bolt](https://web.archive.org/web/20181105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), [Path to Exile](https://web.archive.org/web/20181105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile), [Cryptic Command](https://web.archive.org/web/20181105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command), [Snapcaster Mage](https://web.archive.org/web/20181105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage)—that controlling package. And a lot of cantrips for consistency. Once you draw a [Pyromancer Ascension](https://web.archive.org/web/20181105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension), it's pretty easy to turn it on because everything replaces itself."
 
@@ -758,7 +758,7 @@ Tobiasch had been playing this combo-control deck for a while—he originally bu
 </div>
 </section>
 
-![](http://media.wizards.com/2018/events/gpatl18/GPAtlanta18_YutaTakahashi.JPG)
+![](https://i.ormos.uk/5b/04/5b04b59ac9c11dde9b923a9f1d5623a4cc2745d00f041f2a11bbbcb7486d50b1.jpg)
 
 Back in 2008, Japan's Yuta Takahashi won [a Standard Grand Prix](/en/articles/event-coverage/undated/faeries-fly-high-in-shizuoka-2) and [a Block Constructed Grand Prix](/en/articles/event-coverage/undated/the-faerie-tale-continues-2) with Faeries. He has loved the tribe ever since, and this weekend he was once again trying to complete the trifecta of GP wins with Faeries in Block, Standard, and Modern. He came close to at least reaching the Top 8, but he lost his Round 15 win-and-in. A valiant effort nevertheless.
 
@@ -768,7 +768,7 @@ I asked the Faeries master how he felt the deck was positioned in the current Mo
 
 Make it two in a row for Bant Spirits. The deck has taken off in recent months, and no one played it better this weekend than Peiyuan Zheng, who fought his way through a stacked Top 8 lineup and persevered through some tight spots.
 
-![](http://media.wizards.com/2018/events/gpatl18/GP_ATL18_Top81.JPG)
+![](https://i.ormos.uk/69/ba/69bac6ce1877734b1dee702fd24a594a8da5dc0ff3f5fc307732f3b622a831cb.jpg)
 
 Nothing came easy today for Zheng, but his determined performance–and some timely [Spell Queller](https://web.archive.org/web/20181105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller)s–helped him see his way through a field of diverse matchups. In the Top 8 alone, he knocked off Yoshihiko Ikawa's Tron in the quarterfinals before running into the Hardened Scaled buzzsaw that had been European pro Christoffer Larsen. It took a game-three victory by the narrowest of margins to make the finals, but Zheng was up to the challenge.
 
@@ -848,6 +848,6 @@ Once there, he took out Piotr Głogowski's [Krark-Clan Ironworks](https://web.ar
 </div>
 </section>
 
-![](http://media.wizards.com/2018/events/gpatl18/gpatl18_trophy.jpg)
+![](https://i.ormos.uk/e0/ea/e0ea0460e44b2dcae49bfe4f9a6e0e84ec2a96f244744ee7306c1674729fe12a.jpg)
 
 **Congratulations to Peiyuan Zheng, your Grand Prix Atlanta 2018 champion!**

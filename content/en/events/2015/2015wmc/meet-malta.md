@@ -56,7 +56,7 @@ render_recovery: []
 
 The veteran of the team, Jason Spiteri, participated in the World Championship in Rome, 2009, and has played in a number of Grand Prix. The rest of the team is much newer to competing at the professional level.
 
-![](http://media.wizards.com/2015/events/2015wmc/team_Malta.jpg)  
+![](https://i.ormos.uk/80/01/8001be4568366fa4a8c9f28247b527f5967ed7ee232039bb8f0a8dd6bf9d7737.jpg)\
 *Team Malta, captained by Luke Vassallo*
 
 "It's really big for us all." Luke said, "We're playing against pros! In Malta we don't even have pros, we just play for fun. For the people here, *Magic* is a life. For us, it's a hobby."
@@ -75,7 +75,7 @@ I asked the team what their expectations were coming into the World *Magic* Cup.
 
 "My expectation is to win!" Duncan Spiteri said, smiling. "Hey, the pros do this for a living, so they have a lot more time to play. And yes it's a hobby for us, so we don't have the time to test. We have families and jobs and can't play *Magic* as much. But Malta is very small, so we could meet a lot, work together, and we did a lot of Team Sealed pool testing. We also had a lot of help from the Maltese players to help tune our decks. It was a joint effort by the Maltese community. We had a lot of players playtesting decks and feeding information back to the team."
 
-![](http://media.wizards.com/2015/events/2015wmc/malta_playing.jpg)  
+![](https://i.ormos.uk/70/93/70936eaa7ad9d6097969a4769f1dc76d4e1bd5ddd4cff142cc219fdcd0ee78a7.jpg)\
 *Team Malta has been squaring off against some difficult teams today, but no matter the outcome, they're just happy to be here.*
 
 I caught up with Team Malta after Round 3.

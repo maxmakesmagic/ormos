@@ -92,7 +92,7 @@ You can see why I made the comparison! At first blush it sounds a lot like [Ink-
 
 These changes are huge. A game-breaking card in the Ink-Treader arsenal like [Threaten](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Threaten) does absolutely nothing now. On the other hand, a basic card like [Titan's Strength](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titan%27s+Strength) gives all your creatures and only your creatures +3/+1, and lets you Scry 1 as many times as you have creatures, all for the low cost of a single red mana. I just saw a bunch of you sit up and take notice. This isn't worse than Ink-Treader, this is completely different!
 
-![](http://media.wizards.com/2015/images/daily/c4rd4rt_mp9vR4xNwb.jpg)
+![](https://i.ormos.uk/bb/11/bb1129e773ceeae680c1f3418f0526f36ee231a8edea556115699f43dff9cda0.jpg)
 
 Zada, Hedron Grinder | Art by [Chris Rallis](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Chris+Rallis%22%5D)
 
@@ -116,7 +116,7 @@ These are the cards you use to buff your creatures. Whether you are using these 
 
 *[Hunter's Prowess](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunter%27s+Prowess)*—Bigger creatures, trample, and pretty much as many cards as you want? I know it costs five mana. I know it's a sorcery. Do you realize how many cards you are going to draw?
 
-![](http://media.wizards.com/2015/images/daily/cardart_BNG_Hunters-Prowess.jpg)
+![](https://i.ormos.uk/b5/6a/b56ad9190ca0eadf27337bcb8e3afc0e78fde31f5b53b952f7fd9fc7ef9052f7.jpg)
 
 [Hunter's Prowess](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunter%27s+Prowess) | Art by [Greg Staples](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Greg+Staples%22%5D)
 

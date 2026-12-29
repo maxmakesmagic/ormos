@@ -78,7 +78,7 @@ render_recovery:
 ---
 The *Khans of Tarkir* block was codenamed "*Huey*", "*Dewey*" and "*Louie*" after Donald Duck's three nephews. It proved to be a poor choice of codenames as having three rhyming codenames that is each spelled differently was very problematic. (Note that we have both "*Tears*" & "*Fears*" and "*Lock*" & "*Stock*" coming up so we haven't quite gotten all the way through this mistake yet.) In addition, while there is an actual order to their names as it's presented in the comics and cartoons, not enough Wizards of the Coast employees knew the order, so people were constantly mixing it up. Once again, the rhyming names didn't help.
 
-![](http://media.wizards.com/2015/images/daily/HueyDeweyandLouie.jpg)
+![](https://i.ormos.uk/67/ed/67ed76064205d5be32f1dcdb4bb8eabb3ac47abe63318fd603f0457049d4a9f0.jpg)
 
 It turns out the naming convention had one other by-product. You see, occasionally in the comics an artist would accidentally draw four ducks instead of three, and numerous comics got printed with this mistake. It happened enough times that they actually named the fourth duck, Phooey Duck. So when the codenames became public, I got a lot of jokes from Huey, Dewy & Louie fans about where was the fourth set? Where was "*Phooey*"? Little did the people making that joke realize there was a "*Phooey*." It was a real set that, for a little while, looked like it was going to get made.
 
@@ -90,7 +90,7 @@ Today's column is all about "*Phooey*," the *Khans of Tarkir* set that no one ou
 
 Our story actually starts during the design of *Onslaught* (in the summer 0f 2000). I was helping out the design team try to find a major mechanic for the set when I was approached by a member of the rules team. You see, back in the day, there was a number of people who would meet on a regular basis to hammer out different rules issues. One of their jobs was to take troublesome cards from the past and figure out how to make them actually work within the modern rules. Two cards were particularly thorny:
 
-![](http://media.wizards.com/2015/images/daily/cardart_IllusionaryMask.jpg)
+![](https://i.ormos.uk/43/dc/43dcb861e9bee0fab4bcb34f592a17b95a7adf28198c07c5fea032cdaa2f7e1f.jpg)
 
 [Illusionary Mask](https://web.archive.org/web/20150511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusionary+Mask) | Art by [Amy Weber](https://web.archive.org/web/20150511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Amy%20Weber%22%5d)
 
@@ -104,7 +104,7 @@ Not only was this process aggravating for the other player, they had the additio
 
 The rules team spent a long time trying to crack this problem, and then one day found the perfect solution. What if the game just defined the stats of a face-down creature? If all of them were the same, you didn't have to know what was on the other side to figure out game state situations. The rules team then realized that this new rules technology would enable an entirely new mechanic. Imagine cards that you played face-down from your hand, and then you could later pay mana to turn them face-up. If this was a whole mechanic, the opponent wouldn't even know which creature you had until it turned face-up.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Morph.jpg)
+![](https://i.ormos.uk/1e/18/1e18d2e149c92295940829a1fc2f57771c74714d911caecb27e454435e44bd46.jpg)
 
 Art by [Raymond Swanland](https://web.archive.org/web/20150511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raymond%20Swanland%22%5d)
 
@@ -118,7 +118,7 @@ Flash forward over a decade later. The exploratory design team had been working
 
 Erik spent some time looking at how morph had been done developmentally in *Onslaught* block and then how it was done in *Time Spiral* block. He felt there was probably a way to make it work. His big question was did we want to use morph or did we want to make a new mechanic that was very similar but instead of three mana to cast the 2/2 face-down creature it cost two mana. We nicknamed that mechanic "borph" as in "bear morph" because Bears (or [Grizzly Bears](https://web.archive.org/web/20150511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=4300)) are slang for a vanilla 2/2. "I'm about to start design," I asked Erik, "Should I be using morph or borph?" Erik said morph.
 
-![](http://media.wizards.com/2015/images/daily/cardart_GrizzlyBears.jpg)
+![](https://i.ormos.uk/e7/e2/e7e27a44ca3c626f3244529428dec9a58f3ed72e17f7d7ae380abf4dacf1c6af.jpg)
 
 [Grizzly Bears](https://web.archive.org/web/20150511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=4300) | Art by [Zina Saunders](https://web.archive.org/web/20150511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zina%20Saunders%22%5d)
 
@@ -132,7 +132,7 @@ Things were going great…until I had another conversation with Erik. Now rememb
 
 As a quick aside before continuing: The act of creating *Magic* is an ongoing process that we keep refining. Design having to make decisions that will affect development long before development has had any time to think about the issue is a problem that we've spent a lot of time working on. This event was a wake-up call that we had to re-evaluate how we were doing some things—much of which we have, so there's a happy ending long-term.
 
-![](http://media.wizards.com/2015/images/daily/cardart_HordeAmbusher.jpg)
+![](https://i.ormos.uk/07/f9/07f910e616c7f771514e70e1f1763bb6e4edc328241d018d5e7f6be7a82a6956.jpg)
 
 [Horde Ambusher](https://web.archive.org/web/20150511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horde+Ambusher) | Art by [Tyler Jacobson](https://web.archive.org/web/20150511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler%20Jacobson%22%5d)
 
@@ -194,7 +194,7 @@ One of the goals of *Khans of Tarkir* design was to capture the essence of a war
 
 Yes, more creatures were attacking, but the most common result was a face-down 2/2 running into another face-down 2/2 and both being destroyed. While creature combat was up, it was more monotonous.
 
-![](http://media.wizards.com/2015/images/daily/Battlefield_of_Morph.jpg)
+![](https://i.ormos.uk/e7/24/e724f6114a146958154f460bf696a02b186f7c6be1d0826f7b478beb17ded34d.png)
 
 * * *
 
@@ -210,7 +210,7 @@ I said I wanted to go back to "*Huey*" and Erik agreed it was the right call. Al
 
 It's interesting to look back at the "*Phooey*" experiment with hindsight. At the time, it was very stressful for me, but I believe *Khans of Tarkir* was better for us having done it. Sometimes the best way to understand something is to take it away and experience life without it. Playing "*Phooey*" helped me have a better sense about what I valued most in "*Huey*".
 
-![](http://media.wizards.com/2015/images/daily/Key_Art_Khans1.jpg)
+![](https://i.ormos.uk/98/fa/98fa34111dc03f174a3541e917363a4812b1ae5d84b7f92792e4f1e2ed70f916.jpg)
 
 Art by [Jason Chan](https://web.archive.org/web/20150511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Chan%22%5d)
 

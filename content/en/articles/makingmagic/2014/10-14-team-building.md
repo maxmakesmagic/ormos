@@ -90,13 +90,13 @@ Welcome everyone to Multiplayer Week. This week, we're going to be talking about
 
 Before I begin today, I realized that I was not being a team player and completely forgot to write about my *Khans of Tarkir* design team back during my preview articles, so I want to quickly rectify that today. (Okay, I might not be that quick about it.) The delay in me catching it is due to the fact that I write so many weeks ahead of time now, so my articles can be translated into other languages.
 
-![](http://media.wizards.com/2014/images/daily/ktkdesigner_rosewater.jpg)
+![](https://i.ormos.uk/91/f4/91f478f7bb28eeafb66eb28f35829ea1e456af8c40632a492634db6d0e3d57e6.jpg)
 
 **Mark Rosewater (lead)**
 
 As I've written [more than 600 columns](https://web.archive.org/web/20221025200603/https://magic.wizards.com/en/articles/archive/116841), recorded [more than 150 podcasts](/en/articles/media/undated/podcasts-media-articles), and have written the equivalent of *War and Peace* [on my blog](http://markrosewater.tumblr.com/), I'm not sure what more there is to say about myself. *Khans of Tarkir* is the eighteenth set I've led the design for and I'm a huge fan of time travel stories.
 
-![](http://media.wizards.com/2014/images/daily/ktkdesigner_gottlieb.jpg)
+![](https://i.ormos.uk/05/3f/053fc375d1a2e32ac4d14093bd96fe689e28dfc28916a3fcd4f93d8ad7c703eb.jpg)
 
 **Mark Gottlieb**
 
@@ -104,7 +104,7 @@ Several years back, Aaron Forsythe came to me and told me that he would like to 
 
 Mark has been on many design teams and has blossomed into one of my best designers. Also, he realized the folly of his ways and stopped being the rules manager, so he officially ceased being my archnemesis. He has a great mind for design and was a wonderful addition to the team. Mark was officially on the *Khans of Tarkir* design team because I wanted him to lead the design of "Louie," the large spring set for 2015, and we felt it would be best if he was involved in the block at the beginning because his set and my set…well, you'll see.
 
-![](http://media.wizards.com/2014/images/daily/ktkdesigner_hill.jpg)
+![](https://i.ormos.uk/84/d7/84d7c39b72ff8b969c402c2e5b61bf4739fefb766b7ad21c881518d3386e66c1.jpg)
 
 **Zac Hill**
 
@@ -112,7 +112,7 @@ Every design team has a development representative to ensure it's making things 
 
 Zac has since left Wizards to go do other awesome things. In fact, he left during the design of the set, which will come up in a second. I was sad to see Zac go because I enjoyed working with him and always felt his touch on any project he worked on. I was happy for Zac, though, because I know he is going to do many great things. Best of luck in the outside world.
 
-![](http://media.wizards.com/2014/images/daily/ktkdesigner_lee.jpg)
+![](https://i.ormos.uk/98/20/9820534480f32597daf45eb5d4d13e0b708dd7fb1e44d5cdf243617b8a3d854b.jpg)
 
 **Adam Lee**
 
@@ -120,7 +120,7 @@ Every design team, well every large set that starts a block, has a creative-team
 
 This was the first design team where I got to work directly with Adam, and he was an absolute pleasure to work with. Because we were carving out new creative space in many of our early design teams, Adam played a key role in helping figure out what the factions were and how they both fit together and made sense in the story we were telling. If you're enjoying the flavor of *Khans of Tarkir* and enjoy how the design intermingles with all the clans, Adam had a big hand in making that all happen.
 
-![](http://media.wizards.com/2014/images/daily/ktkdesigner_main.jpg)
+![](https://i.ormos.uk/71/dd/71ddf0a3128bd66d0a84750f636865e19d7da6911aede9fe1412ce83f8bf2f5f.jpg)
 
 **Shawn Main**
 
@@ -128,19 +128,19 @@ On every design team I run, I have what is called a strong second. That person's
 
 For those unaware (although I talk about this every time I introduce Shawn), he was the runner-up in the second [Great Designer Search](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2). For that event, each finalist had to build a world. Shawn created what I thought was the most difficult world to execute in the Top 8, but I liked his attitude so I wanted to see what he could do. Shawn impressed me at every turn and that led to him getting an internship, which would later pan out into a fulltime design job. These last few years have done nothing but prove the potential that I saw in Shawn. You all have seen *Conspiracy*, a set that Shawn both created the concept for and led the design of, and next summer you'll see the next thing Shawn's been up to. Obviously, he was a great addition to the design team.
 
-![](http://media.wizards.com/2014/images/daily/ktkdesigner_moreno.jpg)
+![](https://i.ormos.uk/ff/0e/ff0e3ad17b888f6b653e3186987f4c91ff466c25a2ce7adb9a9d96365f57aba8.jpg)
 
 **Billy Moreno**
 
 So partway through the design, Zac left Wizards of the Coast. That meant I needed a new development representative. What I got was something entirely different. Yes, Billy was a good dev rep, but he also proved to be quite the designer, contributing a lot of cards and ideas to the file. Billy has endless enthusiasm and a lot of talent and was yet another big boon to the design team. Unfortunately, like Zac, Billy has left Wizards to do other things. I like to think once you've been the development representative for *Khans of Tarkir* design, you have to move on because you've reached the apex of what the job had to offer.
 
-![](http://media.wizards.com/2014/images/daily/ktkdesigner_nagle.jpg)
+![](https://i.ormos.uk/ea/ee/eaee1f23e9b7f837dcfa96f71baa72554cb015e28d597ebac5024e886df2e708.jpg)
 
 **Ken Nagle**
 
 It's still odd to me that Ken is the veteran of my design team. (Okay, technically Gottlieb has worked here longer, but not as a designer.) Ken was placed on the design team with a very specific and challenging mission—designing *Fate Reforged*. Usually, the small set is the easiest of the designs, but *Fate Reforged* is no ordinary small set. The entire block was built around a draft structure where two different drafts both hinge on *Fate Reforged*. This means the set has to act differently when drafted with the first set and the third set, yet the cards have to stay the same. But if anyone was up to the challenge, I knew it was Ken. Obviously, Ken delivered like he always does during *Khans of Tarkir* design. (*Fate Reforged*, too, but I'll talk more about that during *Fate Reforged*'s preview weeks.)
 
-![](http://media.wizards.com/2014/images/daily/ktkdesigner_fleischer.jpg)
+![](https://i.ormos.uk/e7/68/e76854ff9ac3aa380f2cdc755183b2531650fd019de171b6c74a67464b889b0c.jpg)
 
 **Ethan Fleischer**
 
@@ -170,7 +170,7 @@ Congregate also shows a push from design into thinking about multiplayer through
 
 **The Teammate Cycle (*Unglued*)**
 
-![](http://media.wizards.com/2014/images/daily/cardcycle_teammates.jpg)
+![](https://i.ormos.uk/5a/b5/5ab56e01045eef33025e306902c2573c5fc9b2d395e14b07c3987e859b80b570.jpg)
 
 *Get a Life, Checks & Balances, Organ Harvest, Ricochet, Team Spirit*
 

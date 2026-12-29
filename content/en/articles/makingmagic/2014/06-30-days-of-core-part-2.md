@@ -98,7 +98,7 @@ You've Got to Be Duel To Be Kind
 
 The next aspect of *Magic 2015* to talk about concerns a different but related product coming out this summer, *Magic 2015*—*Duels of the Planeswalkers*. For those who have never played the popular *Duels of the Planeswalkers* games, it is our digital expression of *Magic*—on various consoles, tablets, and PC—that serves as an entry point that helps teach some of the basic principles of *Magic*, using AI tutorials and single-player campaigns..
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/afvqwhtqoq_art1.jpg)
+![](https://i.ormos.uk/81/8a/818a9ff0876d1c5dc8a82472f1bfd2f635fb3c590c47c3587c03479b9db224f0.jpg)
 
 One of the things we try to do each year is to create a certain amount of overlap between the core set and that year's edition of *Duels of the Planeswalkers*. Each year, we've gotten a bit more adventurous with how much overlap we can create between the two games. The trend did not stop for *Magic 2015*. This overlap was done in three ways:
 
@@ -136,7 +136,7 @@ Part of the campaign setting of Duels of the Planeswalker is that you travel to 
 
 The core set normally is a hodge-podge of different worlds (as opposed to a block, where the cards are all set in a single unified world) but for *Magic 2015*, the design team wanted to put more focus on the five worlds featured in *Duels of the Planeswalkers*. While this led to a lot of small choices, it also led to one high-profile mythic rare cycle, known as the Souls.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/en_afvqwhtqoq_souls.jpg)
+![](https://i.ormos.uk/91/a6/91a6f533e18c72a5b1d001e94b4f04edf350fa56cdbfb7b1998b7a8745639fa0.jpg)
 
 The Souls are a six-card cycle (I'll explain in a second how), where each card embodies one of the five worlds from *Magic 2015*—*Duels of the Planeswalkers*, plus an additional one. Originally, there was just going to be a five-card cycle, but the design team figured out it could also make an artifact Soul, and made it for New Phyrexia. For a while, the team was contemplating making the red soul the Soul of Tarkir, the setting of the next block, but it was decided instead to use it to represent Shandalar. The souls are all six-mana 6/6 Avatars that have a creature keyword, an activated ability, and a second activated ability that can be used once out of your graveyard (the creature exiles itself to use it).
 
@@ -178,7 +178,7 @@ The first *Magic* expansion, *Arabian Nights*, included this little guy:
 
 In multicolor sets, ally-colored cards do the trick, but the core set doesn't tend to have multicolor cards (although *Magic 2015* does happen to have two), so that means the design team has to try other approaches. [Kird Ape](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape) manages to be a monocolored card that flavorfully connects to an ally color. Inspired by [Kird Ape](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape), the design team of *Magic 2013* (led by Doug Beyer) made an uncommon cycle of "[Kird Ape](https://web.archive.org/web/20140630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape)" creatures. The *Magic 2015* design team decided it was time to do the inverted cycle—that is, instead of going around the mana circle counterclockwise, it goes clockwise—for example, instead of the red creature caring about having a Swamp on the battlefield, it cares about having a Forest.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/en_afvqwhtqoq_kirds.jpg)
+![](https://i.ormos.uk/cb/bd/cbbd4984a351a13672d13f09601ff94c63b17b8cfc4faf73458296b9d9160a59.jpg)
 
 **Monocolor Cycle**
 
@@ -204,7 +204,7 @@ I'm not sure if this counts as a design thing, but it's a big enough element of 
 
 Okay, this is another non-design-related issue but it's cool enough to also warrant a mention. *Magic* has been going through a growth spurt over the last few years, and one of the big benefits is the addition of a new Pro Tour that will coincide with the summer release. So yes, this means that later this summer, we'll be getting a fourth Pro Tour, focusing on *Magic 2015*.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/mm20140630_m15pt.jpg)
+![](https://i.ormos.uk/0b/7a/0b7a272f2272aa5481ec6073fc8254c0f361810046cd4990faf9b104bc38fd61.jpg)
 
 "So Little To Do, So Much Time. Wait, Stop! Reverse That!"
 

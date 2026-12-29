@@ -76,7 +76,7 @@ render_recovery:
 ---
 When the words "two-card combo" come up, it's usually in a bad light. Combinations such as [Leyline of the Void](https://web.archive.org/web/20150212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+the+Void) and [Helm of Obedience](https://web.archive.org/web/20150212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helm+of+Obedience), [Painter's Servant](https://web.archive.org/web/20150212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Painter%27s+Servant) and [Grindstone](https://web.archive.org/web/20150212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grindstone), or the winning duo at [Pro Tour *Fate Reforged*](/en/articles/event-coverage/undated/pro-tour-fate-reforged) last weekend of [Deceiver Exarch](https://web.archive.org/web/20150212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch) and [Splinter Twin](https://web.archive.org/web/20150212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) end games immediately.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DeceiverExarch.jpg)
+![](https://i.ormos.uk/da/d3/dad35b04b8105c416ede7b4349baed4792a73eb8ec0ceb051d89a7023233a28c.jpg)
 
 [Deceiver Exarch](https://web.archive.org/web/20150212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch) | Art by [Izzy](https://web.archive.org/web/20150212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&&method=visual&&action=advanced&&artist=[%22Izzy%22])
 

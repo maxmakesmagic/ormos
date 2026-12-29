@@ -80,7 +80,7 @@ render_recovery:
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/HbIRKnolAs.jpg)
+![](https://i.ormos.uk/9a/00/9a00f8781c6c34f51c89ada01ceec76430ac898fa29c45f7cdf02a51f0f68a50.jpg)
 
 It was absolutely intentional. One of the things we're always on the lookout for is synergy between different products. When Gavin Verhey and his team were designing *Commander (2017 Edition)*, they realized early on that they were interested in making tribal decks, so they looked around to figure out which popular tribes were missing something, especially a good commander.
 
@@ -88,7 +88,7 @@ Vampires had an interesting Commander problem. On Innistrad, Vampires are black 
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/GLnPRoGtD1.jpg)
+![](https://i.ormos.uk/5c/0a/5c0ab9d7d33045417fe620a59a2d5a5256f8edd4a9286853ccd2652c63d802d2.jpg)
 
 It was the exact opposite, actually. One of the things we like to do is "swing the pendulum" and give back-to-back *Magic* sets very different feels. That way if players don't like a particular setting, they don't have to wait long for something different. In fact, one of the big reasons for *Magic*'s success and the thing, I believe, that most contributes to why our average player plays for so long is the flux built into the game. You don't get tired of *Magic* because it's constantly changing.
 
@@ -96,7 +96,7 @@ We knew that *Amonkhet* block was going to have a more serious tone, one where w
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/nz25RaXqzW.jpg)
+![](https://i.ormos.uk/0c/eb/0ceb4ea31587e4b6ae4f460df4919854a16a9125a9cf6d682d21a0056ff93cbf.jpg)
 
 [Jace, Cunning Castaway](https://web.archive.org/web/20171016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Cunning+Castaway)'s ultimate creates a token that's a copy of himself. Normally, we make token cards for all of our tokens. Why didn't we make one for Jace's copies? The answer is we normally don't make token cards for tokens that are copies of the card that creates them. For example, there was no token copy for *Return to Ravnica*'s [Pack Rat](https://web.archive.org/web/20171016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat).
 
@@ -108,13 +108,13 @@ Is this a rule we should change? I'm curious to hear what all of you think about
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/BbQgKxhDGw.jpg)
+![](https://i.ormos.uk/2f/e9/2fe9f3850bde1196bd1db42ba7c5117b3961996f01b255de7c089356d83c0769.jpg)
 
 Double-faced cards ("flip" cards are technically something we did in *Champions of Kamigawa* block where the card could flip upside down and change into a different form; it was the precursor to double-faced cards) are an *Ixalan* block thing and not just an *Ixalan* set thing, so yes, there will be double-faced cards in *Rivals of Ixalan*. Will they be exactly the same? You'll have to wait and see.
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/NuH4fQR1Oc.jpg)
+![](https://i.ormos.uk/b7/18/b7185ac7137bcd19fc611860a7dfa7fbf5d0413a34e6664cc5613b3b86f5d78c.jpg)
 
 There was actually a big argument about whether or not we should introduce "Dinosaur" as a new creature type. With huge dramatic license, here's my take on the argument (note that I was the loudest advocate for the pro side):
 
@@ -166,13 +166,13 @@ Obviously in the end, the Dinosaur side won. It was the much bigger side, by the
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/SrmWUJRPH6.jpg)
+![](https://i.ormos.uk/8d/e8/8de8f58b47ed9c4ed97fde6d6bc120f226964c588569c46eb29ff025ef1614f8.jpg)
 
 There's no current plan to do that. We made planeswalkers legendary to consolidate two rules that were similar but slightly different (the planeswalker uniqueness rule and the legendary supertype rule). Making non-legendary planeswalkers would confuse players as the card type wouldn't play consistently the same and would create flavor dissonance as planeswalking is a special and super-rare thing. We're not interested in generic no-name Planeswalkers.
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/8EGlLeICyl.jpg)
+![](https://i.ormos.uk/0a/9e/0a9e3f98536e793d609d314468f31ca3ba997c63903d26ca96e1194f5061e56b.jpg)
 
 Usually when we design to a new mechanic (and yes, technically transform is not new, but this style of double-faced cards is new), the rule is to not limit what we design and just see where the cards end up. If the mechanic lends itself well to common, we'll end up making some common designs. If it leans more rare, we'll end up making more rare cards. The idea is to let the mechanic's design space lead the designs.
 
@@ -184,13 +184,13 @@ So, the front is complex and the back is splashy. Both individually push up the 
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/UgsUgaf7Op.jpg)
+![](https://i.ormos.uk/27/69/2769f980a3dce09b3303056765f0c859ff3ddc416053ec6f2e67947a35bbaf91.jpg)
 
 It was definitely something we were watching out for. The big difference we drew was where the source of conflict came from. On Zendikar, the conflicts are mostly people against environment. The world is dangerous and the inhabitants are trying to do whatever it is they're trying to do without being killed by the world. On Ixalan, the conflicts are mostly people against people (and when I say "people" in *Magic*, I mean all the various sapient creatures). The land itself is pretty benign. It's a thing to explore, not a thing that you battle against. The two are also playing into different trope space. Zendikar taps into adventure parties and dungeon crawls, things like *Dungeons & Dragons*. Ixalan, in contrast, is playing around with lost world and pirate tropes, stuff pulled from old pulp novels. So, while the two have some similarities, they also have some stark differences.
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/wdBhlVGJl9.jpg)
+![](https://i.ormos.uk/38/fe/38fe94992c0ca0cdd61e27516a50cd9adb17a878da15d0faba24cd963259b4db.jpg)
 
 [Star of Extinction](https://web.archive.org/web/20171016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Star+of+Extinction) is a bleed in red. Normally, we try to limit how much damage red deals to creatures to make toughness mean something. Black, in contrast, is the color that destroys creatures regardless of size. When you start dealing damage of 7 or more, you get to the point where the card essentially functions as if it says "destroy target creature." We like maintaining the difference, as black and red are one of the two-color pairs that most overlap (green and white being the other pair) and, thus, need more mechanical separation.
 
@@ -200,7 +200,7 @@ The other big factor is flavor. One of the places we're mostly like to bend the 
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/1F2am5lhWM.jpg)
+![](https://i.ormos.uk/c7/25/c72539f0853873731ef7aaed44541d8afc8e5aebcb57e1880b85d25e80396447.jpg)
 
 I think the best way to demonstrate the difference is to compare Dinosaurs with Pirates. When you think of Pirates, what do you think of them doing? They can fight and bury treasure and search for treasure and ransack and torture and party and use weapons from cutlasses to cannons. There's just an endless list of Pirate activities. In contrast, what do Dinosaurs do?
 
@@ -216,7 +216,7 @@ Making simple vanilla and French vanilla Dinosaurs was easy. Making Dinosaurs th
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/99BSCmQ1pf.jpg)
+![](https://i.ormos.uk/91/b6/91b6e94c51a584f11d0ba035bbc038aa4124aa437a9a6adf73e655de8cc49676.jpg)
 
 One of the things I've learned making *Magic* over the years is that there are things you never expect until the day you make them. Had you asked me a decade ago if we'd ever make white Zombies, I would've probably said no, but I remember designing *Amonkhet* and it being obvious that they're had to be white mummies.
 
@@ -226,7 +226,7 @@ The one thing I can say is that if *Ixalan* proves to be popular, it will increa
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/U1D6ECFtqR.jpg)
+![](https://i.ormos.uk/51/e0/51e0a49992d16d9268dfda627510418c45c1422c9d6f4638290562a0885bd4cc.jpg)
 
 One of the tricky things about tribal design is that you want to give each tribe its own mechanical feel without having the different tribes appear too similar to one another. As such, we were careful to differentiate between the mechanical execution of the four tribes in *Ixalan*, especially on their lords (creatures that grant one or more abilities or stat boosts to all of a certain creature type or types).
 
@@ -234,7 +234,7 @@ That said, both Pirates and Dinosaurs do have a creature that grants other creat
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/TM6z8sQh3Q.jpg)
+![](https://i.ormos.uk/b3/f2/b3f20cf2bafca779cc8a8f4f1824b6c4fca65fc952a29e2f44971522049a3365.jpg)
 
 When we were making the rules for Vehicles during *Kaladesh*, I brought up what I call the "mount issue." Yes, riding in artificially made Vehicles is a lot of fun, but so too is riding creatures. Someday I knew we'd want to explore the mount mechanical space, so I was curious if we wanted to write the rules for Vehicles such that one day we could use them for Mounts.
 
@@ -242,19 +242,19 @@ The rules manager at the time, Matt Tabak, explained to me it wasn't possible, a
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/EmCShno5yO.jpg)
+![](https://i.ormos.uk/ec/9a/ec9ab69f458473ff9aab72081c16656da3259db6d69eb0910b68e0062c7f4c96.jpg)
 
 The answer is no. The flavor text of [Imperiosaur](https://web.archive.org/web/20171016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370561) and the name of [Muraganda Petroglyphs](https://web.archive.org/web/20171016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muraganda+Petroglyphs) place both cards on the plane of Muraganda. Muraganda is a prehistoric plane in contrast to Ixalan, which is a Meso-American inspired plane with some lost world tropes woven in. Muraganda is filled with prehistoric creatures and fauna and Humans that are probably closer to cave people than civilized folk.
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/LtAG2SDuxx.jpg)
+![](https://i.ormos.uk/27/18/2718fea2240b9193d0ed70cece4428a22bc668ae02c34bbde20965db3c69575a.jpg)
 
 One of the problems we had when making *Dragons of Tarkir* was that whenever we made a creature a little too small, it stopped feeling like a Dragon. We didn't have that problem with Dinosaurs, as there are many iconic smaller Dinosaurs. For example, velociraptors are a major player in popular culture. Dinosaurs also had the advantage that they come in both flying and non-flying forms. (See [last week](/en/articles/makingmagic/2017/10-09-odds-ends-ixalan-part-1) for my discussion on the scientific accuracy of flying Dinosaurs.)
 
 * * *
 
-![](https://media.wizards.com/2017/images/daily/cC4I6DxCuu.jpg)
+![](https://i.ormos.uk/9b/56/9b562092210e6dd29a731b198e43466c6788c06385a3d597210695037a4e681b.jpg)
 
 I've been pleasantly surprised by how much design space there is in double-faced cards. In fact, it's become a running joke that every set has something that could be turned into double-faced cards. So why don't do we do that? A couple reasons:
 

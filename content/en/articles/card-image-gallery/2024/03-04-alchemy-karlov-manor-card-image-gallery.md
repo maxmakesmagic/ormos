@@ -62,7 +62,7 @@ render_recovery: []
 ---
 *Alchemy: Karlov Manor* arrives March 5, 2024, and introduces 30 new cards to *MTG Arena* that are legal in Alchemy, Historic, Timeless, and Brawl formats. Here you can view all the cards in the set.
 
-![Alchemy: Karlov Manor logo](https://media.wizards.com/2024/images/daily/MTGMKM_ALC.jpg) 
+![Alchemy: Karlov Manor logo](https://i.ormos.uk/bb/6a/bb6aa1f930d2be931dd3e868f877f516e907ebecd58d1efb52f317a7c1ef2a60.jpg)
 
 ## *Alchemy: Karlov Manor* Card Image Gallery
 

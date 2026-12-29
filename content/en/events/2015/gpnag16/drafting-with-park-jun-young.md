@@ -61,7 +61,7 @@ render_recovery:
 ---
 Park Jun Young is one of the core members of MTG Mint Card and is most well-known for winning Grand Prix Minneapolis with [Scapeshift](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift). Aside from that accolade, he has three other Grand Prix Top 8s to his name, and is one match win away from his fifth lifetime Grand Prix Top 8. He also recently competed at the World *Magic* Cup in Barcelona as a member on the South Korean team, and continues to be one of the most well-respected players in the region.
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya_D2ParkJunYoungMinneapolis2014.jpg)  
+![](https://i.ormos.uk/4d/98/4d9808d652f5769ce22e2adb2f1ecc7842578545cc17b06d1c5931f748a00778.jpg)\
 *Park Jun Young, Grand Prix Minneapolis 2014 Champion*
 
 After crushing the Sealed Deck portion in Day 1, he went on to run the tables in the first Booster Draft. Currently the sole undefeated player from the initial field of 2656, he needs just a single victory to bump his 12-0 record into 13-0.
@@ -76,7 +76,7 @@ Clearly grasping the brand new Limited format quickly, let's sit down and see ho
 
 [Oblivion Strike](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Strike) was an easy pick over [Isolation Zone](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isolation+Zone) and [Mindmelter](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindmelter), whereas [Gladehart Cavalry](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gladehart+Cavalry) wasn't even up for consideration. Black was immediately unavailable in the next Booster, and Park settled for [Gravity Negator](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravity+Negator), a card that was good on its own and great once you manage to find a colorless mana source. [Thought Hemorrhage](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Hemorrhage) was his choice over [Flayer Drone](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flayer+Drone), while [Hedron Crawler](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Crawler) was his 4th pick, followed by [Cultivator Drone](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cultivator+Drone) and [Seer's Lantern](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seer%27s+Lantern). He certainly had no shortage of colorless mana producers and would seek to find some payoff cards in his second booster.
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya_D2ParkJunYoungDrafting.jpg)
+![](https://i.ormos.uk/2b/39/2b39cf9ecbdb8186371d5592926f792586f3cc039223ec9ddf33849261eb0dee.jpg)
 
 # Pack 2: *Oath of the Gatewatch*
 
@@ -106,7 +106,7 @@ The Blue-Black Devoid deck is characterized by its ability to benefit from color
 
 "The [Mindmelter](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindmelter) didn't table, and that indicates that someone might have also moved into Blue-Black. This is probably why my deck's power level isn't as high.
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya_D2ParkJunYoungDeckbuilding.jpg)
+![](https://i.ormos.uk/54/dd/54ddc1f3534660ba2fad29be2e6cc5ffa0d7e83ea7cc2bfe2e4188823bf2f15a.jpg)
 
 Park made the wise choice of picking up his colorless mana sources quickly, as demonstrated by his picking of [Cultivator Drone](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cultivator+Drone), [Hedron Crawler](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Crawler), [Unknown Shores](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unknown+Shores) and [Holdout Settlement](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Holdout+Settlement) early. Not only does it deprive players to his left precious sources of colorless mana, it would improve his chances to pick up better cards in Pack 2. This move also allows him to make better decisions in Pack 2, where he was able to instantly decide whether or not to draft [Spatial Contortion](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spatial+Contortion).
 
@@ -118,7 +118,7 @@ Park's deck is looking very solid indeed, but he thinks that it is "only so-so".
 
 It all depends on how well he does with his Blue-Black Devoid deck!
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya_D2ParkJunYoungCrushOfTentacles.jpg)  
+![](https://i.ormos.uk/39/df/39dfa6cc40e207e2ba4adf9112f78f11113924d42174c2f51936c499176345a2.jpg)\
 *Park hopes to harness the power of the OCTOPUS!*
 
 <section class="archive-deck" data-deck id="park_jun_youngs_blue-black_devoid">

@@ -108,19 +108,19 @@ For myself, I came up with two words: violating and transgressive. To me, the Ph
 
 This wasn't exactly the same as the vision that lead designer Ken Nagle and lead developer Aaron Forsythe came up with. If I had to guess their two words, I would guess "evil" and "griefer." *Griefer* is a natural one for both of them, as they make no secret of enjoying when they put their opponents through less-than-fun experiences. *Evil* is also a natural one to choose for Phyrexia, even if I might quibble about whether they are evil or just amoral and alien. Either way, they both were very interested in making cards that satisfied my two criteria, so I was not worried. Let's look in detail at a few of them.
 
-![](https://i.ormos.uk/84/94/8494ff0ae4e4ca33bea5f6113fadb8cd7fe7540a7211639395e65883d3052091.jpg) ![](http://media.wizards.com/images/magic/daily/td/ld141_card01b.jpg)
+![](https://i.ormos.uk/84/94/8494ff0ae4e4ca33bea5f6113fadb8cd7fe7540a7211639395e65883d3052091.jpg) ![](https://i.ormos.uk/68/ab/68ab8d93c4ad0dbffb13d3c000562dd04fce77e4f7130e3d5052a91fee711ceb.jpg)
 
 This card came straight out of design, so there isn't much of a development story. The story lives, instead, with the other members of this cycle that are no longer in the set. Ken liked the "good for me, bad for you" angle a lot, and so did we. Unfortunately, it was a little bit ambitious to try to come up with three whole cycles of these. The Exarchs and the Praetors are already in this space, and already used up huge swaths of abilities, and we found that there just were not enough good abilities left to do another cycle. This individual card was one of everyone's favorites, though, so we kept it.
 
 I enjoy this card for its subtlety. The words on this card are fairly pedestrian to me, as I've been playing Limited **Magic** for over ten years. However, the collective effect of many of its triggers over time make it very difficult to race in a fight between two aggressive decks. While playing against this card, I often found myself in disbelief at what had happened to the life totals over a few turns while I wasn't looking. Some cards strike me as being somewhat self-aware about trying to be cool; Suture Priest is just happy to be a workhorse without needing to feel special about itself. That feels just right for a member of a creepy alien hive mind.
 
-![](https://i.ormos.uk/e4/9f/e49fd90764460ef529a6e8cac8c13d9b5786c5e7fc662d4cfb6667f0411b6d98.jpg) ![](http://media.wizards.com/images/magic/daily/td/ld141_card02b.jpg)
+![](https://i.ormos.uk/e4/9f/e49fd90764460ef529a6e8cac8c13d9b5786c5e7fc662d4cfb6667f0411b6d98.jpg) ![](https://i.ormos.uk/31/47/3147fa8f24c100b63080e0fca3956737f0eb4877886f59e49e48245eb04db1b6.jpg)
 
 This card is an obvious reference to enchantments like Oblivion Ring and Journey to Nowhere that temporarily exile an offending permanent. With those other cards, though, if someone is able to remove the enchantment, they get their permanent back. The Phyrexians just aren't that generous, so Exclusion Ritual doesn't let you have it back. They keep it, and they aren't sorry about it. Oh, and you can't cast any more of them.
 
 We've discovered between finishing *New Phyrexia* and now that tons and tons of people misplay this card. They think, due to Oblivion Ring and Journey to Nowhere, that they'll get their card back when they kill the Exclusion Ritual. That just isn't true. I've talked before in this space about how in cases when people misplay cards, it's usually best to make them work the way that people think they do. I still agree with that, but there's a reason that sentence has an adverb in it. I just don't buy that Phyrexia would be willing to give the exiled card back. When someone discovers for the first time that they aren't getting that card back, they usually feel violated, as they were expecting that. I feel like that sudden unpleasant moment of discovery and violation is a perfect meta-expression of what *New Phyrexia* is trying to do, so I don't regret it one bit. We can always make **Magic** cards that work the way people expect, but when it's actually appropriate to violate expectations, I have no qualms with doing so.
 
-![](https://i.ormos.uk/98/48/984829b12e46b02412218d3157d8b1ae929a7c626a421fa583323b991612282e.jpg) ![](http://media.wizards.com/images/magic/daily/td/ld141_card03b.jpg)
+![](https://i.ormos.uk/98/48/984829b12e46b02412218d3157d8b1ae929a7c626a421fa583323b991612282e.jpg) ![](https://i.ormos.uk/fe/1b/fe1bb8ecc3f6f0751b5b3d9a6bf6503a958e35cb4a50fb6667392ebc8dea72b4.jpg)
 
 Ken's original design for Praetor's Grasp had you shuffling the stolen card into your library. This is something that non-silver-bordered **Magic** has never done before, which is, I think, why Ken was so attached to it. There were a few issues with that. One very big issue is that the **Magic** rules deal very poorly with it, by which I mean they don't deal with it at all. Another issue is that practically speaking, if you and I have differently colored sleeves, we're all going to know where that card is at any given time.
 
@@ -128,7 +128,7 @@ The biggest issue to me, though, is that that isn't what Phyrexia would want to 
 
 Eventually, rules problems killed the previous version. When that happened, we came up with this one, which gives you indefinite access to the card you steal. That feels much closer to what a Phyrexian would do to me, as it's just more powerful.
 
-![](https://i.ormos.uk/9e/5c/9e5c1219cd723014ac8a155723861dadb908e479b31b15935d5985cca8c4bd2a.jpg) ![](http://media.wizards.com/images/magic/daily/td/ld141_card04b.jpg)
+![](https://i.ormos.uk/9e/5c/9e5c1219cd723014ac8a155723861dadb908e479b31b15935d5985cca8c4bd2a.jpg) ![](https://i.ormos.uk/10/20/102051afc94febc054357bec13240cd06cbc9f4bef5cb09d8d7be57cd8ff55e3.jpg)
 
 By the time Phyrexian mana was added to the file, the development team was already active. One of the things we asked Ken to produce was a suite of Phyrexian mana cards that could be free and felt transgressive when used as a surprise. Ken's brain was already there, and he produced this "free" Extirpate almost immediately.
 

@@ -129,7 +129,7 @@ We're working on a long-term fix for a future release, but if you find yourself 
 1.  Instead of exiting the game, log out completely and log back in.
 2.  Open your social menu and toggle between offline and online.
 
-![Friends Issue](https://media.wizards.com/2021/images/daily/friends_w283sfd.png)
+![Friends Issue](https://i.ormos.uk/af/4e/af4ea9f4ec7ed5d7aacc3b420079070e53706168c5e2fcce40a5ee3c61100aed.png)
 
 # *Strixhaven: School of Mages* Preorders
 
@@ -137,7 +137,7 @@ We're working on a long-term fix for a future release, but if you find yourself 
 
 The Kasmina 50 *Strixhaven* Packs preorder includes one copy of Kasmina, Enigma Sage and the depth art card style for it, plus an Enigma Sage card sleeve you can use right away before *Strixhaven* launches!
 
-![Enigma Sage card sleeve](https://media.wizards.com/2021/images/daily/enigma_sleeve_jf237fhhwe.png)
+![Enigma Sage card sleeve](https://i.ormos.uk/fb/92/fb925f9a4fc79a99f4770cbe4ed55fa22aa43132f191fa6c48e79fa3f356113f.png)
 
 For the studious ones, the Professor Onyx Mastery Pass preorder includes everything you need to dive into your *Strixhaven* experience:
 
@@ -148,9 +148,9 @@ For the studious ones, the Professor Onyx Mastery Pass preorder includes everyth
 *   1 Professor Onyx card sleeve
 *   1 Codie the Codex Pet
 
-![Professor Onyx card sleeve graphic](https://media.wizards.com/2021/images/daily/onyx_sleeve_few737dshf.png)
+![Professor Onyx card sleeve graphic](https://i.ormos.uk/0e/df/0edfce20e3fffd6f07d716d7a39278b47984ff9018d1e7a591a2d53b21d0e0a5.png)
 
-![Codie the Codex Pet graphic](https://media.wizards.com/2021/images/daily/codie_sdjw37sdhfw.png)
+![Codie the Codex Pet graphic](https://i.ormos.uk/f5/0b/f50ba7e5a021c36be022d5b02877cd1566342e92a9e896c442a6cce85329e0cc.png)
 
 Both the Professor Onyx card sleeve and Codie the Codex Pet are available to use before *Strixhaven* launches on *MTG Arena* April 15.
 
@@ -160,7 +160,7 @@ Related, those familiar with previous preorders may know that to get the preorde
 
 With *Strixhaven: School of Mages* previews underway, you'll soon discover all 63 cards in the Mystical Archive that come in Store and Limited Packs of the set on *MTG Arena*. Here's how they'll look:
 
-![Mystical Archive Swords to Plowshares](https://media.wizards.com/2021/images/daily/swords_to_plowshares_387sfhhew.png)![JP Alt Demonic Tutor](https://media.wizards.com/2021/images/daily/demonic_tutor_jp_jwue737Fwe.png)
+![Mystical Archive Swords to Plowshares](https://media.wizards.com/2021/images/daily/swords_to_plowshares_387sfhhew.png)![JP Alt Demonic Tutor](https://i.ormos.uk/56/34/5634c9e4c22c227646b0019ebc28dc06bf1e967eaf5d72fa9a48fd8c5a212fae.png)
 
 Mystical Archive cards will be legal in Historic (but not Standard), though seven will not join the format due to power-level concerns—this includes [Swords to Plowshares](https://web.archive.org/web/20210324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares) and [Demonic Tutor](https://web.archive.org/web/20210324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Tutor). While we've let the folks previewing cards know whether it will be legal in Historic (and they can share that as part of previewing the card), it's easy to miss those notes in all the excitement.
 
@@ -210,7 +210,7 @@ Here's a rundown of some extra ways to play coming up, in addition to the Ranked
 *   March 27–April 1: Historic Brawl
     *   The Shephard Glee emote will be available.
 
-![Shephard Glee emote](https://media.wizards.com/2021/images/daily/KHM_Sticker_Shepherd%20Glee.gif)
+![Shephard Glee emote](https://i.ormos.uk/c3/12/c31297313e8589a162b4b8fe993e8a696726225d686ea8715871a7cb4ab604fa.gif)
 
 ## Historic Shakeup
 

@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Eight players sat down in the feature match area for this first of the three elimination rounds. We have four matches to cover, so let's get right to it!
 
-![](http://media.wizards.com/2014/events/gpsto14/qf1.jpg)
+![](https://i.ormos.uk/54/04/5404e771ac34ea0a626efb972ac32a7361e1ca2fe422b87badc9d30e6f5a2e47.jpg)
 
 *L-R: Alexander Pasgaard (Jeskai) vs. Thiago Rodrigues (Abzan)*
 
@@ -64,7 +64,7 @@ After intial trades in the second game Rodrigues managed to stick [Courser of Kr
 
 **Alexander Pasgaard 0-2 Thiago Rodrigues**
 
-![](http://media.wizards.com/2014/events/gpsto14/qf2.jpg)
+![](https://i.ormos.uk/4d/f2/4df295ef4138b0d8f53b3bdc063081fafd09a74bcc3f70feac62f44ad2fed5cb.jpg)
 
 *L-R: Giovanni Rosi (Mono-Red) vs. Einar Baldvinsson (Temur)*
 
@@ -72,7 +72,7 @@ A lot of little red creatures easily overwhelmed Baldvinsson in the first game. 
 
 **Giovanni Rosi 1-2 Einar Baldvinsson**
 
-![](http://media.wizards.com/2014/events/gpsto14/qf3.jpg)
+![](https://i.ormos.uk/e7/28/e72883cad148a3b3743f4d08877070571fc7b3422d70add05d8b68bdcbc10c61.jpg)
 
 *L-R: Matteo Cirigliano (G/B Enchantress) vs. Matej Zatlkaj (Jeskai)*
 
@@ -84,7 +84,7 @@ Zatlkaj's early [Seeker of the Way](https://web.archive.org/web/20141026000000/h
 
 **Matteo Cirigliano 1-2 Matej Zatlkaj**
 
-![](http://media.wizards.com/2014/events/gpsto14/qf4.jpg)
+![](https://i.ormos.uk/7d/cd/7dcdba186f810d346689987c9aebf83741879989e92ff0c231733fe1abb58b2a.jpg)
 
 *L-R: Christian Seibold (Sultai) vs. Lukas Blohon (G/B Enchantress)*
 

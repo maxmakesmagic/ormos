@@ -197,12 +197,12 @@ Thompson, piloting Temur Energy, defeated Abzan Tokens and Mardu Vehicles on his
 
 In game one, Thompson couldn't develop enough of a board through Tomajko's countermagic, and Tomajko finished a fairly fast game with three [Torrential Gearhulk](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk)s. In game two, Tomajko was stuck on four lands late into the game, and while he dealt with Thompson's early threats his mana shortage eventually caught up with him and he lost to a pair of [Rogue Refiner](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rogue+Refiner)s and thopters. Tomajko took game three by landing a copy of [The Scarab God](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God) with [Disallow](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disallow) back-up and a [Torrential Gearhulk](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk) in his graveyard.
 
-![](https://media.wizards.com/2017/events/2017natus/national-champion.jpg)  
+![](https://i.ormos.uk/18/ba/18ba895d900dc90e07c0da183f906be06d5a8d1beee8655d6f00956f0441b4e3.jpg)\
 *Oliver Tomajko is the U.S. National Champion!*
 
 # The Stage is Set for the World *Magic* Cup
 
 U.S. Nationals have wound to a close, and the team for the World *Magic* Cup has been set. This December in France, U.S. National Champion Oliver Tomajko, alongside Gerry Thompson and team captain Reid Duke, will represent the United States in the World *Magic* Cup.
 
-![](https://media.wizards.com/2017/events/2017natus/team_usa.jpg)  
+![](https://i.ormos.uk/22/a1/22a13bd11dcab13357ee10a461ce8635f908973171acfd767f94610a02b1a21b.jpg)\
 *Congratulations to all of this weekend's players, and good luck to the US National Team!*

@@ -83,7 +83,7 @@ render_recovery:
 ---
 Phyrexian-mana cards let you do some funky things with your mana. When you only have a handful of cards that require mana of a specific color, you can safely splash in ways you ordinarily wouldn't.
 
-![](http://media.wizards.com/images/magic/daily/li/li144_pMana.jpg)  
+![](https://i.ormos.uk/d6/01/d6012f04c0b423082fee8d2018be28560639b98108b5a780c01cc24ce610e406.jpg)
 
 I did a draft last week where my first six picks were [Porcelain Legionnaire](https://web.archive.org/web/20110524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Porcelain+Legionnaire), [Artillerize](https://web.archive.org/web/20110524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artillerize), [Spined Thopter](https://web.archive.org/web/20110524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spined+Thopter), [Whipflare](https://web.archive.org/web/20110524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whipflare), [Vault Skirge](https://web.archive.org/web/20110524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge), and another [Vault Skirge](https://web.archive.org/web/20110524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge). Six cards into the draft I only had two cards that required colored mana. These cards were both red, they required only a single red mana to be cast, and they were both quite good in the late game. (I should mention that it's possible I am dramatically overvaluing [Whipflare](https://web.archive.org/web/20110524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whipflare), as there are a lot of decks that rely purely on artifacts to fill out the low end of their curves.)
 
@@ -146,7 +146,7 @@ Then click here!
 
 I didn't mean to go into white this draft, but, even though I was solidly in red-black going into pack 3, there were a couple of picks where I had no choice but to take [Glint Hawk Idol](https://web.archive.org/web/20110524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint+Hawk+Idol)s. Once the idols were in my deck, however, I had little reason not to run them as I had quite a few artifacts to trigger them, and I was in a position where I could easily stick some [Plains](https://web.archive.org/web/20110524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) into my otherwise completely red-black deck.
 
-![](http://media.wizards.com/images/magic/daily/li/li144_glintHawk.jpg)  
+![](https://i.ormos.uk/64/7b/647b00dea5d8c3f5ea9c5d08ace24a5760d3419ad6afa44d94bb61b30781a560.jpg)
 
 It's definitely easier to go three colors now that we have a pack of *New Phyrexia* to work with. If you set yourself up to be incredibly open going into pack 2 (by filling your deck up with artifacts and Phyrexian-mana cards) then you could easily end up with only a handful of colored cards going into pack 3. When you finally open up your *Scars of Mirrodin* pack you will be able to grab any bombs that you are fortunate enough to open, as well as any top-notch removal spells, like [Arrest](https://web.archive.org/web/20110524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest), that you get a peek at.
 
@@ -154,13 +154,13 @@ Minimizing Risks
 
 If you have two- and three-drop creatures in three different colors, you are going to get yourself into a lot of trouble. Sure, there will be games when you open with a [Forest](https://web.archive.org/web/20110524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), a [Plains](https://web.archive.org/web/20110524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains), and a [Swamp](https://web.archive.org/web/20110524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) and you can magically cast all of your spells, but unless you have some serious fixing, you are going to want to keep your early-game cards confined to one or two colors and spread out your late-game spells between the rest of your colors as the situation calls for it.
 
-![](http://media.wizards.com/images/magic/daily/li/li144_spread.jpg)  
+![](https://i.ormos.uk/95/9d/959d7087ee4bc88c8c0a99c155bd919b07c52e3fccf6a5ec2463d280c02d6cb0.jpg)
 
 If you can't cast your cheap creatures early, you will fall behind because your opponent is developing his or her board at a faster rate than you are. Worse, you will be forced to further jeopardize your position as you use multi-purpose removal spells on reasonable, but not too impressive, creatures that you would have otherwise traded with in combat. You will also be forced to spend time in the middle or late stages of the game deploying the cheap creatures that were rotting away in your hand early, thus leaving you without the opportunity to cast (or bluff) instant-speed removal spells that could break up your opponent's biggest turns.
 
 One of the most exciting things about the Phyrexian-mana cards in *New Phyrexia* is that it's now possible to have a high-quality early game that is completely colorless. So even if you're missing your "main color" for the first few turns of the game, you probably won't have to miss a beat.
 
-![](http://media.wizards.com/images/magic/daily/li/li144_gameState.jpg)  
+![](https://i.ormos.uk/96/7e/967e26d9be4c1eb23508a54aa8c5ee6662bebc539e047fad24d3a1fab76713e3.jpg)
 
 There are plenty of situations where being unable to cast your removal spell, or your bomb, until late in the game will actually be a blessing in disguise. It will frequently seem like you "have to" use your removal spell right now to press a marginal advantage, or to avoid falling a little bit behind. While there are certainly times when it is correct to [Spread the Sickness](https://web.archive.org/web/20110524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spread+the+Sickness) your opponent's [Tangle Mantis](https://web.archive.org/web/20110524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Mantis), if you make this play you will frequently find yourself on the wrong end of a very, very mad [Steel Hellkite](https://web.archive.org/web/20110524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Hellkite) only a few turns later. While it is certainly preferable to at least have the option to cast all of your spells as quickly as possible, patience (even if it's forced upon you) is typically rewarded.
 
@@ -172,7 +172,7 @@ All this means that while it would be pretty dodgy to try to put together a thre
 
 When your early game doesn't suffer in any significant way because of the addition of an additional color, your late game improves dramatically, so you have a pretty clear decision on your hands. If you draft a deck with a strong early game and a very real late-game plan, then you are going to be able to pick up quite a few wins, even against decks that contain much stronger collections of individual cards.
 
-![](http://media.wizards.com/images/magic/daily/li/li144_artillerize.jpg)  
+![](https://i.ormos.uk/23/9d/239d94f33a37efc64ff3e77dcb1b9840e2a133fd5cc74b35085d91230bea566a.jpg)
 
 While I definitely had to scrape the bottom of the barrel a little bit with the three-color beatdown deck that I drafted last weekend, I had a very clear plan, some strong cards, and some very strong ways to close out the game (for my deck). No, [Concussive Bolt](https://web.archive.org/web/20110524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Concussive+Bolt) isn't very good in most decks – but it's a pretty excellent finisher when you have an artifact heavy deck with a very low curve that also happens to sport an [Artillerize](https://web.archive.org/web/20110524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artillerize) and a [Necrogen Censer](https://web.archive.org/web/20110524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necrogen+Censer).
 

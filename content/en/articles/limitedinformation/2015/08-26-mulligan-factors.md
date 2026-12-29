@@ -81,7 +81,7 @@ Let's use some examples from Adam's latest draft to guide us.
 
 First, here is the deck that he drafted, which we are using for all three of our examples:
 
-![](http://media.wizards.com/2015/images/daily/LI20150826_RD-Draft-Deck.png)
+![](https://i.ormos.uk/bd/21/bd21178cca6c4df20fe79dc2103f81f4a3c323b85e33e2817bc0849cfb49a8af.png)
 
 As we can see, Adam has put together a nice one here. The deck looks solid, and I'd be happy to take it to battle. It's not bad at all, for a guy who started drafting less than a year ago!
 
@@ -89,7 +89,7 @@ As we can see, Adam has put together a nice one here. The deck looks solid, and 
 
 Let's look at his first mulligan decision.
 
-![](http://media.wizards.com/2015/images/daily/LI20150826_Hand-1.png)
+![](https://i.ormos.uk/7b/2c/7b2cb2ea6394db24b4140c3376e40c710c3f2142d9e8c8fd23f753d47de21620.png)
 
 Adam is on the play here, versus an unknown deck.
 
@@ -99,7 +99,7 @@ The real question that comes to mind for me is this: What cards do I actually wa
 
 As an exercise, I've made a list of the remaining cards in the deck, and divided them into two groups. The first group, on the left, is the group of cards that we would be happy to draw in the first two turns of the game. The second group, which is on the right side, are cards we'd rather not see in those first two draw steps.
 
-![](http://media.wizards.com/2015/images/daily/LI20150826_Mull-1-Outs.png)
+![](https://i.ormos.uk/22/78/2278c9b7b8f95b9564cab4ef100de54a3e7d6cc8ae695228fabb918d6d074055.png)
 
 I've included all lands, as well as any spells castable with the two Mountains we start out with on the list. Your list may vary; that's ok. Part of the skill of taking a mulligan is understanding which cards in your deck are actually good for you at this stage of the game and which aren't.
 
@@ -120,11 +120,11 @@ Let's look at another example hand, similar to the first.
 
 This is another Game 1 scenario, and again Adam finds himself on the play with this opener:
 
-![](http://media.wizards.com/2015/images/daily/LI20150826_Hand-2.png)
+![](https://i.ormos.uk/b7/13/b7134561cb8596a42cbe1fc2de80db28fc7e41bb0a376cf06ef886a09a1901df.png)
 
 The first thing that will jump out to you is just how similar this hand is to the first example. Three-drops, two lands, Instincts, and Elemental. The second thing you'll notice is that this one has both a Mountain and a Forest. How does this change the outlook?
 
-![](http://media.wizards.com/2015/images/daily/LI20150826_Mull-2-Outs.png)
+![](https://i.ormos.uk/fc/f2/fcf2e0c29e449728bbc02aed143902332ababa895aafcce175e8a9c1e3514620.png)
 
 As you can see, we add a full four more cards that we can draw in the first couple of turns that make us at least minimally happy. With a few lands off the top of the deck, this hand is pretty bonkers. And the fact that all four of our green two-drops are live here (where they weren't in the first example) changes the decision dramatically.
 
@@ -138,7 +138,7 @@ Our last mulligan decision is decidedly different than the first two.
 
 Here we have a bit of a curveball on our hands.
 
-![](http://media.wizards.com/2015/images/daily/LI20150826_Hand-3.png)
+![](https://i.ormos.uk/bf/c1/bfc1f44074e6c483222da4f1ad57d123e25bca06574c1dbed8fdeb472c1f5469.png)
 
 Here we have the opposite problem to what we had before. We've got five lands and just two spells, and we are on the draw.
 

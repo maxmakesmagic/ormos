@@ -70,7 +70,7 @@ archive_source:
   sha256: cb0fbf6a8e245b01e8508d4abd60c4e6b84c7bbea0f59e60eb497bb606bc08d6
 render_recovery: []
 ---
-![](http://media.wizards.com/2017/images/daily/AKH_Sun_g78HJ.png)
+![](https://i.ormos.uk/ff/1a/ff1aad0cbdb4f5ca5fa2feb601eae21a30f30ff7bf33bdb79b4e7f20c93c7327.png)
 
 **Previous episode**: [Trust](/en/articles/magic-story/2017/04-05-trust)
 
@@ -96,7 +96,7 @@ render_recovery: []
 
 *Suddenly, she sinks, far, far beneath the surface of the plane.*
 
-![Art by Sam Burley](http://media.wizards.com/2017/images/daily/m0zemvIQOs_crop.jpg)
+![Art by Sam Burley](https://i.ormos.uk/8f/e5/8fe5595f7423dd67aa201b98081127ffafe62c8bca73a104dd96b7118a4cbc04.jpg)
 
 Art by [Sam Burley](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Sam+Burley%22%5d)
 
@@ -302,7 +302,7 @@ They walked until they found something old. Rhonas's Monument was immense and in
 
 As Nissa approached, she noticed a strange shape sitting on top of one of the obelisks near its entrance. A solitary sphinx perched above, looking down with an unreadable face at the crop of acolytes training below.
 
-![Art by Christine Choi](http://media.wizards.com/2017/images/daily/7CzkPu80jD.jpg)
+![Art by Christine Choi](https://i.ormos.uk/d8/c0/d8c09a26d60b9019c5b7615989ec20f6b0e0ec93a025653638255fa0a77f5ccb.jpg)
 
 Art by [Christine Choi](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Christine+Choi%22%5d)
 
@@ -310,7 +310,7 @@ Nissa stopped at the base and looked up. Chandra followed her view, visibly unce
 
 "You must be the travelers I have heard so much about."
 
-![Art by Tyler Jacobson](http://media.wizards.com/2017/images/daily/wJu2soQonK.jpg)
+![Art by Tyler Jacobson](https://i.ormos.uk/2b/e2/2be2a1bf87ea749df4fadfb72e40cf18c705ffc2d056dd2d31d90b5d8c83fa5e.jpg)
 
 Art by [Tyler Jacobson](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler+Jacobson%22%5d)
 
@@ -474,7 +474,7 @@ She impulsively reached with her senses for something that wasn't there and reco
 
 Chandra was further down the alleyway, approaching the strange tall boxes leaning against the wall. They were each slightly taller than she was, rounded in gentle curves and carved with an intricate face. Their color was chipped and old, but she could make out a face painted on each.
 
-![Art by Mark Poole](http://media.wizards.com/2017/images/daily/UCRzCMYSB3.jpg)
+![Art by Mark Poole](https://i.ormos.uk/d6/28/d62887b782a5373f6e8a201958fc57e30f8302b89ec36e15843c375fd4d54f72.jpg)
 
 Art by [Mark Poole](https://web.archive.org/web/20170412000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mark+Poole%22%5d)
 

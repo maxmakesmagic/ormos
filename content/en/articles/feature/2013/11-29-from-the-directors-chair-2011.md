@@ -114,7 +114,7 @@ We knew the format was going to be a big hit—heck, it was way before we made a
 
 ### The Banhammer Falls
 
-![](http://media.wizards.com/images/magic/daily/features/feature176a_cross.jpg)
+![](https://i.ormos.uk/5c/1b/5c1b5318a7ce76dbf3b569c363f044d0633b24f97b29140dfd107f8da937eab9.jpg)
 
  
 

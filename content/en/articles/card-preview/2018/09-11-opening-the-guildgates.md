@@ -70,25 +70,25 @@ The evolution of set teams has come a long way since the beginning of making *Ma
 
 **Erik Lauer**
 
-![Erik Lauer](https://media.wizards.com/2018/images/daily/CP20180911_Lauer.png)
+![Erik Lauer](https://i.ormos.uk/39/9d/399d735771a57f488ba63a3576465974f5c3669faec3b1e38732a5279ae2c8dd.png)
 
 Erik was the set lead of *Guilds of Ravnica*. He has lead the most final Set Design teams of anyone in R&D. Not only is he a wealth of information to our department, but his footprint can be seen on all future *Magic* sets. Erik is also known to be an endless source of interesting facts. His favorite things are dogs, steak, and math, but you'll never guess the order!
 
 **Ken Nagle**
 
-![Ken Nagle](https://media.wizards.com/2018/images/daily/CP20180911_Nagle.png)
+![Ken Nagle](https://i.ormos.uk/17/12/1712f2108577663f2d6a24cafc67c95e6d705047e43e2d59e5d9e366c749248e.png)
 
 Ken brought the purest design aesthetics to the team. Ken is a veteran designer and the green member on the [Council of Colors](/en/articles/makingmagic/2016/08-22-the-council-of-colors). "Man, how did he come up with something so awesome" was my normal reaction when I started working with Ken. That quickly evolved to "Oh, those are just normal Ken things." Ken also runs the Wizards of the Coast kickboxing club; he's a true Renaissance man.
 
 **Andrew Veen**
 
-![Andrew Veen](https://media.wizards.com/2018/images/daily/CP20180911_Veen.png)
+![Andrew Veen](https://i.ormos.uk/0b/e3/0be333150e008ee185fa7639e742a25f0b3f80f626e8f408664850ff0b50f59c.png)
 
 I like to think of Andrew as the Swiss army knife of R&D. He has experience working on early design and has a history playing at the highest level of *Magic* competition. A rare combination of skills enables him to empathize with any player. Andrew is a good friend and owns an awesome propane grill that we use in the summer.
 
 **Andrew Brown**
 
-![Andrew Brown](https://media.wizards.com/2018/images/daily/CP20180911_Brown.png)
+![Andrew Brown](https://i.ormos.uk/8a/e5/8ae59b71891f02d64e68b9f411ebf38985b06141741af15a7c17bfa565600410.png)
 
 Then there's me! After a brief stint playing professional *Magic*, I traded it all to work at Wizards of the Coast. As a member of Play Design, my primary role on a Set Design team is to make sure that the cards are balanced for Limited and Standard. I'm a Boros personality who enjoys playing Dimir colors, so I'm a hodgepodge of everything. I enjoy puns, long walks on the beach, and hockey.
 

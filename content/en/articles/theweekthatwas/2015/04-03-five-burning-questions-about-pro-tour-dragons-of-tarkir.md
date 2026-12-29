@@ -97,7 +97,7 @@ Joining me at the roundtable were Walking the Planes host Nathaniel Holt, Pro To
 
 **BDM:** ***Dragons of Tarkir* has displaced *Khans* in the Draft format and it has also moved *Fate Reforged* to the back of the pack queue. I expect that this means some of the bomb rares in *Fate Reforged* will actually get passed now. What else can we expect from this Draft format?**
 
-![](http://media.wizards.com/2015/images/daily/Player_ProDTK_Ian.jpg)
+![](https://i.ormos.uk/4a/da/4ada136156319f57fd3967915ff53aec9bdafafe0f2a5de963554167674a476d.jpg)
 
 *Ian Duke*
 
@@ -113,7 +113,7 @@ Joining me at the roundtable were Walking the Planes host Nathaniel Holt, Pro To
 
 **BDM: We have some information going into the Pro Tour based on last week's SCG Invitational. Both of the finalists are members of The Pantheon, a team notorious for clamping down on tech. Other than [Sidisi, Undead Vizier](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sidisi%2C+Undead+Vizier); there was little innovation in either deck. Besides the fact that Jacob Wilson and Reid Duke were able to thrive with essentially stock lists, did anything surprise you in the results from that tournament?**
 
-![](http://media.wizards.com/2015/images/daily/Player_ProDTK_TimWilloughby.jpg)
+![](https://i.ormos.uk/09/cc/09ccf889f3e7d521ab606b6e2b85e72e1870bdb651afd6958c747811f2cb66b6.jpg)
 
 *Tim Willoughby*
 
@@ -133,7 +133,7 @@ Joining me at the roundtable were Walking the Planes host Nathaniel Holt, Pro To
 
 **Tim:** The card I want to see doing big things is [Collected Company](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company). Last week we saw Tomoharu Saito's first thoughts on the format with pictures telling 15,000 words in the form of 15 visual decklists. [Collected Company](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company) was in a number of those lists, and feels like a powerful option if you want to surprise someone. Six is a lot of cards to look at, and if your deck is stocked with efficient creatures, it doesn't seem too hard to get a lot of value out of this instant.
 
-![](http://media.wizards.com/2015/images/daily/Player_ProDTK_NateHolt.jpg)
+![](https://i.ormos.uk/99/4f/994f41944b2f8ef73a59e68f120c0957f0de3a160a9beb394ee5834a6084e9e9.jpg)
 
 *Nate Holt*
 
@@ -147,7 +147,7 @@ Joining me at the roundtable were Walking the Planes host Nathaniel Holt, Pro To
 
 **Tobi:** I'm always waiting for Martin Juza to finally get around to make another Top 8. It's just implausible that someone has 22 Top 8s at Grand Prix but isn't good for at least three Sunday appearances at the Pro Tour. Meaning, Juza certainly is good for it and is due to catch up with variance anytime now. I'll also definitely watch Matej Zatlkaj. That's my short short-list; I'm afraid the actual short list is rather long.
 
-![](http://media.wizards.com/2015/images/daily/Player_ProDTK_RandyBuehler.jpg)
+![](https://i.ormos.uk/52/33/52330b60dd60e4dec1946e637c97dfd4785290205596883107c305bfdb59b1f6.jpg)
 
 *Randy Buehler*
 
@@ -170,7 +170,7 @@ For my tournament winner, I'm going with Paul Rietzl, but it could equally easil
 
 For bold predictions, I'm going to go with the turn-three kill. While the plan with [Assault Formation](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assault+Formation) and a lot of [Ornithopter](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter)s doesn't seem realistic, I can well imagine that someone will pull off the kill of [Favored Hoplite](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Favored+Hoplite) into [Artful Maneuver](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artful+Maneuver) into [Temur Battle Rage](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Battle+Rage) and [Defiant Strike](https://web.archive.org/web/20150403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Defiant+Strike). I just really hope that it happens in the feature match area.
 
-![](http://media.wizards.com/2015/images/daily/Player_ProDTK_Tobi.jpg)
+![](https://i.ormos.uk/e6/09/e60906ac0b4b9eab92141a5640c2ad11f476a66686b321cc2c931bd895627af3.jpg)
 
 *Tobi Henke*
 

@@ -145,11 +145,11 @@ When the College Cup has concluded and the point totals have been tallied, the w
 
 For example, if Prismari wins, you might see this:
 
-![College Theme](https://media.wizards.com/2021/images/daily/cjxquMOlxE.jpg)
+![College Theme](https://i.ormos.uk/ba/71/ba717fad7c6a380b5b7f56af9fd19d58958e85b2805500fe52ea7acab873a0bf.jpg)
 
 Plus, log in during this week and get a special card sleeve featuring the winning college's emblem!
 
-![Winning Sleeves](https://media.wizards.com/2021/images/daily/YTRjSmKxuB.png)
+![Winning Sleeves](https://i.ormos.uk/e1/dc/e1dce0b969abe229299b49d65e47178652228d430b3a7be3077a083a2725057e.png)
 
 # *Strixhaven* Draft Challenge
 

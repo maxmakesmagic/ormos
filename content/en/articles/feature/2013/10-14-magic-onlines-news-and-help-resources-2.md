@@ -121,7 +121,7 @@ If you don't get the newsletter but want to start receiving it, opting-in is eas
 *   Click Policy Agreements, the last item in the left Settings menu.
 *   Select the radio button for "Yes, send me special offers."
 
-![](http://media.wizards.com/2015/mtgo/NewSpecialOffers.jpg)
+![](https://i.ormos.uk/04/c3/04c3acf23624824d06b562a69c7b712c9db5c0b5d7e66de74ba41603a8e08c77.jpg)
 
 And that's it! You're on the mailing list for the newsletter. Keep in mind, if you want to receive the upcoming issue, you'll need to opt-in at least two days prior to that newsletter's publish!
 

@@ -86,7 +86,7 @@ The first game was a back-and-forth affair on mana. Foster had access to four co
 
 There were six cards in Foster's hand, compared to just four mana in play for Pikula when he went all-in. [Force Away](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Away) bounced the [Abzan Guide](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Guide) Foster unmorphed while blocking, leaving him with just his [Parapet](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Parapet) and [Sentinel](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sentinel)s to Pikula's six creatures, [Leaping Master](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaping+Master) being the last to join. 
 
-![](http://media.wizards.com/2014/events/gpbal15/2014_gpbalt_D2-pikulaRd10.jpg)
+![](https://i.ormos.uk/01/e2/01e2f4dba33de6293c395541047f4135e18ab399c9c0b52eade07999184bbace.jpg)
 
 *Chris Pikula worked hard to get ahead of David Foster in every game.* 
 

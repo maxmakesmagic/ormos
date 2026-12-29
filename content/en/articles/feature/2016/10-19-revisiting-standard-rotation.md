@@ -89,7 +89,7 @@ That means *Kaladesh* will be legal for two years instead of 18 months, and will
 
 When *Amonkhet* is released, Standard will consist of the following blocks: *Battle for Zendikar, Shadows over Innistrad, Kaladesh*, and *Amonkhet*. When the next rotation happens, *Battle for Zendikar* and *Shadows over Innistrad* blocks will rotate out of Standard together. In this way, Standard will fluctuate somewhere between five sets being legal, and eight.
 
-![](http://media.wizards.com/2016/images/daily/kjtEAEEoND.png)
+![](https://i.ormos.uk/03/ea/03ea71f31e05e7815159e887a813f9ad89e45b113489403afc82181c97eb21f3.png)
 
 # Why Now?
 

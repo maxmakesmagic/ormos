@@ -84,7 +84,7 @@ As soon as a creature with a pertinent ability joins the fray, however, new Odri
 
 While Odric is a little less imposing on his own than he once was, having lost both first strike and a point of toughness, he doesn't need much to be made impressive. A single other creature with a relevant ability like flying, deathtouch, or indestructible quickly transforms Odric—and anyone else in the vicinity—into a threatening presence. These days he needs fewer friends, but better ones.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4rt_MPoPWlZgA0.jpg)
+![](https://i.ormos.uk/26/b1/26b1957f0ace1b20f8629a334de995b531491fe0b1837ca569e968782caafdf0.jpg)
 
 Odric, Lunarch Marshal | Art by [Chase Stone](https://web.archive.org/web/20160315000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase+Stone%22%5d)
 

@@ -71,7 +71,7 @@ When his 2015-16 season got off to a great start at the Pro Tour, coupled with h
 
 That deck of choice? Sultai Delver. "I chose Delver because it has a good matchup against Miracles," Huang said, referring to Delver's relative clock and ability to out-attrition Miracles while also having an out to [Counterbalance](https://web.archive.org/web/20151108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance).
 
-![](http://media.wizards.com/2015/events/gpsea15/mintcard_seatac.jpg)  
+![](https://i.ormos.uk/d8/a6/d8a6721bccfea54891bf7d6be1d9f84271c0cf234dbdf5d4ba6e935d677d4f01.jpg)\
 *(Left) Huang Hao-Shan, (Right) Yam Wing Chun*
 
 Huang has his next few weeks mapped out. First, he will finish up here in Seattle-Tacoma, looking to earn some valuable Pro Points to add to his total. Next up for him is Grand Prix Atlanta, where he'll work through a *Battle for Zendikar* Limited main event. Then, up after that is Grand Prix Philadelphia, where he'll have to traverse Modern Constructed. Finally, he will make his way to Barcelona, where he will join up with his teammates to smoothen their strategies in Team Sealed and Unified Standard. Huang has already had a chance to meet up with his teammates before embarking on his North American Grand Prix stops, and he will see them once again in Spain.

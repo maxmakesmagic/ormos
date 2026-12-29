@@ -57,7 +57,7 @@ Round 4 of each Grand Prix is always where the pros come out to play after enjoy
 
 Thankfully, the pairings brought together Masashi Oiso and Shintaro Ishimura.
 
-![](http://media.wizards.com/2016/events/gptok16/gpTokyo2016_Day1_R4FM.jpg)  
+![](https://i.ormos.uk/bb/cf/bbcffcfe966fa682fa31f8e3c89300e251a480a88cefb8f46224262be12d15df.jpg)\
 *Masashi Oiso (left) and Shintaro Ishimura (right)*
 
 Masashi Oiso is one of most successful players in the celebrated history of the game, being one of only seven players to have reached the Top 8 of a Pro Tour six times. Since his Hall of Fame induction in 2012, he has slowed down considerably to focus on his career, but since there was a Grand Prix a thirty minute Metro ride away, we should not be surprised to see him grace us with his presence.
@@ -93,7 +93,7 @@ After winning the die roll, Ishimura opened with [Evolving Wilds](https://web.ar
 
 Oiso could only lay three lands and pass the turn, a hand filled with nothing but kill spells with nothing to kill. [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalitas%2C+Traitor+of+Ghet) which hit play on Turn 4, but as discussed previously, this was hardly a threat at all.
 
-![](http://media.wizards.com/2016/events/gptok16/gpTokyo2016_Day1_R4FM_Oiso.jpg)  
+![](https://i.ormos.uk/97/55/9755a510e1176c1debd5c74ff87c857468ad6ad22ce1a31315003560faf52704.jpg)\
 *Oiso tries to capitalize on his opponent's lack of action.*
 
 Ishimura set things up with a pair of [Oath of Nissa](https://web.archive.org/web/20160507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Nissa) and [Dragonlord Atarka](https://web.archive.org/web/20160507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka) hit play the next turn, killing off [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalitas%2C+Traitor+of+Ghet) in the process. Additionally, Oiso was still devoid of any Blue mana and a 5th land, so the [Ob Nixilis Reignited](https://web.archive.org/web/20160507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis+Reignited) and [Dragonlord Silumgar](https://web.archive.org/web/20160507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Silumgar) he was holding could not enter the battlefield to turn the tides.
@@ -122,7 +122,7 @@ A topdecked [Reality Smasher](https://web.archive.org/web/20160507000000/https:/
 
 Oiso: "That topdecked [Reality Smasher](https://web.archive.org/web/20160507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Smasher) was so good. I thought I would have a little more time!"
 
-![](http://media.wizards.com/2016/events/gptok16/gpTokyo2016_Day1_R4FM_Ishimura.jpg)  
+![](https://i.ormos.uk/78/f9/78f9022da6f052cdadb6e08f815d6a1d2f3eb4c472437efbba04693d5b721ad3.jpg)\
 *Ishimura smashes his way to a swift victory.*
 
 **Masashi Oiso 0 – Shintaro Ishimura 2**

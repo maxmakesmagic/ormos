@@ -203,7 +203,7 @@ display_title: Magic 2013's Online Debut!
 ---
 M***agic** 2013* is finally available on **Magic Online**. Last week, we had an opportunity to see what the last days of pre-M13 Standard looked like. This week, we get to see how players on **Magic Online** have decided to approach the new format. ***Magic** 2013*'s **Magic Online** release was just this Monday, meaning that last Saturday's daily events were still pre-M13. I've decided to look at the 4–0 daily lists from Monday, July 30, instead of the results from last Saturday's events. This ensures that I'm not giving you old information.
 
-![](http://media.wizards.com/images/magic/daily/pr/pr206_cathedralofwar.jpg) 
+![](https://i.ormos.uk/61/84/6184406b6ca060ef4154462c6c946c074665c01f6a1ac094f1616f5deb26c02a.jpg)
 
 Cathedral of War | Art by [Kekai Kotaki](https://web.archive.org/web/20120802000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22kekai+kotaki%22])
 
@@ -215,7 +215,7 @@ The first day of ***Magic** 2013*'s Standard legality on **Magic Online** gives 
 
 Let's take a look at the decks that managed to go 4–0 in Daily events on Monday, July 30:
 
-![](http://media.wizards.com/images/magic/daily/pr/pr206_standard_decks_chart.jpg) 
+![](https://i.ormos.uk/25/e5/25e5ed5d3e107d4b8035bbcf14c2cd437d93a59249055108da06680ab3f77435.jpg)
 
   
 

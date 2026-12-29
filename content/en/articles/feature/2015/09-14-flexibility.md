@@ -125,7 +125,7 @@ That's the real beauty of flexibility—it helps you in the games where your dra
 
 Flexibility is an important factor in striking the balance between power and consistency. Playing with flexible cards will always increase your consistency, but will sometimes come at the cost of power.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_0fLeY0Zj40.jpg)
+![](https://i.ormos.uk/b4/7a/b47a5b849a7500157354c3ca6ff589d89b4226fde08fb4c63cdc527c26527e41.jpg)
 
 Endless One | Art by [Jason Felix](https://web.archive.org/web/20150914000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Jason%20Felix%22%5D)
 

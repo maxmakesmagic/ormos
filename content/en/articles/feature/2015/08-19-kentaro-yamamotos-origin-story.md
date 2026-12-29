@@ -67,7 +67,7 @@ However, even before that moment, Yamamoto's career boasted some solid results. 
 
 Before that, Yamamoto's first Pro Tour Top 8 was tied to San Diego in 2007, where he and Yuta Takahashi made it to the finals of the one and only Two-Headed Giant Pro Tour to ever take place.
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_yamamoto.jpg)  
+![](https://i.ormos.uk/55/8a/558a3c845425f1beca8041b7fb39c418edf281700188f8e72037ab5ce84c566d.jpg)\
 *2015 World Championship Competitor Kentaro Yamamoto*
 
 Yamamoto's origins with the game, however, began many years before that.

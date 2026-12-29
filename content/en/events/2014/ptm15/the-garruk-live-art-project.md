@@ -88,7 +88,7 @@ Meeting the people and players of *Magic* has been something Sheppard and Descha
 
 How did the piece turn out? You can see the evolution to the final form yourself:
 
-![](http://media.wizards.com/2014/events/ptm15/Garruk_PROCESS.gif)
+![](https://i.ormos.uk/ce/d6/ced6c332d4fd5c11368a11ace826b89a9c8925a692fc0cb53282abe606bdda7e.gif)
 
   
 

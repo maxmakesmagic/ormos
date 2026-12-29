@@ -195,7 +195,7 @@ render_recovery:
 ---
 It has been a crazy week. There is a lot of stuff to cover in the wake of [Pro Tour–Amsterdam](/en/events/2010/ptams10/rietzl-sweeps-to-victory-in-amsterdam) and on the cusp of Grand Prix–Portland. Not to mention the fact that we are smack dab in the middle of *Scars of Mirrodin* previews and I just happen to have a card to show you. 
 
-[![](http://media.wizards.com/images/magic/daily/twtw/twtw107_amsterdam.jpg)](/en/events/2010/ptams10/rietzl-sweeps-to-victory-in-amsterdam) 
+[![](https://i.ormos.uk/d4/2a/d42af8f8f659ce2c6ae9baab717608bc09dbf57efbdfa200d77da3912eee625e.jpg)](/en/events/2010/ptams10/rietzl-sweeps-to-victory-in-amsterdam)
 
   
 
@@ -266,7 +266,7 @@ My preview card this week dovetails nicely with the results from Pro Tour–Amst
 
 While one-drops like Steppe Lynx, Figure of Destiny, and Student of Warfare may have done the bulk of the heavy lifting it was the main-deck Ethersworn Canonists that stood out to me in this list when I got my first glimpse of the deck. White Weenie is not a collection of seventy-five cards that is supposed to beat combo decks. Canonist allowed this deck to buy a couple of extra turns against Ad Nauseam and Scapeshift decks that hoped to play a lethal meld of cards in one turn. Combined with the toughness boost from Honor of the Pure it also shut down any chance of Punishing Fire doing double duty to take it down. It was the right tool for the right job. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw107_3Cards1.jpg) 
+![](https://i.ormos.uk/82/da/82da33517e3bcd036ba10d9f24ea9e3b71fc0c96a5f58858f1b663bdcf1b3fab.jpg)
 
   
 
@@ -274,14 +274,14 @@ My preview card today is all about making it difficult for your opponent to find
 
 Check out this little slap to the back of their hands by clicking here:
 
-![](http://media.wizards.com/images/magic/daily/twtw/ojihcterdtfghnmsdg.jpg) 
+![](https://i.ormos.uk/87/f7/87f79ccfbd5a80b8d539fe00c5bbe962a0e53002ba8d5e1686b434332e5f7008.jpg)
 
   
  
 
 I love this card. Imagine a scenario where your opponent is on the draw and keeps a hand with a land that enters the battlefield tapped, a fetch land and a Rampant Growth. You play Student of Warfare on turn one and they play their Raging Ravine. You play Leonin Arbiter. They cry. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw107_crying.jpg) 
+![](https://i.ormos.uk/6c/54/6c545cd2fa1ac5448e21823978973e9c7ac72f017b628c9f597b35252dda61ab.jpg)
 
   
 
@@ -309,7 +309,7 @@ So if you have paid the seven mana needed to do so, you can Bribery your opponen
 
 I am excited to see where the Leonin Arbiter ultimately ranks in the hierarchy of hate bears that includes such past luminaries of loathing as Gaddock Teeg, Ethersworn Canonist, Samurai of the Pale Curtain, Kor Firewalker, and Qasali Pridemage. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/jd543fgdsfse.jpg) 
+![](https://i.ormos.uk/9d/fe/9dfead8cf194cd6efe3c3e797b2d600a50956590754cf89443601156016c2e26.jpg)
 
 Leonin Arbiter | Art by [Shelly Wan](https://web.archive.org/web/20100910000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22shelly+wan%22])
 
@@ -317,11 +317,11 @@ Leonin Arbiter | Art by [Shelly Wan](https://web.archive.org/web/20100910000000/
 
 Congratulations to Bram Snepvangers on his inclusion in the 2010 Class of the Pro Tour Hall of Fame. Bram was not originally announced to be in the Hall of Fame when it appeared that he just missed crossing 40% of the weighted ballots. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw107_hof.jpg) 
+![](https://i.ormos.uk/93/8d/938dacf09754bca63d04da863b1ffc8eae70c7bb652b5c527fa5216cec977cc9.jpg)
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw107_bram.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Bram Snepvangers</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/94/b9/94b9de34c839a54b32305c586ac3d4a89d0a9d0dac5512d9332c7bdf1a19a94f.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Bram Snepvangers</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 There are two committees that vote for the Hall of Fame—the Selection Committee and the Players Committee. The Selection Committee votes count as two-thirds of the total vote while the Players Committee counts for one-third.
 
@@ -335,7 +335,7 @@ Coming into Pro Tour–Amsterdam, Bram's 319 lifetime Pro Tour Points represente
 
 ### A Bounty in Portland
 
-[![](http://media.wizards.com/images/magic/daily/twtw/twtw107_portland.jpg)](/en/events/2010/portland10/grand-prixportland-event-information)
+[![](https://i.ormos.uk/f1/36/f1368b70ba4b4a1e54dc75ad486c1b2f13b08902ed8d755c4155719659f910ec.jpg)](/en/events/2010/portland10/grand-prixportland-event-information)
 
 If you are playing in Grand Prix–Portland this weekend and find yourself paired against Scott Elliott you could win a bounty if you beat him. That's right, there is a bounty on the head of Scott Elliott for anyone that beats him during the Swiss rounds of the Grand Prix. Who placed that bounty there? Why none other than Scott Elliott himself. 
 
@@ -347,7 +347,7 @@ That job with Gen Con ties directly into the bounty he has placed on his own hea
 
 "The bounty is straightforward. Battle me in the Swiss portion of GP–Portland. Defeat me. Win a promo pass to Gen Con Indy 2011. The pass is worth $68 plus tax—which is our pre-registration price."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw107_squirrel.jpg) 
+![](https://i.ormos.uk/1a/b4/1ab469af583de4c5da461d4e6c77884c43231806a34f582e2dd185bb04a70721.jpg)
 
   
 
@@ -371,7 +371,7 @@ Good luck to everyone this weekend in Portland.
 
 ### Let Me Oks You a Question: Five Questions with MOCS Winner Oliver Oks
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw107_oks1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Oliver Oks</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/b7/97/b79746ffe97b6244ddfdfd6d8db04c27d7667258c220d823164677a02373b77d.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Oliver Oks</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Oliver Oks is an Australian **Magic** player who was a fixture on the Japanese **Magic** scene throughout the past decade while he lived there teaching English. He became the latest player to qualify for the $100,000 **Magic Online** Championship Series in Chiba this winter and I caught up with him for five questions. 
 
@@ -441,7 +441,7 @@ Oliver Oks is an Australian **Magic** player who was a fixture on the Japanese *
 
 As you can see it was actually pretty janky. I didn't have much faith in it to begin with. Fireball, Mind Control and Chandra are all bombs but the mana base was pretty bad. I didn't have much choice though. I recall my white had triple Blinding Mage and Day of Judgment but no depth at all. I went with the green just so I could fix my mana to afford the splash. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw107_3Cards2.jpg) 
+![](https://i.ormos.uk/ab/d3/abd3d0e6dd86a8f5b2bf103a7af35432185313c7912378c74084038e84485301.jpg)
 
   
 
@@ -532,7 +532,7 @@ As you can see it was actually pretty janky. I didn't have much faith in it to b
 
 **Oliver:** Actually I had some really bad/good luck. My computer froze just before the draft started so I missed my first two picks! I thought my draft was done for already but I figured that since green is so unpopular yet still fairly deep in "playables" even if most of them aren't that great, that was probably my best bet to cobble something that wasn't too embarrassing. It worked out well when soon after I got a fairly solid signal of fourth- or fifth-pick Mitotic Slime and then busted Garruk in my second pack. I'd like to say that I mastered the format and just crushed everyone with my superior knowledge of how to draft green, but in all honesty I think I just played pretty tight and did what I could with a bad drafting situation and had to have a lot of luck fall my way to win the draft.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw107_oks2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Oliver Oks</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/59/ce/59cec906f36a83343d09b1c82538b6448c2cedf6733a593ae63cd42cbfcc8589.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Oliver Oks</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 

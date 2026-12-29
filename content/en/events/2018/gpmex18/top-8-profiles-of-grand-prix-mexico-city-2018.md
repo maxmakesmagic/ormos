@@ -56,7 +56,7 @@ These eight stood a head above the rest here in Mexico City as your Top 8 player
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmex18/t8-grezes.jpg)**Name/Nombre:** Felix Grezes
+![](https://i.ormos.uk/3d/fd/3dfdd2514cef0eece58cf52303f4e02b4de46a52931478372208e7ab62323e01.jpg)**Name/Nombre:** Felix Grezes
 
 **Age:** 30
 
@@ -93,7 +93,7 @@ Gruul.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmex18/t8-juza.jpg)
+![](https://i.ormos.uk/c2/d6/c2d6d392bc427322d4b1af99c046a2bbdd2a26239efa99ee4a6783c1f81e1101.jpg)
 
 **Name/Nombre:** Martin Jůza
 
@@ -133,7 +133,7 @@ I didn’t read the spoiler, so a lot of the cards surprised me.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmex18/t8-rubin.jpg)
+![](https://i.ormos.uk/20/de/20deda4416e90a6111481d1b5946122577ddcbb865cb2bceede76780d604bb99.jpg)
 
 **Name/Nombre:** Steve Rubin
 
@@ -173,7 +173,7 @@ Azorius
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmex18/t8-chan.jpg)
+![](https://i.ormos.uk/92/97/9297a40f2023a810c287aefc423fa05e752bb54d3fb94a0da053ddef4ee3c4a3.jpg)
 
   
 **Name/Nombre:** Jason “Amaz” Chan
@@ -211,7 +211,7 @@ Dimir, because they just get things done with being in your face. A hint of Azor
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmex18/t8-jacobson.jpg)
+![](https://i.ormos.uk/16/5f/165f244cb3de9f14993d03290bda619ea6968a7dd5961af7d68f6de552763074.jpg)
 
 **Name/Nombre:** Mark Jacobson
 
@@ -249,7 +249,7 @@ Izzet.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmex18/t8-sifuentes.jpg)
+![](https://i.ormos.uk/67/8b/678bb19c23609ba3e84611973509e6ffda13dc507cd1503a6ce78a543d10ad92.jpg)
 
 **Name/Nombre:** Francisco Sifuentes
 
@@ -286,7 +286,7 @@ Dimir because I like conspiracies.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmex18/t8-pal.jpg)
+![](https://i.ormos.uk/f8/c2/f8c25cbe6a5905e0cd6c05972d68bd607aff4c9f389c7300886d7f7cbd4365c6.jpg)
 
 **Name/Nombre:** Carlos Pal
 
@@ -326,7 +326,7 @@ This means a lot to me. First Grand Prix Top 8 ever, and I’ve been playing a l
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmex18/t8-nettles.jpg)
+![](https://i.ormos.uk/ab/79/ab79068fa3554a0c37cfc738b46a3530af66f03f17afd971bc59f6ec6b62204d.jpg)
 
 **Name/Nombre:** Logan Nettles
 

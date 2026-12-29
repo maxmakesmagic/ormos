@@ -69,7 +69,7 @@ render_recovery:
 ---
 Prerelease events for *Journey into Nyx* start this weekend, and players around the world will be experiencing the set for the first time. Since the Prerelease is a Sealed Deck event, there's not usually too many combos you can hope to put together. However, one new card enables a sweet combo you may be able to pull off, even in Limited.
 
-![](http://media.wizards.com/images/magic/daily/ftl/2014/ftl_wk16_296_cardart_beareroftheheavens.jpg)
+![](https://i.ormos.uk/2b/19/2b19df659994077c33ab1571d43f5614811e36fcfcdb3e0aeccf24ac3f2558a9.jpg)
 
 Bearer of the Heavens | Art by [Ryan Alexander Lee](https://web.archive.org/web/20140423000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22ryan%20alexander%20lee%22])
 

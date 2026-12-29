@@ -58,7 +58,7 @@ It's a six-person, three-on-three draft where teammates are flanked on both side
 
 I sat down with the only 10-0 players here at Grand Prix D.C., who happen to be a bunch of names you'll recognize: Matt Sperling, Dave Williams, and fourth-ranked Paul Rietzl.
 
-![](http://media.wizards.com/2016/events/gpdc16/gpdc16_teamdraft_sperling-williams-rietzl-1.jpg)  
+![](https://i.ormos.uk/80/f8/80f8800e926ad5090764c1597d7901d830e4a41a283902a57671521f441cb7bb.jpg)\
 *(4) Paul Rietzl, Dave Williams, and Matt Sperling*
 
 Though Rietzl admitted that he's more of a Team Rochester Draft man (a format where all the cards are drafted face-up, it's pretty crazy), Williams is well-known for his love of Team Drafts. It's not hard to understand why. Six of his ten Grand Prix Top finishes are in a team format—and the last two were with this exact team configuration.
@@ -85,7 +85,7 @@ You will see almost every card they will, so when you pass the pack with that *o
 
 If you hear pros talk about cutting, they are usually saying how it's not worth it. Cutting is a losing strategy in an individual draft. The marginal utility of a narrow sideboard card is likely better than a good card that you have a low likelihood of seeing. But Team Draft is a big exception.
 
-![](http://media.wizards.com/2016/events/gpdc16/gpdc16_undefeated_sperling-williams-rietzl.jpg)
+![](https://i.ormos.uk/6d/55/6d55c9084a746b787f6ce3890c61dd97a4cbb5beaeb9cdfab541e2c5c4b26ac1.jpg)
 
 In Team Draft, Rietzl said, things are much different. “Taking a card you have a low percentage of utilizing yourself, is much worse than stopping \[your opponent\] from getting a card they'll use.”
 
@@ -123,7 +123,7 @@ Now we get the hook-and-cut. But Hooking & Cutting on an individual level can on
 
 Because you're basically “communicating” with your team throughout the draft, but only through what the cards say, understanding can go a long way.
 
-![](http://media.wizards.com/2016/events/gpdc16/gpdc16_teamdraft_sperling-williams-rietzl-2.jpg)
+![](https://i.ormos.uk/53/0b/530b5e2648220f21071f589e35c2cb8ab2324d1bf0c96de481d158f9295aabd3.jpg)
 
 “These advanced drafting concepts \[like hooking and cutting\], require a good deal of trust with your teammates,” Rietzl said. Because if you're shipping cards that you want your teammate to take, or *not* take, you need to understand fundamentally how your teammates think.
 

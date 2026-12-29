@@ -82,7 +82,7 @@ After fifteen rounds of Limited, only eight competitors could continue on. Meet 
 
 * * *
 
-![](http://media.wizards.com/2019/events/gpsyd19/T8_Pathirana.jpg)
+![](https://i.ormos.uk/9f/b0/9fb0156a754bd119124725142561674130b6bde9338721f7dabe82389bc60814.jpg)
 
 **Name:** Prads Pathirana
 
@@ -108,7 +108,7 @@ After fifteen rounds of Limited, only eight competitors could continue on. Meet 
 
 * * *
 
-![](http://media.wizards.com/2019/events/gpsyd19/T8_Sclauzero.jpg)
+![](https://i.ormos.uk/42/1e/421ee1d5ed1a35d6e2626ad552a34d37bd7a16e8a5ce0bced9a92343bfb4273a.jpg)
 
 **Name:** Joseph Sclauzero
 
@@ -160,7 +160,7 @@ After fifteen rounds of Limited, only eight competitors could continue on. Meet 
 
 * * *
 
-![](http://media.wizards.com/2019/events/gpsyd19/T8_Schroder.jpg)
+![](https://i.ormos.uk/e2/37/e23759a94925b71a064c555b5db61148a002a7ab4bed01e39956d2aa0165b43f.jpg)
 
 **Name:** Ivan Schroder
 
@@ -186,7 +186,7 @@ After fifteen rounds of Limited, only eight competitors could continue on. Meet 
 
 * * *
 
-![](http://media.wizards.com/2019/events/gpsyd19/T8_Dominic.jpg)
+![](https://i.ormos.uk/a2/ee/a2ee94a826bc104140a642c7b8d50b5541fb906aeca47f6217a0e75c75e0c176.jpg)
 
 **Name:** Dominic Z
 
@@ -212,7 +212,7 @@ After fifteen rounds of Limited, only eight competitors could continue on. Meet 
 
 * * *
 
-![](http://media.wizards.com/2019/events/gpsyd19/T8_Nakamura.jpg)
+![](https://i.ormos.uk/b2/ac/b2acb35b9f2d4ed369d5fbb79fedfb5ea92c6820d6ca773f6314d8b6bbbd3921.jpg)
 
 **Name:** Shuhei Nakamura
 

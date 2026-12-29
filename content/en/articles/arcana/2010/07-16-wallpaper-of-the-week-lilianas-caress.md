@@ -74,7 +74,7 @@ This week's wallpaper features Steve Argyle's Liliana's Caress artwork from *[**
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/36/1d/361d8a5b70a57d2f09403cd10d3d31c0387db54d0380d4b0ca1e67841421ef7a.jpg"><img alt="Liliana's Caress" src="http://media.wizards.com/images/magic/daily/arcana/495_thumb.jpg" title="Liliana's Caress"></a>
+    <a href="https://i.ormos.uk/36/1d/361d8a5b70a57d2f09403cd10d3d31c0387db54d0380d4b0ca1e67841421ef7a.jpg"><img alt="Liliana's Caress" src="https://i.ormos.uk/5e/2c/5e2cf0380ec91db8385763a051d95c12fbaad4fd9353b87d11d5854c86bd8174.jpg" title="Liliana's Caress"></a>
     <ul>
       <li><a href="https://i.ormos.uk/e4/4e/e44ec530692d48226529340a67dd40c8e366da1690f722bd64f533b559b8dbe6.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/36/1d/361d8a5b70a57d2f09403cd10d3d31c0387db54d0380d4b0ca1e67841421ef7a.jpg">1280x960 pixels</a></li>

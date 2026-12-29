@@ -90,7 +90,7 @@ As part of that celebration, we're launching promos, products, and partnerships 
 
 Many of the things we'll show off today—and in the future—will be marked with our 30th Anniversary logo. It looks like this:
 
-![Magic 30th Anniversary logo](https://media.wizards.com/2022/images/daily/en_nShMumDDuS.png)
+![Magic 30th Anniversary logo](https://i.ormos.uk/16/e1/16e190448601bf24602a1522f49eff8e95186e09fb62c7e3538dafb85c34bd0c.png)
 
 The logo is meant to let you know about what we've tied to our anniversary and will be a cool way to look back on some of this at our 40th anniversary and beyond.
 
@@ -266,7 +266,7 @@ Deadly Dispute
 
  
 
-![Magic Card Back](https://media.wizards.com/2022/images/daily/en_7C0yERSDK6.png)
+![Magic Card Back](https://i.ormos.uk/58/59/585945fa979a4fe3cec5af4f1e45faa34e669a6773e18d355cd968c45e269688.png)
 
 Magic Card Back
 
@@ -332,9 +332,9 @@ At the core of *Magic* is innovation, trying the new, revising the old, and forg
 
 Nothing says *Magic* history like a trip through our history on Dominaria. Created with cards from releases set on *Magic*'s home plane, we just had to show off more from the set, which releases in the first quarter of 2023. First, in case you missed it, the packaging looks a little something like this:
 
-![Dominaria Remastered Draft Booster Display](https://media.wizards.com/2022/images/daily/en_Cs3FsIuegs.png)
+![Dominaria Remastered Draft Booster Display](https://i.ormos.uk/85/e2/85e2366a73549280fe0f66d3968eb18a574d7198bb729c6157e59f2e151d983c.png)
 
-![Dominaria Remastered Collector Booster Display](https://media.wizards.com/2022/images/daily/en_wzvi1LWL08.png)
+![Dominaria Remastered Collector Booster Display](https://i.ormos.uk/7d/10/7d10f06fa869b5b5fcef28589fa003571e2cb3d579ebd028aa8803b8fb772eca.png)
 
 Additionally, the release promo available through Wizards Play Network stores is Counterspell using the original Mark Poole art with the retro frame.
 
@@ -422,7 +422,7 @@ First, later this year, *MTG Arena* will release its second Explorer Anthology, 
 
 Then, coming in the first half of 2023, *Shadows over Innistrad Remastered* drops a whole set's worth of Explorer- and Historic-legal cards onto *MTG Arena*.
 
-![Shadows over Innistrad Remastered logo](https://media.wizards.com/2022/images/daily/en_sxASF67ZUF.png)
+![Shadows over Innistrad Remastered logo](https://i.ormos.uk/8a/b3/8ab34aa7814088e228f69efff88ccdd92f66395897ddb574d4d7191816a56627.png)
 
 We'll reveal more information as we get closer to these releases.
 

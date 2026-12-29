@@ -67,7 +67,7 @@ Tyler Blum and Jadine Klomparens were elated as they sat down for their finals m
 
 "I don't know."
 
-![](http://media.wizards.com/2014/events/gpchi14/f_klomparens.jpg)
+![](https://i.ormos.uk/76/b8/76b801346414abf71205e278fb2657e97d18577dbf6912b06161693bc98f609c.jpg)
 
 *Jadine Klomparens*
 
@@ -89,7 +89,7 @@ Klomparens found her own [Underworld Connections](https://web.archive.org/web/20
 
 **Blum 1 - 0 Klomparens**
 
-![](http://media.wizards.com/2014/events/gpchi14/f_blum.jpg)
+![](https://i.ormos.uk/77/4e/774e1f1dc772535759b92180fbb10a9eedfcd4053bcc1a3c3cd880d52e756f05.jpg)
 
 *Tyler Blum*
 

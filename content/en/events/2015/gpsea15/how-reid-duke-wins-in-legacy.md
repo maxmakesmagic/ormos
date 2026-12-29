@@ -69,7 +69,7 @@ A 2,000-player Legacy tournament can bring plenty of surprises, so Reid advocate
 
 "Miracles is one of the best decks in the format, and it's one that I've found rewards hard work and practice," Reid said. "That makes it a good deck to stick with for a while."
 
-![](http://media.wizards.com/2015/events/gpsea15/duke_seatac.jpg)  
+![](https://i.ormos.uk/df/1a/df1adabb0b8c7e1e49771259aedb0b535c4ee6bda1d6c473bad6cdcd66e5bd04.jpg)\
 *Reid Duke re-evaluated what he needed to do to improve his Legacy game. Over a year later, and his work with Jeskai Miracles has proven very fruitful.*
 
 As a professional *Magic* player, Reid has to spend the majority of his time preparing for Standard and Limited tournaments, which require a slightly different skill set. Rotating formats like Standard reward innovation, adaptability, and attention to the finer details of metagame shifts. That's not the case in Legacy, where powerful new cards slowly trickle into the format over the years. But as Reid points out, Standard's smaller card pool equates to fewer powerful decks, which often means that the metagame is more predictable.

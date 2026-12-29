@@ -76,7 +76,7 @@ render_recovery: []
 
 "Aether welder," Rashmi said. With a whir and three clicks, the workshop assistant automaton clattered over.
 
-![Workshop Assistant](http://media.wizards.com/2016/images/daily/cardart_KLD_Workshop-Assistant.jpg)
+![Workshop Assistant](https://i.ormos.uk/ca/1d/ca1d01c327748d4c5b01c29532b5dec3a8db1e60a7558a661b99af570a1f1509.jpg)
 
 [Workshop Assistant](https://web.archive.org/web/20161215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Workshop+Assistant) | Art by [Victor Adame Minguez](https://web.archive.org/web/20161215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Victor+Adame+Minguez%22%5d)
 
@@ -98,7 +98,7 @@ The Inquirium door whooshed open, and Rashmi's breath hitched.
 
 Flanked by a retinue of functionaries dressed in ornamental Consulate robes, Tezzeret strode in.
 
-![Art by Ryan Alexander Lee](http://media.wizards.com/2016/images/daily/c4rd4r7_XNyfQmFad2.jpg)
+![Art by Ryan Alexander Lee](https://i.ormos.uk/43/91/4391311de0f0652d62fd3912d9d0c2ea27a5bb0ff6cebe7dbad582cb4b2e9593.jpg)
 
 Art by [Ryan Alexander Lee](https://web.archive.org/web/20161215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Ryan+Alexander+Lee%22%5d)
 
@@ -112,7 +112,7 @@ His entrance elicited the same effect as shining a light on a clutch of feeding 
 
 "Upgraded?" Tezzeret's tone made Rashmi cringe. "I'm not interested in what you've upgraded. I'm interested in what you've made that's new."
 
-![Art by Karl Kopinski](http://media.wizards.com/2016/images/daily/c4rd4r7_RclsqssT0A.jpg)
+![Art by Karl Kopinski](https://i.ormos.uk/62/de/62de5ab0c72ae7728af29cb7250af4a84a98603a0a4d11fb2c14d95c4b6ee559.jpg)
 
 Art by [Karl Kopinski](https://web.archive.org/web/20161215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Karl+Kopinski%22%5d)
 
@@ -146,7 +146,7 @@ Rashmi reached for the towering metal frame of her transporter. She held tight, 
 
 Rashmi stared up at the heaving form of her patron, unable to move, unable to breathe, until finally, her mind managed to pull together enough conscious thought to quietly whisper, *I deserve to be here*. She took a breath. She was prepared for this, for his temper; it was nothing new, and she knew what she had to do. She had to focus on her invention; her work would speak for itself. With some effort, she turned away from Tezzeret. *It's just you and me*. She gave the transporter archway a final squeeze. *Let's show him what we've got*.
 
-![Rashmi, Eternities Crafter](http://media.wizards.com/2016/images/daily/cardart_KLD_Rashmi-Eternities-Crafter_Edit01.jpg)
+![Rashmi, Eternities Crafter](https://i.ormos.uk/65/f4/65f482d3b0fccae76115b66aaca0e78fbc3c0f5c9643bd00db6b87610e2e602b.jpg)
 
 [Rashmi, Eternities Crafter](https://web.archive.org/web/20161215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rashmi%2C+Eternities+Crafter) | Art by [Magali Villeneuve](https://web.archive.org/web/20161215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Magali+Villeneuve%22%5d)
 
@@ -212,7 +212,7 @@ Rashmi swallowed, attempting a nod.
 
 All the strength drained out of Rashmi. The word "terminated" rang in her head. Whispers crawled up the back of her neck, and stray glances followed her as she moved to her desk and sank into her chair. Was it supposed to be like this? There on her desk, propped up against the wall, sat her original transporter ring. She ran her fingers along the filigree.
 
-![Paradoxical Outcome](http://media.wizards.com/2016/images/daily/cardart_KLD_Paradoxical-Outcome_Edit.jpg)
+![Paradoxical Outcome](https://i.ormos.uk/a5/20/a520c314f63d73793c058c4db1c7d3b122e4baaed6c95e59e59db431434a6207.jpg)
 
 [Paradoxical Outcome](https://web.archive.org/web/20161215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paradoxical+Outcome) | Art by [Nils Hamm](https://web.archive.org/web/20161215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Nils+Hamm%22%5d)
 
@@ -244,7 +244,7 @@ With impatient hands, Rashmi unclasped her rope, and rappelled down, her feet sc
 
 The little automaton skittered over and stretched upward, holding out the aether grip. Rashmi didn't bother to take off her harness, she grabbed the tool, kneeling down by the modular core and plunged her hands into the inner aetherworks.
 
-![Rashmi, Eternities Crafter](http://media.wizards.com/2016/images/daily/cardart_KLD_Rashmi-Eternities-Crafter_Edit02.jpg)
+![Rashmi, Eternities Crafter](https://i.ormos.uk/14/a8/14a8530147cbb77151f7557440e41f82279e1dd65cb9a149343047fa7dce1638.jpg)
 
 [Rashmi, Eternities Crafter](https://web.archive.org/web/20161215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rashmi%2C+Eternities+Crafter) | Art by [Magali Villeneuve](https://web.archive.org/web/20161215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Magali+Villeneuve%22%5d)
 
@@ -326,7 +326,7 @@ Suddenly Rashmi couldn't breathe. It was as though an aether-vice had closed aro
 
 "I have been more than patient with you. But my patience has run out. That means your life is about to do the same."
 
-![Tezzeret's Ambition](http://media.wizards.com/2016/images/daily/cardart_KLD_Tezzerets-Ambition.jpg)
+![Tezzeret's Ambition](https://i.ormos.uk/e1/d9/e1d9ff00975d60ae7452755aa1b4fa93ff26f7eba0c541c12eda389fc27035b6.jpg)
 
 [Tezzeret's Ambition](https://web.archive.org/web/20161215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tezzeret%27s+Ambition) | Art by [Tyler Jacobson](https://web.archive.org/web/20161215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Tyler+Jacobson%22%5d)
 
@@ -410,7 +410,7 @@ Rashmi exhaled. The fuse inside the modular core blew, shorting it out, and at t
 
 "WHAT DID YOU DO!?" Tezzeret was livid; he stormed toward her, covered in aether from the blown fuse. But Rashmi was prepared. She clipped her harness to the pulley system's cable. Before his obtuse mind could work out what was happening, she sprinted to the gaping hole and leapt out into the swirling aether beyond.
 
-![Art by Jonas De Ro](http://media.wizards.com/2016/images/daily/c4rd4r7_0TmLFJ3DO9.jpg)
+![Art by Jonas De Ro](https://i.ormos.uk/45/91/4591aeb57993973c6716067017d1aa6e1836a11fb77e6725f469707fa36128e1.jpg)
 
 Art by [Jonas De Ro](https://web.archive.org/web/20161215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jonas+De+Ro%22%5d)
 

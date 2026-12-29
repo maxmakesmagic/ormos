@@ -1210,7 +1210,7 @@ TEMUR DAY ONE   [1](https://web.archive.org/web/20220815200618/https://magic.w
 
 DAY TWO    [10](https://web.archive.org/web/20220815200618/https://magic.wizards.com/node/285471) [11](https://web.archive.org/web/20220815200618/https://magic.wizards.com/node/285501) [12](https://web.archive.org/web/20220815200618/https://magic.wizards.com/node/285546) [13](https://web.archive.org/web/20220815200618/https://magic.wizards.com/node/285576) [14](https://web.archive.org/web/20220815200618/https://magic.wizards.com/node/285596) [15](https://web.archive.org/web/20220815200618/https://magic.wizards.com/node/285621) 
 
-[![](http://media.wizards.com/2014/events/gporl14/twitter.jpg)](https://twitter.com/search?q=%23gporlando) 
+[![](https://i.ormos.uk/8c/17/8c17ffa82ea64dc44087c9ba609b5914f1d8ce83e810d422032c869fd5ddbaa9.jpg)](https://twitter.com/search?q=%23gporlando)
 
 ## FULL COVERAGE ARCHIVE
 

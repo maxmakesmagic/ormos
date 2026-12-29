@@ -72,7 +72,7 @@ This year's class is made up of three players. In first place on the ballot was 
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/6c6fyz7lmx_A.jpg)
+![](https://i.ormos.uk/cc/ae/ccae6da97d3f470f4c973519c63a377ac91b904b795e0a745e2bcbbbaf1d6f72.jpg)
 
 **Willy Edel**
 
@@ -118,7 +118,7 @@ I asked Edel what being a Hall of Famer would mean to him. He identified the lif
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/ss4dff33vc_C.jpg)
+![](https://i.ormos.uk/51/e9/51e96efd776e83f7f508bc2ce18bcaac5880611b87bbe0d67bbca68ce55e048e.jpg)
 
 **Shota Yasooka**
 
@@ -148,7 +148,7 @@ When asked if there was anyone in particular he wanted to thank in light of his 
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/9d2x3hf5nc_B.jpg)
+![](https://i.ormos.uk/d5/d7/d5d7f6488d925b124dd3c491b3a4f50375631f1bcae02b4027fac0cdd915bc4f.jpg)
 
 **Eric Froehlich**
 

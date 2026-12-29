@@ -85,7 +85,7 @@ Of course, it's wise to construct your deck with a game plan in mind. That said,
 
 Today, we're going to discuss adaptability, and more specifically the concept of *role assignment.* We'll also go over the types of cards that can make your deck more flexible and more able to function under a variety of circumstances. At the end, I'll preview a card from *Fate Reforged* that fits well into this category.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/4s3222f055_cardart.jpg)
+![](https://i.ormos.uk/92/e5/92e57941f61f08a33567e50650405fa7ca6f4e26fa85000be8df28eed098bafd.jpg)
 
 Art by [Raymond Swanland](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Raymond+Swanland%22%5D)
 
@@ -180,7 +180,7 @@ Most of the time...
 
 There's a small problem, which is that some decks in Standard are capable of winning before turn six. Temur's plan A game plan works like a charm against slower decks. It's powerful and consistent, and the presence of cards like [Stubborn Denial](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stubborn+Denial) and [Temur Charm](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Charm) can shut down whatever defensive measures the opponent was hoping to employ. Against faster decks, though, the strategy must be reevaluated.
 
-![](http://media.wizards.com/2014/images/daily/cardart_stubborndenial.jpg)
+![](https://i.ormos.uk/4b/20/4b2073e3692966db53d7129a605fe81000c5374c040b442b99aa37c23e7911dd.jpg)
 
 [Stubborn Denial](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stubborn+Denial) | Art by [James Ryman](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22James+Ryman%22%5D)
 
@@ -208,7 +208,7 @@ In these borderline situations, what factors contribute to role assignment? The 
 
 In more concrete terms, Johnny's [Foundry Street Denizen](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foundry+Street+Denizen), if he's on the play, will usually unload damage faster than Jenny's [Foundry Street Denizen](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foundry+Street+Denizen), if she's on the draw. Jenny should identify herself as needing to play defense and trade creatures right away instead of trying to damage race.
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?multiverseid=383246&type=card)![](http://media.wizards.com/2014/images/daily/greaterthan.png)![](http://gatherer.wizards.com/Handlers/Image.ashx?multiverseid=383246&type=card)
+![](http://gatherer.wizards.com/Handlers/Image.ashx?multiverseid=383246&type=card)![](https://i.ormos.uk/59/35/593518a98b845f12afed27f7a3a2a2cd292d61d5bfaf80948a986ee97680b17b.png)![](http://gatherer.wizards.com/Handlers/Image.ashx?multiverseid=383246&type=card)
 
 The second factor is precisely what cards each player draws. Whose opening hand is better? Which player misses a land drop? Which player draws a bunch of creatures and which draws a bunch of removal spells?
 

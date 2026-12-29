@@ -70,7 +70,7 @@ render_recovery: []
 ---
 The sun glittered off the glass and steel buildings of New Capenna, and a pair of green and red birds chased each other through the air. Kamiz paused in the shadows while her apprentice stepped into the sun and gaped.
 
-![](https://media.wizards.com/2022/images/daily/SRvb19yoRz.jpg)
+![](https://i.ormos.uk/cb/66/cb6657a6142a55ba952415d777198ecb5f83fd86219d978b48bd13734caffc29.jpg)
 
 Art by: [Grady Frederick](https://web.archive.org/web/20220329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Grady%20Frederick%22%5D)
 
@@ -106,7 +106,7 @@ Kamiz tapped her foot. "Queza."
 
 "I see glowering and silent disapproval in your future, Queza," Tivit called. "I see. . .no, I see. . ."
 
-![](https://media.wizards.com/2022/images/daily/sw6E2Z5tbo.jpg)
+![](https://i.ormos.uk/a4/12/a412e8aaa0c0c2cd7abe069c7cd90422d7cfc4a258c6535d0dcbdcaf2f3261ce.jpg)
 
 Art by: [Chris Rahn](https://web.archive.org/web/20220329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rahn%22%5D)
 
@@ -152,7 +152,7 @@ Kamiz's wrist summons-charm tightened.
 
 "We'll know soon enough." Kamiz straightened her cuffs and walked to the back tapestries. Raffine was calling her to the Cloud Spire.
 
-![](https://media.wizards.com/2022/images/daily/YbualihzXo.jpg)
+![](https://i.ormos.uk/be/ba/beba9f498057fecdb3c00f8c0938fbbc0d3828ec304e1399ed440f2759c14541.jpg)
 
 Art by: [Chris Rallis](https://web.archive.org/web/20220329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rallis%22%5D)
 
@@ -188,7 +188,7 @@ Kamiz stood. "I will find your answer."
 
 Kamiz swallowed the lump in her throat. "Understood."
 
-![](https://media.wizards.com/2022/images/daily/tFlFyFvUlX.jpg)
+![](https://i.ormos.uk/39/90/39905eaa9bb1793f731237c6c2f4a616e910f5b4e3d7d2f8cf01b4a04d782f5e.jpg)
 
 Art by: [Johannes Voss](https://web.archive.org/web/20220329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Johannes%20Voss%22%5D)
 
@@ -282,7 +282,7 @@ Kamiz grunted. That is indeed what she paid Queza to do. "Very well. Question ev
 
 "Good. Let's go find a reporter."
 
-![](https://media.wizards.com/2022/images/daily/Y7vejTNoYN.jpg)
+![](https://i.ormos.uk/3a/33/3a334b320b9d7c08aeacdbef8f667307acc852c34eaa863b836fd5ecff4767c6.jpg)
 
 Art by: [Josh Hass](https://web.archive.org/web/20220329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Josh%20Hass%22%5D)
 
@@ -352,7 +352,7 @@ Queza and Oskar sifted through the trash Lacey left behind. Rats scurried from t
 
 "These are connected to Lacey." Oskar handed Kamiz a notepad, a business card, and a tight scroll. All three were blank.
 
-![](https://media.wizards.com/2022/images/daily/u4I4I5ELtt.jpg)
+![](https://i.ormos.uk/04/db/04db227cf3ddc0e8d949fe05c7cde9e273522fc83ccfa28339865b77848ccd46.jpg)
 
 Art by: [Leonardo Santanna](https://web.archive.org/web/20220329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Leonardo%20Santanna%22%5D)
 
@@ -480,7 +480,7 @@ Kamiz lifted her forehead from the elevator's glass wall and sighed. Blackbirds 
 
 "Understood," the aven surveillance chief responded. She closed the link and took a cleansing breath. The doors opened. Raffine paced as before. For a moment she looked. . .smaller. Diminished. As she knelt, Kamiz inspected the sanctum's magnificent architecture. The walls, the carvings. The stained glass.
 
-![](https://media.wizards.com/2022/images/daily/mujDDbGSz9.jpg)
+![](https://i.ormos.uk/d0/33/d033c47c4d79c26483eacb863838cb911a60948383efd9d11f17b16fa3919303.jpg)
 
 Art by: [Sam White](https://web.archive.org/web/20220329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Sam%20White%22%5D)
 
@@ -552,7 +552,7 @@ Kamiz knew she decorated the tank with contract breakers, dipped in gold and sil
 
 Lagrella pulled a scroll and fountain pen from her coat. "The Prophecy is locked in a vault below Nido Sanctuary. A demon foretold New Capenna's destruction. When the city's Halo supply is gone, we die. I don't mind telling you, soon you won't remember."
 
-![](https://media.wizards.com/2022/images/daily/58HYwXwOnc.jpg)
+![](https://i.ormos.uk/6f/20/6f207213b04980b0e8539d4fda4648d8e8098e7f1d275e10e14047c0606f95f0.jpg)
 
 Art by: [Donato Giancola](https://web.archive.org/web/20220329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Donato%20Giancola%22%5D)
 

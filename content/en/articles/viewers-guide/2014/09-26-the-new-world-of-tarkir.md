@@ -72,19 +72,19 @@ Today's the big day. *Khans of Tarkir*is now officially released, and Standard h
 
 Before we get to that...
 
-![](http://media.wizards.com/images/magic/daily/vg/2014/spellslingers_vg20140912.jpg)
+![](https://i.ormos.uk/92/c5/92c5232ca63d0752b571fd266871e956d618bd53d898ab56a736164dc55a264b.jpg)
 
 In this week's episode of Spellslingers, Sean "Day\[9\]" Plott battles with Michelle "Esper" Roberson of Frag Dolls fame. Will Michelle's previous *Magic* experience give her the upper hand against Sean even with a deck out of her comfort zone, or will Sean be able to overcome her flurry of fast spells?
 
 You can watch the episode in its entirety below!
 
-![](http://media.wizards.com/2014/images/daily/vg20140926_vgweek6.jpg)
+![](https://i.ormos.uk/91/f7/91f77850920a4c102b05f5386b690f9a141da5eee4ba67932ac92627fd349e26.jpg)
 
 Week 6 of the Vintage Super League takes place next Tuesday! While Stephen Menendian faces off against Hall of Famer Luis Scott-Vargas in hopes of clinching a Top 4 playoff spot at 6–0, Bob Maher and Josh Utter-Leyton square off in a fight to stay out of last place.
 
 Join host and Hall of Famer Randy Buehler along with a rotating ensemble of league participants on Tuesday, 7 p.m. PT/2 a.m. GMT at [Twitch.TV/*Magic*](http://www.twitch.tv/Magic). You can get caught up to speed on previous weeks, as well as check out league decklists, by visiting [VintageSuperLeague.com](https://web.archive.org/web/20140926000000/http://magic.wizards.com/en/articles/archive/vg/VintageSuperLeague.com).
 
-![](http://media.wizards.com/2014/images/daily/vg20140926_openseries.jpg)
+![](https://i.ormos.uk/2f/dd/2fdd6a5d16be1d67b66cb6c8b3e59b5dd5a63967f300c45ef173b0d028617b14.jpg)
 
 And now, back to your Standard discussion.
 

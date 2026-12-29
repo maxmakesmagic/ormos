@@ -132,7 +132,7 @@ What are you testing for? What are you actually learning? Why are you even playi
 
 Today, let's talk about the best ways to playtest for Constructed tournaments.
 
-![Trial of Solidarity](http://media.wizards.com/2017/images/daily/cartdart_AKH_Trial-of-Solidarity.jpg)
+![Trial of Solidarity](https://i.ormos.uk/4e/b9/4eb9be004630b43c66db859fb48934fc494c17c5d91705fc8da704a4865bbb80.jpg)
 
 [Trial of Solidarity](https://web.archive.org/web/20170601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trial+of+Solidarity) | Art by [Daniel Ljunggren](https://web.archive.org/web/20170601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bDaniel%5d+%5bLjunggren%5d)
 
@@ -169,7 +169,7 @@ For example, if your goal is to identify if it's better to be aggressive or defe
 
 Have goals.
 
-![Trial of Knowledge](http://media.wizards.com/2017/images/daily/cardart_AKH_Trial-of-Knowledge.jpg)
+![Trial of Knowledge](https://i.ormos.uk/8a/00/8a00bbb8d43c977153181e702027b01b9aeff8e347a3afcea21c283645ee4825.jpg)
 
 [Trial of Knowledge](https://web.archive.org/web/20170601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trial+of+Knowledge) | Art by [Viktor Titov](https://web.archive.org/web/20170601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bViktor%5d+%5bTitov%5d)
 
@@ -189,7 +189,7 @@ Whether you won or lost a lot in playtesting is vastly less important than how y
 
 Talk a lot with your playtesting partner or team. Come to conclusions as a group about what seems to be working and how matchups seem to feel. The end result of playtesting isn't about generating raw matchup numbers or filling out a spreadsheet of which matchups are advantaged where; it's about figuring out how to use all of the information you've collected to make the best decisions possible.
 
-![Trial of Strength](http://media.wizards.com/2017/images/daily/cardart_AKH_Trial-of-Strength.jpg)
+![Trial of Strength](https://i.ormos.uk/08/4a/084a95378a70dec51d9ec022695266829b72ad260e99d3b78f0f88a654300c7e.jpg)
 
 [Trial of Strength](https://web.archive.org/web/20170601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trial+of+Strength) | Art by [Kieran Yanner](https://web.archive.org/web/20170601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bKieran%5d+%5bYanner%5d)
 
@@ -209,7 +209,7 @@ Now, if you had played post-sideboarded games, you would know that you needed re
 
 If you're only going to play a ten-game set as described above, I'd do something like four pre-board and six post to give you the best feel for it. But often, you'll want to complete the ten-game set and then talk about switching to several sideboarding games. And, of course, it has to do with what your goals are: if your goal is to specifically figure out what's key in Game 1, then playing post-sideboard won't help you much!
 
-![Trial of Ambition](http://media.wizards.com/2017/images/daily/cardart_AKH_Trial-of-Ambition.jpg)
+![Trial of Ambition](https://i.ormos.uk/08/e0/08e0de0332cf8d4740b9fc84578a8869dcda5e0f3143a6e60c0dac99ebd012a7.jpg)
 
 [Trial of Ambition](https://web.archive.org/web/20170601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trial+of+Ambition) | Art by [Johan Bodin](https://web.archive.org/web/20170601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bJohan%5d+%5bBodin%5d)
 
@@ -229,7 +229,7 @@ In a perfect world, I'd like to have played every deck I expect to play against 
 
 The best player in the room is often not the one who has most mastered a deck—it's the one who has most mastered the format.
 
-![Trial of Zeal](http://media.wizards.com/2017/images/daily/cardart_AKH_Trial-of-Zeal.jpg)
+![Trial of Zeal](https://i.ormos.uk/92/1c/921c083c964e113d21a07163c13a42d75d31c7b037c953fa28c873b3e119dfc3.jpg)
 
 [Trial of Zeal](https://web.archive.org/web/20170601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trial+of+Zeal) | Art by [Svetlin Velinov](https://web.archive.org/web/20170601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bSvetlin%5d+%5bVelinov%5d)
 

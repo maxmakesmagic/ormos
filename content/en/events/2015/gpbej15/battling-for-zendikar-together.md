@@ -58,7 +58,7 @@ What does the community have to say about this unprecedented format being featur
 
 # The Rough Road Ahead
 
-![](http://media.wizards.com/2015/events/gpbej15/DingJiaXu2.jpg)  
+![](https://i.ormos.uk/8e/c8/8ec842b09dcdbb69a6874797f594531abacd0218531b899da66916eb604b6fdc.jpg)\
 *Xu Su, Jia Bin and Ding Yi were near the top of the standings yesterday, but failed to keep up the momentum.*
 
 The trio of Ding Yi, Jia Bin and Xu Su have been witnessed lurking near the top of the standings all weekend. Despite gathering a head of steam yesterday, being paired against a series of formidable opponents have dashed their Top 4 hopes.
@@ -81,7 +81,7 @@ Super Sunday Series 2014 Top 8 competitor Gao Tan is one of the cheeriest person
 
 Perhaps the most accomplished Chinese player left in this tournament was Zhang Zhiyang. Aside from being crowned a World Team Champion at the World Championships in 2009, he has also made it to the Top 8 of three Grand Prix. Because of that, Zhang is widely regarded as one of the greatest minds in all of China.
 
-![](http://media.wizards.com/2015/events/gpbej15/LiuHeZhang.jpg)  
+![](https://i.ormos.uk/50/b6/50b611a737e3a93746445c5d9f7abde9e3c448fb4c4f5613fda07aac43f7e87e.jpg)\
 *Liu Yuchen, He Yue & Zhang Zhiyang are playing a tense win-an-in match!*
 
 Together with Liu Yuchen and He Ye, they just picked up a second loss which means they're still in contention and will need to face off Wescoe/Hoaen/Hron. While the Americans are already locked, they still need to play for the top seed in order to choose whether to play or draw in the Top 4 matches.
@@ -92,7 +92,7 @@ If Liu/He/Zhang triumphs, then there is hope for China!
 
 Last but not least, the reigning China National Champion Sun Bo has been having a rather enjoyable weekend.
 
-![](http://media.wizards.com/2015/events/gpbej15/JiaSunAi.jpg)  
+![](https://i.ormos.uk/e9/a0/e9a0a8ca93d2fd3c123da0f6a45e4183beaebbd66700b738539528b6ba2cd845.jpg)\
 *Ai Bingye, Sun Bo and Jia Hao have enjoyed the roller-coaster ride!*
 
 **Sun:** It's not everyday that I get to play with Jia Hao and Ai Bingye. They might not be the best players in the mainland, but they're the greatest buddies and Team Limited is a lot of fun. Usually, I travel for overseas events and it gets a little lonely. It's refreshing to be playing Team Limited, actually.

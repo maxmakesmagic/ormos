@@ -75,14 +75,14 @@ render_recovery:
 
 The talk of the tournament had been how aggressive strategies just aren't viable in Dominaria limited. In the finals though, it was quite the opposite. It started already in the draft, where Antonio Pinto managed to put together an aggressive Red-Green deck with several [Llanowar Elves](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) and haste creatures like [Skizzik](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skizzik) and [Grand Warlord Radha](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Warlord+Radha). His deck ended up looking like a text book example on how to prove the naysayers wrong and he ran over his opponent Matthew Foulkes in two quick games.
 
-![](http://media.wizards.com/2018/events/gpbol18/Skizzik.jpg)  
+![](https://i.ormos.uk/0b/7f/0b7f1e9adebbf0096b8a0332e9c60d97c254bf72ba66d57d686adb29c3fe10e2.jpg)\
 *Antonio Pinto couldn't have been more happy with his aggressive Red-Green deck and kept turning his creatures sideways for a quick victory.*
 
 Meanwhile in the middle seat Davide Miani defeated Fabrizio Anteri by casting multiple cheap Black and White creatures, including multiple copies of [Rat Colony](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rat+Colony) and an equipped [Jousting Lance](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jousting+Lance) to get by any blockers.
 
 It did look like Peter Ward and his Green-Black Saproling deck was winning against Usama Sajjad's Blue-Red tempo deck, but it was all in wane as both his teammates lost their matches before he got a chance to finish his. In the end Pinto, Miani, and Sajjad took home the trophy with their aggressive approach, going against the stream, winning the finals 2-0.
 
-![](http://media.wizards.com/2018/events/gpbol18/Bologna-Winners.jpg)  
+![](https://i.ormos.uk/11/4f/114fd52626caf9ab202d1a8b50a2b1a05972909df535c823d41a1a17c7af5d22.jpg)\
 *Antonio Pinto, Davide Miani and Usama Sajjad, winners of Grand Prix Bologna 2018.*
 
 # Guess Who's Back?
@@ -93,7 +93,7 @@ For Anteri personally, qualifying for the Pro Tour again meant a lot.
 
 "It feels good, and will be fun to bring my teammates to their first Pro Tour. The only problem is that now I have to learn Legacy," he said with a smile.
 
-![](http://media.wizards.com/2018/events/gpbol18/Bologna-Finalists.jpg)  
+![](https://i.ormos.uk/28/68/28681c7296951b6f063d7a1f669b78d62f40e070ba2dac763bf2d45007041936.jpg)\
 *Second place finishers Fabrizio Anteri, Matthew Foulkes and Peter Ward.*
 
 # Amazing Black-White Decks in the Semi-Finals
@@ -102,7 +102,7 @@ It was a long weekend with decklists of all colours and flavours, but if you are
 
 (Yes, they were in two different drafts, but they were so spectacular, so I decided to write about them regardless)
 
-![](http://media.wizards.com/2018/events/gpbol18/Black-White-1.jpg)
+![](https://i.ormos.uk/aa/50/aa506e7023d7eb8fcf9168193a4db6573df5a66ac8e8c3f75e03c7535df0e91e.jpg)
 
 <section class="archive-deck" data-deck id="usama_sajjad">
 <h2>Usama Sajjad</h2>
@@ -169,7 +169,7 @@ It was a long weekend with decklists of all colours and flavours, but if you are
 </div>
 </section>
 
-![](http://media.wizards.com/2018/events/gpbol18/Black-White-2.jpg)
+![](https://i.ormos.uk/83/64/83646857d88d2a6255f8ea226dccb1260c606a1c249ce8b44813646e42102445.jpg)
 
 <section class="archive-deck" data-deck id="matthew_foulkes">
 <h2>Matthew Foulkes</h2>
@@ -243,7 +243,7 @@ One of the big, like literally big, stories from Bologna was the presence of a 7
 
 He did have a little trouble making Karn actually say something. So we pulled the mask off from the giant silver metal guy and took a chat with the cosplayer behind the creation.
 
-![](http://media.wizards.com/2018/events/gpbol18/Dom-Atlas.jpg)  
+![](https://i.ormos.uk/67/a5/67a5e7e02eee5ba89ef35ff9544820759d98dda861a0ee0eaf00db47528dcbf1.jpg)\
 *Dom Atlas didn't catch quite as much attention when he wasn't wearing the 7 feet tall Karn costume he made for this weekend. He did bring a copy of the card though.*
 
 As it turns out, the man behind the silver mask was 29-year-old Swiss Magic player Dom Atlas, who gladly took time to tell us a bit about his costume and how he ended up putting a smile on almost everyone's face in Bologna this weekend.
@@ -290,14 +290,14 @@ With any new format it's interesting to examine card preferences of the players 
 
 First up was Spanish Pro Javier Dominguez, who true to the rumours of Spaniards loving their burn spells chose a red one mana spell as his pick.
 
-![](http://media.wizards.com/2018/events/gpbol18/Javier-Dominguez.jpg)  
+![](https://i.ormos.uk/81/18/8118a40dc1cd40832c71963b0e330f8716fb98e41251667fa28541dc9ec3a8bc.jpg)\
 *True to his country's colours, Dominguez chose a red card as the best common of the set.*
 
 "[Shivan Fire](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Fire) is the best common in my opinion. Either that or [Eviscerate](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eviscerate), but I think [Shivan Fire](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Fire) is better as it's the only card that trades up in tempo. You can both cast that to kill or finish off a blocker and keep developing your board since it only costs one mana. So yeah, [Shivan Fire](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Fire) is my pick," he said.
 
 Ok, I admit it. I chose the topic slightly to be able to use the catchy headline. Regardless, Dominaria is really a new format, and it truly was exciting to hear what the players thought of it. Martin Jůza, currently ranked 12th among the top 25 players is always a good name to turn to for advice in new formats, and Dominaria proved no different. He had spent the entire week before the Grand Prix practicing team sealed with his teammates and was probably the most experienced Dominaria player in the room when the tournament started.
 
-![](http://media.wizards.com/2018/events/gpbol18/Martin-Juza.jpg)  
+![](https://i.ormos.uk/7f/49/7f493653c5092642f9a0efb4264faf69432f4f08324d185c805785b300d13622.jpg)\
 *Martin Jůza, probably the player with most experience with Dominaria limited in the room.*
 
 "The format is different from previous ones mostly because it's slower. Games go long which makes it important to have some good rares in team sealed. If a game goes for 20 turns there's a high chance you will end up drawing it too. There' also a lot of removal in the format, but you need to know when to use it and when to save it for a potential bomb rare in the late game."
@@ -308,7 +308,7 @@ Like many other players Juza said he disliked 2/2 creatures for two mana, since 
 
 At the middle of Day Two a British team of Matthew Foulkes, Peter Ward and Fabrizio Anteri found themselves at the top of the standings, so I asked for their take on the best commons in the format.
 
-![](http://media.wizards.com/2018/events/gpbol18/Anteri.jpg)  
+![](https://i.ormos.uk/a1/f5/a1f5d085a3b53ed75a5c7244a7c16abe0977f6ef5998757a694ab18860d654f2.jpg)\
 *Anteri and Foulkes favoured an innocent looking 1/2 for three mana.*
 
 "[Skittering Surveyor](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skittering+Surveyor) is the best common," both Anteri and Foulkes quickly agreed.

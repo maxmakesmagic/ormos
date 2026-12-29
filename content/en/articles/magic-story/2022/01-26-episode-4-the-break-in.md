@@ -142,7 +142,7 @@ Tamiyo studied the jellyfish-like wires for a moment before taking the emperor's
 
 The emperor's jaw tensed. Above her, Kyodai howled in confusion. "Do what you must."
 
-![](https://media.wizards.com/2022/images/daily/Nn237sndyw.jpg)
+![](https://i.ormos.uk/41/43/414341d70697720fd9403d6a116848476e395bd57f318721fbbb37eb78978eeb.jpg)
 
 Art by: [Alix Branwyn](https://web.archive.org/web/20220126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Alix%20Branwyn%22%5D)
 
@@ -224,7 +224,7 @@ Light-Paws didn't just stumble into a bow—she practically collapsed into it. E
 
 The emperor twisted her mouth. "Please—we have little time for formalities. Risona and the Asari Uprisers are on their way to Eiganjo as we speak. We must prepare our forces at once."
 
-![](https://media.wizards.com/2022/images/daily/nsdnw723gs.jpg)
+![](https://i.ormos.uk/6f/cc/6fccd7b91a19a2ebc7435e3a3a0822f8a1a7d47947bed1298a0a34047659cbf9.jpg)
 
 Art by: [Ekaterina Burmak](https://web.archive.org/web/20220126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ekaterina%20Burmak%22%5D)
 
@@ -366,7 +366,7 @@ And he'd promised the emperor. . .
 
 Tamiyo's face was blank. Controlled. "It is not your fault, Kaito. You could not have known what would happen."
 
-![](https://media.wizards.com/2022/images/daily/nsa27hs23d.jpg)
+![](https://i.ormos.uk/7b/ab/7babafd71ab067aa524b62b4e361cb4f447932b25aafbc502e36f60481e1d95d.jpg)
 
 Art by: [Marta Nael](https://web.archive.org/web/20220126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Marta%20Nael%22%5D)
 
@@ -460,7 +460,7 @@ He let out a dark chuckle. "Your problem," Tezzeret said icily, "is that you dep
 
 Something cracked against the back of Kaito's head, and everything around him faded to black.
 
-![](https://media.wizards.com/2022/images/daily/9wb2b6wb23.jpg)
+![](https://i.ormos.uk/cc/f3/ccf322900dd029924471e5a0d65f92b88dd66a59a0079f0e451afb1cf7e25555.jpg)
 
 Art by: [Lie Setiawan](https://web.archive.org/web/20220126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Lie%20Setiawan%22%5D)
 
@@ -528,7 +528,7 @@ The Wanderer brought her sword down like a blow from the heavens and cleaved Jin
 
 The wound was severe, and the metallic cry that erupted from his throat rattled through her eardrums. The Wanderer fought her way to Kaito and Tamiyo, both bound to surgical tables like they were being readied for an experiment. She took one look at the restraints and cleaved them apart, too.
 
-![](https://media.wizards.com/2022/images/daily/An23724fds.jpg)
+![](https://i.ormos.uk/a7/34/a73428438a2da60a798b65c3766761495bad80eec2a973c95bf1a2b7eeb236fa.jpg)
 
 Art by: [Cristi Balanescu](https://web.archive.org/web/20220126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Cristi%20Balanescu%22%5D)
 

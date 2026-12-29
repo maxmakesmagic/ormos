@@ -71,7 +71,7 @@ One of the recurring themes of this column is the ongoing struggle of players to
 
 One, 28-year-old Seattle transplant Eric Pei, just qualified for his second Pro Tour in three Grand Prix attempts with his Top 4 finish at [Grand Prix Los Angeles](/en/articles/event-coverage/undated/grand-prix-los-angeles-2014-coverage-events). He had previously qualified for [Pro Tour *Journey into Nyx*](/en/articles/event-coverage/undated/pro-tour-journey-into-nyx-coverage-events) with a 3rd-place finish at [Grand Prix Sacramento](/en/events/2014/gpsac14/martell-displays-mastery-of-theros-in-sacramento). Pei (in a refreshing change from so many of the people who I interview in this column, who have been playing *Magic* since they were Kindergarten age) has only been playing the game for a handful of years.
 
-![](http://media.wizards.com/2014/images/daily/pei_twtw20141024.jpg)
+![](https://i.ormos.uk/20/de/20de975b46f7164cab30c3798bfce4a513a94f7b2b097bf3a54724924134428c.jpg)
 
 *Eric Pei*
 
@@ -248,11 +248,11 @@ Pei recently moved from the Bay Area to Seattle and I had to wonder what impact 
 
 I will be hopping on a train early this Saturday morning and making my way to the Philadelphia Convention Center. While you might assume I was doing this just to get a DiNic's Roast Pork Sandwich, I am actually heading there to be part of the commentary team for Eternal Weekend. Joining me throughout the weekend will be an impressive roster of Eternal masters, such as Chris Pikula and Pro Tour Hall of Famers Bob Maher and Randy Buehler.
 
-![](http://media.wizards.com/2014/images/daily/EternalWeekend_blk.jpg)
+![](https://i.ormos.uk/52/54/5254321e0bc36edac999ec4a4677f1107acb718d282741d6bfc19b1b8fe3d86e.jpg)
 
 Saturday is the Legacy Championship and Sunday will be the Vintage Championship. The prize for each event is a stunning new original art piece for the winner. The Legacy Champion will receive [Gaea's Cradle](https://web.archive.org/web/20141024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Cradle) and the Vintage winner walks away with new art for [Mox Pearl](https://web.archive.org/web/20141024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Pearl). While we get to see plenty of face-to-face Legacy being played each weekend at the Open Series, it is rare to see face-to-face Vintage played for such high stakes. Randy Buehler has been doing his best to change that with the [Vintage Super League](http://vintagesuperleague.com/), which [streams Vintage on *Magic Online* every Tuesday](http://www.twitch.tv/magic), with the format's best players going at it in round-robin style. I turned to him for a quick Q&A about what to expect if you tune in to [the coverage this weekend](http://twitch.tv/cardtitan).
 
-![](http://media.wizards.com/2014/images/daily/buehler_twtw20141024.jpg)
+![](https://i.ormos.uk/52/69/526930e1190ff1f76754deb4d04c61fc9b8af7479b38b57707cd52268af6bc6c.jpg)
 
 *Hall of Famer, Randy Buehler*
 
@@ -292,7 +292,7 @@ The new hotness is definitely the two delve cards from Khans. [Treasure Cruise](
 
 # Unfinished Business: September Player of the Month ([#MTGPoM](https://twitter.com/hashtag/mtgpom))
 
-![](http://media.wizards.com/2014/images/daily/potm_sept.jpg)
+![](https://i.ormos.uk/b1/fd/b1fd69065ccf536a98dd86ad8e36170ec22e393d747e45c36992a86cb07dd38b.jpg)
 
 *September Player of the Month, Brandon Nelson*
 

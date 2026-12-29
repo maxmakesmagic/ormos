@@ -61,7 +61,7 @@ render_recovery:
 ---
 Hall of Famer William "Huey" Jensen, currently ranked 22nd in the Top 25 Rankings, is widely considered to be one of the best Limited players of all time. Yesterday, he went 9-0 in the Sealed portion, which meant that he was in a prime position to add another Grand Prix Top 8 to his résumé if he could navigate the draft tables well.
 
-![](http://media.wizards.com/2016/events/gpbar16/gpbar16_drafting_jensen-1.jpg)
+![](https://i.ormos.uk/07/1f/071f6000295cf1a1502c60ae1b59f6418cd16fe89674607f5352eeef087c3e35.jpg)
 
 Jensen didn't play professionally during the original *Innistrad* block, so this was his first professional-level event where each booster contained at least one double-faced card. Since this was a new experience for many of the players in Day 2, everyone found a sheet of paper on their draft table with instructions on how to handle double-faced cards (DFCs). At Professional Rules Enforcement Level, this piece of paper with guidelines read as follows:
 
@@ -179,6 +179,6 @@ Jensen registered the following 40 cards.
 
 "It was a pretty straightforward draft and build," Jensen said. Although he had some werewolf-themed cards, there was no reason to go all-in on that, and since he already had plenty of alternative three-drops, all copies of [Convicted Killer](https://web.archive.org/web/20160417000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Convicted+Killer) ended up in his sideboard.
 
-![](http://media.wizards.com/2016/events/gpbar16/gpbar16_drafting_jensen-2.jpg)
+![](https://i.ormos.uk/b9/7d/b97dd8f4590eeb8a23c12d4b563bf7fb2f1c31d4686179885d5f68a317bef19e.jpg)
 
 Jensen's record with the deck was 2-1, which meant that he would go into the second draft with an impressive 11-1 record.

@@ -65,7 +65,7 @@ Undefeated.
 
 It's a nice crown to take away from Day One of a Grand Prix. Starting Day Two well positioned for a Top 8 run is what players work hard to find, and there were ten who stood poised for the prize. These are the matches we saw.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/ruan.jpg)
+![](https://i.ormos.uk/85/53/8553bbdd776017774711d3b829c6e0714bb627592e98fb2bc6c8a240993b428b.jpg)
 
  
 
@@ -73,7 +73,7 @@ Michael Peterson, with a typical Mono-Black Devotion deck, faced off against Kai
 
  
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/Froehlich.jpg)
+![](https://i.ormos.uk/20/3e/203eaa4262697eab4ccfa35abaa9bce495877543014484724ea85745860d366f.jpg)
 
  
 
@@ -81,7 +81,7 @@ Michael Peterson, with a typical Mono-Black Devotion deck, faced off against Kai
 
  
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/Shahar.jpg)
+![](https://i.ormos.uk/12/c7/12c7cfae186157a5807c742faf72887ed905cfa6724dd8d179a6e1bf6620b86e.jpg)
 
  
 
@@ -89,7 +89,7 @@ Michael Peterson, with a typical Mono-Black Devotion deck, faced off against Kai
 
  
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/holiday.jpg)
+![](https://i.ormos.uk/2b/0c/2b0ca7bd8a725a719e909c1d4014ba2da485e3fc44a05a2669e39af053026763.jpg)
 
  
 
@@ -97,7 +97,7 @@ Nathan Holiday, with a Mono-Blue Devotion list, aimed his perfect hopes against 
 
  
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/Butakov.jpg)
+![](https://i.ormos.uk/20/e1/20e102616a5a733b82120d5a04133c73f29a37073ffb1011afebf12ee84cd2cf.jpg)
 
  
 
@@ -117,7 +117,7 @@ There was much more than just the ten running towards undefeated at the end of D
 
 And as a more digestible pie:
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpphx14/Rd9%20Meta%20Pie.png)
+![](https://i.ormos.uk/b8/e5/b8e50a39621f7d6406da703a18ad82d68bd8ca999530c1ae9d440b10a21bf7f7.png)
 
  
 

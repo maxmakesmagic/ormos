@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/teamlogos/dave&_adams.jpg)
+![](https://i.ormos.uk/7b/37/7b37d6057ad2e2346fc3efec6a4c1431bbe7cc7410a664798184b55afacf44eb.jpg)
 
 Team Dave & Adam's also features a crew of players with a range in success and experience looking to build upon their premier-level performances.
 

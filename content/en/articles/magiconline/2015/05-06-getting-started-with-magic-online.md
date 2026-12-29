@@ -72,15 +72,15 @@ You've signed up for an account and downloaded the *Magic Online* client—all y
 
 The Collection Scene is where you can find the entirety of your *Magic Online* collection, as well as where you can search for cards you don't own yet—it's also where you'll find your Starter Kit! Click the other products tab to find your Starter Kit.
 
-![](http://media.wizards.com/2015/mtgo/open_starter_kit_1.png)
+![](https://i.ormos.uk/93/7d/937d5b487d109eaf6eba876b6cf3d5a2d5c5d5434a569292f3bde25e0610a763.png)
 
 Right-click on the New Player Starter Kit and select "open 1 of these."
 
-![](http://media.wizards.com/2015/mtgo/open_starter_kit_3.png)
+![](https://i.ormos.uk/b4/e3/b4e35485d139b63fdcd4337f452747436a0f2fb7aad565b93a6ac0beac3b8244.png)
 
 Now, the contents will be added to your collection!
 
-![](http://media.wizards.com/2015/mtgo/open_starter_kit_4.png)
+![](https://i.ormos.uk/e8/08/e808125eb1052359dd0e599ec2e465b9712d94378d0d2fb27b228b21c45d414d.png)
 
 Check out the Collection and Deckbuilding [tutorial video](https://www.youtube.com/watch?v=v9SJyUPh3-s#t=190) for a visual walkthrough of opening your Starter Kit and a guide to [navigating your collection](http://youtu.be/v9SJyUPh3-s?t=1m16s).
 
@@ -102,31 +102,31 @@ If you prefer video tutorials, check out the [Collection and Deck Building](http
 
 Once in the Colleciton Scene, you'll need to make sure you have "Cards" selected to view your full *Magic Online* collection and create a deck.
 
-![](http://media.wizards.com/2015/mtgo/make_a_deck_1.png)
+![](https://i.ormos.uk/24/18/24182ff5fac9a79940e00ae1914504bf613e7483ad17ab27c7678a51085d2bb2.png)
 
 You can start a new deck by clicking the “New Deck” icon in the lower left corner, or in the deck area if no deck is open. You can also double-click on a card or right-click on a card when no deck is open to start a new deck containing that card.
 
-![](http://media.wizards.com/2015/mtgo/make_a_deck_2.png)
+![](https://i.ormos.uk/1c/90/1c908d0e859406fbfdd41cde2a70dd1f2b9341a48894d195743aba97387cfe2f.png)
 
 ### Building and Editing a Deck
 
 To add cards to the open deck, you can double-click on a card in the Matches section, or right click on a card and choose one of the “Add…” options in the subsequent menu.
 
-![](http://media.wizards.com/2015/mtgo/make_a_deck_3.png)
+![](https://i.ormos.uk/6e/bb/6ebbc3eeff31c08a793c97f672ecb65d12e14550c6f510c9bf7a839b0cc943ec.png)
 
 Your deck will save when you navigate away from the Collection Scene or complete another action. If you are just tinkering and don’t want to overwrite your deck contents accidentally, right-click on a deck and choose “Open a new copy of this deck” in the menu.
 
 If there are any problems with your deck given its format, you will see a caution icon next to the deck name. Right-click on the icon to view a list of the problems with your deck.
 
-![](http://media.wizards.com/2015/mtgo/make_a_deck_4.png)
+![](https://i.ormos.uk/b8/3a/b83ac1e5118173108407073d66ae97d71964101a1442338be37d17cd58c98334.png)
 
 Once you correct the listed issues, and the deck is legal in its selected format, the caution icon will disappear.
 
-![](http://media.wizards.com/2015/mtgo/make_a_deck_4.5.png)
+![](https://i.ormos.uk/27/00/27007ea9e57e2d581422ad865cf5b4ef2364063144c9443d9012c15511f5cf5b.png)
 
 You can sort and view your deck in different ways; explore the options by right-clicking in the deck area. You can also adjust the dividers between the four sections of the Collection tab, allowing you to customize your view.
 
-![](http://media.wizards.com/2015/mtgo/make_a_deck_5.png)
+![](https://i.ormos.uk/5a/b6/5ab67695ece475b8036bb8bab71db24c74ec863814c413c514dd172eb348d67c.png)
 
 If your deck is constructed legally and all the cards in it are in your collection, there will be no caution symbol and you are ready to play. Head to the Play Lobby and find a challenger!
 

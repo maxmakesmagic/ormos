@@ -1325,7 +1325,7 @@ DAY TWO    [10](https://web.archive.org/web/20161008040229/http://magic.wizard
 
 [Grand Prix Washington DC 2014 Finals: Mike Sigrist vs. Yuuya Watanabe (Booster Draft)](#) [Grand Prix Washington DC 2014 Semifinals (Booster Draft)](#) [Grand Prix Washington DC 2014 Quarterfinals (Booster Draft)](#) [2014 GP DC Watanabe top8 Draft](#) [2014 GP DC Round 15](#) [2014 GP DC Round 14](#) [2014 GP DC Round 13](#) [2014 GP DC Tim Rivera Draft](#) [2014 GP DC Round 12](#) [2014 GP DC Round 11](#) [2014 GP DC Round 10](#) [2014 GP DC Conley Woods Draft](#) [2014 GP DC Calcano Draft](#) [2014 GP DC Round 9](#) [2014 GP DC Round 8](#) [2014 GP DC Round 7](#) [2014 GP DC Round 6](#) [2014 GP DC Round 5](#) 
 
-[![](http://media.wizards.com/2014/events/gpdc14/twitter.jpg)](https://twitter.com/search?q=%23gpdc)
+[![](https://i.ormos.uk/04/93/0493f65dd5dbf31a67fa1d96d495a2c907757245a1a451c29e76fd76a35c00de.jpg)](https://twitter.com/search?q=%23gpdc)
 
 ## FULL COVERAGE ARCHIVE
 

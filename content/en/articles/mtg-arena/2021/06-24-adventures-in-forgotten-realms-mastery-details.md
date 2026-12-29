@@ -83,7 +83,7 @@ render_recovery: []
 
 # *Adventures in the Forgotten Realms* Mastery Pass
 
-![Adventures in the Forgotten Realms Set Mastery promo image](https://media.wizards.com/2021/images/daily/e4QUSeXgWWg85PxF.png)
+![Adventures in the Forgotten Realms Set Mastery promo image](https://i.ormos.uk/c7/1b/c71b01fb78052d1c3a48f012f60e4d4d762244e86e35b37b4721b2fe72693fb4.png)
 
 ## Avatar
 

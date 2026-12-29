@@ -153,7 +153,7 @@ Having drafting a pool of solid UG, Shamsul then made another unconventional dec
 
 To enable the splash, Shamsul is running two copies of [Unknown Shores](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unknown+Shores). Would his plan work?
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/dr_shamsul.jpg)
+![](https://i.ormos.uk/d6/1b/d61b507309aa14ec040c36e4add2c55e510ff57410419b04572537811f904d98.jpg)
 
 <section class="archive-deck" data-deck id="grand_prix_kuala_lumpur_draft__shamsul_bahrin_zainuddin">
 <h2>Grand Prix Kuala Lumpur Draft #2 Shamsul Bahrin Zainuddin</h2>

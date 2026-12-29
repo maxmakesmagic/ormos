@@ -66,7 +66,7 @@ That, or just play it, as Hare chose to do.
 
 Across the table was a familiar foe: Mardu Vehicles, which Gervasi had expertly piloted through a field that had considered itself prepared to beat it. Still, the deck’s explosiveness combined with resiliency in the form of planeswalkers and [Scrapheap Scrounger](https://web.archive.org/web/20170212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger), had been enough to see it through the Top 8.
 
-![](http://media.wizards.com/2017/events/gppit17/f_gppitt17_HareFinals.jpg)
+![](https://i.ormos.uk/8d/67/8d67ce2fbceee49274975fd142fe664751be0a5d1728e6e2fa07bf3d5d1bccda.jpg)
 
 # The Games
 
@@ -80,7 +80,7 @@ Gervasi had access to much better options after sideboarding, as he brought in p
 
 He would need every piece of it, as Hare again had a second-turn [Winding Constrictor](https://web.archive.org/web/20170212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winding+Constrictor) followed by three straight [Walking Ballista](https://web.archive.org/web/20170212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walking+Ballista), which proceeded to systematically dismantle his board of two [Veteran Motorist](https://web.archive.org/web/20170212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Motorist). [Gideon, Ally of Zendikar](https://web.archive.org/web/20170212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) stemmed the bleeding, but when [Fatal Push](https://web.archive.org/web/20170212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatal+Push) took out [Aethersphere Harvester](https://web.archive.org/web/20170212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethersphere+Harvester) Gideon wasn’t far behind.
 
-![](http://media.wizards.com/2017/events/gppit17/f_gppitt17_GervasiFinals1.jpg)
+![](https://i.ormos.uk/f6/ed/f6edbcde92327191b74487b08719f4e62763af367f3a12bc3d3f585d351d0fd0.jpg)
 
 Things were looking dire for Gervasi, and he needed a big play. Fortunately, that was exactly what he had with the biggest vehicle of them all (flavor-wise, anyway): [Skysovereign, Consul Flagship](https://web.archive.org/web/20170212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skysovereign%2C+Consul+Flagship). It took down the Snake to set up an even bigger removal spell in [Fumigate](https://web.archive.org/web/20170212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fumigate) on the next turn.
 
@@ -100,4 +100,4 @@ Then began the string of draws that Hare will remember forever. [Verdurous Gearh
 
 Just like that, things had swung back. And when Gervasi’s draw step failed to turn up the second [Fumigate](https://web.archive.org/web/20170212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fumigate), just like that he dropped his cards and put out his hand, congratulating Ryan Hare on becoming the champion of Grand Prix Pittsburgh.
 
-**![](http://media.wizards.com/2017/events/gppit17/f_gppitt17_Trophy.jpg)**
+**![](https://i.ormos.uk/07/99/079922d6fb4dfb68dd3af79ff80f0d8a204e36a9a1fde7f167c6aacb917553a4.jpg)**

@@ -86,7 +86,7 @@ In the first game, Siow got off to a fast start on the play with a pair of two d
 
 The game degenerated into a race where Siow had [Mystic of the Hidden Way](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+of+the+Hidden+Way) and Maynard had [Alabaster Kirin](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alabaster+Kirin) and [Bloodsoaked Champion](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodsoaked+Champion).
 
-![](http://media.wizards.com/2014/events/gpott14/rd12maynard.JPG)
+![](https://i.ormos.uk/1c/fa/1cfa52375c72f5eb219baa7fe90bf2f5ff2765831cbc5f22d7c1876c9e1d1e3c.jpg)
 
 *Pascal Maynard*
 
@@ -102,7 +102,7 @@ In the second game, Maynard got on the table quickly with a pair of morphs, [Ala
 
 The flyers kept coming, and Siow was quickly losing the race. Maynard unmorphed [Krumar Bond-Kin](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krumar+Bond-Kin) to block and trade with Siow's bear token, but Siow had [Dragonscale Boon](https://web.archive.org/web/20141123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonscale+Boon) and was able to accomplish a very nice tempo swing.
 
-![](http://media.wizards.com/2014/events/gpott14/rd12siow.JPG)
+![](https://i.ormos.uk/47/cb/47cb788ae42c698cd21c0720ba5c53cbd08701a54281e7e838eab5daab8ff654.jpg)
 
 *Lucas Siow*
 

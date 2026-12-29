@@ -63,7 +63,7 @@ render_recovery: []
 ---
 After we received the gorgeous Kenrith family portrait from artist Ryan Pancoast, Senior Art Director Cynthia Sheppard decided to catch up with Kate Elliott, author of *The Wildered Quest*, to learn how she fleshed out one of Eldraine's royal families.
 
-![](https://media.wizards.com/2019/images/daily/GyQJVaY4dT.jpg)
+![](https://i.ormos.uk/ad/af/adafca8561d62296b2711c722a2c87ee4d5e3053bf29f0ea3d548abd74216a22.jpg)
 
 Art by: [Ryan Pancoast](https://web.archive.org/web/20190912000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ryan%20Pancoast%22%5D)
 
@@ -87,7 +87,7 @@ Erec is still quite young and one of those children who is cautious about new ex
 
 Hazel on the other hand is an absolute troublemaker, able to talk rings around you, argue her way into and out of misadventure, and persuade and prod her band of loyal friends into all kinds of reckless mischief. Perhaps swimming in the moat (which is forbidden), figuring out where the perilous books of lore are locked away in the library, or setting just one foot into the Wilds at Choking Drum. Just one foot. Not two. Really.
 
-![](https://media.wizards.com/2019/images/daily/XSSgkzxEiN.jpg)
+![](https://i.ormos.uk/29/7c/297c833e7324ac5536129f0b56f2e2eb1f6fd1ad2cb826bda5c0fea2e803d3eb.jpg)
 
 ***CS****: Kate, I'm curious to hear about your experience writing a story set in this world. As a prolific writer of fantasy genre novels, what interested/inspired you the most about Eldraine as a fantasy setting?*
 

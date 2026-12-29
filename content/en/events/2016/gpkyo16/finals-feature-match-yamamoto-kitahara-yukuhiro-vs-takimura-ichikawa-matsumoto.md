@@ -58,7 +58,7 @@ On one side of the table sat Kentaro Yamamoto, Hiroaki Kitahara, and Ken Yukuhir
 
 Facing off against them was one of the Japanese super teams of the event: Yuki Matsumoto, Yuuki Ichikawa, and Kazuyuki Takimura. While they finished day 1 with a single loss, they ran the tables on day 2 and finished the swiss atop the standings. In the semifinals they quickly removed Czech hopefuls, (25) Petr Sochůrek, Tom Ristovsky, and Pavel Matousek. In their final draft of the weekend, Takimura brought a standard blue black deck, Matsumoto brought a stock white green deck, and Ichikawa brought a very aggressive white red deck.
 
-![](http://media.wizards.com/2016/events/gpkyo16/gpKyoto16_finalsFM.jpg)
+![](https://i.ormos.uk/39/14/39144e2343eefb8a5ca06307d7bf2d60d2f04a4498747c8600ad77ac921e68ac.jpg)
 
 # Kazuyuki Takimura (Blue Black) vs. Kentaro Yamamoto (White Red)
 
@@ -106,7 +106,7 @@ Without answers to the fliers and facing down 8 damage on the 5th turn Yukuhiro 
 
 Ken Yukuhiro defeats Yuki Matsumoto 2-1
 
-![](http://media.wizards.com/2016/events/gpkyo16/gpKyoto16_YukuhiroTeam.jpg)
+![](https://i.ormos.uk/ff/8d/ff8de60357e9ee85ba482866d0c7c9ce4eaf54b4f8b927d187fe9456fc859d91.jpg)
 
 # Yuuki Ichikawa (White Red) vs. Hiroaki Kitahara (Black Green)
 
@@ -116,7 +116,7 @@ Things continued to go back and forth, with Spirit tokens from Ichikawa looking 
 
 **Kitahara 1 - 0 Ichikawa**
 
-![](http://media.wizards.com/2016/events/gpkyo16/gpKyoto16_IchikawaTalking.jpg)
+![](https://i.ormos.uk/63/e5/63e53821b206ca43b76c3e8e46b25c0e2281c54e54c8a71204071871684832ff.jpg)
 
 Looking to reverse how things went in the previous game, Ichikawa began game 2 with a pair of [Dawn Gryff](https://web.archive.org/web/20160911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawn+Gryff)s. From there he was able to drop Kitahara to 13.
 
@@ -124,7 +124,7 @@ Right when Kitahara looked like he could mount a defense, Ichikawa used [Alchemi
 
 **Kitahara 1 - 1 Ichikawa**
 
-![](http://media.wizards.com/2016/events/gpkyo16/gpKyoto16_FinalsIchikawa.jpg)
+![](https://i.ormos.uk/89/50/8950e013bd005f0a9e792be8502487a4a06785361e1aa6b343bdabce83a381e2.jpg)
 
 Ichikawa began things with a [Gibbering Fiend](https://web.archive.org/web/20160911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gibbering+Fiend), while Kitahara played a [Wailing Ghoul](https://web.archive.org/web/20160911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wailing+Ghoul). While the 1/3 kept Ichikawa's Devil at bay, he quickly followed it up with a [Howlpack Wolf](https://web.archive.org/web/20160911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howlpack+Wolf) and a [Dawn Gryff](https://web.archive.org/web/20160911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawn+Gryff)
 
@@ -138,4 +138,4 @@ Surveying the board, Ichikawa cast [Otherworldly Outburst](https://web.archive.o
 
 **Congratulations to your GP Kyoto 2016 Champions: Yuki Matsumoto, Yuuki Ichikawa, and Kazuyuki Takimura!**
 
-![](http://media.wizards.com/2016/events/gpkyo16/gpKyoto16_FinalsChampions.jpg)
+![](https://i.ormos.uk/2f/d6/2fd6d4604d645da1b60cf601a62bf6a7e6af6fda92bf5a76b56fe12a27af7e40.jpg)

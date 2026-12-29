@@ -54,7 +54,7 @@ render_recovery: []
 ---
 The newest superteam on the block, Team Ultra Pro was born, in part, out of a common need for a more flexible approach to tournament preparation. These are players with full-time jobs and responsibilities that prohibit the kind of intense, focused testing that we’ve come to expect from the big names. They burst onto the scene at Pro Tour Dragons of Tarkir and this weekend they’re showing that they’re no flash in the pan. I sat down with Paul Rietzl to get an inside look at how the team works, especially at a Grand Prix where the stakes are lower and only part of the team is in attendance.
 
-![](http://media.wizards.com/2015/events/gptor15/gptor15_ultrapro-art.jpg)  
+![](https://i.ormos.uk/b4/68/b468a990515cdd6bec559f662daec2de605602b78275f9dfdbdd60b143d7dc8d.jpg)\
 *Team Ultra Pro*
 
 First I asked Rietzl to walk me through their Pro Tour prep. “It was a very piecemeal approach to things. People would focus on their own thing. While a lot of the other guys were working on Limited, I was on Magic Online playing Fate Reforged Standard because I hadn’t played it in months. Then Dragons of Tarkir hit Magic Online and everything flipped. I was jamming draft after draft, and others were tackling Dragons Standard. It wasn’t a formalized setting.” It might sound strange to talk about that kind of teamwork, but it was about generating as much information as possible. “It’s a great setup for being creative.”

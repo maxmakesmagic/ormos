@@ -103,7 +103,7 @@ We're just going to give you a little bit of information here, but make sure you
 
 So, what is *Double Masters*? Let's get into it!
 
-![2XM Logo](https://media.wizards.com/2020/images/daily/xHlFTHXU0J.png)
+![2XM Logo](https://i.ormos.uk/52/82/5282bc85ce68397ae2c65b14f468ed8f8dbb67820290f8ce1b22e7656945a926.png)
 
 ***Double Masters***
 

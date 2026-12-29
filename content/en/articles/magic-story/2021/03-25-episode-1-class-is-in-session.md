@@ -86,7 +86,7 @@ render_recovery: []
 ---
 In the seemingly endless halls of the Biblioplex, where arcane knowledge from countless worlds lined shelves that had seen the rise and fall of empires, it seemed as though the only sound on the whole plane of Arcavios was the *click* of heel on stone. Professor Onyx, as she was known here, took a deep breath as she walked, inhaling the smell of old paper and the familiar ozone that always seemed to accompany magic. She needed a break from yet another insufferable meeting. For all the wisdom and learning in this place, it was populated with some remarkably thickheaded individuals.
 
-![Professor Onyx](https://media.wizards.com/2021/images/daily/c4rd4r7_7Tdy2uDusD.jpg)
+![Professor Onyx](https://i.ormos.uk/b8/5a/b85a8e2e30b9e63b97c3158e33ad374a3759c9ee01f94206df40cac315853382.jpg)
 
 Professor Onyx | Art by: [Kieran Yanner](https://web.archive.org/web/20210325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Kieran%20Yanner%22%5D)
 
@@ -232,7 +232,7 @@ Will smiled as he followed his sister toward the looming gates. They were massiv
 
 He'd only taken a few steps when he abruptly realized Kasmina wasn't following them. He and Rowan turned and looked back, curious. "Aren't you coming?"
 
-![Card not yet previewed](https://media.wizards.com/2021/images/daily/c4rd4r7_Uh6TdsoUdD.jpg)
+![Card not yet previewed](https://i.ormos.uk/ee/87/ee871ab2c23f03587fceb64f1e9c161c9fd81ade91a653e614dae97d4a706b54.jpg)
 
 Art by: [Brian Valeza](https://web.archive.org/web/20210325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Brian%20Valeza%22%5D)
 
@@ -262,7 +262,7 @@ Before Will could form a response, shouts rang out from farther inside the campu
 
 "Hey!" called Will, starting after her. "Wait up!"
 
-![Card not yet previewed](https://media.wizards.com/2021/images/daily/c4rd4r7_BdhS27Ds88.jpg)
+![Card not yet previewed](https://i.ormos.uk/4f/de/4fde956262a768ba321fa3dcfe351711727c205049b122fbee9fce7c21319673.jpg)
 
 Art by: [Manuel Castañón](https://web.archive.org/web/20210325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Manuel%20Casta%C3%B1%C3%B3n%22%5D)
 
@@ -406,7 +406,7 @@ After a moment, Rowan turned and left. Will grabbed his books and hurried after 
 
 * * *
 
-![Card not yet previewed](https://media.wizards.com/2021/images/daily/c4rd4r7_Tdys8DsouY.jpg)
+![Card not yet previewed](https://i.ormos.uk/61/77/6177b0f5cc4d5daca4ac5e17e6acb3bd7e5e0f56af9fde51564bb3ea1d358960.jpg)
 
 Art by: [Piotr Dura](https://web.archive.org/web/20210325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Piotr%20Dura%22%5D)
 

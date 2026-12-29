@@ -81,7 +81,7 @@ When working on *Magic* sets, this comes out in a number of ways. Two-card combo
 
 Now, there is a big difference between speaking your mind and getting your way. Letting people know how you feel or what concerns you have is almost always useful. Not letting the rest of the project continue until your demands have been satisfied only leads to nothing getting done, ever. Much like before, the goal for any creative project shouldn't be that it is led by committee, and if someone attempts to get their way on all decisions, then others will as well, and everything will get muddy.
 
-![Djeru's Resolve](http://media.wizards.com/2017/images/daily/cardart_AKH_Djerus-Resolve.jpg)
+![Djeru's Resolve](https://i.ormos.uk/86/2a/862ae52fb5dae3f11cbc1932bb3e0678ad7508fffc9b9832e41098f0edf80b8a.jpg)
 
 [Djeru's Resolve](https://web.archive.org/web/20170602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Djeru%27s+Resolve) | Art by [Kieran Yanner](https://web.archive.org/web/20170602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Kieran+Yanner%22%5d)
 

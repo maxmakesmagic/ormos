@@ -64,14 +64,14 @@ Though everyone’s appetites have been whet for the second set in the *Amonkhet
 
 Plenty of players who didn’t have ... “optimal” days yesterday in the Legacy Grand Prix, tried their hand at Sealed. And a whole smattering of pros were more than happy to go back to 40-card decks, as many are not known for their Legacy prowess.
 
-![](http://media.wizards.com/2017/events/gplv17/g_Flock.jpg)![](http://media.wizards.com/2017/events/gplv17/g_Sajgalik.jpg)  
-![](http://media.wizards.com/2017/events/gplv17/g_Steve-Rubin.jpg)![](http://media.wizards.com/2017/events/gplv17/g_Utter-Leyton.jpg)
+![](https://i.ormos.uk/ce/9e/ce9ed0a2914c064c6e440ecc86c8c6826b8a4f01ce94a1a3452cc7228c402d67.jpg)![](https://i.ormos.uk/7b/7a/7b7a8502f1d889699ef2792f6bcf628786a78c97b846963ef419c345fa36b879.jpg)\
+![](https://i.ormos.uk/72/5d/725dba60c76c39e66d791d9ed5f59ac91e16ec9509408535fe2f11796c86d189.jpg)![](https://i.ormos.uk/6b/e9/6be9f4d3bff682f6b39c541351f4473ba779aa4b8e5d5417f357059b9c1042ba.jpg)
 
 *Dana Fischer*
 
 But it wasn’t just pros who showed up—but future pros as well! One in particular always makes an impression at each Grand Prix she attends—the young Dana Fischer. Now having competed in just about every variety of Grand Prix *Magic* has to offer, she’s set a new goal—to be the youngest player ever to make the second day of a Grand Prix.
 
-![](http://media.wizards.com/2017/events/gplv17/h_Dana-Fisher-1.jpg)
+![](https://i.ormos.uk/d7/11/d71119875e57adff6d9c87306605399a06c9206f06206b1e86ea463e64f07e46.jpg)
 
 Though she didn’t achieve her goal today, she’ll have another opportunity tomorrow, as she sleeves up Elves for the Modern Grand Prix!
 
@@ -83,13 +83,13 @@ Though she didn’t achieve her goal today, she’ll have another opportunity to
 
 There are always plenty of powerful decks abounding in a room of over 2,500 players, but Team Channel Fireball Fire’s Corey Burkhart had a less-than-absurd pool that he spun it into some gold. We highlighted his building process [here](/en/events/2017/gplv17/corey-burkhart-building-with-the-mono-grixis-man), and Corey was pumped to play Grixis in all three formats. His combination of powerful spells and the cycling to stave off early pressure led him through the day and allowed him to finish with a respectable 7-2. Corey was having so much fun riding the Grixis train to value town. Peppering quotes throughout the rounds like, “Oh, we’re putting on a clinic here," he was just having the time of his life.
 
-![](http://media.wizards.com/2017/events/gplv17/Corey-Close-up-combo.jpg)
+![](https://i.ormos.uk/54/11/5411db07cafd734122b762d30850f157e9fd46040ffb325af17a7905b8445c05.jpg)
 
 **More than Just the Main Event**
 
 *Massive* Hour of Devastation *Debut*
 
-![](http://media.wizards.com/2017/events/gplv17/Bolas-arrives.jpg)
+![](https://i.ormos.uk/e1/85/e185326648408cfb611b660cfdec220a43d70d4e9f02f5e206d7f4a31d0f6572.jpg)
 
 Firstly, let’s get something straight, *Hour of Devastation* looks awesome, and “Massive *Magic*", *Magic* played with human-sized cards, is also awesome. Check out Meghan Wolff’s [article](/en/events/2017/gplv17/nicol-bolas-brings-devastation-to-vegas) to see all the haps with this exciting event that was smushed right in the middle of the two simultaneous Grand Prix. Look, all I’m gonna say is that few things can rival a pro-wrestling-style Nicol Bolas obliterating a sand sculpture to reveal giant new preview cards.
 
@@ -121,37 +121,37 @@ Or what about North American mainstay judge, Megan Linscott (who you might have 
 
 After all the thousands of players fought valiantly through their rounds, only an elite nine will go into the second day without a loss.
 
-![](http://media.wizards.com/2017/events/gplv17/h_Paul-Herr.jpg)
+![](https://i.ormos.uk/ef/ae/efae8e01e01ac317e109867f2f6083375e8efb94f5a5a22c35438a5336031c0e.jpg)
 
 Orange County California native Paul Herr beat James Fulgium to net his first Grand Prix 9-0. He’s been playing the game since *Mirage*, but only goes to about one or two Grand Prix a year. He, like many of the other SoCal *Magic*ians, remembers fondly the PTQ days back at the Costa Mesa Women’s Club (ask Paul Cheon or Brian Kibler about it sometime). But he’s probably happy to be playing under these tournament lights instead.
 
-![](http://media.wizards.com/2017/events/gplv17/h_Thiago-Rosenmann.jpg)
+![](https://i.ormos.uk/6a/4d/6a4d0e1728c83fd49809e2a368d12806c442e5e741f654defe881bb79cc51d5c.jpg)
 
 Thiago Rosenmann hails from Brazil. He was a little jittery after finishing 9-0, and he literally had goosebumps. He’s excited not only for his first 9-0, but also for his first time in America! He’s loving it, saying that the people are so polite—so Shhhh!, Don’t tell him the truth!
 
-![](http://media.wizards.com/2017/events/gplv17/h_Michael-Simon.jpg)
+![](https://i.ormos.uk/c2/83/c283cf9e1167b7094b92d63b60994ee286c0eca1e4d828f61da281b3b0fd8457.jpg)
 
 Michael Simon was excited too, but goosebump-less, as this is his fourth time finishing Day 1 in the pole position. He’s converted two of those to Top 8s so far (in Albuquerque and Chicago). And the one he didn’t convert, must have felt a bit like a Top 8, because he beat Jon Finkel on camera, then finished in 11th, and Finkel finished 12th.
 
-![](http://media.wizards.com/2017/events/gplv17/h_Steven-Deng.jpg)
+![](https://i.ormos.uk/13/dc/13dc1741ede7b3d0b05a9513e35a9b9e5d5d0e606b1ccca4435a12fdcc87f537.jpg)
 
 For Chicago’s Steven Deng today felt like vindication. He said he came back with a vengeance when he lost the RPTQ, and he needed to right the situation. “I’ve been practicing a lot," he said. This first 9-0 is only the beginning of the validation process. He’s got a few more rounds tomorrow, so we’ll see if he can pull through.
 
-![](http://media.wizards.com/2017/events/gplv17/h_Andrew-Cuneo.jpg)
+![](https://i.ormos.uk/93/b0/93b09a43d5fb44731b95889441d50742860ee9a14e797838a371525145ce3086.jpg)
 
 The biggest name in the bunch, Team Puzzle Quest’s Andrew Cuneo didn’t have the easiest time getting here. He said, “I literally thought this was the worst Sealed Pool I’ve ever had." He continued, “But I had [Sandwurm Convergence](https://web.archive.org/web/20170616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandwurm+Convergence) and I won every game with it." He wasn’t kidding. At all. That was his way to win, and he made it happen.
 
-![](http://media.wizards.com/2017/events/gplv17/h_Chris-Botelho.jpg)
+![](https://i.ormos.uk/d3/e6/d3e60018833f06cb75e1aaada8fdd828f9a50e919629d63f52321f420960ec09.jpg)
 
 Another notable name in the bunch of 9-0 bananas is Chris “Cat Pact” Botelho. Remembered for his dream Top 8 run with the [Harmless Offering](https://web.archive.org/web/20170616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harmless+Offering)-[Demonic Pact](https://web.archive.org/web/20170616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Pact) combo, Chris has today earned his first Limited Day 2. Undefeated seems like the best way to go, and fittingly, he got here on the back of [Regal Caracal](https://web.archive.org/web/20170616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Regal+Caracal)—another cat.
 
-![](http://media.wizards.com/2017/events/gplv17/h_Zach-Dunn.jpg)
+![](https://i.ormos.uk/74/4a/744a4cb6a3ae39c89ec95d2121910d79deb55e8178603eca0d58c63a7dcd8f48.jpg)
 
 Zach Dunn came from Palo Alto to Vegas with his father for his 14th birthday present. Though he’d gone to Grand Prix Oakland and San Jose before, he wasn’t able to make it to the second day. Imagine his father’s elation when he watched Zach win the last round of the day to not only make it to tomorrow, but do it in 9-0 style.
 
 Dunn was excited too, but maintained his composure. He’s focusing on the shift to draft tomorrow. The strategy completely changes, and he wants to be ready.
 
-![](http://media.wizards.com/2017/events/gplv17/h_Vincent-Pascoe.jpg)
+![](https://i.ormos.uk/b7/48/b74849cf00b1e7f904c80cae0c914e8fc68308a40fb80d1d176fa20db1a3d0bf.jpg)
 
 The last one to finish up was Vincent Pascoe, head of video production at an ad agency in Los Angeles. His *Magic* story is a fun weave back to today. After returning to the game after a six-year hiatus, he opened a Liliana in his first pack—amazed by this new “Planeswalker” card type. It seems fitting that at his first 9-0 tournament, he opened a Liliana in his Sealed pool.
 
@@ -159,6 +159,6 @@ Pascoe wanted to give shout out to sleep—it’s what got him here. And there�
 
 Lastly, Charles Wong’s defeat of Richard Tan was so swift, he ran out before I could grab him. But wait, there’s also another person to keep your eye out for, though he’s not part of the 9-0 Happy Club. It’s Brazil’s Thiago Saporito! The perennial Eeyore of the *Magic* community (in such an endearing way) was sad about his 8-0-1 finish. He’s part of the 8-0-1 Sadness Guild. Just look at how sad he is!
 
-![](http://media.wizards.com/2017/events/gplv17/h_Thiago-Saporito.jpg)
+![](https://i.ormos.uk/30/21/3021878104867ee4b3cd9e20202ad837d600cadc0a890e94631116158fe70e63.jpg)
 
 Those stories are only a fraction of the action that happened today—and they’ll be plenty more where that came from when we continue with more tomorrow! See you then.

@@ -136,7 +136,7 @@ Teyo glared at the skeleton and grumbled, "It's not working."
 
 The skeleton laughed again and said, "Well, at least you're entertaining me."
 
-![](https://media.wizards.com/2019/images/daily/cardart_RNA_Dead-Revels.jpg)
+![](https://i.ormos.uk/03/32/0332dce71582d702ead4a91662bb04d7974806dbb9a2a8ba4bb18cbbe6d5a545.jpg)
 
 [Dead Revels](https://web.archive.org/web/20190605000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dead+Revels) | Art by: [David Palumbo](https://web.archive.org/web/20190605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22David%20Palumbo%22%5D)
 
@@ -212,7 +212,7 @@ Dame Exava studied them in silence. Then she looked toward the pit. Lava bubbled
 
 But in that moment, Rakdos's booming voice echoed throughout the entire cavern: "*WHERE IS OUR EMISSARY?*"
 
-![](https://media.wizards.com/2019/images/daily/cardart_RNA_Rakdos-the-Showstopper.jpg)
+![](https://i.ormos.uk/8c/2a/8c2ad8cdff7070b22e252af12209142a070a58ed0fb92fc05dcc1d16fc540dfe.jpg)
 
 [Rakdos, the Showstopper](https://web.archive.org/web/20190605000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos%2C+the+Showstopper) | Art by: [Viktor Titov](https://web.archive.org/web/20190605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Viktor%20Titov%22%5D)
 
@@ -352,7 +352,7 @@ Hekara cartwheeled away. The cartwheel morphed into a somersault, which morphed 
 
 Once she had the high ground, Hekara materialized multiple razors in both hands and threw them all simultaneously. "Once a razorwitch, always a razorwitch!"
 
-![](https://media.wizards.com/2019/images/daily/cardart_RNA_Blade-Juggler.jpg)
+![](https://i.ormos.uk/d8/0e/d80ea06e1e89bb08bea5d82ddc76ae77d074ac94872b79db39a5659ad7a00f97.jpg)
 
 [Blade Juggler](https://web.archive.org/web/20190605000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade+Juggler) | Art by: [Dmitry Burmak](https://web.archive.org/web/20190605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Dmitry%20Burmak%22%5D)
 
@@ -468,7 +468,7 @@ Finally, Miss Revane nodded, saying, "It might be possible. The leylines were di
 
 Master Zarek, Mistress Kaya, and Queen Vraska were already present, as was Hekara, of course. Miss Lavinia arrived next. It seems Master Dovin Baan had fled Ravnica, and *Mistress* Lavinia was now acting guildmaster of the Azorius Senate.
 
-![](https://media.wizards.com/2019/images/daily/cardart_RNA_Lavina-Azorius-Renegade.jpg)
+![](https://i.ormos.uk/de/41/de411e18640697176c468ccbcce8149364b921b410e28348e486f8691f548687.jpg)
 
 [Lavinia, Azorius Renegade](https://web.archive.org/web/20190605000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavinia%2C+Azorius+Renegade) | Art by: [Steven Belledin](https://web.archive.org/web/20190605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Steven%20Belledin%22%5D)
 
@@ -590,7 +590,7 @@ I was the first to spot it, pointing up and shouting over the roar of the fire: 
 
 As the light from the fire had gleamed brighter and brighter, it had attracted the attention of one of the God-Eternals. I couldn't remember its name, but it had a kinda bird-shaped head and only one arm. The giant creepy crossed the plaza in tremendous strides and was soon looming over the ruins of the former embassy, peering down on Operation Desperation, still in progress, and all of *us*!
 
-![](https://media.wizards.com/2019/images/daily/cardart_WAR_God-Eternal-Kefnet.jpg)
+![](https://i.ormos.uk/19/b6/19b68d03ceafd10e9c05bf8f876887a3ad87c6c19abf68a8daf85c8390bc790c.jpg)
 
 [God-Eternal Kefnet](https://web.archive.org/web/20190605000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=God-Eternal+Kefnet) | Art by: [Lius Lasahido](https://web.archive.org/web/20190605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Lius%20Lasahido%22%5D)
 

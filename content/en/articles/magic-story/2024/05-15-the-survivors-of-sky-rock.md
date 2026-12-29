@@ -92,7 +92,7 @@ Right now, it was the water that he was working on.
 
 With help from the kor Abeena, he was in the process of repositioning the nearest floating rock waterfall so that its precious stream of life-giving water would rain down onto the far end of the hedron camp where the survivors could safely and easily access it.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_irUQ5GmTXX.jpg)
+![](https://i.ormos.uk/5c/d6/5cd605ad36c79b1f8696896bae4c66bfb64f7ee84873d2d155cb33b606b9b160.jpg)
 
 Art by [Adam Paquette](https://web.archive.org/web/20240515000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Adam+Paquette%22%5d)
 
@@ -116,7 +116,7 @@ His appreciation for this world had grown immeasurably in just the short time he
 
 "Brace!" Gideon ordered. He tapped into his reserves of power and grounded himself to the hedron; he became as immovable as the thickest of Zendikar's trees. The others tightened their grips and steeled themselves as Abeena flung another rope with a thick hook out to a third floating rock.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_9qQm70BtPX.jpg)
+![](https://i.ormos.uk/f4/85/f48563136a586ca878c65920d8cbce0619dd94e9b7a731758b72dff546fb9a4c.jpg)
 
 Art by [Steve Belledin](https://web.archive.org/web/20240515000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Steven+Belledin%22%5d)
 
@@ -160,7 +160,7 @@ Tazri had been cold toward him ever since Vorik had taken Gideon's suggestion ov
 
 Gideon couldn't help but grin at the sight. "Keeping spirits high is never a waste of time."
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_lZaUFeX8OP.jpg)
+![](https://i.ormos.uk/60/ad/60ad70f9df5ca3aa215815b4fbc27f8a5ba32fc0432d765b286db553ee7fd3f1.jpg)
 
 Art by [Dan Scott](https://web.archive.org/web/20240515000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dan+Scott%22%5d)
 
@@ -196,7 +196,7 @@ A coughing fit from the direction of Vorik's tent drew both their attention.
 
 Gideon paced at the far north end of Sky Rock, the din of the waterfall barely audible in the distance. He was waiting for the rest of his hunting party; the same six who had helped him pull in the waterfall would now help him track a gnarlid—or a baloth, if they were lucky.
 
-![](http://media.wizards.com/2015/images/daily/qrt85lbzzf.jpg)
+![](https://i.ormos.uk/fb/83/fb83e36e88cf9fd325e981063319ec9cc9e2c1dc408ab16bea58ca689f3a2e09.jpg)
 
 Art by [Eric Deschamps](https://web.archive.org/web/20240515000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 
@@ -252,7 +252,7 @@ But if they came in a group . . . "Hurry up, Jace," Gideon breathed.
 
 Gideon took a step back as an enormous blue and white manta descended from above and hovered an arm's length in front of him. The elf on its back looked slightly out of place, but not uncomfortable. She knelt tall, her back straight. Her arm was raised, holding a spear.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_ysegoN5BHr.jpg)
+![](https://i.ormos.uk/0b/d5/0bd53c22930d77b56de596931855a6a67e3bbce5923b250a0c2d740bd61ef4bd.jpg)
 
 Art by [Dan Scott](https://web.archive.org/web/20240515000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dan+Scott%22%5d)
 
@@ -296,7 +296,7 @@ But that was not enough damage to slow it down.
 
 "Incoming!" a panicked voice called out from below. It was one of the refugees—a human woman with long silver-gray hair. She had seen the Eldrazi.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_5cUSTUFyVy.jpg)
+![](https://i.ormos.uk/b4/cd/b4cd632cb27247e4a35a60b2ea439490e2bc3be8404a1a2dd26ff9a76aba2a71.jpg)
 
 Art by [Aleksi Briclot](https://web.archive.org/web/20240515000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Aleksi+Briclot%22%5d)
 
@@ -396,7 +396,7 @@ The others behind her held up their fingers too. Gideon recognized the gesture. 
 
 "Ondu!" A young woman in the group balked. "There's hardly anything left of Ondu."
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_Br0qHmzDZo.jpg)
+![](https://i.ormos.uk/1e/cf/1ecf3838dc0e34b5b3c15ca5465922a1ea43928d148f97df994271d3128f8079.jpg)
 
 Art by [Jonas De Ro](https://web.archive.org/web/20240515000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jonas+De+Ro%22%5d)
 
@@ -448,7 +448,7 @@ Tazri glared at Gideon, a look that told him to stop talking, but he felt the ur
 
 "A route that will be rife with Eldrazi," Gideon cut in.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_6TOB6TuQWl.jpg)
+![](https://i.ormos.uk/b1/0c/b10c399caf2aaa867c3ffe724e22dd7e93f704ac9c44892fb23a59d535dabaf3.jpg)
 
 Art by [Adam Paquette](https://web.archive.org/web/20240515000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Adam+Paquette%22%5d)
 
@@ -476,7 +476,7 @@ Part of Gideon wanted to look away from the dust, from the dying commander, but 
 
 "You're insane," Tazri cut him off. "You were there, Gideon—for most of the battle at least. You saw our people fall. You saw the swarms of Eldrazi. How can you possibly think we stand a chance?"
 
-![](http://media.wizards.com/2015/images/daily/rj37auzaj7.jpg)
+![](https://i.ormos.uk/cd/36/cd36a225ff1c3d13eabc9b697cd029126117831ec4b762242b935020afe368c0.jpg)
 
 Art by [Aleksi Briclot](https://web.archive.org/web/20240515000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Aleksi+Briclot%22%5d)
 
@@ -494,7 +494,7 @@ Art by [Aleksi Briclot](https://web.archive.org/web/20240515000000/http://gather
 
 The three healers pushed past Gideon and Tazri.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_UK9JpEUCfp.jpg)
+![](https://i.ormos.uk/a0/90/a0906e77676ac3549a4167368587252237ca1a51fd07c8f378f685dadad0c878.jpg)
 
 Art by [Anna Steinbauer](https://web.archive.org/web/20240515000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Anna+Steinbauer%22%5d)
 
@@ -566,7 +566,7 @@ Gideon closed his thick fingers around the commander's wilting hand.
 
 The funeral was held at sunrise at the edge of the hedron, looking out over the land.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_ZOd4kfAjDr.jpg)
+![](https://i.ormos.uk/d6/28/d62814fefa9fd65b2a78e3254531cb60f107cd92a9fb1fc93b935d272a0302ac.jpg)
 
 Art by [Adam Paquette](https://web.archive.org/web/20240515000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Adam+Paquette%22%5d)
 
@@ -588,7 +588,7 @@ He stood, inhaling a great lungful of Zendikari air and letting the scent of the
 
 "In the same way that the corruption spread to claim our friend's body, so too do the corrupting monsters spread across this land. Each day is worse. Each day there are more. Each day they take more. We cannot let them do this any longer." He nodded to Vorik's body. "We have seen what happens when they are allowed to rampage at will. We cannot let what happened to our leader happen to this world."
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_bjt3ieQws8.jpg)
+![](https://i.ormos.uk/29/26/292653a4c0a7a80ad564087068822b1546da880de391222e0e2f3733bb928d5a.jpg)
 
 Art by [Vincent Proce](https://web.archive.org/web/20240515000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Vincent+Proce%22%5d)
 
@@ -606,7 +606,7 @@ It was a hard truth, but it was *the* truth, and these people deserved to know t
 
 A murmur rose up from the gathered crowd, but Gideon continued. There was more they had to hear. More he had to say. "Sea Gate is the heart of this world. It is the most strategic location, filled with weapons, food, and supplies. Fortifiable, defensible. Reclaiming it is only the first step. From there, we launch our own attack. We become the predators. We hunt the invaders. We wipe out the corruptors. We spread across the land and take back what is ours." He whipped his sural through the air. "We take back Zendikar!"
 
-![](http://media.wizards.com/2015/images/daily/ldhrbw81ua.jpg)
+![](https://i.ormos.uk/aa/4e/aa4e201cdfc50c56a18cbb19ec821e40424cd24d14290fd5d670f3e36df2a804.jpg)
 
 Art by [Dan Scott](https://web.archive.org/web/20240515000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dan+Scott%22%5d)
 

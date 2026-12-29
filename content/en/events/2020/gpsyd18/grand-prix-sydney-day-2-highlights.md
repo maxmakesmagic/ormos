@@ -58,7 +58,7 @@ Teams gradually peeled away from the Main Event as it got closer and closer to t
 
 Anyone who has ever played Team *Magic* of any kind, whether it be Two-Headed Giant or a Team Trios event like we have here in Sydney this weekend, they will tell you it's some of the most fun they've ever had playing *Magic*. But why is that? Most people probably don't give it too much thought, not wanting to look the Team *Magic* [Gift Horse](https://web.archive.org/web/20180415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gift+Horse) in the Mouth, but I thought I'd ask some of the players here this weekend what Team *Magic* means to them?
 
-![](http://media.wizards.com/2018/events/gpsyd18/D2_Sydney_Swannack-Shaynin-Griffin.jpg)  
+![](https://i.ormos.uk/02/fd/02fd76736a512612da694c2984c42e88df775ae24f1697828fcc94beb6bf34c3.jpg)\
 *Cole Swannack, Miroslav Shaynin, and Matthew Griffin.*
 
 Swannack: "I love not always having to finish my games because these guys finish first."
@@ -68,7 +68,7 @@ Shaynin: "It's great going 2-5 and still making Day 2 because Griff will always 
 Griffin: "I really like the seat-selection metagame. We figured out what the Level 1 plan was as far as where you seat your archetypes, and then went with the Level 2 plan."  
  Shaynin: "Then we ran into a bunch of geniuses who were on an entirely different Level, anyway, haha!"
 
-![](http://media.wizards.com/2018/events/gpsyd18/D2_Sydney_Cheung-Ding-Lou.jpg)  
+![](https://i.ormos.uk/00/1c/001c07e445a41c4c614fe908325a4edc682a150aa1c913690b3aa82d0b121419.jpg)\
 *Justin "Juzza" Cheung, Jack Ding, William Lou.*
 
 All three: "Jack getting carried!" followed by much laughter.
@@ -77,7 +77,7 @@ Lou: "Team events are the true spirit of the game," which caused more giggling f
 
 Ding: "It's about the stories we get to share together, and Juzza winning absurd matches that he shouldn't."
 
-![](http://media.wizards.com/2018/events/gpsyd18/D2_Sydney_Neeman-Egan-Kelly.jpg)  
+![](https://i.ormos.uk/23/d7/23d744bb254cd11b8c742f81f5a58591f8b75b24ed672cc6dccbfdb9786be492.jpg)\
 *Jeremy Neeman, Isaac Egan, John-Paul Kelly.*
 
 Egan: "Team events are just fun. You get to hang out with your old mates."
@@ -94,19 +94,19 @@ Egan, summing everything up: "They're more fun because you win *together*."
 
 Team Unified Constructed events come with an additional restriction: one deck cannot share any cards with another. For example, if one deck has a single [Rest in Peace](https://web.archive.org/web/20180415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rest+in+Peace) in its sideboard, there cannot be any more Rest in Peace's in either of the other two decks. Luckily, with Modern, this is less complicated than it sounds. As far as formats go, Modern boasts one of the widest variety of viable decks for a team to choose from. I thought I'd ask some of the teams this weekend how they approached choosing their decks and seating their players.
 
-![](http://media.wizards.com/2018/events/gpsyd18/D2_Sydney_Seck-Mines-Anderson.jpg)  
+![](https://i.ormos.uk/3b/e9/3be98f218ee53a2de6f3734d30c50e76577ec198c8e8679358c0e32af0ad6090.jpg)\
 *The Ben Seck, David Mines, and Matthew Anderson discuss their plays.*
 
 I chatted with Ben Seck at the start of Day 2 about their line-up. He described how they started with Matt Anderson on some kind of Blue Control deck in the middle seat because he was the most experienced with Modern, and because that archetype was where he was strongest. They knew they also wanted a Humans deck, because they felt it was the best deck in the format, and from there, all they needed was a third deck that didn't clash with the first two.
 
 Seck began testing Black-Red [Hollow One](https://web.archive.org/web/20180415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hollow+One) on *Magic Online*, but figured he was either doing something wrong or it just wasn't the deck for him when he went 3-2 in seven consecutive Modern Leagues with the deck. From there he tried [Krark-Clan Ironworks](https://web.archive.org/web/20180415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Ironworks) Combo, and found that more to his liking, which resulted in a line-up that took them to Day 2 with a 6-2 record overall.
 
-![](http://media.wizards.com/2018/events/gpsyd18/D2_Sydney_Estephan-Lewis-Jonns-Saunders.jpg)  
+![](https://i.ormos.uk/14/4a/144a4f504b55e7eb94780f5d22310702aba793e04b1b190dc98b74371044f096.jpg)\
 *Out of Ryan Lewis-Jonns, Lachlan Saunders, and Jessica Estephan, can you guess which of them would be most likely voted Team Clown?*
 
 Jessica Estephan was quick to explain that they had decided Humans and Black-Red [Hollow One](https://web.archive.org/web/20180415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hollow+One) were the best decks in the format, and that it was just a matter of figuring out what their third deck was. In the end, they decided Mono-Green Tron had the best matchups against what they expected people to bring in their line-ups and went with that. They also seated Lewis-Jonns in the middle as he was the most experienced in the format, and he would be able to keep an eye on the matches either side of him.
 
-![](http://media.wizards.com/2018/events/gpsyd18/D2_Sydney_Crasto-Rogers-Barlow.jpg)  
+![](https://i.ormos.uk/34/dc/34dcfdf07d211c277cea66f3671c6a53cfcc3bbb7f02487012a4c8d8ff7a55f7.jpg)\
 *Matt Rogers continues running the show for Dirk Crasto and Nick Barlow, even while posing for their photo.*
 
 Recognising Matt Rogers' handwriting across all three decklists submitted by their team, I figured he'd made a lot of the decisions around their line-up, which he cheerfully admitted to. Rogers himself was playing Blue Moon, because he felt it had great matchups against Humans, Tron, and Affinity, and they put Nick Barlow on Humans because they figured someone had to be playing the best deck and it would be silly not to. After that, they knew they needed a third deck that didn't rely on the [Lightning Bolt](https://web.archive.org/web/20180415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)s Rogers was using.
@@ -121,7 +121,7 @@ It was very clear at this point in the tournament that Jonathan Venturi, Benny Y
 
 As it was, both teams were paired down to teams on 31 points. Venturi/Yau/Beaujard sat down across from reigning Grand Prix Sydney 2017 Champions, Jim Wilks, Simon Linabury, and Ivan Schroder. It came down to the final game, but Beaujard's Humans proved too much for Schroder's White-Red Burn deck, and the Points Leaders knocked the Defending Champs out of contention and perched themselves happily on top of the standings.
 
-![](http://media.wizards.com/2018/events/gpsyd18/D2_Sydney_FinalRound.jpg)  
+![](https://i.ormos.uk/81/59/8159558e0a46905d38db427a13b0ef2a82626dd3ce92cf71d1fb59ef8bedcd86.jpg)\
 *Mathieu Beaujard and Ivan Schroder duke it out.*
 
 Over on the other table, O'Rourke/Golding/Frisch fell to New Zealanders Dirk Crasto, Matt Rogers, and Nicholas Barlow, after Rogers sideboarded in 3x [Madcap Experiment](https://web.archive.org/web/20180415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Madcap+Experiment) and 2x [Platinum Emperion](https://web.archive.org/web/20180415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Emperion) to brick wall Golding's Affinity deck. The Kiwis fluttered up to a comfortable 34 points, leaving O'Rourke/Golding/Frisch on 33 points and hoping their (admittedly great) tiebreakers would hold up.
@@ -134,7 +134,7 @@ Jessica Estephan, Ryan Lewis-Jonns, and Lachlan Saunders strode confidently into
 
 Venturi/Yau/Beaujard finally stumbled, falling to fourth seeds from Canberra, James O'Rourke, Jacob Golding, and Aidan Frisch, while Estephan/Lewis-Jonns/Saunders followed through to knock out the Kiwis, setting up the all lower seed finals.
 
-![](http://media.wizards.com/2018/events/gpsyd18/Finals_Underway.jpg)  
+![](https://i.ormos.uk/de/ac/deac4dad77db97ea02b37fec1cce6f20cb7ead083f56dc15742501b454ee320a.jpg)\
 *The Finals underway as Saunders, Lewis-Jonns, and Estephan face off against Frisch, Golding, and O'Rourke.*
 
 # The Finals
@@ -145,7 +145,7 @@ Frisch took Game 2 by pressuring Saunders with a pair of [Snapcaster Mage](https
 
 Saunders was the first to close out a match, his [Thought-Knot Seer](https://web.archive.org/web/20180415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer) outracing Frisch's [Vendilion Clique](https://web.archive.org/web/20180415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique), and less than a minute later, Estephan was finding lethal with her [Flamewake Phoenix](https://web.archive.org/web/20180415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamewake+Phoenix), a [Bloodghast](https://web.archive.org/web/20180415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodghast), and a [Lightning Bolt](https://web.archive.org/web/20180415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt).
 
-![](http://media.wizards.com/2018/events/gpsyd18/Finals_Estephan.jpg)  
+![](https://i.ormos.uk/9d/9c/9d9cebd9ef900255cd4a4ac89f1e8cd2d277567f1568527819b65f6335d26d16.jpg)\
 *Jessica Estephan makes* Magic *history as the first woman to win a Grand Prix.*
 
 A smile spread across Jessica Estephan's face, as she realised that she had just become the first woman to ever win a *Magic* Grand Prix, along with her great friends Ryan Lewis-Jonns, and Lachlan Saunders.

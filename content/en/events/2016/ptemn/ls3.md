@@ -72,7 +72,7 @@ I think he's been solidly in top five of all time for a little while now, and \[
 
 He is looking to be the second member of the secret wing of the Hall of Fame that only Jon Finkel is in right now. Only Jon Finkel has had a Hall of Fame career post-Hall of Fame. Luis is now joining him with a post-Hall of Fame career. Both of the inductees this year—Yuuya Watanabe and Owen Turtenwald—have three Pro Tour Top 8s, so this is certainly something you would think about in terms of a Hall of Fame candidacy."
 
-![](http://media.wizards.com/2016/events/ptemn/lsv_3top8s.jpg)  
+![](https://i.ormos.uk/18/dd/18dd2ace51277856c713c1c015466a9f3765d8e81658c1b5ce6a2abacb121cf7.jpg)\
 *Luis Scott-Vargas is cementing himself among legends this weekend.*
 
 This has been pretty incredible. After Worlds 2011, I didn't Top 8 a Pro Tour until earlier this year. That's a solid four-year gap, which at times was frustrating, and I had to think, was I doing something wrong? What was going on? I honestly don't think I was doing anything particularly wrong or right.

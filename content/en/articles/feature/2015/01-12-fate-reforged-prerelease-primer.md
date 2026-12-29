@@ -71,7 +71,7 @@ You may have known the Tarkir of the present, but the Tarkir of the past is a mu
 
 It's a whole new world—and a turning point in Tarkir's history, as Ugin is struck down by Nicol Bolas. But Sarkhan—and you—have a chance to change all that. Tarkir's fate is hardly a fixed moment in time. Right now, it can be changed.
 
-![](http://media.wizards.com/2015/images/daily/cardart_cruxoffate.jpg)
+![](https://i.ormos.uk/a2/a2/a2a2fdb4c559bf7ad2eec8ccb32856dd7ef0f38222a8b773b64f7ee4321e4f67.jpg)
 
 Crux of Fate | Art by [Michael Komarck](https://web.archive.org/web/20150112000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Michael+Komarck%22%5d)
 
@@ -97,7 +97,7 @@ Okay. So step one is you actually have to get to one of these "Prerelease" event
 
 Well, if you don't already have a local shop you frequent, be sure to check out the store locator to find one near you! That store may even offer preregistration. Prereleases are one of the most popular events we put on, so be sure to check and see if the store preregisters. The best time to find out an event is full is decidedly *not* when you show up and learn you can't play, so be sure to look ahead.
 
-![](http://media.wizards.com/2015/images/daily/uhend2frf8p_storefront.jpg)
+![](https://i.ormos.uk/95/37/953772c8923325c65e8e32a450bd2f42ea1f375059e5eaa6b8d44ceb1e8b46bf.jpg)
 
 Okay. Great. You've found your store—excellent!
 
@@ -115,37 +115,37 @@ Maybe you're entirely new. Maybe you're used to building with the clans we all k
 
 Well, at the *Fate Reforged* Prerelease, you will still be picking a clan. Abzan. Jeskai. Sultai. Mardu. Temur. These all still exist, even so far in the past. If you aren't familiar with *Khans of Tarkir*, each of these is based on a three-color "wedge" of *Magic*'s colors.
 
-![](http://media.wizards.com/images/magic/daily/ld/2014/ktkwedge.gif)
+![](https://i.ormos.uk/94/db/94db4cffa8d289e12bf024bdcd8ce7301c1ca1a18c62b37441692857f253314b.gif)
 
 The first thing you're going to have to figure out at the Prerelease is which clan you want to be! You'll receive a special box that helps you play that clan, so knowing that is important. What do all five do best? Well, to run down:
 
 ### Abzan
 
-![](http://media.wizards.com/images/magic/daily/features/2014/m25r9r3whp_ab.jpg)
+![](https://i.ormos.uk/f8/57/f857675a93def9917ef4c6a2326f31cee53826167a38c8f6fa77a2c61e1c3f72.jpg)
 
 In *Khans of Tarkir*, the weathered warriors of Abzan were known for their endurance. That's still true to some extent—but they're also given a bit more aggression this time around, and their creatures grow larger in small bursts rather than over time thanks to the new bolster mechanic!
 
 ### Jeskai
 
-![](http://media.wizards.com/images/magic/daily/features/2014/m25r9r3whp_js.jpg)
+![](https://i.ormos.uk/51/ea/51ea135b4071304ee1e7fd273b54197cff68466a43c84edc0dd2a8ead661f7d0.jpg)
 
 The nimble monks and enlightened students of cunning outdo their opponent through wit in combat. The Jeskai keep their prowess ability from *Khans of Tarkir*, which threatens to make their creatures to grow out of nowhere in combat—and makes each opponent think twice before tangling with a Jeskai warrior.
 
 ### Sultai
 
-![](http://media.wizards.com/images/magic/daily/features/2014/m25r9r3whp_st.jpg)
+![](https://i.ormos.uk/3e/27/3e2766c24bb7712d46f553bd27ed088ac83c51871d136bd25c9a3d5edec970b3.jpg)
 
 The Sultai clan deals in opulence and wealth—but make no mistake, for the Sultai are ruthless. Just like in *Khans of Tarkir*, the Sultai use death to their advantage by harnessing the delve mechanic to play their huge threats far earlier than they otherwise would.
 
 ### Mardu
 
-![](http://media.wizards.com/images/magic/daily/features/2014/m25r9r3whp_md.jpg)
+![](https://i.ormos.uk/4f/80/4f80d1131af0347525e9af9eefe3355cb7fbaf2d04cf43d47b50efee977fdf17.jpg)
 
 The Mardu clan embodies the speed of the dragon, and these bloodthirsty warriors tend to be just that in the game of *Magic*! Their new dash mechanic helps do just that: dash cards can come down and attack right away, but go back to your hand at the end of the turn. If you want to put on pressure quick and push damage out of nowhere, Mardu is the clan for you!
 
 ### Temur
 
-![](http://media.wizards.com/images/magic/daily/features/2014/m25r9r3whp_tm.jpg)
+![](https://i.ormos.uk/d3/80/d3800107e12a18f7b4fb94558c4d46e90c340ebb80274981586e978d964e06d6.jpg)
 
 The Temur clan fights with savagery. Even 1,280 years in the past, it's still all about size: the Temur clan's mechanic of ferocious rewards you for having a creature with power 4 or greater on the battlefield—making your big threats even more dangerous.
 
@@ -240,7 +240,7 @@ You also get a neat Spindown™ life counter.
 
 But perhaps most interesting of all is your chance to help revive Ugin—the achievement card.
 
-![](http://media.wizards.com/2015/images/daily/uhend2frf8p_achievementcard_EN.png)
+![](https://i.ormos.uk/e6/fc/e6fc5999d93710d929de8198304293dc0aac0ed55beeaa84f206c1e44d0859ec.png)
 
 That mean it's time to talk about something very, very important and special about the *Fate Reforged* Prerelease…
 
@@ -250,23 +250,23 @@ With *Fate Reforged*, there is a major activity that runs alongside the Prerelea
 
 Each store will be sent a pretty awesome centerpiece that looks like this:
 
-![](http://media.wizards.com/2015/images/daily/uhend2frf8p_achievements1.jpg)
+![](https://i.ormos.uk/28/27/2827f8059e7a2f37bc66188249e66d02d55105197c5b826dddaada9d31334603.jpg)
 
 To revive Ugin, there are three stages: activate the shard, create the cocoon, and then the final step of ultimately reviving Ugin. Similarly, this Prerelease activity has three stages—and the centerpiece transforms at each stage!
 
 During stage one, you can do any of the stage-one achievements to help toward opening the Ugin centerpiece. You only need to do one of them.
 
-![](http://media.wizards.com/2015/images/daily/uhend2frf8p_achievements2.jpg)
+![](https://i.ormos.uk/a8/2c/a82c74128d89316198f76d3f46a21b7af6fa0d1edb02b4cbffe8fce608423148.jpg)
 
 When it's done, let the person running the event know so he or she can record your progress. Shout it out, even, to display to the entire store that you have completed your task!
 
 Once enough people have done stage one, you'll move on to stage two—which works much the same:
 
-![](http://media.wizards.com/2015/images/daily/uhend2frf8p_achievements3.jpg)
+![](https://i.ormos.uk/c8/96/c896a9fdeac4854272206c58acbd8b53355550e4b1efd13f92f14a47fea71cad.jpg)
 
 And then, finally, you do that again with stage three:
 
-![](http://media.wizards.com/2015/images/daily/uhend2frf8p_achievements4.jpg)
+![](https://i.ormos.uk/16/ee/16ee0115855e32d415ee3c9a45efc8d3491df69e4be1b2df1d0aee8fed92f999.jpg)
 
 Once you have successfully revived Ugin, congratulations! You have changed the timeline! As you may have inferred from the third set's name being *Dragons of Tarkir*, dragons are back in the world in the future—instead of the dragonless landscape of *Khans of Tarkir*.
 

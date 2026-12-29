@@ -100,7 +100,7 @@ The Top 8 competitors at each Game Day event will receive a full-art promo of [C
 
 And finally, the winner of a Game Day event gets this program-exclusive playmat featuring the art from [Nissa, Vital Force](https://web.archive.org/web/20161020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Vital+Force). Use it with pride!
 
-![](http://media.wizards.com/2016/images/daily/818SF8CuDS_GD.png)
+![](https://i.ormos.uk/13/fe/13fe96886e35b24c9cb54d56389f85620e6b11d56e58963fe36b8e689ffdea46.png)
 
 Searching for Standard inspiration? Then check out the following posts from our Pro Tour *Kaladesh* coverage, featuring tons of successful decks from the event!
 

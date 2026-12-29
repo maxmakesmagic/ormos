@@ -74,7 +74,7 @@ render_recovery:
 ---
 Lands are arguably the most important part of any deck. You need to cast the right spells at the right times, but it's impossible without putting the right lands into play first.
 
-![](http://media.wizards.com/2015/images/daily/cardart_COK_Kodamas-Reach.jpg)
+![](https://i.ormos.uk/c5/c5/c5c5dccd3a59924c11fab9dd7e47589450ab2903bfe5e4e9aa883355c45a39ef.jpg)
 
 [Kodama's Reach](https://web.archive.org/web/20151008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach) | Art by [Heather Hudson](https://web.archive.org/web/20151008000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Heather+Hudson%22%5D)
 
@@ -92,7 +92,7 @@ Take a land like [Tundra](https://web.archive.org/web/20151008000000/http://gath
 
 The catch at any point in the game, of course, is playing basic lands first. This is where some of you may disagree with me: Some players do not use enough basic lands in their Commander decks. There are hundreds of lands available to use in Commander, and nearly every set seems to increase that number. Utility lands, spell lands, dual lands, tri-lands, and numerous other groups of nonbasic lands make it possible to put nothing but these into decks.
 
-![](http://media.wizards.com/2015/images/daily/Good-Ones.png)
+![](https://i.ormos.uk/c4/13/c413b7c5b0a1dab1074879ddd44f4cba9a74715701bf4b567d719fea437a908a.png)
 
 I believe that's a mistake.
 

@@ -74,7 +74,7 @@ He hated waiting. He had been still in the underbrush for several hours. His rig
 
 His chance at a second life, of a sort. The hedron was cold, and alien. Many years ago he would have been driven mad by this intrusion of magic and artifice directly into his body. There was no escaping its presence. Its pulsing. The hedron *thrummed*, although to a tune and tempo that only he could hear. He would live with it, though. His body and his mind were his own again. That freedom was worth any price.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_ingarrukswake.jpg)
+![](https://i.ormos.uk/4b/7f/4b7feaf9f6f689af5496e495c08fdaa91226600302de777b33b77758bf854187.jpg)
 
 [In Garruk's Wake](https://web.archive.org/web/20140820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=In+Garruk%27s+Wake) | Art by [Chase Stone](https://web.archive.org/web/20140820000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Chase+Stone%22%5D)
 
@@ -92,7 +92,7 @@ He had failed. He loosened his axe from the sheath on his back and drew it. The 
 
 "Liliana Vess." His voice was a full throaty rumble that carried across the clearing. Her smile became an open smirk.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_lilianaoftheveil.jpg)
+![](https://i.ormos.uk/dc/42/dc42bee8d2195986ed15108c03cfc3e391a74dbfc459ea50e2f44bd8cdf4532a.jpg)
 
 [Liliana of the Veil](https://web.archive.org/web/20140820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil) | Art by [Steve Argyle](https://web.archive.org/web/20140820000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Steve+Argyle%22%5D)
 
@@ -118,7 +118,7 @@ The figure barely came up to the middle of Garruk's chest, a scrawny, slight man
 
 Jace looked up from under his hood. "You've killed a lot of people, Garruk. I have to make sure that's not going to happen again."
 
-![](http://media.wizards.com/2014/images/cardart/cardart_jacethelivingguildpact.jpg)
+![](https://i.ormos.uk/fc/3c/fc3c0dac96f02b943a42b3d18ac7717ca74e2d0a3cc81cebd911e3b0f0852813.jpg)
 
 [Jace, the Living Guildpact](https://web.archive.org/web/20140820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Living+Guildpact) | Art by [Chase Stone](https://web.archive.org/web/20140820000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Chase+Stone%22%5D)
 
@@ -146,7 +146,7 @@ But so could he. He roared in the clearing as he unslung his axe. Figures of Jac
 
 Garruk swung his axe through the illusions. Each one shattered like glass. The air around Garruk solidified into an icy goo, his movements slowed, his breathing labored.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_gossamerphantasm.jpg)
+![](https://i.ormos.uk/80/4e/804eb6514f72d7df4a605f6d4dbb8b0d2a1bcb2b00855028ddae020205943024.jpg)
 
 [Gossamer Phantasm](https://web.archive.org/web/20140820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gossamer+Phantasm) | Art by [Jon Foster](https://web.archive.org/web/20140820000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jon+Foster%22%5D)
 
@@ -180,7 +180,7 @@ Garruk sighed.
 
 Garruk could feel the foreign touch in his mind, and despite all he had done to set up the encounter, he almost ended Jace's life there. He would kill every single person he could if it would keep him free.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_jacesingenuity.jpg)
+![](https://i.ormos.uk/b9/0f/b90fbce0729335a525343dd1ce40e1ea7c9bee829d8ea8fd9ebee31fa6c9c021.jpg)
 
 [Jace's Ingenuity](https://web.archive.org/web/20140820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Ingenuity) | Art by [Igor Kieryluk](https://web.archive.org/web/20140820000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Igor+Kieryluk%22%5D)
 
@@ -200,7 +200,7 @@ Garruk let go. Jace rubbed his neck, and Garruk could see the deep purple bruise
 
 Jace looked at him, and a picture of a library in Ravnica shimmered behind him. Images of Jace began stepping backwards into the library, image after image after image, each superimposing on top of one another in the library, and only the barest whisper of an image remained on Shandalar. And then Jace, and the vista into Ravnica, was gone.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_island_rtrhan.jpg)
+![](https://i.ormos.uk/97/c8/97c8c60d04394f44abfe4c6bc457e5dd0cceff27fd4c132b39d6494b6cc145fe.jpg)
 
 [Island](https://web.archive.org/web/20140820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) | Art by [Yeong-Hao Han](https://web.archive.org/web/20140820000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Yeong-Hao+Han%22%5D)
 
@@ -226,7 +226,7 @@ Many things about the situation annoyed Garruk. He wanted to rest. He was tired 
 
 "[You see what happened to Vronos.](https://web.archive.org/web/20140820000000/http://magic.wizards.com/en/articles/archive/hunter-cannot-pity-2014-07-16%20)" Garruk pointed to the mask still on his belt.
 
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_140109.jpg)
+![](https://i.ormos.uk/8b/fb/8bfbb1f1e97b5d2cb3697d2d147dd8e6620c1fa4a8cd1dba0fa432fb93744014.jpg)
 
 "I saw. I saw what happened to all of them. I needed more time to prepare. When I was ready, I came to get you. Then I saw you and Jace Beleren." There was a note of uncertainty in the harsh voice.
 

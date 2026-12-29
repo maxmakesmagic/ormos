@@ -70,7 +70,7 @@ It's a **lifestyle** that brings us all together. No matter where we are from, w
 
 Imagine this. You're walking down a street and later bump into this dude on the subway, wearing this inconspicuous (to the general public) T-shirt.
 
-![](http://media.wizards.com/2015/events/gpchi15/gpChiba15_BlueTee.jpg)  
+![](https://i.ormos.uk/1e/2f/1e2fb4242c0b3eda729a25fcb71f44acbbae0cf778f2b3b950cc002701daa352.jpg)\
 *The muggles see a drop of water. You see a Magic player.* 
 
 The next moment, you're talking about where you usually play Friday Night *Magic*, what his favorite color is (presumably blue), and who your favorite player is. You become "insta-friends" with this total stranger you've never met in your life and the next moment, you're planning a trip to a Grand Prix together with a bunch of both your friends.
@@ -79,33 +79,33 @@ The next moment, you're talking about where you usually play Friday Night *Magic
 
 *Magic* players will forsake their usual commitments for just one weekend and take the flight across the oceans or make twelve-hour road trips to converge at the biggest tournaments of each continent to play the one game that connects us all.
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba15_Fri_Ihoue_Hiroyuki_and_Onizuka_Ryo.jpg)  
+![](https://i.ormos.uk/27/db/27dbf44e21e6f3a961e3af9cb832e51aca21624473720518cc91ebe2aa744a24.jpg)\
 *"*Magic *will keep our friendship stronger than ever."* 
 
 For example, Ihoue Hiroyuki and Onizuka Ryo are two lifelong friends who've decided to share some quality time together this weekend. Not only did they spend the full day enjoying the wide selection of Public Events yesterday, they are also entered in the Main Event today.
 
 "Winning is not the most important thing for us. What matters most is that we're having fun playing a game that we enjoy."
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba15_Fri_Line.jpg)  
+![](https://i.ormos.uk/71/23/712324828527bd62d29a0dec89d9fbbf117705bb05d19dcdbb67c2e01bf5c5ae.jpg)\
 *"United we stand (in line)!* 
 
 Apparently, they are not the only ones who feel that way as evidenced by the throng of fans gathered at the Makuhari Messe this weekend. In fact, the event reached its registration capacity of 4000 in under ten hours and the dedicated tournament organizers had to find ways to enroll more people so as to avoid disappointment.
 
 Of course, this venue also has a place in Magic history and is most fondly remembered by Guillaume Matignon and Ivan Floch. The [2010 World Championships](/en/events/2010/worlds10/theres-no-jace-like-guillaume) was also held here five years ago and the individual portion was won by the Frenchman, while the Slovaks took down the team portion. 
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba15_Guillaume.jpg)  
+![](https://i.ormos.uk/80/6b/806baa60f8e8fb5b351ee1b0ecc22d872acefc05b1fbc89ac813509a7578e224.jpg)\
 *There's No Jace Like Guillaume.* 
 
 Today, the record-smashing number of players in attendance has made Grand Prix Chiba the largest tournament in the history of Japan and Asia Pacific, a statistic that will go down in the annals of history and etched in our minds for a long, long time to come.
 
 Over 25,000 *Modern Masters 2015* boosters will be opened today in Chiba alone and many many more in a few hours in Utrecht and Las Vegas. As we bring you live coverage 24-hours around the clock, you too can be part of this epic weekend!
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba15_Fri_Packs_on_Packs_on_Packs.jpg)  
+![](https://i.ormos.uk/73/a9/73a902bbfd14e446b0055d94dc4a95d8ac2a53844f60ba6f290517cae895729f.jpg)\
 *You know you love the smell of crisp booster wrappers in the morning...* 
 
 Even better, immerse yourself in the revelries and perhaps crack some *Modern Masters* boosters of your own! Get a draft going with a group of friends and tune in to the live stream and get involved with our social media. 
 
-![](http://media.wizards.com/2015/events/gpchi15/GPChiba15_Sat_Group_2.jpg)  
+![](https://i.ormos.uk/88/86/8886f3ce506ba56e0efd4120e2cb56d812eee326e13bc7561be7fb4188f11f0c.jpg)\
 *"Greetings from Chiba, wherever you are!"* 
 
 Remember. No matter where you are, you'll always be part of the Multiverse and we will always be as one.

@@ -60,7 +60,7 @@ Across him is Portuguese Marcio Carvalho, who has numerous Grand Prix Top 8's to
 
 With both players on a 5-1 record coming in the round, one would almost certainly lock up a slot on Day 2, where the loser would have to win out to qualify for the draft rounds tomorrow. Quite the important round in other words, which really showed on the tension of the match.
 
-![](http://media.wizards.com/2014/events/gpstr14/fm7_carvalho.jpg)
+![](https://i.ormos.uk/86/ca/86ca923f67f0689ea03b6c2d8b8b3c8ea6e90abfbfd384dfdc134b8cb97c16ec.jpg)
 
 *Marcio Carvalho*
 

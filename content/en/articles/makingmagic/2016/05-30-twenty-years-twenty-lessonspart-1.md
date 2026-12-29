@@ -143,7 +143,7 @@ Failure to satisfy aesthetics makes players feel ill at ease, distracts them fro
 
 My next lesson takes us back to late 2011 and early 2012 with *Innistrad* and *Dark Ascension*. Innistrad was a Gothic horror world, and I was interested in using a top-down (aka flavor first) approach for the design. One technique that I used, which ended up being very effective, was to have Jenna Helland, the creative representative of both design teams, bring a bunch of evocative card titles; then we used design meetings to create cards top-down from the names. This technique proved very successful and led to numerous cards that ended up in the two sets:
 
-![](http://media.wizards.com/2016/images/daily/MM20160530_ISD-DKA.png)
+![](https://i.ormos.uk/4a/85/4a85062cf3a255fd0b7c567163f4c8e1a24608966abe83e13219662ca232d9ef.png)
 
 The success of these designs leads to the next lesson:
 
@@ -151,7 +151,7 @@ The success of these designs leads to the next lesson:
 
 I like to say that humans come preloaded. They enter your game with a life's worth of experiences, including a lot of shared pop culture references. This means designers don't have to start from scratch. The audience already has a preexisting emotional response that designers can build upon. For example, *Magic* didn't invent Zombies. Players come to the game with a pre-built emotional relationship with Zombies, created from years of absorbing pop culture. *Magic* is able to build on that knowledge to make a rich, emotional game experience. So, when players see this...
 
-![](http://media.wizards.com/2016/images/daily/cardart_ISD_Endless-Ranks-of-the-Dead.jpg)
+![](https://i.ormos.uk/7f/2d/7f2d39eb44d8111e9ddb58cc8f2892439a7e9d02da0f62e0935b83a2f2d4fccd.jpg)
 
 [Endless Ranks of the Dead](https://web.archive.org/web/20160530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+Ranks+of+the+Dead) | Art by [Ryan Yee](https://web.archive.org/web/20160530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Ryan+Yee%22%5d)
 

@@ -79,7 +79,7 @@ Ten years ago, in my Taste the Magic column, the term "Vorthos" was first used i
 
 **V**: It almost sounds like they were wizards, creating things from the Æther with arcane scrawl.
 
-![](http://media.wizards.com/2015/images/daily/I-found-this-cave-painting-for-matt-cavotta.jpg)
+![](https://i.ormos.uk/45/d7/45d787c241727b76f3ecf65b9145c0feb366ce62e6603756719192e285a33c06.jpg)
 
 Painting of aurochs, horses, and deer in the Lascaux Caves, France
 
@@ -173,7 +173,7 @@ Painting of aurochs, horses, and deer in the Lascaux Caves, France
 
 **V**: One of the cool things about the way *Magic* works is how each new world gives us the movie experience (the widescreen welcome to a fantastical place), and the Planeswalkers give us the TV series experience—a character's long slow twist from raw, [primal force](https://web.archive.org/web/20150902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=393894) to witch-cursed [magehunter](https://web.archive.org/web/20150902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%2C+the+Veil-Cursed)!
 
-![](http://media.wizards.com/2015/images/daily/RIGNEY-PROMO-GARRUK.jpg)
+![](https://i.ormos.uk/0f/4e/0f4ef8c9f32df2d9d7334f1510d9a27a63839e0c5eefee38a211c9123107a3f6.jpg)
 
 Art by [Brad Rigney](https://web.archive.org/web/20150902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Brad%20Rigney%22%5D)
 
@@ -217,7 +217,7 @@ Art by [Brad Rigney](https://web.archive.org/web/20150902000000/http://gatherer.
 
 **MC**: I am neither confirming nor denying anything about what's in the movie. I will, however, say that having characters that are lasting emblems of the brand allows us to express *Magic* in other media and other styles.
 
-![](http://media.wizards.com/2015/images/daily/Chandra-Stuff.png)
+![](https://i.ormos.uk/df/82/df822fa1883160107733cb63e7742deca6cd6f926b6b260886003017401dbc4d.png)
 
 **V**: I see what you're doing here, trying to change the subject. But . . . it . . . worked. OMG, the Chandra POP! is totes adorbs. I can see how any of these three expressions just wouldn't be possible without first seeing a whole lot of Chandra the non-stylized way.
 
@@ -241,7 +241,7 @@ Art by [Brad Rigney](https://web.archive.org/web/20150902000000/http://gatherer.
 
 **MC**: Right. And after the card sets establish the feel of worlds and the look of characters, then we can riff on it. Sometimes we even sneak a riff or two onto cards.
 
-![](http://media.wizards.com/2015/images/daily/Jace_V_Jace.png)
+![](https://i.ormos.uk/91/06/91065f89b556d4497d11656059a60138f6e9974c1dfb3ce4497a1d82074a1c97.png)
 
 **V**: In this respect, the art really does an amazing job.
 
@@ -273,7 +273,7 @@ Art by [Brad Rigney](https://web.archive.org/web/20150902000000/http://gatherer.
 
 **V**: Chandra makes more sense now. How she looks is more consistent with how she acts. *Origins* was the perfect place to make this change, since the origin story provides the background and set-up that lead to what the characters are now. I particularly appreciate Chandra's journey from belligerent little spark-plug to bold pyromancer who wins with grit and fire. It's a far more satisfying story than a journey from belligerent spark-plug to tall knockout who wins with a smile and a swing of the hips.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_ChandraFireofKaladesh.jpg)
+![](https://i.ormos.uk/aa/1f/aa1f9c1cf8e447f8e3af9266fcc068a004204dcfb68d0ab2b73780355472340a.jpg)
 
 [Chandra, Fire of Kaladesh](https://web.archive.org/web/20150902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Fire+of+Kaladesh) | Art by [Eric Deschamps](https://web.archive.org/web/20150902000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Eric%20Deschamps%22%5D)
 

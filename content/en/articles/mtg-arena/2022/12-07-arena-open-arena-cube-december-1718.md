@@ -62,7 +62,7 @@ render_recovery: []
 ---
 The next Arena Open happens December 17–18, and this time we're changing things up with [the latest *Arena Cube*](/en/articles/mtg-arena/2022/11-28-the-arena-cube-draft-december-13january-1)! Rewards of up to $2,000 and invitations to the January 2023 Qualifier Weekend are up for grabs, and everyone who participates will receive a card sleeve reward!
 
-![Arena Open: Arena Cube Player Draft format, December 17–18](https://media.wizards.com/2022/images/daily/arena_open_esikas_chariot.jpg) 
+![Arena Open: Arena Cube Player Draft format, December 17–18](https://i.ormos.uk/fa/93/fa93ad7f336f6e12a46abc291cb4e9d05f1146308eee18a931975cae0234e85a.jpg)
 
 But before we get into the details: 
 
@@ -84,7 +84,7 @@ You may enter Day 1 events as many times as you like, but multiple Day 2 invitat
 
 Everyone who enters will receive the Pacifism card sleeve:
 
-![Pacifism card sleeve](https://media.wizards.com/2022/images/daily/card_sleeve_pacifism.png)
+![Pacifism card sleeve](https://i.ormos.uk/d0/c6/d0c6b93241c12d15b8c808e79ea23c04670f620a3947000a4bcfd59287f6cd28.png)
 
 ### Day 1 Event Details
 

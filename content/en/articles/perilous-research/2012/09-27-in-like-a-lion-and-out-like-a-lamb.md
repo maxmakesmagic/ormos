@@ -200,7 +200,7 @@ Hello and welcome to another edition of Perilous Research. Today, we're going to
 
 Here's a list of the decks that went undefeated in last Saturday's Daily Events by archetype:
 
-![](http://media.wizards.com/images/magic/daily/pr/pr214_standard_chart.jpg) 
+![](https://i.ormos.uk/14/02/1402759a6b26f4c84d633b9f1c319aa96284171b63472b0cf28956e9f244b37c.jpg)
 
   
 
@@ -452,7 +452,7 @@ Standard is wide open! Play the deck you feel most comfortable with to give your
 
 Modern has been extremely diverse for the past few months, but just as Standard is diversifying itself, Modern is becoming homogenized. This past weekend's Daily Events were completely dominated by Jund, and the only other deck that managed to go undefeated at all was RUG Delver. Let's take a look at the numbers:
 
-![](http://media.wizards.com/images/magic/daily/pr/pr214_modern_chart.jpg) 
+![](https://i.ormos.uk/2d/b9/2db91d50ff0e39bca140fac30ade6d17c1458ffe444e204454b9bab1209fd561.jpg)
 
   
 
@@ -614,7 +614,7 @@ Bisop017's list is pretty stock, but that seems to be the best route with a deck
 
 RUG Delver is probably the best deck in Legacy, but its Modern counterpart is significantly more controlling. This version of the deck has multiple copies of Blood Moon in the main. We saw Blood Moon make some waves in this archetype last week out of the sideboard and I wondered if that would become the norm. Well, it looks like Blood Moon has found its way out of the sideboard and into the main deck in an effort to punish the high number of Jund decks that currently populate the **Magic Online** Modern metagame. 
 
-![](http://media.wizards.com/images/magic/daily/pr/pr214_blood_moon_lightning_bolt.jpg) 
+![](https://i.ormos.uk/77/ef/77ef39b3f37a2577500672b4bd9494dfc971d70aebdcf22501a67870606099d3.jpg)
 
   
 

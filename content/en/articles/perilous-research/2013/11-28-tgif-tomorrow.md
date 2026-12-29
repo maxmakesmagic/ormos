@@ -103,7 +103,7 @@ Happy Thanksgiving, Everyone!
 
 Every Friday, tens of thousands of **Magic** players descend upon local gaming stores the world over for intense Standard action. [Friday Night **Magic**](https://web.archive.org/web/20131128000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=events/magic/fnm), or FNM, is an opportunity to connect with other **Magic** players, improve upon your deck, and grow as a player through worthwhile brain exercise. Friday Night **Magic** gives us a chance to play in a low-stress tournament setting. I played FNM every week for many years of my life. The experiences I had at FNM helped me become a better player, while introducing me to some of my best friends. My favorite aspect of Constructed FNM is that it's often a different tournament for every player there; each player gets a unique experience of his or her choice: I like to play with crazy decks when I go to FNM; there's something really fun about infinite combos, making obnoxiously huge creatures, or playing Standard singleton control decks. Some players like to use FNM as a tool for improvement and practice when they're trying to better their results as competitive players. Still others use FNM to spend some quality gaming time with their friends. Each unique experience gives the player an opportunity to play **Magic**, and playing **Magic** is pretty much the best thing in the entire world. 
 
-![](http://media.wizards.com/images/magic/daily/pr/pr274_mindbomb.jpg)
+![](https://i.ormos.uk/46/bb/46bb2c2864f1fbfa31edcff3a51d72700f50f602844c61b3236f526c332b710e.jpg)
 
 [Mind Bomb](https://web.archive.org/web/20131128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=3926) | Art by [Mark Tedin](https://web.archive.org/web/20131128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Mark+Tedin%22%5D)
 
@@ -918,13 +918,13 @@ Friday Night **Magic** is, more than anything else, an opportunity to play some 
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Details_Static.png)](https://web.archive.org/web/20131128000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20131128000000/http://archive.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20131128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=%5B%20Theros%20%5D)
+[![](https://i.ormos.uk/02/ee/02ee7e0068e350463f2c7f92594837ea7cf5486b9f7000f6bad050a63be30af1.png)](https://web.archive.org/web/20131128000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm)[![](https://i.ormos.uk/c3/a7/c3a7e15fe1cbf59d1b9ab535960ab62210eb63a5633b739de0530c33739a9917.png)](https://web.archive.org/web/20131128000000/http://archive.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros)[![](https://i.ormos.uk/35/00/350061253df6d4997cf732c2f0e8c558efc73e1e6d82ffbe696877dbc55d4198.png)](https://web.archive.org/web/20131128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=%5B%20Theros%20%5D)
 
   
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Jacob Van Lunen](https://i.ormos.uk/54/9e/549e26b03375f4b842a8bf732cc31692913f4823ba7e6cc3a920b94771479532.jpg)**Jacob Van Lunen**  
 [@JVLTMS](https://twitter.com/JVLTMS)  

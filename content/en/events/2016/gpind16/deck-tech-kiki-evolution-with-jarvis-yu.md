@@ -63,7 +63,7 @@ render_recovery:
 
 **The player**
 
-![](http://media.wizards.com/2016/events/gpind16/gpindianapolis16_Jarvis-Yu-2.jpg)
+![](https://i.ormos.uk/f0/2c/f02c8473b6ffd6e6889b0d04aff0d769707ec84450ec5f3db6055742a9eab3bd.jpg)
 
 Jarvis Yu, a 29-year old statistician from Rockville, Maryland, has been a Pro Tour regular years for several years, but he broke out last season by winning Grand Prix Seattle Tacoma with 35 Lands in Legacy. As a member of Team East-West Bowl, he clinched enough pro points to successfully complete his quest for Gold level in the pro players club.
 

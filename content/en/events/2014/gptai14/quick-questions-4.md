@@ -54,27 +54,27 @@ render_recovery: []
 ---
 What was the best card in your sealed deck yesterday?
 
-![](http://media.wizards.com/2014/events/gptai14/02_QQ_Lee.jpg)
+![](https://i.ormos.uk/73/59/7359c181ab4bf4389d8fb7c56ed32ed72558e305dd8404d15c1dfa20894c3061.jpg)
 
 ***Lee Shi Tian:** "[Unmake the Graves](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unmake+the+Graves). I had a bad deck with double [Necromancer's Assistant](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necromancer%27s+Assistant) and [Satyr Wayfinder](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder)."* 
 
-![](http://media.wizards.com/2014/events/gptai14/02_QQ_Kuo.jpg)
+![](https://i.ormos.uk/20/e6/20e6c7be4d4cbb7530a4728a46298cb88b42c045a9acbb9e747f487286113802.jpg)
 
 ***Tzu Ching Kuo:** "[Feral Incarnation](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Incarnation)."* 
 
  
 
-![](http://media.wizards.com/2014/events/gptai14/02_QQ_Soh.jpg)
+![](https://i.ormos.uk/16/b0/16b033ed6f7150a572665633ef01e3bd7e67c30cea37b845d81e70f2fe74fb2f.jpg)
 
 ***Weng Heng Soh:** "[Polymorphist's Jest](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polymorphist%27s+Jest). I managed to combo it with [Festergloom](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festergloom)."* 
 
-![](http://media.wizards.com/2014/events/gptai14/02_QQ_Shimizu.jpg)
+![](https://i.ormos.uk/8b/85/8b85a3ee15c28dea9b9b58eccd50b6462de65526dae9042f3bec6dcd07315c04.jpg)
 
 ***Naoki Shimizu:** "[Hornet Queen](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen) and [Chord of Calling](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling). Combo!"* 
 
  
 
-![](http://media.wizards.com/2014/events/gptai14/02_QQ_Chew.jpg)
+![](https://i.ormos.uk/2b/e3/2be31d3217ab39843c1b1092838d17d1bbff1a80118e718dd8f650a76bb1c132.jpg)
 
 ***Kelvin Chew:** "I can't decide which was best, but I had [Hornet Queen](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen), [Soul of Shandalar](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Shandalar) and [Siege Dragon](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Dragon)."* 
 

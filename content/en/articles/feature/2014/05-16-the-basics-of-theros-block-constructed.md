@@ -67,7 +67,7 @@ This is one of the richest, most intriguing Block Constructed formats in a very 
 
 We tested a lot to come to our deck. We figured that everyone would at least be able to figure out that this was a viable deck for the format, but we think we have a better build and sideboard than most people would come up with. I think it's the best deck in the field, but it's possible that I'm wrong. It's one of those decks that's going to be either fifty percent of the field, or it's going to be like [Tempered Steel](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel), where it's the best deck in the room, but no one knows it." 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/brad_nelson.jpg)
+![](https://i.ormos.uk/a1/35/a13566cdd0321a6dec03ad2ddbfada4bfc2465bbd4409f20abf0b707e5b3abe9.jpg)
 
 *Brad Nelson has chosen to stick with what may be the most popular deck of the tournament, though he's confident that his team has found the the correct cards necessary to navigate them to victory.* 
 
@@ -87,7 +87,7 @@ Patrick Chapin echoed Utter-Leyton's sentiment about the mana being less than id
 
 You also gain a great deal of power by being a three-color deck as opposed to a two-color one. Having more Temples not only helps your mana, but it helps your draws because of the extra scry cards. Unfortunately, it also means that you're playing more lands that come into play tapped. Against the really aggressive decks, this leaves you really vulnerable. Caryatid and Courser not only help the mana, but they play excellent defense against these decks as well."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/chapin.jpg)
+![](https://i.ormos.uk/da/f0/daf0bcc11edd5bfbccb814e83a127a43cfd7534bd3414c1693d794e949b734fb.jpg)
 
  *Chapin feels strongly about playing a deck that contains both [Sylvan Caryatid](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) and [Courser of Kruphix](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix): two cards he feels are necessary for actually being able to hit your mana cast your cards in this format.* 
 

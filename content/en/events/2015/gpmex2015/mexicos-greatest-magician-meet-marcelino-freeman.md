@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Last month, the best players from around the world showed up in Nice, France to compete in The World Magic Cup. Few expected great things from Mexico coming into the event, but the Mexican team, led by Marcelino Freeman, proved to be a dangerous force as they won match after match and made their way into the second stage of Day 2 competition. This morning, I wandered around the Expo Reforma asking Mexican Magic players who they believed to be the greatest Mexican player. Without fail, every person I asked emphatically responded with Freeman’s name, often shouting or holding a fist in the air as they spoke. I had the opportunity to sit down with Freeman to talk about Magic, life, Mexico, and his expectations for the future.
 
-![](http://media.wizards.com/2015/events/gpmex15/gpmex-freeman.jpg)
+![](https://i.ormos.uk/49/0e/490ef7a37502d617d201c6d691aa11bb04016331cfc1919462bbf8e3432a8978.jpg)
 
 Jacob Van Lunen: “When did you start playing Magic? How?”
 

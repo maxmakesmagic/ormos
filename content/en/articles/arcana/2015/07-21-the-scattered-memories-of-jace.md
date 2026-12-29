@@ -67,7 +67,7 @@ Check out some of our favorite snapshots and memories of Jace through the years 
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_DD2_Fact-or-Fiction.jpg)
+![](https://i.ormos.uk/be/56/be56f381c587760516e06105a91b2ea75801afcf67a6d1e4dbd5eef60ba2e413.jpg)
 
 [Fact or Fiction](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=393829) | Art by [Matt Cavotta](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Matt%20Cavotta%22%5d)
 
@@ -75,7 +75,7 @@ This iconic card from *Magic*'s history got a Jace-over in the *Jace vs Chandra*
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_M13_Omniscience.jpg)
+![](https://i.ormos.uk/37/ad/37ad35225fcceebe8e44c7f5f75152d5380b06eacb05e9d11c1c606dd12bc36e.jpg)
 
 [Omniscience](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omniscience) | Art by [Jason Chan](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason%20Chan%22%5d)
 
@@ -83,7 +83,7 @@ This beautiful piece features Jace at an abstracted crossroads, and features a r
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_M14_Jaces-Mindseeker.jpg)
+![](https://i.ormos.uk/ba/a5/baa56b91cfd889bf0fc86035722593fd55a17c9e967242470bf4cc77b8ee6320.jpg)
 
 [Jace's Mindseeker](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Mindseeker) | Art by [Greg Staples](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Greg%20Staples%22%5d)
 
@@ -91,7 +91,7 @@ Jace isn't just a telepath. Here we see Jace showcasing his mastery of illusion 
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_ROE_Lay-Bare.jpg)
+![](https://i.ormos.uk/27/7c/277c01a8317a87443932e47f914296b46aed1daa2cab9b4cd332318425ddad8a.jpg)
 
 [Lay Bare](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lay+Bare) | Art by [Chippy](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chippy%22%5d)
 

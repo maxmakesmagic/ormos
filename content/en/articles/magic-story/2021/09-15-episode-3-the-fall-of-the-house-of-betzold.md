@@ -84,7 +84,7 @@ Seeing it sets Arlinn's stomach in knots. There, the spire where she spent sunny
 
 She swallows. As ants around their hill, the zombies around the cathedral. Getting past them will be no easy feat.
 
-![Light Up the Night](https://media.wizards.com/2021/images/daily/npPPi3FBTf.jpg)
+![Light Up the Night](https://i.ormos.uk/74/67/74671ba822a357daeac86ed2515bf3cb2cd2af79921fd9ac61ff8b08660081a1.jpg)
 
 Light Up the Night | Art by: [Wei Wei](https://web.archive.org/web/20210915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Wei%20Wei%22%5D)
 
@@ -212,7 +212,7 @@ Arlinn nods.
 
 "Don't bother," she says. "Just give me five minutes before you follow."
 
-![Thraben Exorcism](https://media.wizards.com/2021/images/daily/Os2liFcuUu.jpg)
+![Thraben Exorcism](https://i.ormos.uk/f0/39/f039286c4c693e4fe50c2ce00f7bd5a50fdadcc7adfd788897047460436906bc.jpg)
 
 Thraben Exorcism | Art by: [Matt Stewart](https://web.archive.org/web/20210915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Matt%20Stewart%22%5D)
 
@@ -248,7 +248,7 @@ Arlinn doesn't wait. She comes up to him, resisting the urge to shake his hand. 
 
 How strange to see a ghost's eyes go wide. "My father? Has he sent for me?"
 
-![Dennick, Pious Apparition](https://media.wizards.com/2021/images/daily/ckyVhJKCk7.jpg)
+![Dennick, Pious Apparition](https://i.ormos.uk/ec/6b/ec6b6898e94f232094f0eaad68ed87bbd2fddef5b6a5a483baafbde5bb23ecfc.jpg)
 
 Dennick, Pious Apparition | Art by: [Chris Rallis](https://web.archive.org/web/20210915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rallis%22%5D)
 
@@ -396,7 +396,7 @@ Avacyn may no longer hear prayers.
 
 But Sigarda does.
 
-![Sigarda, Champion of Light](https://media.wizards.com/2021/images/daily/SfoJDkeL2r.jpg)
+![Sigarda, Champion of Light](https://i.ormos.uk/f9/1a/f91aa28ed81d30752cd7bef419bb3438163a5e92f45a8ea4c000695f0284bbcc.jpg)
 
 Sigarda, Champion of Light | Art by: [Howard Lyon](https://web.archive.org/web/20210915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Howard%20Lyon%22%5D)
 
@@ -424,7 +424,7 @@ Up the stairs Arlinn goes, following in Adeline's footsteps, trying not to pay a
 
 It is Chandra who finds the room—festooned with bookshelves and antique weapons—and Teferi who finds the Moonsilver Key. It sits in the offering hands of a statue. Sorin must have lopped the head off of it, but the armor and wings leave little doubt who it used to be. The headless Avacyn sits beneath a portrait of a young Sorin and his grandfather dressed in their finest.
 
-![Moonsilver Key](https://media.wizards.com/2021/images/daily/JY1RWTYnkF.jpg)
+![Moonsilver Key](https://i.ormos.uk/66/ba/66badeae8d42c38365c0da7d177bd5d69255ad5cd58f56c1fa9e9ab9df717623.jpg)
 
 Moonsilver Key | Art by: [Joseph Meehan](https://web.archive.org/web/20210915000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Joseph%20Meehan%22%5D)
 

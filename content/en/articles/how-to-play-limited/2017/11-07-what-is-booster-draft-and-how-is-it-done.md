@@ -84,7 +84,7 @@ Drafting is way to play *Magic* where you sit down with other players, each with
 
 Here's a diagram of the passing process:
 
-![](http://media.wizards.com/2016/images/magic/draft/MTG_Draft_Order.jpg)
+![](https://i.ormos.uk/2c/20/2c202285cf9b84246c5bc40a9d7a730122bf413c66a38cbfe42330fd26f77142.jpg)
 
 # Resources for Drafting
 
@@ -96,7 +96,7 @@ First up is a video that shows you the process of how drafting works, if you lea
 
 Don't forget that our new Year-End Draft Promotion started on the October 28. When you draft six times in one store between now and the end of the year (December 31) you'll receive two Standard Showdown boosters.
 
-![](https://media.wizards.com/2017/images/daily/6yhun5FQdq.png)
+![](https://i.ormos.uk/8b/49/8b49a88f97883bc450dce6e63d68be0e2d5f5a2f7fe041c17a3dd9968b6298cd.png)
 
 But before you head into your [local store](https://web.archive.org/web/20171107000000/http://locator.wizards.com/) to draft, prepare yourself for battle with these helpful resources:
 

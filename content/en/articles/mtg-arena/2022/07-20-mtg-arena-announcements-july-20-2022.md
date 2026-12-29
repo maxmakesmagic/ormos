@@ -158,7 +158,7 @@ Now until July 28 at 8 a.m. PT, play the [Dragons & Dungeons Historic Singleton 
 
 This is an All-Access event, so you can use cards that aren't in your collection. Let your creativity run wild! As you plunder, you'll receive rulebook card styles from *Alchemy Horizons: Baldur's Gate*, like these:
 
-![Baba Lysaga, Night Witch](https://media.wizards.com/2022/images/daily/m2yfm8q2pvb.png)![Cloak of the Bat](https://media.wizards.com/2022/images/daily/eu46a389ert.png)![Goggles of Night](https://media.wizards.com/2022/images/daily/8t5vgatzk2g.png)
+![Baba Lysaga, Night Witch](https://i.ormos.uk/f3/89/f389a7368c133b4a0b87d637388d0ed519e4c15261fd90583995b346e9aad315.png)![Cloak of the Bat](https://i.ormos.uk/4c/1b/4c1b1a844eac3eb1ad77fb4579bc4cb932c819a4c96cbf75667cd19a580c3a0f.png)![Goggles of Night](https://i.ormos.uk/50/35/503544770af3c766d3be45ec206b0294986811bb2b26d53cae1c1cbdde7fb3cd.png)
 
 Check out all the available card styles and find event details in [the Dragons & Dungeons event article](/en/articles/mtg-arena/2022/07-06-dragons-dungeons-all-access-event).
 

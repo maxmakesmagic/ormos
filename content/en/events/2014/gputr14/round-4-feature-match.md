@@ -56,7 +56,7 @@ Although it's already round 4, this will be the first time that Fabian Dickmann 
 
 Anteri decided to try his luck with the Jund Planewalker archetype that proved most successful during the Constructed rounds of last weekend's Pro Tour. Dickmann on the other hand went with Green–White Aggro.
 
-![](http://media.wizards.com/2014/events/gputr14/fabian-dickmann.jpg)
+![](https://i.ormos.uk/21/7a/217ad5355054c49053913e78f20e05bc5e791d5c6c507f27d95bb37a7dce7d13.jpg)
 
  *Fabian Dickmann wanted to add another great result to his resume this weekend!* 
 
@@ -70,7 +70,7 @@ Anteri on the other hand was taking a much slower approach, finding [Sylvan Cary
 
 Unfortunately for the Venezuelan, his deck didn't provide him with said threats and that's when Dickmann pulled ahead, courtesy of two copies of [Loxodon Smiter](https://web.archive.org/web/20140809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Smiter) to trigger his copies of [Experiment One](https://web.archive.org/web/20140809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Experiment+One). 
 
-![](http://media.wizards.com/2014/events/gputr14/blocks-game-1.jpg)
+![](https://i.ormos.uk/68/7b/687b48dd83fa9ef1d633dca94c3ee732b41ab4e703c26706f7775cb19d8d518a.jpg)
 
  *Anteri had to come up with something and fast!* 
 
@@ -82,7 +82,7 @@ Still, Dickmann was far ahead and the following attacks left Anteri on a meager 
 
 After inviting [Soldier of the Pantheon](https://web.archive.org/web/20140809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+of+the+Pantheon) to his party and evolving his newly cast [Experiment One](https://web.archive.org/web/20140809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Experiment+One), the German once again turned his cards sideways; after the dust settled, Anteri was left with just 1 life! 
 
-![](http://media.wizards.com/2014/events/gputr14/01-anteri-almost-defeated.jpg)
+![](https://i.ormos.uk/2e/49/2e49a7bc73c4a9b5156af63d26592813309c832cbcd2b10702d3cd9d83036acd.jpg)
 
  *Anteri was standing on the brink of defeat.* 
 
@@ -96,7 +96,7 @@ Fabrizio Anteri takes the lead!
 
 "A lot of bang!", Anteri commented after taking a peek at Dickmann's hand with a [Thoughtseize](https://web.archive.org/web/20140809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize). The German had already invited [Experiment One](https://web.archive.org/web/20140809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Experiment+One) to his party, but he would miss his turn 2 play [Voice of Resurgence](https://web.archive.org/web/20140809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence) thanks to the black Spell. 
 
-![](http://media.wizards.com/2014/events/gputr14/thoughtseize-game-2.jpg)
+![](https://i.ormos.uk/a9/15/a9159db1fbc85a47cd87e929d5f5fbd87cad76f72279a6c3460c882d1ce2ab5c.jpg)
 
  *Anteri was able to slow his opponent down thanks to a crucial [Thoughtseize](https://web.archive.org/web/20140809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)!* 
 

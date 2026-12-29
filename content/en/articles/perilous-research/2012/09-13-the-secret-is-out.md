@@ -218,7 +218,7 @@ Keep an eye out for Stealer of Secrets at your [*Return to Ravnica* Prerelease](
 
 Stealer of Secrets is a common, so you can often build a deck that takes special advantage of an Ophidian before you've even seen a single copy in the draft. You'll probably get at least one Stealer of Secrets if you're willing to take it early, and if you take all the cards that work well with it, you might find yourself with a nice stack of thieves.
 
-![](http://media.wizards.com/images/magic/daily/pr/pr212_qefqvnqgiv.jpg) 
+![](https://i.ormos.uk/82/2b/822b0f7518322895a93d3d2877f38f212071617f931acb0aaa228da6d89ce199.jpg)
 
 Stealer of Secrets | Art by [Michael C. Hayes](https://web.archive.org/web/20120913000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22michael%20c.%20hayes%22])
 
@@ -228,7 +228,7 @@ Now it's time to take a look at the **Magic Online** Standard metagame. Delver h
 
 The curse is broken. This week, Delver severely underperformed. It's still the most-played deck, but Zombies is significantly outperforming the white-blue tempo monster. Here's a look at the breakdown of decks that went 4–0 in last Saturday's Daily Events:
 
-![](http://media.wizards.com/images/magic/daily/pr/pr212_tocbobtprz.jpg) 
+![](https://i.ormos.uk/17/bf/17bf867078c8865b908bca698eee54b4749d8bdd27d1041d88adb5e81067ddab.jpg)
 
   
 
@@ -609,7 +609,7 @@ I was pretty surprised when I saw the undefeated White-Black Tokens deck from th
 
 Voidstalker even has a pair of Day of Judgments in the main deck; these allow the pilot to play something like Intangible Virtue on turn two, Honor of the Pure on turn three, then follow it up with a haymaker Day of Judgment that the opponent will never see coming. I'd recommend a deck like this if you're interested in trying something very new and exciting.
 
-![](http://media.wizards.com/images/magic/daily/pr/pr212_nlgdopflqw.jpg) 
+![](https://i.ormos.uk/e9/20/e920075f268164d1a1c031496fb6db2d11ee9a2ba09e0fa1bbd3a2a5d22ef5f6.jpg)
 
 Art by [Kev Walker](https://web.archive.org/web/20120913000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22kev%20walker%22])
 
@@ -629,4 +629,4 @@ Knowledge is Power!
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_Top.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_LeftOfButton01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_Button01_Static.jpg)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_RightOfButton01.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_Middle.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_LeftOfButton02.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_Button02_Static.jpg)](https://web.archive.org/web/20130702110827/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/returntoravnica)
+![](https://i.ormos.uk/56/5b/565bc9bc46fca2ea92e6c50945c8c14d461a945c8d310b1332b7b40274179a26.jpg) ![](https://i.ormos.uk/d3/23/d323e04a9b2c1d69ba757773f9bda1737749427dcd661f4effb67a4a8ab874fe.jpg) [![](https://i.ormos.uk/c2/60/c2603b59c01a561b49b1117a109849f9df4e3c6361c5cdad8a0e3381478461d3.jpg)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) ![](https://i.ormos.uk/6c/90/6c90c95b62b001942db9a2d32d6acd7aec07f7463963ce2fd79a4936aa076a3f.jpg) ![](https://i.ormos.uk/a4/99/a4994bf040783e1fc1a65af5f97807881ffc7d4d4a2e1f7e196f9e4673c044b3.jpg) ![](https://i.ormos.uk/0f/83/0f83c69e8338c0ad4c32d0404589db6fb763d3cebaac8e6550ff0e533a6e3310.jpg) [![](https://i.ormos.uk/92/47/92470b7e6ad815498b271921374237e1ef80d960fb28ab3958fbe8099390c62e.jpg)](https://web.archive.org/web/20130702110827/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/returntoravnica)

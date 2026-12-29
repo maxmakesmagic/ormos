@@ -58,7 +58,7 @@ Congratulations to the Top 4 Teams of Pro Tour 25th Anniversary!
 
 # Wu – Hull - Orange
 
-![](http://media.wizards.com/2018/events/pt25a/Top4-Wu.jpg)
+![](https://i.ormos.uk/62/84/6284a1d3188eb042115000f523df8ea4a5491bcf530480941a0251f80f1a4619.jpg)
 
 **Name:** Allen Wu
 
@@ -78,7 +78,7 @@ Pretty great. They let me play Legacy and trusted me to play my favorite deck.
 
 * * *
 
-![](http://media.wizards.com/2018/events/pt25a/Top4-Hull.jpg)
+![](https://i.ormos.uk/c5/40/c5402c48e0ea7acb50246b0e3e9cd669174ceab26378721685f88c58f75acfd2.jpg)
 
 **Name:** Ben Hull
 
@@ -98,7 +98,7 @@ Meh.
 
 * * *
 
-![](http://media.wizards.com/2018/events/pt25a/Top4-Orange.jpg)
+![](https://i.ormos.uk/f2/35/f23575904a02fa63a63639be6729df9424039118e525be57394e87360c2577ad.jpg)
 
 **Name:** Greg Orange
 
@@ -122,7 +122,7 @@ Reasonably awesome.
 
 # Utter-Leyton – Stark – Jůza (ChannelFireball)
 
-![](http://media.wizards.com/2018/events/pt25a/Top4UtterLeyton.jpg)
+![](https://i.ormos.uk/7a/c3/7ac3b751bf256841f4eb4c02f3212fb11b2d8521cfd67db8474767eccb49079b.jpg)
 
 **Name:** Josh Utter-Leyton
 
@@ -142,7 +142,7 @@ Well, Ben and Martin will probably be arguing about the answer to this question 
 
 * * *
 
-![](http://media.wizards.com/2018/events/pt25a/Top4Stark.jpg)
+![](https://i.ormos.uk/73/93/73933df2399490bb83c07f46e593cd1088b0b18537c9b170756d99e91e504bf8.jpg)
 
 **Name:** Ben Stark
 
@@ -162,7 +162,7 @@ Josh has six Pro Tour Top 8s and is the best deck builder ever. Martin is a very
 
 * * *
 
-![](http://media.wizards.com/2018/events/pt25a/Top4-Juza.jpg)
+![](https://i.ormos.uk/1f/25/1f2530eb46f53538a6f63766a8dafebd826002b66885460bdcbb4969b6789c38.jpg)
 
 **Name:** Martin Jůza
 
@@ -186,7 +186,7 @@ The best.
 
 # Carvalho – Saporito – Romão (Hareruya Latin)
 
-![](http://media.wizards.com/2018/events/pt25a/Top4-Carvalho.jpg)
+![](https://i.ormos.uk/bd/46/bd46757965f95e155e0ab832824c8923f630774c54ea7546e5356c9a896db282.jpg)
 
 **Name:** Márcio Carvalho
 
@@ -202,7 +202,7 @@ The best.
 
 * * *
 
-![](http://media.wizards.com/2018/events/pt25a/Top4-Saporito.jpg)
+![](https://i.ormos.uk/90/e9/90e9b282458dee0cf50ed8e79faa8c88837ab38b9f1698f894e36a82c804b57f.jpg)
 
 **Name:** Thiago Saporito
 
@@ -218,7 +218,7 @@ The best.
 
 * * *
 
-![](http://media.wizards.com/2018/events/pt25a/Top4-Romao.jpg)
+![](https://i.ormos.uk/a4/ab/a4aba381110544313f4e64af401a52c15949f386bfd1efec75d66535e2f5be31.jpg)
 
 **Name:** Carlos Romão
 
@@ -238,7 +238,7 @@ The best.
 
 # Gregoir - Neirynck - Van Der Paelt
 
-![](http://media.wizards.com/2018/events/pt25a/Top4-Gregoir.jpg)
+![](https://i.ormos.uk/cd/4a/cd4ac891508365a5a279772ee735fcfc367ef8cbadc16968cd09d9d57bfc7332.jpg)
 
 **Name:** Christophe Gregoir
 
@@ -254,7 +254,7 @@ The best.
 
 * * *
 
-![](http://media.wizards.com/2018/events/pt25a/Top4-BrancoNeirynck.jpg)
+![](https://i.ormos.uk/a2/12/a2129e166025be18fb0159c6754168225825bea2879f7a4adf7e1e5bc4d6aa66.jpg)
 
 **Name:** Branco Neirynck
 
@@ -270,7 +270,7 @@ The best.
 
 * * *
 
-![](http://media.wizards.com/2018/events/pt25a/Top4-VanDerPaelt.jpg)
+![](https://i.ormos.uk/be/d5/bed56852759116dd70f2ed55ec7bc602527bc3e963c6dc8f9dab79a692d8ce0e.jpg)
 
 **Name:** Thomas Van Der Paelt
 

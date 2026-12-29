@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Going into Round 12, there was only one player left undefeated—Argentine Renzo Chiappa. Coming into the tournament, he might have seemed like a long shot to hold this honor. He has only been playing for two years, he is only 18 years old, he had no byes, and he’s not from Buenos Aires, where the largest contingent of competitive Argentine players reside. But as South America grows more as a *Magic* community, good players begin coming from more and more places.
 
-![](http://media.wizards.com/2015/events/gpbue15/gpbue15_chiappa-2.jpg)
+![](https://i.ormos.uk/c8/b9/c8b9d3091d24bd96f8838a3157a51b1c0909e754ff3755dd4bcdec853bca7cfe.jpg)
 
 If Renzo can close out these last few rounds, he can overcome the odds against him, put up his first Top 8 finish, qualify for the Pro Tour, and likely influence more people in his community to do the same.
 
@@ -64,7 +64,7 @@ Two years ago, another Mar Del Plata native, Matias Soler made it to the finals 
 
 For Renzo, he came back to the game during *Return to Ravnica*, at 16, and has been playing non-stop since. He’s mostly a Modern player, but couldn’t pass up the chance go to a Grand Prix so close. “For me, it’s about playing the game and enjoying it. That’s what it’s about right? ... because I’m not always winning,” he said.
 
-![](http://media.wizards.com/2015/events/gpbue15/gpbue15_chiappa-1.jpg)
+![](https://i.ormos.uk/a8/9b/a89b943aa7bc03c9f5ce29f808cf31a7d5cbfbb91108e0e6ba248fbf4da28dc0.jpg)
 
 Though many people say he’s one of the best players in the city, and had made the second day of a Grand Prix before, he was not the most likely candidate to be the last remaining undefeated player. Yet here he is, still running strong.
 

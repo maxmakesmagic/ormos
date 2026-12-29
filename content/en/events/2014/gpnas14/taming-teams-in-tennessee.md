@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Finding teammates isn't always easy, even for some of the game's greats. Skill, location, history, and camaraderie all count when you're looking to team up to play. Here's how a few of the biggest names ended up working together.
 
-![](http://media.wizards.com/2014/events/gpnas14/shenhar_team.jpg)
+![](https://i.ormos.uk/01/dc/01dc1a45cb9e61c9ec44fcbd4ce15f60a2bb6390079f2fd20ab5db76db91a452.jpg)
 
 *Tom Martell – Paulo Vitor Damo da Rosa – Shahar Shenhar* 
 
@@ -64,7 +64,7 @@ How do some of the best players in the world end up together when their teams ar
 
 "I wasn't going to go," 18th-ranked Tom Martell said. "I was on the fence about going, and Josh Utter-Leyton asked Gerry Thompson and Josh Cho. So my old team broke up." Martell waved at Vitor Damo da Rosa and Shenhar. "They asked me at the Pro Tour."
 
-![](http://media.wizards.com/2014/events/gpnas14/cheon_team.jpg)
+![](https://i.ormos.uk/73/5d/735d4c1d29b81f13da2be32b04c5d36f5d55da19e285f310e7adba2cc92e04d0.jpg)
 
 *Paul Cheon – Luis Scott-Vargas – Eric Froehlich* 
 
@@ -80,7 +80,7 @@ How do some of the best players in the world end up together when their teams ar
 
 "It felt like we had good chemistry. It was fun," Froehlich beamed.
 
-![](http://media.wizards.com/2014/events/gpnas14/hill_team.jpg)
+![](https://i.ormos.uk/8a/9b/8a9b8d4284bf257c0224f1d5f68756f6fa92d9be69740d22fc9f62f48a14c97a.jpg)
 
 *Brand Nelson – Zac Hill – Jacob Van Lunen* 
 
@@ -116,7 +116,7 @@ Wescoe was more than happy to play along. "The last two we teamed with went on t
 
 A good-natured jab with a hearty compliment from his teammates and all Skarren could do was smile.
 
-![](http://media.wizards.com/2014/events/gpnas14/davoudi_team.jpg)
+![](https://i.ormos.uk/17/cd/17cd7e28f052cb23b94e6e2424a91ff21d990a860847887dab5965b43fd5c878.jpg)
 
 *Mani Davoudi – Brandan Nelson – Ross Merriam* 
 

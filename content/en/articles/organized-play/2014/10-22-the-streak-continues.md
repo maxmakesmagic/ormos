@@ -55,7 +55,7 @@ In case you enjoy week after week of *Magic* to watch on weekends, I have some g
 
 This weekend, we're moving into our third week in a row of *Magic* content on Twitch, but it's just one of many things going on during both October and November. In fact, things aren't slowing down at all as we build up to the big events of the year: the [World *Magic* Cup](https://web.archive.org/web/20141022000000/http://magic.wizards.com/en/content/event-information-2014-world-magic-cup) and the [2014 World Championship](https://web.archive.org/web/20141022000000/http://magic.wizards.com/en/content/fact-sheet-2014-magic-world-championship), both taking place during in beautiful Nice, France starting December 2.
 
-![](http://media.wizards.com/2014/images/daily/graphic_MTG-WorldChampionship.jpg)
+![](https://i.ormos.uk/9d/48/9d48d6f514c1826c262cd5c0a72395b6eb96d47bdcc72be3cb924ef2d771fe5e.jpg)
 
 But that's a few weeks away out. Here's what we've got lined up between then and now:
 

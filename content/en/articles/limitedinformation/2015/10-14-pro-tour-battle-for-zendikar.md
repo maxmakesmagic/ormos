@@ -119,7 +119,7 @@ Let's look at the pieces that make the deck work.
 
 Any good flyers deck needs flyers, of course. And there are some decent ones in *Battle for Zendikar*.
 
-![](http://media.wizards.com/2015/images/daily/LI20151014_Flyers.png)
+![](https://i.ormos.uk/07/8d/078de87157faa8c5a2aeec318ccb4d20b26532988f50cadb7e0695409f7e76b6.png)
 
 *[Angel of Renewal](https://web.archive.org/web/20151014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Renewal), [Eldrazi Skyspawner](https://web.archive.org/web/20151014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Skyspawner), [Courier Griffin](https://web.archive.org/web/20151014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courier+Griffin), [Ghostly Sentinel](https://web.archive.org/web/20151014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostly+Sentinel), [Cloud Manta](https://web.archive.org/web/20151014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloud+Manta), [Shadow Glider](https://web.archive.org/web/20151014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadow+Glider), [Windrider Patrol](https://web.archive.org/web/20151014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windrider+Patrol)*
 
@@ -133,13 +133,13 @@ I want to note that although [Kitesail Scout](https://web.archive.org/web/201510
 
 Another main ingredient in a deck like this is a way to lock down the ground so you don't get run over while trying to beat down in the air like a civilized person.
 
-![](http://media.wizards.com/2015/images/daily/LI20151014_Gentleman-Drone.png)
+![](https://i.ormos.uk/8d/af/8daf670c69a7e93859d4f84397c590d49a80f89abfbaef469b26254c6368a03e.png)
 
 *How DARE you . . .*
 
  
 
-![](http://media.wizards.com/2015/images/daily/LI20151014_Ground.png)
+![](https://i.ormos.uk/04/68/046808457a75e87e168b7f5cc210600db3594eb61623bd1735e687ccf7ac0b9f.png)
 
 *[Fortified Rampart](https://web.archive.org/web/20151014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fortified+Rampart), [Incubator Drone](https://web.archive.org/web/20151014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incubator+Drone), [Stone Haven Medic](https://web.archive.org/web/20151014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Haven+Medic), [Tide Drifter](https://web.archive.org/web/20151014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tide+Drifter), [Ulamog's Reclaimer](https://web.archive.org/web/20151014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%27s+Reclaimer), [Oracle of Dust](https://web.archive.org/web/20151014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oracle+of+Dust)*
 
@@ -151,7 +151,7 @@ As it turns out, it's actually pretty good in the format. When the removal spell
 
 The last pieces of the puzzle are removal and tricks. I'm going to skip the hard removal part, as those cards are fairly obvious and will make the cut most of the time anyway. Instead, I want to focus on the tempo cards, as they go particularly well in this deck.
 
-![](http://media.wizards.com/2015/images/daily/LI20151014_Tricks.png)
+![](https://i.ormos.uk/6d/f9/6df9902321ed768ea82e9187d0ef64ae69ec1acb3af94bb408d60b0995de1aae.png)
 
 *[Adverse Conditions](https://web.archive.org/web/20151014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adverse+Conditions), [Clutch of Currents](https://web.archive.org/web/20151014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clutch+of+Currents), [Encircling Fissure](https://web.archive.org/web/20151014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Encircling+Fissure), [Ondu Rising](https://web.archive.org/web/20151014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ondu+Rising), [Roil Spout](https://web.archive.org/web/20151014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roil+Spout), [Rush of Ice](https://web.archive.org/web/20151014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rush+of+Ice), [Tightening Coils](https://web.archive.org/web/20151014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tightening+Coils)*
 

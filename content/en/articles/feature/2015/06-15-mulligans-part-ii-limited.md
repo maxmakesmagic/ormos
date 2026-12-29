@@ -85,7 +85,7 @@ Another way to say this is, simply, how much does it cost you to go down a card?
 
 The most important aspect of this question is the importance of *card quantity.* Card quantity (not to be confused with *card quality*) simply refers to the gross number of resources (in this case cards) that you have access to. Card quantity is very important to decks with high mana curves. If you want to cast [Dragonlord Atarka](https://web.archive.org/web/20150615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka), you’re going to need to draw her, you’re going to need to draw seven sources of mana, and you’re going to have to draw everything you need to fight and survive in the interim. If you mulligan to five, the numbers simply won’t add up—you won’t have enough cards!
 
-![](http://media.wizards.com/2015/images/daily/cardArt_WildSlash.jpg)
+![](https://i.ormos.uk/a3/00/a300e45331283d41669ad34b1b4e11a07e898558e116713d099a160447cf33c8.jpg)
 
 [Wild Slash](https://web.archive.org/web/20150615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Slash) | Art by [Raymond Swanland](https://web.archive.org/web/20150615000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Raymond+Swanland%22%5D)
 
@@ -127,7 +127,7 @@ A question that applies much more to Limited than Constructed is that of your [m
 
 An example of a deck with good mana is one that’s mostly mono-white, splashing two red cards. It has twelve Plains, four Mountains, and a [Wind-Scarred Crag](https://web.archive.org/web/20150615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind-Scarred+Crag). You don’t need to worry much about casting your spells, and have a little bit more freedom with your mulligans.
 
-![](http://media.wizards.com/2015/images/daily/cardArt_Wind-ScarredCrag.jpg)
+![](https://i.ormos.uk/f6/8b/f68b9e673b72dcd944b04b494d846fae8b74e7bf169f58ba62472c328c364b54.jpg)
 
 [Wind-Scarred Crag](https://web.archive.org/web/20150615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind-Scarred+Crag) | Art by [Eytan Zana](https://web.archive.org/web/20150615000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Eytan+Zana%22%5D)
 

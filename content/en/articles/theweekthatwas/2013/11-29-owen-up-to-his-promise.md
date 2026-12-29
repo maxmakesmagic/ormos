@@ -106,7 +106,7 @@ Thanks to Owen's back-to-back Grand Prix victories (this time in Albuquerque), l
 
 When Owen Turtenwald reached the finals of [Grand Prix Washington DC](/en/events/2013/gpwas13/turtenwald-finally-triumphant-in-d-c) this past weekend it was six and a half years after his first taste of high-level tournament success. Way back in the spring of 2007, Turtenwald reached the finals of [Grand Prix Columbus](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/magazine/events.aspx?x=mtgevent/gpcol07/welcome)—like this past weekend, it was also a Legacy tournament—and propelled him to the Pro Tour level in Spain at [Pro Tour Valencia](https://web.archive.org/web/20131129000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/welcome). Grand Prix Washington DC also fed a Pro Tour in Valencia but Turtenwald has not needed a GP or PTQ invite in quite some time, with multiple Platinum seasons and a Player of the Year trophy coming in between those two events. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw274_turtenwaldtriumphant.jpg)
+![](https://i.ormos.uk/a2/b2/a2b2cdf7961d0bcf83af7e4a464054b26c30e2b355abca1c04e6c5490578006e.jpg)
 
  *Owen Turtenwald, Grand Prix Washington DC 2013 winner* 
 
@@ -128,7 +128,7 @@ Turtenwald was pretty emphatic that he never let himself get discouraged as he r
 
 Do not mistake Turtenwald's in-game calm for dispassion. He still gets very stressed about **Magic**-related things like his Players Club status and qualifying to play in the World Championship. And once the final game against Jared Boettcher was over he allowed himself a small measure of enjoyment. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw274_finals_dc.jpg)
+![](https://i.ormos.uk/88/b1/88b1d655ea49274a28e17c01f68a5e817320ea447f77b3f737c459d5c3fa4a12.jpg)
 
  *Owen Turtenwald in the finals of Grand Prix Washington DC* 
 
@@ -144,7 +144,7 @@ On a team chock full of Pro Tour Hall of Famers, Pro Tour Champions, and innovat
 
 "Three great generals of separate ancestry form an oath of solidarity and brotherhood to protect to realm," explained Turtenwald. In this case, "protecting the realm" could be a euphemism for "winning a Grand Prix"—something all three players have accomplished in this calendar year. "William Jensen and Reid Duke are the two best players in the world right now. Any tournament I see either of them enter I fully expect them to win, and in the last few months they have seemed to prove me right time and time again. I'm certainly lucky that they agreed to team with me in tournaments and they push me to play better and try harder than I ever have before. It's not a coincidence that I've made Top 8 of a Pro Tour and won a Grand Prix after having those guys around to help me."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw274_duke_jensen.jpg)
+![](https://i.ormos.uk/2e/fc/2efc0382b9b4c5b5e6a008ad48632e78ff6ddfa933da2b0c3dfb0f3ad0a387e4.jpg)
 
 Reid Duke 
 
@@ -320,13 +320,13 @@ The Grand Prix are not the only events to watch this weekend. Former Rookie of t
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Details_Static.png)](https://web.archive.org/web/20131129000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20131129000000/http://archive.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=%5B%20Theros%20%5D)
+[![](https://i.ormos.uk/02/ee/02ee7e0068e350463f2c7f92594837ea7cf5486b9f7000f6bad050a63be30af1.png)](https://web.archive.org/web/20131129000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm)[![](https://i.ormos.uk/c3/a7/c3a7e15fe1cbf59d1b9ab535960ab62210eb63a5633b739de0530c33739a9917.png)](https://web.archive.org/web/20131129000000/http://archive.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros)[![](https://i.ormos.uk/35/00/350061253df6d4997cf732c2f0e8c558efc73e1e6d82ffbe696877dbc55d4198.png)](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=%5B%20Theros%20%5D)
 
   
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Brian David-Marshall](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_briandavid-marshall.jpg)**Brian David-Marshall**  
 [@Top8Games](https://twitter.com/top8games)  

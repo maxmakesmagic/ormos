@@ -82,9 +82,9 @@ However, we know not everyone started looking to learn just as Prof. Duke was ca
 
 That's why we've put together this full course syllabus for anyone looking to improve their play or learn more about *Magic*. Start at the top and work your way down, as Reid designed his articles to bring you along one concept at a time. Already an advanced student? Pick and choose any topics you'd like to brush up on. There's always more to learn from one of the most talented players on the planet.
 
-[![](http://media.wizards.com/2015/images/daily/ARC20151210_L1-Kindle-Button.png)](https://media.ormos.uk/d4/6a/d46a42e2dec9331e016393318d8726e1e59579db0be54b4c2dbb004d4c9d14d8.mobi)
+[![](https://i.ormos.uk/38/80/38808fb00693394e3cbabda54fa9038a9a8ee6c672f9ec85961ef409608e7286.png)](https://media.ormos.uk/d4/6a/d46a42e2dec9331e016393318d8726e1e59579db0be54b4c2dbb004d4c9d14d8.mobi)
 
-[![](http://media.wizards.com/2015/images/daily/ARC20151210_L1-iPad-Button.png)](https://media.ormos.uk/c1/ae/c1ae490c52ee74e069a0070061032b3e138449bbe9b38bf934c3b753fc122e8b.epub)
+[![](https://i.ormos.uk/a5/66/a56611e13cc5a4c159eb932e97e2527057f613fa9b26af2fa7be404e747e2a74.png)](https://media.ormos.uk/c1/ae/c1ae490c52ee74e069a0070061032b3e138449bbe9b38bf934c3b753fc122e8b.epub)
 
 1.  The Basics
     1.  [What is *Magic*?](/en/articles/feature/2014/08-11-what-is-magic)

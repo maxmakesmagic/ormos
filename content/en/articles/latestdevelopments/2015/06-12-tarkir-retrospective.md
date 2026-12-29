@@ -63,7 +63,7 @@ render_recovery: []
 ---
 *Modern Masters 2015 Edition* has been out for a few weeks now, and *Magic Origins* is on the horizon. This seems like the perfect time to look back at *Tarkir* block, and give you all an idea of how I believe development as a whole views the last year's block. This is a little different from Mark's State of Design article in that I really want to look at the decisions that we made for this block, what we used from the past to try to improve them, and what I believe we have learned from them to use in making sets in the future.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DragonlordAtarka.jpg)
+![](https://i.ormos.uk/bb/40/bb4059f5e6579b8a8df024e13887342c1e3fee3b88e4d71832e23c63a6f245b7.jpg)
 
 [Dragonlord Atarka](https://web.archive.org/web/20150612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka) | Art by [Karl Kopinski](https://web.archive.org/web/20150612000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Karl%20Kopinski%22%5D)
 
@@ -81,7 +81,7 @@ The two-block structure has (at least for the foreseeable future) made the need 
 
 One of the complaints about *Tarkir* block Standard is that it is very midrange heavy. That is true. It wasn't an accident, it was a strategy of ours to accomplish the goals of what design was creating for *Tarkir* block.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DragonWhisperer.jpg)
+![](https://i.ormos.uk/46/80/4680cb5692933f1b2b272b505e06952aef50271aa77b895275224ad1e375dbb7.jpg)
 
 [Dragon Whisperer](https://web.archive.org/web/20150612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Whisperer) | Art by [Chris Rallis](https://web.archive.org/web/20150612000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rallis%22%5D)
 
@@ -106,7 +106,7 @@ As a whole, I think *Tarkir* block Standard was a roaring success. The format ha
 
 The biggest impact we knew *Tarkir* would have in Modern was the introduction of the allied-color fetch lands. It wasn't a surprise to us that almost all of the decks in Modern were enemy-colored decks, and I think a big part of that was that the mana was just much better in enemy decks than allied-color decks due to one having the ability to easily fetch basics to fight against [Blood Moon](https://web.archive.org/web/20150612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon).
 
-![](http://media.wizards.com/2014/images/daily/cardart_digthroughtime.jpg)
+![](https://i.ormos.uk/46/56/46568dd390cb12201a9b9067788ce91a07c66a0de91fd1de6dbcacf47eee4c77.jpg)
 
 [Dig Through Time](https://web.archive.org/web/20150612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) | Art by [Ryan Yee](https://web.archive.org/web/20150612000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ryan%20Yee%22%5D)
 
@@ -130,7 +130,7 @@ I want to end on what I personally consider to be the true largest success of th
 
 Every khan and Dragonlord has seen some top level constructed play, with Anafenza, Atarka, Ojutai, Silumgar, and Sidisi being a few of the most important cards in Standard. The surveys we do on our website after our sets come out have shown that an ever increasing number of respondents both know the *Magic* storyline, and are engaged by it.
 
-![](http://media.wizards.com/2015/images/daily/cardart_SarkhanUnbroken.png)
+![](https://i.ormos.uk/14/18/1418a1a6058f15ee46bd9114e1a9e27ad2cd9c28d6a045cd08f24b510970da59.png)
 
 [Sarkhan Unbroken](https://web.archive.org/web/20150612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan+Unbroken) | Art by [Aleksi Briclot](https://web.archive.org/web/20150612000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Aleksi%20Briclot%22%5D)
 

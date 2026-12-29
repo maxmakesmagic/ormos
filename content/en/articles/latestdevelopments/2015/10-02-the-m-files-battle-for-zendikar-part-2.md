@@ -61,7 +61,7 @@ archive_source:
   sha256: a9bd9e7ff597e66333f70af797f8543faa791de5065ca94b863024a8f1f6ea8d
 render_recovery: []
 ---
-![](http://media.wizards.com/2015/images/daily/Mfiles2015.jpg)
+![](https://i.ormos.uk/ef/17/ef17efec5fbf95a45c35414ef2edfc41c3593416561ae17d7c8055e0318094b2.jpg)
 
 Last week, we covered colorless, white, blue, and black cards on the M Files, and we are back this week with the rest of the colors, as well as artifacts, gold cards, and land, on the latest edition of the M Files.
 
@@ -77,11 +77,11 @@ But first, a refresher on our list of characters:
 
 ![](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg)**MJJ:** Mons Johnson, *Duel Masters* developer and *Magic* playtester
 
-![](http://media.wizards.com/2015/images/daily/Bryan_Hawley.jpg)**BrH:** Bryan Hawley, *Magic* developer
+![](https://i.ormos.uk/8b/f8/8bf8b99d2d2a4ae192213f9c95a86e8da8d4ac6707a5b2e0affb9ff0d7f517a5.jpg)**BrH:** Bryan Hawley, *Magic* developer
 
 ![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg)**KEN:** Ken Nagle, *Magic* designer
 
-![](http://media.wizards.com/2015/images/daily/authorpic_YoniSkolnik.jpg)**YS:** Yoni Skolnik, *Magic* developer
+![](https://i.ormos.uk/4d/dc/4ddc1a5610e25bdea670cea138b2b38fc61dbeefc03c0bcaea1898697863b95a.jpg)**YS:** Yoni Skolnik, *Magic* developer
 
 ![](https://i.ormos.uk/fe/34/fe34bda5f19bc3c257197e6e13ef131ad3249ccc12e6e4a5d8ec4733970954fe.jpg)**DE:** Dan Emmons, former *Magic* designer
 
@@ -99,9 +99,9 @@ But first, a refresher on our list of characters:
 
 ![](https://i.ormos.uk/ef/72/ef720e25ac1b4ff1389d81c9977841b7deca7e5cf8d15df7528af1b3635b7ad0.jpg)**DH:** David Humpherys, development manager
 
-![](http://media.wizards.com/2015/images/daily/authorpic_JackieLee.jpg)**JL:** Jackie Lee, *Magic* designer
+![](https://i.ormos.uk/51/7b/517be19a8552863cf92ccec022dfcd5b721bdbf48d4c1c122218c7280e59d32a.jpg)**JL:** Jackie Lee, *Magic* designer
 
-![](http://media.wizards.com/2015/images/daily/authorpic_shawnmain.jpg)**SM:** Shawn Main, *Magic* designer
+![](https://i.ormos.uk/35/bc/35bc055f7ac594ea120804b3520e30f14bd19b8cbebe751081d884fb96835d8a.jpg)**SM:** Shawn Main, *Magic* designer
 
 ![](https://i.ormos.uk/83/86/8386d3a0352f0f9c64abd141f66759ae4107f3d1b9d039051babb58d6b05c5b3.jpg)**MaGo:** Mark Gottlieb, *Magic* designer
 

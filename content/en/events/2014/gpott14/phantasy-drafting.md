@@ -96,7 +96,7 @@ The hot streak is reminiscent of the one he went on in 2009 during his Player of
 
 The same core group of players that constructed Tree House for Pro Tour Amsterdam and netted Caw-Blade for Pro Tour Paris sequestered themselves in an off-season ski resort to survey the relatively uncharted Modern format. The aforementioned (and by that I mean I have mentioned him at least four times already) LSV, Brad Nelson, Brian Kibler, Paulo Vitor Damo da Rosa, Conley Woods, Martin Juza, Owen Turtenwald, David Ochoa, and Ben Stark (among others) were joined by incoming Hall of Famer Shuhei Nakamura and Yuuya Watanabe.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/images/magic/daily/twtw/twtw108_paulo2.jpg"></div>&#10;&#10;			<div><i>Paulo Vitor Damo da Rosa</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/87/b0/87b091c07d9085ac25359568a5bb02330029c627d2c770d8473b7f4111fcc84f.jpg"></div>&#10;&#10;			<div><i>Paulo Vitor Damo da Rosa</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Watanabe seems poised for a great finish, and I would pick him...right after I picked Paulo Vitor Damo da Rosa. Since his breakout season in 2006 when he finally hit the Sunday stage—after moneying for the past few events—the only season in which Paulo has not made at least one Pro Tour Top 8 was 2007. He had two in 2006, none in 2007, two in 2008, one in 2009 and two last season. Those seven career Top 8s give him the fifth highest total in the history of the game and I would not be the slightest bit surprised to see him join Hall of Famer Darwin Kastle with eight career Top 8s when this weekend comes to a close.
 
@@ -108,7 +108,7 @@ Honestly I could easily pick any of the names that were staying in that house—
 
 I would likely pick Patrick Chapin. The brand-new Modern format is a deck builder's paradise and he is coming off a Top 8 earlier this year. Patrick finished fourth in the Pro Tour Hall of Fame balloting and it seems inconceivable that he would not get into the Hall of Fame with just one more strong finish (not that he needs it). Patrick is also running pretty hot right now, with a Top 8 at Grand Prix Pittsburgh and a heart-breaking 9th-place finish at US Nationals.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/images/magic/daily/twtw/twtw158_hof.jpg"></div>&#10;&#10;			<div><i>Shuhei Nakamura, Anton Jonsson, and Steven O'Mahoney-Schwartz</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/8f/f4/8ff46c10455f22d4354177bec8674b06c7bdd3736da5b07848ecb2626081850e.jpg"></div>&#10;&#10;			<div><i>Shuhei Nakamura, Anton Jonsson, and Steven O'Mahoney-Schwartz</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Speaking of the Hall of Fame, all three incoming members of the 2011 class will be playing in Philadelphia with special invites extended to Steven O'Mahoney-Schwartz, Anton Jonsson, and Shuhei Nakamura. Nakamura is—predictably—right in the mix for the Player of the Year title and qualified several times over. Joining them in Philadelphia are a host of other members ranging from Gabriel Nassif and Brian Kibler to Frank Karsten (whom we discussed in [last week's column](/en/articles/theweekthatwas/2011/08-26-modern-warfare)) and inaugural class member Olle Rade, who was just in Pittsburgh at the GP.
 
@@ -120,7 +120,7 @@ The column became an internet sensation as the world wondered why someone would 
 
 News reader Sarah Underwood ended a section about the story by stating that she would be willing to go on a date with the *Magic* Hall of Famer and even tweeted after the segment:
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw158_sara.jpg)
+![](https://i.ormos.uk/ff/16/ff16150a0ef498039c067321d499c039e01433a4f2a39e5eb619e752736d16fd.jpg)
 
   **SaraUnderwood**
 
@@ -132,4 +132,4 @@ By the time this article goes live the *Magic* Weekend festivities will have alr
 
 * * *
 
-[![](http://media.wizards.com/images/magic/daily/td/td157_ptPhilly.jpg)](/en/events/2011/philadelphia11/magic-weekend-philadelphia-event-information)
+[![](https://i.ormos.uk/e2/34/e2341e37de4d41d3497efd2884c4e89a1229df6d06eec964485d626f23a1eeb7.jpg)](/en/events/2011/philadelphia11/magic-weekend-philadelphia-event-information)

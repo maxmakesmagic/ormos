@@ -95,13 +95,13 @@ And so, because we love making things that some *Magic* players might love, we h
 
 Welcome to the *Secret Lair*.
 
-![Secret Lair logo](https://media.wizards.com/2019/images/daily/V28pO3oDii.png)
+![Secret Lair logo](https://i.ormos.uk/b2/45/b24598b4413c9e218becb4f4b446e5b92754c2ce10a463498e669bbbc403afcb.png)
 
 *Secret Lair* is our new *Magic* "sub-brand" built from the ground up to let us experiment and explore. It'll be the home for new styles of art that sit way outside what you'd normally expect to ever see on a *Magic* card. (To be clear, some of this stuff gets real weird; you're probably going to love some of it and hate some of it—that's okay.) As a product line, it's going to work different from anything we've done before.
 
 And we're kicking it all off December 2 with a wild week of *Secret Lair* Drops.
 
-![Secret Lair Drop Series logo](https://media.wizards.com/2019/images/daily/3hwfeKTon4.png)
+![Secret Lair Drop Series logo](https://i.ormos.uk/3a/6e/3a6e44450a0a25f55773ac5ef94850e7bab883b408f2a9a5306cbf60566db672.png)
 
 # THE *SECRET LAIR* *DROP SERIES*
 

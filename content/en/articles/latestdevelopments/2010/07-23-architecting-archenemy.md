@@ -131,7 +131,7 @@ We don't normally get to craft rules when we make a **Magic** set. However, that
 
 One category of questions had to do with the multiplayer mechanics that were independent of the schemes. We knew that we wanted turns to alternate between the archenemy and a team that took Two-Headed-Giant-style simultaneous turns. The design team handed off a starting life total system for the archenemy that scaled with the number of players, but it was a little bit more complicated than I wanted. We eventually chose to fix the archenemy's life total at 40 to simplify things. This also let us send the message that if you're having trouble beating the archenemy, you should find more friends.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld100_rules.jpg) 
+![](https://i.ormos.uk/11/a8/11a8b44c57fff95f721412ca6ae0378d5c2dd59a4de4243974e6c3edf29fc99d.jpg)
 
   
 
@@ -143,7 +143,7 @@ Another unique problem to this product was that we had oversized cards of a new 
 
 The first clue as to what we should do for these came when Creative lead Brady Dommermuth concepted the first five boss cards with names like "Say Hello to My Little Friend," "Your Fate is Thrice Sealed," and "Your Puny Minds Cannot Comprehend." These set the Creative tone for the product, and inspired Matt to look for a card type name that had the same flavor. The tentative name he settled on was "scheme," and it basically stuck from the beginning. There was some vacillation in the beginning between "ongoing" and "enduring" to describe the schemes that don't go away forever. I don't recall why he chose "ongoing"; I can guess in hindsight that it was because it doesn't imply the length of the duration through which it lasts, but I'm not sure.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld100_2Schemes.jpg) 
+![](https://i.ormos.uk/6a/7a/6a7af2db6fd22080bec6a06867d8a016001368ed8bbd34f73a2ad8eb74c66d70.jpg)
 
   
 
@@ -151,7 +151,7 @@ That wasn't the last of our problems, though. We also needed rules words to desc
 
 It was then that we discovered two problems. First, when an ongoing scheme is good for the archenemy, it feels weird to read "thwart this scheme" on it. One does not wish to thwart one's own schemes, but that's exactly what the card would command you to do. Our next try was the passive voice "This scheme is thwarted." We found the passive voice to be a little distasteful, and there were also several schemes that then read "thwart this scheme and \[do something terrible to the players\]." That's silly, because the scheme wasn't actually thwarted at all.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld100_abadon.jpg) 
+![](https://i.ormos.uk/13/dc/13dc0f200919cdf8e0a1f9aa9c3263bf75c268a6f63378ad4f2ae228f40854e1.jpg)
 
   
 
@@ -159,19 +159,19 @@ We solved these two problems separately. First, we switched from "thwart" to "ab
 
 ### The Schemes
 
-![](http://media.wizards.com/images/magic/daily/ld/ld100_scheme01a.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld100_scheme01b.jpg)
+![](https://i.ormos.uk/db/0d/db0d409fca5de8a47395fb268440df8d68f6986406a60e92eaa2fd0c7f72e72e.jpg) ![](https://i.ormos.uk/61/49/6149f31d953c8ada7d804febc0c2d40e6611689c6a1b079f802d521fdc9c5a1a.jpg)
 
 This is one of the most powerful schemes we made. Extra turns are really good no matter what is going on, but are especially good when you have a whole team of hungry heroes ready to take advantage of the slightest "shields-down" moment. The design version of this card however, did not have the second sentence on it, which made it even more sick. In fact, it was so sick that it was better than every other scheme, because it gave you another scheme next turn. It's okay to have good cards, but it's not interesting when one card is better than every other card. Rather than make this strictly better than every other scheme, we took away the scheme on your extra turn.
 
   
- ![](http://media.wizards.com/images/magic/daily/ld/ld100_scheme02a.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld100_scheme02b.jpg)
+ ![](https://i.ormos.uk/e0/85/e085ea3a4e3f69db8efb8f5f307d18a8a7f1d75492d7e20742320ef3df48ab59.jpg) ![](https://i.ormos.uk/7f/38/7f387f98185b5ac092ac042d1a1ab5366bdae7a6af72bf155364123545a331f2.jpg)
 
 Both Aaron Forsythe and Ken Nagle love putting their opponents in untenable positions and watching them squirm. Midway through *Archenemy* development, Aaron pitched the idea for "hot-seat" schemes that would force one player to make a decision for the whole team about what sort of bad thing happens. I pitched this to Ken, and Ken liked it so much that he asked to put one such scheme in each deck. In addition to those four schemes, we liked the hot-seat technology so much that we put it on other schemes. For example, Nature Demands an Offering once asked the archenemy's opponents to collectively make a decision about what permanents to lose. That was hard to do under the **Magic** rules, so instead we put the decision to a player of the archenemy's choice.
 
 I'm glad we chose to run with Aaron's suggestion. One of my favorite things to do in *Archenemy* is point one of the hot-seat schemes at people who are not team players. Mike Turian and Ken Nagle, for example, can both be counted on to choose "others" whether or not it's better for the team. Exploiting things like that is one of the best ways for an archenemy to get an edge!
 
   
- ![](http://media.wizards.com/images/magic/daily/ld/ld100_scheme03a.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld100_scheme03b.jpg)
+ ![](https://i.ormos.uk/ef/6e/ef6e2467fb2b4221c2f1cde285a941aa075e619ee7d99e028ce2f02f5667c3be.jpg) ![](https://i.ormos.uk/b4/15/b415b156524a2e1719b4a97ce5cfc5e423864e0fba4b3ae31ce832cc49abef8a.jpg)
 
 One of the cool things about developing products designed by Ken Nagle is that he often does a strange sort of development before he gives it to you. Ken understood that one of the ways that *Archenemy* goes wrong is for one of the players to have a spell-based combination deck that you aren't prepared to interact with. To help protect against that, he made this card, which seriously punishes an opponent for not playing along and having creatures. It's still good against creatures, of course, but it's far worse for someone who has no creatures to feed to this scheme.
 

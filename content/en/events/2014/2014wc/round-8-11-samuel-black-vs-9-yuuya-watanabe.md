@@ -60,7 +60,7 @@ Watanabe, meanwhile, had to rally to get where he was, taking down the final thr
 
 Both knew exactly what they had to do and how to do it. And, by the looks of their decks, they had certainly entered their comfort zone.
 
-![](http://media.wizards.com/2014/events/2014WC/r8_black_watanabe.jpg)
+![](https://i.ormos.uk/17/c8/17c8abaedfd60e4523ac5bb59a9194156d66f2e56eb4e931533805c6afb687cc.jpg)
 
 *Both Samuel Black and Yuuya Watanabe are hoping to bounce back after a rough first day of competition.* 
 
@@ -82,7 +82,7 @@ On turn five, Black tapped five mana and Watanabe, expecting [Zurgo Helmsmasher]
 
 The fact that it wasn't Zurgo meant Watanabe could start putting some pressure on Black. A [Summit Prowler](https://web.archive.org/web/20141203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summit+Prowler) and [Mardu Heart-Piercer](https://web.archive.org/web/20141203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Heart-Piercer) managed to take down a 0/5 Wall, but Black was quite ready with yet more high-toughness creatures to stem the tide. [War Behemoth](https://web.archive.org/web/20141203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=War+Behemoth) effectively ended any and all attacks, and [Hooting Mandrills](https://web.archive.org/web/20141203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hooting+Mandrills) tied up the ground even further.
 
-![](http://media.wizards.com/2014/events/2014WC/r8_black.jpg)
+![](https://i.ormos.uk/49/b2/49b21871801da9af2ca3b9220fbdc30ec724c6c5240fd71432e85be27ec56815.jpg)
 
 *Black's draft deck threatens a diverse collection of threats, spread across multiple colors.* 
 
@@ -100,7 +100,7 @@ Ahem. At any rate, Black didn't draw anything useful to deal with the 6/6 on Wat
 
 The second game started with a bit of mana trouble for each player. Watanabe was missing the green that would have let him unleash his [Savage Knuckleblade](https://web.archive.org/web/20141203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Knuckleblade). Black, awkwardly, was missing black mana at first, and red mana after he found an [Abzan Banner](https://web.archive.org/web/20141203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Banner).
 
-![](http://media.wizards.com/2014/events/2014WC/r8_watanabe.jpg)
+![](https://i.ormos.uk/24/99/24992ac5d70fc9282b1d32d7cc21683f27eff5c37682d4c64436234af89721b7.jpg)
 
 *Watanabe's Temur deck, like many decks in this format, requires a large number of colors to operate on all cylinders.* 
 

@@ -107,7 +107,7 @@ We've launched a new Instagram account in Europe that has precisely [one post](h
 
 Now that we've revealed the [*Amonkhet Masterpieces*](/en/articles/card-preview/2017/03-29-masterpiece-series-amonkhet-invocations), we can also highlight the Standard Series Playmat stores will be able to give out as part of the, well, Standard Series. The art is from the [Dark Ritual](https://web.archive.org/web/20170329000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual) Masterpiece, if you couldn't pick it out.
 
-![](http://media.wizards.com/2017/images/daily/VBSiZKuIyR.png)
+![](https://i.ormos.uk/d7/9e/d79e9e7c2fa64595a1732bbbaa3a45927aeb7fc624825f454aa34ff63c9066a0.png)
 
 # What to Watch Tonight
 

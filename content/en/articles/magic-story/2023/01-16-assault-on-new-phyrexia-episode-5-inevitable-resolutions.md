@@ -67,7 +67,7 @@ render_recovery:
 ---
 The sounds of battle faded behind them as Jace, Kaito, and Kaya delved deeper and deeper into the miniaturized recreation of Elesh Norn's citadel built inside the Seedcore. The space was airy and infinite, filled with shafts of buttery, obscenely golden light untainted by the horrors it had filtered through. Try as she might, Kaya couldn't even guess at the light's origin; there was no sun so far below the surface of what had been Mirrodin, no obvious source of the illumination, but still the halls and rooms around them shone, the air glittering with the dissonant harmony of the unseen Phyrexian choirs.
 
-![](https://media.wizards.com/2022/images/daily/lG9sdOe7C7EV.jpg)
+![](https://i.ormos.uk/15/ec/15eca251a415affa523e161181883422eba1104f7659f111287b2458446f83ec.jpg)
 
 Art by: [Marta Nael](https://web.archive.org/web/20230116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Marta%20Nael%22])
 
@@ -149,7 +149,7 @@ Jace glanced up at her, eyebrows raised in mild surprise.
 
 He sighed heavily, looking suddenly exhausted. "And there is no other way. Better to fulfill the promise of the sylex and scorch the branches, sweep it all away, than to lose the entire Multiverse. Bring the ending. Topple the empires to bring a fresh start. Renew it all."
 
-![](https://media.wizards.com/2022/images/daily/YAcm6sDb7VJ0.jpg)
+![](https://i.ormos.uk/71/94/71945eb3497b335b56b168e922b0b6f49838a59c1d7c747130ecfd3cf9612b71.jpg)
 
 Art by: [L.A Draws](https://web.archive.org/web/20230116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22L.A+draws%22%5d)
 
@@ -279,7 +279,7 @@ Eyes wild, Elspeth turned toward Tyvar and the struggling Tibalt. Tyvar shook hi
 
 "I can handle this devil," he said. "He owes me a death for what he did to my plane. Go. Find the others. I'll be fine."
 
-![](https://media.wizards.com/2022/images/daily/HvlBXCVEAQYQ.jpg)
+![](https://i.ormos.uk/85/3a/853a7478e589f251328ad4c7249a685e0fc64648a1c9c37ac2092309aa64e019.jpg)
 
 Art by: [Kieran Yanner](https://web.archive.org/web/20230116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Kieran%20Yanner%22])
 
@@ -313,7 +313,7 @@ Jace turned to face her, his eyes ablaze with merciless blue light. Somehow, in 
 
 She didn't hesitate. In a single convulsive motion, she drove her blade through Jace and shoved him aside, letting his body take the sword with him as he fell and grabbing the sylex in her own hands.
 
-![](https://media.wizards.com/2022/images/daily/g84JLNDvuIY8.jpg)
+![](https://i.ormos.uk/e5/d3/e5d3c592fef9165d1c40c5616eb4bec08b48ebba56110fae47a9031632153f5b.jpg)
 
 Art by: [Magali Villeneuve](https://web.archive.org/web/20230116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Magali%20Villeneuve%22])
 
@@ -367,6 +367,6 @@ Tyvar bared his teeth, adjusting his grip on his daggers. To see another elf so 
 
 With that, Elesh Norn raised her hand, clicking her perfect claws together, and the invasion began.
 
-![](https://media.wizards.com/2022/images/daily/umTfcY1EtmAx.jpg)
+![](https://i.ormos.uk/79/43/7943b5b8efa033ec3bed552b25039bfb4a91dcd4c4aeb1c515031ed2a1d1055c.jpg)
 
 Art by: [Chris Rahn](https://web.archive.org/web/20230116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Chris%20Rahn%22])

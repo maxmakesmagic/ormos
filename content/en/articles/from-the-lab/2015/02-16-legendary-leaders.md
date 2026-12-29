@@ -76,7 +76,7 @@ render_recovery:
 ---
 Hello, my fellow mad scientists! It's time for another edition of From the Lab, and since today is Presidents Day, I'll be building a few decks based on some of *Magic*'s legendary leaders. There have been hundreds of legendary creatures throughout the game's history, so I decided to restrict myself a bit further. Each of today's decks is built around a legend who is the ruler of a nation, or whatever that plane's version of a nation is.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ReaperKing.jpg)
+![](https://i.ormos.uk/3d/66/3d664d2a201a14facab95cb33d358321ec20c17cd0f66e75a5fa492006ce7bf4.jpg)
 
 [Reaper King](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+King) | Art by [Jim Murray](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&&method=visual&&action=advanced&&artist=+[%22Jim%20Murray%22])
 

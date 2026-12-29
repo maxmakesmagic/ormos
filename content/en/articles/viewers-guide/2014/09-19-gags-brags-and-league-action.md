@@ -75,7 +75,7 @@ As everyone is gearing up for [*Khans of Tarkir* Prereleases](/en/articles/featu
 
 Aside from the usual tournaments, however, there are still some matches you can watch from last weekend that may actually get you primed and ready for your Prerelease.
 
-![](http://media.wizards.com/2014/images/daily/graphic_MTG-CommunityCup.jpg)
+![](https://i.ormos.uk/02/a5/02a59ea35c483e25fd8fa71fa85a2f4dae70c02e035ed1fb9f7991831d4bb9ee.jpg)
 
 The 2014 [*Magic Online* Community Cup](https://web.archive.org/web/20140921072842/http://magic.wizards.com/en/events/coverage/occ14) took place last weekend, and after the Community Team finished, achieving a very close victory over Team Wizards (CURSE THEM!!!), the team got a chance to enjoy a new perk for this event: a chance to play with the upcoming *Magic* set a week before anyone else!
 
@@ -83,7 +83,7 @@ Watch the eight Community Team members build their *Khans of Tarkir* Prerelease 
 
 You can catch all video from Sunday's Pre-Prerelease below.
 
-![](http://media.wizards.com/images/magic/daily/vg/2014/spellslingers_vg20140912.jpg)
+![](https://i.ormos.uk/92/c5/92c5232ca63d0752b571fd266871e956d618bd53d898ab56a736164dc55a264b.jpg)
 
 Last week, Community Team member and *Spellslingers* host Sean "Day\[9\]" Plott took on Joshua Ovenshire of Smosh Games in a royal rumble between YouTube video game superstars….
 
@@ -95,7 +95,7 @@ We're just going to leave it at that, and let the Gag Reel speak for itself.
 
 You can catch all the outtakes below.
 
-![](http://media.wizards.com/2014/images/daily/vg20140919_vslweek5.jpg)
+![](https://i.ormos.uk/c1/f5/c1f5ca1446afde825ada94d5483ad18b6fffabcc08b08ab2ccffe720edc52324.jpg)
 
 And finally, lined up for Tuesday, September 23, is Week 5 of the Vintage Super League, hosted by Pro Tour Hall of Famer Randy Buehler!
 

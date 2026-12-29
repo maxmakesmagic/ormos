@@ -95,7 +95,7 @@ And here's a Goblin:
 
 As the game progresses, however, some of your characters will naturally begin to take on more important roles in your story. This is where imagining new traits or creating more interesting goals will help you take your story to the next level.
 
-![Goblin Token](http://media.wizards.com/2016/images/daily/cardart_C16_TOK-Goblin.jpg)
+![Goblin Token](https://i.ormos.uk/6e/2d/6e2dab9c48bbaa9ff4ca10701c83fbd44ed5ae37bfed884d3a6b0a0491609b9b.jpg)
 
 Goblin Token | Art by [Wayne Reynolds](https://web.archive.org/web/20161102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wayne+Reynolds%22%5d)
 
@@ -117,7 +117,7 @@ Whoever your protagonist ends up being, it's important that you know as much abo
 
 You should probably also have an idea of what your main character wants to accomplish before the game begins. And if you want your story to be great, that goal should be more important to you than anything else—even winning. If your protagonist is in the Gatewatch, for example, they might be satisfied simply by ridding the game of any Eldrazi they see. Other protagonists might not be okay unless their win is overwhelming—to them, a tight victory might be as bad as a loss. Still others might define victory as creating chaos between everyone else at the table. These goals can change over the course of the game, but you should have some sense of where to begin before you sit down to play.
 
-![Collective Voyage](http://media.wizards.com/2016/images/daily/cardart_C16_Collective-Voyage.jpg)
+![Collective Voyage](https://i.ormos.uk/86/21/8621d24447c78be935eef84666bbff9bfbb32c43e176e1a33fe9fbad537319e7.jpg)
 
 [Collective Voyage](https://web.archive.org/web/20161102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Voyage) | Art by [Charles Urbach](https://web.archive.org/web/20161102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Charles+Urbach%22%5d)
 

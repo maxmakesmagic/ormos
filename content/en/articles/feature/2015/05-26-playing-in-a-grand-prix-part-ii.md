@@ -79,7 +79,7 @@ Once the tournament begins, judges are in charge of running things. In essence, 
 
 If you find reading the dictionary a little too exhilarating, check out these three hundred pages worth of documents judges use to run tournaments: The [Comprehensive Rules of *Magic*](http://media.wizards.com/images/magic/tcg/resources/rules/MagicCompRules_20140601.pdf), the [Tournament Floor Rules](http://wpn.wizards.com/sites/wpn/files/attachements/mtg_mtr_27mar15_en.pdf), and the [Infraction Procedure Guide](https://www.wizards.com/ContentResources/Wizards/WPN/Main/Documents/Magic_The_Gathering_Infraction_Procedure_Guide_PDF2.pdf). The fact that judges are there to help us means that we players don't have to know all of this!
 
-![](http://media.wizards.com/2015/images/daily/cardart_LibraryofAlexandria.jpg)
+![](https://i.ormos.uk/26/24/2624c18a910f754d30d25102767deddb75925250dee45880c13f718575cc1ce3.jpg)
 
 [Library of Alexandria](https://web.archive.org/web/20150526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=382997) | Art by [Drew Baker](https://web.archive.org/web/20150526000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Drew%20Baker%22%5d)
 
@@ -139,7 +139,7 @@ Next, raise your hand and yell, "Judge!" Yell pretty loudly, and keep your hand 
 
 Explain exactly what happened, with no details left out, and none of your own speculations added. The judge may ask both players for their side of the story, or will at least make sure that both players agree on the facts.
 
-![](http://media.wizards.com/2015/images/daily/cardart_EndHostilities.jpg)
+![](https://i.ormos.uk/d7/8c/d78c1343643fe13672079e77ffc826d0d7adcf98262810554db478c297b04031.jpg)
 
 [End Hostilities](https://web.archive.org/web/20150526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=End+Hostilities) | Art by [Jason Rainville](https://web.archive.org/web/20150526000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason%20Rainville%22%5d)
 
@@ -169,7 +169,7 @@ In discussing judges, I've mentioned *time extensions,* but haven't yet explaine
 
 In a Grand Prix (and most tournaments, for that matter), you get 50 minutes to play a best two-out-of-three match. You cannot begin playing before the clock starts, and cannot ignore it when the clock gets to zero. When the clock gets to zero, if you received a time extension for any reason (a judge ruling or a bathroom break, for example), you'll play for that much longer, and then you'll play five additional turns. If it's your turn when time is called, then when you say "go," your opponent's turn will be turn one, your next turn will be turn two, etc. If the game doesn't end before the end of the fifth turn, the game is a draw.
 
-![](http://media.wizards.com/2015/images/daily/cardart_SandsofTime.jpg)
+![](https://i.ormos.uk/d1/8c/d18c6e9d6f20d5bf7a2b914066119cdb39fec6d3b6b1664f123718ceaecb3515.jpg)
 
 [Sands of Time](https://web.archive.org/web/20150526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sands+of+Time) | Art by [Paul Lee](https://web.archive.org/web/20150526000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Paul%20Lee%22%5d)
 
@@ -197,7 +197,7 @@ Day One of a Grand Prix consists of nine rounds of *Swiss play.* This means that
 
 Nonetheless, I encourage you to stay in the tournament, and play out all of the rounds no matter what your record is. (That is, unless you'd be missing out on a side event you want to play, or unless you're feeling sick or are otherwise miserable continuing to play).
 
-![](http://media.wizards.com/2015/images/daily/cardart_closeup_StudentofOjutai.jpg)
+![](https://i.ormos.uk/52/16/5216b0739443a46ad97bc5e65100e107ccbe30b5d4fc06322db673ee34ac0308.jpg)
 
 Art by [Jason A. Engle](https://web.archive.org/web/20150526000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason%20A.%20Engle%22%5d)
 
@@ -215,7 +215,7 @@ Always look at a big tournament as a learning experience. Whether you win or los
 
 It can be hard to balance healthy reflection with your desire to do well in the tournament. If you make a big mistake in round six, you certainly do want to remember it and learn from it for next time. However, you don't want to be thinking about it while you're playing rounds seven, eight, and nine!
 
-![](http://media.wizards.com/2015/images/daily/cardart_closeup_CrosstownCourier.jpg)
+![](https://i.ormos.uk/2b/49/2b49b52d251a7d7e5ec410e7e55b7256c67863de11870ac313d82b6f9bf5dea0.jpg)
 
 Art by [Chase Stone](https://web.archive.org/web/20150526000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase%20Stone%22%5d)
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 0b0ba3ec3494eb42340f245f26049d978331311ee06eff9ced5394bbb7a17774
 render_recovery: []
 ---
-![](http://media.wizards.com/images/magic/tcg/products/gtc/gtc_logo_en.jpg)  
+![](https://i.ormos.uk/0e/1b/0e1b1560510f9c16b0b851ff23bc0f010363fda3341139a9a549da4fc63b4c1b.jpg)
 
 **Prerelease Events**: January 26-27, 2013  
 **Release Date**: February 1, 2013  
@@ -53,7 +53,7 @@ render_recovery: []
 **Game Day**: February 23-24, 2013  
 **Pro Tour *Gatecrash***: February 15-17, 2013 
 
-![](http://media.wizards.com/images/magic/tcg/products/gtc/gtc_expsym.jpg)  
+![](https://i.ormos.uk/27/90/2790bdbf01e1de27e45ae82be8098458cacaf287dd507ee44a1899478aa9a181.jpg)
 
 Fight For Your Guild 
 
@@ -78,9 +78,9 @@ For the *Gatecrash* Prerelease, you'll choose from five Guild Prerelease Packs. 
 
 Illustration by [Michael Komarck](https://web.archive.org/web/20121016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=+[%22Michael+Komarck%22])
 
-[![](http://media.wizards.com/images/magic/tcg/products/gtc/r6pye55dfn/EN_GTC_InsideHeaders_ProductInfo.jpg)](https://web.archive.org/web/20121016000000/http://magic.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/gatecrash)
+[![](https://i.ormos.uk/6b/e1/6be16e2708ae44465d7b667e28e44285cc0152c7cf2c3483775201dbe4d4a71c.jpg)](https://web.archive.org/web/20121016000000/http://magic.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/gatecrash)
 
-![](http://media.wizards.com/images/magic/tcg/products/gtc/gtc_expsym.jpg)  
+![](https://i.ormos.uk/27/90/2790bdbf01e1de27e45ae82be8098458cacaf287dd507ee44a1899478aa9a181.jpg)
 
 ### Set Information
 
@@ -100,11 +100,11 @@ Illustration by [Michael Komarck](https://web.archive.org/web/20121016000000/htt
 
 ### Intro Packs
 
-[![Orzhov Oppression](http://media.wizards.com/images/magic/tcg/products/gtc/ip1_sm.jpg)  
- Orzhov Oppression](http://magic.wizards.com/en/articles/archive/productarticle.aspx?x=mtg/tcg/gatecrash/intropacks#deck1 "Click to view Orzhov Oppression.")[![Dimir Dementia](http://media.wizards.com/images/magic/tcg/products/gtc/ip2_sm.jpg)  
-Dimir Dementia](http://magic.wizards.com/en/articles/archive/productarticle.aspx?x=mtg/tcg/gatecrash/intropacks#deck2 "Click to view Dimir Dementia.")[![Gruul Goliaths](http://media.wizards.com/images/magic/tcg/products/gtc/ip3_sm.jpg)  
-Gruul Goliaths](http://magic.wizards.com/en/articles/archive/productarticle.aspx?x=mtg/tcg/gatecrash/intropacks#deck3 "Click to view Gruul Goliaths.")[![Boros Battalion](http://media.wizards.com/images/magic/tcg/products/gtc/ip4_sm.jpg)  
-Boros Battalion](http://magic.wizards.com/en/articles/archive/productarticle.aspx?x=mtg/tcg/gatecrash/intropacks#deck4 "Click to view Boros Battalion.")[![Simic Synthesis](http://media.wizards.com/images/magic/tcg/products/gtc/ip5_sm.jpg)  
+[![Orzhov Oppression](https://i.ormos.uk/9e/4e/9e4e9d7a1c02a44a0083978a5c5573312753ed93f558fd3e4395ddd0f7c23f78.jpg)\
+ Orzhov Oppression](http://magic.wizards.com/en/articles/archive/productarticle.aspx?x=mtg/tcg/gatecrash/intropacks#deck1 "Click to view Orzhov Oppression.")[![Dimir Dementia](https://i.ormos.uk/b9/e8/b9e8549b9eaea76f7899a8d45837c0d9bd4825ef4da32e0a99d8b6e7652f4a0d.jpg)\
+Dimir Dementia](http://magic.wizards.com/en/articles/archive/productarticle.aspx?x=mtg/tcg/gatecrash/intropacks#deck2 "Click to view Dimir Dementia.")[![Gruul Goliaths](https://i.ormos.uk/4a/6a/4a6aa09408c10972dbaf1f9aa5940b57f2e594ef2a84b5f7de6993d3ffb1de9a.jpg)\
+Gruul Goliaths](http://magic.wizards.com/en/articles/archive/productarticle.aspx?x=mtg/tcg/gatecrash/intropacks#deck3 "Click to view Gruul Goliaths.")[![Boros Battalion](https://i.ormos.uk/9a/6b/9a6b40fbda279f400210aa6d6713712b973ecab9cff110dad1a1dc26b1203420.jpg)\
+Boros Battalion](http://magic.wizards.com/en/articles/archive/productarticle.aspx?x=mtg/tcg/gatecrash/intropacks#deck4 "Click to view Boros Battalion.")[![Simic Synthesis](https://i.ormos.uk/e5/7c/e57c2609f4025b7d947bb8d4d6f189b9e7fb1ee179646ce6cc9657a23ade601c.jpg)\
 Simic Synthesis](http://magic.wizards.com/en/articles/archive/productarticle.aspx?x=mtg/tcg/gatecrash/intropacks#deck5 "Click to view Simic Synthesis.")
 
 Fight For Your Guild

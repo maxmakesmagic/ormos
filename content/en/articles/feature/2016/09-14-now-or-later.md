@@ -152,7 +152,7 @@ Similarly, a situation you'll encounter often is that they have no cards (or one
 
 Think about what has happened and the current situation outside of just what's on the battlefield to help inform your Wrath decision.
 
-![](http://media.wizards.com/2016/images/daily/BB20160915_Wrath.png)
+![](https://i.ormos.uk/c3/76/c37660cfdccc657b340e8c3139730b44e335ab93d84cbcf52c10f2ac61bc0ef8.png)
 
 # Compound Value
 

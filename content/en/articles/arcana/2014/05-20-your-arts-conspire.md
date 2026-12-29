@@ -82,7 +82,7 @@ render_recovery: []
 ---
 Y*ou might know* about the exciting new *Conspiracy* set releasing on June 6, 2014.
 
-![](http://media.wizards.com/images/magic/daily/arcana/mjhshb4kov_arc_logo.jpg)
+![](https://i.ormos.uk/09/9c/099c7b412e9b55ee073c851f5b56d47beb4a16fc9fcd00e8f2d72b8ec2ee3c61.jpg)
 
 *You might know* there are 210 cards in total, 65 new and 145 reprints.
 
@@ -92,25 +92,25 @@ Some of those reprints get new art!
 
 ![](http://media.wizards.com/images/magic/tcg/products/cns/asdfsc3wfas234/p4LOqpU22O_EN.jpg)
 
-![](http://media.wizards.com/images/magic/daily/arcana/06t1fmt6e8_arc_r.jpg)
+![](https://i.ormos.uk/6b/f4/6bf4e85ef8cb24e538b57b0aabff8bd99a57a2d4db0847e56932fd0a5bfa0d7c.jpg)
 
 Rout | Art by [Igor Kieryluk](https://web.archive.org/web/20140520000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22igor+kieryluk%22%5D)
 
 ![](http://media.wizards.com/images/magic/tcg/products/cns/asdfsc3wfas234/EE4JA1rfE6_EN.jpg)
 
-![](http://media.wizards.com/images/magic/daily/arcana/06t1fmt6e8_arc_m.jpg)
+![](https://i.ormos.uk/a6/04/a6049204fc29ddf359be496928b098b9494accf6d5f10192d23a035cc7828004.jpg)
 
 Misdirection | Art by [Mathias Kollros](https://web.archive.org/web/20140520000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22mathias+kollros%22%5D)
 
 ![](http://media.wizards.com/images/magic/tcg/products/cns/asdfsc3wfas234/H5q6MQbH7N_EN.jpg)
 
-![](http://media.wizards.com/images/magic/daily/arcana/06t1fmt6e8_arc_e.jpg)
+![](https://i.ormos.uk/47/63/4763a1fb15624d8ff7ac3fc6d2cae9480a062bb4cd0355ea7264867a351b999b.jpg)
 
 Exploration | Art by [Florian de Gesincourt](https://web.archive.org/web/20140520000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22florian+de+gesincourt%22%5D)
 
 ![](http://media.wizards.com/images/magic/tcg/products/cns/asdfsc3wfas234/6jl7MlpgXU_EN.jpg)
 
-![](http://media.wizards.com/images/magic/daily/arcana/06t1fmt6e8_arc_d.jpg)
+![](https://i.ormos.uk/6e/d5/6ed5d26d7d4fcc8da7b9d0ca6acf70fcc99d6764df8c1e486c6f5709187b976a.jpg)
 
 Decimate | Art by [Zoltan Boros](https://web.archive.org/web/20140520000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22zoltan+boros%22%5D)
 

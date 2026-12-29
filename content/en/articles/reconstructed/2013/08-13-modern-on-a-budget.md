@@ -402,7 +402,7 @@ This week, we're going to be diving right into Modern. And not just any approach
 
 I received a lot of great submissions, and it's remarkable how, even with the budget restriction, this format is notably open for innovation. (If you're looking for a solid supply of budget Modern decklists, you should *definitely* be sure to check out the honorable mentions section at the end of this article.) This week, I'm going to be taking a look at a monster under everyone's bed and one of the most classic resource-denial strategies in the book: discard.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc260_doomblade.jpg) 
+![](https://i.ormos.uk/8f/59/8f591b84f89a8f5228497caa2a0c6d17d6a9604dda078c2b19913886d047749b.jpg)
 
 Doom Blade | Art by [Chippy](https://web.archive.org/web/20130813000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22chippy%22])
 
@@ -578,7 +578,7 @@ While this is a Charm, in reality you're never really using the swampwalk mode a
 
 While this could be a couple Mire's Toll, I like the flexibility of casting it in your opponent's draw step once you have him or her out of cards to essentially Time Walk. Your other discard spells can't do that, and every draw step you deny your opponents becomes increasingly more crucial when you're leaning on The Rack to do them in. Between instant speed discard and the ability to kill 1-toughness creatures, I'm on board with a second. 
 
-![](http://media.wizards.com/images/magic/daily/rc/rc260_doomsmotherblast.jpg) 
+![](https://i.ormos.uk/2e/a5/2ea508de5af67848bb74bd5c4b4311cc15313d06eda2354f743d58a9d540a8fb.jpg)
 
  *Doom Blade, Smother, Darkblast* 
 
@@ -1877,9 +1877,9 @@ Gavin
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_FNM_Top.jpg) 
+![](https://i.ormos.uk/70/ea/70ea3d75c030bf5b29df0f455a7487787bebdc4b624b8ae4fe97f8f148b3c98c.jpg)
 
-[![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_FNM_Button01_Static.jpg)](https://web.archive.org/web/20140425105959/https://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/magic2014/productinfo) [![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_FNM_Button02_Static.jpg)](https://web.archive.org/web/20140422052247/http://www.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/magic2014/cig) 
+[![](https://i.ormos.uk/90/ac/90acbd831dca9ae93200f6947517e6ced268a5f8cf59bdf14f6b29fe75c972cb.jpg)](https://web.archive.org/web/20140425105959/https://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/magic2014/productinfo) [![](https://i.ormos.uk/ba/d3/bad380815ab426ca02cfaae5d1d450d582eda21b89c07ac3170658a8e13fa644.jpg)](https://web.archive.org/web/20140422052247/http://www.wizards.com/Magic/TCG/article.aspx?x=mtg/tcg/magic2014/cig)
 
   
   
@@ -1887,7 +1887,7 @@ Gavin
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/dimir_02.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/62/c9/62c9af2ba581b4594537f09aff8562993e9cbef1017b282e20d1f630e7ee2399.jpg)
 
  
 

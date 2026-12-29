@@ -54,7 +54,7 @@ render_recovery: []
 ---
 *I caught up with Josu Hernaiz, a local Chilean artist, who joined the Magic fold with a first artwork for Magic Origins. Here’s what he had to say.*
 
-![](http://media.wizards.com/2015/events/gpsan15/gpsan15_hernaiz.jpg)  
+![](https://i.ormos.uk/fc/8d/fc8d5ff8de212826b21aff263b37ad3182a2f03082dcce1188cc5c9d7ad3c076.jpg)\
 *Josu Hernaiz*
 
 I have been working with Wizards since last year. My first card, [Healing Hands](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Healing+Hands), came out in Origins. My second card is [Veteran Warleader](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Warleader), spoiled for Battle for Zendikar, where I have more to come.

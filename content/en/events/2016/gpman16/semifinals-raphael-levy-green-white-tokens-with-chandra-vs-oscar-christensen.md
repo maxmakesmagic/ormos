@@ -59,7 +59,7 @@ This semifinals pitted together Hall of Famer Raphaël Lévy from France and Gra
 
 Lévy got to be on the play as a result of having a higher rank after the Swiss portion of the tournament. He had a good start to the game as he used two [Oath of Nissa](https://web.archive.org/web/20160529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Nissa) to set up [Nissa, Voice of Zendikar](https://web.archive.org/web/20160529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Voice+of+Zendikar) and [Gideon, Ally of Zendikar](https://web.archive.org/web/20160529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) on turns three and four—a nice planeswalker tag team.
 
-![](http://media.wizards.com/2016/events/gpman16/gpman16_sf-1_levy.jpg)  
+![](https://i.ormos.uk/5c/62/5c62e446594c394666e428a72590fa10d70f6b1926818bd46faf4e78b2043bfc.jpg)\
 *Raphaël Lévy*
 
 After that, however, Lévy was stuck with [Stasis Snare](https://web.archive.org/web/20160529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis+Snare), two [Archangel Avacyn](https://web.archive.org/web/20160529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn), [Chandra, Flamecaller](https://web.archive.org/web/20160529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Flamecaller), and another copy of [Gideon, Ally of Zendikar](https://web.archive.org/web/20160529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) in hand. With his mana configuration of Forest, Forest, Plains, and [Westvale Abbey](https://web.archive.org/web/20160529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Westvale+Abbey), he was unable to cast any of those cards.
@@ -84,7 +84,7 @@ Levy also felt he messed up. "I took [Westvale Abbey](https://web.archive.org/we
 
 Christensen got to be on the play this game, and he had a fast draw: turn-two [Sylvan Advocate](https://web.archive.org/web/20160529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate), turn-three [Nissa, Voice of Zendikar](https://web.archive.org/web/20160529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Voice+of+Zendikar), turn-four [Dromoka's Command](https://web.archive.org/web/20160529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command), turn-five [Archangel Avacyn](https://web.archive.org/web/20160529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn).
 
-![](http://media.wizards.com/2016/events/gpman16/gpman16_sf-1_christensen.jpg)  
+![](https://i.ormos.uk/7b/45/7b45d992e5a20520956be3e46b806fd0fb9d44cc8da43e9258eb957a7d4d7e70.jpg)\
 *Oscar Christensen*
 
 Meanwhile, Levy was stuck on four lands again, but his durdling with [Evolutionary Leap](https://web.archive.org/web/20160529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolutionary+Leap) and [Hangarback Walker](https://web.archive.org/web/20160529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) was not going to be good enough this time around. Christensen had already amassed 10 power on the board, a planeswalker on six loyalty, and it didn't take long for him to win that game.

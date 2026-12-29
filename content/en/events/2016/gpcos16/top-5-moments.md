@@ -54,7 +54,7 @@ render_recovery: []
 ---
 ### 5\. All Storied Players, No 9-0s
 
-![](http://media.wizards.com/2016/events/gpcos16/m_GP-CR-EoD1-1.jpg)
+![](https://i.ormos.uk/8b/f5/8bf561a5a463cc8c3a0c8399af692e06df8faa144fb502d29e67b91e3dce30fe.jpg)
 
 Just a fun moment that happened at the end of the first day. Despite two Pro Tour Hall of Fame members, a former Player of the Year, and a two-time Grand Prix winner all finishing without a loss, they were not unblemished. Fifteenth-ranked Yuuya Watanabe, Ben Rubin, eighteenth-ranked Brad Nelson, and soon-to-be Grand Prix Costa Rican Top 8er Brian Braun-Duin all garnered a draw, making a four-way tie and the end of the first day at 8-0-1.
 
@@ -64,7 +64,7 @@ Maybe it says something about the format, or maybe it’s just a fluke.
 
 ### 4\. Brad Nelson and Brian Braun-Duin Meet to Confirm Their Deck Choices
 
-![](http://media.wizards.com/2016/events/gpcos16/m_Brad-Nelson-with-Brian-Braun-Duin-right-behind.jpg)
+![](https://i.ormos.uk/14/6c/146c3bf2e307dddce86de9e5bdfa75b067cfa3d80a8d5e04d2d83c26c60fea3e.jpg)
 
 Brad Nelson and Brian Braun-Duin did everything together this trip. “We flew together; we slept in the same King-size bed together; we win together,” Nelson said. They played the same 75 cards together, playing a classic looking Bant Company build.
 
@@ -74,7 +74,7 @@ And if they were every unsure about their deck choice, the did something else to
 
 ### 3\. Saul Alvarado breaks the Grand Prix Costa Rica Habit
 
-![](http://media.wizards.com/2016/events/gpcos16/m_Saul-Alvarado.jpg)
+![](https://i.ormos.uk/ac/6c/ac6c60dc39285977087db7c19cea6c731c7e81b54a612d1f01a16676023f6c4a.jpg)
 
 The last time a Grand Prix came to Costa Rica it was magnificent. But there was one nagging thought that plagued many a Central American. Not one Central American broke into the Top 8. The closest one was Miguel Gatica, the hometown hero, who finished 9th on breakers.
 
@@ -84,7 +84,7 @@ This time around, Panama’s Saul Alvarado was able to keep it in house. The mul
 
 ### 2\. Oliver Tiu Locks Up Platinum
 
-![](http://media.wizards.com/2016/events/gpcos16/m_T8---Tiu.jpg)
+![](https://i.ormos.uk/cb/81/cb815d20dedd04203d9a562e100c2ff5128fe87004fe521c86e0d3ae2e1f61ea.jpg)
 
 Last year, it was (3) Steve Rubin who snuck up on everyone—getting Platinum before he was a household name. This year, the Steve Rubin award will likely go to eighteen-year-old Oliver Tiu. After putting up two Pro Tour Top 16s, his success started bubbling above the surface, adding his second and third Grand Prix Top 8s, and clinching the coveted Platinum player level for next year.
 
@@ -94,7 +94,7 @@ With Steve Rubin’s recent Pro Tour win, who knows what’s in store for Tiu ne
 
 ### 1\. Who the Heck is this Seth Manfield Guy, Anyway?!
 
-![](http://media.wizards.com/2016/events/gpcos16/m_Seth-Manfield-Trophy---Best.jpg)
+![](https://i.ormos.uk/66/86/668621a702e6761795b5ce683e1130dbff2015eac1a4d8a268ef9a96804a616e.jpg)
 
 Look, I don’t know what World Champion, first-ranked Seth Manfield is drinking, but I’ll take five.
 
@@ -106,7 +106,7 @@ As is becoming increasingly usual, Seth Manfield stole the show.
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpcos16/m_The-Herrera-Family.jpg)   
+![](https://i.ormos.uk/55/8b/558b06a2790e12ed0682f27faed463b30e709596f30d112968c49a2cb5476120.jpg) \
 *The Herrera Family - Carlos, Doña-Blanquita, Nicolas, Jaime, and Rafa*
 
 Lastly, I would like to take this opportunity to thank Jaime Herrera, and his entire family, friends, and network of Central and South Americans who made this event possible. If you talk to any Costa Rican or Central American, they speak in reverent tones about the Herreras, who seemingly single-handedly created the *Magic* scene in Costa Rica. (Although I’d be remiss not mention that Doña Blanquita, Carlos, Jaime and Rafa’s mother, is everyone’s favorite, by far. However, little Nicolas is getting close.)

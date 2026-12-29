@@ -81,19 +81,19 @@ Sixteen players. $1,000,000 in prizes. In a little over a week's time, the best 
 
 To support the Draft portion of the event, we've added the option for players to Direct Challenge each other in a Limited Tournament Match that will follow the same rules as other Best-of-Three Draft formats in *MTG Arena.* Players also have the option to choose a 40-card deck as one of the options for other Direct Challenge matches, where you can play around with options like timers and who goes first.
 
-![Direct Challenge](https://media.wizards.com/2020/images/daily/direct_challenge.png)
+![Direct Challenge](https://i.ormos.uk/a1/bd/a1bd068996c40991ca5e0a70279de06d9d4f137ce500b78bf12b8a3037e1cb60.png)
 
 Rest assured that this is *not* what we meant when we referred to eight-person drafts in our developer roadmap. We are actively working on the ability for you to draft against other human players completely in-game, however, that feature will be arriving [in a game update later this year](https://i.ormos.uk/db/a5/dba590d8cf10f468b19f5bdcf89a952d0f7a54039fbf7032f14df0b207fdf2b7.png).
 
 We've also added the option to easily export your decks from Limited events, be they Draft or Sealed. With the February update, you'll see an "Add to Decks" button above your deck box which. . .adds your decklist to your other decks.
 
-![Draft Decklists](https://media.wizards.com/2020/images/daily/add_to_decks.png)
+![Draft Decklists](https://i.ormos.uk/9b/c4/9bc478d1f4f10a07f5164e8400cb53e9c1767a7986b7281b648d7e0ed1dd96e5.png)
 
 # Be Your Champion
 
 While tuning into the World Championship coverage over on [twitch.tv/magic](https://www.twitch.tv/magic), you can also *be* your champion in *MTG Arena* (metaphorically speaking). During the weekend of the *Magic* World Championship XXVI, *MTG Arena* will be hosting the Worlds XXVI Showcase, which will allow you to play Best-of-One matches using the decklists submitted by the sixteen players competing in this Worlds event. [You can find details for this event here](https://magic.gg/news/play-like-a-champion-in-the-mtg-arena-worlds-xxvi-showcase).
 
-![Worlds Showcase](https://media.wizards.com/2020/images/daily/worlds_showcase.png)
+![Worlds Showcase](https://i.ormos.uk/4a/86/4a86dff86527458b6ea711f79a2346395e0a531e13055f3ae913b92763ef773c.png)
 
 There will be no entry fee, and you'll be able to inspect and change decks in between matches. You'll also earn rewards for your first three wins, though you can keep playing until the event ends! The Worlds XXVI Showcase will begin on February 14 at 8 a.m. PT, and you'll have until the following Monday at 11 a.m. PT to channel your inner champion.
 
@@ -105,13 +105,13 @@ This is where we talk about how you can add those beautiful Nyx basic lands, as 
 
 First, let's talk lands. With the February game update, players will be able to purchase each Nyx basic land and card style bundled together from the store for 3,000 gold each. You'll only have to purchase each land once, as once unlocked, you'll be able to add as many copies to any number of decks you want.
 
-![Nyx Basic Lands](https://media.wizards.com/2020/images/daily/nyx_land_bundle.png)
+![Nyx Basic Lands](https://i.ormos.uk/fa/80/fa80851d7136bf0c6e08815f48ddee79ec846eb9370404c303d9dc86f929b6aa.png)
 
 # Festival of the Gods
 
 For the remaining showcase card styles, we're taking a page from the Eldraine storybook and holding another festival of events, this time centered around each of the monocolored Gods from Theros. We start things off hot with the Fires of Purphoros, which players can enter to earn the constellation showcase card styles for Klothys, Anax, and the bronze-blooded deity himself.
 
-![Fires of Purphoros](https://media.wizards.com/2020/images/daily/festival_fire.png)
+![Fires of Purphoros](https://i.ormos.uk/7f/b9/7fb9620daa33201f36cbbeba4810a0e87ee2ef8e1469d32c3c9b651c54711ed1.png)
 
 A new event will be available each week starting on February 22, each available in-game for three days:
 
@@ -135,7 +135,7 @@ For the February game update, here is a breakdown of the Workshop events we'll b
 
 Each Workshop will begin on a Monday and will be available for 48 hours.
 
-![Workshops](https://media.wizards.com/2020/images/daily/workshop.png)
+![Workshops](https://i.ormos.uk/ce/0d/ce0d0e7e94dec5efb1c1e8732b9e625f4180065b35426887ea52d7b3e0da85d2.png)
 
 # Changes to Ranked Draft Availability
 

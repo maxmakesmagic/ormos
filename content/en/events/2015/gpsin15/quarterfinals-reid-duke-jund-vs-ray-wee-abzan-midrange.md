@@ -60,7 +60,7 @@ I asked the players who was favoured in this match.
 
 If Wee was feeling the pressure, he wasn't showing it, even as he mulliganed to 6. Duke kept his 7, and Wee continued to show no signs of stress as he mulliganed again to 5. He showed a little stress as he went to 4, eliciting an apology from Duke, and could only smile as he then mulliganed to 3.
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_T8_Wee.jpg)  
+![](https://i.ormos.uk/77/4b/774bda8c79eadc2aeb89226473a936f24eb708b41264fe178f008b87705e1ad4.jpg)\
 *Ray Wee mulligans away his chances.*
 
 Wee opened festivities with a [Thoughtseize](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize).
@@ -75,7 +75,7 @@ Duke begun game two with a [Thoughtseize](https://web.archive.org/web/2015062800
 
 Duke attacked his Finks into the 3/4 ‘Goyf, and then played and used a [Scavenging Ooze](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze) to shrink the Goyf past the point of no return.
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_T8_Duke.jpg)  
+![](https://i.ormos.uk/0c/93/0c93f5989e9baddcdf9a3086dc7b8f6380e97238acf85d6c8d6e822809dc24c3.jpg)\
 *Reid Duke gets tricky with his [Scavenging Ooze](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze).*
 
 Wee played [Tasigur, the Golden Fang](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang), and Duke again matched him with one of his own, but Wee took it down with a [Murderous Cut](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut) and attacked. Duke attacked back with his (now smaller) Finks, the [Scavenging Ooze](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze), and a [Raging Ravine](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Ravine).

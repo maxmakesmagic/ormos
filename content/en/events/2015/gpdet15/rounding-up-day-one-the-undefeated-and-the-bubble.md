@@ -66,7 +66,7 @@ Six great players, and three great matches ensued, with the round coming down to
 
 Across the room, another team of hall of famers was doing battle. (2) Eric Froehlich, (2) Luis Scott-Vargas and Ben Stark also needed every game of the round, but they too emerged victorious to finish Saturday at 9-0.
 
-**![](http://media.wizards.com/2015/events/gpdet15/roundup_GPDetroit_LSVStarkEfro.jpg)**
+**![](https://i.ormos.uk/ec/10/ec10321e54284ae57fda512d8173eb7e52bea510cbaf58252eef12e182ffa40d.jpg)**
 
 **The Bubble**
 
@@ -74,7 +74,7 @@ Further down the row, other teams were battling not for tournament supremacy, bu
 
 Brandon Nelson, Stu Somers and Trent Jones were fighting for Day Two, and when I first walked by I watched Somers storm his match with a barrage of fliers provided by the [Thopter Spy Network](https://web.archive.org/web/20150815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thopter+Spy+Network). The round came down to the final game, and in it Jones took down a close game three to advance to Sunday.
 
-**![](http://media.wizards.com/2015/events/gpdet15/roundup_GPDetroit_SomersThopters.jpg)**
+**![](https://i.ormos.uk/ce/46/ce469b9128e5ecc6910c5b1f3756a14497e6fefc2a38067ef8e795d411d7ba06.jpg)**
 
 A few seats down, I caught sight of Ben Yu playing not just the “mythic uncommon” Sentinel of the Watch, but also a six-drop nearly as powerful in [Skysnare Spider](https://web.archive.org/web/20150815000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skysnare+Spider). Unsurprisingly, he took the match a few turns later and also sent he and his teammates Jon Stern and Greg Ogreenc into the final day of competition.
 

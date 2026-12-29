@@ -91,41 +91,41 @@ As always, I'll try to answer as many questions as I can, but here's why I might
 
 That said, on with the questions:
 
-![@aknightadrift](https://media.wizards.com/2020/images/daily/e3JJsRcZm5.jpg)
+![@aknightadrift](https://i.ormos.uk/da/ad/daad0cd55b5a3845d2836cba7838b9a8123c8fe1fb908fed2d3ac5a73666ea6f.jpg)
 
 Allies are not permanently dead. It was 100% my intent to have them in *Zendikar Rising*. As I've talked about a few times, every party member was handed off from vision design as an Ally in addition to its other class. Though sometimes, a set comes together and things just don't work out based on how a variety of factors interact with one another (the biggest being the party mechanic's tribal center). I have every intention to have Allies return on any future return to Zendikar. Their absence is the thing in the set I feel the worst about.
 
-![@roozsta](https://media.wizards.com/2020/images/daily/IKYiohODZN.jpg)
+![@roozsta](https://i.ormos.uk/14/61/146193e95a3a0ba6f94c637fa781b977053594fb933d6bc4a78bc1a1e1f2a890.jpg)
 
 Landfall is the most popular mechanic from original *Zendikar*, and kicker was a good fit to balance out the set as it was handed over from vision design.
 
-![@pedanticast](https://media.wizards.com/2020/images/daily/e8gNG800DB.jpg)
+![@pedanticast](https://i.ormos.uk/38/f1/38f1733cdb5a5b25dd53d4351d64b208afa74bcd9af643cf92e3213bd089ab97.jpg)
 
 Zendikar is the combination of two themes: land-focused mechanics and top-down adventure tropes. Both are very deep wells. I could probably make a few sets out of just old Zendikar mechanics that I couldn't fit into *Zendikar Rising*.
 
-![@_descolada2](https://media.wizards.com/2020/images/daily/ZLHL2h9YND.jpg)
+![@_descolada2](https://i.ormos.uk/26/b5/26b5f5fe9bbd1927da7222b26adf23642b630d927f5564ac0cd93956446750c2.jpg)
 
 Here's what happened. We knew we wanted to have some number of the pathways in the set, but we didn't have space for all ten, so we examined which two-color combinations were most important. That ended up being the combinations that represented the four classes from the party mechanic (Cleric, Rogue, Warrior, and Wizard). In order, that's white-black, blue-black, red-white, and blue-red (these are the colors that the class is primary and secondary in). Those four colors by themselves seemed odd though because they exclude green. Also, if we're going to split six and four, it seemed like the land-focused set should get the six.
 
 The problem was that no matter what green pathway we chose, if we had five, it would be one color with three lands, three colors with two, and green with one. We've done five dual lands many, many times, and we've always color balanced the cycle (aka had an equal representation of each color). We decided it was better to do six and four, as six can't be equally balanced and there's no precedent to weigh it against. We chose the two ally green lands (red-green and green-white) so that the six would be half ally and half enemy.
 
-![@BakabakaDesign](https://media.wizards.com/2020/images/daily/zPbnc9ii17.jpg)
+![@BakabakaDesign](https://i.ormos.uk/55/30/553089d6fd9c1428dc193e16371c72a3f2e3f6c6b428a6b3c6db6038884e170d.jpg)
 
 The four Pathways in *Kaldheim* (and, yes, they're named Pathways) were designed to complement the six Pathways in *Zendikar Rising*. We're not monsters.
 
-![@JebDubson](https://media.wizards.com/2020/images/daily/MZXG4dJvoc.jpg)
+![@JebDubson](https://i.ormos.uk/cb/09/cb09ffee7b5b419573e6fd69d1be5d6ff4ea8615c73e339d4f4840aa3f47939a.jpg)
 
 They weren't planned for original *Innistrad*. Just when we designed the transforming double-faced lands, the ability to make modal double-faced lands was pretty obvious. The first set to ever have the MDFCs planned for it was *Strixhaven*, and the first set to have them in a vision design file was *Zendikar Rising* (as it was the first of the three sets with MDFCs to be designed).
 
-![@wobbles](https://media.wizards.com/2020/images/daily/Ibwn7s4bvp.jpg)
+![@wobbles](https://i.ormos.uk/dc/de/dcde18ead4ccd3da07a15d34205f20a29d8091905f2775fa2fe1f10b2ee48616.jpg)
 
 There's Tazeem Raptor, Pyroclastic Hellion, Kazandu Stomper, and Nissa's Zendikon at common (and [Into the Roil](https://web.archive.org/web/20201005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Roil) can bounce a creature so you can play a land on the other side to trigger landfall), and Murasa Rootgrazer, Confounding Conundrum, and Wayward Guide-Beast at higher rarities. While it could have had an even larger as-fan, it's definitely a theme in the set.
 
-![@SingerOfW](https://media.wizards.com/2020/images/daily/rLgXfotjyM.jpg)
+![@SingerOfW](https://i.ormos.uk/5a/71/5a716bc927f9d87335986991c8d33035455938bd14db32f92c2b2ab9ee4011ba.jpg)
 
 We made a symbol (the triangle one in the upper left-hand corner of the cards). Also, on any MDFC that isn't a land on both sides, the land is always on the backside.
 
-![@JohnsonVast](https://media.wizards.com/2020/images/daily/44bGU1g2QU.jpg)
+![@JohnsonVast](https://i.ormos.uk/95/30/9530ef4016bb48489f686a1111960acf7b108aa1eb4ce52b9a373e0a805d5061.jpg)
 
 There were a lot of different things that had to get worked out about how MDFCs were going to work and how they were going to look. Here's a few of the issues we had to tackle:
 
@@ -145,29 +145,29 @@ Because all the TDFCs in the various Innistrad sets have symbols to represent th
 
 We knew that we wanted some consistency. MDFCs with land on just one side should either always appear on the front or always appear on the back. Along with the symbols, this would be a tool to help people remember which is which side. Originally, we had the lands on the front, as this is Zendikar, and the common theme to the MDFCs in this set were the lands, but playtesting showed that you more often care that these cards are other card types in other zones than you care that they're lands, (them not being basic lands and not having basic land types made them hard to fetch out of your library), so we chose to put the lands on the second side.
 
-![@terrance_tang](https://media.wizards.com/2020/images/daily/EfC7ip4nvK.jpg)
+![@terrance_tang](https://i.ormos.uk/2b/d6/2bd6420f5e761da6ef0ffb0b3003318c2979846225b06390d2d6e646b76f9988.jpg)
 
 We did do a bunch of exploration with having creature lands (I showed off one exploration in my vision design handoff [last week](/en/articles/makingmagic/2020/09-28-zendikar-rising-vision-design-handoff-document)), as animated lands are very much a Zendikar thing. Basically, they got edged out by MDFCs. There's only so much room for lands in the set, and MDFCs took up most of that space. This is one of the reasons, by the way, that there's lots of design space left for Zendikar, as each individual set can only support so much of a certain theme.
 
-![@Eledan42](https://media.wizards.com/2020/images/daily/EFa5KhHjCI.jpg)
+![@Eledan42](https://i.ormos.uk/47/d4/47d490cd18eadb529dc7b6b69f9dbee08823a22c8f5cf1057bef4471909e0f56.jpg)
 
 The shift started with a talk I had with Erik Lauer. Erik had noted that black was the only non-blue color that was unable to destroy two different card types and that it was causing play design issues. He also noted that it was odd that artifacts had three colors that could deal with them but enchantments only had two. Black was the only non-blue color that couldn't destroy artifacts, but red also couldn't destroy enchantments. If we let black destroy enchantments, we could balance artifact and enchantment destruction and have each non-blue color have a card type they can't pinpoint destroy (white—land, black—artifact, red—enchantment, green—creature).
 
 The two elements I asked for was that black can't destroy its own enchantments because we like making the "deal with the devil" enchantments in black and didn't want to make it easy for black to answer them, and that black be third to white and green in enchantment destruction. We started slow so we could test things and ramp them up. In *Zendikar Rising*, we're trying targeted destruction to see if that's pushing too far. If it is, we can pull it back in the future.
 
-![@MysticLeviathan](https://media.wizards.com/2020/images/daily/KlRYtcblJ0.jpg)
+![@MysticLeviathan](https://i.ormos.uk/62/98/62987b4f0591b1438fd8ea2beacb5f144a6d886ec7ff829d58da51651bbaaf19.jpg)
 
 The D&D set wasn't a thing yet when we were doing vision design. In fact, it was the positive internal reception to the party mechanic that helped us realize we should do a D&D set. We did offer up party to the D&D Vision Design team, but they were fine with us leaving it in *Zendikar Rising*.
 
-![@HairlessThoctar](https://media.wizards.com/2020/images/daily/O4rtGaA5fk.jpg)
+![@HairlessThoctar](https://i.ormos.uk/f3/23/f32351de01de756690c5565f3859fe67815ff7e010a32486044ae27d6987eaf5.jpg)
 
 There were only really ever three Eldrazi on Zendikar—Emrakul, Ulamog, and Kozilek. Every other Eldrazi creature was just an extension of one of them. Ulamog and Kozilek were killed by the Gatewatch, and Emrakul left for another plane (Innistrad) where she is now trapped in the moon. For right now, that means there aren't any Eldrazi on Zendikar.
 
-![@vedalkensamurai](https://media.wizards.com/2020/images/daily/aS8szqy3qs.jpg)
+![@vedalkensamurai](https://i.ormos.uk/49/21/4921a72eb7e329cbcd00a663eabaa317258505d68737530af233af16f7e0cd91.jpg)
 
 You know how sometimes in the past we've made a cycle and some of the cards in it were really cool and others were kind of lame? Well, the *Zendikar* Set Design team made a cycle of Inscriptions, and that's what happened. They really liked the blue, black, and green ones and didn't like the red and white ones. They tried redesigning them but couldn't get them on par with the three they liked, so instead of making an uneven cycle, they replaced the red and white Inscriptions with different and better cards they thought you all would enjoy more. The blue and green ones were the most important because the green-blue Draft archetype revolves around kicker. The team talked about pulling the black one, but they really liked its design, so they kept it.
 
-![@OriginalOestrus](https://media.wizards.com/2020/images/daily/cIMQNAPNd6.jpg)
+![@OriginalOestrus](https://i.ormos.uk/28/d8/28d8e3093b0af523f688f7386a408ebf7c01669e96d05452d774b2fae4bff202.jpg)
 
 During vision design, we did exactly that; we looked back at all the data from original *Zendikar* to figure out what the players liked most. At the top of the list was full-art basic lands. We did that again. Next up was landfall. We did that again. After that, there were the innovative land mechanics. We did that again (with MDFCs). Then came Allies. We felt party was a cool take on the trope space that Allies filled and had every intention of all the party creatures being Allies. It didn't work out, but the intent was there. Next up was kicker. We brought that back.
 
@@ -175,7 +175,7 @@ Then there were animated lands. We designed some stuff, but it got squeezed out 
 
 So, we have full-art lands, landfall, innovative land design, a cool new take on the adventure party trope, kicker, and Expeditions. We did try a new take on animated lands, traps, and quests, but we didn't have enough room to use them. So, yes, I think we did a pretty good job. We did the number 1, 2, 3, and 5 most popular things from original *Zendikar* and the number 1 most popular thing in *Battle for Zendikar*. Number 4 we seriously tried, but circumstances worked against us. I think we did pretty good given that the set has size constraints that keep us from doing everything.
 
-![@original_jrzman](https://media.wizards.com/2020/images/daily/nhj2ZP6idf.jpg)
+![@original_jrzman](https://i.ormos.uk/37/7e/377e958a19d8bc7fd533108981671064facf0d9e59995ec7bee68f1e72f9c3f2.jpg)
 
 It basically boils down to this—there's a very narrow band of sets that can print MDFC dual lands, and we thought they'd be something that the players would really like. We saw the opportunity and decided to take advantage of it. There are numerous products that can print the enemy duals if we feel there's enough demand for them.
 

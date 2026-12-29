@@ -163,7 +163,7 @@ Hi! I'm Zac. I'll be taking over this column from Tom as he transitions to the *
 
 ### Civilized Scholar
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl171_scholar.jpg)![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png)![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
+![](https://i.ormos.uk/db/90/db90bce26d5b68bdff5d3b16789e5374639f55ae3a10c2da8411a71a2b5ad12f.jpg)![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png)![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
 
 Civilized Scholar and Homicidal Brute | Art by [Michael C. Hayes](https://web.archive.org/web/20111202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Michael+C.+Hayes%22%5D)
 
@@ -175,7 +175,7 @@ We realized early on that we liked the card transforming upon discarding a creat
 
 ### Screeching Bat
 
-![](http://media.wizards.com/images/magic/daily/ld/ld171_batA.jpg)![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png)![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
+![](https://i.ormos.uk/58/7f/587f08ade630491bb860268afd4867a2572a107b28bcb61d58ae8c6762eae534.jpg)![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png)![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
 
 Screeching Bat and Stalking Vampire | Art by [Slawomir Maniak](https://web.archive.org/web/20111202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Slawomir+Maniak%22%5D)
 
@@ -185,7 +185,7 @@ Take Sengir Nosferatu, for example. I very much admire what the design team was 
 
 ### Delver of Secrets
 
-![](http://media.wizards.com/images/magic/daily/ld/ld171_delverA.jpg)![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png)![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
+![](https://i.ormos.uk/98/53/9853ba478833919334d654c12b955e288d75c7f8c60b6978f401242d73c54e1f.jpg)![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png)![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
 
 Delver of Secrets and Insectile Aberration | Art by [Nils Hamm](https://web.archive.org/web/20111202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Nils+Hamm%22%5D)
 
@@ -199,7 +199,7 @@ In older formats like Legacy and Modern, creature removal spells are proportiona
 
 ### Ludevic's Test Subject
 
-![](http://media.wizards.com/images/magic/daily/ld/ld171_testA.jpg)![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png)![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
+![](https://i.ormos.uk/a3/d3/a3d303358e6d0efd05f70367be36d1a394d26112495bdb24f626e8fe92513f99.jpg)![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png)![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
 
 Ludevic's Test Subject and Ludevic's Abomination | Art by [Nils Hamm](https://web.archive.org/web/20111202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Nils+Hamm%22%5D)
 

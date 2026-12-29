@@ -107,7 +107,7 @@ Meet the Deal Broker.
 
 As this card demonstrates, *Conspiracy* is not your normal **Magic** expansion, but before I talk about how it came to be, let me first introduce you to the people who designed it.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/f4ee2do7ge_main.jpg)
+![](https://i.ormos.uk/fc/c6/fcc68cc6c1e75665cb156debf4a78b284fda3a144656201e1862e1ea7a5e9a8c.jpg)
 
 **Shawn Main**
 
@@ -115,7 +115,7 @@ Normally, I always start my bios of Shawn talking about how he was the runner-up
 
 Shawn is the Renaissance man of R&D. He's capable of handling anything you throw at him. So was I at all nervous when he was finally given his first design team lead? Absolutely not. Not only was this his baby (I'll talk about this in a second), but Shawn had proven he was ready and, as you will see, he was. *Conspiracy* was a difficult and unconventional design that Shawn managed to hit out of the park.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/f4ee2do7ge_helland.jpg)
+![](https://i.ormos.uk/e4/bb/e4bb46a94ae6f94b58a3fc5d2ba2d34c06d66bff389b991dd3aa2761fd9405ec.jpg)
 
 **Dan Helland**
 
@@ -131,14 +131,14 @@ Dave is a former Pro Tour player with such an outstanding record that he got ind
 
 Dave has a great insight into the game and always helps by asking pointed and key questions about the design as it evolves. I have been on numerous design teams with Dave and I always enjoy getting his take on how things are coming together. *Conspiracy* was a very challenging set to develop, so having Dave on the set the whole way through proved to be invaluable.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/f4ee2do7ge_nagle.jpg)
+![](https://i.ormos.uk/52/3e/523e5f8d5bc27ec3b7f117254e81e1313d9a5c5169cfca2c953c47c65f8b8a5e.jpg)
 
 **Ken Nagle**
 
 After all the bios I've written, what is there left to say about Ken Nagle? He's gone from being my young, inexperienced intern to being the married veteran of the design team. Ken loves designing **Magic** and he loves offbeat play formats and he loves multiplayer play, so *Conspiracy* was in his wheelhouse. The best thing I can say about Ken is that in all the years I've worked with him, he's never lost his enthusiasm for the job and he keeps designing wacky, wacky cards. Luckily, this was a wacky, wacky set.
 
   
-![](http://media.wizards.com/images/magic/daily/mm/2014/f4ee2do7ge_tabak_1.jpg)
+![](https://i.ormos.uk/5f/35/5f352a179b231b9a1a070829239be7963ad454d4f1ed0e0dcbbb21d63c2e2dc9.jpg)
 
 **Matt Tabak**
 
@@ -192,7 +192,7 @@ We've talked a lot about putting Planeswalkers in supplemental products, and thi
 
 As I mentioned above, for the Commander players, we've included five new legendary creatures, all characters from the world. Three of them are two-colored, one is mono-colored, and one is three-colored.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/f4ee2do7ge_key.jpg)
+![](https://i.ormos.uk/e9/a1/e9a1c8517ea6683f98d6ae9637bcfcf985cbbdb913ea8e78daea6b818992e84b.jpg)
 
 Art by [Michael Komarck](https://web.archive.org/web/20140526000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22michael+komarck%22%5D)
 
@@ -222,7 +222,7 @@ R&D has spent a lot of time trying to get a better sense of what **Magic** means
 
 As I often talk about, **Magic** is not a single game but an umbrella of games sharing a rules system and components. Part of expanding the game is learning how all the different players play it and then using the tools at our disposal to share this information with other players.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/f4ee2do7ge_fayden.jpg)
+![](https://i.ormos.uk/6d/12/6d12ceaf6aa4cf19d89f6666a400f3fcd1b100a48ac26683e995a6ac155b7a67.jpg)
 
 Dack Fayden | Art by [Eric Deschamps](https://web.archive.org/web/20140526000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22eric+deschamps%22%5D)
 

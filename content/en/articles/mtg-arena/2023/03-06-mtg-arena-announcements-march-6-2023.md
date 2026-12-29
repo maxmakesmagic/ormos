@@ -79,7 +79,7 @@ We are aware of an issue that caused the Explorer Anthology 2 to leave the Store
 
 ## Preorder *Shadows over Innistrad Remastered* Tomorrow!
 
-![Preorder the Shadows over Innistrad Remastered bundle starting March 7](https://media.wizards.com/2023/images/daily/preorder_sir.jpg) 
+![Preorder the Shadows over Innistrad Remastered bundle starting March 7](https://i.ormos.uk/f6/47/f64791d5c166f38ad9a71f624941746fd20276eebd419029e9488dc4c8cc81bc.jpg)
 
 Prepare to return to the dark horrors of Innistrad when *Shadows over Innistrad Remastered* comes to *MTG Arena*! You can grab the preorder bundle for the set starting tomorrow, March 7.
 
@@ -91,7 +91,7 @@ $29.99/€29.99
 
 *   Brisela, Voice of Nightmares sleeve
 
-![Brisela, Voice of Nightmares sleeve in MTG Arena](https://media.wizards.com/2023/images/daily/sleeve_brisela_nightmare_n6hxek7649ra.png)
+![Brisela, Voice of Nightmares sleeve in MTG Arena](https://i.ormos.uk/22/52/22523eac0679b353eb4b71d87f885ebfd96a2c5afe82abded2b95a14a19f5548.png)
 
 ***Available at release (March 21)**:* 
 
@@ -105,7 +105,7 @@ $29.99/€29.99
 
 ## This Weekend: Play-In and Qualifier Weekend Events
 
-![Qualifier Weekend, March 11–12](https://media.wizards.com/2023/images/daily/qw_march_2023.jpg) 
+![Qualifier Weekend, March 11–12](https://i.ormos.uk/f2/10/f210b10d1aaf5159bbd21529756d294d1b98cf5656fd82e163d9a259746744ad.jpg)
 
 Ready for some Traditional Standard competition on a path toward Arena Championship 3? This is the weekend for you, because we have the [Best-of-Three Qualifier Play-In](https://www.magic.gg/events/qualifier-play-in) and then the Qualifier Weekend on deck, and both feature Standard format matches.
 
@@ -115,7 +115,7 @@ If you don't have a Qualifier Weekend invitation yet, you'll need to get one, an
 
 ## Arena Championship 2 Is Nearly Here!
 
-![Arena Championship 2, March 18–19](https://media.wizards.com/2023/images/daily/logo_1920x1080_arena_championship_red.jpg) 
+![Arena Championship 2, March 18–19](https://i.ormos.uk/b5/01/b501f0af77aa124c68c1e957eb7789d9d6b1741ddd9702dd9ed84e94e7796ac2.jpg)
 
 Top *MTG Arena* players converge March 18–19 for an epic showdown in Arena Championship 2 to claim their piece of a total prize pool of $200,000—and invitations to the *Magic: The Gathering* World Championship for the finalist and the winner!
 
@@ -125,7 +125,7 @@ Get [participation details for invitees](https://magic.gg/events/arena-champions
 
 ## Unlock In-game Rewards with Hot Pockets®
 
-![Four Hot Pockets MTG Arena packages with images of Gideon, Jace, Chandra, and Vivien](https://media.wizards.com/2023/images/daily/mtg_hotpockets.jpg) 
+![Four Hot Pockets MTG Arena packages with images of Gideon, Jace, Chandra, and Vivien](https://i.ormos.uk/10/00/1000c7165901363d9b7f512c4c6a7bf8f07c23fa0814302454b52de3a9dda217.jpg)
 
 You can earn *MTG Arena* rewards when you purchase specially marked Hot Pockets products! Take a picture of your qualifying receipts and submit them through [HotPockets.com/MTG](https://hotpockets.com/mtg) to receive codes—up to five—you may then redeem to unlock awesome in-game rewards\* in this order:
 
@@ -160,11 +160,11 @@ You can earn *MTG Arena* rewards when you purchase specially marked Hot Pockets 
 
 ### Vivien on the Hunt Avatar
 
-![Vivien on the Hunt Avatar](https://media.wizards.com/2023/images/daily/avatar_vivien_gray.png) 
+![Vivien on the Hunt Avatar](https://i.ormos.uk/95/55/955564232b7b6fa5a586fedea74487ac2069124958bbd050244118aaa21f82f9.png)
 
 ### Vivien, Arkbow Ranger Sleeve
 
-![Vivien, Arkbow Ranger sleeve](https://media.wizards.com/2023/images/daily/sleeve_vivien_hotpockets_7prb2mc6txs8.png) 
+![Vivien, Arkbow Ranger sleeve](https://i.ormos.uk/2a/9a/2a9aab1d2b099ee3f8c96f43ce5f7d8ede1f4e44d64cd303a4a64eb4b252b18d.png)
 
 \*You can redeem up to five codes until July 30, 2023. This offer is available in the US only. Ages 16+. Terms available at [hotpockets.com/mtg](https://hotpockets.com/mtg).
 
@@ -243,7 +243,7 @@ The March 2023 Ranked Season begins February 28 at 12:05 p.m. PT and ends on Mar
 *   **Diamond Reward**: 4 *Phyrexia: All Will Be One* packs + 1,000 gold + Ossification card style + Dragonwing Glider card style
 *   **Mythic Reward**: 5 *Phyrexia: All Will Be One* packs + 1,000 gold + Ossification card style + Dragonwing Glider card style
 
-![Ossification card style](https://media.wizards.com/2023/images/daily/cardstyle_ossification.png) ![Dragonwing Glider card style](https://media.wizards.com/2023/images/daily/cardstyle_dragonwing_glider.png) 
+![Ossification card style](https://i.ormos.uk/c5/19/c519dafa926ec5b9a6992aeb3136ec9a75d0be84a812977234148a7db011261e.png) ![Dragonwing Glider card style](https://i.ormos.uk/20/97/20972573ec8d86758041f136025cb5e351b93af3c561ce3e2465361ecaaf12a1.png)
 
 * * *
 
@@ -258,5 +258,5 @@ Keep up with the latest *MTG Arena* news and announcements on:
 *   [*MTG Arena* YouTube channel](https://www.youtube.com/channel/UCjfPrgkpGi_5GCMDhxJwfpA)
 *   [*Magic: The Gathering* Discord channel](https://discord.gg/wizards-magic)
 
-![Puppet Jace pet of the month](https://media.wizards.com/2023/images/daily/pet_month_ebondeath.gif)  
+![Puppet Jace pet of the month](https://i.ormos.uk/a0/32/a0320043fc57fb6ce6566c18263317b8480fcbd03f47e1021b0229e40c761ad4.gif)\
  Get the Ebondeath pet of the month in the *MTG Arena* Store!

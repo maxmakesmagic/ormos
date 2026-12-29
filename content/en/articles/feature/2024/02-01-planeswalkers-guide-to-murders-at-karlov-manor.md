@@ -85,7 +85,7 @@ In the aftermath of the invasion, the Azorius found itself overwhelmed. Existing
 
 To clear the dockets, the Azorius have set a policy of prioritizing clear-cut cases and straightforward arrests. Complicated crimes that involve more than a moderate investment of time and resources are deprioritized or put permanently on hold, awaiting the indeterminate future time when the Azorius has freed up enough resources to address them. As frustrations mount, they've taken to outsourcing these cases to the Ravnican Agency of Magicological Investigations, tasking Agency detectives with investigating crimes on their behalf.
 
-![](https://media.wizards.com/2024/images/daily/40d3f448d6.png)
+![](https://i.ormos.uk/6e/7c/6e7caf859c07a1867b029c3543bd4a99c387c0d54c7b230061bc85e5ab8399d4.png)
 
 Bother | Art by: [Dominik Mayer](https://web.archive.org/web/20240201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Dominik%20Mayer%22])
 
@@ -95,7 +95,7 @@ The acting guildmaster of the Azorius is Lavinia, who's held the post since the 
 
 The Orzhov Syndicate is an elaborate hierarchy of syndics, priests, and oligarchs that exists for the sole purpose of funneling wealth to the top. Behind the twin facades of religious hierarchy and banking operations, Orzhov at its heart is an organized crime syndicate with its fingers in every business across the plane. At the top of the hierarchy are the oligarchs, the elite families who have belonged to the Orzhov for generations and possess unfathomable wealth.
 
-![](https://media.wizards.com/2024/images/daily/78d95d2c96.png)
+![](https://i.ormos.uk/08/49/0849354a92282ba4c64ad9c09f6ee460c4a35014b60540d787b76d1ee675d947.png)
 
 Covetous Elegy | Art by: [Deruchenko Alexander](https://web.archive.org/web/20240201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Deruchenko%20Alexander%22])
 
@@ -111,7 +111,7 @@ Never comfortable with how public they were forced to become during the War of t
 
 The Dimir continue to openly print and circulate Ravnica's most well-read news sheets, but secretly, they also operate many other, smaller news sheets around the city—each with a different, frequently contradictory perspective, which allows them to maintain a fiction of independence. This way, they can selectively curate what information the public has access to and continue to deflect public attention from their own activities. Many of the other guilds suspect that the Dimir are more active than they claim to be but are largely too preoccupied with their own affairs to devote much time or energy to substantiating rumors.
 
-![](https://media.wizards.com/2024/images/daily/828075ed36.png)
+![](https://i.ormos.uk/70/9b/709b3e3e598b5ea6926c585aeee0aecf60460259e30fe7970de8efe8949a4c8d.png)
 
 Lazav, Wearer of Faces | Art by: [Wisnu Tan](https://web.archive.org/web/20240201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Wisnu%20Tan%22])
 
@@ -123,7 +123,7 @@ In an ironic twist, much of the rebuilding was spearheaded by the Izzet League, 
 
 Much of this is thanks to Guildmaster Ral Zarek, who currently enforces a strict limit on personal experiments. While this practical approach has been well received by the rest of Ravnica, it's caused much internal friction. Many chafe at these restrictions, and a significant number of members have defected as a result, refusing to bow down to what they see as high-handed constraints on their inventiveness. Many of these defectors have set up their own independent research labs and engineering firms, where they can continue to experiment as they like, even if it's on a smaller budget. As a result, there's been an unexpected boom in the creations of low-cost assistive devices, such as the investigative gear used by detectives. It's a niche that's proven to be nicely profitable.
 
-![](https://media.wizards.com/2024/images/daily/e56a335cc7.png)
+![](https://i.ormos.uk/17/c1/17c19216a49e68f9bae0500baab29430cac6dfff7f818b04c3b82779f002a07d.png)
 
 Kylox's Voltstrider | Art by: [Volkan Baga](https://web.archive.org/web/20240201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Volkan%20Baga%22])
 
@@ -133,7 +133,7 @@ A significant portion of the funding for the rebuilding comes from the Orzhov Sy
 
 As Ravnica's recovery progresses and the immediate need for survival and rebuilding gradually fades, Ravnicans have been seeking more and more opportunities to immerse themselves in distractions and relieve some of the grief of the tragedy—and the Cult of Rakdos has been more than happy to oblige. Nightclubs and circus tents spring up seemingly overnight, in addition to spur-of-the-moment parades and street revels. These freewheeling spectacles are liable to spring up whenever enough guild members are on hand to make one happen, regardless of where they are. It's not uncommon to see elaborate, raucous Rakdos parades promenading through a street still filled with ruined buildings and choked with debris. The number and scope of Rakdos's entertainments have grown so rowdy and chaotic that the Boros have been stepping in more and more, leading to increasing clashes between the two guilds.
 
-![](https://media.wizards.com/2024/images/daily/lrfvcV5T8nus.png)
+![](https://i.ormos.uk/7a/f7/7af7f55323adc45c989fc608e5e63aef63d4e9ac9b24f15389bfe38ff9112ceb.png)
 
 Frenzied Gorespawn | Art by: [Kekai Kotaki](https://web.archive.org/web/20240201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Kekai%20Kotaki%22])
 
@@ -143,7 +143,7 @@ Though Rakdos is nominally guildmaster, he's largely uninterested in running his
 
 As the guild that spearheaded the Phyrexian invasion on Ravnica, the Golgari Swarm continues to suffer the ongoing consequences. The Golgari have been unanimously denounced by the other guilds, its members shunned and reviled—those who survived or managed to escape compleation, anyways. Many of the surviving Golgari have defected in droves. Those few who remain fall in two categories: those who still believe in the guild and are determined to see it rehabilitated, and those who are so notorious that they have no other options.
 
-![](https://media.wizards.com/2024/images/daily/ueQfqTt0kAvm.png)
+![](https://i.ormos.uk/dc/7a/dc7a0fb4fd494bc2c41ad964b8159e173dadb012cdf2effd3b13c70bcc8bb697.png)
 
 Undercity Eliminator | Art by: [Quintin Gleim](https://web.archive.org/web/20240201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Quintin%20Gleim%22])
 
@@ -153,7 +153,7 @@ Currently, there is no acting head of the guild. The previous guildmaster, Vrask
 
 The Gruul lost no time in occupying or claiming as much of the ruins left in the wake of the invasion as possible, emboldened in further pushing the boundaries of their territory. This territorial expansion occurred almost simultaneously across multiple zones of the Rubblebelt, leading many to suspect that the various Gruul clans were coordinating their efforts to take advantage of the weakened states of the Azorius and Boros. In reality, the clans were all acting independently; it was merely coincidence that they all chose to do so at roughly the same time. Efforts to rebuild Ravnica are being constantly and actively disrupted by the Gruul.
 
-![](https://media.wizards.com/2024/images/daily/CDxuQmbMQuiM.png)
+![](https://i.ormos.uk/d0/5d/d05da77a159dfd8842dd7a42281040b1f3e9b6e040b4561e3d9362d49fe1d79b.png)
 
 Bolrac-Clan Basher | Art by: [Warren Mahy](https://web.archive.org/web/20240201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Warren%20Mahy%22])
 
@@ -165,7 +165,7 @@ Though the Gruul have no single leader, they've generally been following Borbory
 
 Since the invasion, the Boros Legion has been suffering a crisis of faith, as many of its surviving members feel guilt and remorse for not being able to protect the plane as they felt they should have been able to. Guildmaster Aurelia took the losses particularly hard. Now, as if to compensate for what they view as their own failures, they've grown even more aggressive about cracking down on the disruptive activities of the guilds they've traditionally viewed as threats to Ravnica—namely, the Golgari, Simic, Rakdos, and Gruul.
 
-![](https://media.wizards.com/2024/images/daily/vn1XxF000zKR.png)
+![](https://i.ormos.uk/d6/7e/d67e90e59f60d2de473442f31bb0c2647e79ef7005050da767fbc5d96c0cfbb6.png)
 
 Ordruun Mentor | Art by: [Loïc Canavaggia](https://web.archive.org/web/20240201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Lo%C3%AFc%20Canavaggia%22])
 
@@ -175,7 +175,7 @@ This resolve is complicated by the fact that the Boros's ranks are severely depl
 
 Immediately following the end of the invasion, the Selesnya Conclave closed in on itself, shutting itself off to outsiders. Throughout the rebuilding efforts, it refused any offers of aid or assistance from other guilds, obstinately self-sufficient. It also refused to help anyone outside the guild, focusing all its efforts on restoring itself first.
 
-![](https://media.wizards.com/2024/images/daily/ts5pPeibflcb.png)
+![](https://i.ormos.uk/d0/f7/d0f70472662a7900a536f0b446b402a534236ba590df5e80cb785152625c84ab.png)
 
 Sanctuary Wall | Art by: [Josu Solano](https://web.archive.org/web/20240201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Josu%20Solano%22])
 
@@ -185,7 +185,7 @@ In recent months, however, the Conclave has started to open back up to the rest 
 
 Of all the defending guilds, the Simic were the ones who came closest to Phyrexia. A significant number of their members willingly underwent compleation to gain more insight into the mutagen—a well-intentioned move with disastrous results. During the invasion, the main factions had set aside their differences and worked together, but in the aftermath, Zegana attempted to wrest the position of Prime Speaker back, arguing that weak leadership was the main cause for the Simic's ill-advised decisions.
 
-![](https://media.wizards.com/2024/images/daily/bcUaKUoE56S8.png)
+![](https://i.ormos.uk/cc/67/cc67d5b88f438a6d88e184d6a86fffd9d9ddbf5f471b77c1f074093cb705dfa4.png)
 
 Vannifar, Evolved Enigma | Art by: [Uriah Voth](https://web.archive.org/web/20240201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Uriah%20Voth%22])
 
@@ -197,7 +197,7 @@ Many people were damaged or severely maimed by the aftereffects of partial compl
 
 ### The Museum of Ravnica
 
-![](https://media.wizards.com/2024/images/daily/jvxAjh9Osv9P.png)
+![](https://i.ormos.uk/56/ae/56aeec9e906fc31179b2894afa03dc8e707a257528f943b30497858c2a1ece03.png)
 
 Lush Portico | Art by: [Kamila Szutenberg](https://web.archive.org/web/20240201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Kamila%20Szutenberg%22])
 
@@ -209,7 +209,7 @@ While the public areas of Vitu-Ghazi are open to all visitors, large sections of
 
 A newly established neighborhood of flagrant wealth and glamorous ostentation, Plaza Karlov is *the* hottest—and most expensive—place to live. Elegant, modern manors reach skyward over wide, paved avenues and sprawling grounds where Ravnica's wealthy elite make their homes. Warded iron gates ensure only those with permission may enter the private estates.
 
-![](https://media.wizards.com/2024/images/daily/br3fA1EEJsak.png)
+![](https://i.ormos.uk/3f/19/3f198221df3d4dccfe1da9148b46ea2b2eabb3d659ed47199352ac59cd0612b6.png)
 
 Teysa, Opulent Oligarch | Art by: [Chris Rallis](https://web.archive.org/web/20240201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Chris%20Rallis%22])
 
@@ -225,7 +225,7 @@ The owner of the club is Judith, who also frequently appears as the main act of 
 
 ### The Chamber of the Guildpact
 
-![](https://media.wizards.com/2024/images/daily/4En3BTbuOEYd.png)
+![](https://i.ormos.uk/d9/86/d98661f4b9ddedfdae8b72a445086b38938a0b4912e4c056c34ef08ef0adbd3e.png)
 
 City's Blessing | Art by: [Carlos Palma Cruchaga](https://web.archive.org/web/20240201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Carlos%20Palma%20Cruchaga%22])
 
@@ -239,7 +239,7 @@ During the invasion, a large portion of the undercity was lifted above ground by
 
 The current state of Ravnican society can be summed up in one word: fragile. Shattered by the Phyrexian invasion, recovery has been slow and erratic, hampered by fragmented guild relations and lack of confidence from the populace. The demands being placed on them have taxed their depleted numbers, forcing them to cut back on many of their usual civic duties or responsibilities. With a breakdown of Ravnica's de facto governing structure, civilians were frequently forced to fend for themselves.
 
-![](https://media.wizards.com/2024/images/daily/83v1H0cWWCvY.png)
+![](https://i.ormos.uk/8b/22/8b22d56ccdb09940a05222eb9d90d6bff6015666396fc1511750e104671c3069.png)
 
 Haazda Vigilante | Art by: [Tomas Duchek](https://web.archive.org/web/20240201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Tomas%20Duchek%22])
 
@@ -263,7 +263,7 @@ In no time at all, the number of detective agencies on Ravnica had increased ten
 
 The R.A.M.I. started out as a small, dedicated cult of followers of Ezrim, a guildless archon who pursues twin ideals of clarity and truth.
 
-![](https://media.wizards.com/2024/images/daily/L5e1YcXqU8kt.png)
+![](https://i.ormos.uk/d4/ed/d4ed3f226b013446239b929e98e0887fc14383c3ec4b08135bdcad220d4a4cee.png)
 
 Ezrim, Agency Chief | Art by: [Jason A. Engle](https://web.archive.org/web/20240201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Jason%20A.%20Engle%22])
 
@@ -277,7 +277,7 @@ The truth-cult continued to grow until it was moderately sized. Then, in the aft
 
 The R.A.M.I.'s headquarters is a grand, hovering edifice that resembles a giant, floating, all-seeing eye. Artificial waterfalls pour from the bottom of the structure and blanket the ground beneath in a perpetual mist to suggest the R.A.M.I.'s role in rising above the fog of mysteries and uncovering the truth. There's no way to reach it from the ground: visitors must either fly up themselves or make use of an Agency-provided griffin mount.
 
-![](https://media.wizards.com/2024/images/daily/oNirK0LFQiO3.png)
+![](https://i.ormos.uk/11/3c/113c3fdc6a0e3a0c66a971b9f5a6d914e0ed4e8f9b8a7bae50a0c9d414c2d3fd.png)
 
 Panoptic Projektor | Art by: [Alfven Ato](https://web.archive.org/web/20240201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Alfven%20Ato%22])
 
@@ -285,7 +285,7 @@ The headquarters occupies a prime location in Tenth District Plaza, which has hi
 
 Inside, the HQ is built along expansive lines to accommodate Ezrim's size. Upon entering, visitors find themselves in a large central atrium, which then branches off into a honeycomb of offices, laboratories, and archives. Ezrim's office is located on the top floor.
 
-![](https://media.wizards.com/2024/images/daily/DntWUVuZsNXg.png)
+![](https://i.ormos.uk/63/16/6316858eeebdab415280fd98b4d14319648fb1b809b4d343c2f7619594c45fb6.png)
 
 Meticulous Archive | Art by: [Sam Burley](https://web.archive.org/web/20240201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Sam%20Burley%22])
 
@@ -299,7 +299,7 @@ Necropsy chambers are where postmortem examinations are performed to discover ca
 
 More than any other agency, the R.A.M.I. walks the fine line between autonomy from and collaboration with the guilds. The bulk of their casework comes from the guilds themselves, and it's become a common practice for guild members to be seconded to the R.A.M.I. to assist with investigations.
 
-![](https://media.wizards.com/2024/images/daily/53VMA3kPTbLS.png)
+![](https://i.ormos.uk/81/a7/81a758d03413e5d6bd443a7723deb7b2bbbf6f88e7b7f155ca14f2e269bed690.png)
 
 Hotshot Investigators | Art by: [Jodie Muir](https://web.archive.org/web/20240201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Jodie%20Muir%22])
 
@@ -340,7 +340,7 @@ The Unguilded Eye is a loose collective of independent freelancers bound togethe
 
 Not everyone who investigates mysteries does so professionally. Sometimes, all it takes is a keen eye and determination—or simply being in the right place at the right time to notice something amiss.
 
-![](https://media.wizards.com/2024/images/daily/1ixbNkpjAl57.png)
+![](https://i.ormos.uk/ff/3a/ff3ab1a839af34720fae7512b576398ce237e2abce95cf46ccef0bd2a36429e0.png)
 
 Meddling Youths | Art by: [Matt Forsyth](https://web.archive.org/web/20240201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Matt%20Forsyth%22])
 
@@ -350,7 +350,7 @@ These amateur sleuths can be anyone, from feisty reporters to retired grandparen
 
 The growth of the detective industry has spawned a niche industry of investigative gear. These range from upgrades on existing objects to brand-new tools designed specifically for the profession.
 
-![](https://media.wizards.com/2024/images/daily/LCNVUZWFyxSK.png)
+![](https://i.ormos.uk/5e/de/5ede7b18417b4cc96ec23cbad25a73fab5df5ff78d8c163ec47ae8f43dcdf0aa.png)
 
 Scene of the Crime | Art by: [Jokubas Uogintas](https://web.archive.org/web/20240201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Jokubas%20Uogintas%22])
 
@@ -365,7 +365,7 @@ Here are some examples of newly invented investigative gear:
 
 Forensic magic is broadly defined as all magics used during a detective's investigation. Some of these techniques are repurposed guild magics, while others are more recently invented. Some agencies have developed propriety techniques and magics, which they fiercely guard as trade secrets.
 
-![](https://media.wizards.com/2024/images/daily/ePR4upYGGpoL.png)
+![](https://i.ormos.uk/d6/e8/d6e8a849ea4352a3d148ec34fb15e5513ae2f01ad7c9a9e7f2cf0360a7e44c26.png)
 
 They Went This Way | Art by: [Andreas Zafiratos](https://web.archive.org/web/20240201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Andreas%20Zafiratos%22])
 

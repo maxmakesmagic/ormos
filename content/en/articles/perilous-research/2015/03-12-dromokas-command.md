@@ -73,7 +73,7 @@ Options are important when we're playing *Magic*. I learned this lesson a long t
 
 [Selesnya Charm](https://web.archive.org/web/20150312000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Charm) was one of my favorite cards in *Return to Ravnica*. The card could create a body in a pinch, serve as a valuable pump spell, or dispatch of the best creature on the other side of the table. Any one of the choices on [Selesnya Charm](https://web.archive.org/web/20150312000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Charm) wouldn't be powerful enough for Constructed on their own, but given the wide range of choices, it became a staple in Standard.
 
-![](http://media.wizards.com/2015/images/daily/cardart_hlfypJIyZd.jpg)
+![](https://i.ormos.uk/c5/6e/c56e1c859c0a172194899e615f5d8659b8c4ef4924da2eed954c8096ee8ad760.jpg)
 
 Art by [James Ryman](https://web.archive.org/web/20150312000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22James%20Ryman%22%5D)
 

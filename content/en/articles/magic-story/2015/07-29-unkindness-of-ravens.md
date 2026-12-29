@@ -106,7 +106,7 @@ But in the process of trying to free herself from one bargain for power, she had
 
 *There has to be a way out.*
 
-![](http://media.wizards.com/2015/images/daily/cardart_M15_The-Chain-Veil.jpg)
+![](https://i.ormos.uk/2b/b7/2bb797c7167d57f1e15bdc7a1a892dec2bc14e91958110788bdda1a9b3b899ba.jpg)
 
 [The Chain Veil](https://web.archive.org/web/20150729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Chain+Veil) | Art by [Volkan Baga](https://web.archive.org/web/20150729000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Volkan+Baga%22%5d)
 
@@ -122,7 +122,7 @@ But he hadn't. Instead, he had agreed to help Gideon. "I know you'll do the righ
 
 Then a sort of weight settled in her chest, and she frowned. She and Jace had shared some good times, had some fun together, and seeing him again had conjured up some surprising feelings. They had shared a house, and a bed, in one of Ravnica's poorer districts. She had helped him through a rough time, the dear boy . . . before sticking a metaphorical knife in his back and returning to Nicol Bolas, who she thought was going to help her extricate herself from the demonic pact that he had helped broker.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Demonic-Pact.jpg)
+![](https://i.ormos.uk/ca/cc/caccaf66eb0b58d3934ef3692bf118b4e9bf2c1aa05ff94ff12bb977f70fe603.jpg)
 
 [Demonic Pact](https://web.archive.org/web/20150729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Pact) | Art by [Aleksi Briclot](https://web.archive.org/web/20150729000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Aleksi+Briclot%22%5d)
 
@@ -148,7 +148,7 @@ Liliana clapped her hands slowly and drawled, "Oh, well done. Do show me another
 
 He looked no different than when she had first met him, back home among the trees of the Caligo Forest. The intervening century had left no greater mark on him than it had on her own features. Garbed in black and gold, with white hair and golden eyes, he seemed as much a vision from her past as a living man, but he reached out and placed a very solid hand on her shoulder.
 
-![](http://media.wizards.com/2015/images/daily/cardart_D16_Liliana-Interstitial-7.jpg)
+![](https://i.ormos.uk/e8/f5/e8f5fcf20351af530e04a802831be7edc33d4713a103f9c1c70f9e1c31bf6f2d.jpg)
 
 Art by Adame Minguez
 
@@ -188,7 +188,7 @@ She wheeled around to face him again. "Who are you?" she demanded. "You're a Pla
 
 His lip curled into a smile more cruel than amused, but he said nothing.
 
-![](http://media.wizards.com/2015/images/daily/cardart_D16_Raven-Man.jpg)
+![](https://i.ormos.uk/aa/fe/aafef97cf4482ceba302ae5678913037ce9a66f4ba98f3d0721231f6abfc3281.jpg)
 
 Art by [Chris Rahn](https://web.archive.org/web/20150729000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 
@@ -214,7 +214,7 @@ He ignored her. "Death is staring at you from every side."
 
 She did glance around, without meaning to. Ravens were everywhere, dozens of glassy black eyes fixed on her.
 
-![](http://media.wizards.com/2015/images/daily/cardart_C13_Raven-Familiar.jpg)
+![](https://i.ormos.uk/7f/78/7f7891a5f0b3b3b325312ca4353bd24ab88ab3e80f1416995b6c8dffadcaf30a.jpg)
 
 [Raven Familiar](https://web.archive.org/web/20150729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raven+Familiar) | Art by [John Avon](https://web.archive.org/web/20150729000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22John+Avon%22%5d)
 
@@ -236,7 +236,7 @@ He ignored her. "Every side," he repeated.
 
 "—something to do," she finished.
 
-![](http://media.wizards.com/2015/images/daily/cardart_D16_Liliana-Interstitial-8.jpg)
+![](https://i.ormos.uk/aa/52/aa52edcdeed6a1a9937b492255f2ac60269a6089b25e858a4ed5b725263327a2.jpg)
 
 Art by Adame Minguez
 
@@ -256,7 +256,7 @@ She stood up, closed her eyes, and took a deep breath. Her stomach lurched a bit
 
 Just as she stepped through, she heard the mocking cry of a raven at her back.
 
-![](http://media.wizards.com/2015/images/daily/cardart_M15_Carrion-Crow.jpg)
+![](https://i.ormos.uk/55/b5/55b577e856283f60503b44fd570c7b90ce6c1c5a44d8b5870be9de645ec92b23.jpg)
 
 [Carrion Crow](https://web.archive.org/web/20150729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Crow) | Art by [Aaron Miller](https://web.archive.org/web/20150729000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Aaron+Miller%22%5d)
 

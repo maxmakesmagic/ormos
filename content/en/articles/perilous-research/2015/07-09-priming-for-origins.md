@@ -70,7 +70,7 @@ When we go to a Sealed Deck tournament, we're given sealed product to open and b
 
 Sealed Deck is considered, by many of the game's greatest players, to be the purest and most interesting form of *Magic*. A lot of players have plenty of practice playing Constructed or drafting, but Sealed Deck is a format that accompanies celebration. Prereleases, Grand Prix events, and other large-scale tournaments are usually our only opportunities to play sanctioned Sealed Deck in a live environment.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Chandras-Ignition.jpg)
+![](https://i.ormos.uk/02/08/0208984f784ee2cd6ed68c6225ddca865bc2b2b031465a4252057a549b16618d.jpg)
 
 [Chandra's Ignition](https://web.archive.org/web/20150709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Ignition) | Art by [Eric Deschamps](https://web.archive.org/web/20150709000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Eric+Deschamps%22%5D)
 

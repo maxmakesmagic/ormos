@@ -163,7 +163,7 @@ Against opponents with no answers to it (or if you're able to trump all of their
 
 Then there are the times when you cast your [Bloodcrazed Neonate](https://web.archive.org/web/20111018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodcrazed+Neonate), your opponent plays out a big blocker, and, well, your [Bloodcrazed Neonate](https://web.archive.org/web/20111018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodcrazed+Neonate) just dies without doing anything for you.
 
-![](http://media.wizards.com/images/magic/daily/li/li165_neonate.jpg)
+![](https://i.ormos.uk/4c/fd/4cfdac58d4fdfccb3b6488349258b7100b4a8f221c7a66eda9258552bf5f969e.jpg)
 
 [Bloodcrazed Neonate](https://web.archive.org/web/20111018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodcrazed+Neonate) | Art by [Cynthia Sheppard](https://web.archive.org/web/20111018000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Cynthia+Sheppard%22%5D)
 

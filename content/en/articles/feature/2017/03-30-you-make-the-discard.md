@@ -84,7 +84,7 @@ Your opponent, Sylvia, spends two of her mana to kill off your creature. Then, w
 
 This is your hand:
 
-![Plains, Prey Upon, Exquisite Archangel, and Riparian Tiger](http://media.wizards.com/2017/images/daily/BB20170330_GW-Hand.png)
+![Plains, Prey Upon, Exquisite Archangel, and Riparian Tiger](https://i.ormos.uk/c6/e6/c6e6ecfd875bf75660e6eedcd06cd1e0d9101f582f3c2c02c30512d007b08fac.png)
 
 [Plains](https://web.archive.org/web/20170330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains), [Prey Upon](https://web.archive.org/web/20170330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prey+Upon), [Exquisite Archangel](https://web.archive.org/web/20170330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exquisite+Archangel), and [Riparian Tiger](https://web.archive.org/web/20170330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riparian+Tiger)
 
@@ -96,7 +96,7 @@ And yes, I know you'd ideally want more information—what's in your deck, what'
 
 When you have your answer, let's continue on.
 
-![Mind Rot](http://media.wizards.com/2017/images/daily/cardart_KLD_Mind-Rot.jpg)
+![Mind Rot](https://i.ormos.uk/13/8e/138e6ab9f462cdcacc78fddd2297866aec78c0bebd38fd8344dc7124959442a1.jpg)
 
 [Mind Rot](https://web.archive.org/web/20170330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Rot) | Art by [Seb McKinnon](https://web.archive.org/web/20170330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Seb+McKinnon%22%5d)
 
@@ -146,9 +146,9 @@ Let's look at some of the ones in this example.
 
 Two that jump out right away are keeping the Tiger and the [Prey Upon](https://web.archive.org/web/20170330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prey+Upon), or the Angel and the Plains.
 
-![](http://media.wizards.com/2017/images/daily/BB20170330_W-Pair.png)
+![](https://i.ormos.uk/b8/88/b8888a449768d6223a5d2a1864c034a880a71ccea59bdb13d7e1bce7b71e21b4.png)
 
-![](http://media.wizards.com/2017/images/daily/BB20170330_G-Pair.png)
+![](https://i.ormos.uk/3d/70/3d707fd0bd1a1a984b9990ce3aeaf199696112a9c9d982713dcd4a0f9f80fea0.png)
 
 If we keep Tiger and [Prey Upon](https://web.archive.org/web/20170330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prey+Upon), that gives us a creature—and one which can be quite large at that—to use with [Prey Upon](https://web.archive.org/web/20170330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prey+Upon). And while that's also true of the Archangel, the Archangel is many turns away and, when we finally could can slam it onto the table, we won't have any extra mana for casting [Prey Upon](https://web.archive.org/web/20170330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prey+Upon). With the Tiger, we can be guaranteed to cast it next turn and then have [Prey Upon](https://web.archive.org/web/20170330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prey+Upon) available on our untap step as long as the Tiger still draws breath.
 
@@ -176,7 +176,7 @@ Let's look at what we know.
 
 There's no pressure from your opponent on the board, and that makes me not feel rushed to play out the Archangel if I do keep it. You'll find two more lands eventually. The Plains isn't a necessary component with either [Prey Upon](https://web.archive.org/web/20170330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prey+Upon) or the Tiger. That means we don't need the Plains.
 
-![](http://media.wizards.com/2017/images/daily/BB20170330_Plains.png)
+![](https://i.ormos.uk/64/6c/646c5b5099c1b22f776779df06b908bf5c69a48c53d0751fd63485b047123af3.png)
 
 That leaves us with three cards, needing to discard one of them: [Riparian Tiger](https://web.archive.org/web/20170330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riparian+Tiger), [Exquisite Archangel](https://web.archive.org/web/20170330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exquisite+Archangel), or [Prey Upon](https://web.archive.org/web/20170330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prey+Upon).
 
@@ -192,7 +192,7 @@ You can pick up your card for next turn, cast the Tiger, and likely find a spell
 
 My answer: the Angel and the Tiger.
 
-![](http://media.wizards.com/2017/images/daily/BB20170330_Creatures.png)
+![](https://i.ormos.uk/65/3c/653c0df814b962f4585c188bcf328f022c317f92514750675087df9318cae30d.png)
 
 # One Discard at a Time
 

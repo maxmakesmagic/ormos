@@ -84,7 +84,7 @@ For many players, this Grand Prix marks their last chance to exploit the fetch l
 
 We'll have more detailed overviews for you later this weekend, but if you're still trying to get a leg up in Standard, then two of the players from the above list may have some useful words of advice. Hall of Famer Ben Stark and No. 6-ranked player Reid Duke offered a free seminar last night, and after their format overview they concluded by offering three general tips:
 
-![](http://media.wizards.com/2016/events/gppar16/Friday-Evening-Standard-Seminar.jpg)  
+![](https://i.ormos.uk/01/cb/01cbe200dd60236ac1b4c5bcccc06cac50fb9a63e18d9fedb76bd9c661247722.jpg)\
 *Reid Duke and Ben Stark*
 
 *   **Be prepared to beat a turn 2 Jace, Vryn's Prodigy**. Jace is a key element of Four-Color Rally and Dark Jeskai, and you need to pick your removal spells with the threat of Jace in mind.

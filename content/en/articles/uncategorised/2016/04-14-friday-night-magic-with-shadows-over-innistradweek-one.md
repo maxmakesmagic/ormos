@@ -85,7 +85,7 @@ Yes indeed, fellow sinners. It's time for Friday Night *Magic*.
 
 And not just *any* Friday Night *Magic*. It's the first (well, technically, second) FNM where the spookiest set in a long time—*Shadows over Innistrad*—is finally legal!
 
-![](http://media.wizards.com/2016/images/daily/WtP20160414_Draw.jpg)
+![](https://i.ormos.uk/58/40/5840bdb361e6a0a1abcc7ef7591181af7801ab208f860c77b05e0fdd6a2670c5.jpg)
 
 *Okay, okay, I'll take the draw!* 
 
@@ -364,7 +364,7 @@ Sneaking into the list as a one-of is none other than a *land*...[Westvale Abbey
 
 # Modern
 
-![](http://media.wizards.com/2016/images/daily/WtP20160414_Teeth.jpg)
+![](https://i.ormos.uk/a4/1c/a41c4b5319607ebe928ff0b047dc4ecc27f80b66027c181d7644472228942bab.jpg)
 
 *Do I have something in my teeth?* 
 

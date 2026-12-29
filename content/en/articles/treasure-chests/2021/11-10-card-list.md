@@ -947,7 +947,7 @@ sources:
 </li>
 <li id="b40">Blood Petal Celebrant
 </li></ul>
-<img src="https://media.wizards.com/2021/images/daily/Avatars.png" alt="Treasure Chest illustration" width="950" height="582">
+<img src="https://i.ormos.uk/1b/2e/1b2e74fad1c58483c73ada2b0a6e4431a13b2b4e2c2b6e14f1713b53bc3cbaea.png" alt="Treasure Chest illustration" width="950" height="582">
 </div>
 <p><a href="/en/articles/treasure-chests/2021/09-15-card-list">← Earlier</a> · <a href="/en/articles/treasure-chests#year-2021">All 2021 lists</a> · <a href="/en/articles/treasure-chests/2022/06-14-card-list">Later →</a></p>
 </div>

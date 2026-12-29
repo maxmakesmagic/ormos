@@ -126,7 +126,7 @@ render_recovery:
 ---
 I've been playing a lot of Extended lately to get my Constructed fix. I've messed around with a lot of decks, and put a good deal of work into at least one. Today, I'd like to share some of what I've learned about Extended Transmuter, (Which you can read about [here](/en/articles/buildingonabudget/2010/11-24-extended-transmuter)) and give you my latest extended Elves! list, a powerful combo/aggro strategy that's sure to be a force in the upcoming Pro Tour Qualifier season. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab120_master.jpg) 
+![](https://i.ormos.uk/5d/c4/5dc4fc7610827906fa82807a5becf3d2ee92c7c1f2b083cfa4dae473ebf7871a.jpg)
 
   
 
@@ -210,7 +210,7 @@ Turn 1: Llanowar Elves
  Turn 3: Devoted Druid, Ezuri, Renegade Leader  
  Turn 4: Activate Ezuri's Overrun ability. Untap and tap the Devoted Druids a few times. Activate Ezuri's Overrun Ability. Untap and tap the Devoted Druids a few times. Activate Ezuri's Overrun ... You get the point. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab120_ezuri.jpg) 
+![](https://i.ormos.uk/b2/9e/b29e0f5ade15b21edbfa3087e0230877d4c845a89bd60f7a2c44d1cff390e0b7.jpg)
 
   
 
@@ -266,7 +266,7 @@ This hadn't sold me completely, though. I wanted to make sure the deck was as ex
 
 I'll explain each of the card choices:
 
-![](http://media.wizards.com/images/magic/daily/boab/boab120_theCardsHeader.jpg) 
+![](https://i.ormos.uk/d8/ca/d8ca19699786963d6801fb8e57560d115336eca2240195fc20678f12f2d012e1.jpg)
 
   
 
@@ -276,7 +276,7 @@ Joraga Treespeaker is absolutely incredible. Now I don't recommend leveling this
 
 Devoted Druid is a great accelerator that happens to combo with itself and Ezuri, Renegade Leader. Two active Devoted Druids make infinite mana with Ezuri and infinite mana with Ezuri makes infinite damage to the opponent's face. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab120_theCardsCross1.jpg) 
+![](https://i.ormos.uk/6c/d9/6cd9a783c79fe6338e542c44ebb1a3666f015b2d8480803c4d730db5bfa3a251.jpg)
 
   
 
@@ -288,7 +288,7 @@ Heritage Druid isn't what it used to be. That being said, it still lets this dec
 
 Nettle Sentinel provides early aggression and lets you combo out with your Heritage Druid after you draw a ton of cards off your Regal Force. I originally assumed that I had to play four of this card. I was grossly mistaken, though, the newer and more top heavy Elves! list doesn't get the explosive draws that made Nettle Sentinel such a force. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab120_theCardsCross2.jpg) 
+![](https://i.ormos.uk/b3/b9/b3b94af33158877888d6c2e0b1d1ed580390d09764b8ef268c01296bb4ab45f8.jpg)
 
   
 
@@ -306,10 +306,10 @@ Genesis Wave is a new addition from Scars of Mirrodin. I've had games where I ca
 
 I played a pair of games on **Magic Online** with the deck to test it out:
 
-![](http://media.wizards.com/images/magic/daily/boab/boab120_match1Header.jpg) 
+![](https://i.ormos.uk/84/e7/84e7caa9398dbd8c6dac0769f6b8012f083445e728f384e681c50fb1e5cfe482.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab120_leech.jpg)
+ ![](https://i.ormos.uk/cd/43/cd4349dfc3c184da5b389ddfdc36d02b621411d6c228104ee0167e7831288b7f.jpg)
 
 My opponent won the roll and I kept Forest, Forest, Llanowar Elves, Arbor Elf, Devoted Druid, Elvish Archdruid, Primal Command. My opponent played a Savage Lands and passed the turn. I drew another Primal Command, cast my Arbor Elf, and passed the turn. My opponent played a fetch land, popped it, cast Putrid Leech, and passed the turn. I drew a Heritage Druid, cast it, and cast Llanowar Elves. I tapped all three for three green mana, cast Elvish Archdruid, and passed the turn. My opponent cast a Maelstrom Pulse on the Elvish Archdruid, attacked with the Leech, pumped it, and passed the turn. 
 
@@ -321,10 +321,10 @@ I drew a forest, cast Primal Command, putting Savage Lands on top of my opponent
 
 The deck does surprisingly well against Jund. Playing against Volcanic Fallout after sideboarding can be difficult, but with proper control of the board state you can usually prevent it from being too big of a blowout. I have Chameleon Colossus in my sideboard, but I understand if it may be a bit much when added to all the other rares in the deck. Chameleon Colossus makes the Jund match-up very easy for the little green men. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab120_match2Header.jpg) 
+![](https://i.ormos.uk/3f/d9/3fd9765feb4eda953a1155ab24c0239f42a8818a8e4753a46022867d39ac8b5b.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab120_smoke.jpg)
+ ![](https://i.ormos.uk/46/d2/46d2db8356f94bb0e5b12ff2052d58b84f8e767f434d82c579a87666f1c3785e.jpg)
 
 I won the roll and kept Forest, Llanowar Elves, Devoted Druid, Elvish Archdruid, Arbor Elf, Primal Command, Genesis Wave. I cast my Llanowar Elves and passed the turn. My opponent played an Ancient Ziggurat, cast Flamekin Harbinger, found a Smokebraider, and passed the turn. I drew a forest, (How lucky!) played it, and cast Elvish Archdruid before passing the turn. My opponent cast Smokebraider and passed the turn back. I drew another Devoted Druid, tapped Llanowar Elves, and cast Arbor Elf. I tapped Elvish Archdruid, cast Primal Command, put a land on top of my opponent's library and searched for an Ezuri, Renegade Leader. My opponent replayed the land, evoked a Mulldrifter, attacked for 1, and passed the turn back. 
 

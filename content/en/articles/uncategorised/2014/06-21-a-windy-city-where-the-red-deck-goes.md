@@ -57,7 +57,7 @@ The Red deck... It's the ire of many, and the weapon of choice for few. In most 
 
 The most aggressive variant of the Red deck is a relative newcomer to the mainstream. Tom "The Boss" Ross has been advocating the deck for months, but it failed to garnish the respect it deserved until last weekend when Ross used it to win the StarCityGames Invitational in convincing fashion. The deck plays twenty one-mana creatures, meaning that it's going to hit the ground running faster than any other deck in the format. It's common for the deck to have three bodies in play before the opponent plays their second land. The other creature decks find themselves too far behind to contend while the control strategies struggle to make it to the fourth turn where they can cast [Supreme Verdict](https://web.archive.org/web/20140621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) and stabilize. Ross was able to catch the Standard format off-guard last weekend with this brutally aggressive brew, but will players have adapted for this weekend's Grand Prix?
 
-![](http://media.wizards.com/2014/events/gpchi14/BossMirror.jpg)
+![](https://i.ormos.uk/e4/a5/e4a577a50ce0b4cd40534f53aa4ec95b7ab83a450fd903b82a45c955ff088df8.jpg)
 
 *A pair of Boss Sligh players face off in a mirror match at the top tables.* 
 
@@ -134,7 +134,7 @@ The most aggressive variant of the Red deck is a relative newcomer to the mainst
 
 Boros Burn has been quietly building a resume with Grand Prix Top 8s over the last few months. The deck realized its full potential two weeks ago at Grand Prix Moscow where it emerged victorious in the hands of Igor Gorbunov. The deck is well-positioned in a format with a lot of spot removal spells. [Young Pyromancer](https://web.archive.org/web/20140621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer) can be held until turn four or five, guaranteeing a bit of value. Chandra's Phoenix often forces opponents to use removal spells instead of advancing their boardstate in a matchup that's often about racing. The deck puts it's opponent in very difficult spots, often forcing them into unwinnable races. There are a lot of shock lands and [Thoughtseize](https://web.archive.org/web/20140621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) here in Chicago this weekend, and that means a lot of the Burn players' work has already been done.
 
-![](http://media.wizards.com/2014/events/gpchi14/Burnmath.jpg)
+![](https://i.ormos.uk/58/00/5800acaa758f031279c3fa929654f8eea9b8e374d75cb2dfd0bd64bdbb145896.jpg)
 
 *Some good ol’ fashioned burn math.* 
 
@@ -207,7 +207,7 @@ Boros Burn has been quietly building a resume with Grand Prix Top 8s over the la
 
 Red Devotion has fallen off most people's radars. The deck was first introduced to the world by team Channel Fireball at Pro Tour *Theros* in Dublin. There, the deck was unprepared for Blue Devotion and found itself in terrible position, especially as players made it deeper in the Standard rounds of the event. The deck bounced back later in the season, becoming a powerhouse tier one strategy. Since then, the deck has waned in popularity until recently. Over the last few weeks, we've seen the deck be among the top performers in Standard *Magic Online* events. The deck is a gamble here in Chicago where Blue Devotion decks seem well-positioned, this could prove to be a problem for Red Devotion this weekend, but the deck's recent success in the world of *Magic Online* could portent some nice finishes.
 
-![](http://media.wizards.com/2014/events/gpchi14/Devotion.jpg)
+![](https://i.ormos.uk/fd/ba/fdbaf6a1aeffadb7e79c18da35e712d96766594a3e91bc73e0e647e155746c19.jpg)
 
 *Deep in the tank with Red Devotion.* 
 

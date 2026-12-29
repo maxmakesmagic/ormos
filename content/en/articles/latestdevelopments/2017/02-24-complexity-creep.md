@@ -81,7 +81,7 @@ As designers and developers, we play a lot of *Magic*. It's not surprising that 
 
 Our complexity creep in the last few years was much smaller than that, but it could easily have slipped into a similar level if we were not vigilant. And while there were a lot of rumblings within R&D about some of our complexity issues, each individual set had a very good reason to do what it did. *Innistrad* wanted double-faced cards, which are complicated (especially the first time), but we pulled back in other areas in that set to make it work. Then we got to *Return to Ravnica* block, and all of a sudden we have five mechanics in a set—which is fine, because each of those is a little more simple. Then *Dragon's Maze* ended up with eleven mechanics in one set. *Theros* came along with bestow, which was a very complex mechanic, but it was important for the story and to get enchantments to work. *Khans of Tarkir* block after that needed five mechanics for the first set, another five for the third set, and overlap in the second, along with morph on top of that.
 
-![Whisperwood Elemental](http://media.wizards.com/2017/images/daily/cardart_FRF_Whisperwood-Elemental.jpg)
+![Whisperwood Elemental](https://i.ormos.uk/7a/4d/7a4d05f7c2af895ebfe312b7c3200a98bdc74d8ec8633d9b68d11011804410fe.jpg)
 
 [Whisperwood Elemental](https://web.archive.org/web/20170224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental) | Art by [Raymond Swanland](https://web.archive.org/web/20170224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raymond+Swanland%22%5d)
 

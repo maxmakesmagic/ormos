@@ -88,7 +88,7 @@ Witherbloom are the champions of the College Cup, and we've been feting the vict
 
 But celebrations are winding down, so log in to get the free Witherbloom card sleeve before it's gone!
 
-![Witherbloom card sleeve gift](https://media.wizards.com/2021/images/daily/sleeve-witherbloom.png)
+![Witherbloom card sleeve gift](https://i.ormos.uk/61/be/61be977ca32f38e40af6727fcadca6812022d01aabc5b6a737a41091abef44f3.png)
 
 Thanks for playing in the College Cup and making it such a fun event!
 

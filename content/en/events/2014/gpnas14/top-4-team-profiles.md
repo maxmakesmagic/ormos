@@ -56,13 +56,13 @@ These are the Top 4 teams of Grand Prix Nashville.
 
 # Jesse Hampton, (19) Jacob Wilson, Matt Nass
 
-![](http://media.wizards.com/2014/events/gpnas14/top4_nass_team_landscape.jpg)
+![](https://i.ormos.uk/b1/42/b142a98c1d701ad0b900934f3e0423b17100292887ccd8163dc48c7474985a35.jpg)
 
 * * *
 
 # Matt Nass
 
-![](http://media.wizards.com/2014/events/gpnas14/top4_nass_solo.jpg)
+![](https://i.ormos.uk/88/09/8809a881ce8c8e7605bc7aa6074466eb721445d75b015f757573d599a378d848.jpg)
 
 **Age:** 22  
 **Hometown:** Stanford, California 
@@ -86,7 +86,7 @@ These are the Top 4 teams of Grand Prix Nashville.
 
 # Jess Hampton
 
-![](http://media.wizards.com/2014/events/gpnas14/top4_hampton_solo.jpg)
+![](https://i.ormos.uk/09/c6/09c62626ae1f78d0ca25aae86a47526d294317eccb6be55cf58a12c519a84b7d.jpg)
 
 **Age:** 25  
 **Hometown:** Seattle, Washington 
@@ -110,7 +110,7 @@ These are the Top 4 teams of Grand Prix Nashville.
 
 # Jacob Wilson
 
-![](http://media.wizards.com/2014/events/gpnas14/top4_wilson_solo.jpg)
+![](https://i.ormos.uk/7d/54/7d54af9d5827741e9bf9297e84c6bc837b1aecf5cfb210726024e2736df2a0d2.jpg)
 
 **Age:** 19  
 **Hometown:** San Francisco, California 
@@ -134,13 +134,13 @@ These are the Top 4 teams of Grand Prix Nashville.
 
 # Matthew Severa, (22) Sam Black, Gaudenis Vidugiris
 
-![](http://media.wizards.com/2014/events/gpnas14/top4_black_team_landscape.jpg)
+![](https://i.ormos.uk/f9/d0/f9d08a7c7b11a9f882bfc3c50f7cb001e1ea6bc5b5428ffb3b4bd3d02cfb6425.jpg)
 
 * * *
 
 # Sam Black
 
-![](http://media.wizards.com/2014/events/gpnas14/top4_black_solo.jpg)
+![](https://i.ormos.uk/e8/86/e886504d9b950cdcc5fffa33afee606d238fb883aff92ba40ce443416aba1c85.jpg)
 
 **Age:** 32  
 **Hometown:** Madison, Wisconsin 
@@ -164,7 +164,7 @@ These are the Top 4 teams of Grand Prix Nashville.
 
 # Matt Severa
 
-![](http://media.wizards.com/2014/events/gpnas14/top4_severa_solo.jpg)
+![](https://i.ormos.uk/5b/bb/5bbb016ca33e9ba9a48ec1cb5769697b27b064299277a2a7172327a22ded456b.jpg)
 
 **Age:** 35  
 **Hometown:** Madison, Wisconsin 
@@ -188,7 +188,7 @@ These are the Top 4 teams of Grand Prix Nashville.
 
 # Gaudenis Vidugiris
 
-![](http://media.wizards.com/2014/events/gpnas14/top4_vidugiris_solo.jpg)
+![](https://i.ormos.uk/76/75/76755ee6fceed1c7fb28a735bfc9905a7fe48a53ad5055efdb2b14c875aaf694.jpg)
 
 **Age:** 30  
 **Hometown:** Madison, Wisconsin/New York 
@@ -212,13 +212,13 @@ These are the Top 4 teams of Grand Prix Nashville.
 
 # David Sharfman, Patrick Cox, Orrin Beasley
 
-![](http://media.wizards.com/2014/events/gpnas14/top4_cox_team_landscape.jpg)
+![](https://i.ormos.uk/37/e7/37e7e54d1348b8836fb75da0b5d3eafccc1bb575c963c368ff4f8f3fcab1724d.jpg)
 
 * * *
 
 # Orrin Beasley
 
-![](http://media.wizards.com/2014/events/gpnas14/top4_beasley_solo.jpg)
+![](https://i.ormos.uk/37/cb/37cb1fa66295346e41e23ffeceb578b63c463fd2d7c01d8863ecddafb9164b78.jpg)
 
 **Age:** 28  
 **Hometown:** Greenville, North Carolina 
@@ -242,7 +242,7 @@ These are the Top 4 teams of Grand Prix Nashville.
 
 # David Sharfman
 
-![](http://media.wizards.com/2014/events/gpnas14/top4_sharfman_solo.jpg)
+![](https://i.ormos.uk/f2/72/f272d43bdecf7103128b93e8baebd7afb8aa215656b1a733f18a13d32dafbc0f.jpg)
 
 **Age:** 24  
 **Hometown:** Orlando, Florida 
@@ -266,7 +266,7 @@ These are the Top 4 teams of Grand Prix Nashville.
 
 # Pat Cox
 
-![](http://media.wizards.com/2014/events/gpnas14/top4_cox_solo.jpg)
+![](https://i.ormos.uk/ba/4f/ba4f8bf9661c924ef499e459f94779a1619eb281fe0385ad44eb36f4d21d4de5.jpg)
 
 **Age:** 30  
 **Hometown:** Oakton, Virginia 
@@ -290,13 +290,13 @@ These are the Top 4 teams of Grand Prix Nashville.
 
 # (20) Shahar Shenhar, Paulo Vitor Damo da Rosa, (18) Tom Martell
 
-![](http://media.wizards.com/2014/events/gpnas14/top4_martell_team_landscape.jpg)
+![](https://i.ormos.uk/4d/57/4d57f443b1fe8ddc4683b0aecd3716a73d20bdbc5a35e5f8b5b799353921d4b7.jpg)
 
 * * *
 
 # Shahar Shenhar
 
-![](http://media.wizards.com/2014/events/gpnas14/top4_shenhar_solo.jpg)
+![](https://i.ormos.uk/b9/bf/b9bfcd665dae213464496741e1f936a89c95f629df7980d06e2f278de6b9a104.jpg)
 
 **Age:** 21 (as of today!!)  
 **Hometown:** Sacramento, California/Jerusalem, Israel 
@@ -320,7 +320,7 @@ These are the Top 4 teams of Grand Prix Nashville.
 
 # Paulo Vitor Damo da Rosa
 
-![](http://media.wizards.com/2014/events/gpnas14/top4_rosa_solo.jpg)
+![](https://i.ormos.uk/40/c3/40c37d35a12d7c1c1e0150252a241949502666716cd6979edd101e0950f66414.jpg)
 
 **Age:** 27  
 **Hometown:** Porto Alegre, Brazil 
@@ -344,7 +344,7 @@ These are the Top 4 teams of Grand Prix Nashville.
 
 # Tom Martell
 
-![](http://media.wizards.com/2014/events/gpnas14/top4_martell_solo.jpg)
+![](https://i.ormos.uk/eb/3a/eb3a3d127079c3a66eb72ef3b20d95222589a9806b2735c23351081ab41bb177.jpg)
 
 **Age:** 32  
 **Hometown:** Mountain View, California 

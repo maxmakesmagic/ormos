@@ -65,17 +65,17 @@ render_recovery: []
 
 On May 21, 2024, beginning at 9 a.m. PT (12 p.m. ET), debut for *Modern Horizons 3* kicks off on the [official *Magic: The Gathering* YouTube channel](https://www.youtube.com/channel/UC8ZGymAvfP97qJabgqUkz4A) and [Twitch.tv/Magic](https://www.twitch.tv/magic), where you'll get a first look at the mechanics, artwork, and designs from this new set.
 
-![Ajani on Modern Horizons 3 Tune-In Asset](https://media.wizards.com/2024/images/daily/l82nYwnw49Di.jpg)
+![Ajani on Modern Horizons 3 Tune-In Asset](https://i.ormos.uk/e1/22/e1225280ffd93fed957db180799bcac6efb7393f193e13dcb0f334696f74558e.jpg)
 
 For the most up-to-date list of preview outlets, bookmark this page and check back each day during *Modern Horizons 3* preview season! The set releases on June 14, 2024, and you can preorder *Modern Horizons 3* products now through your [local game store](https://web.archive.org/web/20240510000000/https://locator.wizards.com/), online retailers like [Amazon](https://gtly.to/gRzlDraNz), and elsewhere *Magic* is sold.
 
 And if you want to see all the cards in one place, you can check out the [*Modern Horizons 3* Card Image Gallery](https://web.archive.org/web/20240510000000/https://magic.wizards.com/en/products/modern-horizons-3/card-image-gallery)! We'll update the gallery every morning once previews begin, Monday through Friday, so it'll contain all the cards previewed the previous day (and earlier) but not the day of. We'll also be revealing some cards in the gallery throughout preview season, so keep an eye out!
 
-![Ajani on Modern Horizons 3 Backdrop; Key art](https://media.wizards.com/2024/images/daily/2cLPLj3S56zP.jpg) 
+![Ajani on Modern Horizons 3 Backdrop; Key art](https://i.ormos.uk/83/62/83622772c6c06ad289960706d4e1b5211934a4346b0a880984ee866829fa9751.jpg)
 
 Art by: [Wisnu Tan](https://web.archive.org/web/20240510000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Wisnu%20Tan%22]) 
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20240510000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/gRzlDraNz) 
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20240510000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/gRzlDraNz)
 
 * * *
 

@@ -58,7 +58,7 @@ The pros in attendance were enthusiastic about the format and determined to find
 
 # A Combo-Off
 
-**![](http://media.wizards.com/2017/events/gpvan17/gpvan17-Gerry.jpg)**
+**![](https://i.ormos.uk/7b/c6/7bc657af22fae2966853b2e82499e1d826c6f5e5d81e8d0ee9b72e9535e3f6dc.jpg)**
 
 Fortunately for Thompson, combo decks seem to be on the rise in Modern. He and his Mutiny teammates worked with members of Channel Fireball Fire to concoct a new [Death's Shadow](https://web.archive.org/web/20170218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow) deck that could stand up to format staples like [Scapeshift](https://web.archive.org/web/20170218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) and Eldrazi Tron. Their build utilizes [Mishra's Bauble](https://web.archive.org/web/20170218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Bauble) and [Tarfire](https://web.archive.org/web/20170218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarfire) to ensure early Delirium and make good use of [Traverse the Ulvenwald](https://web.archive.org/web/20170218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traverse+the+Ulvenwald), and they've been consistently attacking with 6/7 [Tarmogoyf](https://web.archive.org/web/20170218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)s. The deck's excellent *Magic Online* record impressed Thompson enough to pick up the deck after virtually no testing, and he was rewarded at the end of Day 1 with an unblemished record.
 
@@ -68,7 +68,7 @@ Metagame shifts aside, Ad Nauseam's relative obscurity remains its biggest asset
 
 # Team Spirit
 
-![](http://media.wizards.com/2017/events/gpvan17/gpvan17-Badgers.jpg)  
+![](https://i.ormos.uk/2d/dc/2ddcb1d646160e74002c65a4bf24b2f84d7da8f4a3b696eb9482aa4812c11b87.jpg)\
 *Four members of Team Badgers: Jennifer Crotts, Calvin Osterdal, Jean-Michel Pare, and Brandon St. Pierre.*
 
 Of course, the pros weren't the only ones making the trek to Vancouver this weekend. Grand Prix give playgroups an occasion to road trip across the country – or across the US-Canadian border – to test their skills against the best in the game. I caught up with one of these groups, Calgary's Team Badgers, to see how they were faring.
@@ -89,7 +89,7 @@ Oh, and speaking of traveling, look who came all the way from Kaladesh to join u
 
 # The Undefeated
 
-**![](http://media.wizards.com/2017/events/gpvan17/gpvan17-Day1Undefeated.jpg)**
+**![](https://i.ormos.uk/75/13/7513b3b9224e51d4d5cf60bb30cea4dc62e44be3833729594c9cf7a47e733a92.jpg)**
 
 Day 1 of Grand Prix Vancouver ended dramatically, with longtime grinder Gabe Carleton-Barnes peeling a [Scapeshift](https://web.archive.org/web/20170218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) while facing down several lethal threats from Eric Severson. Carleton-Barnes took a moment to take in his victory before embracing friend and fellow undefeated player Gerry Thompson and joining him, Sam Black, Neil Henly, and Arian Moshrefi for a photo.
 

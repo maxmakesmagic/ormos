@@ -67,7 +67,7 @@ Specifically, the epic Battle of the Pelennor Fields scene, depicted below, orig
 
 The non-scene versions of both cards depict the correct characters.
 
-![Battle of the Pelennor Fields](https://media.wizards.com/2023/images/daily/en_kXKgiEk4B1Eg.jpg)
+![Battle of the Pelennor Fields](https://i.ormos.uk/e4/a6/e4a646907941acc7b4bf4ad7fbfd8679a30c336a0954fd29096ec4180f7958ee.jpg)
 
 ![Eomer, Marshal of Rohan Scene Card](https://media.wizards.com/2023/ltr/en_91f789a5c7.png) 
 

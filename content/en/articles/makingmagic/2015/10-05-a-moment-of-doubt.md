@@ -88,7 +88,7 @@ This was back in the day when blocks were about themes, so I knew we were going 
 
 The best idea I had at the time was this idea that had been tickling the back of my brain. Lands were core to the game and every deck had to play them (okay, *almost* every deck). It was a theme that we'd spent very little design time looking into. My gut said that there had to be a rich vein of design there.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ZEN_Scute-Mob.jpg)
+![](https://i.ormos.uk/53/53/5353e75c94b4ef0710490e82ab9a20e9db8bc98175c0ef46152acae293a248c0.jpg)
 
 [Scute Mob](https://web.archive.org/web/20151005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scute+Mob) | Art by [Zoltan Boros & Gabor Szikszai](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zoltan+Boros+%26+Gabor+Szikszai%22%5d)
 
@@ -110,7 +110,7 @@ Eventually it became time to start the design of the block. Bill pulled me into 
 
 Bill had given me a very fair deal. I had two months to put up or shut up. I had basically taken all my internal political capital and shoved it into the middle of the table. I was all in. And all of this was based on my gut.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ZEN_Expedition-Map.jpg)
+![](https://i.ormos.uk/8e/01/8e015fe398286e97f4e2aae1603a93d8980a2ec707e7d1f3999cb3cb50a4e56d.jpg)
 
 [Expedition Map](https://web.archive.org/web/20151005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Expedition+Map) | Art by [Franz Vohwinkel](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Franz+Vohwinkel%22%5d)
 
@@ -132,7 +132,7 @@ We then tried a kicker variant where the land drop didn't make it cheaper but in
 
 We tried mechanics that just went on lands. We tried mechanics that counted lands. We tried mechanics that sacrificed lands. We spent the first six weeks of design trying 40 different land mechanics. And every one, for some reason or another, wasn't working.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ZEN_Vines-of-the-Vastwood.jpg)
+![](https://i.ormos.uk/7a/c3/7ac3f728bab26f8093abdfb9e297abf7e2bd35c4dbc216dd00ae8c2055f6b385.jpg)
 
 [Vines of Vastwood](https://web.archive.org/web/20151005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vines+of+Vastwood) | Art by [Christopher Moeller](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Christopher+Moeller%22%5d)
 
@@ -152,7 +152,7 @@ I say this because I think it's important for everyone out there doing their own
 
 I don't simply understand your pain; I've experienced it myself. That day I came home during *Zendikar* design, I questioned everything. I doubted everything. I felt as if I had failed. There was moment where I was convinced that I had made a huge mistake and that maybe, just maybe, we should dispose of the whole land-focused theme.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ZEN_Burst-Lightning.jpg)
+![](https://i.ormos.uk/1c/c9/1cc9564d190176a33282f997c909daa54d99657752affef75516e1300e082328.jpg)
 
 [Burst Lightning](https://web.archive.org/web/20151005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burst+Lightning) | Art by [Vance Kovacs](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Vance+Kovacs%22%5d)
 

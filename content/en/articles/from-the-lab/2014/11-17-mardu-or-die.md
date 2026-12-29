@@ -76,7 +76,7 @@ render_recovery:
 ---
 What's up, guys? Come on in, have a seat, grab some grub. You'll need the energy, because today we're running with the Mardu Horde. This clan reveres the speed of dragons, so we gotta go fast if we want to keep up. I've learned a lot from these guys, and if you hurry, I might have time to share a few new ideas with you on the way.
 
-![](http://media.wizards.com/2014/images/daily/cardart_marduascendancy.jpg)
+![](https://i.ormos.uk/54/26/542607b1439699add3c1d20cc6b44fa5fb8f7c2eb0b4e22350058fa3b5110e17.jpg)
 
 [Mardu Ascendancy](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Ascendancy) | Art by [Jason Chan](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Jason%20Chan%22])
 

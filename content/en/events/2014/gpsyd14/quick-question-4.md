@@ -54,15 +54,15 @@ render_recovery: []
 ---
 **What was the best card in your *Magic 2015* sealed deck on Day 1?** 
 
-![](http://media.wizards.com/2014/events/gpsyd14/02_QQ_HuangHaoShan.jpg)
+![](https://i.ormos.uk/5d/be/5dbeedb9e428ca58fdaabc6835189bdec2161c6c8cf9d6eedf8a947c6893d44b.jpg)
 
 ***Huang Hao-Shan:** "[Soul of Theros](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Theros) won so many games, it's just so good."* 
 
-![](http://media.wizards.com/2014/events/gpsyd14/02_QQ_SohWengHeng.jpg)
+![](https://i.ormos.uk/d5/f5/d5f5b0974a4fbfd46d7c85345ce9c496945754fa07b3270a41e737c5ff02c0e4.jpg)
 
 ***Soh Weng Heng:** "I had 3 [Covenant of Blood](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Covenant+of+Blood). They allowed me to buy back damage lost in the early game."* 
 
-![](http://media.wizards.com/2014/events/gpsyd14/02_QQ_AnthonyHallett.jpg)
+![](https://i.ormos.uk/8b/21/8b21953971b3fe447dc34afbbbf30a96c73d36844871ba9495ea667485b7df82.jpg)
 
 ***Anthony "Ranggor" Hallett:** "[Generator Servant](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Generator+Servant). Won the day so many times with [Elvish Mystic](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) to bring out a turn four [Siege Dragon](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Dragon)."* 
 
@@ -70,11 +70,11 @@ render_recovery: []
 
 ***Maitland Cameron:** "Triple [Triplicate Spirits](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triplicate+Spirits)."* 
 
-![](http://media.wizards.com/2014/events/gpsyd14/02_QQ_ParkJunYoung.jpg)
+![](https://i.ormos.uk/47/eb/47eb4c88c9f797f40c4ceead4fbba4b2700eec76638d383fc056792722005449.jpg)
 
 ***Park Jun Young:** "[Spirit Bonds](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+Bonds). Even though I also had [Avacyn, Guardian Angel](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%2C+Guardian+Angel) and [Soul of Theros](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+of+Theros) in my deck, [Spirit Bonds](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+Bonds) did most of the work with my 2-drops."* 
 
-![](http://media.wizards.com/2014/events/gpsyd14/02_QQ_MattGriffin.jpg)
+![](https://i.ormos.uk/84/c0/84c0f22091b6afab36971d6628add8eb92febec4cad7b18d2836c384425c4958.jpg)
 
 ***Matt Griffin:** "[Reclamation Sage](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reclamation+Sage). Took down seven rares by itself, including [Spirit Bonds](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+Bonds) and [Scuttling Doom Engine](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scuttling+Doom+Engine)."* 
 

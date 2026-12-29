@@ -72,7 +72,7 @@ To solve this, we try to offer a balanced spread of formats to cover as many pla
 
 We group our main formats around two axes: tabletop/digital and rotating/nonrotating:
 
-![Chart showing tabletop and digital formats grouped into rotating (Standard, Alchemy, and Brawl) and nonrotating (Explorer, Historic, and Historic Brawl)](https://media.wizards.com/2023/images/daily/chart_format_groupings.jpg) 
+![Chart showing tabletop and digital formats grouped into rotating (Standard, Alchemy, and Brawl) and nonrotating (Explorer, Historic, and Historic Brawl)](https://i.ormos.uk/c4/02/c4027fde43351168e03dfea6d285541333d42229232145e24c8bb39db1236f31.jpg)
 
 (Brawl doesn't quite fit on these axes, and I'll talk about it more below.)
 
@@ -88,7 +88,7 @@ We will continue to maintain tabletop formats, because we know that authenticity
 
 Here is a sample of play distribution among *MTG Arena*'s main formats for a recent month. This only looks at non-event play, so the combined ranked and play queues, including both Best-of-One and Best-of-Three.
 
-![Queue play by formats chart showing Standard, Historic, Brawl, Alchemy, and Explorer formats](https://media.wizards.com/2023/images/daily/chart_queue_play_formats_6rebrokutroc.jpg) 
+![Queue play by formats chart showing Standard, Historic, Brawl, Alchemy, and Explorer formats](https://i.ormos.uk/82/7b/827ba360b47305a32e7ed772332049020ce889cc80a0c2667b7f8b553134babc.jpg)
 
 This shows a healthy distribution that may look a bit different from what you experience during your own play, when talking with friends, or when reading online. Because every individual has their own taste, and every community has its own leanings, this can be expected. The important thing to remember is that everyone is right about what they prefer, and our job on *MTG Arena* is to provide the best experience for as many players as we can. We balance our efforts across the whole player-base, which means we end up spending more time and resources on the parts of the game that impact more players. We love the wide variety of ways *Magic* gets played, and we want to support that variety as much as we can, but we cannot tackle everything all at once.
 

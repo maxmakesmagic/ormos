@@ -73,7 +73,7 @@ Duke was playing a favorite from late last season, Temur Energy, which had retai
 
 Chew was on the breakout deck of the tournament, a new build of Blue-Black Control that uses [Search for Azcanta](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Azcanta) to generate most of its card advantage. It answers all of its opponent's threats with as much removal and counter-magic as it can manage while still leaving room for a few [Torrential Gearhulk](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk)s and Scarab Gods to actually finish games with.
 
-![](https://media.wizards.com/2017/events/2017WC/r14_chew_duke.jpg)  
+![](https://i.ormos.uk/52/fd/52fd76a4ebb69ea071ab43295a86c352fa00ebd53d5d43476ff2c9960d2d3b0c.jpg)\
 *While Kelvin Chew had a shot at Top 4 even with a loss, Reid Duke needed a win in order to even have a shot on tiebreakers.*
 
 # The Games
@@ -84,7 +84,7 @@ While Duke was having a hard time establishing a board to put any pressure on Ch
 
 Then, on turn seven, Chew played a [Search for Azcanta](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Azcanta), the legendary enchantment that serves as a card drawing engine for this new version of control. Chew wasn't pressuring Duke's life total, but he was pressuring him to win the game before Chew's card advantage engine could take over.
 
-![](https://media.wizards.com/2017/events/2017WC/r14_chew.jpg)  
+![](https://i.ormos.uk/b5/92/b592c72f86c5d8428af2e1741f694c9dc18a4f2f08798484bf93f4efec7eb47f.jpg)\
 *Chew dispatched two out of the three members of the Peach Garden Oath in Swiss rounds. Would he be able to take down the third?*
 
 Then Duke cast an [Essence Scatter](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter) on Chew's first [Torrential Gearhulk](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk), which Chew was attempting to use to counter a [Rogue Refiner](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rogue+Refiner). Chew's next [Torrential Gearhulk](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk), also in response to a [Rogue Refiner](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rogue+Refiner), was met with a [Commit // Memory](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commit+%2F%2F+Memory), which put it second from the top in his library. Not only did it stop Chew from countering his [Rogue Refiner](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rogue+Refiner), but it also meant that if Chew wanted to activate [Azcanta, the Sunken Ruin](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azcanta%2C+the+Sunken+Ruin) to start looking for more answers, he'd have to put the Gearhulk on the bottom of his deck.
@@ -93,7 +93,7 @@ With that play, Duke had seven power in creatures on the board, and they were st
 
 Chew and Duke both started the game with mulligans. Duke kept his six-card hand, while Chew went to five cards before he found a satisfying opener. Chew's land drops stopped after the third one, and Duke cast a [Chandra, Torch of Defiance](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Torch+of+Defiance) on turn four. It stuck, and immediately starting ticking up.
 
-![](https://media.wizards.com/2017/events/2017WC/r14_duke.jpg)  
+![](https://i.ormos.uk/08/a9/08a93644160935e1868bdf5f9c74427b64086eacdd14ce5cef060d0a1829ae25.jpg)\
 *Duke kept his composure, focusing on his match play in hopes of a return to Sunday.*
 
 While Chew valiantly tried to answer all of Duke's threats with his dwindling resources, he could never quite get his feet under him. While he [Essence Scatter](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter)ed a [Bristling Hydra](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bristling+Hydra) and cast a [Vraska's Contempt](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vraska%27s+Contempt) on the Chandra before Duke could use her ultimate, pair of [Glorybringer](https://web.archive.org/web/20171007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorybringer)s from Duke sealed Chew's fate, and this time he extended his hand.

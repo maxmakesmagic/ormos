@@ -74,7 +74,7 @@ render_recovery: []
 
 * * *
 
-![Art by Anna Steinbauer](http://media.wizards.com/2017/images/daily/c4rd4r7_HUNrMG1cAa.jpg)
+![Art by Anna Steinbauer](https://i.ormos.uk/2f/eb/2feb8c490845136019b462aa8cd4432b00e009eba4fb23b7b31298cf2681feef.jpg)
 
 Art by [Anna Steinbauer](https://web.archive.org/web/20170913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Anna+Steinbauer%22%5d)
 
@@ -216,7 +216,7 @@ Huatli smiled, held out a steady hand, and lowered her palm with practiced ease.
 
 *Just like you practiced. You can do this.*
 
-![Art by Anthony Palumbo](http://media.wizards.com/2017/images/daily/c4rd4r7_cVgn9CknmY.jpg)
+![Art by Anthony Palumbo](https://i.ormos.uk/90/fd/90fdc9438959f4ef7a2fdaf8508e2f237c32f5866fb2e185b413911bcb573ad7.jpg)
 
 Art by [Anthony Palumbo](https://web.archive.org/web/20170913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Anthony+Palumbo%22%5d)
 
@@ -324,7 +324,7 @@ Scouts reported that a Brazen Coalition ship had appeared just off the coast. Hu
 
 Flowers towered overhead, and packs of long-necked dinosaurs parted as the two warriors passed on their clawfoot mounts.
 
-![Art by Zack Stella](http://media.wizards.com/2017/images/daily/c4rd4r7_rVIrFebWWG.jpg)
+![Art by Zack Stella](https://i.ormos.uk/29/b9/29b9eefcefe31920aa7e31f6b3e847f04a1cba0edde38e690f686074ee800287.jpg)
 
 Art by [Zack Stella](https://web.archive.org/web/20170913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zack+Stella%22%5d)
 
@@ -374,7 +374,7 @@ The source of the chains came into view, and Huatli gasped with fear.
 
 Emerging from behind a tree was an immensely tall monster.
 
-![Art by Svetlin Velinov](http://media.wizards.com/2017/images/daily/c4rd4r7_weXjTsUDCD.jpg)
+![Art by Svetlin Velinov](https://i.ormos.uk/3c/d1/3cd16de4d7dacaa9799635687ba2cc1ba8692c10dc81f78cc07e71fcee29c32b.jpg)
 
 Art by [Svetlin Velinov](https://web.archive.org/web/20170913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Svetlin+Velinov%22%5d)
 
@@ -442,7 +442,7 @@ Her vision burst into a miasma of color and light, sound rushed through her ears
 
 It was a city that shone with the warmth of gold.
 
-![Art by Adam Paquette](http://media.wizards.com/2017/images/daily/bookart_KLD_Lg.jpg)
+![Art by Adam Paquette](https://i.ormos.uk/67/c4/67c4c19c069cb52bea2926952c97e1b010b0758aed1afbba502fa03e7deccc8d.jpg)
 
 Art by [Adam Paquette](https://web.archive.org/web/20170913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Adam+Paquette%22%5d)
 
@@ -680,7 +680,7 @@ She was a warrior, and she was an orator.
 
 And now she was an *explorer*.
 
-![Art by Tyler Jacobson](http://media.wizards.com/2017/images/daily/c4rd4r7_WMe31Ki9R6.jpg)
+![Art by Tyler Jacobson](https://i.ormos.uk/d4/b6/d4b6aac467bb6878bfd2c18e32a6e48e24247b0266454da2cecfc3d6ad0731e1.jpg)
 
 Art by [Tyler Jacobson](https://web.archive.org/web/20170913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler+Jacobson%22%5d)
 

@@ -77,7 +77,7 @@ render_recovery:
 ---
 Mana is a tricky thing. When do you have enough? Is there ever too much? The answers to these questions depend on the deck you're playing, but more and more, I'm finding the answer to my question is:
 
-![](http://media.wizards.com/2015/images/daily/SF20150630_MoarMana.jpg)
+![](https://i.ormos.uk/82/60/82604c0e873d9839304adb7ed9d49cf78660a74e32ca250426804f19e2d433ee.jpg)
 
 Between Titans and Primordials, Dragons and Eldrazi, I always seem to want more mana. Even less expensive cards' repeatable effects demand more mana. While I can increase the number of lands in my decks, that is already reaching a breaking point. I want more than one land per turn so I don't have to wait until the seventh or eighth turn to cast my fun cards, and I don't want to have to make my decks more than 50% land to ensure the odds of drawing eight lands in the first eight turns are in my favor. This means ramp.
 
@@ -95,11 +95,11 @@ So let's break down this card a bit and see what it is really doing.
 
 Your average deck is about 40% land. If you pay six mana for Animist's Awakening, you are likely to see two lands in the five cards you reveal. Are you willing to pay six mana to find the next two lands in your deck? Admittedly, there is a chance you will find more, but there is also a chance you will find less. Six mana is a lot to pay for only two lands, especially when those lands are not necessarily the ones you want.
 
-![](http://media.wizards.com/2015/images/daily/SF20150630_6For2.png)
+![](https://i.ormos.uk/fb/9d/fb9d1d66ff0a2ce00d848d0c0ad28052e1f96c747c568149c6cdb5c2f914f104.png)
 
 The key to Animist's Awakening lies in spell mastery. If you have the two sorceries and/or instants, the lands get untapped. This means that the six mana to get the land was in fact only four mana. This becomes a much better deal! This doesn't even consider the lands you are getting. When you put a *Theros* Temple onto the battlefield, not only does it scry, but it would get untapped. The same is true of all the "enters the battlefield tapped" lands. The Ravnica shock lands become as good as dual lands, and the *Tarkir* lifegain lands are even better! [Azorius Chancery](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Chancery) still demands that a land return to your hand, but you'll be able to tap it for two immediately! This can be a real boon!
 
-![](http://media.wizards.com/2015/images/daily/SF20150630_4For2.png)
+![](https://i.ormos.uk/ed/50/ed50048d4d469d1a3c6d77bf639d1576df460eff4ad62805d16586bf9ca59ada.png)
 
 It may seem like I'm getting ahead of myself here, but spell mastery just isn't that difficult. If you are running Animist's Awakening, you are likely running another ramp spell to get yourself to a spot where casting Animist's Awakening can shine. Between that sorcery spell and another spell to: kill a creature, keep a creature alive, or just cause general mayhem, getting two sorceries and/or instants in your graveyard just isn't that difficult.
 
@@ -115,7 +115,7 @@ The second limitation lies with the unknown. How many lands will you get? You ca
 
 So to minimize the limitations and make Animist's Awakening even more amazing, you need to know what's on top of your library. My go-to card in situations like this is [Sensei's Divining Top](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top), but pretty much any card that gives you a look at the cards coming your way will work here. You'll know exactly what you are getting and whether casting Animist's Awakening makes sense. Of course, if there was a way to set up the next handful of cards in your library, it would be golden. If there was a way to stack the top of your library with lands, so Animist's Awakening would find you a big pile of lands, you'd likely be unstoppable.
 
-![](http://media.wizards.com/2015/images/daily/SF20150630_SC.jpg)
+![](https://i.ormos.uk/60/43/604364ebd950684956dd41c21c7fbe2872f842eef4524ca7e41d199dc5615fe2.jpg)
 
 [Scouting Trek](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scouting+Trek) | Art by [Stephanie Law](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Stephanie%20Law%22%5d)
 
@@ -127,7 +127,7 @@ So to minimize the limitations and make Animist's Awakening even more amazing, y
 
 Something else Animist's Awakening does is put several lands on to the battlefield all at once. When you drop [Valakut, the Molten Pinnacle](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle) and a few Mountains all at once, it can be a surprising amount of damage. A [Scouting Trek](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scouting+Trek) that finds five Mountains with a Valakut already on the battlefield can be a stress-inducing nightmare for the opponents who can see what is about to happen. Having several lands hit the battlefield all at once creates plenty of triggers.
 
-![](http://media.wizards.com/2015/images/daily/SF20150630_Avenger.jpg)
+![](https://i.ormos.uk/73/96/7396aa49025799e1913bd07b76a6481017cb150069c019d936ac8a8f1cbb72f8.jpg)
 
 [Avenger of Zendikar](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avenger+of+Zendikar) | Art by [Zoltan Boros & Gabor Szikszai](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zoltan%20Boros%20&%20Gabor%20Szikszai%22%5d)
 
@@ -184,7 +184,7 @@ Whether you are using Animist's Awakening to get the Avenger onto the battlefiel
 
 The [Artisan's Sorrow](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artisan%27s+Sorrow) exiles annoying artifacts and enchantments in the early game, then sits in your graveyard waiting to bring your spell mastery count to where it needs to be. Getting all the lands untapped makes Animist's Awakening so much cheaper and lets you cast other threats, or at least threaten them, on the turn you play it.
 
-![](http://media.wizards.com/2015/images/daily/SF20150630_trdyfugnmhdsu6y5t76ygfhsiudf.jpg)
+![](https://i.ormos.uk/6a/3f/6a3f628a828ef8ec005274b067ff056cdcfe4c4006dc57155e746a32a4e6f039.jpg)
 
 Animist’s Awakening | Art by [Chris Rahn](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris%20Rahn%22%5d)
 

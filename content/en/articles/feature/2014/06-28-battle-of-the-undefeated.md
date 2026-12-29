@@ -63,7 +63,7 @@ render_recovery: []
 ---
 The last exciting round of the day saw eight players duel for the perfect record of 9-0. And to see the players, and decks, that have come this far is always a pleasure. Would it be a battle of rares? Had someone opened an insane Red/White aggressive deck capable of crazy fast starts? And who would leave the site with the biggest smiles on their faces? We were soon to find out.
 
-![](http://media.wizards.com/2014/events/gpmil14/Top-tables.jpg)
+![](https://i.ormos.uk/9f/55/9f552cba27bc964d38507d819348e7ccb3111a290b1795371ed040d47951d260.jpg)
 
  
 
@@ -77,7 +77,7 @@ Magnusson took the first game with early removal for Hornansky's assorted creatu
 
 In Game Two Hornansky was first out with [Deathbellow Raider](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathbellow+Raider)s and [Sigiled Skink](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigiled+Skink). But Magnusson's defense of [Grim Guardian](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Guardian) and [Great Hart](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Great+Hart) matched up strongly against them. Once the board was stabilized Magnusson once again took it to the air with Ornitarch. It looked like Hornansky had the trump though in [Stormbreath Dragon](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon), but Magnusson was quick the kill it with [Nightmarish End](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightmarish+End), leaving plenty of room for puns about how his opponent met his end.
 
-![](http://media.wizards.com/2014/events/gpmil14/Magnusson.jpg)
+![](https://i.ormos.uk/40/97/4097c5f0d705c2d1fa1bcc08778dc3e48c0617b9e170b82c82b8bfb08a8ef7b5.jpg)
 
  
 
@@ -99,7 +99,7 @@ The battle of Italy and France was all about one card – [Arbor Colossus](https
 
 Lucas Blohon (Red/White) vs. Flavio Koepfli (Red/Green)
 
-![](http://media.wizards.com/2014/events/gpmil14/Blohon-game.jpg)
+![](https://i.ormos.uk/92/38/9238d66eb4cbb0c827e8c857dddf3b24496e8e65fb173d8ddea2d1652607cd97.jpg)
 
  
 
@@ -111,7 +111,7 @@ Lucas Blohon was looking to take the lead with his Red/White aggressive deck, cu
 
 Robbin Boer (Red/White) vs. Sergey V Ryaboshuk (Green/White)
 
-![](http://media.wizards.com/2014/events/gpmil14/Ryaboshuk.jpg)
+![](https://i.ormos.uk/40/fb/40fbddf6e8c567a1e59cceae89f63b36de5bfb3e851b974d6aa69e51d7e1f4a2.jpg)
 
  
 

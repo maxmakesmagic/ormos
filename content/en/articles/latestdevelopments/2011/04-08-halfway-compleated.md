@@ -105,7 +105,7 @@ render_recovery:
 ---
 Much of the effort in *Mirrodin Besieged* development went toward making the Mirran and Phyrexian halves of the set feel cohesive as units but distinctly different from each other. I have [written in this space](/en/articles/latestdevelopments/2011/02-25-mirran-meddling) about one of the ways we did that, which was to have separate teams attack each half of the file. Although I led the Mirran side of that effort, we were all cognizant of what made each side distinctive, and we spent plenty of time as a larger team talking about how to make the Phyrexian cards pop in colors that weren't traditionally Phyrexian. Today, I'll talk about some Phyrexian cards from *Mirrodin Besieged* that show the sort of things we were thinking about at the time.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld137_card01a.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld137_card01b.jpg)
+![](https://i.ormos.uk/1e/92/1e92e76e7cba4377a30a1857455a1f8749609e1c6b42842348e090a6595392eb.jpg) ![](https://i.ormos.uk/1f/d2/1fd2a26da80569850e3a8c86f73c9f047f93db841b890ecbd5bfe412de18b081.jpg)
 
 I've been on all three set development teams that *Mirrodin Besieged* lead developer Erik Lauer has led, and during that time I've learned a lot about what he likes in **Magic**. Erik enjoys Limited more when the games have the potential to go long, which is why you find cards like Horned Turtle, Siege Mastodon, and Armored Cancrix in his sets. Expensive cards like Stormtide Leviathan, Ancient Hellkite, and Praetor's Counsel don't always have time to shine, but if you get one of them early, Erik prefers that you be able to find enough defensive creatures that you can build for them. In my head, Priests of Norn is a spiritual successor to those defensive creatures.
 
@@ -113,7 +113,7 @@ Despite serving a fairly common role, this card is a pretty strange overall pack
 
 On a side note, I enjoy the meta-implications of a Phyrexian card with infect sneaking its way into otherwise non-infect decks, which is something this card does for me frequently. What is this doing here? Oh, don't mind it. It'll just take over everything in a month or two. In the meantime, maybe you shouldn't attack with that 3/3 guy. Everything will be just fine....
 
-![](http://media.wizards.com/images/magic/daily/ld/ld137_card02a.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld137_card02b.jpg)
+![](https://i.ormos.uk/5d/d8/5dd8c8f8ba6f547fd09af90b33b102f72da5fe40d3012bccb826d61ed25280b4.jpg) ![](https://i.ormos.uk/8f/1b/8f1b759cd8977abe4a88f017bb59d4cb9cdb6a3548485c4aebf2630a1ccfa1db.jpg)
 
 > AF 3/19: "I'll save you, Ball Lightning!"  
 >  BL 3/19: no thanks, I'm good
@@ -122,12 +122,12 @@ White is quite happy to save creatures from death. So is Phyrexia, but with the 
 
 I've seen many less experienced players trip over this card. Regenerating one's own creatures is good, but I want to put -1/-1 counters on my opponent's creatures. The actual rules function of this card is crystal clear, but the actual purpose of the card is not. We don't often make cards that can be used on two axes that are so different, and that leaves behind a negative for you if you use it on your own creature, but the bizarreness of the overall package is what made it work for a white Phyrexian card for us. I'm glad that we were willing to suspend the convention for this card.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld137_card03a.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld137_card03b.jpg)
+![](https://i.ormos.uk/50/00/50003cd9a2a973b3bb671d7409973f25b0709faafb9a1dc738f822cb0a379e4f.jpg) ![](https://i.ormos.uk/32/6b/326bd7ba48be084c086f0fb1d527d470e082aef48a82abbef727960cf66b497c.jpg)
 
 Here's a third example of a white card that is just slightly off kilter. It's completely within scope for white to punish attacking creatures, but it doesn't normally do so to multiple creatures, and it almost never does it with -1/-1 counters. This is one of the less bizarre-feeling white Phyrexian cards, but it is still well within reach for me.
 
   
- ![](http://media.wizards.com/images/magic/daily/ld/ld137_card04a.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld137_card04b.jpg)
+ ![](https://i.ormos.uk/9e/63/9e6335990bbadf0d6bf02fa15d4e205d3ad14ba6c015036e6c0eae339e71e56c.jpg) ![](https://i.ormos.uk/02/38/02385b4cb51146413dc3dd743ef93b411dab03352dbf3d159dca35db8e5935cb.jpg)
 
 White normally gets Wrath effects, so it took a little work to find a way to twist a card like that into a Phyrexian bent. Happily, the Phyrexian mini-team found a way. You can tell that they succeeded in their twist by how much everyone in the comments reacted that it felt borderline non-white.
 
@@ -142,7 +142,7 @@ White normally gets Wrath effects, so it took a little work to find a way to twi
 >  MR (3/25/10): I like cards like this for white Phyrexian. It's white but it's not something we'd normally do in white.  
 >  ZH 4/5: I like this card, but Elspeth/This/\[CENSORED\] is a whole lot of Wraths. We just need to be on the lookout for lots of similar effects.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld137_whiteHorror.jpg) 
+![](https://i.ormos.uk/06/ec/06ec68e49c7d49a5d60b41be24dadb7ee45077569419ac5748cdff89758d5675.jpg)
 
   
 
@@ -150,7 +150,7 @@ The comment from intelligent and handsome DailyMTG editor Kelly Digges concisely
 
 As a final note, \[CENSORED\] is not Black Sun's Zenith. If you keep your eyes open for it, I'll bet you recognize it when it shows up.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld137_card05a.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld137_card05b.jpg)
+![](https://i.ormos.uk/e7/d0/e7d0a35feee45d00ce247cf01c4868a3cdf505c812e490faf7937f9a4a4a8c8f.jpg) ![](https://i.ormos.uk/df/15/df1518719d325830dc75a925e775d338bc234a80a8eb93f866a744ebe42c3bfd.jpg)
 
 This card's drawback used to only affect its controller. When that was true, it had a bigger body, and it cost less. Then, this exchange happened.
 
@@ -159,7 +159,7 @@ This card's drawback used to only affect its controller. When that was true, it 
 
 I adore this as a Phyrexian card, but not for the same reasons as Mark. It's easy to convince myself while drafting and building that this card's death trigger is a break-even for me and my opponent, but in reality my blue decks usually prefer to play for the long game. I want to play all my lands, not have to save one to discard to this guy. But I guess this is what I get for signing a Phyrexian to my team. Thankfully, his 3/2 flying body is more than worth the occasional mutual discard.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld137_card06a.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld137_card06b.jpg)
+![](https://i.ormos.uk/31/6f/316f3ca718b5456846f306c25936e85834a5e657ef2dd02af35810e460b9b2a4.jpg) ![](https://i.ormos.uk/62/93/629399fbe5e07deb2827b549ec97a1de9b2dd655d3f44cfc1c307d890e9afa07.jpg)
 
 > EVL 3/10: New card from Phyrexian Team  
 >  ZH 3/11: OBEY YOUR nah just kidding.  
@@ -174,7 +174,7 @@ Erik is a huge fan of thrash metal, so he named this card "Master of Puppets" wh
 
 And here we get another potentially tense card, although not to the same degree as Gore Vassal. Here, it's easy to imagine myself only tapping my opponent's creatures with it. However, the "or untap" addition adds the ability to untap something as an onboard trick to block. Doing that, of course, does not come without a cost. I think it's not an unreasonable idea that putting some Phyrexians on your team should make one a little squeamish, and I don't mind a Phyrexian card or two putting a player to some mildly unappealing choices.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld137_card07a.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld137_card07b.jpg)
+![](https://i.ormos.uk/d8/66/d866cdc4d5232edcdcd7f31ff6db862fb9f4677ee0ae285853e39c683e52f748.jpg) ![](https://i.ormos.uk/19/ee/19ee7436f84a56bfb77fde54071b1319e350a81fb244d8e172d83f02e030b3b3.jpg)
 
 Phyrexia is all about stealing stuff. Blue is all about stealing stuff. Phyrexia is also all about infect. Could this card have been any more obvious? No, but there was a problem...
 
@@ -185,17 +185,17 @@ Phyrexia is all about stealing stuff. Blue is all about stealing stuff. Phyrexia
 
 As noted here, stealing things is so Phyrexian that we had to be careful to leave room for more of it to be made. In the end, we chose to make this card anyway because of how effective an instrument it was for getting the Mirran-Phyrexian conflict across.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld137_card08a.jpg) ![](http://media.wizards.com/images/magic/daily/ld/ld137_card08b.jpg)
+![](https://i.ormos.uk/5d/34/5d3438bdc364287633f027136e0e4890a1919bfab619b84e32d6c8e856070d0a.jpg) ![](https://i.ormos.uk/7d/38/7d38f64b51b27197437912ce4efed471c3145e74a5011f7d649034abcb3b8776.jpg)
 
 Consecrated Sphinx is kind of just a big flying dude. However, I also find him to be one of the most violating-feeling creatures we've made in quite a long time. "That's a nice draw step you've got there. I think I'll have it too. And I'll make it better." Drawing my card is normally one of my favorite parts of my turn, but when my opponent gets to draw two at the same time, that stops being true. Taking away innocent pleasures feels like a very Phyrexian thing to do, so this card works for me.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld137_cardHeader.jpg) 
+![](https://i.ormos.uk/d4/77/d4776defec9f7102c7034b43b7ea451453fd5f2eb5906db8018eac7d469155b4.jpg)
 
   
 
 I've talked a bunch above about subtle ways that we showed what Phyrexia was about. It was also important to us that there were enough *un*subtle things going on, and there isn't much less subtle than taking famous cards from *Mirrodin* block and writing infect on them.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld137_3Cards1.jpg) 
+![](https://i.ormos.uk/63/27/6327522d29895e7649dd4fbbc11061702f400ce23b58f8c934bc450619c28ef3.jpg)
 
   
 

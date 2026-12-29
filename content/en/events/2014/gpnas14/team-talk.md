@@ -58,7 +58,7 @@ During this time, the only sounds in the tournament room are the booming voice o
 
 "We're going to take the full sixty minutes to build," were the only words out of No. 4 Reid Duke when reached to say a few words about the building process. His Grand Prix Portland champion team of (1) Owen Turtenwald and (9) William Jensen sat, quietly discussing their build.
 
-![](http://media.wizards.com/2014/events/gpnas14/WIlliam%20Jensen,%20Reid%20Duke,%20Owen%20Turtenwald.jpg)
+![](https://i.ormos.uk/a2/20/a220cf59acc9bd29fbe0cc8f8c03e385ea0d2162fd8b35033643eb1b600ffccf.jpg)
 
 *William Jensen, Reid Duke, Owen Turtenwald* 
 
@@ -68,7 +68,7 @@ Because of this extraordinary silence, the best way to get the feel of the room 
 
 (18) Tom Martell, (20) Shahar Shenhar, and Pro Tour Hall of Fame member Paulo Vitor Damo da Rosa make up one of the more favored teams in the room. They were incessantly going back and forth on builds, sometimes even no-verbally communicating.
 
-![](http://media.wizards.com/2014/events/gpnas14/Shahar%20Shenhar,%20Tom%20Martell,%20Paulo%20Vitor%20Damo%20da%20Rosa.jpg)
+![](https://i.ormos.uk/f4/c0/f4c04519a5e6ed553c79993cf3790746bbba8f14a0f454255374db7c94f37c75.jpg)
 
 *Shahar Shenhar, Tom Martell, Paulo Vitor Damo da Rosa* 
 
@@ -92,7 +92,7 @@ Wescoe said, "We have a good Temur deck, it's just a matter of how many cards we
 
 Another constant is the lands. As Josh Cho told me later, "My deck would be completely unplayable without the lands." His teammate Gerry Thompson nodded his head vigorously in assent. Some teams go so far as to lay out the multi-colored cards and the lands together, and start building their decks from there. Sam Black, Gaudenis Vidugiris, and Matt Severa set about building one step further. One player was looking at all the lands, and another at all the multi-colored cards.
 
-![](http://media.wizards.com/2014/events/gpnas14/Gaudenis%20Vidugiris,%20Matt%20Severa,%20Sam%20Black.jpg)
+![](https://i.ormos.uk/93/88/938893cb787cedd5be79b58b8d5568dea2bea92cb6b2f3bccec1c7e7f7011c93.jpg)
 
 *Gaudenis Vidugiris, Matt Severa, Sam Black* 
 

@@ -62,7 +62,7 @@ But before he could worry about Black, he had to worry about his current opponen
 
 Teammate Michael Majors said about the deck, "At least you can get some free wins." As Thompson had 3-0'ed his first draft pod, he knows how to get in the wins when he can. But starting off against Lee, who might end this weekend as the new Player of the Year, very few wins are "free."
 
-![](http://media.wizards.com/2015/events/ptori/r9_lee_thompson.jpg)  
+![](https://i.ormos.uk/6e/96/6e96496b4e12fc5f9ab55fb334926bd6f1f60fb735fbc89d218a0dcbd83b570e.jpg)\
 *Lee Shi Tian was in the thick of a very tight Player of the Year race. However, if he wanted to keep his head up in that race, he'd have to go through Pro Tour veteran Gerry Thompson.* 
 
 Lee's deck on paper looked like it was quick enough to stop Thompson's assault before flying over for the win, as his main deck [Yoked Ox](https://web.archive.org/web/20150801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yoked+Ox) might be pulling more weight than usual. But we well know that paper is not the same as reality. If Thompson got the right mix of creatures, pumps, and sneaky creature-stealers, the American could wind up the victor.
@@ -75,7 +75,7 @@ Lee started with a [Watercourser](https://web.archive.org/web/20150801000000/htt
 
 Be careful what you wish for.
 
-![](http://media.wizards.com/2015/events/ptori/r9_lee.jpg)  
+![](https://i.ormos.uk/ce/53/ce538c40120ff087d4d36a810a361e1802a2e5ea8df3ad37ad044f4cec448ca4.jpg)\
 *Lee's draft deck has solid defensives that are backed by a furious air assault.* 
 
 There were no two-drops for either player in the second game, but Thompson was the first to get aggressive. He put a [Grasp of the Hieromancer](https://web.archive.org/web/20150801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+the+Hieromancer) on his [Knight of the Pilgrim's Road](https://web.archive.org/web/20150801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Pilgrim%27s+Road) to help get it in for renown purposes. Then he followed up with a [Topan Freeblade](https://web.archive.org/web/20150801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Topan+Freeblade), and an [Ampryn Tactician](https://web.archive.org/web/20150801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ampryn+Tactician).
@@ -90,7 +90,7 @@ In the last game, Thompson kept a six-card hand and began just as his deck wants
 
 But Lee was still at a high life total. He made a [Patron of the Valiant](https://web.archive.org/web/20150801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patron+of+the+Valiant) and suited it up with [Knightly Valor](https://web.archive.org/web/20150801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knightly+Valor) successive turns. He likely thought he was in the clear, but Thompson had some tricks up his sleeve.
 
-![](http://media.wizards.com/2015/events/ptori/r9_thompson.jpg)  
+![](https://i.ormos.uk/e1/2e/e12efbc44c675197e8a356a9bb16a500ed0e119484a8899f4f1b9ef35c4c8cfd.jpg)\
 *Thompson rarely isn't found without tricks if he's got cards in hand.* 
 
 After adding a [Prickleboar](https://web.archive.org/web/20150801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prickleboar), then stealing the knight token from the Aura with an [Enthralling Victor](https://web.archive.org/web/20150801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enthralling+Victor), Lee lost 9 life and the life totals became 7-10 in the American's favor. All Thompson needed was one more push, and he could successfully race this vigilant, 6/6 flyer.

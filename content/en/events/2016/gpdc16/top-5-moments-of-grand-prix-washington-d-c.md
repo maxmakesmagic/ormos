@@ -54,7 +54,7 @@ render_recovery: []
 ---
 **5\. Scottsdale Foundation’s Meteoric Crash to Earth**
 
-**![](http://media.wizards.com/2016/events/gpdc16/moments_reitzl.jpg)**
+**![](https://i.ormos.uk/88/e2/88e233f2ea8b810902a34d26c97019bc32107e4f57b5139a68508f0edeafbe33.jpg)**
 
 Things were all but sewn up for one of the best Teams in the game—Scottsdale Foundation. After ten rounds, Matt Sperling, Dave Williams and Paul Rietzl were on top of the world. The only undefeated team. 10-0.
 
@@ -76,7 +76,7 @@ Don’t worry—the boys will be back. And they’ll be bringing their A game to
 
 **4\. The Brothers** **Kiefer Sorting Their Affairs**
 
-**![](http://media.wizards.com/2016/events/gpdc16/moments_kiefer.jpg)**
+**![](https://i.ormos.uk/72/d2/72d2f0e6a9ff7e06a245d2011f5405c43001d5324a0176df0aebd3877aded3a8.jpg)**
 
 Team Grand Prix are often about more than the *Magic.* Nothing shows that better than the spirit of the multiple teams of parents and children or brothers and sisters competing. And [nobody exemplifies that spirit better than the Kiefer brothers Quinn, Jack and Lucas, ages 10, 13 and 15](/en/events/2016/gpdc16/the-kids-are-all-right). The trio has taken the regional tournament circuit by storm but curiously didn’t play together this weekend.
 
@@ -110,7 +110,7 @@ Eight players ranked in the Top 25 and the reigning Rookie of the Year, all comp
 
 **2\. First Grand Prix Top 16 for Pro Tour Finalist Justin Cohen**
 
-**![](http://media.wizards.com/2016/events/gpdc16/moments_cohen.jpg)**
+**![](https://i.ormos.uk/59/f1/59f18359988c46701611c16f2c80c922d0f124244ab6d907f9794e1d69129d2f.jpg)**
 
 Justin Cohen may have been under the Pro Tour Sunday lights—when he showed the world what Amulet Bloom could do at Pro Tour *Fate Reforged*—but the Grand Prix elimination rounds have eluded him. Until now!
 
@@ -120,7 +120,7 @@ With his Grand Prix Washington, D.C. win, Cohen has not only clinched his first 
 
 **1\. Mike Hron and Rich Hoaen Facing Off in the Finals**
 
-**![](http://media.wizards.com/2016/events/gpdc16/moments_hron.jpg)**
+**![](https://i.ormos.uk/39/e0/39e01490f9e37129cb72519724ed2f9873ce43b00d68c5ee8f306638cc02f893.jpg)**
 
 Before this weekend, Beijing in 2015 and Kyoto in 2013 were the last two Team Grands Prix both Rich Hoaen and Mike Hron had attended. They were on teams together at each. And as many old-school *Magic* tournament followers could guess, they won both of them.
 

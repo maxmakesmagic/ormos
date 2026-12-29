@@ -72,7 +72,7 @@ Greetings one and all! I'm Alli Medwin from the *Magic Online* design team, and 
 
 # Keyboard Shortcut to the City
 
-![Key to the City](http://media.wizards.com/2016/images/daily/cardart_KLD_Key-to-the-City.jpg)
+![Key to the City](https://i.ormos.uk/1f/75/1f75ee9fdaa2c4cd737eeaef0336b484cb3a7a803480c98f69b7dc08f95852b0.jpg)
 
 [Key to the City](https://web.archive.org/web/20160928000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Key+to+the+City) | Art by [Sean Murray](https://web.archive.org/web/20160928000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Sean+Murray%22%5d)
 
@@ -92,7 +92,7 @@ Of my fingers.
 
 Because the function keys are far away.
 
-![](http://media.wizards.com/2016/images/daily/MD20160927_F6-Explorer.jpg)
+![](https://i.ormos.uk/c3/fc/c3fccd304ae8aad7adfae45339fe21b61bc1701ba7357dbd07cef85eb1cdfaed.jpg)
 
 ...Anyway. As I said, there's no functionality loss. Here's a helpful table showing the keyboard shortcuts as they were prior to *Kaladesh* and their new defaults.
 
@@ -102,15 +102,15 @@ But you don't have to memorize this table. It's built right into the game now. T
 
 One of the other benefits of this overlay is that it makes discoverable something that hasn't always been: in the past it wasn't clear that these keyboard shortcuts exist. I've talked to lots of players who have never used the Auto-Pass mode (old F8, new 8) simply because they didn't know it existed. Now, hopefully, everyone will know and use shortcuts as they see fit.
 
-![](http://media.wizards.com/2016/images/daily/MD20160928_Overlay.jpg)
+![](https://i.ormos.uk/81/83/818388b65dfc8d33210aafa89bb67f48ea36b62227426ae44eae874c905fa53a.jpg)
 
 Once you know what you're doing, you can close the overlay with the down arrow, minimizing it to an icon in the corner. You can reopen it again if you want to. It's always there for you.
 
-![](http://media.wizards.com/2016/images/daily/MD20160927_Closed.jpg)
+![](https://i.ormos.uk/cd/2b/cd2b79a038b0749a690dc257836e2a4de449592a506bffb728ebcb2f8502e97c.jpg)
 
 And it's always accurately displaying what your current keyboard shortcuts are. As promised, your current keyboard shortcuts aren't changing, whether they were the old defaults or an old set of custom shortcuts you devised. To change the bindings for the keyboard shortcuts at any time (even mid-game!), visit the **Account Scene**, then click **Input Settings** on the left menu.
 
-![](http://media.wizards.com/2016/images/daily/MD20160927_Old.jpg)
+![](https://i.ormos.uk/3c/63/3c6399e43099718e1fb62881394f89bc39601497ff87998fc6fc0fcb651da127.jpg)
 
 As we tested several drafts of the new shortcuts, we knew when we hit the right ones because we just really didn't want to go back. The keys felt natural, comfortable, and didn't require nearly as much hand and arm movement. Give them a try, and let us know what you think.
 
@@ -136,15 +136,15 @@ When translating a card like this into *Magic Online*, though, there are user in
 
 Let's briefly walk through how the interface works, then talk about the logic. One thing to note: [Die Young](https://web.archive.org/web/20160928000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Die+Young) works exactly the same way, so everything I'm saying about [Harnessed Lightning](https://web.archive.org/web/20160928000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harnessed+Lightning) applies equally to both.
 
-![](http://media.wizards.com/2016/images/daily/MD20160928_Lightning-1.jpg)
+![](https://i.ormos.uk/71/7d/717dac3934934b25f9dab67b1a54d95de8ce88bb50f7a9a9ac0197f1c67a6200.jpg)
 
 I choose my target...
 
-![](http://media.wizards.com/2016/images/daily/MD20160928_Lightning-2.jpg)
+![](https://i.ormos.uk/ea/c7/eac789122d7789ea1aad17cb7d3ceac8a01a96fe2cbf961f8d04734add6b5594.jpg)
 
 ...wait for the spell to resolve...
 
-![](http://media.wizards.com/2016/images/daily/MD20160928_Lightning-3.jpg)
+![](https://i.ormos.uk/5d/2b/5d2bfe1d2cd2ac5e4e9d19ff1633e34d50581bbe726abaa40080d29de876a76c.jpg)
 
 ...then decide how much energy to spend using a number spinner in the prompt box. Note that the amount of energy that I have in this image shows up on my avatar. Energy is a counter on a player, after all, and so it appears in the same place that experience and poison counters show up.
 

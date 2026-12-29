@@ -48,7 +48,7 @@ After 8 rounds the 786 players in the Standard Grand Prix Richmond were cut down
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpric18-standard/GP_Richmond18_JoeStempo.JPG)
+![](https://i.ormos.uk/93/0d/930d062df30582cfddbe7e6c1e274026b4165ae1e014ffa7a3a35136545f6581.jpg)
 
 **Name:** Joe Stempo
 
@@ -74,7 +74,7 @@ After 8 rounds the 786 players in the Standard Grand Prix Richmond were cut down
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpric18-standard/GP_Richmond18_Tiu.JPG)
+![](https://i.ormos.uk/c8/15/c815daa6609488ed7762e83c1f3a899836552ee77c45ad90b6ddbad53cfd2ecc.jpg)
 
 **Name:** Oliver Tiu
 
@@ -100,7 +100,7 @@ After 8 rounds the 786 players in the Standard Grand Prix Richmond were cut down
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpric18-standard/GP_Richmond18_Sigrist.JPG)
+![](https://i.ormos.uk/87/2e/872e1671c7bd71bee6c8be443d8a0045cf774f2c33b4eed31378fab97b1c7f2d.jpg)
 
 **Name:** Mike Sigrist
 
@@ -126,7 +126,7 @@ After 8 rounds the 786 players in the Standard Grand Prix Richmond were cut down
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpric18-standard/GP_Richmond18_SethManfield.JPG)
+![](https://i.ormos.uk/55/95/55957373280c48caaac920e62e12d0302e720bac5e5b2d2df3ec2aaa47e8a9e7.jpg)
 
 **Name:** Seth Manfield
 
@@ -152,7 +152,7 @@ After 8 rounds the 786 players in the Standard Grand Prix Richmond were cut down
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpric18-standard/GP_Richmond18_JoelSodowski.JPG)
+![](https://i.ormos.uk/06/ee/06eeead9f69c348cd78e3ca698adcda1e6efb29fde9387d66fafc6c69af6e1ef.jpg)
 
 **Name:** Joel Sadowsky
 
@@ -178,7 +178,7 @@ After 8 rounds the 786 players in the Standard Grand Prix Richmond were cut down
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpric18-standard/GP_Richmond18_Torres.JPG)
+![](https://i.ormos.uk/c0/92/c092f6e0dbf157f29c3888f2cc6e914dee98b40cf1635c4cf2c97c15a61cee09.jpg)
 
 **Name:** Alfredo Torres
 
@@ -205,7 +205,7 @@ None
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpric18-standard/GP_Richmond18_AlexHon.JPG)
+![](https://i.ormos.uk/ac/5d/ac5d1a7be714baa9d329faaa1fc0c4ad74304cb61fed5517223d60de18afe278.jpg)
 
 **Name:** Alex Hon
 
@@ -231,7 +231,7 @@ None
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpric18-standard/GP_Richmond18_Ortiz.jpg)
+![](https://i.ormos.uk/7e/d9/7ed9ed563aeebd42b65625046895f96efa1da4bd95ca06baa3895d37036d2a12.jpg)
 
 **Name:** José Esteban Alvarez Ortiz
 

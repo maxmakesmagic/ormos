@@ -81,7 +81,7 @@ render_recovery:
 
 ## *Alchemy: Karlov Manor* Arrives Tomorrow!
 
-![](https://media.wizards.com/2024/images/daily/MTGMKM_ALC.jpg) 
+![](https://i.ormos.uk/bb/6a/bb6aa1f930d2be931dd3e868f877f516e907ebecd58d1efb52f317a7c1ef2a60.jpg)
 
 We have 30 new cards coming to *MTG Arena* tomorrow, March 5, with the release of *Alchemy: Karlov Manor*. These cards are legal in Alchemy, Historic, Timeless, and Brawl formats, and the set includes the new mechanic incorporate.
 
@@ -108,13 +108,13 @@ Geological Appraiser has proven it's a bit too aggressive for our current Alchem
 
 **Geological Appraiser** 
 
-*   Cost: ![3 generic mana symbol](https://media.wizards.com/2023/images/daily/3.png)![Red symbol](https://media.wizards.com/2023/images/daily/r.png)![Red symbol](https://media.wizards.com/2023/images/daily/r.png) (was ![2 generic mana symbol](https://media.wizards.com/2023/images/daily/2.png)![Red symbol](https://media.wizards.com/2023/images/daily/r.png)![Red symbol](https://media.wizards.com/2023/images/daily/r.png))
+*   Cost: ![3 generic mana symbol](https://i.ormos.uk/65/58/655854bbeb225639e72e6013f5a5eb434922473c1359ffd00441a0b1aa6794fd.png)![Red symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png)![Red symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png) (was ![2 generic mana symbol](https://i.ormos.uk/2c/fd/2cfd819d2110cfb7c7f66c532f8a30b579f53033d982b79c19fc576265194b08.png)![Red symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png)![Red symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png))
 
 * * *
 
 ## *Magic: The Gathering® – Fallout®* Cosmetics
 
-![Magic: The Gathering – Fallout cosmetics, available March 5](https://media.wizards.com/2024/images/daily/md_fallout_cosmetics.jpg) 
+![Magic: The Gathering – Fallout cosmetics, available March 5](https://i.ormos.uk/0b/47/0b4788e228c758f8247b84aa4df74266d890e5ac25502e6cb16cf0ce9af4008d.jpg)
 
 *Magic: The Gathering® – Fallout®* cosmetics are available tomorrow in the *MTG Arena* Store. Get the Bobblehead Sleeve Bundle, Full-Art Lands Bundle, and the cutest companion—Dogmeat!
 
@@ -144,7 +144,7 @@ Then, once you've assembled your Standard deck, put it through its paces on *MTG
 
 ## Daylight Saving Time Change on Sunday, March 10
 
-![Midnight Clock, art by Alexander Forssberg](https://media.wizards.com/2024/images/daily/cardart_midnight_clock_alexander_forssberg.jpg) 
+![Midnight Clock, art by Alexander Forssberg](https://i.ormos.uk/fe/50/fe50187de0e64680e37aa048cb19fc07d0ce9e501d43b6ffe4292e522b036e4b.jpg)
 
 On Sunday, March 10, the US will begin daylight saving time when clocks are set ahead one hour. Please remember to account for this shift when considering the start and end times of events and *MTG Arena* Store deals!
 
@@ -248,9 +248,9 @@ The March 2024 Ranked Season begins February 29 at 12:05 p.m. PT (UTC-08:00) and
 *   Diamond Reward: 4 *Murders at Karlov Manor* packs + 1,000 gold + Scene of the Crime card style + Assassin's Trophy card style
 *   Mythic Reward: 5 *Murders at Karlov Manor* packs + 1,000 gold + Scene of the Crime card style + Assassin's Trophy card style
 
-![Scene of the Crime card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_scene_of_the_crime.png) 
+![Scene of the Crime card style](https://i.ormos.uk/8e/b9/8eb95fb567f1006d08c27fd6f528f82de4d4c925281f73007936fc117996944f.png)
 
-![Assassin's Trophy card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_assassins_trophy.png) 
+![Assassin's Trophy card style](https://i.ormos.uk/19/03/1903de04d2bdfc1d8300470d4251ba2934ec3fb018428e8dcf095db90b76fc13.png)
 
 * * *
 

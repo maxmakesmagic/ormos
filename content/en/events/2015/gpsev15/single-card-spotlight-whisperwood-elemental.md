@@ -58,7 +58,7 @@ One of the Fate Reforged cards that has been having quite an impact on the featu
 
 The following picture says it all:
 
-![](http://media.wizards.com/2015/events/gpsev15/Whisperwood-Madness.jpg)
+![](https://i.ormos.uk/7e/45/7e45fb8b9255d2adba39019585f8b8e9833ebead4fa20851111247abde17c724.jpg)
 
 In this picture, taken when the two Spaniards faced off in a match that was [covered here](/en/events/2015/gpsev15/round-8-feature-match-javier-dominguez-vs-antonio-del-moral-leon), you can see the madness that arose when Del Moral León got out 4 [Whisperwood Elemental](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental)s while Javier Dominguez had 2 copies on the battlefield. It escalated quickly, and we nearly ran out of manifest overlay cards in the feature match area.
 

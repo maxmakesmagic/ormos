@@ -58,7 +58,7 @@ Eric Froehlich has had a year. Since last spring he's put up individual Grand Pr
 
 He hadn't, that is, until today in Atlantic City, where an underpowered Sealed pool ended his tournament early. But that's okay. One of the biggest changes Froehlich has made to fuel his rise to the top has been to keep perspective on his losses, and accept that runs of good luck are often followed by bad.
 
-![](http://media.wizards.com/2015/events/gpatc15/froehlich.jpg)  
+![](https://i.ormos.uk/b1/09/b1093ee1d42b22fc4efcf26dc52eed7d2d022d3610a5825b579fea96036eb5e2.jpg)\
 *Eric Froehlich, the new No. 1-ranked player, with a new outlook.*
 
 “It started almost exactly a year ago,” Froehlich said. After getting off to a quick 4-0 start at Pro Tour *Journey Into Nyx*, Froehlich looked well on his way to making a deep run in the tournament. But a string of losses left him at 5-3 by the end of Day 1. Following yet another tough loss on Day 2, he wrote an online post about dealing with “tilt.”

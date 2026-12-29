@@ -93,17 +93,17 @@ You'll get your first chance to attack the darkness with *Adventures in the Forg
 
 Say you've enlisted the help of your old buddy Acererak the Archlich. Once you cast him, you'll be prompted with this screen where you must make a choice and choose which dungeon to venture into:
 
-![Venture 1](https://media.wizards.com/2021/images/daily/RPMsLIHoJt.jpg)
+![Venture 1](https://i.ormos.uk/bc/1b/bc1b179f675ce09426b40ce1efeaf17ef7a621b312da3da246c95007bf733ff7.jpg)
 
 To make an investigation check, you can always zoom into one of these dungeons by hovering over it and pressing "Q" or the middle mouse button, or simply by having the card preview window open.
 
-![Venture 2](https://media.wizards.com/2021/images/daily/4gTQrPEq91.jpg)
+![Venture 2](https://i.ormos.uk/73/bc/73bc55c5691a1d1762fb442ee0b1f35d90e9bf44f85ac3eb7ef17d76827b0695.jpg)
 
 When a player is "in" a dungeon, you'll then see that dungeon on the battlefield, the same way you would see a token if a player was the monarch or if they had the city's blessing.
 
 In fact, at any time in any game, you can right click the battlefield and find "view dungeon information" in the context menu to view all three dungeons and see if a player has completed any.
 
-![Dungeon Info](https://media.wizards.com/2021/images/daily/LL6xhb0reD.jpg)
+![Dungeon Info](https://i.ormos.uk/5d/72/5d723580199c4ca006fc52878a2c0b0d51a4990ba625f9a3a8500214e09c4f91.jpg)
 
 In this picture, WotC\_DavidM has completed Tomb of Annihilation thanks to his good pal Acererak and is now currently in the Lost Mine of Phandelver in the Goblin Lair, while DEC\_Dragon hasn't completed a single dungeon! Good thing their name isn't DEC\_Dungeon . . .
 
@@ -113,15 +113,15 @@ Another thing *Adventures in the Forgotten Realms* brings to *Magic* is rolling 
 
 Any time a card asks you to roll a d20, it will be reported in the game log. You can always open the game log by clicking the chat bubble in the lower-left side of the client when you're in the duel scene to investigate what was rolled behind the scenes.
 
-![Game Log](https://media.wizards.com/2021/images/daily/Y75qqOMryS.jpg)
+![Game Log](https://i.ormos.uk/c3/99/c399abe19fac4724965df6f94c1cd6205bb31d171ad4152d18185adfbbc7f3dc.jpg)
 
 In addition, the game log will report any modifiers that would be granted to a roll and then report the final results:
 
-![Good Roll](https://media.wizards.com/2021/images/daily/irLX5x5Mb8.jpg)
+![Good Roll](https://i.ormos.uk/4b/fb/4bfb679183f92740f5c7e8bc53dadbb0c715743b9b0199294c78e36b398eaa2f.jpg)
 
 *Why do I even need modifiers when I'm this good?*
 
-![Bad Roll](https://media.wizards.com/2021/images/daily/7kz6Vv9Kau.jpg)
+![Bad Roll](https://i.ormos.uk/e1/9e/e19e91096ee925592a3e30ceb3604d3e79e4fcbc7f643cd7412cab780e68ece3.jpg)
 
 *That's rough buddy.*
 
@@ -131,11 +131,11 @@ Starting July 14 for a week, we are introducing a new way to play *Magic* on *Ma
 
 For those familiar with previous iterations of gauntlets on *Magic Online*, they are a way to play with preconstructed decks that we provide; no deck building necessary! The twist here is that as opposed to being given a deck randomly, you now get to exercise agency and choose one! For the first run of the new and improved Draft Gauntlet, your first "and only" deck-building decision will be choosing a class!
 
-![Class Draft Scene](https://media.wizards.com/2021/images/daily/tgxLN6WTIw.jpg)
+![Class Draft Scene](https://i.ormos.uk/a5/a2/a5a245278b900f770ba15c66c52e7f52cb8fb75fa3deb9deb1e34c36693f6f29.jpg)
 
 That's right, much like how choosing a class is one of the first major decisions you make in D&D, that very same decision will be made in *Magic Online*! Once you have made your single pick and drafted your chosen class, you'll be given a decklist built around the Class card from *Adventures in the Forgotten Realms*. You can always right-click each deck for a short description of that deck's strategy and your character's backstory. For example: if you choose to be a charismatic arcane caster who doesn't have to memorize specific spells each morning, you'll be presented with the sorcerer's decklist!
 
-![Sorcerer Class](https://media.wizards.com/2021/images/daily/yEg9bvk1nW.jpg)
+![Sorcerer Class](https://i.ormos.uk/a0/eb/a0ebe0b8b39438d36504faace1e682025cdb3565573233eef60a48287f8cec4c.jpg)
 
 You'll then do battle with other like-minded adventurers wielding any of these twelve core D&D classes in a league-style format. All twelve decklists and full event information will be published next Wednesday when the event goes live with a link to the decklists in the client. This is one of the ways we can leverage *Magic Online*'s larger card pool with our newest Standard sets. We're excited to have other future events using this new Draft Gauntlet technology, but for now, we are blending D&D and *Magic* even further, allowing you to simply choose your class and immediately enter combat!
 
@@ -145,13 +145,13 @@ As is tradition with each new set, we are rolling up some new characters to be a
 
 First up, we have The Adventuring Party. This tradeable avatar is included in a New Account Starter Kit or in the Deck Builder's Essentials item, which will be available in the *Magic Online* Store!
 
-![Adventuring Party](https://media.wizards.com/2021/images/daily/QqxWNpn4TY.png)
+![Adventuring Party](https://i.ormos.uk/fa/e8/fae8ae78dcf49e25ae6c50ff27d47ddb7e39677ca2a8f9d68dc8f0ffc4a274fa.png)
 
 Then we have the three prestige avatars. The prestige avatars for this set will be using the now-familiar system: you earn five points for each Competitive Trophy and one point for every Friendly Trophy. At the end of the *Adventures in the Forgotten Realms* season, if you can scrounge together at least five points, you'll receive the Ellywick Tumblestrum avatar. If you earn twenty or more points, you will receive the rare Zariel, Archduke of Avernus avatar. And finally, if you have accumulated 40 or more points, you will earn the mythic rare Grand Master of Flowers avatar! Who is definitely not a Dragon, don't worry about it.
 
 Prestige avatars are never tradeable.
 
-![Prestige Avatars](https://media.wizards.com/2021/images/daily/vqX5eTVTUf.png)
+![Prestige Avatars](https://i.ormos.uk/29/72/2972f34742a818a3f045f9f0fb61f1011d06d005004452e007805fb67d985446.png)
 
 But that's not all! Seven more . . . beings wish to join your party! You can find them in [Treasure Chests](/en/articles/magiconline/2020/07-27-magic-online-treasure-chest-information), and these avatars are tradeable. Notably, you can open a Treasure Chest avatar in your Treasure Chest. As they say, the real treasures were the Treasure Chests we opened along the way.
 
@@ -165,7 +165,7 @@ The Treasure Chest avatars for this set are:
 *   Treasure Chest
 *   Flumph
 
-![Treasure Avatars](https://media.wizards.com/2021/images/daily/RWfTpiCIsE.png)
+![Treasure Avatars](https://i.ormos.uk/53/2f/532f2a63254341a66af4a78d93db5845cfd0927816035516d1f1fb28c1670d0b.png)
 
 # Upcoming Cube Calendar
 

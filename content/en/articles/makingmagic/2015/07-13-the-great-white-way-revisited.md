@@ -91,7 +91,7 @@ At the end, as I did last time, I will give some pop culture examples of charact
 
 Let's get to it.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_PatronoftheValiant.jpg)
+![](https://i.ormos.uk/8f/07/8f07a6159ce7ed059b3bd9b1fdab1742240f6d40be481091e9f8cf90d4e2cb28.jpg)
 
 [Patron of the Valiant](https://web.archive.org/web/20150713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patron+of+the+Valiant) | Art by [Steve Argyle](https://web.archive.org/web/20150713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Steve%20Argyle%22%5d)
 
@@ -109,7 +109,7 @@ The problem with this plan is it can only succeed if everyone is working toward 
 
 White does want as many as possible to understand its motives and share them. But white realizes that in order to accomplish its larger goal, some individuals will have to be lead down the path rather than venture there of their own accord.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Grasp-of-the-Hieromancer.jpg)
+![](https://i.ormos.uk/77/7f/777fb4eb46737d85dd6cd8cfd573bb339cb9be0e3983c9786ce3ef6958b9b4dc.jpg)
 
 [Grasp of the Hieromancer](https://web.archive.org/web/20150713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+the+Hieromancer) | Art by [Igor Kieryluk](https://web.archive.org/web/20150713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Igor%20Kieryluk%22%5d)
 
@@ -127,7 +127,7 @@ The moral laws control how people think and the civil laws control how they act.
 
 I should note that white's influence can also be a bit more subtle, as it introduces the idea of a conscience. The concepts of right and wrong can be introduced in many ways from personal codes to ideals like honor or chivalry. White also makes use of things like guilt to help keep individuals in line.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ArrestRTR.jpg)
+![](https://i.ormos.uk/91/71/9171ffd77450d03938f01478ed95e9d3498308916ad192d470322cb1e0c348ba.jpg)
 
 [Arrest](https://web.archive.org/web/20150713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=253573) | Art by [Greg Staples](https://web.archive.org/web/20150713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Greg%20Staples%22%5d)
 
@@ -171,7 +171,7 @@ Here are a number of things white cares about along with why:
 > 
 > **Organization—**Structure also helps you keep track of what resources you have.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Heavy-Infantry.jpg)
+![](https://i.ormos.uk/a2/47/a24736765733688dc3a99a446cd34dd8ca90e01fb8e4e36c3f07891b1a5e325f.jpg)
 
 [Heavy Infantry](https://web.archive.org/web/20150713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heavy+Infantry) | Art by [David Gaillet](https://web.archive.org/web/20150713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22David%20Gaillet%22%5d)
 
@@ -183,7 +183,7 @@ White abhors anything which gets in the way of protecting the larger group. The 
 
 White is so obsessed with maintaining its structure that it can dwell on the tiny details. This can cause white to get agitated over what, on the surface, might appear to be a minor issue. White believes that all its rules must be followed, so it will at times treat minor infractions with the same vigor as major ones. White can also take individual losses very hard because it truly does care about the welfare of everyone.
 
-![](http://media.wizards.com/2015/images/daily/cardart_IonaShieldofEmeria.jpg)
+![](https://i.ormos.uk/b9/ad/b9adfc899f61bcd369a4d6279f124dd7fdb00a7b235dbbb6df0dd1e1f47f86f2.jpg)
 
 [Iona, Shield of Emeria](https://web.archive.org/web/20150713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iona%2C+Shield+of+Emeria) | Art by [Jason Chan](https://web.archive.org/web/20150713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason%20Chan%22%5d)
 
@@ -201,7 +201,7 @@ White looks at red and is afraid of the carelessness it enables. Red is impulsiv
 
 The tie between the white/black conflict of the group versus the individual, and the red/white conflict of chaos versus order, deals with white's preoccupation with minimizing any disruption into its greater plan. In each case, white sees its enemy as a source of danger and feels it has to proactively stop it before individuals come to harm.
 
-![](http://media.wizards.com/2015/images/daily/cardart_MirranCrusader.png)
+![](https://i.ormos.uk/4c/87/4c87278cd3dd8e80b564f7aa4814272690458039dab98356514c41363107e663.png)
 
 [Mirran Crusader](https://web.archive.org/web/20150713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirran+Crusader) | Art by [Eric Deschamps](https://web.archive.org/web/20150713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric%20Deschamps%22%5d)
 
@@ -215,7 +215,7 @@ White's greatest weakness comes from its reliance on structure. White has no fle
 
 Another way to think of it is: white's greatest strength is its effective use of the group, white's greatest weakness is its disregard for the power of the individual.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ConclavePhalanx.jpg)
+![](https://i.ormos.uk/f6/46/f6468cfd326d1a86a41bf7f35283acf8cf2dc3796a010057683d10bae562bde3.jpg)
 
 [Conclave Phalanx](https://web.archive.org/web/20150713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conclave+Phalanx) | Art by [Wayne Reynolds](https://web.archive.org/web/20150713000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wayne%20Reynolds%22%5d)
 

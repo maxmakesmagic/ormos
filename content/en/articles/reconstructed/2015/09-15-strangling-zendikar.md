@@ -251,7 +251,7 @@ To deck builders, there is little as exciting as a brand new Standard format pos
 
 And that includes you.
 
-![](http://media.wizards.com/2015/images/daily/c4rd4rt_xpFTckJm3D.jpg)
+![](https://i.ormos.uk/96/0f/960f2fed587b79112c2fa1555ce99499b89b5bbb15f93ecb71a16fc5a82be173.jpg)
 
 Wasteland Strangler | Art by [Jack Wang](https://web.archive.org/web/20150915000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jack+Wang%22%5d)
 

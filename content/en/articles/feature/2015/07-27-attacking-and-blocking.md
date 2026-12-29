@@ -79,7 +79,7 @@ Combat!
 
 The only difference is that some people might argue that cheesy action movies are a waste of time (for the record, I'm not one of them). They might say that fights and chase scenes have little substance and don't add enough to the plot of the film. They'd be fools, though, to say the same thing about *Magic.* Yes, mastering the fundamentals is important, but if you can't execute when the combat phase rolls around, then it's all for nothing. At its core, after all, *Magic* is a game of beating the person sitting across the table from you.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_FieryImpulse.jpg)
+![](https://i.ormos.uk/cf/a9/cfa997aac68509c2f3ba877cf3e670c1a7a000e8583f31408517b207f9d8985c.jpg)
 
 [Fiery Impulse](https://web.archive.org/web/20150727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Impulse) | Art by [Daarken](https://web.archive.org/web/20150727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daarken%22%5d)
 

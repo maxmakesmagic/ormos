@@ -54,28 +54,28 @@ render_recovery: []
 ---
 With 9 rounds of Sealed Deck play in store for players today at GP Beijing, I asked pros what they thought the best uncommon in *Shadows over Innistrad* sealed deck was.
 
-![](http://media.wizards.com/2016/events/gpbei16/gpBeijing16_QQYuuyaWatanabe2.jpg)  
+![](https://i.ormos.uk/f7/9b/f79b67f16cf8111376547b1b2ba245ab9a3124b6c7d012ef11fef7abab9ee5e7.jpg)\
 **No. 19 Yuuya Watanabe:** I think [Duskwatch Recruiter](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskwatch+Recruiter) is the strongest. It's pretty unbeatable.
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duskwatch+Recruiter)](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskwatch+Recruiter)[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krallenhorde+Howler)](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krallenhorde+Howler)
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpbei16/gpBeijing16_QQShotaYasooka2.jpg)  
+![](https://i.ormos.uk/ac/aa/acaad1697c845087c4b40c4018578a536c92046395d3708c82463c8aaf4a328a.jpg)\
 **Platinum Pro Shota Yasooka:** \[thinks for a while\] [Ulvenwald Mysteries](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulvenwald+Mysteries).
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ulvenwald+Mysteries)](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulvenwald+Mysteries)
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpbei16/gpBeijing16_QQChapmanSim2.jpg)  
+![](https://i.ormos.uk/65/9d/659d030b872015d0080a620ac6caeee619de75a4ccc7cbe2facc2a857bf2cd98.jpg)\
 **Four-time GP Top 8 competitor Chapman Sim:** Man, I really want to say [Magnifying Glass](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magnifying+Glass), is there something that is better? I suppose [Duskwatch Recruiter](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskwatch+Recruiter) is better, but I really like [Magnifying Glass](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magnifying+Glass).
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magnifying+Glass)](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magnifying+Glass)
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpbei16/gpBeijing16_QQHuanHaoShan2.jpg)  
+![](https://i.ormos.uk/5a/d4/5ad42b558cfd993265b2fe45c9a2cff9d46a9e2993ce7a602a4b104f836ebfa8.jpg)\
 **Grand Prix Taipei Champion Huang Hao-Shan:** I think I'm going to have to go with [Bound by Moonsilver](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bound+by+Moonsilver).
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bound+By+Moonsilver)](https://web.archive.org/web/20160416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bound+By+Moonsilver)

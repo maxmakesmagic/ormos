@@ -83,7 +83,7 @@ render_recovery:
 
 ## *MTG Arena*'s Fifth Anniversary Celebration Continues!
 
-![Celebrate MTG Arena's fifth anniversary](https://media.wizards.com/2023/images/daily/1920x1080_5th_anniversary.jpg) 
+![Celebrate MTG Arena's fifth anniversary](https://i.ormos.uk/e1/5e/e15edd470bc7a00828b9e435f5282251cc4e1a2b45b4155eb83c32ce32b3dea0.jpg)
 
 It's been five years since *MTG Arena* began with open beta. We've grown a lot since then, and we've been celebrating our time together. Tell us your stories from over the past five years and [tag us on socials](#social) so we can see it!
 
@@ -105,7 +105,7 @@ At MagicCon: Las Vegas this past weekend, the best players in *Magic* arrived to
 
 ## Will You Be the Next *Magic* World Champion?
 
-[![](https://media.wizards.com/2023/images/daily/8ohutreq4tro.jpg)](https://www.magic.gg/events/qualifier-play-in) 
+[![](https://i.ormos.uk/7e/41/7e41640bbebf5532dc95f20be7769d0c44425d0ed6200c6d6d0d96a979561c35.jpg)](https://www.magic.gg/events/qualifier-play-in)
 
 The new *Magic* World Champion was crowned this past weekend in Las Vegas, but competition leading to next year's *Magic* World Championship has already begun—could you be the next champion? Your road to victory can begin this coming weekend with the Best-of-Three Qualifier Play-In and Qualifier Weekend events this coming weekend!
 
@@ -121,13 +121,13 @@ There you have it: your path to taking part in *Magic* World Champion in 2024!
 
 ## Arena Championship 4 Is Coming
 
-[![A fiery phoenix flies upward with the text across twitch.tv/magic Arise from the Ashes October 7 and 8 at 9 a.m. PT](https://media.wizards.com/2023/images/daily/3oc5stl8refu.jpg)](https://www.magic.gg/events/arena-championship-4) 
+[![A fiery phoenix flies upward with the text across twitch.tv/magic Arise from the Ashes October 7 and 8 at 9 a.m. PT](https://i.ormos.uk/4c/f0/4cf001450967fc169c8e217424a88bd9f894acca69f15606385560bc53502b74.jpg)](https://www.magic.gg/events/arena-championship-4)
 
 We're on the cusp of [the next Arena Championship](https://www.magic.gg/events/arena-championship-4)! October 7–8, the best players in *MTG Arena* will face one another for a share of the $200,000 prize pool and an invitation to the next *Magic* World Championship in 2024. We'll have coverage and a viewer's guide on the site soon. In the meantime, check out the [list of players who'll be vying to become the next champion](https://www.magic.gg/standings/arena-championship-4)!
 
 ## *Wilds of Eldraine* Festival – Dark Tutelage
 
-![A woman weaves magic in black wisps before three young students](https://media.wizards.com/2023/images/daily/event_dark_tutelage.jpg) 
+![A woman weaves magic in black wisps before three young students](https://i.ormos.uk/2c/85/2c85fbee0ddde137b7e238eba8d0835c399e0a0480335264315c6a1c3160cb0a.jpg)
 
 It's festival time in *MTG Arena*! The Dark Tutelage Alchemy festival begins this Thursday, September 28, and continues until Monday, October 2, with start and end times on those days at 8 a.m. PT (15:00 UTC).
 
@@ -155,34 +155,34 @@ Bring a [60-card Alchemy deck](https://web.archive.org/web/20230925000000/https:
 
 Wins earn you Adventure card styles to add to your collection, five in all!
 
-![Gumdrop Poisone<br />(Adventure Card Style)](https://media.wizards.com/2023/images/daily/cardstyle_woe_gumbdrop_poisoner.png)
+![Gumdrop Poisone<br />(Adventure Card Style)](https://i.ormos.uk/d2/aa/d2aadc93f3ca520f5e7155ca0f70812f055f8655318508ec3c292fea1f49e752.png)
 
 **Gumdrop Poisoner  
 (Adventure Card Style)** 
 
-![Devouring Sugarmaw (Adventure Card Style)](https://media.wizards.com/2023/images/daily/cardstyle_woe_devouring_sugarmaw.png)
+![Devouring Sugarmaw (Adventure Card Style)](https://i.ormos.uk/9f/25/9f25a5aec3def6e7178c2c753f16b0ecbcfb5960171328e61d4855d7dcd08f06.png)
 
 **Devouring Sugarmaw  
 (Adventure Card Style)** 
 
-![Heartflame Duelist (Adventure Card Style)](https://media.wizards.com/2023/images/daily/cardstyle_woe_heartflame_duelist.png)
+![Heartflame Duelist (Adventure Card Style)](https://i.ormos.uk/6b/3b/6b3b78b7fed54410ff4e03ce242fa51edd0d1cc7948bfc92102e8e6c7577468f.png)
 
 **Heartflame Duelist  
 (Adventure Card Style)** 
 
-![Virtue of Persistence (Adventure Card Style)](https://media.wizards.com/2023/images/daily/cardstyle_woe_virtue_persistence.png)
+![Virtue of Persistence (Adventure Card Style)](https://i.ormos.uk/c4/e8/c4e84e926317f06af1749c0608a34064ae77f907a1039782a9ea92ba838a1021.png)
 
 **Virtue of Persistence  
 (Adventure Card Style)** 
 
-![Kellan, the Fae-Blooded (Adventure Card Style)](https://media.wizards.com/2023/images/daily/cardstyle_woe_kellan_fae-blooded.png)
+![Kellan, the Fae-Blooded (Adventure Card Style)](https://i.ormos.uk/6d/0b/6d0b73670195e49573a229b5143b82eb1eaecf9f6e4f9fd261d2513850b977fd.png)
 
 **Kellan, the Fae-Blooded  
 (Adventure Card Style)** 
 
 ## Last Chance! Grab Your September Bonus XP This Week!
 
-[![September XP WPN and MTG Arena promotion](https://media.wizards.com/2023/images/daily/wpn_september_xp_2.jpg)](/en/articles/mtg-arena/2023/08-21-earn-mtg-arena-xp-when-you-play-wpn-in-store-events-in-september) 
+[![September XP WPN and MTG Arena promotion](https://i.ormos.uk/41/76/41762bf378f17b3cade390bf4a88c94e0fe488c931e2043006bece6f14c34f11.jpg)](/en/articles/mtg-arena/2023/08-21-earn-mtg-arena-xp-when-you-play-wpn-in-store-events-in-september)
 
 We're down to the end of September—just five days left—but that's still time to get in some *Magic* play at a [Wizards Play Network game store](https://web.archive.org/web/20230925000000/https://locator.wizards.com/) and earn 1,000 bonus XP in *MTG Arena*! Get all the details on [how you can claim your bonus XP](https://i.ormos.uk/a7/16/a7164518b6a36cd925b785d629c8e218840e04d206c10bce3bc8cc6a24049312.jpg), and then get out there and collect it!
 
@@ -281,9 +281,9 @@ The September 2023 Ranked Season begins August 31 at 12:05 p.m. PT and ends Sept
 *   Diamond Reward: 4 *Wilds of Eldraine* packs + 1,000 gold + Ego Drain card style + Regal Bunnicorn card style
 *   Mythic Reward: 5 *Wilds of Eldraine* packs + 1,000 gold + Ego Drain card style + Regal Bunnicorn card style
 
-![Ego Drain card style](https://media.wizards.com/2023/images/daily/cardstyle_woe_ego_drain.png) 
+![Ego Drain card style](https://i.ormos.uk/17/97/17971114f5b38dfc43a9b0a5583bd265d99dceda6b668ea3383f47deeb41689b.png)
 
-![Regal Bunnicorn card style](https://media.wizards.com/2023/images/daily/cardstyle_woe_regal_bunnicorn.png) 
+![Regal Bunnicorn card style](https://i.ormos.uk/79/97/79976dc29d68eb0868bb94569a32a378b7ffbf0f95d862f9041004f77e6111a7.png)
 
 ## October 2023 Ranked Season
 
@@ -296,9 +296,9 @@ The October 2023 Ranked Season begins September 30 at 12:05 p.m. PT and ends Oct
 *   Diamond Reward: 4 *Wilds of Eldraine* packs + 1,000 gold + Glass Casket card style + Bramble Familiar card style
 *   Mythic Reward: 5 *Wilds of Eldraine* packs + 1,000 gold + Glass Casket card style + Bramble Familiar card style
 
-![Glass Casket card style](https://media.wizards.com/2023/images/daily/cardstyle_woe_glass_casket.png) 
+![Glass Casket card style](https://i.ormos.uk/ac/32/ac325de47f1feff5c0c107c4ae7c397ceeb7550f754ea6548da2e53378f1dd6e.png)
 
-![Bramble Familiar card style](https://media.wizards.com/2023/images/daily/cardstyle_woe_bramble_familiar.png) 
+![Bramble Familiar card style](https://i.ormos.uk/a1/88/a188dfff167d28b6a24e2862285f9fcff5f7e8618f07605bbfa3788d08474006.png)
 
 * * *
 

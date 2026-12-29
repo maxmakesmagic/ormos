@@ -104,7 +104,7 @@ But you don't know any of that yet. There's no way you can. It all just falls ou
 
 So, which will it be: left or right?
 
-![Fork in the Road](https://media.wizards.com/2017/images/daily/cardart_SOI_Fork-in-the-Road.jpg)
+![Fork in the Road](https://i.ormos.uk/b9/c0/b9c0fbd4af6af9778207accab1db908bf5e600335b743a9766e4a94cc443768a.jpg)
 
 [Fork in the Road](https://web.archive.org/web/20171005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fork+in+the+Road) | Art by [Jung Park](https://web.archive.org/web/20171005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jung+Park%22%5d)
 
@@ -124,7 +124,7 @@ No pressure.
 
 The big difference, however, is that unlike the butterfly effect, which is mostly random and chaotic, in draft you get to pick your cards. Everybody is making conscious decisions to impact everybody else. That butterfly is choosing to cut you out of white intentionally!
 
-![Goldenglow Moth](https://media.wizards.com/2017/images/daily/cardart_M11_Goldenglow-Moth.jpg)
+![Goldenglow Moth](https://i.ormos.uk/80/e4/80e45f51176b3439a10dd29b29245905ea12e255766f28d118f01d0c66bce7ad.jpg)
 
 [Goldenglow Moth](https://web.archive.org/web/20171005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goldenglow+Moth) | Art by [Howard Lyon](https://web.archive.org/web/20171005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Howard+Lyon%22%5d)
 

@@ -63,13 +63,13 @@ render_recovery:
 
 Seven-year-old Dana Fischer has quickly become one of *Magic*'s favorite mages. In the past year, Fischer has been a staple of west coast and midwestern Grand Prix, playing formats from Standard to Modern to Limited, often dressed as her favorite planeswalker, Nissa.
 
-![](http://media.wizards.com/2017/events/gppor17/gppor17_Dana.jpg)
+![](https://i.ormos.uk/76/05/760562b3094ad3dbc6dc438fac18888c823953a0f697a283c4eca8e66f8e8b12.jpg)
 
 This weekend, Fischer came with an ambitious goal - to match her best GP finish of 5-4, which she'd previously accomplished in Modern. Playing Temur Energy, Fischer met that goal, and, in the process, secured a first-round bye for this season and the next. It's just one more step toward her even grander goal of becoming the youngest player to make Day 2. She still has a few years, but with her focus and dedication, she looks on track to accomplish.
 
 She also stopped by on Day 2 to hop in the booth and give her take on a match in progress!
 
-![](http://media.wizards.com/2017/events/gppor17/gppor17_Dana-and-Marshall.jpg)
+![](https://i.ormos.uk/71/0e/710eb68f81919481e29a73f29ae227e709c47a8766334472f275790d99239d6f.jpg)
 
 # Pirates Drop Anchor
 
@@ -91,13 +91,13 @@ Those pirates included *Magic* judges Zenaide Beckham and Brock Sprunger, from E
 
 Of course, these days, if pirates are around, that must mean Vraska is somewhere nearby. Sure enough, she could be found enjoying her morning tea before, we assume, starting a long day of searching for Orazca and tolerating Jace.
 
-![](http://media.wizards.com/2017/events/gppor17/gppor17_Vraska.jpg)
+![](https://i.ormos.uk/14/d6/14d64b8fd43037fd56b1c7909cfe5d79364c88fe88c0fa7f3be3860837dbac15.jpg)
 
 # Corey Burkhart Works His Control Magic
 
 Control enthusiast and member of Face to Face Games Corey Burkhart came to GP Portland ready to play well into the long game and out-value his opponents at every opportunity with a white-blue cycling deck featuring both [Drake Haven](https://web.archive.org/web/20171120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drake+Haven) and [Abandoned Sarcophagus](https://web.archive.org/web/20171120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abandoned+Sarcophagus).
 
-![](http://media.wizards.com/2017/events/gppor17/gppor17_Burkhart-Deck.jpg)
+![](https://i.ormos.uk/2e/b8/2eb89c9987a9fbefa5506bdcd63eebbf76644e86fea1fcbee265d1a81c456f97.jpg)
 
 "Oh, it's the best. I've been joking the deck's broken, but in reality, the deck's just very low variance. A lot of the time you get to keep one- and two-landers in your control deck that wants to cast a [Settle the Wreckage](https://web.archive.org/web/20171120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Settle+the+Wreckage) or a [Fumigate](https://web.archive.org/web/20171120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fumigate) on curve. When nearly half the cards in your deck have cycling, you find all the lands that you need."
 
@@ -265,7 +265,7 @@ While he didn't make it to the Top 8, Paterson still finished in the Top 64, and
 
 At the end of Saturday, five players remained undefeated. After another round on Sunday morning, only two were left with perfect records, and those two just happened to be friends and pseudo-teammates Corey Baumeister and Christoffer Larsen.
 
-![](http://media.wizards.com/2017/events/gppor17/gppor17_Corey-and-Chris.jpg)
+![](https://i.ormos.uk/37/b3/37b3ea4451ec01325cc22a159a99a70a14b2031df496e47c6a4140f511c57016.jpg)
 
 The two players are members of Genesis and Genesis's new off-shoot, Revelation. They even roomed together for this weekend's event! Baumeister's ten-round undefeated streak was a continuation of his incredible Standard run, in which he's made the Top 8 of his last four Standard Grand Prix.
 
@@ -285,7 +285,7 @@ Goe played a particularly punishing version of the popular red deck, with two [H
 
 Shahar Shenhar stunned the *Magic* community in 2014, when he won the *Magic* World Championship for the second year in a row, the only player to have ever accomplished that particular feat. More recently, Shenhar placed 14th at Pro Tour Ixalan. Today, he played Temur Enegy, a deck he, and many others, believe to be the straightforward best deck in the format. According to Shenhar, it's "crazy to not play" Temur.
 
-![](http://media.wizards.com/2017/events/gppor17/gppor17_Shenhar-and-Goe.jpg)
+![](https://i.ormos.uk/66/ec/66ec3c6fd308ba67ebfcd2c5df25184361d6f407ea0eeba02cca3438278e36eb.jpg)
 
 In game one, though Goe curved a [Bomat Courier](https://web.archive.org/web/20171120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomat+Courier) into an [Earthshaker Khenra](https://web.archive.org/web/20171120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthshaker+Khenra), then played a [Harsh Mentor](https://web.archive.org/web/20171120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harsh+Mentor) on turn three, Shenhar stabilized too quickly. Shenhar had his own solid draw of [Longtusk Cub](https://web.archive.org/web/20171120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longtusk+Cub) and [Rogue Refiner](https://web.archive.org/web/20171120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rogue+Refiner) into [Whirler Virtuoso](https://web.archive.org/web/20171120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Virtuoso) and a pair of [Bristling Hydra](https://web.archive.org/web/20171120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bristling+Hydra)s.
 
@@ -295,4 +295,4 @@ Goe extended his hand, and the match was over. He may not have taken home the tr
 
 **Congratulation to Your GP Portland 2017 Winner, Shahar Shenhar!**
 
-![](http://media.wizards.com/2017/events/gppor17/gppor17_Shenhar-Trophy.jpg)
+![](https://i.ormos.uk/ef/d8/efd88fb15ae721348e75a56d17862c8e5b176de7b8c378b9c02df3d6ef3da147.jpg)

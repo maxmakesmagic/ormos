@@ -66,7 +66,7 @@ Antonio Del Moral León has gone were no Spaniard has gone before—he won a Pro
 
 His first color of choice was white, where he found a great end game with, among others, [Sentinel of the Eternal Watch](https://web.archive.org/web/20150912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sentinel+of+the+Eternal+Watch). He didn't find anything in the color for his early game, though, so he had to go searching in other colors. Over the course of the following minutes, he went back and forth, trying to pair up different colors with the white core of his deck that he seemingly had settled on. He started with black, another promising color, but he put it away to instead try out some other viable options.
 
-![](http://media.wizards.com/2015/events/gpmad15/GPMAD15_sdb_delmoralleon1.jpg)  
+![](https://i.ormos.uk/f5/24/f5245da20047167945f8234cb5c668dfdbc656868d83e8b5ea7ed208dba438c1.jpg)\
 *Del Moral León agonized over his options.*
 
 You could tell that Del Moral León was having a hard time; he added green cards to his white core, among them powerful spells like [Wild Instincts](https://web.archive.org/web/20150912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Instincts), [Titanic Growth](https://web.archive.org/web/20150912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titanic+Growth), and [Might of the Masses](https://web.archive.org/web/20150912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Might+of+the+Masses). He pondered over it, going over possible ways that a game might play out in his head, but in the end, he opted against this game plan as well.
@@ -79,7 +79,7 @@ Next, he tried following a completely different path, mixing his green cards wit
 
 The judge told him that there were just five minutes remaining on the clock! Del Moral León decided it would be best to stick with his original idea, adding the black cards to his white core.
 
-![](http://media.wizards.com/2015/events/gpmad15/GPMAD15_sdb_delmoralleon2.jpg)  
+![](https://i.ormos.uk/3f/15/3f15b306f74490aa80a2b77fbf8ce42c0ef5d8adf6959370c15c589c1ac5d132.jpg)\
 *Time was not on Del Moral León's side.*
 
 It looked like he had a pretty decent curve going on, with black creatures like [Fetid Imp](https://web.archive.org/web/20150912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fetid+Imp), [Shambling Ghoul](https://web.archive.org/web/20150912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Ghoul), [Deadbridge Shaman](https://web.archive.org/web/20150912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadbridge+Shaman), and [Eyeblight Assassin](https://web.archive.org/web/20150912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eyeblight+Assassin) keeping him in the game over the course of the first few turns and his white end game being able to wrap things up if an opponent was able to go toe to toe with him.

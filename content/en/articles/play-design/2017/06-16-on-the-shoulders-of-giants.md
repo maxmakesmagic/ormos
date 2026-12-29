@@ -82,7 +82,7 @@ There's an ending to the story, but it's not about the Pro Tour that took place 
 
 However, they all describe that experience as one of the greatest nights of their lives.
 
-![Brian Kibler, Lan D Ho, Brian Kowal, and Dan Burdick](http://media.wizards.com/2017/images/daily/PD20170616_Giants.jpg)
+![Brian Kibler, Lan D Ho, Brian Kowal, and Dan Burdick](https://i.ormos.uk/7e/96/7e96d79803415d180c8b74ff5d1eee1a791bfac332dd4fb4a906528db5d887ab.jpg)
 
 *From left: Brian Kibler, Lan D Ho, Brian Kowal, and Dan Burdick*
 
@@ -102,7 +102,7 @@ Awesome question, and one we're excited to finally answer! Play Design is a new 
 
 It's me, one of the guys from the story earlier!
 
-![This guy!](http://media.wizards.com/2017/images/daily/PD20170616_Skeeball.jpg)
+![This guy!](https://i.ormos.uk/5d/92/5d9295b695d6112b5b75f69342e5bde4e22a424998dc90a6d8ecf35999ad267d.jpg)
 
 *This guy!*
 
@@ -139,7 +139,7 @@ We're continuing to examine the resources we'll need to meet our lofty goals, bu
 
 **Ian Duke**
 
-![](http://media.wizards.com/2017/images/daily/PD20170616_Duke.jpg)
+![](https://i.ormos.uk/97/0b/970b67711ae85784f51f6d7a371189c3428b2a5512721914a83a3be914bb9df9.jpg)
 
 A superb lead with immense technical expertise, Ian wears a lot of hats and rocks them all.
 
@@ -147,7 +147,7 @@ A superb lead with immense technical expertise, Ian wears a lot of hats and rock
 
 **Adam Prosak**
 
-![](http://media.wizards.com/2017/images/daily/PD20170616_Prosak.jpg)
+![](https://i.ormos.uk/1a/2b/1a2b36b73a74abc222a4b75e6ce5d4246c9dcf77eb0c270808be2631ca718792.jpg)
 
 An awesome brewer and mentor, Adam's breadth of experience and willingness to educate others (he was a teacher before joining R&D) is an enormous boon to the newer members of the team, including myself.
 
@@ -155,7 +155,7 @@ An awesome brewer and mentor, Adam's breadth of experience and willingness to ed
 
 **Bryan Hawley**
 
-![](http://media.wizards.com/2017/images/daily/PD20170616_Hawley.jpg)
+![](https://i.ormos.uk/67/d2/67d245d0e91488d571daf1459c293dd5d0f45e2a9aa611ae63791b90ecf89cfe.jpg)
 
 Only one thing ever exceeds the speed and acumen with which Bryan seems to tackle all manner of analyses and problem-solving tasks: how often people throughout Wizards seek his help. He's the definition of a go-to guy.
 
@@ -163,7 +163,7 @@ Only one thing ever exceeds the speed and acumen with which Bryan seems to tackl
 
 **Andrew Brown**
 
-![](http://media.wizards.com/2017/images/daily/PD20170616_Brown.jpg)
+![](https://i.ormos.uk/ba/08/ba08b2917eadd021facc4de8c1a659cbdc6ef0911a21b5aa666205d993924494.jpg)
 
 Fresh off two Pro Tour Top 8s and an early retirement, Andrew's expert play skill and capacity to learn are both extremely high. Additionally, his commitment to being an ambassador for the game is inspiring.
 
@@ -171,7 +171,7 @@ Fresh off two Pro Tour Top 8s and an early retirement, Andrew's expert play skil
 
 **Melissa DeTora**
 
-![](http://media.wizards.com/2017/images/daily/PD20170616_DeTora.jpg)
+![](https://i.ormos.uk/4c/d5/4cd517d601f19fc0b150e433584733d15a492f74d1661ca6180142b771276727.jpg)
 
 Pro Tour Top 8 competitor Melissa DeTora is another strong player who contributes tremendously to playtesting and card evaluation. Her thoughtfulness and passion for play design speak to the commitment that led her to the Sunday stage at the Pro Tour and a job in *Magic* R&D.
 
@@ -179,7 +179,7 @@ Pro Tour Top 8 competitor Melissa DeTora is another strong player who contribute
 
 **Andrew Veen**
 
-![](http://media.wizards.com/2017/images/daily/PD20170616_Veen.jpg)
+![](https://i.ormos.uk/35/d3/35d3b5a6d967fbcae918b7dedf5a3309aee68bba208fc4218f58b18031cdf9c7.jpg)
 
 Andrew is on loan from *Duel Masters*. Super knowledgeable, lightning-quick, and articulate, he's a big asset.
 
@@ -187,7 +187,7 @@ Andrew is on loan from *Duel Masters*. Super knowledgeable, lightning-quick, and
 
 **Paul Cheon**
 
-![](http://media.wizards.com/2017/images/daily/PD20170616_Cheon.jpg)
+![](https://i.ormos.uk/55/c3/55c349ebde7bc32ae99680197017b684e41712f61bcbfeedb3ee727cdcc3ccb2.jpg)
 
 In mid-July, universally beloved *Magic* icon Paul Cheon is joining the team! Paul went to college at age thirteen and ended up rooming with someone whose initials are LSV, and the rest is history. As insane as this may sound, I venture that Paul's capacity to learn has never been truly tested, and we're all excited he's coming on board.
 
@@ -195,7 +195,7 @@ In mid-July, universally beloved *Magic* icon Paul Cheon is joining the team! Pa
 
 **Dan Burdick**
 
-![](http://media.wizards.com/2017/images/daily/PD20170616_Burdick.jpg)
+![](https://i.ormos.uk/1b/38/1b38057a1057c9139c331e36795e19374f78c6ad03cbc77bc8a358aefec6a60d.jpg)
 
 I co-designed NecroDonate, a really good deck way back in the day, but was hired for my people-management skills.
 

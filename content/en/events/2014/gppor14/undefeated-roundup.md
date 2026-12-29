@@ -66,7 +66,7 @@ The four teams played it out to see who would remain undefeated in Round 9. Let'
 
 The battle between Katz and Swords was the highlight of these two teams and their bout, where Katz's [Ob Nixilis, Unshackled](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis%2C+Unshackled) was matched up against [Hornet Queen](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen) and [Genesis Hydra](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Hydra). However, multiple forms of removal and tricks allowed the legendary demon to punch through Swords's hornets enough times unscathed to give Katz an early lead.
 
-![](http://media.wizards.com/2014/events/gppor14/yu_team.jpg)
+![](https://i.ormos.uk/00/5c/005cd95aa2baf4a29ab6d2be30f097600ebddcf82cf4a6d968def9d3a97c115c.jpg)
 
 *Left to right: Matthew Katz, Ben Yu, and Jameson Painter*
 

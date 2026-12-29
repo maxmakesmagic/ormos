@@ -93,31 +93,31 @@ There was a distant click and whir as cooling fans kicked on. A faint buzz grew 
 
 As afterimages of swirling of colors faded from your eyesight, you could see it worked:
 
-![](https://media.wizards.com/2021/images/daily/y2376sdwe.jpg)
+![](https://i.ormos.uk/fb/7b/fb7b43ba7af30f917c696bcbeb1f07abf9403e99fd39a021e57348ec4fef109a.jpg)
 
 Art by: [Billy Christian](https://web.archive.org/web/20211216000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Billy%20Christian%22%5D)
 
 Welcome back to Kamigawa. Things have *changed* since you were last here.
 
-![Eiganjo, Seat of the Empire](https://media.wizards.com/2021/images/daily/Uy26sdgwte.jpg)
+![Eiganjo, Seat of the Empire](https://i.ormos.uk/7d/ac/7daca7a7626c924cf4c8440fe9d950c460eaaa918c896d46aceb8e358ea84091.jpg)
 
 Eiganjo, Seat of the Empire | Art by: ゾウノセ/ZOUNOSE
 
-![Boseiju, Who Endures](https://media.wizards.com/2021/images/daily/Nn28sd623b.jpg)
+![Boseiju, Who Endures](https://i.ormos.uk/02/74/027471d40a4578c596547b5c5be5de771859802f4afa2866f011e519e6179b33.jpg)
 
 Boseiju, Who Endures | Art by: えすてぃお/ESUTHIO
 
 There's time to prepare before everything arrives.
 
-![NEO Product family shot](https://media.wizards.com/2021/images/daily/dBdLC7749L.jpg)
+![NEO Product family shot](https://i.ormos.uk/7c/7c/7c7cdff21b2e146e9aeb916d9b79ccd322fde2e4a22e72144be3d08cc2321af8.jpg)
 
 Take a breath and look ahead: our jump into the plane is just getting started. Let's go.
 
 # *Kamigawa: Neon Dynasty* Key Dates
 
-![NEO logo](https://media.wizards.com/2021/images/daily/DvfP0kSxSs.png)
+![NEO logo](https://i.ormos.uk/fc/d7/fcd75bf013824ff42c9f8f99a92609ba525ebfddbaf447e036d15fae50037d8b.png)
 
-![NEO Set Symbol](https://media.wizards.com/2021/images/daily/Hyw236dbwe.png)![NEO Commander Set Symbol](https://media.wizards.com/2021/images/daily/Iiwywg326d.png)
+![NEO Set Symbol](https://i.ormos.uk/3a/b5/3ab5a80d3dde1f60748fea5a4e6a77cefc1eb84c2c77ceb300778d7968f37060.png)![NEO Commander Set Symbol](https://i.ormos.uk/9d/15/9d15adb66bf1d0c48e3fc0953c0ddc6daf4dd4c1a364dfc64c29e63f9164a4cf.png)
 
 Kamigawa: Neon Dynasty *Set Logo (left) and* Kamigawa: Neon Dynasty *Commander Set Logo (right)*
 
@@ -155,7 +155,7 @@ First up, a fresh-faced planeswalker Kaito Shizuki. Here's two ways he'll appear
 
 ![Kaito Main Set](https://media.wizards.com/2021/neo/en_0eJ6yTeVtP.png)![Kaito ninja frame](https://media.wizards.com/2021/neo/en_X1tmzgSmVS.png)
 
-![Kaito NEO teaser artwork](https://media.wizards.com/2021/images/daily/VxaIUG2u0X.png)
+![Kaito NEO teaser artwork](https://i.ormos.uk/f2/50/f250d650ce8087153a7132be6cc0a119be74cc2bdff03c9220912352853c12ef.png)
 
 We begin Kaito's story when he is just 16 years old, journeying in his duty to track down a mysterious metal-armed man who attacked the emperor of Kamigawa. Learn what he learns and follow his quiet footsteps with [the two-part *Magic* origin story of his journey, available now](/en/articles/magic-story/2021/12-16-kaito-origin-stories-a-test-of-loyalty-the-path-forward)—with even more to discover in the complete *Kamigawa: Neon Dynasty* story next year.
 
@@ -187,7 +187,7 @@ The third treatment, called the soft glow frame, is like Hidetsugu himself: a co
 
 And we went one step further.
 
-![Neon Ink gif](https://media.wizards.com/2021/images/daily/DJ2dnywe23.gif)
+![Neon Ink gif](https://i.ormos.uk/de/69/de698d8e6bf688a05eeb7d7e2bd8f52cf8129c7d32ef2b953e64783f85bfd8f2.gif)
 
 ![Red Hidetsugu](https://media.wizards.com/2021/neo/en_dJSS77ooNz.png)![Green Hidetsugu](https://media.wizards.com/2021/neo/en_LYmxrwz2aO.png)
 

@@ -88,19 +88,19 @@ You don't just look like Kiora.
 
 You *are* Kiora.
 
-![](http://media.wizards.com/2016/images/daily/ML20160503_Kiora-02.jpg)
+![](https://i.ormos.uk/6e/24/6e2493050e0b94d983c7ee98d400041497a29b3132d461d2656475204a6f5ab3.jpg)
 
 It takes a long time to get from that pile of yoga-mat foam and discarded tutu tulle to [Kiora, the Crashing Wave](https://web.archive.org/web/20161223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiora%2C+the+Crashing+Wave). More than a year, in fact.
 
 "It was a lot of doing, then waiting for something to dry," says cosplayer MJ Scott. The makeup alone for this costume takes three hours to perfect.
 
-![](http://media.wizards.com/2016/images/daily/ML20160503_Makeup.jpg)
+![](https://i.ormos.uk/67/7c/677c548fc4b4fb60996142071bd4928d9819afca58a4ddd88237fae8c4edc29e.jpg)
 
 MJ has loved costumes since she was three years old, but, until recently, she never considered dressing up as a character from a game. "I thought once you hit adulthood it was something you only did on Halloween or at theme parties." Her perspective quickly changed as soon as she saw other people dressing up as characters from *Magic*, a game she'd been playing for a handful of years.
 
 "I was like, 'I should do that. I *need* to do that.'"
 
-![](http://media.wizards.com/2016/images/daily/ML20160503_Ears.jpg)
+![](https://i.ormos.uk/51/2b/512b9677c807535c95c1b4a0ee1a6593f6d8afd6c70160b8d033dfb16b088858.jpg)
 
 But where do you start? After all, really *becoming* a character isn't as easy as knowing how to sew, glue, or apply makeup. It's not as simple as knowing a character's relevant flavor texts or having an affinity for acting.
 
@@ -116,7 +116,7 @@ I asked her what she ate while designing her Liliana cosplay.
 
 Seems about right.
 
-![](http://media.wizards.com/2016/images/daily/ML20160503_Fins.jpg)
+![](https://i.ormos.uk/58/48/584835f7565c06aebfed684058b2e63c0cbca061eb507d57b0c4ee69719bc8a8.jpg)
 
 Like lots of *Magic* players, MJ loves fantasy and all sorts of different fantasy realms. But she's specifically drawn to *Magic* characters when she cosplays. It's not only because of their often intricate storylines, but also because of what those characters stand for.
 
@@ -128,7 +128,7 @@ MJ feels a deep respect for the heritage of native islanders around the world, e
 
 MJ imagined standing in the surf of Waikiki as she painted, sewed, and made alterations.
 
-![](http://media.wizards.com/2016/images/daily/ML20160503_Kiora-03.jpg)
+![](https://i.ormos.uk/78/dc/78dc225bc8d96c226a4250cbb56dd2703617c850b407ae2e447f918a39881b37.jpg)
 
 Despite her indisputable love for the land and her people, "Kiora is not an easy person to like," MJ admits. "She's a Planeswalker we're still struggling to understand."
 
@@ -138,7 +138,7 @@ We know is that she's courageous, foolhardy, and determined. She already feels c
 
 "I love that duality," MJ says. "I have a feeling she has a lot of epic adventures in her future."
 
-![](http://media.wizards.com/2016/images/daily/ML20160503_Shoulder.jpg)
+![](https://i.ormos.uk/de/31/de313696708930aae46a464612f50bfe83c6d75bd8a01afe24f30efca44d4217.jpg)
 
 "Don't be afraid to fail" is MJ's top tip to would-be cosplayers.
 
@@ -150,7 +150,7 @@ MJ offers a second piece of advice for those interested in entering the world of
 
 For instance, Kiora's headdress started as nothing more than an old baseball cap. She cut off the brim and dyed it blue. She sculpted the jewel out of a polymer clay and attached it with rubber cement. Next came the best part: the tutu. She attached it to the cap, upside down. The final step was adding some (real!) bird feathers along with foam cutouts to give the piece authentic detail and textural depth.
 
-![](http://media.wizards.com/2016/images/daily/ML20160503_Headdress.jpg)
+![](https://i.ormos.uk/82/7e/827e6445613e60274b736fdace86ed5e3d635ba597bc7e9d6192bbbdc1e20c18.jpg)
 
 The journey to becoming a professional cosplayer isn't for everyone. Forget about wearing your heart on your sleeve, this is wearing your heart into a crowded convention center and having thousands of people photograph it. The gig can come with some pressure.
 
@@ -162,13 +162,13 @@ For MJ, cosplay falls somewhere in between acting and modeling. "You're playing 
 
 Whether she'll respond to fans in character depends on the person she's portraying. As the Elf from [Seek the Wilds](https://web.archive.org/web/20161223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seek+the+Wilds) [at Grand Prix Atlanta](http://www.gatheringmagic.com/mjscott-120315-seeking-the-wilds-the-atlanta-adventures-of-wildseeker-elf/), MJ chatted with onlookers freely since the Elf wasn't a "named" character and didn't have a distinct backstory. It'll be a different story at Grand Prix Portland this summer when she dons Liliana. "I will definitely be in character," she promises. "And I'll have the Chain Veil. So don't sass me."
 
-![](http://media.wizards.com/2016/images/daily/ML20160503_Suit.jpg)
+![](https://i.ormos.uk/87/9a/879a1384b8de64f9f0a03cf3c0263ed537c7f45d4441d31f483a14cf154b6e8d.jpg)
 
 Cosplay is a both deeply personal and entirely public love for MJ. She's passionate about creating work that explores parts of her own psyche as well as global issues. It's simultaneously small and intimate, large and universal.
 
 "At the very least," MJ says, "it's a harmless form of self-expression, escapism, and entertainment. At its best, it's an art that can inspire, build communities, and change perspectives."
 
-![](http://media.wizards.com/2016/images/daily/ML20160503_Tail.jpg)
+![](https://i.ormos.uk/f6/94/f694c9fd1790408140975dcaecab31621fcb517f60b9dde8cf0c44c4c0cf1196.jpg)
 
 Be sure to stop by and say hello to MJ if you see her cosplaying at an event you attend. Know that hundreds of hours of blood, sweat, and tears have gone into creating the character you see before you. Actually, at that point, maybe it's not even a character anymore.
 
@@ -176,4 +176,4 @@ Be sure to stop by and say hello to MJ if you see her cosplaying at an event you
 
 "By that point, I *am* that individual."
 
-![](http://media.wizards.com/2016/images/daily/ML20160503_Before-After.jpg)
+![](https://i.ormos.uk/0f/df/0fdf9f5568d9419fdd10d03eeed52a0194502e4783e8baddc97f9fe7ae7f70a3.jpg)

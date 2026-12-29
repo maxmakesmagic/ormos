@@ -119,7 +119,7 @@ Just the thought of the mad alchemist made his head ache. Odric leaned back and 
 
 "What of your friends around Hanweir?" Odric asked and was rewarded with a slight smile from the deadly serious Grete. She'd led an assault against a legion of ghouls ravaging the moorlands, a success that had earned her the promotion to second in command.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur201_blazing.jpg)
+![](https://i.ormos.uk/5d/3c/5d3cba1215f8ff8a56b65e9852c016798439ec6f9be45dc2c41988e88cc3a5f1.jpg)
 
 [Blazing Torch](https://web.archive.org/web/20120627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blazing+Torch) | Art by [Michael Komarck](https://web.archive.org/web/20120627000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Michael%20Komarck%22%5D)
 
@@ -139,7 +139,7 @@ As Odric pushed himself to his feet, it felt as if a steel trap had closed aroun
 
 "Rouse our regiment," he told Grete. "It seems our days in Thraben have come to an abrupt end."
 
-![](http://media.wizards.com/images/magic/daily/ur/ur201_n6rl4zu1ci.jpg)
+![](https://i.ormos.uk/4b/e9/4be909112ae2d6da41a4dd7939b6ef8630a7432fb5d081f7ca64a60825a0e7a6.jpg)
 
 Odric, Master Tactician | Art by [Michael Komarck](https://web.archive.org/web/20120627000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%Michael%20Komarck%22%5D)
 
@@ -169,7 +169,7 @@ Odric laid his hand on the mayor's shoulder. At his touch, the man abruptly stop
 
 "He's a grieving man," Odric replied. *A man who has lost a son to a werewolf,* he thought. *Just as I have.*
 
-![](http://media.wizards.com/images/magic/daily/ur/ur201_bane.jpg)
+![](https://i.ormos.uk/29/c4/29c426597824eb2f29708647e556a0762cf634bece135206be0bba12e32f0797.jpg)
 
 [Bane of Hanweir](https://web.archive.org/web/20120627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bane+of+Hanweir) | Art by [Wayne Reynolds](https://web.archive.org/web/20120627000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Wayne%20Reynolds%22%5D)
 
@@ -181,7 +181,7 @@ As they rode toward the edge of the village, the red sun dropped low to the hori
 
 As they quickened their horses and made toward camp, Odric's eyes fixed on the pattern of mist around the meek sliver in the sky. Whatever evil was now manifesting itself, it would stop in the shadow of the widows' cottage. He would mount its head on the gates of Thraben.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur201_riders.jpg)
+![](https://i.ormos.uk/b7/52/b75200a60ea99443d9e4ca4251c0242a347ec26b18f3cae63a8fef8cee2a78bf.jpg)
 
 [Riders of Gavony](https://web.archive.org/web/20120627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riders+of+Gavony) | Art by [Volkan Baga](https://web.archive.org/web/20120627000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Volkan%20Baga%22%5D)
 
@@ -191,7 +191,7 @@ By midnight, there was no moon at all. He and Grete lay in the undergrowth at th
 
 The strange thing was that when he'd viewed her corpse, he'd seen no signs of violence on her. There was no evidence she'd been killed by a werewolf attack, which Odric had assumed after talking with the mayor. She looked peaceful enough to have died of old age.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur201_witch.jpg)
+![](https://i.ormos.uk/49/80/4980a4a98b8bf76b8d50653cedd432efd8b58f69534e0988708a06a3738562f2.jpg)
 
 [Witchbane Orb](https://web.archive.org/web/20120627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Witchbane+Orb) | Art by [John Avon](https://web.archive.org/web/20120627000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22John%20Avon%22%5D)
 
@@ -205,7 +205,7 @@ Odric shouted to the cathars in the treetops, who cast down the heavy net, sendi
 
 "Wait!" screamed Grete, attempting to intercept her commander. "Wait! It has an axe!"
 
-![](http://media.wizards.com/images/magic/daily/ur/ur201_bmsl8ykqzg.jpg)
+![](https://i.ormos.uk/89/ee/89eed1f90ab5e7acc4f09aada18a8efb2f3c0a8e952d45c3babc21374de5db67.jpg)
 
 Crusader of Odric | Art by [Michael Komarck](https://web.archive.org/web/20120627000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Michael+Komarck%22%5D)
 
@@ -215,7 +215,7 @@ Odric froze, seeing the massive weapon on the ground behind the monster. Then he
 
 "I'm weakened, cursed, and no threat to you," it said. "I'm Garruk Wildspeaker..."
 
-![](http://media.wizards.com/images/magic/daily/ur/ur201_garruk.jpg)
+![](https://i.ormos.uk/b6/87/b68736eca3b7b235c225644472877e3325c622d1220296c809a6b5e5646c5372.jpg)
 
 [Garruk, the Veil-Cursed](https://web.archive.org/web/20120627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%2C+the+Veil-Cursed) | Art by [Eric Deschamps](https://web.archive.org/web/20120627000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Eric%20Deschamps%22%5D)
 

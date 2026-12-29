@@ -69,7 +69,7 @@ archive_source:
   sha256: 45f06fbe828b74ae87520fd7f8d5cc285438ddae42352be996c28ab7f5c87675
 render_recovery: []
 ---
-![](http://media.wizards.com/2015/images/daily/5oDdZzNjYQ.png)
+![](https://i.ormos.uk/8a/5a/8a5a542d62af0bee2daa79bab3e2c61b858723465db94f2b7973d749952375b0.png)
 
 Holy Warriors Unite Against the Unquiet Dead
 
@@ -79,7 +79,7 @@ Evil rules the night. Shambling hordes of the dead roam free, their cemetery gat
 
 Will you defend hope or snuff it out?
 
-![](http://media.wizards.com/2015/images/daily/JU1wKFY4l3.png)
+![](https://i.ormos.uk/4b/c6/4bc64c9347cb5e387fbfc50633a39f5e05879f0222c1f5eefd154e23a93e90d2.png)
 
 **Deck Design and Deck Development:** Chris Millar and Sam Stoddard
 

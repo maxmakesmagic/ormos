@@ -99,7 +99,7 @@ The entirety of *Innistrad* went public on Monday (you can see the whole set in 
 
 Then there are quite a few specific cards that I'm itching to play. Ready to see the seven commons I'm most excited about? Then read on!
 
-![](https://i.ormos.uk/bd/75/bd756feae4e5c72d03be17cb9498a11ae5ffc7bdabd2913ff4d4a8f68ffa13bd.jpg) ![](http://media.wizards.com/images/magic/daily/li/li161_card01b.jpg)
+![](https://i.ormos.uk/bd/75/bd756feae4e5c72d03be17cb9498a11ae5ffc7bdabd2913ff4d4a8f68ffa13bd.jpg) ![](https://i.ormos.uk/31/15/31151ae199af10a4849e06291f2bc913606914a6b179133b00af3bbab07bf43c.jpg)
 
 If you're playing white and blue, Feeling of Dread will be even more impressive for you than Frost Breath was in ***Magic** 2012* Limited.
 
@@ -111,7 +111,7 @@ If you have a Feeling of Dread sitting there in your graveyard, you can represen
 
 While I don't think it's a first-pick quality card (though it easily could be), I suspect that Feeling of Dread will be a lynchpin in my aggressive white decks for months to come.
 
-![](https://i.ormos.uk/db/10/db10d51fef378eec5e3454f1655e9702812a7ba579ededc56a894f251caba786.jpg) ![](http://media.wizards.com/images/magic/daily/li/li161_card02b.jpg)
+![](https://i.ormos.uk/db/10/db10d51fef378eec5e3454f1655e9702812a7ba579ededc56a894f251caba786.jpg) ![](https://i.ormos.uk/48/ab/48ab1b8ed662b4fc7c2a6a7d9d41b601049da49bb7107cd08519dd5e5f8a51f5.jpg)
 
 A 3/4 flier would be a bargain for five mana; at only three mana it's an absolute steal.
 
@@ -131,7 +131,7 @@ But these cards make it even more important for you to pick up copies of Forbidd
 
 Be prepared to take those Armored Skaabs early—you're going to need them.
 
-![](https://i.ormos.uk/d1/4e/d14e52730f9ec4704d04c282584894e1d4fd4d0a97839fd74b72b07aa3ee7301.jpg) ![](http://media.wizards.com/images/magic/daily/li/li161_card03b.jpg)
+![](https://i.ormos.uk/d1/4e/d14e52730f9ec4704d04c282584894e1d4fd4d0a97839fd74b72b07aa3ee7301.jpg) ![](https://i.ormos.uk/8b/be/8bbe79c6a98a3bfd8c8507cc6445146d80de897dbc524c0e3a34a8ec31c472c7.jpg)
 
 Yes, really.
 
@@ -149,7 +149,7 @@ But maybe you don't want to use Rotting Fensnake as a role player that helps you
 
 Cobbled Wings will allow you to clock your opponent for 5 points a turn. Feeling of Dread and Nightbird's Clutches can both set up multiple turns of unhindered attacks, and Sharpened Pitchfork will turn your Rotting Fensnake into a 5/1 first striker (good luck blocking that profitably!).
 
-![](https://i.ormos.uk/ff/a2/ffa2aa5680b725559506039f33ea8053867685f93e589ee1fcecea20ce34ede1.jpg) ![](http://media.wizards.com/images/magic/daily/li/li161_card04b.jpg)
+![](https://i.ormos.uk/ff/a2/ffa2aa5680b725559506039f33ea8053867685f93e589ee1fcecea20ce34ede1.jpg) ![](https://i.ormos.uk/76/46/76460d7ae085330963799863d7e9a2c73f724599400edd83e44cafe502816bf0.jpg)
 
 Brimstone Volley is not only one of the premier removal spells in the set, it also serves as an excellent finisher. There are only a handful of creatures in *Innistrad* with 6+ toughness, and most of them are green and/or rare.
 

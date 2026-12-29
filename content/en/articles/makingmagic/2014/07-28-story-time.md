@@ -70,7 +70,7 @@ render_recovery:
 ---
 A few months ago, I was invited to speak at a company called Walt Disney Imagineering (WDI). These are the people who create the rides and experiences for all the Walt Disney parks and facilities around the world. Their R&D department was hosting a series of talks on game design and I was asked to come down and give a speech. The topic they were interested in hearing me talk about was how we work story into our game design. As this is a topic I've spent a lot of time on, I was very excited to talk about it.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_storycircle.jpg)
+![](https://i.ormos.uk/ed/73/ed737dba0866634434a7b55be5883e8ee3c21d54689bb7aa2d72d03c8ab2c45e.jpg)
 
 [Story Circle](https://web.archive.org/web/20140728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Story+Circle) | Art by [Aleksi Briclot](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Aleksi%20Briclot%22%5D)
 
@@ -94,7 +94,7 @@ This is a *Magic* card. Films have a movie screen. Television has a television s
 
 While it has areas of strength, the medium of trading card has a lot of limitations. Let's take the art box. By far, this is the most expressive part of the card, and *Magic* art demonstrates the beauty possible. That said, a still, single piece of art has a lot of limitations. For example, it has trouble showing things that involve movement or change because, barring double-faced cards, you only get to show one moment in time. Here's another example.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_kargandragonlord.jpg)
+![](https://i.ormos.uk/83/ec/83ec8ddc81f1d70b27811820946fa8fa7f14b07be96a2b050c3a63d0df0eac99.jpg)
 
 Art by [Jason Chan](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jason%20Chan%22%5D)
 
@@ -128,23 +128,23 @@ Here's the best example. In a game of *Magic*, here is a rough breakdown of the 
 
 **Creatures—50%**
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/mm20140728_creatures.jpg)
+![](https://i.ormos.uk/e5/13/e513b177dd8cc5f0359944df56d9f9f0432057a181e1266405c0b81bc8b65c30.jpg)
 
 **Land—5%**
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/mm20140728_land.jpg)
+![](https://i.ormos.uk/47/61/476131297435258e2e389a6fc6f9095d9e69bcc717e3ac77c94203fd907991b6.jpg)
 
 **Spells—25%**
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/mm20140728_spells.jpg)
+![](https://i.ormos.uk/04/ec/04ec674ec85fd5f72657dafeae3b3a59dd2168ed2e6428c734c005a78c4857db.jpg)
 
 **Miscellaneous—20%**
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/mm20140728_misc.jpg)
+![](https://i.ormos.uk/02/89/0289dd8fdba96463b63016789682bef285da6459938941b131f70564317cde28.jpg)
 
 Half the cards are creatures. Only a tiny portion are lands and only a quarter are spells. Things like artifacts, enchantments, and Planeswalkers take up the rest of the space. Stories like action, yet the cards that have the art to show action, the instants and sorceries, don't make up a lot of the set. Meanwhile, creatures, which have the largest portion, are something stories usually want less of. As I explained during my talk, if Disney tried telling stories with the same constraints as *Magic* sets, we'd get a story like this.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/mm20140728_sw94d.jpg)
+![](https://i.ormos.uk/42/d6/42d686ac1d0c34d01ae28e9da7b9fdd24694d4c6833628c7b0d3be9805ab25fb.jpg)
 
 *Snow White and the Ninety-Four Dwarves*
 
@@ -158,27 +158,27 @@ Problem #4: We Constantly Change Our Worlds
 
 To demonstrate this problem, I am going to look through our last six years.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/mm20140728_alara.jpg)
+![](https://i.ormos.uk/d1/00/d1000e13b0bd0e9cc1b7dc385b00e2f1c84dfa2ba2a767408902f51a9ab56fc9.jpg)
 
 In 2008, we visited the shards of Alara, a plane that broke apart into five distinctive worlds, each defined by the lack of two colors of magic.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/mm20140728_zendikar.jpg)
+![](https://i.ormos.uk/cb/c1/cbc13d27918b2a0c7afaf7aef81a7d065e3c45f728b2a546d2dbc7de48bc55ce.jpg)
 
 In 2009, we visited Zendikar, a wild adventure world where the land itself was deadly at every turn and deep inside the earth were ancient beings held prisoner.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/mm20140728_newphyrexia.jpg)
+![](https://i.ormos.uk/3f/9a/3f9a8e642cef6599c1f73e8325e95c51d5e4492e9b084b68d003cef372b4a9a6.jpg)
 
 In 2010, we visited the metal world of Mirrodin and watched as the Phyrexian invaders slowly transformed it into New Phyrexia.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/mm20140728_innistrad.jpg)
+![](https://i.ormos.uk/21/f1/21f1f26d65d584b15a5bd26da2afe8f9c34edb88c3c9cfe405b261a66a711b82.jpg)
 
 In 2011, we visited Innistrad, a dark Gothic-horror world filled with monsters.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/mm20140728_ravnica.jpg)
+![](https://i.ormos.uk/b4/e6/b4e685f123199d77d974ced2a077f011884d5c7ef59a2c9936ab84f62bd2bf25.jpg)
 
 In 2012, we visited the city-world of Ravnica, with its ten two-color guilds.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/mm20140728_theros.jpg)
+![](https://i.ormos.uk/09/2f/092f19bb4504b3a3d249f233b2f92883a8cec75f97598082f4890e921ae05676.jpg)
 
 In 2013, we visited Theros, a pastoral world inspired by Greek mythology.
 
@@ -190,7 +190,7 @@ Solution #1: Use All Parts Of the Trading Card
 
 If trading card games are our medium, we have to be good at maximizing how we use it.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/mm20140728_en_cardstoryparts.jpg)
+![](https://i.ormos.uk/2f/03/2f038a825f8b66d8abadbe15c14713b202cc7236a5c05f5a8f73720d91ea3652.jpg)
 
 There are seven components capable of expressing story elements.
 
@@ -252,7 +252,7 @@ I'm going to use Innistrad as my example for this point. When we chose to do a G
 
 Yes, we did *Magic*'s version of Vampires and Werewolves and Zombies, but we made sure each of them acted like how the audience would expect. When I chose what mechanics to put on them, I and my team did so trying to capture what we expected the audience would think they would act like. For instance, we knew zombies travel in number and are slow to overwhelm their victims. Any one zombie wasn't a threat, but the endless swarm of zombies was. This meant that our Zombies didn't want to be particularly strong, individually, but wanted to create a style of play that would slowly overwhelm the opponent.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_endlessranksofthedead.jpg)
+![](https://i.ormos.uk/7d/a0/7da08358b1980e46c2e606add394fa53ec0cd208cce75241fc9209d172e204e7.jpg)
 
 [Endless Ranks of the Dead](https://web.archive.org/web/20140728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+Ranks+of+the+Dead) | Art by [Ryan Yee](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Ryan%20Yee%22%5D)
 
@@ -268,7 +268,7 @@ Two people start not together (often hating each other at the beginning) and by 
 
 I bring up archetypes because they help solve one of the biggest problems with telling a story through trading cards—the non-linearity. How can you help people piece together a story when it's not in order? By telling them a story where they already known the basic outline. Instead of making them put together a jigsaw puzzle without a picture, instead give them a picture they already know well.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/mm20140728_puzzle.jpg)
+![](https://i.ormos.uk/af/25/af2589ade2ba1d5d3adb615513dcacacbf99b1113296586db1d60cd5b049afcf.jpg)
 
 My example here is the *Theros* block. We needed to tell a story. We were in a Greek mythology–inspired world. The easiest way to help the audience along was to choose the correct archetype that matched the world, in this case a mythological journey—what Joseph Campbell (a man who spent his life mapping out story archetypes) would call "The Hero's Journey."
 
@@ -310,7 +310,7 @@ And what is a story if not a means to evoke an emotional response out of the aud
 
 Getting the gameplay to evoke emotion is doing the same thing. Making you scared in *Innistrad* or triumphant in *Theros* is getting you to bring emotion to the story because we are bringing the same emotion to you through the gameplay. If we want you to feel something in the story or through the environment, we have the ability to do so through your action within the game itself.
 
-![](http://media.wizards.com/2014/images/cardart/cardart_boundlessrealms.jpg)
+![](https://i.ormos.uk/e2/a0/e2a0f1c364cc0c5c56aa179dd20bee9b4bf19b5b3b6b3a09409fc372063b031c.jpg)
 
 [Boundless Realms](https://web.archive.org/web/20140728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boundless+Realms) | Art by [Cliff Childs](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Cliff%20Childs%22%5D)
 

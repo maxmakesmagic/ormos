@@ -99,7 +99,7 @@ You didn't really think it would be over *that* quickly, did you? That, somehow,
 
 Of course, I didn't think for one second any of you thought the journey through [U.S. Nationals](/en/events/2010/usnat10/utter-leyton-crowned-u-s-champ) was over.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf106_lastWord.jpg)  
+![](https://i.ormos.uk/e8/d7/e8d77fa238d18b8b49dffc0efccd73050047084dfc1145141c7e58515fe57480.jpg)
 
 Super Friday Night **Magic** was just the most relaxed-yet-structured fun encountered on my Super Fun **Magic** Trip. I have more to say but I'll let the chips fall where they may—prepare yourself for six lessons-du-jour through my experiences at Nationals.
 
@@ -125,7 +125,7 @@ The first rule of traveling? Carry only what you need. As for any event, I took 
 
 If you're thinking, "That's a lot!" well, it was. Wednesday I was optimistic that I'd churn through everything before the weekend was done. However, it turned out to be excessive. While I was planning to go for everything, the reality is that I would only have time for specifics—"everything" was a luxury time could never afford.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf106_backPack.jpg)  
+![](https://i.ormos.uk/ec/50/ec509577acebd7b91833e047e82a0c846c3a400bf0505849fa187ded1fd47fba.jpg)
 
 When you plan to head off to an event, and certainly the next time I'm heading to one, I plan to follow this: cut back on extras by making hard decisions. Dice, camera, and a notebook make sense for me—they are basic tools for the writer-planeswalker—but three EDH decks was at least one, perhaps two, too many. Similarly, two trade binders made things a bit heavier than they needed to be.
 
@@ -139,7 +139,7 @@ I love getting to play with my creation, similar to how many of you enjoy your f
 
 You know, *othernew friends* I could have met?
 
-![](http://media.wizards.com/images/magic/daily/sf/sf106_handShake.jpg)  
+![](https://i.ormos.uk/5b/69/5b693f8187f9f3c1eed3d16fd1eb6307adfb7175db4f5895e68c64bf5f375173.jpg)
 
 Big events can be intimidating and Nationals was quite imposing to me when I first dropped into it. What I failed to understand is that regardless of the player, *each one of them around me was there for **Magic**.* Think about that: a room full of people who share a common interest and had come all the way to the bottom of a building in Minneapolis to engage in it. Why wouldn't there be a few new faces and names I could learn?
 
@@ -151,7 +151,7 @@ Friday, August 20: An Empty Crowded House
 
 Super Friday Night **Magic** was something I covered, graphically, [last week](/en/articles/seriousfun/2010/08-24-sfmtpart-1). However there was one not-so-subtle point I raised: **Magic** is not just a "boys club" of guys slinging cardboard.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf106_nicole.jpg)
+![](https://i.ormos.uk/5b/ff/5bff8a64feaad5740d9154f0fc55fc442a327968c51ec671cde62f1159b7acd9.jpg)
 
 The irony of pointing out Nicole specifically outside of the four rounds of the event, while maintaining that we should never treat other players differently, is not lost on me. I thought long and hard before putting it in there right up until I saved my final copy. But there's an interesting trend I've noticed: the bigger the event, the higher the percentage of female attendees.
 
@@ -173,7 +173,7 @@ Saturday, August 21: Plan Accordingly
 
 The festive atmosphere of a singularity of **Magic** can make anyone lose track of time. However, when dealing with queuing up for side events and getting from point A to point B, time is vitally important.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf106_mindCage.jpg)  
+![](https://i.ormos.uk/33/21/3321cd272661728ba93a3afd9c329290297692908db7b3eb72bac4fc7cfca8e7.jpg)
 
 You could end up missing out on exactly what you wanted to do.
 
@@ -198,7 +198,7 @@ Sunday, August 22: Jump On It
 
 I thought I had budgeted my time well and, if I had adhered to a stricter schedule I would have enjoyed quite a few games with the decks we teamed up to put together. However, capitalizing on opportunities as they present themselves is another avenue of considerations you'll encounter.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf106_landAid.jpg)  
+![](https://i.ormos.uk/fd/37/fd378b443c288a9ad4d39eafb109517328723dad810d4e424614428ea7052b6b.jpg)
 
 Did you know that there are at least two different karaoke establishments in Minneapolis? I know this because I visited one—along with quite a few other familiar faces. Karaoke doesn't have much to do with **Magic**, and I don't have any clever comparisons for you, but singing together has everything to do with great memories and exciting adventures.
 
@@ -214,7 +214,7 @@ You may be wondering why I haven't inserted any pictures of these things I've to
 
 Things can go wrong on trips. Hard drives fail, you can get sick and fly home to land a horrific earache, and run out of money a few times over. All of those things happened to me. But building in backup plans and redundant means of making things work, means progress can be made—even in the face of everything ending.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf106_hardDrive.jpg)  
+![](https://i.ormos.uk/0c/44/0c44a9ad5bec2e178e917fb3a3e356c8636eedefec28d34a87741eee3bb97528.jpg)
 
 While my greatest lesson here is quite narrow (back up your data *constantly*, not in large, infrequent chunks) I'm really getting at something a bit larger: disappointments will happen. If you came to Minneapolis just for one big thing like, say, "win U.S. Nationals" you may have discovered a slight problem: there were over two hundred others who came to do the same thing. Strictly speaking, the odds were set severely against you.
 
@@ -232,4 +232,4 @@ Join me next week when I reach into the past, talking about the future. Catch yo
 
   
 
-[![](http://media.wizards.com/images/magic/daily/features/EvsT_ArticleBanner_left.jpg)](https://web.archive.org/web/20101228000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/elspethvstezzeret/productinfo)[![](http://media.wizards.com/images/magic/daily/features/EvsT_ArticleBanner_right.jpg)](/en/articles/arcana/2010/08-26-elspeth-vs-tezzeret-decklists-2)
+[![](https://i.ormos.uk/89/e4/89e4f535ad8acf5f35f4ed6f3f5a21f5180b5786994aa2e85f96d55be212209f.jpg)](https://web.archive.org/web/20101228000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/elspethvstezzeret/productinfo)[![](https://i.ormos.uk/11/51/1151b34fac8521557be7d83f91a381e45b1b46d47228911bcb1fab6b59533ae4.jpg)](/en/articles/arcana/2010/08-26-elspeth-vs-tezzeret-decklists-2)

@@ -101,7 +101,7 @@ Izzet is a fitting guild for Thousand-Year Storm, because, like all the Izzet ma
 
 On the off chance you haven't caught it already, I also want to point out the clever (and a little tongue-in-cheek) name of Thousand-Year Storm, which is one of my favorite touches. While Mark Rosewater and R&D have made it abundantly clear that we'll never see the storm mechanic again, Thousand-Year Storm is an echo of it. Thousand-Year Storm essentially staples "Storm" onto all of your instants and sorceries, and weaving this into the name is a flavorful and evocative way to pay homage to Thousand-Year Storm's powerful, if problematic, predecessor.
 
-![](https://media.wizards.com/2018/images/daily/c4rd4r7_C0aTy7UCoz.jpg)
+![](https://i.ormos.uk/a3/ba/a3bac28f1de59642de98d229cfbc7ae0dfe2c7a5a04d650b0948ca76b8c52818.jpg)
 
 Thousand-Year Storm | Art by [Dimitar Marinski](https://web.archive.org/web/20180917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Dimitar%20Marinski%22%5D)
 

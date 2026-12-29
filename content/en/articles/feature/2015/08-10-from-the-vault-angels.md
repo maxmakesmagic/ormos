@@ -149,7 +149,7 @@ The final card in *From the Vault: Angels* also features all-new art: [Iridescen
 
 ![](http://media.wizards.com/2015/images/daily/w1G2W7cOhM2.png)
 
-![](http://media.wizards.com/2015/images/daily/KObGBU7y9X.jpg)
+![](https://i.ormos.uk/4d/f4/4df43d3a116a34ac05d14d7b8425ed06c71d245f10fe8650e7b1498b9c1d7072.jpg)
 
 [Iridescent Angel](https://web.archive.org/web/20150810000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iridescent+Angel) | Art by [Ryan Alexander Lee](https://web.archive.org/web/20150810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Ryan+Alexander+Lee%22%5D)
 

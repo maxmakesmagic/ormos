@@ -69,15 +69,15 @@ What you may not know is that Sage-Eye Avengers will be looking back at you from
 
 Now, most preview seasons we tease you a bit with the Intro Pack packaging, blocking out the card image and making you wait a few days to see what they contain. But the holidays have put me in a giving mood, so I figured, why wait?
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/fg7jdi9xij_en_intro_01.png)
+![](https://i.ormos.uk/59/1e/591e4a9f896f451e360507658931b0ecce1b471083bc2d0ef1a9043fdc5e0c3a.png)
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/hfvr7erdh5_en_intro_02.png)
+![](https://i.ormos.uk/00/f8/00f8452ba2d50bcace0d914928a7da35a9bc5235ed39887b7c9004d24b37d358.png)
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/7qu1ao746j_en_intro_03.png)
+![](https://i.ormos.uk/8f/92/8f924da5d51d2cd0233d6b1d7d5ec9deb9bb8496a99d1936207873ca8525a555.png)
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/2t0xp1usov_en_intro_04.png)
+![](https://i.ormos.uk/d6/25/d625a84a0b1e1b175f048ff88861e37f7a62b65b9ed9a095cd366dc546d5d8d9.png)
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/j636sylg9y_en_intro_05.png)
+![](https://i.ormos.uk/23/2a/232aaa37253f5b52d043a085dbb42f73e47fcfcada3f05dba4479ed554099f28.png)
 
 And if you want to see the regular versions of the face cards, we can do that too!
 

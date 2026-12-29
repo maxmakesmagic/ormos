@@ -132,37 +132,37 @@ The next big thing to figure out was who would be responsible for each color. He
 
 The way we handled it was to have each designer stack rank the colors, with No. 1 being the color they most wanted to represent. The secondary factor was seniority. If two people wanted a color equally, the person who had worked in design the longest got the edge. Here's how it turned out (in order of seniority):
 
-![](http://media.wizards.com/2016/images/daily/MM20160822_Nagle.png)
+![](https://i.ormos.uk/c7/8a/c78a49de050780db93dbc4008743f4924d1e4468f2102b3f5101b28904354808.png)
 
 **Ken Nagle—Green**
 
 If there was any certainty in this process, it was that Ken was going to end up the green mage. For those who might not know, Ken *loves* green. Ken embodies green. Other designers had interest in green, but none of them matched Ken's interest. In fact, if we had allowed him, Ken's list would have been No. 1 for green and No. 5 for the other four colors. As Ken was also the most senior designer, he essentially had first choice.
 
-![](http://media.wizards.com/2016/images/daily/MM20160822_Fleischer.png)
+![](https://i.ormos.uk/9b/6d/9b6d148bc36ba40b3ab6c9825f801883e5af383be97411628bbbe3e9167205bb.png)
 
 **Ethan Fleischer—Blue**
 
 Ethan and Shawn started on the same day, but Ethan's internship—having won the second Great Designer Search—was in design while Shawn's was in digital, giving Ethan the edge on design seniority. Luckily, the two were interested in different colors, so it didn't end up mattering. Ethan wanted to be the blue mage.
 
-![](http://media.wizards.com/2016/images/daily/MM20160822_Main.png)
+![](https://i.ormos.uk/d9/d7/d9d7e08495bccc1477b4d01747d7da9bcdb598cdf04dcc311ec8ee91d180bd8a.png)
 
 **Shawn Main—Red**
 
 Shawn, meanwhile, was interested in red. Red had shown up high on everyone's list, but Shawn was the most senior person to have it at No. 1.
 
-![](http://media.wizards.com/2016/images/daily/MM20160822_Verhey.png)
+![](https://i.ormos.uk/73/f6/73f62443538e650f583c880753b2964f0d4aa00a37ea43e116f6092756181fb2.png)
 
 **Gavin Verhey—Black**
 
 Gavin was interested in a few different colors, one of which was black. As the other colors had been taken already, Gavin ended up the black mage.
 
-![](http://media.wizards.com/2016/images/daily/MM20160822_Lee.png)
+![](https://i.ormos.uk/0d/c8/0dc88416092a38a74cfd0556baebda7d699c66c99d065cb05363036f951a04e7.png)
 
 **Jackie Lee—White**
 
 As the newest designer at the time, Jackie had the final pick. Luckily, she had ranked white higher than everyone else and ended up the white mage.
 
-![](http://media.wizards.com/2016/images/daily/MM20160822_Robbins.png)
+![](https://i.ormos.uk/ba/11/ba1172e7476b70de9c31ad1b6b8ec7c43f3724a17e3e9b236601e5de5417945f.png)
 
 **Jules Robins—Colorless**
 
@@ -204,7 +204,7 @@ At the meeting are all the council members along with Mark Gottlieb and myself. 
 
 We talk through each card. The council, as a whole, makes one of two recommendations: either we declare the card acceptable to print as-is, or we explain what about the card is unacceptable and needs to be altered. Often for the latter, we will provide some suggestions about how the card can be tweaked. This information is then passed along to the lead developer of the set in question.
 
-![](http://media.wizards.com/2016/images/daily/MM20160822_Council.jpg)
+![](https://i.ormos.uk/88/2b/882b64bc9244081acb230e57e55d0a8173ddfc5748010831c28e7c1452dfb994.jpg)
 
 ### Step 4: Council of Colors Presents to Cardcrafting
 

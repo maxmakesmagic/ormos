@@ -104,20 +104,20 @@ I know I have been keeping an eye out for first-striking creatures to hold the i
 
 Click here to see what I mean.
 
-![](http://media.wizards.com/images/magic/daily/twtw/mnbtrsdftuyghbndsfd.jpg) 
+![](https://i.ormos.uk/5f/a5/5fa5dbcce321abe8c643c85c5eee2e3f0e7ddede4f3eac7a9a8b7d3bc186fcc1.jpg)
 
   
  
 
 That's right. It is an infect lord. The bonus will be nice but what really makes the Hand shine is its ability to finish off the game without actually having to use the red zone. I have not played with the newest brand of poison that R&D has whipped up, but in the past you could always take your poison counters right up to nine and then worry about blocking those pesky Swamp Mosquitos. Those days are gone. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw108_mosquitos.jpg) 
+![](https://i.ormos.uk/e2/d0/e2d098fa5d20f1cee9f3c560e3947631de17fb5d735cc38cc3ea48ecb8f04aa1.jpg)
 
   
 
 With the threat of Hand of the Praetors you can ill afford to get yourself anywhere close to toxic levels. Imagine having stabilized a game at six poison counters and deciding that you can afford to take a hit from a Plague Stinger. That could quickly prove fatal. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw108_stinger.jpg) 
+![](https://i.ormos.uk/ac/9b/ac9be8039da6f6a4122fb4a49fd2c4c7852c18f3d8a5b3b72ef151d355f0830a.jpg)
 
   
 
@@ -137,7 +137,7 @@ Here are the latest standings in the [2010 Player of the Year race](/en/articles
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw108_brad1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Brad Nelson</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/7d/82/7d82c82442dd38b8e0f6a98507a8005fd2594bd137d2bec7cd15069a402f8e7f.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Brad Nelson</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 How hot is Brad Nelson running these days? Well he just played in a 1300-person Grand Prix, finished in the Top 64, won some money, earned a precious Pro Point, and yet it has been called a disappointing finish by armchair magicians following along at home. It is hard not to consider anything less than a Top 8 a disappointment though when you look at his recent run of events that is low-lighted by a "mere" Top 8 at U.S. Nationals. 
 
@@ -147,7 +147,7 @@ The result of Brad's run, which includes his second-place finish at Pro Tour–A
 
 The result of Brad's quarterfinal match with Kai Budde represented an 8-point difference in the two players' final Pro Point tally for the event. No player has won as many Player of the Year titles as Kai and no player has ever been as tough to defeat on a Sunday as the German Juggernaut. Coming into Amsterdam, Kai was seven of nine in winning once he started play on Sunday and the only two players to ever push him off that Sunday stage were Bram Snepvangers and William Jensen. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw108_bradAnd.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kai Budde and Brad Nelson face off in the quarterfinals at Pro Tour Amsterdam.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/c0/dd/c0dd112906ee1ce2940f58686a89d291cb4fa0e07f96941b14c7ea55fb74c907.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kai Budde and Brad Nelson face off in the quarterfinals at Pro Tour Amsterdam.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -161,7 +161,7 @@ Despite a couple of human-looking results Brad seems headed for a Pro Tour troph
 
 "I really do," he answered frankly. "This may sound weird but it is the truth—if I won either of the last Pro Tours it would not have meant as much to me as it did for Paulo \[Vitor Damo da Rosa, Pro Tour–San Jaun winner\] and Paul \[Rietzl, Pro Tour–Amsterdam winner\]. These men have been playing for so many years and it was a culmination of all their hard work. I know I would not have appreciated it as much if I won a Pro Tour so early in my career. I want the look that was on their faces much more than the trophy and title."
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw108_brad2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Brad Nelson</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/22/36/22366e0afbb2e38d684e9fe5ae9feb9e0b1f27ee0d5f644147488364b340cf3c.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Brad Nelson</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -187,7 +187,7 @@ With all of that on his plate in the coming weeks he couldn't possibly find time
 
 While Brad finished in the Top 64 of Grand Prix–Portland last weekend, Pro Tour–San Juan Champion Paulo Vitor Damo da Rosa was closing ground on the lead that Brad overtook from him in Amsterdam with a Top 8 finish at that same event. Despite losing to eventual Grand Prix–Portland Champion Martin Juza, Paulo was within single digits of the Player of the Year lead and has double digit points on the table waiting to be consumed at Nationals this weekend. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw108_paulo1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Paulo Vitor Damo da Rosa</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/e1/78/e178cbe411343e29b85f5b4c69432d78174a1fc5cf8f97f8c386097e1a993fe6.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Paulo Vitor Damo da Rosa</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 With such a strong performance in the ***Magic** 2011* Limited event one would think that Paulo would feel well prepared for that leg of his National Championship this weekend. 
 
@@ -201,7 +201,7 @@ Like Brad, Paulo believes he can post the necessary results to take the PoY titl
 
 "Winning it would mean a lot," said Paulo. "I did not realize how much it would mean until Brad passed me. I will work very hard to be Player of the Year. I need to do well in the tournaments I'm attending. I think the single biggest thing is Brazilian Nationals this week—if I manage to be on the National team, that will give me a big advantage since neither (Nelson nor Tomoharu Saito) is on theirs."
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw108_paulo2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Paulo Vitor Damo da Rosa</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/87/b0/87b091c07d9085ac25359568a5bb02330029c627d2c770d8473b7f4111fcc84f.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Paulo Vitor Damo da Rosa</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 

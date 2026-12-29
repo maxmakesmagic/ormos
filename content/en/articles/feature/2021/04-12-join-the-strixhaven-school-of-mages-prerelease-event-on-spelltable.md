@@ -91,7 +91,7 @@ The halls of Strixhaven are about to open for its inaugural term, and student or
 
 As a student of the elite freshmen class, this is your chance to try out the facilities and meet your classmates!
 
-![Explosive Welcome](https://media.wizards.com/2021/images/daily/c4rd4r7_Usjd7s6Dsdd.jpg)
+![Explosive Welcome](https://i.ormos.uk/ec/7e/ec7e19b620fc0979a72c64cbc3af84d399dda1d660588bed9af7378096c7fae6.jpg)
 
 Explosive Welcome | Art by: [Mathias Kollros](https://web.archive.org/web/20210412000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Mathias%20Kollros%22%5D)
 
@@ -185,7 +185,7 @@ SpellTable beta has some great features that help identify cards in play in real
 
 If you have a cardboard box on hand, here's a quick DIY setup you can try yourself:
 
-![Phone stand/box](https://media.wizards.com/2021/images/daily/Ehs6sEsDse.png)
+![Phone stand/box](https://i.ormos.uk/70/b6/70b6b3e10caaac85cce2882fe00c217994412fb897f8609d1f8069f1ab564df5.png)
 
 1.  Use a box with a height + length of one top flap equaling 15 inches or more.
 2.  Flatten box.

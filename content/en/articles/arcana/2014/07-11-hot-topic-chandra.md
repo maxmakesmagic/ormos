@@ -71,10 +71,10 @@ render_recovery: []
 ---
 Have you gotten your hands on any of the [Funko Pop! Planeswalkers](/en/articles/arcana/2014/02-18-announcing-funko-planeswalkers) yet? If not, you really should consider it. If you need any sense of just how awesome and fun these things are, you can, for instance, check out the Tales from the Pit comics Mark Rosewater has been publishing on his [Tumblr](http://www.tumblr.com/tagged/tales-from-the-pit) since picking up his set.
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc20140711_comic.jpg)
+![](https://i.ormos.uk/89/55/89557bdb8e83a0290f9c04957384dea65c5ef006281258e791c91c5c583a9aca.jpg)
 
 But I'm actually not here to shill for the six adorable Planeswalkers you could have staring at you from your shelf, gaming table, or nightstand. I'm here to show off a special glow-in-the-dark [Hot Topic version of Chandra Nalaar](http://www.hottopic.com/hottopic/Magic+The+Gathering+Pop+Glow-In-The-Dark+Chandra+Nalaar+Vinyl+Figure-10187271.jsp)!
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc20140711_chandra.jpg)
+![](https://i.ormos.uk/ba/bf/babfef471334164fda0e3356ea00b7a417df4b0a8e353f21c12dcab2eaefc003.jpg)
 
 A picture can barely do it justice, especially since it looks so, so great in the dark. You can order this special Chandra Nalaar [online](http://www.hottopic.com/hottopic/Magic+The+Gathering+Pop+Glow-In-The-Dark+Chandra+Nalaar+Vinyl+Figure-10187271.jsp) or find it at Hot Topic stores all over.

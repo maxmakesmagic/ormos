@@ -99,7 +99,7 @@ Got the cards already? Regular details of the event apply *(including minimum pl
 
 Don't have the cards for your favorite format in your collection or want to try something new? Mythic Event Tokens are available in the MTGO store for $25.00. Once you buy one, you'll be able to enter events and games using just about any deck, even if the cards in it aren't in your collection.
 
-![](https://media.wizards.com/2020/images/daily/MTGO-Mythic_Generic.png)
+![](https://i.ormos.uk/11/11/11116dbe1ba99dce0d753683031f45180d245bffc82a93c22c17894fd5d4b8f9.png)
 
 *   Purchasing a single Mythic Event Token provides access to almost every card in *Magic Online* *(except* Secret Lair*, promos, sets not released in full on* Magic Online*, and a few others)* and lets you:
 *   Test out new strategies in Open Play, Solitaire, and Commander

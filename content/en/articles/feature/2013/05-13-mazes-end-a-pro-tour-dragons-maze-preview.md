@@ -103,7 +103,7 @@ render_recovery:
 ---
 In the world of top-level **Magic**, nothing matters more than the last event of the season. There have been many twists and turns along the way, and more plotlines and characters than even [*Game of Thrones*](http://en.wikipedia.org/wiki/Game_of_Thrones) can muster. Now the maze is coming to an end, and while each guild of Ravnica may have only one runner in the race, out in San Diego later this week more than four hundred maze runners wait to take their chance across nineteen challenging rounds against the brightest and the best from around the world. 
 
-![](http://media.wizards.com/images/magic/daily/features/feat247a_protour.jpg)
+![](https://i.ormos.uk/af/b7/afb715f2e6012036cb57154808430ddbbdee8052d29bf899a7f9776b704da394.jpg)
 
 Across almost thirty hours of live coverage, we'll be keeping you up to date with every step toward the final podiums, because [Pro Tour *Dragon's Maze*](/en/events/2013/dragonsmaze13/pro-tour-dragons-maze-event-information) is a season-ending spectacular you won't want to miss. Let's take a look at what's on the menu. 
 
@@ -111,7 +111,7 @@ Across almost thirty hours of live coverage, we'll be keeping you up to date wit
 
 Winning a Pro Tour is the pinnacle of **Magic** achievement, but even decorated heroes of the game like Brian Kibler of the US, Masashi Oiso of Japan, or Paulo Vito Damo da Rosa of Brazil will tell you that to represent your country at **Magic** is a spectacular feeling. Across a whopping seventy-one countries, the highest points finisher for the season will lead the national assault on the World **Magic** Cup later this summer, in Amsterdam. As the rounds tick by, viewers in each **Magic** nation will be glued to the results and standings as they wait to find out who will be carrying the flag into battle. For some of the smaller nations, players in San Diego know that one determined push into the Top 32 might be enough to claim hero status back at home. For others, there's a battle royal about to happen. Among the most keenly anticipated races, USA is almost certain to have a tremendous player leading its team in Amsterdam. I'd give you the list of who is in contention, but on balance it's probably quicker to say that it's basically *everyone you've ever heard of*. Seriously, US **Magic** is in great shape right now, and it's reflected by the array of household names who have had terrific seasons. 
 
-![](http://media.wizards.com/images/magic/daily/features/feat247a_pastwinners.jpg) 
+![](https://i.ormos.uk/31/b9/31b9a62ebb43987c806830f53bed8e2b4ffd482080127e680fd9c9acc68fac4a.jpg)
 
 *Kibler, Champion 2009, and Damo da Rosa, Champion 2010* 
 
@@ -183,7 +183,7 @@ For me, the Block Constructed Pro Tour is the most exciting of the year. Why? Be
 
 Where the fun really starts, though, is in the off-the-wall cards. The dreamer cards. The surely-that-can't-beat-me cards. Without any comment from me (or my many pro deck-building spies), have a look at these five *Dragon's Maze* cards, and dream a little of the delicious, er, possibilities. 
 
-![](http://media.wizards.com/images/magic/daily/features/feat247a_cards.jpg) 
+![](https://i.ormos.uk/22/f1/22f1449005e87c050a2c164b3daf605df5b932cf504afadb405fd7cb1841e2ad.jpg)
 
  *Maze's End; Trait Doctoring; Possibility Storm; Melek, Izzet Paragon; Vorel of the Hull Clade* 
 
@@ -206,7 +206,7 @@ See you there.
   
   
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_Top.jpg) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_leftOfButton.jpg) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_Button_Static.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_RightOfButton.jpg) [![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_Bottom_Static.jpg)](https://web.archive.org/web/20140218210758/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo) 
+![](https://i.ormos.uk/78/1c/781c219798c08c119b3aaf4b9fca5b84a3d7abf7fd455b68b4dde4da001ae6f3.jpg) ![](https://i.ormos.uk/d1/ce/d1ce7ee13ef3bd9a437833c34347fa91539220743ecee526abcf01b480efcc7b.jpg) [![](https://i.ormos.uk/d6/bb/d6bb76c3b333a6699d01ee837cc1b84e06ead8f954c0ca40bfaa1e38ace8872c.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](https://i.ormos.uk/ee/ef/eeef61bf1067dec30d237aef269a3db3f5f678160d6031b6835c82070a0c4bf9.jpg) [![](https://i.ormos.uk/9b/9a/9b9af3329b10bced27fe25cb511972f0136f04290fb44a941ffcd3562c34d622.jpg)](https://web.archive.org/web/20140218210758/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo)
 
   
   
@@ -214,7 +214,7 @@ See you there.
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/azorius_02.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/08/57/085765abf60566e13ea72e8406e25c0eb53c5f264d9743b608a85b7d1521653b.jpg)
 
  
 

@@ -60,7 +60,7 @@ Carlos Romao is a Sao Paulo pro on his way to Honolulu via Atlanta. Romao has be
 
 Cash Turner has been on a nearly unbelievable hot streak this weekend. It's believable only because it can't be denied – at the end of Round 14, Turner's record was a perfect 14-0, 42 points next to his name on the tournament standings. He drew into the Top 8, where he has so far continued his perfect record. Turner is from San Jose, California, where he drafted Kaladesh “like crazy” with a group of friends and players he lovingly refers to as the “scallywags.” This is Turner's first GP Top 8, and he's already excited for Pro Tour Aether Revolt in Dublin.
 
-![](http://media.wizards.com/2016/events/gpatl16/f_gpatl16_Finals-Turner-1.jpg)
+![](https://i.ormos.uk/ff/8a/ff8a127ac42944b712752ab96f854e8f31df4532fee22cdbcf3e77150ef65a8e.jpg)
 
 Before the start of the semifinals, the remaining players all agreed that Romao had the best deck at the table. It was a base-green deck with a single white card in [Skywhaler's Shot](https://web.archive.org/web/20161010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skywhaler%27s+Shot) and a single black card in [Aetherborn Marauder](https://web.archive.org/web/20161010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherborn+Marauder).
 
@@ -92,7 +92,7 @@ Romao then began to use his [Deadlock Trap](https://web.archive.org/web/20161010
 
 “I'd just like to pretend I can do something about this,” Turner said as the pair of [Riparian Tiger](https://web.archive.org/web/20161010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riparian+Tiger)s attacked.
 
-![](http://media.wizards.com/2016/events/gpatl16/f_gpatl16_Finals-Romao.jpg)
+![](https://i.ormos.uk/e7/3a/e73a3f7b2ecc4be4c6214b0b7fd474950c6027a8a97d4d51e1a63aa7c944d44b.jpg)
 
 A turn later a [Hunt the Weak](https://web.archive.org/web/20161010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunt+the+Weak) cleared away one of Turner's blockers, [Deadlock Trap](https://web.archive.org/web/20161010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadlock+Trap) locked up the other, and Carlos Romao took the first game.  
   
@@ -131,7 +131,7 @@ Romao took a mulligan. As he shuffled the two players chatted about the venue. T
 
 Romao again got a leg up on Turner, playing a turn two [Kujar Seedsculptor](https://web.archive.org/web/20161010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kujar+Seedsculptor). A few turns later Turner tried to block with a [Glint-Sleeve Artisan](https://web.archive.org/web/20161010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint-Sleeve+Artisan), but lost it to an [Ornamental Courage](https://web.archive.org/web/20161010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornamental+Courage).
 
-![](http://media.wizards.com/2016/events/gpatl16/f_gpatl16_Final-Turner-2.jpg)
+![](https://i.ormos.uk/cf/68/cf6811a88225d98dec6eb71558b933b0cab740072e052437768efa2e3de4a5f6.jpg)
 
 Turner then added a [Propeller Pioneer](https://web.archive.org/web/20161010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Propeller+Pioneer) and a servo to his side of the battlefield, while Romao's Seedsculptor stood alone amongst Romao's mono-Forests.
 

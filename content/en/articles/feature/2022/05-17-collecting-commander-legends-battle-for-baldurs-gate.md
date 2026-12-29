@@ -89,7 +89,7 @@ You can find a foil-etched version of your favorite Commander from *Commander Le
 
 ![](https://media.wizards.com/2022/clb/en_oh6nfkHvrx.png) ![](https://media.wizards.com/2022/clb/en_JMfWPi90MT.png)
 
-![Photo of foil-etched Lae'zel, Vlaakith's Champion](https://media.wizards.com/2022/images/daily/WY23bsdtwD.jpg)
+![Photo of foil-etched Lae'zel, Vlaakith's Champion](https://i.ormos.uk/3e/4d/3e4de230eb89c4844f14e060720473917716f2083694f714cf5485a544bdaf28.jpg)
 
 Cards can be foil etched in a variety of ways. *Commander Legends*, *Strixhaven: School of Mages*, *Kamigawa: Neon Dynasty*, and *Streets of New Capenna* all featured foil-etched cards, but in each case, the application of foil etching was different. For *Commander Legends: Battle for Baldur's Gate*, we are using the same process as *Commander Legends*—the foil-etched cards use their own matte frame with a special varnish, giving them a brilliant sheen. This is the style of foil etching we'll be using as our standard approach in the future, though we may still riff on it from time to time.
 

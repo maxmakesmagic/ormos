@@ -113,7 +113,7 @@ Two weeks ago, Bant Company was the deck to beat and an auto-inclusion in any St
 
 Going into Pro Tour *Shadows over Innistrad*, the leaders in the polls were Mono White Humans and Bant Company. Clearly, this isn't the case today. What happened along the way, and what do we need to do for these two strategies to shine again?
 
-![](http://media.wizards.com/2016/events/gptok16/gpTokyo2016_Day2_DeckTechWatanabe1.jpg)  
+![](https://i.ormos.uk/e9/54/e954b018e2a5198650b6e12dfbbdfd6cb4c3f3581e5c40adbab1f91ed3d6f922.jpg)\
 *Yuuya Watanabe has the solution.*
 
 Well, a certain genius going by the name of Yuuya Watanabe has found a way to ensure both decks' survivability.
@@ -152,7 +152,7 @@ When paired against a control deck, you'd want to assume the role of the aggress
 
 "It's like playing with 8 [Tarmogoyf](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)s in Standard. The strength of [Tarmogoyf](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) is that it adds a lot of power to the board for just 2 mana. [Lambholt Pacifist](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lambholt+Pacifist) feels like it is almost always 4 power for 2 mana. [Thalia's Lieutenant](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%27s+Lieutenant) is the same, also around 4 power or more for 2 mana. This should be the way to play Bant Company, because it is an "attacking" deck at heart. Why else would you play [Reflector Mage](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage) or [Bounding Krasis](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bounding+Krasis) if your primary game plan is otherwise?"
 
-![](http://media.wizards.com/2016/events/gptok16/gpTokyo2016_Day2_DeckTechWatanabe2.jpg)  
+![](https://i.ormos.uk/33/45/33451ad8b60d6cb2ba9294ea92744137fbee583cb3bf2d99aed34e8eefb305ae.jpg)\
 *Watanabe shares the "secrets" of his deck.*
 
 The deck functions very much like a Mono White or White-Blue Humans deck, and yet has the ability to play like Bant Company as well.

@@ -82,31 +82,31 @@ Hello, everyone, and welcome to my first *Ikoria: Lair of the Behemoths* preview
 
 **Andrew Veen**
 
-![Andrew Veen](https://media.wizards.com/2020/images/daily/iko_AndrewVeen.png)
+![Andrew Veen](https://i.ormos.uk/27/91/2791c26694e6983a4b00b0aad573f6cb3f09ec97a8aaf155adeccf99c0820b2d.png)
 
 Andrew got his start in R&D doing design work on game called *Kaijudo*. We make a trading card game for the Japanese market called *Duel Masters*, and *Kaijudo* was our attempt to bring it to the United States. Andrew then transitioned from designing *Kaijudo* to designing *Duel Masters*. We borrowed him from time to time to do *Magic* design (he was on the design team for *Shadows over Innistrad* and the development teams for *Guilds of Ravnica* and *Theros Beyond Death*, as well as working on various supplemental products), and eventually he moved over fulltime to doing *Magic* design. Andrew was my "strong second" on this set, meaning he oversaw handling of the file and did a lot of the larger organizational elements of the vision design (scheduling meetings, sending out homework assignments, etc.).
 
 **Corey Bowen**
 
-![Corey Bowen](https://media.wizards.com/2020/images/daily/iko_CoreyBowen.png)
+![Corey Bowen](https://i.ormos.uk/21/c2/21c26cb2427ad7050a564b74aed5827234f16da80ceae405d966ab12159eea7c.png)
 
 Corey started as a summer college intern. We liked him so much that after he graduated, we gave him a fulltime job. Corey has worked on numerous design teams and currently has the responsibility of designing many of the Commander decks that are forthcoming, including the ones for *Ikoria*. I like to get new designers on my Vision Design team as they're full of new ideas, and Corey is no exception.
 
 **Dave Humpherys**
 
-![Dave Humpherys](https://media.wizards.com/2020/images/daily/iko_DaveHumpherys.png)
+![Dave Humpherys](https://i.ormos.uk/a4/4e/a44ea7618cfe87a5de1c0f0e148bd961479da0c68e8e269d2c3f48e20d3888f8.png)
 
 I first met Dave Humpherys on the Pro Tour back in my feature match–judging days. Dave would go on to become a Pro Tour Hall of Famer. He then went on to work in game design at other companies and eventually made his way to Wizards. Dave has worked on numerous design teams and has led or co-led a lot of development teams and Set Design teams (*Avacyn Restored*, *Journey into Nyx*, *Conspiracy*, *Fate Reforged*, *Dragons of Tarkir*, *Shadows over Innistrad*, *Amonkhet*, *Hour of Devastation*, *Unstable*, *Dominaria*, and *War of the Spark*). Dave is the set design lead for *Ikoria*, and he likes being on the Vision Design team so he can help shape the vision as well as better understand it. Having Dave on a Vision Design team always makes it better.
 
 **Peter Lee**
 
-![Peter Lee](https://media.wizards.com/2020/images/daily/iko_PeterLee.png)
+![Peter Lee](https://i.ormos.uk/4a/47/4a47db132a96d728294fa908d8d7b5cd917d0179ff5fa43564f58182ec58e586.png)
 
 Peter is an amazing tabletop game designer who worked on both the *Dungeons & Dragons* miniature line as well as the roleplaying game before coming over to the *Magic* team. Peter was my "strong second" on both *War of the Spark* and *Throne of Eldraine*. He's a very inventive card designer (he designed [Gingerbrute](https://web.archive.org/web/20200406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gingerbrute), my favorite card in *Throne of Eldraine*) and didn't disappoint on the *Ikoria* Vision Design team.
 
 **Mark Rosewater (lead)**
 
-![Mark Rosewater](https://media.wizards.com/2020/images/daily/iko_MarkRosewater.png)
+![Mark Rosewater](https://i.ormos.uk/d6/cf/d6cf4b87feed874d8689bf20b9bbbb62e8d68b521867f4a752d6c88165aea9f9.png)
 
 And then there's me. You know me. Not much new to say.
 
@@ -141,7 +141,7 @@ That led us to a mechanic called champion, something we had done in *Lorwyn*.
 
 Champion had been designed as a flavorful type of evolution. Card A becomes Card B, but to avoid things playing out the same every game, Card B could change from any card of a certain creature type (Faeries in the [Mistbind Clique](https://web.archive.org/web/20200406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique) example above). Mechanically, this was executed by exiling a creature when the creature with champion enters the battlefield. Then, to offset the card disadvantage of the mechanic (it acted a lot like an Aura), you got the original creature back if the creature with champion left the battlefield. This was a noble attempt, but the mechanic didn't really connect with the players. The gameplay was functional but not exciting, and it lacked a flavor that made any sense. Again, could we learn from our mistake? It turns out we could, and in a pretty exciting way.
 
-![](https://media.wizards.com/2020/images/daily/5fhJtV4DNg.jpg)
+![](https://i.ormos.uk/60/28/602833217ebb6a483ccc0d395d7d882c56adaf43c3c526adec10049deaf45698.jpg)
 
 Colossification | Art by: [Johan Grenier](https://web.archive.org/web/20200406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Johan%20Grenier%22%5D)
 

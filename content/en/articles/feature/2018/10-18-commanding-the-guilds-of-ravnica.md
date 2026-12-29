@@ -247,7 +247,7 @@ The best plan for Boros decks is to carefully measure out their threats. Putting
 
 Pick your commander and start building! Starting with awesome options in *Guilds of Ravnica* will only take you so far. *Core Set 2019* and beyond is where the real Commander action happens, but knowing what your guild can do means you'll be ready to choose what you need in your deck to make it work. Plus, [the upcoming](/en/articles/feature/2018/09-25-guilds-of-ravnica-guild-kits) [*Guilds of Ravnica*](/en/articles/feature/2018/09-25-guilds-of-ravnica-guild-kits)[Guild Kits](/en/articles/feature/2018/09-25-guilds-of-ravnica-guild-kits) put even more on-theme (and on-guild) options into your hands.
 
-![](https://media.wizards.com/2018/images/daily/j9AEXiVHbP.png)
+![](https://i.ormos.uk/49/b4/49b4db1de3877ebe99c9b52c44a185af2a2e7634cf63a931d3a90b57d4e7f827.png)
 
 For even more inspiration (and a few decklists) around *Guilds of Ravnica* commanders, check out some of these creations from the incredible Commander YouTube community:
 

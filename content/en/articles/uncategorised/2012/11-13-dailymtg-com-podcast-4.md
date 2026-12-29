@@ -78,7 +78,7 @@ Expect to find the podcast on iTunes in the coming weeks.
 
 ### The Guest:
 
-![](http://media.wizards.com/images/magic/daily/activity/da1102_ryan.jpg)
+![](https://i.ormos.uk/04/69/0469bc299c1ddcace9494f80544145b53f7a8979eafc80637d587074dec96f95.jpg)
 
 Ryan Spain is a **Magic** Digital Designer in R&D. His primary responsibilities are the ongoing design of features and game play presentation for the **Magic Online** beta client and the smooth transition of new card sets from paper to **Magic Online**. He also does his share of playtesting for upcoming sets, and recently finished his first stint on the design team of an upcoming **Magic** set. Follow him on Twitter: [@ryanspain](https://twitter.com/ryanspain).
 

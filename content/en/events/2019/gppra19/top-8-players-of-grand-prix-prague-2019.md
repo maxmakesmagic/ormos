@@ -56,7 +56,7 @@ After fifteen rounds, with 2,492 others eliminated, only eight players remained 
 
 * * *
 
-![](http://media.wizards.com/2019/events/gppra19/t8_chabot.jpg)
+![](https://i.ormos.uk/00/24/0024e0cc66ee27f76503e20060bb2276b52740bfc2bdb139e0fef9a58e793712.jpg)
 
 **Name:** Yves Chabot
 
@@ -84,7 +84,7 @@ Green-White Auras with three [Phalanx Leader](https://web.archive.org/web/201901
 
 * * *
 
-![](http://media.wizards.com/2019/events/gppra19/t8_huschenbeth.jpg)
+![](https://i.ormos.uk/f8/c8/f8c88140022823912d072d4bb1713ce04f71efe62c8f04ac5bb1214c84dfb67f.jpg)
 
 **Name:** Arne Huschenbeth
 
@@ -112,7 +112,7 @@ Five Grand Prix Top 8s. Beating Alex Kotlenko in an FNM Draft.
 
 * * *
 
-![](http://media.wizards.com/2019/events/gppra19/t8_dehaan.jpg)
+![](https://i.ormos.uk/f6/b2/f6b2dae35f7bb9bce25a4b7243d1fc0d465f0455943670b610897c544dd784b6.jpg)
 
 **Name:** Rob de Haan
 
@@ -140,7 +140,7 @@ Green-Blue Madness (thanks LSV). 3-0. Splashed [Reanimate](https://web.archive.o
 
 * * *
 
-![](http://media.wizards.com/2019/events/gppra19/t8_vinci.jpg)
+![](https://i.ormos.uk/0e/3a/0e3a0863fee42af8b229e0282ddb625f1964d323ff80360f7dc48725ed2b03cc.jpg)
 
 **Name:** Stefano Vinci
 
@@ -168,7 +168,7 @@ Red-White Aggro, three [Warleader's Helix](https://web.archive.org/web/201901130
 
 * * *
 
-![](http://media.wizards.com/2019/events/gppra19/t8_morgenstern.jpg)
+![](https://i.ormos.uk/50/a3/50a352e817ee35e94a501ea5b0468e0f3a9be51223ede519a0cc4e33e2128307.jpg)
 
 **Name:** Anton Morgenstern
 
@@ -196,7 +196,7 @@ White-blue. 3-0. [Miraculous Recovery](https://web.archive.org/web/2019011300000
 
 * * *
 
-![](http://media.wizards.com/2019/events/gppra19/t8_vieren.jpg)
+![](https://i.ormos.uk/06/6b/066b06f5278e39e9ce7a6ecb44c4ac1028eac204f2c98ed40b9c22ac6ba5cff9.jpg)
 
 **Name:** Pascal Vieren
 
@@ -224,7 +224,7 @@ One Pro Tour Top 8, three Grand Prix Top 8s, World *Magic* Cup finalist, Platinu
 
 * * *
 
-![](http://media.wizards.com/2019/events/gppra19/t8_rosdahl.jpg)
+![](https://i.ormos.uk/81/d8/81d85946355a6788b265f3bb34667f870c44249487de8203b4821dac529a150c.jpg)
 
 **Name:** Alexander Rosdahl
 
@@ -252,7 +252,7 @@ Black-green splashing for [Unburial Rites](https://web.archive.org/web/201901130
 
 * * *
 
-![](http://media.wizards.com/2019/events/gppra19/t8_angelin.jpg)
+![](https://i.ormos.uk/23/98/2398011e69a188a7bfe05aabb5f75295578d1ce4dc6875f595cc3f3aa6a059df.jpg)
 
 **Name:** Marcus Angelin
 

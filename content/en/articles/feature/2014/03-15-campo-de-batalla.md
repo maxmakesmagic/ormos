@@ -67,7 +67,7 @@ Travel around Latin America can prove prohibitive, which often poses a barrier t
 
 Historically, Brazil has been the powerhouse of Latin America. They have produced a Hall of Famer (Paulo Vitor Damo da Rosa), a World Champion (Carlos Romão), 11 Grand Prix wins, and two Pro Tour wins. No other Latin American country comes close to the pedigree that Brazil can boast, and they have brought some of their best to Buenos Aires. In addition to the aforementioned Hall of Famer Damo da Rosa, the current top Brazilian player in the world, 10th-ranked Willy Edel, has come to try pad his Pro Point total. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/cdb_Damo%20da%20Rosa.jpg)
+![](https://i.ormos.uk/1d/ee/1dee50502e71344b9e1080e2d0b1c0ede1eaaead679f5170afcbc1fb2574d678.jpg)
 
 *Paulo Vitor Damo da Rosa* 
 
@@ -83,7 +83,7 @@ Jose Francisco Da Silva, winner of GP Rio de Janeiro, has also made the trip, gi
 
 But Buenos Aires is well-defended this year. Leading the pack is Monsalve, the captain of last year's Argentinean World **Magic** Cup team. In addition to his finals appearance back in 2009's Grand Prix Rio, Monsalve fought through a difficult field in Rio de Janeiro early last year to make his second Grand Prix Top 8, proving that he is more than up to the task of taking the top Brazilian players on. He is joined by all three members of his WMC team, Sergio Ramadan, Fernando David Gonzales, and Javier Vassalo. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/cdb_Monsalve.jpg)
+![](https://i.ormos.uk/33/c9/33c9abf446adacf31fe936ea8598eaea28e34073a9bd7eb3dcfa3196f4838cc3.jpg)
 
 *Andres Monsalve* 
 
@@ -91,7 +91,7 @@ But Buenos Aires is well-defended this year. Leading the pack is Monsalve, the c
 
 Also in the mix are two strong players from the Top 8 of last November's Grand Prix Santiago: Matias Soler and Nicolas De Nicola. De Nicola is of particular interest thanks to his performance at last month's Pro Tour *Born of the Gods*, where his 82nd place performance put him atop any of the players in this event, Edel and Damo da Rosa included. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/cdb_De%20Nicola.jpg)
+![](https://i.ormos.uk/91/46/9146444aa8844e42dd517cb2184ea797b9f3cf97c39dcf3cda5724f36db6b1a6.jpg)
 
 *Nicolas De Nicola* 
 
@@ -99,7 +99,7 @@ Also in the mix are two strong players from the Top 8 of last November's Grand P
 
 In addition to the strong hometown crowd, another country has offered up a challenge to Brazil's Latin American dominance: Chile. Coming in with a team that is over a dozen strong, the Chileans are represented by one of the strongest new performers on the Pro Tour: 2013 Rookie of the Year Felipe Tapia Becerra. Becerra is a phenom, boasting a 63% match win percentage on the Pro Tour going into Pro Tour *Born of the Gods*, which he accrued over his four Pro Tours last year. Known affectionately by his countrymen as "Captain Rookie," Becerra has also proven adept at navigating the larger Grand Prix events, finishing in the Top 8 twice, including a finals appearance in Grand Prix Warsaw last year. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/cdb_Becerra.jpg)
+![](https://i.ormos.uk/58/c4/58c40424e52c2b2a04939248df2e9727b65af810472007b558801c5f76f71d48.jpg)
 
 *Felipe Tapia Becerra* 
 

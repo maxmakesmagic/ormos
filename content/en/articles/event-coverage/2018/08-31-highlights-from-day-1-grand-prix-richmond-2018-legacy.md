@@ -102,16 +102,16 @@ When I caught up with Allsup he had already picked up his third loss but was in 
 
 Legacy lends itself to some interesting board states. With access to nearly the entire library of *Magic*, games can feature cards printed decades apart from each other.
 
-![](http://media.wizards.com/2018/events/gpric18-legacy/GPRichmond18_GoblinTokens.JPG)  
+![](https://i.ormos.uk/32/62/3262e7e80f22c2ee5b4be2e1bc358b05d4a1fb6527cd00568ce13bf38ab6f424.jpg)\
 *That's a lot of Goblin tokens*
 
-![](http://media.wizards.com/2018/events/gpric18-legacy/GPRichmond18_AetherVials.JPG)  
+![](https://i.ormos.uk/cf/4e/cf4e55a2ff8d63d71293d48b0494220d142e6faccf10907f3e55837977c2c313.jpg)\
 *One, two, three four, I declare a Vial war*
 
-![](http://media.wizards.com/2018/events/gpric18-legacy/GPRichmond18_Dredge.JPG)  
+![](https://i.ormos.uk/bb/4a/bb4a13e31c2cfc09e18f92cff2c0f84e0389b4c5d42135dbb308933f550ed955.jpg)\
 *Still had all these in my graveyard*
 
-![](http://media.wizards.com/2018/events/gpric18-legacy/GPRichmond18_Lookwhoshowedup.JPG)  
+![](https://i.ormos.uk/35/cd/35cd7d75ee2467e589e8507ecb5a2ae82c372ca827e85dbe8a48d129c6c7f7be.jpg)\
 *Look who decided to show up in Legacy...*
 
 Sometimes things escalate quickly.
@@ -120,11 +120,11 @@ And sometimes friends show up.
 
 But Grand Prix are more than just the main event. They are also a place to just enjoy everything *Magic* has to offer.
 
-![](http://media.wizards.com/2018/events/gpric18-legacy/GPRichmond18_GabbyKun.JPG)  
-![](http://media.wizards.com/2018/events/gpric18-legacy/GPRichmond18_AshlenRose.JPG)  
+![](https://i.ormos.uk/1b/f4/1bf410adb3d0fec617ac9b41f6fe9fea6bb92f2138744d1ec4e7e29a002df020.jpg)\
+![](https://i.ormos.uk/9a/66/9a66f64caa72f5af0548436160b97f3cfda55296b3b001b7f95a98d382af5e20.jpg)\
 *Cosplayers Gabby Kun and Ashlen Rose show us what happens when Innistrad meets Ixalan*
 
-![](http://media.wizards.com/2018/events/gpric18-legacy/GPRichmond18_Commander.JPG)  
+![](https://i.ormos.uk/b6/98/b698eb807d924de4669eb9c3cd1ca102b0806d5c5bbbf7c13f3d1ac7547b1bff.jpg)\
 *What's better than taking one turn? Taking all the turns in Commander*
 
 # Reid's Run

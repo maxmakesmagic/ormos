@@ -300,7 +300,7 @@ The problem is that there is still no easy replacement for [Ugin, the Spirit Dra
 
 This is the most common variant; Paul Ferret, currently at 10 wins and 2 losses after just beating No. 18 Martin Dang in the feature match area, was doing well with the deck in particular. An unusual aspect of his build was that he included 4 [Hedron Crawler](https://web.archive.org/web/20160320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Crawler), but he had a good reason for that: "I was playing [Kozilek's Return](https://web.archive.org/web/20160320000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Return) at first, but I realized that it was only good against aggro matchups. Against Control or Rally, which I expected to face more, I noticed that having a turn-two accelerant is really good, so I maximized on 8 mana dorks."
 
-![](http://media.wizards.com/2016/events/gppar16/Paul-Ferret.jpg)  
+![](https://i.ormos.uk/30/80/308038c5812552e1c3740a859041983dc6b2059e7f772da0a948935cac76d452.jpg)\
 *Paul Ferret, pledging his allegiance to Chandra*
 
 Cards from this deck that will rotate out of Standard:

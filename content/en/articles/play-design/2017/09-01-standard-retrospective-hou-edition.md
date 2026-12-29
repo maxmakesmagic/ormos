@@ -70,7 +70,7 @@ The first thing we're trying to do is print more answers. This is something we h
 
 In Standard, we had spells that could destroy creatures but not Vehicles, Planeswalkers but not artifacts, and so on. Answers were not efficient, and many games came down to having the right answer at the right time. The lack of efficient answers meant it was usually safer to play a proactive deck like Mardu Vehicles or [Aetherworks Marvel](https://web.archive.org/web/20170901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel), and decks like control and midrange really struggled. The existence of strong answers hopes to change all that, and we are starting to see that now with *Hour of Devastation*.
 
-![Abrade](http://media.wizards.com/2017/images/daily/cardart_HOU_Abrade.jpg)
+![Abrade](https://i.ormos.uk/6b/6c/6b6cc686691f7d39317b11e13a1dad6a04d6e4a7acaf642987d0a70cc5638961.jpg)
 
 [Abrade](https://web.archive.org/web/20170901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrade) | Art by [Jonas De Ro](https://web.archive.org/web/20170901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bJonas%5d+%5bDe%5d+%5bRo%5d)
 
@@ -124,7 +124,7 @@ Takeaways on the format:
 
 Last week, a group of young Japanese players visited Wizards of the Coast as part of their Youth Ambassador Program. They got a tour of Wizards, visited some of our local game stores, received infinite *Magic* swag, and played *Magic* with game designers from R&D. These kids love *Magic* and had a great time playing with us. I was really impressed with their skill and how well they knew the game, especially given how young they were. It was great to see passionate kids play the game they love and meet some of their *Magic* heroes.
 
-![Back row left to right: Adam Prosak, Dan Burdick, and Melissa DeTora. Front Row: Future Pro Tour Champion Rintaro Funabiki.](http://media.wizards.com/2017/images/daily/PD20170901_Ambassador.jpg)
+![Back row left to right: Adam Prosak, Dan Burdick, and Melissa DeTora. Front Row: Future Pro Tour Champion Rintaro Funabiki.](https://i.ormos.uk/81/c7/81c7e6f5b8a6be9f75155da0d3753799c8ffc1aefc414ddfbdc6941dca53acbf.jpg)
 
 *Back row, left to right: Adam Prosak, Dan Burdick, and Melissa DeTora. Front row: Future Pro Tour Champion Rintaro Funabiki.*
 

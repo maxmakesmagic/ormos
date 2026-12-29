@@ -58,7 +58,7 @@ With qualification already assured for the Pro Tour in Washington D.C. next Febr
 
 The Jeskai deck was typically tempo in the early stages, but not necessarily to Corvese's best advantage. He had mulliganed to six, and remained stuck on four mana for several turns, meaning that his [Crippling Chill](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crippling+Chill) and [Force Away](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Away) were more gap-stoppers than back-breaking tempo plays. Still, the damage was accumulating. Hwang simply replayed/untapped his relevant forces, and pressed his advantage. Corvese was using any number of spells to keep in the game – another [Force Away](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Away), [Deflecting Palm](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deflecting+Palm) – and suddenly Hwang was in range of fiery death. He looked to take out [Mystic of the Hidden Way](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+of+the+Hidden+Way), but Corvese had done enough damage for [Jeskai Charm](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Charm) to be lethal. 
 
-![](http://media.wizards.com/2014/events/gporl14/Quarterfinals%20-%20Eugene.jpg)
+![](https://i.ormos.uk/cd/41/cd415a0066add34ff3487d6e6f780ffdb12a7b5690e7adb06364b4938fe1aa98.jpg)
 
   
 
@@ -70,7 +70,7 @@ The Jeskai deck was typically tempo in the early stages, but not necessarily to 
 
 In the battle of Mardu versus Jeskai, there are going to be fireworks sometimes, since both Clans would like to be on the front foot. It was the Mardu, and Hwang, that won that particular battle, quickly dropping Corvese to 6, and constantly leaving him vulnerable to tricks during combat, having been forced to tap out for more creatures, attempting to stabilize the board. That's not really a place that Jeskai wants to be – those Prowess creatures just aren't as impressive once they're staying at home – and it was quickly all square.
 
-![](http://media.wizards.com/2014/events/gporl14/Quarterfinals%20-%20Harry.jpg)
+![](https://i.ormos.uk/16/cc/16cc1aac0d8b1b9fe73277a298f692b30c83e2fcd56ab664338c47ee850454e9.jpg)
 
   
 

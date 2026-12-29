@@ -73,7 +73,7 @@ If Jůza went 2-0, there was nothing anyone could do about it, not even the unde
 
 Much of the drama happened in Round 10. In the feature match area sat four of the five players in contention— Jůza, Calcano, Wu, and Damo da Rosa.
 
-![](http://media.wizards.com/2017/events/pthou/DM_Playoff.jpg)  
+![](https://i.ormos.uk/0f/39/0f392af7f6ee1feac7785a5aa0c75d4625313f9867fafebbc3e1a55f6eaace1a.jpg)\
 *Many of the players chasing the 2016-17 Draft Master title were battling in the Round 10 feature match area.*
 
 Both Da Rosa and Calcano were on Blue-Red decks, looking to get in damage hard and fast. For Da Rosa, the deck worked well, as he defeated Shintaro Kurata to remain undefeated. But for Calcano, Elias Watsfeldt made the Calculator work for every point of damage, and despite two great games that they split one apiece, in the third, Watsfeldt's turn-three [Pride Sovereign](https://web.archive.org/web/20170729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pride+Sovereign) ran away with the match. Tim Wu also fell to (12) Martin Müller, despite seeming to race three 4/4 angels well.
@@ -84,7 +84,7 @@ After the second-to-last Draft round, Martin Jůza was still ahead by a match. I
 
 In Round 12, all Matsoukas and Damo da Rosa could do was win, and then hope Jůza lost. Though both of them won, so did Jůza. It was his race to lose, but he sprinted through the finish line.
 
-![](http://media.wizards.com/2017/events/pthou/juza_dm.jpg)  
+![](https://i.ormos.uk/a1/21/a1214569e307b059761b3812418c4b8e5c2c3f40c55ae31e45fb2e98f098e581.jpg)\
 *Your Pro Tour Draft Master for 2017 is new Hall of Fame­–elect Martin Jůza!*
 
 After the dramatic win, I sat down with Martin, who's having the weekend of a lifetime.

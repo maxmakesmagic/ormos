@@ -86,7 +86,7 @@ They were on the coast of Bogardan in a cove with a wide stretch of beach, prote
 
 All that was left was the skyship's Thran metal skeleton, nearly two hundred feet long, and the bulky coils of its engines. The rest of its hull and interior had decayed away or been destroyed in the battle that had sent it to the bottom of the sea. Jhoira's mechanical owl flew over it, giving her an overhead view of the wreck through its eyes. *It looks worse than it is*, Jhoira thought. She touched the locket around her neck, reminding herself that she had options, if the ship's core was more damaged than she hoped.
 
-![Art by Kev Walker](https://media.wizards.com/2018/images/daily/c4rd4r7_n0YOznqJXR.jpg)
+![Art by Kev Walker](https://i.ormos.uk/4c/20/4c209330fd7c2af9fdefdc56e9967533d2d46a6c4f8b60d4145946c3ad21e416.jpg)
 
 Art by [Kev Walker](https://web.archive.org/web/20180328000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Kev+Walker%22%5d)
 
@@ -122,7 +122,7 @@ Hadi and the other salvagers joined Jhoira and Tiana in the Thran skeleton that 
 
 But the first, most important component sat nestled in its metal cradle in the depths of the engine. It was the Powerstone.
 
-![Worn Powerstone](https://media.wizards.com/2018/images/daily/cardart_C17_Worn-Powersone.jpg)
+![Worn Powerstone](https://i.ormos.uk/0a/b8/0ab8284e8a06fbb0b47c12da643095a38eca23d712126e7b57425c3c7396417b.jpg)
 
 [Worn Powerstone](https://web.archive.org/web/20180328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worn+Powerstone) | Art by [Henry G. Higginbotham](https://web.archive.org/web/20180328000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Henry+G.+Higginbotham%22%5d)
 
@@ -196,7 +196,7 @@ She dispatched another cultist with a thrust to the chest and the cleric flung a
 
 The owl's gaze focused in, and as the cleric cast another death burst, Jhoira spotted the faint gold light that shone around the woman as the spell struck her. *Not a shield*, she thought, starting to smile. It was an immunity to magic, and she had seen it before.
 
-![Art by Magali Villeneuve](https://media.wizards.com/2018/images/daily/c4rd4r7_OEKrEFIBrZ.jpg)
+![Art by Magali Villeneuve](https://i.ormos.uk/ae/f3/aef3805f97170ce548407330eb96397c1a9796c27c0f7697282c83171ae61714.jpg)
 
 Art by [Magali Villeneuve](https://web.archive.org/web/20180328000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Magali+Villeneuve%22%5d)
 
@@ -250,7 +250,7 @@ They were sitting in the garden of the Capashen townhouse, and it was late morni
 
 Danitha didn't resemble Gerrard, except in her warrior bearing. Her hair was pulled back, the sides shaved to better fit under a helmet, and her face was tanned and weathered. Jhoira had known she was a knight of Benalia, but she had thought Danitha would want to follow in the steps of her famous predecessor.
 
-![Art by Chris Rallis](https://media.wizards.com/2018/images/daily/c4rd4r7_wrMnKNXNBS.jpg)
+![Art by Chris Rallis](https://i.ormos.uk/70/82/7082e7e1539455111fac35a4bb7dcb2021489ac760e332afcf7da9710b84d45f.jpg)
 
 Art by [Chris Rallis](https://web.archive.org/web/20180328000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Chris+Rallis%22%5d)
 
@@ -300,7 +300,7 @@ Raff was lucky she realized it was an illusion, not an attack. The garden had va
 
 "I can tell it's there, but I can see the house and the garden through it." Shanna gave Raff a thoughtful glance. "So is he any good?"
 
-![Art by John Stanko](https://media.wizards.com/2018/images/daily/c4rd4r7_ZAM3j3MoM5.jpg)
+![Art by John Stanko](https://i.ormos.uk/68/e6/68e6d37493ca17daca49ef2ff8325532be6a1c75e509c4f03ce3f564bcd26339.jpg)
 
 Art by [John Stanko](https://web.archive.org/web/20180328000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22John+Stanko%22%5d)
 
@@ -358,7 +358,7 @@ With a rush of wind and golden light, Ajani Goldmane appeared on the shore. He g
 
 "—a friend to arrive." Jhoira smiled. "*Now* we are ready."
 
-![Ajani, Valiant Protector](https://media.wizards.com/2018/images/daily/cardart_AER_Ajani-Valiant-Protector.jpg)
+![Ajani, Valiant Protector](https://i.ormos.uk/69/2a/692a032d144f5b62fd0e633495ed287d944d254df67087bd683b8f92b7272ff7.jpg)
 
 [Ajani, Valiant Protector](https://web.archive.org/web/20180328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%2C+Valiant+Protector) | Art by [Anna Steinbauer](https://web.archive.org/web/20180328000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Anna+Steinbauer%22%5d)
 

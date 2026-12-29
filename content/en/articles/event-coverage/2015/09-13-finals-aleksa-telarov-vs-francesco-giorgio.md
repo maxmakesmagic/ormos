@@ -56,7 +56,7 @@ Not feeling like playing the waiting game again, Giorgio decided to put himself 
 
 Telarov tried to buy himself some time with [Aspiring Aeronaut](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aspiring+Aeronaut) and [Ringwarden Owl](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ringwarden+Owl), however, [Kytheon's Irregulars](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kytheon%27s+Irregulars) cleared the path for Giorgio's offensive. An [Enshrouding Mist](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enshrouding+Mist) on his [Stalwart Aven](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stalwart+Aven) was enough to cause Telarov to shuffle up his cards!
 
-![](http://media.wizards.com/2015/events/gpmad15/gpmad15_finals_giorgio.jpg)  
+![](https://i.ormos.uk/d7/73/d773e37204a503397e0a634568e6c19568d026765511c37b95385e4ede8283d0.jpg)\
 *Francesco Giorgio* 
 
 **Francesco Giorgio 1-0 Aleksa Telarov** 
@@ -67,7 +67,7 @@ Just when it looked like the Italian could make a run for it with [Scrapskin Dra
 
 He added a second copy the following turn, while Giorgio had only drawn lands over the course of his past turns. When his deck delivered yet another Plains, he shuffled up to get ready for the final game.
 
-![](http://media.wizards.com/2015/events/gpmad15/gpmad15_finals_telarov.jpg)  
+![](https://i.ormos.uk/b6/eb/b6eb3b63e9dcc8ee5084e7dbf93baa76381b1c3cf4776471d5f783b47ccdd23f.jpg)\
 *Aleksa Telarov* 
 
 **Francesco Giorgio 1-1 Aleksa Telarov** 

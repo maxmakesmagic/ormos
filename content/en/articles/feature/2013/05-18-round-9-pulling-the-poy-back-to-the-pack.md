@@ -75,7 +75,7 @@ Neither was the mulligan to four cards that doomed him in the second game and ma
 
 The first game, however, was certainly something to talk about.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r9_froehlich_watanabe.jpg)  
+![](https://i.ormos.uk/e2/bf/e2bf34351e0f91e37c1759ff48930b8208b0f5da3c77927f286f2d51e84a178a.jpg)\
 *Eric Froehlich is hoping to keep Yuuya Watanabe from picking up anymore momentum in their race to the Player of the Year title. A win for Froehlich in this round has helped that cause.* 
 
  
@@ -86,7 +86,7 @@ But [Dreg Mangler](https://web.archive.org/web/20130518000000/https://gatherer.w
 
 What enabled Froehlich's quick, tempo-fueled first game win was his aggressive use of removal. Facing down the two fliers, along with [Simic Fluxmage](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Fluxmage) and a [Murmuring Phantasm](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murmuring+Phantasm), Froehlich used [Putrefy](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrefy)—one of the premium removal spells in the format—on the lowly 0/5 Defender in order to keep the pressure high and put Watanabe to single digits.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r9_watanabe.jpg)  
+![](https://i.ormos.uk/12/de/12de55448d92bba0c08fd3524b7b173a82310f43eb23645169aede91c9148408.jpg)\
 *Watanabe's Azorius deck has fliers and roadblocks, but when the roadblocks are torn down, things get hairy when it comes time to race.* 
 
  
@@ -101,7 +101,7 @@ Watanabe, naturally, had lethal on the board otherwise.
 
 The second game offered none of the drama of the first, as a [Dreg Mangler](https://web.archive.org/web/20130518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreg+Mangler) and some bloodrush-fueled attacks killed Watanabe fairly quickly.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/r9_froehlich.jpg)  
+![](https://i.ormos.uk/b7/d6/b7d6a457af1b69c2e0882333e3f07ccb420a6cb504824fc0724f9d4cd64c6edd.jpg)\
 *Froehlich makes short work of his opponent in Round 9.* 
 
  

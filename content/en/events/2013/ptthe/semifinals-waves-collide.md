@@ -98,7 +98,7 @@ Devotion, and Mono-Blue Devotion in particular, is the biggest story of the week
 
 Piloting the two very similar but not identical decks were Sam Black and Pierre Dagen. Black, a member of Team StarCityGames, was already a well-accomplished pro and deck builder before this event, whereas it was Dagen's first time in the Pro Tour spotlight, after a Grand Prix Top 8 last year. The other big story of the event clearly was the rise of a new crop of French players, with Dagen and Dezani both making their first Pro Tour Top 8.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/sf_black_dagen.jpg)
+![](https://i.ormos.uk/6e/81/6e8191b0ecc1d82ec3b33f078a40930aab3027683b1b3b0643610a51c7360afc.jpg)
 
   
 *Sam Black and Pierre Dagen match God for God and merfolk for merfolk in the Mono-Blue Devotion match-up.* 
@@ -119,7 +119,7 @@ In the second game, Black had the initial advantage with [Cloudfin Raptor](https
 
 Ahead in life, Black was able to force a trade between his 2/1 tokens and some of Dagen's 3/2 tokens, but now the presence of [Nightveil Specter](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter) made itself felt. While Black was thoroughly out of gas, Dagen continued to cast spell after spell: [Tidebinder Mage](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidebinder+Mage) tapping down Black's [Frostburn Weird](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostburn+Weird), [Jace, Architect of Thought](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought), [Thassa, God of the Sea](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%2C+God+of+the+Sea), with the latter two coming from Black's deck originally, abandoning Black's sinking ship with the help of [Nightveil Specter](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter). This game had been all but over for some time, when Dagen finally delivered lethal damage via Thassa's activated ability, granting unblockability and swinging for the win.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/sf_dagen.jpg)
+![](https://i.ormos.uk/9e/3a/9e3ab1d50f03abb29361b546bc27312482d621b4f05e6fcd6d36e38dc29afd91.jpg)
 
   
 *Frenchman Dagen presses an early advantage with a 2-0 lead over his opponent.* 
@@ -134,7 +134,7 @@ The third game, once again, came down to [Master of Waves](https://web.archive.o
 
 While Black recast [Tidebinder Mage](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidebinder+Mage) and [Nightveil Specter](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter), Dagen, previously tapped out for [Cyclonic Rift](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cyclonic+Rift), now had all his mana back online. He added more pressure in the form of two additional [Frostburn Weird](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostburn+Weird)s, activating both of his [Mutavault](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault)s. The resulting attack got Black to 5. But after another [Tidebinder Mage](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidebinder+Mage), Black's [Nykthos, Shrine to Nyx](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx) tapped for a net gain of five mana, meaning he was able to cast [Jace, Architect of Thought](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought) as well as [Master of Waves](https://web.archive.org/web/20131013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves), creating ten elementals.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptths13/sf_black.jpg)
+![](https://i.ormos.uk/ed/c2/edc24fbbc2478063d0854513f143095551d771297626ad82e12eb611e3df861c.jpg)
 
   
 *Black works towards a comeback, his tournament life on the line.* 

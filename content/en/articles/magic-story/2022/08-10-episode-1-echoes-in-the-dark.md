@@ -73,7 +73,7 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-![](https://media.wizards.com/2022/images/daily/nzzk5j6b3jg.jpg)
+![](https://i.ormos.uk/01/73/01738b91c75db74c5228757bd94d30d859252970241ece997dbe4739124d5e4a.jpg)
 
 Art by: [Chris Rahn](https://web.archive.org/web/20220810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Chris%20Rahn%22])
 
@@ -131,7 +131,7 @@ Karn had sited his basecamp some distance from the excavators, where the caves h
 
 With the tents lit from within, coming back to camp almost felt like coming home. Karn ducked into the largest tent, stepping around the large, golden Thran artifact he'd left in front of the entrance. Inside, he shimmied past a broken piece of metal he had collected days ago, intending to reshape it back to usefulness. He stepped over a pile of powerstone shards and sat at his work desk; it, like the rest of his tent, was too cluttered—he had no space for his newest find. Atop the papers and small artifacts, he saw Jhoira's letters, scattered, opened but unanswered. *Karn, it's been months*, one letter began. *Don't you think you should examine why you're doing this?* Another letter ended. *Mirrodin wasn't your fault*, she wrote in another. *Please come back. Venser would have . . .*
 
-![](https://media.wizards.com/2022/images/daily/uae8g9gkc7c.jpg)
+![](https://i.ormos.uk/eb/13/eb13d8391286692f8e6e36b7e7907db6ecd4060323659fcfcea179db58e2d580.jpg)
 
 Art by: [Jarel Threat](https://web.archive.org/web/20220810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Jarel%20Threat%22])
 
@@ -199,7 +199,7 @@ He followed the tunnel until it opened into a junction. Here, the walls had been
 
 In the frieze, a Phyrexian demon grasped a young human woman. The demon's elongated skull, bared teeth, and small eyes were depicted with loving detail. Each node of machinery and every exposed muscle fiber was polished until it gleamed. Small diamonds had been inset as highlights so that the demon seemed to move and glitter under Karn's gaze. In contrast, the human's profile, cut into the stone, was rough, her features drawn down into torment, revulsion, and fear. She held hands with another figure whose visage had been carved then intentionally defaced.
 
-![](https://media.wizards.com/2022/images/daily/j7tgqdw4w3z.jpg)
+![](https://i.ormos.uk/a7/52/a7526495554e5a771ca6d7f8f88c805cb5a1729b3797dd9c5b3ccb7140cf53e7.jpg)
 
 Art by: [Volkan Baga](https://web.archive.org/web/20220810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Volkan%20Baga%22])
 
@@ -243,7 +243,7 @@ The tunnel opened into a vast cavern, which echoed with the cacophony of human m
 
 Sheoldred hung suspended in this morass. She was still. Tubes fed reddish and milky substances into her black segmented body. The mandibles that extended down from her thorax lay open, relaxed. Her humanoid torso, welded to the thorax's top, lay nested in a thick network of writhing inky lines. A horned mask obscured her face. Beneath her, worshippers clung together and raised their voices in an ecstatic paean.
 
-![](https://media.wizards.com/2022/images/daily/vcq9n4fs8js.jpg)
+![](https://i.ormos.uk/23/10/23102e77f9dd50d23b144be698886b28fca5bb30972f6d56031586b6ce30626a.jpg)
 
 Art by: [Igor Kieryluk](https://web.archive.org/web/20220810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Igor%20Kieryluk%22])
 
@@ -271,7 +271,7 @@ Karn dropped flat to the rock just as a bolt of electricity flew overhead. He pr
 
 The Tolarian who aided Sheoldred leveled a glaive at him. She had replaced her eye with a miniaturized ray cannon, and its red beam hit Karn. Karn rolled to the side. A crackle exploded the rock beside him. Smoke wisped up from where he'd once lain.
 
-![](https://media.wizards.com/2022/images/daily/6thtc4f7m8z.jpg)
+![](https://i.ormos.uk/cb/87/cb87e1295c0084f67f2570a4b6b7dd93021517559fa67df0077941487c2fb1ca.jpg)
 
 Art by: [Ryan Alexander Lee](https://web.archive.org/web/20220810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Ryan%20Alexander%20Lee%22])
 

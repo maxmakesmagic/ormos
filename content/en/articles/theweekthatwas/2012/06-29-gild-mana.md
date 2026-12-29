@@ -221,7 +221,7 @@ The spelling of the word "gild" in the title of my column is pretty much a glowi
 
 Ramp strategies have changed considerably in the decade since this card last saw action. Back then, ramp was largely about explosive artifact mana with Metalworkers and Voltaically unlocked Grim Monoliths powering out the likes of Bosh. Gilded Lotus was a nice card that could fit into the equation—and could tap and sacrifice itself to pay the full freight on Tinker—but was never an all-star on its own.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw201_iu2em9n161.jpg) 
+![](https://i.ormos.uk/d4/38/d438ebcf8838554c24b3dcf607153331612cdb0a64103be62d678ba281c72ce3.jpg)
 
 Gilded Lotus | Art by [Martina Pilcerova](https://web.archive.org/web/20120629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Martina%20Pilcerova%22])
 
@@ -255,19 +255,19 @@ There are a handful of slam-dunk candidates new to this year's ballot who I have
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw201_tsumura.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kenji Tsumura</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/5e/65/5e655839cba34127d5a5399b58c2e296bb18b7e3e317b5f511a8bfcf0bc19884.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kenji Tsumura</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Six-time Pro Tour Top 8 competitor Kenji Tsumura is another easy choice for me. I will always remember the sight of Kenji being hurled into the air by his countrymen as he became the first Japanese player to win the Player of the Year title during the 2005 season. It was an amazing race that saw him jockeying with the likes of Olivier Ruel and Masashi Oiso down the stretch of the season before finally securing the historic title at [Worlds in Yokohama](/en/events/2005/worlds05/worlds-2005-japans-crowning-achievement).
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw201_oiso.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Masashi Oiso</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/22/23/22230e064ca230ae09b02d5991bbf822fef3d46e2f4b4b54cb0e2f226618d7d3.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Masashi Oiso</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Before there was Kenji there was Masashi Oiso, who burst onto the Sunday stage at [Pro Tour Yokohama in 2003](/en/articles/event-coverage/2003/05-08-live-coverage-of-2003-pro-tour-yokohama), when he finished second. He went on to win the Rookie of the Year title that season and was the herald of a new, dominating era of Japanese **Magic**. He became the first Japanese player to Top 8 multiple Pro Tours and would eventually play on Sunday six times. One of the great disappointments of my coverage career was not attending the [Grand Prix Boston that Oiso won](/en/events/2005/gpbost05/live-coverage-of-2005-grand-prix-boston-12). While it might now be commonplace for a Japanese player to win a GP anywhere on the globe, at the time it was newsworthy that a contingent of Japanese players even showed up. I have been waiting to vote for Oiso for years and I hope other voters have not forgotten about this quietly dominating trailblazer.
 
 Once you get past those three clear frontrunners, the field becomes a little clustered with similar candidates and I need some more time to finalize my last two spots. Making things less clear is a [new enhanced stats page](/en/articles/event-coverage/undated/stats8-magic-pro-tour-hall-of-fame) that looks beyond just the Top 8 finishes of the candidates. New data this year includes the number of times each candidate finished in the Top 10 of the Player of the Year race and how many Top 16, Top 32, and Top 64 finishes each player had on the Tour. Paul Jordan got a head start on examining those new stats, providing some enlightening comparisons in his companion piece linked in that box a few paragraphs up.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw201_chapin.jpg) 
+![](https://i.ormos.uk/cd/55/cd55093e4b17610ac195d80e3601b0176f19278ce7afd96583479b1c85e54bd2.jpg)
 
 *Patrick Chapin and William Jensen* 
 

@@ -65,7 +65,7 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-![Magic: The Gathering® – Doctor Who™ Key Art](https://media.wizards.com/2023/images/daily/y01jw4VZjkDo.jpg)
+![Magic: The Gathering® – Doctor Who™ Key Art](https://i.ormos.uk/6e/1b/6e1bda7a91da40e58d3de6ca6060a7c717f6eb9531a78bc177b40c285323217e.jpg)
 
 For decades, *Doctor Who™* has taken us on adventures through time and space. Now, in the year of the series's 60th anniversary, *Doctor Who™* comes to *Magic*. We're bringing the Doctor, their companions, their foes, and more to you in the form of four Commander decks. These all feature new-to-*Magic* cards, as well as reprints with new *Doctor Who™*–themed art, allowing you to immerse your deck in the world of the Doctor.
 
@@ -115,9 +115,9 @@ During MagicCon: Barcelona, we revealed some of the new cards, mechanics, and th
 
 ## *Magic: The Gathering® – Doctor Who™* Set Details
 
-![Magic: The Gathering® – Doctor Who™ Set Logo](https://media.wizards.com/2023/images/daily/en_Armh8oHF0Sxh.png) 
+![Magic: The Gathering® – Doctor Who™ Set Logo](https://i.ormos.uk/eb/ab/ebab4c4159b7a6a387257f0e0e31de6a994868539399a15b901d591c9bc3af97.png)
 
-![Magic: The Gathering® – Doctor Who™ Set Symbol](https://media.wizards.com/2023/images/daily/leVX9UAxSLcX.png)
+![Magic: The Gathering® – Doctor Who™ Set Symbol](https://i.ormos.uk/e6/86/e6868a1fbf2d8a110d71d2a59b63e1e79e93a4031b7205e8164830d3a5090b4a.png)
 
 *Magic: The Gathering® – Doctor Who™* 
 
@@ -250,7 +250,7 @@ Timey-Wimey brings the escapades of the Doctor to *Magic* with a distinct flair 
 
 Who knows, there may even be another Time Lord present …
 
-![](https://media.wizards.com/2023/images/daily/bZpLynnoGj.png)
+![](https://i.ormos.uk/7c/e5/7ce5f0fad607850d02ece640089a1ac10b35904908b245a27913ae42db16dfea.png)
 
 Art by: [Lixin Yin](https://web.archive.org/web/20230728000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lixin+Yin%22%5d)
 

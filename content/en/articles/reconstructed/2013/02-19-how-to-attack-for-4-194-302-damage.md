@@ -214,7 +214,7 @@ Especially so when that experiment involves attacking for more than four million
 
 Intrigued? Read on.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc235_experimentone.jpg) 
+![](https://i.ormos.uk/88/7a/887aeef14eeb22becf3a74cdb3e651a027dc26638428888168a00b0a17653ff7.jpg)
 
 Experiment One | Art by [Chase Stone](https://web.archive.org/web/20130219000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22chase%20stone%22])
 
@@ -372,7 +372,7 @@ Tamiyo is great. She can help you play offense or defense, tapping your opponent
 
 How so? Well, her -2 ability can also target yourself. In a deck with Arbor Elf, Avacyn's Pilgrim, Gyre Sage, and Elvish Archdruid, you will often have enough tapped creatures to draw three or more cards—and then repeat that process the next turn. That should give you plenty of gas to finish off your opponent with, while also doing double duty as a threatening Planeswalker. 
 
-![](http://media.wizards.com/images/magic/daily/rc/rc235_cards.jpg) 
+![](https://i.ormos.uk/1d/1d/1d1d41a11fe77fa9511eebaf224cfa8af60741784068b16ad89497df9f22e265.jpg)
 
   
 
@@ -400,7 +400,7 @@ And this is where things get complicated.
 
 Here's how it works. The first creature you reveal enters as a Master Biomancer and picks up two counters. The second gets six counters. This process continues as described earlier, over and over again, until your entire library is on the battlefield. Let's say you have twenty of your twenty-six creatures left in your library. They all enter play one at a time. 
 
-![](http://media.wizards.com/images/magic/daily/rc/rc235_primalbiomancer.jpg) 
+![](https://i.ormos.uk/6b/37/6b37c5188260b62f4392211d07d4b891f04bb0923ff9730c3659d448238f175f.jpg)
 
   
 

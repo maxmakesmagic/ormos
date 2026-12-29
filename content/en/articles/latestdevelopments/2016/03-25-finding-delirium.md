@@ -77,7 +77,7 @@ What made delirium stick in my mind, though, was the drafting and deck-building 
 
 # Delirium in Limited
 
-![](http://media.wizards.com/2016/images/daily/2OhtvBrp64_delirium4.png)
+![](https://i.ormos.uk/54/3f/543f1cd8e1fa3eb21f766e6195be3a58874eb3ccc26c3298e247a9bc17496b68.png)
 
 Getting delirium to work in Limited involved spacing out the kinds of cards we made in the set and allowing for a wider range of effects than we usually do on a wider variety of permanents. Seals, as an example, are historically cards that you can sacrifice for an effect; they sit on the battlefield until you're ready to use them. While we don't like them when they have no activation cost (because there is no "shields down" moment), we also tend not to make them even with activation costs.
 
@@ -89,7 +89,7 @@ When looking at one of the problems of *Odyssey* where you could easily flashbac
 
 # Delirium in Constructed
 
-![](http://media.wizards.com/2016/images/daily/2OhtvBrp64_delirium5.png)
+![](https://i.ormos.uk/91/41/9141c174db29813ac2b20c4ef28d0af74153ed1e16c9ccbffea745400cee7a68.png)
 
 For Constructed, delirium offered some amazing opportunities. In development, we frequently worry about block monsters when a theme in a set requires too much support from that set alone in order to work. One of the best parts about delirium was that it was easy to find cards in all of our sets in Standard that would fit into delirium decks. [Hangarback Walker](https://web.archive.org/web/20160325000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker), for instance, is a strong artifact creature that will naturally die and add two card types to your graveyard. [Evolving Wilds](https://web.archive.org/web/20160325000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds) may not be nearly as strong as the departing fetch lands, but it lets decks that really want to play two colors and get a land in their graveyard have an easy inclusion with some downsides. [Oath of Nissa](https://web.archive.org/web/20160325000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Nissa) is nice in that, being a legendary enchantment, your second copy not only keeps you even on card advantage, but also adds an enchantment to your graveyard.  
   

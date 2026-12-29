@@ -68,7 +68,7 @@ render_recovery:
 ---
 We're just over a week away from the *Born of the Gods* release (with [Prereleases](https://web.archive.org/web/20140129000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/Prerelease-facts) happening worldwide this weekend!) and I couldn't be more tickled. Sweet new Gods, inspired new cards, new tributes to one of my favorite multiplayer mechanics, and even some new ways to bestow action for my [pauper cube are all there.](http://thepaupercube.wordpress.com/)
 
-![](http://media.wizards.com/images/magic/daily/ct/2014/ct_wk04_284_cardart_spirefulreturned.jpg)
+![](https://i.ormos.uk/92/b0/92b0564cc5a8f9d48f84f838f802b2d2f20ab223b9d1f8f9dc52168e1a40b2ba.jpg)
 
 [Spiteful Returned](https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiteful+Returned) | Art by [Raymond Swanland](https://web.archive.org/web/20140129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Raymond%20Swanland%22%5D)
 
@@ -234,7 +234,7 @@ While playing plenty of staples is something some of you don't enjoy, I find it'
 
 For me, it's why I find [Trostani, Selesnya's Voice](https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trostani%2C+Selesnya%27s+Voice) so different from [Rhys the Redeemed](https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhys+the+Redeemed) in a dedicated token deck: Rhys punches way above his 1/1 stature.
 
-![](http://media.wizards.com/images/magic/daily/ct/2014/ct_wk04_284_rhyspunchingtrostani.jpg)
+![](https://i.ormos.uk/1b/7b/1b7b8f8afe4ca78fc83b3c92cef832342ccceabbb17a547ae011fc0975eaeb58.jpg)
 
 But let's assume we know Karametra is going to put in the good work we want. What else is possible when she's at the helm of our deck?
 
@@ -398,7 +398,7 @@ There's plenty of staples to be had in Archie's deck, but the angle here is clos
 
 Landfall makes its case loud and clear here, too, as chaining creatures into lands into bonus effects is what can be best described as a "value train" for us, although "bountiful harvest" would be an acceptable on-flavor alternative.
 
-![](http://media.wizards.com/images/magic/daily/ct/2014/ctwk04_284_cardart_bountifulharvest.jpg)
+![](https://i.ormos.uk/fe/c2/fec2e10911d65eeb35404ad4c3a7f14a76e83acd6e3fb6ec1d52f1bd437dbc73.jpg)
 
 [Bountiful Harvest](https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bountiful+Harvest) | Art by [Jason Chan](https://web.archive.org/web/20140129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jason+Chan%22%5D)
 

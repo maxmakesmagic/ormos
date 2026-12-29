@@ -80,7 +80,7 @@ render_recovery: []
 
 After a few weeks packed with Twitch content, we enter a brief lull for a week before returning with a minimum of three major entries.
 
-![](http://media.wizards.com/2015/images/daily/MatchupsSlide_Week5.jpg)
+![](https://i.ormos.uk/a8/29/a829fbd3a8da96e1117a0b2db7070afcef94c2c2e1906a5a572541c50c0dc8dd.jpg)
 
 Week 5 of the [Vintage Super League](http://vintagesuperleague.com/) once again features the new lineup of decks in action, as well as a matchup between the league's two remaining undefeated players. Chris "Meddling Mage" Pikula and Eric "EFro" Froehlich face off to see who will retain their status of all wins and no losses.
 
@@ -88,7 +88,7 @@ As always, the full decklists for the players in this round of league action can
 
 Join host Randy Buehler and the rest of the Vintage Super League crew on the [*Magic* Twitch channel](http://www.twitch.tv/magic) on Tuesday, March 3 at 6 p.m. PT/9 p.m. ET/2 a.m. GMT to catch all of Week 5's matches!
 
-![](http://media.wizards.com/2014/images/daily/openSeriesBanner.png)
+![](https://i.ormos.uk/25/d4/25d4a51630162631b3d35e763644679001aaf0e5d0e56c81d907952488c3900e.png)
 
 Meanwhile, Modern mayhem continues, this time on the [StarCityGames.Com Open Series](http://www.starcitygames.com/pages/scgop/open_series), which makes a stop in Baltimore this weekend. It's the first Open Series event to highlight Modern as the premier event, so it's sure to be an exciting one!
 

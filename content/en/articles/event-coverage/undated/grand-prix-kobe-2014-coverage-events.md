@@ -986,7 +986,7 @@ TAKUYA YAMADA
 
 [See Profile](https://web.archive.org/web/20150906065255/http://magic.wizards.com/node/262156#1) 
 
-[![](http://media.wizards.com/2014/events/gpkob14/twitter.jpg)](https://twitter.com/search?q=%23gpkobe)
+[![](https://i.ormos.uk/e3/e1/e3e1c6c0cc19358da0528d50286068a2ce423df762174a92eaab9e462c6b35b9.jpg)](https://twitter.com/search?q=%23gpkobe)
 
 ## PAIRINGS, RESULTS, AND STANDINGS
 

@@ -62,7 +62,7 @@ The deck has many benefits. Just to mention three of them, you take all the land
 
 "I guess it's fair; he got to watch my last match; I got to watch his whole draft." Lax said. He was referring to the live coverage of the draft streamed for all of y'all's benefit. Watanbe's aggressive Red-White-based deck had been splayed on the internet for all to see.
 
-![](http://media.wizards.com/2014/events/ptktk/r10_lax_watanabe.jpg)
+![](https://i.ormos.uk/92/2c/922ca9b3530adee0533dc747a4637754c2f517fb8b2f262a1aac25670998acf2.jpg)
 
 *Both Ari Lax and Yuuya Watanabe had a thorough understanding of each others decks.* 
 
@@ -84,7 +84,7 @@ Lax continued trading one-for-one, using a [Throttle](https://web.archive.org/we
 
 The three 1/1 tokens were still hanging back, thwarting a straight damage race from his opponent. And Lax continued to take damage from the all-red crew on the Japanese player's side—including two [Leaping Master](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaping+Master)s, the flipped-up [Jeering Instigator](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeering+Instigator), a [Bloodfire Expert](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodfire+Expert), and the three tokens. Watanabe swung for the warning track, leaving just a Master back. Lax was forced to use [Flying Crane Technique](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flying+Crane+Technique) to save his scant board of an [Efreet Weaponmaster](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Efreet+Weaponmaster) and the Haruspex, taking down a few dudes in the process. Watanabe saw the six mana open, and surely considered the possibility, but he had to get the damage in or the morph monsters would take the game over. Lax kept sinking though, and the scores became 6-13. 
 
-![](http://media.wizards.com/2014/events/ptktk/r10_board.jpg)
+![](https://i.ormos.uk/67/e5/67e5f3a40de3cd31ee505802fb726686830916728066a30ab6c78ff269993075.jpg)
 
 *Both decks were jam-packed with some powerful cards and synergies.* 
 
@@ -106,7 +106,7 @@ The secret that Yuuya didn't know, was that Lax had barely anything else in his 
 
 Yuuya mounted a decent, but unspectacular offense, but the killer turn came with a [Dazzling Ramparts](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dazzling+Ramparts). Lax's 0/7 would be pretty hard to overcome, and bought the crucial time necessary to find something proactive. 
 
-![](http://media.wizards.com/2014/events/ptktk/r10_lax.jpg)
+![](https://i.ormos.uk/4a/09/4a093d8fa906a0df7bd0cbe9d5117ef24394c90e31de427741642730d3d65b0d.jpg)
 
 *When you've got a ton of mana fixing like Lax, all cards are possibilities.* 
 
@@ -138,7 +138,7 @@ Watanabe had an Arrowstorm, an [Act of Treason](https://web.archive.org/web/2014
 
 It was 11-9 for Lax and he had a tapped "Knucky Thompson" and an untapped morph. Watanabe's board looks significantly less impressive—just an unmorphed [Instigator](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Instigator) and a [Bloodfire Expert](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodfire+Expert), but the [Act of Treason](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Act+of+Treason) could be crucial. He had to sneak in 11 damage without somehow taking 9 before that. He decided to try for the [Act of Treason](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Act+of+Treason) on the morph, to sneak in unopposed. Lax gave him a big surprise. Before the [Act of Treason](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Act+of+Treason) resolved, he unmorphed the creature before the sorcery resolved and it was an 0/5 [Monastery Flock](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Flock). It would had literally nothing to the damage calculation. Only more removal would get him out of this now. 
 
-![](http://media.wizards.com/2014/events/ptktk/r10_watanabe.jpg)
+![](https://i.ormos.uk/4b/1e/4b1ee322ee5e91d0d3be277bdb58710b314045b566bf8104f73c31f349eb83e0.jpg)
 
 *Watanabe's deck is all business, with few things that could be labeled as too cute.* 
 

@@ -58,19 +58,19 @@ With 1,547 players on Day 1 and 300 on Day 2 and birthday celebrations to boot, 
 
 There was cake and cosplay, there were Hall of Famers and *Arena* demos, there even was a parade. If you didn't yet, you definitely should check out [Saturday's highlights](/en/events/2018/gpbar18/day-1-highlights-of-grand-prix-barcelona-2018)!
 
-![](http://media.wizards.com/2018/events/gpbar18/BAR_topstories1.jpg)
+![](https://i.ormos.uk/f1/c2/f1c2b6a256c44196e3c6c6cac8f739333d6270ea8d5c79e4bba60b5b441bf0ad.jpg)
 
 In addition, Sunday offered a panel featuring two of Wizards' own: art director Taylor Ingvarsson and designer Gavin "\]Jace Beleren" Verhey. They talked about their own personal history with the game, how they got into it and later got a job at Wizards. It wasn't just about the past though; they also talked about the future of *Magic*, and they fielded questions from the crowd, enlisting the help of a Spanish translator throughout.
 
 Finally, it was time for one of the most highly anticipated moments of the weekend: the cutting of the cake. While Shalai and Karn stood watch, Jace began the battle against Nicol Bolas. In the past, this had gone badly, but this time he had scores of hungry planeswalkers to aid him. Bolas didn't stand a chance and was devoured in no time.
 
-![](http://media.wizards.com/2018/events/gpbar18/BAR_topstories2.jpg)
+![](https://i.ormos.uk/a2/ec/a2ec3306bddb60a5392abca6111d6ffb01599591e1a81bd54771d9b7f1139916.jpg)
 
-![](http://media.wizards.com/2018/events/gpbar18/BAR_topstories3.jpg)
+![](https://i.ormos.uk/34/3d/343d45dc73b225203cd71123a249a7dea776a9dce87ca8574b7c9e01a4daf2fc.jpg)
 
-![](http://media.wizards.com/2018/events/gpbar18/BAR_topstories4.jpg)
+![](https://i.ormos.uk/bd/4e/bd4e9a5ed39260f98ba065e093dd2ac3de407c952113d7710c0813129e38bfa3.jpg)
 
-![](http://media.wizards.com/2018/events/gpbar18/BAR_topstories5.jpg)
+![](https://i.ormos.uk/5c/06/5c06da3de1dc0fd54122bab385a101425976531caa1d6c11840cacb7dbf3ea9d.jpg)
 
 # A Metagame on the Move
 
@@ -92,7 +92,7 @@ I didn't get to watch a lot of games, but thousands upon thousands of them were 
 
 ... and a very tricky rules question when Gold pro Matteo Moure met Hall of Famer Gabriel Nassif. The latter attacked with [Celestial Colonnade](https://web.archive.org/web/20180701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Colonnade), the former wanted to know what would happen to the creature/land if he were to bounce Nassif's [Detention Sphere](https://web.archive.org/web/20180701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere) which had exiled [Blood Moon](https://web.archive.org/web/20180701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon).
 
-![](http://media.wizards.com/2018/events/gpbar18/BAR_topstories7.jpg)
+![](https://i.ormos.uk/94/64/9464992c8bbc0cb1b5497185c9b6909ce168765919aedb7442aae7000616949a.jpg)
 
 Well, several judges gave several answers before head judge Alfonso Bueno stepped in and delved deep into the layer system. He explained that the [Celestial Colonnade](https://web.archive.org/web/20180701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Colonnade) would remain an attacking creature. Whether or not it still had flying, though, was quite another puzzle. Thankfully, Moure didn't need an answer. "Nevermind, actually. I'm not going to chump block anyway."
 
@@ -100,7 +100,7 @@ Well, several judges gave several answers before head judge Alfonso Bueno steppe
 
 Grand Prix Barcelona didn't draw a lot of players from outside Europe. Several countries held their nationals this weekend after all. However, one group of eight reminded us that *Magic*'s very much a global game.
 
-![](http://media.wizards.com/2018/events/gpbar18/BAR_topstories8.jpg)
+![](https://i.ormos.uk/09/3f/093fd95b3a9f3afe6755943d794b6cc3bb05a3dff768fa8bc720184a0f7ddea1.jpg)
 
 Theuns Prinsloo, Darren Fox, Sarvesh Balkaran, Jarcque Henning, Jonathan Ogden, Wesley Ward, Siveshen Chetty (pictured above, left to right), and Keraan Chetty (not pictured) boarded a twelve-hour flight to come all the way from South Africa!
 
@@ -110,11 +110,11 @@ For most of them, this was their first Grand Prix, including Jarcque Henning who
 
 Traveling from GP to GP, what I tend to use as scrap paper are most often last event's standings, decklists, and profiles. One page in particular came in handy: (9) Javier Dominguez's Top 8 questionnaire from Grand Prix Copenhagen three week's earlier.
 
-![](http://media.wizards.com/2018/events/gpbar18/BAR_topstories9.jpg)
+![](https://i.ormos.uk/bb/04/bb04286f182c39633e386732c9a7b8d5d27195cc39e0d2369cc35d3f7599d662.jpg)
 
 Dominguez had a good laugh when I asked him just to update it. Back-to-back Top 8s was an impressive achievement, as was his 14-0-1 run through Barcelona's Swiss. Also impressive: The look of "Oops, I did it again" he had down pat.
 
-![](http://media.wizards.com/2018/events/gpbar18/BAR_topstories10.jpg)
+![](https://i.ormos.uk/a6/59/a6595c75a753406f14f16b9585b88b5f1b3742017ca69b4b927f074fedd881c8.jpg)
 
 # A Top 8 Turnaround
 
@@ -122,27 +122,27 @@ The playoffs featured four control decks based in white and blue. At the same ti
 
 The unexpected developments continued within the Top 8 too. Somehow, both Louis Deltour on Ironworks and Matti Kuisma on [Dredge](https://web.archive.org/web/20180701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dredge) made it past the many copies of [Rest in Peace](https://web.archive.org/web/20180701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rest+in+Peace) and [Stony Silence](https://web.archive.org/web/20180701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stony+Silence). When the Top 8 was announced, most had assumed we'd be in for a long night. Instead, these two met in the finals for a very quick match.
 
-![](http://media.wizards.com/2018/events/gpbar18/BAR_topstories11.jpg)
+![](https://i.ormos.uk/3e/1b/3e1b98bf0f9f2f53acdaa4f19d1f2564462e0769b52aa8e41fa8f1c84cea4f09.jpg)
 
 In the first game, Deltour wasn't able to find [Krark-Clan Ironworks](https://web.archive.org/web/20180701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Ironworks) in something like the top 25 cards of his library. In the second, he drew nine lands, while Kuisma had [Ancient Grudge](https://web.archive.org/web/20180701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Grudge) in his opening hand and dredged into another before long.
 
 Once again, Deltour had to contend himself with the runner-up plaque, his third now. He was the first to congratulate Matti Kuisma on his victory, but many followed.
 
-![](http://media.wizards.com/2018/events/gpbar18/BAR_topstories12.jpg)
+![](https://i.ormos.uk/60/45/6045dfae5f655ee22c6603b8ee1340cd5d6e4e609e06bfa081ae885026d069e3.jpg)
 
 # Unlimited Limited
 
-![](http://media.wizards.com/2018/events/gpbar18/BAR_topstories13.jpg)
+![](https://i.ormos.uk/24/1b/241b634762218d611a597233cd0b6880da0156958ad1e3a3d81a6180ef34d956.jpg)
 
 By the time the final match was in progress, the other end of the feature match area was already taken over by the final chapter of this weekend's birthday celebrations: the Unlimited Rochester Draft, which drew a huge crowd of spectators.
 
-![](http://media.wizards.com/2018/events/gpbar18/BAR_topstories14.jpg)
+![](https://i.ormos.uk/e7/da/e7da222319c3c9df3110b509a07e1510693c9be0274afc93371f414cac31d187.jpg)
 
 Players could qualify through eight *Dominaria* Limited tournaments held over the course of the weekend. These drew many big names. The first one was won by (5) Márcio Carvalho, who then went on to make the Top 16 of the main event. Meanwhile, Hall of Famer Kai Budde, famous for winning most of his Top 8s, narrowly missed his chance, finishing in ninth place in the final qualifier.
 
 The appeal of Unlimited was palpable. After all, *Magic*'s very first Un-set included several hilarious cards. One prime example, [Illusionary Mask](https://web.archive.org/web/20180701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusionary+Mask), did make an appearance, but it was hardly the most hilarious card one could open. I heard there's even a card in the set which gives its controller a free one-shot boost of three mana! Worthy of an Un-set, no doubt.
 
-![](http://media.wizards.com/2018/events/gpbar18/BAR_topstories15.jpg)
+![](https://i.ormos.uk/74/e3/74e3734c62dd29115c5aeaaa85423d21da99a3133603ea8398a3a2dfa57d4bb7.jpg)
 
 As more and more of the 25-year-old packs were cracked, the crowd grew increasingly restless. Even the opening of [Shivan Dragon](https://web.archive.org/web/20180701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=517) was met with excitement similar to that which the Dragon elicited back in the day.
 
@@ -158,6 +158,6 @@ The boosters went by one by one, no piece of power in sight. Soon it was time fo
 
 There it was! A shiny new [Mox Jet](https://web.archive.org/web/20180701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=328), fresh from the booster. Smiles all around. Applause. The end.
 
-![](http://media.wizards.com/2018/events/gpbar18/BAR_topstories16.jpg)
+![](https://i.ormos.uk/ef/57/ef574b12591f34bdd63d3db26ea7206a71bfdb9b6ed54ee86ef5457ba9c192bf.jpg)
 
-![](http://media.wizards.com/2018/events/gpbar18/BAR_topstories17.jpg)
+![](https://i.ormos.uk/55/1f/551fead043520e8e3f570b93a4fdfadba66be03824c91b765d0ff83dcbd0a03d.jpg)

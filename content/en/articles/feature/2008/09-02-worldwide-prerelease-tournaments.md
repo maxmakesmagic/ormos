@@ -57,7 +57,7 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 2
 ---
-Activity ID: 1046508 Activity Name: TCG Prerelease facts Activity Group Name: Magic 2012 ![](http://media.wizards.com/images/magic/tcg/products/ths//Header/EN_THS_InsideHeader_PRE.jpg)
+Activity ID: 1046508 Activity Name: TCG Prerelease facts Activity Group Name: Magic 2012 ![](https://i.ormos.uk/2e/f3/2ef3fce5472b115f066d004515c9a0d4b06b65c3349fe41a3e5a21a134cbffd5.jpg)
 
 September 21–22, 2013
 
@@ -115,7 +115,7 @@ Have Questions?
 
 Players and tournament organizers who have general questions about Prerelease or any other Wizards of the Coast offerings should contact Customer Service or the WPN Support Team at [Wizards.com/CustomerService](http://wizards.custhelp.com/), or call 800-324-6496 in North America, or check the global contact list for their local Customer Service office at [Wizards.com/GlobalCS](https://web.archive.org/web/20080902000000/http://company.wizards.com/contactus). 
 
-Activity ID: 1046508 Activity Name: TCG Prerelease facts Activity Group Name: Magic 2012 ![](http://media.wizards.com/images/magic/tcg/products/bng/iaxsknaw98922/headers/EN_BNG_InsideHeaders_PRE.jpg)
+Activity ID: 1046508 Activity Name: TCG Prerelease facts Activity Group Name: Magic 2012 ![](https://i.ormos.uk/dd/73/dd73559c1025731bb5501f55aba9a9548a1a0638c7badbeada0edd644a9c3806.jpg)
 
 Febuary 1-2, 2014
 

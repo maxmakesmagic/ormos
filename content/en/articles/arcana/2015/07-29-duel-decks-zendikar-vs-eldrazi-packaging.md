@@ -65,9 +65,9 @@ A few months back [we announced](/en/articles/arcana/2015/05-06-announcing-duel-
 
 Wonder no more.
 
-![](http://media.wizards.com/2015/images/daily/T84yELGgsT_logo.png)
+![](https://i.ormos.uk/5e/f3/5ef35098ac16f6784d42afa6ff4101d86155a3b7684a351bf04eb9903d78dc0f.png)
 
-![](http://media.wizards.com/2015/images/daily/EN_6rvvchitua.png)
+![](https://i.ormos.uk/53/91/53915a6593b7e9b2cbf193fe598791bd0e92af6154be966eea6e6b3db00770c1.png)
 
 * * *
 

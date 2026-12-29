@@ -111,7 +111,7 @@ render_recovery:
 
 Hanging out on the Sunday of [Grand Prix Providence](/en/events/2011/gppro11/a-legacy-champion-descends-from-jupiter) weekend, I spent time with a handful of players heading to [Singapore](/en/events/2011/gpsin11/da-rosa-reigns-supreme-in-singapore) for the Grand Prix there. Their collective plan was to play in the Grand Prix and then spend the rest of their time in Singapore finding whatever deck it was that would actually beat the Tempered Steel deck in Block Constructed for [Pro Tour Nagoya](/en/events/2011/ptnag11/sharfman-masters-magic-weekend-nagoya). It was generally accepted by the group of Eastern-bound players—a group that included multiple Pro Tour champions and a Player of the Year—that they would not be playing Plains on the first turn of the Pro Tour.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw147_temperedSteel.jpg) 
+![](https://i.ormos.uk/b6/3f/b63f489df9c9a0651b3fdbbc140da061ee029ebc0431a04d52f0881c254e2ac2.jpg)
 
   
 
@@ -119,7 +119,7 @@ Oft cited in the assumption that something would emerge to beat Tempered Steel w
 
 Fast forward to early on Thursday before the Pro Tour. A group of sullen-faced players led by Paulo Vitor Damo da Rosa—one of the most rabidly anti-White Weenie players of all time—were resigned to playing Tempered Steel after it resisted their best efforts to break it for more than two weeks. Unless some miraculous new deck reared its head in the next few hours, there were going to be 180 reluctant Plains registered by the ChannelFireball squad.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw147_pauloKibler.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Paulo Vitor Damo da Rosa and Brian Kibler</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/7f/ac/7facf6301a9c4f8391af84a8fc9c9c969dbac4190aefaf1c791f010dd903530f.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Paulo Vitor Damo da Rosa and Brian Kibler</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -131,13 +131,13 @@ Fast forward to early on Thursday before the Pro Tour. A group of sullen-faced p
 
 From a coverage perspective it was an exciting development, but it was short-lived. In the end Kibler only needed to find eight copies, as it was just him and Brad Nelson playing the red deck while the remaining eight team members stuck with Tempered Steel by the time Round 1 got underway.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw147_scott.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Luis Scott-Vargas</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/47/3f/473f97e31dd702d0fa3d20cf340a7fca0a2425c789082ed9acfd85442e470d70.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Luis Scott-Vargas</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Five rounds later the decision to stick with the Tempered Steel was clearly justified as it had five different players sporting perfect records, including eventual Top 8 competitor Luis Scott-Vargas, who would actually not lose a single match with the deck. At the end of the Swiss rounds on Saturday the Japanese coverage team asked Scott-Vargas if would be willing to play an exhibition match against Shouta Yasooka to discover which deck—the single-colored weenie deck or the improbable four-color control deck—was the mightiest of the two.
 
 Despite having a booster draft of "some" importance to wake up early and refreshed for, LSV generously agreed to destroy Yasooka in five quick minutes. It was brutal and efficient, with the leader of the ChannelFireball team landing a Tempered Steel on turn three of both games. The match left Yasooka with his head shaking and admitting there was almost no way his deck could win the match-up.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw147_shouta.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Shouta Yasooka</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/90/04/90041e302064551034ac5d9a19a4cee1d41cb1ac79d62da621a5da74e18bd66c.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Shouta Yasooka</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 I had an interesting conversation with Yasooka about his concoction, which flew in the face of what everyone else had told me about the format. Many deck designers reverted to single color decks due to the lack of mana fixing, but Yasooka went all the way up to four colors. He took the argument in a different direction, claiming that it was easy to get multiple colors of mana but challenging to get multiples of the same color. It was easier, in his mind, to splash Beast Within than to add another double-blue spell to his deck or sideboard.
 
@@ -145,7 +145,7 @@ I had an interesting conversation with Yasooka about his concoction, which flew 
 
 With the first leg of Block Constructed out of the way, it was time to draft. You can see [three](https://web.archive.org/web/20110617000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=6_10_2011_1) [different](https://web.archive.org/web/20110617000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=6_11_2011_1) [draft viewers](https://web.archive.org/web/20110617000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=6_12_2011_1) in the coverage, but perhaps the most significant draft of the tournament took place away from the watchful gaze of the all-seeing Draft Viewer. Fortunately, Limited Information columnist Steve Sadin was there to [write about it](/en/events/2011/ptnag11/feature-suture-priest-beatdown-with-michael-jacob). While many other players were looking at the *New Phyrexia* Draft format as a slow and grindy affair, two-time U.S. National team member Michael Jacob was employing a much different strategy.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw147_jacob.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Michael Jacob</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/f8/2e/f82eaf81924b34f29b4e4a57610021eecd1ccec738b4565bbedc9b1c21084655.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Michael Jacob</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 "I think that Forced Worship is borderline unplayable, and Hexplate Golem is a joke," said Jacob in an interview with Sadin about his Suture Priest beatdown strategy. "People are playing decks that are filled with terribly inefficient spells and around 18-20 mana sources. Meanwhile, I'm playing the most efficient cards in the format and a reasonable number of mana sources."
 
@@ -157,7 +157,7 @@ It was an exciting new take on the format that caught a lot of people's attentio
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw147_fujita.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Tsuyoshi Fujita</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/ca/49/ca49b6fb02af3b4304014f1fb080755c65f9ffcfcff25537d2b9131b32043cd7.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Tsuyoshi Fujita</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Fujita had already been drafting aggressive decks and went 6-0 during the Swiss rounds—one of only six players to do so—despite not having a ton of experience with the new Limited format, and was the only Top 8 competitor to sweep the draft rounds.
 
@@ -165,19 +165,19 @@ As we moved into Day Two there were a handful of new faces that stood out among 
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw147_oliver.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Carrie Oliver</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/74/95/74954d089b2066c6b8f6359f27583e6c11523a6869faae3b85889891114d82c4.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Carrie Oliver</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 The British **Magic** player was introduced to the game via **Duels** when her roommate bought it for the Xbox. She was instantly hooked and soon found herself playing at the *Worldwake* Prerelease for her first live card-gaming experience—in fact, she had no idea there even were physical cards, much less Prereleases for them. From there she found herself playing all the time and was soon winning an Extended Pro Tour Qualifier for Nagoya. Just getting to the Pro Tour from **Duels of the Planeswalkers** would be a story in and of itself, but the fact that Carrie finished her first ever Pro Tour in 32nd place means that the tale is far from over. Her finish assures her of an invite to Pro Tour Philadelphia.
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw147_fabian2.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Fabian Thiele</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/0e/ab/0eab1e2da623e1320da7a25901200055075504c7f51de057c986808a5e2f58cb.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Fabian Thiele</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Another player who stood out early was Germany's Fabian Thiele, who got to Nagoya off a 20th-place finish at [Pro Tour Paris](/en/events/2011/ptpar11/stark-flies-high-with-planeswalkers-in-paris)—his first ever Pro Tour. Thiele, who describes himself as a casual **Magic** player and competitive chess player, earned a Top 8 berth in his second Pro Tour effort and leads the Rookie of the Year race without even playing in a single Grand Prix so far this year. Thiele played with good humor and sportsmanship throughout the event, and it was hard not to root for him. In the penultimate round of the event, and playing for a Top 8 berth, Thiele kicked off Game 2 against Hall of Famer Rob Dougherty with a sincere "Have fun!" After getting eliminated in the semifinals of the Top 8, Thiele decided he wanted a keepsake from the event and got his fellow competitors to sign an Elspeth Tirel he had picked in pack 3.
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw147_francesco.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Francesco Cipolleschi</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/65/58/6558bcc17e6273e84c07b253bb8c9dd4ba75140c801d8ed0c43f268a9d024357.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Francesco Cipolleschi</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Still another standout was Italy's Francesco Cipolleschi, who went 6-0 in draft and was performing well with his black-red Karn Control deck in the Constructed portion of the event. With two rounds left in the event, he and Tsuyoshi Fujita were the only players remaining with 36 points at 12-2. In theory they should have been able to shake hands and lock up a Top 8 berth, win, lose, or tie in the final round. As it turned out they were both paired down and each lost in Round 15. That left seven players with 36 points, and a second pair-down for Cipolleschi meant that the Italian player could not draw his way in like the remaining six players with similar records. Bad news for Cipolleschi was good news for France's Elie Pichon who locked up a berth with his win over the Italian.
 
@@ -197,7 +197,7 @@ It looked at that point like the draft was aligned perfectly for Luis Scott Varg
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Oxidda Scrapmelter" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Oxidda%20Scrapmelter&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Thopter Assembly" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Thopter%20Assembly&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw147_david.jpg">&#10;      </div>&#10;      <div>&#10;        <i>David Sharfman</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/11/b2/11b2dbdecd8acce5c40dbbb120cf0895f5a7e822746c681415a37af004d9e3e0.jpg">&#10;      </div>&#10;      <div>&#10;        <i>David Sharfman</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 In fact, in the quarterfinals the three most experienced players all fell by the wayside, leaving 21-year-old David Sharfman as the last player standing with any prior success on the Pro Tour. Kadooka was a Japanese PTQ veteran playing deeper into the tournament than ever before, while Elie Pichon was playing in his first ever Pro Tour and Thiele his second. Sharfman first came to the attention of the coverage team a few years back when he excelled during the Constructed portions of U.S. Nationals but flailed during the Limited rounds. He has worked diligently on that aspect of his game, and he feels he is stronger at Limited than Constructed at this point in his career—as evidenced by his win earlier this season at GP Paris and now his win in Nagoya.
 

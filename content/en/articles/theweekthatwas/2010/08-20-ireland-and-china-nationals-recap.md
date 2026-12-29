@@ -186,7 +186,7 @@ render_recovery:
   - Eldrazi Conscription
   occurrences: 159
 ---
-[![](http://media.wizards.com/images/magic/daily/twtw/twtw104_nats.jpg)](/en/articles/event-coverage/undated/2011-united-states-national-championship)
+[![](https://i.ormos.uk/14/a9/14a90610a413d81e9339afe940c515974f4d90a83c0499dbf4111b72b08ed11d.jpg)](/en/articles/event-coverage/undated/2011-united-states-national-championship)
 
 I am sitting in my hotel room in Minneapolis waiting to put the final touches on my Standard deck for [U.S. Nationals](https://web.archive.org/web/20130626122119/http://www.wizards.com/Magic/Magazine/Events.aspx) this weekend. What better way to make sure I am not missing anything than to look to [last weekend](https://web.archive.org/web/20130704110806/http://www.wizards.com/magic/magazine/Events.aspx?)'s National tournaments for the most current lists to win big Standard events?
 
@@ -372,7 +372,7 @@ In Ireland there were eighty-eight players vying for the title of Champion but o
 
 I caught up with the two-time champion—and 25-year old pharmacist from Belfast—to find out more about him, his deck, and what we can expect to see from him and the Irish National team for the remainder of this season. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw104_black1.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Chris Black (left) with his Worlds 2009 National teammates Conor Holmes and Edward O'Kane.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/e6/24/e624d930eed2f15c9008f529449daa1885220a4cea86e60c8220f8291ef0440a.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Chris Black (left) with his Worlds 2009 National teammates Conor Holmes and Edward O'Kane.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -433,7 +433,7 @@ I was pretty lucky against Greg McCausland in the quarters, he didn't land that 
 
 The completion of Chinese Nationals took a day longer than expected due to a National day of mourning for the victims of the mudslides that ravaged the country but the event is fully in the books and Chapman Sim provided the live coverage from the event over the weekend. Here is his recap of the event:
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw104_lu.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Lu Chao</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/6b/84/6b84f8b9eaa9e4b1f93a07b89a4e3680f3fcc8a0cfd54d0695d0b0b721d267ee.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Lu Chao</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -453,7 +453,7 @@ The completion of Chinese Nationals took a day longer than expected due to a Nat
 
 *Perhaps the most interesting thing about Lu Chao's Boros Landfall deck is the fact that it contains no new additions from M11. It is uncommon that an old deck can remain relevant in a metagame without utilizing any additions from a new set.* 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://media.wizards.com/images/magic/daily/twtw/twtw104_zhang.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Zhang Zhiyang</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/da/63/da630f0bd9df7e2f5db8971b2da8059b039f965c2f396712eb15ba81706bd01d.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Zhang Zhiyang</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 *Zhang Zhiyang's Runeflare Trap masterpiece stands in stark contrast, where more than 70% of of its non-land cards trace their roots back to both Core sets. Zhang had been one-shotting opponents all day using the combination of Runeflare Trap and Twincast for assured death. He can use his burn to stave off creatures or hurl them at his opponent if required. It can try to win fast, or it can be played in a controllish manner. His pristine 6-0 record in the Standard portion is a testament to its power and I believe this deck will be a force to be reckoned with in the next few months to come.*  
   

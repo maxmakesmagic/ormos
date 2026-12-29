@@ -90,7 +90,7 @@ The winds howled over the stone citadel of Mer-Ek, seat of the Abzan khan. The s
 
 Daghatar, khan of the Abzan, sat at the head of a long marble table. It was scratched and scored, stained and worn by the generations of councils that had been held on the spot. Every seat was filled; twenty of the clan's finest and wisest were in attendance, and per the tradition that he had reinstated from Burak Khan, Daghatar did not speak until he had heard the words of each of his advisors in full. He would speak last, and his would be the final words on the matter.
 
-![](http://media.wizards.com/2015/images/daily/cardart_157144.jpg)
+![](https://i.ormos.uk/40/7d/407dfc2023c4506e6dd095a1ecf2a7162b5bedf9318cdc746b738f3d506bf3a6.jpg)
 
 [Daghatar the Adamant](https://web.archive.org/web/20150212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daghatar+the+Adamant) | Art by [Zack Stella](https://web.archive.org/web/20150212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Zack+Stella%22%5D)
 
@@ -106,7 +106,7 @@ Reyhan glared. "I've heard a lot of criticism out of you, old man, and no soluti
 
 Merel's retort was barely a whisper. His eyes shone with regret. "You weren't there, Reyhan. You didn't see what she did to us. We lost over a thousand soldiers, and we never scratched her. What you advocate is the end of the Abzan."
 
-![](http://media.wizards.com/2015/images/daily/cardart_CitadelSiege.jpg)
+![](https://i.ormos.uk/a8/a8/a8a8db5df26ac7233dba178a46122fe3d36c763a99814101224567124295aa88.jpg)
 
 [Citadel Siege](https://web.archive.org/web/20150212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Citadel+Siege) | Art by [Steven Belledin](https://web.archive.org/web/20150212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Steven+Belledin%22%5D)
 
@@ -136,7 +136,7 @@ Daghatar respectfully lifted the mace and cradled the amber head in his left han
 
 "The living. Yes. So afraid of what you might lose, you lose sight of what you are responsible for. Your duties are larger than a life, or ten thousand lives. Your duties are to every Abzan who will ever live."
 
-![](http://media.wizards.com/2015/images/daily/cardart_AbzanAscendancy.jpg)
+![](https://i.ormos.uk/4c/13/4c133ea8a8ce24472af131e5e371ac866f64cbe80af13a26a1b04ac0371ed382.jpg)
 
 [Abzan Ascendancy](https://web.archive.org/web/20150212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Ascendancy) | Art by [Mark Winters](https://web.archive.org/web/20150212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Mark%20Winters%22%5D)
 
@@ -160,7 +160,7 @@ The khan pondered the words of the Remembrance for a long time.
 
 The skies were clear, but the wind was strong. Daghatar's helm echoed with the constant beating of sand against the steel. His mask kept out the worst of it, but he still had to squint as he and his company approached the meeting place. A large outcropping of rocks came into view. Merel's posture changed, but he kept up alongside his nephew—it was the site of the first battle with Dromoka. A thousand Abzan had fallen on these dunes, but time and the desert had washed away any trace of the dead. Still, it was a sacred place; a momentous place. Daghatar could feel it.
 
-![](http://media.wizards.com/2015/images/daily/cardart_KTK_Plains_NoahBradley.jpg)
+![](https://i.ormos.uk/94/68/9468fec3e134eca3b4346c09dc93926b2a1762eefabd00fd9e06f9aceb3cf9a9.jpg)
 
 [Plains](https://web.archive.org/web/20150212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=391895) | Art by [Noah Bradley](https://web.archive.org/web/20150212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Noah+Bradley%22%5D)
 
@@ -182,7 +182,7 @@ Daghatar cocked his head slightly, then nodded. "Very well. Anything else?"
 
 Sohemus bowed low, extending his empty palms. "It is not for me to discuss." Sohemus flinched, and a strange smile crossed his face. "Ah. You will not need to wait any longer. She comes."
 
-![](http://media.wizards.com/2015/images/daily/cardart_DromokatheEternal.jpg)
+![](https://i.ormos.uk/e0/80/e080b22180f698756e66056a56b09540527cc9334a93557fadec6b38a3ea0961.jpg)
 
 [Dromoka, the Eternal](https://web.archive.org/web/20150212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%2C+the+Eternal) | Art by [Eric Deschamps](https://web.archive.org/web/20150212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Eric+Deschamps%22%5D)
 
@@ -202,7 +202,7 @@ The dragon lowered her enormous head down to look Daghatar almost in the eye. He
 
 "You bind your dead to serve you. Necromancy. You even bring such a dark spirit into her presence, and you look at her and deny it? Yet you seem earnest. Explain this contradiction."
 
-![](http://media.wizards.com/2015/images/daily/cardart_RallytheAncestors.jpg)
+![](https://i.ormos.uk/f6/aa/f6aa3602aa97943d3e28b44e24c55bc19e95ef6db97502e66cf1011fc2688513.jpg)
 
 [Rally the Ancestors](https://web.archive.org/web/20150212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Ancestors) | Art by [Nils Hamm](https://web.archive.org/web/20150212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Nils+Hamm%22%5D)
 
@@ -226,7 +226,7 @@ He strode up to the dragon, fearless. Dromoka did not flinch, even as he walked 
 
 Daghatar slammed the head of the mace down on the stone beneath his feet. The amber cracked, and the voice of the Remembrance exploded into a thousand screams of agony and rage. He slammed it down again, and again, until it shattered into a thousand shimmering shards. The voice went silent. The ancestors were gone.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Shatter_M10.jpg)
+![](https://i.ormos.uk/81/ba/81ba809eedc0e6e2f2e35f96415998136e4dff0a58284d55fb42d52d2facb395.jpg)
 
 [Shatter](https://web.archive.org/web/20150212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=191086) | Art by [Tim Hildebrandt](https://web.archive.org/web/20150212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Tim+Hildebrandt%22%5D)
 

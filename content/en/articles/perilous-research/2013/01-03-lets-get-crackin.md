@@ -244,7 +244,7 @@ Burn strategies are often confusing when observed through the lens of card econo
 
 Burn decks, however, need to think of cards in terms of damage per card. More often than not, 3 damage is a worthwhile cause for a card. An opponent starts at 20, and this means that seven spells will be enough to win the game. If your burn spells only dealt 2 damage, you would need ten spells. In formats like Modern, you can expect opponents to take a few damage from their lands. Oftentimes, as few as five cards are needed to reduce an opponent's life total to 0.
 
-![](http://media.wizards.com/images/magic/daily/pr/pr228_1_aaq5xj0thm.jpg) 
+![](https://i.ormos.uk/05/69/05690bbc6cb244036075e0c7ddc76aad9f85bdf8b70c7c5653a3dfd1caa4e880.jpg)
 
   
 
@@ -317,7 +317,7 @@ The combo decks will do well initially, but the midrange decks can always revert
 
 Then the format becomes a healthy monster. Midrange decks (With lots of discard spells and disruption) beating combo decks, aggro/burn decks beating midrange decks, and combo decks beating aggro/burn decks. That is, until someone comes along and turns the format on its head again.
 
-![](http://media.wizards.com/images/magic/daily/pr/pr228_1_xaq7xj0thm.jpg) 
+![](https://i.ormos.uk/29/57/2957d8f1354253e3e599bd395f1ad39a3862b559754e4e7581df92055e28117b.jpg)
 
 Skullcrack | Art by [Dave Kendall](https://web.archive.org/web/20130103000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22dave%20kendall%22])
 
@@ -331,6 +331,6 @@ Be sure to check out all the *Gatecrash* previews here on DailyMTG.com and check
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Top_2.jpg) 
+![](https://i.ormos.uk/b3/20/b320728ce5b2bf1ce50035992dc7e7ec92cb2268383ad4f0575ba624481122d7.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_LeftOfButton01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Button01_Static.jpg)](https://web.archive.org/web/20130702103833/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo) ![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_RightOfButton01.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Middle.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_LeftOfButton02.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Button02_Static.jpg)](https://web.archive.org/web/20130629155253/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/gatecrash)
+![](https://i.ormos.uk/8d/f7/8df7bf2c6a0ce2a34b619e2222c594aae462c4d74979f68806b06e9442b9e755.jpg) [![](https://i.ormos.uk/df/6d/df6d579ed9cc8070310153887c3b3933f20758ef0cfdb43991f91ed21139db0b.jpg)](https://web.archive.org/web/20130702103833/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo) ![](https://i.ormos.uk/e6/61/e661a8b85a843742bf309f225c20ea17d58e092255121a28fa81b18862119515.jpg) ![](https://i.ormos.uk/68/d3/68d3577281f39cc284d3b1e96a8ef520433aa74512b32b65092fdabc2aa9cbc7.jpg) ![](https://i.ormos.uk/2a/89/2a8924ab7e337afb75dd2d881653e54eaacc3560e5654ae806c76e8d9dce7c11.jpg) [![](https://i.ormos.uk/d0/a8/d0a8067de72fab0996f8f369775686841fde596ba2120693f3a1dbadb8648fb8.jpg)](https://web.archive.org/web/20130629155253/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/gatecrash)

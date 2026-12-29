@@ -80,7 +80,7 @@ Crater's Claws is one of the best X-damage burn spells ever printed. In the comi
 
 One of the best parts about Crater's Claws is the ability to use it as a sorcery-speed [Shock](https://web.archive.org/web/20140904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) or [Lightning Strike](https://web.archive.org/web/20140904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) when we play a large creature into a tapped-out opponent. This is level one with Crater's Claws: we cast [Polukranos, World Eater](https://web.archive.org/web/20140904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater), and then use our one remaining mana to Crater's Claws the threat off the other side of the table. This is a bit of a dangerous play if our opponent has mana open and cards in hand, though. It'll be best to save these types of plays for turns where we have knowledge of our opponents' hands or have them tapped out or have them on zero cards. Paying mana to get two-for-oned by the opponent is usually backbreaking enough to lose a game, and we want to be maximizing the power of this card, not using it to give our opponent an opportunity to get back into a game.
 
-![](http://media.wizards.com/images/magic/daily/pr/2014/cardart_5w8qcczhcs.jpg)
+![](https://i.ormos.uk/51/fa/51face1dfaa3b6f952345940390aaa5e4fb31359cee1ba1794e9925f1ee1b23a.jpg)
 
 Crater's Claws | Art by [Noah Bradley](https://web.archive.org/web/20140904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Noah+Bradley%22%5D)
 

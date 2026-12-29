@@ -96,13 +96,13 @@ render_recovery:
 We're finally here.  
   
 
-![](http://media.wizards.com/images/magic/daily/ct/2014/sicb6xzfgk_pr01.jpg)
+![](https://i.ormos.uk/87/89/8789b3cb4f4cb29a79c862eec05b06f155684b6eb155dfe5deb1d99d413f7e94.jpg)
 
 Hall of Triumph | Art by [Ryan Yee](https://web.archive.org/web/20140410000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22ryan%20yee%22%5D)
 
 *Journey into Nyx* is being debuted, and all eyes will be looking forward to what the next day brings. Checking out the newest preview is why you're here, right, other than your passionate love for Commander?
 
-![](http://media.wizards.com/images/magic/daily/ct/2014/si7gdxzfgk_pr02.jpg)
+![](https://i.ormos.uk/bb/11/bb111885bbbe9bef41b8abfe813fa108fe8a58dfdcb240d5f053782b21e29ec3.jpg)
 
 Kruphix, God of Horizons | Art by [Daarken](https://web.archive.org/web/20140410000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22daarken%22%5D)
 
@@ -120,7 +120,7 @@ You're either going to love or hate this god among Gods.
 
 Why do I make such a bold claim about the God of Horizons?
 
-![](http://media.wizards.com/images/magic/daily/ct/2014/so9s6xzfgk_pr03.jpg)
+![](https://i.ormos.uk/ff/5d/ff5db41f571b4be30ed49da0927a2990289628d989e9b2276b766141edc8b63b.jpg)
 
 There are two things almost every Commander player I've met loves: having cards and having plenty of mana. Kruphix lets you have the cake and eat it too. There have been similar effects before in **Magic**, such as [Omnath, Locus of Mana](https://web.archive.org/web/20140410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omnath%2C+Locus+of+Mana) and [Venser's Journal](https://web.archive.org/web/20140410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venser%27s+Journal), but tying them together is approaching [Omniscience](https://web.archive.org/web/20140410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omniscience) in feeling: Keep all your spare mana, then use it to cast whatever you want.
 

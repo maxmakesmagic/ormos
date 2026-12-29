@@ -122,7 +122,7 @@ New *Magic Online* PTQ Structure:
 *   Preliminaries will be 128 players and five rounds. All players who go 4–1 or better will qualify for the associated Finals.
 *   Winning a Preliminary will qualify that player for the associated Finals event.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/Premierplay_schedule_simple.jpg)
+![](https://i.ormos.uk/e3/1b/e31b355d073149fae670ecf5c7a022d164b9c26d1e0c666eaeae7b9bcee2e703.jpg)
 
 *   Players may participate in as many Preliminaries as they like (even if you have already qualified for the associated Final), but can only earn a single invitation to the PTQ Finals.
 *   Preliminaries will typically cost 30 Event Tickets to enter.
@@ -131,7 +131,7 @@ New *Magic Online* PTQ Structure:
 *   For PTQ Finals being held on a Sunday the Preliminaries will be held during the week leading up to the PTQ Finals at Wednesday 3:30 p.m., 6:30 p.m.; Thursday 10:30 a.m., 3:30 p.m., 6:30 p.m.; Friday 10:30 a.m., 3:30 p.m., 6:30 p.m.; Saturday 10:30 a.m., 3:30 p.m. (all times Pacific).
 *   As announced in [this article](/en/articles/feature/2014/05-29-grand-prix-byes-to-be-set-by-yearly-planeswalker-points-total), *Magic Online* PTQs will no longer be awarding +1,000 Planeswalker Points to the winner of PTQ Finals.
 
-![](http://media.wizards.com/images/magic/daily/features/2014/Premierplay_schedule_complex.jpg)
+![](https://i.ormos.uk/80/23/80236b7bddec47b8acf7e9e148699b0ab1625069762201d490215b73a8dbd9f8.jpg)
 
 *Magic Online* will typically host sixteen Pro Tour Qualifier Finals following each set of Preliminaries that will have the same format as their Preliminaries. On weeks that there are both Constructed and Limited PTQ Finals, the Constructed Preliminaries will qualify players for only the Constructed Finals and the Limited PTQ Preliminaries will qualify players for only the Limited PTQ Finals.
 

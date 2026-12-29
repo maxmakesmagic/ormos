@@ -66,7 +66,7 @@ Jackson summoned a [Scaldkin](https://web.archive.org/web/20150314000000/http://
 
 Jackson played out a newly drawn [Whirlwind Adept](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirlwind+Adept) and continued to apply pressure with his \[autocard\]Mystic of the Hidden Way\[autocard\]. Robertson considered his options for a while. Finally, he attacked with his own Mystic, then replayed the \[autocard\]Archfiend of Depravity\[autocard\].
 
-![](http://media.wizards.com/2015/events/gpauc15/R10_Patty_Robertson.jpg)  
+![](https://i.ormos.uk/43/6a/436a2c3ae2e9ecf50dbc39ce71776bba6d8811cd1f487520fdd6ee33326e6b69.jpg)\
 *Patty Robertson considers his options.* 
 
 Jackson picked up the top card of his library; a Will of the Naga. He confidently tapped down Robertson's two blockers and attacked for lethal.
@@ -79,7 +79,7 @@ Robertson did, however, find morphs, perfect for someone in his situation, and h
 
 Jackson summoned a [Snowhorn Rider](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snowhorn+Rider) and went on the offensive with the trampler and his manifest creature. Robertson continued attacking with his [Mystic of the Hidden Way\[autocard\], using it to trigger Raid on a Skullhunter. The two traded life until Robertson look like he'd taken control of the battlefield with a Gurmag Angler. Robertson had other ideas, casting his \[autocard\]Will of the Naga](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+of+the+Hidden+Way%5Bautocard%5D%2C+using+it+to+trigger+Raid+on+a+Skullhunter.+The+two+traded+life+until+Robertson+look+like+he%27d+taken+control+of+the+battlefield+with+a+Gurmag+Angler.+Robertson+had+other+ideas%2C+casting+his+%5Bautocard%5DWill+of+the+Naga) to lock down Robertson’s blockers and crash in with a [Snowhorn Rider](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snowhorn+Rider) and a [Scaldkin](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scaldkin).
 
-![](http://media.wizards.com/2015/events/gpauc15/R10_Paul_Jackson.jpg)  
+![](https://i.ormos.uk/c3/e7/c3e714413f7e5c4040a517f490a8c557219155790e1a1557147f5bd25a3cb6f7.jpg)\
 *Paul Jackson pushes into the red zone.* 
 
 Robertson, facing a lethal attack next turn, drew into an \[autocard\]Archfiend of Depravity\[autocard\]. Perhaps the demonic entity would be able to save him.

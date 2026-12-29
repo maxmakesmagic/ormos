@@ -62,19 +62,19 @@ render_recovery: []
 ---
 [*Duskmourn: House of Horror*](https://web.archive.org/web/20240628000000/https://magic.wizards.com/products/duskmourn-house-of-horror) will haunt store shelves worldwide on September 27, 2024, and with it, four new Commander decks will make their blood-curdling debut.
 
-![Miracle Worker (White-Blue-Black)](https://media.wizards.com/2024/images/daily/en_kV0Ofw2mowjQ.png)
+![Miracle Worker (White-Blue-Black)](https://i.ormos.uk/60/0d/600dc1c6632df7341740c95da5fc61802b12df4cd6d5ff52b7e643ee9e967caa.png)
 
 Miracle Worker (White-Blue-Black)
 
-![Death Toll (Black-Green)](https://media.wizards.com/2024/images/daily/en_1VVqeQqmIePr.png)
+![Death Toll (Black-Green)](https://i.ormos.uk/2a/e3/2ae39efc4761b7f9183aca71af77fb7b389e245ffb8faae31a5f4e8b2dd8c9d0.png)
 
 Death Toll (Black-Green)
 
-![Jump Scare! (Green-Blue)](https://media.wizards.com/2024/images/daily/en_GITpwsK7Abc4.png)
+![Jump Scare! (Green-Blue)](https://i.ormos.uk/bd/e0/bde0fb5491c823a542c464b688b90810fb05f245e50b6060f32c9c6d8d11a471.png)
 
 Jump Scare! (Green-Blue)
 
-![Endless Punishment (Black-Red)](https://media.wizards.com/2024/images/daily/en_QaJPChLUiLcR.png)
+![Endless Punishment (Black-Red)](https://i.ormos.uk/04/ca/04ca05a09acf99f44802594c852a5441faa273425e54c87973e1870217923381.png)
 
 Endless Punishment (Black-Red)
 
@@ -95,6 +95,6 @@ This time around, each *Duskmourn: House of Horror* Commander deck includes the 
 
 You can preorder *Duskmourn: House of Horror* Commander decks now from your [local game store](https://web.archive.org/web/20240628000000/https://locator.wizards.com/), online retailers like [Amazon](https://gtly.to/gVkZ_QDza), and elsewhere *Magic* products are sold!
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20240628000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/gVkZ_QDza) 
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20240628000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/gVkZ_QDza)
 
 Be sure to bookmark this page and check back in for the full Commander decklists once they have been previewed!

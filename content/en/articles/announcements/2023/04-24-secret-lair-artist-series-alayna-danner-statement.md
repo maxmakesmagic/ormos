@@ -70,7 +70,7 @@ We are aware of an error in the printing of the card Seraph Sanctuary, found as 
 
 The correct art looks like this:
 
-![](https://media.wizards.com/2023/images/daily/1200x900_SLD_OXIqcBSLTEQj.jpg)
+![](https://i.ormos.uk/6b/9d/6b9d585ac6bb94d9ac5c8034c765d0254fee6a436ea8d36935173b9184cd9384.jpg)
 
 Seraph Sanctuary | Art by: [Alayna Danner](https://web.archive.org/web/20230424000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Alayna%20Danner%22])
 

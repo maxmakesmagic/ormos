@@ -62,7 +62,7 @@ Kentaro Yamamoto is one of the core members of Cygames who jointly designed the 
 
 "Collective Brutality is a very versatile card. I can use it as a discard spell in control matchups and it is also good against aggro because it gains me some life and kills a small creature. This buys me more time to set up my combo. The fact that I can discard Emrakul makes it a nice card for my deck."
 
-![](http://media.wizards.com/2016/events/gpgua16/gpGuangzhou_D1_KentaroYamamoto.jpg)  
+![](https://i.ormos.uk/1d/37/1d37905c52a7e2dbe5f5555be0e914d784648b0d8b1cacaed634aebead706bb6.jpg)\
 *Kentaro Yamamoto has replaced [Jace, Vryn's Prodigy](https://web.archive.org/web/20160827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy) with [Collective Brutality](https://web.archive.org/web/20160827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Brutality).*
 
 Gold Pros Huang Hao-Shan and Jason Chung are piloting a new rendition of W/G Tron, which features [Blessed Alliance](https://web.archive.org/web/20160827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blessed+Alliance) as an important sideboard card. The *Eldritch Moon* uncommon was sold out at dealer tables, even the premium foil versions. Using the momentary respite from their 3 byes, they tried to secure the cards they needed but as time ticked away, they felt that it was a lost cause. Nobody in the room had it. This prompted Huang and Chung to cash in all their prize tickets at the prize wall for *Eldritch Moon* booster packs.
@@ -89,7 +89,7 @@ The 2/3 Spirit has also found its way into existing Merfolk shells, the white sp
 
 Last but not least, Bant Eldrazi has been heralded as "one of the most unfair fair decks" in the format, after it was popularized by Pascal Maynard at Grand Prix Los Angeles just three months ago. Despite [Eye of Ugin](https://web.archive.org/web/20160827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin) receiving the ban-hammer, Maynard found ways to still power out premature [Thought-Knot Seer](https://web.archive.org/web/20160827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer) and [Drowner of Hope](https://web.archive.org/web/20160827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drowner+of+Hope) but some players have went one step ahead to include [Elder Deep-Fiend](https://web.archive.org/web/20160827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Deep-Fiend) in their creature suite.
 
-![](http://media.wizards.com/2016/events/gpgua16/gpGuangzhou_D1_ElderDeepFiend.jpg)  
+![](https://i.ormos.uk/8e/53/8e5397d11862a0bb10f2f00529b6514b6b49070653cf01f3a20ff489f61ae859.jpg)\
 *Upgrading [Eldrazi Skyspawner](https://web.archive.org/web/20160827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Skyspawner) into a 5/6 beater never felt so good.*
 
 It is certainly interesting to have an Eldrazi Octopus emerge in Modern! As we head into Round 4, the pro players are getting ready to play and I'll spend some time weeding through the decklists in a moment. What will be the breakout deck this weekend and how will *Eldritch Moon* cause Modern to evolve? Whatever it is, we know that things will never be the same again.

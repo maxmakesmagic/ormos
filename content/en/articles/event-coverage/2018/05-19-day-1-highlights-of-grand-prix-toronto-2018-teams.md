@@ -55,7 +55,7 @@ Three hundred eighty-nine teams gathered in Toronto's Enercare Centre on this gr
 
 This is one of only a handful of Grand Prix whose formats match that of Pro Tour 25th Anniversary, and teams finishing well enough in Toronto will qualify for that PT. But here, sitting down across from one pro player often means sitting down across from three, as daunting teams like Damo Da Rosa/Stark/Froehlich, Jensen/Turtenwald/Duke, Larsen/Floch/Hendriks, Sigrist/Rubin/Hayne, and Wescoe/Sajgalik/Dezani dot the field.
 
-![](http://media.wizards.com/2018/events/gptor18-teams/gptor18_undefeated.png)
+![](https://i.ormos.uk/d1/79/d179c8a2edc11953de3975f6336325ff04f0fb19607a09851d5dc13b8354bc4a.png)
 
 At the end of Day 1, only one team remained undefeated – locals Morgan McLaughlin, Chris Harabas, and Lucas Siow. With the Standard format still in flux from week to week and cards from *Dominaria* shaking up even Modern, it's sure to be a weekend full of exciting innovation and play. Join us again tomorrow for the conclusion!
 
@@ -63,11 +63,11 @@ At the end of Day 1, only one team remained undefeated – locals Morgan McLaugh
 
 In Team Trios Constructed, three players form a team comprised of one Standard, one Modern, and one Legacy player. When teams play each other, the team with two match wins across the three pairings wins.
 
-![](http://media.wizards.com/2018/events/gptor18-teams/gptor18_trio.png)
+![](https://i.ormos.uk/15/0e/150e04c277b90a45af93a535b5caa25dc1ae84a4868e7473e37ad03d06464caa.png)
 
 Team Trios Constructed draws a competitive crowd, since players have the opportunity to play their favorite or best format alongside teammates whose format skills compliment their own. Unlike a format like Team Unified Modern, where decks can't overlap by any cards, Team Trios Constructed allows players to bring their favorite deck in the format.
 
-![](http://media.wizards.com/2018/events/gptor18-teams/gptor18_kci.png)
+![](https://i.ormos.uk/de/8c/de8c7b7705e1237fdec9a772b508ef9735c30ab9bf3b111f9e1d3789d0f59156.png)
 
 Or, you know, the deck they recently used to win a Grand Prix.
 
@@ -172,7 +172,7 @@ While, at the outset, Teferi’s five-mana casting cost made him seem like an un
 
 In Standard, Teferi took White-Blue Control from an archetype that had seemingly lost its way, split between cycling, [Approach of the Second Sun](https://web.archive.org/web/20180519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Approach+of+the+Second+Sun), and Torrential Gerhulk-focused decks, to one of the top competitors of the format.
 
-![](http://media.wizards.com/2018/events/gptor18-teams/gptor18_wow.png)
+![](https://i.ormos.uk/34/28/34285cc0e4832dfec172279a70fe402c5b27ed49e7ef02b2339ea19dbf5d4098.png)
 
 <section class="archive-deck" data-deck id="sample_white-blue_control_-_gp_toronto">
 <h2>Sample White-Blue Control - GP Toronto</h2>
@@ -315,7 +315,7 @@ In Standard, Teferi took White-Blue Control from an archetype that had seemingly
 </div>
 </section>
 
-![](http://media.wizards.com/2018/events/gptor18-teams/gptor18_karn.png)
+![](https://i.ormos.uk/b8/da/b8da62bf6bf8bd5524d6e118cf4302e78a6daec4ac0afe13e73c943726df7106.png)
 
 # Standard Innovation and Evolution
 
@@ -327,7 +327,7 @@ Weighing the value of a card like Skysovereign is difficult right now, because i
 
 On the other hand, it costs a five mana, and that’s a hefty price to pay when the two-mana answer [Abrade](https://web.archive.org/web/20180519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrade) is a popular inclusion in many decks.
 
-![](http://media.wizards.com/2018/events/gptor18-teams/gptor18_wescoe.png)
+![](https://i.ormos.uk/9b/90/9b907d0ddd65b19f8f49dc53cbb21de9cc40c28d60e59424ab1089733fcb2433.png)
 
 Wescoe describes the deck as a stack of value cards and hard-to-remove creatures.
 
@@ -535,7 +535,7 @@ In Round 6, an unnamed Standard player with a mono-black brew featuring [Cabal S
 
 From a field of 389, only a single team emerged unscathed after Day 1. Morgan McLaughlin, Chris Harabas, and Lucas Siow, who jokingly called themselves “Team Lucas’s Basement," are Toronto-area players who managed to pull together a team out of a twelve-person group chat.
 
-![](http://media.wizards.com/2018/events/gptor18-teams/gptor18_undefeated.png)
+![](https://i.ormos.uk/d1/79/d179c8a2edc11953de3975f6336325ff04f0fb19607a09851d5dc13b8354bc4a.png)
 
 It’s not entirely clear who’s to blame for this team that pulled together a perfect Day 1 record, since Siow claimed that Harabas and McLaughlin dragged him out of retirement, while both Siow and McLaughlin joked that Harabas was the Modern player that they were able to find for their team. There did seem to be one common thread, however, in the group’s success.
 

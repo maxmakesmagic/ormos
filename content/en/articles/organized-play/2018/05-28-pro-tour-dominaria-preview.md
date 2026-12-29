@@ -105,7 +105,7 @@ Right now, the Top 8 in the Pro Tour Team Series competition looks like this:
 
 **8th place – Team Ultra PRO, 75 points**
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_UltraPro.png)
+![](https://i.ormos.uk/2d/55/2d5541f95d4c68a30c703989a400317f58dafce3fa7f8c826710a16ef1c72ad0.png)
 
 *Samuel Black, Ivan Floch, Alexander Hayne, Matthew Nass, Samuel Pardee, and Steve Rubin*
 
@@ -113,7 +113,7 @@ No PT Top 8s yet this season, and it's essentially impossible to win the Team Se
 
 **7th place – MetaGame Gurus Sun, 76 points**
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_MetaGameGurusSun.png)
+![](https://i.ormos.uk/25/be/25be2fb731e16ed2ea4b518961d01785aef731870b36d4ab7ecb17780d53d86a.png)
 
 *Joshua Cho, Ben Friedman, Ondrej Strasky, Matthew Severa, Gerry Thompson, and Oliver Tiu*
 
@@ -121,7 +121,7 @@ Unlike Team Ultra PRO, this squad is relatively light on Sunday PT experience. T
 
 **6th place – ChannelFireball, 77 points**
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_ChannelFireball.png)
+![](https://i.ormos.uk/cc/e6/cce6a90b6972378932dc0efb759c0ffbfb907c32702906e0628761ed269b0060.png)
 
 *Paulo Vitor Damo da Rosa, Martin Jůza, Luis Scott-Vargas, Mike Sigrist, Ben Stark, and Josh Utter-Leyton*
 
@@ -129,7 +129,7 @@ And this is why I say that MetaGame Gurus Sun is going to need some serious Top 
 
 **5th place – Connected Company, 82 points**
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_ConnectedCompany.png)
+![](https://i.ormos.uk/68/b5/68b5ba0de7c0255166de150807f818f6c4f763d80d3bb5fa28c9d2dbdd9d4b24.png)
 
 *Christian Calcano, Jeremy Dezani, Javier Dominguez, Raphaël Lévy, Andrea Mengucci, and Tomoharu Saito*
 
@@ -137,7 +137,7 @@ Gotta be honest, I've still no idea how this unbelievably disparate group turned
 
 **4th place – Hareruya Latin, 83 points**
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_HareruyaLatin.png)
+![](https://i.ormos.uk/fd/34/fd344c50e4510aa12a12f0834548d29cbaffe5a483ab1e713bef1d0bf8ea7ac9.png)
 
 *Lucas Esper Berthoud, Márcio Carvalho, Sebastian Pozzo, Carlos Romão, Luis Salvatto, and Thiago Saporito*
 
@@ -145,7 +145,7 @@ Another way to get into the Worlds conversation is to win a Pro Tour for your te
 
 **3rd place – Genesis, 85 points**
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_Genesis.png)
+![](https://i.ormos.uk/21/20/2120727e12d8ee4f748596c56d3e69b66c881d8666febd29cf6be73eaeb787ac.png)
 
 *Corey Baumeister, Lukas Blohon, Brian Braun-Duin, Seth Manfield, Martin Müller, and Brad Nelson*
 
@@ -153,7 +153,7 @@ While Luis Salvatto is one of this season's Pro Tour Champions, the other belong
 
 **2nd place – Musashi, 89 points**
 
-![](https://media.wizards.com/2017/images/daily/OP20171030_Musashi.png)
+![](https://i.ormos.uk/10/0d/100d729452f6a28b674b6f1dba7870907f1f7309ffc783cce1989f0feb28e3d5.png)
 
 *Yuuki Ichikawa, Teruya Kakumae, Yuuya Watanabe, Kentaro Yamamoto, Shota Yasooka, and Ken Yukuhiro*
 
@@ -161,7 +161,7 @@ Last season's Champions are in the thick of it once again. Six Japanese all-star
 
 **1st place – Ultimate Guard Pro Team, 92 points**
 
-![](https://media.wizards.com/2018/images/daily/OP20180129_UGPro.png)
+![](https://i.ormos.uk/0f/09/0f098e2142f0f7bf8c6f3b4316c4cc63228181d4593c839ab37ea1b3fdc37205.png)
 
 *Andrew Cuneo, Reid Duke, Jon Finkel, William Jensen, Paul Rietzl, and Owen Turtenwald*
 
@@ -187,7 +187,7 @@ I have waited literally years to type a sentence like that.
 
 Anyway, Watsfeldt leads the way, and has a 6-point (*i.e.*, two-match) lead over his nearest pursuers, which include Pro Tour Champions Alexander Hayne and Craig Wescoe, plus former Belgian National Champion (and 3rd-place finisher from PT *Rivals of Ixalan*) Pascal Vieren. A further match win adrift is no fewer than fourteen players, with Reid Duke, Ivan Floch, Luis Salvatto, Paulo Vitor Damo da Rosa, Andrea Mengucci, Kentaro Yamamoto, and Ari Lax the biggest names among that group. For anyone other than Watsfeldt, though, it's basically all about hoping to go 6-0 across two drafts (which they can partially control) and hoping that Watsfeldt hasn't figured out *Dominaria* Draft (which they can't).
 
-![alt text](http://media.wizards.com/2018/events/gpmad18/gpmad18_team3_wide.jpg)
+![alt text](https://i.ormos.uk/2e/c0/2ec04e81ffc18d3e7c2cd76429619f3b5bfd6e50731d27671a61f49cf81a016c.jpg)
 
 *Elias Watsfeldt (left) with his Grand Prix Madrid teammates, Joel Larsson (center) and Per Nyström*
 
@@ -207,7 +207,7 @@ It's the same deal with Constructed Master. Richmond marks the end of the road f
 
 As for the format, well, that too is influenced by the positioning of the Pro Tour somewhat later in the Standard lifecycle than we've traditionally had at this level. Again, with *Dominaria* out in the wild for more than a month, this is a mature format that already has some "known knowns" to it. Amongst them, seeing six places in the Top 8 of [Grand Prix Birmingham](/en/articles/event-coverage/undated/grand-prix-birmingham-2018-standard) filled by black-red decks—decks which, by the time you read this, may definitively have been categorized (or not) as Vehicles decks—really gave the fledgling format some shape and put a heavy target on a clear tier 1 deck.
 
-![](https://media.wizards.com/2017/images/daily/c4rd4r7_xhkUnvkevP.jpg)
+![](https://i.ormos.uk/aa/58/aa5832ac6c83d196251cbd6be1a08296ad5bfd912466ed25919c6be118a6cedf.jpg)
 
 [Heart of Kiran](https://web.archive.org/web/20180528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran) | Art by: [Jaime Jones](https://web.archive.org/web/20180528000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BJaime%5D+%5BJones%5D)
 

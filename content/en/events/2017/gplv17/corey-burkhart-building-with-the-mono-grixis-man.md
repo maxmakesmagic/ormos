@@ -63,7 +63,7 @@ Team Channel Fireball Fire's Corey Burkhart sounds like a reasonable man. The fi
 
 But don't let him fool you. That man is a Grixis maniac; he has a Grixation. I sat down with him as he built his *Amonkhet* Sealed build, and though he hid is true intentions in the beginning, the red, blue, and black soon began oozing out his pores. 
 
-![](http://media.wizards.com/2017/events/gplv17/Corey.jpg)  
+![](https://i.ormos.uk/8c/0f/8c0fd2aef3cd4eb7abd199f304435883e4d58f7bfd92c8a0c0da90717f919cad.jpg)\
 *Catch this cutie on Twitter at @Corey\_Burkhart. Also send him your harshly worded deck-building critiques.* 
 
 For reference, his pool:
@@ -319,7 +319,7 @@ He quickly saw basically the same problem with Red: "Two [Warfire Javelineer](ht
 
 On to Blue: "Two [Cancel](https://web.archive.org/web/20170616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel) ... Ooh, double Cartouche. I hope we've got a Trial," he mused. But there was no [Trial of Knowledge](https://web.archive.org/web/20170616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trial+of+Knowledge) to be found. "Open into [Wonder](https://web.archive.org/web/20170616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder), I've actually liked this in Sealed, especially in Team Sealed. It's a way for a medium deck to beat a better deck." He liked what he saw in Blue, and hoped it would pair well with something else.
 
-![](http://media.wizards.com/2017/events/gplv17/Corey-Building-Him.jpg)
+![](https://i.ormos.uk/89/56/8956e3f8c985d2f5420954a59ab5a54eed5549f7c2e09ea81d2adadbdffccea4.jpg)
 
 After looking over everything Corey sighed. "We only have a green Trial. And we have so many pieces of jewelry to go with it! Oh well, let's see what we can do." The first outline led to Green-Blue, so he tried it out. "Green has two Cartouche and reasonable creatures. Nothing big to go into; we'll see if Blue can fix that for us."
 
@@ -329,7 +329,7 @@ White-Black had the same Black-creature issue, and the Red-White deck looked lik
 
 Corey was disheartened at the color pair options, but remained determined. "We've got double [Evolving Wilds](https://web.archive.org/web/20170616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds), so we can do some splashing nonsense." He started laying out new options.
 
-![](http://media.wizards.com/2017/events/gplv17/Corey-Building-Cards.jpg)
+![](https://i.ormos.uk/9c/87/9c87f34c76c1d5a20f91c6aa1bcf4cd1ca99e6fff13d1eded56c7436aa7ad32a.jpg)
 
 Blue-Red Spells was an archetype ripe for splashing, and Corey had well remembered the [Enigma Drake](https://web.archive.org/web/20170616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enigma+Drake) from his pool and set to work.
 
@@ -341,7 +341,7 @@ Corey was getting excited. He had ten spells for his [Warfire Javelineer](https:
 
 He was especially excited about a three-card combo that he knew was bad, but also knew could completely take over the late game—[Scribe of the Mindful](https://web.archive.org/web/20170616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scribe+of+the+Mindful), [Warfire Javelineer](https://web.archive.org/web/20170616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warfire+Javelineer) and [Wander in Death](https://web.archive.org/web/20170616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wander+in+Death), creating a recurring loop of [Flametongue Kavu](https://web.archive.org/web/20170616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flametongue+Kavu)s.
 
-![](http://media.wizards.com/2017/events/gplv17/Corey-The-Combo.jpg)
+![](https://i.ormos.uk/82/77/8277e3dea736ec0ec5fc82e01dbf9319b9a311c2856260b74edb99f2c6155c81.jpg)
 
 "If my early black was better I'd rather be Blue-Black, splashing the Red. But it doesn't have the cheap spells" Again, the problem with the power of black spells is that they draw you in. Corey starting becoming hypnotized by the clearly better black Sorceries.
 
@@ -351,7 +351,7 @@ In: [Never // Return](https://web.archive.org/web/20170616000000/https://gathere
 
 Out: [Bloodrage Brawler](https://web.archive.org/web/20170616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodrage+Brawler), [Thresher Lizard](https://web.archive.org/web/20170616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thresher+Lizard), and those two blasted Khenras
 
-![](http://media.wizards.com/2017/events/gplv17/Corey-The-Choice.jpg)
+![](https://i.ormos.uk/6d/2a/6d2a56fed0315e79b73ae70c3a905fec06743b049ef3a288dfaafa6cefa237b8.jpg)
 
 "Woah. These are just *way* better than the Red—it's, it's not even close!" Burkhart was hooked. "These Nimble-Blades aren't even good here, get ‘em out!" He tossed them. "Baleful Ammit and [Wasteland Scorpion](https://web.archive.org/web/20170616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland+Scorpion) both stifle aggression—I'm kinda talking myself into this." 
 
@@ -363,7 +363,7 @@ After figuring out the manabase with relative ease, he reached over for a big hi
 
 "And we've managed to do it! We've registered Grixis in all three formats!"
 
-![](http://media.wizards.com/2017/events/gplv17/Corey-Deck-2.jpg)
+![](https://i.ormos.uk/d7/9e/d79ed55d05c6e66938385d29eaa0b816d45758f97dff8c49676b2b5a6bc656fc.jpg)
 
 Pro Tour *Amonkhet* winner Gerry Thompson overheard and leaned into the Feature Match area to say, "Well, you're 0 for 1 so far..." noting Corey's poor Legacy Grand Prix leg. 
 
@@ -371,7 +371,7 @@ Corey laughed and brushed him off, and turned back to me. "Anyway, I've got a [S
 
 "We did it!" he said again. "Man, is this deck great? Did we do it? I think so. I hope so..." he was downright jubilant; it was infectious. Heck, he was still pumped about his three-card super-late-game combo.
 
-![](http://media.wizards.com/2017/events/gplv17/Corey-Close-up-combo.jpg)
+![](https://i.ormos.uk/54/11/5411db07cafd734122b762d30850f157e9fd46040ffb325af17a7905b8445c05.jpg)
 
 "Look, I'm Gold, and I'm so far away from Platinum, this is really just practice to get Martin Müller qualified for Worlds. I'll report to him whether this thing even works."
 

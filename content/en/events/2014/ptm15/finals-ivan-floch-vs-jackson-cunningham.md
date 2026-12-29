@@ -66,7 +66,7 @@ Both players had put on a show making it to the last match of Pro Tour *Magic 20
 
 "I was thinking how I would beat Planeswalker Jund with three [Rakdos's Return](https://web.archive.org/web/20140803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos%27s+Return)s and suddenly I'm rooting for you," Floch said.
 
-![](http://media.wizards.com/2014/events/ptm15/f_cunningham_floch.jpg)
+![](https://i.ormos.uk/3c/c8/3cc86e874dfcc0d828927e420432085f2688125e978867148f5c2036d898a616.jpg)
 
 *While Cunningham's first Pro Tour has been a memorable one, Floch came too far to back down in the finals.* 
 
@@ -80,7 +80,7 @@ While Cunningham put Floch to 12 life, he didn't have more lands for several tur
 
 When Cunningham attacked Jace on the next turn, Floch finally cast both [Quicken](https://web.archive.org/web/20140803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicken) and [Supreme Verdict](https://web.archive.org/web/20140803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) to reset the board to just two Elemental tokens, joined post-combat by [Fleecemane Lion](https://web.archive.org/web/20140803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion). Floch dipped Jace to 1 to "draw" [Sphinx's Revelation](https://web.archive.org/web/20140803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) in the split before casting another [Supreme Verdict](https://web.archive.org/web/20140803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) to put Cunningham back to square one.
 
-![](http://media.wizards.com/2014/events/ptm15/f_floch.jpg)
+![](https://i.ormos.uk/47/d1/47d10a376c71c847cd5079b4f3a2142b22ff6a215eb7ebdb777d23215894b578.jpg)
 
 *Floch has had more than a few revelations throughout the tournament.* 
 
@@ -92,7 +92,7 @@ Cunningham took aim early, with [Experiment One](https://web.archive.org/web/201
 
 [Nyx-Fleece Ram](https://web.archive.org/web/20140803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyx-Fleece+Ram) presented a sturdy blocker for Floch, who seemed content to wait until Cunningham committed more to the battlefield. Cunningham continued to pump his Soldier, even scoring an unblocked hit against Floch, but when Cunningham used two Ajani's in one turn to create a 6/5 flying, double strike [Soldier of the Pantheon](https://web.archive.org/web/20140803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+of+the+Pantheon) the unexpected happened: Floch had no response.
 
-![](http://media.wizards.com/2014/events/ptm15/f_cunningham.jpg)
+![](https://i.ormos.uk/6e/3c/6e3c733984f0e2fffbf413ea25e1b70d66f91385be02b87a351ab2a84fcb4828.jpg)
 
 *Cunnningham calls on some powerful Planeswalkers to combat Floch's seemingly endless stream of tricks.* 
 
@@ -130,7 +130,7 @@ With the final game underway there wouldn't be more time to consider. [Experimen
 
 Cunningham attacked all-in again, using [Ajani's Presence](https://web.archive.org/web/20140803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%27s+Presence) to make his blocked [Fleecemane Lion](https://web.archive.org/web/20140803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion)s indestructible. [Azorius Charm](https://web.archive.org/web/20140803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Charm) put [Experiment One](https://web.archive.org/web/20140803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Experiment+One) on top of Cunningham's library and let Floch survive with 10 life. Adding two more +1/+1 counters on his creatures on his upkeep again, and Cunningham tapped out, Floch turned his Sheep and Angel sideways: two 5/10 [Nyx-Fleece Ram](https://web.archive.org/web/20140803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyx-Fleece+Ram)s and an 8/9 [Archangel of Thune](https://web.archive.org/web/20140803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+of+Thune) were more than enough to raise Cunningham's hand.
 
-![](http://media.wizards.com/2014/events/ptm15/f_handshake.jpg)
+![](https://i.ormos.uk/ee/a8/eea849ead455d7840dc2c8bfd5c006fc9188b46b75c9dacb520fe1a9b7ff821d.jpg)
 
 *Floch met his grasp and shook.* 
 

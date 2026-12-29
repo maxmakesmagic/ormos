@@ -91,7 +91,7 @@ Most precon decks are designed to work with multiple commanders, and this set is
 
 Initially, I wouldn't change the commander. Four-color commanders are rare and a big part of why these decks exist at all. You likely chose your *Commander* precon in large part because of the commander, so try making your initial changes around the commander that is there. Let's keep the star and make the supporting cast shine brighter!
 
-![Armory Automaton](http://media.wizards.com/2016/images/daily/cardart_C16_Armory-Automaton.jpg)
+![Armory Automaton](https://i.ormos.uk/c1/6e/c16ea8435bccc706bc3b06b04d815609f37f0fc3ec4c51a14bb0645f8b40ee17.jpg)
 
 Armory Automaton | Art by [James Paick](https://web.archive.org/web/20161031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22James+Paick%22%5d)
 

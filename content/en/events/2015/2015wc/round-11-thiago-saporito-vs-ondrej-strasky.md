@@ -73,7 +73,7 @@ These two testing partners sat down against one another, and immediately started
 
 Stráský shook his head. "…Miserable."
 
-![](http://media.wizards.com/2015/events/2015wc/r11_saporito_strasky.jpg)  
+![](https://i.ormos.uk/38/02/38021c373946b37b47f66f98b04d7659f868cf75d795cb14ae1ed497646a7534.jpg)\
 *Teammate Thiago Saporito and Ondřej Stráský settle in for the long haul.*
 
 The first game in the Esper Dragons mirror match is a test of endurance. There will be [Thoughtseize](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)s. There will be counterspells. There will be draw spells. There will be draw spells countered. There will be dragons. There will be dead dragons. Eventually, the more patient person will prevail. Most of the time.
@@ -86,7 +86,7 @@ After a few more turns of little on-board action, Saporito struck an important b
 
 After selecting his free card, Saporito even had a back-up threat in [Ashiok, Nightmare Weaver](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashiok%2C+Nightmare+Weaver). That ate one of Stráský's kill spells, and another for the dragon was again countered by a third [Silumgar's Scorn](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%27s+Scorn).
 
-![](http://media.wizards.com/2015/events/2015wc/r11_saporito.jpg)  
+![](https://i.ormos.uk/7e/da/7eda09bc865226e4a6ce4c652f305deb66892b678d000456c56c1abb64ebdae2.jpg)\
 *Saporito finds an opening and doesn't let go.*
 
 Not only had Saporito drawn multiple threats in this threat-light deck, but also drew three counterspells to help the threats get there. Perhaps this game would be a lot shorter than anyone intended.
@@ -107,7 +107,7 @@ The second game saw eight land in play on both sides before anything stuck aroun
 
 The two had been emptying their hands with removal spells and counterspells so no one had too much gas left in the tank. They both refueled by digging through time, hoping to deal with the opposing threats.
 
-![](http://media.wizards.com/2015/events/2015wc/r11_strasky.jpg)  
+![](https://i.ormos.uk/18/68/1868ac8ff6a8dc847ef2e9a74c7c1bc9981bafac5178cea7a237b413c073f3b7.jpg)\
 *While Stráský was jovial with his teammate at the beginning, he quickly became focused on the win as the match progressed.*
 
 But Saporito had a secret. Since the beginning of the game, he had [Dragonlord Silumgar](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Silumgar) in his hand. He was just waiting for the right moment to execute his plan. After Stráský resolved an [Ashiok, Nightmare Weaver](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashiok%2C+Nightmare+Weaver) to go with his Ojutai, Saporito pulled the trigger.

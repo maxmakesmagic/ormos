@@ -76,7 +76,7 @@ Each winner is granted a four-year scholarship to the tune of $5,000 per year ea
 
 Lirek Kulik is a 20-year old competitive player from Poland, by way of Brooklyn, NY. Kulik has lived in the United States since he was nine years old, but his love of card games was already two years old having started with a popular children's CCG when he was seven. When he moved to Brooklyn, he began playing the next hot game as a way to assimilate with the other kids at his school.
 
-![](http://media.wizards.com/2015/images/daily/twtw_20150612kulik.jpg)
+![](https://i.ormos.uk/db/22/db220c37665ba0e538de64371111fdc813fa24d252b4c5d538cf86116720c2dc.jpg)
 
 *Lirek Kulik, one of this year's Gamers Helping Gamers scholarship winners.*
 
@@ -112,7 +112,7 @@ Kulik plans to sneak in some Modern Masters drafts and maybe a Standard Daily or
 
 Dylan Quinn is the other winner of a Gamers Helping Gamers scholarship this year, and the seventeen-year old hails from Cheshire, MA, where he has been largely a casual but passionate *Magic* player since his brother and a friend gave him a Fat Pack for Christmas. He was immediately smitten with the variety of cards and all the interactions. His love for the game has only deepened over the years.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20150612_Quinn.jpg)
+![](https://i.ormos.uk/0f/05/0f057d6e36d57dc760e2350f29aacd09ad1188cc75581fbb6ad36d6f020e3c19.jpg)
 
 *Dylan Quinn, one of this year's Gamers Helping Gamers scholarship winners.*
 
@@ -144,7 +144,7 @@ As Quinn was finishing up high school, his advisor encouraged the class to look 
 
 Thirteen different people won major *Magic* events in the month of May between the *Magic Online* Championship, four Modern Masters Grand Prix on one weekend, five more individual Grand Prix and one Team Grand Prix. It would seem hard to put any daylight between the contenders, but in the end it was the Brazilian Pro Tour Hall of Famer's return to dominance that earns him the award for the month of May.
 
-![](http://media.wizards.com/2015/images/daily/twtw_20150612potd_pvddr.jpg)
+![](https://i.ormos.uk/a1/4a/a14a9d16009adef2f0c17dc43a103b859387c57d7ceec536ab794a45154eca4e.jpg)
 
 *Hall of Fame Pro Paulo Vitor Damo da Rosa, May* Magic *Player of the Month.*
 

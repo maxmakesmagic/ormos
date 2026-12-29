@@ -64,7 +64,7 @@ Eight Pro Tour Top 8 appearances sat down for the Round 13 feature match*.* Thir
 
 Kenji Tsumura. Reid Duke. Pro Tour *Kaladesh*, and the chance to make a stretch run to the Top 8 was on the line.
 
-![](http://media.wizards.com/2016/events/ptkld/r13_duke_tsumura1.jpg)  
+![](https://i.ormos.uk/31/d3/31d3d8952320c1d21cc5f67ad265dbb0dbbc535feb43ee097d0937856f3fcea6.jpg)\
 *Both Reid Duke and Kenji Tsumura had phenomenal resumes, and both were fighting to maintain their Top 8 hopes alive.*
 
 # The Decks
@@ -85,7 +85,7 @@ It would be a game of wild swings. Tsumura rocketed into the lead early, using [
 
 Rather than go through them, Duke went around them. [Chandra, Torch of Defiance](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Torch+of+Defiance) arrived on his side and promptly removed Liliana from the other. Just like that, it was now Duke that had the planeswalker in the match, and the focus shifted as Tsumura tried to find ways to bring down the pyromancer.
 
-![](http://media.wizards.com/2016/events/ptkld/r13_duke1.jpg)  
+![](https://i.ormos.uk/2c/bf/2cbfe83d77eade62b29a3f00f1e9156eaae0c09db9da3be9bf24743ba4565580.jpg)\
 *Duke remains poised no matter how hairy the situation.*
 
 His attack on Chandra meant several creatures hit the graveyard, but Chandra survived at one loyalty squaring off against a Dryad crewing a Copter. Duke added [Thraben Inspector](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thraben+Inspector) to his board to try and mount another defense, and he passed the turn with five mana open, something of a tell given the uncracked clue token on his side.
@@ -102,7 +102,7 @@ Fortunately for the Hall of Famer, he found exactly that. [Murder](https://web.a
 
 The third and final game got off to a bit of a slower start, and once again it was planeswalkers that took center stage. Tsumura got on board first with Liliana, but Duke responded with [Gideon, Ally of Zendikar](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) to begin filling the board.
 
-![](http://media.wizards.com/2016/events/ptkld/r13_tsumura1.jpg)  
+![](https://i.ormos.uk/f2/4c/f24cf118dd579ffe8eb78abe76c14eddf558f3a2f51d4bd6be6d8aa6bd7db592.jpg)\
 *As a Pro Tour Hall of Famer, Tsumura has long become familiar with playing under the lights while his tournament life was at stake.*
 
 With [Gnarlwood Dryad](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gnarlwood+Dryad), [Grim Flayer](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Flayer) and Liliana in play, Tsumura was in a position to potentially handle Gideon, but when the ally of Zendikar didn't fall in the following combat he went on the offensive himself by swinging at Liliana. [Gnarlwood Dryad](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gnarlwood+Dryad) hit the bin in defense of the planeswalker, leaving [Grim Flayer](https://web.archive.org/web/20161015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Flayer) alone for Tsumura.

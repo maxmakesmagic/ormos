@@ -74,7 +74,7 @@ render_recovery:
 
 Whether you like it or not, you've got a bit of blue mage in you. Either you're reading this article because you love blue and want to celebrate its best multiplayer cards, or you're spying on blue mages to learn their secrets—a very blue thing to do.
 
-![](http://media.wizards.com/2014/images/daily/cardart_spynetwork.jpg)
+![](https://i.ormos.uk/1e/63/1e639f355933d58c31574bd8f10837640cbddd1382bb194ea848c444b63e42aa.jpg)
 
 [Spy Network](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spy+Network) | Art by [Ron Spears](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Ron%20Spears%22%5D)
 

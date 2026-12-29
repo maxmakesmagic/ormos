@@ -80,7 +80,7 @@ One minute things are going great, the next an unruly planeswalker has come down
 
 The mighty Nicol Bolas would not approve of these other planeswalkers running amok. It's rather irksome, really.
 
-![Art by Raymond Swanland](http://media.wizards.com/2017/images/daily/c4rd4rt_rRHYhcZZVU.jpg)
+![Art by Raymond Swanland](https://i.ormos.uk/3e/50/3e503e0ca0f4aaaea3751f71737a129d03d4f99e09fd2a2444f34eb2a15377d7.jpg)
 
 Art by [Raymond Swanland](https://web.archive.org/web/20170629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Raymond+Swanland%22%5d)
 
@@ -98,7 +98,7 @@ Knowing what kind of deck you are ahead of time is very important. For many deck
 
 This most commonly comes up when you're playing a control deck, as that's a strategy usually light on creatures, especially early ones. There can be midrange, combo, or ramp decks where that's true too, but it's an especially big issue in control. Planeswalkers are something you want to land . . . and something you want to make sure your opponent doesn't.
 
-![Art by Kieran Yanner](http://media.wizards.com/2017/images/daily/c4rd4r7_hfMgW1ilZy.jpg)
+![Art by Kieran Yanner](https://i.ormos.uk/21/05/210580e08c52300490ba9121755284359fd6aa046b5a41577c127e6b15f4e5bf.jpg)
 
 Art by [Kieran Yanner](https://web.archive.org/web/20170629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kieran+Yanner%22%5d)
 
@@ -112,7 +112,7 @@ One aspect of planeswalkers that adds to their strength is that if they hit the 
 
 However, the key word there is "resolve."
 
-![Art by Kieran Yanner](http://media.wizards.com/2017/images/daily/c4rd4ry_g47NDsmd4p.jpg)
+![Art by Kieran Yanner](https://i.ormos.uk/a0/35/a035397703a12958fe28428c5f3ec895e69931860cf359100931aaca08240fce.jpg)
 
 Art by [Kieran Yanner](https://web.archive.org/web/20170629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kieran+Yanner%22%5d)
 

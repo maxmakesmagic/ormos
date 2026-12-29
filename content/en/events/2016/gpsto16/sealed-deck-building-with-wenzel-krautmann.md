@@ -56,7 +56,7 @@ Wenzel Krautmann hadn't been as active, or at least not as succesful, this seaso
 
 While he was walking over to the feature match area to build his deck, he told me that his red and blue looked nice, apparently. Of course, he had only got a quick look during the deck registration process. "I've been told red is a good color now," he said. "Actually, I think blue might be the best in Sealed Deck and red the best in Booster Draft."
 
-![](http://media.wizards.com/2016/events/gpsto16/gpsto_sealeddeckbuilding_krautmann1.jpg)
+![](https://i.ormos.uk/ba/15/ba159010476335d783170d840cf9923f54077a01f9900bffe373b5f4f871f962.jpg)
 
 What he was looking for in a Limited deck in this format, more than anything else, was a straight two-color deck with a good curve. "You never want to splash in this format, not ever," he said.
 
@@ -78,6 +78,6 @@ So green-blue it was. And thanks to [Rabid Bite](https://web.archive.org/web/201
 
 "The deck may have problems closing games. The cards are all good, but actually winning may be a problem," Krautmann said. "But Day 2 should definitely be possible."
 
-![](http://media.wizards.com/2016/events/gpsto16/gpsto_sealeddeckbuilding_krautmann2.jpg)
+![](https://i.ormos.uk/60/11/601181df35defb7eb67c01132252800b246dde2247f2bfe1ac9399463a6a60ef.jpg)
 
 I ran into Krautmann again during Round 2, after he had had a chance to do a few test games with his deck. Succesful test games? "Oh, yes. Won all of them," he replied. "I learned that [Somberwald Stag](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somberwald+Stag) mostly doesn't fight and live, but that's fine. On the other hand, I realized that my deck is a little better than I initially thought. Simply having larger creatures than your opponent still is a good thing, apparently."

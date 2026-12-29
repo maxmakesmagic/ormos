@@ -240,7 +240,7 @@ Pip and Foggy, along with other neighborhood children, clambered over Hugs, a gr
 
 In an open area between houses, someone had erected an archery butt and a contest was underway. A sable-furred rabbitfolk in a wide straw hat was judging—Finneas, who had won the spring and autumn archery competitions too many times and been subsequently banned from participating. Even so, by request, he indulged in a few trick shots to impress the spectators. Mabel watched him loose three arrows at once, pinning the precise center of each leaf of a clover to the distant target.
 
-![](https://media.wizards.com/2024/images/daily/a50f2e8a33.jpg) 
+![](https://i.ormos.uk/56/35/563522d2b4c06e8b7f9669a025600e5a27e9cacb9a220c44aa3a78de027d439b.jpg)
 
 Art by: [Victor Adame Minguez](https://web.archive.org/web/20240702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Victor]+[Adame]+[Minguez]) 
 
@@ -312,7 +312,7 @@ A chorus of assent rose from her audience, but she wasn't finished.
 
 "We have among us someone else who was brave." Mabel gestured at Helga, who froze as eyes and ears swiveled in her direction. "Helga came all the way from Pondside to get help for her village, and to warn us of an attack from the Night Owl."
 
-![](https://media.wizards.com/2024/images/daily/4oyomeyfj5hw.webp) 
+![](https://i.ormos.uk/46/84/4684d4376f1fbd89654dc572c3b6bd5828fa17eba98605dce3e1766428fd8289.webp)
 
 Art by: [Sidharth Chaturvedi](https://web.archive.org/web/20240702000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Sidharth]+[Chaturvedi]) 
 

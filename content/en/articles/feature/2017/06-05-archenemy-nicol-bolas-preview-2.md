@@ -79,7 +79,7 @@ The Archenemy format first made a big splash on the *Magic* scene seven years ag
 
 For those unfamiliar with Archenemy, it is a format in which three players join forces and face off against a fourth, who takes the role of a "final boss" type figure for the other players to attempt to defeat. To help the player assume the role of a boss, the player starts with 40 life (this is why you will find a special, 100-point life counter in the box) and has a deck of "scheme" cards that enable powerful, free effects for the villain each turn that can dramatically turn the course of the game. At the beginning of the archenemy's first main phase each turn, they reveal the top card of the scheme deck and carry out its effect. These schemes have a wide range of effects, from taking another turn to giving your creatures +2/+2 and trample until one of them dies. Archenemy games progress in this with manner, with turns alternating between a shared ally turn and an archenemy turn, until either all the allies or the archenemy has been defeated. With *Archenemy: Nicol Bolas*, a few changes are coming.
 
-![](http://media.wizards.com/2017/images/daily/X4aEhWQxxy.png)
+![](https://i.ormos.uk/d0/ce/d0ce5541764708369cf2e0fdda5b6333742f749be851e74a25cf1301f42480ab.png)
 
 # A New Direction for Archenemy
 

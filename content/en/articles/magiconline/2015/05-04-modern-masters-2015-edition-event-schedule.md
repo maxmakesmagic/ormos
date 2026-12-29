@@ -61,7 +61,7 @@ archive_source:
   sha256: 8fe1d22cb811f833714afc82aff163aa24ea2fe8be261d8f482fe6a7f8d6431c
 render_recovery: []
 ---
-![](http://media.wizards.com/2014/ujehvsbfrf153/EN_c4fk16.jpg)
+![](https://i.ormos.uk/9a/8b/9a8b996516c41725c180ac7bcd9d93fa96b85424cdbf2ab9594eac0489af2c31.jpg)
 
 **Draft Like A Master**
 

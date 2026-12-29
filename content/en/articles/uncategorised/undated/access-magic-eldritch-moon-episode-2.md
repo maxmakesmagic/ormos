@@ -58,25 +58,25 @@ Live Blog EMN Ticker
 
 ![](http://media.wizards.com/2016/images/magic/cds_02_330/en_5y65kP1IVx.png) 
 
-![](http://media.wizards.com/2016/images/magic/cds_02_330/en_kv5XuthgJa.png) 
+![](https://i.ormos.uk/5f/b3/5fb34c322a69cd718698f60230b132f80fc296b26bb956fee563935121cc8fa2.png)
 
 Gisela, the Broken Blade
 
 ![](http://media.wizards.com/2016/images/magic/cds_02_330/en_dol4JCKOZ8.png) 
 
-![](http://media.wizards.com/2016/images/magic/cds_02_330/en_omnGI0Z4x0.png) 
+![](https://i.ormos.uk/95/95/95955934ca468cb477237685735ab5258dbbf039c6b113d8bce5d3566265e436.png)
 
 Bruna, the Fading Light
 
 ![](http://media.wizards.com/2016/images/magic/cds_02_330/en_VnXMGrFjk8.png) 
 
-![](http://media.wizards.com/2016/images/magic/cds_02_330/en_T0k6yEejHa.png) 
+![](https://i.ormos.uk/ed/ec/edeca927bb7d32e9233abedd0de82a6e7c6b98cb1ddcf7bc74c0b9151382e5b1.png)
 
 Hanweir Battlements
 
 ![](http://media.wizards.com/2016/images/magic/cds_02_330/en_n4CqW2VEJ3.png) 
 
-![](http://media.wizards.com/2016/images/magic/cds_02_330/en_Hy2YbfD76V.png) 
+![](https://i.ormos.uk/a5/9b/a59b4a7b6e9374fda08eaaa16587487ccfbab8de8910d4ddf403b31e28be1b73.png)
 
 Hanweir Garrison
 

@@ -71,11 +71,11 @@ Since they went into the [Card Image Gallery](https://web.archive.org/web/201404
 
 And here is their great art at a more appreciable size:
 
-![](http://media.wizards.com/images/magic/daily/arcana/jdhd7fvf_arc74_e.jpg) 
+![](https://i.ormos.uk/97/c8/97c858f550231d229e75c5cc58f959d41822a3411b52ad6434eec17cc9000446.jpg)
 
 Temple of Epiphany | Art by [Noah Bradley](https://web.archive.org/web/20140417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Noah+Bradley%22])
 
-![](http://media.wizards.com/images/magic/daily/arcana/jdhd7fvf_arc74_m.jpg) 
+![](https://i.ormos.uk/08/b1/08b1391bad7681a2c6638eb7a81ca2d49e77ed36bd16010a29bf5a138ccdf40e.jpg)
 
 Temple of Malady | Art by [James Paick](https://web.archive.org/web/20140417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22James+Paick%22])
 
@@ -84,7 +84,7 @@ Temple of Malady | Art by [James Paick](https://web.archive.org/web/201404170000
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

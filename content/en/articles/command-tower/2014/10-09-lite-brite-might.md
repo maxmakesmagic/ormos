@@ -69,7 +69,7 @@ render_recovery:
 ---
 Commander decks are big. With one commander and 99 cards that suit, it's a real challenge to keep track of what's in each of your decks, why it's there, and what it's doing for you.
 
-![](http://media.wizards.com/2014/images/daily/cardart_franticsearch.jpg)
+![](https://i.ormos.uk/6f/df/6fdf9757344798c10bbe70e893b1af3d690189c991a2263ec098437dc6c54ebf.jpg)
 
 [Frantic Search](https://web.archive.org/web/20141009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frantic+Search) | Art by [Jeff Miracola](https://web.archive.org/web/20141009000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Jeff%20Miracola%22])
 

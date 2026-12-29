@@ -121,7 +121,7 @@ Huatli picked up the lance, a superb weapon wielded by a wicked hand. It deserve
 
 Vito threw a dinosaur off, leaving a gap in the wall surrounding him. With a roar, Huatli charged, the full might of her rage and sorrow filling her arm with strength. The lance slid through the vampire's plate armor, piercing his vile heart and pinning him to the ground.
 
-![](https://media.wizards.com/2023/images/daily/mcil8erqugdw.png)
+![](https://i.ormos.uk/3a/03/3a03668586f68528ba3030263a9fba618c61ba9a9277da22fde00bb299c9ebb1.png)
 
 Art by: [Marta Nael](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Marta%20Nael%22])
 
@@ -157,7 +157,7 @@ She shrugged. "Magic."
 
 Quint laid the khipu on the ground and traced shimmering blue sigils above it. The magic spread to the khipu, blue shifting to pink as the crystals knotted into the strings of the garment lit up. Abuelo stilled as if holding his breath.
 
-![](https://media.wizards.com/2023/images/daily/4slfxf8289r9.png)
+![](https://i.ormos.uk/45/65/4565c542134c9bdb18e143194ebcdadf81f400fc3348da9b14b3089f0b704888.png)
 
 Art by: [Zoltan Boros](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Zoltan%20Boros%22])
 
@@ -259,7 +259,7 @@ The Echo reformed and drifted to the next enemy. Other Echoes followed suit, and
 
 The gardeners divided into groups of three and stood shoulder to shoulder, raising their staves. Thin rings of pink light emanated from crystals embedded in the wood, rippling outward in waves. With a shout, the gardeners lowered their weapons, and the magic sliced through the air, toward the mycoids.
 
-![](https://media.wizards.com/2023/images/daily/jcqfyri1ffyq.png)
+![](https://i.ormos.uk/2f/63/2f63a85af90c1848b2f4753d05108843c162d08bfe42f2a1b574c81c2e88c97c.png)
 
 Art by: [Manuel Castañón](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Manuel%20Casta%C3%B1%C3%B3n%22])
 
@@ -367,7 +367,7 @@ They continued, climbing inexorably toward the temple. The warriors carried torc
 
 A vampire-bat swooped toward Kellan, who barely dodged the creature's spear thrust. It still wore the armor of the Dusk Legion, to Amalia's horror. What had Vito done to her people? What would she tell Queen Miralda if she ever escaped this place?
 
-![](https://media.wizards.com/2023/images/daily/xi8fv048apfq.png)
+![](https://i.ormos.uk/14/79/1479ea943ec97663761a0845793e60a7426d29ee128f54d5ac5657534cdd4c61.png)
 
 Art by: [Antonio José Manzanedo](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Antonio%20Jos%C3%A9%20Manzanedo%22])
 
@@ -525,7 +525,7 @@ Wayta had no notion of what Caztaca Huicintli would do. If anyone could persuade
 
 Perhaps the Legion of Dusk wouldn't be the only ones facing a civil war soon.
 
-![](https://media.wizards.com/2023/images/daily/x3z43znjp8vx.png)
+![](https://i.ormos.uk/2c/e0/2ce0cf0ec3cfa3c2a698d30fa03eb259f1292967bb5116d0aa098e4ab9254d78.png)
 
 Art by: [Tyler Jacobson](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Tyler%20Jacobson%22])
 
@@ -615,7 +615,7 @@ Amalia laughed, her heart lighter than it had been for weeks. Without another wo
 
 The place the Oltec called Colony's End jutted from the side of a mountain, a huge half-circular ruin seemingly cast from a single piece of metal, despite its layers and ridges. Quint shouldn't have been surprised at how large it was, given the size of the remains he'd seen at the Night War memorial in Oteclan. They matched the corpse found during the first tentative foray into the caverns beneath Orazca; he hoped someone had preserved that one for future study as this one had been.
 
-![](https://media.wizards.com/2023/images/daily/mp92b0uukhck.png)
+![](https://i.ormos.uk/42/aa/42aa625b4d8c6a81cd0f3a981e6e0b733bf535ea6422203af3957aa47d274843.png)
 
 Art by: [Adam Paquette](https://web.archive.org/web/20231020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Adam%20Paquette%22])
 

@@ -97,7 +97,7 @@ Even if not for the [Jeskai Runemark](https://web.archive.org/web/20150511000000
 
 Today's article is dedicated to *going through the motions,* by which I mean being precise and careful with absolutely every decision in a game of *Magic,* even the small ones. I'll go over the proper way to "go through the motions." More importantly, I'll try to convince you why it's a good idea to go through the motions yourself, and also to insist that your opponents go through the motions as well.
 
-![](http://media.wizards.com/2015/images/daily/cardart_JeskaiRunemark.png)
+![](https://i.ormos.uk/3b/59/3b599c2acf00905c434bf6d8ec400ffb09abe95d7b0a093dc0d35100b9e8a729.png)
 
 [Jeskai Runemark](https://web.archive.org/web/20150511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Runemark) | Art by [Jaime Jones](https://web.archive.org/web/20150511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jaime%20Jones%22%5d)
 
@@ -116,7 +116,7 @@ Here's the proper way to cast a spell:
 *   Distribute any effects that must be distributed. "I'll cast [Pyrotechnics](https://web.archive.org/web/20150511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrotechnics) to deal 1 damage to [Dromoka Warrior](https://web.archive.org/web/20150511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka+Warrior), 2 damage to [Herald of Dromoka](https://web.archive.org/web/20150511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herald+of+Dromoka), and 1 damage to you."
 *   Pay the cost of the spell. Usually this will just mean tapping your lands. If you had mana in your mana pool already from another source, announce how much you're using, and how much (if anything) you still have left. If a spell has additional non-mana costs—like [Collateral Damage](https://web.archive.org/web/20150511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collateral+Damage)—pay those as well.
 
-![](http://media.wizards.com/2015/images/daily/cardart_CenterSoul.jpg)
+![](https://i.ormos.uk/f4/37/f4375a13ec291e14fe96091157f835b19d4d023d62d11b432f1e3e5c973753d0.jpg)
 
 [Center Soul](https://web.archive.org/web/20150511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Center+Soul) | Art by [Igor Kieryluk](https://web.archive.org/web/20150511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Igor%20Kieryluk%22%5d)
 
@@ -158,7 +158,7 @@ If you have the [Ojutai's Command](https://web.archive.org/web/20150511000000/ht
 
 If you don't have [Ojutai's Command](https://web.archive.org/web/20150511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ojutai%27s+Command), you might be in trouble. But don't just concede in a huff! Survey they board, maybe there's something you're missing. Do you have [Anticipate](https://web.archive.org/web/20150511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anticipate) in your hand? Is there anything you might draw into to save you? The answer to these questions might be "no," but it doesn't cost you anything to take a final look and try to find a way out.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Pyrotechnics.jpg)
+![](https://i.ormos.uk/56/7f/567fd2d838fe5cd52ede5fbd7c0fd59c75dbf3d13d7c741691fe3d5817ebf133.jpg)
 
 [Pyrotechnics](https://web.archive.org/web/20150511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrotechnics) | Art by [Matt Stewart](https://web.archive.org/web/20150511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Matt%20Stewart%22%5d)
 

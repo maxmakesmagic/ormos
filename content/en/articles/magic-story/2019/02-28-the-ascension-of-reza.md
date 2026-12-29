@@ -82,7 +82,7 @@ I ascend the staircase to the Old Laws Library. I've practically memorized the r
 
 The sprawling archway of the law library finally greets me, and I exhale the softest sigh of relief to be on level ground. I'm immediately enveloped in the aroma of dusty law books, leather-bound treasures of order and righteousness. Most lawmages in my cohort do their research in the runes library, but with histories that run as deeply as Ravnica's, it is prudent to study the origins upon which our laws were built. Here, I can see the first draft of the Guildpact—pressed under three inches of magic-treated glass and authored by Azor himself. If you look hard enough, you'll even see a fine strand of blue fur from his mane on the fifth page. The original draft had been plagued with loopholes large enough to run a fully grown wurm through, but slowly and methodically, Azor had scratched them out, red notes in the margins the color of old blood. In my own quest toward finding perfection through law, I have come to appreciate this process of rooting through the past to find weak spots so we can afford ourselves the most orderly of futures.
 
-![](https://media.wizards.com/2019/images/daily/cardart_RNA_Tome-of-the-Guildpact.jpg)
+![](https://i.ormos.uk/aa/07/aa07f2d0e8dea9f0400f98e9ad6e5ab3843e3958ad6198d3f4a66712d5bc8ee6.jpg)
 
 [Tome of the Guildpact](https://web.archive.org/web/20190228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tome+of+the+Guildpact) | Art by: [Randy Gallegos](https://web.archive.org/web/20190228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Randy%20Gallegos%22%5D)
 
@@ -113,7 +113,7 @@ I turn the page, and as if to spite me, the edge of the paper rips through my sk
 
 "They adored it. So intricate. So comprehensive. Master Baan said it was the most brilliant law he's seen this month. It's being sent to the sky scribes as we speak."
 
-![](https://media.wizards.com/2019/images/daily/cardart_RNA_Dovins-Acuity.jpg)
+![](https://i.ormos.uk/03/ca/03ca562e48c5d65d6d52242fcfae7cb25baadc47ade5e233b2b829c30683c9d6.jpg)
 
 [Dovin's Acuity](https://web.archive.org/web/20190228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dovin%27s+Acuity) | Art by: [Bastien L. Deharme](https://web.archive.org/web/20190228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Bastien%20L.%20Deharme%22%5D)
 
@@ -169,7 +169,7 @@ At the mention of duty, my legs stop wobbling, and I'm able to climb upon the gr
 
 And then the runes thin, and Ravnica comes into view, taking my breath away. The city stretches as far as the eye can see, a patchwork of color and styles, buildings ranging from massive and bulky to thin and stately and everything in between. But as diverse as its people are, they are all bound together by the same laws under the same sky. Yes, the Azorius Senate hasn't many friends among the other guilds, but it is not our duty to nurture friendships. Instead, we must focus upon preserving order, lest the entire city fall victim to disarray.
 
-![](https://media.wizards.com/2019/images/daily/cardart_RNA_Mountain.jpg)
+![](https://i.ormos.uk/4a/7c/4a7cf94c598fa1b45e639843179a059b7d92939969cabf4af8fd051e9907cdce.jpg)
 
 [Mountain](https://web.archive.org/web/20190228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=459997) | Art by: [Jonas de Ro](https://web.archive.org/web/20190228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jonas%20de%20Ro%22%5D)
 
@@ -221,7 +221,7 @@ For some reason, I thought the industrial boilerworks design of the Thinktank wa
 
 "Me and a guest!" Hendrik cries. "Apparently, it's raining men. That maniac with the ball lightning generator is shooting thopters out of the sky again." He nudges me in the ribs. "Reezey here was the latest casualty."
 
-![](https://media.wizards.com/2019/images/daily/WHGwe39ycB.png)
+![](https://i.ormos.uk/72/41/72413017b3a6b12b1a7c102103d62d1e92f0485c826c6633768487ab476f6137.png)
 
 Art by: [Wesley Burt](https://web.archive.org/web/20190228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Wesley%20Burt%22%5D)
 
@@ -283,7 +283,7 @@ My purpose? "I'm sorry. . .I was seeking you out for—"
 
 "We've got reports of a mugger who's been wreaking havoc around here," he says, and finally, I think we're getting somewhere, but then he says, "You fit the description. Tall. Blue. Bald."
 
-![](https://media.wizards.com/2019/images/daily/cardart_RNA_High-Alert.jpg)
+![](https://i.ormos.uk/35/0e/350e89d00147520c2b1254e1cfda7738647da8e5c7d4870f206d72dd4df78e8c.jpg)
 
 [High Alert](https://web.archive.org/web/20190228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Alert) | Art by: [Daarken](https://web.archive.org/web/20190228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Daarken%22%5D)
 
@@ -311,7 +311,7 @@ I'm cornered, caught at the end of an alleyway. I turn, watching my pursuers as 
 
 I turn and see it too, an unwieldy flying contraption that looks like it's held together with a combination of a little bit of piping tape and a whole lot of sheer will. Hendrik peeps his head out. "Come on, Reezemeister," he says, motioning to the back of the vehicle with his thumb. Janin leans out to give me a hand up. Then something familiar strikes me—the vehicle consists of sleek white metal interspersed with blue glass domes. I squint harder and see that dozens of Azorius Senate emblems have been filed away. The rune magic has been tampered with and now glows purple, but the truth is undeniable. My honorable savior is not so honorable after all.
 
-![](https://media.wizards.com/2019/images/daily/cardart_RNA_Deploy.jpg)
+![](https://i.ormos.uk/68/07/68071ae68239bdcf3dee46a4075aa992b1d16193bce9fe1f5650fb57f66f5205.jpg)
 
 [Deploy](https://web.archive.org/web/20190228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=457369) | Art by: [Sara Winters](https://web.archive.org/web/20190228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Sara%20Winters%22%5D)
 
@@ -377,7 +377,7 @@ I keep conjuring as I talk, forming the law rune that will hopefully save the da
 
 He looks the law rune over, taking his time. It's wonderful he's being so thorough, the sign of a competent leader, but we've only got seconds left to act.
 
-![](https://media.wizards.com/2019/images/daily/cardart_RNA_Deputy-of-Detention.jpg)
+![](https://i.ormos.uk/a4/0b/a40bb203b6a9c99cc801a5049c4db27a8003f477f1d0d964ee5e788ac70fcd60.jpg)
 
 [Deputy of Detention](https://web.archive.org/web/20190228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deputy+of+Detention) | Art by: [G-Host Lee](https://web.archive.org/web/20190228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22G-Host%20Lee%22%5D)
 

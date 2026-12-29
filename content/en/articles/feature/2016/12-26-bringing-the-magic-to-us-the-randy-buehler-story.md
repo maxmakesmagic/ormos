@@ -89,7 +89,7 @@ Randy Buehler was introduced to the *Magic* world in college, when he and his no
 
 And what an appearance it was. Buehler made the most of the opportunity, defeating David Mills three games to one in the finals, igniting a professional career that was cut short due to Buehler being hired by Wizards of the Coast. He had racked up five Top 16 finishes and a win in just twelve appearances before taking up office in Renton.
 
-![](http://media.wizards.com/2016/images/daily/FEAT20161003_Chicago.jpg)
+![](https://i.ormos.uk/cb/77/cb77cc78881bf5565e38fe05d663a6fcd10bf3a93153a82f04eaa3c1367eafb8.jpg)
 
 Randy Buehler exploded onto the Pro Tour with a win at Pro Tour Chicago in 1997.
 
@@ -111,7 +111,7 @@ As it happened, Pikula did advance to the elimination rounds. That left a wide-o
 
 Fortunately for Buehler, Rosewater liked him enough to bring him back. From that point on, Buehler left the floor and entered the booth whenever he fell out of contention—"The Luis Scott-Vargas of the '90s," as he put it—and his second career was born.
 
-![](http://media.wizards.com/2016/images/daily/cardart_KLD_Spark-of-Creativity.jpg)
+![](https://i.ormos.uk/ef/9c/ef9c81d195b83b3090fef17e836645313702ffa21a65ed5feb832ab287d29025.jpg)
 
 [Spark of Creativity](https://web.archive.org/web/20161226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spark+of+Creativity) | Art by [Johann Bodin](https://web.archive.org/web/20161226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Johann%20Bodin%22%5D)
 
@@ -127,7 +127,7 @@ He would never have been there if not for Buehler.
 
 With Buehler's encouragement, David-Marshall did take the leap. Pro Tour Nagoya in 2005 was his first event in the booth with Buehler, and *Magic* coverage is better because of it. Deck techs, end-of-day wrap-ups, early YouTube clips; all are taken for granted today but wouldn't exist without the BDM-Buehler pairing.
 
-![](http://media.wizards.com/2016/images/daily/FEAT20161003_Nagoya.jpg)
+![](https://i.ormos.uk/03/6e/036e57e1704c738b4e0ee52b9c1b66850f4cc4f45fe4491836d9e22229194b2e.jpg)
 
 Buehler and BDM got in the booth together for Pro Tour Nagoya in 2005, and Magic coverage hasn't been the same since.
 
@@ -151,4 +151,4 @@ As a player, Buehler defined dominance. As a commentator, he made *Magic* come a
 
 "*Magic* is the best game ever made, and I've always wanted to do my job—whatever it was—well enough that the game would still be there for me when I retired. It's a game that I expect to play the rest of my life, and when I look back on the arc of my career, I feel proud. I had my moments, and I'm happy to have played my part telling those stories and preserving the history."
 
-![](http://media.wizards.com/2016/images/daily/FEAT20161003_Booth.jpg)
+![](https://i.ormos.uk/3b/bf/3bbf84b462bd12a0c877e105daaf3ead50e6ad9dd72e111365d5756bd379b7a4.jpg)

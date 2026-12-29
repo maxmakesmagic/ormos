@@ -272,6 +272,6 @@ I sometimes think I should adjust the sideboard, but for now I am pretty happy w
 
  
 
-![](http://media.wizards.com/2016/events/gpwar16/t8_all.jpg)
+![](https://i.ormos.uk/b9/c3/b9c31a868824db031ee40c73fc5ffbd24c68e6de583c8f8ea003eb30be88853d.jpg)
 
  

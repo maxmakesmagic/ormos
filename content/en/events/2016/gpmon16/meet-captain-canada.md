@@ -58,7 +58,7 @@ One man stands at the middle of it all.
 
 Meet Captain Canada.
 
-![](http://media.wizards.com/2015/events/gpmon15/gpmontreal2015_r5kyt.jpg)  
+![](https://i.ormos.uk/ee/e9/eee9b51f14a4a9d88c3b25eaf95ca8b07f4a2afbc8fc7468106b6fe348830c4c.jpg)\
 *Kar Yung Tom. known affectionately as “KYT” or, as his friends have named him, “Captain Canada."*
 
 Kar Yung Tom's journey into *Magic* has been unique. He's never made the Top 8 of a Pro Tour and you've never seen his name up in virtual lights like some of his countrymates.
@@ -93,4 +93,4 @@ Today, it's safe to say Tom lives the dream of many a *Magic* player. He turned 
 
 If his track record of success is any indication, before long Captain Canada may just officially earn his nickname.
 
-**![](http://media.wizards.com/2016/events/gpmon16/GP_Mont16_KYT2.jpg)**
+**![](https://i.ormos.uk/5e/0f/5e0f59741b3b0693dc5f7a64f6f03686c7a1c54f7ec80671b97f58b107f74a40.jpg)**

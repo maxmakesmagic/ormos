@@ -60,7 +60,7 @@ The Games
 
 Play started with a [Thoughtseize](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) from Gotou which revealed a hand of [Pyroclasm](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm), two Urza's Towers, Urza's Mine, [Ancient Stirrings](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Stirrings), [Chromatic Sphere](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere), and [Expedition Map](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Expedition+Map) from Akaboshi. 
 
-![](http://media.wizards.com/2014/events/gpkob14/SF_akahoshi2.jpg)
+![](https://i.ormos.uk/9d/d3/9dd37366014e84cb2b67172a84f82c571ec867dfd36fc748a259b9c2dec78ef5.jpg)
 
 *Yuuki Akaboshi* 
 

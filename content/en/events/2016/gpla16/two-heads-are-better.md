@@ -56,7 +56,7 @@ Adam Fischer says he owes his career to *Magic: the Gathering*. The Northern Cal
 
 "Paul's older brother, Mark, helped me get an interview at a company called Provide Commerce in San Diego," he says. "I talked about my experience playing *Magic* and demonstrated how the game helped me gain skills that I could apply to the work I'd be doing." 
 
-![](http://media.wizards.com/2016/events/gpla16/gpla16_two-heads_fischer-1.jpg)  
+![](https://i.ormos.uk/4e/e3/4ee36dae28d7d5c5db0252e826e3e7abad3728de030af484181473e6ac71a8e2.jpg)\
 *Dana Fischer* 
 
 Provide was impressed with Fischer's credentials and offered him the job. He served the company for twelve years and eventually became its CFO. In 2014, another opportunity presented itself: The Sottosanti brothers were both working at a game company in California, and they encouraged Fischer to apply.
@@ -65,7 +65,7 @@ A job in gaming seems ideal for someone like Fischer, for whom playing games is 
 
 "Dana is a hardcore gamer," Fischer explains. "She plays board games, video games, and mobile games. She's also starting to get into acting and soccer... I guess you could say that she has a strong competitive streak."
 
-![](http://media.wizards.com/2016/events/gpla16/Dan.jpg)  
+![](https://i.ormos.uk/4c/c2/4cc221b12cebd4ac47bf59829e1c33f72b7c711982eaf712276d6adb7d6d72eb.jpg)\
 *Dana and Adam* 
 
 Dana had a natural affinity for *Magic*, but she faced a major challenge as she learned to play: She was only three years old and didn't know how to read yet. Ever the problem solver, Fischer quickly found a work-around. 
@@ -76,7 +76,7 @@ Soon enough, Dana's problem seemed to solve itself. Even with limited exposure t
 
 As Dana learned to read and familiarized herself with the rules, Fischer has been able to build more and varied types of decks for her. Her favorite deck in Standard is currently G/B Elves, but she's been learning to play a U/G ramp deck featuring her favorite Planeswalker, Kiora. Dana tells her father which cards she'd like to try or what sort of strategy she'd like to employ and he helps her flesh out and tune her decks. He admits that he hasn't taught her how to sideboard yet – "I want to keep the game simplistic and easy to follow for now," he says – but he looks forward to providing Dana with new challenges.
 
-![](http://media.wizards.com/2016/events/gpla16/gpla16_two-heads_fischer-2.jpg)
+![](https://i.ormos.uk/a3/33/a3333167c206984b8575593993e703bd4a5e9221092d34e1d91be146497da3f4.jpg)
 
 Last year, Fischer decided that his daughter was ready to compete in her first event, so he brought her to Grand Prix San Diego in August. They played together in a 2-Headed Giant side event; Dana still wasn't able to read all the cards in her Sealed pool at that point, so Adam guided her through their matches. Fischer says he was in awe of the kindness of the community: Many players they encountered over the weekend donated their spare commons to Dana and went out of their way to make her feel welcome at the event. The Fischers play together at home almost exclusively, but the two may soon become regulars at their local game store, as Dana has expressed interest in competing in Friday Night *Magic*. 
 

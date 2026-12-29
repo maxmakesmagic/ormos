@@ -151,7 +151,7 @@ Saheeli said nothing. She arched an eyebrow and watched the time mage throw valu
 
 "Good enough." Saheeli nodded. "I'll get to work."
 
-![](https://media.wizards.com/2022/images/daily/NIxlrtskeG.jpg)
+![](https://i.ormos.uk/77/84/77843638fa152092f3fb0fb41414e14cd66048f05c24ed92823bda1bc294c8a3.jpg)
 
 Art by: [Kekai Kotaki](https://web.archive.org/web/20221026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Kekai%20Kotaki%22])
 
@@ -281,7 +281,7 @@ Teferi walked through a charnel valley somewhere southeast of Tomakul. This was 
 
 Long, deep trenches striated the land. If Teferi could fly above it, he would look down on a world rippling with muddy scars. Machine and human corpses were thick as crops in a farmer's field, draped over trench and wire, twisted and broken. Between them marched columns of soldiers laden with packs under rain-slicked coats. These were armies of men more dead than alive, as spectral in soul as Teferi was in body.
 
-![](https://media.wizards.com/2022/images/daily/Nuj6CksvHs.jpg)
+![](https://i.ormos.uk/d6/2e/d62e871da65948f55ed490690aed46493a975d031951a4a4babede2118481323.jpg)
 
 Art by: [Sam Burley](https://web.archive.org/web/20221026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Sam%20Burley%22])
 
@@ -345,7 +345,7 @@ In the present day, Kaya whispered her dialogue with Teferi, relaying everything
 
 *The Mishra machine had recovered from the avalanche and was now charging up the hill, its dragon head screaming. Urza looked up and saw his brother's face, half-torn from the metallic skull beneath, and wept for him.*
 
-![](https://media.wizards.com/2022/images/daily/ZmkZUs2ma2.jpg)
+![](https://i.ormos.uk/d7/f4/d7f49c3da74293bf5043c533bffc8259283105aa473dceb6f36412a90f68b78a.jpg)
 
 Art by: [Chris Rahn](https://web.archive.org/web/20221026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Chris%20Rahn%22])
 
@@ -419,7 +419,7 @@ A black sky. A rain-lashed beach. Ticking and twitching metal ruins, still dragg
 
 Argoth. The Last Battle. Moments before the end of the world, again.
 
-![](https://media.wizards.com/2022/images/daily/Gg1vdhAuUQ.jpg)
+![](https://i.ormos.uk/fa/49/fa49c63fe2c1249c778911c21475ef873d522e572063575866551cf5b4edd66d.jpg)
 
 Art by: [Chris Cold](https://web.archive.org/web/20221026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Chris%20Cold%22])
 
@@ -453,7 +453,7 @@ The Multiverse tore open.
 
 Everything came after.
 
-![](https://media.wizards.com/2022/images/daily/jC6Wbdn8Oj.jpg)
+![](https://i.ormos.uk/41/bf/41bf35fd9cfcda7f5967adb29838e5532f113fc3eeb198737a940361e60d4561.jpg)
 
 Art by: [Joseph Meehan](https://web.archive.org/web/20221026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Joseph%20Meehan%22])
 
@@ -605,7 +605,7 @@ The void broke.
 
 The dark rushed in.
 
-![](https://media.wizards.com/2022/images/daily/Xfhe0N2i84.jpg)
+![](https://i.ormos.uk/01/64/01642d44869a0db03224399ade09a6aec0b33c903185f7d22895b6951af1a414.jpg)
 
 Art by: [Liiga Smilshkalne](https://web.archive.org/web/20221026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Liiga%20Smilshkalne%22])
 
@@ -625,7 +625,7 @@ Among the wreckage was a large metal box, seven feet in length, three feet in wi
 
 Urza stood alongside the box and pressed his hand against the lid.
 
-![](https://media.wizards.com/2022/images/daily/lfK9HFSAg3.jpg)
+![](https://i.ormos.uk/77/16/7716e847c430d7d1ab8160b47a9b6ee2474d0a997ee20239b5109dc348e3e8b3.jpg)
 
 Art by: [Slawomir Maniak](https://web.archive.org/web/20221026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Slawomir%20Maniak%22])
 
@@ -671,7 +671,7 @@ He turned back to Tawnos, and the Master Scholar saw Urza's eyes. They were no l
 
 Mightstone and Weakstone, reunited at last, within the surviving brother.
 
-![](https://media.wizards.com/2022/images/daily/FvjEMFvbhC.jpg)
+![](https://i.ormos.uk/3e/38/3e3869a49ac0186ac01dc9a65fdcc47517d92aac30d5a7d709c2e9535e9accd0.jpg)
 
 Art by: [Ryan Pancoast](https://web.archive.org/web/20221026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Ryan%20Pancoast%22])
 

@@ -141,7 +141,7 @@ Many of **Magic**'s angles are touched upon in the core set. Creature combat and
 
 Well, that hits hard. Sands of Delirium is an extraordinarily powerful mill card. Ranked up against its kin, it quickly moves past previous millers and settles into a top option slot. It mills twice as fast as the morph-y Whetwheel, for example. Probably the most apt comparison is Millstone, a card that was in the core set for years and was the edgy and defining card for mill strategies (the slang phrase "milling" dates back to the use of this card). Sands of Delirium might pack a heftier punch than Millstone, but it requires a similarly hefty mana requirement. That delightful X symbol opens the door to mana-intensive decks, and further back into that room (crammed into a shoddy restroom or something) is another door to Infinite Mana Land. Sands of Delirium essentially can eat chunks of your opponent's library or wait for an explosion of mana to drink (driving your opponent to lethal insanity levels in the process).
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl199_0whbzod5k9.jpg) 
+![](https://i.ormos.uk/ca/ce/caceb6696833e85ba6757d95b33a3d12e96c8d499f9cca46b59afefec867d7c3.jpg)
 
 Sands of Delirium | Art by [Charles Urbach](https://web.archive.org/web/20120614000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Charles+Urbach%22])
 

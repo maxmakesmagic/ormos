@@ -64,7 +64,7 @@ The year is new, and the air is crisp and chilly (at least for those in the cool
 
 With the opportunity to earn up to $2,000 and an invitation to the Qualifier Weekend in February, this should warm the cockles of your heart!
 
-![Kaldheim artwork for Sarulf's Packmate. Arena Open: Kaldheim, January 21–22, 2023](https://media.wizards.com/2022/images/daily/hero_sarulfs_packmate.jpg) 
+![Kaldheim artwork for Sarulf's Packmate. Arena Open: Kaldheim, January 21–22, 2023](https://i.ormos.uk/5b/71/5b71be7a5a019c5a6bb11e2396ca64f2ee27a9e3ccad54725ec0e68b8576a632.jpg)
 
 But before we get into the details:
 
@@ -85,7 +85,7 @@ You may enter Day 1 events as many times as you like, but multiple Day 2 invitat
 
 Everyone who enters will receive the Memory Lapse sleeve:
 
-![Memory Lapse sleeve entry prize for Arena Open: Kaldheim](https://media.wizards.com/2022/images/daily/sleeve_memorylapse.png) 
+![Memory Lapse sleeve entry prize for Arena Open: Kaldheim](https://i.ormos.uk/10/07/1007b2447c2556a8abdf3341e4db940095e27b9e3a69f2d3df5c8866d394d03d.png)
 
 ### Day 1 Event Details
 

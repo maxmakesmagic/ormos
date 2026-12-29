@@ -67,6 +67,6 @@ The story behind *Ikoria: Lair of Behemoths* comes your way April 7—and [you c
 
 We don't want to give anything away, but we do have a little sneak peek for you today at the cover of this highly anticipated ebook.
 
-![Ikoria ebook cover](https://media.wizards.com/2020/images/daily/Ikoria-Cover.png)
+![Ikoria ebook cover](https://i.ormos.uk/19/97/1997b125dfebd37e2535a91b626989e520ef7d0d6e1fcb9897a3efbb84d23860.png)
 
 Django Wexler is the author of *The Gathering Storm*, among other works, the well-loved prequel novella to the *War of the Spark* saga. If you enjoyed that work, or if you want to learn more about the world of Ikoria, be sure to [preorder *Ikoria: Lair of Behemoths—Sundered Bond* today](https://gtly.to/PM0nUkYm2)!

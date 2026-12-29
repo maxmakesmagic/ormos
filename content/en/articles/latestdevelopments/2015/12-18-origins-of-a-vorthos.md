@@ -81,7 +81,7 @@ Flavor is important for development. I know that you may think of us as just peo
 
 Let's take [Flight](https://web.archive.org/web/20151218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=25510), for example. It's an old card, and depending on which version of it you have, it could depict anything from a weird lady who appears to be standing on the ground to a very awkward zebra. I prefer the zebra version, but that's neither here nor there—what is important is the card as a package makes sense. If you cast [Flight](https://web.archive.org/web/20151218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=25510) on your [Craw Wurm](https://web.archive.org/web/20151218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Craw+Wurm) and attack an opponent, even without a ton of rules knowledge, things would make sense. It makes sense to people that creatures with flying can't be blocked by creatures on the ground. In some sense, flying is the best keyword we have because of how intuitive and easy it is.
 
-![](http://media.wizards.com/2015/images/daily/cardart_VIE_Flight.jpg)
+![](https://i.ormos.uk/1d/1a/1d1ad97b95c3792244771b11448c28bf23ffbde73b7b842f88131dccdcd7a93f.jpg)
 
 [Flight](https://web.archive.org/web/20151218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=25510) | Art by [Jerry Tiritilli](https://web.archive.org/web/20151218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jerry+Tiritilli%22%5d)
 
@@ -105,7 +105,7 @@ A lot of our other various flavor wins come through general playtesting of the s
 
 While *Magic* has a lot of flavor wins, we are also aware of its flavor fails. [Gerrard Capashen](https://web.archive.org/web/20151218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gerrard+Capashen) can't actually kill [Tsabo Tavoc](https://web.archive.org/web/20151218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tsabo+Tavoc). A [Fire Elemental](https://web.archive.org/web/20151218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire+Elemental) can be [roasted](https://web.archive.org/web/20151218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=394667) to death. A [Soulless One](https://web.archive.org/web/20151218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulless+One) can have its [soul reaved](https://web.archive.org/web/20151218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=398591), and an [Aquamoeba](https://web.archive.org/web/20151218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba) can be [dehydrated](https://web.archive.org/web/20151218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=129521) without dying. These things happen, and most people don't think too deeply about them. Not everything is going to make sense, and that is okay.
 
-![](http://media.wizards.com/2015/images/daily/Nope-Nope-Nope.png)
+![](https://i.ormos.uk/f2/6f/f26f089bc9280df11857167fdc4f33288fe3de553ea778db6a053f12007de66d.png)
 
 *Nope, nope, nope, nope*
 

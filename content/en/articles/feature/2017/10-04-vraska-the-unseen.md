@@ -75,7 +75,7 @@ Gorgons occupy a strange place in the Golgari hierarchy. They are fearsome warri
 
 This never sat well with Vraska. Even before she became a Planeswalker, she dreamed of upending the Golgari social order and gaining equality—or better—for her people and others marginalized by Jarad.
 
-![Golgari Guildgate](http://media.wizards.com/2017/images/daily/cardart_DGM_Golgari-Guildgate.jpg)
+![Golgari Guildgate](https://i.ormos.uk/b5/78/b578acf3748891dbb5a0f62ddeccdae40574494a4b51fe6703d6d60862171430.jpg)
 
 [Golgari Guildgate](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Guildgate) | Art by [Eytan Zana](https://web.archive.org/web/20171004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Eytan+Zana%22%5d)
 
@@ -89,7 +89,7 @@ Officially, Vraska herself was counted among the deceased, although her body was
 
 Like most initial planeswalks, Vraska's initial trip was involuntary, a reflex that transported her elsewhere in the Multiverse. Unfortunately, Vraska's first planeswalk was not a pleasant one. She found herself trapped in an underground chamber with no way out, unable to escape by any physical means. Only after she intuited how to planeswalk intentionally did she make her way back to Ravnica and the Golgari, forever changed by the experience.
 
-![Vraska, the Unseen](https://media.wizards.com/2017/images/daily/cardart_RTR_Vraska-the-Unseen.jpg)
+![Vraska, the Unseen](https://i.ormos.uk/0b/d9/0bd9a8244f1e53ff4b0716255fbaa27baa494cb77a12ed377e1f6c65e91c4431.jpg)
 
 [Vraska the Unseen](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vraska+the+Unseen) | Art by [Aleksi Briclot](https://web.archive.org/web/20171004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Aleksi+Briclot%22%5d)
 
@@ -125,7 +125,7 @@ Vraska's ambitions soon caught the attention of the dragon Planeswalker Nicol Bo
 
 Bolas offered Vraska a simple deal—she would go to Ixalan and retrieve an item for him, and in return he would make her the guildmaster of the Golgari. The catch: until she completed this task, she would be unable to leave Ixalan.
 
-![Vraska, Relic Seeker](https://media.wizards.com/2017/images/daily/c4rd4r7_NA5MRIoJMJ.jpg)
+![Vraska, Relic Seeker](https://i.ormos.uk/61/f4/61f42ab84a7f9e676800e0d3f432b514526be16415a357f6b03f637ea3ce5ca0.jpg)
 
 [Vraska, Relic Seeker](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vraska%2C+Relic+Seeker) | Art by [Chris Rahn](https://web.archive.org/web/20171004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Chris+Rahn%22%5d)
 
@@ -141,7 +141,7 @@ One of Vraska's last stops before her departure to Ixalan was a meeting with Maz
 
 It remains to be seen what Mazirek—or Vraska, when she returns—will do with this new force.
 
-![Mazirek, Kraul Death Priest](https://media.wizards.com/2017/images/daily/cardart_C15_Mazirek-Kraul-Death-Priest.jpg)
+![Mazirek, Kraul Death Priest](https://i.ormos.uk/8d/02/8d02bc41bb0b849ff0d0c8ac9d01fb614b2ad3aaf9cdeeaea1a4ebc3e65c911a.jpg)
 
 [Mazirek, Kraul Death Priest](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mazirek%2C+Kraul+Death+Priest) | Art by [Mathias Kollros](https://web.archive.org/web/20171004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Mathias+Kollros%22%5d)
 

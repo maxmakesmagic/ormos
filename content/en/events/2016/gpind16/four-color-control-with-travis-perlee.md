@@ -65,7 +65,7 @@ Perlee hails from New Jersey and cut his teeth at Dragon's Lair in Newton. At hi
 
 Travis Perlee sat 9-1 just before I caught up with him to talk about the audacity of playing a deck that goes to time in Modern, and how people should approach this tricky deck.
 
-![](http://media.wizards.com/2016/events/gpind16/gpindianapolis16_Perlee-1.jpg)
+![](https://i.ormos.uk/9e/8e/9e8e310310b812288ab13f2630ff26f77724bea2d01429dd1241cbfd790c3649.jpg)
 
 “We've been working on this for years,” he said. “Matt Brown was the one who thought to put [Lingering Souls](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) into Jeskai.” At the time, [Lingering Souls](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) was so important, they saw the value of jamming in the flyer-making Sorcery despite the extra color. “Having a way to deal with \[[Liliana of the Veil](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil)\] was super important,” Perlee emphasized.
 
@@ -93,7 +93,7 @@ Offhandedly Perlee bemoaned the fact that [Kolaghan's Command](https://web.archi
 
 This flexibility works very well when you need pressure cards like [Nahiri, the Harbinger](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nahiri%2C+the+Harbinger). “On the play, [Lingering Souls](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) against Nahiri is great. They can't really do anything to advance. They just sit at parity.”
 
-![](http://media.wizards.com/2016/events/gpind16/gpindianapolis16_Perlee-2.jpg)
+![](https://i.ormos.uk/49/16/491697310e55e954a8fc97cdb7f14febe8de41e5beea3be94687469f06065131.jpg)
 
 “Don't worry about the pace of the clock; just worry about your control of the game.”
 

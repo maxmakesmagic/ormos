@@ -65,7 +65,7 @@ Last year, I had Shawn Main write an article of Latest Developments discussing w
 
 One of the reasons we have people from each team on each set is so no team ends up getting surprised by something that a set is doing. While it's relatively easy to track the kinds of things going on in a set in Multiverse, you have to be looking at the set to find that out. Between design and development, we have somewhere around six sets in some stage of the process, so keeping an eye on everything is difficult.
 
-![](http://media.wizards.com/2015/images/daily/cardart_WitchesEye.jpg)
+![](https://i.ormos.uk/73/e1/73e16beedb9873516a07feea2fe5bd055866c7e2d0e0bbe9fa198414d4b97792.jpg)
 
 [Witches' Eye](https://web.archive.org/web/20150313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=373622) | Art by [Daniel Ljunggren](https://web.archive.org/web/20150313000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Daniel+Ljunggren%22%5D)
 
@@ -99,7 +99,7 @@ Now, I don't think that if a developer hadn't been on the team they wouldn't hav
 
 One of the goals for design is to have playtests with a pretty flat power level. That doesn't mean that everything is the exact same power level, but we want to make sure that the things that the set is trying to accomplish are strong enough that the Limited games don't come down to "Well, the removal spells and flying creatures mechanics still work." We want the removal in design to be strong enough to keep a creature with an Aura on it from dominating the board, but not so strong that people feel like they can't do interesting things. Basically, if the majority of the power in design is in the interactions between cards and mechanics, then we can quickly figure out if those are inherently fun or not. If they aren't adding strong cards we won't fix it, and if they are, then it's worth spending some time trying to figure out how to get them to work in development.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DemonicTaskmaster.jpg)
+![](https://i.ormos.uk/09/7b/097bf96f7a3cca6330104a91b794a58df66d70910b9aa02daecf73f7774773fd.jpg)
 
 [Demonic Taskmaster](https://web.archive.org/web/20150313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Taskmaster) | Art by [Chris Rahn](https://web.archive.org/web/20150313000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Chris+Rahn%22%5D)
 

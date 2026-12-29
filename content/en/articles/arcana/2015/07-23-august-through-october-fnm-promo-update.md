@@ -69,7 +69,7 @@ Do you see? Do you see? Your vision of the future will be 20/20 come August, whe
 
 ![](http://media.wizards.com/2015/images/daily/EN_cardpromo_SerumVisions.png)
 
-![](http://media.wizards.com/2015/images/daily/cardart_160402.jpg)
+![](https://i.ormos.uk/42/44/4244f7d7f80a8c8ee3e96aea137712e5965030dea01f58c51260465f26f20d66.jpg)
 
 [Serum Visions](https://web.archive.org/web/20150723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions) Promo | Art by [Dan Scott](https://web.archive.org/web/20150723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dan%20Scott%22%5d)
 
@@ -79,7 +79,7 @@ The trip back to Standard will be softened with this sturdy Bird Monk, [Orator o
 
 ![](http://media.wizards.com/2015/images/daily/en_uwqrt40izi.png)
 
-![](http://media.wizards.com/2015/images/daily/cardart_s6idki155h.jpg)
+![](https://i.ormos.uk/b1/5c/b15cd342bff2800251964690b47c7b25c7d5a26affb812eb93ddc70c7ff3157c.jpg)
 
 [Orator of Ojutai](https://web.archive.org/web/20150723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orator+of+Ojutai) Promo | Art by [David Gaillet](https://web.archive.org/web/20150723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22David%20Gaillet%22%5d)
 
@@ -91,6 +91,6 @@ The spookiest month gets a spooky upgrade to [Ultimate Price](https://web.archiv
 
 ![](http://media.wizards.com/2015/images/daily/EN_td6tixlmi4.png)
 
-![](http://media.wizards.com/2015/images/daily/cardart_i436uu3dc2.jpg)
+![](https://i.ormos.uk/86/3a/863a0b964495a8bb74f648c080253640f30bc69ce735686d710dc42a47317584.jpg)
 
 [Ultimate Price](https://web.archive.org/web/20150723000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ultimate+Price) Promo | Art by [Scott Murphy](https://web.archive.org/web/20150723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Scott%20Murphy%22%5d)

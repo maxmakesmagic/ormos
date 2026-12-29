@@ -77,7 +77,7 @@ With an exile pile almost as large as his library, Nam tapped his two [Sylvan Ca
 
 Again, Hironobu chose to play, with both players keeping. This time Hironobu 's two drop was a Fleecemain Lion, and was followed up by a Turn 4 [Anafenza, the Foremost](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost), putting significant pressure on Nam. Nam played a Satry Wayfinder but whiffed on hitting land, and by Turn 4 was stranded on two lands, plus a [Rattleclaw Mystic](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rattleclaw+Mystic). 
 
-![](http://media.wizards.com/2014/events/gpman15/FM4-Hironobu.jpg)  
+![](https://i.ormos.uk/fc/d6/fcd6ffeec776b554cd4d74f89a7ac34804279bc36a762cf6113e772958c7b0fd.jpg)\
 *Hironobu Sugaya* 
 
 Turn 5 Hironobu dopped a [Wingmate Roc](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc) plus his Roc token buddy, threatening lethal the following turn. Nam went into the tank. After considering his options, Nam tapped his Mountain to play a [Dragon Mantle](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Mantle) on the [Rattleclaw Mystic](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rattleclaw+Mystic). Nam drew into [Yavimaya Coast](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Coast), which he played out, then cast a Briber's Purse for 1. 
@@ -90,7 +90,7 @@ Hironobu swung for lethal. Nam blocked Anafenza, then attempted to cast a [Retra
 
 With Nam on the play, Hironobu considered his hand. With no removal, but a 2 drop and a 3 drop, could he beat his opponent fast enough to prevent him comboing off? Hironobu choose to keep. 
 
-![](http://media.wizards.com/2014/events/gpman15/FM4-Nam-Sung-Wook.jpg)  
+![](https://i.ormos.uk/f5/d6/f5d6286db4cccfa8ae1664dcd0e89fad0c296ed40e8302150951a3da29a342f4.jpg)\
 *Nam Sung Wook* 
 
 Hironobu cast a Turn 2 Rakashasa Deathdealer and Turn 3 [Anafenza, the Foremost](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost), calculating he could kill his opponent by Turn 5. On Turn 4 Nam considered his board of lone Rattleclaw Shaman and four lands. With a tapped out opponent, Nam decided to go for the combo. Nam played a [Jeskai Ascendancy](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy), followed by a [Dig Through Time](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time), untapping the [Rattleclaw Mystic](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rattleclaw+Mystic). Nam cast a Briber's Purse for zero, tapped the [Rattleclaw Mystic](https://web.archive.org/web/20150103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rattleclaw+Mystic) for blue, and cast Retration Helix. Hironobu laughs and concedes with the combo on the stack. 

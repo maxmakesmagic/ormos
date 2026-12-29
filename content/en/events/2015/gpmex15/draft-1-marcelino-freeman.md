@@ -62,7 +62,7 @@ Fifth pick he decided to spread out, taking [Whisperer of the Wilds](https://web
 
 "Here I was still open to going either Temur or even just red-green. I didn't have any mana fix yet, so that was a concern."
 
-![](http://media.wizards.com/2015/events/gpmex15/Freeman.jpg)  
+![](https://i.ormos.uk/6b/a9/6ba9105e3348ad627c4ba0fb8aa76e87daaaa400b99c96e0a11a6587004d2b09.jpg)\
 *Marcelino Freeman*
 
 Pack two started with disappointment. It fanned out into a wealth of Abzan goodies, but had only an [Arrow Storm](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrow+Storm) to offer Freeman. Second pick he had his choice of spells between [Force Away](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Away), [Bring Low](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bring+Low), and [Master the Way](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+the+Way). He chose the cheapest option. He followed that up with a [Swiftwater Cliffs](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swiftwater+Cliffs), seeming to settle on being Temur. "I'd say I wasn't 100% committed yet, not really until the start of Pack 3."

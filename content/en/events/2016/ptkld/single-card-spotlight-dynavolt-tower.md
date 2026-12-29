@@ -72,7 +72,7 @@ Control is fun, but it's not for everyone. The other [Dynavolt Tower](https://we
 
 "The deck came about because I just wanted to beat Red-White Vehicles," Dagen explained. "Everything I had just couldn't beat it, so I just did what I could to find a deck to beat it, and eventually realized that the answer was [Dynavolt Tower](https://web.archive.org/web/20161014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dynavolt+Tower)." Once Pierre's team figured it out, they iterated on the deck until they found a version that had good match-ups against their predicted metagame.
 
-![](http://media.wizards.com/2016/events/ptkld/dagen_dynavolt.jpg)  
+![](https://i.ormos.uk/2c/84/2c845a6c92740fdcdcf1789544fe8ea8c961f049de86cb3383919c68c66cd0a2.jpg)\
 *Pierre Dagen and his French teammates have all come packing [Dynavolt Tower](https://web.archive.org/web/20161014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dynavolt+Tower) decks in Standard this weekend.*
 
 "My teammate Kevin Chiche founded the deck, so he's the reason we're playing it. All thirteen of us are playing it this weekend. We expected most decks to be all removal, so we wanted to play zero creatures. [Dynavolt Tower](https://web.archive.org/web/20161014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dynavolt+Tower) is so hard to answer. No one can answer it Game 1. If you play [Dynavolt Tower](https://web.archive.org/web/20161014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dynavolt+Tower) on turn three, you're unlikely to lose."

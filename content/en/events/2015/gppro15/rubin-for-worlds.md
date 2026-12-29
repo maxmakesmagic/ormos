@@ -56,7 +56,7 @@ One of the standout stories to come with the Top 8 at Grand Prix Providence was 
 
 “Some people have said that like 52 Pro Points is the magic number,” Rubin said. “I’m at 49 now and obviously the next Pro Tour is 3 more. I’m on the hump: I need another finish. No complaints so far, though I could have used a win in the Top 8 here.”
 
-![](http://media.wizards.com/2015/events/gppro15/rubinforworlds1.jpg)  
+![](https://i.ormos.uk/a1/46/a1462f5313c1bf13e6420340df890443b20c0c15dc4ab89693cc08f6bf62f0dc.jpg)\
 *Steve Rubin’s streak of great Pro Tour and Grand Prix finishes have added up in the new world of World Championship invitations.*
 
 What Rubin is referring to, and what others are vying for as the season winds down, is an invitation to this year’s World Championship. Based on top Pro Points earners and other top finishes, the system pulls in champions and those that consistently perform at the top of the game. While the process for this year is newer, earning invites through it is a lifelong process.

@@ -142,7 +142,7 @@ Hello and welcome back to the Lab. After a bizarre week of previews for a bizarr
 
 Some of these cards are so tinged by the scent of multiplayer that they have quite unusual translations to the two-player game. Ruhan of the Fomori, for example, is huge for its cost and yet loses its drawback in a duel. It's more of a drawforward, then.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl147_2Cards4.jpg) 
+![](https://i.ormos.uk/04/9b/049b9908e4e10d94d989e9c155ac5ee555b4ad96b73372b2e8f64cca5bca8b41.jpg)
 
   
 
@@ -156,13 +156,13 @@ As it happens, those are my chosen cards for today. I'll get on with it already.
 
 Crescendo of War caught my eye for a number of reasons, the first being that each card in the new decks caught my eye (since I perform a memorization ritual after every set release, immortalizing the card names with their functions. It involves runic symbols and emotional sacrifice, but it works). But Crescendo of War held my attention a bit longer than some of the others, which is probably why it's the focus of the first deck today. I don't want to hype this enchantment up too much, though; I just realllllly like proliferate.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl147_war.jpg) 
+![](https://i.ormos.uk/be/47/be47e8cb7267246ce1d093502941d7d769bbd24b3364b1c5e2e5e7b7f0fc99c6.jpg)
 
   
 
 Any post-*Scars* block card that involves counters will automatically trigger thoughts of Contagion Clasp and the rest of the crew. Crescendo of War is one such card. By itself, it generates a steady stream of strife counters, but Thrummingbird and Steady Progress can turn that into a downpour. Thrummingbird especially likes the extra strife, being an evasive beater.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl147_2Cards1.jpg) 
+![](https://i.ormos.uk/36/b5/36b5babd39f3dc17c756071523f61682ef6df5ba7dc6399e692e849c6744f8c3.jpg)
 
   
 
@@ -227,7 +227,7 @@ I rounded out the deck with some mana acceleration (the appropriate Signets) and
 
 ### Warp, Chaotic
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl147_warp.jpg) 
+![](https://i.ormos.uk/29/3a/293a1020aef8a0311aa62897b410376f8c813a8647421673d78d274c2eb91c92.jpg)
 
   
 
@@ -235,7 +235,7 @@ Chaos Warp is a brilliant little red card. Splicing versatility with randomness 
 
 Chaos Warp is cheap and can even be sped into action with the fiery help of a Pyretic Ritual. A turn two Ritual into a Chaos Warp could leave you with a Blightsteel Colossus, or some other ridiculous fatty. (I went with Thraximundar and Thunderblust as backups.) The chances aren't high, but loading the deck with twelve castable fatties gives the deck a high maximum potential moment.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl147_2Cards2.jpg) 
+![](https://i.ormos.uk/6b/3d/6b3d931221deccd7454c960835157b6b34da4de5d7c60b3edc72bd29b7436c21.jpg)
 
   
 
@@ -299,13 +299,13 @@ Thunderblust is easily explained as a backup to Blightsteel Colossus; it's not t
 
 Stranglehold offers what appears to be blue's worst nightmare; a world without laborious planning and temporal shenanigans. No time for cleverness when one's being throttled by a ruthless barbarian. But unlike Mindlock Orb, a similar card which I happened to [preview](/en/articles/from-the-lab/2008/09-17-locked-in-orb-it) nearly three years ago, Stranglehold breaks the symmetry. No one's got you by the larynx, so feel free to search your library as often as you wish.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl147_stranglehold.jpg) 
+![](https://i.ormos.uk/40/f6/40f6d887ba5defa07f203c8b9af28b5a3ad80fde9ded4dea0de99b92fbab4f54.jpg)
 
   
 
 By "often," I basically mean "Maralen of the Mornsong." This Johnny wonder has been tempting all planeswalkers for a while now, offering them any weapon in their deck for 3 points of life every draw step. Cast Maralen on turn three, hope your opponent doesn't find anything too ridiculous, then find Stranglehold and start twisting the knife. Your opponent won't be able to find anything... but you will. And your opponent can't draw either. *And* the life loss keeps happening!
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl147_2Cards3.jpg) 
+![](https://i.ormos.uk/39/79/39797a9b4a0e35729ec54aacd317e9c15733c40513391911491c864317fe5651.jpg)
 
   
 

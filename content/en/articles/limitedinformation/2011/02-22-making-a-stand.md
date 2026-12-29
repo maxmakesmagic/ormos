@@ -87,7 +87,7 @@ You sit down for a draft and open up your *Mirrodin Besieged* pack. There's a [P
 
 What do you do?
 
-![](http://media.wizards.com/images/magic/daily/li/li131_rebirth.jpg)  
+![](https://i.ormos.uk/23/de/23de90e9c17972e993e9f05960f0694eab9b03dd2217411aa59001402bcec761.jpg)
 
 In a vacuum, [Phyrexian Rebirth](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Rebirth) is a stronger card than [Flesh-Eater Imp](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flesh-Eater+Imp)—but it's much harder to build a good to great deck around the white board sweeper in *Mirrodin Besieged / Scars of Mirrodin* Limited than it is to build a fearsome deck around [Flesh-Eater Imp](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flesh-Eater+Imp).
 
@@ -95,7 +95,7 @@ In a vacuum, [Phyrexian Rebirth](https://web.archive.org/web/20110222000000/http
 
 In a recent article for StarCityGames.com, the reigning Player of the Year Brad Nelson explained that he was faced with this choice in his second draft at [Pro Tour Paris](/en/events/2011/ptpar11/stark-flies-high-with-planeswalkers-in-paris) and ultimately made a decision that he believes cost him the tournament....
 
-![](http://media.wizards.com/images/magic/daily/li/li131_brad.jpg)  
+![](https://i.ormos.uk/cb/f2/cbf2570b4b053fce8d20b1ef566593ff76ba8257da7f41d79f04f6c3ba6e9838.jpg)
 
 > I was 6-2 going into the second draft when I opened a very tough pack. My pick was mostly between [Phyrexian Rebirth](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Rebirth) and [Flesh-Eater Imp](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flesh-Eater+Imp). Two weeks ago, I would say anyone was crazy to not take the [Wrath](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath) effect. The oldest rule in the book is to take [Wrath](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath) effects over everything.
 
@@ -113,7 +113,7 @@ The most obvious lessons are how strong [Flesh-Eater Imp](https://web.archive.or
 
 But even if [Flesh-Eater Imp](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flesh-Eater+Imp) is better than it might appear at first glance, and [Phyrexian Rebirth](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Rebirth) is weaker, [Phyrexian Rebirth](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Rebirth) is still (probably) a stronger card on its own. So why should Brad have taken the [Flesh-Eater Imp](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flesh-Eater+Imp) instead of the [Phyrexian Rebirth](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Rebirth)?
 
-![](http://media.wizards.com/images/magic/daily/li/li131_impWithTokens.jpg)  
+![](https://i.ormos.uk/50/25/502538333446c20c776b3293b0f2a9bca5e8c16feaac3c56a82b93d78dd9e16b.jpg)
 
 Not only is Brad more likely to get an amazing deck if he takes the [Flesh-Eater Imp](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flesh-Eater+Imp), he's less likely to end up with a mediocre (or actively bad) deck that needs to draw [Phyrexian Rebirth](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Rebirth) to have a reasonable shot of winning if he goes for the 2/2 flier.
 
@@ -149,13 +149,13 @@ The Equipment in this set seems custom-made for Phyrexia's fighting forces. [Mor
 
 [Skinwing](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skinwing) and [Strandwalker](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strandwalker) are similarly awesome when put on a infect creature. Have you ever seen a 4/6 [Rot Wolf](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rot+Wolf) with reach walking around? Ouch! Have you ever put a [Viridian Claw](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Claw) on a creature with infect? Yeah, that creature is going to be easy to block profitably.
 
-![](http://media.wizards.com/images/magic/daily/li/li131_equipped1.jpg)  
+![](https://i.ormos.uk/50/b8/50b8feb5868e33dd05ec77851e4c178d225fb591c8988ba6c0b62e5a7e095aa8.jpg)
 
 But, aside from the extremely offensive [Copper Carapace](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copper+Carapace) and [Piston Sledge](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Piston+Sledge) (which is just a generally awesome card), all of the Equipment in this set are just as good (or almost as good) against infect strategies as they are in them.
 
 A [Viridian Claw](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Claw)ed [Accorder Paladin](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accorder+Paladin) is pretty tough to beat in a fight. Heck, even an [Iron Myr](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iron+Myr) that's holding a [Viridian Claw](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Claw) might be able to hold off a small infect army by itself.
 
-![](http://media.wizards.com/images/magic/daily/li/li131_equipped2.jpg)  
+![](https://i.ormos.uk/1d/91/1d91b49b04fe82f70a2e059cd38047b05e097325c4ddcdd048e0c2cedb15a319.jpg)
 
 You put down a [Strandwalker](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strandwalker) and your infect opponent is likely to have to make an unfavorable trade or two just to deal with the initial 2/4 reach creature. Once you start giving your other guys +2/+4 and reach, it could become nearly impossible for your infect foes to bust through unless they are able to swarm you, or get you with a couple of well-timed removal spells.
 
@@ -165,11 +165,11 @@ The Mirran Resistance
 
 [Blightwidow](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightwidow) is my favorite common to first-pick in the set. If I end up in infect, it's obviously great. If I end up playing a green-red or green-blue "dinosaur" deck, it's typically even better than it would have been in an infect deck.
 
-![](http://media.wizards.com/images/magic/daily/li/li131_blightwidow.jpg)  
+![](https://i.ormos.uk/a5/7e/a57e53f376880ade290bd278af3258d6d5bcb966ad46e58f5379e50fc4b2727a.jpg)
 
 [Blightwidow](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightwidow) does an amazing job of holding down the fort against pretty much any foe. And even if you aren't playing infect, if you happen to toss a good piece of Equipment like a [Piston Sledge](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Piston+Sledge) or a [Copper Carapace](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copper+Carapace) on it, you will be able to kill your opponent if you connect with your spider a mere two or three times. Not a bad deal for a four-drop. Not a bad deal at all.
 
-![](http://media.wizards.com/images/magic/daily/li/li131_equipped3.jpg)  
+![](https://i.ormos.uk/39/3c/393c762bdf3ba9e4aadbc531cdd063cf184d324d6e137f5189a5101e00fcb3a9.jpg)
 
 [Viridian Corrupter](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Corrupter) is also obviously quite good regardless of what type of a deck you end up drafting (why yes, I would like to kill your best artifact and get a 2/2 body—thanks for asking!), and [Rot Wolf](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rot+Wolf) is actually a very strong addition to almost any deck, often playing in very much the same way that a [Phyrexian Rager](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Rager) would (except you get to keep the life point!).
 
@@ -187,7 +187,7 @@ Card of the Week: Fangren Marauder
 
 I know I've mentioned this before, but [Fangren Marauder](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fangren+Marauder) is a criminally underrated card. I would be happy to first pick it (and often do), but I've seen it go as late as 12th or 13th at everything from friendly at the local comic book shop to top tables at the Pro Tour. I know that this can be easy to forget, but 5 life is a TON of life.
 
-![](http://media.wizards.com/images/magic/daily/li/li131_marauder.jpg)  
+![](https://i.ormos.uk/57/fb/57fb08a490ebc1bb2428937b0e74ad634cefee276f8e8a8cf285bf5e3d76c665.jpg)
 
 The reason many people don't like [Fangren Marauder](https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fangren+Marauder) is that it doesn't matter how much life you have if your opponent is trying to poison you to death. But even if your opponent is playing infect, a 5/5 body is nothing to scoff at. Sure, you wouldn't want to first pick a vanilla 5/5 for six, but if you need another big body there's nothing wrong with a nice 5/5.
 

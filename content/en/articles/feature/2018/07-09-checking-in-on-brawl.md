@@ -118,7 +118,7 @@ One thing I was very curious to see is how our data came back on the Brawl surve
 
 I don't have a ton of updates for you here otherwise, but I wanted to make sure to mention rotation since notes on all sides comprise a huge chunk of the questions I'm asked. I will reiterate that it is and continues to be our intention to keep Brawl with a Standard card pool (banned list aside). There are a lot of great non-rotating formats, such as Commander, and if you prefer them, that's totally fine; *Magic* has lots of great formats. (And to say this once more: Commander is not going away, this isn't taking anything away from Commander, and we are absolutely going to keep doing *Commander* products.) I really appreciate the feedback from all sides here, and we will continue to keep our eyes and minds open. Thank you!
 
-![](https://media.wizards.com/2018/images/daily/cardart_M19_Tezzeret-Artifice-Master.jpg)
+![](https://i.ormos.uk/b8/3a/b83a645359c7ed710343955ea9383d1bc894839957792381c6e5d8e7594e0135.jpg)
 
 [Tezzeret, Artifice Master](https://web.archive.org/web/20180709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tezzeret%2C+Artifice+Master) | Art by: [Josh Hass](https://web.archive.org/web/20180709000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BJosh%5D+%5BHass%5D)
 

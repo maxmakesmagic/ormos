@@ -92,7 +92,7 @@ They stumbled down into the ravine, which was covered in Kozilek's weird iridesc
 
 They rounded a bend in the ravine to find General Tazri and a few of her soldiers, the kor ambusher Munda, a sulking vampire who presumably represented Drana's interests, the ruin diver Jori En, and—oh, wonderful. Standing tall, bident in hand, cocky smile still in place, was the merfolk Planeswalker Kiora, looking none the worse for wear aside from a few torn fins. They were arguing.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_General-Tazri.jpg)
+![](https://i.ormos.uk/d2/6c/d26ca033e7277f8a8801015b55c210262033c3db8b2f32b4fdb070553acf68e8.jpg)
 
 [General Tazri](https://web.archive.org/web/20160211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=General+Tazri) | Art by [Chris Rahn](https://web.archive.org/web/20160211000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 
@@ -148,7 +148,7 @@ The sounds of battle echoed from around the ravine. Chandra fiddled with her gau
 
 He indicated the glyph, now empty of hedrons, a circle with three equidistant projections.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Oath-of-Nissa.jpg)
+![](https://i.ormos.uk/19/74/1974fe7896b5532a8617cf6fe8c3e0a2fe50355667ee17c1891c76a524fa700e.jpg)
 
 [Oath of Nissa](https://web.archive.org/web/20160211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Nissa) | Art by [Wesley Burt](https://web.archive.org/web/20160211000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wesley+Burt%22%5d)
 
@@ -176,7 +176,7 @@ His companions, four other Planeswalkers and some very brave planebound fighters
 
 *Azor help me*, he thought*. I've signed on with heroes.*
 
-![](http://media.wizards.com/2016/images/daily/WkrSeoBmCN.jpg)
+![](https://i.ormos.uk/90/4b/904b8f9d3237e349bf166c9743905824502ada51cef1014bbc08d61c44f4df46.jpg)
 
 [Call the Gatewatch](https://web.archive.org/web/20160211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+the+Gatewatch) | Art by [Yefim Kligerman](https://web.archive.org/web/20160211000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Yefim+Kligerman%22%5d)
 
@@ -282,7 +282,7 @@ Images flashed, memories of the hedron network as it once was, as Nissa had seen
 
 The hedrons pulsed, occasionally, sent out bursts of wild mana through the leylines. Those bursts rippled across the land, giving rise to whirling winds and tumbling rocks of the Roil. Nissa hadn't understood it then, but she did now: the titans were trying to escape. The hedrons drained their strength, dispersing their exertions out into web of leylines. She'd thought her world was angry. She hadn't realized it was fighting for its life.
 
-![](http://media.wizards.com/2016/images/daily/storyart_ROE_fat-pack.jpg)
+![](https://i.ormos.uk/f6/c2/f6c21de696d5e66d0b6fcd008c52aa991bf73a03867db4a9796d7120b33d2c37.jpg)
 
 Art by [Michael Komarck](https://web.archive.org/web/20160211000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Michael+Komarck%22%5d)
 
@@ -296,7 +296,7 @@ The image faded, replaced by more abstract imaginings.
 
 Inside a glyph made without hedrons, the titans would be trapped for only a short time, but they'd be in direct contact with the leylines—the same leylines that could disperse the titans' energy into the plane itself.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Nissas-Judgment.jpg)
+![](https://i.ormos.uk/20/b4/20b43d4ee0755e390b457f58437af5b67460f7504f2a49c446e96c7b0a677b1d.jpg)
 
 [Nissa's Judgment](https://web.archive.org/web/20160211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%27s+Judgment) | Art by [Tyler Jacobson](https://web.archive.org/web/20160211000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler+Jacobson%22%5d)
 
@@ -368,7 +368,7 @@ Jace laughed.
 
 "I'll clear out the basin," said Kiora. "Keep the swarms of Eldrazi off your backs and make sure your troops have dry ground to walk on."
 
-![](http://media.wizards.com/2016/images/daily/cardart_BFZ_Nissa-Master-of-the-Depths.jpg)
+![](https://i.ormos.uk/85/96/85964a8a6d04ca1cb8c2cefb099e13f34dc303a6ad6c995a8d45a2603ada9000.jpg)
 
 [Kiora, Master of the Depths](https://web.archive.org/web/20160211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiora%2C+Master+of+the+Depths) | Art by [Jason Chan](https://web.archive.org/web/20160211000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Chan%22%5d)
 
@@ -480,7 +480,7 @@ None of that mattered. The soldiers shouted as one voice, holding their weapons 
 
 Jace turned and faced the titans. In the valley beneath their shadows, amidst multitudes of enemies, friends and allies fanned out, preparing to put his plan into action.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Unity-of-Purpose.jpg)
+![](https://i.ormos.uk/88/bd/88bd08057467b599c23ae4efa34d18bed787c6f97a41d03c4793d851ed10e51f.jpg)
 
 [Unity of Purpose](https://web.archive.org/web/20160211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unity+of+Purpose) | Art by [Jason Felix](https://web.archive.org/web/20160211000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Felix%22%5d)
 

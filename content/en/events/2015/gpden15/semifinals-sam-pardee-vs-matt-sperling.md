@@ -58,7 +58,7 @@ The board quickly started to fill up with powerful threats as the game progresse
 
 Both players were at precarious life totals and the combat math was complicated. Sperling made a pair of tight attacks and managed to squeak through exactly enough damage to take down the first game.
 
-![](http://media.wizards.com/2014/events/gpden15/sfsperling.JPG)  
+![](https://i.ormos.uk/95/00/9500d600345db389cc15cd7e074ee4f7b520c12f9427deaa61884df0fd51437f.jpg)\
 *Matt Sperling*
 
 **Sperling 1 - 0 Pardee** 
@@ -71,7 +71,7 @@ The third game was more interactive. Sperling's [Rakshasa Deathdealer](https://w
 
 Pardee had an answer for [Siege Rhino](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) in [Glare of Heresy](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Heresy) and Sperling had [Bile Blight](https://web.archive.org/web/20150104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Blight) to deal with Pardee's flyer.
 
-![](http://media.wizards.com/2014/events/gpden15/sfpardee.JPG)  
+![](https://i.ormos.uk/a0/07/a0072185c4d94aa0903828e5b14bc34dac22cd48f08651205bb2be4b801103c7.jpg)\
 *Sam Pardee*
 
 Both players tried to establish boards, but the other seemed to always have a removal spell.

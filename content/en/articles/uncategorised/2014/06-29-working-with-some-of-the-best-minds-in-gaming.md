@@ -70,7 +70,7 @@ render_recovery: []
 ---
 In many ways, *Magic* is the perfect game for game designers: it's all about offering you individual game pieces and asking what you want to do with them. Before you even sit down at a table with an opponent, you're thinking about the kind of experience you want to have and how to shape that experience. Do you want to be aggressive? Defensive? Can you think of clever combos?
 
-![](http://media.wizards.com/images/magic/daily/features/2014/acqmdxwihc_cardart1.jpg)
+![](https://i.ormos.uk/bb/5a/bb5a81cd287807958f31a09dea5a40ff8ebbf1133d5bf0a6e4403eb3741c6b47.png)
 
 Goblin Kaboomist | Art by [Kev Walker](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Kev+Walker%22%5D)
 

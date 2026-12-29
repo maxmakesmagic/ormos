@@ -91,17 +91,17 @@ As always, I'll try to answer as many questions as I can, but here's why I might
 
 As has become tradition, I'm going to start with the most asked question:
 
-![](https://media.wizards.com/2019/images/daily/HuaAC9MpKk.jpg)
+![](https://i.ormos.uk/48/b8/48b8b0249f5a91aff11cdfbd047022e0d221dbe8d8e66ac46e0f1190630efceb.jpg)
 
-![](https://media.wizards.com/2019/images/daily/vmdfqWdIIR.jpg)
+![](https://i.ormos.uk/1a/b6/1ab6aa5eeb303bda8d76d3d36a64c2788cbac96f04a42e4bcc86f4e3b496f830.jpg)
 
-![](https://media.wizards.com/2019/images/daily/fRzlNxHwR4.jpg)
+![](https://i.ormos.uk/13/0c/130c696ff1c131086c5e76e4da768658cd48b7842819656b055f629878ba3a76.jpg)
 
-![](https://media.wizards.com/2019/images/daily/R4sgquHQyk.jpg)
+![](https://i.ormos.uk/e9/dd/e9dd9d05d5dbe0823e63dcdfdc44408b1d52457287de562a6d86f7d6d253428c.jpg)
 
-![](https://media.wizards.com/2019/images/daily/8a18aVTi7y.jpg)
+![](https://i.ormos.uk/1b/8e/1b8e646af1f00720cc0ec54465f5cda4a210f45c96824f25525e3062d8570834.jpg)
 
-![](https://media.wizards.com/2019/images/daily/YHmQPz0gmw.jpg)
+![](https://i.ormos.uk/ae/e0/aee06110ad480bccc3a77bf9fa07196bce179824b9f89ed42832619037f4784a.jpg)
 
 Where was Garruk? Why in the world wasn't Garruk in *War of the Spark*? There are two answers to this question, one real world–based and one in-story. I'll start with the former. Garruk is a popular character, and we have a story we want to tell with him. *Magic* has a lot of Planeswalkers, and we're trying to balance giving as many as we can some time in the spotlight. That does mean some characters have to wait for their turn. The storyline we want to tell with Garruk just didn't line up with the Bolas Arc. For a while, Garruk showed up in *Dominaria*, but the way we had to twist things to make that work just didn't let us tell the Garruk story we want to tell. As I've said before, we have plans for Garruk, and you all will see him again. *War of the Spark* just wasn't the right fit.
 
@@ -109,7 +109,7 @@ In-story, Bolas's plan was to lure as many Planeswalkers to Ravnica as possible 
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/uSY0f35UsV.jpg)
+![](https://i.ormos.uk/7a/c0/7ac0e7183b3001c7b9bba49d694163c3689ae5f1d3be728e429eb5e8ce54ba28.jpg)
 
 Another Planeswalker I've gotten a lot of questions about is Dack Fayden. Unlike Garruk, Dack Fayden *is* part of the story. He's one of the eleven narrators of the [*War of the Spark* novel](https://www.penguinrandomhouse.com/books/595014/war-of-the-spark-ravnica-magic-the-gathering-by-greg-weisman/9781984817457/). Why, then, doesn't Dack show up on a card in *War of the Spark*? I'll give you the answer, but I'll warn you up front that it's not a very satisfying one. It has to do with some behind-the-scenes issues that we normally try not to put a spotlight on. (Ideally, we want *Magic* to feel like one seamless product.)
 
@@ -125,7 +125,7 @@ We're aware that things like this aren't ideal, and we're examining our processe
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/laXwpREzoe.jpg)
+![](https://i.ormos.uk/44/5c/445cc5179a4b2e94f179cf4bfee945ff93f94e58239542fb2fd5adb376c59e66.jpg)
 
 *War of the Spark* has 37 planeswalkers (including the Tezzeret Buy-a-Box), but *Magic* has a lot more than that. Why weren't all of them here too? The answer is a multi-faceted one.
 
@@ -149,49 +149,49 @@ Collectively, these issues are why we just didn't have room for them all.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/rSTa4S880p.jpg)
+![](https://i.ormos.uk/e1/57/e15742254e00bc7ce49597d9dc66a87a6f7d1244420655403d83912e87392490.jpg)
 
 In vision design, we didn't worry about who made sense being on Ravnica, because we knew that it would get sorted out later, so we just put in all our favorites (well, other than the dead ones). So, if there's a Planeswalker character that you really wanted but we weren't able to include here, there's a chance that they were in the set, at least for a little while.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/aMBNkm35zb.jpg)
+![](https://i.ormos.uk/1c/61/1c61e9f056e833c34611d351f6cde6df8ca65522a5bacd4bdc98897ba8bbd0fb.jpg)
 
 It was balance between color needs and story needs. The uncommons needed two of each monocolor and one of each two-color pair for the hybrid cycle. Other than that mechanical constraint, it was all decided by the Creative team and what worked for the story.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/MLvbmcn9Iy.jpg)
+![](https://i.ormos.uk/d1/fb/d1fbbe113b8d5551a67e78094b5606ccda49b5bac9f07fc5f22d181fc06ac4f6.jpg)
 
 One of the major reasons certain Planeswalkers didn't show up in *War of the Spark* is because we had plans for them elsewhere. There are a number of Planeswalkers missing from *War of the Spark* that should be showing up in the next few years.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/ItbLNjue9H.jpg)
+![](https://i.ormos.uk/a2/47/a24735e63684cdcb567e2a301bc1b1bcf5c1100f5eb8fed7e988532cd072444d.jpg)
 
 Who survived and who didn't survive was mostly decided by story needs. The only tiny impact that R&D might have had (and I'm not sure this had any impact) was about a year ago, when we mapped out how much design space each character had, meaning how many more planeswalker cards we think we could design for them.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/uLllPgqIAE.jpg)
+![](https://i.ormos.uk/da/0e/da0ed96f2fe72a2f826d7208f195d00ad941eb5ea1d0e8aa833afe9e319cec4f.jpg)
 
 We definitely have plans for some of them. We'll also be monitoring what players think of the Planeswalkers in *War of the Spark*. The more fan appreciation any one Planeswalker gets, the greater the chance and speed of their return.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/W7VTkavGLy.jpg)
+![](https://i.ormos.uk/4a/c3/4ac3c38984a3911df5686c079f485ca7420e04d086edbb3eff086ac1f9ffc9ea.jpg)
 
 That change happened (on our end, not when we told all of you about it) before *War of the Spark* started vision design, so it had zero impact on how we made the set. We went in knowing the change had already happened.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/8CdqV9S6BM.jpg)
+![](https://i.ormos.uk/43/c4/43c457bb91ba10e13bb173746a0d598eb49abcdf1962f2fe9e5ec5f881dcdc7d.jpg)
 
 I think this is the record. Remember that there are a lot more Planeswalkers here than just the 37 that have cards (albeit, many unknown to the audience). This kind of gathering of Planeswalkers doesn't happen very often.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/dToFMmrUkW.jpg)
+![](https://i.ormos.uk/85/1f/851ff9e0d3fc9058c2d1e3ee548064fe62e4379da7700de3698f076f338e7cff.jpg)
 
 We didn't use watermarks because this isn't a guild set. It's not at all about the guilds, so it felt wrong to label them as such. In fact, this set is much more about the guilds coming together and being a cohesive Ravnica, so in that way, the guild watermarks would have worked against the feeling we were trying to create. Also, there were cards showing guilds teaming up with one another, and that would have made watermarks messy.
 
@@ -201,25 +201,25 @@ Because this isn't a guild set, we actively tried to avoid thinking in guild cyc
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/TLZsyTw1kl.jpg)
+![](https://i.ormos.uk/90/ac/90acbf10cfca245d12b91968fcb23d8fdf280247466da6e1949b2f781dc12975.jpg)
 
 No, they did not. Note that a planeswalker running out of loyalty does not represent the Planeswalker dying, but rather running out of a desire to help you anymore. In general, positive-loyalty abilities represent something easy and fun for them to do, so they enjoy it and want to stick around. Negative-loyalty abilities represent a more difficult task that takes energy, increasing their desire to planeswalk away.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/VJU6AkQxwV.jpg)
+![](https://i.ormos.uk/8a/99/8a995512cdca58b9fb1e101bd34e4ef325528737dd34f6ed9367ec71c2d993fc.jpg)
 
 The main protagonists and antagonists got to be mythic rare. The rest of the Gatewatch was rare. The other planeswalkers' rarity placement was based on their design. If it could be hybrid, it was uncommon, and if it wanted to be a traditional two-color gold card, it had to be rare. Color dictated some slots (Vraska, for example, was the only black-green planeswalker in the set and thus had to be hybrid) as did slot placement (ten cards had to be monocolor uncommons), but mostly it was based on what rarity the best design for each planeswalker felt most suited.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/8CVUH3sX7H.jpg)
+![](https://i.ormos.uk/61/00/610093202a8a638416d5ba7a7b02db8b83fac9f3d72a22138f4a21ee438fe5bb.jpg)
 
 In all sets, we balance color at uncommon because color balance is important for making Limited work. At rare and mythic rare, we roughly color balance, but being exact isn't as important, so we allow other factors (such as character choice for Planeswalkers in *War of the Spark*) to dictate our decisions.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/uybwwiXwjA.jpg)
+![](https://i.ormos.uk/cf/69/cf69ed0dd9a19a161d361264883fe0b36b73e0813cebbeaedf62e57a631f6ba1.jpg)
 
 Yes, you are. Three named Planeswalkers (aka ones that have previously had a card) died in *War of the Spark*. To avoid spoiling the story for readers who don't want to know, you'll have to click below to learn who died.
 
@@ -229,37 +229,43 @@ Gideon Jura, Domri Rade, and Dack Fayden all died in *War of the Spark*.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/eBPjHNXG0a.jpg)
+![](https://i.ormos.uk/77/be/77be3c197f0549c3f7939fa5f3ae4cedcb14d033dc346a31e280068907d2f3c7.jpg)
 
 When Doug first proposed the Bolas Arc many, many years ago, the story, culminating in a giant Planeswalker war, was a part of it—so from the very beginning. My first response, incidentally, was, "That sounds like a cool story, but I don't know how we make a set out of it."
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/aypCLUAYCM.jpg)
+![](https://i.ormos.uk/c6/17/c617b9455337a491e1e68b5ac386141ecf287ae56674f8a3f8852714ddb0c0c3.jpg)
 
 That would have conveyed that the two sides were just mirrors of each other, and that's not at all how we wanted to set up the conflict. Also, we wanted to limit amass to certain colors (blue, black, and red), which attaching it to Bolas's Dreadhorde army allowed us to do.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/uDZeyplobE.jpg)
+![](https://i.ormos.uk/c4/cf/c4cfdd7c11a387c5e40021dcf1124ebe35835cea06f3964c315ea69bd178792e.jpg)
 
 Ever since we had to ban a bunch of cards from *Kaladesh* block, we realized we had to rethink how we design artifacts. The option was to stop pushing them for Constructed or start incorporating colored mana. We chose the latter as artifacts are popular and flavorful. Many artifacts already push creatively toward a certain color, so the adoption of colored mana when needed didn't feel like too much of a sacrifice. In other words, we knew going into *War of the Spark* that we'd have some colored artifacts.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/HJyT1vNhcW.jpg)
+![](https://i.ormos.uk/fd/9d/fd9dcee24b7e57d62ffedbbe9a52d84ba2eebfed126697a7a437bed1b5abe9f6.jpg)
 
 Vision Design decided that we'd include them in the set. When we handed off the file to Set Design, all the rares and mythic rares had a static or triggered ability. The uncommons, at the time (to lessen complexity), all had one ability, either a negative-loyalty ability or a static/triggered ability. Set Design made the decision to make every uncommon both have a static/triggered ability and a negative-loyalty ability as they felt it helped them feel more planeswalker-ish. It was decided that the uncommon planeswalkers just being a bit more complex was acceptable as it was so key to the theme of the set.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/7I7M8fByhx.jpg)
+![](https://i.ormos.uk/1f/31/1f31f24effde63e71301639a0495914e4d994f64681252bf37d7430b0fd84a3b.jpg)
 
 It's a tool in our toolbox available to future design teams. The plan is for planeswalkers to be mythic rare by default, but if a design team feels that a rare (or uncommon) planeswalker would serve the set, they have access to it.
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/b9mVflkXUC.ong%29%3C/p%3E%0A%0A%3Cem%3EWar%20of%20the%20Spark%3C/em%3E%20is%20the%20end%20of%20the%20Bolas%20Arc.%20%3Cem%3EMagic%3C/em%3E%20has%20an%20ongoing%20narrative%20story,%20so%20elements%20of%20things%20that%20happened%20in%20the%20past%20will%20matter%20in%20the%20future,%20but%20October%27s%20set%20has%20a%20story%20that%20has%20nothing%20directly%20to%20do%20with%20Bolas%20or%20the%20Gatewatch.%3C/p%3E%0A%0A%3Chr%20/%3E%0A%0A%3Cp%20class=)![](https://media.wizards.com/2019/images/daily/ImkHNo9NhR.jpg)
+![](https://i.ormos.uk/c1/c6/c1c6629914a3ccd2cc5719ab0f6414806342680157c55d847a67dd9f666a6ccd.jpg)
+
+*War of the Spark* is the end of the Bolas Arc. *Magic* has an ongoing narrative story, so elements of things that happened in the past will matter in the future, but October's set has a story that has nothing directly to do with Bolas or the Gatewatch.
+
+* * *
+
+![](https://i.ormos.uk/40/9c/409c6c235969cdd575085e4e86d91b0a6e5f1e5fdf3559b67725335a625dda21.jpg)
 
 Next up is *Modern Horizons*, which is a different kind of set than *War of the Spark*, but should generate a similar level of excitement. One of our new hire's first day was the *Modern Horizons* slide show, and with a giant smile on their face after seeing it, their response to me was, "How in the world did you get that set made?" *Core Set 2020* takes what the players liked about *Core Set 2019*, ups the excitement level, and adds some things you all might not expect. Finally (well for booster products), is "Archery" (that's a codename), the fall set that I've been trying to get made for over a decade. I smile every time I think about it. And I believe you all will as well once you've seen it. So, fear not, we're not resting on our laurels. 2019 is going to be an amazing year for *Magic*.
 

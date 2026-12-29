@@ -435,6 +435,6 @@ Sometimes the aspiring mage would listen politely, sometimes intently. Occasiona
 
 And Feldon, the ancient wizard, seemed to be content.
 
-![](http://media.wizards.com/2014/images/daily/juhsyus8ek_cardart.jpg)
+![](https://i.ormos.uk/c1/0a/c10a4245b5f0a838744a36ec45ab1176f6287aedd182905390a970a14577742c.jpg)
 
 Feldon of the Third Path | Art by [Chase Stone](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Chase%20Stone%22%5D)

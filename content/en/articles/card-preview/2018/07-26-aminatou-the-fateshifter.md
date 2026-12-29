@@ -95,7 +95,7 @@ Her magic is expressed through intangible moths. When one of her wisps of power 
 
 Aminatou's home plane is a mystery, mostly because she herself refuses to talk about it; she does not find the past nearly as interesting as her possible futures. Aminatou is quite aware of her own destiny but also knows it isn't time to enact it right now, so she wanders in search of new destinies to play with and forces to study in the meantime.
 
-![Aminatou, The Fateshifter](https://media.wizards.com/2018/images/daily/c4rd4r7_Nm0eieROxy.jpg)
+![Aminatou, The Fateshifter](https://i.ormos.uk/ae/0e/ae0ebd95220d80a75ed428badab7bab1afb8f3c5e05d59274ec464a18aa7b827.jpg)
 
 Aminatou, the Fateshifter | Art by: [Seb McKinnon](https://web.archive.org/web/20180726000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BSeb%5D+%5BMcKinnon%5D)
 

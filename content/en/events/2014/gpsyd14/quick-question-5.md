@@ -54,18 +54,18 @@ render_recovery: []
 ---
  **What color combination do you prefer to draft in *Magic 2015*?** 
 
-![](http://media.wizards.com/2014/events/gpsyd14/02_QQ_OliverOks.jpg)
+![](https://i.ormos.uk/34/84/34846073911a0d1ea13aa1d706b1c792c5d6a163ee2e2b20a0513af205adeb7d.jpg)
 
  ***Oliver Oks:** "B/R. I like aggro and [Forge Devil](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forge+Devil) is still underrated."* 
 
-![](http://media.wizards.com/2014/events/gpsyd14/02_QQ_JohnPaulKelly.jpg)
+![](https://i.ormos.uk/60/07/600738f8184cc35234051fcb9d16878063936eda86284641b0f17df0df31fcc8.jpg)
 
  ***John-Paul Kelly:** "W/B. I like how it plays, and white is a deep color."* 
 
   
   
 
-![](http://media.wizards.com/2014/events/gpsyd14/02_QQ_HuangHaoShan.jpg)
+![](https://i.ormos.uk/5d/be/5dbeedb9e428ca58fdaabc6835189bdec2161c6c8cf9d6eedf8a947c6893d44b.jpg)
 
  ***Huang Hao-Shan:** "R/W or B/R if I don't draft [Triplicate Spirits](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triplicate+Spirits)."* 
 
@@ -80,7 +80,7 @@ render_recovery: []
 
  ***Maitland Cameron:** "B/G. I'm looking to play [Undergrowth Scavenger](https://web.archive.org/web/20140823000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undergrowth+Scavenger)s."* 
 
-![](http://media.wizards.com/2014/events/gpsyd14/02_QQ_PattyRobertson.jpg)
+![](https://i.ormos.uk/41/15/411506373ece19d021656dbdd52ed19fdbff3c59ad246df8decb107066e7f33f.jpg)
 
  ***Patty Robertson:** "G/W or U/R."* 
 

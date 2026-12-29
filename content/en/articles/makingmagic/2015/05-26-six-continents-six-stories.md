@@ -94,7 +94,7 @@ When I say Darwin was sick, I'm not talking about some sneezing or excess coughi
 
 At some point during the first format, Darwin turns to me and says, "Are we allowed to take breaks during play?" I asked him what he meant by that and he said, "I think I have to throw up." I sent him off to the bathroom. Darwin would repeatedly excuse himself, but he would always return focused on playing. The finals went to the fifth format and Darwin, through sheer force of will, managed to win three of the five formats to win the event. Darwin handed me his card (what would go on to become [Avalanche Riders](https://web.archive.org/web/20150526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avalanche+Riders)) that he wanted for his prize and then went straight to bed, where I think he slept until he had to get up the next day to fly home.
 
-![](http://media.wizards.com/2015/images/daily/cardart_AvalancheRider.jpg)
+![](https://i.ormos.uk/2b/40/2b40623658c1480aa7294a0f13d05734255645c2bd095f9c2ca1c3a0aff5c723.jpg)
 
 [Avalanche Rider](https://web.archive.org/web/20150526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=12418) | Art by [Edward P. Beard, Jr.](https://web.archive.org/web/20150526000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Edward+P.+Beard%2c+Jr.%22%5d)
 
@@ -104,7 +104,7 @@ At some point during the first format, Darwin turns to me and says, "Are we allo
 
 The second story of a sick player playing in a finals, interestingly, also includes Darwin Kastle although this time he wasn't the one that was sick. Instead, that honor belonged to another future Hall-of-Famer, Rob Dougherty. The event was Pro Tour Washington, DC—the very first team Pro Tour. Dougherty, along with Kastle and yet another future Hall-of-Famer, Dave Humpherys, made up Team Your Move Games. The team was named after the game store owned by Dougherty, where all three played. The three faced off in the finals against Team Game Empire, made up of three Americans: Kurt Burgner, former World Champion Brian Selden, and future Hall of Famer Alan Comer.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Recycle.jpg)
+![](https://i.ormos.uk/12/55/12555691bbb4b820c9e8cd2b3f23f4398c9ea2b4bc3bf9ce36407795d51f5eed.jpg)
 
 [Recycle](https://web.archive.org/web/20150526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recycle) | Art by [Phil Foglio](https://web.archive.org/web/20150526000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Phil%20Foglio%22%5d)
 
@@ -212,7 +212,7 @@ The very first Pro Tour held in Europe was Pro Tour Paris, the event Mike Long w
 
 The reason this match was interesting is that both Long and Gordon had very shady reputations, and many players enjoyed speculating which of the two was the shadiest. Sometimes you have two heroes face off against one another, and sometimes you have two villains. This was clearly the latter. Players loved rooting against the villains, so we often put them on-camera. Having two villains play each other, though, created a sweet tension as players had to figure out who to root for.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BorosBattleshaper.jpg)
+![](https://i.ormos.uk/aa/0b/aa0b492d25b011f1be9277f9dd2d91d8e08fc36a69d2bcd7a4aba067646e3821.jpg)
 
 [Boros Battleshaper](https://web.archive.org/web/20150526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Battleshaper) | Art by [Zoltan Boros](https://web.archive.org/web/20150526000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zoltan+Boros%22%5d)
 

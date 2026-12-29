@@ -106,13 +106,13 @@ The Prerelease weekend for *Journey into Nyx* has come and gone, and by the time
 
 Basically, the next two weeks are all about the upcoming Pro Tour—learning all the card names and their elusive pronunciations, understanding the implications of the new cards on the existing Block Constructed metagame, and sorting out the shifting and evolving rosters of the major teams preparing for the event. But the easy part of preparing for the Pro Tour is getting as much draft practice in as possible between now and then. After all, the first three rounds of the Pro Tour will feature the new draft format.
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/twtw_wk17_297_packs.jpg) 
+![](https://i.ormos.uk/e7/4d/e74d85c7210a4dc29f07d6436774d1244dc2b30ec946eb31b2c51880e20394cc.jpg)
 
   
 
 I also have a PTQ coming on May 10 in New York and would like to be ready if I somehow make it to the Top 8. But more practically, I want to also have as much practice for the coverage team drafts that will commence Wednesday before the PT and carry on pretty much every evening thereafter. As of this writing, I am very much in the black on the draft ledger, with a 3–0 in my first full-block eight-person draft, that we ran with packs we won at the Prerelease. My love for one-drop heroic creatures is no secret—I am approaching 100 Favored Hoplites on **Magic Online**—and I have had my eye on Satyr Hoplite since the moment it appeared in the [Card Image Gallery](https://web.archive.org/web/20140429094044/https://www.wizards.com/Magic/tcg/article.aspx?x=mtg/tcg/journeyintonyx/cig). 
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/twtw_wk17_297_deck.jpg) 
+![](https://i.ormos.uk/16/b2/16b231bc56e441c652f147eb1583995e8b8409c379d6af288d4e9bef57ba082f.jpg)
 
   
 
@@ -164,19 +164,19 @@ Leading the Rookie race is Pro Tour *Born of the Gods* 9th-place finisher Jaren 
 
 It is that time again. We look back at the past month of results, nominate several players for the title of Player of the Month, and you vote on Twitter using the hashtag [#MTGPoM](https://twitter.com/hashtag/mtgpom) to tell me who you think should win the honor. With a Prerelease weekend to close out the month, there were only a smattering of events to factor in. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/twtw_wk17_297_berni.jpg) 
+![](https://i.ormos.uk/1b/9b/1b9b65b0c9e35e9707f82f9b71de88260c193de462808268bcdc5e701700a70c.jpg)
 
   
 
 Twenty-eight-year-old Austin, Texas, consultant Robert Berni took down the field at [Grand Prix Phoenix](/en/events/2014/gpphx14/bernis-devotion-pays-off-in-phoenix) with his Mono-Black Standard deck that featured the usual suspects of Pack Rat, Thoughtseize, and Underworld Connections. Berni defeated GP San Diego Champion Nathan Holiday to earn the first GP title of his career, which had previously seen him Top 8 GP Kansas City. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/twtw_wk17_297_kasuga.jpg) 
+![](https://i.ormos.uk/35/bc/35bcddbbef2ff26218ab1d45b710c7f88b771d00daa7518dbe293d4bf95a041d.jpg)
 
   
 
 Twenty-five-year-old Ryousuke Kasuga is a care worker from Chiba, but at [Grand Prix Nagoya](/en/events/2014/gpnag14/kasuga-drops-the-hammer-in-nagoya) he was the antithesis of a caring **Magic** player, as his Top 8 deck was stocked with removal spells (although it did feature a pair of Pharika's Cures), including the board-sweeping Anger of the Gods. People have talked about how black was underdrafted in *Born of the Gods*/*Theros* Draft and Kasuga was happy to exploit that in all three of his drafts on Sunday. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/twtw_wk17_297_skarren.jpg) 
+![](https://i.ormos.uk/7e/f7/7ef7b26ab6ec66c1adb91f0783e2fd4991aa27ba20fcd20b083723eeec6e39ce.jpg)
 
   
 
@@ -190,14 +190,14 @@ It is a three-horse race. Get yourself to Twitter and let me know which one you 
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/JOU/EN_JOU_ArticleFooter_Launch_Details_Static.png)](https://web.archive.org/web/20140502000000/http://www.wizards.com/Promo/HerosPath/Default.aspx) [![](http://media.wizards.com/images/magic/daily/footers/JOU/EN_JOU_ArticleFooter_Launch_BottomButton_ComingSoon_Static.png)](https://web.archive.org/web/20140427050043/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/journeyintonyx) 
+[![](https://i.ormos.uk/d8/0a/d80a2d6ad0add8ee5fa0a5d97a42cfc001f9aed6ce4e5986cb34bb1d593f1790.png)](https://web.archive.org/web/20140502000000/http://www.wizards.com/Promo/HerosPath/Default.aspx) [![](https://i.ormos.uk/8d/a5/8da560d924d3e9249bf92fd0eb18ead684673e99ee09b37849b09477ec56991b.png)](https://web.archive.org/web/20140427050043/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/journeyintonyx)
 
   
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

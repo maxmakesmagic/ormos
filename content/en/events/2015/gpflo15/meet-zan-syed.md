@@ -58,7 +58,7 @@ After a long interview, I can now confirm that Zan Syed is one of the most compe
 
 You should be able to guess how that story unfolded. We wouldn't have this conversation if he hadn't reached his goal. To be more precise, he sneaked into the Top 8 at Grand Prix Miami back in March and qualified for the Pro Tour. I asked him whether he really would have given up on *Magic* if he had ended up in ninth place and when he answered he was dead serious and said: "Yes, absolutely."
 
-![](http://media.wizards.com/2015/events/gpflo15/mzs_1.jpg)
+![](https://i.ormos.uk/a3/72/a3720771f195ee42644b3215fda2c4c91468fb08be6dd5ba38fe4b198f9cff7c.jpg)
 
 He had come close before. He told me about another Grand Prix where he lost to Patrick Chapin in a win-and-in scenario in the last round. Despite falling short of his own expectations, he had fond memories of the match. After all, he was able to ask one of the greats of the game a question that was pretty high on his mind; whether there was something wrong with his approach.
 
@@ -80,7 +80,7 @@ In fact, he had quite a few positive things to say about Europe in general and t
 
 Prior to the finals in Paris, Syed asked our very own Richard Hagon to help him find a team for this weekend's event. Marijn Lybaert answered the call and hooked him up with Branco Neirynck and Joseph Sclauzero. Neirynck's a former Belgian National Champion who came back to the game after a break, now more motivated than ever. Sclauzero on the other hand only started playing at the highest level in January at Grand Prix Manila, but his professional career started with a bang; he took down Hall of Famer Makihito Mihara in the semifinals and Tzu Ching Kuo in the finals to walk away with the title.
 
-![](http://media.wizards.com/2015/events/gpflo15/mzs_2.jpg)  
+![](https://i.ormos.uk/04/43/044320916a9887e9272e245f45da9a982e2338173291ea6f1a3258fee74f4512.jpg)\
 *Left to right: Joseph Sclauzero, Branco Neirynck, Zan Syed* 
 
 Syed only had good things to say about his teammates: "They are great; they are extremely nice guys. They want to play *Magic* as much as I do."

@@ -120,7 +120,7 @@ My favorite game example of the separation of game and toy is *Minecraft*. For t
 
 In survival mode, monsters come out, mostly at night, and try to kill you. Your goal is to stay alive while you slowly build up your resources, which in turn help you create items (things like weapons and shelter) that help you stave off the monsters and survive. In creative mode, the monsters can't harm you (and you can even just turn them off). You have access to whatever substances you need to allow you to build whatever creation you can come up with.
 
-![](https://media.wizards.com/2018/images/daily/cardart_M15_Aggressive-Mining.jpg)
+![](https://i.ormos.uk/d6/6e/d66e43d3de6e1362dd2208fc13385476483034d37dede4f3acb49b5f9930647a.jpg)
 
 [Aggressive Mining](https://web.archive.org/web/20180604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aggressive+Mining) | Art by: [Franz Vohwinkel](https://web.archive.org/web/20180604000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BFranz%5D+%5BVohwinkel%5D)
 
@@ -146,7 +146,7 @@ My favorite example of the separation of a game and an event is the difference b
 
 When kids play, before they've learned the limitations of Tic-tac-toe, it's definitely a game. They're making decisions that affect the outcome. They have total agency. Interestingly, when two adults who both know the limitations play, it turns into an event. You don't know exactly how the game will start because there are nine opening moves, but very quickly the responses become preordained. There's no surprise, and no decision you make is going to change the fact that it's going to end in a "cat's game" (Tic-tac-toe lingo for a tie). This means that something can be a game for one person while not being a game for another person. It comes down to the agency of the person playing.
 
-![](https://media.wizards.com/2018/images/daily/cardart_M13_Wild-Guess.jpg)
+![](https://i.ormos.uk/fe/03/fe0364aca53fbecf391f575627db8b14499107aa78eed6aa1ea3e691577f68b3.jpg)
 
 [Wild Guess](https://web.archive.org/web/20180604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Guess) | Art by: [Lucas Graciano](https://web.archive.org/web/20180604000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BLucas%5D+%5BGraciano%5D)
 
@@ -176,7 +176,7 @@ Puzzles are a tricky category. Not all puzzles are games because they lack agenc
 
 A good example of a game that has a puzzle component while still being a game is the video game *Scribblenauts*. In the game, you're given objectives to meet and then given the ability to create any item you can come up with. The first challenge, for instance, is to get a starite (basically a star that's the item you're always trying to get) out of a tree. You can make a ladder and climb up the tree. You can make wings and fly up to the starite. You can make a chainsaw and chop down the tree. It's a puzzle, but it's dynamic, meaning that there's no one singular solution but rather a series of solutions based upon all the various possible actions. This makes it a puzzle *and* a game.
 
-![](https://media.wizards.com/2018/images/daily/cardart_SOI_Pieces-of-the-Puzzle.jpg)
+![](https://i.ormos.uk/cf/9f/cf9ffe55bfe5c4f1b36d719ca69dfb03396a9626169660d523d022a2ee15129f.jpg)
 
 [Pieces of the Puzzle](https://web.archive.org/web/20180604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pieces+of+the+Puzzle) | Art by: [Magali Villeneuve](https://web.archive.org/web/20180604000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BMagali%5D+%5BVilleneuve%5D)
 

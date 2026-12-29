@@ -69,19 +69,19 @@ Without further ado . . .
 
 First up, we've got the booster packaging. *Rivals* has five different booster images, four for the various factions and one for another denizen of the plane.
 
-![](https://media.wizards.com/2017/images/daily/oJUEtsuahh.png)
+![](https://i.ormos.uk/70/c5/70c591704db2dbd400dd549de73bb4ceb2b55d3cfd819a5fcfefbf619c6c1b3d.png)
 
 Yes, that Pirate is indeed Angrath.
 
 Also, here are the bundle and booster box images. Because I care.
 
-![](https://media.wizards.com/2017/images/daily/SMOHpEzUFq.png)
+![](https://i.ormos.uk/62/a6/62a611c8803e8b8f2c6f9de80b8141721cf83128de3ead164046a036ae476fe9.png)
 
-![](https://media.wizards.com/2017/images/daily/U0jEbWwalW.png)
+![](https://i.ormos.uk/59/d3/59d35568d512b5fcb469e908d42e28d84735d0d44d579a912c3d967dcf89e2ed.png)
 
 Next up, you might have already seen these, but [Polygon](https://www.polygon.com/2017/12/5/16738902/magic-the-gatherings-rivals-of-ixalan-exclusive-new-cards-art) showed off the Planeswalker Deck face and exclusive cards last week. We'll show them off here as well, just for the sake of completeness.
 
-![](https://media.wizards.com/2017/images/daily/56mL211GBN.png)![](https://media.wizards.com/2017/images/daily/8xPGwRsnAh.png)
+![](https://i.ormos.uk/9d/5a/9d5ac6470ce32949522a1ddf8a4f95add1a0d2129bc4c266fd1d383be8bfb8a1.png)![](https://i.ormos.uk/e3/83/e383f92e37f507624b9054871b759e13908bd0485a9ba9c7d13b8f57c7d346e9.png)
 
 ![](https://media.wizards.com/2017/images/daily/en_8rP9a4JUtG.png)![](https://i.ormos.uk/79/d4/79d49886fb1101ec6d7066c65b5f5010e0996280ed7f74217df7328fede13fa8.png)![](https://media.wizards.com/2017/images/daily/en_mHI83N0dy9.png)
 

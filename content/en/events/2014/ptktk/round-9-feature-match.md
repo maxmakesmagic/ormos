@@ -60,7 +60,7 @@ Both players fronted up to a playoff at the following Pro Tour in Paris at the s
 
 No doubt until they each saw the pairings for Round 9 here in Honolulu and exclaimed "You!" in villain-like outrage.
 
-![](http://media.wizards.com/2014/events/ptktk/r9_matignonnelson.jpg)
+![](https://i.ormos.uk/46/3a/463a13ba4b949fcb2c309d37f70e26c4aa7143d012f5ecbf4ba91264217e44d1.jpg)
 
 *Guillaume Matignon and Brad Nelson are practically the dictionary definition of "frenemies".*
 
@@ -97,7 +97,7 @@ Nelson untapped and silently considered his play. The [Pine Walker](https://web.
 
 Unsurprisingly, Matignon elected to play in Game 2, and was the first to attack with a morph with 5 mana at his disposal. To make matters worse, Nelson failed to find a fifth mana for several turns, while Matignon turned over back to back [Mystic of the Hidden Way](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+of+the+Hidden+Way) to put Nelson on a very serious clock.
 
-![](http://media.wizards.com/2014/events/ptktk/r9_nelson.jpg)
+![](https://i.ormos.uk/2b/4b/2b4b2cd57ddbd0b2a997a6c6dadeb7f25b89fe74243d734253c908d2423fd397.jpg)
 
 *Brad Nelson, flippin' morphs and taking names.*
 
@@ -117,7 +117,7 @@ Matignon played a sixth land and attacked with his Student and his remaining mor
 
 Nelson played a sixth land and brooded over his options. He attacked with his Captain for 4 to put Matignon to 16, before playing a [Riverwheel Aerialists](https://web.archive.org/web/20141011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riverwheel+Aerialists). Matignon quickly attacked back with both the 4/3 Weaponmaster and the 1/3 Student. Nelson pushed the 0/6 Savants in front of the 4/3 and his 4/5 Aerialists in front of the 1/3. Caressing his scalp, Matignon pondered things.
 
-![](http://media.wizards.com/2014/events/ptktk/r9_matignon.jpg)
+![](https://i.ormos.uk/21/2a/212a23e1ff99d27d8806938554c3225faec3abd20dad3e85657df422ef001ee6.jpg)
 
 *Guillaume Matignon agonized over his options.*
 

@@ -69,7 +69,7 @@ Just outside that window stood the Supreme Court and the Library of Congress, b
 
 There's plenty to catch one's eye, but it was the window that stood out to Boebinger. The sun streaming through in a dazzling array of colors, the careful design filtering Avacyn's light to those within. It was the stained glass of *Shadows over Innistrad* that Boebinger had discovered at the center of the Labyrinth.
 
-![Relentless Dead](http://media.wizards.com/2017/images/daily/cardart_SOI_Relentless-Dead.jpg)
+![Relentless Dead](https://i.ormos.uk/9c/91/9c91185a994cedd710ee3182348ff1aed1c76d88f69804c68cbe86a00c01f32c.jpg)
 
 [Relentless Dead](https://web.archive.org/web/20170124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relentless+Dead) | Art by [Ryan Yee](https://web.archive.org/web/20170124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&artist=%5b%22Ryan+Yee%22%5d)
 
@@ -85,29 +85,29 @@ You can thank store owner Kathleen Donahue and manager Alex Smith for that. Smit
 
 That culminated in the *Kaladesh* event, where Smith went above and beyond to truly immerse players in the [Inventors' Fair](https://web.archive.org/web/20170124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inventors%27+Fair). That meant hand-painted decorations for tables. It meant homemade consulate pins for players.
 
-![Consulate pins were a hit among inventors at the Kaladesh Prerelease.](http://media.wizards.com/2017/images/daily/FEAT20160123_Pin.jpg)
+![Consulate pins were a hit among inventors at the Kaladesh Prerelease.](https://i.ormos.uk/0b/96/0b96141e58acc3b4b5411a9e9e1f0d02829056a68fdc0be33958e6b09e25e8ff.jpg)
 
 *Consulate pins were a hit among inventors at the* Kaladesh *Prerelease.*
 
 It meant an achievements list for inventors making their way into Kaladesh. It meant Kaladeshi battleships and Thopters buzzing overheard.
 
-![Consulate skyships buzzed overhead throughout the Prerelease.](http://media.wizards.com/2017/images/daily/FEAT20160123_Wall.jpg)
+![Consulate skyships buzzed overhead throughout the Prerelease.](https://i.ormos.uk/59/12/591210e7f711d4a6a25a8ee9ad31ae22091265cf8b9b5e0596d378cf21b76220.jpg)
 
 *Consulate skyships buzzed overhead throughout the Prerelease.*
 
 It meant using gears rather than dice to represent counters—a rather flavorful way to send creatures into battle.
 
-![Nothing says \"My creatures have a bunch of bonuses\" quite like a stack of gears.](http://media.wizards.com/2017/images/daily/FEAT20160123_Gears.jpg)
+![Nothing says \"My creatures have a bunch of bonuses\" quite like a stack of gears.](https://i.ormos.uk/eb/90/eb90cbc8953326e535b5e94156862b2a40043b99b055ae02e4d11c8020cd113b.jpg)
 
 *Nothing says "My creatures have a bunch of bonuses" quite like a stack of gears.*
 
 It meant filling an "[Aetherflux Reservoir](https://web.archive.org/web/20170124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherflux+Reservoir)" with acrylic ice rocks—an ingenious way to solve the problem of the set arriving without energy counters.
 
-![Players dipped into the Aetherflux Reservoir whenever they needed some energy.](http://media.wizards.com/2017/images/daily/FEAT20160123_Reservoir.jpg)
+![Players dipped into the Aetherflux Reservoir whenever they needed some energy.](https://i.ormos.uk/53/ef/53efdfcdbeca1fe8ee5198c0433570457c99d4916722cbcc74bedecba7df98ff.jpg)
 
 *Players dipped into the [Aetherflux Reservoir](https://web.archive.org/web/20170124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherflux+Reservoir) whenever they needed some energy.*
 
-![Remember: always use aether responsibly.](http://media.wizards.com/2017/images/daily/FEAT20160123_Eyes.jpg)
+![Remember: always use aether responsibly.](https://i.ormos.uk/90/ca/90ca1bee5e7aa90dcf7c3bcbc099547dc79c41f31b63c52bfeec974795e6ea18.jpg)
 
 *Remember: always use aether responsibly.*
 
@@ -123,4 +123,4 @@ And that community has repaid Labyrinth over and over again. The store recently 
 
 "At Labyrinth, they foster the right community. In an era where people can just play online without having to interact socially, it's nice to not feel any of that negative pressure at the store; it's a place I actively want to go to. When people talk about supporting your local game store, places like Labyrinth are why."
 
-![](http://media.wizards.com/2017/images/daily/FEAT20160123_Prerelease.jpg)
+![](https://i.ormos.uk/70/5f/705f6558d522f093a9ffd87ea4995829d868adcbcb11064110b94d274aed2c25.jpg)

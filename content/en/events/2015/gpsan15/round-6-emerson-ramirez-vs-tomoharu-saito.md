@@ -60,7 +60,7 @@ Ramirez was off to a flying start, with a [Subterranean Scout](https://web.archi
 
 Saito summoned a [Ghirapur Gearcrafter](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghirapur+Gearcrafter), planning on shutting the Wingmare down. Ramirez assessed the speed of his assault and decided to use a [Suppression Bonds](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suppression+Bonds) on the token, continuing the air raids.
 
-![](http://media.wizards.com/2015/events/gpsan15/GPSantiago15_Day1_R6_FM_Ramirez_v_Saito2.jpg)  
+![](https://i.ormos.uk/c2/35/c235fd260d719e9f16bbd31d6c72b31f994117abb04db49982fcdae019ece905.jpg)\
 *Emerson Ramirez pummelled Tomoharu Saito in Game 1*
 
 While Saito managed to stabilise the ground forces, Ramirez continued to pummel him in the air. Eventually an [Infectious Bloodlust](https://web.archive.org/web/20150829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infectious+Bloodlust) on the winged horse forced the concession from Saito.
@@ -85,7 +85,7 @@ Over the next few turns the [Volcanic Rambler](https://web.archive.org/web/20150
 
 Ramirez 1 - Saito 1
 
-![](http://media.wizards.com/2015/events/gpsan15/GPSantiago15_Day1_R6_FM_Ramirez_v_Saito1.jpg)  
+![](https://i.ormos.uk/c0/1b/c01b6b635c55f0afc9e841f79949be26744461724861a32c09cd0c82b36f773c.jpg)\
 *Tomoharu Saito and Emerson Ramirez battle it out.*
 
 **Game 3**

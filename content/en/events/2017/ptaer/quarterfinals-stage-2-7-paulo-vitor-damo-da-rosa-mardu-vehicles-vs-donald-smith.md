@@ -72,7 +72,7 @@ Both players brought versions of Mardu Vehicles, the deck of choice for many of 
 
 With the build of Mardu Vehicles shaken up by the banning of [Smuggler's Copter](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smuggler%27s+Copter) and the introduction of the powerful [Heart of Kiran](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran) in *Aether Revolt*, the player's lists varied by a handful of cards. Smith's had a slightly more aggressive bent, with two copies of [Bomat Courier](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomat+Courier), but also three copies of [Aethersphere Harvester](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethersphere+Harvester), good for swinging a race in his favor. Damo da Rosa's deck ditched the Couriers for two additional copies of [Gideon, Ally of Zendikar](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar), an incredibly powerful card that's also double the mana cost of most other cards in the deck. 
 
-![](http://media.wizards.com/2017/events/ptaer/qf_pv_smith.jpg)  
+![](https://i.ormos.uk/61/92/6192839eede1b5d09557b83ec4d08f7f27e3c1ce0c95fc1100d2ee607319fe4a.jpg)\
 *Sporting an experience range of a decade apart, Paulo Vitor Damo da Rosa faced off against relative newcomer Donald Smith, a player who has made a name for himself among the players for his consistent performance at Pro Tours that culminated in his first Top 8.* 
 
 # The Games
@@ -101,7 +101,7 @@ As the players shuffled for Game 2, they chatted about testing teams and prepara
 
 Ready for the second game, the players drew their opening hands. Damo da Rosa took a mulligan, but got a six-card hand he was satisfied keeping.
 
-![](http://media.wizards.com/2017/events/ptaer/qf_pv2.jpg)  
+![](https://i.ormos.uk/2d/7c/2d7c592814f058fd4b49f0582c75a1542f055aa6528c5f791f7e59601c3847db.jpg)\
 *Damo da Rosa might be known as a fierce competitor, but he's one of the warmest faces on the Pro Tour.* 
 
 The game started with dueling [Toolcraft Exemplar](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toolcraft+Exemplar)s, but Damo da Rosa's was joined by a [Heart of Kiran](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran) on turn two, making it a 3/2 on the attack.
@@ -124,7 +124,7 @@ On turn two, Damo da Rosa casts a [Heart of Kiran](https://web.archive.org/web/2
 
 When Smith attacked with his [Scrapheap Scrounger](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger), offering a trade for the [Veteran Motorist](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Motorist), Damo da Rosa accepted.
 
-![](http://media.wizards.com/2017/events/ptaer/qf_smith.jpg)  
+![](https://i.ormos.uk/5b/87/5b8775e382875d7b280e97ce97d268887d6f922cb360160a8a79fa49298ba154.jpg)\
 *Smith is proving himself to be a new, dominant force on the Pro Tour.* 
 
 "Sure!" Smith said, sounding certain that he'd gotten the better end of the deal.

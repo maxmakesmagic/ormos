@@ -72,9 +72,9 @@ render_recovery:
 
 This week is something special. I've been given the go-ahead to share the first sneak peek at *Unfinity*, the fourth *Un-* set, coming October 7, 2022.
 
-![Unfinity logo](https://media.wizards.com/2021/images/daily/1jEtGxz71W.jpg)
+![Unfinity logo](https://i.ormos.uk/a0/c0/a0c0c9ecff49792aece032f9990651f111cf716e6c1f016107d940f64889ef10.jpg)
 
-![Unfinity set symbol](https://media.wizards.com/2022/images/daily/aIUP2g0UgEm_500x_6.png)
+![Unfinity set symbol](https://i.ormos.uk/ef/1c/ef1c0dda2bce7edd7c0d03018f51ddbc96b87a73f946f1489a1195d188ec643b.png)
 
 I'm going to talk a little about how it initially came together, discuss a cool aspect of the product, and show off a whole bunch of preview cards. I hope that encourages you to keep reading. I should note as this is an early preview, I'm not going to be introducing any of the new named mechanics from the set today. That will happen during the preview right before release.
 
@@ -82,7 +82,7 @@ Our story starts in mid-2018. *Unstable* had come out in December of 2017 to muc
 
 One of the things I enjoy doing with *Un-* sets is exploring design space that has proven successful in traditional *Magic* sets. For example, *Unstable* was a faction set where you take some combination of colors (in this case, the ally combinations) and give each faction its own unique creative and mechanical identity. I had a clear idea what I wanted to do with the fourth *Un-* set. I wanted to create a top-down set. For those unfamiliar with the term, a top-down set refers to a design where you start with the flavor and build the mechanical structure around that flavor. (For more on top-down design, [click here](/en/articles/makingmagic/2003/06-09-top-down-and-goal).) *Innistrad*, *Theros*, and *Throne of Eldraine* are all examples of top-down sets. The big question: what top-down idea should we use?
 
-![Unfinity key art](https://media.wizards.com/2021/images/daily/1jEtGxz71W_2.png)
+![Unfinity key art](https://i.ormos.uk/8d/2c/8d2c4fc18fa7fa66815bd66de7387eb6576c8d2acfdec1b6fd35d7169e921e12.png)
 
 As is always the case for an *Un-* set, I wasn't interested in doing something that a traditional *Magic* set would do. I wanted to find a top-down theme that would allow us to explore things we normally wouldn't. Dawn Murin had been the art director for *Unstable*, and she'd been amazing, so it was clear to everyone that she'd be the art director for *Unfinity*. She and I talked for about a month sharing different ideas.
 
@@ -90,7 +90,7 @@ The thing I was most passionate about was an idea I'd been thinking about for ye
 
 As we started doing design, it quickly became apparent that there weren't enough circus tropes to fill a whole set, so we expanded to carnival tropes. When it was clear we still needed more, we expanded to amusement park tropes. When the dust settled, we had a giant park that fused circus, carnival, and amusement park aspects. To add in the science fiction element, we made the whole park a series of interconnected flying spaceships that could move from planet to planet, much like a traveling circus or carnival. We dubbed the park Myra the Magnificent's Intergalactic Astrotorium of Fun.
 
-![Big Top](https://media.wizards.com/2021/images/daily/6WjoS1SZl1.jpg)
+![Big Top](https://i.ormos.uk/e1/b2/e1b21ec16787843633f66b5c10dfdd533487c9e8bf7c8c10305bb0e4e396abee.jpg)
 
 The first big challenge was figuring out how we could make the set feel like science fiction but still feel like a *Magic* set. We found it was best to include components that closely identified with each category.
 
@@ -100,7 +100,7 @@ The second thing we tackled was how to lean into the humor. One of the key trait
 
 Just like a normal premier set, we had a world-building push, and Dawn did an amazing job finding artists that could tap into their sillier side to create this wonderful world we're showing off today. Dawn told me that the artists were constantly telling her how much fun they had illustrating this set.
 
-![TAPPER](https://media.wizards.com/2021/images/daily/YqoqXtU05t.jpg)
+![TAPPER](https://i.ormos.uk/fb/45/fb45d2483936a28f0467b22976030aa8e116dcff1a42c334dbf4d6aa53b440ae.jpg)
 
 We also did one other cool thing to play up the humor. Ari Zirulnik was in charge of names and flavor text, and he had a great idea for getting a team of comedy writers to do the creative work. Here's who he got:
 
@@ -114,7 +114,7 @@ Another important contributor to the world was Annie Sardelis, who did all the c
 
 The final big component of making the world capture the right feel was the design itself. I wanted this to be a top-down design, and I made sure my design team was always focused on maximizing the design to capture the flavor of the tropes. Again, some of the preview cards will show this off.
 
-![Dee Kay](https://media.wizards.com/2021/images/daily/QJ6CkznJeF.jpg)
+![Dee Kay](https://i.ormos.uk/31/36/313622379c38fb2340c2b55409707112375ca44325b570b26fc21de930256017.jpg)
 
 Two quick callouts. First, when I started exploratory design, I asked Chris Mooney (one of the three finalists for the third *Great Designer Search*) to be my strong second, and Chris was with me for the entire duration of the design (over two years). They were an invaluable part of mechanically capturing the flavor of this set. Second, early on, I went to Aaron Forsythe, my boss, and asked if I could lead this set from the beginning of design to the end (exploratory, vision, and set design), and he said I could as long as I listened to my play designers, as card balance is not my strength. Those two play designers were Donald Smith Jr. and JC Tao, and they helped me immensely in making this a fun, balanced set. I had numerous amazing design team members, and I will introduce them all when we get into the usual preview cadence.
 
@@ -163,7 +163,7 @@ Here was the most interesting part of the exercise. Over half the cards, includi
 
 *Universes Beyond* had started using the security stamp to express information about the card (normal *Magic* cards have an oval security stamp, while [*Universes Beyond* cards have a triangle](/en/articles/feature/2021/02-25-magics-voyages-to-universes-beyond)). What if we used the security stamp to indicate what silver border used to indicate? We looked at a bunch of shapes and ended up choosing this one:
 
-![Acorn Security Stamp](https://media.wizards.com/2021/images/daily/anqprYWzr1.png)
+![Acorn Security Stamp](https://i.ormos.uk/3c/b1/3cb1bc0b2e1adc727332fc19215fa4f412013a1d25a47f0a479c21619d0732f4.png)
 
 Yes, an acorn. Squirrels have long been associated with *Un-* sets, and the shape was distinct. What an acorn security stamp means is exactly what a silver border used to. This is a card not meant for tournament play and should only be used in casual formats where all the players agree to its inclusion. We have dubbed these "acorn" cards. If a card has an oval security stamp (or no security stamp at lower rarities), it's legal in Eternal formats (which includes Commander, Legacy, and Vintage). We have dubbed these "Eternal" cards. This security stamp technology would allow us to let the two different types of cards commingle in the same set.
 
@@ -199,9 +199,9 @@ While I don't have pictures today, *Unfinity* also has two planeswalker cards th
 
 But wait, the Booster Fun goodies don't stop there. One of the hallmark qualities of any *Un-* set is full-art basic lands. *Unfinity* does not disappoint. The set has a cycle of what we're calling the planetary space-ic lands, with each basic land type illustrated as a landscape of an alien world. The cards are full art, bleeding the art all the way to the edge. They show up in roughly seven out of every ten Draft Boosters (71.9% of the time, technically).
 
-![Unfinity Draft Booster display](https://media.wizards.com/2022/images/daily/aIUP2g0UgEm_500x_4.png)
+![Unfinity Draft Booster display](https://i.ormos.uk/a5/63/a563e5c7d37b2c630b8542e08312fd6d4192e090e4ebb02918b30f2e60cd2145.png)
 
-![Unfinity Collector Booster display](https://media.wizards.com/2021/images/daily/0pOOBqOiwA.png)
+![Unfinity Collector Booster display](https://i.ormos.uk/fc/df/fcdf4578ddae9f8705f5460baf5f7dca4272d1bd63115295cc00ff17c84b9120.png)
 
 Note I said Draft Boosters. That's because for the first time ever in an *Un-* set, there's a second type of booster available—a Collector Booster. Collector Boosters have become a staple for *Magic* sets, and we didn't want to leave our latest *Un-* set out of the fun. I can't get into all the cool things appearing in the *Unfinity* Collector Booster today, but I can say we worked real hard to make it something that die-hard *Un-* collectors would want to purchase.
 

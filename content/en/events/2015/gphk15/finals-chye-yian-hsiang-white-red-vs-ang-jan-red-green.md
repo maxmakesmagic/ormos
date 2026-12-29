@@ -56,7 +56,7 @@ All that separates Chye Yian Hsiang and Ang Jan from the biggest prize is a sing
 
 Without further ado, let's proceed to the most exciting match of the weekend!
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_T8_Finals_Chye_and_Ang.jpg)  
+![](https://i.ormos.uk/92/78/92782f8e3216d8bfcf030391cda5fb1dfd444fba75a46fee0e7732a5fa97084c.jpg)\
 *Ang Jan (left) and Chye Yian Hsiang (right)*
 
 # Game 1
@@ -69,7 +69,7 @@ Chye's [Prickleboar](https://web.archive.org/web/20150809000000/http://gatherer.
 
 Eventually, it was [Topan Freeblade](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Topan+Freeblade), enchanted with [Grasp of the Hieromancer](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+the+Hieromancer) and backed up with a second [Enshrouding Mist](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enshrouding+Mist), that went all the way.
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_T8_Finals_Chye.jpg)  
+![](https://i.ormos.uk/c2/bd/c2bd43ae17bbfaec19159b36b0add12fa9e35a00c44316c81fad86dec7de3f45.jpg)\
 *A lethal combination of [Topan Freeblade](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Topan+Freeblade) and [Grasp of the Hieromancer](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+the+Hieromancer) seals the deal for Chye Yian Hsiang.*
 
 **Chye Yian Hsian 1 - Ang Jan 0**
@@ -80,7 +80,7 @@ Chye once again opened with [Consul's Lieutenant](https://web.archive.org/web/20
 
 [Consul's Lieutenant](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consul%27s+Lieutenant) charged into the red zone, this time inflicting four damage, thanks to it being renowned and enchanted by [Grasp of the Hieromancer](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+the+Hieromancer). [Lightning Javelin](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Javelin) by Ang took care of that.
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_T8_Finals_Ang.jpg)  
+![](https://i.ormos.uk/56/c5/56c58b678f972d374a9cd9e271a58fb0c77dcab53127960014a623c0e6803bb7.jpg)\
 *Ang Jan attempts to race with [Embermaw Hellion](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embermaw+Hellion).*
 
 [Suppression Bonds](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suppression+Bonds) kept [Acolyte of the Inferno](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acolyte+of+the+Inferno) in check, but Chye had no solution to [Embermaw Hellion](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embermaw+Hellion) other than to race with [Prickleboar](https://web.archive.org/web/20150809000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prickleboar). With both players hovering at 5 life, any thing could tip the scales.

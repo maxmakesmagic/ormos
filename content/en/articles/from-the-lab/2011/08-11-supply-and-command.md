@@ -93,7 +93,7 @@ Hello and welcome back to the Lab. It's just another week drifting through the i
 
 Sometimes, like these non-theme weeks, the deckbuilding muse tends to show up fashionably late. It's like I'm taking her out to dinner, but she always stands me up. I'm definitely used to such behavior by now, but I always go and sit alone anyway. This time, though, she invited me to her own little dinner party. Other guests included three legendary creatures from ***Magic: The Gathering** Commander* which I haven't made use of yet: [Vish Kal, Blood Arbiter](https://web.archive.org/web/20110811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vish+Kal%2C+Blood+Arbiter); [Nin, the Pain Artist](https://web.archive.org/web/20110811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nin%2C+the+Pain+Artist); and [Kaalia of the Vast](https://web.archive.org/web/20110811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaalia+of+the+Vast).
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl155_cross.jpg)  
+![](https://i.ormos.uk/2d/1a/2d1ace696edd9d8b83c722b070ab3476d63bfa1bd47af9d55f688969054e0b03.jpg)
 
 These three legends gave me a scornful telling-off for ignoring them, each in their own way. Kaalia just yelled in my face for a while. Nin threatened to test her latest pain-measuring instrument on me. It looks like a cross between a pair of pliers and a rusty corkscrew. It scared me. I was about to promise to build around her, but for some reason I professed my love for her instead. A silly slip of the tongue. Then she used the device. On my tongue. Vish Kal seemed numb to my agony, but then again he seemed bored to undeath the whole time.
 
@@ -103,7 +103,7 @@ Shall I shut up and get to the decks? Righto.
 
 Angels and Demons and Dragons, Oh My!
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl155_kaalia.jpg)  
+![](https://i.ormos.uk/6c/97/6c973f4eccf667138005c036ea91587321a813e4eda09819e21a3ea640623811.jpg)
 
 Let's begin with [Kaalia of the Vast](https://web.archive.org/web/20110811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaalia+of+the+Vast). Sixty-card deckbuilding around the flagship legend from the "Heavenly Inferno" list was a delicious mix of straightforward face smashing and carefully selected face smashers. I knew I wanted to accelerate into Kaalia and have her attacking as soon as possible. To that end, I chose [Sphere of the Suns](https://web.archive.org/web/20110811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphere+of+the+Suns) as my two-mana rock of choice. In a three-color deck with lots of double color requirements, I'll need as much mana fixing as I can get. [Eternal Dragon](https://web.archive.org/web/20110811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Dragon) dovetailed my goals of color fixing and playing with big Dragons.
 
@@ -171,7 +171,7 @@ Picking my team of Angels, Demons, and Dragons was a long and thorough process. 
 
 Painful Pleasure
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl155_nin.jpg)  
+![](https://i.ormos.uk/bd/83/bd83cbba21d2e0f289f9b06423c91ee68849c53e8ddc82ff3928ba3a08c377c0.jpg)
 
 Next up is [Nin, the Pain Artist](https://web.archive.org/web/20110811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nin%2C+the+Pain+Artist). I've hinted in previous columns at the amount of deckbuilding potential this sadistic Vedalken Wizard has, and today's the day I actually unveil her Lab blueprint. Nin's got lots of things I admire in a **Magic** card. Starting from the top, she's blue and red (my favorite color duo (and my personal one too!)). Nin also happens to be a combo piece that doubles as quasi-removal, as you can off your opponent's creatures with her.
 
@@ -255,7 +255,7 @@ The last two singleton slots went to [Grixis Charm](https://web.archive.org/web/
 
 He Puts the Bite in Arbiter
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl155_vish.jpg)  
+![](https://i.ormos.uk/ac/7c/ac7c0e02a1acad374203909eef830f7ce1198cada47aa3c87b3fe392e69248f8.jpg)
 
 Vish Kal, my good people. The curious black and white legend has a thirst for blood like any Vampire should. But the speck of white that dots his soul gives him a bit of all-or-nothing symmetry. His final ability requires all the strength he gained from his dark feeding frenzies. Pretty neat flavor there if you ask me.
 

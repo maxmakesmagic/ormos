@@ -66,7 +66,7 @@ Takahashi tried to buy some time with Deceiver's Exarch, but he wasn't about to 
 
 Takahashi's back was already against the wall but Masaaki was relentless and added a second [Etched Champion](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion).
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_T8_Takahashi.jpg)  
+![](https://i.ormos.uk/df/41/df41d3835d3c1ca4a56292b29ecb384bc5010291e032c5db76fc33d0dcdc7cee.jpg)\
 *Yuta Takahashi figures out how to beat [Spellskite](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) and double [Etched Champion](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion), to no avail.*
 
 Takashi killed [Spellskite](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) using a combination of [Snapcaster Mage](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) and [Lightning Bolt](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) but Masaki responded with [Galvanic Blast](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast) on [Deceiver Exarch](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch), ensuring that [Splinter Twin](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) would not cost him the match.
@@ -81,7 +81,7 @@ Masaaki once again resolved [Etched Champion](https://web.archive.org/web/201506
 
 Takahashi had the combo and tried to wrap things up by casting Deceiver's Exarch (and hopefully untap for [Splinter Twin](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin)).
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_T8_Masaaki.jpg)  
+![](https://i.ormos.uk/8c/2c/8c2c0d734dfed5bf2d633a90356d4aa7d6a8f542dcce37a1df3362a542994d73.jpg)\
 *Hitomi Massaki puts his opponent on a two-turn clock.*
 
 However, Masaaki had the [Galvanic Blast](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast) once again, prompting Takahashi to scoop up his cards. There was no way for him to beat a 10/2 [Etched Champion](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion) at this point.

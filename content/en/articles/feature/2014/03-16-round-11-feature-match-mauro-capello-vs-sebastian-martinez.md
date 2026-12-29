@@ -67,7 +67,7 @@ With two losses, Mauro Capello and Sebastian Martinez found themselves in a tigh
 
 Capello's deck is one of the most common sights around the room and easily the most-played deck in the tournament: Esper Control. Still, there are a few interesting wrinkles in his build that provide him a bit of an advantage over the other Esper decks in the field. First, he has access to [Ashiok, Nightmare Weaver](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashiok%2C+Nightmare+Weaver), which provides a great threat against the mass of [Hallowed Fountain](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Fountain) decks in the field. Second, he has taken a cue from the WU Control decks that have been popular as of late, adding an [Elixir of Immortality](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elixir+of+Immortality) to his deck, giving his spells a little more life. He also has access to [Fated Retribution](https://web.archive.org/web/20140316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fated+Retribution), perfect for destroying opposing Planeswalkers. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpba14/r11_capello.jpg)
+![](https://i.ormos.uk/9d/6f/9d6f05c68b4c660b03db44df7dd1899c1d14d0dbe9153990b272350c193fbd9e.jpg)
 
 *Mauro Capello* 
 

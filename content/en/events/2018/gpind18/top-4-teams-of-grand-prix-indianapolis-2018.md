@@ -58,9 +58,9 @@ These teams have shown us their prowess on the battlefield all weekend. Let's le
 
 ### Xinyu Fei / Chih-Cheng (Peter) Yeh / Zirui Zhou
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_T8_3_Landscape.jpg)
+![](https://i.ormos.uk/47/10/47107fc121cf3956c65c5de4a4cccb82246d1b533e3a6d0c04e0f89e83cde485.jpg)
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_T8_3A_Fei.jpg)
+![](https://i.ormos.uk/8e/a1/8ea1c144baf34be0e8541ddcba6d67a998a547c83a42e2bf8286f6508cb18294.jpg)
 
 **Seat:** A  
   
@@ -90,7 +90,7 @@ These teams have shown us their prowess on the battlefield all weekend. Let's le
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_T8_3B_Yeh.jpg)
+![](https://i.ormos.uk/ae/ce/aececd1c79bc4afb5c4fd17cadc070f10270c00cefa63e1ec00c63fd5a494ce5.jpg)
 
 **Seat:** B  
   
@@ -120,7 +120,7 @@ These teams have shown us their prowess on the battlefield all weekend. Let's le
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_T8_3C_Zhou.jpg)
+![](https://i.ormos.uk/67/0f/670fa0e3dac43e3efa1f26a353ffeed64bbe8c48db28150398b6280068bc7bfa.jpg)
 
 **Seat:** C  
   
@@ -152,9 +152,9 @@ These teams have shown us their prowess on the battlefield all weekend. Let's le
 
 ### Eric Severson / Benjamin Weitz / Neal Oliver
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_T8_2_Landscape.jpg)
+![](https://i.ormos.uk/44/03/4403d53ead4998e71e28fe6a48995dd1b9b34098f48561794e9b2e945e0078cf.jpg)
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_T8_2A_Severson.jpg)
+![](https://i.ormos.uk/a0/61/a061df89e52b29023ec86874789eac8aaf4cb84d3e0742054f513812c9129b16.jpg)
 
 **Seat:** A  
   
@@ -186,7 +186,7 @@ In any good Merfolk deck, your turns after playing him will be insane.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_T8_2B_Weitz.jpg)
+![](https://i.ormos.uk/42/45/4245ad581b314500fd4953f0e920f0b39bd25fb104dc6b1b612579cd9561f4e7.jpg)
 
 **Seat:** B  
   
@@ -217,7 +217,7 @@ Co-host of the podcast [Allied Strategies](https://web.archive.org/web/201801210
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_T8_2C_Oliver.jpg)
+![](https://i.ormos.uk/4f/b2/4fb20ad5d2ef95e45ef9ce5020d5d24af49e2c8142a53ecef478294c860edf98.jpg)
 
 **Seat:** C  
   
@@ -254,9 +254,9 @@ Podcast co-host of [Allied Strategies](https://web.archive.org/web/2018012100000
 
 ### Shahar Shenhar / Lance Austin / Oliver Tiu
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_T8_4_Landscape.jpg)
+![](https://i.ormos.uk/3f/32/3f3275236203b9c4fbc8bd80a08d7a558853a437971600e3ad8f59fd3f2eb0a5.jpg)
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_T8_4A_Shenhar.jpg)
+![](https://i.ormos.uk/33/d0/33d0737e982cb6485112a0633acdf39cbe02e492196e85e596be435fff796905.jpg)
 
 **Seat:** A
 
@@ -286,7 +286,7 @@ Podcast co-host of [Allied Strategies](https://web.archive.org/web/2018012100000
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_T8_4B_Austin.jpg)
+![](https://i.ormos.uk/f3/37/f337e65bd41514cb92a700c4280543a6da31c087c26415b3a383a9c6e1fa5437.jpg)
 
 **Seat:** B  
   
@@ -316,7 +316,7 @@ Podcast co-host of [Allied Strategies](https://web.archive.org/web/2018012100000
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_T8_4C_Tiu.jpg)
+![](https://i.ormos.uk/7e/e8/7ee88d944239320ad52014b64d4c28d32bc92d089c282710345cceac53f222f0.jpg)
 
 **Seat:** C  
   
@@ -347,9 +347,9 @@ Podcast co-host of [Allied Strategies](https://web.archive.org/web/2018012100000
 
 ### Paulo Vitor Damo da Rosa / Eric Froehlich / Ben Stark
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_T8_1_Landscape.jpg)
+![](https://i.ormos.uk/87/fd/87fd5296929eee9d554f105b530aa51d7bd23b5a73f1a3615434eb51ea73dcb6.jpg)
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_T8_1A_DamoDaRosa.jpg)
+![](https://i.ormos.uk/b2/c1/b2c1710fc08fc6a9832849169b0cb7d0586a68e29ab8c2f3be88739c15cde308.jpg)
 
 **Seat:** A  
   
@@ -378,7 +378,7 @@ Podcast co-host of [Allied Strategies](https://web.archive.org/web/2018012100000
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_T8_1B_Froehlich.jpg)
+![](https://i.ormos.uk/48/57/485790c3d2096bad2dedfda7b7ee863cb6fedd4249277b26744405158f1a945b.jpg)
 
 **Seat:** B  
   
@@ -409,7 +409,7 @@ Podcast co-host of [Allied Strategies](https://web.archive.org/web/2018012100000
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpind18/gpINDY2018_T8_1C_Stark.jpg)
+![](https://i.ormos.uk/8b/42/8b42ec41c9ba12ff5b3af024947fcbefebb9af926d5b562b7468052a945d5398.jpg)
 
 **Seat:** C  
   

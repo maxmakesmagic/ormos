@@ -119,7 +119,7 @@ Thanks Dagny! This was a great reminder and a good jumping off point for this we
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/playerlvl_silver.png) 
+![](https://i.ormos.uk/92/a9/92a9b5bfe5d8bed3d72c635bdd9b2cb5b8de730756585ea62cc6cd9b336c631d.png)
 
   
 
@@ -131,7 +131,7 @@ Müller is sitting on exactly 20 points, and finishing even a handful of places 
 
 Sometimes players can lock up their next level by virtue of the points they are guaranteed from playing in the next Pro Tour. Just playing in the Pro Tour awards a player 3 points. For Petr Sochurek of the Czech Republic, that means he gets to play in Portland because he showed up in Atlanta. He had 18 points coming into the tournament and now has locked up Silver and one more chance at the bounty of Pro Points that can only be found at a PT.
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/playerlvl_gold.png) 
+![](https://i.ormos.uk/7a/2a/7a2a13b41d96f182fd5fe466878ce33b1a0bab1017621b44b8d5f18ed44683fa.png)
 
 ### Gold Level: 35 Professional Points
 
@@ -149,7 +149,7 @@ Gold looks good on players of all experience levels. Michael Majors, [who I spok
 
 Of course, Gold is not the ultimate goal for players.
 
-![](http://media.wizards.com/images/magic/daily/twtw/2014/playerlvl_platinum.png) 
+![](https://i.ormos.uk/bc/10/bc1068520bf39cdd0688c457e4f30cb1c6f5336db8649463d95fed2e7417e517.png)
 
   
 
@@ -175,61 +175,61 @@ Chapin, who automatically gets to Platinum by virtue of winning the event, also 
 
 I interviewed Chapin about his sweeping **Magic** career and the evolution of the Pro Tour from the mid-90s through his crowning triumph in Atlanta. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw241_bdm.jpg)
+![](https://i.ormos.uk/e8/a2/e8a283f46314b680c0eaf99895ed759f9c1adf45f759b71ad77701b9ada1f394.jpg)
 
 **BDM:** What is the biggest difference between professional **Magic** at the start of the PT and professional **Magic** now? 
 
   
   
- ![](http://media.wizards.com/images/magic/daily/twtw/2014/roundtable_chapin.png)
+ ![](https://i.ormos.uk/da/94/da948ddcc90add233d82712ec10efb553b7ae922c6fa18df1bc7611354b4bba4.png)
 
 **Chapin** Back then, nobody knew what was going on; we were all kings of just making stuff up as we went along. Figuring out how to draft at all was a major skill, not just "learning the new set." There were a lot fewer players, a lot fewer tournaments, gaming wasn't as cool as it is today, and there wasn't much in the way of internet. Being a professional **Magic** player wasn't really a thing; not yet. Players were generally so much younger, back then. Mark Rosewater used to be at every Pro Tour. We all miss Mark! 
 
   
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw241_bdm.jpg)
+ ![](https://i.ormos.uk/e8/a2/e8a283f46314b680c0eaf99895ed759f9c1adf45f759b71ad77701b9ada1f394.jpg)
 
 **BDM:** Starting with that first Pro Tour in New York up through Worlds in 2000, who was the Player of the Decade? 
 
   
   
- ![](http://media.wizards.com/images/magic/daily/twtw/2014/roundtable_chapin.png)
+ ![](https://i.ormos.uk/da/94/da948ddcc90add233d82712ec10efb553b7ae922c6fa18df1bc7611354b4bba4.png)
 
 **Chapin** Obviously Jon Finkel and it's not remotely close. By the end of the first decade of **Magic**, Jon already had more PT Top 8s than all but four players today (seven), including winning just about every sort of tournament, accolade, honor in the game at the time. Mark Justice, Olle Rade, and Mike Long all deserve special recognition, but it's Jon, not close. 
 
   
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw241_bdm.jpg)
+ ![](https://i.ormos.uk/e8/a2/e8a283f46314b680c0eaf99895ed759f9c1adf45f759b71ad77701b9ada1f394.jpg)
 
 **BDM:** I can't imagine talking about PT NY 00–01 through Worlds 2010 without Kai Budde featured on the poster for the decade. Does anyone challenge him for the right to be hung on the wall?
 
   
   
- ![](http://media.wizards.com/images/magic/daily/twtw/2014/roundtable_chapin.png)
+ ![](https://i.ormos.uk/da/94/da948ddcc90add233d82712ec10efb553b7ae922c6fa18df1bc7611354b4bba4.png)
 
 **Chapin** It is surprisingly close, though Kai has to get it. He won literally half a dozen Pro Tours during this stretch (and that's not even all of his wins). It is extremely unlikely we will ever see anyone as dominant ever again. That said, Gabriel Nassif's sustained dominance during the middle and later part of that decade is out of this world. During this stretch, he Top 8ed nine Pro Tours, the most by any player in one decade (more even than Kai in his prime, who had a mere eight). There were some pretty unbelievable players in this era, including PV, Maher, and Kenji in their primes, but Nassif's longevity (and being synced up perfectly with the decade) means he is the closest to Kai's crown. 
 
   
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw241_bdm.jpg)
+ ![](https://i.ormos.uk/e8/a2/e8a283f46314b680c0eaf99895ed759f9c1adf45f759b71ad77701b9ada1f394.jpg)
 
 **BDM:** This current decade is not even at the halfway mark. Who stands out as the most likely player for this decade? Anyone who you see on a trajectory for greatness over the rest of the decade? 
 
   
   
- ![](http://media.wizards.com/images/magic/daily/twtw/2014/roundtable_chapin.png)
+ ![](https://i.ormos.uk/da/94/da948ddcc90add233d82712ec10efb553b7ae922c6fa18df1bc7611354b4bba4.png)
 
 **Chapin** I think you gotta give it to Josh Utter-Leyton at the moment. With four Top 8s (and a fifth just before the decade started) in barely more than two dozen PTs (plus stuff like National Champion and GPs), Wrapter is always on the short list for best in the world and he's an incredible deck builder. His passion for the game burns brightly and I expect him to continue to dominate. A notable candidate to consider is Tom Martell, who has two Top 8s, including a win, and the most unbelievable mean and median finishes. Tom is one of the strongest and most consistent in the world and still on the way up. Players like Luis Scott-Vargas, Paulo Vitor Damo Da Rosa, Ben Stark, Guillaume Wafo-Tapa, Brian Kibler, Paul Rietzl, Jon Finkel, Makihito Mihara, and so on are all too split between the decades. Of these players, Finkel may be the most likely to end up ahead. Players like Reid Duke, Owen Turtenwald, and Alexander Hayne are absolutely incredible, but are starting from a disadvantage, as they were not already dominating the game four years ago like Wrapter was. 
 
   
   
- ![](http://media.wizards.com/images/magic/daily/twtw/twtw241_bdm.jpg)
+ ![](https://i.ormos.uk/e8/a2/e8a283f46314b680c0eaf99895ed759f9c1adf45f759b71ad77701b9ada1f394.jpg)
 
 **BDM:** If you had a chance to customize your own PT, taking a Limited format and Constructed format from PTs past, what would that event look like? 
 
   
   
- ![](http://media.wizards.com/images/magic/daily/twtw/2014/roundtable_chapin.png)
+ ![](https://i.ormos.uk/da/94/da948ddcc90add233d82712ec10efb553b7ae922c6fa18df1bc7611354b4bba4.png)
 
 **Chapin** Well, I love most of all brand-new formats, so I guess if we had to revisit a Constructed format, I might want to revisit one from long ago that wasn't explored the way it would be today. Maybe PT 1's format? That said, the cards, the decks, the formats nowadays are so much better, I might just want to return to Amsterdam-style four-year Extended, giving Jace, the Mind Sculptor one more chance at glory. As for Draft, the sets nowadays are just so much better than the early years. How about full Shards block draft? Now, it's a very different question if everyone is as innocent as they were when the formats premiered. In that case, I would pick Urza block Constructed (Saga + Legacy) and Urza-only Rochester draft for Limited! 
 
@@ -245,14 +245,14 @@ I am open to listening to suggestions as to why you think someone else should be
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/JOU/EN_JOU_ArticleFooter_GameDay_Details_Static.png)](/en/events/2009/gameday-facts/world-wide-game-day) [![](http://media.wizards.com/images/magic/daily/footers/JOU/EN_JOU_ArticleFooter_GameDay_Minisite_Static.png)](https://web.archive.org/web/20140427050043/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/journeyintonyx) 
+[![](https://i.ormos.uk/fe/79/fe798c8645624bb7c1aa8128282c982ceea524957fd37f10e3d8baafd2297166.png)](/en/events/2009/gameday-facts/world-wide-game-day) [![](https://i.ormos.uk/55/57/5557284db71c0595e850460e01336f2a9a8003c5db750175d73a5c198a4f7231.png)](https://web.archive.org/web/20140427050043/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/journeyintonyx)
 
   
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

@@ -89,7 +89,7 @@ For each color, I'm going to answer the same six questions I answered last time,
 
 Let's not waste any time and start answering them.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DaysUndoing.jpg)
+![](https://i.ormos.uk/75/43/75438ed3eadc04a57396c3f5b1a5ae15d87c3a805e395f8cfeaf21ad01552aa0.jpg)
 
 [Day's Undoing](https://web.archive.org/web/20150720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day%27s+Undoing) | Art by [Jonas De Ro](https://web.archive.org/web/20150720000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Jonas%20De%20Ro%22%5D)
 
@@ -109,7 +109,7 @@ Blue is methodical and exact. Because when one sets out to become the best indiv
 
 Much as blue wishes to perfect itself, it also wants to perfect the world it lives in. Part of this is to ensure that blue has access to the resources it needs, but part of it is the belief that an element of reaching one's potential is living within a world that has reached its own potential. As such, blue is the color most interested in technology and wants the latest and greatest version of whatever it is using.
 
-![](http://media.wizards.com/2015/images/daily/cardart_SteadyProgress.jpg)
+![](https://i.ormos.uk/e8/19/e819324118ff17c1af90478644fdb724e214d156a4f9a4de2d8074fd1f94d4b3.jpg)
 
 [Steady Progress](https://web.archive.org/web/20150720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steady+Progress) | Art by [Efrem Palacios](https://web.archive.org/web/20150720000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Efrem%20Palacios%22%5D)
 
@@ -125,7 +125,7 @@ Information can be used in numerous ways other than as a means of improvement. F
 
 In order to facilitate the flow of information, blue wants a structure that enables information to be gathered. Blue likes universities, libraries, and laboratories. Blue wants to surround itself with others also invested in learning. It also likes a highly structured system where its knowledge of that system will give it an edge.
 
-![](http://media.wizards.com/2015/images/daily/cardart_SphinxTutelage.jpg)
+![](https://i.ormos.uk/bc/62/bc62460c93f003b65c2a8830018a6ceedee5112b912b93083e724af0f033aa3b.jpg)
 
 [Sphinx's Tutelage](https://web.archive.org/web/20150720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Tutelage) | Art by [Slawomir Maniak](https://web.archive.org/web/20150720000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Slawomir%20Maniak%22%5D)
 
@@ -175,7 +175,7 @@ Here are a number of things that blue cares about along with why:
 > 
 > **Elements of Water/Air—**Air and water represent mental processes metaphorically, and have become physical attributes the color leans toward. This also plays into blue's conflict with red, which support the elements of fire and earth.
 
-![](http://media.wizards.com/2015/images/daily/cardart_EizdEEZTUQ.png)
+![](https://i.ormos.uk/89/bb/89bbad48316552529f3e06632d56c9aab1459649f3adea23f009d4e20cebe207.png)
 
 [Jace, Telepath Unbound](https://web.archive.org/web/20150720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Telepath+Unbound) | Art by [Jaime Jones](https://web.archive.org/web/20150720000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Jaime%20Jones%22%5D)
 
@@ -189,7 +189,7 @@ Blue dislikes instinct because it represents the shortcomings of biology. Evolut
 
 Blue also cannot stand any system or process that contradicts the need for progress or change. A big impediment to an individual finding their potential is the denial that such potential either exists or that it has value. Blue thus strongly dislikes traditions and ceremony.
 
-![](http://media.wizards.com/2015/images/daily/cardart_MaritimeGuard.jpg)
+![](https://i.ormos.uk/ac/6d/ac6d34c44ef7d83161350bf939d951b35f39c6869d68ea892c41954bb27b6312.jpg)
 
 [Maritime Guard](https://web.archive.org/web/20150720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maritime+Guard) | Art by [Allen Williams](https://web.archive.org/web/20150720000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Allen%20Williams%22%5D)
 
@@ -205,7 +205,7 @@ Blue looks at red and sees a color that has given in to its emotions, resulting 
 
 Blue looks at green and sees a color that believes in nature over nurture. Green denies the very idea that individuals can shape their own future, instead believing in crazy concepts like destiny and predetermination. Green fights the things that blue centers its philosophy around.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Hydrolash.jpg)
+![](https://i.ormos.uk/b7/19/b7196a2fe04677967f27a686254ee35861dab3911f25f1ed6b73f4b4965967f4.jpg)
 
 [Hydrolash](https://web.archive.org/web/20150720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hydrolash) | Art by [Clint Cearley](https://web.archive.org/web/20150720000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Clint%20Cearley%22%5D)
 
@@ -219,7 +219,7 @@ The negative impact of this style of action is that blue can often be very passi
 
 Also, blue ends up being very reactive, often waiting for others to take action before doing anything itself. This can cause blue to sometimes have problems when its opponents aren't being proactive.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DisplacementWave.jpg)
+![](https://i.ormos.uk/67/29/6729d98326eccb579224cd33391d91ad4250e8ce3830e3dd94652a30014f8020.jpg)
 
 [Displacement Wave](https://web.archive.org/web/20150720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Displacement+Wave) | [Seb McKinnon](https://web.archive.org/web/20150720000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Seb%20McKinnon%22%5D)
 

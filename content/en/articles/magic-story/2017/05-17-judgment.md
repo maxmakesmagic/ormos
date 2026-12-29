@@ -73,7 +73,7 @@ archive_source:
   sha256: bade5e79e9773847d13aa7fcd120f56c27499e3cfd103ed505710a8fc8dea5d5
 render_recovery: []
 ---
-![](http://media.wizards.com/2017/images/daily/AKH_Sun_YlfF4.png)
+![](https://i.ormos.uk/77/c4/77c401348cbd86dc9f3c96cbe0baffff389f375372e2c88e26f283fd9a074b91.png)
 
 **Previous story**: [Trespass](/en/articles/magic-story/2017/05-10-trespass)
 
@@ -83,7 +83,7 @@ render_recovery: []
 
 Samut had spent three days without casting a shadow. The light of the suns was a luxury a fugitive could not afford. She had dashed from hiding place to hiding place, pressing herself into the dark crevices of the city-state, out of sight of angels and the anointed dead.
 
-![Trespasser's Curse](http://media.wizards.com/2017/images/daily/cardart_AKH_Tresspassers-Curse.jpg)
+![Trespasser's Curse](https://i.ormos.uk/b9/07/b9072376ddfa91da8f2c806e5530e06252122c180573072b803d8a931c54ffe7.jpg)
 
 [Trespasser's Curse](https://web.archive.org/web/20170517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trespasser%27s+Curse) | Art by [David Palumbo](https://web.archive.org/web/20170517000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22David+Palumbo%22%5d)
 
@@ -99,7 +99,7 @@ The mummy looked at Samut, its taut wrappings flickering in the torchlight.
 
 Samut grinned. "So? Give me a hug already."
 
-![Labyrinth Guardian (Embalmed)](http://media.wizards.com/2017/images/daily/cardart_AKH_TOK_Labyrinth-Guardian.jpg)
+![Labyrinth Guardian (Embalmed)](https://i.ormos.uk/64/f1/64f10c5a97da43b68685b62132092c6c54f144ea5bce0a18765eaf6c545f85f0.jpg)
 
 [Labyrinth Guardian](https://web.archive.org/web/20170517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Labyrinth+Guardian) (Emblamed) | Art by [Yeong-Hao Han](https://web.archive.org/web/20170517000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Yeong-Hao+Han%22%5d)
 
@@ -159,7 +159,7 @@ Samut wanted to shout at him—*You utter dunce! You proud and simple fool!* *Yo
 
 Something snapped in her. "*SO WILL YOU!*" she roared at him. Her words rang in the fire-lit chamber, reverberating off the stone walls.
 
-![Samut, Voice of Dissent](http://media.wizards.com/2017/images/daily/cardart_AKH_Samut-Voice-of-Dissent.jpg)
+![Samut, Voice of Dissent](https://i.ormos.uk/bc/f6/bcf698d12144b94118b35f0bbb345fc5e9e443c9aa3a2b8d07d922edfc5ad9d2.jpg)
 
 [Samut, Voice of Dissent](https://web.archive.org/web/20170517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Samut%2C+Voice+of+Dissent) | Art by [Aleksi Briclot](https://web.archive.org/web/20170517000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Aleksi+Briclot%22%5d)
 
@@ -193,7 +193,7 @@ And yet as she replayed Djeru's words in her mind, a nagging feeling itched at h
 
 She heaved the door open and ran, out from the shadows, into the glare of the two suns.
 
-![Prepare](http://media.wizards.com/2017/images/daily/cardart_AKH_Prepare.jpg)
+![Prepare](https://i.ormos.uk/e7/9c/e79c84bf5f4a0e61a188df46bc13f8bfc58e3ce0faebc35cbe6e42b69dc721a2.jpg)
 
 [Prepare](https://web.archive.org/web/20170517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=426922) | Art by [Zack Stella](https://web.archive.org/web/20170517000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zack+Stella%22%5d)
 
@@ -201,7 +201,7 @@ She heaved the door open and ran, out from the shadows, into the glare of the tw
 
 Samut was already braking as she streaked across the threshold into the monument, crumpling a ceremonial rug with her feet. She spun and looked back, blades at the ready, but the squad of mummies who pursued her had stopped at the entryway. Their blank faces fixated on her, with that vague linen smile, but they did not budge. They needed explicit permission to enter the house of a god.
 
-![Hazoret's Monument](http://media.wizards.com/2017/images/daily/cardart_AKH_Hazorets-Monument.jpg)
+![Hazoret's Monument](https://i.ormos.uk/23/f2/23f27fa5430a2491f9ce28fefbea92adae6662cbd9d3431e2746cb9624f67c52.jpg)
 
 [Hazoret's Monument](https://web.archive.org/web/20170517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazoret%27s+Monument) | Art by [Richard Wright](https://web.archive.org/web/20170517000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Richard+Wright%22%5d)
 
@@ -219,7 +219,7 @@ The stairs narrowed with each step, with walls of darkness closing in as she asc
 
 Samut emerged onto a dais and gasped. A thirty-foot curtain of fire rose before her, framed by a towering gilded arch. Sparks spit from of the curtain of flame and sizzled in Samut's hair. Samut's face roasted, but she was careful not to spill her hearth candle.
 
-![Trial of Zeal](http://media.wizards.com/2017/images/daily/cardart_AKH_Trial-of-Zeal.jpg)
+![Trial of Zeal](https://i.ormos.uk/92/1c/921c083c964e113d21a07163c13a42d75d31c7b037c953fa28c873b3e119dfc3.jpg)
 
 [Trial of Zeal](https://web.archive.org/web/20170517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trial+of+Zeal) | Art by [Svetlin Velinov](https://web.archive.org/web/20170517000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Svetlin+Velinov%22%5d)
 
@@ -309,7 +309,7 @@ As servant mummies filled the temple, the god said her final words to Samut. The
 
 "**Anointed**," said the God of Zeal. "**Seize the dissenter.**"
 
-![Time to Reflect](http://media.wizards.com/2017/images/daily/cardart_AKH_Time-to-Reflect.jpg)
+![Time to Reflect](https://i.ormos.uk/8d/d9/8dd9af50f17c5bee3fff92d34cde771ddbd353df98e6ed1024b57de71e4bf9e1.jpg)
 
 [Time to Reflect](https://web.archive.org/web/20170517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+to+Reflect) | Art by [Daarken](https://web.archive.org/web/20170517000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daarken%22%5d)
 
@@ -363,7 +363,7 @@ Her insomnia was interrupted by voices outside.
 
 Searing heat and a crack of light poured in through a break in the sarcophagus. The prison fell to either side, and Samut blinked away the blur. Standing in front of her were two strangers, a red-haired woman and a tall, sturdy man.
 
-![By Force](http://media.wizards.com/2017/images/daily/cardart_AKH_By-Force.jpg)
+![By Force](https://i.ormos.uk/92/2d/922d90a447485f3412df6ba196a1a459cf711a450e44786623c2f5de4c12231e.jpg)
 
 [By Force](https://web.archive.org/web/20170517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=By+Force) | Art by [Magali Villeneuve](https://web.archive.org/web/20170517000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Magali+Villeneuve%22%5d)
 
@@ -437,7 +437,7 @@ A haze overcame the group, and everything went dark.
 
 * * *
 
-![Hazoret the Fervent (Invocation)](http://media.wizards.com/2017/images/daily/cardart_INV_Hazoret-the-Fervent.jpg)
+![Hazoret the Fervent (Invocation)](https://i.ormos.uk/b1/63/b1634e9ad6bd062fae769923c8c1e516978a437dded1f94e59dd8aa981e9f065.jpg)
 
 [Hazoret the Fervent](https://web.archive.org/web/20170517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=429886) (Invocation) | Art by [Joseph Meehan](https://web.archive.org/web/20170517000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Joseph+Meehan%22%5d)
 
@@ -483,7 +483,7 @@ Hazoret brought down her spear.
 
 The god held up her hand, and Hazoret's mark of battle rage appeared over their heads.
 
-![Pursue Glory](http://media.wizards.com/2017/images/daily/cardart_AKH_Pursue-Glory.jpg)
+![Pursue Glory](https://i.ormos.uk/3d/f4/3df43d90d0b5edab95ce15ae44506ffc1d67650f67db15018fbbb6e63e520df4.jpg)
 
 [Pursue Glory](https://web.archive.org/web/20170517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pursue+Glory) | Art by [Johann Bodin](https://web.archive.org/web/20170517000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Johann+Bodin%22%5d)
 
@@ -629,7 +629,7 @@ He had to live. He *had* to live. There was no turning back. Samut wasn't losing
 
 The god released, and Samut leaped.
 
-![Gideon's Intervention](http://media.wizards.com/2017/images/daily/cardart_AKH_Gideons-Intervention.jpg)
+![Gideon's Intervention](https://i.ormos.uk/87/28/87283efd54e7e5fcd6271dff98ea15a3f44a794a9d9381e4d3d41629aa991ba3.jpg)
 
 [Gideon's Intervention](https://web.archive.org/web/20170517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%27s+Intervention) | Art by [Daarken](https://web.archive.org/web/20170517000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daarken%22%5d)
 

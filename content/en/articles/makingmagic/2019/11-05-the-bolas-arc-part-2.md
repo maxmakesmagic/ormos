@@ -89,7 +89,7 @@ Block #6: Planeswalker War (on Ravnica)
 
 Remember that this was back under the two-and-two model where each year had two blocks, each with a large and a small set both occurring on the same Plane. We knew our six Planes, but didn't quite know the order for all of them yet. The discussion after lunch was to look at each setting and make sure we had a creative and mechanical take on them. This was important because we wanted to make sure we had confidence in each Plane before we pitched the whole plan to upper management. I don't remember the order in which we discussed them, so I'm just going to go alphabetically.
 
-![Amonkhet Bolas](https://media.wizards.com/2019/images/daily/DA9CNh2oXz.jpg)
+![Amonkhet Bolas](https://i.ormos.uk/4c/f3/4cf3181f2d1175e0c336c85f23b421d46baa4a0735d5e55bdfcfba6af520963e.jpg)
 
 # Amonkhet
 
@@ -107,7 +107,7 @@ The one idea that came up that showed promise was the idea of this Plane being s
 
 All in all, we were pretty confident we could make this world work.
 
-![Dominaria Art](https://media.wizards.com/2019/images/daily/pcus8RZmQl.jpg)
+![Dominaria Art](https://i.ormos.uk/4c/44/4c44a8f60c12d0d87f697c0b1a5dabf9a7c1ff45cf9ea466dd32e5923849dc4b.jpg)
 
 # Dominaria
 
@@ -125,7 +125,7 @@ The Creative team pointed out that unlike most Planes, returning to Dominaria wo
 
 We all knew that this was going to be a big challenge to execute, but returning to *Magic*'s original home Plane on its 25th anniversary just seemed too cool not to do.
 
-![Kaladesh Art](https://media.wizards.com/2019/images/daily/tG3RpbffqP.jpg)
+![Kaladesh Art](https://i.ormos.uk/06/53/0653062967d85fb53dc60726757c97ce6a44be1bb30057c78a1ad9e67b325a89.jpg)
 
 # Kaladesh
 
@@ -135,7 +135,7 @@ The bigger question was the mechanical take on the setting. I'd worked with Shaw
 
 This was one of the Planes we were most confident about, as both creative and design had a very good sense of where we were going.
 
-![Ixalan Art](https://media.wizards.com/2019/images/daily/xbEdfJJ4dD.jpg)
+![Ixalan Art](https://i.ormos.uk/16/15/1615b9d7cd7d66e67eb9c958ed1e52f6c2b742e9925c827809377a79e6410bb1.jpg)
 
 # Ixalan
 
@@ -151,7 +151,7 @@ Also, we had recently done *Battle for Zendikar* as a two-sided conflict, and I 
 
 We felt that was enough to sign off on this Plane. We were aware that it was going to be the hardest sell of the Planes we were proposing.
 
-![Ravnica Art](https://media.wizards.com/2019/images/daily/t24RXIzudg.jpg)
+![Ravnica Art](https://i.ormos.uk/cf/f2/cff260629fd1f75547983cba4ac28ec40ac53b6f7453c1459d599810473bd3e6.jpg)
 
 # Ravnica (Guild Model)
 
@@ -161,7 +161,7 @@ The one idea that came up was that this could represent the part of the story wh
 
 This was going to be a guild block, which meant mechanically, I had a strong idea of how we'd execute it. Of all the blocks we talked about, this was the one we spent the least amount of time on. We were creating a lot of challenges for ourselves. We felt it was okay to have one block that was more a repeat of the past. Everyone had total confidence that we could get sign-off on this.
 
-![War Bolas Art](https://media.wizards.com/2019/images/daily/pglxgnRpMd..jpg)
+![War Bolas Art](https://i.ormos.uk/82/35/8235ad504acf044ff73532734d7acb0122b8b3ccac0bf18d0bbc85b7070acd89.jpg)
 
 # Ravnica (Planeswalker War)
 
@@ -190,7 +190,7 @@ The pitch to upper management went pretty well. Their biggest sticking points we
 
 Here's what happened as we actually went about making each of the blocks:
 
-![Amonkhet Land Icon](https://media.wizards.com/2019/images/daily/u9RWnOEDhd.jpg)
+![Amonkhet Land Icon](https://i.ormos.uk/bd/e9/bde9cc5372a581554451d439f447ae36e483f2221acdbccf8c41ab20aff8dc98.jpg)
 
 ## *Amonkhet*
 
@@ -198,7 +198,7 @@ We were halfway through exploratory design (about three months in, as this proce
 
 So, we called an audible mid-exploratory design and swapped the positions of *Amonkhet* block and *Kaladesh* block.
 
-![Kaladesh Land Icon](https://media.wizards.com/2019/images/daily/ZexI1oR4Ci.jpg)
+![Kaladesh Land Icon](https://i.ormos.uk/f9/c8/f9c8e235586ecbd8ccd6a1afc95797697bb222f932efdb855a502f39a73db49f.jpg)
 
 ## *Kaladesh*
 
@@ -206,7 +206,7 @@ This meant *Kaladesh* block started with a shortened exploratory design of only 
 
 *Kaladesh* block took the basic idea we had for the block, an artifact-themed block with an inventor's feel, and ran with it. Other than some story shifting to turn it into the start of the story (the idea of the Inventor's Fair led to the idea of the Planar Bridge that would play a larger role in the arc—it's what Bolas uses to transport his Eternal army to Ravnica), not much changed from our original idea for the block.
 
-![Amonkhet Land Icon 2](https://media.wizards.com/2019/images/daily/L6GIbHIf3C.jpg)
+![Amonkhet Land Icon 2](https://i.ormos.uk/e4/99/e499103696ce7ef997f941ee8de9c6424f44437c5f193cd6aaceefe3e0bcfcc5.jpg)
 
 ## *Amonkhet* Block (Take Two)
 
@@ -216,7 +216,7 @@ As predicted, Vision Design struggled to make individual top-down card designs, 
 
 Like with *Kaladesh* block, *Amonkhet* block mostly followed the path we'd predicted for it. The tone ended up a bit harsher than we'd predicted, and the mechanics ended up more complicated than we, in retrospect, were happy with.
 
-![Ixalan Land Icon](https://media.wizards.com/2019/images/daily/06gkeGaYOh.jpg)
+![Ixalan Land Icon](https://i.ormos.uk/02/11/02119fd460664f1e09d0ec86e249328b8f846562ac8ba360f989a8a8fc0097cb.jpg)
 
 ## *Ixalan* Block
 
@@ -228,7 +228,7 @@ When we started working on vision design, the Creative team had done what I'd as
 
 Of all the blocks, this one deviated the furthest from our first meeting. While the vampire conquistadors were still there, other facets of the Plane definitely took center stage, and mechanically, it was completely different than what we'd originally pitched.
 
-![DOM Land Icon](https://media.wizards.com/2019/images/daily/UzuDjfzECd.jpg)
+![DOM Land Icon](https://i.ormos.uk/d2/48/d248140d4588dfd97073fa54c017ad91bdb8e125d6a032874f7bceb32cb04cbe.jpg)
 
 ## *Dominaria* Block
 
@@ -238,7 +238,7 @@ In the middle of the chaos of solving this puzzle, we had another obstacle throw
 
 In the end, we got something we were very proud of, and it definitely matched what we had said we wanted at that first meeting, but it took a huge amount of work to get there.
 
-![GRN Land Icon](https://media.wizards.com/2019/images/daily/GuzxzgtYhA.jpg)
+![GRN Land Icon](https://i.ormos.uk/f5/b6/f5b63f87de0c25273518690c48dc9bd22f5646918dc60c716ffc6735f361c7da.jpg)
 
 ## *Guilds of Ravnica* Block
 
@@ -246,7 +246,7 @@ In exploratory design, I went and talked to Aaron. We'd come up with a few ways 
 
 This set also didn't have the problems of *Dominaria* as it had always been planned as two large sets, so the shift to the new model didn't really affect it. Of all the Planes, this one was the closest to what we mapped out during the first meeting.
 
-![WAR Land Icon](https://media.wizards.com/2019/images/daily/hUyzsDMm1V.jpg)
+![WAR Land Icon](https://i.ormos.uk/df/ad/dfad1cb60840bb379d65c2a3b3f7b880f8755c9a8e6d9e68b617bbd6821dd97d.jpg)
 
 ## *War of the Spark* block
 

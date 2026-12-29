@@ -69,7 +69,7 @@ The addition of *Dragon's Maze* holds some of the things we learned to be true, 
 
 Another part of *Dragon's Maze* that has changed matters is the slowing of the format. Since you no longer have access to three packs chock full of your guild of choice, constructing a deck that is as focused as the ones found in *Gatecrash* and *Return to Ravnica* is incredibly difficult. This, combined with the higher average casting cost and size of the creatures in *Dragon's Maze*, has resulted in a much slower format, one where players are far more willing to dip into a third, even fourth color to fill out their deck. Considering the insertion of all of the Guildgates into the basic land slot, as well as the addition of Cluestones, players have more than enough resources at their disposal to fix their mana. This inherent "color bleed" of the format adds a second, competing pressure to the already complicated dynamic of drafting with *Dragon's Maze*.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/10guildgates.jpg)  
+![](https://i.ormos.uk/b5/53/b553c94bbbb9081efa09de95215153762e9d89dc0b6d6ec79a41e7af0df30613.jpg)\
 *The Guildgates and their addition in the basic land slot of* Dragon's Maze*, combined with the larger average casting cost of creatures in the new set, has created an interesting new dynamic in the* Return to Ravnica *Block Booster Draft.* 
 
  
@@ -82,7 +82,7 @@ While the format is still in its infancy, there are a few players who believe th
 
 "Every guild has a marquee gold card at common. I think the best of them happen to be in the non-Dimir guilds from *Gatecrash*. Gruul has [Zhur-Taa Druid](https://web.archive.org/web/20130518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zhur-Taa+Druid), Orzhov has [Tithe Drinker](https://web.archive.org/web/20130518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tithe+Drinker), Simic has [Beetleform Mage](https://web.archive.org/web/20130518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beetleform+Mage), and Boros has [Viashino Firstblade](https://web.archive.org/web/20130518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viashino+Firstblade). I'm not sure if Wizards planned it this way or if it just worked out, but it sets you up perfectly for Booster Draft."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/4cards.jpg)  
+![](https://i.ormos.uk/52/50/5250e182c2c8dc98c17a5b1babb3d1a71115ff7b7bacaa5f80f50bcf41e2fbbb.jpg)\
 *These gold commons in* Dragon's Maze *can be used to signal the person to your left into certain guilds, setting yourself up for solid picks in the second pack.* 
 
  
@@ -93,7 +93,7 @@ Stark explained, "You get to decide which cards the people on your left see. If 
 
 Stark's first full block Booster Draft was a perfect example of what he tried to convey. Beginning with a [Vorel of the Hull Clade](https://web.archive.org/web/20130518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vorel+of+the+Hull+Clade), he followed that up with a [Zhur-Taa Druid](https://web.archive.org/web/20130518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zhur-Taa+Druid) and a pair of Turn // [Burn](https://web.archive.org/web/20130518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burn)'s. When he received a late [Beetleform Mage](https://web.archive.org/web/20130518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beetleform+Mage), he set himself on trying to draft Simic with a touch of red for his split cards. He hadn't passed any other [Beetleform Mage](https://web.archive.org/web/20130518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beetleform+Mage)s or any other marquee Simic cards, feeling confident that he was going to be able to pick up a good second pack of blue and green cards. In the end, he ended up with a very solid Simic deck splashing for a few powerful red cards, exactly as he had set himself up to do.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/stark_draft.jpg)  
+![](https://i.ormos.uk/80/b0/80b05ea02ff55fa1ba1084d8a8cad0df90155cfe88897dcd820cef744a020b93.jpg)\
 *Ben Stark believes the best route to victory in the full* Return to Ravnica *Block Booster Draft is using the marquee gold commons in* Dragon's Maze *to establish good signals for solid* Gatecrash *picks.* 
 
  

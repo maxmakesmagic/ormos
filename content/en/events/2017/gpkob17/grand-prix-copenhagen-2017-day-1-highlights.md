@@ -61,7 +61,7 @@ render_recovery:
 ---
 A grand total of 1,815 players had traveled to Copenhagen to take part in this massive Modern Grand Prix, filling the hall to capacity. Such turnout wasn't entirely unexpected either, as this marked the first time the hugely popular Modern format returned to the European Grand Prix circuit in about nine months.
 
-![](http://media.wizards.com/2017/events/gpcop17/COP_d1highlights1.jpg)
+![](https://i.ormos.uk/eb/5a/eb5ad40488895d6a9ffe485e08d899c84e686d8e9c9f32e2e0f496f59fc7cd02.jpg)
 
 This tournament, together with the weekend's other event in Kobe, also marked the first time players could incorporate *Amonkhet* cards into their Modern strategies at the Grand Prix level. Most notably, the new addition of [Vizier of Remedies](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vizier+of+Remedies) combined with [Devoted Druid](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid) to generate infinite mana; new cards like [Horror of the Broken Lands](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horror+of+the+Broken+Lands) cycled through decks in preparation for [Living End](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+End); and [As Foretold](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=As+Foretold) allowed players to cast [Ancestral Vision](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision) and [Restore Balance](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restore+Balance) from their hands for free. At least, these were the *Amonkhet* cards expected to make the biggest splash in the format, although the odd [Sheltered Thicket](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sheltered+Thicket) was used in conjunction with [Life from the Loam](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) as well.
 
@@ -71,7 +71,7 @@ Of the 1,815 players in attendance here in sunny Copenhagen, eighteen were Gold 
 
 Meanwhile, at Gold, we had Marc Tobiasch, Simon Nielsen, Magnus Lantto, Immanuel Gerschenson, Valentin Mackl, Michael Bonde, Aleksa Telarov, Pierre Dagen, Marco Cammilluzzi, Javier Dominguez, Thomas Hendriks, Ivan Floch, Mattia Rizzi, Shahar Shenhar, and of course (13) Martin Jůza, variously on the hunt for points to clinch Platinum or guarantee another year at Gold.
 
-![](http://media.wizards.com/2017/events/gpcop17/COP_d1highlights2.jpg)
+![](https://i.ormos.uk/a2/48/a24847c1bcfb6b0934e46ec302c4e95ed2001741cedc1847705760f02edf2229.jpg)
 
 So what was the metagame among these eighteen, within the literal one percent? Well, a full half of them opted for [Death's Shadow](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow), usually employing a Jund base, although two people went with Grixis and [Snapcaster Mage](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) instead of the usual [Tarmogoyf](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)s.
 
@@ -85,7 +85,7 @@ When I asked Simon Nielsen before the tournament what deck he was going to play,
 
 Naturally, that could only mean one thing: the 2014 World *Magic* Cup champion was playing yet another version of [Death's Shadow](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow). While said [Ancient Grudge](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Grudge) didn't make the cut in the end, red remained a fixture in the main deck, white an important splash in the sideboard, and blue ... well, blue was the big innovation his small crew had come up with.
 
-![](http://media.wizards.com/2017/events/gpcop17/COP_d1highlights3.jpg)  
+![](https://i.ormos.uk/00/ab/00abc0317248fef91810bcd77f017f99b24516b7ba6ffafd0a551a64285eebf1.jpg)\
 *Simon Nielsen, Magnus Lantto, and Immanuel Gerschenson all swore by going to the full five colors*
 
 I spoke to two-time Grand Prix champion Immanuel Gerschenson, the master mind behind this iteration of the deck. The Austrian Gold pro had built a number of succesful decks in recent years, and in doing so built quite a reputation as well. He had been tuning the deck for months now and declared that this was the way to go, at least for now.
@@ -190,7 +190,7 @@ Well, I can't possibly tease something like a succesful Faerie deck and then lea
 
 After all, the current consensus top strategy in the format was doing crazy-powerful stuff for one mana, making Mackl's [Bitterblossom](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom), [Spellstutter Sprite](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellstutter+Sprite), and [Snapcaster Mage](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) look rather overcosted in comparison. The Austrian, unperturbed, replied, "And that's exactly what makes my [Fatal Push](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatal+Push) and [Spellstutter Sprite](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellstutter+Sprite) so great."
 
-![](http://media.wizards.com/2017/events/gpcop17/COP_d1highlights4.jpg)
+![](https://i.ormos.uk/26/9c/269c1e291643e5cb34b00de28b40f28653363b802ff9e19ef0142e3241e8004b.jpg)
 
 He elaborated, "[Fatal Push](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatal+Push) really was the game changer here. The problem that Faeries had traditionally was that you had to be heavy in red for [Lightning Bolt](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) which wasn't where you wanted to be and which wasn't even that good. I mean, you could play something like [Disfigure](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disfigure), but that was neither here nor there. [Fatal Push](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatal+Push) on the other hand is basically stronger than the effect of many two-mana removal options!
 
@@ -273,7 +273,7 @@ One of the biggest stories on Day 1 of Grand Prix Copenhagen undoubtedly was [As
 
 Admittedly, it took us until Round 4 to notice Marcus Ewaldh's undefeated run. Ewaldh had entered the tournament with zero byes and with a deck quite unlike any other. Using [As Foretold](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=As+Foretold), he was drawing a ton of cards with [Ancestral Vision](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision) as well as [Wheel of Fate](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wheel+of+Fate). Meanwhile, [Time Warp](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Warp) and [Temporal Mastery](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temporal+Mastery) gave him turn after turn, enough to eventually win via [Chandra, Torch of Defiance](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Torch+of+Defiance)'s ultimate.
 
-![](http://media.wizards.com/2017/events/gpcop17/COP_d1highlights5.jpg)
+![](https://i.ormos.uk/93/c0/93c0770ab1e77d5d3dd07240924ec9d98758550b493f2a8c3fabdd01cdb0aaff.jpg)
 
 He proceeded to lose his first match of the day in the feature match area, but not without "going off" in at least one spectacular game, which had the Twitch chat clamor to see more of the deck. List incoming!
 
@@ -349,7 +349,7 @@ A decidedly different take on [As Foretold](https://web.archive.org/web/20170527
 
 "If you have a planeswalker in play or an [Ancestral Vision](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision) suspended, [Restore Balance](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restore+Balance) can be just brutal," said Shenhar and recounted the story of one particular match against an unfortunate [Valakut, the Molten Pinnacle](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle) player. "My opponent had seven lands in play by turn four, when I cast [Restore Balance](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restore+Balance). I had to discard some irrelevant cards like [Path to Exile](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile), was left with a [Mana Leak](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) and a suspended Vision, but more important was that he lost four of his lands."
 
-![](http://media.wizards.com/2017/events/gpcop17/COP_d1highlights6.jpg)
+![](https://i.ormos.uk/b3/34/b33411359b8a2168045d946187593450f3e85d9f5b8e2a464ef2740aeba3569c.jpg)
 
 Usually, [Restore Balance](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restore+Balance) wasn't working as land destruction in his deck and Shenhar admitted that it wasn't really a [Restore Balance](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restore+Balance) deck designed to get the maximum benefit out of the card. "It's just that you sometimes go turn three [As Foretold](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=As+Foretold), [Restore Balance](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restore+Balance), which is a catch-all type of card and an angle that other red-white-blue decks can't take. There are so many decks in the format which do unfair things whereas your turn-three play might otherwise be [Remand](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) or [Mana Leak](https://web.archive.org/web/20170527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak), when you're already losing on the board. Now you can do super busted stuff too; it creates that kind of dynamic that you can come back even if you're far behind."
 
@@ -443,7 +443,7 @@ These five would lead the field, cut down to 561, into the second day. Learn mor
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpcop17/u_holtmann.jpg)Name:** Niklas Holtmann
+**![](https://i.ormos.uk/e3/fb/e3fb6af100af4a5846be0c11450e96a0bf958fd5b223cd5f97ecf0e06fd25f42.jpg)Name:** Niklas Holtmann
 
 **Age:** 24
 
@@ -467,7 +467,7 @@ Closest game was probably in Round 8 when I didn't have white mana and was stuck
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpcop17/u_perbet.jpg)Name:** Guillaume Perbet
+**![](https://i.ormos.uk/93/fb/93fb1728775be5f40477e4c8087274c881cca894c8dfaa87191a3111c5865278.jpg)Name:** Guillaume Perbet
 
 **Age:** 32
 
@@ -491,7 +491,7 @@ An opponent let me play first after winning the die roll—he cast [Raven's Crim
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpcop17/u_ortizros.jpg)Name:** Cristian Ortiz Ros
+**![](https://i.ormos.uk/7b/0d/7b0d056a6fdf17b17a433743155f94a9c5ef6407a22dd19f41e105c819e176b5.jpg)Name:** Cristian Ortiz Ros
 
 **Age:** 23
 
@@ -515,7 +515,7 @@ Versus Eldrazi Tron, I kept a hand with one land on the play, and I needed a dif
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpcop17/u_ramispascual.jpg)Name:** Toni Ramis Pascual
+**![](https://i.ormos.uk/40/e7/40e7c0fce917301e78544b78ab41b40ccea2b748390160d840b647825f20bc88.jpg)Name:** Toni Ramis Pascual
 
 **Age:** 25
 
@@ -539,7 +539,7 @@ In game three against [Living End](https://web.archive.org/web/20170527000000/ht
 
 * * *
 
-**![](http://media.wizards.com/2017/events/gpcop17/u_halonen.jpg)Name:** Teemu Halonen
+**![](https://i.ormos.uk/02/38/0238020e1a2c4c06c0b093d6b66c97723b0fe40fa7cd87ad09b277423c016a19.jpg)Name:** Teemu Halonen
 
 **Age:** 25
 

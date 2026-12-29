@@ -85,7 +85,7 @@ Sperling was on the board before Oliver even took his first turn, thanks to Stea
 
 Oliver returned the [Monastery Swiftspear](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) favor, and Sperling had [Lightning Bolt](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) in kind. [Gitaxian Probe](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe) from Oliver revealed a similar hand for Sperling, and the two went back to facing off in relative parity.
 
-![](http://media.wizards.com/2015/events/gpoma15/20150110-gpomaha-sperling.jpg)  
+![](https://i.ormos.uk/19/e9/19e9f3b998fddabbb8524454118039577eaa1e7a4bf5733ea2957d6acdcaba93.jpg)\
 *“Thanks to [Gitaxian Probe](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe), Matt Sperling kept careful track of what Neal Oliver had used.”*
 
 Things finally broke when Sperling drew a [Treasure Cruise](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) for his turn and it resolved, refilling his hand.
@@ -106,7 +106,7 @@ But it wasn’t to be.
 
 Then Sperling unleashed an entire hand of removal to wipe away Oliver’s side and leave five Elemental tokens behind. [Monastery Swiftspear](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) and [Lightning Bolt](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) joined the fray as Oliver defended his second [Young Pyromancer](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer) of the match. The attack still dropped Oliver to just 6 life.
 
-![](http://media.wizards.com/2015/events/gpoma15/20150110-gpomaha-oliver.jpg)  
+![](https://i.ormos.uk/0a/25/0a25a1e7da714ad79f026fb389902d8907d0886d81824ed31b2074df1897af06.jpg)\
 *“Neal Oliver worked hard to keep pace with Sperling in every game.”*
 
 There was a moment in between the exchanges, however, when Sperling knew Oliver had [Thought Scour](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Scour) but still left [Treasure Cruise](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) on top of his library with [Serum Visions](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions). Oliver didn’t know what it was, but Sperling grimaced when the Scour milled it away.

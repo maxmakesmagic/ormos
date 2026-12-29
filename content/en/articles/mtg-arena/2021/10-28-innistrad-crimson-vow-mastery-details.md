@@ -84,7 +84,7 @@ render_recovery: []
 
 # *Innistrad: Crimson Vow* Mastery Pass
 
-![MTG Arena Mastery Pass main image featuring Sorin the Mirthless avatar; black bat pet; and Chandra, Dressed to Kill and Sigarda's Summons card sleeves](https://media.wizards.com/2021/images/daily/9lJy32s1Qxbr_850.jpg)
+![MTG Arena Mastery Pass main image featuring Sorin the Mirthless avatar; black bat pet; and Chandra, Dressed to Kill and Sigarda's Summons card sleeves](https://i.ormos.uk/e3/f4/e3f483b4ea9d5c51817b7fd1245c2b9e618bb151dddc746113765223cf238a7d.jpg)
 
 ## Avatar
 

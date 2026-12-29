@@ -2506,7 +2506,7 @@ render_recovery:
 ---
 This past weekend crowned a number of new 2010 [National Champions](/en/articles/feature/2010/08-22-utter-leyton-johannsen-and-jackson-crowned-national-champs). Even better—especially for you at home, who were not lucky enough to view the action in real life—we have some awesome new looks at some of our favorite archetypes ... plus a couple of brand new ones! One of the most diverse—inspired even—Standard formats in years continues with names you might already know, like Mythic Conscription and Pyromancer Ascension, plus soon-to-be favorites like Dredge-uh-Vine and Soul Sisters. Let's go!
 
-![](http://media.wizards.com/images/magic/daily/td/td105_chart1.jpg) 
+![](https://i.ormos.uk/a6/09/a6097b2924a1a29e3f9601f32e3dcc593bd9b3c34269cf20146547204777c1ea.jpg)
 
   
 
@@ -2723,7 +2723,7 @@ Who has inherited the bounties of the graveyard? Fauna Shaman.
 
 The Dredgevine decks of previous seasons already played Misty Rainforest and Verdant Catacombs to power up Hedron Crab. But now those green-fetching options are going for—believe it or not—*actual Forests!* The secret to this deck's synergy is that Fauna Shaman can set up the same kinds of absurd draws that Merfolk Looter and Enclave Cryptologist did in the past ... but actually aim.
 
-![](http://media.wizards.com/images/magic/daily/td/td105_Vengevine.jpg) 
+![](https://i.ormos.uk/61/c2/61c2dfb5ccadaec9b0333dc631727cec4233df011772dbbc9afeaab1a28759af.jpg)
 
   
 
@@ -2824,7 +2824,7 @@ And there were all kinds of different factors around when to get an Eye of Ugin.
 
 One of the limitations we have lamented for some weeks is the seeming randomness of ramp-on-ramp mirrors. It often feels like one mage has two accelerators and the other—especially on the draw—has his or her hands tied (or is forced to mulligan without a way to get big faster).
 
-[![](http://media.wizards.com/images/magic/daily/td/td105_solRIng.jpg)](/en/articles/arcana/2010/01-04-announcing-from-the-vault-relics-2) 
+[![](https://i.ormos.uk/16/11/16119197f898b3c6982ce896098ab7778cf896a6bfdf716fd14a0725d4bb70b8.jpg)](/en/articles/arcana/2010/01-04-announcing-from-the-vault-relics-2)
 
   
 
@@ -3208,7 +3208,7 @@ I actually playtested against this deck a fair amount (albeit *after* the tourna
 
 Over the course of several games I built up a respect for the deck's overall play. I mean, *of course* this deck should blow out Red Deck or Boros Bushwhacker, but something bigger? Or maybe a combo deck? Turns out it's pretty good there.
 
-![](http://media.wizards.com/images/magic/daily/td/td105_Elspeth_Knight-Errant.jpg) 
+![](https://i.ormos.uk/69/b4/69b40e42cca4d7dc22489304f2f6d0f361c1ff2e551486a47b455657321cb57b.jpg)
 
   
 
@@ -3216,7 +3216,7 @@ Soul Sisters is a great example of synergy overcoming a seeming gap in card powe
 
 This deck plays for a surprisingly long-term game, and litters the board with cards that many players won't deign to interact with ... until it's too late.
 
-![](http://media.wizards.com/images/magic/daily/td/td105_chart2.jpg) 
+![](https://i.ormos.uk/1f/29/1f2917e2289d442a589a6e25dadde6dcd029de8bdaae6496a2b7b269aa1d7862.jpg)
 
   
 
@@ -3548,7 +3548,7 @@ The Gräfensteiner list literally transforms into *a different combo deck!*
 
 Remember when we were talking about how each Pyromancer Ascension player has to think about how he can avoid or beat a hateful sideboard? That first-turn Relic of Progenitus? That damnable Leyline of whatever (Sanctity? The Void? You know, "whatever")?
 
-![](http://media.wizards.com/images/magic/daily/td/td105_Emrakul_the_Aeons_Torn.jpg) 
+![](https://i.ormos.uk/9b/5e/9b5e7a0683b84fa5cfd2a65cd7db24108ed096521a6a7c1c0fce39fbf4579c85.jpg)
 
   
 
@@ -3733,7 +3733,7 @@ From Naya—Cunning Sparkmage and Bloodbraid Elf. Cunning Sparkmage tag teams wi
 
 From Bant—Sovereigns of Lost Alara. This is a "Naya" deck that can "win out of nowhere" a la Mythic Conscription.
 
-![](http://media.wizards.com/images/magic/daily/td/td105_Bloodbraid_Elf.jpg) 
+![](https://i.ormos.uk/7d/c5/7dc577df37c32009cf9686a22c571ea3f27ae446052a142b630078fa9d743db2.jpg)
 
   
 
@@ -3816,7 +3816,7 @@ Again we see the heavy influence of Sun Titan on individual decisions for the wh
 
  **Gather Specimens:** Ka-pow! This might be the single most disgusting thing you can do in response to an Emrakul, the Aeons Torn (whether from Summoning Trap, Polymorph, or even hard-cast); no, I *didn't* counter that. Perfectly awesome against Titans and other bombs as well, of course.
 
-![](http://media.wizards.com/images/magic/daily/td/td105_chart3.jpg) 
+![](https://i.ormos.uk/31/3d/313d6ac61a59f1461818287f3611fc4952002ff5110bb5251f49f62c9c312e7e.jpg)
 
   
 
@@ -4290,7 +4290,7 @@ Despite the presence of his Fauna Shaman engine, there isn't much in the way of 
 
 The deck list we have is fifty-six cards; I presume the missing culprits are four copies of the one-time best card in Standard, Blightning. If this is the case, Morrison's Jund is essentially the modern classic, if a bit light on Bituminous Blasts, making room for a couple of planeswalkers, a couple of Siege-Gang Commanders at the tippy-top high end.
 
-![](http://media.wizards.com/images/magic/daily/td/td105_Slave_of_Bolas.jpg) 
+![](https://i.ormos.uk/86/ee/86ee569d04ca3ba6a25811e97a3d75fb13ee63dae1c6820a4b4090347d168fa1.jpg)
 
   
 

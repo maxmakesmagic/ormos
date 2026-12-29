@@ -65,7 +65,7 @@ Fighting for the ultimate glory here were Seth Manfield and Ondřej Stráský, c
 
 Manfield was a recent addition to East West Bowl, the team which had exploded onto the scene at the previous Pro Tour with Jiachen Tao's victory. He was holding up their banner this round, playing the team's Planeswalker-heavy version of Esper Control. Stráský came equipped with Green-White Tokens, the deck most of Face-to-Face Games had decided on.
 
-![](http://media.wizards.com/2016/events/ptsoi/r16_manfield_strasky.jpg)  
+![](https://i.ormos.uk/aa/29/aa29a580025020e21f1642e13d61b237108b85bb54e098fd39698f20734ddb88.jpg)\
 *The current World Champion and the Czech Republic's top pro faced off to determine who would be competing in Sunday's playoffs.* 
 
 # The Games
@@ -76,7 +76,7 @@ However, Manfield managed to recover remarkably over the following turns, first 
 
 In quite the sudden reversal, Stráský swiftly summoned [Archangel Avacyn](https://web.archive.org/web/20160423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn) at the end of Manfield's turn, then cast [Nissa, Voice of Zendikar](https://web.archive.org/web/20160423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Voice+of+Zendikar) on his, pumped his team, and attacked Manfield down to 3.
 
-![](http://media.wizards.com/2016/events/ptsoi/r16_strasky.jpg)  
+![](https://i.ormos.uk/05/ed/05ed8bd41b281324bce9d9262e587de3b21b0f96434f15a8d65624979ea0d940.jpg)\
 *Stráský was eyeing a third Pro Tour Top 8, an incredible feat for the young pro.* 
 
 Manfield drew his next card, looked for options, found none, and conceded the game.
@@ -87,7 +87,7 @@ Also, this time, Manfield dealt with [Archangel Avacyn](https://web.archive.org/
 
 Jace turned into [Jace, Telepath Unbound](https://web.archive.org/web/20160423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Telepath+Unbound), [Narset Transcendent](https://web.archive.org/web/20160423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narset+Transcendent) continued to provide extra cards; [Negate](https://web.archive.org/web/20160423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) stopped [Gideon, Ally of Zendikar](https://web.archive.org/web/20160423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar), [Silumgar's Command](https://web.archive.org/web/20160423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%27s+Command) returned [Hangarback Walker](https://web.archive.org/web/20160423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) to Stráský's hand when it threatened to grow out of hand, and [Ruinous Path](https://web.archive.org/web/20160423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruinous+Path) took down [Sigarda, Heron's Grace](https://web.archive.org/web/20160423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigarda%2C+Heron%27s+Grace).
 
-![](http://media.wizards.com/2016/events/ptsoi/r16_manfield.jpg)  
+![](https://i.ormos.uk/91/ee/91ee752691b73443c7b96de497810179c1a814c3c4fde346ed89232016c98c7e.jpg)\
 *Manfield already had a World Champion title. Now, he was eying the Pro Tour title that has thus far evaded him.* 
 
 When Manfield added a third Planeswalker to his team in [Sorin, Grim Nemesis](https://web.archive.org/web/20160423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%2C+Grim+Nemesis), Stráský just shook his head in dismay and picked up his cards for another game.

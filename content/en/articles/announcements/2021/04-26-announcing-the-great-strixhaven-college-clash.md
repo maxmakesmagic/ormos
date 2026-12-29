@@ -75,7 +75,7 @@ render_recovery:
 ---
 We are pleased to announce *The Great Strixhaven College Clash* three-part miniseries premiering on **April 29**. With narrator [Sue Perkins](https://twitter.com/sueperkins?lang=en) and host [Alasdair Beckett-King](https://www.youtube.com/channel/UCq5btGtqdn4CpvU0xTXaelA), we are celebrating the *Strixhaven* set release in style with an entertaining comedy-driven competition where five students, one from each of the five opposing Strixhaven colleges, put their knowledge of *Magic* to the test.
 
-![STX College Clash logo](https://media.wizards.com/2021/images/daily/XOM5Tnh6Ol.jpg)
+![STX College Clash logo](https://i.ormos.uk/67/82/6782162a57823d167d6d0957dc343263b4b65a75037a71ea8933470ecbe79c1c.jpg)
 
 Eager to learn more about this unique series?  
   
@@ -91,7 +91,7 @@ Now, time to meet the *Magic* Students:
 
 Each student will represent one of the five Strixhaven colleges: Lorehold, Silverquill, Witherbloom, Quandrix, and Prismari.
 
-![STX College Clash cast photo](https://media.wizards.com/2021/images/daily/VsDuNjAuZp.jpg)
+![STX College Clash cast photo](https://i.ormos.uk/ec/cf/eccf7bbcf91700ddca7602bbc956b89999677ed0a9c0e37a1b7e0e7efe215274.jpg)
 
 Our students will not be alone in their challenges, as each will be guided and carefully coached by one of our *Magic* mentors, all with shining *Magic: The Gathering* credentials:
 

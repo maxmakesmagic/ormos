@@ -87,7 +87,7 @@ Our story starts on [my Tumblr](http://gavinverhey.tumblr.com/). I'm always up f
 
 Recently, there was a discussion about one such format—Pauper Commander (which I'll get to in a second)—on my Tumblr, and [so I asked this](http://gavinverhey.tumblr.com/post/104642877511/after-hearing-about-pdh-pauper-commander-with-an):
 
-![](http://media.wizards.com/2014/images/daily/rc20141209_gavintumblrembed.jpg)
+![](https://i.ormos.uk/be/f8/bef83e8dc61107c4fb4db549179103c6c07ae716e14730c8e90df315d8317790.jpg)
 
 Cue the stream of people telling me about their favorite formats.
 
@@ -99,7 +99,7 @@ Let's go!
 
 It all started [with this](http://gavinverhey.tumblr.com/post/104609323941/have-you-ever-heard-of-pauper-commander-you):
 
-![](http://media.wizards.com/2014/images/daily/rc20121209_diamonddragon21embed.jpg)
+![](https://i.ormos.uk/dd/ee/ddeed3bf1e9644c011fe0cf4b6f5adbfea10caec16fe237cde99f056c8fd16e2.jpg)
 
 So the format works exactly like [Commander](http://mtgcommander.net/rules.php) with commons…except you get to use *any uncommon creature as your general?!? Fascinating!*
 
@@ -111,7 +111,7 @@ I love formats that constrain you like this because you get to play with a lot o
 
 After some thought, my off-the-cuff answers was:
 
-![](http://media.wizards.com/2014/images/daily/rc20141209_gavinanswerembed.jpg)
+![](https://i.ormos.uk/17/79/17793771a57765b3055302e44fef15347928e3d4e7d8055cc9c21bdf0bc1fcf9.jpg)
 
 When I wrote that, I didn't expect to be writing an article about it—but I stand true to my word. Those do sound like a lot of fun to work on!
 
@@ -268,7 +268,7 @@ Pauper Commander looks like a great time to play! Give it a try.
 
 Veering away from the Commander space momentarily, something else fresh and new was presented that greatly intrigued me:
 
-![](http://media.wizards.com/2014/images/daily/rc20141209_perfectpoolembed.jpg)
+![](https://i.ormos.uk/a5/7d/a57df976a015fd1c626eef71e78bcc7eec2e2f838aba972b122ba9ac9736d5ee.jpg)
 
 So, to clarify:
 
@@ -373,7 +373,7 @@ I'd love to hear what you'd do here—let me know on [Twitter](https://twitter.c
 
 Looking for something a bit less…prepared? Well, Disappointedreader (who is hopefully not actually as that name implies) brought up something that doesn't necessarily require you to "go deep" on [Gatherer](https://web.archive.org/web/20141209000000/http://gatherer.wizards.com/Pages/Default.aspx) like you would for Commander or Perfect Pool. It's the Cubelet!
 
-![](http://media.wizards.com/2014/images/daily/rc20141209_cubeletembed.jpg)
+![](https://i.ormos.uk/ee/26/ee26b95f223d2672e1b93197d787ce1390385050cf3e11542e21ba9f1e143c5c.jpg)
 
 Ah yes, you can always count on the good folks over at [LoadingReadyRun](http://loadingreadyrun.com/)—the one and the same who create the marvelous [Friday Nights](https://www.youtube.com/playlist?list=PL3rP64NRtmbjJFGumln1bvmYHaqhxYvlt)—to come up with something new and fun.
 
@@ -539,7 +539,7 @@ Whether you want to play the slower, more normal game of Cubelet or use your Cub
 
 Last, but certainly not least, is Tiny Leaders! This format was, by far, the most common one mentioned in response to the question I posed. I hadn't even heard of it before—but it's picking up a lot of popularity! Myhandsareblank (which hopefully isn't true, considering how awesome drawing cards is) eloquently summarized it as this:
 
-![](http://media.wizards.com/2014/images/daily/rc20141209_tinyleadersembed.jpg)
+![](https://i.ormos.uk/3b/0c/3b0c7b68aec8d34d74c8b2d1b0faaca207d398f10a9c3b6062a5c0520fd7643b.jpg)
 
 I did a bit of Googling around and it sounds like there are also a couple other elements. The total rules are:
 

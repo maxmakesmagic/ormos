@@ -62,7 +62,7 @@ The reason?
 
 That's where [Nettle Drone](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettle+Drone) comes into play. While its synergy is obvious — play lots of colorless cards to generate lots of untap triggers — it's not used to its fullest unless the entire deck is built with the plan in mind. While it is strong in an aggressive deck it can be used even more potently in a control deck similar to the one Rietzl piloted to a 3-0 record in the first *Battle for Zendikar* draft on Sunday, doing good work without having to enter the red zone to risk a trade. Similarly, [Molten Nursery](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Nursery) formed the backbone of Rietzl's deck and helped him control several games but wouldn't have been nearly as powerful in a more aggressive deck where casting it forces you to take a turn off from casting a creature on curve.
 
-**![](http://media.wizards.com/2015/events/gpwis15/gpwis15_rietzl-01.jpg)**  
+**![](https://i.ormos.uk/1b/af/1baf154cd7e1cb97e40c8552561c375953cb9d1c632d4dae1982f0fd6391d414.jpg)**\
 *Not having much experience at Battle for Zendikar, hall of famer Paul Rietzl leaned on friends David Williams and Tom Guevin to help him prepare for Grand Prix Madison. Their tutelage paid off, as Rietzl went undefeated in his first draft of the day.*
 
 [Nettle Drone](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettle+Drone) isn't the only card that gets better in Draft than sealed. The Allies deck doesn't come together often in Sealed, with the pieces being hard to find or piece together from five colors, but in Draft players are able to focus on the allies in a particular color combination. That can lead to decks with a high ally count and gives hugely increased value to cards like Kalastria Healer, one of the most fearsome allies when it comes in multiples.
@@ -75,7 +75,7 @@ In short, the key to *Battle for Zendikar* draft is have a plan. And for three-t
 
 “In Sealed, you usually want to stretch your mana base and be as greedy as you can, because you'll have the chance to,” he explained. “For example, I think [Fertile Thicket](https://web.archive.org/web/20151011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fertile+Thicket) is really good in Sealed because the games go longer and it helps you find the lands you need to set up something like a big Converge play, but in Draft I think it's almost unplayable because it slows you down so much. Eldrazi are also not nearly as good. In Draft you can pick ‘bad' cards because they have synergy with your deck, even if they're a weaker card overall than something else in the pack.”
 
-**![](http://media.wizards.com/2015/events/gpwis15/gpwis15_oliver.jpg)**  
+**![](https://i.ormos.uk/eb/53/eb535d2e69f732f88735eccb002cded68bc6bfd09f03657b434ab726cbec73a3.jpg)**\
 *Three-time Grand Prix Top 8 competitor Neal Oliver has put in a lot of practice with Battle for Zendikar. A fourth Top 8 appearance is in reach if he can 3-0 the second draft of the day.*
 
 As we head into the home stretch in Day 2 at Grand Prix Madison, both Rietzl and Oliver hope their understanding of the format is strong enough to carry them forward. Both entered the second draft of the day with a shot to advance to the Top 8 with a strong finishing performance.

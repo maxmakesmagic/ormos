@@ -91,7 +91,7 @@ The description also says that this particular Eldrazi "projects a weird aura of
 
 Which you can see clearly in the art:
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_WASdHb9ARs.jpg)
+![](https://i.ormos.uk/0f/5a/0f5a92f51a477bd5669bf5adca8def6f86b521ed744acad85ffa36c6c7e0b7c7.jpg)
 
 Void Winnower | Art by [Chase Stone](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Chase+Stone%22%5D)
 

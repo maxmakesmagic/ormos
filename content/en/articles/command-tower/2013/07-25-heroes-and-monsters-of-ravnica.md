@@ -762,24 +762,24 @@ For each guild, there's a deck ready. Some are filled with familiar cards and po
 
 When you're ready, click on the guild of your choice to jump to a sample deck (or just keep scrolling down to see them all).
 
-![](http://media.wizards.com/images/magic/daily/ct/Tablet_of_the_Guilds_01.jpg) 
+![](https://i.ormos.uk/b9/6d/b96dd4ee6b2b4ca764dee1098b5d8dbceac71d8fa4d00562f549c5f6f8605ac9.jpg)
 
-![](http://media.wizards.com/images/magic/daily/ct/Tablet_of_the_Guilds_02.jpg) [![](http://media.wizards.com/images/magic/daily/ct/Tablet_of_the_Guilds_13.jpg)](#selesnya) [![](http://media.wizards.com/images/magic/daily/ct/Tablet_of_the_Guilds_16.jpg)](#boros) ![](http://media.wizards.com/images/magic/daily/ct/Tablet_of_the_Guilds_23.jpg) 
+![](https://i.ormos.uk/f6/be/f6be7d10f690198c2311166b166a6335b4d5a83fe72edf5ca644119abbd2755a.jpg) [![](https://i.ormos.uk/3a/09/3a09605a53d5b75bb5f831f620eb304f705bad4479846deaa8f45f71a3a515ee.jpg)](#selesnya) [![](https://i.ormos.uk/3d/02/3d02b006d43192cba1aa2c246e5b5ce831fae114226967c26afbbb80dfb25fe1.jpg)](#boros) ![](https://i.ormos.uk/37/64/3764adfc02a5b8710f1021bee57a5401925790524452ef3573b811ad20ab48cd.jpg)
 
-![](http://media.wizards.com/images/magic/daily/ct/Tablet_of_the_Guilds_03.jpg) [![](http://media.wizards.com/images/magic/daily/ct/Tablet_of_the_Guilds_09.jpg)](#simic) ![](http://media.wizards.com/images/magic/daily/ct/Tablet_of_the_Guilds_14.jpg) ![](http://media.wizards.com/images/magic/daily/ct/Tablet_of_the_Guilds_17.jpg) [![](http://media.wizards.com/images/magic/daily/ct/Tablet_of_the_Guilds_21.jpg)](#gruul) ![](http://media.wizards.com/images/magic/daily/ct/Tablet_of_the_Guilds_26.jpg) 
+![](https://i.ormos.uk/80/c9/80c9b45239d9e13e81a0d6dddb26f41da13b74dcf45474c91225b35f485af393.jpg) [![](https://i.ormos.uk/e7/18/e7189a7531fccfeae46040649ac435466b524d7ece6d74fb9fefb57614ae34e1.jpg)](#simic) ![](https://i.ormos.uk/38/13/38137ebe1b946f7d44fb2a4cddb1a6b861192b1031e22e29a72040a7bd531338.jpg) ![](https://i.ormos.uk/d9/8c/d98c2cc40912d0dfb4a8a11541f7c28effbd2cf15b68f24ab1e6710e186ddcd7.jpg) [![](https://i.ormos.uk/5f/6e/5f6e8fd2a1de277ed604e727d6c3cd2484736193853a09b49d4a7362fd684d68.jpg)](#gruul) ![](https://i.ormos.uk/a1/19/a119dce8e3fef236499e41058e634420421787c0aafdae5ae9e93b44c8a5ac8a.jpg)
 
-![](http://media.wizards.com/images/magic/daily/ct/Tablet_of_the_Guilds_04.jpg) [![](http://media.wizards.com/images/magic/daily/ct/Tablet_of_the_Guilds_08.jpg)](#azorius) ![](http://media.wizards.com/images/magic/daily/ct/Tablet_of_the_Guilds_11.jpg) ![](http://media.wizards.com/images/magic/daily/ct/Tablet_of_the_Guilds_18.jpg) [![](http://media.wizards.com/images/magic/daily/ct/Tablet_of_the_Guilds_25.jpg)](#golgari) ![](http://media.wizards.com/images/magic/daily/ct/Tablet_of_the_Guilds_28.jpg) 
+![](https://i.ormos.uk/b1/6f/b16f2a5eb27ce4afb161d386758882ba5ec8667414c0832fd7ff727d9e1a2cf0.jpg) [![](https://i.ormos.uk/12/a0/12a0878a7e6504d42d5f6adec9decc8c7cd5cc57127615afe264ded3a3501d95.jpg)](#azorius) ![](https://i.ormos.uk/79/71/797150dde971a0c660702c081736cd0c0fb5061da7284564da07ae8da17216d3.jpg) ![](https://i.ormos.uk/09/ab/09abc81ec906bc8cd7ddce56d813bc1b17021b49fddb1292e654ee205e678654.jpg) [![](https://i.ormos.uk/3a/66/3a660b6164fc5437263295ccd8432cb00090d232368929a67e5c98214430efeb.jpg)](#golgari) ![](https://i.ormos.uk/b4/88/b488cb2fefba5db90cfce99fcc34f302d6c34d40222c7a2ac7d760ff770594f7.jpg)
 
-![](http://media.wizards.com/images/magic/daily/ct/Tablet_of_the_Guilds_05.jpg) [![](http://media.wizards.com/images/magic/daily/ct/Tablet_of_the_Guilds_10.jpg)](#orzhov) ![](http://media.wizards.com/images/magic/daily/ct/Tablet_of_the_Guilds_15.jpg) ![](http://media.wizards.com/images/magic/daily/ct/Tablet_of_the_Guilds_19.jpg) [![](http://media.wizards.com/images/magic/daily/ct/Tablet_of_the_Guilds_22.jpg)](#rakdos) ![](http://media.wizards.com/images/magic/daily/ct/Tablet_of_the_Guilds_27.jpg) 
+![](https://i.ormos.uk/74/73/74738e0d069eb495c7e6a2784efd63d455ea7e20e035a06308dddbbe09dff909.jpg) [![](https://i.ormos.uk/aa/1a/aa1a4cc9df6dfcfaa1ee943e9259cc294c73842584db2e17796f99813ef2f2c0.jpg)](#orzhov) ![](https://i.ormos.uk/23/99/2399df813036745ab60a694fa017790381a381f8a39334b3c9c993019718efbd.jpg) ![](https://i.ormos.uk/1f/37/1f3793c12ca799c77e16874bf0a7b84b746d5f410e3f23f2bed2c3b4cbec944b.jpg) [![](https://i.ormos.uk/22/e0/22e0aa5eedbe7d483cbc21833f7d4cae5a401eed491ae1bc6bd4e97b9f4316d6.jpg)](#rakdos) ![](https://i.ormos.uk/60/0c/600c00b73bcaf6f9a487be79a5faa0856e2d6cb01fb0a5a7897de38d67f05a4b.jpg)
 
-![](http://media.wizards.com/images/magic/daily/ct/Tablet_of_the_Guilds_06.jpg) [![](http://media.wizards.com/images/magic/daily/ct/Tablet_of_the_Guilds_12.jpg)](#dimir) [![](http://media.wizards.com/images/magic/daily/ct/Tablet_of_the_Guilds_20.jpg)](#izzet) ![](http://media.wizards.com/images/magic/daily/ct/Tablet_of_the_Guilds_24.jpg) 
+![](https://i.ormos.uk/6f/97/6f972663ca2e650282b4c04bd192152f9ada6896a1621b6852fb88e2fb67ea72.jpg) [![](https://i.ormos.uk/47/5c/475cdbdd7e015b6645366d224f61f47341cb961329b9a61f7d0c21b6c459c4c5.jpg)](#dimir) [![](https://i.ormos.uk/0f/a2/0fa215fa058941a3e397f5fe3c281ae0213b94a009a2fcc995db17bba8620065.jpg)](#izzet) ![](https://i.ormos.uk/e0/61/e061a87f597f546dd02ea348cbf19eabf29b6f8012611c39aa580a239f4647e5.jpg)
 
-![](http://media.wizards.com/images/magic/daily/ct/Tablet_of_the_Guilds_07.jpg) 
+![](https://i.ormos.uk/f4/70/f470905c8f67d193d2bcb413c702125d24501902c3f587af5c05f80795214ae8.jpg)
 
   
   
 
-![](http://media.wizards.com/images/magic/daily/ct/ct257_azorius.png) 
+![](https://i.ormos.uk/e5/59/e5594d868d9076d0d5768b358346c9941f1e07e5232c4d1288909ad8d471affb.png)
 
   
   
@@ -911,7 +911,7 @@ Lavinia of the Tenth is a proactive choice of commander. Locking down powerful E
 
 Unlike Isperia, Supreme Judge, Lavinia lends herself to a deck that wants to take control. Cole pulls no punches to fulfill the Azorius mission of applying the law. 
 
-![](http://media.wizards.com/images/magic/daily/ct/ct257_orzhov.png) 
+![](https://i.ormos.uk/53/9b/539b38bae0d68103bc8797ffec6da001493ea7d1317cfbd0dce68198a151d634.png)
 
   
   
@@ -1036,7 +1036,7 @@ Of all the guild mechanics, extort is the most impressive in multiplayer. Scalin
 
 I recently built a Teysa, Envoy of Ghosts Commander deck that focuses on draining opponents of their life. This take using Obzedat looks very different from mine, and digs into a broader range of cards. In other words, there's a lot more to the drain life theme than appears at first glance. 
 
-![](http://media.wizards.com/images/magic/daily/ct/ct257_dimir.png) 
+![](https://i.ormos.uk/c6/3f/c63fc153cc21fc930cf4c12fb6e7f7f27ba8b359b353c14930ce7d9e64b57042.png)
 
   
   
@@ -1167,7 +1167,7 @@ Copying creatures is a classic Commander tactic for blue. In a world of Dragons 
 
 Copy, kill, bounce, repeat. It's a solid foundation for blue-black to build on, and Lazav is uniquely positioned to benefit no matter how creatures end up in the graveyard. Mirko Vosk, Mind Drinker can eat normal library with ease, but only Lazav can turn the best your opponents have into their worst nightmares. 
 
-![](http://media.wizards.com/images/magic/daily/ct/ct257_izzet.png) 
+![](https://i.ormos.uk/e3/df/e3df90a173ba136e3d8f83f3a077edb148b86b04de2c266b0363d3b52b44d4cf.png)
 
   
 
@@ -1291,7 +1291,7 @@ It doesn't take a Dracogenius to figure out that the Izzet are a strange bunch. 
 
 It's not quite control, and it's certainly not quite conventional. While our Melek, Izzet Paragon deck [also went for an alternative theme](/en/articles/command-tower/2013/06-13-the-experiment-must-go-on), commanding with the power of Niv-Mizzet on your side is hard to turn down. 
 
-![](http://media.wizards.com/images/magic/daily/ct/ct257_rakdos.png) 
+![](https://i.ormos.uk/4f/e6/4fe605079d0c3cacabd50df75c62ccf6035aef8ab5d8292c8dd871839ce8dab6.png)
 
   
   
@@ -1407,7 +1407,7 @@ Sometimes, accidents happen. Unsigned emails, missing cards, and more have all c
 
 Fortunately, this deck needs little explanation. Demons, Dragons, and spells that cause damage to opponents works well with a commander who rewards for you doing just that. Discard and destruction follow quickly once Rakdos hits the table. Who needs words when the only thing you speak is pain?
 
-![](http://media.wizards.com/images/magic/daily/ct/ct257_gogari.png) 
+![](https://i.ormos.uk/ce/dc/cedcf4d46233d38f71cfef129ba517cc5bc135c01ba39b3ad60255ef287a53ff.png)
 
   
   
@@ -1522,7 +1522,7 @@ Speaking of community decks, Melek wasn't the only legendary creature from Ravni
 
 The recursion and sacrifice effects working in tandem provide plenty of power to anyone who wants to wield the Golgari, and all [the details of how this deck works are just a click away](/en/articles/command-tower/2013/04-25-going-big-and-going-home). 
 
-![](http://media.wizards.com/images/magic/daily/ct/ct257_gruul.png) 
+![](https://i.ormos.uk/1e/09/1e09e611fc86b32450f61ec440b2fa0bd554c3808c25c88056bf5ce13168ee3e.png)
 
   
   
@@ -1642,7 +1642,7 @@ If you enjoy the Gruul and playing to their strengths, you've tried your hand at
 
 Yes, there's still smashing and crashing. But the real goal isn't to simply attack your opponents to death, but blow their life straight off the top. It's potent, surprising, and complex in interesting way. It's refined for the Gruul, but just as savage in every way.
 
-![](http://media.wizards.com/images/magic/daily/ct/ct257_boros.png) 
+![](https://i.ormos.uk/21/fb/21fb8d0e0ab5fca04ae7d5cc2bba076c2b455b86090784ae5c6c87ac6d8f9e09.png)
 
   
   
@@ -1784,7 +1784,7 @@ The Boros are near and dear to my heart. When I opened Aurelia, the Warleader at
 
 There was a Tajic, Blade of the Legion deck that came through and looked fairly similar too, since, well, attacking is awesome and doing it well works! The Boros mix battlefield-commanding power with the aggression and speed needed to make good clearing the way. Setting up situations where your army sweeps in after stymieing everyone else's is precisely how Aurelia herself would handle matters. 
 
-![](http://media.wizards.com/images/magic/daily/ct/ct257_selesnya.png) 
+![](https://i.ormos.uk/7f/75/7f75c17aaab398d70b98fa035e407ea7fa46900c54129ba470865f150b7fcde9.png)
 
   
   
@@ -1909,7 +1909,7 @@ JT didn't say anything about this Trostani, Selesnya's Voice deck, but it's obvi
 
 The variety and potential to surprise opponents with [Bird, Beast, Wurm, Spirit, and other tokens is reason enough](/en/articles/feature/2013/04-18-an-appreciation-for-tokens) to consider slipping Emmara Tandris in here, but Trostani can do plenty without her. 
 
-![](http://media.wizards.com/images/magic/daily/ct/ct257_simic.png) 
+![](https://i.ormos.uk/92/57/92570df15235e717a3441ae1ce2c3a296dc5703821be72c490c34c7139f9cb87.png)
 
   
   
@@ -2071,7 +2071,7 @@ Stop back next week when our exit from Ravnica is complete. See you then!
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

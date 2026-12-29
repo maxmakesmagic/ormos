@@ -58,7 +58,7 @@ First off he mentioned how impressed they were with the venue. He said it was on
 
 I asked what it was like to come over at relatively short notice to run this Grand Prix. He answered that it was fairly daunting. They might have only been running GPs in the United States for the past three years, but that had been long enough to become familiar with most of the staff. Before the tournament began he said he gave a speech to the judging crew. For a US Grand Prix he would recognize most of the faces in the crowd. For GP Liverpool it was only a few familiar faces.
 
-![](http://media.wizards.com/2015/events/gpliv15/Mashi-Scanlan.jpg)  
+![](https://i.ormos.uk/37/3f/373f95b343f90b800182cb733a75f0bd57e81c87fae037f1176980a8ddcfcd62.jpg)\
 *Mashi Scanlan*
 
 "That takes you out of the comfort zone. For an American GP I'd know the staff, know their capabilities and know the best person to go to. Here I don't have that familiarity."

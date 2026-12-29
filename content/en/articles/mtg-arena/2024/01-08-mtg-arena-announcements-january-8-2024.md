@@ -74,7 +74,7 @@ render_recovery: []
 
 ## Preorders for *Murders at Karlov Manor* Start Next Week
 
-[![Murders at Karlov Manor logo featuring the main characters from the Magic stories posing in an elegant room](https://media.wizards.com/2024/images/daily/9ukoMb8DTPSC.jpg)](https://web.archive.org/web/20240108000000/https://magic.wizards.com/en/products/murders-at-karlov-manor) 
+[![Murders at Karlov Manor logo featuring the main characters from the Magic stories posing in an elegant room](https://i.ormos.uk/2b/04/2b0412839920c0a5d0f655e653f6d5d79c0c98b09165b989b10863c9de94d503.jpg)](https://web.archive.org/web/20240108000000/https://magic.wizards.com/en/products/murders-at-karlov-manor)
 
 Murder, mystery, and good old-fashioned sleuthing come to *MTG Arena* with [the release of *Murders at Karlov Manor* on February 6](https://web.archive.org/web/20240108000000/https://magic.wizards.com/en/products/murders-at-karlov-manor). Set yourself up for a winning head start when preorders go on sale next week!
 
@@ -82,7 +82,7 @@ Murder, mystery, and good old-fashioned sleuthing come to *MTG Arena* with [the 
 
 ## First Qualifier Weekend for Arena Championship 6 This Weekend
 
-[![Qualifier Play-In Explorer January 2024](https://media.wizards.com/2024/images/daily/2024-01_play-in.jpg)](https://magic.gg/events/qualifier-weekend) 
+[![Qualifier Play-In Explorer January 2024](https://i.ormos.uk/43/5e/435e803cbb65d8b207acffdd7a0bdf765116ecbfcd87930c253027e82d2bcbbb.jpg)](https://magic.gg/events/qualifier-weekend)
 
 Be among the first players to qualify for Arena Championship 6! Beginning this Friday, January 12, run the gauntlet in the Explorer format through [the Best-of-Three Qualifier Play-In](https://magic.gg/events/qualifier-play-in) to grab an invitation to [the Qualifier Weekend that kicks off on Saturday, January 13](https://magic.gg/events/qualifier-weekend).
 
@@ -92,13 +92,13 @@ Then, notch seven wins in the Qualifier Weekend Day One competition for your ent
 
 ## Arena Open: *The Lost Caverns of Ixalan*, January 20–21
 
-[![Card art of Huatli, Poet of Unity by Tyler Jacobson depicting Huatli leading a charge of dinosaurs and riders](https://media.wizards.com/2024/images/daily/splash_lci_huatli_poet_unity.jpg)](https://web.archive.org/web/20240108000000/https://magic.wizards.com/news/mtg-arena/arena-open-the-lost-caverns-of-ixalan-january-20-21) 
+[![Card art of Huatli, Poet of Unity by Tyler Jacobson depicting Huatli leading a charge of dinosaurs and riders](https://i.ormos.uk/54/95/549558c82b6df043dc22ac4c151d06497c89ff597b228ae3402960e0de7f4531.jpg)](https://web.archive.org/web/20240108000000/https://magic.wizards.com/news/mtg-arena/arena-open-the-lost-caverns-of-ixalan-january-20-21)
 
 Now that you've been playing with *The Lost Caverns of Ixalan* for a while, here's another opportunity to put everything you've learned about the set to the test, maybe earn yourself an invitation to the February Qualifier Weekend, and possibly win as much as $2,000!
 
 The [Arena Open: *The Lost Caverns of Ixalan* is coming January 20–21](https://web.archive.org/web/20240108000000/https://magic.wizards.com/news/mtg-arena/arena-open-the-lost-caverns-of-ixalan-january-20-21) where you can have fun and earn prizes. Every player who enters will receive this amazing Quintorius Kand sleeve!
 
-![Multicolored stylized sleeve of two faces of the loxodon Quintorius Kand, one at the top of the sleeve and the other, a mirror of the first, at the bottom of the sleeve](https://media.wizards.com/2024/images/daily/sleeve_quintorius_kand_psydrian_clri7hafecap.png) 
+![Multicolored stylized sleeve of two faces of the loxodon Quintorius Kand, one at the top of the sleeve and the other, a mirror of the first, at the bottom of the sleeve](https://i.ormos.uk/b6/40/b640237b1c31f6c8b03353b43aec485d17a8de5b0fe460d581ff97f5fad1e65b.png)
 
 * * *
 
@@ -191,9 +191,9 @@ The January 2024 Ranked Season begins December 31 at 12:05 p.m. PT and ends Janu
 *   Diamond Reward: 4 *The Lost Caverns of Ixalan* packs + 1,000 gold + Cenote Scout card style + Dire Flail card style
 *   Mythic Reward: 5 *The Lost Caverns of Ixalan* packs + 1,000 gold + Cenote Scout card style + Dire Flail card style
 
-![Cenote Scout card style](https://media.wizards.com/2023/images/daily/cardstyle_lci_cenote_scout.png) 
+![Cenote Scout card style](https://i.ormos.uk/26/b3/26b333342eb0d208d8d57fe25af388225408d808a5e4dc2f1499a4b906d54333.png)
 
-![Dire Flail card style](https://media.wizards.com/2023/images/daily/cardstyle_lci_dire_flail.png) 
+![Dire Flail card style](https://i.ormos.uk/4b/12/4b1223d41879ace20fd80c4844169a9b863cecc0b72f7bc3cdbb8e43602e10d8.png)
 
 * * *
 

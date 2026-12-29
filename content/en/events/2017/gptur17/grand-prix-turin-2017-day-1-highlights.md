@@ -61,7 +61,7 @@ render_recovery:
 ---
 They came from near and far, from all corners of Europe and beyond: A total of 926 competitors braved the heat of Italy's late summer and made their way to Turin to do battle in Standard, to fight for fame and fortune, points and prizes.
 
-![](http://media.wizards.com/2017/events/gptur17/TUR_d1highlights1.jpg)
+![](https://i.ormos.uk/ff/2b/ff2b62570194d5a805e08d235e4ace5ef3d4374a625f4e2bdee2d8227dca9b97.jpg)
 
 This past year's Standard had suffered many trials and tribulations, including a number of bannings. But, by all accounts, the format was in a very good place finally and had been for several months now. It would be remembered fondly and this, the last Grand Prix to feature *Battle for Zendikar*, *Oath of the Gatewatch*, *Shadows over Innistrad*, and *Eldritch Moon* in Standard, was almost certainly going to end on a high note. 
 
@@ -71,7 +71,7 @@ Before the Grand Prix I spoke with coverage colleague and Constructed crack Fran
 
 "In the beginning we'll get a little bit of everything in the feature match area. Then toward the end of the day we'll start to see a lot of Temur Energy. The deck performed exceedingly well two weeks ago and is something of a favorite going into the tournament.
 
-![](http://media.wizards.com/2017/events/gptur17/TUR_d1highlights2.jpg)  
+![](https://i.ormos.uk/5a/cb/5acb9476954baf03bc06ade8ea28655f4c834261c7a3de7ff69d0557e68c3966.jpg)\
 *Hall of Famer Frank Karsten giving expert analysis from the coverage booth* 
 
 "Maybe with the 9-0 decks already, but certainly on Day 2, I expect a lot of decks which beat Temur Energy, such as, for example, [Approach of the Second Sun](https://web.archive.org/web/20170902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Approach+of+the+Second+Sun). Maybe go over the top of Temur Energy with some [Torrential Gearhulk](https://web.archive.org/web/20170902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk) Control or Red-Green Ramp. [God-Pharaoh's Gift](https://web.archive.org/web/20170902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=God-Pharaoh%27s+Gift) can probably do that too.
@@ -92,7 +92,7 @@ When asked whether getting to finish three games with a slow control deck like t
 
 "It's an almost embarrassingly simple deck," Summersberger laughed.
 
-![](http://media.wizards.com/2017/events/gptur17/TUR_d1highlights3.jpg)  
+![](https://i.ormos.uk/28/50/2850d6751b4efe4483d7319486274dfcb747ef91512cef4de07019d461bc0391.jpg)\
 *Helmut Summersberger, Mark Litvak, and David Brucker* 
 
 Which isn't to say that Brucker and Summersberger, along with GP quarterfinalist Mark Litvak, hadn't come up with some tech. In fact, while they chose to play [Approach of the Second Sun](https://web.archive.org/web/20170902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Approach+of+the+Second+Sun) because of its good matchup against Temur Energy, they also came prepared for the mirror. Helmut Summersberger had the honor of winning one of those in his first round of the day, live on camera.
@@ -172,7 +172,7 @@ Of the fifteen players with three byes, four each were on Ramunap Red and Temur 
 
 Notably, both Platinum pros in attendance had picked the mono-red deck, so when I got the chance I asked the world's current No. 6 Martin Jůza why a double-digit number of Mountains was a good idea this weekend.
 
-![](http://media.wizards.com/2017/events/gptur17/TUR_d1highlights4.jpg)  
+![](https://i.ormos.uk/58/21/5821ad92376b588e893650b2f55b96721fe4041c494e687557f5a2646ea976c9.jpg)\
 *Martin Jůza, ready with red* 
 
 "It's just a great deck," said the Hall of Famer with a shrug. "[Hazoret the Fervent](https://web.archive.org/web/20170902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazoret+the+Fervent) is busted!"
@@ -260,7 +260,7 @@ For something completely different, far from the familiar fare of Ramunap Red, T
 
 Just these aftermath spells were what put Tobiasch on my radar in the first place, when Matej Zatlkaj told me he had seen Tobiasch do crazy stuff with [Driven // Despair](https://web.archive.org/web/20170902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Driven+%2F%2F+Despair).
 
-![](http://media.wizards.com/2017/events/gptur17/TUR_d1highlights5.jpg)  
+![](https://i.ormos.uk/d4/64/d46427b8ec077c064b45795841b10b37148d71b268ffcaf86db21d2dfdcce4b2.jpg)\
 *Marc Tobiasch, driving people to despair since 2017* 
 
 "Last round, I played [Driven // Despair](https://web.archive.org/web/20170902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Driven+%2F%2F+Despair) for five. Twice. I once cast both halves, drew five, and actually made my opponent discard five as well," Tobiasch recounted with a smile. "Then, in the next game, it was turn six and I activated [Haunted Dead](https://web.archive.org/web/20170902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunted+Dead) during my opponent's upkeep and emerged [Elder Deep-Fiend](https://web.archive.org/web/20170902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Deep-Fiend). My opponent cast [Torrential Gearhulk](https://web.archive.org/web/20170902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk) to flash back a counterspell. But he was tapped out all the same and I still got back multiple [Prized Amalgam](https://web.archive.org/web/20170902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prized+Amalgam) at end of turn. In my turn, I bounced the Gearhulk with [Consign // Oblivion](https://web.archive.org/web/20170902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consign+%2F%2F+Oblivion) and used the aftermath of [Driven // Despair](https://web.archive.org/web/20170902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Driven+%2F%2F+Despair) to make him discard his whole hand, including the Gearhulk."
@@ -344,7 +344,7 @@ He said that his deck's mono-red matchup was about fifty-fifty. "Everything else
 
 As always, we wrap things up with the indomitable, the invincible, the inimitable 9-0 players! Only four of the original 926 competitors sported a spotless record after the first day's nine rounds. They would lead the field, cut down to 304, into the second day. Learn more about them, their decks, and their day below!
 
- **![](http://media.wizards.com/2017/events/gptur17/tur_und_vanetten.jpg)Name:** Bart van Etten 
+ **![](https://i.ormos.uk/44/99/4499733c1886cfdfc0915ca3ce68ec8ea17d70c7842e079561daa2af64ac0710.jpg)Name:** Bart van Etten
 
 **Age:** 22 
 
@@ -368,7 +368,7 @@ Played a close mirror where I had my one-of [Chandra's Defeat](https://web.archi
 
 * * *
 
- **![](http://media.wizards.com/2017/events/gptur17/tur_und_aristei.jpg)Name:** Alessandro Aristei 
+ **![](https://i.ormos.uk/b1/e3/b1e3bf0983bcc5759316bbccb13813e1df34732b7af5922101525c46a53a2d38.jpg)Name:** Alessandro Aristei
 
 **Age:** 29 
 
@@ -392,7 +392,7 @@ My Round 8 against Javier Dominguez, because he is a great player and it was a d
 
 * * *
 
- **![](http://media.wizards.com/2017/events/gptur17/tur_und_bardini.jpg)Name:** Alain Bardini 
+ **![](https://i.ormos.uk/49/b3/49b35d5567e14fffd7bfec746739a2491a9ac6a47bc907d60ba5288a69951314.jpg)Name:** Alain Bardini
 
 **Age:** 33 
 
@@ -416,7 +416,7 @@ In Round 8 I played a Black-Green opponent and I really think the matchup is unf
 
 * * *
 
- **![](http://media.wizards.com/2017/events/gptur17/tur_und_sonzogni.jpg)Name:** Andrea Sonzogni 
+ **![](https://i.ormos.uk/d4/aa/d4aaee6183f52bde5e894d580a2d03054fcef3b5d843d63ee0342c97eeed9638.jpg)Name:** Andrea Sonzogni
 
 **Age:** 27 
 

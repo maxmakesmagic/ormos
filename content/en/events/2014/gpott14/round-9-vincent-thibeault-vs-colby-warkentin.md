@@ -100,7 +100,7 @@ Warkentin's deck finally took pity on him, giving him [Hooting Mandrills](https:
 
 Thibeault seized the opportunity. He tapped five for [Throttle](https://web.archive.org/web/20141122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Throttle) on [Unyielding Krumar](https://web.archive.org/web/20141122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unyielding+Krumar), leaving Warkenting with just the [Parapet](https://web.archive.org/web/20141122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Parapet) to block, and sent his whole team. It was a risky move opposite open mana and a [Seeker of the Way](https://web.archive.org/web/20141122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way), but Warkentin couldn't punish him. He traded the [Seeker](https://web.archive.org/web/20141122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker) for the morph and took seven on the chin.
 
-![](http://media.wizards.com/2014/events/gpott14/r9Warkentin.JPG)
+![](https://i.ormos.uk/1b/04/1b04fa113485025431c436a97ba9fa8788bef793d993c35dc919b68f5dbbed6c.jpg)
 
 *Colby Warkentin*
 

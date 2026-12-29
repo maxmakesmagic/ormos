@@ -94,7 +94,7 @@ render_recovery: []
 
 *Thalia*
 
-![Thalia, Guardian of Thraben](https://media.wizards.com/2021/images/daily/d8sMQN6KFZ.jpg)
+![Thalia, Guardian of Thraben](https://i.ormos.uk/49/ea/49ea36ec3e9c6de887ea0fef2ed91abeb94274a82edefc8f5145a469ff77df28.jpg)
 
 Thalia, Guardian of Thraben | Art by: [Magali Villeneuve](https://web.archive.org/web/20211105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Magali%20Villeneuve%22%5D)
 
@@ -140,7 +140,7 @@ Suddenly, two ethereal, fog-made tentacles slithered out of the mist and enwrapp
 
 "The tears of Avacyn rest above the altar where they can drink the light of the moon, Madam Henrika."
 
-![Henrika, Infernal Seer](https://media.wizards.com/2021/images/daily/RzkelA2i3r.jpg)
+![Henrika, Infernal Seer](https://i.ormos.uk/72/fa/72fa1c26c384b8fd7060d79518257f3fbcea77ccac622274a12a58c4b42babab.jpg)
 
 Henrika, Infernal Seer | Art by: [Billy Christian](https://web.archive.org/web/20211105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Billy%20Christian%22%5D)
 
@@ -186,7 +186,7 @@ Henrika's vile laughter echoed from the walls. She applauded the display, encour
 
 Henrika smiled, rolling her eyes coyly, before she answered, "Perhaps."
 
-![Vampire's Vengeance](https://media.wizards.com/2021/images/daily/SaPAJlz0Yb.jpg)
+![Vampire's Vengeance](https://i.ormos.uk/41/e0/41e074716b9b370f51fe72da5ea7aba8c01d3691a0d9da6762a6f18829fbe855.jpg)
 
 Vampire's Vengeance | Art by: [Chris Cold](https://web.archive.org/web/20211105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Cold%22%5D)
 
@@ -298,7 +298,7 @@ The girl obeyed, passing through Odric and Thalia, traipsing through the puddles
 
 In a final attempt to prolong what now seemed inevitable, Odric gave a scream and erupted from the fanged shackles of the vampire horde. He leaped in front of the sword moments before it was to take Thalia's hand and accepted the full force of the attack across his chest. Blood spurted and spilled out of him like a fountain.
 
-![Hero's Downfall](https://media.wizards.com/2021/images/daily/AoUrVfC2vF.jpg)
+![Hero's Downfall](https://i.ormos.uk/dd/b1/ddb179e84fa1b49aeaec70c50132fa71f120c283946cd984a860ac61c55cc6b5.jpg)
 
 Hero's Downfall | Art by: [Chris Rallis](https://web.archive.org/web/20211105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rallis%22%5D)
 
@@ -330,7 +330,7 @@ A chain reaction of chaos followed, as the bodies of the other Domnathi began to
 
 Looking over her shoulder in horror, Henrika beheld Thalia, staring up at her, eyes fierce and determined. Her gaze was then torn away by a warrior's cry and met the eyes of the one who would end her. Odric was now charging through the air, eyes glowing the color of two crimson suns, fangs flashing, and the sword of Avacyn glowing brighter than ever before.
 
-![Odric, Blood-Cursed](https://media.wizards.com/2021/images/daily/WlKmaEt8HA.jpg)
+![Odric, Blood-Cursed](https://i.ormos.uk/ca/3b/ca3b0954452d7b99f7f3e665b927074da091275ebd437afde0ddcc6a98684237.jpg)
 
 Odric, Blood-Cursed | Art by: [Chris Rallis](https://web.archive.org/web/20211105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rallis%22%5D)
 

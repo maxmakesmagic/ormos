@@ -121,15 +121,15 @@ It's the second-to-last weekend of Grand Prix in 2015 starting tomorrow, and the
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/GP-Brussels-Black.png)
+![](https://i.ormos.uk/32/b2/32b2ad5be17c846fdd2d4b800723953550b6735591d6115377047cdf7750f852.png)
 
 First up is Grand Prix Brussels, featuring two days of Standard in Europe. Join Tim Willoughby, Gabriel Nassif, Marijn Lybaert, Rich Hagon, Steven Leeming, and Neil Rigby in two days of live coverage on the [*Magic* Twitch Channel](http://www.twitch.tv/magic)! Coverage starts 4 a.m. PT/7 a.m. ET/12 p.m. UTC on Saturday, and coverage resumes for Day Two at 12 a.m. PT/3 a.m. ET/8 a.m. UTC on Sunday.
 
-![](http://media.wizards.com/2015/images/daily/GP-Atlanta-Black.png)
+![](https://i.ormos.uk/20/37/2037d796e59670d253474b453d1dc37fc52dbf54d02db0ed7440e534338b699e.png)
 
 Meanwhile, on the other side of the Atlantic Ocean, SCGLive will be bringing you the latest from Grand Prix Atlanta, a two-day *Battle for Zendikar* Limited bonanza. Join Cedric Phillips, Patrick Sullivan, and the rest of the SCGLive crew for two days of live coverage on the [SCGLive Twitch Channel](http://www.twitch.tv/scglive)! It all begins Saturday at 6:15 a.m. PT/9:15 a.m. ET/2:15 p.m. UTC. Coverage resumes Sunday at 6 a.m. PT/9 a.m. ET/2 p.m. UTC.
 
-![](http://media.wizards.com/2015/images/daily/OP20151113_SLC.jpg)
+![](https://i.ormos.uk/90/de/90de1b049f3f36aaba418f5117a538099a1de840cf47ecd10e9fd48ace1b538d.jpg)
 
 The Super League Championship is headed into the playoffs, and Gaby Spartz and Lee Shi Tian are starting off on the right foot with byes due to their 3-0 performances in pool play! For Gaby, her win last week marked an incredible eighth win in a row in Super League matches this year!
 
@@ -141,7 +141,7 @@ Join Randy Buehler and the rest of the Super League Championship crew for the fi
 
 There was only one Grand Prix last weekend, but it was a big one.
 
-![](http://media.wizards.com/2015/images/daily/GP-Seattle-Tacoma-Black.png)
+![](https://i.ormos.uk/55/e4/55e4c8b5cc52526c441b9ca30c355035b4557531fca1cfebbe6cc579e9fabcb0.png)
 
 Grand Prix Seattle-Tacoma featured around 2,000 players from all over the world as they battled in two days of the timeless Legacy Constructed format. Some traveled from nearby regions for their hometown Grand Prix, while others came from across the Pacific *or* Atlantic to take part in one of the year's three Legacy Grand Prix.
 

@@ -80,7 +80,7 @@ render_recovery:
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/WY8J4sD7fy.jpg)
+![](https://i.ormos.uk/7c/d7/7cd7d82695862b34bfeeb557b3c02c72ba26f68c0f58d3fec4602079e4a529eb.jpg)
 
 The job of most expansions is to create an identity for itself to help set it apart from all the sets around it. I believe this upcoming year will have *Magic*'s one hundredth expansion, and we work hard to set each apart. We do this in many ways. We have a unique mechanical identity. We set each expansion usually on a singular world that we get to flesh out. And we tried to set a distinctive emotional tone to make playing this expansion feel different from other *Magic* expansions.
 
@@ -92,7 +92,7 @@ All of this is a long-winded way of saying that *Core Set 2019* isn't trying to 
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/vqAbuIJzWu.jpg)
+![](https://i.ormos.uk/f6/f1/f6f168813244f3cf6108b858e4b1544355b4f6c344fafe26303b1b026984f8c1.jpg)
 
 One of the biggest challenges of making *Magic* is that you have different concerns that often fight against one another. Here are two of them:
 
@@ -104,19 +104,19 @@ Now, these two things come in conflict because there are eight sets in Standard,
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/qdH6SwsXD3.jpg)
+![](https://i.ormos.uk/e5/18/e518668accad291d2d02be3e1a45b85b6207b2ee5d358d3ab5d7b8bea64fbfb0.jpg)
 
 One of the reasons to bring back the core sets is its ability for us to bring back reprints that are harder to do in normal expansions. *Core Set 2019* in particular is us being a lot more aggressive about trying to find reprints for older formats. Is this something we plan to do more of in future core sets? It depends a lot on the success of how the cards we reprinted in *Core Set 2019* do. It's our hope that *Core Set 2019* can be a blueprint moving forward of how to do this.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/FV0wZiGdGD.jpg)
+![](https://i.ormos.uk/1b/1a/1b1a7683e7dfb71882101c6527cccedd644dfe86e4ce66747e33745af59b0765.jpg)
 
 Once we decided to experiment with designing new cards for older formats in *Core Set 2019*, we designed a whole bunch of cards. We only had so many slots, so we picked the ones we thought had the best chance and printed those. If this experiment works, we have a lot of other designs waiting in the wings to try out.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/EWhYiIoV59.jpg)
+![](https://i.ormos.uk/6c/2c/6c2c36408ac45d241c5db397ee769137a980f31fbc516985d2c6d928446c733e.jpg)
 
 Usually when we make a decision and then reverse our decision, we're pretty cautious about making sure whether reversing it is the right thing to do, because the absolute last thing we want to do is reverse it yet again. The audience can understand us trying something and it not working out, but having it toggle back and forth too many times causes the audience to lose confidence in us.
 
@@ -124,7 +124,7 @@ I can say that by all metrics we're observing, *Core Set* *2019* seems to be doi
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/OcEBmceEyU.jpg)
+![](https://i.ormos.uk/5c/6a/5c6ac2e8471d063ede2a71a5b9fb5f8a59b391bc434bb730b3005430f115b868.jpg)
 
 I think the Elder Dragons' designs were more influenced by their flavor than their previous card designs, but a little mechanical influence definitely snuck through.
 
@@ -160,13 +160,13 @@ Like Chromium, [Vaevictis Asmadi, the Dire](https://web.archive.org/web/20180806
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/OtLT838hyV.jpg)
+![](https://i.ormos.uk/bf/4d/bf4da904d704a50deef7c193c828eac85da97b41129b50146f2011e7a84e1e8f.jpg)
 
 When we returned to core sets, we decided to double down on them as entry points for new players. We designed them along with the entire entry-level pipeline to make sure that the core set was maximizing making those products the best that they can be (and feedback we've gotten from stores is that we succeeded). We chose to move away from some previous choices (such as adding in a non-evergreen keyword) that made enfranchised players happy at the cost of adding complexity for the new players. (We offset this, by the way, by designing cards at higher rarities tuned to formats we know enfranchised players play more often.) If you'd like more on this topic, I wrote an entire article about it [back in June](/en/articles/makingmagic/2018/06-18-getting-to-the-core).
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/OB4rcs6TrI.jpg)
+![](https://i.ormos.uk/cb/f2/cbf2ae22c2684138af54641d4d489d99ffe0c48dffeee588ea914f5254ae97a4.jpg)
 
 We've always had the ability to print a single-double sided card. It requires printing an extra double-sided sheet (most cards have normal *Magic* backs, which are preprinted en masse prior to sets being printed) of nothing but that card. Doing this has logistical and, more importantly, financial implications, meaning that it's something that has to be important enough to justify doing. Having *Core Set 2019* built around Nicol Bolas and his past felt like it was central enough to the set to justify.
 
@@ -176,7 +176,7 @@ So, in short, it's something we can do again, but there are a lot of factors tha
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/ToYUJPzYNv.jpg)
+![](https://i.ormos.uk/02/93/0293c11f9624396a8724120915620124c310c149df43108876307813ef2752ef.jpg)
 
 I think my favorite card is [Desecrated Tomb](https://web.archive.org/web/20180806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecrated+Tomb).
 
@@ -186,7 +186,7 @@ I think my favorite card is [Desecrated Tomb](https://web.archive.org/web/201808
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/yEbGbSFN38.jpg)
+![](https://i.ormos.uk/0a/ec/0aec4e10dfbc1f85faf86f8b7f8a459f7f45ce5483368b6f4abc5ee4c983a8d0.jpg)
 
 There are definitely some designs in the set with Commander in mind. I also believe a few of our Modern shots have the potential to see play in Legacy. Legacy-relevant cards in particular are hard to do when they first have to go through Standard. What we tend to have the best success with are cards that are strong but very narrow, so much so that there aren't enough cards in Standard to make a tournament version of the deck. The trick is making the cards feel like they have a purpose in newer formats, even if just casually.
 
@@ -194,19 +194,19 @@ I should note that *Core Set 2019* is our first returning core set. We did a lot
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/Bg9aVk4VSF.jpg)
+![](https://i.ormos.uk/ad/0a/ad0afed6cf3de85d25a983941af9149336729cc2feabf96971d9228e4d110715.jpg)
 
 One of the interesting things about being behind the scenes is having a greater awareness of all the minutiae we have to care about. For example, I believe it's Arcades and not Arcades Sabboth because the latter simply doesn't fit on the card title bar. Both *b* and *h* are pretty fat letters. One of the tricks we can do is to use fewer mana symbols on cards with longer names, but there really wasn't a way to get away with fewer than four mana bubbles. Arcades has to be three colors based on his old card (and the fact that he's part of a three-color cycle), and he's too big, as a Dragon, to only cost three mana. Why don't we just shrink the font size? Because we want the cards to be legible and we need a little wiggle room for when cards are printed in other languages. "The Strategist," for instance, might be longer in a few of the eleven languages in which we print cards.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/lhgXDtxz7O.jpg)
+![](https://i.ormos.uk/b5/31/b531829eebca630654e0f35caead91ef56d02b0a92c4c8438f70d823b58c3297.jpg)
 
 We're in the process of experimenting*. Core Set 2019* played around with using story from the past to be relevant to the ongoing storyline. That doesn't mean every future core set will do the same. I expect us to use the first few as testing grounds to try out different ways we can use the core set to connect to the story and over time to start adopting some ongoing rules as we better understand what does and doesn't work.
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/vfPcch4XU2.jpg)
+![](https://i.ormos.uk/f3/10/f310c1a2e27c16f0b38e2935b60022ada8fe9848f420654bac45ca1ed4a6ae27.jpg)
 
 Back in the day, about fifteen or so years ago, we had this concept for what we called "UBS" (the Ultimate Base Set). The idea was that what we wanted wasn't an ever-changing core set but rather a single locked core set that would always serve as the entry point for the game. We actually spent a lot of time talking about what UBS wanted to be and what cards needed to go in it.
 
@@ -222,7 +222,7 @@ So, on the surface, it seems like a cool idea, but when you dig deeper, you real
 
 * * *
 
-![](https://media.wizards.com/2018/images/daily/0i3aRuEyEt.jpg)
+![](https://i.ormos.uk/50/62/50623f51e22c8a0e4552778050cd0a9d48fb83ae7a2adc175d54d967b78194d9.jpg)
 
 There are a number of reasons. Here are the three most important:
 

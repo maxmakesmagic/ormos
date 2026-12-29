@@ -71,7 +71,7 @@ render_recovery: []
 
 ## *Outlaws of Thunder Junction* on *MTG Arena*
 
-![Outlaws of Thunder Junction logo](https://media.wizards.com/2024/images/daily/splash_otj_3_packs.webp) 
+![Outlaws of Thunder Junction logo](https://i.ormos.uk/9d/90/9d90c5c20e9f170b9145a5f0c12a64c4b712ea5f1638da100583fb8a5726f642.webp)
 
 The latest set is out—have you logged in to get your three *Outlaws of Thunder Junction* packs? Check your player inbox!
 
@@ -91,7 +91,7 @@ There's even more to come, so don't let your mount go barn sour—saddle up and 
 
 ## Bonny Pall Standard Festival April 23–30
 
-![Festival: Bonny Pall Standard, April 23–30](https://media.wizards.com/2024/images/daily/OTJ%20Bonny%20Pall%20Festival%201920x1080.webp) 
+![Festival: Bonny Pall Standard, April 23–30](https://i.ormos.uk/ba/b9/bab9ec1d7921a6a8d38e8dbeb0cfd08879ce92c0c6abf604e093caa5ec13527f.webp)
 
 Bring your Standard deck to this festival event for an opportunity to win card styles! Take new cards from *Outlaws of Thunder Junction* out for a spin, experiment with new deck builds, and do it with a little help from Bonny Pall!
 
@@ -105,27 +105,27 @@ Players start with the Bonny Pall, Clearcutter-inspired emblem with the text, "W
 *   **Structure**: Play as much as you want until the event ends.
 *   **Rewards**:
 
-![Lost Jitte showcase vault frame card style](https://media.wizards.com/2024/images/daily/carstyle_otj_vault_lost_jitte.png)
+![Lost Jitte showcase vault frame card style](https://i.ormos.uk/63/6b/636bb0dd27bf3f891386b0f0a60287cf6034d4a04229a7cdfa463b189977e66f.png)
 
 **Lost Jitte  
 Showcase Vault Frame** 
 
-![Generous Plunderer showcase vault frame card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_vault_generous_plunderer.png)
+![Generous Plunderer showcase vault frame card style](https://i.ormos.uk/56/f8/56f81a4442facf13e58946c2296fe26b2b0977e7c4d0214e61731dab6afb57b4.png)
 
 **Generous Plunderer  
 Showcase Vault Frame** 
 
-![Nexus of Becoming showcase vault frame card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_vault_nexus_becoming.png)
+![Nexus of Becoming showcase vault frame card style](https://i.ormos.uk/ad/20/ad207a70f0104350c29862696db6ee1e2ab82e2ab6ad2a15754efdcd566a634b.png)
 
 **Nexus of Becoming  
 Showcase Vault Frame** 
 
-![Tarnation Vista showcase vault frame card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_vault_tarnation_vista.png)
+![Tarnation Vista showcase vault frame card style](https://i.ormos.uk/24/7b/247bfe632e0946c565b63b16719151b52a835081563ccc3aec950380574aaf67.png)
 
 **Tarnation Vista  
 Showcase Vault Frame** 
 
-![Loot, the Key to Everything showcase vault frame card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_vault_loot.png)
+![Loot, the Key to Everything showcase vault frame card style](https://i.ormos.uk/41/cc/41ccbc44541c0715b6790596b0e37638119f504d384fa753afc4f84c8035b555.png)
 
 **Loot, the Key to Everything  
 Showcase Vault Frame** 
@@ -136,7 +136,7 @@ Showcase Vault Frame**
 
 ## Pro Tour Thunder Junction This Weekend in Seattle!
 
-![](https://media.wizards.com/2024/images/daily/PTOTJ-1080x1080-Schedule.webp) 
+![](https://i.ormos.uk/c8/02/c802c4de6b32d70fcd75fbccaaba961ca8ee22848b0387fb4159faf4c9e40969.webp)
 
 The Pro Tour returns to the Emerald City when [Pro Tour Thunder Junction](https://magic.gg/events/pro-tour-thunder-junction) kicks off in Seattle, Washington, this Friday, April 26 with a trophy and $500,000 in prizes. There's history under that Space Needle, and you can take a nostalgic trip back in *Magic* time with Meghan Wolff's article, [Settle in for Seattle Tales](https://magic.gg/news/settle-in-for-seattle-tales).
 
@@ -223,9 +223,9 @@ The April 2024 Ranked Season begins March 31 at 12:05 p.m. PT (UTC-08:00) and en
 *   Diamond Reward: 4 *Outlaws of Thunder Junction* packs + 1,000 gold + Binding Negotiation card style + Aven Interrupter card style
 *   Mythic Reward: 5 *Outlaws of Thunder Junction* packs + 1,000 gold + Binding Negotiation card style + Aven Interrupter card style
 
-![Binding Negotiation card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_binding_negotiation_prbspc7wf0rz.webp) 
+![Binding Negotiation card style](https://i.ormos.uk/69/b3/69b37dbe114028619d7e2438726da86614800d21d70450993d56ed4a42189baf.webp)
 
-![Aven Interrupter card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_aven_interrupter_bdxrf2mgv6wu.webp) 
+![Aven Interrupter card style](https://i.ormos.uk/74/80/7480bea081bb4374fbdb6b5a7df9a5be7bd1d4eec9434404dca37f7d22c721cb.webp)
 
 * * *
 

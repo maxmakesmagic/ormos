@@ -65,7 +65,7 @@ In *Modern Masters*, all of the cards are reprints, meaning you've probably seen
 
 1.  [Daybreak Coronet](https://web.archive.org/web/20150520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daybreak+Coronet)
 
-![](http://media.wizards.com/2015/images/daily/cardart_DaybreakCoronet.jpg)
+![](https://i.ormos.uk/80/d2/80d295e2c88b00395afcccb1f1b9a8c5b7caa94d7e27aae787ff077a7110b887.jpg)
 
 [Daybreak Coronet](https://web.archive.org/web/20150520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daybreak+Coronet) | Art by [Johannes Voss](https://web.archive.org/web/20150520000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Johannes%20Voss%22%5d)
 
@@ -75,7 +75,7 @@ This is [Daybreak Coronet](https://web.archive.org/web/20150520000000/http://gat
 
 1.  [Vendilion Clique](https://web.archive.org/web/20150520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique)
 
-![](http://media.wizards.com/2015/images/daily/cardart_VendilionClique.jpg)
+![](https://i.ormos.uk/49/07/4907cdfcfb3aa587ed8bbe8db07f008c69b90562f2a0584f920d98be18b8c686.jpg)
 
 [Vendilion Clique](https://web.archive.org/web/20150520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique) | Art by [Willian Murai](https://web.archive.org/web/20150520000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Willian%20Murai%22%5d)
 
@@ -85,7 +85,7 @@ A little piece of trivia: This is actually the third piece of artwork associated
 
 1.  [Shadowmage Infiltrator](https://web.archive.org/web/20150520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator)
 
-![](http://media.wizards.com/2015/images/daily/cardart_ShadowmageInfiltrator.jpg)
+![](https://i.ormos.uk/7b/ca/7bca9f2bb23ba8a41daf08be26c45bf371f6d794394cc244516455bb548b7270.jpg)
 
 [Shadowmage Infiltrator](https://web.archive.org/web/20150520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator) | Art by [Tomasz Jedruszek](https://web.archive.org/web/20150520000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tomasz%20Jedruszek%22%5d)
 
@@ -95,7 +95,7 @@ This was the card created by pro player and *Magic* Hall of Fame member Jon Fink
 
 1.  [Pillory of the Sleepless](https://web.archive.org/web/20150520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillory+of+the+Sleepless)
 
-![](http://media.wizards.com/2015/images/daily/cardart_PilloryoftheSleepless.jpg)
+![](https://i.ormos.uk/8f/68/8f6889984ab1dd95c258474e48331200792ab681ec49acb8ff7d052032192ece.jpg)
 
 [Pillory of the Sleepless](https://web.archive.org/web/20150520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillory+of+the+Sleepless) | Art by [Marc Simonetti](https://web.archive.org/web/20150520000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Marc%20Simonetti%22%5d)
 

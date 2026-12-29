@@ -102,7 +102,7 @@ Hazoret closed her eyes and let go.
 
 Let go of all control. Let go of any restraint. Hazoret let go of any shreds of doubt and uncertainty and fell forward, plunging into fervor, into action, into rage and flame and the seamless dance of her battle frenzy. Her two-pronged weapon slashed through throngs of desert mummies as she charged, a golden blur cleaving the air around her. The wayward cry of a child sent her leaping across the thoroughfare, shielding the boy from a collapsing wall and pushing him toward the arms of his fleeing cropmates. A giant hellion burst up from the ground, smashing through buildings and charging a cluster of citizens. With a word and a thought, Hazoret sent gouts of flame scorching through the air, reducing the monster to ash.
 
-![Chaos Maw](http://media.wizards.com/2017/images/daily/c4rd4r7_YKINrfSCP5.jpg)
+![Chaos Maw](https://i.ormos.uk/4f/9e/4f9e55e54d98cc1ecec9d66570ca367acefb4cafd087c737a6353aebf97e428a.jpg)
 
 Chaos Maw | Art by [Steve Argyle](https://web.archive.org/web/20170705000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Steve+Argyle%22%5d)
 
@@ -152,7 +152,7 @@ It was covered in locusts, a black stain on the blood red skyline.
 
 A guttural roar ravaged Hazoret's throat as she ignited the air around her, sending a wave of fire to burn clean her God-Pharaoh's throne. Countless locusts were disintegrated in the blast, but the smoke had barely cleared before an even larger swarm took the place of those Hazoret had destroyed.
 
-![Forbid](http://media.wizards.com/2017/images/daily/c4rd4r7_oqYkon7rWy.jpg)
+![Forbid](https://i.ormos.uk/b3/8a/b38a07ca61f37bfdccf2c405ba22c1e6041d1d090a8b026aea3a1c38bbf0f85b.jpg)
 
 Forbid | Art by [Richard Wright](https://web.archive.org/web/20170705000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Richard+Wright%22%5d)
 
@@ -172,7 +172,7 @@ Golden horns appeared first, gliding out of the dark portal, gleaming and flawle
 
 The God-Pharaoh had arrived.
 
-![Behold my Grandeur](http://media.wizards.com/2017/images/daily/c4rd4r7_W128cdUE9r.jpg)
+![Behold my Grandeur](https://i.ormos.uk/97/b1/97b12f9f723bacd4767b33748b398ad36e60880273e4d34844859af8bbca5b09.jpg)
 
 [Behold my Grandeur](https://web.archive.org/web/20170705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Behold+my+Grandeur) | Art by [Zack Stella](https://web.archive.org/web/20170705000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zack+Stella%22%5d)
 
@@ -182,7 +182,7 @@ The God-Pharaoh landed before his throne, talons clattering on the polished ston
 
 And he *smiled*.
 
-![Imminent Doom](http://media.wizards.com/2017/images/daily/c4rd4r7_dawcIf3PTB.jpg)
+![Imminent Doom](https://i.ormos.uk/67/ab/67abd73d7fdfcffb883ede0cd823087f0adeae28427f7655d6ca52bbfd1472b3.jpg)
 
 Imminent Doom | Art by [Daniel Ljunggren](https://web.archive.org/web/20170705000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daniel+Ljunggren%22%5d)
 
@@ -190,7 +190,7 @@ Dread flooded Hazoret's body. Rhonas's dying words echoed in her mind as she wat
 
 A spark of violet light burst forth from between his talons, and from the sky, a deluge of black flames streaked down, consuming everything it touched.
 
-![Torment of Hailfire](http://media.wizards.com/2017/images/daily/c4rd4r7_FHiq7tFha6.jpg)
+![Torment of Hailfire](https://i.ormos.uk/15/8c/158c04ef40248bbd0900946e368e5b169a509dd5bde73014b59af901eadabd34.jpg)
 
 Torment of Hailfire | Art by [Grzegorz Rutkowski](https://web.archive.org/web/20170705000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Grzegorz+Rutkowski%22%5d)
 
@@ -228,7 +228,7 @@ Without hesitation, Bontu raised her hand and sent a dark blast of energy at Haz
 
 Hazoret screamed as the spell hit her full force. She felt her mind unravel, the edges of oblivion corroding her sanity, grasping and tearing at thoughts and memories alike. Inside her mind, she conjured healing fires, staunching the spread of shadows with a cauterizing mental blaze.
 
-![Oblivion](http://media.wizards.com/2017/images/daily/c4rd4r7_aPuPYDBy1y.jpg)
+![Oblivion](https://i.ormos.uk/5b/c6/5bc6dd588d011120d07ce1b30299491e959c95c2787ad5d525cf2b230dc84d67.jpg)
 
 Oblivion | Art by [Sidharth Chaturvedi](https://web.archive.org/web/20170705000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Sidharth+Chaturvedi%22%5d)
 
@@ -286,7 +286,7 @@ Hazoret watched the dragon retreat, heard the undead gnaw and writhe over their 
 
 A sudden surge of power pooled before her, and Hazoret looked up just in time to see a wave of shadowy decay ripple forth from the pile of undead. Bontu burst from the heap, surfacing with gasping breath and throwing the inert bodies of monstrosities skyward, her spell slaying all things living and undead near her.
 
-![Bontu's Last Reckoning](http://media.wizards.com/2017/images/daily/c4rd4r7_sCQYzWpFlS.jpg)
+![Bontu's Last Reckoning](https://i.ormos.uk/ec/c2/ecc2070c43c2fab92da41e11ba2fab722862de4f4d000e32c919b98d6bcbbb67.jpg)
 
 Bontu's Last Reckoning | Art by [Victor Adame Minguez](https://web.archive.org/web/20170705000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Victor+Adame+Minguez%22%5d)
 

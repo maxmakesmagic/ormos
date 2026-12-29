@@ -106,7 +106,7 @@ There are two main things to note here. First, the fall of Green Devotion. Secon
 
 This weekend marks a dual Standard Grand Prix in both Toronto and São Paulo. With the Standard metagame shaped by the results of the previous weeks, where are we at right now? Who better to ask than the four players in the entire event with three byes?
 
-![](http://media.wizards.com/2015/events/gpsao15/Left-To-Right.jpg)  
+![](https://i.ormos.uk/1f/12/1f127a477f50d2fa77bd6bbb2f388737b0e44729a805ef5fffa6cc78fa68f7a6.jpg)\
 *From left to right: Martin Jůza, Willy Edel, Paulo Vitor Damo Da Rosa, and Thiago Saporito* 
 
 Martin Jůza stressed how people have noticed that the morph synergy is really good against control. "At the RPTQs, many people transformed their green decks to support [Deathmist Raptor](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor) and [Den Protector](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector), and I think that's also what's going to happen here. We're going to see a lot of morphs. But this has a cascading effect on card choices. For example, [Ashiok, Nightmare Weaver](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashiok%2C+Nightmare+Weaver) is good against Esper Dragons and [Deathmist Raptor](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor), so many Esper Dragons have added that card, even maindeck, which in turn makes [Hero's Downfall](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) in Abzan Aggro better."

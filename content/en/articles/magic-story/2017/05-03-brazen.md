@@ -68,7 +68,7 @@ archive_source:
   sha256: c164eeb285beede41f96b8e1150be106fefe4196aac0ce7a792fdb339d00088b
 render_recovery: []
 ---
-![](http://media.wizards.com/2017/images/daily/AKH_Sun_Pw23e.png)
+![](https://i.ormos.uk/c8/86/c886014887c9e81c0169ece82be062e5fe86c74c475ffc15180e300b708d5549.png)
 
 **Previous story**: [The Hand that Moves](/en/articles/magic-story/2017/04-26-the-hand-that-moves)
 
@@ -130,7 +130,7 @@ We sparred briefly, exchanging a flurry of blows. Djeru fought with a strength a
 
 Djeru hauled me to my feet. "You're good. You could be better. Come."
 
-![Sparring Mummy](http://media.wizards.com/2017/images/daily/c4rd4r7_9BOkZgg7xw.jpg)
+![Sparring Mummy](https://i.ormos.uk/2a/65/2a65031667e3cd838dfd81f98f911c79d3a23fc216469c6318a29ab0801bec8c.jpg)
 
 [Sparring Mummy](https://web.archive.org/web/20170503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparring+Mummy) | Art by [Ryan Pancoast](https://web.archive.org/web/20170503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Ryan+Pancoast%22%5d)
 
@@ -144,7 +144,7 @@ Djeru nodded. "This is indeed a rare treat. Where the other gods had us in near-
 
 With that, Djeru brought me toward a small group seated around a low table loaded with overflowing platters of fruit. Names were introduced, faster than I could remember them all—*Neit, Dedi, how did that minotaur pronounce hers*?—and quickly, Djeru turned the conversation toward the events of the Trial of Solidarity, and how each person at the table contributed to their success. "Setha and Basetha's speed played to our favor, as they dashed across the grounds and retrieved Oketra's arrow while the rest of our crop defended the obelisk." Djeru gestured to the two jackals sitting together, clearly twins. Sharp grins flashed under black fur.
 
-![Trueheart Twins](http://media.wizards.com/2017/images/daily/c4rd4r7_T9CHupJGTI.jpg)
+![Trueheart Twins](https://i.ormos.uk/7d/72/7d725621e89a766251c3bb6343f13aa8214530aa871f00f346365e851424d15e.jpg)
 
 [Trueheart Twins](https://web.archive.org/web/20170503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trueheart+Twins) | Art by [Matt Stewart](https://web.archive.org/web/20170503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Matt+Stewart%22%5d)
 
@@ -156,7 +156,7 @@ With that, Djeru brought me toward a small group seated around a low table loade
 
 "Unless you're a hydra," someone muttered, and all broke out in laughter. Kamat made a show of looking about for the offender, and playful shoves abounded.
 
-![Tah-Crop Skirmisher](http://media.wizards.com/2017/images/daily/c4rd4r7_OMUzCPHuSn.jpg)
+![Tah-Crop Skirmisher](https://i.ormos.uk/2d/af/2daf14bc12a2d10af8f15c141f8a13196344b8e4cd42dd2655c94454aaab0313.jpg)
 
 [Tah-Crop Skirmisher](https://web.archive.org/web/20170503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tah-Crop+Skirmisher) | Art by [Victor Adame Minguez](https://web.archive.org/web/20170503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Victor+Adame+Minguez%22%5d)
 
@@ -184,7 +184,7 @@ The three nodded in greeting, and once again I couldn't help but notice how *you
 
 Djeru smiled and gave Meris a light punch on the shoulder. "Our next Trial is of Ambition, not deference, Meris. None of us could have unraveled the final illusion with the speed and certainty you did."
 
-![Seeker of Insight](http://media.wizards.com/2017/images/daily/c4rd4r7_Z7BGjeMHEy.jpg)
+![Seeker of Insight](https://i.ormos.uk/12/16/12167a23b5c92528a89c909dc13c12daf4c8b24c278dc3b5a1d2d6912a1d3a6e.jpg)
 
 [Seeker of Insight](https://web.archive.org/web/20170503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+Insight) | Art by [Magali Villeneuve](https://web.archive.org/web/20170503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Magali+Villeneuve%22%5d)
 
@@ -224,7 +224,7 @@ I looked at Meris, Imi, Hepthys. *You're all still children.*
 
 "Djeru has taken her loss the hardest." Imi spoke up, her voice soft and soothing, honey melting in the heat. "Death would have been better—even a dishonorable death—for dissenters have no place in the Afterlife." She looked to the lower second sun, hovering just beside the great horn statues in the distance. "And we're so close to that glorious time now. The Hours are almost upon us."
 
-![Approach of the Second Sun](http://media.wizards.com/2017/images/daily/c4rd4r7_9gw4NKWrve.jpg)
+![Approach of the Second Sun](https://i.ormos.uk/9b/5a/9b5a73ea31815118b6dea29f303bcb5a0886a2c844cdaa4df8f195a7391c55ff.jpg)
 
 [Approach of the Second Sun](https://web.archive.org/web/20170503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Approach+of+the+Second+Sun) | Art by [Noah Bradley](https://web.archive.org/web/20170503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Noah+Bradley%22%5d)
 
@@ -236,7 +236,7 @@ Djeru waved his hand. "Enough. You know now. Let us speak no more of this."
 
 I started to object when a sudden hush fell upon all the initiates. A lengthy shadow befell the square as a great form stalked toward us, flanked on all sides by figures adorned in black. The larger sun burned low in the sky, and I squinted against the darkened silhouette haloed in the red light of late afternoon. My eyes took in what could only be another god—towering in height, human in body but with the head of a great and fearsome crocodile, her long snout turned into a sharp grin. She stood, surveying all before her, a mighty staff in one hand, black robes draped over her imposing form. As she approached, an aura of divinity washed over me. Yet the feeling that stirred in my chest did not echo the warmth and calm of Oketra, instead invoking a surge of pride and power.
 
-![Bontu, the Glorified](http://media.wizards.com/2017/images/daily/zqjMMYE4nC.jpg)
+![Bontu, the Glorified](https://i.ormos.uk/38/ed/38ed6b06a7db59f945e2711e11d9e5211e5c4c2722bc51dd7251adec7a93e464.jpg)
 
 [Bontu the Glorified](https://web.archive.org/web/20170503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bontu+the+Glorified) | Art by [Chase Stone](https://web.archive.org/web/20170503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase+Stone%22%5d)
 
@@ -278,7 +278,7 @@ I let out a sigh and realized I had been holding my breath. Others in Djeru's cr
 
 * * *
 
-![Bontu's Monument](http://media.wizards.com/2017/images/daily/c4rd4r7_-r96Psrf1j3.jpg)
+![Bontu's Monument](https://i.ormos.uk/bc/a8/bca8925e047dda91248276661048a6108de1a2870c591a98f8fd50b8e995290b.jpg)
 
 [Bontu's Monument](https://web.archive.org/web/20170503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bontu%27s+Monument) | Art by [Jonas De Ro](https://web.archive.org/web/20170503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jonas+De+Ro%22%5d)
 
@@ -324,7 +324,7 @@ We entered another wide, low-ceilinged chamber that extended quite some length. 
 
 As if on cue, the creature raised its head and stared at us. From a distance, it looked like an enormous lion—but its head ended in the snout and mouth of an alligator. It also was easily three times the size of even the monstrous lions of Bant. Beady red eyes glowed from its thick skull as it lumbered to its feet.
 
-![Baleful Ammit](http://media.wizards.com/2017/images/daily/c4rd4r7_-FQqvVwEFTb.jpg)
+![Baleful Ammit](https://i.ormos.uk/ab/df/abdfd9acf2236f05473c016d3cf01bf87558c2c14ec7ba5d2bbac1ab1b7f74ed.jpg)
 
 [Baleful Ammit](https://web.archive.org/web/20170503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baleful+Ammit) | Art by [Seb McKinnon](https://web.archive.org/web/20170503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Seb+McKinnon%22%5d)
 
@@ -500,7 +500,7 @@ Immediately, the dark shapes of the poisonous snakes converged on Meris. As Meri
 
 ***Watch, Kytheon Iora. Quiet your judgment, and learn.***
 
-![Cruel Reality](http://media.wizards.com/2017/images/daily/cardart_AKH_Cruel-Reality.jpg)
+![Cruel Reality](https://i.ormos.uk/c1/98/c198f929be4d8aee42026f1a54789cb1b16023a82a2b67328be509cc46494e9b.jpg)
 
 [Cruel Reality](https://web.archive.org/web/20170503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Reality) | Art by [Kieran Yanner](https://web.archive.org/web/20170503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kieran+Yanner%22%5d)
 
@@ -592,7 +592,7 @@ The sound of shuffling steps drew my attention. A stream of anointed also exited
 
 The anointed are the remnants of initiates fallen in battle. The missing limbs. The quiet servitude. The stunted cartouches they wore.
 
-![Anointed Procession](http://media.wizards.com/2017/images/daily/c4rd4r7_-1bSukEAd6K.jpg)
+![Anointed Procession](https://i.ormos.uk/51/83/5183d102593b1d74e407cc40a5aea99d0bac4e790c20a0ca791cfb473a14cda6.jpg)
 
 [Anointed Procession](https://web.archive.org/web/20170503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anointed+Procession) | Art by [Victor Adame Minguez](https://web.archive.org/web/20170503000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Victor+Adame+Minguez%22%5d)
 

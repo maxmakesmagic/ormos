@@ -67,7 +67,7 @@ Owen Turtenwald, thanks to impressive performances at Pro Tours and Grand Prix i
 
 For Lévy, his adventures with the World Championship began years ago. In a Top 8 dominated by players from the United States, he was the eighth that held out a stand for the rest of the world. While he fell short there, as captain of last year's French national team he helped secure victory in the 2013 World *Magic* Cup. 
 
-![](http://media.wizards.com/2014/events/2014WC/r12_levy_turtenwald.jpg)
+![](https://i.ormos.uk/33/e0/33e041217792df8dac65ccecfa7c92289c889cbe754923649f79593a08170382.jpg)
 
  *Both France's Raphaël Lévy and the USA's Owen Turtenwald are hanging on, but another loss would prove disastrous for either player's Top 4 hopes.* 
 
@@ -101,7 +101,7 @@ Foundry-Street Denizen, followed by another, was a quick start for Lévy. Turten
 
 That attack put Turtenwald to 1 life, thanks to all the Foundry-Streen Denizen triggers. It was also the 1 life he gained by playing [Jungle Hollow](https://web.archive.org/web/20141203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jungle+Hollow) previously. 
 
-![](http://media.wizards.com/2014/events/2014WC/r12_levy.jpg)
+![](https://i.ormos.uk/0f/9c/0f9cac896424347f63876b337eceb35aa6bb90fe776eac41ad50c4f88d66b84c.jpg)
 
  *Lévy leverages his deck's speed.* 
 
@@ -123,7 +123,7 @@ Undaunted, Lévy played his second [Goblin Rabblemaster](https://web.archive.org
 
 Turtenwald just added a Courser of Cruphix, revealing another to follow next turn on top of his library. While he was missing his land drops, he looked well-positioned at 8 life when Lévy just played a fourth Mountain and passed back. Turtenwald gained 1 life before casting his second Courser, attacking with the first.
 
-![](http://media.wizards.com/2014/events/2014WC/r12_turtenwald.jpg)
+![](https://i.ormos.uk/85/8d/858d6f662f6b5c8503a7cf059880e630a92e9e2cbf5c77a2d98aa98a2053d71e.jpg)
 
  *Turtenwald's deck can quickly take over the late game.* 
 

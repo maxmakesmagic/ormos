@@ -62,7 +62,7 @@ With months to time to test, battle, and prove themselves, every player has a fe
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sphinx%27s%20Revelation)
 
-![](http://media.wizards.com/2014/events/gpslc14/martell_d1.jpg)
+![](https://i.ormos.uk/0d/f9/0df9700c54f01d985644c4303341a1258e1553f46fc5706896c500c733b965bf.jpg)
 
 "[Sphinx's Revelation](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation). The card is extremely powerful. It's oppressive, but it oppresses decks I don't really enjoy playing. I like living in a world where \[Pro Tour Hall of Fame player\] Brian Kibler's decks don't work."
 
@@ -78,7 +78,7 @@ With months to time to test, battle, and prove themselves, every player has a fe
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood%20Crypt)
 
-![](http://media.wizards.com/2014/events/gpslc14/friedman_d1.jpg)
+![](https://i.ormos.uk/f5/4c/f54cfa192a4ac59be62502c6a13ff207c19b213e84eff6bb0f5e297c3b7f2cb7.jpg)
 
 "The shock lands, like [Blood Crypt](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Crypt). Everything else had gotten reasonably stale, but the shock lands allowed a lot of flexibility. I think it would be fun to have a shock lands plus fetch lands manabase in Standard: Everybody could cast all these spells!"
 
@@ -86,7 +86,7 @@ With months to time to test, battle, and prove themselves, every player has a fe
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sphinx%27s%20Revelation)
 
-![](http://media.wizards.com/2014/events/gpslc14/holiday_d1.jpg)
+![](https://i.ormos.uk/2a/27/2a277e8030b8208cba144519b36c38b3813b6ebc8a0d8aea4b716df6d2e83af1.jpg)
 
 "[Sphinx's Revelation](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation). I like it as a pillar of the format. In Block, everything got so midrangey and Revelation goes over the top of everything. It's not just haymaker after haymaker; Revelation is the best."
 
@@ -94,7 +94,7 @@ With months to time to test, battle, and prove themselves, every player has a fe
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sphinx%27s%20Revelation)
 
-![](http://media.wizards.com/2014/events/gpslc14/mcclain_d1.jpg)
+![](https://i.ormos.uk/08/97/08971ae092e8247f0ff74e40b523748d70e8c3f555a5af40900a9f1dc394b2e8.jpg)
 
 "I am going to miss [Sphinx's Revelation](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation). I never seem to do well with it but I always just keep coming back. It's always fun for me to play. It's probably better that it's gone so I'll stop playing with it."
 
@@ -102,7 +102,7 @@ With months to time to test, battle, and prove themselves, every player has a fe
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cartel%20Aristocrat)
 
-![](http://media.wizards.com/2014/events/gpslc14/black_d1.jpg)
+![](https://i.ormos.uk/a9/77/a977a5a9b8310abd6250f37317203618802ba23e321de373bc87240ff361019d.jpg)
 
 "[Cartel Aristocrat](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cartel+Aristocrat). It's a card that lets you do cool things that nobody hates. Nobody is like 'Augh! [Cartel Aristocrat](https://web.archive.org/web/20140907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cartel+Aristocrat)! No!'"
 

@@ -100,7 +100,7 @@ Be the better person.
 
 * * *
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/en_change4-5_pt2.gif)
+![](https://i.ormos.uk/84/e4/84e44ea7777f389f508374b02f56dbf9fbddf93498804a8d83b91f2d8c7c2279.gif)
 
 Now let's look at questions about the [biggest announcement](/en/articles/makingmagic/2014/08-25-metamorphosis) to come out in the past month, which was met with an overwhelmingly (and unexpectedly) positive response.
 
@@ -134,7 +134,7 @@ Note that we are not abandoning new players. We are going to make products speci
 
 **A:** Not while we were designing it. That decision got made after *Journey into Nyx*'s design was done.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/en_schedule.gif)
+![](https://i.ormos.uk/63/05/6305cfe194c0d5c1e71b0e255ae61cb69c9bad0ef7e492232ced54100f7a90c6.gif)
 
 **Q:** [**henro88 said**](http://markrosewater.tumblr.com/post/95776497528/one-thing-really-really-stood-out-about-your-article)**: One thing really, really stood out about your article to me—and that was the business ethics aspect of it. You mentioned twice that you were writing that article as a warning—"This is what you need to know before you buy." I'm on a *Magic* hiatus now, and I'm literally sitting here thinking, "Do I want to buy into Khans?" I find it great that you worded it as accepting that we might not want to continue buying your product rather than trying to beg us to buy more.**
 

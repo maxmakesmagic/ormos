@@ -86,11 +86,11 @@ The original [Tolarian Academy](https://web.archive.org/web/20180326000000/https
 
 Now, let's take a close-up look at that art for Wizard's Lightning and Wizard's Retort:
 
-![Wizard's Lighting](https://media.wizards.com/2018/images/daily/c4rd4r7_FQFxe2s9W0.jpg)
+![Wizard's Lighting](https://i.ormos.uk/56/17/561798aa26558a674aebdee4cf105cb45ae9cb4b5656fca39a3d76089495d4f6.jpg)
 
 Wizard's Lighting | Art by [Grzegorz Rutkowski](https://web.archive.org/web/20180326000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Grzegorz+Rutkowski%22%5d)
 
-![Wizard's Retort](https://media.wizards.com/2018/images/daily/c4rd4r7_rDQ6NW8EgR.jpg)
+![Wizard's Retort](https://i.ormos.uk/82/c2/82c2349d74038a747a85b0047afcad3c1a8c9edb9e82488c9f5aeec0ff5fb3fa.jpg)
 
 Wizard's Retort | Art by [Grzegorz Rutkowski](https://web.archive.org/web/20180326000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Grzegorz+Rutkowski%22%5d)
 

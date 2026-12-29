@@ -71,11 +71,11 @@ render_recovery: []
 ---
 The *Legendary Cube* is coming to *Magic Online* on November 18—check out the [announcement article](/en/articles/magiconline/2015/08-05-announcing-the-legendary-cube) if you missed it the first time around!
 
-![](http://media.wizards.com/2015/mtgo/Legendary_Cube_Logo_v2.png)
+![](https://i.ormos.uk/86/cb/86cb2acf8df6611bdec322ddf79fb5493c30cb0f7837935b3e9a4d070a5fd5bd.png)
 
 We'll be revealing some of the contents of the *Legendary Cube* this week in community interviews, so make sure to check out this week's episodes of [*Magic* the Amateuring](http://www.magictheamateuring.com/) and [The Command Zone](http://www.rocketjump.com/podcasts#thecommandzone) for a special cube preview and an interview with *Legendary Cube* lead developer Adam Prosak! The full Legendary Cube list will be revealed in an article by Adam Prosak next Monday, November 9.
 
-![](http://media.wizards.com/2015/mtgo/Legendary_Cube_Booster.png)
+![](https://i.ormos.uk/10/f2/10f274eb10edde1a17b6b58f42664d3895c771ccac151e8eb8b43be97747a91c.png)
 
 This week, we're showing players how they'll be able to pit their army of legendary creatures against one another in epic confrontations. Announcing *Legendary Cube* events, running from November 18 through December 9!
 
@@ -87,7 +87,7 @@ Because many of the *Legendary Cube* Prize Pack cards are from *Commander (2015 
 
 Remember, Prize Packs are made up of a randomized assortment of 149 cards in six-card boosters from *Commander (2015 Edition)*, *Commander (2014 Edition)*, *Commander (2013 Edition)*, *Magic: the Gathering Commander*, *Magic: the Gathering—Conspiracy*, *Planechase (2012 Edition)*, and *Commander's Arsenal*. There will be one rare or mythic rare in each pack, alongside five uncommons (with a chance that one of the uncommon cards will be replaced by a premium card of any rarity).
 
-![](http://media.wizards.com/2015/mtgo/Legendary_Cube_Prize_Pack.png)
+![](https://i.ormos.uk/f3/e5/f3e5697a5ecfce49e7c9095962b552dc58ed1ba693c1f8de564c06e033736eb2.png)
 
 Still wondering how the *Legendary Cube* will play? Make sure to watch a special Streamer Showdown that's being held on November 12 at 1:00 p.m. and 6:00 p.m. Pacific (UTC-8)! Some of the greatest streamers on *Magic Online* will be getting the chance to draft the *Legendary Cube* live on Twitch a week before release, so tune in for an early look at *Legendary Cube* Draft strategy.
 

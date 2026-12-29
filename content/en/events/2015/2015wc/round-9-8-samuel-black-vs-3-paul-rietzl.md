@@ -68,7 +68,7 @@ Black nominally played along. He named some cards he had seen in Rietzl's pool, 
 
 On the deck matchup itself, Rietzl put it best. "There are two ways \[Black's\] going to beat me," he explained. "I'm going to get totally blown out, or I'm going to barely stabilize, and he'll burn me out. I have to prevent that at all costs."
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_r9_black_rietzl.jpg)  
+![](https://i.ormos.uk/1e/9e/1e9ec61044748e5bb9a8f978b2f03d58bab420a9607161c9219249cb28fad692.jpg)\
 *Paul Rietzl is great at mind games, but so is his teammate Samuel Black.*
 
 Rietzl's Blue Artifact deck had some powerful synergy, but his opponent was full of tricks, and could win out of nowhere. Black had just come off a game where he cast [Act of Treason](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Act+of+Treason) on a renowned [Outland Colossus](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outland+Colossus), then cast a [Call of the Full Moon](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Full+Moon) on it to swing for the exact 15 damage to win out of nowhere. Sam's hoping to replicate that result here.
@@ -81,7 +81,7 @@ Black started with three creatures by turn three: [Abbot of Keral Keep](https://
 
 By the time Black used his fifth turn to cast a [Totem-Guide Hartebeest](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Totem-Guide+Hartebeest) to find [Call of the Full Moon](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Full+Moon), the life totals were 14-12 in the Madisonian's favor. After a [Suppression Bonds](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suppression+Bonds) on the [Ramroller](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ramroller), Black's lead was becoming clear.
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_r9_black.jpg)  
+![](https://i.ormos.uk/a9/b5/a9b55fdccb8edb72e9ff1cf97ea2dc18d70861535672b8aa5f959eeb9694e771.jpg)\
 *Black's deck was full of power, along with plenty of ways to make a win appear out of nowhere.*
 
 Rietzl wanted to play the advantage machine, [Thopter Spy Network](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thopter+Spy+Network), in his hand, but thanks to his new mnemonic device, he was aware of all the ways playing a four mana do-nothing could go wrong for him. He instead cast an [Aspiring Aeronaut](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aspiring+Aeronaut).
@@ -98,7 +98,7 @@ The 6/9 stop sign gave Rietzl time to breath. After he cast his [Thopter Spy Net
 
 While shuffling up, a familiar, unique laugh was heard resonating in the room. Rietzl said, "Ladies and Gentlemen, Brian Kibler has entered the building." And he had.
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_r9_rietzl.jpg)  
+![](https://i.ormos.uk/ac/10/ac1054ca194f9d791431c39d3edc7a5bb2b0894cce8912475b5e9cdeb5da1b8e.jpg)\
 *Rietzl is almost as experienced at table talk and jokes as he is at playing Magic.*
 
 Both Black and Rietzl shared a chuckle then drew up for their next game.

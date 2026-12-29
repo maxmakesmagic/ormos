@@ -80,7 +80,7 @@ The dice roll and the opponent to your right goes first: [Snow-Covered Island](h
 
 In seconds, you already figured out the game is going to a long, boring chore of counterspells and artifact combos.
 
-![](http://media.wizards.com/2014/images/daily/cardart_snowcoveredisland.jpg)
+![](https://i.ormos.uk/5b/f7/5bf74a0bbbcbecbff678d13fc91b631ff15b8a6227c9db663106017ddd460b3f.jpg)
 
 [Snow-Covered Island](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snow-Covered+Island) | Art by [Fronz Vohwinkel](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Fronz%20Vohwinkel%22])
 
@@ -264,7 +264,7 @@ Maybe that's why I rarely put it into one of my decks?
 
 You might expect me to dip into morph now, to point out how it *isn't always [Willbender](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willbender)* (since it's always [Kheru Spellsnatcher](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kheru+Spellsnatcher) now). Instead, I want to recall one of my favorite pieces of graphics every to grace a DailyMTG.com Article:
 
-![](http://media.wizards.com/2014/images/daily/inline_ct20141023.jpg)
+![](https://i.ormos.uk/f1/21/f1214e786e57edda75107ee83e04d6dd4cb450624aa2075b76fe451284dce5d0.jpg)
 
 Morph may have been the first "if you think it's this you might be wrong" but the [ninjutsu](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&text=+[bninjutsu]) mechanic took it over the top. Edward explains:
 

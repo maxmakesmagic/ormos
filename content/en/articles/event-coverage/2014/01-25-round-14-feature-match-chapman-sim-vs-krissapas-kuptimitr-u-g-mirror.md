@@ -58,7 +58,7 @@ Still under pressure, Kuptimitr rapidly developed his board with a [Nylea, God o
 
 **Krissapas Kuptimitr 1 - Chapman Sim 0**
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/r14_sim.jpg)
+![](https://i.ormos.uk/74/4a/744af3956570751485bbfcddf187386ee9450cadd548ca0785e1efeffadf88b1.jpg)
 
 *Sim calculates his next move.*
 
@@ -74,7 +74,7 @@ Sim, in an increasingly unenviable position, looked to the top of his library fo
 
 Kuptimitr bestowed a [Nimbus Naiad](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimbus+Naiad) on his [Nylea's Disciple](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%27s+Disciple), obviating the now rather sad-looking Scorpion. Sim attacked with his team and summoned a [Vaporkin](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vaporkin). Sim declined to block, and when Kuptimitr went to pump his creature with Nylea, Sim showed him a [Griptide](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griptide) to again stem the bleeding.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/r14_kuptimitr.jpg)
+![](https://i.ormos.uk/8d/35/8d35000e7c7f8f740fab600685d11b17982f318cb5e852e2d0b6d9251a179a9c.jpg)
 
 *Kuptimitr does his sums and checks them twice.*
 

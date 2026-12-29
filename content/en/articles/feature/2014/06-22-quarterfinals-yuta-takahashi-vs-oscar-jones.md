@@ -99,7 +99,7 @@ Takahashi tried to go on the offensive with [Pack Rat](https://web.archive.org/w
 
 **Takahashi 1 - 1 Jones**
 
-![](http://media.wizards.com/2014/events/gpchi14/qf_jones.jpg)
+![](https://i.ormos.uk/53/75/5375889ec7610d7a4695b52a30fe520ad8a933138d28af24c611a607034dbd34.jpg)
 
 *Oscar Jones*
 

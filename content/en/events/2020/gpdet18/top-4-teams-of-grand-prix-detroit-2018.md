@@ -56,10 +56,10 @@ After fourteen rounds of Team Unified Modern, only four teams could move on to t
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpdet18/gp-detroit-2018-top4-courson-perez-lopez.jpg)  
+![](https://i.ormos.uk/33/8e/338ea89042c427668b4a010ccfbc777b3db891bc22b06bc841da113d399577c5.jpg)\
 *William Courson, Antonio Perez, and Andrew Koko Lopez ("Team Ratchet Bomb")*
 
-![](http://media.wizards.com/2018/events/gpdet18/gp-detroit-2018-top4-courson.jpg)
+![](https://i.ormos.uk/9c/b7/9cb73cb2385993e545564a19776cd9b9a50ba258977d857f07e9ff7d6abc6d83.jpg)
 
 **Team:** Courson/Perez/Lopez ("Team Ratchet Bomb")
 
@@ -87,7 +87,7 @@ Realization of my goals.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpdet18/gp-detroit-2018-top4-perez.jpg)
+![](https://i.ormos.uk/47/b6/47b680d31dd205da454f7e95a90a93523c8212b0d57c2c352c4445afac724491.jpg)
 
 **Team:** Courson/Perez/Lopez ("Team Ratchet Bomb")
 
@@ -117,7 +117,7 @@ It is the highest accomplishment I have had in *Magic* and at 38 years old, the 
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpdet18/gp-detroit-2018-top4-lopez.jpg)
+![](https://i.ormos.uk/28/48/284820481ffcf1764a612109d2f9666bf12b3028f9393dd3dd02fc387739ff08.jpg)
 
 **Team:** Courson/Perez/Lopez ("Team Ratchet Bomb")
 
@@ -147,10 +147,10 @@ Hard work paid off J
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpdet18/gp-detroit-2018-top4-rowe-tse-lanthier.jpg)  
+![](https://i.ormos.uk/fc/06/fc06481b2366e9a0dbe9eed6a9da4bc2030e17732de8bd0cf1450571ceaaf7ad.jpg)\
 *Jon Rowe, Felix Tse, and Dan Lanthier*
 
-![](http://media.wizards.com/2018/events/gpdet18/gp-detroit-2018-top4-rowe.jpg)
+![](https://i.ormos.uk/a9/36/a936169bd66002cac97321e7e4ea88ed2f6efd07c6993a47e79ec9d0f7a8d165.jpg)
 
 **Team:** Rowe/Tse/Lanthier
 
@@ -178,7 +178,7 @@ Bucked list item to go to a Pro Tour with my good friends.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpdet18/gp-detroit-2018-top4-tse.jpg)
+![](https://i.ormos.uk/f4/99/f499f9b4eae1eaabea2a55a063fb1857bd091a195a6450874dd3977eba81befd.jpg)
 
 **Team:** Rowe/Tse/Lanthier
 
@@ -208,7 +208,7 @@ Cross off my last bucket list of going to the Pro Tour with my friends (we alway
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpdet18/gp-detroit-2018-top4-lanthier.jpg)
+![](https://i.ormos.uk/32/12/3212a07946e9947fe9e252f49a3fe76a6702ba119c0de92cfaa59bbf3d55d1c1.jpg)
 
 **Team:** Rowe/Tse/Lanthier
 
@@ -240,10 +240,10 @@ Guess it means I'm back on the Pro Tour?
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpdet18/gp-detroit-2018-top4-kinnell-marzuca-lozano-tinney.jpg)  
+![](https://i.ormos.uk/d4/2e/d42ea741735b9053534b2975881cdb3859d21c1920ac734e2442dd2d812acece.jpg)\
 *Bryan Kinnell, Jose David Marzuca Lozano, and Bradley Tinney ("RIW – Last Minute Call")*
 
-![](http://media.wizards.com/2018/events/gpdet18/gp-detroit-2018-top4-kinnell.jpg)
+![](https://i.ormos.uk/32/38/323893e7e1b30f321dbfc02af57557817c38b27b35cc4fb356fe400d72623377.jpg)
 
 **Team:** Kinnell/Marzuca Lozano/Tinney ("RIW – Last Minute Call")
 
@@ -271,7 +271,7 @@ First is the best.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpdet18/gp-detroit-2018-top4-marzuca-lozano.jpg)
+![](https://i.ormos.uk/0d/40/0d40d4f8fcec9bcfe1c4cc196bd8ff0e52462f6893e6a62ea36d872e7db0326c.jpg)
 
 **Team:** Kinnell/Marzuca Lozano/Tinney ("RIW – Last Minute Call")
 
@@ -303,7 +303,7 @@ First GP Top.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpdet18/gp-detroit-2018-top4-tinney.jpg)
+![](https://i.ormos.uk/3a/fb/3afb1b12478fc3d4f6435483d18ca17f2178eca37cafb273845c64af20e6ec9b.jpg)
 
 **Team:** Kinnell/Marzuca Lozano/Tinney ("RIW – Last Minute Call")
 
@@ -331,10 +331,10 @@ It means everything to me. I was not able to make the Pro Tour by myself but I w
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpdet18/gp-detroit-2018-top4-pvvdr-nass-pardee.jpg)  
+![](https://i.ormos.uk/7b/65/7b65b1c6b7e8da6a0def18d9aecacc45ce0fef60919b866d711a0f4e7d5e39dc.jpg)\
 *Sam Pardee, Matt Nass, and Paulo Vitor Damo da Rosa*
 
-![](http://media.wizards.com/2018/events/gpdet18/gp-detroit-2018-top4-paulo-vitor-damo-da-rosa.jpg)
+![](https://i.ormos.uk/a8/f6/a8f66bec20f4f5534c410a91204f0bb52bfb27ff4fcd941e375798f006ee1e53.jpg)
 
 **Team:** Damo da Rosa/Nass/Pardee
 
@@ -362,7 +362,7 @@ It means I don't regret skipping Brazilian Nationals that's going on right now.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpdet18/gp-detroit-2018-top4-nass.jpg)
+![](https://i.ormos.uk/62/5b/625b0d378984491a22274807a7295ce8fe08f72ccdfe5ca267f71ae7bdf1e18d.jpg)
 
 **Team:** Damo da Rosa/Nass/Pardee
 
@@ -392,7 +392,7 @@ A chance to tie the Team GP win record (I think)
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpdet18/gp-detroit-2018-top4-pardee.jpg)
+![](https://i.ormos.uk/9b/5b/9b5ba88a3d5f22aa61c2fe7d94ec8479341018d9b5047004e525663e5d671372.jpg)
 
 **Team:** Damo da Rosa/Nass/Pardee
 

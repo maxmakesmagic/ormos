@@ -62,7 +62,7 @@ Once she reached adulthood, however, Barbara gained the courage she needed to pu
 
 "My friends and family call me 'Barbara the Relentless'," she says. "Whenever I get into something, I get *really* into it."
 
-![](http://media.wizards.com/2015/events/gpsea15/mccann_seatac.jpg)  
+![](https://i.ormos.uk/b6/92/b692b0224489e81a22549c8d3f8adafc6ff2ff3f2c6407b2b0a620a50a630d15.jpg)\
 *After originally learning the game to play with her daughter, Barbara McCann continued to explore* Magic *and took the dive into Legacy's depth in preparation for Grand Prix Seattle-Tacoma.* 
 
 Once Barbara found *Magic*, she brought the same enthusiasm to the game that she had brought to rock climbing in the nineties. Twice a week, she would travel across town after work to attend the Lady Planeswalkers Society and *Friday Night* *Magic* at Card Kingdom in Seattle. As the year went on and the Standard metagame solidified, Barbara started to look elsewhere for new challenges. Weekly Legacy and Modern tournaments at the store piqued her interest, so she began acquiring format staples.

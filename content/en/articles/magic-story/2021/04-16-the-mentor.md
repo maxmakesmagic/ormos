@@ -78,7 +78,7 @@ render_recovery: []
 ---
 Five minutes into his first encounter with Asterion, Quintorius decided that he had heard just about enough from his spirit mentor. This was not a comfortable revelation, nor was it something he was prepared to deal with. He had been under the impression that a profound mentor-mentee relationship would be the key to a successful Strixhaven experience. After all, how often did the poor son of a shepherd get the chance to speak to a personage of historical renown about momentous events experienced firsthand?
 
-![Quintorius, Field Historian](https://media.wizards.com/2021/images/daily/c4rd4r7_D7dhsDwtdw.jpg)
+![Quintorius, Field Historian](https://i.ormos.uk/a5/a0/a5a0bc27475e09b143cd1143932be6724da1340ce2a90c4263e35a36b4298bd4.jpg)
 
 [Quintorius, Field Historian](https://web.archive.org/web/20210416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quintorius%2C+Field+Historian) | Art by: [Bryan Sola](https://web.archive.org/web/20210416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Bryan%20Sola%22%5D)
 
@@ -98,7 +98,7 @@ Raising his hands in front of him, Quint drew the sacred sigils of "The Rousing"
 
 Quint's stomach tightened and twisted inward as he reached the spell's crescendo—a bright burst of heatless flame engulfed the statue, filling the cracks in the stone with golden incandescence. No matter how many times Quint performed this spell, it was always accompanied by a sensation not unlike drinking sheep's milk after eating a bit too much prairie melon, though he had to wonder if his current queasiness could be attributed to the prospect of once again engaging with his mentor.
 
-![Stonebound Mentor](https://media.wizards.com/2021/images/daily/c4rd4r7_AYwh36D3De.jpg)
+![Stonebound Mentor](https://i.ormos.uk/74/7c/747c54979c0f6d147e39600f1e863fac10d04d00f0f5a6cbe4918e5fd0524f24.jpg)
 
 [Stonebound Mentor](https://web.archive.org/web/20210416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonebound+Mentor) | Art by: [Svetlin Velinov](https://web.archive.org/web/20210416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Svetlin%20Velinov%22%5D)
 
@@ -216,7 +216,7 @@ Quint third-guessed himself, having already second-guessed himself on the way up
 
 *Expelled*, read the piece of paper he was given before being shown out.
 
-![Expel](https://media.wizards.com/2021/images/daily/c4rd4r7_Hwy36sDsdE.jpg)
+![Expel](https://i.ormos.uk/7d/37/7d3765759c45f7945ea813d16df315a12de573110eee46e5ffa0fc6e6c8c1c30.jpg)
 
 [Expel](https://web.archive.org/web/20210416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Expel) | Art by: [Billy Christian](https://web.archive.org/web/20210416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Billy%20Christian%22%5D)
 
@@ -404,7 +404,7 @@ A low rumble shook the cave, and with a grinding sound, the column retracted int
 
 Quint bent his knees and squared his shoulders as he leaned back over the hole. Asterion knelt by the piton and gave him a nod. With a push of his legs, Quint lowered himself into the darkness. For the first minute, all he could see was the rock wall. But soon, the opening widened into a large chamber. At first, he thought the glint off the chamber wall was some kind of mineral deposit. But as he descended, the shine proved to be coming from an enormous golden statue of a loxodon in repose, laden with inset gemstones and jade that dazzled his eyes. It easily dwarfed the statue of Kollema, one of the first professors of Lorehold, in the center of the hall that bore his name.
 
-![Thrilling Discovery](https://media.wizards.com/2021/images/daily/c4rd4r7_Y736DseuDs.jpg)
+![Thrilling Discovery](https://i.ormos.uk/b5/a8/b5a8b394ddf1bcfca90167a420dee948b3edaa9564ea5ed299059c65f3f033b4.jpg)
 
 [Thrilling Discovery](https://web.archive.org/web/20210416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrilling+Discovery) | Art by: [Campbell White](https://web.archive.org/web/20210416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Campbell%20White%22%5D)
 

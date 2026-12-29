@@ -71,7 +71,7 @@ Add white staple [Banishing Light](https://web.archive.org/web/20140821000000/ht
 
 ![](http://media.wizards.com/images/magic/daily/arcana/kjsdhfucn0_arc20140627_p.jpg)
 
-![](http://media.wizards.com/2014/images/cardart/cardart_banishinglight_prm.jpg)
+![](https://i.ormos.uk/ec/32/ec3285a563fdbbb5f1c1db3832815aaa32927afe611102adf86acf6ae4161048.jpg)
 
 Banishing Light | Art by [Wesley Burt](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bWesley%5d+%5bBurt%5d)
 
@@ -81,7 +81,7 @@ Go a little bit crazy in October with [Fanatic of Xenagos](https://web.archive.o
 
 ![](http://media.wizards.com/images/magic/daily/arcana/arc20140725_fnmprm.jpg)
 
-![](http://media.wizards.com/2014/images/cardart/cardart_fanaticofxenagos_prm.jpg)
+![](https://i.ormos.uk/43/ad/43adf024d4ec9ed707c27df090fcf21482c974981475807dd8ae23d7c19b3d6c.jpg)
 
 Fanatic of Xenagos | Art by [Zoltan Boros](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bZoltan%5d+%5bBoros%5d)
 
@@ -91,6 +91,6 @@ And if [Brain Maggot](https://web.archive.org/web/20140821000000/http://gatherer
 
 ![](http://media.wizards.com/images/magic/tcg/products/ktk/8arg43u984398yf/en_sqh95x8zuu.png)
 
-![](http://media.wizards.com/2014/images/cardart/cardart_brainmaggot_prm.jpg)
+![](https://i.ormos.uk/6e/46/6e462e58a65282334de7ae62bac9281bbfcb3ddb0512df77f96b9f94e1a591f3.jpg)
 
 Brain Maggot Promo | Art by [Dave Kendall](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bDave%5d+%5bKendall%5d)

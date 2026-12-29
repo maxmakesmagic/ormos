@@ -56,7 +56,7 @@ When people think of the *Onslaught* Block, the cycle of fetchlands come to mind
 
 Perhaps the most significant change in *Khans of Tarkir* is the revision that creatures with Morph costs of 4 or less now no longer trump each other. If you haven't read Marshall Sutcliffe's article, it might be a good time to check it out [here](/en/articles/limitedinformation/2014/09-03-five-little-morphlings). If you're too lazy to check that out, here's a screenshot of the article. 
 
-![](http://media.wizards.com/2014/events/gpsha14/Morphing-Time.jpg)
+![](https://i.ormos.uk/67/fa/67fac1291cacd45813b6b59523900474557a74872de9bdf74f4d50ca3cd03d73.jpg)
 
   
 

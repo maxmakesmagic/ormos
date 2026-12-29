@@ -60,12 +60,12 @@ As the CEO of Hareruya and a important pillar of the Japanese *Magic* community,
 
 For those who aspire in leading the pro lifestyle, the Grand Prix is an excellent stepping stone because you'll be able to earn invites to the Pro Tour in addition to Pro Points and prize money. To nurture the next generation of Magic players, Hareruya opened up 500 free entries to students, on a first-come, first-served basis.
 
-**![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_D2_BabyJace.jpg)**  
+**![](https://i.ormos.uk/b3/f6/b3f60bb34135d94c271e1ae72b167dfb7d2aea122591342fa2a736e7a4dfcfd5.jpg)**\
 *Baby Jace will have to wait about ten years before he is eligible for such a promotion but he seems to relish the idea.*
 
 Naturally, all spots were all snapped up because the deal was simply too good to pass up. As can be seen from all the happy faces, it has brought a lot of joy to many locals. However, foreigners were also eligible to enjoy this promotion and Zen Takahashi was one of the beneficiaries.
 
-**![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_D2_ZenTakahashi.jpg)**  
+**![](https://i.ormos.uk/f1/18/f1189067bb58db0b28be2e2b6714363c5deb33c04575d3a2c1231f081c94750f.jpg)**\
 *Zen Takahashi attending Grand Prix Chiba, for free!*
 
 “Personally, Legacy is my favorite format and I was really excited to play this Grand Prix. As a university student like many others, I am very fortunate to not have financial **free!** constraints but the same isn't true for everyone. $100 is a lot of money for many students to fork out and if you think about it, you can get maybe half or one third of a burn deck with the money you saved from the Grand Prix entry fee. Legacy Burn is cheaper than Modern Burn because you don't play fetchlands and apart from [Goblin Guide](https://web.archive.org/web/20161126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide) everything is relatively affordable."
@@ -74,12 +74,12 @@ As a Silver Pro and a member of Team New Zealand at the 2016 World Magic Cup, Ta
 
 “Overall, I really like what Saito did for the 500 of us. I think it is inevitable that operation costs increase over time but the young people still have a limited budget. This initiative is the exact type of thing that will help in harvesting the next wave of talent. Anything that lowers the entry point to a pro lifestyle is helpful in that cause.”
 
-**![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_D2_Students1.jpg)**  
+**![](https://i.ormos.uk/73/86/73864b9dac5eb2163d8883610f09a85d168b094bbc3a78872e87f822b293df2b.jpg)**\
 *Tomoharu Saito, CEO of Hareruya, together with 150 students who are participating in Grand Prix Chiba for free this weekend.*
 
 “Hareruya is a market leader in Japan, and that's why we are leading the way. We wanted to give the younger generation of players a chance to play Legacy. I think this is the first time that any tournament organizer has offered free tournament entry to so many people. Our youth is our future and we believe that encouraging young people to be involved in *Magic* is the way to keep our community growing. Also, many staff and volunteers this weekend are students as well.”
 
-**![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_D2_Students2.jpg)**  
+**![](https://i.ormos.uk/4b/25/4b25328f0cabd6edbe8e44f4d10ec07b5cb3554c8d5e187fb211877a12b5c287.jpg)**\
 *Two students helping out with the Grand Prix festivities.*
 
 **Crafting the Premier Tournament Experience**
@@ -88,14 +88,14 @@ Saito continues the tour around the tournament site and explained that “this i
 
 At 12000¥ (USD$105), the entry fee for Grand Prix Chiba might look a little hefty, Saito admits, but he would rather not compromise on the quality of his tournament.
 
-**![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_D2_WideHalls.jpg)**  
+**![](https://i.ormos.uk/29/b5/29b58d71cf19fe7ca21effc9ba9cfe9d29150c02fc3b9ffbd452107b26047cc7.jpg)**\
 *Big spacious halls create happier tournament goers.*
 
 “I rather have everyone attend Grand Prix Chiba go home feeling that it was the best Grand Prix they have ever attended than to charge half the price and have everyone go home unhappy. Not everyone has that many chances to experience large events and we want to make sure that everyone has a memorable weekend. We could have very easily lowered the cost by cutting corners but we didn't want that. Instead, we employed more staff, opened up the hallways and added in so many perks that we're confident that everyone is going to get their money's worth. Hareruya is not trying to be the cheapest. We're trying to be the best.”
 
 In order to deliver the best tournament experience, Hareruya has also had to make many unprecedented moves.
 
-**![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_D2_Food.jpg)**  
+**![](https://i.ormos.uk/68/02/680251e651916e77edefc89ca1515b2119a5696dcf05c9c290483fbe45d1e1b1.jpg)**\
 *Unlimited complimentary snacks and beverages to all.*
 
 For example, unlimited complimentary snacks and beverages were offered to all participants of the main event. Aside from exquisite bottled water bearing the Hareruya logo, there was also a wide choice of sodas, sports drinks and teas. As the the snack corner, it was a veritable cornucopia of tasty treats such as Japanese senbei and kaki no tane (rice crackers), cookies, nuts, chocolate bars, potato chips and more.
@@ -104,7 +104,7 @@ According to Saito, “It is important to stay hydrated and nourished. Here, you
 
 Oh well, your wish is my command.
 
-**![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_D2_ChapmanSimFood.jpg)**  
+**![](https://i.ormos.uk/dc/e5/dce53e87458b4e1bca5031c65d68b0cb43e2f6f1fad3ed19cf74b652f6e790f6.jpg)**\
 *Helping myself to all the food I want!*
 
 Other initiatives include an in-house app which notifies each player of their pairings through push notifications. As pairings are being posting, the Hareruya app notifies you of your table number and your opponent without you having to search. Saito is no stranger to big events and he has experienced it first-hand.
@@ -115,22 +115,22 @@ All players also receive free Sleep-In Special, complimentary usage of the cloak
 
 What's tatami, you may ask?
 
-**![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_D2_TatamiArea.jpg)**  
+**![](https://i.ormos.uk/b8/7e/b87ea7641bf38e7155e28d0846d0b3e8c766a404c1d3c80bfa72f60729dc9a01.jpg)**\
 *The Tatami Area, a place to rest and relax.*
 
 It is a type of straw mat that is used as a flooring material in traditional Japanese-style rooms. It is not difficult to appreciate the charm of its elegance and simplicity. Since it is primarily made with natural fibers, it has relaxing and deodorizing properties while also having a stringy feel and sound-proofing qualities. In the hot summer months, it acts a cool spot for resting while providing insulation against the cold in bitter winters. The Japanese are very proud of their heritage and even at a Grand Prix they never fail to find opportunities to showcase their culture.
 
 By all means, cosy up and play some games and watch the live broadcast or even take a short nap! However, Hareruya advises that some of these activities are not allowed for the comfort of everyone.
 
-**![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_D2_Tatami01.gif)**
+**![](https://i.ormos.uk/81/09/81093d7055303bb856e4d40ad8e738e38c1ad29f8d77ccf6b55b549bed92e665.gif)**
 
 Or this...
 
-**![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_D2_Tatami02.gif)**
+**![](https://i.ormos.uk/0e/4a/0e4adc6788601bfbfe7df1aad1c6b600ddf3bdfe704c3ff4ca0ee271ba639126.gif)**
 
 Or this!
 
-**![](http://media.wizards.com/2016/events/gpchi16/gpChiba16_D2_Tatami03.gif)**
+**![](https://i.ormos.uk/9a/ba/9aba14a53e008e2f1722af7cb33af6a92207feaa47b6b4c4af47ddc843599974.gif)**
 
 **New “Frontier”**
 

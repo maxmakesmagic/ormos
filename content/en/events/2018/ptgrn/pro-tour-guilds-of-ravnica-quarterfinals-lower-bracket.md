@@ -100,7 +100,7 @@ From there, the game slowed to a crawl. Bernat leaned on [Adanto, the First Fort
 
 Luis Scott-Vargas defeated Michael Bernat 3-1 to advance to the semifinals!
 
-![](http://media.wizards.com/2018/events/ptgrn/PT2GRN-20181111-425.jpg)
+![](https://i.ormos.uk/ed/86/ed86ef52d193371852240a6a50a2c1d6979ebf6ee97b692132843ef51c7078ee.jpg)
 
 # Kasper Nielsen vs. Jérémy Dezani
 

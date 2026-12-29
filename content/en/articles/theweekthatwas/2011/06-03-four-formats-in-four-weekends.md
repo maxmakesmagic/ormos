@@ -216,7 +216,7 @@ render_recovery:
 
 This past weekend was the first of four straight weekends of pro-level play that will see the game's best players tackling four different formats—five if you count Sealed Deck and Booster Draft as two different animals—crossing back and forth from one end of the earth to the other. Mike wrote [yesterday](/en/articles/top-decks/2011/06-02-providence-nine) in Top Decks about the Top 8 decks of [Grand Prix Providence](/en/events/2011/gppro11/a-legacy-champion-descends-from-jupiter), but there was plenty of interesting fodder outside the Top 8 as well.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw145_batterskull.jpg) 
+![](https://i.ormos.uk/8b/8b/8b8bdd55c8c0891a773f844b28468a32ea4cb083c843238ec1881791ae924c7b.jpg)
 
   
 
@@ -437,7 +437,7 @@ Another card I was thrilled to see—which is hard to imagine since it was so ub
 
   
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw145_3Cards1.jpg) 
+![](https://i.ormos.uk/15/68/1568227f1399afde4b15b6d22f4ab917be900e4c65320c4209705e4fb8623e06.jpg)
 
   
 
@@ -535,7 +535,7 @@ This weekend Standard will be front and center with hordes of Pros descending on
 
 With the Pros focusing their energy on breaking Block Constructed for the Pro Tour you might expect a roomful of Caw-Blade and Splinter Twin showdowns in Singapore, but at least one pro is packing an exciting brew for this event. I don't want to give anything away about the likely weapon of choice for Brian Kibler, but I have to imagine that the coverage team will want to get him into the feature match area early and often.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://media.wizards.com/images/magic/daily/twtw/twtw145_kibler.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Brian Kibler</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/1d/6c/1d6c2998cc40f9fb193b5336873d5f0c72770eaaedc8d9dbd8bf7e3d1a9bb585.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Brian Kibler</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -621,7 +621,7 @@ Pro Tour Nagoya is going to be the first big event to utilize the full *Scars of
 
 I talked to Happa about the deck and what we might expect from the Block Constructed format in Nagoya. The Californian student described a metagame that consists of decks built around Tempered Steel, Mono-Red, Grand Architect, Infect, and Birthing Pod, with the white and red decks currently sitting on top of the heap.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw145_dispatch.jpg) 
+![](https://i.ormos.uk/08/bc/08bc2fe8e74c44ba32ba8a9c0ec64156319a40170f44aa0fed1fad252e498c70.jpg)
 
   
 
@@ -637,7 +637,7 @@ I was surprised by the lack of Shrine of Loyal Legions—a card I just assumed a
 
 As for the absence of the first-striking Porcelain Legionnaire, Happa preferred to avoid paying life for his creatures as many of the other Tempered Steel decks have been doing. Instead he preferred to have the more durable Chimeric Mass, which dies to the same artifact removal but gets to live through sorcery-speed removal like Slagstorm and Black Sun's Zenith.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw145_cardOverCard.jpg) 
+![](https://i.ormos.uk/18/d0/18d046b2980aa3663d9c792e7e484af508f07b69e9f519d350eb39490e93e155.jpg)
 
   
 
@@ -647,7 +647,7 @@ Tempered Steel is clearly going to be a deck that players in Nagoya will have to
 
 This month-long tour will end in Kansas City with a palate-cleansing weekend of Scars of Mirrodin Limited—fresh off the Draft Top 8 in Nagoya. Here is a first look at a Limited Top 8 draft in this format with this [draft viewer](/en/articles/draft-viewer/2011/06-01-draft-viewer-6-1-2011) from the most recent online PTQ for Philadelphia.
 
-[![](http://media.wizards.com/images/magic/daily/activity/da723_ss.jpg)](/en/articles/draft-viewer/2011/06-01-draft-viewer-6-1-2011)
+[![](https://i.ormos.uk/08/b3/08b3d5e7b3503126146d75c9f67cbc2e5f78558d179a9112fe3d75182108f1f7.jpg)](/en/articles/draft-viewer/2011/06-01-draft-viewer-6-1-2011)
 
   
 

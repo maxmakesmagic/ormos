@@ -66,7 +66,7 @@ We've got some World Championship news for you today, along with the video cover
 
 The 2018 *Magic: The Gathering* World Championship will be a three-day tournament taking place in Las Vegas, Nevada, September 21–23, featuring 24 of the world's very best competitors. The prize pool totals $300,000, with $100,000 going to the winner.
 
-![](http://media.wizards.com/2018/images/daily/kyoIxgkyw7.png)
+![](https://i.ormos.uk/4d/d9/4dd9c5d199158f3838a145ddad710348a5e7810e238010fdfdac4f24a628d690.png)
 
 The formats for this event will be Standard Constructed and Booster Draft using three booster packs of *Dominaria*. Yes, you read that right. We'll be taking one last look at the *Dominaria* Draft format the week before Prereleases for the set code named Spaghetti, before the new set and the Standard rotation shake things up.
 

@@ -60,4 +60,4 @@ archive_source:
   sha256: cbd42ea3de990030ba17cd33c16600ed5d254ab2a5bac3d2f6ff4b5b578f8d02
 render_recovery: []
 ---
-![](http://media.wizards.com/2016/images/daily/IW20161216_Lg.png)
+![](https://i.ormos.uk/d6/ea/d6ea408191d6b1b9a7e977640f584c07093ce51bf2d79177a141f6d4e56cf446.png)

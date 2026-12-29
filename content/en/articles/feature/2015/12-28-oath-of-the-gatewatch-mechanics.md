@@ -75,7 +75,7 @@ The battle for Zendikar... well, could have gone better, in all honesty. What wa
 
 *Battle for Zendikar* had a strong colorless theme, thanks in part to the devoid ability. Being colorless mattered in a variety of ways. In *Oath of the Gatewatch*, the Eldrazi take it one step further. Introducing the colorless mana symbol.
 
-![](http://media.wizards.com/2015/images/daily/Colorless-symbol.png)
+![](https://i.ormos.uk/01/e9/01e9a877145e63405f7e4e92a23609b6ed585c3c4b7b1071836ef7dcc58d8e62.png)
 
 ![](http://media.wizards.com/2015/ogw_239nCi30ks3/en_yimcAB2Iop.png)
 

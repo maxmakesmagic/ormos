@@ -117,7 +117,7 @@ You want more? You want teams? You want to see rosters of some of the biggest fa
 
 You got it!
 
-![Pro Tour BFZ](http://media.wizards.com/2016/images/daily/OP20160204_PTBFZ.jpg)
+![Pro Tour BFZ](https://i.ormos.uk/21/64/216467aa6c8656f834df4fbbf0537d7d9f28757944d91feb4b02eaf836110f07.jpg)
 
 *Kazuyuki Takimura poses with trophy, check, and his supporters after winning* Pro Tour Battle for Zendikar.
 

@@ -86,13 +86,13 @@ render_recovery: []
 
 It's *Fate Reforged* release day, and with the new set comes a new set of possibilities for Standard and a new [Banned & Restricted List](/en/articles/feature/2015/01-19-january-19-2015-banned-and-restricted-announcement) for the Eternal formats. Let's start things off today with the Super Sunday Series Championship.
 
-![](http://media.wizards.com/2015/images/daily/MagicSuperSundaySeries.png)
+![](https://i.ormos.uk/d4/16/d4169602a56d6c39c07b0c2e893ff12b07d577bf783cd7c3a2fb5a95871ca065.png)
 
 The 2015 Super Sunday Series Championship features the winners of last year's Super Sunday Series events, which took place at all of 2014's Grand Prix on—you guessed it—Sundays. The list of competitors currently represents eighteen countries from across the globe, who earned themselves airfare and accommodations near Wizards of the Coast HQ. There, they'll compete for a $20,000 prize purse and partake in more than a few drafts with *Magic* R&D.
 
 Join Marshall Sutcliffe, Randy Buehler, Rashad Miller, Nate Price, and Garth Avery as they bring you live video coverage from Wizards headquarters. The action happens on [the *Magic* Twitch Channel](http://www.twitch.tv/magic) starting Saturday at 9 a.m. PT/12 p.m. ET/5 p.m. GMT, and resumes for Day Two on Sunday at 10 a.m. PT/1 p.m. ET/6 p.m. GMT.
 
-![](http://media.wizards.com/2015/images/daily/VG20150123_week1.jpg)
+![](https://i.ormos.uk/70/6b/706b242adbabf63171dc1df1f2d774bb88f778818d5a2bffbcb93a35b24e5225.jpg)
 
 Polish those moxen, water those lotuses, and warm up those seats, because the Vintage Super League is back! The all-star lineup of players casting some of *Magic*'s most powerful and monumental cards returns for a second season filled with chills, spills, and the turn-one victory!
 
@@ -106,7 +106,7 @@ With the recent [Banned & Restricted List](/en/articles/feature/2015/01-19-janua
 
 Join host Randy Buehler and the rest of the Vintage Super League crew for the exciting season premiere on the [Magic Twitch Channel](http://www.twitch.tv/magic) on Tuesday, January 27, at its new time of 6 p.m. PT/9 p.m. ET/2 a.m. GMT!
 
-![](http://media.wizards.com/2014/images/daily/openSeriesBanner.png)
+![](https://i.ormos.uk/25/d4/25d4a51630162631b3d35e763644679001aaf0e5d0e56c81d907952488c3900e.png)
 
 Season Two of the Vintage Super League isn't the only new thing you can tune in to in the next few days. The [StarCityGames.com](http://www.starcitygames.com/) Open Series event in Washington, DC, this weekend is your first chance to witness the Standard Constructed format in action with *Fate Reforged* in the mix. Which new cards are going to make immediate waves in Standard?
 

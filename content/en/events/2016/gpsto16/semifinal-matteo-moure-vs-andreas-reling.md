@@ -64,7 +64,7 @@ With Andreas Reling at least there wasn't any previous Top 8 finishes for me to 
 
 Reling had drafted an aggressive white-black deck with many cards that wanted to hit delirium as soon as possible.
 
-![](http://media.wizards.com/2016/events/gpsto16/sf2_moure.jpg)
+![](https://i.ormos.uk/e4/4a/e44ab181da1df7609ec7119be5cd0f28357649c8e124138f7fd84bfdada7577c.jpg)
 
 ### The Games
 
@@ -80,7 +80,7 @@ Reling went for bust. A second [Strange Augmentation](https://web.archive.org/we
 
 Unfortunately for Reling, Moure had an answer. [Prey Upon](https://web.archive.org/web/20160731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prey+Upon) getting his deathtouch Dryad to fight the augmented Dragoons comprehensively smashed Reling's basket of eggs, and as the German had earlier been forced to throw away his creatures chump-blocking to stay alive, that spelt the end of the first game.
 
-![](http://media.wizards.com/2016/events/gpsto16/sf2_reling.jpg)
+![](https://i.ormos.uk/b9/b1/b9b19611d04bc7e6a67f672459b009d62b236d15e6c63a8064281222f14d0b30.jpg)
 
 **Moure 1-0 Reling.**
 

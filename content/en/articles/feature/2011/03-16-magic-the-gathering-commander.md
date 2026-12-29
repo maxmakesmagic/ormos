@@ -76,7 +76,7 @@ render_recovery:
 
  
 
-![](http://media.wizards.com/images/magic/tcg/products/cmd/cmd_expsym.jpg)
+![](https://i.ormos.uk/7d/0a/7d0a98a50c79d555c6479763c12975fcb8cfe1eb2bad4866df837a760b7b1c61.jpg)
 
  
 

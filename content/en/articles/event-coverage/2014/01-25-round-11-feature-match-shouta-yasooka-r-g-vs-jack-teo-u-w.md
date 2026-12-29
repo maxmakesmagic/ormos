@@ -50,7 +50,7 @@ It says something about the blistering pace of the first game that both players 
 
 **Shouta Yasooka 1 - Jack Teo 0**
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/r11_yasooka.jpg)
+![](https://i.ormos.uk/38/cc/38ccdd8760852763ba794ba7b006f366cb8ccafd1db9874bc38993fbe24409a1.jpg)
 
 The second game started out with both players matching small creatures, until Teo began to pull ahead with a [Daxos of Meletis](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daxos+of+Meletis). He was able to negotiate his way around Yasooka's growing ground army with some assistance from an Ephera's Warden. After a few turns of careful growth on both sides and attacks from Teo, Yasooka found and summoned a [Stoneshock Giant](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneshock+Giant), threatening to blow out Teo's hard-won advantage with a massive attack.
 
@@ -58,7 +58,7 @@ Both players stalled out, Yasooka hunting for his final land to activate the Gia
 
 **Jack Teo 1 - Shouta Yasooka 1**
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/r11_teo.jpg)
+![](https://i.ormos.uk/fd/39/fd39b3ea6f292c513f2e6c8400b5bdd5ec5283fe3a8f4d1fc3ec4f78b284e203.jpg)
 
 **Game 3**
 

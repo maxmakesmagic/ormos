@@ -69,7 +69,7 @@ archive_source:
   sha256: ec75150295467b72cff0a46d550dab5f66b1ab97a11f69acc0ec6d4dfcfe8b20
 render_recovery: []
 ---
-![](http://media.wizards.com/2016/images/daily/en_AHg3NcDQsi.png)
+![](https://i.ormos.uk/05/51/05511dad194acbd3f0b08a7c6d938465fc66259fab4f8cb2881d9ee10c10f253.png)
 
 **Set Name**
 
@@ -164,6 +164,6 @@ Booster Packs, Intro Packs\*, Fat Packs\*
 
  
 
-![Eldrith Moon Key Art](http://media.wizards.com/2016/images/daily/wx5hJoFRmD.jpg)
+![Eldrith Moon Key Art](https://i.ormos.uk/2e/b2/2eb2c38e3bc9ba64f3108df5502c038bf6d30a75bdbf4e3c89868422d63de1a9.jpg)
 
 Art by [Tyler Jacobson](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Tyler%20Jacobson%22%5D)

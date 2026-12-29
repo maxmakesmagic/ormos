@@ -84,7 +84,7 @@ That's what they say, anyway. Adeline's beginning to wonder how much of what she
 
 Chandra's right at home in the chaos. As a vampire's claw rakes across Adeline's shield, Chandra is there, bounding up onto a table to get a better angle. Their eyes link over the vampire's shoulder. Somehow—despite the screams, despite the obscenities, despite the death grunts around them—Chandra's smirking.
 
-![Chandra, Dressed to Kill](https://media.wizards.com/2021/images/daily/ieMwy2366D.jpg)
+![Chandra, Dressed to Kill](https://i.ormos.uk/47/ec/47ece9f0516507686033dccbc51c93989a6faf261de1ba046e6f0c2a8668b6bc.jpg)
 
 [Chandra, Dressed to Kill](https://web.archive.org/web/20211124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=541004) | Art by: [Viktor Titov](https://web.archive.org/web/20211124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Viktor%20Titov%22%5D)
 
@@ -148,7 +148,7 @@ As if to answer, the largest of the wolves turns toward them. An arm juts from i
 
 It's Tovolar.
 
-![Wedding Crasher](https://media.wizards.com/2021/images/daily/B26sdDEDds.jpg)
+![Wedding Crasher](https://i.ormos.uk/12/29/12291a9752049455257b8cd55e460ae699f2b6890f08e2ffd9cb4527383c201e.jpg)
 
 [Wedding Crasher](https://web.archive.org/web/20211124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wedding+Crasher) | Art by: [Alexander Mokhov](https://web.archive.org/web/20211124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Alexander%20Mokhov%22%5D)
 
@@ -302,7 +302,7 @@ When she opens her eyes, Tovolar is the first thing she sees—still bearing the
 
 And it's when she stirs that she realizes they're not alone. Boulder's at her side, too—they all are. Relief and joy overtake the pain of her injuries as she throws her arms around them. Her pack! And they are just as eager to see her, too, lapping at her face, bopping her with their noses.
 
-![End the Festivities](https://media.wizards.com/2021/images/daily/B2y223sdEd.jpg)
+![End the Festivities](https://i.ormos.uk/4c/35/4c35528146684de1263dfc8afece476295c8b10fc0a16d2343558d971c268297.jpg)
 
 [End the Festivities](https://web.archive.org/web/20211124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=End+the+Festivities) | Art by: [Chris Rallis](https://web.archive.org/web/20211124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rallis%22%5D)
 
@@ -468,7 +468,7 @@ Again—each word a needle. Arlinn closes her eyes. The earth is cool and spring
 
 "I know," she says. "I know."
 
-![Glorious Sunrise](https://media.wizards.com/2021/images/daily/DNwyb23DtE.jpg)
+![Glorious Sunrise](https://i.ormos.uk/0e/a5/0ea5a74b68c0d94ef931eadefec98c75dd5f4df27146cc9721921a5591d6de60.jpg)
 
 [Glorious Sunrise](https://web.archive.org/web/20211124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=541063) | Art by: [Andreas Zafiratos](https://web.archive.org/web/20211124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Andreas%20Zafiratos%22%5D)
 
@@ -586,6 +586,6 @@ But they call to her, all the same, the light now filtering through the leaves o
 
 Even though her friends will soon be gone, Arlinn Kord has her pack.
 
-![Katilda's Rising Dawn](https://media.wizards.com/2021/images/daily/Dyh723hDYw.jpg)
+![Katilda's Rising Dawn](https://i.ormos.uk/06/4f/064fe126ddb858191a7ab7431d9405c1416ffea06514d29c4aea6b3509c585f4.jpg)
 
 [Katilda's Rising Dawn](https://web.archive.org/web/20211124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=540852) | Art by: [Manuel Castañón](https://web.archive.org/web/20211124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Manuel%20Casta%C3%B1%C3%B3n%22%5D)

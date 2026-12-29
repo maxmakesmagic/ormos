@@ -171,7 +171,7 @@ Let's say you're playing Modern Urzatron versus Modern Affinity.
 
 This matchup is dreadful for you. It's not what you want to play against. They have far too many permanents that they can assemble too quickly. You're on the draw, and, to make matters worse, you mulligan an unkeepable hand to six. The hand you see on six cards is:
 
-![](http://media.wizards.com/2016/images/daily/BB20160616_Tron.png)
+![](https://i.ormos.uk/ab/11/ab1133804361e8b8723966ec04bd062226e89d8bb135f8258f1f6cdbbd6b7931.png)
 
 This is normally not a great hand. You have a bunch of expensive cards, an [Urza's Tower](https://web.archive.org/web/20160616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower), and a sweeper that requires colored mana. In most matchups, I'd head right down to five cards.
 
@@ -195,7 +195,7 @@ Craig, our eventual [Lightning Helix](https://web.archive.org/web/20160616000000
 
 Well, let's think about it.
 
-![](http://media.wizards.com/2016/images/daily/BB20160616_Formula.jpg)
+![](https://i.ormos.uk/ae/9f/ae9f532cd482c30f22aa32be5063c8c5896542ca7e92f742a9ac2a4c6169c7c8.jpg)
 
 To win with the "blocking and Charring a creature" play, Craig needs his opponent to have no more follow-up creatures this turn, and he basically needs to draw a string of creatures that can block and some removal spells to deal with the flying 1/1 token. The chances of Olivier not having more creatures plus drawing a bunch of action from his deck are not great.
 

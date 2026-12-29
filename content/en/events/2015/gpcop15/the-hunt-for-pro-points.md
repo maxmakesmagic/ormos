@@ -105,54 +105,54 @@ So, there are plenty of benefits to be gained if you score enough Pro Points ove
 
 I checked in with a number of players who were hoping to add to their Pro Point totals this weekend, asking about their current situation and their goals.
 
-![](http://media.wizards.com/2015/events/gpcop15/cop15_hunt_strasky.jpg)
+![](https://i.ormos.uk/f5/41/f5411b3723594cf1a64ce148ae653a85d1315af6195d5e7856da3f7a55e6e625.jpg)
 
 **Ondřej Stráský:** 50 points. He already got to Platinum and would very likely make it to the World Championship even if he failed to score any additional points besides the three he was guaranteed for showing up at Pro Tour Magic Origins. "That's why I'm playing Affinity today. I'm not really chasing points, so I chose a deck that is sweet and that I want to learn to play over a deck that I am more familiar with." Strasky unfortunately faced too many Stony Silence and failed to make Day 2.
 
-![](http://media.wizards.com/2015/events/gpcop15/cop15_hunt_wilson.jpg)
+![](https://i.ormos.uk/d1/02/d102f38d94200f3029f90b6c76425a5b6f9076957c34b5e02642ba472c9131e6.jpg)
 
 **Jacob Wilson:** 49 points. He already achieved Platinum status and would very likely make it to the World Championship. However, he still had to vie for the spot on the Canadian national team with Shaun McLaren, who was two points ahead of him at the moment. Wilson's sixth-best Grand Prix result awarded him one Pro Point; so if he were to finish in the Top 8 of Grand Prix Copenhagen, he could replace that one-point finish with at least a four-point finish to give him a lead over McLaren going into Pro Tour Magic Origins. Wilson made Day 2 with an 7-2 record, so his hopes were still alive.
 
-![](http://media.wizards.com/2015/events/gpcop15/cop15_hunt_jensen.jpg)
+![](https://i.ormos.uk/7c/20/7c200b7e5d1a33b34cb4a3adf22334c53d5ea4b727237e6de51dc429a6267b62.jpg)
 
 **William Jensen:** 44 points. Locked for Platinum but not for the World Championship. "I am here to have fun, but if I win the Grand Prix, I pretty much lock Worlds. And it's on the way to Singapore." Alas, Jensen's Goryo's Vengeance deck didn't hold up; his 6-3 record was not enough to advance to Day 2.
 
-![](http://media.wizards.com/2015/events/gpcop15/cop15_hunt_stark.jpg)
+![](https://i.ormos.uk/d5/be/d5bec6f508d99c9246c68319c789cb0c258134e9fa084e7dffec1d8e3137b989.jpg)
 
 **Ben Stark:** 40 points. Already qualified for all Pro Tours thanks to his membership the Hall of Fame, Stark hadn't locked up anything yet and needed a good finish here. "Top 8 locks me for Platinum," Stark explained at the beginning of the day. However, he quickly racked up three losses and did not make Day 2.
 
-![](http://media.wizards.com/2015/events/gpcop15/cop15_hunt_juza.jpg)
+![](https://i.ormos.uk/d3/ab/d3ab03f5ebc1922a284bb8f0b3841287285249095fe499a0ec3c2b0d7a9fe457.jpg)
 
 **Martin Jůza:** 39 points. He did make it to Gold so far, now his sight was set on Platinum. However, it's quite hard for him to score many additional points because his worst Grand Prix finish netted three points. However, with a win this weekend, he may still have an outside shot at the title of Grand Prix Player of the Year and the corresponding invite to the World Championship, which disregards the six-event cap on Grand Prix points. Alexander Hayne and Pascal Maynard (at 35 and 31 points from Grand Prix events this year, respectively) were currently in the lead, but Jůza hadn't done badly either with 27 points at Grand Prix events this year so far. At the end of Day 1, Jůza was 7-1-1.
 
-![](http://media.wizards.com/2015/events/gpcop15/cop15_hunt_cammilluzzi.jpg)
+![](https://i.ormos.uk/c0/9b/c09b235b0c5ac069410fe1338332eec0baa87b8420e193573570b1ce6b325a0a.jpg)
 
 **Marco Cammilluzzi:** 37 points. Any points he would score this weekend would help him on his quest toward Platinum. Cammilluzzi made Day 2 with an 7-2 record, so he was still in the running.
 
-![](http://media.wizards.com/2015/events/gpcop15/cop15_hunt_levy.jpg)
+![](https://i.ormos.uk/10/c9/10c970dc79e5d28ebbcdbcfdd8b46967b8fba538c24e6cb8c70117e28022d63f.jpg)
 
 **Raphaël Lévy:** 32 points. "I am currently in the lead for the French WMC slot, but I'm trying to stay ahead of Pierre Dagen, who is at 27 points right now. Also, a Top 8 finish at this Grand Prix may get me closer to Platinum." Levy finished the day at 8-1 with his crazy Loam Pox deck, while Dagen posted a 7-2 record.
 
-![](http://media.wizards.com/2015/events/gpcop15/cop15_hunt_blohon.jpg)
+![](https://i.ormos.uk/bf/d4/bfd4ee572b708e5a02b3ca3d991473c86fa5a329e6c2d3b9fc8c5876f57736e6.jpg)
 
 **Lukas Blohon:** 29 points. "I'm chasing Gold. I already have six finishes this season, and my worst Grand Prix result is one point. So if I go 12-3 here, I replace a one-point finish with a three-point finish, which puts me at 31. That, together with the three guaranteed points from the upcoming Pro Tour, doesn't add up to 35, so I need to Top 8 here to lock Gold." Blohon's record at the end of the day was 6-3, so he failed to make it to the Sunday competition.
 
-![](http://media.wizards.com/2015/events/gpcop15/cop15_hunt_anteri.jpg)
+![](https://i.ormos.uk/89/16/89167b9c6535cef2cc4d95e6c975ef3b4c86bfdf99b75f8b1d825248eb4cd9d0.jpg)
 
 **Fabrizio Anteri:** 29 points. He was in the exact same situation as Lukas Blohon, so the fact that they would be testing together for the next Pro Tour was only appropriate. Unlike Blohon, however, Anteri made Day 2 as he piloted his Super Crazy Zoo deck to an 8-1 record.
 
-![](http://media.wizards.com/2015/events/gpcop15/cop15_hunt_muller.jpg)
+![](https://i.ormos.uk/62/61/6261c0dc70f79024958a5f9c0284e42fbe5878e3c9e41460d97f224a90235190.jpg)
 
 **Martin Müller:** 28 points. He had a seat at the World Championship already, being the captain of the Danish national team that won the previous World Magic Cup, but he still needed to score a few additional points in order to make it to the coveted 35 for Gold. Müller finished the day at 8-1.
 
-![](http://media.wizards.com/2015/events/gpcop15/cop15_hunt_rachid.jpg)
+![](https://i.ormos.uk/c9/03/c903b72b77f389fb949fc63cc9f514b9ed876850d3dfb06740219047a0c2ed60.jpg)
 
 **Denniz Rachid:** 24 points. Going into this tournament, he was in the lead for the Swedish World Magic Cup team slot, but Magnus Lantto (21 points) and Joel Larsson (20 points) were hot on his trail. What's more, Rachid wasn't yet qualified for Pro Tour Magic Origins, whereas his rivals were. "I need to score at least one point, otherwise Lantto will pass me for sure. So I need to do well here, and then I'm just hoping for bad fortune for my friends," he said with an evilish grin on his face at the start of the day. Later, I learned that Rachid got his third loss, and he would have to watch the Swedish team from the sidelines this year.
 
-![](http://media.wizards.com/2015/events/gpcop15/cop15_hunt_neirynck.jpg)
+![](https://i.ormos.uk/53/38/5338c913e37d69e6a1494e0af6dde2aebd402abc250f13c1665b0dd949b3a106.jpg)
 
 **Branco Neirynck:** 11 points. He was in no position to make Gold or Platinum, although clinching Silver was a realistic goal for him. More interestingly, however, he was being chased by Amand Dosimont (eight points) for the slot as the Belgian team captain. Both of them had secured invites for the final Pro Tour of the season, and any point they might score in Copenhagen could influence who would go to the World Magic Cup. Neirynck finished the day at 7-2, but so did Dosimont.
 
-![](http://media.wizards.com/2015/events/gpcop15/cop15_hunt_molle.jpg)
+![](https://i.ormos.uk/68/31/68310532f2a74c9c9dcd9e0b26426aed4ed899cfd4a1269697af5dbb706db94e.jpg)
 
 **Niels Molle:** 3 points. Chasing the spot as the national team captain for Ireland, he said, "It's tight with another player, so I came to Copenhagen in the hope of scoring another pro point here." Molle finished the day at 7-2.

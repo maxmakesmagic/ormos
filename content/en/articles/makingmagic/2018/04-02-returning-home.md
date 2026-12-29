@@ -82,43 +82,43 @@ Welcome to the first *Dominaria* Preview Week. Those are words I've been dying t
 
 **Mark Rosewater (Lead)**
 
-![Mark Rosewater](https://media.wizards.com/2018/images/daily/MM20180402_DES_DEV_ROSEWATER.png)
+![Mark Rosewater](https://i.ormos.uk/49/d7/49d7a1c6e4bd9da3d62ce42e061ae7666b39c5e353dec5914a90581ea3c02774.png)
 
 I remember when, while plotting out the seven-year plan, we realized we'd be able to revisit Dominaria on the 25th anniversary of the game. We hadn't been back to *Magic*'s original home plane for thirteen years, so I was excited to have the opportunity to return to *Magic*'s old stomping ground. As you will see, it turned out to be a bit harder than anyone expected.
 
 **Aaron Forsythe**
 
-![Aaron Forsythe](https://media.wizards.com/2018/images/daily/MM20180402_DES_DEV_FORSYTHE.png)
+![Aaron Forsythe](https://i.ormos.uk/e4/c5/e4c551f549963ee3cca712e2d671a2020a306bfee521b5fceb8278c9dc0e3e0a.png)
 
 As senior director of *Magic* R&D, Aaron is my boss. He doesn't get the chance to work on a lot of sets, but Aaron said if he could only work on one set for the year, it was going to be *Dominaria*. Aaron, like me, is an old-timer who has a lot of fondness for the sets from Dominaria. I don't get to work a lot with Aaron on design teams, so it was great having him back.
 
 **Ethan Fleischer**
 
-![Ethan Fleischer](https://media.wizards.com/2018/images/daily/MM20180402_DES_DEV_FLEISCHER.png)
+![Ethan Fleischer](https://i.ormos.uk/2f/c9/2fc995fc89e87ead546cba6673b4102d4a85e5c33380b2a75160070b217293b8.png)
 
 Ethan led the exploratory design team for *Dominaria* and, along with Kelly Digges, is one of the experts of Dominarian history. (I believe Ethan has read all the books that take place on Dominaria—which, by the way, is a *lot* of books.) Ethan was the heart of this design team, with a passion that infected everyone else on the team.
 
 **Ian Duke**
 
-![Ian Duke](https://media.wizards.com/2018/images/daily/MM20180402_DES_DEV_DUKE.png)
+![Ian Duke](https://i.ormos.uk/52/14/5214d7d4c8a9c81d1e1404a0a4a780cded2aa9b3aa67bfdfbb3ccdd1798f3548.png)
 
 Ian was the representative from the Play Design team. I think when we started he was actually the development representative, but I'll get to that soon enough. Ian's job was to make sure that all the crazy things we were coming up with actually worked in a tournament setting. He would cost the cards before playtests and was responsible for sanity-checking our ideas.
 
 **Kelly Digges**
 
-![Kelly Digges](https://media.wizards.com/2018/images/daily/MM20180402_DES_DEV_DIGGES.png)
+![Kelly Digges](https://i.ormos.uk/6e/06/6e06de7ec64daff2982b63797e753c0000d15d6ef779bd143d2d5dd531317844.png)
 
 Kelly was the creative representative. Not only were there a lot of story pieces to coordinate, but *Dominaria* was going to be a set with a lot of references to the past, and Kelly (along with Ethan) was our sourcebook. There were a lot of balls to juggle, but Kelly kept them all in the air.
 
 **Gavin Verhey**
 
-![Gavin Verhey](https://media.wizards.com/2018/images/daily/MM20180402_DES_DEV_VERHEY.png)
+![Gavin Verhey](https://i.ormos.uk/2a/23/2a234dbe698b8613c50daa9171d9fe3544ba803d43105530ccd03f4ac81b1319.png)
 
 Gavin was my strong second taking care of the file. That means he took notes at all the meetings, tracked every change, and then input the cards into the database, filling in any gaps. This was Gavin's first time in this role and he did a wonderful job.
 
 **Richard Garfield**
 
-![Richard Garfield](https://media.wizards.com/2018/images/daily/MM20180402_DES_DEV_GARFIELD.png)
+![Richard Garfield](https://i.ormos.uk/7a/be/7abef54631da83a87cd5021d24eb332fc6693d46cd7d8318760af59deaae41f6.png)
 
 For years, when people ask if Richard would ever be on another design team, I always said all he had to do was ask. It then came to my attention that when Richard was asked if he'd ever be on another design team, he always replied he'd say yes if I ever asked. Well, years went by where the two of us were unaware we were each waiting on the other to say something. Once this was brought to my attention, I called up Richard and said, "How would you like to be on another *Magic* design team? I think I have the perfect set." As always, it was a treat to work with Richard on a design.
 
@@ -136,7 +136,7 @@ While all this was going on, R&D decided it wanted to fundamentally change how w
 
 Vision design happens before the worldbuilding push for which we bring in outside artists to flesh out the world visually. Usually, to get a sense of what we're trying to do, the creative team will make a few images to help give us inspiration. For *Dominaria*, Mark Winters, art director for the set, had Sam Burley create a piece that showed the contrast of the world being reborn while incorporating elements of its past. Mark, and the rest of the creative team, felt strongly that Dominaria, after years of hard times, was reflourishing, but it was doing so while incorporating elements of its past. In the art, we saw a new city that was being built up around remnants of the Phyrexian invasion. Its past wasn't being ignored but rather was becoming part of its present. I really liked the idea that Dominaria was a world whose present was defined by its past.
 
-![Early Dominaria concept](https://media.wizards.com/2018/images/daily/HG0mR3Js98.jpg)
+![Early Dominaria concept](https://i.ormos.uk/6d/47/6d4744a942226db9d19dc5df85d4a619c186ae01cf217cf8ffd5a3b2b9a50f39.jpg)
 
 Early *Dominaria* concept | Art by [Sam Burley](https://web.archive.org/web/20180402000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Sam%20Burley%22%5D)
 
@@ -196,7 +196,7 @@ When we were brainstorming how to capture the essence of a story, I was reminded
 
 Richard was fascinated by this idea and went home and made a series of different playtest cards, exploring what we could do with this mechanic.
 
-![Richard Garfield playtest cards](https://media.wizards.com/2018/images/daily/CHSXxyfDQV.png)
+![Richard Garfield playtest cards](https://i.ormos.uk/d7/17/d717a489e46f0b0c7fbae7df5e3c1409a1df7ae0486c5dc07e354e3fbd8305cf.png)
 
 Richard came up with the idea that we could have modes that did the same thing and use icons to represent what the modes did. We also latched onto the idea of using actual Dominarian stories as the inspiration for the designs. This was another mechanic that went through a lot of iteration in set design, but the core idea of a story that acted itself out over multiple turns of gameplay stuck the whole way through.
 

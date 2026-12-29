@@ -60,7 +60,7 @@ Both players jockeyed for position in the early game, convoking combat tricks at
 
 "Oh I see!" Lightfoot exclaimed, before scooping up his cards. 
 
-![](http://media.wizards.com/2014/events/gpsyd14/01_R4_Lightfoot.jpg)
+![](https://i.ormos.uk/53/57/5357ebb9f8cbcf8a8066e23afa13312086be46fa405ef9725b71c53d5c58697e.jpg)
 
 *Anatoli Lightfoot faces down a Planeswalker and an Avatar.* 
 

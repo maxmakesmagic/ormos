@@ -81,11 +81,11 @@ It's our second Secretversary! If you think about it, each Superdrop is basicall
 
 Then, party on down to [secretlair.wizards.com](https://web.archive.org/web/20211118000000/https://secretlair.wizards.com/?utm_source=daily_mtg&utm_medium=article_announcement&utm_campaign=secretversary-2021) between 9 a.m. PT November 29 and 9 a.m. PT December 23 to put in your preorder before the music stops, the sun comes up, and the parents get back from vacation!
 
-[![Secret Lair Second Secretversary](https://media.wizards.com/2021/images/daily/n37wc9q7q6mw.jpg)](https://web.archive.org/web/20211118000000/https://secretlair.wizards.com/?utm_source=daily_mtg&utm_medium=article_announcement&utm_campaign=secretversary-2021)
+[![Secret Lair Second Secretversary](https://i.ormos.uk/89/fa/89fa0edf92e07e0cf7e04ee38e9a578f009c1f122aa10001b2756254a547ca67.jpg)](https://web.archive.org/web/20211118000000/https://secretlair.wizards.com/?utm_source=daily_mtg&utm_medium=article_announcement&utm_campaign=secretversary-2021)
 
 # *SECRET LAIR X ARCANE*
 
-![SECRET LAIR X ARCANE](https://media.wizards.com/2021/images/daily/jghkg523ucmZ.jpg)
+![SECRET LAIR X ARCANE](https://i.ormos.uk/c6/14/c614fca8af8fe436fee9fb04a567d13c3df5a439e4f5a83476a3eb07efec9ae3.jpg)
 
 ![Path to Exile](https://media.wizards.com/2021/images/daily/98z7ny8ggd2w.png)![Rhystic Study as Unstable Harmonics](https://media.wizards.com/2021/images/daily/7eydybru9wh4.png)![Duress](https://media.wizards.com/2021/images/daily/jvve5p6yqbup.png)
 
@@ -117,7 +117,7 @@ This first drop puts scenes from the TV show directly on iconic *Magic* cards. I
 
 # *SECRET LAIR X ARCANE: LANDS*
 
-![SECRET LAIR X ARCANE: LANDS](https://media.wizards.com/2021/images/daily/h3evkz8zd5j7.jpg)
+![SECRET LAIR X ARCANE: LANDS](https://i.ormos.uk/7d/e3/7de3f91079c5e915ac82baf9457a0a5e5d395386f72d63f390f48fdc0b46cba3.jpg)
 
 ![Plains](https://media.wizards.com/2021/images/daily/s55s7gdqtc22.png)![Island](https://media.wizards.com/2021/images/daily/j2ehbnf3242q.png)![Swamp](https://media.wizards.com/2021/images/daily/ebyszr2swxxr.png)
 
@@ -145,7 +145,7 @@ This second drop includes one of each basic land, each portraying an iconic loca
 
 # *WELCOME TO CASTLE DRACULA*
 
-![](https://media.wizards.com/2021/images/daily/zxs3g2s7ufyj.jpg)
+![](https://i.ormos.uk/6d/4c/6d4cb052d8f54f571c2ab6bf05f67a2b4c1412c7a616a608cd40b653374b47de.jpg)
 
 ![Exquisite Blood as Hunger of the Ancient One](https://media.wizards.com/2021/images/daily/xq9g7mjk5k7t.png)![Night's Whisper as Nightfeeder's Visitation](https://media.wizards.com/2021/images/daily/gj7669dte6ky.png)![Phyrexian Tower as Dracula's Tomb](https://media.wizards.com/2021/images/daily/4vp7rzav8qpk.png)
 
@@ -175,7 +175,7 @@ Ah, ah, ah! Welcome to my castle, traveler. Please, make yourself at home, won't
 
 # *THE DRACULA LANDS*
 
-![THE DRACULA LANDS](https://media.wizards.com/2021/images/daily/37xb78rb6n6j.jpg)
+![THE DRACULA LANDS](https://i.ormos.uk/92/c9/92c9fedd5c70454ae530fdfbd85f70808f02f94708a9e89dd51351b6a2fa43c9.jpg)
 
 ![Full-art Plains](https://media.wizards.com/2021/images/daily/4qh4cx2cs8mx.png)![Full-art Island](https://media.wizards.com/2021/images/daily/4n2knfkr4kz3.png)![Full-art Swamp](https://media.wizards.com/2021/images/daily/advjsmymtu9n.png)
 
@@ -201,7 +201,7 @@ Vampire-ize your deck or collection with this incredible set of Dracula-themed b
 
 # *FBLTHP: COMPLETELY, UTTERLY, TOTALLY LOST*
 
-![FBLTHP: COMPLETELY, UTTERLY, TOTALLY LOST](https://media.wizards.com/2021/images/daily/pkhkawu43wtj.jpg)
+![FBLTHP: COMPLETELY, UTTERLY, TOTALLY LOST](https://i.ormos.uk/d8/ff/d8ff33fcfffc86b3ce44667a9b81191d5fd749ff47a57029d56700e905bd818f.jpg)
 
 ![Borderless Path to Exile](https://media.wizards.com/2021/images/daily/vv2ykm2bugj8.png)![Borderless Well of Lost Dreams](https://media.wizards.com/2021/images/daily/vjawkwt78a7q.png)![Borderless Frantic Search](https://media.wizards.com/2021/images/daily/kna8vz4367gp.png)
 
@@ -229,7 +229,7 @@ Yes, that's right. It's a five-card, borderless panorama by Marija Tiurina, and 
 
 # *CROCODILE JACKSON'S MONSTROUS MENAGERIE*
 
-![CROCODILE JACKSON'S MONSTROUS MENAGERIE](https://media.wizards.com/2021/images/daily/mvx28e7yp2t3.jpg)
+![CROCODILE JACKSON'S MONSTROUS MENAGERIE](https://i.ormos.uk/1c/2b/1c2bd5448d973436a76da99b2ac3c4df1a24dde1eb86dd785d6960d6d0d7f15e.jpg)
 
 ![Borderless Ravenous Chupacabra](https://media.wizards.com/2021/images/daily/3kpmgn5edm8x.png)![Borderless Managorger Hydra](https://media.wizards.com/2021/images/daily/qxz8xa5zemkw.png)![Borderless Pathbreaker Ibex](https://media.wizards.com/2021/images/daily/549cewsfsysh.png)
 
@@ -255,7 +255,7 @@ Come one, come all to the most amazing show this side of Muraganda. Legendary Co
 
 # *FAR OUT, MAN*
 
-![FAR OUT, MAN](https://media.wizards.com/2021/images/daily/etycfy7kb63q.jpg)
+![FAR OUT, MAN](https://i.ormos.uk/87/0f/870f3cb7f4b194892883baa01e64a5847d2b48588b2796189d8369b90059c86e.jpg)
 
 ![Borderless Aether Gust](https://media.wizards.com/2021/images/daily/cs2d9tgah4r6.png)![Borderless Counterspell](https://media.wizards.com/2021/images/daily/jtbsfxv7u8zu.png)![Borderless Fabricate](https://media.wizards.com/2021/images/daily/fyxg3ve4ah62.png)
 
@@ -287,7 +287,7 @@ Do you ever just like, look at your spells? We mean like, *really* look at them.
 
 # *PIXELSNOWLANDS.JPG*
 
-![](https://media.wizards.com/2021/images/daily/kb84c949danf.jpg)
+![](https://i.ormos.uk/93/72/9372b6c25f02807f19a48cf12938f1bb5d3a4d0b16456cf4306f276d8078ed9e.jpg)
 
 ![Snow-Covered Plains](https://media.wizards.com/2021/images/daily/e46j69v666b5.png)![Snow-Covered Island](https://media.wizards.com/2021/images/daily/kt6pexaukrg2.png)![Snow-Covered Swamp](https://media.wizards.com/2021/images/daily/p2s8w8krwg46.png)
 
@@ -320,7 +320,7 @@ Upon further review, we believe it's best to admire this beautiful pixelated sno
 
 # *HEADS I WIN, TAILS YOU LOSE*
 
-![Secret Lair product image](https://media.wizards.com/2021/images/daily/wrwhn2kykv2f.jpg)
+![Secret Lair product image](https://i.ormos.uk/c7/45/c745185acea53ea561eb34a6a3f634a496f93734399691045f031abdbf334707.jpg)
 
 ![Zndrsplt, Eye of Wisdom side a](https://media.wizards.com/2021/images/daily/EuehDnywWe.png)
 
@@ -393,7 +393,7 @@ This deck is from Gavin Verhey's secret vault, and it's a blast to play. Here's 
 
 # *NON-FOIL SECOND SECRETVERSARY BUNDLE*
 
-![NON-FOIL SECOND SECRETVERSARY BUNDLE](https://media.wizards.com/2021/images/daily/98v4ph7m7ckx.jpg)
+![NON-FOIL SECOND SECRETVERSARY BUNDLE](https://i.ormos.uk/7d/81/7d815c478186afbf696b569551eccc724a4bc0c9f614174a5787bc284c977b95.jpg)
 
 **Contents**:
 
@@ -424,7 +424,7 @@ Enjoy all the non-foil niceties wrapped up nicely in a single bundle. It's kind 
 
 # *FOIL SECOND SECRETVERSARY BUNDLE*
 
-![FOIL SECOND SECRETVERSARY BUNDLE](https://media.wizards.com/2021/images/daily/tpayp22rmxjd.jpg)
+![FOIL SECOND SECRETVERSARY BUNDLE](https://i.ormos.uk/f9/e4/f9e4e5cbb8df6824255f10d655099c96da2dfd717f8dabb391dc8680fd129a8b.jpg)
 
 **Contents**:
 
@@ -456,7 +456,7 @@ Celebrate with a big bundle of fantabulous foils! This bundle contains every sin
 
 # *THE BUNDLE BUNDLE*
 
-![THE BUNDLE BUNDLE](https://media.wizards.com/2021/images/daily/ns45jg6gbymh.jpg)
+![THE BUNDLE BUNDLE](https://i.ormos.uk/0d/2e/0d2ea961fb17568a90e2f32e03278bcf9b361e0297863e101b3f5930e2d6fa59.jpg)
 
 **Contents**:
 
@@ -474,7 +474,7 @@ Please note this bundle does NOT include the *Heads I Win, Tails You Lose* Comma
 
 # *THE BUNDLED BUNDLE BUNDLE*
 
-![THE BUNDLED BUNDLE BUNDLE](https://media.wizards.com/2021/images/daily/2y88m5zn9pmy.jpg)
+![THE BUNDLED BUNDLE BUNDLE](https://i.ormos.uk/f7/f2/f7f2ebcabfd0e99fd35a10a202d0803ba9b081d8e690dae4b40335a0269dd24a.jpg)
 
 **Contents**:
 

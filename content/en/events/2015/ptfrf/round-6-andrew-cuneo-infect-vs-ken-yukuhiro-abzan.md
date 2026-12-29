@@ -63,7 +63,7 @@ Gold-Level Pro Andrew Cuneo is no stranger to the top tables at the Pro Tour. Wi
 
 His opponent, Ken Yukuhiro, is a Gold-level Pro from Japan. Yukuhiro has one Pro Tour Top 8 and an impressive six Grand Prix Top 8s. Yukuhiro is piloting the ever popular Abzan deck. Yukuhiro finds himself in a precarious situation against the explosive power of the infect strategy. [Thoughtseize](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) and [Lingering Souls](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) are the best card’s against the Infect deck and victory will strongly depend on his ability to draw multiple copies of these two key cards in conjunction with well-timed removal spells. 
 
-![](http://media.wizards.com/2015/events/ptfrf/r6_cuneo_yukuhiro.jpg)  
+![](https://i.ormos.uk/c5/b4/c5b486073b6f1c0c8279f4eb1bb15e7ca0faa9d7a7dabf4c7ffbe0bd401c0b51.jpg)\
 *Both Andrew Cuneo and Ken Yukuhiro, Gold-level pros, tackled the Modern format in different ways.*
 
 **The Games**
@@ -74,7 +74,7 @@ Yukuhiro had [Thoughtseize](https://web.archive.org/web/20150206000000/http://ga
 
 Cuneo declined to try for the win on the following turn with [Become Immense](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Become+Immense), but was forced to go for it when Yukuhiro cast [Lingering Souls](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) on the following turn. Yukuhiro didn’t have the requisite [Path to Exile](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) or [Dismember](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember) required to survive and they were on to the second game.
 
-![](http://media.wizards.com/2015/events/ptfrf/r6_cuneo.jpg)  
+![](https://i.ormos.uk/82/ed/82ed05d781c51267b3c0710703bdd1c1d2298b2c11cdb9a2824342349c171217.jpg)\
 *Cuneo's threats were already on the battlefield, and at that point any pumps would suffice.*
 
 The players remained silent as they shuffled for the second game. This time, Yukuhiro would get the play, significantly diminishing the potential for Cuneo to win the game in the first few turns.
@@ -95,7 +95,7 @@ The other match ended and the cameras found their way to the table. The third ga
 
 Cuneo led things off with [Noble Hierarch](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch) and Yukuhiro used [Thoughtseize](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) to remove [Become Immense](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Become+Immense), a card capable of winning the game by itself, from Cuneo’s hand.
 
-![](http://media.wizards.com/2015/events/ptfrf/r6_yukuhiro.jpg)  
+![](https://i.ormos.uk/9a/d6/9ad6e13e3a992ee622d2874bbfc3b5a0351bacdb7d42364951d96bb3fb7c4700.jpg)\
 *Yukuhiro's deck sports a suite of powerful disruption.*
 
 Cuneo used [Gitaxian Probe](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe) on the following turn and immediately realized the uphill battle that he’d be fighting this game. Yukuhiro had another copy of [Thoughtseize](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) and [Lingering Souls](https://web.archive.org/web/20150206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) in hand with a plethora of spot removal spells.

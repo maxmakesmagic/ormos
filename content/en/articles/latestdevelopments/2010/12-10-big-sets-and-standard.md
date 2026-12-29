@@ -101,7 +101,7 @@ The release of the first set in a block is always an exciting time for us. What 
 
 Sometimes, a set's introduction goes well. Players adopt the new cards, and Standard has lots of interesting decks that use them. The new decks combined with last year's decks create a healthy mix of things to do, and everything is great.
 
-![](http://media.wizards.com/images/magic/daily/ld/ld120_elspeth.jpg) 
+![](https://i.ormos.uk/35/29/352902e8ac4d903875e28f705401520ca5f5ccd9c7d3fed880aff9c2de014e0e.jpg)
 
   
 

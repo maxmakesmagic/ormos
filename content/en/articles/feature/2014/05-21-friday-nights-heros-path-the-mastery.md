@@ -93,4 +93,4 @@ Watch all the previous episodes on our [Friday Nights](#) YouTube Playlist!
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/JOU/EN_JOU_ArticleFooter_GameDay_Details_Static.png)](/en/events/2009/gameday-facts/world-wide-game-day) [![](http://media.wizards.com/images/magic/daily/footers/JOU/EN_JOU_ArticleFooter_GameDay_Minisite_Static.png)](https://web.archive.org/web/20140427050043/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/journeyintonyx)
+[![](https://i.ormos.uk/fe/79/fe798c8645624bb7c1aa8128282c982ceea524957fd37f10e3d8baafd2297166.png)](/en/events/2009/gameday-facts/world-wide-game-day) [![](https://i.ormos.uk/55/57/5557284db71c0595e850460e01336f2a9a8003c5db750175d73a5c198a4f7231.png)](https://web.archive.org/web/20140427050043/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/journeyintonyx)

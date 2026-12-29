@@ -57,13 +57,13 @@ It would be impossible to succinctly summarize everything that happened this wee
 
 Well, the answer is I can't even fully show you what such a truly massive event looks like, because despite climbing as high as I could in the convention hall, I still couldn't capture the entire tournament.
 
-![](http://media.wizards.com/2018/events/gplv18-modern/gplv18-open.jpg)
+![](https://i.ormos.uk/ed/ac/edac008cceed99325b6b7d44276b87a3877cb2bb6a55a8ad54197cf5599d595f.jpg)
 
 Well, that's at least what *part* of such a large event looks like – and we still have *Dominaria* Limited to go, as the second Grand Prix event of the weekend starts Saturday morning.
 
 Even by Vegas standards – a city where *Magic* events tend to go down in the game's history – this event stood out. It was, after all, a four-day celebration of *Magic's* 25th anniversary, and it was a weekend to remember.
 
-![](http://media.wizards.com/2018/events/gplv18-limited/gplv18_cupcakes.jpg)
+![](https://i.ormos.uk/45/20/452012c56af9da51c654a54481da9dadcae6fb091347d648fd7fb5fc0a8ec83e.jpg)
 
 # The Sights of the Show
 
@@ -71,16 +71,16 @@ As mentioned, Grand Prix Vegas is about more than just the main event – after 
 
 And, as it turns out, age is no barrier to enjoying Grand Prix Vegas.
 
-![](http://media.wizards.com/2018/events/gplv18-modern/gplv18-cutekid1.jpg)  
+![](https://i.ormos.uk/92/40/92400d36207f6e0a33cc2de5de75962c18025b407da11f70492482ab8a4cacd6.jpg)\
 *All ages had a great time at the Grand Prix – [Serra Angel](https://web.archive.org/web/20180618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel) continues to inspire 25 years later.*
 
 Cosplayers are one of the highlights of any event, and it's no surprise that Vegas upped the ante.
 
-![](http://media.wizards.com/2018/events/gplv18-modern/gplv18-cosplay1.jpg)
+![](https://i.ormos.uk/b2/e2/b2e283d682044f8289ab1cc686a03b6898ec6efc8b897a819002a760475b1e01.jpg)
 
-![](http://media.wizards.com/2018/events/gplv18-modern/gplv18-cosplay2.jpg)
+![](https://i.ormos.uk/2c/68/2c682252a6e8b27a35990ce33bc58011f0e8706ca7375d50f9a32e148edfd7db.jpg)
 
-![](http://media.wizards.com/2018/events/gplv18-limited/gplv18_trio.jpg)
+![](https://i.ormos.uk/0d/1f/0d1f6f945a230592b79ca52427dc198c90a903341e0c5315fe260ecac8b6c5a5.jpg)
 
 # Community Rallies Around One of their Own
 
@@ -115,7 +115,7 @@ Not a bad run. But even as more players began to pick up the deck – Eli Kassis
 
 You can up that record to 36-6 after his third consecutive Modern Grand Prix Top 8 and second straight Modern win, an unheard-of feat that makes clear that Nass stands atop the Modern world right now.
 
-![](http://media.wizards.com/2018/events/gplv18-modern/gp_vegas18_trophy.jpg)
+![](https://i.ormos.uk/8a/46/8a467693a132f29b87945e13773a8915dd2f8d550a68f43f8ce585a42eeb59cc.jpg)
 
 # Twitch Chat Gets Trolled
 
@@ -131,7 +131,7 @@ Nass wasn't the only Grand Prix champion in Las Vegas. Michael Bernat displayed 
 
 Bernat had to work his way through pros Andrew Cuneo and Steve Rubin to make the finals of the Top 8 against Austin Mowrey, whose Blue-Red Wizards deck was the toughest challenge yet for Bernat's White-Blue Historic deck. But thanks to tight play even as his life total teetered dangerously low for much of a nailbiter of a second game, Bernat persevered and was rewarded with the trophy and the title of Grand Prix Las Vegas Limited Champion.
 
-![](http://media.wizards.com/2018/events/gplv18-limited/gplv18_trophybernat.jpg)
+![](https://i.ormos.uk/4a/bf/4abfd9b2973906919babfde07618e37197241df413e1a2bc9934c5d5add9f5db.jpg)
 
 # King of the Side Events Breaks Through in the Biggest of Them All
 
@@ -161,20 +161,20 @@ You knew it was all leading to this – the most anticipated draft possibly in t
 
 Perhaps no event has had more grassroots hype leading up to it, and yet somehow the *Beta* draft still blew past all expectations, certainly thanks in part to the [Mox Emerald](https://web.archive.org/web/20180618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Emerald) opened live on camera.
 
-![](http://media.wizards.com/2018/events/gplv18-limited/gplv18_betatop8.jpg)
+![](https://i.ormos.uk/d5/d0/d5d08bba8c198dccaa1b935af48f25418e3b0eb3c8ffd9de048df76c1840212b.jpg)
 
 John Holliday, Matthew Goslar, Ian Suzuki, Martin Juza, Ben Stark, Tim Rivera, Luis Scott-Vargas and Hemant Patel were the lucky eight to get to participate in the once-in-a-lifetime Top 8, and the Rochester Draft portion of the Top 8 was just as exciting as anyone could have hoped.
 
-![](http://media.wizards.com/2018/events/gplv18-limited/gplv18_betabooster.jpg)
+![](https://i.ormos.uk/e5/7b/e57b7f3ae2ff6eb02efc152113a9ff22ec09a69bcf4ab131eac4a58419780008.jpg)
 
-![](http://media.wizards.com/2018/events/gplv18-limited/gplv18_bdcommentate.jpg)
+![](https://i.ormos.uk/7a/ca/7aca499577cc06e7e9d6b69938c89db89c652f0ea32f300a4a183ce68166bdb7.jpg)
 
-![](http://media.wizards.com/2018/events/gplv18-limited/gplv18_moxemerald.jpg)
+![](https://i.ormos.uk/87/af/87af865d2420899ba2fd4d0fbac2d05999d5b95fdb527a689f055618c67c44fe.jpg)
 
-![](http://media.wizards.com/2018/events/gplv18-limited/gplv18_timevault.jpg)
+![](https://i.ormos.uk/6e/c0/6ec0063df7357a03d70fdb35282afb8baa2bf9215c064194c98bbc22eaf8adb4.jpg)
 
-![](http://media.wizards.com/2018/events/gplv18-limited/gplv18_timewalk.jpg)
+![](https://i.ormos.uk/ad/e0/ade0bead8765cdb39abf0ed67c85da57fe50bf80cbc146c7d9da7f650f6c55fa.jpg)
 
-![](http://media.wizards.com/2018/events/gplv18-limited/gplv18_ussea.jpg)
+![](https://i.ormos.uk/7d/00/7d002814a1dc2dfff644ccd1bcdb5adf45a54c4a7574bb0047dd2aa9219cdbc5.jpg)
 
 It was the perfect ending to an incredible event, and any *Magic* event in Las Vegas in the future has so much to live up to after a historic 2018 in the city.

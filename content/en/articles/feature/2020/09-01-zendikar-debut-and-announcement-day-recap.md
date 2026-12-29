@@ -92,7 +92,7 @@ Zendikar is home to Nahiri, and after the events on Innistrad and Ravnica, she h
 
 ![Jace Regular](https://media.wizards.com/2020/znr/en_qB0uNPB5i5.png)![Full-Art Jace](https://media.wizards.com/2020/znr/en_z4361yalo0.png)
 
-![](https://media.wizards.com/2020/images/daily/NoWLrBtAAx_.jpg)
+![](https://i.ormos.uk/2f/ab/2fab90173b91a226a2a7c69f94dddf1cc964948fdae6280be8538457d62f2311.jpg)
 
 Nissa of Shadowed Boughs | Art by: [Yongjae Choi](https://web.archive.org/web/20200901000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Yongjae%20Choi%22%5D)
 
@@ -197,7 +197,7 @@ You thought 2020 was a big year for *Magic*? You haven't seen anything yet.
 
 Coming in Q1 of 2021, we're heading to Kaldheim, *Magic*'s take on what a world inspired by Vikings might look like.
 
-![Kaldheim logo](https://media.wizards.com/2020/images/daily/en_aHKYDufTaU.png)
+![Kaldheim logo](https://i.ormos.uk/d3/b0/d3b0df249422213ea4fccbd138dd983237f5b1f986b4071eb2361547ad4415f6.png)
 
 Next up is Strixhaven, the most elite University in the multiverse!
 
@@ -205,7 +205,7 @@ Next up is Strixhaven, the most elite University in the multiverse!
 
 Then, in the most exciting mix since peanut butter and jelly—*Adventures in the Forgotten Realms* is the first *Dungeons & Dragons*-themed *Magic* set. Releasing in place of what would be a Core Set, *Adventures in the Forgotten Realms* is going to excite fans of both *Magic* and *Dungeons & Dragons*!
 
-![Adventures in the Forgotten Realms logo](https://media.wizards.com/2020/images/daily/en_pD076a2gro.png)
+![Adventures in the Forgotten Realms logo](https://i.ormos.uk/63/ef/63efa4c5c7f8c1255e1e6c208ed6d00fe58c37186e4d2882a9839927404230f4.png)
 
 After that, we're going back to a plane so nice we're going to revisit it twice—Innistrad! The first set will feature Werewolves, and the second will focus on Vampires. While both are slated for the latter part of 2021, there are still four Standard sets per rotation-year, we just shifted the timing around slightly.
 
@@ -215,7 +215,7 @@ Those are just the sets releasing straight to Standard—but there's more for fa
 
 First up, *Time Spiral Remastered* is coming in 2021. This new way to experience *Time Spiral* will feature fan favorites from the beloved set as well as cards printed with the old border, for all of us long-time fans out there. Here are some examples:
 
-![Old bordered cards](https://media.wizards.com/2020/images/daily/en_rAuLRUnGav.png)
+![Old bordered cards](https://i.ormos.uk/f5/20/f5208b1a79c97cf306e7081eca7a1cc802d578367caf77f1ced4d8fe30f0fe4d.png)
 
 Then, we'll be suiting up for *Modern Horizons 2* and, as alluded to before, this print-to-demand set will feature all five enemy fetch lands! In Draft Boosters. At rare.  Plus, ya know, a ton of other cool stuff.
 

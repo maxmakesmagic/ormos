@@ -65,7 +65,7 @@ render_recovery: []
 ---
 During the events of [*March of the Machine*](https://web.archive.org/web/20230502000000/https://magic.wizards.com/products/march-of-the-machine), Archangel Elspeth struck at the heart of Elesh Norn's invasion and defenders across the Multiverse fought back against the inexorable tide of Phyrexian invaders. Against all odds—with the perseverance and sacrifice of many Planeswalkers and other heroes—the war was won: New Phyrexia is gone, and Phyrexians fell still in their tracks. The invasion is over.
 
-![Mirrodin Avenged](https://media.wizards.com/2023/images/daily/2VfZOe0Pe08P.jpg)
+![Mirrodin Avenged](https://i.ormos.uk/5c/ba/5cba4683595e3b8b52b3989448b816dda4fe785d36baf1f0951db22d47f5ba02.jpg)
 
 Mirrodin Avenged | Art by: [Scott Murphy](https://web.archive.org/web/20230502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Scott%20Murphy%22])
 
@@ -73,21 +73,21 @@ Now what?
 
 [*March of the Machine: The Aftermath*](https://web.archive.org/web/20230502000000/https://magic.wizards.com/products/march-of-the-machine-the-aftermath) follows the cataclysmic effects of the invasion across planes and their defenders. Now planes are connected in strange ways, heroes are celebrating and mourning, and many Planeswalkers changed, losing their power to step between planes. The close of many stories and the beginnings of many more arrive on May 12 with *March of the Machine: The Aftermath*.
 
-![March of the Machine: The Aftermath Key Art](https://media.wizards.com/2023/images/daily/t82nNDY2nsud.jpg)
+![March of the Machine: The Aftermath Key Art](https://i.ormos.uk/b4/00/b400d37d1d5681c7bdd3dc003dd940be6110ef41dd9fbda878abce79b20a342a.jpg)
 
 Art by: [Chris Rallis](https://web.archive.org/web/20230502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Chris%20Rallis%22])
 
 ## *March of the Machine: The Aftermath* Details
 
-![March of the Machine: The Aftermath Set Logo](https://media.wizards.com/2022/images/daily/en_uLtvmrglOj.png)
+![March of the Machine: The Aftermath Set Logo](https://i.ormos.uk/0f/5c/0f5c386b7fcacd30758ffa6fc639c3738b24968e7a972cd6cb2bf3415f9b6d88.png)
 
-![March of the Machine: The Aftermath Set Symbol](https://media.wizards.com/2023/images/daily/kL83nuWUBWEy.png)
+![March of the Machine: The Aftermath Set Symbol](https://i.ormos.uk/60/02/60021f431415c59ee0f20dd30ad6ed763a65125f9e46cb3dca656562f43788b8.png)
 
 *March of the Machine: The Aftermath*
 
 ## Preorder Now
 
-[![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/God2e8cdO) [![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20230502000000/https://locator.wizards.com/) 
+[![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/God2e8cdO) [![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20230502000000/https://locator.wizards.com/)
 
 You can preorder *March of the Machine: The Aftermath* now through online retailers such as [Amazon](https://gtly.to/God2e8cdO) or at [your local store](https://web.archive.org/web/20230502000000/https://locator.wizards.com/).
 
@@ -144,7 +144,7 @@ Foil-etched cards also return in *The Aftermath*: all 50 cards have foil-etched 
 
 ### Epilogue Boosters
 
-![March of the Machine: The Aftermath Epilogue Booster Display](https://media.wizards.com/2023/images/daily/en_02f2Op2SctnN.png)
+![March of the Machine: The Aftermath Epilogue Booster Display](https://i.ormos.uk/68/0b/680b6e911a5b15f1bf2cd0a1aaec643fe0045a9faa66dd19211fff0115c8a9da.png)
 
 Epilogue Booster Display
 
@@ -162,7 +162,7 @@ Epilogue sets are smaller sets, and Epilogue Boosters are smaller boosters. Epil
 
 *March of the Machine: The Aftermath* Epilogue Booster displays contain 24 Epilogue Boosters.
 
-![March of the Machine: The Aftermath Epilogue Booster Breakdown](https://media.wizards.com/2023/images/daily/en_R17XKsRxJ65K.jpg)
+![March of the Machine: The Aftermath Epilogue Booster Breakdown](https://i.ormos.uk/5e/bf/5ebf564c350d001bb55b8fa5f0efa2cd7c2c26ed6baa1d823f9c4c3e72cefada.jpg)
 
 Purchase a *March of the Machine: The Aftermath* Epilogue Booster display or Epilogue Collector Booster display at your local game store and receive the Jolrael, Voice of Zhalfir Buy-a-Box promo—available while supplies last.
 
@@ -185,7 +185,7 @@ Epilogue sets are smaller sets, and Epilogue Collector Boosters are smaller boos
 *   1 Foil-etched rare or mythic rare
 *   1 Traditional foil double-sided token
 
-![March of the Machine: The Aftermath Epilogue Collector Booster Breakdown](https://media.wizards.com/2023/images/daily/en_htXJHH3z0stS.jpg)
+![March of the Machine: The Aftermath Epilogue Collector Booster Breakdown](https://i.ormos.uk/4a/bd/4abd304a567e00759c85e9f11720beded87b4d5266fd7c0151343ed97e42e512.jpg)
 
 ### Bundles
 
@@ -202,7 +202,7 @@ Epilogue sets are smaller sets, and Epilogue Collector Boosters are smaller boos
 
 **Spark Rupture Bundle Promo**
 
-![Bundle Spindown](https://media.wizards.com/2023/images/daily/bSNpqFxAf75u.png)
+![Bundle Spindown](https://i.ormos.uk/50/54/505415842dffef9631a8fecf52746c769d24f2a217a19b296ae006d3632556c3.png)
 
 Bundle Spindown
 

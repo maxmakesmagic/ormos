@@ -86,7 +86,7 @@ The original *Modern Horizons* was conceived as a meta-commentary on the game of
 
 *Modern Horizons 2* is no exception; it's a Melvin's delight, with fun mechanical references to sets from throughout *Magic*'s rich history. We didn't neglect Vorthos, however. You'll see many familiar faces on legendary creature and planeswalker cards in the set. Most of these are straightforward attempts to express that character's powers or story through game mechanics. A few, however, go meta in their own ways, including today's preview card.
 
-![Garth One-Eye](https://media.wizards.com/2021/images/daily/c4rd4r7_WfCJYeQcEk.jpg)
+![Garth One-Eye](https://i.ormos.uk/f0/69/f069a0b0b80241829ae2de5b1995238173ff30dbd416953c63699df1faf477f3.jpg)
 
 Garth One-Eye | Art by: [Micah Epstein](https://web.archive.org/web/20210525000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Micah%20Epstein%22%5D)
 

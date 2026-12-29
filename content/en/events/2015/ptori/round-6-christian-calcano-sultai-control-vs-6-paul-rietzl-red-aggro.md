@@ -69,7 +69,7 @@ Of course, for two players competing with so much on the line, you couldn't tell
 
 You know, just like anyone playing some of the most important matches of their lives does.
 
-![](http://media.wizards.com/2015/events/ptori/r6_calcano_rietzl.jpg)  
+![](https://i.ormos.uk/e3/a2/e3a24ec227b584cb05b0afb30934541c03619b84239ac79fc0345ad80e6b2ae0.jpg)\
 *A classic showdown between New York and Boston took place in Round 6, as Christian "The Mets" Calcano squared off against Paul "The Red Sox" Rietzl.*
 
 Calcano arrived with Sultai Control, a powerful deck that played to his strengths as a competitor and had the ability to stall the aggressive decks while casting resilient threats of its own in [Tasigur, the Golden Fang](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang).
@@ -86,7 +86,7 @@ With just a [Satyr Wayfinder](https://web.archive.org/web/20150731000000/http://
 
 All Calcano could manage was [Jace, Vryn's Prodigy](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy), and it was relegated to chump-block duty as [Exquisite Firecraft](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exquisite+Firecraft) knocked him down to 8 life. A [Languish](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Languish) cleared away the board but did little to slow Rietzl, who followed up with a pair of creatures to threaten lethal damage again.
 
-![](http://media.wizards.com/2015/events/ptori/r6_scorepad.jpg)  
+![](https://i.ormos.uk/e0/f0/e0f0e405e6b4f2e15135a678e9a09fd24c01013559f1555b7397430cc626f4a8.jpg)\
 *That's Boston at 14 and New York at 5," Rietzl remarked at the pair checked life totals.*
 
 The next attack poked Calcano down further, and soon he found himself at just 1 life after taking a point from his [Llanowar Wastes](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Wastes) to remove one of Rietzl's creatures.
@@ -99,7 +99,7 @@ Rietzl opened the game on the draw and took a calculated risk from the start. St
 
 "I appreciate it," he laughed as Rietzl found a land waiting on top of his deck and cast [Eidolon of the Great Revel](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+the+Great+Revel) to make his hand go from greedy to great.
 
-![](http://media.wizards.com/2015/events/ptori/r6_rietzl.jpg)  
+![](https://i.ormos.uk/1e/4a/1e4a3986cb1b13a9a670a19c1caa616254e85c8401f2dd60a3da5bdf5f92caaf.jpg)\
 *Rietzl's Red Aggro puts the pressure on.*
 
 A flurry of creatures and attack steps later, the game came to a tipping point. Calcano found himself at just 4 life, knowing full well Rietzl had a burn spell in his hand to finish off the job. Looking toward the top of his deck for an answer, he found that, in this match, one good turn deserved another.
@@ -116,7 +116,7 @@ Back on the play, Rietzl wasted no time, pumping [Lightning Berserker](https://w
 
 Calcano knew what it meant when the opponent started to point burn spells at his life total, and he did his best to hold the fort, laying down Tasigur a turn later as [Lightning Strike](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) knocked him down to 10 life. That put the brakes on Rietzl's attacks, but not his damage. Another [Lightning Strike](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) was pointed at Calcano, but he responded with the timely [Feed the Clan](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feed+the+Clan) to gain 10 life.
 
-![](http://media.wizards.com/2015/events/ptori/r6_calcano.jpg)  
+![](https://i.ormos.uk/61/64/6164375bbde117231a1d71334983f8bd304d5f41daabd72caf239595438f162d.jpg)\
 *Calcano seeks to steal the match away from his aggressive opponent on the back of Sultai Controll and some unsuspecting [Feed the Clan](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feed+the+Clan)s.*
 
 With so much work undone by one card, Rietzl's back was against the ropes, and he tried to dig out of it with an [Outpost Siege](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outpost+Siege) set to Khans mode. It didn't avail him much right away, as Tasigur began attacking and putting a short clock on the match. But it did find a second [Outpost Siege](https://web.archive.org/web/20150731000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outpost+Siege), and with the benefit of seeing so many cards a turn, Rietzl was able to burn away Tasigur.

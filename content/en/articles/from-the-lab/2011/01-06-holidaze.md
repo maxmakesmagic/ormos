@@ -145,7 +145,7 @@ render_recovery:
 ---
 After two weeks of merrymaking and indulgence in all things snow, presents, family, music, friends, delicious food, and lampshades on heads, I'm quite thrilled to emerge from the 2010 holiday season and into a fresh new year—2011, to be exact. There's always something exciting about a new year; a brand new twelve months of time, the contents of which will reveal themselves, second by second. It's even more exciting when you're slinging banter with close friends at various festivities. My favorite fragments of wordplay on New Year's Eve were "Finally, a prime number!" and "You know, now that we're in the twenty teens, we can't have those glasses with the double zeros anymore ... bummer."
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl124_glasses.jpg) 
+![](https://i.ormos.uk/a1/11/a1110ea724de18dd1493bd9695fa6b3e769628f0df7adab7df65cd13de9eb371.jpg)
 
   
 
@@ -155,13 +155,13 @@ In spite of all this coming excitement, the early weeks of January usually quali
 
 Wait. No Mercy ... Snow Mercy!
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl124_snow.jpg) 
+![](https://i.ormos.uk/eb/83/eb83d4a2fd8500ba1261aee2dc38f412de8c3739b5d481ba100a7339fa538b24.jpg)
 
   
 
 I'm referring, of course to the latest (and easily the funniest) Happy Holidays promotional card that is released every holiday season (at least since 2006.) These cards all have a twisted holiday theme bent into their **Magic**al DNA. I like to think of it as a yearly Christmas card from the minds behind the *Un-* sets. These holiday cards are the perfect creative release for silly, totally *Un-* (and totally fun) cards in a time where a third *Un-* set seems rather ambitious (though I still have hope!) 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl124_5Cards1.jpg) 
+![](https://i.ormos.uk/fc/c0/fcc058e321a800de501f0bd10be91c741c77a82a34182b4b08edb9c5f00f2966.jpg)
 
   
 
@@ -171,13 +171,13 @@ So, since this tradition began in 2006, there are currently five of these wacky 
 
 We'll begin with Fruitcake Elemental. My, what a grouch, dealing 7 damage to your opponent at the end of every turn like that. That's why this big boy comes with a Jinxed Idol-esque giveaway clause. Of course, giving away an indestructible 7/7 for three isn't always a great plan. All in all, Fruitcake Elemental is surprisingly tricky to build around.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl124_elemental.jpg) 
+![](https://i.ormos.uk/05/af/05afa31649482f06d075b2ccb6697e62d3aa76a2e922b964a7e09d156797e0be.jpg)
 
   
 
 One of my first ideas was to give Fruitcake Elemental to my opponent, and then cast Pithing Needle naming it. Since the give away ability is an activated ability, the Needle Piths it from existence, leaving your opponent with 7 damage every turn. Of course, the same could be said of me if I don't put a blocker in front of it every turn. Since it doesn't have trample, I feel comfortable placing Fruitcake Elemental in a token strategy esque deck. Just throw a Saproling in front of it every blockers step.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl124_elementalCard.jpg) 
+![](https://i.ormos.uk/c5/ec/c5ec27b171370437152245328ce88a6bbbd7325baa17f3f5b8529a399702fde9.jpg)
 
   
 
@@ -241,13 +241,13 @@ Mercy Killing is a neat out for Fruitcake Elemental if you need him gone for som
 
 Gifts Given is a funny riff on the classic Gifts Ungiven, Spike card galore. Seeing this tourney staple bent into a wacky uncle version makes me tingle. Except when it comes to actually deck building around it. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl124_given.jpg) 
+![](https://i.ormos.uk/6a/21/6a21e06fcbee67d2c04be733fe579be709f94cbd8541614f6d3ef3e1d56d6329.jpg)
 
   
 
 See, Gifts Given is certainly fun during its actual casting. The thrill of sifting through your opponent's library, selecting four different tasty cards, and making your opponent choose which ones to bin and which ones you get (!) sounds deliciously evil. But it doesn't make for a great deck-building card, since ideally you'll be winning with your opponent's cards!
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl124_givenCard.jpg) 
+![](https://i.ormos.uk/5c/a5/5ca5f24bc1b683eb663aeb02bb38c57aa2f83e5c7099bb8c760e71ba78d0185b.jpg)
 
   
 
@@ -257,13 +257,13 @@ So respectfully, I'm skipping you, Gifts Given. Apparently your bloodline and I 
 
 Evil Presents! This card is funny and quite interesting from multiple angles. I was so enamored with this card that I wanted to use it alongside the new hugest fatties in all of **Magic**dom, the Eldrazi. ... Oops. This was a while ago, but I still feel I must rectify my mistake. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl124_evil.jpg) 
+![](https://i.ormos.uk/a1/1d/a11d839551687a0f36973513783bcccebb78d1f4fd2573dea60bbbaaafce820d.jpg)
 
   
 
 I began by looking for creatures that had bonuses whenever it attacked, or any creature that referred to a "defending player" (who, in this lone case, would also be the attacker. Nifty.) I began with black creatures, and re-stumbled upon Ebonblade Reaper. Even back in the day, this was a hard card to manage. Now that your opponent is taking both the attacking penalty and the damage penalty, you can sit back and watch with glee.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl124_evilCard.jpg) 
+![](https://i.ormos.uk/66/6e/666ee993f366d680fbb7e4e7c31dab73e2b2c42034da8b145e3c870b53f48093.jpg)
 
   
 
@@ -330,13 +330,13 @@ Good old Bronze Bombshell is fine here as well. Here's the deck.
 
 Of all the Holiday cards, Season's Beatings emotionally affected me the most. Sure, the freaking *four* red symbols in its mana cost didn't hurt. But the art, flavor text, and best mechanic ever—family gathering—all combined to make me say, "SO TRUE!"
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl124_beatings.jpg) 
+![](https://i.ormos.uk/6b/54/6b54229fb1e97cb0b39f8b2f6f17667826f41bffbd1e358bccfdbcf1baaa3051.jpg)
 
   
 
 In game play, I'd ideally like to use Season's Beatings as a directed board-sweeper. Hopefully my opponent has enough creatures to fight each other. Enter Forbidden Orchard and the Hunted creatures. I never thought I'd mention Hunted Dragon more than once in an article.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl124_beatingsCard.jpg) 
+![](https://i.ormos.uk/0c/d4/0cd4f9f1fc54e0082bbdfe09150eca65a5f7c084ce188823c97e9e697fa7f74d.jpg)
 
   
 
@@ -403,7 +403,7 @@ Since we're already batting wacky, I threw a copy of Incoming! In the deck. Foll
 
 Snow Mercy is pretty hilarious, let's face it. What else do you do with snow globes except shake 'em? I think the top down concept here is that if a creature dares to damage you, it'll get trapped in the snow globe, ready to be shaken up at will. Just tap, untap, tap, untap, and tap! (Or "T, Q, T, Q, T" for Oracle-ites—not that *Un-* cards have Oracle wordings.)
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl124_snowCard.jpg) 
+![](https://i.ormos.uk/f3/aa/f3aa4cc1271cc73b5615fc9a72c0634fb4113f57d81eb0684fdef9e7e8b39da4.jpg)
 
   
 

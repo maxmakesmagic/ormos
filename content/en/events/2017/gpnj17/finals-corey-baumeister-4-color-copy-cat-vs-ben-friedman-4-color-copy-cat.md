@@ -57,13 +57,13 @@ Two players loomed over the feature match table, casting a shadow across the dec
 
 Wait, no, sorry. I meant Ben Friedman’s hat. Ben Friedman’s hat cast a shadow across the features table where, a match ago, he defeated Jarvis Yu to make the semifinals. He then beat Paul Rietzl and did a set of push-ups before coming to face Corey Baumeister in the tournament’s final match.
 
-![](http://media.wizards.com/2017/events/gpnj17/Ben-Friedman.jpg)
+![](https://i.ormos.uk/5d/59/5d5943915999fff7bf9e61c1eedd62ed46230aca62e340c699f680df213c241f.jpg)
 
 Ben Friedman and Corey Baumeister are, in a way, two peas in a pod. They’re not quite Pro Tour regulars (yet), but they’re successful, up-and-coming players with increasingly impressive lists of accomplishments.
 
 Friedman, who made the trip from Baltimore, Maryland, has three previous GP Top 8s to his name and is a new member of Team MGG.
 
-![](http://media.wizards.com/2017/events/gpnj17/DSC_0124-%283%29.jpg)
+![](https://i.ormos.uk/09/e7/09e7e0d2fee998c571f70795071db37222c9cc8eb93a3112b878f4082b581bbc.jpg)
 
 Corey Baumeister is a frequently seen Grand Prix player from North Dakota, though at GPs he’s often found in the company of his brother, play testing partner, and cheerleader Brad Nelson. Baumeister arrived in the final match of GP New Jersey having just locked up Gold.
 

@@ -45,18 +45,18 @@ archive_source:
   sha256: 8258523eea7c9c258a707bdf1489393772d538b0698460ba9f0627cd12caee6f
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/fennell_qh.jpg)
+![](https://i.ormos.uk/e2/b8/e2b83b2e07986275f4e8ee02b02f7e5126bcbe1093f0916cb57bf6c5b0b72d6c.jpg)
 
 ***Chris Fennell:** "I think the best common is [Fall of the Hammer](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fall+of+the+Hammer). For uncommon, probably [Ornitharch](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornitharch). And then for rare/mythic, I think [Forgestoker Dragon](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgestoker+Dragon) is the best rare."* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/manfield_qh.jpg)
+![](https://i.ormos.uk/b1/b3/b1b35a105d88bde426951cf659a2cf482c4bcce312bfe3edf6840d224a2af5a8.jpg)
 
 ***Seth Manfield:** "For common, [Bolt of Keranos](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bolt+of+Keranos). [Raised by Wolves](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raised+by+Wolves) is the best uncommon. I also like WU Heroic so I think [Ephara, God of the Polis](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ephara%2C+God+of+the+Polis) is the best rare you can open."* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/freeman_qh.jpg)
+![](https://i.ormos.uk/cb/58/cb5892ddddd0775e40c48f2625ed8af0319d545e84539cfa5b183a6f4ceb581d.jpg)
 
 ***Grand Prix Detroit 2013 Quarterfinalist Marcelino Freeman:** "For common I think I'd really like to open [Bolt of Keranos](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bolt+of+Keranos), or maybe [Akroan Skyguard](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Skyguard). For rare/mythic, I would most want to open either [Xenagos, God of Revels](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+God+of+Revels) or [Forgestoker Dragon](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgestoker+Dragon)."* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/marlon_qh.jpg)
+![](https://i.ormos.uk/9b/f6/9bf6736af42bd847aefe6dab253bcb2fa29c5712f6cd9153ddb992427698303f.jpg)
 
 ***Grand Prix Dallas 2013 Champion Marlon Avila Gutierrez:** "For rare, it is [Brimaz, King of Oreskos](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brimaz%2C+King+of+Oreskos). I think it is my top pick. For uncommon, it is [Glimpse the Sun God](https://web.archive.org/web/20140215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimpse+the+Sun+God). For common, it is Snake of the Garden Grove."*

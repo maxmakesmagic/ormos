@@ -76,7 +76,7 @@ render_recovery:
 ---
 Greetings, laboratorians! Today is a very special day here at the lab, because I have a new preview card to share with you! *Commander 2014* is right around the corner, and each of these preconstructed decks will add a few unique cards to the format. Although all of these cards are pretty impressive, the one I'm showing off is possibly the most scary. When it hits the board, your opponents will be wondering how in the world they're going to deal with the awesome might of the Reef Worm.
 
-![](http://media.wizards.com/2014/images/daily/inline_chbhz8lrls.jpg)
+![](https://i.ormos.uk/1c/cd/1ccd71d1c90d42baea722a0cd7fd391b148dfeed5854870d33babd7a582eb57d.jpg)
 
 Reef Worm | Art by [Dan Scott](https://web.archive.org/web/20141027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Dan%20Scott%22%5D)
 

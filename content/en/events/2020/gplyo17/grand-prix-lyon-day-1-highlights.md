@@ -60,7 +60,7 @@ Here are the highlights that stood out from Day One of Grand Prix Lyon.
 
 There were plenty of big names in attendance in Lyon, and plenty of teams of superstar players – headlined by the powerhouse team of No. 2 Reid Duke (the U.S. National Team captain), Pro Tour *Avacyn Restored* champion and 22nd-ranked Alexander Hayne and Hall of Famer Ben Stark. They may not have been a national team, but they were certainly the trio in the room that turned the most heads – not least of all because it was a rare non-Peach Garden Oath appearance for Duke, who was without his regular teammates Owen Turtenwald and William “Huey” Jensen.
 
-**![](https://media.wizards.com/2017/events/gplyo17/GP_Lyon17_DukeTeam.jpg)**
+**![](https://i.ormos.uk/30/8f/308f666a8c742dc0b0e24c276da4c59128dffffd1b47fd6ca021da19de063cc3.jpg)**
 
 As part of Peach Garden Oath, Duke has somewhat of a lock on a Top 4 berth back in North America but will find that success hard to replicate after dropping to just a 6-3 finish in France.
 
@@ -68,7 +68,7 @@ Other World *Magic* Cup competitors showed up to the event ready to get a head s
 
 Two national teams that didn’t struggle were Chinese Taipei and Thailand. Led by Hao-Shan Huang and joined by Cheng Yu Chang and Bo Ruad Chin, Chinese Tapei finished the first day of competition at 7-2, as did Thailand’s national team of Kwanchaitunya Sakditat, Chaovarindr Thirawat and Tantiyanon Chitipat. With so much on the line at next week’s Cup, the strong showing in Lyon is an encouraging sign for both teams.
 
-**![](https://media.wizards.com/2017/events/gplyo17/GP_Lyon17_Winners.jpg)**
+**![](https://i.ormos.uk/37/cb/37cbcfc3693e9b3983e22eb97cac00312c6801740d662eadd93d0c25d3db6f74.jpg)**
 
 Also in attendance were the defending champions, in a sense. Last year, the weekend before the World *Magic* Cup was a team Grand Prix that took place in Rotterdam, and it was three World *Magic* Competitors – if not teammates – who took it down. That honor belonged to Luis Salvatto, Marcio Carvalho and Javier Dominguez, and the trio were back in Europe ready to run it back this year. They got off to a fast 4-0 start but faded down the stretch to finish Saturday with a record of 6-2-1, live for the Top 4 but with their work cut out for them come Sunday.
 
@@ -80,13 +80,13 @@ But there’s one thing they haven’t done yet: play as a team. That all change
 
 Until now.
 
-**![](https://media.wizards.com/2017/events/gplyo17/GP_Lyon17_Kieferx3.jpg)**
+**![](https://i.ormos.uk/23/f4/23f49bacd12801fbf6cc1465b79a1e8f717a0e34dbf2a98eccb14dd353be0478.jpg)**
 
 It wasn’t the best event for any of them. The team struggled putting a viable third deck together and late in Day One Lucas – who bit the bullet and piloted the team’s worst deck – had managed only a single game win as the team was off to a sluggish start.
 
 But sometimes Grand Prix are about more than just winning, and flanked by their mom and dad watching from the sidelines, the brothers had to agree that teaming up was a fitting end to a memorable family vacation.
 
-**![](https://media.wizards.com/2017/events/gplyo17/GP_Lyon17_Kiefers2.jpg)**
+**![](https://i.ormos.uk/c9/a0/c9a07db4951bf27418779d102bc372aa71183f5cc4ffaa2b381b2fda84e0124a.jpg)**
 
 # **The Great Pro Tour Winner Search**
 
@@ -115,7 +115,7 @@ Teaming with Antonino De Rosa and Luca Casadei, the team didn’t find much succ
 
 Whether he’s running off wins like the old days or just spellslinging at a side event, one thing is for sure – the *Magic* world is a better place when Kai is playing.
 
-**![](https://media.wizards.com/2017/events/gplyo17/GP_Lyon17_Kai2.jpg)**
+**![](https://i.ormos.uk/9e/0a/9e0a157b9a2386d97ef9f8ad4fc5f84743c13c8374b8245db7d5e40b09a57cdf.jpg)**
 
 # **One Team Leads the Way**
 
@@ -127,4 +127,4 @@ The team wasn’t among the favorites entering the event, but it should come as 
 
 Ellingsen practiced nonstop for the event online – putting in nearly 200 drafts and accumulating 38 Arguel’s Blood Fast in the process – and that practice paid off in full on Saturday. As the only undefeated team remaining in the tournament, the trio enters Sunday in pole position with their sights firmly set on the Top 4.
 
-**![](https://media.wizards.com/2017/events/gplyo17/LYO_d1closing.jpg)**
+**![](https://i.ormos.uk/bd/f4/bdf446f1f979b70ba3f3c419d249b5c515e87d6ce6d4da8f056fd2f40e5c5a9c.jpg)**

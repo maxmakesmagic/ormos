@@ -99,7 +99,7 @@ Stone Free
 
 It can be funny how **Magic**al history progresses. [Stony Silence](https://web.archive.org/web/20111027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stony+Silence) seems like nothing more than a strange and sinister hoser of artifacts, randomly thrown into *Innistrad*. Yet its inclusion was probably based on the preceding block. *Scars of Mirrodin*, a heavily artifact-based block, probably needed a card to balance it out (for, ick, tournament purposes). What's amusing to me is that the set after the original *Mirrodin* had an equally bewildering artifact hoser ([Imi Statue](https://web.archive.org/web/20111027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imi+Statue)). Patterns are cool!
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl166_silence.jpg)
+![](https://i.ormos.uk/16/2a/162a51f41f166e29de4b708de1da497271ad5a33bfa00345ec16c39ef1d51dea.jpg)
 
 [Stony Silence](https://web.archive.org/web/20111027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stony+Silence) | Art by [Wayne England](https://web.archive.org/web/20111027000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Wayne+England%22%5D)
 
@@ -111,7 +111,7 @@ That is to say: No more mana. Ever. Lands are turned off completely. Even someth
 
 Of course, to get around this "no-mana" issue, the deck is packed with cards that can be cast for free (well, mana-free, at least). For instance, [Abolish](https://web.archive.org/web/20111027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abolish) can be cast without mana, and alongside a [Mycosynth Lattice](https://web.archive.org/web/20111027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Lattice) it becomes an instant problem destroyer. [Myr Enforcer](https://web.archive.org/web/20111027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer) becomes a free 4/4 that can beat down for the win. [Sunscour](https://web.archive.org/web/20111027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunscour) is a nice board-sweeper effect that can be cast pre-Enforcer, equalizing the creature front.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl166_3Cards1.jpg)  
+![](https://i.ormos.uk/0a/bc/0abca3594b70ef4265c008f2a0621ef1d9c35fcaeb4d634e055d3c575ee6c209.jpg)
 
 [Sunscour](https://web.archive.org/web/20111027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunscour) requires lots of white cards, however, but this problem was easily remedied. [Enlightened Tutor](https://web.archive.org/web/20111027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlightened+Tutor) is still a high-quality tutor of artifacts and enchantments. [Oblivion Ring](https://web.archive.org/web/20111027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring) solves problems. [Endless Horizons](https://web.archive.org/web/20111027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+Horizons) is a fine card for any [Plains](https://web.archive.org/web/20111027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains)-heavy deck, as it thins your deck considerably and provides a guaranteed land a turn. [Indomitable Archangel](https://web.archive.org/web/20111027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Indomitable+Archangel) can be another victory condition, and it's nutty with a Lattice out.
 

@@ -109,7 +109,7 @@ Something clicked instantaneously. I began to see a range of infinite possibilit
 
 And that's when I first met [Mystic Snake](https://web.archive.org/web/20180301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake).
 
-![Mystic Snake](https://media.wizards.com/2018/images/daily/c4rd4r7_sa9qXYK0Si.jpg)
+![Mystic Snake](https://i.ormos.uk/9d/a0/9da02544aa8c31b534086a54b4dd2ef3592ffbeb31170b3f9b4700713274a6e4.jpg)
 
 [Mystic Snake](https://web.archive.org/web/20180301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake) | Art by [Daren Bader](https://web.archive.org/web/20180301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Daren+Bader%22%5d)
 

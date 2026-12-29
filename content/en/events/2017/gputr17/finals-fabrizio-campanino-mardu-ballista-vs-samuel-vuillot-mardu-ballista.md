@@ -62,7 +62,7 @@ The matchup was a mirror match between two copies of the deck that dominated thi
 
 Campanino had a fast start with [Toolcraft Exemplar](https://web.archive.org/web/20170226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toolcraft+Exemplar) and [Heart of Kiran](https://web.archive.org/web/20170226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran), but Vuillot had a removal spell for the flier and a [Thalia, Heretic Cathar](https://web.archive.org/web/20170226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Heretic+Cathar) as a first-striking blocker. Afterwards, Vuillot stuck a [Gideon, Ally of Zendikar](https://web.archive.org/web/20170226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) and started attacking.
 
-![](http://media.wizards.com/2017/events/gputr17/f_Vuillot-Finals.jpg)  
+![](https://i.ormos.uk/ff/be/ffbefbd5c05e93e69f2abf52ae4d7687b808fb1745e9a20bbf60815f358de71a.jpg)\
 *Samuel Vuillot ponders his options in the first game of the finals.* 
 
 Campanino was unable to get rid of the planeswalker for a while. A glimmer of hope arrived when Campanino found a new [Heart of Kiran](https://web.archive.org/web/20170226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran) along with [Scrapheap Scrounger](https://web.archive.org/web/20170226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger) as a crew member, allowing him to ping Gideon in the air, but by then it was already too late.  
@@ -85,7 +85,7 @@ The sideboard plan worked out beautifully for Vuillot. He started the game with 
 
 Meanwhile, Campanino was unable to put on a lot of pressure. He did have [Release the Gremlins](https://web.archive.org/web/20170226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Release+the+Gremlins) in hand for a long time, but that was of no help at all because Vuillot had basically no good targets left in his deck.
 
-![](http://media.wizards.com/2017/events/gputr17/f_Campanino-Finals.jpg)  
+![](https://i.ormos.uk/bc/ab/bcab51d5b06809295eaeeffc2da0cb730ffb4717a86c6e4fe390310e4fad3a89.jpg)\
 *Fabrizio Campanino was unable to get a footing in the second game.* 
 
 Soon enough, soundly beaten in terms of sideboard strategy, Campanino extended his hand in defeat.
@@ -94,7 +94,7 @@ Fabrizio Campanino 0 - Samuel Vuillot 2
 
 Immediately after the match ended, Vuillot received applause from his teammates Elliot Boussaud and Alexandre Habert, who were watching the finals from the sidelines. As Vuillot explained after the match, when they saw Gosaku's MTGO PTQ winning list, "we knew it was the future." They already played [Oath of Liliana](https://web.archive.org/web/20170226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Liliana) in their Mardu Vehicles deck at Pro Tour Aether Revolt, which they felt was awesome, and the ability to become a Mardu Superfriends deck after sideboard put everything together.
 
-![](http://media.wizards.com/2017/events/gputr17/f_Take-an-Oath-finals.jpg)  
+![](https://i.ormos.uk/42/f1/42f1fd2b7225091e8b187194f636377055a285d7a7e3fc5d252fe81c94470186.jpg)\
 *Samuel Vuillot (left) and his friends Elliot Boussaud (middle) and Alexandre Habert (right) were all ready to take an Oath to commemorate this awesome weekend for them.* 
 
 **Congratulations to Samuel Vuillot, winner of Grand Prix Utrecht 2017!**

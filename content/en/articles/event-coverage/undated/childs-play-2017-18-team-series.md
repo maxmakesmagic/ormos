@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/ChildsPlay_Team.jpg)
+![](https://i.ormos.uk/95/04/950481c0c207978a50f9c49008c07324127b8a2441dd8ba245cca3c7fa41123a.jpg)
 
 A global collection of Pro Tour competitors, Child's Play features six competitors spread across three different continents, united under the banner of a good cause.
 

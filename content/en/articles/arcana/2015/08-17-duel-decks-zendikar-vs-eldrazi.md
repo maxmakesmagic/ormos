@@ -84,7 +84,7 @@ But there's help coming as well. Zendikar. The plane and its inhabitants aren't 
 
 And soon you can take part in that fight, even before *Battle for Zendikar* is released, with the latest entrance in the *Duel Decks* series—*Duel Decks: Zendikar vs. Eldrazi*.
 
-![](http://media.wizards.com/2015/images/daily/EN_6rvvchitua.png)
+![](https://i.ormos.uk/53/91/53915a6593b7e9b2cbf193fe598791bd0e92af6154be966eea6e6b3db00770c1.png)
 
 You might already know all of this. You might have our latest encounter with the Eldrazi circled on your calendar. You might have already pre-ordered *Zendikar vs. Eldrazi*. You might have already memorized the text and art of Oblivion Sower and saved a spot for the alternate-art [Avenger of Zendikar](https://web.archive.org/web/20150817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avenger+of+Zendikar) in your Commander deck.
 
@@ -96,7 +96,7 @@ First up to the slaughter was Alison Luhrs, *Magic Online* community manager and
 
 I was also pretty fortunate to get an opening hand that looked a bit like this.
 
-![](http://media.wizards.com/2015/images/daily/ARC20150817_Opening_1.png)
+![](https://i.ormos.uk/81/e2/81e20450901924dc87e9bf1e01043aa26860ce628eb0f23a618b2d1ce00a10a2.png)
 
 Most of those cards you might recognize, but let's look a little closer at that Dominator Drone.
 
@@ -118,7 +118,7 @@ And I just happened to draw the Sower right on time to deploy it on turn six. No
 
 The beatdown was pretty quick after that, thanks in part to Oblivion Sower having haste. How, you ask?
 
-![](http://media.wizards.com/2015/images/daily/ARC20150817_Hasty_sower_image.png)
+![](https://i.ormos.uk/26/06/2606f0070ced964bd3ba15e2f92b1623f3920477578c364ff15718a361459a4a.png)
 
 That guy right there is the Forerunner of Slaughter. As you can see, devoid isn't just there for flavor reasons. The Forerunner of Slaughter interacts pretty favorably with devoid creatures and naturally colorless creatures. There might even be other cards in the set with similar abilities. . .
 
@@ -126,7 +126,7 @@ But not in this deck.
 
 After the thorough evisceration of Alison, I called on Sean Gibbons, another person of the internet and community manager extraordinaire. Reluctantly, I handed over the Eldrazi deck to get a taste of the other side.
 
-![](http://media.wizards.com/2015/images/daily/ARC20150817_Sean_image.jpg)
+![](https://i.ormos.uk/c7/1c/c71c29660fbdbbbccb4ae05971c0a119525e9cab9f3f66d325ec2cfbe1bf6d44.jpg)
 
 *Would you trust this man with an Eldrazi?* 
 
@@ -138,13 +138,13 @@ Why am I being cagey about a five mana sorcery? More on that in a moment.
 
 The second game started well again for the good guys. First, I got to drop one of his creatures off a cliff. . .
 
-![](http://media.wizards.com/2015/images/daily/ARC20150817_Drop_plains_image.png)
+![](https://i.ormos.uk/46/f7/46f7bc6338bfc1c8a656a67211124aa68b30c8fd4cceaaf319a821b323e948dc.png)
 
 Actually, the cliff itself did much of the dropping. Awaken is an ability that lets you pay a different cost to animate a land, turning it into a 0/0 and adding +1/+1 counters. The land is literally fighting back and, in this case, dropping a [Bloodthrone Vampire](https://web.archive.org/web/20150817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodthrone+Vampire) on its stupid head.
 
 After that, things looked even better for the Zendikari once my five-mana sorcery fetched up the face card of my deck.
 
-![](http://media.wizards.com/2015/images/daily/ARC20150817_Command_Avenger_image.png)
+![](https://i.ormos.uk/3f/42/3f420fc56ed3fe25c599eb0571627a4e8b15d4a3e543ae7657c8a1a2eb11ddf2.png)
 
 That's right, [Primal Command](https://web.archive.org/web/20150817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Command) is contained within—and it has new art! Unfortunately, that play didn't do me much good. I missed land drops for a while, which kept my Avenger from growing any of his Plant buddies. Eventually, [Marsh Casualties](https://web.archive.org/web/20150817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marsh+Casualties) killed most of my team, including all of my Plants. A few turns later, this happened:
 

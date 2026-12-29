@@ -122,7 +122,7 @@ We've been busy behind the scenes the first half of this year working to deliver
 
 Our big change involves updating how we deliver releases to both eliminate as many downtimes as we can while increasing the rate at which we deploy fixes. For example, in May we had deployments in four of the five weeks, yet only one downtime. In June we had three deployments and no downtimes. For the rest of 2018, we only have five scheduled downtimes on the calendar! For the sake of comparison, here is a look at the number of scheduled downtimes on *Magic Online* (including our estimate for this year) over the past several years:
 
-![MTGO Downtimes](https://media.wizards.com/2018/images/daily/MTGO20180731_down.png)
+![MTGO Downtimes](https://i.ormos.uk/cb/33/cb33ba5cca34bec0d769f41575930ec69c70c6e8c278dc54a47671b934771a14.png)
 
 In addition to improving our release process to limit downtimes, we've improved some internal tools to help our Game Support team assist players more quickly. This includes some basic performance improvements, some tweaks to their workflows, and some changes that will allow us to provide reimbursements for mass outages more quickly (a feature that we hope we don't ever get the chance to use).
 

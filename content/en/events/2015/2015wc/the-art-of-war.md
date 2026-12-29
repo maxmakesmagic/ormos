@@ -97,7 +97,7 @@ However, it was the pair who had the secret tech everyone's been talking about i
 
 This was an effective trump against the other four players. In Rietzl's words, "The Æther Grid's excellent in the mirror and I loved our list. It's also very good against the Elf decks, [Lingering Souls](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) decks, and Infect."
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_team_black.jpg)  
+![](https://i.ormos.uk/66/63/6663c991d2716e13ececae0b26e2ad1feb700f7934cab419bca294b83a65a6e7.jpg)\
 *Samuel Black, along with Paul Rietzl, arrived on Affinity for Modern, utilizing [Ghirapur Æther Grid](https://web.archive.org/web/20150828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghirapur+%C3%86ther+Grid) as some solid sideboard tech.*
 
 The same wasn't true for Standard though. Turtenwald chose to jump on the Abzan Bandwagon, while his other three teammates settled upon Jeskai and the Rietzl/Black duo were on different decks as well.
@@ -126,7 +126,7 @@ One of the main reasons resulting in their alliance is probably due to the fact 
 
 Lantto details, "The Swedes traveled to Copenhagen to meet up with the Danes. That made playtesting much easier and we were able to get more work done."
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_team_lantto.jpg)  
+![](https://i.ormos.uk/69/07/69072e6291340e9b3076399438e50cf3221f2f9b87acd61f724233dad6f263e2.jpg)\
 *Magnus Lantto, along with fellow Swede Joel Larsson, traveled to Denmark to test with their teammates before the World Championship.*
 
 With only a couple of weeks to combat four formats, time was definitely of the essence.
@@ -153,7 +153,7 @@ While most of the teams have generally displayed unanimity, the party of Damo da
 
 Being the "little boy who plays Merfolk," Stráský naturally chose to go with his pet deck. Damo da Rose chose with attack the metagame with Grixis Twin, while fellow Brazilian Saporito favored Abzan.
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_team_strasky.jpg)  
+![](https://i.ormos.uk/0e/16/0e16a61ff20eb29c9ae414e8ec2e68d4b1345458ae2df45d131bfb609cc0827b.jpg)\
 *Ondřej Stráský worked with the Latin American contingency of Paulo Vitor Damo da Rosa and Thiago Saporito for this event, going with his comfort zone for Modern but staying on the same deck as the other two for Standard.*
 
 What was the reason for the disparity?
@@ -184,7 +184,7 @@ Lastly, Antonio Del Moral León's decision to go solo was backed by strategy and
 
 That was why he (and also Shenhar) chose to break away from the envisioned team of five and turned to his proverbial best friend, *Magic Online*.
 
-![](http://media.wizards.com/2015/events/2015wc/2015wc_team_delmoralleon.jpg)  
+![](https://i.ormos.uk/27/34/2734bdfd12b8992169ce4fc3e08b05325e58d972b399877b7cb3390f885b1065.jpg)\
 *Antonio Del Moral León opted to go it alone after his initially planned team got too large.*
 
 Del Moral León's formula was plain and simple. By simply playing a deck that he was already more than familiar with, he was able to free up more time to prepare for the other three formats.

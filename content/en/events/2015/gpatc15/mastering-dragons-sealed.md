@@ -197,7 +197,7 @@ The cards that caught Ochoa's eye were—fittingly for *Dragons of Tarkir—*thr
 
 Shenhar agreed, pointing out the depth of the blue commons and uncommons as well as the strength of white with two copies of [Enduring Victory](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Victory) and [Mastery of the Unseen](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen). Between the two of them, there was no question that black cards would need to be in the deck.
 
-![](http://media.wizards.com/2015/events/gpatc15/gpatc15_ochoa.jpg)  
+![](https://i.ormos.uk/1b/9a/1b9a4a40008bea67061bd8a15a5fe50794d94f1d13b671200c9a3873afc4493d.jpg)\
 *David Ochoa*
 
 In addition to granting access to an excellent high-end, black is generally the strongest color in the format, Ochoa said. It tends to have an abundance of strong removal and a deep creature base, he said. In descending order, Ochoa then prefers red, blue, white and green.
@@ -308,7 +308,7 @@ The last card to make the cut in the Blue-Black build was [Updraft Elemental](ht
 
 The Blue-Black build would ultimately get the nod over White-Black, Ochoa decided. While [Mastery of the Unseen](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastery+of+the+Unseen) can win games on its own and is more powerful than anything blue has on offer, the next tier of blue cards is stronger than those in white, he said. For instance, [Stratus Dancer](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stratus+Dancer) and [Silumgar Sorcerer](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar+Sorcerer) are better than [Silkwrap](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silkwrap), and [Silumgar's Command](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%27s+Command) is also a draw towards blue, since most players are unlikely to play around the rare two-for-one, he said.
 
-![](http://media.wizards.com/2015/events/gpatc15/gpatc15_shenhar.jpg)  
+![](https://i.ormos.uk/32/e9/32e9f13f1a3fd93d574024549120186d991a98668406bb1dd1e12a448d083875.jpg)\
 *Shahar Shenhar*
 
 Shenhar's build of Blue-Black, the deck he ultimately decided he would run, was quite similar to Ochoa's. While white had certain advantages, it also would require including cards like [Center Soul](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Center+Soul) and [Artful Maneuver](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artful+Maneuver), rebound spells that he would prefer to leave on the sidelines.

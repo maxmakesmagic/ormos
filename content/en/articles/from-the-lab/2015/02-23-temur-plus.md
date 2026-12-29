@@ -76,7 +76,7 @@ render_recovery:
 ---
 Hello, and welcome to From the Lab! It's Temur Week here on Daily MTG, so I get to take a look at some of the most Johnny-ful cards in this fierce clan. Temur is probably my second favorite clan after Mardu. Although it gets points knocked off for being blue, Temur seems to take a Timmy sensibility and throw in some interesting interactions that really spice things up a bit. Although many Temur cards are big stompy creatures, there are a few that can enable some very interesting decks.
 
-![](http://media.wizards.com/2015/images/daily/cardart_TemurAscendancy.jpg)
+![](https://i.ormos.uk/51/24/5124b5789128d94306651079bde034f8eee98095caf94730d04079dee419f5a1.jpg)
 
 [Temur Ascendancy](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Ascendancy) | Art by [Jaime Jones](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&&method=visual&&action=advanced&&artist=+%5B%22Jaime%20Jones%22%5D)
 

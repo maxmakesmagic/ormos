@@ -75,18 +75,18 @@ Because next is *Conspiracy: Take the Crown*, and your friends will become enemi
 
 We'll be starting previews next week, but to give you a taste of what's to come, we've got the packaging from the set ready for your viewing pleasure—starting with Marchesa's visage watching over us all on the box.
 
-![](http://media.wizards.com/2016/images/daily/aiUyqE0hbb.png)
+![](https://i.ormos.uk/b4/58/b4580626b759064fe3d122920cd620b83e395bc0022d43725bd82120115d5b54.png)
 
 You'll also find her watching you on booster packs as well. She's everywhere. As is her right as the current monarch.
 
-![](http://media.wizards.com/2016/images/daily/gdtAoCXwVC.png)
+![](https://i.ormos.uk/14/2d/142da54bb925c07f66bbf7d228df4a308b762b418967d43822d2908b9cdbeb92.png)
 
 Two others adorn the boosters as well. Who could these individuals possibly be?
 
-![](http://media.wizards.com/2016/images/daily/NZPtqtQopR.png)
+![](https://i.ormos.uk/01/f5/01f51b7da6c9eec47f1f3c2d126669eaf2147b1689d30e646fd8ed74f017ac46.png)
 
-![](http://media.wizards.com/2016/images/daily/W0XpgAJ4u9.png)
+![](https://i.ormos.uk/96/14/9614ac8dcc4d9b54849eb41fb2b6f3cba507e7b8eebbcb3a9a9095106b23faf7.png)
 
 But that's not all! As we announced with the set, you can also purchase blister packs with three packs of *Conspiracy: Take the Crown*—exactly enough to jump in a draft with some friends. And on the cover image of that pack is—Marchesa. It really is good to be queen.
 
-![](http://media.wizards.com/2016/images/daily/CQt4luq8aW.png)
+![](https://i.ormos.uk/e2/fd/e2fda2a8636745867c8a1d339745808814a5b7e2a6f1179d59575d4160e84b68.png)

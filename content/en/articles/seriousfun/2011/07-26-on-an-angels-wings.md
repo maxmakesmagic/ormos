@@ -199,7 +199,7 @@ render_recovery:
 ---
 Of all the legendary creatures presented when ***Magic: The Gathering** Commander* was released a few weeks ago, it was an Angel that stole my heart. Basandra, Battle Seraph brought together a mix of colors and ideas in ways that delighted me, and we spent an entire article [showing off some of her potential](/en/articles/seriousfun/2011/06-14-go-away-or-i-shall-taunt-you-again-a-second-time).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf153_basandra.jpg)
+![](https://i.ormos.uk/4f/a4/4fa4efb3fd18ca88d4e4060d908e3d72cf89e75ca0d9689755447cc7344549a2.jpg)
 
 
 

@@ -69,7 +69,7 @@ This year, the race for the Danish captaincy was close, with Michael Bonde, Chri
 
 The Danish team was rounded out by Grand Prix Gothenburg 2013 Champion Oscar Christensen and Rasmus Roth, who recently made his Pro Tour debut at Pro Tour 25th Anniversary. For Roth in particular, the World *Magic* Cup was a great experience: "I haven't done this level of preparation before. It's been super nice to be here with these really good players and trying to elevate my own game."
 
-![](http://media.wizards.com/2018/events/2018wmc/Team-Denmark-2018.jpg)  
+![](https://i.ormos.uk/3f/ec/3fecdf394c16f4722fff7f9516405fddaad4515f1d4b557bdcae687c2f552913.jpg)\
 *Team Denmark 2018: (from left) Oscar Christensen, Simon Nielsen, and Rasmus Roth*
 
 Nielsen was very happy with the team this year, and he felt that the Danish community was conducive to bringing up *Magic* talent. "In Denmark, the community is so small, so most people know each other and like each other. We have so many young and excited players. And the community is rather competitive—we used to have Top 8s at our Friday Night *Magics*s. And supportive, too."

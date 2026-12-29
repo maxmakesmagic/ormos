@@ -70,7 +70,7 @@ Batarseh's deck was built for speed, powering out early attackers with cards lik
 
 [Flesh to Dust](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flesh+to+Dust) handled the Mongrel, but [Genesis Hydra](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Hydra) for five let Batarseh reload his battlefield. While Batarseh lost his [Heat Ray](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heat+Ray) to [Black Cat](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Cat), the 5/5 [Genesis Hydra](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Hydra) functioned like [The Abyss](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Abyss), eating Reitzl's blockers until [Necrobite](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necrobite) killed the green fatty. [Jorubai Murk Lurker](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jorubai+Murk+Lurker) recovered some like for Rietzl, until [Blastfire Bolt](https://web.archive.org/web/20140908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blastfire+Bolt) came down upon it. 
 
-![](http://media.wizards.com/2014/events/gpslc14/rietzl_qf.jpg)
+![](https://i.ormos.uk/f1/10/f1102b38e39fe7aa092db89608566c2c9db45de00f7b73805dc89e62df940ecb.jpg)
 
 *Paul Rietzl worked hard to stay in without cooperative mana.* 
 

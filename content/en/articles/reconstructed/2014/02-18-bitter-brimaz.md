@@ -434,7 +434,7 @@ As I mentioned earlier, a primary plan of a deck like this is that it can pump u
 
 Fresh off the banned list, this card doesn't need a ton of introduction. For just two mana, it starts spitting out a creature every turn, putting you in the driver's seat. Either you can attack and start pushing through for damage or you can use "Forcefield mode" and keep using the token you get to block. While the incidental life loss is not without consequence, this is precisely the kind of resilient card this kind of deck is looking for. Four copies for sure. 
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/rc_wk07_287_cardheader_tokenstokens.jpg) 
+![](https://i.ormos.uk/b3/f7/b3f7f0e6c6b888c6a9d700d46abe61b84d1beefdc1455a343321d2e20ea18b86.jpg)
 
   
 
@@ -442,7 +442,7 @@ I've talked about a few cards that make tokens so far, but cards like this are r
 
 Lingering Souls is a definite four-of auto include. The card is so strong that it's seen play in Legacy (although granted you can do things in that format like Intuition for it) and it's really good at helping you no matter what kind of spot you're in. Need to put pressure on your opponent? Lingering Souls. Need to recover from a sweeper? Lingering Souls. Need to chump block? Lingering Souls. It's practically its own meme. I definitely want all four of these. 
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/rc_wk07_287_meme.jpg) 
+![](https://i.ormos.uk/4d/cd/4dcd3024121b3e2dd79b6cfafbdd98e5679034a2f4ac100b15f005fd9e5b71f7.jpg)
 
   
 
@@ -460,7 +460,7 @@ The second card I'd like is Raise the Alarm. Another two-drop would be nice, and
 
   
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/rc_wk07_287_cardheader_pump.jpg) 
+![](https://i.ormos.uk/95/9f/959f7facf4f7d0c087b3b2bac72754ef2bace556a969e4eb3baa358dc51b3205.jpg)
 
   
 
@@ -1409,14 +1409,14 @@ Gavin
 
   
 
-[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_PTPre_Details_Static.png)](/en/events/2014/bornofthegods14/pro-tour-born-of-the-gods-event-information) 
+[![](https://i.ormos.uk/dd/88/dd885683fd5e36e384b95c878f02d430f1b55f5534aaef34102c5f4d004da126.png)](/en/events/2014/bornofthegods14/pro-tour-born-of-the-gods-event-information)
 
   
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

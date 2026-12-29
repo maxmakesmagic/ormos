@@ -69,11 +69,11 @@ archive_source:
   sha256: 159667aac5dbb74318bcdcb47af77ff45a43bd57b8586ac55369a4f21488806d
 render_recovery: []
 ---
-![](http://media.wizards.com/2016/images/daily/g6aB7UthrX.png)
+![](https://i.ormos.uk/87/b0/87b0765745e56c0605a30ce28386009c00916ad83f42e01f205e29544db6817d.png)
 
 Delve deeper into the events that shaped the Multiverse—and show your opponents that those who don't learn from history are doomed to repeat it! This limited-edition set includes cards from throughout *Magic*'s history that are renowned for both their power and the stories behind them. Surprise your foes with blasts from the past they'll have to see to believe.
 
-![](http://media.wizards.com/2016/images/daily/cbljs1sH7i.png)
+![](https://i.ormos.uk/48/79/4879eee7aa149a340b4d1d14d7f4523cab405b9447273cb6d4ec9d90fa25c12e.png)
 
 **Contents and Details**:
 
@@ -94,4 +94,4 @@ Please use the hashtag [#FTVLORE](https://twitter.com/hashtag/ftvlore) to discus
 
 **MSRP**: $34.99
 
-![](http://media.wizards.com/2016/images/daily/4HGDcL9NNe.jpg)
+![](https://i.ormos.uk/66/09/6609195a208a697ed76edf9096a68c995060eba92706de401cf00ce702cb72cf.jpg)

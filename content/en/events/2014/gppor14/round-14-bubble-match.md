@@ -80,7 +80,7 @@ However, before their match was able to finish...
 
 Vidugiris and Duke were into their third game while Black and Turtenwald were neck-deep into the second game. While the two were 1-1 going into the round, it was Duke who pulled out ahead in the third game. While [Paragon of New Dawns](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paragon+of+New+Dawns) bolstered Vidugiris's [Raise the Alarm](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raise+the+Alarm) tokens, [Triplicate Spirits](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triplicate+Spirits) proved to be too much of a commitment, as Duke aimed [Stab Wound](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stab+Wound) at the Paragon so that [Festergloom](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festergloom) could leave Vidugiris with an empty board.
 
-![](http://media.wizards.com/2014/events/gppor14/r14_duke.jpg)
+![](https://i.ormos.uk/1d/cf/1dcf66c9456237d1500126d13a7f8c586d15e1f309b50ca624d7cb4e957004d4.jpg)
 
 *Left to right: No. 3 Ranked Player Reid Duke, No. 4 Ranked Player William Jensen, No. 2 Ranked Player Owen Turtenwald*
 

@@ -106,7 +106,7 @@ You may enter Day 1 events as many times as you'd like, but winning multiple Day
 
 As a bonus, everyone who enters receives a special Golden Goblet sleeve:
 
-![](https://media.wizards.com/2021/images/daily/2aajagrxc2vy.png)
+![](https://i.ormos.uk/f4/20/f420385382af6b9c487425aeaa8e4dcf40cef9496f39f7c8711b87a9cc471646.png)
 
 ## Day 1 Event Details
 

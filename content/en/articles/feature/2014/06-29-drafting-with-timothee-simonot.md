@@ -93,7 +93,7 @@ Knowing that Green would probably be open in *Theros*, as he had seen it flow in
 
   
 
-![](http://media.wizards.com/2014/events/gpmil14/simonotdraft2.jpg)
+![](https://i.ormos.uk/55/10/55108e2b5d96769409b9675f235f69b81d53d006645d0564d1db0bc5f4c92d19.jpg)
 
   
 

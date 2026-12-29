@@ -75,7 +75,7 @@ One of the things *Magic Online* does well is tap into the vast back catalog of 
 
 Late last year, we [made some changes to events and introduced Play Points](/en/articles/magiconline/2015/06-08-june-2015-magic-online-event-updates), and we will continue to refine things in those areas throughout this year. In particular, we made some changes to the [*Magic Online* Championship Series](/en/articles/magiconline/2015/11-13-2016-magic-online-championship-series) and are watching that very closely. We really like the fact that Play Points are reducing the friction players can experience when trying to join or rejoin events, so this is an area in which we may have an opportunity to further integrate Play Points into the system and increase their utility even more in the future.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Topplegeist.jpg)
+![](https://i.ormos.uk/16/08/1608f0acac453651fe611309e4aba670bcbc30904afcdb6c167988f1775f79bc.jpg)
 
 [Topplegeist](https://web.archive.org/web/20160309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Topplegeist) | Art by [Seb McKinnon](https://web.archive.org/web/20160309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Seb+McKinnon%22%5d)
 

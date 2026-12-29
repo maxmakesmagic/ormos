@@ -101,7 +101,7 @@ Role players like [Crush](https://web.archive.org/web/20110419000000/https://gat
 
 These cards, like the [Arrest](https://web.archive.org/web/20110419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest)s and the [Galvanic Blast](https://web.archive.org/web/20110419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast)s of the world, show up very frequently in drafts because they are commons (duh). While you can't count on getting a [Galvanic Blast](https://web.archive.org/web/20110419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast) late because there are plenty of people at your table who should/would be willing to first pick it, when was the last time that you saw someone who had even a marginal amount of experience drafting the format spend an early pick on a [Moriok Reaver](https://web.archive.org/web/20110419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moriok+Reaver) or a [Tel-Jilad Defiance](https://web.archive.org/web/20110419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Defiance)?
 
-![](http://media.wizards.com/images/magic/daily/li/li139_instill.jpg)  
+![](https://i.ormos.uk/02/8f/028ff111cc1f920d7742f27896a8622a6cc5db97b0d02ab74dda56dddd5bf519.jpg)
 
 While you can assume that you are going to get passed some very good infect creatures in pack 3 if you've already gotten passed a number of good infectors in pack 1 (it's open, yay!), you can't assume that you are going to get passed an [Instill Infection](https://web.archive.org/web/20110419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Instill+Infection), a [Grasp of Darkness](https://web.archive.org/web/20110419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+Darkness), or even a specific infect creature. Even if the players to your right are not in infect, they could easily be in black and will happily take any high-quality removal that they can get their hands on.
 
@@ -121,7 +121,7 @@ Taking It to the Top
 
 Unless you are drafting a hyper-aggressive deck, you are going to need to pick up a couple of finishers. If you don't have any finishers (or an excellent plan involving a lot of removal and/or a good way to completely lock up the game), then you are going to lose a lot of games that go long because your opponent will be able to simply overpower you.
 
-![](http://media.wizards.com/images/magic/daily/li/li139_canifex.jpg)  
+![](https://i.ormos.uk/b1/54/b154a01abd4700bf863ec594dcf0b16cde5dce7a017a32921207c2e7802dc29f.jpg)
 
 There is no way that you will be able to reliably get an awesome finisher like [Carnifex Demon](https://web.archive.org/web/20110419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnifex+Demon), or [Hoard-Smelter Dragon](https://web.archive.org/web/20110419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hoard-Smelter+Dragon), but there are some big cards that can fill out the top of your curve pretty nicely. [Flameborn Hellion](https://web.archive.org/web/20110419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flameborn+Hellion), [Scrapdiver Serpent](https://web.archive.org/web/20110419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapdiver+Serpent) and [Alpha Tyrranax](https://web.archive.org/web/20110419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpha+Tyrranax) are all common, and they all tend to go pretty late.
 
@@ -137,14 +137,14 @@ Are most decks able to do this? No, of course not. Does the fact that this seque
 
 But if you aren't executing a strategy that depends on [Flameborn Hellion](https://web.archive.org/web/20110419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flameborn+Hellion), it's going to be mediocre at best. The fact that [Flameborn Hellion](https://web.archive.org/web/20110419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flameborn+Hellion) is so frequently dismissed (and rightfully so, I might add) means that you *can,* in fact, craft a plan as early as the first pack that revolves around getting a [Flameborn Hellion](https://web.archive.org/web/20110419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flameborn+Hellion) or two.
 
-![](http://media.wizards.com/images/magic/daily/li/li139_hellion.jpg)  
+![](https://i.ormos.uk/f1/ec/f1eca852c391435af2c2340dc7b8b70f8870f09b26559a28bbbd53a41d7a57ef.jpg)
 
 If I get two [Quicksilver Geyser](https://web.archive.org/web/20110419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksilver+Geyser)s early, I'm going to look to draft a blue-red evasion deck. This is the kind of deck that should, in all honesty, have trouble killing most opponents—except for the fact that I have a real plan for how I am going to close out the game, a plan that most players won't see coming even if they are very familiar with the format.
 
 **Getting Scrappy**  
  While [Flameborn Hellion](https://web.archive.org/web/20110419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flameborn+Hellion) requires you to sculpt a plan around it for it to become noteworthy, [Scrapdiver Serpent](https://web.archive.org/web/20110419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapdiver+Serpent) is a much more traditional finisher. [Scrapdiver Serpent](https://web.archive.org/web/20110419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapdiver+Serpent)'s only downside is the fact that it costs a lot of mana to cast. But once you do get to seven, you get a card that is as powerful as a Dragon, a Demon, or an Angel. Unless your opponent is trying really hard to rid his or her deck of artifacts, your [Scrapdiver Serpent](https://web.archive.org/web/20110419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapdiver+Serpent) is probably going to be an unblockable 5/5. A couple of hits from that and the game will likely be yours.
 
-![](http://media.wizards.com/images/magic/daily/li/li139_scrap.jpg)  
+![](https://i.ormos.uk/f0/61/f061211e57616e4257461d4e6d929cd2f194ae91702ecd4e605a229976726995.jpg)
 
 If you have a little bit of acceleration, you might be able to get [Scrapdiver Serpent](https://web.archive.org/web/20110419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapdiver+Serpent) out as early as the fifth turn. Not bad for a card that often goes eleventh pick or later... is it?
 
@@ -170,7 +170,7 @@ Filling Holes in Your Curve
 
 It's important for you to be aware of what mediocre but playable creatures are available for each color. Sure, it's true that [Moriok Reaver](https://web.archive.org/web/20110419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moriok+Reaver) isn't very special. But if you have a deck that desperately needs a three-drop, you could do a lot worse than a vanilla 3/2 that only costs a single colored mana to cast.
 
-![](http://media.wizards.com/images/magic/daily/li/li139_reaver.jpg)  
+![](https://i.ormos.uk/9f/33/9f33ff6d1a5b3cbe52a9bf1a97c1f822f114863ea59198107264260b6e7742e3.jpg)
 
 So if you're in the middle of a draft and things aren't going too well for your black-white deck (maybe you switched colors and you're playing catch up on playable cards, or you're getting cut off on one or both of your colors but you still are trying to salvage something), then you might find yourself in a position where you need to choose between taking a decent three-drop like a [Moriok Reaver](https://web.archive.org/web/20110419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moriok+Reaver), or a decent four-drop like a [Ghalma's Warden](https://web.archive.org/web/20110419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghalma%27s+Warden) (when you are on pace to end up with around twelve to fourteen artifacts). Given that you will be able to bank on getting a [Moriok Reaver](https://web.archive.org/web/20110419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moriok+Reaver) or a [Blistergrub](https://web.archive.org/web/20110419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blistergrub) to help fill out your curve later, you might choose to take the [Ghalma's Warden](https://web.archive.org/web/20110419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghalma%27s+Warden) in your deck that desperately needs some more power.
 

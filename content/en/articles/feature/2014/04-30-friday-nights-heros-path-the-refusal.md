@@ -93,4 +93,4 @@ Watch all the previous episodes on our [Friday Nights](http://www.youtube.com/wa
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/JOU/EN_JOU_ArticleFooter_Launch_Details_Static.png)](https://web.archive.org/web/20140430000000/http://www.wizards.com/Promo/HerosPath/Default.aspx) [![](http://media.wizards.com/images/magic/daily/footers/JOU/EN_JOU_ArticleFooter_Launch_BottomButton_ComingSoon_Static.png)](https://web.archive.org/web/20140427050043/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/journeyintonyx)
+[![](https://i.ormos.uk/d8/0a/d80a2d6ad0add8ee5fa0a5d97a42cfc001f9aed6ce4e5986cb34bb1d593f1790.png)](https://web.archive.org/web/20140430000000/http://www.wizards.com/Promo/HerosPath/Default.aspx) [![](https://i.ormos.uk/8d/a5/8da560d924d3e9249bf92fd0eb18ead684673e99ee09b37849b09477ec56991b.png)](https://web.archive.org/web/20140427050043/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/journeyintonyx)

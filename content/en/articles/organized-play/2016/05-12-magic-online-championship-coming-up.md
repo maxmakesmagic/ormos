@@ -102,13 +102,13 @@ Following all of the excitement of *Shadows over Innistrad*'s release, and the G
 
 First up is Ralph Betesh, who has earned March's honors by being the player who achieved victory against the Eldrazi menace of Modern in one of the rare weekends where nearly everyone was rooting for Abzan Company to take the win.
 
-![](http://media.wizards.com/2016/images/daily/OP20160515_Betesh.jpg)
+![](https://i.ormos.uk/31/cf/31cf70567f2c065b4dbc7b976bfbea5679947dad90994b5e032bc54f3ec68c12.jpg)
 
 *March Player of the Month Ralph Betesh* 
 
 April's Player of the Month is none other than Steve Rubin, [Pro Tour *Shadow over Innistrad* Champion](/en/articles/event-coverage/undated/pro-tour-shadows-over-innistrad). We look forward to seeing Steve return to the World Championship later this year!
 
-![](http://media.wizards.com/2016/images/daily/OP20160515_Rubin.jpg)
+![](https://i.ormos.uk/60/f5/60f556c60b110518a5eb1065f3715d1b746c30a042a7e3398444f4462fd5a77e.jpg)
 
 *April Player of the Month Steve Rubin* 
 

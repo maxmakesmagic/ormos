@@ -67,10 +67,10 @@ Last week was the first week of the Group Stage and you can catch up on all the 
 
 Gaby Spartz seems to have made a particularly good metagame call, and her Eldrazi Ramp deck has already crushed Modern Super League champion Shaun McLaren (plus the only true aggro deck is in a different group from her). Here is tonight’s schedule:
 
-![](http://media.wizards.com/2015/mtgo/SLC_Wk2_Schedule.jpg)
+![](https://i.ormos.uk/46/61/4661a97ab108d797d63399c13312e8198126c2d7cf5929f9c8ba39adaabff05e.jpg)
 
 Tonight is the second week of the round robin Group Stage. After week 3 each player will have played each other player in their group once, and the top two will advance to the playoffs. It’s actually possible, depending on the results, for some players to clinch advancement to the playoffs tonight. However everyone wants the byes that are given to the top two group winners so there is guaranteed to be a lot on the line in next week’s Group Stage finale.
 
-![](http://media.wizards.com/2015/mtgo/SLC_TiebreakStandings_Wk1.jpg)
+![](https://i.ormos.uk/52/b9/52b9a3cdce85168df51540f10dbc4a423e6eb2e877ddcdef5151b1254d5eeb10.jpg)
 
 It should be a fun night of *Magic*—hopefully we’ll see you on [twitch.tv/magic](http://www.twitch.tv/magic) at p.m. PT. For more information about *Magic Online*, please visit [mtgo.com/signup](http://mtgo.com/signup).

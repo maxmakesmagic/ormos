@@ -58,7 +58,7 @@ Along with Li Bo and Han Bing, these three players we're about to put in the spo
 
 # Sun Bo
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_Day2QQSunBo.jpg)  
+![](https://i.ormos.uk/4d/e5/4de5769c7272726d80613c13c0b0ac14b12386ed8427b8879658c515f853e01a.jpg)\
 *Sun Bo, 3 Grand Prix Top 8s*
 
 Sun Bo has three Grand Prix Top 8s to his name and is the current Pro Point leader of China this season. At 19 points, he just needs one more to attain Silver to qualify for both Pro Tour *Magic Origins* and Pro Tour *Battle for Zendikar*.
@@ -71,7 +71,7 @@ His weapon of choice was Sultai Whip and has reasons to defend it. "I think it w
 
 # Zhang Zhiyang
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_Day2QQZhangZhiYang.jpg)  
+![](https://i.ormos.uk/ad/35/ad35e6fcdf23294f01c1d3bf31d5fbab5864fe80140e12e4ed8db428c407c652.jpg)\
 *Zhang Zhiyang, World Team Champion 2009*
 
 Zhang Zhiyang has also three Grand Prix Top 8s and a couple of China Nationals Top 8s to his name. In addition, he has also the honor of being a World Team Champion when he won alongside teammates Li Bo and Wu Tong at the World Championships 2009 in Rome.
@@ -82,7 +82,7 @@ Currently standing 10-2-1, he would need to win his last two matches for a shot 
 
 # Gao Tan
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_Day2QQGaoTan.jpg)  
+![](https://i.ormos.uk/5f/ea/5fea6bc80761c379fbde5f987d30907f279396e0a3a4e8fc20dc10683ec95e82.jpg)\
 *Gao Tan, Super Sunday Series 2014 Top 8*
 
 Gao Tan is also another well-known player locally, recently making a name for himself when he made it to the Top 8 of the first ever Super Sunday Series last year. He qualified for the event at Grand Prix Hong Kong and was treated to a splendid weekend in Seattle. Going into the last round of the tournament, he was already locked for the Top 8 and even had enough breathing space to concede to his friend and the eventual Champion Owen Turtenwald. 

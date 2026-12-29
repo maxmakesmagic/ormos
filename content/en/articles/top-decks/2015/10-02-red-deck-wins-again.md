@@ -69,7 +69,7 @@ render_recovery:
 ---
 Now that we've had some time to battle with the new set, it's time to take a look at the early frontrunners. Some of the best places to start when investigating a new format are decks that didn't lose much from rotation. It isn't a guarantee that every deck that didn't change much remains good, because the shifting metagame leads to changes even if the decks we are looking at didn't change, but it's a pretty safe bet that most good decks that didn't lose much are still going to be solid.
 
-![](http://media.wizards.com/2015/images/daily/cardart_KTK_Monastery_Swiftspear.jpg)
+![](https://i.ormos.uk/3d/1c/3d1c008431cc0d1e935ea1971c3e3b4f844dfa5ed6546ade853b5b2f842afb89.jpg)
 
 [Monastery Swiftspear](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) | Art by [Steve Argyle](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Steve+Argyle%22%5D)
 
@@ -83,7 +83,7 @@ The first, and simplest, is to update the deck that Pat Cox took to the Top 8 of
 
 Let's take a look at the important cards that rotated out, to get a sense of what holes this archetype may need to fill.
 
-![](http://media.wizards.com/2015/images/daily/TD20151002_Rotating.png)
+![](https://i.ormos.uk/28/bc/28bc8277b0db70c1dc06ad8bffe3a39a09e5446185a6eb6d4abaf2169bbfbae7.png)
 
 These aren't trivial losses. Eidolon and [Searing Blood](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blood) are the two biggest, as they both offer burn spells that essentially two-for-one the opponent. Both of those cards are favorites to trade for a card while dealing 2 or 3 damage, and in the case of the Eidolon, sometimes much more. Stoke and [Lightning Strike](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) are high-quality burn spells, but replacing them with dash creatures or other burn spells isn't the end of the world, as they are basically just vanilla burn spells when it comes down to it.
 

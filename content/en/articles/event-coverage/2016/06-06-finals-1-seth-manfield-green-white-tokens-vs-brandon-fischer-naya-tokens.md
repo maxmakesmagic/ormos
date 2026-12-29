@@ -76,7 +76,7 @@ After asking to see [Arlinn Kord](https://web.archive.org/web/20160606000000/htt
 
 He settled on thinking he was slightly ahead, due to the awkwardness of the three colors of lands, but he didn't know how it would actually go.
 
-![](http://media.wizards.com/2016/events/gpcos16/Finals---Manfield.jpg)
+![](https://i.ormos.uk/6a/1e/6a1eb50b3723474d3932c4ac04c59050bc126848cfb69d340503bb08f3343253.jpg)
 
 ### The Games
 
@@ -92,7 +92,7 @@ Manfield had to pass the turn, which meant both the Pacifists turned into [Lambh
 
 Soon [Archangel Avacyn](https://web.archive.org/web/20160606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn) landed for Fischer. And Manfield dropped like a stone from there. He had one final turn, to rip the second white source (and the fifth land) for a [Tragic Arrogance](https://web.archive.org/web/20160606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tragic+Arrogance) to stay alive. He pulled the card hard off the top into his hand. It snapped with a crack. But it wasn't meant to be.
 
-![](http://media.wizards.com/2016/events/gpcos16/Finals---Brandon-Fischer.jpg)
+![](https://i.ormos.uk/2b/f7/2bf7a8991a9f1da0e3eaf21928cf8bd9af8f325f25a94beecf5a7ddd15888fa8.jpg)
 
 Fischer had gone up a game without even using his mirror-breaking red cards. Just the power of Pacifists, Avacyn, and a gripful of removal.
 
@@ -114,7 +114,7 @@ The series was tied at 1-1. This was the final game. Fischer's mirror-beaters we
 
 This would be the last game.
 
-![](http://media.wizards.com/2016/events/gpcos16/Finals---Manfield-2.jpg)
+![](https://i.ormos.uk/3b/5f/3b5fbb903853c54947b79572125ddb973389d00d9002046c3199c1198978414a.jpg)
 
 Both players started at parity in cards, and then also on the battlefield. [Nissa, Voice of Zendikar](https://web.archive.org/web/20160606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Voice+of+Zendikar), and her Oath were like reflections, staring at each other across the warzone.
 

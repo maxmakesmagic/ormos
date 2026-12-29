@@ -325,7 +325,7 @@ Merfolk just won a [StarCityGames.com Legacy Open](http://www.starcitygames.com/
 
 Enter: Master of the Pearl Trident.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc204_master.jpg) 
+![](https://i.ormos.uk/81/59/81591a0f6f5896e3f2e5f9daf4ec3ece1e4864022f071605b69c11853010aa65.jpg)
 
  Master of the Pearl Trident | Art by [Ryan Pancoast](https://web.archive.org/web/20120717000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22ryan+pancoast%22])
 
@@ -400,7 +400,7 @@ So, how do all of these little fishes come together to form one gargantuan assau
 
 Tribal decks are glued together by synergy, and Merfolk is no exception. With an array of lords that improve your other Merfolk, it means all of your creatures are constantly growing. The Merfolk deck has so many different lords available that it's often like you start the game with Coat of Arms on the battlefield!
 
-![](http://media.wizards.com/images/magic/daily/rc/rc204_vial.jpg) 
+![](https://i.ormos.uk/2e/9c/2e9c5565911ac640b8e05d87c4782ec4e8d7bd55b3a16329c55dbd72228c7db4.jpg)
 
 Æther Vial | Art by [Greg Hildebrandt](https://web.archive.org/web/20120717000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22greg+hildebrandt%22])
 
@@ -438,7 +438,7 @@ Merfolk is so short on one-drops that Yonatan looked to Skywatcher Adept. While 
 
 When I said there were a lot of Merfolk lords available in Modern, I wasn't kidding.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc204_lords.jpg) 
+![](https://i.ormos.uk/b4/32/b432c862f67542f8b9c48fdf166a501e1fdfaf029cbcede05f167d1fd7ff3152.jpg)
 
   
 
@@ -452,7 +452,7 @@ Lord of Atlantis and newcomer Master of the Pearl Trident are at the top of the 
 
 Closely after the Master and Lord of Atlantis is Merrow Reejerey. The static bonus places it high on the list, and it can also tap down blockers or—my personal favorite—untap your lands so you can spit out your entire hand of Merfolk at once!
 
-![](http://media.wizards.com/images/magic/daily/rc/rc204_coral.jpg) 
+![](https://i.ormos.uk/7d/2a/7d2a0742c6015fae7bca02066d56d8b32e83cb911cdc38d65075b3098d52dd63.jpg)
 
  Coralhelm Commander | Art by [Jaime Jones](https://web.archive.org/web/20120717000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22jaime+jones%22])
 

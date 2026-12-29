@@ -62,7 +62,7 @@ render_recovery: []
 ---
 In September, your [*MTG Arena* Set Mastery and Mastery Pass](https://web.archive.org/web/20230821000000/https://magic.wizards.com/de/news/mtg-arena/wilds-of-eldraine-mastery-details) progress expands beyond digital play and into local game stores.
 
-![MTG Arena XP icon](https://media.wizards.com/2023/images/daily/icon_mtgarena_xp.png) 
+![MTG Arena XP icon](https://i.ormos.uk/71/3d/713d72bedba799bc8ea01f94c72e1fd105ad50c7514fe855e59e6966aa165caa.png)
 
 During the month of September, players who participate in an event with their Wizards account at a Wizards Play Network (WPN) game store will receive 1,000 XP in *MTG Arena* through their in-game inboxes. This includes *Wilds of Eldraine* Prerelease, Open House, Friday Night *Magic*, and more! Players are eligible for 1,000 XP per event up to four times during the month of September for a total of 4,000 XP.
 
@@ -70,7 +70,7 @@ To be eligible, players need to participate in a September *Magic* event at a Wi
 
 XP will be delivered to eligible players' *MTG Arena* inboxes later in the month. So, be sure to visit your local WPN store, play in events, and gain some levels in your Mastery Pass all at the same time!
 
-![Wilds of Eldraine Collector Booster Breakdown](https://media.wizards.com/2023/images/daily/1080x1080_WizCal_2512P_C15_XP-Promo_EN_VarA_Static.jpg) 
+![Wilds of Eldraine Collector Booster Breakdown](https://i.ormos.uk/fc/f4/fcf4c399589ab4ada2fba343337680631235f5084e82d4fc16b1127bd7d5f644.jpg)
 
 ## Your *MTG Arena* Account and Where to Play
 

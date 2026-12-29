@@ -76,7 +76,7 @@ render_recovery: []
 
 ## *Alchemy: Ixalan* Arrives Tomorrow!
 
-[![The Lost Caverns of Ixalan logo](https://media.wizards.com/2023/images/daily/logo_alchemy_ixalan.png)](https://web.archive.org/web/20231204000000/https://magic.wizards.com/news/mtg-arena/alchemy-ixalan-card-image-gallery) 
+[![The Lost Caverns of Ixalan logo](https://i.ormos.uk/d5/de/d5de16ad0c013bb133717f9dce944e635c9017dbfdc07c919f389d892f88c238.png)](https://web.archive.org/web/20231204000000/https://magic.wizards.com/news/mtg-arena/alchemy-ixalan-card-image-gallery)
 
 There are 30 cards coming to *MTG Arena* tomorrow, December 5! *Alchemy: Ixalan* adds more cards for the Alchemy and Historic formats, and you've probably been seeing previews of some recently. Now, check out [all the cards in the *Alchemy: Ixalan* Card Image Gallery](https://web.archive.org/web/20231204000000/https://magic.wizards.com/news/mtg-arena/alchemy-ixalan-card-image-gallery).
 
@@ -84,7 +84,7 @@ There are 30 cards coming to *MTG Arena* tomorrow, December 5! *Alchemy: Ixalan*
 
 ## Play the Festival in a Box Chaos Sealed Event This Weekend
 
-[![Festival in a Box: Las Vegas 2023 image with contents](https://media.wizards.com/2023/images/daily/fiab_2023_1200.jpg)](https://web.archive.org/web/20231204000000/https://magic.wizards.com/news/mtg-arena/mtg-arena-festival-in-a-box-chaos-sealed-event) 
+[![Festival in a Box: Las Vegas 2023 image with contents](https://i.ormos.uk/86/52/865294b765dee168a23779a27a594ddbc92d4f59abcdef32e71776fbc791cadd.jpg)](https://web.archive.org/web/20231204000000/https://magic.wizards.com/news/mtg-arena/mtg-arena-festival-in-a-box-chaos-sealed-event)
 
 This Friday, December 8, *MTG Arena* players in the United States will have the opportunity to win a physical Festival in a Box: Las Vegas 2023! Play in the Festival in a Box event and reach six wins to receive a Festival in a Box shipped to you (see [the important notes below](#notes)).
 
@@ -114,7 +114,7 @@ Check out the [Festival in a Box event details](https://web.archive.org/web/2023
 
 ## Tune in Today at Noon for Twitch Rivals—plus an Announcement
 
-[![Dinosaurs in a painted style with the text, Twitch Rivals at 12 p.m. PT, December 4](https://media.wizards.com/2023/images/daily/twitch_rivals.jpg)](https://www.twitch.tv/twitchrivals) 
+[![Dinosaurs in a painted style with the text, Twitch Rivals at 12 p.m. PT, December 4](https://i.ormos.uk/9f/87/9f87392eaf9237345febd6c5c803938181ca49e2d0d717553bcb632efba43ac6.jpg)](https://www.twitch.tv/twitchrivals)
 
 Join us at [twitch.tv/TwitchRivals](https://www.twitch.tv/twitchrivals) today at 12 p.m. PT to watch sixteen fan-favorite streamers battle it out on Twitch Rivals: *MTG Arena* Showdown, presented by Samsung Mobile Galaxy Z Fold5. You'll see pro *Magic* players as well as new-to-*Magic* players on the battlefield!
 
@@ -124,7 +124,7 @@ Plus, we'll be making an exciting announcement during the event, so don't miss i
 
 ## *Khans of Tarkir* Coming Next Week!
 
-![Khans of Tarkir logo](https://media.wizards.com/2023/images/daily/logo_ktk.png) 
+![Khans of Tarkir logo](https://i.ormos.uk/c9/c9/c9c9d4dd353daa055f7d0b4c976cf447c61ee138e6e4cb07ff810c23d871858a.png)
 
 The holidays come early for Historic and Explorer fans when the beloved draft set *Khans of Tarkir* arrives with more than 200 new-to-*MTG Arena* cards! A card image gallery is on the way, so keep a look out for it!
 
@@ -132,7 +132,7 @@ The holidays come early for Historic and Explorer fans when the beloved draft se
 
 ## Introducing Timeless, a New *MTG Arena* Format!
 
-[![Same sorceress image as above, but with the text Timeless, What Is It? and bullet points: Nonrotating, Constructed format with 60-card decks; Any card you can collect on MTG Arena; and Rebalanced digital cards & original tabletop printings](https://media.wizards.com/2023/images/daily/wanifrudosw0.png)](/en/articles/mtg-arena/2023/12-04-introducing-timeless-a-new-mtg-arena-format) 
+[![Same sorceress image as above, but with the text Timeless, What Is It? and bullet points: Nonrotating, Constructed format with 60-card decks; Any card you can collect on MTG Arena; and Rebalanced digital cards & original tabletop printings](https://i.ormos.uk/fe/1a/fe1a08dd63409b53d5a1889b6280d0f3f04d6f5ac8ad463a3e270a8545433018.png)](/en/articles/mtg-arena/2023/12-04-introducing-timeless-a-new-mtg-arena-format)
 
 Charge up your Lightning Bolt and hold onto your Counterspell, because we're introducing Timeless, a new Constructed format! Timeless will feature every card on *MTG Arena*, which includes the fetch lands coming with *Khans of Tarkir*.
 
@@ -152,7 +152,7 @@ Check out the [December 4, 2023, Banned and Restricted Announcement](https://web
 
 ## Last Qualifier Weekend to Get into Arena Championship 5!
 
-![December 8 Qualifier Play-In Best-of-Three with the text, Grow Your Game](https://media.wizards.com/2023/images/daily/ml4r5has3lqu.jpg) 
+![December 8 Qualifier Play-In Best-of-Three with the text, Grow Your Game](https://i.ormos.uk/96/16/961675b78de5ec8cbcd31537d08c38ec54406ce8c8b6f13ed45a1f89ae5a32ec.jpg)
 
 We're heading into a big qualifier Premier Play weekend: the last in 2023, and the last Qualifier Weekend that can get you into Arena Championship 5! It kicks off Friday, December 8, with the [Qualifier Play-In Best-of-Three event](https://www.magic.gg/events/qualifier-play-in). This is your last chance to squeeze into the [December Qualifier Weekend](https://magic.gg/events/qualifier-weekend) also happening this weekend, Saturday and Sunday, December 9–10! The format for both events is *The Lost Caverns of Ixalan* Sealed Deck, so practice up!
 
@@ -228,9 +228,9 @@ The December 2023 Ranked Season begins November 30 at 12:05 p.m. PT and ends Dec
 *   Diamond Reward: 4 *The Lost Caverns of Ixalan* packs + 1,000 gold + Volatile Fault card style + Sentinel of the Nameless City card style
 *   Mythic Reward: 5 *The Lost Caverns of Ixalan* packs + 1,000 gold + Volatile Fault card style + Sentinel of the Nameless City card style
 
-![Volatile Fault card style](https://media.wizards.com/2023/images/daily/cardstyle_lci_volatile_fault.png) 
+![Volatile Fault card style](https://i.ormos.uk/96/a9/96a9a006763df85210fc7ea581ac992439a4403abd354283a095cda65e5f206e.png)
 
-![Sentinel of the Nameless City card style](https://media.wizards.com/2023/images/daily/cardstyle_lci_sentinel_nameless_city.png) 
+![Sentinel of the Nameless City card style](https://i.ormos.uk/92/48/92481cda4e69ebcde105bd0de2af0269491fac8384beb4436dad2838be4fbb79.png)
 
 * * *
 

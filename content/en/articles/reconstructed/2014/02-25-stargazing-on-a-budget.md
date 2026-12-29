@@ -336,7 +336,7 @@ Now, with that out of the way, let's move onto exploring the deck's battle plan!
 
 At a glance, this might look like some kind of white-blue heroic deck with some weird card choices. But make no mistake, there's something far more unique going on here. This is an aggressive deck themed around enchantments!
 
-![](http://media.wizards.com/images/magic/daily/rc/2014/rc_wk08_288_cardart_heroofiroas.jpg) 
+![](https://i.ormos.uk/31/2b/312bd0b86dc4cda8b78e3fa136fcd39633dd73419fc53d125a5c4143829f7b56.jpg)
 
   
 
@@ -1251,14 +1251,14 @@ Gavin
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_GameDay_Details_Static.png)](/en/events/2009/gameday-facts/world-wide-game-day) [![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_GameDay_Minisite_Static.png)](https://web.archive.org/web/20140226043751/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods) 
+[![](https://i.ormos.uk/d5/57/d557cc2b5cadc517660b083467501413b8754d7172664b023562f9176a7a7d17.png)](/en/events/2009/gameday-facts/world-wide-game-day) [![](https://i.ormos.uk/4e/e6/4ee677a8de2c7aa2e842a659c1cf74ef62ba349e298d9e1e7f4176fddce57162.png)](https://web.archive.org/web/20140226043751/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)
 
   
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

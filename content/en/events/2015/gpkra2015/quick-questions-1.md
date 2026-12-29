@@ -54,22 +54,22 @@ render_recovery: []
 ---
 ### Which deck do you wish that you had played at the Pro Tour last weekend?
 
-![](http://media.wizards.com/2015/events/gpkra15/gpkra_qq_anteri.jpg)  
+![](https://i.ormos.uk/f5/32/f53293966dd206d9ed3a6dc4a0b5cb7e4754f5ffb1f83ad65a8a039723657e55.jpg)\
 **Fabrizio Anteri:** "I was very happy with my deck choice last weekend (Green/Red devotion). It put both Thomas Hendriks and Ondřej Stráský in the top 8. I played the same deck to a 7-3 record."
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpkra15/gpkra_qq_dickmann.jpg)  
+![](https://i.ormos.uk/07/fc/07fc85eb45141826ec081a951c1eb8adb3ca046872be3ec948e5255d0e5cb5cc.jpg)\
 **Patrick Dickmann:** "I liked my deck (Jeskai Dragons), but if I could have played something else, I would have gone with Craig Wescoe's Bant deck."
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpkra15/gpkra_qq_manfield.jpg)  
+![](https://i.ormos.uk/46/c1/46c1f3ed4685ef91eef59f935c16e369f1dad9ecfe58fbbe5d10d65f0e4ca437.jpg)\
 **Seth Manfield:** "My deck was good (Abzan, splashing Atarka), but I didn't realize how good control decks are in the format. We mostly tested Blue/Black, but never tried adding white for Ojutai, which seems really good. So if I had to switch to something else I would go for the Esper Dragon deck."
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpkra15/gpkra_qq_muller.jpg)  
+![](https://i.ormos.uk/87/3c/873c4f00bd5c43ad9e0de43d9d07bc2f586bb28ff3bcfd29c9f412601d5f3c6b.jpg)\
 **Martin Müller:** "I was happy playing the Red deck. (Mono Red, splashing [Atarka's Command](https://web.archive.org/web/20150418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atarka%27s+Command)), after all it did end up winning the tournament. But if I had the Esper list that Channelfireball built, I might have gone for that instead."
 
 *   [Complete coverage of Grand Prix Kraków](https://web.archive.org/web/20150418000000/http://magic.wizards.com/node/378316)

@@ -166,13 +166,13 @@ Only ... *Maybe it wasn't?*
 
 Remember that one of the first decks to really make its mark on *Scars of Mirrodin* Standard was Mono-Green Eldrazi Ramp. How does Mono-Green win, but with gigantic Eldrazi aliens / Cthulhu monsters? And over the course of a long game, these aliens / monsters / gigantic horrors of our imaginations find their collective ways to the battlefield by way of (among less spectacular routes) Eye of Ugin.
 
-![](http://media.wizards.com/images/magic/daily/td/td117_eye.jpg) 
+![](https://i.ormos.uk/f5/42/f542019a6e3b1d39598aca71468012d1fefa3142dfc8ae0be6488df19f27ade2.jpg)
 
   
 
 Eye of Ugin is the muscular intersection of hard-working mana source and card drawing engine. Does White-Blue Control have cards that can deal with Eye of Ugin? Sure. Um ... *sometimes*.
 
-![](http://media.wizards.com/images/magic/daily/td/td117_3Cards1.jpg) 
+![](https://i.ormos.uk/f2/1c/f21cc26b7ecf36c741bbf4dd1080e9b99f241f4eb5e19b56c6e914d43a03903d.jpg)
 
   
 
@@ -203,13 +203,13 @@ First Nick Spagnolo and his epic runs across State Championships and various tra
 > *   Blue-Red Control with Frost Titans and sometimes Destructive Force
 > *   Others ...
 
-![](http://media.wizards.com/images/magic/daily/td/td117_jace.jpg) 
+![](https://i.ormos.uk/97/b7/97b72eff4aface7c2d9b2e5e1c794226c9b7c105a818fc38fb83c200f97df380.jpg)
 
   
 
 These were (are) all also blue-based Jace, the Mind Sculptor decks with different advantages. The Blue-Black decks could preempt mana acceleration with cheap and valuable disruption like Duress; big spells like Memoricide could remove all the opponent's Primeval Titans (and with them the promise of the opponent's future).
 
-![](http://media.wizards.com/images/magic/daily/td/td117_memOverTitan.jpg) 
+![](https://i.ormos.uk/af/4a/af4a8c1cc1b945b7e77f5d4e3fbcc7004afae8e02d1ddddce31dd450f1a35bad.jpg)
 
   
 
@@ -292,7 +292,7 @@ At first glance, Kyle's deck is *just* a White-Blue Control deck. It doesn't hav
 
 Kyle is 23-3-2 over his last three tournaments with essentially this list. He opened up with a 7-0 at his State Championship, but lost to Valakut in the Top 8. Kyle went 7-2 at another $5K tournament, with both losses coming via Valakut as well, 9th on breakers.
 
-![](http://media.wizards.com/images/magic/daily/td/td117_leyline.jpg) 
+![](https://i.ormos.uk/51/cb/51cbf24c02d17c3b47d80cd02e2731ea7b49aefd659458f98a654469fceb32f6.jpg)
 
   
 
@@ -322,7 +322,7 @@ I was pretty deep into thinking about how I wanted to present Kyle's deck when I
 
 *He didn't play Preordain!* 
 
-![](http://media.wizards.com/images/magic/daily/td/td117_noPreordain.jpg) 
+![](https://i.ormos.uk/f8/cd/f8cdbf07b015659d87968249793d164505ae0c2e92c2cfe6d9ff62ca689ec686.jpg)
 
   
 
@@ -414,7 +414,7 @@ At the time I reduced the deck to just Luminarch Ascension, but there is a whole
 
 2 Frost Titan
 
-![](http://media.wizards.com/images/magic/daily/td/td117_2Frost.jpg) 
+![](https://i.ormos.uk/07/fe/07fe17fd0d23c9a94cd2c0b3ded879291d50f21259c71ec3ae90ae2db7ce2f47.jpg)
 
   
 
@@ -443,7 +443,7 @@ Contagion Clasp takes a minority White-Blue Control card like Everflowing Chalic
 
 And then there is Luminarch Ascension!
 
-![](http://media.wizards.com/images/magic/daily/td/td117_luminarch.jpg) 
+![](https://i.ormos.uk/30/ac/30ace5b14959d572f00830617b3488dc5d7f7586e34a1182b3b4dd83664e1ac5.jpg)
 
   
 
@@ -471,4 +471,4 @@ Versus Three-Color Genesis Wave
 
   
 
-[![](http://media.wizards.com/images/magic/daily/features/FireAndLightning-Article-Banner_left.jpg)](https://web.archive.org/web/20120520232049/http://www.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/pdsfirelightning/productinfo) [![](http://media.wizards.com/images/magic/daily/features/FireAndLightning-Article-Banner_right.jpg)](/en/articles/arcana/2010/11-08-fire-lightning-and-a-deck-list)
+[![](https://i.ormos.uk/4d/42/4d42c62e98b687daf7d2b09d094dc9e7becc6741d88f6b018642e20c06ea724d.jpg)](https://web.archive.org/web/20120520232049/http://www.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/pdsfirelightning/productinfo) [![](https://i.ormos.uk/af/fa/affae849dbcaae34f9c347dc2986b25f4b52a5f29b2ca76aa831a100be51823c.jpg)](/en/articles/arcana/2010/11-08-fire-lightning-and-a-deck-list)

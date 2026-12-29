@@ -76,7 +76,7 @@ As per usual, answers to the quiz questions will follow the epic picture of Ulam
 9.   In which color do Eldrazi creatures not appear at all?
 10.  What is the one noncreature, non-sorcery, non-instant card that has the Eldrazi subtype?
 
-![](http://media.wizards.com/2015/images/daily/c4rd4r7_OTQBwlQeRf.jpg)
+![](https://i.ormos.uk/48/26/4826b921c16354bed3abc9576c556763c335f12668fe1ba50cc3445c175eb4b8.jpg)
 
 Ulamog, the Ceaseless Hunger | Art by [Michael Komarck](https://web.archive.org/web/20150921000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Michael+Komarck%22%5d)
 

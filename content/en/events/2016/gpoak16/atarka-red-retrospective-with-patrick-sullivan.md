@@ -58,7 +58,7 @@ By now, [Atarka's Command](https://web.archive.org/web/20160109000000/http://gat
 
 So though Atarka Red might still be the deck to play this weekend, the much of the surprise is lost. I talked to Patrick Sullivan, one of red's most famous advocates, about where Red was, and where it is now. fresh off his impressive tenure as a *Magic* commentator, he's ready to smash some faces this weekend with Atarka Red. But how is it positioned? Does it still have that “Wow” Factor?
 
-![](http://media.wizards.com/2016/events/gpoak16/gpoak16_atr_sullivan.jpg)  
+![](https://i.ormos.uk/30/1a/301acc218b00436b6a7df5454d28af1f63a95d8d7e1a887f6e655af2e63f9b13.jpg)\
 *Patrick Sullivan*
 
 “You know, right now, the deck is ‘fine.' It's one of several ‘fine' decks in the format.” Sullivan said. This is one of the best things to hear about a final metagame. Without a clear “best” deck, players are free to pick up the pile of cards they want to when sleeving up for battle. Case in point, Sullivan loves red, and he got to play red.
@@ -75,7 +75,7 @@ For example, in Round 2 Sullivan battled out from under a seemingly unwinnable p
 
 “I used every single card in my graveyard, my hand, and every single mana,” he said. This is why Atarka Red is still good.
 
-![](http://media.wizards.com/2016/events/gpoak16/gpoak16_atr_sullivan-chandra.jpg)  
+![](https://i.ormos.uk/f7/4c/f74c1376fbf3a106725ce5ee37272229e4374e458e0b3ad03032c81997a25981.jpg)\
 *Patrick Sullivan next to the best Planeswalker*
 
 A few months ago, the “combo” of [Temur Battle Rage](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Battle+Rage) and [Become Immense](https://web.archive.org/web/20160109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Become+Immense) was blowing people out of the water. But since opponents have adjusted, so have the Atarka Red players.

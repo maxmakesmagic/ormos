@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2018/events/teamseries/FacetoFaceGames_Team.jpg)
+![](https://i.ormos.uk/9e/ac/9eacafd0f7c4875278d4b51916f678a531baf0d5c2f22730e95d7eb7e3bcda56.jpg)
 
 Face to Face Games continues onward with its headline players representing the team at the game's flagship stage, sporting three Pro Tour champions among them.
 

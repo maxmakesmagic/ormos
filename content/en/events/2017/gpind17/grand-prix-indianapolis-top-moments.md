@@ -81,7 +81,7 @@ The lead-up was unassuming, and then the climax hit like a train into Godzilla�
 
 # Scott Lipp's Return Really Sinking In
 
-![](http://media.wizards.com/2017/events/gpind17/m_gpindy17_Scott-Lipp-1.jpg)
+![](https://i.ormos.uk/37/0d/370dcde50360fd4752e3fd337be52a2834046954e93f84af3513e7821d51683e.jpg)
 
 Speaking of Massdrop West's Scott Lipp, he spent a lot of time in the feature match area this weekend. Though he eventually lost his win-and-in against Andrew Cuneo for the Top 8, his swaggering personality was omnipresent in the arena for the majority of both days of the tournament. His return to the game is a story worth knowing.
 
@@ -95,7 +95,7 @@ Reminiscing about those old days, Lipp said, "Man, I was talking with Gerry \[Th
 
 Lipp built a solid reputation during those old days of 1997. And used that tween and teen cred into a career that has shaped his whole life. "For me, *Magic* is a huge part of my whole life; I've built my business off my reputation," and now as a bigger part of the whole community, the game means something more to him. 
 
-![](http://media.wizards.com/2017/events/gpind17/m_gpindy17_Scott-Lipp-2.jpg)
+![](https://i.ormos.uk/63/d6/63d627ac1c712018fee4a11d2fb8a0f9c49673ab1c4c907eacc32830b0e03b75.jpg)
 
 "I started Spanky's Card Shop six or seven years ago," he said. "I had a kid, and, you know, decided to do something with my life and quit messing around."
 
@@ -113,7 +113,7 @@ But how'd he get from the store to the Pro Tour lights? "After I got the A'OK fr
 
 Since returning to the game, Lipp has hoped to parlay his success into something different that most professional *Magic* competitors. "Look, my goal is to try to stay as competitive as possible to feel like I'm not wasting my spare time, and maybe—*maybe*—get to see my son get the itch too." Lipp already would extoll his excitement when players in his store like Kyle Peters qualified for the Pro Tour; he can't help but think about the potential for his son. 
 
-![](http://media.wizards.com/2017/events/gpind17/m_gpindy17_Scott-Lipp-3.jpg)
+![](https://i.ormos.uk/ba/5e/ba5ec2aceb98c53e22d37a1b86998d15113dec43935d92ce4e58dc08d352f03e.jpg)
 
 "He's competitive like me; he's competitive, man. And he *gets* it too ... We'll see if it's something he wants to pursue." Lipp continued, "He had a blast at the Super Sunday Series Championship at Wizards ... and he is so stoked about *Ixalan* for the dinosaurs. Literally his first deck was full of [Old Fogey](https://web.archive.org/web/20170827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Old+Fogey)s and [Deathmist Raptor](https://web.archive.org/web/20170827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor)s!" 
 
@@ -123,7 +123,7 @@ Throughout this whole intertwined *Magic* and personal life, Lipp said, "I've se
 
 I got a desperate message last night from Gold Pro Rob Pisano.
 
-![](http://media.wizards.com/2017/events/gpind17/m_gpindy17_Pisano-Message.jpg)
+![](https://i.ormos.uk/d7/ef/d7efb51b65eca4b3818e1395104298b1f01e4fd248f7158da6069b15053f749b.jpg)
 
 He was referring to a Pod of Death in the two-loss bracket for the second day. Pisano had been 7-0, and though he lost the last two rounds, at least consoled himself with the fact that he'd have an easier second day. This was not to be.
 
@@ -139,7 +139,7 @@ Despite tenth-ranked Owen Turtenwald's heel-wrestler taunts that "Sigrist is gon
 
 In Round 12, former Player of the Year Mike Sigrist faced off against Pro Tour San Diego Finalist Kyle Boggemes to determine who would stay in contention for the Top 8—and the "I Survived the [Murder](https://web.archive.org/web/20170827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murder) Pod and All I Got was This Lousy T-Shirt" gift prize. Because everyone was X-2 already, a single loss meant Top 8 dreams were dashed.
 
-![](http://media.wizards.com/2017/events/gpind17/m_T8---Boggemes.jpg)
+![](https://i.ormos.uk/32/e0/32e02b10676f07253141eb3c28b8dbebd1026c43716368ac9a3321643b3f0ca8.jpg)
 
 Boggemes took down Sig-Daddy, breathed a *huge* sigh of relief, and moved on to the next pod. Which he had to again 3-0. 
 
@@ -147,7 +147,7 @@ And the various insect Gods were not content punishing Boggemes yet. Despite hav
 
 Then *in the Top 8*, he had to fight through both Pro Tour winner Steve Rubin *and* Andrew Cuneo. 
 
-![](http://media.wizards.com/2017/events/gpind17/m_gpindy17_Kyle-Boggemes-1.jpg)
+![](https://i.ormos.uk/2f/94/2f94bba26837e7415c72129f2ae5a32f5f205045a439d5cc2ce5c3be8cd427a1.jpg)
 
 It was Cuneo who finally proved the unslayable monster.
 
@@ -159,7 +159,7 @@ Team Puzzle Quest's Andrew Cuneo loves this format. Anytime a Pro player practic
 
 Andrew Cuneo practiced this format like no other. And he was rewarded early on with a Top 8 in Toronto. But Pro Tour *Hour of Devastation* didn't quite go to plan, even as early as the draft rounds he had just thoroughly dominated. "I started the day against two Platinum Pros, and it didn't go very well," he said. 
 
-![](http://media.wizards.com/2017/events/gpind17/m_gpindy17_Andrew-Cuneo.jpg)
+![](https://i.ormos.uk/a7/e0/a7e0335f342d7de7ae8c1546b441fdde4fafd6af319c7df197603c99b300e97d.jpg)
 
 But after tearing through the Swiss rounds here, Cuneo tore through the Top 8 without dropping a game. His powerful White-Blue decked was headlined by the powerful, creature-hatin', frown-makin', game-endin' [Overwhelming Splendor](https://web.archive.org/web/20170827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overwhelming+Splendor).
 
@@ -171,7 +171,7 @@ In his trademark stoicism, Cuneo remained calm when he was behind, and equally c
 
 But after Cuneo hoisted the well-earned trophy, he took off his hat, bent in half at the waist almost touching the ground, let out a huge sigh of relief and said, "I'm *so* glad all that practice paid off." His eyes went wide for just a minute, and he stayed frozen for just a moment, before collecting his things and heading out the door. 
 
-![](http://media.wizards.com/2017/events/gpind17/m_gpindy17_Andrew-Cuneo-Trophy.jpg)
+![](https://i.ormos.uk/c7/d4/c7d4496a218aacfbeed013121a18da914906303f63e5674bf49dd3bb5e0def74.jpg)
 
 Cuneo's second *Hour of Devastation* Limited Top 8, and third Limited Top 8 in a row was a fitting finale for the block that saw the return of Bolas. 
 

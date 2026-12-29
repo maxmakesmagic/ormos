@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Axel Martinez hasn’t been losing many matches at Mexican Grand Prix events over the last few years. The 2008 Mexican National Champion finished 9th at last year’s Grand Prix Mexico City, 9th at Grand Prix Guadalajara, and 9th at Grand Prix Mexico City in 2012. Coming off an astounding three heartbreakers, Martinez’s Top 8 berth this weekend was a labor of love.
 
-![](http://media.wizards.com/2015/events/gpmex15/qf-martinez.jpg)
+![](https://i.ormos.uk/62/99/6299b87269929d37155b7d9ba5bf34453331ae10fbe7829037ed94f9818f7e58.jpg)
 
 Pascal Maynard, a Canadian native, struggled and failed to get back to the Pro Tour last year. After this weekend, it seems that all his problems are dead and gone. This is Maynard’s third consecutive Grand Prix Top 8 and his fifth overall!
 
@@ -62,7 +62,7 @@ Martinez mulliganed in the first game while Maynard curved [Whisperer of the Wil
 
 In the second game, Martinez stuck an early [Warden of the First Tree](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+First+Tree) and started dumping mana into it. Maynard had a pair of [Whisperer of the Wilds](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperer+of+the+Wilds) and [Temur Sabertooth](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Sabertooth), but [Warden of the First Tree](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warden+of+the+First+Tree) was quickly getting out of hand while Martinez advanced his boardstate with other large creatures.
 
-![](http://media.wizards.com/2015/events/gpmex15/qf-maynard.jpg)
+![](https://i.ormos.uk/32/17/3217e1141f0bb62477f11836bb85dfcdebdb362cc0db407b36f38bd093482b6c.jpg)
 
 It looked like Maynard was on the ropes, but the tides of war shifted instantaneously when he cast [Duneblast](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duneblast). Suddenly, [Temur Sabertooth](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Sabertooth) was the only creature on the battlefield and Maynard had six cards in hand to Martinez’s two.
 

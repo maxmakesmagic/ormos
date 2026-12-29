@@ -74,11 +74,11 @@ For observers and coverage followers, this Grand Prix will be a sample of what t
 
 And for two *Magic* players from Quebec, Grand Prix Dallas/Fort Worth will determine who is going to the 2015 World Championship.
 
-![](http://media.wizards.com/2015/events/gpmon15/worlds_haynes.jpg)
+![](https://i.ormos.uk/da/28/da2890da37165258cfec88bcbf31538cbff4e914b11d0acb1d0b345aa2cb05ec.jpg)
 
 *Alexander Hayne*
 
-![](http://media.wizards.com/2015/events/gpmon15/worlds_maynard.jpg)
+![](https://i.ormos.uk/40/c4/40c480257c8330ca119147062e438ff31cddec193b03a51fda14c0de1e24a521.jpg)
 
 *Pascal Maynard*
 
@@ -126,7 +126,7 @@ Because seriously. Pro Tour weekend. Don't miss it. Don't make other plans. Tune
 
 While I’m as excited as you are for the Pro Tour, it's still a week away—so let's take a look at what you can watch *this* weekend.
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-DallasFortworth-Black%202.png)
+![](https://i.ormos.uk/d7/11/d7110eed404c63bdfce428ab685b8de4edfc02e49c9925ab734e1cbf18d4e0a4.png)
 
 First up is Grand Prix Dallas/Fort Worth, which we discussed earlier. It's *Magic Origins* Limited (for the first time at a Grand Prix!), and it's a big event for Alexander Hayne and Pascal Maynard, along with anyone looking for one last attempt at Pro Points heading into the last Pro Tour of the season.
 
@@ -134,6 +134,6 @@ Join Marshall Sutcliffe, Randy Buehler, Brian David-Marshall, Rashad Miller, Ric
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/openSeriesBanner.png)
+![](https://i.ormos.uk/25/d4/25d4a51630162631b3d35e763644679001aaf0e5d0e56c81d907952488c3900e.png)
 
 The StarCityGames.com Open Series makes a stop in Richmond this weekend to showcase week two of the brand new Standard format. Join Patrick Sullivan and Cedric Phillips as they bring you two days of Standard coverage on the [SCGLive Twitch Channel](http://www.twitch.tv/scglive), starting Saturday at 10:30 a.m. local time (ET)/7:30 a.m. PT/3:30 p.m. UTC. Coverage of Day Two begins Sunday at 9 a.m. local time (ET)/6 a.m. PT/1 p.m. UTC.

@@ -67,7 +67,7 @@ In the past, Duke and Turtenwald had usually teamed up with Hall of Famer Willia
 
 So when picking a team whose deckbuilding process I wanted to watch, Stark, Turtenwald, and Duke were somewhat of an obvious choice …
 
-![](http://media.wizards.com/2016/events/gprot16/ROT_starkturtenwaldduke1.jpg)  
+![](https://i.ormos.uk/a5/01/a5013617264bfbbcddabd9d144e58c19a559bf814bf8943ae4db7695144e525b.jpg)\
 *From left to right: (3) Owen Turtenwald, Ben Stark, (5) Reid Duke*
 
 Once the registration process and requisite deck swap was done, things began, as always, with the sorting of the cards. It soon became apparent that their card pool was unusually light on red playables but featured heavy blue and green.
@@ -86,7 +86,7 @@ Stark was reluctant to have the removal spell taken from his white-black, but ag
 
 [Inventors' Fair](https://web.archive.org/web/20161112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inventors%27+Fair) stayed and Duke turned to me. "Can you write down that I won an argument? For once?"
 
-![](http://media.wizards.com/2016/events/gprot16/ROT_starkturtenwaldduke2.jpg)
+![](https://i.ormos.uk/8a/e3/8ae35853836c31af20dfa7ad1c09789c4a4241385d0d25e802b5db1f172866de.jpg)
 
 Now the players' attention shifted to Turtenwald's red-green. Stark and Turtenwald had a disagreement over whether he should run [Narnam Cobra](https://web.archive.org/web/20161112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narnam+Cobra) as his seventh 2-drop or [Weldfast Monitor](https://web.archive.org/web/20161112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weldfast+Monitor) as his seventh 3-drop.
 
@@ -104,7 +104,7 @@ Turtenwald summed up the process so far: "Well, this \[white-black\] deck built 
 
 "And then we basically had a mono-blue deck," Stark continued. Turtenwald sighed. "Yeah, what to do with blue …"
 
-![](http://media.wizards.com/2016/events/gprot16/ROT_starkturtenwaldduke3.jpg)
+![](https://i.ormos.uk/a8/92/a892f35f6d6c8d5f98befdc04cc549711e2ef558ede1f5a58ec715cf2d9a0f3b.jpg)
 
 But they were happy with the set up they had found now, and went to build mana bases. Here it was Turtenwald who first realized how green his deck really was.
 

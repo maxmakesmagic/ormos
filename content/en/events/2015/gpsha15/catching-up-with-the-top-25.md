@@ -82,20 +82,20 @@ Watanabe had a similar read on the format:
 
 Watanabe's deck seems to feature all of the super powerful cards in Standard.
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_YuuyaWatanabe.jpg)  
+![](https://i.ormos.uk/bb/09/bb0999dfe7cc3af28ee55fbcdeab8f4e04ae1e593bd2287e645f8f260d4d2654.jpg)\
 *Yuuya Watanabe*
 
 "There's nothing more fun than playing a deck with [Den Protector](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector), [Deathmist Raptor](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor) AND [Dragonlord Ojutai](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai). I really hope that people have fun playing it \[after this tournament\]."
 
 # Modern Masters Weekend
 
-![](http://media.wizards.com/2015/images/daily/MTGMM2_black_Logo_Weekend.png)
+![](https://i.ormos.uk/12/0e/120e33e6a3679be2a91cb9130c06ea8ff73275704952d4211f972f2c8ed09dbc.png)
 
 For all three players, GP Chiba will be their first *Modern Masters* GP—none of them participated in GP Las Vegas in 2013. All three players are excited to tackle a new limited format featuring some of their favorite cards from the past.
 
 "I'm trying to find a draft \[arche\]type that it's easy to get the deck. Underdrafted but powerful and consistent. I need to play some drafts to see what cards are underdrafted and then \[I'll\] try to break the format," explained Lee Shi Tian.
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_LeeShiTian.jpg)  
+![](https://i.ormos.uk/d3/1e/d31e04b034a6028505244d390a772fe59694511e3a4f4d6b82be257e83d5f6b8.jpg)\
 *Lee Shi Tian*
 
 While Lee Shi Tian didn't have any card in mind, Yuuya Watanabe knew of one that would be really powerful right off the bat:
@@ -128,7 +128,7 @@ Yuuya mentioned a number of players:
 
 In responding to this question Shota Yasooka thought for a quick moment and the shot back confidently: "I'm not really afraid of anyone."
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_ShotaYasooka.jpg)  
+![](https://i.ormos.uk/8a/76/8a76507b6c3c68ae93b353d7be89ff849fbeae5f76f4405c05da30b5f02c90b2.jpg)\
 *Shota Yasooka*
 
 As of this writing, Yuuya Watanabe was the only one with a perfect 7-0 record. Lee Shi Tian had a single loss while Shota Yasooka had his back against the wall at 5-2. Check back throughout the weekend to see how these players fare here in Shanghai!

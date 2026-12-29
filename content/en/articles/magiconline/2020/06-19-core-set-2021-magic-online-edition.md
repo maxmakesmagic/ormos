@@ -81,15 +81,15 @@ Unlike last season, in which *Ikoria* demanded a record number of avatars, there
 
 Three Prestige Avatars will be granted at the end of the season based on the number of trophies won in leagues. Players get five points for every Competitive trophy and one point for every Friendly trophy. Then, all players with five or more points gets the uncommon silver-border Basri Ket avatar. Everyone with 20 or more points gets the rare gold-border Liliana, Waker of the Dead avatar. And if you get 40 or more points, you earn the mythic rare Teferi, Jamuraan Hero avatar!
 
-![Basri, Liliana, and Teferi avatars](https://media.wizards.com/2020/images/daily/Core-Avatars-2021_1.png)
+![Basri, Liliana, and Teferi avatars](https://i.ormos.uk/25/15/25158e9d78f4ff940eff0cbc0291909998a0650143397d5a9b010ee7f14623f7.png)
 
 Treasure Chests will have only one unique Avatar here: the Rin and Seri Inseparable avatar. For those of us who don't want to have to pick between Dogs and Cats, we can rep both with this adorable avatar.
 
-![Rin and Seri avatar](https://media.wizards.com/2020/images/daily/Core-Avatars-2021_2.png)
+![Rin and Seri avatar](https://i.ormos.uk/32/ae/32aea1df61444dbab1056b96a85c9a583ca622d7e8e710c4dde437b0bdfbe0f6.png)
 
 And if you're just making a fresh account, or you pick up a *Deck Builder's Essentials* for the set, you'll get this unique Teferi avatar.
 
-![Borderless Teferi avatar](https://media.wizards.com/2020/images/daily/Core-Avatars-2021_3.png)
+![Borderless Teferi avatar](https://i.ormos.uk/de/c9/dec950311795d2db9ef75a6c3c0ddf29a8a3650f6d7fd4139a24544b07488b24.png)
 
 # Alternative Play Calendar
 

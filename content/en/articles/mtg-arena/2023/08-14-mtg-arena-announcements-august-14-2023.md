@@ -93,7 +93,7 @@ render_recovery:
 
 ## *Wilds of Eldraine* Preorders Begin Tomorrow!
 
-![Wilds of Eldraine logo](https://media.wizards.com/2023/images/daily/en_rN2rFy3zNX13.png) 
+![Wilds of Eldraine logo](https://i.ormos.uk/43/94/439499144b5b3cee8f2877a13ab45ab8b8c8edc48bfee19d8423249717f39796.png)
 
 *Wilds of Eldraine* arrives on *MTG Arena* on Tuesday, September 5, so it's time to prep by getting in your preorders! Preorders will be available starting tomorrow, August 15. Look for these three bundles in the *MTG Arena* Store and pick one that fits your play style—or more than one to fit your different play styles!
 
@@ -105,7 +105,7 @@ $49.99/€53.99
 
 *   Agatha's Soul Cauldron sleeve
 
-![Agatha sleeve](https://media.wizards.com/2023/images/daily/sleeve_agatha_weste4rathet.png) 
+![Agatha sleeve](https://i.ormos.uk/e4/2e/e42eaef04eda259a1a67b40dbde802b5429571badee2a7132a06663539ace8c0.png)
 
 ***Available at release (September 5)**:* 
 
@@ -125,7 +125,7 @@ $24.99/€26.99
 *   The Goose Mother companion
 *   Hylda of the Icy Crown sleeve
 
-![Hylda sleeve in MTG Arena](https://media.wizards.com/2023/images/daily/sleeve_hylda_tebrothlcr5b.png) 
+![Hylda sleeve in MTG Arena](https://i.ormos.uk/27/06/270684a88afdebe206918b21b8835e6cf82424539fd28c1d32f25a196d3c9206.png)
 
 ***Available at release (September 5)**:* 
 
@@ -145,7 +145,7 @@ $14.99/€16.49
 
 *   Eriette's Tempting Apple sleeve
 
-![Eriette sleeve in MTG Arena](https://media.wizards.com/2023/images/daily/sleeve_eriette_3lphlnuthefr.png) 
+![Eriette sleeve in MTG Arena](https://i.ormos.uk/b9/73/b9736ae2a7c0778f85447ecfc90697c1c2e56d435ec0728f8785b60c62f9cb60.png)
 
 ***Available at release (September 5)**:* 
 
@@ -163,7 +163,7 @@ Tune in to the [official *Magic: The Gathering* YouTube channel](https://www.
 
 ## *Wilds of Eldraine* Streamer Event: Aug 31–Sept 1
 
-![Streamer Event August 31–September 1](https://media.wizards.com/2023/images/daily/woe_streamer_event_drikesaq1sob.jpg) 
+![Streamer Event August 31–September 1](https://i.ormos.uk/d8/45/d845297af1d771a693e2f594b667f266375bbdfb6ec44265fb9f9620576e0210.jpg)
 
 The *Wilds of Eldraine* Streamer Event is another way to get your first look at gameplay with *Wilds of Eldraine* before Prerelease at [your local game store](https://web.archive.org/web/20230814000000/https://locator.wizards.com/) on September 1 and the set's September 5 release.
 
@@ -196,13 +196,13 @@ We're now just three weeks out from [Renewal in *MTG Arena*](/en/articles/mtg-ar
 
 You do have your unhatched Renewal Egg, don't you?
 
-![MTG Arena Renewal Egg](https://media.wizards.com/2023/images/daily/arena_renewal_egg.png)
+![MTG Arena Renewal Egg](https://i.ormos.uk/c3/45/c34547bb12e866c3999737bf3030dc574c27282f1a76bf17a7c1ec9151ac6f61.png)
 
 If you haven't logged in to *MTG Arena* lately, you may not have it yet. But that's easily remedied: simply log in before Renewal and rotation on September 5, and your Renewal Egg will be available to hatch on September 5, granting a bunch of gifts to get you started in the new *Magic* year.
 
 ## The Next *Arena Cube* and Arena Open!
 
-![Arena Open: Arena Cube August 26–27](https://media.wizards.com/2023/images/daily/arena_open_aug-26-2023.jpg)
+![Arena Open: Arena Cube August 26–27](https://i.ormos.uk/90/a1/90a1ea88da50137f9d45298a266ff844d8b38171978967275d815abf6fc5da0d.jpg)
 
 *Arena Cube* is made up of some of the most powerful cards on *MTG Arena*, and it returns August 21 with rewards and an updated card list! Check out [David McDarby's article covering the *Arena Cube*](/en/articles/mtg-arena/2023/08-14-the-arena-cube-draft-august-21september-5), plus other Cube events you can find on *MTG Arena* at different times of the year.
 
@@ -300,9 +300,9 @@ The August 2023 Ranked Season begins July 31 at 12:05 p.m. PT and ends on August
 *   Diamond Reward: 4 *The Lord of the Rings: Tales of Middle-earth* packs + 1,000 gold + Reprieve card style + Display of Power card style
 *   Mythic Reward: 5 *The Lord of the Rings: Tales of Middle-earth* packs + 1,000 gold + Reprieve card style + Display of Power card style
 
-![Reprieve card style](https://media.wizards.com/2023/images/daily/cardstyle_84718_reprieve.png) 
+![Reprieve card style](https://i.ormos.uk/d2/f7/d2f73ef2f1ceba083e946508bcf9bea1bc211dac2b2a0b8dee4881cf544175fb.png)
 
-![Display of Power card style](https://media.wizards.com/2023/images/daily/cardstyle_84811_displayofpower.png) 
+![Display of Power card style](https://i.ormos.uk/5d/b8/5db8e32fed1de374a934aa8bafd24d8aa38dd8b595249d742d94fd0b0862e1f2.png)
 
 * * *
 

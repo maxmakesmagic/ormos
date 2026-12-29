@@ -115,7 +115,7 @@ We know that Kiora doesn't defeat Ulamog all on her own here—giving a creature
 
 The other thing I love about [Tightening Coils](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tightening+Coils) is that it feels like a subtle nod to the flavor complaints that some of us had with [Pin to the Earth](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pin+to+the+Earth). [Tightening Coils](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tightening+Coils) is almost a faithful reprint, especially considering it also involves Thassa's Bident, but this time the creature being enchanted actually loses flying. Good job, Wizards!
 
-![](http://media.wizards.com/2015/images/daily/Zen-Hero-Spread.png)
+![](https://i.ormos.uk/76/20/7620b83f913d19cc212b59ec08017f0f15d0cbbd5a210414decc1cc59acce9b0.png)
 
 There's a moment in every great underdog story where several warring factions are forced to band together in order to defeat the ultimate evil. In *Battle for Zendikar*, this is depicted through the converge and Ally mechanics.
 

@@ -154,7 +154,7 @@ He thinks that this deck is well prepared for the metagame, "The Devotion Mirror
 
 "Compared to Mihara's deck, my deck has big plays," Ikawa mentioned referring to things like Ugin, the Spirit Dragon, "thanks to my mana creatures, I can power out a dragon as early as the third turn."In his [Round 13 feature match against Park Jun Young](/en/events/2015/gpsha15/round-13-feature-match-yoshihiko-ikawa-dragon-devotion-vs-park-jun-young-abzan), Ikawa clinched the victory with a 5th turn [Dragonlord Atarka](https://web.archive.org/web/20150517000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka). 
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_DeckTechIkawa.jpg)  
+![](https://i.ormos.uk/55/43/5543408b5808104fa8fdbe03bb9caa1dea5b3d0e39b836ae883025d2f3059143.jpg)\
 *Yoshihiko Ikawa* 
 
 "I'm the only one playing it \[here in Shanghai\]; I tried to convince Watanabe to play it, but he went with Mihara's deck instead." If you're looking for a new take on the Standard format, try Ikawa's Dragon Devotion deck out for a spin--it won't disappoint!

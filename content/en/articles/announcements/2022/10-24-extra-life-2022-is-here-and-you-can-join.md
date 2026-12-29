@@ -89,15 +89,15 @@ In order to reach our goal, we need your help. Below you can find out how to sup
 
 We teamed up with some mega-talented kids to illustrate their creative visions of well-known *Magic* creatures like Birds of Paradise and Sliver Legion. Each of these masterworks was then placed in the capable hands of art superstars Tyler Jacobson, Andrea Radeck, and Steve Prescott for their own layer of creative interpretation! Everyone's results are stunning, which is why it's great that you're getting two copies of each card in the drop—one with the kids' art and another with the professional piece. One of our favorite parts has to be the flavor text, which arose from our conversations with the children.
 
-![Lathliss, Dragon Queen artist](https://media.wizards.com/2022/images/daily/h5h779jt7pb.jpg) 
+![Lathliss, Dragon Queen artist](https://i.ormos.uk/d2/b7/d2b789def4ee11b8c21d1ba30ae58fed9a49b4c779c431a8dc61cb30ecd44001.jpg)
 
-![Birds of Paradise artist](https://media.wizards.com/2022/images/daily/xs8wjanw7ge.jpg) 
+![Birds of Paradise artist](https://i.ormos.uk/c6/33/c633e76239041521e47b82d5c7f7eaa8edf3ae3758e0fd6067c2e4bf8ee59c00.jpg)
 
-![Sliver Legion artist](https://media.wizards.com/2022/images/daily/sz5gpk9perj.jpg) 
+![Sliver Legion artist](https://i.ormos.uk/64/df/64df07d1f1487bd7aad99dcf3692e471fa219915af770d83384def622c922ac4.jpg)
 
 Fifty percent of each Extra Life 2022 purchase will go to Extra Life and the Seattle Children's Hospital Autism Center. Available to preorder at [MagicSecretLair.com](https://web.archive.org/web/20221024000000/https://secretlair.wizards.com/?utm_source=daily_mtg&utm_medium=article_announcement&utm_campaign=extra-life-2022) beginning at 9 a.m. PT November 4—and ending at 9 a.m. November 7—you'll want to act fast to grab some amazing cards for your deck or collection and support a charitable cause!
 
-![Secret Lair: Extra Life 2022](https://media.wizards.com/2022/images/daily/hkhmqgk97xx.jpg) 
+![Secret Lair: Extra Life 2022](https://i.ormos.uk/2b/5c/2b5cad9c29d85610ecf4d5a5b109fa8d7b11111e58931955746ac8686d379c8c.jpg)
 
 ![Lathliss, Dragon Queen](https://media.wizards.com/2022/images/daily/CPVhr9MT30G7.png)![Lathliss, Dragon Queen](https://media.wizards.com/2022/images/daily/zgCodOD75ZAX.png)
 
@@ -130,9 +130,9 @@ Fifty percent of each Extra Life 2022 purchase will go to Extra Life and the Sea
 
 Available to preorder now at [ExtraLifeShop.com](https://mtgproshop.com/extra-life-shop/) are a variety of UltraPro playmats, pins, and tee shirts to support *Magic* Extra Life this year!
 
-![Lathliss, Dragon Queen Secret Lair Playmat](https://media.wizards.com/2022/images/daily/48dn3ndm7vc.png) 
+![Lathliss, Dragon Queen Secret Lair Playmat](https://i.ormos.uk/33/22/3322a6cd965a9964bbfaf7b6ab702db89531978de2c99dc61f2cb2fb4d24454b.png)
 
-![Extra Life 2022 Tee Shirt](https://media.wizards.com/2022/images/daily/6vwfghk9faj.png) 
+![Extra Life 2022 Tee Shirt](https://i.ormos.uk/c4/d0/c4d08223b9fc74479cc0241b70f94351a4bfe3256fac344832dc685addc67a8d.png)
 
 All profits for Extra Life 2022 items bought from ExtraLifeShop.com will be donated to the Extra Life campaign, benefiting Seattle Children's Hospital.
 
@@ -144,17 +144,17 @@ During our Extra Life events, from November 4 to November 7, several Extra Life 
     *   Sleeves feature the *Secret Lair* artwork of Birds of Paradise; Lathliss, Dragon Queen; and Sliver Legion
     *   Available for 1,200 gems
 
-![Lathliss, Dragon Queen Card Sleeve](https://media.wizards.com/2022/images/daily/J1tA8CU9BU2y.png) 
+![Lathliss, Dragon Queen Card Sleeve](https://i.ormos.uk/40/bf/40bfeae7089ad421b524b5312f895e661a3b8904e75a6ed729159f8531cd7186.png)
 
-![Birds of Paradise Card Sleeve](https://media.wizards.com/2022/images/daily/TrM8Zh1qa2vI.png) 
+![Birds of Paradise Card Sleeve](https://i.ormos.uk/47/82/478246701ce5139dfe5809fb238ab4043ab36659587cd4de4ff59d9882712a21.png)
 
-![Sliver Legion Card Sleeve](https://media.wizards.com/2022/images/daily/qj3X1ehW9zHI.png) 
+![Sliver Legion Card Sleeve](https://i.ormos.uk/dd/9d/dd9d32a690e7cec656172f3f25ecaff86af68f84875a3be5cb2f71697f47c45e.png)
 
 *   Extra Life 2022 Ajani Sleeve
     *   Sleeve featuring the Extra Life 2022 logo
     *   Available for 600 gems
 
-![Extra Life 2022 Sleeve](https://media.wizards.com/2022/images/daily/wxjk7cn34ev.png) 
+![Extra Life 2022 Sleeve](https://i.ormos.uk/bc/49/bc49ae563e386c3a326004921107ef6c7728dd58764e093aaaa4bfc5444e1e1b.png)
 
 ## Extra Life 2022 Game Day Stream
 

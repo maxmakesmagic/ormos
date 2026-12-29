@@ -78,7 +78,7 @@ render_recovery:
 ---
 It's Kings, Presidents, and Khans Week, where we'll exploring leaders of different types. I thought it might be fun to look back at some of the leaders of *Magic*'s past and explore aspects of how their cards got made (and one that didn't).
 
-![](http://media.wizards.com/2015/images/daily/cardart_chickenalaking.jpg)
+![](https://i.ormos.uk/96/b0/96b059e7a23a92b24eb6821f8e765736a7bc50aa3d1a4033e9dc1b46acba09f5.jpg)
 
 [Chicken a la King](https://web.archive.org/web/20150217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chicken+a+la+King) | Art by [Mark Zug](https://web.archive.org/web/20150217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Mark+Zug%22%5D)
 
@@ -98,7 +98,7 @@ I spent a lot of time working on the flavor text for this card. I really wanted 
 
 And that is how a chicken lord was made.
 
-![](http://media.wizards.com/2015/images/daily/cardart_kingsuleiman.jpg)
+![](https://i.ormos.uk/5e/b4/5eb455dfae1f70e89820acafcacca8fc3a1b89445758008f9680eb687c459dbf.jpg)
 
 [King Suleiman](https://web.archive.org/web/20150217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=King+Suleiman) | Art by [Mark Poole](https://web.archive.org/web/20150217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Mark+Poole%22%5D)
 
@@ -110,7 +110,7 @@ And that is how a chicken lord was made.
 
 The spelling of [King Suleiman](https://web.archive.org/web/20150217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=King+Suleiman) probably came from Suleiman the Magnificent, the tenth and longest-reigning Sultan of the Ottoman Empire, from 1520 to 1566. Under his patronage, the Ottoman Empire was considered to have entered the Golden Age in its cultural development. (Thank you [Wikipedia](http://en.wikipedia.org/wiki/Suleiman_the_Magnificent).)
 
-![](http://media.wizards.com/2015/images/daily/cardart_OliviaVoldaren.jpg)
+![](https://i.ormos.uk/f9/ee/f9ee384b32f93255608068cb80ca3d7aecd703ee35c0580d07d46d63c949c857.jpg)
 
 [Olivia Voldaren](https://web.archive.org/web/20150217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Olivia+Voldaren) | Art by [Eric Deschamps](https://web.archive.org/web/20150217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Eric+Deschamps%22%5D)
 
@@ -128,7 +128,7 @@ The story doesn't end there though. While I was a big fan of the card, Mark Gott
 
 We knew when we named it Count Dracula that the name would not stay. I just used it to make sure that everyone got the trope we were going for. The creative team then came up with a cool idea of gender swapping the trope. What if the lord of the Vampires in *Innistrad* was female? And [Olivia Voldaren](https://web.archive.org/web/20150217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Olivia+Voldaren) was born.
 
-![](http://media.wizards.com/2015/images/daily/cardart_oonaqueenofthefae.jpg)
+![](https://i.ormos.uk/9d/d1/9dd1b5ba767216eead653e7114d8bb9746efffca36512bd0a6cdef4bef80476d.jpg)
 
 [Oona, Queen of the Fae](https://web.archive.org/web/20150217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oona%2C+Queen+of+the+Fae) | Art by [Adam Rex](https://web.archive.org/web/20150217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Adam+Rex%22%5D)
 
@@ -160,7 +160,7 @@ I designed him and then the creative team decided not to put him in the set. Now
 
 Perhaps one day…
 
-![](http://media.wizards.com/2015/images/daily/cardart_sliverqueen.jpg)
+![](https://i.ormos.uk/16/d1/16d1e9725b56272632cbd4f2a37e5dd81b631eed3d594c403e31a3308cc6159f.jpg)
 
 [Sliver Queen](https://web.archive.org/web/20150217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen) | Art by [Ron Spencer](https://web.archive.org/web/20150217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Ron+Spencer%22%5D)
 
@@ -220,7 +220,7 @@ The card says "Sliver Queen counts as a Sliver" on it because, at the time, crea
 
 The [Sliver Queen](https://web.archive.org/web/20150217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen) went on to become an all-time fan favorite and has inspired numerous other five-colored Sliver lords. For more on the history of the Slivers, you can read my article from Sliver Week ("[Sliver Me Timbers](/en/articles/makingmagic/2004/03-08-sliver-me-timbers)" from all the way back in 2004).
 
-![](http://media.wizards.com/2015/images/daily/cardart_solkanartheswampking.jpg)
+![](https://i.ormos.uk/c2/61/c261535324de90b13868a6f2408b9e536d9514e623b4e0b758c6b5973075d726.jpg)
 
 [Sol'kanar the Swamp King](https://web.archive.org/web/20150217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol%27kanar+the+Swamp+King) | Art by [Richard Kane Ferguson](https://web.archive.org/web/20150217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Richard+Kane+Ferguson%22%5D)
 

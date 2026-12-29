@@ -165,7 +165,7 @@ To see where we might be able to use End Hostilities, let's review some of the w
 
 If you've decided to put End Hostilities in your deck, and you know it, then you can plan your strategy around it. You can be prepared to play a slightly longer game, since End Hostilities will put a stop to any early creature rush. You can build your deck to recover quickly and dominate the game starting around turn six.
 
-![](http://media.wizards.com/images/magic/daily/lo/2014/inline_dykfnh36jl.jpg)
+![](https://i.ormos.uk/59/1d/591de3afcd5ac5092c0ac9b8db1ffeb2df9c90503905a4f0ef89a9c43c3e9945.jpg)
 
 End Hostilities | Art by [Jason Rainville](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jason+Rainville%22%5D)
 

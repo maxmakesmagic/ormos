@@ -54,19 +54,19 @@ render_recovery: []
 ---
 **What's the strangest deck you've faced this weekend?**
 
-![](http://media.wizards.com/2014/events/gpbos14/Frank_KarstenQQ.jpg)
+![](https://i.ormos.uk/cf/45/cf45369fa9379b85c62ee7844e7da6f01a961ad9a9a20f61ec2a0bd67de7658f.jpg)
 
 ***Frank Karsten**: Zoo. It's not so strange, but I thought it had become unpopular since the Pro Tour.* 
 
-![](http://media.wizards.com/2014/events/gpbos14/Matej_ZatlkajQQ.jpg)
+![](https://i.ormos.uk/39/6c/396cebe1d32baa8ad205ecef60378834948b5019850e4836b43ed7a8daaaabbf.jpg)
 
 ***Matej "Big Z" Zatlkaj**: A crazy discard deck with 4 [The Rack](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Rack) and 4 [Shrieking Affliction](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrieking+Affliction).* 
 
-![](http://media.wizards.com/2014/events/gpbos14/Nathan_HolidayQQ.jpg)
+![](https://i.ormos.uk/41/49/414912b2effe01f731b1ed0d1691f9e1d74d96050b63c641d127cad94741fa19.jpg)
 
 ***Nathan Holiday**: Soul Sisters. I know it's not strange- well, I know that people sometimes play it, but still.* 
 
-![](http://media.wizards.com/2014/events/gpbos14/Denniz_RachidQQ.jpg)
+![](https://i.ormos.uk/23/32/233277d14d07505865bf6351bde071e59fc6b4888c341a3e89dd230fd505efc0.jpg)
 
 ***Denniz Rachid**: Blue-Black Teachings. I'm playing Infect and kept what I thought was a good hand. Then he played turn-one [Darkblast](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkblast). I could've conceded right there.* 
 

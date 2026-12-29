@@ -69,7 +69,7 @@ render_recovery:
 ---
 Commander is a format where you can play nearly every card in *Magic*. With so much diversity, it's a wonder so many decks end up sharing plenty of cards in common with each other. It's almost as though in the face of dizzying choices, we grab onto our favorites.
 
-![](http://media.wizards.com/2015/images/daily/cardart_M12_Solem-Simulacrum.jpg)
+![](https://i.ormos.uk/1f/0a/1f0aa67b9b54df67bbad391feb2e20602ae8325c68e7ee4d2686353db72f52fb.jpg)
 
 [Solemn Simulacrum](https://web.archive.org/web/20150917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum) | Art by [Dan Scott](https://web.archive.org/web/20150917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dan+Scott%22%5d)
 
@@ -93,7 +93,7 @@ Stagnation is exactly what you're going to get.
 
 Sire of Stagnation has two abilities, the first being an obligatory devoid callout. While you can only pair it alongside commanders like [Dragonlord Silumgar](https://web.archive.org/web/20150917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Silumgar) or [Oloro, Ageless Ascetic](https://web.archive.org/web/20150917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oloro%2C+Ageless+Ascetic), it's still the colorless Eldrazi menace we've come to know and fear. [Ghostfire Blade](https://web.archive.org/web/20150917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire+Blade) and other cute options work, but the serious side of Sire of Stagnation is in the rest of the text box.
 
-![](http://media.wizards.com/2015/images/daily/ChXQT8bVSR_ability.png)
+![](https://i.ormos.uk/8c/3f/8c3ffdf45e42a0754a5c8acf63da900b650386292dc485c133e1962557e0306b.png)
 
 There's three pieces in here, and each are powerful:
 

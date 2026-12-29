@@ -68,7 +68,7 @@ Valentin Mackl was also playing for an undefeated start, aiming to finally earn 
 
 Pro Tour *Kaladesh* was just the place for Mackl to make his career move, and Yasooka to continue proving his top-of-the-game skill.
 
-![](http://media.wizards.com/2016/events/ptkld/r8_mackl_yasooka.jpg)  
+![](https://i.ormos.uk/14/b7/14b7a4ddfc44565ea0afc14f2dd4cada56bda81d414affa3d35bd475f4c0ada4.jpg)\
 *Shota Yasooka and Valentin Mackl have faced off in high-pressure situations earlier this year. Now, the two battled to see who would emerge with solid records heading into the second day of the Pro Tour.*
 
 # The Decks
@@ -95,7 +95,7 @@ Yasooka appeared to be in control, but Mackl's graveyard was now full of options
 
 [Thing in the Ice](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thing+in+the+Ice) came down next, setting up one of Yasooka's ways to win. Mackl fell into draw-go mode with Yasooka, looking to set up a bigger turn. [Lightning Axe](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Axe) off [Cathartic Reunion](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathartic+Reunion) came out to kill [Thing in the Ice](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thing+in+the+Ice) as Mackl climbed back into things with [Voldaren Pariah](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voldaren+Pariah) and a well-stocked graveyard.
 
-![](http://media.wizards.com/2016/events/ptkld/r8_mackl.jpg)  
+![](https://i.ormos.uk/9e/bf/9ebfb4c2fef8cca76fda0283dd05d2a2fa22439256708f8053b584928b8cee9b.jpg)\
 *Mackl's deck was relentless once it filled up the graveyard.*
 
 Another [Thing in the Ice](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thing+in+the+Ice) was Yasooka's follow-up as the [Pariah](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pariah) went to work attacking. [Haunted Dead](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunted+Dead) came back from the graveyard, joined by a Spirit token and [Scrapheap Scrounger](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger). A flurry of removal from Yasooka tried to clear the [Pariah](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pariah) and Mackl activated it twice, with [Haunted Dead](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunted+Dead) and [Scrapheap Scrounger](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger) again, killing the [Thing in the Ice](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thing+in+the+Ice) despite being left with an empty battlefield.
@@ -116,7 +116,7 @@ Yasooka laughed, but didn't agree to go along.
 
 After taking a mulligan, Mackl opened with [Scrapheap Scrounger](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger) then [Cryptbreaker](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptbreaker), forcing Yasooka to begin firing off removal. [Weaver of Lightning](https://web.archive.org/web/20161014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weaver+of+Lightning) from the sideboard gave Yasooka a backstop to block with, and extra burn to Mackl's creatures whenever he cast one of his many answers.
 
-![](http://media.wizards.com/2016/events/ptkld/r8_yasooka.jpg)  
+![](https://i.ormos.uk/7a/a2/7aa2255ef606a20d61f0a5c64f92bf93de446c005580b0bb1aae3e6b8614c38c.jpg)\
 *Yasooka has once again proven why he is an undisputed master of blue control.*
 
 Mackl pushed ahead with everything he had.

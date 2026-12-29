@@ -80,7 +80,7 @@ For the first game [Ethercaste Knight](https://web.archive.org/web/2015082700000
 
 "There's your combo!" Larsson said when Froehlich cast [Rusted Relic](https://web.archive.org/web/20150827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rusted+Relic) on the fourth turn. Froehlich didn't return the smile.
 
-![](http://media.wizards.com/2015/events/2015wc/r3_froehlich.jpg)  
+![](https://i.ormos.uk/58/0d/580d77885392cfa3ff8fd63312b182872d69c1549436551e589ad4f338399e4c.jpg)\
 *Eric Froehlich, always able to maintain his game face.*
 
 A follow up [Scion of the Wild](https://web.archive.org/web/20150827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scion+of+the+Wild)s after [Kozilek's Predator](https://web.archive.org/web/20150827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Predator) for Larsson was matched by a second [Rusted Relic](https://web.archive.org/web/20150827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rusted+Relic) for Froehlich. [Scatter the Seeds](https://web.archive.org/web/20150827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scatter+the+Seeds) at the end of the turn shifted the scale back to Larsson: he now had a 9/9 on the battlefield that would be ready to attack.
@@ -95,7 +95,7 @@ The second game featured an early [Mortarpod](https://web.archive.org/web/201508
 
 [Narcolepsy](https://web.archive.org/web/20150827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcolepsy) was Froehlich's more permanent answer to the Scion, but an end-of-turn [Scatter the Seeds](https://web.archive.org/web/20150827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scatter+the+Seeds) spread even more power across Larsson's battlefield. A second Scion into a kicked [Kavu Primarch](https://web.archive.org/web/20150827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Primarch) was the winning one-two in the first game, and Froehlich started doing some math.
 
-![](http://media.wizards.com/2015/events/2015wc/r3_larsson.jpg)  
+![](https://i.ormos.uk/b2/56/b256ab5ef7e157531889e9e40547f93bd856711a20a044fc11f4e0cf21103d7c.jpg)\
 *Joel Larsson navigates the potential paths he can go down.*
 
 It wasn't calculating out well for him.

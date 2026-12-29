@@ -83,7 +83,7 @@ Welcome back to the second week of *Khans of Tarkir* previews here at Perilous R
 
 I remember asking my older brother and his friends when I was very young. My brother explained the concept of card advantage to me. We could win some games by simply overrunning our opponent with aggression, but most games would be won by the player who used our cards most efficiently. We're slowly working our way toward victory when we kill two things with one card, draw multiple cards, or prevent our opponent from getting multiple cards from a single card.
 
-![](http://media.wizards.com/images/magic/daily/pr/2014/cardart_sdjhbf7236.jpg)
+![](https://i.ormos.uk/fa/77/fa776afdd69e209aedf1040c0a9ea2d6cf1ccf00b4d06ab0b4acd6ab56bc8d7d.jpg)
 
 Art by [Ryan Yee](https://web.archive.org/web/20140911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Ryan%20Yee%22%5d)
 

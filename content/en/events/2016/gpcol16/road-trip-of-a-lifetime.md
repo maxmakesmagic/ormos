@@ -64,7 +64,7 @@ Really? No nerves at all in your first feature, sitting in the same roped-off ar
 
 “Okay, maybe a few nerves,” Usie admitted with a smile. “I did miss a trigger, and I had to go up and shake Paul's hand before this round.”
 
-![](http://media.wizards.com/2016/events/gpcol16/gpcol16_road-trip_wyatt.jpg)  
+![](https://i.ormos.uk/97/ec/97ec6c6957c9245f4b49a195222dca6fcb7c02abe746fb052b1fc2280a685c61.jpg)\
 *Wyatt Usie was off to a hot start at Grand Prix Columbus, moving to 4-0 after a win in the feature match area.*
 
 Meeting one of his favorite streamers was just one of the highlights of the weekend for Usie, who has never been to a tournament bigger than Friday Night Magic but said he follows the competitive scene voraciously from his home in Lafayette, Louisiana.
@@ -79,4 +79,4 @@ And so they did. Last week Usie and friends loaded up in his small truck and beg
 
 “I'm loving every minute of this,” he said. “I have a friend who has been on the competitive grind for a while, and as I've watched his success I wanted more and more to be able to do it myself. This tournament has been great and I'm having a blast.”
 
-![](http://media.wizards.com/2016/events/gpcol16/gpcol16_road-trip_wyatt-friends.jpg)
+![](https://i.ormos.uk/14/9c/149cd073bd9d824ac7d79a4fbae9427a43ef54ba2f0b7a55c92dcb936ff4f40c.jpg)

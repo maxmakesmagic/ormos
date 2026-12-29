@@ -67,13 +67,13 @@ Commander. One of the most popular *Magic* formats. We know you love Commander, 
 
 Whether you're a long-time Commander player or just picking up the format, *Commander Masters* has everything players love in one jam-packed set.
 
-![Commander Masters Key Art](https://media.wizards.com/2023/images/daily/8KAda22cWpB5.jpg)
+![Commander Masters Key Art](https://i.ormos.uk/db/d0/dbd09f18f4d077881917afa44bb8827496e7d6345292392d7b9c14944a6c93ca.jpg)
 
 ## *Commander Masters*Key Details
 
-![Commander Masters Set Logo](https://media.wizards.com/2023/images/daily/en_fSrgNuDuWWxN.png) 
+![Commander Masters Set Logo](https://i.ormos.uk/f9/20/f92053181d48aeee027f01193cc10b88ccdbf6be785ec03bf4de5a457cd426dd.png)
 
-![Commander Masters Set Symbol](https://media.wizards.com/2023/images/daily/en_bDaEFZ6r6hN8.png)
+![Commander Masters Set Symbol](https://i.ormos.uk/2a/2e/2a2e54936a6c30534f67f13ea4c0cf64489d47db1fd86e861423ff216acb75e6.png)
 
 *Commander Masters* 
 
@@ -81,7 +81,7 @@ Whether you're a long-time Commander player or just picking up the format, *Comm
 
 ## Preorder Now
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20230711000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/pE5bySDfY) 
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20230711000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/pE5bySDfY)
 
 ***Commander Masters* Set Code**: CMM
 
@@ -255,9 +255,9 @@ These stunning lands can be found in Set Boosters and Collector Boosters in trad
 
 ### Booster Fun Breakdown
 
-![Commander Masters Where to Find Foil Cards](https://media.wizards.com/2023/images/daily/en_MCtIhhkDvX.jpg)
+![Commander Masters Where to Find Foil Cards](https://i.ormos.uk/b4/f1/b4f1c0f288e0973257f4e38b1e0563c3bd91799e8db6c64f6a9c63b091c9a2ef.jpg)
 
-![Commander Masters Where to Find Booster Fun Cards](https://media.wizards.com/2023/images/daily/en_jXiQcdRsFc.jpg)
+![Commander Masters Where to Find Booster Fun Cards](https://i.ormos.uk/1e/b9/1eb94302f7054faa037ccbc4cdf01d2da07de6622b07f7802f84a787220f0b84.jpg)
 
 ## *Commander Masters* Product Overview
 
@@ -265,7 +265,7 @@ Here are all the places you can find these exciting cards and treatments:
 
 ### Set Boosters
 
-![Commander Masters Set Booster Display](https://media.wizards.com/2023/images/daily/en_t1UnJeGrSmzp.png)
+![Commander Masters Set Booster Display](https://i.ormos.uk/73/4c/734cfcbe0528d660e79aaacfd964cace5d11ef794e76c36c363a496c0019e140.png)
 
 *Commander Masters* Set Booster Display
 
@@ -300,11 +300,11 @@ Here are all the places you can find these exciting cards and treatments:
 
 *Commander Masters* Set Booster slots are a little unusual—the guaranteed legendary slots are similar to the guaranteed legendary slots in Draft Boosters, but the other drop rates and the number of legendary and nonlegendary rares and mythic rares are calibrated such that in Set Boosters, the overall rarity of any individual legendary rare or mythic rare is the same as any individual nonlegendary rare or mythic rare.
 
-![Commander Masters Set Booster Contents](https://media.wizards.com/2023/images/daily/en_WjuumMwJNT.jpg)
+![Commander Masters Set Booster Contents](https://i.ormos.uk/42/ef/42ef2d7684d99afcf3342e0702c8db8b97037bc6192e02c5154a8a81cbbb3ee6.jpg)
 
 ### Draft Boosters
 
-![Commander Masters Draft Booster Display](https://media.wizards.com/2023/images/daily/en_ktVTnfSSKrIM.png)
+![Commander Masters Draft Booster Display](https://i.ormos.uk/4a/18/4a18557bc62185d72cf2b72559e521a9e1addd90ceb27faf9e8a0d44255603d1.png)
 
 *Commander Masters* Draft Booster Display
 
@@ -320,11 +320,11 @@ Here are all the places you can find these exciting cards and treatments:
 
 In a *Commander Masters* Draft Booster, a traditional foil legendary rare or mythic rare drops at about the same frequency as a traditional foil nonlegendary rare or mythic rare. Non-foil legendary rares and mythic rares are about 15% less rare than their nonlegendary counterparts.
 
-![Commander Masters Draft Booster Contents](https://media.wizards.com/2023/images/daily/en_BadwOvZZlV.jpg)
+![Commander Masters Draft Booster Contents](https://i.ormos.uk/05/3c/053cf2521d3af6005ae7567f69e080591382413e7769fd353e2a0b77ce498553.jpg)
 
 ### Collector Boosters
 
-![Commander Masters Collector Booster Display](https://media.wizards.com/2023/images/daily/en_Mv2qPqwTVVBZ.png)
+![Commander Masters Collector Booster Display](https://i.ormos.uk/51/3b/513b848fe6a2c28745b45d2dd7890c4e7b9dd6302b8cafcf5b42d3a42a8cba75.png)
 
 *Commander Masters* Collector Booster Display
 
@@ -343,7 +343,7 @@ In a *Commander Masters* Draft Booster, a traditional foil legendary rare or myt
 *   1 Traditional foil or textured foil (in 4% of boosters) rare or mythic rare
 *   1 Traditional foil double-faced token
 
-![Commander Masters Collector Booster Contents](https://media.wizards.com/2023/images/daily/en_ANpLJhRUGW.jpg)
+![Commander Masters Collector Booster Contents](https://i.ormos.uk/67/44/6744937572ffb3f35f3c2fef3598a4626b72ca7a10211c853f535a9a746f61e5.jpg)
 
 ### Commander Decks
 
@@ -360,7 +360,7 @@ We're releasing four Commander decks alongside *Commander Masters*, each one foc
 *   10 Double-faced tokens
 *   A cardboard deck box and spindown life counter
 
-![Commander Masters Eldrazi Unbound (Colorless) Commander Deck](https://media.wizards.com/2023/images/daily/en_4buU6m4ePLDx1.png)
+![Commander Masters Eldrazi Unbound (Colorless) Commander Deck](https://i.ormos.uk/0c/e0/0ce0d2cfd969f81299f0fb8de2b1469ca362b4bcc7c4bd584935d6b959ea23c4.png)
 
 Eldrazi Unbound (Colorless)
 
@@ -376,7 +376,7 @@ Eldrazi Unbound (Colorless)
 
 **Extended-Art Zhulodok, Void Gorger**
 
-![Commander Masters Enduring Enchantments (White-Black-Green) Commander Deck](https://media.wizards.com/2023/images/daily/en_ufKlOnpjR2Z91.png)
+![Commander Masters Enduring Enchantments (White-Black-Green) Commander Deck](https://i.ormos.uk/7d/5a/7d5a55c3aa1bdd3face97fe036cfaae333a96ba28abf56a0eb4de95263736dd6.png)
 
 Enduring Enchantments (White-Black-Green)
 
@@ -392,7 +392,7 @@ Enduring Enchantments (White-Black-Green)
 
 **Extended-Art Anikthea, Hand of Erebos**
 
-![Commander Masters Planeswalker Party (White-Blue-Red) Commander Deck](https://media.wizards.com/2023/images/daily/en_rKJctoCmk2J61.png)
+![Commander Masters Planeswalker Party (White-Blue-Red) Commander Deck](https://i.ormos.uk/ab/15/ab15acdbca63b69a92e2fbc8640bf698fc21ff2909779a0eac1ceb6cb3aac613.png)
 
 Planeswalker Party (White-Blue-Red)
 
@@ -404,7 +404,7 @@ Planeswalker Party (White-Blue-Red)
 
 **Foil-Etched Display Commander Commodore Guff**
 
-![Commander Masters Sliver Swarm (White-Blue-Black-Red-Green) Commander Deck](https://media.wizards.com/2023/images/daily/en_fm7THfx5eeoZ1.png)
+![Commander Masters Sliver Swarm (White-Blue-Black-Red-Green) Commander Deck](https://i.ormos.uk/ea/27/ea27ebe23f3900058295e94ea5981b800e939414e520edfd2015f741cabd354b.png)
 
 Sliver Swarm (White-Blue-Black-Red-Green)
 

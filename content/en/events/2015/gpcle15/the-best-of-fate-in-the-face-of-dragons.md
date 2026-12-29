@@ -54,7 +54,7 @@ render_recovery: []
 ---
 With *Khans of Tarkir* making its Premier Play exit this weekend, all eyes on what *Fate Reforged* will carry forward into the introduction of *Dragons of Tarkir*. With three Grand Prix Top 8s under his belt in just the past few months, Pascal Maynard is eager to see a shift in the format.
 
-![](http://media.wizards.com/2015/events/gpcle15/gpcleveland-2015-d2-maynard-q.jpg)  
+![](https://i.ormos.uk/8e/36/8e36f0779d065ede5a2896aa099822883b4d0113664222349cf4fef7a35af9ae.jpg)\
 *Pascal Maynard had been on a Grand Prix tear, racking up three Top 8s in just the past few months.*
 
 What are his picks for the top commons from *Fate Reforged*. “Goblin Heel Cutter, Bathe in Dragonfire, and [Sandsteppe Outcast](https://web.archive.org/web/20150315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandsteppe+Outcast) – that’s probably the best one,” Maynard said. What makes them rank so high to Maynard, however, is based on what we know. “*Khans of Tarkir* makes these good. With Khans you want to be base blue, red, or white – those are the three best colors I think. [Sandsteppe Outcast](https://web.archive.org/web/20150315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandsteppe+Outcast) just works well most strategies – it’s a Warrior, it’s a flier, it’s two creatures – for all the same reasons Hordechief was so good in Khans.”
@@ -69,7 +69,7 @@ The situation changes when *Dragons of Tarkir* kicks on. “I’m very grateful 
 
 Another player we caught up with was number ten-ranked Sam Black, also fighting for a shot at Top 8 in Day 1.
 
-![](http://media.wizards.com/2015/events/gpcle15/gpcleveland-2015-d2-black-q.jpg)  
+![](https://i.ormos.uk/c6/eb/c6eb34db56185cceee490098b5bab272401fce342e2a15b7a53ee6d80c9df528.jpg)\
 *10th-ranked Sam Black shared similar thoughts to Maynard’s.*
 
 What are Black’s top commons from *Fate Reforged*? “Sandsteppe Outcast, Bathe in Dragonfire, and [Reach of Shadows](https://web.archive.org/web/20150315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reach+of+Shadows) – especially with the next set,” he said with a grin. “I want to kill Dragons. It seems pretty important.”

@@ -86,7 +86,7 @@ render_recovery:
 ---
 With the release of *Zendikar Rising* comes the debut of the Set Booster. Some of you may pick up one of these boosters and be totally at a loss. Open a pack without drafting it? Heresy! Well, lucky for you, we've gathered up some *Magic* minigames for you to play with your packs and a friend or two, and you can find these minigames in the Set Boosters themselves!
 
-![Set Booster](https://media.wizards.com/2020/images/daily/Set-Booster_image.png)
+![Set Booster](https://i.ormos.uk/fb/e3/fbe3545add010b77646ecbca17f01bd21b9ad43d3e9987dbcec210dcf5e38a07.png)
 
 # The Hackathon
 
@@ -96,7 +96,7 @@ Before we get into the games, I want to give a big thanks to the Hackathon team 
 
 ## Base Race
 
-![Base Race](https://media.wizards.com/2020/images/daily/Base-Race_card1.png)
+![Base Race](https://i.ormos.uk/a7/7a/a77abad6a5e3913c0c9e39d5910dfc76644bfb6c747c132d4a1ebf4b18fcd23e.png)
 
 *(Click to enlarge)*
 
@@ -106,7 +106,7 @@ The set up here was pretty tricky to work out. We landed on opening three packs 
 
 ## Booster Blitz
 
-![Booster Blitz](https://media.wizards.com/2020/images/daily/Booster-Blitz_card2.png)
+![Booster Blitz](https://i.ormos.uk/e4/99/e49993c66b819084a8ca374eba7b3957a040193cf82ecbc40ce951656d66ebad.png)
 
 *(Click to enlarge)*
 
@@ -120,7 +120,7 @@ Here's a few tips for making your piles and playing:
 
 ## Booster Sleuth
 
-![Booster Sleuth](https://media.wizards.com/2020/images/daily/Booster-Sleuth_card3.png)
+![Booster Sleuth](https://i.ormos.uk/ae/29/ae293847e145578ba8b900cdd640ce84fb754623edcb37ea4abca02031f2ed6b.png)
 
 *(Click to enlarge)*
 
@@ -134,13 +134,13 @@ Creating this game was a group effort. We wanted some sort of game that made you
 
 ## Roil Royale
 
-![Roil Royale](https://media.wizards.com/2020/images/daily/Roil-Royale_card4.png)
+![Roil Royale](https://i.ormos.uk/36/4e/364e584daf47660cc90256c4cc1c985f8dd674d58a493fba6fb593f5d915439d.png)
 
 *(Click to enlarge)*
 
 Roil Royale is the simplest game of the batch, relying almost entirely on chance. Inspired by the dangerous lands of Zendikar, one wrong choice can get you eliminated from the game. Although it works as a two-player game, I recommend as many players as you can get because the fun is in watching players get eliminated one by one. To add a bit of strategy, we added in the foil as a "peek" to help make those critical last decisions between victory and defeat.
 
-![alt text](https://media.wizards.com/2020/images/daily/Roil-Royale_Sarah.png)
+![alt text](https://i.ormos.uk/df/16/df168748dd1efb8c6801cc37aaaa096e874e1bbe0dee4072e5fe6c6b8dfa7d6f.png)
 
 *Sarah about to flip a card. . .*
 
@@ -148,7 +148,7 @@ The Roil Royale game began as a horror-themed, elimination-style game, thus the 
 
 ## Strictly Better
 
-![Strictly Better](https://media.wizards.com/2020/images/daily/Strictly-Better_card5.png)
+![Strictly Better](https://i.ormos.uk/1d/d6/1dd6dd6f83210be9dd8db81b21bd5cc003122871848e6f605dcd14ddba523bda.png)
 
 *(Click to enlarge)*
 

@@ -74,7 +74,7 @@ Through it all, he's [shared his journey with the rest of us](http://magic.tcgpl
 
 And it was a steady climb. For Braun-Duin, *Magic* success came gratingly, in fits and starts. Moderate success on the StarCityGames.com Open circuit. Rising to the top of the Open Series. Attacking the Grand Prix grind with fervor. Qualifying for the Pro Tour. Earning a regular spot on the Tour. Embarking on a worldwide odyssey to qualify for the 2016 World Championship via the Grand Prix Master slot given to the player with the most Pro Points earned from GPs. Surviving the Worlds draft. Advancing to the Top 4 of the tournament. Winning the whole thing and being crowned World Champion.
 
-![](http://media.wizards.com/2018/events/2018wc/BBD-2016wc-trophy.jpg)
+![](https://i.ormos.uk/3f/16/3f1604da284d9066114e42fe7d1bd7f0f6cb945690460bab86f9a1d0a5fc0ac3.jpg)
 
 It's an incredible resume, one that many great *Magic* players never match. And yet, it wasn't the myriad successes that ever resonated with Braun-Duin when he reflected on his life and career. Instead it was the failures. It wasn't winning Grand Prix Louisville in 2013 in his first Top 8 that he thought about when he sat down to draft, it was the doubt he could ever repeat the result. It wasn't achieving his dream of qualifying for the Pro Tour that stuck with him at the gym, it was wasting a good start to struggle to a mediocre finish. It wasn't succeeding in his yearlong quest to qualify for Worlds that stayed with him, it was the echoes of the people who said the way he qualified wasn't legitimate.
 
@@ -102,4 +102,4 @@ He rose to the top of the leaderboard and qualified for the 2018 World Champions
 
 "When I requalified for Worlds I was happy, but I wasn't jumping out of my chair," he explained. "As long as I'm putting work in and playing well and carry myself the right way, then at the end I'm not too worried about any one event. I don't have any specific goals at all—if I go 14-0 or 0-14 I'll be fine with that."
 
-![](http://media.wizards.com/2018/events/2018wc/2018wc-BBD.jpg)
+![](https://i.ormos.uk/16/85/16852254131cda75b9d8d392b4c97fc7c225f0562579905dedb971c062ea3f49.jpg)

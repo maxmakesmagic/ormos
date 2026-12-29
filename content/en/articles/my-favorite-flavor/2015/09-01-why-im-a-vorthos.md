@@ -90,7 +90,7 @@ Titania opened her mouth to protest, but she was cut off by a deep hooting sound
 
 Sidisi coughed. "Except Naga," Riku clarified.
 
-![](http://media.wizards.com/2015/images/daily/cardart_KTK_Sidisi-Brood-Tyrant.jpg)
+![](https://i.ormos.uk/8c/d5/8cd50993697ff75198f95cd57698bf86c0f9598467f5946bdb529f4b5d71e132.jpg)
 
 [Sidisi, Brood Tyrant](https://web.archive.org/web/20150901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sidisi%2C+Brood+Tyrant) | Art by [Karl Kopinski](https://web.archive.org/web/20150901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karl+Kopinski%22%5d)
 
@@ -120,7 +120,7 @@ The first few turns were relatively uneventful. Argus got off to a fast start, a
 
 "All right, here we go." Rakka Mar said, playing a Mobile Developer creature and attaching a Linux-Based Laptop to it. "My Energy Drinks give all of my creatures haste, and they all untap on each of your turns as well. I'm going to tap all three of my Developers and give each of them a Code counter."
 
-![](http://media.wizards.com/2015/images/daily/cardart_M12_Vampire-Outcasts.jpg)
+![](https://i.ormos.uk/d0/0a/d00a2c97ac802c413e5e75a5aa8071529dcc6fc5a714721c3e0c68d952aba2c6.jpg)
 
 [Vampire Outcasts](https://web.archive.org/web/20150901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Outcasts) | Art by [Clint Cearley](https://web.archive.org/web/20150901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Clint+Cearley%22%5d)
 
@@ -150,7 +150,7 @@ Sidisi sighed and paused for a moment, collecting her thoughts. "Okay, well, I d
 
 "Fantastic!" Argus said, slapping Riku on the back.
 
-![](http://media.wizards.com/2015/images/daily/cardart_THS_Artisans-Sorrow.jpg)
+![](https://i.ormos.uk/54/11/5411cd66a7e7ae2e0f5821df59a7e50e2b3716fd38139f7492196d774d002825.jpg)
 
 [Artisan's Sorrow](https://web.archive.org/web/20150901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artisan%27s+Sorrow) | Art by [Jung Park](https://web.archive.org/web/20150901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jung+Park%22%5d)
 

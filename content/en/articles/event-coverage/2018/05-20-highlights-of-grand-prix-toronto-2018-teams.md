@@ -61,7 +61,7 @@ Dominaria cards, both expected and unexpected, have cropped up in all three form
 
 Local players Morgan McLaughlin, Chris Harabas, and Lucas Siow started the tournament strong, finishing as the only undefeated team on Day 1. The three have been playing together a while, and often referred to themselves as “Team Lucas's Basement," after a group chat they have with other locals and Magic tournament practice in, one would assume, Lucas's basement.
 
-![](http://media.wizards.com/2018/events/gptor18-teams/gptor18-winners.jpg)
+![](https://i.ormos.uk/cf/03/cf032ad3ca1373a896fb07be722f210028852ce7c5fd78e0bc24a18bc9ddf11c.jpg)
 
 Though they picked up a few losses on Day 2, they never stopped leading the standings. In the Top 4, their task was a daunting one. First, they had to defeat Oliver Tiu, once Rookie of the Year and a Top 4 Worlds competitor, Oliver Tomajko, last year's US national champion, and Noah Walker, who has four GP Top 8s, the most recent in the Seattle Legacy GP.
 
@@ -87,7 +87,7 @@ A Standard Showdown, with Special Guest Corey BurkhartIn Legacy, “other” inc
 
 In Round 12, a showdown between Brad Nelson, who has a literally uncountable number of Standard GP Top 8 finishes, and Hall of Famer Paulo Vitor Damo Da Rosa prompted pro Corey Burkhart to try his hand at written coverage.
 
-![](http://media.wizards.com/2018/events/gptor18-teams/gptor18-triofeature.jpg)
+![](https://i.ormos.uk/2c/3e/2c3ec591175639f185201de7dd53cf5313b7d3b696fada0a9c40636abd76f5af.jpg)
 
 “Deep into day two at Grand Prix Toronto, we found two of the best teams in the field with their sights set on the top four. On one side sat Brad Nelson, Seth Manfield, and Brian Braun Duin, on the other, Paulo Vitor Damo Da Rosa, Ben Stark, and Eric Froelich. All of these names are no strangers to the Sunday stage and they're looking to add another notch to their resumes with a Top 4 this weekend.
 
@@ -174,7 +174,7 @@ In Standard, Karn can crew [Heart of Kiran](https://web.archive.org/web/20180520
 
 Zak Elsik, perhaps most well known for his win at GP Dallas-Fort Worth that catapulted Lantern Control to Modern prominence, played Karn in his Mono-Red Prison Legacy deck this weekend.
 
-![](http://media.wizards.com/2018/events/gptor18-teams/gptor18-teams_elsik.jpg)
+![](https://i.ormos.uk/4d/f4/4df4ef3bbecf835038e48432404573f2e703985bef5e40a15391ab5594b28182.jpg)
 
 “It defends itself with constructs, it beats with constructs, and it draws what feels like three cards a turn, because you see two plus your draw step, so you find the thing you need to close the game," Elsie said. “It has *six* loyalty! So, I like it for that reason."
 
@@ -568,8 +568,8 @@ There was Eduardo Sajgalik's Green-White Elves deck, which in addition to playin
 
 Uh oh, that's all I have time for, I have to take off before Garruk finds out I have her axe!
 
-![](http://media.wizards.com/2018/events/gptor18-teams/gptor18-teams_axe.jpg)
+![](https://i.ormos.uk/fc/40/fc40aab63d1b6460a17ff0442af32627efa2a87fe21aeed77f3f1d73469b38e5.jpg)
 
-![](http://media.wizards.com/2018/events/gptor18-teams/gptor18-teams_garruk.jpg)
+![](https://i.ormos.uk/36/66/36666328cfe6565c1983426f16452ec14c985ad8595e290753971265ab3b2645.jpg)
 
 Cosplay by [@erinsartstuff](https://twitter.com/Erinsartstuff).

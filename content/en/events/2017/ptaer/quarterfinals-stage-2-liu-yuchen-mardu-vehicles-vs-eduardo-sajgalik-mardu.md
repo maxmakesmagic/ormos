@@ -72,7 +72,7 @@ However, those draws kept him out of a potential first or second seed, which wou
 
 And like virtually everyone else in this Top 8, these two players drove their way to the top of the standings with Mardu Vehicles. Their decks have a few key differences—Sajgalik has four [Fatal Push](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatal+Push) (which were key in his Quarterfinals match against Martin Juza) whereas Liu has four [Shock](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock), for example—but they're essentially employing the same strategy: play under-costed creatures, crew up under-costed vehicles, and deal a ton of damage in big chunks.
 
-![](http://media.wizards.com/2017/events/ptaer/qf_liu_sagjalik.jpg)  
+![](https://i.ormos.uk/bb/55/bb55d94c6d5e00b1faeb7bc936dd371f06e411a8e9e84d15298e798328f42433.jpg)\
 *While Liu Yuchen and Eduardo Sajgalik both had great results to their resumes, neither had achieved the success that the game's top had reached. Today, that was very likely to change for one of them.*
 
 # The Games
@@ -87,7 +87,7 @@ Liu had two [Toolcraft Exemplar](https://web.archive.org/web/20170205000000/http
 
 The second game was a bloodbath in the other direction. Sajgarik ran [Toolcraft Exemplar](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toolcraft+Exemplar) into [Heart of Kiran](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran) into [Scrapheap Scrounger](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger) on the play. Liu was at 10 before he played his third land.
 
-![](http://media.wizards.com/2017/events/ptaer/qf_sajgalik2.jpg)  
+![](https://i.ormos.uk/c9/a0/c9a027a8cee1cde176e88a35ffed19257f5829cbb04a5b66b2265ae7dea45079.jpg)\
 *In his second Pro Tour Top 8, Sajgalik displayed a calmness and poise that were signs of a true veteran.*
 
 "Nice deck, nice games," Sajgalik mused while absolutely pummeling his opponent with a 4/4 flying, vigilant [Heart of Kiran](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Kiran) and a first striking [Toolcraft Exemplar](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toolcraft+Exemplar). Liu wasn't strictly dead on turn five, but he didn't need much prompting to concede after falling to 1 during just Sajgalik's fourth attack step.
@@ -108,7 +108,7 @@ The fourth game was just as weird. Neither player had a one-drop, and Liu even p
 
 In one fantastic play, Sajgalik had an opportunity to [Spell Queller](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Queller) away an [Unlicensed Disintegration](https://web.archive.org/web/20170205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unlicensed+Disintegration), but instead chose to let it resolve and use the Queller as a surprise blocker instead, taking out Mrs. Nalaar. He could have saved his creature and had the Queller, but instead chose to prioritize the surprise block over a creature that would likely die at some point anyway.
 
-![](http://media.wizards.com/2017/events/ptaer/qf_liu.jpg)  
+![](https://i.ormos.uk/11/ca/11ca979cb53aa0918d5ce7d3250f54e3a164ffbbe6f4fe4cc6ca69a7e2f73b32.jpg)\
 *Liu finally overcame the Pro Tour hurdle to remind the world that he is one of China's best.*
 
 This fourth game was playing out more like a midrange or control mirror with the occasional small creature thrown in.
@@ -125,7 +125,7 @@ It wasn't enough. Sajgalik had too many options and Liu too few.
 
 But I bet you know his name now.
 
-![](http://media.wizards.com/2017/events/ptaer/qf_sajgalik_handshake.jpg)  
+![](https://i.ormos.uk/8f/4e/8f4e37e972a3a586f9ef210dbc3ae41d10f6f18fab843df2e50295c06b3c07a9.jpg)\
 *The two displayed the utmost respect for one another with the end of the match, as Sajgalik advanced.*
 
 **Eduardo Sajgalik defeats Liu Yuchen 3-2 and advances to the semifinals!**

@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Long ago, in a fabled land far, far away called New York, players came together—no, they gathered—for the first-ever Pro Tour. At that first Pro Tour came many firsts: the first Pro Tour champion, the first time we'd meet a slew of future Hall of Famers, and the first of many Top 8s to come.
 
-![](http://media.wizards.com/2014/images/daily/mx2thumb_arc20141124.jpg)
+![](https://i.ormos.uk/95/a2/95a27c44973d2378dc725e0f3b88b1e8ba615965f43b644ee6c0b001f5ec34e1.jpg)
 
 Given that this is Top 8 Week, I thought we'd take a look at the first eight intrepid players to march to the top of the Pro Tour stage.
 

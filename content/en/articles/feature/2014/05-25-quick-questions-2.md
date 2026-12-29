@@ -63,7 +63,7 @@ render_recovery: []
 ---
 ### What is your color preference in *Theros* block Sealed?
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/duke_qh2.jpg)
+![](https://i.ormos.uk/68/4b/684b11ba6045f23f57b2cf55f8c56cc852cf609d6630a62056ebcad73dafbaa5.jpg)
 
 ***No. 1 Ranked Player Reid Duke**: "I would say black, with my second choice being white. White is probably the best color in Draft, but Sealed Deck is a little slower, so having access to the black and removal and card advantage is definitely my preference.”* 
 
@@ -71,10 +71,10 @@ render_recovery: []
 
 ***No. 2 Ranked Player Jeremy Dezani**: “In Sealed for sure it's green. It's deep and has a lot of good cards.”* 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/cifka_qh2.jpg)
+![](https://i.ormos.uk/35/ae/35aee3f6f2f9d9ed8e7c19fdfcd28c6cc05ea06f26c273618f0f0e73ef0cfb15.jpg)
 
 ***No. 3 Ranked Player Stanislav Cifka**: “I think green is the best color in general. It was before as well.”* 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/bruno_qh2.jpg)
+![](https://i.ormos.uk/29/86/2986bd9e00a070cbe65a8315a4ca6060bf2478c67afa9c6e509382e3a3482b94.jpg)
 
 ***2013 Magic Online Championship Competitor Bruno Diaz**: “I really enjoy blue. Blue is the best color since it has a lot of tricks and other things you can do.”*

@@ -111,7 +111,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 * * *
 
   
-![](http://media.wizards.com/2014/events/gppor14/turtenwald_jensen_duke.jpg)
+![](https://i.ormos.uk/99/ee/99ee8cf7203b44c42dfcb9b484e5b02678e40a4d2a6225266e985341906c56eb.jpg)
 
 # Owen Turtenwald
 
@@ -167,7 +167,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 * * *
 
   
-![](http://media.wizards.com/2014/events/gppor14/severson_weitz_skallerup.jpg)
+![](https://i.ormos.uk/92/cf/92cf2e9ebfe4e4c78d799ed0a92b5523a69841f1b940d0c60e6a0c76539f77d7.jpg)
 
 # Eric Severson
 
@@ -223,7 +223,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Grand 
 * * *
 
   
-![](http://media.wizards.com/2014/events/gppor14/katz_yu_painter.jpg)
+![](https://i.ormos.uk/8a/26/8a2635a1a3e3975953579c8187b9bb410c00d953e87165fdd42e416f7ffa32d9.jpg)
 
 # Matt Katz
 

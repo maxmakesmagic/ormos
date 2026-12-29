@@ -77,7 +77,7 @@ Jůza closed in on his last couple of cards. “I think white is the deepest col
 
 “Skilled Animator, let's see how skilled he really is!"
 
-![](http://media.wizards.com/2018/events/gpsac18/2018_GPSAC_MArtinJuzaSealed.JPG)
+![](https://i.ormos.uk/7a/0a/7a0a69ebb14029a59f99f23008a700a583a05b481d1dd097ef8bee811da4babb.jpg)
 
 <section class="archive-deck" data-deck id="martin_jza_wu__sealed_deck_gp_sacramento_">
 <h2>Martin Jůza WU – Sealed Deck GP Sacramento 2018</h2>

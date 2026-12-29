@@ -73,7 +73,7 @@ render_recovery: []
 
 ## Summer Sale Begins Tomorrow!
 
-![MTG Arena Summer Sale, August 1–15](https://media.wizards.com/2023/images/daily/spidrlco3ebl.jpg) 
+![MTG Arena Summer Sale, August 1–15](https://i.ormos.uk/46/1f/461f254f9e66d6a53c8edebbd3489057df8aa461bf0566c3555389fc57e7ac84.jpg)
 
 Summer in *MTG Arena* is hotter than lava this year with the Summer Sale bringing bundles and deals to melt the house down.
 
@@ -83,7 +83,7 @@ But don't wait too long, because this sale ends August 15.
 
 ## On Whiteboards, Naps, and Living Breakthrough
 
-![Living Breakthrough artwork by](https://media.wizards.com/2023/images/daily/1920x1080_living_breakthrough.jpg)
+![Living Breakthrough artwork by](https://i.ormos.uk/49/c8/49c8551b680bedba5f4f5b09801a563034c05fd583afc9230fd84aa9e9b64a32.jpg)
 
 Living Breakthrough | Art by [Nestor Ossandon Leal](https://web.archive.org/web/20230731000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Nestor%20Ossandon%20Leal%22])
 
@@ -97,13 +97,13 @@ A new month means another chance for you to quickly jump into the upper echelons
 
 This month's events feature the [Explorer format](https://web.archive.org/web/20230731000000/https://magic.wizards.com/formats/explorer)!
 
-[![Qualifier Play-In logo](https://media.wizards.com/2022/images/daily/logo_play-in_left.png)](https://www.magic.gg/events/qualifier-play-in) 
+[![Qualifier Play-In logo](https://i.ormos.uk/fe/06/fe06865a6b0f8abc4901daacd29b854c425b3756ef00e309595fe9480e72d012.png)](https://www.magic.gg/events/qualifier-play-in)
 
 **August 5, Best-of-One Qualifier Play-In**: Your first opportunity to earn an entry to the August Qualifier Weekend. Compete in Explorer matches, perform well, and get an invitation.
 
 **August 11, Best-of-Three Qualifier Play-In**: Another way to get into the competitive track. Compete in Explorer matches for a crack at claiming an invitation to the Qualifier Weekend that happens this same weekend!
 
-[![Qualifier Weekend logo](https://media.wizards.com/2022/images/daily/logo_qw_400.png)](https://magic.gg/events/qualifier-weekend) 
+[![Qualifier Weekend logo](https://i.ormos.uk/6a/c8/6ac8a2c3beb64ff999c4201c61455b303d411e6058ec3c67809615435aa97490.png)](https://magic.gg/events/qualifier-weekend)
 
 **August 12, Qualifier Weekend**: The main event this August, you'll need an invitation to take part in this two-day competition in the Explorer format. Top players can earn invitations to join the very select club of [Arena Championship 4 invitees](https://magic.gg/standings/arena-championship-4) and a Pro Tour invitation.
 
@@ -117,7 +117,7 @@ It all begins this Saturday, August 5!
 
 ## What Is Rotation and Renewal?
 
-![Graphical representation of sets that will be rotating in Standard and Alchemy](https://media.wizards.com/2023/images/daily/67ljephudutr.jpg) 
+![Graphical representation of sets that will be rotating in Standard and Alchemy](https://i.ormos.uk/71/bf/71bf06100128ca7c60c2344ee86bff0094223ce85719146bfd13ff29ac16c99e.jpg)
 
  [*Wilds of Eldraine* arrives September 8](https://web.archive.org/web/20230731000000/https://magic.wizards.com/products/wilds-of-eldraine), and with it comes the yearly set rotation where older sets move out of the Standard format to make room new sets.
 
@@ -194,9 +194,9 @@ The July 2023 Ranked Season begins June 30 at 12:05 p.m. PT and ends on July 31 
 *   Diamond Reward: 4 *The Lord of the Rings: Tales of Middle-earth* packs + 1,000 gold + Shadow Summoning card style + Press the Enemy card style
 *   Mythic Reward: 5 *The Lord of the Rings: Tales of Middle-earth* packs + 1,000 gold + Shadow Summoning card style + Press the Enemy card style
 
-![Shadow Summoning card style](https://media.wizards.com/2023/images/daily/cardstyle_84918_ShadowSummoning.png) 
+![Shadow Summoning card style](https://i.ormos.uk/97/4a/974a4378a628be8112117857a82e9552adee80d1b7bc54ae81e4b598d04d1fec.png)
 
-![Press the Enemy card style](https://media.wizards.com/2023/images/daily/cardstyle_84757_PressTheEnemy.png) 
+![Press the Enemy card style](https://i.ormos.uk/78/e5/78e5671a6fc8ec1ebb7b7bbbddae524a707ee9bf7964829ccab98d85efd0feea.png)
 
 ## August 2023 Ranked Season
 
@@ -209,9 +209,9 @@ The August 2023 Ranked Season begins July 31 at 12:05 p.m. PT and ends on August
 *   Diamond Reward: 4 *The Lord of the Rings: Tales of Middle-earth* packs + 1,000 gold + Reprieve card style + Display of Power card style
 *   Mythic Reward: 5 *The Lord of the Rings: Tales of Middle-earth* packs + 1,000 gold + Reprieve card style + Display of Power card style
 
-![Reprieve card style](https://media.wizards.com/2023/images/daily/cardstyle_84718_reprieve.png) 
+![Reprieve card style](https://i.ormos.uk/d2/f7/d2f73ef2f1ceba083e946508bcf9bea1bc211dac2b2a0b8dee4881cf544175fb.png)
 
-![Display of Power card style](https://media.wizards.com/2023/images/daily/cardstyle_84811_displayofpower.png) 
+![Display of Power card style](https://i.ormos.uk/5d/b8/5db8e32fed1de374a934aa8bafd24d8aa38dd8b595249d742d94fd0b0862e1f2.png)
 
 * * *
 

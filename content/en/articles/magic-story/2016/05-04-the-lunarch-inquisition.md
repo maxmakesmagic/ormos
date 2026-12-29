@@ -118,7 +118,7 @@ Odric finally managed to squeeze past her and enter his office. "They're not my 
 
 "It has to stop," she said again.
 
-![xx](http://media.wizards.com/2016/images/daily/cardart_PRM_Thalia-Guardian-of-Thraben.jpg)
+![xx](https://i.ormos.uk/77/11/77113cecb914e602907e442b05990ba7744696a4b93c7fb1276da0c326bf0506.jpg)
 
 [Thalia, Guardian of Thraben](https://web.archive.org/web/20160504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Guardian+of+Thraben) | Art by [Steve Argyle](https://web.archive.org/web/20160504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Steve%20Argyle%22%5d)
 
@@ -168,7 +168,7 @@ He turned and gave her a gentle smile. They had had the same conversation before
 
 "But they will be back—they will all be back. They can't be destroyed—that's why the Helvault existed in the first place. And I let her destroy it."
 
-![xx](http://media.wizards.com/2016/images/daily/storyart_AVR_Opening-the-Helvault.jpg)
+![xx](https://i.ormos.uk/a5/a7/a5a735dcaefce234caae0b875e26d7c0cc16a1c6e534f8aa7926cc3eee0d875f.jpg)
 
 Art by [Todd Lockwood](https://web.archive.org/web/20160504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Todd%20Lockwood%22%5d)
 
@@ -214,7 +214,7 @@ Grete held the reins of the horse as Thalia mounted, avoiding her eyes as she ha
 
 "How can you be so certain you're right?"
 
-![xx](http://media.wizards.com/2016/images/daily/cardart_Strength-of-Arms.jpg)
+![xx](https://i.ormos.uk/ad/f2/adf2d6c3b01daee29556174659f0a9d1815ed9a6fa3d2991b72d45038b7caafa.jpg)
 
 [Strength of Arms](https://web.archive.org/web/20160504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strength+of+Arms) | Art by [John Stanko](https://web.archive.org/web/20160504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22John+Stanko%22%5d)
 
@@ -236,7 +236,7 @@ Weeks later, Odric still heard Thalia's voice when some too-eager cathar stood b
 
 Some of them were clearly as uncomfortable as he was. But some of them leaned forward, eyes bulging wide, eager smiles tweaking the corners of their mouths as if hungry for the lurid details. *Was Thalia right?* he wondered. *Have we all become monsters?*
 
-![xx](http://media.wizards.com/2016/images/daily/cardart_SOI_Hope-Against-Hope.jpg)
+![xx](https://i.ormos.uk/2a/6a/2a6a14a861861f43a04f6d3b9324c68ca297bb6a990ba94a35aff72766a9733a.jpg)
 
 [Hope Against Hope](https://web.archive.org/web/20160504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hope+Against+Hope) | Art by [David Seguin](https://web.archive.org/web/20160504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22David%20Seguin%22%5d)
 
@@ -266,7 +266,7 @@ Jerren laughed. He *laughed*. Other members of the council began shouting their 
 
 Now it was Thalia's turn to smile. She had been given the chance to present her case, which was all she could have asked. She turned as she spoke, including the entire council in her address—though she did not meet Odric's gaze. "Three days ago," she said, "I led a small party of cathars through the forest of Wittal parish, near the ruins of Estwald. We sought the lair of a notorious witch who had brought curses upon several of the villages in the parish. At last, we came upon hoof prints in the soft earth."
 
-![xx](http://media.wizards.com/2016/images/daily/cardart_SOI_Thalias-Lieutenant.jpg)
+![xx](https://i.ormos.uk/99/3f/993feba79da5d0ecf13216b3385557a07a0af1bab57e9cb148747b90049f2541.jpg)
 
 [Thalia's Lieutenant](https://web.archive.org/web/20160504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%27s+Lieutenant) | Art by [Johannes Voss](https://web.archive.org/web/20160504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Johannes%20Voss%22%5d)
 
@@ -334,7 +334,7 @@ They walked up the stairs together. Grete met them at the top, carrying Thalia's
 
 "Should be ready by the time we reach the stable," Grete said.
 
-![xx](http://media.wizards.com/2016/images/daily/cardart_M13_Crusader-of-Odric.jpg)
+![xx](https://i.ormos.uk/85/96/8596c4e69e3f89590452f57dc34ea797d524d7142a122c713817ce717af3a843.jpg)
 
 [Crusader of Odric](https://web.archive.org/web/20160504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crusader+of+Odric) | Art by [Michael Komarck](https://web.archive.org/web/20160504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Michael%20Komarck%22%5d)
 
@@ -374,7 +374,7 @@ Dougan was back, rushing at him with his sword overhead. Odric shook his head—
 
 Perhaps Dougan had forgotten it as well, for his eyes went wide and he fumbled with his sword again as a hand went to the blossoming red stain beneath his ribs.
 
-![xx](http://media.wizards.com/2016/images/daily/cardart_SOI_Odric-Lunarch-Marshal.jpg)
+![xx](https://i.ormos.uk/21/3f/213fe94fa5aba8f5a2204e5431c827dfa584e12aecfaa5041f872e5ceda4b3c4.jpg)
 
 [Odric, Lunarch Marshal](https://web.archive.org/web/20160504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Odric%2C+Lunarch+Marshal) | Art by [Chase Stone](https://web.archive.org/web/20160504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Chase%20Stone%22%5d)
 
@@ -432,7 +432,7 @@ Thalia laid her hand on Grete's shoulder. "Are you ready to fight?"
 
 Grete fell to her knees, but her eyes remained fixed on Thalia's face. "Wherever you lead."
 
-![xx](http://media.wizards.com/2016/images/daily/cardart_SOI_Invocation-of-Saint-Traft.jpg)
+![xx](https://i.ormos.uk/87/89/8789dc26bcd0c9984fc9bc220478a96018d964b35aebbc5448dacb36488762e4.jpg)
 
 [Invocation of Saint Traft](https://web.archive.org/web/20160504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invocation+of+Saint+Traft) | Art by [Igor Kieryluk](https://web.archive.org/web/20160504000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Igor%20Kieryluk%22%5d)
 

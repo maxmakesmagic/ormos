@@ -103,7 +103,7 @@ Just after the States / Provincials we got our first look at one of the rising s
 In case you missed it last time, here is the short video I did with Nick at New York States:
 
   
-![](http://media.wizards.com/images/magic/daily/twtw/twtw101_nicPic.jpg)
+![](https://i.ormos.uk/01/d1/01d1c45d8e9d80ec268a89100af3c2f0ddae564149969e809d7ccf3790144c4a.jpg)
 
 Now, at the time I interviewed Nick, I didn't know that he was going to go on the meteoric run that he is right now riding. He was just a player who had beaten me fair and square in the Swiss and made the Top 8.
 
@@ -221,7 +221,7 @@ I have been quite impressed by Nick's run, and have tried to figure out how anyo
 
 Then I realized it: He not only always plays [Preordain](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain), he plays [Preordain](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain) way better than the rest of us do!
 
-![](http://media.wizards.com/images/magic/daily/td/td115_preordain.jpg)  
+![](https://i.ormos.uk/d7/ca/d7cae31d926073ed01a088b20cf23278da300cecb16b2946f28b02235f95061f.jpg)
 
 Nick shared an article on how to play blue spells on TCGPlayer.com last week, which was one of the best theory articles I have read in forever. But in particular I was impressed with how he plays [Preordain](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain).
 
@@ -232,7 +232,7 @@ Most people I know snap-keep land light hands that simply have [Preordain](https
 Anyway, if you want to read the whole thing, I felt like it was worth drawing attention to:  
 [Casting Blue Spells](http://magic.tcgplayer.com/db/article.asp?ID=9237) (TCGPlayer.com).
 
-![](http://media.wizards.com/images/magic/daily/td/td115_chart1.jpg)  
+![](https://i.ormos.uk/55/61/556132d68fbc2540a3ac29df36d8d57321161fb00288a01a296a1aaee7b1c8cc.jpg)
 
 **Blue-Red-Green Control Variants**
 
@@ -318,7 +318,7 @@ An update on the dominant deck from Block Constructed, this archetype mixes ince
 
 Daniel Jordan won the StarCityGames.com Open Series tournament.
 
-![](http://media.wizards.com/images/magic/daily/td/td115_3Cards1.jpg)  
+![](https://i.ormos.uk/9d/0c/9d0c402148d22d951699075b65ba0c9fe1252c9302755d0859b366c1fca6fda8.jpg)
 
 His deck main lines the Block Constructed three-card tag team of [Lotus Cobra](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra), [Oracle of Mul Daya](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oracle+of+Mul+Daya), and [Jace, the Mind Sculptor](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor). [Oracle of Mul Daya](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oracle+of+Mul+Daya) is a savage combo with either of the other two cards (massive mana with [Lotus Cobra](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra); relentless card advantage and mana acceleration with [Jace, the Mind Sculptor](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor)) ... Obviously all three together for more than a turn or two will generally set up an insurmountable positional advantage.
 
@@ -558,7 +558,7 @@ Finally, Alex Hon played a [Destructive Force](https://web.archive.org/web/20101
 
 This deck ramps up to seven mana for [Destructive Force](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Destructive+Force), and wins with 6-toughness Titans aplenty, which conveniently live through [Destructive Force](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Destructive+Force).
 
-![](http://media.wizards.com/images/magic/daily/td/td115_destructive.jpg)  
+![](https://i.ormos.uk/4e/60/4e60ad16a747588fb1b71551081dd020e71fd240f47dc9435cb5f190a3496b92.jpg)
 
 Here we see even more [Frost Titan](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Titan) action. [Frost Titan](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Titan) being a superb post-[Destructive Force](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Destructive+Force) threat (you can keep whatever minuscule mana the opponent has locked down). The one thing that I found puzzling while looking at all these Blue-Green-Red decks is that of the four, Hon's is the only one with even one [Primeval Titan](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan)! 
 
@@ -648,7 +648,7 @@ Christopher Cannon played a mono-red Goblins beatdown deck.
 
 This deck hybridizes the disparate camps of metalcraft and Goblins tribal/linear. The deck puts together combinations like [Goblin Bushwhacker](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Bushwhacker) + [Devastating Summons](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devastating+Summons) and [Goblin Cheiftain](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Cheiftain) + everything else.
 
-![](http://media.wizards.com/images/magic/daily/td/td115_rebirth.jpg)  
+![](https://i.ormos.uk/7f/c6/7fc633c8f401eb914b2e3b2e964320b4d1100e64fa686f7e50bb4afaa915b510.jpg)
 
 All these seemingly disparate elements are glued together by a little spell by the name of [Kuldotha Rebirth](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kuldotha+Rebirth). [Kuldotha Rebirth](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kuldotha+Rebirth) works brilliantly with both the Bushwhacker and Chieftain haste elements of the deck. All the artifacts that fuel the Rebirth link arms and power up the metalcraft parts of the deck. 
 
@@ -742,7 +742,7 @@ Many of the rest of the artifacts are essentially interchangeable ([Trusty Mache
 
 We've seen all different kinds of [Fauna Shaman](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fauna+Shaman) color combinations since the little two-drop appeared in ***Magic** 2011*. The most common have been Naya- and Bant-partitioned decks designed to re-buy [Vengevine](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine)s with [Bloodbraid Elf](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) or [Ranger of Eos](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ranger+of+Eos).
 
-![](http://media.wizards.com/images/magic/daily/td/td115_fauna.jpg)  
+![](https://i.ormos.uk/f3/f1/f3f15a63257b4c251fbbd0e75022fb25dc3aeb6e9dd62071530d2d99adb40799.jpg)
 
 But now those creatures have left Standard, and with them, the free ride to free [Vengevine](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine)s.
 
@@ -821,7 +821,7 @@ As with nearly all the decks in this Top 8, most games will probably be closed b
 
 Rounding out this Top 8 is a [Pyromancer Ascension](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension) combination deck.
 
-![](http://media.wizards.com/images/magic/daily/td/td115_pyro.jpg)  
+![](https://i.ormos.uk/29/5e/295e798486307b573473a6267b410f670e8e04a72b188fb21d0f4283d13d1981.jpg)
 
 The fundamental deck is not so dissimilar from the superb combination deck pioneered by Jake Van Lunen over the summer, though a deck leading up to this list has recently been discussed by Patrick Chapin. The exit of ***Magic** 2010* took with it two important cards: [Time Warp](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Warp) and [Ponder](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder). Of the two, [Time Warp](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Warp) is the more glaring exit. After all, most games decided in favor of [Pyromancer Ascension](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension) over the summer featured a seemingly limitless stack of [Time Warp](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Warp)s powered by [Pyromancer Ascension](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension) and [Call to Mind](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+to+Mind). But today, with no [Time Warp](https://web.archive.org/web/20101104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Warp)s, the deck has to play a much blunter game.
 

@@ -92,7 +92,7 @@ Here's a framework for what a well-balanced draft deck might look like in a trip
 
 Your creatures' mana curve should look something like this:
 
-![](http://media.wizards.com/2015/images/daily/LO_20150202_bargraph.png)
+![](https://i.ormos.uk/09/7a/097adb33f492318cc012aaf63ec86128ae7e4c207b4f2d22755acbd792e824ea.png)
 
 The specifics of *Khans of Tarkir* cause a small glut at the three-drop slot because of morphs. (Note that I've counted a creature like [Snowhorn Rider](https://web.archive.org/web/20150203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snowhorn+Rider) as a "morph" in the three-drop slot.) There's also less need to play with expensive non-delve creatures because you can spend your later turns turning morphs face up or outlasting your other creatures instead.
 

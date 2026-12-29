@@ -72,7 +72,7 @@ Nahiri studied the rising Skyclave before her where it floated vast, imposing, a
 
 She stood on one of the impossible precipices of Akoum, a jutting of rock extended like a long, gravity-defying finger. A lava field was spread out before her feet, and the hot air carried the scent of molten metal. Ancient kor strongholds like this one had begun appearing all over Zendikar in the aftermath of the war with the Eldrazi. Suddenly, these grand, crumbling structures were revealing themselves after being lost for centuries. As they rose, so did the secrets they carried within.
 
-![Mountain](https://media.wizards.com/2020/images/daily/5eXJNGy90g.jpg)
+![Mountain](https://i.ormos.uk/02/eb/02ebcc6c5ac773378d295a4e99614e8b0895585f1765f83b62b06d0ff43b3171.jpg)
 
 Mountain | Art by: [Chase Stone](https://web.archive.org/web/20200902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chase%20Stone%22%5D)
 
@@ -172,7 +172,7 @@ They climbed in silence with Nahiri swallowing down her growing guilt with every
 
 She had neglected her home for too long.
 
-![Nissa of Shadowed Boughs](https://media.wizards.com/2020/images/daily/DXOhvLzMs4.jpg)
+![Nissa of Shadowed Boughs](https://i.ormos.uk/cb/3b/cb3b7dcdb6a9f6044c9e35f4d84f30463cffa9e1b7479ad239d8edaa7eba125c.jpg)
 
 Nissa of Shadowed Boughs | Art by: [Yongjae Choi](https://web.archive.org/web/20200902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Yongjae%20Choi%22%5D)
 
@@ -386,7 +386,7 @@ Nissa smiled. Maybe they *were* going to heal this plane. Together. "True. Let's
 
 * * *
 
-![Inscription of Insight](https://media.wizards.com/2020/images/daily/xnBCGf5b5u.jpg)
+![Inscription of Insight](https://i.ormos.uk/46/54/465469292fe5a3d2b5d1b26719320706e7051494e30d8927dfea13da42c2aba8.jpg)
 
 Inscription of Insight | Art by: [Zoltan Boros](https://web.archive.org/web/20200902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Zoltan%20Boros%22%5D)
 
@@ -498,7 +498,7 @@ So, Nissa planeswalked away.
 
 * * *
 
-![Jace, Mirror Mage](https://media.wizards.com/2020/images/daily/zudibkKN4t.jpg)
+![Jace, Mirror Mage](https://i.ormos.uk/1a/53/1a535209fa9bd1afa47bc3f47165253229ba7c271610694f8a6511304e8a7919.jpg)
 
 Jace, Mirror Mage | Art by: [Tyler Jacobson](https://web.archive.org/web/20200902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Tyler%20Jacobson%22%5D)
 

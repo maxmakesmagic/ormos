@@ -329,7 +329,7 @@ Rivaz is a brave and dutiful Viashino who lives among the dragons of Jamuraa. Ce
 
 ## RONA, SHEOLDRED'S FAITHFUL
 
-![Rona, Sheoldred's Faithful](https://media.wizards.com/2022/dmu/en_MYFjQyZOBK.png)![Rona, Sheoldred's Faithful showcase stained glass](https://media.wizards.com/2022/dmu/en_h5OmFFmBH8.png)![Rona, Sheoldred's Faithful textured-foil showcase stained glass](https://media.wizards.com/2022/dmu/en_zufH10udPL.pngg)
+![Rona, Sheoldred's Faithful](https://media.wizards.com/2022/dmu/en_MYFjQyZOBK.png)![Rona, Sheoldred's Faithful showcase stained glass](https://media.wizards.com/2022/dmu/en_h5OmFFmBH8.png)![Rona, Sheoldred's Faithful textured-foil showcase stained glass](https://i.ormos.uk/f6/60/f660a5ee5334e6d4e3dc274e22a56daeb81497e793250ff0436d366b7c500be7.png)
 
 Unsatisfied with her training in the Tolarian academies, the mage Rona sought out forbidden lore, eventually becoming a devotee of the ancient Phyrexian demon Gix. As an acolyte of Gix, Rona led a series of clandestine excavations deep in the Caves of Koilos, searching for buried Phyrexian technology—and discovered the charred, but still living, form of the Phyrexian praetor Sheoldred. For months now, Rona has worked as Sheoldred's tireless servant, preparing the way for a new invasion of Dominaria.
 

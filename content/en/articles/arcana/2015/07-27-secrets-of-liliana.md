@@ -76,7 +76,7 @@ Here we go:
 > 9.   What was the name of the forest that Liliana grew up in on Dominaria?
 > 10.  What is the name of the four demons with whom Liliana made her pact?
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Demonic-Pact.jpg)
+![](https://i.ormos.uk/ca/cc/caccaf66eb0b58d3934ef3692bf118b4e9bf2c1aa05ff94ff12bb977f70fe603.jpg)
 
 [Demonic Pact](https://web.archive.org/web/20150727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Pact) | Art by [Aleksi Briclot](https://web.archive.org/web/20150727000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Aleksi%20Briclot%22%5d)
 

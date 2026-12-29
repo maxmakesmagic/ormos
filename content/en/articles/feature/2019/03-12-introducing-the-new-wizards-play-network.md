@@ -95,7 +95,7 @@ To help us get there, we're introducing a new WPN—one that scales to serve eve
 
 Welcome to the new Wizards Play Network.
 
-![](https://media.wizards.com/2019/images/daily/VuA7SJGqlk.png)
+![](https://i.ormos.uk/68/29/6829ab1d9e48f1baf8302ade585842e914bbb914fc3e22687d2ae97de87bf93c.png)
 
 ## Out: Levels – In: Scaling Support, WPN Premium
 
@@ -107,7 +107,7 @@ Remember that 100-player FNM? They're going to get promos in a volume capable of
 
 Second, we're proud to introduce **WPN Premium**.
 
-![](https://media.wizards.com/2019/images/daily/UnBS1YxN67.png)
+![](https://i.ormos.uk/8f/29/8f29453c84cd73a3125dd607b37a25faf1c54ef43dc768223b65a61884aa0333.png)
 
 As in-store *Magic* grew to new heights over the last decade, a new class of game store emerged—the bar-raisers, the benchmark-setters, the standard-bearers. That's WPN Premium.
 

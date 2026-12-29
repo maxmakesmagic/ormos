@@ -108,7 +108,7 @@ render_recovery:
 
 Out of all the many questions I'm asked, this is one of the most popular. And for good reason: deck building can be a daunting process! How are you supposed to choose what goes into your deck out of all the cards you own? It can be baffling.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc255_mindrot.jpg) 
+![](https://i.ormos.uk/b6/40/b640b87590816b6589cc42245837fae5c63ac66fa1273207984cec528c2cb2e8.jpg)
 
   
 
@@ -134,7 +134,7 @@ There is a line between a compilation of cards and a deck, and you always want t
 
 Imagine a greatest-hits album. Only, instead of a specific band like The Beatles or a genre like "90s Rock," or even a contemporary series like "Now! 786," this is something much more far-reaching. This is Greatest Hits: All of Music Ever.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc255_horriblealbumcover.jpg)
+![](https://i.ormos.uk/7c/cb/7ccb2eb5eda0a9ad528ff8ff24861fb1c8a60f23b0a9b5bcc06de0349fa3fce0.jpg)
 
 Music is pretty awesome, so you pick up the album. (Digitally, of course.) After all, if you like music, won't the greatest hits of all music ever be just up your alley?
 
@@ -172,7 +172,7 @@ For contrast, here are some examples of things that aren't helpful mission state
 >   
 >  "I am a walrus."
 
-![](http://media.wizards.com/images/magic/daily/rc/rc255_walrus.jpg) 
+![](https://i.ormos.uk/3f/42/3f429d23237b0c24bc07d60d17bb1c16e27d5683d63616513aa31ce0edfdf8cb.jpg)
 
   
 
@@ -220,7 +220,7 @@ Then—**and this is an important, often-missed part of mana curves:** pull all 
 
 Once that's all done, you should have something that looks like this:
 
-[![](http://media.wizards.com/images/magic/daily/rc/rc255_goodcurve_small.jpg)  
+[![](https://i.ormos.uk/6b/3e/6b3e7cb1263e235dc0abec8f38c6dc82bac7fbf656af04e0ab279d4f830a86f7.jpg)\
 Click to enlarge](https://i.ormos.uk/b5/5d/b55d8ab60c3b59200c40440935ee56e4262314c978f421e25cb533d5b738355c.jpg)
 
   
@@ -228,7 +228,7 @@ Click to enlarge](https://i.ormos.uk/b5/5d/b55d8ab60c3b59200c40440935ee56e426231
 
 Now that it's all laid out, you should see if there are any mana gluts. For example, naturally there are plenty of exciting, more-expensive-to-cast cards in **Magic** that cost higher amounts of mana, so it's tempting to fill your deck up on those—but that means you'll often be stuck with scads of those stuck in your hand. Here's an example of a bad mana curve: 
 
-[![](http://media.wizards.com/images/magic/daily/rc/rc255_badcurve_small.jpg)  
+[![](https://i.ormos.uk/c9/6e/c96e6db09ab8be8bf396881cf782432cdb9e721abf9cec397067fc7f4cb17509.jpg)\
 Click to enlarge](https://i.ormos.uk/10/3b/103b324c33577b27a6216dfbf3de45e2a425b97a4c2565c6a19c12ef801f113e.jpg)
 
   
@@ -324,9 +324,9 @@ Gavin
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Top.jpg) 
+![](https://i.ormos.uk/63/32/63329f40b4ec9bc443762265e8ab19a9a9a3f334663ee7949b9d47d704fc8085.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_LeftOfButton01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Button01_Static.jpg)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) ![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_RightOfButton01.jpg) ![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Middle.jpg) ![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_LeftOfButton02.jpg) [![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Button02_Static.jpg)](https://web.archive.org/web/20140510030402/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/magic2014coreset) 
+![](https://i.ormos.uk/e2/67/e267cb4309b67523d26136c040a9c84772ddbc7efc2bcccaef163f5263a76ac5.jpg) [![](https://i.ormos.uk/af/74/af742e3e2559ac24cfd5c31a4919e2dd979d4529b9eedfba7ef28cdeac761d25.jpg)](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) ![](https://i.ormos.uk/0e/60/0e600f68496088b48ff98cee8bbe8823927afca66d04f7614342c80d3a1781d4.jpg) ![](https://i.ormos.uk/bb/40/bb40de021b6748aabcd277f4ac997bb999e81525fe569cde1abceeef2ea11960.jpg) ![](https://i.ormos.uk/1c/ba/1cbab1691336e5bc3382524715316a5963c77b920940cc0475783b9c1c16afc3.jpg) [![](https://i.ormos.uk/08/f6/08f6e62c26c24d5bf4a78c0d7e8f7c8bdab40137bde5f836905ebc6d85345ecc.jpg)](https://web.archive.org/web/20140510030402/http://www.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/magic2014coreset)
 
   
   
@@ -334,7 +334,7 @@ Gavin
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/dimir_02.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/62/c9/62c9af2ba581b4594537f09aff8562993e9cbef1017b282e20d1f630e7ee2399.jpg)
 
  
 

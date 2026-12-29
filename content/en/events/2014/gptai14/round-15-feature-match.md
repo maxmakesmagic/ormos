@@ -98,7 +98,7 @@ Huang did the math for him, informing him that he had a potential of 17 damage i
 
 That didn't stop Kuo from trying though. He attacked for 6, and flung [Lava Axe](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Axe) at Huang, reducing him to 12, leaving just a token back to block. Huang showed him [Forge Devil](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forge+Devil) and Kuo could only extend his hand.
 
-![](http://media.wizards.com/2014/events/gptai14/Kuo.JPG)
+![](https://i.ormos.uk/63/3a/633a2f96fdb532a1aaebeafa5a5189a19f8d270f780c1067f66b4c2a3eaa951f.jpg)
 
 *Kuo tries to race [Spectra Ward](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectra+Ward) to no avail, largely thanks to Huang's [Congregate](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Congregate).* 
 

@@ -62,7 +62,7 @@ Hall of Famer Raphaël Lévy had a similar experience. "There's a big community 
 
 *Kaladesh* Limited is very different from last year's Limited formats, *Shadows over Innistrad* and *Eldritch Moon*. In those, it was important to have synergy. In *Kaladesh*, synergy is not as important. There are small synergies present, but many players felt that in this format, a good curve and combat tricks are more important than a highly synergistic deck.
 
-![](http://media.wizards.com/2016/events/ptkld/levy_draft.jpg)  
+![](https://i.ormos.uk/c5/1c/c51c417a30810485a420583f602b5501a3120bd6b40fa76d0f2d1a3a71e4eeb4.jpg)\
 *Raphaël Lévy's 6-0 draft record at this Pro Tour came with the understanding of how important a good curve and combat tricks were in this format.*
 
 "Combat tricks are like removal in this format," explained Lévy. "My most important card was [Rush of Vitality](https://web.archive.org/web/20161015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rush+of+Vitality)." Lévy drafted black in both of his drafts this weekend, and both decks contained a copy of Rush. "It doesn't look very good, but it does everything. It kills a guy, saves a guy, gains you life, helps you race. You don't need removal if you have Rush." Lévy was also a strong advocate for [Ornamental Courage](https://web.archive.org/web/20161015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornamental+Courage). "One-mana combat tricks are strong in this format. This one's impossible to play around."
@@ -81,7 +81,7 @@ Martin Jůza was another undefeated player who wanted to avoid drafting blue. "I
 
 Blue was not a universally hated color, however. Matthew Nass preferred to draft blue over any other color. "I don't like the [Wind Drake](https://web.archive.org/web/20161015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Drake) and [Long-Finned Skywhale](https://web.archive.org/web/20161015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Long-Finned+Skywhale) plan," he said. "You don't want to be doing that in blue. It's so bad. You're looking for a control deck, green-blue ideally. I try to avoid blue-red because I think red is the worst color."
 
-![](http://media.wizards.com/2016/events/ptkld/nass_draft.jpg)  
+![](https://i.ormos.uk/a4/5e/a45e6dfaa1f8d0883c1bab1aaef93e7850ade380bb7191ff3273391b2dab9da3.jpg)\
 *Nass also found success with a 6-0 draft record this weekend, showcasing an understanding of what each color is supposed to be doing in the format*
 
 Yesterday, White-Black was the most drafted archetype among the 3-0 drafters. Today, two of the six undefeated players, Martin Jůza, and Travis Woo, drafted White-Black. White-Black is the archetype that can go in the most directions. It can be aggressive or controlling, can go wide with tokens, or just gain tons of value. Martin's deck today was one of the more interesting versions of White-Black among the top decks. "These were sweet," he said, fanning out three copies of [Sky Skiff](https://web.archive.org/web/20161015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky+Skiff) and two copies of [Night Market Lookout](https://web.archive.org/web/20161015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night+Market+Lookout). [Night Market Lookout](https://web.archive.org/web/20161015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night+Market+Lookout) is not a strong card by itself but in a deck with vehicles it can be quite powerful.

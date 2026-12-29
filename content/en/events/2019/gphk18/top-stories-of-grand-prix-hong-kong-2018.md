@@ -61,7 +61,7 @@ render_recovery:
 ---
 Grand Prix Hong Kong 2018 is finally in the books, and we've crowned a new Grand Prix champion. If you're interested to find out more, join us as we relive the most exciting storylines of the weekend!
 
-![](http://media.wizards.com/2018/events/gphk18/gpHK2018_Top8_Day2.jpg)
+![](https://i.ormos.uk/5a/2f/5a2f200ff31dec1cf7e045a482c9b29961af1bf37b58f2ccaa7df604f5537021.jpg)
 
 # Super Typhoon Mangkhut!
 
@@ -81,7 +81,7 @@ Tzu Ching Kuo and Huang Hao-Shan, perhaps the two most well-known players from C
 
 Two-time Grand Prix Top 8 competitor, Kingston Tong from Hong Kong, had tried to take the metro here. Except that services were suspended for some routes in the morning. "Basically, any stop that is above the ground was closed. They didn't want the winds blowing the trains off the track." To get to KITEC, he had to walk thirty minutes in the torrential rain, trying to keep himself dry with an umbrella which didn't quite resemble an umbrella anymore after the arduous traverse.
 
-![](http://media.wizards.com/2018/events/gphk18/gpHK2018_Day2_KingstonTong.jpg)  
+![](https://i.ormos.uk/e4/a8/e4a8f3b3a7234f6d5d3540924f4d3959a256efe1a163b6152cc3cbc372fa417d.jpg)\
 *You cannot stand under Kingston Tong's umbrella.*
 
 Many locals who made Day 2 opted to book a hotel within walking distance because they did not want to run into such problems. Bus services were suspended, and there were hardly any cars on the roads. Ride-hailing services were also put to a complete halt.
@@ -108,7 +108,7 @@ This was not the first time that a tournament was impacted by the weather. Nearl
 
 Hong Kong's undisputed top player showed up at Grand Prix Hong Kong with a deck that received a considerable boost from a powerful common from *Core Set 2019*. [Stitcher's Supplier](https://web.archive.org/web/20180916000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stitcher%27s+Supplier) was one of the most important cards to enter Modern this year.
 
-![](http://media.wizards.com/2018/events/gphk18/gpHK2018_Day2_Lee.jpg)  
+![](https://i.ormos.uk/29/e6/29e6f7e3801338244ee4a74bdbba67f48e6ac8dae9f9a749d15372177db14778.jpg)\
 *Lee Shi Tian picked his favorite deck rather than the best deck this weekend.*
 
 > Picked the deck I like over the best deck  
@@ -198,7 +198,7 @@ To get all these components in your graveyard, [Stitcher's Supplier](https://web
 
 If you're looking for a "better" version of BridgeVine, check out Takumi Utsunomiya's list! He made the Top 8 in first seed with an impressive 12-1-2 record and even advanced all the way to the finals!
 
-![](http://media.wizards.com/2018/events/gphk18/gpHK2018_Day2_Utsunomiya.jpg)  
+![](https://i.ormos.uk/c6/f9/c6f9db7f0930f4f6be561089425b74e1af8906e48833958ef4ec1a822d144968.jpg)\
 *Tacoma Utsunomiya was the first player to secure a spot in the Top 8, and he also came in top in Swiss after fifteen rounds of intense competition.*
 
 <section class="archive-deck" data-deck id="takumi_utsunomiyas_bridgevine">
@@ -283,7 +283,7 @@ There were upwards of thirty viable archetypes which remain competitive, and eac
 *   Xu Fei (Tron)
 *   Xiong Jian (Burn)
 
-![](http://media.wizards.com/2018/events/gphk18/gpHK2018_Top8_GroupSmall.jpg)  
+![](https://i.ormos.uk/6a/91/6a910321a454a437b5f0e3ba41b872c5b2b95762233ff67225b3505769b357c1.jpg)\
 *From top left to right: Takumi Utsunomiya, Xu Siying, Naonari Hoshide, and Shota Takao.  
  From bottom left to right: Tan Lun Yi, Quentin Lip, Xu Fei, and Xiong Jian.*
 
@@ -312,5 +312,5 @@ Wielding the power of [Urza's Tower](https://web.archive.org/web/20180916000000/
 
 To win his first Grand Prix title, he had to defeat Xu Siying's 5-Color Humans in the quarterfinals, Quinton Lip's Jeskai Miracles in the semifinals, and then Takumi Utsunomiya's BridgeVine in the finals. Kudos to Xu Fei for enduring the competition and for surviving the storm!
 
-![](http://media.wizards.com/2018/events/gphk18/gpHK2018_Top8_TrophyShot.jpg)  
+![](https://i.ormos.uk/82/8c/828c20e109f17ec43ea9f72d8d3013d5661f56bb56a53514a20fabd1902aaf4f.jpg)\
 *Congratulations to Xu Fei, our Grand Prix Hong Kong 2018 Champion!*

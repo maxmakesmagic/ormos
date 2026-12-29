@@ -63,7 +63,7 @@ Former Player of the Year and current No. 23 Brad Nelson went into this last rou
 
 Unfortunately for him, the match-up didn't look promising. Sochůrek had brought Jund to the table, while Nelson was on Team EUreka's Red-Green Ramp with [Pyromancer's Goggles](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer%27s+Goggles). Not only was this one of the breakout decks of the event so far, it was specifically strong at going over the top of traditional midrange decks. Like Jund.
 
-![](http://media.wizards.com/2016/events/ptsoi/r8_nelson_sochurek.jpg)  
+![](https://i.ormos.uk/3e/35/3e359c0970cb746216f0e734c76006d15ae0ebd49507622321654ec7ef5113c8.jpg)\
 *Former Player of the Year Brad Nelson squared off against Grand Prix Paris 2016 champion Peter Sochůrek to see if he could escape Day 1 with a pristine record.*
 
 # The Games
@@ -74,7 +74,7 @@ Sochůrek, meanwhile, had barely cast his first spell in [Read the Bones](https:
 
 [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalitas%2C+Traitor+of+Ghet) was supposed to recoup some life, but [Magmatic Insight](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magmatic+Insight) plus [Fall of the Titans](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fall+of+the+Titans) meant Sochůrek's life was only going down further. Another [Fall of the Titans](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fall+of+the+Titans) on Nelson's next turn ended this very one-sided game.
 
-![](http://media.wizards.com/2016/events/ptsoi/r8_nelson.jpg)  
+![](https://i.ormos.uk/b5/9d/b59d72ebc46c7fabc45282eec3c5c97dc774c1063a568ed97ce87b0438cb3a42.jpg)\
 *Nelson's ramp deck shows off what it can do.*
 
 "Close game," Sochůrek joked while moving to sideboard, eliciting a chuckle from the gentle giant on the other side of the table. "Yeah."
@@ -83,7 +83,7 @@ Nelson lost one card to a mulligan and another to Sochůrek's turn one [Duress](
 
 Instead, nothing happened until, on turn four, Nelson cast [Hedron Archive](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Archive), followed by [World Breaker](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=World+Breaker) on turn five. Only after that did Sochůrek cast his second spell of the game, another [Duress](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) which hit [Pyromancer's Goggles](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer%27s+Goggles), followed by [Ruinous Path](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruinous+Path) on [World Breaker](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=World+Breaker).
 
-![](http://media.wizards.com/2016/events/ptsoi/r8_sochurek.jpg)  
+![](https://i.ormos.uk/ef/93/ef9305434b6c64652b3e209fd89656e4ff264db6def2417982677c4dfe96c87b.jpg)\
 *Sochůrek did what he could, but his deck appeared to be outmatched.*
 
 None of that proved to be more than a stopgap measure, however, and soon Nelson was able to recur [World Breaker](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=World+Breaker). He even managed to kill a [Chandra, Flamecaller](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Flamecaller) that may have become a problem otherwise with [Dragonlord Atarka](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka). A problematic [Dragonmaster Outcast](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonmaster+Outcast) was dealt with by [Traverse the Ulvenwald](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traverse+the+Ulvenwald) searching up another Atarka, and the rest of Sochůrek's team was handled by [Fall of the Titans](https://web.archive.org/web/20160422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fall+of+the+Titans) on surge.

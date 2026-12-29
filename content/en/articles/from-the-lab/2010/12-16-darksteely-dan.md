@@ -166,7 +166,7 @@ So here's a look back at the quirkiness of *Darksteel*. I like looking back at c
 
 Behind the brokenness, *Darksteel* actually had some quality Johnny rares. One of them is Well of Lost Dreams, which to me was the Holy Grail for all dedicated life-gain decks. A popular casual archetype around my kitchen table was the "dedicated life gain" deck, which my buddy Wes piloted to general irk. Whenever his hand was running low (a tendency in life gain decks) the Well could give him a little breathing room until his Test of Endurance or Ageless Entity (ring that theme bell!) got there.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl121_well.jpg) 
+![](https://i.ormos.uk/0a/5b/0a5b3aa70b19dbafaf35283a9952ac862bf9248257d5d4a861f56b650c71b4d6.jpg)
 
   
 
@@ -178,7 +178,7 @@ So, I'm a fan of Well of Lost Dreams. For some reason, I thought of it the first
 
 Let's leave those ingredients in the pan while I move over to another fitting piece, located on this table. (Yes, I watch too much Food Network.) An interesting card that slyly caught my attention from the *Scars* previews was Glimmerpost. Some may have been surprised to learn that Glimmerpost, despite the indication of its ability, was the only Locus land in the set.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl121_3Cards1.jpg) 
+![](https://i.ormos.uk/aa/77/aa7775aa0287e421e0c98efd44aae358a5afcc7b283e3b2483efb05e64cb1d23.jpg)
 
   
 
@@ -249,7 +249,7 @@ All the interlocking cards got me so excited that I couldn't really find room fo
 
 Somehow, I forgot to mention Spellbinder during [Imprint Week](/en/articles/from-the-lab/2010/12-02-imprint-insanity). (Or, I was secretly saving it this whole time for this week. Your call.) Either way, it's a very interesting card. It's an imprinting Equipment that lets you cast the imprinted instant card whenever you successfully hit your opponent with the equipped creature.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl121_spellbinder.jpg) 
+![](https://i.ormos.uk/22/e1/22e113eb082f0a2cd27325762ba74474b23b7577815a5e3ea9d2c24ae339787e.jpg)
 
   
 
@@ -319,7 +319,7 @@ In the end, don't feel shy about going right for the Savage Beating combo. Attac
 
 Ahh, the Lich. Beginning with the actual thing (Lich) and progressing in various forms throughout the years (Nefarious Lich, and Lich's Mirror—for which I have a certain fondness) Liches have been a slow but steady part of **Magic**. There are even a couple of Lich Lords! Dralnu, Lich Lord for one, and the unnamed Lich (Zombie) Lord of Unx. Heck, there are even Phylactery Liches now!
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl121_lotsOfLich.jpg) 
+![](https://i.ormos.uk/a6/9b/a69b171151d520b9ab6fc98982b93aa6e82c95ad267ac620bb27605b3db63180.jpg)
 
   
 

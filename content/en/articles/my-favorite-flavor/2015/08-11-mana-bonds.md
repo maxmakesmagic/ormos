@@ -77,7 +77,7 @@ When people ask me where I'm from, it often takes me a moment to formulate an an
 
 In truth, the answer is far more complex than that. There are a dozen meaningful places in the world that my mind could recreate in vivid detail, were it required of me. The mountains of the wild Sierra, where I went camping with my father as a boy. The roof of the apartment building I lived in when I was in college. The creek behind my childhood home. A suburban backyard in North Hills. These lands may not speak to me as directly as Zendikar does to Nissa, but they do imbue me with a very real kind of magic—a sense of purpose, of place, of being perfectly at home. If I were a Planeswalker, these are the places I would tap for mana.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Forest-1.jpg)
+![](https://i.ormos.uk/f2/cc/f2cca9c4c192b59b7901d124998f2b838741bfbe71a7295a4d4e1c77a1872acc.jpg)
 
 [Forest](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=398421) | Art by [John Avon](https://web.archive.org/web/20150811000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22John+Avon%22%5D)
 

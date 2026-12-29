@@ -70,7 +70,7 @@ render_recovery: []
 ---
 Looking out the window over his desk, Will could see the winds of autumn stirring fallen leaves across the courtyard. Students in the blue and red of Prismari passed by, laughing and chatting, sipping on hot drinks. When his eyes finally drifted back to the *Ethics of Aetheric Manipulation* assignment, the questions had yet to complete themselves. He sighed and picked up his pencil again just as the door to his dorm room creaked open. Rowan came in, her hair windblown and disordered, smiling about who-knew-what.
 
-![Explosive Welcome](https://media.wizards.com/2021/images/daily/c4rd4r7_Usjd7s6Dsdd.jpg)
+![Explosive Welcome](https://i.ormos.uk/ec/7e/ec7e19b620fc0979a72c64cbc3af84d399dda1d660588bed9af7378096c7fae6.jpg)
 
 Explosive Welcome | Art by: [Mathias Kollros](https://web.archive.org/web/20210407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Mathias%20Kollros%22%5D)
 
@@ -230,7 +230,7 @@ All the crowd watched as the Prismari player threw out a hand wreathed in a circ
 
 The entire arena exploded in cheers.
 
-![Team Pennant](https://media.wizards.com/2021/images/daily/c4rd4r7_Jsudy38S7aa.jpg)
+![Team Pennant](https://i.ormos.uk/74/48/744885aa2e80454b292cfb46b1088620b852fa8ede9900b17b097934146d7f87.jpg)
 
 Team Pennant | Art by: [Anna Fehr](https://web.archive.org/web/20210407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Anna%20Fehr%22%5D)
 
@@ -304,7 +304,7 @@ By all accounts, you didn't want to end up on the wrong side of Professor Onyx. 
 
 They followed her into her office. With a gesture, Professor Onyx ignited a few candles, which burned with purple flame. "What was all of that about?"
 
-![Professor's Warning](https://media.wizards.com/2021/images/daily/c4rd4r7_Usyydhsh6A.jpg)
+![Professor's Warning](https://i.ormos.uk/3b/8b/3b8b4356acec6baeae9d064a8e3fd8a1fae185e60b4c83b700b067e344d448c7.jpg)
 
 Professor's Warning | Art by: [Kieran Yanner](https://web.archive.org/web/20210407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Kieran%20Yanner%22%5D)
 
@@ -440,7 +440,7 @@ Kasmina turned and threw out her hand as Lukka swung again. A wall of blue light
 
 Lukka slammed his weapon against the wall of light, his face contorted with rage. "Frankly? I don't give a damn what he does after all this is burned to the ground."
 
-![Test of Talents](https://media.wizards.com/2021/images/daily/c4rd4r7_HHgdwbb77S.jpg)
+![Test of Talents](https://i.ormos.uk/8d/90/8d90e853c35b41f44cfcc93ab85777f62fa68fd2442b0bcbc0db5bd7a2417000.jpg)
 
 Test of Talents | Art by: [Lie Setiawan](https://web.archive.org/web/20210407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Lie%20Setiawan%22%5D)
 

@@ -83,7 +83,7 @@ Get a head start on the upcoming Standard format and earn extra Set Mastery XP! 
 
 # How to Join
 
-![](https://media.wizards.com/2019/images/magic/arena/how-to-join_standard2020.png)
+![](https://i.ormos.uk/85/31/8531770475b079f560d7349bd30c6482b4f2f57274269464e64cca9bf17efba5.png)
 
 You can join either the Play Standard 2020 or Ranked Standard 2020 events on the play blade under the “Events” section.
 
@@ -94,11 +94,11 @@ You can join either the Play Standard 2020 or Ranked Standard 2020 events on the
 
 If you create your deck through the event page, the deck format will automatically default to “Standard 2020”.
 
-![](https://media.wizards.com/2019/arena/play2020.jpg)
+![](https://i.ormos.uk/66/49/6649ba0281c522430e7c1b42ea46f06e5fbd73e7b85e86da5e56c522341ef85b.jpg)
 
 If you build your deck by creating a New Deck through the Decks page, you can select “Standard 2020” as your format to only show the cards playable in this event:
 
-![](https://media.wizards.com/2019/images/magic/arena/deck-build_standard2020.png)
+![](https://i.ormos.uk/2a/75/2a75ac70d95147f75357611eb13bcc2fea713f6eca2b9609e5a50a7947edd3da.png)
 
 ## *Throne of Eldraine*
 
@@ -113,7 +113,7 @@ Players who participated in the *Eldraine* Courtside Brawl can use their reward 
 
 To view these cards in your collection and/or while deckbuilding, you can either search for each card by name, or search “e:eld” to view all available cards:
 
-![](https://media.wizards.com/2019/images/magic/arena/eld-search.png)
+![](https://i.ormos.uk/ae/ee/aeeed221d8e3c0e885b9263784f14b95e37384020f9abf6d901e22eaf38463ae.png)
 
 ### Important Note:
 

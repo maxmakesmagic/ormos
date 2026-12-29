@@ -60,7 +60,7 @@ archive_source:
   sha256: dfda6f71f7957363325c4d5702a6a3faeee8a3a1cb836b1541e5aa5fab94cbb6
 render_recovery: []
 ---
-![Shadows over Innistrad Remastered Card Image Gallery](https://media.wizards.com/2023/images/daily/en_hero_sir.jpg) 
+![Shadows over Innistrad Remastered Card Image Gallery](https://i.ormos.uk/dc/16/dc166b02142a1c5e38afaf26514180bccf880ce1dd0b777fc31c320c9bdd2cc4.jpg)
 
 Cards from the sets *Shadows over Innistrad* and *Eldritch Moon* come to *MTG Arena* in this new set, *Shadows over Innistrad Remastered*. See all the cards in the set below, plus [check out the Shadows of the Past cards](/en/articles/mtg-arena/2023/03-13-shadows-of-the-past-card-list-and-schedule) that can appear in *Shadows over Innistrad Remastered* packs!
 

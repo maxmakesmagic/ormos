@@ -80,7 +80,7 @@ Modern.
 
 Let's do this.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DTK_Myth-Realized.jpg)
+![](https://i.ormos.uk/3a/16/3a1610e7b52d68295cc560240cb5c4067e88c583a6390dc7c908ff1fd6ae173f.jpg)
 
 [Myth Realized](https://web.archive.org/web/20151116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myth+Realized) | Art by [Jason Rainville](https://web.archive.org/web/20151116000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jason+Rainville%22%5D)
 

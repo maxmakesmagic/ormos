@@ -104,7 +104,7 @@ Take me as an example. One of the reasons I'm good at my job is because I take t
 
 One of the things I try to do with any comment, no matter its presentation (although, I do encourage you to ask your audience to give criticism constructively and in a polite manner), is try to understand the comment being made. If they dislike something, what do they dislike, and more importantly, why do they dislike it? Every interaction with your audience is a piece of information. Do your best to find it.
 
-![](https://media.wizards.com/2019/images/daily/cardart_RNA_Persistent-Petitioners.jpg)
+![](https://i.ormos.uk/d6/a4/d6a42431dc1c52413afac38db41e471078b93d14fdd4f23fccd93301dd71c8b8.jpg)
 
 [Persistent Petitioners](https://web.archive.org/web/20190219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Persistent+Petitioners) | Art by: [Jason Rainville](https://web.archive.org/web/20190219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jason%20Rainville%22%5D)
 
@@ -138,7 +138,7 @@ The next step is digging into psychology and trying to understand the large issu
 
 This final category takes time. It's much easier to hear what individuals think and feel than it is to understand how larger subsections of players function. The bigger your game, the more access to hard data you'll get and the more you can dig deep into what psychologically drives your players. I will note that the basis for the psychographics predates our big data, so a lot of it came from intuition and interacting with so many different players, meaning that even a new game will offer plenty of material to work with.
 
-![](https://media.wizards.com/2019/images/daily/cardart_RNA_Impassioned-Orator.jpg)
+![](https://i.ormos.uk/80/31/8031f7e70a5665cb1d088cb6f65c9a48c4d48c46d46f078badba7da293b6a752.jpg)
 
 [Impassioned Orator](https://web.archive.org/web/20190219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impassioned+Orator) | Art by: [Mark Zug](https://web.archive.org/web/20190219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Mark%20Zug%22%5D)
 
@@ -164,7 +164,7 @@ Once you know the emotions you're trying to emulate, you have to dig into your o
 
 I bring all this up because the secret of understanding someone else's emotion begins with you relating to that emotion. For instance, I talked about the player feeling frustrated and hopeless. If I'm to relate, I have to be willing to revisit my own feeling of frustration and hopelessness. For instance, I've played a lot of *Magic*. I've had plenty of frustrating moments as well as a host of hopeless ones. When I hear the player talk about that, I have to recall my own experiences. I have to put myself back in that moment because if I'm to truly understand what they're feeling, I have to connect it to how I felt. That's the core of empathy. I relate to what someone else is feeling because I can remember feeling the same way.
 
-![](https://media.wizards.com/2019/images/daily/cardart_RNA_Ethereal-Absolution.jpg)
+![](https://i.ormos.uk/35/e8/35e864bffe5c88a0d2a382cf35587da9f6582e8a03acb2e1c4feda7a69c5b82b.jpg)
 
 [Ethereal Absolution](https://web.archive.org/web/20190219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethereal+Absolution) | Art by: [Eric Deschamps](https://web.archive.org/web/20190219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Eric%20Deschamps%22%5D)
 

@@ -48,7 +48,7 @@ It's a double feature! In this round, two tables, each featuring contemporary ma
 
 The first feature match featured Stephen Bergeron against No. 17 Ranked Player Paul Rietzl. Bergeron is a Toronto local that plays Grand Prix events that take place near his area. He's been playing casually since *Odyssey* block and has continued to hit up Grand Prix events that take place in this region of Canada.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/r5_bergeron.jpg)
+![](https://i.ormos.uk/45/76/4576f52af9094f17a8e04e1ec13389ebb86e344a97c2ffb3b069d74cb96b7833.jpg)
 
 *Stephen Bergeron*
 
@@ -61,7 +61,7 @@ Bergeron started off with his back against the wall and accepted the attacks com
 
 Rietzl, however, refused to be left as the only one playing fair, and he cast his own copy of the rare blue-green creature. However, it quickly became outclassed when Bergeron's Prophet was giving two copies of [Ordeal of Heliod](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Heliod) and an [Ordeal of Nylea](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Nylea). It attacked in, and one of the [Ordeal of Heliod](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Heliod)s went to the graveyard and put Bergeron to 20 life.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/r5_rietzl.jpg)
+![](https://i.ormos.uk/99/d2/99d28d899d7e1bf40f05a34e82f66c9774f68a08efaddf6b1b5cd7d3d73a692f.jpg)
 
 *Paul Rietzl*
 

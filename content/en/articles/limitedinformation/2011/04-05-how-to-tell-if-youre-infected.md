@@ -91,7 +91,7 @@ It is clear that the infection has spread across the land. The Phyrexians have a
 
 Oh good, now that [Skithiryx, the Blight Dragon](https://web.archive.org/web/20110405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skithiryx%2C+the+Blight+Dragon) and his cronies are gone I can go back to giving you relevant Limited strategy, whether it's "good for Phyrexia" or not.
 
-![](http://media.wizards.com/images/magic/daily/li/li137_Skithiryx.jpg)  
+![](https://i.ormos.uk/87/ed/87edc4c76c768cb827ad536d46e9147440fc12de00218c6ce687c293d0ba1c84.jpg)
 
 When you have a couple of [Flesh-Eater Imp](https://web.archive.org/web/20110405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flesh-Eater+Imp)s, a [Blightwidow](https://web.archive.org/web/20110405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightwidow), and two copies of [Rot Wolf](https://web.archive.org/web/20110405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rot+Wolf) at the end of your *Mirrodin Besieged* pack, it's clear that you will (almost certainly) be devoted to infect. And you will probably have a very powerful deck, even if the next two packs aren't that kind to you. On the other hand, when you end your first pack with only a [Plague Myr](https://web.archive.org/web/20110405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Myr) and a [Phyrexian Digester](https://web.archive.org/web/20110405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Digester) as infect creatures, it is pretty unlikely that you will end up with an infect deck.
 
@@ -117,7 +117,7 @@ All right, let me rephrase that question: How do you figure out when you should 
 
 If you never put your foot down and start taking infect creatures over "safer" picks, you will (almost) never end up in infect. The fact is, you have to make some **bold** picks if you want to draft infect. You are going to have to do things that aren't all that painful, like taking [Septic Rats](https://web.archive.org/web/20110405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Septic+Rats) over [Tangle Mantis](https://web.archive.org/web/20110405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Mantis). And then you are going to have to do things that might feel a bit uncomfortable, like taking [Plague Stinger](https://web.archive.org/web/20110405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Stinger)s over [Sylvok Replica](https://web.archive.org/web/20110405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvok+Replica)s and [Tumble Magnet](https://web.archive.org/web/20110405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tumble+Magnet)s.
 
-![](http://media.wizards.com/images/magic/daily/li/li137_plague.jpg)  
+![](https://i.ormos.uk/c6/3d/c63d29255ffad65edfe5bb83ffe3de49d6d37c5f2133713b62e8a2f96153c6c3.jpg)
 
 But I'm getting ahead of myself again.
 
@@ -137,7 +137,7 @@ I'm happy to draft green-red dinosaurs, green-blue dinosaurs (or green-blue cont
 
 So while you might think that taking an infect creature would limit your flexibility, [Blightwidow](https://web.archive.org/web/20110405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightwidow) actually leaves me in a more flexible position than any other colored card in *Mirrodin Besieged* does as I can easily go on to draft any green-based color combination, poisonous or otherwise, and have an excellent card in [Blightwidow](https://web.archive.org/web/20110405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightwidow).
 
-![](http://media.wizards.com/images/magic/daily/li/li137_blightwidow.jpg)  
+![](https://i.ormos.uk/b8/9b/b89bb1116476e9eda9cda5023372c1dffc7c3dd845ecd806bb6a77909e3effd6.jpg)
 
 (Brief aside: while I am happy to pair green with any other color in the set, there are plenty of color pairs that I want to avoid. For example, I avoid black-white because of colored mana concerns and lack of synergies, and red-black because of how difficult it is to get enough good creatures for a deck.)
 
@@ -159,7 +159,7 @@ If you get the sense that you really shouldn't be in infect, then you should tru
 
 But if you think that you can still end up with a good infect deck, but it feels like the packs have just been a bit light on infect creatures, then you should do what you have to do to keep that possibility open to you. Just be aware that you might need to jump ship in a few picks if it becomes clear that you aren't on pace to end up with a good infect deck.
 
-![](http://media.wizards.com/images/magic/daily/li/li137_rats.jpg)  
+![](https://i.ormos.uk/69/25/69257ab79ff31f2cacc7162ff44fcd38d646e6156be3d6147fab4bc8fb0e931d.jpg)
 
 If you end pack 1 with only two creatures with infect, you probably aren't going to be able to go infect. Even if you pick up a bunch of good infect cards in pack 2 (because you and one or more of your neighbors were cutting off infect in pack 1) you probably aren't going to get enough good infect cards in pack 3 to fill out your deck.
 

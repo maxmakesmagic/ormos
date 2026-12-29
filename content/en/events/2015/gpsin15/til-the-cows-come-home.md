@@ -62,7 +62,7 @@ Mad Cow Inc. is probably the biggest team in Singapore in terms of member streng
 
 Today, with their current member almost at 20, they are one of the best embodiments of friendship and community building that Singapore has to offer.
 
-![](http://media.wizards.com/2015/events/gpsin15/Team-Mad-Cow.jpg)  
+![](https://i.ormos.uk/04/38/04382838e7b3c299268c5a8588581d8a8b6e1dad2c71f9d8be1f346c9cd4eae7.jpg)\
 *Daniel Chua (Leader Cow), Kenneth Goh, Lau Zhao Zhi, Alvin Neo, Andrew Lim, Gordon Tan, Eugene Neo, Jeremy Tnee, Ng Wei Qiang, Lee Chao Lin, Neo You Wei, Stan Lee Chao Hsien, Yap Teng Chiong, Gavin Teo, William Au, Ng Zi Xuan, Lim Jun Long, Fidel and Xavier Pok.* 
 
 # Bovine Beginnings
@@ -85,7 +85,7 @@ During the holidays, team outings also frequently take place, making it the perf
 
 Not all of them may show up because of their individual schedules, but there is always an annual staycation where the full strength makes the commitment to attend!
 
-![](http://media.wizards.com/2015/events/gpsin15/GP-Taipei.jpg)  
+![](https://i.ormos.uk/ac/47/ac475d996f1fb9a2f8e49b9d68e4d1775f09079c7b3dd90060a8811d4aadf4e0.jpg)\
 *Mad Cow Inc. at Grand Prix Taipei* 
 
 # Milking it for All Its Worth

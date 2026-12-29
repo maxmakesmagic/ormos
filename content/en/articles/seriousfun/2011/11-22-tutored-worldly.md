@@ -212,7 +212,7 @@ During last weekend there was some hyped-up event called [Worlds](/en/events/201
 
 It's just a bunch of no-funs who take things too seriously. Who's cares, right?
 
-[![](http://media.wizards.com/images/magic/daily/sf/sf170_worlds.jpg)](/en/events/2011/worlds11/japan-stands-tall-at-worlds-again) 
+[![](https://i.ormos.uk/52/69/5269fc722d9eee23739ee83be3eb5c27bd3bd2036ccfd1ac5736570e4a3519ce.jpg)](/en/events/2011/worlds11/japan-stands-tall-at-worlds-again)
 
   
 
@@ -460,31 +460,31 @@ And thanks to my Commander box, lunch Winchester buddy Craig helped me put this 
 
 Equipped with a deck for every face I could meet, it was time to find friends I've made in other places. The first was @[inkwell\_looter](http://twitter.com/inkwell_looter), the man behind [Unfinished Business](/en/articles/theweekthatwas/2010/12-17-unfinished-business).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf170_pic01.jpg) 
+![](https://i.ormos.uk/86/74/86746576648c5734dc4496529d5d9f2854a59981fede40f71e5f46e57e681830.jpg)
 
   
 
 At random, Mr. Looter selected to command Zombies in battle, leading off with Diregraf Ghouls and an Endless Ranks of the Dead.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf170_pic02.jpg) 
+![](https://i.ormos.uk/26/0f/260f3148b1e9aff51d91ece28761bce6801d88eef900568201b4bd59fece26eb.jpg)
 
   
 
 While the Zombie engine started turning over, the Werewolves got *mean*. A Mayor of Avabruck transformed into Howlpack Alpha for me, and a twosome of Cackling Counterpart let me have three Howlpack Alphas—two of which were tokens and thus couldn't ever transform back—by the end of a turn.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf170_pic03.jpg) 
+![](https://i.ormos.uk/f9/d8/f9d80b2e93e6d80d808077cad3753281f28762554be496ec73fdb1b1cfca8072.jpg)
 
   
 
 Things were bleak for him already, but I looted the victory when Ixidron sealed the deal.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf170_pic04.jpg) 
+![](https://i.ormos.uk/30/64/3064a760e3fabe5b63294afdbc74122493bc49e2cdb4b76350860a4d9c1a0cdd.jpg)
 
   
 
 But the real victory was for the inkwell. He brought a stack of fantastic business cards he created for me.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf170_pic15.jpg) 
+![](https://i.ormos.uk/77/5d/775dfca9f0f3cffbc4c1fb2c86c1cbc70dabede9b72a3f1885370f13fa8ae9b5.jpg)
 
   
 
@@ -496,7 +496,7 @@ The next meet-and-greet was a purely Internet companion thus far: Ken (@[kenfort
 
 Similar to Inkwell Looter's game above, Ken lead with a Zombie and Endless Ranks of the Dead. My howlers, however, had other plans: Gatstaf Shepherd and double Mayor of Avabruck.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf170_pic05.jpg) 
+![](https://i.ormos.uk/cc/24/cc242611deb64b87ada71f4026ede199c3c601e9c4579ce8ffb9c666c29b164c.jpg)
 
   
 
@@ -514,7 +514,7 @@ In what became a clear pattern, Dave led off with a Mayor of Avabruck, transform
 
 "Not so fast," was a welcome interjection from the Zombies, as I had a Mana Leak to slow things down. With three Adaptive Automatons playing the part of zombie robots (awesome!), things looked up... until Dave had a duo of Gatstaf Shepherds, one transformed into Gatstaf Howler, and a pack of Wolf tokens from the unanswered Howlpack Alpha.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf170_pic07a.jpg) 
+![](https://i.ormos.uk/71/5b/715bc098f7d7ceb72287b2a2dc9f7e7d5bb1a943eabce2114679ce6f2b18e9b1.jpg)
 
   
 
@@ -526,7 +526,7 @@ And, yes, my wife found this pleasing.
 
 I finally ran into someone I'd physically met before when Uriah (@[CMDRDecks](http://twitter.com/#!/CMDRDecks)) popped in.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf170_pic08.jpg) 
+![](https://i.ormos.uk/a5/6a/a56a83c4bbd51b798bf2c7333e707547323ede0e3761696440021dc93a04d12f.jpg)
 
   
 
@@ -536,7 +536,7 @@ In the interest of fairness, I went ahead and tipped him off to the running Zomb
 
 I thought I earned a reprieve to get back into things when I cast a Ponder into Diregraf Ghoul, putting the lycanthropes back to sunny-side up. Uriah decided to just moon me right back.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf170_pic09.jpg) 
+![](https://i.ormos.uk/20/b2/20b2d9f3d14724550e426d2bf966ea234f39744cd3263778ebaa0e3f0c828967.jpg)
 
   
 
@@ -548,7 +548,7 @@ The flow of videographers continued with Rich Castle (@[richardfcastle](http://t
 
 He was able to go first, but led with back-to-back Hinterland Harbors. That slow mana was exactly what the Zombie deck wanted as two Cemetery Reapers, Moan of the Unhallowed, and Endless Ranks of the Undead all appeared for me.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf170_pic14.jpg) 
+![](https://i.ormos.uk/c8/ce/c8ced76bc6b499fb4e12cb9732efdae6ba932d7f90a9734ef657192fe6c84c90.jpg)
 
   
 
@@ -560,19 +560,19 @@ Sorry, Rich!
 
 With the clear victory going to the Werewolf family between the *Innistrad* titans, it was a relief to run into Nate, better known on Twitter as @[5wordfi5h](http://twitter.com/#!/5wordfi5h) and one of the creators of [a very entertaining video](http://www.youtube.com/watch?v=zHJgjz5_DIs).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf170_pic10.jpg) 
+![](https://i.ormos.uk/5b/5f/5b5f93966367955bc6bb49189f39dbbcb7dfb06a911e41b0eb0596b2a74cbb70.jpg)
 
   
 
 After creeping along at a steady stumble, my blue Commander deck leapt from my hands: Sol Ring, Swiftfoot Boots, and Gauntlet of Power set to blue made up my rapid-fire development.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf170_pic11.jpg) 
+![](https://i.ormos.uk/10/b6/10b61346a76a2400b01cb79b2383db025aea1c705c41407586c61b4cff19f92e.jpg)
 
   
 
 Nate's Rubinia Soulsinger deck wouldn't mind getting a boost to blue, but it struggled to give Nate any Islands. With a Charging Troll out, he went to up the ante against my morph with Armadillo Cloak. My morph happened to be Willbender and, as you'd suspect, I soon had the Cloak on my 'bender. A Copy Artifact for the Gauntlet of Power, with Nate still missing Islands, made things a little unfair.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf170_pic12.jpg) 
+![](https://i.ormos.uk/14/c9/14c9fa55065bc116e1a9171843d9f87fdf52216ef4674741d1ec1be97538dfc4.jpg)
 
   
 
@@ -584,7 +584,7 @@ Jackpot!
 
 Sakashima the Imposter came down as a reflection of Rafiq, and with a little Sword of Fire and Ice juggling, my Willbender with the Cloak became an unblockable fatty with double strike.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf170_pic13.jpg) 
+![](https://i.ormos.uk/90/ca/90ca51ce0e9636d5b417cb41a174a3110146bf8ac7a92edfdc28e9ced3aff103.jpg)
 
   
 

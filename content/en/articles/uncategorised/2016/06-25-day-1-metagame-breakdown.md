@@ -62,7 +62,7 @@ render_recovery: []
 ---
 It only took a couple of minutes to look through all 793 decklists, but we believe that this will provide an excellent overview of the current state of Standard! Is the metagame still shifting or just about to stabilize?
 
-![](http://media.wizards.com/2016/events/gptai16/Day-1-Metagame-Breakdown.jpg)
+![](https://i.ormos.uk/6f/9b/6f9b6397a4bb3a3b01198646fb7d9c126433f8b3c5c0ddf6ae80be6e82e0ad21.jpg)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nissa%2C+Voice+of+Zendikar)](https://web.archive.org/web/20160625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Voice+of+Zendikar)
 
@@ -106,8 +106,8 @@ Seasons Past Control in varying flavors (Black-Green, Sultai and Abzan) were sig
 
 And because we know you guys love to look at charts, I took the liberty of crunching some additional numbers for the Day 1 Color Breakdown!
 
-![](http://media.wizards.com/2016/events/gptai16/Day-1-Color-Breakdown.jpg)
+![](https://i.ormos.uk/71/83/71833bb29036e94dbe05eac9c557f9752d473e7e5fa7346aee925cab1e48be6e.jpg)
 
 Well, it's Round 4 and the Pros are getting ready to play. I'm going to check in with them to see what surprises they're bringing to the table I'll catch up with you guys later, I promise!
 
-![](http://media.wizards.com/2016/events/gptai16/gpTokyo2016_Day1_JapanesePlayers.jpg)
+![](https://i.ormos.uk/09/c1/09c1db411c98ba2cfa813e16b3108281ea7e1a3a66682dc25483ff62c4f76276.jpg)

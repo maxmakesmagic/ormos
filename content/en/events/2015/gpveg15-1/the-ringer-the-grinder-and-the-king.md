@@ -66,7 +66,7 @@ Pascal Maynard might have been the only one surprised to see himself finishing D
 
 “People have known me for having hot streaks, and then doing nothing for months after,” the Gold Pro said. “It was nice to finally break that streak.”
 
-![](http://media.wizards.com/2015/events/gpveg15-1/maynard.JPG)  
+![](https://i.ormos.uk/5b/5d/5b5df3608bfa4fa55314d1f2bf520ed9ade10d846b3de662aaec916d034946b4.jpg)\
 *Pascal Maynard, The Ringer at 9-0.*
 
 Maynard had been one of the hottest players on the planet recently, but failed miserably at his last two Grand Prix, going a combined 2-6 in those events. It looked for a while like he might be back to his old pattern of burning brightly and fading into obscurity again.
@@ -95,7 +95,7 @@ Andrew Lozano sucks at Day 2s. But he's getting pretty good at Day 1s.
 
 A longtime player who found himself with two byes from Planeswalker Points, Lozano is a player who heads to as many Grand Prix as he can reasonably attend. Formerly living in Kansas City, Lozano pretty much stuck to the Midwest. Now that he's living in Los Angeles, he found himself in prime position to travel to Las Vegas.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/andrewlozano.jpg)  
+![](https://i.ormos.uk/5b/33/5b3393c521be686b27bbaa0438088bd6c54405748904486c909ec48360a470ae.jpg)\
 *Caption: Andrew Lozano, The Grinder at 9-0.*
 
 And at 9-0, he finds himself in prime position to undo his Day 2 curse, where, according to him, he's bombed out every single time.
@@ -120,7 +120,7 @@ Naturally, also among the unbeaten is our King of the Hill, Sammy Batarseh, who 
 
 That's not to say his deck didn't contain some other spice. Three [Kozilek's Predator](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Predator)s meant he could realistically cast Ulamog. It also meant he got extra mileage out of his [Comet Storm](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Comet+Storm) and [Savage Twister](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Twister)—two of the cards that also propelled Maynard to his undefeated lofty heights.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/sammybatarseh.jpg)  
+![](https://i.ormos.uk/dc/f6/dcf6f5ff0ecd3c2cc43c9fa0c81c89c599426e99ecb05d181db9e1aed39f171f.jpg)\
 *Sammy Batarseh, The King, at 9-0.*
 
 Even more impressive than casting a mythic Eldrazi—yes, more impressive—is the fact that Sammy ended Day 1 as King of the Hill without starting with any byes.
@@ -157,7 +157,7 @@ Lee then, naturally, promptly lost to Joe Shapiro, who cast more [Mulldrifter](h
 
 But, unfortunately for Joe, he ran into Sammy and several savage [Savage Twister](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Twister)s.
 
-![](http://media.wizards.com/2015/events/gpveg15-1/sammy3.jpg)  
+![](https://i.ormos.uk/f5/d4/f5d47888f7bd5a57f50f582d06aef399d4b5392e34f08470d9252411be6d4304.jpg)\
 *Sammy Batarseh and his savage [Savage Twister](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Twister).*
 
 That put Sammy Batarseh on the hot seat first thing Sunday morning—a seat he's becoming more and more comfortable with.

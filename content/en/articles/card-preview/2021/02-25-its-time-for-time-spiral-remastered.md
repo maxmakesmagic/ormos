@@ -115,10 +115,10 @@ Every booster pack contains a card from a bonus sheet, select cards originally p
 
 Gaining life quickly suddenly looks a lot better with [Ajani's Pridemate](https://web.archive.org/web/20210225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%27s+Pridemate) around. You can be sure that just as *Time Spiral*'s bonus sheet added excitement for the unexpected in drafts, the retro frame cards of *Time Spiral Remastered* bring a new dimension to its battles with familiar faces sliding into the past.
 
-![TSR Booster Box](https://media.wizards.com/2021/images/daily/en_TSR-Booster-Box_8sGAdhD6D.png)
+![TSR Booster Box](https://i.ormos.uk/1b/b7/1bb7fee2959502a0d7f6dc772c8947b704a720c1606a72df4c6f91d983ed32dc.png)
 
-![TSR Booster Packs](https://media.wizards.com/2021/images/daily/en_TSR-Booster-Packs_7DysbwDstt.png)
+![TSR Booster Packs](https://i.ormos.uk/a1/f1/a1f1607ed58ac14bb220a3912f31a2695fa332bb2a0e561f33ff8c3fc104c7f0.png)
 
-![TSR Draft Sleeves](https://media.wizards.com/2021/images/daily/en_TSR-Draft-Sleeves_8sd7ADssDD.png)
+![TSR Draft Sleeves](https://i.ormos.uk/b0/7f/b07f9b16d6f463bc493d4ca72fba8ad6d8baec777fa8173f4d3ddfafa5845c95.png)
 
 *Time Spiral Remastered* releases March 19. Check out [the Card Image Gallery](/en/articles/card-image-gallery/2021/03-05-time-spiral-remastered), and the [Promo and Bonus Sheet Card Image Gallery](/en/articles/card-image-gallery/2021/03-05-time-spiral-remastered-promo-and-bonus-sheet-2), to see even more returning and retro frame cards!

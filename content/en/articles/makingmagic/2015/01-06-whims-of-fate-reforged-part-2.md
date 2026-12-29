@@ -71,7 +71,7 @@ render_recovery: []
 ---
 Welcome to the second *Fate Reforged* Preview Week. [Last week](https://web.archive.org/web/20150106000000/https://magic.wizards.com/node/319586), I began telling you the tale of the design of the pivotal middle set of the *Khans of Tarkir* block. So much happened during exploratory design that last week's article ended just as the main design of *Khans of Tarkir* had begun. This week, I catch us up to *Fate Reforged*'s design and explain how all the pieces came together.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/umdhnghe22_cardart.jpg)
+![](https://i.ormos.uk/24/1a/241a8bbd9799c377be891dd7175d03c756f2f78c4eaf3a9d45d7877284f643b8.jpg)
 
 Art by [Alejandro Mirabel](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Alejandro+Mirabel%22%5d)
 
@@ -109,7 +109,7 @@ If restrictions breed creativity, then *Fate Reforged* was going to breed a *lot
 
 *Khans of Tarkir* was a wedge set with five factions. *Dragons of Tarkir* is going to be a **\[CENSORED\]** set with five factions. The five factions of both sets have their origins in *Fate Reforged*. Each of these factions has a mechanic associated with it. How could we show that *Fate Reforged* is the precursor to both large sets while also not generating new mechanics? What if the proto-factions in *Fate Reforged* used mechanics from the large sets, some of each to show that both futures were seeded in the past?
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/umdhnghe23_cardart.jpg)
+![](https://i.ormos.uk/c4/7e/c47ecfad7466e80b5a51d6dd279ade997e601552fd7fc468f0becdd660d8c56d.jpg)
 
 Art by [Peter Mohrbacher](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Peter+Mohrbacher%22%5d)
 

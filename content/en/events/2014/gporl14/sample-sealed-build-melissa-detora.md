@@ -75,7 +75,7 @@ So how does she handle our sample *Khans of Tarkir* Sealed pool? Like so many ot
 
 "It's easier to get a solid pool. Here, all the morphs – especially the on-color ones – are fine. Even if you're a couple playables short you can round out the deck with a couple moprhs," DeTora said. "All the morphs are pretty good."
 
-![](http://media.wizards.com/2014/events/gporl14/gporlando_detora-sort.JPG)
+![](https://i.ormos.uk/b5/f0/b5f03d3c931c7dd7548052bfda63f8190af6b69b91cafa06aedab0b1d1f27354.jpg)
 
 *DeTora was meticulous in looking over every card and classifying it one way or another.*
 
@@ -85,7 +85,7 @@ What did she find notable? "Two cards that stood out at first were these," DeTor
 
  
 
-![](http://media.wizards.com/2014/events/gporl14/gporlando_abzan2.JPG)
+![](https://i.ormos.uk/f3/2b/f32b977f40d6f02d321abbb758d6387a0613192b81441b849cbf26f58574d961.jpg)
 
 *DeTora first build a deck that leaned heavily on green and black.*
 
@@ -95,7 +95,7 @@ What did she find notable? "Two cards that stood out at first were these," DeTor
 
  
 
-![](http://media.wizards.com/2014/events/gporl14/gporlando_abzan.JPG)
+![](https://i.ormos.uk/07/f4/07f449b2748516b09e0ec94578a8fa95f7e068be338415494d3ef078caa42058.jpg)
 
 *With different cards building the same color deck doesn't mean it works out the same way.*
 
@@ -105,7 +105,7 @@ DeTora wasn't happier with the second take. "I like all the outlast creatures, b
 
  
 
-![](http://media.wizards.com/2014/events/gporl14/gporlando_temur.JPG)
+![](https://i.ormos.uk/12/2f/122ff732cb798302c7f9c3f66742de99777ead5f1f34353fd6ff902c8e35292a.jpg)
 
 *DeTora looked at both color requirements and the curve it created when laying out decks.*
 

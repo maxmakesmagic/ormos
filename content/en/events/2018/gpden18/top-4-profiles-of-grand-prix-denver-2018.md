@@ -52,9 +52,9 @@ archive_source:
   sha256: 556a4c9dbc75ed3bfdf1141fe761179c9593b89cd44830c584c95525c87eb66a
 render_recovery: []
 ---
-![](http://media.wizards.com/2018/events/gpden18/GP_DEN18_RolfTeam.JPG)
+![](https://i.ormos.uk/77/62/776253aa958cfe78a4698848022459ac937bb26cd68e35c81846c5e909e62f26.jpg)
 
-![](http://media.wizards.com/2018/events/gpden18/GP_DEN18_Ayers.JPG)
+![](https://i.ormos.uk/f0/14/f014f22cfede10ecb65120ef67aaf5ffc33898eb3fda9397a5504882b89ab47d.jpg)
 
 **Name:** Brandon Ayers
 
@@ -78,7 +78,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpden18/GP_DEN18_Yeh.JPG)
+![](https://i.ormos.uk/ee/aa/eeaaf20969924d97655c42ddbc4ba8552143938e39c597d43e4ef260c7e76d26.jpg)
 
 **Name:** Peter Yeh
 
@@ -102,7 +102,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpden18/GP_DEN18_Rolf.JPG)
+![](https://i.ormos.uk/4a/25/4a251029c1f7679640e850885c7cd897b243a1458ec36dc16dfb16d97f978fed.jpg)
 
 **Name:** John Rolf
 
@@ -126,11 +126,11 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpden18/GP_DEN18_BaughTeam.JPG)
+![](https://i.ormos.uk/81/23/81232aa104e2ef4b1538475655f874c2728fd229fa653f6605c06584158e4926.jpg)
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpden18/GP_DEN18_Dobbin.JPG)
+![](https://i.ormos.uk/76/a1/76a13ec9526252275b79e90ad9eaef377b4c63941e870ad47ef933d8b3341a32.jpg)
 
 **Name:** Jack Dobbin
 
@@ -154,7 +154,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpden18/GP_DEN18_Baugh.JPG)
+![](https://i.ormos.uk/84/ad/84ad2c0b4bc01eb200ef1fe017b4de2ddb3321ed143509148a54cf6c9fd49b3a.jpg)
 
 **Name:** Jacob Baugh
 
@@ -178,7 +178,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpden18/GP_DEN18_Tenjum.JPG)
+![](https://i.ormos.uk/18/a0/18a02d3acc63bf22dbadd4dd9d09a20b9f2cbaf4a8d90d3494d92ec76676d5d0.jpg)
 
 **Name:** Andrew Tenjum
 
@@ -202,9 +202,9 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpden18/GP_DEN18_MargolisTeam.JPG)
+![](https://i.ormos.uk/8b/c4/8bc414ec109753bd7b20ae4d20895560f527f309fbf023baf60c5323df591c68.jpg)
 
-![](http://media.wizards.com/2018/events/gpden18/GP_DEN18_Margolis.JPG)
+![](https://i.ormos.uk/b7/a6/b7a63bf7e2d42cf660e6462c299f1b38b19b38dd1594b98e63316ddc2d32c3ae.jpg)
 
 **Name:** Max Margolis
 
@@ -228,7 +228,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpden18/GP_DEN18_DelGuosso.JPG)
+![](https://i.ormos.uk/5d/d9/5dd93a972f5bdcac4bcba388b7716ea4698bf35330607dd69176dabc074c6d86.jpg)
 
 **Name:** Matthew DelGrosso
 
@@ -252,7 +252,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpden18/GP_DEN18_ChrisSpear.JPG)
+![](https://i.ormos.uk/78/ea/78ea426d33a540a0ebe0b3c3c0fa686ec32311eedae14a44e7a79c324893f08d.jpg)
 
 **Name:** Chris Spear
 
@@ -276,11 +276,11 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpden18/GP_DEN18_RubinTeam.JPG)
+![](https://i.ormos.uk/75/7e/757ecfdfc73b602e15736f80936944a3bb482d0382fa42e32bdf810758fd1043.jpg)
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpden18/GP_DEN18_Skarren.JPG)
+![](https://i.ormos.uk/aa/89/aa89296ad36567e07bedb9f8d605838482f088a4e7104f41e11a0aa5aae87118.jpg)
 
 **Name:** Frank Skarren
 
@@ -304,7 +304,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpden18/GP_DEN18_Rubin.JPG)
+![](https://i.ormos.uk/7c/40/7c40294f9e0e5011bc737ef5fc6bb1d6e45fd2a15b37983d627d78a020d46511.jpg)
 
 **Name:** Steve Rubin
 
@@ -328,7 +328,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpden18/GP_DEN18_Ingram.JPG)
+![](https://i.ormos.uk/78/ac/78ac2fb7be2e0ed3687b33b565377028e788797100fd1fb85ea9f237f44c5a10.jpg)
 
 **Name:** Pete Ingram
 

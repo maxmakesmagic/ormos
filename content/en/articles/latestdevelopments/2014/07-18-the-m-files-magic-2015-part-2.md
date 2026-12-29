@@ -110,7 +110,7 @@ As a reminder, here's who we're peeking in on doing all of the talking.
 ![](https://i.ormos.uk/bc/df/bcdf4b16b64014da6e91f4589e9d89fc4a883b0d88977709b0ce75e68e8ef0a3.jpg)  
 **TML:** [Tom LaPille](https://web.archive.org/web/20140508201555/http://www.wizards.com/magic/magazine/archive.aspx?author=Tom%20LaPille)—*Magic* developer
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_scrapyardmongrel.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scrapyard%20Mongrel)
+![](https://i.ormos.uk/53/3f/533fb11a9a4ddc081bb71d809234c86609d0c276efd3327a4876771232e6dc84.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scrapyard%20Mongrel)
 
 CBD 1/16/13: Probably not important, but Barbarian type is retired and therefore we try to avoid using that word in card names.  
  SPS 1/28/13: The barbarian nursing home has to be a terrifying place to work.  
@@ -121,7 +121,7 @@ CBD 1/16/13: Probably not important, but Barbarian type is retired and therefore
 
 Just a reminder, not all of these conversations are always so serious.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_goblinkaboomist.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin%20Kaboomist)
+![](https://i.ormos.uk/24/63/24630d9254f1a26ff7cc2f283555bf7921a2d1e5a27c252b1cfdb4fbe113b49f.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin%20Kaboomist)
 
 TML 11/29/2012: Adorable. Feels very 1996 in a good way.  
  BM 1/7/13: Added R to mine activation ability. Moved mine laying to sorcery speed.  
@@ -130,14 +130,14 @@ TML 11/29/2012: Adorable. Feels very 1996 in a good way.
 
 One of the great things the [fifteen outside-designer cards](/en/articles/uncategorised/2014/06-29-working-with-some-of-the-best-minds-in-gaming) provided us with was designs we were just much less naturally to come up with ourselves.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_siegedragon.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Siege%20Dragon)
+![](https://i.ormos.uk/4d/28/4d28648738b7055d2a4a8f1f7789cd090e08d8daafa2430c6cf9fa34140f27d4.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Siege%20Dragon)
 
 SPS 11/16/12: Not defenders?  
  AF 11/17: That is nowhere near as flavorful (which is the point of trinket text).
 
 Aaron is right here. We use trinket text on cards to enhance game play, but to also help separate cards from each other, and make them feel unique. Destroying defenders would be more powerful, but would tell a story that is less cohesive.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_aggressivemining.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aggressive%20Mining)
+![](https://i.ormos.uk/93/de/93de4affc69b42fd17d259df07645243413b74474dd213cd3def099852b2cee1.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aggressive%20Mining)
 
 AF 10/6: This could cost very little. Trying to find the balance between interesting and trap.  
  BM 11/12/12: Agreed. I like 4cc as a starting point.  
@@ -146,7 +146,7 @@ AF 10/6: This could cost very little. Trying to find the balance between interes
 
 Notch's design card, [Aggressive Mining](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aggressive+Mining) scored very low on our rare poll, but is very close to what we want weird red enchantments to end up at. While we do spend some time creating cards for everyone, not every card has to be for everybody. It's possible that more people than not will not enjoy this card, but there will also be people who love it.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_frenziedgoblin.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frenzied%20Goblin)
+![](https://i.ormos.uk/42/a8/42a88b6d17be70d2e8b3549d061914d1e3699dc19e3d961b8f9b6b7d549d2044.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frenzied%20Goblin)
 
 AF 11/18: Boldly moving to common. My Wall-filled set needs some serious aggro.  
  Max 11/30: I don't think this is fun if I get two of them per draft.  
@@ -155,14 +155,14 @@ AF 11/18: Boldly moving to common. My Wall-filled set needs some serious aggro.
 
 Once again, rarity-shifting things can be both good and bad. If the card helps Limited, that helps a lot. Having a card with a huge variance between when it is good and when it is bad can be a problem with Limited, and [Frenzied Goblin](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frenzied+Goblin) ran into that problem. There were games when two early [Frenzied Goblin](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frenzied+Goblin)s basically kept your opponent from meaningfully interacting with you, and then a number of games where it was totally dead. We generally want commons to not produce that kind of game play, so we bumped this back to uncommon.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_paragonoffiercedefiance.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Paragon%20of%20Fierce%20Defiance)
+![](https://i.ormos.uk/2d/44/2d44525c9adde1a12581922c518a8957f5e9bb8a55d73f4d71300d9fb254db42.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Paragon%20of%20Fierce%20Defiance)
 
 BM 2/6/13: Replacing tribal helper cycle with color lord/helper for more casual satisfaction with less Limited disappointment.  
  DOH 2/17/13: Love this change.
 
 The Paragon cycle started off as a tribal-cycle for Limited, but we found that it both wasn't pushing things enough, since the decks you needed to play were already mostly monocolor, but you were limited to one creature type. Also, at the same time, it was causing frustration for development in trying to decide what each creature type was. Moving to just counting colors helped make them much easier to both build around and develop.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_stoketheflames.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stoke%20the%20Flames)
+![](https://i.ormos.uk/9b/d8/9bd8fc7f2576c7ebc0491f139bb524bf4b5279450203d2b0a3018919481d5ff8.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stoke%20the%20Flames)
 
 KEN 10/10/2012: AF likes his Gutshots.  
  TML 11/6/2012: I am interested in this card.  
@@ -172,7 +172,7 @@ KEN 10/10/2012: AF likes his Gutshots.
 
 Figuring out the limits of what cheap convoke cards should do takes some time. A ![Red mana](/assets/mana/red.svg)  [Shock](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) with convoke was definitely over the line, and even moving it down to a sorcery was a bit too much, giving red decks the ability to curve out and still easily hit all of their removal. The movement to 4 damage came both to add some sanity to the card and give red more answers for powerful 4-toughness creatures like [Brimaz, King of Oreskos](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brimaz%2C+King+of+Oreskos) and [Courser of Kruphix](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix).
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_mightmakesright.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Might%20Makes%20Right)
+![](https://i.ormos.uk/9a/6d/9a6d40ebdd2cdb56d867511146f0c5b3614c648535e88f0aaca5bc1368fbfa83.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Might%20Makes%20Right)
 
 AF 11/30: Cut land-counting enchantment for more in-your-face "have big creatures" ramp incentive.  
  Max 12/3: "at the beginning of your upkeep, the rich get richer."  
@@ -183,7 +183,7 @@ AF 11/30: Cut land-counting enchantment for more in-your-face "have big creature
 
 Aaron Forsythe is a man who likes two-card combos. Cutting the [Roaring Primadox](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roaring+Primadox) thing was less about power and more about trying to remove game states that were too lock-outty. Bouncing your opponent's creature each turn with Primadox was hard, but basically impossible to come back from if it ever came up, which, in turn, was hard because the enchantment wasn't very good. Moving it to beginning of combat and giving it pseudo-haste (often after playing a turn-five fatty) helped push the card to the right power level.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_invasivespecies.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Invasive%20Species)
+![](https://i.ormos.uk/87/5f/875f364faaf5091932ee58558fd497366704d085b8a80c040326f3d14dd605ad.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Invasive%20Species)
 
 AF 10/4: Was Lunging Snake 2G 2/2 +1/+1 while tapped.  
  AF 11/13: Added "another." He doesn't invade himself.  
@@ -201,7 +201,7 @@ AF 10/4: Was Lunging Snake 2G 2/2 +1/+1 while tapped.
 
 Unsurprisingly, this guy was a pretty big beating at common as a 3/4. We wanted to keep the interesting interactions with it (even after [Farhaven Elf](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farhaven+Elf) became [Satyr Wayfinder](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder)), but also have it strong enough that people would play it. We found the 3/3 range to be about right.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_undergrowthscavenger.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Undergrowth%20Scavenger)
+![](https://i.ormos.uk/1a/f9/1af9f20e0b061743f0a9afee575c532b6328534d5acca4b7fe9675ae425ef7ad.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Undergrowth%20Scavenger)
 
 BM 1/11/13: 4B → 4G. Swapping with Elven Spiritualists to change balance of rewards in BG.  
  TML 1/15/2012: Listed color looks wrong.  
@@ -212,7 +212,7 @@ BM 1/11/13: 4B → 4G. Swapping with Elven Spiritualists to change balance of re
 
 Nuff said.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_hornetnest.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hornet%20Nest)
+![](https://i.ormos.uk/d1/82/d1826ec789685a92ee470c4de8f28270316db5765a96ae6dfb6ef00bbe096ddc.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hornet%20Nest)
 
 KEN 11/12/2012: Is there a [Hornet Queen](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen) inside??  
  SPS 11/13/12: I laughed for about a minute straight on this card.  
@@ -227,7 +227,7 @@ KEN 11/12/2012: Is there a [Hornet Queen](https://web.archive.org/web/2014071800
 
 Interesting story: [Hornet Nest](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Nest) preceded [Hornet Queen](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen), which was added as part of an effort to consolidate the tokens (which were very much out of control at some point, due in no small part to Squids, Land Mines, and \*/\* Treefolk tokens).
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_kaloniantwingrove.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kalonian%20Twingrove)
+![](https://i.ormos.uk/8c/4c/8c4cf72f6208d22928dd0fd66c8c82432d8ee715467c362d40525d8392da2ee1.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kalonian%20Twingrove)
 
 BM 1/25/13: replacing Hornet Nest. Trying to find place for a sweet token for last three months of populate.  
  Del 3/7: This creature gets bigger when you play more Forests but the tokens don't. Suggest splicing the CDA onto the tokens:  
@@ -240,7 +240,7 @@ This card was intended to be a cool thing by itself, but also give populate deck
 
 As an aside, the playtest name for this card was Twin-Pines Mauler. Thanks Kelly Digges!
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_lifeslegacy.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Life%27s%20Legacy)
+![](https://i.ormos.uk/8b/31/8b3171c1d243ff86cf1702cddf75f9d1e0c22e8f93a7a3fd30b758d89f710c4c.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Life%27s%20Legacy)
 
 AF 4/23: Lesser Good.  
  Del 5/1: Fun if you can copy it.  
@@ -251,7 +251,7 @@ AF 4/23: Lesser Good.
 
 In case you were guessing, Ken Nagle does in fact have a [Wort, the Raidmother](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wort%2C+the+Raidmother) Commander deck. But, in the end, Dave Guskin was right, this was more interesting at two-mana as a [Soul's Majesty](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul%27s+Majesty) callback instead of a one-mana [Greater Good](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good). Best [Altar's Reap](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Altar%27s+Reap) ever.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_feralincarnation.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Feral%20Incarnation)
+![](https://i.ormos.uk/91/66/9166b31a5edf45a211432c322e36614912810107d5927e235f586ae394550db1.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Feral%20Incarnation)
 
 TML 11/6/2012: Reads quite efficient.  
  Max 11/8: Is.  
@@ -262,7 +262,7 @@ TML 11/6/2012: Reads quite efficient.
 
 Cards need to cost what they need to cost for Limited, sometimes.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_sliverhivelord.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sliver%20Hivelord)
+![](https://i.ormos.uk/20/44/2044e8474fd471915eac837f9096e831da83024f45c07080bff3ed012b912200.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sliver%20Hivelord)
 
 SPS 11/19/12: I, for one, welcome our new Sliver overlords.  
  BM 1/21/13: Giving all your Slivers indestructible seemed like a frustrating Commander environment. Trying something more exciting.  
@@ -273,7 +273,7 @@ SPS 11/19/12: I, for one, welcome our new Sliver overlords.
 
 Indestructible was powerful and flashy, but it concerned us with how hard it would be to kill. After trying some other various wordings, nothing was as clean or interesting.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_garrukapexpredator.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Garruk,%20Apex%20Predator)
+![](https://i.ormos.uk/92/f0/92f060f5fa50c4f7b745f2afc879de540c7c3e4b9c64bb4b697d270091f7674b.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Garruk,%20Apex%20Predator)
 
 TML 11/6/2012: This is an excellent face/heel turn.  
  SPS 1/15/13: GARRUK SMAASH!  
@@ -285,7 +285,7 @@ TML 11/6/2012: This is an excellent face/heel turn.
 
 Garruk changed very little from initial design to his final printing, which is odd for Planeswalkers. As it turned out, he was cool enough and powerful enough with his original version that a large redesign wasn't needed.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_obeliskofurd.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Obelisk%20of%20Urd)
+![](https://i.ormos.uk/31/fe/31fe6c4767032fceda3de2086e99455064b947bfd3f3908cc588f69e5732d918.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Obelisk%20of%20Urd)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Obelisk+of+Urd)](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obelisk+of+Urd)
 
@@ -298,7 +298,7 @@ AF 12/5: Was All-Upside [Coat of Arms](https://web.archive.org/web/2014071800000
 
 [Coat of Arms](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coat+of+Arms) is a card that we like in principal but have always found that the math gets confusing very quickly. This is especially true in the modern world, where many creatures have multiple creature types, as well as with it looking at both sides of the battlefield. The [Obelisk of Urd](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obelisk+of+Urd) began as a "fixed" version of the card (giving just +2/+2), and convoke was added in development to help create more fun and interesting convoke cards.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_hotsoup.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hot%20Soup)
+![](https://i.ormos.uk/8c/33/8c33c0559bdfe54fa775ba5472c6496a3d6312416ebe16020bf149ff144584db.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hot%20Soup)
 
 AF 11/12: I have discussed the silliness of this card with Jenna and Brady, and they're both on board.  
  BM 2/6/13: Changed toughness setting to trigger where creature dies to any damage to avoid layers. Probably tells a better story.  
@@ -307,7 +307,7 @@ AF 11/12: I have discussed the silliness of this card with Jenna and Brady, and 
 
 Some of the M15 oustide-designers wanted very elaborate cards, but James Earnest just wanted top-down hot soup, and wanted to make sure it kept the name [Hot Soup](https://web.archive.org/web/20140718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hot+Soup). I feel it was really the least we could do.
 
-![](http://media.wizards.com/2014/images/cardheaders/cardheader_cavesofkoilos.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Caves%20of%20Koilos)
+![](https://i.ormos.uk/61/d3/61d38c72327fda90ccff8f3c0172b9c8acb8b46b7d82943f78ddb94e792a3cb7.jpg)![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Caves%20of%20Koilos)
 
 TML 9/17/2013: New.  
  Max 10/8: For certain definitions of new.

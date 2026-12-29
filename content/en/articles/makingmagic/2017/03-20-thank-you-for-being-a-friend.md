@@ -84,7 +84,7 @@ Before I do that though, let me quickly recap the philosophies of each color (ta
 
 **White**
 
-![](http://media.wizards.com/2017/images/daily/MM20170320_W.png)
+![](https://i.ormos.uk/20/95/209547709627ecc86e1034b3a7529b5330a551e37d996f66b7a5c69b17db2c6a.png)
 
 White wants peace.
 
@@ -98,7 +98,7 @@ White does want as many as possible to understand its motives and share them. Bu
 
 **Blue**
 
-![](http://media.wizards.com/2017/images/daily/MM20170320_U.png)
+![](https://i.ormos.uk/21/a9/21a9104aca6da669d8f7434e12a917e0a944edd8fd169c8de9890abc5ccb0285.png)
 
 Blue wants perfection.
 
@@ -114,7 +114,7 @@ As much as blue wishes to perfect itself, it also wants to perfect the world it 
 
 **Black**
 
-![](http://media.wizards.com/2017/images/daily/MM20170320_B.png)
+![](https://i.ormos.uk/32/6d/326dd90ac0c153f122610f4e7e81ddf096c5038c30f550235f860720c891a620.png)
 
 Black wants power.
 
@@ -130,7 +130,7 @@ There will always be those who suffer. Once again, this isn't black's doing. It'
 
 **Red**
 
-![](http://media.wizards.com/2017/images/daily/MM20170320_R.png)
+![](https://i.ormos.uk/5f/07/5f0706227afb6e7193c08ebfde4470aa4f666b45ff8a7468b96e557f4ab0f56b.png)
 
 Red wants freedom.
 
@@ -146,7 +146,7 @@ To outsiders, red might seem a bit chaotic, but that's only because others can't
 
 **Green**
 
-![](http://media.wizards.com/2017/images/daily/MM20170320_G.png)
+![](https://i.ormos.uk/e0/04/e0040addd51c6a57ddbbee6970291748b1ae4b37d98ede3209e8c6e00558a974.png)
 
 Green wants acceptance.
 
@@ -162,13 +162,13 @@ The problem is there's so much going on that it's easy to lose track of what's a
 
 On the back of every *Magic* card (okay, almost every *Magic* card—I'm looking at you, double-face cards) is a circle of the five colors known as the color wheel.
 
-![](http://media.wizards.com/2016/images/daily/MM20161114_Wheel.png)
+![](https://i.ormos.uk/cb/5c/cb5cc89f2867c405070825580f75bb608ee64ee7c38c17588869a44b61958586.png)
 
 Colors are allied with the two colors next to them and enemies with the two colors across from them. "[Pie Fights](/en/articles/makingmagic/2016/11-15-pie-fights)" talked about the five conflicts, so today we're talking about the five alliances.
 
 **The Importance of Restraint (White and Blue)**
 
-![](http://media.wizards.com/2017/images/daily/MM20170320_WU.png)
+![](https://i.ormos.uk/a2/4f/a24fae465494c156ec63c49f9a346ab5b16768543398b81d578c2b8ba7743178.png)
 
 To understand any two colors' alliance, we always start by looking at their shared enemy. For white and blue, that would be red. Red is about impulse, about following your gut, listening to your heart. Red is unpredictable and spontaneous. Red focuses on the short term, opting to worry about the long term when it becomes the short term sometime in the future.
 
@@ -182,7 +182,7 @@ To understand what white and blue disagree on, you need to look at their other a
 
 **The Importance of Choice (Blue and Black)**
 
-![](http://media.wizards.com/2017/images/daily/MM20170320_UB.png)
+![](https://i.ormos.uk/02/62/0262e5bd6e5e408e2b12aa5466880554e645e34f3d94dd26f5216052c0e25d1c.png)
 
 Blue and black's shared enemy is green. Green is about embracing the world as it is and understanding that everyone has a role to play in the greater ecosystem. As far as green is concerned, you are born into who you are and what role you will play. It isn't something you decide but rather something decided for you at birth.
 
@@ -196,7 +196,7 @@ Blue's other ally is white and black's other ally is red, which makes their conf
 
 **The Importance of Individualism (Black and Red)**
 
-![](http://media.wizards.com/2017/images/daily/MM20170320_BR.png)
+![](https://i.ormos.uk/f1/a6/f1a65962ab54f4e0c98613847bf58c7f259b6bd90ff6d7871a39d20175b6d520.png)
 
 Black and red's shared enemy is white. White is about prioritizing the needs of the group. White believes that each person should be making decisions based not on what helps them individually but rather on what helps the society at large, even if that decision is harmful to them personally.
 
@@ -210,7 +210,7 @@ Black's other ally is blue and red's other ally is green, which makes their conf
 
 **The Importance of Intuition (Red and Green)**
 
-![](http://media.wizards.com/2017/images/daily/MM20170320_RG.png)
+![](https://i.ormos.uk/e6/ef/e6ef7bbf5643505c6c200201079ab5bc1f9cadee94071a7f4b6fca0effef9cdd.png)
 
 Red and green's shared enemy is blue. Blue is about utilizing one's intellect to gather information to maximize its own potential. Because blue is so focused on making the right decisions, it is slow and methodical, relying on its smarts to make each decision correctly. This leads blue to adopt a preference for being cold and calculating, eschewing any internal processes that might lead it astray.
 
@@ -224,7 +224,7 @@ Red's other ally is black and green's is white, which makes their conflict one o
 
 **The Importance of Responsibility (Green and White)**
 
-![](http://media.wizards.com/2017/images/daily/MM20170320_GW.png)
+![](https://i.ormos.uk/c6/48/c648468e9f9a303d791211bb212dd2fc9c20b9e5c82614f390bc483c7bfb6e58.png)
 
 Green and white's shared enemy is black. Black is about discovering and exploiting opportunities to maximize one's ability to shape their role in the world. Black prioritizes itself and always makes decisions based on what will advance its causes the most. As a result of this way of thinking, black is willing to take advantage of others if doing so will help it achieve the power it craves.
 

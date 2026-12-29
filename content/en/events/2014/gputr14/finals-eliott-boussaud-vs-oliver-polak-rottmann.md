@@ -56,7 +56,7 @@ This was it. What had started with 1,509 players on Saturday morning had been re
 
 In theory, both were playing the same deck—actually one of the big stories of the weekend: After a lackluster showing at Pro Tour *Magic 2015*, Mono-Blue Devotion was able to celebrate a remarkable comeback at this Grand Prix. However, Boussaud's version was not exactly mono-blue, instead splashing white for [Detention Sphere](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere) and [Deicide](https://web.archive.org/web/20140810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deicide) out of the sideboard. Removal could certainly give Boussaud more options in the almost-mirror match but at the prize of having worse mana. Would that trade-off prove to be worth it?
 
-![](http://media.wizards.com/2014/events/gputr14/f_boussaud.jpg)
+![](https://i.ormos.uk/22/d0/22d06446c8380e0f4a9beb6d6fa93818234b8aa7c5b34013f64e3fd0319fa790.jpg)
 
 *Eliott Boussaud* 
 

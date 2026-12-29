@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/teamlogos/opportunity.jpg)
+![](https://i.ormos.uk/e1/8a/e18a670b7e29f347a8becc0cd3a1ecb701b0ed1530f3bdb8a1fdf5d485117ddd.jpg)
 
 Former EUreka members have come together to form a new team with two players from Italy, one from Poland, one from Sweden, and two from France, including a very famous Pro Tour Hall of Famer.
 

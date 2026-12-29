@@ -66,7 +66,7 @@ Nelson feels that most strategies hedged greatly against Black Devotion and [Sph
 
 Martin Juza (eighteen Grand Prix Top 8s, Two Pro Tour Top 8s) also feels that Standard is evenly split between Black and White-Black decks, [Sphinx's Revelation](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) decks, and more aggressive strategies like Green-White Aggro and Blue Devotion. He isn't surprised by the texture of the Standard format because he and his teammates did a good job testing for the event, mostly thanks to Frank Karsten. Juza believes Standard to be a format where most decks only have small edges on one another. In his opinion, the players that know their decks well will have a better chance of doing well this weekend because it's difficult to break a format that's already so well established.
 
-![](http://media.wizards.com/2014/events/ptm15/juza_feature.jpg)
+![](https://i.ormos.uk/c2/a1/c2a12f062ec7b622f8a6208053d6f79850648c7ee7bf685b486dd40abb764507.jpg)
 
 *Juza feels that Standard awards those that know their decks well, given the small amount of edge picking a deck for the metagame will give you in the large format.*
 
@@ -74,7 +74,7 @@ Hall of Famer Zvi Mowshowitz (nine Grand Prix Top 8s, four Pro Tour Top 8s) was 
 
 decks like Jund, Burn, and Naya Hexproof that weren't huge parts of the expected metagame coming into this event. Also, Mowshowitz was surprised to see how many non-[Ætherling](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling) creatures showed up in the sideboards of the [Sphinx's Revelation](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) decks. Cards like [Nightveil Specter](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter), [Archangel of Thune](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+of+Thune), and even [Pack Rat](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat) have all been unexpected inclusions out of the control decks' sideboards.
 
-![](http://media.wizards.com/2014/events/ptm15/zvi_feature.jpg)
+![](https://i.ormos.uk/d7/4b/d74b8ba78d6c55f1b7efcaa458cdc1807bb90f085148623f910f4f5e7226c561.jpg)
 
 *Hall of Famer Zvi Mowshowitz was surprised by some of the unique options people came equipped with out of their Standard sideboards.*
 

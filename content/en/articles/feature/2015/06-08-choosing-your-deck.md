@@ -85,7 +85,7 @@ There are many advantages to copying a tournament-winning decklist. Perhaps most
 
 Take, for example, Mono-red Aggro in Standard. A countless number of players play Mono-red, and incorporate their own instincts, experiences, and opinions into their decklists. They play the number of lands that they feel is correct, they structure their deck in the way they think will give them the best chance of winning, and they sideboard the cards they predict to be the most helpful. There's no guarantee that any one individual will be exactly correct, but over time, the better versions of the deck will win more, and their characteristics will be incorporated into future versions of Mono-red. It's Charles Darwin's theory of survival of the fittest!
 
-![](http://media.wizards.com/2015/images/daily/cardart_SurvivaloftheFittest.jpg)
+![](https://i.ormos.uk/dc/09/dc09ac65c5a34050c64ff9f3f53e5e2780a6268a9944143ccdea420cdd6deb0d.jpg)
 
 [Survival of the Fittest](https://web.archive.org/web/20150608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=383118) | Art by [Shelly Wan](https://web.archive.org/web/20150608000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Shelly%20Wan%22%5D)
 

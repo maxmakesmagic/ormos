@@ -58,7 +58,7 @@ A community that is all-but cut off from the other parts of the globe—being de
 
 Argentines have been popping up at Grand Prix across the globe, putting themselves on the international stage. I sat down with Sebastian Pozzo, and talked with him about his recent three-week *Magic* excursion to North America last month. He competed in three tournaments (the MOCS, Grand Prix Toronto and Grand Prix Atlantic City), visited family in the Northeast, and took in some sightseeing in New York City. Many might have called this a vacation, but Pozzo disagreed.
 
-![](http://media.wizards.com/2015/events/gpbue15/gpbue15_pozzo.jpg)  
+![](https://i.ormos.uk/26/98/2698da4b1cfad1ce77108d5aa6b3fcd99470934c23a674b846c72be634e78dbb.jpg)\
 *Sebastian Pozzo*
 
 “Calling it a vacation would mean that I wasn’t focused on the tournaments,” he said. “I mean, there was a lot of fun, and in the end it was what it was, but I would not call it a vacation.” He laughed a little, the mid-twenties Buenos Aires native with a bouncy head of hair has a fun smile, and really tries to engage when he talks to you. Though he worries a bit about his English, he is much better at communicating than he thinks.
@@ -73,7 +73,7 @@ Though the “vacation” aspects of the trip were good, for Pozzo the trip was 
 
 Pozzo said of del Moral Leon, “He really wants to win, always,” he continued, “and I realized that sometimes I don’t play like that.” He said that if the tournament seems “easy” or “not his format” he can take less time, and make more mistakes. Watching the Spanish player treat every game as if it were the Pro Tour finals showed Pozzo the mindset a champion needs to have.
 
-![](http://media.wizards.com/2015/events/gpbue15/gpbue15_pozzo-leveratto.jpg)  
+![](https://i.ormos.uk/d1/f0/d1f061eddce8312d2469c0224af6aea8faeaa05b01f3c266408d95b07ad9562e.jpg)\
 *Sebastian Pozzo and Matias Leveratto*
 
 Pozzo admits that much of his Grand Prix Top 8, when he was eighteen “was more luck than anything,” but now he knows how better to improve his game. He competed in a smaller tournament when he got back home, and though in the past he wouldn’t have paid it much mind, he focused strongly on it, and won. “It felt very good, and if I had not focused, I could have easily made a mistake and lost the tournament.” In the same week, he finished in the semifinals of an online PTQ. Another tournament he treated as if it were a Pro Tour. He’s already trying to apply what he learned abroad.

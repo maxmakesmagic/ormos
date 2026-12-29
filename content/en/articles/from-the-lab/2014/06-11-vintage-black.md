@@ -79,7 +79,7 @@ render_recovery:
 ---
 Welcome, laboratorians! It's *Vintage Masters* Week, and that means that today I'll be talking about some of my favorite cards from the set. *Vintage Masters* has a lot of goodies for combo players, many of which are brand new to **Magic Online**. I dug into the set this week and picked out a few cards to build weird decks around.
 
-![](http://media.wizards.com/images/magic/daily/ftl/2014/ftl_wk23_303_yawgmothsbargain.jpg)
+![](https://i.ormos.uk/ec/1d/ec1d4d6589b57c288686c679d74602c5ec74198a87bc78f942b76032cd3fca2b.jpg)
 
 [Yawgmoth's Bargain](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Bargain) | Art by [Michael Sutfin](https://web.archive.org/web/20140611000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22michael%20sutfin%22%5D)
 

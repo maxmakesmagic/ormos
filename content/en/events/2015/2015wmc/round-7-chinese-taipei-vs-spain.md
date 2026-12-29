@@ -56,7 +56,7 @@ In this, the final round of the first day of play, Spain met the team of Chinese
 
 The two teams had come up with some interesting decks for the Unified Standard portion of the event, including a sweet Green-Blue Eldrazi Ramp, Esper Tokens, and a [Rally the Ancestors](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Ancestors) deck without the usual blue component. Rounding out the ticket was Esper Dragons as well as one copy of the ubiquitous Atarka Red on each side.
 
-![](http://media.wizards.com/2015/events/2015wmc/r7_taipei_spain.jpg)  
+![](https://i.ormos.uk/f6/61/f6617529ae82f3f33073cd87c19f6aceeb7e61ee41eb720ae6f18bd8955baa2c.jpg)\
 *Chinese Taipei and Spain were in the deciding match for Day one. Who would advance to Day Two's pool play?*
 
 **Seat B: Huang Ta-Chi (G/U Ramp) vs. Antonio Del Moral León (Abzan Rally)**
@@ -87,7 +87,7 @@ Huang Ta-Chi 2 - Antonio Del Moral León 1
 
 Things could also play out very differently in this matchup, as Huang proved with the second game. [Zurgo Bellstriker](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zurgo+Bellstriker), [Monastery Swiftspear](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear), and [Abbot of Keral Keep](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abbot+of+Keral+Keep) on consecutive turns laid the foundation, [Hordeling Outburst](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst) and [Atarka's Command](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atarka%27s+Command) wrapped things up.
 
-![](http://media.wizards.com/2015/events/2015wmc/r7_huang.jpg)  
+![](https://i.ormos.uk/f9/08/f9085f681293ccd2b25e1f717b19dc21be9e64e1416e75653b91d3f867b18632.jpg)\
 *Gold level pro Huang Hao-Shan faced multiple uphill battles against Alfredo Rodriguez Fernandez in his match.*
 
 Huang had almost the perfect opening for the final game, with [Monastery Swiftspear](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) into [Dragon Fodder](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Fodder) into [Hordeling Outburst](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst). However, Huang soon had to realize that Esper Dragons could in fact beat even that, given the perfect answers at the perfect time.
@@ -104,7 +104,7 @@ In a recurring theme of the weekend, the Atarka Red player had trouble keeping a
 
 When Chen cast [Duress](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress), he saw the combo of [Become Immense](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Become+Immense) plus [Temur Battle Rage](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Battle+Rage) uselessly idling in Vincente's hand, waiting for a creature. A creature came, of course, but by that point Vincente was already facing [Jace, Telepath Unbound](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Telepath+Unbound) as well as [Hangarback Walker](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker), both inexorably ticking up and eventually taking the game.
 
-![](http://media.wizards.com/2015/events/2015wmc/r7_vincente.jpg)  
+![](https://i.ormos.uk/e6/fb/e6fb189f59885cad3c71281cc58a8f771139dc6bb2a270c4ee527a82667dd198.jpg)\
 *With one loss away from elimination, Daniel Vincente and Team Spain needed a good series of games to survive.*
 
 Vincente had [Monastery Swiftspear](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear) on turn one, while Chen had [Duress](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress). He got to see three lands, one [Fiery Impulse](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Impulse), and one [Wild Slash](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Slash) in his opponent's hand, and the Slash didn't even stay. One [Silkwrap](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silkwrap) later and Vincente was completely without board presence too. It seemed like this might be a quick match, even more so once Chen summoned [Dragonlord Ojutai](https://web.archive.org/web/20151211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai).

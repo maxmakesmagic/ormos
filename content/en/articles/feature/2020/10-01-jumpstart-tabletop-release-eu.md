@@ -65,7 +65,7 @@ render_recovery: []
 
 **London, UK – October 1, 2020**: Following news about production and shipping delays, we're happy to announce today that *Jumpstart* is launching in the EU in tabletop form on October 16, 2020. The physical release in the EU follows the launch in other regions and a limited-time event that took place on *Magic: The Gathering Arena* back in July. *Jumpstart* has been designed to be played quickly and easily, making it one of the best ways to pick up and play the game.
 
-![JMP](https://media.wizards.com/2020/images/daily/JMP%20Picture1.jpg)
+![JMP](https://i.ormos.uk/ac/b6/acb67b20f9114b82d863c4f2a1c2f40c0cd85a6c1a6d7de692d6122179c2bd3a.jpg)
 
 *Jumpstart* lets players experience *Magic*'s rich history and exciting gameplay in a quick and accessible manner. No assembly or deck building is required, as players just need to open two of the individually themed packs of cards and combine them to create the deck they play with, allowing for over 100 different combinations. Jumpstart is the most accessible way to dive into the fun of *Magic: The Gathering,* and the themed boosters make it the perfect choice for fun and exciting matches with friends.
 

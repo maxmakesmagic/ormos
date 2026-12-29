@@ -113,7 +113,7 @@ The *Dominaria* cycle will count all events that take place from February 26, 20
 
 The *Core 2019* cycle will count all events that take place from June 11, 2018 to September 16, 2018 (14 weeks)
 
-![](http://media.wizards.com/2017/images/daily/hVoEsiqBL4_PRO_CLUB.jpg)
+![](https://i.ormos.uk/44/32/443212aed96b150fdb9e1b8237b63551e2fde5f6fe68fb437043550a9b163db6.jpg)
 
 *Editor's Note: The* Magic: The Gathering *Premier Event Invitation Policy published a date of September 16, 2018 for determining 2018 World* Magic *Cup captaincy, 2017-18 Player of the Year, and 2017-18 Rookie of the Year, and that date has been communicated to players confirming when the cutoff for those races are. The 2017-18 season will be honoring the September 16, 2018 date for determining the captains of the 2018 World* Magic *Cup and the 2017-18 Player of the Year and Rookie of the Year races rather . For full information, please refer to the [Premier Event Invitation Policy](https://web.archive.org/web/20170719000000/https://wpn.wizards.com/en/document/magic-premier-event-invitation-policy). Note that the date for determining the 2018 World Championship will remain for August 5, 2018, as per what is reflected in the Invitation Policy.* 
 

@@ -72,7 +72,7 @@ Paton began to go wide with two copies of [Master of Waves](https://web.archive.
 
 From there, Peters marched virtually uncontested to complete control of the game.
 
-![](http://media.wizards.com/2015/events/gpoma15/SF_peters.jpg)
+![](https://i.ormos.uk/55/23/5523833ba982f5afa4db92838493467f5bb5b25df36d0da94d07f718a262787b.jpg)
 
 “Let’s just go to Game 2,” Paton said as me gathered up his cards in play when he was left without any defenses.
 
@@ -88,7 +88,7 @@ Despite playing a few more creatures, Paton didn’t quite have the opportunity 
 
 After falling to 1 life, the crack back was enough for Paton to strike through for lethal: Peters had miscalculated his padding against Paton’s potential attacks, and the games were now tied at one a piece.
 
-![](http://media.wizards.com/2015/events/gpoma15/SF_paton.jpg)
+![](https://i.ormos.uk/3f/89/3f8966fe568143a53af544afaa8b0a37019dc89bff9010ca6a62d3843915007b.jpg)
 
 The third game was a brisk start for Paton: [Tidebinder Mage](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidebinder+Mage) to slow down Peters’ mana as a quick [Kira, Great Glass-Spinner](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kira%2C+Great+Glass-Spinner) joined the fray. It looked great for Paton until [Choke](https://web.archive.org/web/20150112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Choke) resolved.
 

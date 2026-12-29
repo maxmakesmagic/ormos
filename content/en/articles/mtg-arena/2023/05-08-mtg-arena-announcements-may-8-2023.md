@@ -89,19 +89,19 @@ render_recovery:
 
 The second *March of the Machine* festival is happening now through May 10, and you can score five legendary team-up card styles for wins! Play Historic Brawl using [a 100-card Historic Brawl deck](/en/articles/mtg-arena/2019/10-18-mtg-arena-formats#historicbrawl) led by your favorite legendary creature or planeswalker and rack up wins to add these card styles to your collection:
 
-![Kogla and Yidaro card style](https://media.wizards.com/2023/images/daily/KoglaandYidaro.png) ![Errant and Giada card style](https://media.wizards.com/2023/images/daily/ErrantandGiada.png) ![Drana and Linvala card style](https://media.wizards.com/2023/images/daily/DranaandLinvala.png) 
+![Kogla and Yidaro card style](https://i.ormos.uk/7b/5d/7b5d4cfcd3810071cf6038e1e39c4634704838bb30658acf689b90cef2a25e2f.png) ![Errant and Giada card style](https://i.ormos.uk/a7/c9/a7c912273c755f4c70a7169b94cf41d1d582e74cca8b4a4d6bad6fda11bb3c68.png) ![Drana and Linvala card style](https://i.ormos.uk/d2/bd/d2bddc1ba0e211b9bade38dcaf9ad17e07e0b23d1cd0ab6076a55dc8edcd0b6c.png)
 
-![Djeru and Hazoret card style](https://media.wizards.com/2023/images/daily/DjeruandHazoret.png) ![Inga and Esika card style](https://media.wizards.com/2023/images/daily/IngaandEsika.png) 
+![Djeru and Hazoret card style](https://i.ormos.uk/7a/91/7a914b486d3d886cce803c786ee3200b897c4ea3f461b21c102c4b9873f63350.png) ![Inga and Esika card style](https://i.ormos.uk/9f/2f/9f2f63edc00b11300a1b8264e83c99b28e2c1e90cb67d39b1292812f27b07982.png)
 
 ## Thursday, *March of the Machine: The Aftermath* Arrives on *MTG Arena*!
 
-![March of the Machine: The Aftermath logo](https://media.wizards.com/2023/images/daily/logo_mat.png) 
+![March of the Machine: The Aftermath logo](https://i.ormos.uk/63/5e/635ee50dda526efe055b0a4a8b6803e6fea5d958a77d70d74c0c95450f84732f.png)
 
 *   [Check Out the Card Image Gallery](/en/articles/card-image-gallery/2023/05-02-march-of-the-machine-the-aftermath-card-image-gallery)
 
 *March of the Machine: The Aftermath* is a set of 50 new Standard-legal cards that focuses on the story, the characters, and what comes next in a Multiverse forever changed by the Phyrexian invasion. Players will be able to collect *March of the Machine: The Aftermath* cards on *MTG Arena* by opening packs, playing in *March of the Machine: The Aftermath* Limited events, or crafting them using wildcards of the appropriate rarity.
 
-![March of the Machine: The Aftermath packs on MTG Arena, showing 1 pack for 200 gems or 1,000 gold, and 10 packs for 2,000 gems or 10,000 gold](https://media.wizards.com/2023/images/daily/mat_pack.jpg) 
+![March of the Machine: The Aftermath packs on MTG Arena, showing 1 pack for 200 gems or 1,000 gold, and 10 packs for 2,000 gems or 10,000 gold](https://i.ormos.uk/d0/30/d030f394c4b395948314b983bb1eb0e4c2cdf5ebe0c629b2dd2d41927fb118aa.jpg)
 
 ### A Note on Golden Packs
 
@@ -109,13 +109,13 @@ Purchasing *March of the Machine* or *March of the Machine: The Aftermath* packs
 
 ### Drafting *March of the Machine: The Aftermath* on *MTG Arena*
 
-![March of the Machine: The Aftermath Premier Draft event screen with wins progress bar and event description](https://media.wizards.com/2023/images/daily/mat_draft.jpg) 
+![March of the Machine: The Aftermath Premier Draft event screen with wins progress bar and event description](https://i.ormos.uk/f7/cd/f7cdcec4b98a66d3bf61406789e808d3690785146b86a93d12f752ab265b7d7c.jpg)
 
 You'll also be able to draft *March of the Machine: The Aftermath* on *MTG Arena*! Each *March of the Machine: The Aftermath* Limited pack will contain both a card from the Multiverse Legends bonus sheet and a card from *March of the Machine: The Aftermath*! Keep reading for more information on our upcoming event schedule!
 
 ## May Qualifier Weekend Kicks Off Friday
 
-![Qualifier Weekend begins Friday, May 12, with Qualifier Play-In Best-of-Three and then the Qualifier Weekend event on Saturday and Sunday, May 13–14](https://media.wizards.com/2023/images/daily/6odrihebrav9.jpg) 
+![Qualifier Weekend begins Friday, May 12, with Qualifier Play-In Best-of-Three and then the Qualifier Weekend event on Saturday and Sunday, May 13–14](https://i.ormos.uk/9e/62/9e625a21e69165bd697deb8ce08b279d8d64faa2c8c58eb764985be175ac2467.jpg)
 
 This weekend is May's epic competitive play pairing of events that can launch you into the top levels of *MTG Arena* Premier Play—and these are the first that can put you on the path to Arena Championship 4!
 
@@ -157,7 +157,7 @@ A few of our incredible content creators who stopped by, challenged our communit
 
 ## Arena Championship 3, May 27–28
 
-![Arena Championship logo](https://media.wizards.com/2022/images/daily/logo_arenachampionship.png) 
+![Arena Championship logo](https://i.ormos.uk/3c/2f/3c2f047672c69a8b398e4565d7e6adff0f803f8f2df9f6b763114bf13c0a79e9.png)
 
 The top of the *MTG Arena* Premier Play mountain is in sight: [Arena Championship 3 is just a few weeks away](https://magic.gg/events/arena-championship-3)! [The top players who have qualified](https://magic.gg/standings/arena-championship-3) will face off in *March of the Machine* Draft and Standard matches to determine who's the best of the best, who takes a piece of a $200,000 prize pool, and who gets invited to the *Magic* World Championship!
 
@@ -252,7 +252,7 @@ The May 2023 Ranked Season begins April 30 at 12:05 p.m. PT and ends on May 31 a
 *   Diamond Reward: 4 *March of the Machine* packs + 1,000 gold + Change the Equation card style card style + Nahiri's Warcrafting card style
 *   Mythic Reward: 5 *March of the Machine* packs + 1,000 gold + Change the Equation card style + Nahiri's Warcrafting card style
 
-![Change the Equation card style](https://media.wizards.com/2023/images/daily/cardstyle_change_equation.png) ![Nahiri's Warcrafting card style](https://media.wizards.com/2023/images/daily/cardstyle_nahiris_warcrafting.png) 
+![Change the Equation card style](https://i.ormos.uk/89/65/8965ccc082e797b23d5653ac73da894ce69d4b4ae38ba8696fa0ab2e0406e689.png) ![Nahiri's Warcrafting card style](https://i.ormos.uk/28/d7/28d76f145086d88dbf533dcc234a906bc738c8e2465de0ac288a3e016bc2c577.png)
 
 * * *
 

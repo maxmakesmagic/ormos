@@ -62,11 +62,11 @@ As the weekend progressed we saw it all. The feature match area played host to e
 
 It's no surprise the Dragons are the real headliners of *Core Set* Magic 2019. [Nicol Bolas, the Ravager](https://web.archive.org/web/20180723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+the+Ravager) was one of the most successful cards on the weekend and it was everywhere at the top tables. In sealed deck, players would heavily bias their decks and manabases to be able to cast the amazingly powerful card. In draft, I even saw (23) Alexander Hayne hate draft a [Nicol Bolas, the Ravager](https://web.archive.org/web/20180723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+the+Ravager) to prevent his opponent's at the table from having a shot to cast it against him.
 
-![](http://media.wizards.com/2018/events/gpsac18/2018_GPSAC_AlexHayne_NicolBolas.jpg)
+![](https://i.ormos.uk/fc/37/fc371e8f0e5af18f429a2d8c6f665aab630c1b91e7b5599be827366d89a278ca.jpg)
 
 But [Nicol Bolas, the Ravager](https://web.archive.org/web/20180723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+the+Ravager) wasn't the only one out in full force. We saw plenty of players around the draft tables on Sunday playing their favorite dragons. Josh Utter-Leyton had a deck with two copies of [Arcades, the Strategist](https://web.archive.org/web/20180723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcades%2C+the+Strategist) in his Bant midrange deck. Palladia-More, the Ruiner could be found ruining the opponent's day by being the most difficult to fight dragon. [Vaevictis Asmadi, the Dire](https://web.archive.org/web/20180723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vaevictis+Asmadi%2C+the+Dire) nearly pushed Pro Tour Hour of Devestation semi-finalist Yam Wing Chun into our top 8. And [Chromium, the Mutable](https://web.archive.org/web/20180723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromium%2C+the+Mutable) was a shooting star coming into play and decimating the opponent's battlefield by devouring their best creature each time it hit the battlefield.
 
-![](http://media.wizards.com/2018/events/gpsac18/2018_GPSAC_DoubleDragonandTezzeret.JPG)
+![](https://i.ormos.uk/d9/00/d900d422342774b892dc2c2efba121616e5a36fb6616722f28797acbbf8e66ed.jpg)
 
 The Elder Dragons are here to stay. These mythic rares are among the best cards in Core Set Magic 2019 and they showed off their learned skills over years in the multiverse!
 
@@ -74,7 +74,7 @@ The Elder Dragons are here to stay. These mythic rares are among the best cards 
 
 (22) Ben Stark is the cream of the crop when it comes to Magic talent. The Hall of Famer's limited prowess is nearly unmatched and he showed more of his impressive skills this weekend.
 
-![](http://media.wizards.com/2018/events/gpsac18/2018_GPSAC_BenStarkMonoUMill.jpg)
+![](https://i.ormos.uk/ad/f6/adf6f9b1df32258e336d79e485d7aa8c281326f9311d15015b1666407b076b63.jpg)
 
 Ben is known for learning how to draft a format and draft it well. With learning how to draft a new set like Core Set Magic 2019, you end up learning a few tricks. Sometimes, those tricks show themselves is really special and surprising decks. In his first draft of the weekend, [Ben managed to put together a mono blue deck](/en/events/2018/gpsac18/drafting-mono-blue-mill-with-22-ben-stark) that was designed to run the opponent's out of cards in their libraries. He managed to win the first two matches with his deck, before falling in the finals of his first draft to a stellar white-red aggro deck, but he opened the eyes of many players here this weekend.
 
@@ -84,7 +84,7 @@ Ben managed to identify which cards were going to be under-drafted and how he co
 
 Making Day 2 of a Grand Prix is an accomplishment. For a limited Grand Prix, after round eight you need to have won six of your first eight matches, no easy task, of which only 239 players manage to complete. After that, to come back on Sunday and win six straight matches in a new draft format is a real feat. Victor Reyes, Shengling Hu, and Marcus Luong were the three players that manage to do that this weekend. Reyes and Hu ended up with twelve wins for their efforts, but Marcus Luong managed to reach the top eight and had one of the best decks I've ever seen this weekend. His top eight deck had three copies of [Volley Veteran](https://web.archive.org/web/20180723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volley+Veteran), plenty of Goblins, and [Goblin Trashmaster](https://web.archive.org/web/20180723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Trashmaster) to pump them all up!
 
-![](http://media.wizards.com/2018/events/gpsac18/2018_GPSAC_UndefeatedPhoto.JPG)
+![](https://i.ormos.uk/3c/6a/3c6a0f61c0ec000f9dc06c2404ca6c770390eb284eb2fd800887ff1e8e7ea151.jpg)
 
 If you're looking to play some *Core Set* Magic 2019 limited, I wrote a break down of what these top drafter were doing this weekend, you can find that [here](/en/events/2018/gpsac18/the-undefeated-drafters-from-grand-prix-sacramento).
 
@@ -98,4 +98,4 @@ Richard came into the weekend having never done a Core Set Magic 2019 draft. “
 
 Congratulations to your Grand Prix Sacramento Champion Richard Liu!
 
-![](http://media.wizards.com/2018/events/gpsac18/2018_GPSAC_TrophyShot_9.JPG)
+![](https://i.ormos.uk/0f/f5/0ff53fafb1a7751398d31392e69e3e6bb991ed455dbcef8cc13a7d42c8d4218b.jpg)

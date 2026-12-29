@@ -63,11 +63,11 @@ render_recovery: []
 ---
 Only four players remain with a chance to make it into the Vintage Super League, and by the end of tonight we will know exactly who our new tenth player is.
 
-![](http://media.wizards.com/2015/mtgo/VSL_S4_LCQ_Wk3_Bracket.jpg)
+![](https://i.ormos.uk/c8/be/c8be392d4135a6bcca1b3dc37c698714149374bbc406a482ea3438e452dae891.jpg)
 
 The two players with the best shot are Reid Duke and Nick Detwiler, as each still has a loss to give in the double-elimination bracket.
 
-![](http://media.wizards.com/2015/mtgo/VSL_S4_Teaser.jpg)
+![](https://i.ormos.uk/31/db/31dbf16336ea5a4ecd6b19b5a9e05ef3ff6e8cd44bb623df976de68a5cf412ae.jpg)
 
 If Olle Rade or David Ochoa wants to win this event, they will have to rattle off four straight wins tonight. That said, it’s been done before (including by me, Randy Buehler, to win VSL Season 3 when we also used a double-elimination format).
 

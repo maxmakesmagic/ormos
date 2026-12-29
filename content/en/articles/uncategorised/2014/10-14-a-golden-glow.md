@@ -81,7 +81,7 @@ render_recovery:
 
 Welcome to the multicolored (aka gold) wing of the Multiplayer Hall of Fame! This wing of the hall celebrates the colors working together to make some of the most fantastic and loved cards in *Magic*'s history. Keep your shades on and don't stare directly at the cards. They shine brightly!
 
-![](http://media.wizards.com/2014/images/daily/cardart_perniciousdeed.jpg)
+![](https://i.ormos.uk/4b/e3/4be3a14bfb3d3229085970286d6bfa887cbc512f122109d6e844781b8ce6f934.jpg)
 
 [Pernicious Deed](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed) | Art by [Christopher Moeller](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Christopher%20Moeller%22%5D)
 

@@ -76,7 +76,7 @@ render_recovery:
 ---
 What *is* Commander? It's a simple question with plenty of ways to answer it.
 
-![](http://media.wizards.com/2015/images/daily/cardart_LivingLore.jpg)
+![](https://i.ormos.uk/bb/0e/bb0e4fc08fa61c89865a7b889ed5015f5fc886cde5e30f869a1cb3d6b7cf7562.jpg)
 
 [Living Lore](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Lore) | Art by [Jason Felix](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason%20Felix%22%5d)
 
@@ -108,7 +108,7 @@ When every player is committed to ensure great experiences—for themselves *and
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_BloodsoakedChampion.jpg)
+![](https://i.ormos.uk/a4/90/a490fd06f86b7f996181e583ae9689e40241f8638407f316c28ec1f5b63a5a7a.jpg)
 
 [Bloodsoaked Champion](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodsoaked+Champion) | Art by [Aaron Miller](https://web.archive.org/web/20150402000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Aaron+Miller%22]) 
 

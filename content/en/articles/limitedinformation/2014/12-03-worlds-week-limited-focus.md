@@ -115,7 +115,7 @@ Normally, in a team GP, you are there with your friends or repeat GP teammates. 
 
 Practicing the actual build of these Team Sealed pools is going to give the teams that have done it a strong advantage.
 
-![](http://media.wizards.com/2014/images/daily/cardart_predatoryadvantage.jpg)  
+![](https://i.ormos.uk/b5/f8/b5f88a860341848f5451c2fdd8ecc1b0de647851d87faaf68dcd07f94d379138.jpg)\
 [](https://web.archive.org/web/20141203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=180602)[Predatory Advantage](https://web.archive.org/web/20141203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predatory+Advantage) | Art by [Raymond Swanland](https://web.archive.org/web/20141203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Raymond%20Swanland%22%5D)\]
 
 The teams that advance to Day Two get to do it all over again. That's right, the first part of Day Two is Team Sealed yet again. As you can imagine, the teams are going to put in as much practice as possible before the event, as it represents such big chunk of the actual play there.

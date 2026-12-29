@@ -63,7 +63,7 @@ We took a look at the [practice *Kaladesh* Sealed pool](/en/events/2016/gpmil16/
 
 "I've been here long enough. Give me some cards already," Calcano laughed. The three took a look at the Sealed pool, trying to divine the best way to go. They quickly divided up the colors and dug in.
 
-![](http://media.wizards.com/2016/events/gpmil16/gpmil_sealed_trio.jpg)
+![](https://i.ormos.uk/2f/35/2f3512896945247ce775ef00830f48bb34737412c1cfc2cf576775b5bd68496a.jpg)
 
 "Two of the best uncommons in the set!" Was the first exclamation, as they saw [Whirler Virtuoso](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Virtuoso) and [Unlicensed Disintegration](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unlicensed+Disintegration). The crew was especially happy that [Spirebluff Canal](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirebluff+Canal) was right on top to go with it. But they were in for a bit of a surprise, as barely any of those colors were properly supported.
 
@@ -73,7 +73,7 @@ They quickly dissected the other colors. "Black is insane ... –ish," Nelson sa
 
 "Yeah, neither have I. It must be, yeah?" was Soorani's reply.
 
-![](http://media.wizards.com/2016/events/gpmil16/gpmil_sealed_building.jpg)
+![](https://i.ormos.uk/20/da/20da1f696761ec196c1fd39fae4b5d42c901335c62ac2488e3599fab895f39cf.jpg)
 
 "Woah! That card's a bomb!" Calcano exclaimed. The whole group looked at what he was talking about. It was a [Cowl Prowler](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cowl+Prowler). They were skeptical. Calcano implored, "It's a 6/6; you *can't* kill it. You just can't!" Begrudging, accommodating nods all around.
 
@@ -87,7 +87,7 @@ Nelson tried to mollify Calc's strong position, "Are the \[two [Servant of the C
 
 After shuffling around cards, trying to figure out what combat tricks to play—[Blossoming Defense](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blossoming+Defense) or [Ornamental Courage](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornamental+Courage), etc.—they realized the deck was dreadfully low on artifacts. [Underhanded Designs](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underhanded+Designs) wasn't exactly best in such a deck. "I think we only have five right now," Nelson said. This was *after* they shoved in all the artifact creatures Calcano suggested—including the third "bomb" [Aradara Express](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aradara+Express), despite the two others lamenting the text "Crew 4".
 
-![](http://media.wizards.com/2016/events/gpmil16/gpmil_sealed_bigdudes.jpg)
+![](https://i.ormos.uk/54/78/5478687ddbd4ed49504c186ff6309817b4e14d5cdd0aea7afa9a0a4d2bf89139.jpg)
 
 As they started reconfiguring, Calcano picked back up some discarded piles and said, "Wait, I think White's pretty good." He laid out [Propeller Pioneer](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Propeller+Pioneer), two [Skyswirl Harrier](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyswirl+Harrier), [Fairgrounds Warden](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fairgrounds+Warden), [Glint-Sleeve Artisan](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint-Sleeve+Artisan), and [Fragmentize](https://web.archive.org/web/20161210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fragmentize). Nelson shot Soorani a quick look. It was not in fact "doo-doo town," as suggested earlier.
 
@@ -95,7 +95,7 @@ They quickly laid out the new cards. "I think this is a Green-White deck," Soora
 
 "Ok. Ok. Let's keep it on one deck for now. Over here are a pinch hitters, ok?" Calcano took the also-rans from the last build and kept them visible, but clearly out of the way.
 
-![](http://media.wizards.com/2016/events/gpmil16/gpmil_sealed_build.jpg)
+![](https://i.ormos.uk/20/d5/20d57759478239883a0f91174a58374e47872947ecaab6113444e3ede11df2bd.jpg)
 
 The curve of the new build was cleaner, but as Soorani said, "Now we're running like zero removal, and there's only so much beef we can fit at the top." He looked at Calcano, who smiled and shrugged. Cards were flying around, and combat tricks were replacing removal spells, "bombs" were getting tossed out with the garbage—the build was coming together.
 

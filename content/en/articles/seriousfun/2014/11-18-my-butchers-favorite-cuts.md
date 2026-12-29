@@ -84,7 +84,7 @@ This new Mardu deck started out much the same way many of my decks begin: I have
 
 With [Butcher of the Horde](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+the+Horde) as the first cards in the deck, I know that I'll be including at least red, black, and white in the deck. I prefer to limit the colors in my deck to two, so going up to three is already stretching my comfort zone, but it shouldn't be too bad. Since I know the colors of the deck, I do a quick search through my cards for other cards in those colors that I really want to play. I know this is not the best way to build a deck loaded with synergy, but it is the best way to build a deck with cards I'm wanting to play, so this is usually my second step. This rarely takes too long. I keep my cards in a library card catalog. When I have a card I'm particularly interested in seeing in a deck, I stand it up in the drawer while all the other cards are lying down. It makes it pretty obvious which cards I'm dying to get into decks.
 
-![](http://media.wizards.com/2014/images/daily/demigod.jpg)
+![](https://i.ormos.uk/23/c5/23c573635c80a8bd661b72ea447120cdb86abe155dd7fbca63aef8816ab69b19.jpg)
 
 The [Demigod of Revenge](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demigod+of+Revenge) just seems like an interesting option for a deck with [Butcher of the Horde](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+the+Horde). The Demigod offers another big creature that needs to be dealt with, and it can be sacrificed to the Butcher in a pinch. It does come back fairly easily, since I'll regularly draw multiple copies. I'm reluctant to suggest it is a good card to sacrifice to Butcher since it costs more than the Butcher, but it is certainly an option and that is enough "synergy" for me to include it.
 
@@ -92,7 +92,7 @@ The [Demigod of Revenge](https://web.archive.org/web/20141118000000/http://gathe
 
 Another card I spotted in my drawer?
 
-![](http://media.wizards.com/2014/images/daily/sorin.jpg)
+![](https://i.ormos.uk/3f/f9/3ff92b2c584cedce5fc2b4cd76839c3eccbbbe3365f9815eaa8bcf23a390592e.jpg)
 
 I had recently picked up a couple more copies of [Sorin, Lord of Innistrad](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%2C+Lord+of+Innistrad), and this seemed like the right deck to run them. The Vampires Sorin creates can certainly be sacrificed to the Butcher. Since it seemed likely at this point that the deck would likely have several creatures in it, being able to get a few copies of his emblem in play also seemed like a good plan.
 
@@ -110,7 +110,7 @@ I don't really need, or want, to go any farther than that at this point. All I'm
 
 While I like the idea of sacrificing the [Demigod of Revenge](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demigod+of+Revenge) to the [Butcher of the Horde](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+the+Horde), then using a new [Demigod of Revenge](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demigod+of+Revenge) to bring the sacrificed one back, I expect that I won't have another Demigod in hand as often as I might want. Sacrificing a 5/4 flier to get haste, vigilance, or lifelink just seems like a bad plan, so I'll want other creatures to sacrifice. Sorin makes 1/1 black Vampires, but when I was looking for other ways to make cheap creatures, there was another card staring at me.
 
-![](http://media.wizards.com/2014/images/daily/luminarch.jpg)
+![](https://i.ormos.uk/20/f1/20f172188f8b34475c860f2d30f341b163a92fbf053cda14e21cb75b71da2a14.jpg)
 
 I'm a little hesitant to run the [Luminarch Ascension](https://web.archive.org/web/20141118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Luminarch+Ascension) here. Nothing encourages people to attack you like a card that tells everyone to attack you or they'll have to deal with 4/4 Angels for two mana. However, it's another card I wanted to try out. And hey, 4/4 Angels for two mana!
 

@@ -74,7 +74,7 @@ We're happy to announce that in partnership with the Epic Games Store, *MTG Aren
 
 How soon? This week soon.
 
-![](https://media.wizards.com/2020/images/daily/hw37asdYYD99.jpg)
+![](https://i.ormos.uk/90/57/9057f826bb89217379a22d56a08ab6cb4634602fdb0b3b0eb78c1e232311e806.jpg)
 
 Starting on June 25, 2020, players will be able to download *MTG Arena* for macOS through the Epic Games Store. Our macOS release will feature full cross-platform support in parity with our Windows client, including the upcoming release of *Core Set 2021*. New and current players will find the same cards, formats, events, play queues, and features on macOS as they can on Windows.
 

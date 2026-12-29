@@ -87,7 +87,7 @@ Excited to read their replies? Me too! Let's take a look:
 
 On the other side, you have Vraska, who is very much strapped onto a roller coaster at the end of the *Ixalan* story. Jace's injury is causing him to have a very violent psychic reaction. He's a telepath. What happens when a telepath receives a telepathic injury? The answer in this case is that not only does his suppressed memory come back in a rush, but his mind can't contain it all, and it is spilling over. He's barfing his own memories for whoever happens to be near. What will Vraska make of Jace's past? And will he be willing to accept her, knowing the past they share?
 
-![Perilous Voyage](https://media.wizards.com/2017/images/daily/cardart_XLN_Perilous-Voyage.jpg)
+![Perilous Voyage](https://i.ormos.uk/8f/6a/8f6a2eb566c713e6d0e2d9f3a1b4c5ea362693e1fe310e451868507733e9fd0e.jpg)
 
 [Perilous Voyage](https://web.archive.org/web/20171025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Voyage) | Art by [Wesley Burt](https://web.archive.org/web/20171025000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Wesley+Burt%22%5d)
 
@@ -131,7 +131,7 @@ The Legion of Dusk believes recovering the Immortal Sun will give them eternal l
 
 **Magic Story Team**: When the Sun Empire was in possession of the Immortal Sun, they built the incredible city of Orazca and ushered in a new age of prosperity and growth for their people. But eventually one of their emperors used it for evil purposes. The art on Star of Extinction does portray a meteor, but it didn't kill off all the dinos (and it's not a premonition of the destruction of Ixalan—don't worry—it's just a representation of the power that crummy old emperor wielded when he had the Immortal Sun). That said, the Inner Sea was not caused by a meteor, at least not when any people or land-walking critters were around. It's not an essential part of modern Ixalan history or anything. Ask a geologist.
 
-*![Star of Extinction](https://media.wizards.com/2017/images/daily/cardart_XLN_Star-of-Extinction.jpg)*
+*![Star of Extinction](https://i.ormos.uk/13/8c/138cc3edeaee6260ddbb8a15222a188a33cc8602ff3a9ec23f2f1c187d8b41e5.jpg)*
 
 [Star of Extinction](https://web.archive.org/web/20171025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Star+of+Extinction) | Art by [Chris Rahn](https://web.archive.org/web/20171025000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Chris+Rahn%22%5d)
 

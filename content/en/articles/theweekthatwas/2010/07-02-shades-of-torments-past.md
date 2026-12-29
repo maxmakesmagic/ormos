@@ -92,7 +92,7 @@ render_recovery:
 ---
 Like you, I have been following along each day as another tantalizing morsel from ***Magic** 2011* is parceled out here and on other sites around the blogosphere. As exciting and revolutionary as M10 was for a core set release, the bar was set very high for this year's iteration and M11 has not only cleared it but left a seemingly impossible vault for ***Magic** 2012* next year. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw97_cross1.jpg)  
+![](https://i.ormos.uk/e1/02/e10229f2fe8220113a9168dbaee4cb9c94f0e094ecc4db753ca664660c251ba6.jpg)
 
 From cards like [Baneslayer Angel](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) and [Dragonskull Summit](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonskull+Summit) returning, to mind-blowing new creations like Primeval Titan and Conundrum Sphinx and onto exciting reprints from sets past—M11 has promised to make its impact felt on Constructed as soon as it is set legal. My preview card for this week is a reprint that has seen more than its fair share of time on the Sunday stage; played by Hall of Famers Jon Finkel, Olivier Ruel, Rob Dougherty, and many other players who built their decks around this powerful critter who at one point set the pre-[Tarmogoyf](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) standard for a two-mana creature. 
 
@@ -359,48 +359,48 @@ Nantuko Shade had already established itself as a force to be reckoned with duri
 
 As you look through these lists you may notice that with the reprinting of Nantuko Shade there is actually a lot of overlap of Mono-Black Control cards from that era and the impending Standard format. I am going to take a stab at converting Rob's list to the upcoming Standard format. You could start out with a base of:
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw97_gdvx5berytufyiguhwbte.jpg)  
+![](https://i.ormos.uk/01/01/01012bf83e25073c888ed9c158f7ff8b49d9a2d38b2ca5d7103a0a4ba35c5441.jpg)
 
 4 Nantuko Shade  
  3 Grave Titan
 
 [Innocent Blood](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Innocent+Blood) and [Chainer's Edict](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%27s+Edict) are not options but there is always [Fleshbag Marauder](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleshbag+Marauder) and [Gatekeeper of Malakir](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gatekeeper+of+Malakir) (although I would prefer to pair the Marauder with Sun Titan if given a chance) to fill that role. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw97_cardsForDeck1.jpg)  
+![](https://i.ormos.uk/bf/2c/bf2cc8e20442312dff155dfe11e632e86c6a797d84513f42c840790e4150b297.jpg)
 
 4 [Gatekeeper of Malakir](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gatekeeper+of+Malakir)  
  3 [Fleshbag Marauder](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleshbag+Marauder)
 
 [Cabal Coffers](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Coffers) is not an option for us, and [Crypt of Agadeem](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crypt+of+Agadeem), while evocative of [Coffers](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coffers), does not fit here. We will likely have to be content with some colorless mana acceleration:
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw97_cardsForDeck2.jpg)  
+![](https://i.ormos.uk/68/4a/684adc7060c493ce6403c04f53d4528fde35279f079b676ed85fd051af9f431e.jpg)
 
 4 [Everflowing Chalice](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Everflowing+Chalice)
 
 [Mutilate](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutilate) is not on the table for us but there are actually a couple of [Day of Judgment](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment)-like effects to choose from with [All Is Dust](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=All+Is+Dust) and [Consume the Meek](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+the+Meek). I guess it all depends on whether or not we want to play with [Eldrazi Temple](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Temple)s. Of course we could always mix it up:
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw97_cardsForDeck3.jpg)  
+![](https://i.ormos.uk/c8/21/c821ca109f1a6196907cae88c275bcfa45808208a4f7e2779bc32cf1f368d721.jpg)
 
 3 [Consume the Meek](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+the+Meek)  
  2 [All Is Dust](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=All+Is+Dust)
 
 The M10 reprint [Haunting Echoes](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunting+Echoes) only has a few more months in Standard before it is ousted upon the release of *Scars of Mirrodin* and I am not going to let it sit on the bench here.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw97_cardsForDeck4.jpg)  
+![](https://i.ormos.uk/7d/49/7d495ab2af1cac3c696086b9982cfc4fb0caea365cb8012389b10f9547621b83.jpg)
 
 4 [Mind Sludge](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Sludge)  
  2 [Haunting Echoes](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunting+Echoes)
 
 We don't have any land destruction that we want to play in black but we can address some of the problems with Colonnades and their kin, in our mana base. We also have [Diabolic Tutor](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic+Tutor) looking for a chance to see some pro-rotated action. We can leave that card in here as well, although I am going to cut it down to two to make room for some other cards that have synergy.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw97_cardsForDeck5.jpg)  
+![](https://i.ormos.uk/d6/f2/d6f28be04946380f2cc42ce0d646300d3f7bec0f5ae5bc1ca87f1b7fcf1ad11f.jpg)
 
 2 [Diabolic Tutor](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic+Tutor)  
  3 [Grim Discovery](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Discovery)
 
 The [Grim Discovery](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Discovery) lets us get back our creatures that are also removal while getting back fetch lands and [Tectonic Edge](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tectonic+Edge)s. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw97_cardsForDeck6.jpg)  
+![](https://i.ormos.uk/3f/bc/3fbc819d7f0e5b5345943e2288dfa78c444db181b7a3e303a353c1e9e202150a.jpg)
 
 3 [Verdant Catacombs](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Catacombs)  
  3 [Marsh Flats](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marsh+Flats)  
@@ -419,11 +419,11 @@ Rookies in the Running
 
 Last week we looked at the top of the Player of the Year standings and caught up with some of the contenders for the crown. This week brings us the [Rookie of the Year standings](https://web.archive.org/web/20100702000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=protour/standings/roy10), which with much lower point totals at the top will be much more impacted by National Championships where players can burst onto the scene a la Lino Burgold and Aaron Nicastri and leapfrog packs of players in one mid-season event. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw97_players.jpg)  
+![](https://i.ormos.uk/1d/8d/1d8d5b3324db89682ad10a84476c868af1cf8462d5a4c2c2d9af6afb0b53ccad.jpg)
 
 On top of the list is Andrea Giarola from Italy who picked up all sixteen of his points from his Top 4 finish at Pro Tour–San Juan where he made his pro debut. Hot on his heels was American Matt Nass who picked up a big chunk of points by winning Grand Prix–Oakland. Nass is someone who is definitely keeping an eye on the race for the Rookie crown and could be willing to go to great lengths in pursuit of it. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw97_nass.jpg)
+![](https://i.ormos.uk/c9/4c/c94cf37083e6a45cf85f43e3b3f43eeba88a182498b44420cc711ff8490fa489.jpg)
 
 "Winning Rookie of the Year would mean a lot," said Nass. "Besides the free airfare / hotel (that) is associated with it, it is a huge honor. It would really confirm my belief that I can play this game at a high level, and would make me feel more confident about spending a significant amount of time and money on **Magic**. It would push me to try and reach for even higher goals next year."
 
@@ -433,7 +433,7 @@ He explained that his plan was to travel for more events this year than he had o
 
 Right behind Nass was Pro Tour–San Diego Top 8 competitor Niel Vianne from Belgium. Vianne was a player really hoping for a strong showing at his country's Nationals last weekend since he needed the points to lock up invites to both Amsterdam and Worlds. As it is, he will need to find one Pro Point between now and Amsterdam to stay in the running after not doing well at Nationals. He will need to finish deep enough into Day Two of Grand Prix–Göteborg to pick up the one Pro Point needed to secure an invite to Amsterdam. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw97_koch.jpg)
+![](https://i.ormos.uk/05/dc/05dc93106e040ee0f827c72e1bcb9fe17cf2fb9f9682960afeca2dab76cc710f.jpg)
 
 Germany's Florian Koch is waiting on his first taste of Pro Tour competition in Amsterdam despite being intimately involved with the game for more than a decade. With eleven points in the bag and another two guaranteed from registering in Amsterdam his eyes were set not on the Rookie of the Year race but on picking up the crucial two points he needs to fulfill a dream he has had for as long as he has been playing **Magic**. 
 

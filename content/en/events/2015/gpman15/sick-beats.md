@@ -54,7 +54,7 @@ render_recovery: []
 ---
 I met with Lee Shi Tian this morning for a quick catch-up. Lee is one of the Asia Pacific's best players, recently achieving Top 8 at the World *Magic* Cup in 2014. Lee has three Pro Tour Top 8s and four GP Top 8s, including a win in 2008.
 
-![](http://media.wizards.com/2014/events/gpman15/GPMan15-Day2-Lee-Shi-Tian.jpg)  
+![](https://i.ormos.uk/ba/ac/baac2eb0c96ac279682dcc8345d91b40cfcbdff60d068f2ae14999b3679a1531.jpg)\
 *Lee Shi Tian battling with [Jeskai Ascendancy](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy) at Grand Prix Manila.* 
 
 This morning, however, the usually happy Hong Kong resident didn't look that great.

@@ -58,7 +58,7 @@ The Top 4 competitors of the 2017-18 *Magic Online* Championship represents a ra
 
 **Name:** Dmitriy Butakov
 
-![](http://media.wizards.com/2018/events/mocs17/mocs17_butakov.jpg)
+![](https://i.ormos.uk/5c/81/5c81c01e569d42f4fa87d041791c46b17b91a13d20151c9d9d5e5ed259a3f87b.jpg)
 
 ***Magic Online* Name:** butakov
 
@@ -80,7 +80,7 @@ The Top 4 competitors of the 2017-18 *Magic Online* Championship represents a ra
 
 * * *
 
-![](http://media.wizards.com/2018/events/mocs17/mocs17_rubin.jpg)
+![](https://i.ormos.uk/e8/db/e8db87d4afa9cf1c0dcf02c58474191d197dc5751da613af8f8de4961b61fe30.jpg)
 
 **Name:** Steve Rubin
 
@@ -104,7 +104,7 @@ The Top 4 competitors of the 2017-18 *Magic Online* Championship represents a ra
 
 * * *
 
-![](http://media.wizards.com/2018/events/mocs17/mocs17_dahlquist.jpg)
+![](https://i.ormos.uk/cd/10/cd102675be5fb981979c18ffe1044782d135243357528d013a7fd09cb86a5005.jpg)
 
 **Name:** Niklas Dahlquist
 
@@ -128,7 +128,7 @@ The Top 4 competitors of the 2017-18 *Magic Online* Championship represents a ra
 
 **Name:** Lars Dam
 
-![](http://media.wizards.com/2018/events/mocs17/mocs17_dam.jpg)
+![](https://i.ormos.uk/95/e6/95e66e3e3fe265ef5a1ed6320645abf987d306ea35fe9d2339bcba7f7cbe68be.jpg)
 
 ***Magic Online* Name:** malavi
 

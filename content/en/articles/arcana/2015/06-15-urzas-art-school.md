@@ -69,7 +69,7 @@ While I’m writing this ahead of Grand Prix Charlotte, I think it’s safe to a
 
 **Urza’s Mine**
 
-![](http://media.wizards.com/2015/images/daily/cardArt_UrzasMine.jpg)
+![](https://i.ormos.uk/1c/ee/1cee2d0ccd2b0906476758430b3a44e1afae43f4d92424e7baed3514e4b62d87.jpg)
 
 [Urza's Mine](https://web.archive.org/web/20150615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=83314) | Art by [Brian Snoddy](https://web.archive.org/web/20150615000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5b%22Brian%20Snoddy%22%5d)
 
@@ -79,7 +79,7 @@ This land card represents a magical mine (like coal mine, not land mine) where p
 
 **Urza’s Tower**
 
-![](http://media.wizards.com/2015/images/daily/cardArt_UrzasTower.jpg)
+![](https://i.ormos.uk/a1/e0/a1e07beac026961afa0f04187b92ee793647592bb91bb52dc10f5c45ee3e66a8.jpg)
 
 [Urza's Tower](https://web.archive.org/web/20150615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=83316) | Art by [Brian Snoddy](https://web.archive.org/web/20150615000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5b%22Brian%20Snoddy%22%5d)
 
@@ -89,7 +89,7 @@ This land card represents a huge, ornate tower. It should have the same look/fee
 
 **Urza’s Power Plant**
 
-![](http://media.wizards.com/2015/images/daily/cardArt_UrzasPowerPlant.jpg)
+![](https://i.ormos.uk/31/31/31319b77de160d40046d90b8349e5b78664ff9d673ac41a6ce7c963ec2f7e478.jpg)
 
 [Urza's Power Plant](https://web.archive.org/web/20150615000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=83315) | Art by [Brian Snoddy](https://web.archive.org/web/20150615000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5b%22Brian%20Snoddy%22%5d)
 

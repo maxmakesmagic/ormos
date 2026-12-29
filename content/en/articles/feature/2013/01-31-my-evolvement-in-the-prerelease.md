@@ -195,6 +195,6 @@ As a hardcore player, spellslinging is fun, challenging, and a great way to spen
 
 Thank you so much, Hobbies & More, for inviting us in! For the rest of the community, I hope to have the chance to spellsling with you some day. Also, I'd love to hear your Prerelease stories via [Twitter](https://twitter.com/tifameyen)!
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_LeagueBegin_Top.jpg) 
+![](https://i.ormos.uk/58/47/58470080f4f37628a62654426ee84f80fffd13d9710c895a9f80c1b4b33bc6e4.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_LeagueBegin_LeftOfButton_01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_LeagueBegin_Button_01_Static.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_LeagueBegin_RightOfButton_01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_LeagueBegin_Bottom_Static.jpg)](https://web.archive.org/web/20130629155253/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/gatecrash)
+![](https://i.ormos.uk/04/72/0472ff157b8c2b2d04afd68aad7ac929ab095b3a19afd3a9def12ab9ec332fc6.jpg) [![](https://i.ormos.uk/80/57/8057cf7826dcaebfedfc424d0ca1d97583af6336bf73b419bb37b79b7ed91407.jpg)](/en/events/2011/league-facts/avacyn-restored-league) ![](https://i.ormos.uk/c9/34/c93401220a1d1d8c9fa965bd9b6cc8e03a229789ca11e8f56b6a8fb130404d5d.jpg) [![](https://i.ormos.uk/a2/52/a252156a2a8660c3600551aa26fd405a6d8c876d5f3005b267dcdefdbbeb37f3.jpg)](https://web.archive.org/web/20130629155253/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/gatecrash)

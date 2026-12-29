@@ -97,7 +97,7 @@ render_recovery:
 ---
 In Atlanta, Georgia, this past weekend, the Grand Prix circuit made one of its periodic stops in Legacy-land. Early intelligence going into [the Grand Prix](/en/events/2012/gpatl12/vidugiris-wins-third-grand-prix-title) had [Griselbrand](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand) as a potential Public Enemy Number One—a kind of [Yawgmoth's Bargain](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Bargain) that is also a huge creature *and* easier to get onto the battlefield (via [Entomb](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomb), [Careful Study](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study), and any one several [Reanimate](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reanimate) variants)—plus, of course, the recent un-banning of [Land Tax](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Land+Tax) had players talking. [Land Tax](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Land+Tax) was the backbone of any number of card-advantageous decks in years past, a sort of recurring [Ancestral Recall](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall) (for basic lands)...
 
-![](http://media.wizards.com/images/magic/daily/td/td202_grisel.jpg)
+![](https://i.ormos.uk/2c/68/2c68453535d15803df0be11aee026257a100388b87f4346f8f07e26db80e4262.jpg)
 
 [Griselbrand](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand) | Art by [Igor Kieryluk](https://web.archive.org/web/20120705000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Igor%20Kieryluk%22%5D)
 
@@ -105,7 +105,7 @@ And yet?
 
 The Atlanta Top 8, while bringing us a couple of unexpected archetypes including one brand new one, had nary a [Land Tax](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Land+Tax) nor (even more surprising) [Griselbrand](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand) in sight. Here's how Atlanta looked:
 
-![](http://media.wizards.com/images/magic/daily/td/td202_chart1.jpg)  
+![](https://i.ormos.uk/4c/1c/4c1ce7ee9ea849c86a45a35cd932e894dfc89bd5fb1fe6552957f632cc8c35cd.jpg)
 
 RUG Delver
 
@@ -176,7 +176,7 @@ RUG Delver is one of the leading decks in the current Legacy format. It is the d
 </section>
 
   
-![](http://media.wizards.com/images/magic/daily/td/td202_vidugiris.jpg)
+![](https://i.ormos.uk/33/be/33be5e6a5a337d3045a8659f4a92e2cca59aa6b0ae003a26165c949ed6435f41.jpg)
 
 Grand Prix winner Gaudenis Vidugiris played a RUG Delver deck with a fair number of new customizations. [Nimble Mongoose](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimble+Mongoose) is at the forefront of this deck, a 3/3-for-one that is hard to deal with, a kind of slippery (if-non-flying) [Delver of Secrets](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets). While it doesn't play [Snapcaster Mage](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage), the deck's ability to leverage threshold gives it an angle on [Thought Scour](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Scour).
 
@@ -250,7 +250,7 @@ In addition to both main deck and sideboard Scavenging Oozes, Vidugiris's RUG De
 </section>
 
   
-![](http://media.wizards.com/images/magic/daily/td/td202_ayers.jpg)
+![](https://i.ormos.uk/36/ba/36baab16f47eb3e3b2f4d5677f0fc1eb7994f004c43001d0117156ceb124477b.jpg)
 
 Daryl Ayers also played a RUG Delver deck, but one with very different capabilities. Like Gau's deck, Ayers's build played tight threats, high-quality support cards, and lots of potential permission. Seven free counterspells, the same full four copies of [Spell Pierce](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Pierce) that the champ ran, but also four copies of [Stifle](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stifle).
 
@@ -332,7 +332,7 @@ StoneBlade Variants
 </section>
 
   
-![](http://media.wizards.com/images/magic/daily/td/td202_edelkamp.jpg)
+![](https://i.ormos.uk/ac/d0/acd0295557c5806dc5e9b043d2fd35bf5f4f4ca226f4c173b6ab460733146ae1.jpg)
 
 Edelkamp called his deck "VaporBlade" and joked that he wanted to play both Delver and StoneBlade at the same time. So he did!
 
@@ -428,7 +428,7 @@ No [Jace, the Mind Sculptor](https://web.archive.org/web/20120705000000/https://
 </section>
 
   
-![](http://media.wizards.com/images/magic/daily/td/td202_majors.jpg)
+![](https://i.ormos.uk/ac/77/ac771f71004c78f9cedd037b9f79ede2a06270b53c99839a546944fa925156e5.jpg)
 
 Michael Majors also played a StoneBlade variant, but as you can see his Esper StoneBlade deck was quite a bit different from Fred's VaporBlade. For one thing, Majors played three colors. I don't know about you, but the first thing I looked for with the black splash was [Lingering Souls](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls)... Okay, it's "only" in the sideboard, but [Lingering Souls](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) is there.
 
@@ -532,7 +532,7 @@ Green-white has become one of the pillars of the Legacy format in recent years. 
 </section>
 
   
-![](http://media.wizards.com/images/magic/daily/td/td202_stark.jpg)
+![](https://i.ormos.uk/f5/46/f546c4e4deaaa0af5733a4631b2fd266388e33644447871116fe9df7f8cf893c.jpg)
 
 [Mother of Runes](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mother+of+Runes) has a job: Never attack. Never ever attack (unless you are coming in for the last point or something). [Mother of Runes](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mother+of+Runes) is like Maverick's pre-emptive and recurring [Counterspell](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell). This little one-drop keeps all the nasty [Lightning Bolt](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)s and [Swords to Plowshares](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares) from killing Maverick's excellent creatures.
 
@@ -621,7 +621,7 @@ Goblin Charbelcher
 </section>
 
   
-![](http://media.wizards.com/images/magic/daily/td/td202_fedon.jpg)
+![](https://i.ormos.uk/23/7f/237feb9af33284c958ce29888bb00957ee13858de05646b1e8e761d72e883512.jpg)
 
 One land?
 
@@ -747,7 +747,7 @@ Goblins!
 </section>
 
   
-![](http://media.wizards.com/images/magic/daily/td/td202_lucy.jpg)
+![](https://i.ormos.uk/6c/ab/6cab6117cbac9a61c4ba476237c6342111f548fab8fd582d0555d6b370ce222d.jpg)
 
 Goblins is of course one of the most celebrated archetypes in the history of Legacy Grand Prix... New Jersey State Champion Jon Sonne took out Chris Pikula's White-Black Deadguy Ale in the finals of a long-ago [Grand Prix Philadelphia](https://web.archive.org/web/20120705000000/http://archive.wizards.com/magic/magazine/events.aspx?x=mtgevent/gpphi05/welcomea), and the reigning Player of the Year put himself on the map with a Goblins finals appearance in the [Flash-Hulk Columbus](https://web.archive.org/web/20120705000000/http://archive.wizards.com/magic/magazine/events.aspx?x=mtgevent/gpcol07/welcome).
 
@@ -853,7 +853,7 @@ White-Black-Red Zombies
 </section>
 
   
-![](http://media.wizards.com/images/magic/daily/td/td202_black.jpg)
+![](https://i.ormos.uk/9a/8e/9a8e80a89a8046b0e4faea874a6f8ddb6cfd8b2d1c54f9bf9090b75e2fa6b5cf.jpg)
 
 "Sam Black Strikes Again!" (or so the headline says).
 
@@ -871,7 +871,7 @@ But before we go... how about a great showing for Standard?
 
 Josh Ravitz took down a Standard PTQ with a very different RUG deck than his FinkelDraft compatriot Gaudenis did in Legacy... and for a format where [Delver of Secrets](https://web.archive.org/web/20120705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) is king, a surprising take.
 
-![](http://media.wizards.com/images/magic/daily/td/td202_ravitz.jpg)  
+![](https://i.ormos.uk/76/55/765501752ace70b3192eb0dd2048eb79e7ce479f300d23a3f3031e832313d733.jpg)
 
 Josh spent week after week playing Delver variants, and as recently as the StarCityGames Invitational in Baltimore used an Esper Delver deck to make Top 8. So this RUG Wolf Ramp deck is a dramatic departure as well as being awesomely successful:
 

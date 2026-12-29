@@ -88,7 +88,7 @@ Tarkir.
 
 Sorin winced at the sun's grotesque glare as if someone had stabbed him. He stood on a vast steppe. The scrub grasses made dry sounds in the hot breeze that swirled and scoured the rocks and hills.
 
-![](http://media.wizards.com/2014/images/daily/cardart_plains_bradley.jpg)
+![](https://i.ormos.uk/05/38/05384432622f2a29359d7a353b30c93f900121af0c0cdba6ec930a44b297b0bd.jpg)
 
 Plains | Art by [Noah Bradley](https://web.archive.org/web/20140924000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Noah%20Bradley%22])
 
@@ -110,7 +110,7 @@ Sorin waited until the agreeable cold of the night set in before he ventured out
 
  
 
-![](http://media.wizards.com/2014/images/daily/cardart_sorinsolemnvisitor.jpg)
+![](https://i.ormos.uk/97/a7/97a7a8706170ddbc0a0c664d3d78b278990789df4602a09c35568a54adb5d4c7.jpg)
 
 Sorin, Solemn Visitor | Art by [Cynthia Sheppard](https://web.archive.org/web/20140924000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Cynthia%20Sheppard%22])
 
@@ -144,7 +144,7 @@ Sorin followed an old animal trail that led him deep into the mountain wildernes
 
  
 
-![](http://media.wizards.com/2014/images/daily/cardart_ruggedhighlands.jpg)
+![](https://i.ormos.uk/a8/dd/a8dd71339a0791a5d1de29e736a5ed20841a65faa7dee5cdb202633111016dc7.jpg)
 
 Rugged Highlands | Art by [Eytan Zana](https://web.archive.org/web/20140924000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Eytan%20Zana%22])
 
@@ -188,7 +188,7 @@ When it was finished, Sorin dismissed the broken vampire and it fell still, its 
 
 The warrior's eyes snapped open. Sorin made sure not to dominate the warrior's will too much, lest he erase all agency from his newest thrall's mind. Sorin needed the man to find Ugin.
 
-![](http://media.wizards.com/2014/images/daily/cardart_vampiretok_sheppard.jpg)
+![](https://i.ormos.uk/cf/5a/cf5a4a0879c057573a75b379da7512052c65180ddb8e5ae3b7315372f112ebee.jpg)
 
 Vampire token | Art by [Cynthia Sheppard](https://web.archive.org/web/20140924000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Cynthia%20Sheppard%22])
 
@@ -240,7 +240,7 @@ Sorin looked.
 
 Bones.
 
-![](http://media.wizards.com/2014/images/daily/cardart_edited_tombofthespiritdragon.jpg)
+![](https://i.ormos.uk/e7/03/e703eda4585f3d7303f04858c1d98ce0f298faf62d118b87d72263a19bc7ed5c.jpg)
 
 The chasm stretched before him for hundreds of yards and, deep within the huge crack in the earth, Sorin could just make out places where a huge, skeletal rib cage stuck out from the ice like the bare beams of a cathedral.
 
@@ -268,7 +268,7 @@ The warrior turned and took shelter in the lee of a boulder as Sorin moved towar
 
 Blue mists of energy began to swirl around Sorin. He kneeled down to brush the snow from the solid ice below. There, within the darkness of the ice, gleamed Ugin's unmistakable skull. It looked at Sorin through the dead hollows of his eyes. Sorin reached out and felt for any sign of life, any shred of Ugin's spirit, but there was only a palpable void.
 
-![](http://media.wizards.com/2014/images/daily/cardart_bitterrevelation.jpg)
+![](https://i.ormos.uk/0e/ad/0ead4ab4e1128e6ffb02bf58691499d7272f7a64acca0638d7c7b73d1804d5c1.jpg)
 
 Bitter Revelation | Art by [Viktor Titov](https://web.archive.org/web/20140924000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Viktor%20Titov%22])
 

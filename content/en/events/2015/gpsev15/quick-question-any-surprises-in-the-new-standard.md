@@ -56,22 +56,22 @@ render_recovery: []
 
 We went to a few of the more well-known players here at the Grand Prix this weekend and asked them whether anything in the format had really surprised them since the introduction of *Fate Reforged*. A deck, a card maybe? Here's what they had to say...
 
-![](http://media.wizards.com/2015/events/gpsev15/qq-juza.jpg)  
+![](https://i.ormos.uk/10/27/1027d6adf534e327b67b4ba8a002384767a16ad3435200e2ae65dc4425a1fbe0.jpg)\
 **Martin Jůza:** [Ugin, the Spirit Dragon](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon)! I thought it was overcosted but I guess I've been proven wrong. Personally, though, I like to be more aggressive than that.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsev15/qq-anteri.jpg)  
+![](https://i.ormos.uk/f5/8e/f58ecf5eaa46eef5004fed44131dbccd86c70fddfeeecac6197707a2c93e199d.jpg)\
 **Fabrizio Anteri:** Meh. Nothing yet.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsev15/qq-lemoine.jpg)  
+![](https://i.ormos.uk/24/60/246081b113e0b7c18d4444db4a607e15a2c701350ff3fbdaf87140a8b1230e35.jpg)\
 **Vincent Lemoine:** No. Turns out the *Fate Reforged* cards that look good really are good.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsev15/qq-hatto.jpg)  
+![](https://i.ormos.uk/9b/77/9b77b0527786dc880da8a558e6231a29dab51f18441cb46b1ba009862f238289.jpg)\
 **Steve Hatto:** I stumbled over an interesting deck idea which used convoke—mainly [Triplicate Spirits](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triplicate+Spirits)—to turn [Soulfire Grand Master](https://web.archive.org/web/20150215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulfire+Grand+Master) into an actual engine card of sorts.
 
 * * *

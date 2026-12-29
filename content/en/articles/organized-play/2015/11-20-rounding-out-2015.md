@@ -70,7 +70,7 @@ Kōbe, Japan, will be playing host to a Standard Constructed main event as playe
 
 All players who registered for the Grand Prix Kōbe main event by September 9 will be receiving an event-exclusive playmat featuring the art from [Oran-Rief Hydra](https://web.archive.org/web/20151120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oran-Rief+Hydra).
 
-![](http://media.wizards.com/2015/images/daily/OP20151120_Kobe-Mat.png)
+![](https://i.ormos.uk/00/2c/002c4f8cb182a47d768089c95287a3038ec9e5d90fd6235c7ebcb52d5fd4577f.png)
 
 As we learned last weekend, Standard isn't done evolving, as Team EUreka's Four-Color Rally deck took the tournament by storm, and Esper Dragons made a big comeback in the hands of the Cabin Crew. Will these decks perform this weekend? Will any new decks or tech emerge? Will Lee Shi Tian play a combo deck?
 
@@ -78,7 +78,7 @@ Check back over the weekend as coverage writer Ben Swartz reports on his finding
 
 Also taking place this weekend is Grand Prix Pittsburgh, as North America closes out 2015's Grand Prix schedule with Modern Constructed madness. All players who compete in the Pittsburgh main event will receive an event-exclusive playmat featuring the iconic art of [Goblin Guide](https://web.archive.org/web/20151120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide), one of the Burn deck's iconic creatures!
 
-![](http://media.wizards.com/2015/images/daily/OP20151120_Pitt-Mat.png)
+![](https://i.ormos.uk/a2/5b/a25b288135ca27cf848e7480afe1c3ebf851afcb768c22f9f6d013d3378622e7.png)
 
 The Modern format is relatively fresh in many people's minds, as it was the format for the most recent round of Regional Pro Tour Qualifiers. With a plethora of awesome craziness available to players, what deck will rise to the top this weekend?
 
@@ -116,7 +116,7 @@ Focusing back on the weekend ahead...
 
 The next few days are focused on the *Magic* Twitch Channel as we begin with...
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Pittsburgh-Black%202.png)
+![](https://i.ormos.uk/13/59/13593297af8ba0371271aa4499d532586b6adecc1ebfb4d13c2560ca3cf75daf.png)
 
 Modern Constructed at Grand Prix Pittsburgh! The home for early-turn [Prime Time](https://web.archive.org/web/20151120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan), barrages of burn, [Liliana of the Veil](https://web.archive.org/web/20151120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil) and her many friends, [Young Pyromancer](https://web.archive.org/web/20151120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer) and his buddies, and much, much more is at Grand Prix Pittsburgh, where we'll be closing out 2015's Grand Prix schedule with lots of fast action.
 
@@ -132,7 +132,7 @@ Which of those eight players will be advancing into the fourth season of the Vin
 
 Last weekend had the spotlight on two cities, Brussels and Atlanta, each with their own formats and big stories.
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Brussels-Black%202.png)
+![](https://i.ormos.uk/dc/ec/dcecf670603f851c7e81203a6e1eb88e9f2621dc81f2ce2ce5c155bcabbbca7f.png)
 
 In Brussels, the story of this 1,938-person tournament revolved around two teams: Team EUreka and Team Cabin Crew. EUreka stormed this event with a Four-Color [Rally the Ancestors](https://web.archive.org/web/20151120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Ancestors) deck that took a lot of people by surprise and put three of their teammates into the Top 8 (along with many not far behind). Team Cabin Crew, on the flip side, also placed multiple teammates into the Top 8 using Esper Dragons, a deck that had fallen off the map after the Pro Tour.
 
@@ -154,7 +154,7 @@ Sure enough, the finals came down to Cabin Crew's Lukas Blohon against EUreka's 
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Atlanta-Black%202.png)
+![](https://i.ormos.uk/d0/fe/d0fe05fef04fdc224217b495eeb36dacd1f56340c1626cca16886d1b16e20fbb.png)
 
 Meanwhile, Atlanta brought in more than 2,000 players for some *Battle for Zendikar* Limited action. The Top 8 featured some big names, with Owen Turtenwald and Tom Martell squaring off in the final match. Ultimately, it was Tom Martell who emerged as the winner, taking the match against Turtenwald 2-0.
 

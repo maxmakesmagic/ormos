@@ -103,7 +103,7 @@ Needing to find that land and not wanting to risk his [Courser of Kruphix](https
 
 That turned out to be a big "if."
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/qf_wrapter1.jpg)
+![](https://i.ormos.uk/f8/4f/f84f0607a291ef500f962d6f72ef95de09e18917fcf3ac04b6c5d5385bed1d31.jpg)
 
 *Utter-Leyton fights a stall on two lands as best as he can to stave off his aggressive opponent.* 
 
@@ -117,7 +117,7 @@ Once again the American missed on land. And though he had access to removal spel
 
 [Unravel the Æther](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unravel+the+%C3%86ther) kept Cifka from completing his Ordeal, but another unblocked attack for 4 dropped Utter-Leyton to 7. When a [Satyr Hoplite](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Hoplite) joining the white-red team, the [Launch the Fleet](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Launch+the+Fleet) perched in the Czech's hand was looking closer and closer to lethal. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/qf_cifka1.jpg)
+![](https://i.ormos.uk/b2/51/b251b0f57cea6e6572b373827e51e98ec993198003166df39357d6a3c51af2ca.jpg)
 
 *Cifka's heroic creatures aim to claim the last remaining points of life from his opponent.* 
 
@@ -133,7 +133,7 @@ Mulligans for both players kept things fair and Cifka slapped himself twice more
 
 [Satyr Hoplite](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Hoplite) and [Hero of Iroas](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Iroas) kicked off Cifka's beats, but Utter-Leyton's start was better, with a pair of scry lands and a [Drown in Sorrow](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drown+in+Sorrow). When [Courser of Kruphix](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) came down the following turn and actually revealed a land for the first time in the match, Utter-Leyton found himself exactly where he wanted to be on the board. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/qf_wrapter2.jpg)
+![](https://i.ormos.uk/b8/12/b8122c2970d7d88f9cbda32d3a19e0d76dec84814a0140d1635c2c57b0f8007c.jpg)
 
 *Utter-Leyton demonstrates the power of what his BUG Control deck had with a fast start.* 
 
@@ -149,7 +149,7 @@ First, [Favored Hoplite](https://web.archive.org/web/20140518000000/https://gath
 
 Just like that, before his fourth land hit the table, Utter-Leyton was facing a 3/3 and a 3/4, with promises that both could grow quickly. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/qf_cifka2.jpg)
+![](https://i.ormos.uk/4d/6e/4d6e02da9e559bee004bc445e2de3ef2a5c23f2da905dc4d0ef23524ccfec828.jpg)
 
 *Cifka's creatures start out small, but they certainly don't stay that way.* 
 
@@ -165,7 +165,7 @@ Two removal spells later, and Cifka's board was entirely clear. Utter-Leyton lac
 
 Seeing the writing on the wall, and another land from his deck, Cifka extended his hand and congratulated Utter-Leyton.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/qf_wrapterhandshake.jpg)
+![](https://i.ormos.uk/e8/18/e8187847db5b11c2c36d6f020199fd203b91972b682c91c4d629fb668ab2bfd0.jpg)
 
 *Despite starting off the match with a win, Cifka's heroic creatures ultimately succumbed to Utter-Leyton's BUG Control deck.* 
 

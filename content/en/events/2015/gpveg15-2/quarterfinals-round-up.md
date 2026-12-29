@@ -70,7 +70,7 @@ His opponent, David Heineman had, unsurprisingly, tried to draft Blue-White Affi
 
 In the first game, it was Heineman who had the tokens, however, as an early [Spectral Procession](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Procession) was never seriously challenged, and that and a [Glint Hawk](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint+Hawk) Idol soared to victory. The second game was much the same, and Heineman made his way to the semifinals in a quick 2-0 victory.
 
-![](http://media.wizards.com/2015/events/gpveg15-2/qforheineman.jpg)  
+![](https://i.ormos.uk/09/4f/094f5f5e3a731173e8e5b081da0b6af16e0528b8e0eff2b92240124ae8d700de.jpg)\
 *David Heineman*
 
 **Pedro Carvalho (Black-White Spirits) vs. Scott Markeson (Blue-White Affinity)**
@@ -83,7 +83,7 @@ However, Carvalho carved out a win in the second game thanks to [Long-Forgotten 
 
 In the decider, Markeson came out of the gate lighting quick, curving creature into creature into [Myr Enforcer](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer) before Carvalho could get set up. On the back foot from the start, not even a [Ghost Council of Orzhova](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Council+of+Orzhova) could dig him out as Markeson dumped multiple artifact creatures on the board each turn, then refilled with Faerie Machinist. He kept dumping creatures on the board and Carvalho simply never caught up, extending his hand to an army of robots.
 
-![](http://media.wizards.com/2015/events/gpveg15-2/qformarkeson.jpg)  
+![](https://i.ormos.uk/99/29/9929be4215fd269d3f5213dd0ebcee638d302a2c842dfdc72e0781eb82a2a6d0.jpg)\
 *Scott Markeson*
 
 **Simon Kim (Red-white Aggro) vs. Brian Richards (Blue-White Affinity)**
@@ -98,7 +98,7 @@ The third and final game, Kim curved out precisely how he designed his deck to d
 
 That left Kim as the only one to defeat one of the Blue-White decks in the quarterfinals.
 
-![](http://media.wizards.com/2015/events/gpveg15-2/qforkim.jpg)  
+![](https://i.ormos.uk/d7/fa/d7fa106655be769981955afdd67af2104e461d89bda38bf615f52c7213dffc05.jpg)\
 *Simon Kim*
 
 **Danny Goldstein (Jund) vs. Shaun McLaren (5-Color Control)**
@@ -111,7 +111,7 @@ He happened to be paired against another multicolor monstrosity from Danny Golds
 
 More removal and a [Pelakka Wurm](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pelakka+Wurm) gave Goldsein the advantage in the second game. McLaren dealt with it—he certainly had to—but a [Vengeful Rebirth](https://web.archive.org/web/20150601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengeful+Rebirth) on that same Wurm left Goldsein grinning as a Bonesplinters cleared away an Ulamog's Crusher to cap the quarterfinals win for the Jund player.
 
-![](http://media.wizards.com/2015/events/gpveg15-2/qforgoldstein.jpg)  
+![](https://i.ormos.uk/e7/12/e71211288c6176782557010c0b2c8035b0b44463062e5614a6793ca372789796.jpg)\
 *Danny Goldstein*
 
 *   [Complete coverage of Grand Prix Las Vegas 2015 (Main Event #2)](https://web.archive.org/web/20150601000000/https://magic.wizards.com/node/390441)

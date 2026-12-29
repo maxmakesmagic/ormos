@@ -74,7 +74,7 @@ render_recovery:
 
 With this being Multiplayer Week here on DailyMTG, and with multiplayer being my preferred format, I wanted to do something special. So I used the opportunity to give you the newest version of the Multiplayer Hall of Fame. I've wanted to do this since before I started writing Serious Fun, and there's no opportunity like Multiplayer Week to make it happen.
 
-![](http://media.wizards.com/2014/images/daily/cardart_halloftriumph.jpg)
+![](https://i.ormos.uk/23/a0/23a096dbaf4de66522ebcf760215a7248a41f52298cd7b416105b113a3843854.jpg)
 
 [Hall of Triumph](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hall+of+Triumph) | [Ryan Yee](https://web.archive.org/web/20141013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Ryan+Yee%22%5d)
 

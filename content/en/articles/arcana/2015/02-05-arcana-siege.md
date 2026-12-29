@@ -77,7 +77,7 @@ Focus: The battle between clans and dragons.
 
 Mood: Epic scale. A brutal war in the desert - steel and magic versus dragons!
 
-![](http://media.wizards.com/2015/images/daily/cardart_CitadelSiege.jpg)
+![](https://i.ormos.uk/a8/a8/a8a8db5df26ac7233dba178a46122fe3d36c763a99814101224567124295aa88.jpg)
 
 [Citadel Siege](https://web.archive.org/web/20150205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Citadel+Siege) | Art by [Steven Belledin](https://web.archive.org/web/20150205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Steven%20Belledin%22%5D)
 
@@ -95,7 +95,7 @@ Action: Show the Ojutai attacking the temple fortress of the Jeskai along with s
 
 Mood: Epic scale. An all-out kung-fu brawl with magic and dragons!
 
-![](http://media.wizards.com/2015/images/daily/cardart_MonasterySiege.jpg)
+![](https://i.ormos.uk/2d/3c/2d3c540c103ad18aa9cf700ed634b0097f953e5d0e6007a01d5c2d085e6c3866.jpg)
 
 [Monastery Siege](https://web.archive.org/web/20150205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Siege) | Art by [Mark Winters](https://web.archive.org/web/20150205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Mark%20Winters%22%5D)
 
@@ -115,7 +115,7 @@ Focus: The battle between clans and dragons.
 
 Mood: Epic scale. An all-out brawl with dark magic, zombies and dragons!
 
-![](http://media.wizards.com/2015/images/daily/cardart_palacesiege.jpg)
+![](https://i.ormos.uk/f5/cb/f5cb2280f0b70ed61e0c5d51841d20c0ee05bd4b6248487ce447d160318057b5.jpg)
 
 [Palace Siege](https://web.archive.org/web/20150205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palace+Siege) | Art by [Slawomir Maniak](https://web.archive.org/web/20150205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Slawomir%20Maniak%22%5D)
 
@@ -135,7 +135,7 @@ Focus: The battle between clans and dragons.
 
 Mood: Epic scale. An all-out blazing brawl with fire, magic, and dragons!
 
-![](http://media.wizards.com/2015/images/daily/cardart_OutpostSiege.jpg)
+![](https://i.ormos.uk/6f/75/6f75c5dedb78ed2efdf001131ed98fd1425f7f4c79da9061d1cf12be99ba047e.jpg)
 
 [Outpost Siege](https://web.archive.org/web/20150205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outpost+Siege) | Art by [Daarken](https://web.archive.org/web/20150205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Daarken%22%5D)
 
@@ -155,7 +155,7 @@ Focus: The battle between clans and dragons.
 
 Mood: Epic scale. An all-out savage brawl with beasts, magic and dragons!
 
-![](http://media.wizards.com/2015/images/daily/cardart_FrontierSiege.jpg)
+![](https://i.ormos.uk/b7/0b/b70be066a441ed27956f07c4c5c3f0f438c124b927b5e82b22af6db26192f971.jpg)
 
 [Frontier Siege](https://web.archive.org/web/20150205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frontier+Siege) | Art by [James Ryman](https://web.archive.org/web/20150205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22James%20Ryman%22%5D)
 

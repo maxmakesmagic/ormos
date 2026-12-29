@@ -54,7 +54,7 @@ render_recovery: []
 ---
 This Pro Tour, like every Pro Tour, was full of interesting stories, of exciting matches and memorable events. These are our Top 5 picks, the five monumental moments that will live on in *Magic* history!
 
-![](http://media.wizards.com/2016/events/ptsoi/moments_Finkel.jpg)
+![](https://i.ormos.uk/78/e5/78e5b8a09073a5be24beb000e5861ca50293340982e230b9f03707347a3076ee.jpg)
 
 # #5 – Jon Finkel Makes It 16 out of 100
 
@@ -68,7 +68,7 @@ There have been 20 years of Pro Tours, and Finkel had been in the Top 8 of more
 
 * * *
 
-![](http://media.wizards.com/2016/events/ptsoi/moments_t8.jpg)
+![](https://i.ormos.uk/64/c7/64c72f6a8db4eca974cafceb4706386d802d91bc2bda5f97da719aad8ce4f1fc.jpg)
 
 # #4 – A Top 8 for the Record Books?
 
@@ -82,7 +82,7 @@ Meanwhile, Steve Rubin transformed from someone who had quietly amassed Pro Poin
 
 * * *
 
-![](http://media.wizards.com/2016/events/ptsoi/m_blitz_ptsoi.jpg)
+![](https://i.ormos.uk/61/de/61de8ba987fe7f5efd0160517bdc8579b51c77ee3c94f8b90df8750f7e81cb48.jpg)
 
 # #3 – Team Blitz Finds Life After Death
 
@@ -98,7 +98,7 @@ Fast forward to Saturday's Top 8 announcement, and those exact three are called 
 
 * * *
 
-![](http://media.wizards.com/2016/events/ptsoi/m_top8_decks.jpg)
+![](https://i.ormos.uk/9a/d8/9ad80045d6e323caf65319495f47af58110d22e70677219d8179ebc6d7707507.jpg)
 
 # #2 – "Are there really eight different archetypes in the Top 8? Really?"
 
@@ -116,7 +116,7 @@ And then there were the two decks that squared off in the finals: Bant Company a
 
 * * *
 
-![](http://media.wizards.com/2016/events/ptsoi/m_f_handshake.jpg)
+![](https://i.ormos.uk/ae/18/ae182ceac417e165dfd5d5a958f9a8aca5eea1e22e28c9aceffb0d8a7fea2418.jpg)
 
 # #1 – Playing Like True Champions
 

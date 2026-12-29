@@ -69,7 +69,7 @@ render_recovery:
 ---
 Your questions, my answers. Commander isn't a puzzle but an experience, and we all have questions about what's happening.
 
-![](http://media.wizards.com/2015/images/daily/cardart_US_Stroke-of-Genius.jpg)
+![](https://i.ormos.uk/40/aa/40aa3ad1a76bfe25ecbf42a79665dc094146534622974ab77ef1f0319b2d1761.jpg)
 
 [Stroke of Genius](https://web.archive.org/web/20151029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stroke+of+Genius) | Art by [Stephen Daniele](https://web.archive.org/web/20151029000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Stephen+Daniele%22%5D)
 

@@ -69,7 +69,7 @@ Wilson had a pretty clean explanation of how he stumbled onto the deck, “I pla
 
 Sometimes, the best eureka moments come when we're not looking for them. Wilson wasn't trying to make a new deck. He just wanted to configure his deck better for games two and three. As it turned out, Wilson felt that his deck was just flat out better in games two and three.
 
-![](http://media.wizards.com/2016/events/gpny16/gpny16_wu_wilson.jpg)  
+![](https://i.ormos.uk/0a/9c/0a9c03064984c36ccc52103113bac4fc18fcff219fe1689c7ee6892f829af1e2.jpg)\
 *Jacob Wilson*
 
 “People seem to lose whenever I play [Archangel Avacyn](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn) or [Dragonlord Ojutai](https://web.archive.org/web/20160508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai). I figured I could just play both in the main.”

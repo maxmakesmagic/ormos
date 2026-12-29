@@ -130,7 +130,7 @@ Coverage for this weekend will start with Amsterdam and will run for its entiret
 
 **Vegas, Vegas, Vegas!**
 
-![](http://media.wizards.com/2017/images/daily/OWg1R3TxQa.png)
+![](https://i.ormos.uk/78/46/78464f66f05b9cb7103683dd8ffbf858495fbb1d8d44416b33f80abc76ad204a.png)
 
 While the weekend following Manila, Amsterdam, and Omaha will be a break in the action, things get back up to speed the week after in a big way with Grand Prix Las Vegas (times three!).
 

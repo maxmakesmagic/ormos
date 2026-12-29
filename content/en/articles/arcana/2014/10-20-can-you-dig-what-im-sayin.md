@@ -69,13 +69,13 @@ Enough preamble. Let's set the stage with the actual card:
 
 That looks pretty cool, right? Sultai noblewoman delving into the Æther to do some divination magic? In fact, because this is an Arcana, let's have a bigger look at that art piece:
 
-![](http://media.wizards.com/2014/images/daily/cardart_digthroughtime.jpg)
+![](https://i.ormos.uk/46/56/46568dd390cb12201a9b9067788ce91a07c66a0de91fd1de6dbcacf47eee4c77.jpg)
 
 [Dig Through Time](https://web.archive.org/web/20141020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) | Art by [Ryan Yee](https://web.archive.org/web/20141020000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Ryan%20Yee%22%5D)
 
 Yeah, that's really cool, but...things are not as they seem! Let's zoom in on the bowl she's divining in:
 
-![](http://media.wizards.com/2014/images/daily/arc20141020_zoomdigthroughtime.jpg)
+![](https://i.ormos.uk/13/26/1326b4cec20fe51a07d37333020aacdbb6d2b3cd44e2e07ad9406ad9567e8e24.jpg)
 
 What the...? Is that an *eye*?
 
@@ -94,4 +94,4 @@ Artist Ryan Yee played around with the composition a little bit, as can be seen 
 
 Of course you would!
 
-![](http://media.wizards.com/2014/images/daily/arc2014_digthroughtimesketches.jpg)
+![](https://i.ormos.uk/dd/4e/dd4ef0d529169cb31ba7270f25da457f25b4d34c3eb7513784e263c97f965f3f.jpg)

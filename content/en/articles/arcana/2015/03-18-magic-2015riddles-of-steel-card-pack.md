@@ -65,7 +65,7 @@ Do you play [*Magic 2015—Duels of the Planeswalkers*](https://web.archive.org/
 
 And just for you, starting March 18—today!—you'll receive, as a bonus, the Riddles of Steel card pack. Different systems update at different times, but look for this bonus content in your account soon!
 
-![](http://media.wizards.com/2015/images/daily/F15B_swrve.jpg)
+![](https://i.ormos.uk/c7/35/c735e4f497bd9828ebbdefa0819602792dc39e10af476e1b1fa6c175a6adf5ff.jpg)
 
 So what is this Riddles of Steel card pack? Keep reading!
 

@@ -86,7 +86,7 @@ How much of a difference does being a flier or not make in your deck? How highly
 
 Let's take a look at these questions today.
 
-![](http://media.wizards.com/2017/images/daily/BB20170202_Flight-Goggles.png)
+![](https://i.ormos.uk/92/ad/92ad7af718db82d156a7119e1953052ad9a949159b0163051deb995b40c16619.png)
 
 # Flight School
 
@@ -150,7 +150,7 @@ Next: how long until you can deal with either?
 
 If you have no creatures but your next play is a [Catacomb Slug](https://web.archive.org/web/20170204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catacomb+Slug), then that 4/4 is going to quickly be made irrelevant. On the flip side, if you're holding a [Cloud Elemental](https://web.archive.org/web/20170204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloud+Elemental), then you're going to be able to blank their flier but not the 4/4.
 
-![](http://media.wizards.com/2017/images/daily/BB20170202_CloudvDrake.png)
+![](https://i.ormos.uk/f8/71/f87179d739e4aeb914ca17de268db1a2075ab1d7f56de270a2063fb02da89c10.png)
 
 In general, the longer the game goes, the more of a problem that flier poses because it can get past more creatures. It's a lot easier to gum up the ground and double block the 4/4 in time. If you're at 20 and they're both attacking you, and you do indeed want to [Murder](https://web.archive.org/web/20170204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murder) one, the [Wind Drake](https://web.archive.org/web/20170204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Drake) is by far the scarier one for the longer term.
 

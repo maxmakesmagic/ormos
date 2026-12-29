@@ -63,7 +63,7 @@ render_recovery: []
 ---
 *Modern Masters* is a real Draft format. I don't feel the need to build any more excitement for this release than there already is. With a full slate of exciting and sought-after reprints, some sick new artwork, and a premium foil card in every pack, *Modern Masters* has done plenty to garner attention for itself. 
 
-![](http://media.wizards.com/images/magic/daily/li/li249a_7t6arpqxh1.jpg)
+![](https://i.ormos.uk/1e/38/1e383013d561b79de0f243cff18be0bd30793391e36183ad540d1a87ae87613a.jpg)
 
 Art by [Clint Cearley](https://web.archive.org/web/20130524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=[%22Clint%20Cearley%22])
 
@@ -166,11 +166,11 @@ I know I plan to make every *Modern Masters* draft I get to do count.
 
 [@Marshall\_LR](https://twitter.com/Marshall_LR)
 
-![](http://media.wizards.com/images/magic/daily/footers/MMA/MMA_Footer_Top_01.jpg)[![](http://media.wizards.com/images/magic/daily/footers/MMA/MMA_Footer_Left_Button_02_Static.jpg)](https://web.archive.org/web/20130524000000/http://magic.wizards.com/Magic/tcg/productarticle.aspx?x=mtg/tcg/modernmasters/productinfo)[![](http://media.wizards.com/images/magic/daily/footers/MMA/MMA_Footer_Right_Button_03_Static.jpg)](https://web.archive.org/web/20130524000000/http://magic.wizards.com/Magic/tcg/article.aspx?x=mtg/tcg/modernmasters/cig)  
+![](https://i.ormos.uk/07/13/07132f8d9ea691fde05e8fa3086df1a0249f6d72ccc05bbed41a6ea557e9117b.jpg)[![](https://i.ormos.uk/0a/4e/0a4e62213e24c5563cfb36f845cf4d5b0738c7460b18312ca92cc8de66b2fdd7.jpg)](https://web.archive.org/web/20130524000000/http://magic.wizards.com/Magic/tcg/productarticle.aspx?x=mtg/tcg/modernmasters/productinfo)[![](https://i.ormos.uk/ec/cd/eccdde9a97eacb1c17f844e2505b51517d54e05ce8525c96accc375059021fb1.jpg)](https://web.archive.org/web/20130524000000/http://magic.wizards.com/Magic/tcg/article.aspx?x=mtg/tcg/modernmasters/cig)
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
 
 ![Marshall Sutcliffe](https://i.ormos.uk/5d/fa/5dfa5364ee6ac174ecd91416d0779c2fe37ab231ff2173a809334c164e876cad.jpg)**Marshall Sutcliffe**  
 [@Marshall\_LR](https://twitter.com/marshall_lr)  

@@ -105,7 +105,7 @@ It was important for us that Roast work differently than a reverse-Plummet for r
 
 Roast is one of the strongest removal spells in Standard. We've been moving away from doing too much powerful removal at lower costs, to keep the game interactive, but we will continue to print them at a pretty steady pace to make sure there is enough in Standard that games don't quickly steamroll if one player stumbles on mana.
 
-![](http://media.wizards.com/2015/images/daily/cardart_km2kvaXx8e.jpg)
+![](https://i.ormos.uk/ce/28/ce2889ea1b5e526cf8892d0eff116f19856b02665f6e1b15818685ebc0178bf4.jpg)
 
 Roast | Art by [Zoltan Boros](https://web.archive.org/web/20150306000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Zoltan+Boros%22%5D)
 

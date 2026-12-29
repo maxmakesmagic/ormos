@@ -60,11 +60,11 @@ archive_source:
   sha256: f9b5a9d19ad314bd3a9cb1c83e1c84928a124f6fed81a9f0afce639d8b2d7a86
 render_recovery: []
 ---
-![Murders at Karlov Manor Logo](https://media.wizards.com/2023/images/daily/en_92nsduweyyEt.png)
+![Murders at Karlov Manor Logo](https://i.ormos.uk/f4/bc/f4bc56ae975a27c8fe1c652749b13812e08bf6f6bf90fdb29d21f6298a97cdfd.png)
 
 *Murders at Karlov Manor*, our first Standard-legal release of 2024, will arrive in game stores near you on February 9, 2024.
 
-![](https://media.wizards.com/2023/images/daily/Kjn28NYwndue.jpg)
+![](https://i.ormos.uk/87/5c/875ccb75fa8cd72250fb77b952f1c8f9f5f17f61debbaee71a686443e8f1633b.jpg)
 
 Art by: [Ekaterina Burmak](https://web.archive.org/web/20231107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Ekaterina%20Burmak%22])
 

@@ -84,7 +84,7 @@ Yasooka had no solid option except to recast his Hydra for 5, this time successf
 
 Despite having a removal spell for the flyer, Yasooka eventually got smothered by the pair of life-leeching defenders.
 
-![](http://media.wizards.com/2014/events/gpsha14/FM10-Shouta-Yasooka.jpg)
+![](https://i.ormos.uk/14/24/142430507a4384e07c65d0d5bb468f22b90d6689ae6738cb90a69a60a0b58e2e.jpg)
 
 *Shouta Yasooka falls to 7-3 and would need a miracle to break into a Top 8 this weekend.* 
 

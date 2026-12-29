@@ -89,7 +89,7 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
-![](http://media.wizards.com/images/magic/daily/twtw/twtw125_pierre.jpg)
+![](https://i.ormos.uk/76/60/7660ccd912d7fecb4e62526c192acc81f079569b95f81ee76cda61e8229014a8.jpg)
 
 I still vividly remember being in the coverage cave at Pro Tour–Columbus and having Randy Beuhler come running back to let us know that there was an undefeated Affinity deck most of the way through Day One. Given the archetype's track record of dominance that may not seem all that startling but by all accounts the deck had been "hated" out of the format. Only eight players even dared to bring the archetype to that event. One of those eight players was Pierre Canali, who would go on to win the tournament—and whose unusual take on the deck had sent Randy careening across the Greater Columbus Convention Center to alert the coverage team. 
 
@@ -97,7 +97,7 @@ I still vividly remember being in the coverage cave at Pro Tour–Columbus and h
 
 Everyone came into that event expecting that the threat of [Energy Flux](https://web.archive.org/web/20110114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Energy+Flux) would be enough to keep the deck from dominating Extended as it had the Block and Standard formats before it. One of the unique characteristics of the Affinity deck has always been the single-mindedness with which it plays either artifacts or cards that benefit from having artifacts in play—and sometimes both. What it almost never did was play colored cards that had no synergy with the rest of the deck. When I interviewed Pierre about what made his deck unique he credited two then-unknown players for helping him work on the deck. Of one signature main deck inclusion he had the following to say:
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw125_ravager.jpg)  
+![](https://i.ormos.uk/d5/3c/d53cb69523d458c03b3161827c4b46729b91b657fdc85d78fe4d2446010ff8d1.jpg)
 
 "Guillaume Matignon thought about adding [Meddling Mage](https://web.archive.org/web/20110114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) to the deck, some other Frenchmen and I worked on it."
 
@@ -235,7 +235,7 @@ Among the "other Frenchmen" he referred to was Guillaume Wafo-Tapa, who despite 
 </section>
 
   
-![](http://media.wizards.com/images/magic/daily/twtw/twtw125_tapa.jpg)
+![](https://i.ormos.uk/20/54/2054984f52ad7896a1d5e367562e6554e629486206eab3de542071269bbc13b3.jpg)
 
 It was the first time I had heard of all three friends and it would most assuredly not be the last. With Guillaume Matignon's stunning victory in Chiba each of them is now the owner of a Pro Tour Trophy. While Wafo-Tapa went back to the Pro Tour Qualifier circuit for the remainder of the season after Columbus he pulled his game together by the end of 2005 with a Top 16 at Grand Prix–Bilbao that propelled him to a Top 16 finish at Pro Tour–Honolulu and he remained on the Pro Tour for the next couple of years including his [Mystical Teachings](https://web.archive.org/web/20110114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings)-fueled win at Pro Tour–Yokohama. 
 
@@ -326,7 +326,7 @@ It took a little longer for Matignon to get his big finish. Despite being a form
 
 Despite his newfound success Matignon has likely been playing the game longer than most of you reading at home. 
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw125_matignon.jpg)
+![](https://i.ormos.uk/ce/cb/cecbe548edac31468696665cbe8e1b55291e9a9d989febd6213ee563dec0adac.jpg)
 
 "I started playing **Magic** in 1994," said Matignon. "We bought two boxes of Unlimited with four friends and played with those cards for one year or so. Five friends, five colors; that was easy, we got one each and I got blue. Well, we didn't even know the real rules at the time and played five-player games. When I got to high school in 1995, all my friends stopped playing and gave me their cards. My high school was in the center of Bordeaux, not far from a local shop. And in that shop, a judge was organizing tournaments on a weekly basis—Cyril Grillon. Thus I got the 34th DCI number issued in France—playing the very first sanctioned tournament in the country. From there I quit the game many times and always came back some months later."
 
@@ -439,7 +439,7 @@ I asked Matignon about how the friendship between him, Canali, and Wafo-Tapa aff
 
 "Wafo won his all alone. He played his brew, tested it alone and won only by himself. He doesn't owe anybody for his trophy," Matignon said emphatically. "For Pierre and me, that's different. We owe a lot to the other two guys and we wouldn't have won a PT without Wafo—ever."
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw125_2Players.jpg)  
+![](https://i.ormos.uk/b5/c7/b5c7b7b8335441a1ea7d86959ba278e6ef2683173cf6ddb163918798cfcf1b89.jpg)
 
 You can be sure that Wafo-Tapa will be helping Matignon prepare to win yet another trophy—the Player of the Year title remains to be settled in Paris—more details on this will be coming very soon. Matignon would love to have the title but he has little use for the physical trophies—in addition to his Worlds trophy he has won a Championship playing another card game as well. 
 

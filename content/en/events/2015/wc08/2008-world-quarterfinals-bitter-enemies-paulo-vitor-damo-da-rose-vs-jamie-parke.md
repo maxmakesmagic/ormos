@@ -57,7 +57,7 @@ Before I get to anything else, I have something to admit: Jamie Parke is a fanta
   
 **Game 1**  
   
-![](http://media.wizards.com/2015/events/wc08/qf3_parke1.jpg)
+![](https://i.ormos.uk/ec/56/ec56284c959441dbb3b53f171aeb9be637d875d7def0252755128e2995bb951b.jpg)
 
 Against Parke’s Five-Color Control deck, [Mutavault](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) would be the name of the first game, and Damo da Rosa got started early, with a copy of the versatile land hitting play on the second turn. Parke got himself started on the following turn. His evoked [Mulldrifter](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) went to the bin, but not before drawing him a couple cards. Now that he had those cards in his hand, Damo da Rosa thought it was a good time for a [Thoughtseize](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), knocking a second copy of [Mulldrifter](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) from his hand.
 
@@ -95,7 +95,7 @@ Parke:
 
 **Game 2**
 
-![](http://media.wizards.com/2015/events/wc08/qf3_damodarosa2.jpg)
+![](https://i.ormos.uk/a8/85/a8855613b00b8397c7dde8d2f6f9fba2de84a2b5c9af68c59b4c1cd3182e1af6.jpg)
 
 Parke started the second game with a mulligan to six. His position worsened severely when Damo da Rosa hit him with not one, but two [Thoughtseize](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)s on the first two turns of the game. He took a [Pithing Needle](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle) one turn and a Thresher the next, revealing Parke’s only other card to be a [Cruel Ultimatum](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Ultimatum). After doing a fine job of tearing apart Parke’s hand, Damo da Rosa made [Jace Beleren](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) to bolster his own. With control established, Damo da Rosa decided it was time for a [Bitterblossom](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom). Parke had an [Esper Charm](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Esper+Charm) for the pesky enchantment, and Damo da Rosa shrugged as it died. He didn’t mind losing it too much, and, after an activation from Jace drawing both players a card, he just replaced it. Thanks to his extra card, though, Parke had drawn a second Esper Charmand immediately put an end to it.
 
@@ -121,7 +121,7 @@ Parke untapped and sought a way to capitalize on the fact that Damo da Rosa had 
 
 Paulo found a [Bitterblossom](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) of his own and played it on his turn and played it after stealing aCloudthresher with a Thoughtseize. Parke also held a Negate, Jund Charm, and two lands. Parke’s [Bitterblossom](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) dropped him to fifteen on his turn, but it was well worth it to continue to grow his troops. He sent his two active tokens into Damo da Rosa’s life total, reducing it to 13.
 
-![](http://media.wizards.com/2015/events/wc08/qf3_damodarosa_parke.jpg)
+![](https://i.ormos.uk/b1/65/b165a484672d8636764e42265ae0eca7b05d528bcef450715d2fe85dfaf170b3.jpg)
 
 Damo da Rosa was fighting back, though, and a second copy of [Bitterblossom](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) slid down next to his first. He was going to be dropping life fast, but there was a good chance that Parke was going to be dropping faster thanks to eventual token advantage. After making his second Blossom, Damo da Rosa sent his [Mutavault](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) Parke. Parke used his only untapped Faerie token to block and enhanced it with a couple of counters from a [Jund Charm](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jund+Charm). That was bad news for Damo da Rosa, though he would be able to chump-block it every turn with his tokens until he had built enough to just trade for it. Both players were at three cards and Parke had the advantage in life and creatures on the table, but Damo da Rosa had more growth potential with his pair of [Bitterblossom](https://web.archive.org/web/20081214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom)s. With Parke continually sneaking through a point or two of damage, though, Damo da Rosa might die before his extra creatures become a factor.
 
@@ -161,7 +161,7 @@ At this point, The match had really come down to one card: [Thoughtseize](https:
 
 **Game 5**
 
-![](http://media.wizards.com/2015/events/wc08/qf3_damodarosa1.jpg)
+![](https://i.ormos.uk/a4/40/a44071dd9c23d6354743e3f0858bd008d4a599c9bfb9960eb0dbcc533af42808.jpg)
 
 After deciding to play first, Parke quizzed Damo da Rosa, “What would you do if I said I wanted to draw first?”
 
@@ -185,7 +185,7 @@ Then it hit. With Damo da Rosa tapped out thanks to the [Broken Ambitions](https
 
 Parke completely agreed with him.
 
-![](http://media.wizards.com/2015/events/wc08/qf3_shake.jpg)
+![](https://i.ormos.uk/c7/af/c7af692734c04d7850cec3d3f8ff9074ad69ce0c1a7821de3d282f5e68c7c146.jpg)
 
 Jamie Parke defeats Paulo Vitor Damo da Rosa 3–2 and advances to the Semifinals!
 

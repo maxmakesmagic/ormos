@@ -128,7 +128,7 @@ render_recovery:
 
 *The Tangle had always been dangerous, never a place that was mastered or civilized. To be within the Tangle meant freedom: there were no shackles of government or bureaucracy, of prosperous or pauper. Those that lived lived. And the rest... didn't.* 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf141_cross1.jpg) 
+![](https://i.ormos.uk/2a/22/2a228cdc943121dfeb47a8eb1fb48fcda372d2e9b93f90d9d7526e58d00cf63d.jpg)
 
   
 
@@ -150,7 +150,7 @@ render_recovery:
 
 Welcome to the second *New Phyrexia* Preview Week! We're quickly approaching our formal introduction to the new face of Mirrodin at this weekend's [Prerelease Events](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments), and the anticipation I have is approaching a fevered pitch. I'd be worried that it's actually a budding Phyrexian infection, but since I'm already a convert it can mean only one thing: game time.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf141_logo.jpg) 
+![](https://i.ormos.uk/5f/5b/5f5b64422c8407dc2ff84e5492801b2675ac769fb9e4ef019e3344d914203451.jpg)
 
   
 
@@ -166,7 +166,7 @@ I've also mentioned it, before but I feel it's always worth the reminder: new ca
 
 In *New Phyrexia* there's one card in particular that I'm the most hungry for: Vorinclex, Voice of Hunger.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf141_vorinclexCard.jpg) 
+![](https://i.ormos.uk/5a/39/5a397e794fbb4ed0e8f84ec69e11f159ecd0f2c6dc22c35abeeec84fadcd2c85.jpg)
 
   
 
@@ -174,7 +174,7 @@ In *New Phyrexia* there's one card in particular that I'm the most hungry for: V
 
 Vorinclex is a Praetor, a member of the highest echelon of the Phyrexian hierarchy, but that's secondary to its outlook on the world: only the strongest may survive. Predation—true survival of the fittest—is the driving force behind [the green-mana face](/en/articles/savortheflavor/2011/04-27-a-planeswalkers-guide-to-new-phyrexia-the-vicious-swarm) of *New Phyrexia*, and I heartily accept this approach.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf141_vorinclex.jpg) 
+![](https://i.ormos.uk/17/51/1751a647161bfae5c6bc65cc16973316d9eeabf4cc35c22174b72b60b5eb7420.jpg)
 
   
 
@@ -325,7 +325,7 @@ I will be sorely tempted to drink up those delicious, *delicious* tears.
 
 One of the coolest features of Prereleases, and all **Magic** events in general really, is that you might pick up some fresh booster packs as prizes. After a weekend of slinging cardboard I usually find I'm left with a few prize booster packs. There are a few ways to play with just a single booster pack, [Pack Wars](/en/articles/seriousfun/2008/08-26-that-new-card-smell) being a pretty common route, but I recently experienced a slightly different Limited format.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf141_packs.jpg) 
+![](https://i.ormos.uk/53/df/53df408fcc9f6369df335916d13ecf030126ef72b20d6cd46dcfb4a8f5040edf.jpg)
 
   
 

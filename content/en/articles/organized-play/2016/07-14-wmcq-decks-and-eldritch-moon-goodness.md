@@ -110,20 +110,20 @@ Here is a list of the remaining Grand Prix (many of them!) that feed into Pro To
 *   [GP Stockholm](/en/events/2016/gpsto16/grand-prix-stockholm-2016-fact-sheet) (SOLD OUT)
 *   [GP Sydney](/en/events/2016/gpsyd16/fact-sheet-grand-prix-sydney-2016)
 
-![](http://media.wizards.com/2016/images/daily/MTG_GP_Montreal.png)
+![](https://i.ormos.uk/95/8e/958e2a4b8bc679fafbb8319528c9423dc4d1c4bceb2a6a5a91cbdf1ae1b1274e.png)
 
-![](http://media.wizards.com/2016/images/daily/MTG_GP_Stockholm.png)
+![](https://i.ormos.uk/19/dc/19dce714819f6f5ac9d988d97db085b93db03f84a6b78a46de70824d943f430a.png)
 
-![](http://media.wizards.com/2016/images/daily/MTG_GP_Sydney.png)
+![](https://i.ormos.uk/50/51/5051fad3e0cbb544fe0592bfd638a4865ddeddf311c699d02a25720c781b408f.png)
 
 **August 12–14 Grand Prix:**
 
 *   [GP Portland](/en/events/2016/gppor16/fact-sheet-grand-prix-portland-2016)
 *   [GP Rimini](/en/events/2016/gprim16/fact-sheet-grand-prix-rimini-2016)
 
-![](http://media.wizards.com/2016/images/daily/MTG_GP_Portland.png)
+![](https://i.ormos.uk/35/ce/35ce41e0c1a18d9bdfa2a01708c5337737f9102315a380b6b7d6304b4ba4bbc0.png)
 
-![](http://media.wizards.com/2016/images/daily/MTG_GP_Rimini.png)
+![](https://i.ormos.uk/c1/1f/c11fb5e480c49ed129864bc816617c65afc87f175a989cf26906e51ab71c1869.png)
 
 **August 26–28 Grand Prix:**
 
@@ -131,31 +131,31 @@ Here is a list of the remaining Grand Prix (many of them!) that feed into Pro To
 *   [GP Indianapolis](/en/events/2016/gpind16/grand-prix-indianapolis-2016-fact-sheet)
 *   [GP Guangzhou](/en/events/2016/gpgua16/grand-prix-guangzhou-2016-fact-sheet)
 
-![](http://media.wizards.com/2016/images/daily/MTG_GP_Lille.png)
+![](https://i.ormos.uk/45/c0/45c07b12cf8b0fed30171322aec1add493fa456661196bcee07266a0eff1cea8.png)
 
-![](http://media.wizards.com/2016/images/daily/MTG_GP_Indianapolis.png)
+![](https://i.ormos.uk/c5/18/c518b8b35e8826b6323a6a4ce9471737a2bba642a58ce3a81b7cbe531d671c3f.png)
 
-![](http://media.wizards.com/2016/images/daily/MTG_GP_Guangzhou.png)
+![](https://i.ormos.uk/c0/1b/c01b02687c6305b81399a021638290ae6df3832f75160d8d9c84c950331fa8f9.png)
 
 Then, once we enter the month of September, Grand Prix will begin qualifying players for Pro Tour *Æther Revolt*, which takes place in Dublin, Ireland, February 3–5, 2017. September features two team GPs in Kyoto and Louisville September 9–11, with three different playmats that you can get at either.
 
-![](http://media.wizards.com/2016/images/daily/MTG_GP_Kyoto_1.png)
+![](https://i.ormos.uk/9d/0d/9d0dea0125537823f27d6c8a4b3e8e5e1603f2d35e02122bcfd7d5df2b30e573.png)
 
-![](http://media.wizards.com/2016/images/daily/MTG_GP_Kyoto_2.png)
+![](https://i.ormos.uk/2f/ac/2fac71c9b8cb6236a1cd71a045b1512d09ee3bb0b340f03de31f4fa15df6a901.png)
 
-![](http://media.wizards.com/2016/images/daily/MTG_GP_Kyoto_3.png)
+![](https://i.ormos.uk/29/1b/291be5020c60750d235b9ad6efa93e0b27d03ac849e348f7a9142a7d03a90fcb.png)
 
-![](http://media.wizards.com/2016/images/daily/MTG_GP_Louisville_1.png)
+![](https://i.ormos.uk/32/c0/32c09eff338f153a99e5c1e85f55e21918da0151897e01a1ef9082aded30e614.png)
 
-![](http://media.wizards.com/2016/images/daily/MTG_GP_Louisville_2.png)
+![](https://i.ormos.uk/64/dd/64dd73a7393d17348151af17d9d919180e8f792dfe470ed2fcd2781ed95644e5.png)
 
-![](http://media.wizards.com/2016/images/daily/MTG_GP_Louisville_3.png)
+![](https://i.ormos.uk/1d/65/1d6542544a436bd9af69fc007311fdaf6dc6ab3b1a093faf765a549edf1adfa5.png)
 
 Interested in obtaining one of the above playmats or playing in an upcoming Grand Prix? Check with your tournament organizer for how to get one—and while you're at it, be sure to pre-register for the GPs that you are interested in. Grand Prix main events may sell out, so pre-registering is the way to ensure your seat in the big tournament is secured!
 
 Oh, and there's one thing I almost forgot about. Most Grand Prix will have a prize wall, and the side events taking place that weekend will award tickets that you can redeem at the prize wall for cool stuff. Grand Prix typically have a T-shirt that you can get from the prize wall that features some amazing artwork tied to the new set. For *Eldritch Moon*, the spotlight is on the titanic corrupter herself, Emrakul.
 
-![](http://media.wizards.com/2016/images/daily/45nuRGEayw.jpg)
+![](https://i.ormos.uk/dc/ca/dcca7bbbc7f3c098eb5ce193e478efe9d6953814987360d2d5eb7c45d2702eb7.jpg)
 
 # Pro Tour *Eldritch Moon* Goodies
 
@@ -170,15 +170,15 @@ Needless to say, many big story beats will emerge from Pro Tour *Eldritch Moon*,
 
 For one, the much loved Liliana T-shirt featuring very unique art from Pro Tour *Shadows over Innistrad* will be available here as well.
 
-![](http://media.wizards.com/2016/images/daily/OP20160407_Liliana.png)
+![](https://i.ormos.uk/e2/1c/e21cf682c571b04f5627c53a20079df063cbb47a9d973d1cf02175eff924c347.png)
 
 Second, the playmat, featuring Liliana once again in beautiful Sydney.
 
-![](http://media.wizards.com/2016/images/daily/PT_Syndey_Playmat.png)
+![](https://i.ormos.uk/1f/08/1f08641f00b8814a68ac2756b7166b1c7daf57b55c53c81bcb83a845c595ed86.png)
 
 And finally, a Pro Tour exclusive poster. This one's a score and will be *very* hard to find, so if you or a friend is going to the Pro Tour, don't miss your chance to get one!
 
-![](http://media.wizards.com/2016/images/daily/EaWgBaDOIj.jpg)
+![](https://i.ormos.uk/fb/97/fb978ef265b31857a8004f03773803536eda94f6ff50003af16ba30293c04f9d.jpg)
 
 # Pro Tour Hall of Fame Voting Has Begun
 

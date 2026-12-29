@@ -69,7 +69,7 @@ render_recovery: []
 
 *Vintage Cube events run from December 16, after the downtime, until the January 6 downtime! Check out the full event details [below](#events).*
 
-[![](http://media.wizards.com/2015/images/daily/Download_MTGO-Button_WOL.png)](https://web.archive.org/web/20151207000000/http://magic.wizards.com/en/content/download)
+[![](https://i.ormos.uk/c0/07/c00718764ccc496204d22807328295b1d1600fb2b07494fba507269b2a99d425.png)](https://web.archive.org/web/20151207000000/http://magic.wizards.com/en/content/download)
 
 * * *
 

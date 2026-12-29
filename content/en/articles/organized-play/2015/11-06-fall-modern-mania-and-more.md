@@ -166,17 +166,17 @@ The remaining Regional Pro Tour Qualifiers for Pro Tour *Oath of the Gatewatch* 
 
 Here's what you can tune in to watch over the next couple of days.
 
-![](http://media.wizards.com/2015/images/daily/GP-Seattle-Tacoma-Black.png)
+![](https://i.ormos.uk/55/e4/55e4c8b5cc52526c441b9ca30c355035b4557531fca1cfebbe6cc579e9fabcb0.png)
 
 Legacy comes to the Pacific Northwest as Grand Prix Seattle-Tacoma tests players on their ability to navigate a format of [Brainstorm](https://web.archive.org/web/20151106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)s, [Lightning Bolt](https://web.archive.org/web/20151106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)s, [Show and Tell](https://web.archive.org/web/20151106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell)s, [Æther Vial](https://web.archive.org/web/20151106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial)s, Wastelands, [Deathrite Shaman](https://web.archive.org/web/20151106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman)s, and a *lot* more.
 
 Join Marshall Sutcliffe, William Jensen, and Ian Duke for two days of Legacy Constructed coverage on the [ChannelFireball Twitch Channel](http://www.twitch.tv/channelfireball) on Saturday and Sunday at 9:15 a.m. PT/12:15 p.m. ET/5:15 p.m. UTC.
 
-![](http://media.wizards.com/2015/images/daily/OP20151106_SLC.jpg)
+![](https://i.ormos.uk/c7/8e/c78e0a04bed304de2186ab13327b67d14ad423856515f45f7813808678255367.jpg)
 
 The group stage matches for the Super League Championship conclude this week, as players seek their entry into the playoffs! Who of the twelve Super League Championship competitors will advance to the playoffs? Join Randy Buehler and the rest of the Super League crew and find out on the [*Magic* Twitch Channel](http://www.twitch.tv/magic) this Tuesday at 6 p.m. PT/9 p.m. ET/2 a.m. UTC!
 
-![](http://media.wizards.com/2014/images/daily/openSeriesBanner.png)
+![](https://i.ormos.uk/25/d4/25d4a51630162631b3d35e763644679001aaf0e5d0e56c81d907952488c3900e.png)
 
 The StarCityGames.com Open Series makes a stop in Philadelphia for a two-day Standard Constructed tournament. Join Patrick Sullivan and Matthias Hunt for live coverage on the [SCGLive Twitch Channel](http://www.twitch.tv/scglive), starting Saturday at 7:30 a.m. PT/10:30 a.m. ET/3:30 p.m. UTC. Coverage resumes Sunday at 6 a.m. PT/9 a.m. ET/2 p.m. UTC.
 
@@ -184,7 +184,7 @@ The StarCityGames.com Open Series makes a stop in Philadelphia for a two-day Sta
 
 Last weekend featured a whopping *three* Grand Prix and three different formats. Let's jump in to the highlights.
 
-![](http://media.wizards.com/2015/images/daily/OP20151030_GP-Lyon-Black.png)
+![](https://i.ormos.uk/e4/2f/e42f6929c0afe73e75dc63f2bf70baa20c019b7ebd473119b584414491471195.png)
 
 Grand Prix Lyon brought Europe's Limited lovers together for two days of *Battle for Zendikar*. The Top 8 featured some prominent names, such as Germany's national champion, Christian Seibold, and Japan's Tomoharu Saito in his 21st Grand Prix Top 8, along with Vincent Lemoine of Belgium and his country's national champion, Branco Neirynck.
 
@@ -198,7 +198,7 @@ In the end, it was an [Ob Nixilis Reignited](https://web.archive.org/web/2015110
 
 [Spotlight on Promising WMC Teams](/en/events/2015/gplyo15/spotlight-on-promising-wmc-teams)—Reporter Frank Karsten talks to players who are part of teams to watch in the upcoming 2015 World *Magic* Cup.
 
-![](http://media.wizards.com/2015/images/daily/GP-Porto-Alegre-Black.png)
+![](https://i.ormos.uk/3c/da/3cda92a7315b90f59fb30dac1cde84c623ee875d6649afea7744b96772d8a5e7.png)
 
 Meanwhile, in Brazil, Grand Prix Porto Alegre brought Latin America's Modern scene to battle. Coming out on top of the weekend was Marcos Paulo De Jesus Freitas, whose third Grand Prix Top 8 culminated in a victory.
 
@@ -214,7 +214,7 @@ Meanwhile, in Brazil, Grand Prix Porto Alegre brought Latin America's Modern sce
 
 [Home Sweet Home](/en/events/2015/gppoa15/home-sweet-home)—Reporter Chapman Sim caught up with the hometown hero of Porto Alegre: Paulo Vitor Damo da Rosa.
 
-![](http://media.wizards.com/2015/images/daily/OP20151030_GP-Indy-Black.png)
+![](https://i.ormos.uk/f8/34/f834a468ac6fc6175e363ef13184a79dbd43a68f45c07ea02179784714dfeb76.png)
 
 Finally, Grand Prix Indianapolis rounded out the triple weekend with Standard Constructed action. The Top 8 featured Hall of Famer Patrick Chapin as the sole Esper Control player, along with Ray Perez Jr. using the unique Esper Tokens deck. While Perez Jr. was able to dispatch Chapin in the quarterfinals—along with Daniel Chan in the semifinals—he ultimately reached his wall in the final match, where eventual winner Brent Clawson took him down in two games.
 

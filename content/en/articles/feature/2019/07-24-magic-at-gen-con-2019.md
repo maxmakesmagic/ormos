@@ -92,7 +92,7 @@ Now, let me run through what you can expect.
 
 I'm the Commander architect here at Wizards, and that means I'm always thinking about neat things we can do with Commander. Conventions are no exception—and I worked along with Chris Tulach, our events team, and many others at Wizards to craft a pretty exciting lineup!
 
-![Chris Tulach](http://media.wizards.com/2015/images/daily/DESDEVPHOTO_Tulach.png)
+![Chris Tulach](https://i.ormos.uk/01/12/011218deaadaf6e264f83377ed4288f2cbed3731e8c39c92e8cdf3fea8962696.png)
 
 *Chris Tulach*
 
@@ -102,19 +102,19 @@ Then, on Friday, we have a real treat for you. You may have heard a lot about th
 
 But Gen Con is a pretty special place. And, for the first time in as long as I can remember, all four of them will be at an event together!
 
-![alt text](https://media.wizards.com/2019/images/daily/QgRSCUYi5B.jpg)
+![alt text](https://i.ormos.uk/1b/8b/1b8b10d0661e78c307080db59b304334c9a2d3bcc4b47a56246934a856dbb6a5.jpg)
 
 *Seldon Menery*
 
-![alt text](https://media.wizards.com/2018/images/daily/CP20180724_Larabee.png)
+![alt text](https://i.ormos.uk/0a/c7/0ac7fb40430da045036b4dd1bec4f3c6b99df0f02d00f917b65636de8964ed86.png)
 
 *Scott Larabee*
 
-![alt text](https://media.wizards.com/2019/images/daily/VUOetCS2XE.jpg)
+![alt text](https://i.ormos.uk/f9/35/f93593278fb23f9537520d982ad3280eef3f33db1a19c53e4a33eed6bf5d91e6.jpg)
 
 *Gavin Duggan*
 
-![alt text](https://media.wizards.com/2019/images/daily/889B9KOqkL.jpg)
+![alt text](https://i.ormos.uk/85/f2/85f2b3d212d687ac8860d66c572a0330004b11406ebd6f906c273ed0e84feb07.jpg)
 
 *Toby Elliot*
 
@@ -144,11 +144,11 @@ And speaking of playing along at home to celebrate this, the *Legacy Cube* is co
 
 Finally, Cube is one of my favorite formats, and I wanted to invite a few Cube aficionados to chat about the format—so if you want to learn more about Cube or ask questions, come join me and community members Justin Parnell and Matt Kranstuber for our panel on Saturday as we chat about Cube. (More on panels in just a moment.)
 
-![alt text](https://media.wizards.com/2019/images/daily/K33h211JSR.jpg)
+![alt text](https://i.ormos.uk/33/80/3380b9181bf2784cda9b18cfc4377b2629c1f4de446c906663d7fbfd448daf0d.jpg)
 
 *Justin Parnell*
 
-![alt text](https://media.wizards.com/2019/images/daily/dPwHyqHvAP.jpg)
+![alt text](https://i.ormos.uk/10/3f/103fc0e0ac1a4fe3df20ebe2ef8451b45b90464c9e4fe7e94b07424310934639.jpg)
 
 *Matt Kranstuber*
 
@@ -160,11 +160,11 @@ Interested in joining? You can go learn more about these events over on the [Pas
 
 Creative Director Jess Lanzillo and Creative Producer Meris Mullaley will be out and about at Gen Con. They're both absolutely incredible, with great minds for the deep worlds and flavor *Magic* has to offer! Keep an eye out for them on the show floor, and feel free to say hi.
 
-![alt text](https://media.wizards.com/2019/images/daily/E4EURa3BV3.jpg)
+![alt text](https://i.ormos.uk/9b/a7/9ba7302f5f2fe394e6f3777d7daa7b0c7aff4b32115ba51159d87b84a8c384af.jpg)
 
 *Jess Lanzillo*
 
-![alt text](https://media.wizards.com/2019/images/daily/1XCtfOmaOv.jpg)
+![alt text](https://i.ormos.uk/bc/d3/bcd395c21bc542d4df154feb706b03fb62e61b4bbf56536127d69baff4389a81.jpg)
 
 *Meris Mullaley*
 
@@ -175,11 +175,11 @@ We also have a variety of D&D games featuring a mix of well-known players across
 
 Maybe you want to hear about how we mechanically returned to one of our fan-favorite planes. Well, we have a panel for that too, as we detail how we designed the first return to Dominaria in over a decade with designers Ethan Fleischer and Melissa DeTora.
 
-![alt text](https://media.wizards.com/2019/images/daily/MM20190520_Fleischer.png)
+![alt text](https://i.ormos.uk/e3/08/e308a4ea1af56c06a49a61ed9716f5e5e9d1f5c073b1d841805fdd90b624b988.png)
 
 *Ethan Fleischer*
 
-![alt text](https://media.wizards.com/2019/images/daily/xK10lpMPJ0.jpg)
+![alt text](https://i.ormos.uk/5e/1a/5e1ae1819ed81f8997c864df55d25b96362394072913140386843014da50c995.jpg)
 
 *Melissa DeTora*
 

@@ -71,7 +71,7 @@ render_recovery: []
 
 ## *Alchemy: Karlov Manor* Is Here!
 
-![](https://media.wizards.com/2024/images/daily/MTGMKM_ALC.jpg) 
+![](https://i.ormos.uk/bb/6a/bb6aa1f930d2be931dd3e868f877f516e907ebecd58d1efb52f317a7c1ef2a60.jpg)
 
 The latest *MTG Arena* set, *Alchemy: Karlov Manor*, is out now. Do you have a favorite out of [the 30 new cards](https://web.archive.org/web/20240311000000/https://magic.wizards.com/news/card-image-gallery/alchemy-karlov-manor) added? [Let us know on our socials](#socials)!
 
@@ -81,7 +81,7 @@ Also, be sure to check your player inbox for *Alchemy: Karlov Manor* packs to ge
 
 ## Scavenger Hunt Clues
 
-![Sharp-Eyed Rookie, art by Jake Murray](https://media.wizards.com/2024/images/daily/cardart_mkm_sharp-eyed_rookie_1920x1080_2024.jpg) 
+![Sharp-Eyed Rookie, art by Jake Murray](https://i.ormos.uk/55/0d/550d0eff9e2cbae21ab7b72a21f9e93f8161b7db0ae9f71b8183fa85c53a6d2a.jpg)
 
 Speaking of your player inbox: Did you get a mysterious message with a puzzle question last week? Check it out if you haven't, and if you know the answer, enter it in the *MTG Arena* Store "Redeem Code" field—just remember the answer cannot have spaces.
 
@@ -91,7 +91,7 @@ There are more clues to come, so keep your eyes peeled!
 
 ## Alchemy Qualifier Play-In Best-of-One This Saturday
 
-[![Qualifier Play-In Best-of-One Alchemy, March 16, and Qualifier Play-In Best-of-Three Alchemy, March 22](https://media.wizards.com/2024/images/daily/mar_2024_Play-In-Bo1_1920x1080.jpg)](https://magic.gg/events/qualifier-play-in) 
+[![Qualifier Play-In Best-of-One Alchemy, March 16, and Qualifier Play-In Best-of-Three Alchemy, March 22](https://i.ormos.uk/3a/ba/3abaafb13989f957c86c6f5a108ee99fe9b607008cd41e71277f2daedfe363a4.jpg)](https://magic.gg/events/qualifier-play-in)
 
 We're heading toward the March Qualifier Weekend, and this Saturday, March 16, is your first opportunity to secure an invitation by participating in the [Best-of-One Qualifier Play-In](https://magic.gg/events/qualifier-play-in). The format is Alchemy, so this is an excellent time to try out your latest *Alchemy: Karlov Manor*-inspired decks!
 
@@ -191,9 +191,9 @@ The March 2024 Ranked Season begins February 29 at 12:05 p.m. PT (UTC-08:00) and
 *   Diamond Reward: 4 *Murders at Karlov Manor* packs + 1,000 gold + Scene of the Crime card style + Assassin's Trophy card style
 *   Mythic Reward: 5 *Murders at Karlov Manor* packs + 1,000 gold + Scene of the Crime card style + Assassin's Trophy card style
 
-![Scene of the Crime card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_scene_of_the_crime.png) 
+![Scene of the Crime card style](https://i.ormos.uk/8e/b9/8eb95fb567f1006d08c27fd6f528f82de4d4c925281f73007936fc117996944f.png)
 
-![Assassin's Trophy card style](https://media.wizards.com/2024/images/daily/cardstyle_mkm_assassins_trophy.png) 
+![Assassin's Trophy card style](https://i.ormos.uk/19/03/1903de04d2bdfc1d8300470d4251ba2934ec3fb018428e8dcf095db90b76fc13.png)
 
 * * *
 

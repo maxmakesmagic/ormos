@@ -58,7 +58,7 @@ What do we know about *Guilds of Ravnica* Limited? What really matters when you'
 
 *Dominaria* is in the past. *Core Set 2019* is no longer new. *Guilds of Ravnica* upends the Limited format status quo with a clear multicolor focus. Sealed Deck and Draft is a new world, and we're just beginning to make sense of the landscape.
 
-![](http://media.wizards.com/2018/events/gpmon18/gp-montreal-2018-day1-frank-skarren.jpg)
+![](https://i.ormos.uk/69/0c/690c2f7c054a88a3cc78c64e43e0c82bf7f4a10a9e633d98c0076c5e27f0173a.jpg)
 
 Frank Skarren notched his first Grand Prix victory during *Gatecrash* in our last trip to Ravnica, and put in the practice to learn *Guilds of Ravnica* coming into the weekend. Compared to recent sets, "The biggest thing is the power level of uncommons is much higher," Skarren said. "Multicolor cards tend to be stronger than single-colored cards. You're looking at a lot of cards that can win the game on their own even in the uncommon slots. It's not just nuts and bolts—meat and potatoes—*Magic*; there's much more powerful things going on."
 
@@ -76,7 +76,7 @@ Frank Skarren notched his first Grand Prix victory during *Gatecrash* in our las
 
 Skarren wasn't alone in prepping for *Guilds of Ravnica* opening weekend.
 
-![](http://media.wizards.com/2018/events/gpmon18/go-montreal-2018-Day1-pascal-maynard.jpg)
+![](https://i.ormos.uk/c4/87/c48701f782b01a90e16c95441931507803f7c10c9ab4c695f90495fe4cc050d3.jpg)
 
 With 13 Grand Prix Top 8s to his name, Pascal Maynard is among Canada's elite professionals and part of the cadre here to claim a trophy on home soil. However, his conclusions about *Guilds of Ravnica* led a different direction.
 
@@ -134,7 +134,7 @@ Quickly evaluating cards again as you experience the format is critical to succe
 
 When you consider competing in *Magic* there's a short list of goals most players look to accomplish in their career. Qualify for a Pro Tour. *Win* a Pro Tour. Qualify for a World Championship. *Win* a World Championship. Get elected to the Pro Tour Hall of Fame.
 
-![](http://media.wizards.com/2018/events/gpmon18/go-montreal-2018-day1-seth-manfield.jpg)
+![](https://i.ormos.uk/f1/45/f145f82837e0b0319557d2ceaf14d05b43e4a115c2b9d1f1c79341b64762b084.jpg)
 
 Seth Manfield had accomplished all of that and more. Fresh off one of his biggest years of *Magic* ever, with a Player of the Year playoff looming, you'd forgive him for taking a breather to enjoy his accomplishments. But that's not how Manfield rolls.
 
@@ -156,7 +156,7 @@ We have a feeling that if Manfield *could* earn that every year he would. Being 
 
 While getting to a coveted Day 1 undefeated record is no assurance of an excellent finish, it *is* among the best ways to be in the best position possible to earn it on Day 2. At Montreal, four players notched a flawless start to the tournament.
 
-![](http://media.wizards.com/2018/events/gpmon18/gp-montreal-2018-Day1-Brad-Bonin.jpg)
+![](https://i.ormos.uk/d4/10/d410ea845c8ea91b36fc7bf2045c1d733b11c21ae858df5f0b26669ad0e16fc8.jpg)
 
 Brad Bonin began the day on a white-blue-red plan—Izzet splashing a copy of [Tajic, Legion's Edge](https://web.archive.org/web/20181007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tajic%2C+Legion%27s+Edge)—but quickly settled into a defensive Izzet deck. The splash "wasn't correct" Bonin said.
 
@@ -166,7 +166,7 @@ Brad Bonin began the day on a white-blue-red plan—Izzet splashing a copy of [T
 
 The heroic card that did stand out from his deck? "[Disdainful Stroke](https://web.archive.org/web/20181007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disdainful+Stroke) always countered a rare or mythic, always for more mana and with [Goblin Electromancer](https://web.archive.org/web/20181007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Electromancer) it was just one mana; it didn't cost anything to leave up.
 
-![](http://media.wizards.com/2018/events/gpmon18/gp-montreal-2018-Day1-Chris-Ha.jpg)
+![](https://i.ormos.uk/cf/0e/cf0ec8bca9f4abcead81ed8d0af270adf297c25f6e7184d8c9fbad34dc0f324b.jpg)
 
 Chris Ha played across blue-black-green for colors, but highlighted two Dimir choices as standout cards from his deck.
 
@@ -176,7 +176,7 @@ Chris Ha played across blue-black-green for colors, but highlighted two Dimir ch
 
 "[Nightveil Predator](https://web.archive.org/web/20181007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Predator) and [Artful Takedown](https://web.archive.org/web/20181007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artful+Takedown) were two really strong cards," Ha said. "The Predator, when you cast it when your opponent is tapped out, just takes over the game. There's very little that interacts with it. And you can protect it with Artful takedown. If your opponent tried something like blocking and then using Surestrike you can just give it -2/-4."
 
-![](http://media.wizards.com/2018/events/gpmon18/gp-montreal-2018-Day1-Alexander-Cadieux.jpg)
+![](https://i.ormos.uk/03/72/0372713094919c45037e9e7e025079ecbc9d0efc5a29de9bf9556120c070bc19.jpg)
 
 Alexandre Cadieux also leaned into blue-black, but had added green for more removal. His take on Dimir options was similar, but found unexpected benefit from playing four Gates in his deck.
 
@@ -186,7 +186,7 @@ Alexandre Cadieux also leaned into blue-black, but had added green for more remo
 
 "[Nightveil Predator](https://web.archive.org/web/20181007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Predator) has been a very good card. [Watcher in the Mist](https://web.archive.org/web/20181007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watcher+in+the+Mist) is pretty good as well," Cadieux said. "The surprise in my pool has been [Glaive of the Guildpact](https://web.archive.org/web/20181007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glaive+of+the+Guildpact). It won me a very close game."
 
-![](http://media.wizards.com/2018/events/gpmon18/gp-montreal-2018-Day1-Alex-Watt.jpg)
+![](https://i.ormos.uk/75/bd/75bd6996bd9b5e1543f8b358d222bd09ce2453df61d335bdb4f287042e0d77bc.jpg)
 
 Alex Watt, [a newer](https://www.twitch.tv/xannmanmtg) [*Magic*](https://www.twitch.tv/xannmanmtg) [streamer over on Twitch](https://www.twitch.tv/xannmanmtg), battled to 9-0 with a Boros deck that sometimes sided into a Dimir one. His picks for performs echoed his hot streak.
 
@@ -196,6 +196,6 @@ Alex Watt, [a newer](https://www.twitch.tv/xannmanmtg) [*Magic*](https://www.twi
 
 "The best card in my deck today was [Inescapable Blaze](https://web.archive.org/web/20181007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inescapable+Blaze) showed up when it was not escapable. [Fire Urchin](https://web.archive.org/web/20181007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire+Urchin)—it has one power which works with mentor."
 
-![](http://media.wizards.com/2018/events/gpmon18/gp-montreal-2018-Day1-9-0-playera.jpg)
+![](https://i.ormos.uk/60/87/60871370cbe2dec5a047257b74a6553d69c5d28d0681697c8ae9ccf2b65a1fad.jpg)
 
 Congratulations to Chris Ha, Alex Watt, Brad Bonin and Alexandre Cadieux for earning a 9-0 record to finish Day 1 at Grand Prix Montreal!

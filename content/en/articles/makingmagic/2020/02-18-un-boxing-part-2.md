@@ -142,7 +142,7 @@ What this means is that most of silver-border design tends to be done by fulltim
 
 For every product we create, we have something known as the key art. It's a piece of art which captures the essence of the set and, usually with a booster release product, appears on the box of boosters. For *Unsanctioned*, it appears on the box of the product. Normally, the key art is the very first art we assign for a product as it's needed to create the box, which has to start earlier than laying out the cards (which requires the art for the individual cards). This means the very first art we saw for *Unsanctioned* was the following, by artist Mike Burns:
 
-![UND Key Art](https://media.wizards.com/2020/images/daily/4vYGvquBMW.jpg)
+![UND Key Art](https://i.ormos.uk/d0/e4/d0e49078a14541893e93c3989feef8d48821871a70bb679c57a7a302b5a824b3.jpg)
 
 Keven Smith, a senior art director, wrote the card concept for the key art. The product was trying to capture the three *Un-* sets (*Unglued*, *Unhinged*, and *Unstable*) and had a working name of *Unboxed* (for various reasons, we ended up needing to go with a different name), so Keven liked the idea of a boxing match made up of creatures that were staples in *Un-* products. This led to the goblin fighting the squirrel with a chicken as the referee. When the art came in, they showed it around and we all instantly fell in love with the chicken. I said, "We have to make a card for the chicken referee."
 

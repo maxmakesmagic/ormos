@@ -104,7 +104,7 @@ A breeze tumbled through the hills, making the fire shudder. Shadows pooled behi
 
 Ashiok lifted their hands above the Outcaster's head, fishing for secrets with the lure of magic. Their fingers moved slow and deliberate. Memories were pulled out of Nolan's mind, leaving streaks of silver threads in the air.
 
-![](https://media.wizards.com/2024/images/daily/ghq4lmol25be.png) 
+![](https://i.ormos.uk/a5/66/a5668492dccfae6248f81a59770389e71216990f27f2082ea148101082bd9d79.png)
 
 Art by: [Miranda Meeks](https://web.archive.org/web/20240320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Miranda]+[Meeks]) 
 
@@ -280,7 +280,7 @@ The boy nodded. "Alright. I'll do it."
 
 Oko feigned gratitude, but he wasn't the least bit surprised. Kellan craved his attention. He wanted *acceptance*. Flattery, it seemed, was the key to keeping his son on his side.
 
-![](https://media.wizards.com/2024/images/daily/8z8mtigvt3k5.png) 
+![](https://i.ormos.uk/0f/f0/0ff0fab230543362f6504bdfd72d4f3c541a5be21a59cd3586f209d0ea07a735.png)
 
 Art by: [Fariba Khamseh](https://web.archive.org/web/20240320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Fariba]+[Khamseh]) 
 

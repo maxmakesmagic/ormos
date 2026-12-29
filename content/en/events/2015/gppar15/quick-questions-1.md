@@ -60,32 +60,32 @@ Earlier this morning, we asked the Twitterverse for interesting questions to be 
 
 * * *
 
-![](http://media.wizards.com/2015/events/gppar15/gppar15_qq_juza.jpg)  
+![](https://i.ormos.uk/f5/e3/f5e3ff7e403787764b7209d174b3cfbf2ee5dd408bc7821f9d67df8d02f7f1d8.jpg)\
 **Platinum level pro Martin Jůza:** It's definitely the most-played color right now, and it has access to many good cards. But in a vacuum, [Dig Through Time](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) and [Elspeth, Sun's Champion](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion) are still more powerful than any of the green cards. It also changes from week to week.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gppar15/gppar15_qq_blohon.jpg)  
+![](https://i.ormos.uk/a3/64/a3640f594b9309fb099b5abe574dbfdcbf1e1284e71f7a19992f8885e4936a31.jpg)\
 **Two-time Pro Tour Top 8 competitor Lukas Blohon:** Yes.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gppar15/gppar15_qq_larsson.jpg)  
+![](https://i.ormos.uk/c7/5a/c75a59531ccdcb1491a5b6c727553944b57f1db98570c47c3f607877bb3b8ec1.jpg)\
 **Pro Tour *Gatecrash* finalist Joel Larsson:** Yes. Eighty percent of the decks play green. Even Mono-Red splashes green!
 
 * * *
 
-![](http://media.wizards.com/2015/events/gppar15/gppar15_qq_melis.jpg)  
+![](https://i.ormos.uk/57/0e/570e83e9c786e5da20a33e22687e9c1b91e73d4bffa66a4aa6e9b92ceb74f4b0.jpg)\
 **2010 Dutch National Champion Bas Melis:** No. The Esper colors are the best.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gppar15/gppar15_qq_dolar.jpg)  
+![](https://i.ormos.uk/1a/81/1a81d713dd95d91cbc79795bbd8cb25b0044dfe38e51eb5ba1c6be72bd5ecb5a.jpg)\
 **Grand Prix Kraków 2015 finalist Robin Dolar:** Yes. [Den Protector](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) is super good and it goes into four tier-one decks.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gppar15/gppar15_qq_anteri.jpg)  
+![](https://i.ormos.uk/ab/82/ab82260fb658ab53b13a0f2d5ac5a494bd76f0887800365a178acfa479d4732c.jpg)\
 **Gold level pro Fabrizio Anteri:** Yes, by a mile. It has the tools to beat both blue and red decks.
 
 *   [Complete coverage of Grand Prix Paris](https://web.archive.org/web/20150509000000/http://magic.wizards.com/node/382956)

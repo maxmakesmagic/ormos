@@ -75,7 +75,7 @@ If there were a Dimir, they might have a theme week. And, *if* they did, then I 
 
 That might be something I would do. You know, *if* there really was a Dimir. 
 
-![](http://media.wizards.com/images/magic/daily/rc/rc239_guildgate.jpg)  
+![](https://i.ormos.uk/ad/a1/ada1045d01a2dec80c2690c57d2c08fca5d7eca154affa231814403cdbf80dd0.jpg)\
  *(click)* 
 
   
@@ -242,7 +242,7 @@ A lot of the time, [Paranoid Delusions](https://web.archive.org/web/201303180000
 
 I'm interested in playing three. They can create blowout draws with early creatures and are good early on, but at the same time you want to cast them when you have a creature ready to attack, so they are a bit situational. I'd start with three, and then adjust from there depending on what decks you continue to face.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc239_removal.jpg)
+![](https://i.ormos.uk/ee/4a/ee4a64cb25c96ef4b4c1b857cbe451ee6d06e0f73222f431de78f12a35cce120.jpg)
 
 As mentioned earlier, a quick creature draw can be a problem for a deck like this. I wanted access to a smattering of removal to help curb those draws and ensure I could get this deck's creatures through. With the creatures in Standard being so varied and [Snapcaster Mage](https://web.archive.org/web/20130318000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) in this deck, I wanted to spread out the kinds of removal spells. 
 

@@ -62,7 +62,7 @@ render_recovery: []
 ---
 Midweek *Magic* is a weekly event taking place Tuesdays to Thursdays in *MTG Arena* where players can enjoy casual games of online *Magic* in a variety of formats with no entry cost. Players can earn individual card rewards (ICRs) and in-game cosmetics for wins.
 
-![Screenshot of Midweek Magic in MTG Arena with rewards tracking pips for one, two, and three wins](https://media.wizards.com/2021/images/daily/3sskpbm3hw9x.jpg) 
+![Screenshot of Midweek Magic in MTG Arena with rewards tracking pips for one, two, and three wins](https://i.ormos.uk/96/e8/96e8288bcecbb74058e7ed1eef7b3a7d70dcae3561a82674c2158741d7273c66.jpg)
 
 Midweek *Magic* began as FNM at Home in March of 2020, developed to keep the fun of Friday Night *Magic* events alive when players couldn't visit their local game stores. Thankfully, in-store play slowly resumed in many locations, and Friday Night *Magic* returned.
 

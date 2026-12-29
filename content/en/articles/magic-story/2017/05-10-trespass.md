@@ -68,7 +68,7 @@ archive_source:
   sha256: b89dfa8653cb455d08cb0950e131f91004c8e790a3c1a9c24b9dd0fb5544618a
 render_recovery: []
 ---
-![](http://media.wizards.com/2017/images/daily/AKH_Sun_u9Oik.png)
+![](https://i.ormos.uk/23/06/230649f0b05bb6981fbce5ece570e618c11004295482fb681c74cdc0327bd8e5.png)
 
 **Previous story**: [Brazen](/en/articles/magic-story/2017/05-03-brazen)
 
@@ -78,7 +78,7 @@ render_recovery: []
 
 She found him at the edge of the water.
 
-![Daze](http://media.wizards.com/2017/images/daily/cardart_IVC_Daze.jpg)
+![Daze](https://i.ormos.uk/d9/eb/d9eb077ec8d5a275c96c371fa7a3e524c71168c34764c024d0114ca1c9b82582.jpg)
 
 [Daze](https://web.archive.org/web/20170510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daze) | Art by [Richard Wright](https://web.archive.org/web/20170510000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Richard+Wright%22%5d)
 
@@ -134,7 +134,7 @@ Samut rolled her eyes as she waded out of the river. With a flap or two of his w
 
 Naktamun stretched before them, proud monuments and towering buildings looming far into the distance. The red-orange glow of the second sun, low on the horizon, glimmered off the structures. Small felucca boats drifted along the river, white sails cutting sharp angles across the horizon. The first sun peeked just barely above the distant horizon, still hidden behind the temple of Hazoret, its golden rays casting a halo of light around the darkened silhouette of the temple.
 
-![Hazoret's Monument](http://media.wizards.com/2017/images/daily/cardart_AKH_Hazorets-Monument.jpg)
+![Hazoret's Monument](https://i.ormos.uk/23/f2/23f27fa5430a2491f9ce28fefbea92adae6662cbd9d3431e2746cb9624f67c52.jpg)
 
 [Hazoret's Monument](https://web.archive.org/web/20170510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazoret%27s+Monument) | Art by [Richard Wright](https://web.archive.org/web/20170510000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Richard+Wright%22%5d)
 
@@ -174,7 +174,7 @@ The silence between them stretched, and Nakht wondered if he'd made a terrible m
 
 "You're no dissenter, Nakht." Samut's voice was low and quiet. "We all fear. We all falter. I too have had questions." Samut pointed to the sand dunes just a short distance away. "But even the great Hekma is not impenetrable. We've heard stories of monstrosities sometimes wandering in." Nakht nodded, his eyes tracing the shimmers of the barrier that kept them safe from the wastes beyond. Hot sand, swirling in wild storms, pushed high just outside the barrier, stopped by the powerful magic. Just steps from the dry and dead dunes, lush greenery flourished, nurtured by the Luxa river.
 
-![Protection of the Hekma](http://media.wizards.com/2017/images/daily/caption_AKH_Protection-of-the-Hekma.jpg)
+![Protection of the Hekma](https://i.ormos.uk/fb/25/fb25286fe44e45e544a0e8929eaa5f90b25a047ca8dae4fa7a626528dade8ff2.jpg)
 
 [Protection of the Hekma](https://web.archive.org/web/20170510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Protection+of+the+Hekma) | Art by [Ryan Alexander Lee](https://web.archive.org/web/20170510000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Ryan+Alexander+Lee%22%5d)
 
@@ -388,7 +388,7 @@ Looking around, Nakht couldn't refute Djeru's point.
 
 Suddenly, Samut shoved them behind the remnants of a wall, pressing them flat against the hot stone. Their protests hushed at the wild, fearful look in her eyes, and the unexpected sound of shifting sands. Nakht slid slowly to the edge of the wall and peeked around.
 
-![Grim Strider](http://media.wizards.com/2017/images/daily/cardart_AKH_Grim-Strider.jpg)
+![Grim Strider](https://i.ormos.uk/dd/b8/ddb8c6bf7b3586b148d80b8176490ee02d161c2eef8b4f6548c54ece5a7de3d4.jpg)
 
 [Grim Strider](https://web.archive.org/web/20170510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Strider) | Art by [Christine Choi](https://web.archive.org/web/20170510000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Christine+Choi%22%5d)
 
@@ -469,7 +469,7 @@ Then the darkness consumed him.
 
 Samut crested the dune and paused, looking back for Nakht. She froze at the sight of the looming monstrosity, mouth agape as the shadowy horror touched her friend. She heard his soul-rending screech as he instantly withered and decayed, drying into a lifeless husk. An anguished cry escaped her, but then Djeru was tackling her, sending the two tumbling down the far side of the dune, sprays of sand flying as they rolled to a halt at the bottom. There, the two stayed, hearts pounding, half buried in the sand, listening as the sounds of the horrors they witnessed slowly faded away. Only when the larger sun peeked over the horizon, and the only sound that reached their ears was the whistle of the ceaseless wind, did they pick themselves up and run, full speed and desperate, back toward the city.
 
-![Bounty of the Luxa](http://media.wizards.com/2017/images/daily/c4rd4r7_4V2ztLZBeH.jpg)
+![Bounty of the Luxa](https://i.ormos.uk/69/fc/69fce01ae4b063cccf9dd6cb1b29009ccde35f11a0a980448fcb4b1b586d86af.jpg)
 
 [Bounty of the Luxa](https://web.archive.org/web/20170510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bounty+of+the+Luxa) | Art by [Jonas De Ro](https://web.archive.org/web/20170510000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jonas+De+Ro%22%5d)
 
@@ -485,7 +485,7 @@ And so she spent as much time among the stones as she did among her fellow initi
 
 That was what led her, on one fated day, as the second sun drew closer to its final zenith between the horns of the promised God-Pharaoh, to a sealed chamber deep within the halls of Bontu's Monument. There, where no initiate was to tread, and where even Bontu had forgotten its existence, she discovered a glyph she had not seen since her journey on the sands.
 
-![Trespasser's Curse](http://media.wizards.com/2017/images/daily/cardart_AKH_Tresspassers-Curse.jpg)
+![Trespasser's Curse](https://i.ormos.uk/b9/07/b9072376ddfa91da8f2c806e5530e06252122c180573072b803d8a931c54ffe7.jpg)
 
 [Trespasser's Curse](https://web.archive.org/web/20170510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trespasser%27s+Curse) | Art by [David Palumbo](https://web.archive.org/web/20170510000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22David+Palumbo%22%5d)
 

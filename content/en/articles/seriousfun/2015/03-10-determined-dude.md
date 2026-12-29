@@ -83,7 +83,7 @@ Enjoy the slow roll!
 
 [Garruk's Companion](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%27s+Companion) is a solid card. A 3/2 body for only two mana is very solid. It gives you a chance to beat down early. When an opponent drops that 2/2 creature (morph, manifest, or otherwise) you can still get another point of damage in while trading creatures. The trample even lets you pump [Garruk's Companion](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%27s+Companion) so it doesn't slip quietly away with only a point of damage to an opponent to show for it.
 
-![](http://media.wizards.com/2015/images/daily/EN_SF20150303_29oc3qp2zn.jpg)
+![](https://i.ormos.uk/ab/e4/abe41812414589c61141597437fae00da78748f69012be72bab489384ed5bf41.jpg)
 
 Avatar of the Resolute is strictly better, offering up exactly the same stats, while adding reach to the 3/2 body. Reach offers a different plan than [Garruk's Companion](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%27s+Companion). While Garruk's little buddy screams out at you to attack every turn for as long as you can, Avatar of the Resolute offers a way to stop the early flier beats. Those 1/1 Spirits and Birds that your opponents like to play early on, getting in a few points of damage, are not a problem now. The Avatar, unlike the Companion, plays offense and defense in the early game.
 

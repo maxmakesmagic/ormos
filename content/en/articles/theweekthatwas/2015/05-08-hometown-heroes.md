@@ -78,7 +78,7 @@ Of course, that was all before the age of Esper Dragons.
 
 At Pro Tour *Dragons of Tarkir*, Damo da Rosa started out 1-2 in Draft and looked to be headed to another frustrating Pro Tour. What he did not know as he headed into the Standard rounds was that his deck box contained 75 cards that were going to define Standard for the coming month. He would go 8-2 in Standard with Esper Dragons—and teammate Josh Utter-Leyton would go 9-1 with the same deck. A weekend later, at GP Krakow, the Hall of Fame Pro played Esper Dragons into a Top 8 finish. This past weekend, on his home turf, he hoisted the trophy as the Grand Prix São Paulo Champion.
 
-![](http://media.wizards.com/2015/images/daily/Player_PV.jpg)
+![](https://i.ormos.uk/ac/29/ac29e42f509a3a7ed96204951141b5e894dbcd3ab8d8581189766f5b866ae66d.jpg)
 
 *Pro Tour Hall of Fame Pro and Grand Prix São Paulo Champion Paulo Vitor Damo da Rosa*
 
@@ -94,7 +94,7 @@ There was a point in his career when you could count on a Top 8 finishes every h
 
 What a difference three tournaments make. After his Pro Tour Top 16, Top 8 at GP Krakow, and his win this weekend in Brazil, Damo da Rosa is locked for Platinum status with the 3 guaranteed points for attending Pro Tour *Magic Origins*. He has also leapfrogged Thiago Saporito and Willy Edel for the lead in the World *Magic* Cup race, and also leads the race for Latin American berths at the World Championship. You can expect to see Damo da Rosa playing in nearly half a dozen Grand Prix between now and the end of the season.
 
-![](http://media.wizards.com/2015/images/daily/Player_Thiago.jpg)![](http://media.wizards.com/2015/images/daily/Player_Willy.jpg)
+![](https://i.ormos.uk/ca/71/ca71432e8d2876c1738100d02f2b24567c0e6d324f165003835e669a934a26ae.jpg)![](https://i.ormos.uk/c4/02/c4029ade9d3def1719a1e22403021fef50b147dd723e1e01ace1ec2294ee919b.jpg)
 
 *Thiago Saporito (left) and Willy Edel (right)*
 
@@ -116,7 +116,7 @@ I have only been lucky enough to cover a South American Grand Prix once, but it 
 
 Lucas Siow has had some Grand Prix success in the past, with three previous Top 8 finishes. For a stretch of Pro Tours, Siow was even one of the most dominant Constructed players in the game. Much like his Brazilian counterpart for the weekend, Siow was not in the midst of a terribly exciting season. He had made the Top 8 of Grand Prix Ottawa and made Day Two of Pro Tour *Fate Reforged*, but he went into Grand Prix Toronto without being qualified for anything other than the next Regional PTQ weekend.
 
-![](http://media.wizards.com/2015/images/daily/Player_Siow.jpg)
+![](https://i.ormos.uk/8b/16/8b16d86fb484fdbd02c4f34ef0b2796f64c3008eaa5bb7744b08e8b1f93e96ae.jpg)
 
 *Grand Prix Toronto Champion Lucas Siow*
 
@@ -142,7 +142,7 @@ The win was sweet for Siow, who has always done well but does not have many trop
 
 I had initially thought this was going to be a slam dunk for Martin Dang, who missed out on the title the previous month in spite of winning Grand Prix Liverpool. But Shota Yasooka had strong vocal support on Twitter after reaching the finals of Pro Tour *Dragons of Tarkir* and following up with a Top 8 finish at Grand Prix Kyoto. Both players were split down the middle in terms of support, and in the end I had to make a judgment call on tiebreakers.
 
-![](http://media.wizards.com/2015/images/daily/Player_martin.jpg)
+![](https://i.ormos.uk/51/d5/51d599915b2f6708f422023a7841dddcd50572bbb03d2e3296a96ffba45557fb.jpg)
 
 *Pro Tour Dragons of Tarkir Champion Martin Dang*
 

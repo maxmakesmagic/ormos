@@ -60,7 +60,7 @@ Here are the stories that most stood out from Omaha.
 
 It's safe to say that Brad Nelson is running hot. The 2010 Player of the Year and three-time Pro Tour Top 8 competitor entered Grand Prix Omaha on what can only be described as a heater. After a solid Pro Tour that inched him closer to the epitome of *Magic* pro play – the coveted Platinum status that comes with 52 Pro Points in a season – he lost his final round at Pro Tour *Amonkhet* that could have locked it up.
 
-![](http://media.wizards.com/2017/events/gpoma17/gpoma17_NelsonFinals1.jpg)
+![](https://i.ormos.uk/7b/7c/7b7c9a082a770c707c2a4a5399a480dec0a546672c698b880192ef77cd8b1800.jpg)
 
 That didn't slow Nelson, who won the StarCityGames Modern Open in Baltimore last weekend playing Grixis Death's Shadow. He renewed his commitment to "just playing the best deck" in Omaha this weekend, and came armed with an up-to-the-second version of Temur Marvel that was optimized for the expected field at the Grand Prix.
 
@@ -92,7 +92,7 @@ A lot of the talk about [Aetherworks Marvel](https://web.archive.org/web/2017060
 
 The Canadian professional and Pro Tour *Battle for Zendikar* Top 8 competitor has proven he's no stranger to making peace with the Eldrazi overlords. Affable at the table and cheery whether he's winning or losing, Dean has had plenty to smile about in the past month.
 
-![](http://media.wizards.com/2017/events/gpoma17/gpoma17_dean.jpg)
+![](https://i.ormos.uk/40/03/4003db9140a799fe03012423428c92a4a13b3b2a20b9a6fa64064292192c0eb7.jpg)
 
 Sitting on just 25 points, he entered Grand Prix Montreal two weeks ago in need of valuable Pro Points to reach Gold (35 points) for the season. A Top 8 run there meant that a victory would have locked him for the highly sought-after status. Unfortunately, a loss to Kevin Jones in the finals meant that Dean wasn't quite over the hump, even if things had gotten a bit easier.
 
@@ -117,4 +117,4 @@ That was enough. A turn later the Hydra rumbled in for more than enough damage t
 
 Congrats to Brad Nelson, the winner of Grand Prix Omaha!
 
-![](http://media.wizards.com/2017/events/gpoma17/gpoma17_NelsonTrophy1.jpg)
+![](https://i.ormos.uk/b2/e5/b2e5b965bc8ca7e66488717c4b084a30e8e931f80d9dec412f57c62499717d89.jpg)

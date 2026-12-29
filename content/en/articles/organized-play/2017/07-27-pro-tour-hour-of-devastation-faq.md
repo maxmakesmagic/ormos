@@ -89,7 +89,7 @@ That's the quick hits about this Pro Tour, but as it's the last one of the 2016â
 
 That's a lot, [and Rich Hagon already spent a good deal of time talking about all this and more](/en/articles/organized-play/2017/07-24-pro-tour-hour-of-devastation-preview), so if you're looking for a deep dive into how much this Pro Tour matters, read that (but beware all the puns).
 
-![Rich Hagon and Maria Bartholdi at the Pro Tour Amonkhet news desk, probably after a string of egregious puns.](http://media.wizards.com/2017/events/ptakh/essay8.jpg)
+![Rich Hagon and Maria Bartholdi at the Pro Tour Amonkhet news desk, probably after a string of egregious puns.](https://i.ormos.uk/e0/59/e0595f728cce8dc414516c1a5e732f2a897472d13fbc6def87cef0949de6ab3d.jpg)
 
 *Rich Hagon and Maria Bartholdi at the Pro Tour* Amonkhet *news desk, probably after a string of egregious puns.*
 

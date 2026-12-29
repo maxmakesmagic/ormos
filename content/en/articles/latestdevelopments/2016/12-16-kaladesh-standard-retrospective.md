@@ -105,7 +105,7 @@ We read articles and social media and see the wide variety of opinions on this f
 
 One of the big discussions internally is about the strength of answers versus the strength of threats and whether we have swung too far onto the threats end. Emrakul, for instance, is a pretty huge reward for delirium, and between protection from instants and her ability to take your opponent's turn, she can be almost impossible to deal with. Gideon is efficient and easily defends himself. Vehicles are a part of that problem too—they are resilient to sorcery and mass removal. This leads me to my next subject.
 
-![Emrakul, the Promised End](http://media.wizards.com/2016/images/daily/cardart_EMN_Emrakul-the-Promised-End.jpg)
+![Emrakul, the Promised End](https://i.ormos.uk/28/1f/281f5547d03b4a29b7176b4c0be9c82522e22c826ae7cd9ad2acffb1f7f9858a.jpg)
 
 [Emrakul, the Promised End](https://web.archive.org/web/20161216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End) | Art by [Jaime Jones](https://web.archive.org/web/20161216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bJaime%5d+%5bJones%5d)
 

@@ -67,7 +67,7 @@ render_recovery:
 ---
 Bravery comes in all sizes, and in *Bloomburrow*, the sizes are small but mighty! If you're excited about Bloomburrow, *Magic*'s first all-animal plane full of adventure, and ways to experience the strategy, art, and story of the new set, then the *Bloomburrow* Starter Kit is for you. Whether you're a new player trying *Magic* for the first time, a mentor teaching a friend to play, or you're a veteran player who wants fun, preconstructed decks to play and cards to add to your collection, you'll find what you're looking for here.
 
-![Bloomburrow Starter Kit](https://media.wizards.com/2024/images/daily/en_qhucd4p3mptp.png)
+![Bloomburrow Starter Kit](https://i.ormos.uk/54/7e/547e1504135804247d0e6a1f97fc9c1f8c1626a1e11bb4b78531f11a99a85385.png)
 
 *Bloomburrow* Starter Kit
 
@@ -95,7 +95,7 @@ The *Bloomburrow* Starter Kit contains:
 
 The *Bloomburrow* Starter Kit will be released August 2 and is available now to preorder from [your local game store](https://web.archive.org/web/20240716000000/https://locator.wizards.com/), online retailers like [Amazon](https://gtly.to/4grc4IiEu), and elsewhere *Magic* products are sold.
 
-[![](https://media.wizards.com/2024/images/daily/button_new_en_yourlocalgamestore_2.webp)](https://web.archive.org/web/20240716000000/https://locator.wizards.com/) [![](https://media.wizards.com/2024/images/daily/button_new_amazon_2.webp)](https://gtly.to/4grc4IiEu) 
+[![](https://i.ormos.uk/54/92/54929ebf782be07b9b827c44c64b7fb4525fc09791370242435e7aee725574b8.webp)](https://web.archive.org/web/20240716000000/https://locator.wizards.com/) [![](https://i.ormos.uk/14/eb/14ebf6bef50b0bad2fbc84de14f9f43a9a0a5e7e6ce4c67f5542cecdbc9b5bcf.webp)](https://gtly.to/4grc4IiEu)
 
 View cards in these decks, as well as all the cards from across *Bloomburrow* products, in the *[Bloomburrow](https://web.archive.org/web/20240716000000/https://magic.wizards.com/en/products/bloomburrow/card-image-gallery)*[Card Image Gallery](https://web.archive.org/web/20240716000000/https://magic.wizards.com/en/products/bloomburrow/card-image-gallery).
 

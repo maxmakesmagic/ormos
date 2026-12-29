@@ -89,47 +89,47 @@ For you, it'll appear only if you have a party creature type represented on the 
 
 What you'll see starts off small and unassuming. It's just a little box with "Party" and a number in it.
 
-![party tracker 1](https://media.wizards.com/2020/images/daily/party%20tracker%201.jpg)
+![party tracker 1](https://i.ormos.uk/2a/09/2a09472c5939bdb7e711e6c2ddb19d2c3c01cc13e9d14f780503ca7dcf52fd44.jpg)
 
 But wait, there's more! If you click the attached arrow, the little box will expand and you'll see a breakdown of each of the four party creature types. For each of those types, you'll see how many creatures on that side of the battlefield have that creature type.
 
-![party tracker 2](https://media.wizards.com/2020/images/daily/party%20tracker%202.jpg)
+![party tracker 2](https://i.ormos.uk/79/56/7956a3c364b5fa19ccd4cf783cb81d8e29e9738f9ee63f9c2233ef7329be43be.jpg)
 
 This gets a little more complicated when you have a single creature with multiple types: whether it's Tajuru Paragon, Mothdust Changeling, or even the obscure Wandering Mage. They'll increment all relevant lines, even though they can only count toward one creature for your party. So, if you have that Tajuru Paragon . . .
 
-![party tracker 3](https://media.wizards.com/2020/images/daily/party%20tracker%203.jpg)
+![party tracker 3](https://i.ormos.uk/92/9c/929c9a6cd65ba9d090869ac56803fac5aa559201e59533f4fd51799f2dd6503c.jpg)
 
 Why might you care about those numbers, independent of the party-size tracker? Well, if you've got a removal spell in your hand and want to knock your opponent off a full party, you can quickly tell if that'll be possible. If one of the party creature types has a 1 next to it, you just need to destroy that single creature to prevent your opponent's Squad Commander from making their whole team indestructible.
 
 Think of it this way: each line is calculated separately. The "Party" line at the top isn't just "how many creature types are represented," it's "how large does the game of *Magic* think my party is?" The specific type lines, on the other hand, are simple answers to "how many of this creature type does this player control?"
 
-![party tracker 4](https://media.wizards.com/2020/images/daily/party%20tracker%204.jpg)
+![party tracker 4](https://i.ormos.uk/65/7d/657d172e3b58634e4b5a00cceeeaa852b730eecf391e567c55b21333bae10382.jpg)
 
 # *Zendikar Rising* Avatars
 
 New *Magic Online* accounts, and any account that purchases the Deck Builder's Essentials, will receive this exclusive (and tradeable) "Planeswalking to Zendikar" avatar:
 
-![Planeswalking to Zendikar avatar](https://media.wizards.com/2020/images/daily/znr-avatar-1.png)
+![Planeswalking to Zendikar avatar](https://i.ormos.uk/60/78/60782c3fb36043281cd8bd034f7212074e057ec614db819037c26addfc361433.png)
 
 The Prestige Avatars for this set will be using the now-familiar system: players get five points for each Competitive Trophy and one point for every Friendly trophy. At the end of a season (when the next Standard-legal set releases), players with 40 or more points will get this mythic rare Nahiri, Heir of the Ancients avatar. Players with 20 or more points get the gold-bordered Nissa of Shadowed Boughs avatar, and anyone with five or more points gets the Jace, Mirror Mage avatar. Prestige Avatars are never tradeable.
 
-![Jace, Nissa, and Nahiri avatars](https://media.wizards.com/2020/images/daily/znr-avatar-2.png)
+![Jace, Nissa, and Nahiri avatars](https://i.ormos.uk/46/ee/46ee3220c229066d4345235088017dc394b37547112cf75f191ec76fbaf0a9a5.png)
 
 If you're looking for tradeable avatars, though, you're in luck. There are *three* found in Treasure Chests this time around!
 
 Everyone's favorite returning Snake, Lotus Cobra!
 
-![Lotus Cobra avatar](https://media.wizards.com/2020/images/daily/znr-avatar-3.png)
+![Lotus Cobra avatar](https://i.ormos.uk/1a/12/1a1212e56b2771eb011be323eade390b804ce67b768f2fa0bdf805897bd67c20.png)
 
 The Mouse in the house that's captured hearts with his cute fuzzy parts: Canyon Jerboa!
 
-![Marc Canyon Jerboa tweet](https://media.wizards.com/2020/images/daily/marc-canyon_tweet.png)
+![Marc Canyon Jerboa tweet](https://i.ormos.uk/e0/b6/e0b6a25dcd5c92650b722989833409ef4420ec432c60f1870579b2ba04f15917.png)
 
-![Canyon Jerboa avatar](https://media.wizards.com/2020/images/daily/znr-avatar-4.png)
+![Canyon Jerboa avatar](https://i.ormos.uk/04/60/046038762e70998cde027b1e9d18c6894b1dfd5d694960ae8a4dde15a63feeeb.png)
 
 And, just as lovable but with almost *none* of the grace, we present Sqwakward, Fearless Fledgling!
 
-![Fearless Fledgling avatar](https://media.wizards.com/2020/images/daily/znr-avatar-5.png)
+![Fearless Fledgling avatar](https://i.ormos.uk/79/37/7937d4667b778ae7ce6d6cec36d62996fd8ab5eb321e5405016035ccd7e4d521.png)
 
 # Alternative Play Calendar\*
 

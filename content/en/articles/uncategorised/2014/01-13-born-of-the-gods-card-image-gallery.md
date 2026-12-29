@@ -51,7 +51,7 @@ archive_source:
   sha256: 977e8c680bd252da37996162ea47a91efbfda8264e509ab025849ab00454b59a
 render_recovery: []
 ---
-[![](http://media.wizards.com/images/magic/tcg/products/bng/iaxsknaw98922/headers/EN_BNG_InsideHeaders_CIG.jpg)](https://web.archive.org/web/20140113000000/http://magic.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/bornofthegods)
+[![](https://i.ormos.uk/06/81/06811f4f7d91f86aa68b0a925fadb82489b224af329b087b3ae8ce2b5c7165ea.jpg)](https://web.archive.org/web/20140113000000/http://magic.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/bornofthegods)
 
 **Monday, January 13: 13 Cards Added!**
 

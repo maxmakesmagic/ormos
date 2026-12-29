@@ -72,7 +72,7 @@ While Watanabe didn't yet have the energy to activate the Marvel, he wasn't far 
 
 But that was when Watanabe's particular version of Marvel did what it did best: cast an end-of-turn [Torrential Gearhulk](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk) to "flashback" [Harnessed Lightning](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harnessed+Lightning), taking down [Cryptbreaker](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptbreaker) and moving Watanabe to the requisite six energy to spin the wheel on [Aetherworks Marvel](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel). [Glimmer of Genius](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimmer+of+Genius) isn't Ulamog, but it's not exactly a bad hit off Marvel, and the Japanese pro untapped with firm control of the game.
 
-![](http://media.wizards.com/2017/events/ptakh/PTAKH-20170514-1942.jpg)  
+![](https://i.ormos.uk/50/70/5070b7fed35cf9371c2e6b445d275dbfa7b0abc1548f5028ae85be0cebb9f816.jpg)\
 *\>Yuuya Watanabe had turned the tide, and he began to tighten his control over Game 1.*
 
 From there, he methodically worked over the Zombies deck. [Torrential Gearhulk](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk) began the beatdown, and a second spin of the Marvel a turn later found [Whirler Virtuoso](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Virtuoso). A huge [Harnessed Lightning](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harnessed+Lightning) took down the 6/6 [Diregraf Colossus](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diregraf+Colossus) Fennell had reloaded with. A third spin of the Marvel yielded only [Woodweaver's Puzzleknot](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodweaver%27s+Puzzleknot)—no Ulamogs in sight—but thanks to the Gearhulk, Fennell had to worry about his own life total.
@@ -85,7 +85,7 @@ The Hall of Famer found [Glimmer of Genius](https://web.archive.org/web/20170514
 
 Less fortunate for the Hall of Fame pro was the [Anguished Unmaking](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anguished+Unmaking) Fennell had at the ready. While the Eldrazi had relieved some of the pressure, its unmaking forced Watanabe to find another win condition before being overrun. [Woodweaver's Puzzleknot](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodweaver%27s+Puzzleknot) wasn't exactly a win condition, but the life Watanabe gained by chaining a pair of them together gave him some breathing room while refilling his energy bar. That energy was put to great use, as the next spin of the Marvel found [Kozilek's Return](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Return), which was enough to wipe out most of Fennell's board—though the 9/9 [Diregraf Colossus](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diregraf+Colossus) Fennell followed up with was a major problem.
 
-![](http://media.wizards.com/2017/events/ptakh/wotc1702-34.jpg)  
+![](https://i.ormos.uk/66/f9/66f95898f88cc2607074c14da9182f639d3b7ca207e5a69f1c4889b017926f70.jpg)\
 *Chris Fennell may have lost most of his Zombies, but he wasn't out of the game yet.*
 
 Steadied but teetering on the verge of losing control, Watanabe needed a haymaker before Fennell had a chance to rebuild. Again a tenth land was the answer, and again a hard-cast [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger) was enough to end the game.
@@ -98,6 +98,6 @@ But even the best starts are vulnerable to a sweeper, and Watanabe had it in [Ko
 
 This time around, Watanabe didn't need ten lands. [Shrine of the Forsaken Gods](https://web.archive.org/web/20170514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrine+of+the+Forsaken+Gods) gave him ten mana on turn nine, and when he tapped it all Fennell scooped up his cards and extended his hand before the Ulamog even hit the battlefield, congratulating Watanabe on advancing to the semifinals.
 
-![](http://media.wizards.com/2017/events/ptakh/PTAKH-20170514-2187.jpg)
+![](https://i.ormos.uk/3f/18/3f18ba69f356bc86e9ebeb92f4d85e266f8965cbccf4e4abc6df4d24f6babe9d.jpg)
 
 **Yuuya Watanabe defeated Chris Fennell 3-0 to move on to the semifinals!**

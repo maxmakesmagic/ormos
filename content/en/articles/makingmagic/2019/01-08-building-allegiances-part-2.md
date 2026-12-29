@@ -104,7 +104,7 @@ The Simic mechanic would later change away from proliferate, but, as the guild s
 
 Rakdos is one of those guilds that we've never really nailed with its guild mechanic. Hellbent (permanents that give you a bonus if your hand is empty) was flavorful, but a little too hard to execute on. Unleash, which I just explained above, was a bit of a feel-bad as you were forced to take a drawback to get your advantage (one of the reasons riot gives you a choice of upsides). Was there a way to capture the recklessness of Rakdos in a way that was fun to play?
 
-![](https://media.wizards.com/2018/images/daily/iR3OxBqMaR.jpg)
+![](https://i.ormos.uk/de/82/de829efa6f3ac53e4c6d6942f38b7d70b4111da2b76f259a21e9c64a0d1961ff.jpg)
 
 Art by: [Daarken](https://web.archive.org/web/20190108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BDaarken%5D)
 

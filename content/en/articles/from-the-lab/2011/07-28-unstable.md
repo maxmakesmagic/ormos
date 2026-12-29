@@ -96,7 +96,7 @@ It was all inspired by an email I received in response to last week's column. No
 
 I gaped at my computer screen. Looking back, it makes perfect sense for me. Besides the obvious interaction, [\_\_\_\_\_](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=74252) is surely one of my favorite cards ever. (I really should lock myself in a penthouse apartment for three months and emerge with a steady Top 50 list one of these days.) I'm extremely fascinated with names, on a conceptual basis, and a card that has both no name and every name highly intrigues me.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl153_noName.jpg)![](http://media.wizards.com/images/magic/daily/ftl/ftl153_noNameLeft01.jpg)![](http://media.wizards.com/images/magic/daily/ftl/ftl153_noNameLeft02.jpg)![](http://media.wizards.com/images/magic/daily/ftl/ftl153_noNameLeft03.jpg)![](http://media.wizards.com/images/magic/daily/ftl/ftl153_noNameLeft04.jpg)
+![](https://i.ormos.uk/91/a2/91a216725a0d39402993d19b7549a9a0e48509d54ee8b0601c0e348b5e60e634.jpg)![](https://i.ormos.uk/b2/23/b223189ea1305f80c2237f49dbc2a1800d97251a5d874669fe4ccd0c1270885c.jpg)![](https://i.ormos.uk/80/0e/800e988088b99c07daeba411c05b4dc5deccbe9fab8ddb0bbc5820455371d6c3.jpg)![](https://i.ormos.uk/97/16/97163191055685651111fc3d58f458f24138b7958b1f70a8dbe3df8b4a7e25b3.jpg)![](https://i.ormos.uk/55/7e/557e3aaf1ee027160d0c3dce0f12acab543b7f7e0ec3a1432970bc65e014c8d0.jpg)
 
 [Mister No Name](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=74252) has been covered in this column before, by the skilled Mark Gottlieb about seven years previous. A [whole article](/en/articles/houseofcards/2004/12-09-blankety-blank) was dedicated to [The Little Shapeshifter That Could](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=74252), and you should read every column Gottlieb put out during his run, including that one. Just a friendly reading recommendation.
 
@@ -112,7 +112,7 @@ Mitotic Me
 
 So, back to that [Mitotic Manipulation](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mitotic+Manipulation) deck I teased above. Of course the card I choose to link with [Awkward Pause](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=74252) comes from a Gottlieb-designed set. [Mitotic Manipulation](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mitotic+Manipulation) is a card I'd considered for a while, and at first I thought [Horizontal Line](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=74252) was perfect. After all, you can activate its ability "anytime." Surely that means you can activate it in the midst of spells resolving, right? This is *Un*-Land, after all.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl153_mitotic.jpg)  
+![](https://i.ormos.uk/7d/77/7d77f4b530eda05bd4282b03e831a6dc7bc6e15798c15c1e0b21825f4635acb5.jpg)
 
 Well, you can't. According to the [*Unhinged* FAQ(TIWDAWCC)](https://web.archive.org/web/20110728000000/http://archive.wizards.com/magic/tcg/article.aspx?x=magic/faq/unhinged), that's just too silly, even though you can activate [Identity Master](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=74252) "anywhere," including from outside your actual deck. I was all pumped up to change [It](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=74252)'s name mid-Manipulation. Drat.
 
@@ -175,7 +175,7 @@ Another recent card that deals with names is [Doubling Chant](https://web.archiv
 
 Lingering After-Effects
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl153_stoneCold.jpg)  
+![](https://i.ormos.uk/9c/81/9c8129879168fcd5ea7a41ed1d46eb73d669dc0dc2aae7914997ef090d3dd1ee.jpg)
 
 While browsing [*Unhinged*](https://web.archive.org/web/20110728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;set=%5B%22Unhinged%22%5D) in [Gatherer](https://web.archive.org/web/20110728000000/http://gatherer.wizards.com/Pages/Default.aspx) in search of cards to break, I stumbled upon [Staying Power](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Staying+Power) and knew instantly that I had found a deck. Containing what else, I wasn't sure... until the very next card in the set, alphabetically speaking: [Stone-Cold Basilisk](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone-Cold+Basilisk). That's an ouch moment. Once your opponent reads [Stone-Cold Basilisk](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone-Cold+Basilisk) with [Staying Power](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Staying+Power) on the battlefield, that's it. He or she is stoned forever. You don't even need a win condition, since your opponent is helpless for the rest of the game.
 
@@ -249,7 +249,7 @@ There's a certain joke that I reluctantly avoided during this section. (Hint: [S
 
 Fraction Packed
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl153_fraction.jpg)  
+![](https://i.ormos.uk/2a/65/2a6538ec4f30f675ece5e62777ed612271f21d3a9635ef03d75eef34da9ba201.jpg)
 
 Now for a deck that might not even work. It seems unfair to saddle [Fraction Jackson](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fraction+Jackson) with a potentially frowned-upon deck idea, so I'll build around him twice. The first deck sees [Fraction Jackson](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fraction+Jackson) doing what seems normal for a man with powers like his: controlling the world of fractions. Not too much to tell here. I immediately understood that [Assquatch](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assquatch) would have to be a secondary building piece, along with the other Donkeys. If you're in *Un-*World, Changelings are Donkeys too! I added white as the last third color, for [Cheap Ass](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cheap+Ass) and [Save Life](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Save+Life).
 
@@ -368,7 +368,7 @@ Burn, Baby, Burn
 
 Now to my favorite deck of the column. I've said on previous occasions that my favorite decks don't set out to deplete my opponents' life total or deck size, but their sanity levels. When my opponent is screaming for the madness to end, that's when I grin like a maniac. The best part about this deck is that it makes that sentence a bit too literal.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl153_hottie.jpg)  
+![](https://i.ormos.uk/39/e7/39e77341dd891446566b82cfd99dc1d6940694c6551dfbf9737a9dd79e370c07.jpg)
 
 Check out [Red-Hot Hottie](https://web.archive.org/web/20110728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Red-Hot+Hottie). Silly, no doubt, and a slight inconvenience, but ultimately harmless, right?
 

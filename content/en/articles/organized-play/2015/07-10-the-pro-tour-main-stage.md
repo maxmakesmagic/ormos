@@ -109,7 +109,7 @@ The format for this recent round of Regional Pro Tour Qualifiers was *Dragons of
 
 While the Pro Tour does not feature any side events, it is always set up for spectators to follow nearly every match being played each round. If you're in or around Vancouver for Pro Tour *Magic Origins* July 31–August 2, you're welcome to come in and check out the Pro Tour main stage for yourself. It's also an opportunity for you to pick up some Pro Tour-exclusive items, such as a special black and silver version of the Funko POP! Nicol Bolas figure, some apparel, and also this:
 
-![](http://media.wizards.com/2015/images/daily/Playmat_PTOrigins.png)
+![](https://i.ormos.uk/ee/38/ee38b34d3dce9c7544fa31846a3de6005032d9508b61fa87f61a9ba080e71389.png)
 
 This event-exclusive Pro Tour *Magic Origins* playmat is only available for purchase at Pro Tour *Magic Origins*, so if you'd like to own this marriage of *Magic* and cityscape, then drop in for a visit (or talk to a friend of yours that is competing at the Pro Tour to see if they'll pick one up for you!).
 
@@ -127,7 +127,7 @@ I also tend to value community contributions far more than most, along with a pl
 
 With that said, on to my votes for this year.
 
-![](http://media.wizards.com/2015/images/daily/Player_Edel.jpg)
+![](https://i.ormos.uk/03/ab/03ab20b027233e7ac37a2ceacdf037bb53112a09fe759314223defe23d8ae032.jpg)
 
 *Vote #1—Willy Edel*
 
@@ -141,7 +141,7 @@ Pro Tour preparation isn't the only thing Edel has done, though. Even before he 
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/Player_Froehlich.jpg)
+![](https://i.ormos.uk/10/26/10264b5700feca022501bb4fcf812ba743f8ed9048d32e2bee37d33a2013d252.jpg)
 
 *Vote #2—Eric Froehlich*
 
@@ -159,7 +159,7 @@ Froehlich's stats easily justify his inclusion into the Pro Tour Hall of Fame, b
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/Player_Yasooka.jpg)
+![](https://i.ormos.uk/31/32/313227dd401d75848a01ab97bb60088a78bcafbce1841a634337369f24a8fec9.jpg)
 
 *Vote #3—Shota Yasooka*
 
@@ -193,7 +193,7 @@ Surpassing these stats and finishes, however, is the respect Yasooka holds withi
 
 As Prereleases are taking place this weekend, there won't be any streams of large tournaments going on. However, you can catch some programming following the Prereleases.
 
-![](http://media.wizards.com/2015/images/daily/OP20150710_VSL_S3_Week2_Bracket.jpg)
+![](https://i.ormos.uk/b3/cb/b3cbfd28dc3439da614fffaec0f29643480936f728eb42ee1bbed4bdfed1ccf1.jpg)
 
 The new season of the Vintage Super League premiered this week, and at the end of the night it was Chris Pikula, Tom Martell, Rich Shay, and Eric Froehlich who advanced into the winners bracket of this season's double-elimination showdown. One of the two winners bracket matches took place as well, advancing Froehlich as Rich Shay was knocked down to the losers bracket to play for his tournament life.
 
@@ -203,7 +203,7 @@ Join host Randy Buehler and the rest of the Vintage Super League crew for all ki
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/downtime_graphic.png)
+![](https://i.ormos.uk/8d/1b/8d1b1a5a8f9d100a7461c817448f140acc8969a3afb12a1b40671edea11d20d1.png)
 
 Pro Tour host Rich Hagon is up to his usual antics again this week, with game segments, special guests, and more on Downtime. You can catch Downtime every Wednesday on the [MTGRich Twitch Channel](http://www.twitch.tv/mtgrich) at 8 a.m. PT/11 a.m. ET/3 p.m. UTC.
 
@@ -213,7 +213,7 @@ Last weekend featured a return to Legacy Constructed and the return of an old sc
 
 First up . . .
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Lille-Black%202.png)
+![](https://i.ormos.uk/52/7f/527faf1455e040daecc4c61634e5d41a666aa1ed262aa912f1f88d983f910c35.png)
 
 Grand Prix Lille brought Legacy players everywhere to France for two days in the wild wild west of *Magic* Constructed formats. Featuring some of the game's most powerful cards and combos, Legacy provides a unique take on *Magic* and boasts some of the game's most intense plays. 1,548 players came out for Europe's Legacy Grand Prix of 2015, and the Top 8 featured six distinct archetypes and an all-Miracles final between Hall of Famer Olivier Ruel and Italian Claudio Bonanni.
 
@@ -235,7 +235,7 @@ In the end, Bonanni's [Monastery Mentor](https://web.archive.org/web/20150710000
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/GP-City-Only-Montreal-Black%202.png)
+![](https://i.ormos.uk/1f/fa/1ffac6a001373f801b0ddebfcceb97679f9886f974860019b91b2bbfa921b9ca.png)
 
 While Lille featured Legacy, Grand Prix Montreal was the swan song of *Dragons of Tarkir* Limited as players tested their dragon-channeling skills for one final Grand Prix. Although 1,220 players traveled to Canada, it was Mike Sigrist who ended up taking home the trophy, making this his second Grand Prix victory.
 

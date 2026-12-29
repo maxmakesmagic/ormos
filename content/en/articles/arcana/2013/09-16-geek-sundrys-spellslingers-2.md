@@ -73,7 +73,7 @@ Well, the wait is nearly over. It is launching this Wednesday, September 18, 201
 Here's a look at the trailer we were running in our booth at PAX Prime, it's what those in the *biz* call a "sizzle trailer" because it's short and splashy.
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

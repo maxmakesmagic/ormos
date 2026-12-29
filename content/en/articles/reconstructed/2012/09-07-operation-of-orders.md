@@ -188,7 +188,7 @@ There's a tricky balance to strike with Jarad. On one hand, he's incredibly powe
 
 He's plenty potent, but I only want two because of the ability to tutor for him.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc212mulch_grisly_izgw9787to.jpg)  
+![](https://i.ormos.uk/20/b3/20b3518c351e56e607f5a96c0e3f497b4ec92dde370c89182f0ed0290e3f9d66.jpg)
 
 While it does result in playing eight noncreature spells that don't do a ton, these cards help fuel your engine and set up your game plan. A turn-two Salvage sets up perfectly for a turn-three [Splinterfright](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinterfright), and both cards help ensure you hit your land drops. While I'm going to need to cut some noncreatures to make room for Jarad's Orders, these won't be it.
 
@@ -285,7 +285,7 @@ It should be noted that, while I usually dislike two copies of a card, in this d
 
 A deck like this is a powerful archetype to start with—and there are still plenty more cards to be previewed. You'll want to stay tuned and see what other Golgari goodies [are shown off](https://web.archive.org/web/20120907000000/http://magic.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/returntoravnica/cig) that power up this sort of deck.
 
-![](http://media.wizards.com/images/magic/daily/rc/rc212_jarad_ddj_fcqmuqvpsk.jpg)
+![](https://i.ormos.uk/63/6c/636cb0037ee6c00e3b1c8a9bed65b3458661141a47a6119e919342a53318c24c.jpg)
 
 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jarad%2C+Golgari+Lich+Lord), as featured in Duel Decks: Izzet vs. Golgari | Art by [Svetlin Velinov](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=[%22Svetlin%20Velinov%22])
 
@@ -662,4 +662,4 @@ Gavin
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_Top.jpg)![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_LeftOfButton01.jpg)[![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_Button01_Static.jpg)](https://web.archive.org/web/20120907000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prerelease-facts)![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_RightOfButton01.jpg)![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_Middle.jpg)![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_LeftOfButton02.jpg)[![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_Button02_Static.jpg)](https://web.archive.org/web/20120907000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/returntoravnica)
+![](https://i.ormos.uk/56/5b/565bc9bc46fca2ea92e6c50945c8c14d461a945c8d310b1332b7b40274179a26.jpg)![](https://i.ormos.uk/d3/23/d323e04a9b2c1d69ba757773f9bda1737749427dcd661f4effb67a4a8ab874fe.jpg)[![](https://i.ormos.uk/c2/60/c2603b59c01a561b49b1117a109849f9df4e3c6361c5cdad8a0e3381478461d3.jpg)](https://web.archive.org/web/20120907000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prerelease-facts)![](https://i.ormos.uk/6c/90/6c90c95b62b001942db9a2d32d6acd7aec07f7463963ce2fd79a4936aa076a3f.jpg)![](https://i.ormos.uk/a4/99/a4994bf040783e1fc1a65af5f97807881ffc7d4d4a2e1f7e196f9e4673c044b3.jpg)![](https://i.ormos.uk/0f/83/0f83c69e8338c0ad4c32d0404589db6fb763d3cebaac8e6550ff0e533a6e3310.jpg)[![](https://i.ormos.uk/92/47/92470b7e6ad815498b271921374237e1ef80d960fb28ab3958fbe8099390c62e.jpg)](https://web.archive.org/web/20120907000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/returntoravnica)

@@ -94,7 +94,7 @@ Hello and welcome back to the Lab! As always, I'm here to provide the latest cra
 
 As you all know (or at least you should by now), *Mirrodin Besieged* is being meticulously unveiled, one card at a time. Or something. I guess technically there's a steady flow of five to six cards being added to the [Visual Spoiler](https://web.archive.org/web/20110120000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/mirrodinbesieged/spoiler) each day. And boy, are they exciting! I was a definite fan of *Scars of Mirrodin*, and its first expansion seems to be living up to the hype. Living weapon! Battle cry! Belligerently stupid cards like Blightsteel Colossus, the mere sight of which will cause an approximately 117-second coma! And what seems to be a cycle of Zeniths, which is a cool cycle concept, if I've ever seen one.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl126_3Cards1.jpg)  
+![](https://i.ormos.uk/a0/32/a032074e78353db08b61884e7f39c4a2f610a520b3e0c938816158c9821ff204.jpg)
 
 I love this time of the **Magic**al year. Reading previews is fun for everyone, because they inject your mind with a small, concentrated dose of knowledge. So a full Visual Spoiler of a set (bound to be released in a couple of weeks, in *Mirrodin Besieged*'s case) is an effective knowledge pool to mentally dive into.
 
@@ -127,7 +127,7 @@ Ancestors of Insanity
 
 There was a day where I thought [Eye of the Storm](https://web.archive.org/web/20110120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+the+Storm) was the pinnacle of insanity held in one card. Sure, crazy combinations of cards can make weird board situations; [Eye of the Storm](https://web.archive.org/web/20110120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+the+Storm) did this all by itself. (Naturally, seeing as weird board situations appeal to me, I promptly built a dedicated [Eye of the Storm](https://web.archive.org/web/20110120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+the+Storm) deck in real life (and was probably one of the very few who did so), but I digress.)
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl126_eyeOfTheStorm.jpg)  
+![](https://i.ormos.uk/21/6c/216cf1d7935147cb9515faa906cb193753b7480e47a63b9560d270ebd2f64b20.jpg)
 
 Then, about a year and a half ago, I was assigned to preview [Hive Mind](https://web.archive.org/web/20110120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hive+Mind) for ***Magic** 2010*. Again my mind furiously boggled. Here was another card that, all by itself, created a window for weird situations to occur. Just add an instant or sorcery, and poof: Craziness.
 
@@ -139,15 +139,15 @@ Let's just walk through this card, nice and slow. Wading through the shallow end
 
 The Shallow End
 
-![](http://media.wizards.com/images/magic/daily/ftl/detrytfygbhsdf1.jpg)  
+![](https://i.ormos.uk/4e/93/4e93e89883e14756ad76ff3fe3f06e6b17aedbfd4cdde93f45f838e15702cbc3.jpg)
 
 First of all, Knowledge Pool costs ![6 generic mana](/assets/mana/colorless6.svg). Not exactly cheap, but plausible. With a single [Palladium Myr](https://web.archive.org/web/20110120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palladium+Myr) on turn three, you could potentially plop the Pool down on turn four. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/detrytfygbhsdf2.jpg)  
+![](https://i.ormos.uk/3d/46/3d466a761cfc94110a9771f997adef001114f2c5e9a629a90319a4c0e711099c.jpg)
 
 Now, these cards, while exiled, are bound to be played at some point, due to the very next ability ...
 
-![](http://media.wizards.com/images/magic/daily/ftl/detrytfygbhsdf3.jpg)  
+![](https://i.ormos.uk/82/af/82af9725d509254b8152a122567c57229d395ba5c8bae10a54a3270113bc73d5.jpg)
 
 So to clarify, Knowledge Pool doesn't work solely for you. Whenever *any* player casts a spell, he or she gets to pick the juiciest card from the Pool and cast that instead. Meanwhile, the originally cast spell gets thrown into the Pool for potential future use. 
 
@@ -155,7 +155,7 @@ In a two-player game, a Knowledge Pool will yield six total cards to be selected
 
 A hidden aspect of Knowledge Pool, looking beyond its most prominent use (casting exotic stuff for free) is that it totally takes over the game. Normally, players build decks and want to cast their spells unimpeded, right? Just ignore the second sentence of the second ability for a second. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/detrytfygbhsdf4.jpg)  
+![](https://i.ormos.uk/e0/b0/e0b0b77dbb4af601e0b9849da401a2a724609f54d0be797f67ccbd4bb63b744f.jpg)
 
 That alone is jaw-dropping. Every spell cast from a hand for the rest of the game is null and void ... at first. You'll have to wait to cast another spell to pick it from the Pool. 
 
@@ -165,7 +165,7 @@ Treading Water ... er, Knowledge
 
 How in Karn's name does one build around Knowledge Pool? Half of me wants to give the same advice I gave for [Hive Mind](https://web.archive.org/web/20110120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hive+Mind): Slap it in a deck and watch all hell break loose. If you judge your **Magic** victories not by life total but by sanity total, you should win pretty handily. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/jhxretfgcvhbnsdf.jpg)  
+![](https://i.ormos.uk/6c/8f/6c8fdaf58d6dbeb9679fc78516682997aadbbab08a7e980546ef88f65680bc06.jpg)
 
 Here are some blind probings on unlocking the mysteries of this card.
 
@@ -233,7 +233,7 @@ The Deep End
 
 Now, that was just an attempt at exploring deck-building possibilities with Knowledge Pool, and frankly, it might not have been worth it. I'm more and more convinced that Knowledge Pool is an ultimate "mess with the whole world" card, and that's what this next deck wants to do.
 
-![](http://media.wizards.com/images/magic/daily/ftl/bve5trydtfghjsdfdf.jpg)  
+![](https://i.ormos.uk/16/eb/16eb54324931a2577b9a135f8c2f710304871231ab1e5fffbdedc9498781bf19.jpg)
 
 When I initially read this card's FAQ in a haze of delirium, barely picking up words, I vaguely noticed that the last item on it had a whopping three sub-items. I scanned it and promptly fainted, as I only picked up the following words: "multiple Knowledge Pools."
 
@@ -291,7 +291,7 @@ THREE SUB-ITEMS! Clearly, I MUST build a deck that makes as many Knowledge Pools
 
 I'd suggest searching up all four Knowledge Pools with [Insidious Dreams](https://web.archive.org/web/20110120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insidious+Dreams). And then copy them with [Sculpting Steel](https://web.archive.org/web/20110120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sculpting+Steel). And then watch what happens. I shoehorned both the old and new Tezzerets as win conditions slash fancy things. 
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl126_tez.jpg)  
+![](https://i.ormos.uk/1c/61/1c61e41aaa5d9960273b61f42b83e3dd8dfd022768b1515cd15f97131ba11f1b.jpg)
 
 Either way, I officially sound the Johnny conch shell: Email me any possible Knowledge Pool combos! The card is so unhinged and open-ended, it'll make my brains leak out my ears by Sunday. Until next week!
 

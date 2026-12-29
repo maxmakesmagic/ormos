@@ -61,7 +61,7 @@ render_recovery:
 ---
 The 2017 World *Magic* Cup had been full of memorable stories, heartwarming displays of teamwork in action, exciting matches, and interesting decks doing interesting things. The following are our picks that made this an event to remember.
 
-![](https://media.wizards.com/2017/events/2017wmc/m_Wales.jpg)
+![](https://i.ormos.uk/22/05/220545236d8dc6baa24659485d0afc9d69b3667102822a8ffa3bb7131b065622.jpg)
 
 # The Underdog Dragons defeated the U.S. Super-Team
 
@@ -252,7 +252,7 @@ The other thing that the World *Magic* Cup in particular showcases is just how i
 > 
 > — Magic Pro Tour (@magicprotour) [December 1, 2017](https://twitter.com/magicprotour/status/936592922979524608?ref_src=twsrc%5Etfw)
 
-![](https://media.wizards.com/2017/events/2017wmc/m_Italy.jpg)
+![](https://i.ormos.uk/dc/9d/dc9dab158fb2a5da77f1b60047ffebedb99aba06e1488108196b994423b833fc.jpg)
 
 #  
 
@@ -264,7 +264,7 @@ In 2015, Italy took home the trophy. In 2016, they fell in the semifinals. This 
 
 But it was not to be. In the quarterfinals, they defeated team China, who found success at the World *Magic* Cup for the first time, hinting at a rise in Chinese *Magic*, but were still no match for Italy. Then, in the semifinals, despite the Italians playing their hearts out, they fell to Japan's all-star team.
 
-![](https://media.wizards.com/2017/events/2017wmc/2017wmc_winnerarticle.jpg)
+![](https://i.ormos.uk/f5/41/f5415f72ddd2d1e287210456943eda74a75d8aa088f540b77d4118876d4838b4.jpg)
 
 # The Japanese powerhouse takes the crown
 

@@ -48,7 +48,7 @@ Heading in to Round 9 there were a handful of Top 25 Ranked mages playing for th
 
 ### (3) Reid Duke vs. Conal Klein
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/redduke_stock.jpg)
+![](https://i.ormos.uk/92/d1/92d12dc23936ddb5055a5d35c71475d3a9b16045087ec977b3fa6c76fd34980d.jpg)
 
 *Reid Duke*
 
@@ -58,7 +58,7 @@ Day 1 End Bosses 1 - Righteous Challengers 0
 
 ### (9) Tom Martell vs Peter MacDougall
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/martell_stock.jpg)
+![](https://i.ormos.uk/41/fe/41fe5f7f2fc8d3febc113ab7b6c7da5da2bf0879fd87b32762bda3e34ce9fe94.jpg)
 
 *Tom Martell*
 
@@ -74,7 +74,7 @@ Day 1 End Bosses 2 - Righteous Challengers 1
 
 ### (17) Paul Rietzl vs. Ricardo Evangelho
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/rietzl_stock.jpg)
+![](https://i.ormos.uk/21/e8/21e82f5da3d1c8b4183cc707e0bfcc3ecbe3371884fb7bc2f8f361c885b197fc.jpg)
 
 *Paul Rietzl*
 

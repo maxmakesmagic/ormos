@@ -62,7 +62,7 @@ When Yang presented [Ashcloud Phoenix](https://web.archive.org/web/2015051700000
 
 However, Ichikawa's deck offered little pressure and that gave Yang a lot of time to set up his late game plays. Ichikawa used [Thoughtseize](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) to bin [Dragonlord Atarka](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka), but Yang was ready with another copy.
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_QuarterfinalsYangDeHua.jpg)  
+![](https://i.ormos.uk/8c/28/8c28e6c6a8831331d1aa16a84e49250b21f33764c90a28b7c5c6cbb6c432b4f0.jpg)\
 *Yang Dehua*
 
 That wasn't quite the end of it though. Despite his board being decimated by Atarka, Ichikawa had another [Abzan Charm](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) to exile it. However, Yang had [Haven of the Spirit Dragon](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haven+of+the+Spirit+Dragon) to resurrect [Dragonlord Atarka](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka) (the copy that was discarded with [Thoughtseize](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)) and Ichikawa was quickly put on a fast clock.
@@ -83,7 +83,7 @@ Despite having a healthy number of mana dorks in his deck, Yang was forced to pa
 
 The first spell of the rubber game was from Yang, a turn-four [Thunderbreak Regent](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderbreak+Regent). Ichikawa wasted no time, pointing [Ultimate Price](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ultimate+Price) at it.
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_QuarterfinalsYuukiIchikawa.jpg)  
+![](https://i.ormos.uk/d7/da/d7da7eca8021aae65858ee0cc07850674447665c73de91384650992ab0314af3.jpg)\
 *Yuuki Ichikawa*
 
 Ichikawa then summoned [Courser of Kruphix](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix), while Yang replied with [Xenagos, the Reveler](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+the+Reveler). A timely [Dromoka's Command](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) turned the 2/4 into a 3/5 and fought with the opposing satyr. That cleared the path to send Xenagos to his death.

@@ -79,7 +79,7 @@ The two players have taken contrasting routes to their perfect records. Manfield
 
 **Brad**: I was almost certain Seth would play red, so it did factor into my deck choice as I wouldn't have registered a deck with a terrible matchup against red. Sadly, even though my deck has a lot of red hate, I still don't think my matchup is that great since red has such polarizing draws.
 
-![alt text](http://media.wizards.com/2016/events/ptsoi/qf_nelson.jpg)
+![alt text](https://i.ormos.uk/1c/86/1c8686ffe358566a519eb467b3c7dd5061a229b7b3c8efa8b709102375ea221e.jpg)
 
 *Nelson is in the driver's seat for the Emerald Division thanks to his undefeated record.*
 

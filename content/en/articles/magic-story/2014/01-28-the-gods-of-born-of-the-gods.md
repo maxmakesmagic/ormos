@@ -83,7 +83,7 @@ Theros has a pantheon of fifteen gods, five of which appear in *Born of the Gods
 [Ephara, God of the Polis](https://web.archive.org/web/20140128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ephara%2C+God+of+the+Polis) | Art by [Eric Deschamps](https://web.archive.org/web/20140128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=[%22Eric%20Deschamps%22])
 
   
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk04_284_nazk9hn9gv.jpg)
+![](https://i.ormos.uk/a6/03/a60373847ad3169131514f6bf04ce9a08afea5a46f73a2a6203b0d4e3839ae87.jpg)
 
 [Ephara's Warden](https://web.archive.org/web/20140128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ephara%27s+Warden) | Art by [Zack Stella](https://web.archive.org/web/20140128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=[%22Zack%20Stella%22])
 
@@ -94,7 +94,7 @@ Theros has a pantheon of fifteen gods, five of which appear in *Born of the Gods
 [Karametra, God of Harvests](https://web.archive.org/web/20140128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karametra%2C+God+of+Harvests) | Art by [Eric Deschamps](https://web.archive.org/web/20140128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=[%22Eric%20Deschamps%22])
 
   
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk04_284_4_g9mb4k3xg9.jpg)
+![](https://i.ormos.uk/ee/4c/ee4c7818451d045189c3ad770fe98e14b7c6b2a8ff1ac17463dcef8db442c807.jpg)
 
 [Karametra's Acolyte](https://web.archive.org/web/20140128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karametra%27s+Acolyte) | Art by [Chase Stone](https://web.archive.org/web/20140128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=[%22Chase%20Stone%22])
 
@@ -105,7 +105,7 @@ Theros has a pantheon of fifteen gods, five of which appear in *Born of the Gods
 [Mogis, God of Slaughter](https://web.archive.org/web/20140128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogis%2C+God+of+Slaughter) | Art by [Peter Mohrbacher](https://web.archive.org/web/20140128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=[%22Peter%20Mohrbacher%22])
 
   
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk04_284_14_leaazyc8g1.jpg)
+![](https://i.ormos.uk/fa/ef/faefcaea34f230d006dd65d800cd8620ed3d50418ad80aebfbb8e87fd55b8e02.jpg)
 
 [Mogis's Marauder](https://web.archive.org/web/20140128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogis%27s+Marauder) | Art by [Chase Stone](https://web.archive.org/web/20140128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=[%22Chase%20Stone%22])
 
@@ -116,7 +116,7 @@ Theros has a pantheon of fifteen gods, five of which appear in *Born of the Gods
 [Phenax, God of Deception](https://web.archive.org/web/20140128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phenax%2C+God+of+Deception) | Art by [Ryan Barger](https://web.archive.org/web/20140128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=[%22Ryan%20Barger%22])
 
   
-![](http://media.wizards.com/images/magic/daily/ur/2014/ur_wk04_284_18_msftm4c3cp.jpg)
+![](https://i.ormos.uk/ee/0d/ee0d2456b4f766886e3ce709e50febb137d0ca43417b43441bf2fcd08ec65273.jpg)
 
 [Disciple of Phenax](https://web.archive.org/web/20140128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+Phenax) | Art by [John Severin Brassell](https://web.archive.org/web/20140128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=[%22John%20Severin%20Brassell%22])
 
@@ -124,4 +124,4 @@ Theros has a pantheon of fifteen gods, five of which appear in *Born of the Gods
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Prerelease_Details_Static.png)](https://web.archive.org/web/20140128000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)[![](http://media.wizards.com/images/magic/daily/footers/BNG/EN_BNG_ArticleFooter_Prerelease_Minisite_Static.png)](https://web.archive.org/web/20140128000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)
+[![](https://i.ormos.uk/d9/de/d9dee39340c1dc658c44fc61577d474844a91b5dde7e5c35b47ae251695e364d.png)](https://web.archive.org/web/20140128000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)[![](https://i.ormos.uk/c7/28/c728dcc2b8b938d3c2486c7d9fdfe8b3ad02f9f69fd4e61ab041f724a5ed8bac.png)](https://web.archive.org/web/20140128000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/bornofthegods)

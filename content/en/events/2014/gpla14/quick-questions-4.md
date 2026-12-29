@@ -56,11 +56,11 @@ In an untamed format, no stone is left unturned and no card remains untested. Th
 
 Here are the cards some players are fearing the most from their opponents 75 cards.
 
-![](http://media.wizards.com/2014/events/gpla14/QH%20-%20Wescoe.jpg)
+![](https://i.ormos.uk/61/1f/611fb380744f66cd2eb6dab03d79520f22e3b76984c80c1120dcd36cc7b23b1a.jpg)
 
 ***Craig Wescoe** – [Deflecting Palm](https://web.archive.org/web/20141019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deflecting+Palm). That card is real good in the Jeskai mirror match.* 
 
-![](http://media.wizards.com/2014/events/gpla14/QH%20-%20Wily.jpg)
+![](https://i.ormos.uk/32/f0/32f094066267bf89b771546a9cc7cf482a74aecaa20400f5d476a68ecf0b8053.jpg)
 
 ***Willy Edel** – I really don't want to see [Perilous Vault](https://web.archive.org/web/20141019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Vault) and counterspells. [Nullify](https://web.archive.org/web/20141019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nullify) is a nightmare against me.* 
 
@@ -70,7 +70,7 @@ Here are the cards some players are fearing the most from their opponents 75 car
 
  
 
-![](http://media.wizards.com/2014/events/gpla14/QH%20-%20Sperling.jpg)
+![](https://i.ormos.uk/5d/e5/5de51daa6d80e58d057523c418844990ef08245fe010583b0da21bbe76a1638f.jpg)
 
 ***Matt Sperling** – [Clever Impersonator](https://web.archive.org/web/20141019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clever+Impersonator). (Eric Froehlich chimed in, "Oh, your cards are so good, the only card that can beat you is your card?")* 
 
@@ -88,11 +88,11 @@ Here are the cards some players are fearing the most from their opponents 75 car
 
  
 
-![](http://media.wizards.com/2014/events/gpla14/QH%20-%20Stern.jpg)
+![](https://i.ormos.uk/eb/56/eb5678d9ba4c255cc86ac8b23789dd97fc8d3cd7d9c5793bb13ad42b41ebd4de.jpg)
 
 ***John Stern** – [Hushwing Gryff](https://web.archive.org/web/20141019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hushwing+Gryff). Because then I can't drain them for three \[with [Siege Rhino](https://web.archive.org/web/20141019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino)\]. That's bad.* 
 
-![](http://media.wizards.com/2014/events/gpla14/QH%20-%20Wilson%20and%20Pardee.jpg)
+![](https://i.ormos.uk/14/b7/14b7d4374582fa390b59dd862b4770ee20c359d5502d28c7253417cd15afa6aa.jpg)
 
 ***(22) Jacob Wilson and Sam Pardee** –Sam: "We have [Thoughtseize](https://web.archive.org/web/20141019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), so I'm not really afraid of anything. Oh, wait, [Dark Betrayal](https://web.archive.org/web/20141019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Betrayal). It's so cheap. I'm scared of that. But no one's playing it at all."* 
 

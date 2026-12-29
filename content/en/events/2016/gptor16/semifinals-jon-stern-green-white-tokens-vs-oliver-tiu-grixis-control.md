@@ -62,7 +62,7 @@ In his way stood Oliver Tiu, making the second Grand Prix Top 8 appearance of hi
 
 ### The Decks
 
-**![](http://media.wizards.com/2016/events/gptor16/Tiu-semis.jpg)**
+**![](https://i.ormos.uk/12/09/1209fad6ce58e3dd97a7abe70eb51e8435b27eccd5a27bed25d1ccb3081a490c.jpg)**
 
 It was Green-White Tokens — as played to a Pro Tour *Shadows Over Innistrad* victory by Steve Rubin last week — that was the most popular deck in the room in Toronto, and that's what Stern came prepared with. The core of [Nissa, Voice of Zendikar](https://web.archive.org/web/20160502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Voice+of+Zendikar) and [Gideon, Ally of Zendikar](https://web.archive.org/web/20160502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) along with [Secure the Wastes](https://web.archive.org/web/20160502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Secure+the+Wastes) provides a steady stream of tokens for both Gideon and Nissa's abilities that pump the team, and tokens also feed [Westvale Abbey](https://web.archive.org/web/20160502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Westvale+Abbey) extremely well. All in all, the deck is the most resilient in Standard and has become the defining deck of the format.
 
@@ -70,7 +70,7 @@ Tiu came prepared to beat that deck. Streams of removal — both for the hand wi
 
 ### The Games
 
-**![](http://media.wizards.com/2016/events/gptor16/Stern-semis.jpg)**
+**![](https://i.ormos.uk/1c/29/1c29f1d5497f5c2dfcb3b70c9a29ae7c5f79b26b2c42947d17f82f95a9deaa5e.jpg)**
 
 Game 1 started out strong for Tiu as he used a string of removal spells along Kalitas to take control, but things were undone when he cracked an [Evolving Wilds](https://web.archive.org/web/20160502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds), found a [Duress](https://web.archive.org/web/20160502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) that rightfully belonged in his sideboard, and promptly called a judge to remedy the error. That resulted in an unfortunate game loss for Tiu, and the pair quickly moved on to the next game.
 

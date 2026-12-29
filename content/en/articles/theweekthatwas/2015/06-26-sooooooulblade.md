@@ -98,7 +98,7 @@ Cards like [Collected Company](https://web.archive.org/web/20150626000000/http:/
 
 There were two Grand Prix this past weekend, and there were several notable performances aside from the two winners. Congratulations to both Sky Mason, the [GP Providence Champion](/en/articles/event-coverage/undated/grand-prix-providence-2015), and Przemek Knocinski, the [GP Copenhagen winner](/en/articles/event-coverage/undated/grand-prix-copenhagen-2015). But success at a GP can run a lot deeper than just the outcome of the finals showdown for the big check, trophy, and your name in the history books.
 
-![](http://media.wizards.com/2015/images/daily/TWTW20150626_GPWinners.jpg)
+![](https://i.ormos.uk/48/88/4888dae981f6cc7436ef4c51f799053797abbd1a5e85391ff8f139e93d6e3352.jpg)
 
 *Sky Mason (left), champion of Grand Prix Providence. Przemek Knocinsky (right), champion of Grand Prix Copenhagen.*
 

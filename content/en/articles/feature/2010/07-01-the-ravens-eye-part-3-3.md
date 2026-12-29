@@ -65,6 +65,6 @@ Right now, you're one click away from reading the thrilling conclusion to [The R
 
 [](https://web.archive.org/web/20100914135203/http://www.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/97a)
 
-[![](http://media.wizards.com/images/magic/daily/features/feature97a_thumb.jpg)](https://web.archive.org/web/20100914135203/http://www.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/97a) 
+[![](https://i.ormos.uk/2d/91/2d912d796e7a4eb2db079f8c9a4646016683899e6c5a252186d6c0090bf90e77.jpg)](https://web.archive.org/web/20100914135203/http://www.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/97a)
 
 [](https://web.archive.org/web/20100914135203/http://www.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/97a)

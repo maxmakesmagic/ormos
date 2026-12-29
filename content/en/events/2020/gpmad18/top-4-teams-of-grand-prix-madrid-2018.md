@@ -56,7 +56,7 @@ After fourteen rounds, with a total of 346 other teams eliminated, only four tri
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmad18/gpmad18_team1_wide.jpg)  
+![](https://i.ormos.uk/3f/0e/3f0e408ea655790ee6e00a1d94b8c71e73043e49a349a4b4df63567d3d2825dd.jpg)\
 *Left to right: Christoph Green, Ben Jones, Charles Eliatamby* 
 
 **Name:** Christoph Green
@@ -125,7 +125,7 @@ This is my first Grand Prix Top 8/4, so it means the world to me.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmad18/gpmad18_team2_wide.jpg)  
+![](https://i.ormos.uk/cf/25/cf257d17092220558a1fa6564abb71e2e2fb85766a8748ae6913a74561edff83.jpg)\
 *Left to right: Michael Bonde, Andreas Petersen, Thomas Enevoldsen* 
 
 **Name:** Michael Bonde
@@ -194,7 +194,7 @@ Pro Tour(s) with my friends.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmad18/gpmad18_team3_wide.jpg)  
+![](https://i.ormos.uk/2e/c0/2ec04e81ffc18d3e7c2cd76429619f3b5bfd6e50731d27671a61f49cf81a016c.jpg)\
 *Left to right: Elias Watsfeldt, Joel Larsson, Per Nyström* 
 
 **Name:** Elias Watsfeldt
@@ -263,7 +263,7 @@ I will get to play a Pro Tour again, something I've been eager to do.
 
 * * *
 
-![](http://media.wizards.com/2018/events/gpmad18/gpmad18_team4_wide.jpg)  
+![](https://i.ormos.uk/db/73/db735743d4089ff499c47c890499378da3d48d62d88fd34ab6e2e5aa150adfe1.jpg)\
 *Left to right: Adriano Moscato, Carmine D'Aniello, Alessandro Lippi* 
 
 **Name:** Adriano Moscato

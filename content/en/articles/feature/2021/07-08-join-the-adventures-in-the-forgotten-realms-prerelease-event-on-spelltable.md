@@ -84,7 +84,7 @@ render_recovery:
 ---
 Stock up on iron rations, buy extra arrows ("do you sell hand crossbow bolts here?"), and don't forget those all-important crampons, because *Dungeons & Dragons: Adventures in the Forgotten Realms* Prerelease is almost here! July 16–18, join players from around the world to campaign through the new set that brings the D&D experience to *Magic: The Gathering*.
 
-![Adventures in the Forgotten Realms SpellTable Prerelease hero image](https://media.wizards.com/2021/images/daily/Uehyefen23.jpg)
+![Adventures in the Forgotten Realms SpellTable Prerelease hero image](https://i.ormos.uk/fc/59/fc598433accbabb6cdf47c2ebf3cfd5127390a86a0e629a7d7b95b9aae27faf7.jpg)
 
 The options for participating in our Prerelease events have begun to expand beyond playing at home, with in-store play returning in some places. The SpellTable tradition continues with *Adventures in the Forgotten Realms* Prerelease events, giving players the option to remotely join in the adventure and play matches and other games using [SpellTable beta](https://spelltable.com/) on a computer.
 
@@ -115,7 +115,7 @@ So, are you a warrior, cleric, rogue, or wizard? Here are the teams you can join
 
 ### Team Warrior
 
-![Team Warrior banner with influencer pictures](https://media.wizards.com/2021/images/daily/8sdYefnsje.jpg)
+![Team Warrior banner with influencer pictures](https://i.ormos.uk/9b/95/9b9508b549b21ba43ceb9175d41f29103b95edbc7ea11571bd7048a4275935e6.jpg)
 
 *   Alex Nikolic [@Chord\_O\_Calls](https://twitter.com/Chord_O_Calls)
 *   Martin Jůza [@MartinJuza](https://twitter.com/MartinJuza)
@@ -126,7 +126,7 @@ So, are you a warrior, cleric, rogue, or wizard? Here are the teams you can join
 
 ### Team Cleric
 
-![Team Cleric banner with influencer pictures](https://media.wizards.com/2021/images/daily/07Hwebyfw8.jpg)
+![Team Cleric banner with influencer pictures](https://i.ormos.uk/a5/ed/a5ed0588602e55a3d8d60db03a051bb774eeb2e2a35d1aad900e6295b4fc353f.jpg)
 
 *   Ethan Saks [@lordtupperware](https://twitter.com/lordtupperware)
 *   Filipa Carola [@filipamtg](https://twitter.com/filipamtg)
@@ -137,7 +137,7 @@ So, are you a warrior, cleric, rogue, or wizard? Here are the teams you can join
 
 ### Team Rogue
 
-![Team Rogue banner with influencer pictures](https://media.wizards.com/2021/images/daily/LiwuFH37sd.jpg)
+![Team Rogue banner with influencer pictures](https://i.ormos.uk/1a/89/1a8985fc4974c6a52c0b8a9956b12974b2965a7adbef918d61bd7275a1e3f0ce.jpg)
 
 *   Voxy [@VoxyTwitch](https://twitter.com/VoxyTwitch)
 *   AliasV [@coL\_AliasV](https://twitter.com/coL_AliasV)
@@ -148,7 +148,7 @@ So, are you a warrior, cleric, rogue, or wizard? Here are the teams you can join
 
 ### Team Wizard
 
-![Team Rogue banner with influencer pictures](https://media.wizards.com/2021/images/daily/oUwy7236G.jpg)
+![Team Rogue banner with influencer pictures](https://i.ormos.uk/ea/6e/ea6ece22a3e7ab1b8c4d86b9cbdcd95e5e0339884eb52209e11d67f10553be38.jpg)
 
 *   LegenVD [@LegenVD](https://twitter.com/LegenVD)
 *   TappyToeClaws [@TappyToeClaws](https://twitter.com/TappyToeClaws)
@@ -196,13 +196,13 @@ Follow these steps to set up your mobile device as your webcam:
 1.  Log into [SpellTable beta](https://spelltable.com/login) on your computer using your Wizards Account.
 2.  Select **Configure Inputs** in the upper right corner of the page.
 
-    ![Screenshot of SpellTable with Configure Inputs button highlighted](https://media.wizards.com/2021/images/daily/fDCW0C7Qke.jpg)
+    ![Screenshot of SpellTable with Configure Inputs button highlighted](https://i.ormos.uk/46/e2/46e2bf8558d1011fa0345bc94f93addc7ed0c312a3e64fe4815c900c24b1b364.jpg)
 
     If you're currently in a game, select the gear icon in the left game bar, and then select **Configure Inputs**.
 
 3.  Check the box next to **Use mobile device as webcam**.
 
-    ![Screenshot of SpellTable checkbox to use mobile device](https://media.wizards.com/2021/images/daily/fCqxG3no60.jpg)
+    ![Screenshot of SpellTable checkbox to use mobile device](https://i.ormos.uk/5a/7b/5a7bfa9ce35b052ada9d7a97272c54d719cc3ee545a207295f790e74f1e8a709.jpg)
 
 4.  Select **Apply**.
 5.  On your computer, join a game.
@@ -219,7 +219,7 @@ SpellTable beta has some great features that help identify cards in play in real
 
 If you have a cardboard box on hand, here's a quick DIY setup you can try yourself:
 
-![Phone stand/box instructions](https://media.wizards.com/2021/images/daily/Ehs6sEsDse.png)
+![Phone stand/box instructions](https://i.ormos.uk/70/b6/70b6b3e10caaac85cce2882fe00c217994412fb897f8609d1f8069f1ab564df5.png)
 
 1.  Use a box with a height + length of one top flap equaling 15 inches or more.
 2.  Flatten box.

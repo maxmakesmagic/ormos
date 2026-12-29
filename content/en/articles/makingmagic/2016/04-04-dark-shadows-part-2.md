@@ -88,7 +88,7 @@ Last week, I started telling card-by-card design stories about cards from *Shado
 
 **Enemy Color Dual Land Cycle**
 
-![](http://media.wizards.com/2016/images/daily/20160404_SOI_Duals.png)
+![](https://i.ormos.uk/d5/d6/d5d662e805481dc9bd9c53515fc24f1dd9497c9f78c7fa78de08dc7d7cf88104.png)
 
 This cycle has raised a lot of eyebrows. What is it doing here? It doesn't seem like a tight fit for Innistrad, and the names are pretty generic. Well, that last part should hopefully be a big clue. We wanted to get some simple, easy-to-get dual lands into Standard, not for top-end tournament play but just to make sure that more casual players have the tools to run multicolor decks. The companion ally color cycle was in *Oath of the Gatewatch*. They have simple names because these cards are also going to play a role in the new intro products that will be coming out later this year. (I'm going to have an article out next month walking you all through what the new intro products are going to be. I haven't forgotten that I promised to explain to you all what was replacing core sets.)
 
@@ -198,7 +198,7 @@ In a vacuum, this card seems a bit odd. White normally has tappers, but this one
 
 **Topplegeist, Manic Scribe, Tooth Collector, Gibbering Fiend, and Obsessive Skinner**
 
-![](http://media.wizards.com/2016/images/daily/20160404_Delirium-Cycle.png)
+![](https://i.ormos.uk/ff/39/ff39e7696e82e999df8255a07139f2e34774f99f9f9c0f3c997e603b4538fe22.png)
 
 This cycle started as a top-down design. We were playing around with the concept of madness, and I liked the idea that as people went crazy, they started becoming obsessive about little things, doing them over and over. In early playtesting, all five had "Obsessive" in their name. The design was very straightforward. Each had an enters-the-battlefield effect that did something, and then if it had delirium, it would start doing that effect every turn. The effects changed a bit as the file went through development, but the cycle with its basic structure stayed the same throughout.
 
@@ -212,7 +212,7 @@ When we came back to Innistrad, we knew we wanted to revisit the thirteen theme.
 
 **The Vessel Cycle**
 
-![](http://media.wizards.com/2016/images/daily/20160404_Vessel-Cycle.png)
+![](https://i.ormos.uk/6a/cf/6acf3969cf108cbed98db91247b81c0f32ef4c6f49117c3fcecac8c944df0b15.png)
 
 One of the important things to do in any set design is figure out what the set needs that is unique to that set. Yes, every set needs counterspells and direct damage, but what does your set need that most sets don't need? With *Shadows over Innistrad*, we had a number of mechanics that required support, but by far the neediest was delirium. Getting four different card types in your graveyard involved two main things:
 

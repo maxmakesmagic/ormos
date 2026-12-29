@@ -65,7 +65,7 @@ The players barely had time to enjoy their three byes as action started here in 
   
  "Tom and I had this thing where if one of us made top 8 the other would too, but then Tom stopped playing, and I started doing worse, but for a while we had a good thing going," Woods explained as the two shook hands before the match. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/ross_r5.jpg)
+![](https://i.ormos.uk/24/e8/24e80eb42a1ea6ff7dc417d581afc8e700f6c3dd9feb00e26d609ea4ec77fb44.jpg)
 
 *Aggro deck aficionado Tom "the Boss" Ross* 
 
@@ -79,7 +79,7 @@ Regarding their decks, Conley Woods had tweeted his Green/Black build as "Nothin
   
  Tom Ross started off game two with a mulligan and Conley Woods, fresh from a 33rd finish at the Pro Tour last weekend once again had his trademark [Sylvan Caryatid](https://web.archive.org/web/20140524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid). Ross got his hopes up when Conley didn't have a turn three play, but seeing as Ross's hand was all [Sudden Storm](https://web.archive.org/web/20140524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Storm)s, [Aspect of Hydra](https://web.archive.org/web/20140524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aspect+of+Hydra), [Triton Tactics](https://web.archive.org/web/20140524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triton+Tactics) and no creature but a turn five [Prescient Chimera](https://web.archive.org/web/20140524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prescient+Chimera), he wasn't out of the woods quite yet. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/woods_r5.jpg)
+![](https://i.ormos.uk/66/73/6673b51b20790678ae66d9267942d625d71ec2d91e8e425141cd4a9f1c0e3441.jpg)
 
 *Brewmaster Conley Woods* 
 

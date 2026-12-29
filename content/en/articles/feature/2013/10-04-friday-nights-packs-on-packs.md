@@ -76,4 +76,4 @@ Watch all the previous episodes on our [Friday Nights](http://www.youtube.com/wa
 
 [![LoadingReadyRun.com](https://i.ormos.uk/0d/4f/0d4f8e0e20689a9d0a25a295170919fd9f3a7a92b5772e3da5a35711d6b5a3fb.png)](http://www.loadingreadyrun.com/) 
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_MTGOPre_Details_Static.png)](/en/articles/feature/2013/09-16-magic-online-theros-prerelease-and-release-events)
+[![](https://i.ormos.uk/8d/2c/8d2c40cb1ee0395bfb8dc5411c12d5bba14dcbb59da38914592bffa24f887e30.png)](/en/articles/feature/2013/09-16-magic-online-theros-prerelease-and-release-events)

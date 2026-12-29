@@ -71,7 +71,7 @@ That would be Quinn and Jack Kiefer, two teenagers not old enough to vote but pl
 
 The duo didn't keep the double Top 8 dream alive to match the feat that Nelson and Baumeister pulled off in back-to-back tournaments last year, but they did post identical 11-4 finishes, good for Pro Points and a cash finish. It may not be the dream ending they hoped for, but it was one of the most exciting stories to follow this weekend a huge moment in the siblings' up-and-coming *Magic* careers.
 
-![](http://media.wizards.com/2018/events/gppho18/gppho18_kiefers.jpg)
+![](https://i.ormos.uk/da/77/da77a07abba50ae7c4e021ae0fe03ae989aa6b046432c0b6b386cb0a04896ea1.jpg)
 
 # The Rise of Ironworks
 
@@ -191,4 +191,4 @@ Well, Locke may want to accidentally find himself at a few more Grand Prix. He t
 
 Well, once again it came down to [Dark Confidant](https://web.archive.org/web/20180319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant), as Locke passed the turn and Laughlin untapped with a [Dark Confidant](https://web.archive.org/web/20180319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) in play and at a precariously low life total. And this time he paid the cost; [Bloodbraid Elf](https://web.archive.org/web/20180319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) won its first GP – though for the player you might not expect – as it was revealed to [Dark Confidant](https://web.archive.org/web/20180319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) to drop Laughlin to zero and send Locke to his second Grand Prix title.
 
-![](http://media.wizards.com/2018/events/gppho18/gppho18_locke_trophy.jpg)
+![](https://i.ormos.uk/88/85/8885c66650aa3436c58395c393d741226d28076212594d1670d8881657d7fac6.jpg)

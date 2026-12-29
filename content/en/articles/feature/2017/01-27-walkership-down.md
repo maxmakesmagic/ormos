@@ -78,7 +78,7 @@ render_recovery:
 ---
 Planeswalkers are one of the cornerstones of *Magic* in the modern era. One of the biggest changes to the game since its inception and a card type that's nearly ten years old now, they're here to stay.
 
-![](http://media.wizards.com/2017/images/daily/BB20170126_PW.jpg)
+![](https://i.ormos.uk/d6/2e/d62e138947b9dba71260e1bcb69d8e7a785038970a8590ce4d679c4a632fdd53.jpg)
 
 Planeswalkers can be powerful game-changers. Once one hits the board, it commands attention and focus. Playing with them properly can be the difference between a win and a loss.
 
@@ -152,7 +152,7 @@ Well, you see, in this situation, you're a red deck. It's likely you have an arr
 
 But either way, it's crucial to think ahead. Where you send that [Brazen Scourge](https://web.archive.org/web/20170127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brazen+Scourge) here could very likely decide the game—and you want to make sure you push it toward the right place.
 
-![Brazen Scourge](http://media.wizards.com/2017/images/daily/cardart_KLD_Brazen-Scourge.jpg)
+![Brazen Scourge](https://i.ormos.uk/fc/8f/fc8f148cfb4a99eff6b5293397703f24446f6b719b5ff0f405a1e2e5b063fbe3.jpg)
 
 [Brazen Scourge](https://web.archive.org/web/20170127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brazen+Scourge) | Art by [Kev Walker](https://web.archive.org/web/20170127000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kev+Walker%22%5d)
 

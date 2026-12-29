@@ -60,7 +60,7 @@ archive_source:
   sha256: a316bafdf29c2a417b81a496cab38795cc948daf6cbbc4b1651ac7393f6bdc56
 render_recovery: []
 ---
-![](http://media.wizards.com/2015/events/wc08/roy_Nicastri.jpg)
+![](https://i.ormos.uk/18/7b/187bdc7a883e8eab6744f0e7a3677de89017db4d712de64d2e3e908d6a291406.jpg)
 
 There are few people on the Pro Tour with more charisma and more good spirits than Aaron Nicastri. I caught up with him right after his Team Australia lost the finals, and even though they’d been unable to win a match that looked “great on paper” he was still incredibly happy. “There’s always that time afterward when you can reflect on what happened and look at all the things that went right.” I think he’s on to something, as there’s one thing in particular that went right for Nicastri this weekend – he won Rookie of the Year. He had people nipping at his tail all weekend, but that only encouraged him to keep up. “I found out someone else was in contention, three rounds from the end,” right after he himself was knocked out of Top 8 contention. “But by the time Jamie \[Parke\] had won the semifinals, I knew I would get it.” Even when the chips were down, he bucked up and led his team into the Top 4.
 

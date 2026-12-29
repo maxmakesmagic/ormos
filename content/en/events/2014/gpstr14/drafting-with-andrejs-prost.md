@@ -76,6 +76,6 @@ Black and white cards continued to come his way, though, with a pretty late [Swa
 
 Prost ended up with a solid black-white deck splashing red. He wasn't entirely happy with how the draft had gone, both with a few of his own picks as well as some of the other drafters' apparent decisions, but stated: "I still got a good deck."
 
-![](http://media.wizards.com/2014/events/gpstr14/draft_prost2.jpg)
+![](https://i.ormos.uk/d3/0a/d30a2c3a1d0e019d0699301d60b51cb21cbd0065bcccf074599301f2636f586f.jpg)
 
 *   [Complete coverage of Grand Prix Strasbourg](https://web.archive.org/web/20141130000000/http://magic.wizards.com/node/314644)

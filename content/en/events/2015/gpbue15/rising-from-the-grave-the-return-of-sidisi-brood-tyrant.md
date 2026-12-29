@@ -58,7 +58,7 @@ One deck has been quietly sitting on the sidelines, though. Sidisi Whip has fail
 
 I sat down with Thiago Saporito to get his take on the Standard metagame this weekend. Saporito said that the format was as diverse as ever. He doubted that any single archetype would make up more than 20% of the field. He was, however, surprised by the number of players that brought Sidisi Whip to battle this weekend. As we spoke, a pair of Sidisi Whip decks were entrenched in a mirror match behind us in the feature match area, flipping [Deathmist Raptor](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor)s into their graveyards and popping them back into play as they re-bought removal spells with their [Den Protector](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector)s.
 
-![](http://media.wizards.com/2015/events/gpbue15/rise_from_the_grave.jpg)
+![](https://i.ormos.uk/72/52/72528710252e913f2a92fa14adba4f7753fb78c4b1d329d4060f3e37eaa6db84.jpg)
 
 Looking around the room, it seems like Whip of Erebos decks have gone from complete obscurity to being one of the most represented entities in the room, especially at the top tables.
 

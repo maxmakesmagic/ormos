@@ -84,7 +84,7 @@ So there you have it! Now, about that modified single-elimination playoff.
 
 This Pro Tour will be the first one to introduce a modified single-elimination bracket, a transition away from the traditional single-elimination format you see on Sunday.
 
-![](http://media.wizards.com/2016/images/daily/NEWS20160802_Bracket.png)
+![](https://i.ormos.uk/4b/0a/4b0a736ea5e20d435c39b39337c6a636f3bf4e4cc4d917027c96757f96351ef0.png)
 
 With the switch to the new bracket, the players seeded in 5th through 8th place at the end of sixteen rounds of Swiss will be put into stage 1 of the quarterfinals and will have four matches ahead of them to claim the trophy. Meanwhile, the 1st- and 2nd-seed players at the end of sixteen rounds of Swiss are automatically placed into the semifinals, guaranteeing them $15,000 in prize money with their finish and a maximum of two matches to win a trophy.
 

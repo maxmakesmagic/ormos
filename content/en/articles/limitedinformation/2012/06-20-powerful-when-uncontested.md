@@ -139,7 +139,7 @@ When Good Cards Go Bad
 
 As you're keeping an eye on "bad cards" that are going to be good in your deck, you should also make it a point to pay attention to which "good cards" that are actually terrible fits in your deck.
 
-![](http://media.wizards.com/images/magic/daily/li/li200_homi.jpg)
+![](https://i.ormos.uk/6a/77/6a77b1ebd325a4efe0093eb04fde0a434ceacfd2491c8b73eba2502ae449ab71.jpg)
 
 [Homicidal Seclusion](https://web.archive.org/web/20120620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Homicidal+Seclusion) | Art by [Cliff Childs](https://web.archive.org/web/20120620000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Cliff+Childs%22%5D)
 
@@ -169,7 +169,7 @@ Understanding When Fragile or Conditional Cards Have a Place in Your Deck
 
 If you can't envision a way your deck is going to win short of your opponents running into crippling mana problems, running out of spells on turn four, or otherwise having their decks fail on them, you're going to need to figure out your backup plan.
 
-![](http://media.wizards.com/images/magic/daily/li/li200_defang.jpg)
+![](https://i.ormos.uk/36/62/3662bcd48515e407c7dfd5e1a1aaa8811d09e306bb4d086f503861f3c0bdf631.jpg)
 
 [Defang](https://web.archive.org/web/20120620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Defang) | Art by [Steven Belledin](https://web.archive.org/web/20120620000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Steven+Belledin%22%5D)
 

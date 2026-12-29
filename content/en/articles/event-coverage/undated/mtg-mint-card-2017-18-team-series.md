@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/MTGMintCard_Team.jpg)
+![](https://i.ormos.uk/8f/eb/8feb920b37a2f46e98d96b428d738157021ef5cdf31680161de068dc678ee521.jpg)
 
 MTG Mint Card returns with the vast majority of their roster unchanged, with the exception of Pro Tour *Hour of Devastation* Top 8 competitor Yam Wing Chun, who has joined the team lineup.
 

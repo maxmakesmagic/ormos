@@ -61,7 +61,7 @@ render_recovery:
 ---
 Ari Lax is one of the pros who ardently loves Modern, and loves tinkering with all its parts. “Modern has so much of what Legacy has to offer. It has all that ‘Weird *Magic*,' just not always as frequently,” he said.
 
-![](http://media.wizards.com/2016/events/gpdfw16/gpdfw16_balance_lax2.jpg)
+![](https://i.ormos.uk/3c/a4/3ca4520f1f73bf31e0e73430b1eb6cfa9f659d519c35c7069bbbb0891cb2b644.jpg)
 
 The deck he's playing this weekend certainly qualifies as ‘Weird *Magic.*'
 
@@ -85,7 +85,7 @@ Ari called out [Lingering Souls](https://web.archive.org/web/20161105000000/http
 
 And against the decks that don't seem to care about any of that stuff? Ari flashed me a bevy of cards from his sideboard, which all removed the graveyard into exile. He smiled.
 
-![](http://media.wizards.com/2016/events/gpdfw16/gpdfw16_balance_lax1.jpg)
+![](https://i.ormos.uk/0c/1f/0c1f7cd76eda611d653eaa80c759f410e4a851354880e317c04fced76e299ee1.jpg)
 
 Additionally, the newest tool in the deck is a certain Modern-playable Planeswalker, [Nahiri, the Harbinger](https://web.archive.org/web/20161105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nahiri%2C+the+Harbinger)—alongside the mainstay [Ajani Vengeant](https://web.archive.org/web/20161105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Vengeant). Lax said of the card, “Nahiri is just a legitimate way to end the game when you need it.” After [Restore Balance](https://web.archive.org/web/20161105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restore+Balance) moves things to a crawl, just tick the loyalty up until you search on [Emrakul, the Aeons Torn](https://web.archive.org/web/20161105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn) and win. Heck, you can do that even without the Balance.
 
@@ -106,7 +106,7 @@ The deck is incredibly fun to pilot, but there are some nuances to it that Ari t
 *   “Mardu Charm is an instant; target them during their draw step.”
 *   “DO NOT CUT LINGERING SOULS!”
 
-![](http://media.wizards.com/2016/events/gpdfw16/gpdfw16_balance_card.jpg)
+![](https://i.ormos.uk/0d/3f/0d3f7232edf1be71cdbfbabc308b1d44a27906f8b3b53c06537577a5f0ad1328.jpg)
 
 It's been a long time since [Restore Balance](https://web.archive.org/web/20161105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restore+Balance), the card or the archetype, was common in Modern. But its resurgence, in the hands of both Flury and Lax, points to the perennial nature of powerful cards. And how although it's easy to call Modern a “turn-four” or a “turn-three” format, that doesn't mean the game *ends* on that turn.
 

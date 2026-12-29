@@ -72,7 +72,7 @@ Canavati had another problem, however: He was down to just nine cards in his lib
 
 Canavati 1 – Flores 0
 
-![](http://media.wizards.com/2015/events/gpmex15/sf-flores.jpg)
+![](https://i.ormos.uk/45/11/4511f4c084b7690c475aa2b6b9950227def4b7f05a0c502af62edb671145f311.jpg)
 
 Canavati led out with [Whisperer of the Wilds](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperer+of+the+Wilds), then a morph. Flores took care of the morph with [Debilitating Injury](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Debilitating+Injury), but that played right into Canavati’s hands. Down came the turn-four Tasigur. Flores played [Abzan Banner](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Banner) and got hit for four. Canavati refused to commit further to the board, happy to spend his mana on Tasigur. Flores couldn’t afford to wait on his [Crux of Fate](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crux+of+Fate) and wiped the board.
 
@@ -82,7 +82,7 @@ Flores hit back, draining for four. He made it seven thanks to [Siege Rhino](htt
 
 Canavati 1 – Flores 1
 
-![](http://media.wizards.com/2015/events/gpmex15/sf-canavati.jpg)
+![](https://i.ormos.uk/df/4f/df4feca6d4fd9ea11b5b267663b064f38613ac7ad1d901ec9f7128d644f8feca.jpg)
 
 The fans gathered three-deep for the deciding game, with cheers for both players. Canavati got things started with [Sultai Skullkeeper](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Skullkeeper). Flores one-upped him with [Sandsteppe Outcast](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandsteppe+Outcast) and friend. Canavati manifested with [Write into Being](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Write+into+Being) and kept the other card on top. The manifested 2/2 traded for half the Outcast. Flores played his fourth land and the big Rhino.
 
@@ -90,7 +90,7 @@ Canavati played his fourth land and passed with a heavy sigh. Flores busted in f
 
 Again Flores hit with both creatures. Canavati called the bluff and put his Scavenger in front of the spirit token. No effects. Still he was down to six, and Flores was tapping out for [Destructor Dragon](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Destructor+Dragon). Canavati played a sixth land and a [Frontier Mastodon](https://web.archive.org/web/20150201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frontier+Mastodon). Flores played it cautiously, sending just the Dragon. Canavati chumped with the Scavenger. His way did not improve with a his next draw and soon he was extending the hand in defeat.
 
-![](http://media.wizards.com/2015/events/gpmex15/sf-FloresCanavati.jpg)
+![](https://i.ormos.uk/e4/5e/e45e4d8bba965a8e1fff5d5fc726cf8fef0ec233f6f13e6d3e64ac725b6ade76.jpg)
 
 Mario Flores defeats Andreas Canavati 2-1
 

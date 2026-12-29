@@ -50,7 +50,7 @@ render_recovery: []
 
 Patrick Dickmann's quote above is testament to where the format is today. Both he and Shaun McLaren have found success with Modern, both making Top 8 (with McLaren winning) the Modern Pro Tour *Born of the Gods* and Dickmann winning Grand Prix Antwerp among another Modern Grand Prix Top 8.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/dickmann_rd2.jpg)
+![](https://i.ormos.uk/da/40/da4033b7fb26b73c767300818d2685d9cde5505051b5c2ac51b18b86b26c9840.jpg)
 
 *Patrick Dickmann came to Minneapolis to enjoy time before the Pro Tour.*
 
@@ -62,7 +62,7 @@ McLaren was less declarative. "I don't consider myself," he said. "I would say M
 
 Specialists or not, what is it about Modern that hooked them? "I just like playing Modern the best. It's the format with the most interaction going on," Dickmann said. "It's slower than Legacy but there's much more interaction than Standard. The cards are powerful, not as broke as Legacy, and more complicated than Standard."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/mclaren.jpg)
+![](https://i.ormos.uk/58/9b/589b6e9987605a46e73067464c817d37a1a1618f7f5dfa55a64137daae02ef1e.jpg)
 
 *From weakest to favorite is the track Modern took for Pro Tour champion Shaun McLaren.*
 
@@ -72,7 +72,7 @@ Since new sets don't overhaul Modern like Standard or Limited, is there anything
 
 "I'm playing Keranos, God of Storms in my sideboard," Dickmann admitted. "There aren't too many relevant cards from *Journey into Nyx* but Keranos's effect is really powerful; you don't want to hit devotion to be a creature and it gives you a [Lightning Bolt](https://web.archive.org/web/20140510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) many times. From the Pro Tour I think the period of time was too short for any big changes: It's still between three decks: Affinity, Twin, and Pod. I consider them the best decks."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmin14/dickmann.jpg)
+![](https://i.ormos.uk/eb/63/eb63c56c40f45eb32cf402b946b20b36b3d327283a72e652948bc625680d2c9b.jpg)
 
 *Patrick Dickmann believes Modern has three pillars and a stable foundation underneath it.*
 

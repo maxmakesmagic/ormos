@@ -56,7 +56,7 @@ Last weekend's Grand Prix Manila boasted a star-studded Top 8. Six of the eight 
 
 Of course, nobody calls their shot at the start of Day 1. A lot can happen over the course of fifteen rounds. So it was for Kuo, bounced from contention with losses early. For the other five, however, the dream was kept alive. Just barely. All the others advanced with a 7-2 record. That meant a Top 8 could only be had with two perfect drafts.
 
-![](http://media.wizards.com/2015/events/gpshi15/Manila-6-Montage.jpg)  
+![](https://i.ormos.uk/c4/9d/c49da509a6a0807e86c9370046f216f5f53a680e6c323c72c851d7744194b58d.jpg)\
 *Left to right: Martin Jůza, Christian Calcano, Tzu-Ching Kuo, Lee Shi Tian, Joseph Sclauzero, and Makihito Mihara*
 
 Jůza was the next to fall. Starting Sunday 0-2 would take the wind out of anyone's sails, but Jůza battled on. Sclauzero caught his loss in Round 11. I managed to grab his ear after he'd rattled off another two wins. An Australian, Sclauzero has been playing with increasing seriousness for the past five years. Originally, Manila and Shizuoka were only stops punctuating a long sightseeing trip of the APAC region, but his surprise victory at Manila cast them in a new light. “I love GPs, but in Australia we don't get many chances for them. I'd just finished with University so I decided to take a bit of a trip. This was my tenth GP. I'd made Day 2 of the last six, but never better than that, never played on the Pro Tour. Now I'm qualified for Brussels, I'm in the run for some points here, getting close to Silver status, and so I'm also thinking about Rookie of the Year.”

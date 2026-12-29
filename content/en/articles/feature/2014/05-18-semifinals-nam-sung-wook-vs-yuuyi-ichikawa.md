@@ -81,7 +81,7 @@ It was all mana acceleration for Ichikawa, who played [Polis Crusher](https://we
 
 [Chained to the Rocks](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chained+to+the+Rocks), [Banishing Light](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banishing+Light), [Courser of Kruphix](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) and [Brain Maggot](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Maggot) made tracking permanents and cards in hand a challenging exercise for both players. Both had often had access to perfect information. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/sf_ichikawa.jpg)
+![](https://i.ormos.uk/ab/67/ab67fd66622baf748a9d5194536b613100a20035f9abbb907fbb1582397a7fca.jpg)
 
 *Ichikawa clashes with his opponent in a match that features a flurry of removal, big threats, and plenty of Elspeth.* 
 
@@ -95,7 +95,7 @@ Soldier tokens traded on both sides before beginning to flood out for the South 
 
 The second game developed similarly. Nam's second-turn [Brain Maggot](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Maggot)s revealed and pulled [Purphoros, God of the Forge](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purphoros%2C+God+of+the+Forge) from Ichikawa's hand. The powerful God had come out from the sideboard to aid the monsters, which could come thanks to the [Sylvan Caryatid](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) and [Courser of Kruphix](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) Ichikawa was able to play. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/sf_nam.jpg)
+![](https://i.ormos.uk/78/70/78703e5125c51d1579129c20271dd01581dbad3aed32adacbd7e0cb65f021f23.jpg)
 
 *Nam's deck is particularly punishing on a mana-starved opponent.* 
 
@@ -107,7 +107,7 @@ Without that second white mana, Ichikawa's options were limited and a turn too s
 
 [Hero's Downfall](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) stopped the attacking [Polis Crusher](https://web.archive.org/web/20140518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polis+Crusher), and the ultimate that followed was more than Ichikawa could take. The last of the monsters of the Top 8 had finally been crushed. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/sf_namhandshake.jpg)
+![](https://i.ormos.uk/c4/9a/c49a9b5678d1654d2b816ffbe332e12b0505da2c733b01982544edff7fbf28c5.jpg)
 
 *With no way to stave off Nam's forces, Ichikawa offered the handshake.* 
 

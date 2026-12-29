@@ -85,7 +85,7 @@ Ascension. A fascinating concept, to ethereally rise into a vortex spun from min
 
 For now, humanity remains ignorant of the supreme exhilaration, a bleakness reflected by our compatriots of Innistrad. The *Dark Ascension* spoiler has been out for days now, and every time I stray near it, it yanks me inside and onward to a journey where these questions pop up like natural attractions on the side of the path.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl179_skaab.jpg)
+![](https://i.ormos.uk/89/ec/89ec90a15ff5a9e03bd9742d4faf4e2149cf22fb3d648b8b8af3167b6b2d4c82.jpg)
 
 Screeching Skaab | Art by [Clint Cearley](https://web.archive.org/web/20120125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=+[%22Clint+Cearley%22])
 
@@ -101,7 +101,7 @@ For me, *Dark Ascension* delivers. This is the set where really dark, twisted st
 
 Now that the whole set is opened up, I officially sound the Johnny conch shell. I will probably need lots of help uncovering the secrets of this set. If you think of a wacky way to use a *Dark Ascension* card, let me know in a shapely email. Judging by the email responses to both of my preview cards, I should be in luck for a month or so of material.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl179_sudden.jpg)
+![](https://i.ormos.uk/ad/3f/ad3f7b7d7777f2c82d778d0e343c534bea546576286d6d66bd349ec06a3de3b6.jpg)
 
 Sudden Dissapearance | Art by [Cliff Childs](https://web.archive.org/web/20120125000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=+[%22Cliff+Childs%22])
 

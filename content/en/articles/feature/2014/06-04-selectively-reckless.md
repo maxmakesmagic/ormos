@@ -99,7 +99,7 @@ Iremember my first foray back into **Magic** quite vividly. I had been playing
 
 You see, I used to be quite bad at **Magic**. I'm pretty good now. I've beaten Pro Tour Hall of Famers and champions alike in side drafts. I've truly figured out many Limited formats and felt so comfortable in them that I knew just when to bend the commonly accepted "rules" of pick orders—and even when to break them. I still have a long way to go to get to where I want to be, but looking back at the path I have taken, I've come a long way.
 
-![](http://media.wizards.com/images/magic/daily/li/2014/li_wk22_302_cardart_seismicspike.jpg)
+![](https://i.ormos.uk/a9/d6/a9d6df78d3567a846b575422f4e280be0618b4b730a0d4001aa97416a3858044.jpg)
 
 Seismic Spike | Art by [John Avon](https://web.archive.org/web/20140604000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22john%20avon%22%5D)
 
@@ -121,7 +121,7 @@ Of all the things taught to me during that time, one rang the most clearly: Deny
 
 These aggressive decks I was drafting usually got out to a quick start, and I quickly realized that the best way to lose with them was to let your opponent hang around for a long time. The later the game went, the worse my draws got (I was playing a lot of two- and three-drops) and the better my opponents' draws got (they were playing more four- and five-drops than me). This made perfect sense, and I set out to deny my opponent draw steps at every opportunity.
 
-![](http://media.wizards.com/images/magic/daily/li/2014/li_wk22_302_cardart_warspikechangeline.jpg)
+![](https://i.ormos.uk/f4/b6/f4b6dea6fd90efce617b0f6fdc009083b83f012d72110829a69e4b3caeb47168.jpg)
 
 War-Spike Changeling | Art by [Mark Poole](https://web.archive.org/web/20140604000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22mark%20poole%22%5D)
 
@@ -143,7 +143,7 @@ If things weren't going to spiral out of control simply by me letting my opponen
 
 Sometimes I threw away creatures just to get some damage in. Not lethal damage, mind you. Just some damage. I'm sure I won a few games I shouldn't have with this style, but when I zoom out a bit, I'm positive I was giving up more than I was gaining with it.
 
-![](http://media.wizards.com/images/magic/daily/li/2014/li_wk22_302_cardart_spikejester.jpg)
+![](https://i.ormos.uk/d0/bb/d0bba3e18e0c880a596e22a2e76ffc18b6f16d1542b78504945dea8615bb0450.jpg)
 
 Spike Jester | Art by [Ryan Barger](https://web.archive.org/web/20140604000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22ryan%20barger%22%5D)
 
@@ -171,7 +171,7 @@ It usually isn't.
 
 The most common scenario is when you have assembled a nice little army and it has beaten down the opponent to a medium life total. Your opponent has one big blocker; it's bigger than your creatures. He or she has one card in hand, and you have none. If you can kill your opponent in two attacks—even while losing your biggest threat on the first attack—it is probably time to go into aggro mode and bash face.
 
-![](http://media.wizards.com/images/magic/daily/li/2014/li_wk22_302_cardart_spikedbaloth.jpg)
+![](https://i.ormos.uk/87/92/8792a23598dffef2888dccc69ff4a51d4fe1b857ba119e25233c896db48cb305.jpg)
 
 Spiked Baloth | Art by [Daarken](https://web.archive.org/web/20140604000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22daarken%22%5D)
 
@@ -194,7 +194,7 @@ Until next week!
 [@Marshall\_LR](https://twitter.com/@Marshall_LR)
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
 ![Marshall Sutcliffe](https://i.ormos.uk/5d/fa/5dfa5364ee6ac174ecd91416d0779c2fe37ab231ff2173a809334c164e876cad.jpg "Marshall Sutcliffe")
 

@@ -80,7 +80,7 @@ Have you purchased your [*The Brothers' War* Preorder Bundle](/en/articles/mtg-a
 
 ### *The Brothers' War* Early Access
 
-![MTG Arena Early Access Livestream Event November 10 and 11 at 10 a.m. PT](https://media.wizards.com/2022/images/daily/BRO_earlyaccess_1920x960.jpg) 
+![MTG Arena Early Access Livestream Event November 10 and 11 at 10 a.m. PT](https://i.ormos.uk/60/fb/60fbcb6044fecdca749d44bc7552e1aa493d9407ec48e78d3b53619cda3e83b2.jpg)
 
 You can get a first sampling of *The Brothers' War* in action on Thursday, November 10, from 10 a.m. PT (18:00 UTC) by tuning in to watch your favorite *Magic* streamers and content creators!
 
@@ -108,31 +108,31 @@ You can grab these fun sleeves in the *MTG Arena* Store that are part of [our Ex
 
 ### Extra Life 2022 Ajani Sleeve—600 Gems
 
-![Extral Life 2022 Ajani sleeve](https://media.wizards.com/2022/images/daily/wxjk7cn34ev.png) 
+![Extral Life 2022 Ajani sleeve](https://i.ormos.uk/bc/49/bc49ae563e386c3a326004921107ef6c7728dd58764e093aaaa4bfc5444e1e1b.png)
 
 ### Extra Life 2022 Sleeve Bundle—1,200 Gems
 
 We teamed up with some mega-talented kids to illustrate their creative visions of well-known Magic creatures like Birds of Paradise and Sliver Legion. Each of these masterworks was then placed in the capable hands of art superstars Tyler Jacobson, Andrea Radeck, and Steve Prescott for their own layer of creative interpretation!
 
-![Birds of Paradise](https://media.wizards.com/2022/images/daily/TrM8Zh1qa2vI.png) ![Lathliss, Dragon Quee](https://media.wizards.com/2022/images/daily/J1tA8CU9BU2y.png) ![Sliver Legion](https://media.wizards.com/2022/images/daily/qj3X1ehW9zHI.png) 
+![Birds of Paradise](https://i.ormos.uk/47/82/478246701ce5139dfe5809fb238ab4043ab36659587cd4de4ff59d9882712a21.png) ![Lathliss, Dragon Quee](https://i.ormos.uk/40/bf/40bfeae7089ad421b524b5312f895e661a3b8904e75a6ed729159f8531cd7186.png) ![Sliver Legion](https://i.ormos.uk/dd/9d/dd9d32a690e7cec656172f3f25ecaff86af68f84875a3be5cb2f71697f47c45e.png)
 
 These are only available for a limited time, so get yours before November 7!
 
 ## Best-of-One Qualifier Play-In This Weekend
 
-![Qualifier Play-In Best-of-One, November 5–6](https://media.wizards.com/2022/images/daily/logo_play-in_blue_768.jpg) 
+![Qualifier Play-In Best-of-One, November 5–6](https://i.ormos.uk/62/b8/62b8001c59c3bb1cb9f6788af0d700c441014073147ca1f5b99598c09ce723b6.jpg)
 
 Bring your best Historic deck for this weekend's Qualifier Play-In, November 5–6, and play for a place in the next Qualifier Weekend happening November 12–13! Get all the [details on Qualifier Play-In events](https://www.magic.gg/events/qualifier-play-in), and get ready to prove you're among the best *MTG Arena* players.
 
 ## Arena Open: *Dominaria* Sealed, November 5–6
 
-[![Arena Open: Dominaria Sealed, November 5–6](https://media.wizards.com/2022/images/daily/arenaopen_nov5.jpg)](/en/articles/mtg-arena/2022/10-31-arena-open-dominaria-sealed-november-56)
+[![Arena Open: Dominaria Sealed, November 5–6](https://i.ormos.uk/d3/39/d3398f3d08ebaa9685b9ae66fbf45abfb5addb0a188462a1a0faef83da1d7a85.jpg)](/en/articles/mtg-arena/2022/10-31-arena-open-dominaria-sealed-november-56)
 
 This weekend will be a busy one, because [we also have the Arena Open happening, too](/en/articles/mtg-arena/2022/10-31-arena-open-dominaria-sealed-november-56)! Do a little competitive time traveling with the original *Dominaria* set in Sealed matches over two days and featuring big prizes, including Qualifier Weekend invitations and up to $2,500!
 
 Plus, everyone who enters will receive the card sleeve Urza Assembles the Titans:
 
-![Urza Assembles the Titans card sleeve](https://media.wizards.com/2022/images/daily/sleeve_265x370_urza_titans.png) 
+![Urza Assembles the Titans card sleeve](https://i.ormos.uk/61/c5/61c5443d8c715729b18c4a12035216e0425f526b998d9bf7c6cbcbea42913ea0.png)
 
 Get all [the Arena Open: *Dominaria* Sealed event details](/en/articles/mtg-arena/2022/10-31-arena-open-dominaria-sealed-november-56) and get ready to win!
 

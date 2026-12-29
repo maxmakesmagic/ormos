@@ -72,7 +72,7 @@ Van Ravenzwaaij managed a trade to get the [Siege Wurm](https://web.archive.org/
 
  
 
-![](http://media.wizards.com/2014/events/gpsyd14/T8_vanRavenzwaaij.jpg)
+![](https://i.ormos.uk/39/ea/39ea809372f7e52c032c869ddbbc4e8e0337e5cce66a127abd54b41a856f3c4b.jpg)
 
 *Don van Ravenzwaaij is falling behind.*
 

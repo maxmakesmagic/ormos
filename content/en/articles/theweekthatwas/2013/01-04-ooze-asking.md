@@ -94,7 +94,7 @@ I cannot remember the last time I have waited as impatiently for a new set to ar
 
 Plenty of the people I play Commander with have a box full of Commanders at their disposal and are constantly coming up with new decks they want to try. That's not me. I have my one deck. I tune it and tweak it with one or two new cards each time a set comes out. My commander is [Momir Vig](https://web.archive.org/web/20130104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momir+Vig) and I play one way—I am Simic.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw228_1_2y0l02rfhd.jpg)
+![](https://i.ormos.uk/c1/28/c128c2881f3fb98a6bb7c6b7b397215b6c95c63ad2b5cc4f1c034f6ac2e2482c.jpg)
 
 [Momir Vig, Simic Visionary](https://web.archive.org/web/20130104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momir+Vig%2C+Simic+Visionary) | Art by [Zoltan Boros amp; Gabor Szikszai](https://web.archive.org/web/20130104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Zoltan%20Boros%20amp;%20Gabor%20Szikszai%22%5D)
 
@@ -258,6 +258,6 @@ I am going to close with my [Momir Vig, Simic Visionary](https://web.archive.org
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Top_2.jpg)
+![](https://i.ormos.uk/b3/20/b320728ce5b2bf1ce50035992dc7e7ec92cb2268383ad4f0575ba624481122d7.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_LeftOfButton01.jpg)[![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Button01_Static.jpg)](https://web.archive.org/web/20130104000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo)![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_RightOfButton01.jpg)![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Middle.jpg)![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_LeftOfButton02.jpg)[![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Button02_Static.jpg)](https://web.archive.org/web/20130104000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/gatecrash)
+![](https://i.ormos.uk/8d/f7/8df7bf2c6a0ce2a34b619e2222c594aae462c4d74979f68806b06e9442b9e755.jpg)[![](https://i.ormos.uk/df/6d/df6d579ed9cc8070310153887c3b3933f20758ef0cfdb43991f91ed21139db0b.jpg)](https://web.archive.org/web/20130104000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo)![](https://i.ormos.uk/e6/61/e661a8b85a843742bf309f225c20ea17d58e092255121a28fa81b18862119515.jpg)![](https://i.ormos.uk/68/d3/68d3577281f39cc284d3b1e96a8ef520433aa74512b32b65092fdabc2aa9cbc7.jpg)![](https://i.ormos.uk/2a/89/2a8924ab7e337afb75dd2d881653e54eaacc3560e5654ae806c76e8d9dce7c11.jpg)[![](https://i.ormos.uk/d0/a8/d0a8067de72fab0996f8f369775686841fde596ba2120693f3a1dbadb8648fb8.jpg)](https://web.archive.org/web/20130104000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/gatecrash)

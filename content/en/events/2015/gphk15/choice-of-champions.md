@@ -54,7 +54,7 @@ render_recovery: []
 ---
 The highlight of *Magic Origins*, among other delights, is the cycle of double-faced Planeswalkers. They are probably what you hope to open whenever you rip open a *Magic Origins* booster pack. It's like finding a Golden Ticket in a Willy Wonka chocolate bar.
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D1_5Planeswalkers.png)
+![](https://i.ormos.uk/55/c4/55c4f5132a9588593caee840e7160c9b0dcc38ccbcfd56ffd142fa173f28d0d3.png)
 
 However, if given a choice of opening any one, which one do you most want in your Sealed deck?
 
@@ -66,7 +66,7 @@ Just like a kid in a candy store, I have no clue what I want, so I'm gonna throw
 
 Sun Bo is the newly crowned China National Champion and is currently 6-0 in the main event. He must be doing something right and I will boldly assume that he knows what he is talking about.
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D1_Sun_Bo.jpg)  
+![](https://i.ormos.uk/15/de/15de8c75d82b1c541a30435ce185f852b0549f573a5b50dacdfecae4af6aa4c5.jpg)\
 *China National Champion 2015, Sun Bo*
 
 Sun finished the last season with a heartbreaking 19 Pro Points, one point short of hitting Silver. This means that he misses out on invites to both Pro Tour *Magic Origins* and Pro Tour Battle of Zendikar, However, he is very excited and honored to lead the team in Barcelona at the World *Magic* Cup.
@@ -89,7 +89,7 @@ Jace goes one step further, allowing you to wreck havoc on the board after a few
 
 # Harnessing Nature's Blessings
 
-![](http://media.wizards.com/2015/events/gphk15/gpHK_D1_Nam_Sung_Wook.jpg)  
+![](https://i.ormos.uk/30/dd/30dd343a2327dde20cec3c7b32aca51987f6dd3b7d24af822ddabe0d0f13e152.jpg)\
 *South Korea National Champion 2015, Nam Sung Wook*
 
 Another National Champion who is also at 6-0 happens to be Nam Sung Wook. He will be leading the South Korean team at the World *Magic* Cup in the hopes of making the Top 8 once again.

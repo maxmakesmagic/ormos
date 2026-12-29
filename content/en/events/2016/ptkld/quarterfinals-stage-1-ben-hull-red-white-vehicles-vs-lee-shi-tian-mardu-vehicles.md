@@ -70,7 +70,7 @@ His journey through the rest of the Top 8 would require him to continue defeatin
 
 Winning this Pro Tour would be a crowning achievement in his already incredible career, one he desperately sought.
 
-![](http://media.wizards.com/2016/events/ptkld/qf1_hull_lee.jpg)  
+![](https://i.ormos.uk/f4/5f/f45f24b67d64f03c0982e0b31b518ba6ea6136e0ed1b8fcd6c92255a682aec2b.jpg)\
 *Pro Tour first-timer Ben Hull faced off against Hong Kong's Lee Shi Tian, who looked to make his fifth Pro Tour Top 8 the one that he wins.*
 
 # The Decks
@@ -109,7 +109,7 @@ It was true Lee had been to many Pro Tour Top 8s, but he didn't feel that way ab
 
 [Cultivator's Caravan](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cultivator%27s+Caravan) put the biggest "creature" on the battlefield under Lee's control. Hull attacked in at the otherwise open Lee, putting him down to 15 before [Pia Nalaar](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pia+Nalaar) and another [Thraben Inspector](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thraben+Inspector) arrived.
 
-![](http://media.wizards.com/2016/events/ptkld/qf1_hull.jpg)  
+![](https://i.ormos.uk/75/96/7596b9bc0c4e00b03533d5936723d891cb7898d566bc664ef803861405d263a8.jpg)\
 *Hull buys his time and waits for the mana to cast his biggest Vehicles.*
 
 Hull was going wide as Lee went big.
@@ -130,7 +130,7 @@ For the second game, [Toolcraft Exemplar](https://web.archive.org/web/2016101600
 
 [Harnessed Lightning](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harnessed+Lightning) killed Hull's Motorist before Lee untapped and played [Inventor's Apprentice](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inventor%27s+Apprentice), again without an artifact in sight. Hull pressed his advantage, but [Unlicensed Disintegration](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unlicensed+Disintegration) killed the Copter off. Lee fell to 13 from the opposing Exemplar.
 
-![](http://media.wizards.com/2016/events/ptkld/qf1_lee.jpg)  
+![](https://i.ormos.uk/21/e5/21e5489676aa8912380fa15243f3223249d2afb55da71f8fe2f287811e8c2425.jpg)\
 *Lee looks on with the intensity you expect out of one of the Pro Tour's most passionate opponents.*
 
 Attacking with his 1/1s, Hull was at 18 when [Gideon, Ally of Zendikar](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) arrived to make a Knight Ally token. [Harnessed Lightning](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harnessed+Lightning) killed the token creature, then Hull answered in kind by casting [Fleetwheel Cruiser](https://web.archive.org/web/20161016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleetwheel+Cruiser) to answer Gideon. The rest of Hull's creatures put Lee down to 9 life.

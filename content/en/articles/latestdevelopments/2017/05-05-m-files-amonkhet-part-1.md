@@ -61,7 +61,7 @@ archive_source:
   sha256: c0c8458544968b6e64de4521b081385f2addb1718a795ea7fbf878a87969c919
 render_recovery: []
 ---
-![](http://media.wizards.com/2016/images/daily/Mfiles2016.jpg)
+![](https://i.ormos.uk/f3/01/f3018baa62f83fc23b4e59a6effc51f0b187d6cbb4a479da437621d08afa8e79.jpg)
 
 It's time once again to return to the M-Files! Frequent readers of this column will know that Drake (formerly called "Multiverse") is our internal database, used to track *Magic* cards already printed, early in design, and everything in between. One of the duties of being a designer or developer is making occasional passes on the cards in Drake and leaving comments. Looking back on the file a year later provides insights on the design and development processes as well as a few laughs. You'll find both here.
 
@@ -71,19 +71,19 @@ If you'd like to have a face to put with each name, click below to review our ca
 
 ![](https://i.ormos.uk/ef/72/ef720e25ac1b4ff1389d81c9977841b7deca7e5cf8d15df7528af1b3635b7ad0.jpg) **DGH**—Dave Humpherys, *Amonkhet* co-lead developer
 
-![](http://media.wizards.com/2015/images/daily/authorpic_ethanfleisher.jpg) **EEF**—Ethan Fleischer, *Amonkhet* co-lead designer
+![](https://i.ormos.uk/39/49/3949c350f34b7a828d48a053045a7bc1cd1619c5e23b3276653cb8b0dea83f04.jpg) **EEF**—Ethan Fleischer, *Amonkhet* co-lead designer
 
 ![](https://i.ormos.uk/b4/9a/b49a97d847733a73985c5d85979f9c0df999dfc0380369be66282a7035d6c565.jpg) **MJJ**—Mons Johnson, *Duel Masters* designer and *Magic* playtester
 
 ![](https://i.ormos.uk/82/2b/822b917034ff4543ec86ea9e0a479c80f7232f507471856a098422ca9b0c809b.jpg) **ID**—Ian Duke, developer
 
-![](http://media.wizards.com/2017/images/daily/authorpic_benhayes.jpg) **BH**—Ben Hayes, developer
+![](https://i.ormos.uk/f9/17/f9175b9fde0455c82dd97a8f2b968a1fde3248c9f84da6717727682fccd992e0.jpg) **BH**—Ben Hayes, developer
 
 ![](https://i.ormos.uk/2c/11/2c11e3c83c00b431c9ce63bd3fec77756dcb56c64267c66df8a0bdfce240983d.jpg) **TABAK**—Matt Tabak, editor and former rules manager
 
 ![](https://i.ormos.uk/73/dc/73dc2c209bef80978eea09781f3075d348fa6472480299108af0945ff889dce7.jpg) **KEN**—Ken Nagle, designer
 
-![](http://media.wizards.com/2016/images/daily/authorpic_Eli-Shiffrin.jpg) **ELI**—Eli Shiffrin, rules manager
+![](https://i.ormos.uk/dd/5b/dd5b36ed5c5c918218371bda13c7064cf292be614b36fc53d9679ecd6b71588e.jpg) **ELI**—Eli Shiffrin, rules manager
 
 ![](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg) **AP**—Adam Prosak, developer
 

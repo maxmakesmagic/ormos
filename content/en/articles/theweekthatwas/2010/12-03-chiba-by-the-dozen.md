@@ -87,7 +87,7 @@ I cannot recall being more excited for a World Championships than I am for the e
 
 Despite some complications I look forward to this year's induction ceremony as much as any of the previous five classes. The induction occurs on the morning of Day One as part of the opening festivities, which includes the flag ceremony where a representative of each of the teams participating in Worlds bears their country's flag. It will be a historic induction ceremony because each of the new Hall of Famers is playing at the top of his game.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw119_hof.jpg)
+![](https://i.ormos.uk/be/4f/be4f6b6518917b45a65f45db4aedec51ed3b3b790906276f102d8f8e6a86dfdc.jpg)
 
 There has never been a previous class of the Hall made up entirely of active players. And not just active—each player elected into this year's class has made a Pro Tour Top 8 within the last three seasons and have combined for multiple Pro Tour wins in the last two years. Wouldn't it be something to see Gabriel Nassif—the leader of the 2010 class of the Hall of Fame—get his 10th Top 8 in the last event of his 10th season on the Pro Tour? Which leads me to ...
 
@@ -95,12 +95,12 @@ There has never been a previous class of the Hall made up entirely of active pla
 
 Every stop in the 2010 Pro Tour schedule has had an amazing story. It started in [San Diego](/en/events/2010/ptsd10/gortzen-goes-all-the-way-in-san-diego) with the historic undefeated Swiss run by Luis Scott-Vargas. Lost somewhat in the buzzkill of LSV's semifinal exit was the introduction of two formidable Pro Tour competitors in the finals. Both Kyle Boggemes and San Diego Champion Simon Görtzen will achieve Level 7 status in the Players Club when they register for Worlds. Both also have a chance to hit the penthouse level with another strong finish.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw119_lsv.jpg)  
+![](https://i.ormos.uk/ea/04/ea04b1ded5aad2146a0fc1b8fcf9baee7c747c0a037e787d2577e1ec8dc8f0eb.jpg)\
 *Luis-Scott Vargas on a hot streak.*
 
 Next up was [Pro Tour–San Juan](/en/events/2010/ptsd10/gortzen-goes-all-the-way-in-san-diego), and does an event get much better than that? (Well, actually, Amsterdam might have topped it ... ) The Top 8 was packed with superstar talent making their Sunday debut. Online superstars Brad Nelson and Josh Utter-Leyton finally crashed through into Sunday as did well-respected French pro Guillaume Matignon. Despite the star power of those three, any follower of the Pro Tour can't help but beam at the sight of Paulo Vitor Damo da Rosa enjoying a well-deserved rest in a hammock with his Pro Tour–San Juan trophy in his sixth performance on the Sunday stage.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw119_kai.jpg)  
+![](https://i.ormos.uk/86/bd/86bd9fe04d27aa830ef06310805dd6ea030e3bd3b3e982d653d6ae09500bc84d.jpg)\
 *Kai Budde and Brian Kibler.*
 
 The [penultimate chapter](/en/events/2010/ptams10/rietzl-sweeps-to-victory-in-amsterdam) featured one of the most start-studded Top 8s in recent memory. Hall of Famer Kai Budde was the big story, but Hall of Famer elect Brian Kibler making his third Top 8 in six events since his return to the Pro Tour was kind of a big deal too. U.S. National Champion and Worlds Team Champion Michael Jacob finally breaking through to Sunday, Marijn Lybaert's retirement party, Thomas Ma's Pro Tour debut, and Guillaume Wafo-Tapa's successful return would all be exciting storylines on their own. Now throw Brad Nelson surging into the lead of the Player of the Year race and Paul Rietzl winning it all with a White Weenie deck designed by Hall of Famer elect Gabriel Nassif and you have the components of the most exciting Top 8s of all time.
@@ -111,7 +111,7 @@ Each event throughout the season has amped up the excitement and I can't wait to
 
 It has been ten years since an American player has won the Player of the Year title and it has been half a decade since the trophy has been handed to anyone living outside of the country of Japan. Brad Nelson has a dominating 15-point lead over the next closest competitor. Mathematically only six players can catch Brad but for most of them it will require a deep run into the Top 8 with a minimal point finish for Nelson, who will have 65 once he registers for the event. Even if Brian Kibler—and his 39 points coming in—won the tournament and the front-runner bombed out Nelson would win by one point. That leaves Paulo Vitor Damo da Rosa, Martin Juza, Shuhei Nakamura, Luis Scott-Vargas, and Yuuya Watanabe as the players who can pass Nelson in a single event with their combined twelve Pro Tour Top 8s and pair of wins between them.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw119_3players.jpg)  
+![](https://i.ormos.uk/f8/94/f89418e520cd4810b065663557c2413def16698a29b63e0df3efb785392d3e99.jpg)\
 *Brad Nelson, Josh Utter-Leyton, Guillaume Matignon.*
 
 Two players who can sneak up from more than 25 points away are Pro Tour–San Juan Top 8 competitors Josh Utter-Leyton and Guillaume Matignon, who get to double dip on Pro Points during Worlds as members of their National teams. Of course, Brad can shut down the chase with yet another dominant performance and no matter how it plays out I will be hanging on every point and permutation throughout the weekend.
@@ -120,21 +120,21 @@ Two players who can sneak up from more than 25 points away are Pro Tour–San Ju
 
 This is always such a hard race to handicap due to all the rookies that come to the Pro Tour via the team competition at Worlds, but personally I am pulling for one of my local guys—Christian Calcano. Christian snuck into Worlds with a strong finish at Nashville getting him over the 15-point hump needed for a one-time Pro Tour invite. I will be happy for anyone who pulls off the title but having known Calcano for such a long time I would be lying if I said I was not putting my journalistic objectivity in my back pocket for this race.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw119_calcano.jpg)  
+![](https://i.ormos.uk/03/73/0373a521a0ccdff3f9162f4ffc2c99aaf4d77e6312faa2c39e5f9f61999bbb55.jpg)\
 *Christian Calcano*
 
 ### 5\. Old Faces
 
 With all the different methods of qualification for Worlds you usually see some players you haven't seen in some time. Whether it is qualifying through Nationals, Continental ratings, or Hall of Fame induction, there is always someone surprising at Worlds. I am looking forward to seeing Pierre Canali (one of the truly good guys of the Pro Tour), last year's World Champion André Coimbra, and Hall of Famer Nicolai Herzog slinging spells again.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw119_oldFaces.jpg)  
+![](https://i.ormos.uk/73/f6/73f677d07bb0dc3ba9051eb34d886c51c801ba2c597ac53f4bbac2fa6ba3bffe.jpg)\
 *Pierre Canali, André Coimbra, Nicolai Herzog*
 
 ### 6\. New Places
 
 China's stunning win in the Team World Championships was a reminder of *Magic*'s global reach and that every year a new crop of players get to experience the highest levels of *Magic* competition via their National teams. Will China defend their title or will a new country stake their claim to the team trophy? The home team is quite formidable with Katsuhiro Mori as their captain but I think the favorite has to be France with Antoine Ruel and Guillaume Matignon flanking their captain Julien Perez.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw119_japan.jpg)
+![](https://i.ormos.uk/7b/07/7b07fdaf76c7e329ddc3d03af4e6d6ab3230e45f041160dacb988925cfec92d4.jpg)
 
 ### 7\. The December Dozen
 
@@ -237,7 +237,7 @@ The banned and restricted announcement will go up on December 20 as usual—afte
 
 *Scars of Mirrodin* was just an excuse to have a kick-ass party in Amsterdam and the middle rounds of Worlds will be the first chance to see the best players in the World draft the format at the Pro Tour level. Get a load of some of the names that have won and made the Top 8 of recent Grand Prix event utilizing the *Scars* format and you can see that this is a skill-testing format that still has secrets to yield. Luis Scott-Vargas recently wrote about going to the [Sky-Eel School](https://web.archive.org/web/20101203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky-Eel+School) and drafting blue cards—a color that has been much maligned.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw119_3Cards1.jpg)
+![](https://i.ormos.uk/fc/34/fc342d3602a981b78ab5ad58588bf923922af113e171c3d61956139e17d65291.jpg)
 
 Other players have remained staunch advocates of infect and when you see a deck like the one Martin Juza won his Grand Prix with you can understand the appeal. The archetype that remains fascinating to me are metalcraft decks and how far the game's best players will go to make sure they hit the mark of having three artifacts in play. I know I am looking forward to coming home and reenacting a Worlds draft through the Draft Viewer feature.
 

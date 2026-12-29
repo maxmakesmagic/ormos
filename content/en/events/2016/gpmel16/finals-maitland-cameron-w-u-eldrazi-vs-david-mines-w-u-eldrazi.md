@@ -62,7 +62,7 @@ Both players laughed as they shuffled up for Game 1, and kept their opening hand
 
 **Mines 1 – Cameron 0**
 
-![](http://media.wizards.com/2016/events/gpmel16/GPMelb_Finals_Mines.jpg)  
+![](https://i.ormos.uk/c7/32/c73291d521e039b7432bc38d11c4aea91b2697f2c64549ba791c75bd567a8780.jpg)\
 *David Mines takes an early and decisive lead.*
 
 "Yeah, this is the hand that gets me to game 3," Cameron stated reviewing his opening hand.
@@ -77,7 +77,7 @@ However, the card Mines had drawn was a [Reality Smasher](https://web.archive.or
 
 **Mines 1 – Cameron 1**
 
-![](http://media.wizards.com/2016/events/gpmel16/GPMelb_Finals_Cameron.jpg)  
+![](https://i.ormos.uk/5c/0d/5c0d26bf897393ffeccfb408d0a2eff7ca2dc78d1afd85129a3da2bca79f768a.jpg)\
 *The ever jovial Maitland Cameron evens up the match.*
 
 Mines again exploded out of the gates with a turn one [Eye of Ugin](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin) into an [Eldrazi Mimic](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Mimic) while Cameron could only play a [Flooded Strand](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flooded+Strand). Mines followed up with an [Eldrazi Skyspawner](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Skyspawner), while Cameron replied with an [Eldrazi Temple](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Temple) and a Skyspawner of his own. Mines attacked on his third turn, played a third land, and passed without further play.
@@ -88,7 +88,7 @@ Between the refund from Cameron's Seer and his draw step, Mines had found a [Rea
 
 Cameron stabilised by placing another [Thought-Knot Seer](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer) next to his Displacer to hold off Mine's Mimic and Skyspawner, seeing a solitary [Eye of Ugin](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin) in Mines' hand. However, the top of Mines' deck help an appropriately named [Drowner of Hope](https://web.archive.org/web/20160306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drowner+of+Hope), which slammed into play and immediately closed out the match for Mines.
 
-![](http://media.wizards.com/2016/events/gpmel16/GPMelb_Finals_Winner.jpg)  
+![](https://i.ormos.uk/ee/99/ee99575f133f964301a283840050f81d66016bb7641d3c6c7333223e55a47cbf.jpg)\
 *Maitland Cameron congratulates David Mines on his win.*
 
 **David Mines defeats Maitland Cameron 2-1 to become the Grand Prix Melbourne Champion!**

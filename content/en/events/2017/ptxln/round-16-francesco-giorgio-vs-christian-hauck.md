@@ -73,7 +73,7 @@ What Hauck's deck lacked in power, it made up for in consistency, executing its 
 
 Hauck went first, and was able to trade his removal for Giorgio's [Servant of the Conduit](https://web.archive.org/web/20171104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Servant+of+the+Conduit). [Rhonas the Indomitable](https://web.archive.org/web/20171104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhonas+the+Indomitable) was the follow-up for Giorgio, which threatened to take over the long game, but another removal spell followed by [Bristling Hydra](https://web.archive.org/web/20171104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bristling+Hydra) meant that Hauck could pressure Giorgio while also keeping the Rhonas from getting into combat. With a pair of mana creatures removed and no third land in sight, Giorgio couldn't keep up with Hauck and scooped his cards shortly thereafter.
 
-![](https://media.wizards.com/2017/events/ptxln/PTIxalan-20171104-2302.jpg)  
+![](https://i.ormos.uk/79/a0/79a06a5a1d9a7bf5b8989d6cefd6bff8dddf897a4243d927402abef2a197c638.jpg)\
 *Christian Hauck took an early lead in the match after a quick Game 1.*
 
 In Game 2, a [Servant of the Conduit](https://web.archive.org/web/20171104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Servant+of+the+Conduit) from Giorgio traded for a removal spell from Hauck, but a second Servant—and a [Rootbound Crag](https://web.archive.org/web/20171104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rootbound+Crag), a critical missing piece in the first game—soon followed.
@@ -82,7 +82,7 @@ Hauck advanced his game with [Rogue Refiner](https://web.archive.org/web/2017110
 
 Giorgio, meanwhile, was bottoming creatures with his scry triggers in an attempt to find a critical eighth source of mana to cast the [Nicol Bolas, God-Pharaoh](https://web.archive.org/web/20171104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+God-Pharaoh) in his hand. When his draw step failed to yield him that, he "settled" for a [Glorybringer](https://web.archive.org/web/20171104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorybringer) to shoot down Hauck's [Rogue Refiner](https://web.archive.org/web/20171104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rogue+Refiner) and start the race.
 
-![](https://media.wizards.com/2017/events/ptxln/PTIxalan-20171104-2296.jpg)  
+![](https://i.ormos.uk/f2/76/f27655051e339d52c5c248b3fbe0e7b044336a54e00f7d8bb7c41028cd21979d.jpg)\
 *Francesco Giorgio would need to hold off the Hydras to even the match.*
 
 Hauck had other plans. [Confiscation Coup](https://web.archive.org/web/20171104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confiscation+Coup) allowed him to steal [The Scarab God](https://web.archive.org/web/20171104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Scarab+God) from Giorgio, though the potentially game-breaking play was neatly answered by Giorgio's own [Confiscation Coup](https://web.archive.org/web/20171104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confiscation+Coup) to reclaim possession of his missing God.
@@ -97,7 +97,7 @@ Game 3 again featured the early trade of removal for creatures, but Hauck was ab
 
 **Christian Hauck defeated Francesco Giorgio 2-1 to advance to the Top 8!**
 
-![](https://media.wizards.com/2017/events/ptxln/PTIxalan-20171104-2527.jpg)  
+![](https://i.ormos.uk/55/ba/55bab21c0a7fc36dfe783f100630ea8e50d99be4f42d9c69f3de134a50d25160.jpg)\
   *Hauck (right) celebrated his Top 8 finish with Phoenix: 404 teammate Joshua Bausch.*
 
 * * *

@@ -108,13 +108,13 @@ Coming Soon
 
 $24.99 USD
 
-![Mabel, Heir to Cragflame preorder sleeve](https://media.wizards.com/2024/images/daily/sleeve_blb_mabel_9aipukzjbwp5.webp)
+![Mabel, Heir to Cragflame preorder sleeve](https://i.ormos.uk/19/28/1928d3d171f1f8c41ed54c2ed971243e5c4598d174cc514c7b6d5af53e316668.webp)
 
 Mabel, Heir to Cragflame Sleeve 
 
 Mabel, Heir to Cragflame 
 
-![Mabel companion](https://media.wizards.com/2024/images/daily/companion_blb_mabel_pw74qbib71ut.webp)
+![Mabel companion](https://i.ormos.uk/db/30/db3069a24bfedc249873f0ada5f7961f13be28d1a79e64f2bfd8fb914f29e61e.webp)
 
 Mabel Companion 
 
@@ -135,7 +135,7 @@ Mabel Companion
 
 $14.99 USD
 
-![Hugs, Grisly Guardian preorder sleeve](https://media.wizards.com/2024/images/daily/sleeve_blb_hugs_lnjdry97d9cb.webp)
+![Hugs, Grisly Guardian preorder sleeve](https://i.ormos.uk/e5/09/e50947bfac4e5cdf129690158dbf35a75bac0a67f65b5c8e61bddfd6ac0b55f2.webp)
 
 Hugs, Grisly Guardian Sleeve 
 
@@ -155,7 +155,7 @@ Hugs, Grisly Guardian
 
 ## See What's Been Previewed in *Bloomburrow* So Far
 
-[![The heroes of Bloomburrow challenge a taloned threat](https://media.wizards.com/2024/images/daily/splash_blb_cig_3.webp)](https://web.archive.org/web/20240708000000/https://magic.wizards.com/en/products/bloomburrow/card-image-gallery) 
+[![The heroes of Bloomburrow challenge a taloned threat](https://i.ormos.uk/30/3a/303a14ac16830961fd7a0bc2690953beb9054b56b4892c20a794d8dd888e7583.webp)](https://web.archive.org/web/20240708000000/https://magic.wizards.com/en/products/bloomburrow/card-image-gallery)
 
 We've seen a few new cards from *Bloomburrow* leading up to tomorrow's big reveal in the *Bloomburrow* Debut! You can check all the cards previewed so far by visiting the [*Bloomburrow* Card Image Gallery](https://web.archive.org/web/20240708000000/https://magic.wizards.com/en/products/bloomburrow/card-image-gallery), and then keep watching that space for lots more reveals leading up to release on *MTG Arena* on July 30.
 
@@ -163,7 +163,7 @@ We've seen a few new cards from *Bloomburrow* leading up to tomorrow's big revea
 
 ## *Magic: The Gathering® – Assassin's Creed®* Bundles
 
-![Magic: The Gathering® – Assassin's Creed® Set Logo](https://media.wizards.com/2024/images/daily/logo_acr.webp) 
+![Magic: The Gathering® – Assassin's Creed® Set Logo](https://i.ormos.uk/ba/03/ba03bf3d8fade50e3273305180d427b40ee7bd412c291c347c10bf2489666a55.webp)
 
 *Magic: The Gathering® – Assassin's Creed®* released in stores this last weekend! Enter the Animus on *MTG Arena* with ten full-art basic lands inspired by the world of *Assassin's Creed®*.
 
@@ -181,7 +181,7 @@ Sleeves: Ezio Auditore da Firenze; Kassandra, Eagle Bearer; Ratonhnhaké:ton; Sh
 
 ## Arena Championship 6 This Weekend
 
-[![Arena Championship 6 with tagline: Sharpen Your Claws, July 13 & 14, 9 a.m. PT #AC6](https://media.wizards.com/2024/images/daily/splash_ac6.webp)](https://magic.gg/news/arena-championship-6-viewers-guide) 
+[![Arena Championship 6 with tagline: Sharpen Your Claws, July 13 & 14, 9 a.m. PT #AC6](https://i.ormos.uk/60/46/6046804762acade80303aca901812b13d25fe174b3857b28e6cd74301777787b.webp)](https://magic.gg/news/arena-championship-6-viewers-guide)
 
 The best-of-the-best *MTG Arena* players will compete in the Arena Championship 6 this weekend.  Players have been working hard at Qualifier Weekends, Arena Opens, and rising through the ranks for their shot at *Magic: The Gathering* glory.
 
@@ -195,7 +195,7 @@ Curious about *Modern Horizons 3* draft? [Marshall Sutcliffe wrote a primer](htt
 
 ## Take Your First Steps in the Best-of-Three Qualifier Play-In
 
-[![Qualifier Play-In Historic, Best-of-Three, July 12](https://media.wizards.com/2024/images/daily/splash_July%20Bo3%20Play-In%20Historic.webp)](https://www.magic.gg/events/qualifier-play-in) 
+[![Qualifier Play-In Historic, Best-of-Three, July 12](https://i.ormos.uk/73/5b/735b6452b88b6f0ac1e31bf120ecdacba56ab2db757b3f4ed348e3debfb3b2c2.webp)](https://www.magic.gg/events/qualifier-play-in)
 
 Think you can take on the pros at the next Qualifier Weekend? The first step on your journey to becoming an *MTG Arena* legend is the Qualifier Play-In on July 12, 2024. You’ll face off against skilled *Magic* players in Best-of-Three Historic Constructed. If you get four match wins, you’ll earn yourself a ticket to the Qualifier Weekend! For more information, check out the [Qualifier Play-In guide.](https://www.magic.gg/events/qualifier-play-in)
 
@@ -209,7 +209,7 @@ July 13–14 is the July Qualifier Weekend. Players who have earned an invitatio
 
 ## This Weekend: Win Physical *Magic* Cards in the Arena Direct Event
 
-[![Win physical Magic cards by winning in MTG Arena events—introducing Arena Direct](https://media.wizards.com/2024/images/daily/arena_direct.webp)](https://web.archive.org/web/20240708000000/https://magic.wizards.com/news/mtg-arena/introducing-arena-direct) 
+[![Win physical Magic cards by winning in MTG Arena events—introducing Arena Direct](https://i.ormos.uk/75/5f/755f5965e094e660a8e153f835576a187ffa04d4c27533b88e09421e5fe7e977.webp)](https://web.archive.org/web/20240708000000/https://magic.wizards.com/news/mtg-arena/introducing-arena-direct)
 
 Physical *Magic* cards? From an *MTG Arena* event? It's even better than you may think.
 
@@ -221,7 +221,7 @@ The format is Best-of-One *Modern Horizons 3* Sealed. With your entry, you'll be
 
 ## Have You Earned Your WPN *MTG Arena* Rewards Yet?
 
-[![Draft three times in WPN stores, get one Draft token on MTG Arena, June 14–July 14, plus score a bonus card style and sleeve](https://media.wizards.com/2024/images/daily/MH3_wpn_arena_cross_promo_social_1920x1080.jpg)](https://web.archive.org/web/20240708000000/https://magic.wizards.com/news/announcements/play-on-the-modern-horizons#wpnmh3promo) 
+[![Draft three times in WPN stores, get one Draft token on MTG Arena, June 14–July 14, plus score a bonus card style and sleeve](https://i.ormos.uk/d4/87/d4877c248f9174edfdab30d241e7e3c3381470c5648e8d689a2187879737c72f.jpg)](https://web.archive.org/web/20240708000000/https://magic.wizards.com/news/announcements/play-on-the-modern-horizons#wpnmh3promo)
 
 Like to play Limited events with physical cards, too? Then head down to your local game store for an opportunity to merge your physical and digital *Magic* worlds and win a Draft token, plus *MTG Arena* cosmetics along the way!
 

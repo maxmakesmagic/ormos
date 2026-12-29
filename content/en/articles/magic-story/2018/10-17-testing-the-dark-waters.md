@@ -96,7 +96,7 @@ Kel'teth laughs. "If I'd gone and warned you about every little thing that could
 
 I stick closer to my guide as he briefs me on the eight different varieties of flesh-eating water plants that thrive down here and gives me tips on how to avoid getting electrocuted by eels. As we continue, I notice shadows lurking in dank corners, behind pillars, under bridges, and decide that maybe knowledge *isn't* power. I tune out of Kel'teth's lecture and start concentrating on the gear this side job will earn me—my very own ballast of arcane induction. One of those solid mizzium ones, with the dyna-chromatic retaining bell and double-inversion/instant conversion canister. Real Izzet ingenuity right there, not like the borrowed one I'm lugging around. I'll be able to do analyst jobs like this one three times as fast—detecting and identifying mana traces with ease, which will leave me with more time to spend in the lab.
 
-![League Guildmage](https://media.wizards.com/2018/images/daily/cardart_GRN_League-Guildmage.jpg)
+![League Guildmage](https://i.ormos.uk/f5/52/f552f7d92b91d91b58e1c7c62f5fec70ea5f837738586f40eb594a2d97e7ac0a.jpg)
 
 [League Guildmage](https://web.archive.org/web/20181017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=League+Guildmage) | Art by: [Svetlin Velinov](https://web.archive.org/web/20181017000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Svetlin%20Velinov%22%5D)
 
@@ -130,7 +130,7 @@ Three hard tugs, and the grate comes free. I set it to the side and duck in. The
 
 Too late, I notice several eels headed toward me, weaving their way through the patch of strange plants growing around the rift. I scramble, trying to remember what Kel'teth had said about avoiding electrical shocks. . .water's too shallow here to dive, and there's nothing to grasp onto so I can climb out. Left without options, I hold my ballast rod out in front of me. The entire surface of the water lights up. Electricity flows into the receptors, but they're meant for siphoning trace amounts of mana from their surroundings, not taking the full brunt of an electrical shock. The energy travels up the rod, and the bell explodes into shards. The cannister starts screaming bloody murder, so I unhook it and sling it as far as I can. It hits the water, and seconds later, an explosion of electrical magic fills the sewer. For a long, long moment, my entire body seizes up and my world goes white.
 
-![Steam Vents](https://media.wizards.com/2018/images/daily/cardart_GRN_Steam-Vents.jpg)
+![Steam Vents](https://i.ormos.uk/cd/7a/cd7abaa98f3cdb317c7ba47decf9bfa30a70ce584a055bd4b64095f9cfebc054.jpg)
 
 [Steam Vents](https://web.archive.org/web/20181017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steam+Vents) | Art by: [Jonas De Ro](https://web.archive.org/web/20181017000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Jonas%20De%20Ro%22%5D)
 
@@ -180,7 +180,7 @@ We wait a full five minutes for the serum to take effect, then Tamsyn hefts the 
 
 "Skills like mine got my last chemister killed. It was an accident, but the board didn't see it that way. They took away the things I held most dear." Tamsyn holds her bare palms out. The discoloration from the amplification stones imbedded into the gauntlets she'd once worn are painfully familiar to me. My heart nearly reaches for hers, but I stiffen up, keep emotion out of it. I can't afford to hire her, even with the pittance I'd advertised. Now is not the time to complicate things.
 
-![Izzet Art](https://media.wizards.com/2018/images/daily/hiQ0aaO3Ya.png)
+![Izzet Art](https://i.ormos.uk/0b/e5/0be5daf2e688fefdad536fd6781b324332f9a3bc72b6d02288f0d9505e82f495.png)
 
 Art by: [Wesley Burt](https://web.archive.org/web/20181017000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Wesley%20Burt%22%5D)
 
@@ -244,7 +244,7 @@ The goblin nods—kind of cute with her long, sloping nose, bright yellow eyes, 
 
 The goblin nods again, with more confidence this time. Tamsyn dials all the way up to eight, and as the full-sized orb nears our test subject, it's me who's shaking.
 
-![Invert // Invent](https://media.wizards.com/2018/images/daily/cardart_GRN_Invent.jpg)
+![Invert // Invent](https://i.ormos.uk/19/fd/19fd507bb277186912d3439fadc4b261beb13e434df9403886b8a7cb9e30e5ad.jpg)
 
 [Invert // Invent](https://web.archive.org/web/20181017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invert+%2F%2F+Invent) | Art by: [Mathias Kollros](https://web.archive.org/web/20181017000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Mathias%20Kollros%22%5D)
 
@@ -262,7 +262,7 @@ The other four tests go exactly the same, successes all around. For good measure
 
 "This is it," I say. "We've done it!"
 
-![Radical Idea](https://media.wizards.com/2018/images/daily/cardart_GRN_Radical-Idea.jpg)
+![Radical Idea](https://i.ormos.uk/c1/c2/c1c2a15ca9d9f2dbd93ccdf81d94ecb3df3aea5eb5a97f85e19b43cd6904b1b6.jpg)
 
 [Radical Idea](https://web.archive.org/web/20181017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radical+Idea) | Art by: [Izzy](https://web.archive.org/web/20181017000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5BIzzy%5D)
 
@@ -330,7 +330,7 @@ Yeah, I got that feeling. "Back when you told me about accidentally killing your
 
 Damn. And she was so good in the lab. Really knew her stuff. I take a deep breath. "Now when you said 'genius,' did you mean in a literal sense, or—" But before I can get clarification, I catch a glimpse of something approaching us fast—wings crack like sails bitten by storm winds, yellow eyes burn like fire. An arc drake, sent down here to break up the fatbergs, is flying right toward us. Electricity crackles on its breath, then I see it take a big inhale. "Drake!" I scream.
 
-![](https://media.wizards.com/2018/images/daily/cardart_GRN-Crackling-Drake.jpg)
+![](https://i.ormos.uk/d8/64/d8649e6bf7b3c53a1352a820e66c2f7db1f4c41ca6bf79099e921b5911e6e664.jpg)
 
 [Crackling Drake](https://web.archive.org/web/20181017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Drake) | Art by: [Victor Adame Minguez](https://web.archive.org/web/20181017000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Victor%20Adame%20Minguez%22%5D)
 
@@ -340,7 +340,7 @@ I don't have time for fear. My mind's cycling through the electrical safety rule
 
 Electricity is unpredictable, indiscriminate, and a natural-born killer. It snakes through the sewer water, through me. My entire body clenches up so tight, I feel like I'm about to snap in half. Finally, when it releases, I'm overcome with a thirst so intense that I must force myself not to guzzle mouthfuls of sewer water. My heart's okay, and my brain mostly, but I don't mistake my luck for any sort of mercy. I'm struck again, this time in the gut with a fist. My lungs expel the air I'm clinging to as "Tamsyn" rams into me. Bubbles escape to the surface, and I try to do the same, but she's got a hold of me, dragging me back down. I scratch and claw my way back up to the surface, and she butts her forehead into my chin, and while I'm trying to shake it off, she's conjured another orb.
 
-![House Guildmage](https://media.wizards.com/2018/images/daily/cardart_GRN_House-Guildmage.jpg)
+![House Guildmage](https://i.ormos.uk/ac/88/ac883e3c08687fa41b9e23fda8bd1ed65da0affdf8c43c9092d9f13e6f44570b.jpg)
 
 [House Guildmage](https://web.archive.org/web/20181017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=House+Guildmage) | Art by: [Winona Nelson](https://web.archive.org/web/20181017000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Winona%20Nelson%22%5D)
 

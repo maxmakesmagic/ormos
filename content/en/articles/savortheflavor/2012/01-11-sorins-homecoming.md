@@ -142,7 +142,7 @@ Over the centuries, as vampires spread further into human lands, Sorin spent mor
 
 But Sorin always kept watch on Innistrad. From his world-hopping perspective, he could see the changes on the world of his birth. He saw that as vampires gained in power, the human villages were dwindling. Although he was no longer human himself, he saw the curse his grandfather had brought to the humanity of their world, and he saw that in time, they would be wiped out by the blood-feeders.
 
-![](http://media.wizards.com/images/magic/daily/stf/ewdfghjmfklsdhfdjfd.jpg)
+![](https://i.ormos.uk/cd/3c/cd3cac4e8b4f1bcae306ce38dff4cae90fdf4681991a77cb7a8df0850ebb9b5c.jpg)
 
 Art by [Michael Komarck](https://web.archive.org/web/20120111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Michael+Komarck%22%5D)
 
@@ -158,7 +158,7 @@ And now, after Sorin's long absence, it is the disappearance of that creation th
 
 Ready for the new Sorin that you can find in booster packs of *Dark Ascension*? It's time to reveal this prodigal Markov step by step.
 
-![](http://media.wizards.com/images/magic/daily/stf/yrfghjioklsdkfokdjikb.jpg)
+![](https://i.ormos.uk/4a/d6/4ad66cc99c33f70cb192e7951f81a3521d8050bbbe4d005aebec371a1ca896f9.jpg)
 
 Quite the stirring name. The name is a nod to Sorin's past on this world and to his influence over its history. Despite his being cast out of Markov Manor, Sorin still bears the title of "lord" whenever he returns to Innistrad, his childhood home. These days, few would recognize his claim to rule much of anything. He's been an absentee lord, a once-promising vampiric aristocrat who has passed into memory as his planeswalker nature became more important than his planebound duties.
 
@@ -166,15 +166,15 @@ But even though Sorin has spent much of the last few millennia exploring the Mul
 
 Sorin is white-black in this set, representing this sense of conflicted obligation. Sorin is still a vampire, and still would be regarded as a monster to any Innistrad human. He still pursues his own ends without a care for the ephemeral institutions of any world or society. But when he's here on Innistrad, he feels the weight of the pain and bloodshed his family has caused, and he still stands by his ages-old decision to aid humanity. He's a privileged lord of Innistrad, but his position of power is bounded by a certain unwillingness. He refuses to let the shadows overwhelm the people of this world, to leave his home without protection from his own kind.
 
-![](http://media.wizards.com/images/magic/daily/stf/yrfghjioklsdkfokdjikc.jpg)
+![](https://i.ormos.uk/45/ea/45ea7a5244487154e59bf4420336915c59eb41779978faf50caa6de22b72dfbf.jpg)
 
 To that end, Sorin is not afraid to take up arms. His weapons in this battle are those he was graced with as a vampire thousands of years ago: an aura of authority and position, which he uses to gather vassals and inspire servitude; irresistible charisma, which he uses to reinforce those under his sway; and, what is perhaps his most potent weapon, the ability to sire new subservient vampires, which is often Sorin's preferred method of dealing with his enemies.
 
-![](http://media.wizards.com/images/magic/daily/stf/yrfghjioklsdkfokdjikd.jpg)
+![](https://i.ormos.uk/7d/92/7d9237f9b8476a2639425b982bbb712496f778360cf330b310ebc13f4057b6f7.jpg)
 
 Sorin gathers vampiric minions as his +1 ability. This is the first planeswalker in **Magic** that creates a lifelink token, and the effect can be powerful. If Sorin is under siege, you can have him protect himself with his army of Vampire tokens. If not, you can shift into offensive mode with a force that is very good at racing, especially in great numbers or while wielding equipment. They get even better when you consider Sorin's second ability.
 
-![](http://media.wizards.com/images/magic/daily/stf/yrfghjioklsdkfokdjike.jpg)
+![](https://i.ormos.uk/fe/62/fe62d8a24a71a063d3982cca08a912fde27afa67ff96ef3654f218ce4d02236d.jpg)
 
 In his battle against the predatory forces of Innistrad, Sorin drops emblems that act like [anthems](https://web.archive.org/web/20120111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorious+Anthem). That trickle of Vampire tokens can turn into a scary, lifelinking force with this unending, undisenchantable +1/+0 tacked on. Those emblems can give weenie or token-swarm decks a way to create massive life swings whether or not Sorin himself sticks around. When a Lord of Innistrad gives the order to charge, creatures *charge*.
 
@@ -182,7 +182,7 @@ What's truly shocking is Sorin's ultimate. Want to see Sorin use those fangs to 
 
 I'm warning you. This is Sorin when he is in Angry Mode.
 
-![](http://media.wizards.com/images/magic/daily/stf/yrfghjioklsdkfokdjikf.jpg)  
+![](https://i.ormos.uk/47/4f/474ff273f8c1c0769837e1430212b1ad1224016a3aeab7cb574340a8d1a737de.jpg)
   
   
 

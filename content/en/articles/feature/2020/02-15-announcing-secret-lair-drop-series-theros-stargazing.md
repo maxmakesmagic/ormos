@@ -92,7 +92,7 @@ Show your devotion to the sun, the harvest, and victory with beautiful alternate
 *   1 Foil Alternate-Art [Karametra, God of Harvests](https://web.archive.org/web/20200215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karametra%2C+God+of+Harvests)
 *   1 single-use code for one *MTG Arena Theros Stargazing* Vol. I–themed sleeve\*\*
 
-![Vol. I—Heliod](https://media.wizards.com/2020/images/daily/5VTYqxvq3x.jpg)
+![Vol. I—Heliod](https://i.ormos.uk/09/d1/09d10bfaadff7856062d81d3781ee38885b0e2f9aaac6f7301ff8fc0a75a0ebe.jpg)
 
 ## Vol. II—Thassa
 
@@ -103,7 +103,7 @@ Express your devotion to the sea, the city, and the horizon with beautiful alter
 *   1 Foil Alternate-Art [Kruphix, God of Horizons](https://web.archive.org/web/20200215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kruphix%2C+God+of+Horizons)
 *   1 single-use code for one *MTG Arena Theros Stargazing* Vol. II–themed sleeve\*\*
 
-![Vol. II—Thassa](https://media.wizards.com/2020/images/daily/Jq1LfrXCrk.jpg)
+![Vol. II—Thassa](https://i.ormos.uk/cc/f7/ccf7605b3fb183fc0febd5a5c5896b4527587fdb46b0665fdef58a8af33dfb65.jpg)
 
 ## Vol. III—Erebos
 
@@ -114,7 +114,7 @@ Prove your devotion to death, deception, and what lies beyond with beautiful alt
 *   1 Foil Alternate-Art [Phenax, God of Deception](https://web.archive.org/web/20200215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phenax%2C+God+of+Deception)
 *   1 single-use code for one *MTG Arena Theros Stargazing* Vol. III–themed sleeve\*\*
 
-![Vol. III—Erebos](https://media.wizards.com/2020/images/daily/75x8Mr18Wb.jpg)
+![Vol. III—Erebos](https://i.ormos.uk/41/b2/41b25e1d20c86478bd3664f243e51fb5be10e82f5bd1328b417ae396cf0859b4.jpg)
 
 ## Vol. IV—Purphoros
 
@@ -125,7 +125,7 @@ Declare your devotion to the forge, storms, and slaughter with beautiful alterna
 *   1 Foil Alternate-Art [Keranos, God of Storms](https://web.archive.org/web/20200215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keranos%2C+God+of+Storms)
 *   1 single-use code for one *MTG Arena Theros Stargazing* Vol. IV–themed sleeve\*\*
 
-![Vol. IV—Purphoros](https://media.wizards.com/2020/images/daily/5KineCPHBB.jpg)
+![Vol. IV—Purphoros](https://i.ormos.uk/6c/ac/6cacdbb1b319bb0344f963b621204e47358dd2c745fc9aa848394cd387cdb81e.jpg)
 
 ## Vol. V—Nylea
 
@@ -136,7 +136,7 @@ Celebrate your devotion to the hunt, debauchery, and deadly poison with beautifu
 *   1 Foil Alternate-Art [Pharika, God of Affliction](https://web.archive.org/web/20200215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pharika%2C+God+of+Affliction)
 *   1 single-use code for one *MTG Arena Theros Stargazing* Vol. V–themed sleeve\*\*
 
-![Vol. V—Nylea](https://media.wizards.com/2020/images/daily/9gLDmFOiYY.jpg)
+![Vol. V—Nylea](https://i.ormos.uk/94/44/9444d8f488ad5a63a425f12345dbdfc5903be0a65bef4f98d9614bef217fafbb.jpg)
 
 When you purchase a *Theros Stargazing* drop, you'll get a follow-up email that will confirm your purchase. Your code will be made available once your item is on hand and ready to begin its shipping process.
 

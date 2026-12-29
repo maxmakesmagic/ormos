@@ -69,7 +69,7 @@ In the end, no one could put a stop to Martin's, Burnand's, and Nguyen's winning
 
 Hailing from Oxford, England, the three players were regulars at the *Magic* tournaments run by the Gameskeeper store. They'd known each other for "two"—"no three"—"maybe three years," but had discovered the game much earlier. Naturally, when asked when they started playing, most of them gave a set name.
 
-![](http://media.wizards.com/2016/events/gprot16/ROT_9-0team.jpg)  
+![](https://i.ormos.uk/fa/83/fa83c606839aea1b995e6ff727256797db0379233e463b940e923ec016cad70b.jpg)\
 *From left to right: Minh Nguyen, Alistair Martin, and Dan Burnand*
 
 "I've been playing since *Fifth Edition*," said Minh Nguyen, a 28-year-old economist. "Though I took a few breaks during that time."

@@ -66,7 +66,7 @@ Which is exactly what happened.
 
 Schmidt 1 – Hayne 0
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan_sfschmidt.jpg)
+![](https://i.ormos.uk/cd/16/cd165d75b94d510bc9852e3ec1aaa8ebe25ce8fa2c7230439d1cb5b0eeeefdbf.jpg)
 
 This time Schmidt had to send back his seven. He stayed on six, and they were off.
 
@@ -78,7 +78,7 @@ Hayne found himself a third Stirrings. He replayed his Fountain and cast it. Thi
 
 Hayne’s deck served up some hope in the form of [Primeval Titan](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan), and Hayne went through the possibilities. He settled on playing [Simic Growth Chamber](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Growth+Chamber) and the Titan, then getting [Boros Garrison](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Garrison) and [Slayers' Stronghold](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slayers%27+Stronghold) to attack immediately, which got him two more lands: [Khalni Garden](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Khalni+Garden) and [Ghost Quarter](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter).
 
-![](http://media.wizards.com/2015/events/gpvan15/gpvan_sfhayne.jpg)
+![](https://i.ormos.uk/46/e2/46e214ec14d6326258707ad5da264c9bbb6b34eb4589c347ab42c03a9958f382.jpg)
 
 The problem with these defenses is that any one-mana artifact would let Schmidt present a flying lethal attacker with [Vault Skirge](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge). Hayne did his best to keep a stone face when Schmidt played a pre-combat [Signal Pest](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest). They went through the motions, Schmidt activating one of his Nexuses for the seventh artifact, Hayne [Ghost Quarter](https://web.archive.org/web/20150222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter)ing, and Schmidt activating the other. Hayne extended the hand and wished him good luck in the finals.
 

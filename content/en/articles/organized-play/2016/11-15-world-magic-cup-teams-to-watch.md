@@ -66,7 +66,7 @@ While there are certainly favorites and underdogs at the World *Magic* Cup, make
 
 # United States
 
-![](http://media.wizards.com/2016/images/daily/OP20161115_United-States.png)
+![](https://i.ormos.uk/ea/ee/eaee1a789a15cc72a5783011a257019b834fbad907404bc6abe9cd852b161597.png)
 
 When you say "top pros," the list does not go any higher than US National Champion Owen Turtenwald. Turtenwald had a tremendous season of *Magic* that began with him making the finals of the World Championship and saw him make the Top 8 of two more Pro Tours and get inducted into the *Magic: The Gathering* Pro Tour Hall of Fame. He also won a WMCQ along the way, but when he surpassed Seth Manfield in the Player of the Year race, that also vaulted him into the captaincy of the US national team for the second time in three years.
 
@@ -90,7 +90,7 @@ The United States is the winningest country in the history of the World Team com
 
 # Czech Republic
 
-![](http://media.wizards.com/2016/images/daily/OP20161115_Czech-Rep.png)
+![](https://i.ormos.uk/7a/00/7a00a2e74cf0772b2e01711930ab26544c695ba68ac44490864037e556c045f5.png)
 
 The Czech Republic has propelled many talented new players into the spotlight over the past couple of seasons, and if they are going to succeed at this level, they will need to do so again as three of the players on the team do not have a Grand Prix or Pro Tour Top 8 finish between them. Ondřej Straka, Alexander Rossijcenko, and Pavel Zuna will have a more than capable captain to guide them through the field.
 
@@ -102,7 +102,7 @@ The Czech Republic has never won a World Team title. Blohon led the team to the 
 
 # Denmark
 
-![](http://media.wizards.com/2016/images/daily/OP20161115_Denmark.png)
+![](https://i.ormos.uk/71/76/7176543c770cb30c968518fe5e89cf17735197c69d4ea42771fe1637e76c717d.png)
 
 There have already been many memorable moments in the short history of the World *Magic* Cup, but they are all vying for second place behind the Daneblast that propelled a relatively unknown Danish team to victory two year ago.
 
@@ -116,7 +116,7 @@ Balancing out the experience and confidence of Müller and Nielsen are relative 
 
 # Sweden
 
-![](http://media.wizards.com/2016/images/daily/OP20161115_Sweden.png)
+![](https://i.ormos.uk/97/a8/97a8e9f1a6e78c8f9d867e0d4474b6cdb71570f53e0f751b750d0b7dcedc33d3.png)
 
 Platinum pro Joel Larsson leads the Swedish team into battle for the fourth time in the last four years, and he is still looking for his debut on the Sunday stage in World *Magic* Cup action. Despite captaining the team for four years running, it hasn't gotten any easier for Larsson to win the spot, with each of the four seasons' berths coming down to his finish at the last Pro Tour of the season. It took Larsson's second Top 16 of the season at Pro Tour *Eldritch Moon* to earn the spot this year. He credited Team EUreka—which also features Austrian captain Oliver Polak-Rottman and Danish team members Müller and Nielsen—with his success.
 
@@ -134,7 +134,7 @@ One of the strengths of the team was that Larsson claimed he had played the leas
 
 # Japan
 
-![](http://media.wizards.com/2016/images/daily/OP20161115_Japan.png)
+![](https://i.ormos.uk/66/61/6661ca3bdab82e9a1993964c657e8590a4d9ea7dd95f9da81c05bd5da93e0bb1.png)
 
 The nature of having the National Champion be the person with the most Pro Points from that country means that there are plenty of teams with big names on them. There will always be a Player of the Year competing at the event. There will often be a former Player of the Year or two knocking around on other teams as well—Jérémy Dezani on Team France, for example. But there is only one team to feature a pair of players who have won the Player of the Year trophy and have also been elected into the Pro Tour Hall of Fame.
 

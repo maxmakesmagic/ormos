@@ -113,7 +113,7 @@ After lunch, it's time for our first Constructed format of the week, and a Moder
 
 Unlike a typical Pro Tour, there is no "cut to day two," meaning that all 24 of our World Championship competitors will be back in harness on Wednesday morning. Once again, Limited starts the day, but now we bring things bang up to date with three rounds of *Khans of Tarkir* Draft. This time, though, the pods won't be randomly assigned, but will be in scorecard order—meaning that the best players from Day One will be on a collision course first thing Wednesday morning.  
   
-![](http://media.wizards.com/2014/images/daily/ktkboosters.jpg)
+![](https://i.ormos.uk/54/dd/54dd4517370bf106dca79e6757571c9f951ce2211c7d5369c3a5d1d966bbcbf3.jpg)
 
 Regular coverage watchers already know that "the fourth loss is usually fatal'—at least, that's what we say at most Pro Tours. But this isn't most Pro Tours. There are only 24 players, 14 rounds instead of 16, and we're not looking to find a Top 8 on Wednesday; we're looking to find our Final Four. We've run the simulations, and as a very rough guide, 9–5 (nine wins and five losses) may well be enough to make it. If someone utterly dominates at the top of the leader board (as Shouta Yasooka did at the [Players Championship in 2012](https://web.archive.org/web/20141201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/welcome)) then someone might sneak in at 8–6.
 
@@ -179,7 +179,7 @@ Saturday morning is another go-round of *Khans of Tarkir* Team Sealed, but once 
 
 If I need to tell you why the final day of Worlds Week is something truly special, there's probably something wrong with me, and there's *definitely* something wrong with you! Sunday of Worlds Week is the NBA Finals, the Stanley Cup, the World Series, and the Super Bowl, back-to-back-to-back-to-back. It's like every Game Seven all at once. It is the absolute pinnacle of our beloved game, and a day simply drenched in stories.
 
-![](http://media.wizards.com/images/magic/daily/twtw/twtw208_back_stage_pass_3_.jpg)
+![](https://i.ormos.uk/9b/16/9b1649837b30a5e9514ff502baafd368a3e6594c0fe118e2407a97e32a5f9055.jpg)
 
 Here's the rundown:
 

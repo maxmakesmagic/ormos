@@ -68,7 +68,7 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
-![](https://media.wizards.com/2019/images/magic/arena/launch/event_details/mtga_pad_wec.jpg)
+![](https://i.ormos.uk/0a/1d/0a1dd4ee6da4f7530a2df7e41e4ef32133adc3e6e85216da1f796a8e41280ead.jpg)
 
 # TIPS AND TRICKS
 

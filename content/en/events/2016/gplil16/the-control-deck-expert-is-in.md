@@ -65,7 +65,7 @@ If this is your preferred style of play, if this sounds like fun, well, then Mod
 
 But one can try. Especially if one is Guillaume Wafo-Tapa, famous for his love of, his expertise on, and his success with control decks. Wafo-Tapa had played a control deck when he won Pro Tour Yokohama in 2007, when he made the Top 8 of the 2010 World Championship and the Top 8 of Pro Tour Amsterdam that same year. In 2013, he finished in the Top 8 at Pro Tour *Theros* and was subsequently inducted into the Pro Tour Hall of Fame. His deck of choice then? Esper Control. His deck this weekend? Ditto.
 
-![](http://media.wizards.com/2016/events/gplil16/lil_control1.jpg)
+![](https://i.ormos.uk/c9/ea/c9eaca1024a4cd002288b8e6648ff09e0ae98ae5e3b6a834a7a32126631a6e9f.jpg)
 
 Wafo-Tapa didn't really have to prove anything at this Grand Prix, but he wasn't playing Esper Control purely for fun either. He had done his preparation and had come up with a solid build. When I sat down to talk to him, he had just won his round-four match against Bant Eldrazi (convincingly so, in two surprisingly quick games of less than twenty minutes each) and was discussing sideboarding strategy with his opponent.
 
@@ -73,7 +73,7 @@ Still, the question had to be asked. Did he choose Esper Control because of its 
 
 In fact, he was quick to point out one big weakness of the deck. "It cannot beat Dredge." Of course, he had considered overloading on sideboard hate like [Rest in Peace](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rest+in+Peace), but: "It costs too much. It's not worth it."
 
-![](http://media.wizards.com/2016/events/gplil16/lil_control2.jpg)
+![](https://i.ormos.uk/53/a5/53a500a49137547c3df2ccc4c627d53aa984a94c27ca9b8d10744120f4e7a363.jpg)
 
 Wafo-Tapa mentioned that burn was a tough matchup too. "In Modern you simply can't avoid having some bad matchups," he acknowledged.
 
@@ -81,7 +81,7 @@ He took a while to come up with any actual positive matchups. "The deck is okay 
 
 When asked for the key cards of his deck, the first two that came to mind were [Esper Charm](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Esper+Charm) and [Cryptic Command](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command), along with [Path to Exile](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) and [Supreme Verdict](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict). "These four and [Serum Visions](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions) are the cards I'm playing four of."
 
-![](http://media.wizards.com/2016/events/gplil16/lil_control3.jpg)
+![](https://i.ormos.uk/84/92/84921fe6a3a4011e6bebff3fb315ce7f8e7c3395646e16ba1ac7e86755fbadfd.jpg)
 
 Talking numbers, I also asked Wafo-Tapa about the single copy of [Ancestral Vision](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision), with no [Tolaria West](https://web.archive.org/web/20160827000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolaria+West) or other way to find it. He gave a sheepish grin; it was clear that he wasn't entirely satisfied with the reasoning behind this somewhat odd-looking choice.
 

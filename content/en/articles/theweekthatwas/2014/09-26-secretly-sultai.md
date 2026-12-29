@@ -60,7 +60,7 @@ render_recovery:
 ---
 Since a little after midnight Friday, my local draft mailing lists have been percolating with pleas for people to not open any packs they might have won at their Prereleases this past weekend. We have a mix of people preparing for the Pro Tour, fiends looking for a new draft experience, and one coverage reporter with a little from column A and a lot from column B. I have had the chance to do a little drafting with the set and can't wait to get unfettered access to packs this weekend. I am pretty sure this is going to be my favorite draft format since *Innistrad*. Even as I type these words I am excited for our potluck draft tonight, which will feature two pods of drafters and possibly some reconstructed packs to cover everyone. 
 
-![](http://media.wizards.com/2014/images/daily/cardart_dutifulreturn.jpg)
+![](https://i.ormos.uk/34/5b/345bd5c1f3dc62f3046d32f22c109ee8cada593a9fdded4b8794d377630ef737.jpg)
 
 [Dutiful Return](https://web.archive.org/web/20140926000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dutiful+Return) | Art by [Seb McKinnon](https://web.archive.org/web/20140926000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Seb+McKinnon%22]) 
 

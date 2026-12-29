@@ -68,7 +68,7 @@ A couple of turns later, the only nonland permanents were [Æther Vial](https://
 
 Well, at least temporarily. [Path to Exile](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) allowed Hatto to ramp up his mana even further, and eventually he resolved [Scapeshift](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift). It found two copies of [Valakut, the Molten Pinnacle](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle) and a bunch of [Steam Vents](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steam+Vents) and [Stomping Ground](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground)s. This yielded more than enough triggers to take Larsen down to a negative life total. Hatto even had enough Mountains that the [Ghost Quarter](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter) on Larsen's side couldn't break it up by destroying a [Steam Vents](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steam+Vents) in response to any of the triggers, and even if it could have, Hatto still had a basic Mountain in his deck as an insurance.
 
-![](http://media.wizards.com/2015/events/gpcop15/cop15_sf2_hatto-b.jpg)  
+![](https://i.ormos.uk/31/1a/311a3fbf52001e29663470c2511454306ee3dbe612ffeb3650b262b86a23b5e4.jpg)\
 *Steve Hatto*
 
 Steve Hatto 1 - Christoffer Larsen 0
@@ -83,7 +83,7 @@ Hatto then took control of the game with [Lightning Bolt](https://web.archive.or
 
 Hatto saw his chance to move in for the kill. With seven lands in play and both [Lightning Bolt](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) and [Scapeshift](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) in hand, he targeted Larsen with [Lightning Bolt](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) and cast [Scapeshift](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift), fully expecting it to resolve, in which case he would get [Valakut, the Molten Pinnacle](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle) and enough Mountains to win the game. What could go wrong?
 
-![](http://media.wizards.com/2015/events/gpcop15/cop15_sf2_larsen-b.jpg)  
+![](https://i.ormos.uk/82/f2/82f2302ab40e410f63bf85fcf653c93c212d6cfeb2de5717571f9cddd271a919.jpg)\
 *Christoffer Larsen*
 
 Well, Larsen used [Ghost Quarter](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter) on his own tapped Island, retrieved an untapped one from his deck, and used the mana to play [Swan Song](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swan+Song) on [Scapeshift](https://web.archive.org/web/20150621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift).

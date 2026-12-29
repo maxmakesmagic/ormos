@@ -78,7 +78,7 @@ With plenty of time to play with *Battle for Zendikar*, I can safely say that co
 
 It's even displaced some longtime favorites from their homes in decks.
 
-![](http://media.wizards.com/2015/images/daily/cardart_MBS_Spine-of-Ish-Sah.jpg)
+![](https://i.ormos.uk/af/39/af39ce29a016c9fdc4e6d58f0278e74891160bc9d15936aa4eaa80bca0c1a70e.jpg)
 
 [Spine of Ish Sah](https://web.archive.org/web/20151022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spine+of+Ish+Sah) | Art by [Daniel Ljunggren](https://web.archive.org/web/20151022000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Daniel%20Ljunggren%22%5D)
 

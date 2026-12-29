@@ -102,15 +102,15 @@ The system is simple: Friendly trophies are worth 1 point, and Competitive troph
 
 If you get to 5 points, you'll earn this Golos, Tireless Pilgrim Prestige Avatar.
 
-![Golos avatar](https://media.wizards.com/2019/images/daily/MTGO20190628_Golos.png)
+![Golos avatar](https://i.ormos.uk/cc/98/cc98379812aa07ed3779eb1d6795c5927f8309e76b2f3910e645254ebabdfb92.png)
 
 If you get to 20 points, you'll earn the Omnath, Locus of the Roil Prestige Avatar as well.
 
-![Omnath avatar](https://media.wizards.com/2019/images/daily/MTGO20190628_Omnath.png)
+![Omnath avatar](https://i.ormos.uk/5b/ba/5bba588be9d4dae7b4a97458a45c263ac8ba33204102f0b1dda7066b064e32a7.png)
 
 And if you hit 40 points, you'll also earn the Kaalia, Zenith Seeker Prestige Avatar!
 
-![Kaalia avatar](https://media.wizards.com/2019/images/daily/MTGO20190628_Kaalia.png)
+![Kaalia avatar](https://i.ormos.uk/15/3c/153c2235618026c9620842a8f31b7dff9e0d43875907d775522d0db20fd1d482.png)
 
 Trophy counts will still be displayed for each individual League on the Leaderboard. Players at the top will retain their bragging rights, and the Top 5 of each League will still have their avatars shown off (especially great when you can use a Prestige Avatar to demonstrate mastery over multiple seasons!). This new system is simpler and offers more flexibility in how players earn a Prestige Avatar, and we think players will appreciate being able to get closer to a Prestige Avatar from a variety of play modes.
 
@@ -120,9 +120,9 @@ We are generally happy with the current state of Treasure Chests. There are some
 
 We are changing the Treasure Avatars. The MH1 and WAR avatars are going away, replaced by a couple of smol animals.
 
-![Chandra's Embercat avatar](https://media.wizards.com/2019/images/daily/MTGO20190628_Cat.png)
+![Chandra's Embercat avatar](https://i.ormos.uk/13/ff/13ff3bfe3b2dc033c9b46137bf6362a0d6ea59d9fa8c1cd9da7bfe59a9f1f0d4.png)
 
-![Ferocious Pup avatar](https://media.wizards.com/2019/images/daily/MTGO20190628_Pup.png)
+![Ferocious Pup avatar](https://i.ormos.uk/54/c5/54c577826e66edfed5d93eb96bd40d96e231dafb44abfa588a38b1cd06ad87c1.png)
 
 # *Core Set 2020* Event Details
 

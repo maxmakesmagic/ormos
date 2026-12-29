@@ -93,7 +93,7 @@ And that was it, until *Wilds of Eldraine*. The main set has four (as you can se
 
 One of the things we need to do when making a set is think ahead. Are there needs for upcoming sets that we might be able to address in the current set? We refer to it as "seeding." For example, let's talk *Bloomburrow*. *Bloomburrow* is a set coming out in the second half of 2024 that takes place on an animal plane. Doing an animal set requires enabling players to make animal-themed decks, but not every set is necessarily an appropriate place to include particular animals, Mice being the perfect example.
 
-![Bloomburrow Key Art](https://media.wizards.com/2023/images/daily/82nnuasuEY2D.jpg)
+![Bloomburrow Key Art](https://i.ormos.uk/e5/55/e555f8a01b405796be16c2199dfad3f67bf20f606e7d164b32f08a36ba46c1aa.jpg)
 
 Art by: [Ryan Pancoast](https://web.archive.org/web/20230911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Ryan%20Pancoast%22])
 

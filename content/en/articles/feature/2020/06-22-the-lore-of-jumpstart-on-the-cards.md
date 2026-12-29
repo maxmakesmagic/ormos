@@ -90,25 +90,25 @@ While *Jumpstart* isn't tied to any particular plane or story, we highly encoura
 
 * * *
 
-![](https://media.wizards.com/2020/images/daily/M21_Preview_Plan_JumpStart_graphic_1_1920x1080.jpg)
+![](https://i.ormos.uk/06/72/0672ab3082176f8df763d753b8496a4159d6a881f041a1de30e807df3b94c078.jpg)
 
-![](https://media.wizards.com/2020/images/daily/M21_Preview_Plan_JumpStart_graphic_2_1920x1080.jpg)
+![](https://i.ormos.uk/9a/1e/9a1e1cabde802deb5930a116e001e4fcb6ec90596b0295f23b5b759753618c37.jpg)
 
-![](https://media.wizards.com/2020/images/daily/M21_Preview_Plan_JumpStart_graphic_3_1920x1080.jpg)
+![](https://i.ormos.uk/3b/ad/3badf182398730b6cc1c8a81828bbe2c90dbfc42217f5f7fc93dbefbe78375b9.jpg)
 
-![](https://media.wizards.com/2020/images/daily/M21_Preview_Plan_JumpStart_graphic_4_1920x1080.jpg)
+![](https://i.ormos.uk/88/ff/88ff394bed9eb311e0f9fc2f134ec5bb4d60cd6b1cf22a08509b5992c1a04a1f.jpg)
 
-![](https://media.wizards.com/2020/images/daily/M21_Preview_Plan_JumpStart_graphic_5_1920x1080.jpg)
+![](https://i.ormos.uk/6e/95/6e95443788c95a9cc7686a93ad59c7f51a5f06acc818852777ab30b3927654f4.jpg)
 
-![](https://media.wizards.com/2020/images/daily/M21_Preview_Plan_JumpStart_graphic_6_1920x1080.jpg)
+![](https://i.ormos.uk/21/36/21363e23135f0fb2ee2a7ebcd3f63455ca8d4d4d3382457efafb87abfe3abfd8.jpg)
 
-![](https://media.wizards.com/2020/images/daily/M21_Preview_Plan_JumpStart_graphic_7_1920x1080.jpg)
+![](https://i.ormos.uk/27/1c/271c426739207a38915d46aa1478f81f0fd0bc8988d6d1a9822e048e11fbd5d4.jpg)
 
-![](https://media.wizards.com/2020/images/daily/M21_Preview_Plan_JumpStart_graphic_8_1920x1080.jpg)
+![](https://i.ormos.uk/a0/24/a024c654a929e2cad14800e57ccf420edf58ec1562da8527288c4ed912cfe514.jpg)
 
-![](https://media.wizards.com/2020/images/daily/M21_Preview_Plan_JumpStart_graphic_9_1920x1080.jpg)
+![](https://i.ormos.uk/b9/1a/b91adee42ae594716b645871af71ba5fcad5907631f4c62c2b32577dd714eda7.jpg)
 
-![](https://media.wizards.com/2020/images/daily/M21_Preview_Plan_JumpStart_graphic_10_1920x1080.jpg)
+![](https://i.ormos.uk/98/0b/980b9cdea816fc95630c5b0479d2924b5c22012e8e97a77617fffd6f4fc36a16.jpg)
 
 * * *
 
@@ -116,4 +116,4 @@ One final blurb, then this article w̯͙̤̣̬͓̺̖͖̐̉́͘̚͘͜͡ī̑̽͘�
 
 * * *
 
-![](https://media.wizards.com/2020/images/daily/M21_Preview_Plan_Pherexian_graphic_1_1920x1080.jpg)
+![](https://i.ormos.uk/7f/69/7f69a8c9b75eee0d009b693e8c5cd5ec6bb331d7037761bf491205acddcb2b27.jpg)

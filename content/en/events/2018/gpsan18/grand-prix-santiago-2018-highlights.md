@@ -56,7 +56,7 @@ After sixteen rounds of Team Sealed and two Team Drafts, the field of 261 teams 
 
 What were the other exciting stories which took place at Santiago? I invite you to join me as we relive the most critical moments of the weekend.
 
-![](http://media.wizards.com/2018/events/gpsan18/gpSantiago2018_EdelMerjam.jpg)
+![](https://i.ormos.uk/9d/88/9d88dddce170ff7e0e51c6c709f49d1ecced9910fe1320b29d444096dbe8921d.jpg)
 
 ## A Tale of Four Dinosaurs
 
@@ -66,7 +66,7 @@ So, we introduced three of the most prominent teams from South America yesterday
 
 Just to clarify, the term “dinosaur” doesn’t mean they’re big or nasty like the ones in *Ixalan*. The term is casually used within the *Magic* community as a euphemism to refer to “a veteran player” or, by expansion, " a player who hasn’t played *Magic* in a while." Let’s begin with just a little introduction to these esteemed dinosaurs, for the benefit of our newer players.
 
-![](http://media.wizards.com/2018/events/gpsan18/gpSantiago2018_Highlights_Dinosaur1.jpg)  
+![](https://i.ormos.uk/0b/fd/0bfd8667189388bb6f9e2960897ca35189e07aecb03bcd6366178868aceed1e6.jpg)\
 *Matthew Boccio, Ben Rubin, and Antonino De Rosa*
 
 De Rosa had 11 Grand Prix Top 8s with four wins as well as a US National title. Rubin himself had 8 Grand Prix Top 8s with two wins. Rubin also had 4 Pro Tour Top 8s to his name and was a Pro Tour Hall of Famer.
@@ -85,7 +85,7 @@ He was up against a [Profane Procession](https://web.archive.org/web/20180312000
 
 Firstly, Rubin would need to get twelve mana to cast [Zacama, Primal Calamity](https://web.archive.org/web/20180312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zacama%2C+Primal+Calamity) and activate its second ability - it was the late game, and his opponent was holding up five mana all the time. Then, he would need to quickly draw [Thundering Spineback](https://web.archive.org/web/20180312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundering+Spineback) to populate the board, since he was running low on actual win conditions. Rubin would also need his opponent to not have a removal spell for it, so Rubin had to bait out [Luminous Bonds](https://web.archive.org/web/20180312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Luminous+Bonds) and a pair of [Impale](https://web.archive.org/web/20180312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impale)s with other creatures. Finally, he was able to deal lethal damage with precisely 1 life and one card in his library, against his opponent’s empty library.
 
-![](http://media.wizards.com/2018/events/gpsan18/gpSantiago2018_Highlights_Dinosaur2.jpg)  
+![](https://i.ormos.uk/d6/a6/d6a69bd246ca1dc90acd9e399a5b3d37d2ed0d89b4810b0711ba0a618b0c9051.jpg)\
 *Yet another Zacama hits the battlefield!*
 
 Close shave! Despite winning this spectacular match, the trio was no longer in contention for the Top 4. Nonetheless, Boccio had a positive outlook.
@@ -102,7 +102,7 @@ The story started with 24-year-old Rodrigo Frischknecht, a passionate *Magic* pl
 
 The store was named after its mascot, a cute, bearded Viking which everyone was happy to wear their team attire. However, what made this group of individuals so unique was their shared ideology behind community building.
 
-![](http://media.wizards.com/2018/events/gpsan18/gpSantiago2018_Highlights_Ruter1.jpg)  
+![](https://i.ormos.uk/72/fa/72fa32b7d0141365585ed20466ed80fc9302b35952fa9cd4064095e5b07115ea.jpg)\
 *Meet the Vikings of “Casa de Ruter”!  
  (top row) Marco Aurelio Melz, Guilherme Augusto Pagel, Denner Floriani  
  (bottom row) Rodrigo Frischknecht, Roberto Fujiyama, and Elisiane Geisler*
@@ -127,7 +127,7 @@ Geisler added that she felt more comfortable traveling in a group and that havin
 
 Geisler shared with me that they also organized regular playtesting sessions and anyone was welcome to join. In total, the six players about ten Team Sealed practice sessions, and six was the perfect number because they could play against one another and put their deck construction theories to the test.
 
-![](http://media.wizards.com/2018/events/gpsan18/gpSantiago2018_Highlights_Ruter2.jpg)  
+![](https://i.ormos.uk/f2/87/f287d07e14ab9b6e17c5140c770e13ae146abbbfc36e2230620db50693fc583e.jpg)\
 *Frischknecht - Fujiyama - Elisiane Geisler at Table 1 after Round 12*
 
 Their hard work paid off handsomely even if the trio of Marco Aurelio Melz, Guilherme Augusto Pagel, and Denner Floriani failed to make the Day 2 cut because Frischknecht – Fujiyama - Geisler were at the top table in Round 12! Marco Aurelio Melz, Guilherme Augusto Pagel, and Denner Floriani had been cheering on their fellow teammates from the sidelines all day long, a testament to their unity.
@@ -142,7 +142,7 @@ Did you know that, as of today, there were only around 330 registered *Magic* pl
 
 Hence, it was astonishing to witness a team of three Bolivians crack the Top 4. Diego Roca Suárez, Marco Vargas, and Alejandro Van Mourik may not have been the first Bolivian players to make a Grand Prix Top 8 - that honor went to David Sologuren when he made Top 8 at Grand Prix Santiago 2014 - but they were the first trio from Bolivia to make it to the elimination rounds.
 
-![](http://media.wizards.com/2018/events/gpsan18/gpSantiago2018_Bolivia1.jpg)  
+![](https://i.ormos.uk/fc/a7/fca7afa007b03684acad2893773aa4e4146d8740044dfbe47c62c878449d6c71.jpg)\
 *Diego Roca Suárez, Marco Vargas, and Alejandro Van Mourik, the first Bolivian trio to make the Top 4!*
 
 As one of the smallest markets in the world, Bolivia was also an emerging market with a very, very limited selection of game stores. Ok, I’ll admit I’m playing fast and loose with the word "selection” because there is only one store in Santa Cruz, the city in which they live. Less than a handful of other stores were “littered” across the country with an area of 400,000 square miles.
@@ -153,7 +153,7 @@ Considering that the country had such a small community and limited resources, t
 
 As the pioneers of a growing community, they’re also the most seasoned veterans of their land. The fact that they made the Top 4 alongside three superstar teams was proof of their skills. They proved to the world that they could succeed even in the face of adversity.
 
-![](http://media.wizards.com/2018/events/gpsan18/gpSantiago2018_Bolivia2.jpg)
+![](https://i.ormos.uk/f3/f4/f3f4da49d593275b209b46c9a1b58ae777f954073eeff276fadb1da36fb375e0.jpg)
 
 Three cheers to Roca, Vargas, and Van Mourik for their historic breakthrough. For their valiant efforts, all three players earned invitations to Pro Tour 25th Anniversary in Minneapolis, where they will be competing against hundreds of other aspirants in the largest Pro Tour in history. Quite literally, you’re playing with the big boys now. Bolivia’s hopes on the Pro Tour laid upon the shoulders of these three men.
 
@@ -195,11 +195,11 @@ And they did.
 
 Earmarked as one of the hottest teams, the trio of Sebastian Pozzo, Luis Salvatto, and Lucas Esper Berthoud - all donning Team Hareruya Latin gear - lived up to expectations and methodically worked their way to the Top 4.
 
-![](http://media.wizards.com/2018/events/gpsan18/gpSantiago2018_Finals.jpg)  
+![](https://i.ormos.uk/6c/09/6c0991ea6e33aa9948b87f4ca9d6baf93350d99a682619c0f70ed593012dc6a9.jpg)\
 *The epic finals of Grand Prix Santiago 2018.*
 
 There, they defeated the Bolivian team of Diego Roca Suárez, Marco Vargas, and Alejandro Van Mourik in the semifinals, before besting Willy Edel, Juliano Gennari Souza, and Thiago Saporito in the finals, claiming the three shiny silver cups for themselves.
 
 Once again, kudos to Sebastian Pozzo, Luis Salvatto and Lucas Esper Berthoud for winning Grand Prix Santiago 2018!
 
-![](http://media.wizards.com/2018/events/gpsan18/gpSantiago2018_TrophyShot.jpg)
+![](https://i.ormos.uk/8f/ce/8fceb47027ede71a1938f1bd6609b5fe738b2f8c37b389d3f3b0f7d5e6015b3a.jpg)

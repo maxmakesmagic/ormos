@@ -82,13 +82,13 @@ The final matches came down to Robotique and nyord in the *Magic Origins* [Limit
 
 **Robotique**
 
-![](http://media.wizards.com/2015/mtgo/Black_Mana.png)![](http://media.wizards.com/2015/mtgo/Green_Mana.png)
+![](https://i.ormos.uk/8b/34/8b34bf87d15c73991c17948e1da5a95e7003d2830154bc0a640894c93e2456b1.png)![](https://i.ormos.uk/90/99/9099bfedcec160740b50e0c65b486c5d449389c327cab509666c1978da11f6f7.png)
 
 **versus**
 
 **nyord**
 
-![](http://www.wizards.com/mtg/images/digital/magiconline/Blue_Mana.png)![](http://media.wizards.com/2015/mtgo/Red_Mana.png)
+![](http://www.wizards.com/mtg/images/digital/magiconline/Blue_Mana.png)![](https://i.ormos.uk/81/92/8192e493ed328bcfa4fdde3189b1cbb0733ac7a03eda7eca7df2ae703cb4f07a.png)
 
 * * *
 
@@ -100,89 +100,89 @@ Did Robotique reanimate, sacrifice, and smash to victory, or was nyord able to o
 
 ### Game 1
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_limited_game_1_turn_4.png)
+![](https://i.ormos.uk/bd/1d/bd1d1ede9f1884c72152eab7be296d924d7ffee7b7d36f4b3b2f0fe69d4b6701.png)
 
 Game 1 was off to a good start for nyord. Controlling the field through turn four, nyord sacrificed an [Abbot of Keral Keep](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abbot+of+Keral+Keep) to trade with Robotique's lone creature, a [Deadbridge Shaman](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadbridge+Shaman). This exchange forced nyord to discard a card due to the [Shaman](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=398500)'s ability, but the [Abbot of Keral Keep](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abbot+of+Keral+Keep) made it to the field a bit early anyways, and it allowed nyord's [Bonded Construct](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonded+Construct) to charge in with another creature as soon as one was played.
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_limited_game_1_turn_4-2.png)
+![](https://i.ormos.uk/83/0c/830c231260d59fbffe7bf1eac11afe719390111d20db37262f34dae0a27c1fa0.png)
 
 That same turn, Robotique played [Llanowar Empath](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=398482), scrying twice and revealing a [Gaea's Revenge](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Revenge) with the [Empath](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=398482)'s ability. nyord needed to win before Robotique was able to play [Gaea's Revenge](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Revenge) in order to have a shot at Game 1.
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_limited_game_1_turn_5.png)
+![](https://i.ormos.uk/44/6a/446a37f17d657204e51369a72352ccbb5c14ab60fe33a7795549ee0d4dbd803a.png)
 
 nyord went into a full attack, playing a [Ramroller](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ramroller) that became a 4/3 with the [Bonded Construct](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonded+Construct) already on the field. Robotique had an answer to the [Ramroller](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ramroller), however, and used [Unholy Hunger](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unholy+Hunger) to destroy it once a third Swamp hit the battlefield. Without [Ramroller](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ramroller), nyord's [Bonded Construct](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonded+Construct) was dead in the water.
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_limited_game_1_turn_7.png)
+![](https://i.ormos.uk/13/18/131843579b70a4e52535958327ea79db736d7540af9d8937d418373db70ff433.png)
 
 Luckily, nyord had some more artifacts ready and played a Guardian Automaton to the field. Robotique simply played a land and passed the turn—needing only one more land to play [Gaea's Revenge](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Revenge). nyord played a [Ghirapur Gearcrafter](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghirapur+Gearcrafter) and traded the [Bonded Construct](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonded+Construct) with [Llanowar Empath](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=398482), but Robotique finally had enough land to play [Gaea's Revenge](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Revenge). The hasty, uncounterable behemoth began to attack.
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_limited_game_1_turn_12.png)
+![](https://i.ormos.uk/12/32/1232096b6ea2635bc5cf9ef5ed8493e941651d1e3762a21d3883d2d5378ca5a8.png)
 
 nyord held on for quite a while, playing several cheap creatures to block [Gaea's Revenge](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Revenge) in an attempt to find an answer for it, but with tons of removal, a [Nantuko Husk](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk), and plenty of zombies to sacrifice to it, Robotique took Game 1.
 
 ### Game 2
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_limited_game_2_turn_4.png)
+![](https://i.ormos.uk/b9/70/b970948f2b6858f41f5d1963ced600cdf0cfe4561e3da4e4a618275d8fad1aac.png)
 
 Game 2 got off to a much better start for nyord. By turn four, Robotique had only been able to play a single [Nantuko Husk](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk), and nyord had managed to get a [Sword of the Animist](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+the+Animist) onto the field for any one of a legion of artifact creatures to wield.
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_limited_game_2_turn_5.png)
+![](https://i.ormos.uk/65/ae/65ae735fb6fe967109a19d3511369b7a49296c4e246224f334c348447b3e3c17.png)
 
 Robotique was able to get a second [Nantuko Husk](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk) onto the field. Through crafty blocking, Robotique avoided damage from the [Ramroller](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ramroller) by sacrificing one [Nantuko Husk](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk) to give +2/+2 to the other. Even better, the now-larger [Husk](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=398440) was able to destroy nyord's [Runed Servitor](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runed+Servitor) wielding the [Sword of the Animist](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+the+Animist). Unfortunately for Robotique, nyord had another [Ramroller](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ramroller) in-hand and played the now 4/3 in the second main phase.
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_limited_game_2_turn_6.png)
+![](https://i.ormos.uk/82/ae/82ae1d15c247458574ca4b9eb86d27134ed98b2caed7ce063859e2a0c92e4ae4.png)
 
 With the card advantage provided by [Abbot of Keral Keep](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abbot+of+Keral+Keep) (especially with all of the extra land from [Sword of the Animist](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+the+Animist)) plus a fleet of [Ramroller](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ramroller)s, Robotique saw there was no way to turn things around and conceded Game 2.
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_limited_game_2_turn_6-2.png)
+![](https://i.ormos.uk/33/8d/338da10174432aa3a01f21cf0bd8209e5e7ab26e9074c3c6f97d4edac7c2b99e.png)
 
 ### Game 3
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_limited_game_3_turn_3.png)
+![](https://i.ormos.uk/7c/d9/7cd9dbec685500bf5d0e514ea803307d2dab074c55142cc47518b44979e3b484.png)
 
 nyord started the game off similarly to Game 2, playing a [Runed Servitor](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runed+Servitor) on turn two. For the deciding game, Robotique was not going to let nyord get ahead on creatures and immediately used [Reave Soul](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reave+Soul) to destroy the [Runed Servitor](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runed+Servitor).
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_limited_game_3_turn_5.png)
+![](https://i.ormos.uk/46/f0/46f05a97cab1ebdc6671ad7fb4acfbd53e7fa5d22e6462df301d87af08846fe4.png)
 
 Despite destroying the [Runed Servitor](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runed+Servitor), it looked like nyord was building up another legion of creatures—a [Boggart Brute](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boggart+Brute) and Guardian Automaton were already on the field, and [Sword of the Animist](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+the+Animist) was threatening to drop at any time. With a well-timed [Conclave Naturalists](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conclave+Naturalists), Robotique tipped the scales, leaving nyord with the lone [Brute](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=398606).
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_limited_game_3_turn_5-2.png)
+![](https://i.ormos.uk/eb/97/eb97f632ae9e53ddba8c9fa1ee85d21da0b95754586ee846b2cdda528985509f.png)
 
 Sure enough, nyord had [Sword of the Animist](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+the+Animist) in-hand and equipped the [Boggart Brute](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boggart+Brute) with the blade. To avoid giving nyord free lands, Robotique blocked the menacing [Brute](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=398606) with both creatures. nyord assigned damage to the [Naturalists](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=398419) first, leaving the [Undead Servant](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undead+Servant) as the only creature on the battlefield.
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_limited_game_3_turn_7.png)
+![](https://i.ormos.uk/f8/07/f807a6384ddca736004411f4cb7098ab7e3e9cfe6cb3d0471881469904109305.png)
 
 Choosing to keep the lead on creature-count, Robotique allowed nyord's newly played [Firefiend Elemental](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firefiend+Elemental) to become renowned, which made much more sense on turn seven when Robotique destroyed it with [Unholy Hunger](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unholy+Hunger).
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_limited_game_3_turn_7-2.png)
+![](https://i.ormos.uk/d8/18/d8181ebfc80ce1377de05bfbceca99fbee119a648a5157819d6827202f40ab21.png)
 
 The [Abbot of Keral Keep](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abbot+of+Keral+Keep) made a well-timed appearance—with plenty of land on the field from [Sword of the Animist](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+the+Animist), nyord was able to play the newly exiled Separatist Voidmage and bounce the [Undead Servant](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undead+Servant) to Robotique's hand.
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_limited_game_3_turn_8.png)
+![](https://i.ormos.uk/4d/90/4d9001db9f4af05e985122645ef36110cfc580649a60c850acba8cb337f5dbe2.png)
 
 Things were looking pretty good for nyord, but whatever Robotique got from [Gather the Pack](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gather+the+Pack) would hang over the battlefield as an uncomfortable mystery.
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_limited_game_3_turn_8-2.png)
+![](https://i.ormos.uk/14/4d/144de9ca181d1ef9e0b82b3f77227786aa1dd9d4b1bf78ffb8924ddabe1edbbd.png)
 
 Robotique slowly began to gain control of the game, playing [Eyeblight Assassin](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eyeblight+Assassin) to eliminate the card advantage nyord had been getting from [Abbot of Keral Keep](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abbot+of+Keral+Keep).
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_limited_game_2_turn_8.png)
+![](https://i.ormos.uk/64/3d/643df61a3517a43b4cbf6bccf620d4608b23ec29e722b6ba3a954c45b305f97d.png)
 
 Separatist Voidmage, already armed with [Sword of the Animist](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+the+Animist), equipped [Veteran's Sidearm](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran%27s+Sidearm) and attacked into the two 2/2 creatures Robotique controlled. Double-blocking to destroy the [Voidmage](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=398608), nyord added insult to injury by playing a [Ramroller](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ramroller), and equipping it with both artifacts—making it a 6/5 on an empty battlefield. . .
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_limited_game_3_turn_9.png)
+![](https://i.ormos.uk/4a/86/4a860556dc41f68fd9dbd5202907097800149937f21d9188107c820e7b72b231.png)
 
 . . .which was quickly blocked and destroyed by a [Titanic Growth](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titanic+Growth)ed [Undead Servant](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undead+Servant).
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_limited_game_3_turn_11-2.png)
+![](https://i.ormos.uk/74/83/74837236c8a81c1301a2c6e238412e0b99c0401f7153a561156512cad3c1e068.png)
 
 No matter how many huge creatures nyord played, they were quickly destroyed through a combination of removal spells and expertly triggered abilities. [Prickleboar](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prickleboar) bit the dust after being forced by [Wild Instincts](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Instincts) to fight a freshly buffed [Nantuko Husk](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk).
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_limited_game_3_turn_11.png)
+![](https://i.ormos.uk/7b/db/7bdbed066bf3f5cab1be189c94716262b43e77827ff840525d1806225c26b5b7.png)
 
 nyord attempted to destroy the dangerous [Nantuko Husk](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk) with [Reclusive Artificer](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reclusive+Artificer)'s triggered ability, dealing two damage to the [Husk](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=398440), but Robotique sacrificed the [Llanowar Empath](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=398482) to the [Husk](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=398440), making it a 4/4.
 
-![](http://media.wizards.com/2015/mtgo/ltd_game_3.gif)
+![](https://i.ormos.uk/96/24/962420be901cd46f9c31a342fd549d431417f2387d93b07532e33f8e4f8d69f8.gif)
 
 nyord attacked with [Reclusive Artificer](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reclusive+Artificer), hoping to bring Robotique's life total closer to nyord's 6. As it turned out, this is what won Robotique the game. Robotique played an [Undead Servant](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undead+Servant)—creating a Zombie with its ability—and a [Shaman of the Pack](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaman+of+the+Pack), then began a mass sacrifice to the [Nantuko Husk](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk). With no creatures to block, nyord could not win and conceded the game.
 
@@ -282,13 +282,13 @@ Check out Robotique's winning decklist below.
 
 **ryota09**
 
-![](http://www.wizards.com/mtg/images/digital/magiconline/Blue_Mana.png)![](http://media.wizards.com/2015/mtgo/Red_Mana.png)
+![](http://www.wizards.com/mtg/images/digital/magiconline/Blue_Mana.png)![](https://i.ormos.uk/81/92/8192e493ed328bcfa4fdde3189b1cbb0733ac7a03eda7eca7df2ae703cb4f07a.png)
 
 **versus**
 
 **Sneaky homunkulus**
 
-![](http://www.wizards.com/mtg/images/digital/magiconline/Blue_Mana.png)![](http://media.wizards.com/2015/mtgo/Red_Mana.png)
+![](http://www.wizards.com/mtg/images/digital/magiconline/Blue_Mana.png)![](https://i.ormos.uk/81/92/8192e493ed328bcfa4fdde3189b1cbb0733ac7a03eda7eca7df2ae703cb4f07a.png)
 
 * * *
 
@@ -296,65 +296,65 @@ We had somewhat of a mirror match in the *Magic Origins* Standard Championship F
 
 ### Game 1
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_standard_game_1_turn_2.png)
+![](https://i.ormos.uk/da/53/da531000c89b6b411d2e68702ecf696632bf92ede1484ddef1adf16533b787b9.png)
 
 A turn-two [Hangarback Walker](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) was a great way for ryota09 to start off Game 1. Unfortunately for ryota09, it didn't take much longer for Sneaky homunkulus to cast [Phyrexian Revoker](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Revoker), naming [Hangarback Walker](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker). In response, ryota09 paid to activate [Hangarback Walker](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker)'s ability, making it a 2/2. Then, in that same turn's end step, ryota09 cast [Shrapnel Blast](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast), sacrificing the Hangarback walker to deal five damage directly to Sneaky homunkulus and create two Thopters in the process.
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_standard_game_1_turn_5.png)
+![](https://i.ormos.uk/46/b9/46b913b98f054a132efb9783f2bb5fead0aa0ce70686a6277c20e44eef0d386c.png)
 
 All it took was one [Chief of the Foundry](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chief+of+the+Foundry) to make ryota09's growing fleet of Thopters much more formidable. With nothing to block with, Sneaky homunkulus took another five damage from ryota09's air forces—knocking Sneaky down to 10 life.
 
 After a [Shrapnel Blast](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast) from Sneaky homunkulus, both players were matched at 10 life. From then on, it was a fairly even race to see who could get the other within burn range. With two Blue-Red Artifact decks, another [Shrapnel Blast](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast) could be waiting around any corner.
 
-![](http://media.wizards.com/2015/mtgo/strd_game_1.gif)
+![](https://i.ormos.uk/28/e1/28e1145c5da625fc3d4c0663e184586d63e1e0367947a57219ea4c6718b22be2.gif)
 
 Sure enough, the final play came down to Sneaky homunkulus casting [Shrapnel Blast](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast) and ryota09 responding with another Shrapnel Blast—which Sneaky homunkulus then [stubbornly denied](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386673) for a Game 1 win.
 
 ### Game 2
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_standard_game_2_turn_4.png)
+![](https://i.ormos.uk/ca/94/ca94cd0561de31466df52546d5b45e4f7f95c1d5a1c015b0ee2398de9bee0f54.png)
 
 Just like Game 1, a [Hangarback Walker](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) was the first creature to enter the battlefield. This time, however, it was being controlled by Sneaky homunculus and it got a buddy on turn four.
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_standard_game_2_turn_5.png)
+![](https://i.ormos.uk/d2/a2/d2a21f99637581daba5032927445f7782904253bc1be6c6bdabbdf99e0850ed6.png)
 
 Sneaky's army of Thopters continued to grow, after a [Hangarback Walker](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) fell in combat and a [Whirler Rogue](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Rogue) deployed two more.
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_standard_game_2_turn_6.png)
+![](https://i.ormos.uk/63/fc/63fc98c5b23538c209c26fe7ec59ee577b07eef63480d035fb8c2e2531d4f940.png)
 
 Ryota09's fleet wasn't as plentiful, but Thopters are much more threatening with two [Chief of the Foundry](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chief+of+the+Foundry)s on the field.
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_standard_game_2_turn_6-2.png)
+![](https://i.ormos.uk/1c/fa/1cfa5d124441ccb871466cec0d522895c67504743eaa12761358a56557711e9f.png)
 
 With so many blockers available, Sneaky homunkulus made use of [Whirler Rogue](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Rogue)'s ability to sneak a [Hangarback Walker](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) and itself through for 6 damage.
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_standard_game_2_turn_6-3.png)
+![](https://i.ormos.uk/f6/05/f605190986e41a5dfa1661803d710c09934a62ae977d31bf2b283545984842d9.png)
 
 Ryota tried to [Shrapnel Blast](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast) the [Whirler Rogue](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Rogue), but was [denied](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386673).
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_standard_game_2_turn_7.png)
+![](https://i.ormos.uk/00/d6/00d6c7c0ca1a3ab43940f7172416aab4075d3d2d2ba43edfc548ee3a736ebb0f.png)
 
 Sneaky homunkulus hadn't expected to be in danger at 14 life, but a well-timed [Searing Blood](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blood) destroyed a Thopter, dealt 3 damage to Sneaky, then ryota09 swung with everything for 11 points of damage, bringing Sneaky's life total straight to 0.
 
 ### Game 3
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_standard_game_3_turn_3.png)
+![](https://i.ormos.uk/a0/db/a0db481954a15361e91921424334b0c8663ac6db0cb62b51745a5ff387e71032.png)
 
 Ryota09 was off to a pretty ideal start for Game 3. The turn-three [Thopter Engineer](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thopter+Engineer) on top of the turn-two [Hangarback Walker](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) was particularly devastating to Sneaky homunkulus, who had mulliganed to five.
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_standard_game_3_turn_5.png)
+![](https://i.ormos.uk/f5/8b/f58b5b88126a7b971236b3def575d6f6591ffbb987b47b208387121a73004952.png)
 
 Stuck on two lands, Sneaky homunkulus was finally able to get a creature out on turn five. While ryota09 did have many of the tools needed to win, nothing was on the field that could buff Thopters yet, so Sneaky homunkulus was still sitting at 16 life to ryota09's 21.
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_standard_game_3_turn_5-2.png)
+![](https://i.ormos.uk/24/22/2422882a9a3330267fa736963fe5ced6c16dcc1269f77c0dc6d2e7c9559499d6.png)
 
 Then a [Chief of the Foundry](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chief+of+the+Foundry) hit the battlefield, making life significantly more difficult for Sneaky homunkulus. In one fell swoop, Sneaky was knocked down to 9 life.
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_standard_game_3_turn_6.png)
+![](https://i.ormos.uk/fb/73/fb731776a7e1df3fce8c01504747a221ec7a61b4df7687b8b5915a22e8e6d2c8.png)
 
 Hoping to draw an answer to ryota09's growing forces, Sneaky homunkulus blocked to stay alive as long as possible. With the life totals standing at 3 to 21, it was looking unlikely that Sneaky homunkulus would make a comeback.
 
-![](http://media.wizards.com/2015/mtgo/9-7-2015_standard_game_3_turn_8.png)
+![](https://i.ormos.uk/f7/e4/f7e4af26b2943b668e07ed304b8d8e7555000a59bfdc9564e1d3e57ca84c4eb3.png)
 
 Sneaky homunkulus was able to prolong the game with back-to-back [Whirler Rogue](https://web.archive.org/web/20150907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Rogue)s, but couldn't stop the onslaught of ryota09's hasty artifact creatures.
 

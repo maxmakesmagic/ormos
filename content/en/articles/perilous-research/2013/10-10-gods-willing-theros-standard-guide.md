@@ -180,7 +180,7 @@ display_title: Gods Willing (Theros Standard Guide)
 ---
 Welcome back to Perilous Research, DailyMTG.com's exclusive [**Magic Online**](https://web.archive.org/web/20131010000000/https://accounts.onlinegaming.wizards.com/) column. *Theros* Release Events are in full swing on **Magic Online** and we're beginning to see the first results from Constructed Daily Events with *Theros*. This weekend, the best **Magic** players in the world will descend upon Dublin, Ireland, to battle it out for the title of [Pro Tour *Theros*](/en/events/2013/theros13/pro-tour-theros-event-information) champion. I'm particularly excited about this Pro Tour. Why? Well, a few months ago I took a weekend off from coverage and my wife was out of town for work. I tested hard and made the trip down to Philadelphia, Pennsylvania, to play in a Pro Tour *Theros* Qualifier. After going 11–0–1 on the day with a Blasphemous Act combo deck, I found myself with a free plane ticket to Ireland and the amazing opportunity to play on the Pro Tour for the first time since 2010. 
 
-![](http://media.wizards.com/images/magic/daily/li/li268_pttheros.jpg) 
+![](https://i.ormos.uk/61/e6/61e6160c3e74b2d8a22796ee57e0404c7a211d840dca6e802f97aafaced5c96d.jpg)
 
   
 
@@ -661,12 +661,12 @@ Knowledge is power!
 
   
 
-[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_PTPre_Details_Static.png)](/en/events/2013/theros13/pro-tour-theros-event-information) 
+[![](https://i.ormos.uk/a2/62/a262cbd00ba6b4b1110837c9ce311f8c8ee2076427edd36e13a124c251c3b534.png)](/en/events/2013/theros13/pro-tour-theros-event-information)
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/a0/65/a0658c1b6a62118932db3811fc9a92220443b977b8ae41aa22408223195eb6ab.jpg)
 
  
 

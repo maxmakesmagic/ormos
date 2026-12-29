@@ -267,7 +267,7 @@ Both [Darksteel Citadel](https://web.archive.org/web/20140623000000/http://gathe
 
 If history is any gauge, both will be capable of making contributions.
 
-![](http://media.wizards.com/images/magic/daily/lo/2014/mshsf876xd_lo20140623_02.jpg)
+![](https://i.ormos.uk/6f/90/6f904dccc9849f5b346f7cc2f61661648e63397c549266567df5af215261638b.jpg)
 
 [Shrapnel Blast](https://web.archive.org/web/20140623000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast) | Art by [Hideaki Takamura](https://web.archive.org/web/20140623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Hideaki+Takamura%22%5D)
 

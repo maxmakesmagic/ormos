@@ -60,7 +60,7 @@ The two talked about their tournaments thus far and described the matches they l
 
 Spicklemire chose to play and seemed unphased when his opening hand wasn’t up to snuff, “I’ll go to six.”
 
-![](http://media.wizards.com/2016/events/gpcol16/sf_GPCOLUMBUS_16SPICKLEMIREt4.jpg)  
+![](https://i.ormos.uk/4d/c3/4dc30d7daf13e9a3995b1865875af3313b7fbb5ef1ca30ca06932da807db60f0.jpg)\
 *Clay Spicklemire*
 
 “This hand sucks,” Walton paused, “I’ll keep it.”
@@ -79,7 +79,7 @@ It was time for the big finish. Spicklemire activated his [Inkmoth Nexus](https:
 
 **Spicklemire 1-0 Walton**
 
-![](http://media.wizards.com/2016/events/gpcol16/sf_GPCOLUMBUS_16Waltont4.jpg)  
+![](https://i.ormos.uk/5c/bd/5cbdc16f8215dc5d9e1ae7cb394fe26596d7e3a4d08e3108416292edb376c2e0.jpg)\
 *Christopher Walton*
 
 In the second game, Walton had Sensei’s Divining Top to start things off and Spicklemire led with [Noble Hierarch](https://web.archive.org/web/20160612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch).

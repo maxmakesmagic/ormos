@@ -84,7 +84,7 @@ But before I get to my story, I want to begin by introducing all of you to the *
 
 **Peter Lee**
 
-![Peter Lee](https://media.wizards.com/2019/images/daily/MM20190909_Lee.png)
+![Peter Lee](https://i.ormos.uk/05/5f/055f2f8ef8ed87e8894d9252b7746dbaef4c014cd218e63789cb7b47e4b09aad.png)
 
 Peter was my strong second on the set, meaning he took care of managing the card file. He and I had worked closely on *War of the Spark*, and I was happy to again have him as my strong second. Peter proved to be invaluable on *Throne of Eldraine* as it was a top-down set, which played to Peter's strengths as a designer. One of the first cards he designed was the gingerbread man creature (I showed off the art at my San Diego Comic-Con panel when I first talked about the set), and it helped set the tone for what I was hoping to get out of the design.
 
@@ -92,7 +92,7 @@ Peter was my strong second on the set, meaning he took care of managing the card
 
 **Andrew Brown**
 
-![Andrew Brown](https://media.wizards.com/2019/images/daily/MM20190909_Brown.png)
+![Andrew Brown](https://i.ormos.uk/43/4b/434b5a287ce58fa8c83972a3d98801e3cb039176e0fdba696c5177aba1e227dc.png)
 
 Andrew was the Play Design representative on the team. Top-down designs can be a bit tricky to balance, as you're making more decisions based on overall holistic feel than the design structure. Andrew was a great partner and helped us find ways to play into the resonance in a way that the Play Design team could balance.
 
@@ -100,7 +100,7 @@ Andrew was the Play Design representative on the team. Top-down designs can be a
 
 **Dan Burdick**
 
-![Dan Burdick](https://media.wizards.com/2019/images/daily/MM20190909_Burdick.png)
+![Dan Burdick](https://i.ormos.uk/86/2e/862ef9e470e5cf4f40ecc91a2c36bbb6d0b177c30e52b41d01e4873c1c8dc8c4.png)
 
 Dan was another play designer to spend some time on the team. Dan had an infectious attitude that always made designing fun.
 
@@ -108,7 +108,7 @@ Dan was another play designer to spend some time on the team. Dan had an infecti
 
 **Ethan Fleischer**
 
-![Ethan Fleischer](https://media.wizards.com/2019/images/daily/MM20190909_Fleischer.png)
+![Ethan Fleischer](https://i.ormos.uk/97/cf/97cf02c595ad2113144fbc9f75927cf1f5046f878dc29a5bc540d9f0de462fa1.png)
 
 Top-down designs need a lot of handcrafted individual card designs, so I was happy to have a great designer on the team to help out. At this point, Ethan's been on so many design teams there's not much else for me to say that I haven't mentioned in other bios, but I'm always happy to have him on one of my design teams.
 
@@ -116,7 +116,7 @@ Top-down designs need a lot of handcrafted individual card designs, so I was hap
 
 **Mark Gottlieb**
 
-![Mark Gottlieb](https://media.wizards.com/2019/images/daily/MM20190909_Gottlieb.png)
+![Mark Gottlieb](https://i.ormos.uk/40/48/40484c62bcdcb88cccd94cde4aa71dc162239ddb87b199cb7006d2e6d580542b.png)
 
 Mark was the set lead I was handing off to (he would later pass on the set to Erik Lauer, as he had a different set to work on), and we like to have the set lead on the Vision Design team so that there's a smooth transition at handoff. It's important that they understand what the set is trying to do and that we're in sync with how they want to do the design. Like Ethan, Mark has some strong card design skills, so he was also valuable in helping craft a lot of the initial top-down designs.
 
@@ -124,7 +124,7 @@ Mark was the set lead I was handing off to (he would later pass on the set to Er
 
 **Mickey Cushing**
 
-![Mickey Cushing](https://media.wizards.com/2019/images/daily/MM20190909_Cushing.png)
+![Mickey Cushing](https://i.ormos.uk/f6/c4/f6c4b302b30cf8ec724c610d8eceb12729af8795e4325972e52cb6e9befb317f.png)
 
 Mickey was an R&D summer intern. I enjoyed that whatever task or homework I threw his way, he would always tackle it as thoroughly as possible. I believe we were the last set he worked on before he had to return to school.
 
@@ -132,7 +132,7 @@ Mickey was an R&D summer intern. I enjoyed that whatever task or homework I thre
 
 **Pete Ingram**
 
-![Pete Ingram](https://media.wizards.com/2019/images/daily/MM20190909_Ingram.png)
+![Pete Ingram](https://i.ormos.uk/05/e0/05e0625f978c879dfc71960adc7eb9823ea9a37db3a2d225c610b07ee0992a99.png)
 
 Pete was a contractor we'd brought in to help Play Design. Pete was eager to be on a Vision Design team, and I was happy to have him on my team. His designs had a nice mix of being flavorful but also very functional.
 
@@ -140,7 +140,7 @@ Pete was a contractor we'd brought in to help Play Design. Pete was eager to be 
 
 **Sam Stoddard**
 
-![Sam Stoddard](https://media.wizards.com/2019/images/daily/MM20190909_Stoddard.png)
+![Sam Stoddard](https://i.ormos.uk/14/78/14786917fd9d19590f9fc64c9ccc5f63e0c9456ecbad091183c9cc01578a35de.png)
 
 I've found that Sam ends up being a great sounding board on a design team. He likes to understand why we're doing what we're doing in the design and always brings up questions that forced me as the lead to clearly explain what I'm trying to accomplish.
 
@@ -148,7 +148,7 @@ I've found that Sam ends up being a great sounding board on a design team. He li
 
 **Kelly Digges (creative liaison)**
 
-![Kelly Digges](https://media.wizards.com/2019/images/daily/MM20190909_Digges.png)
+![Kelly Digges](https://i.ormos.uk/c3/12/c312e03f555c43ac1583cbacc2571ea27c6be975e38f1a19705e280bf3698642.png)
 
 Kelly was the creative representative on the team. The way that process works now is that they aren't at all the meetings but attend any meeting where I feel their input would be helpful. One of the biggest challenges with *Throne of Eldraine* was figuring out where to draw the line between what happens in the source material and what makes sense in a *Magic* set, and Kelly was great at helping us figure that out.
 
@@ -156,7 +156,7 @@ Kelly was the creative representative on the team. The way that process works no
 
 **Cynthia Sheppard (art director)**
 
-![Cynthia Sheppard](https://media.wizards.com/2019/images/daily/MM20190909_Sheppard.png)
+![Cynthia Sheppard](https://i.ormos.uk/d7/cd/d7cd2e59d118e78a4bf5b720e02802c2fecef1d3a6399052575492205fc1d242.png)
 
 Cynthia was the art director for *Throne of Eldraine*. Not every art director gets as involved in the design, but Cynthia proved to be a great resource as we were crafting the look and feel of the set.
 
@@ -164,7 +164,7 @@ Cynthia was the art director for *Throne of Eldraine*. Not every art director ge
 
 **Mark Rosewater (lead)**
 
-![Mark Rosewater](https://media.wizards.com/2019/images/daily/MM20190909_Rosewatter.png)
+![Mark Rosewater](https://i.ormos.uk/e2/32/e232ec9fb47607124840e9ac1ae065c95d06b7f6062e45028af3b64170b8915a.png)
 
 And then there's me. As you will see, this set was a long way in the making, so I was very happy to get to be the one to lead its vision design.
 

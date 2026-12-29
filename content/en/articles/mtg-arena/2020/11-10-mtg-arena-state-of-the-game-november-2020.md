@@ -113,13 +113,13 @@ Gather your crew, inspect your Aether, and, for your safety, please remain seate
 
 First thing's first, if you haven't already, let us direct you over to the [*Kaladesh Remastered* Card Image Gallery](/en/articles/card-image-gallery/2020/11-03-kaladesh-remastered) so you can see for yourself the cards that will be arriving this Thursday. Keeping our goals of making progress toward Pioneer and being mindful of the power level of Historic, you may have noticed that with one notable exception, we haven't added any additional cards to this set, because. . .well. . .
 
-![Gearhulk art](https://media.wizards.com/2020/images/daily/gearhulk_768.png)
+![Gearhulk art](https://i.ormos.uk/b1/e1/b1e169844f6dc01b71d4fa9432869788fb73068190c7d8169926cd6433495d58.png)
 
 Let's be honest—we felt that *Kaladesh Remastered* didn't need it. There are some very powerful cards and mechanics in this set, both for Limited and Constructed play, and adding Inventions or other cards from *Magic*'s past felt like it pushed the power level a little too far for our comfort. The exception noted above is Sculpting Steel, which we're considering this set's "Buy-a-Box" promo, similar to how we treated Regal Caracal in *Amonkhet Remastered* (this means you'll receive a copy when purchasing certain booster bundles, and you can craft it using Wildcards, but it is not available in booster packs).
 
 Speaking of the store, this is also where you'll find the *Kaladesh Remastered* basic lands—at zero cost to you.
 
-![Basic Lands](https://media.wizards.com/2020/images/daily/nov_sog_lands.png)
+![Basic Lands](https://i.ormos.uk/d7/32/d7328e4c99de60d572fc7e2d165cdd7c8efe34d74d17027c8b37d096d737f9ea.png)
 
 One of the takeaways from the *Zendikar Rising* renewal gift was yes, there is too much of a good thing and having an automatic grant to all players upon login that involves adding a decent amount of cards to their collection alongside a card set release doesn't always play nicely with our client or our servers. Doing it this way allows you to add the basic lands to your collection at your convenience (they will be available into the foreseeable future) without our servers demanding to know what they did to deserve this.
 
@@ -138,7 +138,7 @@ Let's talk events! As we [previously discussed](/en/articles/mtg-arena/2020/09-1
 
 The *Kaladesh Remastered* Traditional Draft will follow the same entry fee, record, and rewards as our Standard Traditional Draft events, rewarding *Kaladesh Remastered* boosters and/or gems based on your match record. Take note! It will be available for shorter when compared to other Draft events, but we wanted to iterate on our *Amonkhet Remastered* learnings, and offering a Best-of-Three Limited event seemed like a good place to start. . .and a good place to practice for our *Kaladesh Remastered* Draft Challenge.
 
-![Draft Challenge](https://media.wizards.com/2020/images/daily/nov_sog_draft_768.png)
+![Draft Challenge](https://i.ormos.uk/f3/d0/f3d02734d03826fc2d5d29bd9cb5451007b354589543f90e548ef1ec99976e13.png)
 
 For those of you familiar with our Standard Metagame Challenge, it's like that—only as a Best-of-Three Player Draft! This high-stakes competitive Draft event will reward up to 20,000 gold and 40 *Kaladesh Remastered* booster packs assuming you can earn six wins before two losses. Here are all the details:
 
@@ -162,7 +162,7 @@ And for those of you looking to test your "metal" in Constructed play, our next 
 
 # Historic Brawl
 
-![Brawl](https://media.wizards.com/2020/images/daily/nov_sog_brawl_768.png)
+![Brawl](https://i.ormos.uk/64/df/64df73e003898ab77e745c6af052617e53f41d931cf02869b5b6c5c2b4965c4b.png)
 
 Next on our list of topics today—Historic Brawl! To start, we'll be holding a weeklong Historic Brawl Festival starting on November 20. Like our other Festival events, our Inventor's Fair Historic Brawl Festival will have a one-time entry fee (2,500 Gold or 500 Gems) and will allow you to play as many matches as you like for its duration, awarding card styles for your first three wins.
 
@@ -184,4 +184,4 @@ In addition to *Kaladesh Remastered*, we do want to call out some of the key bug
 
 Take our energy! The November game update featuring *Kaladesh Remastered* is scheduled to arrive this Thursday, November 12. Preorders will be available until the start of maintenance, so keep an eye on our status page for the latest information and updates on maintenance times.
 
-![Preorder](https://media.wizards.com/2020/images/daily/xyzfsta_EN.jpg)
+![Preorder](https://i.ormos.uk/b5/ee/b5eec972977cfae99fe1727eae253f9278c62b829d71f4d51cf10a345a3d0787.jpg)

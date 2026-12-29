@@ -68,7 +68,7 @@ Enjoy these looks at what could have been!
 
 # River Heralds
 
-![Crashing Tide](https://media.wizards.com/2018/images/daily/cardart_RIX_Crashing-Tide.jpg)
+![Crashing Tide](https://i.ormos.uk/35/d3/35d373afad19621953fbc68ce200ede7c39beae5ec5230b273074e9f4efe45aa.jpg)
 
 [Crashing Tide](https://web.archive.org/web/20180221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crashing+Tide) | Art by [Carmen Sinek](https://web.archive.org/web/20180221000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Carmen+Sinek%22%5d)
 
@@ -104,7 +104,7 @@ After all, what had been true for millennia remained true now.
 
 # Legion of Dusk
 
-![Martyr of Dusk](https://media.wizards.com/2018/images/daily/cardart_RIX_Martyr-of-Dusk.jpg)
+![Martyr of Dusk](https://i.ormos.uk/ac/b0/acb0ac262596dd14836968a8a659364d37853509b6c8041594b0bd45c0bfabd7.jpg)
 
 [Martyr of Dusk](https://web.archive.org/web/20180221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyr+of+Dusk) | Art by [Greg Staples](https://web.archive.org/web/20180221000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Greg+Staples%22%5d)
 
@@ -166,7 +166,7 @@ And Orazca was quiet once more.
 
 # Brazen Coalition
 
-![Fanatical Firebrand](https://media.wizards.com/2018/images/daily/cardart_RIX_Fanatical-Firebrand.jpg)
+![Fanatical Firebrand](https://i.ormos.uk/be/a2/bea2cbb83ac3fd9ce5efe21583762601f026d35b3c9c49d38517af22ea4063e4.jpg)
 
 [Fanatical Firebrand](https://web.archive.org/web/20180221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fanatical+Firebrand) | Art by [Wayne Reynolds](https://web.archive.org/web/20180221000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Wayne+Reynolds%22%5d)
 

@@ -68,11 +68,11 @@ But don't limit yourself to just one side—try them both! Each event has its ow
 
 ### Examples of Mishra's Forces Card Style Rewards
 
-![Phyrexian Processor schematic card style](https://media.wizards.com/2022/images/daily/mishra_hqg42auxe8q.png) ![Ichor Wellspring schematic card style](https://media.wizards.com/2022/images/daily/mishra_y3rdbmpj9ut.png) ![Ramos, Dragon Engine schematic card style](https://media.wizards.com/2022/images/daily/mishra_ybkxyc5dm83.png)
+![Phyrexian Processor schematic card style](https://i.ormos.uk/49/96/4996f85b71f586eb901f371fe6a908df80a3478d62653b76d2544a430c657a63.png) ![Ichor Wellspring schematic card style](https://i.ormos.uk/6d/14/6d14b69c2d8de0a59b605775999ea78630c6c22b6ee196fdddc7b50175e98014.png) ![Ramos, Dragon Engine schematic card style](https://i.ormos.uk/53/61/53619039fb6b14d49843b3e3026e3d98b0bff208e723abc4a78429e419975f6c.png)
 
 ### Examples of Urza's Army Card Style Rewards
 
-![Key to the City schematic card style](https://media.wizards.com/2022/images/daily/urza_chcd6b49ew8.png) ![Self-Assembler schematic card style](https://media.wizards.com/2022/images/daily/urza_dxvsmnuq52z.png) ![Ornithopter schematic card style](https://media.wizards.com/2022/images/daily/urza_gfga4djykfm.png)
+![Key to the City schematic card style](https://i.ormos.uk/4e/70/4e7098ea84dab64dd8f7cb027fbe8c431c49e380ddf23fe44c4a35e47c1182ea.png) ![Self-Assembler schematic card style](https://i.ormos.uk/f2/7e/f27e62f03850f24518446ffead77df5deaaf1755515ae2ba900144f9402b309f.png) ![Ornithopter schematic card style](https://i.ormos.uk/ed/ab/edab7ae39f94b6e3cfa09c8ba351ee9db6eaf27dfa5dc30670673c264f5f2f22.png)
 
 You'll find [complete details in The Brothers' Brawl event article](/en/articles/mtg-arena/2022/11-21-battle-in-the-brothers-brawl-on-mtg-arena-december-29).
 
@@ -163,7 +163,7 @@ The November 2022 Ranked Season begins October 31 at 12:05 p.m. PT and ends on N
 *   **Diamond Reward**: 4 *The Brothers' War* packs + 1,000 gold + Obstinate Baloth card style + Blast Zone card style 
 *   **Mythic Reward**: 5 *The Brothers' War* packs + 1,000 gold + Obstinate Baloth card style + Blast Zone card style
 
-![Obstinate Baloth card style](https://media.wizards.com/2022/images/daily/cardstyle_obstinate_baloth.png) ![Blast Zone card style](https://media.wizards.com/2022/images/daily/cardstyle_blast_zone.png) 
+![Obstinate Baloth card style](https://i.ormos.uk/32/48/324814e361e158958986c9d9e2582ebf6c34dc4548bb1e639d79ba2c40909f42.png) ![Blast Zone card style](https://i.ormos.uk/70/e3/70e3849f15ad064728ae49128b981b13f50955866cf2198ed287f60965a97a4a.png)
 
 ### December 2022 Ranked Season
 
@@ -176,7 +176,7 @@ The December 2022 Ranked Season begins November 30 at 12:05 p.m. PT and ends on 
 *   **Diamond Reward**: 4 *The Brothers' War* packs + 1000 gold Monastery Swiftspear card style + Simian Simulacrum card style
 *   **Mythic Reward**: 5 *The Brothers' War* packs + 1000 gold Monastery Swiftspear card style + Simian Simulacrum card style
 
-![Monastery Swiftspear card style](https://media.wizards.com/2022/images/daily/cardstyle_monastery_swiftspear.png) ![Simian Simulacrum card style](https://media.wizards.com/2022/images/daily/cardstyle_simian_simulacrum.png) 
+![Monastery Swiftspear card style](https://i.ormos.uk/94/08/9408f8c1b30c1c35e529a41f6febe0b60b9e9a75b0724a94a95b16b43caa2847.png) ![Simian Simulacrum card style](https://i.ormos.uk/f1/47/f1475b7d524d93514f1b8553f755f69ae79537d84dbf5fd9edefb69f4e6aa112.png)
 
 * * *
 

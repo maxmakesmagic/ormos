@@ -62,21 +62,21 @@ It feels a little shameless to copy this format from Chapman Sim, but he did suc
 
 The Roundhouse is, as the name suggests, round. Or at least the central hall is. The tables were laid out like the spokes of a wheel and it worked rather well. *Ixalan* is already exerting its influence.
 
-![](http://media.wizards.com/2017/events/2017nateng/2017_EngNats_PE_ListedBuilding.jpg)
+![](https://i.ormos.uk/40/39/40394ca570328eb7b8e97a90b37db7828905bc577738006ef7f46a1337ba3ed8.jpg)
 
 Unfortunately, we still have to wait a couple of weeks before we can play with the new set, but there were a few reminders to whet our appetite.
 
-![](http://media.wizards.com/2017/events/2017nateng/2017_EngNats_PE_Dinosaur.jpg)
+![](https://i.ormos.uk/71/6e/716ee49b02ab1d68a680e37dba3ad4e5c079ea37ec4e9125a48ad218da553c71.jpg)
 
 The dinosaurs are on the way! And also, can anyone think of a snappy name for our little friend here?
 
 Of course, *Ixalan* won't just have dinosaurs. There are pirates too, and the judges sported various piratical accoutrements to set the mood.
 
-![](http://media.wizards.com/2017/events/2017nateng/2017_EngNats_PE_Scorekeeper.jpg)
+![](https://i.ormos.uk/16/f2/16f2219b926faaf2f0397587aac49cfc492a85a495a7b5f1dca5f34449a1aa39.jpg)
 
 Scorekeeper Ryan Brierley, the guy with the hat, had his hands full with the Modern event taking place at the same weekend. Behind him, Jack Doyle had the bigger responsibility of keeping track of the scores in the main event.
 
-![](http://media.wizards.com/2017/events/2017nateng/2017_EngNats_PE_MatchSlip.jpg)
+![](https://i.ormos.uk/ab/4a/ab4ad9d20fc567928beddbb95e2323fa8a0e637a107d74e0a1a933a4528397b0.jpg)
 
 Don't judge them. It's a long weekend for the staff.
 
@@ -84,21 +84,21 @@ Don't judge them. It's a long weekend for the staff.
 
 While the Nationals was the most important event taking place this weekend, there were other events to make the whole weekend a full festival of *Magic*. For those unfortunate enough not to qualify for the main event, there was 106-player Legacy event to occupy them. And then, for those abandoned by the Gods (or God-Pharaohs, curse you, Bolas!), there was a monster 190-player Modern tournament to sink their teeth, or [Goblin Guide](https://web.archive.org/web/20170917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide)s, into.
 
-![](http://media.wizards.com/2017/events/2017nateng/2017_EngNats_PE_Modern-1.jpg)
+![](https://i.ormos.uk/29/5d/295dd63b74cbb08c55ac301869957c83d1a4f0bac4e9d94c5d63e5a12a5045d3.jpg)
 
 So monstrous it even spilled into the next room.
 
-![](http://media.wizards.com/2017/events/2017nateng/2017_EngNats_PE_Modern_OverSpill.jpg)
+![](https://i.ormos.uk/93/19/93198c629830d49c6e61f34a61db08da23a9275ce1ce97eda1cd2d4c18172295.jpg)
 
 The artist John Avon was here, and was very popular judging by the length of the queues of people eager to have cards signed by him. This was not surprising. Avon has painted some gorgeous *Magic* artwork over the years.
 
 Just look at this:
 
-![](http://media.wizards.com/2017/events/2017nateng/2017_EngNats_PE_AvonPrints.jpg)
+![](https://i.ormos.uk/15/df/15df9b19075f4e880ffce92d6b9bec6695725298fa527757a75c57b5fc3d5432.jpg)
 
 And what are those on the wall behind him?
 
-![](http://media.wizards.com/2017/events/2017nateng/2017_EngNats_PE_Avon.jpg)
+![](https://i.ormos.uk/12/6f/126f866889f01648a64c8df32ae2f371babaee3ebae5a8b52dc64367e1751250.jpg)
 
 Anyone else looking forward to that *Unstable* release coming out later this year? Those lands look so so good.
 
@@ -108,7 +108,7 @@ Of course, this is all a sideshow to the main event, the English National Champi
 
 Here's a bit of pedantry for you. The last time a Nationals tournament was run in Britain was in 2011. The winner of that one was Daniel Royde. However, the current defending champion is actually Craig Stevenson. The English, Scottish, and Welsh Nationals were amalgamated into one Great British Nationals in 2007 (Can't remember who won that one off the top of my head). The last *English* Nationals were held in 2006, which was won by Stevenson. He was here this weekend and I caught up with him to ask what it was like to be back at a Nationals tournament.
 
-![](http://media.wizards.com/2017/events/2017nateng/2017_EngNats_CraigStevenson.jpg)
+![](https://i.ormos.uk/97/72/977239c6a8cffab373111c231dd14e8451a8152bb5fdf2a4a5a27012276a79d6.jpg)
 
 "Fantastic. Having the tournament be a mix of Constructed and Booster draft brings back all the excitement of the old Nationals."
 
@@ -134,7 +134,7 @@ There is always next year.
 
 # An Experienced Top 8
 
-![](http://media.wizards.com/2017/events/2017nateng/2017_EngNats_Top8.jpg)
+![](https://i.ormos.uk/22/92/22924b089ffce0b91b42f9527852ec4d871401716e1c0f9a653fe421f01edc00.jpg)
 
 After twelve rounds only 8 players were left standing, and jokes about England's chronic underachievement on the world *Magic* stage aside, it looked a useful one. Niels Molle had already locked up a place as team captain after achieving Gold level. Dan Gardner was a champion back in 2009 and made the national team again in 2010. Peter Ward was looking for back-to-back qualification after representing England at the World *Magic* Cup last year. Quentin Martin is a name from the past. He made the quarterfinals of PT Prague 206 and also has multiple Grand Prix Top 8s under his belt.
 
@@ -146,11 +146,11 @@ And then there was Autumn Burchett. Burchett held the Constructed Master spot fo
 
 For every tournament you always hope that the most important rounds are the most memorable and the English Nationals didn't disappoint in that regard. The semifinal matches, the ones that determined the members of the national team, were both doozies.
 
-![](http://media.wizards.com/2017/events/2017nateng/2017_EngNats_SF_BurchettWard.jpg)
+![](https://i.ormos.uk/c4/71/c471e970e4daab8c83082ce464583fe307efa83a4e414815f691ea2908f58d53.jpg)
 
 In her match and in the deciding game against Peter Ward, Autumn Burchett was up against the ropes and facing down a horde of zombies. In the face of being overrun, she was able to find and play a [Chandra, Flamecaller](https://web.archive.org/web/20170917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Flamecaller) to scour the board clean. Even that wasn't enough. You can't keep a good Zombie down and Ward was able to bring back his [Relentless Dead](https://web.archive.org/web/20170917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relentless+Dead) to keep threatening Burchett's perilously low life total.
 
-![](http://media.wizards.com/2017/events/2017nateng/2017_EngNats_SF_BurchettChandra.jpg)
+![](https://i.ormos.uk/00/7b/007bd0e2b9971572751ffaedecd76109581bd2442f354e617865b442bd3e90a6.jpg)
 
 It took another topdeck, this time a [Magma Spray](https://web.archive.org/web/20170917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Spray), to remove the *Relentless* from [Relentless Dead](https://web.archive.org/web/20170917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relentless+Dead) and enable Burchett to finally take over the game with [Skysovereign, Consul Flagship](https://web.archive.org/web/20170917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skysovereign%2C+Consul+Flagship).
 
@@ -158,11 +158,11 @@ Pfeh. There was never any doubt. Red spells always come to your aid when you nee
 
 Unless your name is Quentin Martin that is.
 
-![](http://media.wizards.com/2017/events/2017nateng/2017_EngNats_SF_MartinBroxup.jpg)
+![](https://i.ormos.uk/49/71/49713d06d076f9d77c9e0ad7daf00cfde15c755428f624689e5bd8679cfc9961.jpg)
 
 Over in the other semifinal the former pro faced the opposite problem. He had Ross Broxup down to 1 life and just needed to find something, anything, to put the game – and match – away. His deck stubbornly refused to help. He had an [Abrade](https://web.archive.org/web/20170917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrade) to stay alive after a topdecked Gideon from Broxup gave a would-have-been-lethal counterattack. That bought another turn and another chance to put Broxup away. Unfortunately Martin hit another blank and had to extend the hand.
 
-![](http://media.wizards.com/2017/events/2017nateng/2017_EngNats_Final.jpg)
+![](https://i.ormos.uk/5a/e6/5ae6e8d6e6992ec55dae651961aa12d497eb26857f08e5383a908d53c8c75f6a.jpg)
 
 In contrast, the final was rather anticlimactic. Broxup mulled to four in the deciding game and, despite putting up a fight, never had the resources to prevail. He at least had the consolation of:
 
@@ -170,8 +170,8 @@ In contrast, the final was rather anticlimactic. Broxup mulled to four in the de
 
 ...is Autumn Burchett, Niels Molle, and Ross Broxup
 
-![](http://media.wizards.com/2017/events/2017nateng/2017_EngNats_ClosingBanner_Flag.jpg)
+![](https://i.ormos.uk/15/51/1551fbb5cb5a4d7ad4f91d47a3fde0bc67b8ce8f89b39465ea75e73ce56708cb.jpg)
 
 But this weekend belonged to Autumn Burchett. She took on the best England had to offer and beat them all. She is the 2017 English National Champion!
 
-![](http://media.wizards.com/2017/events/2017nateng/2017_EngNats_Champion2.jpg)
+![](https://i.ormos.uk/c2/44/c244a9a84e3ac88c4fd82c0076faebb5104d75febe62929cb05ec651bc0b431a.jpg)

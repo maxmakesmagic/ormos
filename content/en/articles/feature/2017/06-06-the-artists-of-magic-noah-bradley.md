@@ -70,7 +70,7 @@ Since the inception of the game, *Magic* art has continually enraptured fans (an
 
 It is because this love of *Magic* art so pervades throughout our community that we've decided to kick off a new series of articles profiling some of our beloved artists. We want to give all of you a little bit of a deeper look into the art and the minds that give our cards such recognizable and memorable faces. And who better to start such a series than a man with a memorable face of his own?
 
-![](http://media.wizards.com/2017/images/daily/20170606_Bradley.jpg)
+![](https://i.ormos.uk/9a/88/9a885485003929081f880fa18c7135adcfa8ea78ca17863f1a52f03d684503e3.jpg)
 
 Noah Bradley has been a contributing *Magic* artist for years, and he has spent that time as a favorite among the community ([and at least one international superstar](https://www.instagram.com/p/BB3iYexm8I-/)). So without any further fanfare, let's see what he had to say.
 
@@ -86,7 +86,7 @@ I get to work on fun assignments with great people that end up being seen and en
 
 NB: I read the assignment at least three or four times. This is because of the sheer number of times I have made sketches wildly different than what the assignment asked for. In my first sketches for [Cloudstone Curio](https://web.archive.org/web/20170606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudstone+Curio), for instance, I tried to make a 20' tall stone. Not what they wanted at all.
 
-![Cloudstone Curio](http://media.wizards.com/2017/images/daily/20170606_Curio.jpg)
+![Cloudstone Curio](https://i.ormos.uk/8b/65/8b65af2828ff57480bf2784ae07ca767edbb3cf3dc494a3884717adb69a1acb5.jpg)
 
 [Cloudstone Curio](https://web.archive.org/web/20170606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudstone+Curio) | Art by [Noah Bradley](https://web.archive.org/web/20170606000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Noah+Bradley%22%5d)
 
@@ -104,11 +104,11 @@ NB: Not too much. I try to keep the color palettes somewhat in check, of course,
 
 NB: Dawn is my personal favorite. I know it's nothing overly original, but I'm a sucker for good clouds and I think those are some of the best clouds I've ever painted.
 
-![](http://media.wizards.com/2017/images/daily/20170606_Sketch01.jpg)
+![](https://i.ormos.uk/2d/a5/2da5b95efc6292a7d66a2b5ddc6ecd4a043bf3f710d7fc3bb58621b23ab3ee75.jpg)
 
-![](http://media.wizards.com/2017/images/daily/20170606_Sketch02.jpg)
+![](https://i.ormos.uk/4c/9a/4c9a338a13a94d2029997f548e70be078e835704180ea9168263d6784853e97c.jpg)
 
-![Dawn](http://media.wizards.com/2017/images/daily/20170606_Final.jpg)
+![Dawn](https://i.ormos.uk/9e/e5/9ee5073849eaad221b45ef3c3bac81b345077460d6fc8282ba175b268e1220ea.jpg)
 
 [Dawn](https://web.archive.org/web/20170606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=426912) | Art by [Noah Bradley](https://web.archive.org/web/20170606000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Noah+Bradley%22%5d)
 
@@ -142,7 +142,7 @@ NB: I'm lame and have . . . never played a game of Commander. I know, I know.
 
 NB: Well I did, luckily enough, manage a win off of [Approach of the Second Sun](https://web.archive.org/web/20170606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Approach+of+the+Second+Sun) in this format.
 
-![Approach of the Second Sun](http://media.wizards.com/2017/images/daily/20170606_Approach.jpg)
+![Approach of the Second Sun](https://i.ormos.uk/e3/c5/e3c517fcdeaa71548d9114c19b81d9fc59bcd3329434556e69b08565584df536.jpg)
 
 [Approach of the Second Sun](https://web.archive.org/web/20170606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Approach+of+the+Second+Sun) | Art by [Noah Bradley](https://web.archive.org/web/20170606000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Noah+Bradley%22%5d)
 
@@ -152,7 +152,7 @@ In general, though, I'd feel happier forcing my own cards if they printed more L
 
 NB: Stay awesome, y'all!
 
-![Temple of Mystery](http://media.wizards.com/2017/images/daily/20170606_Temple.jpg)
+![Temple of Mystery](https://i.ormos.uk/6a/55/6a5511488780ac435c37b5393942a23ca5dd1d7634e752c5f1f139ee18c89b7c.jpg)
 
 [Temple of Mystery](https://web.archive.org/web/20170606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Mystery) | Art by [Noah Bradley](https://web.archive.org/web/20170606000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Noah+Bradley%22%5d)
 

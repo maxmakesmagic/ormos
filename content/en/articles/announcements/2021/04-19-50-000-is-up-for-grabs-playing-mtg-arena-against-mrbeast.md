@@ -92,7 +92,7 @@ This Friday, April 23, you can jump in to *MTG Arena*'s FNM at Home: Featuring M
 *   Make sure you to play your games all the way through—win or lose—to be eligible to win. (You won't know which of your opponents could be MrBeast!)
 *   If you played against MrBeast, we'll contact you through the email address your account was registered with.
 
-![social media CTA asset](https://media.wizards.com/2021/images/daily/Jsuwehf372.jpg)
+![social media CTA asset](https://i.ormos.uk/bc/6d/bc6dd7ced72c3f2cf9c9a343e58e7012c9947188d72d1000f2679aca668fe15f.jpg)
 
 And that's everything you need to do for your opportunity to win $25,000—play for free, join in the fun, and enjoy *MTG Arena* alongside MrBeast!
 

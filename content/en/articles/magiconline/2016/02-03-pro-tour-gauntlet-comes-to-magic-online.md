@@ -89,7 +89,7 @@ If you're worried you didn't learn enough about the decks during the Pro Tour, d
 
 Below are the full event details. There's also an FAQ, as we expect players will have questions about this new event type.
 
-![](http://media.wizards.com/2016/images/daily/cardart_OGW_Visions-of-Brutality.jpg)
+![](https://i.ormos.uk/82/25/8225e34d3119776eb3feff20a99e04287ff22572aa1889cf8538a2c759458b0b.jpg)
 
 [Visions of Brutality](https://web.archive.org/web/20160203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Visions+of+Brutality) | Art by [Jama Jurabaev](https://web.archive.org/web/20160203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jama+Jurabaev%22%5d)
 

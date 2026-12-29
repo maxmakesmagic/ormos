@@ -1023,7 +1023,7 @@ DAY TWO    [10](https://web.archive.org/web/20150906060947/http://magic.wizard
 
 [![Grand Prix Strasbourg 2014 Final: Pierre Dagen vs. Tamás Nagy (Draft)](http://magic.wizards.com/)Grand Prix Strasbourg 2014 Final: Pierre Dagen vs. Tamás Nagy (Draft)](#) [![Grand Prix Strasbourg 2014 Semifinals](http://magic.wizards.com/)Grand Prix Strasbourg 2014 Semifinals](#) [![Grand Prix Strasbourg 2014 Quarterfinals](http://magic.wizards.com/)Grand Prix Strasbourg 2014 Quarterfinals](#) 
 
-[![](http://media.wizards.com/2014/events/gpstr14/Twitter.jpg)](https://twitter.com/search?q=%23gpstrasbourg)
+[![](https://i.ormos.uk/b3/b3/b3b3a8d745702b4fc1a3c16d49e900ce02a6533c36ea29d4e1c0ae8978933120.jpg)](https://twitter.com/search?q=%23gpstrasbourg)
 
 ## FULL COVERAGE ARCHIVE
 

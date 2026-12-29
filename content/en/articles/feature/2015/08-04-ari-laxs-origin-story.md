@@ -73,7 +73,7 @@ At least it had, until Pro Tour *Khans of Tarkir*, where he made his Sunday appe
 
  
 
-![](http://media.wizards.com/2015/events/ptori/ari_lax_article.jpg)  
+![](https://i.ormos.uk/3c/65/3c65cd68410b61fbf293004db7f9b0bdb6d6b2e3fc396d65877262366a1eea2a.jpg)\
 *2015 World Championship Competitor Ari Lax*
 
  

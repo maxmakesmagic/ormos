@@ -78,7 +78,7 @@ But that didn't prevent [Abomination of Gudul](https://web.archive.org/web/20141
 
 It turns out that he didn't need it at all. With the biggest threat removed and the board gummed up, it was the mighty [Abomination of Gudul](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abomination+of+Gudul) that went all the way. 
 
-![](http://media.wizards.com/2014/events/gpsha14/QF-Zhang-Meng-Qiu.jpg)
+![](https://i.ormos.uk/19/8d/198d5813f4ff28b898bcd40525bf0e0604c7660b30d68a412eb2a96e6f4718a8.jpg)
 
  *Zhang equalizes the score with [Abomination of Gudul](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abomination+of+Gudul) and his powerful Delve cards.* 
 

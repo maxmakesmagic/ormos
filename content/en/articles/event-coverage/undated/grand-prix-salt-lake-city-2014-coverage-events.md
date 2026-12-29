@@ -1233,7 +1233,7 @@ DAY ONE   [1](https://web.archive.org/web/20220816072525/https://magic.wizards
 
 DAY TWO    [10](https://web.archive.org/web/20220816072525/https://magic.wizards.com/node/265341) [11](https://web.archive.org/web/20220816072525/https://magic.wizards.com/node/265361) [12](https://web.archive.org/web/20220816072525/https://magic.wizards.com/node/265376) [13](https://web.archive.org/web/20220816072525/https://magic.wizards.com/node/265406) [14](https://web.archive.org/web/20220816072525/https://magic.wizards.com/node/265436) [15](https://web.archive.org/web/20220816072525/https://magic.wizards.com/node/265451) 
 
-[![](http://media.wizards.com/2014/events/gpslc14/gpslc14_twitter.jpg)](https://twitter.com/search?q=%23gpslc)
+[![](https://i.ormos.uk/46/e7/46e71a8cbea58e7d9d00ab821746bd88e11780d7ff6cd2fd3a7a7309dba0849f.jpg)](https://twitter.com/search?q=%23gpslc)
 
 ## FULL COVERAGE ARCHIVE
 

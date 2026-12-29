@@ -82,7 +82,7 @@ But what if it didn't have to be that way?
 
 Enter: life gain.
 
-![](http://media.wizards.com/2017/images/daily/BB20170309_Life.png)
+![](https://i.ormos.uk/2c/55/2c5505864e4b6aed7764d7ffbee4da8c61dc5caa63133973dd68deb2dd2b48d6.png)
 
 There's something inherently attractive about putting your life total higher. For one, humans love to watch numbers increment—and whether it's your bank account, your level in an RPG, or your life total in *Magic*, having more of something is always nice.
 

@@ -157,7 +157,7 @@ The list of all banned and restricted cards, by format, is[here](https://web.arc
 
 * * *
 
-![](https://media.wizards.com/2019/images/daily/iyoaTNYD4T.jpg)
+![](https://i.ormos.uk/d5/ef/d5efd7b37320ee008b884889ae4cb328b148cb9dccf9275f4992d1b086078db5.jpg)
 
 [Rampaging Ferocidon](https://web.archive.org/web/20190826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampaging+Ferocidon) | Art by: [Jonathan Kuo](https://web.archive.org/web/20190826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jonathan+Kuo%22%5d)
 
@@ -169,7 +169,7 @@ Two popular new Standard decks enabled by *Core Set 2020*'s release are [Scapesh
 
 Note that [Rampaging Ferocidon](https://web.archive.org/web/20190826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampaging+Ferocidon) will be unbanned in traditional best-of-three Standard on *MTG Arena* (as of September 4), but will remain banned in best-of-one play. This is due to differences in the metagames between those play modes, with aggressive red strategies already performing well in best-of-one.
 
-![](https://media.wizards.com/2019/images/daily/xzj8Qd88T9.jpg)
+![](https://i.ormos.uk/4b/0b/4b0b478313661b447d2e2c60ef6a0620b39ae4163553f873b8f161942475dd6f.jpg)
 
 [Hogaak, Arisen Necropolis](https://web.archive.org/web/20190826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hogaak%2C+Arisen+Necropolis) | Art by: [Vincent Proce](https://web.archive.org/web/20190826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Vincent+Proce%22%5d)
 
@@ -187,7 +187,7 @@ Knowing that these changes will already shake up the metagame, we consider this 
 
 The danger in reintroducing [Stoneforge Mystic](https://web.archive.org/web/20190826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic), and the reason it's remained on the banned list up until this point, is that it's at its strongest against straightforward decks that play to the battlefield. While we think it's unlikely, there is a scenario where [Stoneforge Mystic](https://web.archive.org/web/20190826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) could come to suppress this type of gameplay, in which case we would re-examine its legality (similar to [Golgari Grave-Troll](https://web.archive.org/web/20190826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Grave-Troll)'s history in Modern). Instead, our hope is that as gameplay becomes less graveyard focused, [Stoneforge Mystic](https://web.archive.org/web/20190826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) serves as an enticing draw for decks to refocus toward the battlefield, creature combat, and card advantage.
 
-![](https://media.wizards.com/2019/images/daily/3SsQ5QEKLG.jpg)
+![](https://i.ormos.uk/7f/4a/7f4acaf49e14c21188c04fcdc70d4abed895c23aa64c8f990edc4b56b53d839d.jpg)
 
 [Karn, the Great Creator](https://web.archive.org/web/20190826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn%2C+the+Great+Creator) | Art by: [Wisnu Tan](https://web.archive.org/web/20190826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Wisnu+Tan%22%5d)
 

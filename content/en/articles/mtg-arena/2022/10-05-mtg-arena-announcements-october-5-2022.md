@@ -78,13 +78,13 @@ render_recovery: []
 ---
 # *Alchemy: Dominaria* Arrives Tomorrow!
 
-![Alchemy: Dominaria logo](https://media.wizards.com/2022/images/daily/logo_alchemy_dominaria.png)
+![Alchemy: Dominaria logo](https://i.ormos.uk/05/6b/056be3e6827d2e6a0a87a24ef924700e0578876c1485b2b70070aa6c3ac90664.png)
 
 Reinforcements are arriving in the fight for the survival of Dominaria! *Alchemy: Dominaria* charges into the fray with 30 new digital-only cards featuring mechanics that will open new strategies as you face your competition. Take a look at [the *Alchemy: Dominaria* Card Image Gallery](/en/articles/card-image-gallery/2022/10-05-alchemy-dominaria-card-image-gallery) and start planning your next deck build!
 
 # Pick Your Archetype and Prove It's the Best!
 
-![The Ultimate Showdown event October 8–10](https://media.wizards.com/2022/images/daily/ultimate_showdown_2022_768.jpg)
+![The Ultimate Showdown event October 8–10](https://i.ormos.uk/07/4d/074d3ca8430de829b1734cd95eed64fdd52d512f0cd9fd931e40613e5fda9989.jpg)
 
 The *Magic* player archetypes throwdown in *MTG Arena* to finally prove which is the best way to play! In The Ultimate Showdown event happening October 8–10, pick from four preconstructed decks representing four of the *Magic* player archetypes you'll find in the *Un-* sets: Timmy, the monster master; Johnny, the ingenious inventor; Spike, the relentless competitor; or Vorthos, the art and lore aficionado.
 
@@ -112,7 +112,7 @@ Get all the details in [the latest rebalancing article](/en/articles/mtg-arena/2
 
 # October Best-of-One Qualifier Play-In This Weekend
 
-![Qualifier Play-In event logo](https://media.wizards.com/2022/images/daily/logo_play-in_blue_768.jpg)
+![Qualifier Play-In event logo](https://i.ormos.uk/62/b8/62b8001c59c3bb1cb9f6788af0d700c441014073147ca1f5b99598c09ce723b6.jpg)
 
 Bring your Standard deck and compete in this weekend's [Best-of-One Qualifier Play-In event](https://www.magic.gg/events/qualifier-play-in). Beginning October 8 at 6 a.m. (13:00 UTC) and continuing until October 9 at 6 a.m. (13:00 UTC), enter to play for your place in the next Qualifier Weekend event happening the following weekend!
 

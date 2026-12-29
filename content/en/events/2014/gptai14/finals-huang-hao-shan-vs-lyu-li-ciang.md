@@ -58,7 +58,7 @@ Not today though.
 
 Both Huang Hao-Shan and Lyu Li Ciang have successfully maneuvered past their quarterfinal and semifinal matches to set up an all-Taiwanese finals. Both players might have already qualified for Pro Tour Honolulu, but the battle was not over for Huang.
 
-![](http://media.wizards.com/2014/events/gptai14/Finals_Lyu.jpg)
+![](https://i.ormos.uk/24/82/2482da6c91135f3536cc91a41cb3f12c9e3c0805112e27432bdf07f84ea95f01.jpg)
 
  
 
@@ -100,7 +100,7 @@ Thankfully, Lyu was able to buy another turn with [Covenant of Blood](https://we
 
 Huang laid down his 7th land. Assuming he drew his 8th, he would be able to cast and equip Haunted Platemail on the pegasus for lethal damage. Huang didn't draw a land, instead [Nimbus of the Isles](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimbus+of+the+Isles) which he summoned accompanied by yet another Spirit token.
 
-![](http://media.wizards.com/2014/events/gptai14/Finals_Winner.jpg)
+![](https://i.ormos.uk/89/5a/895a7c2d640b561f68c4aacf8b5774027cda9c158943c8d196ff5c74cee647de.jpg)
 
  
 

@@ -102,15 +102,15 @@ The October set is . . . (Drum roll, please.)
 
 ## Click here
 
-![ELD Logo](https://media.wizards.com/2019/images/daily/5JhwO1tebp.jpg)
+![ELD Logo](https://i.ormos.uk/10/f4/10f4cd2e4054a4e2174012782483c3908652f3572f1775141957ea5c9dc0377d.jpg)
 
 ***Throne of Eldraine***
 
 Think Camelot meets *Grimms' Fairy Tales*. It's a high-fantasy medieval world filled with knights and castles along with *Magic*'s take on the genre of fairy tales.
 
-![](https://media.wizards.com/2019/images/daily/c4rd4r7_No0hZZKixY.jpg)
+![](https://i.ormos.uk/b8/b3/b8b3cb2605699d83a36e080783ad577a155ae02fc1514948523f86e3d5e38ca4.jpg)
 
-![](https://media.wizards.com/2019/images/daily/c4rd4r7_uHcLlEBySX.jpg)
+![](https://i.ormos.uk/5b/59/5b59d7ad02e46c407b77b7f195359d556b604670c55b52933b8604c3dfa723d6.jpg)
 
 While I can only give you a tiny taste of the set today, I'm hoping these images capture the tone of the world as *Magic*'s twist on beloved fairy tales. The set began with a very bold vision design, and everyone has stepped up to make a truly memorable *Magic* set that I can't wait for you all to experience and play with in its entirety.
 
@@ -176,13 +176,13 @@ The other solution we found came from approaching the problem from a completely 
 
 **Draft Booster**
 
-![ELD Draft Booster](https://media.wizards.com/2019/images/daily/oKbeGz7ywC.png)
+![ELD Draft Booster](https://i.ormos.uk/ce/94/ce948321574371f91c4f139747316e76261ac6974b5a127f60f331fd92f99808.png)
 
 This is the booster you know, the one *Magic* has had for 26 years. The only change we're making to it is giving it a name. We're now referring to it as the Draft Booster. It's the booster intended for drafting. If you like *Magic* as-is and want to continue buying the same thing, you can. The card make-up for it is not changing (although, it will have the borderless planeswalkers and showcase cards).
 
 **Theme Booster**
 
-![ELD Theme Booster](https://media.wizards.com/2019/images/daily/YpyMGi8XYQ.png)
+![ELD Theme Booster](https://i.ormos.uk/07/a9/07a9be13cbed663221ce0dc36faa5be16f6083c86a20935940ed70949f5a9611.png)
 
 This is a booster aimed at players who either prioritize getting lots of cards or prefer to have more control on the kind of cards they're opening. Each Theme Booster comes with 35 cards. Also, the Theme Boosters are each focused on a theme, so the buyer has a better sense of what they're going to get. Each set can handle its Theme Boosters differently, but *Throne of Eldraine* will offer color-themed boosters in which all the cards in the booster can go into a monocolor deck of that color.
 
@@ -192,7 +192,7 @@ Theme Boosters officially premiered in *Guilds of Ravnica*, so they aren't new w
 
 **Collector Booster**
 
-![ELD Collector Booster](https://media.wizards.com/2019/images/daily/gudy4flWSL.png)
+![ELD Collector Booster](https://i.ormos.uk/24/6a/246a8d346da9e6cf55aa346b6a8638611b69a7d83a67d541c2aa223d308361ac.png)
 
 The Collector Booster is aimed at the player who values collecting the cards. Our expectation is that these Collector Boosters will range between $20 to $25 per booster, but that will depend on your region and where you shop. It's designed to be the best value if you're prioritizing collecting hard-to-find cards. You'll have more access to foil cards as well as to the various treatments I talked about above. In addition, it will also be the only booster where you can get extended-art cards. I'll go into much more detail in the third section about what you can expect in the Collector Booster.
 
@@ -281,7 +281,7 @@ Those aren't all the products that are going to be associated with *Throne of El
 
 **Planeswalker Decks**
 
-![](https://media.wizards.com/2019/images/daily/If6mNr0ZNp.png)
+![](https://i.ormos.uk/a5/81/a5814cae3ea137cbbed9e9cfe2a0d05d366fae3a0de6e57381270a89ffd2bee7.png)
 
 Number of Cards: 60 cards  
 Number of Versions: 2  
@@ -312,7 +312,7 @@ Gavin Verhey is going to talk more about Brawl as a format and why we made these
 
 **Bundle**
 
-![ELD Bundle](https://media.wizards.com/2019/images/daily/OT9OLX6H0L.png)
+![ELD Bundle](https://i.ormos.uk/f9/14/f9145fece7518e478e036ac47958fc0494447025a8b42b2707a65b558db387bc.png)
 
 Contents:
 
@@ -329,7 +329,7 @@ This is the latest version of the Bundle. This new incarnation started with *Cor
 
 **Promo Packs**
 
-![ELD Promo Pack](https://media.wizards.com/2019/images/daily/UokcU8p7Zl.png)
+![ELD Promo Pack](https://i.ormos.uk/59/3d/593d6dd54a3b7280c00e9d338f4799d5ab151a24ab5bb7203ef2e67b6b91cdbb.png)
 
 Number of Cards: 4  
 Contents:

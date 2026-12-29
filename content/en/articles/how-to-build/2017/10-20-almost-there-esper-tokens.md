@@ -308,7 +308,7 @@ So, how do we go about accomplishing those things?
 
 Number 1 is already there; I feel that, if you have your own [Negate](https://web.archive.org/web/20171020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)s and [Duress](https://web.archive.org/web/20171020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress)es, you can fight that fight.
 
-![\"Well, this is awkward. . .\"](https://media.wizards.com/2017/images/daily/HB20171020_costumes.jpg)
+![\"Well, this is awkward. . .\"](https://i.ormos.uk/7b/4e/7b4e8af7759351f5029c90fc8a3919d203ad34edc875b59c5a7ac95645149ff4.jpg)
 
 *"Well, this is awkward . . ."*
 

@@ -60,7 +60,7 @@ Both had left the final draft table with straightforward clan decks. Dagen was r
 
 After a mulligan, Dagen had to wait a bit on his fourth land but fought back valiantly against Nagy's onslaught which began with [Smoke Teller](https://web.archive.org/web/20141130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smoke+Teller) and continued with a stream of morphs. 
 
-![](http://media.wizards.com/2014/events/gpstr14/f_dagen.jpg)
+![](https://i.ormos.uk/de/ad/dead9351a3c54d9b562c771f6fa9b4029dfff1a15ac540941db80ae23d87cbac.jpg)
 
 *Pierre Dagen* 
 

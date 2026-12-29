@@ -104,7 +104,7 @@ Late-game-only decks are much more rare because decks that can't beat a quick ag
 
 If a card is too strong, it will become the pivotal card in the matchup, and whoever plays it first wins. We add answers to these types of cards to avoid this problem; in *Ixalan* specifically, we added [Duress](https://web.archive.org/web/20170929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) and [Sorcerous Spyglass](https://web.archive.org/web/20170929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorcerous+Spyglass) for precisely this reason. Every threat should have an answer, and these answers should be strong and versatile enough so that you can play them main deck. We don't want to be in a situation in which there is a card that exists that is an auto-win when you get to a certain point in the game.
 
-![Sorcerous Spyglass](https://media.wizards.com/2017/images/daily/cardart_XLN_Sorcerous-Spyglass.jpg)
+![Sorcerous Spyglass](https://i.ormos.uk/b8/be/b8be321ddc3b891a9210756b13056527978d141fd36fda76cb4792a1096702cb.jpg)
 
 [Sorcerous Spyglass](https://web.archive.org/web/20170929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorcerous+Spyglass) | Art by [Kieran Yanner](https://web.archive.org/web/20170929000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kieran+Yanner%22%5d)
 

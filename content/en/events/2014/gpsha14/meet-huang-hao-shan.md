@@ -116,7 +116,7 @@ With this stellar performance against so many of the top names in the game, he g
 
 Life has its ups and downs though, and Huang admits that has had a terrible 2013 – 2014 season. In this game, it hurts to come in second since the winner usually takes it all. He lost in the finals of WMCQ the previous year, and when he travelled to Singapore for a PTQ, he once against failed to win his final match. To make matters worse, he fell to Tomoharu Saito at Grand Prix Beijing's Super Sunday Series tournament, once again in the finals playoff. In yet another Pro Tour Qualifier for Pro Tour Valencia 2014, he lost to Cheng Tung-Yi (World *Magic* Cup 2012 Champion) in the semifinals. If he had won that one, his best friend Ryan Young was happy to scoop to him in the finals to put him back on the Pro Tour.
 
-![](http://media.wizards.com/2014/events/gpsha14/Meet-Huang-TrophyShot.jpg)
+![](https://i.ormos.uk/7b/0d/7b0d999e4ccfeb2c27ad7fc05d1e812ee3e6c6aeafc7dc64b9cabe6c3fe17161.jpg)
 
 *Grand Prix Taipei 2014 Winner, Huang Hao-Shan* 
 

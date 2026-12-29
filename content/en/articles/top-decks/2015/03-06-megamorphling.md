@@ -201,6 +201,6 @@ Megamorphling seems awesome, and I can see this popping up in a number of differ
 
 LSV
 
-![](http://media.wizards.com/2015/images/daily/cardart_KghnpwNuZu.jpg)
+![](https://i.ormos.uk/78/e6/78e620cda6197bd3469182884b4c5185ad5ba43396bc8a07c30fed0412e8ac4d.jpg)
 
 Shorecrash Elemental | Art by [Igor Kieryluk](https://web.archive.org/web/20150306000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Igor+Kieryluk%22%5D)

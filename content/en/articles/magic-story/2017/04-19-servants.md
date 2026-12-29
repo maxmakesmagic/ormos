@@ -68,7 +68,7 @@ archive_source:
   sha256: 6e1830974bbae2ac260539dc4bfed29f573ae186d7d29622a040db2dc6fe68bf
 render_recovery: []
 ---
-![](http://media.wizards.com/2017/images/daily/AKH_Sun_hkHpl.png)
+![](https://i.ormos.uk/32/b3/32b31dd7a404c1e431f59f8e08478c021fe73ebbcaca7e14da6a6021a4fd310d.png)
 
 **Previous story**: [The Writing on the Wall](/en/articles/magic-story/2017/04-12-the-writing-on-the-wall)
 
@@ -82,7 +82,7 @@ It was always nice, of course, to be in a place where the climate was temperate 
 
 She chewed a fig thoughtfully. Next to her, a white-wrapped undead servant held the plate of fruit on its head with perfect poise. Behind her, another one of these strange, servile mummies waved a large feathered fan, the source of the pleasant breeze that teased through her hair. She'd told several other mummies to wait in case she needed anything, and they knelt before her, still and sterile. She was accustomed to zombie servants, but these were unusually effective—not just meeting her needs, but anticipating them.
 
-![Liliana, Death's Majesty](http://media.wizards.com/2017/images/daily/c4rd4r7_uBd8vjGQBN.jpg)
+![Liliana, Death's Majesty](https://i.ormos.uk/c7/a6/c7a609f1c572afd7bf364c1fd7e10a90b375b26c661852bad331cae5cf631692.jpg)
 
 [Liliana, Death's Majesty](https://web.archive.org/web/20170419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%2C+Death%27s+Majesty) | Art by [Chris Rallis](https://web.archive.org/web/20170419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rallis%22%5d)
 
@@ -208,7 +208,7 @@ She shrugged.
 
 "If we knew more about it, we might have a better idea what was happening here."
 
-![Those Who Serve](http://media.wizards.com/2017/images/daily/c4rd4r7_o1T1T2Lrl7.jpg)
+![Those Who Serve](https://i.ormos.uk/67/af/67afbb4effeceb57e2cf344ba88b009eefa33e0408535cd5765e4cbe943e9b68.jpg)
 
 [Those Who Serve](https://web.archive.org/web/20170419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Those+Who+Serve) | Art by [Volkan Baga](https://web.archive.org/web/20170419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Volkan+Baga%22%5d)
 
@@ -358,7 +358,7 @@ They followed the mummies down the corridor. The carvings around them changed, d
 
 They entered a large, well-lit central chamber and saw the reality of the carvings. The place was a bustle of activity, the bodies laid out on stone slabs next to tables lined with implements and canopic jars. The smell in here was different, the stench of death mixed with the stale stink of preservatives.
 
-![Anointer Priest](http://media.wizards.com/2017/images/daily/c4rd4r7_mnjrUt6rNs.jpg)
+![Anointer Priest](https://i.ormos.uk/49/75/4975f30dc2e73e0e8b6d48a7d7b04621371258d8ae3bce709e228212d13b0367.jpg)
 
 [Anointer Priest](https://web.archive.org/web/20170419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anointer+Priest) (Embalmed) | Art by [Lake Hurwitz](https://web.archive.org/web/20170419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Lake+Hurwitz%22%5d)
 
@@ -396,7 +396,7 @@ Razaketh's hands were covered in blood, a pile of corpses at his feet. Blood ran
 
 The carving of Razaketh made Liliana uneasy. Like it was looking back at her.
 
-![Trespasser's Curse](http://media.wizards.com/2017/images/daily/c4rd4r7_HYqtCoJvax.jpg)
+![Trespasser's Curse](https://i.ormos.uk/ba/fd/bafd7896aa5ad45ab81e263b963f4785641a4fa47efeb9671c246c2e6b4b93ab.jpg)
 
 [Trespasser's Curse](https://web.archive.org/web/20170419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trespasser%27s+Curse) | Art by [David Palumbo](https://web.archive.org/web/20170419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22David+Palumbo%22%5d)
 
@@ -460,7 +460,7 @@ The mummies froze, holding them in place. Then some of them shuffled aside, part
 
 Temmet.
 
-![Temmet, Vizier of Naktamun](http://media.wizards.com/2017/images/daily/c4rd4r7_SiFpCGxJRu.jpg)
+![Temmet, Vizier of Naktamun](https://i.ormos.uk/e4/1a/e41acd81bc388adf7a38ebbff4da2ced309471f5de0750ce28f1598d81747234.jpg)
 
 [Temmet, Vizier of Naktamun](https://web.archive.org/web/20170419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temmet%2C+Vizier+of+Naktamun) | Art by [Anna Steinbauer](https://web.archive.org/web/20170419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Anna+Steinbauer%22%5d)
 

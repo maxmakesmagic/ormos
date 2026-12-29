@@ -72,11 +72,11 @@ This weekend's Regional Pro Tour Qualifiers are taking place in North America an
 
 All players who compete in a Regional Pro Tour Qualifier this weekend or next weekend will receive a [Liliana of the Veil](https://web.archive.org/web/20151030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil) promo card, along with one of these sweet deck boxes:
 
-![](http://media.wizards.com/2015/images/daily/OP20151030_rptq_deckbox.png)
+![](https://i.ormos.uk/b5/c2/b5c20fc06a1908085183377340385d5609f9875baf8b4ec62083a74fc11f50ac.png)
 
 The Top 16 finishers at all Regional Pro Tour Qualifiers will also get an event-exclusive playmat.
 
-![](http://media.wizards.com/2015/images/daily/OP20151030_RPTQ-T16-Mat.png)
+![](https://i.ormos.uk/bb/f6/bbf6d7114102a66afc35538602abc89dbc8f21ba6cab80c31edb9f74d2b89101.png)
 
 And, of course, the top finishers at Regional Pro Tour Qualifiers will get the chance to prove themselves at the Pro Tour in February. The Top 4 finishers at all Regional PTQs with 128 or fewer players get the invite, while the fifth- through eighth-place finishers get invited to the next round of Regional PTQs. If a Regional PTQ has 129 or more players, then the Top 8 finishers get an invitation and airfare to Pro Tour *Oath of the Gatewatch*.
 
@@ -88,19 +88,19 @@ Also going on this weekend are three Grand Prix: Lyon in Europe, Porto Alegre in
 
 Grand Prix Lyon is the first of the three, featuring *Battle for Zendikar* Limited in action. All players who compete in the Grand Prix Lyon main event will receive a playmat featuring the art from [Anticipate](https://web.archive.org/web/20151030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anticipate).
 
-![](http://media.wizards.com/2015/images/daily/OP20151030_GP-Lyon-Mat.png)
+![](https://i.ormos.uk/a1/fe/a1febe8e2ad8f7f77d8efaa9eed2bcd921e973139d38982bd1dfb1d0907c20ef.png)
 
 Also going on is Grand Prix Porto Alegre, bringing Modern Constructed to Latin America as the format's debut with *Battle for Zendikar*. Which cards from the new set will make their way into Modern?
 
 Players who register for the premium package to compete in the Grand Prix Porto Alegre main event will receive an event-exclusive playmat featuring the *Modern Masters (2015 Edition)* art for [Remand](https://web.archive.org/web/20151030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand).
 
-![](http://media.wizards.com/2015/images/daily/OP20151030_GP-Porto-Alegre-Mat.png)
+![](https://i.ormos.uk/f3/7e/f37e5139413ed5b20c4144aeee2ceb58244d28109b91c84413b04ce4c83a7e11.png)
 
 And finally, Grand Prix Indianapolis will feature Standard Constructed in action. What sorts of decks will rise to the top this weekend?
 
 All main event competitors at Grand Prix Indianapolis will receive an event-exclusive playmat featuring art from [Quarantine Field](https://web.archive.org/web/20151030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quarantine+Field).
 
-![](http://media.wizards.com/2015/images/daily/OP20151030_GP-Indy-Mat.png)
+![](https://i.ormos.uk/13/3e/133ee6e0549c62200b355383f0b764d1c3a6036965b88fefc68f3b680c093024.png)
 
 Can't make it to any of the Grand Prix this weekend? We'll have video coverage featuring the latest from Lyon and Indianapolis, as well as text coverage from all three shows, so check back this weekend for stories, decks, and more!
 
@@ -152,21 +152,21 @@ What can it be? Is it a trick? Is it a treat? *Is it both?!* You’ll just have 
 
 There's plenty to watch over the next couple of days.
 
-![](http://media.wizards.com/2015/images/daily/OP20151030_GP-Lyon-Black.png)
+![](https://i.ormos.uk/e4/2f/e42f6929c0afe73e75dc63f2bf70baa20c019b7ebd473119b584414491471195.png)
 
 First up is Grand Prix Lyon, featuring *Battle for Zendikar* Limited. Join Riley Knight, Raphaël Lévy, Thoralf Severin, Rich Hagon, Steven Leeming, and Tim Willoughby for two days of live video coverage on the [*Magic* Twitch Channel](http://www.twitch.tv/magic) starting Saturday at 6 a.m. PT/9 a.m. ET/1 p.m. UTC. Coverage resumes Sunday at 1 a.m. PT/4 a.m. ET/9 a.m. UTC.
 
-![](http://media.wizards.com/2015/images/daily/OP20151030_GP-Indy-Black.png)
+![](https://i.ormos.uk/f8/34/f834a468ac6fc6175e363ef13184a79dbd43a68f45c07ea02179784714dfeb76.png)
 
 Next up is Grand Prix Indianapolis, featuring Standard Constructed. Join Marshall Sutcliffe, Eric Froehlich, Randy Buehler, Rashad Miller, Matt Mendoza, and Rusty Kubis for two days of live coverage on the [*Magic*2 Twitch Channel](http://www.twitch.tv/magic2) starting Saturday at 10 a.m. PT/1 p.m. ET/5 p.m. UTC. Coverage resumes Sunday at 6 a.m. PT/9 a.m. ET/2 p.m. UTC.
 
-![](http://media.wizards.com/2015/images/daily/OP20151030_SLC_Wk2.jpg)
+![](https://i.ormos.uk/28/64/2864f477c1902cd479515936fe59321befbbf5d4e477cf987142a8e36f8e89bd.jpg)
 
 Week 1 of the Super League Championship is in the books. Lee Shi Tian and Josh Utter-Leyton emerged victorious from the first week in Group A, while Paul Cheon and Randy Buehler notched wins in Group B. Finally, in Group C, Gaby Spartz and Patrick Dickmann have started things off with wins, putting these six players in solid shape headed into Week 2.
 
 That said, it's still early, and anything can happen before group play is completed and we head into the finals of the Super League Championship, so don't miss a single episode! Join Randy Buehler and the rest of the Super League Championship crew for Week 2 of group stage matches on the [*Magic* Twitch Channel](http://www.twitch.tv/magic) at 6 p.m. PT/9 p.m. ET/2 a.m. UTC to see where things go!
 
-![](http://media.wizards.com/2014/images/daily/openSeriesBanner.png)
+![](https://i.ormos.uk/25/d4/25d4a51630162631b3d35e763644679001aaf0e5d0e56c81d907952488c3900e.png)
 
 And finally, join Cedric Phillips and Gerry Thompson for two days of live Modern action from the StarCityGames.com Open Series tournament in Dallas. Coverage begins on the [SCGLive Twitch Channel](http://www.twitch.tv/scglive) on Saturday at 8:30 a.m. PT/11:30 a.m. ET/3:30 p.m. UTC. Coverage of Day Two begins at 7 a.m. PT/10 a.m. ET/3 p.m. UTC.
 
@@ -174,7 +174,7 @@ And finally, join Cedric Phillips and Gerry Thompson for two days of live Modern
 
 Last weekend featured a Team Limited Grand Prix in China as well as a Standard Constructed Grand Prix in Canada.
 
-![](http://media.wizards.com/2015/images/daily/OP20151030_GP-Beijing-Black.png)
+![](https://i.ormos.uk/74/37/7437d2523bb20eaf90c922124bc44f22e3e77ee54e19bd0f8ebe0e7a0ab43682.png)
 
 Grand Prix Beijing featured 271 teams in China's first-ever Team Limited Grand Prix, as teams of three faced off for the trio of trophies. The Top 4 featured some of Asia's powerhouses and hometown heroes, and a North American team featuring Pro Tour Champions and some of the game's most renowned Limited minds.
 
@@ -190,7 +190,7 @@ Ultimately, it was a [Drowner of Hope](https://web.archive.org/web/2015103000000
 
 [Operation Kaji](/en/events/2015/gpbej15/operation-kaji)—Coverage reporter and Silver-level pro Chapman Sim got a chance to talk to Shuhei Nakamura and Martin Juza as they sought one goal for the weekend: get third teammate Tomohiro Kaji back onto the Pro Tour, and maybe into the Hall of Fame.
 
-![](http://media.wizards.com/2015/images/daily/OP20151030_GP-QC-Black.png)
+![](https://i.ormos.uk/f4/2b/f42bc006dbe80e7ac9e904ff4665173dd5f7836d106aa8903f1830e9ba302218.png)
 
 Meanwhile, Grand Prix Quebec City featured the first Standard Grand Prix following Pro Tour *Battle for Zendikar*. The Top 8 featured some familiar sights, along with Pascal Maynard's Four-Color Rally deck and semifinalist Jake Mondello's Red-Green Eldrazi deck, which ramped all the way up to [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20151030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger).
 

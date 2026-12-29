@@ -54,7 +54,7 @@ render_recovery: []
 ---
 With more than 3,500 players showing up to Grand Prix Washington D.C. to compete in the largest team event in *Magic’s* history, the fight for the top spot was sure to be tight. While the winning team of last year’s team event in Detroit — Sam Pardee, Matt Nass and Jacob Wilson — began the day at the top of the pile, who would emerge from Day 1 as the King of the Hill?
 
-**![](http://media.wizards.com/2016/events/gpdc16/Pardee,-Wilson-and-Nass-hoisting.jpg)**  
+**![](https://i.ormos.uk/d7/6b/d76ba62dbfb16da62077a69ab9cb2074fe29373fe605fddd402a5fd4b117322a.jpg)**\
 *Pardee and Nass “carried” Wilson to the title in Detroit. Could they do the same in D.C.?*
 
 The trio was pleased with their deck construction, turning out two good decks and a solid third option they felt gave them a chance to win every round. After a blazing run in Detroit to win the last North American team event — an event marked by a title despite a poor run that saw Wilson finish the event 1-15 — they planned on repeating in the nation’s capital. So much so, in fact, that when informed that they would begin the day in the King of the Hill seat, they were adamant they wouldn’t be leaving it all day.
@@ -69,12 +69,12 @@ After that, things turned interesting, and the title passed around. Skarren, Nez
 
 That set up a final round showdown for the Day 1 title of King of the Hill, with Folinus Kandziolka and Nowakowski squaring off against Devon O’Donnell, Dustin Taylor and Marc O’Connor at Table 1.
 
-**![](http://media.wizards.com/2016/events/gpdc16/GP_DC16_KotH1.jpg)**  
+**![](https://i.ormos.uk/cf/fe/cffea15199c676f5d73297684e562ebcd4849adb51d876a7c3bbc52662aded36.jpg)**\
 *Marc O’Connor, Dustin Taylor and teammate Devon O’Donnell squared off with Jeff Folinus, James Kandziolka and Stephen Nowakowski in the final round for the title of King of the Hill.*
 
 The round was close from the start, and the teams eventually split matches, leaving it up to the middle table of Kandziolka and Taylor to decide things. A close match that saw a double-[Oblivion Strike](https://web.archive.org/web/20160312000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Strike) turn for Kandziolka take control of the match only for Taylor to fight back by finding [Sphinx of the Final Word](https://web.archive.org/web/20160312000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx+of+the+Final+Word) off a [Blighted Cataract](https://web.archive.org/web/20160312000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Cataract) sacrifice.
 
 In this case, the Sphinx did have the final word, and with the win Taylor sent his team to 9-0 on the day, ensuring that they will enter Sunday as the King of the Hill.
 
-**![](http://media.wizards.com/2016/events/gpdc16/D1-Undefeated-2.jpg)**  
+**![](https://i.ormos.uk/66/66/666637217894b0a7dd7ac0e3aa594622f956a64ffb8fe953f14df30c3b8f35dc.jpg)**\
 *Marc O’Connor, Dustin Taylor and Devon O’Donnell were one of two teams to finish Day 1 undefeated.*

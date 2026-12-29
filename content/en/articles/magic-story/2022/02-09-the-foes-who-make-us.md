@@ -106,7 +106,7 @@ A branch cracks, and Norika realizes that Heiko has crept through the arbor. The
 
 She takes a step toward the merge, one hand outstretched. The slash quivers and widens. Something is shouldering its way through the gap. A figure twice the size of a human, wrapped in ghostly robes. A sword protrudes from its stomach, the hilt buried in its back. It has no face, only a swirl of dark vapor that reaches out toward the girls. Heiko stares, transfixed.
 
-![Unforgiving One](https://media.wizards.com/2022/images/daily/Olu0elvwcF.jpg)
+![Unforgiving One](https://i.ormos.uk/f8/2d/f82d08c7002fea1a004563f89a8737581cdfbee105a1a87d869d053d370d67b1.jpg)
 
 Unforgiving One | Art by: [Fariba Khamseh](https://web.archive.org/web/20220209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Fariba%20Khamseh%22%5D)
 
@@ -132,7 +132,7 @@ But worst of all, for a long time, Heiko couldn't bear to meet Norika's eyes. Ev
 
 So now she walks the icy streets of a strange city, without even sufficient wind-repellent tech built into her clothes. And she can only half-relish the cold, because also, she's *ravenous*.
 
-![Sokenzan, Crucible of Defiance](https://media.wizards.com/2022/images/daily/S8H545Fnr7.jpg)
+![Sokenzan, Crucible of Defiance](https://i.ormos.uk/b9/98/b9989e9af8c2e2c9ba74a2d8be5a0b9443b8ec2448bf4655232635a8ded70606.jpg)
 
 Sokenzan, Crucible of Defiance | Art by: [Lucas Staniec](https://web.archive.org/web/20220209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Lucas%20Staniec%22%5D)
 
@@ -244,7 +244,7 @@ At first, her teachers at the academy don't know what to make of this student wh
 
 Today, as the medical machines work on her updates, Norika contemplates her most recent conversation with Naomi. A week ago, her mentor summoned her to the strategy room, where a topographical map of the realm was overlaid with holograms of moving trains, flying mechs, flickering merge gates. When Norika entered, Naomi directed her attention to the south of the map. "The bandit problem in Sokenzanshi has gotten out of hand. I need you to take command there."
 
-![Naomi, Pillar of Order](https://media.wizards.com/2022/images/daily/O09PfiKlUD.jpg)
+![Naomi, Pillar of Order](https://i.ormos.uk/6d/6a/6d6aedcbff6fdea0b6321a365c272c2f57465af18ee70c8dc52b651958d735ff.jpg)
 
 Naomi, Pillar of Order | Art by: [Joshua Raphael](https://web.archive.org/web/20220209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Joshua%20Raphael%22%5D)
 
@@ -388,7 +388,7 @@ Now Norika drops her eyes. "I didn't know for certain. I had a feeling. And my f
 
 Heiko steps back. "I hear stories about you. Your ambition. The poet-warrior of the realm. Am I just another stepping stone in your rise to power?"
 
-![Norika Yamazaki, the Poet](https://media.wizards.com/2022/images/daily/0Py3GZdtnH.jpg)
+![Norika Yamazaki, the Poet](https://i.ormos.uk/91/65/91658005b549ae7ace2df516c988b95e14768ea6594edb62a08ec19ea838204a.jpg)
 
 Norika Yamazaki, the Poet | Art by: [Magali Villeneuve](https://web.archive.org/web/20220209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Magali%20Villeneuve%22%5D)
 
@@ -496,7 +496,7 @@ Norika considers this. "Not the decisions we make, not always. But I do believe 
 
 Norika watches a snowflake melt on her fingertip. She turns to Heiko, and her eyes brim with grief and love. "Even then."
 
-![Heiko Yamazaki, the General](https://media.wizards.com/2022/images/daily/wsIKMIVwxp.jpg)
+![Heiko Yamazaki, the General](https://i.ormos.uk/cd/34/cd34990f1da7149926cecea23c69161fbb98b53a3fc5e575a00a1d4626982417.jpg)
 
 Heiko Yamazaki, the General | Art by: [Magali Villeneuve](https://web.archive.org/web/20220209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Magali%20Villeneuve%22%5D)
 

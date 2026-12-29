@@ -59,7 +59,7 @@ Sim's first pack offered him little to get the pulse racing, but he settled on s
 
 The second half of the pack saw both Green and Blue dry up almost instantaneously. Sim took what he could in a [Bronze Sable](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bronze+Sable), but his other picks pushed him a little bit Red, a little bit Black, and with less focus than he'd have liked.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkl14/dr_sim.jpg)
+![](https://i.ormos.uk/1f/9c/1f9c227b4d75a3f5ec513f57a84b28ceadde811e5ac878f75a5db7dbad08b49c.jpg)
 
 *International roamer Sim cards it up.*
 

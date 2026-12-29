@@ -113,9 +113,9 @@ The first two events feature the Maestros and the Obscura back to back.
 
 Card styles:
 
-![Glamorous Outlaw card style](https://media.wizards.com/2022/images/daily/r97vs5t2wum.png)![Corpse Appraiser card style](https://media.wizards.com/2022/images/daily/27g565fbx9q.png)![Cormela, Glamour Thief](https://media.wizards.com/2022/images/daily/36psawn24sj.png)
+![Glamorous Outlaw card style](https://i.ormos.uk/d7/b5/d7b58d28adb76e860d42e14567ecd03406acc7329320a972a7e1064a202f9b4f.png)![Corpse Appraiser card style](https://i.ormos.uk/12/4e/124e4e3f52f1968d33c7ded951f66f82870dc1326f9042f11c90c790d756c70d.png)![Cormela, Glamour Thief](https://i.ormos.uk/7a/09/7a0964678dcad2698901dbe1f61146d64e60ea71cf84f52b7f2e4dbf85e9d2f7.png)
 
-![Hostile Takeover card style](https://media.wizards.com/2022/images/daily/tdsrf5v3ezn.png)![Maestros Ascendancy card style](https://media.wizards.com/2022/images/daily/b76y83fphar.png)
+![Hostile Takeover card style](https://i.ormos.uk/95/12/95123da9d5d7828df0729b9a30914da1171796913d75a518d61c5b1fd3bec5b8.png)![Maestros Ascendancy card style](https://i.ormos.uk/11/82/1182b4fffe1e4853ee55c95c957e502a8b16234b362cb65501155b224ffe579d.png)
 
 **Rise of the Obscura: May 15–18**
 
@@ -123,9 +123,9 @@ Card styles:
 
 Card styles:
 
-![Shattered Seraph card style](https://media.wizards.com/2022/images/daily/g9797pa9vsh.png)![Nimble Larcenist card style](https://media.wizards.com/2022/images/daily/972dydv84bk.png)![Queza, Augur of Agonies](https://media.wizards.com/2022/images/daily/242bp5cafkv.png)
+![Shattered Seraph card style](https://i.ormos.uk/3d/59/3d59e59318506ccb666c2212e585b58a855526f3935a89186fdff625bd9faf03.png)![Nimble Larcenist card style](https://i.ormos.uk/2d/8a/2d8ad4400879cb0efac5b6b000b66d8e42b39f1cb7de782994729edf15651894.png)![Queza, Augur of Agonies](https://i.ormos.uk/a9/c1/a9c1d584b9e9f0eca3bb3bb9edfb504f7e7cbd1f4ce2c98489a35a2ad2f44752.png)
 
-![Void Rend card style](https://media.wizards.com/2022/images/daily/c4camx3w3bp.png)![Obscura Ascendancy card style](https://media.wizards.com/2022/images/daily/sjqg4g7cw7k.png)
+![Void Rend card style](https://i.ormos.uk/44/9f/449f8c92bb7f729236d7bfea3a14a1304af74ab6bd7357d8f160bef265347343.png)![Obscura Ascendancy card style](https://i.ormos.uk/52/fd/52fd6c82a6da98b38cd304af7726c16b1cb072ee164a21fa22546d8f4bdb440d.png)
 
 Find complete [details on the Rise of the Families Festival events page](https://web.archive.org/web/20220427000000/https://magic.wizards.com/mtga-snc-rise-of-the-families)!
 

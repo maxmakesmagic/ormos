@@ -71,7 +71,7 @@ Jensen's first play of the game, [Deepwater Hypnotist](https://web.archive.org/w
 
 The Enlightenment then came down again, this time on the Hippocamp, but the gold artifact Holiday got from [Gild](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gild) allowed him to stonewall the attacking Hippocamp with his [Blood-Toll Harpy](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood-Toll+Harpy) courtesy of [Coordinated Assault](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coordinated+Assault). A [Disciple of Phenax](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+Phenax) on the next turn then gave Holiday his pick from Jensen's four card hand: [Ordeal of Heliod](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Heliod), Calvary Pegasus, [Lagonna-Band Elder](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lagonna-Band+Elder), and [Retraction Helix](https://web.archive.org/web/20140525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retraction+Helix). The Helix hit the graveyard, and attacks dropped Jensen to 11. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpatl14/r10_holiday.jpg)
+![](https://i.ormos.uk/4c/2d/4c2d8a73a0987f64d1532cce4e5061e44c967ffc6c582a974ba77cb75fcacbe0.jpg)
 
 *Nathan Holiday* 
 

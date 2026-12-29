@@ -82,7 +82,7 @@ render_recovery: []
 
 "It's the quietest section of the city we've seen so far," Vivien admitted.
 
-![](https://media.wizards.com/2022/images/daily/w4qRdOmJJ4.jpg)
+![](https://i.ormos.uk/af/db/afdb716b9801813b9bd2cb5edefdb69feb709b928c5d6307651072e5ac130d9c.jpg)
 
 Art by: [Adam Paquette](https://web.archive.org/web/20220405000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Adam%20Paquette%22%5D)
 
@@ -226,7 +226,7 @@ The door opened before Jinnie could say anything more, revealing a cephalid woma
 
 "Kamiz," Jinnie said with relief. "How is Jetmir?"
 
-![](https://media.wizards.com/2022/images/daily/GZQPghUJkV.jpg)
+![](https://i.ormos.uk/be/ba/beba9f498057fecdb3c00f8c0938fbbc0d3828ec304e1399ed440f2759c14541.jpg)
 
 Art by: [Chris Rallis](https://web.archive.org/web/20220405000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rallis%22%5D)
 
@@ -322,7 +322,7 @@ Led by Kamiz, they escaped into a back alley, Riveteers and Maestros charging af
 
 "Park Heights. The main Obscura stronghold, the Cloud Spire. If it's not safe there, we won't be safe anywhere."
 
-![](https://media.wizards.com/2022/images/daily/nnw27sduwE.jpg)
+![](https://i.ormos.uk/d0/33/d033c47c4d79c26483eacb863838cb911a60948383efd9d11f17b16fa3919303.jpg)
 
 Art by: [Sam White](https://web.archive.org/web/20220405000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Sam%20White%22%5D)
 
@@ -362,7 +362,7 @@ This had all been a setup. The Obscura were as compromised as everyone else was.
 
 Giada complied.
 
-![](https://media.wizards.com/2022/images/daily/jRo65nUwb1.jpg)
+![](https://i.ormos.uk/64/d9/64d95c176c524bcbe823627961fdfc71d8ef47b7171ff54d8eed0b178fb28e06.jpg)
 
 Art by: [Ekaterina Burmak](https://web.archive.org/web/20220405000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Ekaterina%20Burmak%22%5D)
 
@@ -388,7 +388,7 @@ It was warmth and goodness. It was fulfilling yet longing. It was. . .
 
 "My family. I'm home," Giada said reverently, as if struck with unexpected clarity.
 
-![](https://media.wizards.com/2022/images/daily/IH9wHKlg3D.jpg)
+![](https://i.ormos.uk/7e/9b/7e9bdc3d17e0fbf7fa3109a68c2bf7a9fdca0c3d411d7378474f8d5341808637.jpg)
 
 Art by: [Eric Deschamps](https://web.archive.org/web/20220405000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Eric%20Deschamps%22%5D)
 
@@ -412,7 +412,7 @@ Ob Nixilis smashed his fist straight through the face of the ghostly wolf. It di
 
 "Run," Ob Nixilis growled as Vivien passed. His voice was sandpaper and fire. "Play with my agents until I'm ready to torment you." He kept his focus solely on Elspeth and Giada, wearing a cruel smile. Self-satisfied. As though everything was kindling for him to burn. "You thought you could best me? I'll show you what happens to people who dare contradict me—who even think of getting in the way of my power. Once the Font is in my possession, I'll end you both, one at a time, *slowly*."
 
-![](https://media.wizards.com/2022/images/daily/1bIjPjen5E.jpg)
+![](https://i.ormos.uk/70/cf/70cf2b97012db577bfc8676f0243dd005d263aa2ac5e9f04795a44fb98ff8ae8.jpg)
 
 Art by: [Slawomir Maniak](https://web.archive.org/web/20220405000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Slawomir%20Maniak%22%5D)
 
@@ -444,7 +444,7 @@ Giada's focus remained solely on Elspeth. "Thank you, for everything. I found my
 
 Light filled the room. It shot out in every direction from Giada's body, the force of the blast strong enough to throw Ob Nixilis away. Elspeth, however, was unaffected. She looked on in awe as Giada was transformed into the radiant magic of Halo.
 
-![](https://media.wizards.com/2022/images/daily/jAAfXJ13yL.jpg)
+![](https://i.ormos.uk/1c/4d/1c4ddd998ea025869fd68e582ed19fef9a4808ea134f1aa789b5854b89841b3b.jpg)
 
 Art by: [Eric Deschamps](https://web.archive.org/web/20220405000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Eric%20Deschamps%22%5D)
 
@@ -472,7 +472,7 @@ The Halo seeped into the blade, running up tracks in the fuller. From middle to 
 
 Elspeth would defend New Capenna.
 
-![](https://media.wizards.com/2022/images/daily/Bwgsd77Twe.jpg)
+![](https://i.ormos.uk/e0/1d/e01dbe9c20b31d550149942780b0fcb6b7ddeaac17f9378523e51acf8d4476ab.jpg)
 
 Art by: [Volkan Baga](https://web.archive.org/web/20220405000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Volkan%20Baga%22%5D)
 

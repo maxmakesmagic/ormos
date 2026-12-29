@@ -54,7 +54,7 @@ render_recovery: []
 ---
 This weekend's tournament in Atlantic City marks the first Limited Grand Prix since *Dragons of Tarkir* came roaring into the format. Now that that the pros have had a few more weeks to explore how things have changed on Tarkir, they've been able to adjust their pick orders and color preferences in the wake of their intensive Pro Tour testing. I sat down with three of the top pros that were making a deep run into Day 2 to get their perspective on the Draft environment.
 
-![](http://media.wizards.com/2015/events/gpatc15/gpatc15_dd-cuneo.jpg)  
+![](https://i.ormos.uk/4c/46/4c46f161bc776ec821feccc1c70754ead1bff2bc9fc2a75e985ac209b272508f.jpg)\
 *Andrew Cuneo said Blue-Red control was the deck to aim for, and often went under-drafted.*
 
 After an undefeated Saturday, No. 19 Andrew Cuneo stood at 11-1 following the conclusion of the first draft here on Day 2. While he ended up with a White-Green deck, his preferred archetype is Blue-Red Control, he said. “It's almost always open, and it's very good since you tend to get a bunch of rares late.” Cards like [Volcanic Vision](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Vision) and, especially, [Living Lore](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Lore), aren't especially popular in other builds, but can be potent weapons in Blue-Red, he said. Lower rarity cards such as [Seismic Rupture](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seismic+Rupture) are also of first-pick quality for the deck, and most other archetypes don't place a high value on it, he said.
@@ -71,7 +71,7 @@ When moving into Red-Green players should look to prioritize the large and feroc
 
 What combinations should players look to avoid? For Cuneo, the answer was Blue-Green. He, too, pointed to the weakness of green in *Fate Reforged* as a reason to avoid that particular archetype. Turtenwald was similarly down on green, naming Black-Green as his least favorite color pair. “While [Epic Confrontation](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Epic+Confrontation) is great, all the cards after that are roughly equal and they're all on the level of about the fourth-best common in the other colors,” he said.
 
-![](http://media.wizards.com/2015/events/gpatc15/gpatc15_dd-turtenwald.jpg)  
+![](https://i.ormos.uk/4b/01/4b016bb29138de824f2a26377d9c5a08d9297dda0db0b1ea42f072e129435af5.jpg)\
 *Green is the weakest color in the format, according to Owen Turtenwald, and Black-Green in particular is to be avoided.*
 
 “You can draft almost any color combination—it isn't a very polarized format,” said Scott-Vargas. “Since the Pro Tour, it's not as much been about ranking the color combinations as figuring out exactly how good each card is.” Still, he said he does not particularly care for Red-White, though he added that other players differ and like that combination, which offers incentives such as [War Flare](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=War+Flare) at common in the third pack.
@@ -80,7 +80,7 @@ What cards have been undervalued, or gone up in the pros' estimation since their
 
 Turtenwald named [Tormenting Voice](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormenting+Voice) and [Gurmag Angler](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gurmag+Angler) as cards that occasionally went later than they should. The black common especially, while it may not be undervalued exactly, has gotten stronger since *Dragons of Tarkir* joined *Fate Reforged*, he said. With fewer delve spells in the format now, the Zombie Fish has less competition for the graveyard food that enables it to come down on the cheap.
 
-![](http://media.wizards.com/2015/events/gpatc15/gparc15_qq-lsv.jpg)  
+![](https://i.ormos.uk/91/2e/912e531e53b2353f7d9ca89e8f6e65020beca552a7801ca649cff99dc00ba1c8.jpg)\
 *Luis Scott-Vargas named [Coat with Venom](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coat+with+Venom) as the card that had most improved in his eyes since Brussels.*
 
 [Coat with Venom](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coat+with+Venom) is the card that has gone up the most in Scott-Vargas's estimation since the Pro Tour. “It's just so efficient: for a single mana it will trade for something worth much more than that,” he said. “It's also really good against [Hunt the Weak](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunt+the+Weak) and [Epic Confrontation](https://web.archive.org/web/20150510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Epic+Confrontation).”

@@ -73,7 +73,7 @@ render_recovery: []
 ---
 The dragons of Kamigawa are some of the most powerful and enduring kami around. However, not even they are free from pain and death.
 
-![The Dragon-Kami Reborn](https://media.wizards.com/2022/images/daily/Nyh237sdyw.jpg)
+![The Dragon-Kami Reborn](https://i.ormos.uk/7a/fb/7afbbc6d6b3ff9817519ad1e442f7bcbf8fe9f57730fc417f8dd2ee23dc495f8.jpg)
 
 The Dragon-Kami Reborn | Art by: [Alix Branwyn](https://web.archive.org/web/20220117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Alix%20Branwyn%22%5D)
 

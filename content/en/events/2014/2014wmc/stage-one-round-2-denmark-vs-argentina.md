@@ -60,7 +60,7 @@ Denmark entered the day at 4-3, having just squeaked into Day Two. But a first-r
 
 In the first seat sat Argentina's Matias Bollati, ready to face Denmark's Martin Müller. Ariel Nagy would take on Thomas Enevoldsen in Seat B and the final match was Mariano Cartechini against Simon Nielsen.
 
-![](http://media.wizards.com/2014/events/2014WMC/r9_argentina_denmark.jpg)
+![](https://i.ormos.uk/11/0e/110efa23d79955b1c6691b7ccf21d9386174e822bbf32ee7b3c10f09f50fdae1.jpg)
 
 *Round 9 had Argentina with their backs against the wall, needing a win to stave elimination. Denmark, with a win, would lock themselves into the second stage of team pool play.* 
 
@@ -74,7 +74,7 @@ That is, until Nielsen combined it with [Kill Shot](https://web.archive.org/web/
 
 Down the table, Müller's [Trail of Mystery](https://web.archive.org/web/20141206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trail+of+Mystery)/[Secret Plans](https://web.archive.org/web/20141206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Secret+Plans) deck was doing exactly what it does once it get set up—namely, draw a ton of cards—and he took the first game over Bollati while Enevoldsen matched their efforts against Nagy and put Denmark in a commanding position after one game.
 
-![](http://media.wizards.com/2014/events/2014WMC/r9_denmark.jpg)
+![](https://i.ormos.uk/2f/d7/2fd76ad900ee67b0ad7df96813605986b74589cdc7130667f0c8cbb11ed9578a.jpg)
 
 *Denmark's Martin Müller, occupying Seat A, put his team in a commanding position.* 
 
@@ -84,7 +84,7 @@ Both players traded creatures, attacks and removal spells over the next few turn
 
 Unfortunately, it was forced to sit back on defense after a [Debilitating Injury](https://web.archive.org/web/20141206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Debilitating+Injury) removed Cartechini's only other blocker. When the top of his deck yielded nothing and Nielsen's turned up an [Ainok Bond-Kin](https://web.archive.org/web/20141206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ainok+Bond-Kin), the Dane took the match and attention shifted to Seat B, where Ariel Nagy and Thomas Enevoldsen were drawing to the conclusion of an epic game.
 
-![](http://media.wizards.com/2014/events/2014WMC/r9_argentina.jpg)
+![](https://i.ormos.uk/e0/d0/e0d065252e7a30c00a9237f5a2b39e6145a71f6ae74d6b43ba14160205e7bde5.jpg)
 
 *The match between Argentina's Mariano Cartechini and Denmark's Simon Nielsen went to a third game.* 
 

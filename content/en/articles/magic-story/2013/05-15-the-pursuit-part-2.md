@@ -86,7 +86,7 @@ render_recovery:
 
 The words hung for a moment in the stale air of the damp sewer chamber.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur247_swamp.jpg)  
+![](https://i.ormos.uk/54/ea/54ea5944f09d1e9301d841a3a8edd1184d3d30e3b405d7f0f92419071191b4b9.jpg)
 
 Madarrak knelt opposite the mizzium suit he had uncovered in the muck. His vedalken attendant, Castan, peered over his shoulder into the depths of suit's spherical bell helmet from which the unsettling phrase came. She was staring into the fiery eyes of a glowing human visage that returned her stare from behind the thick glass of the suit's viewing lens.
 
@@ -134,7 +134,7 @@ Madarrak waved her over. "We recover the device."
 
 Madarrak looked. At the other end of the chamber, partially cloaked in shadow, stood a figure staring back at them. The person stepped forward. Its legs were not the legs of person, but those of an insect. Then two more legs. From the waist up, it was humanoid, but protected by a carapace. It wielded a formidable axe.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur247_kraulwarrior.jpg)  
+![](https://i.ormos.uk/6e/fa/6efa8b49584906a33e36c06acfa49cf57550d2799a0fc5355ba81ef33ca7bd05.jpg)
 
 "We are damned!" said the voice in the helmet.
 
@@ -146,7 +146,7 @@ A bluish, crackling energy formed around Castan's hands. "Mentor?" she asked.
 
 Castan raised her hands and bolts of electricity arced around her. She let them fly at the attackers. The bolts found their targets, connecting with exoskeletons in three distinct pops. The creatures each tumbled to the ground mid-stride as three lifeless husks. Castan's mouth hung open, and she stood there for a moment, stunned by her own display of destructive power.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur247_scatterarc.jpg)  
+![](https://i.ormos.uk/ae/4e/ae4eb52e4c09cad541cdbb6a8c4d1d630ddd6b612b1f97dbbf01dbc172bf3d79.jpg)
 
 Madarrak struggled with the canister, "Quickly now, assist me." Castan came to his aid, and together they worked it free.
 
@@ -158,7 +158,7 @@ Madarrak strapped the canister to his back, and for a moment he was lost in his 
 
 There was movement up there. Before Madarrak could process the thought, it was on him. The Izzet mage suddenly found himself pinned against the ground, grappling with a figure that was human in shape, but massive and grotesque.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur247_forcedadaptation.jpg)  
+![](https://i.ormos.uk/68/2a/682a073f8672f4ec8cb326b71315813d8f470212d43e2172586ce5f240822aed.jpg)
 
 Castan moved to help her mentor, but her path was blocked as dozens of kraul warriors poured into the chamber. She was surrounded. And she did not hold back. The darkness gave way to the harsh light of crackling energy that branched from the attendant's hands.
 
@@ -168,7 +168,7 @@ Madarrak struggled to free his hands to cast something, anything. The bulk of th
 
 "Johrum!" Madarrak heard the familiar voice, and from the corner of his eye, he saw fire streak across his field of vision. It slammed into the mutant, knocking him off the old man. The fire had taken the vague shape of a man, swirling around the mutant.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur247_turn.jpg)  
+![](https://i.ormos.uk/0c/82/0c826e4319ae73b01d5db84c707ad588ec296eca180e1f9681e397ba0879ad54.jpg)
 
 Without missing a beat, Madarrak raised his hands to his face. He felt the mucus, which had reached his nostrils and the corner of his mouth. He let electricity flow from his fingers. Upon contact, the mucus curled up and fell away.
 
@@ -180,7 +180,7 @@ The Cyclops remained motionless.
 
 Madarrak shook Yzaak's arm, and beneath his hand, the Yzaak's gauntlet gave, crumbling in on itself in a cloud of red-brown dust. He leapt back in horror and brought his lamp up to illuminate the scene. The light that washed over the scene revealed the Cyclops to be in a state of decomposition. The mizzium augmentations had corroded. Where flesh was exposed, putrefaction had begun, and fungal growths had sprouted.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur247_abruptdecay.jpg)  
+![](https://i.ormos.uk/d0/c8/d0c88f7de5a6d5dfd91c773fe0be83066bfa6c20aa8e26a777ec4012ab68989d.jpg)
 
 He backed away and collapsed to his knees, fighting back the urge to scream, or vomit. The Golgari had condemned this place, and he recalled the eyes in the darkness. They were not rot farmers, but watchers. Sentries. Slowly, Madarrak raised the lamp to the darkness beyond the passageway.
 
@@ -192,7 +192,7 @@ He scrambled to get the device off his back. A shuffling was audible from the da
 
 A cloud of dust swirled around him, and in an instant, he was gone.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur247_teleportal.jpg)  
+![](https://i.ormos.uk/5d/08/5d081ebe1b4f4a83c88965ef0bcd51200c659f21652696f6dea411cbcaa5c158.jpg)
 
 Before the dust settled, Madarrak was bombarded by the familiar crackling of energy, hissing of steam, and clanks of metal on mizzium. He wasn't certain of his precise location, but as the last whiff of the sewer dissipated, he was at least certain that he had returned to Nivix, the guild tower of the Izzet League. There wasn't a moment to lose. Erno's device worked, and he must report that to Niv-Mizzet at once.
 
@@ -220,13 +220,13 @@ He climbed into the pilot's seat atop the construct's shoulders. He turned knobs
 
 He prepared to crank the final lever, when he felt something splash against the back of his hand. Another drip, this one falling upon an array of gauges. As it slid down the glass, he saw it to a blue-green viscous material. The old man's face went white, and he looked up, hiding behind a raised arm. Nothing. His eyes frantically panned across the ceiling of his lab. Still nothing. Horror swept over him, and he brought a shaky hand to his nose. When he pulled it away and looked down at it, his horror was confirmed.
 
-![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_Top.jpg)![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_leftOfButton.jpg)[![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_Button_Static.jpg)](https://web.archive.org/web/20130515000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/league-facts)![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_RightOfButton.jpg)[![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_LeagueNow_Bottom_Static.jpg)](https://web.archive.org/web/20130515000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo)
+![](https://i.ormos.uk/78/1c/781c219798c08c119b3aaf4b9fca5b84a3d7abf7fd455b68b4dde4da001ae6f3.jpg)![](https://i.ormos.uk/d1/ce/d1ce7ee13ef3bd9a437833c34347fa91539220743ecee526abcf01b480efcc7b.jpg)[![](https://i.ormos.uk/d6/bb/d6bb76c3b333a6699d01ee837cc1b84e06ead8f954c0ca40bfaa1e38ace8872c.jpg)](https://web.archive.org/web/20130515000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/league-facts)![](https://i.ormos.uk/ee/ef/eeef61bf1067dec30d237aef269a3db3f5f678160d6031b6835c82070a0c4bf9.jpg)[![](https://i.ormos.uk/9b/9a/9b9af3329b10bced27fe25cb511972f0136f04290fb44a941ffcd3562c34d622.jpg)](https://web.archive.org/web/20130515000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/dragonsmaze/productinfo)
 
   
   
 
   
-![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](https://i.ormos.uk/ab/40/ab400592d278d807794078b05168bc55bfeff9fe74a080eb8e83d33e2e0a6bc5.jpg)
+![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg)![](https://i.ormos.uk/ab/40/ab400592d278d807794078b05168bc55bfeff9fe74a080eb8e83d33e2e0a6bc5.jpg)
 
 ![Ari Levitch](https://i.ormos.uk/b7/9f/b79fff56ad08c81d1a6692d45e69a116ea6d66bfecaf0bb407344fb88610d294.jpg)**Ari Levitch**  
 [Email Ari](https://web.archive.org/web/20130515000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Ari%20Levitchamp;amp;headline=%5BThe%20Pursuit%E2%80%94part%202%5D "Click to send email to the author.")  

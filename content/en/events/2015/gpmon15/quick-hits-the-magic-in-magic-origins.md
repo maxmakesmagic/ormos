@@ -54,7 +54,7 @@ render_recovery: []
 ---
 While this is the end of *Dragons of Tarkir*’s turn in the spotlight, *Magic Origins* is ready to take over. With its card image gallery filled to the brim just before Grand Prix Montreal, several players have already turned their thoughts forward to what’s coming soon.
 
-![](http://media.wizards.com/2015/events/gpmon15/gpmon15_qh_hayne-sigrist.jpg)  
+![](https://i.ormos.uk/8a/f5/8af55e653b6cf503e91161148178bbf4cd8aaaf13fb428b497d539e0bdaeabb7.jpg)\
 *Alexander Hayne and Mike Sigrist*
 
 “I’m excited for the new [Siege-Gang Commander](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander), Chandra’s parents,” No. 17-ranked Alexander Hayne said, referring to Pia and Kiran Nalaar. Mike Sigrist, staring Hayne down on the right above, had a different tack in mind: “Erebos’s Titan.”
@@ -62,12 +62,12 @@ While this is the end of *Dragons of Tarkir*’s turn in the spotlight, *Magic O
 ![](http://media.wizards.com/2015/origins_askdf9aj2399v/en_agXuQWdNoH.png)![](http://media.wizards.com/2015/origins_askdf9aj2399v/en_ZFYxrThEf5.png)  
 *Pia and Kiran Nalaar/Erebos's Titan*
 
-![](http://media.wizards.com/2015/events/gpmon15/gpmon15_qh_lax.jpg)  
+![](https://i.ormos.uk/a7/50/a750e7fb65dc30c60f6aa13502da7c3b8739cf9a0fda3550e9f12415eee70f2b.jpg)\
 *Ari Lax*
 
 “There are too many cards,” No 7-ranked and Pro Tour *Khans of Tarkir* champion Ari Lax said, with a grin on his face. “There are literally twenty cards I’m excited for. Each of them do something interesting.”
 
-![](http://media.wizards.com/2015/events/gpmon15/gpmon15_qh_egashira.jpg)  
+![](https://i.ormos.uk/c8/8e/c88e987be665f980c8aec76b9ac09763d602122981e1c6f38b682462b5271e88.jpg)\
 *Kenji Egashira*
 
 Kenji Egashira, better known to say hello of friends as *Magic Online* streamer Numot the Nummy, knew exactly what we wanted to see first. “The 6/6 with renowned 6,” he said, meaning the biggest of the baddies coming in *Origins*: Outland Colossus.

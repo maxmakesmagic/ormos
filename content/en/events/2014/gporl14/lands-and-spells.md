@@ -73,7 +73,7 @@ You might have imagined by now that Lax is playing five colors, and you'd be rig
 
 On the play, Lax opened on Forest, [Jungle Hollow](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jungle+Hollow), and Plains. He remained at his three core colors on turn four, tapping out for [Longshot Squad](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Longshot+Squad). He didn't add blue until turn seven via [Dismal Backwater](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismal+Backwater), but by then he'd already sent [Butcher of the Horde](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+the+Horde) to an early grave with [Smite the Monstrous](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smite+the+Monstrous), and was piling on the pressure. He also had removal for [Woolly Loxodon](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woolly+Loxodon), and didn't let Ascalon back into the game. It was classic foot-to-the-throat-stuff, forcing game three.
 
-![](http://media.wizards.com/2014/events/gporl14/Jason%20Ascalon.JPG)
+![](https://i.ormos.uk/fb/99/fb99588969a0100cd42f5ca133ee18bda68d63021e60d8b635833b6358e4ad46.jpg)
 
  
 

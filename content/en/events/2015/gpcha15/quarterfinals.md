@@ -70,7 +70,7 @@ It took three [Ezuri, Renegade Leader](https://web.archive.org/web/2015061400000
 
 **Samuel Pardee (Blue-Red Twin) vs. Wesley See (Blue-Red Twin)**
 
-**![](http://media.wizards.com/2015/events/gpcha15/qf_Pardee-EDITED.jpg)**  
+**![](https://i.ormos.uk/7e/6f/7e6fc350c5d4ddd62bf9aae061f5dd2546fbf61aa17cc1dfc895df16bfd0a8f0.jpg)**\
 *Samuel Pardee looks over his opening hand shortly before playing a [Vendilion Clique](https://web.archive.org/web/20150614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique) that would put him into the early lead.*
 
 Both Pardee and See played the weekend’s most prominent combo deck in [Splinter Twin](https://web.archive.org/web/20150614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin), and both cruised through Day 2 before meeting on a collision course in the quarterfinals.
@@ -83,7 +83,7 @@ Game 2 went the same way, with Pardee applying pressure early before See resolve
 
 In the fastest-paced match of the quarterfinals, Wagoner got out of the gates early with [Signal Pest](https://web.archive.org/web/20150614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest) and [Arcbound Ravager](https://web.archive.org/web/20150614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager). A pair of [Birds of Paradise](https://web.archive.org/web/20150614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) allowed Bosley to ramp into [Chord of Calling](https://web.archive.org/web/20150614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling) for [Linvala, Keeper of Silence](https://web.archive.org/web/20150614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Linvala%2C+Keeper+of+Silence). The Angel was a great answer for the Ravager, but double [Galvanic Blast](https://web.archive.org/web/20150614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast) sent Game 1 into Wagoner’s favor anyway.
 
-**![](http://media.wizards.com/2015/events/gpcha15/qf_Wagoner-EDITED.jpg)**  
+**![](https://i.ormos.uk/4e/04/4e04eb9b49360436369cdb4f771d75767f1ef885342d73d76bf747e5b23622da.jpg)**\
 *Andrew Wagoner examines his opponent’s cards, creatures that couldn’t stand up to the Robot army.*
 
 Bosley fought back in Game 2, with Kataki, War’s Wage constraining Wagoner’s mana enough to take the game and send the pair into the decider.

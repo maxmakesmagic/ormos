@@ -38,7 +38,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-![](http://media.wizards.com/2018/events/teamseries/TowerGames_Team.jpg)
+![](https://i.ormos.uk/54/a4/54a41c651f8f032eb5e0593ca2f96c87521471e095d20327bf60a7d57d7231cd.jpg)
 
 Headlined by GP Vegas 2015 Champion Scott Markeson, Tower Games features three folks who have competed at the Pro Tour level alongside three Pro Tour newcomers making their debut at Pro Tour *Ixalan*.
 

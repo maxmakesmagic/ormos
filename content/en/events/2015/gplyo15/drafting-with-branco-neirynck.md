@@ -61,7 +61,7 @@ render_recovery:
 ---
 Branco Neirynck, who would lead the Belgian team at the 2015 World *Magic* Cup, had already made the Top 8 at two Grand Prix events this year (in Copenhagen and Utrecht). Now he was looking to add a third. At the start of the second draft of the day, he was sitting at an 11-1 record, which meant that he was likely to make it to the Top 8 if he drafted a deck that would be able to win at least two of his next three matches.
 
-![](http://media.wizards.com/2015/events/gplyo15/LYO_draft_neirynck1.jpg)  
+![](https://i.ormos.uk/cf/ab/cfabb8f58a5373b494cfbf70b679326392f9e963193bdc04ea9d97d7ec001b78.jpg)\
 *Branco Neirynck* 
 
 # Pack 1
@@ -82,7 +82,7 @@ His third pick was a tough one. "I was still not 100% sure I would go red," Neir
 
 A fourth-pick [Kozilek's Sentinel](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Sentinel) allowed him to commit to red, and then he was presented with a loaded booster. "[Herald of Kozilek](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herald+of+Kozilek), [Nettle Drone](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettle+Drone), and [Benthic Infiltrator](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Benthic+Infiltrator) would all be good for my deck. I took [Herald of Kozilek](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herald+of+Kozilek), which I like especially if it can ramp into cards like [Ruin Processor](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruin+Processor), but in the end I think my deck would have been better with [Nettle Drone](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettle+Drone) instead. This was the only choice from my draft that I regret in hindsight."
 
-![](http://media.wizards.com/2015/events/gplyo15/LYO_draft_neirynck2.jpg)
+![](https://i.ormos.uk/29/04/29048e926471b8c4aae2289cacb68c52d23136fee1cbb08f3cc1f9e346a60e4d.jpg)
 
 While that booster could have been an indication that blue-red was wide open, it was not to be—he only got a [Vestige of Emrakul](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vestige+of+Emrakul) and a bunch of filler cards from the rest of the pack.
 

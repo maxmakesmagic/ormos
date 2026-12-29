@@ -81,7 +81,7 @@ render_recovery:
 
 ## *Modern Horizons 3* Streamer Event June 5
 
-![Artwork of Tamiyo floating through a window with scrolls unspooling and floating around her, with the text: Modern Horizons 3 Streamer Event starting June 5 at 6 a.m. PT on Twitch and YouTube](https://media.wizards.com/2024/images/daily/splash_mh3_streamer_event.webp) 
+![Artwork of Tamiyo floating through a window with scrolls unspooling and floating around her, with the text: Modern Horizons 3 Streamer Event starting June 5 at 6 a.m. PT on Twitch and YouTube](https://i.ormos.uk/85/63/8563be5ef0f5de8b4bd4ed678d988e4d46ded875d46b680fa9299d01ac127d63.webp)
 
 Watch your favorite creators get their hands on the latest set before release, starting this Wednesday, June 5, at 6 a.m. PT. To see some of the highlights, check out this hype video from MTG Malone!
 
@@ -121,7 +121,7 @@ Finally, we want to prevent cards in [Brawl](https://web.archive.org/web/2024060
 
 ## *MTG Arena* Matchmaking and You
 
-![Card art for Invasion of Regatha showing combatants hurling fire against Phyrexians](https://media.wizards.com/2024/images/daily/cardart_invasion_regatha_daarken.webp) 
+![Card art for Invasion of Regatha showing combatants hurling fire against Phyrexians](https://i.ormos.uk/92/67/92672a0ac51ba5420010812e188b1e87d68fef4e01467669e4e16254271e7fac.webp)
 
 A couple of weeks ago we shipped a bug on *MTG Arena* that allowed players to reverse engineer some of the logic behind our matchmaking. While there is no security risk in this bug, it did create some conversation on the topic, so we wanted to take a minute to discuss what our goals are with matchmaking and what players can expect moving forward.
 
@@ -155,11 +155,11 @@ We've seen strong growth in Brawl over the last year, and we're excited to find 
 
 Coming with the *Modern Horizons 3* release is the return of the card styles button:
 
-![](https://media.wizards.com/2024/images/daily/screenshot_card_style_button_1_a.webp) 
+![](https://i.ormos.uk/ed/ed/eded3f4088532f6a61a692c20df0d57306f8ecf56902f0060f829b9f735b9d31.webp)
 
 By toggling on the card styles button located in the upper-right corner of the deck builder, you will be able to see all the card styles available for your deck at once, and even card styles you don't yet have in your collection!
 
-![](https://media.wizards.com/2024/images/daily/screenshot_card_style_button_2.webp) 
+![](https://i.ormos.uk/d2/40/d24057d8bf2162921f64554e57eb5115a5a9407fea937a11e7061f5c65bb5350.webp)
 
 This should make personalizing your decks to your style even easier!
 
@@ -167,7 +167,7 @@ This should make personalizing your decks to your style even easier!
 
 ## Explorer Best-of-One Play-In This Weekend
 
-[![A blue faerie pushing open an window from the outside to gain entry, with the text Qualifier Play-In, Best-of-One, June 8 and Best-of-Three, June 14](http://media.wizards.com/2024/images/daily/splash_playin_june_2024.webp)](https://www.magic.gg/events/qualifier-play-in) 
+[![A blue faerie pushing open an window from the outside to gain entry, with the text Qualifier Play-In, Best-of-One, June 8 and Best-of-Three, June 14](https://i.ormos.uk/6a/96/6a960646e2b3a0375349e990b0b7bf98b485427a82cbe9e63dcb4486186716ea.webp)](https://www.magic.gg/events/qualifier-play-in)
 
 This weekend, get on the expressway to *Magic* competitive stardom! No matter your ranking or expertise, you can compete in the [Explorer format](https://web.archive.org/web/20240603000000/https://magic.wizards.com/format/explorer) this Saturday, June 8, in the [Best-of-One Play-In event](https://www.magic.gg/events/qualifier-play-in) to claim an invitation to June's Qualifier Weekend.
 
@@ -255,9 +255,9 @@ The June 2024 Ranked Season begins May 31 at 12:05 p.m. PT (UTC-07:00) and ends 
 *   Diamond Reward: 4 *Outlaws of Thunder Junction* packs + 1,000 gold + Ruthless Lawbringer card style + Slickshot Show-Off card style
 *   Mythic Reward: 5 *Outlaws of Thunder Junction* packs + 1,000 gold + Ruthless Lawbringer card style + Slickshot Show-Off card style
 
-![Beastbond Outcaster card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_ruthless_lawbringer.webp) 
+![Beastbond Outcaster card style](https://i.ormos.uk/4b/c2/4bc202b8c03cc58b50e73ba28a21ecb14974a7b9602e60b99339e297f161679a.webp)
 
-![Stoic Sphinx card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_slickshot_show-off.webp) 
+![Stoic Sphinx card style](https://i.ormos.uk/38/1c/381cf3e977d62cd821c7f4659ed4480de1bbc6bd43bcd3a0f7f6e46fd906ce08.webp)
 
 * * *
 

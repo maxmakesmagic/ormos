@@ -76,7 +76,7 @@ render_recovery:
 ---
 Welcome, Laboratorians! A few weeks ago, I issued a [challenge](/en/articles/from-the-lab/2015/02-23-temur-plus) to you all: asking you to come up with an interesting Johnny deck that only uses cards with a converted mana cost of 2 or less. This turned out to be one of the most popular challenges in recent memory, and I received many more decklists than I have room to highlight here. Although it was difficult to narrow the field so much, I've chosen just a few of my favorite decks to show off today.
 
-![](http://media.wizards.com/2015/images/daily/cardart_TrainingGrounds.jpg)
+![](https://i.ormos.uk/f5/ac/f5ac6366d12545d6ab69d18e87f2d4ca52d1bc59448946c8d8d9e2098e9d0e0d.jpg)
 
 [Training Grounds](https://web.archive.org/web/20150316000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Training+Grounds) | Art by [James Ryman](https://web.archive.org/web/20150316000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&&method=visual&&action=advanced&&artist=[%22James%20Ryman%22])
 

@@ -93,7 +93,7 @@ Tick tock. You hear the seconds fall away, a holdover habit from analogue clocks
 
 Inching forward, you permit a smile to crease your face. *Has the light changed? Is the train arriving?* Then, all stop again. *Why?!*
 
-![](http://media.wizards.com/images/magic/daily/sf/sf168_timeEbb.jpg)
+![](https://i.ormos.uk/3b/51/3b518624974fc12119950c80b721d9c3a7eed5f4f9344f55905d5fa3b544ae14.jpg)
 
 You're behind the ball, and the universe itself collaborated against you. You only have one night each week to game; why is getting to the games always the worst? Your phone suddenly rings, but you already know what's up.
 
@@ -115,7 +115,7 @@ That's the rule I follow everywhere I go.
 
 Jumping back to our pseudo-fictional story, you finally stroll in to see this:
 
-![](http://media.wizards.com/images/magic/daily/sf/sf168_pic02.jpg)
+![](https://i.ormos.uk/78/07/78073c5b843259f5b39374f7eb8833ca907b177162d54bfb2bc19c5caa4e18e0.jpg)
 
 *When you're not playing you have time to set up chairs and take a goofy-angled picture.*
 
@@ -145,7 +145,7 @@ I was about to settle in to watch as much as I could when my body brought my att
 
 If you've ever met me, you know I'm incredibly passionate about two things: having fun with *Magic* and eating good food.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf168_pic06.jpg)
+![](https://i.ormos.uk/d6/a0/d6a03a16b7e30198577224d1d405a933bdd6984db906014d7c5fef489ff88426.jpg)
 
 *This is NOT 'good food.'*
 
@@ -161,13 +161,13 @@ Not everyone likes to be watched or discuss games as they play them. Meeting up 
 
 There's an idea for that.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf168_pic01.jpg)
+![](https://i.ormos.uk/76/f2/76f2bbcbe8cf228abc30fcf9a5764dcda2756f0ac704426625e92d9f0732b5ff.jpg)
 
 No, I'm going to preach virtues around going and opening booster packs alone. I actually splurged and tried this, contrary to my new habit of at least running a Winchester Draft. The result was a disappointing: [Devil's Play](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devil%27s+Play) and [Blasphemous Act](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blasphemous+Act) alongside two new Werewolf creatures. Karmic justice. This, obviously, warned against treading down the path that would make me monstrous once more.
 
 No, the idea I have satisfies much more than any individual booster.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf168_pic04.jpg)
+![](https://i.ormos.uk/06/fd/06fd13df6f0fb0f268792681e11a8dfb99b34bcb62fac5f990d7fa397b775449.jpg)
 
 *Many, many decks in a box.*
 
@@ -189,13 +189,13 @@ While some of you are a Mr. Suitcase and always have a bevy of new decks readied
 
 Last week's revival of the animal elements of multiplayer cards featured pieces of a Commander deck based around [The Mimeoplasm](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Mimeoplasm). The following shows you how efficient building a new deck from a box can be.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf168_pic03.jpg)
+![](https://i.ormos.uk/70/99/70994d0373bbfcf925dea0332753b2f6103957558262d0c59816027166b312ab.jpg)
 
 *Last week's cards are this week's deck.*
 
 Putting together all of the animal modules resulted in most of a deck coming together in about ten minutes. After a quick tally of the total and breakdown, between creatures and non, I realized there was room for about 30 more cards, most of which should be creatures.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf168_pic05.jpg)
+![](https://i.ormos.uk/64/46/6446ec343dfcdba4ff41fd5fc9dbfc787681b85c3f737dc68d00a7d5754e9a26.jpg)
 
 Another ten minutes of flipping through creatures by color, and five minutes of finagling with mana, created this deck.
 
@@ -359,7 +359,7 @@ The theme is still very straightforward: play creatures, get them into the grave
 
 As if on cue, Tom strolled into the store as well.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf168_pic07.jpg)
+![](https://i.ormos.uk/fc/32/fc329252e309f3fde326fcf4f3b74f58e1ac54551f17ea61814c00c4e5dec29b.jpg)
 
 With a second player available I knew it was time to start gaming. Tom agreed to let me give my new deck a test drive in a pair of one-on-one games, my [The Mimeoplasm](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Mimeoplasm) against his [Tariel, Reckoner of Souls](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tariel%2C+Reckoner+of+Souls). Graveyards were going to be important!
 
@@ -369,13 +369,13 @@ I'd also understand whether I would want to change anything before really diving
 
 Our first game was where *it happened*. Tom stated cruising on the series of [Blood Crypt](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Crypt), [Boros Garrison](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Garrison), [Rakdos Carnarium](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Carnarium), and [Armillary Sphere](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armillary+Sphere). The third, and last, land I saw was [Temple of the False God](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+the+False+God). Being forced to discard was disheartening, and I decided to move on to a new game when [Swiftfoot Boots](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swiftfoot+Boots) and [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ink-Eyes%2C+Servant+of+Oni) grabbed my discarded [Consecrated Sphinx](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consecrated+Sphinx).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf168_pic08.jpg)
+![](https://i.ormos.uk/16/8a/168ac0834360bad5d56c608c5b8a144a458ca851e9ccdec19fb6a4bdf6508c0b.jpg)
 
 Tom enjoyed this slightly more than I did.
 
 Our second game featured similar circumstances. Tom lead off with a land, into a [Sol Ring](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring), into a [Boros Signet](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Signet), while I whiffed on a third land for two turns. Although I had a [Yavimaya Granger](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Granger) and [Tangle](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle) to help hold off his [Batterskull](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull) and morph, I failed to find a fifth land right before he cast [Rune-Scarred Demon](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rune-Scarred+Demon) for, presumably, a [Sword of Feast and Famine](https://web.archive.org/web/20111108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine) that he also cast.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf168_pic09.jpg)
+![](https://i.ormos.uk/40/22/402235e6137d7f29b2098694216d0d4d3992a8fea18e4c363a0121a60fcac5b3.jpg)
 
 Tom enjoyed this significnatly more than I did.
 

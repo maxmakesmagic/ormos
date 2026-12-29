@@ -70,7 +70,7 @@ Pozzo's Ramunap Red might not have been favored against Blue-Red Control, but if
 
 The highlight of the thrashing was undoubtedly Pozzo's destined-for-fame [Bomat Courier](https://web.archive.org/web/20170729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomat+Courier), which, after attacking *seven* times, became a windfall for Pozzo, sacrificing itself for an entire opening hand's worth of cards. Just look at all the cards under the little bro that could! And all for two mana. That's better than a [Wheel of Fortune](https://web.archive.org/web/20170729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wheel+of+Fortune)!
 
-![](http://media.wizards.com/2017/events/pthou/Bromat-Courier.jpg)  
+![](https://i.ormos.uk/49/51/4951a6cd7b0dac359faae714c9b5e8b5e7b68438cfc1616cf4aee492fb858bc3.jpg)\
 *The little Courier that could.*
 
 Pozzo gorged through the round with a dessert of Deserts, and then all eyes moved to the match between Lee and Lax. On Mono-Black Zombies, Lee would have to weather Lax's fast Black-Green assault if he wanted to amass enough undead creatures to overwhelm the American. If Lee lost, that would be it.
@@ -81,7 +81,7 @@ When the match concluded, there was raucous applause, but Lax's teammates' cheer
 
 The look of simultaneous joy and relief on Pozzo's face was palpable. He was a man who refused to talk about the race all weekend unless he was forced to. He had been tightly wound, and in that moment, the springs inside him sprung.
 
-![](http://media.wizards.com/2017/events/pthou/pozzo_group.jpg)  
+![](https://i.ormos.uk/e2/8f/e28f1ee2f5b6da3391947723b8234f7a0cb0dcaf6a13c93b8f4659501fd3de14.jpg)\
 *Pozzo was flanked by his cheering friends once the race was over.*
 
 The first thing Pozzo did after sitting down to talk with me was collapse into his own arms.
@@ -102,7 +102,7 @@ He gave a knowing look and said, "I guess it's one more trip for the [Traveling 
 
 Pozzo continued that after a disappointing few years dabbling in tournament *Magic*, he made the conscious decision to tip his scales, and unbalance them in favor of *Magic*. "I sacrificed some things in the last few years to do it. I think now that it was worth it." Though Pozzo is proud as a countryman, he's also proud as a just a man.
 
-![](http://media.wizards.com/2017/events/pthou/pozzo_master.jpg)  
+![](https://i.ormos.uk/9d/4a/9d4a73b29d4bf8f2c58ad24a4daa94e2b83716b9e14b3c1c71e9dac7d3b4b8c3.jpg)\
 *Sebastian Pozzo, 2016-17 Standard Master*
 
 "Right now," he said contented, "I'm super happy about me, really. I've played a lot more *Magic*, I'm glad that all this has paid off."

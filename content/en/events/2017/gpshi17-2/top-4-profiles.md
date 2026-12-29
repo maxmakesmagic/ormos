@@ -54,14 +54,14 @@ render_recovery: []
 ---
 After fourteen rounds of Swiss, only four teams made it to the top from among 558 others. From 1674 players, we are down to the final 12 players. Which of these teams will win it all?
 
-![](http://media.wizards.com/2017/events/gpshi17-2/gpshi17-2_TOP4_Group.jpg)  
+![](https://i.ormos.uk/68/6f/686fa73b6683c8da25d05c211dc70a98ef6ca92ddf8995f22e2d4f367014b272.jpg)\
 *The Top 4 teams of Grand Prix Shizuoka (Autumn) 2017!*
 
 * * *
 
 # Team Abe-Hayakawa-Tachibana
 
-![](http://media.wizards.com/2017/events/gpshi17-2/gpshi17-2_TOP4-Abe_Hayakawa_Tachibana.jpg)  
+![](https://i.ormos.uk/9c/ac/9cac90f36e6a7dffc55d8df3a2e273f52b19bf31d3cbced2d9b3264f4a26cabb.jpg)\
 *(from left to right) Michio Abe, Syo Hayakawa, Kentarou Tachibana*
 
 **Seat:** A
@@ -144,7 +144,7 @@ Hopefully one of my teammates instead of me.
 
 # Team Ishii-Hironobu-Kozakai
 
-![](http://media.wizards.com/2017/events/gpshi17-2/gpshi17-2_TOP4-Ishii_Sugaya_Kozakai.jpg)  
+![](https://i.ormos.uk/d5/e0/d5e073e18b60cefdb4698c54f0f7b832bc96b08cd245f85e67d8b31c8d056b85.jpg)\
 *(from left to right) Daisuke Ishii, Sugaya Hironobu, Yukio Kozakai*
 
 **Seat:** A
@@ -227,7 +227,7 @@ Mr. Kozakai.
 
 # Team Watanabe-Nakamura-Yasooka
 
-![](http://media.wizards.com/2017/events/gpshi17-2/gpshi17-2_TOP4-Watanabe_Nakamura_Yasooka.jpg)  
+![](https://i.ormos.uk/bd/56/bd5652e7c22d88f0852e535319e94a7728089f3b6a46bd88efe273a33bb0c033.jpg)\
 *(from left to right) Yuuya Watanabe, Hajime Nakamura, Shota Yasooka*
 
 **Seat:** A
@@ -310,7 +310,7 @@ Hajime Nakamura.
 
 # Team Chew-Lee-Dezani
 
-![](http://media.wizards.com/2017/events/gpshi17-2/gpshi17-2_TOP4-Chew_Lee_Dezani.jpg)  
+![](https://i.ormos.uk/f6/77/f6771c3ac45a5853fbf20a2d78be22b14f87773f211f9b4d95578c5eb2cb3080.jpg)\
 *(from left to right) Kelvin Chew, Lee Shi Tian, Jérémy Dezani*
 
 **Seat:** A

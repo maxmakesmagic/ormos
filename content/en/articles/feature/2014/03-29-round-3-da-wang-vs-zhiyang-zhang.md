@@ -71,7 +71,7 @@ Zhang had the first meaningful action with a [Pack Rat](https://web.archive.org/
 
 Wang used another Sphere to wipe out Zhang's [Underworld Connections](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections), giving Zhang a window to divest himself of a [Lifebane Zombie](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie). Wang's hand was full of gas: an Elspeth, a [Sphinx's Revelation](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) and a [Dissolve](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve) stared down the Zombie. As the damage started to stack up, Wang fired a [Revelation](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revelation)s for 4 and summoning an Elspeth to clog the ground up. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/r3_Wang.jpg)
+![](https://i.ormos.uk/54/1c/541cef4a559da404a515a5ea33dc934043e5fbd5ff69a088f9a3c619bba64f5c.jpg)
 
 *Wang wistfully wonders, 'Whence will my Wrath wreak woe on these worrisome wretches?'* 
 
@@ -89,7 +89,7 @@ An early [Duress](https://web.archive.org/web/20140329000000/https://gatherer.wi
 
 Zhang's [Lifebane Zombie](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie) started the clock ticking. Wang managed to draw a[Dissolve](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve), but Zhang, either reading his opponent or just playing conservatively, merely animated a [Mutavault](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) and bashed for 5. Wang summoned a [Jace, Architect of Thought](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought) and used his first ability, forcing Zhang to split his attacks or give the control player some breathing room. Zhang hit the Jace and summoned a [Gray Merchant of Asphodel](https://web.archive.org/web/20140329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel). 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/r3_Zhang.jpg)
+![](https://i.ormos.uk/25/5b/255b6a15426158c417132845a37533e080a8ec165646f9327948822fd8f8ad66.jpg)
 
 *Zhang expresses mild frustration at not having either an alliterative surname or an answer to Elspeth.* 
 

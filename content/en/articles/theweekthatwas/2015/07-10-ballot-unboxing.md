@@ -78,7 +78,7 @@ And what of the less statistical vectors for a Hall of Fame career? How does a p
 
 Why the ruminations on how people will vote? Well, if you follow any *Magic* players on Facebook or Twitter you already know this, it is that time of year again. Ballots have been sent out to the Selection Committee to establish the 2105 Class of the Pro Tour Hall of Fame. In order to be on the ballot, players need to have played in their first Pro Tour at least ten years ago and have accrued 150 Pro Points in their career. Let's take an in-depth look through the ballot and see who is there from each year and who is new to the ballot this time around.
 
-![](http://media.wizards.com/2015/images/daily/Players_MTG-HOF_2014.png)
+![](https://i.ormos.uk/5c/a7/5ca7d826dec5dbc09859471da33e6af87973f3cb469215c84b42aae97fe32fcf.png)
 
 *From left: Makihito Mihara, Paul Rietzl, and Guillaume Wafo-Tapa were elected to the* Magic *Hall of Fame in 2014. Who will join them this year?*
 
@@ -116,7 +116,7 @@ Only Brock Parker remains on the ballot from this class. Parker only has one Pro
 
 With four Pro Tour Top 8 finishes being the modern benchmark for widespread Hall of Fame consideration, the name Eric Froehlich has been said a lot this season. He has been at the head of the Player of the Year race for a large chunk of the year after winning a Grand Prix and snapping off the fourth Pro Tour Top 8 finish of his career immediately afterward. He has been remarkably consistent in terms of deep Day Two runs and is playing the best *Magic* of his career with a three-year median finish in the twenties.
 
-![](http://media.wizards.com/2015/images/daily/Player_Froehlich.jpg)
+![](https://i.ormos.uk/10/26/10264b5700feca022501bb4fcf812ba743f8ed9048d32e2bee37d33a2013d252.jpg)
 
 *Eric Froehlich*
 
@@ -134,7 +134,7 @@ Matt Sperling has one Pro Tour Top 8 finish in his career, but has been playing 
 
 Shota Yasooka is a Pro Tour Champion and Player of the Year who recently picked up his second Pro Tour Top 8 finish to go along with plenty of deep Day Two finishes. Advocates for looking past the Top 8 when considering a Hall of Fame career will point to him as the poster child. Yasooka, a noted deck designer, also made it to the finals of the inaugural World Championship (called The Players Championship that year) and how to count those small-invite finishes is also a great source of Hall of Fame debate.
 
-![](http://media.wizards.com/2015/images/daily/Player_Yasooka.jpg)
+![](https://i.ormos.uk/31/32/313227dd401d75848a01ab97bb60088a78bcafbce1841a634337369f24a8fec9.jpg)
 
 *Shota Yasooka*
 
@@ -212,7 +212,7 @@ I'm still settling my ballot and will likely post how I'm voting in next week's 
 
 Normally I would have opened this up for discussion last week. But, not having published a column, I am going to go ahead and award the June Player of the Month title to none other than Pascal Maynard. Two weeks ago I wrote about how Alexander Hayne had opened a nearly insurmountable lead in the Grand Prix Player of the Year race, and that only a final appearance by Maynard at Grand Prix Buenos Aires could close that gap. Well, despite Hayne picking up another point in Lille that weekend, Maynard went and won the South American Grand Prix to pull into a flatfooted tie with Hayne.
 
-![](http://media.wizards.com/2015/images/daily/Player_Maynard-3.jpg)
+![](https://i.ormos.uk/43/05/43058f1619d2e88a8fd181a90f5e8b0117822c811f93de693baeef8f526357fe.jpg)
 
 *June Player of the Month Pascal Maynard*
 

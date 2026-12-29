@@ -58,7 +58,7 @@ His opponent this round, Hannes Kerem from Estonia, is just starting to get his 
 
 **Game 1**
 
-![](http://media.wizards.com/2015/events/wc08/r18_kerem_tsumura.jpg)
+![](https://i.ormos.uk/b5/bb/b5bb7a37719ae7a76f20b5e231c723e5dec2d462eed7f593df76dba4dc069f7f.jpg)
 
 Kerem led off with a [Nettle Sentinel](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettle+Sentinel) and had an [Elvish Visionary](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Visionary) Spell Snared before a second hit the table. Kerem's [Nettle Sentinel](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettle+Sentinel) was getting in for two point chunks until a slight snag hit it. After playing the second Visionary, he failed to untap his Sentinel. Tsumura stopped him when he went to untap it during his untap step—[Nettle Sentinel](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettle+Sentinel)s don't do that. The judge ruled that Kerem had missed his opportunity to untap it, and Kerem could do nothing than sigh and return the Sentinel to the tapped position.
 
@@ -74,7 +74,7 @@ Kerem 1, Tsumura 0
 
 Kerem started off the second game in a hole, but seemed to be alright with his second six. His new hand provided him with a pair of [Nettle Sentinel](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettle+Sentinel)s, and though the second got countered by Mana Leak, you can bet he remembered the trigger on the one already in play.
 
-![](http://media.wizards.com/2015/events/wc08/r18_kerem.jpg)
+![](https://i.ormos.uk/4d/fb/4dfb00397ce231156c7b690be8c0dd1f1f9cba59772a906b1c4d4096833ec9d7.jpg)
 
 Kerem was still sitting on one land. He was forced to play it slow, simply playing one creature a turn. He started with a [Heritage Druid](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heritage+Druid), but a [Sower of Temptation](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sower+of+Temptation) stole his [Nettle Sentinel](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettle+Sentinel) before he could get his [Essence Warden](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Warden) into play. Elves aren't much for flying, so the Sower had free reign to attack over Kerem's troops, too.
 
@@ -98,7 +98,7 @@ Kerem was once again forced to six cards, and he rather quickly and disgustedly 
 
 Kerem found another creature, this time a [Birchlore Rangers](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birchlore+Rangers), to pick the Jitte up. He got one attack for 5 in with it before Tsumura destroyed it with an [Engineered Explosives](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Explosives). He used the remaining charges to gain some life and let Tsumura take over again. And try to take over Tsumura did. He started by trying to take over Kerem's only creature with a Sower of Temptation, but Kerem used a [Chord of Calling](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling) to grab a [Wirewood Symbiote](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Symbiote) in response, which he used to return the Rangers to his hand. Tsumura just smiled and suspended an [Ancestral Vision](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision)s.
 
-![](http://media.wizards.com/2015/events/wc08/r18_tsumura.jpg)
+![](https://i.ormos.uk/b6/a0/b6a0112be61739c0619af4fb833d8913a96f3173aeed8c0cdf47ef387c15e872.jpg)
 
 All Kerem had for his turn was [Birchlore Rangers](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birchlore+Rangers), making their encore appearance, and [Gaddock Teeg](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaddock+Teeg), which seemed a little lackluster under the circumstances. Meanwhile, Tsumura was all pomp and flash.[Sower of Temptation](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sower+of+Temptation) came down to break things up and steal away a Symbiote. [Gaddock Teeg](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaddock+Teeg) proved that his true purpose was to feed the hungry [Mycoloth](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycoloth), along with [Birchlore Rangers](https://web.archive.org/web/20141214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birchlore+Rangers). Tsumura did nothing but give Kerem a bit of a sideways pout and a thumbs up.
 

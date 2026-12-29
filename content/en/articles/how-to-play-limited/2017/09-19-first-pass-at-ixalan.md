@@ -72,7 +72,7 @@ On *Ixalan*, not only do the Dinosaurs have feathers, but their feathers are *sw
 
 Check out the art on this bad beast:
 
-![Goring Ceratops](https://media.wizards.com/2017/images/daily/cardart_XLN_Goring-Ceratops.jpg)
+![Goring Ceratops](https://i.ormos.uk/b2/a9/b2a902f140499962c950829e43e5ad4fbc92d231f4195bce35768ab06bf1a2c1.jpg)
 
 Goring Ceratops | Art by [Zezhou Chen](https://web.archive.org/web/20170919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zezhou+Chen%22%5d)
 
@@ -80,13 +80,13 @@ Wow! I know this is a strategy column, and we *will* be getting into that, but I
 
 The other piece of art I really liked is this one:
 
-![Star of Extinction](https://media.wizards.com/2017/images/daily/cardart_XLN_Star-of-Extinction.jpg)
+![Star of Extinction](https://i.ormos.uk/13/8c/138cc3edeaee6260ddbb8a15222a188a33cc8602ff3a9ec23f2f1c187d8b41e5.jpg)
 
 Star of Extinction | Art by [Chris Rahn](https://web.archive.org/web/20170919000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rahn%22%5d)
 
 Apparently the Dinosaurs on *Ixalan* suffered a fate similar to the ones here on good old Earth? Here's the part I love about this art though:
 
-![](https://media.wizards.com/2017/images/daily/ll9raFXozZ.jpg)
+![](https://i.ormos.uk/30/47/3047f62e4f0e689b46242635d72ff9875ca8d2f4bde5138f126e6dae8a0dc135.jpg)
 
 This guy went out doing what he loved: gorging on foliage. Gotta respect that.
 
@@ -130,7 +130,7 @@ And that is attack. They look pretty aggressive, at least in the sense that they
 
 Raid rewards you for having attacked on a given turn. It doesn't matter if the creature survived the attack or even did damage, only that at some point you turned it sideways and attacked with it.Check out some of these raid payoffs:
 
-![](https://media.wizards.com/2017/images/daily/PL20170919_Raid.png)
+![](https://i.ormos.uk/b2/c4/b2c417ac1510df68cbc970cd0ad232813ed168cf3cb08c19166fb8c6c18a063e.png)
 
 You can see that Pirates are looking to battle and will reward you for it. Storm Fleet Spy and Deadeye Tormentor are solid value if you can trigger raid, while Firecannon Blast looks fantastic no matter what. It's a very good removal spell, possibly the best red common as well.
 
@@ -166,7 +166,7 @@ Time will tell there, but what we do know is that Dinosaurs live up to their rep
 
 What would be the one single word you'd use to describe a Dinosaur to someone?For me, it's "big." And that translates quite nicely to this environment, as many of the Dinosaurs are sporting a lot of power and toughness.
 
-![](https://media.wizards.com/2017/images/daily/PL20170919_Dinosaurs.png)
+![](https://i.ormos.uk/91/bc/91bc9d0cd9d3340b81da09c7c7358ea763a02fb3cd22aa74230e0cab7749e4b9.png)
 
 As you can see, the traditional thoughts on Dinosaurs are holding quite steady here. These are large creatures with plenty of power and toughness to race against the pesky Pirates any day of the week.
 
@@ -208,7 +208,7 @@ Vampires have been in a few colors throughout their *Magic* history, but this ti
 
 Vampires have a lot of ways to gain life in this set, like these:
 
-![](https://media.wizards.com/2017/images/daily/PL20170919_Vampires.png)
+![](https://i.ormos.uk/06/20/06204ced62f0d279d4867afd9d4923ccbe7e553709489d90b8961c9a899694b2.png)
 
 You can actually get your life total pretty high via combat with these Vampires. Remember, we prefer to *not* play cards that simply gain us life, but if the life gain comes via lifelink or from incidental sources, we are all for it. And that does seem to be the case here. So what to do with all this extra life?
 

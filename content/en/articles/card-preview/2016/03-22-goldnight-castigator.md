@@ -74,7 +74,7 @@ At four mana, it has an aggressive cost attached to an aggressive body with very
 
 If you are able to play this on curve, it is far more likely that it'll deal 20 points of damage to the opponent before they are able to abuse the drawback of the card, and it still leaves your other creatures perfectly capable of dishing out their own justice. The best part? It has a whopping 9 toughness, making it extremely difficult to destroy in any scenario beyond kill spells. As an aside, I think it's entirely fitting that if two Goldnight Castigators battle, neither of them die. If you enjoy playing Draft or Sealed, you can expect to lose to this card at some point—it's that good. That being said, it is of course a double-edged sword. If you are on the back foot and your opponent has gone wide with creatures, it might only serve to hasten your demise. Luckily, it is still a great blocker, though you won't want to allow too many other creatures to hit you.
 
-![](http://media.wizards.com/2016/images/daily/c4rd4r7_4PtlrfJixC.jpg)
+![](https://i.ormos.uk/1f/c6/1fc6db4f7f500136746f3bd693531fbdfde83b9fe679418019d582d75e8a00f1.jpg)
 
 Goldnight Castigator | Art by [Zack Stella](https://web.archive.org/web/20160322000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zack+Stella%22%5d)
 

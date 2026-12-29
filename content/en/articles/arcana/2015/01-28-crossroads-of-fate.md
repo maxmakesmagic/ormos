@@ -67,7 +67,7 @@ No single card exemplifies the crux of the story in *Fate Reforged*, the reason 
 
 It is, without a doubt, one of the most story-centric pieces in *Magic*, and so much of the Tarkir block revolves around it that we can't help but poke at the art description and see what falls out (and if you haven't already, read [the story of the battle](/en/articles/feature/2015/01-22-the-reforged-chain) by Doug Beyer).
 
-![](http://media.wizards.com/2015/images/daily/cardart_cruxoffate.jpg)
+![](https://i.ormos.uk/a2/a2/a2a2fdb4c559bf7ad2eec8ccb32856dd7ef0f38222a8b773b64f7ee4321e4f67.jpg)
 
 [Crux of Fate](https://web.archive.org/web/20150128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crux+of+Fate) | Art by [Michael Komarck](https://web.archive.org/web/20150128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Michael+Komarck%22%5D)
 
@@ -81,7 +81,7 @@ First, let's set the scene.
 
 The location that has already been shown?
 
-![](http://media.wizards.com/2015/images/daily/cardart_tombofthespiritdragon.jpg)
+![](https://i.ormos.uk/fb/91/fb916f2f05aa9dea49c28bc623a52cf327731ec127aa5637d5db5c8cb6c63e80.jpg)
 
 [Tomb of the Spirit Dragon](https://web.archive.org/web/20150128000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tomb+of+the+Spirit+Dragon) | Art by [Sam Burley](https://web.archive.org/web/20150128000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Sam+Burley%22%5D)
 

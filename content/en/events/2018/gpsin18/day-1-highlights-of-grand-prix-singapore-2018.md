@@ -56,13 +56,13 @@ The Grand Prix circuit returns to sunny Singapore, one of five birthday weekends
 
 The Grand Prix circuit will visit five destinations where 25th Anniversary birthday weekends take place. Kicking off in Las Vegas, the festivities were now in Singapore and will be followed by Barcelona, São Paulo, and then culminating in Chiba. *Magic* was a truly global game and today's tournament attracted players from nearly 20 countries all over the globe.
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Day1_BlackLotusPlaymat.jpg)
+![](https://i.ormos.uk/ca/52/ca523314afb646f62e7879081df4cc8df6cd06bd4c81aabcd793557f2de2a7b5.jpg)
 
 # *Magic* Designers Visit Our Shores
 
 Singapore was the second of five 25th Anniversary weekends and the celebrations took place as early as Friday! A special panel - headlined by *Magic* Designers Gavin Verhey and Jules Robins - was the highlight of the evening.
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Day1_Gavin1.jpg)
+![](https://i.ormos.uk/6d/a2/6da267d4c2597129a92312d3dc9e8420c15e431198ff3542cad660da51069743.jpg)
 
 Aside from a video foreword by Richard Garfield (creator of *Magic: The Gathering*), Peter Addison (founder and first CEO of Wizards of the Coast), and Mark Rosewater (Head Designer for *Magic: The Gathering*) sending their love from afar, Verhey and Robins also took enquiries from the enthusiastic crowd during the Q&A session, sharing their visions and dreams for the future of *Magic*. Entertaining a wide range of questions from a curious group, numerous issues were addressed, ranging from design, development, organized play, and upcoming products.
 
@@ -76,13 +76,13 @@ Eight planeswalkers and Oath of Teferi? That's way too cool, and even Verhey had
 
 # Celebrate Good Times, Come On!
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Day1_Cake1.jpg)
+![](https://i.ormos.uk/1e/31/1e31dc36d2872c7fa038db84a7b494007d51ca568c8a4fa9fa0453d1552779f2.jpg)
 
 Another highlight of the 25th Anniversary weekend was what players dubbed "the cake moment". Which birthday celebration is complete without cakes?
 
 Everyone in attendance indulged in as many cupcakes as they desired, each of them topped off with icing in each of *Magic*'s five colors! If you're in town, drop by for some sweet treats and immerse yourself in a slice of *Magic* history!
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Day1_Cake2.jpg)
+![](https://i.ormos.uk/02/f4/02f4d4f2c6322064eddbf7f95b65e53d7b4534699b32af9834e04b5d98fd6aa2.jpg)
 
 # Rob Alexander Through The Ages
 
@@ -90,13 +90,13 @@ The revered Rob Alexander was one of the original twenty-five (wow, we're seeing
 
 Today, a famous Taiwanese Youtuber by the name of Haley Du also had an artistic showdown with Alexander. Both players were given a certain amount of time to sketch portraits of one another. For a non-professional artist, don't you think that Du did an outstanding job?
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Day1_RobAlexander1.jpg)
+![](https://i.ormos.uk/f7/ae/f7ae23880833c8d17dbf0c00c891988a1ff87c68088e7e374becd14b4e24b86f.jpg)
 
 Regardless, fans from around the Asia Pacific were thrilled to have Rob Alexander here in Singapore. Not only could they get their cards autographed, but it was also a great chance to interact with one of *Magic*'s most distinguished artists, as well as pick up some gifts and prints as a souvenir to commemorate this particular weekend.
 
 For additional reading about one of the most important artists to have sculpted our rich world, check out this feature written by Brian David-Marshall from 15 years ago, [Master of the Landscape](/en/articles/event-coverage/2003/11-07-master-of-the-landscape-rob-alexander).
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Day1_RobAlexander_Du.jpg)
+![](https://i.ormos.uk/92/85/9285c08fee38525467db5d6379d1c7acde8151c70e0b8e231590c1da5e3dd2ec.jpg)
 
 # Six 8-0 Players Lead The Charge!
 
@@ -104,4 +104,4 @@ Time flies when you're enjoying yourself, isn't it? After eight rounds of compet
 
 Be back tomorrow as we delve deeper into the world of Standard and examine how the format has evolved. We'll be delivering the full Day 2 Metagame Breakdown, along with other compelling stories. Most importantly, the Unlimited Booster Draft will also take place tomorrow, so stay tuned as we bring you an overview of the action! If you're craving for more *Dominaria* action, head over to Grand Prix Pittsburgh 2018! As we close up here, things are about to get started in Pennsylvania!
 
-![](http://media.wizards.com/2018/events/gpsin18/gpSingapore2018_Day1_Closing.jpg)
+![](https://i.ormos.uk/4c/78/4c787f98b301a73f21e009205600c56214ecdbe4c8fae1da92165c48039a5dca.jpg)

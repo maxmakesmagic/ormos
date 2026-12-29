@@ -64,7 +64,7 @@ render_recovery: []
 ---
 Welcome to the brand-spankin'-new frontier plane of Thunder Junction, where you can be the bad guy, plot daring heists, and ride off into the sunset. Arriving April 19, [*Outlaws of Thunder Junction*](https://web.archive.org/web/20240223000000/https://magic.wizards.com/products/outlaws-of-thunder-junction) is *Magic*'s first Western-themed set where the stakes are high, the repercussions of the Phyrexian invasion are still felt, and the story around the strange Omenpaths continues to build.
 
-![Outlaws of Thunder Junction key art](https://media.wizards.com/2024/images/daily/e2Wn82hgjad2-1920x1080.jpg) 
+![Outlaws of Thunder Junction key art](https://i.ormos.uk/47/e6/47e6d765ebbd9bcfd702dab3bcb34e35b49516e2914fc63a620c43c459b39177.jpg)
 
 The Omenpaths are open, and everyone's blowing into town to seek their fortune as an outlaw. Oko, the baddest outlaw of them all, is getting together a posse of the Multiverse's most wanted to pull off a heist of epic scale.
 
@@ -78,15 +78,15 @@ The Omenpaths are open, and everyone's blowing into town to seek their fortune a
 
 But, friend, this plane ain't big enough for all of us.
 
-![Outlaws of Thunder Junction art by Kieran Yanner](https://media.wizards.com/2024/images/daily/85d9eb6c5e.jpg) 
+![Outlaws of Thunder Junction art by Kieran Yanner](https://i.ormos.uk/ba/5c/ba5c713fa38cb3e889ab0c9b3942311773b5087bb80545b9cd5761ae900c6d12.jpg)
 
 Art by: [Kieran Yanner](https://web.archive.org/web/20240223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Kieran%20Yanner%22]) 
 
-![Outlaws of Thunder Junction art by Kieran Yanner](https://media.wizards.com/2024/images/daily/00b909c6b1.jpg) 
+![Outlaws of Thunder Junction art by Kieran Yanner](https://i.ormos.uk/90/db/90dbd7754a1fb95dae5fe0b14813996a2ad407ecaca6a238d1739c11a942f949.jpg)
 
 Art by: [Kieran Yanner](https://web.archive.org/web/20240223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Kieran%20Yanner%22]) 
 
-![Outlaws of Thunder Junction art by Victor Maury](https://media.wizards.com/2024/images/daily/b0ef9f53e5.jpg) 
+![Outlaws of Thunder Junction art by Victor Maury](https://i.ormos.uk/51/02/51024c95624d15d4cf7e2c0627d6e7f2141c16cb260567c7a46c2c81f97b0cf8.jpg)
 
 Art by: [Victor Maury](https://web.archive.org/web/20240223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Victor]+[Maury]) 
 
@@ -94,7 +94,7 @@ An ancient vault has been discovered in Thunder Junction, and it's rumored to hi
 
 Oko's son, Kellan, has at last tracked down his wayward father, but his schemes threaten to sweep Kellan into the role of a villain.
 
-![Outlaws of Thunder Junction art by Magali Villeneuve](https://media.wizards.com/2024/images/daily/0cac7f8163.jpg) 
+![Outlaws of Thunder Junction art by Magali Villeneuve](https://i.ormos.uk/66/0b/660b38f19942cdc5ac7886a336b87a1c64e582ad6d74eabd372e1c81da0fb704.jpg)
 
 Art by: [Magali Villeneuve](https://web.archive.org/web/20240223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Magali]+[Villeneuve]) 
 
@@ -120,15 +120,15 @@ Art by: [Magali Villeneuve](https://web.archive.org/web/20240223000000/https://g
 
 **Forest (Full-Art Western Land)**
 
-![Outlaws of Thunder Junction art by Francis Tneh](https://media.wizards.com/2024/images/daily/a2fb2ebc3d.jpg) 
+![Outlaws of Thunder Junction art by Francis Tneh](https://i.ormos.uk/bd/d6/bdd6257f59ab8f3456af82e2fcd841bff909d44749f49c3eb3b049622dafb640.jpg)
 
 Art by: [Francis Tneh](https://web.archive.org/web/20240223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Francis]+[Tneh]) 
 
-![Outlaws of Thunder Junction art by Filip Burburan](https://media.wizards.com/2024/images/daily/360a981abf.jpg) 
+![Outlaws of Thunder Junction art by Filip Burburan](https://i.ormos.uk/f8/f9/f8f9a01155c60f60cdf4721e287c735e0be888f1615924971621aadbfa4a2864.jpg)
 
 Art by: [Filip Burburan](https://web.archive.org/web/20240223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[%22Filip%20Burburan%22]) 
 
-![Outlaws of Thunder Junction art by Matt Zeilinger](https://media.wizards.com/2024/images/daily/37d2b81abe.jpg) 
+![Outlaws of Thunder Junction art by Matt Zeilinger](https://i.ormos.uk/38/de/38dee025ade866443a6ada618335bda5e1e1e34f15e963160acc659005fa8e78.jpg)
 
 Art by: [Matt Zeilinger](https://web.archive.org/web/20240223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+[Matt]+[Zeilinger]) 
 
@@ -204,22 +204,22 @@ Be sure to check out the [*Outlaws of Thunder Junction* Card Image Gallery](http
 
 ## *Outlaws of Thunder Junction* Details
 
-![Outlaws of Thunder Junction set logo](https://media.wizards.com/2024/images/daily/en_logo_otj_ub26hik88xxb.png)
+![Outlaws of Thunder Junction set logo](https://i.ormos.uk/d7/33/d733746eebef85f56721c5adb238cbcb8cc9e0aa2056c03b193e5874bc0c8843.png)
 
-![Outlaws of Thunder Junction expansion symbol](https://media.wizards.com/2024/images/daily/expsymb_otj_jvhoktpueano.png)
+![Outlaws of Thunder Junction expansion symbol](https://i.ormos.uk/03/10/03109e33ce122d068b62baa4c5c57fd72b120984302fba46cb32349801a9f183.png)
 
 OTJ Expansion Symbol
 
-![Outlaws of Thunder Junction Commander expansion symbol](https://media.wizards.com/2024/images/daily/expsymb_otc_5hnuda8pvqus.png)  
+![Outlaws of Thunder Junction Commander expansion symbol](https://i.ormos.uk/33/88/33887ad2deae70cc3d1201720b65ec24b643d8cd821865b5ec2ddb5e3e92e4e8.png)\
  OTC Expansion Symbol
 
-![Outlaws of Thunder Junction Breaking News expansion symbol](https://media.wizards.com/2024/images/daily/expsymb_otp_xwm0dbdca3yd.png)  
+![Outlaws of Thunder Junction Breaking News expansion symbol](https://i.ormos.uk/79/72/797299a0c953843ec46fe77ea1e37143500fe052c125c8c552bbef626a8acb73.png)\
  OTP Expansion Symbol
 
-![Outlaws of Thunder Junction The Big Score expansion symbol](https://media.wizards.com/2024/images/daily/expsymb_big_em8rssuuuv8d.png)  
+![Outlaws of Thunder Junction The Big Score expansion symbol](https://i.ormos.uk/54/83/5483ef5dfea8651541a3a314aef5dd3a167986c439365488cc9b4b9101c99ec3.png)\
  BIG Expansion Symbol
 
-![Special Guests expansion symbol](https://media.wizards.com/2023/images/daily/mfXfUbpcYYQ.png)  
+![Special Guests expansion symbol](https://i.ormos.uk/f6/50/f65068babc2abaf06607a95f0b4e082b0bd0eebd0fb2488e3973543297348899.png)\
  SPG Expansion Symbol
 
 ***Outlaws of Thunder Junction*** **Set Code**: OTJ
@@ -244,37 +244,37 @@ OTJ Expansion Symbol
 
 Rustle up some *Outlaws of Thunder Junction* preorders at [your local game store](https://web.archive.org/web/20240223000000/https://locator.wizards.com/), online at [Amazon](https://gtly.to/Q0IT0FBOU), and elsewhere *Magic: The Gathering* products are sold.
 
-[![](https://media.wizards.com/2023/images/daily/button_local_game_store_e83411_2.png)](https://web.archive.org/web/20240223000000/https://locator.wizards.com/) [![](https://media.wizards.com/2023/images/daily/button_amazon_e83411.png)](https://gtly.to/Q0IT0FBOU) 
+[![](https://i.ormos.uk/87/6d/876df32dfdd173d7d3af5ae0e41bc5ca1a3aa3f12b711380ae4e446bb57cf1c9.png)](https://web.archive.org/web/20240223000000/https://locator.wizards.com/) [![](https://i.ormos.uk/60/cc/60cc1d2c3b9fcdeacc24074a8981ddc2e8fd9bdda10ce768bf94fc9e8b9215b1.png)](https://gtly.to/Q0IT0FBOU)
 
-![Outlaws of Thunder Junction Play Booster display](https://media.wizards.com/2024/images/daily/en_immfozjk36yn.png)
+![Outlaws of Thunder Junction Play Booster display](https://i.ormos.uk/27/3d/273deb915bd8606c901143dd3e0f7060eb0e711cbabfe9d1d5049954ce0bd474.png)
 
 *Outlaws of Thunder Junction* Play Booster Display
 
-![Outlaws of Thunder Junction Collector Booster display](https://media.wizards.com/2024/images/daily/en_d246onezcgrt.png)
+![Outlaws of Thunder Junction Collector Booster display](https://i.ormos.uk/6e/e5/6ee54d0abac752bfa00ccd774b1a7a09a1d3d9db9569b12a912eb1e5c32208bd.png)
 
 *Outlaws of Thunder Junction* Collector Booster Display
 
-![Outlaws of Thunder Junction Bundle](https://media.wizards.com/2024/images/daily/en_koueip4zr6xd.png)
+![Outlaws of Thunder Junction Bundle](https://i.ormos.uk/4b/3e/4b3e377027334a044f9ec6484873348a9230d0e4cc45ddadc7362433c8f5a534.png)
 
 *Outlaws of Thunder Junction* Bundle
 
-![Outlaws of Thunder Junction Prerelease Pack](https://media.wizards.com/2024/images/daily/en_ea8vrtr4nl71.png)
+![Outlaws of Thunder Junction Prerelease Pack](https://i.ormos.uk/79/31/793160d4edd93ba3c0696f61fe6c06b46d017d686a269ab85e68cabc09839702.png)
 
 *Outlaws of Thunder Junction* Prerelease Pack
 
-![Quick Draw (Blue-Red)](https://media.wizards.com/2024/images/daily/en_s3giwmg90crd_01_02.png)
+![Quick Draw (Blue-Red)](https://i.ormos.uk/d0/b9/d0b9b67be908c448c156991f1cc537971101c4e88c656c7c3378b993545f5714.png)
 
 Quick Draw (Blue-Red)
 
-![Desert Bloom (Red-Green-White)](https://media.wizards.com/2024/images/daily/en_s3giwmg90crd_02_02.png)
+![Desert Bloom (Red-Green-White)](https://i.ormos.uk/ec/7c/ec7cf9ee944b6713d3d274eea9668da30972623e114005c05d595e9d4d9b5efe.png)
 
 Desert Bloom (Red-Green-White) 
 
-![Grand Larceny (Black-Green-Blue)](https://media.wizards.com/2024/images/daily/en_s3giwmg90crd_03_02.png)
+![Grand Larceny (Black-Green-Blue)](https://i.ormos.uk/bc/c5/bcc511204fc0d2faeec92bec4f9152025686984511bdaf3952ea6e35d787b68e.png)
 
 Grand Larceny (Black-Green-Blue) 
 
-![Most Wanted (Red-White-Black)](https://media.wizards.com/2024/images/daily/en_s3giwmg90crd_04_02.png)
+![Most Wanted (Red-White-Black)](https://i.ormos.uk/f6/3a/f63a7349af3c260ab52233bc7f4ed8e0fb341cb502bff6d1f358ed1c58fc2b6f.png)
 
 Most Wanted (Red-White-Black) 
 

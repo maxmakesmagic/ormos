@@ -100,7 +100,7 @@ Sorin was not here.
 
 On the highest part of the bluff, where she had sensed his presence, stood instead a massive, rough-hewn chunk of silver, forty feet tall at least. It had faces, but they were irregular and uneven, as though an amateur lithomancer had pulled it out of the ground and not yet bothered to smooth it out to a finish.
 
-![](http://media.wizards.com/2016/images/daily/cardart_DKA_Helvault.jpg)
+![](https://i.ormos.uk/0b/5d/0b5d0f66bce3842ab3d99579744269c70abbe5df6db16772b9b2366e22b3dda2.jpg)
 
 [Helvault](https://web.archive.org/web/20160615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helvault) | Art by [Jaime Jones](https://web.archive.org/web/20160615000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jaime+Jones%22%5d)
 
@@ -130,7 +130,7 @@ White hair, black coat, those strange orange eyes. How terrible his aspect, how 
 
 He smiled back at her, walked toward her, and put his hand on her shoulder. From him, it qualified as elation.
 
-![](http://media.wizards.com/2016/images/daily/cardart_ZEN_Sorin-Markhov.jpg)
+![](https://i.ormos.uk/68/eb/68ebe36df715396a46b0cf2e9069686420d4fbe9ecaebb733a7366be5c9f0a9d.jpg)
 
 [Sorin Markov](https://web.archive.org/web/20160615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin+Markov) | Art by [Michael Komarck](https://web.archive.org/web/20160615000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Felix%22%5d)
 
@@ -213,7 +213,7 @@ Oh, enough. More than enough.
 
 He could not deny that. Five thousand years previous, Nahiri had agreed, reluctantly, to trap the Eldrazi on her own world of Zendikar. And for their part, the other two Planeswalkers who had helped her had given her a way to contact them if the Eldrazi ever threatened to break free.
 
-![](http://media.wizards.com/2016/images/daily/storyart_ROE_Three-Planeswalkers-Trap.jpg)
+![](https://i.ormos.uk/30/64/3064f173d9244ba8d8788c3c37e91656afe440e2c7eb19642cd24018ea8ff93a.jpg)
 
 Art by [Igor Kieryluk](https://web.archive.org/web/20160615000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Igor+Kieryluk%22%5d)
 
@@ -295,7 +295,7 @@ She looked up.
 
 The moon. He had called down a beam of moonlight, heavy as a boulder but with no substance whatsoever, to bind her. And finally, surrounded by its light, breathing in the scent of it, she understood what was so strange about Innistrad's moon.
 
-![](http://media.wizards.com/2016/images/daily/cardart_ISD_Paraselene.jpg)
+![](https://i.ormos.uk/9a/80/9a805cc1a9dc39dd6bea3342a54fda197bca390098aeb968dba857b83c9f29dd.jpg)
 
 [Paraselene](https://web.archive.org/web/20160615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paraselene) | Art by [Ryan Yee](https://web.archive.org/web/20160615000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Ryan+Yee%22%5d)
 
@@ -337,7 +337,7 @@ Then everything went bright again, brighter than the moon, and a shape came scre
 
 At last, lying on her back. Nahiri got a look at her attacker.
 
-![](http://media.wizards.com/2016/images/daily/cardart_AVR_Avacyn-Angel-of-Hope.jpg)
+![](https://i.ormos.uk/25/f2/25f262434eff328c3b9cd2ecf95f6f94157dcd09668d4a2d6cb44ff8a12437c2.jpg)
 
 [Avacyn, Angel of Hope](https://web.archive.org/web/20160615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%2C+Angel+of+Hope) | Art by [Jason Chan](https://web.archive.org/web/20160615000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Chan%22%5d)
 
@@ -377,7 +377,7 @@ Then Sorin raised his sword, lashed out with a beam of tarnished light, and *pus
 
 Nahiri flew backward and slammed against the silver surface of the Helvault. It was no longer hard and cold, but yielding. Welcoming. *Pulling*.
 
-![](http://media.wizards.com/2016/images/daily/storyart_EMN_Sorin-Nahiri.jpg)
+![](https://i.ormos.uk/0d/73/0d739d5ad47bd7c97c24caf4adf8f6284c045bf1106963868dc957fcd3957335.jpg)
 
 Art by [Kieran Yanner](https://web.archive.org/web/20160615000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kieran+Yanner%22%5d)
 
@@ -433,7 +433,7 @@ Her memories of Zendikar became her lantern in the dark.
 
 She knew her world down to its bones, and her memory of it was perfect. She thought of a place—of the trenches in Akoum that her tribe had wandered, before she had abandoned mortal life and sunk into the stone. In her mind, she built a model of those trenches, tracing out each layer of basalt, each shard of red volcanic glass that made up the regolith, every grain and fault within the bedrock.
 
-![](http://media.wizards.com/2016/images/daily/cardart_ZEN_Magma-Rift.jpg)
+![](https://i.ormos.uk/ed/fc/edfc05b5990e8330f7db3c8b4e3f1d6924acee82c625012159f5d3c0839fb595.jpg)
 
 [Magma Rift](https://web.archive.org/web/20160615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Rift) | Art by [Jung Park](https://web.archive.org/web/20160615000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jung+Park%22%5d)
 
@@ -455,7 +455,7 @@ Eventually she had recreated all of Akoum in her mental geography of Zendikar, f
 
 She only had to make a little seafloor before she could start on Ondu. She was especially looking forward to the islands of the Crown, with Valakut its blazing jewel. But she refused to do things out of order. She had all the time in the world.
 
-![](http://media.wizards.com/2016/images/daily/cardart_BFZ_Prairie-Stream.jpg)
+![](https://i.ormos.uk/d5/82/d582a7ba3f22eb04296c273d35bb76b88173e380f810e606663ec22ea549bb44.jpg)
 
 [Prairie Stream](https://web.archive.org/web/20160615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prairie+Stream) | Art by [Adam Paquette](https://web.archive.org/web/20160615000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Adam+Paquette%22%5d)
 
@@ -469,7 +469,7 @@ Nahiri was accustomed to isolation, and her mind was her own. In this blackness,
 
 She finished with Ondu, taking extra time on the sacred peak of Valakut. She'd spent years meditating in the volcano's caldera. Her Zendikar was her anchor, the thing that reminded her who she was and where she came from. She needed to get it right.
 
-![](http://media.wizards.com/2016/images/daily/cardart_ZEN_Valakut-the-Molten-Pinnacle.jpg)
+![](https://i.ormos.uk/78/0a/780abc4d850aa0086f1d46a5e554b9667010c6a11bbdb5688ebcc22e06038328.jpg)
 
 [Valakut, the Molten Pinnacle](https://web.archive.org/web/20160615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle) | Art by [Kieran Yanner](https://web.archive.org/web/20160615000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kieran+Yanner%22%5d)
 
@@ -513,7 +513,7 @@ Nahiri slammed into a surface on her hands and knees, her endless fall over at l
 
 And all around her fell shards of silver.
 
-![](http://media.wizards.com/2016/images/daily/stroyart_AVR_Opening-the-Helvault.jpg)
+![](https://i.ormos.uk/a5/a7/a5a735dcaefce234caae0b875e26d7c0cc16a1c6e534f8aa7926cc3eee0d875f.jpg)
 
 Art by [Todd Lockwood](https://web.archive.org/web/20160615000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Todd+Lockwood%22%5d)
 
@@ -541,7 +541,7 @@ Nahiri clenched her bloodied fists. *Where?* Where were they? Maybe the Eldrazi 
 
 She stretched out her senses through the stones around her until she felt a familiar tremor nearby, just the barest quivering—the light and agile footsteps of her fellow kor. She climbed a ridge to reach them, coaxing the stones to keep her upright so she could spare her bleeding hands. The wounds still would not close.
 
-![](http://media.wizards.com/2016/images/daily/cardart_BFZ_Cliffside-Lookout.jpg)
+![](https://i.ormos.uk/53/5e/535e1a7ec2b04e5c5294a68c0dc03a9fbfe759651674f52436e7dadbbb42b982.jpg)
 
 [Cliffside Lookout](https://web.archive.org/web/20160615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cliffside+Lookout) | Art by [Eric Deschamps](https://web.archive.org/web/20160615000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Eric+Deschamps%22%5d)
 
@@ -607,7 +607,7 @@ She concentrated—it took concentration, now—and shifted herself across her w
 
 She had had enough of waiting. She had to see what was happening. She appeared in Bala Ged, in what should have been lush jungle. What stretched before her was a seemingly endless expanse of chalky gray dust—more lifeless than any desert, like the surface of a moon.
 
-![](http://media.wizards.com/2016/images/daily/cardart_BFZ_WastesB.jpg)
+![](https://i.ormos.uk/62/f1/62f163518d137625d206b63bb0cacc30d413c9b6f1497d85346942976474da24.jpg)
 
 [Wastes](https://web.archive.org/web/20160615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wastes) | Art by [Jason Felix](https://web.archive.org/web/20160615000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason+Felix%22%5d)
 
@@ -617,7 +617,7 @@ The ground trembled beneath her feet, and she could not feel the source of the t
 
 She turned. There, on the horizon, vast and horrible, was a being she had seen twice before—once on a world lost to the Eldrazi, and once when she imprisoned it and its brethren on Zendikar. The Devourer. The one Ugin called *Ulamog*.
 
-![](http://media.wizards.com/2016/images/daily/cardart_BFZ_Ulamog-the-Ceaseless-Hunger.jpg)
+![](https://i.ormos.uk/97/df/97dfc8eb11683511c2250c422124560353dbb8b60503b8c4752a565faf09f28f.jpg)
 
 [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20160615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger) | Art by [Michael Komarck](https://web.archive.org/web/20160615000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Michael+Komarck%22%5d)
 
@@ -645,7 +645,7 @@ Nahiri stood.
 
 She had a great deal of work to do.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Nahiri-the-Harbinger-Lrg.jpg)
+![](https://i.ormos.uk/f5/72/f572024feeb4eed1313374be9376d9c5e5ace2792c4798a89c0ab5040c23b107.jpg)
 
 [Nahiri, the Harbinger](https://web.archive.org/web/20160615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nahiri%2C+the+Harbinger) | Art by [Aleksi Briclot](https://web.archive.org/web/20160615000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Aleksi+Briclot%22%5d)
 

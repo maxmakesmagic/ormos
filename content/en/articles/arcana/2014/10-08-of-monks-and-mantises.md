@@ -73,7 +73,7 @@ Setting: Tarkir
  Focus: We need the monk to be visible at card size.  
  Mood: A mount for advanced monks who've trained for years
 
-![](http://media.wizards.com/2014/images/daily/cardart_mantisrider.jpg)
+![](https://i.ormos.uk/96/3b/963b764d67aca976b4ebb84d724b2eaced1681238d13752706c858f3eae5e358.jpg)
 
 [Mantis Rider](https://web.archive.org/web/20141008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider) | Art by [Johann Bodin](https://web.archive.org/web/20141008000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Johann%20Bodin%22%5D)
 
@@ -89,7 +89,7 @@ Setting: Tarkir
  Focus: The giant mantis  
  Mood: A wild and untamed bug-beast.
 
-![](http://media.wizards.com/2014/images/daily/cardart_highspiremantis.jpg)
+![](https://i.ormos.uk/fc/c0/fcc017f398323739b910e72350b23f16db875d2f6031549ea804e36c9846be2d.jpg)
 
 [Highspire Mantis](https://web.archive.org/web/20141008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Highspire+Mantis) | Art by [Igor Kieryluk](https://web.archive.org/web/20141008000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Igor%20Kieryluk%22%5D)
 
@@ -109,7 +109,7 @@ Setting: Tarkir
  Focus: The action of a blocked punch breaking the attacker's arm  
  Mood: You don't mess with a martial arts master.
 
-![](http://media.wizards.com/2014/images/daily/cardart_deflectingpalm.jpg)
+![](https://i.ormos.uk/9e/21/9e218f3da1c136c7b17c6d14787a8c0cc832764c42994bf2a81986ede075d374.jpg)
 
 [Deflecting Palm](https://web.archive.org/web/20141008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deflecting+Palm) | Art by [Eric Deschamps](https://web.archive.org/web/20141008000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Eric%20Deschamps%22%5D)
 
@@ -127,7 +127,7 @@ Setting: Tarkir
  Focus: The huge geyser of lava  
  Mood: The anger of the wilderness, about to punish mankind
 
-![](http://media.wizards.com/2014/images/daily/cardart_cratersclaws.jpg)
+![](https://i.ormos.uk/93/4f/934f89941044894f452ab9e1b455af7cbc7ac392582e0c37a76fc3dbed39ba2d.jpg)
 
 [Crater's Claws](https://web.archive.org/web/20141008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crater%27s+Claws) | Art by [Noah Bradley](https://web.archive.org/web/20141008000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Noah%20Bradley%22%5D)
 
@@ -143,6 +143,6 @@ Setting: Tarkir
  Focus: The Jeskai monks' attack  
  Mood: A furious attack, yet as poised and unruffled as a kung fu master at the same time.
 
-![](http://media.wizards.com/2014/images/daily/cardart_flyingcranetechnique.jpg)
+![](https://i.ormos.uk/83/60/836014706612c20e96ce0ea0dae1c047c13b6b063408f34befa5fc5bb5bf3e59.jpg)
 
 [Flying Crane Technique](https://web.archive.org/web/20141008000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flying+Crane+Technique) | Art by [Jack Wang](https://web.archive.org/web/20141008000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jack%20Wang%22%5D)

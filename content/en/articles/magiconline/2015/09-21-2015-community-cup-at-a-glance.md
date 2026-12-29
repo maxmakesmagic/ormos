@@ -131,7 +131,7 @@ By the time the dust settled on *Battle for Zendikar* Sealed, the Wizards Team h
 
 The most delicious event of the Community Cup, Ironroot Chef, asks players to put deck building skills to the test and craft their decks using particular ingredients. Which team's culinary craft was the strongest? Would the Community Team be able to cook up decks tantalizing enough to regain the lead? Check out the results below!
 
-![](http://media.wizards.com/2015/mtgo/img_ironroot_chef.jpg)
+![](https://i.ormos.uk/87/c2/87c26f1322d3143d0e7f4b814e4be6824e56724f3c106b2e99a35fa87941781e.jpg)
 
 * * *
 

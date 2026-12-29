@@ -143,7 +143,7 @@ The existing Sealed League concentrates prizes in the top finishers, which we ca
 
 When you combine the final prizes with the stage prizes, eight and nine wins give you enough prizes for your next League's entry options as well as the upgrade options. For seven wins, remember that since you get your stage prizes before you upgrade, you'll be able to combine those with these prizes to get through your next full course as well. At six wins, you'll have enough for your initial entry option for the next League. No matter how you finish, each win in this League will always earn you more Play Points.
 
-![](http://media.wizards.com/2016/images/daily/cardart_SOI_Dual-Shot.jpg)
+![](https://i.ormos.uk/93/3f/933f2b317d0bf7eccb6c4de79ba62ea1df38b5a88c8a0c9980e7298a5cf9e3f6.jpg)
 
 [Dual Shot](https://web.archive.org/web/20160405000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dual+Shot) | Art by [Joseph Meehan](https://web.archive.org/web/20160405000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Joseph+Meehan%22%5d)
 

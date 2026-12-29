@@ -56,24 +56,24 @@ render_recovery: []
 
 While huge Dragons and other bomb rares might be the first cards players looking through their Sealed pools, it's often the lowly commons that are left to do the heavy lifting. We asked four of the top pros at Grand Prix Atlantic City which commons had done the most work for them in Day 1.
 
-![](http://media.wizards.com/2015/events/gpatc15/qq2_wilson.jpg)  
+![](https://i.ormos.uk/74/29/74291330e55e6e3102dae7f703464cb7c11aa75b7a352d5e2dfc436abaff2864.jpg)\
 ***Jacob Wilson** - [Qarsi Sadist](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Qarsi+Sadist)*
 
 [Qarsi Sadist](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Qarsi+Sadist) was the answer for No. 14 Jacob Wilson. The reason? “Well, I've drawn it with [Assault Formation](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assault+Formation) every game, and played against a lot of 2/1s,” he said. “It's been surprising—I certainly wasn't happy to put it in my deck.”
 
 While he may not have been initially thrilled to the Human Cleric among his final 40 cards, the exploit-er has pulled its weight, and allowed the Pro Tour *Fate Reforged* Quarterfinalist to make such value-laden plays as using it to sacrifice a [Dutiful Attendant](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dutiful+Attendant) to return a [Sidisi, Undead Vizier](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sidisi%2C+Undead+Vizier) to his hand.
 
-![](http://media.wizards.com/2015/events/gpatc15/qq2_pardee.jpg)  
+![](https://i.ormos.uk/82/85/8285b36781d2c91b5e3adad25003663d016b303b134487fafa32ed023d425151.jpg)\
 ***Sam Pardee** - [Tormenting Voice](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormenting+Voice)*
 
 Sam Pardee, he of a recent Grand Prix Top 8 in Krakow, named his two copies of [Tormenting Voice](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormenting+Voice). “It just let's me filter through my bad cards,” he said, noting that it tended to be better in Sealed than in Draft.
 
-![](http://media.wizards.com/2015/events/gpatc15/qq2_martell.jpg)  
+![](https://i.ormos.uk/69/a8/69a851730c8eec65ba914e4a9e48644ec7402c3265ec6e7a3d8417959ed34699.jpg)\
 ***Tom Martell** - [Marsh Hulk](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marsh+Hulk)*
 
 [Marsh Hulk](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marsh+Hulk) “just keeps killing my opponent,” said Hall of Famer Tom Martell. While it might just be a large creature, it's often bigger than whatever his opponents have had, he said. “They also return my [Deathmist Raptor](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmist+Raptor), which is gas.”
 
-![](http://media.wizards.com/2015/events/gpatc15/qq2_stern.jpg)  
+![](https://i.ormos.uk/79/6f/796fa3751a5485757b4ca2cda1ab25c2c7646f2ec753190a9602a7f276828b78.jpg)\
 ***Jon stern -*** *[Lurking Arynx](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lurking+Arynx)*
 
 Jon Stern singled out [Lurking Arynx](https://web.archive.org/web/20150509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lurking+Arynx) for praise. “I have a White-Green creature deck with no removal, and I need a way to punch through,” he said. While he generally hasn't thought much of the Cat Beast in Draft, it had been good for him in Sealed today. “There have been times where I just activate it three or four times and then attack with something like eight creatures,” he said.

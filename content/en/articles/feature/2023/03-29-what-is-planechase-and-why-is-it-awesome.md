@@ -99,7 +99,7 @@ It uses these oversized cards—about twice the size of a normal card—called p
 
 Each of these is a specific place on a plane. For example, this one is Jund, on the plane of Alara. They pretty much all have a static ability of some kind, like an enchantment that impacts everybody, and it's really tied into the plane. For example, here on Jund—the green, black, and red piece of Alara that brought us the devour mechanic — everyone's green, black, and red creatures are granted devour. Yeah, I'd say that's pretty fitting for Jund!
 
-There's also another ability that's next to this ![Chaos symbol](https://media.wizards.com/2023/images/daily/chaos_symbol.png) symbol and talks about chaos ensuing—we'll get to that in a second.
+There's also another ability that's next to this ![Chaos symbol](https://i.ormos.uk/e7/c9/e7c9d5c8db3d70872d11819881540e9c05a7554498ece039c291dfff5df8534b.png) symbol and talks about chaos ensuing—we'll get to that in a second.
 
 Notably, Jund is not the best place to be if you're a blue-white deck. There are only green, black, and red bonuses. What gives? Well, like a Planeswalker, you can always switch planes, and therein lies the fun of Planechase.
 
@@ -109,13 +109,13 @@ Everybody brings their own deck of ten planes to the table, and you shuffle them
 
 Ahh, much better for the blue-white player! Now, how do you planeswalk? Well, it's going to take a little more than just tapping your shoes together and whispering "Esper" a few times. You use . . . drumroll please . . . the planar die!
 
-![Planar dice](https://media.wizards.com/2023/images/daily/1arepotawrup.jpg)
+![Planar dice](https://i.ormos.uk/a1/49/a149fddf729eb8f447baa3dbb12b8ea68ab5a5e5f4968609fab89af4a2eb1519.jpg)
 
 *One planar die is included in each Commander deck in a color that complements the deck—five new planar dice in total!* 
 
-Now, this is a very unusual die. Four of the six spots are blank. One of them has the Planeswalker symbol, and another has that weird ![Chaos symbol](https://media.wizards.com/2023/images/daily/chaos_symbol.png) symbol from earlier.
+Now, this is a very unusual die. Four of the six spots are blank. One of them has the Planeswalker symbol, and another has that weird ![Chaos symbol](https://i.ormos.uk/e7/c9/e7c9d5c8db3d70872d11819881540e9c05a7554498ece039c291dfff5df8534b.png) symbol from earlier.
 
-![Chaos symbol in Planechase](https://media.wizards.com/2023/images/daily/chaos_symbol_lg.png)
+![Chaos symbol in Planechase](https://i.ormos.uk/6c/bd/6cbdd54284427502af25416e3ab91c16ee849a7f404f261addf7172eacfc1748.png)
 
 *The Planechase chaos symbol*
 

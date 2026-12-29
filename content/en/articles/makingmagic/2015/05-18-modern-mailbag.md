@@ -82,7 +82,7 @@ It's Modern Week and as I don't have a lot of design for the format, I thought I
 > 
 > — Mark Rosewater (@maro254) [April 24, 2015](https://twitter.com/maro254/status/591639220499783681)
 
-![](http://media.wizards.com/2015/images/daily/cardart_GoblinKaboomist.jpg)
+![](https://i.ormos.uk/72/f1/72f17730447616f59f1ac44991f20cb9b24972b6b3b67049c75a3587c8366479.jpg)
 
 [Goblin Kaboomist](https://web.archive.org/web/20150518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Kaboomist) | Art by [Kev Walker](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kev+Walker%22%5d)
 
@@ -112,7 +112,7 @@ Blue doesn't power pump often (aka "firebreathing"), but it is something that bl
 
 The key is to not let her both tutor for Equipment *and* circumvent their mana cost. Pick one or the other and she'd be much more fair.
 
-![](http://media.wizards.com/2015/images/daily/cardart_StoneforgeMystic1.jpg)
+![](https://i.ormos.uk/ba/b7/bab787a469bb8aec6559656b73bdd5f4e673fceef6d1abf52b94ddcec928a5cb.jpg)
 
 [Stoneforge Mystic](https://web.archive.org/web/20150518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) | Art by [Mike Bierek](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mike+Bierek%22%5d)
 
@@ -172,7 +172,7 @@ I had high hopes, when we created suspend back in *Time Spiral*, but the require
 
 Design designs cool cards which we think players will enjoy using. Preemptively banning areas of design because larger formats might have issues is not how we do things. If the larger formats have problems, they can ban the card. As long as there are smaller environments (Standard and Limited, especially) where we think the card will shine and be beloved, we'll make it.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BirthingPod1.jpg)
+![](https://i.ormos.uk/7b/7b/7b7b1c96e94dc307bc9241d8141bdd01b3a12a3865fd7090d0edbcd2e44e649b.jpg)
 
 [Birthing Pod](https://web.archive.org/web/20150518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) | Art by [Daarken](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Daarken%22%5d)
 
@@ -224,7 +224,7 @@ It's definitely an idea that gets suggested a lot by the fans, and as such we've
 
 [Vedalken Shackles](https://web.archive.org/web/20150518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Shackles) was created by Aaron Forsythe as a cool artifact for blue to play. We don't often make artifacts that can only function in one color, but we felt [Vedalken Shackles](https://web.archive.org/web/20150518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Shackles) was cool enough to make an exception. I believe the design was more a cool one-of design and less something Aaron felt was needed in the Standard environment.
 
-![](http://media.wizards.com/2015/images/daily/cardart_VedalkenShackles1.jpg)
+![](https://i.ormos.uk/5f/a1/5fa18779c9f1f6f64b29eaef61cb7b7dca74a96542e705141db617583a8c9048.png)
 
 [Vedalken Shackles](https://web.archive.org/web/20150518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Shackles) | Art by [Svetlin Velinov](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Svetlin%20Velinov%22)
 
@@ -328,7 +328,7 @@ Poison was crafted in *Scars of Mirrodin* block, so there was both a quick and s
 
 I believe the card was designed partly as a deck-thinner and partly as a way to adjust your colors of mana. It was clearly made open-ended to allow combo potential. But that wasn't, to the best of my knowledge, the driving force behind its design.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Scapeshift.jpg)
+![](https://i.ormos.uk/67/2f/672fd0d74d4c74eff567000e47e92f5ab90a09695ce0228f140154e85e210b40.jpg)
 
 [Scapeshift](https://web.archive.org/web/20150518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) | Art by [Fred Fields](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Fred+Fields%22%5d)
 
@@ -356,7 +356,7 @@ The change is a subtle but important one. Chroma counts the appropriate mana in 
 
 [Amulet of Vigor](https://web.archive.org/web/20150518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amulet+of+Vigor) was made to undo the handicap of cards that enter the battlefield tapped. [Azusa, Lost but Seeking](https://web.archive.org/web/20150518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azusa%2C+Lost+but+Seeking) was made to help you get land onto the battlefield faster to cast giant spells.
 
-![](http://media.wizards.com/2015/images/daily/cardart_AmuletofVigor.jpg)
+![](https://i.ormos.uk/89/81/89817c09210e3b4df2a3b4b81196812dd8879fa35f87c69488f0c28264ea95ed.jpg)
 
 [Amulet of Vigor](https://web.archive.org/web/20150518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amulet+of+Vigor) | Art by [Warren Mahy](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Warren+Mahy%22%5d)
 
@@ -400,7 +400,7 @@ It makes it both slightly harder to parse and prevents part of the cool aspect o
 
 To the best of my knowledge, it was a top-down design trying to make a mechanic that felt very treefolk-y.
 
-![](http://media.wizards.com/2015/images/daily/cardart_DorantheSiegeTower.jpg)
+![](https://i.ormos.uk/d7/f5/d7f52043d525538dd666ac5708340ad9f8210ee649a18ba64c499d7ed1f188e5.jpg)
 
 [Doran, the Siege Tower](https://web.archive.org/web/20150518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doran%2C+the+Siege+Tower) | Art by [Mark Zug](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mark+Zug%22%5d)
 
@@ -444,7 +444,7 @@ Design doesn't tend to design cards specifically for a format, as we don't even 
 
 In design, the card was thought of less as removal and more as changing the creature from one big creature into a bunch of little creatures. This ability was put in green-white because there are times you'll want to turn your big creature into lots of little creatures due to the natural ability of green-white to boost your entire team.
 
-![](http://media.wizards.com/2015/images/daily/cardart_MercyKilling.jpg)
+![](https://i.ormos.uk/9f/26/9f2685ba253006533d90ef7082aa8e7153e7928cfaa1ee6f409b25603a38ecbf.jpg)
 
 [Mercy Killing](https://web.archive.org/web/20150518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mercy+Killing) | Art by [Dave Kendall](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Dave+Kendall%22%5d)
 
@@ -480,7 +480,7 @@ When we were designing Equipment in *Mirrodin*, we were aware we were playing ar
 
 I believe even in their earliest version, the Titans were always Giants.
 
-![](http://media.wizards.com/2015/images/daily/cardart_GraveTitan.jpg)
+![](https://i.ormos.uk/9b/4f/9b4f4aaa66693ed219880ecf310fffe0362c080a264967fe17123b635816c5a4.jpg)
 
 [Grave Titan](https://web.archive.org/web/20150518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan) | Art by [Nils Hamm](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Nils+Hamm%22%5d)
 

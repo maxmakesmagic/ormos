@@ -66,13 +66,13 @@ They did choose a good one to attend though. Aside from Grand Prix Tokyo being t
 
 **Avilla:** "Our population isn't huge and we've only got about 150,000 residents on the island. To have a comparatively smaller pool of players is natural. However, we've been trying very hard to grow our group and one of the ways we can show our support is to show up at every tournament there is."
 
-![](http://media.wizards.com/2016/events/gptok16/gpTokyo2016_Day2_GuamPPTQGPT.jpg)
+![](https://i.ormos.uk/27/48/2748a7335cd8a61352ffc5f401a0836403bc4b066985d782888b84960caab6c9.jpg)
 
 The squad shared with me that they've only got a handful of stores throughout the island, and only a single judge. Thankfully, the only one that they have is a Level 2, which means that they're able to get access to Preliminary Pro Tour Qualifiers and Grand Prix Trials. Their Prereleases have seen around 50 – 70 players on average, while their PPTQs and GPTs draw around 20 – 30, which not too bad considering the player pool.
 
 **Cole-Burch:** "Because the population of Guam is so small, it is difficult to focus a lot of attention on this market, and we understand that. However, what we're trying to do is to assimilate tourists, travelers and expatriates and make them feel like a part of the community. Once people feel comfortable around a group, it makes them more likely to want to play more *Magic*."
 
-![](http://media.wizards.com/2016/events/gptok16/gpTokyo2016_Day2_Guam1.jpg)  
+![](https://i.ormos.uk/cc/40/cc4073d38dec38908af1ed3b574b03bf3a2652bdc2ace60fd229f9e17115ff63.jpg)\
 *From left: Michael Perez, Danielson Quintanilla, Salvador Avilla, Damien Cole-Burch, Michael Quenga*
 
 Cole-Burch was speaking from experience first-hand, because he was previously the outsider of the group. Originally from the United States, he has relocated temporarily to Guam as a military personnel and has been living there for around three years.

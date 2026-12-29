@@ -58,7 +58,7 @@ Javier Luna of Argentina versus Cristian Stone of Chile
 
 Daniel Gaete Quezada of Chile versus David Sologuren of Bolivia
 
-![](http://media.wizards.com/2014/events/gpsan14/The-Top-Tables.jpg)
+![](https://i.ormos.uk/1e/eb/1eeb1def641d4a9d8159438a30fa01ed3a47cf75e778dc6bd7c0a4226cd2d654.jpg)
 
 On table one, Stone was quickly the aggressor, opening up with almost every decent one-drop in the format – [Monastery Swiftspear](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Swiftspear), [Firedrinker Satyr](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firedrinker+Satyr), and [Frenzied Goblin](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frenzied+Goblin). Despite only Forests in play, Luna was clearly Green-Black, since he had [Eidolon of Blossoms](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+Blossoms) in play, and once his Black mana appeared, the signature duo was complete with [Doomwake Giant](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomwake+Giant).
 
@@ -72,7 +72,7 @@ By this time, Luna had taken comfortable control of game one. [Courser of Kruphi
 
 So it was advantage to the Argentinian and the Bolivian, looking to be certain of their first round opponent on Sunday morning by virtue of being the only two perfect records left in the tournament. Of course, 9-0 is no guarantee of a Top 8 finish, but it sure helps, especially when the field is relatively small, and a twelfth win sometime on day two might well be enough to reach the elimination rounds.
 
-![](http://media.wizards.com/2014/events/gpsan14/Luna-and-Quezada.jpg)
+![](https://i.ormos.uk/09/81/0981b063caa0067ebcc20ec2d3ee4bac795ce57b8cf2618ca63aecd2d339fb57.jpg)
 
 *Javier Luna (left) and Daniel Gaete Quezada (right)*
 
@@ -82,7 +82,7 @@ On table two, it was like *Theros* all over again, as [Akroan Crusader](https://
 
 Knowing the incredible pressure he could be under, Sologuren opened on [Elvish Mystic](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic), and it was his early plays that would likely decide this final game. The Red deck would do what the Red deck would do, and it was on Sologuren to find an answer. Blocking wasn't it, when his Mystic fell to [Coordinated Assault](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coordinated+Assault). Having a third land come into play tapped probably wasn't it either, as Quezada soon had another army to rival that of game two. Then Sologuren struck, with [Anger of the Gods](https://web.archive.org/web/20141101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger+of+the+Gods) completely wiping the board. That left Quezada looking to plan B – that's B for Burn.
 
-![](http://media.wizards.com/2014/events/gpsan14/Stone_and_Sologuren.jpg)
+![](https://i.ormos.uk/3c/85/3c854735b735cd418e9f21566ee4898b4ff58d305e95c9058e042cb879684870.jpg)
 
 *David Sologuren (left) and Cristian Stone (right)*
 
@@ -98,7 +98,7 @@ Back at Luna v Stone, the Chilean Stone was putting up a dogged fight off his mu
 
 So with the final round ticking down, we knew our undefeated matchup for Sunday morning. It would be Argentina's Javier Luna, playing Green-Black Enchantress, against Bolivia's David Sologuren, with Temur.
 
-![](http://media.wizards.com/2014/events/gpsan14/Luna_and_Sologuren.jpg)
+![](https://i.ormos.uk/be/3d/be3dddd419488755b7f82705c401e8c89d4bb96e5c4d61d3eec36a3801d564b0.jpg)
 
 *Javier Luna (left) and David Sologuren (right)*
 

@@ -70,7 +70,7 @@ The main difference between Release events and Prerelease events is that Prerele
 
 When I go to a Release event, I try to do as many drafts as I can fit in. I've been known to coerce random players in the shop into drafts just to make sure they keep firing. At my local shop, I'm That Guy. The way I see it, I have a Pro Tour to commentate in just a few weeks. Work research and such, you know.
 
-![](http://media.wizards.com/2016/images/daily/cardart_AP_Wild-Research.jpg)
+![](https://i.ormos.uk/25/df/25df1891915faa00f656766e86df399e685ee0765d6dacc8f8a3a7129b1e22dc.jpg)
 
 [Wild Research](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Research) | Art by [Gary Ruddell](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Gary+Ruddell%22%5d)
 
@@ -86,7 +86,7 @@ One goal I bring in, whether I'm drafting or playing anything else, is to win as
 
 One note on booster packs and Release events (which also applies to Prerelease events). Don't just crack those packs open. I am known for being averse to this, and here's why it bothers me: it's a loss of value. It's a disturbance in the value force, and I feel it every time you just randomly crack open a booster for no reason. It hurts me. A jellyfish loses its tentacles every time you crack a pack for no value, I swear.
 
-![](http://media.wizards.com/2016/images/daily/Man-o-War-tentacles.png)
+![](https://i.ormos.uk/f4/bd/f4bd8a734a7bf4af9ee8879ab122c5d1b78e67b8467dc3087766669a2ef40842.png)
 
 *This jellyfish specifically.*
 

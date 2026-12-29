@@ -207,7 +207,7 @@ Last week, Standard had hit a sweet spot. Just about every archetype was viable:
 
 Rock-Paper-Scissors is a reasonably simple game wherein each choice has the same chance to be victorious. Countless **Magic** metagames have been referred to as Rock-Paper-Scissors metas. However, **Magic**'s take on Rock-Paper-Scissors isn't quite as cut-and-dried as the original version. In **Magic**, Rock doesn't always beat Scissors.
 
-![](http://media.wizards.com/images/magic/daily/pr/pr205_GreenSun.jpg) 
+![](https://i.ormos.uk/df/f9/dff93178e2335bd8a869ae47e5c4420b4dfb4faa6946f9c38ff9da0e6fde5f73.jpg)
 
 Green Sun's Zenith | Art by [David Rapoza](https://web.archive.org/web/20120726000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22david+rapoza%22])
 
@@ -219,7 +219,7 @@ These three categories were somewhat evenly represented in the **Magic Online** 
 
 Let's take a look at the 4–0 decks from last Saturday's Daily Events:
 
-![](http://media.wizards.com/images/magic/daily/pr/pr205_chart1.jpg) 
+![](https://i.ormos.uk/64/3b/643b73053e4a2ae3fb73a135c7c515ffba38399018186bf0ea64442535428b3c.jpg)
 
   
 
@@ -580,7 +580,7 @@ Red-White Humans has the most aggressive potential of any Standard archetype. Th
 
 Delver is back on top and a lot of the lists make it hard to attack using the normal methods. I recommend playing a stock Delver list or an aggressive deck that has access to Bonfire of the Damned. Make sure you side in a Dismember or two against Delver opponents in the coming week; you don't want to find yourself cold to Hero of Bladehold when you're down a game. ***Magic** 2013* will make a splash on **Magic Online** in the very near future and we'll see the format evolve.
 
-![](http://media.wizards.com/images/magic/daily/pr/pr205_Dismember.jpg) 
+![](https://i.ormos.uk/63/36/633684e7340640db5fc6164ce59598aba445b4bfbf4c9eca4c3bc8c640a4832f.jpg)
 
 Dismember | Art by [Terese Nielsen](https://web.archive.org/web/20120726000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22terese+nielsen%22])
 
@@ -588,7 +588,7 @@ Dismember | Art by [Terese Nielsen](https://web.archive.org/web/20120726000000/h
 
 When we last checked in on *Innistrad* Block Constructed, the format was dominated by Black-Red-Green decks. The deck had become so dominant that is was extremely rare to see any player of note piloting any other deck. Things have changed, though, and the format has opened up a bit in response to the homogenous nature of the Black-Red-Green deck. Let's take a look at what decks managed 4–0 finishes in last Saturday's Daily events:
 
-![](http://media.wizards.com/images/magic/daily/pr/pr205_Chart2.jpg) 
+![](https://i.ormos.uk/28/38/2838660f3604ec22c2bc545aaa57fe4833cb68ce039c8c82ed6fcda475edc75f.jpg)
 
   
 

@@ -62,7 +62,7 @@ The deck plays some of the most powerful midrange cards available in Standard at
 
 Tao calls the Planeswalkers the deck's "card advantage machines," generating value and proving difficult to remove.
 
-![](http://media.wizards.com/2016/events/gppor16/Jiachen-Tao.jpg)  
+![](https://i.ormos.uk/18/5a/185ac0cb27a9dfcf518b32ad3b0e9932edb86f5d713afc3c08f7a9a68cb5d62f.jpg)\
 *Jiachen Tao* 
 
 "I think not many decks are well-equipped to attack Planeswalkers right now, so that's good," Tao said. "There's not a lot of resilient creature beat-down, and not a lot of decks are playing cards like [Ruinous Path](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruinous+Path) or [Anguished Unmaking](https://web.archive.org/web/20160814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anguished+Unmaking). You generally get to gain value from your Planeswalkers for one or two turns." 

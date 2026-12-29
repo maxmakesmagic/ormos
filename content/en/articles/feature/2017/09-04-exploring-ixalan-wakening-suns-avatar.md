@@ -91,7 +91,7 @@ Let's take a look at the prompt the art team sent artist Tyler Jacobson:
 
 Based on this, here's where Tyler ended up:
 
-![Art by Tyler Jacobson](http://media.wizards.com/2017/images/daily/c4rd4r7_S0YGjlEEiy.jpg)
+![Art by Tyler Jacobson](https://i.ormos.uk/03/73/0373a151dfa5a9674ea79c3cd99a7c548242ac24a0911bcc81d52f7e535b382e.jpg)
 
 Art by [Tyler Jacobson](https://web.archive.org/web/20170904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler+Jacobson%22%5d)
 

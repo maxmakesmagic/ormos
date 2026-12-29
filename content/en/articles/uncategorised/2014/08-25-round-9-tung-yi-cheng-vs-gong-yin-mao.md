@@ -48,7 +48,7 @@ Both players were undefeated heading into the final round of Day 1 of GP Beijing
 
 Mao's opening [Elvish Mystic](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) was scorched by a [Searing Blood](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blood). Cheng followed up with a pair of [Ash Zealot](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ash+Zealot)s, who started pinging away at Mao's life total. Mao summoned a [Reaper of the Wilds](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+of+the+Wilds) and passed. I stood up to try and take a photo, and by the time I had the lens cap off, Cheng had played a flurry of removal, there was an adjustment of life totals, and suddenly a slightly ill-looking Mao was reaching for his sideboard. Length of first game: two minutes, twelve seconds. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/r9_mao.jpg)
+![](https://i.ormos.uk/c8/3e/c83e0fb551171ae4cbef002e95863ed1caf2d14ec9d60461fccb3bbbcbd01337.jpg)
 
 *Mao's slightly shellshocked expression is perfectly understandable at this juncture.* 
 
@@ -56,7 +56,7 @@ Mao's opening [Elvish Mystic](https://web.archive.org/web/20140825000000/http://
 
 A pair of [Sylvan Caryatid](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid)s did a pretty decent job of clogging the ground up for Mao in the early stages of game 2. Cheng's [Boros Reckoner](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner) was Abruptly Decayed, but Mao's Polukranos suffered the same fate as Prometheus, Cheng sending a [Chandra's Phoenix](https://web.archive.org/web/20140825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Phoenix) cracking in overhead unchallenged. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpbei14/r9_cheng.jpg)
+![](https://i.ormos.uk/d4/5a/d45a2fa5995dfc0b464bbc78693725ff01e6209792c2689b985339263b6a7147.jpg)
 
 *Cheng does the math on just how fast he can set you on fire.* 
 

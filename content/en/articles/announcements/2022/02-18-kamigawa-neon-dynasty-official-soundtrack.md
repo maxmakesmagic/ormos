@@ -94,7 +94,7 @@ Hook up your amp and plug in your studio headset. This is the *Kamigawa: Neon Dy
 
 # *Kamigawa: Neon Dynasty* Official Soundtrack
 
-![NEO Official Soundtrack](https://media.wizards.com/2022/images/daily/723nsdyyBE.png)
+![NEO Official Soundtrack](https://i.ormos.uk/a5/36/a536d9c5fe14c53b8783ab519d71868715c0f68b2ee54288c5eaa76fac85e633.png)
 
 Listen to the complete album with [your favorite music service](https://ffm.to/neondynasty).
 

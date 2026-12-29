@@ -63,7 +63,7 @@ render_recovery: []
 ---
 The Pro Tour Qualifier (PTQ) [page](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule) for Pro Tour *Battle for Zendikar* is now live! There, you'll be able to find a schedule of *Magic Online* PTQs that could net you an invitation to Pro Tour *Battle for Zendikar*!
 
-![](http://media.wizards.com/2015/dftyuvbd564776rvf/FEAT20150309_9ztptahx61.jpg)
+![](https://i.ormos.uk/4a/5d/4a5d7bdbb979399f895ebf7d8060ad5b88c4816da6e047ed90574826a3ab3ed9.jpg)
 
 Art by [Michael Komarck](https://web.archive.org/web/20150525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Michael+Komarck%22])
 

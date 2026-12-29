@@ -74,7 +74,7 @@ Martell, Hoaen and Spaulding's team were a bit more color dynamic, sporting Gree
 
 **(23) William Jensen (Blue-Red) vs. Ian Spaulding (Green-Blue)**
 
-**![](http://media.wizards.com/2016/events/gpdc16/SF---%286%29-Duke,-%2823%29-Jensen,-%281%29-Turtenwald.jpg)**
+**![](https://i.ormos.uk/5f/47/5f47517a9bdf04967339b164457a83c8bf80351b605f10d86f6e054cf2486da9.jpg)**
 
 In the first game, Jensen had a steady stream of rares with [Jori En, Ruin Diver](https://web.archive.org/web/20160313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jori+En%2C+Ruin+Diver); [Noyan Dar, Roil Shaper](https://web.archive.org/web/20160313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noyan+Dar%2C+Roil+Shaper); and [Eldrazi Displacer](https://web.archive.org/web/20160313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Displacer). Despite these hitters, he was having a bit of trouble stabilizing each turn. It wasn't his fault. Board dominance is hard when your opponent has a turn-three [Nissa, Voice of Zendikar](https://web.archive.org/web/20160313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Voice+of+Zendikar).
 
@@ -102,7 +102,7 @@ Before we go on, let's check in with the other matches.
 
 **(4) Reid Duke (Red-White) vs. Rich Hoaen (Black-Green)**
 
-**![](http://media.wizards.com/2016/events/gpdc16/SF--Martell,-Hoaen-and-Spaulding.jpg)**
+**![](https://i.ormos.uk/2c/e7/2ce788a5892f1490ca5f052b0abedd9bd560fce3eff172364203d9f64b2fb766.jpg)**
 
 Reid Duke's Allies deck came out of the gates as it had to—as aggressively as it could. [Makindi Aeronaut](https://web.archive.org/web/20160313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Makindi+Aeronaut), [Slab Hammer](https://web.archive.org/web/20160313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slab+Hammer), and [Spawnbinder Mage](https://web.archive.org/web/20160313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawnbinder+Mage) wasn't the *most* aggressive, but it could do something.
 
@@ -122,7 +122,7 @@ Team Hoaen, Martell and Spaulding went up 1-0.
 
 **(1) Owen Turtenwald (Red-White) vs. Tom Martell (White-Black-blue)**
 
-**![](http://media.wizards.com/2016/events/gpdc16/SF---Martell,-Spaulding,-Hoaen-2.jpg)**
+**![](https://i.ormos.uk/e6/94/e6946adc3b62b8fb2c71ede28d92549d40d3f74048ea2d3ecfbfc00ca538dba7.jpg)**
 
 In the third match, Owen Turtenwald's starter was stocked with removal and kept Tom Martell's open to a crawl. The only creature Martell could stick was a [Vampire Envoy](https://web.archive.org/web/20160313000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Envoy). And even that wasn't safe to attack.
 

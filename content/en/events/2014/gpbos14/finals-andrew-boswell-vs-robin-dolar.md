@@ -72,7 +72,7 @@ First [Liliana of the Veil](https://web.archive.org/web/20140727000000/http://ga
 
 Between games Boswell kept his strength up with a dinner-sized salad. A mulligan from Dolar meant more valuable eating time. Dolar stayed on six and they were off.
 
-![](http://media.wizards.com/2014/events/gpbos14/Dolar-Finals.png)
+![](https://i.ormos.uk/0c/dd/0cdd28c22c3fc505a375d2c591085fa663a18cc501c3ed2a34302a0df6109b00.png)
 
 *Robin Dolar* 
 
@@ -94,7 +94,7 @@ And STILL Dolar's deck refused to cough up the land he needed. The toll of the l
 
 He paid two life to get it untapped, and then attacked with his Confidant to get it off the board before it could ruin his plans. Boswell obliged. Dolar spent his precious three mana on [Lingering Souls](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls). The finish line was in sight for Dolar. Boswell knew he had to act. He tapped out of green mana for a second [Tarmogoyf](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) and a [Scavenging Ooze](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze). It was a game of inches: Boswell at 7, Dolar at 5. 
 
-![](http://media.wizards.com/2014/events/gpbos14/Boswell-finals.png)
+![](https://i.ormos.uk/b4/1f/b41f8be4638bdf2230ce4113def8c14788043203548723a8dcc72ada2ebe6611.png)
 
 *Andrew Boswell* 
 

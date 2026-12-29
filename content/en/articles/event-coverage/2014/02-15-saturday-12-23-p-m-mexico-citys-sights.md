@@ -54,7 +54,7 @@ While there have been some incredible destinations for *Magic* events over the l
 
 Mexico City's architecture includes maintained examples of 16th century colonial buildings, as well as examples of Aztec architecture from before the colonization period of Mexico's history.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/historicaldistrict.jpg)
+![](https://i.ormos.uk/d7/9f/d79fbfc66357908b17960ddde3d0bb340412db6a48a7cfeac75b742812463777.jpg)
 
 *This is just one piece of the many sculptures, displays, and fine displays of architecture that emcompasses the historical district of Mexico City. This particular display is only a short 10 minute walk away from the Grand Prix venue.*
 
@@ -64,7 +64,7 @@ However, if you're in the region, why not take a bit of a trek out of the main c
 
 That's what a group of judges and staff did on Thursday when they got in. Level 2 judge and Sao Paulo resident Leonardo Martins, artist Lucas Graciano, and a slew of other staff members and members chose to explore, as the group may a trip out to Teotihuacan, one of the most famous pre-colonial cities from the Americas history, dating back to the early AD period.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/leonardo_pyramids.jpg)
+![](https://i.ormos.uk/f0/97/f09727fafd009838bd84bcc9c5dcac3586d7678647f84f102036bc652136f37a.jpg)
 
 *Photo credit: Level 2 Judge Leonardo Martins*
 
@@ -72,7 +72,7 @@ That's what a group of judges and staff did on Thursday when they got in. Level 
 
 "The experience was surreal," said Lucas Graciano, who went along with the group of players and staff to check out the Teotihuacan pyramids. Graciano also had a chance to visit the National Museum of Anthropology as well as the Museum of the Great Temple, one of the primary temples of the Aztec capital city before Mexico City became what it is today.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpmex14/leonardo_tour.jpg)
+![](https://i.ormos.uk/29/d1/29d1850ed96c655c711a5443821418fa8bc33c55cfe1cbf6629386b58eaad42a.jpg)
 
 *The Grand Prix Mexico City Teotihuacan tour group all together on the bus.*
 

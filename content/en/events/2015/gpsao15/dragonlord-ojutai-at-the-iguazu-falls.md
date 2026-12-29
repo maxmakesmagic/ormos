@@ -56,17 +56,17 @@ One of the best parts of the Grand Prix circuit is that it brings us to beautifu
 
 The Iguazu Falls (also spelled Iguazú, Iguassu, or Iguaçu) are one of the biggest waterfalls in the world, and I had always wanted to see them. They are located on the border of Brazil and Argentina–a ninety-minute flight away from São Paulo–but since my ticket from Amsterdam to São Paulo stipulated a minimum stay of 7 nights, I had enough days to add a return flight to Iguazu to my itinerary. Fellow coverage reporter Chapman Sim joined in, and off we went!
 
-![](http://media.wizards.com/2015/events/gpsao15/Brazilian-Side.jpg)  
+![](https://i.ormos.uk/47/50/4750dc621ab84a77fdd6e8c2aeb9bd0ccdca45fb8f45df6b4b9ba56ad83ac6dc.jpg)\
 *The view from the Brazilian side.*
 
 The Iguazu Falls area stretches along an edge of several kilometers and is divided into 275 separate falls, depending on water level and counting method. There are numerous walkways allowing for spectacular vistas.
 
-![](http://media.wizards.com/2015/events/gpsao15/Argentinian-Side.jpg)  
+![](https://i.ormos.uk/51/dd/51dd4a6a511198d54ecaa150b94362190de2fd8705a9cae58dce4f76373bd6bc.jpg)\
 *The view from the Argentinian side.*
 
 The Iguazu Falls were truly an impressive sight and rank among the top natural wonders that I've seen in my life. But what does all of this have to do with Standard? Well, as it turns out, Dragonlords enjoy waterfalls as well. We found this winged friend soaring over the falls:
 
-![](http://media.wizards.com/2015/events/gpsao15/Things-To-Come.jpg)  
+![](https://i.ormos.uk/f8/ec/f8ecabb844b0fe14dde2866117b01d89a4c1117634f3de1d07f752f677f2402d.jpg)\
 *A sign of things to come this weekend?*
 
 Whatever else the tournament has in store for us, Chapman and I can safely say we've made the most of the trip. Hopefully, next time, you can too!

@@ -137,7 +137,7 @@ He described one of his favorite sequences for Sultai: "You play a morph on turn
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scout+the+Borders)](https://web.archive.org/web/20150204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scout+the+Borders)
 
- ![](http://media.wizards.com/2015/images/symbols/icon_heart.png)
+ ![](https://i.ormos.uk/41/74/4174156e508936bd6678d4dce8b42c0cbc41fcd5f7c6c062f335447579ae5b61.png)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hooting+Mandrills)](https://web.archive.org/web/20150204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hooting+Mandrills)
 
@@ -163,7 +163,7 @@ Woodrow is a friend of mine and was teaming with Kenji for the team [Grand Prix 
 
 Woodrow, Kenji, and their teammate Robin had done a few practice builds as well as the normal slew of drafts and Prereleases before heading down to California to battle in the team Grand Prix.
 
-![](http://media.wizards.com/2015/images/daily/cardart_SecretPlans.jpg)
+![](https://i.ormos.uk/4b/f9/4bf9be74dcbbb17992162bfd3abd6a0cb5e2634eee68096c005c7aafd7806e15.jpg)
 
 [Secret Plans](https://web.archive.org/web/20150204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Secret+Plans) | Art by [Daarken](https://web.archive.org/web/20150204000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Daarken%22%5D)
 

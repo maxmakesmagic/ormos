@@ -72,7 +72,7 @@ render_recovery: []
 
 ## *March of the Machine* Out Tomorrow!
 
-![March of the Machine logo](https://media.wizards.com/2022/images/daily/en_XgPR556ttyOM.png) 
+![March of the Machine logo](https://i.ormos.uk/54/90/5490b7d9481b081e251d8ff99abacfc66cd0d7ef1936f82797bcf9dbd36b54d2.png)
 
 The end is nigh!
 
@@ -86,7 +86,7 @@ We have new goodies coming to the Store tomorrow alongside the release of *March
 *   New Praetor card styles
 *   Sticker bundle, featuring Chandra, Borborygmos & Fblthp, and Yargle & Multani stickers
 
-![Chandra sticker, with Chandra, hair and finger aflame, blowing out her finger and her hair goes out at the same time](https://media.wizards.com/2023/images/daily/sw7cu3hodr5g.gif) ![Borborygmos & Fblthmp sticker, with Fblthp popping up on Borborygmos's head, waving](https://media.wizards.com/2023/images/daily/ya9po2ospito.gif) ![Yargle & Multani sticker, with Multani clinging to Yargle while Yargle slaps away a spiky metallic Phyrexian sphere](https://media.wizards.com/2023/images/daily/si2rebifraph.gif) 
+![Chandra sticker, with Chandra, hair and finger aflame, blowing out her finger and her hair goes out at the same time](https://i.ormos.uk/39/df/39dff6e511aff88b8d88d42afb00a5ca22b1ef2e580fef06ba68f01674baa66e.gif) ![Borborygmos & Fblthmp sticker, with Fblthp popping up on Borborygmos's head, waving](https://i.ormos.uk/9f/d8/9fd8180c73379c9aff5b7863c9cbd80c042f24f7a43b2a668f99d0abbfdde781.gif) ![Yargle & Multani sticker, with Multani clinging to Yargle while Yargle slaps away a spiky metallic Phyrexian sphere](https://i.ormos.uk/60/d2/60d25b80dd2ab5428d4c7a2eb96703335a6e59d9072d5c4929d8cf6ca0f60e71.gif)
 
 Visit the *MTG Arena* Store in game tomorrow to pick up these and more!
 
@@ -102,13 +102,13 @@ Packs awarded are from *March of the Machine*.
 
 ## Arena Open: *March of the Machine* April 29–30
 
-![Arena Open: March of the Machine happening April 29–30](https://media.wizards.com/2023/images/daily/wrodrinez1ju.jpg) 
+![Arena Open: March of the Machine happening April 29–30](https://i.ormos.uk/42/e1/42e123d59d22c7830f47ac6e5f863f92fa6bc1e075aece48ab553bc0a82043d6.jpg)
 
 Get your Sealed and Draft skills limbered up, because [the next Arena Open](/en/articles/mtg-arena/2023/04-17-arena-open-march-of-the-machine-april-2930) is coming up fast! April 29–30, compete over two days in *March of the Machine* Sealed (Best-of-One and Best-of-Three) and *March of the Machine* Traditional Draft matches for up to $2,000 and an invitation to the May 13 Qualifier Weekend event.
 
 Every participant in this Arena Open will receive the Atraxa avatar!
 
-![Atraxa avatar entry reward for Arena Open: March of the Machine](https://media.wizards.com/2023/images/daily/avatar_full_atraxa.png) 
+![Atraxa avatar entry reward for Arena Open: March of the Machine](https://i.ormos.uk/c0/0b/c00b05358e10631eb134dec8191d8d9a9b660fc8fcf8ffa835c313d6299b63da.png)
 
 ## EVENT SCHEDULE
 
@@ -191,7 +191,7 @@ The April 2023 Ranked Season begins March 31 at 12:05 p.m. PT and ends on April 
 *   **Diamond Reward**: 4 *March of the Machine* packs + 1,000 gold + Stoke the Flames card style + Faerie Mastermind card style
 *   **Mythic Reward**: 5 *March of the Machine* packs + 1,000 gold + Stoke the Flames card style + Faerie Mastermind card style
 
-![Stoke the Flames card style](https://media.wizards.com/2023/images/daily/card_style_stoke_the_flames.png) ![Faerie Mastermind card style](https://media.wizards.com/2023/images/daily/card_style_faerie_mastermind.png) 
+![Stoke the Flames card style](https://i.ormos.uk/4d/f8/4df8373b983bde5666819ae3b81a30460e5034f189eff8d971ca8822ffa049d7.png) ![Faerie Mastermind card style](https://i.ormos.uk/e3/33/e33390936da5906635c23f2834a5dadcf4dcbfd70844065beee7ebe79cb14a70.png)
 
 * * *
 
@@ -206,5 +206,5 @@ Keep up with the latest *MTG Arena* news and announcements on:
 *   [*MTG Arena* YouTube channel](https://www.youtube.com/channel/UCjfPrgkpGi_5GCMDhxJwfpA)
 *   [*Magic: The Gathering* Discord channel](https://discord.gg/wizards-magic)
 
-![Rock pet of the month for April 2023](https://media.wizards.com/2023/images/daily/pet_rock.gif)  
+![Rock pet of the month for April 2023](https://i.ormos.uk/a5/82/a582eca80e2001135750c264db1e59aa097c2c669aa61264e9f06493ddcb40a3.gif)\
  Get the Rock pet of the month in the *MTG Arena* Store!

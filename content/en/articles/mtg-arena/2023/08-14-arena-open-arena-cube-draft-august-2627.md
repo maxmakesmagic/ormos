@@ -62,7 +62,7 @@ render_recovery: []
 ---
 The *Arena Cube* is back with a refreshed card list, and with it a way to show your talent for adapting to—and winning at—a format known for its powerful *Magic* cards. On August 26–27, you'll have the opportunity to flex in the Arena Open: *Arena* Cube where you can win up to $2,000 and maybe even an invitation to the next Qualifier Weekend!
 
-![Seasoned Pyromancer artwork by Cynthia Sheppard](https://media.wizards.com/2023/images/daily/art_seasoned_pyromancer.jpg)
+![Seasoned Pyromancer artwork by Cynthia Sheppard](https://i.ormos.uk/97/b8/97b895ce7e6a409bc2751e9a2ab88c6a3690fe0644fc6e51ff2628d72429e05a.jpg)
 
 Seasoned Pyromancer | Art by [Cynthia Sheppard](https://web.archive.org/web/20230814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5b%22Cynthia%20Sheppard%22%5d)
 
@@ -85,7 +85,7 @@ You may enter Day 1 events as many times as you like, but you can only claim one
 
 Everyone who enters will receive the Halo Fountain sleeve:
 
-![Halo Fountain card sleeve reward in MTG Arena's Arena Open: Arena Cube event](https://media.wizards.com/2023/images/daily/sleeve_halo_fountain.png) 
+![Halo Fountain card sleeve reward in MTG Arena's Arena Open: Arena Cube event](https://i.ormos.uk/d7/cb/d7cb89fca3c464ab64fce40c3b0a16ef67fc2702f1328362f8221f4a97acccbf.png)
 
 ### Day 1 Event Details
 

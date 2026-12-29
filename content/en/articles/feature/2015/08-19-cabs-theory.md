@@ -99,7 +99,7 @@ These are the card types that makes up a good CABS deck.
 
 There is more to the equation, however.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Jayemdae-Tome.jpg)
+![](https://i.ormos.uk/13/76/137668f693358908f6fbaa2e137ff4936ecf144995ff3998cd546196fe2e53a9.jpg)
 
 [Jayemdae Tome](https://web.archive.org/web/20150819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jayemdae+Tome) | Art by [Donato Giancola](https://web.archive.org/web/20150819000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Donato+Giancola%22%5D)
 
@@ -129,7 +129,7 @@ I played basketball when I was in high school. It was pretty much all I thought 
 
 But the coaches liked enough of what they saw in me, and gave me a chance. The problem was that I had never played real organized basketball before. I didn't even know how to do most of the practice drills. You know—the drills the other players had been doing since they were small children. I could do the actual actions within in the drill, but the drills themselves were foreign to me.
 
-![](http://media.wizards.com/2015/images/daily/LO20150818_Put-Me-In.png)
+![](https://i.ormos.uk/f3/4c/f34c4cc70bda97ee9fc05eca97f3451c466556ac0464eed670cc51011f7a1b14.png)
 
 *Put me in, Coach!*
 

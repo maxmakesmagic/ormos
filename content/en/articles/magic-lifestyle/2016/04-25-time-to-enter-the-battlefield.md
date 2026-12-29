@@ -89,7 +89,7 @@ The lengthy production timeline was a challenge for everyone, but Kornhauser kne
 
 "Discussing the challenges of this project feels like an impossible task unto itself," Kornhauser said. "While I had been making films and videos for a decade or so, I had never attempted a project of this size. We struggled to not become overwhelmed by the scale of it. Shooting for two years as a two-man crew is not something I'd recommend to others. Once we completed production in early 2015, I was locked in the editing room for about a year. Combing through hundreds of hours of interviews and forming a story structure is a really stressful experience. Nate and I would meet in person and rearrange story elements on a table like puzzle pieces. We put more into this project than anything we've ever worked on, and I think it really shows. We became very attached to the characters we featured and it was very important to us that we tell their stories well."
 
-![Reid Duke, William “Huey” Jenson, and Owen Turtenwald](http://media.wizards.com/2016/images/daily/ML20160425_PGO.jpg)
+![Reid Duke, William “Huey” Jenson, and Owen Turtenwald](https://i.ormos.uk/fa/49/fa498c366ef180e0a07b7036ea45a93863652b79895f91fd20fad9afef821639.jpg)
 
 *From left: Reid Duke, William "Huey" Jenson, and Owen Turtenwald*
 

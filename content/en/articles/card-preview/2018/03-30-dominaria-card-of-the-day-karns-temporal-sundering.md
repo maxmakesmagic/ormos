@@ -64,7 +64,7 @@ Each day this week, we've been looking at a card that touches on some part of Do
 
 Today we're looking at some of the most spectacular art in the set, from Noah Bradley: Karn's Temporal Sundering.
 
-![Karn's Temporal Sundering](https://media.wizards.com/2018/images/daily/c4rd4r7_YRiHlibeI9.jpg)
+![Karn's Temporal Sundering](https://i.ormos.uk/8c/43/8c43a5b67840e0d3353af0aa43aba736f4f6b4e7b6dd599f49e653619e08f24b.jpg)
 
 Karn's Temporal Sundering | Art by [Noah Bradley](https://web.archive.org/web/20180330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5b%22Noah%20Bradley%22%5d)
 

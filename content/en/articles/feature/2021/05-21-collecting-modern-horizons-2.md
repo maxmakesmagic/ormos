@@ -128,7 +128,7 @@ Now, let's look at the Collector Booster! The Collector Booster for *Modern Hori
 
 Here is a visual showing the breakdown of a *Modern Horizons 2* Collector Booster:
 
-![MH2 Collector Booster breakdown](https://media.wizards.com/2021/images/daily/en_XOBJEUVfaY.jpg)
+![MH2 Collector Booster breakdown](https://i.ormos.uk/21/8b/218b4b3b20b137771dbeb2488d45cd233d40ad2bb82a3da1c4c904824b4fbf47.jpg)
 
 # Foil Etched
 

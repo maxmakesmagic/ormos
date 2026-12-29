@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/teamlogos/basic.jpg)
+![](https://i.ormos.uk/4e/38/4e38fe470d67edfc3152bc3329bbd066a1134409007b67b36cd16e34b2d57491.jpg)
 
 With half of the team traveling to their first Pro Tour, Basic features relatively fresh faces from Ireland, England, Wales, and Canada as they throw their hat in the ring and prepare to take on the Pro Tour together.
 

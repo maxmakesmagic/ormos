@@ -62,7 +62,7 @@ On the other side sat Wang Yichen, playing in his first-ever Grand Prix Top 8. H
 
 It was to be a mirror match in the finals, as both players piloted the Green-Black Delirium deck that was a staple of Standard before rotation and the arrival of *Kaladesh.* The deck lost steam leading up to last week's Pro Tour as an influx of combo decks — most notably [Aetherworks Marvel](https://web.archive.org/web/20161023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel) with [Emrakul, the Promised End](https://web.archive.org/web/20161023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Promised+End) — held keep it down. But with the combo decks falling out of popularity and small creature decks populating the format here in Rhode Island, Black-Green Delirium was very well-positioned, and four copies made their way into the Top 8 as a result.
 
-![](http://media.wizards.com/2016/events/gppro16/f_DSC_0067.jpg)
+![](https://i.ormos.uk/de/dc/dedca66ea5b54e0458da6e27d0b337d1a960aa6bab55963c2dfabdb9f68644e3.jpg)
 
 # The Games
 
@@ -74,7 +74,7 @@ However, the move backfired a bit for Wang, since putting the land into the grav
 
 The second game saw the board bog down once again the early turns, until Wang deployed [Tireless Tracker](https://web.archive.org/web/20161023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tireless+Tracker), a card that would be a threat for the rest of the game as it slowly gave him card advantage. But, while the Tracker was a good long-term plan, Manfield had a much more effective immediate one. [Noxious Gearhulk](https://web.archive.org/web/20161023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noxious+Gearhulk) took down the Tracker and put Manfield ahead on board, forcing Wang to use removal but still being 2-for-1'ed in the exchange.
 
-![](http://media.wizards.com/2016/events/gppro16/f_DSC_0062.jpg)
+![](https://i.ormos.uk/ce/c5/cec550508c199cbd9f0b7f17ab90b8f96dac3654439f15b1fc4d61041f939697.jpg)
 
 Manfield was pulling ahead in the long game, but [Sylvan Advocate](https://web.archive.org/web/20161023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate) Wang had been leaning on since the second turn was now a 4/5 and taking chunks out of Manfield's life total, sending him down to 7 life evenas it risked soon becoming irrelevant as the late game hit. The next volley was [Transgress the Mind](https://web.archive.org/web/20161023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transgress+the+Mind) for Manfield, stripping Emrakul from Wang's hand and clearing the way for his own on the next turn.
 

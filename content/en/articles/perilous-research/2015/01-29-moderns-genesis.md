@@ -71,7 +71,7 @@ Welcome to Time Travel Week here at Perilous Research, DailyMTG.com's exclusive 
 
 Last week, we took a glance at the potential future of Modern. Modern is only four years old, but the format has already developed into one of the most loved and diverse Constructed formats of all time. With recent changes to Modern, a lot of [Birthing Pod](https://web.archive.org/web/20150129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) players are looking for a new weapon of choice. By examining the winning decks that laid the groundwork for Modern as a format when it was still in its infancy, we can learn more about the raw power levels that are available in Modern strategies that may have been forgotten. Today, we'll be digging through Modern's past for clues that may lead us to the most powerful decks of the future.
 
-![](http://media.wizards.com/2015/images/daily/cardart_CastThroughTime.jpg)
+![](https://i.ormos.uk/8d/69/8d698a1a6094ad69543768967bad790d498eb1e11d9bd281b323cf2b30028294.jpg)
 
 [Cast Through Time](https://web.archive.org/web/20150129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cast+Through+Time) | Art by [Zoltan Boros & Gabor Szikszai](https://web.archive.org/web/20150129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Zoltan+Boros+&+Gabor+Szikszai%22%5D)
 

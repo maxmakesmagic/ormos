@@ -129,7 +129,7 @@ Second, this change affects the accuracy of all replays captured prior to the ch
 *   With that mana floating, the player casts [Wee Dragonauts](https://web.archive.org/web/20160126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wee+Dragonauts).
 *   The red floating mana must then be selected to designate that it's paying the generic mana required to cast [Wee Dragonauts](https://web.archive.org/web/20160126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wee+Dragonauts).
 
-![](http://media.wizards.com/2015/mtgo/mana_then_cast.gif)
+![](https://i.ormos.uk/34/cb/34cbefd7582a8c1780c965380f5b683b0c8334771945c5f0f6fc3d14d893fbfc.gif)
 
 **Casting a spell, then tapping for mana:**
 
@@ -137,7 +137,7 @@ Second, this change affects the accuracy of all replays captured prior to the ch
 *   Using any combination of lands, the player then generates enough mana to cast [Wee Dragonauts](https://web.archive.org/web/20160126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wee+Dragonauts). In this example, the player taps one Island and two Mountains.
 *   Mana is automatically consumed and [Wee Dragonauts](https://web.archive.org/web/20160126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wee+Dragonauts) is cast.
 
-![](http://media.wizards.com/2015/mtgo/cast_then_mana.gif)
+![](https://i.ormos.uk/aa/af/aaafae999422fc8f98526eabf5663e0ad1f7b2dfc80ad77ce0aa783c62b51acc.gif)
 
 [Top](#top)
 

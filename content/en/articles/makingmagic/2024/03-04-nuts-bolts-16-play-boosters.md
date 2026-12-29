@@ -165,7 +165,7 @@ For example, a Play Booster is guaranteed to have at least one rare or mythic ra
 
 For each color, I will look at the common creature slots, including what we call "keyword distribution" (it says roughly how many of each keyword will appear at common), then the common spell slots, and finally the uncommon numbers for creature and noncreature slots.
 
-### ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png) White
+### ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png) White
 
 <table>&#10;	<tbody>&#10;		<tr>&#10;			<td><strong>Common Creatures (Play Booster)</strong></td>&#10;			<td><strong>Common Creatures (Draft Booster)</strong></td>&#10;		</tr>&#10;		<tr>&#10;			<td>CW01: One-mana creature</td>&#10;			<td>CW01: One-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CW02: Two-mana creature</td>&#10;			<td>CW02: One or two-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CW03: Two-mana creature</td>&#10;			<td>CW03: Two-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CW04: Two-mana creature</td>&#10;			<td>CW04: Two-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CW05: Three-mana creature</td>&#10;			<td>CW05: Two-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CW06: Three-mana creature</td>&#10;			<td>CW06: Two- or three-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CW07: Three-mana creature</td>&#10;			<td>CW07: Three-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CW08: Four-mana creature</td>&#10;			<td>CW08: Three-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CW09: Four-mana creature</td>&#10;			<td>CW09: Four-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CW10: Five- or six-mana creature</td>&#10;			<td>CW10: Four-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CW11: Six- or seven-mana creature</td>&#10;			<td>CW11: Five-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;      <td></td>&#10;			<td>CW12: Five- or six-mana creature</td>&#10;		</tr>&#10;	</tbody>&#10;</table>
 
@@ -203,7 +203,7 @@ Uncommon cards are also being raised in power level because they must compete mo
 
 Another change to uncommon is a shifting away from "sideways build-arounds." More of those designs can be done at rare, as rares show up more frequently than they did in the Draft Booster world.
 
-### ![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png) Blue
+### ![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png) Blue
 
 <table>&#10;	<tbody>&#10;		<tr>&#10;			<td><strong>Common Creatures (Play Booster)</strong></td>&#10;			<td><strong>Common Creatures (Draft Booster)</strong></td>&#10;		</tr>&#10;		<tr>&#10;			<td>CU01: Two-mana creature</td>&#10;			<td>CU01: One-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CU02: Two-mana creature</td>&#10;			<td>CU02: Two-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CU03: Three-mana creature</td>&#10;			<td>CU03: Two-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CU04: Three-mana creature</td>&#10;			<td>CU04: Three-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CU05: Three-mana creature</td>&#10;			<td>CU05: Three-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CU06: Four-mana creature</td>&#10;			<td>CU06: Four-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CU07: Five- or six-mana creature</td>&#10;			<td>CU07: Four-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CU08: Six- or seven-mana creature</td>&#10;			<td>CU08: Five-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;      <td></td>&#10;			<td>CU09: Six-mana creature or higher</td>&#10;		</tr>&#10;	</tbody>&#10;</table>
 
@@ -227,7 +227,7 @@ Again, we ensure each color has common answers to rare and mythic rare bombs, es
 
 Blue is the one color where creature percentages have gone down at uncommon from 53% (7 out of 13) to 46% (6.5 out of 14).
 
-### ![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png) Black
+### ![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png) Black
 
 <table>&#10;	<tbody>&#10;		<tr>&#10;			<td><strong>Common Creatures (Play Booster)</strong></td>&#10;			<td><strong>Common Creatures (Draft Booster)</strong></td>&#10;		</tr>&#10;		<tr>&#10;			<td>CB01: One- or two-mana creature</td>&#10;			<td>CB01: One-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CB02: Two-mana creature</td>&#10;			<td>CB02: One- or two-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CB03: Two-mana creature</td>&#10;			<td>CB03: Two-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CB04: Three-mana creature</td>&#10;			<td>CB04: Two- or three-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CB05: Three-mana creature</td>&#10;			<td>CB05: Three-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CB06: Four-mana creature</td>&#10;			<td>CB06: Three-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CB07: Four- or five-mana creature</td>&#10;			<td>CB07: Four-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CB08: Five- or six-mana creature</td>&#10;			<td>CB08: Four-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CB09: Six- or seven-mana creature</td>&#10;			<td>CB09: Five-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;      <td></td>&#10;			<td>CB10: Six-mana creature or higher</td>&#10;		</tr>&#10;	</tbody>&#10;</table>
 
@@ -252,7 +252,7 @@ Effects that don't have space on a spell at common, like Raise Dead (returning c
 
 While creature percentages go up in white uncommon and down in blue uncommon, they stay at mostly the same percentage in black.
 
-### ![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png) Red
+### ![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png) Red
 
 <table>&#10;	<tbody>&#10;		<tr>&#10;			<td><strong>Common Creatures (Play Booster)</strong></td>&#10;			<td><strong>Common Creatures (Draft Booster)</strong></td>&#10;		</tr>&#10;		<tr>&#10;			<td>CR01: One- or two-mana creature</td>&#10;			<td>CR01: One-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CR02: Two-mana creature</td>&#10;			<td>CR02: Two-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CR03: Two-mana creature</td>&#10;			<td>CR03: Two-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CR04: Three-mana creature</td>&#10;			<td>CR04: Two-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CR05: Three-mana creature</td>&#10;			<td>CR05: Three-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CR06: Three- or four-mana creature</td>&#10;			<td>CR06: Three-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CR07: Four- or five-mana creature</td>&#10;			<td>CR07: Four-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CR08: Five-mana creature</td>&#10;			<td>CR08: Four-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CR09: Six-mana creature</td>&#10;			<td>CR09: Five-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;      <td></td>&#10;			<td>CR10: Five-mana creature or higher</td>&#10;		</tr>&#10;	</tbody>&#10;</table>
 
@@ -277,7 +277,7 @@ Half of red's spells are direct damage because it's red's best answer to creatur
 
 Like black, red's uncommon creature percentages have basically stayed the same.
 
-### ![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png) Green
+### ![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png) Green
 
 <table>&#10;	<tbody>&#10;		<tr>&#10;			<td><strong>Common Creatures (Play Booster)</strong></td>&#10;			<td><strong>Common Creatures (Draft Booster)</strong></td>&#10;		</tr>&#10;		<tr>&#10;			<td>CG01: One- or two-mana creature</td>&#10;			<td>CG01: One-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CG02: Two-mana creature</td>&#10;			<td>CG02: Two-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CG03: Two-mana creature</td>&#10;			<td>CG03: Two-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CG04: Three-mana creature</td>&#10;			<td>CG04: Three-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CG05: Three-mana creature</td>&#10;			<td>CG05: Three-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CG06: Three- or four-mana creature</td>&#10;			<td>CG06: Three- or four-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CG07: Four- or five-mana creature</td>&#10;			<td>CG07: Four-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CG08: Five-mana creature</td>&#10;			<td>CG08: Four-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CG09: Six-mana creature</td>&#10;			<td>CG09: Five-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CG10: Six- or seven-mana creature</td>&#10;			<td>CG10: Five- or six-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;      <td></td>&#10;			<td>CG11: Six-mana creature or higher</td>&#10;		</tr>&#10;	</tbody>&#10;</table>
 
@@ -304,13 +304,13 @@ Another side effect of Play Boosters is that we have to be extra-careful with ho
 
 Green uncommon creature percentage have gone up slightly from 62% (8 out of 13) to 64% (9 out of 14), making it the only color, along with white, to go up in percentage.
 
-### ![White mana symbol](https://media.wizards.com/2023/images/daily/w.png)![Blue mana symbol](https://media.wizards.com/2023/images/daily/u.png)![Black mana symbol](https://media.wizards.com/2023/images/daily/b.png)![Red mana symbol](https://media.wizards.com/2023/images/daily/r.png)![Green mana symbol](https://media.wizards.com/2023/images/daily/g.png)![Colorless mana symbol](https://media.wizards.com/2023/images/daily/c.png) Multicolor
+### ![White mana symbol](https://i.ormos.uk/73/aa/73aaf2d676b8e84a511d506023246fc1d7cec5b9a089c312e67342aedaa70873.png)![Blue mana symbol](https://i.ormos.uk/b0/14/b014c9ff6ff1e36cba29bf232e40f1137432a0e1e81ef1302d4bc7e2fcf93b84.png)![Black mana symbol](https://i.ormos.uk/f6/10/f610dee6953c99b5cda5d44f1616a84b3ae7785e05bd961760d6174a0036eba4.png)![Red mana symbol](https://i.ormos.uk/5c/28/5c284239221c9526dbe1f13a9ddcaf46000a0566890ccb42e30bb79feaa2461f.png)![Green mana symbol](https://i.ormos.uk/8a/b5/8ab58fb532fbca544a5cfaa1860a0b77dc4e9603e6a691d0968c0810c477b067.png)![Colorless mana symbol](https://i.ormos.uk/fc/45/fc4507da4f96118212fc60b894ed6a5b047187a639dd06251c70fcc30216a4df.png) Multicolor
 
 <table>&#10;	<tbody>&#10;		<tr>&#10;			<td><strong>Uncommon (Play Booster) </strong></td>&#10;			<td><strong>Uncommon (Draft Booster)</strong></td>&#10;		</tr>&#10;		<tr>&#10;			<td>20 Slots (the majority are creatures)</td>&#10;			<td>10 Slots (usually creatures)</td>&#10;		</tr>&#10;	</tbody>&#10;</table>
 
 One of the biggest changes from Draft Boosters to Play Boosters was the decision to increase from one multicolor card per two-color combination to two. One will be an enabler, helping make the archetype work. The other will be a strong payoff for doing what the archetype is telling you to do. In the Draft Booster world, we'd have to choose which of these two functions the gold signpost had. In the Play Booster world, we have space to do both. This is where ten of the 20 new cards in uncommon are going.
 
-### ![Colorless mana symbol](https://media.wizards.com/2023/images/daily/c.png) Artifacts
+### ![Colorless mana symbol](https://i.ormos.uk/fc/45/fc4507da4f96118212fc60b894ed6a5b047187a639dd06251c70fcc30216a4df.png) Artifacts
 
 <table>&#10;	<tbody>&#10;		<tr>&#10;			<td><strong>Common Creatures (Play Booster)</strong></td>&#10;			<td><strong>Common Creatures (Draft Booster)</strong></td>&#10;		</tr>&#10;		<tr>&#10;			<td>CA01: Two-mana creature (variance buster)</td>&#10;			<td>CA01: One- or two-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CA02: Three-mana creature</td>&#10;			<td>CA02: Three- or four-mana creature</td>&#10;		</tr>&#10;		<tr>&#10;			<td>CA03: Four-mana creature</td>&#10;			<td>CA03: Five- or six-mana creature</td>&#10;		</tr>&#10;	</tbody>&#10;</table>
 

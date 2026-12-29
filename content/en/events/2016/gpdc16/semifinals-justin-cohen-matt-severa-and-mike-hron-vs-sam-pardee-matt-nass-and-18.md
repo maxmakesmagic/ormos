@@ -63,7 +63,7 @@ In this case, the defending North American champs Pardee, Nass and Wilson square
 
 **Matt Nass vs. Mike Hron**
 
-**![](http://media.wizards.com/2016/events/gpdc16/SF---Hron,-Severa,-Cohen.jpg)**
+**![](https://i.ormos.uk/c2/f4/c2f493077e72ab4f8c5aa7f05beb7557e27ae0b473a9642d7149b30a08e461a3.jpg)**
 
 Team Draft is a unique format that can lead to players going out of their way to make their neighbors' decks weaker, and some weird configurations can result from the format. That was the case for Pardee, Nass and Wilson, who ended up with three red decks, including blue-red builds for both Pardee and Wilson. Their opponents, meanwhile, had more balanced decks but came up a few cards short in each, making the good cards in the decks good but the bad ones quite the opposite.
 
@@ -75,7 +75,7 @@ That is, until he was able to cast [Crush of Tentacles](https://web.archive.org/
 
 **Sam Pardee vs. Justin Cohen**
 
-![](http://media.wizards.com/2016/events/gpdc16/SF---Pardee,-%2818%29-Wilson,-Nass.jpg)
+![](https://i.ormos.uk/c6/01/c6019e7154ede1b65dbe79a840f966e523ab7c88c7c52dfbb5de9968a0b96619.jpg)
 
 Cohen wasn't thrilled with his deck during the construction phase, but with some solid creatures and combat tricks, he was live to win any game. While more powerful, Pardee's also required a specific subset of cards to work to its fullest potential. Or he could just cast [Chandra, Flamecaller](https://web.archive.org/web/20160314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Flamecaller). That was a good backup plan.
 

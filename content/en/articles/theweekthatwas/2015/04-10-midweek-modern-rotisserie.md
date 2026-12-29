@@ -64,13 +64,13 @@ render_recovery: []
 
 I'm just going to assume that if you're reading this column you're going to be glued to your computer screen all weekend, watching 400 of the game's greatest players duke it out for the title of Pro Tour *Dragons of Tarkir* Champion. But what happens when the weekdays roll around? This Wednesday you will be able to watch eight players—drawn from the coverage team, members of Wizards R&D, and a current Pro—put the theory of Modern Rotisserie Draft into practice. 
 
-![](http://media.wizards.com/2015/images/daily/Winner_BrianDavidMarshall.jpg)
+![](https://i.ormos.uk/a9/90/a9907fc1a3c2cb02e9acd670f7d45dabcc69eb6f32a09a3e64e2410d074cb672.jpg)
 
 *Brian David-Marshall* 
 
 A couple of weeks back, after a day of coverage at Grand Prix Cleveland, I was sitting down to dinner with Randy Buehler, Marshall Sutcliffe, and Rashad Miller. The subject at hand was a growing frustration with the scripted openings of Vintage Rotisserie Drafts. For the uninitiated, a Rotisserie Draft is one where 8 players makes picks visible to all the other players. They go one through eight, with the eighth player also selecting 9th. The picks then snake back until player one picks the sixteenth and seventeenth cards…and so forth until all the picks have been made (usually around 40 cards per player). In this case the pool of cards being picked from is the entire pool of Vintage legal *Magic* cards. 
 
-![](http://media.wizards.com/2015/images/daily/PickingDraft_order.png)
+![](https://i.ormos.uk/9b/83/9b83d5101f297cfc94100db95cfa0b96d130b9c9d5080d5bb127b0c489e91443.png)
 
 It would be highly irregular for any card to be picked before the first player chooses [Black Lotus](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus). [Ancestral Recall](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall) is usually the second pick, and it not uncommon for [Mox Sapphire](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Sapphire) to be picked third. As we talked about the draft, I posed a question to the table about what the first pick would be in a Modern Rotisserie draft from all the Modern-legal cards ([Skullclamp](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp); [Jace, the Mind Sculptor](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor); etc. would still be banned). We put the question out on Twitter and before long there was a brisk discussion going on Facebook and Twitter, and a queue of players ready to line up and make some actual picks.
 
@@ -78,7 +78,7 @@ It would be highly irregular for any card to be picked before the first player c
 
 The players who eventually would line up to do the draft were (in randomly determined pick order): Marshall Sutcliffe, Chris Pikula, Randy Buehler, Adam Prosak, Aaron Forsythe, Rashad Miller, Sam Black, and myself. I was excited to have "the wheel" and land both the 8th and 9th pick—to be the first person to land two consecutive cards. I had a little bit of a wait before it got there, though, and Marshall Sutcliffe had to make the first pick to get it started.
 
-![](http://media.wizards.com/2015/images/daily/Marshall.jpg)
+![](https://i.ormos.uk/55/8d/558daee4a522b5ec48b0af5bef4b522e561069a675509f86f7888789fe3d14ed.jpg)
 
 *Marshall Sutcliffe* 
 
@@ -92,7 +92,7 @@ Sutcliffe ended up with a deck that gave him a game plan against everyone—even
 
 "I assume that Rashad's deck doesn't do anything, so I expect to beat him," laughed Sutcliffe.
 
-![](http://media.wizards.com/2015/images/daily/Rashad.jpg)
+![](https://i.ormos.uk/ec/82/ec82e166dc9f6fec4d40d65d0b120699de263a87f50c0f0ad05b393b763f225e.jpg)
 
 *Rashad Miller* 
 
@@ -104,7 +104,7 @@ It may seem counter-intuitive to draft a deck that nobody plays in Modern for th
 
 "Removal is really good in Modern. You could never play Lab Maniac in Modern where everyone has four [Lightning Bolt](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)s or four [Path to Exile](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile)s, or both. But Aaron Forsythe, for example, has no way to kill a [Laboratory Maniac](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Laboratory+Maniac)—I am not going to let him [Condemn](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condemn) it. And if it goes to my graveyard from Wrath, I can just play it again next turn. I have [Runic Repetition](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runic+Repetition) and [Memory's Journey](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory%27s+Journey) and I have [Academy Ruins](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Academy+Ruins) and [Conjurer's Bauble](https://web.archive.org/web/20150410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conjurer%27s+Bauble)."
 
-![](http://media.wizards.com/2015/images/daily/Aaron.jpg)
+![](https://i.ormos.uk/83/33/8333ae973f017007619a100ceda792f70c38711461d057d681fc6160a0efe9ed.jpg)
 
 *Senior Director of Magic R&D Aaron Forsythe* 
 
@@ -114,7 +114,7 @@ Given the chance to do it again, Miller would make a couple of changes but not m
 
 The last person in the draft I spoke with was Randy Buehler, who will be coordinating to make sure all the matches from the playoff from the event will be streamed live this coming Wednesday, April 5th. It is going to be three rounds of Swiss pairings, with the Top 4 advancing to a single-elimination bracket. The cool wrinkle to that is that the 3-0 players coming into the semifinals gets to choose their opponent for the first elimination round.
 
-![](http://media.wizards.com/2015/images/daily/Randy.jpg)
+![](https://i.ormos.uk/5b/00/5b000946970163bac0a27372314aa57f320bc07f81126a50ff04e7814d1420dd.jpg)
 
 *Hall of Famer Randy Buehler* 
 
@@ -136,7 +136,7 @@ As for myself, I pivoted into Red-White Twin after dipping into the blue-red ver
 
 # *Magic* Player of the Month for March: Teruya Kakumae
 
-![](http://media.wizards.com/2015/images/daily/Winner_Teruya_Kakumae.JPG.jpg)
+![](https://i.ormos.uk/c5/e3/c5e331cad8eec88a2e91b5b26b62942e3895c0d1b9bfc5875fbde5c0b4696384.jpg)
 
 *Grand Prix Auckland Champion Teruya Kakumae* 
 

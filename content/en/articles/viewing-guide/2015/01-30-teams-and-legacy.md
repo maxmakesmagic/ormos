@@ -84,7 +84,7 @@ Pro Tour weekend is almost upon us, but before that, we've got the always-epic T
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/GP-City-Only-SanJose-Black.png)
+![](https://i.ormos.uk/24/6f/246f97884e532c51d73fa6bd9a086409ae0bc3096641f36e77e7d045a71d5802.png)
 
 [Grand Prix San Jose](https://web.archive.org/web/20150130000000/http://magic.wizards.com/en/content/fact-sheet-grand-prix-san-jose-2015) will play host to some terrific three-player teams as they tackle the new Team Limited formats with *Fate Reforged* and *Khans of Tarkir*.
 
@@ -94,7 +94,7 @@ Join Marshall Sutcliffe, Brian David-Marshall, and Hall of Famer Paulo Vitor Dam
 
 * * *
 
-![](http://media.wizards.com/2014/images/daily/openSeriesBanner.png)
+![](https://i.ormos.uk/25/d4/25d4a51630162631b3d35e763644679001aaf0e5d0e56c81d907952488c3900e.png)
 
 Meanwhile, Indianapolis will be the home for the [StarCityGames.com](http://starcitygames.com/) Open Series this weekend, as Legacy aficionados travel to the Midwest to compete in two days of non-stop Legacy action. With [Treasure Cruise](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) now gone from the format, which Eternal decks will emerge as the top dogs when players are able to use some of the best cards available to them from *Magic*'s history?
 

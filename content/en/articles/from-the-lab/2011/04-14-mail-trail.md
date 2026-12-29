@@ -138,7 +138,7 @@ render_recovery:
 ---
 Hello, and welcome back to the Lab. Please kindly follow me to the Observatory (yeah, I've got all sorts of amazing rooms in my lab) and take a look through my latest invention, the **Magic** Futurescope. This gizmo was designed to (what else) look into **Magic**'s near future. Sorta like an Infiltration Lens, but for **Magic**. Anyway, you know what it told me?
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl138_theFuture.jpg) 
+![](https://i.ormos.uk/98/df/98df40e5cb0649063872e366e0eada473c47f4d8093370f9ff4a02f200c2790b.jpg)
 
   
 
@@ -154,7 +154,7 @@ Alright, that's out of the way. Let's dive in!
 
 Of course, the goal of any From the Lab column is to above everything else, provide creative decks. That's goal number one. I like to think I achieve this goal every week. Even with the whole 'mail' gimmick, this week is no different goal-wise.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl138_envelope.jpg) 
+![](https://i.ormos.uk/d0/9c/d09c6beb2866f26bd90014fd6d3075078e3b62807eb8e6482bfe91f3d70e6386.jpg)
 
   
 
@@ -225,7 +225,7 @@ Intrigued? (You know you are. Brainwashing is great, huh?) Then read further.
 > 
 > Control a Riddlesmith, a Piston Sledge, an active Archmage Ascension, a Semblance Anvil with an artifact imprinted on it, an Ichor Wellspring, and a Perilous Myr. Sacrifice the Myr and the Wellspring to the Sledge. Deal 2 damage to your opponent and draw a card. Use the Ascension to "draw" another Wellspring. Cast it (for free due to the Anvil) and use the Riddlesmith trigger with the Ascension to find and discard Emrakul, which shuffles everything back into your library. When it enters the battlefield, use the Ascension to find the Perilous Myr again, and cast it (again for free). Repeat until your opponent is dead.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl138_cardTops.jpg) 
+![](https://i.ormos.uk/ba/80/ba80471b2755698abdd523f5941d2031708b4d694373eb21398e2050d6429afb.jpg)
 
   
 
@@ -279,7 +279,7 @@ Next, I'm a sucker for those great interactions in **Magic** that just result in
 > Neurok Transmuter.  
 >  And Moonlace.
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl138_4Cards1.jpg) 
+![](https://i.ormos.uk/7b/37/7b37486bd5731b70f689d66fe8176a4c0599c4fc91dfe96c5a622548df951beb.jpg)
 
   
 
@@ -298,7 +298,7 @@ Okay, can I officially trademark "Do you see it? \<SPACE> Do you see the insanit
 
 Finally, we have a deck from Daniel Haas, who decided that A Little Mercy (the playtest name of Dissipation Field) wasn't quite broken enough. My first attempt with the Field resulted in a really interesting Naya-influenced deck (yup) and while that was fun, Daniel's idea was pretty awesome:
 
-![](http://media.wizards.com/images/magic/daily/ftl/ftl138_field.jpg) 
+![](https://i.ormos.uk/51/89/5189eacd00ef24012f8f884cb0b329536423eab5a27a60335cee75a490afbaf5.jpg)
 
   
 

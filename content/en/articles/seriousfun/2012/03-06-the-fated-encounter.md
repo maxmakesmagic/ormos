@@ -84,7 +84,7 @@ render_recovery:
 ---
 It wasn't long ago that I was at [Grand Prix Baltimore](/en/events/2012/gpbal12/costa-outlasts-baltimores-best) and felt like Ke$ha: I was heading out for a good night and boys were blowing up my phone. Technology I only understood as science fiction in episodes of *Star Trek: The Next Generation* is today an everyday convenience, and my "smart phone" lets me do very dumb things, like put out a general call for Commander games at a Grand Prix with attendance in excess of 1,500 players (not counting those who didn't register for the main event).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf185_tweet.jpg)  
+![](https://i.ormos.uk/37/80/378069f67a4f5e04819eff792883e413e148a120cec60d5259887ec226adfd79.jpg)
 
 It turns out there are quite a few players who enjoy Commander at these things. Who knew!
 
@@ -242,11 +242,11 @@ This deck has plenty of mana, plenty of token producers, and plenty of ways to m
 
 While decks are awesome, Commander for me is more often about the players I'm enjoying the game with.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf185_amanda.jpg)  
+![](https://i.ormos.uk/44/c7/44c70396cc498d0d5a05ca4b60ff87aa7fb36c433678e5a822752e76416e6448.jpg)
 
 Amanda, the [@sagegnosis](https://twitter.com/#!/sagegnosis) of Twitter, was packing a very focused blue deck, powered up by Commander [Teferi, Mage of Zhalfir](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Mage+of+Zhalfir). When asked if the deck could counter spells, Amanda merely shrugged, giggled, and feigned ignorance.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf185_jorge.jpg)  
+![](https://i.ormos.uk/d0/78/d07892120d41635abd6765bd7fc5ecfe9d2ee3c2f86a86d8c4ee353aa8b915dc.jpg)
 
 Jorge, of the less imaginative [@jorke550](https://twitter.com/#!/jorke550) of Twitter, brought one of my favorite legendary creatures to the party: [Edric, Spymaster of Trest](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Edric%2C+Spymaster+of+Trest). I don't know where Trest is or why Edric is the spymaster, but the prospect of producing a bucket of tokens to pin-prick opponents on my way to drawing lots of cards was appealing.
 
@@ -262,7 +262,7 @@ Amanda had some justification for the all-stop on Ghave. "I kinda feel bad but I
 
 Jorge hit a third land and didn't wait to use it by snapping down his [Edric, Spymaster of Trest](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Edric%2C+Spymaster+of+Trest), slapping [Lightning Greaves](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Greaves) onto it, and poking Amanda for 2 to draw a card. Amanda and I both didn't play anything on our turns, so Jorge got to repeat it again immediately before he cast a [Rofellos, Llanowar Emissary](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rofellos%2C+Llanowar+Emissary). Amanda tried to [Hinder](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hinder) it, but Jorge busted out an unexpected [Force of Will](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf185_stop.jpg)  
+![](https://i.ormos.uk/a9/8a/a98a0ac1a1ad57b8720d46eb6ff670d4e31291dba1d3c2f2a7c5d4e6996b60b5.jpg)
 
 Just like that, mana was no longer a problem for Jorge!
 
@@ -270,7 +270,7 @@ Just like that, mana was no longer a problem for Jorge!
 
 Amanda continued to just play a land and pass to me, but with my seventh land in seven turns I tried for Ghave again. Success!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf185_mana.jpg)  
+![](https://i.ormos.uk/ee/b1/eeb13a17609d41d8552ff8961c81043cdf0237504f446a8fd203c31692c72a27.jpg)
 
 Apparently, lots of mana is a good thing.
 
@@ -292,7 +292,7 @@ At the end of my turn, Jorge dropped down the three bounced creatures: [Solemn S
 
 But when Jorge went to end his turn I had a surprise: thanks to an abundance of mana I was able to sacrifice [Woodfall Primus](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodfall+Primus) twice (by taking a +1/+1 counter off Ghave to create a Saproling, only to immediately sacrifice the Saproling to put a +1/+1 counter on [Woodfall Primus](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodfall+Primus) to cancel out the –1/–1 counter from persist), powering through Jorge's [Stifle](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stifle) to take out his [Leyline of Anticipation](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Anticipation).
 
-![](http://media.wizards.com/images/magic/daily/sf/sf185_iWillAlways.jpg)  
+![](https://i.ormos.uk/1e/9d/1e9d10f420a789f0bb5fbccf702eb4c75c1aa5ac9e413969743a2887c2358965.jpg)
 
 At this point, having enough mana and tokens to power it through, I could have used [Woodfall Primus](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodfall+Primus) to chew through lots of my opponents' lands. I chose not to, and instead selectively picked apart things I found annoying (although I will *always* pay for an opponent's [Rhystic Study](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhystic+Study)). Having the power and capability to do something doesn't mean you always should, even if it seems like it would win you the game.
 
@@ -304,11 +304,11 @@ Jorge had some other tricks in mind, and at the end of my turn he cast [Worldly 
 
 Passing to Amanda, a devious plot was set into motion. With a tap of [Jace's Archivist](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Archivist), everyone drew seven cards—the number in Amanda's hand—followed by Jorge choosing to draw a full twenty-eight *more* thanks to the Sphinx.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf185_hand1.jpg)  
+![](https://i.ormos.uk/9f/71/9f71ba1faa98b44e458f83b16d4b297688518db459a55f38c7025a763ca427ea.jpg)
 
 But Amanda had also discarded a [Mindslaver](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver) to [Jace's Archivist](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Archivist). One [Argivian Restoration](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Argivian+Restoration) later and Jorge was under a [Mindslaver](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver) for his following turn. I had drawn into [Crop Rotation](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crop+Rotation), so I transformed something into [Volrath's Stronghold](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volrath%27s+Stronghold), which let me put my discarded [Primeval Titan](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) on top of my library.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf185_restore.jpg)  
+![](https://i.ormos.uk/2a/78/2a785c26ffab789ed15bc2db3a05694c830c23db4742c24c10f5c445ba9a02d2.jpg)
 
 Not surprisingly, [Prime Time](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) drew out a [Cryptic Command](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) from the hand-flush Jorge, which also returned [Ghave, Guru of Spores](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghave%2C+Guru+of+Spores) to my hand. By tapping out, though, I knew I could swing through without worry, and Jorge was left perched at a precarious 15 life. I added a [Spawning Pit](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawning+Pit) before letting the turn go.
 
@@ -326,8 +326,8 @@ The turn then went to Amanda, who finally brought in [Teferi, Mage of Zhalfir](h
 
 Now, if you recall, there were more than thirty cards still in Jorge's hand, and [Jace's Archivist](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Archivist)'s ability to discard then draw the highest number is mandatory, unlike triggers from the Sphinx. While Amanda and Jorge had huge hands...
 
-![](http://media.wizards.com/images/magic/daily/sf/sf185_hand2.jpg)  
-![](http://media.wizards.com/images/magic/daily/sf/sf185_hand3.jpg)  
+![](https://i.ormos.uk/6e/38/6e385e7177f208fedc35afb164951742a64ad2299ab48a78f9e88ea70d2d56db.jpg)\
+![](https://i.ormos.uk/0b/41/0b419ce26e2d882ca582953b6123407b9c1c5ab2dfd412016b84453f31b4ab99.jpg)
 
 Jorge actually had to draw more cards than there were left in his library. *Boom*! Jorge was down! At the end of Amanda's turn I used my Stronghold to recycle [Primeval Titan](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) to the top of my library—and therefore to my hand on my turn.
 
@@ -349,11 +349,11 @@ Do you remember how I said I was hitting my mana every turn and had an abundance
 
 [Mikaeus, the Unhallowed](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mikaeus%2C+the+Unhallowed) entered the battlefield.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf185_power.jpg)  
+![](https://i.ormos.uk/4f/e7/4fe7638eadd740218b10bf1af50b7e8df4aa667a63956f7f3831612c6ccf40ef.jpg)
 
 With the threat of doom looming overhead, I decided to pull the trigger on a Mikaeus-based combo I shared a few weeks ago. Cycling [Woodfall Primus](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodfall+Primus) through [Spawning Pit](https://web.archive.org/web/20120306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawning+Pit), with Mikaeus in play, I chose to meet assured doom with overpowering force, and wiped away all of Amanda's noncreature permanents.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf185_end.jpg)  
+![](https://i.ormos.uk/9c/14/9c1431cc6ddfe0df396f50d07669ef8a23a76f2b379695c1cd062e330c1f3a97.jpg)
 
 Unable to capitalize on the massive hand without any mana, Amanda knew the jig was up. My follow-through attack forced Amanda to block with what few creatures were left, and my next turn would have sealed the deal. *Victory!*
 
@@ -365,7 +365,7 @@ Nice job, Omar!
 
 All said, I really enjoy this deck we've made together, and I'm pleased to have seen several (okay, many) suggestions and adaptations from readers who also enjoy putting Ghave in command. Thanks for making this awesome!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf185_tweet2.jpg)  
+![](https://i.ormos.uk/6b/e6/6be613a6c1bd9c55e0a9696532ee6d9b24e4f8f0f6905fca7fc2b8e2f17206cb.jpg)
   
 
 This leads me to this week's poll:

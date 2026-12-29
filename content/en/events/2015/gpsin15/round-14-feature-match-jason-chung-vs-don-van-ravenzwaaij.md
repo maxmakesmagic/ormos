@@ -60,7 +60,7 @@ His opponent, Don van Ravenzwaaij is originally from the Netherlands, but now li
 
 The winner gets to take an intentional draw the next round into the Top 8.
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_R14_van-Ravenzwaaij.jpg)  
+![](https://i.ormos.uk/3d/50/3d509d8a30a10863c0f9a02ddb49e0f11abbc4c51e5f0e4d738a2c98d693ca01.jpg)\
 *Don van Ravenzwaaij*
 
 # Game 1
@@ -83,7 +83,7 @@ As it turns out, Van Ravenzwaaij's [Serum Visions](https://web.archive.org/web/2
 
 Van Ravenzwaaij opened the second game with an [Ancient Stirrings](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Stirrings) in a bid to find an Amulet, but found only a [Gemstone Mine](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gemstone+Mine).
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_R14_Chung.jpg)  
+![](https://i.ormos.uk/3c/50/3c50dac68b94874d502f643f2bfbd202bbdebbb0e5d3c6fecbe3ee3e57522a8c.jpg)\
 *Jason Chung*
 
 Chung, on the other hand, drew his card for the turn, skipped his land drop, and discarded [Griselbrand](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand), bemoaning "oh, I'm so bad, I kept a no-lander" in jest. Van Ravenzwaaij could see the end in sight, but could only play a [Selesnya Sanctuary](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Sanctuary).

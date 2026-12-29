@@ -61,7 +61,7 @@ render_recovery:
 ---
 2013 was a great year for Ken Yukuhiro. Not only did he make 4 Grand Prix Top 8s that year, he also won the previous Grand Prix Singapore! Naturally, he is here to defend his title. The Pro Tour *Avacyn Restored* Top 4 competitor is no stranger to innovation and is never afraid to put his new brews to the test! Let's take a look at his latest masterpiece! 
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_D2_Tech_Yukuhiro.jpg)  
+![](https://i.ormos.uk/ac/b0/acb0c7787b5299800e4aee75a6aed121ca06e7cb5c84b350dfd87d4b793a8e6a.jpg)\
 *Ken Yukuhiro* 
 
 <section class="archive-deck" data-deck id="ken_yukuhiros_next_level_abzan">

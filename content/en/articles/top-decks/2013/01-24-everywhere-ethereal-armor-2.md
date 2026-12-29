@@ -267,7 +267,7 @@ render_recovery:
 ---
 So between the end of last year and the beginnings of *Gatecrash* it has been some time since Top Decks has been dedicated to reporting the relevant formats' actual *top decks*. So with all respect to Domri Rade, Gyre Sage, and Duskmantle Seer... it's time to talk *Ethereal Armor*. 
 
-![](http://media.wizards.com/images/magic/daily/td/td231_etherealarmor.jpg) 
+![](https://i.ormos.uk/76/e7/76e75159e56e206b605c321f1725e842e62f2a24a0eaec41d75d9dd92c73fe3e.jpg)
 
 Ethereal Armor | Art by [Daarken](https://web.archive.org/web/20130124000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22daarken%22])
 
@@ -523,7 +523,7 @@ Surprisingly mighty **Magic** from this sector.
 
 Now, despite the viability of the Bogle deck, the Top 8 of the [most recent Modern Grand Prix](/en/events/2013/gpbil13/manders-is-modern-man-of-the-moment) featured five successful, different archetypes... none of which involved an Ethereal Armor. While Jund remains a popular powerhouse, [Grand Prix Bilbao](/en/events/2013/gpbil13/manders-is-modern-man-of-the-moment) showed us Thundermaw Hellkites, Deathrite Shamans, Deceiver Exarchs, and even Clutch of the Undercity as defining spells. Here's how the Bilbao Top 8 shook out: 
 
-![](http://media.wizards.com/images/magic/daily/td/td231_chart.jpg) 
+![](https://i.ormos.uk/07/4f/074f2377f567d743b843c2e68b1ea154df23b71899764c2eb4522799790b1939.jpg)
 
   
 
@@ -1280,6 +1280,6 @@ Are you as excited about *Gatecrash* as we are? More information on this week's 
 
 ![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png) 
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Top_2.jpg) 
+![](https://i.ormos.uk/b3/20/b320728ce5b2bf1ce50035992dc7e7ec92cb2268383ad4f0575ba624481122d7.jpg)
 
-![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_LeftOfButton01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Button01_Static.jpg)](https://web.archive.org/web/20130702103833/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo) ![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_RightOfButton01.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Middle.jpg) ![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_LeftOfButton02.jpg) [![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Button02_Static.jpg)](https://web.archive.org/web/20130712110942/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/gatecrash)
+![](https://i.ormos.uk/8d/f7/8df7bf2c6a0ce2a34b619e2222c594aae462c4d74979f68806b06e9442b9e755.jpg) [![](https://i.ormos.uk/df/6d/df6d579ed9cc8070310153887c3b3933f20758ef0cfdb43991f91ed21139db0b.jpg)](https://web.archive.org/web/20130702103833/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/gatecrash/productinfo) ![](https://i.ormos.uk/e6/61/e661a8b85a843742bf309f225c20ea17d58e092255121a28fa81b18862119515.jpg) ![](https://i.ormos.uk/68/d3/68d3577281f39cc284d3b1e96a8ef520433aa74512b32b65092fdabc2aa9cbc7.jpg) ![](https://i.ormos.uk/2a/89/2a8924ab7e337afb75dd2d881653e54eaacc3560e5654ae806c76e8d9dce7c11.jpg) [![](https://i.ormos.uk/d0/a8/d0a8067de72fab0996f8f369775686841fde596ba2120693f3a1dbadb8648fb8.jpg)](https://web.archive.org/web/20130712110942/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/gatecrash)

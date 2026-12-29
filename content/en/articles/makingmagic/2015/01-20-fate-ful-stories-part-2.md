@@ -168,7 +168,7 @@ The problem, interestingly enough, was not even solved by the *Fate Reforged* de
 
 With this idea in mind, the *Commander* (2014 Edition) design team went ahead with its Planeswalkers. We took the same basic strategy. The one thing we did know, though, was that we still wanted Ugin to feel very powerful. To accomplish this, we chose to have him have a high converted mana cost. That allowed us to make him very powerful with a strong ultimate.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/cardart_JWUIYZ.jpg)
+![](https://i.ormos.uk/f8/df/f8df79dfb88f3ab04aa4776a0c4b97a1ce25195dbcd33822dc015777f76d4102.jpg)
 
 [Ugin, the Spirit Dragon](https://web.archive.org/web/20150120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon) | Art by [Raymond Swanland](https://web.archive.org/web/20150120000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Raymond+Swanland%22%5D)
 
@@ -184,15 +184,15 @@ I've written many, many words about [the color pie](https://web.archive.org/web/
 
 Okay, let's look at what the card actually does.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/EN_UB8LY2A49E.jpg)
+![](https://i.ormos.uk/6e/db/6edb653258d7b63beec2c1cf68beacf23ac14bbeff370d72c5de1ac9422d77b3.jpg)
 
 The plus ability is the card [Ghostfire](https://web.archive.org/web/20150120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostfire) (from *Future Sight*). That card, in its flavor text, tied itself to Ugin, and the colorlessness helps make it feel like a colorless effect.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/EN_JQ74V4SECS.jpg)
+![](https://i.ormos.uk/b9/be/b9be7ae87dd93eb36df6257e00dc79f4c9b4911272834799b0b21e8ca480b462.jpg)
 
 What is Ugin most famous for? He, along with Sorin and Nahiri (aka the Lithomancer), locked away the Eldrazi on Zendikar (which, by the way, for all the conspiracy theorists out there, is not the same plane as Tarkir). This first minus ability ties into that flavor.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/EN_F7PP9ZO058.jpg)
+![](https://i.ormos.uk/17/ec/17ec8873afa8e54b733c256fb882e9227df786d651704d23337f02b33910eeac.jpg)
 
 The other thing that Ugin is famous for and is a key part of *Fate Reforged* is his classic battle with Nicol Bolas. How do you show that Ugin is the yin to Bolas's yang? How about an ultimate that does the exact opposite (well, really close) to the ultimate on Bolas's Planeswalker card?
 
@@ -216,7 +216,7 @@ Sometimes you venture into virgin territory and make cards like nothing anyone h
 
 # Wardscale Dragon, Mindscour Dragon, Noxious Dragon, Shockmaw Dragon, Destructor Dragon
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/EN_AW0EYKD.png)
+![](https://i.ormos.uk/10/fd/10fda65992960ae82b92d262e593f24b168cbe058065cef8a1aad099d384df55.png)
 
 We're back in the time of dragons. Rare got its cycle of legendary Dragons that embody the dragon attributes. Red got its common to make sure Dragons feel a bit more red than any other color. What remained was to make a cycle that would make sure the presence of Dragons was felt in Limited. That meant we had to do that at uncommon.
 

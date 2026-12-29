@@ -88,19 +88,19 @@ Let's get started:
 
 I'm Green. I'm the center of the Temur clan. I seek acceptance and I do so through harmony.
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/greenmana.jpg)
+![](https://i.ormos.uk/c0/0b/c00bc3a0c2d0033d39e5c1dcd286bf66714c3628aa1e5b9addfe491ae85db0e1.jpg)
 
  
 
 I'm Blue. I seek perfection and do so through the acquisition of knowledge.
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
  
 
 I'm Red. I seek freedom and attain it through action.
 
-![](http://media.wizards.com/2014/images/daily/redmana.jpg)
+![](https://i.ormos.uk/72/f6/72f6fc0040b960ea663c0ad4d6f31b2064a8d44cad70f341a298d6c471b92bc6.jpg)
 
  
 
@@ -110,7 +110,7 @@ I'm Red. I seek freedom and attain it through action.
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 Before we jump into this topic, I'd like to take a second to talk about the word "savagery." The word, as defined by the Merriam-Webster dictionary, is "The quality of lacking the restraints normal to civilized human beings." An alternative definition is "The quality of lacking complex or advanced culture." In each case, it is defined by a lack of a more cultured response.
 
@@ -120,7 +120,7 @@ Before we jump into this topic, I'd like to take a second to talk about the word
 
  
 
-![](http://media.wizards.com/2014/images/daily/redmana.jpg)
+![](https://i.ormos.uk/72/f6/72f6fc0040b960ea663c0ad4d6f31b2064a8d44cad70f341a298d6c471b92bc6.jpg)
 
 What are you doing?
 
@@ -130,7 +130,7 @@ What are you doing?
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 If we're going to discuss a word and what it means to us, don't we have to first understand the context of the word, linguistically?
 
@@ -140,7 +140,7 @@ If we're going to discuss a word and what it means to us, don't we have to first
 
  
 
-![](http://media.wizards.com/2014/images/daily/redmana.jpg)
+![](https://i.ormos.uk/72/f6/72f6fc0040b960ea663c0ad4d6f31b2064a8d44cad70f341a298d6c471b92bc6.jpg)
 
 I think examining the meaning of the word "savagery" is about as far away from savagery as one can get. Being savage is about giving in to one's impulses and instincts, of doing what needs to be done in the heat of the moment in order to survive.
 
@@ -150,7 +150,7 @@ I think examining the meaning of the word "savagery" is about as far away from s
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 But the definition implies it's contextual.
 
@@ -160,7 +160,7 @@ But the definition implies it's contextual.
 
  
 
-![](http://media.wizards.com/2014/images/daily/redmana.jpg)
+![](https://i.ormos.uk/72/f6/72f6fc0040b960ea663c0ad4d6f31b2064a8d44cad70f341a298d6c471b92bc6.jpg)
 
 Must you overanalyze everything? Is it against the rules to just explain how something makes you feel?
 
@@ -170,7 +170,7 @@ Must you overanalyze everything? Is it against the rules to just explain how som
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 I believe that savagery can be just as mental as it is physical or emotional.
 
@@ -180,7 +180,7 @@ I believe that savagery can be just as mental as it is physical or emotional.
 
  
 
-![](http://media.wizards.com/2014/images/daily/redmana.jpg)
+![](https://i.ormos.uk/72/f6/72f6fc0040b960ea663c0ad4d6f31b2064a8d44cad70f341a298d6c471b92bc6.jpg)
 
 Really?
 
@@ -190,7 +190,7 @@ Really?
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 But that's why there are three of us—because we each approach the attribute differently.
 
@@ -200,7 +200,7 @@ But that's why there are three of us—because we each approach the attribute di
 
  
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/greenmana.jpg)
+![](https://i.ormos.uk/c0/0b/c00bc3a0c2d0033d39e5c1dcd286bf66714c3628aa1e5b9addfe491ae85db0e1.jpg)
 
 To me, savagery is finding inner strength and drawing it out.
 
@@ -210,7 +210,7 @@ To me, savagery is finding inner strength and drawing it out.
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 That is what mental fortitude is—just with your brain rather than your muscles.
 
@@ -220,7 +220,7 @@ That is what mental fortitude is—just with your brain rather than your muscles
 
  
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/greenmana.jpg)
+![](https://i.ormos.uk/c0/0b/c00bc3a0c2d0033d39e5c1dcd286bf66714c3628aa1e5b9addfe491ae85db0e1.jpg)
 
 So it's looking within.
 
@@ -230,7 +230,7 @@ So it's looking within.
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 Yes.
 
@@ -240,7 +240,7 @@ Yes.
 
  
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/greenmana.jpg)
+![](https://i.ormos.uk/c0/0b/c00bc3a0c2d0033d39e5c1dcd286bf66714c3628aa1e5b9addfe491ae85db0e1.jpg)
 
 Good. You do have a tendency to want to look without.
 
@@ -250,7 +250,7 @@ Good. You do have a tendency to want to look without.
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 Meaning?
 
@@ -260,7 +260,7 @@ Meaning?
 
  
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/greenmana.jpg)
+![](https://i.ormos.uk/c0/0b/c00bc3a0c2d0033d39e5c1dcd286bf66714c3628aa1e5b9addfe491ae85db0e1.jpg)
 
 Life provides you with all the answers, and all you need to find them is to look within. When I talk about harmony, what I mean is learning to stop struggling with the universe and start realizing that the things you need are already within you.
 
@@ -270,7 +270,7 @@ Life provides you with all the answers, and all you need to find them is to look
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 I fundamentally disagree with that. We are born blank slates with ultimate potential, but that potential comes from without. Anyone can become anything, but you need knowledge, experience, and the proper tools.
 
@@ -280,7 +280,7 @@ I fundamentally disagree with that. We are born blank slates with ultimate poten
 
  
 
-![](http://media.wizards.com/2014/images/daily/redmana.jpg)
+![](https://i.ormos.uk/72/f6/72f6fc0040b960ea663c0ad4d6f31b2064a8d44cad70f341a298d6c471b92bc6.jpg)
 
 Are you saying savagery comes from without?
 
@@ -290,7 +290,7 @@ Are you saying savagery comes from without?
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 No, that's not what I'm saying. I'm saying that savagery is about overriding normal psychological limits that most likely developed as a means of protection. That way, you can perform an action that is outside your norm.
 
@@ -300,7 +300,7 @@ No, that's not what I'm saying. I'm saying that savagery is about overriding nor
 
  
 
-![](http://media.wizards.com/2014/images/daily/redmana.jpg)
+![](https://i.ormos.uk/72/f6/72f6fc0040b960ea663c0ad4d6f31b2064a8d44cad70f341a298d6c471b92bc6.jpg)
 
 So savagery is like breaking rules?
 
@@ -310,7 +310,7 @@ So savagery is like breaking rules?
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 I guess you could interpret it that way.
 
@@ -320,7 +320,7 @@ I guess you could interpret it that way.
 
  
 
-![](http://media.wizards.com/2014/images/daily/redmana.jpg)
+![](https://i.ormos.uk/72/f6/72f6fc0040b960ea663c0ad4d6f31b2064a8d44cad70f341a298d6c471b92bc6.jpg)
 
 Good. I can get behind breaking rules.
 
@@ -330,7 +330,7 @@ Good. I can get behind breaking rules.
 
  
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/greenmana.jpg)
+![](https://i.ormos.uk/c0/0b/c00bc3a0c2d0033d39e5c1dcd286bf66714c3628aa1e5b9addfe491ae85db0e1.jpg)
 
 To me, savagery is about accepting your animal nature. Within each one of us, we have a connection to the web of life. That means we all have a feral side, and savagery is us tapping into that.
 
@@ -340,7 +340,7 @@ To me, savagery is about accepting your animal nature. Within each one of us, we
 
  
 
-![](http://media.wizards.com/2014/images/daily/redmana.jpg)
+![](https://i.ormos.uk/72/f6/72f6fc0040b960ea663c0ad4d6f31b2064a8d44cad70f341a298d6c471b92bc6.jpg)
 
 Replace animal nature with emotions and I'm down with that.
 
@@ -350,7 +350,7 @@ Replace animal nature with emotions and I'm down with that.
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 To me, savagery is digging deep to find the mental strength within yourself to accomplish the task at hand.
 
@@ -360,7 +360,7 @@ To me, savagery is digging deep to find the mental strength within yourself to a
 
  
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/greenmana.jpg)
+![](https://i.ormos.uk/c0/0b/c00bc3a0c2d0033d39e5c1dcd286bf66714c3628aa1e5b9addfe491ae85db0e1.jpg)
 
 I see very little thinking in savagery. When I'm at my most savage, I'm the furthest from inside my head. Being savage is listening not to your head but to your whole body. It's giving in to the primal forces that connect us to the earth.
 
@@ -370,7 +370,7 @@ I see very little thinking in savagery. When I'm at my most savage, I'm the furt
 
  
 
-![](http://media.wizards.com/2014/images/daily/redmana.jpg)
+![](https://i.ormos.uk/72/f6/72f6fc0040b960ea663c0ad4d6f31b2064a8d44cad70f341a298d6c471b92bc6.jpg)
 
 I have to agree with Green here. Savagery is listening to your id, to the most basic elements of your psyche. There's no thinking going on.
 
@@ -380,7 +380,7 @@ I have to agree with Green here. Savagery is listening to your id, to the most b
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 Savagery has no mental component for either of you because you both shun thinking.
 
@@ -390,7 +390,7 @@ Savagery has no mental component for either of you because you both shun thinkin
 
  
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/greenmana.jpg)
+![](https://i.ormos.uk/c0/0b/c00bc3a0c2d0033d39e5c1dcd286bf66714c3628aa1e5b9addfe491ae85db0e1.jpg)
 
 What do you mean by that?
 
@@ -400,7 +400,7 @@ What do you mean by that?
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 You both live by credos that reject the idea that rational thought is a positive force. That's why it's so hard to talk with the two of you, because you never bother thinking anything through.
 
@@ -410,7 +410,7 @@ You both live by credos that reject the idea that rational thought is a positive
 
  
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/greenmana.jpg)
+![](https://i.ormos.uk/c0/0b/c00bc3a0c2d0033d39e5c1dcd286bf66714c3628aa1e5b9addfe491ae85db0e1.jpg)
 
 I find it interesting that you equate us choosing not to do things your way as a sign of ignorance.
 
@@ -420,7 +420,7 @@ I find it interesting that you equate us choosing not to do things your way as a
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 It's not ignorance, it's apathy. You two don't seem to care. There's a world of knowledge out there that can help you with whatever task you have at hand, but the two of you feel as if using the experience gained by others is somehow forbidden.
 
@@ -430,7 +430,7 @@ It's not ignorance, it's apathy. You two don't seem to care. There's a world of 
 
  
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/greenmana.jpg)
+![](https://i.ormos.uk/c0/0b/c00bc3a0c2d0033d39e5c1dcd286bf66714c3628aa1e5b9addfe491ae85db0e1.jpg)
 
 While you reject the mere thought that there exists something, outside of hard data, that can provide answers.
 
@@ -440,7 +440,7 @@ While you reject the mere thought that there exists something, outside of hard d
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 Data is objective.
 
@@ -450,7 +450,7 @@ Data is objective.
 
  
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/greenmana.jpg)
+![](https://i.ormos.uk/c0/0b/c00bc3a0c2d0033d39e5c1dcd286bf66714c3628aa1e5b9addfe491ae85db0e1.jpg)
 
 Life isn't about objectivity.
 
@@ -460,7 +460,7 @@ Life isn't about objectivity.
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 Maybe not for you.
 
@@ -470,7 +470,7 @@ Maybe not for you.
 
  
 
-![](http://media.wizards.com/2014/images/daily/redmana.jpg)
+![](https://i.ormos.uk/72/f6/72f6fc0040b960ea663c0ad4d6f31b2064a8d44cad70f341a298d6c471b92bc6.jpg)
 
 Does it ever bother you that you live in a cold world devoid of any feeling?
 
@@ -480,7 +480,7 @@ Does it ever bother you that you live in a cold world devoid of any feeling?
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 What do you want me to do? Act on every whim like you? Make shortsighted decisions that prioritize whatever thought is at the forefront of my brain?
 
@@ -490,7 +490,7 @@ What do you want me to do? Act on every whim like you? Make shortsighted decisio
 
  
 
-![](http://media.wizards.com/2014/images/daily/redmana.jpg)
+![](https://i.ormos.uk/72/f6/72f6fc0040b960ea663c0ad4d6f31b2064a8d44cad70f341a298d6c471b92bc6.jpg)
 
 Does it make you feel more superior to think of every act I make as an irrational one? The only difference between you and me is our motivation. I'm trying to stay true to who I am and to those who I care about. I try to stand for something and make my life have meaning. You seem more motivated by trying to never make a mistake. Well, I hope you're happy in your sterile, cold, little life, never knowing what it is to be close to another individual or feel true happiness—or any real emotion, for that matter.
 
@@ -500,7 +500,7 @@ Does it make you feel more superior to think of every act I make as an irrationa
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 I have feelings. I have emotions. I just choose to understand them for what they are and not let them run my life. We are blessed with intellect for a reason, because it allows us the ability to shape who we are and what we can become. When my life ends, I'm going to be the best that I can become, while you're going to be the same fool you've been your entire life.
 
@@ -510,7 +510,7 @@ I have feelings. I have emotions. I just choose to understand them for what they
 
  
 
-![](http://media.wizards.com/2014/images/daily/redmana.jpg)
+![](https://i.ormos.uk/72/f6/72f6fc0040b960ea663c0ad4d6f31b2064a8d44cad70f341a298d6c471b92bc6.jpg)
 
 That's because I'm happy with who I am. Did you ever stop to wonder why you try so hard to change? Because you don't like who you are right now.
 
@@ -520,7 +520,7 @@ That's because I'm happy with who I am. Did you ever stop to wonder why you try 
 
  
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/greenmana.jpg)
+![](https://i.ormos.uk/c0/0b/c00bc3a0c2d0033d39e5c1dcd286bf66714c3628aa1e5b9addfe491ae85db0e1.jpg)
 
 Red hit upon the key difference between you and us. We're focused on looking within and recognizing who we are and what makes us special, rather than seeking external answers to explain how we can become something else.
 
@@ -530,7 +530,7 @@ Red hit upon the key difference between you and us. We're focused on looking wit
 
  
 
-![](http://media.wizards.com/2014/images/daily/redmana.jpg)
+![](https://i.ormos.uk/72/f6/72f6fc0040b960ea663c0ad4d6f31b2064a8d44cad70f341a298d6c471b92bc6.jpg)
 
 Do you ever laugh? Do you ever cry?
 
@@ -540,7 +540,7 @@ Do you ever laugh? Do you ever cry?
 
  
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/greenmana.jpg)
+![](https://i.ormos.uk/c0/0b/c00bc3a0c2d0033d39e5c1dcd286bf66714c3628aa1e5b9addfe491ae85db0e1.jpg)
 
 Do you ever embrace the miracle of who you are? Are you capable of enjoying a sunset or relaxing to the sound of the rain?
 
@@ -550,7 +550,7 @@ Do you ever embrace the miracle of who you are? Are you capable of enjoying a su
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 Are you two content with never aiming to improve yourself? Of never trying to do better, to become better?
 
@@ -560,7 +560,7 @@ Are you two content with never aiming to improve yourself? Of never trying to do
 
  
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/greenmana.jpg)
+![](https://i.ormos.uk/c0/0b/c00bc3a0c2d0033d39e5c1dcd286bf66714c3628aa1e5b9addfe491ae85db0e1.jpg)
 
 For someone who claims to value knowledge, you love jumping to conclusions. Red and I both strive to be better. We just don't do it your way.
 
@@ -574,7 +574,7 @@ For someone who claims to value knowledge, you love jumping to conclusions. Red 
 
  
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/greenmana.jpg)
+![](https://i.ormos.uk/c0/0b/c00bc3a0c2d0033d39e5c1dcd286bf66714c3628aa1e5b9addfe491ae85db0e1.jpg)
 
 The three of us all have the capability of having bigger bodies, especially at common.
 
@@ -584,7 +584,7 @@ The three of us all have the capability of having bigger bodies, especially at c
 
  
 
-![](http://media.wizards.com/2014/images/daily/redmana.jpg)
+![](https://i.ormos.uk/72/f6/72f6fc0040b960ea663c0ad4d6f31b2064a8d44cad70f341a298d6c471b92bc6.jpg)
 
 Green and I have trample. We also both have ability to pump our power and/or toughness. I have firebreathing. Green has the Rootwalla ability. Green and I both have spells that pump as well. Even Blue occasionally does +1/-1 boosting.
 
@@ -594,7 +594,7 @@ Green and I have trample. We also both have ability to pump our power and/or tou
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 Using a similar theme of growth, Green and I both have access to card drawing. Green tends to focus its card drawing through creatures. Red and I both have access to looting, although mine is "draw then discard," while Red's is "discard then draw."
 
@@ -604,7 +604,7 @@ Using a similar theme of growth, Green and I both have access to card drawing. G
 
  
 
-![](http://media.wizards.com/2014/images/daily/redmana.jpg)
+![](https://i.ormos.uk/72/f6/72f6fc0040b960ea663c0ad4d6f31b2064a8d44cad70f341a298d6c471b92bc6.jpg)
 
 Green and I are both capable of damage. I do direct damage to creatures, players, and—indirectly—Planeswalkers. Green and I can both destroy artifacts and lands, while Green can also destroy enchantments and occasionally Planeswalkers. Blue doesn't destroy, but it can transform creatures, steal them, bounce them, and lock them down.
 
@@ -614,7 +614,7 @@ Green and I are both capable of damage. I do direct damage to creatures, players
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 Green and I can use the advantage of surprise to ambush with flash. Red, and occasionally Green, has haste.
 
@@ -624,7 +624,7 @@ Green and I can use the advantage of surprise to ambush with flash. Red, and occ
 
  
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/greenmana.jpg)
+![](https://i.ormos.uk/c0/0b/c00bc3a0c2d0033d39e5c1dcd286bf66714c3628aa1e5b9addfe491ae85db0e1.jpg)
 
 I also have a strong theme of variable power and toughness that grows over time. In addition, I'm able to distribute +1/+1 counters to make other things permanently grow.
 
@@ -634,7 +634,7 @@ I also have a strong theme of variable power and toughness that grows over time.
 
  
 
-![](http://media.wizards.com/2014/images/daily/redmana.jpg)
+![](https://i.ormos.uk/72/f6/72f6fc0040b960ea663c0ad4d6f31b2064a8d44cad70f341a298d6c471b92bc6.jpg)
 
 Green and I also have access to mana. Green does it more permanently with land fetching and creatures that can activate to produce mana. I tend to have rituals or permanents that sacrifice themselves to produce mana temporarily.
 
@@ -644,7 +644,7 @@ Green and I also have access to mana. Green does it more permanently with land f
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 Creature keyword-wise, we each have creature keywords that can help us in a fight. I have hexproof, so no one can interfere in my fights; Red has first strike and double strike, to dominate fights; Green has deathtouch, vigilance, and reach, to upgrade its fights.
 
@@ -654,7 +654,7 @@ Creature keyword-wise, we each have creature keywords that can help us in a figh
 
  
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/greenmana.jpg)
+![](https://i.ormos.uk/c0/0b/c00bc3a0c2d0033d39e5c1dcd286bf66714c3628aa1e5b9addfe491ae85db0e1.jpg)
 
 We all have the means to be tough when called upon, to make sure that we're the ones who win the fight.
 
@@ -668,7 +668,7 @@ We all have the means to be tough when called upon, to make sure that we're the 
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 I live my life around a simple premise—every problem has a solution. They key is to spend the time and energy to figure out what that solution is. For example, let's say I have a problem with a neighbor. We have a disagreement. I will take the time to understand what my neighbor's issue is. Why is she upset? Were there actions that I took that led to her being upset? Are there steps I could take to rectify the situation so that she's no longer upset? During the same timeframe that I would be calculating my next move, Green would be starting a fight with her while Red would be burning down her house. That's my major problem.
 
@@ -678,7 +678,7 @@ I live my life around a simple premise—every problem has a solution. They key 
 
  
 
-![](http://media.wizards.com/2014/images/daily/redmana.jpg)
+![](https://i.ormos.uk/72/f6/72f6fc0040b960ea663c0ad4d6f31b2064a8d44cad70f341a298d6c471b92bc6.jpg)
 
 Your problem is that we take action? That we actually do something about our problems?
 
@@ -688,7 +688,7 @@ Your problem is that we take action? That we actually do something about our pro
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 No, my problem isn't that you take action. It's that you take action without thinking it through. You seek out the shortest path to every resolution.
 
@@ -698,7 +698,7 @@ No, my problem isn't that you take action. It's that you take action without thi
 
  
 
-![](http://media.wizards.com/2014/images/daily/redmana.jpg)
+![](https://i.ormos.uk/72/f6/72f6fc0040b960ea663c0ad4d6f31b2064a8d44cad70f341a298d6c471b92bc6.jpg)
 
 Because the longest path is so much better?
 
@@ -708,7 +708,7 @@ Because the longest path is so much better?
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 Are you even aware of the chaos you create? Emotions are dangerous. Impulses are reckless. It's like you put out every fire by throwing the nearest liquid on it, even when that liquid is gasoline.
 
@@ -718,7 +718,7 @@ Are you even aware of the chaos you create? Emotions are dangerous. Impulses are
 
  
 
-![](http://media.wizards.com/2014/images/daily/redmana.jpg)
+![](https://i.ormos.uk/72/f6/72f6fc0040b960ea663c0ad4d6f31b2064a8d44cad70f341a298d6c471b92bc6.jpg)
 
 First off, I do not put out fires. Second, you act as if emotions aren't a core essence of who we are. They're not some faulty wiring. Your emotions are you. You live your life in self-denial, rejecting who you are.
 
@@ -728,7 +728,7 @@ First off, I do not put out fires. Second, you act as if emotions aren't a core 
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 We are more than just our base impulses. I reject emotion? You reject intellect. What makes us who we are is not what we feel but how we think. If we followed every impulse, we'd be no better than animals.
 
@@ -738,7 +738,7 @@ We are more than just our base impulses. I reject emotion? You reject intellect.
 
  
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/greenmana.jpg)
+![](https://i.ormos.uk/c0/0b/c00bc3a0c2d0033d39e5c1dcd286bf66714c3628aa1e5b9addfe491ae85db0e1.jpg)
 
 Hey! You should only hope that you live your life with half as much grace as any creature in nature. They don't live their lives in self-doubting angst. They embrace who they are and live it with every ounce of their being.
 
@@ -748,7 +748,7 @@ Hey! You should only hope that you live your life with half as much grace as any
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 That's the difference between us and most animals. They don't have an intellect. They're not capable of higher thought. We shouldn't live like animals because we're better than them. We're capable of more. That's all I want. I just want people to live up to their potential.
 
@@ -758,7 +758,7 @@ That's the difference between us and most animals. They don't have an intellect.
 
  
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/greenmana.jpg)
+![](https://i.ormos.uk/c0/0b/c00bc3a0c2d0033d39e5c1dcd286bf66714c3628aa1e5b9addfe491ae85db0e1.jpg)
 
 You act as if intelligence is some marker of quality. So you're smarter. Someone else is faster. Someone else is stronger. Someone else is more compassionate. There are many different attributes to strive for. If you want that thing to be intelligence or knowledge or whatever high brain function you designate, great. Just stop judging everyone else by the same criteria. It's insulting and short-sighted.
 
@@ -768,7 +768,7 @@ You act as if intelligence is some marker of quality. So you're smarter. Someone
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 *I'm* short-sighted? Red is the poster child for "Hit first, ask questions later."
 
@@ -778,7 +778,7 @@ You act as if intelligence is some marker of quality. So you're smarter. Someone
 
  
 
-![](http://media.wizards.com/2014/images/daily/redmana.jpg)
+![](https://i.ormos.uk/72/f6/72f6fc0040b960ea663c0ad4d6f31b2064a8d44cad70f341a298d6c471b92bc6.jpg)
 
 You're the poster child for "Give me an hour and I'll get back to you."
 
@@ -788,7 +788,7 @@ You're the poster child for "Give me an hour and I'll get back to you."
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 There's nothing wrong with restraint.
 
@@ -798,7 +798,7 @@ There's nothing wrong with restraint.
 
  
 
-![](http://media.wizards.com/2014/images/daily/redmana.jpg)
+![](https://i.ormos.uk/72/f6/72f6fc0040b960ea663c0ad4d6f31b2064a8d44cad70f341a298d6c471b92bc6.jpg)
 
 Yes, there is. You act as if inaction has no consequences. While you take your time to think the problem through, others are making the choices for you.
 
@@ -808,7 +808,7 @@ Yes, there is. You act as if inaction has no consequences. While you take your t
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 And when you act without thinking, you're dictating an outcome that you can't control.
 
@@ -818,7 +818,7 @@ And when you act without thinking, you're dictating an outcome that you can't co
 
  
 
-![](http://media.wizards.com/2014/images/daily/redmana.jpg)
+![](https://i.ormos.uk/72/f6/72f6fc0040b960ea663c0ad4d6f31b2064a8d44cad70f341a298d6c471b92bc6.jpg)
 
 Control is overrated.
 
@@ -828,7 +828,7 @@ Control is overrated.
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 According to you!
 
@@ -838,7 +838,7 @@ According to you!
 
  
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/greenmana.jpg)
+![](https://i.ormos.uk/c0/0b/c00bc3a0c2d0033d39e5c1dcd286bf66714c3628aa1e5b9addfe491ae85db0e1.jpg)
 
 You keep saying you want to perfect yourself, but I don't understand how you do that if you reject the very idea of looking inward.
 
@@ -848,7 +848,7 @@ You keep saying you want to perfect yourself, but I don't understand how you do 
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 I value knowledge about myself. Part of growing is understanding your own strengths and weaknesses. What I don't do, though, is assume that there are forces going on beyond my comprehension.
 
@@ -858,7 +858,7 @@ I value knowledge about myself. Part of growing is understanding your own streng
 
  
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/greenmana.jpg)
+![](https://i.ormos.uk/c0/0b/c00bc3a0c2d0033d39e5c1dcd286bf66714c3628aa1e5b9addfe491ae85db0e1.jpg)
 
 Well, I'm glad you understand everything so there are no "forces beyond your comprehension."
 
@@ -868,7 +868,7 @@ Well, I'm glad you understand everything so there are no "forces beyond your com
 
  
 
-![](http://media.wizards.com/2014/images/daily/redmana.jpg)
+![](https://i.ormos.uk/72/f6/72f6fc0040b960ea663c0ad4d6f31b2064a8d44cad70f341a298d6c471b92bc6.jpg)
 
 For a color who's supposedly all about knowledge, you have a lot of ignorance.
 
@@ -878,7 +878,7 @@ For a color who's supposedly all about knowledge, you have a lot of ignorance.
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 I'm outnumbered by two colors incapable of logical discussion. I'm not sure what, exactly, we're going to accomplish here.
 
@@ -888,7 +888,7 @@ I'm outnumbered by two colors incapable of logical discussion. I'm not sure what
 
  
 
-![](http://media.wizards.com/2014/images/daily/redmana.jpg)
+![](https://i.ormos.uk/72/f6/72f6fc0040b960ea663c0ad4d6f31b2064a8d44cad70f341a298d6c471b92bc6.jpg)
 
 Heaven forbid the color who craves information ever learn anything from us.
 
@@ -898,7 +898,7 @@ Heaven forbid the color who craves information ever learn anything from us.
 
  
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/greenmana.jpg)
+![](https://i.ormos.uk/c0/0b/c00bc3a0c2d0033d39e5c1dcd286bf66714c3628aa1e5b9addfe491ae85db0e1.jpg)
 
 I thought the key to learning was to keep an open mind.
 
@@ -908,7 +908,7 @@ I thought the key to learning was to keep an open mind.
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 I'm done talking about this. Let's move on.
 
@@ -922,7 +922,7 @@ I'm done talking about this. Let's move on.
 
  
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/greenmana.jpg)
+![](https://i.ormos.uk/c0/0b/c00bc3a0c2d0033d39e5c1dcd286bf66714c3628aa1e5b9addfe491ae85db0e1.jpg)
 
 The simple answer is to look at the conflict of other allies—White for me and Black for Red. The White-Black conflict is about the needs of the group versus the needs of the individual. Red and I are definitely on different sides of this debate. I'm less civilized than White, but I do believe in the importance of the community. Creatures have to understand their roles in the web of life and be careful not to stray from those roles. Red, on the other hand, is much more individual-focused. Red's entire philosophy comes out of each individual following its own passion so, by its nature, Red's philosophy leans more toward the needs of the individual.
 
@@ -932,7 +932,7 @@ The simple answer is to look at the conflict of other allies—White for me and 
 
  
 
-![](http://media.wizards.com/2014/images/daily/redmana.jpg)
+![](https://i.ormos.uk/72/f6/72f6fc0040b960ea663c0ad4d6f31b2064a8d44cad70f341a298d6c471b92bc6.jpg)
 
 Green has two sides, a destructive side and a peaceful side. I get the former. I understand the need to take action and cause destruction. The peaceful side, though, is further from how I function. It's not that I need to fight all the time, because I don't, but I can't handle the inaction. I have to be doing something.
 
@@ -942,7 +942,7 @@ Green has two sides, a destructive side and a peaceful side. I get the former. I
 
  
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/greenmana.jpg)
+![](https://i.ormos.uk/c0/0b/c00bc3a0c2d0033d39e5c1dcd286bf66714c3628aa1e5b9addfe491ae85db0e1.jpg)
 
 Red's not the color to meditate or even sit still for any great length of time.
 
@@ -952,7 +952,7 @@ Red's not the color to meditate or even sit still for any great length of time.
 
  
 
-![](http://media.wizards.com/2014/images/daily/redmana.jpg)
+![](https://i.ormos.uk/72/f6/72f6fc0040b960ea663c0ad4d6f31b2064a8d44cad70f341a298d6c471b92bc6.jpg)
 
 And Green is a little too worried about how everything interconnects.
 
@@ -966,7 +966,7 @@ And Green is a little too worried about how everything interconnects.
 
  
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/greenmana.jpg)
+![](https://i.ormos.uk/c0/0b/c00bc3a0c2d0033d39e5c1dcd286bf66714c3628aa1e5b9addfe491ae85db0e1.jpg)
 
 If you want to win, back the strongest fighter.
 
@@ -976,7 +976,7 @@ If you want to win, back the strongest fighter.
 
  
 
-![](http://media.wizards.com/2014/images/daily/bluemana.jpg)
+![](https://i.ormos.uk/16/56/16563904479cd37d6c1402579ead1c116476f168e4f10c60fbad3e1d2d4f0800.jpg)
 
 Believing you're capable of victory is the number-one quality needed to attain it.
 
@@ -986,7 +986,7 @@ Believing you're capable of victory is the number-one quality needed to attain i
 
  
 
-![](http://media.wizards.com/2014/images/daily/redmana.jpg)
+![](https://i.ormos.uk/72/f6/72f6fc0040b960ea663c0ad4d6f31b2064a8d44cad70f341a298d6c471b92bc6.jpg)
 
 The battle is won by the person who wants it more.
 

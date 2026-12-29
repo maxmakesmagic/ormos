@@ -64,7 +64,7 @@ It was an exciting, stressful event for Chin, but it was exactly the competition
 
 Still, his goals for his first Pro Tour were modest. “All I wanted was a 4-4 so I could Day 2.” After Friday he’d far exceeded his expectations, sitting at 6-2. Rather than getting excited, he took the rest of it one match at a time. “I never thought about making Top 8. I just thought about the next match, playing my best. When I actually got to the Top 8, it was just the best feeling in the world.”
 
-![](http://media.wizards.com/2015/events/gpqc15/canada_t8.jpg)
+![](https://i.ormos.uk/38/a8/38a8dba630e0fc87aaca2d994900ca7837505869513b068872ab0cae29e4ddf0.jpg)
 
 For Chin’s fellow Top 8’er Paul Dean, the climb from early competitive play to Pro Tour Sunday wasn’t nearly so quick or so straightforward. Hailing from Toronto, Ontario, Dean started to play more competitively over six years ago. “I went to a Vintage tournament with some terrible Elves deck, and somehow managed to Top 4. I became friends with some of those Vintage players, and they would go to PTQ’s so I started going too. My first PT was Amsterdam, the one Paul Rietzl won.”
 

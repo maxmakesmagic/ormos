@@ -58,7 +58,7 @@ Giorgio shifted gears with the help of a [Stratus Walk](https://web.archive.org/
 
 The Italian, however, had now total control over the board, thanks to his [Sentinel of the Eternal Watch](https://web.archive.org/web/20150913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sentinel+of+the+Eternal+Watch). Bonde needed something and fast, but his deck wouldn't provide him with an out.
 
-![](http://media.wizards.com/2015/events/gpmad15/gpmad15_s2_giorgio_sm.jpg)  
+![](https://i.ormos.uk/4e/ae/4eaef98e45900417999c2ca12f0a20f1445ef27b86a98157a4a702e125c7d345.jpg)\
 *Francesco Giorgio*
 
 **Francesco Giorgio 1-0 Michael Bonde**
@@ -75,7 +75,7 @@ He tried to block with [Stalwart Aven](https://web.archive.org/web/2015091300000
 
 "15 exactly!" Bonde exclaimed overjoiced.
 
-![](http://media.wizards.com/2015/events/gpmad15/gpmad15_s2_bonde.jpg)  
+![](https://i.ormos.uk/43/dd/43dd27a25979407384dfd63fea9caa27d517a18e84b80a66aedd6f3e9637d18a.jpg)\
 *Michael Bonde*
 
 **Francesco Giorgio 1-1 Michael Bonde**

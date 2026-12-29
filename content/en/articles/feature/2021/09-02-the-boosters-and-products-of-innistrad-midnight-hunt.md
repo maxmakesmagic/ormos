@@ -75,9 +75,9 @@ Whether you're excited to draft the latest set, discover new choices for your ne
 
 # Set Boosters
 
-![Set Booster Display](https://media.wizards.com/2021/images/daily/GgNKqLA2SC.png)
+![Set Booster Display](https://i.ormos.uk/86/59/8659654ba55bc81bcb16a770c3c2286e125ecfc15ce9e122eed35672d2260553.png)
 
-![Set Booster](https://media.wizards.com/2021/images/daily/Mk2hdn5gbk.png)
+![Set Booster](https://i.ormos.uk/ff/58/ff588e0dc73224a0d8fc04cf0d0cfbcff678db86ab85d2873982417ccf117def.png)
 
 Set Boosters are awesome ways to expand—or get started with—your *Magic* collection. Each Set Booster tells a "story" of sorts, with thematically connected common and uncommon cards, an art card showing off some of the incredible visuals throughout the set, and a guaranteed traditional foil card in every booster, plus opportunities to open more than one rare or mythic rare and a card from *The List—*cards from across *Magic* history that feel right at home in the set.
 
@@ -117,7 +117,7 @@ Expanding your collection with the latest set is easy with Set Boosters. Here's 
 *   1 Token or ad card; *or* 1 card from *The List*
 *   1 Art card or foil-stamped art card
 
-![Set Booster contents](https://media.wizards.com/2021/images/daily/en_7hYwehy23F.jpg)
+![Set Booster contents](https://i.ormos.uk/84/4c/844cf94039003ebd3a52cd2cd43bb3691566e8205216de781a01bd71f2aa0af9.jpg)
 
 Approximately 27% of *Innistrad: Midnight Hunt* Set Boosters contain two (2) rare or mythic rare cards, 3% contain three (3), and it's even possible to open four (4), though that's less than 1% of the time. Set Boosters are available individually and in displays of 30 boosters. If you purchase a display, you may be eligible for this traditional foil Buy-a-Box promo. You can find out [at your local game store](https://web.archive.org/web/20210902000000/https://locator.wizards.com/).
 
@@ -125,9 +125,9 @@ Approximately 27% of *Innistrad: Midnight Hunt* Set Boosters contain two (2) rar
 
 # Draft Boosters
 
-![Draft Booster Display](https://media.wizards.com/2021/images/daily/DJyQ6dv7cs.png)
+![Draft Booster Display](https://i.ormos.uk/f5/f9/f5f9db94b79c63d9586c153d6378a2358faed7d161f4129688c8658702e02eea.png)
 
-![Draft Booster](https://media.wizards.com/2021/images/daily/9spHKTXQcz.png)
+![Draft Booster](https://i.ormos.uk/16/6e/166e98e3a935dd9eeea3665e4ff9b17ef13d52b37d3a72c3ca80149e0064de29.png)
 
 Draft Boosters are the tried-and-true way to open boosters to battle other players. With seven other players, you can draft boosters one at a time, build a deck, and play, or just open six Draft Boosters with an opponent to craft your deck to play—and you can even open sweet Booster Fun variants, too.
 
@@ -146,7 +146,7 @@ Here's what you can find inside the *Innistrad: Midnight Hunt* Draft Booster:
 *   1 Ad or token card
 *   1 Double-faced helper card (with a *Magic* card back so it can take the place of a double-faced card in a deck, if needed)
 
-![Draft Booster contents](https://media.wizards.com/2021/images/daily/en_d7Getwe63D.jpg)
+![Draft Booster contents](https://i.ormos.uk/ae/63/ae63b93eb08cd3592d2de5c4f35e28f8b43223fd43e9358357dfe2b2d4792e39.jpg)
 
 ![MID DFC Helper card](https://media.wizards.com/2021/images/daily/en_r9FC0RcBGI.png)
 
@@ -158,9 +158,9 @@ You can purchase Draft Boosters individually and in displays of 36 boosters. Plu
 
 # Collector Boosters
 
-![Collector Booster Display](https://media.wizards.com/2021/images/daily/3UYIwcn3gg.png)
+![Collector Booster Display](https://i.ormos.uk/07/e7/07e717895d114ad56b31ffdfabfbee91ba03f8f05cef6ac8a19bcd4e73df6621.png)
 
-![Collector Booster](https://media.wizards.com/2021/images/daily/w1hyO1YlbX.png)
+![Collector Booster](https://i.ormos.uk/c0/e6/c0e6663998f46432a84c2cbd3d1da5913409e8e1c8a24b493c85055ec75faa13.png)
 
 Excited to supercharge your collection with the coolest and shiniest versions of the latest cards? Collector Boosters are what you're looking for. Packed with traditional foil cards, amazing Booster Fun treatments, plus five rare or mythic rare cards, *Innistrad: Midnight Hunt* Collector Boosters can expand your collection with every booster.
 
@@ -184,17 +184,17 @@ Here's what you can find inside:
 *   1 Traditional foil eternal night basic land
 *   1 Traditional foil double-sided token
 
-![Collector Booster contents](https://media.wizards.com/2021/images/daily/ueow238faf.jpg)
+![Collector Booster contents](https://i.ormos.uk/fd/be/fdbe37f250ba1c806d7d84e72c50794fb7acfa620f6fecc4e63c73166ae07741.jpg)
 
 Collector Boosters can be purchased individually or as displays of 12 boosters.
 
 # Prerelease Packs
 
-![MID Prerelease Pack](https://media.wizards.com/2021/images/daily/fVuRzLqPJg.png)
+![MID Prerelease Pack](https://i.ormos.uk/cf/6b/cf6b1c5287f980b75479e4ae043a0f26f3d8d71b855f11175f6f572a96c0ec06.png)
 
-![Prerelease Spindown Life Counter](https://media.wizards.com/2021/images/daily/sJcSmz6RQA.png)![Prerelease Spindown Life Counter](https://media.wizards.com/2021/images/daily/qLxaGdykOW.png)![Prerelease Spindown Life Counter](https://media.wizards.com/2021/images/daily/lWxdH7DcjO.png)
+![Prerelease Spindown Life Counter](https://i.ormos.uk/35/c8/35c805d8451e91b4bcbcce449920b33d9d7c99bbcef2b0d092a44893d692511b.png)![Prerelease Spindown Life Counter](https://i.ormos.uk/a4/c0/a4c0aa18262346a9debe74aa2b2ebc4f443140f0079a48fab8169fd9f21f19c4.png)![Prerelease Spindown Life Counter](https://i.ormos.uk/d7/09/d7097473867fc3dfc0b1b8d37f3275273c70a34d8543630cb64aadde30e52f90.png)
 
-![Prerelease Spindown Life Counter](https://media.wizards.com/2021/images/daily/mstGMmpIuh.png)![Prerelease Spindown Life Counter](https://media.wizards.com/2021/images/daily/4hCqcfi0us.png)
+![Prerelease Spindown Life Counter](https://i.ormos.uk/11/e8/11e835ac86113ff4c738d0b838915e1bc14ebccd0bc099b343933352681b1fa5.png)![Prerelease Spindown Life Counter](https://i.ormos.uk/a9/24/a92426e5e8152b9f9ca0de379ee3cd072cea41cac68ec45bd2c13922eb2ce32d.png)
 
 Excited to jump in and play with *Innistrad: Midnight Hunt* cards? Prerelease Packs are perfect for you! Prelease Packs include six Draft Boosters to open and build a sealed deck, a spindown life counter, traditional foil promotional card, and a box to hold it all in.
 
@@ -212,7 +212,7 @@ Here's what you'll find inside:
 
 # Commander Decks
 
-![MIC Decks](https://media.wizards.com/2021/images/daily/xClfeCsQED.png)![MIC Decks](https://media.wizards.com/2021/images/daily/gZOer4TmIL.png)
+![MIC Decks](https://i.ormos.uk/5f/06/5f06129681e6f83bc9c6b67e8cc4104331cbc9292ba74617ce52358ae7e56e56.png)![MIC Decks](https://i.ormos.uk/d6/5a/d65a9fd763a54067c3b4eb9e027ceb449aa528e307f15423ffc5f09d256118b6.png)
 
 ![Leinore, Autumn Sovereign](https://media.wizards.com/2021/mid/en_GGnNSBjgKG.png)![Wilhelt, the Rotcleaver](https://media.wizards.com/2021/mid/en_RBdA35cfCC.png)
 
@@ -233,7 +233,7 @@ And here's what you'll find inside each one:
 
 # Bundles
 
-![MID Bundle](https://media.wizards.com/2021/images/daily/k3ynLxqxsn.png)
+![MID Bundle](https://i.ormos.uk/ff/40/ff40e998c610096cec977ed30160d00199586729718e16ee484d7df3bf493777.png)
 
 ![MID Buy-a-Box](https://media.wizards.com/2021/mid/en_9uqzLUAoeJ.png)
 
@@ -241,7 +241,7 @@ And here's what you'll find inside each one:
 
 ![Mountain](https://media.wizards.com/2021/mid/en_ztyWRIuIDM.png)![Forest](https://media.wizards.com/2021/mid/en_smFKnjiPi5.png)
 
-![MID Glow-in-the-Dark Spindown](https://media.wizards.com/2021/images/daily/QLob0hikUI.png)
+![MID Glow-in-the-Dark Spindown](https://i.ormos.uk/ac/bb/acbb5e02ead1b638d2890cce2489975dfdf95e6b5249235a812d3e0cb54f7062.png)
 
 You can get a quick start to collecting *Innistrad: Midnight Hunt* with the Bundle. A handy card storage box and pile of basic lands—traditional foil and non-foil—plus a glow-in-the-dark twenty-sided spindown life counter are just the start. Eight Set Boosters, instead of Draft Boosters found in previous set Bundle releases, offer even more variety and excitement when adding to (or starting) your collection.
 
@@ -256,7 +256,7 @@ This is what's inside the *Innistrad: Midnight Hunt* Bundle:
 
 # Theme Boosters
 
-![MID Theme Boosters](https://media.wizards.com/2021/images/daily/CthvkYFyQC.png)
+![MID Theme Boosters](https://i.ormos.uk/1e/f7/1ef733dc4ce69cd80fab18e60f1444fdf32edf75d341ad73208c3a4b6e6a5ded.png)
 
 Already know your favorite *Magic* color? Have a deck you want more options for? Ready to dive head first into the return of double-faced Werewolf creatures? Theme Boosters answer all these questions. Each *Innistrad: Midnight Hunt* Theme Booster contains 1–2 rare or mythic rare cards and a combined total of 33–34 common and uncommon cards—plus 10% of Theme Boosters contain a Booster Fun variant!
 

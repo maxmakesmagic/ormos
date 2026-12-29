@@ -99,7 +99,7 @@ Your mono-red deck will inevitably be scared of [Languish](https://web.archive.o
 
 Another grave danger of playing scared is giving your opponent extra draw steps. Players are prone to false logic such as "the only card I can lose to is [Dragonlord Atarka](https://web.archive.org/web/20150824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Atarka), so I'll play around it!" Most games are far more complicated than that. If you play conservatively and give your opponent a handful of extra draw steps, there's likely to be some turn of events that you hadn't considered that could cause you to lose.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Claustrophobia.jpg)
+![](https://i.ormos.uk/26/6f/266fe740690e2d8801f53e9870f0e94fc513816a294a25a068163304f4c0f5d2.jpg)
 
 [Claustrophobia](https://web.archive.org/web/20150824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Claustrophobia) | Art by [Ryan Pancoast](https://web.archive.org/web/20150824000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Ryan+Pancoast%22%5D)
 
@@ -125,7 +125,7 @@ These control decks tend to be so powerful in the late game that they're likely 
 
 Of course, all of this depends on the particulars of the situation—and there are certainly times when you should hold back a creature or two. However, when in doubt, I recommend trying to close the game as quickly as possible. The more you hold back, the more time your opponent will have to deploy his or her powerful late game cards.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Guardian-Automaton.jpg)
+![](https://i.ormos.uk/fb/92/fb92eba5cc20155d84b3efa79adad4699ece11385331bcf840399f07efebcfe3.jpg)
 
 [Guardian Automaton](https://web.archive.org/web/20150824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guardian+Automaton) | Art by [Vincent Proce](https://web.archive.org/web/20150824000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Vincent+Proce%22%5D)
 
@@ -157,7 +157,7 @@ There was a point for me, a few years back, where I identified my own natural le
 
 So I began to play my games with that knowledge at the forefront of my mind. When I faced a close decision, I would say to myself, *"Reid, you have a tendency to play scared too often, is this one of those times?"* It wasn't any kind of cataclysmic change in my play style, it was just a slight recalibration to a gauge that was a little off-center. I learned that I should go for it when I smelled blood, and that I shouldn't pass up opportunities for advantage.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Graveblade-Marauder.jpg)
+![](https://i.ormos.uk/d7/4e/d74ebfdafd40a5eff770ad3d44fdf341ed397e9e06a059c88540f3f4487eda9d.jpg)
 
 [Graveblade Marauder](https://web.archive.org/web/20150824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Graveblade+Marauder) | Art by [Jason Rainville](https://web.archive.org/web/20150824000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jason+Rainville%22%5D)
 
@@ -177,7 +177,7 @@ Take, for example, a player who puts up great results in Friday Night *Magic*. H
 
 When a player like this moves up to the Regional Pro Tour Qualifier or Grand Prix level, they'll sometimes have a hard time adjusting their play style. Now they're playing against players as good or better than them, and the wins don't come as easily. If they're playing scared and failing to capitalize on opportunities, they'll be at a disadvantage against equally-matched opponents.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ORI_Infinite-Obliteration.jpg)
+![](https://i.ormos.uk/9e/cc/9ecc50be7c8e072a4762e51062e2cf412e7aeec1b1c8559d6905db79b41adc44.jpg)
 
 [Infinite Obliteration](https://web.archive.org/web/20150824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infinite+Obliteration) | Art by [Yeong-Hao Han](https://web.archive.org/web/20150824000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Yeong-Hao%20Han%22%5D)
 

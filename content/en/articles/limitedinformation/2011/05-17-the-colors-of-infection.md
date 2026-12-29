@@ -83,7 +83,7 @@ render_recovery:
 ---
 I did my first *New Phyrexia / Mirrodin Besieged / Scars of Mirrodin* draft last week. Going into the draft, I had was looking to build a hyper-aggressive deck, but I didn't end up getting anywhere near enough two-drops in my *New Phyrexia* pack so I had to scrap that idea. In the end I wound up putting together a solid, but somewhat unremarkable, green-red dinosaur deck.
 
-![](http://media.wizards.com/images/magic/daily/li/li143_logos.jpg)  
+![](https://i.ormos.uk/4a/0e/4a0e754ef08e9d803ba43429069af2ccac8b786feab612381c458251e2045d60.jpg)
 
 With more knowledge of the format, I think that my deck could have been significantly better than it wound up being. I'm still getting used to how Phyrexian mana cards affect your curve, and I don't have a great sense (yet) of how much faster the format has gotten thanks to the introduction of *New Phyrexia*. I know that things are faster than they used to be, and I know that you need to show up to the table with a strong early-game plan or else you will get blown out by aggressive and non-aggressive players alike, but there's still a lot to learn.
 
@@ -97,7 +97,7 @@ Infections Spreading Across Every Color
 
 Thanks to *New Phyrexia*, you don't have to be in black and green, or even black *or* green, to win with infect anymore.
 
-![](http://media.wizards.com/images/magic/daily/li/li143_raptor.jpg)  
+![](https://i.ormos.uk/ea/e4/eae422696ba3dd26c93421bc7ff5f0b21bfd19cf5d61d98ac109e1c7d7a103f5.jpg)
 
 White-green infect seems like a promising archetype, particularly if players are not that interested in picking up white infect cards in *New Phyrexia*. While I don't think that a normal eight-person draft table can readily support more than one, or at the very most two, white infect drafters, if you are the only person snatching up all the [Shriek Raptor](https://web.archive.org/web/20110517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriek+Raptor)s, and [Tine Shrike](https://web.archive.org/web/20110517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tine+Shrike)s, your deck is probably going to end up being pretty darn good.
 
@@ -121,11 +121,11 @@ Feeling Blue
 
 During the second round of my first *New Phyrexia / Mirrodin Besieged / Scars of Mirrodin* draft I played against a blue-red infect deck. Yes, you read that right. A blue-red infect deck. And this deck was good.
 
-![](http://media.wizards.com/images/magic/daily/li/li143_viral.jpg)  
+![](https://i.ormos.uk/33/1d/331deb95f56e4f2213b7d39cb97be62e8746e869bb67fa18aedd536e0857991a.jpg)
 
 At one point, my opponent put a [Copper Carapace](https://web.archive.org/web/20110517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copper+Carapace) on his [Viral Drake](https://web.archive.org/web/20110517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viral+Drake) and started thrashing away at me. It took me a couple of turns to get up to three artifacts so that I could use a metalcrafted [Galvanic Blast](https://web.archive.org/web/20110517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast) AND a [Burn the Impure](https://web.archive.org/web/20110517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burn+the+Impure) (two of my best removal spells) to deal with my opponent's equipped [Viral Drake](https://web.archive.org/web/20110517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viral+Drake). In case you were wondering, no—I didn't go on to win that game. In fact, it didn't take long before a swing from an equipped [Blighted Agent](https://web.archive.org/web/20110517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Agent) put me out of my misery.
 
-![](http://media.wizards.com/images/magic/daily/li/li143_3Cards1.jpg)  
+![](https://i.ormos.uk/4a/f6/4af6dca9524b9e69dbdd224f210bc808598ca1bb656798b4f4b58254b5ff65e9.jpg)
 
 I was able to win the match on the back of some extremely fast starts (turn-three [Thundering Tanadon](https://web.archive.org/web/20110517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundering+Tanadon)? Don't mind if I do!) But if the games had gone any longer than they did, I have no doubt that my opponent would have been able to grind out a victory with his surprisingly effective blue-red infect cards.
 
@@ -151,7 +151,7 @@ Maybe you end up with a couple of [Shriek Raptor](https://web.archive.org/web/20
 
 No, you shouldn't. If you happen to pick up a [Phyrexian Digester](https://web.archive.org/web/20110517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Digester) or two late, and it seems like you might be in a position to put together a fully functional dedicated infect deck, then go for it. But if it seems like that is out of the question, then you should instead just look for ways to complement the high-quality infect creatures that you already have, and that you are planning to run even if you don't have ways to directly support them.
 
-![](http://media.wizards.com/images/magic/daily/li/li143_pestSoul.jpg)  
+![](https://i.ormos.uk/a5/24/a524e9cf75c7b667226ef5dc6ce6e711c95f19cf83ae79db55b7ab151a0de945.jpg)
 
 Up your valuation of Equipment, grab those [Pestilent Souleater](https://web.archive.org/web/20110517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestilent+Souleater)s, and take whatever decent proliferate effects that come your way. While you might not end up with a dedicated infect deck, you could end up with a coherent proliferate deck that can just as easily poison an opponent to death as it can swarm someone with Myr tokens generated by [Shrine of Loyal Legions](https://web.archive.org/web/20110517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrine+of+Loyal+Legions).
 

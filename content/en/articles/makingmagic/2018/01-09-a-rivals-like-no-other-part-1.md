@@ -168,7 +168,7 @@ Card drawing is unknown but a little too consistent for red. That's why we came 
 
 **The Forerunner Cycle**
 
-![](https://media.wizards.com/2017/images/daily/FzN5nK7iT8.png)
+![](https://i.ormos.uk/8b/0b/8b0b737cee1149308e34e657d50b35852943dd5afb0529a41f4abe9eae3d0471.png)
 
 Sometimes new designs are just a combination of old designs mixing and matching things *Magic* has just never done together. The Forerunner cycle is a good example. First, we take a cycle from *Lorwyn* known as the Harbinger cycle.
 

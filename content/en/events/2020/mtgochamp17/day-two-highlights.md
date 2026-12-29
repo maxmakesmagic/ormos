@@ -115,6 +115,6 @@ Meanwhile, off-camera, Butakov cemented his position as 1st seed in the Top 4 by
 
 The Top 4 announcement confirmed Butakov, Rubin, and Dahlquist had all made it through. Lars Dam's tiebreakers held, as his Round 14 win secured him 4th place over Guillaume Matignon, the frontrunner coming out of the day's drafts.
 
-![](http://media.wizards.com/2018/events/mocs17/mocs17_d2_top4.jpg)
+![](https://i.ormos.uk/8f/59/8f594e5d850714ae053e1a4682452595e7dc2f2e523e0429f2071421ea24a48c.jpg)
 
 The Top 4 at the end of Saturday featured a new face to the big *Magic* stage in Niklas Dahlquist, a Pro Tour winner in Steve Rubin, and two former *Magic Online* Champions in Butakov and Dam. Sunday will show us whether the *Magic Online* Championship will have its first ever two-time winner. It won't be a day you'll want to miss.

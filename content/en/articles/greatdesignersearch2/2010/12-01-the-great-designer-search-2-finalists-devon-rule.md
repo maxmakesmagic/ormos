@@ -71,7 +71,7 @@ archive_source:
   sha256: adf88e02dd1b9676390a8e9e50ebc997fb7ff49e482ee59e7472b02b1c68251f
 render_recovery: []
 ---
-![](http://media.wizards.com/images/magic/daily/features/GDS2_devonRuleSmall.jpg)
+![](https://i.ormos.uk/c9/5c/c95c37f1597b25d504e027dfd47c4558f30ce30089117870af8c18a40168e49f.jpg)
 
 ### Devon Rule
 

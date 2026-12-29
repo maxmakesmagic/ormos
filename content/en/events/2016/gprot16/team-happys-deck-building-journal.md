@@ -81,7 +81,7 @@ Saito starts by building a White Weenie deck, while Lévy quickly assembles a Re
 
 In under 5 minutes, the first deck was pretty much decided, barring a major overhaul of color combinations. The first deck is always easy. The other two may not be the same.
 
-![](http://media.wizards.com/2016/events/gprot16/gpRDAM16_D1_LevyDezaniSaito1.JPG)
+![](https://i.ormos.uk/89/b0/89b0fb885254bb4d13f34cffa62c506d5c0be4996ffbfe50645f19a032db6d58.jpg)
 
 **Entry 02, 10.00am: Red-Green Energy is Confirmed**
 
@@ -89,13 +89,13 @@ Now that a healthy chunk of cards are taken out of the picture, the card pool ha
 
 For example, a bunch of Vehicles get put together in a shell consisting two [Night Market Lookout](https://web.archive.org/web/20161112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night+Market+Lookout), two [Dhund Operative](https://web.archive.org/web/20161112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dhund+Operative) and two [Snare Thopter](https://web.archive.org/web/20161112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snare+Thopter) that might be used in the black-based deck.
 
-![](http://media.wizards.com/2016/events/gprot16/gpRDAM16_D1_LevyDezaniSaito2.jpg)
+![](https://i.ormos.uk/b0/96/b096e2a875fd5df49def2da60c70df6484faef795cc982b19f7435772786301a.jpg)
 
 **Entry 03, 10.02am: Finding Two Other Decks**
 
 Lévy and Saito swap seats to assume another vantage point for a clearer overview of the entire card pool. Having your teammate look at your work-in-progress is not only illuminating but also of utter importance.
 
-![](http://media.wizards.com/2016/events/gprot16/gpRDAM16_D1_LevyDezaniSaito32.jpg)
+![](https://i.ormos.uk/22/cd/22cd1da41e8addcad4081682171fd3b0d3b86ff95e771e9d2ae896e81063900c.jpg)
 
 Lévy suggests a currently “unhoused” [Unlicensed Disintegration](https://web.archive.org/web/20161112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unlicensed+Disintegration) to the Red-Green Energy deck, citing it as an easy splash alongside [Attune with Aether](https://web.archive.org/web/20161112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Attune+with+Aether) and triple [Servant of the Conduit](https://web.archive.org/web/20161112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Servant+of+the+Conduit). Saito shuffles around some White cards and tries to determine if a “White Weenie” strategy is even viable.
 
@@ -121,7 +121,7 @@ With that notion, the core of a White-Blue deck is born.
 
 Both French players exchange card pools. Quickly identifying key synergies, Dezani has put together a deck with numerous fabricate creatures and [Torrential Gearhulk](https://web.archive.org/web/20161112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk) to go alongside [Disappearing Act](https://web.archive.org/web/20161112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disappearing+Act) and two copies of [Acrobatic Maneuver](https://web.archive.org/web/20161112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acrobatic+Maneuver)s. In the meantime, Lévy explores a Blue-Black Artifacts deck centered around two [Contraband Kingpin](https://web.archive.org/web/20161112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contraband+Kingpin) and a lot of Vehicles.
 
-![](http://media.wizards.com/2016/events/gprot16/gpRDAM16_D1_LevyDezaniSaito4.jpg)
+![](https://i.ormos.uk/de/8a/de8a2addc72a6820a21b3782f63d6ca0947652aeeb71173003614cbf50d4923e.jpg)
 
 **Entry 06, 10.15am: Black is Paired with Red**
 
@@ -147,7 +147,7 @@ With three players focusing on the White-Blue Control deck, opinions were fired 
 
 In Team Limited, decks tend to be way faster than regular Limited decks. Saito scours through the pool of artifacts and finds Dezani some Consulate Skyguards and [Eager Construct](https://web.archive.org/web/20161112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eager+Construct)s, which are surprisingly good for the concept.
 
-![](http://media.wizards.com/2016/events/gprot16/gpRDAM16_D1_LevyDezaniSaito5.jpg)
+![](https://i.ormos.uk/c8/e7/c8e7d4fa8b138debda370f0150508412842da3ec4706a95f759781a5006608bf.jpg)
 
 **Entry 10, 10.27am: Red-Green & Black-Red Decks Are Finalized**
 
@@ -173,7 +173,7 @@ Saito and Dezani back away, giving Lévy the hot seat to attempt the transformat
 
 Several minutes later, Dezani questions the White-Blue Fliers deck because it seems much less powerful than the White-Blue Control deck. The original version is as powerful as it can be. Both French players discuss the possibility of ditching White-Blue and try out White-Black instead.
 
-![](http://media.wizards.com/2016/events/gprot16/gpRDAM16_D1_LevyDezaniSaito6.JPG)
+![](https://i.ormos.uk/5e/f4/5ef4568a3910f52fd9e98d203ee86688b0451627fdbe3047fac9c08fe56412cc.jpg)
 
 **Entry 13, 10.38am: White-Black is [Dismiss](https://web.archive.org/web/20161112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismiss)ed**
 
@@ -207,7 +207,7 @@ With around 5 minutes on the clock, all players complete their deck registration
 
 **Dezani:** I will be playing the White-Blue Control deck and I hope to do awesome things with [Torrential Gearhulk](https://web.archive.org/web/20161112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk). Anyway, happy photo time, haha!
 
-![](http://media.wizards.com/2016/events/gprot16/gpRDAM16_D1_LevyDezaniSaito7.JPG)
+![](https://i.ormos.uk/d8/e0/d8e004679abb313027b2ca2519163eff8902521e2f0219bab14291fe900aa3b2.jpg)
 
 How will “Team Happy” do today? Stay tuned to find out!
 

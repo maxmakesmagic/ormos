@@ -54,22 +54,22 @@ render_recovery: []
 ---
 In this Standard, just about everything is playable. But sometimes "just about" isn't enough. With the influx of cards set to alter the landscape in Fate Reforged, what archetypes and cards are players hoping will get just a little better—and with some hope will grace the top tables with more regularity?
 
-![](http://media.wizards.com/2014/events/gpden15/QQ%20-%20Matt%20Sperling.jpg)
+![](https://i.ormos.uk/af/ad/afad718d5b02c01db613ba4d4b349458ca31909f593d26184f3104ccf3e1d751.jpg)
 
  ***Matt Sperling:** Ajani's Pridemate. It's almost good enough. There are gain lands, and [Wingmate Roc](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc). It can be a good early drop.* 
 
-![](http://media.wizards.com/2014/events/gpden15/QQ%20-%20Paul%20Rietzl.jpg)
+![](https://i.ormos.uk/f2/5e/f25e8dda4e307720cf20874c88552e13193758850b4617584e0575a35e5809fc.jpg)
 
  ***Paul Rietzl:** Something that helps the two-color Gods. [Ephara, God of the Polis](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ephara%2C+God+of+the+Polis) was good for like, two weeks. I think it can be a really player. So can [Xenagos, God of Revels](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+God+of+Revels).* 
 
   
   
 
-![](http://media.wizards.com/2014/events/gpden15/QQ%20-%20Pat%20Chapin.jpg)
+![](https://i.ormos.uk/c7/72/c77236a4c6c6e7c20793bb05684967cef792c85db2edf4ccf50d79c7ecf3bd41.jpg)
 
  ***Pat Chapin:** Temur. It just needs a few cards to be where it should be with the other clans. Or a strong two-color card that makes two-color strategies viable. Right now, the lynchpins of all the decks are three colors, so there's little incentive to limit yourself to two.* 
 
-![](http://media.wizards.com/2014/events/gpden15/QQ%20-%20Matt%20Nass.jpg)
+![](https://i.ormos.uk/a6/64/a664267341b049f15294f802266414f89e6b7f48c4b6d6f908320dd414acc021.jpg)
 
  ***Matt Nass:** One more good enchantment would be great for my deck \[Astronomer Ascendancy Combo\]. Some one-drop cantripping enchantment, like another [Dragon Mantle](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Mantle). Or another [Birds of Paradise](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise)–type card. That would be perfect.* 
 
@@ -80,14 +80,14 @@ In this Standard, just about everything is playable. But sometimes "just about" 
 
  ***Paul Cheon:** I think Blue Control is pretty unplayable right now. I just need one more early blue disruption spell. The best two-mana counterspell is [Disdainful Stroke](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disdainful+Stroke), and that's a late-game card. Can I just get a [Mana Leak](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) one time?* 
 
-![](http://media.wizards.com/2014/events/gpden15/QQ%20-%20Andrew%20Cuneo.jpg)
+![](https://i.ormos.uk/0e/d2/0ed28edb5019c51d4999870331447c080766b74affdf0d5ec49d7b7243d59302.jpg)
 
  ***Andrew Cuneo:** I want some land destruction. \[Dropping some sarcasm,\] Well, ok, I want to see something that can kill [Courser of Kruphix](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser+of+Kruphix) early. There are two-mana answers right now, but they are all bad. But, I'll take an [Armageddon](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon)—like "Destroy all lands not controlled by people with Dragons" or something.* 
 
   
   
 
-![](http://media.wizards.com/2014/events/gpden15/QQ%20-%20Eric%20Froehlich.jpg)
+![](https://i.ormos.uk/1a/08/1a084cf23428b664b85e2b7e653e3f5629e89b7bb313b8b4bced763602673590.jpg)
 
  ***Eric Froehlich:** Honestly, right now I think there are like 16 decks that are good. I mean, there a decks that I prefer, but there are very few things you can't do in this format. Maybe an early-game card for control, something like an [Azorius Charm](https://web.archive.org/web/20150103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Charm).* 
 

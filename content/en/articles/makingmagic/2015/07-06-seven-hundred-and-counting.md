@@ -134,7 +134,7 @@ It was yet another Worlds Week (we have one every year) and I decided to make a 
 
 > * * *
 
-![](http://media.wizards.com/2015/images/daily/cardard_LilianaVess.png)
+![](https://i.ormos.uk/2e/72/2e722de4e6811ce4a424933ccd4d4cb53ed49d66412ac3b811a08e9689c025bd.png)
 
 [Liliana Vess](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=383300) | Art by [Aleksi Briclot](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Aleksi+Briclot%22%5d)
 
@@ -194,7 +194,7 @@ This third article on *Theros*' design talks about how we made mechanics for the
 
 > * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_GodsWilling.png)
+![](https://i.ormos.uk/78/56/78564bc78693dd086a9d638e461586c85636049a5028ce099a1ec192e49b719b.png)
 
 [Gods Willing](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gods+Willing) | Art by [Mark Winters](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mark+Winters%22%5d)
 
@@ -278,7 +278,7 @@ This is the second part of my courtship article. It ends with me proposing to my
 
 > * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_MogissMarauder.png)
+![](https://i.ormos.uk/98/7f/987feba208d60c1d509cf07b19ce75ba97ab6d05f7b067a70b7120541cd13e42.png)
 
 [Mogis’s Marauder](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=373565) | Art by [Chase Stone](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chase+Stone%22%5d)
 
@@ -384,7 +384,7 @@ It was Tribute Week, so I went back and looked at every mechanic involving modes
 
 > * * *
 
-![](http://media.wizards.com/2015/images/daily/MM20150706_DesignSkeleton.jpg)
+![](https://i.ormos.uk/c7/62/c7627745fcfa62005e71fab262790e6b8876a7629a993c156a76ef7068b70488.jpg)
 
 **Week #634 (March 3, 2014)—"**[Nuts & Bolts: Iteration](/en/articles/makingmagic/2014/03-04-nuts-bolts-iteration)**"**
 
@@ -450,7 +450,7 @@ This is the first card-by-card design story article for *Journey into Nyx*.
 
 > * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_EidolonofBlossoms.jpg)
+![](https://i.ormos.uk/a1/a8/a1a850c552371a86f90278fd5938221ccfe623a8566561cf6398259aeff39d0f.jpg)
 
 [Eidolon of Blossoms](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+Blossoms) | Art by [Min Yum](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Min+Yum%22%5d)
 
@@ -502,7 +502,7 @@ My youngest daughter discovered the game "Two Truths and a Lie" and got us playi
 
 > * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_ThoughtboundPrimoc-2.jpg)
+![](https://i.ormos.uk/3f/0c/3f0cdee3932f7fcaee80cf144b28ed9a75034c439bb5b92ebf090826c693fa4f.jpg)
 
 [Thoughtbound Primoc](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtbound+Primoc) | Art by [Jeff Miracola](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jeff+Miracola%22%5d)
 
@@ -562,7 +562,7 @@ It was Convoke Week, so I talked all about cost reduction mechanics and explored
 
 > * * *
 
-![](http://media.wizards.com/2015/images/daily/MM20150726_StoryTime.png)
+![](https://i.ormos.uk/b0/24/b0247302b223155cb7d4ebce326e755bdd4b169680077833a24de271566ee27e.png)
 
 **Week #655 (July 28, 2014)—"**[Story Time](/en/articles/makingmagic/2014/07-28-story-time)**"**
 
@@ -634,7 +634,7 @@ And this is part two.
 
 > * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_SeektheHorizon.jpg)
+![](https://i.ormos.uk/63/cd/63cd10fd164a5489453b7ea230bf04854f33a55bf865587559d2c8a730681e77.jpg)
 
 [Seek the Horizon](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seek+the+Horizon) | Art by [Min Yum](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Min+Yum%22%5d)
 
@@ -694,7 +694,7 @@ Readers liked my *Unglued 2* article from the previous year, so I wrote a sequel
 
 > * * *
 
-![](http://media.wizards.com/2015/images/daily/MM20150706_FinishingFirst.jpg)
+![](https://i.ormos.uk/ed/04/ed04901fb08ce51aa58513eb4e32eef78beb05122b36547fc7de9b18a5f3fb26.jpg)
 
 Art by [Zoltan Boros](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Zoltan%20Boros%22%5d) & Bonnie Bruenderman
 
@@ -794,7 +794,7 @@ It was Sultai Week, so I (of course) interviewed Black, Green, and Blue.
 
 > * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_AltSoulSummons.png)
+![](https://i.ormos.uk/12/eb/12eb2bcd16b2a06b501b32364d516a790b0930d10abe25289935224fe2790d77.png)
 
 [Soul Summons](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Summons) | Art by [Johann Bodin](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Johann+Bodin%22%5d)
 
@@ -854,7 +854,7 @@ And this was part two.
 
 > * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_TemurRunemark2.jpg)
+![](https://i.ormos.uk/b9/58/b958a6f04b03fc96b7c346b6bbaf3c440e54f0c21fa57eff4f42f18d686c3642.jpg)
 
 [Temur Runemark](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Runemark) | Art by [Ryan Alexander Lee](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Ryan+Alexander+Lee%22%5d)
 
@@ -914,7 +914,7 @@ I had a week off so I decided it was time to finally tell the story of the *Khan
 
 > * * *
 
-![](http://media.wizards.com/2015/images/daily/cardart_StoneforgeMythic2.jpg)
+![](https://i.ormos.uk/e3/36/e336557813100e5affaacc3de881679c66d7e092ae1d3a3815714373f40f818e.jpg)
 
 [Stoneforge Mystic](https://web.archive.org/web/20150706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) | Art by [Mike Bierek](https://web.archive.org/web/20150706000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Mike+Bierek%22%5d)
 

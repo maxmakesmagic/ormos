@@ -56,7 +56,7 @@ Two things came up again and again when the members of East-West Bowl talked abo
 
 On paper, East-West Bowl is a team of players from across the United States and Canada, but in practice their formation sounds something like the piecing together of several different jigsaw puzzles into a single cohesive picture. It's not surprising, though, that the assembly starts with friendship and a little competition.
 
-![](http://media.wizards.com/2016/events/gphou16/gphou16_east-west-bowl_team.jpg)  
+![](https://i.ormos.uk/97/f5/97f53901a62cd0a9de451c8eb983fbd5d4e4fe9cc1dba715e96bc15f32cd373e.jpg)\
 *Team East-West Bowl*
 
 Andrew Brown first met Eugene Hwang at a local Friday Night Magic, where the two players faced off in the finals.

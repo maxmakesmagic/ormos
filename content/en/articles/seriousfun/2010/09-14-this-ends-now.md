@@ -94,7 +94,7 @@ T*he glinting light that scattered across the razor grass was a welcome sign to 
 
 *"Since nightfall," said Garrant, his voice low.*
 
-![](http://media.wizards.com/images/magic/daily/sf/sf108_Jhessian_Balmgiver.jpg)  
+![](https://i.ormos.uk/8e/d7/8ed786775dabf906fbc3f8e3b54267b033a7e9e2ad119bc73ca16ccb51854cbe.jpg)
 
 *"You know him?" Arniss asked. The somber nod and welling of tears said all Arniss needed to know. "If not for our own sake but for his, you know what must be done."*
 
@@ -110,7 +110,7 @@ T*he glinting light that scattered across the razor grass was a welcome sign to 
 
 *Too slow.*
 
-![](http://media.wizards.com/images/magic/daily/sf/sf108_fjd9jkamsls.jpg)  
+![](https://i.ormos.uk/3b/22/3b22682fa5e6d54ca1e8b2f3979dcd4a8ec03f614c72a44606192bce10a1cd75.jpg)
 
 *A few of those caught, exposed by their forerunner's hesitations, paid the price in blood, and a spray of oily darkness into their wounds, across their backs. Fortunately flashes of polished edges struck back, driving the attackers away. In the first truly coordinated effort of the day the volunteers, now properly defensibly positioned, slashed out and kept the buzzing things at bay.*
 
@@ -128,7 +128,7 @@ T*he glinting light that scattered across the razor grass was a welcome sign to 
 
 *A call from the line drew Arniss out from his memories. He had been to the Mephidross. He had fought the bloodlust and cruelty of vampires. He had held ground against the savage, desperate Moriok. But this was something different.*
 
-![](http://media.wizards.com/images/magic/daily/sf/sf108_jxds9smanqpp.jpg)  
+![](https://i.ormos.uk/cf/48/cf48acb0a1d8018902bafc2049d8344ec0029eb0428c5ca9f4163ebdbb302be2.jpg)
 
 *Insidious. Dangerous. Anathema to the natural that he knew.*
 
@@ -154,7 +154,7 @@ Never the Solution but Always an Answer
 
 I like decks packed to the brim with small, white creatures. "White Weenie" is a classic deck type that I've mentioned once ([Knights](/en/articles/seriousfun/2010/07-20-two-opponents-one-deck), Version 1 and Version 2 decks), or twice ([Higher and Higher](/en/articles/seriousfun/2010/06-29-freedom-for-all) deck), or thrice ([Glory in Battle](/en/articles/seriousfun/2010/04-06-transcending-the-impasse) deck), or probably another time or two ([Allied Crusade](/en/articles/seriousfun/2010/02-23-casually-kicked) deck). What can I say? I like running out the little weenies.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf108_partytime.jpg)  
+![](https://i.ormos.uk/c8/04/c804a55abc546edd798a76155b3484f8bbd7e5d0394cd0e3b2c1a737a289380f.jpg)
 
 And I'm not alone: white weenie even recently won an event that's kind of a big deal ([Pro Tour–Amsterdam](/en/events/2010/ptams10/rietzl-sweeps-to-victory-in-amsterdam)) and newer little ones, and the things that help them, are always something to look forward to when new sets come out. Sometimes it's an Elspeth (both the *Shards of Alara*[Knight-Errant](https://web.archive.org/web/20100914000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=174859) or the PAX previewed *Scars of Mirrodin*[Tirel versions](https://web.archive.org/web/20100914000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/scarsofmirrodin/spoiler)). Other times it's like [Honor of the Pure](https://web.archive.org/web/20100914000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honor+of+the+Pure) from ***Magic** 2010*.
 
@@ -216,7 +216,7 @@ It slices! It dices! It chops, hacks, and cuts! While there are certainly a lot 
 
 It's a simple system.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf108_getonwithit.jpg)  
+![](https://i.ormos.uk/6e/34/6e343afb8a3a898417ca9f2f1e78223bec92409900b25d6e96a9128b1b6a3d8b.jpg)
 
 But what makes True Conviction stand out is the other keyword that is attached: lifelink. If you happen to find yourself "racing" your opponent—trying to deal more damage and kill them before they take the last of your life points—this provides an almost assuredly stable platform to run with. Double strike means that lifelink is more like double-lifelink as you'll gain life during both first strike and regular combat damage steps.
 
@@ -371,7 +371,7 @@ While I have an inexplicable attraction to Knights as a whole there is another f
 </section>
 
   
-![](http://media.wizards.com/images/magic/daily/sf/sf108_tokens.jpg)  
+![](https://i.ormos.uk/46/e4/46e4f552db1c6c464b89beaf7e453199716581af83adf317aa543859a6625838.jpg)
 
 While this deck definitely tilts towards the "doing some seriously powerful stuff" vein of playing, True Conviction is one enchantment I'm really looking forward to shoehorning in. Any deck that can create a mass of creatures stands to benefit from a powerful buff to their massed army: [Eldrazi Monument](https://web.archive.org/web/20100914000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Monument), [Akroma's Memorial](https://web.archive.org/web/20100914000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Memorial), and [Ajani Goldmane](https://web.archive.org/web/20100914000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Goldmane) all make a smattering of tokens become much more fearsome. True Conviction is downright flabbergasting.
 

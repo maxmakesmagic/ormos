@@ -67,7 +67,7 @@ Over 10,000 boosters had been opened, almost as many matches had been played, bu
 
 Bohny had managed to draft a strong Green/Blue deck, with powerful creatures like [Fleetfeather Cockatrice](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleetfeather+Cockatrice) and [Boon Satyr](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Satyr), opting to splash Red for one of the trickiest rares in the format – [Polis Crusher](https://web.archive.org/web/20140629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polis+Crusher). With a smile on his face he declared being quite happy with his deck before the match.
 
-![](http://media.wizards.com/2014/events/gpmil14/Finals-Bohny.jpg)
+![](https://i.ormos.uk/37/44/3744140744a0fe751f6abfcaaa41bf990fe633b7a9a6018ee863798aa1238b04.jpg)
 
 *Nico Bohny struggling to come up with a way to win the finals.*
 

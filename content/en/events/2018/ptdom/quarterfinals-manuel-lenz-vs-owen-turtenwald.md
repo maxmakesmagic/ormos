@@ -69,7 +69,7 @@ Manuel Lenz, on the other hand, was more of an unknown. Even some of his fellow 
 
 Although this was his first big finish, Lenz kept his calm. "I wasn't nervous playing for Top 8 yesterday, and I'm not nervous now either. Names don't play into this. Everyone gets seven cards and has to make the best out of them. I kind of go into every match with the mindset that I'll probably win, just because I'm used to it from playing online."
 
-![](http://media.wizards.com/2018/events/ptdom/lenz_qf.jpg)  
+![](https://i.ormos.uk/8a/a3/8aa3fe7733b232abf04f0b3771ecee2edec7c471153951115a3c208d80fbba6d.jpg)\
 *Manuel Lenz was cool under fire thus far. Could he keep it up on Sunday?*
 
 Lenz didn't feel as confident with regards to the matchup he was facing. He considered his almost mono-red deck to be the definite underdog against Owen Turtenwald's Red-Black Aggro. "I have seven creatures which die to [Goblin Chainwhirler](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chainwhirler) to his four, and things get even worse after sideboarding. He'll have three [Magma Spray](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Spray)s, more copies of [Rekindling Phoenix](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rekindling+Phoenix), and an additional [Glorybringer](https://web.archive.org/web/20180603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorybringer) to boot!"
@@ -84,7 +84,7 @@ Turtenwald cast his own [Scrapheap Scrounger](https://web.archive.org/web/201806
 
 Turtenwald reached for his sideboard out of reflex. This was the cue for the judge to remind players that the first two games of each best-out-of-five Top 8 match were to be played without sideboarding. Turtenwald thanked him. "That's a valuable reminder."
 
-![](http://media.wizards.com/2018/events/ptdom/turtenwald_qf.jpg)  
+![](https://i.ormos.uk/08/44/0844dd2f6033615837a74cf56a6e658665539a0562331cb18ca30f9fb45610fe.jpg)\
 *Owen Turtenwald is ready to add another accolade to his already impressive résumé.*
 
 # Game 2
@@ -103,7 +103,7 @@ The players chatted a bit about the format and the tournament. Among other thing
 
 "Yeah, it's tricky how you want to go bigger against some decks but still want to be the beatdown against others," Turtenwald mused. "I mean, when you do get to beat down, you probably win a lot."
 
-![](http://media.wizards.com/2018/events/ptdom/turtenwaldlenz.jpg)  
+![](https://i.ormos.uk/c4/ee/c4ee2dd955ad2d877a096c505b541752a0ef38f5e66bafc6ddd9b00741f0a156.jpg)\
 *Turtenwald and Lenz took very different paths to their quarterfinal match.*
 
 # Game 3
@@ -120,7 +120,7 @@ Turtenwald swung back with his own Dragon, brought Lenz to 7, and summoned his o
 
 Lenz made no further play. He soon found himself attacked by 7 power worth of creatures, exactly lethal damage. He flipped over the two cards left in his hand, both lands, and extended his hand in concession.
 
-![](http://media.wizards.com/2018/events/ptdom/turtenwaldshake.jpg)  
+![](https://i.ormos.uk/9f/7e/9f7e41972eb9e255129ecaaa22ffed71239c205c9387c1324a0f3618a092614e.jpg)\
 *Turtenwald graciously accepts his opponent's concession.*
 
 Turtenwald winced at the sight of that. "I'm sorry, man."

@@ -80,7 +80,7 @@ render_recovery: []
 
 But building his way up is exactly what Rigo did.
 
-![Rigo, Streetwise Mentor](https://media.wizards.com/2022/images/daily/hA3fTpMxxz.jpg)
+![Rigo, Streetwise Mentor](https://i.ormos.uk/1a/b9/1ab9f69e834bc1120f0ef5886df3ae5ca789776e60148e08753b8a79fb75504a.jpg)
 
 Rigo, Streetwise Mentor | Art by: [Scott Murphy](https://web.archive.org/web/20220414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Scott%20Murphy%22%5D)
 

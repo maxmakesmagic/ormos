@@ -75,7 +75,7 @@ It makes sense to start with [Birthing Pod](https://web.archive.org/web/20140607
 
 [Birthing Pod](https://web.archive.org/web/20140607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) has been around for years, and the most common version is Melira Pod, named after the following combo:
 
-![](http://media.wizards.com/images/magic/daily/td/2014/td_wk22_302_3cards.png)
+![](https://i.ormos.uk/35/e5/35e5dfc1a4a270fc1298850686536815fff92d5608ce09580644d41644edc981.png)
 
 The numbers on those cards have varied, but the presence of that combo has been constant in the Black-Green-White Pod lists, starting from 2012, when Andrew Cuneo got second at [Grand Prix Lincoln](/en/events/2012/gplin12/bronson-magnan-grand-prix-lincoln-champion) (after defeating me in the Top 4):
 
@@ -349,7 +349,7 @@ As you can see, there are multiple versions of Pod available, and they fit a num
 
 Another deck with an even larger number of versions is Red-White-Blue, which really runs the gamut from aggro to pure control to combo.
 
-![](http://media.wizards.com/images/magic/daily/td/2014/td_wk22_302_3cards2.png)
+![](https://i.ormos.uk/0e/a3/0ea31d60c388abb9dbabee25cd05c9d310f157ac25ba908c6a1b5427b808ffa5.png)
 
 Even though most of the spells in the deck change drastically from version to version, this deck basically always features [Snapcaster Mage](https://web.archive.org/web/20140607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage), [Lightning Bolt](https://web.archive.org/web/20140607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), and some form of two-mana counterspell (plus [Celestial Colonnade](https://web.archive.org/web/20140607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Colonnade), the most underrated card in Cube). RWU might be the most customizable deck in the format, now that I think about it, and all that it requires is that you love casting [Snapcaster Mage](https://web.archive.org/web/20140607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage).
 

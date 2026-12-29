@@ -72,7 +72,7 @@ Brugman’s early [Highland Game](https://web.archive.org/web/20150315000000/htt
 
 “I’ve had a good run!” Brugman announced with a smile, offering Kakumae the handshake.
 
-![](http://media.wizards.com/2015/events/gpauc15/Semi_John_Brugman.jpg)  
+![](https://i.ormos.uk/1d/3f/1d3f6610afeaf6b756f55c91cc9b1d777100bbe8cd4d2b07a25b1aaa7936e3e7.jpg)\
 *John Brugman’s thrilled he at least qualified for the Pro Tour.* 
 
 **Teruya Kakumae defeats a John Brugman 2-1** 

@@ -56,27 +56,27 @@ A Grand Prix is the ultimate *Magic* experience. Although the main tournament ta
 
 Let us take you through some of the highlights!
 
-![](http://media.wizards.com/2015/events/gpcop15/COP15_friday1.jpg)
+![](https://i.ormos.uk/52/6c/526c45b71dd2b8ee5337e7d7596bc63d2a17b338e81ad096ef5d8877d8f1c31c.jpg)
 
 Side events are firing all day. If you win a last-chance Grand Prix Trial, you score two byes for the main event. And if you beat a member of team ChannelFireball in the Foiled Again Bounty Event, you won 100 prize tix to exchange at the prize wall. And bragging rights, of course.
 
-![](http://media.wizards.com/2015/events/gpcop15/COP15_friday2.jpg)
+![](https://i.ormos.uk/df/c6/dfc6660be7f76774039d84140e4190d6cfae1b46945e21b34a32c3e678518f46.jpg)
 
 Several pro players were available for spell slinging on Friday. If you beat them in a game of Modern, you would win a booster! They were happy to sign cards and playmats as well.
 
-![](http://media.wizards.com/2015/events/gpcop15/COP15_friday3.jpg)
+![](https://i.ormos.uk/4c/de/4cde1d7ebd48b71b374a8856c998d5c2ee4879eb4f82ea6aed002242a0fd4cfc.jpg)
 
 If you want to have your cards signed, or are looking for other goodies like art prints or a custom drawing on your playmat, there are quite a few artists too, of course!
 
-![](http://media.wizards.com/2015/events/gpcop15/COP15_friday4.jpg)
+![](https://i.ormos.uk/c7/e7/c7e76918b02288085facf8139f25cef3b5a438564e08092b70ac3e4b16f7e2d7.jpg)
 
 To provide last minute expert advice before the Grand Prix, *Magic* Pro Tour Hall of Fame members Ben Stark and William "Huey" Jensen covered the Modern format in detail ...
 
-![](http://media.wizards.com/2015/events/gpcop15/COP15_friday5.jpg)
+![](https://i.ormos.uk/86/e3/86e3313e8ad56bcb29e8c655b86daa29dcb2239688d62bb29b9fa274963c7e79.jpg)
 
 ... and in the evening, there's Richard Hagon's Game Show which always draws quite the crowd, and justifiably so. Can you name the eleven cards with the words "Den" and "Mark" in their name? Can you? Well, then you definitely should have played in this Denmark edition of Rich's trivia contest and would have been able to win some cool prizes!
 
-![](http://media.wizards.com/2015/events/gpcop15/COP15_friday6.jpg)
+![](https://i.ormos.uk/da/e3/dae3ec903dc7dc302fc4bfd466a9b7939ea7100e5304465db90ba43bfefef28a.jpg)
 
 Next time you attend a Grand Prix, don't miss out on the full Friday experience!
 

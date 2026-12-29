@@ -69,7 +69,7 @@ render_recovery:
 
 # What is a Treasure Chest?
 
-![](http://media.wizards.com/2016/images/daily/MD20160929_Treasure.jpg)
+![](https://i.ormos.uk/b5/ca/b5ca8d72910809c85ecec0f866626378a63989edaebe984ba07bf35c292be086.jpg)
 
 # What can I find *inside* a Treasure Chest?
 

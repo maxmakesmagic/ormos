@@ -60,7 +60,7 @@ His opponent, Englishman Sean Thompson, was on the same record, however, and he 
 
 Jůza didn't agree with the conventional assessment that Abzan was a bad choice in a room full of Rally though. "I think it's a reasonable matchup," he said. "For both sides to be fair, since it always depends on what they hit with [Collected Company](https://web.archive.org/web/20160319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collected+Company)."
 
-![](http://media.wizards.com/2016/events/gppar16/gppar16_r7fm_juza.jpg)  
+![](https://i.ormos.uk/4d/aa/4daa489445f944c3a47ac637d731840f8ad036ee1af68c14af8aad92a632696c.jpg)\
 *Martin Jůza*
 
 It had come as quite a shock to Abzan players at last year's Grand Prix Brussels, which had been the breakout event for Rally, to find that [Anafenza, the Foremost](https://web.archive.org/web/20160319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost) alone wasn't enough to beat the deck. "But between Anafenza, Kalitas, and sideboard cards, you definitely have game against Rally," Jůza argued. "Also, nowadays people play all sorts of conditional removal spells like [Fiery Impulse](https://web.archive.org/web/20160319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Impulse). Which is great against Rally's creatures, especially against Jace of course. But if you play a real creature like [Siege Rhino](https://web.archive.org/web/20160319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) against them, then [Fiery Impulse](https://web.archive.org/web/20160319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Impulse) starts to look much worse."
@@ -75,7 +75,7 @@ Eventually, Jůza's larger creatures overwhelmed Thompson, in particular an over
 
 **Sean Thompson 0-1 Martin Jůza**
 
-![](http://media.wizards.com/2016/events/gppar16/gppar16_r7fm_thompson.jpg)  
+![](https://i.ormos.uk/57/f4/57f4de31ca5bf967141f9950628c4eb4aa93d3b04085fc6ca5096b44ea528a32.jpg)\
 *Sean Thompson*
 
 Both players led with 2/3 creatures on turn two: [Ayli, Eternal Pilgrim](https://web.archive.org/web/20160319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ayli%2C+Eternal+Pilgrim) for Thompson and [Sylvan Advocate](https://web.archive.org/web/20160319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Advocate) for Jůza. Thompson did one better though, and cast another 2/3, [Reflector Mage](https://web.archive.org/web/20160319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage), on turn three.

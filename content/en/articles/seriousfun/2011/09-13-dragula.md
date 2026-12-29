@@ -104,13 +104,13 @@ You see, Reaper from the Abyss and Essence of the Wild are fantastic creatures t
 
 But this week is something a little more direct. It's spot on for flavor, and perfectly clear about what's going to happen. You should probably bring friends, because it's bringing some of its own. Meet Bloodline Keeper:
 
-![](http://media.wizards.com/images/magic/daily/sf/yhfvbmyujhjfdiugkjhdnskjfhjnm.jpg)  
+![](https://i.ormos.uk/7b/07/7b07c6b737a29379f8ae25669b1d09588b433d87e7a73b97ce888b649c8f59fa.jpg)
 
 There's a common phrase the floats about my local game store, and it's a vernacular most appropriate here: anytime someone makes a token (or tokens), we say we're "making a baby \[or babies\]." This guy *actually makes babies*.
 
 Well, not the screaming, crying, diaper-wearing kind of babies, but I would assume these get hungry all the same. This keeper of a bloodline has one mission: a hostile takeover of the battlefield, one Vampire at a time. It's an obvious thing, really. The question then becomes, "What does it do when he's built up a coterie of followers?"
 
-![](http://media.wizards.com/images/magic/daily/sf/yrfsvdbnmuhfthsgcvbnujkslmfd.jpg)  
+![](https://i.ormos.uk/27/6f/276fb126824cc0b6974b61d42ad8b7cec9dbc8b9a1c0e73bff8b86e64113eb99.jpg)
 
 On a plane with vampire royal houses and nobility, one must always be aware of the lineage. And, if you lineage is strong enough, you can transform yourself into true power.
 
@@ -122,7 +122,7 @@ So let's try showing this off again:
 
 Yes, this card is one of those newfangled transforming cards. All transform means is that when you satisfy the transform requirement (in our case, spending ![Black mana](/assets/mana/black.svg) when you have at least five Vampires), you turn the card over to reveal its other face. There's [a little more to it](https://web.archive.org/web/20110913000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/innistrad/dfcrules), but once you've gotten the hang of things it will feel natural.
 
-![](http://media.wizards.com/images/magic/daily/sf/terdbfnmujkhfbsthfdcvbnmdogjhsdh.jpg)
+![](https://i.ormos.uk/7b/08/7b08139ff083de3f74df2a392440f7af083a620e5e98048cd24472c2176eda20.jpg)
 
 Bloodline Keeper | Art by [Jason Chan](https://web.archive.org/web/20110913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Jason+Chan%22%5D)
 
@@ -318,7 +318,7 @@ But there is one spell that can really push things into overdrive: [Conspiracy](
 
 Variety is the spice of life and we're dishing it out in droves here. With Bloodline Keeper and [Conspiracy](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conspiracy) the two most likely to pop up, we can spend our efforts sculpting a board filled with token treasures. Squirrel, Beast, Eldrazi Spawn, and Saproling (and more!) tokens become interesting things to make.
 
-![](http://media.wizards.com/images/magic/daily/sf/uyxetbrtnfgmhkljsdfjmhdjds.jpg)
+![](https://i.ormos.uk/5c/e0/5ce0a363ab5388f80e408a04a9f3bcbf6abdb3c292da3b5fcd66193e295e2bcb.jpg)
 
 Lord of Lineage | Art by [Jason Chan](https://web.archive.org/web/20110913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Jason+Chan%22%5D)
 

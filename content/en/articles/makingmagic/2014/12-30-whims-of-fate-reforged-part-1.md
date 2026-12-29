@@ -82,7 +82,7 @@ Welcome to the first [*Fate Reforged* Preview Week](https://web.archive.org/web/
 
 Before we get to how, I'm going to start with who. The following six people (plus one—you'll see) formed the design team for *Fate Reforged*:
 
-![](http://media.wizards.com/2014/images/daily/frf_devigners_nagle.jpg)
+![](https://i.ormos.uk/1c/38/1c38f74c135355a750a75c50bccf882122889c942e61bf42f8c4b9cdd67ba93f.jpg)
 
 **Ken Nagle (lead)**
 
@@ -92,7 +92,7 @@ Every time I introduce Ken, I reminisce about how he has gone from being the bra
 
 One of the things I have always admired about Ken, even going back to the original [Great Designer Search](/en/articles/greatdesignersearch/2013/12-03-the-great-designer-search), is that he never backs down from a design challenge. He doesn't ask *if* something could be done, but rather figures out *how* it can be done. Ken is great at identifying problems and then searching until he finds the ideal solutions. As you will see, he pulled this off once again with *Fate Reforged*.
 
-![](http://media.wizards.com/2014/images/daily/frf_devigners_wilkes.jpg)
+![](https://i.ormos.uk/52/20/522031112b62d33c868f05bc06087ef345f4a366bbe3a5aefceb7b885418353b.jpg)
 
 **Jennifer Clarke Wilkes**
 
@@ -100,7 +100,7 @@ In all of R&D, only three people have worked at Wizards longer than I have. Bill
 
 Jennifer served as the creative team representative for the team. Usually, the creative team has a representative on large sets. But because *Fate Reforged* played such a crucial role story-wise, it was decided she would be of value on the team, and she was. Coming from an editing background, Jennifer has a great eye for detail and was good at making sure that everything the set was doing was lining up with the world we'd crafted. As you'll see, just as *Fate Reforged* had some mechanical issues to be addressed, so too did it have creative ones. It was fun getting a chance to work with Jennifer again after so many years.
 
-![](http://media.wizards.com/2014/images/daily/frf_devigners_fleischer.jpg)
+![](https://i.ormos.uk/5a/4d/5a4df81362f4ab221f2f7cdb4eed7ae02b5b84d9cea22b586955e9717aba67a2.jpg)
 
 **Ethan Fleischer**
 
@@ -108,7 +108,7 @@ Ethan's first expansion design lead was *Journey into Nyx*. His second will be "
 
 Ethan was the person who came up with the time-travel structure during [exploratory design](/en/articles/makingmagic/2014/01-06-advanced-planning) that we ended up building the *Khans of Tarkir* block plan around, so it only seemed appropriate to toss him into the set that served as the crux of the entire block. Ethan, Shawn Main, and I had spent a lot of time on the block's structure (more on that in a minute), so I was happy to have Ethan on the design team. Ethan is a very inventive designer who always finds ways to tackle problems that no one else has thought of, so he was a perfect fit for a set built around solving a big puzzle.
 
-![](http://media.wizards.com/2014/images/daily/frf_devigners_humpherys.jpg)
+![](https://i.ormos.uk/88/bc/88bca3e5e8b7740d43082a2dbda166680c19918262150d182ed3ee42f77ec4e0.jpg)
 
 **Dave Humpherys**
 
@@ -116,7 +116,7 @@ Dave was not only the development representative on the design team, he was also
 
 A member of the Pro Tour Hall of Fame, Dave is one of the best players in R&D and has a great insight into what mechanics will and won't work in development. Not every crazy idea can be developed, and Dave's job on the team was making sure that the answers we found for our problems really worked. Dave has a very analytical mind and added a nice mix to the makeup of the design team.
 
-![](http://media.wizards.com/2014/images/daily/frf_devigners_verhey.jpg)
+![](https://i.ormos.uk/19/c8/19c80331c07e38a981ddf1031e812a064e7ef21a31f9732a27bcfed69f88d4b8.jpg)
 
 **Gavin Verhey**
 
@@ -124,13 +124,13 @@ Gavin is on the design team specializing on what we refer to as branded play. Th
 
 My favorite thing about having Gavin on the team is that he brings with him a wondrous sense of optimism. Gavin is a happy guy and he always brought that sense of joy to the design. No matter what design challenge you throw at Gavin he always comes back with a smile and a list of new cards.
 
-![](http://media.wizards.com/2014/images/daily/frf_devigners_main.jpg)
+![](https://i.ormos.uk/88/e9/88e940a4b7c60b524c7c3df26289ff52f6b56a566148e4820f3fda33db4ff3d1.jpg)
 
 **Shawn Main**
 
 Shawn wasn't actually on the *Fate Reforged* design team, but he was an important part of the exploratory design team (along with Ethan and myself), so I felt it was important to give him props here as well. As you will soon see, the exploratory design team had a big role in how *Fate Reforged* turned out.
 
-![](http://media.wizards.com/2014/images/daily/frf_devigners_rosewater.jpg)
+![](https://i.ormos.uk/ae/c0/aec0dcb5fc55af4080f482994a7f387c3a143058bdab0b31176a3cd98149021c.jpg)
 
 **Mark Rosewater**
 
@@ -198,7 +198,7 @@ Second, it felt like a new mechanic rather than just a redone version of morph. 
 
 Third, manifest worked very well with morph. It's hard to completely surprise an opponent with a morph card. When you play it, your opponent knows it's a morph card. But with manifest, most face-down cards aren't morph creatures. When you turn one up with morph, it can actually catch your opponent off guard. I enjoyed how manifest takes morph and ups the gameplay, including bluffing, to a new level.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/plovf5r9sw_cardart.jpg)
+![](https://i.ormos.uk/b3/b3/b3b31906c9a947e226f962ef0992a0ec9a1c924d851043a619409c2457e66768.jpg)
 
 Whisperwood Elemental | Art by [Raymond Swanland](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Raymond+Swanland%22%5d)
 

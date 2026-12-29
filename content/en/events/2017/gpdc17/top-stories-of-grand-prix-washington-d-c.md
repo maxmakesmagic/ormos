@@ -86,7 +86,7 @@ Is all of that just an excuse to show off some of the awesome cosplay on display
 
 I may eventually get tired of writing about how entertaining and genuinely wholesome watching the story of Nelson and Baumeister’s combined hot streak unfold has been, but when you’re watching history you just have to let it happen. Not only was the duo’s run to the Top 4 of Grand Prix Denver – along with Brian Braun-Duin – with the three players all on the same 75 unprecedented in Grand Prix history, it was a joy to watch.
 
-**![](http://media.wizards.com/2017/events/gpden17/m-gpMinn17_BradandCorey.jpg)**  
+**![](https://i.ormos.uk/60/e7/60e78ca4b6e5f14b7935e266c4998144af8c6d39f87509d35d1047c69a651d70.jpg)**\
 *To say it’s been a good run for the brothers would be an understatement.*
 
 But even that was just another of many parts of this streak, which stretches back to Nelson winning a Star City Games Open without losing a match three months ago. He followed that up with another perfect run on his way to the Grand Prix Omaha title the next week. Just a few weeks later he and Baumeister joined the *Magic* pantheon of "siblings making the same Top 8," rare territory in itself.
@@ -207,7 +207,7 @@ It was the centerpiece of one of Standard’s newest decks – Green-White Ramp.
 
 Matt Severa is no stranger to playing Mardu Vehicles. After all, as he wrote in his Top 8 profile, it’s the only deck he’s been playing for the past nine months. And it’s certainly served him well in that time, including launching him to a Grand Prix title in Denver last year.
 
-**![](http://media.wizards.com/2017/events/gpdc17/GP_DC17_SeveraPlaying.jpg)**  
+**![](https://i.ormos.uk/bd/7f/bd7f129ff48eca63a5abd264e2214de71aaaf418b75a7976ac707c4ff6d04c5c.jpg)**\
 *Matt Severa already has one Grand Prix title under his belt with Mardu Vehicles, and was looking to run it back in DC.*
 
 Another thing he wrote on that profile, when asked what this Top 8 means to him? That it was “Pro Points and $$$." But the truth is there was much more riding on this weekend. It was, after all, his wife’s birthday.
@@ -220,4 +220,4 @@ That set up a finals match against Collins Mullen, who was battling with the Gre
 
 Congrats to Matt Severa, the Grand Prix Washington D.C. champion!
 
-**![](http://media.wizards.com/2017/events/gpdc17/gpdc_winnerphoto.jpg)**
+**![](https://i.ormos.uk/42/6c/426c34c0e0c9043091f0acc099791fbe5115cfc76e064b933690cd99a76cec1d.jpg)**

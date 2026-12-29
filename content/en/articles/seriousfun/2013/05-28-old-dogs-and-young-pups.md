@@ -112,7 +112,7 @@ When I was deciding how to present this preview card to all of you, I had an iss
 
 This means that for newer players, the Young Pups, the card I'm about to introduce is practically brand new. You may have heard of the card, but you probably don't own it or have seen it played only once or twice. For you, a breakdown of just what the card does and its power in casual formats is something that would be helpful and exciting.
 
-[![](http://media.wizards.com/images/magic/daily/sf/sf249_jackalpup.jpg)](https://web.archive.org/web/20130528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=217974) 
+[![](https://i.ormos.uk/39/9f/399fcb6a4dcf53fe73fccc8ed42e75038e2c9d56dd12c8f2851ff7d6d0efc53b.jpg)](https://web.archive.org/web/20130528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=217974)
 
   
 
@@ -141,7 +141,7 @@ Hint 1: I already gave it to you. It was a rare in *Mirrodin*. Immediately you a
 
 Hint 2:
 
-![](http://media.wizards.com/images/magic/daily/sf/sf249_1_6znmmhhvra.jpg) 
+![](https://i.ormos.uk/5e/51/5e51f0053ba65c7ecf27890428ed029bd092270884b3267b4e22a27aaf363831.jpg)
 
   
 
@@ -151,7 +151,7 @@ By the way, if you are really getting into it and working it out on [Gatherer](h
 
 Hint 3:
 
-![](http://media.wizards.com/images/magic/daily/sf/sf249_2_zgc0tdnzus.jpg) 
+![](https://i.ormos.uk/09/f5/09f53f703361850c1cf4eccc45a7a4d82a6f933a142a88ac71671723023d602d.jpg)
 
   
 
@@ -159,7 +159,7 @@ That should pretty much clinch it for you. A rare from *Mirrodin*, that is green
 
 Hint 4:
 
-![](http://media.wizards.com/images/magic/daily/sf/sf249_3_5j0pgacuo3.jpg) 
+![](https://i.ormos.uk/db/90/db90dee2a12e258ee45da4d6c5fcf6e099ce6f5d1dddecbdd2cedeae20d8e8f1.jpg)
 
   
 
@@ -185,7 +185,7 @@ Check out this card. What a beauty!
 
 Once you've played with and against this card a few times, you'll see it is fairly straightforward. Revealing the whole card at once shows a wall of text and a keyword you have probably not seen before. In an effort to make it easier to understand, let's break it down piece by piece.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf249_4_ty4tev1r7g.jpg) 
+![](https://i.ormos.uk/c5/37/c537932938af8e8b497747151a2e31ccf787eef7a2de22c4384655faf27c49e8.jpg)
 
   
 
@@ -197,7 +197,7 @@ Tooth and Nail's first choice is simply amazing. Any time a card lets you search
 
 This is pretty awesome, but I'm probably not going to pay ![5 Mana](https://i.ormos.uk/33/3c/333cbd82f68b5e306003b2955e517a94ffa7a3ea03087365c10afad540856dce.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) to get that effect at sorcery speed. It will likely mean that I'm going to be forced to leave both of the creatures that I searched for in my hand until my next turn, since I probably don't have the mana to pay ![5 Mana](https://i.ormos.uk/33/3c/333cbd82f68b5e306003b2955e517a94ffa7a3ea03087365c10afad540856dce.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) and cast them both. Check out the second half of the card: 
 
-![](http://media.wizards.com/images/magic/daily/sf/sf249_5_5j0pgacuo3.jpg) 
+![](https://i.ormos.uk/a1/04/a104f774e7bba0049ca659d5d45535b5849cfd6a1ac82db71e28e07880b88d1e.jpg)
 
   
 
@@ -282,13 +282,13 @@ I'm looking forward to getting a second chance with this card. I wasn't buying a
 
  2: I talked to the [Rules](https://web.archive.org/web/20130808043437/http://www.wizards.com/magic/magazine/archive.aspx?author=matt%20tabak)[Gurus](https://web.archive.org/web/20130820055544/http://www.wizards.com/magic/magazine/archive.aspx?author=kelly%20digges), and both cards will evolve. Even still, two tiny guys like this seems like a bad use of Tooth and Nail.[(return)](#2)  
 
-![](http://media.wizards.com/images/magic/daily/footers/MMA/MMA_Footer_Top_01.jpg) [![](http://media.wizards.com/images/magic/daily/footers/MMA/MMA_Footer_Left_Button_02_Static.jpg)](https://web.archive.org/web/20130902011512/http://www.wizards.com/Magic/tcg/productarticle.aspx?x=mtg/tcg/modernmasters/productinfo) [![](http://media.wizards.com/images/magic/daily/footers/MMA/MMA_Footer_Right_Button_03_Static.jpg)](https://web.archive.org/web/20130903224959/http://www.wizards.com/Magic/tcg/article.aspx?x=mtg/tcg/modernmasters/cig)  
+![](https://i.ormos.uk/07/13/07132f8d9ea691fde05e8fa3086df1a0249f6d72ccc05bbed41a6ea557e9117b.jpg) [![](https://i.ormos.uk/0a/4e/0a4e62213e24c5563cfb36f845cf4d5b0738c7460b18312ca92cc8de66b2fdd7.jpg)](https://web.archive.org/web/20130902011512/http://www.wizards.com/Magic/tcg/productarticle.aspx?x=mtg/tcg/modernmasters/productinfo) [![](https://i.ormos.uk/ec/cd/eccdde9a97eacb1c17f844e2505b51517d54e05ce8525c96accc375059021fb1.jpg)](https://web.archive.org/web/20130903224959/http://www.wizards.com/Magic/tcg/article.aspx?x=mtg/tcg/modernmasters/cig)
   
 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/orzhov_02.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/de/30/de303f5e23ab1533d90a63a6fb60455b9ef4ba14f45027f9cf33a63f9da81942.jpg)
 
  
 

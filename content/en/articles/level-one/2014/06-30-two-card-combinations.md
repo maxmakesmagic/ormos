@@ -115,7 +115,7 @@ Unless...
 
 You can increase the frequency of your combos coming up via [redundancy](/en/articles/level-one/2014/03-10-redundancy).
 
-![](http://media.wizards.com/images/magic/daily/lo/2014/hduyww3e0x_cards1.jpg)
+![](https://i.ormos.uk/9f/ef/9fef8d94f5d805356d5bbd02956bb51b700affcdbaf91caba4134d0b40758b3a.jpg)
 
 Remember our [Hallowed Fountain](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Fountain) example a moment ago? Well, you can add all sorts of "virtual" [Hallowed Fountain](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Fountain)s via *Zendikar*-block cards like [Arid Mesa](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arid+Mesa) and [Scalding Tarn](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scalding+Tarn) (aka "[fetch lands](https://web.archive.org/web/20140630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&type=+%5B%22Land%22%5D&text=+%5Bsearch%5D+%5Byour%5D+%5Blibrary%5D&set=%5B%22Zendikar%22%5D)"), which increases the frequency of a combo coming up.
 

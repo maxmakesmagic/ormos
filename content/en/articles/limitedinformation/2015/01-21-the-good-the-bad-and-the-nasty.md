@@ -83,7 +83,7 @@ Here are some of the sicker ones you might not have seen yet.
 
 These combos seem solid to me. Not a ton of downside, and with a high power ceiling. I'm going to look to try to assemble these in the coming months.
 
-![](http://media.wizards.com/2014/ujehvsbfrf153/en_ibt6mxwxfd.png)![](http://media.wizards.com/2014/images/symbols/plus.png)
+![](http://media.wizards.com/2014/ujehvsbfrf153/en_ibt6mxwxfd.png)![](https://i.ormos.uk/49/fb/49fbc4d433c419aba76ce1af1e133b7039ef3954eb5d0bafee5182e567b4a48e.png)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Typhoid+Rats)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Typhoid+Rats)
 
@@ -91,7 +91,7 @@ Our old friend Ruth shouldn't be jealous. She's a much better card overall, but 
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temur+Sabertooth)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Sabertooth)
 
-![](http://media.wizards.com/2014/images/symbols/plus.png)
+![](https://i.ormos.uk/49/fb/49fbc4d433c419aba76ce1af1e133b7039ef3954eb5d0bafee5182e567b4a48e.png)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aven+Surveyor)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Surveyor)
 
@@ -103,7 +103,7 @@ Take both of these cards early and often, and maybe you'll even find yourself wi
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Heelcutter)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Heelcutter)
 
-![](http://media.wizards.com/2014/images/symbols/plus.png)
+![](https://i.ormos.uk/49/fb/49fbc4d433c419aba76ce1af1e133b7039ef3954eb5d0bafee5182e567b4a48e.png)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elite+Scaleguard)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elite+Scaleguard)
 
@@ -115,7 +115,7 @@ Now the two big blockers left behind end up tapped or unable to block and your o
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sultai+Emissary)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Emissary)
 
-![](http://media.wizards.com/2014/images/symbols/plus.png)
+![](https://i.ormos.uk/49/fb/49fbc4d433c419aba76ce1af1e133b7039ef3954eb5d0bafee5182e567b4a48e.png)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merciless+Executioner)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merciless+Executioner)
 
@@ -125,7 +125,7 @@ Seems good. The great question is if you attack with your Emissary first. Your o
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Archers%27+Parapet)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archers%27+Parapet)
 
-![](http://media.wizards.com/2014/images/symbols/plus.png)
+![](https://i.ormos.uk/49/fb/49fbc4d433c419aba76ce1af1e133b7039ef3954eb5d0bafee5182e567b4a48e.png)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abzan+Beastmaster)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Beastmaster)
 
@@ -141,7 +141,7 @@ These combos range from sketchy to kind of bad. But I thought they were worth me
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battle+Brawler)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+Brawler)
 
-![](http://media.wizards.com/2014/images/symbols/plus.png)
+![](https://i.ormos.uk/49/fb/49fbc4d433c419aba76ce1af1e133b7039ef3954eb5d0bafee5182e567b4a48e.png)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abzan+Runemark)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Runemark)
 
@@ -153,7 +153,7 @@ While I'm not in love with the risk level here, I do like the idea of attacking 
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Humble+Defector)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Humble+Defector)
 
-![](http://media.wizards.com/2014/images/symbols/plus.png)
+![](https://i.ormos.uk/49/fb/49fbc4d433c419aba76ce1af1e133b7039ef3954eb5d0bafee5182e567b4a48e.png)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Collateral+Damage)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collateral+Damage)
 
@@ -165,7 +165,7 @@ This feels a lot like something I try to avoid in Limited: playing two mediocre 
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jeskai+Barricade)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Barricade)
 
-![](http://media.wizards.com/2014/images/symbols/plus.png)
+![](https://i.ormos.uk/49/fb/49fbc4d433c419aba76ce1af1e133b7039ef3954eb5d0bafee5182e567b4a48e.png)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jeskai+Barricade)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Barricade)
 
@@ -177,7 +177,7 @@ Or don't. Either way, it's funny.
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistfire+Adept)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistfire+Adept)
 
-![](http://media.wizards.com/2014/images/symbols/plus.png)
+![](https://i.ormos.uk/49/fb/49fbc4d433c419aba76ce1af1e133b7039ef3954eb5d0bafee5182e567b4a48e.png)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Windstorm)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windstorm)
 
@@ -193,7 +193,7 @@ Only do these combos if you really dislike your opponent.
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frontier+Siege)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frontier+Siege)
 
-![](http://media.wizards.com/2014/images/symbols/plus.png)
+![](https://i.ormos.uk/49/fb/49fbc4d433c419aba76ce1af1e133b7039ef3954eb5d0bafee5182e567b4a48e.png)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kolaghan%2C+the+Storm%27s+Fury)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kolaghan%2C+the+Storm%27s+Fury)
 
@@ -207,7 +207,7 @@ Just not for the deck this would actually go in, please.
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Alesha%2C+Who+Smiles+at+Death)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alesha%2C+Who+Smiles+at+Death)
 
-![](http://media.wizards.com/2014/images/symbols/plus.png)
+![](https://i.ormos.uk/49/fb/49fbc4d433c419aba76ce1af1e133b7039ef3954eb5d0bafee5182e567b4a48e.png)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Daghatar+the+Adamant)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daghatar+the+Adamant)
 
@@ -223,7 +223,7 @@ Or something like that anyway. The fact is that if you get this going even once,
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbond)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbond)
 
-![](http://media.wizards.com/2014/images/symbols/plus.png)
+![](https://i.ormos.uk/49/fb/49fbc4d433c419aba76ce1af1e133b7039ef3954eb5d0bafee5182e567b4a48e.png)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Typhoid+Rats)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Typhoid+Rats)
 
@@ -237,7 +237,7 @@ Godspeed.
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Humble+Defector)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Humble+Defector)
 
-![](http://media.wizards.com/2014/images/symbols/plus.png)
+![](https://i.ormos.uk/49/fb/49fbc4d433c419aba76ce1af1e133b7039ef3954eb5d0bafee5182e567b4a48e.png)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Refocus)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Refocus)
 
@@ -249,7 +249,7 @@ That's right, you just drew five cards! I have no clue if this combo is good, ba
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ugin%2C+the+Spirit+Dragon)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon)
 
-![](http://media.wizards.com/2014/images/symbols/plus.png)
+![](https://i.ormos.uk/49/fb/49fbc4d433c419aba76ce1af1e133b7039ef3954eb5d0bafee5182e567b4a48e.png)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ugin%2C+the+Spirit+Dragon)](https://web.archive.org/web/20150121000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon)
 

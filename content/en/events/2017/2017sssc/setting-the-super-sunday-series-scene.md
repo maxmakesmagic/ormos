@@ -62,7 +62,7 @@ In total, 45 players have traveled to Wizards of the Coast HQ to compete in this
 
 One of those players is last year's champion, No. 21-ranked Samuel Black, who earned his invitation to this year's tournament thanks to his win in 2016.
 
-![](http://media.wizards.com/2017/events/2017sssc/black_draft.jpg)  
+![](https://i.ormos.uk/9d/7c/9d7cd776b69fa6a11ab2d1f0872009e6b4542790f6d5fa7207f76d38a99897be.jpg)\
 *No. 21 Samuel Black, in the featured seat for his draft.*
 
 But Black isn't the only previous winner here this weekend. Argentinian pro Luis Salvatto, winner of 2015's tournament, is back again this weekend thanks to winning the Super Sunday Series event that was hosted at Grand Prix Los Angeles back in May.
@@ -71,7 +71,7 @@ Andrea Mengucci, Italian pro and one of 2016's World Championship competitors, w
 
 All in all, the field here at the Super Sunday Series Championship represents a wide variety of skill sets, from seasoned globetrotters to local heroes. With trips out to dinner scheduled for both tonight and tomorrow, this I s an event where everyone will be hanging out for a weekend of *Magic* and excitement.
 
-![](http://media.wizards.com/2017/events/2017sssc/sssc_groupshot.jpg)  
+![](https://i.ormos.uk/25/ba/25bae2d2f022f1d23afc01b3ea8c5b48f1638636aefd30ff610f868d3878666d.jpg)\
 *This year's Super Sunday Series Championship competitors!*
 
 Here is a look at the tournament and activity schedule, and what you'll see on [twitch.tv/magic](https://web.archive.org/web/20170107000000/https://magic.wizards.com/en/events/coverage/2017sssc/twitch.tv/magic) this weekend.

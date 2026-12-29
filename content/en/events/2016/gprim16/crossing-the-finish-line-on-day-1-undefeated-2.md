@@ -63,7 +63,7 @@ render_recovery:
 
 But his streak did come to an end now, in Round 9, the final round of the day. In an extremely close third game between Blohon's Blue-Red [Fevered Visions](https://web.archive.org/web/20160813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fevered+Visions) and Jaroslav Boucek's Bant Company, the latter came out on top.
 
-![](http://media.wizards.com/2016/events/gprim16/gprim_undefeated_1.jpg)
+![](https://i.ormos.uk/d5/37/d5371fe78a786fa9c9e656dda8823aed4159064eead866cef3330d01ed17269c.jpg)
 
 *Jaroslav Boucek*
 
@@ -77,7 +77,7 @@ There really wasn't anything interesting for him to add; he was playing Bant Com
 
 Meanwhile, at the other end of the feature match area, Yusuf Kemal Vefa defeated Steve Hatto in the Bant Company mirror match. Among other things, Hatto's claim to fame was being the longtime national champion of Luxembourg. As things would have it, Yusuf Kemal Vefa had also been his country's national champion several times.
 
-![](http://media.wizards.com/2016/events/gprim16/gprim_undefeated_2.jpg)
+![](https://i.ormos.uk/72/d6/72d6cc6957f0101064a8a06120aa2847e472c5dbadaacc9b8badc74af287b493.jpg)
 
 *Yusuf Kemal Vefa*
 
@@ -95,7 +95,7 @@ Finally, Mathias De Momi and had squared off against Pro Tour *Avacyn Restored* 
 
 This left Jaroslav Boucek and Yusuf Kemal Vefa as the only two players at 9-0. Congratulations!
 
-![](http://media.wizards.com/2016/events/gprim16/gprim_undefeated_3.jpg)
+![](https://i.ormos.uk/78/36/783608b050bf0a1cf9881477b272b49747f5d7a4cbfe3897c54a43ad956f31b2.jpg)
 
 <section class="archive-deck" data-deck id="jaroslav_bouceks_bant_company">
 <h2>Jaroslav Boucek's Bant Company</h2>

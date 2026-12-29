@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## OVERVIEW
 
-![](http://media.wizards.com/2017/events/teamlogos/genesis.jpg)
+![](https://i.ormos.uk/fa/10/fa10a64d0cbe84aedba011bc678968ef2e68dbd9d409f3b68834a3b1a4e5c4ee.jpg)
 
 One part Czech Republic, two parts Denmark, three parts USA—Genesis features star power from two continents, comprised of former representatives from the EUreka, East West Bowl, and Cabin Crew testing teams.
 

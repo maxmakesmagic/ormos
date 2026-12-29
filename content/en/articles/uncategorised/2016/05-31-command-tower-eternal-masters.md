@@ -79,7 +79,7 @@ render_recovery:
 
 While the Command Tower is a bit dusty [since our last visit](/en/articles/command-tower/2016/01-07-doubling-down), there's more than a few good reasons to stop back in, clean up, and celebrate.
 
-![](http://media.wizards.com/2016/images/daily/PSZGhZl3OO.png)
+![](https://i.ormos.uk/27/97/279763fe7f0151c726a8a1be9694c583fcc12ab970706475da874edd3a9039d8.png)
 
 *Eternal Masters* means more than just what Legacy and Vintage are looking for.
 

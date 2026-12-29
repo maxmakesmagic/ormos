@@ -58,7 +58,7 @@ Day 2 of Grand Prix Stockholm has begun, and we've got a metagame breakdown of w
 
 Here’s a graphical overview:
 
-![](http://media.wizards.com/2014/events/gpsto14/Metagame.png)
+![](https://i.ormos.uk/8e/65/8e6514baa0678fcc79b010c19dd824552e92655d2384381d7f57529a188d3d59.png)
 
   
 

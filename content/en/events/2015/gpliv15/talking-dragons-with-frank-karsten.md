@@ -56,7 +56,7 @@ While our colleagues at Grand Prix Miami get to gather intial impressions of *Dr
 
 One of the players we talked to was Hall of Famer Frank Karsten, whose first reply was: "Well, let me take a look at the commons that we already do know."
 
-![](http://media.wizards.com/2015/events/gpliv15/dragons_karsten.jpg)  
+![](https://i.ormos.uk/cb/11/cb11fe109d719935013d40231dbe66794b4a65e9b59260f7432ac8c6e1fce32a.jpg)\
 *Frank Karsten*
 
 We did and it didn't take long for Karsten to latch onto something interesting. "Dragon Fodder seems nice! A perfect fit for the format, with synergies with both prowess and exploit," Karsten explained. "Actually, I like exploit quite a bit; it gives lots of options during games, like: Do you even want to exploit? And if so, which creature do you sacrifice? This may also lead to exploit decks being more interested in 2-drops than they otherwise would."

@@ -108,7 +108,7 @@ The human, Elspeth, asked something about Kruphix's temple, and the cat-man answ
 
 The cat-man had suspected all along she wasn't who she said she was, but he'd come aboard the *Monsoon* anyway because she had something he wanted. They'd used her to get to Nyx, and she'd used them to get to Arixmethes. Now she was here, and they could take the *Monsoon* and go and get themselves killed. It was like a trade. Everyone got what they wanted.
 
-![](http://media.wizards.com/2015/images/daily/cardart_KioratheCrashingWave.png)
+![](https://i.ormos.uk/46/3d/463dec207b22246a71a9a7bc49f500320b0b0883f599b5e2fbd9353cc4fcbbfa.png)
 
 [Kiora, the Crashing Wave](https://web.archive.org/web/20150520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=394380) | Art by [Tyler Jacobson](https://web.archive.org/web/20150520000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler%20Jacobson%22%5d)
 
@@ -128,7 +128,7 @@ Thassa was close. Arixmethes would wait, and she no longer needed the drywalkers
 
 Kiora cast a spell to aid her swimming, and her arms grew longer with a cracking sound as she dove beneath the waves. The last thing she saw before the water closed around her was the Great Eye—the sea god Thassa in one of her many guises—bursting out of the water, fixing its terrible gaze first on her, then on the two drywalkers. Elspeth, the Betrayer, so people called her. Kiora had never caught the exact details of her crime—you don't get to ask many questions when you're posing as a god—but hopefully Elspeth's presence would draw Thassa's ire long enough for Kiora to prepare.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ThassasIre.jpg)
+![](https://i.ormos.uk/c7/b8/c7b8f81cc029829fa21031f970eab966949d208b772df9ce97947b1122d62fbf.jpg)
 
 [Thassa's Ire](https://web.archive.org/web/20150520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%27s+Ire) | Art by [Chris Rahn](https://web.archive.org/web/20150520000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris%20Rahn%22%5d)
 
@@ -150,7 +150,7 @@ Kiora no longer knew whom to pray to for good fortune. For many years she had pr
 
 The sea grew lighter around her, and at last she could see the armada she had assembled, massive creatures from a dozen worlds swimming together with the precision of a school of fish. They broke the surface in a boiling mass, and Kiora whooped from the back of her serpent. In the distance, she saw Thassa, in triton form, standing on the deck of the *Monsoon*. She bristled—even if she no longer needed the ship, even if she was happy to let Elspeth and Ajani ride it to the edge of the world, she'd be damned if she'd let Thassa have it.
 
-![](http://media.wizards.com/2015/images/daily/cardart_GodhunterOctopus.jpg)
+![](https://i.ormos.uk/19/9d/199df581691f29611fc6d723696b0c4bec5f4128ee358680852478589202b73e.jpg)
 
 [Godhunter Octopus](https://web.archive.org/web/20150520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godhunter+Octopus) | Art by [Tyler Jacobson](https://web.archive.org/web/20150520000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Tyler%20Jacobson%22%5d)
 
@@ -166,7 +166,7 @@ The sea boiled. More krakens emerged, propelled from seas all over Theros, answe
 
 Kiora laughed.
 
-![](http://media.wizards.com/2015/images/daily/cardart_ThassaGodoftheSea.jpg)
+![](https://i.ormos.uk/05/f0/05f01d185a0a27da1ee6c2ec97c8160623504263e2cf162958d3ea7be03d427b.jpg)
 
 [Thassa, God of the Sea](https://web.archive.org/web/20150520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%2C+God+of+the+Sea) | Art by [Jason Chan](https://web.archive.org/web/20150520000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Jason%20Chan%22%5d)
 
@@ -188,7 +188,7 @@ Did she need their belief? Had Kiora taken that from her? Was that what this was
 
 Kiora's serpent surged forward through the crush of enormous bodies and choking tentacles, pointed not toward Thassa, but toward Arixmethes. Thassa had to defeat her in order to win. Kiora just had to form a bond with that kraken. She gripped the serpent tightly, trying to balance between lending strength to her forces and saving her own for what was to come.
 
-![](http://media.wizards.com/2015/images/daily/cardart_SerpentoftheEndlessSea.jpg)
+![](https://i.ormos.uk/42/3c/423c9e980ba5e0b54f6dc7d7373099ca239f8eb8410f5d36ef2e65993ccc74b9.jpg)
 
 [Serpent of the Endless Sea](https://web.archive.org/web/20150520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serpent+of+the+Endless+Sea) | Art by [Kieran Yanner](https://web.archive.org/web/20150520000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kieran%20Yanner%22%5d)
 
@@ -232,7 +232,7 @@ Thassa raised the bident and sent a great wave crashing toward Kiora and her ser
 
 Kiora shook with fury. She pushed her hands against the serpent's great back and willed away, banished it back to the Æther from which it came. She sent more of her krakens with it, the ones that had turned against her. The great body beneath her vanished in a shimmer of turquoise light, and Kiora plunged toward the ocean like a stone, stretching her body out to turn an awkward fall into a smooth dive.
 
-![](http://media.wizards.com/2015/images/daily/cardart_VoyagesEnd.jpg)
+![](https://i.ormos.uk/1b/f6/1bf652de7a4ed9cf1065390324292b76e1d34dc7d2352c5db853ee040d2fb7f2.jpg)
 
 [Voyage's End](https://web.archive.org/web/20150520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyage%27s+End) | Art by [Chris Rahn](https://web.archive.org/web/20150520000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris%20Rahn%22%5d)
 
@@ -246,7 +246,7 @@ She didn't think Thassa was going to let her hit the sea floor—the sea god cle
 
 She smiled. She was alive, at least. That was a good start.
 
-![](http://media.wizards.com/2015/images/daily/cardart_Harrow.jpg)
+![](https://i.ormos.uk/1b/20/1b20c6c558a29f16c41df09490b69f847f5e6f5457c1338cf566eea8171af4d7.jpg)
 
 [Harrow](https://web.archive.org/web/20150520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=389545) | Art by [Rob Alexander](https://web.archive.org/web/20150520000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Rob%20Alexander%22%5d)
 
@@ -262,7 +262,7 @@ She dove for the wall of rushing water, hoping to get away long enough to planes
 
 Thassa threw her bident, and it sailed through the air with astonishing speed, shrinking as it flew toward her. Kiora twisted in the air, but the bident followed her movement. It slammed into her and pinned her to one of the boulders that littered the sea floor, its prongs fitting snugly around her neck. She lay against the boulder, dazed, the coral-like surface of the bident pressing into her throat.
 
-![](http://media.wizards.com/2015/images/daily/cardart_BidentofThassa.jpg)
+![](https://i.ormos.uk/19/74/197401f8b21913154d333a0ab54e8b67f16151baaf13740ba1e9c48479309e22.jpg)
 
 [Bident of Thassa](https://web.archive.org/web/20150520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bident+of+Thassa) | Art by [Yeong-Hao Han](https://web.archive.org/web/20150520000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Yeong-Hao%20Han%22%5d)
 

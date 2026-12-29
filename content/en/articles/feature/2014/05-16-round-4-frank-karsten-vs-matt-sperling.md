@@ -81,7 +81,7 @@ Fortune had to favor the generosity at some point.
 
 "You have three cards, right?" Sperling confirmed before attacking Kiora off the battlefield. Ashiok provided a [Fabled Hero](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fabled+Hero) as a blocker for the control player, but Sperling's [Ordeal of Heliod](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Heliod)-outfitted [Battlewise Hoplite](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlewise+Hoplite) was granted an [Aqueous Form](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aqueous+Form), gaining 10 life for Sperling and providing an attack that dropped Karsten to 5 life. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r4_karsten.jpg)
+![](https://i.ormos.uk/01/3f/013f73a489bb23bf2e76c291608e7bc95b60f00b10cecdf92263c60673e3dff9.jpg)
 
  *Hall of Famer Frank Karsten is all **Magic** all the time, whether it's as a coverage reporter, writer, or a player.* 
 
@@ -93,7 +93,7 @@ After activating Ashiok on his next turn, Karsten had a pithy summary for his si
 
 [Thoughtseize](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) was Karten's opening play in Game 2, letting hit pull [Favored Hoplite](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Favored+Hoplite) from an otherwise creature-light hand on Sperling's side. [Hero of Iroas](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Iroas) met [Drown in Sorrow](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drown+in+Sorrow), but [Fabled Hero](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fabled+Hero) dodged the next removal spell thanks to [Gods Willing](https://web.archive.org/web/20140516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gods+Willing), carrying Thassa's Ordeal along with it to deal 10 damage in one shot. 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptjou14/r4_sperling.jpg)
+![](https://i.ormos.uk/af/c5/afc5e43bdc7fcaf5702a39c130a753ab1658aa0a2aed8caea468d3bc21e42511.jpg)
 
 *Sperling's White-Blue Heroic deck can quickly go over the top with a single large creature.* 
 

@@ -60,7 +60,7 @@ In the Asia-Pacific region, some captaincies are already stitched up. Jason Chun
 
 (He's not actually *that* confident. Heng Chye Hwee could theoretically overtake Sim if he wins Pro Tour *Magic Origins*, but we needed someone to do the coverage heavy lifting today and tomorrow, so Chappers will just have to keep his fingers crossed. When they're not typing, that is.)
 
-![](http://media.wizards.com/2015/events/gpsin15/GPSing_D1_Captains.jpg)  
+![](https://i.ormos.uk/17/01/170135a641ba8f13b5316852f6ae3485364a2ee5a487c7ac3e203392cc2751ae.jpg)\
 *Captains and Maybe Captains: Huang Hao-Shan, Lee Shi Tian, Don van Ravenzwaaij, Jason Chung, Chapman Sim, and Sung Wook Nam.*
 
 Things are less clear in Chinese Taipei. Huang Hao-Shan is 9 points ahead of Tzu-Ching Kuo, but if Kuo finds a rabbit in his hat over the next two weeks, it could get messy. The same goes for Australia, as Joseph Sclauzero has an outside shot at overtaking Don van Ravenzwaaij if van Ravenzwaaij doesn't do well this weekend, and Sclauzero does do well *and* does well at one of the remaining Grand Prix events over the next few weeks. The bigger threat to van Ravenzwaaij is Paul Jackson, who isn't here this weekend and lags behind van Ravenzwaaij by 6 points, but will be playing at Pro Tour *Magic Origins*.

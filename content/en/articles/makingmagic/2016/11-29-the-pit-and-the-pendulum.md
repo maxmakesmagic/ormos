@@ -78,7 +78,7 @@ render_recovery:
 ---
 Anyone who reads me regularly knows I love my metaphors. I find them an important tool for explaining things in an approachable way. As someone who constantly writes about *Magic*, that means I make a lot of metaphors about the game—but one metaphor has been used by me more than any other: the idea that *Magic* is like a pendulum.
 
-![Liar's Pendulum](http://media.wizards.com/2016/images/daily/cardart_MIR_Liars-Pendulum.jpg)
+![Liar's Pendulum](https://i.ormos.uk/b2/4f/b24f160d4a1fa6c6222cf8feb5e6b07f99dbda1e76f983c67e5dccc2e5e640e9.jpg)
 
 [Liar's Pendulum](https://web.archive.org/web/20161129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liar%27s+Pendulum) | Art by [Christopher Moeller](https://web.archive.org/web/20161129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5bChristopher%5d+%5bMoeller%5d)
 
@@ -293,7 +293,7 @@ Improv formats fall into a number of categories. What you wanted was to separate
 
 This constant change of focus has another important purpose in addition to novelty. Development is responsible for providing a balanced game environment while making sure that every new set has something to contribute. To do this, they have created what I have dubbed the Escher stairwell, after M.C. Escher's famous lithograph, "Ascending and Descending."
 
-![](http://media.wizards.com/2016/images/daily/MM20161128_Stairwell.png)
+![](https://i.ormos.uk/9b/55/9b551f24501ce0cbe8d00ba17cf62e7332d322bc94a0c6c7b49d707cf1a95782.png)
 
 Each set takes some element of the game and pushes its power level. To keep from creating power creep (each expansion is just more powerful than the one that preceded it), development keeps the power level static by reducing the power of other aspects of the game. As attention is drawn to the powerful aspects, it creates this illusion that the stairwell is constantly going up when in reality it's staying roughly the same.
 
@@ -334,7 +334,7 @@ The part I kept having problems with was number 3. All the things I was coming u
 
 I needed an object that was attached on top that I dropped and then allowed gravity to control its movement. After working through a bunch of different items (I really wanted to make a yo-yo work), I ended up with the idea of the pendulum.
 
-![Escher's yo-yo](http://media.wizards.com/2016/images/daily/MM20161128_YoYo.png)
+![Escher's yo-yo](https://i.ormos.uk/4d/07/4d07680256bf70a47dcf8849ce923890b12d4aa43ac726f6f4583775634fdddf.png)
 
 Escher's yo-yo
 

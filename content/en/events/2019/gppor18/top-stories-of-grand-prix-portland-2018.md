@@ -91,7 +91,7 @@ With the long tail of decks seeing play today Modern continues to be the format 
 
 "I brought [Hollow One](https://web.archive.org/web/20181210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hollow+One) and Bant Spirits for this weekend, and was undecided on what I was playing. Decided I wasn't feeling nihilist enough to cast [Burning Inquiry](https://web.archive.org/web/20181210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Inquiry) and decided to play Spirits."
 
-![](http://media.wizards.com/2018/events/gppor18/gpPortland18_day2-sam-pardee-feature.jpg)  
+![](https://i.ormos.uk/06/f7/06f7178ca6e925129ad5aedae684a24e5c5006fd16c75ae3cd0312bf36d37896.jpg)\
 *Sam Pardee*
 
 Sam Pardee knows a thing or two about Modern Grands Prix. With several wins, a pair of Pro Tour Top 8s in the mix, and a finalist finish at the Team Modern Grand Prix in Detroit earlier this year, Pardee always knows what's going on with the format.
@@ -199,7 +199,7 @@ Come January, it might be Four-Color Spirits. But for today, it's the Bant deck 
 
 "Honestly, I've been playing for awhile but my biggest problem is I've never sat down and taken it seriously."
 
-![](http://media.wizards.com/2018/events/gppor18/gpPortland18_day2-top8-group.jpg)
+![](https://i.ormos.uk/67/e9/67e9bde1d2ea2f564c01f4a40379d0b92350062b05aa0854f5d75b4e8021ca58.jpg)
 
 "For this weekend, I didn't know what I wanted to play going into it. A few days ago I thought [Death's Shadow](https://web.archive.org/web/20181210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s+Shadow) was well-position and it's where I wanted to be," Putnam said. "I've played it forever. I was playing [Mishra's Bauble](https://web.archive.org/web/20181210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Bauble) Shadow when it first got popular. I just played the deck I knew."
 

@@ -92,7 +92,7 @@ Let's begin, as we most often do in design, with white. R&D's files go white, bl
 
 White
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/mm20140811_white.jpg)
+![](https://i.ormos.uk/a7/5d/a75dd21339ebbb711d67f4919f91f22c547053b863e59b1f9176a0d2a1c0b40e.jpg)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Divine%20Verdict)](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divine%20Verdict)
 
@@ -202,7 +202,7 @@ When the game started, white was the color of "destroy target artifact or enchan
 
 Blue
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/mm20140811_blue.jpg)
+![](https://i.ormos.uk/11/fd/11fdb8cad8523549bca7a6807028e56d7d94d032e0928c163ad30b8e10339fb1.jpg)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Curse%20of%20the%20Swine)](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse%20of%20the%20Swine)
 
@@ -290,7 +290,7 @@ I talked about this ability in white above. Blue also has this ability. White ha
 
 Black
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/mm20140811_black.jpg)
+![](https://i.ormos.uk/ec/2e/ec2e7d17eefc72bed5647374cc90b401262c858bc08bc27c4b05a8806086a98a.jpg)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doom%20Blade)](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom%20Blade)
 
@@ -378,7 +378,7 @@ As if killing things isn't enough, black also has one other major weapon in its 
 
 Red
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/mm20140811_red.jpg)
+![](https://i.ormos.uk/de/8b/de8b22b6e76dbe9d3cf822c37a2b45e374af54bcadfe19c2eecf781ee847ff68.jpg)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning%20Strike)](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning%20Strike)
 
@@ -460,7 +460,7 @@ Red is primary in land destruction. We've pulled a bit back on the power level o
 
 Green
 
-![](http://media.wizards.com/images/magic/daily/mm/2014/mm20140811_green.jpg)
+![](https://i.ormos.uk/60/44/6044d47dc15fa56d7467b24861f488ba66cea3488be21726e20a7e0534256fcf.jpg)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hunt%20the%20Weak)](https://web.archive.org/web/20140811000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunt%20the%20Weak)
 

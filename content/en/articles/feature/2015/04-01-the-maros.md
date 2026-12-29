@@ -63,7 +63,7 @@ render_recovery: []
 ---
 The Maro studied himself intently in the mirror. He wore the same flannel shirt, the same shoes, and the same superhero-themed T-shirt. He looked much the same as he always had. And yet, like every time he looked in the mirror, he never saw the same…him.
 
-![](http://media.wizards.com/2015/images/daily/20150401_Maros_Tableof2.jpg)
+![](https://i.ormos.uk/f0/db/f0db645e3ad63afb7fbc4ba1e0f3ea43730b1678e3c6962aff387414713ba83d.jpg)
 
 It didn't help that he was nervous, the worry showing through the branches stretching out of the corners of his mouth. He had barely touched his blog this morning, he already had to repost his Twitter comic twice this morning due to typos, and he had slept restlessly last night. Then again, he slept restlessly every night, a pencil by his bed to jot down his dream-forged inspiration.
 
@@ -101,7 +101,7 @@ Still, Maro resolved not to let Molimo bother him. Today was special.
 
 The others arrived one-by-one.
 
-![](http://media.wizards.com/2015/images/daily/20150401_TableofMaros.jpg)
+![](https://i.ormos.uk/5d/2d/5d2d3b9dd83cea1b1e3e32af70e5ee10271e0021729511063419243231adec98.jpg)
 
 Masumaro strode up to the gathering next, embracing both Multani and Maro, offering them the bounties of his forest by way of greeting.
 
@@ -151,7 +151,7 @@ It was a single Hornet Sting.
 
 Kiyomaro was the first to stand.
 
-![](http://media.wizards.com/2015/images/daily/20150401_RoseKiyomara.jpg)
+![](https://i.ormos.uk/ab/42/ab42a25489027e77001c6373f3b3e65fa7970898b9dacdd820fe581aa974331c.jpg)
 
 **Kiyomaro**: "Hi, I'm Kiyomaro."
 

@@ -72,7 +72,7 @@ As there were a lot of stories to come out of Modern Masters Weekend, I wanted t
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/GP_City_Chiba.png)
+![](https://i.ormos.uk/29/3d/293d18c802fd4727c5e88caa46cbc5e020c2ca5ccd1e486c597ef6b0d09f47a2.png)
 
 Grand Prix Chiba featured a variety of Asia's most passionate in the *Magic* community, many of whom were featured in the [Around the Multiverse](/en/events/2015/gpchi15/around-the-multiverse-grand-prix-chiba-edition) album. One of those players was former player of the year Shota Yasooka, who not only played in an epic match against other former player of the year Kenji Tsumura…
 
@@ -86,7 +86,7 @@ At the end of the weekend, it was only fitting that Yuki Matsumoto, who began pl
 
 You can catch the full coverage of Grand Prix Chiba at the [GP Chiba coverage page](/en/events/2015/gpchi15/drafting-the-planes).
 
-![](http://media.wizards.com/2015/images/daily/GP_City_Utrecht.png)
+![](https://i.ormos.uk/92/5c/925c7fb10045c1dac8ad66342112d429a951c942e312bc795fb2b586954b0ba0.png)
 
 Grand Prix Utrecht, a four-day event that attracted players from [all over Europe and then some](/en/events/2015/gputr15/around-the-multiverse-grand-prix-utrecht-edition), featured a 3,613 player main event and a whole lot more. As a central spot in Europe, Utrecht was an easy event for many to travel to and a number of fantastic folks spent all four days at the event.
 
@@ -100,7 +100,7 @@ At the end of the weekend, amid a widely diverse field, it was Davide Vergoni of
 
 You can catch up on all the stories from Grand Prix Utrecht over at the [GP Utrecht coverage page](/en/events/2015/gputr15/catching-up-with-the-new-king-of-the-hill).
 
-![](http://media.wizards.com/2015/images/daily/GP_City_LasVegas.png)
+![](https://i.ormos.uk/05/93/0593cb3ce68f59fad49a25be52e52f6a6d00c035d3387bab167b525a1ce35146.png)
 
 Vegas has a history with *Magic*. In 2013, the first and only Grand Prix to use *Modern Masters* as a Limited format quickly grew in attendance far beyond what anyone thought was possible. It taught us many lessons, and is still looked to as one of the defining and most memorable GPs to ever take place.
 

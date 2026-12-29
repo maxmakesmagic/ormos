@@ -165,7 +165,7 @@ The release has come and gone. The waiting, for everyone, is over. The hour of d
 
   
 
-![](http://media.wizards.com/images/magic/daily/sf/sf111_skin.jpg) 
+![](https://i.ormos.uk/d6/fd/d6fddfe9af09929598969ff37c18682da5cfe3e983dd6aae0b3fdf5c06f6ce32.jpg)
 
   
 
@@ -177,7 +177,7 @@ How can anyone hope to address the sneaky spread of Phyrexia on Mirrodin?
 
 The Phyrexians are a resilient bunch; killing them by the scores doesn't really bother them for long as they'll just mop up the remains and rebuild even better than before. But what makes them particularly scary is the depth of hidden, insidious strands of influence they weave. I'm not talking about bribery but sinister Sleeper Agents and the highly infectious Phyrexian oil.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf111_steady.jpg) 
+![](https://i.ormos.uk/f2/5b/f25be6a7ca35ed57196996c8cd0eeb37d82b8373c7d6b8ac5c0077312c074bf5.jpg)
 
   
 
@@ -305,7 +305,7 @@ The longer the game goes the better the odds that the Phyrexians will triumph. I
 
 While this can most certainly be classified as a modular deck, proliferate is playing a subtle part in the background. Dumping plenty of artifact creatures into play with Tempered Steel, and Open the Vaults supporting that, is an aggressive, direct plan. That much will be obvious.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf111_steel.jpg) 
+![](https://i.ormos.uk/a7/85/a785a2b75ccd98024d74db0910550935042c858f5bc35e95c07c9c7485c4e043.jpg)
 
   
 
@@ -360,7 +360,7 @@ Here is Phyrexia being, dare I say, *friendly*. Adding counters to creatures and
 
 I actually have no idea if this even works. I just felt somehow *compelled* to gather as many planeswalkers as I could to show them proliferate. Jace Beleren lets you draw a card then, if you proliferate, end up at the same number of loyalty counters. Elspeth, Knight-Errant accelerates to her emblematic conclusion and Elspeth Tirel can "go ultimate" the turn she comes down if you proliferate afterwards. Gideon Jura, a man of true action, could always use a loyalty boost as well.
 
-![](http://media.wizards.com/images/magic/daily/sf/sf111_4Cards1.jpg) 
+![](https://i.ormos.uk/8c/bd/8cbde6ba7b003377927443fd20dab5c71a6c79cd867dd4abd8cf9cc5d7977713.jpg)
 
   
 
@@ -378,7 +378,7 @@ Let's start with the [**Magic: The Gathering** Facebook group](http://www.facebo
 
 Salvatore A. had the "first comment" and it was simply "Genesis Wave." Bravo! You've won me over on the spot! In fact, several more of you mentioned it too! I agree that it's definitely one of my new favorites!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf111_approved.jpg) 
+![](https://i.ormos.uk/83/cf/83cf75d301ec5de9f7998d5a96bdc63036adf507cd2792c529d1b9f93b3aa26c.jpg)
 
   
 
@@ -386,7 +386,7 @@ Brad W. took things a lot farther with "I loved almost every card in this set!" 
 
 Koth was a smash hit for dozens of you. I can't wait to see where this powerful planeswalker ends up. Ryan H. wants "to find a way to break Koth" but asked a more important question: "is Myr Battlesphere and Myr Galvanizer as broken as I think it is?" If by "broken" you mean "a boatload of attacking Myr fun" then I would say yes. Break away!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf111_myrAttack.jpg) 
+![](https://i.ormos.uk/92/0c/920ca07b1e28b3b8960eff4d76625ecce6e85b97368da7cd97317610959352f0.jpg)
 
   
 
@@ -402,7 +402,7 @@ Galloway M. went right for the top of the awesome-but-totally-scary things to do
 
 Abraham A. was simple and to the point: "Elspeth. First booster I opened was her."
 
-![](http://media.wizards.com/images/magic/daily/sf/sf111_elspeth.jpg) 
+![](https://i.ormos.uk/34/7f/347f5f721c053536186278c408761457c8d16b2e4c725b430047e4928cd359e0.jpg)
 
   
 
@@ -416,7 +416,7 @@ Wotjek K. was a fan of Wurmcoil Engine, something a few folks have taken to call
 
 Ryan M. is also an EDH fan, and he was excited for Ezuri, Renegade Leader. He "keeps elves alive" and "buffs elves." While pointing out that the Overrun ability "is mana intensive" he is a creature "in a tribe known for making mana." @[oddlittlebunny](http://twitter.com/oddlittlebunny/status/25821294460) also liked the leader of renegades, and promised to add him "in my Elfdrazi" deck. I'm not sure what "Elfdrazi" is, but it sounds awesome!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf111_3Cards1.jpg) 
+![](https://i.ormos.uk/20/dd/20dd337cbce2259859173b8cb9f44729bc9a7762c65eaffd5622e00e34c70d53.jpg)
 
   
 

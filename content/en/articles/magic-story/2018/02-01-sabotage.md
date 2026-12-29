@@ -162,7 +162,7 @@ Nicol Bolas laughed, and launched himself at his foe as his laugh broadened into
 
 They fought and raged through the air, titans in a tempest.
 
-![Crux of Fate](https://media.wizards.com/2017/images/daily/cardart_FRF_Crux-of-Fate.jpg)
+![Crux of Fate](https://i.ormos.uk/60/aa/60aa98d0bd57e5c34c5aa624a537f08ef55cfe17e4f5c10f36c928d0c48c50fd.jpg)
 
 [Crux of Fate](https://web.archive.org/web/20180201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crux+of+Fate) | Art by [Michael Kormarck](https://web.archive.org/web/20180201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Michael+Komarck%22%5d)
 
@@ -192,7 +192,7 @@ And all the while, unbeknownst to Azor, Ugin slept.
 
 # VRASKA
 
-![Sanctum of the Sun](https://media.wizards.com/2017/images/daily/cardart_RIX_Sanctum-of-the-Sun.jpg)
+![Sanctum of the Sun](https://i.ormos.uk/da/3b/da3bcf25dcb2982b8acdc1fc4ccfb63c1c207394c0a4f4e742460652712f6ae8.jpg)
 
 [Sanctum of the Sun](https://web.archive.org/web/20180201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanctum+of+the+Sun) | Art by [Yeong-Hao Han](https://web.archive.org/web/20180201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Yeong-Hao+Han%22%5d)
 
@@ -232,7 +232,7 @@ And Jace did.
 
 The air rippled with the now-familiar signs of illusion, and Vraska watched through Jace's eyes.
 
-![Hour of Devastation](https://media.wizards.com/2017/images/daily/cardart_HOU_Hour-of-Devastation.jpg)
+![Hour of Devastation](https://i.ormos.uk/cf/89/cf894d29c921c8bbdee9e4edb424aee3265e67723ac65ccb0c7402227a81e020.jpg)
 
 [Hour of Devastation](https://web.archive.org/web/20180201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hour+of+Devastation) | Art by [Simon Dominic](https://web.archive.org/web/20180201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Simon+Dominic%22%5d)
 
@@ -448,7 +448,7 @@ Then, Vraska felt as if she were descending. The riverbank vanished, everything 
 
 She could have sworn she heard the sound of rain.
 
-![Induced Amnesia](https://media.wizards.com/2017/images/daily/cardart_RIX_Induced-Amnesia.jpg)
+![Induced Amnesia](https://i.ormos.uk/71/fd/71fd67fb94d9c9ee37341523de3177c9b2ee218d6f558aeea9fa7bbb1d952ee4.jpg)
 
 [Induced Amnesia](https://web.archive.org/web/20180201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Induced+Amnesia) | Art by [Chris Rallis](https://web.archive.org/web/20180201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Chris+Rallis%22%5d)
 
@@ -470,7 +470,7 @@ It was stuffy, and an odd throne was standing at the far end. She had the sense 
 
 Vraska held out her hands and performed the spell her sponsor had taught her months before.
 
-![Mastermind's Acquisition](https://media.wizards.com/2017/images/daily/cardart_RIX_Masterminds-Acquisition.jpg)
+![Mastermind's Acquisition](https://i.ormos.uk/84/e6/84e696a587ddf2b2f6823493182aa757882d226749be7b0de7725d709ddf1544.jpg)
 
 [Mastermind's Acquisition](https://web.archive.org/web/20180201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mastermind%27s+Acquisition) | Art by [Svetlin Velinov](https://web.archive.org/web/20180201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Svetlin+Velinov%22%5d)
 

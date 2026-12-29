@@ -77,7 +77,7 @@ This was, perhaps, the most contentious part about introducing colorless mana. V
   
  Furthermore, we also found that people (as a whole) reacted better to using the colorless symbol when generating colorless mana than when they generated "1" or "2." That pushed us toward making the change not just for *Oath of the Gatewatch*, but for all of *Magic* from this point on. While many people (myself included) were weirded out at looking at the mock-up of [Sol Ring](https://web.archive.org/web/20160108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring) adding "CC," we also agreed that if we were making *Magic* again from the start, we would almost certainly have made the distinction between colorless and generic mana more clear, and the colorless mana symbol is the perfect way to do that. It's important to know when a change feels weird because it isn't right versus because of inertia. This one fell heavily into the second camp.
 
-![](http://media.wizards.com/2016/images/daily/2LbA9xjWGZ.jpg)
+![](https://i.ormos.uk/3e/88/3e880bccb47cefbd920c39826cb11df51f0a8bcfe49f4c9ac7c6bd68ec4673f3.jpg)
 
 Deceiver of Form | Art by [Viktor Titov](https://web.archive.org/web/20160108000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Viktor+Titov%22%5d)
 

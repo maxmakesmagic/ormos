@@ -58,7 +58,7 @@ His opponent, fellow Canadian Ricky Chin, is competing in his first Pro Tour. Ch
 
 Both players discussed their records thus far as they shuffled. Chin started off 1-2 yesterday, but was able to put together a 5-0 through the Standard rounds before picking up another pair of wins this morning. Stern's untarnished Limited record didn't seem to faze Chin, who seemed very confident with his deck.
 
-![](http://media.wizards.com/2015/events/ptbfz/r11_chin_stern.jpg)  
+![](https://i.ormos.uk/1f/9f/1f9f1395030a12ae5daa411721229b04a609efb94bee92cf9c13bf05f2635061.jpg)\
 *Two Canadians face off to maintain momentum as the tournament heads into the Constructed rounds.*
 
 # The Games
@@ -73,7 +73,7 @@ Stern had [Touch of the Void](https://web.archive.org/web/20151017000000/https:/
 
 [Grove Rumbler](https://web.archive.org/web/20151017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grove+Rumbler) rumbled in after Stern played another land, and Stern used [Natural Connection](https://web.archive.org/web/20151017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Natural+Connection) when Chin went for the double block with [Blight Herder](https://web.archive.org/web/20151017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blight+Herder) and an Eldrazi Scion to trample over for 2 damage. Another [Grove Rumbler](https://web.archive.org/web/20151017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grove+Rumbler) came down and threatened some serious damage. Despite Chin's exceptional start, it seemed like Stern might be able to steal the game.
 
-![](http://media.wizards.com/2015/events/ptbfz/r11_stern.jpg)  
+![](https://i.ormos.uk/75/22/75228af1cb6484ee98560b1fb0f1a71a30d3ddc122768b4c88c46b305c89587a.jpg)\
 *Stern wasn't necessarily happy with how the draft turned out, but he's been on a roll regardless.*
 
 Chin had one last trick up his sleeve when he used [Rush of Ice](https://web.archive.org/web/20151017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rush+of+Ice) to tap down one of Stern's blockers and attack for lethal damage and, just like that, they were on to Game 2.
@@ -88,7 +88,7 @@ Stern used [Touch of the Void](https://web.archive.org/web/20151017000000/https:
 
 Stern's board continued to grow as [Makindi Sliderunner](https://web.archive.org/web/20151017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Makindi+Sliderunner) and [Valakut Predator](https://web.archive.org/web/20151017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut+Predator) joined the team. Chin tried to get something going with [Ulamog's Nullifier](https://web.archive.org/web/20151017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%27s+Nullifier), but Stern completely disregarded the 2/3 flier.
 
-![](http://media.wizards.com/2015/events/ptbfz/r11_chin.jpg)  
+![](https://i.ormos.uk/25/f1/25f1c15ecbcaab63581469c7b97ed84ff90b4f3dc294e201f6167096167f93fe.jpg)\
 *Chin's premier play experience has been rather limited, but nonetheless he has found himself on the Pro Tour after only a few attempts.*
 
 [Plated Crusher](https://web.archive.org/web/20151017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plated+Crusher), a card whose stock has risen wildly over the course of this weekend, came down for Stern and he continued passing the turn. His board grew with [Snapping Gnarlid](https://web.archive.org/web/20151017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapping+Gnarlid), but Stern was running low on cards and Chin was still working with a hand full of power.

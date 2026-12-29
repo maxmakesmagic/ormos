@@ -961,7 +961,7 @@ DAY ONE [1](https://web.archive.org/web/20220929014720/https://magic.wizards.com
 
 DAY TWO  [10](https://web.archive.org/web/20220929014720/https://magic.wizards.com/node/321266) [11](https://web.archive.org/web/20220929014720/https://magic.wizards.com/node/321271) [12](https://web.archive.org/web/20220929014720/https://magic.wizards.com/node/321276) [13](https://web.archive.org/web/20220929014720/https://magic.wizards.com/node/321281) [14](https://web.archive.org/web/20220929014720/https://magic.wizards.com/node/321286) [15](https://web.archive.org/web/20220929014720/https://magic.wizards.com/node/321291) 
 
-[![](http://media.wizards.com/2014/events/gpsna14/Twitter.jpg)](https://twitter.com/search?q=%23gpsanantonio)
+[![](https://i.ormos.uk/d9/0e/d90e28a989bf0cf5f5304826f97b9c84dce7364bbd2a250221f2aad3b70a1779.jpg)](https://twitter.com/search?q=%23gpsanantonio)
 
 ![Grand Prix San Antonio 2014 Finals](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
 

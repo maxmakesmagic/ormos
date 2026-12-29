@@ -126,7 +126,7 @@ I spent a few hours looking through [Gatherer](https://web.archive.org/web/20110
 
 It may seem strange that I'm targeting Stoneforge Mystic, but it is quickly becoming the most impressive threat in the format. Last weekend, at [Pro Tour Paris](/en/events/2011/ptpar11/stark-flies-high-with-planeswalkers-in-paris), Stoneforge Mystic was played as a four-of in both aggressive and controlling decks. Having access to either Sword of Body and Mind or, more importantly, Sword of Feast and Famine makes the situation very difficult for any non-red opponent. As a bonus, you're playing white. So if your opponent happens to be playing red, they're in a lot of trouble after you sideboard.
 
-![](http://media.wizards.com/images/magic/daily/boab/boab130_stoneforge.jpg) 
+![](https://i.ormos.uk/3f/af/3faf6ef1aac58e7e1c5cadebe08ba5253f85f57399706ca185faf5e76d8be76c.jpg)
 
   
 
@@ -134,7 +134,7 @@ Removal isn't the answer to a card like Stoneforge Mystic. A savvy Equipment-sli
 
 The best answer I was able to find was Tumble Magnet. Tumble Magnet accomplishes everything you need it to. Playing the card makes it very difficult for your opponent to profitably equip something. Be conservative with your charge counters; wait for your opponent to enter the combat step and only tap something if it's equipped or if it's a [six-mana mythic rare](https://web.archive.org/web/20110216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&name=+[titan]&set=[%22Magic+2011%22]) from ***Magic** 2011*. Tumble Magnet is especially strong because it's a permanent. Instant-speed removal demands that we leave our mana untapped. Leaving up mana for Instant-speed removal gives our opponent an opportunity to gain a small advantage by playing additional Squadron Hawks or Stoneforge Mystics. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab130_tumble3.jpg) 
+![](https://i.ormos.uk/59/8a/598a0233fa4eabbd905cc13b765f4c363681dd7dd51297ffecbfc7fe2afa6a7e.jpg)
 
   
 
@@ -142,13 +142,13 @@ Standard is not one dimensional, though. Players can slap down planeswalkers and
 
 I've already got two artifacts that use charge counters, so this could be the perfect opportunity to use proliferate to our advantage. Throne of Geth combos nicely with Ichor Wellspring and Spine of Ish Sah. The proliferate mechanic is very powerful if we have multiple copies of Tumble Magnet and/or Lux Cannon on the battlefield. Once we have multiple Lux Cannons with proliferate going, it's only a matter of time before our opponents are completely out of the game. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab130_3cards2.jpg) 
+![](https://i.ormos.uk/a5/2a/a52a1f13f280bee85643e53cb94a18f9757c8251a5e2b6cdaa8631a164f62cd2.jpg)
 
   
 
 Speaking of proliferate, Contagion Engine does it twice. I don't want to be crazy and play more than one copy, but a few copies of Treasure Mage could make us find it with some level of consistency. Imagine having a Contagion Engine on the 'field alongside a pair of Lux Cannons. Yeah, it seems like a lot of fun. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab130_3cards3.jpg) 
+![](https://i.ormos.uk/53/c4/53c45b79add254733881ff52e7ad610fdba22a5af01dd78d232ce1980ac4d33b.jpg)
 
   
 
@@ -168,7 +168,7 @@ Semblance Anvil has been screaming for me to play with it and I've obliged a few
 
 Now I need some win conditions. Precursor Golem and Myr Battlesphere are the first two that come to mind. Both creatures "wear scarves" (they can't be targeted by Go for the Throat) and put very fast clocks on our opponent. Treasure Mage and Trinket Mage also seem like great fits for this type of strategy. The card advantage is always welcome and I'd like to have access as needed to cards like Spine of Ish Sah, Contagion Engine, Myr Battlesphere, Voltaic Key, Elixir of Immortality, Brittle Effigy, and Everflowing Chalice. 
 
-![](http://media.wizards.com/images/magic/daily/boab/boab130_scarves.jpg) 
+![](https://i.ormos.uk/c9/15/c915b94b41c3a90fad43518b137fc977a1b0ae8cdf5d844eed7fd20705d2db3b.jpg)
 
   
 
@@ -231,10 +231,10 @@ Here's the final sixty.
 
 I played a few games with the deck to see how it did against some of the most threatening decks in Standard:
 
-![](http://media.wizards.com/images/magic/daily/boab/boab130_match1header.jpg) 
+![](https://i.ormos.uk/dd/1d/dd1d90cf54208e4d2cfe5872282a8f9b7d15226c9e0eae860a00104a0458343c.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab130_crusader.jpg)
+ ![](https://i.ormos.uk/0e/ee/0eeef048d4715a525930d8d2135651d5c62132d483269f2cdfa0255df8c9c917.jpg)
 
 I won the roll and kept Island, Island, Everflowing Chalice, Semblance Anvil, Myr Battlesphere, Treasure Mage, Lux Cannon. I played my land and passed the turn. My opponent played an Evolving Wilds and passed the turn back. I drew another Treasure Mage, cast Everflowing Chalice for one, and passed the turn. My opponent cast a Plated Geopede and passed the turn. I drew a Mountain, played it, cast Semblance Anvil, exiled Myr Battlesphere, cast Treasure Mage, and searched my library for Spine of Ish Sah. 
 
@@ -248,10 +248,10 @@ I activated my Contagion Engine on the end step and destroyed a land with my Lux
 
   
 
-![](http://media.wizards.com/images/magic/daily/boab/boab130_match2header.jpg) 
+![](https://i.ormos.uk/64/89/6489dc56095d7827a71f1551a2dbc74820f9de3a71224b74c0ee265a7bdb3d8f.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab130_guide.jpg)
+ ![](https://i.ormos.uk/cf/ac/cfacaa37e615d340b8f49677acd2cff9b6a1cd146a8fddafc8585b406cfac22b.jpg)
 
 I kept Island, Mountain, Pyroclasm, Sphere of the Suns, Semblance Anvil, Lux Cannon, Contagion Clasp on the draw. My opponent cast a Mox Opal, an Ornithopter, and a Memnite, played a Mountain, tapped Mox Opal, sacrificed it to cast Kuldotha Rebirth, cast a Signal Pest, and passed the turn. I drew a Throne of Geth, played my land, and passed the turn. My opponent played another Mountain and attacked for 9 before passing the turn. I drew a Treasure Mage, played my land, cast Pyroclasm, and passed the turn back. My opponent cast a Goblin Guide and attacked me, I revealed a Mountain. I played my land, cast Treasure Mage, searched my library for Contagion Engine, and passed the turn. 
 
@@ -261,10 +261,10 @@ My opponent attacked with Goblin Guide and I revealed Precursor Golem, I blocked
 
   
 
-![](http://media.wizards.com/images/magic/daily/boab/boab130_match3header.jpg) 
+![](https://i.ormos.uk/41/67/41677785f4ac08187066d0c15aa2390dae9250671d8afb68f7dff83a784f7cc6.jpg)
 
   
- ![](http://media.wizards.com/images/magic/daily/boab/boab130_hawk.jpg)
+ ![](https://i.ormos.uk/cb/08/cb0821222828ff553da4a0e7b5d2ab97888777c98091fd5dcbee2be3f5a5fd93.jpg)
 
 I won the roll and kept Island, Island, Mountain, Everflowing Chalice, Trinket Mage, Lux Cannon, Tumble Magnet. I played my land and passed the turn. My opponent played a Celestial Colonnade and passed back. I drew a Treasure Mage, cast Everflowing Chalice for one, and passed the turn back. My opponent cast a Stoneforge Mystic, found a Sword of Feast and Famine, and passed the turn back. I drew another Lux Cannon, cast Tumble Magnet, and passed the turn back. My opponent played another land, cast Squadron Hawk, attacked for 1, and passed the turn back. I drew a Pyroclasm, and attempted to cast a Lux Cannon. My opponent had the Spell Pierce. My opponent attacked for two and tapped out for Jace, the Mind Sculptor. Jace brainstormed and my opponent passed the turn. I drew a Throne of Geth, cast Lux Cannon, and passed the turn. My opponent brainstormed again, played a land, attacked for 2, and cast one more Squadron Hawk. I charged my Lux Cannon on the end step. I drew a Contagion Engine, and attempted to cast Trinket Mage, my opponent had the Mana Leak. My opponent brainstormed again, attacked me for 3, and passed the turn. 
 
@@ -272,7 +272,7 @@ I charged the Lux Cannon again. I drew an Island, played my land, and cast Pyroc
 
 Jace, the Mind Sculptor did some stuff and things were looking pretty bad. Eventually, I was able to Lux Cannon the Jace away, but my opponent had another copy in hand and I was back under immense pressure. Eventually, I ran out of counters on my Tumble Magnet and I died to a bird with a Sword in its mouth. 
 
-![](http://media.wizards.com/images/magic/daily/boab/2_1Footer.jpg) 
+![](https://i.ormos.uk/f7/15/f7152b74f797b5092d20902b14fcc72a22e7f573674544cbb470cea51b0239d5.jpg)
 
   
 

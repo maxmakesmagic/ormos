@@ -68,7 +68,7 @@ I'm a Game Designer in Magic R&D. I primarily work on Magic Online creating set 
 
 [Gilder Bairn](https://web.archive.org/web/20150919000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilder+Bairn). It reminds me a lot of my son.
 
-![](http://media.wizards.com/2015/events/cc15/SchusterSon.jpg)
+![](https://i.ormos.uk/7f/4b/7f4b61a402c4eace38609343ed895723122dff5fd409ce5fbdb16ae8bd0a8084.jpg)
 
 **If you had a keyword mechanic, what would it be?**
 

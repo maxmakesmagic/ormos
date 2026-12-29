@@ -87,7 +87,7 @@ But Smith told his teammates he wanted them to play without him. Jesus Buenrostr
 
 They didn’t quite make it to the Top 4, but it was still an enormously successful weekend for a last-minute team playing for something more than just themselves.
 
-![](http://media.wizards.com/2018/events/gpden18/GP_DEN18_undefeated2.jpg)
+![](https://i.ormos.uk/b6/83/b683148b843a3a19703ec82e3a9ed16487303808c1c66971d1d0d2c5a44dd0da.jpg)
 
 # Amaz Keeps It Going
 
@@ -117,7 +117,7 @@ But fortune was with him – Stark couldn’t kill it, instead choosing to add t
 
 Unfortunately for the Hall of Famer, removal doesn’t mean much against three Mystics and the accompanying army of Birds. A few spells later and the air force was enough to send Baugh and his team on to the Top 4.
 
-![](http://media.wizards.com/2018/events/gpden18/GP_DEN18_BaughTeam.JPG)
+![](https://i.ormos.uk/81/23/81232aa104e2ef4b1538475655f874c2728fd229fa653f6605c06584158e4926.jpg)
 
 # A Winning Mood
 
@@ -127,4 +127,4 @@ But they persevered – no doubt on the back of Dobbin’s undefeated weekend en
 
 But this time, they had their teammate’s back. Baugh knocked off Ayers and that sent things over to Tenjum and Rolf for the trophy. A sideboarded [Drowned Secrets](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drowned+Secrets) looked like it had Rolf on the winning track – Tenjum was down to eight cards in library – but an absolutely devastating reversal came thanks to [Moodmark Painter](https://web.archive.org/web/20181015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moodmark+Painter), which used that stocked graveyard to create a massive attack that was enough to end the game and the match, making Dobbin, Baugh and Tenjum the winners of Grand Prix Denver.
 
-![](http://media.wizards.com/2018/events/gpden18/GP_DEN18_TrophyShot.JPG)
+![](https://i.ormos.uk/e0/f7/e0f7692780446130fc37a84c8317413993b8217091ff43062e05b10758051a97.jpg)

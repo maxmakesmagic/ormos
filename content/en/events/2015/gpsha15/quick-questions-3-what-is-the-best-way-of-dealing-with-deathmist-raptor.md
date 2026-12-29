@@ -54,22 +54,22 @@ render_recovery: []
 ---
 # What is the best way of dealing with Deathmist Raptor?
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_QQ-ShotaYasooka.jpg)  
+![](https://i.ormos.uk/be/73/be73411f0c32093c605df8d56354af1d8d520bf825482a95b8cb7da302428424.jpg)\
 **Pro Tour *Dragons of Tarkir* finalist, Shouta Yasooka:** [Perilous Vault](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Vault), it's a colorless way to handle them.
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_QQYuuyaTakahashi.jpg)  
+![](https://i.ormos.uk/ab/58/ab585e53f6d05a1db9a79e261d12a42b4e0cf62cb2c3b8e72277d950a2c582fc.jpg)\
 **Three-time Grand Prix Champion Yuuta Takahashi:** [Anafenza, the Foremost](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anafenza%2C+the+Foremost) and [Abzan Charm](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm).
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_QQTeruyaKakumae.jpg)  
+![](https://i.ormos.uk/7b/4a/7b4acd69fd833431d627169613400dde0e37e2eef2f7f5f7d36c5ee33919f50a.jpg)\
 **Two-time Grand Prix Champion, Teruya Kakumae:** My plan against them is [Hornet Nest](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Nest).
 
 * * *
 
-![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_QQShuheiNakamura.jpg)  
+![](https://i.ormos.uk/14/bc/14bc2bf3440b2e96d3d73f561165b92ba33dc897da237cf6481d0c4ae9aec232.jpg)\
 **Hall of Famer, Shuhei Nakamura:** [Ashiok, Nightmare Weaver](https://web.archive.org/web/20150517000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashiok%2C+Nightmare+Weaver).
 
 * * *

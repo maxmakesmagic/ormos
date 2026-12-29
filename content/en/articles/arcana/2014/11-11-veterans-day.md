@@ -73,7 +73,7 @@ Color: White creature
  Focus: The veteran soldier  
  Mood: A career soldier who's at his best in battle.
 
-![](http://media.wizards.com/2014/images/daily/cardart_benalishveteran.jpg)
+![](https://i.ormos.uk/2f/86/2f86c0cb74a9dc59e72952a47df00de611a686ab7257be9d0eacd17fe6307b74.jpg)
 
 [Benalish Veteran](https://web.archive.org/web/20141111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Benalish+Veteran) | Art by [Steven Belledin](https://web.archive.org/web/20141111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Steven%20Belledin%22%5D)
 
@@ -85,7 +85,7 @@ Color: White creature
  Focus: The veteran soldier (other soldiers can be out-of-frame or in the background)  
  Mood: "Hurry, press the attack! You, head for their mages! I'll cover you!"
 
-![](http://media.wizards.com/2014/images/daily/cardart_infantryveteren_ddn.jpg)
+![](https://i.ormos.uk/29/f0/29f0788dfffe4362341b7a15b5686731cda8c3a46f1b65c7e86a5c16226cb695.jpg)
 
 [Infantry Veteran](https://web.archive.org/web/20141111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infantry+Veteran) | Art by [Zoltan Boros](https://web.archive.org/web/20141111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Zoltan%20Boros%22%5D)
 
@@ -97,7 +97,7 @@ Color: Red/White creature (Boros guild)
  Focus: The minotaur soldier  
  Mood: The physique of a heavyweight prize fighter, and the sword skills of a military champion
 
-![](http://media.wizards.com/2014/images/daily/cardart_orduunveteran.jpg)
+![](https://i.ormos.uk/89/fd/89fd627ab3071cd8de47fa6b3e556fbf0370bcd476cda6889324f6a0f4e5c96f.jpg)
 
 [Ordruun Veteran](https://web.archive.org/web/20141111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordruun+Veteran) | Art by [Greg Staples](https://web.archive.org/web/20141111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Greg%20Staples%22%5D)
 
@@ -109,6 +109,6 @@ Color: White Creature
  Focus: The merfolk warrior  
  Mood: Tough, aloof, strong
 
-![](http://media.wizards.com/2014/images/daily/cardart_veteranofthedepths.jpg)
+![](https://i.ormos.uk/28/2a/282a16857d12196fd2cb7c10702fe765ab8d130f9d0ec8b73922cca4f0ff4131.jpg)
 
 [Veteran of the Depths](https://web.archive.org/web/20141111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+of+the+Depths) | Art by [Daren Bader](https://web.archive.org/web/20141111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Daren%20Bader%22%5D)

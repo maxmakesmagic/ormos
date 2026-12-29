@@ -81,7 +81,7 @@ Pro Tour *Born of the Gods* showcases a Modern format that was radically changed
 
 The most scary decks in Modern are also among the fastest. Zoo shares that part of the metagame spectrum with the more combo-oriented Aggro decks. Infect threatens to kill on turn two, but can be stopped by removal spells. Affinity loses creatures, equipment, and mana sources alike to artifact removal. Hexproof Auras aims to circumvent targeted removal altogether, but is weak to global enchantment removal effects.
 
-![](http://media.wizards.com/images/magic/daily/events/2014/ptbng14/combos.png)
+![](https://i.ormos.uk/99/df/99dffde271d8d859ae58a77b198c7665412e5d2e9be854c8b3344b05389cf4fd.png)
 
 *Modern offers a diversity of dangerous threats. How do you best tackle these threats with a fifteen card sideboard?*
 

@@ -134,7 +134,7 @@ In the flickering torchlight, I could make out a large Orzhov symbol on the floo
 
 At that moment, two robed priests walked into the torchlight like silent phantoms. One set candles before the cleric and lit them with long matchsticks. The other priest set several bowls before the cleric that contained something heavy. I could tell because of the dull thud it made on the stone tiles. Then the priests left as silently as they came.
 
-![](http://media.wizards.com/images/magic/daily/ur/ur240_cleric.jpg)  
+![](https://i.ormos.uk/95/3f/953fe491e18aa121373a778200b0f58f5c45de357735b37004bdfe7bb2b5092d.jpg)
 
 From the folds of his robe, the cleric produced a glass tube capped at either end that hung on a gold chain. Within the tube swirled a turbulent, white smoke that seemed somehow alive.
 
@@ -172,7 +172,7 @@ The cleric's body shriveled and desiccated before my eyes as a thick white vapor
 
 She held out her hand, her pale fingers closing around the ebony haft of the great scythe precisely as the last wisps of black smoke formed the handle.
 
-[![](http://media.wizards.com/images/magic/daily/ur/ur240_angel_2.jpg)](https://web.archive.org/web/20130327000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1198)  
+[![](https://i.ormos.uk/a7/21/a721caf62bc05e0d162b2f6bf92ec705a3be8df1a267bc9279a5cff325f6429a.jpg)](https://web.archive.org/web/20130327000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1198)
 
 The angel flexed the fingers of her free hand as if to test their efficacy, then looked at her shining armor and surroundings. I was frozen. I didn't want to move, lest I incurred her wrath, but neither did I want to stay.
 

@@ -76,7 +76,7 @@ render_recovery: []
 
 # HUATLI
 
-![Art by Yeong-Hao Han](https://media.wizards.com/2018/images/daily/c4rd4r7_RIX_RSbysOu8Tr.jpg)
+![Art by Yeong-Hao Han](https://i.ormos.uk/c7/75/c77555dc260b7b5e2246b32ec32fa8d0b573b41599d84460af42e4c6c656f7ae.jpg)
 
 Art by [Yeong-Hao Han](https://web.archive.org/web/20180208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Yeong-Hao+Han%22%5d)
 
@@ -122,7 +122,7 @@ Tishana waved her hand, and Huatli heard a *thud* followed by a pained groan fro
 
 A shadow appeared at the door, silhouetted by the sinking sun.
 
-![Elenda, the Dusk Rose](https://media.wizards.com/2018/images/daily/cardart_RIX_Elenda-the-Dusk-Rose.jpg)
+![Elenda, the Dusk Rose](https://i.ormos.uk/a0/64/a064e2835e33b69d4d90d0e8ffa45c30265a0728860b127e2b665611be7456b0.jpg)
 
 [Elenda, the Dusk Rose](https://web.archive.org/web/20180208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elenda%2C+the+Dusk+Rose) | Art by [Chris Rahn](https://web.archive.org/web/20180208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Chris+Rahn%22%5d)
 
@@ -156,7 +156,7 @@ Shaking with rage, Vona gathered herself before asking, "Why? Why have you betra
 
 "Finding true immortality was never our purpose, my child. You have forgotten what we were. What we are. Why I returned to Torrezon to give the gift so long ago. Our order was meant to *guard* the Immortal Sun, not to use it. This dark power that we took into ourselves, the horrors that we wrought—all of it was meant to give us the strength to find the Immortal Sun and *protect* it from the likes of Pedron the Wicked and those who would use its power for their own selfish ends. Our humility and deference to forces greater than ourselves light the path of our salvation, not the Immortal Sun. When I finally found this place, I knew beyond doubt that I should not disturb it. The Immortal Sun was far safer here than it had ever been in Torrezon. I finally knew the purpose of my sacrifice: to use my power to stand sentinel here. And so I sealed myself away, waiting for others of our order to find this place so that I might show them the way . . . so that I might finally be free."
 
-![Temple of Aclazotz](https://media.wizards.com/2018/images/daily/cardart_XLN_Temple-of-Aclazotz.jpg)
+![Temple of Aclazotz](https://i.ormos.uk/f8/e1/f8e11cdaf06f344aa2985af493c20ca71f00a930dc6e52475b5b00b2019137b6.jpg)
 
 [Temple of Aclazotz](https://web.archive.org/web/20180208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Aclazotz) | Art by [Daarken](https://web.archive.org/web/20180208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Daarken%22%5d)
 
@@ -226,7 +226,7 @@ Pachatupa looked incredibly small from Huatli's vantage point.
 
 The journey home had taken a delightfully short time thanks to the length of her new mount's stride, and though she was worried about dismounting from such a great height, Huatli was happy to arrive with proof of Orazca's awakening in the form of the elder dinosaur.
 
-![Zacama, Primal Calamity](https://media.wizards.com/2018/images/daily/cardart_RIX_Zacama-Primal-Calamity.jpg)
+![Zacama, Primal Calamity](https://i.ormos.uk/f9/a6/f9a6fca3ce898cebdb7f69f53552e263d0786d0064e9c0ea8dc0a1fa7e613a1b.jpg)
 
 [Zacama, Primal Calamity](https://web.archive.org/web/20180208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zacama%2C+Primal+Calamity) | Art by [Jaime Jones](https://web.archive.org/web/20180208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jaime+Jones%22%5d)
 
@@ -246,7 +246,7 @@ Emperor Apatzec nodded and began walking back up the stairs of the temple, his n
 
 Inti was standing with his mother and father, and all of them were looking at Huatli with more elation than she had ever seen on a person's face.
 
-![Forerunner of the Empire](https://media.wizards.com/2018/images/daily/cardart_RIX_Forerunner-of-the-Empire.jpg)
+![Forerunner of the Empire](https://i.ormos.uk/ba/36/ba363502c70b31ff03886a3e6138992c54db626a00cb72558dfd6775e795601d.jpg)
 
 [Forerunner of the Empire](https://web.archive.org/web/20180208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forerunner+of+the+Empire) | Art by [Dan Scott](https://web.archive.org/web/20180208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Dan+Scott%22%5d)
 
@@ -296,7 +296,7 @@ Huatli swallowed. Nodded. She'd had a feeling that would be his response.
 
 The emperor was shaking his head. "We are weeks away from invading Fort Adanto in the south. I need the message of tomorrow to be one of inspiration and *conquest*. Orazca is *ours*, and if our people see the dinosaur you arrived on and hear a story about working *alongside* the River Heralds, I won't have the support I need for our military campaign."
 
-![Ashes of the Abhorrent](https://media.wizards.com/2018/images/daily/cardart_XLN_Ashes-of-the-Abhorrent.jpg)
+![Ashes of the Abhorrent](https://i.ormos.uk/fb/ac/fbaca10747302b0e727f523eca9be7b3451dfcfd7dccb8a21beed1754525673d.jpg)
 
 [Ashes of the Abhorrent](https://web.archive.org/web/20180208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashes+of+the+Abhorrent) | Art by [Daarken](https://web.archive.org/web/20180208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Daarken%22%5d)
 
@@ -326,7 +326,7 @@ Huatli was furious. She did not bother to hide the disgust on her face. "It is t
 
 Huatli looked at the helm of the warrior-poet and fumed. She turned and exited down the stairs.
 
-![Ixalli's Diviner](https://media.wizards.com/2018/images/daily/cardart_XLN_Ixallis-Diviner.jpg)
+![Ixalli's Diviner](https://i.ormos.uk/af/aa/afaa4e7d7038746aa3f928acb0fd1872920703206a713725f9cea2230ade798b.jpg)
 
 [Ixalli's Diviner](https://web.archive.org/web/20180208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ixalli%27s+Diviner) | Art by [Lucas Graciano](https://web.archive.org/web/20180208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Lucas+Graciano%22%5d)
 

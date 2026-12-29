@@ -103,7 +103,7 @@ render_recovery: []
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpqc15/t8_magalhaes.jpg)Name:** Edgar Magalhaes
+**![](https://i.ormos.uk/c0/63/c063f1907a4b818c68f11d0a93bf085f4ecd22dbbf37127e0c137fdd2dbe62eb.jpg)Name:** Edgar Magalhaes
 
 **Age:** 21
 
@@ -235,7 +235,7 @@ render_recovery: []
 
 * * *
 
-**![](http://media.wizards.com/2015/events/gpqc15/t8_beland.jpg)**
+**![](https://i.ormos.uk/2e/d8/2ed873501d90314a9ba8d8899777f415dd471c3f2c6bc3eefb1b4f9f226db253.jpg)**
 
 **Name:** Nicolas Béland
 

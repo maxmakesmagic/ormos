@@ -65,7 +65,7 @@ The demise of control has been greatly exaggerated. Though it's not going to be 
 
 Though this is a great plan against most midrange decks, it's the worst against a big Blue-Black Control deck. Nelson admitted that his deck is gas against just about everything in the format, except for a giant control-y beast like Floch's.
 
-![](http://media.wizards.com/2014/events/ptktk/r13_floch_nelson.jpg)
+![](https://i.ormos.uk/63/6c/636ced80103de4e6425e988cd44cebc3122967da820502c517741dcbd2a06403.jpg)
 
 *5th-ranked Ivan Floch and Brad Nelson's match-up represent the classic clash of control against aggro.* 
 
@@ -83,7 +83,7 @@ The first game, Nelson would have to pressure hard. His sideboard transformation
 
 Nelson had been keeping the pressure on, and still had some presence on the board, but the end was nigh. When Brad had one card left in his hand, during his attack step, Floch cast a [Dig Through Time](https://web.archive.org/web/20141012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dig+Through+Time) and found a [Drown in Sorrow](https://web.archive.org/web/20141012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drown+in+Sorrow) and a [Hero's Downfall](https://web.archive.org/web/20141012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall). Two more right answers to the threats Nelson was presenting. 
 
-![](http://media.wizards.com/2014/events/ptktk/r13_floch.jpg)
+![](https://i.ormos.uk/f3/f1/f3f12d675193b30ea8e13310e45657d55f107c574157e015cabd7aadd58db46c.jpg)
 
 *When you have the answers, you can sit comfortably behind your blue and black lands.* 
 
@@ -115,7 +115,7 @@ When Nelson got the turn back, untapped, cast a [Monastery Swiftspear](https://w
 
 Nelson cast [Titan's Strength](https://web.archive.org/web/20141012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titan%27s+Strength) that was countered, but he did resolve a [Stoke the Flames](https://web.archive.org/web/20141012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames), both saving the Swiftspear, and taking Floch down to 12. It cost some cards, but it was a net win. This was how Nelson would have to fight the rest of the game—whenever Floch tapped down, throw all the instant-speed removal at him that you can. 
 
-![](http://media.wizards.com/2014/events/ptktk/r13_nelson.jpg)
+![](https://i.ormos.uk/b5/3e/b53e9d4ec41eebfb8fd24fc9ae868b09d07df1a6b9daf0acafa6d2bf53b92cee.jpg)
 
 *One of Nelson's strengths as a former Player of the Year: knowing how to play through a wall of reactive spells.* 
 

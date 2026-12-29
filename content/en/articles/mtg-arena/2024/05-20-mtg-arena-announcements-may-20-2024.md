@@ -80,7 +80,7 @@ There's also the Enemy Fetch Lands Anthology that will be added to your collecti
 
 $49.99 USD
 
-![Sorin of House Markov preorder sleeve](https://media.wizards.com/2024/images/daily/preorder_mh3_sleeve_sorin_packbundle_qkfjtzpyfn3r.webp)
+![Sorin of House Markov preorder sleeve](https://i.ormos.uk/d7/12/d7126e53f066474b3a5929662c4b9a9f7e9ddd27569efbf0c3947864fcd54231.webp)
 
 Sorin Sleeve 
 
@@ -101,11 +101,11 @@ Sorin Sleeve
 
 $24.99 USD
 
-![Tamiyo, Seasoned Scholar preorder sleeve](https://media.wizards.com/2024/images/daily/preorder_mh3_sleeve_tamiyo_playbundle_q5wgrsozidff.webp)
+![Tamiyo, Seasoned Scholar preorder sleeve](https://i.ormos.uk/61/35/6135db21b7ba57124d0561c4a1c3eea58c05bd15f2ec09274d0ac4b99074d6db.webp)
 
 Tamiyo Sleeve 
 
-![Oozewagg companion](https://media.wizards.com/2024/images/daily/companion_mh3_oozewagg_vk8r0aceguji.webp) 
+![Oozewagg companion](https://i.ormos.uk/f6/e1/f6e1d9f3ee9d72245add3ee40a6c18bcba8ce2dfe940b43cad5ce0942eba2f67.webp)
 
 ***Available at purchase**:* 
 
@@ -140,13 +140,13 @@ Tamiyo Sleeve
 
 ## Arena Open This Weekend, May 25–26
 
-![Ornery Tumblewagg card art](https://media.wizards.com/2024/images/daily/hero_event_arena_open_otj_may_25.webp) 
+![Ornery Tumblewagg card art](https://i.ormos.uk/64/a6/64a6a7e5b396dd2df28f09378efd2a338070cea21a4fd30006a1b52186561b68.webp)
 
 This is your second opportunity to show your skills with the latest set, *Outlaws of Thunder Junction*, in a tournament with serious prizes. The latest set has been out for a bit now, so [you've seen the cards](https://web.archive.org/web/20240520000000/https://magic.wizards.com/en/products/outlaws-of-thunder-junction/card-image-gallery), and you're familiar with the [mechanics like plot](/en/articles/feature/2024/03-26-outlaws-of-thunder-junction-mechanics). Are you ready to take it all the way for $2,000 and an invitation to the June Qualifier Weekend in [Arena Open: *Outlaws of Thunder Junction*](/en/articles/mtg-arena/2024/05-13-arena-open-outlaws-of-thunder-junction-may-2526)?
 
 Compete in Sealed and Draft matches over two days this weekend—and pick up this sweet Fblthp avatar just for entering!
 
-![Fblthp, Lost on the Range avatar](https://media.wizards.com/2024/images/daily/avatar_fblthp_lost_range.webp)
+![Fblthp, Lost on the Range avatar](https://i.ormos.uk/7c/e9/7ce97b88e46bb4e3a4d78253aee8ec5e561fb51804053e38fcf009f69a26dbc5.webp)
 
 Avatar: Fblthp, Lost on the Range
 
@@ -154,7 +154,7 @@ Avatar: Fblthp, Lost on the Range
 
 ## Keep Going in the WPN Draft Promo!
 
-[![](https://media.wizards.com/2024/images/daily/otj_wpn_arena_cross_promo_social_1920x1080_en_yemgw38xg3h1.webp)](https://web.archive.org/web/20240520000000/https://magic.wizards.com/news/announcements/draft-at-a-wpn-store-in-may-get-rewarded-in-june-on-mtg-arena) 
+[![](https://i.ormos.uk/b3/27/b3274bfb0bc2e4fbf3c85dfd45691a49c462194027d2d2ac95bccf1486d70921.webp)](https://web.archive.org/web/20240520000000/https://magic.wizards.com/news/announcements/draft-at-a-wpn-store-in-may-get-rewarded-in-june-on-mtg-arena)
 
 May is flying by, and we hope you've had fun playing in a Draft event or two at your local WPN store. If you haven't yet, you still have time to squeeze in some matches and claim some cool *MTG Arena* promos! These only last until June 2, so check out [how to earn promos before the end of the month](https://web.archive.org/web/20240520000000/https://magic.wizards.com/news/announcements/draft-at-a-wpn-store-in-may-get-rewarded-in-june-on-mtg-arena).
 
@@ -243,9 +243,9 @@ The May 2024 Ranked Season begins April 30 at 12:05 p.m. PT (UTC-07:00) and ends
 *   Diamond Reward: 4 *Outlaws of Thunder Junction* packs + 1,000 gold + Beastbond Outcaster card style + Stoic Sphinx card style
 *   Mythic Reward: 5 *Outlaws of Thunder Junction* packs + 1,000 gold + Beastbond Outcaster card style + Stoic Sphinx card style
 
-![Beastbond Outcaster card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_beastbond_outcaster.webp) 
+![Beastbond Outcaster card style](https://i.ormos.uk/c2/e4/c2e42e441a8b5f498d3985a236952385bf769ede729cf19f2b558b05f3a45940.webp)
 
-![Stoic Sphinx card style](https://media.wizards.com/2024/images/daily/cardstyle_otj_stoic_sphinx.webp) 
+![Stoic Sphinx card style](https://i.ormos.uk/fc/c9/fcc97f9ca6b579f93ad4c667d6ed0a4bc061db21a0fc900be952565eec3febc8.webp)
 
 * * *
 

@@ -80,7 +80,7 @@ render_recovery: []
 
 "None taken," said Dina, her eyes trained on the notes left by Professor Tivash: *Despite being a Quandrix hopeful, Maraff shows an uncommon affinity for summoning. Pity that his poor attitude makes him prone to mistakes.* She looked up at the sound of Maraff's empty cup clinking on the saucer and reached over to her teapot, warming on the waning embers of the fire. Normally, fires wouldn't have been possible in the Sedgemoor bayou due to the dampness, but Professor Willowdusk had enchanted this space to be an ersatz office for Dina's tutor duties. It suited Dina. She preferred the buzz and bubble of the bayou to a stodgy lecture hall in Widdershins.
 
-![Dina, Soul Steeper](https://media.wizards.com/2021/images/daily/c4rd4r7_Jsdy27dsdD.jpg)
+![Dina, Soul Steeper](https://i.ormos.uk/21/e7/21e786042287c9ba54d799629bc8e31809efbabde5120133117b9ebe942e9e0c.jpg)
 
 Dina, Soul Steeper | Art by: [Chris Rahn](https://web.archive.org/web/20210409000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Chris%20Rahn%22%5D)
 
@@ -200,7 +200,7 @@ These words prefaced an incantation meant to bridge the transition between livin
 
 One by one, Dina read off spell components, pulling the corresponding ingredient from the circle and placing it into a bowl. Some, like luna moss, had been easy enough to obtain in the bayou. Others, such as a knuckle bone from a woolly sloar, required Dina to access the personal laboratories of Witherbloom's professors. This wasn't difficult, especially with Lisette and Valentin so wrapped up in their own projects. They never noticed their ingredients being skimmed away. A pinch of this, a slice of that.
 
-![](https://media.wizards.com/2021/images/daily/c4rd4r7_Usyd26D6s5.jpg)
+![](https://i.ormos.uk/a2/96/a29686dc027edba3b16efd5b0092970898d540e9af38cec519ed4b21ae391698.jpg)
 
 Art by: [Randy Vargas](https://web.archive.org/web/20210409000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Randy%20Vargas%22%5D)
 
@@ -556,7 +556,7 @@ Valentin sighed. "Disappointed? In truth, I'm very unsurprised. None of you stud
 
 "Hmph," he grunted. "Above all else, Strixhaven is a place for new beginnings. Often that comes in the form of second chances. None of us are faultless, Miss Dina." He paused and clacked his fingers together. "And I am among the last who deserves to chastise others for their missteps."
 
-![](https://media.wizards.com/2021/images/daily/c4rd4r7_shDYdns82D.jpg)
+![](https://i.ormos.uk/2e/54/2e54d07aace9d0da4789d3f54a7aac868ffafe4f11ef67ba9a25de8ad81ddc9f.jpg)
 
 Art by: [Andrey Kuzinskiy](https://web.archive.org/web/20210409000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Andrey%20Kuzinskiy%22%5D)
 

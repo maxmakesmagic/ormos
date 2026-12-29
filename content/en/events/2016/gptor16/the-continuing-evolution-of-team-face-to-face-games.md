@@ -56,7 +56,7 @@ Team Face-to-Face Games began as a confluence of Canadian talents, but has grown
 
 When I caught up with Sigrist, he had just closed out a 7-0 start with a pair of losses to the mirror match. Face-to-Face's White-Green Tokens deck is everywhere this weekend. “I sit down, I'm playing the mirror. Look to my right, tokens mirror. Look to my left, tokens mirror.” When I suggest that this is the price of his team's Constructed success, Sigrist exclaims with mock frustration “Can we just name us Team of the Year already?” Of course, most of his teammates had left in search of dinner, so photo opportunities were somewhat limited. Sigrist conscripted Alex Hayne, and they posed with an absent Steve Rubin. “This is actually great,” said Sigrist, “because this is the Team GP team. We were WTD – Who's That Dude? – but I guess everyone knows who Steve Rubin is now.”
 
-![](http://media.wizards.com/2016/events/gptor16/gptor16_teamf2f.jpg)  
+![](https://i.ormos.uk/5c/bb/5cbbead0b14152da9ba12e9dd0070b12982e178b7c98d78b004a23b5b195acec.jpg)\
 *Mike Sigrist, Alexander Hayne, and Steve Rubin (absent)*
 
 I get things started with a roster run-down. Sigrist ticks names off on his fingers. “Well there's me, Steve Rubin, Jon Stern,” then he interrupts himself. “We gotta get Jon qualified again. He's not Q'd for the next PT, and he might be the most important member of the team. He's the glue. Total Team Dad, handles all the logistics, keeps everyone on task, heads up our team meetings.” That all rings true to me. Stern is a pragmatist, even-tempered, and a guy who seems to get along with everyone, with a lack of ego that is invaluable in a team setting.

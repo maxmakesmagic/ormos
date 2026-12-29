@@ -92,7 +92,7 @@ render_recovery: []
 
 This weekend, March 11–13, tune in to the [Neon Dynasty Championship](https://magic.gg/events/neon-dynasty-championship) where over 230 amazing players will face off in Alchemy and Historic formats for $450,000 in prizes and six invitations to *Magic* World Championship XXVIII later this year.
 
-![Alchemy: Kamigawa art showing a tech-modified person kneeling and firing an array of blue light shards](https://media.wizards.com/2022/images/daily/97mcfw4m8jh.jpg)
+![Alchemy: Kamigawa art showing a tech-modified person kneeling and firing an array of blue light shards](https://i.ormos.uk/1a/d8/1ad839d8214e02330e34cbb0ea2e806a57dc8d91b2a296bbe1a6c8345baf4678.jpg)
 
 Plus, for a sneak peek of what's next for these formats, we'll be previewing cards for the upcoming *Alchemy: Kamigawa* set during the Top 8 broadcast on Sunday, March 13. Check out the [Neon Dynasty Championship Viewers' Guide](https://magic.gg/news/neon-dynasty-championship-viewers-guide) for more info on where and when to watch!
 
@@ -108,7 +108,7 @@ Master the ways of the samurai in [The Unbroken Blade event](https://web.archive
 
 Prizes include twelve showcase Samurai card styles from *Kamigawa: Neon Dynasty*, such as this one:
 
-![Showcase Samurai card style](https://media.wizards.com/2022/images/daily/feghv895vvq1.png)
+![Showcase Samurai card style](https://i.ormos.uk/17/5f/175f28d6f09eab3d573596d3d1b4028af4a638df3c4f6877bb94667c998d2d4a.png)
 
 # Out of the Shadows, March 25–April 1
 
@@ -116,7 +116,7 @@ After The Unbroken Blade ends, shift into the [Out of the Shadows event](/en/art
 
 Prizes include twelve showcase Ninja card styles from *Kamigawa: Neon Dynasty*, like this one:
 
-![Showcase Ninja card style](https://media.wizards.com/2022/images/daily/5zekwj9nr6h.png)
+![Showcase Ninja card style](https://i.ormos.uk/ca/de/cade7489bbfa55dc61a6128a1decfdd3cabbb5b510a49bb8d1063e8df68de22b.png)
 
 # Event Schedule
 
@@ -153,7 +153,7 @@ Prizes include twelve showcase Ninja card styles from *Kamigawa: Neon Dynasty*, 
 *   March 25–28: Alchemy Metagame Challenge
     *   Format: Traditional Alchemy (Best-of-Three)
     *   All players who enter get the Neon Ogre Mask sleeve!
-        ![Neon Ogre Mask sleeve](https://media.wizards.com/2022/images/daily/79rcsx6gxuh.png)
+        ![Neon Ogre Mask sleeve](https://i.ormos.uk/ff/90/ff90720667df8e750d4d5c4120a92086639d8c2bda94f506d029b2c95959a67c.png)
 *   April 1–8: Dominaria Premier Draft
 
 ## March 2022 Ranked Season

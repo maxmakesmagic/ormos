@@ -106,7 +106,7 @@ render_recovery: []
 
 # Stained-Glass Showcase Card Style Rewards
 
-![Squee, Dubious Monarch stained-glass card style](https://media.wizards.com/2022/images/daily/a5x2n735h67.png)![Vohar, Vodalian Desecrator stained-glass card style](https://media.wizards.com/2022/images/daily/pbr2mc6txs8.png)![Zur, Eternal Schemer](https://media.wizards.com/2022/images/daily/w5ek8z5zghp.png)
+![Squee, Dubious Monarch stained-glass card style](https://i.ormos.uk/0e/86/0e8663e2e27b969560f91b0628e92a57addb73649f3b849cbc193766c40a588a.png)![Vohar, Vodalian Desecrator stained-glass card style](https://i.ormos.uk/c2/03/c2038d5def567ffddc999fe2086e0c1c263bc228208420060b1a06ad4150dcba.png)![Zur, Eternal Schemer](https://media.wizards.com/2022/images/daily/w5ek8z5zghp.png)
 
 The following showcase card styles can be earned in this event. Each is equally likely, and you will always receive styles you don't own yet until you collect them all:
 

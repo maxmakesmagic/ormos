@@ -84,7 +84,7 @@ Think about that for a moment. There have been millions and millions and million
 
 An astonishing *five* players have this double on their career highlight reels. And one of the five has gone even further, and has a hat-trick of final tables since the start of last season. He is Hong Kong's finest, Lee Shi Tian, and it's no coincidence that he finds himself at the forefront of the Player of the Year race. Joining him in the recent 'Double Top' club are Jacob Wilson (*Fate Reforged*, *Born of the Gods*), Shaun McLaren (*Khans of Tarkir*, *Born of the Gods*), Yuuki Ichikawa (*Magic 2015, Journey into Nyx*), and Ivan Floch (*Khans of Tarkir*, *Magic 2015*). Wilson warmed up for the Pro Tour by winning the Star City Games Invitational last weekend, while McLaren and Floch both have decidedly un-dusty Pro Tour trophies on the mantelpiece. If you pick these five to root for over the weekend, you have every chance of still having a horse in the race deep into Sunday.
 
-![](http://media.wizards.com/2015/images/daily/player_LeeShiTian.jpg)
+![](https://i.ormos.uk/9a/fa/9afa16f90595b51a6224b5adeece18265474c7ff8645d53a103f97764b852018.jpg)
 
 *Lee Shi Tian*
 
@@ -96,19 +96,19 @@ Part of the appeal of the Pro Tour is that it's about so much more than the Play
 
 Willy Edel of Brazil has been in the Hall of Fame voting mix for a while, and another Pro Tour Top 8 would cement his candidacy, in all likelihood. Abzan Midrange is right in his wheelhouse, and he continues to be super-consistent at Pro Tour level. When there are 400 players in the room, reaching 55th place doesn't sound like much, but it's still better than 85% of the field. That was his finish at Pro Tour *Khans of Tarkir*. Then there's participation in the World Championship, a Top 8 finish in the World *Magic* Cup, and 26th last time around, at PT *Fate Reforged* in Washington, D.C. If the four-time Top 8 man is out of the running by Saturday afternoon, it will be a major surprise.
 
-![](http://media.wizards.com/2015/images/daily/player_WillyEdel.jpg)
+![](https://i.ormos.uk/53/53/5353c972d963e2da6676fd28b705fc04978930d624600c56b49d30442097cf84.jpg)
 
 *Willy Edel*
 
 Paul Jackson, on the other hand, probably isn't someone most of you know much about. But he perfectly illustrates the great stories that are waiting for us once the PT gets into full swing. Jackson is the 2014 Grand Prix Sydney Champion. In addition, he's finished no worse than 27th in his last 3 GP starts, and his season record at that level of 24-5-2 (82.8%) is second across the entire PT field. But it's actually his Pro Tour history that caught my eye. His first event was PT Kuala Lumpur back in 2008, when he was only 16. You can use words like 'raw' and 'inexperienced', but the fact is that he didn't win a match, dropping out at 0-5. This, I am assured, is a fairly miserable way to spend your first day on the Pro Tour. Move on five years, and the 21-year-old gets back, this time at PT *Dragon's Maze* in San Diego. He did quite a lot better, finishing above average at 9-7. Then PT *Fate Reforged* gave him a third crack at the highest level of play. And he took the opportunity with both hands, going 11-5 to automatically qualify for Brussels. So now what's the next step for the 23-year-old Australian? Can he find the extra win he needs to be on the edge of Top 8 contention down the stretch on Saturday?
 
-![](http://media.wizards.com/2015/images/daily/player_PaulJackson.jpg)
+![](https://i.ormos.uk/ea/75/ea75e8645b1fab1abdc04037487cac227bb53a068c97604fbfc47d25926c6c72.jpg)
 
 *Paul Jackson*
 
 Then there's Mario Flores of Mexico. His experience at the highest level is confined to one event, the World Championship of 2010 in Chiba, Japan, where he went 10-5-3. For him, though, it's the Grand Prix circuit that tells a story. So far, the 23-year-old has played in three Grand Prix. His debut was the 2012 GP Mexico City. He finished 6th. Two years later, Grand Prix Mexico City. He finished 5th. Grand Prix Mexico City 2015? 2nd. His lifetime GP record is 29 wins, 7 defeats, and 5 draws (most of which were Intentional Draws to take him toward the Top 8). That's over 80% of his matches won, which (when you think of all the little things that can go wrong in a game of *Magic* that mean you just can't win) is absurd. Will he be able to dominate in an event that doesn't have 'Mexico City' in the title? That's unclear, but it's stories like Jackson's, and Edel's, and Flores', that produce the rich vein of storytelling that sets the Pro Tour apart.
 
-![](http://media.wizards.com/2015/images/daily/player_MarioFlores.jpg)
+![](https://i.ormos.uk/c6/20/c620c19de34a71fdfe9d54797fb82272ffb5fd112c26020d6f0cfb6a6be1cdaa.jpg)
 
 *Mario Flores*
 
@@ -136,7 +136,7 @@ Keep digging (through time?), and you'll find the likes of [Haven of the Spirit 
 
 And remember, that's just the cards that people were prepared and willing to play on the very first weekend of *Dragons* in Standard. How many of the cards we've mentioned will be in Randy Buehler's top Standard picks once we get to Brussels? You'll have to tune in to find out.
 
-![](http://media.wizards.com/2015/images/daily/DTK_KeyArt_ProLogo.jpg)
+![](https://i.ormos.uk/d1/2b/d12b6187d6e017e213903023dde8604f93b4c5d2b3e12017d4001734461d8436.jpg)
 
 Speaking of tuning in, you’ll be wanting to know when you can watch all the action. Coverage will begin on Friday, Saturday, and Sunday at the following times, depending on your time zone:
 

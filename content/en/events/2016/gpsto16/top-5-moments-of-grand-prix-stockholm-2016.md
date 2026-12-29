@@ -54,7 +54,7 @@ render_recovery: []
 ---
 The tournament, like every Grand Prix, had been full of memorable stories, of exciting matches, of interesting decks doing interesting stuff. The following are our Top 5 picks, the five moments which made Grand Prix Stockholm an event to remember …
 
-![](http://media.wizards.com/2016/events/gpsto16/STO_t5moments5.jpg)
+![](https://i.ormos.uk/4f/d4/4fd444fd43c30d227fc94ffa9b380a2e2b60936dd897c4a37a4826cfb8d17290.jpg)
 
 ### 5. "The Worst Grand Prix \[Player Field\] in History!"
 
@@ -66,7 +66,7 @@ Where were all the three-bye players? Well, there were more than seventy at Gran
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpsto16/STO_t5moments4.jpg)
+![](https://i.ormos.uk/c7/dc/c7dc7b3b3424d89eb0512671e01f470e52f32fc03de3877579d6371e150e5179.jpg)
 
  
 
@@ -80,7 +80,7 @@ However, event after event, Patel failed to earn that last elusive point. He eve
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpsto16/STO_t5moments3.jpg)
+![](https://i.ormos.uk/25/a6/25a622afe417a20ae7333708e6c72de0eeb0e82fc4899838a39b85b945c2c229.jpg)
 
 ### 3. Eliott Boussaud Gets His Point Across (the Finish Line)
 
@@ -90,7 +90,7 @@ For a while it looked as if he might get there early. He started 10-1 into the t
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpsto16/STO_t5moments2.jpg)
+![](https://i.ormos.uk/77/4e/774e66946b03ef3a8911e76864940cb834cc19ba7fee556168628b65cb8a7a0d.jpg)
 
 ### 2\. But Wait, There's More! Moure Even!
 
@@ -100,7 +100,7 @@ After clearing that hurdle, Moure was determined to win the whole thing. Unfortu
 
 * * *
 
-![](http://media.wizards.com/2016/events/gpsto16/STO_t5moments1.jpg)
+![](https://i.ormos.uk/7d/a9/7da91c56b6afee081362484ef4ca652701bdc4dbef6f8b17309510cf60e32223.jpg)
 
 ### 1\. Match of the Weekend: Semifinals between van Eeghen and Wahlberg
 

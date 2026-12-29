@@ -102,6 +102,6 @@ If you look at the art you see Therans harvesting what appears to be grain, and 
 >  Focus: The bountiful harvest and the muscular men.  
 >  Mood: Bountiful harvest and health blessed by the god.
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1423_art.jpg)
+![](https://i.ormos.uk/cb/87/cb870828c2420f62f9c8023fa3fe7205d0e449687c7f7d2b05bd21c904caa4a0.jpg)
 
 [Reap What Is Sown](https://web.archive.org/web/20140205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reap+What+Is+Sown) | Art by [Cynthia Sheppard](https://web.archive.org/web/20140205000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22cynthia%20sheppard%22%5D)

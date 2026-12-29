@@ -80,7 +80,7 @@ Starting tomorrow, you can find updates about the Community Cup here on this ver
 
 Last weekend featured September's two Grand Prix.
 
-![](http://media.wizards.com/2015/images/daily/GP_Madrid_Orange-Black.png)
+![](https://i.ormos.uk/ad/4a/ad4aa8f909330407dab83635aa4f2f9d44bfd2ba62e1ccb31052373de0a96e32.png)
 
 Players from all over Europe—and a few Limited aficionados and travel fans from other continents—traveled to Spain last weekend for Grand Prix Madrid, the final Grand Prix to feature *Magic Origins* as its Limited format through the two-day main event.
 
@@ -96,7 +96,7 @@ Many came and tried their best to win—1,416 players, to be precise. However, i
 
 [The Pithy Guide to *Magic Origins* Sealed Archetypes](/en/articles/event-coverage/2015/09-12-the-pithy-guide-to-magic-origins-sealed-archetypes): Coverage showrunner Tobi Henke reports on Pro Tour *Magic Origins* champion Joel Larsson's one- or two-sentence descriptions of what each archetype should be doing in the Sealed format.
 
-![](http://media.wizards.com/2015/images/daily/GP_OKC_Orange-Black.png)
+![](https://i.ormos.uk/84/74/847435862ae8ab99e64265a19ace50c200bb8b6f0bf2f9958bd2a7fafe7c97ed.png)
 
 Meanwhile, Grand Prix Oklahoma City played host to some Modern mayhem in North America. A total of 1,470 players showed up to battle, but at the end of the day, it was the very unconventional Lantern Control deck that finally found its way into the spotlight thanks to Zac Elsik's victory with the unconventional lockdown strategy.
 
@@ -146,16 +146,16 @@ Meanwhile, Grand Prix Oklahoma City played host to some Modern mayhem in North A
 
 The next few days showcase a couple of unique offerings.
 
-![](http://media.wizards.com/2015/images/daily/MTG_Orange-Community-Cup.png)
+![](https://i.ormos.uk/61/22/6122603bd728c62019673bb3b0289f1c634d2e7573b8edbd2620be6731bbcbc3.png)
 
 First up is the *Magic* Community Cup, featuring eight community representatives battling it out against the Wizards Team across four different formats, including some live *Battle for Zendikar* Sealed!
 
 Join Marshall Sutcliffe, Brian David-Marshall, Matt Tabak, Tim Willoughby, and Graham Stark for two days of zany formats, good-natured ribbing, and the complete and utter annihilation of the Community Team (or, y'know, a great time) on the [*Magic* Twitch Channel](http://www.twitch.tv/magic)! Coverage begins Saturday and Sunday at 10 a.m. PT/1 p.m. ET/5 p.m. UTC.
 
-![](http://media.wizards.com/2015/images/daily/OP20150918_MSL.jpg)
+![](https://i.ormos.uk/ad/a1/ada17c5bc0bba1a9b001abfe5844a7702ee14576f72b89465e50432ceaf74366.jpg)
 
 The Modern Super League continues, featuring players from all over the world as they bring a variety of unique Modern decks to action! Who will qualify for the Super League Championship through this double-elimination spectacle? Join Randy Buehler and the rest of the Modern Super League crew on Tuesday, September 22, at 6 p.m. PT/9 p.m. ET/1 a.m. UTC on the [*Magic* Twitch Channel](http://www.twitch.tv/magic) to find out!
 
-![](http://media.wizards.com/2014/images/daily/openSeriesBanner.png)
+![](https://i.ormos.uk/25/d4/25d4a51630162631b3d35e763644679001aaf0e5d0e56c81d907952488c3900e.png)
 
 The StarCityGames.com Open Series makes its stop in Milwaukee this weekend for a two-day Standard main event, showcasing the current Standard's last hurrah before *Battle for Zendikar* and the rotation of *Theros* block and *Magic 2015*. Join Cedric Phillips and Mattias Hunt for live coverage on the [SCGLive Twitch Channel](http://www.twitch.tv/scglive) starting Saturday at 8:30 a.m. PT/11:30 a.m. ET/3:30 p.m. UTC. Coverage of day two begins at 7 a.m. PT/10 a.m. ET/2 p.m. UTC.

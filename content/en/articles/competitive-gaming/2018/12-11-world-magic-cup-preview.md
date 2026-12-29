@@ -90,7 +90,7 @@ In order to give you the best guide possible to likely winners, I've delved deep
 
 Costa Rica will rely on captain Carlos Pal, who has a Grand Prix Top 8 from earlier this year, while Rodolfo Nunez has been here twice before. Cyprus has Daniel Antoniou as captain, the first of our players who has been to every WMC. Christian Wijaya is the best known on the Indonesian team, having played 18 GPs. Northern Ireland sees Simon Carmichael and Dean Convery return to the WMC. Ecuador has two players yet to experience WMC, GP, or PT play, while captain Francisco Miranda returns from last year, when they finished 55th. And finally, a special good luck to Honduras. They haven't made Day Two before because they haven't played before! They're welcomed into the WMC fold for the first time this year, so all the best to Klisman Lopez, Jose Icaza, and Francisco Jose Mejia Morales.
 
-![alt text](https://media.wizards.com/2018/images/daily/CG20181211_Ecuador2017.jpg)
+![alt text](https://i.ormos.uk/8c/8e/8c8ea405b341b4a52d33b873f43e62fb0525e553f449f0240490ab47c586dab1.jpg)
 
 *Team Ecuador 2017—Ecuador is one of the six teams working toward a historic Day Two berth in 2018.*
 
@@ -104,7 +104,7 @@ The Russian Federation has a true star in Dmitriy Butakov. Twice a MOCS Champion
 
 Latvia, Malta, Puerto Rico, and Romania all have players with respectable career notes. Gints Dreimanis and Viktors Kazanskis have five WMC starts between them for Latvia. Captain Anton Morgenstern returns from last year's team for Malta. Luis Prieto has played for Puerto Rico before, which has an incredible run to the final to look back on from the first WMC in Indianapolis 2012. And Raul Porojan, captain of Romania this year, has three GP Top 8s. For Bolivia and El Salvador, this looks like a struggle. Captain Marco Vargas played in 2015, but that Bolivian team finished 71st of 73, while two of the three players for El Salvador have no WMC, GP, or PT experience. A second Day Two appearance for either of them would be a fantastic achievement.
 
-![alt text](https://media.wizards.com/2018/images/daily/CG20181211_RUSF2017.jpg)
+![alt text](https://i.ormos.uk/cc/5b/cc5b5c80c3fae667228ef3316e8e02677e4b71c03bdcdd0d3efcfbf4ab724cde.jpg)
 
 *Team Russian Federation 2017—This year Team Russian Federation is looking to top their performance of 2014, when they reached Day Two for the first time.*
 
@@ -120,7 +120,7 @@ If Croatia or Peru does well, look to their captains to be major influences. Vje
 
 For a large part of this two–Day Two group, plenty have players with WMC experience. Hristiyan Ivanov represents Bulgaria for the sixth time, looking to reach at least another Top 16, as they've done the last two years. Chile has captain Patricio Roman in his fourth WMC. Colombia has two players returning from last year, when they so narrowly missed out on Day Two. Karl Sarap as captain is in his third WMC for Estonia, while the same is true for Ireland captain David Murphy, whose team made Day Two last year. Vladimir Trajcevski headlines the Macedonia team in his fifth WMC start, South Africa's captain Kaloyan Petkov also returns from 2017, Venzeuela's Humberto Patarca makes it three WMC outings this year, and Sam Rolph will lead Wales once again. Lithuania sees Domantas Zavadskis return from last year, which is also true for Panama's captain Jaime Soriano Salazar and Paraguay's Andoni Astigarraga. As for Norway, they're captained by Sveinung Bjornerud. Although a newcomer to the WMC, he has plenty of experience and was part of the Norway team that reached the World Team final in 2011 in San Francisco.
 
-![alt text](https://media.wizards.com/2018/images/daily/CG20181211_Japan2017.jpg)
+![alt text](https://i.ormos.uk/15/32/153216311483a6020ca226e1be62be86b903502af5b66a101d2964dcb2f1d19c.jpg)
 
 *Team Japan 2017 reached Day Two for only the second time last year, on their way to taking the Cup.*
 
@@ -136,7 +136,7 @@ More familiar names in this group are Marcelino Freeman of Mexico, in his sixth 
 
 For the Dominican Republic, Guatemala, and Uruguay, reaching Day Two on three occasions is an outstanding achievement from three of the smaller *Magic* communities. All three have at least one returning team member, and if any can escape Day One, it will once again be a major triumph.
 
-![alt text](https://media.wizards.com/2018/images/daily/CG20181211_Portugal2017.jpg)
+![alt text](https://i.ormos.uk/57/19/5719977ae8da705062d0ac2cbac0c7f8cf792c53984e8ec5e4733b7b49da544e.jpg)
 
 *Team Portugal 2017—Márcio Carvalho is back with Team Portugal for 2018, trying to bring the team to Day Two for the fourth time.*
 
@@ -150,7 +150,7 @@ Argentina, Serbia, and Sweden may not have the depth in their squads, but they a
 
 Other returning names in this group are Australia's David Mines (third WMC), Belarus captain Anton Volotovich (second), Thaliand's Thirawat Chaovarindr (second), and Ukraine's Oleksii Riabokon (second). That each of these four nations has secured Day Two in a majority of the WMCs run so far is a tremendous effort, with three of them having also reached the Top 8. Ukraine is the exception, but they may not be by the end of Saturday.
 
-![alt text](https://media.wizards.com/2018/images/daily/CG20181211_Brazil2017.jpg)
+![alt text](https://i.ormos.uk/16/2a/162a58d942fc779b4e4d9577c641182221fce4db6d46f8888c45507e1841ec15.jpg)
 
 *Team Brazil 2017—In 2018, Team Brazil and the rest of the four–time Day Two competitors look to join the elite group of five-timers.*
 
@@ -176,6 +176,6 @@ So, of those six with the best historical records, it looks to me as if Austria 
 
 For that, you'll have to join us on Friday from Barcelona. We can't wait to share the glory of the World *Magic* Cup with you once again.
 
-![alt text](https://media.wizards.com/2018/images/daily/CG20181211_USA2017.jpg)
+![alt text](https://i.ormos.uk/d1/87/d18720f2e071dab0a37685db90f2e0dd07a73cd7a3a466e835b3a9f3698663dd.jpg)
 
 *Team United States 2017—could Team USA 2018 be the first team to reach Day Two six times, and possibly bring the trophy home to the States?*

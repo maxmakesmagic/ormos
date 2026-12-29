@@ -99,7 +99,7 @@ I also want to send out a big thank you to everyone who has participated so far.
 
 As we head into Closed Beta, I also want to make sure to answer as many questions as I can about the process, which you can find below. If you have more questions than what I was able to answer here, drop us a line on [Twitter](https://twitter.com/MTG_Arena) or [Facebook](https://www.facebook.com/magicthegatheringarena/) and we'll do our best to answer.
 
-![](https://media.wizards.com/2017/images/daily/ZyxRTEjY6H.jpg)
+![](https://i.ormos.uk/03/7b/037b3e04927a771db9142c443a94473d2813445d7fa16d91b99138e5c4c93819.jpg)
 
 **How do I know if I'm selected for early testing or Closed Beta participation?**
 

@@ -70,7 +70,7 @@ For match-by-match updates, be sure to follow [@MagicEsports](https://twitter.co
 
 # Who will I see covering the event?
 
-![Coverage Team](https://media.wizards.com/2019/images/daily/2mrlby2YVU.jpg)
+![Coverage Team](https://i.ormos.uk/07/ba/07bab695fd4e4854713b39a7905059c6b7f7dede0aa1844a05d881fb37db2154.jpg)
 
 *   [Rich Hagon](https://twitter.com/mtgrich)
 *   [Maria Bartholdi](https://twitter.com/MissMariapants)

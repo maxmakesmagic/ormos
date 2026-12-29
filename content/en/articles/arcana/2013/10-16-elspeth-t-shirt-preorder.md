@@ -70,7 +70,7 @@ render_recovery:
 ---
 From now until Friday, October 18, you can preorder this sweet [limited-edition Elspeth t-shirt](http://www.mtgmerch.com/elspeth-tee.html): 
 
-![](http://media.wizards.com/images/magic/daily/arcana/arc1343_shirt.jpg) 
+![](https://i.ormos.uk/0d/25/0d25c1bfc0e31e76323774534fd6aadbfb353a3a4bd3c67934639c18ea1ffd73.jpg)
 
   
 
@@ -85,7 +85,7 @@ And while you're at the [mtgmerch.com](http://www.mtgmerch.com/) website, check 
 <table>&#10;      <tbody><tr>&#10;        <td>&#10;          <a href="https://twitter.com/share">Tweet</a>&#10;        </td>&#10;        <td>&#10;          <div>Words</div>&#10;        </td>&#10;        <td>&#10;          <div id="fb-root">&#10;            <div>Words</div>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
   
- ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg) ![](http://media.wizards.com/images/magic/daily/footers/orzhov_02.jpg)
+ ![](https://i.ormos.uk/ee/bc/eebc9f1b548c59b7947a90d215262e44e4a9582c81af01566b4ec9ea53d7b0b6.jpg) ![](https://i.ormos.uk/de/30/de303f5e23ab1533d90a63a6fb60455b9ef4ba14f45027f9cf33a63f9da81942.jpg)
 
  
 

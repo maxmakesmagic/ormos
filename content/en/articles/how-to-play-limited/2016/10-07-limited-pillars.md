@@ -106,7 +106,7 @@ One of the more energetic color pairs is blue-red, which harnesses all sorts of 
 
 Synergy Scale: Five energy symbols out of five
 
-![](http://media.wizards.com/2016/images/daily/PL20161007_5-5-Rating.png)
+![](https://i.ormos.uk/a6/31/a631549a165a47b5bede11fb8b2196b8efcbff29c433c5bd4e7499436d8dc1f5.png)
 
 This deck has a lot of moving pieces, and they all work together to create a powerful engine. The energy cards do tend to play well by themselves, but this is still one of the more synergistic color combinations.
 
@@ -122,7 +122,7 @@ The other main energy deck is green-blue, which focuses more on power and toughn
 
 Synergy Scale: Four energy symbols out of five
 
-![](http://media.wizards.com/2016/images/daily/PL20161007_4-5-Rating.png)
+![](https://i.ormos.uk/43/bd/43bd40c085281d65bc679b68f52ab7051ece5cfcef066f15ea6711bfb3f13316.png)
 
 Green-blue is definitely a synergy deck, but the cards are powerful enough on their own—particularly the green ones—that it's not quite as fancy as blue-red.
 
@@ -140,7 +140,7 @@ There are two decks here, and they overlap in a very synergistic way. The first 
 
 Synergy Scale: Three energy symbols out of five
 
-![](http://media.wizards.com/2016/images/daily/PL20161007_3-5-Rating.png)
+![](https://i.ormos.uk/06/35/0635133b74eb1cd2dd976faf62db577e41b493ce9d08130e4ded9455ecd35a9f.png)
 
 All of green-white's cards are solid in their own right, making this deck the good kind of synergy deck that combines well while having consistent draws even if you don't assemble your combo.
 
@@ -158,7 +158,7 @@ This world is full of energy, though not all energy decks are equally focused. R
 
 Synergy Scale: Two energy symbols out of five
 
-![](http://media.wizards.com/2016/images/daily/PL20161007_2-5-Rating.png)
+![](https://i.ormos.uk/4c/80/4c80b9de00edb3a5636b556c260e5f868fd3cc650303abb2102675846cb1d3e2.png)
 
 Red-green has energy synergies going on, but they aren't crucial to the function of the deck. Some versions will be heavier than others, but stats are more what this deck is looking for.
 
@@ -178,7 +178,7 @@ This deck has many similarities to red-green in theme. It leans harder on Vehicl
 
 Synergy Scale: Two energy symbols out of five
 
-![](http://media.wizards.com/2016/images/daily/PL20161007_2-5-Rating.png)
+![](https://i.ormos.uk/4c/80/4c80b9de00edb3a5636b556c260e5f868fd3cc650303abb2102675846cb1d3e2.png)
 
 Casting costs are generally more important than text boxes here, and this is closer to a traditional aggro deck than a high-synergy deck. There are some nice combos with Pilots and Vehicles or with fabricate and artifacts, but for the most part the cards stand on their own. Keeping creature counts high for Vehicles is worth noting, so consider that when drafting.
 
@@ -194,7 +194,7 @@ As indicated by [Restoration Gearsmith](https://web.archive.org/web/201610070000
 
 Synergy Scale: Five energy symbols out of five
 
-![](http://media.wizards.com/2016/images/daily/PL20161007_5-5-Rating.png)
+![](https://i.ormos.uk/a6/31/a631549a165a47b5bede11fb8b2196b8efcbff29c433c5bd4e7499436d8dc1f5.png)
 
 This deck lives or dies based on synergy. Many of the cards it wants go from unplayable to great with enough support, and good versions of white-black will have tons of moving pieces. You don't add [Fortuitous Find](https://web.archive.org/web/20161007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fortuitous+Find) to a deck without having a good reason, and making sure you have all the right cogs for your machine is very important.
 
@@ -212,7 +212,7 @@ The Blink deck (named after [Momentary Blink](https://web.archive.org/web/201610
 
 Synergy Scale: Three energy symbols out of five
 
-![](http://media.wizards.com/2016/images/daily/PL20161007_3-5-Rating.png)
+![](https://i.ormos.uk/06/35/0635133b74eb1cd2dd976faf62db577e41b493ce9d08130e4ded9455ecd35a9f.png)
 
 Despite all the sweet combos, this deck mostly plays cards that justify themselves in a vacuum. [Acrobatic Maneuver](https://web.archive.org/web/20161007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acrobatic+Maneuver), [Aether Tradewinds](https://web.archive.org/web/20161007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Tradewinds), and [Aviary Mechanic](https://web.archive.org/web/20161007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aviary+Mechanic) get better in the right deck, but all provide ample value with most collections of blue and white cards. The fabricate creatures and fliers are all good, and overall this deck gets to pick the best parts of synergy while still being consistent.
 
@@ -228,7 +228,7 @@ I have an affinity for decks like this, as blue-black is all about jamming as ma
 
 Synergy Scale: Five energy symbols out of five
 
-![](http://media.wizards.com/2016/images/daily/PL20161007_5-5-Rating.png)
+![](https://i.ormos.uk/a6/31/a631549a165a47b5bede11fb8b2196b8efcbff29c433c5bd4e7499436d8dc1f5.png)
 
 This is by far the highest synergy deck of the ten, as it can end up with uncastable cards, cards that don't do anything, and cards that are underpowered, all depending on context. The combination works well together, but if you are looking for consistency, this may not be the safest deck to draft.
 
@@ -246,7 +246,7 @@ Black-green is the strangest deck out there. It's nominally a +1/+1 counter them
 
 Synergy Scale: One energy symbol out of five
 
-![](http://media.wizards.com/2016/images/daily/PL20161007_1-5-Rating.png)
+![](https://i.ormos.uk/12/42/1242295fde3fff16b989dd4afffa0859daf2e49d05b91f0929f0887718ae3fb9.png)
 
 I don't see enough synergies here to make this a synergy deck of any kind. It just has too many conflicting themes. Even if you do get there on synergies, they will be largely self-contained within each color.
 
@@ -262,7 +262,7 @@ The best black-red decks will be artifact hybrid beatdown decks, using aggressiv
 
 Synergy Scale: Two energy symbols out of five
 
-![](http://media.wizards.com/2016/images/daily/PL20161007_2-5-Rating.png)
+![](https://i.ormos.uk/4c/80/4c80b9de00edb3a5636b556c260e5f868fd3cc650303abb2102675846cb1d3e2.png)
 
 Much like red-white, this deck is mostly based on curve rather than textboxes. There are versions that lean more heavily on energy and/or artifacts, so I'm discounting the high-synergy versions of the deck, but if you draft a good curve of creatures and a few removal spells, you will do fine.
 

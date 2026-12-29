@@ -80,7 +80,7 @@ If you were hanging out on Twitter at all on Saturday, there's a good chance you
 
 That was good news for Reid, and when the other two players in the hunt for Player of the Lead - Seth Manfield and Luis Salvatto - picked up their third loss, they left the Legacy Grand Prix to try their luck in Standard. That left Legacy under Duke's claim - and everyone wanted to watch.
 
-![](http://media.wizards.com/2018/events/gpric18-legacy/GPRichmond18_WatchingReid.jpg)
+![](https://i.ormos.uk/ec/be/ecbef6f5c146fadb2d301dc8f1ae231b27e47ffbda35951c1681e5b006724aee.jpg)
 
 Reid picked up his second loss in Round 10 to Lucien Longlais piloting Lands. Things looked dire in Round 11 as Reid was up against another Lands pilot in Ashok Chitturi. In game three Reid had Ashok dead on board and the Lands were scooped up. Reid then racked up wins against Sean Burnett and Matt Nass. Reid had to battle back from a rather impressive first turn from Matt.
 
@@ -104,7 +104,7 @@ Izzet Delver is perhaps the best deck in the format. It combines the efficient t
 
 These two decks are known quantities and both of players were familiar with the matchup. It was a close three game set with each game balanced on a pinhead. At the end of the day Izzet Delver proved just a bit better and Jherjames emerged triumphant. [Delver of Secrets](https://web.archive.org/web/20180902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets): great in every format. Congratulations Jherjames - you're Pauper Champion!
 
-![](http://media.wizards.com/2018/events/gpric18-legacy/GPRichmond18_PauperChamp.JPG)
+![](https://i.ormos.uk/09/53/0953fb76eb65a15dbc7a7c0f7bf542528260748db5f2ae68809fd955465b29d1.jpg)
 
 <section class="archive-deck" data-deck id="jherjames_biscondes_izzet_delver">
 <h2>Jherjames Bisconde's Izzet Delver</h2>
@@ -175,7 +175,7 @@ This is the story Ethan's friends Reece and Austen were eager to tell after Webe
 
 This Top 8 was Weber's best finish and despite an early exit at the hands of Lucien Longlais' Lands, Reece and Austen expressed a glimmer of hope. Maybe their friend's Top 8 would spark interest in the format. Maybe the fact he ran the table would inspire others. Hopefully the next time there's a Legacy tournament in Sarnia, Weber is there to play against some new faces.
 
-![](http://media.wizards.com/2018/events/gpric18-legacy/GP_Richmond18_Ethan_article.JPG)
+![](https://i.ormos.uk/3b/3d/3b3d2fe0ec06deea10ca25e363ab8e81a04f76b28a87313e15508cfd44d09fdb.jpg)
 
 # The Top 8
 
@@ -195,6 +195,6 @@ If you give Andrew Cuneo a good control deck he is going to win games of *Magic*
 
 After losing the first game to a turn two 20/20 Marit Lage token, Cuneo came back strong in Games 2 and 3. Leaning hard on [Back to Basics](https://web.archive.org/web/20180902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Back+to+Basics) to keep Longlais light on mana, Cuneo was able to leverage the superior card selection of blue cards to keep the good cards coming. After [Back to Basics](https://web.archive.org/web/20180902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Back+to+Basics) opened the door for Andrew, [Jace, the Mind Sculptor](https://web.archive.org/web/20180902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) slammed it shut. A [Swords to Plowshares](https://web.archive.org/web/20180902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares) on a Marit Lage token may have left Longlais at over 40 life but Jace proved too powerful. As the loyalty ticked up Cuneo drew closer to victory until it was too much and Longlais extended the hand.
 
-![](http://media.wizards.com/2018/events/gpric18-legacy/GP_Richmond18_CuneoTrophyshot.JPG)
+![](https://i.ormos.uk/c2/f7/c2f75408158faa0e4ea8edb84f6123e1c892d78cba0dd62fcc63115897d5ba65.jpg)
 
 Congratulations to Andrew Cuneo - your Grand Prix Richmond Legacy Champion!

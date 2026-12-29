@@ -58,7 +58,7 @@ More than 500 teams turned out for Grand Prix Denver, and it was a packed house 
 
 There was a lot going today in Denver – cosplay, artist booths, a giant Sealed tournament and much more. But more than anything, team events are about the team – the players you make the trip with and compete alongside during a long day of *Magic.* As such, I'd be remiss if I didn’t lead by highlighting some of the most exciting teams from the event, whether that’s a trio of the world’s top pros or a group of cosplayers or content creators.
 
-![](http://media.wizards.com/2018/events/gpden18/GP_DEN18_PGO.jpg)
+![](https://i.ormos.uk/02/05/02055ea04187b801aa75368f0b11a98afd0f8e16a8ee88143dacbe4096b44bfc.jpg)
 
 As with any team event, we must begin with the [Peach Garden Oath](https://web.archive.org/web/20181014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peach+Garden+Oath) – Reid Duke, Owen Turtenwald and William “Huey” Jensen. The team name [Peach Garden Oath](https://web.archive.org/web/20181014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peach+Garden+Oath) is basically synonymous with “Top 4 competitors” at this point, so how did the most feared team in the room do on Saturday?
 
@@ -76,7 +76,7 @@ There were plenty of teams loaded with pros, and the consensus in the room seems
 
 Brian Braun-Duin, Seth Manfield and Corey Baumeister teamed up for Denver, and after taking a Round 1 loss they rallied back to win all the rest of their rounds – a 7-1 finish puts them behind just the two undefeated squads, though the trio knows they have their work cut out for them on Sunday as they battle through poor tiebreakers.
 
-![](http://media.wizards.com/2018/events/gpden18/GP_DEN18_ShaharTeam2.jpg)
+![](https://i.ormos.uk/30/91/309183151e8c02b6cb892b2b842ea4338300cf70b8d2a8df918f3fe2af566855.jpg)
 
 Also near the top of the standings is the unlikely team of Shahar Shenhar, Noah Walker and Oliver Tiu. Each has a decorated resume, experience finding success in team events and in Limited. But there was one thing they couldn’t agree on: whose team it started as. Both Walker and Shenhar claimed Tiu as their own – “there may be some disagreement on that," as Walker deftly put it. For his part, the former Rookie of the Year Tiu stayed out of the debate, proving himself to be the brains of the operation this weekend.
 
@@ -90,7 +90,7 @@ Of course, not all teams come together because they’re full of pros.
 
 The cosplay kids may not have made Day 2, but they were the highlight of many opponents’ day. They were three of many cosplaying at the event, and it’s becoming more and more commonplace to sit down across from your opponent and find that you may be facing off a planeswalker this round.
 
-![](http://media.wizards.com/2018/events/gpden18/GP_DEN18_JaceTeferi.jpg)
+![](https://i.ormos.uk/15/d6/15d6030b11408a582e8c9d1961b298b27a6387a02e944e322e6d31630e61ea0e.jpg)
 
 Even the powerful mages in the multiverse need a little help, sometimes – and sometimes the multiverse collides.
 
@@ -108,7 +108,7 @@ While it would be easy for Manfield to focus on the playoff, the truth is he’s
 
 “You know, I don’t feel like I really ‘need’ the title; to win it you have to have a lot of things go in your favor and my season was already great – I won a Pro Tour \[Ixalan\] last season, that was the highlight and that’s a pretty good one to have," he explained. “I’ve chatted with Luis a little about the playoff and he’s really excited as well. I really like him as a person, and playing against a competitor like that gets me even more excited. I’ve been in high-pressure situations before and I’m going into this with the goal to just have fun, not to go crazy stressing out over it."
 
-![](http://media.wizards.com/2018/events/gpden18/GP_DEN18_Manfield.jpg)
+![](https://i.ormos.uk/c5/e1/c5e16eebf94290bfa1d1bd6d11b9691ca4641bc1ee730e92d3ca0d55445d86fe.jpg)
 
 # Exploring *Guilds of Ravnica*
 
@@ -136,7 +136,7 @@ First up was the trio of Jacob Baugh, Jack Dobbin and Andrew Tenjum, who piloted
 
 With another Team Sealed on tap in the morning, this trio will have one more chance to put their practice into action as they vie for a shot at the Top 4.
 
-![](http://media.wizards.com/2018/events/gpden18/GP_Den18_Undefeated1.jpg)
+![](https://i.ormos.uk/87/10/8710313f01490671e4908cc23cbbd12569d4f11edc1e1265faf36d3eceafe42e.jpg)
 
 The second undefeated team may be the most unlikely winners in the room. Michael Malone – winner of Grand Prix Charlotte in 2015 – is no stranger to Grand Prix success, but for this team Grand Prix Denver almost didn’t happen at all.
 
@@ -148,4 +148,4 @@ Enter Jesus Buenrostro. He bought a same-day ticket from Los Angeles and flew to
 
 They’ll be back on Sunday to try and turn their perfect start into a perfect finish.
 
-![](http://media.wizards.com/2018/events/gpden18/GP_DEN18_undefeated2.jpg)
+![](https://i.ormos.uk/b6/83/b683148b843a3a19703ec82e3a9ed16487303808c1c66971d1d0d2c5a44dd0da.jpg)

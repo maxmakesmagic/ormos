@@ -87,7 +87,7 @@ To summarize, PT 25A is only the second team Constructed PT ever held. It marks 
 
 Pro Tour 25th Anniversary is a special event, and the teams' preparation is going to be somewhat special as well. No unified deck-building restrictions on the one hand means that everyone is free to do as they please within their format. On the other hand, if you value individuality too highly, you might end up with three players who are unable to support each other in crucial mulligan, gameplay, and sideboarding decisions. Team events are naturally variance-reducing because you play three times as many games, but when you talk to the elite teams, it's apparent how much it helps to have good friends and great minds on your side.
 
-![alt text](http://media.wizards.com/2018/events/gptor18-teams/Froelich-Stark-Damo-Da-Rosa.jpg)
+![alt text](https://i.ormos.uk/89/19/8919bd7608a6f46528b974f4c616d66365fc13095075a0c7f3f89f8f91548ce0.jpg)
 
 *The All-Hall-of-Fame team of Eric Froelich, Ben Stark, and Paulo Vitor Damo Da Rosa faces off against opponents at Grand Prix Toronto.*
 

@@ -69,38 +69,38 @@ To see the sketch and the final, simply click and hold the arrows in the middle 
 
 **Plains #252**
 
-![](http://media.wizards.com/2015/images/daily/ARC20151005_Plains_Final.jpg)
+![](https://i.ormos.uk/52/81/5281abb810992b45b38729c58bcc11f3bd9d6a44bdfbd3c195a0e4f67b89fbab.jpg)
 
-![](http://media.wizards.com/2015/images/daily/ARC20151005_Plains_Sketch01.jpg)
+![](https://i.ormos.uk/b4/68/b46858c1c414871cfb3136fef23a478b7b219ff7a9a6c234ef6dd707a2dad7c7.jpg)
 
  
 
 **Island #259**
 
-![](http://media.wizards.com/2015/images/daily/ARC20151005_Island_Final.jpg)
+![](https://i.ormos.uk/82/9a/829a3f8fcf509716d4dcd4f784d7eb9df5be0681042ccc03256cb5eac44e1798.jpg)
 
-![](http://media.wizards.com/2015/images/daily/ARC20151005_Island_Sketch01.jpg)
+![](https://i.ormos.uk/d3/4f/d34f4fcdfb92f6f68c051fe2a8000ee57df2ebb36db8024ffc18258e7f012498.jpg)
 
  
 
 **Swamp #262**
 
-![](http://media.wizards.com/2015/images/daily/ARC20151005_Swamp_Final.jpg)
+![](https://i.ormos.uk/8b/58/8b5894d1b040340c0803783119c9262cee897251dac2bf2e4e9c34d323e4e462.jpg)
 
-![](http://media.wizards.com/2015/images/daily/ARC20151005_Swamp_Sketch01.jpg)
+![](https://i.ormos.uk/61/e7/61e7d3c71b97b79fcf97e0f454136a17f07640b82612643cd94c5265e4cd60a2.jpg)
 
  
 
 **Mountain #265**
 
-![](http://media.wizards.com/2015/images/daily/ARC20151005_Mountain_Final.jpg)
+![](https://i.ormos.uk/d4/36/d4361d3cfe08eb8574f455f096e4c55b34a281eebc8f2bfece87e01b45b42d87.jpg)
 
-![](http://media.wizards.com/2015/images/daily/ARC20151005_Mountain_Sketch_01.jpg)
+![](https://i.ormos.uk/fc/52/fc524ba35ee6141364852b722646e483572acf11159da359a159a094f6015181.jpg)
 
  
 
 **Forest #272**
 
-![](http://media.wizards.com/2015/images/daily/ARC20151005_Forest_Final.jpg)
+![](https://i.ormos.uk/82/05/8205498a09acbc0bbf69c310e6302bb1e333d15f059d3ad96f491c978c3da0b1.jpg)
 
-![](http://media.wizards.com/2015/images/daily/ARC20151005_Forest_Sketch01.jpg)
+![](https://i.ormos.uk/8c/26/8c26c7ad3a035a2687855023f7e78e9d28c014ec706f4af4ecf135d4350be540.jpg)

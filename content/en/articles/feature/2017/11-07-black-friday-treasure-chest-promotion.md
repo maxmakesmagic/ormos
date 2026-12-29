@@ -74,7 +74,7 @@ For a limited time, when you purchase a booster box of *Ixalan* you'll receive a
 
 The boosters will look a little something like this:
 
-![](https://media.wizards.com/2017/images/daily/vVBSooqZwU.png)
+![](https://i.ormos.uk/62/45/6245cfd933cf090285d10bdd7e213a823c534e34f3f34d32518e6c8877126050.png)
 
 But you're mostly interested in those sweet, sweet, alternate-art double-faced cards, right? Of course you are. Here's a look at each of them you could pull in the Treasure Chest Boosters
 

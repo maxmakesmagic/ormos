@@ -60,7 +60,7 @@ Walking around the room, it was clear that a few drafts went off the rails. I wa
 
 "That draft was kind of a train wreck," Råde said. "I started with [Ultimate Price](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ultimate+Price) and some red cards, but then I got a seventh pick [Dromoka's Command](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command)."
 
-![](http://media.wizards.com/2015/events/mtgochamp14/mtgochampday2_rade.jpg)  
+![](https://i.ormos.uk/89/d7/89d78624470ef29c9da5561f222064d0afd4bbe4ac0e2247ed1e21f3f47d51ab.jpg)\
 *Olle Råde found himself staring down a desire to 3-0 the draft with a deck that he was less than proud of.*
 
 The late green-white card was not ideal; he had already committed a lot of early picks to green and red, and was left making a decision between combinations of colors such as black-green splash red, or black-red splash green. However, he ultimately settled on black-green, splashing some white for the [Dromoka's Command](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromoka%27s+Command) and an [Enduring Scalelord](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Scalelord).
@@ -77,7 +77,7 @@ He received a number of answers, but ultimately found himself thinking that he w
 
 After two wins in the first two rounds, he found himself close, and paired against original feature drafter Jasper De Jong, who was sitting at 1-1 with his white-blue deck.
 
-![](http://media.wizards.com/2015/events/mtgochamp14/mtgochampday2_dejong.jpg)  
+![](https://i.ormos.uk/63/e9/63e9f24135f6af53f6ed63af901cb89c8818518ea8b40da24e4f58e8b224b505.jpg)\
 *Jasper De Jong attempts to lock in as many wins as he can with his white-blue draft deck.*
 
 Game 1 did not go well for Råde, as De Jong had an overwhelming amount of spells and won any semblance of a race that could be mustered by his opponent. It looked as though Game 2 would go against the Hall of Famer as well, however a [Glade Watcher](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glade+Watcher) turned up at just the right moment to activate Råde's relatively slow hand as well as a [Hewed Stone Retainers](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hewed+Stone+Retainers).

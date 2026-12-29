@@ -84,7 +84,7 @@ Before I get to the conflicts, let me first quickly review the philosophies of e
 
 **White**
 
-![](http://media.wizards.com/2016/images/daily/MM20161114_White.png)
+![](https://i.ormos.uk/69/62/6962a7981f702b2f66653e7dd4ad07e6dad3a5c58a6050ef7ec1b5098836250a.png)
 
 White wants peace.
 
@@ -98,7 +98,7 @@ White does want as many as possible to understand its motives and share them. Bu
 
 **Blue**
 
-![](http://media.wizards.com/2016/images/daily/MM20161114_Blue.png)
+![](https://i.ormos.uk/ea/4d/ea4d5a98846e2b3b409a1789c7ba8cf1723676401d0ec1fb07d7b03d94f5534e.png)
 
 Blue wants perfection.
 
@@ -114,7 +114,7 @@ Much as blue wishes to perfect itself, it also wants to perfect the world it liv
 
 **Black**
 
-![](http://media.wizards.com/2016/images/daily/MM20161114_Black.png)
+![](https://i.ormos.uk/f8/75/f875c38d894c29b2cb1933d449403d694fac9013eedff1d86ab42b0e36af05ee.png)
 
 Black wants power.
 
@@ -130,7 +130,7 @@ There will always be those who suffer. Once again, this isn't black's doing. It'
 
 **Red**
 
-![](http://media.wizards.com/2016/images/daily/MM20161114_Red.png)
+![](https://i.ormos.uk/b3/44/b3442985511b782ff4bd4349813fa479242e13c5fc937bbda199ec931afeab25.png)
 
 Red wants freedom.
 
@@ -146,7 +146,7 @@ To outsiders, red might seem a bit chaotic; that's only because others can't see
 
 **Green**
 
-![](http://media.wizards.com/2016/images/daily/MM20161114_Green.png)
+![](https://i.ormos.uk/88/43/884391f137ce3cb6fdcace34dbe462115c6b6c3fba38d1ebf3370b1a2b5e6410.png)
 
 Green wants acceptance.
 
@@ -162,13 +162,13 @@ The problem is there's so much going on that it's easy to lose track of what's a
 
 If you've ever looked at the back of a *Magic* card, you've seen this circle, aka the color wheel.
 
-![](http://media.wizards.com/2016/images/daily/MM20161114_Wheel.png)
+![](https://i.ormos.uk/cb/5c/cb5cc89f2867c405070825580f75bb608ee64ee7c38c17588869a44b61958586.png)
 
 Colors are allied with the two colors on either side of them, and are enemies with the colors across from them. Now that we've examined each of the colors separately, let's look at what happens when we match up colors with their enemy. As you will see, five conflicts arise.
 
 **The Good of the Group vs. The Good of the Individual (White vs. Black)**
 
-**![](http://media.wizards.com/2016/images/daily/MM20161114_WB.png)**
+**![](https://i.ormos.uk/15/0c/150cb1edbb41998bd567ce1d9e1073b364285eb5c0a54ca30f90f592a07728e6.png)**
 
 White believes in morality, that there are absolute truths about the concepts of right and wrong. One of these truths is that a society needs to look out for its weakest members; it's not okay for one person to gorge themselves while another is starving. As such, it's key that the structure of society be made to maximize protecting those who most need the help.
 
@@ -184,7 +184,7 @@ At its core, this conflict is about how individuals prioritize the decisions the
 
 **Head vs. Heart (Blue vs. Red)**
 
-![](http://media.wizards.com/2016/images/daily/MM20161114_UR.png)
+![](https://i.ormos.uk/92/97/9297ae623dbdc3e985e1ec40ef12c0d8469414643c8563564ae651fbb97b6dfb.png)
 
 Blue believes in the power of intellect. Improving oneself requires mental fortitude. You need to be mindful, focused, careful, and patient. Each step must be meticulously managed to ensure that you are always advancing in the right direction toward your ultimate goal. Listen to your head, for it will always guide you down the correct path.
 
@@ -200,7 +200,7 @@ At its core, this conflict is about how we live our lives.
 
 **Free Will vs. Destiny (Black vs. Green)**
 
-![](http://media.wizards.com/2016/images/daily/MM20161114_BG.png)
+![](https://i.ormos.uk/4e/07/4e0731a4c3dbc9df7debc201da56e0e88a9d35bc4bb33c2666ce11406b6d6a80.png)
 
 Black believes that you are responsible for creating the opportunities that advance you in life. There is no obstacle that cannot be overcome if you are willing to do what is necessary. The key is understanding the power you have within you to bring about change.
 
@@ -216,7 +216,7 @@ At its core, this conflict is about the role you play in your life.
 
 **Freedom vs. Security (Red vs. White)**
 
-![](http://media.wizards.com/2016/images/daily/MM20161114_RW.png)
+![](https://i.ormos.uk/d7/57/d75736fd10e84e5365435dcdd72b268308082b51739a4727065778084011bbcc.png)
 
 Red believes that the goal of life is for each person to find their own passion by following their impulses.
 
@@ -234,7 +234,7 @@ At its core, this conflict is about what is best for how we govern ourselves.
 
 **Nature vs. Nurture (Green vs. Blue)**
 
-![](http://media.wizards.com/2016/images/daily/MM20161114_GU.png)
+![](https://i.ormos.uk/8d/5d/8d5d4f989961f4d0857652ce41b5247dbd4496ce7422b8053fb08f5b0251ad1c.png)
 
 Green believes that each person is born with all the attributes that will define it. That its strengths, weaknesses, everything that will shape who and what the person is comes from within, from its genetic make-up, from its physiology, from its biology.
 
@@ -254,7 +254,7 @@ One of the most interesting aspects of the conflicts of the color wheel is that 
 
 **White vs. Black and Red**
 
-![](http://media.wizards.com/2016/images/daily/MM20161114_WBR.png)
+![](https://i.ormos.uk/9a/07/9a072ce2f2f0f085eb8765bc512ec66eec8a61e371416581d965a2e732c890eb.png)
 
 White wants peace. White wants to take steps to maximize the quality of life for every person. Its conflicts are against the two forces that are most likely to stop that: selfishness and recklessness. White has used order as a tool to help society make good choices. It has crafted moral and civil laws. It has created religion and government.
 
@@ -266,7 +266,7 @@ White's conflict is one of upholding structure in the wake of forces that want t
 
 **Blue vs. Red and Green**
 
-![](http://media.wizards.com/2016/images/daily/MM20161114_URG.png)
+![](https://i.ormos.uk/20/7b/207b1904922f8a05d3ec5def3a87d13cc45634a21611b5b4c36020e91e8d2f71.png)
 
 Blue wants perfection. Blue wants to do everything it can to create the best version of itself and its society. Its conflicts are against the two forces that push against that goal: shortsightedness and resistance to change. Blue uses knowledge as a tool to inform individuals of the potential of which they are capable. It supports teaching, training, and the creation of tools that allow people to become something bigger and better. It has created education and technology.
 
@@ -278,7 +278,7 @@ Blue's conflict is one of pushing toward slow, deliberate change in the wake of 
 
 **Black vs. Green and White**
 
-![](http://media.wizards.com/2016/images/daily/MM20161114_BGW.png)
+![](https://i.ormos.uk/08/0a/080a937be48a9df676938271079226354894e6581ad4da3eb0178f72bb3056ed.png)
 
 Black wants power. Black believes in personal responsibility and wants to enable each person with the chance to control their own path in life. Its conflicts are against the two forces that want to take away choice from the individual: the false concepts of fate and morality. Black seeks to make opportunities by allowing people to have choices and to earn authority over those choices. It has created the concepts of free will and personal empowerment.
 
@@ -290,7 +290,7 @@ Black's conflict is one of creating a system that rewards merit in the wake of f
 
 **Red vs. White and Blue**
 
-![](http://media.wizards.com/2016/images/daily/MM20161114_RWU.png)
+![](https://i.ormos.uk/27/fd/27fdaf2da487b0b54af93204ddc3d81f5d45e2a370161923e19b30366029a51b.png)
 
 Red wants freedom. Red wants the ability to follow its passions wherever they may lead. Its conflicts are against the two forces that want to put obstacles in its way: caution and impassivity. Red seeks action; it encourages people to follow their impulses. It has created enthusiasm and spontaneity.
 
@@ -302,7 +302,7 @@ Red's conflict is one of promoting action in the wake of forces that intimidate 
 
 **Green vs. Blue and Black**
 
-![](http://media.wizards.com/2016/images/daily/MM20161114_GUB.png)
+![](https://i.ormos.uk/d8/a9/d8a90695401c7dcdf5d21ce9edc4695a7de6dd105dd1dd2dac3e943fbae11106.png)
 
 Green wants growth. Green believes that the natural system we have is perfection and it simply wants to enable it to do its thing without outside interference. Its conflicts are the two forces that are trying to create unnatural change: the push to change our identity and to change our fate. Green wants to foster an acceptance for the natural system, to make people realize that we don't need to change to something better, that what we already have *is* the best system. It has created an appreciation for our internal nature and our destiny.
 

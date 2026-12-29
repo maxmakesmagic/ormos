@@ -177,7 +177,7 @@ This past weekend I played in a *Dark Ascension* Prerelease at [Twenty Sided Sto
 
 I had a really good, low-key time this past weekend, but I was (and currently am) still starving for more **Magic** at the end of it. While this is in large part because *Dark Ascension*-*Innistrad* Limited seems like a particularly fun and interesting format, I can't help but realize that a single Sealed event isn't nearly enough to sate my **Magic** hunger during a Prerelease weekend. That's why I'm pledging to take things up a notch for the *Avacyn Restored* Prerelease this May.
 
-[![](http://media.wizards.com/images/magic/daily/li/li180_king.jpg)](http://www.kingsgames.com/)
+[![](https://i.ormos.uk/c2/bf/c2bf7511daaea27d0832fdf7f05e447996408ab0dcd189a1731f775908c407f2.jpg)](http://www.kingsgames.com/)
 
 Not too long ago, the start time for the Prerelease tournaments at each of the three main New York City gaming stores overlapped with one another, so I had to choose which store I wanted to go to. But now that Twenty Sided Store and [Kings Games](http://kingsgames.com/) are running Prerelease flights on Friday at Midnight as well as Sunday, I won't have to pick just one store.
 
@@ -212,7 +212,7 @@ Steve's Dark Ascension Prerelease Sealed Pool
 
 After sorting through my cards, and carefully reading the *Dark Ascension* cards to make sure I knew what they all did, I knew I wanted to play green as my main color—and that I was probably going to splash a third, a fourth, or maybe even a fifth color off of my Dawntreader Elk, Evolving Wilds, and Traveler's Amulet.
 
-![](http://media.wizards.com/images/magic/daily/li/li180_3Cards1.jpg) 
+![](https://i.ormos.uk/45/fb/45fb8d616bdc497f353af5b8314864de561503377e0c5798d2ed64892854b097.jpg)
 
   
 
@@ -300,7 +300,7 @@ Here's what I wound up playing:
 
 When you're building a sealed deck, it can be quite difficult to figure out which combat tricks will have the biggest positive impact on your deck.
 
-![](http://media.wizards.com/images/magic/daily/li/li180_grasp.jpg) 
+![](https://i.ormos.uk/c5/1a/c51a0be2faf84b2666bb652ee283b9d2f0160169727df1cf1ea690d95ece5dbc.jpg)
 
 Spidery Grasp | Art by [James Ryman](https://web.archive.org/web/20120131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22James+Ryman%22])
 
@@ -310,7 +310,7 @@ Do you want to play cards that pump your entire team, like Break of Day, because
 
 Or do you want to play tricks like Spidery Grasp, which are particularly good at allowing your relatively ineffective creatures to win in combat against your opponents' top threats?
 
-![](http://media.wizards.com/images/magic/daily/li/li180_vs1.jpg) 
+![](https://i.ormos.uk/89/45/8945972719bc478c59d2185baafefb3f999d1649931cd536eddc660ab18786b0.jpg)
 
   
 
@@ -318,7 +318,7 @@ I decided to play with my Spidery Grasps because I didn't see myself getting int
 
 While I felt pretty good about my decision to run the Spidery Grasps, there was one omission I'm still thinking about...
 
-![](http://media.wizards.com/images/magic/daily/li/li180_wild.jpg) 
+![](https://i.ormos.uk/20/0b/200b800283b21cb94353750942d51c38827e8a59190d340cc6b2c6635614be84.jpg)
 
 Wild Hunger | Art by [Karl Kopinski](https://web.archive.org/web/20120131000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Karl+Kopinski%22])
 
@@ -346,7 +346,7 @@ However, if you're splashing for late-game bombs, or things like the flashback o
 
 If your only concern is to be able to cast your splashed cards (and you don't mind paying one additional mana to do so), then Shimmering Grotto is going to remain your ideal *Dark Ascension-Innistrad* mana fixer. But most decks have concerns beyond whether or not they're going to cast their splashed spell(s).
 
-![](http://media.wizards.com/images/magic/daily/li/li180_vs2.jpg) 
+![](https://i.ormos.uk/a1/a4/a1a46bc6a0ba2d4a1b0c1015ae796aa62fac95b7aa475735c11fe66240a8c557.jpg)
 
   
 
@@ -358,7 +358,7 @@ If the card you're looking to cast is extremely expensive, that will often make 
 
 For most cheap splashes, like Brimstone Volley or the flashback on Lingering Souls, you will be able to cast them as soon as you draw your off-colored mana source. But for expensive splashes—like Drogskol Reaver, which costs a whopping seven mana to begin with—if you need to sink an additional mana into Shimmering Grotto to get your blue, you will need a total of eight lands to cast it.
 
-![](http://media.wizards.com/images/magic/daily/li/li180_2Cards1.jpg) 
+![](https://i.ormos.uk/50/3a/503a47eee252508684f9534f423766803fd031eb1e5167ef667de9900c332794.jpg)
 
   
 

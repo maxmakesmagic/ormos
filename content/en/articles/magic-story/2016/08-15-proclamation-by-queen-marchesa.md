@@ -92,7 +92,7 @@ The transfer of power is always difficult, and all the more so when the end of a
 
 In the absence of any natural heir, Brago made his intentions for the disposition of his throne quite clear. Lamentably, not all of the king's former vassals respect his final wishes. Those who might use this transition as an excuse for rebellion should know that treason will be answered, as it always has been, with the harshest punishments, while loyalty will be rewarded lavishly. May fortune smile upon Paliano!
 
-![Queen Marchesa](http://media.wizards.com/2016/images/daily/c4rd4r7_8hh1QDfUuk.jpg)
+![Queen Marchesa](https://i.ormos.uk/60/73/60731b53bd5c4e68a99744ebc11a3175a1b9180aeb4f11c15e1f402564a70747.jpg)
 
 Art by [Kieran Yanner](https://web.archive.org/web/20160815000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Kieran+Yanner%22%5d)
 

@@ -95,7 +95,7 @@ $49.99/€53.99
 
 *   The Sun's Brilliance sleeve
 
-![The Sun's Brilliance sleeve](https://media.wizards.com/2023/images/daily/sleeve_lci_suns_brilliance.png) 
+![The Sun's Brilliance sleeve](https://i.ormos.uk/2a/c5/2ac53af50c9c25be0239ce2839bb0e6bf0640a9ba937bde91c0a21d4ee8008d6.png)
 
 ***Available at release (November 14)**:* 
 
@@ -114,7 +114,7 @@ $24.99/€26.99
 
 *   Fanatic of Aclazotz sleeve
 
-![Fanatic of Aclazotz sleeve](https://media.wizards.com/2023/images/daily/sleeve_lci_fanatic_aclazotz.png) 
+![Fanatic of Aclazotz sleeve](https://i.ormos.uk/3a/fc/3afcbd02661ecd2f9b9e41725ed13ed0c7552ab11194c6e0bd1c87c04abd87bd.png)
 
 ***Available at release (November 14)**:* 
 
@@ -134,7 +134,7 @@ $14.99/€16.49
 
 *   Quintorius Kand sleeve
 
-![Quintorius Kand sleeve](https://media.wizards.com/2023/images/daily/sleeve_lci_quintorius_kand.png) 
+![Quintorius Kand sleeve](https://i.ormos.uk/d1/a6/d1a64cfc79acb36b89f659ab7f9bf4dbb7de4bbd025ecddc79927cb32e7fc155.png)
 
 ***Available at release (November 14)**:* 
 
@@ -148,7 +148,7 @@ $14.99/€16.49
 
 ## See All the Cards in *The Lost Caverns of Ixalan*
 
-![The Lost Caverns of Ixalan logo](https://media.wizards.com/2023/images/daily/logo_lci.png) 
+![The Lost Caverns of Ixalan logo](https://i.ormos.uk/a2/7e/a27e4d911b968364c0c953674c5dc0fb675e91865c8d07aba511b5b7eb018418.png)
 
 [*The Lost Caverns of Ixalan* Card Image Gallery is complete](https://web.archive.org/web/20231106000000/https://magic.wizards.com/en/products/the-lost-caverns-of-ixalan/card-image-gallery)! You can now see all the cards in the set and start formulating your deck builds and play strategies. Also, be sure to [check out mechanics article](/en/articles/feature/2023/10-24-the-lost-caverns-of-ixalan-mechanics) to learn more about new mechanics like craft, descended, and Map tokens!
 
@@ -158,7 +158,7 @@ And don't miss the Streamer Event this Thursday for a first look at the cards in
 
 ## Streamer Event this Thursday, November 9
 
-![The Lost Caverns of Ixalan Streamer Event, November 9 at 9 a.m. PT](https://media.wizards.com/2023/images/daily/lci_streamer_event_v2.jpg) 
+![The Lost Caverns of Ixalan Streamer Event, November 9 at 9 a.m. PT](https://i.ormos.uk/f9/8d/f98de9fa18c06f82b16e019a8d13b12386ad5f764a4acf99b8f6de143630cdbe.jpg)
 
 From pack openings to full matches, the upcoming Streamer Event is your first opportunity to see *The Lost Caverns of Ixalan* in the wilds of the *Magic* battlefield! Tune in to watch your favorite *Magic* content creators beginning this Thursday, November 9 at 10 a.m. PT, as they try out the new set for the first time. Check out the mechanics, combos, and synergies in action to get ready for in-store Prerelease events that begin the next day, Friday, November 10!
 
@@ -178,7 +178,7 @@ If you're a *Magic* content creator interested in the Streamer Event, you may be
 
 ## *The Lost Caverns of Ixalan* Prerelease Begins November 10!
 
-![The Lost Caverns of Ixalan Prerelease Pack](https://media.wizards.com/2023/images/daily/en_dP44SmzWbMC.png)
+![The Lost Caverns of Ixalan Prerelease Pack](https://i.ormos.uk/1f/40/1f4007677bc3df7b307965d4a961a810e625fabb557e6239f059efc173d31e3f.png)
 
 *The Lost Caverns of Ixalan* Prerelease Pack
 
@@ -190,7 +190,7 @@ Check out Gavin Verhey's [*The Lost Caverns of Ixalan* Prerelease Primer](https:
 
 ## Story Spotlight Cards for *The Lost Caverns of Ixalan*
 
-![Fanatical Offering card art featuring Vito sacrificing a porter to open the temple door](https://media.wizards.com/2023/images/daily/1920x1080_LCI_Fanatical-Offering.jpg) 
+![Fanatical Offering card art featuring Vito sacrificing a porter to open the temple door](https://i.ormos.uk/66/00/66003f34ed8d73d7ccc72e1dcbe3fcb63e43411aa70606fd514fdd79a3aba749.jpg)
 
 We previewed fourteen new cards last Thursday along with story summaries of the scenes each card highlights (with a little tongue-in-cheek spin). [Story Spotlight cards depict key moments in *The Lost Caverns of Ixalan* story](/en/articles/card-preview/2023/11-02-story-spotlight-cards-for-the-lost-caverns-of-ixalan).
 
@@ -200,7 +200,7 @@ Intrigued? [Read all the stories from the new set!](https://web.archive.org/web/
 
 ## Don't Miss the Extra Life 2023 Sleeves and More
 
-[![My Little Ponies sleeves and avatar that are available in the MTG Arena Store, with the phrase Let Your Heart Be Your Guide October 30 to November 13](https://media.wizards.com/2023/images/daily/extra_life_2023_mtg_arena.jpg)](/en/articles/announcements/2023/09-18-join-wizards-and-support-extra-life-2023) 
+[![My Little Ponies sleeves and avatar that are available in the MTG Arena Store, with the phrase Let Your Heart Be Your Guide October 30 to November 13](https://i.ormos.uk/96/98/9698c490f051089debd131d39abec0273d7af2c3aec14c593ce823b570105d52.jpg)](/en/articles/announcements/2023/09-18-join-wizards-and-support-extra-life-2023)
 
 We're excited to be partnering with Extra Life once more to benefit Children's Miracle Network Hospitals®! Over the past ten years, your support in this partnership has raised over $4 million to help fund research, life-saving treatments, services, and medical equipment.
 
@@ -212,7 +212,7 @@ This year, you'll find cosmetics available in the *MTG Arena* Store like sleev
 
 ## Your Path to *Magic* Greatness Begins November 11
 
-[![Qualifier Play-In logo](https://media.wizards.com/2022/images/daily/logo_play-in_blue_850.jpg)](https://www.magic.gg/events/qualifier-play-in) 
+[![Qualifier Play-In logo](https://i.ormos.uk/5e/66/5e66ba6682cb77805d42837d4b53325549fde6f6f80d46cbdbd6903d007790de.jpg)](https://www.magic.gg/events/qualifier-play-in)
 
 November is here, and the qualifying season for high-level competitive *Magic* begins on November 11 with the Best-of-One Qualifier Play-In event. This is your entry point to the path that could lead you all the way to the Arena Championship—and maybe even the *Magic* World Championship!
 
@@ -226,7 +226,7 @@ Then, the [November Qualifier Weekend](https://magic.gg/events/qualifier-weekend
 
 ## Play in the Historic All-Access, Basically No Bans Event until November 14
 
-![Historic Basically No Bans with the tagline, Add a Dash of Power, November 2–14, Play cards in MTG Arena regardless of your collection!](https://media.wizards.com/2023/images/daily/WOTC_%20C14_Historic%20All-Access_1200x628_Static_VarA.jpg) 
+![Historic Basically No Bans with the tagline, Add a Dash of Power, November 2–14, Play cards in MTG Arena regardless of your collection!](https://i.ormos.uk/02/15/0215b5d672e9b6cf89157919fa10553ac5a19d299880700f92acad349a788974.jpg)
 
 The newest iteration of the no-bans-list style Historic event is open now until November 14. This latest event is the Historic All-Access, Basically No Bans event where only three overpowered cards are banned: Channel, Demonic Tutor, and Tibalt's Trickery. Dust off your favorite cards for Historic play and let them shine!
 
@@ -240,7 +240,7 @@ Why "Basically No Bans" this time? Product Manager Dave Finseth discusses what w
 
 ## Chromatic Cube Is Back Tomorrow!
 
-[![The Prismatic Bridge from Kaldheim](https://media.wizards.com/2023/images/daily/blog_chromatic_cube.jpg)](/en/articles/mtg-arena/2023/10-30-chromatic-cube-draft-on-mtg-arena) 
+[![The Prismatic Bridge from Kaldheim](https://i.ormos.uk/c4/b4/c4b4e67d05b0b8cc57faadb9dfdd70ce34e46a8fd9bd66b6431f913c3ae45541.jpg)](/en/articles/mtg-arena/2023/10-30-chromatic-cube-draft-on-mtg-arena)
 
 The popular multicolored extravaganza that is the *Chromatic Cube* is back starting tomorrow, November 7, with an updated card list! Draft more expensive spells, more colors, and more variety in this broad-spectrum entry in *MTG Arena*'s Cube lineup.
 
@@ -323,9 +323,9 @@ The November 2023 Ranked Season begins October 31 at 12:05 p.m. PT and ends Nove
 *   Diamond Reward: 4 *The Lost Caverns of Ixalan* packs + 1,000 gold + Deep-Cavern Bat card style + Sanguine Evangelist card style
 *   Mythic Reward: 5 *The Lost Caverns of Ixalan* packs + 1,000 gold + Deep-Cavern Bat card style + Sanguine Evangelist card style
 
-![Deep-Cavern Bat card style](https://media.wizards.com/2023/images/daily/cardstyle_lci_deep-cavern_bat.png) 
+![Deep-Cavern Bat card style](https://i.ormos.uk/92/0c/920c6cf0bbd89f4fa7299435bae2c62c6ba213e42033232f5e1b4792166f7ec4.png)
 
-![Sanguine Evangelist card style](https://media.wizards.com/2023/images/daily/cardstyle_lci_sanguine_evangelist.png) 
+![Sanguine Evangelist card style](https://i.ormos.uk/67/49/6749bbd09940a9aef2b9c499a392e885f404e1c62e96b22003ad4134a3c760fd.png)
 
 * * *
 

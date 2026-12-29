@@ -61,7 +61,7 @@ archive_source:
   sha256: 3b6caae8007b7a8d8ed10e60e77a5a8b5a15f831652b4995cf9c06239d3af1dc
 render_recovery: []
 ---
-![](http://media.wizards.com/2015/images/daily/ARC20150728_Liliana-Defiant-Necromancer.jpg)
+![](https://i.ormos.uk/ea/95/ea95ac0a79e6e875eb55fa4ec11e2daabbeb84d89de6ac14459079c8ca7ec51f.jpg)
 
 [Liliana, Defiant Necromancer](https://web.archive.org/web/20150728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%2C+Defiant+Necromancer) | Art by [Karla Ortiz](https://web.archive.org/web/20150728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Karla%20Ortiz%22%5d)
 
@@ -73,7 +73,7 @@ Liliana is quite an old Planeswalker—in all senses of the word. She is centuri
 
 Long, long ago, on the plane of Dominaria, there once was a young healer who found herself curious about powerful and dangerous spells . . .
 
-![](http://media.wizards.com/2015/images/daily/ARC20150728_Demonic-Tutor.jpg)
+![](https://i.ormos.uk/48/27/4827d1ecf662c97736f3f12ad605bce7b043306d38a62a0464833a6ed57d9fba.jpg)
 
 [Demonic Tutor](https://web.archive.org/web/20150728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=193867) | Art by [Scott Chou](https://web.archive.org/web/20150728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Scott%20Chou%22%5d)
 
@@ -81,7 +81,7 @@ Centuries passed as Liliana grew in power . . . and in age. However, Liliana bar
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/ARC20150728_Snuff-Out.jpg)
+![](https://i.ormos.uk/00/37/003799a6dba630d51540644ba8fb1271e8053ce3c4442eea7ec558f401ffbb51.jpg)
 
 [Snuff Out](https://web.archive.org/web/20150728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snuff+Out) | Art by [Steve Argyle](https://web.archive.org/web/20150728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Steve%20Argyle%22%5d)
 
@@ -89,7 +89,7 @@ Liliana's mastery of dark spells allows her to kill with ease. . .
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/ARC20150728_Killing-Wave.jpg)
+![](https://i.ormos.uk/92/ab/92abe98bc4e02d4812347832b02cd713a132164e7d6e24894d2f5b3b677f7a41.jpg)
 
 [Killing Wave](https://web.archive.org/web/20150728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Killing+Wave) | Art by [Steve Argyle](https://web.archive.org/web/20150728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Steve%20Argyle%22%5d)
 
@@ -97,7 +97,7 @@ Liliana's mastery of dark spells allows her to kill with ease. . .
 
 * * *
 
-![](http://media.wizards.com/2015/images/daily/ARC20150728_Rise-of-the-Dark-Realms.jpg)
+![](https://i.ormos.uk/71/04/7104cb20374e04059e26e9c067aec754d7cfa8a3f42e4913c4fcfb0f6147a1f1.jpg)
 
 [Rise of the Dark Realms](https://web.archive.org/web/20150728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+of+the+Dark+Realms) | Art by [Michael Komarck](https://web.archive.org/web/20150728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5b%22Michael%20Komarck%22%5d)
 

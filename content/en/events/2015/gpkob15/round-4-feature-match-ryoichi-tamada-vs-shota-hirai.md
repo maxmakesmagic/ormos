@@ -62,7 +62,7 @@ The first game started with a [Chief of the Edge](https://web.archive.org/web/20
 
 Hirai got down a second [Chief of the Edge](https://web.archive.org/web/20151120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chief+of+the+Edge) and a [Bloodsoaked Champion](https://web.archive.org/web/20151120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodsoaked+Champion) and was able to drop Tamada down to nine after using a [Murderous Cut](https://web.archive.org/web/20151120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut) and [Silkwrap](https://web.archive.org/web/20151120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silkwrap) on Tamada's Creatures. Quickly though, Tamada found his footing with a transformed [Jace, Telepath Unbound](https://web.archive.org/web/20151120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Telepath+Unbound), and a [Gideon, Ally of Zendikar](https://web.archive.org/web/20151120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar).
 
-![](http://media.wizards.com/2015/events/gpkob15/R4_tamada.jpg)  
+![](https://i.ormos.uk/c5/db/c5dba69afb37c9b7758c83eebe1b418ae7ef4662b1d6b2dd95942875b94d57e3.jpg)\
 *Ryoichi Tamada*
 
 With Gideon, Tamada made a pair of white Ally tokens and cast a copy of [Mantis Rider](https://web.archive.org/web/20151120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider). With Tamada's board fully stabilized, Hirai conceded and looked to his sideboard for the second game.
@@ -83,13 +83,13 @@ Tamada got out a [Gideon, Ally of Zendikar](https://web.archive.org/web/20151120
 
 **Tamada 1 - 1 Hirai**
 
-![](http://media.wizards.com/2015/events/gpkob15/R4_tamada_hirai.jpg)
+![](https://i.ormos.uk/51/f0/51f021d302987523631a4364db47e7e438e7a138c67f3a7e454b6d9c2a3df22f.jpg)
 
 Play started with a [Bloodsoaked Champion](https://web.archive.org/web/20151120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodsoaked+Champion) and a [Jace, Vryn's Prodigy](https://web.archive.org/web/20151120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy) on opposite sides of the battlefield.
 
 Hirai's hand featured three copies of [Duress](https://web.archive.org/web/20151120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress), and he used them to strip Tamada's hand of the only legal targets: [Gideon, Ally of Zendikar](https://web.archive.org/web/20151120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) and [Radiant Flames](https://web.archive.org/web/20151120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radiant+Flames).
 
-![](http://media.wizards.com/2015/events/gpkob15/R4_tamada_opp.jpg)  
+![](https://i.ormos.uk/9d/e4/9de452979af5dbcb4291bcbf0eb17931d306b114b7c428758e02ecbbdf3d92fd.jpg)\
 *Shota Hirai*
 
 The use of [Duress](https://web.archive.org/web/20151120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) helped Tamada, however, as it allowed him to transform the Jace on his third turn and play a [Mantis Rider](https://web.archive.org/web/20151120000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mantis+Rider).

@@ -79,7 +79,7 @@ What I mean by unbounded trade is that after initial investment of mana, you can
 
 Unbounded card-for-life trading is where the fun things happen. Sure, I'll go from 20 life to 1 life to draw nineteen cards, getting my combo in hand and winning that same turn! Combine that trade with life gain of any sort and you can draw all the cards.
 
-![Draw all the cards!!!!](http://media.wizards.com/2017/images/daily/sNBPjBsCnp_draw.png)
+![Draw all the cards!!!!](https://i.ormos.uk/d4/d8/d4d802a1512cc2d44dc7b21090010c045ae2979506e501ffed17b61bf30da498.png)
 
 *Draw all the cards!*
 

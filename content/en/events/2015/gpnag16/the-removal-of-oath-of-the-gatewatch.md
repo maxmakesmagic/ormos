@@ -90,7 +90,7 @@ When all else fails, you'll need to rely on [Overwhelming Denial](https://web.ar
 
 Black is always a reasonable color to turn to when you need some kill spells, and the Black cards in *Oath of the Gatewatch* don't disappoint. [Grasp of Darkness](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+Darkness) is the epitome of efficiency, while [Oblivion Strike](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Strike) is easily one of the best Commons in *Oath of the Gatewatch*.
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya_04_KenjiTsumuraDeck.jpg)
+![](https://i.ormos.uk/ce/f7/cef7b677fcc19d9e8f0d5c89ceac697d2a454eaf0cd665a245ec1279c86970ed.jpg)
 
 As "previewed" on Twitter, the above pool of cards belongs to Hall of Famer Kenji Tsumura. He has taken the liberty of splashing a pair in his otherwise Blue-Red deck and he says "Yes, it's worth the trouble because [Oblivion Strike](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Strike) is just SO GOOD!"
 
@@ -112,7 +112,7 @@ The two-time Player of the Year isn't thrilled with his deck, and says he will s
 
 There's a whole lot of kill spells in Red, but many of them are in the Rare slot. [Chandra, Flamecaller](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Flamecaller) is the coveted backbreaker, while [Fall of the Titans](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fall+of+the+Titans) will actually cause many titans to fall. [Oath of Chandra](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Chandra) isn't very exciting in Sealed Deck, but you have to admit that three damage for two mana is usually more than excellent. Oh yes, there's [Kozilek's Return](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%27s+Return) too, who will pretty much serve the same purpose as [Flaying Tendrils](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flaying+Tendrils), albeit at Instant speed.
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya_04NamSungWook.jpg)  
+![](https://i.ormos.uk/64/14/6414d7d6d5695862918a57e116e4257ac8b888059f46b778b4a1383d5e95f575.jpg)\
 *Nam Sung Wook has no [Boulder Salvo](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boulder+Salvo), which he thinks is the best Red common, but "makes do" with some other alternatives.*
 
 Instead, Red players should look to [Devour in Flames](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devour+in+Flames), [Boulder Salvo](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boulder+Salvo) and [Reality Hemorrhage](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Hemorrhage) as the best options. Would you consider [Consuming Sinkhole](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consuming+Sinkhole) a removal spell? Well, with Awaken greatly reduced, using the first mode will prove to be rarer than before.
@@ -125,7 +125,7 @@ Instead, Green will have to rely on tricks such as [Vines of the Recluse](https:
 
 "I have a removal-light White-Green deck, so I think it's fine to splash [Boulder Salvo](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boulder+Salvo) to make up for the lack of removal," Hall of Famer Shota Yasooka shared. Today, he has a sweet deck featuring [Endbringer](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endbringer) and [From Beyond](https://web.archive.org/web/20160130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=From+Beyond), probably one of the best reasons to go green!
 
-![](http://media.wizards.com/2016/events/gpnag16/gpNagoya_04ShotaYasooka.jpg)  
+![](https://i.ormos.uk/cf/b4/cfb4be4683b20684f883d993b8e0206f464329ebfaddeb48dd5dbe4f5454380c.jpg)\
 *Shota Yasooka making up for the lack of removal spells with a Red splash.*
 
 # Colorless

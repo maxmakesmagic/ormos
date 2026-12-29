@@ -71,23 +71,23 @@ Imagine a winky face emoticon after that if you will. Clearly I enjoy being coy 
 
 We promised you, again, and again, and again, that this set was about DRAGONS, dragons, and Dragons. Yes, all kinds of capitalization. And if you haven't gotten the point yet, well, we hit that pretty hard on the booster packs, too.
 
-![](http://media.wizards.com/2015/images/daily/EN_u2mp22gnx1_b0ost3r_1.png)![](http://media.wizards.com/2015/images/daily/EN_7bch93ceba_b0ost3r_4.png)
+![](https://i.ormos.uk/14/71/1471ec39d30d29aaa0bd5157eccaa84c75016b6aed690d7584440fb44902f47f.png)![](https://i.ormos.uk/dc/ca/dcca8e33b711915ad3daace941c16fdf2b82642b35085df640227e78aad22eb4.png)
 
-![](http://media.wizards.com/2015/images/daily/EN_9o1tjftxqa_b0ost3r_5.png)
+![](https://i.ormos.uk/0f/10/0f1020ea353fbd9de6b5332f4e0be4fa4d21c57ec497f7d6a3ef1c2acbe87345.png)
 
 But it's not *just* about dragons. I mean, it's mostly about dragons. But these two don't look much like dragons at all, do they?
 
-![](http://media.wizards.com/2015/images/daily/EN_s43o5l3aij_b0ost3r_2.png)![](http://media.wizards.com/2015/images/daily/EN_p8gq9l4qup_b0ost3r_3.png)
+![](https://i.ormos.uk/ec/30/ec30515d974b12d180f3f7689592abac4aa992b85fa17b46ed2a03e98b6bdeb0.png)![](https://i.ormos.uk/1e/e1/1ee1059553e3e1898c61569d2b51592ac18822d6d8ac308d16edfe1db0e22d29.png)
 
 And all of them are going to come in booster boxes that do their very best to scream DRAGONS at you again and again:
 
-![](http://media.wizards.com/2015/images/daily/EN_nxsxb3hrr4_b0ost3rpak.png)
+![](https://i.ormos.uk/58/2b/582b029ae96c86e66f217d84e4b6aef94384de1b4f99a68524335fdfb08c4678.png)
 
 # Fat Packs
 
 As we often do, we'll also be selling Fat Packs with *Dragons of Tarkir*. The boxes contain nine booster packs and a Spindown™ life counter, and there's a pretty safe bet, I would guess, that those packs contain some Dragons.
 
-![](http://media.wizards.com/2015/images/daily/EN_9foamfmpu3_FtPkSlv.png)
+![](https://i.ormos.uk/49/1e/491e31a91c4c90c6ddd45d3d3338ca99dfab6984a216ff03fc5f92aacbc96d2f.png)
 
 # Event Deck and Intro Packs
 
@@ -97,4 +97,4 @@ Instead, have this picture of everything you can pick up when *Dragons of Tarkir
 
 Because Dragons.
 
-![](http://media.wizards.com/2015/images/daily/EN_837mzb65n8_F3m7ysh07_fixed.png)
+![](https://i.ormos.uk/f6/cd/f6cd744008fe60a2d50c38b43c086a41737bc6257499c8303411e4f1861f438f.png)

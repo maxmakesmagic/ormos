@@ -63,7 +63,7 @@ Wow, was there some crazy happenings during the second day of Grand Prix Vegas �
 
 **A Stacked Top 8**
 
-![](http://media.wizards.com/2017/events/gplv17/m_Top-8.jpg)  
+![](https://i.ormos.uk/da/62/da6258eaea85c0963cb2d17c50248e2073f22cfc56e5d5c6915e7b51890f87f4.jpg)\
 *Mike Sigrist, (16) Steve Rubin, Paul Herr, Bolun Zhang, Andrew Cuneo, Thiago Saporito, Tzu-Mainn Chen, and (19) Sam Pardee*
 
 I mean, just look at those gorgeous mugs! A former Player of the Year, a Pro Tour Champion, an old Pro Tour salt, a MTGO master, and an 11-time GP Top 8'er. The tournament went long, but watching amazing games from these guys made it all worth while.
@@ -85,7 +85,7 @@ Though they would love to see Qualifiers back in their corner of the Earth (or m
 
 *Venezuelans*
 
-![](http://media.wizards.com/2017/events/gplv17/m_venezualen.jpg)  
+![](https://i.ormos.uk/13/c8/13c861d412e3219645723ee9b35491e23d057da5566a8d544771e0cb78e4a06f.jpg)\
 *Daniel Fior, Tomas Castillo, Henry Lam, Alexis Gonzalez, Pascual Merola, Maximiliano Rodriguez*
 
 The Caracas crew (the ones with the “C”s, not the “K”s, they said) have been living in up in Vegas by doing some wonderfully American things. What Maximiliano Rodriguez explicated the most thoroughly was about “Trucker Food." After some prodding on whether that was a slight mistranslation, he said, those places with greasy food and an entire mountain of it. Ah, no, he was right—that's Trucker Food.
@@ -96,7 +96,7 @@ It's been a fantastic vacation for everyone, and that was the trip's intention. 
 
 *Scotsmen*
 
-![](http://media.wizards.com/2017/events/gplv17/m_scots.jpg)  
+![](https://i.ormos.uk/2b/f7/2bf711eded5d69e1b8e3921a73fd221170d7110270c04e206b0e128b73146e5b.jpg)\
 *Wull Swales, Henry Tsang, Gary Campbell, Duncan Tang, Dan Wren, Nathan Gotlieb, Back: Gabor Kovacs, Gerry Boyd Alex Riley, Nathaniel Forsyth, Dani Anderson, Martin Porter (not pictured Graeme Fletcher, Wayne Dillion)*
 
 The Scotland travelers were from two distinct playgroups in Scotland, but that didn't stop them from coming together in national spirit when they traveled to another land. And once they saw that ChannelFireball had finally made t-shirts with their flag, they knew they had to indulge.
@@ -111,13 +111,13 @@ Poor Wayne!
 
 *Just Some Crazy Kiwi*
 
-![](http://media.wizards.com/2017/events/gplv17/m_Kiwi-3.jpg)
+![](https://i.ormos.uk/d9/25/d9256e17c9ddd9e8627d57bee52d3f7c1b74780b54e7062cf62925c5f8756bc6.jpg)
 
 Look, I really don't have much to say about this one: I just really like New Zealander Cody Kiesanowski's sunglasses.
 
-![](http://media.wizards.com/2017/events/gplv17/m_Kiwi-1.jpg)
+![](https://i.ormos.uk/39/0b/390b9e18601a00dfbd3496fdbb2a4355bd5ce1b565e93e4bcabd079238f50c09.jpg)
 
-![](http://media.wizards.com/2017/events/gplv17/m_Kiwi-2.jpg)
+![](https://i.ormos.uk/dc/a4/dca41e627d16895f7dc8cc00aa7269e0a581198ced20627209be86f3fa4eb8de.jpg)
 
 Yeah, that's all I got. Cody's awesome.
 
@@ -127,25 +127,25 @@ It's not unheard of for young *Magic* players to do well—there are more and mo
 
 But that doesn't make it any less awesome when it happens.
 
-![](http://media.wizards.com/2017/events/gplv17/m_Zach-Dunn-2.jpg)
+![](https://i.ormos.uk/d5/5b/d55b01ab27b2d13b1786ba49877dd6b660961334312d9609b119e7e2a6f565bc.jpg)
 
 Zach Dunn's father brought him to Grand Prix Vegas for his fourteenth birthday, and he slaughtered the competition on the first day to go undefeated!
 
 Though he had a tougher second day in the draft rounds, it was amazing to watch his run, and we're excited to see what the future brings for young Dunn.
 
-![](http://media.wizards.com/2017/events/gplv17/m_Zach-Dunn.jpg)
+![](https://i.ormos.uk/b6/c3/b6c3c35500fc0f72d593380a142a0a8b00133167521a18f0c664f44cd0a3a5dd.jpg)
 
 **Father's Day Comes Early for Tzi-Mainn Chen**
 
 Speaking of fathers and children, Father's Day came early for Tzi-Mainn Chen today. Though what made him most excited about the Vegas trip was getting to play Two-Headed Giant with his daughter (they call themselves “Team Potatofart”), a bit more happened on the way to the foriys.
 
-![](http://media.wizards.com/2017/events/gplv17/m_QF---Chen.jpg)
+![](https://i.ormos.uk/01/71/0171d194f9724e6e55adb1ee53f86086a8ed6cedc875870daecbbb18b665049b.jpg)
 
 He made it to the Top 8! So for Mainn, not only does he get to spend Sunday with his daughter, but he gets to spend it with her after making his first every Top 8.
 
 We'll surely check in with him more tomorrow.
 
-![](http://media.wizards.com/2017/events/gplv17/m_chen%20%281%29.jpg)
+![](https://i.ormos.uk/d4/ff/d4ff56418668ffa217b9ba40308f9863565f6e04460cef0b05a4aed2c9211a2b.jpg)
 
 **Mark Lalague's Rise of the Fifth Dawn**
 
@@ -164,7 +164,7 @@ Two-time Grand Prix Champion, Long Beach resident Marc Lalague had one of the sa
 
 But it does aver a question: If you have *four* Approach the Second Sun, does that mean there's a fifth dawn?
 
-![](http://media.wizards.com/2017/events/gplv17/m_Lalague-card.jpg)
+![](https://i.ormos.uk/ac/51/ac51a85ac2f9527ae88a7b5531fae845cb12a458246eef48077f406982877b64.jpg)
 
 <section class="archive-deck" data-deck id="marc_lalagues_five_dawns__gp_vegas">
 <h2>Marc Lalague's Five Dawns – GP Vegas</h2>
@@ -251,7 +251,7 @@ But it does aver a question: If you have *four* Approach the Second Sun, does th
 
 Lalague sadly finished the Pod 2-1, losing a tough one to a Red-White aggro deck, and finished just outside the Top 8. But he was very happy with the finish, and happy with such a masterpiece of a deck.
 
-![](http://media.wizards.com/2017/events/gplv17/m_Lalague-Smiling.jpg)
+![](https://i.ormos.uk/35/d6/35d63a106a5f4fc901747096d49a51c5884b626bfd930c0434026f3b2466cdb8.jpg)
 
 **Thiago Saporito Smiles Wide**
 
@@ -259,7 +259,7 @@ Brazil's Thiago Saporito, famed by his MTGO handle bolov0 is a perennial old-man
 
 Here he is giving his best “photo frown” for going 8-0-1 yesterday.
 
-![](http://media.wizards.com/2017/events/gplv17/m_saporito.jpg)
+![](https://i.ormos.uk/66/37/6637be3bd4f228d1ec689e9f07974e30b530d09e215a8dc3df52940229c4dce0.jpg)
 
 Today, that smile returned much earlier, as he just kept winning and winning and winning. No one could stop the man. He drafted a monster of a deck in both draft pods.
 
@@ -269,12 +269,12 @@ Today, that smile returned much earlier, as he just kept winning and winning and
 
 Saporito's frown turned around as he made the Top 8!
 
-![](http://media.wizards.com/2017/events/gplv17/m_saporito-thumbs-up.jpg)
+![](https://i.ormos.uk/6e/74/6e7496a124f3389f45ecfbc7e9d255321eb09bbeaa01f744843b3e071205b18d.jpg)
 
 Then he rode that wave all the way through the finals, defeating Pro Tour Champion Steve Rubin with another Black-based masterwork and took home the gold.
 
 It was a great Grand Prix for bolov0, and he went home wearing a new trophy and a giant grin.
 
-![](http://media.wizards.com/2017/events/gplv17/m_trophy.jpg)
+![](https://i.ormos.uk/09/55/0955ee766f8303982fd8b0f61ab917e52aa5fb461b8aa39f64f0c18548d9eda3.jpg)
 
 It was another fantastic day of Grand Prix Vegas, and tomorrow will bring the exciting conclusion of the Modern Grand Prix. See you then!

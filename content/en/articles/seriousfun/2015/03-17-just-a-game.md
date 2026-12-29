@@ -142,7 +142,7 @@ Wil Blanks was part of our Commander/*Conspiracy* afternoon. His enthusiasm for 
 
 The original plan for Saturday evening was dinner with Ant, Stybs, and *Magic* designer Ethan Fleischer at a nearby place; then a conversation on Friday night and a change to our reservation turned into dinner for nine, with several people from Wizards of the Coast joining the four of us. It was great to meet and chat with the people behind this game we love. I'd love to tell you the dinner was full of spoilers for the next set when \[DELETED\] and \[DELETED\] \[CENSORED\] but it wasn't like that. We talked about processes and favorite cards.[\[2\]](#_ftn2 "") We talked about a deck that only includes images of bears.[\[3\]](#_ftn3 "") When you realize that these people talk about *Magic* all day long, and have to be careful to never reveal anything that is still to come, and they recently traveled across the country, everyone was unfailingly happy and excited to be there, talking about *Magic*.
 
-![](http://media.wizards.com/2015/images/daily/cardart_H3isfw39U.jpg)
+![](https://i.ormos.uk/96/d7/96d70f5958a58fcfa78512a2496f577bdd4dd0f7ecdb37e57932219176baf56f.jpg)
 
 Dragonlord's Servant | Art by [Steve Prescott](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Steve%20Prescott%22%5D)
 
